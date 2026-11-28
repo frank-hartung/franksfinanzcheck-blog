@@ -77,3 +77,4 @@
 {"ts": "2026-11-28T17:41:09Z", "module": "fix_linebreaks", "action": "apply", "input": {"files": 1}, "output": {"changes": 0}, "status": "ok", "critical": false, "commit": null}
 {"ts": "2026-11-28T17:41:21Z", "module": "fix_linebreaks", "action": "apply", "input": {"files": 1}, "output": {"changes": 41}, "status": "ok", "critical": false, "commit": null}
 {"ts": "2026-11-28T17:43:01Z", "module": "fix_spaces", "action": "apply", "input": {"files": 154}, "output": {"fixes": 50}, "status": "ok", "critical": false, "commit": null}
+{"ts": "2026-11-28T20:14:15Z", "module": "release_isolation", "action": "lauf", "input": {"commit": "f5b0bda2a8bf945388ad78215726e80f27b2ec38"}, "output": {"runden": null, "isoliert": null, "nachgefuellt": 0, "exit": 0}, "status": "ok", "critical": false, "commit": null}
