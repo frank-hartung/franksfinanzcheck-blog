@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: e935d6d878fb03f6e9a2cef514eeeae5a57b06980195337d2d0f116ff304568f
+    sha256: 2a87a4cf7185132d26d2110de3be008831a627f95462729b248780ef1cacd281
     geprueft_am: 2026-11-28
 faktenfrische_aliases:
   - "2026-11-20-heizperiode-beginn-2026-warum-der-gas-check-im-oktober"
@@ -186,7 +186,7 @@ Hast du sie im Griff, bleibt dir mehr Spielraum für andere Dinge. Das Fixkosten
 
 Der Oktober erinnert uns jedes Jahr daran, dass die Heizung anspringt und die Kosten real werden. Nutze diesen Impuls.
 
-Es geht nicht darum, den allerletzten Cent herauszukitzeln, sondern darum, nicht unnötig viel für eine Grundleistung wie Wärme zu bezahlen. Gas ist ein homogenes Gut – das Gas aus der Leitung ist bei jedem Anbieter gleich. Es gibt keinen Qualitätsunterschied, also warum mehr bezahlen?
+Es geht nicht darum, den allerletzten Cent herauszukitzeln, sondern vielmehr Gas ist ein homogenes Gut – das Gas aus der Leitung ist bei jedem Anbieter gleich. Es gibt keinen Qualitätsunterschied, also warum mehr bezahlen?
 
 Ein strukturierter Check deiner Verträge gibt dir ein gutes Gefühl. Du weißt, dass du deine Hausaufgaben gemacht hast und den Winter genießen kannst, ohne Angst vor der nächsten Rechnung. Das ist das Ziel meines 4K‑Prüfpfads. Transparenz schafft Sicherheit.
 
