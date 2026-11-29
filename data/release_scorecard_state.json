@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T20:15:31Z",
+  "generated_at": "2026-11-29T01:26:08Z",
   "modus": "kandidaten",
-  "commit": "f5b0bda2a8bf945388ad78215726e80f27b2ec38",
+  "commit": "5e5cb8fcc7496a918e0778acd48e5f55396d78d5",
   "kapazitaet": {
-    "stichtag": "2026-11-28",
-    "basis": "2026-11-28",
+    "stichtag": "2026-11-29",
+    "basis": "2026-11-29",
     "projiziert": false,
     "artikel": 154,
-    "faellig": 15,
-    "ueberfaellig": 3,
-    "ueberfaellig_max_tage": 1,
+    "faellig": 20,
+    "ueberfaellig": 4,
+    "ueberfaellig_max_tage": 2,
     "naechste_frist": {
-      "slug": "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
-      "frist": "2026-11-29",
-      "restlaufzeit": 1
+      "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
+      "frist": "2026-12-01",
+      "restlaufzeit": 2
     },
-    "budget": 15,
+    "budget": 20,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 15.0,
+    "kapazitaet_je_tag": 20.0,
     "bedarf_je_tag": 3.678,
     "bedarf_je_woche": 25.7,
-    "deckung_prozent": 407.9,
+    "deckung_prozent": 543.8,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 3,
+    "verletzungen_alt": 4,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -35,8 +35,8 @@
         "slug": "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
         "titel": "Der erste eigene Haushalt: Fixkosten von Anfang an ordnen",
         "frist": "2026-11-27",
-        "tag": "2026-11-28",
-        "tage_zu_spaet": 1,
+        "tag": "2026-11-29",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -44,8 +44,8 @@
         "slug": "2026-10-09-7-gewohnheiten-fuer-finanzielle-freiheit",
         "titel": "7 Gewohnheiten für finanzielle Freiheit",
         "frist": "2026-11-27",
-        "tag": "2026-11-28",
-        "tage_zu_spaet": 1,
+        "tag": "2026-11-29",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -53,7 +53,16 @@
         "slug": "2026-10-12-stromfresser-im-haushalt-entlarven",
         "titel": "Stromfresser im Haushalt entlarven",
         "frist": "2026-11-27",
-        "tag": "2026-11-28",
+        "tag": "2026-11-29",
+        "tage_zu_spaet": 2,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-10-26-gastarife-vergleichen-vor-dem-herbst",
+        "titel": "Gastarife vergleichen: Kosten, Fristen und Verbrauch prüfen",
+        "frist": "2026-11-28",
+        "tag": "2026-11-29",
         "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
@@ -64,7 +73,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-03-28",
+      "bis": "2027-03-29",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -72,13 +81,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 3
+      "rueckstand_verletzungen": 4
     },
     "sockel": 10,
-    "empfohlenes_budget": 15,
+    "empfohlenes_budget": 20,
     "empfehlung_erreicht": true,
     "hartes_limit": 21,
-    "spitze_geprueft": 55
+    "spitze_geprueft": 54
   },
   "ursachen": [
     {
@@ -150,13 +159,15 @@
       "entscheidung": "auto",
       "quelle": "scripts/check_length.py (Status unter-/ueber-optimum)",
       "artikel": [
+        "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
+        "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
         "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich",
         "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
         "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
         "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen"
       ],
-      "anzahl": 5
+      "anzahl": 7
     },
     {
       "check": "F1-faktenfrische",
@@ -165,9 +176,12 @@
       "entscheidung": "auto",
       "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
       "artikel": [
-        "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen"
+        "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
+        "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+        "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
+        "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen"
       ],
-      "anzahl": 1
+      "anzahl": 4
     },
     {
       "check": "T1-zeichenlaenge",
@@ -200,7 +214,7 @@
     "ueberholt": 264,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 29,
+    "aeltester_tage": 30,
     "frist_tage": 14,
     "ueber_frist": 165,
     "je_slug": {
@@ -416,12 +430,12 @@
     },
     "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit": {
       "sha256": "e71ab8bbcb09cfeaa490f1b6b388930c735470fe78ec09a73d5bf3a89432755c",
-      "urteil": "warnung",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "warnung",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -431,6 +445,12 @@
       "naechste_pruefung": "2026-11-29",
       "siegel_drift": "unverändert",
       "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
@@ -652,12 +672,12 @@
     },
     "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": {
       "sha256": "8ed03120fad5eb8fe01817649eca8831ba146f677850150bcd0be96c40dfd6b6",
-      "urteil": "warnung",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "warnung",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -667,6 +687,12 @@
       "naechste_pruefung": "2026-11-29",
       "siegel_drift": "unverändert",
       "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
@@ -1560,7 +1586,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
@@ -2173,12 +2199,12 @@
     },
     "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": {
       "sha256": "1facb33a80874f8efcf9029cfc9e8d47a012e4df43d5fb65c4f19ee1326215ed",
-      "urteil": "freigabe-reif",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -2187,7 +2213,14 @@
       },
       "naechste_pruefung": "2026-11-29",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+        }
+      ]
     },
     "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee": {
       "sha256": "da9f2474ae398e59a7c95c20ff733247b38bf92a080cfc21f1bb19aba63f3486",
