@@ -8,9 +8,9 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:telegram:2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-s
  trom:nutzen:2026-11-29@franksfinanzcheck.de
-DTSTAMP:20261128T221006Z
-DTSTART:20261129T060000Z
-DTEND:20261129T061500Z
+DTSTAMP:20261129T142304Z
+DTSTART:20261129T170000Z
+DTEND:20261129T171500Z
 SUMMARY:Telegram (Kanal): Geschirrspüler voll beladen: Wasser und Stro
  m sparen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
@@ -21,41 +21,11 @@ URL:https://franksfinanzcheck.de/posts/2026-11-13-geschirrspueler-voll
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:telegram:2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern
- -in-der-wohnung:nutzen:2026-12-05@franksfinanzcheck.de
-DTSTAMP:20261128T221006Z
+UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-05@fra
+ nksfinanzcheck.de
+DTSTAMP:20261129T142304Z
 DTSTART:20261205T060000Z
 DTEND:20261205T061500Z
-SUMMARY:Telegram (Kanal): Mesh-WLAN nachrüsten: Wann lohnt sich die In
- vestition? (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-11-13-mesh-wlan-nach
- ruesten-schluss-mit-funkloechern-in-der-wohnung/
-URL:https://franksfinanzcheck.de/posts/2026-11-13-mesh-wlan-nachrueste
- n-schluss-mit-funkloechern-in-der-wohnung/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:telegram:2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-t
- asse-kaffee:nutzen:2026-12-06@franksfinanzcheck.de
-DTSTAMP:20261128T221006Z
-DTSTART:20261206T060000Z
-DTEND:20261206T061500Z
-SUMMARY:Telegram (Kanal): Kaffeemaschine: Was kostet eine Tasse wirkli
- ch? (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-11-10-kaffeemaschine
- -stromverbrauch-was-kostet-die-tasse-kaffee/
-URL:https://franksfinanzcheck.de/posts/2026-11-10-kaffeemaschine-strom
- verbrauch-was-kostet-die-tasse-kaffee/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-12@fra
- nksfinanzcheck.de
-DTSTAMP:20261128T221006Z
-DTSTART:20261212T060000Z
-DTEND:20261212T061500Z
 SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
  Internetvertrag (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
@@ -63,6 +33,51 @@ DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
  us-sichern/
 URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
  hern/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixk
+ osten:nutzen:2026-12-06@franksfinanzcheck.de
+DTSTAMP:20261129T142304Z
+DTSTART:20261206T060000Z
+DTEND:20261206T061500Z
+SUMMARY:Telegram (Kanal): Energieeffiziente Geräte: So sinken deine Fi
+ xkosten (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-11-01-energieeffizie
+ nte-geraete-so-sinken-deine-fixkosten/
+URL:https://franksfinanzcheck.de/posts/2026-11-01-energieeffiziente-ge
+ raete-so-sinken-deine-fixkosten/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
+ tzen:2026-12-12@franksfinanzcheck.de
+DTSTAMP:20261129T142304Z
+DTSTART:20261212T060000Z
+DTEND:20261212T061500Z
+SUMMARY:Telegram (Kanal): Geld abheben im Ausland: Wo die Gebühren wir
+ klich entstehen (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-i
+ m-ausland-gebuehren-vermeiden/
+URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
+ and-gebuehren-vermeiden/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-he
+ izkosten:nutzen:2026-12-13@franksfinanzcheck.de
+DTSTAMP:20261129T142304Z
+DTSTART:20261213T060000Z
+DTEND:20261213T061500Z
+SUMMARY:Telegram (Kanal): Gas-Anbieter wechseln: Strategien gegen hohe
+  Heizkosten (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-11-18-gas-anbieter-w
+ echseln-strategien-gegen-hohe-heizkosten/
+URL:https://franksfinanzcheck.de/posts/2026-11-18-gas-anbieter-wechsel
+ n-strategien-gegen-hohe-heizkosten/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR

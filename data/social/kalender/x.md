@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – X (Twitter)
 
-> Automatisch aktualisiert: 28.11.2026 23:10 (Europe/Berlin)  
+> Automatisch aktualisiert: 29.11.2026 15:23 (Europe/Berlin)  
 > Profil: https://x.com/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `x.ics`
 
@@ -13,10 +13,6 @@
 ## Kommende Beiträge
 
 ### So, 29. November 2026
-- **08:45** ⏳ Kaffeemaschine: Was kostet eine Tasse wirklich? — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee/
-- **13:15** ⏳ Mesh-WLAN nachrüsten: Wann lohnt sich die Investition? — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung/
 - **19:15** ⏳ Energieeffiziente Geräte: So sinken deine Fixkosten — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten/
 ### Mo, 30. November 2026
@@ -110,6 +106,13 @@
   https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/
 - **19:15** ⏳ Grundversorgung Strom und Gas: Was sie leistet und kostet — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet/
+### So, 13. Dezember 2026
+- **08:45** ⏳ Sparen im Herbst: Spartipps für die goldene Jahreszeit — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/
+- **13:15** ⏳ Heizkosten senken: Raumtemperatur, Lüften, Heizkörper — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/
+- **19:15** ⏳ Finanzieller Puffer: Der Rechenweg in fünf Minuten — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/
 
 ## Zuletzt veröffentlicht
 
