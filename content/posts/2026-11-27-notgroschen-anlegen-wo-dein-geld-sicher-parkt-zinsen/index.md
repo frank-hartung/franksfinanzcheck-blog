@@ -4,8 +4,9 @@ description: "Wo solltest du deinen Notgroschen anlegen? Erfahre, wie du beim Ta
 kurzantwort: Ein Notgroschen sollte immer getrennt vom Alltagskonto liegen, um Impulskäufe zu vermeiden. Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren, ohne unnötiges Risiko einzugehen.
 date: 2026-11-27T14:01:23Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-11-27T14:57:01Z
-cadence_grund: "faktenfrische: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-11-29 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
@@ -33,6 +34,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 0171d96d8e3983692168f9a53e8604eb9f52efae4d987b3eb3543e870ed58650
     geprueft_am: 2026-11-27
+faktencheck: 2026-11-29
 ---
 
 Notgroschen anlegen im Check: Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt am Samstagabend den Geist auf. Das Wasser steht in der Küche, und der Techniker verlangt für die Reparatur sofort Geld. Oder dein Auto braucht neue Bremsen, damit du sicher zur Arbeit kommst. Solche Momente sind stressig genug.

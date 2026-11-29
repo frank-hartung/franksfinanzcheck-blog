@@ -42,7 +42,7 @@ quellen:
     titel: "Heizung: 10 einfache Tipps zum Heizkosten sparen"
     url: "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"
     herausgeber: "Verbraucherzentrale"
-faktencheck: 2026-10-29
+faktencheck: 2026-11-29
 ---
 
 **Fachlich überarbeitet am 30.10.2026.** Die Angaben zu Lieferantenwechsel, Preisänderungen und sparsamem Heizen wurden für diesen Beitrag mit den Veröffentlichungen der Bundesnetzagentur und der Verbraucherzentrale abgeglichen. Abweichende Klauseln in deinem Vertrag bleiben davon unberührt.

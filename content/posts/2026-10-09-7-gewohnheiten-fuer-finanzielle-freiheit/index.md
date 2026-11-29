@@ -30,7 +30,7 @@ quellen:
     titel: "Referenzseite destatis.de"
     url: "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
     herausgeber: "Statistisches Bundesamt"
-faktencheck: 2026-10-13
+faktencheck: 2026-11-29
 affiliate_exempt: true
 affiliate_exempt_reason: "Gewohnheiten und Budgetplanung erfordern keinen Vertragsvergleich."
 ---

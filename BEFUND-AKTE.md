@@ -2,12 +2,12 @@
 
 _Stand 2026-11-29 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**298 offene Befunde auf 84 Seiten · davon 52 Live-Seiten mit 174 Befunden · ältester 30 Tage · Frist 14 Tage.**
+**328 offene Befunde auf 93 Seiten · davon 55 Live-Seiten mit 185 Befunden · ältester 30 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 298 |
-| Seiten betroffen | 84 (davon live: 52) |
+| Offene Befunde | 328 |
+| Seiten betroffen | 93 (davon live: 55) |
 | Text seit dem Befund geändert | 264 |
 | Altbestand ohne Fassungs-Hash | 5 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
@@ -33,7 +33,7 @@ _Stand 2026-11-29 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 269 von 298 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Diese Prüfung kann dir die Maschine nicht abnehmen – sie darf sie aber auch nicht verhindern.
+> **Wichtig – betrifft 269 von 328 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Diese Prüfung kann dir die Maschine nicht abnehmen – sie darf sie aber auch nicht verhindern.
 
 ## Seiten
 
@@ -905,6 +905,58 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 471944cae24a034c7c0
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 780af701a2eaa465d46a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
+### `2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub` · **LIVE** (blockiert) · Risikoklasse standard · 4 Befund(e)
+
+Datei: `content/posts/2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub/index.md`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `7bcf175b7cea3864945f` | luecke | 0 T | Text unverändert seit dem Befund | Angaben zur Selbstbeteiligung von 900 € bis 1.500 € sind nicht durch die Quelle gestützt. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `86eddc83fca5e493c162` | luecke | 0 T | Text unverändert seit dem Befund | Die Aussage, dass die Kaution 3 bis 21 Werktage blockiert bleibt, ist nicht belegt. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `d5fb8c9586bba14c7d5c` | luecke | 0 T | Text unverändert seit dem Befund | Preisangaben für Zusatzfahrer (8 €–15 € pro Tag) fehlen einer fundierten Quelle. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `dc6c6317742d5982ffa4` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle belegt die genannte Kautionshöhe von 900 € bis 2.500 € bei Mietwagen. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7bcf175b7cea3864945f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 86eddc83fca5e493c162 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d5fb8c9586bba14c7d5c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden dc6c6317742d5982ffa4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen` · **LIVE** (blockiert) · Risikoklasse standard · 4 Befund(e)
+
+Datei: `content/posts/2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen/index.md`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `02441382ad867abc6391` | luecke | 0 T | Text unverändert seit dem Befund | Die Nebenkostenvorauszahlung wird als feste Größe behandelt. Sie ist eine Prognose. Am Ende des Jahres wird abgerechnet, und die Abweichung kann in beide Richtungen gehen. | – |
+| `42ccdfc1be1b43090a40` | luecke | 0 T | Text unverändert seit dem Befund | Ein niedriger Startpreis mit teurem Gerät und hoher Folgegebühr ist über 24 Monate nicht günstiger als ein höherer Preis ohne Zusatzkosten; das ist ein Modellwert. | – |
+| `a67440a0785b3016ff83` | praezision | 0 T | Text unverändert seit dem Befund | Ein Wechsel ist heute meist in wenigen Wochen erledigt. | – |
+| `c92de62eaad3f27928c1` | luecke | 0 T | Text unverändert seit dem Befund | Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kannst du mit einem Monat Vorlauf aussteigen. | – |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 02441382ad867abc6391 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 42ccdfc1be1b43090a40 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a67440a0785b3016ff83 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c92de62eaad3f27928c1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen` · **LIVE** (blockiert) · Risikoklasse standard · 3 Befund(e)
+
+Datei: `content/posts/2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen/index.md`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `2e13614d0439afbe45d7` | luecke | 0 T | Text unverändert seit dem Befund | Ein Haus braucht immer einen gewissen Luftaustausch; hermetisches Verschließen erhöht Luftfeuchtigkeit | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `33bbada850220b68555f` | luecke | 0 T | Text unverändert seit dem Befund | Abdichten reduziert Schall von außen | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `ad78f8828672acd54a15` | luecke | 0 T | Text unverändert seit dem Befund | Schaumstoffstreifen halten nur 1‑2 Jahre | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2e13614d0439afbe45d7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 33bbada850220b68555f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ad78f8828672acd54a15 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
 ### `2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden` · nicht im Live-Bestand · 5 Befund(e)
 
 Seite: `2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden`
@@ -1475,6 +1527,104 @@ Seite: `2026-11-25-balkonkraftwerk-der-einfache-einstieg-in-die-solarenergie`
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3d2d36e19ac1ec848670 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 74ec0b50099e3723c1c2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden fa697489f22c6a9b4df7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-09-17-versicherung-update-was-sich-jetzt-fuer-dich-aendert` · nicht im Live-Bestand · 4 Befund(e)
+
+Seite: `2026-09-17-versicherung-update-was-sich-jetzt-fuer-dich-aendert`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `0c24d583c701498bd791` | luecke | 0 T | Text unverändert seit dem Befund | Besonders wichtig ist der 30. November bei der Kfz-Versicherung. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `1f9b85c9394071bcfeab` | luecke | 0 T | Text unverändert seit dem Befund | Ein guter Jahresend-Check spart oft 100 € bis 500 € pro Jahr. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `2df328fc6b17096cfd22` | luecke | 0 T | Text unverändert seit dem Befund | Sonderkündigungsrecht bei Beitragserhöhung ohne Mehrleistung. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `f88f01e9d45f072a21cf` | luecke | 0 T | Text unverändert seit dem Befund | Viele Versicherer passen Beiträge zum Jahresende an. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0c24d583c701498bd791 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1f9b85c9394071bcfeab --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2df328fc6b17096cfd22 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f88f01e9d45f072a21cf --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-10-09-7-gewohnheiten-fuer-finanzielle-freiheit` · nicht im Live-Bestand · 4 Befund(e)
+
+Seite: `2026-10-09-7-gewohnheiten-fuer-finanzielle-freiheit`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `1e044ca11629f6ae582e` | luecke | 0 T | Text unverändert seit dem Befund | Die Rendite-Referenzwerte für ETFs (6-8 % p.a.) fehlen in der als Beleg angeführten Destatis-Quelle. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `c19ec1b8325fb81bbc80` | veraltet | 0 T | Text unverändert seit dem Befund | Die aktuelle Inflationsrate liegt laut Statistisches Bundesamt bei 2,8 %, nicht bei 3,3 %. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `dfa55d97d9b577fe159f` | veraltet | 0 T | Text unverändert seit dem Befund | Die Verbraucherpreise für Energie sind laut Destatis um 12,7 % gestiegen, nicht um 14,9 %. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `e842978458239495ff7a` | luecke | 0 T | Text unverändert seit dem Befund | Der Referenzwert für den Notgroschen (3–6 Monatsgehälter) wird ohne Fundstelle in der Quelle genannt. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1e044ca11629f6ae582e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c19ec1b8325fb81bbc80 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden dfa55d97d9b577fe159f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e842978458239495ff7a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-10-12-stromfresser-im-haushalt-entlarven` · nicht im Live-Bestand · 3 Befund(e)
+
+Seite: `2026-10-12-stromfresser-im-haushalt-entlarven`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `4cd764b1692ad73a62ab` | luecke | 0 T | Text unverändert seit dem Befund | Die technischen Referenzwerte für den Stand-by-Verbrauch aktueller Geräte (0,5 bis 2 Watt) sind in der angegebenen Quelle nicht enthalten. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `65cbd6b49d9411a61efa` | luecke | 0 T | Text unverändert seit dem Befund | Eine offizielle Empfehlung der Bundesnetzagentur zur Amortisationsdauer von fünf Jahren für Neukäufe ist auf der verlinkten Fachseite nicht belegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `7bd31e392d1d9688e752` | luecke | 0 T | Text unverändert seit dem Befund | Der als Marktfakt dargestellte Durchschnittspreis von 40 Cent/kWh für Haushalte wird auf der angegebenen Quellseite nicht aufgeführt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4cd764b1692ad73a62ab --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 65cbd6b49d9411a61efa --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7bd31e392d1d9688e752 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-10-26-gastarife-vergleichen-vor-dem-herbst` · nicht im Live-Bestand · 3 Befund(e)
+
+Seite: `2026-10-26-gastarife-vergleichen-vor-dem-herbst`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `1e1a5dace5fbad19fdcf` | luecke | 0 T | Text unverändert seit dem Befund | In der Grundversorgung gilt eine eigene Kündigungsfrist von zwei Wochen. | – |
+| `a9eaa90195f4fcc7040c` | luecke | 0 T | Text unverändert seit dem Befund | Beim Strom ist der technische Wechsel seit dem 6. Juni 2025 an Werktagen binnen 24 Stunden möglich (Q2). Eine solche Frist nennt diese Seite für Gas nicht. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `b99b6a98ae803ac9e431` | praezision | 0 T | Text unverändert seit dem Befund | Ein Portal zeigt eine Auswahl, nicht den gesamten Markt. | – |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1e1a5dace5fbad19fdcf --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a9eaa90195f4fcc7040c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b99b6a98ae803ac9e431 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen` · nicht im Live-Bestand · 4 Befund(e)
+
+Seite: `2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `35d43e7146e4b6a23a6e` | luecke | 0 T | Text unverändert seit dem Befund | Der als Rechenbasis genutzte Zinssatz von 3,5 % für Tagesgeld ist nicht durch aktuelle Marktdaten oder Zinsstatistiken in den Fundstellen belegt. | – |
+| `3c35128816b9d6f7bde2` | praezision | 0 T | Text unverändert seit dem Befund | Die Einstufung als 'beste Wahl' ist ein Superlativ ohne hinterlegte Vergleichsmetrik oder Marktanalyse in den Recherche-Fundstellen. | – |
+| `a974800265fc407704a8` | luecke | 0 T | Text unverändert seit dem Befund | Die beispielhafte Inflationsrate von 2 % wird in den Fundstellen nicht durch aktuelle Daten der Bundesbank validiert. | – |
+| `ba51d8984cf91fffd212` | luecke | 0 T | Text unverändert seit dem Befund | Die gesetzliche Einlagensicherungsgrenze von 100.000 € wird in der Recherchequelle (Bundesbank-Presseportal) nicht durch konkrete Daten oder Verweise auf das Einlagensicherungsgesetz gestützt. | – |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 35d43e7146e4b6a23a6e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3c35128816b9d6f7bde2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a974800265fc407704a8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ba51d8984cf91fffd212 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `versicherungen` · nicht im Live-Bestand · 1 Befund(e)
+
+Seite: `versicherungen`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `30d1471b67c834cdaf78` | luecke | 0 T | Text unverändert seit dem Befund | Angabe einer dreimonatigen Kündigungsfrist für die meisten Sachversicherungen (Haftpflicht, Hausrat) fehlt eine belegbare Quelle. | – |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 30d1471b67c834cdaf78 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-09-wlan-verbessern-mesh-system-oder-repeater-im-check` · nicht im Live-Bestand · 3 Befund(e)

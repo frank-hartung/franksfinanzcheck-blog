@@ -1,11 +1,11 @@
 # Faktenfrische: Versicherungen: Der große Ratgeber für den richtigen Schutz
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-10-30 11:00 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-29 13:48 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/pillar/versicherungen/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 33 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
+- **Fälligkeit:** 30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Versicherungen vergleichen, Privathaftpflicht, Hausratversicherung, Wohngebäudeversicherung, Kfz-Versicherung, Versicherung, Beitrag, Police, Schaden, Haftpflicht, Versicherungen, große
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -27,13 +27,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Preisangaben für die Privathaftpflicht (35 – 65 € jährlich) werden ohne Quellenangabe genannt. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **luecke** – Die Behauptung, dass ein Kfz‑Wechsel zum 30. November jährlich 100 – 300 € spart, fehlt jede belegbare Marktinformation. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **luecke** – Die Empfehlung einer Mindestdeckungssumme von 50 Millionen Euro für Personen‑, Sach‑ und Vermögensschäden in der Privathaftpflicht wird nicht durch eine Quelle belegt. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **praezision** – Die Aussage, dass Elementarschäden bei Wohn‑ und Hausratversicherung „unverzichtbar“ seien, ist ein unqualifiziertes Superlativ ohne messbare Grundlage.
-- **praezision** – Der Hinweis, dass ein jährlicher Kfz‑Wechsel‑Check zum Stichtag 30. November „fast immer“ zu Einsparungen führt, ist pauschal und nicht durch konkrete Daten gestützt.
+- **luecke** – Angabe einer dreimonatigen Kündigungsfrist für die meisten Sachversicherungen (Haftpflicht, Hausrat) fehlt eine belegbare Quelle.
 
 ## Offene GEO-Punkte
 

@@ -3690,6 +3690,28 @@
       "zuletzt_gesehen": "2026-10-30 11:01 UTC"
     },
     {
+      "id": "7bcf175b7cea3864945f",
+      "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+      "fassung_sha256": "bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7",
+      "text_sha256": "e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e",
+      "typ": "luecke",
+      "text": "Angaben zur Selbstbeteiligung von 900 € bis 1.500 € sind nicht durch die Quelle gestützt.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "zuletzt_gesehen": "2026-11-29 13:51 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "86eddc83fca5e493c162",
+      "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+      "fassung_sha256": "bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7",
+      "text_sha256": "e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e",
+      "typ": "luecke",
+      "text": "Die Aussage, dass die Kaution 3 bis 21 Werktage blockiert bleibt, ist nicht belegt.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "zuletzt_gesehen": "2026-11-29 13:51 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "id": "89adecebaae75c147402",
       "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
       "fassung_sha256": "legacy-unbekannt",
@@ -3706,6 +3728,28 @@
       "text": "Der Hinweis, dass eine Vollkasko ohne Selbstbeteiligung nur 3 €‑8 € pro Tag mehr kostet, fehlt in den Angaben der Verbraucherzentrale.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
       "zuletzt_gesehen": "2026-10-30 11:01 UTC"
+    },
+    {
+      "id": "d5fb8c9586bba14c7d5c",
+      "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+      "fassung_sha256": "bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7",
+      "text_sha256": "e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e",
+      "typ": "luecke",
+      "text": "Preisangaben für Zusatzfahrer (8 €–15 € pro Tag) fehlen einer fundierten Quelle.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "zuletzt_gesehen": "2026-11-29 13:51 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "dc6c6317742d5982ffa4",
+      "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+      "fassung_sha256": "bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7",
+      "text_sha256": "e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e",
+      "typ": "luecke",
+      "text": "Keine Quelle belegt die genannte Kautionshöhe von 900 € bis 2.500 € bei Mietwagen.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "zuletzt_gesehen": "2026-11-29 13:51 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "typ": "praezision",
@@ -4337,6 +4381,50 @@
       "zuletzt_gesehen": "2026-11-10 12:57 UTC"
     },
     {
+      "id": "0c24d583c701498bd791",
+      "slug": "2026-09-17-versicherung-update-was-sich-jetzt-fuer-dich-aendert",
+      "fassung_sha256": "b873d9154833c10f031be30d9afed0c4e245d7441b6e3148af4693cca408d5cc",
+      "text_sha256": "7f23483850d497ae4104d15b28bb46d0397a2fea4f002c0e97d5aa958f2acf12",
+      "typ": "luecke",
+      "text": "Besonders wichtig ist der 30. November bei der Kfz-Versicherung.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "zuletzt_gesehen": "2026-11-29 13:52 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "1f9b85c9394071bcfeab",
+      "slug": "2026-09-17-versicherung-update-was-sich-jetzt-fuer-dich-aendert",
+      "fassung_sha256": "b873d9154833c10f031be30d9afed0c4e245d7441b6e3148af4693cca408d5cc",
+      "text_sha256": "7f23483850d497ae4104d15b28bb46d0397a2fea4f002c0e97d5aa958f2acf12",
+      "typ": "luecke",
+      "text": "Ein guter Jahresend-Check spart oft 100 € bis 500 € pro Jahr.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "zuletzt_gesehen": "2026-11-29 13:52 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "2df328fc6b17096cfd22",
+      "slug": "2026-09-17-versicherung-update-was-sich-jetzt-fuer-dich-aendert",
+      "fassung_sha256": "b873d9154833c10f031be30d9afed0c4e245d7441b6e3148af4693cca408d5cc",
+      "text_sha256": "7f23483850d497ae4104d15b28bb46d0397a2fea4f002c0e97d5aa958f2acf12",
+      "typ": "luecke",
+      "text": "Sonderkündigungsrecht bei Beitragserhöhung ohne Mehrleistung.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "zuletzt_gesehen": "2026-11-29 13:52 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "f88f01e9d45f072a21cf",
+      "slug": "2026-09-17-versicherung-update-was-sich-jetzt-fuer-dich-aendert",
+      "fassung_sha256": "b873d9154833c10f031be30d9afed0c4e245d7441b6e3148af4693cca408d5cc",
+      "text_sha256": "7f23483850d497ae4104d15b28bb46d0397a2fea4f002c0e97d5aa958f2acf12",
+      "typ": "luecke",
+      "text": "Viele Versicherer passen Beiträge zum Jahresende an.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "zuletzt_gesehen": "2026-11-29 13:52 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "luecke",
       "text": "Die aktuelle Inflationsrate von +2,8 % wird nicht genannt, obwohl sie für die empfohlene regelmäßige Prüfung der Pufferhöhe die zentrale Rechengröße darstellt.",
       "stelle": "Wie wirkt sich Inflation auf meinen Notgroschen aus? Inflation frisst Kaufkraft. Deshalb solltest du die Zielsumme regelmäßig prüfen.",
@@ -4761,6 +4849,50 @@
       "zuletzt_gesehen": "2026-11-03 10:25 UTC"
     },
     {
+      "id": "02441382ad867abc6391",
+      "slug": "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
+      "fassung_sha256": "1bb35afa9c5c9b4800ae07c6ced07df2d3da6f8c74301aa19506b33ebb57bc25",
+      "text_sha256": "8f3fba648434f60739858fc14ca23cb8dbba6107ef72c0d69b5bc83cae2e859f",
+      "typ": "luecke",
+      "text": "Die Nebenkostenvorauszahlung wird als feste Größe behandelt. Sie ist eine Prognose. Am Ende des Jahres wird abgerechnet, und die Abweichung kann in beide Richtungen gehen.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-11-29 13:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "42ccdfc1be1b43090a40",
+      "slug": "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
+      "fassung_sha256": "1bb35afa9c5c9b4800ae07c6ced07df2d3da6f8c74301aa19506b33ebb57bc25",
+      "text_sha256": "8f3fba648434f60739858fc14ca23cb8dbba6107ef72c0d69b5bc83cae2e859f",
+      "typ": "luecke",
+      "text": "Ein niedriger Startpreis mit teurem Gerät und hoher Folgegebühr ist über 24 Monate nicht günstiger als ein höherer Preis ohne Zusatzkosten; das ist ein Modellwert.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-11-29 13:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "a67440a0785b3016ff83",
+      "slug": "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
+      "fassung_sha256": "1bb35afa9c5c9b4800ae07c6ced07df2d3da6f8c74301aa19506b33ebb57bc25",
+      "text_sha256": "8f3fba648434f60739858fc14ca23cb8dbba6107ef72c0d69b5bc83cae2e859f",
+      "typ": "praezision",
+      "text": "Ein Wechsel ist heute meist in wenigen Wochen erledigt.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-11-29 13:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "c92de62eaad3f27928c1",
+      "slug": "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
+      "fassung_sha256": "1bb35afa9c5c9b4800ae07c6ced07df2d3da6f8c74301aa19506b33ebb57bc25",
+      "text_sha256": "8f3fba648434f60739858fc14ca23cb8dbba6107ef72c0d69b5bc83cae2e859f",
+      "typ": "luecke",
+      "text": "Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kannst du mit einem Monat Vorlauf aussteigen.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-11-29 13:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "praezision",
       "text": "Bei der Bewertung flexibler Kosten sollte die moderate Preisentwicklung bei Nahrungsmitteln (+0,4 %) den stark steigenden Energiekosten gegenübergestellt werden, um Sparpotenziale zu priorisieren.",
       "stelle": "Flexible Kosten bieten oft mehr Spielraum.",
@@ -5009,6 +5141,50 @@
       "zuletzt_gesehen": "2026-11-10 12:57 UTC"
     },
     {
+      "id": "1e044ca11629f6ae582e",
+      "slug": "2026-10-09-7-gewohnheiten-fuer-finanzielle-freiheit",
+      "fassung_sha256": "2347d71ea7298adbd7d99d3ab70fd5d84d7363d7ae82015b0db2eb1d08bbd6d7",
+      "text_sha256": "11d60db0143a9abdd3ce0521a631d3c643c5a4391098da679f31368bffa67fc2",
+      "typ": "luecke",
+      "text": "Die Rendite-Referenzwerte für ETFs (6-8 % p.a.) fehlen in der als Beleg angeführten Destatis-Quelle.",
+      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
+      "zuletzt_gesehen": "2026-11-29 13:46 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "c19ec1b8325fb81bbc80",
+      "slug": "2026-10-09-7-gewohnheiten-fuer-finanzielle-freiheit",
+      "fassung_sha256": "2347d71ea7298adbd7d99d3ab70fd5d84d7363d7ae82015b0db2eb1d08bbd6d7",
+      "text_sha256": "11d60db0143a9abdd3ce0521a631d3c643c5a4391098da679f31368bffa67fc2",
+      "typ": "veraltet",
+      "text": "Die aktuelle Inflationsrate liegt laut Statistisches Bundesamt bei 2,8 %, nicht bei 3,3 %.",
+      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
+      "zuletzt_gesehen": "2026-11-29 13:46 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "dfa55d97d9b577fe159f",
+      "slug": "2026-10-09-7-gewohnheiten-fuer-finanzielle-freiheit",
+      "fassung_sha256": "2347d71ea7298adbd7d99d3ab70fd5d84d7363d7ae82015b0db2eb1d08bbd6d7",
+      "text_sha256": "11d60db0143a9abdd3ce0521a631d3c643c5a4391098da679f31368bffa67fc2",
+      "typ": "veraltet",
+      "text": "Die Verbraucherpreise für Energie sind laut Destatis um 12,7 % gestiegen, nicht um 14,9 %.",
+      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
+      "zuletzt_gesehen": "2026-11-29 13:46 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "e842978458239495ff7a",
+      "slug": "2026-10-09-7-gewohnheiten-fuer-finanzielle-freiheit",
+      "fassung_sha256": "2347d71ea7298adbd7d99d3ab70fd5d84d7363d7ae82015b0db2eb1d08bbd6d7",
+      "text_sha256": "11d60db0143a9abdd3ce0521a631d3c643c5a4391098da679f31368bffa67fc2",
+      "typ": "luecke",
+      "text": "Der Referenzwert für den Notgroschen (3–6 Monatsgehälter) wird ohne Fundstelle in der Quelle genannt.",
+      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
+      "zuletzt_gesehen": "2026-11-29 13:46 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "luecke",
       "text": "Eine separate Meldung beim Netzbetreiber ist im Standardfall nicht mehr nötig.",
       "stelle": "Eine separate Meldung beim Netzbetreiber ist im Standardfall nicht mehr nötig. Voraussetzung ist, dass die Anlage innerhalb der Grenzen bleibt und der Strom unentgeltlich ins Hausnetz geht.",
@@ -5183,6 +5359,39 @@
       "fassung_sha256": "bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7",
       "text_sha256": "0399423175fb79eae576b517f4dc86f78e30835d8ea72462abe719f676d7501b",
       "zuletzt_gesehen": "2026-11-13 12:35 UTC"
+    },
+    {
+      "id": "4cd764b1692ad73a62ab",
+      "slug": "2026-10-12-stromfresser-im-haushalt-entlarven",
+      "fassung_sha256": "d0a78a727ca2bfae8db37413336919d8081777c3804ef2dd34445ab074ce1bdb",
+      "text_sha256": "8280d7532ab6a2b45430c54f2d60edbf245e2acedd170a5993585398a2c890ab",
+      "typ": "luecke",
+      "text": "Die technischen Referenzwerte für den Stand-by-Verbrauch aktueller Geräte (0,5 bis 2 Watt) sind in der angegebenen Quelle nicht enthalten.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "zuletzt_gesehen": "2026-11-29 13:47 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "65cbd6b49d9411a61efa",
+      "slug": "2026-10-12-stromfresser-im-haushalt-entlarven",
+      "fassung_sha256": "d0a78a727ca2bfae8db37413336919d8081777c3804ef2dd34445ab074ce1bdb",
+      "text_sha256": "8280d7532ab6a2b45430c54f2d60edbf245e2acedd170a5993585398a2c890ab",
+      "typ": "luecke",
+      "text": "Eine offizielle Empfehlung der Bundesnetzagentur zur Amortisationsdauer von fünf Jahren für Neukäufe ist auf der verlinkten Fachseite nicht belegt.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "zuletzt_gesehen": "2026-11-29 13:47 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "7bd31e392d1d9688e752",
+      "slug": "2026-10-12-stromfresser-im-haushalt-entlarven",
+      "fassung_sha256": "d0a78a727ca2bfae8db37413336919d8081777c3804ef2dd34445ab074ce1bdb",
+      "text_sha256": "8280d7532ab6a2b45430c54f2d60edbf245e2acedd170a5993585398a2c890ab",
+      "typ": "luecke",
+      "text": "Der als Marktfakt dargestellte Durchschnittspreis von 40 Cent/kWh für Haushalte wird auf der angegebenen Quellseite nicht aufgeführt.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "zuletzt_gesehen": "2026-11-29 13:47 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "typ": "luecke",
@@ -5591,6 +5800,39 @@
       "fassung_sha256": "66ed7c316cbe7b939230e8e79bda1f6fc9dcd44ef556c3aacf4f5c9dde9e92f7",
       "text_sha256": "9d3e7348ac4c2ca094790fba67036b4b9ed1f63ef5457597af0b1d4c8aa51b75",
       "zuletzt_gesehen": "2026-11-11 12:08 UTC"
+    },
+    {
+      "id": "1e1a5dace5fbad19fdcf",
+      "slug": "2026-10-26-gastarife-vergleichen-vor-dem-herbst",
+      "fassung_sha256": "c27d60433ac9ee2949628289d96599831f4290d12703f434cd920bf5f1882866",
+      "text_sha256": "ea89c037357c9ee874b0afde4f7d529934a25beb357904148d37883e32e14183",
+      "typ": "luecke",
+      "text": "In der Grundversorgung gilt eine eigene Kündigungsfrist von zwei Wochen.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-11-29 13:47 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "a9eaa90195f4fcc7040c",
+      "slug": "2026-10-26-gastarife-vergleichen-vor-dem-herbst",
+      "fassung_sha256": "c27d60433ac9ee2949628289d96599831f4290d12703f434cd920bf5f1882866",
+      "text_sha256": "ea89c037357c9ee874b0afde4f7d529934a25beb357904148d37883e32e14183",
+      "typ": "luecke",
+      "text": "Beim Strom ist der technische Wechsel seit dem 6. Juni 2025 an Werktagen binnen 24 Stunden möglich (Q2). Eine solche Frist nennt diese Seite für Gas nicht.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "zuletzt_gesehen": "2026-11-29 13:47 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "b99b6a98ae803ac9e431",
+      "slug": "2026-10-26-gastarife-vergleichen-vor-dem-herbst",
+      "fassung_sha256": "c27d60433ac9ee2949628289d96599831f4290d12703f434cd920bf5f1882866",
+      "text_sha256": "ea89c037357c9ee874b0afde4f7d529934a25beb357904148d37883e32e14183",
+      "typ": "praezision",
+      "text": "Ein Portal zeigt eine Auswahl, nicht den gesamten Markt.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-11-29 13:47 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "id": "05be346e82c80b2a8664",
@@ -6095,6 +6337,39 @@
       "fassung_sha256": "d88c015c6b529777b36be86e867b4003161fa4dc5eb5c6ba17827279eade94a1",
       "text_sha256": "1d237b82439ebe1268cebba41c54d677f84b994eadacc34da7441b098920260e",
       "zuletzt_gesehen": "2026-11-10 12:57 UTC"
+    },
+    {
+      "id": "2e13614d0439afbe45d7",
+      "slug": "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
+      "fassung_sha256": "e9831125d78aa87b2edd93ac6f793ed1ab6c2b1b2c475a8fd8b894ccb6cf4b09",
+      "text_sha256": "23b990565ef0bd1e650b4422e357df6e34e9e829fd7abdfe9cebe55066963ad5",
+      "typ": "luecke",
+      "text": "Ein Haus braucht immer einen gewissen Luftaustausch; hermetisches Verschließen erhöht Luftfeuchtigkeit",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "zuletzt_gesehen": "2026-11-29 13:53 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "33bbada850220b68555f",
+      "slug": "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
+      "fassung_sha256": "e9831125d78aa87b2edd93ac6f793ed1ab6c2b1b2c475a8fd8b894ccb6cf4b09",
+      "text_sha256": "23b990565ef0bd1e650b4422e357df6e34e9e829fd7abdfe9cebe55066963ad5",
+      "typ": "luecke",
+      "text": "Abdichten reduziert Schall von außen",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "zuletzt_gesehen": "2026-11-29 13:53 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "ad78f8828672acd54a15",
+      "slug": "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
+      "fassung_sha256": "e9831125d78aa87b2edd93ac6f793ed1ab6c2b1b2c475a8fd8b894ccb6cf4b09",
+      "text_sha256": "23b990565ef0bd1e650b4422e357df6e34e9e829fd7abdfe9cebe55066963ad5",
+      "typ": "luecke",
+      "text": "Schaumstoffstreifen halten nur 1‑2 Jahre",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "zuletzt_gesehen": "2026-11-29 13:53 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "typ": "luecke",
@@ -6680,6 +6955,50 @@
       "zuletzt_gesehen": "2026-11-27 14:54 UTC"
     },
     {
+      "id": "35d43e7146e4b6a23a6e",
+      "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+      "fassung_sha256": "1200e870e7c8bfa7e2658534633b0489617f3dca0c107d809a6bedabc19b2b72",
+      "text_sha256": "3245ba9e613c81866ad24a5dc36f04badb76a448f0d352818dc711505165de5e",
+      "typ": "luecke",
+      "text": "Der als Rechenbasis genutzte Zinssatz von 3,5 % für Tagesgeld ist nicht durch aktuelle Marktdaten oder Zinsstatistiken in den Fundstellen belegt.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-11-29 13:44 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "3c35128816b9d6f7bde2",
+      "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+      "fassung_sha256": "1200e870e7c8bfa7e2658534633b0489617f3dca0c107d809a6bedabc19b2b72",
+      "text_sha256": "3245ba9e613c81866ad24a5dc36f04badb76a448f0d352818dc711505165de5e",
+      "typ": "praezision",
+      "text": "Die Einstufung als 'beste Wahl' ist ein Superlativ ohne hinterlegte Vergleichsmetrik oder Marktanalyse in den Recherche-Fundstellen.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-11-29 13:44 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "a974800265fc407704a8",
+      "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+      "fassung_sha256": "1200e870e7c8bfa7e2658534633b0489617f3dca0c107d809a6bedabc19b2b72",
+      "text_sha256": "3245ba9e613c81866ad24a5dc36f04badb76a448f0d352818dc711505165de5e",
+      "typ": "luecke",
+      "text": "Die beispielhafte Inflationsrate von 2 % wird in den Fundstellen nicht durch aktuelle Daten der Bundesbank validiert.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-11-29 13:44 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "ba51d8984cf91fffd212",
+      "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+      "fassung_sha256": "1200e870e7c8bfa7e2658534633b0489617f3dca0c107d809a6bedabc19b2b72",
+      "text_sha256": "3245ba9e613c81866ad24a5dc36f04badb76a448f0d352818dc711505165de5e",
+      "typ": "luecke",
+      "text": "Die gesetzliche Einlagensicherungsgrenze von 100.000 € wird in der Recherchequelle (Bundesbank-Presseportal) nicht durch konkrete Daten oder Verweise auf das Einlagensicherungsgesetz gestützt.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-11-29 13:44 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "luecke",
       "text": "Die im 'Zins-Marktradar Q4 2026' genannten Benchmark-Daten für Tagesgeld (3,10–3,45 %) und Dispozinsen (11,5–13,8 %) werden der Bundesbank und BaFin zugeschrieben, sind jedoch in den Recherche-Fundstellen nicht belegt.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
@@ -6782,6 +7101,17 @@
       "fassung_sha256": "27ed2aeec0801dacd52877f9d71d8839ac1017ae7fb611fdb7111ab2d300c300",
       "text_sha256": "79b333730beb3b876b39dc5caebe8a1e7cbd8e595c926abcab356c89a64649b8",
       "zuletzt_gesehen": "2026-11-07 11:19 UTC"
+    },
+    {
+      "id": "30d1471b67c834cdaf78",
+      "slug": "versicherungen",
+      "fassung_sha256": "c0a13320cd1adc9d944f7fe57bf577c67759f4f28ef48812d62f3cfe1126ea50",
+      "text_sha256": "03728f79a53b2899e0e0a66f71bec6f5a97f7c3166431d4cab014fa4089f6cb7",
+      "typ": "luecke",
+      "text": "Angabe einer dreimonatigen Kündigungsfrist für die meisten Sachversicherungen (Haftpflicht, Hausrat) fehlt eine belegbare Quelle.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-11-29 13:48 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "id": "360dbd44c71db04f43e0",
@@ -7225,5 +7555,10 @@
         "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
       ]
     }
-  ]
+  ],
+  "nachlese": {
+    "zeit": "2026-11-29 13:53 UTC",
+    "ergaenzt": 30,
+    "quelle": "data/research/artikel"
+  }
 }

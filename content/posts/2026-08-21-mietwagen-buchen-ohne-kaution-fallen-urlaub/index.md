@@ -32,7 +32,7 @@ quellen:
     titel: "Referenzseite verbraucherzentrale.de"
     url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     herausgeber: "Verbraucherzentrale"
-faktencheck: 2026-10-30
+faktencheck: 2026-11-29
 ---
 
 Bei einem Mietwagen können für die Kaution andere Kartenbedingungen gelten als für die Onlinebuchung. Prüfe vor der Reise, welche Karte auf den Namen der Person am Steuer ausgestellt sein muss.
