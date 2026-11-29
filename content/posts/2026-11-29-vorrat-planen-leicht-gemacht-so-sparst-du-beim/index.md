@@ -71,7 +71,7 @@ Notiere alles, was du bald verbrauchen musst.
 Diese Bestandsaufnahme bildet die Basis, um deinen **Vorrat planen** zu können.  
 
 Gestalte deine Mahlzeiten rund um die vorhandenen Zutaten.  
-Ergänze nur das, was das Rezept verlangt.
+Ergänze nur das, was das Rezept verlangt.  
 So kaufst du nur die zwingend benötigten Tomaten.  
 
 Schiebe angebrochene Packungen nach vorn.  
@@ -84,8 +84,9 @@ Achte auf Verbrauchs‑ und Mindesthaltbarkeitsdatum.
 
 Blicke auf die Tage bis zum nächsten Einkauf und zähle, wie viele Mahlzeiten du zu Hause zubereitest.  
 Gäste, Schichtdienst oder Reisen verändern den Bedarf sofort.  
+Reserviere keinen Platz für riesige Mengen ohne festen Plan.  
 
-Reserviere keinen Platz für riesige Mengen ohne festen Plan. Vergleiche eine gewöhnliche Woche mit einer stressigen Ausnahmephase.
+Vergleiche eine gewöhnliche Woche mit einer stressigen Ausnahmephase.  
 So findest du dauerhaft deinen idealen **Einkauf Rhythmus**.  
 
 | Frage | Was sie für den Einkauf bedeutet |
@@ -96,24 +97,33 @@ So findest du dauerhaft deinen idealen **Einkauf Rhythmus**.
 
 ## Wann wird der Mengenrabatt zur Kostenfalle?
 
-In dieser **Modellrechnung** gehen wir von einem Zeitraum von vier Wochen aus und benötigen insgesamt 40 Portionen. Einzelne Portionen kosten laut diesem **Rechenbeispiel** 1 € pro Stück. Die Großpackung senkt den Preis in dieser **Annahme** auf 0,90 € pro Portion.
+In dieser **Modellrechnung** gehen wir von einem Zeitraum von vier Wochen aus und benötigen insgesamt 40 Portionen.  
+Einzelne Portionen kosten laut diesem **Rechenbeispiel** 1 € pro Stück.  
+Die Großpackung senkt den Preis in dieser **Annahme** auf 0,90 € pro Portion.  
+
 Verbrauchst du alles, zahlst du laut **Modellrechnung** 36 € statt 40 € und sparst laut **Rechenbeispiel** 4 € im Monat.  
+Damit sparst du im Monat vier Euro.  
+Die Ersparnis entsteht nur, wenn du jede Portion nutzt.  
 
-Landen jedoch vier Portionen im Müll, ist der finanzielle Vorteil hinfällig. Die Kosten für 36 einzelne Stücke lägen in dieser **Annahme** ebenfalls bei 36 €.
-Damit verlierst du die gesamte Ersparnis.  
+Landen jedoch vier Portionen im Müll, ist der finanzielle Vorteil hinfällig.  
+Die Kosten für 36 einzelne Stücke lägen in dieser **Annahme** ebenfalls bei 36 €.  
 
-Nur haltbare **Lebensmittel Vorrat**, die du wirklich isst, sichern deinen Vorteil. Notiere, was du am Ende der Woche entsorgst.
+Nur haltbare **Lebensmittel Vorrat**, die du wirklich isst, sichern deinen Vorteil.  
+Notiere, was du am Ende der Woche entsorgst.  
 So erkennst du, ob der Rabatt sinnvoll war.  
 
 ## Wie gelingt der Test für den nächsten Einkauf?
 
-Wähle ein Produkt, das du häufig nutzt. Notiere den aktuellen Bestand und den gezahlten Preis.
+Wähle ein Produkt, das du häufig nutzt.  
+Notiere den aktuellen Bestand und den gezahlten Preis.  
 So prüfst du deine Strategie zum **Vorrat planen** und kontrollierst die Kosten.  
 
-Beim nächsten Einkauf vergleichst du den tatsächlichen Verbrauch mit deiner Vorhersage. Passt die große Packung zu deinem Alltag?
+Beim nächsten Einkauf vergleichst du den tatsächlichen Verbrauch mit deiner Vorhersage.  
+Passt die große Packung zu deinem Alltag?  
 **Vorrat planen leicht gemacht** bedeutet, den Überblick zu behalten.  
 
-Passe deinen Plan an bevorstehende Termine oder Reisen an. Kaufe frische Lebensmittel nur für die verbleibenden Tage bis zur Abfahrt.
+Passe deinen Plan an bevorstehende Termine oder Reisen an.  
+Kaufe frische Lebensmittel nur für die verbleibenden Tage bis zur Abfahrt.  
 Ein Vorrat, der zu deinem Kalender passt, schont deine Nerven und dein Konto.  
 
 ## So gehst du vor
@@ -130,28 +140,32 @@ Ein Vorrat, der zu deinem Kalender passt, schont deine Nerven und dein Konto.
 
 ## Fazit: Vorrat planen – Wann lohnt sich ein größerer Einkauf
 
-Der Hebel bei **Vorrat planen: Wann lohnt sich ein größerer Einkauf?** liegt im Nachrechnen. Kleine Anpassungen im Konsumverhalten und regelmäßige Vertragsprüfungen summieren sich über das Jahr zu beachtlichen Ersparnissen.
-Prüfe deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – fünf Minuten reichen.  
+Der Hebel bei **Vorrat planen: Wann lohnt sich ein größerer Einkauf?** liegt im Nachrechnen.  
+Kleine Anpassungen im Konsumverhalten und regelmäßige Vertragsprüfungen summieren sich über das Jahr zu beachtlichen Ersparnissen.  
+Prüfe deine aktuellen Konditionen, halte den Unterschied schriftlich fest.  
+
+Wiederhole den Check jährlich – 5 Minuten reichen.  
+So behältst du die Kontrolle über deine Ausgaben.  
 
 ## Häufige Fragen
 
 ### Wie starte ich am besten mit dem Sparen im Alltag?
 
 Der erste Schritt ist eine lückenlose Übersicht deiner Ausgaben.
+Erstelle eine Aufstellung deiner monatlichen Kosten.
 Führe für mindestens zwei bis drei Monate ein Haushaltsbuch, um versteckte Kostenfresser wie Abos, tägliche Snacks und unnötige Verträge sofort zu entlarven.
 
 ### Wie viel Geld sollte ich als Notgroschen aufbauen?
 
 Als eiserne Reserve gelten 3 bis 6 Monatsausgaben.
-Dieses Geld gehört auf ein gut verzinstes, täglich verfügbares Tagesgeldkonto, um bei unvorhergesehenen Notfällen sofort handlungsfähig zu sein.
+Lege das Geld auf ein gut verzinstes, täglich verfügbares Tagesgeldkonto.
+So bist du bei unvorhergesehenen Notfällen sofort handlungsfähig.
 
 ### Sollte ich Verträge wie Strom und Internet wirklich jährlich prüfen?
 
 Ja, absolut!
 Treue zahlt sich bei Dienstleistern selten aus – Neukunden erhalten Rabatte und Wechselboni, während Bestandskunden oft zu viel zahlen.
 Ein jährlicher Vergleich sichert dir dauerhaft die besten Preise.
-
----
 
 👉 **Sparend zuerst vergleichen:** [**→ Jetzt Fixkosten auf CHECK24 prüfen**](/go/allgemein/)
 

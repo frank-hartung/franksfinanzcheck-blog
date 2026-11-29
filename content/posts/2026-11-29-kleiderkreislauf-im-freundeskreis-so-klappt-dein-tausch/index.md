@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 77337266f166ddf1ad2fdfd44fb3a27c044c7bf0dc11f4b853de79756ea825aa
+    sha256: 1f32680e21d4e561b72383067557ef469be911d7cf5aead72e351fb19a964b22
     geprueft_am: 2026-11-29
 faktenfrische_aliases:
   - "2026-11-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch"
@@ -65,12 +65,10 @@ Die Produktion neuer Textilien belastet die Umwelt massiv.
 
 **Modellrechnung**:  
 Annahme: Du kaufst im Jahr 12 Stück Kleidung zu je 50 €.  
-Rechnung: 12 × 50 € = 600 € Jahresbudget laut dieser Modellrechnung.  
-Tausch: 6 Stück ersetzt du durch einen Kleiderkreislauf im Freundeskreis.  
+Rechnung: 12 × 50 € = 600 € Jahresbudget laut dieser Modellrechnung. Tausch: 6 Stück ersetzt du durch einen Kleiderkreislauf im Freundeskreis.
 Ersparnis: 6 × 50 € = 300 € (50 % des Budgets) gemäß dieser Beispielrechnung.  
 
-Diese Beispielrechnung verdeutlicht dein finanzielles Potenzial.  
-Ein regelmäßiger Kleidertausch halbiert deine Kosten für Kleidung fast mühelos.
+Diese Beispielrechnung verdeutlicht dein finanzielles Potenzial. Ein regelmäßiger Kleidertausch halbiert deine Kosten für Kleidung fast mühelos.
 Du gewinnst Qualität, ohne einen Cent extra auszugeben.  
 
 ### Ökologische Bilanz im Überblick

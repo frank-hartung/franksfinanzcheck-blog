@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 28697b3d4b24ecf0369a33d910bb29b9aa5aa2e8fc610018aea817aa73c987d3
+    sha256: 62efef468d5eb9f77c9534b178e5d0c4ac55e6895d049b6fb4a781e1840ab919
     geprueft_am: 2026-11-29
 faktenfrische_aliases:
   - "2026-11-20-heizperiode-beginn-2026-warum-der-gas-check-im-oktober"

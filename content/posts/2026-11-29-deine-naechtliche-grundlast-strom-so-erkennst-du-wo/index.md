@@ -30,7 +30,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 84b3eca9ce17a04bcf16892a7f4913961879f1df2050c21bf57e730692f1346c
+    sha256: ddb0d48b4de3b1d5e89a42bbcaf75eea94da641bfd1310d01e948d01efb0943c
     geprueft_am: 2026-11-29
 faktencheck: 2026-11-12
 kurzantwort: "Deine nächtliche Grundlast zeigt am Zähler genau, welche Geräte auch im Schlaf Strom ziehen. Wer den Stand abends und morgens an mehreren Tagen vergleicht, findet teure Dauerläufer und senkt seine laufenden Kosten ohne Verzicht."

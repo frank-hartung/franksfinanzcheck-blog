@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 3818f76e348cd0e226001bf1174b7f4b0bd9a0e6212164856b40d305ebf0a35b
+    sha256: e5a1c77caa560078b6f586bca434144b381d0240a49b9e0a5af657fe27d274e2
     geprueft_am: 2026-11-29
 faktenfrische_aliases:
   - "2026-11-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026"
@@ -170,8 +170,7 @@ Bei Diebstahl haftest du oft nur bis zu 50 EUR; das ist ein Modellwert.
 ---
 
 **Faustregel:**
-Liegen deine voraussichtlichen Ausgaben im Ausland über 300 EUR pro Monat? –  
-Dann lohnt sich die **Kreditkarte ohne Fremdwährungsgebühr** deutlich mehr als eine niedrige Jahresgebühr; das ist ein Modellwert.
+Liegen deine voraussichtlichen Ausgaben im Ausland über 300 EUR pro Monat? Dann lohnt sich die **Kreditkarte ohne Fremdwährungsgebühr** deutlich mehr als eine niedrige Jahresgebühr; das ist ein Modellwert.
 
 ---
 
