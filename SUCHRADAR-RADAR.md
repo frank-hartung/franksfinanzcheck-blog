@@ -1,6 +1,6 @@
 # SUCHRADAR – Status
 
-> Stand: 2026-11-28 16:41:38 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
+> Stand: 2026-11-29 16:43:32 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
 > Schlüssellos · 0 € · Anleitung: `docs/ANLEITUNG-SUCHRADAR.md`
 
 ## Lauf
@@ -8,23 +8,23 @@
 | Kennzahl | Wert |
 |---|---|
 | Anfragen geplant | 25 |
-| Erfolgreich | 22 |
+| Erfolgreich | 23 |
 | Aus dem Zwischenspeicher | 0 |
-| Fehlgeschlagen | 3 |
+| Fehlgeschlagen | 2 |
 | Übersprungen (Budget) | 0 |
-| Treffer gesamt | 157 |
-| Davon organisch | 0 |
-| Eigene Treffer | 0 von 22 Anfragen |
+| Treffer gesamt | 167 |
+| Davon organisch | 10 |
+| Eigene Treffer | 0 von 23 Anfragen |
 
 ## Datenqualität
 
 | Kennzahl | Wert |
 |---|---|
-| Anfragen mit echtem Suchindex | 0 von 22 |
+| Anfragen mit echtem Suchindex | 1 von 23 |
 | Anfragen nur mit Wissens-Rückfall | 22 |
-| Organische Treffer | 0 von 157 |
-| Rückfall-Anteil | 100 % |
-| Aussagekraft | keine |
+| Organische Treffer | 10 von 167 |
+| Rückfall-Anteil | 94 % |
+| Aussagekraft | eingeschraenkt |
 
 _Nur organische Treffer gehen in Rang und Wettbewerb ein. Der Wikipedia-Rückfall verhindert leere Läufe, ist aber kein Ranking._
 
@@ -32,6 +32,7 @@ _Nur organische Treffer gehen in Rang und Wettbewerb ein. Der Wikipedia-Rückfal
 
 | Anbieter | Abrufe | Limit |
 |---|---|---|
+| searxng | 1 | 400 |
 | wikipedia | 22 | 300 |
 
 ## Eigene Sichtbarkeit
@@ -40,7 +41,18 @@ _Kein eigener Treffer in den gemessenen Anfragen._
 
 ## Wettbewerb
 
-_Keine Treffer ausgewertet._
+| Domäne | Treffer | Top 3 | Ø Rang | Bester Rang |
+|---|---|---|---|---|
+| ing.de | 1 | 1 | 1.0 | 1 |
+| bank99.at | 1 | 1 | 2.0 | 2 |
+| lexware.de | 1 | 1 | 3.0 | 3 |
+| sparkasse.de | 1 | 0 | 4.0 | 4 |
+| peaks.com | 1 | 0 | 5.0 | 5 |
+| fonio.ai | 1 | 0 | 6.0 | 6 |
+| meetadam.io | 1 | 0 | 7.0 | 7 |
+| ndr.de | 1 | 0 | 8.0 | 8 |
+| chase.de | 1 | 0 | 9.0 | 9 |
+| verivox.de | 1 | 0 | 10.0 | 10 |
 
 ## Störungen
 
@@ -48,7 +60,6 @@ _Keine Treffer ausgewertet._
 |---|---|
 | franksfinanzcheck.de | Kein Anbieter lieferte Treffer für 'franksfinanzcheck.de': searxng: SearXNG: keine Instanz lieferte Treffer – https://paulgo.io: keine Treffer / https://priv.au: keine Treffer / ht |
 | Gaskosten senken | Kein Anbieter lieferte Treffer für 'Gaskosten senken': searxng: SearXNG: keine Instanz lieferte Treffer – https://paulgo.io: keine Treffer / https://priv.au: keine Treffer / https: |
-| Zinshopping Zinseszins | Kein Anbieter lieferte Treffer für 'Zinshopping Zinseszins': searxng: SearXNG: keine Instanz lieferte Treffer – https://paulgo.io: keine Treffer / https://priv.au: keine Treffer /  |
 
 ## Einordnung
 

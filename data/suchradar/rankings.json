@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T16:41:38.515366+02:00",
+ "stand": "2026-11-29T16:43:32.864363+02:00",
  "rankings": [
   {
    "anfrage": "5G Router",
@@ -32,6 +32,16 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Absicherung",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "DSL Anbieter Vergleich",
    "eigener_rang": 0,
    "vorher": 0,
@@ -48,7 +58,7 @@
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "wikipedia",
+   "quelle": "searxng",
    "sichtbar": false
   },
   {
