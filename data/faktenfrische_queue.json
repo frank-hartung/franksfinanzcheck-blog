@@ -7267,9 +7267,9 @@
       "faellig": true,
       "frist": null,
       "geo": 67,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "faellig"
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-11-27-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
@@ -7302,9 +7302,9 @@
       "faellig": true,
       "frist": null,
       "geo": 67,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "faellig"
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-11-27-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
