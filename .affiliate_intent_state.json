@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28 12:37:40 UTC",
+ "generated_at": "2026-11-29 12:52:03 UTC",
  "exit_code": 0,
  "modus": "FIX",
  "checked_articles": 155,
@@ -54,7 +54,7 @@
   {
    "code": "IW2",
    "slug": "2026-11-23-photovoltaik-lohnt-sich-eine-solaranlage-2026",
-   "line": 10,
+   "line": 8,
    "route": "allgemein",
    "slot": "top",
    "owner": "human",
@@ -65,7 +65,7 @@
   {
    "code": "IW2",
    "slug": "2026-11-23-photovoltaik-lohnt-sich-eine-solaranlage-2026",
-   "line": 89,
+   "line": 85,
    "route": "allgemein",
    "slot": "mid",
    "owner": "human",
@@ -76,7 +76,7 @@
   {
    "code": "IW2",
    "slug": "2026-11-23-photovoltaik-lohnt-sich-eine-solaranlage-2026",
-   "line": 128,
+   "line": 117,
    "route": "allgemein",
    "slot": "end",
    "owner": "human",
@@ -120,7 +120,7 @@
   {
    "code": "IW2",
    "slug": "2026-11-27-festgeld-vs-tagesgeld-wo-gibt-es-die-besten-zinsen",
-   "line": 111,
+   "line": 118,
    "route": "allgemein",
    "slot": "end",
    "owner": "human",
@@ -130,7 +130,7 @@
   },
   {
    "code": "IW2",
-   "slug": "2026-11-27-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "slug": "2026-11-28-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
    "line": 14,
    "route": "reisen",
    "slot": "top",
