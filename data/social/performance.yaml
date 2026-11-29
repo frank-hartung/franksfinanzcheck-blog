@@ -1,25 +1,18 @@
 version: 1
-generated_at: '2026-11-28T12:54:28.325101+00:00'
+generated_at: '2026-11-29T13:15:43.962873+00:00'
 window_days: 60
 min_samples: 3
 channels:
   mastodon:
-    samples: 3
+    samples: 1
     angles:
-      takeaway:
-        score: 1.0
-        samples: 1
       nutzen:
         score: 1.0
-        samples: 2
-    pillars:
-      frugalismus:
-        score: 1.0
         samples: 1
-        cooldown_factor: 1.0
+    pillars:
       strom-sparen:
         score: 1.0
-        samples: 2
+        samples: 1
         cooldown_factor: 1.0
     has_signal: false
     top: []
