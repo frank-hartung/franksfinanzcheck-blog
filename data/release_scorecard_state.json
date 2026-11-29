@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T12:58:26Z",
+  "generated_at": "2026-11-29T13:45:42Z",
   "modus": "kandidaten",
-  "commit": "a304f5b485bacad895a91074e3fe346fc85f99db",
+  "commit": "ef5df6158929e8328ba3a4b9d1f5cd25fc633b5a",
   "kapazitaet": {
     "stichtag": "2026-11-29",
     "basis": "2026-11-29",
@@ -702,7 +702,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "c2b196466b1303201f57342da68377f16a7a049e1aa7584e5d41ace7fd23e481",
+      "sha256": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -716,7 +716,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
