@@ -457,3 +457,6 @@
 {"ts": "2026-11-29T14:41:06Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
 {"ts": "2026-11-29T14:41:06Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
 {"ts": "2026-11-29T14:41:06Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 9}
+{"ts": "2026-11-29T18:00:15Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
+{"ts": "2026-11-29T18:00:15Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-11-29T18:00:15Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 9}
