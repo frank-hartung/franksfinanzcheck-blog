@@ -1,73 +1,36 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T13:45:42Z",
-  "modus": "kandidaten",
-  "commit": "ef5df6158929e8328ba3a4b9d1f5cd25fc633b5a",
+  "generated_at": "2026-11-29T14:09:42Z",
+  "modus": "live",
+  "commit": "f6a4922b1e29b0a3474af0a269e5ca592fd3ca50",
   "kapazitaet": {
     "stichtag": "2026-11-29",
     "basis": "2026-11-29",
     "projiziert": false,
     "artikel": 154,
-    "faellig": 20,
-    "ueberfaellig": 4,
-    "ueberfaellig_max_tage": 2,
+    "faellig": 11,
+    "ueberfaellig": 0,
+    "ueberfaellig_max_tage": 0,
     "naechste_frist": {
       "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
       "frist": "2026-12-01",
       "restlaufzeit": 2
     },
-    "budget": 20,
+    "budget": 11,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 20.0,
+    "kapazitaet_je_tag": 11.0,
     "bedarf_je_tag": 3.678,
     "bedarf_je_woche": 25.7,
-    "deckung_prozent": 543.8,
+    "deckung_prozent": 299.1,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 4,
+    "verletzungen_alt": 0,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
-    "verletzungen": [
-      {
-        "slug": "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
-        "titel": "Der erste eigene Haushalt: Fixkosten von Anfang an ordnen",
-        "frist": "2026-11-27",
-        "tag": "2026-11-29",
-        "tage_zu_spaet": 2,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-09-7-gewohnheiten-fuer-finanzielle-freiheit",
-        "titel": "7 Gewohnheiten für finanzielle Freiheit",
-        "frist": "2026-11-27",
-        "tag": "2026-11-29",
-        "tage_zu_spaet": 2,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-12-stromfresser-im-haushalt-entlarven",
-        "titel": "Stromfresser im Haushalt entlarven",
-        "frist": "2026-11-27",
-        "tag": "2026-11-29",
-        "tage_zu_spaet": 2,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-26-gastarife-vergleichen-vor-dem-herbst",
-        "titel": "Gastarife vergleichen: Kosten, Fristen und Verbrauch prüfen",
-        "frist": "2026-11-28",
-        "tag": "2026-11-29",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      }
-    ],
+    "verletzungen": [],
     "offen_im_horizont": 154,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
@@ -81,13 +44,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 4
+      "rueckstand_verletzungen": 0
     },
     "sockel": 10,
-    "empfohlenes_budget": 20,
+    "empfohlenes_budget": 11,
     "empfehlung_erreicht": true,
     "hartes_limit": 21,
-    "spitze_geprueft": 54
+    "spitze_geprueft": 55
   },
   "ursachen": [
     {
@@ -108,6 +71,7 @@
         "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden",
         "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause",
         "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
+        "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
         "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
         "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich",
@@ -131,6 +95,7 @@
         "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
         "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
         "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+        "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
         "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
         "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
         "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung",
@@ -148,9 +113,10 @@
         "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
         "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
         "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
-        "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang"
+        "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
+        "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen"
       ],
-      "anzahl": 52
+      "anzahl": 55
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -159,7 +125,6 @@
       "entscheidung": "auto",
       "quelle": "scripts/check_length.py (Status unter-/ueber-optimum)",
       "artikel": [
-        "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
         "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
         "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich",
@@ -167,21 +132,7 @@
         "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
         "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen"
       ],
-      "anzahl": 7
-    },
-    {
-      "check": "F1-faktenfrische",
-      "dimension": "faktenalter",
-      "wirkung": "blockiert",
-      "entscheidung": "auto",
-      "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
-      "artikel": [
-        "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
-        "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
-        "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
-        "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen"
-      ],
-      "anzahl": 4
+      "anzahl": 6
     },
     {
       "check": "T1-zeichenlaenge",
@@ -207,10 +158,10 @@
     }
   ],
   "befundlage": {
-    "offen": 298,
-    "seiten": 84,
-    "live_befunde": 174,
-    "live_seiten": 52,
+    "offen": 328,
+    "seiten": 93,
+    "live_befunde": 185,
+    "live_seiten": 55,
     "ueberholt": 264,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
@@ -229,6 +180,7 @@
       "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden": 5,
       "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause": 2,
       "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": 5,
+      "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": 4,
       "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": 3,
       "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 5,
       "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": 1,
@@ -252,6 +204,7 @@
       "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": 5,
       "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss": 3,
       "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": 3,
+      "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": 4,
       "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": 3,
       "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": 3,
       "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": 2,
@@ -269,7 +222,8 @@
       "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": 3,
       "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen": 3,
       "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 4,
-      "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5
+      "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
+      "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3
     }
   },
   "tool_fehler": {},
@@ -429,28 +383,22 @@
       "checks": []
     },
     "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit": {
-      "sha256": "e71ab8bbcb09cfeaa490f1b6b388930c735470fe78ec09a73d5bf3a89432755c",
-      "urteil": "blockiert",
+      "sha256": "1bd7b80ea26a74e3139514a8bf1ddf2699b756fc69c644237a6025e90a7d1e1f",
+      "urteil": "warnung",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "warnung",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-11-29",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2026-12-29",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
-        {
-          "check": "F1-faktenfrische",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
-        },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
@@ -671,7 +619,7 @@
       ]
     },
     "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": {
-      "sha256": "8ed03120fad5eb8fe01817649eca8831ba146f677850150bcd0be96c40dfd6b6",
+      "sha256": "898441f97fd6ccf6afe7794effba7b6bdf389bfd74be0c613bd00ee92ebb56ac",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -684,14 +632,14 @@
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-11-29",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2026-12-29",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
-          "check": "F1-faktenfrische",
+          "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "7bcf175b7cea3864945f (luecke): Angaben zur Selbstbeteiligung von 900 € bis 1.500 € sind nicht durch die Quelle gestützt.; 86eddc83fca5e493c162 (luecke): Die Aussage, dass die Kaution 3 bis 21 Werktage blockiert bleibt, ist nicht belegt.; d5fb8c9586bba14c7d5c (luecke): Preisangaben für Zusatzfahrer (8 €–15 € pro Tag) fehlen einer fundierten Quelle.; dc6c6317742d5982ffa4 (luecke): Keine Quelle beleg"
         },
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -716,7 +664,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1566,7 +1514,7 @@
       "checks": []
     },
     "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": {
-      "sha256": "01f1dba45abfdf002d7e3b91f8a212b9947d421f16191c9f550c1547470e253f",
+      "sha256": "1a63adbdf8f00b5629bccb0ee95bce4e6c97ee31757743b2e4ba11d595c668a4",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1577,16 +1525,16 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-11-27",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-01-13",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
-          "check": "F1-faktenfrische",
+          "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "02441382ad867abc6391 (luecke): Die Nebenkostenvorauszahlung wird als feste Größe behandelt. Sie ist eine Prognose. Am Ende des Jahres wird abgerechnet, und die Abweichung kann in beide Richtungen gehen.; 42ccdfc1be1b43090a40 (luecke): Ein niedriger Startpreis mit teurem Gerät und hoher Folgegebühr ist über 24 Monate nicht günstiger als ein höherer Preis ohne Zusatzkosten; das ist ein Modellwert.; "
         }
       ]
     },
@@ -2198,7 +2146,7 @@
       ]
     },
     "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": {
-      "sha256": "1facb33a80874f8efcf9029cfc9e8d47a012e4df43d5fb65c4f19ee1326215ed",
+      "sha256": "d588a6464edeb2994b7867fd227e9c977561164b84be547d2ae8330621026dc2",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2211,14 +2159,14 @@
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-11-29",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2026-12-29",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
-          "check": "F1-faktenfrische",
+          "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "2e13614d0439afbe45d7 (luecke): Ein Haus braucht immer einen gewissen Luftaustausch; hermetisches Verschließen erhöht Luftfeuchtigkeit; 33bbada850220b68555f (luecke): Abdichten reduziert Schall von außen; ad78f8828672acd54a15 (luecke): Schaumstoffstreifen halten nur 1‑2 Jahre"
         }
       ]
     },
