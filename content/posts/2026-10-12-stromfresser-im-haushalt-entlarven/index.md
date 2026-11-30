@@ -31,7 +31,7 @@ quellen:
     url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     herausgeber: "Bundesnetzagentur"
     datum: "2024-01-01"
-faktencheck: 2026-10-13
+faktencheck: 2026-11-29
 affiliate_exempt: true
 affiliate_exempt_reason: "Das Messen des Geräteverbrauchs ist unabhängig vom Stromanbieter."
 ---

@@ -1,18 +1,20 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-11-26 02:44 UTC  
-**Stufe:** P1  
-**Befund:** Am letzten Publikationstag (Mittwoch, 2026-11-25) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 5 von Gates gehalten (ältester 10 Tage: faktenfrische: 4232b77745f1559839a5 (luecke): Der Referenzwert für den Strompreis (0,35 €/kWh) wird als Rechenbasis genutzt, findet sich aber nicht in der Fachquelle der Bundesn…)
+**Stand:** 2026-11-30 01:52 UTC  
+**Stufe:** WARTEND  
+**Befund:** Publikationstag, bisher 0 Artikel – Fallback-Slots (14:10 / 17:40 UTC) laufen noch. Kein Alarm. – Bestand: 1 förderfähig in der Re-Queue, 6 von Gates gehalten (ältester 14 Tage: faktenfrische: 30d4af7eef58e74bd3b6 (luecke): 20 % des Einkommens für Sparen/Vorsorge; 676ef4593c35f53c18f1 (luecke): Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf; 7fe…)
 
 | Kennzahl | Wert |
 |---|---|
-| Heute | 2026-11-26 (Donnerstag) |
-| Publikationstag heute | nein |
-| Artikel letzter Publikationstag (2026-11-25) | 0 |
-| Letzter Artikel überhaupt | 2026-11-23 (3 Tage her) |
+| Heute | 2026-11-30 (Montag) |
+| Publikationstag heute | ja |
+| Artikel letzter Publikationstag (2026-11-30) | 0 |
+| Letzter Artikel überhaupt | 2026-11-23 (7 Tage her) |
 | Live-Artikel gesamt | 92 |
-| Förderfähig in der Re-Queue | 0 |
-| Von Gates gehalten (braucht Korrektur) | 5 |
+| Förderfähig in der Re-Queue | 1 |
+| Von Gates gehalten (braucht Korrektur) | 6 |
 | Mindestziel/Tag | 2 |
 
 _Wird bei jedem Lauf aktualisiert (auch bei Leerlauf) – diese Datei kann nicht einfrieren._
+
+**Zusatzbefund:** Die Content-Engine hat heute gar keinen Lauf abgeschlossen.

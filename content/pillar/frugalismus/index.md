@@ -227,7 +227,7 @@ Nicht jeder Haushalt benötigt dieselbe Reserve. Die folgende Matrix ordnet die 
       <input type="checkbox" id="chk-fr-6" class="ff-audit-item__checkbox">
       <label for="chk-fr-6" class="ff-audit-item__content">
         <strong>6. 30-Tage-Regel für Spontankäufe aktivieren</strong>
-        Alle ungeplanten Konsumwünsche über 50 € auf eine Liste setzen und 30 Tage warten – 70 % erledigen sich von selbst. </label>
+        Alle ungeplanten Konsumwünsche über 50 € auf eine Liste setzen und 30 Tage warten – 70 % erledigen sich von selbst. </label>  
     </li>
     <li class="ff-audit-item">
       <input type="checkbox" id="chk-fr-7" class="ff-audit-item__checkbox">

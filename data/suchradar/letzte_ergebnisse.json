@@ -1,25 +1,25 @@
 {
- "zeitstempel": "2026-11-25T18:16:39.242483+02:00",
+ "zeitstempel": "2026-11-29T16:43:32.864363+02:00",
  "eigene_domaene": "franksfinanzcheck.de",
  "anfragen_geplant": 25,
  "zaehlung": {
-  "ok": 20,
+  "ok": 23,
   "cache": 0,
-  "fehler": 5,
+  "fehler": 2,
   "uebersprungen": 0
  },
- "treffer_gesamt": 135,
+ "treffer_gesamt": 167,
  "treffer_organisch": 10,
  "datenqualitaet": {
-  "anfragen_erfolgreich": 20,
+  "anfragen_erfolgreich": 23,
   "anfragen_organisch": 1,
-  "anfragen_rueckfall": 19,
-  "treffer_gesamt": 135,
+  "anfragen_rueckfall": 22,
+  "treffer_gesamt": 167,
   "treffer_organisch": 10,
-  "treffer_rueckfall": 125,
-  "rueckfall_anteil": 0.926,
+  "treffer_rueckfall": 157,
+  "rueckfall_anteil": 0.94,
   "anbieter": {
-   "wikipedia": 19,
+   "wikipedia": 22,
    "searxng": 1
   },
   "aussagekraft": "eingeschraenkt"
@@ -32,21 +32,49 @@
   {
    "anfrage": "Gaskosten senken",
    "fehler": "Kein Anbieter lieferte Treffer für 'Gaskosten senken': searxng: SearXNG: keine Instanz lieferte Treffer – https://paulgo.io: keine Treffer | https://priv.au: keine Treffer | https://opnxng.com: keine Treffer | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Treffer (Blockade oder  Markup-Änderung?) | mojeek: Mojeek: robots.txt verbietet /search | wikipedia: keine Treffer"
-  },
-  {
-   "anfrage": "Zinsen vergleichen",
-   "fehler": "Kein Anbieter lieferte Treffer für 'Zinsen vergleichen': searxng: SearXNG: keine Instanz lieferte Treffer – https://paulgo.io: keine Treffer | https://priv.au: keine Treffer | https://opnxng.com: keine Treffer | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Treffer (Blockade oder  Markup-Änderung?) | mojeek: Mojeek: robots.txt verbietet /search | wikipedia: keine Treffer"
-  },
-  {
-   "anfrage": "Zinshopping Zinseszins",
-   "fehler": "Kein Anbieter lieferte Treffer für 'Zinshopping Zinseszins': searxng: SearXNG: keine Instanz lieferte Treffer – https://paulgo.io: keine Treffer | https://priv.au: keine Treffer | https://opnxng.com: keine Treffer | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Treffer (Blockade oder  Markup-Änderung?) | mojeek: Mojeek: robots.txt verbietet /search | wikipedia: keine Treffer"
-  },
-  {
-   "anfrage": "Zugluft stoppen",
-   "fehler": "Kein Anbieter lieferte Treffer für 'Zugluft stoppen': searxng: SearXNG: keine Instanz lieferte Treffer – https://paulgo.io: keine Treffer | https://priv.au: keine Treffer | https://opnxng.com: keine Treffer | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Treffer (Blockade oder  Markup-Änderung?) | mojeek: Mojeek: robots.txt verbietet /search | wikipedia: keine Treffer"
   }
  ],
  "rang": [
+  {
+   "anfrage": "5G Router",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Abdeckung Wohnung",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Abschlag zu niedrig",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Absicherung",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
   {
    "anfrage": "DSL Anbieter Vergleich",
    "eigener_rang": 0,
@@ -148,17 +176,7 @@
    "sichtbar": false
   },
   {
-   "anfrage": "Zahnzusatzversicherung",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Zahnzusatzversicherung ohne Wartezeit",
+   "anfrage": "Zugluft stoppen",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -261,7 +279,7 @@
     ]
    },
    {
-    "domaene": "lexware.de",
+    "domaene": "bank99.at",
     "treffer": 1,
     "top3": 1,
     "bester_rang": 2,
@@ -271,7 +289,7 @@
     ]
    },
    {
-    "domaene": "bank99.at",
+    "domaene": "lexware.de",
     "treffer": 1,
     "top3": 1,
     "bester_rang": 3,
@@ -301,7 +319,7 @@
     ]
    },
    {
-    "domaene": "meetadam.io",
+    "domaene": "fonio.ai",
     "treffer": 1,
     "top3": 0,
     "bester_rang": 6,
@@ -311,7 +329,7 @@
     ]
    },
    {
-    "domaene": "fonio.ai",
+    "domaene": "meetadam.io",
     "treffer": 1,
     "top3": 0,
     "bester_rang": 7,
@@ -321,7 +339,7 @@
     ]
    },
    {
-    "domaene": "fixkostensenker.com",
+    "domaene": "ndr.de",
     "treffer": 1,
     "top3": 0,
     "bester_rang": 8,
@@ -331,7 +349,7 @@
     ]
    },
    {
-    "domaene": "ndr.de",
+    "domaene": "chase.de",
     "treffer": 1,
     "top3": 0,
     "bester_rang": 9,
@@ -356,6 +374,6 @@
  },
  "quota": {
   "searxng": 1,
-  "wikipedia": 19
+  "wikipedia": 22
  }
 }

@@ -1,5 +1,5 @@
-generated_at: '2026-11-25T13:29:16Z'
-day: '2026-11-25'
+generated_at: '2026-11-29T12:34:30Z'
+day: '2026-11-29'
 mode: deterministic
 teams:
   trending:
@@ -253,61 +253,60 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'Campingurlaub 2026: So hältst du die Kosten im Rahmen'
+  - topic: Günstige Reisezeitpunkte für den Urlaub
     pillar: mietwagen
     signal: niche_hook
-    source: 'topics:Campingurlaub 2026: So hältst du die Kosten im Rahmen'
+    source: topics:Günstige Reisezeitpunkte für den Urlaub
     score: 0.55
     keywords:
-    - Camping
-    - Urlaub sparen
-    - Campingplatz
-  - topic: 'Grundlast messen: Wo dein Strom nachts hingeht'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Grundlast messen: Wo dein Strom nachts hingeht'
-    score: 0.55
-    keywords:
-    - Grundlast Strom
-    - Stromverbrauch nachts
-    - Zähler beobachten
-  - topic: Günstige Angebote für Internet und TV
+    - Reise
+    - Urlaub
+    - SparTipps
+  - topic: Internet-Tarife im Vergleich
     pillar: internet-dsl
     signal: niche_hook
-    source: topics:Günstige Angebote für Internet und TV
+    source: topics:Internet-Tarife im Vergleich
     score: 0.55
     keywords:
     - Internet
-    - TV
-    - Günstig
-  - topic: 'Private Unfallversicherung: Für wen sie sich wirklich lohnt'
+    - Tarif
+    - Vergleich
+  - topic: 'Konto eröffnen ohne Schufa: Was sind die Möglichkeiten?'
+    pillar: konto-karten
+    signal: niche_hook
+    source: 'topics:Konto eröffnen ohne Schufa: Was sind die Möglichkeiten?'
+    score: 0.55
+    keywords:
+    - Konto eröffnen
+    - Schufa
+    - Konto ohne Schufa
+  - topic: 'Rechtsschutzversicherung: Diese Fälle deckt sie wirklich ab'
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Private Unfallversicherung: Für wen sie sich wirklich lohnt'
+    source: 'topics:Rechtsschutzversicherung: Diese Fälle deckt sie wirklich ab'
     score: 0.55
     keywords:
-    - Unfallversicherung
-    - Private Unfallversicherung
-    - Absicherung
-  - topic: Strom und Gas vergleichen und sparen
-    pillar: strom-sparen
-    signal: niche_hook
-    source: topics:Strom und Gas vergleichen und sparen
-    score: 0.55
-    keywords:
-    - Strom
-    - Gas
-    - Vergleichen
-    - Sparen
-  - topic: 'Zahnzusatzversicherung: Lohnt sich der Abschluss?'
+    - Rechtsschutzversicherung
+    - Rechtsschutz Leistungen
+    - Rechtsstreit versichern
+  - topic: Vergleich von Hausratversicherungen und wie du sparst
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Zahnzusatzversicherung: Lohnt sich der Abschluss?'
+    source: topics:Vergleich von Hausratversicherungen und wie du sparst
     score: 0.55
     keywords:
-    - Zahnzusatzversicherung
-    - Zahnarztkosten sparen
-    - Zahnersatz versichern
+    - Hausratversicherung
+    - Vergleich
+    - sparen
+  - topic: Versicherungen für dein Fahrzeug und dich
+    pillar: versicherungen
+    signal: niche_hook
+    source: topics:Versicherungen für dein Fahrzeug und dich
+    score: 0.55
+    keywords:
+    - Versicherungen
+    - Fahrzeug
+    - Schutz
 live_web:
   enabled: false
   findings: []

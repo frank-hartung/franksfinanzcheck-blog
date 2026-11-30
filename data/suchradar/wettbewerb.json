@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-25T18:16:39.242483+02:00",
+ "stand": "2026-11-29T16:43:32.864363+02:00",
  "domaenen": [
   {
    "domaene": "ing.de",
@@ -12,7 +12,7 @@
    ]
   },
   {
-   "domaene": "lexware.de",
+   "domaene": "bank99.at",
    "treffer": 1,
    "top3": 1,
    "bester_rang": 2,
@@ -22,7 +22,7 @@
    ]
   },
   {
-   "domaene": "bank99.at",
+   "domaene": "lexware.de",
    "treffer": 1,
    "top3": 1,
    "bester_rang": 3,
@@ -52,7 +52,7 @@
    ]
   },
   {
-   "domaene": "meetadam.io",
+   "domaene": "fonio.ai",
    "treffer": 1,
    "top3": 0,
    "bester_rang": 6,
@@ -62,7 +62,7 @@
    ]
   },
   {
-   "domaene": "fonio.ai",
+   "domaene": "meetadam.io",
    "treffer": 1,
    "top3": 0,
    "bester_rang": 7,
@@ -72,7 +72,7 @@
    ]
   },
   {
-   "domaene": "fixkostensenker.com",
+   "domaene": "ndr.de",
    "treffer": 1,
    "top3": 0,
    "bester_rang": 8,
@@ -82,7 +82,7 @@
    ]
   },
   {
-   "domaene": "ndr.de",
+   "domaene": "chase.de",
    "treffer": 1,
    "top3": 0,
    "bester_rang": 9,

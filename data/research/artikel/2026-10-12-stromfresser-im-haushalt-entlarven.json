@@ -1,31 +1,29 @@
 {
   "slug": "2026-10-12-stromfresser-im-haushalt-entlarven",
   "titel": "Stromfresser im Haushalt entlarven",
-  "erzeugt": "2026-10-13 12:07 UTC",
+  "erzeugt": "2026-11-29 13:47 UTC",
   "faellig": {
     "faellig": true,
-    "prio": 0,
+    "prio": 1,
     "klasse": "YMYL",
-    "grund": "Erstrecherche – noch nie faktengeprüft",
-    "alter_tage": null,
-    "intervall": 45
+    "grund": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 47,
+    "intervall": 45,
+    "frist": "2026-11-27",
+    "restlaufzeit": -2
   },
   "geo": {
-    "punkte": 3,
+    "punkte": 6,
     "maximum": 6,
-    "prozent": 50,
-    "offen": [
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)",
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
-      "Sichtbares Prüfdatum (`faktencheck:`)"
-    ],
+    "prozent": 100,
+    "offen": [],
     "treffer": {
-      "kurzantwort": false,
+      "kurzantwort": true,
       "faq": true,
-      "quellen": false,
+      "quellen": true,
       "zahlen": true,
       "tabelle": true,
-      "faktencheck": false
+      "faktencheck": true
     }
   },
   "treffer": [
@@ -45,33 +43,29 @@
   ],
   "befunde": [
     {
-      "typ": "veraltet",
-      "text": "Der im Artikel genannte durchschnittliche Strompreis von 30 Cent pro kWh ist veraltet; die Bundesnetzagentur gibt aktuell einen durchschnittlichen Endkundenpreis von rund 40 Cent pro kWh an.",
+      "typ": "luecke",
+      "text": "Der als Marktfakt dargestellte Durchschnittspreis von 40 Cent/kWh für Haushalte wird auf der angegebenen Quellseite nicht aufgeführt.",
+      "stelle": "Bei rund 40 Cent pro Kilowattstunde – dem Durchschnitt für Haushalte laut Bundesnetzagentur – kostet das 1,44 €",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     },
     {
       "typ": "luecke",
-      "text": "Der Artikel erwähnt nicht die verpflichtende EU-Energieeffizienzkennzeichnung, die von der Bundesnetzagentur gefordert wird und bei der Auswahl neuer Geräte hilft, Energie zu sparen.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-    },
-    {
-      "typ": "praezision",
-      "text": "Die angegebenen Stand‑by‑Leistungen (z. B. 5 W für einen Fernseher) sind zu hoch; die Bundesnetzagentur weist darauf hin, dass typische Stand‑by‑Werte von Unterhaltungselektronik meist zwischen 0,5 W und 2 W liegen.",
+      "text": "Die technischen Referenzwerte für den Stand-by-Verbrauch aktueller Geräte (0,5 bis 2 Watt) sind in der angegebenen Quelle nicht enthalten.",
+      "stelle": "Unterhaltungselektronik zieht im Stand‑by meist nur zwischen 0,5 und 2 Watt, wie die Bundesnetzagentur erläutert.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     },
     {
       "typ": "luecke",
-      "text": "Der Artikel nennt nur kostenpflichtige Messgeräte, obwohl die Bundesnetzagentur ein kostenloses Online‑Tool zur Analyse des Stromverbrauchs bereitstellt, das hier nicht erwähnt wird.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-    },
-    {
-      "typ": "praezision",
-      "text": "Die Amortisationsrechnung für den Austausch eines alten Kühlschranks (9 Jahre) ist unpräzise; die Bundesnetzagentur empfiehlt, dass sich Investitionen in energieeffiziente Geräte innerhalb von maximal 5 Jahren amortisieren sollten.",
+      "text": "Eine offizielle Empfehlung der Bundesnetzagentur zur Amortisationsdauer von fünf Jahren für Neukäufe ist auf der verlinkten Fachseite nicht belegt.",
+      "stelle": "Die Bundesnetzagentur empfiehlt als Orientierung: Investitionen in energieeffiziente Geräte sollten sich innerhalb von höchstens fünf Jahren rechnen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     }
   ],
   "fehler": [
-    "Bundesnetzagentur – Pressemitteilungen: Feed nicht lesbar",
-    "Verbraucherzentrale – Energie: Feed nicht lesbar"
-  ]
+    "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)",
+    "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
+  ],
+  "fassung_sha256": "d0a78a727ca2bfae8db37413336919d8081777c3804ef2dd34445ab074ce1bdb",
+  "text_sha256": "8280d7532ab6a2b45430c54f2d60edbf245e2acedd170a5993585398a2c890ab",
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

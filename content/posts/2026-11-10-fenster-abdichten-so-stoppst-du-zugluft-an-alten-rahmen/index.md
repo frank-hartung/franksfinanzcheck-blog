@@ -35,7 +35,7 @@ quellen:
     titel: "Referenzseite bundesnetzagentur.de"
     url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     herausgeber: "Bundesnetzagentur"
-faktencheck: 2026-10-30
+faktencheck: 2026-11-29
 kurzantwort: "Setze selbstklebende Dichtungsleiste und Fugendichtstoff rund um den Rahmen ein, um Zugluft zu stoppen. Damit senkst du den Heizenergiebedarf um bis zu 15 % Quelle: Reinige zuerst die Anschlussflächen und bring das Band gleichmäßig auf die schließende Seite an."
 faktenfrische_aliases:
   - "2026-11-05-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen"
@@ -43,9 +43,6 @@ faktenfrische_aliases:
 affiliate_exempt: true
 affiliate_exempt_reason: "Eine Fensterdichtung wird nach Zustand und Passform ausgewählt, nicht nach Stromanbieter."
 ---
-
-
-
 
 
 Spürst du am geschlossenen Fenster einen Luftzug, suche erst die undichte Stelle. Nicht jede Fuge lässt sich sinnvoll mit demselben Dichtband schließen.
