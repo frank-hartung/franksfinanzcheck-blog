@@ -46,9 +46,9 @@ Festgeld bedeutet: Du gibst der Bank eine feste Summe. Du legst dich auf eine Ze
 | Kündigung | Nicht nötig und nicht möglich | Nicht nötig, Geld ist frei |
 
 **Rechenbeispiel:**
-Hier ist ein Beispiel für deine Planung. Du legst 10.000 € für genau 12 Monate an. Die Bank gibt dir einen Zins von 2 % im Jahr. So rechnest du deinen Gewinn aus: Du nimmst dein Kapital mal den Zins mal die Zeit.
-Rechnung: 10.000 € × 0,02 × 1 Jahr = 200 €.
-Nach einem Jahr hast du 10.200 € auf dem Konto. Dein reiner Gewinn sind 200 €. Das ist eine Rendite von 2 %. Du hast kein Risiko durch sinkende Zinsen am Markt. Dein Gewinn steht fest.
+Hier ist ein Beispiel für deine Planung. Du legst 10.000 € für genau 12 Monate an. Die Bank gibt dir einen Zins von 2 % im Jahr. So rechnest du deinen Gewinn aus: Du nimmst dein Kapital mal den Zins mal die Zeit.
+Rechnung: 10.000 € × 0,02 × 1 Jahr = 200 €.
+Nach einem Jahr hast du 10.200 € auf dem Konto. Dein reiner Gewinn sind 200 €. Das ist eine Rendite von 2 %. Du hast kein Risiko durch sinkende Zinsen am Markt. Dein Gewinn steht fest.
 
 ## Tagesgeld – flexible Anlage
 
@@ -62,11 +62,11 @@ Tagesgeld ist die freie Form der Anlage. Du hast jeden Tag Zugriff auf dein Geld
 | Keine Kosten | Meistens völlig kostenlos |
 
 **Rechenbeispiel:**
-Stell dir vor, du startest mit 5.000 €. Du zahlst jeden Monat 200 € dazu. Der Zins liegt bei 1,5 % im Jahr. Das sind etwa 0,125 % im Monat.
-Schritt 1: Im ersten Monat hast du 5.200 € auf dem Konto.
-Schritt 2: Die Zinsen dafür sind etwa 6,50 €.
-Schritt 3: Nach 12 Monaten hast du rund 8.440 € gespart.
-Davon sind etwa 140 € reine Zinsen. Dieses Beispiel zeigt eine wichtige Regel: Regelmäßiges Sparen erhöht deinen Ertrag stark. Das gilt auch, wenn der Zins kleiner ist als beim Festgeld. Du nutzt den Zins für dein wachsendes Guthaben.
+Stell dir vor, du startest mit 5.000 €. Du zahlst jeden Monat 200 € dazu. Der Zins liegt bei 1,5 % im Jahr. Das sind etwa 0,125 % im Monat.
+Schritt 1: Im ersten Monat hast du 5.200 € auf dem Konto.
+Schritt 2: Die Zinsen dafür sind etwa 6,50 €.
+Schritt 3: Nach 12 Monaten hast du rund 8.440 € gespart.
+Davon sind etwa 140 € reine Zinsen. Dieses Beispiel zeigt eine wichtige Regel: Regelmäßiges Sparen erhöht deinen Ertrag stark. Das gilt auch, wenn der Zins kleiner ist als beim Festgeld. Du nutzt den Zins für dein wachsendes Guthaben.
 
 ## Zinsen vergleichen – Kriterien für den Überblick
 
@@ -81,28 +81,28 @@ Du willst das beste Angebot finden. Dafür musst du genau hinschauen. Der reine 
 | Extras | Boni gelten oft nur kurz |
 
 **Rechenbeispiel:**
-Vergleichen wir zwei Angebote für 15.000 €.
-Angebot A: 2 % Zins fest für 24 Monate. Es gibt keine Gebühren.
-Rechnung A: 15.000 € × 0,02 × 2 Jahre = 600 € Gewinn.
-Angebot B: 1,8 % Zins variabel. Die Bank will 5 € Gebühr im Jahr.
-Rechnung B: 15.000 € × 0,018 × 2 Jahre = 540 € Zinsen.
-Abzug: 2 Jahre × 5 € Gebühr = 10 €.
-Netto-Gewinn B: 530 €.
-Angebot A ist hier viel besser. Du sparst die Gebühren und kriegst mehr Zinsen. Der Unterschied liegt bei 70 €. Das zeigt: Kleine Kosten machen über lange Zeit viel aus.
+Vergleichen wir zwei Angebote für 15.000 €.
+Angebot A: 2 % Zins fest für 24 Monate. Es gibt keine Gebühren.
+Rechnung A: 15.000 € × 0,02 × 2 Jahre = 600 € Gewinn.
+Angebot B: 1,8 % Zins variabel. Die Bank will 5 € Gebühr im Jahr.
+Rechnung B: 15.000 € × 0,018 × 2 Jahre = 540 € Zinsen.
+Abzug: 2 Jahre × 5 € Gebühr = 10 €.
+Netto-Gewinn B: 530 €.
+Angebot A ist hier viel besser. Du sparst die Gebühren und kriegst mehr Zinsen. Der Unterschied liegt bei 70 €. Das zeigt: Kleine Kosten machen über lange Zeit viel aus.
 
 ## Rechenbeispiel – Festgeld gegen Tagesgeld
 
-Ein direkter Vergleich hilft bei der Wahl. Nehmen wir an, du hast 20.000 €. Du willst das Geld für ein Jahr parken. Beim Festgeld kriegst du 2,2 % Zins. Dieser Wert ist sicher. Beim Tagesgeld kriegst du 1,6 % Zins. Dieser Wert kann sich ändern. Beide Konten kosten keine Gebühren. Du kannst bei beiden sofort starten.
+Ein direkter Vergleich hilft bei der Wahl. Nehmen wir an, du hast 20.000 €. Du willst das Geld für ein Jahr parken. Beim Festgeld kriegst du 2,2 % Zins. Dieser Wert ist sicher. Beim Tagesgeld kriegst du 1,6 % Zins. Dieser Wert kann sich ändern. Beide Konten kosten keine Gebühren. Du kannst bei beiden sofort starten.
 
 | Produkt | Zins | Zeit | Kosten | Ende (nach 1 Jahr) |
 | :--- | :--- | :--- | :--- | :--- |
-| Festgeld | 2,2 % | 12 Monate | 0 € | 20.440 € |
-| Tagesgeld | 1,6 % | flexibel | 0 € | 20.320 € |
+| Festgeld | 2,2 % | 12 Monate | 0 € | 20.440 € |
+| Tagesgeld | 1,6 % | flexibel | 0 € | 20.320 € |
 
 **Rechenbeispiel:**
-Festgeld: 20.000 € × 0,022 = 440 € Zinsen. Dein Geld wächst auf 20.440 €.
-Tagesgeld: 20.000 € × 0,016 = 320 € Zinsen. Dein Geld wächst auf 20.320 €.
-Du gewinnst beim Festgeld 120 € mehr. Das ist der Lohn für deine Geduld. Du verzichtest ein Jahr auf den Zugriff. Wenn du das Geld aber zwischendurch brauchst, ist das Tagesgeld besser. Flexibilität kostet in diesem Fall also 120 €. Überlege dir gut, ob du das Geld sicher entbehren kannst.
+Festgeld: 20.000 € × 0,022 = 440 € Zinsen. Dein Geld wächst auf 20.440 €.
+Tagesgeld: 20.000 € × 0,016 = 320 € Zinsen. Dein Geld wächst auf 20.320 €.
+Du gewinnst beim Festgeld 120 € mehr. Das ist der Lohn für deine Geduld. Du verzichtest ein Jahr auf den Zugriff. Wenn du das Geld aber zwischendurch brauchst, ist das Tagesgeld besser. Flexibilität kostet in diesem Fall also 120 €. Überlege dir gut, ob du das Geld sicher entbehren kannst.
 
 ## Häufige Fehler beim Zinsvergleich – und wie du sie vermeidest
 
@@ -116,12 +116,12 @@ Viele Sparer schauen nur auf die große Zahl beim Zins. Sie vergessen dabei oft 
 | Zinstermin egal | Du verschenkst kleine Beträge | Wähle öftere Auszahlungen |
 
 **Rechenbeispiel:**
-Wir vergleichen Angebot C und Angebot D. Du legst 10.000 € für ein Jahr an.
-Angebot C: 1,9 % Zins. Die Bank zahlt einmal am Ende des Jahres.
-Gewinn C: 10.000 € × 0,019 = 190 €.
-Angebot D: 1,85 % Zins. Die Bank zahlt jeden Monat Zinsen aus.
+Wir vergleichen Angebot C und Angebot D. Du legst 10.000 € für ein Jahr an.
+Angebot C: 1,9 % Zins. Die Bank zahlt einmal am Ende des Jahres.
+Gewinn C: 10.000 € × 0,019 = 190 €.
+Angebot D: 1,85 % Zins. Die Bank zahlt jeden Monat Zinsen aus.
 Rechnung D: Du nutzt die Formel für Zinseszins.
-Ergebnis D: Am Ende hast du etwa 187 € Zinsen.
+Ergebnis D: Am Ende hast du etwa 187 € Zinsen.
 Hier ist Angebot C trotz der späten Zahlung besser. Der höhere Zins schlägt den Effekt der monatlichen Zahlung. Ohne genaues Rechnen hättest du das vielleicht falsch geschätzt. Vergleiche also immer die harten Zahlen am Ende des Jahres.
 
 **Weiterlesen:** [Ratgeber Konto Karten](../../pillar/konto-karten/)
@@ -142,7 +142,7 @@ Variabel heißt: Der Zins kann sich ändern. Die Bank passt den Zins an den Mark
 Prüfe deine Zinsen am besten einmal im Jahr. Wenn sich die Zinsen am Markt stark bewegen, schau alle sechs Monate nach. Ein schneller Vergleich hilft dir, immer das beste Angebot zu nutzen. Nutze dafür Tools wie den Vergleich von CHECK24. So siehst du sofort, ob eine andere Bank mehr zahlt. Das dauert meist nur ein paar Minuten.
 
 ### Gibt es steuerliche Besonderheiten bei Festgeld und Tagesgeld?
-Ja, der Staat will einen Teil deiner Zinsen. Das nennt man Abgeltungssteuer. Es gibt aber einen Freibetrag für Sparer. Er liegt bei 1.000 € für Singles. Paare haben 2.000 € frei. Du solltest deiner Bank einen Freistellungsauftrag geben. Dann behält die Bank die Steuer nicht sofort ein. Liegst du über dem Betrag, musst du die Zinsen in der Steuererklärung angeben.
+Ja, der Staat will einen Teil deiner Zinsen. Das nennt man Abgeltungssteuer. Es gibt aber einen Freibetrag für Sparer. Er liegt bei 1.000 € für Singles. Paare haben 2.000 € frei. Du solltest deiner Bank einen Freistellungsauftrag geben. Dann behält die Bank die Steuer nicht sofort ein. Liegst du über dem Betrag, musst du die Zinsen in der Steuererklärung angeben.
 
 Du kennst nun die Fakten zu Festgeld und Tagesgeld. Du kannst beide Konten nun gut bewerten. Dein nächster Schritt ist einfach. Erfasse deine Kosten im 4K-Fixkosten-Kompass. Nutze dann den Vergleich bei CHECK24 für die besten Zinsen. Wähle danach das Produkt, das zu deinem Plan passt. So triffst du eine kluge Wahl für dein Geld. Du vermeidest teure Fehler und lässt dein Vermögen sicher wachsen.
 

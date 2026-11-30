@@ -67,7 +67,7 @@ Ich beantworte dir hier drei wichtige Fragen für deine Reisekasse:
 ## Was kostet eine Kreditkarte ohne Fremdwährungsgebühr wirklich?
 
 Werbeslogans klingen oft besser als die Realität im Kleingedruckten.  
-Die Jahresgebühr liegt oft zwischen 0 € und 100 € – das ist ein fester Betrag als Beispielwert.  
+Die Jahresgebühr liegt oft zwischen 0 € und 100 € – das ist ein fester Betrag als Beispielwert.
 Manche Anbieter berechnen Zinsen von 1 % bis 2 % auf offene Beträge; das ist ein Rechenbeispiel.  
 Du vermeidest diese Kosten, wenn du den Saldo monatlich komplett ausgleichst.
 
@@ -94,28 +94,21 @@ Sobald du darüber liegst, steigt die Gebühr auf 1,5 % des Betrags; das ist ei
 ### 2. Dynamische Währungsumrechnung (DCC)
 
 Die dynamische Währungsumrechnung wirkt auf den ersten Blick bequem.  
-Sie kostet dich jedoch meist 3 % bis 5 % extra; das ist ein Rechenbeispiel.  
-Du zahlst so deutlich mehr für deinen Einkauf als nötig.
+Sie kostet dich jedoch meist 3 % bis 5 % extra; das ist ein Rechenbeispiel. Du zahlst so deutlich mehr für deinen Einkauf als nötig.
 
 ### 3. Jahresgebühr, die du übersehen hast
 
-Einige Anbieter senken die Gebühr nur im ersten Jahr.  
-Danach steigen die Kosten für die Kontoführung stark an.  
-Ohne rechtzeitigen Check zahlst du mehr als erwartet.
+Einige Anbieter senken die Gebühr nur im ersten Jahr. Danach steigen die Kosten für die Kontoführung stark an. Ohne rechtzeitigen Check zahlst du mehr als erwartet.
 
 ### 4. Fremdwährungsgebühr im Kleingedruckten
 
-Manche Karten erheben bei speziellen Währungen doch eine Gebühr.  
-Bei der türkischen Lira fallen dann etwa 2 % an; das ist ein Rechenbeispiel.  
-Prüfe das Preisverzeichnis daher vor der Abreise genau.
+Manche Karten erheben bei speziellen Währungen doch eine Gebühr. Bei der türkischen Lira fallen dann etwa 2 % an; das ist ein Rechenbeispiel. Prüfe das Preisverzeichnis daher vor der Abreise genau.
 
 ---
 
 ## Wie prüfst du die Karte im Reisekreditkarte Vergleich 2026?
 
-Ein guter Vergleich schaut hinter das Versprechen von 0 %; das ist eine Modellannahme.  
-Erstelle eine Tabelle mit den wichtigsten Kriterien für deine Auswahl.  
-Fülle diese Liste für jede Karte gewissenhaft aus.
+Ein guter Vergleich schaut hinter das Versprechen von 0 %; das ist eine Modellannahme. Erstelle eine Tabelle mit den wichtigsten Kriterien für deine Auswahl. Fülle diese Liste für jede Karte gewissenhaft aus.
 
 | Kriterium | Warum wichtig | Dein Prüf-Check |
 | :--- | :--- | :--- |
@@ -126,8 +119,7 @@ Fülle diese Liste für jede Karte gewissenhaft aus.
 | DCC-Hinweis im POS | Vermeidet teure Umrechnungen | Ja / Nein |
 | Kündigungsfrist | Wichtig für einen schnellen Wechsel | Ja / Nein |
 
-Setze ein Häkchen, wenn die Karte das Kriterium erfüllt.  
-Nur Karten mit durchgängigem „Ja“ bestehen den Test.
+Setze ein Häkchen, wenn die Karte das Kriterium erfüllt. Nur Karten mit durchgängigem „Ja“ bestehen den Test.
 
 ---
 
@@ -162,10 +154,7 @@ Diese Schritte schützen dich vor teuren Überraschungen im Urlaub.
 
 ## Warum lohnt sich eine Kreditkarte ohne Fremdwährungsgebühr?
 
-Du sparst die üblichen 2 % bis 3 % an Gebühren; das ist ein Beispielwert.  
-Dein Reisebudget bleibt dadurch übersichtlich und exakt planbar.  
-Kreditkarten bieten dir zudem deutlich mehr Sicherheit als Bargeld.  
-Bei Diebstahl haftest du oft nur bis zu 50 EUR; das ist ein Modellwert.
+Du sparst die üblichen 2 % bis 3 % an Gebühren; das ist ein Beispielwert. Dein Reisebudget bleibt dadurch übersichtlich und exakt planbar. Kreditkarten bieten dir zudem deutlich mehr Sicherheit als Bargeld. Bei Diebstahl haftest du oft nur bis zu 50 EUR; das ist ein Modellwert.
 
 ---
 
@@ -192,8 +181,7 @@ Drei Anbieter dominieren aktuell den Markt mit 0 % Fremdwährungsgebühr; das 
 2. **Card B** – 30 € Jahresgebühr, bietet dafür aber Bonuspunkte; das ist ein Rechenbeispiel.
 3. **Card C** – 20 € Jahresgebühr, aber der DCC-Hinweis fehlt im Vertrag; das ist ein Rechenbeispiel.
 
-Deine Wahl hängt stark von deinem persönlichen Reiseverhalten ab.  
-Für Gelegenheitsurlauber ist Card A meist die beste Wahl.
+Deine Wahl hängt stark von deinem persönlichen Reiseverhalten ab. Für Gelegenheitsurlauber ist Card A meist die beste Wahl.
 
 ---
 
@@ -209,10 +197,7 @@ Diese einfachen Schritte garantieren dir wirklich kostenloses Bargeld.
 
 ## Fazit
 
-Eine **Kreditkarte ohne Fremdwährungsgebühr** erfordert eine genaue Prüfung vorab.  
-Versteckte Aufschläge und die Währungsumrechnung DCC mindern sonst deinen Sparvorteil.  
-Nutze die Checkliste und behalte die Kündigungsfristen immer im Blick.  
-So reist du entspannt und dein Geld bleibt sicher in deiner Tasche.
+Eine **Kreditkarte ohne Fremdwährungsgebühr** erfordert eine genaue Prüfung vorab. Versteckte Aufschläge und die Währungsumrechnung DCC mindern sonst deinen Sparvorteil. Nutze die Checkliste und behalte die Kündigungsfristen immer im Blick. So reist du entspannt und dein Geld bleibt sicher in deiner Tasche.
 
 ---
 

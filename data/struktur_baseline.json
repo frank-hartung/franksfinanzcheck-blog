@@ -794,6 +794,11 @@
       "mikro": 11,
       "serien": 0,
       "ueberlang": false
+    },
+    "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise": {
+      "mikro": 3,
+      "serien": 0,
+      "ueberlang": false
     }
   },
   "hinweis": "Sperrklinke des Struktur-Guards: je Artikel der akzeptierte Stand an Mikro-Abschnitten/Serien. Werte dürfen nur kleiner werden – Zuwachs ist ein Fund (scripts/struktur_guard.py).",
@@ -802,5 +807,5 @@
     "neu_toleranz": 2,
     "serie_min": 3
   },
-  "stand": "2026-11-27"
+  "stand": "2026-11-30"
 }

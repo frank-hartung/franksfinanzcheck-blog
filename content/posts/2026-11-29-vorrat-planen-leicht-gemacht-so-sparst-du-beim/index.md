@@ -31,8 +31,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: ae97afcd2845d1ad5eb6e72a54e429f283f463252b35ac70305edf917025efdd
-    geprueft_am: 2026-11-29
+    sha256: bc0df2d8725d624a96871508602c2484058a2f473015bd135b90a2b6dc325381
+    geprueft_am: 2026-11-30
 faktencheck: 2026-11-17
 faktenfrische_aliases:
   - "2026-11-17-vorrat-planen-leicht-gemacht-so-sparst-du-beim"
@@ -86,7 +86,7 @@ Blicke auf die Tage bis zum nächsten Einkauf und zähle, wie viele Mahlzeiten d
 Gäste, Schichtdienst oder Reisen verändern den Bedarf sofort.  
 Reserviere keinen Platz für riesige Mengen ohne festen Plan.  
 
-Vergleiche eine gewöhnliche Woche mit einer stressigen Ausnahmephase.  
+Vergleiche eine gewöhnliche Woche mit einer stressigen Ausnahmephase.
 So findest du dauerhaft deinen idealen **Einkauf Rhythmus**.  
 
 | Frage | Was sie für den Einkauf bedeutet |
@@ -97,33 +97,27 @@ So findest du dauerhaft deinen idealen **Einkauf Rhythmus**.
 
 ## Wann wird der Mengenrabatt zur Kostenfalle?
 
-In dieser **Modellrechnung** gehen wir von einem Zeitraum von vier Wochen aus und benötigen insgesamt 40 Portionen.  
-Einzelne Portionen kosten laut diesem **Rechenbeispiel** 1 € pro Stück.  
+In dieser **Modellrechnung** gehen wir von einem Zeitraum von vier Wochen aus und benötigen insgesamt 40 Portionen. Einzelne Portionen kosten laut diesem **Rechenbeispiel** 1 € pro Stück.
 Die Großpackung senkt den Preis in dieser **Annahme** auf 0,90 € pro Portion.  
 
-Verbrauchst du alles, zahlst du laut **Modellrechnung** 36 € statt 40 € und sparst laut **Rechenbeispiel** 4 € im Monat.  
-Damit sparst du im Monat vier Euro.  
+Verbrauchst du alles, zahlst du laut **Modellrechnung** 36 € statt 40 € und sparst laut **Rechenbeispiel** 4 € im Monat. Damit sparst du im Monat vier Euro.
 Die Ersparnis entsteht nur, wenn du jede Portion nutzt.  
 
-Landen jedoch vier Portionen im Müll, ist der finanzielle Vorteil hinfällig.  
+Landen jedoch vier Portionen im Müll, ist der finanzielle Vorteil hinfällig.
 Die Kosten für 36 einzelne Stücke lägen in dieser **Annahme** ebenfalls bei 36 €.  
 
-Nur haltbare **Lebensmittel Vorrat**, die du wirklich isst, sichern deinen Vorteil.  
-Notiere, was du am Ende der Woche entsorgst.  
+Nur haltbare **Lebensmittel Vorrat**, die du wirklich isst, sichern deinen Vorteil. Notiere, was du am Ende der Woche entsorgst.
 So erkennst du, ob der Rabatt sinnvoll war.  
 
 ## Wie gelingt der Test für den nächsten Einkauf?
 
-Wähle ein Produkt, das du häufig nutzt.  
-Notiere den aktuellen Bestand und den gezahlten Preis.  
+Wähle ein Produkt, das du häufig nutzt. Notiere den aktuellen Bestand und den gezahlten Preis.
 So prüfst du deine Strategie zum **Vorrat planen** und kontrollierst die Kosten.  
 
-Beim nächsten Einkauf vergleichst du den tatsächlichen Verbrauch mit deiner Vorhersage.  
-Passt die große Packung zu deinem Alltag?  
+Beim nächsten Einkauf vergleichst du den tatsächlichen Verbrauch mit deiner Vorhersage. Passt die große Packung zu deinem Alltag?
 **Vorrat planen leicht gemacht** bedeutet, den Überblick zu behalten.  
 
-Passe deinen Plan an bevorstehende Termine oder Reisen an.  
-Kaufe frische Lebensmittel nur für die verbleibenden Tage bis zur Abfahrt.  
+Passe deinen Plan an bevorstehende Termine oder Reisen an. Kaufe frische Lebensmittel nur für die verbleibenden Tage bis zur Abfahrt.
 Ein Vorrat, der zu deinem Kalender passt, schont deine Nerven und dein Konto.  
 
 ## So gehst du vor
@@ -140,11 +134,10 @@ Ein Vorrat, der zu deinem Kalender passt, schont deine Nerven und dein Konto.
 
 ## Fazit: Vorrat planen – Wann lohnt sich ein größerer Einkauf
 
-Der Hebel bei **Vorrat planen: Wann lohnt sich ein größerer Einkauf?** liegt im Nachrechnen.  
-Kleine Anpassungen im Konsumverhalten und regelmäßige Vertragsprüfungen summieren sich über das Jahr zu beachtlichen Ersparnissen.  
+Der Hebel bei **Vorrat planen: Wann lohnt sich ein größerer Einkauf?** liegt im Nachrechnen. Kleine Anpassungen im Konsumverhalten und regelmäßige Vertragsprüfungen summieren sich über das Jahr zu beachtlichen Ersparnissen.
 Prüfe deine aktuellen Konditionen, halte den Unterschied schriftlich fest.  
 
-Wiederhole den Check jährlich – 5 Minuten reichen.  
+Wiederhole den Check jährlich – 5 Minuten reichen.
 So behältst du die Kontrolle über deine Ausgaben.  
 
 ## Häufige Fragen
