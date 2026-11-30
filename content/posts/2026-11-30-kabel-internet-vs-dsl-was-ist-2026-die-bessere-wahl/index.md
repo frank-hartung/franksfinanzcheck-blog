@@ -19,7 +19,7 @@ redaktionelle_pruefung:
 
 Du hast gerade deine monatlichen Ausgaben durchgeblättert und merkst, dass die Internetrechnung ein großer Posten ist. Vielleicht nutzt du seit Jahren DSL, hörst aber von Freunden, die auf Kabel‑Internet umgestiegen sind. Die Frage, die dich beschäftigt, lautet: Welches Angebot passt besser zu deinem Haushalt und deinem Geldbeutel?
 
-## Technische Grundlagen – kabel internet vs. dsl
+## Technische Grundlagen – kabel internet vs. DSL
 
 Kabel‑Internet nutzt das Koaxialkabel, das ursprünglich für Kabelfernsehen verlegt wurde. DSL (Digital Subscriber Line) überträgt Daten über die vorhandene Telefonleitung. Beide Technologien teilen das Netz in einzelne Leitungen, doch die physikalischen Eigenschaften unterscheiden sich deutlich.
 
