@@ -24,14 +24,14 @@ redaktionelle_pruefung:
 
 inspiration: "Vorratsplanung im Haushalt: So kaufst du seltener und günstiger ein"
 cover:
-  image: "images/covers/2026-11-29-vorrat-planen-leicht-gemacht-so-sparst-du-beim.jpg"
+  image: "images/covers/2026-11-30-vorrat-planen-leicht-gemacht-so-sparst-du-beim.jpg"
   alt: "Vorrat planen: Wann lohnt sich ein größerer Einkauf?"
   caption: "Tipp von FranksFinanzcheck"
   ki_pruefung:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: bc0df2d8725d624a96871508602c2484058a2f473015bd135b90a2b6dc325381
+    sha256: bc51174e592985f55b01e8a84e4b7f64cf10f9874c398cc0e24d54def783feb5
     geprueft_am: 2026-11-30
 faktencheck: 2026-11-17
 faktenfrische_aliases:

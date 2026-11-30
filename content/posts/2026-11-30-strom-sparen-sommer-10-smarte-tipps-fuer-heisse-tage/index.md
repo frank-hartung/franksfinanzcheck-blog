@@ -22,15 +22,15 @@ redaktionelle_pruefung:
 
 inspiration: "Strom sparen im Sommer: 10 Tipps für heiße Monate"
 cover:
-  image: "images/covers/2026-11-29-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage.jpg"
+  image: "images/covers/2026-11-30-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage.jpg"
   alt: "Strom sparen Sommer: 10 smarte Tipps für heiße Tage"
   caption: "Tipp von FranksFinanzcheck"
   ki_pruefung:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 88ae260d3f4c26824538b781cb4f43e329bae07386bc09274494af87cc9c3b0c
-    geprueft_am: 2026-11-29
+    sha256: cedf4323ac005aee610b820d399cbe8f5187d25fef55f59b3b2db74f733cfe5c
+    geprueft_am: 2026-11-30
 faktenfrische_aliases:
   - "2026-11-24-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage"
   - "2026-11-25-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage"
