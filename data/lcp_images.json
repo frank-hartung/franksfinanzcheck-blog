@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedBy": "scripts/lcp_image_optimizer.py",
-  "generatedAt": "2026-11-30T17:28:21+00:00",
+  "generatedAt": "2026-11-30T19:48:22+00:00",
   "strategy": {
     "preloadFormat": "avif",
     "widths": [
@@ -1472,6 +1472,22 @@
     },
     "/posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/": {
       "image": "images/covers/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten.jpg",
+      "type": "single",
+      "reason": "Artikel-Cover oberhalb des Falzes",
+      "sizes": "(min-width: 768px) 720px, 100vw",
+      "widths": [
+        360,
+        480,
+        620,
+        720
+      ],
+      "format": "avif",
+      "loading": "eager",
+      "fetchpriority": "high",
+      "decoding": "async"
+    },
+    "/posts/2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt/": {
+      "image": "images/covers/2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt.jpg",
       "type": "single",
       "reason": "Artikel-Cover oberhalb des Falzes",
       "sizes": "(min-width: 768px) 720px, 100vw",
