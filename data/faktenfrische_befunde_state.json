@@ -1,11 +1,11 @@
 {
-  "erzeugt": "2026-11-30T16:05:00Z",
+  "erzeugt": "2026-11-30T17:32:23Z",
   "stichtag": "2026-11-30",
   "offen": 336,
   "seiten": 95,
   "live_seiten": 56,
   "live_befunde": 190,
-  "ueberholt": 273,
+  "ueberholt": 276,
   "ohne_fassung": 5,
   "seite_fehlt": 0,
   "entfallen": 3,
@@ -3125,6 +3125,39 @@
       "nicht_entscheidbar_grund": ""
     },
     {
+      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+      "id": "5a447ca1fb86e112454d",
+      "typ": "luecke",
+      "text": "Die Modellrechnung nutzt Referenzwerte für jährliche Ersparnisse (z. B. 120 € bei Strom), ohne eine Primärquelle oder einen Absender (wie BDEW oder VZ) für diese Marktdaten zu nennen.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "alter_tage": 0,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+      "id": "d6fd8334ef54109d7cd5",
+      "typ": "luecke",
+      "text": "Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (z. B. Fahrgastrechte oder Pauschalreiserecht), den die Verbraucherzentrale als zentrales Wissen für diesen Bereich ausweist.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "alter_tage": 0,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+      "id": "e131b8407ab983849272",
+      "typ": "praezision",
+      "text": "Die Aussage zu günstigeren Flugpreisen an Dienstagen ist ein unbelegter Markttrend; die Quelle führt 'Preise & Tarife' allgemein auf, ohne diesen spezifischen Wochentags-Vorteil zu stützen.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "alter_tage": 0,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
       "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
       "id": "05be346e82c80b2a8664",
       "typ": "luecke",
@@ -3780,39 +3813,6 @@
       "text": "Angabe einer dreimonatigen Kündigungsfrist für die meisten Sachversicherungen (Haftpflicht, Hausrat) fehlt eine belegbare Quelle.",
       "beleg": "",
       "alter_tage": 1,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
-      "id": "5a447ca1fb86e112454d",
-      "typ": "luecke",
-      "text": "Die Modellrechnung nutzt Referenzwerte für jährliche Ersparnisse (z. B. 120 € bei Strom), ohne eine Primärquelle oder einen Absender (wie BDEW oder VZ) für diese Marktdaten zu nennen.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 0,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
-      "id": "d6fd8334ef54109d7cd5",
-      "typ": "luecke",
-      "text": "Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (z. B. Fahrgastrechte oder Pauschalreiserecht), den die Verbraucherzentrale als zentrales Wissen für diesen Bereich ausweist.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 0,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
-      "id": "e131b8407ab983849272",
-      "typ": "praezision",
-      "text": "Die Aussage zu günstigeren Flugpreisen an Dienstagen ist ein unbelegter Markttrend; die Quelle führt 'Preise & Tarife' allgemein auf, ohne diesen spezifischen Wochentags-Vorteil zu stützen.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
