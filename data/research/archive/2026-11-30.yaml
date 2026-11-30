@@ -1,5 +1,5 @@
-generated_at: '2026-10-31T09:57:28Z'
-day: '2026-10-31'
+generated_at: '2026-11-30T14:26:30Z'
+day: '2026-11-30'
 mode: deterministic
 teams:
   trending:
@@ -28,13 +28,13 @@ teams:
     pillar: versicherungen
     signal: trending
     source: aktuelle_entwicklungen:versicherung-beitragsanpassung-jahresende
-    score: 0.65
+    score: 0.7
   - topic: Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das erstbeste
       Ergebnis nimmt, lässt oft bares Geld liegen.
     pillar: versicherungen
     signal: trending
     source: aktuelle_entwicklungen:versicherung-vergleichsportale-nicht-vollstaendig
-    score: 0.65
+    score: 0.7
   - topic: Kontoführungsgebühren und Bedingungen für kostenlose Girokonten ändern
       sich bei vielen Banken deutlich häufiger als früher – ein Vergleich lohnt sich
       inzwischen öfter als nur beim Kontowechsel.
@@ -83,63 +83,73 @@ teams:
     signal: news
     source: aktuelle_entwicklungen:energie-variable-vs-fest
     score: 0.85
+  - topic: Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende –
+      ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
+      statt sie automatisch zu verlängern.
+    pillar: versicherungen
+    signal: news
+    source: aktuelle_entwicklungen:versicherung-beitragsanpassung-jahresende
+    score: 0.8
+  - topic: Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das erstbeste
+      Ergebnis nimmt, lässt oft bares Geld liegen.
+    pillar: versicherungen
+    signal: news
+    source: aktuelle_entwicklungen:versicherung-vergleichsportale-nicht-vollstaendig
+    score: 0.8
   evergreen:
-  - topic: 'Geld-Vorsätze 2027: Die 8 Neujahrsziele, die wirklich funktionieren'
+  - topic: 'Ein Jahr ohne neue Kleidung kaufen: Die 365-Tage-Herausforderung'
     pillar: frugalismus
     signal: evergreen
-    source: 'topics:Geld-Vorsätze 2027: Die 8 Neujahrsziele, die wirklich funktionieren'
+    source: 'topics:Ein Jahr ohne neue Kleidung kaufen: Die 365-Tage-Herausforderung'
     score: 0.85
-    keywords:
-    - Neujahrsvorsätze Geld
-    - finanzielle Ziele 2027
-    - Sparziele erreichen
-    - Gewohnheiten ändern
-  - topic: Energiekosten senken mit kleinen Veränderungen
+    keywords: []
+  - topic: Heizperiode vorbereiten im Spätsommer
     pillar: strom-sparen
     signal: evergreen
-    source: topics:Energiekosten senken mit kleinen Veränderungen
+    source: topics:Heizperiode vorbereiten im Spätsommer
     score: 0.85
     keywords:
-    - Energie
-    - Kosten
-    - SparTipps
-  - topic: 'WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich?'
+    - Heizperiode vorbereiten im Spätsommer
+    - Gasrechnung senken
+    - Heizkosten sparen
+    - Herbst Vorbereitung
+    - Heizung prüfen
+  - topic: Die besten DSL-Tarife für Zuhause und unterwegs
     pillar: internet-dsl
     signal: evergreen
-    source: 'topics:WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich?'
+    source: topics:Die besten DSL-Tarife für Zuhause und unterwegs
     score: 0.85
     keywords:
-    - WLAN verbessern
-    - DSL Hacks
-    - Schnelles Internet zuhause
-    - Mesh Netzwerk
-  - topic: 'Mietwagen mit Elektroauto: So klappt die Fahrt in den Urlaub'
+    - DSL-Tarife
+    - Zuhause
+    - unterwegs
+  - topic: Mietwagen-Tarife im Vergleich für den Urlaub
     pillar: mietwagen
     signal: evergreen
-    source: 'topics:Mietwagen mit Elektroauto: So klappt die Fahrt in den Urlaub'
+    source: topics:Mietwagen-Tarife im Vergleich für den Urlaub
     score: 0.85
     keywords:
-    - E-Auto Mietwagen
-    - Elektromobilität
-    - Urlaub
-  - topic: 10 Tipps für günstige Reisekreditkarten
+    - Mietwagen
+    - Tarife
+    - Vergleich
+  - topic: Kontoeröffnung mit günstigen Gebühren
     pillar: konto-karten
     signal: evergreen
-    source: topics:10 Tipps für günstige Reisekreditkarten
+    source: topics:Kontoeröffnung mit günstigen Gebühren
     score: 0.85
     keywords:
-    - Reisekreditkarten
-    - günstige Karten
-    - Reisekosten sparen
-  - topic: 'Rechtsschutzversicherung: Diese Fälle deckt sie wirklich ab'
+    - Kontoeröffnung
+    - Günstige Gebühren
+    - Kontenvergleich
+  - topic: 'Jahresrückblick Versicherungen: Diese Policen prüfst du im Dezember'
     pillar: versicherungen
     signal: evergreen
-    source: 'topics:Rechtsschutzversicherung: Diese Fälle deckt sie wirklich ab'
+    source: 'topics:Jahresrückblick Versicherungen: Diese Policen prüfst du im Dezember'
     score: 0.85
     keywords:
-    - Rechtsschutzversicherung
-    - Rechtsschutz Leistungen
-    - Rechtsstreit versichern
+    - Versicherungen prüfen Jahresende
+    - Policen kündigen Dezember
+    - überversichert was kündigen
   pain_points:
   - topic: Im Herbst flattern die meisten Strom-Nachzahlungen ins Haus – oft merken
       Haushalte erst dann, dass ihr Tarif zu teuer geworden ist.
@@ -243,60 +253,62 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 10 Tipps für günstige Reiseversicherungen
-    pillar: versicherungen
+  - topic: 'Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
+    pillar: frugalismus
     signal: niche_hook
-    source: topics:10 Tipps für günstige Reiseversicherungen
+    source: 'topics:Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
     score: 0.55
     keywords:
-    - Reiseversicherung
-    - Versicherungsvergleich
-    - Günstige Versicherungen
-  - topic: 'Fahrradversicherung fürs E-Bike: Lohnt sich der Schutz?'
-    pillar: versicherungen
+    - Fitnessstudio kündigen
+    - Mitgliedschaft beenden
+    - Vertragsstrafe vermeiden
+  - topic: Günstige Kredite für deine Finanzierung finden
+    pillar: konto-karten
     signal: niche_hook
-    source: 'topics:Fahrradversicherung fürs E-Bike: Lohnt sich der Schutz?'
+    source: topics:Günstige Kredite für deine Finanzierung finden
     score: 0.55
     keywords:
-    - Fahrradversicherung
-    - E-Bike versichern
-    - Fahrraddiebstahl Schutz
-  - topic: 'Handytarife vergleichen: So findest du den günstigsten Tarif'
-    pillar: internet-dsl
+    - Kredite
+    - Finanzierung
+    - günstig
+  - topic: 'Haustier im Alltag: Diese laufenden Ausgaben kommen dazu'
+    pillar: frugalismus
     signal: niche_hook
-    source: 'topics:Handytarife vergleichen: So findest du den günstigsten Tarif'
+    source: 'topics:Haustier im Alltag: Diese laufenden Ausgaben kommen dazu'
     score: 0.55
     keywords:
-    - Handytarif vergleichen
-    - Handyvertrag wechseln
-    - Günstiger Handytarif
-  - topic: 'Handyvertrag kündigen: So kommst du aus der Vertragsverlängerung'
-    pillar: internet-dsl
+    - Haustier Kosten
+    - Tierarzt Rücklage
+    - Haustier Budget
+  - topic: Heizperiode vorbereiten im Spätsommer
+    pillar: strom-sparen
     signal: niche_hook
-    source: 'topics:Handyvertrag kündigen: So kommst du aus der Vertragsverlängerung'
+    source: topics:Heizperiode vorbereiten im Spätsommer
     score: 0.55
     keywords:
-    - Handyvertrag kündigen
-    - Mobilfunk sparen
-    - Tarifwechsel
-  - topic: 'Router-Position optimieren: Mehr Empfang ohne neues Gerät'
-    pillar: internet-dsl
+    - Heizperiode vorbereiten im Spätsommer
+    - Gasrechnung senken
+    - Heizkosten sparen
+    - Herbst Vorbereitung
+    - Heizung prüfen
+  - topic: 'Photovoltaik: Lohnt sich eine Solaranlage 2026?'
+    pillar: strom-sparen
     signal: niche_hook
-    source: 'topics:Router-Position optimieren: Mehr Empfang ohne neues Gerät'
+    source: 'topics:Photovoltaik: Lohnt sich eine Solaranlage 2026?'
     score: 0.55
     keywords:
-    - Router Standort
-    - WLAN Empfang verbessern
-    - WLAN Tipps
-  - topic: 'VPN für Zuhause: Brauchst du das wirklich?'
-    pillar: internet-dsl
+    - Photovoltaik
+    - Solaranlage Kosten
+    - Strom selbst erzeugen
+  - topic: 'Stromanbieter-Insolvenz: Was du jetzt wissen musst'
+    pillar: strom-sparen
     signal: niche_hook
-    source: 'topics:VPN für Zuhause: Brauchst du das wirklich?'
+    source: 'topics:Stromanbieter-Insolvenz: Was du jetzt wissen musst'
     score: 0.55
     keywords:
-    - VPN Zuhause
-    - VPN sinnvoll
-    - Internet Sicherheit
+    - Stromanbieter Pleite
+    - Grundversorgung Strom
+    - Anbieterinsolvenz
 live_web:
   enabled: false
   findings: []
