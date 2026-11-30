@@ -31,6 +31,17 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: cb14da5b6580a0d0162126f42df0cd8c75b677e942140d43248966ab981e4a06
     geprueft_am: 2026-11-30
+quellen:
+  - id: "Q1"
+    titel: "Urlaub buchen: Hinweise zu Angeboten und Buchungsproblemen"
+    url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen"
+    herausgeber: "Verbraucherzentrale"
+    datum: "2026-11-30"
+  - id: "Q2"
+    titel: "Reise & Mobilität: Informationen für Verbraucher"
+    url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+    herausgeber: "Verbraucherzentrale"
+    datum: "2026-11-30"
 faktencheck: 2026-11-30
 ---
 

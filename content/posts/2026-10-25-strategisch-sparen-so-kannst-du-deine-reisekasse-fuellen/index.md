@@ -186,6 +186,7 @@ Reguliert ist dabei nur, was der Anbieter schuldet, nicht was du sparst: Bei Pau
 
 ## Passende Beiträge zum Weiterlesen
 
+- [Urlaub trotz kleinem Budget: Clevere Tricks für die Reise](../../posts/2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise/)
 - [Last‑Minute‑Urlaub: So schnappst du dir das Schnäppchen](../../posts/2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp/)
 - [Mietwagen buchen ohne Kaution: Fallen im Urlaub](../../posts/2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub/)
 - [Sparen im Herbst: Die besten Spartipps](../../posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/)
