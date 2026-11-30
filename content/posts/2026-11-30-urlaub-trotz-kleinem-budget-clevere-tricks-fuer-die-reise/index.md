@@ -85,10 +85,7 @@ Ein Mietwagen bietet dir Freiheit, birgt aber viele Kostenfallen. Die Versicheru
 
 Achte bei der Buchung auf die Tankregelung "Voll/Voll". Du übernimmst den Wagen vollgetankt und gibst ihn so wieder zurück. So zahlst du nur den Sprit, den du wirklich verbrauchst. Nutze einen [Mietwagen-Preisvergleich](/go/mietwagen/) (Werbung | sponsored), um versteckte Gebühren zu umgehen. Buche frühzeitig, da die Preise kurz vor dem Reisetermin meist steigen.
 
-
-
 > 💶 **Spar-Tipp zwischendurch:** faire Konditionen gibt es online in Minuten: [**Jetzt Mietwagen vergleichen**](/go/mietwagen/)
-
 
 ## Welche Fehler kosten dich unnötig Geld?
 
@@ -124,13 +121,13 @@ Schauen wir uns an, wie viel Geld durch einfache Optimierungen im Alltag frei wi
 * Wechsel des Internetanbieters nach Ende der Mindestlaufzeit.
 
 **Rechnung:**
-1. Strom-Ersparnis: Angenommene Ersparnis von 120 € pro Jahr.
-2. Kfz-Versicherung: Angenommene Ersparnis von 80 € pro Jahr.
-3. Streaming-Dienst: 10 € pro Monat gespart ergibt 120 € pro Jahr.
-4. Internet: Angenommene Ersparnis von 10 € pro Monat ergibt 120 € pro Jahr.
+1. Strom-Ersparnis: Angenommene Ersparnis von 120 € pro Jahr.
+2. Kfz-Versicherung: Angenommene Ersparnis von 80 € pro Jahr.
+3. Streaming-Dienst: 10 € pro Monat gespart ergibt 120 € pro Jahr.
+4. Internet: Angenommene Ersparnis von 10 € pro Monat ergibt 120 € pro Jahr.
 
 **Ergebnis:**
-Die Summe dieser Schritte ergibt in dieser Modellrechnung einen Betrag von 440 € pro Jahr. (Rechnung: 120 + 80 + 120 + 120 = 440). Das ist ein erheblicher Teil der Reisekasse. Dieses Geld steht nun für den **Urlaub trotz kleinem Budget** zur Verfügung. Du musst im Urlaub nicht knausern, da du das Geld vorher im Alltag eingespart hast.
+Die Summe dieser Schritte ergibt in dieser Modellrechnung einen Betrag von 440 € pro Jahr. (Rechnung: 120 + 80 + 120 + 120 = 440). Das ist ein erheblicher Teil der Reisekasse. Dieses Geld steht nun für den **Urlaub trotz kleinem Budget** zur Verfügung. Du musst im Urlaub nicht knausern, da du das Geld vorher im Alltag eingespart hast.
 
 ## Checkliste für deine Budget-Reise
 
@@ -167,13 +164,13 @@ Nutze Meta-Suchmaschinen und sei flexibel bei den Reisedaten. Ein Flug unter der
 Echte Last-Minute-Schnäppchen sind seltener geworden. Oft ist Frühbuchen lukrativer, da Airlines und Hotels Planungssicherheit schätzen. [Last Minute](../../posts/2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp/) lohnt sich meist nur, wenn du extrem flexibel beim Ziel und der Abflugzeit bist.
 
 ### Welche Versicherung ist für den Urlaub wirklich nötig?
-Eine Auslandskrankenversicherung ist unverzichtbar für jede Reise. Du zahlst meist nur wenige Euro im Jahr und bist vor hohen Behandlungskosten geschützt. Eine Reiserücktrittsversicherung ist bei teuren Reisen sinnvoll, sollte aber separat auf Preis-Leistung geprüft werden.
+Für jede Reise brauchst du eine Auslandskrankenversicherung. Du zahlst meist nur wenige Euro im Jahr und bist vor hohen Behandlungskosten geschützt. Eine Reiserücktrittsversicherung ist bei teuren Reisen sinnvoll, sollte aber separat auf Preis‑Leistung geprüft werden.
 
 ### Wie spare ich beim Mietwagen am meisten?
 Buche frühzeitig online und vergleiche die Preise inklusive aller Versicherungen. Wähle die Tankregelung "Voll/Voll" und achte auf eine faire Kilometerbegrenzung. Vermeide teure Zusatzleistungen wie Navigationssysteme und nutze stattdessen dein Smartphone.
 
 ### Ist All-Inclusive immer günstiger?
-Nicht zwingend. All-Inclusive lohnt sich vor allem für Familien, die viel Zeit in der Anlage verbringen. Wer viel unterwegs ist und das Land erkundet, fährt mit einer Ferienwohnung oft günstiger.
+Nicht zwingend. All‑Inclusive lohnt sich vor allem für Familien, die viel Zeit in der Anlage verbringen. Wer viel unterwegs ist und das Land erkundet, fährt mit einer Ferienwohnung oft günstiger.
 
 ---
 
