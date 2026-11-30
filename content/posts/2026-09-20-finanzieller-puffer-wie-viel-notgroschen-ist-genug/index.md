@@ -296,6 +296,8 @@ Inflation frisst Kaufkraft. Deshalb solltest du die Zielsumme regelmäßig prüf
 
 ## Weiterrechnen und vertiefen
 
+**Weiterlesen:** [Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?](../../posts/2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt/)
+
 - **Rechner:** [Notgroschen-Rechner: Zielbetrag, Dauer und drei Stufen](../../werkzeuge/notgroschen-rechner/)
 
 *Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.*

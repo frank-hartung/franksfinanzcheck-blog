@@ -1,7 +1,7 @@
 # Fachprüfungs-Register (automatisch erzeugt: scripts/fachpruefung_register.py)
 # Stand: 19.10.2026. Keine Freigabe. Jeder Eintrag braucht einen benannten Menschen als Prüfer.
 # Quellen je Aussage: docs/ANLEITUNG-REDAKTIONELLE-YMYL-PRUEFUNG.md (Schritte 1–5).
-anzahl: 21
+anzahl: 22
 pruefer_status: "offen – kein benannter fachpruefer und keine Redaktionsprüfung mit Belegkette"
 beitraege:
   - slug: "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden"
@@ -341,3 +341,21 @@ beitraege:
       - "Zusammen mit dem Grundpreis von 120 € ergeben sich Gesamtkosten von 2.640 € pro Jahr."
       - "Schritt 3: Ersparnis ermitteln Die Differenz zwischen beiden Tarifen beträgt in dieser Modellrechnung genau 680 € pro Jahr (Rechnung: 3.320 € minus 2.640 €)."
       - "Multipliziert mit dem Verbrauch von 20.000 kWh ergibt das 680 € (Rechnung: 20.000 mal 0,034 €)."
+  - slug: "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt"
+    titel: "Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?"
+    pillar: "konto-karten"
+    risikoklasse: "standard"
+    status: "ausstehend"
+    pruefer: null  # hier eintragen: Name, Rolle, Typ, Datum
+    zahlen_fundstellen:
+      - "Modell A: Der Single-Mieter Annahme: Monatliche Gesamtausgaben von 1.500 Euro."
+      - "Rechnung: 1.500 Euro 3."
+      - "Ergebnis: Die notgroschen höhe liegt bei diesem Modell bei 4.500 Euro."
+      - "Modell B: Die Familie im Eigenheim Annahme: Monatliche Gesamtausgaben von 3.500 Euro (inkl."
+      - "Rechnung: 3.500 Euro 5."
+      - "Ergebnis: Das notwendige notfallpolster beträgt hier laut Modellrechnung 17.500 Euro."
+      - "Modell C: Der Freiberufler Annahme: Monatliche private Ausgaben von 2.000 Euro."
+      - "Rechnung: 2.000 Euro 6."
+      - "Ergebnis: Die finanzielle reserve sollte in diesem Modell bei 12.000 Euro liegen."
+      - "Wenn du 50.000 Euro auf dem Tagesgeldkonto liegen hast, deine Ausgaben aber nur 2.000 Euro betragen, verschenkst du Renditechancen."
+      - "Parallel solltest du jedoch einen kleinen 'Mini-Notgroschen' von etwa 1.000 Euro aufbauen (Modellannahme für Basisschutz)."
