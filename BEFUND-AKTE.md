@@ -2,12 +2,12 @@
 
 _Stand 2026-11-30 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**333 offene Befunde auf 94 Seiten · davon 56 Live-Seiten mit 190 Befunden · ältester 31 Tage · Frist 14 Tage.**
+**330 offene Befunde auf 93 Seiten · davon 56 Live-Seiten mit 190 Befunden · ältester 31 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 333 |
-| Seiten betroffen | 94 (davon live: 56) |
+| Offene Befunde | 330 |
+| Seiten betroffen | 93 (davon live: 56) |
 | Text seit dem Befund geändert | 273 |
 | Altbestand ohne Fassungs-Hash | 5 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
@@ -33,7 +33,7 @@ _Stand 2026-11-30 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 278 von 333 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Diese Prüfung kann dir die Maschine nicht abnehmen – sie darf sie aber auch nicht verhindern.
+> **Wichtig – betrifft 278 von 330 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Diese Prüfung kann dir die Maschine nicht abnehmen – sie darf sie aber auch nicht verhindern.
 
 ## Seiten
 
@@ -1617,22 +1617,6 @@ Seite: `2026-10-12-stromfresser-im-haushalt-entlarven`
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4cd764b1692ad73a62ab --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 65cbd6b49d9411a61efa --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7bd31e392d1d9688e752 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-10-26-gastarife-vergleichen-vor-dem-herbst` · nicht im Live-Bestand · 3 Befund(e)
-
-Seite: `2026-10-26-gastarife-vergleichen-vor-dem-herbst`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `1e1a5dace5fbad19fdcf` | luecke | 1 T | Text unverändert seit dem Befund | In der Grundversorgung gilt eine eigene Kündigungsfrist von zwei Wochen. | – |
-| `a9eaa90195f4fcc7040c` | luecke | 1 T | Text unverändert seit dem Befund | Beim Strom ist der technische Wechsel seit dem 6. Juni 2025 an Werktagen binnen 24 Stunden möglich (Q2). Eine solche Frist nennt diese Seite für Gas nicht. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `b99b6a98ae803ac9e431` | praezision | 1 T | Text unverändert seit dem Befund | Ein Portal zeigt eine Auswahl, nicht den gesamten Markt. | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1e1a5dace5fbad19fdcf --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden a9eaa90195f4fcc7040c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b99b6a98ae803ac9e431 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `versicherungen` · nicht im Live-Bestand · 1 Befund(e)
