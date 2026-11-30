@@ -1750,6 +1750,19 @@ history:
     #Tagesgeld #Zinsen #KreditkarteUndKredit #BesteKreditkarte2026'
   ref: '117703422263603681'
   ai: false
+- posted_at: '2026-11-30T18:05:50.142309+01:00'
+  channel: mastodon
+  slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  title: 'Energieeffiziente Geräte: So sinken deine Fixkosten'
+  angle: nutzen
+  url: https://mastodon.social/@FranksFinanzcheck/117706480429272647
+  ok: true
+  text: '💡 Fixkosten senken: Energieeffiziente Geräte reduzieren deinen Stromverbrauch
+    gegenüber alten Dauerläufern. Kostenfresser wie alte Kühlgeräte machen oft den
+    größten Teil deiner Haushaltsstromrechnung. https://franksfinanzcheck.de/posts/2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+    #Stromsparen #Energiekosten #GeldSparenImAlltag #Energieeffiziente'
+  ref: '117706480429272647'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -1775,4 +1788,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-11-30T05:08:12.659925+01:00'
+updated_at: '2026-11-30T18:05:56.690566+01:00'
