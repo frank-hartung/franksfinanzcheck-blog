@@ -78,6 +78,8 @@ Deine **finanzielle reserve** gehört nicht auf das Girokonto. Dort ist die Gefa
 
 Ein Tagesgeldkonto ist hier die erste Wahl. Es trennt den Notgroschen strikt vom täglichen Konsum. Du kommst innerhalb eines Werktages an dein Geld. Gleichzeitig profitierst du von den aktuellen **tagesgeld zinsen**. Auch wenn die Zinsen schwanken, ist jeder Euro Ertrag besser als ein Nullzins auf dem Gehaltskonto.
 
+**Falls du ein Angebot prüfen möchtest:** Beim [Tagesgeldangebot der C24 Bank (Affiliate-Link)](/go/tagesgeld/) gelten die unmittelbar vor Abschluss ausgewiesenen Konditionen.
+
 Achte beim Vergleich der Konten auf die Einlagensicherung. In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze gesetzlich geschützt. Das ist für einen Sicherheitsbaustein wie den Notgroschen essenziell. Vermeide es, dieses Geld in Aktien oder ETFs zu stecken. Diese Anlageformen sind für den langfristigen Vermögensaufbau gedacht. Bei einem Notfall willst du nicht gezwungen sein, Anteile während eines Börsentiefs mit Verlust zu verkaufen.
 
 ## Welche Faktoren beeinflussen dein Sicherheitsbedürfnis?
