@@ -2,17 +2,17 @@
   "target": 6,
   "ready": 0,
   "pool_size": 12,
-  "generated_at": "2026-11-30T10:26:01Z",
+  "generated_at": "2026-11-30T14:36:44Z",
   "candidates": [
     {
-      "slug": "2026-11-29-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
+      "slug": "2026-11-30-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
       "ready": false,
-      "sha256": "0d1c045d7ca6da5dccf742046cf328882bf2998cdded97e81ddaece13bfbf6aa",
+      "sha256": "93e0e5737367d13828d0a024508036d28e0e296698c4e2b7bbc615fe06a05502",
       "flesch": 69.8,
-      "measured_at": "2026-11-30T10:23:42Z",
+      "measured_at": "2026-11-30T14:34:11Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
-        "🛑 2026-11-29-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
+        "🛑 2026-11-30-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
         "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
@@ -29,11 +29,11 @@
       }
     },
     {
-      "slug": "2026-11-29-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
+      "slug": "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
       "ready": false,
-      "sha256": "4424e38d2da803c803ec21b32ee39c052c4672c0cd9f0c8ecf80d00432a41d55",
+      "sha256": "35b29aba89fd3ecd640e78763ee6fd046b975c064e2704b3e75264daa8561ccc",
       "flesch": 72.9,
-      "measured_at": "2026-11-30T10:23:45Z",
+      "measured_at": "2026-11-30T14:34:14Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – fünf Minuten reichen.",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – fünf Minuten reichen."
@@ -50,14 +50,14 @@
       }
     },
     {
-      "slug": "2026-11-29-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
+      "slug": "2026-11-30-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
       "ready": false,
-      "sha256": "dd26ddf4e724ffb77c75b60c63d53e047e8b98bac8a70ea29fa1bdba6f3b2c20",
+      "sha256": "328d022cef148961e2554bd3e23b62d35a35240bd3e8ca17f6d834fabfd61a35",
       "flesch": 63.8,
-      "measured_at": "2026-11-30T10:24:10Z",
+      "measured_at": "2026-11-30T14:34:41Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
-        "🛑 2026-11-29-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
+        "🛑 2026-11-30-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
         "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
@@ -74,14 +74,14 @@
       }
     },
     {
-      "slug": "2026-11-29-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
+      "slug": "2026-11-30-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
       "ready": false,
-      "sha256": "e742ce5c8d6014410b61aa613e8a9f949d7cca175ff80a5c7d25ac0b896352df",
+      "sha256": "67ed4b8d0742b22f011b29e261be02554a529b51f1b193894a619e9f92c763cb",
       "flesch": 63.2,
-      "measured_at": "2026-11-30T10:24:35Z",
+      "measured_at": "2026-11-30T14:35:09Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
-        "🛑 2026-11-29-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
+        "🛑 2026-11-30-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
         "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
@@ -98,14 +98,14 @@
       }
     },
     {
-      "slug": "2026-11-29-heizperiode-beginn-2026-warum-der-gas-check-im-oktober",
+      "slug": "2026-11-30-heizperiode-beginn-2026-warum-der-gas-check-im-oktober",
       "ready": false,
-      "sha256": "0e0193ba386074099673d3baeb664749dba605ab277bc2018f275bc11b492c27",
+      "sha256": "c57b9cef0ffcc33dd81b0229f9be014d72071b718094c1760c154860f389ff32",
       "flesch": 62.4,
-      "measured_at": "2026-11-30T10:25:00Z",
+      "measured_at": "2026-11-30T14:35:36Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
-        "🛑 2026-11-29-heizperiode-beginn-2026-warum-der-gas-check-im-oktober: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
+        "🛑 2026-11-30-heizperiode-beginn-2026-warum-der-gas-check-im-oktober: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
         "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
@@ -122,11 +122,11 @@
       }
     },
     {
-      "slug": "2026-11-29-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+      "slug": "2026-11-30-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "ready": false,
-      "sha256": "267dbe2398e4f77498fe4f55575e33f1f705095a852e74386a5f2c04e6353b11",
+      "sha256": "7bf1b9337daa5d54f788974c09d838657d050a4e1548f3aa68f4d76171ee080f",
       "flesch": 60.6,
-      "measured_at": "2026-11-30T10:25:01Z",
+      "measured_at": "2026-11-30T14:35:37Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Viele Nutzer denken, dass 1.000 Megabit pro Sekunde alle Probleme lösen.",
       "details": [
         "RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Viele Nutzer denken, dass 1.000 Megabit pro Sekunde alle Probleme lösen."
@@ -143,14 +143,14 @@
       }
     },
     {
-      "slug": "2026-11-29-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "slug": "2026-11-30-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "ready": false,
-      "sha256": "0cf3ca5b4aaba33a22563264c201deda5e0fff2571027926fad18c39db23727b",
+      "sha256": "ed809945c709c3c226357d008b66a263fe599281b1f3582cb277e490d665ad2a",
       "flesch": 60.2,
-      "measured_at": "2026-11-30T10:25:30Z",
+      "measured_at": "2026-11-30T14:36:08Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
-        "🛑 2026-11-29-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
+        "🛑 2026-11-30-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
         "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
@@ -167,11 +167,11 @@
       }
     },
     {
-      "slug": "2026-11-29-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
+      "slug": "2026-11-30-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
       "ready": false,
-      "sha256": "4229f75e01669c164395559bfa5508e19fc08e4869de3f85e3a16afda9f20f00",
+      "sha256": "576bfc52f904082a98600dce09cdaac6552459bea13520026c08f7e8ebb2b1a1",
       "flesch": 60.5,
-      "measured_at": "2026-11-30T10:25:31Z",
+      "measured_at": "2026-11-30T14:36:10Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Welche Kosten verbergen sich hinter dem Versprechen von 0 %?",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Welche Kosten verbergen sich hinter dem Versprechen von 0 %?",
@@ -189,14 +189,14 @@
       }
     },
     {
-      "slug": "2026-11-29-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
+      "slug": "2026-11-30-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
       "ready": false,
-      "sha256": "19d4106c0fb698e84f2e54a49358af141cf81ce2ece30f9e6ca970b85754189f",
+      "sha256": "b41052018b02bc74d63187874f10aaebc5f5dbd2bdd79a445e57ab059ac9d123",
       "flesch": 66.5,
-      "measured_at": "2026-11-30T10:25:58Z",
+      "measured_at": "2026-11-30T14:36:39Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
-        "🛑 2026-11-29-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
+        "🛑 2026-11-30-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
         "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
@@ -213,11 +213,11 @@
       }
     },
     {
-      "slug": "2026-11-29-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "slug": "2026-11-30-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "ready": false,
-      "sha256": "2bd4a8824afa4d302d9f4a5fbb5a9464bb388f9c03b2c3b1437bdb4a7d5f211a",
+      "sha256": "7bcb6a4079de18b8e78123ee1ee1f522e90c5a035f33e9ea71b04cafb2454e8e",
       "flesch": 60.5,
-      "measured_at": "2026-11-30T10:26:00Z",
+      "measured_at": "2026-11-30T14:36:41Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 4 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Halte deine aktuellen Konditionen schriftlich fest und prüfe sie jährlich – fünf Minuten reichen.",
       "details": [
         "RS5: 4 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Halte deine aktuellen Konditionen schriftlich fest und prüfe sie jährlich – fünf Minuten reichen.",
@@ -235,11 +235,11 @@
       }
     },
     {
-      "slug": "2026-11-29-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
+      "slug": "2026-11-30-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
       "ready": false,
-      "sha256": "045c17518ceb4f4e7690d9d0ba7091340bff32f33a897aad7ecf8b960f7b9d7f",
+      "sha256": "12c1771c3a44f56342bbc42265328405b441db8a159c63fe82b3a7af8de9fcbe",
       "flesch": 58.7,
-      "measured_at": "2026-11-30T10:26:01Z",
+      "measured_at": "2026-11-30T14:36:42Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – 5 Minuten reichen.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – 5 Minuten reichen.",
@@ -258,11 +258,11 @@
       }
     },
     {
-      "slug": "2026-11-29-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+      "slug": "2026-11-30-wlan-verbessern-verstaerker-oder-mesh-was-passt",
       "ready": false,
-      "sha256": "5c5a6c8b47e971111443cddd940c25cecaacb13db6e3e5650e79d304108cd0ff",
+      "sha256": "667bdc8f9e3fe885d2d6ebd3a26ff6fc0f3a73aff861f33d2686eedf701ca95c",
       "flesch": 63.8,
-      "measured_at": "2026-11-29T17:39:09Z",
+      "measured_at": "2026-11-30T14:36:44Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Für ein Haus bis 150 m² reichen meist zwei Knoten.",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Für ein Haus bis 150 m² reichen meist zwei Knoten.",
@@ -281,25 +281,22 @@
     }
   ],
   "measurement": {
-    "kind": "partial",
-    "run_id": "46390174510",
+    "kind": "full",
+    "run_id": "46435209139",
     "run_attempt": "1"
   },
-  "recert": {
-    "at": "2026-11-30T10:26:01Z",
-    "renewed": [
-      "2026-11-29-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
-      "2026-11-29-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
-      "2026-11-29-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
-      "2026-11-29-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
-      "2026-11-29-heizperiode-beginn-2026-warum-der-gas-check-im-oktober",
-      "2026-11-29-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-      "2026-11-29-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
-      "2026-11-29-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
-      "2026-11-29-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
-      "2026-11-29-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
-      "2026-11-29-vorrat-planen-leicht-gemacht-so-sparst-du-beim"
-    ],
-    "tool": "scripts/reserve_recert.py"
-  }
+  "geschont": [
+    {
+      "slug": "2026-11-30-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+      "klasse": "heilbar",
+      "hits": 2,
+      "heiler": [
+        "redaktions_standard.py",
+        "check_titles.py",
+        "lesbarkeit_heiler.py",
+        "profi_polish.py"
+      ],
+      "warum": "Vorab-Befunde des Reserve-Qualitäts-Gates (RS1–RS8, Titel R1–R5, Flesch) heilen redaktions_standard.py, check_titles.py und lesbarkeit_heiler.py in der Reserve-Kette (#710)."
+    }
+  ]
 }

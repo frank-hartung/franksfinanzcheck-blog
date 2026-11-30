@@ -398,3 +398,13 @@
 {"ts": "2026-11-29T18:00:15Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
 {"ts": "2026-11-29T18:00:15Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
 {"ts": "2026-11-29T18:00:15Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 9}
+{"ts": "2026-11-30T14:52:36Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise", "rules": ["B3"]}
+{"ts": "2026-11-30T14:52:37Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
+{"ts": "2026-11-30T14:52:37Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-11-30T14:52:37Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
+{"ts": "2026-11-30T15:54:07Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
+{"ts": "2026-11-30T15:54:07Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-11-30T15:54:07Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 9}
+{"ts": "2026-11-30T16:00:07Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
+{"ts": "2026-11-30T16:00:07Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-11-30T16:00:07Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 9}

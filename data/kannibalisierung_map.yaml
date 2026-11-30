@@ -545,7 +545,11 @@ cluster:
         status: live
         rolle: "Störung: Ankunftszeit und Grund sichern, Anspruch prüfen"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-    entscheidung: "Acht Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis, Pauschalreise-Endpreis, Camping-Nacht, Urlaubsbudget, Reisekasse, Flug-Endpreis, Flugstörung. Mietwagen bleibt der Kern (zwei Rollen), alles andere sind Randrollen derselben Reisekasse."
+      - slug: "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise"
+        status: live
+        rolle: "Sparreise: Nebensaison, Ziel und Buchungszeitpunkt gegen den Ferienpreis"
+        status_massnahme: "neu 30.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
+    entscheidung: "Neun Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis, Pauschalreise-Endpreis, Camping-Nacht, Urlaubsbudget, Reisekasse, Flug-Endpreis, Flugstörung, Sparreise. Mietwagen bleibt der Kern (zwei Rollen), alles andere sind Randrollen derselben Reisekasse."
 
   # --- K16-versicherungen (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K16-versicherungen

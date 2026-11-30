@@ -7374,6 +7374,39 @@
       "herkunft": "dossier-nachlese"
     },
     {
+      "id": "5a447ca1fb86e112454d",
+      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+      "fassung_sha256": "326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79",
+      "text_sha256": "c96f22f56e4fe8620f14bc2b87349ea13b49e4bc1f7a535f7f3885893fa031d8",
+      "typ": "luecke",
+      "text": "Die Modellrechnung nutzt Referenzwerte für jährliche Ersparnisse (z. B. 120 € bei Strom), ohne eine Primärquelle oder einen Absender (wie BDEW oder VZ) für diese Marktdaten zu nennen.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "zuletzt_gesehen": "2026-11-30 16:04 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "d6fd8334ef54109d7cd5",
+      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+      "fassung_sha256": "326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79",
+      "text_sha256": "c96f22f56e4fe8620f14bc2b87349ea13b49e4bc1f7a535f7f3885893fa031d8",
+      "typ": "luecke",
+      "text": "Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (z. B. Fahrgastrechte oder Pauschalreiserecht), den die Verbraucherzentrale als zentrales Wissen für diesen Bereich ausweist.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "zuletzt_gesehen": "2026-11-30 16:04 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "e131b8407ab983849272",
+      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+      "fassung_sha256": "326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79",
+      "text_sha256": "c96f22f56e4fe8620f14bc2b87349ea13b49e4bc1f7a535f7f3885893fa031d8",
+      "typ": "praezision",
+      "text": "Die Aussage zu günstigeren Flugpreisen an Dienstagen ist ein unbelegter Markttrend; die Quelle führt 'Preise & Tarife' allgemein auf, ohne diesen spezifischen Wochentags-Vorteil zu stützen.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "zuletzt_gesehen": "2026-11-30 16:04 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "luecke",
       "text": "Die im 'Zins-Marktradar Q4 2026' genannten Benchmark-Daten für Tagesgeld (3,10–3,45 %) und Dispozinsen (11,5–13,8 %) werden der Bundesbank und BaFin zugeschrieben, sind jedoch in den Recherche-Fundstellen nicht belegt.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
@@ -7796,5 +7829,10 @@
         "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
       ]
     }
-  ]
+  ],
+  "nachlese": {
+    "zeit": "2026-11-30 16:04 UTC",
+    "ergaenzt": 3,
+    "quelle": "data/research/artikel"
+  }
 }

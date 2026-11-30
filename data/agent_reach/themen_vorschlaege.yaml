@@ -9,6 +9,20 @@
 # ============================================================
 version: 1
 vorschlaege:
+- titel: Was beim Wechsel der Kfz-Versicherung zu beachten ist
+  url: https://www.tagesschau.de/wirtschaft/verbraucher/auto-kfz-versicherung-wechsel-100.html
+  quelle: Tagesschau Wirtschaft (RSS)
+  erfasst: '2026-11-30T17:05:51'
+  brief: ''
+  status: offen
+  notiz: RSS-Trigger des Schaltwerks – Quellenprüfung erforderlich.
+- titel: Deutsche Inflationsrate sinkt im November auf 2,6 Prozent
+  url: https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html
+  quelle: Tagesschau Wirtschaft (RSS)
+  erfasst: '2026-11-30T17:05:51'
+  brief: ''
+  status: offen
+  notiz: RSS-Trigger des Schaltwerks – Quellenprüfung erforderlich.
 - titel: Einigung im Tarifstreit der Metall- und Elektroindustrie
   url: https://www.tagesschau.de/wirtschaft/tarifabschluss-metall-elektroindustrie-100.html
   quelle: Tagesschau Wirtschaft (RSS)
@@ -422,4 +436,4 @@ vorschlaege:
   brief: 2026-09-28-internet-recherche.json
   status: offen
   notiz: Automatisch erfasst aus 2026-09-28-internet-recherche.json – Quellenprüfung erforderlich.
-zuletzt_ergaenzt: '2026-11-27T01:31:30'
+zuletzt_ergaenzt: '2026-11-30T17:05:51'
