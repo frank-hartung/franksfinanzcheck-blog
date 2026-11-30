@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "erzeugt": "2026-11-30 10:04 UTC",
+  "erzeugt": "2026-11-30 20:04 UTC",
   "uebersicht": {
-    "gesamt": 155,
+    "gesamt": 157,
     "ratgeber": 6,
-    "faellig": 11,
+    "faellig": 12,
     "vorlauf": 0,
     "bearbeitet": 10,
     "budget": 10,
     "budget_quelle": "Sockel (Erstellungstakt (--neu))",
     "geo_schnitt": 91,
-    "befunde": 336,
-    "befunde_im_lauf": 0,
+    "befunde": 340,
+    "befunde_im_lauf": 6,
     "fachbefunde": [
       {
         "id": "1b7c9b9cac0290f71242",
@@ -1081,51 +1081,6 @@
         "fassung_sha256": "111ecf33a147bd4e0453f6bcf68e094185835ce9b73b59cd09e57bb573aca719",
         "text_sha256": "b45594c74aad9f7e89f0da0baf59a6725936ba352b7576d237cc771bb90b44a6",
         "zuletzt_gesehen": "2026-11-23 15:18 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Die Angabe, dass ein Gaslieferantenwechsel bei 20.000 kWh im Januar 2026 im Schnitt etwa 360 € spart, fehlt jede Quellenangabe.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "334751e6f61ad0033fe4",
-        "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
-        "fassung_sha256": "3fed6bd3e4f6d267d90a9b21a247e4048c242bef0fd35493e70aac394fc5bb9a",
-        "zuletzt_gesehen": "2026-11-02 12:50 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Die Faustregel der Verbraucherzentrale, dass pro Grad weniger Raumtemperatur der Heizbedarf um etwa 6 % sinkt, wird ohne Quelle angegeben.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "36759a5efe5e8e5163d0",
-        "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
-        "fassung_sha256": "3fed6bd3e4f6d267d90a9b21a247e4048c242bef0fd35493e70aac394fc5bb9a",
-        "zuletzt_gesehen": "2026-11-02 12:50 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Die Rechnung „1 Cent pro kWh bei 18.000 kWh Jahresverbrauch ergibt rund 180 € im Jahr“ wird nicht belegt.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "942922d1afd7844618e9",
-        "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
-        "fassung_sha256": "3fed6bd3e4f6d267d90a9b21a247e4048c242bef0fd35493e70aac394fc5bb9a",
-        "zuletzt_gesehen": "2026-11-02 12:50 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Die Aussage „Die besten Tarife findest du über unseren Partner‑Vergleich“ ist ein Superlativ ohne messbare Daten oder Vergleichskriterien.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "d41f0d5ce8798df0211b",
-        "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
-        "fassung_sha256": "3fed6bd3e4f6d267d90a9b21a247e4048c242bef0fd35493e70aac394fc5bb9a",
-        "zuletzt_gesehen": "2026-11-02 12:50 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Der BDEW‑Durchschnittspreis von 11,93 Cent/kWh für 2026 wird ohne Quellenangabe genannt.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "e139d0769faadd04392a",
-        "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
-        "fassung_sha256": "3fed6bd3e4f6d267d90a9b21a247e4048c242bef0fd35493e70aac394fc5bb9a",
-        "zuletzt_gesehen": "2026-11-02 12:50 UTC"
       },
       {
         "typ": "praezision",
@@ -3427,6 +3382,105 @@
       },
       {
         "typ": "luecke",
+        "text": "Kabel‑Internet kann also höhere Spitzenwerte erreichen, weil das Signal weniger gedämpft wird.",
+        "stelle": "Kabel‑Internet kann also höhere Spitzenwerte erreichen, weil das Signal weniger gedämpft wird.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+        "id": "0e80dfd1e45d7824d219",
+        "slug": "2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl",
+        "fassung_sha256": "93c704601b3cae86d61ce461928e5cff04e6a82cdebb20e3e187b2287a9467a6",
+        "text_sha256": "008c012c387745ee80c41f42992948925ea113c598e60f91c07a26f9af845604",
+        "zuletzt_gesehen": "2026-11-30 20:04 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "DSL bleibt jedoch überall dort verfügbar, wo ein Telefonanschluss existiert.",
+        "stelle": "DSL bleibt jedoch überall dort verfügbar, wo ein Telefonanschluss existiert.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+        "id": "1bf77a835764793d6025",
+        "slug": "2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl",
+        "fassung_sha256": "93c704601b3cae86d61ce461928e5cff04e6a82cdebb20e3e187b2287a9467a6",
+        "text_sha256": "008c012c387745ee80c41f42992948925ea113c598e60f91c07a26f9af845604",
+        "zuletzt_gesehen": "2026-11-30 20:04 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Ein regelmäßiger Anbieterwechsel sichert dir attraktive Neukunden- und Wechselboni für schnelles Internet zum Bestpreis.",
+        "stelle": "Ein regelmäßiger Anbieterwechsel sichert dir attraktive Neukunden- und Wechselboni für schnelles Internet zum Bestpreis.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+        "id": "80909d5c513d010ab789",
+        "slug": "2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl",
+        "fassung_sha256": "93c704601b3cae86d61ce461928e5cff04e6a82cdebb20e3e187b2287a9467a6",
+        "text_sha256": "008c012c387745ee80c41f42992948925ea113c598e60f91c07a26f9af845604",
+        "zuletzt_gesehen": "2026-11-30 20:04 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich.",
+        "stelle": "Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich.",
+        "beleg": "",
+        "id": "17bcdecab3df3df6d4e6",
+        "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+        "fassung_sha256": "bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b",
+        "text_sha256": "c67f67ed746ef831039f5cbff3997bf501462f238e2cf8bc304f817cbfb02423",
+        "zuletzt_gesehen": "2026-11-30 20:04 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate.",
+        "stelle": "Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate.",
+        "beleg": "",
+        "id": "7b4ad9c262c2cc96bdfc",
+        "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+        "fassung_sha256": "bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b",
+        "text_sha256": "c67f67ed746ef831039f5cbff3997bf501462f238e2cf8bc304f817cbfb02423",
+        "zuletzt_gesehen": "2026-11-30 20:04 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze gesetzlich geschützt.",
+        "stelle": "In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze gesetzlich geschützt.",
+        "beleg": "",
+        "id": "acc219bc2c81a68fda1d",
+        "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+        "fassung_sha256": "bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b",
+        "text_sha256": "c67f67ed746ef831039f5cbff3997bf501462f238e2cf8bc304f817cbfb02423",
+        "zuletzt_gesehen": "2026-11-30 20:04 UTC"
+      },
+      {
+        "id": "5a447ca1fb86e112454d",
+        "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+        "fassung_sha256": "326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79",
+        "text_sha256": "c96f22f56e4fe8620f14bc2b87349ea13b49e4bc1f7a535f7f3885893fa031d8",
+        "typ": "luecke",
+        "text": "Die Modellrechnung nutzt Referenzwerte für jährliche Ersparnisse (z. B. 120 € bei Strom), ohne eine Primärquelle oder einen Absender (wie BDEW oder VZ) für diese Marktdaten zu nennen.",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "zuletzt_gesehen": "2026-11-30 16:04 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "d6fd8334ef54109d7cd5",
+        "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+        "fassung_sha256": "326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79",
+        "text_sha256": "c96f22f56e4fe8620f14bc2b87349ea13b49e4bc1f7a535f7f3885893fa031d8",
+        "typ": "luecke",
+        "text": "Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (z. B. Fahrgastrechte oder Pauschalreiserecht), den die Verbraucherzentrale als zentrales Wissen für diesen Bereich ausweist.",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "zuletzt_gesehen": "2026-11-30 16:04 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "e131b8407ab983849272",
+        "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+        "fassung_sha256": "326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79",
+        "text_sha256": "c96f22f56e4fe8620f14bc2b87349ea13b49e4bc1f7a535f7f3885893fa031d8",
+        "typ": "praezision",
+        "text": "Die Aussage zu günstigeren Flugpreisen an Dienstagen ist ein unbelegter Markttrend; die Quelle führt 'Preise & Tarife' allgemein auf, ohne diesen spezifischen Wochentags-Vorteil zu stützen.",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "zuletzt_gesehen": "2026-11-30 16:04 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "typ": "luecke",
         "text": "Die im 'Zins-Marktradar Q4 2026' genannten Benchmark-Daten für Tagesgeld (3,10–3,45 %) und Dispozinsen (11,5–13,8 %) werden der Bundesbank und BaFin zugeschrieben, sind jedoch in den Recherche-Fundstellen nicht belegt.",
         "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
         "id": "760cdea8544be9d1c7c0",
@@ -3543,14 +3597,14 @@
     ],
     "geo_luecken": {
       "Konkrete Zahlen/Euro-Beträge im Text (Zitierbarkeit)": 13,
-      "Mindestens eine Tabelle (extrahierbare Struktur)": 16,
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 28,
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 10,
-      "Sichtbares Prüfdatum (`faktencheck:`)": 11,
+      "Mindestens eine Tabelle (extrahierbare Struktur)": 17,
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 30,
+      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 11,
+      "Sichtbares Prüfdatum (`faktencheck:`)": 12,
       "FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)": 3
     },
-    "deckung_prozent": 269.5,
-    "bedarf_je_woche": 26.0,
+    "deckung_prozent": 266.3,
+    "bedarf_je_woche": 26.3,
     "abbau_tage": 1,
     "nachhol_frist_tage": 7,
     "abbrueche": 0
@@ -7374,6 +7428,72 @@
       "herkunft": "dossier-nachlese"
     },
     {
+      "typ": "luecke",
+      "text": "Kabel‑Internet kann also höhere Spitzenwerte erreichen, weil das Signal weniger gedämpft wird.",
+      "stelle": "Kabel‑Internet kann also höhere Spitzenwerte erreichen, weil das Signal weniger gedämpft wird.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "id": "0e80dfd1e45d7824d219",
+      "slug": "2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl",
+      "fassung_sha256": "93c704601b3cae86d61ce461928e5cff04e6a82cdebb20e3e187b2287a9467a6",
+      "text_sha256": "008c012c387745ee80c41f42992948925ea113c598e60f91c07a26f9af845604",
+      "zuletzt_gesehen": "2026-11-30 20:04 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "DSL bleibt jedoch überall dort verfügbar, wo ein Telefonanschluss existiert.",
+      "stelle": "DSL bleibt jedoch überall dort verfügbar, wo ein Telefonanschluss existiert.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "id": "1bf77a835764793d6025",
+      "slug": "2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl",
+      "fassung_sha256": "93c704601b3cae86d61ce461928e5cff04e6a82cdebb20e3e187b2287a9467a6",
+      "text_sha256": "008c012c387745ee80c41f42992948925ea113c598e60f91c07a26f9af845604",
+      "zuletzt_gesehen": "2026-11-30 20:04 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Ein regelmäßiger Anbieterwechsel sichert dir attraktive Neukunden- und Wechselboni für schnelles Internet zum Bestpreis.",
+      "stelle": "Ein regelmäßiger Anbieterwechsel sichert dir attraktive Neukunden- und Wechselboni für schnelles Internet zum Bestpreis.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "id": "80909d5c513d010ab789",
+      "slug": "2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl",
+      "fassung_sha256": "93c704601b3cae86d61ce461928e5cff04e6a82cdebb20e3e187b2287a9467a6",
+      "text_sha256": "008c012c387745ee80c41f42992948925ea113c598e60f91c07a26f9af845604",
+      "zuletzt_gesehen": "2026-11-30 20:04 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich.",
+      "stelle": "Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich.",
+      "beleg": "",
+      "id": "17bcdecab3df3df6d4e6",
+      "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+      "fassung_sha256": "bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b",
+      "text_sha256": "c67f67ed746ef831039f5cbff3997bf501462f238e2cf8bc304f817cbfb02423",
+      "zuletzt_gesehen": "2026-11-30 20:04 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate.",
+      "stelle": "Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate.",
+      "beleg": "",
+      "id": "7b4ad9c262c2cc96bdfc",
+      "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+      "fassung_sha256": "bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b",
+      "text_sha256": "c67f67ed746ef831039f5cbff3997bf501462f238e2cf8bc304f817cbfb02423",
+      "zuletzt_gesehen": "2026-11-30 20:04 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze gesetzlich geschützt.",
+      "stelle": "In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze gesetzlich geschützt.",
+      "beleg": "",
+      "id": "acc219bc2c81a68fda1d",
+      "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+      "fassung_sha256": "bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b",
+      "text_sha256": "c67f67ed746ef831039f5cbff3997bf501462f238e2cf8bc304f817cbfb02423",
+      "zuletzt_gesehen": "2026-11-30 20:04 UTC"
+    },
+    {
       "id": "5a447ca1fb86e112454d",
       "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
       "fassung_sha256": "326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79",
@@ -7571,8 +7691,8 @@
     "stichtag": "2026-11-30",
     "basis": "2026-11-30",
     "projiziert": false,
-    "artikel": 155,
-    "faellig": 12,
+    "artikel": 157,
+    "faellig": 13,
     "ueberfaellig": 1,
     "ueberfaellig_max_tage": 1,
     "naechste_frist": {
@@ -7583,21 +7703,30 @@
     "budget": 10,
     "laeufe_je_tag": 1.0,
     "kapazitaet_je_tag": 10.0,
-    "bedarf_je_tag": 3.711,
-    "bedarf_je_woche": 26.0,
-    "deckung_prozent": 269.5,
+    "bedarf_je_tag": 3.756,
+    "bedarf_je_woche": 26.3,
+    "deckung_prozent": 266.3,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 1,
     "verletzungen_alt": 1,
-    "verletzungen_neu": 1,
+    "verletzungen_neu": 2,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
     "verletzungen": [
       {
-        "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
-        "titel": "Urlaub trotz kleinem Budget: Clevere Tricks für die Reise",
+        "slug": "2026-11-30-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+        "titel": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
+        "frist": "2026-11-30",
+        "tag": "2026-12-01",
+        "tage_zu_spaet": 1,
+        "vorher_faellig": false,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-11-30-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+        "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
         "frist": "2026-11-30",
         "tag": "2026-12-01",
         "tage_zu_spaet": 1,
@@ -7614,7 +7743,7 @@
         "folgeprüfung": false
       }
     ],
-    "offen_im_horizont": 155,
+    "offen_im_horizont": 157,
     "puenktlich": false,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
@@ -7623,18 +7752,29 @@
       "tage": 120,
       "weg_frei": false,
       "erstverletzung": "2026-12-01",
-      "erstverletzung_seite": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+      "erstverletzung_seite": "2026-11-30-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "erstverletzung_frist": "2026-11-30",
-      "verletzungen": 1,
-      "seiten": 1,
+      "verletzungen": 2,
+      "seiten": 2,
       "rueckstand_verletzungen": 1
     }
   },
   "abbrueche": [],
   "arbeitsvorrat": [
     {
-      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
-      "titel": "Urlaub trotz kleinem Budget: Clevere Tricks für die Reise",
+      "slug": "2026-11-30-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "titel": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "faellig": true,
+      "frist": null,
+      "geo": 67,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "faellig"
+    },
+    {
+      "slug": "2026-11-30-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+      "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "faellig": true,
       "frist": null,
@@ -7646,8 +7786,19 @@
   ],
   "offen": [
     {
-      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
-      "titel": "Urlaub trotz kleinem Budget: Clevere Tricks für die Reise",
+      "slug": "2026-11-30-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "titel": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "faellig": true,
+      "frist": null,
+      "geo": 67,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "faellig"
+    },
+    {
+      "slug": "2026-11-30-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+      "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "faellig": true,
       "frist": null,
@@ -7660,7 +7811,7 @@
   "vorlauf": [],
   "laeufe": [
     {
-      "slug": "2026-11-29-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
+      "slug": "2026-11-30-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
       "titel": "Carsharing oder eigenes Auto: Welche Kosten fallen an?",
       "fassung_sha256": "3df7d1b2b2a0b718c359d3addbb9bf151b0324c69c578679f9e1f53d422e0037",
       "text_sha256": "c626cb71089c36b645bc135ffc712225bb20adf244f280402a3021cc47a8ef5c",
@@ -7677,7 +7828,7 @@
       ]
     },
     {
-      "slug": "2026-11-29-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
+      "slug": "2026-11-30-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
       "titel": "Ferienwohnungen vergleichen: Was kostet eine Nacht mit",
       "fassung_sha256": "4ec01edfb0309c488c2be1ee48afd8f824663d621bb51050831501482c2c487b",
       "text_sha256": "d765e29a2904f7d22ce19c3c25afce67f00b015901332d1a63d1dcc8cc12620e",
@@ -7694,7 +7845,7 @@
       ]
     },
     {
-      "slug": "2026-11-29-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
+      "slug": "2026-11-30-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
       "titel": "Handy-Kosten senken: So entlarvst du teure Tarif-Fallen",
       "fassung_sha256": "4982794ddce241b8c8cf0907b593257b554494411ba6cef42eda7ef3fed58161",
       "text_sha256": "289bf96c3248e9c78e11a813ad111566a2670daf731097fb148058620686bdc9",
@@ -7711,7 +7862,7 @@
       ]
     },
     {
-      "slug": "2026-11-29-heizperiode-beginn-2026-warum-der-gas-check-im-oktober",
+      "slug": "2026-11-30-heizperiode-beginn-2026-warum-der-gas-check-im-oktober",
       "titel": "Heizperiode Beginn 2026: Warum der Gas-Check im Oktober",
       "fassung_sha256": "7d89495c772c20eb493e045855471b6d9677f9487ad4ea0af42879130170670d",
       "text_sha256": "99d7634dd6c34c2ec121a753b3209b14afd2b421009a0295cef768713609abdc",
@@ -7728,7 +7879,7 @@
       ]
     },
     {
-      "slug": "2026-11-29-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+      "slug": "2026-11-30-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "titel": "Homeoffice zu zweit: Reicht deine Leitung wirklich aus?",
       "fassung_sha256": "8cac8a2b9523d0cb30d2832ffa304ee297dc47d3642ef1afb63e7916dcca07fa",
       "text_sha256": "c62f7ac39f3565d49cadc1b0b5998de7562ff66bc04420682e2b404e1cc24b78",
@@ -7745,7 +7896,43 @@
       ]
     },
     {
-      "slug": "2026-11-29-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "slug": "2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl",
+      "titel": "Kabel-Internet vs. DSL: Was ist 2026 die bessere Wahl?",
+      "fassung_sha256": "93c704601b3cae86d61ce461928e5cff04e6a82cdebb20e3e187b2287a9467a6",
+      "text_sha256": "008c012c387745ee80c41f42992948925ea113c598e60f91c07a26f9af845604",
+      "bereich": "artikel",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "treffer": 1,
+      "quellen": 1,
+      "befunde": [
+        {
+          "typ": "luecke",
+          "text": "Kabel‑Internet kann also höhere Spitzenwerte erreichen, weil das Signal weniger gedämpft wird.",
+          "stelle": "Kabel‑Internet kann also höhere Spitzenwerte erreichen, weil das Signal weniger gedämpft wird.",
+          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+        },
+        {
+          "typ": "luecke",
+          "text": "DSL bleibt jedoch überall dort verfügbar, wo ein Telefonanschluss existiert.",
+          "stelle": "DSL bleibt jedoch überall dort verfügbar, wo ein Telefonanschluss existiert.",
+          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+        },
+        {
+          "typ": "luecke",
+          "text": "Ein regelmäßiger Anbieterwechsel sichert dir attraktive Neukunden- und Wechselboni für schnelles Internet zum Bestpreis.",
+          "stelle": "Ein regelmäßiger Anbieterwechsel sichert dir attraktive Neukunden- und Wechselboni für schnelles Internet zum Bestpreis.",
+          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+        }
+      ],
+      "geo": 50,
+      "fehler": [],
+      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen",
+      "aenderungen": [
+        "faktencheck: 2026-11-30"
+      ]
+    },
+    {
+      "slug": "2026-11-30-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "titel": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
       "fassung_sha256": "9e809a22c8e660c987af8c495b1852c197d28b02d43138d67afc73d6d5258328",
       "text_sha256": "0b669f40c77ba0dafb5f607a6112da6c1af178a7d1289fec4650b53d08c40408",
@@ -7762,9 +7949,9 @@
       ]
     },
     {
-      "slug": "2026-11-29-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
+      "slug": "2026-11-30-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
       "titel": "Kreditkarte: Ohne Fremdwährungsgebühr 2026",
-      "fassung_sha256": "6b393692950b2ef9ffd66c3659f8badd1263d41ed262b3e2cda45405546a7759",
+      "fassung_sha256": "c11d262a2e06cc3bd1d00d317ace8264eef6755c873c6d71c7b95869c9b3861b",
       "text_sha256": "b53f3840df02c904e1dd0be20480d03b8d690d39b3bd741c2b26d08c6096ad75",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
@@ -7779,9 +7966,9 @@
       ]
     },
     {
-      "slug": "2026-11-29-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
+      "slug": "2026-11-30-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
       "titel": "Lebensmittel retten: Clever planen statt teuer wegwerfen",
-      "fassung_sha256": "a6ef156267a3bf094631cc99b7cfb9f25ad32dfb75da94d65790f38ec262a1c3",
+      "fassung_sha256": "5d809dea919ddf19b84bef5c800da4816d7f4dc1346f09c52282bded2f82295d",
       "text_sha256": "5dc73814974703534a4c4c75f75a3e9003298157e38b9950bb8d351ccf015444",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
@@ -7796,43 +7983,42 @@
       ]
     },
     {
-      "slug": "2026-11-29-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
-      "titel": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
-      "fassung_sha256": "afc62c7d6242513102019cb0c4081e8c33422b7c9ac6eed0f0f360eb62b98dc3",
-      "text_sha256": "586aae41ed3d882d496f68355b010e5dfdcf880dc4a9a269b0f9a5bcecf0105c",
+      "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+      "titel": "Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?",
+      "fassung_sha256": "bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b",
+      "text_sha256": "c67f67ed746ef831039f5cbff3997bf501462f238e2cf8bc304f817cbfb02423",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 0,
-      "quellen": 0,
-      "befunde": [],
-      "geo": 67,
-      "fehler": [],
-      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
+      "treffer": 1,
+      "quellen": 1,
+      "befunde": [
+        {
+          "typ": "luecke",
+          "text": "In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze gesetzlich geschützt.",
+          "stelle": "In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze gesetzlich geschützt.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich.",
+          "stelle": "Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate.",
+          "stelle": "Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate.",
+          "beleg": ""
+        }
+      ],
+      "geo": 50,
+      "fehler": [
+        "Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
+      ],
+      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen",
       "aenderungen": [
-        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
-      ]
-    },
-    {
-      "slug": "2026-11-29-wlan-verbessern-verstaerker-oder-mesh-was-passt",
-      "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
-      "fassung_sha256": "b7531a3ada5f2a14c6dbee01ca3d0afafa4687e4dcdb7b0cb789ba4812936411",
-      "text_sha256": "cf70fbcde43eb3844cabee66c16b474cfe2df9c5d37d88503339c4b2e6748588",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 0,
-      "quellen": 0,
-      "befunde": [],
-      "geo": 67,
-      "fehler": [],
-      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
-      "aenderungen": [
-        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
+        "faktencheck: 2026-11-30"
       ]
     }
-  ],
-  "nachlese": {
-    "zeit": "2026-11-30 16:04 UTC",
-    "ergaenzt": 3,
-    "quelle": "data/research/artikel"
-  }
+  ]
 }
