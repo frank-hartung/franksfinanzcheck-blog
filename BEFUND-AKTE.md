@@ -8,7 +8,7 @@ _Stand 2026-11-30 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 |---|---|
 | Offene Befunde | 337 |
 | Seiten betroffen | 96 (davon live: 55) |
-| Text seit dem Befund geändert | 271 |
+| Text seit dem Befund geändert | 274 |
 | Altbestand ohne Fassungs-Hash | 5 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
 | Entfallen (Beitrag entfernt, s. data/faktenfrische_entfernt.yaml) | 3 |
@@ -33,7 +33,7 @@ _Stand 2026-11-30 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 276 von 337 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Diese Prüfung kann dir die Maschine nicht abnehmen – sie darf sie aber auch nicht verhindern.
+> **Wichtig – betrifft 279 von 337 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Diese Prüfung kann dir die Maschine nicht abnehmen – sie darf sie aber auch nicht verhindern.
 
 ## Seiten
 
@@ -1483,6 +1483,22 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden a974800265fc407704a
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ba51d8984cf91fffd212 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
+### `2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt` · nicht im Live-Bestand · 3 Befund(e)
+
+Seite: `2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `17bcdecab3df3df6d4e6` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich. | – |
+| `7b4ad9c262c2cc96bdfc` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate. | – |
+| `acc219bc2c81a68fda1d` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze gesetzlich geschützt. | – |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 17bcdecab3df3df6d4e6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7b4ad9c262c2cc96bdfc --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden acc219bc2c81a68fda1d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
 ### `2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise` · nicht im Live-Bestand · 3 Befund(e)
 
 Seite: `2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise`
@@ -1657,22 +1673,6 @@ Seite: `2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl`
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0e80dfd1e45d7824d219 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1bf77a835764793d6025 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 80909d5c513d010ab789 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt` · nicht im Live-Bestand · 3 Befund(e)
-
-Seite: `2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `17bcdecab3df3df6d4e6` | luecke | 0 T | Text unverändert seit dem Befund | Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich. | – |
-| `7b4ad9c262c2cc96bdfc` | luecke | 0 T | Text unverändert seit dem Befund | Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate. | – |
-| `acc219bc2c81a68fda1d` | luecke | 0 T | Text unverändert seit dem Befund | In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze gesetzlich geschützt. | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 17bcdecab3df3df6d4e6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7b4ad9c262c2cc96bdfc --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden acc219bc2c81a68fda1d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-09-wlan-verbessern-mesh-system-oder-repeater-im-check` · nicht im Live-Bestand · 3 Befund(e)
