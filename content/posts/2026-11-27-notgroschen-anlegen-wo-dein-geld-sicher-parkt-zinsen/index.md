@@ -3,7 +3,9 @@ title: "Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen"
 description: "Wo solltest du deinen Notgroschen anlegen? Erfahre, wie du beim Tagesgeld Vergleich die besten Zinsen findest und dein Erspartes clever vor Inflation schü."
 kurzantwort: Ein Notgroschen sollte immer getrennt vom Alltagskonto liegen, um Impulskäufe zu vermeiden. Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren, ohne unnötiges Risiko einzugehen.
 date: 2026-11-30T09:23:54Z
-draft: false
+draft: true
+cadence_demoted: 2026-11-30T10:04:29Z
+cadence_grund: "faktenfrische: 35d43e7146e4b6a23a6e (luecke): Der als Rechenbasis genutzte Zinssatz von 3,5 % für Tagesgeld ist nicht durch aktuelle Marktdaten oder Zinsstatistiken in den Funds…"
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"

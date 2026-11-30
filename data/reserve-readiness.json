@@ -2,14 +2,14 @@
   "target": 6,
   "ready": 0,
   "pool_size": 12,
-  "generated_at": "2026-11-29T17:39:09Z",
+  "generated_at": "2026-11-30T10:26:01Z",
   "candidates": [
     {
       "slug": "2026-11-29-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
       "ready": false,
-      "sha256": "2a7337b3c657b1c7165a0b63c765ce95a203f2d8cac9661c275e32e2c1d1bc61",
+      "sha256": "0d1c045d7ca6da5dccf742046cf328882bf2998cdded97e81ddaece13bfbf6aa",
       "flesch": 69.8,
-      "measured_at": "2026-11-29T17:36:38Z",
+      "measured_at": "2026-11-30T10:23:42Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-11-29-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -31,9 +31,9 @@
     {
       "slug": "2026-11-29-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
       "ready": false,
-      "sha256": "4503a8ae1befd43e66d8b2dbe379685e7ab5c1fa3152139be19a4d6b978e14e0",
+      "sha256": "4424e38d2da803c803ec21b32ee39c052c4672c0cd9f0c8ecf80d00432a41d55",
       "flesch": 72.9,
-      "measured_at": "2026-11-29T17:36:40Z",
+      "measured_at": "2026-11-30T10:23:45Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – fünf Minuten reichen.",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – fünf Minuten reichen."
@@ -52,9 +52,9 @@
     {
       "slug": "2026-11-29-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
       "ready": false,
-      "sha256": "66c03e4aff4666d2f6f4b071913ffa2c987dd20a5183b6fbc3dcbc88574d9c01",
+      "sha256": "dd26ddf4e724ffb77c75b60c63d53e047e8b98bac8a70ea29fa1bdba6f3b2c20",
       "flesch": 63.8,
-      "measured_at": "2026-11-29T17:37:07Z",
+      "measured_at": "2026-11-30T10:24:10Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-11-29-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -76,9 +76,9 @@
     {
       "slug": "2026-11-29-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
       "ready": false,
-      "sha256": "0d60ac0952e1bc6b8b2e729ac832d2e659cf343ace39fc7815fa13c97b8de49a",
+      "sha256": "e742ce5c8d6014410b61aa613e8a9f949d7cca175ff80a5c7d25ac0b896352df",
       "flesch": 63.2,
-      "measured_at": "2026-11-29T17:37:35Z",
+      "measured_at": "2026-11-30T10:24:35Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-11-29-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -100,9 +100,9 @@
     {
       "slug": "2026-11-29-heizperiode-beginn-2026-warum-der-gas-check-im-oktober",
       "ready": false,
-      "sha256": "7ca265326eab9657af32e9c0a759258bf9e0291d7150ce6533468179b1469b90",
+      "sha256": "0e0193ba386074099673d3baeb664749dba605ab277bc2018f275bc11b492c27",
       "flesch": 62.4,
-      "measured_at": "2026-11-29T17:38:02Z",
+      "measured_at": "2026-11-30T10:25:00Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-11-29-heizperiode-beginn-2026-warum-der-gas-check-im-oktober: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -124,9 +124,9 @@
     {
       "slug": "2026-11-29-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "ready": false,
-      "sha256": "c25bf9c934aef80fd843e1f91aafd584ec2bcf5fc0895a980b94ea1752a24402",
+      "sha256": "267dbe2398e4f77498fe4f55575e33f1f705095a852e74386a5f2c04e6353b11",
       "flesch": 60.6,
-      "measured_at": "2026-11-29T17:38:03Z",
+      "measured_at": "2026-11-30T10:25:01Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Viele Nutzer denken, dass 1.000 Megabit pro Sekunde alle Probleme lösen.",
       "details": [
         "RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Viele Nutzer denken, dass 1.000 Megabit pro Sekunde alle Probleme lösen."
@@ -145,9 +145,9 @@
     {
       "slug": "2026-11-29-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "ready": false,
-      "sha256": "1b968c2e21a1071696a5b6fda7f4706bb515150c0bc6ded3ee15c44a4fdab14a",
+      "sha256": "0cf3ca5b4aaba33a22563264c201deda5e0fff2571027926fad18c39db23727b",
       "flesch": 60.2,
-      "measured_at": "2026-11-29T17:38:34Z",
+      "measured_at": "2026-11-30T10:25:30Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-11-29-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -169,13 +169,13 @@
     {
       "slug": "2026-11-29-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
       "ready": false,
-      "sha256": "b3418aa51a688ab4943832848a82a5e19da931dd2c625ffd4ec366d7465a18fd",
+      "sha256": "4229f75e01669c164395559bfa5508e19fc08e4869de3f85e3a16afda9f20f00",
       "flesch": 60.5,
-      "measured_at": "2026-11-29T17:38:36Z",
+      "measured_at": "2026-11-30T10:25:31Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Welche Kosten verbergen sich hinter dem Versprechen von 0 %?",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Welche Kosten verbergen sich hinter dem Versprechen von 0 %?",
-        "Umfang: 1177 Wörter / 8691 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
+        "Umfang: 1184 Wörter / 8760 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
       ],
       "score": 0.935,
       "parts": {
@@ -191,9 +191,9 @@
     {
       "slug": "2026-11-29-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
       "ready": false,
-      "sha256": "32e5fb618b17f08083bcb7a5c38fd51f8c58802874f34292b602c39f51730842",
+      "sha256": "19d4106c0fb698e84f2e54a49358af141cf81ce2ece30f9e6ca970b85754189f",
       "flesch": 66.5,
-      "measured_at": "2026-11-29T17:39:05Z",
+      "measured_at": "2026-11-30T10:25:58Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-11-29-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -215,9 +215,9 @@
     {
       "slug": "2026-11-29-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "ready": false,
-      "sha256": "47d9fe6300a132cc7ffa9b369ee8d1b4f9f20dbd0f345c7a6cc1e3288c0f092c",
+      "sha256": "2bd4a8824afa4d302d9f4a5fbb5a9464bb388f9c03b2c3b1437bdb4a7d5f211a",
       "flesch": 60.5,
-      "measured_at": "2026-11-29T17:39:07Z",
+      "measured_at": "2026-11-30T10:26:00Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 4 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Halte deine aktuellen Konditionen schriftlich fest und prüfe sie jährlich – fünf Minuten reichen.",
       "details": [
         "RS5: 4 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Halte deine aktuellen Konditionen schriftlich fest und prüfe sie jährlich – fünf Minuten reichen.",
@@ -237,9 +237,9 @@
     {
       "slug": "2026-11-29-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
       "ready": false,
-      "sha256": "cc5432cd8ee7b7a6ee9694f6e90a6d7ef9247c9b7a9cc1377a1387ba1567f99b",
+      "sha256": "045c17518ceb4f4e7690d9d0ba7091340bff32f33a897aad7ecf8b960f7b9d7f",
       "flesch": 58.7,
-      "measured_at": "2026-11-29T17:39:08Z",
+      "measured_at": "2026-11-30T10:26:01Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – 5 Minuten reichen.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – 5 Minuten reichen.",
@@ -281,8 +281,25 @@
     }
   ],
   "measurement": {
-    "kind": "full",
-    "run_id": "46287946727",
+    "kind": "partial",
+    "run_id": "46390174510",
     "run_attempt": "1"
+  },
+  "recert": {
+    "at": "2026-11-30T10:26:01Z",
+    "renewed": [
+      "2026-11-29-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
+      "2026-11-29-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
+      "2026-11-29-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
+      "2026-11-29-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
+      "2026-11-29-heizperiode-beginn-2026-warum-der-gas-check-im-oktober",
+      "2026-11-29-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+      "2026-11-29-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "2026-11-29-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
+      "2026-11-29-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
+      "2026-11-29-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "2026-11-29-vorrat-planen-leicht-gemacht-so-sparst-du-beim"
+    ],
+    "tool": "scripts/reserve_recert.py"
   }
 }
