@@ -33,7 +33,18 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 4ad48ff9c7f47e03f3fb2ab08568c6834c0d5a58bf3ba59e1aa8a7d44a247ffc
     geprueft_am: 2026-11-30
-faktencheck: 2026-11-30
+quellen:
+  - id: "Q1"
+    titel: "Wirtschaftsrechnungen: Konsumausgaben privater Haushalte"
+    url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/_inhalt.html"
+    herausgeber: "Statistisches Bundesamt"
+    datum: "2026-11-30"
+  - id: "Q2"
+    titel: "Haushaltsbuch führen: So behalten Sie Ihre Ausgaben im Blick"
+    url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-so-behalten-sie-ihre-ausgaben-im-blick-10496"
+    herausgeber: "Verbraucherzentrale"
+    datum: "2026-11-30"
+faktencheck: "2026-11-30"
 ---
 
 Notgroschen höhe im Check: Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt am Montagmorgen den Geist auf. Am Dienstag macht der Auspuff deines Autos seltsame Geräusche. Solche Momente prüfen deine Nerven und dein Bankkonto. Ohne einen Plan greifst du jetzt zum teuren Dispokredit.
@@ -90,6 +101,8 @@ Deine **finanzielle Reserve** gehört nicht auf das Girokonto. Dort ist die Gefa
 Ein [Tagesgeldkonto](../../posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/) ist hier die erste Wahl. Es trennt den Notgroschen strikt vom täglichen Konsum.
 
 Du kommst innerhalb eines Werktages an dein Geld. Gleichzeitig profitierst du von den aktuellen **tagesgeld Zinsen**. Auch wenn die Zinsen schwanken, ist jeder Euro Ertrag besser als ein Nullzins auf dem Gehaltskonto.
+
+**Falls du ein Angebot prüfen möchtest:** Beim [Tagesgeldangebot der C24 Bank (Affiliate-Link)](/go/tagesgeld/) gelten die unmittelbar vor Abschluss ausgewiesenen Konditionen.
 
 Achte beim Vergleich der Konten auf die Einlagensicherung. In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze gesetzlich geschützt.
 
@@ -206,6 +219,10 @@ Die richtige **notgroschen Höhe** zu finden, ist kein Hexenwerk. Es erfordert l
 Ein gut strukturiertes **Notfallpolster** ist der erste Schritt zu echter finanzieller Freiheit. Es nimmt den Druck aus dem Alltag und erlaubt es dir, langfristige Entscheidungen ohne Angst zu treffen.
 
 Fange heute damit an, deine Ausgaben zu prüfen. Jeder Euro, den du heute beiseitelegst, ist ein Stück Sicherheit für morgen. Deine **finanzielle Reserve** ist dein persönlicher Airbag – sorge dafür, dass er im Ernstfall einsatzbereit ist.
+
+**Weiterlesen:** [Ratgeber Konto & Karten](../../pillar/konto-karten/)
+
+- **Rechner:** [Notgroschen-Rechner: Zielbetrag, Dauer und drei Stufen](../../werkzeuge/notgroschen-rechner/)
 
 ---
 

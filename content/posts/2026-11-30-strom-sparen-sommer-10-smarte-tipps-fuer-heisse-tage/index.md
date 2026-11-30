@@ -111,8 +111,8 @@ Erhöht man die Soll‑Temperatur um 2 °C, sinkt der tägliche Verbrauch auf 
 **Lesetipp:** [Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand?](../../posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/)
 
 ## Fazit: Strom sparen Sommer – 10 smarte Tipps für heiße Tage
-Der Hebel liegt nicht im Verzicht, sondern im Nachrechnen. Durch Tarifvergleich und regelmäßigen Wechsel holst du das Maximum aus deinem Haushaltsbudget heraus.
-Halte deine aktuellen Konditionen schriftlich fest und prüfe sie jährlich – fünf Minuten reichen.  
+
+Der Hebel bei **Strom sparen Sommer: 10 smarte Tipps für heiße Tage** sitzt nicht im Verzicht, sondern im Nachrechnen. Indem du die Tarife vergleichst und regelmäßig wechselst, holst du ohne Komfortverzicht das Maximum aus deinem Haushaltsbudget heraus. Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – ein kurzer Abgleich reicht.
 
 ## Häufige Fragen
 

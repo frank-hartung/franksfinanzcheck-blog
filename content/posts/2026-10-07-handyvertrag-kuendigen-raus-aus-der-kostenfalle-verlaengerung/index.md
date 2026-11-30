@@ -61,7 +61,6 @@ kurzantwort: "Prüfe zuerst die Laufzeit und das vereinbarte Enddatum. Nach eine
 
 
 
-
 Handyvertrag kündigen klingt einfach. In der Praxis zählen das Ende der festen Laufzeit, der Kündigungsweg und ein mögliches Gerät.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
@@ -192,7 +191,7 @@ Wenn ein Anbieter die Vorgabe aus deiner Sicht missachtet, halte den Ablauf fest
 
 Ein Screenshot kann helfen, den Weg zu erklären.
 
-## So gehst du Schritt für Schritt vor
+### So gehst du Schritt für Schritt vor
 
 1. Öffne Rechnung, Vertragsübersicht und Kundenkonto.
 
