@@ -28,7 +28,7 @@
  },
  "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": {
   "title": "Preisgarantie Gas: So sicherst du günstige Tarife",
-  "ts": "2026-11-30T10:02:00+00:00",
+  "ts": "2026-11-30T19:58:58+00:00",
   "design": {
    "v": 3,
    "badge": "STROM & GAS SPAREN",
@@ -3401,9 +3401,18 @@
    "savings": ""
   }
  },
+ "2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl": {
+  "title": "Kabel-Internet vs. DSL: Was ist 2026 die bessere Wahl?",
+  "ts": "2026-11-30T19:48:19+00:00",
+  "design": {
+   "v": 3,
+   "badge": "INTERNET & DSL",
+   "savings": ""
+  }
+ },
  "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt": {
   "title": "Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?",
-  "ts": "2026-11-30T19:27:57+00:00",
+  "ts": "2026-11-30T19:48:21+00:00",
   "design": {
    "v": 3,
    "badge": "KONTO & FINANZEN",
