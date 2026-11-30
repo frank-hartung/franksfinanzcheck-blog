@@ -33,12 +33,12 @@ cover:
     geprueft_am: 2026-11-30
 ---
 
-Der Sommer rückt näher, doch der Blick auf das Bankkonto dämpft die Vorfreude. Nach Abzug aller Fixkosten bleibt oft nur ein kleiner Spielraum für die schönste Zeit des Jahres. Viele Menschen glauben, dass eine erholsame Reise ein Vermögen kosten muss. Ein **Urlaub trotz kleinem Budget** ist jedoch absolut machbar. Es erfordert lediglich eine kluge Planung und den Blick für Details. Mit logischen Strategien statt leerer Versprechen schonst du deine Reisekasse effektiv.
+Der Sommer rückt näher, doch der Blick auf das Bankkonto dämpft die Vorfreude. Nach Abzug aller Fixkosten bleibt oft nur ein kleiner Spielraum für die schönste Zeit des Jahres. Viele Menschen glauben, dass eine erholsame Reise ein Vermögen kosten muss. Ein **Urlaub trotz kleinem Budget** ist jedoch absolut machbar. Es erfordert lediglich eine kluge Planung und den Blick für Details. Mit logischen Strategien statt leerer Versprechen schonst du deine [Reisekasse](../../posts/2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen/) effektiv.
 
 **Das Wichtigste in Kürze**
 * **[Fixkosten prüfen](../../posts/2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit/):** Wer monatliche Verträge optimiert, schafft Raum für die Reisekasse ohne Verzicht im Alltag.
 * **Flexibilität gewinnt:** Günstig verreisen klappt am besten außerhalb der starren Ferienzeiten und durch alternative Ziele.
-* **Vergleich ist Pflicht:** Reiseschnäppchen finden erfordert Geduld und den Einsatz von Preisalarmen statt Spontankäufen.
+* **Vergleich ist Pflicht:** [Reiseschnäppchen](../../posts/2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp/) finden erfordert Geduld und den Einsatz von Preisalarmen statt Spontankäufen.
 
 ## Warum kostet Urlaub oft mehr als geplant?
 
@@ -89,7 +89,7 @@ Achte bei der Buchung auf die Tankregelung "Voll/Voll". Du übernimmst den Wagen
 
 ## Welche Fehler kosten dich unnötig Geld?
 
-Mangelnde Vorbereitung beim Geldwechseln kostet dich oft hohe Gebühren. Wer am Flughafen Geld tauscht, erhält fast immer schlechte Kurse. Nutze lieber eine Kreditkarte ohne Fremdwährungsgebühr für deine Zahlungen. Das spart bei jeder Transaktion einen kleinen Prozentsatz.
+Mangelnde Vorbereitung beim Geldwechseln kostet dich oft hohe Gebühren. Wer am Flughafen Geld tauscht, erhält fast immer schlechte Kurse. Nutze lieber eine Kreditkarte ohne [Fremdwährungsgebühr](../../posts/2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden/) für deine Zahlungen. Das spart bei jeder Transaktion einen kleinen Prozentsatz.
 
 Ein weiterer Fehler ist das Ignorieren von Stornobedingungen. Ein günstiger Tarif ohne Storno-Option ist riskant. Wenn etwas dazwischenkommt, verlierst du dein gesamtes Geld. Prüfe, ob eine Reiserücktrittsversicherung für dich sinnvoll ist. Buche diese Versicherungen separat, da Kombi-Pakete oft zu teuer sind.
 
@@ -116,7 +116,7 @@ Schauen wir uns an, wie viel Geld durch einfache Optimierungen im Alltag frei wi
 
 **Annahmen der Modellrechnung:**
 * Wechsel des Stromanbieters mit Neukundenbonus.
-* Optimierung der Kfz-Versicherung durch einen Anbieterwechsel im November.
+* Optimierung der Kfz-Versicherung durch einen [Anbieterwechsel](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/) im November.
 * Kündigung eines ungenutzten Streaming-Dienstes.
 * Wechsel des Internetanbieters nach Ende der Mindestlaufzeit.
 
@@ -131,7 +131,7 @@ Die Summe dieser Schritte ergibt in dieser Modellrechnung einen Betrag von 440 
 
 ## Checkliste für deine Budget-Reise
 
-Damit du nichts vergisst, habe ich diese Checkliste erstellt. Gehe sie vor der Buchung Schritt für Schritt durch.
+Damit du nichts vergisst, habe ich diese Checkliste erstellt. Gehe sie vor der Buchung [Schritt für Schritt](../../posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/) durch.
 
 | Kategorie | Aufgabe | Erledigt? |
 | :--- | :--- | :--- |

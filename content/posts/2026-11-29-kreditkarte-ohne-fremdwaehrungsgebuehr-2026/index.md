@@ -201,6 +201,9 @@ Eine **Kreditkarte ohne Fremdwährungsgebühr** erfordert eine genaue Prüfung v
 
 ---
 
+
+
+**Weiterlesen:** [Ratgeber Konto Karten](../../pillar/konto-karten/)
 ## Häufige Fragen
 
 ### Wie erkenne ich, ob eine Karte wirklich 0 % Fremdwährungsgebühr hat?
