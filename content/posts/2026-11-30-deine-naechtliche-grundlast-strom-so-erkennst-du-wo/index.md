@@ -1,9 +1,9 @@
 ---
 title: "Grundlast messen: Wie viel Strom verbraucht dein Haushalt"
 description: "Grundlast Strom: Lies den Stromzähler vor dem Schlafengehen und am Morgen ab. Berücksichtige laufende Geräte, bevor du den Nachtverbrauch auf ein…"
-date: 2026-11-30T14:12:18Z
-reserve: true
-draft: true
+date: 2026-11-30T23:38:55Z
+reserve_published: 2026-11-30
+draft: false
 tags: ["Stromkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
