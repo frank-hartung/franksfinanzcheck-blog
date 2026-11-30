@@ -506,11 +506,7 @@ cluster:
         status: live
         rolle: "Karte: Einlösbarkeit, Frist und Restguthaben"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-      - slug: "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt"
-        status: live
-        rolle: "Notgroschen-Höhe: Fixkosten je Haushaltstyp als Basis, Puffer verzinst parken"
-        status_massnahme: "neu 30.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-    entscheidung: "Sieben Rollen entlang der Kontofläche: Werkzeugwahl fürs Haushaltsbuch, Zins nach der Aktion, Zahlungsart, Schutzgrenze, Kontogebühren, Geschenkkarte, Notgroschen-Höhe. Der Unterschied zwischen „Konto\" und „Karte\" bleibt sichtbar, weil die Gebühren an unterschiedlichen Stellen entstehen."
+    entscheidung: "Sechs Rollen entlang der Kontofläche: Werkzeugwahl fürs Haushaltsbuch, Zins nach der Aktion, Zahlungsart, Schutzgrenze, Kontogebühren, Geschenkkarte. Der Unterschied zwischen „Konto\" und „Karte\" bleibt sichtbar, weil die Gebühren an unterschiedlichen Stellen entstehen."
 
   # --- K15-reise-budget (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K15-reise-budget
@@ -549,11 +545,7 @@ cluster:
         status: live
         rolle: "Störung: Ankunftszeit und Grund sichern, Anspruch prüfen"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-      - slug: "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise"
-        status: live
-        rolle: "Sparreise: Nebensaison, Ziel und Buchungszeitpunkt gegen den Ferienpreis"
-        status_massnahme: "neu 30.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-    entscheidung: "Neun Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis, Pauschalreise-Endpreis, Camping-Nacht, Urlaubsbudget, Reisekasse, Flug-Endpreis, Flugstörung, Sparreise. Mietwagen bleibt der Kern (zwei Rollen), alles andere sind Randrollen derselben Reisekasse."
+    entscheidung: "Acht Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis, Pauschalreise-Endpreis, Camping-Nacht, Urlaubsbudget, Reisekasse, Flug-Endpreis, Flugstörung. Mietwagen bleibt der Kern (zwei Rollen), alles andere sind Randrollen derselben Reisekasse."
 
   # --- K16-versicherungen (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K16-versicherungen

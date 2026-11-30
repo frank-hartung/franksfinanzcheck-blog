@@ -165,9 +165,9 @@ cluster:
     pillar: konto-karten
     primaerkeyword: "Konto und Karte"
     entscheidung: >-
-      Sieben Rollen entlang der Kontofläche: Werkzeugwahl fürs Haushaltsbuch,
+      Sechs Rollen entlang der Kontofläche: Werkzeugwahl fürs Haushaltsbuch,
       Zins nach der Aktion, Zahlungsart, Schutzgrenze, Kontogebühren,
-      Geschenkkarte, Notgroschen-Höhe. Der Unterschied zwischen „Konto" und „Karte" bleibt
+      Geschenkkarte. Der Unterschied zwischen „Konto" und „Karte" bleibt
       sichtbar, weil die Gebühren an unterschiedlichen Stellen entstehen.
     beitraege:
       - slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
@@ -182,17 +182,15 @@ cluster:
         rolle: "Kontogebühren an echten Buchungen prüfen"
       - slug: 2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst
         rolle: "Karte: Einlösbarkeit, Frist und Restguthaben"
-      - slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
-        rolle: "Notgroschen-Höhe: Fixkosten je Haushaltstyp als Basis, Puffer verzinst parken"
 
   - id: K15-reise-budget
     pillar: mietwagen
     primaerkeyword: "Reisekosten planen"
     entscheidung: >-
-      Neun Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis,
+      Acht Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis,
       Pauschalreise-Endpreis, Camping-Nacht, Urlaubsbudget, Reisekasse,
-      Flug-Endpreis, Flugstörung, Sparreise. Mietwagen bleibt der Kern (zwei
-      Rollen), alles andere sind Randrollen derselben Reisekasse.
+      Flug-Endpreis, Flugstörung. Mietwagen bleibt der Kern (zwei Rollen), alles
+      andere sind Randrollen derselben Reisekasse.
     beitraege:
       - slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
         rolle: "Mietwagen: Kaution und Kartenrahmen vor der Buchung"
@@ -210,8 +208,6 @@ cluster:
         rolle: "Flug: Endpreis inklusive Gepäck und Anfahrt zum Flughafen"
       - slug: 2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck
         rolle: "Störung: Ankunftszeit und Grund sichern, Anspruch prüfen"
-      - slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
-        rolle: "Sparreise: Nebensaison, Ziel und Buchungszeitpunkt gegen den Ferienpreis"
 
   - id: K16-versicherungen
     pillar: versicherungen
