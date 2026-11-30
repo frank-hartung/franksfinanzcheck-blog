@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T16:17:45Z",
-  "modus": "kandidaten",
-  "commit": "cd5249fd6bff94c9b0e0e6f4fb9cdc74546c1bf6",
+  "generated_at": "2026-11-30T16:50:31Z",
+  "modus": "live",
+  "commit": "68b32c783b6f0364f50af9253f171eb3bc3997f8",
   "kapazitaet": {
     "stichtag": "2026-11-30",
     "basis": "2026-11-30",
     "projiziert": false,
-    "artikel": 155,
-    "faellig": 11,
+    "artikel": 156,
+    "faellig": 12,
     "ueberfaellig": 1,
     "ueberfaellig_max_tage": 1,
     "naechste_frist": {
@@ -16,12 +16,12 @@
       "frist": "2026-12-01",
       "restlaufzeit": 1
     },
-    "budget": 10,
+    "budget": 11,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 10.0,
-    "bedarf_je_tag": 3.711,
-    "bedarf_je_woche": 26.0,
-    "deckung_prozent": 269.5,
+    "kapazitaet_je_tag": 11.0,
+    "bedarf_je_tag": 3.722,
+    "bedarf_je_woche": 26.1,
+    "deckung_prozent": 295.5,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -41,7 +41,7 @@
         "folgeprüfung": false
       }
     ],
-    "offen_im_horizont": 155,
+    "offen_im_horizont": 156,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
@@ -57,10 +57,10 @@
       "rueckstand_verletzungen": 1
     },
     "sockel": 10,
-    "empfohlenes_budget": 10,
+    "empfohlenes_budget": 11,
     "empfehlung_erreicht": true,
     "hartes_limit": 21,
-    "spitze_geprueft": 54
+    "spitze_geprueft": 53
   },
   "ursachen": [
     {
