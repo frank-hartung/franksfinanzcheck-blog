@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 9118c532143bf17374e95be75b1ba246f35f4322a0a56df9fbc5aa5a0e94f5c4
+    sha256: b50220bc85af4892b0aeed66ac6e4c82ecb8158e721980fe1d090637b2343419
     geprueft_am: 2026-11-30
 faktenfrische_aliases:
   - "2026-11-21-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen"
