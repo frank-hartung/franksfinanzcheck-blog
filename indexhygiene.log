@@ -1,9 +1,9 @@
 ==================================================================
  INDEX-HYGIENE – Crawl-Fläche des Builds
 ==================================================================
-  HTML-URLs gesamt ........... 428
-  davon indexierbar .......... 125
-  davon NICHT indexierbar .... 52   (Verhältnis 0.42 : 1, Budget 1.0)
+  HTML-URLs gesamt ........... 429
+  davon indexierbar .......... 126
+  davon NICHT indexierbar .... 52   (Verhältnis 0.41 : 1, Budget 1.0)
 
     Tag-Archive ..............    0   (Budget 0)
     Kategorie-Archive ........    0
@@ -11,6 +11,6 @@
     /page/1/-Aliase ..........    0
     /go/-Weiterleitungen .....   20   (gewollt)
     Weiterleitungsseiten .....  251   (bewusst, data/weiterleitungen.yaml, nicht im Verhältnis)
-    Sitemap-Einträge ......... 123
+    Sitemap-Einträge ......... 124
 
 ✓ Crawl-Fläche sauber: jede gebaute URL ist gewollt.
