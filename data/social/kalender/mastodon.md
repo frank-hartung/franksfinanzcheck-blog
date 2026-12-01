@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 30.11.2026 18:05 (Europe/Berlin)  
+> Automatisch aktualisiert: 01.12.2026 08:47 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -34,13 +34,13 @@
   https://franksfinanzcheck.de/posts/2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser/
 ### Fr, 11. Dezember 2026
 - **07:30** ⏳ Finanzielles sicherheitsnetz so schuetzt du dein erspartes — _nutzen_ · Launch
+- **07:30** ⏳ Grundlast messen: Wie viel Strom verbraucht dein Haushalt — _zahl_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/
+### Mo, 14. Dezember 2026
 - **07:30** ⏳ DNS-Hack testen: Antwortzeit statt gefühltem Tempo — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt/
-### Mo, 14. Dezember 2026
-- **07:30** ⏳ Sparen im Herbst: Spartipps für die goldene Jahreszeit — _nutzen_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/
-- **11:30** ⏳ DSL-Tarif für dein Zuhause: Das passende Angebot finden — _nutzen_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/
+- **11:30** ⏳ Finanzielle Freiheit: Wie du eine Sparroutine aufbaust — _zahl_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/
 
 ## Zuletzt veröffentlicht
 

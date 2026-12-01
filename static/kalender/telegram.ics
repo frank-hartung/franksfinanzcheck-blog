@@ -6,41 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Telegram (Kanal)
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:telegram:2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-f
- ixkosten:nutzen:2026-11-30@franksfinanzcheck.de
-DTSTAMP:20261130T170557Z
-DTSTART:20261130T170000Z
-DTEND:20261130T171500Z
-SUMMARY:Telegram (Kanal): Mehrwegflaschen Pfand: Was kostet das Geträn
- k ohne Pfand? (nutzen)
-DESCRIPTION:Status: Standby (Zugang fehlt)\nWinkel: nutzen\nKanal: Tel
- egram (Kanal)\nArtikel: https://franksfinanzcheck.de/posts/2026-11-20
- -mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/
-URL:https://franksfinanzcheck.de/posts/2026-11-20-mehrwegflaschen-pfan
- d-so-optimierst-du-deine-fixkosten/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-05@fra
- nksfinanzcheck.de
-DTSTAMP:20261130T170557Z
+UID:telegram:2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixk
+ osten:nutzen:2026-12-05@franksfinanzcheck.de
+DTSTAMP:20261201T074720Z
 DTSTART:20261205T060000Z
 DTEND:20261205T061500Z
-SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
- Internetvertrag (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbon
- us-sichern/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
- hern/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:telegram:2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixk
- osten:nutzen:2026-12-06@franksfinanzcheck.de
-DTSTAMP:20261130T170557Z
-DTSTART:20261206T060000Z
-DTEND:20261206T061500Z
 SUMMARY:Telegram (Kanal): Energieeffiziente Geräte: So sinken deine Fi
  xkosten (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
@@ -51,26 +21,26 @@ URL:https://franksfinanzcheck.de/posts/2026-11-01-energieeffiziente-ge
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:telegram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
- tzen:2026-12-12@franksfinanzcheck.de
-DTSTAMP:20261130T170557Z
-DTSTART:20261212T060000Z
-DTEND:20261212T061500Z
-SUMMARY:Telegram (Kanal): Geld abheben im Ausland: Wo die Gebühren wir
- klich entstehen (nutzen)
+UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-06@fra
+ nksfinanzcheck.de
+DTSTAMP:20261201T074720Z
+DTSTART:20261206T060000Z
+DTEND:20261206T061500Z
+SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
+ Internetvertrag (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-i
- m-ausland-gebuehren-vermeiden/
-URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
- and-gebuehren-vermeiden/
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbon
+ us-sichern/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
+ hern/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-he
- izkosten:nutzen:2026-12-13@franksfinanzcheck.de
-DTSTAMP:20261130T170557Z
-DTSTART:20261213T060000Z
-DTEND:20261213T061500Z
+ izkosten:nutzen:2026-12-12@franksfinanzcheck.de
+DTSTAMP:20261201T074720Z
+DTSTART:20261212T060000Z
+DTEND:20261212T061500Z
 SUMMARY:Telegram (Kanal): Gas-Anbieter wechseln: Strategien gegen hohe
   Heizkosten (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
@@ -78,6 +48,21 @@ DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
  echseln-strategien-gegen-hohe-heizkosten/
 URL:https://franksfinanzcheck.de/posts/2026-11-18-gas-anbieter-wechsel
  n-strategien-gegen-hohe-heizkosten/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
+ tzen:2026-12-13@franksfinanzcheck.de
+DTSTAMP:20261201T074720Z
+DTSTART:20261213T060000Z
+DTEND:20261213T061500Z
+SUMMARY:Telegram (Kanal): Geld abheben im Ausland: Wo die Gebühren wir
+ klich entstehen (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-i
+ m-ausland-gebuehren-vermeiden/
+URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
+ and-gebuehren-vermeiden/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR

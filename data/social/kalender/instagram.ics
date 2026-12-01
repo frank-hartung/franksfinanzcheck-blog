@@ -6,101 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Instagram
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:instagram:2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-
- strom:nutzen:2026-11-30@franksfinanzcheck.de
-DTSTAMP:20261130T170557Z
-DTSTART:20261130T174500Z
-DTEND:20261130T180000Z
-SUMMARY:Instagram: Geschirrspüler voll beladen: Wasser und Strom spare
- n (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-11-13-geschirrspueler-voll-
- so-sparst-du-wasser-und-strom/
-URL:https://franksfinanzcheck.de/posts/2026-11-13-geschirrspueler-voll
- -so-sparst-du-wasser-und-strom/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:instagram:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-a
- nbieterwechsel:nutzen:2026-12-01@franksfinanzcheck.de
-DTSTAMP:20261130T170557Z
+UID:instagram:2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-
+ fixkosten:nutzen:2026-12-01@franksfinanzcheck.de
+DTSTAMP:20261201T074720Z
 DTSTART:20261201T104500Z
 DTEND:20261201T110000Z
-SUMMARY:Instagram: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Eff
- ektivpreis (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechseln
- -praxis-tipps-fuer-den-anbieterwechsel/
-URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
- n-praxis-tipps-fuer-den-anbieterwechsel/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:instagram:2026-11-01-energieeffiziente-geraete-so-sinken-deine-fix
- kosten:nutzen:2026-12-03@franksfinanzcheck.de
-DTSTAMP:20261130T170557Z
-DTSTART:20261203T104500Z
-DTEND:20261203T110000Z
-SUMMARY:Instagram: Energieeffiziente Geräte: So sinken deine Fixkosten
-  (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-11-01-energieeffiziente-ger
- aete-so-sinken-deine-fixkosten/
-URL:https://franksfinanzcheck.de/posts/2026-11-01-energieeffiziente-ge
- raete-so-sinken-deine-fixkosten/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:instagram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-05@fr
- anksfinanzcheck.de
-DTSTAMP:20261130T170557Z
-DTSTART:20261205T104500Z
-DTEND:20261205T110000Z
-SUMMARY:Instagram: DSL-Wechselbonus sichern: So sparst du beim Interne
- tvertrag (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sich
- ern/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
- hern/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:instagram:2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-h
- eizkosten:nutzen:2026-12-06@franksfinanzcheck.de
-DTSTAMP:20261130T170557Z
-DTSTART:20261206T104500Z
-DTEND:20261206T110000Z
-SUMMARY:Instagram: Gas-Anbieter wechseln: Strategien gegen hohe Heizko
- sten (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-11-18-gas-anbieter-wechseln
- -strategien-gegen-hohe-heizkosten/
-URL:https://franksfinanzcheck.de/posts/2026-11-18-gas-anbieter-wechsel
- n-strategien-gegen-hohe-heizkosten/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:instagram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:n
- utzen:2026-12-08@franksfinanzcheck.de
-DTSTAMP:20261130T170557Z
-DTSTART:20261208T104500Z
-DTEND:20261208T110000Z
-SUMMARY:Instagram: Geld abheben im Ausland: Wo die Gebühren wirklich e
- ntstehen (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausla
- nd-gebuehren-vermeiden/
-URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
- and-gebuehren-vermeiden/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:instagram:2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-
- fixkosten:nutzen:2026-12-10@franksfinanzcheck.de
-DTSTAMP:20261130T170557Z
-DTSTART:20261210T104500Z
-DTEND:20261210T110000Z
 SUMMARY:Instagram: Mehrwegflaschen Pfand: Was kostet das Getränk ohne 
  Pfand? (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
@@ -111,11 +21,101 @@ URL:https://franksfinanzcheck.de/posts/2026-11-20-mehrwegflaschen-pfan
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:instagram:2026-08-17-abos-und-vertraege-stiller-posten-haushaltspl
- an:nutzen:2026-12-12@franksfinanzcheck.de
-DTSTAMP:20261130T170557Z
+UID:instagram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-03@fr
+ anksfinanzcheck.de
+DTSTAMP:20261201T074720Z
+DTSTART:20261203T104500Z
+DTEND:20261203T110000Z
+SUMMARY:Instagram: DSL-Wechselbonus sichern: So sparst du beim Interne
+ tvertrag (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sich
+ ern/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
+ hern/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:instagram:2026-11-01-energieeffiziente-geraete-so-sinken-deine-fix
+ kosten:nutzen:2026-12-05@franksfinanzcheck.de
+DTSTAMP:20261201T074720Z
+DTSTART:20261205T104500Z
+DTEND:20261205T110000Z
+SUMMARY:Instagram: Energieeffiziente Geräte: So sinken deine Fixkosten
+  (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-11-01-energieeffiziente-ger
+ aete-so-sinken-deine-fixkosten/
+URL:https://franksfinanzcheck.de/posts/2026-11-01-energieeffiziente-ge
+ raete-so-sinken-deine-fixkosten/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:instagram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:n
+ utzen:2026-12-06@franksfinanzcheck.de
+DTSTAMP:20261201T074720Z
+DTSTART:20261206T104500Z
+DTEND:20261206T110000Z
+SUMMARY:Instagram: Geld abheben im Ausland: Wo die Gebühren wirklich e
+ ntstehen (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausla
+ nd-gebuehren-vermeiden/
+URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
+ and-gebuehren-vermeiden/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:instagram:2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-h
+ eizkosten:nutzen:2026-12-08@franksfinanzcheck.de
+DTSTAMP:20261201T074720Z
+DTSTART:20261208T104500Z
+DTEND:20261208T110000Z
+SUMMARY:Instagram: Gas-Anbieter wechseln: Strategien gegen hohe Heizko
+ sten (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-11-18-gas-anbieter-wechseln
+ -strategien-gegen-hohe-heizkosten/
+URL:https://franksfinanzcheck.de/posts/2026-11-18-gas-anbieter-wechsel
+ n-strategien-gegen-hohe-heizkosten/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:instagram:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-a
+ nbieterwechsel:nutzen:2026-12-10@franksfinanzcheck.de
+DTSTAMP:20261201T074720Z
+DTSTART:20261210T104500Z
+DTEND:20261210T110000Z
+SUMMARY:Instagram: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Eff
+ ektivpreis (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechseln
+ -praxis-tipps-fuer-den-anbieterwechsel/
+URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
+ n-praxis-tipps-fuer-den-anbieterwechsel/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:instagram:2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-
+ strom:nutzen:2026-12-12@franksfinanzcheck.de
+DTSTAMP:20261201T074720Z
 DTSTART:20261212T104500Z
 DTEND:20261212T110000Z
+SUMMARY:Instagram: Geschirrspüler voll beladen: Wasser und Strom spare
+ n (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-11-13-geschirrspueler-voll-
+ so-sparst-du-wasser-und-strom/
+URL:https://franksfinanzcheck.de/posts/2026-11-13-geschirrspueler-voll
+ -so-sparst-du-wasser-und-strom/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:instagram:2026-08-17-abos-und-vertraege-stiller-posten-haushaltspl
+ an:nutzen:2026-12-13@franksfinanzcheck.de
+DTSTAMP:20261201T074720Z
+DTSTART:20261213T104500Z
+DTEND:20261213T110000Z
 SUMMARY:Instagram: Abos und Verträge: Der stille Posten im Haushaltspl
  an (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
@@ -126,17 +126,18 @@ URL:https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-s
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:instagram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgara
- ntie-gas:nutzen:2026-12-13@franksfinanzcheck.de
-DTSTAMP:20261130T170557Z
-DTSTART:20261213T104500Z
-DTEND:20261213T110000Z
-SUMMARY:Instagram: Sicher heizen: Welche Kosten sind geschützt (nutzen)
+UID:instagram:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst
+ -du-wo:nutzen:2026-12-15@franksfinanzcheck.de
+DTSTAMP:20261201T074720Z
+DTSTART:20261215T104500Z
+DTEND:20261215T110000Z
+SUMMARY:Instagram: Grundlast messen: Wie viel Strom verbraucht dein Ha
+ ushalt (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schu
- etzt-dich-eine-preisgarantie-gas/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
- uetzt-dich-eine-preisgarantie-gas/
+ : https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gru
+ ndlast-strom-so-erkennst-du-wo/
+URL:https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gr
+ undlast-strom-so-erkennst-du-wo/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR
