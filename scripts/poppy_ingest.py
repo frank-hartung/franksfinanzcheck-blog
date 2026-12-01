@@ -172,7 +172,8 @@ def _karte_aus_feed_eintrag(e: dict, typ: str, einstellungen: dict,
         autor = ""
         if transkribieren and e.get("audio_url") \
                 and einstellungen.get("audio_transkription"):
-            text, methode = lib.transkribiere_audio(e["audio_url"])
+            text, methode = lib.transkribiere_audio(
+                e["audio_url"], dauer_sekunden=e.get("dauer_sekunden"))
             if text:
                 rohtext = text
             else:

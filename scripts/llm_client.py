@@ -44,6 +44,16 @@
 #  Verhalten: kein Key → None (nie ein Crash). Die Writer haben
 #  zusätzlich einen Offline-Modus (Gerüst-Entwurf), damit die
 #  Pipeline auch ohne Keys testbar bleibt.
+#
+#  KONTINGENT (seit 01.12.2026, Auftrag Frank): Groqs Free-Tier
+#  ist ab 14.12.2026 auf 10 Anfragen/Min und 100/Tag je Modell
+#  gekappt (Whisper zusätzlich 30 Min/Std · 2 Std/Tag Audio).
+#  Vor jedem Groq-Aufruf fragt dieser Client scripts/ki_kontingent.py
+#  an (Tagesbudget 90/Modell, Minutenfenster, 429-Cooldown). Ist das
+#  Kontingent leer, liefert er None – die Provider-Ketten rücken
+#  nach, statt die Produktion anzuhalten. Der Zähler liegt bewusst
+#  unter der Mock-Grenze (_post_json): Offline-Tests verbrauchen
+#  kein Kontingent.
 # ============================================================
 from __future__ import annotations
 
@@ -64,6 +74,11 @@ try:
     import groq_config  # noqa: E402 (nur Key-/Modell-Konfiguration, kein HTTP)
 except Exception:  # noqa: BLE001
     groq_config = None
+
+try:
+    import ki_kontingent  # noqa: E402 (Kontingent-SSOT, nur Standardbibliothek)
+except Exception:  # noqa: BLE001
+    ki_kontingent = None
 
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
@@ -97,7 +112,9 @@ PROVIDERS = ("groq", "nvidia", "cloudflare", "gemini")
 # ergänzt, muss seine Kostenklasse ehrlich deklarieren und scheitert am
 # Gate, wenn sie "paid" lautet.
 KOSTENKLASSE = {
-    "groq": "gratis",        # Free-Tier, 1.000 Anfragen/Tag
+    "groq": "gratis",        # Free-Tier ab 14.12.2026: 10/Min · 100/Tag je
+    #                        # Modell (Whisper: 30 Min/Std · 2 Std/Tag Audio).
+    #                        # Zahlen + Budget: scripts/ki_kontingent.py.
     "nvidia": "gratis",      # build.nvidia.com, ~40 Anfragen/Minute
     "cloudflare": "gratis",  # Workers AI, 10.000 Neuronen/Tag
     "gemini": "gratis",      # Google-Gratis-Tier
@@ -171,7 +188,14 @@ def _post_json(url: str, headers: dict, payload: dict, timeout: int) -> dict:
     data = json.dumps(payload).encode("utf-8")
     req = urllib.request.Request(url, data=data, headers=headers, method="POST")
     with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+        ergebnis = json.loads(resp.read().decode("utf-8"))
+    if url == GROQ_CHAT_URL and ki_kontingent is not None:
+        # Kontingent zählen bewusst HIER, unter der Mock-Grenze der
+        # Offline-Tests (die patchen _post_json): Attrappen verbrauchen
+        # kein Budget. Erfolgreiche Antworten zählen; abgewiesene
+        # Anfragen (429) zählen nicht, machen aber Cooldown.
+        ki_kontingent.chat_verbraucht(str(payload.get("model") or ""))
+    return ergebnis
 
 
 def _bild_teile(bilder) -> list:
@@ -398,12 +422,20 @@ def probe_key(provider: str, secret: str, timeout: int = 20) -> tuple[int | None
 def transcribe_audio(data: bytes, *, model: str = "whisper-large-v3-turbo",
                      filename: str = "audio.mp3", mime_type: str = "audio/mpeg",
                      timeout: int = 300, attempts: int = 2,
-                     raise_on_error: bool = False) -> str | None:
+                     raise_on_error: bool = False,
+                     dauer_sekunden: float | None = None) -> str | None:
     """Audio via den zentralen Groq-Whisper-Transport transkribieren.
 
     Die Eingabe muss bereits begrenzt und lokal geladen sein; der Aufrufer
     verantwortet Download-Quelle und Größenlimit. Hier werden Multipart-
     Payload, Schlüssel, HTTP-Fehler und Retries zentral behandelt.
+
+    ``dauer_sekunden`` ist die bekannte Audiolänge (z. B. itunes:duration
+    aus dem Podcast-Feed). Ohne Angabe wird konservativ geschätzt
+    (ki_kontingent.audio_schaetzen). Ab 14.12.2026 gilt im Free Tier
+    zusätzlich 30 Min/Std · 2 Std/Tag Audio – ist das Budget leer, liefert
+    diese Funktion None und der Aufrufer fällt sauber auf Shownotes oder
+    Offline-Betrieb zurück.
     """
     if not available("groq"):
         return None
@@ -411,6 +443,28 @@ def transcribe_audio(data: bytes, *, model: str = "whisper-large-v3-turbo",
         raise ValueError("Audio muss nichtleere Rohdaten enthalten")
     if not re.fullmatch(r"[A-Za-z0-9.+-]+/[A-Za-z0-9.+-]+", mime_type or ""):
         raise ValueError("Ungültiger Audio-MIME-Type")
+    dauer = (ki_kontingent.audio_schaetzen(len(data), dauer_sekunden)
+             if ki_kontingent is not None else float(dauer_sekunden or 0))
+    if ki_kontingent is not None:
+        # Whisper-Modelle haben ihre eigenen Grenzen: zusätzlich zu
+        # 10/Min · 100/Tag je Modell gelten 30 Min/Std · 2 Std/Tag Audio
+        # (Ankündigung GroqCloud, ab 14.12.2026). Leer → None statt 429.
+        frei, grund = ki_kontingent.chat_erlaubt(model)
+        if not frei:
+            _kontingent_hinweis(f"llm_client[groq-audio/{model}]: {grund} – "
+                                "Transkription übersprungen.")
+            return None
+        if not ki_kontingent.minute_warten(model):
+            _kontingent_hinweis(
+                f"llm_client[groq-audio/{model}]: Minutenfenster "
+                f"({ki_kontingent.GROQ_RPM}/Min) voll – Transkription "
+                "übersprungen.")
+            return None
+        frei, grund = ki_kontingent.audio_erlaubt(dauer)
+        if not frei:
+            _kontingent_hinweis(f"llm_client[groq-audio/{model}]: {grund} – "
+                                "Transkription übersprungen.")
+            return None
     safe_name = re.sub(r"[^A-Za-z0-9._-]", "_",
                        os.path.basename(filename or "audio.mp3")) or "audio.mp3"
     boundary = "ff-audio-" + uuid.uuid4().hex
@@ -434,9 +488,20 @@ def transcribe_audio(data: bytes, *, model: str = "whisper-large-v3-turbo",
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 payload = json.loads(resp.read().decode("utf-8"))
-            return str(payload.get("text") or "").strip() or None
+            text = str(payload.get("text") or "").strip()
+            if text and ki_kontingent is not None:
+                ki_kontingent.chat_verbraucht(model)
+                ki_kontingent.audio_verbraucht(dauer)
+            return text or None
         except urllib.error.HTTPError as exc:
             last_err = exc
+            if exc.code == 429 and ki_kontingent is not None:
+                # Harte Grenze des Anbieters – Cooldown merken und
+                # abrücken, statt blind zu retryen.
+                ki_kontingent.merke_429(
+                    model,
+                    exc.headers.get("Retry-After") if exc.headers else None)
+                break
             if exc.code in (400, 401, 403, 404):
                 break
         except Exception as exc:  # noqa: BLE001
@@ -449,6 +514,19 @@ def transcribe_audio(data: bytes, *, model: str = "whisper-large-v3-turbo",
         if raise_on_error:
             raise last_err
     return None
+
+
+# Kontingent-Hinweise höchstens einmal je Fundstelle und Lauf: die Ketten
+# rufen dieselbe Stelle im Minutentakt auf, und ein volles Protokoll ist
+# keine Diagnose.
+_kontingent_gemeldet: set = set()
+
+
+def _kontingent_hinweis(text: str) -> None:
+    if text in _kontingent_gemeldet:
+        return
+    _kontingent_gemeldet.add(text)
+    print(f"  ⚠ {text}", file=sys.stderr)
 
 
 def chat(provider: str,
@@ -495,6 +573,23 @@ def chat(provider: str,
     model = model_for(provider, model)
     bild_teile = _bild_teile(bilder)
 
+    if provider == "groq" and ki_kontingent is not None:
+        # Hartes Tagesbudget + Minutenfenster (Ankündigung GroqCloud,
+        # ab 14.12.2026: 10/Min · 100/Tag je Modell). Leer oder voll →
+        # None, und die Kette rückt nach – die Produktion hält nie an,
+        # weil ein Hoster sein Kontingent verbraucht hat (#514, T3/T9).
+        frei, grund = ki_kontingent.chat_erlaubt(model)
+        if not frei:
+            _kontingent_hinweis(f"llm_client[groq/{model}]: {grund} – "
+                                "Fallback auf den nächsten Gratis-Hoster.")
+            return None
+        if not ki_kontingent.minute_warten(model):
+            _kontingent_hinweis(
+                f"llm_client[groq/{model}]: Minutenfenster "
+                f"({ki_kontingent.GROQ_RPM}/Min) dauerhaft voll – Fallback "
+                "auf den nächsten Gratis-Hoster.")
+            return None
+
     last_err: Exception | None = None
     for i in range(max(1, attempts)):
         try:
@@ -510,6 +605,14 @@ def chat(provider: str,
             return None
         except urllib.error.HTTPError as e:
             last_err = e
+            if provider == "groq" and ki_kontingent is not None \
+                    and e.code == 429:
+                # Harte Grenze des Anbieters: kein Blind-Retry (der zählt
+                # nur Wartezeit), sondern Cooldown merken und abrücken –
+                # die Kette fällt auf NVIDIA/Cloudflare/Gemini ab.
+                ki_kontingent.merke_429(
+                    model, e.headers.get("Retry-After") if e.headers else None)
+                break
             # 400/401/403/404: Key/Modell-Konfiguration – Retry sinnlos.
             if e.code in (400, 401, 403, 404):
                 break
@@ -563,6 +666,9 @@ def selftest() -> int:
     print(f"\n  OpenAI-Bahn (openai/gpt-oss-120b, 0 €): "
           f"{len(frei)}/{len(OPENAI_BAHN)} Hoster erreichbar"
           f"{' – ' + ', '.join(frei) if frei else ''}")
+    if ki_kontingent is not None:
+        for zeile in ki_kontingent.status_zeilen():
+            print(f"  {zeile}")
     if not available_providers():
         print("  Hinweis: Ohne Keys laufen alle Writer im Offline-Gerüst-Modus.")
     return 0

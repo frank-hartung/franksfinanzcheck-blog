@@ -21,13 +21,23 @@ Modell**. Es läuft kostenlos bei drei unabhängigen Hostern:
 
 | Hoster | Modell-ID | Gratis-Kontingent | Schlüssel |
 |---|---|---|---|
-| Groq Cloud | `openai/gpt-oss-120b` | 30/Min · 1.000/Tag · 200k Token/Tag | `GROQ_API_KEY` |
+| Groq Cloud | `openai/gpt-oss-120b` | **10/Min · 100/Tag je Modell** (ab 14.12.2026) · Whisper 30 Min/Std · 2 Std/Tag | `GROQ_API_KEY` |
 | NVIDIA NIM | `openai/gpt-oss-120b` | ca. 40/Min, dauerhaft, ohne Karte | `NVIDIA_API_KEY` |
 | Cloudflare Workers AI | `@cf/openai/gpt-oss-120b` | 10.000 Neuronen/Tag | `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` |
 | Google Gemini (Gegenprobe) | `gemini-3-flash-preview` | Gratis-Tier | `GEMINI_API_KEY` |
 
 Drei Hoster, ein Modell. Fällt einer aus oder ist sein Tageskontingent
 leer, rückt der nächste nach – ohne dass ein Mensch eingreift.
+
+**Kontingent-Update (Ankündigung GroqCloud 01.12.2026, gültig ab
+14.12.2026):** Groq hat das Free Tier von 30/Min · 1.000/Tag auf
+10/Min · 100/Tag je Modell gesenkt; Whisper-Modelle bekommen
+zusätzlich Audio-Grenzen (30 Min/Std · 2 Std/Tag). Die Automatik hält
+sich mit `scripts/ki_kontingent.py` (Kontingent-SSOT) an ein
+Tagesbudget von 90 Anfragen je Modell – 10 Stück Reserve bleiben für
+Handbetrieb. Volles Kontingent oder volle Minute heißt: automatisch
+weiter zum nächsten Hoster, nie Stillstand. Befund und Umsetzung:
+`GROQ-KONTINGENT-WECHSEL-PREMIUM-2026-12-01.md`.
 
 **Das ist die vollständige Liste.** Kostenpflichtige Anbieter existieren
 im Repo nicht mehr (siehe „T1 ist eine Dauersperre"). Es gibt keinen
