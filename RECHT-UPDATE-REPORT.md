@@ -11,6 +11,44 @@ fachanwaltliche Prüfung empfohlen (siehe Abschnitt „Nächste Schritte“).
 
 ---
 
+## Nachtrag 2026-12-01 · Quartals-Screening, DPF-Nachweis und KI-VO-Stand (#1232, #1234, #1233, #1028)
+
+**Frist-IDs:** `dpf-zertifizierung-pruefen`, `rechtslage-screening`, `affiliate-partnerbedingungen`, `ki-vo-kennzeichnung-bestand` · **Stand: dokumentierte Selbsteinschätzung, keine Rechtsberatung.**
+
+### DPF-Nachweis (dpf-zertifizierung-pruefen, Fälligkeit 29.11.2026)
+
+| Prüfpunkt | Ergebnis 01.12.2026 | Quelle |
+|---|---|---|
+| GitHub Inc. | **Active** (EU-U.S. DPF, seit 26.01.2017, nächste Zertifizierung 03.08.2027; UK/Schweiz aktiv, Non-HR) | dataprivacyframework.gov/participant/6174 |
+| Cloudflare, Inc. | **Active** (EU-U.S. DPF, seit 09.11.2016, nächste Zertifizierung 15.09.2027; UK/Schweiz aktiv) | dataprivacyframework.gov/participant/5666 |
+| EuGH C-703/25 P (Latombe-Berufung) | **anhängig**, keine Verhandlung, keine Schlussanträge öffentlich (Stand 20.11.2026); DPF gilt weiter | Presse/CURIA-Lageberichte |
+
+**Folge:** Die Datenschutzerklärung stützt den USA-Transfer weiter tragfähig auf Art. 45 DSGVO (DPF). Kein Umschreiben auf AVV/SCC nötig. Empfehlung unverändert: Standardvertragsklauseln als Rückfallebene vorhalten, nächste Quartalsprüfung terminiert die Fristen-Automatik.
+
+### Rechtslage-Screening (rechtslage-screening, Fälligkeit 29.11.2026)
+
+| Beobachtungspunkt | Stand 01.12.2026 | Betroffen? |
+|---|---|---|
+| Digital-Omnibus (DSGVO-Teil) | Ratsposition 21.10.2026; Parlamentsposition offen (ITRE-Berichtsentwurf seit 22.06.2026); Trilog nicht begonnen; **geltendes Recht unverändert** | nein – keine Anpassung jetzt |
+| Digital-Omnibus KI-Teil | als VO (EU) 2026/1744 (24.07.2026) in Kraft – ändert die KI-VO (Fristen/Art.-50-Rolle der Codes of Practice), nicht die DSGVO | siehe KI-VO-Stand unten |
+| EuGH C-703/25 P (DPF) | anhängig, DPF gilt | nein |
+| Neue Button-/Informationspflichten | keine neuen Pflichten für reine Inhaltsseiten (Widerrufsbutton nur bei eigenem Vertragsabschluss) | nein |
+
+**Ergebnis:** *nicht relevant, Stand 01.12.2026* – keine Rechtstextänderung nötig; nächstes Screening terminiert.
+
+### KI-VO-Stand (ki-vo-kennzeichnung-bestand, Frist 02.12.2026) – Fortschreibung zum Nachtrag vom 22.11.2026
+
+* Die rechtliche Einordnung vom 22.11.2026 bleibt vollständig bestehen (Art. 50 gilt seit 02.08.2026; 02.12.2026 ist die Anbieter-Bestandsfrist des Art. 111 Abs. 4; Betreiberpflichten nach Art. 50 Abs. 4 haben keine Übergangsfrist; substanzielle menschliche Prüfung + redaktionelle Verantwortung können die Ausnahme für Texte tragen).
+* **Statuskorrektur:** Die Schutzänderung für den Fristen-Workflow ist seit **13.11.2026 integriert** (PR #1201: `abschluss-tests`-Gegenproben, `ki-freigabe`-Job an Nachweis- und Freigabestand gebunden, `fristen_check.py --prepare-ki/--finalize-ki`). Der Hinweis in #1028 (Stand 12.11.2026) ist damit überholt. Die 12 `menschlich`-Einträge sind einzeln abgehakt (`data/freigabe_state.json`, 13.11.2026); die Betreibererklärung ist per `freigabe_liste.py --freigabe` erzeugt, aber **ununterschrieben**.
+* **Offen bis zum Abschluss:** (1) schriftliche Anbieter-Markierungsauskünfte je eingesetztem System (Vorlage in `docs/KI-TRANSPARENZ-ABNAHME.md` §1 – noch nicht versendet), (2) Live-Abnahme des Deploy-Stands, (3) Belegmanifest `docs/ki-vo-abschluss/abschluss.json`, (4) Betreiber-Unterschrift, (5) erst danach `erledigt=ki-vo-kennzeichnung-bestand` auf `main`.
+* **Entscheidungsvorlage Artikel-/Footer-Kennzeichnung:** Für **redaktionell geprüfte** Ratgeber-Texte (Ausnahme Art. 50 Abs. 4 UAbs. 2, belegt über die Freigabe-Liste) trägt der bestehende Impressum-Hinweis + die maschinenlesbare Kennzeichnung (schema.org, llms.txt, IPTC-XMP auf den Covers, Audio-Markierung). Ein **ergänzender sichtbarer Hinweis** ist nur für Inhalte nötig, die **ohne** substanzielle menschliche Prüfung erscheinen – bei diesem Blog derzeit keine (Veröffentlichung nur nach redaktioneller Prüfung; `auto_veroeffentlichen: false`). **Empfehlung: Status quo beibehalten, keine Footer-Zwangskennzeichnung.** Die Betreiberentscheidung wird in der Freigabe-Vorlage §4 dokumentiert.
+
+### Affiliate-Stichprobe (affiliate-partnerbedingungen, Fälligkeit 29.12.2026)
+
+Repo-seitig vollständig: `/go/`-Links tragen automatisch `rel="sponsored nofollow noopener"` (Render-Hook + `affiliate_anchor_attrs.html`), Stichprobe 3 Artikel mit Werbekennzeichnungstexten, Impressum nennt CHECK24 + Tarifcheck mit Provisionshinweis, Über-Seite deckt die Finanzierung vor dem ersten Partnerlink ab. **Offen (Betreiber):** die Programmbedingungen in den Partnerportalen selbst zu sichten (Login nötig).
+
+---
+
 ## Nachtrag 2026-11-22 · Unabhängiges Screening der KI-VO-Frist (#1028, #1234)
 
 **Frist-ID:** `ki-vo-kennzeichnung-bestand` · **Status: unverändert offen.**
