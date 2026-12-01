@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-25T20:37:46Z",
+  "stand": "2026-12-01T00:19:20Z",
   "urteil": "rot",
   "probleme": [
     "KI-Anteil live: 100.0 % (rot ab 65 %)",
@@ -7,11 +7,11 @@
     "KI-Artikel ohne Werbe-Offenlegung: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten, 2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang, 2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen"
   ],
   "kpis": {
-    "live_artikel": 92,
-    "ki_artikel": 92,
+    "live_artikel": 93,
+    "ki_artikel": 93,
     "ki_anteil_prozent": 100.0,
     "tempo_max_pro_tag": 2,
-    "tempo_letzte7_tage": 4,
+    "tempo_letzte7_tage": 1,
     "auto_freigaben_letzte7_tage": 0,
     "near_dup_paare": 0,
     "near_dup_beispiele": [],

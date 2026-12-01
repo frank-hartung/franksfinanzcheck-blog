@@ -128,6 +128,32 @@ class Messvertrag(unittest.TestCase):
                 aendern(stand)
                 self.assertFalse(nachweis.live_pruefen(stand, betrieb)[0])
 
+    def test_www_erste_antwort_301_ist_erfolgreich_wie_in_der_selbstheilung(self):
+        # WF-E813: Für www (ERSTE_HOFFNUNG) ist die ERSTE Antwort die Messung –
+        # der übliche 301 zählt wie in live_selbstheilung._status_gilt als
+        # erfolgreich (200..399). Ohne diese Regel war der Abschluss bei
+        # vollständig grünen Befunden dauerhaft unmöglich.
+        kopf, betrieb = gute_messungen()
+        stand = copy.deepcopy(kopf)
+        for ziel in stand["ziele"]:
+            if ziel["url"] in header.ERSTE_HOFFNUNG:
+                ziel.update(status=301)
+        self.assertTrue(nachweis.live_pruefen(stand, betrieb)[0])
+        stand503 = copy.deepcopy(kopf)
+        for ziel in stand503["ziele"]:
+            if ziel["url"] in header.ERSTE_HOFFNUNG:
+                ziel.update(status=503)
+        self.assertFalse(nachweis.live_pruefen(stand503, betrieb)[0])
+
+    def test_301_auf_hauptdomain_bleibt_ohne_erfolg(self):
+        kopf, betrieb = gute_messungen()
+        stand = copy.deepcopy(kopf)
+        for ziel in stand["ziele"]:
+            if ziel["url"] not in header.ERSTE_HOFFNUNG:
+                ziel.update(status=301)
+                break
+        self.assertFalse(nachweis.live_pruefen(stand, betrieb)[0])
+
     def test_ungueltige_zieldaten_duerfen_nicht_abstuerzen(self):
         kopf, betrieb = gute_messungen()
         for wert in (None, "unerwartet", [None], [[], {}]):

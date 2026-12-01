@@ -2,16 +2,22 @@
   "channels": {
     "bot-watchdog": {
       "closed_at": "2026-09-12T19:14:27.262270+00:00",
-      "first_seen": "2026-11-25T18:46:14.568050+00:00",
+      "first_seen": "2026-11-29T17:08:54.583916+00:00",
       "last_action": "2026-11-17T17:45:32.016445+00:00",
       "last_tier": 0,
       "open": true,
-      "ticket": 1386
+      "ticket": 1400
+    },
+    "human-action": {
+      "first_seen": "2026-11-29T17:08:54.583916+00:00",
+      "last_tier": 0,
+      "open": true,
+      "ticket": 1401
     },
     "pinterest-parked": {
-      "last_action": "2026-11-25T18:46:14.568050+00:00",
+      "last_action": "2026-11-29T17:08:54.583916+00:00",
       "last_tier": 2
     }
   },
-  "updated_at": "2026-11-25T18:46:19.730800+00:00"
+  "updated_at": "2026-11-30T21:35:57.199438+00:00"
 }

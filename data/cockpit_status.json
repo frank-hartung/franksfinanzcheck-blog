@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-26T02:44:53Z",
+  "generated": "2026-12-01T09:21:01Z",
   "overall": "rot",
   "buckets": {
     "Content-Pipeline": {
       "level": "rot",
       "lines": [
         "1 Prüfpunkt(e) auffällig (lesbarkeit) · Artikel-Reserve knapp: 0/6 bereit – Nachschub nötig",
-        "lesbarkeit: 2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen/index.md – Flesch 51.5 < Floor 60; 2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/index…",
+        "lesbarkeit: 2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen/index.md – Flesch 51.5 < Floor 60",
         "Artikel-Reserve knapp: 0/6 bereit – Nachschub nötig"
       ],
       "sources": [
@@ -55,7 +55,7 @@
       "lines": [
         "1/10 Kanäle live (Mastodon)",
         "9 im Standby ohne Zugangsdaten (Bluesky, LinkedIn, X (Twitter), Threads, Facebook (Seite), Instagram, Pinterest, Telegram (Kanal), Reddit) – docs/RUNBUCH-SOCIAL-SECRETS.md",
-        "letzter erfolgreicher Post vor 0.1 Tag(en)"
+        "letzter erfolgreicher Post vor 0.7 Tag(en)"
       ],
       "sources": [
         "data/social/state.yaml",
@@ -68,7 +68,7 @@
       "level": "rot",
       "lines": [
         "noch kein echter Listenversand protokolliert (nur Tests/Bestätigungen)",
-        "5 Artikel in der Warteschlange, ältester 25 Tag(e) alt"
+        "5 Artikel in der Warteschlange, ältester 30 Tag(e) alt"
       ],
       "sources": [
         "data/newsletter_journal.jsonl",

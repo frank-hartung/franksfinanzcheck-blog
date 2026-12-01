@@ -34,14 +34,28 @@ def eintrag(pfad: Path, status: str, **daten) -> None:
         os.fsync(out.fileno())
 
 
+def _status_gilt(ziel: dict) -> bool:
+    """Derselbe Maßstab wie blog_header_gate: für www ist die ERSTE Antwort
+    (üblicherweise 301) die Messung – ihre Kopfzeilen gelten, die Weiterleitung
+    wird bewusst nicht verfolgt (ERSTE_HOFFNUNG). Für alle anderen Ziele zählt
+    nur eine erfolgreiche Seitenantwort. (WF-E813: Die alte Fassung verlangte
+    2xx von ALLEN Zielen und sperrte die Heilung dauerhaft auf
+    „unvollstaendig“, sobald www wie üblich mit 301 antwortete.)"""
+    status = ziel.get("status")
+    if type(status) is not int:
+        return False
+    if ziel.get("url") in header.ERSTE_HOFFNUNG:
+        return 200 <= status < 400
+    return 200 <= status < 300
+
+
 def vollstaendige_ziele(daten, *, sauber=False):
     ziele = daten.get("ziele")
     return (daten.get("stoerung") == [] and daten.get("nicht_gemessen") == []
             and isinstance(ziele, list) and len(ziele) == len(header.ZIELE)
             and daten.get("gemessen") == len(header.ZIELE)
             and all(isinstance(z, dict) and z.get("klasse") == "GEMESSEN"
-                    and isinstance(z.get("url"), str) and type(z.get("status")) is int
-                    and 200 <= z["status"] < 300
+                    and isinstance(z.get("url"), str) and _status_gilt(z)
                     and (not sauber or z.get("fehlend") == []) for z in ziele)
             and {z["url"] for z in ziele} == set(header.ZIELE))
 

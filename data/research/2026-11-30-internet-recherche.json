@@ -1,0 +1,229 @@
+{
+  "datum": "2026-11-30",
+  "erzeugt_utc": "2026-11-30 19:20 UTC",
+  "agent_reach": "Agent Reach v1.5.0",
+  "kanal_ok": 6,
+  "kanal_fehler": 2,
+  "ergebnisse": {
+    "rss": {
+      "Tagesschau – alle Meldungen": {
+        "treffer": [
+          {
+            "titel": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
+            "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
+            "datum": "2026-11-30T18:50",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+            "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+            "datum": "2026-11-30T17:48",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
+            "url": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
+            "datum": "2026-11-30T17:37",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Warum der Bund für Corona-Impfschäden haftet",
+            "url": "https://www.tagesschau.de/inland/gesellschaft/bgh-impfschaeden-haftung-100.html",
+            "datum": "2026-11-30T17:23",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Innenstadt von Trier: Stundenlange Gefährdungslage - Gesuchter festgenommen",
+            "url": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-102.html",
+            "datum": "2026-11-30T18:57",
+            "quelle": "Tagesschau – alle Meldungen"
+          }
+        ],
+        "fehler": null
+      },
+      "DER SPIEGEL – Wirtschaft": {
+        "treffer": [
+          {
+            "titel": "Berlin: Koalition verhandelt weiter über Details bei Ökostrom und Netzpaket",
+            "url": "https://www.spiegel.de/wirtschaft/berlin-koalition-verhandelt-weiter-ueber-details-bei-oekostrom-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0#ref=rss",
+            "datum": "Mon, 30 Nov 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Arzttermine: Was die neuen Regeln für Facharztbesuche von Kassenpatienten bedeuten",
+            "url": "https://www.spiegel.de/wirtschaft/arzttermine-was-die-neuen-regeln-fuer-facharztbesuche-von-kassenpatienten-bedeuten-a-ebb174c4-6fbe-4585-86e2-f0dea7a367ed#ref=rss",
+            "datum": "Mon, 30 Nov 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Inflation in Deutschland schwächt sich weiter ab",
+            "url": "https://www.spiegel.de/wirtschaft/statistisches-bundesamt-inflationsrate-sinkt-im-november-dank-tankrabatt-auf-2-6-prozent-a-3a828485-5924-442a-8b8d-e64b0eacd49b#ref=rss",
+            "datum": "Mon, 30 Nov 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Inflation: Importpreise steigen so stark wie seit fast vier Jahren nicht mehr",
+            "url": "https://www.spiegel.de/wirtschaft/importpreise-steigen-so-stark-wie-seit-fast-vier-jahren-nicht-mehr-a-1b9661f3-c6d3-4597-880e-2553ade1f2ec#ref=rss",
+            "datum": "Mon, 30 Nov 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "AfD: Experten fordern klares Bekenntnis von Dax-Vorständen",
+            "url": "https://www.spiegel.de/wirtschaft/afd-experten-fordern-klares-bekenntnis-von-dax-vorstaenden-a-7a47a5d3-4378-4949-9728-bf76c919548c#ref=rss",
+            "datum": "Mon, 30 Nov 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          }
+        ],
+        "fehler": null
+      },
+      "heise online (Internet/Telekommunikation)": {
+        "treffer": [
+          {
+            "titel": "Beheizbare Jacke im Test: Bosch & Makita gegen China – teuer hält, billig wärmt",
+            "url": "https://www.heise.de/bestenlisten/ratgeber/beheizbare-jacke-im-test-bosch-und-makita-gegen-china-teuer-haelt-billig-waermt/j0yem26?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-11-30T20:00",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "EU-Blaupause: Europa soll 36 Gigawatt Rechenkapazität bis 2030 aufbauen",
+            "url": "https://www.heise.de/news/EU-Blaupause-Europa-soll-36-Gigawatt-Rechenkapazitaet-bis-2030-aufbauen-11543491.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-11-30T18:43",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "Vor Anhörungen: Nvidia verspricht bessere Exportkontrollen",
+            "url": "https://www.heise.de/news/Vor-Anhoerungen-Nvidia-verspricht-bessere-Exportkontrollen-11543535.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-11-30T18:37",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "Warum Chinas Batterieflugzeug Europas Luftfahrtbranche beunruhigt",
+            "url": "https://www.heise.de/news/Chinas-Elektroflugzeug-CE-25A-Prestigeprojekt-mit-physikalischen-Grenzen-11543417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-11-30T18:02",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "Raspberry Pi OS: täglich frische Downloads für höhere Sicherheit",
+            "url": "https://www.heise.de/news/Raspberry-Pi-OS-taeglich-frische-Downloads-fuer-hoehere-Sicherheit-11543407.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-11-30T18:00",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          }
+        ],
+        "fehler": null
+      }
+    },
+    "youtube": {
+      "Strompreis senken Anbieter wechseln": {
+        "treffer": [
+          {
+            "titel": "Geld sparen mit Strom/Gas Anbieter Wechsel | Frugalismus Tipps",
+            "url": "https://www.youtube.com/watch?v=TmCaACcZgN8",
+            "kanal": "BusinessWikinger",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Treue kostet Geld-Stromanbieter wechseln: kostenlos, ohne Stromausfall, in 24 Stunden | wissomat",
+            "url": "https://www.youtube.com/watch?v=-jttCj3AalA",
+            "kanal": "wissomat",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Dein Stromtarifwechsel in nur 5 Schritten - SPARE bis zu €850!",
+            "url": "https://www.youtube.com/watch?v=U4K-J6fDdqw",
+            "kanal": "Verträge, Vorsorge & Sparpotenziale",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Vergleichsportale VS Energievermittler24.de (Sparen durch Stromanbieter wechseln)",
+            "url": "https://www.youtube.com/watch?v=1ujV_wftSdA",
+            "kanal": "Strom & Gas Energievermittler24",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "TIBBER - Stromkosten senken! Geld Sparen, Stromtarif, Strombörse",
+            "url": "https://www.youtube.com/watch?v=a6flroWreNk",
+            "kanal": "Frührentner",
+            "quelle": "YouTube"
+          }
+        ],
+        "fehler": null
+      },
+      "ETF Sparplan für Anfänger erklärt": {
+        "treffer": [
+          {
+            "titel": "Alles über ETFs in nur 15 Minuten: Index, Sparplan, Steuern",
+            "url": "https://www.youtube.com/watch?v=r80NOOdFIn8",
+            "kanal": "Finanztip",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Alles über ETFs in nur 20 Minuten: Depot, Sparplan, Steuern",
+            "url": "https://www.youtube.com/watch?v=xwxCmCBUc74",
+            "kanal": "Finanztip",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "So fängst du 2026 mit dem Investieren an (in 10 Min!)",
+            "url": "https://www.youtube.com/watch?v=eTCTGwFO1-Y",
+            "kanal": "Finanzfluss",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "ETF Sparplan: Schritt-für-Schritt zum ETF Portfolio",
+            "url": "https://www.youtube.com/watch?v=LCLpqN99_iU",
+            "kanal": "Finanzfluss",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "ETF kaufen 2024: Anleitung zum Sparen mit ETFs - in 3 Schritten zur Geldanlage mit ETF Sparplan",
+            "url": "https://www.youtube.com/watch?v=JoQ9_KliPWk",
+            "kanal": "Stiftung Warentest",
+            "quelle": "YouTube"
+          }
+        ],
+        "fehler": null
+      },
+      "Kreditkarten Vergleich ohne Jahresgebühr": {
+        "treffer": [
+          {
+            "titel": "Kreditkarten Vergleich: Die beste kostenlose Kreditkarte 2026?",
+            "url": "https://www.youtube.com/watch?v=dVq3lTfSZAY",
+            "kanal": "Überfluss",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Kreditkarten-Vergleich 2026: NEUER Testsieger? Die besten kostenlosen Kreditkarten! | Finanzfluss",
+            "url": "https://www.youtube.com/watch?v=jNOYUslvA1I",
+            "kanal": "Finanzfluss",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Kreditkarten ohne Auslandsgebühren (2026) Welche lohnt sich wirklich?",
+            "url": "https://www.youtube.com/watch?v=2HuHTzSNDvE",
+            "kanal": "GeldRat",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Kreditkarten Vergleich: Die besten kostenlosen Kreditkarten 2025! | Finanzfluss",
+            "url": "https://www.youtube.com/watch?v=r0VXMVcN1k4",
+            "kanal": "Finanzfluss",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "0€ Kreditkarten Vergleich (2026) Welche ist die Beste?",
+            "url": "https://www.youtube.com/watch?v=6onQLIHJ-R0",
+            "kanal": "GeldRat",
+            "quelle": "YouTube"
+          }
+        ],
+        "fehler": null
+      }
+    },
+    "github": {
+      "haushaltsbuch": {
+        "treffer": [],
+        "fehler": "gh-Fehler: gh: To use GitHub CLI in a GitHub Actions workflow, set the GH_TOKEN environment variable. Example:"
+      }
+    }
+  }
+}

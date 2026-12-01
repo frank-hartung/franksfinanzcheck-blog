@@ -14,7 +14,7 @@ import os
 import sys
 from pathlib import Path
 
-from blog_header_gate import ZIELE
+from blog_header_gate import ERSTE_HOFFNUNG, ZIELE
 
 try:  # direkter Aufruf: scripts/ liegt auf dem Modulpfad
     from github_kommando import annotation as annotation
@@ -201,8 +201,19 @@ def live_pruefen(header: dict, worker: dict) -> tuple[bool, str]:
                 or header["gemessen"] != len(ZIELE) or header.get("nicht_gemessen") != []):
             raise NachweisFehler("F-01: Nicht alle vorgesehenen Ziele wurden gemessen.")
         for ziel in ziele:
-            if (ziel.get("klasse") != "GEMESSEN" or type(ziel.get("status")) is not int
-                    or not 200 <= ziel["status"] < 300 or ziel.get("fehlend") != []):
+            status = ziel.get("status")
+            # Derselbe Maßstab wie blog_header_gate/ERSTE_HOFFNUNG und
+            # live_selbstheilung._status_gilt: Für www ist die ERSTE Antwort
+            # (üblicherweise 301) die Messung – für sie gilt 200..399 als
+            # erfolgreich. Für alle anderen Ziele zählt nur eine erfolgreiche
+            # Seitenantwort (2xx). (WF-E813: Die 2xx-Pflicht für ALLE Ziele
+            # machte den Abschluss unmöglich, sobald www wie üblich mit 301
+            # antwortete – derselbe Fehler, den _status_gilt bereits korrigiert.)
+            if ziel.get("url") in ERSTE_HOFFNUNG:
+                erfolgreich = type(status) is int and 200 <= status < 400
+            else:
+                erfolgreich = type(status) is int and 200 <= status < 300
+            if ziel.get("klasse") != "GEMESSEN" or not erfolgreich or ziel.get("fehlend") != []:
                 raise NachweisFehler("F-01: Ein Ziel hat keinen erfolgreichen, befundfreien HTTP-Nachweis.")
         if worker["gemessen"] != 1:
             raise NachweisFehler("Worker: authentifiziertes Betriebsbild fehlt.")

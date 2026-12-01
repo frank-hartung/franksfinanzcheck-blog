@@ -20,5 +20,5 @@ fonttools==4.68.0
 pillow==13.0.0
 pillow-avif-plugin==1.6.0
 pypdf==6.21.4
-pyyaml==6.0.3
+pyyaml==6.0.4
 requests==2.34.2

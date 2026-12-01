@@ -1,9 +1,9 @@
-generated_at: '2026-11-26T13:07:45Z'
-start_date: '2026-11-27'
+generated_at: '2026-11-30T14:26:30Z'
+start_date: '2026-12-01'
 cadence: Mo/Mi/Fr · 2–3 Artikel/Tag (DAUERVORGABE)
 slots:
-- date: '2026-11-27'
-  weekday: Fri
+- date: '2026-12-02'
+  weekday: Wed
   slot: 1
   topic: 'Grundversorgung raus: So entkommst du dem teuersten Stromtarif'
   pillar: strom-sparen
@@ -13,6 +13,8 @@ slots:
   research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
     Fakten erfinden):
 
+    - [niche_hook] Stromanbieter-Insolvenz: Was du jetzt wissen musst
+
     - [pain_point] Im Herbst flattern die meisten Strom-Nachzahlungen ins Haus – oft
     merken Haushalte erst dann, dass ihr Tarif zu teuer geworden ist.
 
@@ -20,12 +22,9 @@ slots:
     höher aus als erwartet – der Schock kommt mit der Heizperiode.
 
     - [news] Im Herbst und Winter flattern die meisten Nachzahlungen der Energieversorger
-    ins Haus – der beste Zeitpunkt für einen Tarifcheck ist aber schon vorher.
-
-    - [news] Rund um den Jahreswechsel kündigen viele Grundversorger ihre Preise neu
-    an – das ist traditionell das größte Zeitfenster für einen günstigeren Wechsel.'
-- date: '2026-11-30'
-  weekday: Mon
+    ins Haus – der beste Zeitpunkt für einen Tarifcheck ist aber schon vorher.'
+- date: '2026-12-04'
+  weekday: Fri
   slot: 2
   topic: 'Ökostrom wechseln: Günstig und seriös im Vergleich'
   pillar: strom-sparen
@@ -48,8 +47,8 @@ slots:
     - [trending] Zwischen variablen Tarifen und Festpreisverträgen gibt es 2026 wieder
     größere Preisunterschiede – pauschale Empfehlungen greifen hier zu kurz, es kommt
     auf den eigenen Verbrauch an.'
-- date: '2026-12-02'
-  weekday: Wed
+- date: '2026-12-07'
+  weekday: Mon
   slot: 3
   topic: 'Kfz-Versicherung wechseln zum 1. Januar: Diese Fristen gelten'
   pillar: versicherungen
@@ -71,8 +70,8 @@ slots:
 
     - [pain_point] Policen werden automatisch verlängert und Jahr für Jahr teurer
     – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.'
-- date: '2026-12-04'
-  weekday: Fri
+- date: '2026-12-09'
+  weekday: Wed
   slot: 4
   topic: 'Jahresrückblick Versicherungen: Diese Policen prüfst du im Dezember'
   pillar: versicherungen
@@ -94,8 +93,8 @@ slots:
     - [trending] Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende
     – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
     statt sie automatisch zu verlängern.'
-- date: '2026-12-07'
-  weekday: Mon
+- date: '2026-12-11'
+  weekday: Fri
   slot: 5
   topic: 'Black Friday DSL-Deals: Diese Angebote lohnen sich wirklich'
   pillar: internet-dsl
@@ -111,9 +110,10 @@ slots:
 
     - [viral_outlier] Internet und DSL wechseln: Praxis-Tipps ohne Ausfall
 
-    - [niche_hook] DSL-Tarife im Vergleich: Die günstigsten Anbieter'
-- date: '2026-12-09'
-  weekday: Wed
+    - [pain_point] Viele zahlen für Internet-Bandbreite, die sie nie nutzen – die
+    Rechnung bleibt hoch, der Speed trotzdem mau.'
+- date: '2026-12-14'
+  weekday: Mon
   slot: 6
   topic: 'Handyvertrag wechseln: Wann sich der Wechselbonus wirklich lohnt'
   pillar: internet-dsl
@@ -133,10 +133,10 @@ slots:
     als der reine Anbieterwechsel.
 
     - [evergreen] Die besten DSL-Tarife für Zuhause und unterwegs'
-- date: '2026-12-11'
-  weekday: Fri
+- date: '2026-12-16'
+  weekday: Wed
   slot: 7
-  topic: 'Homeoffice: So planst du die Leitung für zwei Arbeitsplätze'
+  topic: 'WLAN-Repeater oder Powerline: Was durch Wände wirklich kommt'
   pillar: internet-dsl
   source: topics
   campaign: black-friday-tarife-2026
@@ -144,69 +144,110 @@ slots:
   research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
     Fakten erfinden):
 
-    - [pain_point] Viele zahlen für Internet-Bandbreite, die sie nie nutzen – die
-    Rechnung bleibt hoch, der Speed trotzdem mau.
-
-    - [trending] Beim Internet-Tarif zahlen viele Haushalte für mehr Bandbreite, als
-    sie im Alltag tatsächlich nutzen – ein realistischer Bedarfscheck spart oft mehr
-    als der reine Anbieterwechsel.
+    - [pain_point] Funklöcher in Wohnung oder Homeoffice nerven täglich – oft liegt
+    es nicht am Anbieter, sondern an Router und WLAN-Aufbau.
 
     - [evergreen] Die besten DSL-Tarife für Zuhause und unterwegs
 
-    - [viral_outlier] Internet und DSL wechseln: Praxis-Tipps ohne Ausfall'
-- date: '2026-12-14'
-  weekday: Mon
+    - [pain_point] Viele zahlen für Internet-Bandbreite, die sie nie nutzen – die
+    Rechnung bleibt hoch, der Speed trotzdem mau.
+
+    - [viral_outlier] Den richtigen DSL-Tarif finden: Geschwindigkeit richtig wählen'
+- date: '2026-12-18'
+  weekday: Fri
   slot: 8
-  topic: Die besten Mietwagen-Anbieter für junge Fahrer
-  pillar: mietwagen
+  topic: 'Kreditkarten mit Bonusprogramm: Welche sind die besten?'
+  pillar: konto-karten
   source: topics
   campaign: null
   cta: Jetzt bei CHECK24 vergleichen
   research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
     Fakten erfinden):
 
-    - [evergreen] Mietwagen-Tarife im Vergleich für den Urlaub
+    - [pain_point] Kreditkarten mit Gebühren und Fremdwährungsentgelt fressen im Urlaub
+    unbemerkt Geld – ein Kostenvergleich lohnt sich vor jeder Reise.
 
-    - [pain_point] Mietwagen-Buchungen mit hoher Kaution und versteckten Zusatzgebühren
-    verderben die Urlaubskasse – die Fallen liegen im Kleingedruckten.
+    - [trending] Bei Tagesgeld und Zinsangeboten lohnt sich aktuell besonders der
+    genaue Blick auf Lockangebote mit befristeten Neukunden-Zinsen, die nach wenigen
+    Monaten wieder fallen.
 
-    - [viral_outlier] Spätsommer-Schnäppchen: Mietwagen jetzt günstig buchen
+    - [pain_point] Kontoführungsgebühren steigen oft schleichend – wer nicht jährlich
+    vergleicht, zahlt für Leistungen, die es anderswo gratis gibt.
 
-    - [niche_hook] Billig fliegen im Winter: 10 Geheimtipps'
-- date: '2026-12-16'
-  weekday: Wed
+    - [evergreen] Kontoeröffnung mit günstigen Gebühren'
+- date: '2026-12-21'
+  weekday: Mon
   slot: 9
-  topic: 'Gas-Abschlag winterfest: So planst du die Heizsaison richtig'
-  pillar: strom-sparen
+  topic: 'Router-Position optimieren: Mehr Empfang ohne neues Gerät'
+  pillar: internet-dsl
   source: topics
-  campaign: winter-energie-2026-27
-  cta: Jetzt Strom- & Gaspreise vergleichen
+  campaign: black-friday-tarife-2026
+  cta: Jetzt DSL- & Handytarife vergleichen
   research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
     Fakten erfinden):
 
-    - [pain_point] Der erste Gas-Abschlag nach einer Preisanpassung fällt oft deutlich
-    höher aus als erwartet – der Schock kommt mit der Heizperiode.
+    - [viral_outlier] Internet und DSL wechseln: Praxis-Tipps ohne Ausfall
 
-    - [news] Im Herbst und Winter flattern die meisten Nachzahlungen der Energieversorger
-    ins Haus – der beste Zeitpunkt für einen Tarifcheck ist aber schon vorher.
+    - [pain_point] Funklöcher in Wohnung oder Homeoffice nerven täglich – oft liegt
+    es nicht am Anbieter, sondern an Router und WLAN-Aufbau.
 
-    - [evergreen] Heizperiode vorbereiten im Spätsommer
+    - [trending] Beim Internet-Tarif zahlen viele Haushalte für mehr Bandbreite, als
+    sie im Alltag tatsächlich nutzen – ein realistischer Bedarfscheck spart oft mehr
+    als der reine Anbieterwechsel.
 
-    - [trending] Im Herbst und Winter flattern die meisten Nachzahlungen der Energieversorger
-    ins Haus – der beste Zeitpunkt für einen Tarifcheck ist aber schon vorher.'
-- date: '2026-12-18'
-  weekday: Fri
+    - [evergreen] Die besten DSL-Tarife für Zuhause und unterwegs'
+- date: '2026-12-23'
+  weekday: Wed
   slot: 10
-  topic: 'Steckdosenleiste mit Schalter: Der unterschätzte Hebel am Arbeitsplatz'
+  topic: 'Fahrradversicherung fürs E-Bike: Lohnt sich der Schutz?'
+  pillar: versicherungen
+  source: topics
+  campaign: kfz-wechselsaison-2027
+  cta: Jetzt Kfz-Versicherung vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [pain_point] Policen werden automatisch verlängert und Jahr für Jahr teurer
+    – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.
+
+    - [evergreen] Jahresrückblick Versicherungen: Diese Policen prüfst du im Dezember
+
+    - [news] Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende
+    – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
+    statt sie automatisch zu verlängern.
+
+    - [news] Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das
+    erstbeste Ergebnis nimmt, lässt oft bares Geld liegen.'
+- date: '2026-12-25'
+  weekday: Fri
+  slot: 11
+  topic: 'Router-Sicherheit: So schützt du dein Heimnetzwerk in 15 Minuten'
+  pillar: internet-dsl
+  source: topics
+  campaign: black-friday-tarife-2026
+  cta: Jetzt DSL- & Handytarife vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [pain_point] Funklöcher in Wohnung oder Homeoffice nerven täglich – oft liegt
+    es nicht am Anbieter, sondern an Router und WLAN-Aufbau.
+
+    - [evergreen] Die besten DSL-Tarife für Zuhause und unterwegs
+
+    - [pain_point] Viele zahlen für Internet-Bandbreite, die sie nie nutzen – die
+    Rechnung bleibt hoch, der Speed trotzdem mau.
+
+    - [viral_outlier] Den richtigen DSL-Tarif finden: Geschwindigkeit richtig wählen'
+- date: '2026-12-28'
+  weekday: Mon
+  slot: 12
+  topic: 'Mehrwegflaschen: So rechnet sich die Rückgabe'
   pillar: strom-sparen
   source: topics
   campaign: winter-energie-2026-27
   cta: Jetzt Strom- & Gaspreise vergleichen
   research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
     Fakten erfinden):
-
-    - [pain_point] Der erste Gas-Abschlag nach einer Preisanpassung fällt oft deutlich
-    höher aus als erwartet – der Schock kommt mit der Heizperiode.
 
     - [pain_point] Im Herbst flattern die meisten Strom-Nachzahlungen ins Haus – oft
     merken Haushalte erst dann, dass ihr Tarif zu teuer geworden ist.
@@ -214,45 +255,6 @@ slots:
     - [news] Im Herbst und Winter flattern die meisten Nachzahlungen der Energieversorger
     ins Haus – der beste Zeitpunkt für einen Tarifcheck ist aber schon vorher.
 
-    - [trending] Im Herbst und Winter flattern die meisten Nachzahlungen der Energieversorger
-    ins Haus – der beste Zeitpunkt für einen Tarifcheck ist aber schon vorher.'
-- date: '2026-12-21'
-  weekday: Mon
-  slot: 11
-  topic: 'Haustier im Alltag: Diese laufenden Ausgaben kommen dazu'
-  pillar: frugalismus
-  source: topics
-  campaign: null
-  cta: Jetzt bei CHECK24 vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
+    - [evergreen] Heizperiode vorbereiten im Spätsommer
 
-    - [evergreen] Ein Jahr ohne neue Kleidung kaufen: Die 365-Tage-Herausforderung
-
-    - [viral_outlier] Frugalismus-Tipps: Mehr Freiheit durch klugen Verzicht
-
-    - [pain_point] Frugalismus wird oft als reiner Verzicht missverstanden – dabei
-    geht es um bewussten Konsum, nicht um Askese.
-
-    - [trending] Ein jährlicher Vertrags-Check – Strom, Versicherung, Konto, Internet
-    an einem Nachmittag – deckt erfahrungsgemäß mehr Sparpotenzial auf als einzelne
-    spontane Wechsel übers Jahr verteilt.'
-- date: '2026-12-23'
-  weekday: Wed
-  slot: 12
-  topic: Die besten Apps für das Sparen von Geld
-  pillar: frugalismus
-  source: topics
-  campaign: null
-  cta: Jetzt bei CHECK24 vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
-
-    - [evergreen] Ein Jahr ohne neue Kleidung kaufen: Die 365-Tage-Herausforderung
-
-    - [viral_outlier] Frugalismus-Tipps: Mehr Freiheit durch klugen Verzicht
-
-    - [pain_point] Frugalismus wird oft als reiner Verzicht missverstanden – dabei
-    geht es um bewussten Konsum, nicht um Askese.
-
-    - [evergreen] Die besten DSL-Tarife für Zuhause und unterwegs'
+    - [viral_outlier] Stromfresser im Haushalt entlarven: Die 5 größten Energiediebe'

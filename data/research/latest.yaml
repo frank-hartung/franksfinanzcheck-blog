@@ -1,5 +1,5 @@
-generated_at: '2026-11-26T13:07:45Z'
-day: '2026-11-26'
+generated_at: '2026-11-30T14:26:30Z'
+day: '2026-11-30'
 mode: deterministic
 teams:
   trending:
@@ -253,60 +253,62 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'Billig fliegen im Winter: 10 Geheimtipps'
-    pillar: mietwagen
+  - topic: 'Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
+    pillar: frugalismus
     signal: niche_hook
-    source: 'topics:Billig fliegen im Winter: 10 Geheimtipps'
+    source: 'topics:Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
     score: 0.55
     keywords:
-    - Flugvergleich
-    - Billigflüge
-    - Reisekosten sparen
-  - topic: 'DSL-Tarife im Vergleich: Die günstigsten Anbieter'
-    pillar: internet-dsl
+    - Fitnessstudio kündigen
+    - Mitgliedschaft beenden
+    - Vertragsstrafe vermeiden
+  - topic: Günstige Kredite für deine Finanzierung finden
+    pillar: konto-karten
     signal: niche_hook
-    source: 'topics:DSL-Tarife im Vergleich: Die günstigsten Anbieter'
+    source: topics:Günstige Kredite für deine Finanzierung finden
     score: 0.55
     keywords:
-    - DSL-Tarife
-    - günstige Anbieter
-    - Internetvergleich
-  - topic: Energiekosten im Haushalt senken mit Smart-Home-Geräten
+    - Kredite
+    - Finanzierung
+    - günstig
+  - topic: 'Haustier im Alltag: Diese laufenden Ausgaben kommen dazu'
+    pillar: frugalismus
+    signal: niche_hook
+    source: 'topics:Haustier im Alltag: Diese laufenden Ausgaben kommen dazu'
+    score: 0.55
+    keywords:
+    - Haustier Kosten
+    - Tierarzt Rücklage
+    - Haustier Budget
+  - topic: Heizperiode vorbereiten im Spätsommer
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Energiekosten im Haushalt senken mit Smart-Home-Geräten
+    source: topics:Heizperiode vorbereiten im Spätsommer
     score: 0.55
     keywords:
-    - Energiekosten
-    - Smart-Home-Geräte
-    - Haushalt
-  - topic: Günstige Reiseversicherungen für den Sommerurlaub finden
-    pillar: versicherungen
+    - Heizperiode vorbereiten im Spätsommer
+    - Gasrechnung senken
+    - Heizkosten sparen
+    - Herbst Vorbereitung
+    - Heizung prüfen
+  - topic: 'Photovoltaik: Lohnt sich eine Solaranlage 2026?'
+    pillar: strom-sparen
     signal: niche_hook
-    source: topics:Günstige Reiseversicherungen für den Sommerurlaub finden
+    source: 'topics:Photovoltaik: Lohnt sich eine Solaranlage 2026?'
     score: 0.55
     keywords:
-    - Reiseversicherung
-    - Sommerurlaub
-    - Versicherungsvergleich
-  - topic: 'Versicherungen im Vergleich: Was du wissen musst'
-    pillar: versicherungen
+    - Photovoltaik
+    - Solaranlage Kosten
+    - Strom selbst erzeugen
+  - topic: 'Stromanbieter-Insolvenz: Was du jetzt wissen musst'
+    pillar: strom-sparen
     signal: niche_hook
-    source: 'topics:Versicherungen im Vergleich: Was du wissen musst'
+    source: 'topics:Stromanbieter-Insolvenz: Was du jetzt wissen musst'
     score: 0.55
     keywords:
-    - Versicherungen
-    - Vergleich
-    - Wissenswertes
-  - topic: Wie du beim Mietwagenkauf Geld sparen kannst
-    pillar: mietwagen
-    signal: niche_hook
-    source: topics:Wie du beim Mietwagenkauf Geld sparen kannst
-    score: 0.55
-    keywords:
-    - Mietwagenkauf
-    - Geld sparen
-    - Tipps
+    - Stromanbieter Pleite
+    - Grundversorgung Strom
+    - Anbieterinsolvenz
 live_web:
   enabled: false
   findings: []

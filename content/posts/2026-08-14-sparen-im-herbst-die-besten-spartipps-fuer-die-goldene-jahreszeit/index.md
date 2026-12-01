@@ -32,7 +32,7 @@ quellen:
     titel: "Referenzseite destatis.de"
     url: "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
     herausgeber: "Statistisches Bundesamt"
-faktencheck: 2026-10-30
+faktencheck: 2026-11-29
 ---
 
 Sparen im Herbst im Check: Wenn die Heizperiode beginnt, ändern sich manche Ausgaben sofort. Andere, etwa der Versicherungsbeitrag, werden erst später im Jahr fällig. Trenne beides in deiner Planung.

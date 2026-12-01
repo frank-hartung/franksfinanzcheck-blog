@@ -1,0 +1,76 @@
+{
+  "slug": "2026-09-17-versicherung-update-was-sich-jetzt-fuer-dich-aendert",
+  "titel": "Versicherungsbeiträge steigen: Sonderkündigung prüfen",
+  "erzeugt": "2026-11-29 13:52 UTC",
+  "faellig": {
+    "faellig": true,
+    "prio": 1,
+    "klasse": "saisonal",
+    "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 30,
+    "intervall": 30,
+    "frist": "2026-11-29",
+    "restlaufzeit": 0
+  },
+  "geo": {
+    "punkte": 6,
+    "maximum": 6,
+    "prozent": 100,
+    "offen": [],
+    "treffer": {
+      "kurzantwort": true,
+      "faq": true,
+      "quellen": true,
+      "zahlen": true,
+      "tabelle": true,
+      "faktencheck": true
+    }
+  },
+  "treffer": [
+    {
+      "titel": "Referenzseite gdv.de",
+      "url": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "datum": "",
+      "quelle": "gdv.de",
+      "kanal": "web",
+      "auszug": "*   [Rente & Vorsorge](https://www.gdv.de/gdv/themen/leben \"Rente & Vorsorge\")\n        *   [Naturgefahren](https://www.gdv.de/gdv/themen/klima \"Naturgefahren\")\n        *   [Digitalisierung](https://www.gdv.de/gdv/themen/digitalisierung \"Digitalisierung\")\n        *   [Gesellschaft](https://www.gdv.de/gdv/themen/gesellschaft \"Gesellschaft\")\n        *   [Industrieversicherung](https://www.gdv.de/gdv/themen/industrieversicherung \"Industrieversicherung\")\n        *   [Konjunktur & Märkte](https://www.gdv.de/gdv/themen/wirtschaft \"Konjunktur & Märkte\")\n        *   [Mobilität](https://www.gdv.de/gdv/themen/mobilitaet \"Mobilität\")\n        *   [Nachhaltigkeit](https://www.gdv.de/gdv/themen/nachhaltigkeit \"Nachhaltigkeit\")\n        *   [Regulierung & Recht](https://www.gdv.de/gdv/themen/regulierung-und-recht \"Regulierung & Recht\")\n        *   [Schaden & Unfall](https://www.gdv.de/gdv/themen/schaden-unfall \"Schaden & Unfall\")\n        *   [Versicherungswirtschaft](https://www.gdv.de/gdv/themen/versicherungswirtschaft \"Versicherungswirtschaft\")\n\n*   [01.12.26 Versicherungsvermittlung Aktuell – Neue Rahmenbedingungen und Perspektiven](https://www.gdv.de/gdv/events/versicherungsvermittlung-aktuell-neue-rahmenbedingungen-und-perspektiven-219882 \"Versicherungsvermittlung Aktuell – Neue Rahmenbedingungen und Perspektiven\")\n        *   [02.12.26 Mediengespräch „Elementareckpunkte“](https://www.gdv.de/gdv/events/mediengespraech-elementareckpunkte--221652 \"Mediengespräch „Elementareckpunkte“\")\n        *   [03.12.26 GDV-Informationsveranstaltung Kapitalanlagen](https://www.gdv.de/gdv/events/gdv-informationsveranstaltung-kapitalanlagen-216144 \"GDV-Informationsveranstaltung Kapitalanlagen\")\n        *   [03.12.26 Versicherungsvermittlung Aktuell – Neue Rahmenbedingungen und Perspektiven](https://",
+      "score": 2,
+      "belegfaehig": true,
+      "herausgeber": "Gesamtverband der Deutschen Versicherungswirtschaft",
+      "rang": 2,
+      "zitierbar": true
+    }
+  ],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Viele Versicherer passen Beiträge zum Jahresende an.",
+      "stelle": "Viele Versicherer passen Beiträge zum Jahresende an.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+    },
+    {
+      "typ": "luecke",
+      "text": "Besonders wichtig ist der 30. November bei der Kfz-Versicherung.",
+      "stelle": "Besonders wichtig ist der **30. November** bei der Kfz-Versicherung.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+    },
+    {
+      "typ": "luecke",
+      "text": "Ein guter Jahresend-Check spart oft 100 € bis 500 € pro Jahr.",
+      "stelle": "Ein guter Jahresend-Check spart oft **100 € bis 500 € pro Jahr**.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+    },
+    {
+      "typ": "luecke",
+      "text": "Sonderkündigungsrecht bei Beitragserhöhung ohne Mehrleistung.",
+      "stelle": "Eine Beitragserhöhung ohne Mehrleistung kann ein **Sonderkündigungsrecht** auslösen.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+    }
+  ],
+  "fehler": [
+    "Verbraucherzentrale – Versicherungen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
+  ],
+  "fassung_sha256": "b873d9154833c10f031be30d9afed0c4e245d7441b6e3148af4693cca408d5cc",
+  "text_sha256": "7f23483850d497ae4104d15b28bb46d0397a2fea4f002c0e97d5aa958f2acf12",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
+}

@@ -1,5 +1,8 @@
 {
   "affiliate-partnerbedingungen": {
+    "eskaliert": [
+      0
+    ],
     "issue": 1233
   },
   "bfsg-barrierefreiheit-bewertung": {
@@ -7,12 +10,12 @@
     "last_done": "2026-10-10"
   },
   "dpf-zertifizierung-pruefen": {
-    "issue": 1232
+    "last_done": "2026-12-01"
   },
   "ki-vo-kennzeichnung-bestand": {
     "issue": 1028
   },
   "rechtslage-screening": {
-    "issue": 1234
+    "last_done": "2026-12-01"
   }
 }
