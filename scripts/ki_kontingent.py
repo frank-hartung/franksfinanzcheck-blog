@@ -71,6 +71,29 @@ DEFAULT_TAGESBUDGET = 90
 COOLDOWN_STANDARD = 60.0
 COOLDOWN_MAX = 600.0
 
+# Token-Grenzen (Dokumentationsstand console.groq.com/docs/rate-limits,
+# abgerufen 01.12.2026, Base-Tabelle): bewusst NUR dokumentiert, nicht
+# erzwungen – die Ankündigung vom 01.12.2026 ändert ausschließlich
+# Request-Grenzen, und ein Zähler ohne gesicherte Quelle wäre eine zweite
+# Wahrheit (D18). Wer sie sehen will, liest die Live-Header (unten).
+GROQ_TPM = 8_000        # Tokens/Min – Beobachtung, kein Zähler
+GROQ_TPD = 200_000      # Tokens/Tag – Beobachtung, kein Zähler
+
+# Beobachtete Anbieter-Limits: Die Doku legt die Header-Semantik fest
+# (gleiche Quelle, 01.12.2026): x-ratelimit-limit-requests und
+# -remaining-requests sind IMMER die Tagesgrenze (RPD),
+# x-ratelimit-limit-tokens/-remaining-tokens IMMER Tokens/Min (TPM),
+# retry-after nur bei 429 (Sekunden). Genau deshalb lässt sich ein
+# Drift zur SSOT messen, ohne zu raten – gespiegelt in
+# beobachtung_hinweise(), erzwungen wird hier nichts.
+BEACHTETE_HEADER = (
+    "x-ratelimit-limit-requests", "x-ratelimit-remaining-requests",
+    "x-ratelimit-reset-requests", "x-ratelimit-limit-tokens",
+    "x-ratelimit-remaining-tokens", "x-ratelimit-reset-tokens",
+    "retry-after",
+)
+BEOBACHTUNG_ALTER_MAX = 7 * 24 * 3600.0   # Hinweise nur aus frischen Daten
+
 STATE_VERSION = 1
 
 
@@ -301,6 +324,75 @@ def audio_verbraucht(sekunden: float) -> None:
     _speichern(daten)
 
 
+# ------------------------------------------------------------- Beobachtung
+def merke_antwort_header(anbieter: str, header) -> None:
+    """Rate-Limit-Header der letzten echten Antwort als Beobachtung merken.
+
+    Nur die dokumentierten Header werden übernommen, Werte hart begrenzt –
+    in die Zählerdatei kommt nie Provider-Müll und nie ein Secret. Der
+    Aufruf liegt wie das Zählen UNTER der Mock-Grenze der Offline-Tests:
+    Attrappen beobachten nichts. Erzwungen wird hier nichts – die Handhabe
+    bleiben Tagesbudget, Minutenfenster und Audio-Quoten.
+    """
+    if not anbieter or header is None:
+        return
+    try:
+        paare = list(header.items())
+    except AttributeError:
+        return
+    gefiltert = {}
+    for schluessel, wert in paare:
+        k = str(schluessel).strip().lower()
+        if k not in BEACHTETE_HEADER:
+            continue
+        v = str(wert).strip()[:64]
+        if v:
+            gefiltert[k] = v
+    if not gefiltert:
+        return
+    daten = _laden()
+    daten.setdefault("beobachtet", {})[str(anbieter)] = {
+        "zeit": time.time(), "header": gefiltert}
+    _speichern(daten)
+
+
+def beobachtung_hinweise() -> list[str]:
+    """Drift- und Knappheits-Hinweise aus den beobachteten Headern.
+
+    Semantik laut Doku (01.12.2026): x-ratelimit-limit-requests ist IMMER
+    die Tagesgrenze (RPD) – gegen die lässt sich ein Drift exakt messen,
+    ohne zu raten. Beobachtet z. B. ein Lauf vor dem 14.12.2026 noch
+    1.000 Anfragen/Tag, meldet diese Funktion „Umstellung steht aus".
+    """
+    daten = _laden()
+    hinweise = []
+    jetzt = time.time()
+    for anbieter, eintrag in sorted((daten.get("beobachtet") or {}).items()):
+        kopf = (eintrag or {}).get("header") or {}
+        if jetzt - float((eintrag or {}).get("zeit") or 0) > BEOBACHTUNG_ALTER_MAX:
+            continue  # zu alt für einen Hinweis
+        try:
+            limit = int(kopf.get("x-ratelimit-limit-requests") or 0)
+        except ValueError:
+            limit = 0
+        try:
+            rest = int(kopf.get("x-ratelimit-remaining-requests") or 0)
+        except ValueError:
+            rest = 0
+        if anbieter == "groq" and limit and limit != GROQ_RPD:
+            lage = ("Umstellung steht aus" if limit > GROQ_RPD
+                    else "strenger als die SSOT")
+            hinweise.append(
+                f"Groq meldet {limit} Anfragen/Tag (Live-Header), die SSOT "
+                f"rechnet mit {GROQ_RPD} ab 14.12.2026 – {lage}. "
+                "Ankündigung bzw. Limits-Seite prüfen.")
+        if limit and rest and rest <= max(1, limit // 10):
+            hinweise.append(
+                f"{anbieter}: nur noch {rest}/{limit} Anfragen heute übrig "
+                "(≤ 10 %) – die Fallback-Kette wird gleich arbeiten.")
+    return hinweise
+
+
 # ------------------------------------------------------------- Betriebslage
 def status_zeilen() -> list[str]:
     """Menschliche Zusammenfassung des Zählerstands (ohne Verbrauch)."""
@@ -339,6 +431,16 @@ def status_zeilen() -> list[str]:
                   f"{WHISPER_MIN_PRO_TAG} Min heute, "
                   f"{fenster_s / 60:.0f}/{WHISPER_MIN_PRO_STUNDE} Min in "
                   "letzter Stunde")
+    for anbieter, eintrag in sorted((daten.get("beobachtet") or {}).items()):
+        kopf = (eintrag or {}).get("header") or {}
+        if not kopf:
+            continue
+        alter = max(0, int((jetzt - float((eintrag or {}).get("zeit") or 0))
+                           / 60))
+        teile = ", ".join(f"{k}={v}" for k, v in sorted(kopf.items()))
+        zeilen.append(f"  beobachtet ({anbieter}, vor {alter} Min): {teile}")
+    for hinweis in beobachtung_hinweise():
+        zeilen.append(f"  ⚠ {hinweis}")
     return zeilen
 
 
@@ -428,6 +530,30 @@ def selftest() -> int:
                "gsk_" not in roh and "API_KEY" not in roh)
         pruefe("Zählerdatei ist eindeutig versioniert",
                int(daten.get("version") or 0) == STATE_VERSION)
+
+        merke_antwort_header("groq", {
+            "X-RateLimit-Limit-Requests": "100",
+            "x-ratelimit-remaining-requests": "5",
+            "retry-after": "2",
+            "set-cookie": "SESSION=heimlich",
+        })
+        kopf = _laden()["beobachtet"]["groq"]["header"]
+        pruefe("Beobachtung übernimmt nur dokumentierte Header",
+               "set-cookie" not in kopf and kopf.get("retry-after") == "2")
+        pruefe("Header-Werte werden normalisiert (klein, gedeckelt)",
+               kopf.get("x-ratelimit-limit-requests") == "100")
+        hinweise = beobachtung_hinweise()
+        pruefe("Knappes Anbieter-Kontingent meldet sich",
+               any("übrig" in h for h in hinweise))
+        pruefe("Kein Drift, wenn der Anbieter die SSOT-Zahl meldet",
+               not any("steht aus" in h or "strenger" in h for h in hinweise))
+        merke_antwort_header("groq", {"x-ratelimit-limit-requests": "1000"})
+        hinweise = beobachtung_hinweise()
+        pruefe("Drift zur Anbieter-Grenze wird gemeldet",
+               any("steht aus" in h for h in hinweise))
+        merke_antwort_header("gemini", None)
+        merke_antwort_header("gemini", "keine Mapping")
+        pruefe("Leere/ungeeignete Beobachtung ist kein Absturz", True)
     finally:
         if alt_datei is None:
             os.environ.pop("KI_KONTINGENT_DATEI", None)

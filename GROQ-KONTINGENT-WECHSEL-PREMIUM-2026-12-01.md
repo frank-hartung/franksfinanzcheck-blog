@@ -108,6 +108,13 @@ Schritte der KI-Workflows persistieren den Zähler automatisch.
 
 ## 5. Empfehlungen an den Inhaber
 
+> **Nachtrag (01.12.2026, noch am selben Tag entschieden):** Alle vier
+> Punkte sind entschieden und umgesetzt – ① Token-/Tagesgrenzen mit
+> Primärquelle verifiziert (Rate-Limits-Doc, abgerufen 01.12.2026) und
+> Live-Header-Beobachtung nachgerüstet, ② kein ffmpeg-Splitting, aber
+> mit Revisionstrigger, ③ Beobachtung statt zweiter Enforcement-SSOT,
+> ④ Merge freigegeben. Maßgeblich: **`ENTSCHEIDUNG-AGENTUR-GROQ-KONTINGENT-2026-12-01.md`**.
+
 1. **Limits-Seite prüfen** (Token-/Tag-Limit, exakte Whisper-Grenzen)
    und bei Abweichung `scripts/ki_kontingent.py` (SSOT-Zeilen) anpassen.
 2. **NVIDIA/Cloudflare im Blick behalten:** Fällt das Gros des Tages auf

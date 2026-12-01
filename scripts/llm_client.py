@@ -184,16 +184,33 @@ def model_for(provider: str, override: str | None = None) -> str:
     return ""
 
 
+def _anbieter_fuer_url(url: str) -> str | None:
+    """Welcher Gratis-Hoster steckt hinter diesem Endpunkt? (für Beobachtung)"""
+    if url == GROQ_CHAT_URL:
+        return "groq"
+    if url == NVIDIA_URL:
+        return "nvidia"
+    if url.startswith("https://api." + "cloudflare.com/"):
+        return "cloudflare"
+    if "generativelanguage." + "googleapis.com" in url:
+        return "gemini"
+    return None
+
+
 def _post_json(url: str, headers: dict, payload: dict, timeout: int) -> dict:
     data = json.dumps(payload).encode("utf-8")
     req = urllib.request.Request(url, data=data, headers=headers, method="POST")
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         ergebnis = json.loads(resp.read().decode("utf-8"))
+        if ki_kontingent is not None:
+            anbieter = _anbieter_fuer_url(url)
+            if anbieter:
+                # Live-Limits als Beobachtung (RPD/TPM laut Doku) – nur
+                # Nachweis, kein Erzwang; Attrappen (gemockte _post_json)
+                # beobachten wie zählen nichts.
+                ki_kontingent.merke_antwort_header(
+                    anbieter, getattr(resp, "headers", None))
     if url == GROQ_CHAT_URL and ki_kontingent is not None:
-        # Kontingent zählen bewusst HIER, unter der Mock-Grenze der
-        # Offline-Tests (die patchen _post_json): Attrappen verbrauchen
-        # kein Budget. Erfolgreiche Antworten zählen; abgewiesene
-        # Anfragen (429) zählen nicht, machen aber Cooldown.
         ki_kontingent.chat_verbraucht(str(payload.get("model") or ""))
     return ergebnis
 
@@ -412,8 +429,15 @@ def probe_key(provider: str, secret: str, timeout: int = 20) -> tuple[int | None
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             resp.read(1)
+            if ki_kontingent is not None:
+                # Auch die Wöchentliche Key-Probe liest die Live-Limits mit
+                # ein – so fällt ein Drift zur SSOT auch ohne Chat-Verkehr auf.
+                ki_kontingent.merke_antwort_header(
+                    provider, getattr(resp, "headers", None))
             return getattr(resp, "status", 200), None
     except urllib.error.HTTPError as exc:
+        if ki_kontingent is not None:
+            ki_kontingent.merke_antwort_header(provider, exc.headers)
         return exc.code, f"HTTP {exc.code}"
     except (urllib.error.URLError, TimeoutError, OSError) as exc:
         return None, type(exc).__name__
@@ -488,6 +512,9 @@ def transcribe_audio(data: bytes, *, model: str = "whisper-large-v3-turbo",
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 payload = json.loads(resp.read().decode("utf-8"))
+                if ki_kontingent is not None:
+                    ki_kontingent.merke_antwort_header(
+                        "groq", getattr(resp, "headers", None))
             text = str(payload.get("text") or "").strip()
             if text and ki_kontingent is not None:
                 ki_kontingent.chat_verbraucht(model)
@@ -495,6 +522,8 @@ def transcribe_audio(data: bytes, *, model: str = "whisper-large-v3-turbo",
             return text or None
         except urllib.error.HTTPError as exc:
             last_err = exc
+            if ki_kontingent is not None:
+                ki_kontingent.merke_antwort_header("groq", exc.headers)
             if exc.code == 429 and ki_kontingent is not None:
                 # Harte Grenze des Anbieters – Cooldown merken und
                 # abrücken, statt blind zu retryen.
@@ -605,6 +634,9 @@ def chat(provider: str,
             return None
         except urllib.error.HTTPError as e:
             last_err = e
+            if provider == "groq" and ki_kontingent is not None:
+                # Auch Fehlerantworten tragen die Live-Limit-Header.
+                ki_kontingent.merke_antwort_header("groq", e.headers)
             if provider == "groq" and ki_kontingent is not None \
                     and e.code == 429:
                 # Harte Grenze des Anbieters: kein Blind-Retry (der zählt

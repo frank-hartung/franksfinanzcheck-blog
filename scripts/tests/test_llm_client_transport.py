@@ -22,9 +22,11 @@ import llm_client as lc  # noqa: E402
 
 
 class _Response:
-    def __init__(self, body: bytes, status: int = 200):
+    def __init__(self, body: bytes, status: int = 200,
+                 headers: dict | None = None):
         self._body = body
         self.status = status
+        self.headers = dict(headers or {})
 
     def __enter__(self):
         return self
@@ -301,6 +303,43 @@ class KontingentTests(unittest.TestCase):
                 self.assertIsNone(lc.transcribe_audio(b"audio", attempts=1,
                                                       dauer_sekunden=60))
         urlopen.assert_not_called()
+
+    def test_live_header_als_beobachtung_ohne_erzwang(self):
+        self.kk.merke_antwort_header("groq", {
+            "X-RateLimit-Limit-Requests": "100",
+            "x-ratelimit-remaining-requests": "5",
+            "retry-after": "2",
+            "set-cookie": "SESSION=heimlich",
+        })
+        kopf = self.kk._laden()["beobachtet"]["groq"]["header"]
+        self.assertEqual(kopf.get("x-ratelimit-limit-requests"), "100")
+        self.assertEqual(kopf.get("retry-after"), "2")
+        self.assertNotIn("set-cookie", kopf)
+        # Beobachtung erzwingt nichts: Budget bleibt offen.
+        frei, _grund = self.kk.chat_erlaubt(self.MODELL)
+        self.assertTrue(frei)
+        hinweise = self.kk.beobachtung_hinweise()
+        self.assertTrue(any("übrig" in h for h in hinweise))
+        self.assertFalse(any("steht aus" in h for h in hinweise))
+        # Drift-Meldung: 1.000/Tag gemeldet, SSOT rechnet mit 100 ab 14.12.
+        self.kk.merke_antwort_header(
+            "groq", {"x-ratelimit-limit-requests": "1000"})
+        self.assertTrue(any("steht aus" in h
+                            for h in self.kk.beobachtung_hinweise()))
+
+    def test_whisper_antworten_fließen_in_die_beobachtung(self):
+        def fake_urlopen(request, timeout):
+            return _Response(json.dumps({"text": "Gesprochen"}).encode(),
+                             headers={"x-ratelimit-limit-requests": "100",
+                                      "x-ratelimit-remaining-requests": "99"})
+
+        with mock.patch.object(lc.urllib.request, "urlopen",
+                               side_effect=fake_urlopen):
+            self.assertEqual(
+                lc.transcribe_audio(b"audio", attempts=1, dauer_sekunden=30),
+                "Gesprochen")
+        kopf = self.kk._laden()["beobachtet"]["groq"]["header"]
+        self.assertEqual(kopf.get("x-ratelimit-remaining-requests"), "99")
 
     def test_unbekannte_dauer_wird_konservativ_geschaetzt(self):
         self.assertEqual(self.kk.audio_schaetzen(16_000), 2.0)
