@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T11:33:38Z",
+  "generated_at": "2026-12-01T12:54:28Z",
   "modus": "kandidaten",
-  "commit": "b6fb294bf87a3f1b72fe532f25f16e2b25eeba26",
+  "commit": "75cf78e2aa5b461bf988e985bf7b0af0259a8a3a",
   "kapazitaet": {
     "stichtag": "2026-12-01",
     "basis": "2026-12-01",
@@ -1900,7 +1900,7 @@
       ]
     },
     "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": {
-      "sha256": "90481de0ab56795c25902000e0d71aa1fd9c6a5724ce0eb383d076bd252c0359",
+      "sha256": "b0791ebcb3b1caec80d04c85d290c92700f4fa585c7d4abbd3ef8ca2785107fd",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1914,7 +1914,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-03",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2379,7 +2379,7 @@
       "checks": []
     },
     "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": {
-      "sha256": "61753aae260c046cf7df07331d0523cc53941f5679b1779f9ace7b8322804dc5",
+      "sha256": "b581f867269780cab9054c8358972396c3287f41cb62b46a178c1d9b31771bec",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2393,7 +2393,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-24",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": {
