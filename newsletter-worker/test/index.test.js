@@ -758,6 +758,11 @@ test('export: erfolgreiche Aufrufe und begrenzte 403-Protokollierung (F-08)', as
   assert.ok(!('exporte' in oeffentlich), 'Betriebsbild nur mit Schluessel');
   const intern = await (await worker.fetch(export_request('/healthz', { key: EXPORT_KEY }), env)).json();
   assert.equal(intern.exporte.length, 2);
+  for (const e of intern.exporte) {
+    assert.equal(typeof e, 'object');
+    assert.ok(Number.isInteger(e.status) && e.status >= 100 && e.status <= 599,
+      'Export-Protokoll traegt gueltige Status-Codes (Betriebsbild worker_betrieb_wache)');
+  }
   assert.equal(intern.schluesselrollen, 'gemeinsam');
 });
 
