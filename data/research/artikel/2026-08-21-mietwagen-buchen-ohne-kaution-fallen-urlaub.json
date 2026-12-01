@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
   "titel": "Mietwagen ohne Kautionsfallen: So sparst du im Urlaub",
-  "erzeugt": "2026-10-30 11:01 UTC",
+  "erzeugt": "2026-11-29 13:51 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "saisonal",
-    "grund": "33 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
-    "alter_tage": 33,
+    "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 30,
     "intervall": 30,
-    "frist": "2026-10-27",
-    "restlaufzeit": -3
+    "frist": "2026-11-29",
+    "restlaufzeit": 0
   },
   "geo": {
     "punkte": 6,
@@ -44,32 +44,33 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Artikel nennt eine Kautionshöhe von 900 € bis 2.500 €, ohne dass die Verbraucherzentrale diese Spanne angibt.",
+      "text": "Keine Quelle belegt die genannte Kautionshöhe von 900 € bis 2.500 € bei Mietwagen.",
+      "stelle": "Der Vermieter verlangt eine **Kaution zwischen 900 € und 2.500 €**; das ist ein Modellwert.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
       "typ": "luecke",
-      "text": "Die Aussage, dass eine „Zero‑Excess“-Option die Kaution komplett auf 0 € senkt und dafür 5 €‑12 € pro Tag kostet, wird von der Verbraucherzentrale nicht belegt.",
+      "text": "Angaben zur Selbstbeteiligung von 900 € bis 1.500 € sind nicht durch die Quelle gestützt.",
+      "stelle": "Die vertragliche **Selbstbeteiligung** im Schadensfall (oft 900 € bis 1.500 €) (als Beispielwert)",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
       "typ": "luecke",
-      "text": "Der Hinweis, dass eine Vollkasko ohne Selbstbeteiligung nur 3 €‑8 € pro Tag mehr kostet, fehlt in den Angaben der Verbraucherzentrale.",
+      "text": "Preisangaben für Zusatzfahrer (8 €–15 € pro Tag) fehlen einer fundierten Quelle.",
+      "stelle": "Für einen **Zusatzfahrer** zahlen viele 8 € bis 15 € pro Tag; das ist ein Modellwert.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
       "typ": "luecke",
-      "text": "Die Behauptung, dass Flughafen‑Mietstationen 15 %‑25 % teurer sind, wird von der Verbraucherzentrale nicht bestätigt.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-    },
-    {
-      "typ": "luecke",
-      "text": "Die angegebene Ersparnis von 145 € bei einer einwöchigen Anmietung ist nicht durch Zahlen der Verbraucherzentrale gedeckt.",
+      "text": "Die Aussage, dass die Kaution 3 bis 21 Werktage blockiert bleibt, ist nicht belegt.",
+      "stelle": "Das dauert 3 bis 21 Werktage. Trotzdem ist Vorsicht nötig.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     }
   ],
   "fehler": [
     "Verbraucherzentrale – Reise: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
   ],
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
+  "fassung_sha256": "bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7",
+  "text_sha256": "e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

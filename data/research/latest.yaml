@@ -1,5 +1,5 @@
-generated_at: '2026-11-25T13:29:16Z'
-day: '2026-11-25'
+generated_at: '2026-11-30T14:26:30Z'
+day: '2026-11-30'
 mode: deterministic
 teams:
   trending:
@@ -253,61 +253,62 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'Campingurlaub 2026: So hältst du die Kosten im Rahmen'
-    pillar: mietwagen
+  - topic: 'Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
+    pillar: frugalismus
     signal: niche_hook
-    source: 'topics:Campingurlaub 2026: So hältst du die Kosten im Rahmen'
+    source: 'topics:Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
     score: 0.55
     keywords:
-    - Camping
-    - Urlaub sparen
-    - Campingplatz
-  - topic: 'Grundlast messen: Wo dein Strom nachts hingeht'
+    - Fitnessstudio kündigen
+    - Mitgliedschaft beenden
+    - Vertragsstrafe vermeiden
+  - topic: Günstige Kredite für deine Finanzierung finden
+    pillar: konto-karten
+    signal: niche_hook
+    source: topics:Günstige Kredite für deine Finanzierung finden
+    score: 0.55
+    keywords:
+    - Kredite
+    - Finanzierung
+    - günstig
+  - topic: 'Haustier im Alltag: Diese laufenden Ausgaben kommen dazu'
+    pillar: frugalismus
+    signal: niche_hook
+    source: 'topics:Haustier im Alltag: Diese laufenden Ausgaben kommen dazu'
+    score: 0.55
+    keywords:
+    - Haustier Kosten
+    - Tierarzt Rücklage
+    - Haustier Budget
+  - topic: Heizperiode vorbereiten im Spätsommer
     pillar: strom-sparen
     signal: niche_hook
-    source: 'topics:Grundlast messen: Wo dein Strom nachts hingeht'
+    source: topics:Heizperiode vorbereiten im Spätsommer
     score: 0.55
     keywords:
-    - Grundlast Strom
-    - Stromverbrauch nachts
-    - Zähler beobachten
-  - topic: Günstige Angebote für Internet und TV
-    pillar: internet-dsl
-    signal: niche_hook
-    source: topics:Günstige Angebote für Internet und TV
-    score: 0.55
-    keywords:
-    - Internet
-    - TV
-    - Günstig
-  - topic: 'Private Unfallversicherung: Für wen sie sich wirklich lohnt'
-    pillar: versicherungen
-    signal: niche_hook
-    source: 'topics:Private Unfallversicherung: Für wen sie sich wirklich lohnt'
-    score: 0.55
-    keywords:
-    - Unfallversicherung
-    - Private Unfallversicherung
-    - Absicherung
-  - topic: Strom und Gas vergleichen und sparen
+    - Heizperiode vorbereiten im Spätsommer
+    - Gasrechnung senken
+    - Heizkosten sparen
+    - Herbst Vorbereitung
+    - Heizung prüfen
+  - topic: 'Photovoltaik: Lohnt sich eine Solaranlage 2026?'
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Strom und Gas vergleichen und sparen
+    source: 'topics:Photovoltaik: Lohnt sich eine Solaranlage 2026?'
     score: 0.55
     keywords:
-    - Strom
-    - Gas
-    - Vergleichen
-    - Sparen
-  - topic: 'Zahnzusatzversicherung: Lohnt sich der Abschluss?'
-    pillar: versicherungen
+    - Photovoltaik
+    - Solaranlage Kosten
+    - Strom selbst erzeugen
+  - topic: 'Stromanbieter-Insolvenz: Was du jetzt wissen musst'
+    pillar: strom-sparen
     signal: niche_hook
-    source: 'topics:Zahnzusatzversicherung: Lohnt sich der Abschluss?'
+    source: 'topics:Stromanbieter-Insolvenz: Was du jetzt wissen musst'
     score: 0.55
     keywords:
-    - Zahnzusatzversicherung
-    - Zahnarztkosten sparen
-    - Zahnersatz versichern
+    - Stromanbieter Pleite
+    - Grundversorgung Strom
+    - Anbieterinsolvenz
 live_web:
   enabled: false
   findings: []

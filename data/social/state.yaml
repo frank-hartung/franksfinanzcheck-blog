@@ -1688,6 +1688,81 @@ history:
     #Frugalismus #Geldsparen #HaushaltsbuchFuehren #BudgetPlanen'
   ref: '117680040155212119'
   ai: false
+- posted_at: '2026-11-27T16:16:54.926136+01:00'
+  channel: mastodon
+  slug: 2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee
+  title: 'Kaffeemaschine: Was kostet eine Tasse wirklich?'
+  angle: zahl
+  url: https://mastodon.social/@FranksFinanzcheck/117689065463151103
+  ok: true
+  text: '💶 Kaffeemaschine: Was kostet eine Tasse wirklich?
+
+
+    Der Stromverbrauch einer Kaffeemaschine fällt vor allem durch Aufheizphasen, Spülvorgänge
+    und dauerhaften Standby ins Gewicht, während im Alltag die Portionskosten den
+    größten Unterschied machen.
+
+
+    https://franksfinanzcheck.de/posts/2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+
+    #Gasrechnung #Heizkosten #Stromsparen #Energiekosten'
+  ref: '117689065463151103'
+  ai: false
+- posted_at: '2026-11-28T00:33:46.427777+01:00'
+  channel: mastodon
+  slug: 2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung
+  title: 'Mesh-WLAN nachrüsten: Wann lohnt sich die Investition?'
+  angle: mythos
+  url: https://mastodon.social/@FranksFinanzcheck/117691019121580551
+  ok: true
+  text: 'Mythos: „Ein teurerer Tarif ist automatisch der schnellere.“
+
+
+    Fakt: Ein Mesh-WLAN ersetzt einzelne Funklöcher durch vernetzte Knotenpunkte,
+    die deine Wohnung nahtlos unter einem einzigen Netzwerknamen versorgen.
+
+
+    https://franksfinanzcheck.de/posts/2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+
+    #WLAN #Internet #DSL #Handytarif'
+  ref: '117691019121580551'
+  ai: false
+- posted_at: '2026-11-30T05:08:01.944894+01:00'
+  channel: mastodon
+  slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  title: 'Kreditkarte vergleichen: Kostenlos und sicher zahlen'
+  angle: zahl
+  url: https://mastodon.social/@FranksFinanzcheck/117703422263603681
+  ok: true
+  text: '💶 Kreditkarte vergleichen: Kostenlos und sicher zahlen
+
+
+    Eine gute Kreditkarte kann dich im Jahr nichts kosten: Es gibt Karten ohne Jahresgebühr
+    und ohne Fremdwährungsgebühr beim Bezahlen in Euro-fremden Währungen und eine
+    App mit sofortiger Sperrfunktion.
+
+
+    https://franksfinanzcheck.de/posts/2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+
+    #Tagesgeld #Zinsen #KreditkarteUndKredit #BesteKreditkarte2026'
+  ref: '117703422263603681'
+  ai: false
+- posted_at: '2026-11-30T18:05:50.142309+01:00'
+  channel: mastodon
+  slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  title: 'Energieeffiziente Geräte: So sinken deine Fixkosten'
+  angle: nutzen
+  url: https://mastodon.social/@FranksFinanzcheck/117706480429272647
+  ok: true
+  text: '💡 Fixkosten senken: Energieeffiziente Geräte reduzieren deinen Stromverbrauch
+    gegenüber alten Dauerläufern. Kostenfresser wie alte Kühlgeräte machen oft den
+    größten Teil deiner Haushaltsstromrechnung. https://franksfinanzcheck.de/posts/2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+    #Stromsparen #Energiekosten #GeldSparenImAlltag #Energieeffiziente'
+  ref: '117706480429272647'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -1713,4 +1788,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-11-26T02:01:49.778319+01:00'
+updated_at: '2026-12-01T08:47:19.411256+01:00'

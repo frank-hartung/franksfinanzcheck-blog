@@ -1,6 +1,6 @@
 # Release-Bestand – Selbstheilung
 
-**Stand:** 2026-11-25T15:30:59Z · **Status:** nichts-zu-heilen
+**Stand:** 2026-11-30T16:49:59Z · **Status:** nichts-zu-heilen
 
 Die Scorecard misst; dieser Lauf heilt nur die sichere, deterministische Teilmenge.
 Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird vollständig zurückgerollt.
@@ -13,6 +13,7 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-08-10-dsl-wechselbonus-sichern` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
+- `2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
@@ -20,6 +21,7 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
+- `2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-08-26-handytarif-vergleichen-2026-guenstige-tarife` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen` (T1-zeichenlaenge, T5-lesbarkeit): YMYL-/Freigabe-Schutz
@@ -38,12 +40,14 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
+- `2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
+- `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
@@ -62,3 +66,4 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
+- `2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund

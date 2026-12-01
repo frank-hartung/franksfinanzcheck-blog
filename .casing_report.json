@@ -1,26 +1,26 @@
 {
- "stand": "2026-11-25T18:40:04Z",
+ "stand": "2026-11-30T17:27:33Z",
  "modus": "fix · Bestand · +Pinterest-Plan",
  "dateien": 2,
- "gepruefte_dateien": 156,
- "woerter": 289711,
+ "gepruefte_dateien": 161,
+ "woerter": 301488,
  "erkannte_befunde": 3,
- "befunde": 3,
+ "befunde": 2,
  "hart": 0,
- "gefixt": 0,
+ "gefixt": 1,
  "geparkt": [],
  "dateien_liste": [
   {
-   "pfad": "content/posts/2026-11-23-photovoltaik-lohnt-sich-eine-solaranlage-2026/index.md",
-   "erkannte_befunde": 1,
-   "befunde": 1,
-   "woerter": 1091
-  },
-  {
-   "pfad": "content/posts/2026-11-25-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/index.md",
+   "pfad": "content/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/index.md",
    "erkannte_befunde": 2,
    "befunde": 2,
-   "woerter": 3656
+   "woerter": 3719
+  },
+  {
+   "pfad": "content/posts/2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl/index.md",
+   "erkannte_befunde": 1,
+   "befunde": 0,
+   "woerter": 859
   }
  ]
 }

@@ -51,7 +51,7 @@ quellen:
     url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/girokonto-was-sie-darueber-wissen-sollten-4990"
     herausgeber: "Verbraucherzentrale"
     datum: "2026-10-05"
-faktencheck: 2026-10-13
+faktencheck: 2026-11-29
 kurzantwort: "Im ersten eigenen Haushalt entscheiden vier Blöcke über das Monatsbudget: Wohnen, Energie, Verträge und Alltag. Sortiere sie nach Fälligkeit, nicht nach Höhe, und führe ein Konto für Fixkosten getrennt vom Alltagskonto. Prüfe jeden Vertrag nach den ersten drei Monaten, sobald du deinen echten Verbrauch kennst."
 ---
 

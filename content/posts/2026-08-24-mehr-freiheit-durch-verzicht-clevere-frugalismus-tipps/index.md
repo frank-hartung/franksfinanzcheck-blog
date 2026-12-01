@@ -47,7 +47,7 @@ Bedeutet Sparen für dich grauen Alltag? Schlechte Laune und Verzicht? Dann verw
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
-Frugalisten verzichten nicht auf Dinge, die Freude bringen. Sie streichen nur Ausgaben ohne Wert: Impulskäufe, ungenutzte Abos, teure Statussymbole.
+Frugalisten verzichten nicht auf Dinge, die Freude bringen. Du streichst nur Ausgaben ohne Wert: Impulskäufe, ungenutzte Abos, teure Statussymbole.
 
 Mit den richtigen **[Frugalismus](../../posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/)‑Tipps** kann dir jeden Monat ein Überschuss bleiben. Die Beispielrechnungen unten arbeiten mit offen gelegten Annahmen, damit du die Größenordnung auf deine Zahlen übertragen kannst. Er liegt auf einem guten [Tagesgeldkonto](../../posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/) oder in breiten Sparplänen. Dort arbeitet er für dich.
 
@@ -236,7 +236,7 @@ Führe zwei bis drei Monate ein Haushaltsbuch; das ist ein Beispielwert. Notiere
 
 ### Was mache ich mit dem ersparten Geld?
 
-Zuerst füllst du deinen Notgroschen. Ein Tagesgeldkonto ist dafür ideal. Alles darüber fließt in breite ETF‑Sparpläne. Sie sind günstig und weltweit gestreut.
+Zuerst füllst du deinen Notgroschen. Ein Tagesgeldkonto ist dafür ideal. Alles darüber fließt in breite ETF‑Sparpläne. Du bist günstig und weltweit gestreut.
 
 ### Wie wirkt sich Inflation auf meine Frugalismus‑Strategie aus?
 
