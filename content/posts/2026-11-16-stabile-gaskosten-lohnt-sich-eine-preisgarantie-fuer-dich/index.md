@@ -63,7 +63,7 @@ Viele Versorger werben mit Sicherheit. Eine Preisgarantie ist ein Versprechen im
 
 Doch der Gaspreis besteht aus vielen Teilen. Es gibt den reinen Energiepreis. Dazu kommen Netzentgelte. Auch Steuern und Abgaben gehören dazu. 
 
-Meistens unterscheidet man drei Arten der Garantie. Die Vollpreisgarantie ist selten. Du deckst fast alle Kosten ab. Die eingeschränkte Preisgarantie ist der Standard.
+Meistens unterscheidet man drei Arten der Garantie. Die Vollpreisgarantie ist selten. Du deckst fast alle Kosten ab. Eine häufig gewählte Form ist die eingeschränkte Preisgarantie; was sie genau deckt, entscheidet die Vertragsklausel.
 
 Du bist vor Änderungen beim Energieeinkauf und bei den Netzentgelten geschützt. Steuern und staatliche Umlagen sind hier oft ausgenommen.
 
@@ -181,7 +181,7 @@ Es kommt auf deine Lebenssituation an. Wer in einer kleinen Wohnung lebt, hat ei
 
 Wenn du dich für eine **gas preisgarantie** entscheidest, lies genau nach. Steht dort "Nettopreisgarantie"? Dann können steigende Steuern deine Rechnung trotzdem erhöhen. Nur eine "Vollpreisgarantie" bietet maximalen Schutz.
 
-Diese ist aber oft deutlich teurer. Die meisten Kunden fahren mit einer eingeschränkten Preisgarantie am besten. Du deckst die Energiekosten und Netzentgelte ab. Das sind die Teile, die am stärksten schwanken.
+Diese ist aber oft deutlich teurer. Für viele Haushalte passt die eingeschränkte Preisgarantie, weil sie die stark schwankenden Teile wie Energiekosten und Netzentgelte abdeckt. Ob das für dich gilt, zeigt der Blick in den Vertrag.
 
 ## Wie erkenne ich einen seriösen Anbieter?
 
