@@ -169,3 +169,32 @@ fristen:
     checkliste:
       - "Kurz-Bewertung (3–5 Sätze) in RECHT-UPDATE-REPORT.md ergänzen: warum kein BFSG-Scope"
       - "a11y-Status (A11Y-Report) kurz referenzieren als Goodwill-Nachweis"
+
+  # ------------------------------------------------------------
+  # 7) security.txt erneuern (RFC 9116) – Ablauf der Offenlegungs-Datei
+  #    Quelle der Wahrheit für das Datum ist die Datei selbst (Expires in
+  #    static/.well-known/security.txt). `faellig_am` ist der Spiegel dazu;
+  #    `npm run security:txt` (scripts/security_txt_gate.py) wird rot,
+  #    sobald beide auseinanderlaufen oder die Datei in den letzten
+  #    60 Tagen vor Ablauf steht.
+  # ------------------------------------------------------------
+  - id: security-txt-erneuerung
+    titel: "security.txt erneuern (RFC 9116) – Ablauf der Offenlegungs-Datei"
+    kategorie: "Sicherheit"
+    beschreibung: >
+      /.well-known/security.txt und der Spiegel /security.txt tragen ein
+      Expires-Datum (RFC 9116). Vor Ablauf erneuern: neue Werte in die
+      Repo-Datei, in den Cloudflare-Managed-Eintrag (cloudflare/
+      edge-schutz.md, A7) und in diesen Kalender (faellig_am) übernehmen –
+      die Wache vergleicht alle drei.
+    faellig_am: "2027-10-01"          # = Expires in static/.well-known/security.txt
+    intervall_tage: 365
+    erinnerung_ab_tage: 30
+    eskalation_nach_tagen: [0, 14, 30]
+    checkliste:
+      - "Neues Expires in static/.well-known/security.txt setzen (max. 12 Monate, RFC 3339 date-time mit Zeitzone)"
+      - "Spiegel mitführen: cp static/.well-known/security.txt static/security.txt (muss byte-identisch sein)"
+      - "data/recht-fristen.yaml: faellig_am auf dasselbe Datum ziehen (Parität prüft security_txt_gate.py)"
+      - "Cloudflare Dashboard → Security → Settings → Security.txt → Configurations: Expires at aktualisieren (edge-schutz.md A7)"
+      - "Prüfen: npm run security:txt und nach dem Deploy npm run security:txt:live"
+      - "Erledigt markieren: Actions → 'Fristen-Check (Recht)' → erledigt=security-txt-erneuerung"

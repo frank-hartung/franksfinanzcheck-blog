@@ -1,8 +1,13 @@
 # RFC 9116 – Kontakt für Sicherheitsmeldungen zu franksfinanzcheck.de
+# (Blog auf Deutsch; Meldungen gerne auf Deutsch oder Englisch)
 # Bevorzugt: vertraulich über GitHub (Private Vulnerability Reporting).
+# Diese Datei ist die Quelle der Wahrheit – der Cloudflare-Managed-Eintrag
+# (cloudflare/edge-schutz.md, A7) und der Spiegel /security.txt tragen
+# dieselben Werte; geprüft von scripts/security_txt_gate.py.
 Contact: https://github.com/frank-hartung/franksfinanzcheck-blog/security/advisories/new
 Contact: mailto:kontakt@franksfinanzcheck.de
 Expires: 2027-10-01T00:00:00.000Z
 Preferred-Languages: de, en
 Canonical: https://franksfinanzcheck.de/.well-known/security.txt
 Policy: https://github.com/frank-hartung/franksfinanzcheck-blog/security/policy
+Acknowledgments: https://github.com/frank-hartung/franksfinanzcheck-blog/security/policy#dank-an-sicherheitsforschende

@@ -92,7 +92,9 @@ Die folgende Tabelle fasst die Wirkung als Modellrechnung zusammen:
 | Stand‑by‑Geräte ausschalten | 2 % – 3 % des Verbrauchs | gering |
 | Thermostat um 1 °C senken | 4 % – 6 % der Heizkosten | gering |
 | Duschkopf mit Begrenzer | 5 % – 8 % beim Warmwasser | gering |
-| Geräte komplett vom Netz trennen | 1 % – 2 % des Stroms | gering |
+| Geräte komplett vom Netz trennen | 1 % – 2 % des Stroms | gering |
+
+Richtwert zur Thermostat-Zeile: rund 6 % Heizkosten je Grad Absenkung (Verbraucherzentrale) – als Orientierung, keine Festzusage.
 
 ### LED‑Lampen im Vergleich
 

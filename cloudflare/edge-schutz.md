@@ -267,3 +267,103 @@ curl -sI https://franksfinanzcheck.de/sitemap.xml | head -n 5
 
 Erwartet: `HTTP/2 200` (kein `403`). Anschließend in GitHub:
 **Actions → „Publication Delivery (öffentlicher Nachweis)“ → Run workflow (`main`)**.
+
+---
+
+## 8. A7 — Managed Security.txt (RFC 9116, Security-Insight vom 01.12.2026)
+
+*(Nummer wie im Sicherheits-Runbook; A5/A6 sind dort bereits die
+Automatik-Kette F-04 und die Zähler-Härtung F-10.)*
+
+**Was hier steht:** die Cloudflare-Einstellung für `security.txt` — kopierfertig,
+mit Prüfkommando danach. Sie beantwortet den Security-Insight „Konfigurieren Sie
+das Security.txt Ihrer Website" (Kategorie „Clientseitiger Missbrauch") und
+macht die Offenlegungs-Datei unabhängig vom Origin erreichbar.
+
+**Warum überhaupt:** Die Datei `static/.well-known/security.txt` (RFC 9116)
+liegt seit #750 im Bestand und wird seit dem Dotfile-Fix vom 25.10.2026
+(LIVE-PROBEN-SECURITY-SW-SHA-2026-10-25.md) live ausgeliefert. Cloudflares
+Insight meldete trotzdem weiterhin — der Insight bewirbt die **verwaltete**
+security.txt der Zone (Security Center, seit 09/2024), und Scanner, die den
+Alt-Pfad `/security.txt` abfragen, fanden dort bis 01.12.2026 einen 404.
+
+**Mechanik (wichtig für die „eine Wahrheit"):** Ist der Eintrag aktiviert,
+antwortet Cloudflare am Edge **vor dem Origin** auf
+`/.well-known/security.txt` — die Repo-Datei wird nur noch ausgeliefert, wenn
+der Eintrag fehlt oder `enabled: false` gesetzt ist (API-Doku:
+„If false, security.txt requests will pass through to the origin server").
+Damit gilt hier dieselbe Regel wie für `static/_headers` (Einleitung dieser
+Datei): **Die Werte werden nicht zweimal gepflegt.** Quelle der Wahrheit ist
+`static/.well-known/security.txt`; das Formular unten wird daraus befüllt, und
+`npm run security:txt:live` vergleicht die ausgelieferte Datei semantisch mit
+der Repo-Datei (Feld für Feld, Formatfreiheiten wie Datumsformat oder
+Reihenfolge zählen nicht). Wer nur im Dashboard ändert, wird von der
+Sicherheits-Wache (Tageslauf) als Drift gemeldet.
+
+### Werte (kopierfertig — Stand: wie `static/.well-known/security.txt`)
+
+| Formularfeld / API-Feld | Wert |
+|---|---|
+| **Contact** (×2, „Add more") / `contact` | `https://github.com/frank-hartung/franksfinanzcheck-blog/security/advisories/new` |
+| | `mailto:kontakt@franksfinanzcheck.de` |
+| **Expires at** / `expires` | `2027-10-01T00:00:00Z` (UTC — muss zum `Expires:` der Datei passen) |
+| **Acknowledgements** / `acknowledgments` | `https://github.com/frank-hartung/franksfinanzcheck-blog/security/policy#dank-an-sicherheitsforschende` |
+| **Canonical** / `canonical` | `https://franksfinanzcheck.de/.well-known/security.txt` |
+| **Policy** / `policy` | `https://github.com/frank-hartung/franksfinanzcheck-blog/security/policy` |
+| **Preferred languages** / `preferred_languages` | `de, en` |
+| **Encryption** / `encryption` | leer — bewusst. Verschlüsselte Meldungen laufen über GitHub Private Vulnerability Reporting; ein PGP-Key ohne Pflege wäre ein toter Hinweis (RFC 9116 §2.4.3 will den Schlüssel „abrufbar", nicht nur verlinkt). |
+| **Hiring** / `hiring` | leer — keine offenen Sicherheitsstellen. |
+
+### Dashboard (Referenzweg)
+
+Cloudflare-Dashboard → Zone `franksfinanzcheck.de` → **Security → Settings** →
+Filter **Web application exploits** → **Security.txt** → **Configurations** →
+Bearbeiten-Symbol → Werte aus der Tabelle → **Save**.
+
+### API (gleiche Werte, für Automatik)
+
+Endpunkt (Cloudflare API): `PUT /zones/{zone_id}/security-center/securitytxt` —
+Feldnamen siehe Tabelle; `contact`, `acknowledgments`, `canonical`, `policy` sind
+Listen, `preferred_languages` ist ein Komma-String, `expires` ein RFC-3339-Zeitpunkt.
+Der Aufruf braucht eine API-Token-Permission mit Schreibrecht auf die Zone
+(im Zweifel „Zone → Zone → Edit"). Achtung: **API-Schreibweise ist US-Englisch
+(`acknowledgments`)**, das Dashboard-Formular schreibt „Acknowledgements".
+
+### Prüfen (danach)
+
+```bash
+# Alle vier Pfade müssen 200 liefern und dieselben Felder tragen:
+curl -sS https://franksfinanzcheck.de/.well-known/security.txt
+curl -sS https://franksfinanzcheck.de/security.txt
+curl -sS https://www.franksfinanzcheck.de/.well-known/security.txt
+curl -sS https://www.franksfinanzcheck.de/security.txt
+
+# Semantischer Vergleich gegen die Repo-Wahrheit (auch Drift-Falle):
+npm run security:txt:live
+```
+
+Anschließend den Insight neu bewerten lassen: Cloudflare → **Security Center →
+Security Insights** → On-Demand-Scan für die Zone auslösen (granulare
+On-Demand-Scans gibt es seit 29.05.2026). Danach sollte der Insight
+„Konfigurieren Sie das Security.txt Ihrer Website" verschwinden.
+
+### Erneuerung (Lebenszyklus)
+
+`Expires` ist Pflicht (RFC 9116 §2.4.5) und begrenzt die Gültigkeit. Der
+Rechtskalender erinnert ab 30 Tagen vorher (`security-txt-erneuerung` in
+`data/recht-fristen.yaml`), die Wache wird 60 Tage vorher rot. Erneuern heißt:
+neues `Expires` in `static/.well-known/security.txt`, Spiegel kopieren
+(`cp static/.well-known/security.txt static/security.txt`), `faellig_am` im
+Kalender angleichen und **dasselbe Datum ins Cloudflare-Formular/API** — die
+Checkliste der Frist führt alle Schritte.
+
+### Alternative B: git als einzige Wahrheit
+
+Wer den Managed-Eintrag nicht will, setzt `enabled: false` (API) bzw. löscht
+ihn im Dashboard (**Security.txt → Configurations → Bearbeiten → Delete**) —
+dann liefert wieder ausschließlich der Origin aus, `npm run security:txt:live`
+prüft genau diesen Weg. Der Insight verschwindet dann erst, wenn der
+On-Demand-Scan die Origin-Datei findet (sie ist live — die Neu-Bewertung ist
+der einzige offene Punkt). Für die Zone `franksfinanzcheck.de` ist Variante A
+empfohlen: zwei Auslieferungswege sind zwei Wahrheiten, aber die Wache hier
+macht die Differenz sichtbar statt still.
