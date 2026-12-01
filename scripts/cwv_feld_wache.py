@@ -342,6 +342,24 @@ def diagnostiziere(punkte: list[dict], stoerungen: list[str],
     return {"klasse": klasse, "text": text, "naechster_schritt": schritt}
 
 
+def github_annotation(diagnose: dict) -> None:
+    """Die Klasse in die CI-Annotation – nicht nur ins flüchtige Log.
+
+    Befund 23.11.2026: Die Klasse muss in die Annotation, weil das Log
+    flüchtig ist (Aufbewahrung, Blob-Sperre, Sandbox ohne Zugriff).
+    Befund 01.12.2026 (#1152): Der Hauptpfad (alle Antworten da, aber
+    CrUX ohne Felddaten = KEINE_FELDDATEN) annotierte bisher gar nicht –
+    nur der Leerfall (`not punkte`). Der Lauf meldete Exit 2 ohne Klasse,
+    obwohl `diagnostiziere()` sie längst bestimmt hatte. Beide Wege laufen
+    jetzt über dieselbe Meldung: „KEINE_FELDDATEN" verlangt einen anderen
+    Menschen als „DROSSELUNG", und beide verlangen ausdrücklich KEIN
+    Performance-Tuning der Seite.
+    """
+    meldung = (f"Feldmessung: {diagnose['klasse']} – {diagnose['text']} "
+               f"Nächster Schritt: {diagnose['naechster_schritt']}")
+    print("::error::" + meldung.replace("%", "%25").replace("\n", "%0A"))
+
+
 def diagnose_hinweis(stoerungen: list[str], hat_schluessel: bool) -> str | None:
     """Klartext-Ursache bei PSI-Drosselung (HTTP 429, #1152) – ändert nie den Exit-Code (C2)."""
     if not stoerungen:
@@ -679,18 +697,8 @@ def main(argv: list[str] | None = None) -> int:
         if diagnose:
             print(f"  🧭 {diagnose['klasse']}: {diagnose['text']}", file=sys.stderr)
             print(f"     Nächster Schritt: {diagnose['naechster_schritt']}", file=sys.stderr)
-            # Die Klasse gehört in die ANNOTATION, nicht nur ins Log
-            # (Befund 23.11.2026): Drei Wochen lang meldete der rote Lauf
-            # „Feldmessung nicht durchführbar (Exit 2)" – ohne die Klasse.
-            # Das Log ist flüchtig (Aufbewahrung, Blob-Sperre, Sandbox ohne
-            # Zugriff); die Annotation ist über die Check-Runs-API lesbar.
-            # „KEINE_FELDDATEN" verlangt einen anderen Menschen als
-            # „DROSSELUNG", und beide verlangen ausdrücklich KEIN
-            # Performance-Tuning der Seite – der Satz muss beim Befund stehen.
             if os.environ.get("GITHUB_ACTIONS"):
-                meldung = (f"Feldmessung: {diagnose['klasse']} – {diagnose['text']} "
-                           f"Nächster Schritt: {diagnose['naechster_schritt']}")
-                print("::error::" + meldung.replace("%", "%25").replace("\n", "%0A"))
+                github_annotation(diagnose)
         if hinweis:
             print(f"  💡 {hinweis}", file=sys.stderr)
         return 2
@@ -699,6 +707,10 @@ def main(argv: list[str] | None = None) -> int:
     text = bericht(punkte, args.strategie, datum, urteil, diagnose)
     if args.schreiben:
         schreibe(punkte, args.strategie, datum, urteil, diagnose)
+    # Hauptpfad: auch hier annotiert die Klasse (Befund 01.12.2026, #1152) –
+    # z. B. KEINE_FELDDATEN bei vollen Antworten und leerem CrUX.
+    if diagnose and os.environ.get("GITHUB_ACTIONS"):
+        github_annotation(diagnose)
 
     if args.json:
         payload = {"datum": datum, "strategie": args.strategie, "urteil": urteil,

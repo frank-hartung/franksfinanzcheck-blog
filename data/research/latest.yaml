@@ -1,5 +1,5 @@
-generated_at: '2026-11-29T12:34:30Z'
-day: '2026-11-29'
+generated_at: '2026-11-30T14:26:30Z'
+day: '2026-11-30'
 mode: deterministic
 teams:
   trending:
@@ -253,60 +253,62 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: Günstige Reisezeitpunkte für den Urlaub
-    pillar: mietwagen
+  - topic: 'Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
+    pillar: frugalismus
     signal: niche_hook
-    source: topics:Günstige Reisezeitpunkte für den Urlaub
+    source: 'topics:Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
     score: 0.55
     keywords:
-    - Reise
-    - Urlaub
-    - SparTipps
-  - topic: Internet-Tarife im Vergleich
-    pillar: internet-dsl
-    signal: niche_hook
-    source: topics:Internet-Tarife im Vergleich
-    score: 0.55
-    keywords:
-    - Internet
-    - Tarif
-    - Vergleich
-  - topic: 'Konto eröffnen ohne Schufa: Was sind die Möglichkeiten?'
+    - Fitnessstudio kündigen
+    - Mitgliedschaft beenden
+    - Vertragsstrafe vermeiden
+  - topic: Günstige Kredite für deine Finanzierung finden
     pillar: konto-karten
     signal: niche_hook
-    source: 'topics:Konto eröffnen ohne Schufa: Was sind die Möglichkeiten?'
+    source: topics:Günstige Kredite für deine Finanzierung finden
     score: 0.55
     keywords:
-    - Konto eröffnen
-    - Schufa
-    - Konto ohne Schufa
-  - topic: 'Rechtsschutzversicherung: Diese Fälle deckt sie wirklich ab'
-    pillar: versicherungen
+    - Kredite
+    - Finanzierung
+    - günstig
+  - topic: 'Haustier im Alltag: Diese laufenden Ausgaben kommen dazu'
+    pillar: frugalismus
     signal: niche_hook
-    source: 'topics:Rechtsschutzversicherung: Diese Fälle deckt sie wirklich ab'
+    source: 'topics:Haustier im Alltag: Diese laufenden Ausgaben kommen dazu'
     score: 0.55
     keywords:
-    - Rechtsschutzversicherung
-    - Rechtsschutz Leistungen
-    - Rechtsstreit versichern
-  - topic: Vergleich von Hausratversicherungen und wie du sparst
-    pillar: versicherungen
+    - Haustier Kosten
+    - Tierarzt Rücklage
+    - Haustier Budget
+  - topic: Heizperiode vorbereiten im Spätsommer
+    pillar: strom-sparen
     signal: niche_hook
-    source: topics:Vergleich von Hausratversicherungen und wie du sparst
+    source: topics:Heizperiode vorbereiten im Spätsommer
     score: 0.55
     keywords:
-    - Hausratversicherung
-    - Vergleich
-    - sparen
-  - topic: Versicherungen für dein Fahrzeug und dich
-    pillar: versicherungen
+    - Heizperiode vorbereiten im Spätsommer
+    - Gasrechnung senken
+    - Heizkosten sparen
+    - Herbst Vorbereitung
+    - Heizung prüfen
+  - topic: 'Photovoltaik: Lohnt sich eine Solaranlage 2026?'
+    pillar: strom-sparen
     signal: niche_hook
-    source: topics:Versicherungen für dein Fahrzeug und dich
+    source: 'topics:Photovoltaik: Lohnt sich eine Solaranlage 2026?'
     score: 0.55
     keywords:
-    - Versicherungen
-    - Fahrzeug
-    - Schutz
+    - Photovoltaik
+    - Solaranlage Kosten
+    - Strom selbst erzeugen
+  - topic: 'Stromanbieter-Insolvenz: Was du jetzt wissen musst'
+    pillar: strom-sparen
+    signal: niche_hook
+    source: 'topics:Stromanbieter-Insolvenz: Was du jetzt wissen musst'
+    score: 0.55
+    keywords:
+    - Stromanbieter Pleite
+    - Grundversorgung Strom
+    - Anbieterinsolvenz
 live_web:
   enabled: false
   findings: []

@@ -52,7 +52,7 @@ Der größte Vorteil ist die direkte Nutzung. Jede Stunde mit eigenem Strom spar
 
 Die Kosten für die Anlage setzen sich aus vielen Teilen zusammen. Du zahlst für die Module und den Wechselrichter. Auch die Montage auf dem Dach kostet Geld. Dazu kommen Gebühren für die Genehmigung. Förderungen können diese Kosten senken. Die Höhe dieser Hilfe ist aber überall anders. Informiere dich daher vorab bei deiner Stadt.
 
-Es gibt eine wichtige Faustregel für die Rechnung. Die Ersparnis im Jahr sollte hoch genug sein. Sie muss mindestens 10 % der Kosten betragen. Dann rechnet sich die Anlage in einem guten Zeitraum. Meist dauert es etwa zehn bis zwölf Jahre. Danach liefert die Anlage fast kostenlosen Strom für dein Haus.
+Es gibt eine wichtige Faustregel für die Rechnung. Die Ersparnis im Jahr sollte hoch genug sein. Sie muss mindestens 10 % der Kosten betragen. Dann rechnet sich die Anlage in einem guten Zeitraum. Meist dauert es etwa zehn bis zwölf Jahre. Danach liefert die Anlage fast kostenlosen Strom für dein Haus.
 
 | Kostenpunkt | Typische Teile |
 | :--- | :--- |

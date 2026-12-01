@@ -72,7 +72,7 @@ Schalte Geräte immer ganz aus. Ein rotes Licht am TV kostet Geld. Nutze den Spa
 > **Rechenbeispiel:**
 > Dein TV läuft drei Stunden am Tag. Im Standby zieht er 1 W rund um die Uhr. Das sind rund 9 kWh im Jahr. Schaltest du ihn ganz aus, sparst du diese 9 kWh. Das sind etwa 2,70 € bei 30 Cent pro kWh. Ein kleiner Schritt, der bei vielen Geräten rasch wächst. Hast du zehn solcher Geräte, sparst du schon 27 €. Das reicht für einen netten Abend im Kino.
 
-## Licht klug nutzen
+### Licht klug nutzen
 
 Gutes Licht macht Räume warm und hell. Es kostet aber oft zu viel Geld. Moderne LED-Lampen brauchen wenig Strom. Sie halten zudem sehr lange. Mit fünf kleinen Schritten drückst du die Kosten für das Licht. Tausche alte Birnen konsequent aus. Warte nicht, bis sie kaputt gehen. Der Tausch lohnt sich meist schon nach wenigen Monaten.
 
@@ -89,7 +89,7 @@ LED-Lampen sind heute sehr günstig. Sie verbrauchen nur einen Bruchteil der Ene
 > **Rechenbeispiel:**
 > Tausche 20 alte Birnen (60 W) gegen LED (10 W). Jede Lampe spart 50 W. Bei vier Stunden Licht am Tag sinkt der Bedarf stark. Er fällt von 1 752 kWh auf 292 kWh im Jahr. Du sparst 1 460 kWh. Das sind rund 438 € bei 30 Cent pro kWh. Das ist ein großer Teil deiner gesamten Rechnung. Als Faustregel gilt: LEDs zahlen sich fast immer sofort aus.
 
-## Heizung und Warmwasser: Strom sparen ohne Komfortverlust
+### Heizung und Warmwasser: Strom sparen ohne Komfortverlust
 
 Warmes Wasser mit Strom kostet im Jahr oft besonders viel. Das betrifft vor allem Wohnungen mit Durchlauferhitzern. Schon einfache Kniffe senken den Bedarf spürbar. Du musst dafür nicht frieren. Es geht um die kluge Steuerung der Technik. Oft sind die Regler ab Werk zu hoch eingestellt. Eine kleine Drehung am Rad spart hier viel Geld.
 
@@ -106,7 +106,7 @@ Stelle die Temperatur für das Wasser richtig ein. 55 Grad reichen für den Allt
 > **Rechenbeispiel:**
 > Dein Gerät zieht 2 kW und läuft eine Stunde am Tag. Im Jahr sind das 730 kWh. Mit halber Zeit (30 Minuten) sinkt der Bedarf auf 365 kWh. Bei 30 Cent pro kWh sparst du rund 109,50 € im Jahr. Das schaffst du durch einen Sparduschkopf. Er mischt Luft unter das Wasser. So merkst du den Unterschied beim Duschen kaum. Als Faustregel gilt: Weniger Wasser spart doppelt – bei der Energie und beim Wasserpreis.
 
-## Stromtarif prüfen und fair wechseln
+### Stromtarif prüfen und fair wechseln
 
 Ein teurer Tarif frisst viele kleine Sparerfolge wieder auf. Prüfe deinen Preis am besten im Herbst vor dem Winter. Dann steigen die Preise oft an. Diese fünf Punkte zählen beim Vergleich. Schau nicht nur auf den Bonus für Neukunden. Der Preis nach dem ersten Jahr ist viel wichtiger. Ein dauerhaft günstiger Tarif bringt mehr Ruhe.
 

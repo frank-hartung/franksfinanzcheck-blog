@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T16:43:32.864363+02:00",
+ "stand": "2026-11-30T19:36:22.392964+02:00",
  "rankings": [
   {
    "anfrage": "5G Router",
@@ -42,6 +42,16 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Absicherung Freiberufler",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "DSL Anbieter Vergleich",
    "eigener_rang": 0,
    "vorher": 0,
@@ -58,7 +68,7 @@
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "searxng",
+   "quelle": "wikipedia",
    "sichtbar": false
   },
   {
@@ -133,16 +143,6 @@
   },
   {
    "anfrage": "Versicherungen kündigen",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Zugluft stoppen",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,

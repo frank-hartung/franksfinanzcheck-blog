@@ -45,3 +45,4 @@
 {"zeitstempel": "2026-11-27T17:47:17.184780+02:00", "anfragen": 25, "zaehlung": {"ok": 22, "cache": 0, "fehler": 3, "uebersprungen": 0}, "treffer": 157, "sichtbar": 0}
 {"zeitstempel": "2026-11-28T16:41:38.515366+02:00", "anfragen": 25, "zaehlung": {"ok": 22, "cache": 0, "fehler": 3, "uebersprungen": 0}, "treffer": 157, "sichtbar": 0}
 {"zeitstempel": "2026-11-29T16:43:32.864363+02:00", "anfragen": 25, "zaehlung": {"ok": 23, "cache": 0, "fehler": 2, "uebersprungen": 0}, "treffer": 167, "sichtbar": 0}
+{"zeitstempel": "2026-11-30T19:36:22.392964+02:00", "anfragen": 25, "zaehlung": {"ok": 23, "cache": 0, "fehler": 2, "uebersprungen": 0}, "treffer": 173, "sichtbar": 0}
