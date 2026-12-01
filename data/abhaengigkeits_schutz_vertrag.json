@@ -18,12 +18,23 @@
       "grund": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`"
     },
     "npm:minimatch": {
-      "ab": "11.0.1",
+      "ab": "11.0.8",
       "ghsa": [
-        "GHSA-g3hv-75wg-m249"
+        "GHSA-c859-jr93-m5j4",
+        "GHSA-cf2h-pxjq-68xw",
+        "GHSA-g3hv-75wg-m249",
+        "GHSA-hqmv-qgp3-jx75"
       ],
-      "seit": "2026-11-10",
-      "grund": "minimatch has potential denial of service via globparts amplification"
+      "seit": "2026-12-01",
+      "grund": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)"
+    },
+    "npm:ws": {
+      "ab": "8.23.0",
+      "ghsa": [
+        "GHSA-37g9-w4hg-h9qr"
+      ],
+      "seit": "2026-12-01",
+      "grund": "ws: Memory exhaustion DoS via unbounded automatic pong responses"
     }
   },
   "begruendung": "Dependabot-Alert #79 (GHSA-g3hv-75wg-m249 / CVE-2026-118764, minimatch < 11.0.1) und GHSA-3g3m-2fjr-6pw4 (glob < 14.0.2) kamen am 10.11.2026 über PR #1139 ins Lockfile, weil der Advisory-Audit bei PRs schwieg und kein Offline-Untergrenzen-Vertrag existierte. Jede geheilte Schwachstelle verankert hier ihre first_patched_version dauerhaft für Regel A9."
