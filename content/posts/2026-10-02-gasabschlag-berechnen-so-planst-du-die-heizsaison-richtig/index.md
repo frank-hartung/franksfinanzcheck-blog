@@ -110,7 +110,7 @@ Der Heizbeginn verschiebt den Zähler in den Schnellgang. Wer seine Zahlen jetzt
 
 ## Was tun bei einer Preiserhöhung mitten im Winter?
 
-Kündigt dein Anbieter einseitig höhere Preise an, kannst du grundsätzlich zum Zeitpunkt der Änderung kündigen; Weg und Ausnahmen beschreibt die [Bundesnetzagentur zur Kündigung](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Kuendigung/start.html). Du musst die teuren neuen Konditionen nicht bis zum Vertragsende erdulden. Wichtig ist, zügig zu handeln, denn die Frist für die Kündigung ist kurz.
+Kündigt dein Anbieter einseitig höhere Preise an, kannst du grundsätzlich zum Zeitpunkt der Änderung kündigen (Sonderkündigungsrecht nach § 41 Abs. 3 EnWG); Weg und Ausnahmen beschreibt die [Bundesnetzagentur zur Kündigung](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Kuendigung/start.html). Du musst die teuren neuen Konditionen nicht bis zum Vertragsende erdulden. Wichtig ist, zügig zu handeln, denn die Frist für die Kündigung ist kurz.
 
 Prüfe zuerst, ob die Erhöhung formal korrekt ankam und ab wann sie gilt. Rechne dann deinen Abschlag mit dem neuen Arbeitspreis nach, damit du die echte Mehrbelastung kennst. Erst danach entscheidest du, ob ein Wechsel den Aufwand wirklich lohnt.
 
