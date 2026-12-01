@@ -725,6 +725,36 @@ angemeldet ist) — **nicht** empfohlen für den öffentlichen `/go/`-Weg.
 
 ---
 
+### A7 · Managed Security.txt (RFC 9116, Security-Insight 01.12.2026)
+
+**Lage:** Cloudflares Insight „Konfigurieren Sie das Security.txt Ihrer
+Website" (Kategorie „Clientseitiger Missbrauch") blieb offen, obwohl
+`/.well-known/security.txt` seit 25.10.2026 live ist — offen waren der
+Alt-Pfad `/security.txt` (404) und der Lebenszyklus (`Expires`). Seit
+01.12.2026 tragen Quelle (`static/.well-known/security.txt`), Spiegel
+(`static/security.txt`), Fristenspiegel (`data/recht-fristen.yaml`,
+`security-txt-erneuerung`) und die Wache `scripts/security_txt_gate.py`
+diesen Vertrag.
+
+**Schritte (Inhaber, einmalig — kopierfertig in
+[`cloudflare/edge-schutz.md`, A7](../cloudflare/edge-schutz.md)):**
+
+1. Werte-Tabelle aus `static/.well-known/security.txt` ins Cloudflare-Formular
+   übertragen (**Security → Settings → Web application exploits →
+   Security.txt → Configurations**) oder per API
+   (`PUT /zones/{zone_id}/security-center/securitytxt`) setzen.
+2. Vier Pfade prüfen (apex/www × .well-known/root, jeweils `HTTP 200`) und
+   `npm run security:txt:live` laufen lassen — die Wache vergleicht die
+   ausgelieferte Datei semantisch mit der Repo-Datei und meldet jeden Drift.
+3. Insight neu bewerten: **Security Center → Security Insights → On-Demand-Scan**.
+
+**Erneuerung:** Frist `security-txt-erneuerung` (Rechtskalender, erinnert ab
+30 Tagen vor Ablauf; die Wache wird 60 Tage vorher rot). Alle Schritte stehen
+in der Checkliste der Frist — inklusive des Cloudflare-Eintrags, der
+mitgezogen werden muss, weil er am Edge VOR dem Origin antwortet.
+
+---
+
 ## B. Datenschutz und Betrieb
 
 ### B7 · Datenschutz-Text für den Cloudflare-Proxy (zu A1)
