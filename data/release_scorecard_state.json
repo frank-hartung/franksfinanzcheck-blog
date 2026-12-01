@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T22:56:36Z",
-  "modus": "kandidaten",
-  "commit": "4067d5b0087808168678dc91d831887476664116",
+  "generated_at": "2026-12-01T23:44:49Z",
+  "modus": "live",
+  "commit": "4beb46d56751f9fb63ece819138b7d54177b7692",
   "kapazitaet": {
     "stichtag": "2026-12-01",
     "basis": "2026-12-01",
