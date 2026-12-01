@@ -13,6 +13,20 @@ Auch extern erstellte Assets und Coding-Agenten erfassen. Unbekannt bleibt offen
 Keine Tokens, Prompts mit personenbezogenen Daten oder Vertragsgeheimnisse
 ins Repository schreiben.
 
+**Inventur-Start, 01.12.2026 (Quellstand, kein Produktionsnachweis):**
+
+| Bereich | Anhaltspunkt im Repository | Was noch fehlt |
+|---|---|---|
+| Redaktion / Faktenprüfung | `data/ki_transportweg.yaml` und `scripts/llm_client.py`: Groq, NVIDIA, Cloudflare Workers AI und Google Gemini als mögliche Wege; Modelle können überschrieben werden | tatsächlich genutzte Dienste, Modelle und Zeiträume je Lauf |
+| Blog-Assistent | `cloudflare/ki-assistent/worker.js`: entsprechende Anbieter-Kette im Code | aktive Bereitstellung und tatsächliche Nutzung je Anbieter |
+| Vorlesefunktion | `requirements-tts.txt`, `docs/AUDIO-BACKFILL-RUNBUCH.md`: Edge-TTS / Piper als mögliche Wege; Browserstimme als Fallback | tatsächliche Erzeuger und Versionen einzelner ausgelieferter Tondateien |
+| Cover | `scripts/generate_covers.py`: deterministischer Vorlagen-Renderer | Herkunft und Ausspielung aller weiteren Bilder und externen Assets |
+
+Diese Liste ist nicht vollständig und keine Aussage, dass alle genannten
+Dienste eingesetzt wurden. Auch bereits veröffentlichte Inhalte, ältere
+Konfigurationen und externe Werkzeuge erfassen. Kann ein Lauf oder eine
+Herkunft nicht belegt werden, bleibt der Eintrag ausdrücklich unbekannt.
+
 **Anfragevorlage an jeden betroffenen Anbieter (nicht bereits versendet):**
 
 > Wir nutzen [Produkt/API, Modell und Version] für [Text/Bild/Ton]. Bitte teilen
@@ -124,13 +138,19 @@ Automatische Tests oder eine bloße Status-Zeile reichen nicht. Bei fehlendem
 Nachweis Herkunft klären und ggf. sachgerecht kennzeichnen; keine menschliche
 Prüfung erfinden. Deepfake- und Textpflichten nicht verwechseln.
 
-**Freigabe-Liste (Operator, nicht der Agent):** Die 12 ungeklärten
-`menschlich`-Einträge (14.08.–03.09.2026) werden mit
-`scripts/freigabe_liste.py` einzeln abgehakt (Zustand in
-`data/freigabe_state.json`; `ki_kennzeichnung.yaml` bleibt unangetastet).
-Erst wenn alle 12 getickt sind, erzeugt das Tool die Betreibererklärung mit
-`erledigt=ki-vo-kennzeichnung-bestand` und Unterschriftszeilen – auszufüllen
-in `docs/FREIGABE-VORLAGE-KI-VO-KENNZEICHNUNG-BESTAND.md`.
+**Registerstand und historische Checkliste:** Am 23.11.2026 wurden die zwölf
+zuvor unter `menschlich` geführten Altartikel konservativ nach `maschinell`
+eingeordnet; Einzelheiten und dokumentierte Abzeichnung stehen in
+`ENTSCHEIDUNG-BETREIBER-KI-REGISTER-2026-11-23.md` und
+`data/betreiber_abzeichnung_ki_register.yaml`. Dies belegt weder die konkrete
+Herkunft jedes Textes noch einen vollständigen Fristabschluss. Der aktuelle
+Registerstand ist in `data/ki_kennzeichnung.yaml` nachzusehen.
+
+Die frühere Checkbox-Liste und ihre Erklärung sind **kein Abschlussverfahren**:
+Ein Häkchen belegt keine menschliche Prüfung. Das historische Werkzeug
+`scripts/freigabe_liste.py` zeigt die aktuellen Einträge nur noch an; Abhaken
+und Erklärungserzeugung sind deaktiviert. Die alte Vorlage ist historisch.
+Maßgeblich für #1028 sind die tatsächlichen Nachweise und §5 unten.
 
 ## 3b. Maschinenlesbare Betreiberebene (#1028)
 
@@ -397,12 +417,18 @@ die vollständige Wirkung auf Fremdplattformen oder die Anbieterpflicht.
 
 ## 5. Gesicherter Fristabschluss (#1028)
 
-**Der Arbeitsstand ist nicht live.** Die ältere Beschreibung in Issue #1028
-empfahl einen unbedingten `erledigt`-Aufruf; der Hinweis wurde am 12.11.2026
-im Issue berichtigt. Vor Integration dieses Schutzes ist der bisherige
-Workflow weiterhin nicht nachweisgebunden. Nicht starten, solange Anbieter-,
-Bild-, Register- oder Live-Nachweise fehlen. Issue und Fristenstatus bleiben
-offen. Eine fachkundige Prüfung bleibt vorbehalten.
+**Stand 01.12.2026:** Der nachweisgebundene Abschlussweg mit Gegenproben und
+separatem Readback-Job ist in `.github/workflows/fristen-check.yml` und
+`scripts/ki_frist_freigabe.py` vorhanden; beide Dateien entsprechen an diesem
+Tag dem Stand auf `main`. Ein regulärer Fristenlauf mit erfolgreichen
+Gegenproben ist [Lauf 46479044221](https://github.com/frank-hartung/franksfinanzcheck-blog/actions/runs/46479044221);
+der separate Freigabejob wurde dort nicht ausgeführt. Das ist **kein**
+Nachweis eines durchgeführten Fristabschlusses oder der Rechtskonformität.
+
+Die ältere Beschreibung in Issue #1028 empfahl einen unbedingten
+`erledigt`-Aufruf. Nicht starten, solange Anbieter-, Bild-, Register- oder
+Live-Nachweise fehlen. Issue und Fristenstatus bleiben offen. Eine
+fachkundige Prüfung bleibt vorbehalten.
 
 ### 5.1 Tatsächliche Nachweise vorbereiten
 

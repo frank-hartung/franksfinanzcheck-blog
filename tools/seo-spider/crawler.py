@@ -315,13 +315,25 @@ def _parse_sitemap_document(text, base_host):
     """Return same-host locs and whether this XML document is an index."""
     try:
         root = ET.fromstring(text)
-        is_index = root.tag.rsplit("}", 1)[-1].lower() == "sitemapindex"
+        # Only direct sitemap <url>/<loc> (or index <sitemap>/<loc>) entries
+        # are page URLs. Extension fields such as image:loc and video:content_loc
+        # describe assets, not additional pages or child sitemaps.
+        namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+        if root.tag in ("urlset", "sitemapindex"):
+            namespace = ""
+        elif root.tag not in (namespace + "urlset", namespace + "sitemapindex"):
+            return [], False
+        is_index = root.tag == namespace + "sitemapindex"
+        entry_tag = namespace + ("sitemap" if is_index else "url")
         urls = []
-        for node in root.iter():
-            if node.tag.rsplit("}", 1)[-1].lower() == "loc" and node.text:
-                url = normalize_url(node.text.strip())
-                if url and urllib.parse.urlsplit(url).hostname == base_host:
-                    urls.append(url)
+        for entry in root:
+            if entry.tag != entry_tag:
+                continue
+            for node in entry:
+                if node.tag == namespace + "loc" and node.text:
+                    url = normalize_url(node.text.strip())
+                    if url and urllib.parse.urlsplit(url).hostname == base_host:
+                        urls.append(url)
         return urls, is_index
     except ET.ParseError:
         return [], False
@@ -554,13 +566,23 @@ def crawl(start_url, max_pages=500, delay=0.5, timeout=12, stop_event=None, prog
                         time.sleep(wait)
             last_request = time.monotonic()
             external_results[target] = _head_check(target, timeout)
+    rows_by_url = {row["url"]: row for row in rows}
     for edges in discovered_links.values():
         for edge in edges:
-            if edge["target"] in external_results:
+            if edge["internal"]:
+                # The link CSV must reflect the measured destination, not
+                # falsely label every internal edge as EXTERNAL. A target
+                # outside the crawl budget is unknown, never presumed healthy.
+                target_row = rows_by_url.get(edge["target"])
+                if target_row:
+                    edge.update(status=target_row["status"], final_url=target_row["final_url"],
+                                elapsed_ms=target_row["elapsed_ms"])
+                else:
+                    edge["status"] = "NOT_CHECKED"
+            elif edge["target"] in external_results:
                 edge.update(external_results[edge["target"]])
             else:
-                edge["status"] = "NOT_CHECKED" if edge["internal"] is False and check_external else "EXTERNAL"
-    rows_by_url = {row["url"]: row for row in rows}
+                edge["status"] = "NOT_CHECKED" if check_external else "EXTERNAL"
     inbound = Counter()
     outbound_to_errors = Counter()
     outbound_external_errors = Counter()
@@ -574,7 +596,15 @@ def crawl(start_url, max_pages=500, delay=0.5, timeout=12, stop_event=None, prog
                 target_row = rows_by_url.get(dest)
                 if target_row and (target_row["status"] == "ERROR" or isinstance(target_row["status"], int) and target_row["status"] >= 400):
                     outbound_to_errors[source] += 1
-                if target_row and edge["fragment"] and edge["fragment"] not in anchors_by_url[dest]:
+                # A failed, blocked, non-HTML or truncated response cannot
+                # establish which anchors the destination actually contains.
+                # Its HTTP error is reported separately; do not double-count it
+                # as a missing fragment.
+                if (target_row and isinstance(target_row["status"], int)
+                        and 200 <= target_row["status"] < 300
+                        and target_row["content_type"] in ("text/html", "application/xhtml+xml")
+                        and not target_row["truncated"] and edge["fragment"]
+                        and edge["fragment"] not in anchors_by_url[dest]):
                     broken_fragments[source] += 1
             elif isinstance(edge.get("status"), int) and edge["status"] >= 400:
                 outbound_external_errors[source] += 1
@@ -596,7 +626,8 @@ def crawl(start_url, max_pages=500, delay=0.5, timeout=12, stop_event=None, prog
             _append_issue(row, f"Empty internal link text ({row['empty_anchor_links']})")
         if row["sitemap"] and "noindex" in row["robots"].lower():
             _append_issue(row, "Noindex URL listed in sitemap")
-        if sitemap_urls and not row["sitemap"] and "noindex" not in row["robots"].lower() and isinstance(row["status"], int) and 200 <= row["status"] < 300:
+        if (sitemap_urls and not row["sitemap"] and row["indexability"] == "indexable"
+                and isinstance(row["status"], int) and 200 <= row["status"] < 300):
             _append_issue(row, "Indexable URL missing from sitemap")
         canonical_values = row.get("canonical_data", [])
         if len(canonical_values) == 1:
@@ -669,7 +700,8 @@ def _error_row(url, depth, depth_origin, exc):
 def _page_issues(url, data, response, is_html):
     issues = []
     if response["status"] >= 400:
-        issues.append("HTTP error")
+        # An error response is not a content page to audit for SEO metadata.
+        return ["HTTP error"]
     if not is_html:
         return issues
     if not data["title"]: issues.append("Missing title")
@@ -714,7 +746,12 @@ def _mark_duplicates(rows, key, issue):
     groups = {}
     for row in rows:
         value = row.get(key, "")
-        if value and row.get("status") != "ERROR" and row.get("status") != "ROBOTS":
+        # Compare successful indexable HTML documents, not error pages or
+        # intentionally noindexed archives/pagination. Genuine duplicates
+        # between indexable pages remain visible.
+        if (value and row.get("indexability") == "indexable"
+                and isinstance(row.get("status"), int)
+                and 200 <= row["status"] < 300):
             groups.setdefault(value.strip().casefold(), []).append(row)
     for group in groups.values():
         if len(group) > 1:

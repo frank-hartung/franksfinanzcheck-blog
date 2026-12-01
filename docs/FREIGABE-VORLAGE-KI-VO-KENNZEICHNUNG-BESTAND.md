@@ -1,5 +1,15 @@
 # Betreiber-Freigabe — KI-VO: maschinenlesbare KI-Kennzeichnung für Bestandssysteme
 
+> **Historisch – nicht als Freigabe oder Abschlussanweisung verwenden.** Diese
+> Vorlage beschreibt einen früheren Registerstand und enthält vorab angekreuzte
+> Aussagen, die nicht als Nachweis gelten. Das Register führt die zwölf hier
+> genannten Altartikel seit dem 23.11.2026 nicht mehr unter `menschlich`.
+> Für den aktuellen Stand und den nachweisgebundenen Abschlussweg gilt
+> [`KI-TRANSPARENZ-ABNAHME.md` §5](KI-TRANSPARENZ-ABNAHME.md#5-gesicherter-fristabschluss-1028).
+> Issue #1028 bleibt ohne tatsächliche Nachweise und ausdrückliche
+> Betreiberfreigabe offen. Die nachfolgenden Angaben sind historische Angaben,
+> keine aktuelle Aussage über Bestand, Prüfung oder Rechtslage.
+
 **Frist-ID:** `ki-vo-kennzeichnung-bestand`  ·  **Frist:** 02.12.2026  ·  **Issue:** #1028  
 **Ziel:** Dauerhafte, maschinenlesbare KI-Kennzeichnung der Bestandsinhalte (Bild, Ton, Text, Feed, schema.org, llms.txt, Assistent) auf professional-agency-Level, mit Gate, Selbstheilung und Tests.
 

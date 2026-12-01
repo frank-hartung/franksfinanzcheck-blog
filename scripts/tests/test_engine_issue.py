@@ -34,6 +34,7 @@ import subprocess
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "scripts"))
@@ -183,6 +184,18 @@ class Wortlaut(unittest.TestCase):
         self.assertIn(ei.TAG_MARKER.format(tag=MO.isoformat()), body)
         self.assertEqual(ei.tag_aus_body(body), MO)
 
+    def test_body_ist_lesbares_markdown_und_als_snapshot_kenntlich(self):
+        with mock.patch.object(ei, "_diagnose", return_value="### Diagnose\n\nDetails\n"):
+            body = ei.koerper(self.lage, oeffnend=True, vorgaenger=600)
+        self.assertIn(f"{ei.MARKER}\n{ei.TAG_MARKER.format(tag=MO.isoformat())}\n\n## ", body)
+        self.assertIn("Messung bei Anlage des Issues", body)
+        self.assertIn("neueste Zustandskommentare", body)
+        self.assertIn("\n- **Tag:** 2026-10-05", body)
+        self.assertIn("\n| Publikationstag | LIVE | |\n|---|---:|---|\n", body)
+        self.assertIn("\n\n### Diagnose\n\nDetails", body)
+        self.assertIn("\n### Erste Schritte\n", body)
+        self.assertEqual(ei.tag_aus_body(body), MO)
+
     def test_altbestand_ohne_marker_wird_erkannt(self):
         """#601 wurde von der Vorgängerversion angelegt – ohne Marker wäre das
         Wiederöffnen ein zweiter Kanal geworden."""
@@ -309,6 +322,24 @@ class AbgleichVerhalten(unittest.TestCase):
         rc, meldung = ei.abgleichen(lage, gh=gh)
         self.assertEqual(rc, 2)
         self.assertIn("nicht angelegt", meldung)
+
+    def test_ungueltige_issue_liste_oeffnet_keinen_neuen_kanal(self):
+        lage = dict(ei.quoten_lage(DI, posts(MO), 2), _posts=posts(MO))
+        for antwort in ("", "kaputt", "{}", "[null]"):
+            with self.subTest(antwort=antwort):
+                aufrufe = []
+
+                def gh(*args):
+                    aufrufe.append(args)
+                    if args[:2] == ("label", "list"):
+                        return subprocess.CompletedProcess(args, 0, "engine-deficit\n", "")
+                    if args[:2] == ("issue", "list"):
+                        return subprocess.CompletedProcess(args, 0, antwort, "")
+                    self.fail(f"Unerwarteter Schreibzugriff: {args}")
+
+                with self.assertRaises(RuntimeError):
+                    ei.abgleichen(lage, gh=gh)
+                self.assertFalse(any(a[:2] == ("issue", "create") for a in aufrufe))
 
     def test_selbsttest_laeuft_gruen(self):
         r = subprocess.run([sys.executable, str(REPO / "scripts" / "engine_issue.py"),
