@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 14:47:55 UTC",
+ "generated_at": "2026-12-01 22:07:53 UTC",
  "exit_code": 0,
  "modus": "FIX",
- "checked_articles": 156,
- "checked_links": 351,
+ "checked_articles": 158,
+ "checked_links": 357,
  "healed_count": 0,
  "healed": [],
  "findings": [
@@ -32,7 +32,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 25,
+   "line": 26,
    "route": "strom",
    "slot": "top",
    "owner": "human",
@@ -43,7 +43,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 200,
+   "line": 201,
    "route": "strom",
    "slot": "end",
    "owner": "human",
@@ -130,14 +130,47 @@
   },
   {
    "code": "IW2",
-   "slug": "2026-11-29-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-   "line": 14,
+   "slug": "2026-11-30-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "line": 12,
    "route": "reisen",
    "slot": "top",
    "owner": "human",
    "severity": "P3",
    "blocking": false,
    "problem": "top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl",
+   "line": 8,
+   "route": "allgemein",
+   "slot": "top",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "top-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl",
+   "line": 75,
+   "route": "allgemein",
+   "slot": "mid",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "mid-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl",
+   "line": 114,
+   "route": "allgemein",
+   "slot": "end",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
   }
  ],
  "errors": []
