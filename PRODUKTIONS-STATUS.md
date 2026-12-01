@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-01 04:44 UTC  
+**Stand:** 2026-12-01 07:55 UTC  
 **Stufe:** P2  
-**Befund:** Am letzten Publikationstag (2026-11-30) nur 1/2 Artikel – unter Mindestziel. – Bestand: 9 von Gates gehalten (ältester 15 Tage: faktenfrische: 17bcdecab3df3df6d4e6 (luecke): Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen oft im zweis…)
+**Befund:** Am letzten Publikationstag (2026-11-30) nur 1/2 Artikel – unter Mindestziel. – Bestand: 9 von Gates gehalten (ältester 15 Tage: faktenfrische: 22e300c6973fedbbd737 (luecke): Keine Quelle für die Behauptung, dass nach 24 Monaten mit ein‑monatiger Frist gekündigt werden kann.; 44c5160c5216180ebd6a (luecke)…)
 
 | Kennzahl | Wert |
 |---|---|
