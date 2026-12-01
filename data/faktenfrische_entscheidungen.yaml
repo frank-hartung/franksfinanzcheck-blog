@@ -7577,3 +7577,50 @@ entscheidungen:
     im Artikel.'
   vorgaenger_geprueft_fassung: 7f54857e3e7f81d404894287eb58b01e1a3c037f8a54c40b5e0e7a6c3a58359c
   folgeentscheidung: true
+- slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_ursprung_slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_id: 1e1a5dace5fbad19fdcf
+  befund_fassung: c27d60433ac9ee2949628289d96599831f4290d12703f434cd920bf5f1882866
+  geprueft_fassung: a66ce54ee1f440d9f44b603eb4a74c6c52353a8ad27165139657b4748c1278f0
+  typ: luecke
+  beanstandung: In der Grundversorgung gilt eine eigene Kündigungsfrist von zwei Wochen.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 30.11.2026'
+  entschieden_am: '2026-11-30'
+  fassung_wechsel: true
+  begruendung: 'Nachlese-Duplikat zu 911-B6 (status behoben): Der Satz zur Zwei-Wochen-Frist
+    in der Grundversorgung ist dort als gepruefter Anker mit Bundesnetzagentur-Beleg
+    dokumentiert. Heutiger Text gelesen: Satz steht unveraendert im Abschnitt zur
+    Grundversorgung; Aussage belegt, Befund geschlossen.'
+- slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_ursprung_slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_id: a9eaa90195f4fcc7040c
+  befund_fassung: c27d60433ac9ee2949628289d96599831f4290d12703f434cd920bf5f1882866
+  geprueft_fassung: a66ce54ee1f440d9f44b603eb4a74c6c52353a8ad27165139657b4748c1278f0
+  typ: luecke
+  beanstandung: Beim Strom ist der technische Wechsel seit dem 6. Juni 2025 an Werktagen
+    binnen 24 Stunden möglich (Q2). Eine solche Frist nennt diese Seite für Gas nicht.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 30.11.2026'
+  entschieden_am: '2026-11-30'
+  fassung_wechsel: true
+  begruendung: 'Nachlese-Duplikat zu 911-B6 (status behoben): Die Strom-24-Stunden-Frist
+    (Q2) ist gepruefter Anker; die Gas-Seite nennt bewusst keine eigene Frist (ehrliche
+    Luecke, im Text ausgewiesen). Heutiger Text geprueft, Formulierung korrekt und
+    ohne die verbotene Gas-Unterstellung. Befund geschlossen.'
+- slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_ursprung_slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_id: b99b6a98ae803ac9e431
+  befund_fassung: c27d60433ac9ee2949628289d96599831f4290d12703f434cd920bf5f1882866
+  geprueft_fassung: a66ce54ee1f440d9f44b603eb4a74c6c52353a8ad27165139657b4748c1278f0
+  typ: praezision
+  beanstandung: Ein Portal zeigt eine Auswahl, nicht den gesamten Markt.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 30.11.2026'
+  entschieden_am: '2026-11-30'
+  fassung_wechsel: true
+  begruendung: 'Praezisions-Hinweis deckungsgleich mit der 911-B5-Entscheidung: Portale
+    sind eine Auswahl, nicht der Gesamtmarkt; die Vollstaendigkeitsbehauptung ist
+    gestrichen. Heutiger Text der Gas-Seite geprueft: Portal-Abschnitte nennen die
+    Auswahl-Eigenschaft und die Vertragsunterlagen, keine Vollstaendigkeit behauptet.
+    Befund geschlossen.'
