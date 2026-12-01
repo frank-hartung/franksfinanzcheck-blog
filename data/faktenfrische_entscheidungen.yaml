@@ -7624,3 +7624,97 @@ entscheidungen:
     gestrichen. Heutiger Text der Gas-Seite geprueft: Portal-Abschnitte nennen die
     Auswahl-Eigenschaft und die Vertragsunterlagen, keine Vollstaendigkeit behauptet.
     Befund geschlossen.'
+- slug: 2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif
+  befund_ursprung_slug: 2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif
+  befund_id: 56c5b1f92a70c6ebeb0b
+  befund_fassung: 99ac16bb17807df7665e658d6c02bd867f0875e986125ae5f06bbbe2e493ef60
+  geprueft_fassung: d043ea3d6272d0fe84af151fc366a112db20da3e84f4e6e2d456954d9e5bd33d
+  typ: praezision
+  beanstandung: Die Aussage, dass CHECK24 alle aktuellen Angebote liefert, ist ein
+    Vollständigkeitsversprechen ohne Messgröße.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B5-Muster (Portal ist Auswahl, keine Vollstaendigkeit): Heutiger Text
+    gelesen – die Behauptung ''alle aktuellen Angebote'' ist entfernt; der Text nennt
+    ''Portale wie CHECK24 fuer eine schnelle Uebersicht'' und ''mindestens drei Angebote''
+    ohne Vollstaendigkeitsversprechen. Befund geschlossen.'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: 19ab248b17415c73edfb
+  befund_fassung: bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7
+  geprueft_fassung: 1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2
+  typ: luecke
+  beanstandung: Thermostat um 1 °C senken | 4 % – 6 % der Heizkosten
+  beleg: https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B8-Anker: Quellenangabe ergaenzt – die Thermostat-Zeile (4-6 % je
+    Grad) traegt jetzt den belegten Richtwert der Verbraucherzentrale (rund 6 % Heizkosten
+    je Grad Absenkung), eingeordnet als Orientierung ohne Festzusage. Text geaendert
+    und gelesen. Befund geschlossen.'
+- slug: 2026-11-18-strom-sparen-im-haushalt-20-tipps-fuer-die-naechste-rechnung
+  befund_ursprung_slug: 2026-11-18-strom-sparen-im-haushalt-20-tipps-fuer-die-naechste-rechnung
+  befund_id: e11e305aefae61e25820
+  befund_fassung: 9e103c7fc6693c828a2456fcc69eb4b766c47744c1e85f3e72ceee02351ac479
+  geprueft_fassung: 740be3f8397603969c5fa06bb1cace3d33a24d828e661830e0c0267d5f838c1b
+  typ: praezision
+  beanstandung: Die Empfehlung eines einzelnen Portals zur Prüfung von Förderungen
+    oder Tarifen suggeriert eine Marktvollständigkeit, die ohne Nennung von Auswahlkriterien
+    unpräzise ist.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B5-Muster: Heutiger Text gelesen – die Einzelportal-Empfehlung ist
+    entfernt (''Nutze dafuer ein Portal'', generisch); Foerderungen weist der Text
+    auf die Seite der Stadt und an Energieberater aus. Keine Marktvollstaendigkeit
+    suggeriert. Befund geschlossen.'
+- slug: 2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt
+  befund_ursprung_slug: 2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt
+  befund_id: ea97b5dd6695de127fd2
+  befund_fassung: d344b0d6cbeddab0b816718b280367a6be8c41687d62ca8c8d0b5ecf03d01c5a
+  geprueft_fassung: dd4026d8c57773765592363f95d92a5b0792b8e5d4082fd28f09b067570660e8
+  typ: luecke
+  beanstandung: 'Heizungssteuerung: Smarte Thermostate können Heizkosten einsparen.
+    Die Spanne von 10 bis 25 % ist ein Beispielwert aus der Rechnung unten.'
+  beleg: https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B8-Anker: Die Modellspanne 10-25 % ist jetzt ausdruecklich als Modellwert
+    der Beispielrechnung ohne belegte Zusage ausgewiesen und mit dem Verbraucherzentrale-Richtwert
+    (rund 6 % je Grad) verankert. Text geaendert und gelesen. Befund geschlossen.'
+- slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_ursprung_slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_id: 05ae2eeee6a578aac17b
+  befund_fassung: 4f90abf2847905458d81c1f340f71a876a1c2143562d62091dbaffa31181b80a
+  geprueft_fassung: ef71b6527283b48adc2c0501a6806e2a12bde94ea1ef3ca64842b4735b7d1fe5
+  typ: luecke
+  beanstandung: Keine Datenbasis für die Angabe, dass 24‑Monats‑Garantie üblich sei.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B7-Muster (keine einheitliche Dauer, Vertrag entscheidet): Heutiger
+    Text gelesen – die Ueblichkeitsbehauptung ''24-Monats-Garantie ueblich'' steht
+    nicht mehr im Text; die Laufzeitbeispiele sind durchgaengig als Modellwert bzw.
+    Rechenbeispiel gekennzeichnet. Befund geschlossen.'
+- slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_ursprung_slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_id: 2980f6b227953c5ac8af
+  befund_fassung: 4f90abf2847905458d81c1f340f71a876a1c2143562d62091dbaffa31181b80a
+  geprueft_fassung: ef71b6527283b48adc2c0501a6806e2a12bde94ea1ef3ca64842b4735b7d1fe5
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass die eingeschränkte Preisgarantie
+    von den meisten Kunden bevorzugt wird.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B7-Muster: Statistikbehauptungen entfernt – ''ist der Standard'' und
+    ''Die meisten Kunden fahren am besten'' sind zu Vertragsbezugen umformuliert (haeufig
+    gewaehlte Form; was sie deckt, entscheidet die Vertragsklausel, Blick in den Vertrag).
+    Text geaendert und gelesen. Befund geschlossen.'
