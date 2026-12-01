@@ -50,7 +50,11 @@ anbieter:
     kostenklasse: gratis
     bahn: openai
     schluessel: [GROQ_API_KEY]
-    kontingent: 30 Anfragen/Min · 1.000/Tag · 200.000 Token/Tag
+    # Zahlen-Enforcement: scripts/ki_kontingent.py (Kontingent-SSOT).
+    # Ankündigung GroqCloud 01.12.2026, gültig ab 14.12.2026: Free-Tier
+    # je Modell 10 Anfragen/Min · 100/Tag (vorher 30/Min · 1.000/Tag ·
+    # 200.000 Token/Tag). Whisper zusätzlich: 30 Min/Std · 2 Std/Tag Audio.
+    kontingent: 10 Anfragen/Min · 100/Tag je Modell · Whisper 30 Min/Std · 2 Std/Tag Audio (ab 14.12.2026; vorher 30/Min · 1.000/Tag) · Automatik-Budget 90/Tag je Modell, s. scripts/ki_kontingent.py
     staerke: schnellster Hoster, langer Output – trägt die langen Artikel
     quelle: https://console.groq.com/docs/rate-limits
 

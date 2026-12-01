@@ -17,6 +17,13 @@ Falls private Meldungen auf GitHub nicht angeboten werden, kontaktiere den Betre
 - Erste Risikobewertung: möglichst innerhalb von 7 Werktagen
 - Veröffentlichung: erst nach Bereinigung oder abgestimmter Frist
 
+## Dank an Sicherheitsforschende
+
+Wer vertraulich meldet und eng mit der Bereinigung zusammenarbeitet, wird
+hier auf Wunsch namentlich genannt – nach der Veröffentlichung der
+Zusammenfassung, spätestens wenn die Behandlung abgeschlossen ist. Eine
+Nennung erfolgt nur mit ausdrücklicher Zustimmung der meldenden Person.
+
 ## Unterstützte Version
 
 Unterstützt wird ausschließlich der aktuelle Stand des Default-Branches `main` und die daraus veröffentlichte Website.

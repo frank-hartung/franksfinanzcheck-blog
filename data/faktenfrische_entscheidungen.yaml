@@ -7624,3 +7624,188 @@ entscheidungen:
     gestrichen. Heutiger Text der Gas-Seite geprueft: Portal-Abschnitte nennen die
     Auswahl-Eigenschaft und die Vertragsunterlagen, keine Vollstaendigkeit behauptet.
     Befund geschlossen.'
+- slug: 2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif
+  befund_ursprung_slug: 2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif
+  befund_id: 56c5b1f92a70c6ebeb0b
+  befund_fassung: 99ac16bb17807df7665e658d6c02bd867f0875e986125ae5f06bbbe2e493ef60
+  geprueft_fassung: d043ea3d6272d0fe84af151fc366a112db20da3e84f4e6e2d456954d9e5bd33d
+  typ: praezision
+  beanstandung: Die Aussage, dass CHECK24 alle aktuellen Angebote liefert, ist ein
+    Vollständigkeitsversprechen ohne Messgröße.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B5-Muster (Portal ist Auswahl, keine Vollstaendigkeit): Heutiger Text
+    gelesen – die Behauptung ''alle aktuellen Angebote'' ist entfernt; der Text nennt
+    ''Portale wie CHECK24 fuer eine schnelle Uebersicht'' und ''mindestens drei Angebote''
+    ohne Vollstaendigkeitsversprechen. Befund geschlossen.'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: 19ab248b17415c73edfb
+  befund_fassung: bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7
+  geprueft_fassung: 1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2
+  typ: luecke
+  beanstandung: Thermostat um 1 °C senken | 4 % – 6 % der Heizkosten
+  beleg: https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B8-Anker: Quellenangabe ergaenzt – die Thermostat-Zeile (4-6 % je
+    Grad) traegt jetzt den belegten Richtwert der Verbraucherzentrale (rund 6 % Heizkosten
+    je Grad Absenkung), eingeordnet als Orientierung ohne Festzusage. Text geaendert
+    und gelesen. Befund geschlossen.'
+- slug: 2026-11-18-strom-sparen-im-haushalt-20-tipps-fuer-die-naechste-rechnung
+  befund_ursprung_slug: 2026-11-18-strom-sparen-im-haushalt-20-tipps-fuer-die-naechste-rechnung
+  befund_id: e11e305aefae61e25820
+  befund_fassung: 9e103c7fc6693c828a2456fcc69eb4b766c47744c1e85f3e72ceee02351ac479
+  geprueft_fassung: 740be3f8397603969c5fa06bb1cace3d33a24d828e661830e0c0267d5f838c1b
+  typ: praezision
+  beanstandung: Die Empfehlung eines einzelnen Portals zur Prüfung von Förderungen
+    oder Tarifen suggeriert eine Marktvollständigkeit, die ohne Nennung von Auswahlkriterien
+    unpräzise ist.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B5-Muster: Heutiger Text gelesen – die Einzelportal-Empfehlung ist
+    entfernt (''Nutze dafuer ein Portal'', generisch); Foerderungen weist der Text
+    auf die Seite der Stadt und an Energieberater aus. Keine Marktvollstaendigkeit
+    suggeriert. Befund geschlossen.'
+- slug: 2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt
+  befund_ursprung_slug: 2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt
+  befund_id: ea97b5dd6695de127fd2
+  befund_fassung: d344b0d6cbeddab0b816718b280367a6be8c41687d62ca8c8d0b5ecf03d01c5a
+  geprueft_fassung: dd4026d8c57773765592363f95d92a5b0792b8e5d4082fd28f09b067570660e8
+  typ: luecke
+  beanstandung: 'Heizungssteuerung: Smarte Thermostate können Heizkosten einsparen.
+    Die Spanne von 10 bis 25 % ist ein Beispielwert aus der Rechnung unten.'
+  beleg: https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B8-Anker: Die Modellspanne 10-25 % ist jetzt ausdruecklich als Modellwert
+    der Beispielrechnung ohne belegte Zusage ausgewiesen und mit dem Verbraucherzentrale-Richtwert
+    (rund 6 % je Grad) verankert. Text geaendert und gelesen. Befund geschlossen.'
+- slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_ursprung_slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_id: 05ae2eeee6a578aac17b
+  befund_fassung: 4f90abf2847905458d81c1f340f71a876a1c2143562d62091dbaffa31181b80a
+  geprueft_fassung: ef71b6527283b48adc2c0501a6806e2a12bde94ea1ef3ca64842b4735b7d1fe5
+  typ: luecke
+  beanstandung: Keine Datenbasis für die Angabe, dass 24‑Monats‑Garantie üblich sei.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B7-Muster (keine einheitliche Dauer, Vertrag entscheidet): Heutiger
+    Text gelesen – die Ueblichkeitsbehauptung ''24-Monats-Garantie ueblich'' steht
+    nicht mehr im Text; die Laufzeitbeispiele sind durchgaengig als Modellwert bzw.
+    Rechenbeispiel gekennzeichnet. Befund geschlossen.'
+- slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_ursprung_slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_id: 2980f6b227953c5ac8af
+  befund_fassung: 4f90abf2847905458d81c1f340f71a876a1c2143562d62091dbaffa31181b80a
+  geprueft_fassung: ef71b6527283b48adc2c0501a6806e2a12bde94ea1ef3ca64842b4735b7d1fe5
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass die eingeschränkte Preisgarantie
+    von den meisten Kunden bevorzugt wird.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B7-Muster: Statistikbehauptungen entfernt – ''ist der Standard'' und
+    ''Die meisten Kunden fahren am besten'' sind zu Vertragsbezugen umformuliert (haeufig
+    gewaehlte Form; was sie deckt, entscheidet die Vertragsklausel, Blick in den Vertrag).
+    Text geaendert und gelesen. Befund geschlossen.'
+- slug: 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause
+  befund_ursprung_slug: 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause
+  befund_id: 91894b9b1535765acdca
+  befund_fassung: 5a5bc0a2f76b725e6670a6cb70c54ba0d0797b5a7782cd114c9d698236dd730e
+  geprueft_fassung: 84456690ec3ee1fab5f30a46aca7e9aa8bd486fc183b615ddd40a7e507c7b970
+  typ: luecke
+  beanstandung: Der Artikel versäumt es, den gesetzlichen Regulierungsrahmen (z. B.
+    Entschädigung bei Wechselproblemen) zu nennen, obwohl die Fachseite der Aufsichtsbehörde
+    als Beleg angeführt wird.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/TK/NeueKundenrechte/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B6-Muster (Regulierungsrahmen ergaenzt): Neuer Abschnitt ''Deine Rechte
+    beim Anbieterwechsel'' mit den belegten TKG-Regeln – Ausfallentschaedigung 10
+    EUR/Arbeitstag oder 20 % Monatsentgelt (das Hoechstere) bei mehr als einem Arbeitstag
+    Ausfall, Erstlaufzeit max. 24 Monate danach Kuendigung 1 Monat, Sonderkündigungsrecht
+    bei Preiserhoehung, Bundesnetzagentur als Beschwerdestelle. Quelle: BNetzA ''Neue
+    Kundenrechte''. Text geaendert und gelesen. Befund geschlossen.'
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: 799c93c89a10fc3cf267
+  befund_fassung: 642b9c10402cf78f89248e84ec2316b63ac7518839287516788f1425cdda3ba8
+  geprueft_fassung: 52821582e027e38eed37941cf4b8512c81b75751f59341e569118264d8e42a55
+  typ: luecke
+  beanstandung: Das Sonderkündigungsrecht bei Preiserhöhungen im Winter wird genannt,
+    ohne regulatorische Grundlage zu nennen.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B6-Muster: Regulatorische Grundlage benannt – der Abschnitt zur Preiserhoehung
+    im Winter nennt jetzt das Sonderkuendigungsrecht nach 41 Abs. 3 EnWG neben dem
+    bereits verlinkten Bundesnetzagentur-Leitfaden. Text geaendert und gelesen. Befund
+    geschlossen.'
+  vorgaenger_geprueft_fassung: 512f3bcfccfa8fe39f770de51e9d6c2aa53b28b01d6d5c9d1061921c430f670a
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: e1e40e9bbbdd109df86e
+  befund_fassung: ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c
+  geprueft_fassung: 51043b2daa94065267408415f5d27723f6812224db0bca8d19a2e78df903f1b7
+  typ: luecke
+  beanstandung: Es wird angegeben, dass bei einer Preisänderung in der Regel ein Sonderkündigungsrecht
+    besteht, ohne dafür eine Quelle zu nennen.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B6-Muster: Rechtsgrundlage ergaenzt – das Sonderkuendigungsrecht bei
+    Preisaenderungen ist jetzt als 41 Abs. 3 EnWG benannt (neben dem bestehenden Bundesnetzagentur-Hinweis
+    und der Beibehaltung der Einzelfall-Klausel zu Steuer-/Umlagenbestandteilen).
+    Text geaendert und gelesen. Befund geschlossen.'
+  vorgaenger_geprueft_fassung: 6ccb55de94355f3861008f986306063bbdc6475374adc0f41aa5a18b5d1dbac4
+  folgeentscheidung: true
+- slug: 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss
+  befund_ursprung_slug: 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss
+  befund_id: 8436b91bdb63a6316979
+  befund_fassung: 8d0a099111e8e14212beb907c24e3247a004c4b9986ac0c91d4b12af84198bef
+  geprueft_fassung: 4555e2cbdf77d552307099d4f41847140d7f0adbc723c2ad999b13ddefb8a5a9
+  typ: praezision
+  beanstandung: Preisgarantie über mindestens 12 Monate; ohne Garantie darf der Anbieter
+    bald erhöhen, oft um bis zu 10 %.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/TK/NeueKundenrechte/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B7-Muster: Unbelegte Zahlen entfernt – ''mindestens 12 Monate'' und
+    ''oft um bis zu 10 %'' sind gestrichen; die Garantiedauer ist jetzt ausdruecklich
+    Vertragssache, bei Preiserhoehung verweist der Text auf das Sonderkuendigungsrecht
+    (korrekt bereits im Text benannt). Zwei Stellen geaendert (Absatz + Fehlertabelle).
+    Text gelesen. Befund geschlossen.'
+- slug: 2026-11-22-strompreis-2026-herbst-check-fuer-deine-stromkosten
+  befund_ursprung_slug: 2026-11-09-strompreis-2026-herbst-check-fuer-deine-stromkosten
+  befund_id: ad7c0a90ef52ff35130e
+  befund_fassung: b8ec531212d9b54052333dd21c50eea192d37c44aab683b3072afae3b6330f4f
+  geprueft_fassung: 310fd4face2f2e85811f2f866b552d38755ce6b2abf8d5d06a2cbb5146d56de7
+  typ: luecke
+  beanstandung: Der Artikel behauptet, dass Preisgarantien vor Preissteigerungen schützen,
+    liefert jedoch keine Quelle für diese Aussage.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'Fachlich begruendet zurueckgewiesen (keine externe Statistik noetig):
+    Heutiger Text gelesen – die Aussage zur Preisgarantie ist als Vertragswirkung
+    formuliert und durchgaengig auf den Beschaffungsanteil eingegrenzt (Abschnitt
+    Modellrechnung: ''Meist gilt sie nur fuer den reinen Energiepreis''; Fazit: ''fixiert
+    den Beschaffungsanteil ... nicht vor geaenderten Steuern oder staatlichen Umlagen'').
+    Das ist die Definition einer Preisgarantie, keine unbelegte Wirkungsbehauptung.
+    Formulierung belassen, Befund geschlossen.'

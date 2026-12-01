@@ -323,6 +323,8 @@ def hole_feed(url: str) -> list[dict]:
                 "datum": (getattr(e, "published", "")
                           or getattr(e, "updated", "")),
                 "audio_url": audio,
+                "dauer_sekunden": _dauer_in_sekunden(
+                    e.get("itunes_duration")),
             })
     except Exception:  # noqa: BLE001 – Fallback ohne feedparser
         eintraege = mini_feed_parser(text)
@@ -403,11 +405,38 @@ def hole_pdf(wert: str, max_seiten: int = 40) -> str:
 
 
 # ---------------------------------------------------------------- Audio (Gratis-Whisper auf Groq, opt-in)
-def transkribiere_audio(url: str, max_mb: int = 24) -> tuple[str | None, str]:
+def _dauer_in_sekunden(wert) -> float | None:
+    """itunes:duration ("1:02:03", "45:30", "2700") → Sekunden oder None."""
+    roh = str(wert or "").strip()
+    if not roh:
+        return None
+    teile = roh.split(":")
+    if not teile or len(teile) > 3:
+        return None
+    try:
+        zahlen = [int(t.strip()) for t in teile]
+    except ValueError:
+        return None
+    if any(z < 0 for z in zahlen):
+        return None
+    sek = 0
+    for z in zahlen:
+        sek = sek * 60 + z
+    return float(sek) if sek > 0 else None
+
+
+def transkribiere_audio(url: str, max_mb: int = 24,
+                        dauer_sekunden: float | None = None
+                        ) -> tuple[str | None, str]:
     """Podcast-Audio → Text via Groq Whisper (Gratis-Tier, opt-in).
 
     Grenzen des Gratis-Tiers: 25 MB pro Datei – größere Episoden werden
-    sauber übersprungen (Shownotes bleiben die Basis der Karte).
+    sauber übersprungen (Shownotes bleiben die Basis der Karte). Seit
+    14.12.2026 gilt zusätzlich ein Audio-Kontingent (30 Min/Std ·
+    2 Std/Tag, siehe scripts/ki_kontingent.py): Episoden darüber werden
+    abgelehnt, bevor der Anbieter mit 429 antwortet. ``dauer_sekunden``
+    (z. B. itunes:duration aus dem Feed) macht die Prüfung exakt; ohne
+    Angabe schätzt der Client konservativ.
     """
     if not llm_client.available("groq"):
         return None, "kein GROQ_API_KEY"
@@ -418,6 +447,7 @@ def transkribiere_audio(url: str, max_mb: int = 24) -> tuple[str | None, str]:
         text = llm_client.transcribe_audio(
             daten, model="whisper-large-v3-turbo", filename="episode.mp3",
             mime_type="audio/mpeg", timeout=300, attempts=2,
+            dauer_sekunden=dauer_sekunden,
         )
         if not text:
             return None, "whisper ohne Antwort"

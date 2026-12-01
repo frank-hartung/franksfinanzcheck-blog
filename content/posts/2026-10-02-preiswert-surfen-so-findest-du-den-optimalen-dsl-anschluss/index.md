@@ -114,7 +114,7 @@ Nicht jeder Tarif mit viel Tempo ist günstig. Preiswert heißt hier zweierlei. 
 
 Für 50 Mbps zahlst du heute meist **ca. 20–40 €** im Monat; das ist ein Beispielwert. Der Preis hängt vom Anbieter und von der Bindung ab.
 
-Achte auf eine Preisgarantie über mindestens 12 Monate; das ist ein Modellwert. Ohne Garantie darf der Anbieter bald erhöhen, oft um bis zu 10 %.
+Achte auf eine Preisgarantie – wie lange sie gelten muss, ist Vertragssache. Ohne Garantie kann der Anbieter den Preis im vereinbarten Rahmen ändern; bei einer Erhöhung hast du ein Sonderkündigungsrecht (siehe unten).
 
 Prüfe zudem, ob ein Limit für Daten gilt. Ein Tarif ohne Limit ist bequem, kostet aber häufig mehr.
 
@@ -179,7 +179,7 @@ Bleibt der Anschluss auch per Kabel langsam, miss das Tempo an mehreren Tagen. L
 | Mehrere Router gleichzeitig mieten | Doppelte Mietkosten | Nutze den vorhandenen Router, wenn er kompatibel ist |
 | Nur auf Werbe‑Speed achten | Grundpreis bleibt hoch | Vergleiche Grundpreise, nicht nur Max‑Speed |
 | Ignorieren von Anschlussgebühren | Einmalige Kosten erhöhen die Gesamtsumme | Addiere einmalige Kosten zur Jahresrechnung |
-| Keine Preisgarantie | Unerwartete Preissteigerungen | Wähle Tarife mit mindestens 12 Monaten Preisgarantie |
+| Keine Preisgarantie | Unerwartete Preissteigerungen | Wähle Tarife mit Preisgarantie (Laufzeit ist Vertragssache) |
 
 **Faustregel:** Ein DSL‑Tarif ist erst dann preiswert, wenn dein Jahresgesamtpreis nicht mehr als 1 % deines Haushaltsnettoeinkommens beträgt.
 
