@@ -1,52 +1,42 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T23:06:26Z",
+  "generated_at": "2026-12-01T00:38:29Z",
   "modus": "kandidaten",
-  "commit": "ac72b309fbb14ad635494a8a5a9634a390ef940c",
+  "commit": "91e8f8ec9c343f25b20b12056775528618332a5b",
   "kapazitaet": {
-    "stichtag": "2026-11-30",
-    "basis": "2026-11-30",
+    "stichtag": "2026-12-01",
+    "basis": "2026-12-01",
     "projiziert": false,
     "artikel": 157,
-    "faellig": 11,
-    "ueberfaellig": 1,
-    "ueberfaellig_max_tage": 1,
+    "faellig": 14,
+    "ueberfaellig": 0,
+    "ueberfaellig_max_tage": 0,
     "naechste_frist": {
-      "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
-      "frist": "2026-12-01",
+      "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
+      "frist": "2026-12-02",
       "restlaufzeit": 1
     },
-    "budget": 10,
+    "budget": 14,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 10.0,
+    "kapazitaet_je_tag": 14.0,
     "bedarf_je_tag": 3.756,
     "bedarf_je_woche": 26.3,
-    "deckung_prozent": 266.3,
+    "deckung_prozent": 372.8,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
-    "abbau_tage": 1,
-    "verletzungen_alt": 1,
+    "abbau_tage": 0,
+    "verletzungen_alt": 0,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
-    "verletzungen": [
-      {
-        "slug": "2026-09-17-versicherung-update-was-sich-jetzt-fuer-dich-aendert",
-        "titel": "Versicherungsbeiträge steigen: Sonderkündigung prüfen",
-        "frist": "2026-11-29",
-        "tag": "2026-11-30",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      }
-    ],
+    "verletzungen": [],
     "offen_im_horizont": 157,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-03-30",
+      "bis": "2027-03-31",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -54,13 +44,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 1
+      "rueckstand_verletzungen": 0
     },
-    "sockel": 10,
-    "empfohlenes_budget": 10,
+    "sockel": 11,
+    "empfohlenes_budget": 14,
     "empfehlung_erreicht": true,
     "hartes_limit": 21,
-    "spitze_geprueft": 55
+    "spitze_geprueft": 54
   },
   "ursachen": [
     {
@@ -145,6 +135,31 @@
       "anzahl": 6
     },
     {
+      "check": "F1-faktenfrische",
+      "dimension": "faktenalter",
+      "wirkung": "blockiert",
+      "entscheidung": "auto",
+      "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
+      "artikel": [
+        "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
+        "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+        "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
+        "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen"
+      ],
+      "anzahl": 4
+    },
+    {
+      "check": "RD1-duplikate",
+      "dimension": "redundanz",
+      "wirkung": "blockiert",
+      "entscheidung": "auto",
+      "quelle": "scripts/duplikat_guard.py D1–D6 (via publish_gate.duplicate_failures)",
+      "artikel": [
+        "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich"
+      ],
+      "anzahl": 1
+    },
+    {
       "check": "T1-zeichenlaenge",
       "dimension": "technik",
       "wirkung": "blockiert",
@@ -168,16 +183,16 @@
     }
   ],
   "befundlage": {
-    "offen": 337,
-    "seiten": 96,
+    "offen": 334,
+    "seiten": 95,
     "live_befunde": 185,
     "live_seiten": 55,
     "ueberholt": 274,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 31,
+    "aeltester_tage": 32,
     "frist_tage": 14,
-    "ueber_frist": 173,
+    "ueber_frist": 188,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 2,
       "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas": 3,
@@ -281,6 +296,12 @@
       "siegel_drift": "unverändert",
       "checks": [
         {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
+        {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
@@ -349,6 +370,12 @@
       "siegel_drift": "unverändert",
       "checks": [
         {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
+        {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
@@ -358,12 +385,12 @@
     },
     "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": {
       "sha256": "5372ac6cb7eccd4807f13afeed3eba6a913b369e4492a7f2712924a965a01728",
-      "urteil": "freigabe-reif",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -372,7 +399,14 @@
       },
       "naechste_pruefung": "2026-12-01",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+        }
+      ]
     },
     "2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel": {
       "sha256": "f21b7e8ea74798a6218da2cc8b9106ad70adc5e351060e6c5dd1d1ee7387d43a",
@@ -686,12 +720,12 @@
     },
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": {
       "sha256": "e7725a8d83c8d1629c9b03a779da12d180f1f550597907dbd2185395b322996e",
-      "urteil": "freigabe-reif",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -700,7 +734,14 @@
       },
       "naechste_pruefung": "2026-12-01",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+        }
+      ]
     },
     "2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet": {
       "sha256": "b6cd34efcbc9f5ee8bb7604086dc1ce2ee2fc8f78b389052db56fd4fe8d64f8b",
@@ -791,7 +832,7 @@
         "quellen": "bestanden",
         "faktenalter": "blockiert",
         "affiliate": "bestanden",
-        "redundanz": "bestanden",
+        "redundanz": "blockiert",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
@@ -804,6 +845,12 @@
           "dimension": "faktenalter",
           "wirkung": "blockiert",
           "detail": "3ad12cdcf94bd8459bd8 (luecke): Bei der Erläuterung von Vermittlungsportalen fehlt die Einordnung als 'Kreditdienstleistungsinstitute', die die Bundesbank als spezifischen Aspekt der Finanzaufsicht führt."
+        },
+        {
+          "check": "RD1-duplikate",
+          "dimension": "redundanz",
+          "wirkung": "blockiert",
+          "detail": "D3-X: Absatz wortgleich in 2 Artikeln (content/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/index.md ≈ content/posts/2026-11-30-notgroschen-hoehe-wie-viel-pu; D4-X: Fast-Duplikat über Artikel (Ratio 1.00, content/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/index.md ≈ content/posts/2026-11-30-notgroschen-hoehe-wie-"
         },
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -1217,7 +1264,7 @@
       ]
     },
     "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug": {
-      "sha256": "54213cb523fdd707140c9768950f34e96005cebaa2edae32198481c402a2cbc6",
+      "sha256": "cc58fd2952a74147d6f7372198f449b8639c64aeebd0b12b5cf0bd5d425506c0",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1231,7 +1278,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1278,7 +1325,7 @@
       "checks": []
     },
     "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": {
-      "sha256": "ee3398b1d684be99843c1576a43a3b1002468fa0613e7a033184267ca3411207",
+      "sha256": "ae794a02efbc20279aabba62df7e63f4c1eb5deac08a77a8f65f4efd35d237a3",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1292,7 +1339,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1456,7 +1503,7 @@
       "checks": []
     },
     "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss": {
-      "sha256": "793549ed421deaa73cb1869150523b86b1cb705e83355345080a9ee3dd67ee60",
+      "sha256": "6c66230d8c8267e452392f6141777fe60e7495ff56c79b8a47a3cf98f3f73fd1",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1470,7 +1517,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1617,7 +1664,7 @@
       "checks": []
     },
     "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": {
-      "sha256": "14a9bad59f0ba5bd104c126d4093a94c5d5ba13ab1fb9c0b3704af1e2b0e6e0c",
+      "sha256": "8a857540b3083ed0a41ddf0850d9b23fa4076a16b3a7697f6e5137ab9adf73bd",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1631,7 +1678,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-31",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1760,7 +1807,7 @@
       "checks": []
     },
     "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt": {
-      "sha256": "bf8c32f960b97b9288e8adc51c8b573756a7ebc7ecf5d07d3e59a37a3434e501",
+      "sha256": "ca2ba0acb2c95a43177e3c11c0760c5a974aceba9710c2c3c6b018b6a6f7fcf0",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1774,7 +1821,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1984,7 +2031,7 @@
       ]
     },
     "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen": {
-      "sha256": "dab593cf52428146fb3111d16b173403aed51532057dcdf1f1f79868243c70e9",
+      "sha256": "0b3241aa390c4b5fc6817bcbf3cf0a2aad68167494ac8a2a2c153def978cb4e4",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1998,7 +2045,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-11",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2106,7 +2153,7 @@
       "checks": []
     },
     "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": {
-      "sha256": "3397003b677f9bd8a902548550c2696920e4e4c4dc4c3a37c92a74f657fbe2f6",
+      "sha256": "c3c714f4d4d584e8790580bd63d6e8c3aa9c2a1f656ea555b5156796f02149d1",
       "urteil": "warnung",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2120,13 +2167,13 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-16",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
           "wirkung": "warnung",
-          "detail": "Zeichenlänge ueber-optimum (18150 Zeichen, Optimum 12.000–18.000)"
+          "detail": "Zeichenlänge ueber-optimum (18151 Zeichen, Optimum 12.000–18.000)"
         }
       ]
     },
@@ -2347,6 +2394,24 @@
       },
       "naechste_pruefung": "2026-12-24",
       "siegel_drift": "unverändert",
+      "checks": []
+    },
+    "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": {
+      "sha256": "a072e0a1e8781ee7785d6f305daacff663532deb494bb3de9c872071b0cc3f67",
+      "urteil": "freigabe-reif",
+      "risikoklasse": "standard",
+      "dimensionen": {
+        "technik": "bestanden",
+        "quellen": "bestanden",
+        "faktenalter": "bestanden",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "nicht erforderlich",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2026-12-27",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     }
   }
