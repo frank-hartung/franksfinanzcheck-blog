@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T20:24:33Z",
+  "generated_at": "2026-12-01T22:17:51Z",
   "modus": "kandidaten",
-  "commit": "7855b692d602c9e933b0b252ffaa99a6d7dd4ae4",
+  "commit": "61251fbd0567bfa02f78888211974314b91052cc",
   "kapazitaet": {
     "stichtag": "2026-12-01",
     "basis": "2026-12-01",
@@ -632,7 +632,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-04",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1308,7 +1308,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-02",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1517,7 +1517,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-03",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1542,7 +1542,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
