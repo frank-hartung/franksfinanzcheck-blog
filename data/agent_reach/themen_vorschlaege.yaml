@@ -9,6 +9,48 @@
 # ============================================================
 version: 1
 vorschlaege:
+- titel: 'Treue kostet Geld-Stromanbieter wechseln: kostenlos, ohne Stromausfall, in 24 Stunden | wissomat'
+  url: https://www.youtube.com/watch?v=-jttCj3AalA
+  quelle: YouTube
+  erfasst: '2026-12-01T08:14:41'
+  brief: 2026-11-30-internet-recherche.json
+  status: offen
+  notiz: Automatisch erfasst aus 2026-11-30-internet-recherche.json – Quellenprüfung erforderlich.
+- titel: 'Inflation: Importpreise steigen so stark wie seit fast vier Jahren nicht mehr'
+  url: https://www.spiegel.de/wirtschaft/importpreise-steigen-so-stark-wie-seit-fast-vier-jahren-nicht-mehr-a-1b9661f3-c6d3-4597-880e-2553ade1f2ec#ref=rss
+  quelle: DER SPIEGEL – Wirtschaft
+  erfasst: '2026-12-01T08:14:41'
+  brief: 2026-11-30-internet-recherche.json
+  status: offen
+  notiz: Automatisch erfasst aus 2026-11-30-internet-recherche.json – Quellenprüfung erforderlich.
+- titel: Inflation in Deutschland schwächt sich weiter ab
+  url: https://www.spiegel.de/wirtschaft/statistisches-bundesamt-inflationsrate-sinkt-im-november-dank-tankrabatt-auf-2-6-prozent-a-3a828485-5924-442a-8b8d-e64b0eacd49b#ref=rss
+  quelle: DER SPIEGEL – Wirtschaft
+  erfasst: '2026-12-01T08:14:41'
+  brief: 2026-11-30-internet-recherche.json
+  status: offen
+  notiz: Automatisch erfasst aus 2026-11-30-internet-recherche.json – Quellenprüfung erforderlich.
+- titel: 'Berlin: Koalition verhandelt weiter über Details bei Ökostrom und Netzpaket'
+  url: https://www.spiegel.de/wirtschaft/berlin-koalition-verhandelt-weiter-ueber-details-bei-oekostrom-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0#ref=rss
+  quelle: DER SPIEGEL – Wirtschaft
+  erfasst: '2026-12-01T08:14:41'
+  brief: 2026-11-30-internet-recherche.json
+  status: offen
+  notiz: Automatisch erfasst aus 2026-11-30-internet-recherche.json – Quellenprüfung erforderlich.
+- titel: Was beim Wechsel der Kfz-Versicherung zu beachten ist
+  url: https://www.tagesschau.de/wirtschaft/verbraucher/auto-kfz-versicherung-wechsel-100.html
+  quelle: Tagesschau Wirtschaft (RSS)
+  erfasst: '2026-11-30T17:05:51'
+  brief: ''
+  status: offen
+  notiz: RSS-Trigger des Schaltwerks – Quellenprüfung erforderlich.
+- titel: Deutsche Inflationsrate sinkt im November auf 2,6 Prozent
+  url: https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html
+  quelle: Tagesschau Wirtschaft (RSS)
+  erfasst: '2026-11-30T17:05:51'
+  brief: ''
+  status: offen
+  notiz: RSS-Trigger des Schaltwerks – Quellenprüfung erforderlich.
 - titel: Einigung im Tarifstreit der Metall- und Elektroindustrie
   url: https://www.tagesschau.de/wirtschaft/tarifabschluss-metall-elektroindustrie-100.html
   quelle: Tagesschau Wirtschaft (RSS)
@@ -422,4 +464,4 @@ vorschlaege:
   brief: 2026-09-28-internet-recherche.json
   status: offen
   notiz: Automatisch erfasst aus 2026-09-28-internet-recherche.json – Quellenprüfung erforderlich.
-zuletzt_ergaenzt: '2026-11-27T01:31:30'
+zuletzt_ergaenzt: '2026-12-01T08:14:41'

@@ -44,6 +44,8 @@ affiliate_exempt: true
 affiliate_exempt_reason: "Eine Fensterdichtung wird nach Zustand und Passform ausgewählt, nicht nach Stromanbieter."
 ---
 
+
+
 Spürst du am geschlossenen Fenster einen Luftzug, suche erst die undichte Stelle. Nicht jede Fuge lässt sich sinnvoll mit demselben Dichtband schließen.
 
 Die Dichtungen sind spröde oder fehlen ganz.  

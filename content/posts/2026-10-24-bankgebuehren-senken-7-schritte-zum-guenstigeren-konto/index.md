@@ -142,8 +142,7 @@ Stell dein Konto also auf den elektronischen Versand um. Das spart Geld und Papi
 **Annahmen** – Jahresnettoeinkommen: 30.000 €
 - Aktuelle Bankgebühren: 96 € Kontoführung + 120 € Kreditkarte + 30 € Ausland = 246 €
 
-**Formel**  
-**Ersparnis = Aktuelle Gebühren – Reduzierte Kosten**
+**Formel** **Ersparnis = Aktuelle Gebühren – Reduzierte Kosten**
 
 **Rechenweg**  
 Du zahlst künftig 1.500 € im Monat auf dein Konto ein. Damit entfällt bei vielen Anbietern die Kontoführungsgebühr. Die Grenze für ein Gratis-Konto erreichst du sicher.

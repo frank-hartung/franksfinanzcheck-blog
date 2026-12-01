@@ -51,6 +51,8 @@ faktencheck: 2026-11-23
 
 
 
+
+
 Finanzieller Puffer im Check: Wie lange könntest du deine laufenden Kosten ohne Gehalt bezahlen? Als Rechenbeispiel betrachten wir eine Rücklage für drei bis sechs Monate. Das ist ein Vergleichsrahmen, keine Vorgabe für jeden Haushalt.
 
  Bei 1.500 € Fixkosten sind das 4.500 € bis 9.000 €; das ist ein Modellwert. Das ist viel Geld, aber kein Fantasiewert.
@@ -294,6 +296,8 @@ Nein. Ein ETF schwankt. Für Vermögensaufbau ist das okay, für den Notfall nic
 Inflation frisst Kaufkraft. Deshalb solltest du die Zielsumme regelmäßig prüfen. Trotzdem bleibt ein Tagesgeldkonto meist der beste Platz, weil Verfügbarkeit hier wichtiger ist als Maximalrendite.
 
 ## Weiterrechnen und vertiefen
+
+**Weiterlesen:** [Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?](../../posts/2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt/)
 
 - **Rechner:** [Notgroschen-Rechner: Zielbetrag, Dauer und drei Stufen](../../werkzeuge/notgroschen-rechner/)
 

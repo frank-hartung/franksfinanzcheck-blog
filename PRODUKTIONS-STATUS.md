@@ -1,20 +1,18 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-11-30 01:52 UTC  
-**Stufe:** WARTEND  
-**Befund:** Publikationstag, bisher 0 Artikel – Fallback-Slots (14:10 / 17:40 UTC) laufen noch. Kein Alarm. – Bestand: 1 förderfähig in der Re-Queue, 6 von Gates gehalten (ältester 14 Tage: faktenfrische: 30d4af7eef58e74bd3b6 (luecke): 20 % des Einkommens für Sparen/Vorsorge; 676ef4593c35f53c18f1 (luecke): Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf; 7fe…)
+**Stand:** 2026-12-01 09:20 UTC  
+**Stufe:** P2  
+**Befund:** Am letzten Publikationstag (2026-11-30) nur 1/2 Artikel – unter Mindestziel. – Bestand: 9 von Gates gehalten (ältester 15 Tage: faktenfrische: 7e668458569543e65dc1 (luecke): In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und Kunde gesetzlich geschützt; das ist ein Modellwert.; 881c9d419586…)
 
 | Kennzahl | Wert |
 |---|---|
-| Heute | 2026-11-30 (Montag) |
-| Publikationstag heute | ja |
-| Artikel letzter Publikationstag (2026-11-30) | 0 |
-| Letzter Artikel überhaupt | 2026-11-23 (7 Tage her) |
-| Live-Artikel gesamt | 92 |
-| Förderfähig in der Re-Queue | 1 |
-| Von Gates gehalten (braucht Korrektur) | 6 |
+| Heute | 2026-12-01 (Dienstag) |
+| Publikationstag heute | nein |
+| Artikel letzter Publikationstag (2026-11-30) | 1 |
+| Letzter Artikel überhaupt | 2026-11-30 (1 Tage her) |
+| Live-Artikel gesamt | 93 |
+| Förderfähig in der Re-Queue | 0 |
+| Von Gates gehalten (braucht Korrektur) | 9 |
 | Mindestziel/Tag | 2 |
 
 _Wird bei jedem Lauf aktualisiert (auch bei Leerlauf) – diese Datei kann nicht einfrieren._
-
-**Zusatzbefund:** Die Content-Engine hat heute gar keinen Lauf abgeschlossen.

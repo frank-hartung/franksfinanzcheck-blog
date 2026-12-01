@@ -59,9 +59,15 @@ def expected_day(today):
     return cg.letzter_publikationstag(today)
 
 
+# Eigene Kennung fuer alle Live-Abfragen: Die WAF kennt diese Kennung
+# (Allow-Regel fuer /sitemap.xml), und die Sitemap-Abfrage muss sie
+# mitfuehren – sonst faengt die Regel anonyme Python-Urllib-Abrufe ab (#1279).
+UA_KENNUNG = 'FFC-Publication-Watch/1.0'
+
+
 def public_article(slug, opener=urllib.request.urlopen):
     url = f'{BASE}/posts/{slug}/'
-    req = urllib.request.Request(url, headers={'User-Agent': 'FFC-Publication-Watch/1.0', 'Cache-Control': 'no-cache'})
+    req = urllib.request.Request(url, headers={'User-Agent': UA_KENNUNG, 'Cache-Control': 'no-cache'})
     with opener(req, timeout=30) as response:
         html = response.read().decode('utf-8')
         # Reject redirects to home/error pages and soft 404s.
@@ -196,7 +202,7 @@ def check(day, online=False, posts_dir=None):
     delivered, errors = [], []
     if online:
         try:
-            req = urllib.request.Request(BASE + '/sitemap.xml', headers={'Cache-Control': 'no-cache'})
+            req = urllib.request.Request(BASE + '/sitemap.xml', headers={'User-Agent': UA_KENNUNG, 'Cache-Control': 'no-cache'})
             with urllib.request.urlopen(req, timeout=30) as response:
                 roh_sitemap = response.read(ET.MAX_XML_BYTES + 1)
             root = ET.fromstring(roh_sitemap)

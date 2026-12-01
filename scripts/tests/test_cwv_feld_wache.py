@@ -185,6 +185,27 @@ class LaufTests(unittest.TestCase):
         self.assertIn("Nächster Schritt", out,
                       "die Klasse ohne Handlung lässt den Menschen raten")
 
+    def test_keine_felddaten_klasse_steht_in_der_annotation(self):
+        """Hauptpfad: alle Antworten da, CrUX leer (KEINE_FELDDATEN).
+
+        Befund 01.12.2026 (#1152): Der Wochenlauf meldete Exit 2 ohne
+        Klasse, obwohl `diagnostiziere()` KEINE_FELDDATEN bestimmt hatte –
+        die Emission lief nur im Leerfall (`not punkte`). Der Hauptpfad
+        muss dieselbe ::error::-Meldung mit Klasse und Handlung liefern.
+        """
+        with tempfile.TemporaryDirectory() as tmp:
+            datei = Path(tmp) / "antwort.json"
+            datei.write_text(json.dumps({"lighthouseResult": {"categories": {}}}),
+                             encoding="utf-8")
+            with patch.dict("os.environ", {"GITHUB_ACTIONS": "true"}):
+                code, out, _ = self._lauf("--fixture", str(datei), "--ziel", "/",
+                                          "--datum", "2026-12-01", "--json")
+        self.assertEqual(code, 2, out)
+        self.assertIn("::error::", out, "ohne ::error:: entsteht keine Annotation")
+        self.assertIn("KEINE_FELDDATEN", out, "die Klasse muss in der Meldung stehen")
+        self.assertIn("Nächster Schritt", out,
+                      "die Klasse ohne Handlung lässt den Menschen raten")
+
     def test_ohne_github_keine_annotationszeile(self):
         """Lokal soll die Ausgabe nicht nach CI aussehen."""
         umgebung = {k: v for k, v in os.environ.items() if k != "GITHUB_ACTIONS"}

@@ -9,12 +9,13 @@
   "ledger": "data/abhaengigkeits_schutz_belege.jsonl",
   "mindestversionen": {
     "npm:glob": {
-      "ab": "14.0.2",
+      "ab": "14.0.6",
       "ghsa": [
-        "GHSA-3g3m-2fjr-6pw4"
+        "GHSA-3g3m-2fjr-6pw4",
+        "GHSA-qxr8-q827-836c"
       ],
-      "seit": "2026-11-10",
-      "grund": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal"
+      "seit": "2026-12-01",
+      "grund": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`"
     },
     "npm:minimatch": {
       "ab": "11.0.1",
