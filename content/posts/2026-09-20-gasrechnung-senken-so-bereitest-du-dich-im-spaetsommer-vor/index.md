@@ -215,7 +215,7 @@ Die Verbraucherzentrale empfiehlt, Boni im ersten Vergleich zunächst auszublend
 
 ## Was tun bei einer angekündigten Preiserhöhung?
 
-Lies das Schreiben ganz durch. Laut Bundesnetzagentur muss eine Preisänderung klar angekündigt und begründet sein. Meist darfst du zum Zeitpunkt der Änderung Sonderkündigen.
+Lies das Schreiben ganz durch. Laut Bundesnetzagentur muss eine Preisänderung klar angekündigt und begründet sein. Meist darfst du zum Zeitpunkt der Änderung Sonderkündigen – gesetzlich geregelt ist das Sonderkündigungsrecht bei Preiserhöhungen in § 41 Abs. 3 EnWG (Energiewirtschaftsgesetz).
 
 Kündige in diesem Fall selbst, und zwar rechtzeitig. Verlass dich nicht auf den neuen Anbieter, wenn die Frist knapp ist. Heb Schreiben und Kündigungsnachweis gut auf.
 

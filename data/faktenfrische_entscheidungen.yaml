@@ -7718,3 +7718,94 @@ entscheidungen:
     ''Die meisten Kunden fahren am besten'' sind zu Vertragsbezugen umformuliert (haeufig
     gewaehlte Form; was sie deckt, entscheidet die Vertragsklausel, Blick in den Vertrag).
     Text geaendert und gelesen. Befund geschlossen.'
+- slug: 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause
+  befund_ursprung_slug: 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause
+  befund_id: 91894b9b1535765acdca
+  befund_fassung: 5a5bc0a2f76b725e6670a6cb70c54ba0d0797b5a7782cd114c9d698236dd730e
+  geprueft_fassung: 84456690ec3ee1fab5f30a46aca7e9aa8bd486fc183b615ddd40a7e507c7b970
+  typ: luecke
+  beanstandung: Der Artikel versäumt es, den gesetzlichen Regulierungsrahmen (z. B.
+    Entschädigung bei Wechselproblemen) zu nennen, obwohl die Fachseite der Aufsichtsbehörde
+    als Beleg angeführt wird.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/TK/NeueKundenrechte/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B6-Muster (Regulierungsrahmen ergaenzt): Neuer Abschnitt ''Deine Rechte
+    beim Anbieterwechsel'' mit den belegten TKG-Regeln – Ausfallentschaedigung 10
+    EUR/Arbeitstag oder 20 % Monatsentgelt (das Hoechstere) bei mehr als einem Arbeitstag
+    Ausfall, Erstlaufzeit max. 24 Monate danach Kuendigung 1 Monat, Sonderkündigungsrecht
+    bei Preiserhoehung, Bundesnetzagentur als Beschwerdestelle. Quelle: BNetzA ''Neue
+    Kundenrechte''. Text geaendert und gelesen. Befund geschlossen.'
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: 799c93c89a10fc3cf267
+  befund_fassung: 642b9c10402cf78f89248e84ec2316b63ac7518839287516788f1425cdda3ba8
+  geprueft_fassung: 52821582e027e38eed37941cf4b8512c81b75751f59341e569118264d8e42a55
+  typ: luecke
+  beanstandung: Das Sonderkündigungsrecht bei Preiserhöhungen im Winter wird genannt,
+    ohne regulatorische Grundlage zu nennen.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B6-Muster: Regulatorische Grundlage benannt – der Abschnitt zur Preiserhoehung
+    im Winter nennt jetzt das Sonderkuendigungsrecht nach 41 Abs. 3 EnWG neben dem
+    bereits verlinkten Bundesnetzagentur-Leitfaden. Text geaendert und gelesen. Befund
+    geschlossen.'
+  vorgaenger_geprueft_fassung: 512f3bcfccfa8fe39f770de51e9d6c2aa53b28b01d6d5c9d1061921c430f670a
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: e1e40e9bbbdd109df86e
+  befund_fassung: ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c
+  geprueft_fassung: 51043b2daa94065267408415f5d27723f6812224db0bca8d19a2e78df903f1b7
+  typ: luecke
+  beanstandung: Es wird angegeben, dass bei einer Preisänderung in der Regel ein Sonderkündigungsrecht
+    besteht, ohne dafür eine Quelle zu nennen.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B6-Muster: Rechtsgrundlage ergaenzt – das Sonderkuendigungsrecht bei
+    Preisaenderungen ist jetzt als 41 Abs. 3 EnWG benannt (neben dem bestehenden Bundesnetzagentur-Hinweis
+    und der Beibehaltung der Einzelfall-Klausel zu Steuer-/Umlagenbestandteilen).
+    Text geaendert und gelesen. Befund geschlossen.'
+  vorgaenger_geprueft_fassung: 6ccb55de94355f3861008f986306063bbdc6475374adc0f41aa5a18b5d1dbac4
+  folgeentscheidung: true
+- slug: 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss
+  befund_ursprung_slug: 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss
+  befund_id: 8436b91bdb63a6316979
+  befund_fassung: 8d0a099111e8e14212beb907c24e3247a004c4b9986ac0c91d4b12af84198bef
+  geprueft_fassung: 4555e2cbdf77d552307099d4f41847140d7f0adbc723c2ad999b13ddefb8a5a9
+  typ: praezision
+  beanstandung: Preisgarantie über mindestens 12 Monate; ohne Garantie darf der Anbieter
+    bald erhöhen, oft um bis zu 10 %.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/TK/NeueKundenrechte/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B7-Muster: Unbelegte Zahlen entfernt – ''mindestens 12 Monate'' und
+    ''oft um bis zu 10 %'' sind gestrichen; die Garantiedauer ist jetzt ausdruecklich
+    Vertragssache, bei Preiserhoehung verweist der Text auf das Sonderkuendigungsrecht
+    (korrekt bereits im Text benannt). Zwei Stellen geaendert (Absatz + Fehlertabelle).
+    Text gelesen. Befund geschlossen.'
+- slug: 2026-11-22-strompreis-2026-herbst-check-fuer-deine-stromkosten
+  befund_ursprung_slug: 2026-11-09-strompreis-2026-herbst-check-fuer-deine-stromkosten
+  befund_id: ad7c0a90ef52ff35130e
+  befund_fassung: b8ec531212d9b54052333dd21c50eea192d37c44aab683b3072afae3b6330f4f
+  geprueft_fassung: 310fd4face2f2e85811f2f866b552d38755ce6b2abf8d5d06a2cbb5146d56de7
+  typ: luecke
+  beanstandung: Der Artikel behauptet, dass Preisgarantien vor Preissteigerungen schützen,
+    liefert jedoch keine Quelle für diese Aussage.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'Fachlich begruendet zurueckgewiesen (keine externe Statistik noetig):
+    Heutiger Text gelesen – die Aussage zur Preisgarantie ist als Vertragswirkung
+    formuliert und durchgaengig auf den Beschaffungsanteil eingegrenzt (Abschnitt
+    Modellrechnung: ''Meist gilt sie nur fuer den reinen Energiepreis''; Fazit: ''fixiert
+    den Beschaffungsanteil ... nicht vor geaenderten Steuern oder staatlichen Umlagen'').
+    Das ist die Definition einer Preisgarantie, keine unbelegte Wirkungsbehauptung.
+    Formulierung belassen, Befund geschlossen.'
