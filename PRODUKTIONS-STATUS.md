@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-01 07:55 UTC  
+**Stand:** 2026-12-01 09:20 UTC  
 **Stufe:** P2  
-**Befund:** Am letzten Publikationstag (2026-11-30) nur 1/2 Artikel – unter Mindestziel. – Bestand: 9 von Gates gehalten (ältester 15 Tage: faktenfrische: 22e300c6973fedbbd737 (luecke): Keine Quelle für die Behauptung, dass nach 24 Monaten mit ein‑monatiger Frist gekündigt werden kann.; 44c5160c5216180ebd6a (luecke)…)
+**Befund:** Am letzten Publikationstag (2026-11-30) nur 1/2 Artikel – unter Mindestziel. – Bestand: 9 von Gates gehalten (ältester 15 Tage: faktenfrische: 7e668458569543e65dc1 (luecke): In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und Kunde gesetzlich geschützt; das ist ein Modellwert.; 881c9d419586…)
 
 | Kennzahl | Wert |
 |---|---|
