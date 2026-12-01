@@ -328,7 +328,11 @@ cluster:
         status: live
         rolle: "Auswahl: welche smarte Steuerung zum Haushalt passt"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-    entscheidung: "Acht Rollen, alle mit demselben Werkzeug (messen) auf unterschiedlichem Gegenstand: lange Laufzeiten, Bereitschaft, Warmwasser, Kaffeemaschine, Geschirrspüler, Waschmaschine, Automatik, Geräteauswahl der Steuerung. Keine Zusammenführung: Die Messmethode ist gleich, der Gegenstand und die Zahl am Ende sind es nicht."
+      - slug: "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo"
+        status: live
+        rolle: "Messung: Haushalts-Grundlast nachts am Zähler aufspüren"
+        status_massnahme: "neu 01.12.: Rolle vergeben (Livegang 30.11. durch Content-Bot)"
+    entscheidung: "Neun Rollen, alle mit demselben Werkzeug (messen) auf unterschiedlichem Gegenstand: lange Laufzeiten, Bereitschaft, Warmwasser, Kaffeemaschine, Geschirrspüler, Waschmaschine, Automatik, Geräteauswahl der Steuerung, Haushalts-Grundlast. Keine Zusammenführung: Die Messmethode ist gleich, der Gegenstand und die Zahl am Ende sind es nicht."
 
   # --- K9-tarif-und-vertrag (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K9-tarif-und-vertrag
