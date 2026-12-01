@@ -26,6 +26,12 @@ enableEmoji = true
 buildDrafts = false
 buildFuture = false
 buildExpired = false
+# Cloudflare erkennt die gezielte email_off-Ausnahme am adresslosen
+# Empfehlungslink nur, wenn diese HTML-Kommentare den Produktions-Minifier
+# überleben. Andere Adressen bleiben außerhalb der Ausnahme geschützt.
+[minify.tdewolff.html]
+  keepComments = true
+
 [pagination]
 pagerSize = 8
 # INDEX-HYGIENE 29.09.2026 (Befund: 237 nicht indexierte Seiten in der GSC).

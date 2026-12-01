@@ -210,6 +210,10 @@ def koerper(lage: dict, *, oeffnend: bool = False,
         "",
         "## Content-Engine: LIVE unter Mindestziel",
         "",
+        "> Dies ist die Messung bei Anlage des Issues. Den aktuellen Zustand "
+        "zeigen Titel und neueste Zustandskommentare; der ursprüngliche "
+        "Issue-Text wird nicht täglich überschrieben.",
+        "",
         f"- **Tag:** {lage['tag'].isoformat()} "
         f"({cg.DAYS_DE[lage['tag'].weekday()]})",
         f"- **LIVE:** {lage['n']} (Ziel ≥ {lage['ziel']})",
@@ -252,7 +256,7 @@ def koerper(lage: dict, *, oeffnend: bool = False,
         "Hintergrund: `CONTENT-ENGINE-KAPAZITAET-PREMIUM-2026-10-02.md` · "
         "`TAGESDEFIZIT-ENGINE-601-DAUERHEILUNG-PREMIUM-2026-10-05.md` · "
         "`WF-1F8C-608-DAUERHEILUNG-PREMIUM-2026-10-07.md` (Zustandskanal)\n")
-    return "".join(zeilen)
+    return "\n".join(zeilen)
 
 
 def kommentar(lage: dict) -> str:
@@ -377,7 +381,7 @@ def _diagnose() -> str:
                     f"{offen_entw} Entwürfe und {offen_live} Live-Artikel "
                     f"liegen in der YMYL-Prüfqueue. Diese Arbeit ist "
                     f"**nicht automatisierbar** – sie läuft über "
-                    f"„Redaktionelle YMYL-Prüfqueue“.\\n")
+                    f"„Redaktionelle YMYL-Prüfqueue“.\n")
     except Exception:  # noqa: BLE001
         pass
     return "".join(zeilen)
@@ -427,9 +431,12 @@ def _issue_liste(*args: str, gh=_gh) -> list[dict]:
     if r.returncode != 0:
         raise RuntimeError(f"gh issue list: {(r.stderr or r.stdout or '').strip()[:200]}")
     try:
-        return json.loads(r.stdout or "[]")
-    except json.JSONDecodeError:
-        return []
+        daten = json.loads(r.stdout)
+    except (json.JSONDecodeError, TypeError) as exc:
+        raise RuntimeError("gh issue list: ungültige JSON-Antwort") from exc
+    if not isinstance(daten, list) or any(not isinstance(e, dict) for e in daten):
+        raise RuntimeError("gh issue list: unerwartetes Antwortformat")
+    return daten
 
 
 def _offenes_issue(gh=_gh) -> dict | None:
