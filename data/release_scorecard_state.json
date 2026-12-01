@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T12:54:28Z",
+  "generated_at": "2026-12-01T13:56:25Z",
   "modus": "kandidaten",
-  "commit": "75cf78e2aa5b461bf988e985bf7b0af0259a8a3a",
+  "commit": "f125ec2953ce432b758fbb12a9ca083b7264c619",
   "kapazitaet": {
     "stichtag": "2026-12-01",
     "basis": "2026-12-01",
@@ -1914,7 +1914,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-03",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2393,7 +2393,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-24",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": {
