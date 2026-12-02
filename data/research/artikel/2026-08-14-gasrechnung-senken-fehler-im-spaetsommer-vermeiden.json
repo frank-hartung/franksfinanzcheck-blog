@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
   "titel": "Gasrechnung senken: Welche Fehler lassen sich vor",
-  "erzeugt": "2026-12-01 23:03 UTC",
+  "erzeugt": "2026-12-02 11:31 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "saisonal",
-    "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
-    "alter_tage": 30,
+    "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 31,
     "intervall": 30,
     "frist": "2026-12-01",
-    "restlaufzeit": 0
+    "restlaufzeit": -1
   },
   "geo": {
     "punkte": 6,
@@ -33,7 +33,7 @@
     "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)",
     "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
   ],
-  "fassung_sha256": "bc894be422e7886cef968be1cea237e66fbbc4733918a373dba2e992a2c8f97a",
-  "text_sha256": "9c287fa13663c71b431e6e443fb04090072f66e01b86dc84ea0e3ab9255cf1c3",
+  "fassung_sha256": "1c0907af78d9c00e2fd23efa4a88dcb86615e296a35680ccf76c592c196eba97",
+  "text_sha256": "14e28099c382b7ea69b57a5e8cf34d9c57dc6ef2ce377398bdaa410d6567e22e",
   "fachpruefung": "übersprungen (keine Fundstellen)"
 }

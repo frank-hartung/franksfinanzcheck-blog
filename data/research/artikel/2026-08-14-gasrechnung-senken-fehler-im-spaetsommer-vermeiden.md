@@ -1,11 +1,11 @@
 # Faktenfrische: Gasrechnung senken: Welche Fehler lassen sich vor
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-01 23:03 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 11:31 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** 30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
+- **Fälligkeit:** 31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Gasrechnung senken, Heizkosten senken, Gastarif wechseln, Heizung entlüften, Gasvergleich, Gaspreisgarantie, Gas spare, Heizkosten sparen, Strompreis, Gaspreis, Energie, Heizkosten
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
