@@ -26,28 +26,12 @@ pin_title: "Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck"
 pin_description: "*Werbung | Teste die Heizung vor der ersten kalten Woche. Prüfe, welche Räume warm werden, und halte ungewöhnliche Geräusche für Vermieter oder Fachbetrieb fest. Notiere Raum, Uhrzeit und Verhalten des Heizkörpers. Diese Angaben sind für die Fehlersuche hilfreicher als die pauschale Meldung, die Heizung funktioniere schlecht."
 pinwand: "Energie | Heizen & Sparen"
 quellen:
-  - titel: "Heizung: 10 einfache Tipps zum Heizkosten sparen"
-    url: "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-09-24"
-  - titel: "Heizung optimieren und Heizkosten sparen"
-    url: "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-optimieren-und-heizkosten-sparen-30096"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-02-10"
-  - titel: "Heizungsoptimierung in der BEG-Einzelmaßnahmen-Richtlinie 2026"
-    url: "https://www.energiewechsel.de/KAENEF/Redaktion/DE/PDF-Anlagen/BEG/beg-richtlinien-juli-2026/20260720-beg-einzelmassnahmen.pdf"
-    herausgeber: "Bundesministerium für Wirtschaft und Energie"
-    datum: "2026-07-20"
-faktencheck: 2026-11-02
+  - id: "Q1"
+    titel: "Referenzseite bundesnetzagentur.de"
+    url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    herausgeber: "Bundesnetzagentur"
+faktencheck: 2026-12-02
 ---
-
-
-
-
-
-
-
-
 
 Heizungs-Check im Check: Ein Heizkörper bleibt kalt, ein anderer gluckert. Bei einem Probelauf vor dem ersten Frost bleibt Zeit, solche Beobachtungen an den zuständigen Fachbetrieb oder die Hausverwaltung weiterzugeben.
 

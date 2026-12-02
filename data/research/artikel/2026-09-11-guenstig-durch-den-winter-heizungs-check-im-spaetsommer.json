@@ -1,16 +1,16 @@
 {
   "slug": "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer",
   "titel": "Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck",
-  "erzeugt": "2026-11-02 12:49 UTC",
+  "erzeugt": "2026-12-02 11:53 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "saisonal",
-    "grund": "35 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
-    "alter_tage": 35,
+    "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 30,
     "intervall": 30,
-    "frist": "2026-10-28",
-    "restlaufzeit": -5
+    "frist": "2026-12-02",
+    "restlaufzeit": 0
   },
   "geo": {
     "punkte": 5,
@@ -41,29 +41,76 @@
       "herausgeber": "Bundesnetzagentur",
       "rang": 1,
       "zitierbar": true
-    }
-  ],
-  "befunde": [
-    {
-      "typ": "luecke",
-      "text": "Der Ratgeber empfiehlt Tarifvergleiche und Mängelmeldungen, lässt aber den für den Energiemarkt relevanten Regulierungsrahmen für den Verbraucherschutz (Schlichtungsverfahren) unerwähnt.",
-      "beleg": ""
     },
     {
-      "typ": "luecke",
-      "text": "Es fehlt der Hinweis auf die behördliche Anlaufstelle für Anfragen und Beschwerden im Bereich Energie, die über die rein zivilrechtliche Meldung beim Vermieter hinausgeht.",
-      "beleg": ""
+      "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
+      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html",
+      "datum": "",
+      "quelle": "Bundesnetzagentur – Pressemitteilungen",
+      "kanal": "rss",
+      "auszug": "",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
+      "rang": 9,
+      "zitierbar": true
     },
     {
-      "typ": "praezision",
-      "text": "Die Markttransparenz und der Verbraucherschutz im Energiesektor werden durch das 'Verbraucher-Radar' der Bundesnetzagentur statistisch erfasst; dieser Kontext fehlt bei der Einordnung von Marktdaten.",
-      "beleg": ""
+      "titel": "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen",
+      "datum": "Thu, 29 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband prüft eine Sammelklage gegen die Münch Energie GmbH &amp;amp; Co. KG, die hinter der Marke grüüün steht. Das Unternehmen hat kurzfristig angekündigt, die Belieferung von Privatkund:innen zum 31. Oktober 2026 einzustellen. Dabei hatte grüüün zuvor mit einer Preisgarantie von zehn Jahren geworben. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen",
+      "url": "https://www.vzbv.de/pressemitteilungen/energie-grundversorgung-verbraucherzentrale-fuer-mehr-schutz-vor-hohen-preisen",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Sammelklage gegen Extraenergie erfolgreich",
+      "url": "https://www.vzbv.de/urteile/sammelklage-gegen-extraenergie-erfolgreich",
+      "datum": "Tue, 06 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Hamm hat der Sammelklage des Verbraucherzentrale Bundesverbands gegen die ExtraEnergie GmbH im Wesentlichen stattgegeben. Das Gericht bestätigt damit, dass mehrere Preiserhöhungen unzulässig waren, die ExtraEnergie 2022 vorgenommen hat.  &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
+      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
+      "datum": "",
+      "quelle": "Bundesnetzagentur – Pressemitteilungen",
+      "kanal": "rss",
+      "auszug": "",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
+      "rang": 9,
+      "zitierbar": false
     }
   ],
-  "fehler": [
-    "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)",
-    "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "9bf7efbf6eb1d4a2fa70aaa34f3caf1a938955b3986bd93ebdad278ca2f11d21",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
+  "befunde": [],
+  "fehler": [],
+  "fassung_sha256": "27dc647bdbb7587b17038806cea1779c13753c491faf72305ab5144bee5d825e",
+  "text_sha256": "fbf6c169c945bb55425f655b3d3466e8d84e905b4ae9a582d75a577800f066e9",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
 }
