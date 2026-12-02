@@ -1,26 +1,13 @@
 {
- "stand": "2026-11-30T17:27:33Z",
+ "stand": "2026-12-02T00:24:26Z",
  "modus": "fix · Bestand · +Pinterest-Plan",
- "dateien": 2,
- "gepruefte_dateien": 161,
- "woerter": 301488,
- "erkannte_befunde": 3,
- "befunde": 2,
+ "dateien": 0,
+ "gepruefte_dateien": 163,
+ "woerter": 304131,
+ "erkannte_befunde": 0,
+ "befunde": 0,
  "hart": 0,
- "gefixt": 1,
+ "gefixt": 0,
  "geparkt": [],
- "dateien_liste": [
-  {
-   "pfad": "content/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/index.md",
-   "erkannte_befunde": 2,
-   "befunde": 2,
-   "woerter": 3719
-  },
-  {
-   "pfad": "content/posts/2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl/index.md",
-   "erkannte_befunde": 1,
-   "befunde": 0,
-   "woerter": 859
-  }
- ]
+ "dateien_liste": []
 }

@@ -1,0 +1,1 @@
+{"ts": "2026-12-02T00:24:26Z", "module": "pinterest_pin_text_sync", "action": "apply", "input": {"posts": 152}, "output": {"changed": 1}, "status": "ok", "critical": false, "commit": null}
