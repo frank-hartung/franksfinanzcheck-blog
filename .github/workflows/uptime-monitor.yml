@@ -37,6 +37,9 @@ concurrency:
 permissions:
   issues: write
 
+env:
+  GH_REPO: ${{ github.repository }}
+
 jobs:
   check:
     runs-on: ubuntu-24.04
@@ -51,8 +54,13 @@ jobs:
             "https://franksfinanzcheck.de/posts/" \
             "https://franksfinanzcheck.de/pillar/"
           do
-            CODE=$(curl -s -o /tmp/page.html -w "%{http_code}" \
-              -A "UptimeMonitor/1.0" --max-time 25 "$url")
+            # Transportfehler sind Ausfälle, kein vorzeitiger Abbruch ohne Alarm.
+            if CODE=$(curl -sS -o /tmp/page.html -w "%{http_code}" \
+              -A "UptimeMonitor/1.0" --max-time 25 "$url"); then
+              :
+            else
+              CODE="Transportfehler"
+            fi
             if [ "$CODE" != "200" ]; then
               FAILED="$FAILED $url(HTTP $CODE)"
             elif ! grep -qi "FranksFinanzcheck" /tmp/page.html; then
@@ -72,7 +80,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh label create uptime --color "d93f0b" \
-            --description "Uptime-Monitor: Site-Ausfall" 2>/dev/null || true
+            --description "Uptime-Monitor: Site-Ausfall" --force
 
       - name: Issue öffnen / kommentieren bei Ausfall
         if: env.FAILED != ''
@@ -81,7 +89,7 @@ jobs:
         run: |
           TS=$(date -u '+%Y-%m-%d %H:%M UTC')
           EXISTING=$(gh issue list --state open --label uptime \
-            --json number --jq '.[0].number' 2>/dev/null || echo "")
+            --json number --jq '.[0].number')
           if [ -z "$EXISTING" ]; then
             BODY=$(printf '**%s** – folgende URLs antworten nicht korrekt:%s\n\nDer Monitor prueft alle 30 Minuten. Das Issue wird automatisch geschlossen, sobald die Site wieder erreichbar ist.' "$TS" "${FAILED}")
             gh issue create --title "Uptime-Alarm: Site nicht erreichbar" \
@@ -95,12 +103,12 @@ jobs:
           fi
 
       - name: Issue schließen bei Erfolg
-        if: env.FAILED == ''
+        if: success() && env.FAILED == ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           EXISTING=$(gh issue list --state open --label uptime \
-            --json number --jq '.[0].number' 2>/dev/null || echo "")
+            --json number --jq '.[0].number')
           if [ -n "$EXISTING" ]; then
             gh issue close "$EXISTING" \
               --comment "✅ **$(date -u '+%Y-%m-%d %H:%M UTC')** – Site wieder erreichbar. Monitor bestätigt: alle URLs antworten mit 200."

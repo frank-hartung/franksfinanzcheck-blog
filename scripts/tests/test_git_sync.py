@@ -330,6 +330,42 @@ class RaceUndKonfliktTests(GitSyncTestBase):
         ).stdout.strip()
         self.assertEqual(merge_count, "", "Historie muss linear bleiben (Rebase, kein Merge)")
 
+    def test_buildprotokolle_konflikt_entfernt_nur_laufartefakte(self):
+        """#1441: zwei alte Bots kollidieren; beide Root-Logs verschwinden."""
+        for repo, stand in ((self.bot_a, "A"), (self.bot_b, "B")):
+            for path in ("hugo-build.log", "indexhygiene.log"):
+                self._commit(repo, path, stand + "\n", stand + ": buildlog")
+            self._commit(repo, "docs/" + stand + ".md", stand + "\n", stand + ": docs")
+        self.assertEqual(self.run_sync(["--push-only"], repo=self.bot_a).returncode, 0)
+        res = self.run_sync(["--push-only"])
+        self.assertEqual(res.returncode, 0, res.stdout + res.stderr)
+        files = self.origin_files()
+        for path in ("hugo-build.log", "indexhygiene.log"):
+            self.assertNotIn(path, files)
+        self.assertIn("docs/A.md", files)
+        self.assertIn("docs/B.md", files)
+
+    def test_buildprotokoll_altbot_respektiert_entfernung(self):
+        """Ein vor der Bereinigung gestarteter Bot trifft auf die Löschung."""
+        for path in ("hugo-build.log", "indexhygiene.log"):
+            self._commit(self.bot_a, path, "Basis\n", "seed: log")
+        self.assertEqual(self.run_sync(["--push-only"], repo=self.bot_a).returncode, 0)
+        subprocess.run(["git", "-C", str(self.bot_b), "pull", "--ff-only"],
+                       check=True, capture_output=True)
+        subprocess.run(["git", "-C", str(self.bot_a), "rm", "hugo-build.log",
+                        "indexhygiene.log"], check=True, capture_output=True)
+        self._commit(self.bot_a, ".gitignore", "/hugo-build.log\n/indexhygiene.log\n",
+                     "fix: Laufartefakte ignorieren")
+        self.assertEqual(self.run_sync(["--push-only"], repo=self.bot_a).returncode, 0)
+        for path in ("hugo-build.log", "indexhygiene.log"):
+            self._commit(self.bot_b, path, "Neuer Lauf\n", "bot: log")
+        self._commit(self.bot_b, "docs/erhalten.md", "Bestand\n", "bot: bestand")
+        res = self.run_sync(["--push-only"])
+        self.assertEqual(res.returncode, 0, res.stdout + res.stderr)
+        for path in ("hugo-build.log", "indexhygiene.log"):
+            self.assertNotIn(path, self.origin_files())
+        self.assertEqual(self.origin_read("docs/erhalten.md"), "Bestand\n")
+
     def test_report_konflikt_wird_deterministisch_autogeloest(self):
         # A (alter Lauf) pusht seinen Report-Stand …
         self._commit(self.bot_a, "SEO-REPORT.md", "Stand aus Lauf A\n", "A: report")

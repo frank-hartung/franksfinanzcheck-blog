@@ -194,6 +194,17 @@ data/cwv/labor/
 # #900: temporäre Hugo-Builds für Messläufe (nie committen)
 public.site/
 
+# 02.12.2026 (WF-BDF5, Issue #1441): Build-Protokolle sind LAUF-ARTEFAKTE.
+# Jeder Workflow, der die Hugo-Bau-Action benutzt, schreibt `hugo-build.log`
+# in den Arbeitsbaum; `deploy.yml` schreibt `indexhygiene.log`. Workflows mit
+# `git add -A` (u. a. Pinterest-Watchdog) haben sie dadurch mitcommittet – und
+# zwei parallele Läufe ändern dieselben Zeilen. Der Rebase-Konflikt war ein
+# HARTER STOPP (git_sync.sh kannte die Datei nicht), der Lauf wurde rot, ohne
+# dass ein inhaltlicher Konflikt vorlag. Ein Protokoll ist kein Bestand:
+# es wird ignoriert und nicht mehr versioniert.
+/hugo-build.log
+/indexhygiene.log
+
 # #679: deutsches Hunspell-Wörterbuch (4,4 MB, GPLv2/v3).
 # Nicht versioniert – es ist ein Fremd-Artefakt, kein Quelltext. Bei Bedarf
 # holt `python3 scripts/hunspell_worterbuch_holen.py` es reproduzierbar nach.
