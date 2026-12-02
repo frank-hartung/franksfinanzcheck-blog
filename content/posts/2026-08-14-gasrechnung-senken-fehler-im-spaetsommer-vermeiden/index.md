@@ -59,7 +59,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 ![Merkkarte: Kernaussagen zu Gasrechnung senken: Welche Fehler lassen sich vor](abbildung-merkkarte.svg)
 
-*Abbildung: Merkkarte zu „Gasrechnung senken: Welche Fehler lassen sich vor“ (eigene Darstellung aus diesem Beitrag).*
+*Abbildung: Merkkarte zu „[Gasrechnung senken](../../posts/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro/): Welche Fehler lassen sich vor“ (eigene Darstellung aus diesem Beitrag).*
 
 
 ## Starte mit einem kleinen Check
@@ -73,7 +73,7 @@ Nimm dir heute zehn ruhige Minuten. Hol die letzte Rechnung und notiere drei Wer
 
 Mache dann ein Foto vom Gaszähler. Dieser Wert ist dein Startpunkt für jede spätere Rechnung. An der Technik musst du dafür nichts ändern.
 
-Sieh dir danach deinen Vertrag an. Wann endet die Preisgarantie? Wie lang ist die [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/)?
+Sieh dir danach deinen Vertrag an. Wann endet die [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/)? Wie lang ist die [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/)?
 
 Vergleiche deinen Preis ohne Bonus mit dem Markt. Ein kleiner Abschlag spart kein Geld, er schiebt die Zahlung nur auf. Am Ende zählt die Summe für das ganze Jahr.
 

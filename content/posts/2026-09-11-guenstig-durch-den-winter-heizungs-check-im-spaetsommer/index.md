@@ -48,6 +48,7 @@ faktencheck: 2026-11-02
 
 
 
+
 Heizungs-Check im Check: Ein Heizkörper bleibt kalt, ein anderer gluckert. Bei einem Probelauf vor dem ersten Frost bleibt Zeit, solche Beobachtungen an den zuständigen Fachbetrieb oder die Hausverwaltung weiterzugeben.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
@@ -167,13 +168,13 @@ Passe die Zeiten in [kleinen Schritten](../../posts/2026-09-07-frugalismus-tipps
 
 Beide Werte zeigen, wie warm das Heizwasser bei einer bestimmten Außentemperatur wird. Zu hohe Werte verschwenden Energie, zu niedrige Werte lassen Räume kalt.
 
-Es gibt keine feste Regel wie „55 °C für jedes gedämmte Haus“. Heizflächen, Dämmung und Wärmeerzeuger spielen eine Rolle. Ändere nur in [kleinen Schritten](../../posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/) nach Anleitung – oder lass die Einstellung vom Fachbetrieb machen.
+Es gibt keine feste Regel wie „55 °C für jedes gedämmte Haus“. Heizflächen, Dämmung und Wärmeerzeuger spielen eine Rolle. Ändere nur in kleinen Schritten nach Anleitung – oder lass die Einstellung vom Fachbetrieb machen.
 
 ## Schritt 7: Rohrdämmung und Pumpe ansehen
 
 Frei liegende Heizungsrohre in kalten Räumen sollten gedämmt sein. Prüfe, ob die Dämmung fehlt oder kaputt ist. Eigentümer können einfache Abschnitte selbst [nachrüsten](../../posts/2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung/). Bei Armaturen und engen Stellen hilft ein Fachbetrieb.
 
-Alte Pumpen ohne Regelung können viel Strom brauchen. Notiere Hersteller und Typ, statt sie selbst auszubauen. Ein Fachbetrieb prüft, ob Tausch, neue Einstellung oder ein hydraulischer Abgleich sinnvoll ist.
+Alte Pumpen ohne Regelung können [viel Strom](../../posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/) brauchen. Notiere Hersteller und Typ, statt sie selbst auszubauen. Ein Fachbetrieb prüft, ob Tausch, neue Einstellung oder ein hydraulischer Abgleich sinnvoll ist.
 
 ## Wann ein hydraulischer Abgleich in Frage kommt?
 

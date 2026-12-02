@@ -82,7 +82,7 @@ Zwischen Kaffee am Morgen, Büro zu Hause, Herd und [Waschmaschine](../../posts/
 
 In der Nacht ändert sich das Bild komplett. Alle schlafen.
 
-Licht, Fernseher, Herd und Laptop sind aus. Übrig bleibt fast nur die Technik, die ständig am Netz hängt. Darum ist der **Stromverbrauch nachts** der beste Test für deine festen Kosten.
+Licht, Fernseher, Herd und Laptop sind aus. Übrig bleibt fast nur die Technik, die ständig am Netz hängt. Darum ist der **[Stromverbrauch](../../posts/2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee/) nachts** der beste Test für deine festen Kosten.
 
 Ein kleiner Sockel ist völlig normal und auch wichtig. Dein Kühlschrank hält das Essen frisch. Auch die Heizung oder das Telefon braucht etwas Strom. Teuer wird es erst, wenn alte Geräte im Keller, doppelte Stecker oder unnötige Lampen im Standby diesen Wert verdoppeln.
 
@@ -131,14 +131,14 @@ Schauen wir uns dazu eine klare Modellrechnung für einen normalen Haushalt an. 
 
 - **Annahme 1 (eingesparte Last):** Du schaltest die Konsole ganz aus, nutzt Leisten mit Schalter am Schreibtisch und ziehst ein altes Zweitgerät ab. Dadurch sinkt deine Dauerlast um 60 Watt, also um 0,06 kW (Modellannahme).
 - **Annahme 2 (Stunden im Jahr):** Ein Jahr hat genau 8.760 Stunden bei 365 Tagen mal 24 Stunden (Kalenderwert).
-- **Annahme 3 (Strompreis):** Wir rechnen hier mit 0,35 € pro Kilowattstunde (Modellwert).
+- **Annahme 3 (Strompreis):** Wir rechnen hier mit 0,35 € pro Kilowattstunde (Modellwert).
 
 **Formel und Rechenweg (Modellrechnung):**
 1. Gesparte Menge im Jahr: 0,06 kW × 8.760 Stunden = 525,6 kWh im Jahr (Modellrechnung).
-2. Gesparte Euro im Jahr: 525,6 kWh × 0,35 €/kWh = 183,96 € im Jahr (Modellrechnung).
-3. **Probe auf den Monat:** 183,96 € geteilt durch 12 Monate ergibt 15,33 € pro Monat (Modellrechnung; 15,33 € × 12 = 183,96 €).
+2. Gesparte Euro im Jahr: 525,6 kWh × 0,35 €/kWh = 183,96 € im Jahr (Modellrechnung).
+3. **Probe auf den Monat:** 183,96 € geteilt durch 12 Monate ergibt 15,33 € pro Monat (Modellrechnung; 15,33 € × 12 = 183,96 €).
 
-*Ergebnis der Beispielrechnung:* Schon 60 Watt weniger Dauerlast sparen in diesem Beispiel knapp 184 € pro Jahr. Genau deshalb bringt der Blick auf die **Grundlast Strom** oft viel mehr als das ständige Mahnen wegen einer Lampe im Flur.
+*Ergebnis der Beispielrechnung:* Schon 60 Watt weniger Dauerlast sparen in diesem Beispiel knapp 184 € pro Jahr. Genau deshalb bringt der Blick auf die **Grundlast Strom** oft viel mehr als das ständige Mahnen wegen einer Lampe im Flur.
 
 **Faustregel:** Jedes Watt im Dauerbetrieb läuft tausende Stunden im Jahr mit – prüfe deshalb zuerst alle Stecker, die morgens spürbar warm sind oder im Dunkeln leuchten.
 
@@ -154,7 +154,7 @@ Auch beim Router zählt Augenmaß. Hängen dein Festnetz, ein Notruf oder wichti
 
 Nutze dann lieber die Sparfunktion im Gerät statt den harten Schalter. Beim Kühlschrank gilt ohnehin: Niemals nachts abschalten! Halte dort lieber die Roste auf der Rückseite frei von Staub, taue Eis rechtzeitig ab und wähle innen keine unnötig eisige Stufe.
 
-Der größte Fehler passiert jedoch oft auf dem Papier. Viele senken ihre **Grundlast Strom** mit viel Fleiß, bleiben aber jahrelang in einem teuren alten Vertrag. Wer beides verbindet – weniger Verbrauch in der Nacht und einen günstigen Preis pro Einheit – , holt für sein Budget das Beste heraus.
+Der größte Fehler passiert jedoch oft auf dem Papier. Viele senken ihre **Grundlast Strom** mit viel Fleiß, bleiben aber jahrelang in einem teuren alten Vertrag. Wer beides verbindet – weniger Verbrauch in der Nacht und einen günstigen Preis pro Einheit –, holt für sein Budget das Beste heraus.
 
 ## Dein 4K-Pfad für dauerhaft niedrige Stromkosten
 
