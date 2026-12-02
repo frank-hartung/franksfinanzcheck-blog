@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-02 09:58 UTC",
+  "erzeugt": "2026-12-02 11:41 UTC",
   "uebersicht": {
     "gesamt": 160,
     "ratgeber": 6,
-    "faellig": 12,
-    "vorlauf": 0,
-    "bearbeitet": 11,
-    "budget": 11,
-    "budget_quelle": "Sockel (Erstellungstakt (--neu))",
+    "faellig": 18,
+    "vorlauf": 34,
+    "bearbeitet": 18,
+    "budget": 18,
+    "budget_quelle": "Auto-Skalierung (Deckungsrechnung)",
     "geo_schnitt": 91,
     "befunde": 358,
-    "befunde_im_lauf": 7,
+    "befunde_im_lauf": 0,
     "fachbefunde": [
       {
         "id": "1b7c9b9cac0290f71242",
@@ -3753,12 +3753,12 @@
       "Mindestens eine Tabelle (extrahierbare Struktur)": 20,
       "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 31,
       "Kurzantwort-Box (direkte Antwort für AI Overviews)": 11,
-      "Sichtbares Prüfdatum (`faktencheck:`)": 12,
+      "Sichtbares Prüfdatum (`faktencheck:`)": 10,
       "FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)": 3
     },
-    "deckung_prozent": 287.0,
+    "deckung_prozent": 469.6,
     "bedarf_je_woche": 26.8,
-    "abbau_tage": 1,
+    "abbau_tage": 0,
     "nachhol_frist_tage": 7,
     "abbrueche": 0
   },
@@ -7922,7 +7922,7 @@
     "basis": "2026-12-02",
     "projiziert": false,
     "artikel": 160,
-    "faellig": 20,
+    "faellig": 18,
     "ueberfaellig": 4,
     "ueberfaellig_max_tage": 1,
     "naechste_frist": {
@@ -7930,111 +7930,21 @@
       "frist": "2026-12-03",
       "restlaufzeit": 1
     },
-    "budget": 11,
+    "budget": 18,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 11.0,
+    "kapazitaet_je_tag": 18.0,
     "bedarf_je_tag": 3.833,
     "bedarf_je_woche": 26.8,
-    "deckung_prozent": 287.0,
+    "deckung_prozent": 469.6,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
-    "abbau_tage": 1,
+    "abbau_tage": 0,
     "verletzungen_alt": 4,
-    "verletzungen_neu": 10,
+    "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
     "verletzungen": [
-      {
-        "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
-        "titel": "Heizkosten senken: Raumtemperatur, Lüften, Heizkörper",
-        "frist": "2026-12-02",
-        "tag": "2026-12-03",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer",
-        "titel": "Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck",
-        "frist": "2026-12-02",
-        "tag": "2026-12-03",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
-        "titel": "Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen",
-        "frist": "2026-12-02",
-        "tag": "2026-12-03",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
-        "titel": "Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung",
-        "frist": "2026-12-02",
-        "tag": "2026-12-03",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-12-02-wlan-verbessern-verstaerker-oder-mesh-was-passt",
-        "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
-        "frist": "2026-12-02",
-        "tag": "2026-12-03",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
-        "titel": "Campingurlaub planen: Budget für Platz und Fahrt",
-        "frist": "2026-12-03",
-        "tag": "2026-12-04",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen",
-        "titel": "Urlaub sparen: Budget, Buchung und Kosten im Blick",
-        "frist": "2026-12-03",
-        "tag": "2026-12-04",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
-        "titel": "Wärmepumpe vs. Gasheizung 2026: So entscheidest du richtig",
-        "frist": "2026-12-03",
-        "tag": "2026-12-04",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-11-02-last-minute-urlaubsangebote-sichern",
-        "titel": "Last-Minute Urlaubsangebote sichern",
-        "frist": "2026-12-03",
-        "tag": "2026-12-04",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-11-13-heizoel-preise-2026-so-findest-du-den-optimalen-kaufzeitpu",
-        "titel": "Heizölpreise vergleichen: So planst du deine Bestellung",
-        "frist": "2026-12-03",
-        "tag": "2026-12-04",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
       {
         "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
         "titel": "Sicher heizen: Welche Kosten sind geschützt",
@@ -8073,49 +7983,952 @@
       }
     ],
     "offen_im_horizont": 160,
-    "puenktlich": false,
+    "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
       "bis": "2027-04-01",
       "tage": 120,
-      "weg_frei": false,
-      "erstverletzung": "2026-12-03",
-      "erstverletzung_seite": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
-      "erstverletzung_frist": "2026-12-02",
-      "verletzungen": 10,
-      "seiten": 10,
+      "weg_frei": true,
+      "erstverletzung": null,
+      "erstverletzung_seite": null,
+      "erstverletzung_frist": null,
+      "verletzungen": 0,
+      "seiten": 0,
       "rueckstand_verletzungen": 4
     }
   },
   "abbrueche": [],
   "arbeitsvorrat": [
     {
-      "slug": "2026-12-02-wlan-verbessern-verstaerker-oder-mesh-was-passt",
-      "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
+      "titel": "Sicher heizen: Welche Kosten sind geschützt",
+      "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
       "faellig": true,
-      "frist": null,
-      "geo": 67,
+      "frist": "2026-12-01",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+      "titel": "Preisgarantie Gas: So sicherst du günstige Tarife",
+      "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-01",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
+      "titel": "Gasrechnung senken: Welche Fehler lassen sich vor",
+      "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-01",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
+      "titel": "Preisgarantie Gas: So prüfst du das Schreiben",
+      "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-01",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
+      "titel": "Heizkosten senken: Raumtemperatur, Lüften, Heizkörper",
+      "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-02",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer",
+      "titel": "Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck",
+      "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-02",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
+      "titel": "Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen",
+      "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-02",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
+      "titel": "Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung",
+      "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-02",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
+      "titel": "Gasabschlag berechnen: So prüfst du den monatlichen Betrag",
+      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-03",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+      "titel": "Weihnachten Budget planen: Geschenke und Feiertage",
+      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-03",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
+      "titel": "Campingurlaub planen: Budget für Platz und Fahrt",
+      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-03",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen",
+      "titel": "Urlaub sparen: Budget, Buchung und Kosten im Blick",
+      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-03",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
+      "titel": "Wärmepumpe vs. Gasheizung 2026: So entscheidest du richtig",
+      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-03",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-02-last-minute-urlaubsangebote-sichern",
+      "titel": "Last-Minute Urlaubsangebote sichern",
+      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-03",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-13-heizoel-preise-2026-so-findest-du-den-optimalen-kaufzeitpu",
+      "titel": "Heizölpreise vergleichen: So planst du deine Bestellung",
+      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-03",
+      "geo": 83,
       "befund": false,
       "unvollstaendig": false,
-      "status": "faellig"
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen",
+      "titel": "Günstigen Mietwagen für den Urlaub buchen",
+      "grund": "frisch geprüft vor 27 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-05",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "strom-sparen",
+      "titel": "Strom & Gas sparen: Ratgeber für niedrige Energiekosten",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-07",
+      "geo": 50,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
+      "titel": "Warmwasser sparen: Was kostet dich eine Dusche?",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-07",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-06-guenstige-fluege-fuer-den-spaetsommer-finden",
+      "titel": "Günstige Flüge für den Spätsommer finden",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-07",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
+      "titel": "Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten",
+      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-09",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-11-22-strompreis-2026-herbst-check-fuer-deine-stromkosten",
+      "titel": "Strompreis 2026: Herbst-Check für deine Stromkosten",
+      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-09",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
+      "titel": "Last Minute Urlaub: So findest du echte Reiseschnäppchen",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-11",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
+      "titel": "Heizperiode vorbereiten im Spätsommer",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-11",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
+      "titel": "Strategisch sparen: So kannst du deine Reisekasse füllen",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-11",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht",
+      "titel": "Frugalismus mit Familie: Gemeinsam über Ausgaben entscheiden",
+      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-11",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-19-urlaubskasse-clever-aufbessern",
+      "titel": "Urlaubskasse clever aufbessern",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-12",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+      "titel": "Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-12",
+      "geo": 83,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
+      "titel": "Energieausweis: Was er für deine Fixkosten bedeutet",
+      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-13",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
+      "titel": "Energie sparen: Welche kleinen Änderungen sich im Alltag",
+      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-13",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
+      "titel": "Stromanbieter wechseln: Tarife prüfen und Kosten senken",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-13",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+      "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
+      "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+      "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
+      "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
+      "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
+      "titel": "Internet-Flats vergleichen: Was kostet der Anschluss",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
+      "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
+      "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 83,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
+      "titel": "Kostenloses Girokonto ohne Gebühren finden",
+      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-15",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
+      "titel": "Flugverspätung: Wann kommt eine Entschädigung infrage?",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-16",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
     }
   ],
   "offen": [
     {
-      "slug": "2026-12-02-wlan-verbessern-verstaerker-oder-mesh-was-passt",
-      "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
+      "titel": "Sicher heizen: Welche Kosten sind geschützt",
+      "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
       "faellig": true,
-      "frist": null,
-      "geo": 67,
+      "frist": "2026-12-01",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+      "titel": "Preisgarantie Gas: So sicherst du günstige Tarife",
+      "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-01",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
+      "titel": "Gasrechnung senken: Welche Fehler lassen sich vor",
+      "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-01",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
+      "titel": "Preisgarantie Gas: So prüfst du das Schreiben",
+      "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-01",
+      "geo": 100,
       "befund": false,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
+      "titel": "Heizkosten senken: Raumtemperatur, Lüften, Heizkörper",
+      "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-02",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer",
+      "titel": "Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck",
+      "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-02",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
+      "titel": "Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen",
+      "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-02",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
+      "titel": "Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung",
+      "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-02",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
+      "titel": "Gasabschlag berechnen: So prüfst du den monatlichen Betrag",
+      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-03",
+      "geo": 100,
+      "befund": true,
       "unvollstaendig": false,
-      "status": "faellig"
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+      "titel": "Weihnachten Budget planen: Geschenke und Feiertage",
+      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-03",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
+      "titel": "Campingurlaub planen: Budget für Platz und Fahrt",
+      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-03",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen",
+      "titel": "Urlaub sparen: Budget, Buchung und Kosten im Blick",
+      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-03",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
+      "titel": "Wärmepumpe vs. Gasheizung 2026: So entscheidest du richtig",
+      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-03",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-02-last-minute-urlaubsangebote-sichern",
+      "titel": "Last-Minute Urlaubsangebote sichern",
+      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-03",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen",
+      "titel": "Günstigen Mietwagen für den Urlaub buchen",
+      "grund": "frisch geprüft vor 27 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-05",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "strom-sparen",
+      "titel": "Strom & Gas sparen: Ratgeber für niedrige Energiekosten",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-07",
+      "geo": 50,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
+      "titel": "Warmwasser sparen: Was kostet dich eine Dusche?",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-07",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-06-guenstige-fluege-fuer-den-spaetsommer-finden",
+      "titel": "Günstige Flüge für den Spätsommer finden",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-07",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-22-strompreis-2026-herbst-check-fuer-deine-stromkosten",
+      "titel": "Strompreis 2026: Herbst-Check für deine Stromkosten",
+      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-09",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
+      "titel": "Last Minute Urlaub: So findest du echte Reiseschnäppchen",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-11",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
+      "titel": "Heizperiode vorbereiten im Spätsommer",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-11",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
+      "titel": "Strategisch sparen: So kannst du deine Reisekasse füllen",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-11",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-19-urlaubskasse-clever-aufbessern",
+      "titel": "Urlaubskasse clever aufbessern",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-12",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
+      "titel": "Energieausweis: Was er für deine Fixkosten bedeutet",
+      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-13",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
+      "titel": "Energie sparen: Welche kleinen Änderungen sich im Alltag",
+      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-13",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
+      "titel": "Internet-Flats vergleichen: Was kostet der Anschluss",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
+      "titel": "Kostenloses Girokonto ohne Gebühren finden",
+      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-15",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
     }
   ],
-  "vorlauf": [],
+  "vorlauf": [
+    {
+      "slug": "2026-11-13-heizoel-preise-2026-so-findest-du-den-optimalen-kaufzeitpu",
+      "titel": "Heizölpreise vergleichen: So planst du deine Bestellung",
+      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-03",
+      "geo": 83,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
+      "titel": "Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten",
+      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-09",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht",
+      "titel": "Frugalismus mit Familie: Gemeinsam über Ausgaben entscheiden",
+      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-11",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+      "titel": "Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-12",
+      "geo": 83,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
+      "titel": "Stromanbieter wechseln: Tarife prüfen und Kosten senken",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-13",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+      "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
+      "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+      "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
+      "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
+      "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
+      "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
+      "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 83,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
+      "titel": "Flugverspätung: Wann kommt eine Entschädigung infrage?",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-16",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    }
+  ],
   "laeufe": [
     {
       "slug": "2026-12-02-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
@@ -8149,51 +8962,6 @@
       "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
       "aenderungen": [
         "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
-      ]
-    },
-    {
-      "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
-      "titel": "Gas Preisgarantie: Lohnt sich der Schutz für 2026 jetzt?",
-      "fassung_sha256": "dda6a0709e87cad639bb8811a84bfb197c6672a5428fe4fd8998e5e3002c465a",
-      "text_sha256": "7b0a25e652cffbc105291911040ec65dcb149cc2f55c327d56beb73db3413c82",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 1,
-      "quellen": 1,
-      "befunde": [
-        {
-          "typ": "luecke",
-          "text": "Eine Preisgarantie schützt oft nur vor Schwankungen beim Energiepreis, nicht vor Steuern oder staatlichen Umlagen.",
-          "stelle": "Eine Preisgarantie schützt oft nur vor Schwankungen beim Energiepreis, nicht vor Steuern oder staatlichen Umlagen.",
-          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-        },
-        {
-          "typ": "luecke",
-          "text": "Die Grundversorgung ist gesetzlich verpflichtet, jeden zu beliefern, ist aber fast immer der teuerste Tarif am Markt.",
-          "stelle": "Die Grundversorgung ist gesetzlich verpflichtet, jeden zu beliefern, ist aber fast immer der teuerste Tarif am Markt.",
-          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-        },
-        {
-          "typ": "praezision",
-          "text": "Eine Preisgarantie ist besonders dann sinnvoll, wenn sie mindestens die gesamte kommende Heizperiode abdeckt und die Laufzeit mit der Garantiedauer identisch ist.",
-          "stelle": "Eine Preisgarantie ist besonders dann sinnvoll, wenn sie mindestens die gesamte kommende Heizperiode abdeckt und die Laufzeit mit der Garantiedauer identisch ist.",
-          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-        },
-        {
-          "typ": "luecke",
-          "text": "In Deutschland fallen für den Wechsel des Gasanbieters normalerweise keine Gebühren an.",
-          "stelle": "In Deutschland fallen für den Wechsel des Gasanbieters normalerweise keine Gebühren an.",
-          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-        }
-      ],
-      "geo": 50,
-      "fehler": [
-        "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)",
-        "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-      ],
-      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen",
-      "aenderungen": [
-        "faktencheck: 2026-12-02"
       ]
     },
     {
@@ -8282,44 +9050,6 @@
       ]
     },
     {
-      "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
-      "titel": "Notgroschen anlegen: So parkst du dein Geld 2026 klug",
-      "fassung_sha256": "a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174",
-      "text_sha256": "ac47107d0d4269d1e9b76c71fd81bb4edf9e242ab292b515e85d65cce917e8c9",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 1,
-      "quellen": 1,
-      "befunde": [
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle für die angenommene Tagesgeldzinsen von 3,5 % pro Jahr angegeben.",
-          "stelle": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
-          "beleg": ""
-        },
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026) angegeben.",
-          "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026);",
-          "beleg": ""
-        },
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle für die Aussage, dass die Zinsen 2026 nicht mehr auf dem Nullpunkt seien, angegeben.",
-          "stelle": "Im Jahr 2026 hat sich der Markt stabilisiert. Die Zinsen sind nicht mehr auf dem Nullpunkt.",
-          "beleg": ""
-        }
-      ],
-      "geo": 50,
-      "fehler": [
-        "Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-      ],
-      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen",
-      "aenderungen": [
-        "faktencheck: 2026-12-02"
-      ]
-    },
-    {
       "slug": "2026-12-02-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "titel": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
       "fassung_sha256": "791de8abd90d2ec1016a787229b418c40b14c30264b015fc6d2d95aa1ceb3f9c",
@@ -8352,6 +9082,175 @@
       "aenderungen": [
         "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
       ]
+    },
+    {
+      "slug": "2026-12-02-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+      "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
+      "fassung_sha256": "036b897e27f2df40d4c7ff7c10cc43a7ad926506377ff2fcd1568cba612b4bd1",
+      "text_sha256": "495a1f6356b8da9244518a920cfaf7e488896bcbed6a451d562be160911483f9",
+      "bereich": "artikel",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 67,
+      "fehler": [],
+      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
+      "aenderungen": [
+        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
+      ]
+    },
+    {
+      "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
+      "titel": "Sicher heizen: Welche Kosten sind geschützt",
+      "fassung_sha256": "86fdbc4e85df0efe0a85ef4d081244fb0a0e6cccd29b818015d620732cb16d6a",
+      "text_sha256": "ca0682c95ec3216ad4273ce0110dc063f4a430830cc05e6ba8593cdde3570cc0",
+      "bereich": "artikel",
+      "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 100,
+      "fehler": [
+        "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)",
+        "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)",
+        "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "übersprungen (keine Fundstellen)",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+      "titel": "Preisgarantie Gas: So sicherst du günstige Tarife",
+      "fassung_sha256": "390a96ae5c3815d55e3fd4c39eed250ec59174bc40a9b51fff211d7b8b43a6dc",
+      "text_sha256": "d60f76438eb03b47b7335662fad20b1cddc7dc1fcd06305221f3a11af7f8ddfa",
+      "bereich": "artikel",
+      "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 100,
+      "fehler": [
+        "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)",
+        "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)",
+        "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "übersprungen (keine Fundstellen)",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
+      "titel": "Gasrechnung senken: Welche Fehler lassen sich vor",
+      "fassung_sha256": "1c0907af78d9c00e2fd23efa4a88dcb86615e296a35680ccf76c592c196eba97",
+      "text_sha256": "14e28099c382b7ea69b57a5e8cf34d9c57dc6ef2ce377398bdaa410d6567e22e",
+      "bereich": "artikel",
+      "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 100,
+      "fehler": [
+        "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)",
+        "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)",
+        "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "übersprungen (keine Fundstellen)",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
+      "titel": "Preisgarantie Gas: So prüfst du das Schreiben",
+      "fassung_sha256": "48302397b882ebe34f384d91f71c55242c6ec3c8f35f8aef0f2b2cb232cc2777",
+      "text_sha256": "e9878de04359da89189478285d4cbf49a5fadbfe4ebdf9cf6aff603be9c8d825",
+      "bereich": "artikel",
+      "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 100,
+      "fehler": [
+        "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)",
+        "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)",
+        "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "übersprungen (keine Fundstellen)",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
+      "titel": "Heizkosten senken: Raumtemperatur, Lüften, Heizkörper",
+      "fassung_sha256": "36ccc2dcd5cbc9a2c74fdd165ca4349f818b48546123fec9ab1a9c25f68f5ac5",
+      "text_sha256": "a174c1b9a660d5baedcb3ada5f853d238846d9718a0fc72a7a15c186bf36b4ad",
+      "bereich": "artikel",
+      "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 100,
+      "fehler": [
+        "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)",
+        "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)",
+        "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "übersprungen (keine Fundstellen)",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer",
+      "titel": "Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck",
+      "fassung_sha256": "27dc647bdbb7587b17038806cea1779c13753c491faf72305ab5144bee5d825e",
+      "text_sha256": "fbf6c169c945bb55425f655b3d3466e8d84e905b4ae9a582d75a577800f066e9",
+      "bereich": "artikel",
+      "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 83,
+      "fehler": [
+        "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)",
+        "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)",
+        "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "übersprungen (keine Fundstellen)",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
+      "titel": "Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen",
+      "fassung_sha256": "2ac7d8f44b82c3c4f5b5f2a5215277a6b6e61766906827d46ddb961d24183a96",
+      "text_sha256": "6b82d7b0b492b64376fa85d313b6f7acba0e9797f37d29d6a7bab916793d71f7",
+      "bereich": "artikel",
+      "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 100,
+      "fehler": [
+        "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)",
+        "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)",
+        "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "übersprungen (keine Fundstellen)",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
+      "titel": "Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung",
+      "fassung_sha256": "53d061b5a3fe99ef02fc117db784704e98a51f111af59efe181f0fd908ea091b",
+      "text_sha256": "9012fe970e4e4d644049cbef8014366d190ba61f280b0af04b5be51d095a36bc",
+      "bereich": "artikel",
+      "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 100,
+      "fehler": [
+        "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)",
+        "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)",
+        "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "übersprungen (keine Fundstellen)",
+      "aenderungen": []
     }
   ]
 }

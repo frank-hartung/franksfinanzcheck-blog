@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
   "titel": "Preisgarantie Gas: So sicherst du günstige Tarife",
-  "erzeugt": "2026-12-01 23:03 UTC",
+  "erzeugt": "2026-12-02 11:40 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "saisonal",
-    "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
-    "alter_tage": 30,
+    "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 31,
     "intervall": 30,
     "frist": "2026-12-01",
-    "restlaufzeit": 0
+    "restlaufzeit": -1
   },
   "geo": {
     "punkte": 6,
@@ -33,7 +33,7 @@
     "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)",
     "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
   ],
-  "fassung_sha256": "9e8b13c208ba607c3918bd0d36c635ca8fe8ab6449acf410a9e9c3a564327b35",
-  "text_sha256": "ed96118ae2bcfcdb878fff1fedae2179b6bbc5807d6a0515863ff83a26e243d4",
+  "fassung_sha256": "390a96ae5c3815d55e3fd4c39eed250ec59174bc40a9b51fff211d7b8b43a6dc",
+  "text_sha256": "d60f76438eb03b47b7335662fad20b1cddc7dc1fcd06305221f3a11af7f8ddfa",
   "fachpruefung": "übersprungen (keine Fundstellen)"
 }

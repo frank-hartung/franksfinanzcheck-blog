@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
   "titel": "Sicher heizen: Welche Kosten sind geschützt",
-  "erzeugt": "2026-12-01 23:03 UTC",
+  "erzeugt": "2026-12-02 11:40 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "saisonal",
-    "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
-    "alter_tage": 30,
+    "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 31,
     "intervall": 30,
     "frist": "2026-12-01",
-    "restlaufzeit": 0
+    "restlaufzeit": -1
   },
   "geo": {
     "punkte": 6,
@@ -33,7 +33,7 @@
     "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)",
     "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
   ],
-  "fassung_sha256": "ece80bdd6eb160729c3e85b8a0c7bc8e13aee8dd97d0d9058f753fe2561fba6b",
-  "text_sha256": "9c9077f8ff8aa17f6b094b37c7d025407deb3de7b712f98d9a27a74a05fefa38",
+  "fassung_sha256": "86fdbc4e85df0efe0a85ef4d081244fb0a0e6cccd29b818015d620732cb16d6a",
+  "text_sha256": "ca0682c95ec3216ad4273ce0110dc063f4a430830cc05e6ba8593cdde3570cc0",
   "fachpruefung": "übersprungen (keine Fundstellen)"
 }
