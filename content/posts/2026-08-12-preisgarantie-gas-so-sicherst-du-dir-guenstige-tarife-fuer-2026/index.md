@@ -44,7 +44,7 @@ quellen:
     url: "https://www.bdew.de/service/daten-und-grafiken/bdew-gaspreisanalyse/"
     herausgeber: "Bundesverband der Energie- und Wasserwirtschaft"
     datum: "2026-10-28"
-faktencheck: 2026-11-01
+faktencheck: 2026-12-02
 ---
 
 Ein Tarifportal findet in Sekunden hunderte Gastarife. Danach kommt die echte Arbeit: Filter zurücksetzen, Bonus ausblenden und schauen, ob [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) und Laufzeit zueinander passen.

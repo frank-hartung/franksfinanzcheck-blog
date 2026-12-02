@@ -161,6 +161,10 @@ Wenn du jetzt handeln möchtest, kannst du die aktuellen Konditionen direkt prü
 
 Der Hebel bei **Gas Preisgarantie: Lohnt sich der Schutz für 2026 jetzt?** sitzt nicht im Verzicht, sondern im Nachrechnen. Sichere dir rechtzeitig günstige [Gastarife mit Preisgarantie](../../posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/), um entspannt und ohne böse Überraschungen durch den nächsten Winter zu kommen. Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – ein kurzer Abgleich reicht.
 
+**Rechner:** [Tarifwechsel-Entscheidungsbaum: Wechseln oder bleiben?](../../werkzeuge/tarifwechsel-entscheidungsbaum/)
+
+**Weiterlesen:** [Strom & Gas sparen: Ratgeber für niedrige Energiekosten](../../pillar/strom-sparen/)
+
 ## Häufige Fragen
 
 ### Was passiert nach Ablauf der Preisgarantie?

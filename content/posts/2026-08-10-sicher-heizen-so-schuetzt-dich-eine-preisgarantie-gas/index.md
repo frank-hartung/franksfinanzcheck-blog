@@ -40,15 +40,8 @@ quellen:
   - titel: "Kündigung und Widerruf bei Energieverträgen"
     url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Kuendigung/start.html"
     herausgeber: "Bundesnetzagentur"
-faktencheck: 2026-11-01
+faktencheck: 2026-12-02
 ---
-
-
-
-
-
-
-
 
 Du willst sicher heizen? Eine [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) kann helfen, deine Gaskosten besser zu planen.
 

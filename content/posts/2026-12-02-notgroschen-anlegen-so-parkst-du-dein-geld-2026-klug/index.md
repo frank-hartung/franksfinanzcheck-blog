@@ -148,6 +148,10 @@ Nutze den 4K-Prüfpfad von FranksFinanzcheck regelmäßig. Siehst du deine Koste
 
 Sind die Kündigungsfenster deiner alten Verträge bekannt? Wenn du diesen Kurs hältst, wird dein Haushalt finanziell wetterfest. Ein gut gefülltes Tagesgeldkonto ist das Fundament dafür. Es ist das beruhigende Gefühl, dass dich keine kaputte Waschmaschine der Welt aus der Bahn werfen kann.
 
+**Rechner:** [Notgroschen-Rechner: Zielbetrag, Dauer und drei Stufen](../../werkzeuge/notgroschen-rechner/)
+
+**Weiterlesen:** [Konto & Karten: Ratgeber für gebührenfreie Finanzen](../../pillar/konto-karten/)
+
 ## Häufige Fragen
 
 ### Wie schnell komme ich an mein Geld auf dem Tagesgeldkonto?
