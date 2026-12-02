@@ -143,6 +143,12 @@ Schritt angefasst (Details in [`archiv/README.md`](archiv/README.md)):
 - **`auto-assign-pr.yml`** – hat kein `concurrency:`, zwei schnelle PRs
   können sich überholen.
 - **Insel-Artikel** (wenige Inlinks) – Inhaltsthema, kein Automatikdefekt.
+- **Zwei Skripte mit Skript-Archiv statt Löschung** (`scripts/archiv/`):
+  `llm_proxy_server.py` (kein Aufrufer, `LLM_PROXY_*` im Worker bewusst
+  leer, wäre ein zweiter Transportweg gegen T6) und `publish_day_check.py`
+  (Aufgabe erfüllt `kadenz-endkontrolle.yml` härter). Beide sind
+  nachweislich tot und nur noch lesbar – Herkunft und Rückholweg stehen in
+  [`scripts/archiv/README.md`](../scripts/archiv/README.md).
 - **Ein roter Test im Regressions-Job, der Inhalt ist**
   (`test_faktenfrische_763.test_faktenfrische_queue_haelt_befunde_geschlossen`):
   Die beiden Seiten `2026-10-14-heizperiode-…` und
@@ -177,6 +183,10 @@ Damit niemand dasselbe diskutiert:
 - **`*.md` in `docs/archiv/`:** Historie. Sie wird nicht gelesen, nicht
   geprüft, nicht gelöscht – sie kostet nur Platz und ist billiger als
   Beweisverlust.
+- **Optionale Reports auf Zeitbasis ohne Daten** (z. B. `web-vitals-woche`,
+  `update-quarterly`): Ein Quartalslauf, der am 1.1. das nächste Mal fällig
+  ist, ist kein Defekt – er ist ein Termin. Erst wenn er **ohne Datenquelle**
+  dauerhaft rot ist, wird er zum Befund (siehe Abschnitt 7).
 
 ---
 
