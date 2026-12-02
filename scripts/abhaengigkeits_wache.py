@@ -870,7 +870,7 @@ def _override_untergrenze(spezifikation: object) -> Tuple[Optional[str], bool]:
     if not isinstance(spezifikation, str):
         return None, False
     wert = spezifikation.strip()
-    if not wert or wert.startswith("$"):
+    if not wert or wert.startswith("$") or "||" in wert:
         return None, False
     if wert.startswith(">="):
         ziel = wert[2:].strip()
@@ -1024,6 +1024,12 @@ def pruefe_untergrenzen(root: Path) -> List[Befund]:
             continue
         for paket_name, spez in sorted(overrides.items()):
             untergrenze, exakt = _override_untergrenze(spez)
+            vorgabe = mindest_map.get(("npm", paket_name.lower()))
+            if vorgabe and (untergrenze is None or ist_version_unter(untergrenze, vorgabe[0])):
+                befunde.append(Befund(
+                    REGEL_UNTERGRENZE, SCHWERE_FEHLER, _rel(manifest, root), 0,
+                    f"Override `{paket_name}` garantiert Sicherheits-Untergrenze `>={vorgabe[0]}` nicht."
+                ))
             if untergrenze is None:
                 continue
             treffer_lock = [a for a in aufgeloest if a.name.lower() == paket_name.lower()]
