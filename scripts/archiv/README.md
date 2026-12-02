@@ -34,17 +34,27 @@ Transportweg neben `llm_client.py`.
 HMAC-Signatur (`LLM_PROXY_SECRET`), Weiterleitung auf `llm_client`,
 Audit-Log. Die Bauart ist dokumentiert im Dateikopf.
 
-### `publish_day_check.py` (88 Zeilen, 02.12.2026 stillgelegt)
+### ~~`publish_day_check.py`~~ – **zurückgeholt am 02.12.2026**
 
-Kadenz-Watchdog: prüft Mo/Mi/Fr, ob mindestens zwei Artikel freigegeben sind
-(Warnung vor 21 Uhr UTC, Fehler danach).
+Dieses Skript stand hier für wenige Stunden. Der Grund: Es hat keinen
+Aufrufer in Workflow oder npm-Skript – aber es ist **Testcode-Bestand**:
+`scripts/tests/test_publication_reliability.py` importiert es
+(`import publish_day_check as watchdog`) und prüft damit, dass der Watchdog
+am Folgetag mit nur einem Live-Artikel korrekt mit Exit 1 scheitert
+(`test_watchdog_following_day_one_live_is_failure`). Das Archivieren hat
+diesen Test mit einem `ImportError` zerlegt.
 
-**Warum stillgelegt:** Kein Aufrufer. Die Aufgabe wird von
-`.github/workflows/kadenz-endkontrolle.yml` erfüllt – und zwar härter: Der
-Workflow heilt Halte-Zustände, füllt die Reserve nach, zieht die Gates nach,
-deployt auch bei unverändertem Stand und öffnet bei Defizit eine
-Fachmeldung (`engine-deficit`). Zwei Wächter für dieselbe Kadenz wären eine
-zweite Wahrheit – genau die Klasse, die dieses Repo sonst bekämpft.
+**Die Lehre, die bleibt:** „kein Aufrufer im Betrieb" ist **nicht** dasselbe
+wie „tot". Ein Modul, das importiert wird, ist ein Aufrufer – auch wenn der
+Import in einem Test steht. Wer ein Skript stilllegt, muss **vorher** nach
+`import <modul>` im ganzen Repo suchen, nicht nur nach `scripts/<datei>.py`.
+
+Das zugehörige Suchkommando (die Prüfung, die hier gefehlt hat):
+
+```bash
+grep -rn "^import $(basename "$datei" .py)$\|^from $(basename "$datei" .py) import" \
+  scripts/ tests/ --include='*.py'
+```
 
 ---
 

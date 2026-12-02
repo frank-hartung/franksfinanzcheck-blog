@@ -151,12 +151,15 @@ Schritt angefasst (Details in [`archiv/README.md`](archiv/README.md)):
 - **`auto-assign-pr.yml`** – hat kein `concurrency:`, zwei schnelle PRs
   können sich überholen.
 - **Insel-Artikel** (wenige Inlinks) – Inhaltsthema, kein Automatikdefekt.
-- **Zwei Skripte mit Skript-Archiv statt Löschung** (`scripts/archiv/`):
-  `llm_proxy_server.py` (kein Aufrufer, `LLM_PROXY_*` im Worker bewusst
-  leer, wäre ein zweiter Transportweg gegen T6) und `publish_day_check.py`
-  (Aufgabe erfüllt `kadenz-endkontrolle.yml` härter). Beide sind
-  nachweislich tot und nur noch lesbar – Herkunft und Rückholweg stehen in
+- **Ein Skript im Skript-Archiv** (`scripts/archiv/llm_proxy_server.py`):
+  kein Aufrufer, `LLM_PROXY_*` im Worker bewusst leer, und es wäre ein
+  zweiter Transportweg gegen Regel T6. Herkunft und Rückholweg stehen in
   [`scripts/archiv/README.md`](../scripts/archiv/README.md).
+  **Der Gegenfall ist dort genauso dokumentiert:** `publish_day_check.py`
+  wurde für Stunden archiviert und wieder zurückgeholt – es hat keinen
+  *Betriebs*-Aufrufer, wird aber von
+  `scripts/tests/test_publication_reliability.py` importiert. „Kein Aufrufer
+  im Betrieb“ ist nicht „tot“; wer stilllegt, sucht vorher nach `import`.
 - **Ein roter Test im Regressions-Job, der Inhalt ist**
   (`test_faktenfrische_763.test_faktenfrische_queue_haelt_befunde_geschlossen`):
   Die beiden Seiten `2026-10-14-heizperiode-…` und
