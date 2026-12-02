@@ -48,6 +48,7 @@ faktencheck: 2026-11-02
 
 
 
+
 Heizkosten sinken selten durch einen Trick. Meist hilft eine einfache Mischung: ein Grad weniger, richtig lüften und freie Heizflächen. Lies dazu den Verbrauch regelmäßig ab.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
@@ -172,7 +173,7 @@ Rechne jedes Angebot mit deiner tatsächlichen Jahresmenge durch. Wichtig sind:
 - Gesamtpreis im ersten Jahr,
 - Preis ohne Bonus,
 - Laufzeit und [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/),
-- Umfang und Dauer einer Preisgarantie,
+- Umfang und Dauer einer [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/),
 - monatliche Zahlung statt Vorkasse.
 
 > 💡 **Schnell-Tipp von FranksFinanzcheck:** Wenn dein Vertrag deutlich teurer wirkt, kannst du hier aktuelle Angebote prüfen: [**Gasanbieter vergleichen & wechseln**](/go/gas/). Der Link ist Werbung; für dich entstehen keine Mehrkosten.
@@ -205,7 +206,7 @@ An Speichertemperatur und Zirkulation solltest du nicht blind drehen. Zu niedrig
 
 ### Sommerverbrauch als Hinweis
 
-Lies den Gaszähler in einem Monat ohne Heizung ab. Die Differenz zeigt grob den Sockel für [Warmwasser](../../posts/2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn/) und eventuell Kochen. Ziehst du diesen Sockel vom Winterverbrauch ab, wird der Anteil der Raumheizung klarer.
+Lies den Gaszähler in einem Monat ohne Heizung ab. Die Differenz zeigt grob den Sockel für Warmwasser und eventuell Kochen. Ziehst du diesen Sockel vom Winterverbrauch ab, wird der Anteil der Raumheizung klarer.
 
 Beispiel: Im Juli verbrauchst du 45 kWh Gas; das ist eine Modellannahme. Im Januar sind es 2.000 kWh. Der Sommerwert ist keine perfekte Korrektur.
 

@@ -125,7 +125,7 @@ Der Hebel wächst mit dem Verbrauch, und der Grundpreis kann den Vergleich versc
 ### Der Ausweg in drei Schritten
 
 1. **Verbrauch notieren.** [Zählerstand ablesen](../../posts/2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden/) und den Jahresverbrauch aus der letzten Abrechnung übernehmen.
-2. **Sondertarife vergleichen.** Achte auf Laufzeit, [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/), Preisgarantie und Bonusbedingungen. Ein Neukundenbonus verzerrt den ersten Jahresvergleich.
+2. **Sondertarife vergleichen.** Achte auf Laufzeit, [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/), [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) und Bonusbedingungen. Ein Neukundenbonus verzerrt den ersten Jahresvergleich.
 3. **Auftrag erteilen und warten.** Der neue Anbieter meldet den Wechsel an. Du musst nichts selbst kündigen, solange du in der Grundversorgung bist und der Auftrag sauber erteilt ist.
 
 Kontrolliere nach zwei Wochen, ob du eine Bestätigung mit Lieferbeginn erhalten hast – das ist ein Modellwert. Fehlt sie, frage nach.  
