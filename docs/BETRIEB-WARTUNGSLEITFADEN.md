@@ -143,6 +143,23 @@ Schritt angefasst (Details in [`archiv/README.md`](archiv/README.md)):
 - **`auto-assign-pr.yml`** – hat kein `concurrency:`, zwei schnelle PRs
   können sich überholen.
 - **Insel-Artikel** (wenige Inlinks) – Inhaltsthema, kein Automatikdefekt.
+- **Ein roter Test im Regressions-Job, der Inhalt ist**
+  (`test_faktenfrische_763.test_faktenfrische_queue_haelt_befunde_geschlossen`):
+  Die beiden Seiten `2026-10-14-heizperiode-…` und
+  `2026-10-25-strategisch-sparen-…` tragen F4-Befunde, die am 11.11.
+  entschieden wurden. Ihr Text wurde danach geändert (25.11. Scorecard-Siegel,
+  02.12. Qualitäts-Fixes) – damit sind die Entscheidungen
+  **fassungsgebunden erloschen** und der Befund gilt wieder als offen (so
+  gebaut: *„Ändert sich ein Satz, öffnet der Befund erneut“*). Der Test
+  erwartet dagegen, dass eine „frisch geprüfte“ Seite **keine** Arbeit ist –
+  er kennt die Wiedereröffnung nach Fassungswechsel nicht.
+  **Das ist keine kaputte Automatik, sondern eine offene Redaktionsfrage:**
+  Gehört ein wiedereröffneter F4-Befund in `offen` (Arbeit, so rechnet die
+  Queue heute) oder in `vorlauf` (Termin)? Bis das entschieden ist, bleibt
+  genau dieser Test rot – und zwar auf `main` genauso. Wer ihn heilt, heilt
+  die Politik, nicht den Test: entweder die fünf Befunde am neuen Text
+  entscheiden (`faktenfrische_befund_ledger.py --entscheiden <id>`) oder
+  `faktenfrische.py`/den Test auf die Wiedereröffnung umstellen.
 
 ---
 
