@@ -68,6 +68,7 @@ jobs:
         with:
           args: "--minify"
           label: "Pinterest-Watchdog-Build"
+          log: "/tmp/pinterest-hugo-build.log"
 
       - name: Spam-Wache (Google/Pinterest – Blog, Feed, CSV, API + Live-Pin-Sync)
         # Dauerauftrag (26.08.2026): täglich ALLE 4 Kanäle prüfen + heilen:
