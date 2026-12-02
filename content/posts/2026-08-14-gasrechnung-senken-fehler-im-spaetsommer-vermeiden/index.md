@@ -59,7 +59,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 ![Merkkarte: Kernaussagen zu Gasrechnung senken: Welche Fehler lassen sich vor](abbildung-merkkarte.svg)
 
-*Abbildung: Merkkarte zu „[Gasrechnung senken](../../posts/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro/): Welche Fehler lassen sich vor“ (eigene Darstellung aus diesem Beitrag).*
+*Abbildung: Merkkarte zu „Gasrechnung senken: Welche Fehler lassen sich vor“ (eigene Darstellung aus diesem Beitrag).*
 
 
 ## Starte mit einem kleinen Check
