@@ -1,6 +1,6 @@
 # Faktenfrische: Preisgarantie Gas: So prüfst du das Schreiben
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 11:31 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 11:40 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen/index.md`

@@ -1,6 +1,6 @@
 # Faktenfrische: Gasrechnung senken: Welche Fehler lassen sich vor
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 11:31 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 11:40 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/index.md`

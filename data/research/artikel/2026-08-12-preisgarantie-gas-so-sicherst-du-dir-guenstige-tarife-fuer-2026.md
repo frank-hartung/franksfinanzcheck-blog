@@ -1,6 +1,6 @@
 # Faktenfrische: Preisgarantie Gas: So sicherst du günstige Tarife
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 11:31 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 11:40 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/index.md`

@@ -1,6 +1,6 @@
 # Faktenfrische: Heizkosten senken: Raumtemperatur, Lüften, Heizkörper
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 11:31 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 11:40 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/index.md`

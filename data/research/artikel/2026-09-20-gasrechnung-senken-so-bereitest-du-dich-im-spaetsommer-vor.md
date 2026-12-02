@@ -1,6 +1,6 @@
 # Faktenfrische: Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 11:31 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 11:40 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor/index.md`
