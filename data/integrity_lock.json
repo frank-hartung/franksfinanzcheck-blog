@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-01T21:39:22.808689+00:00",
-  "head": "2a57a7e",
+  "signed_at": "2026-12-02T10:46:08.690534+00:00",
+  "head": "49e12a7",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
     "data/skill_lizenzen.json": "ec409974a58cc6d13f376916f756508de26d3ebe8202b2857d4d00f5558af254",
-    "data/skill_portfolio.yaml": "7e0491819e4d268bf7f166217e74b9fa72dc4cd59652cea1034f117d702062a2",
+    "data/skill_portfolio.yaml": "00311eb5596be09dcf96d894d9b08b46c64ca46e2da5bf3385dfe8e5ac6277d8",
     "hugo.toml": "a8070d8aefb588ed9178aa4fa3eb86751a0c9d410070bcd17960e156ee5f4733",
     "layouts/_default/_markup/render-link.html": "9a86a24714a88557ea49d065f1edbd203688fa0798e70e8bd08a15a1b1a86b3c",
     "layouts/_partials/affiliate_anchor_attrs.html": "8a39d9c76656f2df3486520f774412ed8cbc5ba7e578af442ecede528ffaa1be",
@@ -59,62 +59,9 @@
     "static/images/brand/logo-light.svg": "fbcf9f4d3c82eb10a4b600ac027ee61afb7dae4a2cef04fe5a7b71fd100fadd4",
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
-  "files_sha256": "8ac29d0fbb23b33c2ba25ce26b5c9ef6281a3d7d65173730a23f1fe349aed7df",
-  "audit_start_sha256": "65eb7bf0571b754367ae7bc5418979e0943927dfa9330ce002b45d3eaa39271d",
+  "files_sha256": "64a329099cff915ac9b4d989ba9f0a1cb852618cf1cd7139ddc9eccd9330bc65",
+  "audit_start_sha256": "bc6d8ed45b7b5e75f52639f8cd5cde6cfb6e08e43aa660c2686f1aebcd42a8ae",
   "audit": [
-    {
-      "date": "2026-11-04",
-      "art": "set-current",
-      "head": "734f3a9e8",
-      "geaendert": [
-        "layouts/_partials/cover.html",
-        "layouts/_partials/head.html",
-        "scripts/generate_covers.py"
-      ],
-      "herkunft": [
-        {
-          "pfad": "layouts/_partials/head.html",
-          "klasse": "kritisch",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "6c7daa18e",
-              "datum": "2026-11-04",
-              "betreff": "fix: KI-Transparenz und Cover-Provenienz absichern"
-            }
-          ],
-          "commits_art": "seit-signatur"
-        },
-        {
-          "pfad": "layouts/_partials/cover.html",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "6c7daa18e",
-              "datum": "2026-11-04",
-              "betreff": "fix: KI-Transparenz und Cover-Provenienz absichern"
-            }
-          ],
-          "commits_art": "seit-signatur"
-        },
-        {
-          "pfad": "scripts/generate_covers.py",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "6c7daa18e",
-              "datum": "2026-11-04",
-              "betreff": "fix: KI-Transparenz und Cover-Provenienz absichern"
-            }
-          ],
-          "commits_art": "seit-signatur"
-        }
-      ],
-      "files_sha256": "5c7f33cb3835c76d870f4ec97895db7eeb5503712a62c9d8406dfd7a04c905b5",
-      "prev_sha256": null
-    },
     {
       "date": "2026-11-05",
       "art": "set-current",
@@ -162,7 +109,7 @@
         }
       ],
       "files_sha256": "ba1a4805b392ea4e0150946f5118be8e04aeebecfcaaafe88a18c2d9dc0196f6",
-      "prev_sha256": "65eb7bf0571b754367ae7bc5418979e0943927dfa9330ce002b45d3eaa39271d"
+      "prev_sha256": null
     },
     {
       "date": "2026-11-06",
@@ -424,8 +371,38 @@
           "commits_art": "letzte-commits"
         }
       ],
-      "prev_sha256": "be63efba038f3db4241c8b63a6e14f03b939158fe295d5563e6bffce317eaecb",
-      "files_sha256": "8ac29d0fbb23b33c2ba25ce26b5c9ef6281a3d7d65173730a23f1fe349aed7df"
+      "files_sha256": "8ac29d0fbb23b33c2ba25ce26b5c9ef6281a3d7d65173730a23f1fe349aed7df",
+      "prev_sha256": "be63efba038f3db4241c8b63a6e14f03b939158fe295d5563e6bffce317eaecb"
+    },
+    {
+      "date": "2026-12-02",
+      "art": "heal",
+      "head": "49e12a7",
+      "geaendert": [
+        "data/skill_portfolio.yaml"
+      ],
+      "herkunft": [
+        {
+          "pfad": "data/skill_portfolio.yaml",
+          "klasse": "fest",
+          "urteil": "VERSIEGELBAR",
+          "commits": [
+            {
+              "sha": "49e12a7",
+              "datum": "2026-12-02",
+              "betreff": "fix(skills): Belegpfad des Themas „wettbewerb\" aufs Archiv ziehen"
+            },
+            {
+              "sha": "a400e74",
+              "datum": "2026-12-02",
+              "betreff": "chore(deps): bump minimatch (#1443)"
+            }
+          ],
+          "commits_art": "letzte-commits"
+        }
+      ],
+      "prev_sha256": "9cb5bc1003268c905b034f5b914c8b7c0ffb4ae872abf639dd5b6cb8e4704a1a",
+      "files_sha256": "64a329099cff915ac9b4d989ba9f0a1cb852618cf1cd7139ddc9eccd9330bc65"
     }
   ]
 }
