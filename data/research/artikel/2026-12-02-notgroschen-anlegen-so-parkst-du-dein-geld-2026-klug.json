@@ -1,0 +1,74 @@
+{
+  "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+  "titel": "Notgroschen anlegen: So parkst du dein Geld 2026 klug",
+  "erzeugt": "2026-12-02 09:58 UTC",
+  "faellig": {
+    "faellig": true,
+    "prio": 0,
+    "klasse": "YMYL",
+    "grund": "Erstrecherche – noch nie faktengeprüft",
+    "alter_tage": null,
+    "intervall": 45,
+    "frist": null,
+    "restlaufzeit": null
+  },
+  "geo": {
+    "punkte": 3,
+    "maximum": 6,
+    "prozent": 50,
+    "offen": [
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
+      "Mindestens eine Tabelle (extrahierbare Struktur)",
+      "Sichtbares Prüfdatum (`faktencheck:`)"
+    ],
+    "treffer": {
+      "kurzantwort": true,
+      "faq": true,
+      "quellen": false,
+      "zahlen": true,
+      "tabelle": false,
+      "faktencheck": false
+    }
+  },
+  "treffer": [
+    {
+      "titel": "Referenzseite bundesbank.de",
+      "url": "https://www.bundesbank.de/de/presse/pressenotizen",
+      "datum": "",
+      "quelle": "bundesbank.de",
+      "kanal": "web",
+      "auszug": "URL Source: https://www.bundesbank.de/de/presse/pressenotizen\n\nFinal URL: https://www.bundesbank.de/de/presse/pressemitteilungen\n\nMarkdown Content:\n*   [Hauptnavigation](https://www.bundesbank.de/de/presse/pressemitteilungen#main-navigation \" Sprung zur Hauptnavigation\")\n*   [Suche](https://www.bundesbank.de/de/presse/pressemitteilungen#header-search \"Sprung zur Suche\")\n*   [Inhaltsbereich](https://www.bundesbank.de/de/presse/pressemitteilungen#main-content \"Sprung zum Inhaltsbereich\")\n\n*   [Kontakt](https://www.bundesbank.de/de/startseite/kontakt \"Kontakt\")\n*   [Glossar](https://www.bundesbank.de/de/startseite/glossar \"Glossar\")\n*   [Gebärdensprache](https://www.bundesbank.de/de/startseite/gebaerdensprache \"Gebärdensprache\")\n*   [Leichte Sprache](https://publikationen.bundesbank.de/publikationen-de/die-bundes-bank-in-leichter-sprache)\n*   [EN](https://www.bundesbank.de/en)\n\nSuche\n*   Suche\n*   Bankleitzahlen\n\n*   [Anmelden](https://www.bundesbank.de/de/startseite/anmelden \"Anmelden\")\n\n[![Image 1: Deutsche Bundesbank](https://www.bundesbank.de/resource/crblob/722082/6a4e8cec477af9daea8b48e194795928/472B63F073F071307366337C94F8C870/logo-data.svg)](https://www.bundesbank.de/de \"Deutsche Bundesbank\")\n\nNavigation anzeigen  Suche anzeigen \n*   [en](https://www.bundesbank.de/en \"English\")\n\n*   Bundesbank\n\n![Image 2: Schmuckbild für den Webseitenbereich \"Diversity, Equity & Inclusion\"\" ©Personalwerk](blob:http://localhost/a6ead9acc5af34cb22c78a05ed144ef7)© smallredgirl / Fotolia   Green Finance   Der Klimawandel stellt auch den Finanzsektor vor große Herausforderungen.Die Bundesbank unterstützt den Wandel hin zu einer kohlenstoffarmen Wirtschaft.  [Green Finance](https://www.bundesbank.de/de/bundesbank/green-finance)  ![Image 3: Finance Flash](https://www.bundesbank.de/resourc",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Deutsche Bundesbank",
+      "rang": 1,
+      "zitierbar": true
+    }
+  ],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die angenommene Tagesgeldzinsen von 3,5 % pro Jahr angegeben.",
+      "stelle": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026) angegeben.",
+      "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026);",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die Aussage, dass die Zinsen 2026 nicht mehr auf dem Nullpunkt seien, angegeben.",
+      "stelle": "Im Jahr 2026 hat sich der Markt stabilisiert. Die Zinsen sind nicht mehr auf dem Nullpunkt.",
+      "beleg": ""
+    }
+  ],
+  "fehler": [
+    "Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
+  ],
+  "fassung_sha256": "a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174",
+  "text_sha256": "ac47107d0d4269d1e9b76c71fd81bb4edf9e242ab292b515e85d65cce917e8c9",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
+}

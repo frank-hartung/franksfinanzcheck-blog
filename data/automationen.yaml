@@ -220,7 +220,8 @@ regeln:
             4. Token noch gültig? → `docs/RUNBUCH-SOCIAL-SECRETS.md`
 
             Dauerheilung dieser Fehlerklasse:
-            `MASTODON-SENDEAUSFALL-716-DAUERHEILUNG-PREMIUM-2026-10-12.md`
+            `docs/archiv/MASTODON-SENDEAUSFALL-716-DAUERHEILUNG-PREMIUM-2026-10-12.md`
+            (Vorgangsbericht, seit der Aufräumung 02.12.2026 im Archiv)
       # Schritt 3 – Heilung erfolgreich: Nachweis in der Task-History, kein
       # Incident. Ein Alarm, der das Problem schon gelöst hat, trainiert nur
       # das Wegklicken.

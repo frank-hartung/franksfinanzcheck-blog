@@ -22,7 +22,12 @@ name: Spam-Schutz-Wache
 
 on:
   schedule:
-    - cron: "38 11 * * *"    # täglich 07:41 MESZ (TEST: sofortiger Auslöser für 11:38 UTC)
+    # REPARATUR 02.12.2026: Hier stand "38 11 * * *" mit dem Vermerk
+    # „TEST: sofortiger Auslöser" – ein Vergessenes Test-Intervall. Der Lauf
+    # feuerte dadurch täglich um 11:38 UTC, also SECHS STUNDEN nach der
+    # Endredaktion, während der Kopf dieser Datei (und die Alert-Kette) ihn
+    # um 05:41 UTC erwartet – die Wache prüfte den Handshake also zu spät.
+    - cron: "41 5 * * *"    # täglich 05:41 UTC (07:41 MESZ) – vor der Endredaktion (05:48)
   workflow_dispatch:
     inputs:
       aktion:

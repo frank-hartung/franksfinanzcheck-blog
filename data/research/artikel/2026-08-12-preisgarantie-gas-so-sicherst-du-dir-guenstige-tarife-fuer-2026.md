@@ -1,13 +1,13 @@
 # Faktenfrische: Preisgarantie Gas: So sicherst du günstige Tarife
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-01 11:27 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 11:51 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** 34 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
+- **Fälligkeit:** 31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
 - **GEO-Reife:** 6/6 (100 %)
-- **Suchbegriffe:** Preisgarantie Gas 2026, Gastarife mit Preisgarantie, Gaspreise absichern, Gasanbieter Festpreis, Heizkosten 2026 senken, Preisgarantie Gas, Strompreis, Gaspreis, Energie, Heizkosten, Photovoltaik, Grundversorgung
+- **Suchbegriffe:** Preisgarantie Gas 2026, Gastarife mit Preisgarantie, Gaspreise absichern, Gasanbieter Festpreis, Heizkosten 2026 senken, Preisgarantie Gas, Gasanbieter mit Preisgarantie, Gaspreisentwicklung 202, Strompreis, Gaspreis, Energie, Heizkosten
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
 
 ## Fundstellen
@@ -22,24 +22,50 @@
 > *   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)
 >     *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)
 > 
-> *   [Breitbandversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)
->         *   [Kupfer-Glas-Migration](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)
->         *   [Funk und Frequenzen](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)
->   
+> *   [Digitales und Telekommunikation](https://www.bundesnetzagentur.de/DE/Vportal/TK/start.html)
+>     *   [Energie](https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html)
+>     *   [Post](https://www.bundesnetzagentur.de/DE/Vportal/Post/start.html)
+>     *   [Anfragen und Beschwerden](https://www.bundesnetzagentur.de/DE/Vportal/AnfragenBeschwerden/start.ht
+
+### Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels
+
+- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
+- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html>
+
+### Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün
+
+- · Signal · Herausgeber: Verbraucherzentrale – Energie · Thu, 29 Oct 2026
+- Quelle: <https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen>
+
+> &amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband prüft eine Sammelklage gegen die Münch Energie GmbH &amp;amp; Co. KG, die hinter der Marke grüüün steht. Das Unternehmen hat kurzfristig angekündigt, die Belieferung von Privatkund:innen zum 31. Oktober 2026 einzustellen. Dabei hatte grüüün zuvor mit einer Preisgarantie von zehn Jahren geworben. &amp;amp;lt;/p&amp;amp;gt;
+
+### Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen
+
+- · Signal · Herausgeber: Verbraucherzentrale – Energie · Tue, 20 Oct 2026
+- Quelle: <https://www.vzbv.de/pressemitteilungen/energie-grundversorgung-verbraucherzentrale-fuer-mehr-schutz-vor-hohen-preisen>
+
+> &amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;
+
+### Sammelklage gegen Extraenergie erfolgreich
+
+- · Signal · Herausgeber: Verbraucherzentrale – Energie · Tue, 06 Oct 2026
+- Quelle: <https://www.vzbv.de/urteile/sammelklage-gegen-extraenergie-erfolgreich>
+
+> &amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Hamm hat der Sammelklage des Verbraucherzentrale Bundesverbands gegen die ExtraEnergie GmbH im Wesentlichen stattgegeben. Das Gericht bestätigt damit, dass mehrere Preiserhöhungen unzulässig waren, die ExtraEnergie 2022 vorgenommen hat.  &amp;amp;lt;/p&amp;amp;gt;
+
+### Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten
+
+- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
+- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html>
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Die im Artikel genannte Ersparnis-Berechnung der Bundesnetzagentur für Januar 2026 (360 €) wird durch die allgemeine Übersichtsseite der Behörde nicht gestützt. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
-- **luecke** – Für den angeführten BDEW-Durchschnittspreis von 11,93 Cent/kWh fehlt in den Recherche-Fundstellen ein entsprechender Beleg. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
-- **luecke** – Der Artikel lässt den in der Quelle explizit genannten Regulierungsrahmen der 'Unternehmenspflichten' unerwähnt, der für den Schutz der Verbraucher beim Anbieterwechsel zentral ist. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **luecke** – Keine Quelle aus den bereitgestellten URLs bestätigt die Pflicht zur ein‑monatigen Vorabinformation bei Preisänderungen für Haushaltskunden. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **luecke** – Die genannten Sonderkündigungsrechte bei einseitiger Preiserhöhung werden in den bereitgestellten Quellen nicht behandelt. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **luecke** – Keine der angegebenen Quellen erklärt die Funktionsweise von Pakettarifen und die mögliche Verfall‑Risiken bei Unterverbrauch. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)
-- Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

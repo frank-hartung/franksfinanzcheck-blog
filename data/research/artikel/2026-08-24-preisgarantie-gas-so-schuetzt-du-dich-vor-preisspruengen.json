@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
-  "titel": "Preisgarantie Gas: Was bei Preiserhöhung hilft",
-  "erzeugt": "2026-11-01 11:29 UTC",
+  "titel": "Preisgarantie Gas: So prüfst du das Schreiben",
+  "erzeugt": "2026-12-02 11:52 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "saisonal",
-    "grund": "34 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
-    "alter_tage": 34,
+    "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 31,
     "intervall": 30,
-    "frist": "2026-10-28",
-    "restlaufzeit": -4
+    "frist": "2026-12-01",
+    "restlaufzeit": -1
   },
   "geo": {
     "punkte": 6,
@@ -39,39 +39,101 @@
       "herausgeber": "Bundesnetzagentur",
       "rang": 1,
       "zitierbar": true
+    },
+    {
+      "titel": "Sammelklage gegen Extraenergie erfolgreich",
+      "url": "https://www.vzbv.de/urteile/sammelklage-gegen-extraenergie-erfolgreich",
+      "datum": "Tue, 06 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Hamm hat der Sammelklage des Verbraucherzentrale Bundesverbands gegen die ExtraEnergie GmbH im Wesentlichen stattgegeben. Das Gericht bestätigt damit, dass mehrere Preiserhöhungen unzulässig waren, die ExtraEnergie 2022 vorgenommen hat.  &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 2,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
+      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html",
+      "datum": "",
+      "quelle": "Bundesnetzagentur – Pressemitteilungen",
+      "kanal": "rss",
+      "auszug": "",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen",
+      "datum": "Thu, 29 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband prüft eine Sammelklage gegen die Münch Energie GmbH &amp;amp; Co. KG, die hinter der Marke grüüün steht. Das Unternehmen hat kurzfristig angekündigt, die Belieferung von Privatkund:innen zum 31. Oktober 2026 einzustellen. Dabei hatte grüüün zuvor mit einer Preisgarantie von zehn Jahren geworben. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen",
+      "url": "https://www.vzbv.de/pressemitteilungen/energie-grundversorgung-verbraucherzentrale-fuer-mehr-schutz-vor-hohen-preisen",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
+      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
+      "datum": "",
+      "quelle": "Bundesnetzagentur – Pressemitteilungen",
+      "kanal": "rss",
+      "auszug": "",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
+      "rang": 9,
+      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Artikel behauptet, dass eine Preisänderung meist einen Monat vorher angekündigt werden muss, ohne dafür eine Quelle anzugeben.",
+      "text": "Keine Quelle belegt, dass für die Grundversorgung strengere Regeln nach § 5 StromGVV/GasGVV gelten.",
+      "stelle": "Für die Grundversorgung gelten strengere Regeln nach § 5 StromGVV/GasGVV.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     },
     {
       "typ": "luecke",
-      "text": "Der angegebene durchschnittliche Gaspreis von 11,93 Cent/kWh für 2026 (laut BDEW) wird nicht durch eine Quelle belegt.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-    },
-    {
-      "typ": "luecke",
-      "text": "Die Angabe, dass die Verbraucherzentrale etwa 6 % weniger Heizenergie pro Grad niedrigerer Raumtemperatur nennt, fehlt eine Quellenangabe.",
+      "text": "Keine Quelle belegt, dass beim Lieferantenwechsel der technische Anschluss unverändert bleibt und bei Verzögerung Grund‑ oder Ersatzversorgung greift.",
+      "stelle": "Beim Wechsel bleibt der technische Anschluss unverändert. Verzögert sich der Start, greift die Grund- oder Ersatzversorgung.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     },
     {
       "typ": "praezision",
-      "text": "Die Aussage, dass man „in der Regel“ zum Zeitpunkt der Preisänderung Sonderkündigungsrecht hat, ist unpräzise und wird nicht durch eine konkrete Regelung belegt.",
+      "text": "Die pauschale Aussage, dass bei jeder einseitigen Preisänderung grundsätzlich Sonderkündigungsrecht besteht, ist zu allgemein und nennt keine gesetzlichen Voraussetzungen.",
+      "stelle": "Bei einer einseitigen Preisänderung kannst du grundsätzlich zum Zeitpunkt der Änderung Sonderkündigen; Ausnahmen sind möglich.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     },
     {
       "typ": "praezision",
-      "text": "Die Behauptung, dass eine Preisgarantie einen Teil des Risikos auf den Anbieter überträgt und dafür ein höherer Startpreis üblich ist, fehlt eine konkrete Quelle und bleibt vage.",
+      "text": "Unklar, welche Preisbestandteile exakt von einer Preisgarantie erfasst werden; die Aussage fehlt an einer konkreten Definition.",
+      "stelle": "Eine Garantie schützt nur die ausdrücklich erfassten Preisbestandteile.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     }
   ],
-  "fehler": [
-    "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (<urlopen error timed out>)",
-    "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "d672bc8e4ec87074bdad74b3013c4a007b5d097501cbe52d3b362956e2edea51",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
+  "fehler": [],
+  "fassung_sha256": "48302397b882ebe34f384d91f71c55242c6ec3c8f35f8aef0f2b2cb232cc2777",
+  "text_sha256": "e9878de04359da89189478285d4cbf49a5fadbfe4ebdf9cf6aff603be9c8d825",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

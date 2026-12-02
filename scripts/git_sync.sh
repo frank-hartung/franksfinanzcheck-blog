@@ -1313,6 +1313,58 @@ trigger_notbremse() {
 #    und in der PR-Suite.
 #    $1 = staged (Vollbedienung, Standard) | push (--push-only)
 # ========================================================================
+# ========================================================================
+#  ABGELEITETE REGISTER FOLGEN IHRER QUELLE – IM SELBEN COMMIT (02.12.2026)
+#  ----------------------------------------------------------------------
+#  DIE KLASSE, zum dritten Mal:
+#    09.11.2026  `data/fachpruefung_register.yaml` – Heiler ändert Inhalt,
+#                Ableitung blieb alt -> später roter Lieferketten-Job.
+#    21.11.2026  `BEFUND-AKTE.md` – eigener Nachzug, eigene Sonderregel.
+#    02.12.2026  `data/lcp_images.json` und `F4-ENTSCHEIDUNGSVORLAGE.md` –
+#                beide liefen ihrer Quelle hinterher; der Regression-Job war
+#                rot, obwohl der Bestand korrekt war (nur die Kopie war falsch).
+#  Jedes Mal wurde die Klasse als Einzelfall geheilt. Der nächste Fall wäre
+#  Nummer fünf. Deshalb steht der Nachzug jetzt HIER, im einzigen Push-
+#  Trichter des Hauses (alle Bot-Commits laufen über git_sync.sh): Das
+#  Verzeichnis in `abgeleitete_register.py` ist die Liste, `--push-only` zieht
+#  sie alle nach und meldet, was sich geändert hat. Ein neues Register
+#  braucht damit KEINEN neuen Workflow-Schritt mehr – nur einen Eintrag.
+#
+#  Heiler, kein Gate: Scheitert ein Schreiber, wird gewarnt und weiterge-
+#  pusht. Was offen bleibt, meldet `abgeleitete_register.py --check` (und
+#  damit `scripts/tests/test_abgeleitete_register.py`) hart.
+#  $1 = staged | push  (nur `staged` zieht; bei `push` ist der Commit fertig)
+# ========================================================================
+abgeleitete_register_nachziehen() {
+  local modus="${1:-staged}" ausgabe="" status=0 datei gezogen=0
+  [ -f scripts/abgeleitete_register.py ] || return 0
+  [ "$modus" = "staged" ] || return 0
+  if [ "${DRY_RUN:-0}" = "1" ]; then
+    echo "DRY_RUN – abgeleitete Register bleiben unangetastet."
+    return 0
+  fi
+  if ! command -v python3 >/dev/null 2>&1; then
+    echo "::warning::git_sync.sh: python3 fehlt – abgeleitete Register ungeprüft (kein Nachzug)."
+    return 0
+  fi
+  ausgabe="$(python3 scripts/abgeleitete_register.py --push-only 2>&1)" || status=$?
+  if [ "$status" -ne 0 ]; then
+    echo "::warning::git_sync.sh: Nachzug abgeleiteter Register nicht möglich – sie bleiben, wie sie sind: $(printf '%s' "$ausgabe" | tail -n 2 | tr '\n' ' ')"
+    return 0
+  fi
+  while IFS= read -r datei; do
+    [ -n "$datei" ] || continue
+    [ -f "$datei" ] || continue
+    git add -- "$datei" || true
+    gezogen=$((gezogen + 1))
+  done < <(printf '%s\n' "$ausgabe" | sed -n 's/^ÄNDERUNG //p')
+  if [ "$gezogen" -gt 0 ]; then
+    echo "git_sync.sh: $gezogen abgeleitete(s) Register nachgezogen (kein neuer Inhalt):"
+    printf '%s\n' "$ausgabe" | sed -n 's/^ÄNDERUNG /  ↻ /p' | head -n 6 || true
+  fi
+  return 0
+}
+
 abbildungen_nachziehen() {
   local modus="${1:-staged}" ausgabe="" status=0 datei gezogen=0
   [ -f scripts/abbildungen_ableiten.py ] || return 0
@@ -1448,6 +1500,17 @@ if [ "$PUSH_ONLY" = "1" ]; then
     fi
   fi
 
+  # 02.12.2026: Dasselbe für das GANZE Verzeichnis der Ableitungen – wer
+  # selbst committet (Fremd-Workflow mit `git add -A`), bekommt die
+  # Nachzügler hier als eigenen Commit hinterhergeschoben. Eine Regel,
+  # fünf Register, kein weiterer Sonderfall in den Workflows.
+  abgeleitete_register_nachziehen push
+  if ! git diff --cached --quiet 2>/dev/null; then
+    if git commit -q -m "chore(register): abgeleitete Register aus der Quelle nachgezogen"; then
+      echo "git_sync.sh: abgeleitete Register als eigener Commit angehängt."
+    fi
+  fi
+
   # Nichts zu pushen? Dann ist alles gut (z. B. identischer Commit
   # eines parallelen Laufs) – kein Fehler.
   #
@@ -1519,6 +1582,12 @@ abbildungen_nachziehen staged
 # Befund-Akte in DENSELBEN Commit – sonst meldet die Nachlauf-Wache sie
 # Stunden später als „veraltet auf main“ (#1229/#1251/#1252).
 faktenfrische_akte_nachziehen staged
+
+# 02.12.2026: Das Verzeichnis in scripts/abgeleitete_register.py ist die
+# EINE Liste der Ableitungen; sie folgen ihrer Quelle im selben Commit.
+# Steht VOR dem Leer-Test, damit ein Nachzug einen sonst leeren Commit
+# sichtbar macht (statt ihn still zu verwerfen).
+abgeleitete_register_nachziehen staged
 
 if [ "$staged" -eq 0 ] || git diff --cached --quiet; then
   echo "git_sync.sh: keine Änderungen – nichts zu committen."

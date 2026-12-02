@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 01.12.2026 08:47 (Europe/Berlin)  
+> Automatisch aktualisiert: 02.12.2026 08:02 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -13,8 +13,6 @@
 ## Kommende Beiträge
 
 ### Mi, 02. Dezember 2026
-- **07:30** ⏳ Frugalismus für Einsteiger: Mit kleinen Schritten sparen — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/
 - **11:30** ⏳ Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten/
 ### Fr, 04. Dezember 2026
@@ -41,9 +39,15 @@
   https://franksfinanzcheck.de/posts/2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt/
 - **11:30** ⏳ Finanzielle Freiheit: Wie du eine Sparroutine aufbaust — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/
+### Mi, 16. Dezember 2026
+- **07:30** ⏳ DSL-Tarif für dein Zuhause: Das passende Angebot finden — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/
+- **11:30** ⏳ Sparen im Herbst: Spartipps für die goldene Jahreszeit — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/
 
 ## Zuletzt veröffentlicht
 
+- ✅ 02.12.2026 08:02 · Frugalismus für Einsteiger: Mit kleinen Schritten sparen → https://mastodon.social/@FranksFinanzcheck/117715433956474853
 - ✅ 30.11.2026 18:05 · Energieeffiziente Geräte: So sinken deine Fixkosten → https://mastodon.social/@FranksFinanzcheck/117706480429272647
 - ✅ 30.11.2026 05:08 · Kreditkarte vergleichen: Kostenlos und sicher zahlen → https://mastodon.social/@FranksFinanzcheck/117703422263603681
 - ✅ 28.11.2026 00:33 · Mesh-WLAN nachrüsten: Wann lohnt sich die Investition? → https://mastodon.social/@FranksFinanzcheck/117691019121580551
@@ -53,7 +57,6 @@
 - ✅ 24.11.2026 04:22 · Geschirrspüler voll beladen: Wasser und Strom sparen → https://mastodon.social/@FranksFinanzcheck/117669268722299454
 - ✅ 23.11.2026 17:08 · September-Roadtrip: Clevere Wege zum Mietwagen-Schnäppchen → https://mastodon.social/@FranksFinanzcheck/117666620863784302
 - ✅ 22.11.2026 23:27 · Wohngebäudeversicherung Vergleich: Worauf du achten musst → https://mastodon.social/@FranksFinanzcheck/117662445287551543
-- ✅ 20.11.2026 23:15 · Wie viel Bandbreite brauchst du fürs Streaming? → https://mastodon.social/@FranksFinanzcheck/117651076043563430
 
 ## Zurückgestellt (Autopilot hat blockiert)
 

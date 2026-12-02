@@ -1,6 +1,6 @@
 # SUCHRADAR – Status
 
-> Stand: 2026-11-30 19:36:22 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
+> Stand: 2026-12-02 02:34:44 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
 > Schlüssellos · 0 € · Anleitung: `docs/ANLEITUNG-SUCHRADAR.md`
 
 ## Lauf
@@ -12,7 +12,7 @@
 | Aus dem Zwischenspeicher | 0 |
 | Fehlgeschlagen | 2 |
 | Übersprungen (Budget) | 0 |
-| Treffer gesamt | 173 |
+| Treffer gesamt | 194 |
 | Davon organisch | 0 |
 | Eigene Treffer | 0 von 23 Anfragen |
 
@@ -22,7 +22,7 @@
 |---|---|
 | Anfragen mit echtem Suchindex | 0 von 23 |
 | Anfragen nur mit Wissens-Rückfall | 23 |
-| Organische Treffer | 0 von 173 |
+| Organische Treffer | 0 von 194 |
 | Rückfall-Anteil | 100 % |
 | Aussagekraft | keine |
 

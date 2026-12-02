@@ -41,15 +41,8 @@ quellen:
   - titel: "Lieferantenwechsel"
     url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/artikel.html"
     herausgeber: "Bundesnetzagentur"
-faktencheck: 2026-11-02
+faktencheck: 2026-12-02
 ---
-
-
-
-
-
-
-
 
 Willst du deine [Gasrechnung senken](../../posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/), solltest du im Spätsommer handeln. Eine Stunde im September erspart dir den hektischen Samstag im November. Nicht, weil jeder Check automatisch hunderte Euro bringt. Sondern weil du so früh siehst, ob Tarif, Abschlag, Heizkörper oder Fachbetrieb deine Aufmerksamkeit brauchen.
 
@@ -110,7 +103,7 @@ Notiere außerdem:
 
 - Ende der Mindestlaufzeit,
 - [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/),
-- Ende der Preisgarantie,
+- Ende der [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/),
 - Kosten ohne Bonus,
 - Zahlungsweise.
 
@@ -189,7 +182,7 @@ Schreibe jeden Fund in eine von drei Spalten.
 - Deutlich zu hoher Gesamtpreis,
 - Preisgarantie endet,
 - Bonusjahr läuft aus,
-- Laufzeit oder [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) beachten,
+- Laufzeit oder Kündigungsfrist beachten,
 - Abschlag passt nicht zu erwarteten Kosten.
 
 Mehr als drei Sofortaufgaben brauchst du nicht. Der Rest bekommt einen Termin.

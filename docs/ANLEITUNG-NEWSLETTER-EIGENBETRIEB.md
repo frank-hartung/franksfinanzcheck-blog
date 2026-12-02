@@ -9,7 +9,7 @@ Die übrigen Newsletter-Dokumente hängen daran:
 |---|---|
 | Marke, Blöcke, QA, Betreff, Themen | [ANLEITUNG-NEWSLETTER-STUDIO.md](ANLEITUNG-NEWSLETTER-STUDIO.md) |
 | Rechtstexte (Datenschutz-Abschnitt) | [NEWSLETTER-RECHTSTEXT-VORLAGE.md](NEWSLETTER-RECHTSTEXT-VORLAGE.md) |
-| Abmeldelink + Formular (UWG/DSGVO, Testversand) | [NEWSLETTER-ABMELDE-RECHT-2026-09-25.md](../NEWSLETTER-ABMELDE-RECHT-2026-09-25.md) |
+| Abmeldelink + Formular (UWG/DSGVO, Testversand) | [NEWSLETTER-ABMELDE-RECHT-2026-09-25.md](archiv/NEWSLETTER-ABMELDE-RECHT-2026-09-25.md) |
 | Mail-Weiterleitung `news@` (Cloudflare Email Routing) | [E-MAIL-WEITERLEITUNG-CLOUDFLARE.md](E-MAIL-WEITERLEITUNG-CLOUDFLARE.md) |
 | Zustellbarkeits-Wache (Regeln C/B/S) | `scripts/newsletter_zustellbarkeit.py` (Regeltexte in den Befunden) |
 

@@ -64,7 +64,7 @@ ausgeschlossen. Die beiden Beacon-Domains (`static.cloudflareinsights.com` bei
 Pflicht: Cloudflare injiziert Web Analytics an der Edge; ohne die Freigabe
 blockiert der Browser den Beacon. Genau dieser Zustand war live messbar und
 hat den Layout-Audit falsch rot gemacht — siehe
-[`CSP-HERMETIK-HIGHEND-2026-11-21.md`](../CSP-HERMETIK-HIGHEND-2026-11-21.md).
+[`CSP-HERMETIK-HIGHEND-2026-11-21.md`](../docs/archiv/CSP-HERMETIK-HIGHEND-2026-11-21.md).
 
 **Dieselben acht Kopfzeilen stehen seit 27.10.2026 auch in
 `static/_headers`** — für den Fall, dass der Blog auf Cloudflare Pages oder

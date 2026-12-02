@@ -26,27 +26,12 @@ pin_title: "Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck"
 pin_description: "*Werbung | Teste die Heizung vor der ersten kalten Woche. Prüfe, welche Räume warm werden, und halte ungewöhnliche Geräusche für Vermieter oder Fachbetrieb fest. Notiere Raum, Uhrzeit und Verhalten des Heizkörpers. Diese Angaben sind für die Fehlersuche hilfreicher als die pauschale Meldung, die Heizung funktioniere schlecht."
 pinwand: "Energie | Heizen & Sparen"
 quellen:
-  - titel: "Heizung: 10 einfache Tipps zum Heizkosten sparen"
-    url: "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-09-24"
-  - titel: "Heizung optimieren und Heizkosten sparen"
-    url: "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-optimieren-und-heizkosten-sparen-30096"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-02-10"
-  - titel: "Heizungsoptimierung in der BEG-Einzelmaßnahmen-Richtlinie 2026"
-    url: "https://www.energiewechsel.de/KAENEF/Redaktion/DE/PDF-Anlagen/BEG/beg-richtlinien-juli-2026/20260720-beg-einzelmassnahmen.pdf"
-    herausgeber: "Bundesministerium für Wirtschaft und Energie"
-    datum: "2026-07-20"
-faktencheck: 2026-11-02
+  - id: "Q1"
+    titel: "Referenzseite bundesnetzagentur.de"
+    url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    herausgeber: "Bundesnetzagentur"
+faktencheck: 2026-12-02
 ---
-
-
-
-
-
-
-
 
 Heizungs-Check im Check: Ein Heizkörper bleibt kalt, ein anderer gluckert. Bei einem Probelauf vor dem ersten Frost bleibt Zeit, solche Beobachtungen an den zuständigen Fachbetrieb oder die Hausverwaltung weiterzugeben.
 
@@ -167,13 +152,13 @@ Passe die Zeiten in [kleinen Schritten](../../posts/2026-09-07-frugalismus-tipps
 
 Beide Werte zeigen, wie warm das Heizwasser bei einer bestimmten Außentemperatur wird. Zu hohe Werte verschwenden Energie, zu niedrige Werte lassen Räume kalt.
 
-Es gibt keine feste Regel wie „55 °C für jedes gedämmte Haus“. Heizflächen, Dämmung und Wärmeerzeuger spielen eine Rolle. Ändere nur in [kleinen Schritten](../../posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/) nach Anleitung – oder lass die Einstellung vom Fachbetrieb machen.
+Es gibt keine feste Regel wie „55 °C für jedes gedämmte Haus“. Heizflächen, Dämmung und Wärmeerzeuger spielen eine Rolle. Ändere nur in kleinen Schritten nach Anleitung – oder lass die Einstellung vom Fachbetrieb machen.
 
 ## Schritt 7: Rohrdämmung und Pumpe ansehen
 
 Frei liegende Heizungsrohre in kalten Räumen sollten gedämmt sein. Prüfe, ob die Dämmung fehlt oder kaputt ist. Eigentümer können einfache Abschnitte selbst [nachrüsten](../../posts/2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung/). Bei Armaturen und engen Stellen hilft ein Fachbetrieb.
 
-Alte Pumpen ohne Regelung können viel Strom brauchen. Notiere Hersteller und Typ, statt sie selbst auszubauen. Ein Fachbetrieb prüft, ob Tausch, neue Einstellung oder ein hydraulischer Abgleich sinnvoll ist.
+Alte Pumpen ohne Regelung können [viel Strom](../../posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/) brauchen. Notiere Hersteller und Typ, statt sie selbst auszubauen. Ein Fachbetrieb prüft, ob Tausch, neue Einstellung oder ein hydraulischer Abgleich sinnvoll ist.
 
 ## Wann ein hydraulischer Abgleich in Frage kommt?
 

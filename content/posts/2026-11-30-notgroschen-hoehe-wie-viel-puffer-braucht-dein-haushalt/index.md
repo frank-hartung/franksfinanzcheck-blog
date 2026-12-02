@@ -47,6 +47,7 @@ quellen:
 faktencheck: "2026-11-30"
 ---
 
+
 Notgroschen höhe im Check: Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt am Montagmorgen den Geist auf. Am Dienstag macht der Auspuff deines Autos seltsame Geräusche. Solche Momente prüfen deine Nerven und dein Bankkonto. Ohne einen Plan greifst du jetzt zum teuren Dispokredit.
 
 Ein kluger Haushalt sorgt jedoch vor. Die zentrale Frage dabei lautet: Welche **[notgroschen](../../posts/2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster/) Höhe** ist für deine individuelle Situation angemessen? Es geht nicht nur um eine bloße Zahl.
@@ -159,7 +160,7 @@ Ein weiterer Fehler ist die falsche Lagerung. Wer sein Geld auf einem unverzinst
 
 Vergleiche regelmäßig die Konditionen. Im Sinne des 4K-Prüfpfads solltest du "Konditionen rechnen". Ein Wechsel des Tagesgeldanbieters kann über das Jahr gesehen einen Unterschied machen.
 
-Vermeide es auch, den Puffer zu groß werden zu lassen. Wenn du 50.000 € auf dem [Tagesgeldkonto](../../posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/) liegen hast, deine Ausgaben aber nur 2.000 € betragen, verschenkst du Renditechancen. Alles, was über dein definiertes Sicherheitsziel hinausgeht, gehört in renditestärkere Anlagen wie breit gestreute Indexfonds. So hältst du "Kurs" bei deiner Vermögensplanung.
+Vermeide es auch, den Puffer zu groß werden zu lassen. Wenn du 50.000 € auf dem Tagesgeldkonto liegen hast, deine Ausgaben aber nur 2.000 € betragen, verschenkst du Renditechancen. Alles, was über dein definiertes Sicherheitsziel hinausgeht, gehört in renditestärkere Anlagen wie breit gestreute Indexfonds. So hältst du "Kurs" bei deiner Vermögensplanung.
 
 ## So gehst du vor: Schritt für Schritt zum Puffer
 
