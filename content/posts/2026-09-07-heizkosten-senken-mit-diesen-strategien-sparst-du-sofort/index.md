@@ -38,16 +38,8 @@ quellen:
     url: "https://www.bdew.de/service/daten-und-grafiken/bdew-gaspreisanalyse/"
     herausgeber: "BDEW Bundesverband der Energie- und Wasserwirtschaft"
     datum: "2026-08-24"
-faktencheck: 2026-11-02
+faktencheck: 2026-12-02
 ---
-
-
-
-
-
-
-
-
 
 Heizkosten sinken selten durch einen Trick. Meist hilft eine einfache Mischung: ein Grad weniger, richtig lüften und freie Heizflächen. Lies dazu den Verbrauch regelmäßig ab.
 
