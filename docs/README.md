@@ -57,3 +57,44 @@ schlimmer als keine:
 
 Lokal prüfen: `npm run hygiene:check && npm run automationen:check`.
 Regelwerk für abgeschlossene Vorgänge: [`archiv/README.md`](archiv/README.md).
+
+**Wenn ein Lauf rot ist oder ein Eingriff ansteht:** zuerst
+[`BETRIEB-WARTUNGSLEITFADEN.md`](BETRIEB-WARTUNGSLEITFADEN.md) – dort steht
+die Reihenfolge (Annotationen lesen, Ableitung prüfen, dann erst Einzeltest),
+wer was prüft, und was man bewusst **nicht** von Hand macht.
+
+## Ableitungen folgen ihrer Quelle – im selben Commit
+
+Die häufigste Ursache roter Läufe im Haus war **keine** kaputte Funktion,
+sondern eine **veraltete Kopie**: Ein Register, eine Akte oder ein Manifest
+wird aus dem Bestand erzeugt, aber der Commit, der den Bestand ändert, zieht
+die Ableitung nicht mit. Der Bestand ist dann korrekt und der Test trotzdem
+rot (zuletzt am 01./02.12.2026: `data/lcp_images.json` und
+`F4-ENTSCHEIDUNGSVORLAGE.md`; vorher `data/fachpruefung_register.yaml` am
+09.11. und `BEFUND-AKTE.md` am 21.11. – viermal dieselbe Klasse).
+
+Deshalb gibt es genau **eine** Liste und **einen** Einhängepunkt:
+
+| Ort | Was | Rolle |
+| --- | --- | --- |
+| `scripts/abgeleitete_register.py` | Verzeichnis `REGISTER` (5 Einträge) | die Wahrheit: welches Artefakt hat welchen Schreiber |
+| `scripts/git_sync.sh` | ruft `--push-only` vor dem Commit | der Trichter, durch den **jeder** Bot-Commit geht |
+
+Ein neues abgeleitetes Artefakt braucht damit **keinen neuen
+Workflow-Schritt** – nur einen Eintrag im Verzeichnis. Der Selbsttest prüft,
+dass Schreiber existieren und Drift erkannt wird; der Test
+`scripts/tests/test_abgeleitete_register.py` hält fest, dass der Nachzug im
+Trichter bleibt, **vor** der Leer-Prüfung läuft und idempotent ist.
+
+```bash
+python3 scripts/abgeleitete_register.py            # Bericht
+python3 scripts/abgeleitete_register.py --check    # Exit 1, wenn veraltet
+python3 scripts/abgeleitete_register.py --fix      # alle nachziehen
+python3 scripts/abgeleitete_register.py --push-only # Nachzug für git_sync.sh
+python3 scripts/abgeleitete_register.py --selftest # Sabotage-Schutz
+```
+
+Warum das die Störanfälligkeit senkt: Der Nachzug ist ein Heiler, kein Gate
+(Exit 0 auch bei Scheitern eines Schreibers), und was offen bleibt, meldet
+`--check` hart. Damit kann weder ein fehlender Nachzug die Auslieferung
+einfrieren noch eine veraltete Kopie unbemerkt auf `main` liegen bleiben.
