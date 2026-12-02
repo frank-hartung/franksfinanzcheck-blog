@@ -1,6 +1,6 @@
 # 🗓️ Social-Media-Veröffentlichungskalender – Übersicht
 
-> Automatisch aktualisiert: 01.12.2026 08:47 (Europe/Berlin)
+> Automatisch aktualisiert: 02.12.2026 01:21 (Europe/Berlin)
 
 Für **jeden Kanal** gibt es hier einen eigenen, laufend aktualisierten Veröffentlichungskalender – als lesbare Markdown-Datei und als abonnierbare `.ics`-Datei fürs Handy, Outlook, Google- oder Apple-Kalender.
 
@@ -9,32 +9,19 @@ Für **jeden Kanal** gibt es hier einen eigenen, laufend aktualisierten Veröffe
 | Kanal | Status | Geplant | Nächster Beitrag | Kalender |
 |---|---|---:|---|---|
 | Mastodon | ⚪ Standby | 12 | Mi 02.12. 07:30 · Frugalismus für Einsteiger: Mit  | [md](mastodon.md) · [ics](mastodon.ics) |
-| Bluesky | ⚪ Standby | 30 | Di 01.12. 12:15 · Energieeffiziente Geräte: So sin | [md](bluesky.md) · [ics](bluesky.ics) |
-| LinkedIn | ⚪ Standby | 11 | Di 01.12. 11:45 · Energieeffiziente Geräte: So sin | [md](linkedin.md) · [ics](linkedin.ics) |
-| X (Twitter) | ⚪ Standby | 44 | Di 01.12. 08:45 · Gas-Anbieter wechseln: Strategie | [md](x.md) · [ics](x.ics) |
-| Threads | ⚪ Standby | 30 | Di 01.12. 09:15 · Gas-Anbieter wechseln: Strategie | [md](threads.md) · [ics](threads.ics) |
-| Facebook (Seite) | ⚪ Standby | 30 | Di 01.12. 09:45 · Geschirrspüler voll beladen: Was | [md](facebook.md) · [ics](facebook.ics) |
-| Instagram | ⚪ Standby | 9 | Di 01.12. 11:45 · Mehrwegflaschen Pfand: Was koste | [md](instagram.md) · [ics](instagram.ics) |
-| Pinterest | ⚪ Standby | 9 | Di 01.12. 10:15 · Sicher heizen: Welche Kosten sin | [md](pinterest.md) · [ics](pinterest.ics) |
+| Bluesky | ⚪ Standby | 30 | Mi 02.12. 08:15 · Gas-Anbieter wechseln: Strategie | [md](bluesky.md) · [ics](bluesky.ics) |
+| LinkedIn | ⚪ Standby | 11 | Mi 02.12. 07:45 · DSL-Wechselbonus sichern: So spa | [md](linkedin.md) · [ics](linkedin.ics) |
+| X (Twitter) | ⚪ Standby | 44 | Mi 02.12. 08:45 · Geld abheben im Ausland: Wo die  | [md](x.md) · [ics](x.ics) |
+| Threads | ⚪ Standby | 30 | Mi 02.12. 09:15 · Energieeffiziente Geräte: So sin | [md](threads.md) · [ics](threads.ics) |
+| Facebook (Seite) | ⚪ Standby | 30 | Mi 02.12. 09:45 · Mehrwegflaschen Pfand: Was koste | [md](facebook.md) · [ics](facebook.ics) |
+| Instagram | ⚪ Standby | 9 | Do 03.12. 11:45 · DSL-Wechselbonus sichern: So spa | [md](instagram.md) · [ics](instagram.ics) |
+| Pinterest | ⚪ Standby | 9 | Do 03.12. 10:15 · Geld abheben im Ausland: Wo die  | [md](pinterest.md) · [ics](pinterest.ics) |
 | Telegram (Kanal) | ⚪ Standby | 4 | Sa 05.12. 07:00 · Energieeffiziente Geräte: So sin | [md](telegram.md) · [ics](telegram.ics) |
 | Reddit | ⚪ Standby | 0 | – | [md](reddit.md) · [ics](reddit.ics) |
 | 🎬 Reels & Shorts | 🟢 aktiv | Di+Sa | Nächste Produktion | [md](video.md) · [ics](video.ics) |
 
 ## Nächste 14 Tage – alle Kanäle zusammen
 
-### Di, 01. Dezember 2026
-- **08:45** ⚪ X (Twitter) · _takeaway_ · Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten
-- **09:15** ⏳ Threads · _nutzen_ · Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten
-- **09:45** ⏳ Facebook (Seite) · _nutzen_ · Geschirrspüler voll beladen: Wasser und Strom sparen
-- **10:15** ⏳ Pinterest · _nutzen_ · Sicher heizen: Welche Kosten sind geschützt
-- **11:45** ⏳ LinkedIn · _nutzen_ · Energieeffiziente Geräte: So sinken deine Fixkosten
-- **11:45** ⏳ Instagram · _nutzen_ · Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand?
-- **12:15** ⏳ Bluesky · _nutzen_ · Energieeffiziente Geräte: So sinken deine Fixkosten
-- **13:15** ⏳ X (Twitter) · _nutzen_ · DSL-Wechselbonus sichern: So sparst du beim Internetvertrag
-- **15:15** ⏳ Facebook (Seite) · _nutzen_ · Geld abheben im Ausland: Wo die Gebühren wirklich entstehen
-- **16:15** ⏳ Threads · _nutzen_ · Geld abheben im Ausland: Wo die Gebühren wirklich entstehen
-- **18:15** ⏳ Bluesky · _nutzen_ · DSL-Wechselbonus sichern: So sparst du beim Internetvertrag
-- **19:15** ⏳ X (Twitter) · _nutzen_ · Geschirrspüler voll beladen: Wasser und Strom sparen
 ### Mi, 02. Dezember 2026
 - **07:30** ⏳ Mastodon · _zahl_ · Frugalismus für Einsteiger: Mit kleinen Schritten sparen
 - **07:45** ⏳ LinkedIn · _nutzen_ · DSL-Wechselbonus sichern: So sparst du beim Internetvertrag
@@ -208,6 +195,15 @@ Für **jeden Kanal** gibt es hier einen eigenen, laufend aktualisierten Veröffe
 - **07:45** ⏳ LinkedIn · _nutzen_ · Sicher heizen: Welche Kosten sind geschützt
 - **08:15** ⏳ Bluesky · _nutzen_ · Umzug mit Internet: Anschluss und Rufnummer mitnehmen
 - **08:45** ⏳ X (Twitter) · _nutzen_ · Einlagensicherung: Wie viel Guthaben geschützt ist
+- **09:15** ⏳ Threads · _nutzen_ · Umzug mit Internet: Anschluss und Rufnummer mitnehmen
+- **09:45** ⏳ Facebook (Seite) · _nutzen_ · Kreditkarte vergleichen: Kostenlos und sicher zahlen
+- **10:15** ⏳ Pinterest · _nutzen_ · DSL-Vergleich: So findest du den günstigsten Internettarif
+- **11:45** ⏳ Instagram · _nutzen_ · Grundlast messen: Wie viel Strom verbraucht dein Haushalt
+- **12:15** ⏳ Bluesky · _nutzen_ · Frugalismus für Einsteiger: Mit kleinen Schritten sparen
+- **13:15** ⏳ X (Twitter) · _nutzen_ · Finanzieller Puffer: Der Rechenweg in fünf Minuten
+- **15:15** ⏳ Facebook (Seite) · _nutzen_ · Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick
+- **16:15** ⏳ Threads · _nutzen_ · Frugalismus für Einsteiger: Mit kleinen Schritten sparen
+- **19:15** ⏳ X (Twitter) · _nutzen_ · Heizkosten senken: Raumtemperatur, Lüften, Heizkörper
 
 ---
 *Legende: ⏳ geplant · ✅ veröffentlicht · ⚪ Standby (Zugang fehlt) · 🚫 zurückgestellt.*  
