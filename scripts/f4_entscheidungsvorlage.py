@@ -315,6 +315,17 @@ def baue(stichtag: dt.date) -> str:
     return "\n".join(z)
 
 
+def collect() -> str:
+    """Die EINE Wahrheit über die Vorlage – für `--check`, das Schreiben und
+    `scripts/abgeleitete_register.py` (Selbsttest braucht `render`/`collect`).
+    """
+    return baue(bezugsdatum())
+
+
+def render(text: str) -> str:
+    return text
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="F4-Entscheidungsvorlage erzeugen")
     parser.add_argument("--check", action="store_true",

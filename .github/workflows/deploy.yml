@@ -886,12 +886,19 @@ jobs:
       - name: Index-Hygiene-Gate (Crawl-Fläche gegen Budget)
         run: |
           set +e
-          python3 scripts/index_hygiene_gate.py | tee indexhygiene.log
+          # 02.12.2026: NICHT in den Root schreiben. `indexhygiene.log` lag dort
+          # und wurde vom späteren „Gate-Heilungen committen" (`git add -A`) in
+          # denselben Commit gezogen – zusammen mit `hugo-build.log` war das die
+          # Quelle der Dauer-Konflikte „modify/delete" auf jedem Bot-Commit.
+          # Lauf-Protokolle gehören nach /tmp (so macht es der Hugo-Build in
+          # abhängigkeits- und affiliate-Workflows längst); die Wache
+          # `root_hygiene_wache.py` (W1) hält den Root frei.
+          python3 scripts/index_hygiene_gate.py | tee /tmp/indexhygiene.log
           gate_status=${PIPESTATUS[0]}
           {
             echo "### Index-Hygiene (Crawl-Fläche)"
             echo '```'
-            sed -n '1,80p' indexhygiene.log
+            sed -n '1,80p' /tmp/indexhygiene.log
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
           if [ "$gate_status" -ne 0 ]; then

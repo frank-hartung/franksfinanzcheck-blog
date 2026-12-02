@@ -219,5 +219,65 @@ class SchreiberIdempotenzTest(unittest.TestCase):
                 self.assertEqual(md.read_text(encoding="utf-8"), text)
 
 
+class PushTrichterTest(unittest.TestCase):
+    """02.12.2026: Der Nachzug steht im EINEN Push-Trichter, nicht im Workflow.
+
+    ANLASS: Der Regression-Job war rot, weil `data/lcp_images.json` und
+    `F4-ENTSCHEIDUNGSVORLAGE.md` ihrer Quelle hinterherliefen – dieselbe
+    Klasse wie `fachpruefung_register.yaml` (09.11.) und `BEFUND-AKTE.md`
+    (21.11.), jedes Mal als Einzelfall geheilt. Der Nachzug läuft jetzt in
+    `scripts/git_sync.sh`, durch den JEDER Bot-Commit geht. Diese Tests
+    halten die Einhängung fest, damit die Klasse nicht beim nächsten
+    Register von vorn beginnt.
+    """
+
+    GIT_SYNC = ROOT / "scripts" / "git_sync.sh"
+
+    def test_git_sync_zieht_das_verzeichnis_nach(self):
+        text = self.GIT_SYNC.read_text(encoding="utf-8")
+        self.assertIn("abgeleitete_register.py --push-only", text,
+                      "git_sync.sh zieht abgeleitete Register nicht mehr nach – "
+                      "dann läuft jede neue Ableitung ihrer Quelle wieder "
+                      "hinterher und der Regressions-Job wird rot")
+        self.assertIn("abgeleitete_register_nachziehen", text)
+
+    def test_nachzug_laeuft_vor_der_leer_pruefung(self):
+        """Sonst verwirft git_sync.sh einen Commit, der NUR aus Nachzug besteht."""
+        text = self.GIT_SYNC.read_text(encoding="utf-8")
+        nachzug = text.index("abgeleitete_register_nachziehen staged")
+        leer = text.index('if [ "$staged" -eq 0 ] || git diff --cached --quiet; then')
+        self.assertLess(nachzug, leer,
+                        "Der Register-Nachzug muss VOR der Leer-Prüfung stehen")
+
+    def test_beide_ausloeser_sind_abgedeckt(self):
+        """Vollbedienung (staged) und Fremd-Commit (--push-only)."""
+        text = self.GIT_SYNC.read_text(encoding="utf-8")
+        self.assertIn("abgeleitete_register_nachziehen staged", text)
+        self.assertIn("abgeleitete_register_nachziehen push", text)
+
+    def test_register_sind_im_verzeichnis(self):
+        """Die beiden Register vom 02.12. dürfen nicht wieder herausfallen."""
+        pfade = {r.pfad for r in ar.REGISTER}
+        for pfad in ("data/lcp_images.json", "F4-ENTSCHEIDUNGSVORLAGE.md"):
+            self.assertIn(pfad, pfade,
+                          f"{pfad} fehlt im Verzeichnis abgeleiteter Register – "
+                          "genau so wurde der Regressions-Job am 02.12. rot")
+
+    def test_push_only_ist_idempotent_und_meldet_pfade(self):
+        """Zweiter Lauf ändert nichts; gemeldet wird nur echter Drift."""
+        # Gemessen wird am Inhalt, nicht am Index: Ein zweiter Lauf darf
+        # keine ÄNDERUNG melden, sonst erzeugt jeder Push einen Folge-Commit
+        # ohne eigenen Grund.
+        erster = subprocess.run([sys.executable, str(SKRIPT), "--push-only"],
+                                capture_output=True, text=True, check=False, cwd=str(ROOT))
+        self.assertEqual(erster.returncode, 0, erster.stdout + erster.stderr)
+        zweiter = subprocess.run([sys.executable, str(SKRIPT), "--push-only"],
+                                 capture_output=True, text=True, check=False, cwd=str(ROOT))
+        self.assertEqual(zweiter.returncode, 0, zweiter.stdout + zweiter.stderr)
+        self.assertNotIn("ÄNDERUNG", zweiter.stdout,
+                         "Der Nachzug ist nicht idempotent – jeder Push würde "
+                         "einen sinnlosen Folge-Commit erzeugen:\n" + zweiter.stdout)
+
+
 if __name__ == "__main__":
     unittest.main()

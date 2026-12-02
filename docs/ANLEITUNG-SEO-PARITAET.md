@@ -3,7 +3,7 @@
 Stand: 28.10.2026 · vier Werkzeuge, ein gemeinsamer Anspruch
 Anlass: Anfrage „Yoast SEO Premium kostenlos nachbauen“. Warum es hier keinen
 Nachbau gibt, sondern vier eigenständige Module, steht in
-[SEO-PARITAET-EIGENBAU-2026-10-28.md](../SEO-PARITAET-EIGENBAU-2026-10-28.md).
+[SEO-PARITAET-EIGENBAU-2026-10-28.md](archiv/SEO-PARITAET-EIGENBAU-2026-10-28.md).
 Dieses Dokument ist die Bedienungsanleitung.
 
 Seit dem 28.10.2026 laufen die vier Werkzeuge als eigener Workflow

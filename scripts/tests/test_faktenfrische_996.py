@@ -120,9 +120,16 @@ class Register996(unittest.TestCase):
     def test_register_deckt_genau_die_16_ledger_befunde_ab(self):
         entries = self.register['befunde']
         self.assertEqual(len(entries), 16)
-        self.assertEqual(len(self.queue), 16)
-        self.assertEqual(
-            {(e['artikel'], e['ledger_id']) for e in entries}, set(self.queue))
+        # Vertrag laut Register-Kopf: die 16 #996-Befunde sind an ihre
+        # Queue-Fassungen gebunden und bleiben bis zur fassungsgebundenen
+        # Entscheidung offen. Neue Befunde derselben Artikel aus
+        # Nachprüfungen (laufender F4-Betrieb) gehören zum Arbeitsvorrat –
+        # sie löschen den #996-Vertrag nicht, dürfen ihn aber auch nicht
+        # verdecken. Deshalb Teilmenge statt Gleichheit (Schwestermuster
+        # #911 prüft die Akte ebenfalls gegen die eigenen 10 Einträge).
+        self.assertTrue(
+            {(e['artikel'], e['ledger_id']) for e in entries} <= set(self.queue),
+            'Schließakte nennt Befunde, die nicht mehr in der Queue stehen')
         for e in entries:
             with self.subTest(id=e['id']):
                 self.assertEqual(e['status'], 'behoben')
@@ -218,8 +225,10 @@ class Systemik996(unittest.TestCase):
             fm, _ = article(slug)
             with self.subTest(slug=slug):
                 # Maschinenstempel bleibt der echte Lauf; Handänderung
-                # läuft ehrlich über lastmod.
-                self.assertEqual(str(fm['faktencheck']), '2026-11-01')
+                # läuft ehrlich über lastmod. Stand 02.12.2026: Nachlauf
+                # faktenfrische.yml Run 46875159848 (Kanal-Reparatur),
+                # Commit 374bd1f – echter Lauf-Stempel, kein Handgriff.
+                self.assertEqual(str(fm['faktencheck']), '2026-12-02')
                 self.assertGreaterEqual(str(fm['lastmod']), '2026-11-03')
                 self.assertTrue(70 <= len(fm["description"]) <= 155,
                                 fm['description'])
