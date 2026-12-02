@@ -48,3 +48,18 @@ Drei Wachen, alle mit Selbsttest, laufen täglich im Lauf
 
 Wer einen Vorgangsbericht schreibt, legt ihn **direkt hier** ab. Ein Bericht im
 Root ist ab dem Aufräumtag ein Befund, kein Beitrag.
+
+## Offene Betriebsbefunde (Stand 02.12.2026, nicht aus der Aufräumung)
+
+Beim Aufräumen mitgemessen – bewusst hier notiert statt still gelassen:
+
+1. **Zwei Posts vom 02.12.2026 ohne redaktionellen Inlink**
+   (`…gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt`,
+   `…notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug`).
+   Folge: `YMYL-Siegelwache` und der ReDoS-Vertrag (`test_gsc_abdeckung`,
+   `BestandOhneInseln`) sind rot – schon auf `main`, unabhängig von diesem
+   PR. Heilung: `python3 scripts/gsc_abdeckung.py --verlinkung --heilen`
+   oder redaktionell entscheiden.
+2. **Playwright-Suite:** scheitert an `metadaten_wache.py` →
+   `FEHLER: pillow nicht installiert`. Lokal nachweisbar; in der CI ist die
+   Ursache noch offen (die Wache lädt Pillow in ihrem eigenen Ablauf nach).
