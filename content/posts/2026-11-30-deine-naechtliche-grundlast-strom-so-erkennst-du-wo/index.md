@@ -8,7 +8,7 @@ tags: ["Stromkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Grundlast Strom", "Stromverbrauch nachts", "Zähler beobachten", "Standby Verbrauch", "Stromkosten senken"]
+keywords: ["Grundlast Strom", "Stromverbrauch nachts", "Zähler beobachten", "Standby Verbrauch", "Stromkosten senken", "Grundlast messen", "verbraucht"]
 pin_title: "Grundlast messen: Wie viel Strom verbraucht dein Haushalt nachts?"
 pin_description: "*Werbung | Lies den Stromzähler vor dem Schlafengehen und am Morgen ab. Berücksichtige laufende Geräte, bevor du den Nachtverbrauch auf ein Jahr hochrechnest. Wiederhole die Messung in einer zweiten typischen Nacht. Läuft beim ersten Mal die Spülmaschine, misst du mehr als den dauerhaften Grundbedarf."
 ai_generated: true
@@ -160,7 +160,7 @@ Der größte Fehler passiert jedoch oft auf dem Papier. Viele senken ihre **Grun
 
 Damit dein Check keine einmalige Aktion bleibt, hilft dir unser klarer Pfad in vier Schritten:
 
-1. **Kosten sehen:** Lies deinen **Stromverbrauch nachts** an drei ruhigen Tagen am Zähler ab und schreibe dir den Schnitt sauber auf (Modellannahme).
+1. **Kosten sehen:** Lies deinen **[Stromverbrauch](../../posts/2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee/) nachts** an drei ruhigen Tagen am Zähler ab und schreibe dir den Schnitt sauber auf (Modellannahme).
 2. **Konditionen rechnen:** Prüfe bei warmen Netzteilen und alten Zweitgeräten im Keller ehrlich, was dir Steckerleisten oder das Abschalten übers Jahr bringen.
 3. **Kündigungsfenster sichern:** Nimm deine letzte Rechnung zur Hand und prüfe Laufzeit sowie Preis, damit du für deinen restlichen Bedarf nicht zu viel zahlst.
 4. **Kurs halten:** Wiederhole den kurzen Blick auf den Zähler zweimal im Jahr – zum Beispiel immer dann, wenn die Uhren im Frühling und im Herbst umgestellt werden.
