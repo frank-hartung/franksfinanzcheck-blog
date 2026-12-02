@@ -1,7 +1,7 @@
 # Fachprüfungs-Register (automatisch erzeugt: scripts/fachpruefung_register.py)
 # Stand: 19.10.2026. Keine Freigabe. Jeder Eintrag braucht einen benannten Menschen als Prüfer.
 # Quellen je Aussage: docs/ANLEITUNG-REDAKTIONELLE-YMYL-PRUEFUNG.md (Schritte 1–5).
-anzahl: 21
+anzahl: 22
 pruefer_status: "offen – kein benannter fachpruefer und keine Redaktionsprüfung mit Belegkette"
 beitraege:
   - slug: "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden"
@@ -341,3 +341,20 @@ beitraege:
       - "Zusammen mit dem Grundpreis von 120 € ergeben sich Gesamtkosten von 2.640 € pro Jahr."
       - "Schritt 3: Ersparnis ermitteln Die Differenz zwischen beiden Tarifen beträgt in dieser Modellrechnung genau 680 € pro Jahr (Rechnung: 3.320 € minus 2.640 €)."
       - "Multipliziert mit dem Verbrauch von 20.000 kWh ergibt das 680 € (Rechnung: 20.000 mal 0,034 €)."
+  - slug: "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug"
+    titel: "Notgroschen anlegen: So parkst du dein Geld 2026 klug"
+    pillar: "konto-karten"
+    risikoklasse: "erhoeht"
+    status: "ausstehend"
+    pruefer: null  # hier eintragen: Name, Rolle, Typ, Datum
+    zahlen_fundstellen:
+      - "Modellrechnung zum Zinsvorteil: - Annahme 1: Dein Notgroschen beträgt 10.000 Euro."
+      - "- Annahme 2: Dein altes Girokonto bietet 0,0 % Zinsen pro Jahr."
+      - "- Annahme 3: Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr."
+      - "- Rechnung: 10.000 Euro 0,035 = 350 Euro."
+      - "- Ergebnis: Du erhältst 350 Euro Zinsen pro Jahr vor Steuern (Modellrechnung)."
+      - "In diesem Beispiel verlierst du jedes Jahr 350 Euro, wenn du nicht handelst."
+      - "Wer 50.000 Euro auf dem Tagesgeld parkt, obwohl er nur 5.000 Euro als Puffer braucht, verliert Rendite."
+      - "Innerhalb der EU sind Guthaben bis 100.000 Euro pro Person und Bank gesetzlich geschützt."
+      - "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 Euro pro Person (Stand 2024/2025/2026)."
+      - "### Reicht ein Notgroschen von 1.000 Euro aus?"

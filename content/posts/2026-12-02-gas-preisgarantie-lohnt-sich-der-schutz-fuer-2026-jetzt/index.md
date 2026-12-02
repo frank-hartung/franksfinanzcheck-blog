@@ -117,6 +117,10 @@ Es gibt viele Wege, Tarife zu vergleichen. Wichtig ist, dass du neutrale Plattfo
 
 Wenn du jetzt handeln möchtest, kannst du die aktuellen Konditionen direkt prüfen. Über diesen Link gelangst du zu einem Vergleichsrechner, der dir hilft, die Übersicht zu behalten: [Jetzt Gastarife vergleichen und Preisgarantie prüfen](/go/stromanbieter-wechseln) (Werbung | Affiliate-Link). Vergleiche die Ergebnisse immer mit deinen aktuellen Daten aus dem 4K-Prüfpfad. Nur wenn die Ersparnis nach deiner eigenen Rechnung signifikant ist, lohnt sich der Aufwand des Wechsels.
 
+**Rechner:** [Tarifwechsel-Entscheidungsbaum: Wechseln oder bleiben?](../../werkzeuge/tarifwechsel-entscheidungsbaum/)
+
+**Weiterlesen:** [Strom & Gas sparen: Ratgeber für niedrige Energiekosten](../../pillar/strom-sparen/)
+
 ## Häufige Fragen
 
 ### Was passiert nach Ablauf der Preisgarantie?
