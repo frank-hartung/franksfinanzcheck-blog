@@ -156,10 +156,14 @@ Schritt angefasst (Details in [`archiv/README.md`](archiv/README.md)):
   zweiter Transportweg gegen Regel T6. Herkunft und Rückholweg stehen in
   [`scripts/archiv/README.md`](../scripts/archiv/README.md).
   **Der Gegenfall ist dort genauso dokumentiert:** `publish_day_check.py`
-  wurde für Stunden archiviert und wieder zurückgeholt – es hat keinen
+  wurde zweimal archiviert und zweimal zurückgeholt – es hat keinen
   *Betriebs*-Aufrufer, wird aber von
   `scripts/tests/test_publication_reliability.py` importiert. „Kein Aufrufer
   im Betrieb“ ist nicht „tot“; wer stilllegt, sucht vorher nach `import`.
+  Und nach einem Merge prüft man den **Ist-Stand**
+  (`git ls-tree HEAD <pfad>`): Der Squash-Merge hat die erste Rückholung
+  stillschweigend verworfen, weil sie gegenüber dem Merge-Base nichts
+  änderte.
 - **Ein roter Test im Regressions-Job, der Inhalt ist**
   (`test_faktenfrische_763.test_faktenfrische_queue_haelt_befunde_geschlossen`):
   Die beiden Seiten `2026-10-14-heizperiode-…` und
