@@ -24,7 +24,15 @@ man anfängt** und **welche Regel gilt, wenn etwas rot ist**.
    Notbremsen (Syntax, Trigger-Vertrag, Merge-Marker). Ein roher
    `git push` in einem Workflow ist ein Befund der `automationen_wache.py`.
 
-3. **Ein Heiler blockiert nie die Auslieferung; ein Gate schon.**
+3. **`.gitignore` und Index dürfen sich nicht widersprechen.**
+   Steht eine Datei in `.gitignore` **und** im Index, sagt die eine Quelle
+   „nicht ins Repo“, die andere „doch“. Jeder `git add -A` holt sie zurück,
+   und sobald ein Zweig sie löscht, entsteht auf **jedem** Merge ein
+   `modify/delete`-Konflikt. Genau das war `hugo-build.log` (drei Konflikte
+   an einem Tag). `root_hygiene_wache` meldet das als **W5**; heilen heißt
+   `git rm --cached` **oder** die Regel entfernen – nie beides stehen lassen.
+
+4. **Ein Heiler blockiert nie die Auslieferung; ein Gate schon.**
    Heiler dürfen scheitern (Exit 0 + Warnung + Meldung an
    `werkzeugbefund.py`), Gates nicht. Wer eine Prüfung einbaut, entscheidet
    bewusst, welche der beiden Rollen sie hat.
@@ -60,7 +68,7 @@ lesbar über die Check-Runs-API, unabhängig von der Aufbewahrungsfrist.
 | --- | --- | --- |
 | `abgeleitete_register.py` | Ableitung hinter ihrer Quelle | `git_sync.sh` (jeder Push) + Deploy |
 | `report_hygiene.py` | Report-Ballast und datierte Vorgangsberichte im Root | `blog-health-daily` |
-| `root_hygiene_wache.py` | Lauf-Artefakte im Index, `TEST:`-Crons | `blog-health-daily` |
+| `root_hygiene_wache.py` | W1 Lauf-Artefakte im Index · W2 `TEST:`-Crons · W3 fehlende `.gitignore`-Deckung · W4 tote Doku-Links · **W5 ignoriert *und* versioniert** | `blog-health-daily` |
 | `automationen_wache.py` | kaputte Regeln/tote Pfade in `data/automationen.yaml` | `blog-health-daily` |
 | `trigger_wache.py` | Workflow ruft, was sein `paths`-Filter nicht auslöst | Push-Notbremse + `gate` |
 | `workflow_aufruf_vertrag.py` | Schalter, die es im Skript nicht gibt | `gate` |

@@ -27,6 +27,15 @@ Projektberichte) ab. Diese Wache schließt die zwei Lücken daneben:
                                    `.gitignore` steht, darf nicht neu entstehen
   W4  Toter Markdown-Link        – ein `](…)md`-Ziel in lebender Doku
                                    (Root, docs/, cloudflare/) fehlt
+  W5  Ignoriert UND versioniert  – die gefährlichste Kombination: Die Datei
+                                   steht in `.gitignore`, ist aber weiter im
+                                   Index. Jeder Bot-Commit mit `git add -A`
+                                   holt sie zurück, und bei einem Bot, der sie
+                                   löscht, entsteht auf jedem Merge ein
+                                   „modify/delete"-Konflikt.
+                                   (Genau das war `hugo-build.log`: in
+                                   `.gitignore` eingetragen, aber versioniert –
+                                   drei Merge-Konflikte an einem Tag.)
 
 Fail-closed und ohne Netzzugriff; reine Textprüfung, Sekunden.
 
@@ -96,11 +105,22 @@ def find_test_crons(root: str) -> list[tuple[str, str, str]]:
     return treffer
 
 
-def _ist_ignoriert(root: str, name: str) -> bool:
+def _ist_ignoriert(root: str, name: str, auch_versioniert: bool = False) -> bool:
+    """Prüft `.gitignore` – mit `--no-index` auch für VERSIONIERTE Dateien.
+
+    WARUM `--no-index` (02.12.2026): `git check-ignore` überspringt
+    versionierte Dateien per Design – „tracked ist nicht ignored“. Genau
+    diese Auskunft braucht W5 aber: Steht die Datei in einer Ignorier-Regel,
+    obwohl sie im Index liegt? Ohne `--no-index` wäre die Wache blind für
+    den `hugo-build.log`-Fall, den sie fangen soll.
+    """
     import subprocess
 
-    r = subprocess.run(["git", "-C", root, "check-ignore", "-q", name],
-                       capture_output=True, timeout=60)
+    cmd = ["git", "-C", root, "check-ignore", "-q"]
+    if auch_versioniert:
+        cmd.append("--no-index")
+    cmd.append(name)
+    r = subprocess.run(cmd, capture_output=True, timeout=60)
     return r.returncode == 0
 
 
@@ -123,8 +143,11 @@ def ungeschuetzte_artefakte(root: str) -> list[str]:
         kandidaten.add(os.path.splitext(name)[1].lower())
     fehlend = []
     for suffix in sorted(kandidaten):
+        # `auch_versioniert`: Die Regel muss auch für eine Datei greifen, die
+        # bereits im Index liegt – sonst meldet W3 „nicht abgedeckt“, obwohl
+        # `/hugo-build.log` in `.gitignore` steht (Fehlalarm am echten Fall).
         probe = "probe" + suffix
-        if not _ist_ignoriert(root, probe):
+        if not _ist_ignoriert(root, probe, auch_versioniert=True):
             fehlend.append(suffix)
     return fehlend
 
@@ -160,6 +183,32 @@ def tote_md_links(root: str) -> list[tuple[str, str]]:
     return treffer
 
 
+def ignorierte_versionierte(root: str) -> list[str]:
+    """Versionierte Dateien, die `.gitignore` eigentlich ausschließen will.
+
+    WARUM (02.12.2026): `hugo-build.log` stand in `.gitignore` **und** im
+    Index. Solange der Bot sie nur überschreibt, fällt es nicht auf – sobald
+    aber ein Zweig sie löscht (Aufräumung) und der Bot sie weiter schreibt,
+    entsteht bei JEDEM Merge ein „modify/delete"-Konflikt. Der Aufräumer
+    glaubt, die Datei sei weg; in Wahrheit kommt sie mit jedem Lauf zurück.
+
+    Das ist kein Artefakt-Problem mehr, sondern ein Widerspruch: Entweder
+    gehört die Datei ins Repo (dann Regel aus `.gitignore` entfernen) oder
+    nicht (dann `git rm --cached`). Beides ist eine Zeile – der Widerspruch
+    selbst ist die Gefahr.
+    """
+    treffer = []
+    for name in _tracked(root):
+        if name in ARTIFACT_WHITELIST:
+            continue
+        if _ist_ignoriert(root, name, auch_versioniert=True):
+            treffer.append(name)
+    # Lauf-Artefakte meldet W1 schon — W5 ist für den Widerspruch da, den W1
+    # nicht sieht (die Datei ist kein Artefakt, steht aber in einer Regel).
+    return sorted(set(treffer) - set(find_artifacts(root)))
+    return sorted(treffer)
+
+
 def pruefen(root: str) -> list[str]:
     befunde: list[str] = []
     for name in find_artifacts(root):
@@ -174,6 +223,12 @@ def pruefen(root: str) -> list[str]:
     for quelle, ziel in tote_md_links(root):
         befunde.append(f"W4 toter Link in {quelle}: `{ziel}` – Datei fehlt "
                        "(nach docs/archiv/ verschoben? Pfad nachziehen)")
+    for name in ignorierte_versionierte(root):
+        befunde.append(f"W5 ignoriert UND versioniert: {name} – `.gitignore` "
+                       "sagt „nicht ins Repo“, der Index sagt „doch“. Jeder "
+                       "`git add -A` holt sie zurück, jeder Löschzweig erzeugt "
+                       "einen Merge-Konflikt → `git rm --cached` ODER Regel "
+                       "entfernen")
     return befunde
 
 
@@ -218,8 +273,27 @@ def _selftest() -> int:
         if tote != ["WEG.md"]:
             fehler.append(f"W4: tote Links falsch erkannt: {tote}")
 
+        # W5: ignoriert UND versioniert – an einer Datei, die KEIN Lauf-Artefakt
+        # ist (sonst fängt sie schon W1). Genau dieser Widerspruch erzeugte den
+        # `hugo-build.log`-Fall: `.gitignore` sagt „nicht ins Repo", der Index
+        # sagt „doch", und jeder `git add -A` holt die Datei zurück.
+        open(os.path.join(tmp, ".gitignore"), "a").write("notizen.md\n")
+        open(os.path.join(tmp, "notizen.md"), "w").close()
+        subprocess.run(["git", "-C", tmp, "add", "-f", "notizen.md"],
+                       capture_output=True, timeout=120, check=True)
+        if ignorierte_versionierte(tmp) != ["notizen.md"]:
+            fehler.append(f"W5: ignoriert+versioniert falsch erkannt: "
+                          f"{ignorierte_versionierte(tmp)}")
+        open(os.path.join(tmp, "protokoll.md"), "w").close()
+        # Nicht versioniert und nicht ignoriert: darf W5 NICHT melden.
+        if "protokoll.md" in ignorierte_versionierte(tmp):
+            fehler.append("W5: nicht versionierte Datei als Befund gemeldet (Fehlalarm)")
+
         # Heilung beweisen: Datei weg, Cron korrekt, Link gezogen → Befund weg
         os.remove(os.path.join(tmp, "build.log"))
+        # W5 heilen: Datei aus dem Index nehmen (die Regel bleibt stehen).
+        subprocess.run(["git", "-C", tmp, "rm", "-q", "--cached", "notizen.md"],
+                       capture_output=True, timeout=120, check=True)
         open(os.path.join(tmp, "docs", "DOKU.md"), "w", encoding="utf-8").write(
             "[heile](ZIEL.md) · [extern](https://example.org/x.md)\n")
         open(os.path.join(tmp, ".github", "workflows", "schlecht.yml"), "w").write(
@@ -239,8 +313,8 @@ def _selftest() -> int:
         for f in fehler:
             print("  -", f)
         return 2
-    print("✅ Root-Hygiene-Selbsttest: 4 Fälle grün "
-          "(Artefakt, Test-Cron, Ignore-Deckung, toter Link).")
+    print("✅ Root-Hygiene-Selbsttest: 5 Fälle grün (Artefakt, Test-Cron, "
+          "Ignore-Deckung, toter Link, ignoriert-und-versioniert).")
     return 0
 
 

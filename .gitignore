@@ -208,3 +208,8 @@ data/hunspell/*.dic
 # Rauschen im Diff und wurden von Hand gepflegt – nie wieder.
 /hugo-build.log
 /indexhygiene.log
+# 02.12.2026: Nicht nur die zwei bekannten Namen, sondern die ENDUNG. Sonst
+# deckt die Regel den nächsten Lauf-Log nicht ab (`build.log`, `crawl.log` …)
+# und `root_hygiene_wache.py` (W3) meldet zu Recht eine Lücke.
+/*.log
+/*.tmp
