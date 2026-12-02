@@ -107,7 +107,25 @@ jobs:
       # unten, damit die Index-Änderung im selben Commit landet. Wache:
       # scripts/report_hygiene.py (--check prüft, --apply heilt).
       - run: python3 scripts/report_hygiene.py --selftest
+
+      # ROOT-HYGIENE-WACHE (02.12.2026): Schwester-Wache zu report_hygiene.
+      # Im Root lagen `hugo-build.log` / `indexhygiene.log` (inzwischen entfernt)
+      # und ein „TEST:"-Cron in der Spam-Schutz-Wache. Beides sah keine Prüfung.
+      # scripts/root_hygiene_wache.py fängt beides (Artefakt im Index, Test-Cron,
+      # fehlende .gitignore-Deckung) und läuft VOR dem Aufräumen, damit der
+      # Befund im Log steht, bevor `--apply` ihn verdeckt.
+      - run: python3 scripts/root_hygiene_wache.py --selftest
+      - run: python3 scripts/root_hygiene_wache.py --md >> "$GITHUB_STEP_SUMMARY" || true
+      - run: python3 scripts/root_hygiene_wache.py || echo "⚠ Root-Hygiene – Funde im Log (heilt der nächste Lauf)"
       - run: python3 scripts/report_hygiene.py --apply || echo "⚠ Report-Hygiene – Restfunde im Log"
+
+      # AUTOMATIONS-REGELWERK (02.12.2026): data/automationen.yaml ist die
+      # SSOT der Blog-Automatik. Die Wache prüft Form (id/trigger/aktionen,
+      # doppelte ids) und ob jeder genannte Dateipfad noch existiert – nach dem
+      # Archiv-Umzug der 236 Vorgangsberichte der wunde Punkt.
+      - run: python3 scripts/automationen_wache.py --selftest
+      - run: python3 scripts/automationen_wache.py --md >> "$GITHUB_STEP_SUMMARY" || true
+      - run: python3 scripts/automationen_wache.py || echo "⚠ Automations-Regelwerk – Funde im Log"
 
       # DRAFT-LINK-GATE (PREM-AUDIT 26.08.2026): heilt auch ZWISCHEN den
       # Publishing-Slots tote Post-Links (Kadenz-Heilung → URL weg aus dem

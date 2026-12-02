@@ -90,7 +90,7 @@ SEO-Cockpit mitbenutzt; die Kanalgrenzen stehen einmal in
 Cockpit-Bericht, damit niemand zwei Dashboards pflegen muss.
 
 [Regeln, Bedienung und Grenzen](ANLEITUNG-SEO-PARITAET.md) ·
-[Bestandsaufnahme und Begründung](../SEO-PARITAET-EIGENBAU-2026-10-28.md)
+[Bestandsaufnahme und Begründung](archiv/SEO-PARITAET-EIGENBAU-2026-10-28.md)
 
 ---
 
@@ -128,7 +128,7 @@ Abschnitt 7 · Report:
 
 Bedienung, Smartphone-Anbindung und Kostenvergleich:
 [ANLEITUNG-WHISPER-N8N-GITHUB-PAGES.md](ANLEITUNG-WHISPER-N8N-GITHUB-PAGES.md) ·
-Einbau-Protokoll: [WHISPER-N8N-INTEGRATION-PREMIUM-2026-10-03.md](../WHISPER-N8N-INTEGRATION-PREMIUM-2026-10-03.md)
+Einbau-Protokoll: [WHISPER-N8N-INTEGRATION-PREMIUM-2026-10-03.md](archiv/WHISPER-N8N-INTEGRATION-PREMIUM-2026-10-03.md)
 
 ---
 
@@ -182,7 +182,7 @@ Push-Lauf.
 
 Ausnahmen gehören mit Begründung in `data/brand_surface_allowlist.txt`.
 Hintergrund und Admin-Fahrplan: [MARKEN-OBERFLAECHE-RUNBOOK.md](MARKEN-OBERFLAECHE-RUNBOOK.md) ·
-Vorfall und Beweise: [MARKENFLAECHE-README-PREMIUM-2026-10-04.md](../MARKENFLAECHE-README-PREMIUM-2026-10-04.md)
+Vorfall und Beweise: [MARKENFLAECHE-README-PREMIUM-2026-10-04.md](archiv/MARKENFLAECHE-README-PREMIUM-2026-10-04.md)
 
 ---
 
@@ -488,7 +488,7 @@ python3 scripts/editorial_scorecard.py                          # Casing-Zeile m
 ```
 
 Hintergrund, Belege und Abgrenzung:
-[`GOVERNANCE-888-DAUERHEILUNG-HIGHEND-2026-10-30.md`](../GOVERNANCE-888-DAUERHEILUNG-HIGHEND-2026-10-30.md).
+[`GOVERNANCE-888-DAUERHEILUNG-HIGHEND-2026-10-30.md`](archiv/GOVERNANCE-888-DAUERHEILUNG-HIGHEND-2026-10-30.md).
 
 ## Skill-Vertrag: Kernbudget, Herkunft, Lizenz (01.11.2026)
 
@@ -518,4 +518,4 @@ Die Wache steht im vertraglichen Minimum (`GUARDS`, C6) und läuft damit mit dem
 Qualitäts-Gate – ohne Workflow-Änderung. Ablageentscheidung, Skill-Gründung und
 der Weg für neue Fremd-Skills:
 [`ANLEITUNG-SKILLS.md`](ANLEITUNG-SKILLS.md) · Vorgang und Zahlen:
-[`SKILLS-UMBAU-UND-LIZENZ-NACHWEIS-HIGHEND-2026-11-01.md`](../SKILLS-UMBAU-UND-LIZENZ-NACHWEIS-HIGHEND-2026-11-01.md).
+[`SKILLS-UMBAU-UND-LIZENZ-NACHWEIS-HIGHEND-2026-11-01.md`](archiv/SKILLS-UMBAU-UND-LIZENZ-NACHWEIS-HIGHEND-2026-11-01.md).

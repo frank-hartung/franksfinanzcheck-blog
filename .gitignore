@@ -201,3 +201,10 @@ public.site/
 # Exit 3 statt „alles richtig“.
 data/hunspell/*.aff
 data/hunspell/*.dic
+
+# Lauf-Artefakte lokaler Läufe (02.12.2026, Aufräumung): der Hugo-Build-Log und
+# der Index-Hygiene-Bericht werden bei jedem Lauf neu erzeugt (CI schreibt sie
+# ohnehin nach /tmp bzw. in den Step-Summary). Versioniert waren sie reiner
+# Rauschen im Diff und wurden von Hand gepflegt – nie wieder.
+/hugo-build.log
+/indexhygiene.log

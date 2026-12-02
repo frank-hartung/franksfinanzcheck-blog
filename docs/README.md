@@ -9,8 +9,11 @@ im Premium-Audit 12.09.2026).
   (12.09.2026 konsolidiert: dazu gekommen sind die fünf, die vorher im
   Root lagen; alle Skript-/Workflow-Verweise zeigen jetzt auf `docs/`)
 - `archiv/` – datierte One-Shot-Dokumente (REPARATUR-Logs, Optimierungs-
-  Kampagnen, Studio-Dokus, Aktionspläne) – Historie bleibt lesbar,
-  liest keine Automatik
+  Kampagnen, Studio-Dokus, Aktionspläne) **und alle abgeschlossenen
+  Vorgangsberichte** – Historie bleibt lesbar, liest keine Automatik.
+  Seit 02.12.2026 liegen hier zusätzlich die 273 Vorgangsberichte
+  (`WARTUNG-*`, `BOT-WATCHDOG-*`, `FAKTENFRISCHE-*`, `WF-*`, `YMYL-*` …),
+  die vorher den Root zumüllten. Regelwerk: [`archiv/README.md`](archiv/README.md)
 - Entscheidungsdokumente, Pläne, Workbooks und Vorschau-Bilder
 
 **Was bewusst NICHT hier liegt (bleibt im Root):**
@@ -26,7 +29,10 @@ im Premium-Audit 12.09.2026).
   `EDITORIAL-SCORECARD.md`: Die Workflows schreiben sie weiterhin
   (sichtbar in den Lauf-Logs), aber sie landen nicht mehr im Git –
   spart ~8 Pushes pro Tag und nimmt der Bot-Flotte die Push-Rennen.
-  `report_hygiene.py` überwacht, dass sich im Root nichts ansammelt.
+  `report_hygiene.py` überwacht, dass sich im Root nichts ansammelt –
+  seit 02.12.2026 auch die datierten Vorgangsberichte (`…-2026-11-02.md`) und
+  nur noch gegen **lebende** Doku als Referenz; `root_hygiene_wache.py` hält
+  Lauf-Artefakte (`*.log`, `*.tmp`) und `TEST:`-Crons aus dem Betrieb.
 - Dot-Caches (`.grammar_report.json`, `.spellcheck_report.json`,
   `.keyword_suggestions.json`, `.affiliate_report.json`), `patches/`
   (abgearbeitete Patches) und `static/audio/` (Alters-Handwerkstück).
@@ -35,3 +41,19 @@ im Premium-Audit 12.09.2026).
 
 > Hinweis: Edits in `docs/` triggern **keinen** Deploy
 > (`deploy.yml` → `paths-ignore: docs/**`).
+
+## Wartungsarme Automatik – was den Root sauber hält
+
+Drei kleine, selbstgetestete Wachen laufen täglich im Lauf
+`Blog-Gesundheits-Check` (`blog-health-daily.yml`). Sie sind bewusst
+sekundenschnell und offline – eine Wache, die selbst ausfallen kann, wäre
+schlimmer als keine:
+
+| Wache | Fängt | Heilung |
+| --- | --- | --- |
+| `report_hygiene.py` | `*-REPORT.md`, `*-STATUS.md`, datierte Vorgangsberichte im Root | `npm run hygiene:fix` |
+| `root_hygiene_wache.py` | Lauf-Artefakte (`*.log`, `*.tmp`) im Index, `TEST:`-Crons | `git rm --cached` + `.gitignore` |
+| `automationen_wache.py` | kaputte Regeln und tote Dateipfade in `data/automationen.yaml` | Pfad/Regel nachziehen |
+
+Lokal prüfen: `npm run hygiene:check && npm run automationen:check`.
+Regelwerk für abgeschlossene Vorgänge: [`archiv/README.md`](archiv/README.md).

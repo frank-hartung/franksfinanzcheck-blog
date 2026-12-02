@@ -56,6 +56,14 @@ import sys
 BLOG_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS_DIR = "docs"
 ROOT_REPORT_RE = re.compile(r"^[^/]+-(?:REPORT|STATUS)\.md$")
+# DATIERTE PROJEKTBERICHTE (02.12.2026, Aufräumung): Bis hierher kannte die Wache
+# NUR `*-REPORT.md` / `*-STATUS.md`. Die 250+ Wegwerf-Berichte im Root heißen aber
+# nach dem Muster `<THEMA>-<VORGANG>-<PREMIUM|HIGHEND>-JJJJ-MM-TT.md` – ein Abschlussbericht je
+# Vorgangslauf, den niemand liest und kein Skript je zurückbringt. Genau die lagen
+# monatelang als Ballast im Root, ohne dass `--check` sie sah. Der Ausdruck trifft
+# bewusst nur das Datums-Suffix; lebende Doku im Root (README, DESIGN, PRODUCT,
+# BEFUND-AKTE, Kurz-Radare) trägt kein Datum und bleibt unangetastet.
+DATED_REPORT_RE = re.compile(r"^[^/]+-(?:19|20)\d{2}-\d{2}-\d{2}\.md$")
 # Dateiname mit Endung, Großbuchstaben-Konvention der Reports; bewusst ohne
 # Quote-Klassen drumherum – die umgebenden Zeichen sind im Suchfenster egal.
 FILE_LITERAL_RE = re.compile(r"([A-Z][A-Z0-9_\-]{3,}[.](?:md|json|jsonl|csv))")
@@ -99,7 +107,7 @@ def assert_worktree(root: str) -> str | None:
 # ------------------------------------------------------------------ Bestandsaufnahme
 def tracked_root_reports(root: str) -> list[str]:
     return sorted(f for f in git("ls-files", root=root).splitlines()
-                  if ROOT_REPORT_RE.match(f))
+                  if ROOT_REPORT_RE.match(f) or DATED_REPORT_RE.match(f))
 
 
 def _scan_corpus(root: str) -> list[str]:
@@ -172,9 +180,27 @@ def writers(root: str) -> set[str]:
 
 
 def markdown_files(root: str) -> list[str]:
-    return ([os.path.join(root, "README.md")]
-            + sorted(glob.glob(os.path.join(root, "docs", "*.md")))
-            + sorted(glob.glob(os.path.join(root, "*.md"))))
+    """Dokumentation, die als LEBENDER Leser zählt.
+
+    BEWUSST OHNE die Root-Berichte und ohne docs/archiv (02.12.2026): Vorher
+    zählten alle `*.md` im Root als Referenzgeber – damit hat sich der
+    Report-Friedhof selbst am Leben gehalten (Bericht A verweist auf Bericht B,
+    B zurück auf A: beide „referenzierte Doku", keiner wird je aufgeräumt).
+    Seit der Aufräumung zählt nur, was tatsächlich gelesen wird: README, die
+    gepflegte Doku (docs/, cloudflare/, .claude/, tools/ …) und der Code.
+    Das Archiv ist bewusst Endstation, kein Zeuge.
+    """
+    treffer = []
+    for path in glob.glob(os.path.join(root, "**", "*.md"), recursive=True):
+        rel = os.path.relpath(path, root).replace(os.sep, "/")
+        if "/" not in rel:          # Root-Berichte: nie Referenzgeber
+            continue
+        if rel.startswith("docs/archiv/"):
+            continue
+        if rel.startswith(("node_modules/", ".git/", "public/")):
+            continue
+        treffer.append(path)
+    return [os.path.join(root, "README.md")] + sorted(treffer)
 
 
 def doc_referenced(name: str, root: str) -> list[str]:
