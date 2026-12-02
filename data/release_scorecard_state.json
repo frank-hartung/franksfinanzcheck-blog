@@ -1,42 +1,79 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T23:44:49Z",
-  "modus": "live",
-  "commit": "4beb46d56751f9fb63ece819138b7d54177b7692",
+  "generated_at": "2026-12-02T06:21:55Z",
+  "modus": "kandidaten",
+  "commit": "14d621a31e888647bd77c2049d167d75eed251dd",
   "kapazitaet": {
-    "stichtag": "2026-12-01",
-    "basis": "2026-12-01",
+    "stichtag": "2026-12-02",
+    "basis": "2026-12-02",
     "projiziert": false,
     "artikel": 158,
-    "faellig": 15,
-    "ueberfaellig": 0,
-    "ueberfaellig_max_tage": 0,
+    "faellig": 19,
+    "ueberfaellig": 4,
+    "ueberfaellig_max_tage": 1,
     "naechste_frist": {
-      "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
-      "frist": "2026-12-02",
+      "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
+      "frist": "2026-12-03",
       "restlaufzeit": 1
     },
-    "budget": 15,
+    "budget": 19,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 15.0,
+    "kapazitaet_je_tag": 19.0,
     "bedarf_je_tag": 3.778,
     "bedarf_je_woche": 26.4,
-    "deckung_prozent": 397.1,
+    "deckung_prozent": 502.9,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 0,
+    "verletzungen_alt": 4,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
-    "verletzungen": [],
+    "verletzungen": [
+      {
+        "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
+        "titel": "Sicher heizen: Welche Kosten sind geschützt",
+        "frist": "2026-12-01",
+        "tag": "2026-12-02",
+        "tage_zu_spaet": 1,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+        "titel": "Preisgarantie Gas: So sicherst du günstige Tarife",
+        "frist": "2026-12-01",
+        "tag": "2026-12-02",
+        "tage_zu_spaet": 1,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
+        "titel": "Gasrechnung senken: Welche Fehler lassen sich vor",
+        "frist": "2026-12-01",
+        "tag": "2026-12-02",
+        "tage_zu_spaet": 1,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
+        "titel": "Preisgarantie Gas: So prüfst du das Schreiben",
+        "frist": "2026-12-01",
+        "tag": "2026-12-02",
+        "tage_zu_spaet": 1,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      }
+    ],
     "offen_im_horizont": 158,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-03-31",
+      "bis": "2027-04-01",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -44,13 +81,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 0
+      "rueckstand_verletzungen": 4
     },
     "sockel": 11,
-    "empfohlenes_budget": 15,
+    "empfohlenes_budget": 19,
     "empfehlung_erreicht": true,
     "hartes_limit": 21,
-    "spitze_geprueft": 54
+    "spitze_geprueft": 52
   },
   "ursachen": [
     {
@@ -121,6 +158,24 @@
       "anzahl": 57
     },
     {
+      "check": "F1-faktenfrische",
+      "dimension": "faktenalter",
+      "wirkung": "blockiert",
+      "entscheidung": "auto",
+      "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
+      "artikel": [
+        "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
+        "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+        "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
+        "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
+        "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
+        "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer",
+        "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
+        "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro"
+      ],
+      "anzahl": 8
+    },
+    {
       "check": "T1w-zeichenlaenge-optimum",
       "dimension": "technik",
       "wirkung": "warnung",
@@ -135,20 +190,6 @@
         "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen"
       ],
       "anzahl": 6
-    },
-    {
-      "check": "F1-faktenfrische",
-      "dimension": "faktenalter",
-      "wirkung": "blockiert",
-      "entscheidung": "auto",
-      "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
-      "artikel": [
-        "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
-        "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
-        "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
-        "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen"
-      ],
-      "anzahl": 4
     },
     {
       "check": "T5-lesbarkeit",
@@ -193,9 +234,9 @@
     "ueberholt": 273,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 32,
+    "aeltester_tage": 33,
     "frist_tage": 14,
-    "ueber_frist": 189,
+    "ueber_frist": 204,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 2,
       "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas": 3,
@@ -295,7 +336,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-01",
       "siegel_drift": "unverändert",
@@ -304,7 +345,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
@@ -369,7 +410,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-01",
       "siegel_drift": "unverändert",
@@ -378,7 +419,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
@@ -400,7 +441,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-01",
       "siegel_drift": "unverändert",
@@ -409,7 +450,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
@@ -699,7 +740,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
+      "sha256": "c2b196466b1303201f57342da68377f16a7a049e1aa7584e5d41ace7fd23e481",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -735,7 +776,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-01",
       "siegel_drift": "unverändert",
@@ -744,7 +785,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
@@ -1143,6 +1184,12 @@
       "siegel_drift": "unverändert",
       "checks": [
         {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
+        {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
@@ -1227,12 +1274,12 @@
     },
     "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer": {
       "sha256": "36a1ba242e9537268b5d47c663a48579c1263a0f533cdc33d758267431272d12",
-      "urteil": "freigabe-reif",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1241,7 +1288,14 @@
       },
       "naechste_pruefung": "2026-12-02",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+        }
+      ]
     },
     "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser": {
       "sha256": "714c12cf9566b587496ae29be4aba306d0baacf67496357b1a6059004a7b457d",
@@ -1311,6 +1365,12 @@
       "siegel_drift": "unverändert",
       "checks": [
         {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
+        {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
@@ -1326,12 +1386,12 @@
     },
     "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro": {
       "sha256": "18bbf4a2799687f3c1cc3f1f6832e9efcaf4be508d6bc0544c653598fb388151",
-      "urteil": "freigabe-reif",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1340,7 +1400,14 @@
       },
       "naechste_pruefung": "2026-12-02",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+        }
+      ]
     },
     "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": {
       "sha256": "ae794a02efbc20279aabba62df7e63f4c1eb5deac08a77a8f65f4efd35d237a3",

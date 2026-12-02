@@ -9,6 +9,15 @@
       "research_sha256": "6b6856ca5365d58b6f70f80c31d4ac56dfffd0f7a4bf0ccb538862446c7fbed6",
       "research_json": "data/research/saisonal/2026-11-21-internet-recherche.json",
       "research_json_sha256": "2f1b4136f9f778ce69fb1d5867e4f69e48ee0de0ab9629cc5a56fea7df41d04b"
+    },
+    "winter": {
+      "updated": "2026-12-02T00:08:57Z",
+      "fingerprint": "302435254d6a64523069d92bf6a1dac13ba343458c09708e1c1293e704871b46",
+      "model": "groq:openai/gpt-oss-120b",
+      "research_brief": "data/research/saisonal/2026-12-02-internet-recherche.md",
+      "research_sha256": "f3e36dcf4ef4782796c24da2c8f9feee8dfb0b300cf2e0e746a4bdedcd15e038",
+      "research_json": "data/research/saisonal/2026-12-02-internet-recherche.json",
+      "research_json_sha256": "70ebe82c77cdff1b24388722d451d8463aefa601859e3c3e614dc68f14b778de"
     }
   }
 }

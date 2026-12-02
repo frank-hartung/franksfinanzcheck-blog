@@ -9,6 +9,20 @@
 # ============================================================
 version: 1
 vorschlaege:
+- titel: Inflation im Euroraum fällt auf 3,7 Prozent
+  url: https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html
+  quelle: Tagesschau Wirtschaft (RSS)
+  erfasst: '2026-12-02T05:56:51'
+  brief: ''
+  status: offen
+  notiz: RSS-Trigger des Schaltwerks – Quellenprüfung erforderlich.
+- titel: Lufthansa und Flugbegleitergewerkschaft UFO erzielen Tarifeinigung
+  url: https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html
+  quelle: Tagesschau Wirtschaft (RSS)
+  erfasst: '2026-12-02T05:56:51'
+  brief: ''
+  status: offen
+  notiz: RSS-Trigger des Schaltwerks – Quellenprüfung erforderlich.
 - titel: 'Treue kostet Geld-Stromanbieter wechseln: kostenlos, ohne Stromausfall, in 24 Stunden | wissomat'
   url: https://www.youtube.com/watch?v=-jttCj3AalA
   quelle: YouTube
@@ -464,4 +478,4 @@ vorschlaege:
   brief: 2026-09-28-internet-recherche.json
   status: offen
   notiz: Automatisch erfasst aus 2026-09-28-internet-recherche.json – Quellenprüfung erforderlich.
-zuletzt_ergaenzt: '2026-12-01T08:14:41'
+zuletzt_ergaenzt: '2026-12-02T05:56:51'
