@@ -2,14 +2,14 @@
   "target": 6,
   "ready": 0,
   "pool_size": 12,
-  "generated_at": "2026-12-01T22:18:10Z",
+  "generated_at": "2026-12-02T06:03:03Z",
   "candidates": [
     {
       "slug": "2026-12-01-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
       "ready": false,
-      "sha256": "5b9a92cf17adc39413d4516e7d1a7c09b6f06f7de5294813951b57b18cd46b90",
+      "sha256": "19be3152285f1b4a2d3feb6338f5b53ed2e1a0fc823dfadb643f8d46bc0d58a8",
       "flesch": 69.8,
-      "measured_at": "2026-12-01T22:14:13Z",
+      "measured_at": "2026-12-02T06:00:40Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-01-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -31,9 +31,9 @@
     {
       "slug": "2026-12-01-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
       "ready": false,
-      "sha256": "b48d80b6c92a4723176e53f76eb790c7006999ea481f8c12f0718e566bf27123",
+      "sha256": "2af034e04a9b71f21ba9729dd7a22a7c8248e3351633fa2780ae4b52ce8c2998",
       "flesch": 63.8,
-      "measured_at": "2026-12-01T22:14:56Z",
+      "measured_at": "2026-12-02T06:01:13Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-01-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -55,9 +55,9 @@
     {
       "slug": "2026-12-01-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
       "ready": false,
-      "sha256": "dce7edee051d8df04d12145821181ecedd524cd18c861dfb70fd1e06e1f8f391",
+      "sha256": "b889ca4647dfb5253ad91a976054428bda2bdc4df01c345e58f204a75afd8ba8",
       "flesch": 63.1,
-      "measured_at": "2026-12-01T22:15:40Z",
+      "measured_at": "2026-12-02T06:01:47Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-01-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -79,9 +79,9 @@
     {
       "slug": "2026-12-01-heizperiode-beginn-2026-warum-der-gas-check-im-oktober",
       "ready": false,
-      "sha256": "d36fa857a775338d06284ff15441df8298326bc3cfb56bce6603d333e4b8772c",
+      "sha256": "64e758ada42e5468ba6e1355e88df1941443de67a62640ff74fd71c3974e5b57",
       "flesch": 62.4,
-      "measured_at": "2026-12-01T22:16:22Z",
+      "measured_at": "2026-12-02T06:02:20Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-01-heizperiode-beginn-2026-warum-der-gas-check-im-oktober: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -103,9 +103,9 @@
     {
       "slug": "2026-12-01-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "ready": false,
-      "sha256": "0d1b01238073e5b39fdd2bd2938d2877041be70ece31bc72926ae1e3a232e58a",
+      "sha256": "28fb018ef0f6057f8314a9503897337563892636592bc988fa7eca564ccdbbf8",
       "flesch": 60.3,
-      "measured_at": "2026-12-01T22:16:25Z",
+      "measured_at": "2026-12-02T06:02:21Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – fünf Minuten reichen für diese Routine.",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – fünf Minuten reichen für diese Routine."
@@ -124,9 +124,9 @@
     {
       "slug": "2026-12-01-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "ready": false,
-      "sha256": "8cd14451e22b14cf15aafce07ffad8a6a3c842a1fc31f7a937e6abf8bc12ff83",
+      "sha256": "26604ba2a12b2bdcd540f29cb1b9b55041b6302e32fec611a23e52427ca01e9e",
       "flesch": 60.2,
-      "measured_at": "2026-12-01T22:17:12Z",
+      "measured_at": "2026-12-02T06:02:59Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-01-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -148,9 +148,9 @@
     {
       "slug": "2026-12-01-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
       "ready": false,
-      "sha256": "597cc7fd081bccb325120018c5785a0d9c114931274d1d3bfcdc8cb7f9056db2",
+      "sha256": "5ad1f97e3d1503a5068b687305a6aaa72c7dc084df78cf6b63f118fa5eb9aebb",
       "flesch": 61.2,
-      "measured_at": "2026-12-01T22:17:15Z",
+      "measured_at": "2026-12-02T06:03:01Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Welche Kosten verbergen sich hinter dem Versprechen von 0 %?",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Welche Kosten verbergen sich hinter dem Versprechen von 0 %?",
@@ -216,9 +216,9 @@
     {
       "slug": "2026-12-01-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
       "ready": false,
-      "sha256": "da6ee6eff5fdaea9346f2116822bcaa99466f2d2775bdaf74e3285a13ddbd83f",
+      "sha256": "b0473c50fc97a6226aa6116bba04259a6a183283c75acf4fe451c4cb079481db",
       "flesch": 68.4,
-      "measured_at": "2026-12-01T22:18:06Z",
+      "measured_at": "2026-12-02T06:03:03Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 4 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wer nur alle 3 Monate seinen Zähler scannt, verliert den Bezug zum Alltag.",
       "details": [
         "RS5: 4 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wer nur alle 3 Monate seinen Zähler scannt, verliert den Bezug zum Alltag."
@@ -280,8 +280,8 @@
     }
   ],
   "measurement": {
-    "kind": "full",
-    "run_id": "46751599859",
+    "kind": "partial",
+    "run_id": "46821134355",
     "run_attempt": "1"
   },
   "geschont": [
@@ -297,5 +297,19 @@
       ],
       "warum": "Vorab-Befunde des Reserve-Qualitäts-Gates (RS1–RS8, Titel R1–R5, Flesch) heilen redaktions_standard.py, check_titles.py und lesbarkeit_heiler.py in der Reserve-Kette (#710)."
     }
-  ]
+  ],
+  "recert": {
+    "at": "2026-12-02T06:03:03Z",
+    "renewed": [
+      "2026-12-01-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
+      "2026-12-01-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
+      "2026-12-01-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
+      "2026-12-01-heizperiode-beginn-2026-warum-der-gas-check-im-oktober",
+      "2026-12-01-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+      "2026-12-01-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "2026-12-01-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
+      "2026-12-01-stromspar-apps-so-findest-du-stromfresser-im-haushalt"
+    ],
+    "tool": "scripts/reserve_recert.py"
+  }
 }
