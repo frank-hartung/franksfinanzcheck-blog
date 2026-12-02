@@ -1763,6 +1763,23 @@ history:
     #Stromsparen #Energiekosten #GeldSparenImAlltag #Energieeffiziente'
   ref: '117706480429272647'
   ai: true
+- posted_at: '2026-12-02T08:02:51.664490+01:00'
+  channel: mastodon
+  slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
+  title: 'Frugalismus für Einsteiger: Mit kleinen Schritten sparen'
+  angle: zahl
+  url: https://mastodon.social/@FranksFinanzcheck/117715433956474853
+  ok: true
+  text: 'Mehr finanzieller Spielraum im Alltag – schon ab 50 € extra im Monat.
+
+    Durch ein einfaches Haushaltsbuch, regelmäßige Fixkosten‑Check und das Stoppen
+    von Impulskäufen kannst du 50 € bis 200 € mehr frei haben.
+
+    https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+    #Frugalismus #Geldsparen #HaushaltsbuchFuehren #Sparmethoden'
+  ref: '117715433956474853'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -1788,4 +1805,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-01T08:47:19.411256+01:00'
+updated_at: '2026-12-02T08:02:56.382009+01:00'
