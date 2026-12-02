@@ -511,6 +511,12 @@ auto_resolve_generated_rebase_conflicts() {
     while IFS= read -r f; do
       [ -n "$f" ] || continue
       case "$f" in
+        hugo-build.log|indexhygiene.log)
+          # #1441: Laufprotokolle sind jetzt ignoriert. Auch Alt-Bots dürfen
+          # sie bei modify/delete- oder add/add-Konflikten nicht zurückholen.
+          # Bewusst nur diese beiden Root-Pfade, niemals pauschal *.log.
+          git rm -f -- "$f" >/dev/null 2>&1 || safe=0
+          ;;
         data/*.jsonl|data/**/*.jsonl|*.jsonl)
           # JSONL-Historien sind append-only. Nimm beide Seiten, entferne
           # exakte Duplikate und halte die Datei valides zeilenbasiertes JSON.
