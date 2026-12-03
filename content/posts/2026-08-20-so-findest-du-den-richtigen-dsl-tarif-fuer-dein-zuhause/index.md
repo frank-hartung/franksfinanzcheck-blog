@@ -184,7 +184,7 @@ Falls dein WLAN das Nadelöhr ist, schau hier rein: [WLAN verbessern: So bringst
 
 Der Wechsel ist gesetzlich abgesichert, nicht nur Vertrauenssache. Das Telekommunikationsgesetz und die Aufsicht der Bundesnetzagentur geben dir einen festen Rahmen:
 
-- **Kein langer Ausfall:** Beim Anbieterwechsel darfst du nicht länger als einen Arbeitstag ohne Telefon und Internet sein. Kommt es dazu, kannst du für jeden weiteren Arbeitstag eine **Entschädigung von 10 Euro oder 20 Prozent des Monatsentgelts** verlangen – je nachdem, welcher Betrag höher ist.
+- **Kein langer Ausfall:** Beim Anbieterwechsel darfst du nicht länger als einen Arbeitstag ohne Telefon und Internet sein. Kommt es dazu, kannst du für jeden weiteren Arbeitstag eine **Entschädigung von 10 € oder 20 % des Monatsentgelts** verlangen – je nachdem, welcher Betrag höher ist.
 - **Kurze Fristen:** Die Erstlaufzeit deines Vertrags darf höchstens 24 Monate betragen. Danach kündigst du jederzeit mit einer Frist von einem Monat.
 - **Preiserhöhung:** Erhöht dein Anbieter den Preis einseitig, hast du ein **Sonderkündigungsrecht** – auch mitten in der Laufzeit.
 - **Hilfe bei Problemen:** Scheitert der Wechsel, hilft die Bundesnetzagentur weiter (Beschwerdestelle Telekommunikation).
