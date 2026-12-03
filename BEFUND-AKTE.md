@@ -2,12 +2,12 @@
 
 _Stand 2026-12-03 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**380 offene Befunde auf 101 Seiten · davon 59 Live-Seiten mit 225 Befunden · ältester 34 Tage · Frist 14 Tage.**
+**383 offene Befunde auf 102 Seiten · davon 59 Live-Seiten mit 225 Befunden · ältester 34 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 380 |
-| Seiten betroffen | 101 (davon live: 59) |
+| Offene Befunde | 383 |
+| Seiten betroffen | 102 (davon live: 59) |
 | Text seit dem Befund geändert | 299 |
 | Altbestand ohne Fassungs-Hash | 5 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
@@ -33,7 +33,7 @@ _Stand 2026-12-03 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 304 von 380 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Diese Prüfung kann dir die Maschine nicht abnehmen – sie darf sie aber auch nicht verhindern.
+> **Wichtig – betrifft 304 von 383 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Diese Prüfung kann dir die Maschine nicht abnehmen – sie darf sie aber auch nicht verhindern.
 
 ## Seiten
 
@@ -1809,6 +1809,22 @@ Seite: `2026-11-13-heizoel-preise-2026-so-findest-du-den-optimalen-kaufzeitpu`
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 728ec969dadf1715b4c5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f1c8e8db0c87b05f4496 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-12-03-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich` · nicht im Live-Bestand · 3 Befund(e)
+
+Seite: `2026-12-03-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `0d904aa0fad1a8df6ade` | luecke | 0 T | Text unverändert seit dem Befund | Aussage, dass ein Auto ein „Wertvernichter“ sei und sofort an Wert verliert, ist unbelegt. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `8d7f9278babf6fa8b6f4` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Angabe, dass Autos in Deutschland im Schnitt über 23 Stunden am Tag nur herumstehen. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `d9df3af3360796755503` | luecke | 0 T | Text unverändert seit dem Befund | Behauptung, dass Carsharing bei 5.000 km Jahresfahrleistung oft günstiger sei, fehlt jede Datenbasis. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0d904aa0fad1a8df6ade --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8d7f9278babf6fa8b6f4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d9df3af3360796755503 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-09-wlan-verbessern-mesh-system-oder-repeater-im-check` · nicht im Live-Bestand · 3 Befund(e)
