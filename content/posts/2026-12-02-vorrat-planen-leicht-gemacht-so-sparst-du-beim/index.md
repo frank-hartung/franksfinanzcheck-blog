@@ -63,7 +63,7 @@ Planung ersetzt spontane Käufe und gibt dir die Kontrolle zurück.
 **Das Wichtigste in Kürze**
 
 - Dein Vorrat lohnt sich nur, wenn du alles isst.
-- Schon kleine Reste im Müll machen das Plus von 4 € aus der Rechnung zunichte.
+- Schon kleine Reste im Müll machen das Plus von 4 € aus der Rechnung zunichte.
 - Schau vor dem Kauf in den Schrank. Das spart Geld und verhindert doppelte Käufe.
 - Die beste Menge für den Vorrat passt zu deinem Alltag und dazu, was du wirklich isst.
 
@@ -102,16 +102,16 @@ So findest du dauerhaft deinen idealen **Rhythmus**.
 ## Wann wird der Mengenrabatt zur Kostenfalle?
 
 In dieser **Rechnung** schauen wir auf vier Wochen. Wir brauchen insgesamt 40 Portionen. 
-Eine Portion kostet in diesem **Beispiel** 1 €. 
-Die große Packung senkt den Preis in diesem **Plan** auf 0,90 € pro Stück. 
+Eine Portion kostet in diesem **Beispiel** 1 €. 
+Die große Packung senkt den Preis in diesem **Plan** auf 0,90 € pro Stück. 
 
-Isst du alles, zahlst du laut **Rechnung** 36 € statt 40 €. 
-Du sparst laut **Beispiel** 4 € im Monat. 
+Isst du alles, zahlst du laut **Rechnung** 36 € statt 40 €. 
+Du sparst laut **Beispiel** 4 € im Monat. 
 Damit senkst du die Kosten für jedes Essen deutlich. 
 Das Geld sparst du nur, wenn du jede Portion nutzt. 
 
 Landen vier Portionen im Müll, ist der Vorteil weg. 
-Die Kosten für 36 einzelne Stücke lägen in diesem **Plan** auch bei 36 €. 
+Die Kosten für 36 einzelne Stücke lägen in diesem **Plan** auch bei 36 €. 
 Nur ein haltbarer **Vorrat**, den du wirklich isst, bringt dir ein Plus. 
 
 Schreibe auf, was du am Ende der Woche wegwirfst. 
