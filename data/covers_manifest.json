@@ -3607,5 +3607,113 @@
    "badge": "KONTO & FINANZEN",
    "savings": ""
   }
+ },
+ "2026-12-03-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich": {
+  "title": "Carsharing oder eigenes Auto: Welche Kosten fallen an?",
+  "ts": "2026-12-03T11:04:27+00:00",
+  "design": {
+   "v": 3,
+   "badge": "GÜNSTIG REISEN",
+   "savings": ""
+  }
+ },
+ "2026-12-03-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich": {
+  "title": "Ferienwohnungen vergleichen: Was kostet eine Nacht mit",
+  "ts": "2026-12-03T11:05:53+00:00",
+  "design": {
+   "v": 3,
+   "badge": "GÜNSTIG REISEN",
+   "savings": ""
+  }
+ },
+ "2026-12-03-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen": {
+  "title": "Handy-Kosten senken: So entlarvst du teure Tarif-Fallen",
+  "ts": "2026-12-03T11:07:18+00:00",
+  "design": {
+   "v": 3,
+   "badge": "INTERNET & DSL",
+   "savings": ""
+  }
+ },
+ "2026-12-03-heizperiode-beginn-2026-warum-der-gas-check-im-oktober": {
+  "title": "Heizperiode Beginn 2026: Warum der Gas-Check im Oktober",
+  "ts": "2026-12-03T11:08:43+00:00",
+  "design": {
+   "v": 3,
+   "badge": "STROM & GAS SPAREN",
+   "savings": ""
+  }
+ },
+ "2026-12-03-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus": {
+  "title": "Homeoffice zu zweit: Reicht deine Leitung wirklich aus?",
+  "ts": "2026-12-03T11:10:08+00:00",
+  "design": {
+   "v": 3,
+   "badge": "INTERNET & DSL",
+   "savings": ""
+  }
+ },
+ "2026-12-03-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch": {
+  "title": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
+  "ts": "2026-12-03T11:11:33+00:00",
+  "design": {
+   "v": 3,
+   "badge": "GELD SPAREN & FRUGALISMUS",
+   "savings": ""
+  }
+ },
+ "2026-12-03-kreditkarte-ohne-fremdwaehrungsgebuehr-2026": {
+  "title": "Kreditkarte: Ohne Fremdwährungsgebühr 2026",
+  "ts": "2026-12-03T11:12:58+00:00",
+  "design": {
+   "v": 3,
+   "badge": "KONTO & FINANZEN",
+   "savings": ""
+  }
+ },
+ "2026-12-03-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen": {
+  "title": "Lebensmittel retten: Clever planen statt teuer wegwerfen",
+  "ts": "2026-12-03T11:14:22+00:00",
+  "design": {
+   "v": 3,
+   "badge": "GELD SPAREN & FRUGALISMUS",
+   "savings": ""
+  }
+ },
+ "2026-12-03-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage": {
+  "title": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
+  "ts": "2026-12-03T11:15:48+00:00",
+  "design": {
+   "v": 3,
+   "badge": "STROM & GAS SPAREN",
+   "savings": ""
+  }
+ },
+ "2026-12-03-stromspar-apps-so-findest-du-stromfresser-im-haushalt": {
+  "title": "Stromspar-Apps: So findest du Stromfresser im Haushalt",
+  "ts": "2026-12-03T11:17:12+00:00",
+  "design": {
+   "v": 3,
+   "badge": "STROM & GAS SPAREN",
+   "savings": ""
+  }
+ },
+ "2026-12-03-vorrat-planen-leicht-gemacht-so-sparst-du-beim": {
+  "title": "Vorrat planen: Wann lohnt sich ein größerer Einkauf?",
+  "ts": "2026-12-03T11:18:38+00:00",
+  "design": {
+   "v": 3,
+   "badge": "GELD SPAREN & FRUGALISMUS",
+   "savings": ""
+  }
+ },
+ "2026-12-03-wlan-verbessern-verstaerker-oder-mesh-was-passt": {
+  "title": "WLAN verbessern: Verstärker oder Mesh – was passt?",
+  "ts": "2026-12-03T11:20:03+00:00",
+  "design": {
+   "v": 3,
+   "badge": "INTERNET & DSL",
+   "savings": ""
+  }
  }
 }
