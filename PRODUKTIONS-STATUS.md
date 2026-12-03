@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-03 19:05 UTC  
+**Stand:** 2026-12-03 20:30 UTC  
 **Stufe:** P1  
-**Befund:** Am letzten Publikationstag (Mittwoch, 2026-12-02) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 11 von Gates gehalten (ältester 17 Tage: faktenfrische: 5fbc934e00d504cf392c (luecke): In Deutschland fallen für den Wechsel des Gasanbieters normalerweise keine Gebühren an.; eb758627f22255c605e6 (luecke): Eine Preisg…)
+**Befund:** Am letzten Publikationstag (Mittwoch, 2026-12-02) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 11 von Gates gehalten (ältester 17 Tage: faktenfrische: 05ae2eeee6a578aac17b (luecke): Keine Datenbasis für die Angabe, dass 24‑Monats‑Garantie üblich sei.; 2980f6b227953c5ac8af (luecke): Keine Quelle für die Aussage, …)
 
 | Kennzahl | Wert |
 |---|---|
