@@ -1,27 +1,27 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T16:05:49Z",
-  "modus": "kandidaten",
-  "commit": "a788608d335e2595310887e2e413d950b5ac8fd0",
+  "generated_at": "2026-12-03T04:52:01Z",
+  "modus": "live",
+  "commit": "4f9192fc43c3154ddd13e69c8829ceb88cf50394",
   "kapazitaet": {
-    "stichtag": "2026-12-02",
-    "basis": "2026-12-02",
+    "stichtag": "2026-12-03",
+    "basis": "2026-12-03",
     "projiziert": false,
     "artikel": 160,
-    "faellig": 10,
+    "faellig": 12,
     "ueberfaellig": 0,
     "ueberfaellig_max_tage": 0,
     "naechste_frist": {
-      "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
-      "frist": "2026-12-03",
-      "restlaufzeit": 1
+      "slug": "2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen",
+      "frist": "2026-12-05",
+      "restlaufzeit": 2
     },
-    "budget": 11,
+    "budget": 12,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 11.0,
+    "kapazitaet_je_tag": 12.0,
     "bedarf_je_tag": 3.833,
     "bedarf_je_woche": 26.8,
-    "deckung_prozent": 287.0,
+    "deckung_prozent": 313.0,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -36,7 +36,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-01",
+      "bis": "2027-04-02",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -47,7 +47,7 @@
       "rueckstand_verletzungen": 0
     },
     "sockel": 11,
-    "empfohlenes_budget": 11,
+    "empfohlenes_budget": 12,
     "empfehlung_erreicht": true,
     "hartes_limit": 21,
     "spitze_geprueft": 53
@@ -152,6 +152,18 @@
       "anzahl": 3
     },
     {
+      "check": "F1-faktenfrische",
+      "dimension": "faktenalter",
+      "wirkung": "blockiert",
+      "entscheidung": "auto",
+      "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
+      "artikel": [
+        "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
+        "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig"
+      ],
+      "anzahl": 2
+    },
+    {
       "check": "T5-lesbarkeit",
       "dimension": "technik",
       "wirkung": "blockiert",
@@ -176,16 +188,16 @@
     }
   ],
   "befundlage": {
-    "offen": 363,
-    "seiten": 100,
-    "live_befunde": 214,
+    "offen": 378,
+    "seiten": 101,
+    "live_befunde": 224,
     "live_seiten": 59,
     "ueberholt": 292,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 33,
+    "aeltester_tage": 34,
     "frist_tage": 14,
-    "ueber_frist": 214,
+    "ueber_frist": 221,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 2,
       "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas": 5,
@@ -224,14 +236,14 @@
       "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": 1,
       "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": 3,
       "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": 5,
-      "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 5,
+      "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 10,
       "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss": 2,
-      "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": 3,
+      "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": 6,
       "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": 4,
       "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": 3,
       "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": 3,
       "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": 2,
-      "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen": 5,
+      "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen": 7,
       "2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken": 1,
       "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck": 2,
       "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt": 2,
@@ -1502,7 +1514,7 @@
       ]
     },
     "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": {
-      "sha256": "5ca4f9cc6db9c1eea731943620795c64416a931b075551bd5f0fd376e9dcbf05",
+      "sha256": "0da909cbfafd980999328ebe230c77edf5d52d02cf3220888cc2df8250851457",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1515,14 +1527,14 @@
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-03",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-01-02",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "04e40219cb4ff593b415 (praezision): Die Angabe, dass Anbieter den Abschlag auf elf oder zwölf Raten verteilen, ist ohne Beleg ungenau, da die Ratenzahl vertraglich variieren kann.; 2d01dc2629ad9c81f569 (luecke): Die Aussage, dass die Grundversorgung fast immer der teuerste Tarif ist, wird nicht durch eine Quelle belegt.; 3fd64026f55df4965cc9 (luecke): Die Angabe, dass ein Grad weniger Raumtemperatu"
+          "detail": "04e40219cb4ff593b415 (praezision): Die Angabe, dass Anbieter den Abschlag auf elf oder zwölf Raten verteilen, ist ohne Beleg ungenau, da die Ratenzahl vertraglich variieren kann.; 1779a7cc061ccc054a53 (praezision): Superlativ, dass Grundversorgung „fast sicher im teuersten Tarif des Marktes“ liegt, ohne Messdaten.; 1b56378df8e0324814ad (luecke): Keine Quelle belegt, dass ein Grad weniger Raumtempe"
         }
       ]
     },
@@ -1552,7 +1564,7 @@
       ]
     },
     "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": {
-      "sha256": "4c81d91c2c6c7fe8dd23605a07ea8bce1aa4a81d0ac4777aaa9b1f1fc77ebf2a",
+      "sha256": "ea4680109469734bc20472892bd0c0e3af9bf6204d5818a6bf3a4503e561b7a6",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1565,14 +1577,14 @@
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-03",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-01-02",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "58f03a64adaaf8125959 (praezision): Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich +0,4 % und damit deutlich unter der allgemeinen Inflation.; a7f5f01ef15a38839a0d (praezision): Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preissteigerun"
+          "detail": "0d3a66e46cf1582223b3 (luecke): Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden); 1b5e7d775f46dd8c289b (luecke): Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt; 58f03a64adaaf8125959 (praezision): Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich "
         }
       ]
     },
@@ -1662,6 +1674,12 @@
       "siegel_drift": "unverändert",
       "checks": [
         {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
+        {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
@@ -1713,7 +1731,7 @@
       ]
     },
     "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen": {
-      "sha256": "23ca544a915d888f47181d95e19316afb6d35784d2d40e97d5a697e4991f191a",
+      "sha256": "4cbfd7c846384144740fd855825dbb33cc0ae42e23aaae601d28c0968ef64abb",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1726,14 +1744,14 @@
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-03",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-01-02",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "7067eabb89a917ae67a4 (luecke): Die Verbraucherzentrale sammelt Hinweise zu Reisebuchungen, auch zu unklaren Angeboten und Problemen mit Online-Buchungen.; af2ccb4222eeb195222f (praezision): Ein Mietwagenvergleich kann Angebote sichtbar machen, prüft aber nicht automatisch, ob das Auto zum individuellen Urlaub passt – ohne Messgröße bleibt die Aussage ungenau.; d9c8b522bf1dcaed0340 (luecke): Die Ve"
+          "detail": "5204dfa2373f7ace266c (luecke): Keine Quelle belegt die Empfehlung der Verbraucherzentrale, größere Ausgaben vorauszuplanen.; 7067eabb89a917ae67a4 (luecke): Die Verbraucherzentrale sammelt Hinweise zu Reisebuchungen, auch zu unklaren Angeboten und Problemen mit Online-Buchungen.; af2ccb4222eeb195222f (praezision): Ein Mietwagenvergleich kann Angebote sichtbar machen, prüft aber nicht automatisch, o"
         }
       ]
     },
@@ -1940,6 +1958,12 @@
       "naechste_pruefung": "2026-12-03",
       "siegel_drift": "unverändert",
       "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
