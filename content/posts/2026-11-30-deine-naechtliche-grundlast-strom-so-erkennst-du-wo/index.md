@@ -104,7 +104,7 @@ Gehe beim **Zähler beobachten** stufenweise vor. Eine einzelne Nacht kann täus
 | Schritt | Wann du schaust | Worauf es ankommt |
 | :--- | :--- | :--- |
 | Abend-Blick | Direkt vor dem Bett | Alle aktiven Geräte im Haus sind aus |
-| Morgen-Blick | Direkt nach dem Aufstehen | Noch vor Wasserkocher und Kaffeemaschine |
+| Morgen-Blick | Direkt nach dem Aufstehen | Noch vor Wasserkocher und [Kaffeemaschine](../../posts/2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee/) |
 | Rechnen | Morgen minus Abend | Auch die Stelle hinter dem Komma zählen |
 | Prüfen | Wert durch Stunden teilen | Zeigt dir die stille Last pro Stunde |
 | Gegenprobe | Eine Leiste abschalten | In der nächsten Nacht den Unterschied sehen |
