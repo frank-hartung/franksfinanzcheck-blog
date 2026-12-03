@@ -1,11 +1,11 @@
 # Faktenfrische: Urlaub sparen: Budget, Buchung und Kosten im Blick
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-03 12:17 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-03 04:17 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen/index.md`
 - **Themenwelt:** mietwagen
-- **Fälligkeit:** frisch geprüft vor 27 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **Fälligkeit:** 30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Urlaub sparen, Reisebudget, Urlaub planen, Reisekosten, Reisekasse, Frugalismus, Geld sparen, minimalistisch leben, Mietwagen, Kaution, Selbstbeteiligung, Reise
 - **Kanäle:** rss:Verbraucherzentrale – Reise, web:verbraucherzentrale.de
@@ -29,20 +29,41 @@
 >     *   [Heizen und Warmwasser](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser) 
 >     *   [Energetische Sanierung](https://www.verbraucherzentrale.de/wissen/e
 
+### Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl
+
+- · Signal · Herausgeber: Verbraucherzentrale – Reise · Mon, 30 Nov 2026
+- Quelle: <https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel>
+
+> &amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband fordert die Bundesregierung auf, einen Margendeckel für Sprit und Heizöl einzuführen. Statt die Preise an der Tankstelle zu deckeln, sollten überhöhte Gewinnmargen von Raffinerien begrenzt werden. Verbraucher:innen würden dadurch wirksamer entlastet als durch den geplanten Spritpreisdeckel. &amp;amp;lt;/p&amp;amp;gt;
+
+### Bahnpreise: Werbung günstig, Realität teurer?
+
+- · Signal · Herausgeber: Verbraucherzentrale – Reise · Tue, 20 Oct 2026
+- Quelle: <https://www.vzbv.de/pressemitteilungen/bahnpreise-werbung-guenstig-realitaet-teurer>
+
+> &amp;amp;lt;p&amp;amp;gt;Eine Langzeituntersuchung des Verbraucherzentrale Bundesverbands (vzbv) zeigt, dass verschiedenste Einflussfaktoren die Ticketpreise im Fernverkehr bestimmen können. Dabei zeigt sich, dass die Preisgestaltung für Verbraucher:innen mitunter intransparent und schwer nachvollziehbar sein kann.&amp;amp;lt;/p&amp;amp;gt;
+
+### Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten
+
+- · Signal · Herausgeber: Verbraucherzentrale – Reise · Mon, 07 Sep 2026
+- Quelle: <https://www.vzbv.de/urteile/unfaire-klauseln-den-reisebedingungen-fuer-aida-kreuzfahrten>
+
+> &amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Rostock hat nach einer Verbraucherzentrale-Klage drei Klauseln des Kreuzfahrtveranstalter AIDA Cruises für unwirksam erklärt. Unter anderem darf der Veranstalter Mehrkosten infolge einer Quarantäne nicht auf die Passagiere abwälzen.&amp;amp;lt;/p&amp;amp;gt;
+
+### Flugpreis-Werbung darf keine Rabatte für kostenpflichtiges Bonusprogramm enthalten
+
+- · Signal · Herausgeber: Verbraucherzentrale – Reise · Wed, 17 Jun 2026
+- Quelle: <https://www.vzbv.de/urteile/flugpreis-werbung-darf-keine-rabatte-fuer-kostenpflichtiges-bonusprogramm-enthalten>
+
+> &amp;amp;lt;p&amp;amp;gt;Das Landgericht Berlin hat der spanischen Fluggesellschaft Volotea S.L. verboten, im Internet mit Flugpreisen zu werben, die nur für Mitglieder ihres kostenpflichtigen Kundenbindungsprogramms gelten.&amp;amp;lt;/p&amp;amp;gt;
+
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b)
+Status: geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Die Verbraucherzentrale empfiehlt, größere Ausgaben vorauszuplanen und das eigene Budget im Blick zu behalten. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **luecke** – Die Verbraucherzentrale sammelt Hinweise zu Reisebuchungen, auch zu unklaren Angeboten und Problemen mit Online-Buchungen. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **luecke** – Die Verbraucherzentrale beschreibt, dass sich eine Pauschalreise unter bestimmten Bedingungen auf eine andere Person übertragen lässt. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **luecke** – Bei einer Pauschalreise gilt die Mitteilung als rechtzeitig, wenn sie dem Veranstalter spätestens sieben Tage vor Reisebeginn zugeht (§ 651e BGB). (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **praezision** – Ein Mietwagenvergleich kann Angebote sichtbar machen, prüft aber nicht automatisch, ob das Auto zum individuellen Urlaub passt – ohne Messgröße bleibt die Aussage ungenau. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Keine Quelle belegt, dass der erste angezeigte Preis selten die ganze Reise abdeckt. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Keine Quelle belegt die Empfehlung der Verbraucherzentrale, größere Ausgaben vorauszuplanen. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
 
 ## Offene GEO-Punkte
 
 - Mindestens eine Tabelle (extrahierbare Struktur)
-
-## Kanal-Störungen
-
-- Verbraucherzentrale – Reise: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

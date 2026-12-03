@@ -1,16 +1,16 @@
 {
   "slug": "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
   "titel": "Campingurlaub planen: Budget für Platz und Fahrt",
-  "erzeugt": "2026-11-03 10:25 UTC",
+  "erzeugt": "2026-12-03 04:15 UTC",
   "faellig": {
-    "faellig": false,
-    "prio": 9,
+    "faellig": true,
+    "prio": 1,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 27 Tagen (Intervall 30 Tage)",
-    "alter_tage": 27,
+    "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 30,
     "intervall": 30,
-    "frist": "2026-11-06",
-    "restlaufzeit": 3
+    "frist": "2026-12-03",
+    "restlaufzeit": 0
   },
   "geo": {
     "punkte": 5,
@@ -41,28 +41,63 @@
       "herausgeber": "Verbraucherzentrale",
       "rang": 2,
       "zitierbar": false
-    }
-  ],
-  "befunde": [
-    {
-      "typ": "luecke",
-      "text": "Die Preisangabe von 20 bis 45 € pro Nacht wird als realistischer Wert positioniert, ist jedoch nicht durch Marktdaten oder eine Referenzstelle in den Fundstellen belegt.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
-      "typ": "luecke",
-      "text": "Es fehlt der für Campingbuchungen relevante Regulierungsrahmen (Unterscheidung Mietrecht bei Stellplätzen vs. Reiserecht), den die Fundstelle für den Bereich Reise nur allgemein andeutet.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+      "titel": "Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel",
+      "datum": "Mon, 30 Nov 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband fordert die Bundesregierung auf, einen Margendeckel für Sprit und Heizöl einzuführen. Statt die Preise an der Tankstelle zu deckeln, sollten überhöhte Gewinnmargen von Raffinerien begrenzt werden. Verbraucher:innen würden dadurch wirksamer entlastet als durch den geplanten Spritpreisdeckel. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
     },
     {
-      "typ": "praezision",
-      "text": "Der Verweis auf die Verbraucherzentrale zur Prüfung von Buchungsangaben führt auf eine allgemeine Übersichtsseite ohne konkrete Checklisten für Camping-Angebote.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+      "titel": "Bahnpreise: Werbung günstig, Realität teurer?",
+      "url": "https://www.vzbv.de/pressemitteilungen/bahnpreise-werbung-guenstig-realitaet-teurer",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Eine Langzeituntersuchung des Verbraucherzentrale Bundesverbands (vzbv) zeigt, dass verschiedenste Einflussfaktoren die Ticketpreise im Fernverkehr bestimmen können. Dabei zeigt sich, dass die Preisgestaltung für Verbraucher:innen mitunter intransparent und schwer nachvollziehbar sein kann.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten",
+      "url": "https://www.vzbv.de/urteile/unfaire-klauseln-den-reisebedingungen-fuer-aida-kreuzfahrten",
+      "datum": "Mon, 07 Sep 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Rostock hat nach einer Verbraucherzentrale-Klage drei Klauseln des Kreuzfahrtveranstalter AIDA Cruises für unwirksam erklärt. Unter anderem darf der Veranstalter Mehrkosten infolge einer Quarantäne nicht auf die Passagiere abwälzen.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Flugpreis-Werbung darf keine Rabatte für kostenpflichtiges Bonusprogramm enthalten",
+      "url": "https://www.vzbv.de/urteile/flugpreis-werbung-darf-keine-rabatte-fuer-kostenpflichtiges-bonusprogramm-enthalten",
+      "datum": "Wed, 17 Jun 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Landgericht Berlin hat der spanischen Fluggesellschaft Volotea S.L. verboten, im Internet mit Flugpreisen zu werben, die nur für Mitglieder ihres kostenpflichtigen Kundenbindungsprogramms gelten.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
     }
   ],
-  "fehler": [
-    "Verbraucherzentrale – Reise: Abruf fehlgeschlagen (The read operation timed out)"
-  ],
-  "fassung_sha256": "4a06ab9b1a7de846cbb002e27647b11fbab84a998d0e763885e66564874eb2e7",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
+  "befunde": [],
+  "fehler": [],
+  "fassung_sha256": "5df63e222f9e4fa99eb179c4f5329e5f1faa5669966ce995a0162e1cdd2d7892",
+  "text_sha256": "9cadba86a845cd5cd8b0c1443bbad5b04a72a98c288d228f424aa344f1791775",
+  "fachpruefung": "Fehler: gemini: HTTPError; groq: HTTPError; cloudflare: TimeoutError"
 }

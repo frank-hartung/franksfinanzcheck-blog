@@ -1,13 +1,13 @@
 # Faktenfrische: Last-Minute Urlaubsangebote sichern
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-03 10:23 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-03 04:18 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-02-last-minute-urlaubsangebote-sichern/index.md`
 - **Themenwelt:** mietwagen
-- **Fälligkeit:** Erstrecherche – noch nie faktengeprüft (Klasse: saisonal)
-- **GEO-Reife:** 3/6 (50 %)
-- **Suchbegriffe:** Last Minute Urlaub, Reiseangebote günstig, Sommerurlaub Schnäppchen, Mietwagen, Kaution, Selbstbeteiligung, Reise, Minute, Urlaubsangebote, sichern
+- **Fälligkeit:** 30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
+- **GEO-Reife:** 6/6 (100 %)
+- **Suchbegriffe:** Last Minute Urlaub, Reiseangebote günstig, Sommerurlaub Schnäppchen, Last-Minute Urlaubsangebote sichern, Last Minute Urlaubsangebote sichern, Last-Minute, Urlaubsangebote, Mietwagen, Kaution, Selbstbeteiligung, Reise, Minute
 - **Kanäle:** rss:Verbraucherzentrale – Reise, web:verbraucherzentrale.de
 
 ## Fundstellen
@@ -29,22 +29,42 @@
 >     *   [Heizen und Warmwasser](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser) 
 >     *   [Energetische Sanierung](https://www.verbraucherzentrale.de/wissen/e
 
+### Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl
+
+- · Signal · Herausgeber: Verbraucherzentrale – Reise · Mon, 30 Nov 2026
+- Quelle: <https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel>
+
+> &amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband fordert die Bundesregierung auf, einen Margendeckel für Sprit und Heizöl einzuführen. Statt die Preise an der Tankstelle zu deckeln, sollten überhöhte Gewinnmargen von Raffinerien begrenzt werden. Verbraucher:innen würden dadurch wirksamer entlastet als durch den geplanten Spritpreisdeckel. &amp;amp;lt;/p&amp;amp;gt;
+
+### Bahnpreise: Werbung günstig, Realität teurer?
+
+- · Signal · Herausgeber: Verbraucherzentrale – Reise · Tue, 20 Oct 2026
+- Quelle: <https://www.vzbv.de/pressemitteilungen/bahnpreise-werbung-guenstig-realitaet-teurer>
+
+> &amp;amp;lt;p&amp;amp;gt;Eine Langzeituntersuchung des Verbraucherzentrale Bundesverbands (vzbv) zeigt, dass verschiedenste Einflussfaktoren die Ticketpreise im Fernverkehr bestimmen können. Dabei zeigt sich, dass die Preisgestaltung für Verbraucher:innen mitunter intransparent und schwer nachvollziehbar sein kann.&amp;amp;lt;/p&amp;amp;gt;
+
+### Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten
+
+- · Signal · Herausgeber: Verbraucherzentrale – Reise · Mon, 07 Sep 2026
+- Quelle: <https://www.vzbv.de/urteile/unfaire-klauseln-den-reisebedingungen-fuer-aida-kreuzfahrten>
+
+> &amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Rostock hat nach einer Verbraucherzentrale-Klage drei Klauseln des Kreuzfahrtveranstalter AIDA Cruises für unwirksam erklärt. Unter anderem darf der Veranstalter Mehrkosten infolge einer Quarantäne nicht auf die Passagiere abwälzen.&amp;amp;lt;/p&amp;amp;gt;
+
+### Flugpreis-Werbung darf keine Rabatte für kostenpflichtiges Bonusprogramm enthalten
+
+- · Signal · Herausgeber: Verbraucherzentrale – Reise · Wed, 17 Jun 2026
+- Quelle: <https://www.vzbv.de/urteile/flugpreis-werbung-darf-keine-rabatte-fuer-kostenpflichtiges-bonusprogramm-enthalten>
+
+> &amp;amp;lt;p&amp;amp;gt;Das Landgericht Berlin hat der spanischen Fluggesellschaft Volotea S.L. verboten, im Internet mit Flugpreisen zu werben, die nur für Mitglieder ihres kostenpflichtigen Kundenbindungsprogramms gelten.&amp;amp;lt;/p&amp;amp;gt;
+
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Die Angabe, dass das Weglassen der Vollkasko‑Selbstbeteiligung die Kosten um 10 % bis 20 % senken kann, ist nicht mit einer Quelle belegt. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **luecke** – Die 50‑30‑20‑Regel für die Urlaubsbudget‑Aufteilung wird ohne Quellenangabe präsentiert. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **luecke** – Die Behauptung, dass Last‑Minute‑Deals wegen Restkapazitäten zu niedrigeren Preisen führen, fehlt eine fundierte Quelle. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **luecke** – Die Aussage, dass Stornogebühren häufig einem Tagespreis entsprechen, ist unbelegt. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **praezision** – Die Empfehlung, ausschließlich CHECK24 für den Mietwagenvergleich zu nutzen, ist ein unqualifiziertes Superlativ ohne Messgrundlage. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Die Firmen verlangen Preise weit über dem Markt. Das vermeidest du durch eine gute Planung. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Viele Verträge erlauben eine kostenlose Stornierung. Das geht oft bis 24 Stunden vor dem Start der Miete. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Die Kosten sinken scheinbar kurz vor dem Start der Reise. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
 
 ## Offene GEO-Punkte
 
-- Kurzantwort-Box (direkte Antwort für AI Overviews)
-- Belegkette im Frontmatter (`quellen:` → citation-Schema)
-- Sichtbares Prüfdatum (`faktencheck:`)
-
-## Kanal-Störungen
-
-- Verbraucherzentrale – Reise: Abruf fehlgeschlagen (The read operation timed out)
+- keine

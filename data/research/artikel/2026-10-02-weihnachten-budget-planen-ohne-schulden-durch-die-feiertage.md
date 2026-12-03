@@ -1,13 +1,13 @@
-# Faktenfrische: Weihnachten Budget planen: Ohne Schulden durch die Feiertage
+# Faktenfrische: Weihnachten Budget planen: Geschenke und Feiertage
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-03 10:24 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-03 04:13 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/index.md`
 - **Themenwelt:** frugalismus
 - **Fälligkeit:** 30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
 - **GEO-Reife:** 6/6 (100 %)
-- **Suchbegriffe:** Weihnachten Budget planen, Weihnachten sparen, Geschenkebudget, Dispo vermeiden, Weihnachtsgeld anlegen, Weihnachten, Inflation, Verbraucherpreise, Sparquote, Haushaltsbudget, Budget, planen
+- **Suchbegriffe:** Weihnachten Budget planen, Weihnachten sparen, Geschenkebudget, Dispo vermeiden, Weihnachtsgeld anlegen, Weihnachten, Weihnachtsbudget planen, Weihnachtsbudget, Inflation, Verbraucherpreise, Sparquote, Haushaltsbudget
 - **Kanäle:** rss:Statistisches Bundesamt – Pressemitteilungen, web:destatis.de
 
 ## Fundstellen
@@ -27,15 +27,15 @@
 > 
 > # Verbraucherpreisindex und Inflationsrate
 > 
-> [**+2,8%**Inflations­rate (vorläufig)](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_382_611.html "Inflationsrate im Oktober 20
+> [**+2,6%**Inflations­rate (vorläufig)](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html "Inflationsrate im November 2
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr fehlt. (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
-- **praezision** – Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten im Vergleich zum Vorjahr massiv verteuern kann. (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
-- **praezision** – Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich +0,4 % und damit deutlich unter der allgemeinen Inflation. (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **luecke** – Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt
+- **praezision** – Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis
+- **luecke** – Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)
 
 ## Offene GEO-Punkte
 
