@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:instagram:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst
  -du-wo:nutzen:2026-12-03@franksfinanzcheck.de
-DTSTAMP:20261202T070257Z
+DTSTAMP:20261203T091032Z
 DTSTART:20261203T104500Z
 DTEND:20261203T110000Z
 SUMMARY:Instagram: Grundlast messen: Wie viel Strom verbraucht dein Ha
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-05@fr
  anksfinanzcheck.de
-DTSTAMP:20261202T070257Z
+DTSTAMP:20261203T091032Z
 DTSTART:20261205T104500Z
 DTEND:20261205T110000Z
 SUMMARY:Instagram: DSL-Wechselbonus sichern: So sparst du beim Interne
@@ -38,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-
  strom:nutzen:2026-12-06@franksfinanzcheck.de
-DTSTAMP:20261202T070257Z
+DTSTAMP:20261203T091032Z
 DTSTART:20261206T104500Z
 DTEND:20261206T110000Z
 SUMMARY:Instagram: Geschirrspüler voll beladen: Wasser und Strom spare
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:n
  utzen:2026-12-08@franksfinanzcheck.de
-DTSTAMP:20261202T070257Z
+DTSTAMP:20261203T091032Z
 DTSTART:20261208T104500Z
 DTEND:20261208T110000Z
 SUMMARY:Instagram: Geld abheben im Ausland: Wo die Gebühren wirklich e
@@ -68,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-
  fixkosten:nutzen:2026-12-10@franksfinanzcheck.de
-DTSTAMP:20261202T070257Z
+DTSTAMP:20261203T091032Z
 DTSTART:20261210T104500Z
 DTEND:20261210T110000Z
 SUMMARY:Instagram: Mehrwegflaschen Pfand: Was kostet das Getränk ohne 
@@ -83,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-a
  nbieterwechsel:nutzen:2026-12-12@franksfinanzcheck.de
-DTSTAMP:20261202T070257Z
+DTSTAMP:20261203T091032Z
 DTSTART:20261212T104500Z
 DTEND:20261212T110000Z
 SUMMARY:Instagram: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Eff
@@ -98,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgara
  ntie-gas:nutzen:2026-12-13@franksfinanzcheck.de
-DTSTAMP:20261202T070257Z
+DTSTAMP:20261203T091032Z
 DTSTART:20261213T104500Z
 DTEND:20261213T110000Z
 SUMMARY:Instagram: Sicher heizen: Welche Kosten sind geschützt (nutzen)
@@ -112,7 +112,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-17-abos-und-vertraege-stiller-posten-haushaltspl
  an:nutzen:2026-12-15@franksfinanzcheck.de
-DTSTAMP:20261202T070257Z
+DTSTAMP:20261203T091032Z
 DTSTART:20261215T104500Z
 DTEND:20261215T110000Z
 SUMMARY:Instagram: Abos und Verträge: Der stille Posten im Haushaltspl
@@ -122,6 +122,21 @@ DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
  iller-posten-haushaltsplan/
 URL:https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-s
  tiller-posten-haushaltsplan/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:instagram:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstig
+ e-tarife-fuer-2026:nutzen:2026-12-17@franksfinanzcheck.de
+DTSTAMP:20261203T091032Z
+DTSTART:20261217T104500Z
+DTEND:20261217T110000Z
+SUMMARY:Instagram: Preisgarantie Gas: So sicherst du günstige Tarife (
+ nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so-
+ sicherst-du-dir-guenstige-tarife-fuer-2026/
+URL:https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so
+ -sicherst-du-dir-guenstige-tarife-fuer-2026/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR

@@ -1780,6 +1780,26 @@ history:
     #Frugalismus #Geldsparen #HaushaltsbuchFuehren #Sparmethoden'
   ref: '117715433956474853'
   ai: true
+- posted_at: '2026-12-03T10:10:26.587346+01:00'
+  channel: mastodon
+  slug: 2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten
+  title: 'Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten'
+  angle: nutzen
+  url: https://mastodon.social/@FranksFinanzcheck/117721597964384260
+  ok: true
+  text: 'Senk deine Heizkosten, indem du den Gasanbieter wechselst. 💡
+
+
+    Ein Wechsel aus der Grundversorgung spart laut Modellrechnung 680 € (3,4 Cent/kWh)
+    bei 20.000 kWh, ist technisch sicher und ohne Lieferunterbrechung.
+
+
+    https://franksfinanzcheck.de/posts/2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+
+    #Gaspreis #Preisgarantie #Gasrechnung #Heizkosten'
+  ref: '117721597964384260'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -1805,4 +1825,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-02T08:02:56.382009+01:00'
+updated_at: '2026-12-03T10:10:31.647912+01:00'

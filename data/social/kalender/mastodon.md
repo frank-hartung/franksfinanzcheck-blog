@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 02.12.2026 08:02 (Europe/Berlin)  
+> Automatisch aktualisiert: 03.12.2026 10:10 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -12,9 +12,6 @@
 
 ## Kommende Beiträge
 
-### Mi, 02. Dezember 2026
-- **11:30** ⏳ Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten/
 ### Fr, 04. Dezember 2026
 - **07:30** ⏳ Tagesgeld vergleichen: Was bleibt nach dem Aktionszins? — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/
@@ -47,6 +44,7 @@
 
 ## Zuletzt veröffentlicht
 
+- ✅ 03.12.2026 10:10 · Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten → https://mastodon.social/@FranksFinanzcheck/117721597964384260
 - ✅ 02.12.2026 08:02 · Frugalismus für Einsteiger: Mit kleinen Schritten sparen → https://mastodon.social/@FranksFinanzcheck/117715433956474853
 - ✅ 30.11.2026 18:05 · Energieeffiziente Geräte: So sinken deine Fixkosten → https://mastodon.social/@FranksFinanzcheck/117706480429272647
 - ✅ 30.11.2026 05:08 · Kreditkarte vergleichen: Kostenlos und sicher zahlen → https://mastodon.social/@FranksFinanzcheck/117703422263603681
@@ -56,7 +54,6 @@
 - ✅ 25.11.2026 16:45 · Geschenkkarte: Was du beim Kauf und Aufladen wissen musst → https://mastodon.social/@FranksFinanzcheck/117677853811296490
 - ✅ 24.11.2026 04:22 · Geschirrspüler voll beladen: Wasser und Strom sparen → https://mastodon.social/@FranksFinanzcheck/117669268722299454
 - ✅ 23.11.2026 17:08 · September-Roadtrip: Clevere Wege zum Mietwagen-Schnäppchen → https://mastodon.social/@FranksFinanzcheck/117666620863784302
-- ✅ 22.11.2026 23:27 · Wohngebäudeversicherung Vergleich: Worauf du achten musst → https://mastodon.social/@FranksFinanzcheck/117662445287551543
 
 ## Zurückgestellt (Autopilot hat blockiert)
 
