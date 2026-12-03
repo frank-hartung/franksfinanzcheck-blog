@@ -1,18 +1,8 @@
 {
- "stand": "2026-12-02T02:34:44.932987+02:00",
+ "stand": "2026-12-03T07:48:36.112244+02:00",
  "rankings": [
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "DSL Vergleich",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -153,6 +143,16 @@
   },
   {
    "anfrage": "Energie",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Energie sparen",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
