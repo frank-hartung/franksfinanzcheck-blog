@@ -8,7 +8,7 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**225 offene Live-Befunde auf 59 Artikeln.** Für **105** gibt es frühere Entscheidungen zu diesem Befund;
+**229 offene Live-Befunde auf 60 Artikeln.** Für **109** gibt es frühere Entscheidungen zu diesem Befund;
 die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **120** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
@@ -2317,12 +2317,13 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt`
 
-- Offene Live-Befunde: **2**
+- Offene Live-Befunde: **3**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `4d0125136c5b940946e4` | luecke | **neu** | 5 % in Zeile 12 gekennzeichnet | Lichtsteuerung: Bedarfssteuerung – 2 bis 5 % des Stromverbrauchs. |
 | `7aeb2098034d16a46885` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Anbieter locken mit Neukundenboni, die nach der üblichen Erstlaufzeit entfallen; danach steigt der Arbeitspreis massi… |
+| `ea97b5dd6695de127fd2` | luecke | 2026-12-01 · 1. Entscheidung | 25 % in Zeile 12 gekennzeichnet | Heizungssteuerung: Smarte Thermostate können Heizkosten einsparen. Die Spanne von 10 bis 25 % ist ein Beispielwert au… |
 
 ### `4d0125136c5b940946e4`
 
@@ -2339,6 +2340,16 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `ea97b5dd6695de127fd2`
+
+**Befund:** Heizungssteuerung: Smarte Thermostate können Heizkosten einsparen. Die Spanne von 10 bis 25 % ist ein Beispielwert aus der Rechnung unten.
+
+**Frühere Entscheidung (2026-12-01):** Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026
+
+> B8-Anker: Die Modellspanne 10-25 % ist jetzt ausdruecklich als Modellwert der Beispielrechnung ohne belegte Zusage ausgewiesen und mit dem Verbraucherzentrale-Richtwert (rund 6 % je Grad) verankert. Text geaendert und gelesen. Befund geschlossen.
+
+- Heute in Zeile 12: 25 % – gekennzeichnet („beispielwert“)
 
 ## `2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt`
 
@@ -2681,6 +2692,48 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 - Heute in Zeile 13: 1 € – **ohne** Kennzeichnung
 
+## `2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen`
+
+- Offene Live-Befunde: **3**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `98eb45f772ad7a0aac7b` | luecke | 2026-12-02 · 2. Entscheidung | 500 € in Zeile 67 gekennzeichnet · 120 € in Zeile 26 gekennzeichnet · 80 € in Zeile 25 gekennzeichnet | Das Sparversprechen von '500 € mehr' in der PIN-Beschreibung nutzt im Text Referenzwerte (120 € Strom, 80 € Kfz), für… |
+| `b7f0d52968d89cdf8c5b` | praezision | 2026-12-02 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Einschätzung zur Datensicherheit von Cashback-Apps bleibt ohne Nennung konkreter rechtlicher Grundlagen (DSGVO) u… |
+| `be911855d67f998be662` | luecke | 2026-12-02 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Der Ratgeber nennt keinen Regulierungsrahmen für Reisebuchungen (z. B. Fluggastrechte oder Stornierungsregeln), obwoh… |
+
+### `98eb45f772ad7a0aac7b`
+
+**Befund:** Das Sparversprechen von '500 € mehr' in der PIN-Beschreibung nutzt im Text Referenzwerte (120 € Strom, 80 € Kfz), für die in der Quelle keine Marktdaten oder Durchschnittswerte als Beleg vorliegen.
+
+**Frühere Entscheidung (2026-12-02):** Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 02.12.2026
+
+> Heutige Fassung gelesen: Die Referenzwerte sind durchgaengig als Modell gekennzeichnet (Z. 85 'Diese Zahlen sind frei gewaehlt', Z. 90 'das ist ein Modellwert', Z. 130 'Beispielrechnung: Die angenommenen Einsparungen'), die PIN nennt 'offen genannte Annahmen' (Z. 15). Keine Marktdaten-Behauptung. Befund geschlossen.
+
+- Heute in Zeile 67: 500 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 26: 120 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 25: 80 € – gekennzeichnet („modellrechnung“)
+
+### `b7f0d52968d89cdf8c5b`
+
+**Befund:** Die Einschätzung zur Datensicherheit von Cashback-Apps bleibt ohne Nennung konkreter rechtlicher Grundlagen (DSGVO) unpräzise, während die Quelle explizit auf rechtliche Verbraucherthemen fokussiert.
+
+**Frühere Entscheidung (2026-12-02):** Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 02.12.2026
+
+> Heutige Fassung gelesen: Die rechtliche Grundlage ist genannt – FAQ Z. 211 'Die DSGVO (Verordnung (EU) 2016/679) regelt die Verarbeitung personenbezogener Daten' mit Auskunft/Berichtigung/Loeschung, Checkliste Z. 121 'Welche Daten will der Anbieter? Lies den Datenschutz und die Einwilligungen'. Ausreichend praezise. Befund geschlossen.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `be911855d67f998be662`
+
+**Befund:** Der Ratgeber nennt keinen Regulierungsrahmen für Reisebuchungen (z. B. Fluggastrechte oder Stornierungsregeln), obwohl die Quelle diese als zentrale Informationsbereiche ausweist.
+
+**Frühere Entscheidung (2026-12-02):** Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 02.12.2026
+
+> Heutige Fassung gelesen: Der Regulierungsrahmen ist genannt – Z. 187 'Bei Pauschalreisen gilt das Pauschalreiserecht mit Storno- und Insolvenzregeln (Par. 651a ff. BGB)', Z. 221 EU-Fluggastrechte-Verordnung (EG) Nr. 261/2004 mit Annullierung/Verspaetung/Nichtbefoerderung und Storno-/Zahlungs-/Mietbedingungen. Quelle (Fluggastrechte-Ratgeber) ist im Quellenblock gefuehrt (Z. 46). Befund geschlossen.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
 ## `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege`
 
 - Offene Live-Befunde: **4**
@@ -3012,6 +3065,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden a74029dd4e284794d69
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c45ea4bb1a6f2330679a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4d0125136c5b940946e4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7aeb2098034d16a46885 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ea97b5dd6695de127fd2 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7c2624072c861d136c96 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d9d3004fbc05895c3f79 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1dc0f20f9ab3a6b783bc --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -3042,6 +3096,9 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden d7c301604b02d49e8d6
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3bfeb0118af92a780a47 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ed2161154dcee85da1ee --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f593fe21275bd9dcefef --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 98eb45f772ad7a0aac7b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b7f0d52968d89cdf8c5b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden be911855d67f998be662 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 381dd90113dd1ee72f39 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4483a81dd1c292034cd0 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6f4b591e9cadb27adf49 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
