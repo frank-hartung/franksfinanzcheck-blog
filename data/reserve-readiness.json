@@ -2,7 +2,7 @@
   "target": 6,
   "ready": 0,
   "pool_size": 12,
-  "generated_at": "2026-12-03T03:03:25Z",
+  "generated_at": "2026-12-03T10:29:35Z",
   "candidates": [
     {
       "slug": "2026-12-02-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
@@ -235,9 +235,9 @@
     {
       "slug": "2026-12-02-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
       "ready": false,
-      "sha256": "1ba761489aa982302e71bc44a8afa8f8435ffd6126c63f8ff8ca5030a55d673b",
+      "sha256": "f19f88a14bc6ee8d7f0ce95c85a2fcfac6a4ceed0c362cb870fba150667e74de",
       "flesch": 79.7,
-      "measured_at": "2026-12-03T03:03:23Z",
+      "measured_at": "2026-12-03T10:29:35Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 5 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: - Schon kleine Reste im Müll machen das Plus von 4 € aus der Rechnung zunichte.",
       "details": [
         "RS5: 5 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: - Schon kleine Reste im Müll machen das Plus von 4 € aus der Rechnung zunichte.",
@@ -279,8 +279,15 @@
     }
   ],
   "measurement": {
-    "kind": "full",
-    "run_id": "47022527625",
+    "kind": "partial",
+    "run_id": "47086414970",
     "run_attempt": "1"
+  },
+  "recert": {
+    "at": "2026-12-03T10:29:35Z",
+    "renewed": [
+      "2026-12-02-vorrat-planen-leicht-gemacht-so-sparst-du-beim"
+    ],
+    "tool": "scripts/reserve_recert.py"
   }
 }
