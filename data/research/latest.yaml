@@ -1,5 +1,5 @@
-generated_at: '2026-12-01T21:56:56Z'
-day: '2026-12-01'
+generated_at: '2026-12-03T03:06:42Z'
+day: '2026-12-03'
 mode: deterministic
 teams:
   trending:
@@ -251,59 +251,62 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'DSL-Tarife im Vergleich: Welcher ist der beste?'
-    pillar: internet-dsl
-    signal: niche_hook
-    source: 'topics:DSL-Tarife im Vergleich: Welcher ist der beste?'
-    score: 0.55
-    keywords:
-    - DSL-Tarife
-    - Internetvergleich
-    - DSL-Anbieter
-  - topic: Die 50-30-20-Regel einfach erklärt
+  - topic: 'Büroausstattung: Diese Kosten kannst du von der Steuer absetzen'
     pillar: frugalismus
     signal: niche_hook
-    source: topics:Die 50-30-20-Regel einfach erklärt
+    source: 'topics:Büroausstattung: Diese Kosten kannst du von der Steuer absetzen'
     score: 0.55
     keywords: []
-  - topic: 'Internetflat mit hoher Geschwindigkeit: Welche Anbieter bieten was?'
+  - topic: DSL-Tarife mit hoher Geschwindigkeit vergleichen
     pillar: internet-dsl
     signal: niche_hook
-    source: 'topics:Internetflat mit hoher Geschwindigkeit: Welche Anbieter bieten
-      was?'
+    source: topics:DSL-Tarife mit hoher Geschwindigkeit vergleichen
     score: 0.55
     keywords:
-    - Internetflat
-    - Hohe Geschwindigkeit
-    - Anbietervergleich
-  - topic: Stromfresser im Haushalt entlarven
+    - DSL-Tarif
+    - Internetgeschwindigkeit
+    - Tarife vergleichen
+  - topic: 'Gas-Abschlag winterfest: So planst du die Heizsaison richtig'
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Stromfresser im Haushalt entlarven
+    source: 'topics:Gas-Abschlag winterfest: So planst du die Heizsaison richtig'
     score: 0.55
     keywords:
-    - Stromfresser finden
-    - Strom sparen Tipps
-    - Energiekosten senken
-    - Standby Kosten
-  - topic: Versicherungen für dein Fahrzeug und dich
+    - Gasabschlag berechnen
+    - Gas Abschlag senken
+    - Heizsaison vorbereiten
+    - Gastarif Winter
+  - topic: 'Interrail und Bahncard: Günstig mit dem Zug durch Europa'
+    pillar: mietwagen
+    signal: niche_hook
+    source: 'topics:Interrail und Bahncard: Günstig mit dem Zug durch Europa'
+    score: 0.55
+    keywords:
+    - Interrail
+    - Bahncard sparen
+    - Zugreise Europa günstig
+  - topic: 'Strompreis-Entwicklung: Wie du dich vor hohen Kosten schützen kannst'
+    pillar: strom-sparen
+    signal: niche_hook
+    source: 'topics:Strompreis-Entwicklung: Wie du dich vor hohen Kosten schützen
+      kannst'
+    score: 0.55
+    keywords:
+    - Strompreis
+    - Entwicklung
+    - Kosten sparen
+  - topic: 'Wechsel-Wahnsinn im November: Wie du deine alte Kfz-Versicherung richtig
+      kündigst'
     pillar: versicherungen
     signal: niche_hook
-    source: topics:Versicherungen für dein Fahrzeug und dich
+    source: 'topics:Wechsel-Wahnsinn im November: Wie du deine alte Kfz-Versicherung
+      richtig kündigst'
     score: 0.55
     keywords:
-    - Versicherungen
-    - Fahrzeug
-    - Schutz
-  - topic: Wie du mit einem Smart-Plug Energie sparen kannst
-    pillar: strom-sparen
-    signal: niche_hook
-    source: topics:Wie du mit einem Smart-Plug Energie sparen kannst
-    score: 0.55
-    keywords:
-    - Smart-Plug
-    - Energie sparen
-    - Haushaltsgeräte
+    - Kfz Versicherung kündigen Frist
+    - Wechselsaison November
+    - Sonderkündigungsrecht Autoversicherung
+    - Stichtag 30. November
 live_web:
   enabled: false
   findings: []
