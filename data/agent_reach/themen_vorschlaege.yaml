@@ -9,6 +9,13 @@
 # ============================================================
 version: 1
 vorschlaege:
+- titel: Nord-Süd-"Stromautobahn" Ultranet geht in Betrieb
+  url: https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html
+  quelle: Tagesschau Wirtschaft (RSS)
+  erfasst: '2026-12-04T15:41:08'
+  brief: ''
+  status: offen
+  notiz: RSS-Trigger des Schaltwerks – Quellenprüfung erforderlich.
 - titel: Strompreis steigt auf Rekordhoch
   url: https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html
   quelle: Tagesschau Wirtschaft (RSS)
@@ -485,4 +492,4 @@ vorschlaege:
   brief: 2026-09-28-internet-recherche.json
   status: offen
   notiz: Automatisch erfasst aus 2026-09-28-internet-recherche.json – Quellenprüfung erforderlich.
-zuletzt_ergaenzt: '2026-12-04T06:52:05'
+zuletzt_ergaenzt: '2026-12-04T15:41:08'
