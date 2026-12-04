@@ -1,5 +1,3 @@
-{"date": "2026-08-14", "kritisch": 0, "fest": 0}
-{"date": "2026-08-14", "kritisch": 0, "fest": 0}
 {"date": "2026-08-14", "kritisch": 1, "fest": 0}
 {"date": "2026-08-14", "kritisch": 0, "fest": 0}
 {"date": "2026-08-14", "kritisch": 0, "fest": 0}
@@ -397,5 +395,6 @@
 {"date": "2026-12-02", "kritisch": 0, "fest": 1, "modus": "heal", "geheilt": ["data/skill_portfolio.yaml"], "head": "49e12a7"}
 {"date": "2026-12-02", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-02", "kritisch": 0, "fest": 0, "modus": "verify"}
+{"date": "2026-12-04", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-04", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-04", "kritisch": 0, "fest": 0, "modus": "verify"}

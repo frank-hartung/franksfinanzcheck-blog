@@ -59,7 +59,7 @@ Ein Glasfaseranschluss lohnt sich, wenn deine monatlichen Kosten im Verhältnis 
 > Angenommen, dein aktueller DSL‑Tarif kostet 30 € pro Monat und liefert 50 Mbit/s. Du nutzt im Durchschnitt 15 GB Daten pro Monat, was bei deinem Tarif bereits im Grundpreis enthalten ist. Ein Glasfaser‑Tarif mit 200 Mbit/s kostet 45 € pro Monat. Der Aufpreis beträgt 15 € monatlich.
 > Du sparst jedoch, weil du künftig keine zusätzlichen Daten‑Add‑Ons mehr buchen musst, die bei DSL oft 10 € pro Monat kosten. Die Gesamtkosten sinken von 40 € auf 45 € – ein Unterschied von 5 € monatlich, dafür erhältst du viermal mehr Geschwindigkeit. Nach 12 Monaten hast du die Mehrkosten von 180 € durch den Wegfall der Add‑Ons ausgeglichen und profitierst von einer zukunftssicheren Verbindung.
 
-Die Rechnung zeigt, dass der reine Preis nicht das einzige Kriterium ist. Entscheidend ist, ob du durch die höhere Geschwindigkeit weitere Kosten vermeidest oder neue Einnahmequellen erschließt, etwa durch ein Home‑Office‑Business.
+Die Rechnung zeigt, dass der reine Preis nicht das einzige Kriterium ist. Entscheidend ist, ob du durch die höhere Geschwindigkeit weitere Kosten vermeidest oder neue Einnahmequellen erschließt, etwa mittels eines Home‑Office‑Business.
 
 ## 4‑Schritte‑Prüfpfad für den Glasfaser‑Wechsel
 
@@ -78,7 +78,7 @@ Durch die strukturierte Vorgehensweise behältst du die Kontrolle über deine Au
 > 💶 **Spar-Tipp zwischendurch:** faire Konditionen gibt es online in Minuten: [**Fixkosten auf CHECK24 prüfen**](/go/allgemein/)
 
 
-## Häufige Fehler beim Glasfaseranschluss – und wie du sie vermeidest
+## Häufige Fehler beim Glasfaseranschluss und wie du sie vermeidest
 
 | Fehler | Warum er teuer wird | Wie du ihn vermeidest |
 |--------|---------------------|-----------------------|
