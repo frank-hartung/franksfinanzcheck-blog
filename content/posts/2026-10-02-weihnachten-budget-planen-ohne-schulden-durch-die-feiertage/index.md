@@ -5,7 +5,7 @@ date: 2026-10-02T19:45:00Z
 lastmod: 2026-11-04
 draft: false
 reserve_published: 2026-10-02
-faktencheck: 2026-11-03
+faktencheck: 2026-12-03
 tags: ["Budget planen", "Geld sparen im Alltag"]
 categories: ["Ratgeber"]
 pillar: "frugalismus"
@@ -51,12 +51,6 @@ quellen:
     datum: "2026-10-02"
 kurzantwort: "Starte schon im Herbst: Schreibe alle Kosten auf, von Geschenken bis zur Fahrt. Teile sie auf sechs Töpfe auf und rechne die Summe auf die Wochen bis Heiligabend um. Lege das Geld auf ein eigenes Tagesgeldkonto, zahle nur aus diesem Topf und meide Dispo und Raten. So startest du ohne Schulden ins neue Jahr."
 ---
-
-
-
-
-
-
 
 
 

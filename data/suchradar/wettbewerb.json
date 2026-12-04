@@ -1,6 +1,158 @@
 {
- "stand": "2026-12-02T02:34:44.932987+02:00",
- "domaenen": [],
- "domaenen_gesamt": 0,
+ "stand": "2026-12-04T08:31:12.784373+02:00",
+ "domaenen": [
+  {
+   "domaene": "verivox.de",
+   "treffer": 2,
+   "top3": 0,
+   "bester_rang": 6,
+   "durchschnitts_rang": 8.0,
+   "anfragen": [
+    "Fixkosten senken",
+    "DSL-Tarife"
+   ]
+  },
+  {
+   "domaene": "bank99.at",
+   "treffer": 1,
+   "top3": 1,
+   "bester_rang": 1,
+   "durchschnitts_rang": 1.0,
+   "anfragen": [
+    "Fixkosten senken"
+   ]
+  },
+  {
+   "domaene": "o2online.de",
+   "treffer": 1,
+   "top3": 1,
+   "bester_rang": 1,
+   "durchschnitts_rang": 1.0,
+   "anfragen": [
+    "DSL-Tarife"
+   ]
+  },
+  {
+   "domaene": "ing.de",
+   "treffer": 1,
+   "top3": 1,
+   "bester_rang": 2,
+   "durchschnitts_rang": 2.0,
+   "anfragen": [
+    "Fixkosten senken"
+   ]
+  },
+  {
+   "domaene": "vodafone.de",
+   "treffer": 1,
+   "top3": 1,
+   "bester_rang": 2,
+   "durchschnitts_rang": 2.0,
+   "anfragen": [
+    "DSL-Tarife"
+   ]
+  },
+  {
+   "domaene": "lexware.de",
+   "treffer": 1,
+   "top3": 1,
+   "bester_rang": 3,
+   "durchschnitts_rang": 3.0,
+   "anfragen": [
+    "Fixkosten senken"
+   ]
+  },
+  {
+   "domaene": "mediamarkt.de",
+   "treffer": 1,
+   "top3": 1,
+   "bester_rang": 3,
+   "durchschnitts_rang": 3.0,
+   "anfragen": [
+    "DSL-Tarife"
+   ]
+  },
+  {
+   "domaene": "1und1.de",
+   "treffer": 1,
+   "top3": 0,
+   "bester_rang": 4,
+   "durchschnitts_rang": 4.0,
+   "anfragen": [
+    "DSL-Tarife"
+   ]
+  },
+  {
+   "domaene": "sparkasse.de",
+   "treffer": 1,
+   "top3": 0,
+   "bester_rang": 4,
+   "durchschnitts_rang": 4.0,
+   "anfragen": [
+    "Fixkosten senken"
+   ]
+  },
+  {
+   "domaene": "peaks.com",
+   "treffer": 1,
+   "top3": 0,
+   "bester_rang": 5,
+   "durchschnitts_rang": 5.0,
+   "anfragen": [
+    "Fixkosten senken"
+   ]
+  },
+  {
+   "domaene": "sim.de",
+   "treffer": 1,
+   "top3": 0,
+   "bester_rang": 5,
+   "durchschnitts_rang": 5.0,
+   "anfragen": [
+    "DSL-Tarife"
+   ]
+  },
+  {
+   "domaene": "ndr.de",
+   "treffer": 1,
+   "top3": 0,
+   "bester_rang": 6,
+   "durchschnitts_rang": 6.0,
+   "anfragen": [
+    "Fixkosten senken"
+   ]
+  },
+  {
+   "domaene": "freenet-internet.de",
+   "treffer": 1,
+   "top3": 0,
+   "bester_rang": 7,
+   "durchschnitts_rang": 7.0,
+   "anfragen": [
+    "DSL-Tarife"
+   ]
+  },
+  {
+   "domaene": "sparkasse-koelnbonn.de",
+   "treffer": 1,
+   "top3": 0,
+   "bester_rang": 7,
+   "durchschnitts_rang": 7.0,
+   "anfragen": [
+    "Fixkosten senken"
+   ]
+  },
+  {
+   "domaene": "meetadam.io",
+   "treffer": 1,
+   "top3": 0,
+   "bester_rang": 8,
+   "durchschnitts_rang": 8.0,
+   "anfragen": [
+    "Fixkosten senken"
+   ]
+  }
+ ],
+ "domaenen_gesamt": 19,
  "merkmale": {}
 }

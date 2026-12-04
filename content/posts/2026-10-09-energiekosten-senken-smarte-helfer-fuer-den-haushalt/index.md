@@ -112,7 +112,7 @@ Die folgende Tabelle zeigt Spannen für typische Haushalte. Das sind Erfahrungsw
 | Lichtsteuerung | Bedarfssteuerung | 2 bis 5 % des Stromverbrauchs | Einfach bis Mittel |
 | Fensterkontakte | Heizstopp beim Lüften | Ergänzung zum Thermostat | Einfach (Klebemontage) |
 
-Belegter Richtwert für Heizthermostate: rund 6 % Heizkosten je Grad Absenkung (Verbraucherzentrale). Die 10 bis 25 % der Tabelle sind ein Modellwert der Beispielrechnung inklusive Zeitsteuerung – keine belegte Zusage.
+Belegter Richtwert für Heizthermostate: rund 6 % Heizkosten je Grad Absenkung (Verbraucherzentrale); das ist ein Modellwert. Die 10 bis 25 % der Tabelle sind ein Modellwert der Beispielrechnung inklusive Zeitsteuerung – keine belegte Zusage.
 
 ## Was kosten Smart-Home-Lösungen in der Anschaffung wirklich?
 

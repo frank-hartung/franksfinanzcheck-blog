@@ -1,5 +1,5 @@
-generated_at: '2026-12-01T21:56:56Z'
-day: '2026-12-01'
+generated_at: '2026-12-04T04:47:41Z'
+day: '2026-12-04'
 mode: deterministic
 teams:
   trending:
@@ -251,59 +251,57 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'DSL-Tarife im Vergleich: Welcher ist der beste?'
-    pillar: internet-dsl
+  - topic: 7 Gewohnheiten für finanzielle Freiheit
+    pillar: frugalismus
     signal: niche_hook
-    source: 'topics:DSL-Tarife im Vergleich: Welcher ist der beste?'
+    source: topics:7 Gewohnheiten für finanzielle Freiheit
+    score: 0.55
+    keywords: []
+  - topic: 'Berufsunfähigkeitsversicherung für Schreibtischtäter: Auf diese 3 Klauseln
+      kommt es an'
+    pillar: versicherungen
+    signal: niche_hook
+    source: 'topics:Berufsunfähigkeitsversicherung für Schreibtischtäter: Auf diese
+      3 Klauseln kommt es an'
     score: 0.55
     keywords:
-    - DSL-Tarife
-    - Internetvergleich
-    - DSL-Anbieter
+    - BU Versicherung Bürojob
+    - Berufsunfähigkeit abstrakte Verweisung
+    - BU Vergleich Rechner
+    - Sinnvolle Versicherungen Angestellte
   - topic: Die 50-30-20-Regel einfach erklärt
     pillar: frugalismus
     signal: niche_hook
     source: topics:Die 50-30-20-Regel einfach erklärt
     score: 0.55
     keywords: []
-  - topic: 'Internetflat mit hoher Geschwindigkeit: Welche Anbieter bieten was?'
-    pillar: internet-dsl
+  - topic: Die besten Mietwagen-Anbieter für junge Fahrer
+    pillar: mietwagen
     signal: niche_hook
-    source: 'topics:Internetflat mit hoher Geschwindigkeit: Welche Anbieter bieten
-      was?'
+    source: topics:Die besten Mietwagen-Anbieter für junge Fahrer
     score: 0.55
     keywords:
-    - Internetflat
-    - Hohe Geschwindigkeit
-    - Anbietervergleich
-  - topic: Stromfresser im Haushalt entlarven
+    - Mietwagen-Anbieter
+    - junge Fahrer
+    - Mietwagen-Tarife
+  - topic: Energiekosten senken mit intelligenten Heizsystemen
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Stromfresser im Haushalt entlarven
+    source: topics:Energiekosten senken mit intelligenten Heizsystemen
     score: 0.55
     keywords:
-    - Stromfresser finden
-    - Strom sparen Tipps
-    - Energiekosten senken
-    - Standby Kosten
-  - topic: Versicherungen für dein Fahrzeug und dich
-    pillar: versicherungen
-    signal: niche_hook
-    source: topics:Versicherungen für dein Fahrzeug und dich
-    score: 0.55
-    keywords:
-    - Versicherungen
-    - Fahrzeug
-    - Schutz
-  - topic: Wie du mit einem Smart-Plug Energie sparen kannst
+    - Energiekosten
+    - Heizsysteme
+    - Energiesparen
+  - topic: 'Smart Home: Diese Geräte sparen wirklich Strom'
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Wie du mit einem Smart-Plug Energie sparen kannst
+    source: 'topics:Smart Home: Diese Geräte sparen wirklich Strom'
     score: 0.55
     keywords:
-    - Smart-Plug
+    - Smart Home
     - Energie sparen
-    - Haushaltsgeräte
+    - Smarte Steckdosen
 live_web:
   enabled: false
   findings: []

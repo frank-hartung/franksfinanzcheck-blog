@@ -16,7 +16,7 @@ redaktionelle_pruefung:
   risikoklasse: "standard"
   status: "ausstehend"
   aenderungsgrund: "Erstentwurf – Risikoklasse bei der Redaktion vorgemerkt; am 03.11.2026 Abschnitt und Fehlertabelle eigenständig formuliert (Einzigartigkeits-Befund #1027 zum Urlaubskasse-Artikel); Fakten und Quellen unverändert; redaktionelle Freigabe weiterhin ausstehend"
-faktencheck: 2026-11-03
+faktencheck: 2026-12-03
 pin_title: "Last-Minute Urlaubsangebote sichern"
 pin_description: "*Werbung | Ein kurzfristiges Urlaubsangebot wirkt oft nur ohne Extras günstig. Stelle den Endpreis für deine Reisegruppe dem Preis einer Einzelbuchung gegenüber. Prüfe, wie lange der gefundene Endpreis gilt und was bei Stornierung passiert. Ein sehr kurzfristiger Termin kann hohe Folgekosten haben, wenn er doch nicht passt."
 cover:

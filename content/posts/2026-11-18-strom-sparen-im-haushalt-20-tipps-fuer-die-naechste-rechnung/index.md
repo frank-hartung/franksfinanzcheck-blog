@@ -67,7 +67,7 @@ Geräte, die jeden Tag laufen, bringen den größten Hebel. Kleine Schritte im A
 | Steckerleiste mit Schalter        | Alles mit einem Klick aus    | bis zu 8 % weniger   |
 | Geräte kurz abstauben             | Lüfter bleiben frei          | läuft ruhiger        |
 
-Schalte Geräte immer ganz aus. Ein rotes Licht am TV kostet Geld. Nutze den Sparmodus an deinem Computer. Das schont auch den Akku. Prüfe die Kälte in deinem Kühlschrank. Im oberen Fach reichen oft 7 Grad aus. Das Gefrierfach sollte bei minus 18 Grad liegen. Jedes Grad weniger kostet unnötig viel Kraft. So senkst du die Kosten um etwa 5 Prozent. Ein Thermometer hilft dir bei der Suche nach der besten Einstellung.
+Schalte Geräte immer ganz aus. Ein rotes Licht am TV kostet Geld. Nutze den Sparmodus an deinem Computer. Das schont auch den Akku. Prüfe die Kälte in deinem Kühlschrank. Im oberen Fach reichen oft 7 Grad aus. Das Gefrierfach sollte bei minus 18 Grad liegen. Jedes Grad weniger kostet unnötig viel Kraft. So senkst du die Kosten um etwa 5 %. Ein Thermometer hilft dir bei der Suche nach der besten Einstellung.
 
 > **Rechenbeispiel:**
 > Dein TV läuft drei Stunden am Tag. Im Standby zieht er 1 W rund um die Uhr. Das sind rund 9 kWh im Jahr. Schaltest du ihn ganz aus, sparst du diese 9 kWh. Das sind etwa 2,70 € bei 30 Cent pro kWh. Ein kleiner Schritt, der bei vielen Geräten rasch wächst. Hast du zehn solcher Geräte, sparst du schon 27 €. Das reicht für einen netten Abend im Kino.

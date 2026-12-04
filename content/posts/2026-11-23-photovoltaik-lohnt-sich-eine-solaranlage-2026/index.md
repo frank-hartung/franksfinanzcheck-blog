@@ -46,7 +46,7 @@ Eine Solaranlage wandelt das Licht der Sonne in Strom um. Die Module auf dem Dac
 Der größte Vorteil ist die direkte Nutzung. Jede Stunde mit eigenem Strom spart bares Geld. Du musst diesen Strom nicht teuer einkaufen. Das senkt die Abhängigkeit vom Anbieter massiv. Je mehr Sonne scheint, desto mehr sparst du.
 
 > **Rechenbeispiel:**
-> Wir schauen uns einen typischen Haushalt an. Dieser verbraucht 4.000 kWh im Jahr. Die Anlage deckt 40 % davon direkt ab. Das sind 1.600 kWh Eigenverbrauch. Der Strompreis liegt im Schnitt bei 0,30 € pro kWh. Du sparst also 480 € in jedem Jahr. Über zehn Jahre sind das bereits 4.800 €.
+> Wir schauen uns einen typischen Haushalt an. Dieser verbraucht 4.000 kWh im Jahr. Die Anlage deckt 40 % davon direkt ab. Das sind 1.600 kWh Eigenverbrauch. Der Strompreis liegt im Schnitt bei 0,30 € pro kWh. Du sparst also 480 € in jedem Jahr. Über zehn Jahre sind das bereits 4.800 €.
 
 ## Wirtschaftliche Betrachtung: Kosten, Förderung, Amortisation
 
@@ -63,7 +63,7 @@ Es gibt eine wichtige Faustregel für die Rechnung. Die Ersparnis im Jahr sollte
 | Service | Reinigung der Module, regelmäßige Kontrolle |
 
 > **Rechenbeispiel:**
-> Nehmen wir Gesamtkosten von 15.000 € an. Die Ersparnis liegt bei 1.200 € im Jahr. Wir teilen nun die Kosten durch die Ersparnis. Das ergibt eine Dauer von 12,5 Jahren. Ab diesem Moment machst du echten Gewinn. Die Anlage hält oft über 25 Jahre. Du hast also lange Zeit keine Stromkosten mehr.
+> Nehmen wir Gesamtkosten von 15.000 € an. Die Ersparnis liegt bei 1.200 € im Jahr. Wir teilen nun die Kosten durch die Ersparnis. Das ergibt eine Dauer von 12,5 Jahren. Ab diesem Moment machst du echten Gewinn. Die Anlage hält oft über 25 Jahre. Du hast also lange Zeit keine Stromkosten mehr.
 
 ## Technische Auswahl: Größe, Ausrichtung, Speicher oder Direktverbrauch
 
@@ -78,7 +78,7 @@ Ein Speicher bewahrt den Strom für die Nacht auf. Das macht dich noch freier vo
 | Komplexität | Die Technik ist sehr einfach | Mehr Technik braucht mehr Wartung |
 
 > **Rechenbeispiel:**
-> Dein Ertrag liegt bei 5.000 kWh im Jahr. Ohne Speicher nutzt du 40 % selbst. Das spart bei 0,30 € pro kWh genau 600 €. Mit einem Speicher steigt der Anteil auf 60 %. Du sparst also 900 € im Jahr. Aber der Speicher kostet 4.000 €. Im ersten Jahr ist die Bilanz daher noch negativ. Erst nach einigen Jahren zahlt sich der Speicher aus.
+> Dein Ertrag liegt bei 5.000 kWh im Jahr. Ohne Speicher nutzt du 40 % selbst. Das spart bei 0,30 € pro kWh genau 600 €. Mit einem Speicher steigt der Anteil auf 60 %. Du sparst also 900 € im Jahr. Aber der Speicher kostet 4.000 €. Im ersten Jahr ist die Bilanz daher noch negativ. Erst nach einigen Jahren zahlt sich der Speicher aus.
 
 ## Integration ins Haushaltbudget: Der 4K-Prüfpfad
 
@@ -94,7 +94,7 @@ Triff deine Entscheidung mit einem klaren Plan. Nutze dafür den bewährten 4K-P
 Gehe Schritt für Schritt vor. Notiere zuerst deine aktuelle Rechnung vom Versorger. Rechne dann den möglichen Ertrag der Anlage aus. Passt der Wert zu deinem Verbrauch? Prüfe danach das Geld vom Staat für den eingespeisten Strom. Dieser Betrag muss in deinen Finanzplan fließen. So erkennst du schnell, ob sich der Kauf lohnt.
 
 > **Rechenbeispiel:**
-> Deine Stromkosten liegen bei 1.200 € im Jahr. Die Anlage spart dir 480 € durch Eigenverbrauch. Du bekommst dazu 200 € für den Strom im Netz. Deine gesamte Ersparnis beträgt also 680 €. Kostet die Anlage 15.000 €, dauert es 22 Jahre. Das ist recht lang für eine kleine Anlage. Hier solltest du über einen Speicher nachdenken. Er erhöht den Eigenverbrauch und verkürzt die Zeit.
+> Deine Stromkosten liegen bei 1.200 € im Jahr. Die Anlage spart dir 480 € durch Eigenverbrauch. Du bekommst dazu 200 € für den Strom im Netz. Deine gesamte Ersparnis beträgt also 680 €. Kostet die Anlage 15.000 €, dauert es 22 Jahre. Das ist recht lang für eine kleine Anlage. Hier solltest du über einen Speicher nachdenken. Er erhöht den Eigenverbrauch und verkürzt die Zeit.
 
 ## Häufige Fehler beim Solaranlagen-Plan und wie du sie vermeidest
 
@@ -111,7 +111,7 @@ Ein Fehler ist auch die falsche Planung der Fläche. Die Ausrichtung ist wichtig
 | Keine Wartung | Die Technik geht schneller kaputt | Prüfe die Anlage einmal im Jahr |
 
 > **Rechenbeispiel:**
-> Eine Anlage hat 5 kW Leistung. Ohne gute Planung nutzt du nur 30 % selbst. Du sparst 450 € und bekommst 350 € vom Netz. Das sind 800 € Gewinn im Jahr. Mit einer besseren Planung steigt der Anteil auf 45 %. Du sparst nun 675 € ein. Dazu kommen 235 € vom Netzbetreiber. Das sind 910 € im Jahr. Du gewinnst also 110 € durch kluge Planung.
+> Eine Anlage hat 5 kW Leistung. Ohne gute Planung nutzt du nur 30 % selbst. Du sparst 450 € und bekommst 350 € vom Netz. Das sind 800 € Gewinn im Jahr. Mit einer besseren Planung steigt der Anteil auf 45 %. Du sparst nun 675 € ein. Dazu kommen 235 € vom Netzbetreiber. Das sind 910 € im Jahr. Du gewinnst also 110 € durch kluge Planung.
 
 > 💶 **Spar-Tipp zwischendurch:** faire Konditionen gibt es online in Minuten: [**Fixkosten auf CHECK24 prüfen**](/go/allgemein/)
 

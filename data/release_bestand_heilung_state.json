@@ -1,17 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T23:44:17Z",
+  "generated_at": "2026-12-04T05:52:30Z",
   "modus": "apply",
   "status": "nichts-zu-heilen",
-  "basis_commit": "4beb46d56751f9fb63ece819138b7d54177b7692",
+  "basis_commit": "e00e2821cd0fecb4f1a60b5f2d908767dc056166",
   "baseline_blocker": [
     [
       "2026-08-10-dsl-wechselbonus-sichern",
       "F4-fachbefund"
-    ],
-    [
-      "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
-      "F1-faktenfrische"
     ],
     [
       "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
@@ -23,15 +19,11 @@
     ],
     [
       "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
-      "F1-faktenfrische"
-    ],
-    [
-      "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
       "F4-fachbefund"
     ],
     [
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
-      "F1-faktenfrische"
+      "F4-fachbefund"
     ],
     [
       "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke",
@@ -71,7 +63,7 @@
     ],
     [
       "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
-      "F1-faktenfrische"
+      "F4-fachbefund"
     ],
     [
       "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
@@ -106,10 +98,6 @@
       "F4-fachbefund"
     ],
     [
-      "2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte",
-      "F4-fachbefund"
-    ],
-    [
       "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
       "F4-fachbefund"
     ],
@@ -130,6 +118,10 @@
       "F4-fachbefund"
     ],
     [
+      "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
+      "RD1-duplikate"
+    ],
+    [
       "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster",
       "F4-fachbefund"
     ],
@@ -139,6 +131,10 @@
     ],
     [
       "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
+      "F4-fachbefund"
+    ],
+    [
+      "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer",
       "F4-fachbefund"
     ],
     [
@@ -155,7 +151,15 @@
     ],
     [
       "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
+      "RD1-duplikate"
+    ],
+    [
+      "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
       "T5-lesbarkeit"
+    ],
+    [
+      "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
+      "F4-fachbefund"
     ],
     [
       "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet",
@@ -192,6 +196,10 @@
     [
       "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
       "F4-fachbefund"
+    ],
+    [
+      "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
+      "T6-textverstaendnis"
     ],
     [
       "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
@@ -267,12 +275,12 @@
     ]
   ],
   "baseline_hashes": {
-    "2026-08-10-dsl-wechselbonus-sichern": "ad9377d1409f0c4b23bc30088bce51b2dcc45c427257664582c9e70aa2794e16",
-    "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas": "76ce6a8295ca741b540b7d38f64cdb3028f3ae145440782a09bc7215c0fdba0e",
+    "2026-08-10-dsl-wechselbonus-sichern": "a7ac175122293d13e9ad07c51c6388c90aa44749bb9514db739f53cb43f73445",
+    "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas": "9cdc979de4f7c995c5ef26fa813347c6be891e14f08837133e211ce84fcd709c",
     "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": "c8b50def9e6eb51e8f247db44334d2b8f52ed002075ca20f9af825075127ebd5",
     "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": "f844c911d647376418b076950aaaac984acaf6f154999ace9553ecd8925e1daf",
-    "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": "cf1b7073b21e13b0bf8557193211ccd75849e32de8f72ddf73e947b191fc8ca0",
-    "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": "5372ac6cb7eccd4807f13afeed3eba6a913b369e4492a7f2712924a965a01728",
+    "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": "dca1f852e3cc4dcc9950c99a2b6a36131eb99df1cf5b3fd6714861bad2ec4e9e",
+    "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": "ee7d4c0c6f5f6c58e115ab77968bc2be4496533f857b4227a3f879590585429d",
     "2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel": "f21b7e8ea74798a6218da2cc8b9106ad70adc5e351060e6c5dd1d1ee7387d43a",
     "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit": "1bd7b80ea26a74e3139514a8bf1ddf2699b756fc69c644237a6025e90a7d1e1f",
     "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke": "2b27e53be8b6a462ca337520adba5eb65b9da6dc202bf01558e25850769c21ed",
@@ -280,86 +288,86 @@
     "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren": "b42995eb0dfd6ad543c6517e09f7bd74b44621569aa8411a4be206569d588de3",
     "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet": "0307520adcfb9497d0b6dd6fde5962f01c9c1e87335aba6e1711d4e13f68ecb0",
     "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": "9078e2412b494d3fb25cc238e1f644c508156cb2674d18f798b3df516e77c6dc",
-    "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet": "273f90becf5e24d4d0b3a76fd6c9b294197d2530af7830c570296993e87e6d7f",
-    "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden": "d48f6ea4b801b6683f48defcc7b72e1a30bb2faba3a5b995da425c382728dbcc",
-    "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause": "4dfb3e51eda28dc5e1601ebdff818d90df4f4746f449c42849e20f49c0e3073b",
+    "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet": "ed8a5e41fe4bb741118efd19c516970144a4c1b9966342efd407aea3c4e56294",
+    "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden": "8de473b062675d422179aeb1e7619c1cf621a440cc434e2fabb77b37cbbfb254",
+    "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause": "5eee9cd7ed27ffc4f660e4b12828bfa7193be6afafab396d9e966bfbfd52e905",
     "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": "28cda7f51815b9da15ea8cd3267b2a95cfaff3e12c7ff9c11765b11e77392757",
     "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": "898441f97fd6ccf6afe7794effba7b6bdf389bfd74be0c613bd00ee92ebb56ac",
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
-    "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": "e7725a8d83c8d1629c9b03a779da12d180f1f550597907dbd2185395b322996e",
-    "2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet": "b6cd34efcbc9f5ee8bb7604086dc1ce2ee2fc8f78b389052db56fd4fe8d64f8b",
+    "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": "b55c1cbf46cac8f0c1af76da8dc351850f11dd636718a5d3a3b192eb991508bf",
+    "2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet": "1c1fc27a4e42894556c98780b3aa9eba19438efac8557e63dbfbc8b7349e22e5",
     "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": "34e20f68cddc518030c62b479f9b1af5f0d09d9af926e12d6697ce1f0921a0e5",
     "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen": "6da27aad419bd3da24aed398ee7a46240b4743145a4d96e0aa6e288548d98e52",
-    "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": "20eb9978f4adcaeaabe9c1c8069aae90c3727eea3abdec57d7ef226900239fc1",
+    "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": "8b12667246fb97ec0b5a0dbeee10dddcc5ec8cac24a16f29bdc8c9ee1403e31f",
     "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": "78a47f7b40b892410d8adfbe6403545970cfc1ee00067fb6af4a0a1d61eda56e",
     "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen": "70dde77cb5d853294ddb4aecac3f86214d2736a0ab8928234663192ba2a0c4c3",
-    "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": "732c2b86f77c0a4fa053d49834a4be2d08dc1de3503671b34d7347c2f10be2e5",
-    "2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte": "2364e71443bb3f64a52d44cb2185aaf1cf2c89a8c61fbbfbef862becc38ad7a8",
-    "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen": "272b54c9762b9184932b463c81272405554bcc4d647dbb54624567ff88b55116",
+    "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": "49aaad0b664c810ae6f2959d02a7576c7c4fcad7bb5d1a451826957c1406d099",
+    "2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte": "deeb78f062c8c55d4bcf28c9374dba40e8767f16a0f9c8322a9498589bbc2c90",
+    "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen": "d1f6dd94f6605286bc820afecc387be7a25dc3263284d68eb95ceec311b2f4bf",
     "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": "12d8f8e6a61dd43ecb27c0af0e297a5f13784c32f7e879b02ad356271e799758",
-    "2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt": "d6a0080de25b530963abd6e9af4ef6f6791bc6c1070095adc0ae8ed798199a8f",
+    "2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt": "71348f735d2c357595fac98150bcf9b5d6faf7b4f7380a8383f4b7fc5837ddfe",
     "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": "6745cad7b490f4bccf2378802253b7acfdf2be536e66325b8a060ebfd2ae0d08",
     "2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen": "b63216e98943011bb9f5a781d2e8bf11a307f7540c90ffd9a825aecba748c2a7",
     "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": "ad9c5b8dc62c939a4a89edf395ef584b35de482edf56de3aa40044abdfda8c50",
-    "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler": "63b0747d74996a1520941fcff392840d72cf6615395d46cd8197340f191c99da",
-    "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": "f66bf5d35fd50f6dc8a2e4562d29362c2f8f9050fa5a89e3da1568ec20ca3993",
-    "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": "304099e379147a372d48ef656568c3678a1cc11b759c410560d274c84616098a",
+    "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler": "9d0ef03fe58e786fa9efb6f347c4e9f53eb2e2b1f3125154ca490d32f501e32c",
+    "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": "cf69de2f674a886f2ae9ecc5b962f26db1ef4fb0f78c33da0e8266684b27e1e9",
+    "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": "99b7bed278c7505e722c9c86a9ccebddf581069398ca24ae5200aabe01f3e6e1",
     "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag": "738054f927f8829f7c931ec90f8117e5757a4633bb2ef517c6759096514a91ad",
     "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026": "616f600bfdccb77cf3ed63ee3ead85f0feee87cc354218675199b089a78dde66",
-    "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer": "36a1ba242e9537268b5d47c663a48579c1263a0f533cdc33d758267431272d12",
-    "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser": "714c12cf9566b587496ae29be4aba306d0baacf67496357b1a6059004a7b457d",
-    "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug": "cc58fd2952a74147d6f7372198f449b8639c64aeebd0b12b5cf0bd5d425506c0",
-    "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor": "4cf56d6f08c6813cd4e22d03f6939bbb15a3d06077188d4e13dcd4a98432dfc1",
-    "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro": "18bbf4a2799687f3c1cc3f1f6832e9efcaf4be508d6bc0544c653598fb388151",
-    "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": "ae794a02efbc20279aabba62df7e63f4c1eb5deac08a77a8f65f4efd35d237a3",
-    "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": "39cb2cd2118712f7f2ab634739d93a8728602904a4fdca77207758a651f6af62",
+    "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer": "4f3c5167f48e4c40c83baca6f6526dfa3b2bdcefefee88b6647efe92fe5a4c8c",
+    "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser": "6491525118e529e334f5e5432e8f8d0eeada35385b4b6b4d20841dd35b4cba29",
+    "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug": "a12a6f9862486ea032a73e721658f67a759e883e9bac441d86430ea3919e447b",
+    "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor": "4c4d66f27661669d43b21843af5dd7d0ac1f7a203295b5129fd205d5f839d191",
+    "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro": "2ea792a355e5cbea07885804228993e05b8528aed6cb34f3495919be064d372e",
+    "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": "3c74f54828ebb0b35606ae9a68c58516b7d1ca9551ea47cbc79dde03659339ae",
+    "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": "3fdbcb439d5b3a1edad3c9e1303036efdafe52b476b898e71528a7d3c064f28f",
     "2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert": "1a10d28b2299b364768d5e2d0517ff28b970f33fa6c2f56e75d67c4417b66ecf",
-    "2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich": "a51100a95752006f2ec5b820aa17f4a9e54702176924fb43942426161ef32a9d",
+    "2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich": "ee10366698608dd1cf95ca22c46ccc5a3c3292271baea48bf5ceac5b10806e1a",
     "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": "b99d9c9e6e0b6f0e47407bc68b09f7ec50a12ad0c0f62c972242c95221848da3",
     "2026-09-30-grosseinkauf-und-vorrat-wann-bevorraten-sich-rechnet": "c9b2293a09189cc0634f8c276a8d6975054d47381f7e35d6dcd49a8f2283abdd",
-    "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": "99c10166bb47f1d3f55a6b62faea2b32c1312202d1363a9f10405da6c25a8289",
-    "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": "fba46d06634253736bb9a37392d02a6b5ccdcbd36e496f2bc9f8595ba73b7e35",
-    "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss": "fbc9a8285176454858f471db4eae0c1f15a3517a2fbfffd6eb0c8e20afc9b85c",
-    "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": "7febae6d03d6df48ed7bb84df8ca9ba33e1071b3e0854e90c744cd912faa4a21",
+    "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": "f00c600cb8fa634f29500e98b6afec651e2b8ebd34fb408056ca4b1019b7fb3e",
+    "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": "0da909cbfafd980999328ebe230c77edf5d52d02cf3220888cc2df8250851457",
+    "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss": "51d2675f33442f28830937d80294d68a5950950eca8ddb07df478708d82c256d",
+    "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": "ea4680109469734bc20472892bd0c0e3af9bf6204d5818a6bf3a4503e561b7a6",
     "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest": "50867061334c4b577c556300c08d8921154f06a06b43852ba1554a957814e3cc",
     "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": "1a63adbdf8f00b5629bccb0ee95bce4e6c97ee31757743b2e4ba11d595c668a4",
-    "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": "c26cb7383aae4de6a03653def88c7f8591c1cdda551cd620eefda81c7d263552",
-    "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": "82d056d9a62855cd8903efeaf5c3197027a2c3d96ca0cfb78dc9c6b805ed5b9e",
+    "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": "0ef6a8902143a91060662f55ec104f862b9bc600e8df70a322f7a0bd76821cde",
+    "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": "2609251a29db5c2aa01215765f3ccaa0bec54374b32bd8f0adcbedce35f2bc5b",
     "2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet": "974ac3a226609532c865e25ab8a1a3dcf1d2b17f6045ed43d06f87bf5465fb41",
-    "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": "8a857540b3083ed0a41ddf0850d9b23fa4076a16b3a7697f6e5137ab9adf73bd",
-    "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen": "23ca544a915d888f47181d95e19316afb6d35784d2d40e97d5a697e4991f191a",
+    "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": "bbf5d95512cbdb92a40092ee23eee6f57ed98a09f49dcc5ee2e7cc5b92be5aa1",
+    "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen": "4cbfd7c846384144740fd855825dbb33cc0ae42e23aaae601d28c0968ef64abb",
     "2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken": "8fccbebdce7d61253754a9b65a4691b1d890571b443e0a24b73f6c67f55a584d",
-    "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck": "b6fd0b71ea464eca46d849c9f2cdfe034eb8d934ede4a0cafa43eb8ec030a989",
-    "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt": "1fd74088a07183a504016a48f02ae154bbdaf30dd9fa4a138497a52a60218f2f",
+    "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck": "71c82846637b06b810907ef648bcb17e050922a421cdf5ca585ef3f4903d8caa",
+    "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt": "92eef1b8e0aa39f88d7b8814b7f8a29dd5b97121a7b651bd89aafc6bbc396b96",
     "2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle": "61ea7189f46dcc44c00a8e795fb927e1e0fc08101bf3f400d1499100235bcd10",
-    "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt": "ca2ba0acb2c95a43177e3c11c0760c5a974aceba9710c2c3c6b018b6a6f7fcf0",
+    "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt": "c91dca44a59f485d245aa029738cc0bfd2c3354e704f6241fd002b51c7e76cf0",
     "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten": "7d08447c94a62b239efa60827d06fc292d79ab9b2cc46a41d6c908ed296cf41a",
     "2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle": "6c464c548824b5b108f42adf1cbbca85536812357c6eb8d20d1b605c4e34c152",
-    "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": "718a7bbdb317437b81811ed3812b39d477f90316eae8a2be4b8a288dd17be1d3",
-    "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": "b0791ebcb3b1caec80d04c85d290c92700f4fa585c7d4abbd3ef8ca2785107fd",
+    "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": "500b127f4b9ae4292a893121ebcf0a87d43c7faa617f68a299434fdf184eee5f",
+    "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": "1dedb9b15657c2c1f6d005a089caaa0096b96bb989e492d8a0be6fe6dac3df3a",
     "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick": "d5b2ad45ec208ed7451352e4bb7e1db3d0a44296906c4c301df6379f4b62e9ea",
     "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": "2650e9fe6742cee2190119ca41dcfe48cbaaa7d853d707d4ca81f1f4b783a7a8",
     "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": "7a43b97fcd3e7e077d56364945d1fbbd27ffd795169586351bf662eb2b06077c",
     "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": "4bd5994900d1e794cae7c4f359305b5d694b64662c48a456159adbdd6b7ebead",
-    "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen": "0b3241aa390c4b5fc6817bcbf3cf0a2aad68167494ac8a2a2c153def978cb4e4",
+    "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen": "7fdd4ecee2555b3ad9b1bc6fd7ad8b935098bcb5176b36b774a87b1bdc54a5c4",
     "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": "8677ae773b878ad24e576ce84754114c80d6487289a73efb08d50b21c0a3d926",
-    "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": "814cdeaf027cddd9455eb54d64df90c5eda388ab15d152fa636250e6513b4d57",
-    "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": "d2f79f83ecc52d3426fc8fd803e15b33266080c98d41262aa511c47dedce52a0",
-    "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": "876d9be4c3a30ab4fdcbb82d7bbbb4883c64161bc7c024cb0da719d81e2213b9",
+    "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": "b4ea9380c77e39a5c2defbc654c48b597b37ebeaed930243b7112dfb8fa6ca59",
+    "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": "436b399abedc13b3ab8c5afce98c651551ceb9117bbde9f6b617d9882ccf60b9",
+    "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": "868400706499072bc95fb14a935448c05332eed7a33a28117586c276381912bf",
     "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": "9417b0021dc3367f75044f941ff19229863b2450c4ed39858c51d3fb3976bea7",
     "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": "c3c714f4d4d584e8790580bd63d6e8c3aa9c2a1f656ea555b5156796f02149d1",
-    "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": "28bf0a4c9019752fe6de38e50d40d47d2e14bafa96614b0446719b9fa1d29ddb",
-    "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": "3dd3a42fcca960754d2a732208ddbf2d431fd61ad203c2a901df1f6964a37e8f",
+    "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": "d741c862a0c66f8087abcc7edd02981c19eb3262dd0d2a00e743a3ee83dbbd6e",
+    "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": "f1af12dec11d1eb4250c5fa5dce7ce70972c22fb2a6a4aea1d812d6f31e052c0",
     "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee": "da9f2474ae398e59a7c95c20ff733247b38bf92a080cfc21f1bb19aba63f3486",
-    "2026-11-10-wlan-frust-loesen-so-findest-du-den-besten-router-standort": "a22db33fa4d1fca3fe4428ae40f5f5d81f1bd76c09cb5d09e3e2378dfa4bfd8d",
+    "2026-11-10-wlan-frust-loesen-so-findest-du-den-besten-router-standort": "0e6fc3cb6785d15eca1c1f0092c6c3210bca5616918bcd7c0ed4349ec01b31dd",
     "2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein": "1ff7f05c3ee0ba91ddec564a313464904caf84f8772a778d3262b7004d8040ea",
     "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst": "ff3fba7de122199bdec9805c35d2256b6823de5b3d5da09b58b064763d9586eb",
-    "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom": "588948cd51cfdff5ec0b7d2549b829e5cfcec0e62d7f9cc2d993380b23b20c90",
-    "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung": "bb979af4f38e8c9bc64d56f843aff0e2092240bee3eee589be141ec7e810f632",
+    "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom": "7b8c2a450370b84eba6275824edd9a80b7647785451d0bb3456c796c9934707f",
+    "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung": "234d55ec79ec1c7f952eeabf0b8e4b1defc823a0bd5de46580e092696dac3cf6",
     "2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst": "d69e0c0e8e404985dd230895abb37e9be50dad4fb62b068595031c98c6e5c7e2",
     "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": "58a8fd2627c6c806eba495e2eab2ac5e2c8421d3fb821c7244b605dba96fd9d5",
-    "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": "b581f867269780cab9054c8358972396c3287f41cb62b46a178c1d9b31771bec",
-    "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": "a072e0a1e8781ee7785d6f305daacff663532deb494bb3de9c872071b0cc3f67"
+    "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": "1c112432878ce922446319d30686f765d4dd644fee1df68959eb79b8e2d4ce8c",
+    "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": "ff41fc54400ff5d22259e0ceaf1eb5a6254ea05308293a1478af8fd3ef92a272"
   },
   "artikel": [],
   "uebergaben": [
@@ -374,7 +382,6 @@
       "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
       "grund": "menschlicher Prüfstand: F4-fachbefund",
       "checks": [
-        "F1-faktenfrische",
         "F4-fachbefund"
       ]
     },
@@ -389,15 +396,14 @@
       "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
       "grund": "menschlicher Prüfstand: F4-fachbefund",
       "checks": [
-        "F1-faktenfrische",
         "F4-fachbefund"
       ]
     },
     {
       "slug": "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
-      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "grund": "menschlicher Prüfstand: F4-fachbefund",
       "checks": [
-        "F1-faktenfrische"
+        "F4-fachbefund"
       ]
     },
     {
@@ -465,9 +471,9 @@
     },
     {
       "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
-      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "grund": "menschlicher Prüfstand: F4-fachbefund",
       "checks": [
-        "F1-faktenfrische"
+        "F4-fachbefund"
       ]
     },
     {
@@ -515,13 +521,6 @@
       ]
     },
     {
-      "slug": "2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte",
-      "grund": "menschlicher Prüfstand: F4-fachbefund",
-      "checks": [
-        "F4-fachbefund"
-      ]
-    },
-    {
       "slug": "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
       "grund": "menschlicher Prüfstand: F4-fachbefund",
       "checks": [
@@ -553,7 +552,8 @@
       "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
       "grund": "menschlicher Prüfstand: F4-fachbefund",
       "checks": [
-        "F4-fachbefund"
+        "F4-fachbefund",
+        "RD1-duplikate"
       ]
     },
     {
@@ -578,6 +578,13 @@
       ]
     },
     {
+      "slug": "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer",
+      "grund": "menschlicher Prüfstand: F4-fachbefund",
+      "checks": [
+        "F4-fachbefund"
+      ]
+    },
+    {
       "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
       "grund": "menschlicher Prüfstand: F4-fachbefund",
       "checks": [
@@ -596,7 +603,15 @@
       "grund": "menschlicher Prüfstand: F4-fachbefund",
       "checks": [
         "F4-fachbefund",
+        "RD1-duplikate",
         "T5-lesbarkeit"
+      ]
+    },
+    {
+      "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
+      "grund": "menschlicher Prüfstand: F4-fachbefund",
+      "checks": [
+        "F4-fachbefund"
       ]
     },
     {
@@ -659,7 +674,8 @@
       "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
       "grund": "menschlicher Prüfstand: F4-fachbefund",
       "checks": [
-        "F4-fachbefund"
+        "F4-fachbefund",
+        "T6-textverstaendnis"
       ]
     },
     {

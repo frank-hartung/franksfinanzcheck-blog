@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 02.12.2026 08:02 (Europe/Berlin)  
+> Automatisch aktualisiert: 04.12.2026 17:04 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -12,14 +12,6 @@
 
 ## Kommende Beiträge
 
-### Mi, 02. Dezember 2026
-- **11:30** ⏳ Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten/
-### Fr, 04. Dezember 2026
-- **07:30** ⏳ Tagesgeld vergleichen: Was bleibt nach dem Aktionszins? — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/
-- **11:30** ⏳ Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler/
 ### Mo, 07. Dezember 2026
 - **07:30** ⏳ Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand? — _zahl_ · Launch  
   https://franksfinanzcheck.de/posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/
@@ -37,16 +29,24 @@
 ### Mo, 14. Dezember 2026
 - **07:30** ⏳ DNS-Hack testen: Antwortzeit statt gefühltem Tempo — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt/
-- **11:30** ⏳ Finanzielle Freiheit: Wie du eine Sparroutine aufbaust — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/
+- **11:30** ⏳ Sparen im Herbst: Spartipps für die goldene Jahreszeit — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/
 ### Mi, 16. Dezember 2026
 - **07:30** ⏳ DSL-Tarif für dein Zuhause: Das passende Angebot finden — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/
-- **11:30** ⏳ Sparen im Herbst: Spartipps für die goldene Jahreszeit — _nutzen_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/
+- **11:30** ⏳ Finanzielle Freiheit: Wie du eine Sparroutine aufbaust — _zahl_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/
+### Fr, 18. Dezember 2026
+- **07:30** ⏳ Heizkosten senken: Raumtemperatur, Lüften, Heizkörper — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/
+- **11:30** ⏳ Finanzieller Puffer: Der Rechenweg in fünf Minuten — _zahl_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/
 
 ## Zuletzt veröffentlicht
 
+- ✅ 04.12.2026 17:04 · Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick → https://mastodon.social/@FranksFinanzcheck/117728886999660565
+- ✅ 04.12.2026 07:58 · Tagesgeld vergleichen: Was bleibt nach dem Aktionszins? → https://mastodon.social/@FranksFinanzcheck/117726742125436525
+- ✅ 03.12.2026 10:10 · Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten → https://mastodon.social/@FranksFinanzcheck/117721597964384260
 - ✅ 02.12.2026 08:02 · Frugalismus für Einsteiger: Mit kleinen Schritten sparen → https://mastodon.social/@FranksFinanzcheck/117715433956474853
 - ✅ 30.11.2026 18:05 · Energieeffiziente Geräte: So sinken deine Fixkosten → https://mastodon.social/@FranksFinanzcheck/117706480429272647
 - ✅ 30.11.2026 05:08 · Kreditkarte vergleichen: Kostenlos und sicher zahlen → https://mastodon.social/@FranksFinanzcheck/117703422263603681
@@ -54,9 +54,6 @@
 - ✅ 27.11.2026 16:16 · Kaffeemaschine: Was kostet eine Tasse wirklich? → https://mastodon.social/@FranksFinanzcheck/117689065463151103
 - ✅ 26.11.2026 02:01 · Secondhand-Kleidung kaufen: So prüfst du Stoff, Nähte → https://mastodon.social/@FranksFinanzcheck/117680040155212119
 - ✅ 25.11.2026 16:45 · Geschenkkarte: Was du beim Kauf und Aufladen wissen musst → https://mastodon.social/@FranksFinanzcheck/117677853811296490
-- ✅ 24.11.2026 04:22 · Geschirrspüler voll beladen: Wasser und Strom sparen → https://mastodon.social/@FranksFinanzcheck/117669268722299454
-- ✅ 23.11.2026 17:08 · September-Roadtrip: Clevere Wege zum Mietwagen-Schnäppchen → https://mastodon.social/@FranksFinanzcheck/117666620863784302
-- ✅ 22.11.2026 23:27 · Wohngebäudeversicherung Vergleich: Worauf du achten musst → https://mastodon.social/@FranksFinanzcheck/117662445287551543
 
 ## Zurückgestellt (Autopilot hat blockiert)
 
