@@ -1,11 +1,11 @@
 {
-  "erzeugt": "2026-12-04T08:28:07Z",
+  "erzeugt": "2026-12-04T15:15:35Z",
   "stichtag": "2026-12-04",
   "offen": 394,
   "seiten": 103,
   "live_seiten": 60,
   "live_befunde": 235,
-  "ueberholt": 304,
+  "ueberholt": 302,
   "ohne_fassung": 5,
   "seite_fehlt": 0,
   "entfallen": 3,
@@ -2989,6 +2989,17 @@
       "nicht_entscheidbar_grund": ""
     },
     {
+      "slug": "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist",
+      "id": "5c096f87730532352820",
+      "typ": "luecke",
+      "text": "Gesetze nennen konkrete Auszahlungsfristen im Einlagensicherungsfall.",
+      "beleg": "",
+      "alter_tage": 11,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
       "slug": "2026-11-23-photovoltaik-lohnt-sich-eine-solaranlage-2026",
       "id": "2f7f57dfb8da49a297be",
       "typ": "luecke",
@@ -3440,39 +3451,6 @@
       "nicht_entscheidbar_grund": ""
     },
     {
-      "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-      "id": "0d3a66e46cf1582223b3",
-      "typ": "luecke",
-      "text": "Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)",
-      "beleg": "",
-      "alter_tage": 1,
-      "fassung_status": "ueberholt",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-      "id": "1b5e7d775f46dd8c289b",
-      "typ": "luecke",
-      "text": "Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt",
-      "beleg": "",
-      "alter_tage": 1,
-      "fassung_status": "ueberholt",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-      "id": "762d9fca4959597198f7",
-      "typ": "praezision",
-      "text": "Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis",
-      "beleg": "",
-      "alter_tage": 1,
-      "fassung_status": "ueberholt",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
       "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
       "id": "05be346e82c80b2a8664",
       "typ": "luecke",
@@ -3688,17 +3666,6 @@
       "text": "Selbstständige sollten sechs‑ bis zwölf‑Monats‑Ausgaben als Reserve planen",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
       "alter_tage": 13,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist",
-      "id": "5c096f87730532352820",
-      "typ": "luecke",
-      "text": "Gesetze nennen konkrete Auszahlungsfristen im Einlagensicherungsfall.",
-      "beleg": "",
-      "alter_tage": 11,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -4269,6 +4236,39 @@
       "id": "cd9dc1437a57dc410aa6",
       "typ": "luecke",
       "text": "Keine Quelle belegt, dass ein monatliches Zählerstand‑Ablesen ausreichend ist.",
+      "beleg": "",
+      "alter_tage": 1,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+      "id": "0d3a66e46cf1582223b3",
+      "typ": "luecke",
+      "text": "Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)",
+      "beleg": "",
+      "alter_tage": 1,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+      "id": "1b5e7d775f46dd8c289b",
+      "typ": "luecke",
+      "text": "Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt",
+      "beleg": "",
+      "alter_tage": 1,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+      "id": "762d9fca4959597198f7",
+      "typ": "praezision",
+      "text": "Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis",
       "beleg": "",
       "alter_tage": 1,
       "fassung_status": "aktuell",
