@@ -2,12 +2,12 @@
 
 _Stand 2026-12-04 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**399 offene Befunde auf 104 Seiten · davon 60 Live-Seiten mit 235 Befunden · ältester 35 Tage · Frist 14 Tage.**
+**408 offene Befunde auf 106 Seiten · davon 60 Live-Seiten mit 235 Befunden · ältester 35 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 399 |
-| Seiten betroffen | 104 (davon live: 60) |
+| Offene Befunde | 408 |
+| Seiten betroffen | 106 (davon live: 60) |
 | Text seit dem Befund geändert | 301 |
 | Altbestand ohne Fassungs-Hash | 5 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
@@ -33,7 +33,7 @@ _Stand 2026-12-04 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 306 von 399 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Diese Prüfung kann dir die Maschine nicht abnehmen – sie darf sie aber auch nicht verhindern.
+> **Wichtig – betrifft 306 von 408 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Diese Prüfung kann dir die Maschine nicht abnehmen – sie darf sie aber auch nicht verhindern.
 
 ## Seiten
 
@@ -1841,6 +1841,24 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 728ec969dadf1715b4c
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f1c8e8db0c87b05f4496 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
+### `2026-12-04-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich` · nicht im Live-Bestand · 4 Befund(e)
+
+Seite: `2026-12-04-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `10a90ac5f1465b490af9` | luecke | 0 T | Text unverändert seit dem Befund | Fehlende Quelle für die genannte Faustregel von 30 % Aufschlag auf den Mietpreis. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `899bbcd9e55beba08f54` | praezision | 0 T | Text unverändert seit dem Befund | Unpräzise Formulierung, dass die Endreinigungsgebühr den Preis „massiv nach oben“ treibt, ohne quantitative Angabe. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `9b6d1fe6f21b685d674a` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die angenommenen Fahrkosten (15 km/Tag, 0,30 €/Weg). | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `fe1d1141400e79ab9710` | luecke | 0 T | Text unverändert seit dem Befund | Keine Evidenz, dass private Ferienwohnungen strengere Stornobedingungen haben als Hotels. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 10a90ac5f1465b490af9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 899bbcd9e55beba08f54 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9b6d1fe6f21b685d674a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden fe1d1141400e79ab9710 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
 ### `2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss` · nicht im Live-Bestand · 5 Befund(e)
 
 Seite: `2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss`
@@ -1877,6 +1895,26 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5c95367f5bb520bfc89
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 680396ffc35a0c70e041 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 832f0f87da0ffe164d63 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 88aeb64c8cadbd038e4e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-12-04-heizperiode-beginn-2026-warum-der-gas-check-im-oktober` · nicht im Live-Bestand · 5 Befund(e)
+
+Seite: `2026-12-04-heizperiode-beginn-2026-warum-der-gas-check-im-oktober`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `6fb93eeb6d6b61fbd7f4` | luecke | 0 T | Text unverändert seit dem Befund | In einer Beispielrechnung spart jede Grad weniger Raumtemperatur etwa 6 % Energie. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `a444159738ea9f5f5c3e` | praezision | 0 T | Text unverändert seit dem Befund | Wenn der Preisunterschied zwischen deinem aktuellen Tarif und dem neuen Angebot mehr als zwei Cent pro Kilowattstunde beträgt, lohnt sich die genauere Prüfung fast immer. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `c5f536e7d6a20496dfcd` | luecke | 0 T | Text unverändert seit dem Befund | Der Oktober ist der strategisch beste Monat für einen Wechsel – du nutzt die volle Sparwirkung, wenn dein Verbrauch am höchsten ist. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `c6ba8bb8d711a4a13839` | luecke | 0 T | Text unverändert seit dem Befund | Ein Neukundenbonus Gas kann die Gesamtkosten im ersten Jahr deutlich senken; er wirkt häufig wie ein Rabatt auf den Arbeitspreis. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `d166358ccd59e2957391` | luecke | 0 T | Text unverändert seit dem Befund | In einer Beispielrechnung verbrauchen deutsche Haushalte von Oktober bis März etwa 80 % ihrer gesamten Jahresmenge an Gas. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6fb93eeb6d6b61fbd7f4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a444159738ea9f5f5c3e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c5f536e7d6a20496dfcd --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c6ba8bb8d711a4a13839 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d166358ccd59e2957391 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-09-wlan-verbessern-mesh-system-oder-repeater-im-check` · nicht im Live-Bestand · 3 Befund(e)
