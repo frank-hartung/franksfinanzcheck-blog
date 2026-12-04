@@ -1,16 +1,16 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-04 15:18 UTC",
+  "erzeugt": "2026-12-04 22:35 UTC",
   "uebersicht": {
-    "gesamt": 162,
+    "gesamt": 163,
     "ratgeber": 6,
-    "faellig": 10,
+    "faellig": 8,
     "vorlauf": 0,
-    "bearbeitet": 10,
+    "bearbeitet": 8,
     "budget": 11,
     "budget_quelle": "Sockel (Erstellungstakt (--neu))",
     "geo_schnitt": 91,
-    "befunde": 402,
+    "befunde": 407,
     "befunde_im_lauf": 5,
     "fachbefunde": [
       {
@@ -4120,6 +4120,61 @@
       },
       {
         "typ": "luecke",
+        "text": "In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert.",
+        "stelle": "In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert.",
+        "beleg": "",
+        "id": "161ce218a822537af2a0",
+        "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+        "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
+        "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
+        "zuletzt_gesehen": "2026-12-04 22:35 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Ein Notgroschen sollte nicht unendlich groß sein. Alles, was über die sechs Monatsgehälter hinausgeht, könnte langfristig rentabler in ETFs angelegt werden.",
+        "stelle": "Ein Notgroschen sollte nicht unendlich groß sein. Alles, was über die sechs Monatsgehälter hinausgeht, könnte langfristig rentabler in ETFs angelegt werden.",
+        "beleg": "",
+        "id": "88d0c77803418e6cf6fb",
+        "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+        "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
+        "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
+        "zuletzt_gesehen": "2026-12-04 22:35 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Du musst innerhalb von 24 bis 48 Stunden über den Betrag verfügen können; das ist ein Modellwert.",
+        "stelle": "Du musst innerhalb von 24 bis 48 Stunden über den Betrag verfügen können; das ist ein Modellwert.",
+        "beleg": "",
+        "id": "8b5abbb20c53185ebfc4",
+        "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+        "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
+        "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
+        "zuletzt_gesehen": "2026-12-04 22:35 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
+        "stelle": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
+        "beleg": "",
+        "id": "d57feba331d66fa5ce1d",
+        "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+        "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
+        "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
+        "zuletzt_gesehen": "2026-12-04 22:35 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Ein guter Tagesgeld Vergleich hilft dir, Anbieter mit fairen Konditionen zu finden. Achte dabei nicht nur auf den hohen Lockzins für Neukunden. Oft sinkt dieser nach wenigen Monaten drastisch ab.",
+        "stelle": "Achte dabei nicht nur auf den hohen Lockzins für Neukunden. Oft sinkt dieser nach wenigen Monaten drastisch ab.",
+        "beleg": "",
+        "id": "dd8b87f83ba85d06930f",
+        "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+        "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
+        "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
+        "zuletzt_gesehen": "2026-12-04 22:35 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Die im 'Zins-Marktradar Q4 2026' genannten Benchmark-Daten für Tagesgeld (3,10–3,45 %) und Dispozinsen (11,5–13,8 %) werden der Bundesbank und BaFin zugeschrieben, sind jedoch in den Recherche-Fundstellen nicht belegt.",
         "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
         "id": "760cdea8544be9d1c7c0",
@@ -4236,14 +4291,14 @@
     ],
     "geo_luecken": {
       "Konkrete Zahlen/Euro-Beträge im Text (Zitierbarkeit)": 13,
-      "Mindestens eine Tabelle (extrahierbare Struktur)": 20,
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 33,
+      "Mindestens eine Tabelle (extrahierbare Struktur)": 21,
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 34,
       "Kurzantwort-Box (direkte Antwort für AI Overviews)": 13,
-      "Sichtbares Prüfdatum (`faktencheck:`)": 10,
+      "Sichtbares Prüfdatum (`faktencheck:`)": 8,
       "FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)": 3
     },
-    "deckung_prozent": 283.7,
-    "bedarf_je_woche": 27.1,
+    "deckung_prozent": 282.1,
+    "bedarf_je_woche": 27.3,
     "abbau_tage": 0,
     "nachhol_frist_tage": 7,
     "abbrueche": 0
@@ -8772,6 +8827,61 @@
     },
     {
       "typ": "luecke",
+      "text": "In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert.",
+      "stelle": "In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert.",
+      "beleg": "",
+      "id": "161ce218a822537af2a0",
+      "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+      "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
+      "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
+      "zuletzt_gesehen": "2026-12-04 22:35 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Ein Notgroschen sollte nicht unendlich groß sein. Alles, was über die sechs Monatsgehälter hinausgeht, könnte langfristig rentabler in ETFs angelegt werden.",
+      "stelle": "Ein Notgroschen sollte nicht unendlich groß sein. Alles, was über die sechs Monatsgehälter hinausgeht, könnte langfristig rentabler in ETFs angelegt werden.",
+      "beleg": "",
+      "id": "88d0c77803418e6cf6fb",
+      "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+      "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
+      "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
+      "zuletzt_gesehen": "2026-12-04 22:35 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Du musst innerhalb von 24 bis 48 Stunden über den Betrag verfügen können; das ist ein Modellwert.",
+      "stelle": "Du musst innerhalb von 24 bis 48 Stunden über den Betrag verfügen können; das ist ein Modellwert.",
+      "beleg": "",
+      "id": "8b5abbb20c53185ebfc4",
+      "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+      "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
+      "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
+      "zuletzt_gesehen": "2026-12-04 22:35 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
+      "stelle": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
+      "beleg": "",
+      "id": "d57feba331d66fa5ce1d",
+      "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+      "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
+      "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
+      "zuletzt_gesehen": "2026-12-04 22:35 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Ein guter Tagesgeld Vergleich hilft dir, Anbieter mit fairen Konditionen zu finden. Achte dabei nicht nur auf den hohen Lockzins für Neukunden. Oft sinkt dieser nach wenigen Monaten drastisch ab.",
+      "stelle": "Achte dabei nicht nur auf den hohen Lockzins für Neukunden. Oft sinkt dieser nach wenigen Monaten drastisch ab.",
+      "beleg": "",
+      "id": "dd8b87f83ba85d06930f",
+      "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+      "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
+      "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
+      "zuletzt_gesehen": "2026-12-04 22:35 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Die im 'Zins-Marktradar Q4 2026' genannten Benchmark-Daten für Tagesgeld (3,10–3,45 %) und Dispozinsen (11,5–13,8 %) werden der Bundesbank und BaFin zugeschrieben, sind jedoch in den Recherche-Fundstellen nicht belegt.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
       "id": "760cdea8544be9d1c7c0",
@@ -8935,8 +9045,8 @@
     "stichtag": "2026-12-04",
     "basis": "2026-12-04",
     "projiziert": false,
-    "artikel": 162,
-    "faellig": 10,
+    "artikel": 163,
+    "faellig": 8,
     "ueberfaellig": 0,
     "ueberfaellig_max_tage": 0,
     "naechste_frist": {
@@ -8947,9 +9057,9 @@
     "budget": 11,
     "laeufe_je_tag": 1.0,
     "kapazitaet_je_tag": 11.0,
-    "bedarf_je_tag": 3.878,
-    "bedarf_je_woche": 27.1,
-    "deckung_prozent": 283.7,
+    "bedarf_je_tag": 3.9,
+    "bedarf_je_woche": 27.3,
+    "deckung_prozent": 282.1,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -8959,7 +9069,7 @@
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
     "verletzungen": [],
-    "offen_im_horizont": 162,
+    "offen_im_horizont": 163,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
@@ -8981,44 +9091,10 @@
   "vorlauf": [],
   "laeufe": [
     {
-      "slug": "2026-12-03-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
-      "titel": "Ferienwohnungen vergleichen: Was kostet eine Nacht mit",
-      "fassung_sha256": "4ec01edfb0309c488c2be1ee48afd8f824663d621bb51050831501482c2c487b",
-      "text_sha256": "d765e29a2904f7d22ce19c3c25afce67f00b015901332d1a63d1dcc8cc12620e",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 0,
-      "quellen": 0,
-      "befunde": [],
-      "geo": 67,
-      "fehler": [],
-      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
-      "aenderungen": [
-        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
-      ]
-    },
-    {
-      "slug": "2026-12-03-heizperiode-beginn-2026-warum-der-gas-check-im-oktober",
-      "titel": "Heizperiode Beginn 2026: Warum der Gas-Check im Oktober",
-      "fassung_sha256": "7d89495c772c20eb493e045855471b6d9677f9487ad4ea0af42879130170670d",
-      "text_sha256": "99d7634dd6c34c2ec121a753b3209b14afd2b421009a0295cef768713609abdc",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 0,
-      "quellen": 0,
-      "befunde": [],
-      "geo": 67,
-      "fehler": [],
-      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
-      "aenderungen": [
-        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
-      ]
-    },
-    {
-      "slug": "2026-12-03-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+      "slug": "2026-12-04-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "titel": "Homeoffice zu zweit: Reicht deine Leitung wirklich aus?",
-      "fassung_sha256": "c2605f904e472382703e08908c17778881d8ada59516ef6e7301dc1f7a706764",
-      "text_sha256": "a98a4cb28feb1221cb360b8d728aa86884dfb7fddf0bfabe218b60d59e09bde6",
+      "fassung_sha256": "02eac797278a1581703d22fdb27b1ac489893d889b4b6b0722b10d68686c4c34",
+      "text_sha256": "b59af2832f6a04569a24de69abdddfec199bdd3c4eca9555be8c6e3795010d9e",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 0,
@@ -9032,7 +9108,7 @@
       ]
     },
     {
-      "slug": "2026-12-03-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "slug": "2026-12-04-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "titel": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
       "fassung_sha256": "9e809a22c8e660c987af8c495b1852c197d28b02d43138d67afc73d6d5258328",
       "text_sha256": "0b669f40c77ba0dafb5f607a6112da6c1af178a7d1289fec4650b53d08c40408",
@@ -9049,7 +9125,7 @@
       ]
     },
     {
-      "slug": "2026-12-03-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
+      "slug": "2026-12-04-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
       "titel": "Kreditkarte: Ohne Fremdwährungsgebühr 2026",
       "fassung_sha256": "02b403ffbdfc3d7413393957c30d44e30a281abd163152983332dc3162a9b9e2",
       "text_sha256": "eabcb32287b3189be0c02a9a292b1dd873db0f655433b353e99a47b90b803a41",
@@ -9066,7 +9142,7 @@
       ]
     },
     {
-      "slug": "2026-12-03-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
+      "slug": "2026-12-04-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
       "titel": "Lebensmittel retten: Clever planen statt teuer wegwerfen",
       "fassung_sha256": "5d809dea919ddf19b84bef5c800da4816d7f4dc1346f09c52282bded2f82295d",
       "text_sha256": "5dc73814974703534a4c4c75f75a3e9003298157e38b9950bb8d351ccf015444",
@@ -9083,10 +9159,60 @@
       ]
     },
     {
-      "slug": "2026-12-03-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+      "titel": "Notgroschen anlegen: Wo dein Geld 2026 sicher parkt",
+      "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
+      "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
+      "bereich": "artikel",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "treffer": 1,
+      "quellen": 1,
+      "befunde": [
+        {
+          "typ": "luecke",
+          "text": "In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert.",
+          "stelle": "In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Ein guter Tagesgeld Vergleich hilft dir, Anbieter mit fairen Konditionen zu finden. Achte dabei nicht nur auf den hohen Lockzins für Neukunden. Oft sinkt dieser nach wenigen Monaten drastisch ab.",
+          "stelle": "Achte dabei nicht nur auf den hohen Lockzins für Neukunden. Oft sinkt dieser nach wenigen Monaten drastisch ab.",
+          "beleg": ""
+        },
+        {
+          "typ": "praezision",
+          "text": "Ein Notgroschen sollte nicht unendlich groß sein. Alles, was über die sechs Monatsgehälter hinausgeht, könnte langfristig rentabler in ETFs angelegt werden.",
+          "stelle": "Ein Notgroschen sollte nicht unendlich groß sein. Alles, was über die sechs Monatsgehälter hinausgeht, könnte langfristig rentabler in ETFs angelegt werden.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
+          "stelle": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Du musst innerhalb von 24 bis 48 Stunden über den Betrag verfügen können; das ist ein Modellwert.",
+          "stelle": "Du musst innerhalb von 24 bis 48 Stunden über den Betrag verfügen können; das ist ein Modellwert.",
+          "beleg": ""
+        }
+      ],
+      "geo": 50,
+      "fehler": [
+        "Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
+      ],
+      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)",
+      "aenderungen": [
+        "faktencheck: 2026-12-04"
+      ]
+    },
+    {
+      "slug": "2026-12-04-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "titel": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
-      "fassung_sha256": "3d5a0d9d5159a03bb8a7e8057879861d9d97fe7518286ab22e8efc16078915f3",
-      "text_sha256": "e51a711dc7bf7caae544cc42806150432a497877bec2779d8c7f4cfcfcd661dc",
+      "fassung_sha256": "6accf71327debf5844a9614450fc37c13a6a8cba15f48d498de8e605ff9c2104",
+      "text_sha256": "8a20a088fb9a85cc2da27f2fc7f5577a6a6f4e9a4af608ed51039333f43592f3",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 0,
@@ -9100,7 +9226,7 @@
       ]
     },
     {
-      "slug": "2026-12-03-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
+      "slug": "2026-12-04-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
       "titel": "Stromspar-Apps: So findest du Stromfresser im Haushalt",
       "fassung_sha256": "5896261c0fa7e53e72a915be76c16886308c1e420559060eb3ea522521c38e61",
       "text_sha256": "b4c80905fe0f920ebd8bae3c2e29249744cfaf39cc19c03178dcf3566d7640e4",
@@ -9117,10 +9243,10 @@
       ]
     },
     {
-      "slug": "2026-12-03-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+      "slug": "2026-12-04-wlan-verbessern-verstaerker-oder-mesh-was-passt",
       "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
-      "fassung_sha256": "036b897e27f2df40d4c7ff7c10cc43a7ad926506377ff2fcd1568cba612b4bd1",
-      "text_sha256": "495a1f6356b8da9244518a920cfaf7e488896bcbed6a451d562be160911483f9",
+      "fassung_sha256": "75c5d609fce1e8aee0b6ae78c6c29e00d2a0b95b891663dc71b3a94123a1dbb6",
+      "text_sha256": "8e3fbc2c6fdd13655818f451898b1c861e218ab2350449f1d021c9665ab29462",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 0,
@@ -9131,54 +9257,6 @@
       "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
       "aenderungen": [
         "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
-      ]
-    },
-    {
-      "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
-      "titel": "Glasfaserausbau: Wann lohnt sich der Anschluss?",
-      "fassung_sha256": "a281238504a4641ede296de2b1d0e077f6ea95626b9ec250fd2e885da31ba92f",
-      "text_sha256": "47080d97ffedabec3341ca702982d5971b6a36e5632705963970ae12437b2416",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 4,
-      "quellen": 2,
-      "befunde": [
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle für die angegebenen typischen Geschwindigkeiten und Latenzwerte von DSL, Kabel‑Internet und Glasfaser.",
-          "stelle": "Glasfaser | bis zu 1 Gbit/s | 5‑10",
-          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
-        },
-        {
-          "typ": "luecke",
-          "text": "Preisangabe für einen 200 Mbit/s Glasfaser‑Tarif fehlt völlig belegt.",
-          "stelle": "Ein Glasfaser‑Tarif mit 200 Mbit/s kostet 45 € pro Monat.",
-          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
-        },
-        {
-          "typ": "luecke",
-          "text": "Behauptung einer einheitlichen dreimonatigen Kündigungsfrist ist unbelegt.",
-          "stelle": "Viele Anbieter verlangen eine Frist von drei Monaten zum Ende der Mindestlaufzeit.",
-          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
-        },
-        {
-          "typ": "praezision",
-          "text": "Angabe zu den Installationskosten ist vage und nicht durch Quelle belegt, obwohl ein Heise‑Artikel konkrete Probleme beschreibt.",
-          "stelle": "Hausverkabelung kann mehrere hundert Euro kosten",
-          "beleg": "https://www.heise.de/news/Vorsicht-Kunde-Wenn-die-Glasfaser-nicht-im-Haus-ankommt-11548624.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-        },
-        {
-          "typ": "luecke",
-          "text": "Aussage über kommunale und bundesweite Förderprogramme fehlt jede Quellenangabe.",
-          "stelle": "Einige Kommunen und Bundesprogramme unterstützen den Ausbau mit Zuschüssen.",
-          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
-        }
-      ],
-      "geo": 50,
-      "fehler": [],
-      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)",
-      "aenderungen": [
-        "faktencheck: 2026-12-04"
       ]
     }
   ]

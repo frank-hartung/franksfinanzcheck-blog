@@ -31,6 +31,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: fc5bcf5ab271d37cde8ede9d0bc7b5fac18d9f2e5ce429199c901ce1f502b210
     geprueft_am: 2026-12-04
+faktencheck: 2026-12-04
 ---
 
 Die [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) streikt plötzlich. Der Wagen verliert Öl auf der Auffahrt. Solche Momente kosten Nerven und Geld. Wer dann kein Polster hat, greift oft zum teuren Dispokredit. Doch viele Haushalte lassen ihr Erspartes einfach auf dem Girokonto liegen. Dort bringt es keine Erträge. Im Gegenteil: Die Inflation knabbert den Wert langsam auf. Wenn du deinen **[Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/) anlegen** möchtest, suchst du die Balance zwischen Sicherheit und Ertrag. Es geht darum, liquide zu bleiben und trotzdem keine Zinsen zu verschenken. Dein Ziel ist ein finanzieller Schutzwall, der im Hintergrund für dich arbeitet.
@@ -53,7 +54,7 @@ Dein Girokonto ist für den Zahlungsverkehr da. Hier gehen Gehalt, Miete und Ver
 
 Zudem zahlen die meisten Banken auf dem Girokonto keine Zinsen. Dein Geld liegt dort brach. Im Rahmen meines 4K-Prüfpfads schauen wir uns zuerst den Schritt „Kosten sehen“ an. Ein ungenutztes Guthaben ohne Zinsen ist eine Form von Opportunitätskosten. Du zahlst zwar keine Gebühr, aber du verlierst mögliche Erträge. 
 
-Ein separater „Parkplatz“ schafft Klarheit. Du siehst genau, wie groß dein Schutzschild ist. Das gibt ein beruhigendes Gefühl bei jedem Blick in die Finanzen. Wenn du deinen **Notgroschen anlegen** willst, ist die psychologische Trennung genauso wichtig wie die mathematische Rendite.
+Ein separater „Parkplatz“ schafft Klarheit. Du siehst genau, wie groß dein [Schutzschild](../../posts/2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle/) ist. Das gibt ein beruhigendes Gefühl bei jedem Blick in die Finanzen. Wenn du deinen **[Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/) anlegen** willst, ist die psychologische Trennung genauso wichtig wie die mathematische Rendite.
 
 ## Welche Kriterien muss ein Notfall-Konto erfüllen?
 
@@ -98,7 +99,7 @@ Lass uns ein Beispiel durchrechnen, um den Effekt zu verdeutlichen. Wir betracht
 **Rechenprobe:**
 15.000 € + 480 € = 15.480 € Gesamtkapital nach einem Jahr in Szenario B.
 
-Der Unterschied von 480 € im Jahr zeigt den Hebel. Ohne Aufwand oder Risiko generiert das Geld einen Mehrwert. Dieser Betrag kann bereits eine kleine Reparatur am Haus oder eine neue Waschmaschine finanzieren. So sicherst du dir zusätzliche **Zinsen Notfallgeld**, ohne die Verfügbarkeit einzuschränken.
+Der Unterschied von 480 € im Jahr zeigt den Hebel. Ohne Aufwand oder Risiko generiert das Geld einen Mehrwert. Dieser Betrag kann bereits eine kleine Reparatur am Haus oder eine neue [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) finanzieren. So sicherst du dir zusätzliche **Zinsen Notfallgeld**, ohne die Verfügbarkeit einzuschränken.
 
 
 
@@ -123,7 +124,7 @@ Viele Menschen machen es sich unnötig schwer oder gehen unnötige Risiken ein. 
 * **Auf Lockvögel hereinfallen:** Manche Banken bieten extrem hohe Zinsen an, aber nur für Beträge bis 2.000 €; das ist ein Modellwert. Lies das Kleingedruckte.
 * **Zinsertragsteuer vergessen:** Denke an deinen Freistellungsauftrag. Sonst führt die Bank automatisch Steuern an das Finanzamt ab.
 * **Sicherheit ignorieren:** Lege dein Geld nur bei Banken an, die einer stabilen Einlagensicherung unterliegen. Vermeide exotische Länder ohne staatliche Garantien.
-* **Kein Zugriff im Notfall:** Achte darauf, dass du keine Kündigungsfristen hast. Manche Sparkonten verlangen eine dreimonatige Kündigungsfrist. Das ist kein Tagesgeld.
+* **Kein Zugriff im Notfall:** Achte darauf, dass du keine Kündigungsfristen hast. Manche Sparkonten verlangen eine dreimonatige [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/). Das ist kein Tagesgeld.
 
 ## Welche Rolle spielt die Inflation im Jahr 2026?
 
@@ -153,7 +154,7 @@ Der Hebel bei **Notgroschen anlegen: Wo dein Geld 2026 sicher parkt** sitzt nich
 In der Regel wird das Geld am nächsten Werktag auf dein Referenzkonto (dein Girokonto) überwiesen. Wenn du das Konto bei der gleichen Bank wie dein Girokonto führst, ist es oft sofort verfügbar. Bei verschiedenen Banken greifen die üblichen Banklaufzeiten.
 
 ### Muss ich für ein Tagesgeldkonto Gebühren bezahlen?
-Ein seriöses Tagesgeldkonto sollte kostenlos sein. Es fallen normalerweise keine Kontoführungsgebühren oder Transaktionskosten an. Wenn eine Bank Gebühren verlangt, solltest du im **Tagesgeld Vergleich** nach einer kostenfreien Alternative suchen.
+Ein seriöses [Tagesgeldkonto](../../posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/) sollte kostenlos sein. Es fallen normalerweise keine Kontoführungsgebühren oder Transaktionskosten an. Wenn eine Bank Gebühren verlangt, solltest du im **Tagesgeld Vergleich** nach einer kostenfreien Alternative suchen.
 
 ### Wie sicher ist mein Geld bei einer Online-Bank?
  Solange die Bank ihren Sitz in der EU hat, sind 100.000 € pro Person gesetzlich geschützt; das ist eine Modellannahme.
