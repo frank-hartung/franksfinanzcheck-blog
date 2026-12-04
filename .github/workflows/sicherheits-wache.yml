@@ -60,6 +60,11 @@ on:
       - "tools/n8n/**"
       - "scripts/blog_header_gate.py"
       - "scripts/tests/test_blog_header_gate.py"
+      # security.txt (01.12.2026): RFC-9116-Quelle, Spiegel /security.txt und
+      # Fristenspiegel gegen den Rechtskalender – offline im Quellseiten-Job,
+      # live im Tageslauf (Schritt „security.txt live").
+      - "scripts/security_txt_gate.py"
+      - "scripts/tests/test_security_txt_gate.py"
       - "scripts/live_selbstheilung.py"
       - "scripts/tests/test_live_selbstheilung.py"
       - "scripts/sicherheits_nachweis.py"
@@ -149,6 +154,11 @@ on:
       - "tools/n8n/**"
       - "scripts/blog_header_gate.py"
       - "scripts/tests/test_blog_header_gate.py"
+      # security.txt (01.12.2026): RFC-9116-Quelle, Spiegel /security.txt und
+      # Fristenspiegel gegen den Rechtskalender – offline im Quellseiten-Job,
+      # live im Tageslauf (Schritt „security.txt live").
+      - "scripts/security_txt_gate.py"
+      - "scripts/tests/test_security_txt_gate.py"
       - "scripts/live_selbstheilung.py"
       - "scripts/tests/test_live_selbstheilung.py"
       - "scripts/sicherheits_nachweis.py"
@@ -280,6 +290,19 @@ jobs:
           set -euo pipefail
           python3 scripts/n8n_schutz_wache.py --selftest
           python3 scripts/n8n_schutz_wache.py
+
+      # SECURITY.TXT (01.12.2026): Die Live-Proben vom 25.10.2026 fanden
+      # /.well-known/security.txt als 404 – diese Wache prüfte Header und
+      # Worker, aber nie die Offenlegungs-Datei selbst. security_txt_gate.py
+      # deckt drei Verträge ab: RFC-9116-Quelle, byte-identischer Spiegel
+      # /security.txt und der Fristenspiegel (Expires!) gegen den
+      # Rechtskalender. Offline hier bei jedem Push/PR, live im Tageslauf.
+      - name: security.txt – RFC 9116, Spiegel und Fristenspiegel (offline)
+        run: |
+          set -euo pipefail
+          python3 -m unittest scripts.tests.test_security_txt_gate
+          python3 scripts/security_txt_gate.py --selftest
+          python3 scripts/security_txt_gate.py --offline
 
   abhaengigkeiten:
     name: Abhängigkeiten (Pins offline · Audit online)
@@ -439,6 +462,31 @@ jobs:
         # zu allen Mess-/Auswerte-Schritten. TEILWEISE genügt ausdrücklich nicht.
         if: ${{ !cancelled() }}
         run: python3 scripts/sicherheits_nachweis.py --live f01-live.json worker-live.json
+
+      # SECURITY.TXT LIVE (01.12.2026): die Lücke der Live-Proben vom
+      # 25.10.2026 – vier Pfade (apex/www × .well-known/root), semantisch
+      # gegen die Repo-Datei verglichen. Erwischt auch Drift des Cloudflare-
+      # Managed-Eintrags (edge-schutz.md A7), der am Edge VOR dem Origin
+      # antwortet, und den 404 der Dotfile-Auslieferung. Klassen wie F-01:
+      # TEILWEISE bleibt grün (nicht gemessen ≠ in Ordnung, aber auch kein
+      # Befund), BEFUND und STOERUNG sind rot – C34: ungeprüft ist nicht
+      # sauber. Bewusst eigenständig und nicht im Nachweis-Vertrag F-01/F-02:
+      # er misst eine Datei, keinen Kopfzeilen-/Worker-Stand.
+      - name: security.txt live – RFC 9116, Pfade und Edge-Drift (täglich)
+        if: ${{ !cancelled() }}
+        run: |
+          set -uo pipefail
+          code=0
+          python3 scripts/security_txt_gate.py --md "$GITHUB_STEP_SUMMARY" || code=$?
+          if [ "$code" = "2" ]; then
+            echo "::error title=security.txt gestört::Die Live-Messung war nicht möglich oder die Wache ist defekt (Exit 2). Ungeprüft gilt nicht als sauber – Bericht in der Zusammenfassung."
+            exit 1
+          fi
+          if [ "$code" = "1" ]; then
+            echo "::error title=security.txt Befund::RFC-9116-Befund oder Drift zwischen Repo-Datei und ausgelieferter security.txt (Cloudflare-Managed-Eintrag? cloudflare/edge-schutz.md A7). Bericht in der Zusammenfassung."
+            exit 1
+          fi
+          exit 0
 
       # PRODUKTIONS-ENVIRONMENT: DRIFT SICHTBAR MACHEN (WF-829B / #922, 30.10.2026)
       # Der harte Stopp liegt im Deploy-Pfad: `worker_environment_guard.py`

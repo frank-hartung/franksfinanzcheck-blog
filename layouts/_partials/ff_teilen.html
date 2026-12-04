@@ -45,9 +45,14 @@
     <a class="ff-teilen__aktion" rel="nofollow noopener noreferrer" target="_blank"
        href="https://www.pinterest.com/pin/create/button/?url={{ $url | urlquery }}&amp;description={{ $titel | urlquery }}"
        data-klick="share_click" data-klick-netzwerk="pinterest" data-klick-placement="{{ $ort }}">Auf Pinterest merken</a>
+    {{- /* Nur dieser adresslose Teilen-Link ist ausgenommen. Echte Kontakt-
+           adressen bleiben durch Cloudflare geschützt. Die HTML-Marker müssen
+           auch im minifizierten Build erhalten bleiben. */ -}}
+    {{ "<!--email_off-->" | safeHTML }}
     <a class="ff-teilen__aktion"
        href="mailto:?subject={{ printf "Empfehlung: %s" $titel | urlquery }}&amp;body={{ printf "Diesen Ratgeber fand ich hilfreich: %s" $text | urlquery }}"
        data-klick="share_click" data-klick-netzwerk="email" data-klick-placement="{{ $ort }}">Per E-Mail empfehlen</a>
+    {{ "<!--/email_off-->" | safeHTML }}
     <button class="ff-teilen__aktion" type="button" data-ff-teilen-kopieren="{{ $url }}"
             data-klick="share_click" data-klick-netzwerk="kopie" data-klick-placement="{{ $ort }}">Link kopieren</button>
   </p>

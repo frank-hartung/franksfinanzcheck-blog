@@ -1,11 +1,11 @@
 # Faktenfrische: Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-02 12:50 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 11:55 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** 35 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
+- **Fälligkeit:** 30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Gasrechnung senken, Heizkosten sparen, Herbstvorbereitung, Heizung prüfen, Spätsommer-Check, Gaspreisgarantie, Gastarif wechseln, Gasrechnung in 60 Minuten, Strompreis, Gaspreis, Energie, Heizkosten
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
@@ -27,21 +27,44 @@
 >     *   [Post](https://www.bundesnetzagentur.de/DE/Vportal/Post/start.html)
 >     *   [Anfragen und Beschwerden](https://www.bundesnetzagentur.de/DE/Vportal/AnfragenBeschwerden/start.ht
 
+### Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels
+
+- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
+- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html>
+
+### Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün
+
+- · Signal · Herausgeber: Verbraucherzentrale – Energie · Thu, 29 Oct 2026
+- Quelle: <https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen>
+
+> &amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband prüft eine Sammelklage gegen die Münch Energie GmbH &amp;amp; Co. KG, die hinter der Marke grüüün steht. Das Unternehmen hat kurzfristig angekündigt, die Belieferung von Privatkund:innen zum 31. Oktober 2026 einzustellen. Dabei hatte grüüün zuvor mit einer Preisgarantie von zehn Jahren geworben. &amp;amp;lt;/p&amp;amp;gt;
+
+### Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen
+
+- · Signal · Herausgeber: Verbraucherzentrale – Energie · Tue, 20 Oct 2026
+- Quelle: <https://www.vzbv.de/pressemitteilungen/energie-grundversorgung-verbraucherzentrale-fuer-mehr-schutz-vor-hohen-preisen>
+
+> &amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;
+
+### Sammelklage gegen Extraenergie erfolgreich
+
+- · Signal · Herausgeber: Verbraucherzentrale – Energie · Tue, 06 Oct 2026
+- Quelle: <https://www.vzbv.de/urteile/sammelklage-gegen-extraenergie-erfolgreich>
+
+> &amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Hamm hat der Sammelklage des Verbraucherzentrale Bundesverbands gegen die ExtraEnergie GmbH im Wesentlichen stattgegeben. Das Gericht bestätigt damit, dass mehrere Preiserhöhungen unzulässig waren, die ExtraEnergie 2022 vorgenommen hat.  &amp;amp;lt;/p&amp;amp;gt;
+
+### Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten
+
+- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
+- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html>
+
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Der BDEW‑Durchschnittspreis von 11,93 Cent/kWh für 2026 wird ohne Quellenangabe genannt. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
-- **luecke** – Die Angabe, dass ein Gaslieferantenwechsel bei 20.000 kWh im Januar 2026 im Schnitt etwa 360 € spart, fehlt jede Quellenangabe. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
-- **luecke** – Die Rechnung „1 Cent pro kWh bei 18.000 kWh Jahresverbrauch ergibt rund 180 € im Jahr“ wird nicht belegt. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
-- **luecke** – Die Faustregel der Verbraucherzentrale, dass pro Grad weniger Raumtemperatur der Heizbedarf um etwa 6 % sinkt, wird ohne Quelle angegeben. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
-- **praezision** – Die Aussage „Die besten Tarife findest du über unseren Partner‑Vergleich“ ist ein Superlativ ohne messbare Daten oder Vergleichskriterien. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **luecke** – Keine Quelle für den behaupteten Preis von 1 Cent pro kWh bei 18.000 kWh Jahresverbrauch, obwohl im Text 180 € Jahresersparnis gerechnet werden. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **praezision** – Aussage, dass bei zentraler Heizung der Mieter den Gas‑Anbieter meist nicht selbst wechseln kann, fehlt an belegbarer Grundlage.
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (<urlopen error [Errno 111] Connection refused>)
-- Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

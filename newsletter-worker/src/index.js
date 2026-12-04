@@ -391,11 +391,25 @@ function export_speicher_zuruecksetzen() {
   EXPORT_DENIED_LOGGED.clear();
 }
 
-/** Protokoll der Exporte – nur mit Schluessel (in /healthz). */
+/** Protokoll der Exporte – nur mit Schluessel (in /healthz).
+ *  Die Eintraege liegen als JSON-Objekte ({ts, route, umfang, status, key})
+ *  im KV; das Betriebsbild zeigt sie als Objekte, damit der Status lesbar
+ *  bleibt (worker_betrieb_wache.py erwartet status 100..599). Defekte
+ *  Eintraege werden uebersprungen, nie geraten. */
 async function export_log_lesen(env) {
+  const schluessel = (await liste_mit_prefix(env.ABO, 'exportlog:'))
+    .sort().reverse().slice(0, 20);
   const aus = [];
-  for (const key of await liste_mit_prefix(env.ABO, 'exportlog:')) aus.push(key.slice('exportlog:'.length));
-  return aus.sort().reverse().slice(0, 20);
+  for (const key of schluessel) {
+    try {
+      const roh = await env.ABO.get(key);
+      const eintrag = roh ? JSON.parse(roh) : null;
+      if (eintrag && typeof eintrag === 'object' && !Array.isArray(eintrag)) aus.push(eintrag);
+    } catch (e) {
+      // Ein defekter Protokolleintrag darf das Betriebsbild nicht anstecken.
+    }
+  }
+  return aus;
 }
 
 

@@ -15,11 +15,19 @@ import cloudflare_edge_freigabe as edge
 import live_selbstheilung as heal
 
 
-def messung(gut=False):
+def messung(gut=False, www_umleitung=False):
     kopf = dict(header.GUTE_KOPFZEILEN) if gut else {}
     kopf.update(header.PROXY_KENNUNG)
+
+    def holen(url, weg):
+        # Produktionsalltag (WF-E813): www leitet mit 301 um – genau diese
+        # ERSTE Antwort ist dort die Messung (blog_header_gate.ERSTE_HOFFNUNG).
+        if www_umleitung and url in header.ERSTE_HOFFNUNG:
+            return 301, {**kopf, "location": header.ZIELE[0]}
+        return 200, kopf
+
     code, bericht, daten = header.netz_pruefen(
-        holen=lambda *_: (200, kopf), pausen=(), schlaf=lambda _: None)
+        holen=holen, pausen=(), schlaf=lambda _: None)
     daten['bericht'] = bericht
     # Der Gegenmessungsfall isoliert die fachliche Datenschutzprüfung.
     if gut:
@@ -99,6 +107,33 @@ class Heilvertrag(unittest.TestCase):
                         dict(ziele=[{'url': 'https://evil.invalid', 'klasse': 'GEMESSEN'}]*2)]:
             self.assertEqual(self.run_heal(daten={**self.daten, **changes})[0], 2)
         self.api.assert_not_called()
+
+    def test_www_301_erste_antwort_darf_geheilt_und_nachgemessen_werden(self):
+        # WF-E813: www antwortet üblicherweise mit 301 – die erste Antwort IST
+        # die Messung. Die alte Schranke verlangte 2xx von allen Zielen und
+        # verhinderte JEDE Heilung, egal wie Token und Opt-in standen.
+        self.code, self.daten = messung(www_umleitung=True)
+        self.assertEqual(
+            [z['status'] for z in self.daten['ziele'] if z['url'] in header.ERSTE_HOFFNUNG],
+            [301])
+        self.assertEqual(self.run_heal()[0], 0)
+        self.apply.assert_called_once()
+        self.assertEqual(self.events()[-1]['status'], 'gegenmessung_ok')
+        # Die Nachmessung mit www=301 und sauberen Headern zählt als vollständig.
+        self.apply.reset_mock()
+        code, good = messung(True, www_umleitung=True)
+        self.live.return_value = (code, good['bericht'], good)
+        self.assertEqual(self.run_heal()[0], 0)
+        self.assertEqual(self.events()[-1]['status'], 'gegenmessung_ok')
+
+    def test_andere_umleitungen_als_www_bleiben_unvollstaendig(self):
+        self.code, self.daten = messung(www_umleitung=True)
+        for z in self.daten['ziele']:
+            if z['url'] == header.ZIELE[0]:
+                z['status'] = 302
+        self.assertEqual(self.run_heal()[0], 2)
+        self.api.assert_not_called()
+        self.apply.assert_not_called()
 
     def test_api_soll_oder_stoerung_keine_aenderung(self):
         for code in [0, 2, 99]:

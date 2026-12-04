@@ -271,7 +271,27 @@ class TestAudioTransport(unittest.TestCase):
         transcribe.assert_called_once_with(
             b"audio-data", model="whisper-large-v3-turbo",
             filename="episode.mp3", mime_type="audio/mpeg",
-            timeout=300, attempts=2)
+            timeout=300, attempts=2, dauer_sekunden=None)
+
+    def test_episodendauer_fliesst_in_das_audio_budget(self):
+        with patch.dict(os.environ, {"GROQ_API_KEY": "test-key"}):
+            with patch.object(lib, "http_get",
+                              return_value=(b"audio-data", "audio/mpeg", None)):
+                with patch.object(lib.llm_client, "transcribe_audio",
+                                  return_value="Transkript") as transcribe:
+                    lib.transkribiere_audio("https://example.test/e.mp3",
+                                            dauer_sekunden=2700.0)
+        transcribe.assert_called_once_with(
+            b"audio-data", model="whisper-large-v3-turbo",
+            filename="episode.mp3", mime_type="audio/mpeg",
+            timeout=300, attempts=2, dauer_sekunden=2700.0)
+
+    def test_itunes_dauer_wird_in_sekunden_uebersetzt(self):
+        self.assertEqual(lib._dauer_in_sekunden("1:02:03"), 3723.0)
+        self.assertEqual(lib._dauer_in_sekunden("45:30"), 2730.0)
+        self.assertEqual(lib._dauer_in_sekunden("2700"), 2700.0)
+        for roh in ("", "unfug", "-5", "1:2:3:4", None):
+            self.assertIsNone(lib._dauer_in_sekunden(roh), roh)
 
     def test_ohne_groq_key_wird_audio_nicht_heruntergeladen(self):
         with patch.dict(os.environ, {"GROQ_API_KEY": ""}):

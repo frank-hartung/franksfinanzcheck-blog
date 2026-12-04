@@ -1,16 +1,16 @@
 {
   "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
   "titel": "Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung",
-  "erzeugt": "2026-11-02 12:50 UTC",
+  "erzeugt": "2026-12-02 11:55 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "saisonal",
-    "grund": "35 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
-    "alter_tage": 35,
+    "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 30,
     "intervall": 30,
-    "frist": "2026-10-28",
-    "restlaufzeit": -5
+    "frist": "2026-12-02",
+    "restlaufzeit": 0
   },
   "geo": {
     "punkte": 6,
@@ -39,39 +39,89 @@
       "herausgeber": "Bundesnetzagentur",
       "rang": 1,
       "zitierbar": true
+    },
+    {
+      "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
+      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html",
+      "datum": "",
+      "quelle": "Bundesnetzagentur – Pressemitteilungen",
+      "kanal": "rss",
+      "auszug": "",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen",
+      "datum": "Thu, 29 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband prüft eine Sammelklage gegen die Münch Energie GmbH &amp;amp; Co. KG, die hinter der Marke grüüün steht. Das Unternehmen hat kurzfristig angekündigt, die Belieferung von Privatkund:innen zum 31. Oktober 2026 einzustellen. Dabei hatte grüüün zuvor mit einer Preisgarantie von zehn Jahren geworben. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen",
+      "url": "https://www.vzbv.de/pressemitteilungen/energie-grundversorgung-verbraucherzentrale-fuer-mehr-schutz-vor-hohen-preisen",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Sammelklage gegen Extraenergie erfolgreich",
+      "url": "https://www.vzbv.de/urteile/sammelklage-gegen-extraenergie-erfolgreich",
+      "datum": "Tue, 06 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Hamm hat der Sammelklage des Verbraucherzentrale Bundesverbands gegen die ExtraEnergie GmbH im Wesentlichen stattgegeben. Das Gericht bestätigt damit, dass mehrere Preiserhöhungen unzulässig waren, die ExtraEnergie 2022 vorgenommen hat.  &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
+      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
+      "datum": "",
+      "quelle": "Bundesnetzagentur – Pressemitteilungen",
+      "kanal": "rss",
+      "auszug": "",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
+      "rang": 9,
+      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der BDEW‑Durchschnittspreis von 11,93 Cent/kWh für 2026 wird ohne Quellenangabe genannt.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-    },
-    {
-      "typ": "luecke",
-      "text": "Die Angabe, dass ein Gaslieferantenwechsel bei 20.000 kWh im Januar 2026 im Schnitt etwa 360 € spart, fehlt jede Quellenangabe.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-    },
-    {
-      "typ": "luecke",
-      "text": "Die Rechnung „1 Cent pro kWh bei 18.000 kWh Jahresverbrauch ergibt rund 180 € im Jahr“ wird nicht belegt.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-    },
-    {
-      "typ": "luecke",
-      "text": "Die Faustregel der Verbraucherzentrale, dass pro Grad weniger Raumtemperatur der Heizbedarf um etwa 6 % sinkt, wird ohne Quelle angegeben.",
+      "text": "Keine Quelle für den behaupteten Preis von 1 Cent pro kWh bei 18.000 kWh Jahresverbrauch, obwohl im Text 180 € Jahresersparnis gerechnet werden.",
+      "stelle": "Bei 18.000 kWh Jahresverbrauch macht schon 1 Cent pro kWh rechnerisch rund 180 € im Jahr aus.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     },
     {
       "typ": "praezision",
-      "text": "Die Aussage „Die besten Tarife findest du über unseren Partner‑Vergleich“ ist ein Superlativ ohne messbare Daten oder Vergleichskriterien.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+      "text": "Aussage, dass bei zentraler Heizung der Mieter den Gas‑Anbieter meist nicht selbst wechseln kann, fehlt an belegbarer Grundlage.",
+      "stelle": "Bei zentraler Heizung tritt die Heizkostenabrechnung an die Stelle eines eigenen Gasvertrags. Den Anbieter kannst du dann meist nicht selbst wechseln.",
+      "beleg": ""
     }
   ],
-  "fehler": [
-    "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (<urlopen error [Errno 111] Connection refused>)",
-    "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "3fed6bd3e4f6d267d90a9b21a247e4048c242bef0fd35493e70aac394fc5bb9a",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
+  "fehler": [],
+  "fassung_sha256": "53d061b5a3fe99ef02fc117db784704e98a51f111af59efe181f0fd908ea091b",
+  "text_sha256": "9012fe970e4e4d644049cbef8014366d190ba61f280b0af04b5be51d095a36bc",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
 }

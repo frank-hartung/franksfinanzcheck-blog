@@ -69,7 +69,12 @@ cluster:
         rolle: "Reaktion: Gaspreis-Erhöhung im Brief"
         titel: "Gaspreis-Erhöhung im Brief: Was du jetzt tun kannst"
         status_massnahme: "umgesetzt (Titel)"
-    entscheidung: "Drei Rollen (Begriff, Tarifwahl, Reaktion) bleiben getrennt. Keine Zusammenführung vor Punkt 1."
+      - slug: "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt"
+        status: "live"
+        rolle: "Wirtschaftlichkeit: Preisgarantie gegen Marktpreis 2026 rechnen"
+        titel: "Gas Preisgarantie: Lohnt sich der Schutz für 2026 jetzt?"
+        status_massnahme: "neu 02.12.2026: Rolle aus Titel/Description/H2 abgeleitet (Katalog-Methode); Abnahme/Anpassung durch Betreiber möglich"
+    entscheidung: "Vier Rollen (Begriff, Tarifwahl, Reaktion, Wirtschaftlichkeit) bleiben getrennt. Keine Zusammenführung vor Punkt 1."
 
   - id: K2-gasrechnung-heizkosten
     primaerkeyword: "Gasrechnung senken"
@@ -328,7 +333,11 @@ cluster:
         status: live
         rolle: "Auswahl: welche smarte Steuerung zum Haushalt passt"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-    entscheidung: "Acht Rollen, alle mit demselben Werkzeug (messen) auf unterschiedlichem Gegenstand: lange Laufzeiten, Bereitschaft, Warmwasser, Kaffeemaschine, Geschirrspüler, Waschmaschine, Automatik, Geräteauswahl der Steuerung. Keine Zusammenführung: Die Messmethode ist gleich, der Gegenstand und die Zahl am Ende sind es nicht."
+      - slug: "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo"
+        status: live
+        rolle: "Messung: Haushalts-Grundlast nachts am Zähler aufspüren"
+        status_massnahme: "neu 01.12.: Rolle vergeben (Livegang 30.11. durch Content-Bot)"
+    entscheidung: "Neun Rollen, alle mit demselben Werkzeug (messen) auf unterschiedlichem Gegenstand: lange Laufzeiten, Bereitschaft, Warmwasser, Kaffeemaschine, Geschirrspüler, Waschmaschine, Automatik, Geräteauswahl der Steuerung, Haushalts-Grundlast. Keine Zusammenführung: Die Messmethode ist gleich, der Gegenstand und die Zahl am Ende sind es nicht."
 
   # --- K9-tarif-und-vertrag (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K9-tarif-und-vertrag
@@ -506,7 +515,12 @@ cluster:
         status: live
         rolle: "Karte: Einlösbarkeit, Frist und Restguthaben"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-    entscheidung: "Sechs Rollen entlang der Kontofläche: Werkzeugwahl fürs Haushaltsbuch, Zins nach der Aktion, Zahlungsart, Schutzgrenze, Kontogebühren, Geschenkkarte. Der Unterschied zwischen „Konto\" und „Karte\" bleibt sichtbar, weil die Gebühren an unterschiedlichen Stellen entstehen."
+      - slug: "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug"
+        status: live
+        rolle: "Parkposition Notfallgeld: verfügbar und verzinsend statt Girokonto"
+        titel: "Notgroschen anlegen: So parkst du dein Geld 2026 klug"
+        status_massnahme: "neu 02.12.2026: Rolle aus Titel/Description/H2 abgeleitet (Katalog-Methode); Abnahme/Anpassung durch Betreiber möglich"
+    entscheidung: "Sieben Rollen entlang der Kontofläche: Werkzeugwahl fürs Haushaltsbuch, Zins nach der Aktion, Zahlungsart, Schutzgrenze, Kontogebühren, Geschenkkarte, Parkposition Notfallgeld. Der Unterschied zwischen „Konto\" und „Karte\" bleibt sichtbar, weil die Gebühren an unterschiedlichen Stellen entstehen."
 
   # --- K15-reise-budget (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K15-reise-budget

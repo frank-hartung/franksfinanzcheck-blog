@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
-  "titel": "Gasrechnung senken: Fehler im Spätsommer vermeiden",
-  "erzeugt": "2026-11-01 11:28 UTC",
+  "titel": "Gasrechnung senken: Welche Fehler lassen sich vor",
+  "erzeugt": "2026-12-02 11:52 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "saisonal",
-    "grund": "34 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
-    "alter_tage": 34,
+    "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 31,
     "intervall": 30,
-    "frist": "2026-10-28",
-    "restlaufzeit": -4
+    "frist": "2026-12-01",
+    "restlaufzeit": -1
   },
   "geo": {
     "punkte": 6,
@@ -39,39 +39,95 @@
       "herausgeber": "Bundesnetzagentur",
       "rang": 1,
       "zitierbar": true
+    },
+    {
+      "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
+      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html",
+      "datum": "",
+      "quelle": "Bundesnetzagentur – Pressemitteilungen",
+      "kanal": "rss",
+      "auszug": "",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen",
+      "datum": "Thu, 29 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband prüft eine Sammelklage gegen die Münch Energie GmbH &amp;amp; Co. KG, die hinter der Marke grüüün steht. Das Unternehmen hat kurzfristig angekündigt, die Belieferung von Privatkund:innen zum 31. Oktober 2026 einzustellen. Dabei hatte grüüün zuvor mit einer Preisgarantie von zehn Jahren geworben. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen",
+      "url": "https://www.vzbv.de/pressemitteilungen/energie-grundversorgung-verbraucherzentrale-fuer-mehr-schutz-vor-hohen-preisen",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Sammelklage gegen Extraenergie erfolgreich",
+      "url": "https://www.vzbv.de/urteile/sammelklage-gegen-extraenergie-erfolgreich",
+      "datum": "Tue, 06 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Hamm hat der Sammelklage des Verbraucherzentrale Bundesverbands gegen die ExtraEnergie GmbH im Wesentlichen stattgegeben. Das Gericht bestätigt damit, dass mehrere Preiserhöhungen unzulässig waren, die ExtraEnergie 2022 vorgenommen hat.  &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
+      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
+      "datum": "",
+      "quelle": "Bundesnetzagentur – Pressemitteilungen",
+      "kanal": "rss",
+      "auszug": "",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
+      "rang": 9,
+      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die Aussage, dass im Oktober 2026 bessere Gaspreise gelten – Preis‑Trend‑Behauptung fehlt.",
+      "text": "Bei angenommenen 18.000 kWh im Jahr ergibt ein Cent Unterschied je kWh rechnerisch 180 € im Jahr.",
+      "stelle": "Bei angenommenen 18.000 kWh im Jahr ergibt ein Cent Unterschied je kWh rechnerisch 180 € im Jahr.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     },
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die Angabe, dass ein Einfamilienhaus typischerweise 18.000 kWh/Jahr verbraucht – Verbrauchszahl ist unbelegt.",
+      "text": "Bei einer einseitigen Preisänderung können Verbraucher grundsätzlich zum Zeitpunkt der Änderung kündigen; Ausnahmen sind möglich.",
+      "stelle": "Bei einer einseitigen Preisänderung können Verbraucher grundsätzlich zum Zeitpunkt der Änderung kündigen; Ausnahmen sind möglich.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     },
     {
-      "typ": "luecke",
-      "text": "Keine Quelle für die Behauptung, dass ein Grad weniger Raumtemperatur rund 6 % Energie einspart – Prozent‑Angabe fehlt.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-    },
-    {
-      "typ": "luecke",
-      "text": "Keine Quelle für die Angabe, dass durch Optimierungsmaßnahmen 10‑15 % Einsparungen realistisch sind – Prozent‑Wert unbelegt.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-    },
-    {
-      "typ": "luecke",
-      "text": "Keine Quelle für die Aussage, dass das Gesetz bei einem Tarifwechsel die Grundversorgung garantiert – regulatorischer Rahmen fehlt.",
+      "typ": "praezision",
+      "text": "Ein sehr kleiner Preis je kWh geht oft mit einem hohen Grundpreis einher.",
+      "stelle": "Ein sehr kleiner Preis je kWh geht oft mit einem hohen Grundpreis einher.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     }
   ],
-  "fehler": [
-    "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (<urlopen error timed out>)",
-    "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "8735136fa5f58b5ea7c4db767e0cc5c460e24368611498e5a6801a9a48fcd316",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
+  "fehler": [],
+  "fassung_sha256": "1c0907af78d9c00e2fd23efa4a88dcb86615e296a35680ccf76c592c196eba97",
+  "text_sha256": "14e28099c382b7ea69b57a5e8cf34d9c57dc6ef2ce377398bdaa410d6567e22e",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
 }

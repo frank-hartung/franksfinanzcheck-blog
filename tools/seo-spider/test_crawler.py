@@ -53,6 +53,19 @@ class CrawlerTests(unittest.TestCase):
         sitemap = '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://example.com/a</loc></url><url><loc>https://other.example/b</loc></url></urlset>'
         self.assertEqual(parse_sitemap(sitemap, 'example.com'), ['https://example.com/a'])
 
+    def test_sitemap_excludes_image_locations_and_unrelated_extensions(self):
+        sitemap = '''<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+            xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+          <url><loc>https://example.com/article/</loc>
+            <image:image><image:loc>https://example.com/cover.jpg</image:loc></image:image>
+          </url><image:loc>https://example.com/other.jpg</image:loc></urlset>'''
+        self.assertEqual(parse_sitemap(sitemap, 'example.com'), ['https://example.com/article/'])
+        index = '''<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+            xmlns:x="https://example.com/extension"><sitemap><loc>https://example.com/part.xml</loc>
+            <x:loc>https://example.com/asset.xml</x:loc></sitemap></sitemapindex>'''
+        self.assertEqual(parse_sitemap(index, 'example.com'), ['https://example.com/part.xml'])
+        self.assertEqual(parse_sitemap('<urlset xmlns="https://example.com/other"><url><loc>https://example.com/x</loc></url></urlset>', 'example.com'), [])
+
     @patch('crawler.public_host', return_value=True)
     @patch('crawler.time.sleep')
     def test_crawl_discovers_pages_respects_nofollow_and_marks_broken_links(self, _sleep, _public):
@@ -69,6 +82,27 @@ class CrawlerTests(unittest.TestCase):
         self.assertEqual(by_url['https://example.com/missing']['status'], 404)
         self.assertIn('Broken internal link', by_url['https://example.com/']['issues'])
         self.assertEqual(by_url['https://example.com/']['outlinks'], 2)
+        links = {edge['target']: edge for edge in result['links']}
+        self.assertEqual(links['https://example.com/missing']['status'], 404)
+        self.assertEqual(links['https://example.com/missing']['final_url'], 'https://example.com/missing')
+        self.assertEqual(links['https://example.com/ok']['status'], 'NOT_CHECKED')
+
+    @patch('crawler.public_host', return_value=True)
+    @patch('crawler.time.sleep')
+    def test_internal_link_status_keeps_robots_and_success_separate(self, _sleep, _public):
+        def fake_fetch(_opener, url, _timeout=12):
+            if url.endswith('/robots.txt'):
+                return response(url, 'User-agent: *\nDisallow: /blocked', content_type='text/plain')
+            if url.endswith('/good'):
+                return response(url, '<html><body id="ziel">OK</body></html>')
+            return response(url, '<html><body><a href="/good#ziel">Gut</a><a href="/blocked">Gesperrt</a></body></html>')
+        with patch('crawler.fetch', side_effect=fake_fetch):
+            result = crawl('https://example.com/', max_pages=10, delay=0.2)
+        links = {edge['target']: edge for edge in result['links']}
+        self.assertEqual(links['https://example.com/good']['status'], 200)
+        self.assertEqual(links['https://example.com/blocked']['status'], 'ROBOTS')
+        self.assertEqual(result['pages'][0]['broken_anchor_links'], 0)
+        self.assertEqual(result['pages'][0]['broken_internal_links'], 0)
 
     @patch('crawler.public_host', return_value=True)
     @patch('crawler.time.sleep')
@@ -93,6 +127,80 @@ class CrawlerTests(unittest.TestCase):
         linked = next(p for p in result['pages'] if p['url'].endswith('/linked/'))
         self.assertEqual(linked['depth'], 1)
         self.assertEqual(linked['depth_origin'], 'Start-URL')
+
+    @patch('crawler.public_host', return_value=True)
+    @patch('crawler.time.sleep')
+    def test_error_target_is_not_misreported_as_missing_fragment(self, _sleep, _public):
+        html = ('<html><head><title>Start</title></head><body><h1>Start</h1>'
+                '<a href="/missing#abschnitt">Fehler</a>'
+                '<a href="/ok#fehlt">Fehlender Anker</a>'
+                '<a href="/truncated#unsichtbar">Abgeschnitten</a></body></html>')
+        def fake_fetch(_opener, url, _timeout=12):
+            if url.endswith('/robots.txt'):
+                return response(url, 'User-agent: *\nAllow: /', content_type='text/plain')
+            if url.endswith('/missing'):
+                return response(url, '<html><body>Fehler</body></html>', 404)
+            if url.endswith('/truncated'):
+                item = response(url, '<html><body></body></html>')
+                item['truncated'] = True
+                return item
+            if url.endswith('/ok'):
+                return response(url, '<html><body><p id="vorhanden">OK</p></body></html>')
+            return response(url, html)
+        with patch('crawler.fetch', side_effect=fake_fetch):
+            result = crawl('https://example.com/', max_pages=10, delay=0.2)
+        pages = {p['url']: p for p in result['pages']}
+        start = pages['https://example.com/']
+        self.assertEqual(start['broken_internal_links'], 1)
+        self.assertEqual(start['broken_anchor_links'], 1)  # only /ok#fehlt is demonstrably absent
+        self.assertEqual(pages['https://example.com/missing']['issues'], 'HTTP error')
+
+    @patch('crawler.public_host', return_value=True)
+    @patch('crawler.time.sleep')
+    def test_sitemap_assets_and_noindex_do_not_create_page_findings(self, _sleep, _public):
+        sitemap = ('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+                   'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'
+                   '<url><loc>https://example.com/</loc><image:image>'
+                   '<image:loc>https://example.com/cover.jpg</image:loc>'
+                   '</image:image></url></urlset>')
+        def html(url, robots='', links=''):
+            return ('<html><head><title>Gleicher Titel</title>'
+                    '<meta name="description" content="Gleiche Beschreibung">'
+                    f'<meta name="robots" content="{robots}"><link rel="canonical" href="{url}">'
+                    '</head><body><h1>Hallo</h1>' + links + '</body></html>')
+        def fake_fetch(_opener, url, _timeout=12):
+            if url.endswith('/robots.txt'):
+                return response(url, 'User-agent: *\nAllow: /\nSitemap: https://example.com/sitemap.xml', content_type='text/plain')
+            if url.endswith('/sitemap.xml'):
+                return response(url, sitemap, content_type='application/xml')
+            if url.endswith('/download.pdf'):
+                return response(url, 'PDF', content_type='application/pdf')
+            if url.endswith('/archive/'):
+                return response(url, html(url, 'noindex'))
+            return response(url, html(url, links='<a href="/archive/">Archiv</a><a href="/download.pdf">PDF</a>'))
+        with patch('crawler.fetch', side_effect=fake_fetch):
+            result = crawl('https://example.com/', max_pages=10, delay=0.2)
+        pages = {p['url']: p for p in result['pages']}
+        self.assertNotIn('https://example.com/cover.jpg', pages)
+        self.assertEqual(result['sitemap_urls'], ['https://example.com/'])
+        self.assertNotIn('Duplicate meta description', pages['https://example.com/']['issues'])
+        self.assertNotIn('Duplicate meta description', pages['https://example.com/archive/']['issues'])
+        self.assertNotIn('Indexable URL missing from sitemap', pages['https://example.com/download.pdf']['issues'])
+        self.assertIn('Noindex', pages['https://example.com/archive/']['issues'])
+
+    @patch('crawler.public_host', return_value=True)
+    @patch('crawler.time.sleep')
+    def test_duplicate_indexable_pages_remain_reported(self, _sleep, _public):
+        def fake_fetch(_opener, url, _timeout=12):
+            if url.endswith('/robots.txt'):
+                return response(url, 'User-agent: *\nAllow: /', content_type='text/plain')
+            links = '<a href="/other/">Andere</a>' if url == 'https://example.com/' else ''
+            return response(url, f'<html><head><title>Identisch</title><meta name="description" content="Gleiche Beschreibung"><link rel="canonical" href="{url}"></head><body><h1>Hallo</h1>{links}</body></html>')
+        with patch('crawler.fetch', side_effect=fake_fetch):
+            result = crawl('https://example.com/', max_pages=10, delay=0.2)
+        self.assertEqual(len(result['pages']), 2)
+        for page in result['pages']:
+            self.assertIn('Duplicate meta description', page['issues'])
 
     @patch('crawler.public_host', return_value=True)
     @patch('crawler.time.sleep')

@@ -7577,3 +7577,411 @@ entscheidungen:
     im Artikel.'
   vorgaenger_geprueft_fassung: 7f54857e3e7f81d404894287eb58b01e1a3c037f8a54c40b5e0e7a6c3a58359c
   folgeentscheidung: true
+- slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_ursprung_slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_id: 1e1a5dace5fbad19fdcf
+  befund_fassung: c27d60433ac9ee2949628289d96599831f4290d12703f434cd920bf5f1882866
+  geprueft_fassung: a66ce54ee1f440d9f44b603eb4a74c6c52353a8ad27165139657b4748c1278f0
+  typ: luecke
+  beanstandung: In der Grundversorgung gilt eine eigene Kündigungsfrist von zwei Wochen.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 30.11.2026'
+  entschieden_am: '2026-11-30'
+  fassung_wechsel: true
+  begruendung: 'Nachlese-Duplikat zu 911-B6 (status behoben): Der Satz zur Zwei-Wochen-Frist
+    in der Grundversorgung ist dort als gepruefter Anker mit Bundesnetzagentur-Beleg
+    dokumentiert. Heutiger Text gelesen: Satz steht unveraendert im Abschnitt zur
+    Grundversorgung; Aussage belegt, Befund geschlossen.'
+- slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_ursprung_slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_id: a9eaa90195f4fcc7040c
+  befund_fassung: c27d60433ac9ee2949628289d96599831f4290d12703f434cd920bf5f1882866
+  geprueft_fassung: a66ce54ee1f440d9f44b603eb4a74c6c52353a8ad27165139657b4748c1278f0
+  typ: luecke
+  beanstandung: Beim Strom ist der technische Wechsel seit dem 6. Juni 2025 an Werktagen
+    binnen 24 Stunden möglich (Q2). Eine solche Frist nennt diese Seite für Gas nicht.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 30.11.2026'
+  entschieden_am: '2026-11-30'
+  fassung_wechsel: true
+  begruendung: 'Nachlese-Duplikat zu 911-B6 (status behoben): Die Strom-24-Stunden-Frist
+    (Q2) ist gepruefter Anker; die Gas-Seite nennt bewusst keine eigene Frist (ehrliche
+    Luecke, im Text ausgewiesen). Heutiger Text geprueft, Formulierung korrekt und
+    ohne die verbotene Gas-Unterstellung. Befund geschlossen.'
+- slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_ursprung_slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_id: b99b6a98ae803ac9e431
+  befund_fassung: c27d60433ac9ee2949628289d96599831f4290d12703f434cd920bf5f1882866
+  geprueft_fassung: a66ce54ee1f440d9f44b603eb4a74c6c52353a8ad27165139657b4748c1278f0
+  typ: praezision
+  beanstandung: Ein Portal zeigt eine Auswahl, nicht den gesamten Markt.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 30.11.2026'
+  entschieden_am: '2026-11-30'
+  fassung_wechsel: true
+  begruendung: 'Praezisions-Hinweis deckungsgleich mit der 911-B5-Entscheidung: Portale
+    sind eine Auswahl, nicht der Gesamtmarkt; die Vollstaendigkeitsbehauptung ist
+    gestrichen. Heutiger Text der Gas-Seite geprueft: Portal-Abschnitte nennen die
+    Auswahl-Eigenschaft und die Vertragsunterlagen, keine Vollstaendigkeit behauptet.
+    Befund geschlossen.'
+- slug: 2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif
+  befund_ursprung_slug: 2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif
+  befund_id: 56c5b1f92a70c6ebeb0b
+  befund_fassung: 99ac16bb17807df7665e658d6c02bd867f0875e986125ae5f06bbbe2e493ef60
+  geprueft_fassung: d043ea3d6272d0fe84af151fc366a112db20da3e84f4e6e2d456954d9e5bd33d
+  typ: praezision
+  beanstandung: Die Aussage, dass CHECK24 alle aktuellen Angebote liefert, ist ein
+    Vollständigkeitsversprechen ohne Messgröße.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B5-Muster (Portal ist Auswahl, keine Vollstaendigkeit): Heutiger Text
+    gelesen – die Behauptung ''alle aktuellen Angebote'' ist entfernt; der Text nennt
+    ''Portale wie CHECK24 fuer eine schnelle Uebersicht'' und ''mindestens drei Angebote''
+    ohne Vollstaendigkeitsversprechen. Befund geschlossen.'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: 19ab248b17415c73edfb
+  befund_fassung: bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7
+  geprueft_fassung: 1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2
+  typ: luecke
+  beanstandung: Thermostat um 1 °C senken | 4 % – 6 % der Heizkosten
+  beleg: https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B8-Anker: Quellenangabe ergaenzt – die Thermostat-Zeile (4-6 % je
+    Grad) traegt jetzt den belegten Richtwert der Verbraucherzentrale (rund 6 % Heizkosten
+    je Grad Absenkung), eingeordnet als Orientierung ohne Festzusage. Text geaendert
+    und gelesen. Befund geschlossen.'
+- slug: 2026-11-18-strom-sparen-im-haushalt-20-tipps-fuer-die-naechste-rechnung
+  befund_ursprung_slug: 2026-11-18-strom-sparen-im-haushalt-20-tipps-fuer-die-naechste-rechnung
+  befund_id: e11e305aefae61e25820
+  befund_fassung: 9e103c7fc6693c828a2456fcc69eb4b766c47744c1e85f3e72ceee02351ac479
+  geprueft_fassung: 740be3f8397603969c5fa06bb1cace3d33a24d828e661830e0c0267d5f838c1b
+  typ: praezision
+  beanstandung: Die Empfehlung eines einzelnen Portals zur Prüfung von Förderungen
+    oder Tarifen suggeriert eine Marktvollständigkeit, die ohne Nennung von Auswahlkriterien
+    unpräzise ist.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B5-Muster: Heutiger Text gelesen – die Einzelportal-Empfehlung ist
+    entfernt (''Nutze dafuer ein Portal'', generisch); Foerderungen weist der Text
+    auf die Seite der Stadt und an Energieberater aus. Keine Marktvollstaendigkeit
+    suggeriert. Befund geschlossen.'
+- slug: 2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt
+  befund_ursprung_slug: 2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt
+  befund_id: ea97b5dd6695de127fd2
+  befund_fassung: d344b0d6cbeddab0b816718b280367a6be8c41687d62ca8c8d0b5ecf03d01c5a
+  geprueft_fassung: dd4026d8c57773765592363f95d92a5b0792b8e5d4082fd28f09b067570660e8
+  typ: luecke
+  beanstandung: 'Heizungssteuerung: Smarte Thermostate können Heizkosten einsparen.
+    Die Spanne von 10 bis 25 % ist ein Beispielwert aus der Rechnung unten.'
+  beleg: https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B8-Anker: Die Modellspanne 10-25 % ist jetzt ausdruecklich als Modellwert
+    der Beispielrechnung ohne belegte Zusage ausgewiesen und mit dem Verbraucherzentrale-Richtwert
+    (rund 6 % je Grad) verankert. Text geaendert und gelesen. Befund geschlossen.'
+- slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_ursprung_slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_id: 05ae2eeee6a578aac17b
+  befund_fassung: 4f90abf2847905458d81c1f340f71a876a1c2143562d62091dbaffa31181b80a
+  geprueft_fassung: ef71b6527283b48adc2c0501a6806e2a12bde94ea1ef3ca64842b4735b7d1fe5
+  typ: luecke
+  beanstandung: Keine Datenbasis für die Angabe, dass 24‑Monats‑Garantie üblich sei.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B7-Muster (keine einheitliche Dauer, Vertrag entscheidet): Heutiger
+    Text gelesen – die Ueblichkeitsbehauptung ''24-Monats-Garantie ueblich'' steht
+    nicht mehr im Text; die Laufzeitbeispiele sind durchgaengig als Modellwert bzw.
+    Rechenbeispiel gekennzeichnet. Befund geschlossen.'
+- slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_ursprung_slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_id: 2980f6b227953c5ac8af
+  befund_fassung: 4f90abf2847905458d81c1f340f71a876a1c2143562d62091dbaffa31181b80a
+  geprueft_fassung: ef71b6527283b48adc2c0501a6806e2a12bde94ea1ef3ca64842b4735b7d1fe5
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass die eingeschränkte Preisgarantie
+    von den meisten Kunden bevorzugt wird.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B7-Muster: Statistikbehauptungen entfernt – ''ist der Standard'' und
+    ''Die meisten Kunden fahren am besten'' sind zu Vertragsbezugen umformuliert (haeufig
+    gewaehlte Form; was sie deckt, entscheidet die Vertragsklausel, Blick in den Vertrag).
+    Text geaendert und gelesen. Befund geschlossen.'
+- slug: 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause
+  befund_ursprung_slug: 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause
+  befund_id: 91894b9b1535765acdca
+  befund_fassung: 5a5bc0a2f76b725e6670a6cb70c54ba0d0797b5a7782cd114c9d698236dd730e
+  geprueft_fassung: 84456690ec3ee1fab5f30a46aca7e9aa8bd486fc183b615ddd40a7e507c7b970
+  typ: luecke
+  beanstandung: Der Artikel versäumt es, den gesetzlichen Regulierungsrahmen (z. B.
+    Entschädigung bei Wechselproblemen) zu nennen, obwohl die Fachseite der Aufsichtsbehörde
+    als Beleg angeführt wird.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/TK/NeueKundenrechte/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B6-Muster (Regulierungsrahmen ergaenzt): Neuer Abschnitt ''Deine Rechte
+    beim Anbieterwechsel'' mit den belegten TKG-Regeln – Ausfallentschaedigung 10
+    EUR/Arbeitstag oder 20 % Monatsentgelt (das Hoechstere) bei mehr als einem Arbeitstag
+    Ausfall, Erstlaufzeit max. 24 Monate danach Kuendigung 1 Monat, Sonderkündigungsrecht
+    bei Preiserhoehung, Bundesnetzagentur als Beschwerdestelle. Quelle: BNetzA ''Neue
+    Kundenrechte''. Text geaendert und gelesen. Befund geschlossen.'
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: 799c93c89a10fc3cf267
+  befund_fassung: 642b9c10402cf78f89248e84ec2316b63ac7518839287516788f1425cdda3ba8
+  geprueft_fassung: 52821582e027e38eed37941cf4b8512c81b75751f59341e569118264d8e42a55
+  typ: luecke
+  beanstandung: Das Sonderkündigungsrecht bei Preiserhöhungen im Winter wird genannt,
+    ohne regulatorische Grundlage zu nennen.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B6-Muster: Regulatorische Grundlage benannt – der Abschnitt zur Preiserhoehung
+    im Winter nennt jetzt das Sonderkuendigungsrecht nach 41 Abs. 3 EnWG neben dem
+    bereits verlinkten Bundesnetzagentur-Leitfaden. Text geaendert und gelesen. Befund
+    geschlossen.'
+  vorgaenger_geprueft_fassung: 512f3bcfccfa8fe39f770de51e9d6c2aa53b28b01d6d5c9d1061921c430f670a
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: e1e40e9bbbdd109df86e
+  befund_fassung: ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c
+  geprueft_fassung: 51043b2daa94065267408415f5d27723f6812224db0bca8d19a2e78df903f1b7
+  typ: luecke
+  beanstandung: Es wird angegeben, dass bei einer Preisänderung in der Regel ein Sonderkündigungsrecht
+    besteht, ohne dafür eine Quelle zu nennen.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B6-Muster: Rechtsgrundlage ergaenzt – das Sonderkuendigungsrecht bei
+    Preisaenderungen ist jetzt als 41 Abs. 3 EnWG benannt (neben dem bestehenden Bundesnetzagentur-Hinweis
+    und der Beibehaltung der Einzelfall-Klausel zu Steuer-/Umlagenbestandteilen).
+    Text geaendert und gelesen. Befund geschlossen.'
+  vorgaenger_geprueft_fassung: 6ccb55de94355f3861008f986306063bbdc6475374adc0f41aa5a18b5d1dbac4
+  folgeentscheidung: true
+- slug: 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss
+  befund_ursprung_slug: 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss
+  befund_id: 8436b91bdb63a6316979
+  befund_fassung: 8d0a099111e8e14212beb907c24e3247a004c4b9986ac0c91d4b12af84198bef
+  geprueft_fassung: 4555e2cbdf77d552307099d4f41847140d7f0adbc723c2ad999b13ddefb8a5a9
+  typ: praezision
+  beanstandung: Preisgarantie über mindestens 12 Monate; ohne Garantie darf der Anbieter
+    bald erhöhen, oft um bis zu 10 %.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/TK/NeueKundenrechte/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'B7-Muster: Unbelegte Zahlen entfernt – ''mindestens 12 Monate'' und
+    ''oft um bis zu 10 %'' sind gestrichen; die Garantiedauer ist jetzt ausdruecklich
+    Vertragssache, bei Preiserhoehung verweist der Text auf das Sonderkuendigungsrecht
+    (korrekt bereits im Text benannt). Zwei Stellen geaendert (Absatz + Fehlertabelle).
+    Text gelesen. Befund geschlossen.'
+- slug: 2026-11-22-strompreis-2026-herbst-check-fuer-deine-stromkosten
+  befund_ursprung_slug: 2026-11-09-strompreis-2026-herbst-check-fuer-deine-stromkosten
+  befund_id: ad7c0a90ef52ff35130e
+  befund_fassung: b8ec531212d9b54052333dd21c50eea192d37c44aab683b3072afae3b6330f4f
+  geprueft_fassung: 310fd4face2f2e85811f2f866b552d38755ce6b2abf8d5d06a2cbb5146d56de7
+  typ: luecke
+  beanstandung: Der Artikel behauptet, dass Preisgarantien vor Preissteigerungen schützen,
+    liefert jedoch keine Quelle für diese Aussage.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 01.12.2026'
+  entschieden_am: '2026-12-01'
+  fassung_wechsel: true
+  begruendung: 'Fachlich begruendet zurueckgewiesen (keine externe Statistik noetig):
+    Heutiger Text gelesen – die Aussage zur Preisgarantie ist als Vertragswirkung
+    formuliert und durchgaengig auf den Beschaffungsanteil eingegrenzt (Abschnitt
+    Modellrechnung: ''Meist gilt sie nur fuer den reinen Energiepreis''; Fazit: ''fixiert
+    den Beschaffungsanteil ... nicht vor geaenderten Steuern oder staatlichen Umlagen'').
+    Das ist die Definition einer Preisgarantie, keine unbelegte Wirkungsbehauptung.
+    Formulierung belassen, Befund geschlossen.'
+- slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
+  befund_ursprung_slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
+  befund_id: 19a724ba20628f34cd01
+  befund_fassung: 8fe546affd922d296b0d1472a2d5b40a65628f7b4e1ee4095a61b136237c81aa
+  geprueft_fassung: bca163366137431bf7874d8b59f6ad56b2c60ce3184d3becb9b83420fd95a232
+  typ: luecke
+  beanstandung: Eine feste Frist für die Entstörung nennt das Gesetz nicht.
+  beleg: https://www.gesetze-im-internet.de/tkg_2021/__59.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 02.12.2026'
+  entschieden_am: '2026-12-02'
+  fassung_wechsel: false
+  begruendung: 'Heutige Fassung gelesen: Die geforderte Klarstellung ist wortgleich
+    enthalten (Z. 128 ''Eine feste Frist für die Entstörung nennt das Gesetz nicht.'',
+    parallel FAQ Z. 209). Keine Lücke, kein Eingriff nötig. Befund geschlossen.'
+- slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
+  befund_ursprung_slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
+  befund_id: 4126d33a9dd92716b286
+  befund_fassung: 8fe546affd922d296b0d1472a2d5b40a65628f7b4e1ee4095a61b136237c81aa
+  geprueft_fassung: bca163366137431bf7874d8b59f6ad56b2c60ce3184d3becb9b83420fd95a232
+  typ: luecke
+  beanstandung: Ein unentschuldigter no-show zählt nur, wenn du ihn zeitnah meldest.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 02.12.2026'
+  entschieden_am: '2026-12-02'
+  fassung_wechsel: false
+  begruendung: 'Heutige Fassung gelesen: Die geforderte Klarstellung ist wortgleich
+    enthalten (Z. 142 ''Ein unentschuldigter no-show zählt nur, wenn du ihn zeitnah
+    meldest.'', mit Handlungsanweisung ''melde das noch am selben Tag''). Keine Lücke,
+    kein Eingriff nötig. Befund geschlossen.'
+- slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
+  befund_ursprung_slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
+  befund_id: 67fbe0b49bb4e6bb48b7
+  befund_fassung: 8fe546affd922d296b0d1472a2d5b40a65628f7b4e1ee4095a61b136237c81aa
+  geprueft_fassung: bca163366137431bf7874d8b59f6ad56b2c60ce3184d3becb9b83420fd95a232
+  typ: luecke
+  beanstandung: Die Pflichten aus dem TKG gelten für alle Zugangsarten.
+  beleg: https://www.gesetze-im-internet.de/tkg_2021/__59.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 02.12.2026'
+  entschieden_am: '2026-12-02'
+  fassung_wechsel: false
+  begruendung: 'Heutige Fassung gelesen: Die geforderte Klarstellung ist wortgleich
+    enthalten (Z. 217 ''Die Pflichten aus dem TKG gelten für alle Zugangsarten.'',
+    FAQ Kabel/Glasfaser). Keine Lücke, kein Eingriff nötig. Befund geschlossen.'
+- slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
+  befund_ursprung_slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
+  befund_id: cb5f849bfd26ad8121eb
+  befund_fassung: 8fe546affd922d296b0d1472a2d5b40a65628f7b4e1ee4095a61b136237c81aa
+  geprueft_fassung: bca163366137431bf7874d8b59f6ad56b2c60ce3184d3becb9b83420fd95a232
+  typ: luecke
+  beanstandung: Der Anbieter muss die Störung beheben; eine pauschale Wartezeit gibt
+    es nicht, aber eine Pflicht zur zeitnahen Entstörung.
+  beleg: https://www.gesetze-im-internet.de/tkg_2021/__59.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 02.12.2026'
+  entschieden_am: '2026-12-02'
+  fassung_wechsel: false
+  begruendung: 'Heutige Fassung gelesen: Die geforderte Klarstellung ist wortgleich
+    enthalten (Z. 72 ''Der Anbieter muss die Störung beheben; eine pauschale Wartezeit
+    gibt es nicht, aber eine Pflicht zur zeitnahen Entstörung.'', Kurzantwort Z. 55
+    konsistent). Keine Lücke, kein Eingriff nötig. Befund geschlossen.'
+- slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
+  befund_ursprung_slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
+  befund_id: f108d554ff8861370b64
+  befund_fassung: 8fe546affd922d296b0d1472a2d5b40a65628f7b4e1ee4095a61b136237c81aa
+  geprueft_fassung: bca163366137431bf7874d8b59f6ad56b2c60ce3184d3becb9b83420fd95a232
+  typ: luecke
+  beanstandung: 'Bei einem längeren Ausfall hast du zwei Hebel: die Gutschrift für
+    die ausgefallene Leistung und bei einigen Verzögerungen die Entschädigung.'
+  beleg: https://www.gesetze-im-internet.de/tkg_2021/__59.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 02.12.2026'
+  entschieden_am: '2026-12-02'
+  fassung_wechsel: false
+  begruendung: 'Heutige Fassung gelesen: Die geforderte Klarstellung ist wortgleich
+    enthalten (Z. 146 ''Bei einem längeren Ausfall hast du zwei Hebel: die Gutschrift
+    für die ausgefallene Leistung und bei einigen Verzögerungen die Entschädigung.'',
+    Z. 148 weist auf 59 TKG für die Entschädigung bei Verzögerungen). Keine Lücke,
+    kein Eingriff nötig. Befund geschlossen.'
+- slug: 2026-10-14-heizperiode-vorbereiten-im-spaetsommer
+  befund_ursprung_slug: 2026-10-14-heizperiode-vorbereiten-im-spaetsommer
+  befund_id: 61ed9d03642fa5afa89e
+  befund_fassung: 03af3ebe8b01c8276c2d2ba9624807d080592390fa81c1c49ce047d9cf88135e
+  geprueft_fassung: e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757
+  typ: praezision
+  beanstandung: Die pauschale Einordnung der Behördenseite als 'kein Beleg für Tipps'
+    greift zu kurz; die Fundstelle ist das zentrale Aufsichtsportal für den regulierten
+    Energiemarkt (Strom/Gas).
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 02.12.2026'
+  entschieden_am: '2026-12-02'
+  fassung_wechsel: true
+  begruendung: 'Heutige Fassung gelesen: Die geforderte Praezisierung ist enthalten
+    (Z. 133 ''Sie ist die Aufsichtsbehoerde fuer den regulierten Energiemarkt und
+    damit eine amtliche Fundstelle''; Changelog Z. 196 dokumentiert die Praezisierung
+    vom 11.11.2026). Keine Luecke. Befund geschlossen.'
+  vorgaenger_geprueft_fassung: 04a5b4b70c6147eb31ad14a03bc1b4f22a4b851f498f25f2b188877ef22e1dc4
+  folgeentscheidung: true
+- slug: 2026-10-14-heizperiode-vorbereiten-im-spaetsommer
+  befund_ursprung_slug: 2026-10-14-heizperiode-vorbereiten-im-spaetsommer
+  befund_id: bbd476563a6a52c57957
+  befund_fassung: 03af3ebe8b01c8276c2d2ba9624807d080592390fa81c1c49ce047d9cf88135e
+  geprueft_fassung: e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757
+  typ: luecke
+  beanstandung: Der Artikel verweist für Informationen zum Stromverbrauch von Routern
+    auf die Bundesnetzagentur, verlinkt jedoch die Fachabteilung für Energie statt
+    die zuständige Abteilung für Telekommunikation.
+  beleg: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 02.12.2026'
+  entschieden_am: '2026-12-02'
+  fassung_wechsel: true
+  begruendung: 'Heutige Fassung gelesen: Der beanstandete Verweis (Router-Stromverbrauch
+    auf die Fachabteilung Energie) ist nicht mehr im Text – der Router-Abschnitt (Z.
+    90-98) nennt Herstellerdaten und Messung, der Bundesnetzagentur-Link (Z. 133)
+    gilt den Marktregeln Strom/Gas mit korrekter Fachabteilung. Behoben mit der Ueberarbeitung.
+    Befund geschlossen.'
+  vorgaenger_geprueft_fassung: 04a5b4b70c6147eb31ad14a03bc1b4f22a4b851f498f25f2b188877ef22e1dc4
+  folgeentscheidung: true
+- slug: 2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen
+  befund_ursprung_slug: 2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen
+  befund_id: 98eb45f772ad7a0aac7b
+  befund_fassung: 66ed7c316cbe7b939230e8e79bda1f6fc9dcd44ef556c3aacf4f5c9dde9e92f7
+  geprueft_fassung: 7113c4c203b693370addacb6ac0c7cf8e2c1560beb881fa185861e413afdaeba
+  typ: luecke
+  beanstandung: Das Sparversprechen von '500 € mehr' in der PIN-Beschreibung nutzt
+    im Text Referenzwerte (120 € Strom, 80 € Kfz), für die in der Quelle keine Marktdaten
+    oder Durchschnittswerte als Beleg vorliegen.
+  beleg: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 02.12.2026'
+  entschieden_am: '2026-12-02'
+  fassung_wechsel: true
+  begruendung: 'Heutige Fassung gelesen: Die Referenzwerte sind durchgaengig als Modell
+    gekennzeichnet (Z. 85 ''Diese Zahlen sind frei gewaehlt'', Z. 90 ''das ist ein
+    Modellwert'', Z. 130 ''Beispielrechnung: Die angenommenen Einsparungen''), die
+    PIN nennt ''offen genannte Annahmen'' (Z. 15). Keine Marktdaten-Behauptung. Befund
+    geschlossen.'
+  vorgaenger_geprueft_fassung: 32e70c4b2085c07d279305c58550029394929fa1b1938b04b714db4c37f491f3
+  folgeentscheidung: true
+- slug: 2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen
+  befund_ursprung_slug: 2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen
+  befund_id: b7f0d52968d89cdf8c5b
+  befund_fassung: 66ed7c316cbe7b939230e8e79bda1f6fc9dcd44ef556c3aacf4f5c9dde9e92f7
+  geprueft_fassung: 7113c4c203b693370addacb6ac0c7cf8e2c1560beb881fa185861e413afdaeba
+  typ: praezision
+  beanstandung: Die Einschätzung zur Datensicherheit von Cashback-Apps bleibt ohne
+    Nennung konkreter rechtlicher Grundlagen (DSGVO) unpräzise, während die Quelle
+    explizit auf rechtliche Verbraucherthemen fokussiert.
+  beleg: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 02.12.2026'
+  entschieden_am: '2026-12-02'
+  fassung_wechsel: true
+  begruendung: 'Heutige Fassung gelesen: Die rechtliche Grundlage ist genannt – FAQ
+    Z. 211 ''Die DSGVO (Verordnung (EU) 2016/679) regelt die Verarbeitung personenbezogener
+    Daten'' mit Auskunft/Berichtigung/Loeschung, Checkliste Z. 121 ''Welche Daten
+    will der Anbieter? Lies den Datenschutz und die Einwilligungen''. Ausreichend
+    praezise. Befund geschlossen.'
+  vorgaenger_geprueft_fassung: 32e70c4b2085c07d279305c58550029394929fa1b1938b04b714db4c37f491f3
+  folgeentscheidung: true
+- slug: 2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen
+  befund_ursprung_slug: 2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen
+  befund_id: be911855d67f998be662
+  befund_fassung: 66ed7c316cbe7b939230e8e79bda1f6fc9dcd44ef556c3aacf4f5c9dde9e92f7
+  geprueft_fassung: 7113c4c203b693370addacb6ac0c7cf8e2c1560beb881fa185861e413afdaeba
+  typ: luecke
+  beanstandung: Der Ratgeber nennt keinen Regulierungsrahmen für Reisebuchungen (z.
+    B. Fluggastrechte oder Stornierungsregeln), obwohl die Quelle diese als zentrale
+    Informationsbereiche ausweist.
+  beleg: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 02.12.2026'
+  entschieden_am: '2026-12-02'
+  fassung_wechsel: true
+  begruendung: 'Heutige Fassung gelesen: Der Regulierungsrahmen ist genannt – Z. 187
+    ''Bei Pauschalreisen gilt das Pauschalreiserecht mit Storno- und Insolvenzregeln
+    (Par. 651a ff. BGB)'', Z. 221 EU-Fluggastrechte-Verordnung (EG) Nr. 261/2004 mit
+    Annullierung/Verspaetung/Nichtbefoerderung und Storno-/Zahlungs-/Mietbedingungen.
+    Quelle (Fluggastrechte-Ratgeber) ist im Quellenblock gefuehrt (Z. 46). Befund
+    geschlossen.'
+  vorgaenger_geprueft_fassung: 32e70c4b2085c07d279305c58550029394929fa1b1938b04b714db4c37f491f3
+  folgeentscheidung: true

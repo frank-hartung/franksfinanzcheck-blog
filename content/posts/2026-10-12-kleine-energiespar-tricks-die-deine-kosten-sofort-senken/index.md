@@ -94,6 +94,8 @@ Die folgende Tabelle fasst die Wirkung als Modellrechnung zusammen:
 | Duschkopf mit Begrenzer | 5 % – 8 % beim Warmwasser | gering |
 | Geräte komplett vom Netz trennen | 1 % – 2 % des Stroms | gering |
 
+Richtwert zur Thermostat-Zeile: rund 6 % Heizkosten je Grad Absenkung (Verbraucherzentrale) – als Orientierung, keine Festzusage.
+
 ### LED‑Lampen im Vergleich
 
 Ein Rechenbeispiel für ein einzelnes Leuchtmittel zeigt den Unterschied:

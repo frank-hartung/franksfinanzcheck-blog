@@ -110,7 +110,7 @@ Der Heizbeginn verschiebt den Zähler in den Schnellgang. Wer seine Zahlen jetzt
 
 ## Was tun bei einer Preiserhöhung mitten im Winter?
 
-Kündigt dein Anbieter einseitig höhere Preise an, kannst du grundsätzlich zum Zeitpunkt der Änderung kündigen; Weg und Ausnahmen beschreibt die [Bundesnetzagentur zur Kündigung](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Kuendigung/start.html). Du musst die teuren neuen Konditionen nicht bis zum Vertragsende erdulden. Wichtig ist, zügig zu handeln, denn die Frist für die Kündigung ist kurz.
+Kündigt dein Anbieter einseitig höhere Preise an, kannst du grundsätzlich zum Zeitpunkt der Änderung kündigen (Sonderkündigungsrecht nach § 41 Abs. 3 EnWG); Weg und Ausnahmen beschreibt die [Bundesnetzagentur zur Kündigung](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Kuendigung/start.html). Du musst die teuren neuen Konditionen nicht bis zum Vertragsende erdulden. Wichtig ist, zügig zu handeln, denn die Frist für die Kündigung ist kurz.
 
 Prüfe zuerst, ob die Erhöhung formal korrekt ankam und ab wann sie gilt. Rechne dann deinen Abschlag mit dem neuen Arbeitspreis nach, damit du die echte Mehrbelastung kennst. Erst danach entscheidest du, ob ein Wechsel den Aufwand wirklich lohnt.
 
@@ -123,7 +123,7 @@ Bleibt der Marktpreis über deinem Altvertrag, ist Bleiben manchmal die klügere
 Bei FranksFinanzcheck prüfen wir Verträge mit dem 4K-Prüfpfad. Er funktioniert für den Gastarif genauso wie für jeden anderen Fixkosten-Posten:
 
 1. **Kosten sehen:** Hole die letzte Jahresrechnung hervor. Notiere Jahresverbrauch, Arbeitspreis, Grundpreis und den aktuellen Abschlag.
-2. **Konditionen rechnen:** Setze deine echten kWh in einen Vergleichsrechner ein. Achte auf Preisgarantie, Laufzeit und Boni statt auf den schönsten Monatspreis.
+2. **Konditionen rechnen:** Setze deine echten kWh in einen Vergleichsrechner ein. Achte auf [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/), Laufzeit und Boni statt auf den schönsten Monatspreis.
 3. **Kündigungsfenster sichern:** Notiere die [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) des Altvertrags und trage dir den spätesten Wechselzeitpunkt in den Kalender ein.
  **Kurs halten:** Lies monatlich den Zählerstand ab und vergleiche nach drei Monaten, ob der neue Abschlag zum Verbrauch passt; das ist ein Beispielwert.
 

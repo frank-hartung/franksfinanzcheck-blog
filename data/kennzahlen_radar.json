@@ -1,6 +1,47 @@
 {
-  "generated": "2026-11-24",
-  "count": 0,
+  "generated": "2026-12-01",
+  "count": 1,
   "kopplungs_warnungen": [],
-  "queue": []
+  "queue": [
+    {
+      "id": "ezb-einlagenzins",
+      "name": "EZB-Einlagenzins (Maßstab für Tagesgeld-Bestzinsen)",
+      "einheit": "% p.a.",
+      "ist_wert": null,
+      "stand": "2026-10-13",
+      "rhythmus_tage": 42,
+      "alter_tage": 49,
+      "ymyl": true,
+      "quelle": "Deutsche Bundesbank – Aktuelle Zinssätze",
+      "quelle_url": "https://www.bundesbank.de/de/statistiken/geld-und-kapitalmaerkte/aktuelle-zinssaetze",
+      "signale": [
+        {
+          "datei": "data/research/2026-10-26-internet-recherche.md",
+          "datum": "2026-10-26",
+          "begriffe": [
+            "EZB"
+          ]
+        }
+      ],
+      "artikel": [
+        {
+          "slug": "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich",
+          "titel": "Tagesgeld vergleichen: Was bleibt nach dem Aktionszins?",
+          "lastmod": "2026-11-19"
+        },
+        {
+          "slug": "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster",
+          "titel": "Notgroschen: Die Wahrheit über das finanzielle Polster",
+          "lastmod": "2026-11-04"
+        },
+        {
+          "slug": "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug",
+          "titel": "Finanzieller Puffer: Der Rechenweg in fünf Minuten",
+          "lastmod": "2026-10-13"
+        }
+      ],
+      "prioritaet": "P1",
+      "status": "AKTION (fällig + neues Brief-Signal)"
+    }
+  ]
 }

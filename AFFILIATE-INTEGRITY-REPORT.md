@@ -1,8 +1,8 @@
 # 🔗 AFFILIATE-INTEGRITY-REPORT (affiliate_integrity_gate.py)
 
-**Stand:** 2026-11-25 13:47:09 UTC · **Status:** 🟢 Alle Affiliate-Links intakt, registriert und im gebauten HTML bewiesen
+**Stand:** 2026-12-01 22:07:49 UTC · **Status:** 🟢 Alle Affiliate-Links intakt, registriert und im gebauten HTML bewiesen
 
-**Geprüfte Live-Artikel:** 92 · **Automatisch geheilt:** 0 (–) · **Struktur-Funde:** 0 · **Render-Funde:** 0 · **Registry-Routen:** 20 · **Begründete Ausnahmen:** 5
+**Geprüfte Live-Artikel:** 93 · **Automatisch geheilt:** 0 (–) · **Struktur-Funde:** 0 · **Render-Funde:** 0 · **Registry-Routen:** 20 · **Begründete Ausnahmen:** 5
 
 **Build:** public/ aktuell (kein Rebuild nötig)
 
@@ -104,6 +104,7 @@
 | 2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst | 3 → 3 ✅ | /go/allgemein/ |
 | 2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten | 3 → 3 ✅ | /go/gas/ |
 | 2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten | 2 → 3 ✅ | /go/strom/ |
+| 2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo | 3 → 3 ✅ | /go/strom/ |
 
 ## Hinweise (nicht blockierend)
 

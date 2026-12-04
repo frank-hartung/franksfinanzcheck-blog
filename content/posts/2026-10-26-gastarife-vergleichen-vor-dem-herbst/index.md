@@ -42,7 +42,7 @@ quellen:
     titel: "Heizung: 10 einfache Tipps zum Heizkosten sparen"
     url: "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"
     herausgeber: "Verbraucherzentrale"
-faktencheck: 2026-10-29
+faktencheck: 2026-11-29
 ---
 
 **Fachlich überarbeitet am 30.10.2026.** Die Angaben zu Lieferantenwechsel, Preisänderungen und sparsamem Heizen wurden für diesen Beitrag mit den Veröffentlichungen der Bundesnetzagentur und der Verbraucherzentrale abgeglichen. Abweichende Klauseln in deinem Vertrag bleiben davon unberührt.
@@ -127,7 +127,7 @@ Die Grundversorgung ist nicht grundsätzlich schlecht. Sie kann aber teurer sein
 
 Wenn dein Anbieter nicht mehr liefert, greift die Ersatzversorgung. Sie sichert die Belieferung, ist aber meist teurer. Ein schneller Wechsel verkürzt diese Phase.
 
-## Wenn der Anbieter nicht reagiert
+### Wenn der Anbieter nicht reagiert
 
 Die Behörde bietet ein Beschwerde- und Schlichtungsverfahren. Das hilft bei Streit über einen neuen Preis, eine Abrechnung oder einen Wechsel. Schreibe den Anbieter zuerst an und setze ihm eine Frist. Bleibt eine Antwort aus, kannst du dich an die Schlichtungsstelle wenden.
 

@@ -23,7 +23,8 @@
 # Rollen-Ketten: erster erreichbarer Provider gewinnt.
 # Die Reihenfolge ist Redundanz, keine Deko – dasselbe OpenAI-Modell
 # bei drei Hostern, danach ein fremdes Modellhaus als Gegenprobe:
-#   groq       → openai/gpt-oss-120b   (30/Min, 1.000/Tag)
+#   groq       → openai/gpt-oss-120b   (10/Min, 100/Tag je Modell ab
+#                14.12.2026; Automatik-Budget: scripts/ki_kontingent.py)
 #   nvidia     → openai/gpt-oss-120b   (ca. 40/Min)
 #   cloudflare → @cf/openai/gpt-oss-120b (10.000 Neuronen/Tag)
 #   gemini     → gemini-3-flash-preview (Google-Gratis-Tier)

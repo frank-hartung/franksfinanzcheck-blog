@@ -59,6 +59,10 @@ on:
       # tests/test_gsc_artefakte.py prüft genau diese Dateien; ohne diesen
       # Eintrag liefe der Test bei genau den Änderungen nicht, für die er da ist.
       - 'data/gsc/**'
+      # security.txt-Wache (01.12.2026): Der Fristenspiegel (faellig_am der
+      # Frist `security-txt-erneuerung`) muss dem Expires der Datei entsprechen.
+      # Eine reine Kalender-Änderung muss die Regressionstests auslösen.
+      - 'data/recht-fristen.yaml'
 
   push:
     branches: [main]
@@ -106,6 +110,10 @@ on:
       # tests/test_gsc_artefakte.py prüft genau diese Dateien; ohne diesen
       # Eintrag liefe der Test bei genau den Änderungen nicht, für die er da ist.
       - 'data/gsc/**'
+      # security.txt-Wache (01.12.2026): Der Fristenspiegel (faellig_am der
+      # Frist `security-txt-erneuerung`) muss dem Expires der Datei entsprechen.
+      # Eine reine Kalender-Änderung muss die Regressionstests auslösen.
+      - 'data/recht-fristen.yaml'
 
   workflow_dispatch: {}
 # Supersede obsolete PR revisions; manual dispatch runs remain unique.

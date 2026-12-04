@@ -37,12 +37,8 @@ quellen:
     url: "https://www.bdew.de/service/daten-und-grafiken/bdew-gaspreisanalyse/"
     herausgeber: "BDEW Bundesverband der Energie- und Wasserwirtschaft"
     datum: "2026-08-24"
-faktencheck: 2026-11-02
+faktencheck: 2026-12-02
 ---
-
-
-
-
 
 Auf der Gasrechnung stehen drei verschiedene Größen: der am Zähler gemessene Verbrauch, die abgerechneten Kilowattstunden und die bereits gezahlten Abschläge. Prüfe sie in dieser Reihenfolge.
 
@@ -205,14 +201,14 @@ Vergleiche mit deinem echten Jahresverbrauch. Achte auf:
 - Gesamtpreis mit und ohne Bonus,
 - Arbeitspreis und Grundpreis,
 - Laufzeit und [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/),
-- Umfang der Preisgarantie,
+- Umfang der [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/),
 - monatliche Zahlung statt Vorkasse.
 
 Die Verbraucherzentrale empfiehlt, Boni im ersten Vergleich zunächst auszublenden. Prüfe Portalangaben immer auch beim Anbieter.
 
 ## Was tun bei einer angekündigten Preiserhöhung?
 
-Lies das Schreiben ganz durch. Laut Bundesnetzagentur muss eine Preisänderung klar angekündigt und begründet sein. Meist darfst du zum Zeitpunkt der Änderung Sonderkündigen.
+Lies das Schreiben ganz durch. Laut Bundesnetzagentur muss eine Preisänderung klar angekündigt und begründet sein. Meist darfst du zum Zeitpunkt der Änderung Sonderkündigen – gesetzlich geregelt ist das Sonderkündigungsrecht bei Preiserhöhungen in § 41 Abs. 3 EnWG (Energiewirtschaftsgesetz).
 
 Kündige in diesem Fall selbst, und zwar rechtzeitig. Verlass dich nicht auf den neuen Anbieter, wenn die Frist knapp ist. Heb Schreiben und Kündigungsnachweis gut auf.
 
@@ -286,7 +282,7 @@ Der Versorger rechnet das Volumen mit Brennwert und Zustandszahl in Energie um. 
 Vergleiche ihn mit einem eigenen Foto. Bei deutlicher Abweichung solltest du dem Anbieter zeitnah den tatsächlichen Stand mitteilen und um Prüfung bitten.
 
 **Kann ich als Mieter den Gasanbieter wechseln?**
-Nur wenn du einen eigenen Gasliefervertrag hast. Bei einer Zentralheizung ohne eigenen Liefervertrag schließt in der Regel der Gebäudeeigentümer – also Vermieter oder Eigentümergemeinschaft – den Liefervertrag; du zahlst deinen Anteil über die [Heizkostenabrechnung](../../posts/2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn/).
+Nur wenn du einen eigenen Gasliefervertrag hast. Bei einer Zentralheizung ohne eigenen Liefervertrag schließt in der Regel der Gebäudeeigentümer – also Vermieter oder Eigentümergemeinschaft – den Liefervertrag; du zahlst deinen Anteil über die Heizkostenabrechnung.
 
 **Wie vermeide ich eine Nachzahlung?**
 Rechne erwartete Jahreskosten realistisch und passe den Abschlag an. Eine hohe Rate vermeidet aber keine hohen Kosten; sie verteilt sie nur anders.

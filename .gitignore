@@ -115,6 +115,11 @@ data/*.tmp-*
 # Rechnung noch einmal ein). Die gebauten Digeste bleiben Lauf-Artefakte: CI
 # schreibt nach /tmp, lokal nach public/ – beides schon ignoriert.
 
+# 01.12.2026: data/ki_kontingent/ ist BEWUSST versioniert (Groq-Tagesbudget
+# über Läufe hinweg, s. scripts/ki_kontingent.py) – nur die Schreib-Attrappen
+# der atomaren Sicherung bleiben flüchtig.
+data/ki_kontingent/*.tmp*
+
 # Social-Autopilot (12.09.2026): Cockpit ist ein Lauf-Artefakt (wie SOCIAL-STATUS.md),
 # Plan/Stand in data/social/ sind versioniert (Dedupe über Läufe hinweg!).
 /SOCIAL-AUTOPILOT-STATUS.md

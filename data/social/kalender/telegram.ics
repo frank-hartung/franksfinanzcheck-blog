@@ -6,63 +6,63 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Telegram (Kanal)
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:telegram:2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-s
- parst:nutzen:2026-11-28@franksfinanzcheck.de
-DTSTAMP:20261126T010150Z
-DTSTART:20261128T060000Z
-DTEND:20261128T061500Z
-SUMMARY:Telegram (Kanal): Secondhand-Kleidung kaufen: So prüfst du Sto
- ff\, Nähte (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-11-13-secondhand-kle
- idung-so-erkennst-du-qualitaet-sparst/
-URL:https://franksfinanzcheck.de/posts/2026-11-13-secondhand-kleidung-
- so-erkennst-du-qualitaet-sparst/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:telegram:2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wi
- ssen-musst:nutzen:2026-11-29@franksfinanzcheck.de
-DTSTAMP:20261126T010150Z
-DTSTART:20261129T060000Z
-DTEND:20261129T061500Z
-SUMMARY:Telegram (Kanal): Geschenkkarte: Was du beim Kauf und Aufladen
-  wissen musst (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-11-13-geschenkkarte-
- was-du-beim-kauf-und-aufladen-wissen-musst/
-URL:https://franksfinanzcheck.de/posts/2026-11-13-geschenkkarte-was-du
- -beim-kauf-und-aufladen-wissen-musst/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:telegram:2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-t
- asse-kaffee:nutzen:2026-12-05@franksfinanzcheck.de
-DTSTAMP:20261126T010150Z
+UID:telegram:2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-s
+ trom:nutzen:2026-12-05@franksfinanzcheck.de
+DTSTAMP:20261202T070257Z
 DTSTART:20261205T060000Z
 DTEND:20261205T061500Z
-SUMMARY:Telegram (Kanal): Kaffeemaschine: Was kostet eine Tasse wirkli
- ch? (nutzen)
+SUMMARY:Telegram (Kanal): Geschirrspüler voll beladen: Wasser und Stro
+ m sparen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-11-10-kaffeemaschine
- -stromverbrauch-was-kostet-die-tasse-kaffee/
-URL:https://franksfinanzcheck.de/posts/2026-11-10-kaffeemaschine-strom
- verbrauch-was-kostet-die-tasse-kaffee/
+ Artikel: https://franksfinanzcheck.de/posts/2026-11-13-geschirrspuele
+ r-voll-so-sparst-du-wasser-und-strom/
+URL:https://franksfinanzcheck.de/posts/2026-11-13-geschirrspueler-voll
+ -so-sparst-du-wasser-und-strom/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:telegram:2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern
- -in-der-wohnung:nutzen:2026-12-06@franksfinanzcheck.de
-DTSTAMP:20261126T010150Z
+UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-06@fra
+ nksfinanzcheck.de
+DTSTAMP:20261202T070257Z
 DTSTART:20261206T060000Z
 DTEND:20261206T061500Z
-SUMMARY:Telegram (Kanal): Mesh-WLAN nachrüsten: Wann lohnt sich die In
- vestition? (nutzen)
+SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
+ Internetvertrag (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-11-13-mesh-wlan-nach
- ruesten-schluss-mit-funkloechern-in-der-wohnung/
-URL:https://franksfinanzcheck.de/posts/2026-11-13-mesh-wlan-nachrueste
- n-schluss-mit-funkloechern-in-der-wohnung/
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbon
+ us-sichern/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
+ hern/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-f
+ ixkosten:nutzen:2026-12-12@franksfinanzcheck.de
+DTSTAMP:20261202T070257Z
+DTSTART:20261212T060000Z
+DTEND:20261212T061500Z
+SUMMARY:Telegram (Kanal): Mehrwegflaschen Pfand: Was kostet das Geträn
+ k ohne Pfand? (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-11-20-mehrwegflasche
+ n-pfand-so-optimierst-du-deine-fixkosten/
+URL:https://franksfinanzcheck.de/posts/2026-11-20-mehrwegflaschen-pfan
+ d-so-optimierst-du-deine-fixkosten/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
+ tzen:2026-12-13@franksfinanzcheck.de
+DTSTAMP:20261202T070257Z
+DTSTART:20261213T060000Z
+DTEND:20261213T061500Z
+SUMMARY:Telegram (Kanal): Geld abheben im Ausland: Wo die Gebühren wir
+ klich entstehen (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-i
+ m-ausland-gebuehren-vermeiden/
+URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
+ and-gebuehren-vermeiden/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR

@@ -152,7 +152,7 @@ Eine separate Meldung beim Netzbetreiber ist im Standardfall nicht mehr nötig. 
 
 Ein Balkonkraftwerk braucht wenig Pflege, aber nicht gar keine. Schau in regelmäßigen Abständen auf die Module. Schmutz, Vogelkot oder lose Kabel lassen sich früh erkennen und schnell beheben.
 
-Achte außerdem auf die Anzeige des Wechselrichters. Sie zeigt dir, ob die Anlage läuft und wie viel Strom sie gerade liefert. Eine dauerhaft leere Anzeige an einem sonnigen Tag ist ein Signal, dem du nachgehen solltest.
+Achte außerdem auf die Anzeige des Wechselrichters. Sie zeigt dir, ob die Anlage läuft und wie [viel Strom](../../posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/) sie gerade liefert. Eine dauerhaft leere Anzeige an einem sonnigen Tag ist ein Signal, dem du nachgehen solltest.
 
 Prüfe auch den Schatten im Jahresverlauf. Im Sommer steht die Sonne höher, im Winter tiefer. Ein Baum oder ein Nachbargebäude wirkt deshalb zu verschiedenen Jahreszeiten ganz unterschiedlich.
 
