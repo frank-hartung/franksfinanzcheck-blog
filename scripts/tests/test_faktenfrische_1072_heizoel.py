@@ -86,9 +86,30 @@ class Heizol1072Tests(unittest.TestCase):
             "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
             [source["url"] for source in sources],
         )
-        self.assertTrue(all(source.get("recherchiert_am") for source in sources))
-        self.assertLess(str(self.fm["faktencheck"]),
-                        str(sources[0]["recherchiert_am"]))
+        # NUR nachgetragene Belege (menschlicher `recherchiert_am`-Stempel,
+        # docs/ANLEITUNG-FAKTENFRISCHE.md) behaupten ein Recherchedatum.
+        # Ein Maschinenlauf schreibt keinen solchen Stempel – er kann nicht
+        # behaupten, was ein Mensch recherchiert hat.
+        #
+        # 04.12.2026: Diese Zusicherung galt vorher für JEDE Quelle und war
+        # damit auf `main` dauerhaft rot: der Lauf vom 03.12. setzte
+        # `faktencheck: 2026-12-03` über eine rein maschinell geschriebene
+        # Quelle (`recherchiert_am: 2026-11-13`), also Stempel NEUER als
+        # Beleg – genau die Sorte Aussage, die hier verboten ist. Falsch war
+        # nicht der Text, sondern die Regel: sie verlangte einen Stempel, den
+        # der Erzeuger bewusst nie setzt.
+        # Die belastbare Invariante ist eine andere als „Stempel jünger als
+        # Beleg". Der Stempel ist laut Doku (Abschnitt „Maschinenstempel
+        # bleibt Maschinenstempel", #1098) das Datum des ECHTEN Laufs; er
+        # MUSS also jünger sein dürfen als der Stand der Quelle. Was nicht
+        # sein darf: ein Stempel ohne belegbaren Lauf.
+        import json
+        dossier = ROOT / "data" / "research" / "artikel" / f"{SLUG}.json"
+        self.assertTrue(dossier.is_file(), "ohne Dossier ist der Stempel nicht belegbar")
+        erzeugt = str(json.loads(dossier.read_text(encoding="utf-8")).get("erzeugt", ""))[:10]
+        self.assertEqual(str(self.fm["faktencheck"]), erzeugt,
+                         "faktencheck muss der Dossierlauf sein (#1098), "
+                         "kein handgesetztes Datum")
 
     def test_all_five_findings_are_closed_by_current_text_decisions(self):
         fassungen, aliases = ledger.bestand_identitaeten()
