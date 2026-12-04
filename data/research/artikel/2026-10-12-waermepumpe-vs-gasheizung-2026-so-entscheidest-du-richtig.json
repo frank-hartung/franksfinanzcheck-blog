@@ -1,16 +1,16 @@
 {
   "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
   "titel": "Wärmepumpe vs. Gasheizung 2026: So entscheidest du richtig",
-  "erzeugt": "2026-12-03 04:18 UTC",
+  "erzeugt": "2026-12-04 05:32 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "saisonal",
-    "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
-    "alter_tage": 30,
+    "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 31,
     "intervall": 30,
     "frist": "2026-12-03",
-    "restlaufzeit": 0
+    "restlaufzeit": -1
   },
   "geo": {
     "punkte": 6,
@@ -106,9 +106,22 @@
       "zitierbar": false
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 %",
+      "stelle": "Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 %.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr an reinen Heizkosten",
+      "stelle": "Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr an reinen Heizkosten.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    }
+  ],
   "fehler": [],
   "fassung_sha256": "cbebbbcfc6191c94f1fb9a7af0499e3d415fbe71df8eb4db98030d4152772177",
   "text_sha256": "a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038",
-  "fachpruefung": "Fehler: gemini: HTTPError; groq: HTTPError; cloudflare/@cf/openai/gpt-oss-120b: ungültiges Antwortformat"
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
 }

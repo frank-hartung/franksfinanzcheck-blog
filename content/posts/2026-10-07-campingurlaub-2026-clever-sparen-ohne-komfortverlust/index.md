@@ -46,10 +46,9 @@ quellen:
     url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen/onlinereisebueros-so-vermeiden-sie-probleme-bei-der-urlaubsbuchung-11306"
     herausgeber: "Verbraucherzentrale"
     datum: "2026-07-23"
-faktencheck: 2026-11-03
+faktencheck: 2026-12-04
 kurzantwort: "Ein gutes Campingbudget erfasst mehr als den Stellplatz. Plane Anfahrt, mögliche Zusatzgebühren, Ausrüstung, Essen und einen Puffer getrennt. Vergleiche den Gesamtpreis mit deinen Bedürfnissen, nicht nur den Preis pro Nacht."
 ---
-
 
 Camping wirkt oft preiswert, solange du nur den Platz ansiehst. Zur Reise gehören aber auch Anfahrt, Essen, Ausrüstung und mögliche Gebühren vor Ort. Ein vollständiges Budget zeigt, was der Urlaub [wirklich kostet](../../posts/2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser/). Es hilft dir auch, Komfort zu wählen, der zu dir passt.
 

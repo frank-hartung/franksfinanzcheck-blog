@@ -1,11 +1,11 @@
 # Faktenfrische: Campingurlaub planen: Budget für Platz und Fahrt
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-03 04:15 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-04 05:30 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust/index.md`
 - **Themenwelt:** mietwagen
-- **Fälligkeit:** 30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
+- **Fälligkeit:** 31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Campingurlaub planen, Campingurlaub, Campingplatz, Reisebudget, Campingkosten, Ausrüstung, Mietwagen, Kaution, Selbstbeteiligung, Reise, planen, Budget
 - **Kanäle:** rss:Verbraucherzentrale – Reise, web:verbraucherzentrale.de
@@ -59,9 +59,12 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: gemini: HTTPError; groq: HTTPError; cloudflare: TimeoutError
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **praezision** – Ein günstiger Stellplatz kann mehr Fahrten oder zusätzliche Anschaffungen nötig machen. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **praezision** – Ein teurerer Platz kann sich lohnen, wenn er wichtige Leistungen schon enthält. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Ein einfacher Plan senkt die Zahl der spontanen Einkäufe. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
 
 ## Offene GEO-Punkte
 
