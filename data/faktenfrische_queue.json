@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-04 08:26 UTC",
+  "erzeugt": "2026-12-04 15:18 UTC",
   "uebersicht": {
-    "gesamt": 161,
+    "gesamt": 162,
     "ratgeber": 6,
     "faellig": 10,
     "vorlauf": 0,
@@ -10,8 +10,8 @@
     "budget": 11,
     "budget_quelle": "Sockel (Erstellungstakt (--neu))",
     "geo_schnitt": 91,
-    "befunde": 397,
-    "befunde_im_lauf": 4,
+    "befunde": 402,
+    "befunde_im_lauf": 5,
     "fachbefunde": [
       {
         "id": "1b7c9b9cac0290f71242",
@@ -4021,6 +4021,61 @@
       },
       {
         "typ": "luecke",
+        "text": "Preisangabe für einen 200 Mbit/s Glasfaser‑Tarif fehlt völlig belegt.",
+        "stelle": "Ein Glasfaser‑Tarif mit 200 Mbit/s kostet 45 € pro Monat.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+        "id": "0e1b670348b404925113",
+        "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
+        "fassung_sha256": "a281238504a4641ede296de2b1d0e077f6ea95626b9ec250fd2e885da31ba92f",
+        "text_sha256": "47080d97ffedabec3341ca702982d5971b6a36e5632705963970ae12437b2416",
+        "zuletzt_gesehen": "2026-12-04 15:18 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Behauptung einer einheitlichen dreimonatigen Kündigungsfrist ist unbelegt.",
+        "stelle": "Viele Anbieter verlangen eine Frist von drei Monaten zum Ende der Mindestlaufzeit.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+        "id": "0edc99f17c6d411832fa",
+        "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
+        "fassung_sha256": "a281238504a4641ede296de2b1d0e077f6ea95626b9ec250fd2e885da31ba92f",
+        "text_sha256": "47080d97ffedabec3341ca702982d5971b6a36e5632705963970ae12437b2416",
+        "zuletzt_gesehen": "2026-12-04 15:18 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle für die angegebenen typischen Geschwindigkeiten und Latenzwerte von DSL, Kabel‑Internet und Glasfaser.",
+        "stelle": "Glasfaser | bis zu 1 Gbit/s | 5‑10",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+        "id": "5a704fa136f9d6a41e20",
+        "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
+        "fassung_sha256": "a281238504a4641ede296de2b1d0e077f6ea95626b9ec250fd2e885da31ba92f",
+        "text_sha256": "47080d97ffedabec3341ca702982d5971b6a36e5632705963970ae12437b2416",
+        "zuletzt_gesehen": "2026-12-04 15:18 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Angabe zu den Installationskosten ist vage und nicht durch Quelle belegt, obwohl ein Heise‑Artikel konkrete Probleme beschreibt.",
+        "stelle": "Hausverkabelung kann mehrere hundert Euro kosten",
+        "beleg": "https://www.heise.de/news/Vorsicht-Kunde-Wenn-die-Glasfaser-nicht-im-Haus-ankommt-11548624.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "id": "5fdf5b4e053aac8fe179",
+        "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
+        "fassung_sha256": "a281238504a4641ede296de2b1d0e077f6ea95626b9ec250fd2e885da31ba92f",
+        "text_sha256": "47080d97ffedabec3341ca702982d5971b6a36e5632705963970ae12437b2416",
+        "zuletzt_gesehen": "2026-12-04 15:18 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Aussage über kommunale und bundesweite Förderprogramme fehlt jede Quellenangabe.",
+        "stelle": "Einige Kommunen und Bundesprogramme unterstützen den Ausbau mit Zuschüssen.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+        "id": "c8ef85c6f43f6faff434",
+        "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
+        "fassung_sha256": "a281238504a4641ede296de2b1d0e077f6ea95626b9ec250fd2e885da31ba92f",
+        "text_sha256": "47080d97ffedabec3341ca702982d5971b6a36e5632705963970ae12437b2416",
+        "zuletzt_gesehen": "2026-12-04 15:18 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr. Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst … Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 900 € … Der Unterschied von 100 € entspricht einer Einsparung von rund 5 % – das ist ein typischer Effekt, den du mit rechtzeitigem Timing erzielen kannst.",
         "stelle": "Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr. Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst, kostet das 1 800 €. Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 ",
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
@@ -4182,12 +4237,12 @@
     "geo_luecken": {
       "Konkrete Zahlen/Euro-Beträge im Text (Zitierbarkeit)": 13,
       "Mindestens eine Tabelle (extrahierbare Struktur)": 20,
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 32,
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 12,
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 33,
+      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 13,
       "Sichtbares Prüfdatum (`faktencheck:`)": 10,
       "FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)": 3
     },
-    "deckung_prozent": 284.5,
+    "deckung_prozent": 283.7,
     "bedarf_je_woche": 27.1,
     "abbau_tage": 0,
     "nachhol_frist_tage": 7,
@@ -8618,6 +8673,61 @@
     },
     {
       "typ": "luecke",
+      "text": "Preisangabe für einen 200 Mbit/s Glasfaser‑Tarif fehlt völlig belegt.",
+      "stelle": "Ein Glasfaser‑Tarif mit 200 Mbit/s kostet 45 € pro Monat.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "id": "0e1b670348b404925113",
+      "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
+      "fassung_sha256": "a281238504a4641ede296de2b1d0e077f6ea95626b9ec250fd2e885da31ba92f",
+      "text_sha256": "47080d97ffedabec3341ca702982d5971b6a36e5632705963970ae12437b2416",
+      "zuletzt_gesehen": "2026-12-04 15:18 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Behauptung einer einheitlichen dreimonatigen Kündigungsfrist ist unbelegt.",
+      "stelle": "Viele Anbieter verlangen eine Frist von drei Monaten zum Ende der Mindestlaufzeit.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "id": "0edc99f17c6d411832fa",
+      "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
+      "fassung_sha256": "a281238504a4641ede296de2b1d0e077f6ea95626b9ec250fd2e885da31ba92f",
+      "text_sha256": "47080d97ffedabec3341ca702982d5971b6a36e5632705963970ae12437b2416",
+      "zuletzt_gesehen": "2026-12-04 15:18 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die angegebenen typischen Geschwindigkeiten und Latenzwerte von DSL, Kabel‑Internet und Glasfaser.",
+      "stelle": "Glasfaser | bis zu 1 Gbit/s | 5‑10",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "id": "5a704fa136f9d6a41e20",
+      "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
+      "fassung_sha256": "a281238504a4641ede296de2b1d0e077f6ea95626b9ec250fd2e885da31ba92f",
+      "text_sha256": "47080d97ffedabec3341ca702982d5971b6a36e5632705963970ae12437b2416",
+      "zuletzt_gesehen": "2026-12-04 15:18 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Angabe zu den Installationskosten ist vage und nicht durch Quelle belegt, obwohl ein Heise‑Artikel konkrete Probleme beschreibt.",
+      "stelle": "Hausverkabelung kann mehrere hundert Euro kosten",
+      "beleg": "https://www.heise.de/news/Vorsicht-Kunde-Wenn-die-Glasfaser-nicht-im-Haus-ankommt-11548624.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "id": "5fdf5b4e053aac8fe179",
+      "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
+      "fassung_sha256": "a281238504a4641ede296de2b1d0e077f6ea95626b9ec250fd2e885da31ba92f",
+      "text_sha256": "47080d97ffedabec3341ca702982d5971b6a36e5632705963970ae12437b2416",
+      "zuletzt_gesehen": "2026-12-04 15:18 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Aussage über kommunale und bundesweite Förderprogramme fehlt jede Quellenangabe.",
+      "stelle": "Einige Kommunen und Bundesprogramme unterstützen den Ausbau mit Zuschüssen.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "id": "c8ef85c6f43f6faff434",
+      "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
+      "fassung_sha256": "a281238504a4641ede296de2b1d0e077f6ea95626b9ec250fd2e885da31ba92f",
+      "text_sha256": "47080d97ffedabec3341ca702982d5971b6a36e5632705963970ae12437b2416",
+      "zuletzt_gesehen": "2026-12-04 15:18 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr. Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst … Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 900 € … Der Unterschied von 100 € entspricht einer Einsparung von rund 5 % – das ist ein typischer Effekt, den du mit rechtzeitigem Timing erzielen kannst.",
       "stelle": "Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr. Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst, kostet das 1 800 €. Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 ",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
@@ -8825,7 +8935,7 @@
     "stichtag": "2026-12-04",
     "basis": "2026-12-04",
     "projiziert": false,
-    "artikel": 161,
+    "artikel": 162,
     "faellig": 10,
     "ueberfaellig": 0,
     "ueberfaellig_max_tage": 0,
@@ -8837,9 +8947,9 @@
     "budget": 11,
     "laeufe_je_tag": 1.0,
     "kapazitaet_je_tag": 11.0,
-    "bedarf_je_tag": 3.867,
+    "bedarf_je_tag": 3.878,
     "bedarf_je_woche": 27.1,
-    "deckung_prozent": 284.5,
+    "deckung_prozent": 283.7,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -8849,7 +8959,7 @@
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
     "verletzungen": [],
-    "offen_im_horizont": 161,
+    "offen_im_horizont": 162,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
@@ -9024,43 +9134,49 @@
       ]
     },
     {
-      "slug": "2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt",
-      "titel": "Heizöl kaufen: Wann ist der beste Zeitpunkt?",
-      "fassung_sha256": "5af30ee1145803de9d2940cc9001c2f888ba1760bf479e010446be0676baadaf",
-      "text_sha256": "cd77de2747c977922c2b18f061cb6cf1806c7db12d80b63dc5c7cf4b4650a33c",
+      "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
+      "titel": "Glasfaserausbau: Wann lohnt sich der Anschluss?",
+      "fassung_sha256": "a281238504a4641ede296de2b1d0e077f6ea95626b9ec250fd2e885da31ba92f",
+      "text_sha256": "47080d97ffedabec3341ca702982d5971b6a36e5632705963970ae12437b2416",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 6,
-      "quellen": 1,
+      "treffer": 4,
+      "quellen": 2,
       "befunde": [
         {
-          "typ": "praezision",
-          "text": "Im Winter erreichen die Preise dann oft ihren Höhepunkt, weil die Lagerbestände schrumpfen und die Lieferketten stärker belastet werden.",
-          "stelle": "Im Winter erreichen die Preise dann oft ihren Höhepunkt, weil die Lagerbestände schrumpfen und die Lieferketten stärker belastet werden.",
-          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+          "typ": "luecke",
+          "text": "Keine Quelle für die angegebenen typischen Geschwindigkeiten und Latenzwerte von DSL, Kabel‑Internet und Glasfaser.",
+          "stelle": "Glasfaser | bis zu 1 Gbit/s | 5‑10",
+          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
         },
         {
           "typ": "luecke",
-          "text": "Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr. Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst … Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 900 € … Der Unterschied von 100 € entspricht einer Einsparung von rund 5 % – das ist ein typischer Effekt, den du mit rechtzeitigem Timing erzielen kannst.",
-          "stelle": "Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr. Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst, kostet das 1 800 €. Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 ",
-          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-        },
-        {
-          "typ": "praezision",
-          "text": "Im Frühjahr, insbesondere von Februar bis April, liegt die Nachfrage niedrig und die Preise tendieren nach unten.",
-          "stelle": "Im Frühjahr, insbesondere von Februar bis April, liegt die Nachfrage niedrig und die Preise tendieren nach unten.",
-          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+          "text": "Preisangabe für einen 200 Mbit/s Glasfaser‑Tarif fehlt völlig belegt.",
+          "stelle": "Ein Glasfaser‑Tarif mit 200 Mbit/s kostet 45 € pro Monat.",
+          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
         },
         {
           "typ": "luecke",
-          "text": "Preisgarantien gibt es, aber sie sind meist an Mindestabnahmemengen und längere Laufzeiten gebunden. Prüfe die Bedingungen genau.",
-          "stelle": "Preisgarantien gibt es, aber sie sind meist an Mindestabnahmemengen und längere Laufzeiten gebunden. Prüfe die Bedingungen genau.",
-          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+          "text": "Behauptung einer einheitlichen dreimonatigen Kündigungsfrist ist unbelegt.",
+          "stelle": "Viele Anbieter verlangen eine Frist von drei Monaten zum Ende der Mindestlaufzeit.",
+          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+        },
+        {
+          "typ": "praezision",
+          "text": "Angabe zu den Installationskosten ist vage und nicht durch Quelle belegt, obwohl ein Heise‑Artikel konkrete Probleme beschreibt.",
+          "stelle": "Hausverkabelung kann mehrere hundert Euro kosten",
+          "beleg": "https://www.heise.de/news/Vorsicht-Kunde-Wenn-die-Glasfaser-nicht-im-Haus-ankommt-11548624.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        },
+        {
+          "typ": "luecke",
+          "text": "Aussage über kommunale und bundesweite Förderprogramme fehlt jede Quellenangabe.",
+          "stelle": "Einige Kommunen und Bundesprogramme unterstützen den Ausbau mit Zuschüssen.",
+          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
         }
       ],
       "geo": 50,
       "fehler": [],
-      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen",
+      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)",
       "aenderungen": [
         "faktencheck: 2026-12-04"
       ]
