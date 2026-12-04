@@ -1813,6 +1813,19 @@ history:
     #Tagesgeld #Zinsen #Notgroschen #GeldSicherAnlegen'
   ref: '117726742125436525'
   ai: true
+- posted_at: '2026-12-04T17:04:08.924413+01:00'
+  channel: mastodon
+  slug: 2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler
+  title: 'Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick'
+  angle: zahl
+  url: https://mastodon.social/@FranksFinanzcheck/117728886999660565
+  ok: true
+  text: 'Spare monatlich 20 % deines Nettoeinkommens – setze automatische Überweisungen
+    ein. 💡 Nutze die 30‑Tage‑Regel, bevor du größere Anschaffungen tätigst, um Impulskäufe
+    zu vermeiden. https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+    #Frugalismus #Geldsparen #HaushaltsbuchFuehren #Sparmethoden'
+  ref: '117728886999660565'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -1838,4 +1851,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-04T07:58:45.531375+01:00'
+updated_at: '2026-12-04T17:04:13.569050+01:00'
