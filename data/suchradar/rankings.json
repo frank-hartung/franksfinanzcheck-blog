@@ -1,18 +1,8 @@
 {
- "stand": "2026-12-03T07:48:36.112244+02:00",
+ "stand": "2026-12-04T08:31:12.784373+02:00",
  "rankings": [
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "DSL Wechsel",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -48,7 +38,7 @@
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "wikipedia",
+   "quelle": "searxng",
    "sichtbar": false
   },
   {
@@ -162,13 +152,23 @@
    "sichtbar": false
   },
   {
-   "anfrage": "Fixkosten senken",
+   "anfrage": "Energieausweis",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
    "titel": "",
    "url": "",
    "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Fixkosten senken",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "searxng",
    "sichtbar": false
   },
   {
