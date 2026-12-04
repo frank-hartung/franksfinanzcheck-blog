@@ -44,6 +44,7 @@ faktencheck: 2026-12-02
 ---
 
 
+
 Du willst sicher heizen? Eine [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) kann helfen, deine Gaskosten besser zu planen.
 
 Sie ist aber keine Flatrate fürs Heizen. Sie hält nur bestimmte Teile des Preises fest. Verbrauchst du mehr oder steigen nicht geschützte Preisbestandteile, kann die Rechnung trotzdem höher werden.
