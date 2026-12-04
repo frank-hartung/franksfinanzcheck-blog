@@ -25,10 +25,8 @@
         "GHSA-g3hv-75wg-m249",
         "GHSA-hqmv-qgp3-jx75"
       ],
-      "seit": "2026-12-01",
-      "grund": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)"
       "seit": "2026-11-10",
-      "grund": "minimatch has potential denial of service via globparts amplification"
+      "grund": "minimatch: globparts amplification (GHSA-g3hv-75wg-m249) und Quadratic compile time fuer lange Wildcards (GHSA-hqmv-qgp3-jx75, regression in 11.0.0 `mergeRows`)"
     },
     "npm:ws": {
       "ab": "8.23.0",
@@ -36,7 +34,6 @@
         "GHSA-37g9-w4hg-h9qr"
       ],
       "seit": "2026-12-01",
-      "seit": "2026-12-02",
       "grund": "ws: Memory exhaustion DoS via unbounded automatic pong responses"
     }
   },

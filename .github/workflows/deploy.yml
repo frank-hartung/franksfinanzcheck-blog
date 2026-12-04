@@ -887,7 +887,7 @@ jobs:
         run: |
           set +e
           # 02.12.2026: NICHT in den Root schreiben. `indexhygiene.log` lag dort
-          # und wurde vom späteren „Gate-Heilungen committen" (`git add -A`) in
+          # und wurde vom späteren Gate-Heilungs-Commit (`git add -A`) in
           # denselben Commit gezogen – zusammen mit `hugo-build.log` war das die
           # Quelle der Dauer-Konflikte „modify/delete" auf jedem Bot-Commit.
           # Lauf-Protokolle gehören nach /tmp (so macht es der Hugo-Build in
