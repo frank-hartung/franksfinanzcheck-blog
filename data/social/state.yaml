@@ -1800,6 +1800,19 @@ history:
     #Gaspreis #Preisgarantie #Gasrechnung #Heizkosten'
   ref: '117721597964384260'
   ai: true
+- posted_at: '2026-12-04T07:58:37.541815+01:00'
+  channel: mastodon
+  slug: 2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich
+  title: 'Tagesgeld vergleichen: Was bleibt nach dem Aktionszins?'
+  angle: zahl
+  url: https://mastodon.social/@FranksFinanzcheck/117726742125436525
+  ok: true
+  text: 'Mehr Rendite aus deinem Tagesgeld – so siehst du, was nach dem Aktionszins
+    bleibt. 💶 Vergleiche die Zinsen für deinen Anlagebetrag und deine Anlagedauer.
+    https://franksfinanzcheck.de/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+    #Tagesgeld #Zinsen #Notgroschen #GeldSicherAnlegen'
+  ref: '117726742125436525'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -1825,4 +1838,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-03T10:10:31.647912+01:00'
+updated_at: '2026-12-04T07:58:45.531375+01:00'
