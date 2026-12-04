@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 04.12.2026 17:04 (Europe/Berlin)  
+> Automatisch aktualisiert: 05.12.2026 00:58 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -29,13 +29,13 @@
 ### Mo, 14. Dezember 2026
 - **07:30** ⏳ DNS-Hack testen: Antwortzeit statt gefühltem Tempo — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt/
-- **11:30** ⏳ Sparen im Herbst: Spartipps für die goldene Jahreszeit — _nutzen_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/
+- **11:30** ⏳ Finanzielle Freiheit: Wie du eine Sparroutine aufbaust — _zahl_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/
 ### Mi, 16. Dezember 2026
 - **07:30** ⏳ DSL-Tarif für dein Zuhause: Das passende Angebot finden — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/
-- **11:30** ⏳ Finanzielle Freiheit: Wie du eine Sparroutine aufbaust — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/
+- **11:30** ⏳ Sparen im Herbst: Spartipps für die goldene Jahreszeit — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/
 ### Fr, 18. Dezember 2026
 - **07:30** ⏳ Heizkosten senken: Raumtemperatur, Lüften, Heizkörper — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/
