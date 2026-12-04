@@ -1,6 +1,6 @@
 # Release-Bestand – Selbstheilung
 
-**Stand:** 2026-12-03T04:51:28Z · **Status:** nichts-zu-heilen
+**Stand:** 2026-12-04T05:52:30Z · **Status:** nichts-zu-heilen
 
 Die Scorecard misst; dieser Lauf heilt nur die sichere, deterministische Teilmenge.
 Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird vollständig zurückgerollt.
@@ -52,8 +52,8 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
-- `2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
-- `2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust` (F1-faktenfrische, F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
+- `2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit` (F4-fachbefund, T6-textverstaendnis): menschlicher Prüfstand: F4-fachbefund
+- `2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
@@ -62,11 +62,12 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
-- `2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig` (F1-faktenfrische, F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
+- `2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
+- `2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
