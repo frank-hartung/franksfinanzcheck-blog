@@ -9,6 +9,13 @@
 # ============================================================
 version: 1
 vorschlaege:
+- titel: Strompreis steigt auf Rekordhoch
+  url: https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html
+  quelle: Tagesschau Wirtschaft (RSS)
+  erfasst: '2026-12-04T06:52:05'
+  brief: ''
+  status: offen
+  notiz: RSS-Trigger des Schaltwerks – Quellenprüfung erforderlich.
 - titel: Inflation im Euroraum fällt auf 3,7 Prozent
   url: https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html
   quelle: Tagesschau Wirtschaft (RSS)
@@ -478,4 +485,4 @@ vorschlaege:
   brief: 2026-09-28-internet-recherche.json
   status: offen
   notiz: Automatisch erfasst aus 2026-09-28-internet-recherche.json – Quellenprüfung erforderlich.
-zuletzt_ergaenzt: '2026-12-02T05:56:51'
+zuletzt_ergaenzt: '2026-12-04T06:52:05'
