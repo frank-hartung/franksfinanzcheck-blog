@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-04 05:33 UTC",
+  "erzeugt": "2026-12-04 08:26 UTC",
   "uebersicht": {
-    "gesamt": 160,
+    "gesamt": 161,
     "ratgeber": 6,
-    "faellig": 11,
-    "vorlauf": 29,
-    "bearbeitet": 11,
+    "faellig": 10,
+    "vorlauf": 0,
+    "bearbeitet": 10,
     "budget": 11,
-    "budget_quelle": "Auto-Skalierung (Deckungsrechnung)",
+    "budget_quelle": "Sockel (Erstellungstakt (--neu))",
     "geo_schnitt": 91,
-    "befunde": 393,
-    "befunde_im_lauf": 6,
+    "befunde": 397,
+    "befunde_im_lauf": 4,
     "fachbefunde": [
       {
         "id": "1b7c9b9cac0290f71242",
@@ -4021,6 +4021,50 @@
       },
       {
         "typ": "luecke",
+        "text": "Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr. Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst … Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 900 € … Der Unterschied von 100 € entspricht einer Einsparung von rund 5 % – das ist ein typischer Effekt, den du mit rechtzeitigem Timing erzielen kannst.",
+        "stelle": "Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr. Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst, kostet das 1 800 €. Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 ",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "5c95367f5bb520bfc89c",
+        "slug": "2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt",
+        "fassung_sha256": "5af30ee1145803de9d2940cc9001c2f888ba1760bf479e010446be0676baadaf",
+        "text_sha256": "cd77de2747c977922c2b18f061cb6cf1806c7db12d80b63dc5c7cf4b4650a33c",
+        "zuletzt_gesehen": "2026-12-04 08:26 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Im Frühjahr, insbesondere von Februar bis April, liegt die Nachfrage niedrig und die Preise tendieren nach unten.",
+        "stelle": "Im Frühjahr, insbesondere von Februar bis April, liegt die Nachfrage niedrig und die Preise tendieren nach unten.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "680396ffc35a0c70e041",
+        "slug": "2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt",
+        "fassung_sha256": "5af30ee1145803de9d2940cc9001c2f888ba1760bf479e010446be0676baadaf",
+        "text_sha256": "cd77de2747c977922c2b18f061cb6cf1806c7db12d80b63dc5c7cf4b4650a33c",
+        "zuletzt_gesehen": "2026-12-04 08:26 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Preisgarantien gibt es, aber sie sind meist an Mindestabnahmemengen und längere Laufzeiten gebunden. Prüfe die Bedingungen genau.",
+        "stelle": "Preisgarantien gibt es, aber sie sind meist an Mindestabnahmemengen und längere Laufzeiten gebunden. Prüfe die Bedingungen genau.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "832f0f87da0ffe164d63",
+        "slug": "2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt",
+        "fassung_sha256": "5af30ee1145803de9d2940cc9001c2f888ba1760bf479e010446be0676baadaf",
+        "text_sha256": "cd77de2747c977922c2b18f061cb6cf1806c7db12d80b63dc5c7cf4b4650a33c",
+        "zuletzt_gesehen": "2026-12-04 08:26 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Im Winter erreichen die Preise dann oft ihren Höhepunkt, weil die Lagerbestände schrumpfen und die Lieferketten stärker belastet werden.",
+        "stelle": "Im Winter erreichen die Preise dann oft ihren Höhepunkt, weil die Lagerbestände schrumpfen und die Lieferketten stärker belastet werden.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "88aeb64c8cadbd038e4e",
+        "slug": "2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt",
+        "fassung_sha256": "5af30ee1145803de9d2940cc9001c2f888ba1760bf479e010446be0676baadaf",
+        "text_sha256": "cd77de2747c977922c2b18f061cb6cf1806c7db12d80b63dc5c7cf4b4650a33c",
+        "zuletzt_gesehen": "2026-12-04 08:26 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Die im 'Zins-Marktradar Q4 2026' genannten Benchmark-Daten für Tagesgeld (3,10–3,45 %) und Dispozinsen (11,5–13,8 %) werden der Bundesbank und BaFin zugeschrieben, sind jedoch in den Recherche-Fundstellen nicht belegt.",
         "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
         "id": "760cdea8544be9d1c7c0",
@@ -4138,13 +4182,13 @@
     "geo_luecken": {
       "Konkrete Zahlen/Euro-Beträge im Text (Zitierbarkeit)": 13,
       "Mindestens eine Tabelle (extrahierbare Struktur)": 20,
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 31,
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 11,
-      "Sichtbares Prüfdatum (`faktencheck:`)": 9,
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 32,
+      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 12,
+      "Sichtbares Prüfdatum (`faktencheck:`)": 10,
       "FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)": 3
     },
-    "deckung_prozent": 287.0,
-    "bedarf_je_woche": 26.8,
+    "deckung_prozent": 284.5,
+    "bedarf_je_woche": 27.1,
     "abbau_tage": 0,
     "nachhol_frist_tage": 7,
     "abbrueche": 0
@@ -8574,6 +8618,50 @@
     },
     {
       "typ": "luecke",
+      "text": "Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr. Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst … Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 900 € … Der Unterschied von 100 € entspricht einer Einsparung von rund 5 % – das ist ein typischer Effekt, den du mit rechtzeitigem Timing erzielen kannst.",
+      "stelle": "Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr. Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst, kostet das 1 800 €. Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 ",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "id": "5c95367f5bb520bfc89c",
+      "slug": "2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt",
+      "fassung_sha256": "5af30ee1145803de9d2940cc9001c2f888ba1760bf479e010446be0676baadaf",
+      "text_sha256": "cd77de2747c977922c2b18f061cb6cf1806c7db12d80b63dc5c7cf4b4650a33c",
+      "zuletzt_gesehen": "2026-12-04 08:26 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Im Frühjahr, insbesondere von Februar bis April, liegt die Nachfrage niedrig und die Preise tendieren nach unten.",
+      "stelle": "Im Frühjahr, insbesondere von Februar bis April, liegt die Nachfrage niedrig und die Preise tendieren nach unten.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "id": "680396ffc35a0c70e041",
+      "slug": "2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt",
+      "fassung_sha256": "5af30ee1145803de9d2940cc9001c2f888ba1760bf479e010446be0676baadaf",
+      "text_sha256": "cd77de2747c977922c2b18f061cb6cf1806c7db12d80b63dc5c7cf4b4650a33c",
+      "zuletzt_gesehen": "2026-12-04 08:26 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Preisgarantien gibt es, aber sie sind meist an Mindestabnahmemengen und längere Laufzeiten gebunden. Prüfe die Bedingungen genau.",
+      "stelle": "Preisgarantien gibt es, aber sie sind meist an Mindestabnahmemengen und längere Laufzeiten gebunden. Prüfe die Bedingungen genau.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "id": "832f0f87da0ffe164d63",
+      "slug": "2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt",
+      "fassung_sha256": "5af30ee1145803de9d2940cc9001c2f888ba1760bf479e010446be0676baadaf",
+      "text_sha256": "cd77de2747c977922c2b18f061cb6cf1806c7db12d80b63dc5c7cf4b4650a33c",
+      "zuletzt_gesehen": "2026-12-04 08:26 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Im Winter erreichen die Preise dann oft ihren Höhepunkt, weil die Lagerbestände schrumpfen und die Lieferketten stärker belastet werden.",
+      "stelle": "Im Winter erreichen die Preise dann oft ihren Höhepunkt, weil die Lagerbestände schrumpfen und die Lieferketten stärker belastet werden.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "id": "88aeb64c8cadbd038e4e",
+      "slug": "2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt",
+      "fassung_sha256": "5af30ee1145803de9d2940cc9001c2f888ba1760bf479e010446be0676baadaf",
+      "text_sha256": "cd77de2747c977922c2b18f061cb6cf1806c7db12d80b63dc5c7cf4b4650a33c",
+      "zuletzt_gesehen": "2026-12-04 08:26 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Die im 'Zins-Marktradar Q4 2026' genannten Benchmark-Daten für Tagesgeld (3,10–3,45 %) und Dispozinsen (11,5–13,8 %) werden der Bundesbank und BaFin zugeschrieben, sind jedoch in den Recherche-Fundstellen nicht belegt.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
       "id": "760cdea8544be9d1c7c0",
@@ -8737,10 +8825,10 @@
     "stichtag": "2026-12-04",
     "basis": "2026-12-04",
     "projiziert": false,
-    "artikel": 160,
-    "faellig": 11,
-    "ueberfaellig": 2,
-    "ueberfaellig_max_tage": 1,
+    "artikel": 161,
+    "faellig": 10,
+    "ueberfaellig": 0,
+    "ueberfaellig_max_tage": 0,
     "naechste_frist": {
       "slug": "2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen",
       "frist": "2026-12-05",
@@ -8749,38 +8837,19 @@
     "budget": 11,
     "laeufe_je_tag": 1.0,
     "kapazitaet_je_tag": 11.0,
-    "bedarf_je_tag": 3.833,
-    "bedarf_je_woche": 26.8,
-    "deckung_prozent": 287.0,
+    "bedarf_je_tag": 3.867,
+    "bedarf_je_woche": 27.1,
+    "deckung_prozent": 284.5,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 2,
+    "verletzungen_alt": 0,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
-    "verletzungen": [
-      {
-        "slug": "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
-        "titel": "Campingurlaub planen: Budget für Platz und Fahrt",
-        "frist": "2026-12-03",
-        "tag": "2026-12-04",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
-        "titel": "Wärmepumpe vs. Gasheizung 2026: So entscheidest du richtig",
-        "frist": "2026-12-03",
-        "tag": "2026-12-04",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      }
-    ],
-    "offen_im_horizont": 160,
+    "verletzungen": [],
+    "offen_im_horizont": 161,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
@@ -8793,654 +8862,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 2
+      "rueckstand_verletzungen": 0
     }
   },
   "abbrueche": [],
-  "arbeitsvorrat": [
-    {
-      "slug": "2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen",
-      "titel": "Günstigen Mietwagen für den Urlaub buchen",
-      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-05",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "strom-sparen",
-      "titel": "Strom & Gas sparen: Ratgeber für niedrige Energiekosten",
-      "grund": "frisch geprüft vor 27 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-07",
-      "geo": 50,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
-      "titel": "Warmwasser sparen: Was kostet dich eine Dusche?",
-      "grund": "frisch geprüft vor 27 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-07",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-11-06-guenstige-fluege-fuer-den-spaetsommer-finden",
-      "titel": "Günstige Flüge für den Spätsommer finden",
-      "grund": "frisch geprüft vor 27 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-07",
-      "geo": 83,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
-      "titel": "Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-09",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-11-22-strompreis-2026-herbst-check-fuer-deine-stromkosten",
-      "titel": "Strompreis 2026: Herbst-Check für deine Stromkosten",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-09",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
-      "titel": "Last Minute Urlaub: So findest du echte Reiseschnäppchen",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-11",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
-      "titel": "Heizperiode vorbereiten im Spätsommer",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-11",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
-      "titel": "Strategisch sparen: So kannst du deine Reisekasse füllen",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-11",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht",
-      "titel": "Frugalismus mit Familie: Gemeinsam über Ausgaben entscheiden",
-      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-11",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-10-19-urlaubskasse-clever-aufbessern",
-      "titel": "Urlaubskasse clever aufbessern",
-      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-12",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
-      "titel": "Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-12",
-      "geo": 83,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
-      "titel": "Energieausweis: Was er für deine Fixkosten bedeutet",
-      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-13",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
-      "titel": "Energie sparen: Welche kleinen Änderungen sich im Alltag",
-      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-13",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
-      "titel": "Stromanbieter wechseln: Tarife prüfen und Kosten senken",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-13",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
-      "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
-      "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
-      "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
-      "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
-      "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
-      "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
-      "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
-      "titel": "Internet-Flats vergleichen: Was kostet der Anschluss",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
-      "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
-      "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 83,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
-      "titel": "Kostenloses Girokonto ohne Gebühren finden",
-      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-15",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
-      "titel": "Flugverspätung: Wann kommt eine Entschädigung infrage?",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-16",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-10-21-mietwagen-fallen-im-urlaub-vermeiden",
-      "titel": "Mietwagen-Fallen im Urlaub vermeiden",
-      "grund": "frisch geprüft vor 17 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-17",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
-      "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
-      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-18",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    }
-  ],
-  "offen": [
-    {
-      "slug": "2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen",
-      "titel": "Günstigen Mietwagen für den Urlaub buchen",
-      "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-05",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "strom-sparen",
-      "titel": "Strom & Gas sparen: Ratgeber für niedrige Energiekosten",
-      "grund": "frisch geprüft vor 27 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-07",
-      "geo": 50,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
-      "titel": "Warmwasser sparen: Was kostet dich eine Dusche?",
-      "grund": "frisch geprüft vor 27 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-07",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-11-06-guenstige-fluege-fuer-den-spaetsommer-finden",
-      "titel": "Günstige Flüge für den Spätsommer finden",
-      "grund": "frisch geprüft vor 27 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-07",
-      "geo": 83,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-11-22-strompreis-2026-herbst-check-fuer-deine-stromkosten",
-      "titel": "Strompreis 2026: Herbst-Check für deine Stromkosten",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-09",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
-      "titel": "Last Minute Urlaub: So findest du echte Reiseschnäppchen",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-11",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
-      "titel": "Strategisch sparen: So kannst du deine Reisekasse füllen",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-11",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-10-19-urlaubskasse-clever-aufbessern",
-      "titel": "Urlaubskasse clever aufbessern",
-      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-12",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
-      "titel": "Energieausweis: Was er für deine Fixkosten bedeutet",
-      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-13",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
-      "titel": "Energie sparen: Welche kleinen Änderungen sich im Alltag",
-      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-13",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
-      "titel": "Internet-Flats vergleichen: Was kostet der Anschluss",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
-      "titel": "Kostenloses Girokonto ohne Gebühren finden",
-      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-15",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    },
-    {
-      "slug": "2026-10-21-mietwagen-fallen-im-urlaub-vermeiden",
-      "titel": "Mietwagen-Fallen im Urlaub vermeiden",
-      "grund": "frisch geprüft vor 17 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-17",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
-    }
-  ],
-  "vorlauf": [
-    {
-      "slug": "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
-      "titel": "Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-09",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
-      "titel": "Heizperiode vorbereiten im Spätsommer",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-11",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht",
-      "titel": "Frugalismus mit Familie: Gemeinsam über Ausgaben entscheiden",
-      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-11",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
-      "titel": "Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-12",
-      "geo": 83,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
-      "titel": "Stromanbieter wechseln: Tarife prüfen und Kosten senken",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-13",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
-      "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
-      "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
-      "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
-      "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
-      "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
-      "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
-      "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
-      "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
-      "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 83,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
-      "titel": "Flugverspätung: Wann kommt eine Entschädigung infrage?",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-16",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
-      "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
-      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-18",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    }
-  ],
+  "arbeitsvorrat": [],
+  "offen": [],
+  "vorlauf": [],
   "laeufe": [
     {
       "slug": "2026-12-03-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
@@ -9596,73 +9024,43 @@
       ]
     },
     {
-      "slug": "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
-      "titel": "Campingurlaub planen: Budget für Platz und Fahrt",
-      "fassung_sha256": "97674fd2d7d642646980a9c7e8a863505157e1028a1a2195e02a719a3229b231",
-      "text_sha256": "9cadba86a845cd5cd8b0c1443bbad5b04a72a98c288d228f424aa344f1791775",
+      "slug": "2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt",
+      "titel": "Heizöl kaufen: Wann ist der beste Zeitpunkt?",
+      "fassung_sha256": "5af30ee1145803de9d2940cc9001c2f888ba1760bf479e010446be0676baadaf",
+      "text_sha256": "cd77de2747c977922c2b18f061cb6cf1806c7db12d80b63dc5c7cf4b4650a33c",
       "bereich": "artikel",
-      "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
-      "treffer": 5,
-      "quellen": 1,
-      "befunde": [
-        {
-          "typ": "luecke",
-          "text": "Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.",
-          "stelle": "Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.",
-          "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-        },
-        {
-          "typ": "praezision",
-          "text": "Ein günstiger Stellplatz kann mehr Fahrten oder zusätzliche Anschaffungen nötig machen.",
-          "stelle": "Ein günstiger Stellplatz kann mehr Fahrten oder zusätzliche Anschaffungen nötig machen.",
-          "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-        },
-        {
-          "typ": "praezision",
-          "text": "Ein teurerer Platz kann sich lohnen, wenn er wichtige Leistungen schon enthält.",
-          "stelle": "Ein teurerer Platz kann sich lohnen, wenn er wichtige Leistungen schon enthält.",
-          "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-        },
-        {
-          "typ": "luecke",
-          "text": "Ein einfacher Plan senkt die Zahl der spontanen Einkäufe.",
-          "stelle": "Ein einfacher Plan senkt die Zahl der spontanen Einkäufe.",
-          "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-        }
-      ],
-      "geo": 83,
-      "fehler": [],
-      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen",
-      "aenderungen": [
-        "faktencheck: 2026-12-04"
-      ]
-    },
-    {
-      "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
-      "titel": "Wärmepumpe vs. Gasheizung 2026: So entscheidest du richtig",
-      "fassung_sha256": "edf3cb703cd7753f4fc701e40ef9910a08ef63cbfb675838b0c30348ec9fc5d6",
-      "text_sha256": "a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038",
-      "bereich": "artikel",
-      "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 6,
       "quellen": 1,
       "befunde": [
         {
-          "typ": "luecke",
-          "text": "Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 %",
-          "stelle": "Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 %.",
+          "typ": "praezision",
+          "text": "Im Winter erreichen die Preise dann oft ihren Höhepunkt, weil die Lagerbestände schrumpfen und die Lieferketten stärker belastet werden.",
+          "stelle": "Im Winter erreichen die Preise dann oft ihren Höhepunkt, weil die Lagerbestände schrumpfen und die Lieferketten stärker belastet werden.",
           "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
         },
         {
           "typ": "luecke",
-          "text": "Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr an reinen Heizkosten",
-          "stelle": "Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr an reinen Heizkosten.",
+          "text": "Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr. Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst … Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 900 € … Der Unterschied von 100 € entspricht einer Einsparung von rund 5 % – das ist ein typischer Effekt, den du mit rechtzeitigem Timing erzielen kannst.",
+          "stelle": "Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr. Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst, kostet das 1 800 €. Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 ",
+          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+        },
+        {
+          "typ": "praezision",
+          "text": "Im Frühjahr, insbesondere von Februar bis April, liegt die Nachfrage niedrig und die Preise tendieren nach unten.",
+          "stelle": "Im Frühjahr, insbesondere von Februar bis April, liegt die Nachfrage niedrig und die Preise tendieren nach unten.",
+          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+        },
+        {
+          "typ": "luecke",
+          "text": "Preisgarantien gibt es, aber sie sind meist an Mindestabnahmemengen und längere Laufzeiten gebunden. Prüfe die Bedingungen genau.",
+          "stelle": "Preisgarantien gibt es, aber sie sind meist an Mindestabnahmemengen und längere Laufzeiten gebunden. Prüfe die Bedingungen genau.",
           "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
         }
       ],
-      "geo": 100,
+      "geo": 50,
       "fehler": [],
-      "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen",
+      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen",
       "aenderungen": [
         "faktencheck: 2026-12-04"
       ]
