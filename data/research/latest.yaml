@@ -1,5 +1,5 @@
-generated_at: '2026-12-03T03:06:42Z'
-day: '2026-12-03'
+generated_at: '2026-12-04T04:47:41Z'
+day: '2026-12-04'
 mode: deterministic
 teams:
   trending:
@@ -251,62 +251,57 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'Büroausstattung: Diese Kosten kannst du von der Steuer absetzen'
+  - topic: 7 Gewohnheiten für finanzielle Freiheit
     pillar: frugalismus
     signal: niche_hook
-    source: 'topics:Büroausstattung: Diese Kosten kannst du von der Steuer absetzen'
+    source: topics:7 Gewohnheiten für finanzielle Freiheit
     score: 0.55
     keywords: []
-  - topic: DSL-Tarife mit hoher Geschwindigkeit vergleichen
-    pillar: internet-dsl
-    signal: niche_hook
-    source: topics:DSL-Tarife mit hoher Geschwindigkeit vergleichen
-    score: 0.55
-    keywords:
-    - DSL-Tarif
-    - Internetgeschwindigkeit
-    - Tarife vergleichen
-  - topic: 'Gas-Abschlag winterfest: So planst du die Heizsaison richtig'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Gas-Abschlag winterfest: So planst du die Heizsaison richtig'
-    score: 0.55
-    keywords:
-    - Gasabschlag berechnen
-    - Gas Abschlag senken
-    - Heizsaison vorbereiten
-    - Gastarif Winter
-  - topic: 'Interrail und Bahncard: Günstig mit dem Zug durch Europa'
-    pillar: mietwagen
-    signal: niche_hook
-    source: 'topics:Interrail und Bahncard: Günstig mit dem Zug durch Europa'
-    score: 0.55
-    keywords:
-    - Interrail
-    - Bahncard sparen
-    - Zugreise Europa günstig
-  - topic: 'Strompreis-Entwicklung: Wie du dich vor hohen Kosten schützen kannst'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Strompreis-Entwicklung: Wie du dich vor hohen Kosten schützen
-      kannst'
-    score: 0.55
-    keywords:
-    - Strompreis
-    - Entwicklung
-    - Kosten sparen
-  - topic: 'Wechsel-Wahnsinn im November: Wie du deine alte Kfz-Versicherung richtig
-      kündigst'
+  - topic: 'Berufsunfähigkeitsversicherung für Schreibtischtäter: Auf diese 3 Klauseln
+      kommt es an'
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Wechsel-Wahnsinn im November: Wie du deine alte Kfz-Versicherung
-      richtig kündigst'
+    source: 'topics:Berufsunfähigkeitsversicherung für Schreibtischtäter: Auf diese
+      3 Klauseln kommt es an'
     score: 0.55
     keywords:
-    - Kfz Versicherung kündigen Frist
-    - Wechselsaison November
-    - Sonderkündigungsrecht Autoversicherung
-    - Stichtag 30. November
+    - BU Versicherung Bürojob
+    - Berufsunfähigkeit abstrakte Verweisung
+    - BU Vergleich Rechner
+    - Sinnvolle Versicherungen Angestellte
+  - topic: Die 50-30-20-Regel einfach erklärt
+    pillar: frugalismus
+    signal: niche_hook
+    source: topics:Die 50-30-20-Regel einfach erklärt
+    score: 0.55
+    keywords: []
+  - topic: Die besten Mietwagen-Anbieter für junge Fahrer
+    pillar: mietwagen
+    signal: niche_hook
+    source: topics:Die besten Mietwagen-Anbieter für junge Fahrer
+    score: 0.55
+    keywords:
+    - Mietwagen-Anbieter
+    - junge Fahrer
+    - Mietwagen-Tarife
+  - topic: Energiekosten senken mit intelligenten Heizsystemen
+    pillar: strom-sparen
+    signal: niche_hook
+    source: topics:Energiekosten senken mit intelligenten Heizsystemen
+    score: 0.55
+    keywords:
+    - Energiekosten
+    - Heizsysteme
+    - Energiesparen
+  - topic: 'Smart Home: Diese Geräte sparen wirklich Strom'
+    pillar: strom-sparen
+    signal: niche_hook
+    source: 'topics:Smart Home: Diese Geräte sparen wirklich Strom'
+    score: 0.55
+    keywords:
+    - Smart Home
+    - Energie sparen
+    - Smarte Steckdosen
 live_web:
   enabled: false
   findings: []
