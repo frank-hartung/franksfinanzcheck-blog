@@ -57,6 +57,7 @@ faktenfrische_aliases:
   - "2026-11-29-deine-naechtliche-grundlast-strom-so-erkennst-du-wo"
 ---
 
+
 Abends gehen in deiner Wohnung alle Lichter aus. Im Keller läuft der Zähler trotzdem weiter.
 
 Kühlschrank, Router, Pumpen und alte Netzteile ziehen rund um die Uhr Strom. Genau dieser stille Bedarf heißt **Grundlast Strom**. Oft entscheidet er darüber, ob deine nächste Rechnung mit einem Plus oder einer Nachzahlung endet.
@@ -154,13 +155,13 @@ Auch beim Router zählt Augenmaß. Hängen dein Festnetz, ein Notruf oder wichti
 
 Nutze dann lieber die Sparfunktion im Gerät statt den harten Schalter. Beim Kühlschrank gilt ohnehin: Niemals nachts abschalten! Halte dort lieber die Roste auf der Rückseite frei von Staub, taue Eis rechtzeitig ab und wähle innen keine unnötig eisige Stufe.
 
-Der größte Fehler passiert jedoch oft auf dem Papier. Viele senken ihre **Grundlast Strom** mit viel Fleiß, bleiben aber jahrelang in einem teuren alten Vertrag. Wer beides verbindet – weniger Verbrauch in der Nacht und einen günstigen Preis pro Einheit – , holt für sein Budget das Beste heraus.
+Der größte Fehler passiert jedoch oft auf dem Papier. Viele senken ihre **Grundlast Strom** mit viel Fleiß, bleiben aber jahrelang in einem teuren alten Vertrag. Wer beides verbindet – weniger Verbrauch in der Nacht und einen günstigen Preis pro Einheit –, holt für sein Budget das Beste heraus.
 
 ## Dein 4K-Pfad für dauerhaft niedrige Stromkosten
 
 Damit dein Check keine einmalige Aktion bleibt, hilft dir unser klarer Pfad in vier Schritten:
 
-1. **Kosten sehen:** Lies deinen **[Stromverbrauch](../../posts/2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee/) nachts** an drei ruhigen Tagen am Zähler ab und schreibe dir den Schnitt sauber auf (Modellannahme).
+1. **Kosten sehen:** Lies deinen **Stromverbrauch nachts** an drei ruhigen Tagen am Zähler ab und schreibe dir den Schnitt sauber auf (Modellannahme).
 2. **Konditionen rechnen:** Prüfe bei warmen Netzteilen und alten Zweitgeräten im Keller ehrlich, was dir Steckerleisten oder das Abschalten übers Jahr bringen.
 3. **Kündigungsfenster sichern:** Nimm deine letzte Rechnung zur Hand und prüfe Laufzeit sowie Preis, damit du für deinen restlichen Bedarf nicht zu viel zahlst.
 4. **Kurs halten:** Wiederhole den kurzen Blick auf den Zähler zweimal im Jahr – zum Beispiel immer dann, wenn die Uhren im Frühling und im Herbst umgestellt werden.
