@@ -1,18 +1,8 @@
 {
- "stand": "2026-12-04T08:31:12.784373+02:00",
+ "stand": "2026-12-05T16:52:17.209318+02:00",
  "rankings": [
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "DSL-Anbieter",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -38,7 +28,7 @@
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "searxng",
+   "quelle": "wikipedia",
    "sichtbar": false
   },
   {
@@ -153,6 +143,16 @@
   },
   {
    "anfrage": "Energieausweis",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Energieausweis Kosten",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,

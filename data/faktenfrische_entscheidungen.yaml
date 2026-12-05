@@ -7985,3 +7985,198 @@ entscheidungen:
     geschlossen.'
   vorgaenger_geprueft_fassung: 32e70c4b2085c07d279305c58550029394929fa1b1938b04b714db4c37f491f3
   folgeentscheidung: true
+- slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  befund_ursprung_slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  befund_id: 124ff2c3cd3917c274aa
+  befund_fassung: 98a213340f9575bbf5467cc47ce3fe215a6b35fdff87c861ec458c2dd958076b
+  geprueft_fassung: 29371bf2abc477514aa87e88f83c9b6ce462dd4a8e2acc6059b786e4b51737cf
+  typ: praezision
+  beanstandung: Die Bewerbung des Vergleichsportals mit dem Superlativ 'Die besten
+    Tarife' erfolgt ohne messbare Daten oder Auswahlkriterien in der Recherchegrundlage.
+  beleg: ''
+  entschieden_von: Frank Hartung
+  entschieden_am: '2026-12-05'
+  fassung_wechsel: true
+  begruendung: 'F4 als durch redaktionelle Korrektur behoben geprüft: Die beanstandete
+    Formulierung ''Die besten Tarife'' wurde entfernt. Der aktuelle CTA lädt neutral
+    zum Tarifvergleich ein; die geprüfte Textfassung enthält keine unbelegte Rangbehauptung.
+    Entscheidung gilt nur für die heute geprüfte Fassung.'
+  vorgaenger_geprueft_fassung: 991809c39c5d2e1eda861a12217fbba6307ecd518389bd7ad5c07f36cbc64396
+  folgeentscheidung: true
+- slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  befund_ursprung_slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  befund_id: 4b611238687bb34809ab
+  befund_fassung: 0d695e65381f78e911888dc03123339169f1bac708caa47c5e4b0a0683627145
+  geprueft_fassung: 29371bf2abc477514aa87e88f83c9b6ce462dd4a8e2acc6059b786e4b51737cf
+  typ: luecke
+  beanstandung: Behauptung, dass eine 24‑Monate‑Garantie nur vorteilhaft ist, wenn
+    der Einstiegspreis nicht massiv über dem Marktdurchschnitt liegt, fehlt jede Marktdaten‑Quelle.
+  beleg: ''
+  entschieden_von: Frank Hartung
+  entschieden_am: '2026-12-05'
+  fassung_wechsel: true
+  begruendung: 'F4 als durch redaktionelle Korrektur behoben geprüft: Die frühere
+    pauschale Bedingung zur 24-Monats-Garantie und zum Marktdurchschnitt steht nicht
+    mehr im Text. Die aktuelle Passage empfiehlt den Vergleich von Preis, Laufzeit
+    und Kündigungsbedingungen ohne Marktpreisbehauptung. Gilt für die geprüfte Textfassung.'
+- slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  befund_ursprung_slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  befund_id: 7bdec96c0329769bebe6
+  befund_fassung: 98a213340f9575bbf5467cc47ce3fe215a6b35fdff87c861ec458c2dd958076b
+  geprueft_fassung: 29371bf2abc477514aa87e88f83c9b6ce462dd4a8e2acc6059b786e4b51737cf
+  typ: luecke
+  beanstandung: Die im Artikel als Fakten genannten Gaspreise für Oktober 2026 (11
+    bis 13 Cent/kWh) sind nicht durch die Fundstelle belegt, die lediglich eine allgemeine
+    Themenübersicht darstellt.
+  beleg: ''
+  entschieden_von: Frank Hartung
+  entschieden_am: '2026-12-05'
+  fassung_wechsel: true
+  begruendung: 'F4 als durch redaktionelle Korrektur behoben geprüft: Die beanstandeten
+    Marktpreise für Oktober 2026 werden nicht mehr als Tatsachen dargestellt. Die
+    Zahlen im Tarifbeispiel sind ausdrücklich fiktive Modellwerte und als keine Marktpreise
+    gekennzeichnet. Gilt für die geprüfte Textfassung.'
+  vorgaenger_geprueft_fassung: 991809c39c5d2e1eda861a12217fbba6307ecd518389bd7ad5c07f36cbc64396
+  folgeentscheidung: true
+- slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  befund_ursprung_slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  befund_id: 96b77913f7e4f800b6ed
+  befund_fassung: 0d695e65381f78e911888dc03123339169f1bac708caa47c5e4b0a0683627145
+  geprueft_fassung: 29371bf2abc477514aa87e88f83c9b6ce462dd4a8e2acc6059b786e4b51737cf
+  typ: luecke
+  beanstandung: Keine Quelle belegt, dass Steuern, Umlagen oder Netzentgelte bei einer
+    Gaspreisgarantie vertraglich ausgenommen werden können.
+  beleg: ''
+  entschieden_von: Frank Hartung
+  entschieden_am: '2026-12-05'
+  fassung_wechsel: true
+  begruendung: 'F4 als durch redaktionelle Korrektur behoben geprüft: Die Aussage
+    zu ausgenommenen Preisbestandteilen ist eingeschränkt, der konkrete Vertrag als
+    maßgeblich benannt und die Verbraucherzentrale als Quelle verlinkt. Gilt für die
+    geprüfte Textfassung.'
+- slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  befund_ursprung_slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  befund_id: a56734aa032e0ed9e0c4
+  befund_fassung: 98a213340f9575bbf5467cc47ce3fe215a6b35fdff87c861ec458c2dd958076b
+  geprueft_fassung: 29371bf2abc477514aa87e88f83c9b6ce462dd4a8e2acc6059b786e4b51737cf
+  typ: luecke
+  beanstandung: Der für den Verbraucherschutz zentrale Regulierungsrahmen (Sonderkündigungsrecht,
+    Informationspflichten der Versorger) wird in der Fundstelle nicht inhaltlich bestätigt.
+  beleg: ''
+  entschieden_von: Frank Hartung
+  entschieden_am: '2026-12-05'
+  fassung_wechsel: true
+  begruendung: 'F4 als durch redaktionelle Korrektur behoben geprüft: Informationspflichten
+    und Sonderkündigungsrecht bei Preisänderungen werden mit der einschlägigen Bundesnetzagentur-Seite
+    belegt; die dort genannte Ausnahme wird ausdrücklich benannt und individuelle
+    Klauseln bleiben prüfungsbedürftig. Gilt für die geprüfte Textfassung.'
+  vorgaenger_geprueft_fassung: 991809c39c5d2e1eda861a12217fbba6307ecd518389bd7ad5c07f36cbc64396
+  folgeentscheidung: true
+- slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  befund_ursprung_slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  befund_id: 30caa57be394afb62947
+  befund_fassung: 17a0305ffcc14a51833aa7d16cfcef85c7d0b8ecdf1f03dd67df176eede114af
+  geprueft_fassung: 88dc026a8780a9864473eed8255d8ea32072a81b360c278e358760d2ad8d27ab
+  typ: luecke
+  beanstandung: Für den angeführten BDEW-Durchschnittspreis von 11,93 Cent/kWh fehlt
+    in den Recherche-Fundstellen ein entsprechender Beleg.
+  beleg: ''
+  entschieden_von: Frank Hartung
+  entschieden_am: '2026-12-05'
+  fassung_wechsel: true
+  begruendung: 'Persönlich geprüft für Text-Hash 88dc026a8780a9864473eed8255d8ea32072a81b360c278e358760d2ad8d27ab:
+    Der beanstandete BDEW-Mittelwert von 11,93 Cent/kWh wurde entfernt; der Artikel
+    enthält weder diese Zahl noch eine andere konkrete BDEW-Marktpreisbehauptung.
+    Der verbliebene Hinweis, Durchschnittswerte seien kein individuelles Angebot,
+    ist eine allgemeine Vergleichseinordnung.'
+  vorgaenger_geprueft_fassung: 742a79c7eb409c5bb70c681bf70e29f9090b3db3905b504ed3e82700b734c3d4
+  folgeentscheidung: true
+- slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  befund_ursprung_slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  befund_id: 32a3ea879f2cf126b3a7
+  befund_fassung: 17a0305ffcc14a51833aa7d16cfcef85c7d0b8ecdf1f03dd67df176eede114af
+  geprueft_fassung: 88dc026a8780a9864473eed8255d8ea32072a81b360c278e358760d2ad8d27ab
+  typ: luecke
+  beanstandung: Der Artikel lässt den in der Quelle explizit genannten Regulierungsrahmen
+    der 'Unternehmenspflichten' unerwähnt, der für den Schutz der Verbraucher beim
+    Anbieterwechsel zentral ist.
+  beleg: ''
+  entschieden_von: Frank Hartung
+  entschieden_am: '2026-12-05'
+  fassung_wechsel: true
+  begruendung: 'Persönlich geprüft für Text-Hash 88dc026a8780a9864473eed8255d8ea32072a81b360c278e358760d2ad8d27ab:
+    Der Ratgeber beschreibt den praktischen Wechselablauf, die Aufgaben des neuen
+    Anbieters, Ausnahmen und die Versorgung beim Wechsel. Der Befund benennt keine
+    konkrete fehlende Unternehmenspflicht; sein damaliger Beleg ist eine allgemeine
+    BNetzA-Übersicht. Für den Zweck dieses Tarifvergleichs sind die vorhandenen konkreten
+    Wechselhinweise ausreichend; ein allgemeiner Rechtsüberblick wird nicht ergänzt.'
+  vorgaenger_geprueft_fassung: 742a79c7eb409c5bb70c681bf70e29f9090b3db3905b504ed3e82700b734c3d4
+  folgeentscheidung: true
+- slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  befund_ursprung_slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  befund_id: c583efe1ce02df3ca2d7
+  befund_fassung: 17a0305ffcc14a51833aa7d16cfcef85c7d0b8ecdf1f03dd67df176eede114af
+  geprueft_fassung: 88dc026a8780a9864473eed8255d8ea32072a81b360c278e358760d2ad8d27ab
+  typ: luecke
+  beanstandung: Die im Artikel genannte Ersparnis-Berechnung der Bundesnetzagentur
+    für Januar 2026 (360 €) wird durch die allgemeine Übersichtsseite der Behörde
+    nicht gestützt.
+  beleg: ''
+  entschieden_von: Frank Hartung
+  entschieden_am: '2026-12-05'
+  fassung_wechsel: true
+  begruendung: 'Persönlich geprüft für Text-Hash 88dc026a8780a9864473eed8255d8ea32072a81b360c278e358760d2ad8d27ab:
+    Die beanstandete BNetzA-Ersparnis von 360 Euro für Januar 2026 steht nicht mehr
+    im Artikel und wird keiner Behörde zugeschrieben. Die verbleibenden Zahlenbeispiele
+    sind als Modell- bzw. Rechenwerte gekennzeichnet.'
+  vorgaenger_geprueft_fassung: 742a79c7eb409c5bb70c681bf70e29f9090b3db3905b504ed3e82700b734c3d4
+  folgeentscheidung: true
+- slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  befund_ursprung_slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  befund_id: 58c4402b0ff3bc45d5cc
+  befund_fassung: 390a96ae5c3815d55e3fd4c39eed250ec59174bc40a9b51fff211d7b8b43a6dc
+  geprueft_fassung: 88dc026a8780a9864473eed8255d8ea32072a81b360c278e358760d2ad8d27ab
+  typ: luecke
+  beanstandung: Die genannten Sonderkündigungsrechte bei einseitiger Preiserhöhung
+    werden in den bereitgestellten Quellen nicht behandelt.
+  beleg: ''
+  entschieden_von: Frank Hartung
+  entschieden_am: '2026-12-05'
+  fassung_wechsel: true
+  begruendung: 'Persönlich geprüft für Text-Hash 88dc026a8780a9864473eed8255d8ea32072a81b360c278e358760d2ad8d27ab:
+    Die pauschale Aussage zum Sonderkündigungsrecht wurde entfernt. Der aktuelle Text
+    verspricht kein bestimmtes Recht, sondern fordert dazu auf, vor einer beabsichtigten
+    Kündigung Vertrag und Mitteilung zu prüfen und bei Unsicherheit Rat einzuholen.'
+- slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  befund_ursprung_slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  befund_id: 5a33a73fefff74aa0a57
+  befund_fassung: 390a96ae5c3815d55e3fd4c39eed250ec59174bc40a9b51fff211d7b8b43a6dc
+  geprueft_fassung: 88dc026a8780a9864473eed8255d8ea32072a81b360c278e358760d2ad8d27ab
+  typ: luecke
+  beanstandung: Keine Quelle aus den bereitgestellten URLs bestätigt die Pflicht zur
+    ein‑monatigen Vorabinformation bei Preisänderungen für Haushaltskunden.
+  beleg: ''
+  entschieden_von: Frank Hartung
+  entschieden_am: '2026-12-05'
+  fassung_wechsel: true
+  begruendung: 'Persönlich geprüft für Text-Hash 88dc026a8780a9864473eed8255d8ea32072a81b360c278e358760d2ad8d27ab:
+    Die unbelegte gesetzliche Ein-Monats-Frist und die pauschale Informationspflicht
+    wurden entfernt. Der aktuelle Artikel verweist nur noch auf Datum, Begründung,
+    betroffene Tarifbestandteile und die im konkreten Schreiben genannten Fristen.'
+- slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  befund_ursprung_slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  befund_id: d6ae25dfbe5a1b2f622d
+  befund_fassung: 390a96ae5c3815d55e3fd4c39eed250ec59174bc40a9b51fff211d7b8b43a6dc
+  geprueft_fassung: 88dc026a8780a9864473eed8255d8ea32072a81b360c278e358760d2ad8d27ab
+  typ: luecke
+  beanstandung: Keine der angegebenen Quellen erklärt die Funktionsweise von Pakettarifen
+    und die mögliche Verfall‑Risiken bei Unterverbrauch.
+  beleg: ''
+  entschieden_von: Frank Hartung
+  entschieden_am: '2026-12-05'
+  fassung_wechsel: true
+  begruendung: 'Persönlich geprüft für Text-Hash 88dc026a8780a9864473eed8255d8ea32072a81b360c278e358760d2ad8d27ab:
+    Die pauschale Aussage, dass Minderverbrauch zum Verfall einer Paketmenge führen
+    könne, steht nicht mehr im Artikel. Der aktuelle Text beschränkt sich darauf,
+    die konkrete Vertragsregel für Mehr- und Minderverbrauch sowie die Abrechnung
+    zusätzlicher Kilowattstunden prüfen zu lassen.'
