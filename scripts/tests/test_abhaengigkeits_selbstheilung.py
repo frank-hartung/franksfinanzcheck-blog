@@ -231,6 +231,55 @@ class HeilungTest(unittest.TestCase):
             }
         )
 
+    def test_vollheilung_pypi_alias_lxml_html_clean_xss(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            baum = Path(tmp)
+            _baue_baum(baum)
+            (baum / "requirements-poppy.txt").write_text(
+                "lxml_html_clean==0.4.6\n", encoding="utf-8"
+            )
+            quelle = wache.DateiAdvisoryQuelle(
+                {
+                    "pip:lxml-html-clean@0.4.6": [
+                        {
+                            "ghsa": "GHSA-5gvf-7wqf-r4cv",
+                            "severity": "medium",
+                            "summary": "XSS via iframe srcdoc and SVG animation attributes",
+                            "fixed": "0.4.7",
+                        },
+                        {
+                            "ghsa": "GHSA-vfhw-gfwp-vxfj",
+                            "severity": "medium",
+                            "summary": "XSS via noscript comment breakout",
+                            "fixed": "0.4.7",
+                        },
+                    ]
+                }
+            )
+
+            erg = heiler.ausfuehren(
+                baum,
+                heilen=True,
+                advisory_quelle=quelle,
+                pip_hash_aufloeser=lambda _paket, _version: [],
+            )
+
+            self.assertEqual((erg.klasse, erg.code), (heiler.KLASSE_GEHEILT, 0))
+            self.assertEqual(
+                erg.geheilte_ghsa,
+                ["GHSA-5gvf-7wqf-r4cv", "GHSA-vfhw-gfwp-vxfj"],
+            )
+            self.assertIn("lxml_html_clean==0.4.7", (baum / "requirements-poppy.txt").read_text())
+            vertrag = heiler.lade_vertrag(baum)
+            mindest = vertrag["mindestversionen"]["pip:lxml-html-clean"]
+            self.assertEqual(mindest["ab"], "0.4.7")
+            self.assertEqual(
+                mindest["ghsa"],
+                ["GHSA-5gvf-7wqf-r4cv", "GHSA-vfhw-gfwp-vxfj"],
+            )
+            self.assertEqual(len(heiler.pruefe_belegkette(baum / heiler.LEDGER_PFAD)), 1)
+            self.assertEqual(wache.pruefe_untergrenzen(baum), [])
+
     def test_vollheilung_vorfall_79_und_idempotenz(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             baum = Path(tmp)

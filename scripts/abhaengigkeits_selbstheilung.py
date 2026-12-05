@@ -787,7 +787,8 @@ def _sammle_heilbare_ziele(
             # Niemals downgraden: ein nicht streng aufsteigender Fix ist unbrauchbar.
             offene.append(fund)
             continue
-        schluessel = (fund.oekosystem, fund.name.lower())
+        paketname = wache.normalisiere_paketname(fund.oekosystem, fund.name)
+        schluessel = (fund.oekosystem, paketname)
         bisher = ziele.get(schluessel)
         if bisher is None:
             ziele[schluessel] = (fund.fix, [fund])
@@ -961,7 +962,7 @@ def _ersetze_pip_pin_in_text(
             i += 1
             continue
         m_name = wache.RE_REQ_NAME.match(gestutzt)
-        if not m_name or m_name.group("name").lower() != paket_klein:
+        if not m_name or wache.normalisiere_paketname("pip", m_name.group("name")) != paket_klein:
             ausgabe.append(zeile)
             i += 1
             continue
@@ -1070,7 +1071,8 @@ def aktualisiere_vertrag_untergrenzen(
     for fund in geheilte_treffer:
         if not fund.fix or fund.oekosystem not in ("npm", "pip"):
             continue
-        key = f"{fund.oekosystem}:{fund.name.lower()}"
+        paketname = wache.normalisiere_paketname(fund.oekosystem, fund.name)
+        key = f"{fund.oekosystem}:{paketname}"
         gruppiert.setdefault(key, []).append(fund)
 
     geaendert = False

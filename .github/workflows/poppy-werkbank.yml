@@ -70,6 +70,9 @@ jobs:
           python3 -m pip install -q --disable-pip-version-check \
             -r requirements-poppy.txt
 
+      - name: lxml-html-clean XSS-Gegenproben (GHSA-5gvf-7wqf-r4cv, GHSA-vfhw-gfwp-vxfj)
+        run: python3 scripts/poppy_html_clean_security_gate.py
+
       - name: Selbsttest (fail-closed)
         run: |
           python3 scripts/poppy_lib.py

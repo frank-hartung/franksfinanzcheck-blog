@@ -20,10 +20,13 @@ nur „grün" können. Diese Tests halten deshalb drei Zusagen fest:
 
 from __future__ import annotations
 
+import io
 import json
 import tempfile
 import unittest
+import urllib.parse
 from pathlib import Path
+from unittest.mock import patch
 
 from scripts import abhaengigkeits_wache as wache
 
@@ -176,6 +179,33 @@ class StrukturRegelnTest(unittest.TestCase):
         self.schreibe("requirements-hugo.txt", "hugo==0.164.0\nhugo==0.168.0\n")
         befunde = wache.pruefe_struktur(self.root)
         self.assertEqual([b.regel for b in befunde], [wache.REGEL_MEHRFACH])
+
+    def test_a6_pypi_aliases_zaehlen_als_dasselbe_paket(self) -> None:
+        self.schreibe(
+            "requirements-poppy.txt",
+            "lxml_html_clean==0.4.6\nlxml-html-clean==0.4.7\n",
+        )
+        befunde = wache.pruefe_doppelte(self.root)
+        self.assertEqual([b.regel for b in befunde], [wache.REGEL_MEHRFACH])
+
+    def test_a9_pypi_alias_unterschreitet_kanonische_sicherheitsgrenze(self) -> None:
+        self.schreibe("requirements-poppy.txt", "lxml_html_clean==0.4.6\n")
+        self.schreibe(
+            wache.SCHUTZ_VERTRAG_PFAD,
+            json.dumps(
+                {
+                    "mindestversionen": {
+                        "pip:lxml-html-clean": {
+                            "ab": "0.4.7",
+                            "ghsa": ["GHSA-5gvf-7wqf-r4cv", "GHSA-vfhw-gfwp-vxfj"],
+                        }
+                    }
+                }
+            ),
+        )
+        befunde = wache.pruefe_untergrenzen(self.root)
+        self.assertEqual([b.regel for b in befunde], [wache.REGEL_UNTERGRENZE])
+        self.assertIn("lxml_html_clean@0.4.6", befunde[0].text)
 
     def test_a9_untergrenze_aus_vertrag_und_overrides(self) -> None:
         self.schreibe(
@@ -343,6 +373,54 @@ class AuditTest(unittest.TestCase):
         normal = wache._normalisiere(roh)
         self.assertEqual(normal, {"ghsa": "GHSA-z", "severity": "critical", "summary": "Test", "fixed": "2.0.0"})
 
+    def test_pypi_alias_wird_vor_advisory_abfrage_kanonisiert(self) -> None:
+        dep = wache.Anforderung(
+            "pip", "lxml_html_clean", "0.4.6", "requirements-poppy.txt", 25, "pin"
+        )
+        alias = wache.Anforderung(
+            "pip", "lxml-html-clean", "0.4.6", "requirements-alias.txt", 1, "pin"
+        )
+        self.assertEqual(dep.schluessel, alias.schluessel)
+        advisories = [
+            {
+                "ghsa_id": ghsa,
+                "severity": "medium",
+                "summary": summary,
+                "vulnerabilities": [
+                    {
+                        "package": {"ecosystem": "pip", "name": "lxml-html-clean"},
+                        "vulnerable_version_range": "<= 0.4.6",
+                        "first_patched_version": "0.4.7",
+                    }
+                ],
+            }
+            for ghsa, summary in (
+                ("GHSA-5gvf-7wqf-r4cv", "srcdoc and SVG animation XSS"),
+                ("GHSA-vfhw-gfwp-vxfj", "noscript comment-breakout XSS"),
+            )
+        ]
+        antwort = io.BytesIO(json.dumps(advisories).encode("utf-8"))
+        with patch(
+            "scripts.abhaengigkeits_wache.urllib.request.urlopen", return_value=antwort
+        ) as urlopen:
+            bilanz = wache.auditiere(
+                [dep, alias], wache.HttpAdvisoryQuelle(), max_abfragen=1
+            )
+
+        urlopen.assert_called_once()
+        anfrage = urlopen.call_args.args[0]
+        parameter = urllib.parse.parse_qs(urllib.parse.urlsplit(anfrage.full_url).query)
+        self.assertEqual(parameter["ecosystem"], ["pip"])
+        self.assertEqual(parameter["affects"], ["lxml-html-clean@0.4.6"])
+        self.assertEqual(bilanz.geprueft, 1)
+        self.assertEqual({t.ghsa for t in bilanz.treffer}, {
+            "GHSA-5gvf-7wqf-r4cv", "GHSA-vfhw-gfwp-vxfj"
+        })
+        self.assertTrue(all(t.fix == "0.4.7" for t in bilanz.treffer))
+        self.assertEqual(set(bilanz.treffer[0].quellen), {
+            "requirements-poppy.txt", "requirements-alias.txt"
+        })
+
     def test_ohne_fix_bleibt_der_befund_stehen(self) -> None:
         roh = {"ghsa_id": "GHSA-n", "severity": "medium", "summary": "kein fix", "vulnerabilities": []}
         self.assertEqual(wache._normalisiere(roh)["fixed"], "")
@@ -445,6 +523,20 @@ class WorkflowVertragTest(unittest.TestCase):
         paket = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
         for name in ("deps:check", "deps:audit", "test:deps"):
             self.assertIn(name, paket["scripts"])
+
+    def test_poppy_workflow_fuehrt_xss_gegenproben_aus(self) -> None:
+        workflow = (ROOT / ".github/workflows/poppy-werkbank.yml").read_text(encoding="utf-8")
+        sicherheits_wache = (ROOT / ".github/workflows/sicherheits-wache.yml").read_text(
+            encoding="utf-8"
+        )
+        self.assertIn("scripts/poppy_html_clean_security_gate.py", workflow)
+        self.assertTrue((ROOT / "scripts/poppy_html_clean_security_gate.py").is_file())
+        self.assertEqual(
+            sicherheits_wache.count('"scripts/poppy_html_clean_security_gate.py"'), 2
+        )
+        self.assertEqual(
+            sicherheits_wache.count('".github/workflows/poppy-werkbank.yml"'), 2
+        )
 
 
 if __name__ == "__main__":  # pragma: no cover
