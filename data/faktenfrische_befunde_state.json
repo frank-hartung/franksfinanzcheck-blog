@@ -1,11 +1,11 @@
 {
-  "erzeugt": "2026-12-05T13:43:20Z",
+  "erzeugt": "2026-12-05T16:32:23Z",
   "stichtag": "2026-12-05",
   "offen": 416,
   "seiten": 105,
   "live_seiten": 60,
   "live_befunde": 238,
-  "ueberholt": 318,
+  "ueberholt": 323,
   "ohne_fassung": 5,
   "seite_fehlt": 0,
   "entfallen": 3,
@@ -3442,6 +3442,61 @@
       "nicht_entscheidbar_grund": ""
     },
     {
+      "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
+      "id": "1779a7cc061ccc054a53",
+      "typ": "praezision",
+      "text": "Superlativ, dass Grundversorgung „fast sicher im teuersten Tarif des Marktes“ liegt, ohne Messdaten.",
+      "beleg": "",
+      "alter_tage": 2,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
+      "id": "1b56378df8e0324814ad",
+      "typ": "luecke",
+      "text": "Keine Quelle belegt, dass ein Grad weniger Raumtemperatur rund 6 % Heizenergie spart.",
+      "beleg": "",
+      "alter_tage": 2,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
+      "id": "2eaf11bd229f7172ddeb",
+      "typ": "luecke",
+      "text": "Behauptung, dass Grundversorgung häufig teurer ist, wird nicht durch die angegebenen Quellen gestützt.",
+      "beleg": "",
+      "alter_tage": 2,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
+      "id": "753d85e326de7fc00df0",
+      "typ": "luecke",
+      "text": "Angabe zum Sonderkündigungsrecht nach § 41 Abs. 3 EnWG fehlt eine Quelle.",
+      "beleg": "",
+      "alter_tage": 2,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
+      "id": "cd9dc1437a57dc410aa6",
+      "typ": "luecke",
+      "text": "Keine Quelle belegt, dass ein monatliches Zählerstand‑Ablesen ausreichend ist.",
+      "beleg": "",
+      "alter_tage": 2,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
       "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
       "id": "0d3a66e46cf1582223b3",
       "typ": "luecke",
@@ -4372,61 +4427,6 @@
       "text": "Keine Quelle für den behaupteten Preis von 1 Cent pro kWh bei 18.000 kWh Jahresverbrauch, obwohl im Text 180 € Jahresersparnis gerechnet werden.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "alter_tage": 3,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
-      "id": "1779a7cc061ccc054a53",
-      "typ": "praezision",
-      "text": "Superlativ, dass Grundversorgung „fast sicher im teuersten Tarif des Marktes“ liegt, ohne Messdaten.",
-      "beleg": "",
-      "alter_tage": 2,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
-      "id": "1b56378df8e0324814ad",
-      "typ": "luecke",
-      "text": "Keine Quelle belegt, dass ein Grad weniger Raumtemperatur rund 6 % Heizenergie spart.",
-      "beleg": "",
-      "alter_tage": 2,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
-      "id": "2eaf11bd229f7172ddeb",
-      "typ": "luecke",
-      "text": "Behauptung, dass Grundversorgung häufig teurer ist, wird nicht durch die angegebenen Quellen gestützt.",
-      "beleg": "",
-      "alter_tage": 2,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
-      "id": "753d85e326de7fc00df0",
-      "typ": "luecke",
-      "text": "Angabe zum Sonderkündigungsrecht nach § 41 Abs. 3 EnWG fehlt eine Quelle.",
-      "beleg": "",
-      "alter_tage": 2,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
-      "id": "cd9dc1437a57dc410aa6",
-      "typ": "luecke",
-      "text": "Keine Quelle belegt, dass ein monatliches Zählerstand‑Ablesen ausreichend ist.",
-      "beleg": "",
-      "alter_tage": 2,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
