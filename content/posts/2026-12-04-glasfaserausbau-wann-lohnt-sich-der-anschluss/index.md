@@ -80,7 +80,7 @@ Durch die strukturierte Vorgehensweise behältst du die Kontrolle über deine Au
 
 ## Häufige Fehler beim Glasfaseranschluss und wie du sie vermeidest
 
-| Fehler | Warum er teuer wird | Wie du ihn vermeidest |
+| Stolperfalle | Warum sie ins Geld geht | Deine Gegenmaßnahme |
 |--------|---------------------|-----------------------|
 | Nur auf den Preis achten | Zusätzliche Gebühren für Router‑Miete bleiben unbemerkt | Prüfe die Gesamtkosten inkl. Hardware |
 | Ignorieren der Mindestlaufzeit | Vorzeitige Kündigung kostet oft eine Stornogebühr | Notiere das Kündigungsfenster im Kalender |
