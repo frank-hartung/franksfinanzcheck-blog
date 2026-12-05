@@ -21,6 +21,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import yaml
 
@@ -197,6 +198,47 @@ class AkteTests(unittest.TestCase):
         self.assertIn("Keine offenen Befunde", text)
         self.assertEqual(zustand["offen"], 0)
         self.assertIsNone(zustand["aeltester_tage"])
+
+
+class ScorecardQuelleTests(unittest.TestCase):
+    def test_defekte_oder_leere_live_quelle_ist_nicht_leerer_bestand(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            pfad = Path(tmp) / 'scorecard.json'
+            ungueltig = (None, '{"artikel":', '{}',
+                          '{"modus":"live","artikel":{}}',
+                          '{"modus":"draft","artikel":{"a":{}}}',
+                          '{"modus":"live","artikel":{"a":null}}',
+                          '{"modus":"live","artikel":{"a":{}},"artikel":{}}')
+            with mock.patch.object(akte, 'SCORECARD_STATE', pfad):
+                for text in ungueltig:
+                    with self.subTest(text=text):
+                        if pfad.exists():
+                            pfad.unlink()
+                        if text is not None:
+                            pfad.write_text(text, encoding='utf-8')
+                        with self.assertRaises(ledger.LedgerFehler):
+                            akte.live_seiten()
+
+    def test_gueltiges_siegel_liefert_live_bestand(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            pfad = Path(tmp) / 'scorecard.json'
+            pfad.write_text(json.dumps({'modus': 'live', 'artikel': {
+                'seite': {'urteil': 'blockiert', 'risikoklasse': 'hoch'}}}),
+                encoding='utf-8')
+            with mock.patch.object(akte, 'SCORECARD_STATE', pfad):
+                self.assertEqual(akte.live_seiten(), {
+                    'seite': {'urteil': 'blockiert', 'risikoklasse': 'hoch'}})
+
+    def test_defekte_quelle_verhindert_schreiben_der_akte(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            pfad = Path(tmp) / 'scorecard.json'
+            pfad.write_text('{kaputt', encoding='utf-8')
+            with mock.patch.object(akte, 'SCORECARD_STATE', pfad), \
+                 mock.patch.object(akte.ledger, 'befunde_mit_status', return_value=[]), \
+                 mock.patch.object(akte, '_schreiben') as schreiben:
+                with self.assertRaises(ledger.LedgerFehler):
+                    akte.erstellen(TAG)
+                schreiben.assert_not_called()
 
 
 class LiveBestandTests(unittest.TestCase):
