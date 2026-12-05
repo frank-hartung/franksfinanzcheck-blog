@@ -67,6 +67,8 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
+from contextlib import contextmanager
 from pathlib import Path
 from typing import Callable, Dict, Iterable, List, NamedTuple, Optional, Sequence, Tuple
 
@@ -377,8 +379,15 @@ def pruefe_belegkette(pfad: Path) -> List[Dict[str, object]]:
     if not pfad.exists():
         raise KetteKaputt(f"Belegkette fehlt: {pfad}")
     roh = pfad.read_text(encoding="utf-8")
+    return pruefe_belegkette_text(roh, str(pfad))
+
+
+def pruefe_belegkette_text(roh: str, pfad: str = "<Belegkette>") -> List[Dict[str, object]]:
+    """Prüft auch Index-/Commit-Bytes, ohne eine Datei zu schreiben."""
     if not roh.strip():
         return []
+    if not roh.endswith("\n"):
+        raise KetteKaputt(f"{pfad}: letzte Belegzeile ohne Zeilenende – kein Anhängen")
     eintraege: List[Dict[str, object]] = []
     erwartet_prev = GENESIS
     for idx, zeile in enumerate(roh.splitlines(), start=1):
@@ -413,6 +422,62 @@ def pruefe_belegkette(pfad: Path) -> List[Dict[str, object]]:
     return eintraege
 
 
+LEDGER_LOCK = ".abhaengigkeits_belegkette.lock"
+
+
+@contextmanager
+def _ledger_sperre(pfad: Path):
+    """Exklusive Sperre um LESEN + ANHÄNGEN der Belegkette.
+
+    ANLASS (04.12.2026, Befund aus #1460): Die Kette wird gelesen (`seq`,
+    `prev_sha256`), dann angehängt. Ohne Sperre lesen zwei parallele Läufe
+    denselben Kopf und schreiben BEIDE `seq: 4` mit demselben `prev_sha256`
+    – die Kette ist danach zerrissen (`seq` ist 4, erwartet 5). Genau das
+    stand am 02.12. in `data/abhaengigkeits_schutz_belege.jsonl`.
+
+    Die Sperre ist die Klammer um beide Schritte; sie allein macht das
+    Schreiben aber noch nicht unteilbar – deshalb schreibt `haenge_beleg_an`
+    zusätzlich über eine temporäre Datei + `os.replace` (atomar), und die
+    Gegenprobe `pruefe_belegkette` liest den ENDSTAND.
+
+    Ohne `fcntl` wird fail-closed abgebrochen. Die Sperre schützt Prozesse
+    auf demselben Dateisystem, nicht getrennte CI-Runner oder Git-Merges.
+    """
+    try:
+        import fcntl
+    except ImportError as exc:      # pragma: no cover – Windows
+        raise NichtBelegbar("Belegkette: Dateisperre nicht verfügbar – kein Schreiben") from exc
+    lock = pfad.parent / LEDGER_LOCK
+    lock.parent.mkdir(parents=True, exist_ok=True)
+    handle = None
+    gesperrt = False
+    try:
+        handle = open(lock, "a+", encoding="utf-8")
+        for _ in range(120):               # bis ~30 s auf den Nachbarlauf warten
+            try:
+                fcntl.flock(handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+                gesperrt = True
+                break
+            except BlockingIOError:
+                time.sleep(0.25)
+        if not gesperrt:
+            raise NichtBelegbar(
+                f"{pfad}: Belegkette ist seit 30 s von einem anderen Lauf "
+                "gesperrt – ohne Sperre wäre ein doppelter `seq`-Kopf möglich."
+            )
+        yield True
+    finally:
+        if handle is not None:
+            try:
+                import fcntl
+                if gesperrt:
+                    fcntl.flock(handle.fileno(), fcntl.LOCK_UN)
+            except Exception:  # noqa: BLE001
+                pass
+            finally:
+                handle.close()
+
+
 def haenge_beleg_an(
     pfad: Path,
     *,
@@ -427,6 +492,31 @@ def haenge_beleg_an(
     zeit_utc: Optional[str] = None,
     lauf_id: Optional[str] = None,
 ) -> Dict[str, object]:
+    pfad.parent.mkdir(parents=True, exist_ok=True)
+    with _ledger_sperre(pfad):
+        return _beleg_schreiben(
+            pfad, klasse=klasse, befund_id=befund_id, vorher=vorher,
+            nachher=nachher, geheilte_ghsa=geheilte_ghsa, schritte=schritte,
+            install_skript_pakete=install_skript_pakete, gruende=gruende,
+            zeit_utc=zeit_utc, lauf_id=lauf_id,
+        )
+
+
+def _beleg_schreiben(
+    pfad: Path,
+    *,
+    klasse: str,
+    befund_id: str,
+    vorher: Messbild,
+    nachher: Messbild,
+    geheilte_ghsa: Sequence[str],
+    schritte: Sequence[str],
+    install_skript_pakete: Sequence[str],
+    gruende: Sequence[str],
+    zeit_utc: Optional[str] = None,
+    lauf_id: Optional[str] = None,
+) -> Dict[str, object]:
+    """Kopf lesen, Zeile anfügen, Gegenprobe – UNTER der Sperre des Aufrufers."""
     vorhanden = pruefe_belegkette(pfad) if pfad.exists() else []
     seq = len(vorhanden) + 1
     prev_sha = str(vorhanden[-1]["sha256"]) if vorhanden else GENESIS
@@ -445,11 +535,30 @@ def haenge_beleg_an(
         "gruende": [_saeubere_text(g) for g in gruende],
     }
     eintrag["sha256"] = berechne_beleg_sha(eintrag)
-    pfad.parent.mkdir(parents=True, exist_ok=True)
     zeile = json.dumps(eintrag, sort_keys=True, ensure_ascii=False) + "\n"
-    with pfad.open("a", encoding="utf-8") as handle:
-        handle.write(zeile)
-    # Gegenprobe unmittelbar nach dem Schreiben: Kette muss geschlossen lesbar sein.
+    # ATOMAR (04.12.2026): nicht `open("a")` – ein Abbruch mitten im Anhängen
+    # hinterlässt sonst eine halbe Zeile, und die Kette ist unlesbar. Vollständig
+    # in eine temporäre Datei im selben Verzeichnis schreiben, dann `os.replace`
+    # (auf POSIX und NTFS atomar).
+    fd, tmp_name = tempfile.mkstemp(prefix=".belege-", suffix=".tmp",
+                                    dir=str(pfad.parent))
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as tmp:
+            if pfad.exists():
+                os.fchmod(tmp.fileno(), pfad.stat().st_mode & 0o777)
+            if pfad.exists():
+                tmp.write(pfad.read_text(encoding="utf-8"))
+            tmp.write(zeile)
+            tmp.flush()
+            os.fsync(tmp.fileno())
+        os.replace(tmp_name, pfad)
+    except BaseException:
+        try:
+            os.unlink(tmp_name)
+        except OSError:
+            pass
+        raise
+    # Gegenprobe am ENDSTAND: Kette muss geschlossen lesbar sein.
     pruefe_belegkette(pfad)
     return eintrag
 
