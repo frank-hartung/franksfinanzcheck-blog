@@ -6,85 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Instagram
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:instagram:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstig
- e-tarife-fuer-2026:nutzen:2026-12-05@franksfinanzcheck.de
-DTSTAMP:20261204T235804Z
-DTSTART:20261205T104500Z
-DTEND:20261205T110000Z
-SUMMARY:Instagram: Preisgarantie Gas: So sicherst du günstige Tarife (
- nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so-
- sicherst-du-dir-guenstige-tarife-fuer-2026/
-URL:https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so
- -sicherst-du-dir-guenstige-tarife-fuer-2026/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:instagram:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-a
- nbieterwechsel:nutzen:2026-12-06@franksfinanzcheck.de
-DTSTAMP:20261204T235804Z
-DTSTART:20261206T104500Z
-DTEND:20261206T110000Z
-SUMMARY:Instagram: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Eff
- ektivpreis (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechseln
- -praxis-tipps-fuer-den-anbieterwechsel/
-URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
- n-praxis-tipps-fuer-den-anbieterwechsel/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:instagram:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst
- -du-wo:nutzen:2026-12-08@franksfinanzcheck.de
-DTSTAMP:20261204T235804Z
-DTSTART:20261208T104500Z
-DTEND:20261208T110000Z
-SUMMARY:Instagram: Grundlast messen: Wie viel Strom verbraucht dein Ha
- ushalt (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gru
- ndlast-strom-so-erkennst-du-wo/
-URL:https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gr
- undlast-strom-so-erkennst-du-wo/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:instagram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-10@fr
- anksfinanzcheck.de
-DTSTAMP:20261204T235804Z
-DTSTART:20261210T104500Z
-DTEND:20261210T110000Z
-SUMMARY:Instagram: DSL-Wechselbonus sichern: So sparst du beim Interne
- tvertrag (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sich
- ern/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
- hern/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:instagram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgara
- ntie-gas:nutzen:2026-12-12@franksfinanzcheck.de
-DTSTAMP:20261204T235804Z
-DTSTART:20261212T104500Z
-DTEND:20261212T110000Z
-SUMMARY:Instagram: Sicher heizen: Welche Kosten sind geschützt (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schu
- etzt-dich-eine-preisgarantie-gas/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
- uetzt-dich-eine-preisgarantie-gas/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:instagram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:n
- utzen:2026-12-13@franksfinanzcheck.de
-DTSTAMP:20261204T235804Z
-DTSTART:20261213T104500Z
-DTEND:20261213T110000Z
+ utzen:2026-12-05@franksfinanzcheck.de
+DTSTAMP:20261205T142944Z
+DTSTART:20261205T174500Z
+DTEND:20261205T180000Z
 SUMMARY:Instagram: Geld abheben im Ausland: Wo die Gebühren wirklich e
  ntstehen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
@@ -95,26 +21,85 @@ URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:instagram:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verm
- eiden:nutzen:2026-12-15@franksfinanzcheck.de
-DTSTAMP:20261204T235804Z
-DTSTART:20261215T104500Z
-DTEND:20261215T110000Z
-SUMMARY:Instagram: Gasrechnung senken: Welche Fehler lassen sich vor (
+UID:instagram:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstig
+ e-tarife-fuer-2026:nutzen:2026-12-06@franksfinanzcheck.de
+DTSTAMP:20261205T142944Z
+DTSTART:20261206T104500Z
+DTEND:20261206T110000Z
+SUMMARY:Instagram: Preisgarantie Gas: So sicherst du günstige Tarife (
  nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-fe
- hler-im-spaetsommer-vermeiden/
-URL:https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-f
- ehler-im-spaetsommer-vermeiden/
+ : https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so-
+ sicherst-du-dir-guenstige-tarife-fuer-2026/
+URL:https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so
+ -sicherst-du-dir-guenstige-tarife-fuer-2026/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:instagram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-08@fr
+ anksfinanzcheck.de
+DTSTAMP:20261205T142944Z
+DTSTART:20261208T104500Z
+DTEND:20261208T110000Z
+SUMMARY:Instagram: DSL-Wechselbonus sichern: So sparst du beim Interne
+ tvertrag (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sich
+ ern/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
+ hern/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:instagram:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst
+ -du-wo:nutzen:2026-12-10@franksfinanzcheck.de
+DTSTAMP:20261205T142944Z
+DTSTART:20261210T104500Z
+DTEND:20261210T110000Z
+SUMMARY:Instagram: Grundlast messen: Wie viel Strom verbraucht dein Ha
+ ushalt (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gru
+ ndlast-strom-so-erkennst-du-wo/
+URL:https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gr
+ undlast-strom-so-erkennst-du-wo/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:instagram:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-a
+ nbieterwechsel:nutzen:2026-12-12@franksfinanzcheck.de
+DTSTAMP:20261205T142944Z
+DTSTART:20261212T104500Z
+DTEND:20261212T110000Z
+SUMMARY:Instagram: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Eff
+ ektivpreis (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechseln
+ -praxis-tipps-fuer-den-anbieterwechsel/
+URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
+ n-praxis-tipps-fuer-den-anbieterwechsel/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:instagram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgara
+ ntie-gas:nutzen:2026-12-13@franksfinanzcheck.de
+DTSTAMP:20261205T142944Z
+DTSTART:20261213T104500Z
+DTEND:20261213T110000Z
+SUMMARY:Instagram: Sicher heizen: Welche Kosten sind geschützt (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schu
+ etzt-dich-eine-preisgarantie-gas/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
+ uetzt-dich-eine-preisgarantie-gas/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-17-abos-und-vertraege-stiller-posten-haushaltspl
- an:nutzen:2026-12-17@franksfinanzcheck.de
-DTSTAMP:20261204T235804Z
-DTSTART:20261217T104500Z
-DTEND:20261217T110000Z
+ an:nutzen:2026-12-15@franksfinanzcheck.de
+DTSTAMP:20261205T142944Z
+DTSTART:20261215T104500Z
+DTEND:20261215T110000Z
 SUMMARY:Instagram: Abos und Verträge: Der stille Posten im Haushaltspl
  an (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
@@ -125,9 +110,24 @@ URL:https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-s
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:instagram:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verm
+ eiden:nutzen:2026-12-17@franksfinanzcheck.de
+DTSTAMP:20261205T142944Z
+DTSTART:20261217T104500Z
+DTEND:20261217T110000Z
+SUMMARY:Instagram: Gasrechnung senken: Welche Fehler lassen sich vor (
+ nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-fe
+ hler-im-spaetsommer-vermeiden/
+URL:https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-f
+ ehler-im-spaetsommer-vermeiden/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:instagram:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto
  -ohne-gebuehren:nutzen:2026-12-19@franksfinanzcheck.de
-DTSTAMP:20261204T235804Z
+DTSTAMP:20261205T142944Z
 DTSTART:20261219T104500Z
 DTEND:20261219T110000Z
 SUMMARY:Instagram: Kostenloses Girokonto: Ein Konto ohne Gebühren find

@@ -6,39 +6,39 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Telegram (Kanal)
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:telegram:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verme
- iden:nutzen:2026-12-05@franksfinanzcheck.de
-DTSTAMP:20261204T235804Z
-DTSTART:20261205T060000Z
-DTEND:20261205T061500Z
-SUMMARY:Telegram (Kanal): Gasrechnung senken: Welche Fehler lassen sic
- h vor (nutzen)
+UID:telegram:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige
+ -tarife-fuer-2026:nutzen:2026-12-05@franksfinanzcheck.de
+DTSTAMP:20261205T142944Z
+DTSTART:20261205T170000Z
+DTEND:20261205T171500Z
+SUMMARY:Telegram (Kanal): Preisgarantie Gas: So sicherst du günstige T
+ arife (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-se
- nken-fehler-im-spaetsommer-vermeiden/
-URL:https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-f
- ehler-im-spaetsommer-vermeiden/
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-
+ gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/
+URL:https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so
+ -sicherst-du-dir-guenstige-tarife-fuer-2026/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:telegram:2026-08-17-abos-und-vertraege-stiller-posten-haushaltspla
- n:nutzen:2026-12-06@franksfinanzcheck.de
-DTSTAMP:20261204T235804Z
+UID:telegram:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-an
+ bieterwechsel:nutzen:2026-12-06@franksfinanzcheck.de
+DTSTAMP:20261205T142944Z
 DTSTART:20261206T060000Z
 DTEND:20261206T061500Z
-SUMMARY:Telegram (Kanal): Abos und Verträge: Der stille Posten im Haus
- haltsplan (nutzen)
+SUMMARY:Telegram (Kanal): DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten 
+ und Effektivpreis (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertr
- aege-stiller-posten-haushaltsplan/
-URL:https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-s
- tiller-posten-haushaltsplan/
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-w
+ echseln-praxis-tipps-fuer-den-anbieterwechsel/
+URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
+ n-praxis-tipps-fuer-den-anbieterwechsel/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-
  du-wo:nutzen:2026-12-12@franksfinanzcheck.de
-DTSTAMP:20261204T235804Z
+DTSTAMP:20261205T142944Z
 DTSTART:20261212T060000Z
 DTEND:20261212T061500Z
 SUMMARY:Telegram (Kanal): Grundlast messen: Wie viel Strom verbraucht 
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-13@fra
  nksfinanzcheck.de
-DTSTAMP:20261204T235804Z
+DTSTAMP:20261205T142944Z
 DTSTART:20261213T060000Z
 DTEND:20261213T061500Z
 SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
@@ -68,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
  tie-gas:nutzen:2026-12-19@franksfinanzcheck.de
-DTSTAMP:20261204T235804Z
+DTSTAMP:20261205T142944Z
 DTSTART:20261219T060000Z
 DTEND:20261219T061500Z
 SUMMARY:Telegram (Kanal): Sicher heizen: Welche Kosten sind geschützt 
