@@ -195,6 +195,13 @@ jobs:
           python3 scripts/artefakt_waechter.py
           python3 scripts/konfliktmarker_wache.py --selftest
           python3 scripts/konfliktmarker_wache.py
+          # 04.12.2026: Zwei Fassungen in einer JSON-Datei („Chimäre") sind
+          # gültiges JSON und bleiben deshalb bis zum Gate unsichtbar. Der
+          # Commit-Pfad (scripts/git_sync.sh) prüft seit 04.12. vor jedem
+          # Commit; hier wird zusätzlich der BESTAND gemessen, damit auch
+          # fremde Writer (Dependabot, Hand-Merge) auffallen.
+          python3 scripts/json_einfassung_wache.py --selftest
+          python3 scripts/json_einfassung_wache.py --check
           python3 scripts/artefakt_waechter.py --md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
 
       # Die Faktenfrische-Queue kann syntaktisch gültig sein und trotzdem

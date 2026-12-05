@@ -20,8 +20,8 @@ man anfängt** und **welche Regel gilt, wenn etwas rot ist**.
    → Details: [`README.md`](README.md#ableitungen-folgen-ihrer-quelle--im-selben-commit)
 
 2. **Jeder Bot-Commit geht durch `git_sync.sh`.**
-   Der Trichter macht Fetch-Retry, Rebase, Konfliktheilung und drei
-   Notbremsen (Syntax, Trigger-Vertrag, Merge-Marker). Ein roher
+   Der Trichter macht Fetch-Retry, Rebase, Konfliktheilung und vier
+   Notbremsen (Syntax, Trigger-Vertrag, Merge-Marker, JSON-Einfassung). Ein roher
    `git push` in einem Workflow ist ein Befund der `automationen_wache.py`.
 
 3. **`.gitignore` und Index dürfen sich nicht widersprechen.**
@@ -74,6 +74,7 @@ lesbar über die Check-Runs-API, unabhängig von der Aufbewahrungsfrist.
 | `workflow_aufruf_vertrag.py` | Schalter, die es im Skript nicht gibt | `gate` |
 | `integrity_guard.py` | Drift an versiegelten Dateien | `Integritäts-Siegel` |
 | `konfliktmarker_wache.py` | Merge-Marker in **jedem** Dateityp | Push-Notbremse |
+| `json_einfassung_wache.py` | **zwei Fassungen in einer Datei** (Chimäre): doppelte Schlüssel, halbe JSONL-Zeile, zerrissene Belegkette | Push-Notbremse + `integrity-lock` |
 
 Lokal prüfen, ohne CI:
 

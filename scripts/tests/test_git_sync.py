@@ -98,6 +98,13 @@ class GitSyncTestBase(unittest.TestCase):
         # rein und laufen damit ohne requirements im Wegwerf-Baum.
         shutil.copy2(REPO_ROOT / "scripts" / "trigger_wache.py",
                      seed / "scripts" / "trigger_wache.py")
+        # 04.12.2026: Die JSON-Notbremse braucht ihre Wache UND deren
+        # Schlüsselprüfung. Beide stdlib-rein; ohne sie würde die Bremse in
+        # jedem Test still übersprungen.
+        shutil.copy2(REPO_ROOT / "scripts" / "json_einfassung_wache.py",
+                     seed / "scripts" / "json_einfassung_wache.py")
+        shutil.copy2(REPO_ROOT / "scripts" / "integrity_guard.py",
+                     seed / "scripts" / "integrity_guard.py")
         self._commit(seed, "README.md", "# Start\n", "init")
         subprocess.run(["git", "-C", str(seed), "push", "-q", "origin", "main"], check=True)
 
@@ -308,6 +315,76 @@ class TriggerNotbremseTests(GitSyncTestBase):
         res = self.run_sync(["content: neuer Beitrag", "content/posts/x.md"])
         self.assertEqual(res.returncode, 0, res.stdout + res.stderr)
         self.assertNotIn("Trigger-Wache", res.stdout)
+
+
+class JsonEinfassungTests(GitSyncTestBase):
+    """NOTBREMSE 04.12.2026 – kein Commit/Push mit zwei Fassungen in einer Datei.
+
+    BEFUND: Am 02.12. standen in `data/abhaengigkeits_schutz_vertrag.json` zwei
+    `seit`-Angaben (gültiges JSON, die zweite Fassung gewinnt still) und in
+    `package.json` zwei `ws`-Angaben ohne Komma. Entdeckt wurde das erst im
+    Gate – also nach Merge und Push. Diese Tests halten fest, dass es jetzt im
+    Push-Trichter stoppt, in BEIDEN Modi, und dass eine saubere Datei nicht
+    blockiert wird.
+    """
+
+    CHIMAERE = ('{\n  "npm:ws": {\n    "seit": "2026-12-01",\n'
+                '    "seit": "2026-12-02"\n  }\n}\n')
+
+    def _schreiben(self, repo, pfad: str, inhalt: str) -> Path:
+        ziel = Path(repo) / pfad
+        ziel.parent.mkdir(parents=True, exist_ok=True)
+        ziel.write_text(inhalt, encoding="utf-8")
+        return ziel
+
+    def test_vollmodus_bricht_commit_ab(self):
+        self._schreiben(self.bot_b, "data/vertrag.json", self.CHIMAERE)
+        vorher = self.origin_log()
+        res = self.run_sync(["chore: Vertrag", "data/vertrag.json"])
+        self.assertNotEqual(res.returncode, 0, res.stdout + res.stderr)
+        self.assertIn("JSON-Einfassung", res.stdout + res.stderr)
+        self.assertIn("EINE wählen", res.stdout + res.stderr,
+                      "die Meldung muss die Heilung nennen, nicht nur das Verbot")
+        self.assertEqual(self.origin_log(), vorher, "trotz Bremse wurde gepusht")
+        self.assertNotIn("data/vertrag.json", self.origin_files())
+
+    def test_saubere_datei_geht_durch(self):
+        self._schreiben(self.bot_b, "data/vertrag.json",
+                        '{\n  "npm:ws": {\n    "seit": "2026-12-02"\n  }\n}\n')
+        res = self.run_sync(["chore: Vertrag", "data/vertrag.json"])
+        self.assertEqual(res.returncode, 0, res.stdout + res.stderr)
+        self.assertIn("data/vertrag.json", self.origin_files())
+
+    def test_push_only_sieht_was_der_workflow_schon_committet_hat(self):
+        """Fremde Workflows committen selbst (`git add -A`) – der Index ist
+        dann sauber, nur der HEAD trägt die Chimäre. Die Staged-Prüfung wäre
+        blind; deshalb misst der Push-Modus den vollständigen Stand."""
+        self._commit(self.bot_b, "data/vertrag.json", self.CHIMAERE,
+                     "Workflow: Vertrag zusammengelegt")
+        vorher = self.origin_log()
+        res = self.run_sync(["--push-only"])
+        self.assertNotEqual(res.returncode, 0, res.stdout + res.stderr)
+        self.assertIn("JSON-Einfassung", res.stdout + res.stderr)
+        self.assertEqual(self.origin_log(), vorher, "trotz Bremse wurde gepusht")
+
+    def test_fremde_altlast_blockiert_den_eigenen_push_nicht(self):
+        """Heilung darf nicht an einem fremden Befund hängen bleiben."""
+        self._commit(self.bot_a, "data/altlast.json", self.CHIMAERE, "A: Altlast")
+        subprocess.run(["git", "-C", str(self.bot_a), "push", "-q", "origin", "main"],
+                       check=True)
+        subprocess.run(["git", "-C", str(self.bot_b), "pull", "-q", "--ff-only"],
+                       check=True)
+        self.assertTrue((self.bot_b / "data" / "altlast.json").is_file())
+        self._schreiben(self.bot_b, "data/neu.json", '{"a": 1}\n')
+        res = self.run_sync(["chore: Neu", "data/neu.json"])
+        self.assertEqual(res.returncode, 0, res.stdout + res.stderr)
+        self.assertIn("data/neu.json", self.origin_files())
+
+    def test_halb_angehaengte_jsonl_bricht_ab(self):
+        self._schreiben(self.bot_b, "data/belege.jsonl", '{"seq": 1}\n{"seq": 2')
+        res = self.run_sync(["chore: Belege", "data/belege.jsonl"])
+        self.assertNotEqual(res.returncode, 0, res.stdout + res.stderr)
+        self.assertIn("JSON-Einfassung", res.stdout + res.stderr)
 
 
 class RaceUndKonfliktTests(GitSyncTestBase):

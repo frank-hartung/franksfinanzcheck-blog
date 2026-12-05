@@ -1320,6 +1320,64 @@ trigger_notbremse() {
 #    $1 = staged (Vollbedienung, Standard) | push (--push-only)
 # ========================================================================
 # ========================================================================
+#  KEIN COMMIT MIT ZUSAMMENGELEGTEN JSON-FASSUNGEN (04.12.2026)
+#  ----------------------------------------------------------------------
+#  DIE LÜCKE: `integrity_guard._doppelte_schluessel` erkennt „Chimären" –
+#  zeilenweise übereinandergelegte Fassungen derselben Datei (erstmals #1039
+#  am Siegel, am 02.12. an drei Dateien gleichzeitig). Die Prüfung lief aber
+#  NUR im Gate, also NACH dem Merge und nach dem Bot-Commit. Genau dort, wo
+#  die Chimäre entsteht (`git add -A` über einen automatisch zusammengeführten
+#  Arbeitsbaum), hat sie niemand angesehen.
+#
+#  Am 02.12. war `main` deshalb rot: `package.json` mit `"ws": ">=8.23.0"`
+#  UND `"ws": "8.23.1"` (kein gültiges JSON), der Schutz-Vertrag mit
+#  doppeltem `seit` (GÜLTIGES JSON – fällt nur der Schlüsselprüfung auf) und
+#  eine zerrissene Belegkette (Wettlauf, seit 04.12. gesperrt + atomar).
+#
+#  Diese Notbremse steht deshalb HIER – im einzigen Push-Trichter – und
+#  prüft beide Wege:
+#    staged (Vollbedienung): was gerade committet werden soll
+#    push   (--push-only)  : den vollständigen Stand, weil Fremd-Workflows
+#                            selbst committen (`git add -A`) und längst
+#                            gepusht haben können
+#  Fail-closed. Ohne python3 oder ohne Wache: Warnung, kein Block – dieselbe
+#  Grenze wie bei allen anderen Notbremsen (das Gate misst es ohnehin).
+# ========================================================================
+json_einfassung_notbremse() {
+  local modus="${1:-staged}"
+  if [ "${DRY_RUN:-0}" = "1" ]; then
+    echo "DRY_RUN – JSON-Einfassung wird nicht geprüft."
+    return 0
+  fi
+  if ! command -v python3 >/dev/null 2>&1; then
+    echo "::warning::git_sync.sh: python3 fehlt – JSON-Einfassung ungeprüft."
+    return 0
+  fi
+  if [ ! -f scripts/json_einfassung_wache.py ]; then
+    echo "::error::git_sync.sh: json_einfassung_wache.py fehlt – Prüfung nicht möglich."
+    return 1
+  fi
+  case "$modus" in
+    staged)
+      python3 scripts/json_einfassung_wache.py --staged
+      ;;
+    push)
+      # KEINE GEISELNAHME: gemessen wird nur, was dieser Push mitbringt.
+      # Eine Chimäre, die schon vorher auf `main` lag, ist Sache des Gates –
+      # sonst könnte kein Bot mehr heilen, weil der Heilungs-Commit an einem
+      # fremden Altbefund hängen bliebe. Ohne auflösbares Remote-Ref wird
+      # vollständig geprüft (lieber prüfen als raten – wie #900).
+      if git rev-parse --verify -q "origin/$BRANCH" >/dev/null 2>&1; then
+        python3 scripts/json_einfassung_wache.py --geaendert "origin/$BRANCH"
+      else
+        python3 scripts/json_einfassung_wache.py --check
+      fi
+      ;;
+    *) return 0 ;;
+  esac
+}
+
+# ========================================================================
 #  ABGELEITETE REGISTER FOLGEN IHRER QUELLE – IM SELBEN COMMIT (02.12.2026)
 #  ----------------------------------------------------------------------
 #  DIE KLASSE, zum dritten Mal:
@@ -1550,6 +1608,10 @@ if [ "$PUSH_ONLY" = "1" ]; then
   syntax_notbremse push || exit 1        # #864: kein Push mit kaputtem Skript
   trigger_notbremse push || exit 1       # 22.11.2026: kein Push mit gebrochenem Trigger-Vertrag
   konfliktmarker_notbremse push || exit 1  # #1073+: kein Push mit Merge-Markern
+  # 04.12.2026: Fremd-Workflows committen selbst (`git add -A`) und können
+  # eine Chimäre längst im HEAD tragen – dann ist der Index sauber und die
+  # Staged-Prüfung blind. Hier wird deshalb der vollständige Stand geprüft.
+  json_einfassung_notbremse push || exit 1  # kein Push mit zwei Fassungen
   sync_und_push    || exit 1
   echo "git_sync.sh: Push erfolgreich."
   sync_ok
@@ -1630,6 +1692,15 @@ fi
 if ! konfliktmarker_notbremse staged; then
   git reset -q || true
   echo "::error::git_sync.sh: Commit abgebrochen (Konfliktmarker-Notbremse). Keine Änderung gepusht."
+  exit 1
+fi
+
+# 04.12.2026: Kein Commit mit zusammengelegten JSON-Fassungen (Chimären).
+# Steht bewusst NACH den anderen Notbremsen: Syntax/Marker sind billiger und
+# erklären den häufigeren Fall schneller.
+if ! json_einfassung_notbremse staged; then
+  git reset -q || true
+  echo "::error::git_sync.sh: Commit abgebrochen (JSON-Einfassung). Eine Datei trägt zwei Fassungen – EINE wählen, nicht Kommas nachtragen. Reparatur: docs/BETRIEB-WARTUNGSLEITFADEN.md"
   exit 1
 fi
 
