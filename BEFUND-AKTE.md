@@ -2,11 +2,11 @@
 
 _Stand 2026-12-05 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**404 offene Befunde auf 105 Seiten · davon 60 Live-Seiten mit 235 Befunden · ältester 36 Tage · Frist 14 Tage.**
+**416 offene Befunde auf 105 Seiten · davon 60 Live-Seiten mit 238 Befunden · ältester 36 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 404 |
+| Offene Befunde | 416 |
 | Seiten betroffen | 105 (davon live: 60) |
 | Text seit dem Befund geändert | 318 |
 | Altbestand ohne Fassungs-Hash | 5 |
@@ -33,7 +33,7 @@ _Stand 2026-12-05 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 323 von 404 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Diese Prüfung kann dir die Maschine nicht abnehmen – sie darf sie aber auch nicht verhindern.
+> **Wichtig – betrifft 323 von 416 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Diese Prüfung kann dir die Maschine nicht abnehmen – sie darf sie aber auch nicht verhindern.
 
 ## Seiten
 
@@ -505,7 +505,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden ab16029999747466a63
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b057dee3603e09f494b5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn` · **LIVE** (blockiert) · Risikoklasse erhoeht · 5 Befund(e)
+### `2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn` · **LIVE** (blockiert) · Risikoklasse erhoeht · 8 Befund(e)
 
 Datei: `content/posts/2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn/index.md`
 
@@ -516,6 +516,9 @@ Datei: `content/posts/2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn/inde
 | `7601167c9f3560093fb0` | luecke | 28 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Behauptung, dass Warmwasser in der Heizkostenabrechnung üblicherweise als eigener Block ausgewiesen wird, fehlt eine Quellenangabe. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 | `7efbcd7a4275fe1577bb` | luecke | 28 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Verweise auf die Verbraucherzentrale (Tipps zum Heizkosten sparen, Heizung optimieren) können nicht mit den angegebenen Fundstellen belegt werden. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 | `971a719f94ca492f640e` | luecke | 28 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Preis von 0,30 € pro Kilowattstunde in der Modellrechnung ist nicht mit einer Quelle belegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `14a502160c6c539cc949` | praezision | 0 T | Text unverändert seit dem Befund | Bei Kostensteigerungen wird nur zur Nachfrage geraten; aktuelle Urteile zeigen jedoch, dass Preiserhöhungen (wie bei ExtraEnergie) unzulässig sein können und rechtlich angefochten werden sollten. | – |
+| `6f15e221c937801bf8c6` | luecke | 0 T | Text unverändert seit dem Befund | Der Ratgeber rät zur Nutzung des eigenen Tarifs für Berechnungen, lässt aber die laut vzbv für 49 % der Haushalte unklare Unterscheidung zwischen Grundversorgung und Sonderverträgen aus. | – |
+| `955e7ce750cd60cbfb4c` | praezision | 0 T | Text unverändert seit dem Befund | Die Annahme einer stabilen Tarifbasis ist riskant, da Anbieter trotz langjähriger Preisgarantien die Belieferung kurzfristig einstellen können, was Sammelklagen der VZBV nach sich zieht. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 278d89267d9122a1e9d8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -523,6 +526,9 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 450c3aa629342062825
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7601167c9f3560093fb0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7efbcd7a4275fe1577bb --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 971a719f94ca492f640e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 14a502160c6c539cc949 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6f15e221c937801bf8c6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 955e7ce750cd60cbfb4c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser` · **LIVE** (blockiert) · Risikoklasse standard · 5 Befund(e)
@@ -1153,7 +1159,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6c8716aa989c64b340d
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden da7567cdffcbf8e622d2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen` · nicht im Live-Bestand · 4 Befund(e)
+### `2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen` · nicht im Live-Bestand · 7 Befund(e)
 
 Seite: `2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen`
 
@@ -1163,12 +1169,18 @@ Seite: `2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen`
 | `843ec148e23841b7bf35` | luecke | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der als Handlungsschritt empfohlene '4K-Prüfpfad' wird im Text nicht erläutert und ist in der genannten Quelle nicht enthalten. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `def43a04853be4c35f7f` | luecke | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Preisprognose (Anstieg in den letzten 3 Wochen) und der empfohlene Buchungsvorlauf (3-4 Wochen) sind Marktdaten ohne Beleg durch die Fachquelle. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `f064ea49ccefde26aef9` | praezision | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Das Versprechen, CHECK24 vergleiche 'alle großen Anbieter', ist ein Vollständigkeitsversprechen ohne Nennung von Auswahlkriterien oder der Marktabdeckung. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `9d7beece3f3b4d9525a9` | praezision | 0 T | Text unverändert seit dem Befund | Die Zusicherung eines 'ehrlichen Preises' auf Portalen ignoriert die rechtliche Praxis intransparenter Preisgestaltung in der Reisebranche. | – |
+| `cbc38336cac13950beaf` | praezision | 0 T | Text unverändert seit dem Befund | Die Behauptung geräteabhängiger Preise (Handy vs. Tablet) ist eine Marktdaten-Aussage ohne Beleg oder eigene Messung. | – |
+| `f8974e370153e12df1f8` | praezision | 0 T | Text unverändert seit dem Befund | Das Versprechen einer Marktübersicht ('viele Firmen auf einen Blick') ist ohne Nennung von Auswahlkriterien unpräzise; Portale zeigen systembedingt nur eine Auswahl. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 785eee76d888bb05ad96 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 843ec148e23841b7bf35 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden def43a04853be4c35f7f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f064ea49ccefde26aef9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9d7beece3f3b4d9525a9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden cbc38336cac13950beaf --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f8974e370153e12df1f8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag` · nicht im Live-Bestand · 3 Befund(e)
@@ -1187,7 +1199,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden bd5ee70c85ec7db78f2
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f83f21c1f2e2012f672e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-11-06-guenstige-fluege-fuer-den-spaetsommer-finden` · nicht im Live-Bestand · 5 Befund(e)
+### `2026-11-06-guenstige-fluege-fuer-den-spaetsommer-finden` · nicht im Live-Bestand · 7 Befund(e)
 
 Seite: `2026-11-06-guenstige-fluege-fuer-den-spaetsommer-finden`
 
@@ -1198,6 +1210,8 @@ Seite: `2026-11-06-guenstige-fluege-fuer-den-spaetsommer-finden`
 | `5b427fb4f05b475d9a89` | luecke | 28 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Empfehlung, Flüge vier bis acht Wochen im Voraus zu buchen, weil die Preise dann am niedrigsten seien, wird nicht belegt. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `e933e34672f0b6464d1e` | luecke | 28 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel behauptet, dass im Spätsommer die Nachfrage nach Flügen sinkt und dadurch die Preise fallen, ohne dafür eine Quelle anzugeben. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `eb6a47df5535fa267a82` | luecke | 28 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptet wird, dass Kombi‑Deals für Flug + Mietwagen typischerweise 5–15 % Einsparungen bringen, ohne Nachweis. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `25fda880eb9b6c145912` | luecke | 0 T | Text unverändert seit dem Befund | Kombinierte Buchungen von Flug und Mietwagen sparen häufig zwischen 5 % und 15 % vom Gesamtpreis. | – |
+| `ab787947c9864bc71c9d` | luecke | 0 T | Text unverändert seit dem Befund | Fliegen Sie lieber am Dienstag oder Mittwoch – diese Wochentage sind günstiger als Freitag oder Sonntag. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0e68294e193918d5b5b0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1205,9 +1219,11 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4d91ef71fa76febdb76
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5b427fb4f05b475d9a89 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e933e34672f0b6464d1e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden eb6a47df5535fa267a82 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 25fda880eb9b6c145912 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ab787947c9864bc71c9d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `strom-sparen` · nicht im Live-Bestand · 3 Befund(e)
+### `strom-sparen` · nicht im Live-Bestand · 7 Befund(e)
 
 Seite: `strom-sparen`
 
@@ -1216,11 +1232,19 @@ Seite: `strom-sparen`
 | `0f248aaad2d2b8d87d0d` | luecke | 28 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die im Marktradar angegebenen Durchschnittspreise für Strom (37,3 ct/kWh) und Gas (12,23 ct/kWh) werden ohne Quellenangabe genannt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 | `3a69bd57886154a18b8e` | luecke | 28 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Aussage, dass bei Preiserhöhungen ein gesetzliches 14‑tägiges Sonderkündigungsrecht besteht, fehlt eine rechtliche Quellenangabe. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 | `4f777954306ac7b21e03` | luecke | 28 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Behauptung, dass ein Lieferantenwechsel und ein technischer Anschlusswechsel nicht dasselbe seien, wird nicht durch eine Quelle belegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `0f50e78c8667f4664ceb` | luecke | 0 T | Text unverändert seit dem Befund | Die Bundesnetzagentur führt aktuell Aufsichtsverfahren gegen Energielieferanten durch; die Aufsicht betrifft somit nicht nur Netzentgelte, sondern auch das Marktverhalten. | – |
+| `77870ec75dd5e8324253` | luecke | 0 T | Text unverändert seit dem Befund | Die begriffliche Abgrenzung zwischen Grundversorgung und Sonderverträgen ist für Leser kritisch, da laut vzbv 49 % der Haushalte den Unterschied nicht kennen. | – |
+| `adbfefe154a975920617` | praezision | 0 T | Text unverändert seit dem Befund | Neben der Kündigung können Preiserhöhungen auch rechtlich unzulässig sein; das OLG Hamm gab einer Sammelklage gegen ExtraEnergie wegen unzulässiger Erhöhungen statt. | – |
+| `dac275902f249cdce8c8` | praezision | 0 T | Text unverändert seit dem Befund | Preisgarantien schützen nicht vor einer kurzfristigen Einstellung der Belieferung durch den Anbieter, wie der Fall der Marke „grüüün“ (Münch Energie) zum 31.10.2026 zeigt. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0f248aaad2d2b8d87d0d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3a69bd57886154a18b8e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4f777954306ac7b21e03 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0f50e78c8667f4664ceb --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 77870ec75dd5e8324253 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden adbfefe154a975920617 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden dac275902f249cdce8c8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-22-strompreis-2026-herbst-check-fuer-deine-stromkosten` · nicht im Live-Bestand · 4 Befund(e)
