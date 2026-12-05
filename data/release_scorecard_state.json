@@ -1,5 +1,8 @@
 {
   "version": 1,
+  "generated_at": "2026-12-05T16:13:27Z",
+  "modus": "live",
+  "commit": null,
   "generated_at": "2026-12-05T14:15:17Z",
   "modus": "live",
   "commit": "d972903fe9d9bfe027eeebef45e2c1a8ca9635eb",
@@ -49,7 +52,7 @@
     "sockel": 11,
     "empfohlenes_budget": 11,
     "empfehlung_erreicht": true,
-    "hartes_limit": 21,
+    "hartes_limit": 23,
     "spitze_geprueft": 54
   },
   "ursachen": [
@@ -61,9 +64,7 @@
       "quelle": "scripts/faktenfrische_befund_ledger.py (via publish_gate.fakten_befund_failures)",
       "artikel": [
         "2026-08-10-dsl-wechselbonus-sichern",
-        "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
         "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden",
-        "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
         "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
         "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke",
         "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
@@ -121,7 +122,7 @@
         "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
         "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen"
       ],
-      "anzahl": 60
+      "anzahl": 58
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -188,6 +189,11 @@
     }
   ],
   "befundlage": {
+    "offen": 393,
+    "seiten": 103,
+    "live_befunde": 224,
+    "live_seiten": 58,
+    "ueberholt": 309,
     "offen": 416,
     "seiten": 105,
     "live_befunde": 238,
@@ -197,12 +203,11 @@
     "nicht_entscheidbar": 0,
     "aeltester_tage": 36,
     "frist_tage": 14,
+    "ueber_frist": 256,
     "ueber_frist": 262,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 2,
-      "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas": 5,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 4,
-      "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 6,
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 8,
       "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke": 3,
       "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 4,
@@ -278,7 +283,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -289,13 +294,15 @@
       ]
     },
     "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas": {
+      "sha256": "782029a0d044fe630d0e4a0d0ef62acca1993611e3633258bd6846e6bb0e0299",
+      "urteil": "freigabe-reif",
       "sha256": "b5f27f2927cc49455d418ecb5fd1613d2e8f81f04251e20ed83832ba10ce310e",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -303,6 +310,8 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
+      "siegel_drift": "unverändert",
+      "checks": []
       "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
@@ -357,13 +366,15 @@
       ]
     },
     "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": {
+      "sha256": "e6afc8277962863f277c37dd87cd89cbc1d6dc7711d28f3d564117374c504be8",
+      "urteil": "freigabe-reif",
       "sha256": "ad5f44c9d136d7699f564cf34c19bdc5ed918b8eab22dbdc1cfb1ad5cc2add44",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -372,14 +383,7 @@
       },
       "naechste_pruefung": "2027-01-01",
       "siegel_drift": "geändert – neu geprüft",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "30caa57be394afb62947 (luecke): Für den angeführten BDEW-Durchschnittspreis von 11,93 Cent/kWh fehlt in den Recherche-Fundstellen ein entsprechender Beleg.; 32a3ea879f2cf126b3a7 (luecke): Der Artikel lässt den in der Quelle explizit genannten Regulierungsrahmen der 'Unternehmenspflichten' unerwähnt, der für den Schutz der Verbraucher beim Anbieterwechsel zentral ist.; 58c4402b0ff3bc45d5cc (luecke):"
-        }
-      ]
+      "checks": []
     },
     "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": {
       "sha256": "ee7d4c0c6f5f6c58e115ab77968bc2be4496533f857b4227a3f879590585429d",
@@ -575,7 +579,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-04",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1647,7 +1651,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1957,7 +1961,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2131,7 +2135,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2454,7 +2458,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     }
   }
