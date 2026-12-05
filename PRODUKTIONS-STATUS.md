@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-05 00:11 UTC  
+**Stand:** 2026-12-05 02:22 UTC  
 **Stufe:** P1  
-**Befund:** Am letzten Publikationstag (Freitag, 2026-12-04) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 12 von Gates gehalten (ältester 19 Tage: faktenfrische: 5fbc934e00d504cf392c (luecke): In Deutschland fallen für den Wechsel des Gasanbieters normalerweise keine Gebühren an.; eb758627f22255c605e6 (luecke): Eine Preisg…)
+**Befund:** Am letzten Publikationstag (Freitag, 2026-12-04) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 12 von Gates gehalten (ältester 19 Tage: faktenfrische: 4232b77745f1559839a5 (luecke): Der Referenzwert für den Strompreis (0,35 €/kWh) wird als Rechenbasis genutzt, findet sich aber nicht in der Fachquelle der Bundesn…)
 
 | Kennzahl | Wert |
 |---|---|
