@@ -80,6 +80,33 @@ class HeilerSatzgrenzeTests(unittest.TestCase):
                          'Das ist ein Modellwert.')
         self.assertEqual(sprachkern.pflicht_marker_funde(neu), [])
 
+    def test_vorherige_saetze_bleiben_unveraendert(self):
+        zeile = 'Nicht pauschal zusagen. Der Tarif kostet 460 €. Prüfe selbst.'
+        self.assertEqual(rs._kennzeichnung_ans_satzende(zeile, 'als Modellwert'),
+                         'Nicht pauschal zusagen. Der Tarif kostet 460 €; '
+                         'das ist ein Modellwert. Prüfe selbst.')
+
+    def test_eu_norm_bleibt_ungeheilt_und_rs5_offen(self):
+        norm = ('Das lässt sich nicht pauschal zusagen. Die DSGVO (Verordnung '
+                '(EU) 2016/679) regelt die Verarbeitung personenbezogener Daten. '
+                'Du kannst Auskunft verlangen.')
+        self.assertTrue(rs._reserve_numeric_claim_findings(norm))
+        self.assertEqual(rs._heal_rs5_block(norm, 2), (norm, 2))
+        self.assertEqual(rs.fix_rs4_rs5_deterministic(norm), (norm, []))
+        for text in ('Verordnung (EG) 1234/567 gilt',
+                     'Die Fluggastrechte-Verordnung (EG) Nr. 261/2004 gilt.',
+                     'Die Verordnung (EU) 2016/679 nennt 460 €.'):
+            self.assertTrue(rs._reserve_numeric_claim_findings(text))
+            self.assertEqual(rs._kennzeichnung_ans_satzende(text, 'als Modellwert'), text)
+
+    def test_norm_schuetzt_keinen_folgenden_zahlensatz(self):
+        text = 'Verordnung (EU) 2016/679 gilt. Der Tarif kostet 460 €.'
+        neu = rs._kennzeichnung_ans_satzende(text, 'als Modellwert')
+        self.assertEqual(neu, 'Verordnung (EU) 2016/679 gilt. '
+                         'Der Tarif kostet 460 €; das ist ein Modellwert.')
+        self.assertTrue(rs._reserve_numeric_claim_findings(neu),
+                        'Der Rechtsnorm-Befund muss offen bleiben')
+
     def test_heiler_ist_idempotent(self):
         zeile = 'Der Tarif kostet 460 €. Rechne nach.'
         einmal = rs._kennzeichnung_ans_satzende(zeile, 'als Beispielwert')

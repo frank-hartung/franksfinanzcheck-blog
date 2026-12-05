@@ -86,16 +86,20 @@ def _config() -> dict:
 
 def live_seiten() -> dict[str, dict]:
     """slug → {urteil, risikoklasse} aus dem Scorecard-Siegel (eine Quelle)."""
-    try:
-        data = json.loads(SCORECARD_STATE.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return {}
-    artikel = data.get("artikel") if isinstance(data, dict) else None
-    if not isinstance(artikel, dict):
-        return {}
+    # Ein kaputtes oder fehlendes Siegel ist nicht gleichbedeutend mit
+    # „keine Live-Seiten“: sonst überschreibt --schreiben die Akte samt
+    # F4-Vorlage mit einer scheinbar leeren Arbeitsliste. Derselbe strenge
+    # JSON-Leser wie beim Ledger weist auch doppelte Schlüssel ab.
+    data = ledger._json_object(SCORECARD_STATE)
+    artikel = data.get("artikel")
+    if (data.get("modus") != "live" or not isinstance(artikel, dict)
+            or not artikel or any(not isinstance(a, dict) for a in artikel.values())):
+        raise ledger.LedgerFehler(
+            f"{SCORECARD_STATE.name}: gültiger Live-Artikelbestand fehlt; "
+            "Befund-Akte nicht erzeugt oder geprüft")
     return {str(slug): {"urteil": str(a.get("urteil") or ""),
                         "risikoklasse": str(a.get("risikoklasse") or "")}
-            for slug, a in artikel.items() if isinstance(a, dict)}
+            for slug, a in artikel.items()}
 
 
 def entfernte_slugs() -> set[str]:

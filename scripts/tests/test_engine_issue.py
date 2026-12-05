@@ -323,6 +323,37 @@ class AbgleichVerhalten(unittest.TestCase):
         self.assertEqual(rc, 2)
         self.assertIn("nicht angelegt", meldung)
 
+    def test_titel_fehler_nach_kommentar_oder_reopen_ist_nicht_gruen(self):
+        lage = dict(ei.quoten_lage(DI, posts(MO), 2), _posts=posts(MO))
+        for offen, geschlossen, erwartet in (
+                (self._eintrag(601, MO), None, 'kommentiert'),
+                (None, self._eintrag(601, MO), 'wieder geöffnet')):
+            with self.subTest(aktion=erwartet):
+                self.aufrufe.clear()
+                stub = self._stub(offen=offen, geschlossen=geschlossen)
+
+                def gh(*args):
+                    if args[:2] == ('issue', 'edit'):
+                        self.aufrufe.append(args)
+                        return subprocess.CompletedProcess(args, 1, '', 'API Fehler')
+                    return stub(*args)
+
+                rc, meldung = ei.abgleichen(lage, gh=gh)
+                self.assertEqual(rc, 2)
+                self.assertIn(erwartet, meldung)
+                self.assertIn('Titel nicht aktualisiert', meldung)
+                self.assertIn(('issue', 'edit'), [a[:2] for a in self.aufrufe])
+                self.assertNotIn(('issue', 'create'), self._aktionen())
+
+    def test_gleicher_titel_ist_idempotent_ohne_edit(self):
+        lage = dict(ei.quoten_lage(DI, posts(MO), 2), _posts=posts(MO))
+        aufrufe = []
+        def gh(*args):
+            aufrufe.append(args)
+            return subprocess.CompletedProcess(args, 0, json.dumps({'title': ei.titel(lage)}), '')
+        self.assertTrue(ei._titel_setzen('601', lage, gh=gh))
+        self.assertEqual([a[:2] for a in aufrufe], [('issue', 'view')])
+
     def test_ungueltige_issue_liste_oeffnet_keinen_neuen_kanal(self):
         lage = dict(ei.quoten_lage(DI, posts(MO), 2), _posts=posts(MO))
         for antwort in ("", "kaputt", "{}", "[null]"):
