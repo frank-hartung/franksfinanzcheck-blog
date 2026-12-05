@@ -1,5 +1,5 @@
-generated_at: '2026-12-04T04:47:41Z'
-day: '2026-12-04'
+generated_at: '2026-12-05T12:36:35Z'
+day: '2026-12-05'
 mode: deterministic
 teams:
   trending:
@@ -251,57 +251,57 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 7 Gewohnheiten für finanzielle Freiheit
-    pillar: frugalismus
+  - topic: Günstige Kreditkarten für den Alltag finden
+    pillar: konto-karten
     signal: niche_hook
-    source: topics:7 Gewohnheiten für finanzielle Freiheit
-    score: 0.55
-    keywords: []
-  - topic: 'Berufsunfähigkeitsversicherung für Schreibtischtäter: Auf diese 3 Klauseln
-      kommt es an'
-    pillar: versicherungen
-    signal: niche_hook
-    source: 'topics:Berufsunfähigkeitsversicherung für Schreibtischtäter: Auf diese
-      3 Klauseln kommt es an'
+    source: topics:Günstige Kreditkarten für den Alltag finden
     score: 0.55
     keywords:
-    - BU Versicherung Bürojob
-    - Berufsunfähigkeit abstrakte Verweisung
-    - BU Vergleich Rechner
-    - Sinnvolle Versicherungen Angestellte
-  - topic: Die 50-30-20-Regel einfach erklärt
-    pillar: frugalismus
+    - Kreditkarte
+    - Günstige Karten
+    - Alltag
+  - topic: Günstigen Ratenkredit mit Bestzins sichern
+    pillar: konto-karten
     signal: niche_hook
-    source: topics:Die 50-30-20-Regel einfach erklärt
+    source: topics:Günstigen Ratenkredit mit Bestzins sichern
     score: 0.55
-    keywords: []
-  - topic: Die besten Mietwagen-Anbieter für junge Fahrer
+    keywords:
+    - Kreditvergleich
+    - Ratenkredit günstig
+    - Umschuldung sparen
+  - topic: Mietwagen-Kosten im Ausland minimieren
     pillar: mietwagen
     signal: niche_hook
-    source: topics:Die besten Mietwagen-Anbieter für junge Fahrer
+    source: topics:Mietwagen-Kosten im Ausland minimieren
     score: 0.55
     keywords:
-    - Mietwagen-Anbieter
-    - junge Fahrer
-    - Mietwagen-Tarife
-  - topic: Energiekosten senken mit intelligenten Heizsystemen
+    - Mietwagen
+    - Ausland
+    - Kosten minimieren
+  - topic: Mietwagen-Verträge vor dem Urlaub checken
+    pillar: mietwagen
+    signal: niche_hook
+    source: topics:Mietwagen-Verträge vor dem Urlaub checken
+    score: 0.55
+    keywords:
+    - Mietwagen
+    - Verträge
+    - Urlaub
+  - topic: Wie du deine monatlichen Ausgaben reduzieren kannst
+    pillar: frugalismus
+    signal: niche_hook
+    source: topics:Wie du deine monatlichen Ausgaben reduzieren kannst
+    score: 0.55
+    keywords: []
+  - topic: 'Ökostrom wechseln: Günstig und seriös im Vergleich'
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Energiekosten senken mit intelligenten Heizsystemen
+    source: 'topics:Ökostrom wechseln: Günstig und seriös im Vergleich'
     score: 0.55
     keywords:
-    - Energiekosten
-    - Heizsysteme
-    - Energiesparen
-  - topic: 'Smart Home: Diese Geräte sparen wirklich Strom'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Smart Home: Diese Geräte sparen wirklich Strom'
-    score: 0.55
-    keywords:
-    - Smart Home
-    - Energie sparen
-    - Smarte Steckdosen
+    - Ökostrom Anbieter wechseln
+    - grüner Strom günstig
+    - Ökostrom Tarife vergleichen
 live_web:
   enabled: false
   findings: []
