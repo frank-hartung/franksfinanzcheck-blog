@@ -31,3 +31,5 @@
 {"ts": "2026-12-05T12:52:17Z", "module": "fix_linebreaks", "action": "apply", "input": {"files": 1}, "output": {"changes": 0}, "status": "ok", "critical": false, "commit": null}
 {"ts": "2026-12-05T12:52:17Z", "module": "fix_dash_eol", "action": "apply", "input": {"files": 1}, "output": {"changes": 1}, "status": "ok", "critical": false, "commit": null}
 {"ts": "2026-12-05T12:54:47Z", "module": "fix_spaces", "action": "apply", "input": {"files": 163}, "output": {"fixes": 0}, "status": "ok", "critical": false, "commit": null}
+{"ts": "2026-12-05T13:33:04Z", "module": "pinterest_link_guard", "action": "local", "input": {"targets": 97}, "output": {"problems": 0}, "status": "ok", "critical": false, "commit": null}
+{"ts": "2026-12-05T13:33:04Z", "module": "secrets_age_guard", "action": "verify", "input": {"vars": ["PINTEREST_ACCESS_TOKEN"]}, "output": {"PINTEREST_ACCESS_TOKEN": "dead"}, "status": "error", "critical": true, "commit": null}
