@@ -335,6 +335,19 @@ jobs:
                   --json number,title --jq '.[] | select(.title == env.GOV_TITLE) | .number' \
                   | head -n 1)"
           echo "Entscheidung: action=$ACTION verdict=$VERDICT fingerprint=$FP offenes Issue=${OPEN:-keins}"
+          # KI-Autopilot (data/betriebsmodell.yaml): keine Aufgaben-Tickets an
+          # Menschen – der Governance-Bericht bleibt Lauf-Ergebnis. Exit 1 =
+          # gesperrt; jeder andere Ausgang gilt als Altmodus (Issue wie bisher).
+          TICKETS_RC=0
+          python3 scripts/betriebsmodell.py --tickets-erlaubt >/dev/null 2>&1 || TICKETS_RC=$?
+          if [ "$TICKETS_RC" = "1" ]; then
+            if [ -n "$OPEN" ]; then
+              gh issue close "$OPEN" --repo "$GITHUB_REPOSITORY" \
+                --comment "Geschlossen: Der Blog läuft im KI-Autopilot (data/betriebsmodell.yaml). Governance-Befunde stehen weiter im Lauf-Bericht ([Run ${GITHUB_RUN_ID}](${RUN})) – kein menschlicher Handlungsbedarf."
+            fi
+            echo "→ KI-Autopilot aktiv – kein Governance-Issue."
+            exit 0
+          fi
           case "$ACTION" in
             report)
               if [ -n "$OPEN" ]; then

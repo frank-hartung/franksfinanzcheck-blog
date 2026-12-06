@@ -2,7 +2,7 @@
 title: "Über mich und diesen Blog"
 description: "Über Frank Hartung und FranksFinanzcheck: Verantwortlichkeiten, Methodik, Quellenprüfung und transparente Finanzierung."
 draft: false
-lastmod: 2026-10-25
+lastmod: 2026-12-06
 showToc: true
 ---
 
@@ -11,7 +11,7 @@ showToc: true
   <div style="flex:1 1 320px;">
     <p style="margin:0 0 4px; font-size:.85em; font-weight:700; letter-spacing:.06em; color:#0E5A43;">AUTOR &AMP; BETREIBER</p>
     <h2 style="margin:0 0 10px; font-family:'Inter',sans-serif; font-weight:800; font-size:1.9em; color:#2E2E33;">Frank Hartung</h2>
-    <p style="margin:0 0 12px; font-size:1.02em; line-height:1.6; color:#333;">Mein Name ist <strong>Frank Hartung</strong>. Ich betreibe FranksFinanzcheck und verantworte die redaktionelle Einordnung. Quellen, Zahlenprüfungen und fachliche Freigaben weisen wir getrennt und direkt am jeweiligen Artikel aus.</p>
+    <p style="margin:0 0 12px; font-size:1.02em; line-height:1.6; color:#333;">Mein Name ist <strong>Frank Hartung</strong>. Ich betreibe FranksFinanzcheck und trage als Herausgeber die Verantwortung. Die Texte entstehen mit KI und werden nach festen Regeln automatisch gepflegt. Quellen, Zahlenprüfungen und – wo vorhanden – menschliche Fachfreigaben stehen getrennt und direkt am jeweiligen Artikel.</p>
     <p style="margin:0; font-size:.9em; color:#555;"><strong>Kontakt:</strong> kontakt@franksfinanzcheck.de · <a href="https://www.pinterest.de/franksfinanzcheck/" rel="me" style="color:#0E5A43;">Pinterest</a></p>
   </div>
 </div>
@@ -26,9 +26,9 @@ Das bedeutet auch: Ein Wechsel ist nie das Ziel an sich. Erst wenn Preis, Leistu
 
 ## Verantwortung und Nachweise
 
-- **Klare Autorenschaft:** Frank Hartung ist für Text und redaktionelle Einordnung verantwortlich.
+- **Klare Verantwortung:** Frank Hartung ist als Herausgeber für Text und redaktionelle Einordnung verantwortlich. Geschrieben und gepflegt werden die Texte mit KI; darum trägt jeder Artikel den Hinweis „Mit KI erstellt oder bearbeitet“.
 - **Sichtbare Belegketten:** Externe Quellen stehen mit Herausgeber, Datum und Quellen-ID direkt am Artikel.
-- **Getrennte Fachfreigabe:** Bei Baufinanzierung, Altersvorsorge, Krediten und Versicherungen nennt ein freigegebener Beitrag zusätzlich Prüfperson, Rolle, geprüfte Aussagen und Zahlen sowie den nächsten Review-Termin.
+- **Getrennte Fachfreigabe:** Bei Baufinanzierung, Altersvorsorge, Krediten und Versicherungen nennt ein freigegebener Beitrag zusätzlich Prüfperson, Rolle, geprüfte Aussagen und Zahlen sowie den nächsten Review-Termin. Beiträge der Risikoklasse „hoch“ gehen ohne gültige Fachprüfung nicht online; läuft die Prüfung ab, nimmt das System sie automatisch offline.
 - **Keine Schein-Erfahrung:** Persönliche Tests oder Erfahrungen werden nur ausgewiesen, wenn ein dokumentierter Eigenbeleg referenziert ist. Autorenschaft allein ist kein Fachprüfsiegel.
 - **Transparente Finanzierung:** Partnerlinks werden vor dem ersten kommerziellen Link offengelegt; Affiliate-Partner gelten nie als fachliche Belegquelle.
 
@@ -42,6 +42,7 @@ Das bedeutet auch: Ein Wechsel ist nie das Ziel an sich. Erst wenn Preis, Leistu
 2. **Aussagen verankern:** Entscheidungsrelevante Kernaussagen und jede materielle Euro-/Prozentangabe werden über exakte Textfundstellen mit dem Prüfprotokoll verbunden.
 3. **Risikobasiert freigeben:** Hochrisiko-Inhalte benötigen eine dokumentierte fachliche Prüfung und einen nächsten Review innerhalb von höchstens 45 Tagen.
 4. **Fassung schützen:** Ein Hash bindet Freigabe, Text, Quellen und Prüfprotokoll. Eine spätere Änderung macht die Freigabe ungültig.
+5. **Täglich pflegen (KI-Autopilot):** Seit Dezember 2026 prüft eine KI den Bestand jeden Tag nach festen Regeln. Sie darf eine Aussage nur streichen, abschwächen oder als Beispiel kennzeichnen – neue Zahlen, Quellen oder Links fügt sie nie hinzu. Wie das genau abläuft, steht in der [Methodik](/methodik/).
 
 ---
 

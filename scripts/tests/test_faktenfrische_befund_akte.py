@@ -229,6 +229,22 @@ class ScorecardQuelleTests(unittest.TestCase):
                 self.assertEqual(akte.live_seiten(), {
                     'seite': {'urteil': 'blockiert', 'risikoklasse': 'hoch'}})
 
+    def test_deploy_siegel_kandidaten_traegt_denselben_live_bestand(self):
+        """Der Deploy schreibt `modus: kandidaten` – mit vollem Live-Bestand.
+
+        Realer Fall 06.12.2026 (Commit 075c40f60): Nach dem ersten grünen
+        Deploy seit Tagen war die Akte nicht mehr erzeugbar, weil nur
+        `live` galt. Abgelehnt bleiben unbekannte Modi (siehe oben).
+        """
+        with tempfile.TemporaryDirectory() as tmp:
+            pfad = Path(tmp) / 'scorecard.json'
+            pfad.write_text(json.dumps({'modus': 'kandidaten', 'artikel': {
+                'seite': {'urteil': 'freigabe-reif', 'risikoklasse': 'standard'}}}),
+                encoding='utf-8')
+            with mock.patch.object(akte, 'SCORECARD_STATE', pfad):
+                self.assertEqual(akte.live_seiten(), {
+                    'seite': {'urteil': 'freigabe-reif', 'risikoklasse': 'standard'}})
+
     def test_defekte_quelle_verhindert_schreiben_der_akte(self):
         with tempfile.TemporaryDirectory() as tmp:
             pfad = Path(tmp) / 'scorecard.json'

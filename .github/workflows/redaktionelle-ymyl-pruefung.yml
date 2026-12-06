@@ -223,6 +223,21 @@ jobs:
           ISSUE=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open \
             --label redaktionelle-pruefung --json number --jq '.[0].number // empty')
 
+          # KI-Autopilot (data/betriebsmodell.yaml): keine Aufgaben-Tickets an
+          # Menschen. Hochrisiko-Artikel ohne gültige Fachprüfung hält
+          # scripts/hochrisiko_rueckhalt.py im Deploy einzeln zurück. Exit 1 =
+          # gesperrt; jeder andere Ausgang gilt als Altmodus (Ticket wie bisher).
+          TICKETS_RC=0
+          python3 scripts/betriebsmodell.py --tickets-erlaubt >/dev/null 2>&1 || TICKETS_RC=$?
+          if [ "$TICKETS_RC" = "1" ]; then
+            if [ -n "$ISSUE" ]; then
+              gh issue close "$ISSUE" --repo "$GITHUB_REPOSITORY" \
+                --comment "Geschlossen: Der Blog läuft im KI-Autopilot (data/betriebsmodell.yaml). Hochrisiko-Artikel ohne gültige Fachprüfung hält der Deploy automatisch zurück – kein menschlicher Handlungsbedarf. Eine neue Fachprüfung bleibt freiwillig möglich (docs/KI-AUTOPILOT.md)."
+            fi
+            echo "KI-Autopilot aktiv – kein Arbeits-Ticket."
+            exit 0
+          fi
+
           # WACHE = 0 (grün) · 1 (Quellenbefund) · alles andere = Werkzeugfehler.
           TICKET_OFFEN=0
           WACHE_GRUEN=1
