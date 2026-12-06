@@ -104,6 +104,14 @@ class VertragTest(unittest.TestCase):
         self.assertIn("npm:minimatch", mindest)
         self.assertIn("npm:glob", mindest)
 
+    def test_regression_82_pflichtboden_und_advisory(self) -> None:
+        daten = _gueltiger_vertrag()
+        self.assertTrue(any("11.0.7" in f for f in heiler.vertrag_fehler(daten, mindest_pflicht=True)))
+        daten["mindestversionen"]["npm:minimatch"]["ab"] = "11.0.7"
+        self.assertTrue(any("GHSA-cf2h" in f for f in heiler.vertrag_fehler(daten, mindest_pflicht=True)))
+        daten["mindestversionen"]["npm:minimatch"]["ghsa"].append("GHSA-cf2h-pxjq-68xw")
+        self.assertEqual(heiler.vertrag_fehler(daten, mindest_pflicht=True), [])
+
     def test_nur_verschaerfen_darf_nicht_abgeschaltet_werden(self) -> None:
         daten = _gueltiger_vertrag()
         daten["nur_verschaerfen"] = False
@@ -314,7 +322,7 @@ class HeilungTest(unittest.TestCase):
             self.assertEqual(
                 manifest["overrides"], {"glob": ">=14.0.2", "minimatch": ">=11.0.1"}
             )
-            vertrag = heiler.lade_vertrag(baum, mindest_pflicht=True)
+            vertrag = heiler.lade_vertrag(baum, mindest_pflicht=False)
             self.assertEqual(vertrag["mindestversionen"]["npm:minimatch"]["ab"], "11.0.1")  # type: ignore[index]
 
             # Zweiter Lauf ändert nichts und hängt keine Uhrzeit-Zeile an.
