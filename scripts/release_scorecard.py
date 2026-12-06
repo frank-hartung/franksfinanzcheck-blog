@@ -1035,9 +1035,12 @@ def report_schreiben(ergebnis: dict, ssot: dict, abgelaufene: list[dict],
         z("")
         z("| Check | Dimension | Wirkung | Entscheidet | Artikel |")
         z("|---|---|---|---|---|")
+        autopilot = _ki_autopilot_aktiv()
+        mensch_text = ("KI-Autopilot hält zurück (kein Handlungsbedarf)" if autopilot
+                       else "Mensch (Herausgeber/Redaktion)")
         for u in ursachen:
             z(f"| **{u['check']}** | {u['dimension']} | {u['wirkung']} | "
-              f"{'Mensch (Herausgeber/Redaktion)' if u['entscheidung'] == 'human' else 'Maschine (deterministisch)'} | "
+              f"{mensch_text if u['entscheidung'] == 'human' else 'Maschine (deterministisch/KI-Autopilot)'} | "
               f"{u['anzahl']} |")
         z("")
         for u in ursachen:
@@ -1049,7 +1052,11 @@ def report_schreiben(ergebnis: dict, ssot: dict, abgelaufene: list[dict],
         z("")
 
     if f4_rot:
-        z("## Offene Fachbefunde (F4) – was die Redaktion entscheiden muss")
+        # KI-Autopilot (06.12.2026, data/betriebsmodell.yaml): Dieselbe Messung,
+        # aber kein Arbeitsauftrag an Menschen – der Autopilot arbeitet ab.
+        autopilot = _ki_autopilot_aktiv()
+        z("## Offene Fachbefunde (F4) – in Arbeit beim KI-Autopiloten" if autopilot
+          else "## Offene Fachbefunde (F4) – was die Redaktion entscheiden muss")
         z("")
         if befundlage.get("nicht_beweisbar"):
             z(f"❔ **nicht beweisbar** – {befundlage['nicht_beweisbar']}")
@@ -1062,17 +1069,28 @@ def report_schreiben(ergebnis: dict, ssot: dict, abgelaufene: list[dict],
               f"Frist {befundlage.get('frist_tage')} Tage · "
               f"über der Frist: **{befundlage.get('ueber_frist')}**.")
             z("")
-            z("**Ein Prüfdatum schließt keinen Fachbefund.** F1 (Alter) und F4 "
-              "(Inhalt) sind getrennte Verträge; die Maschine entscheidet nie "
-              "fachlich. Die Arbeitsdatei mit jeder Befund-ID, dem Fassungsstand "
-              "und dem fertigen Entscheidungsbefehl ist `BEFUND-AKTE.md` "
-              "(`python3 scripts/faktenfrische_befund_akte.py --schreiben`).")
-            z("")
-            z("```bash")
-            z("python3 scripts/faktenfrische_befund_ledger.py --entscheiden <ID> "
-              "--von \"<Name>\" --begruendung \"<was geprüft/geändert wurde>\"")
-            z("```")
-            z("")
+            if autopilot:
+                z("**Ein Prüfdatum schließt keinen Fachbefund.** F1 (Alter) und F4 "
+                  "(Inhalt) sind getrennte Verträge. Kein menschlicher "
+                  "Handlungsbedarf: `scripts/f4_autopilot.py` arbeitet die Befunde "
+                  "täglich ab (Workflow „Faktenfrische (Bestand)“) – Fortgeltung bei "
+                  "reiner Typografie, deterministische Prüfung, KI-Urteil mit "
+                  "Minimal-Korrektur ohne neue Zahlen oder Quellen. Jede "
+                  "Entscheidung steht fassungsgebunden im Ledger (`KI-Autopilot`); "
+                  "der Stand je Befund steht in `BEFUND-AKTE.md`.")
+                z("")
+            else:
+                z("**Ein Prüfdatum schließt keinen Fachbefund.** F1 (Alter) und F4 "
+                  "(Inhalt) sind getrennte Verträge; die Maschine entscheidet nie "
+                  "fachlich. Die Arbeitsdatei mit jeder Befund-ID, dem Fassungsstand "
+                  "und dem fertigen Entscheidungsbefehl ist `BEFUND-AKTE.md` "
+                  "(`python3 scripts/faktenfrische_befund_akte.py --schreiben`).")
+                z("")
+                z("```bash")
+                z("python3 scripts/faktenfrische_befund_ledger.py --entscheiden <ID> "
+                  "--von \"<Name>\" --begruendung \"<was geprüft/geändert wurde>\"")
+                z("```")
+                z("")
             if befundlage.get("ueberholt"):
                 z(f"⚠️ **{befundlage['ueberholt']} Befunde** wurden an einem "
                   "älteren Text erhoben; der Text wurde seither geändert. "
@@ -1086,8 +1104,9 @@ def report_schreiben(ergebnis: dict, ssot: dict, abgelaufene: list[dict],
                 z("")
             if befundlage.get("ueber_frist"):
                 z(f"🔴 **Eskalation:** {befundlage['ueber_frist']} Befunde sind "
-                  f"älter als {befundlage.get('frist_tage')} Tage. Fachliche "
-                  "Entscheidung: Herausgeber.")
+                  f"älter als {befundlage.get('frist_tage')} Tage. "
+                  + ("Der KI-Autopilot nimmt Live-Artikel und die ältesten Befunde "
+                     "zuerst." if autopilot else "Fachliche Entscheidung: Herausgeber."))
                 z("")
             if f1_rot:
                 z("_Zusätzlich ist F1 (Faktenalter) blockiert – siehe Deckung "
@@ -1279,6 +1298,15 @@ def ursachen_ermitteln(artikel: dict, register: dict) -> list[dict]:
         })
     ergebnis.sort(key=lambda g: (-g["anzahl"], g["check"]))
     return ergebnis
+
+
+def _ki_autopilot_aktiv() -> bool:
+    """Betriebsmodell (data/betriebsmodell.yaml) – im Zweifel der Altmodus."""
+    try:
+        import betriebsmodell  # noqa: PLC0415
+        return betriebsmodell.autopilot_aktiv()
+    except Exception:  # noqa: BLE001
+        return False
 
 
 def befundlage_ermitteln(heute: dt.date, live_slugs: list[str]) -> dict:

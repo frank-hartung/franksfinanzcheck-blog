@@ -112,6 +112,68 @@ if [ "$2" = list ]; then echo 42; fi
         self.assertEqual(self.run_step(3).returncode, 0)
         self.assertIn("issue close 42", (self.home / "calls").read_text())
 
+    # KI-Autopilot (06.12.2026): Cloudflare-Bot-Abfrage ist kein Ausfall,
+    # und derselbe Befund wird nicht alle 30 Minuten kommentiert.
+    def _curl_mit_kopf(self, code, kopfzeile):
+        self.mock("curl", f'''while [ "$#" -gt 0 ]; do
+  if [ "$1" = "-D" ]; then shift; printf '%s\\r\\n' "HTTP/2 {code}" "{kopfzeile}" > "$1"; fi
+  if [ "$1" = "-o" ]; then shift; echo "Just a moment" > "$1"; fi
+  shift
+done
+printf {code}
+''')
+
+    def test_cloudflare_bot_abfrage_ist_kein_ausfall(self):
+        self._curl_mit_kopf(403, "cf-mitigated: challenge")
+        result = self.run_step(0)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        env = (self.home / "github-env").read_text()
+        self.assertNotIn("FAILED=", env)
+        self.assertEqual(env.count("https://franksfinanzcheck.de/"), 3)
+        self.assertIn("BOTSCHUTZ=", env)
+
+    def test_harte_sperre_bleibt_alarm(self):
+        self._curl_mit_kopf(403, "server: cloudflare")
+        self.assertEqual(self.run_step(0).returncode, 0)
+        self.assertEqual((self.home / "github-env").read_text().count("HTTP 403"), 3)
+
+    def test_gleicher_befund_kein_kommentar_unter_24h(self):
+        self.mock("gh", '''echo "$*" >> "$CALLS"
+if [ "$2" = list ]; then echo 42; fi
+if [ "$2" = view ]; then
+  case "$*" in
+    *createdAt*) date -u -d "-2 hours" +%Y-%m-%dT%H:%M:%SZ ;;
+    *) echo "weiterhin gestoert: https://example.invalid/(HTTP 503)" ;;
+  esac
+fi
+''')
+        self.assertEqual(self.run_step(2).returncode, 0)
+        self.assertNotIn("issue comment", (self.home / "calls").read_text())
+
+    def test_gleicher_befund_nach_24h_wird_kommentiert(self):
+        self.mock("gh", '''echo "$*" >> "$CALLS"
+if [ "$2" = list ]; then echo 42; fi
+if [ "$2" = view ]; then
+  case "$*" in
+    *createdAt*) date -u -d "-30 hours" +%Y-%m-%dT%H:%M:%SZ ;;
+    *) echo "weiterhin gestoert: https://example.invalid/(HTTP 503)" ;;
+  esac
+fi
+''')
+        self.assertEqual(self.run_step(2).returncode, 0)
+        self.assertIn("issue comment 42", (self.home / "calls").read_text())
+
+    def test_erholung_bei_botschutz_erklaert_den_grund(self):
+        self.env["FAILED"] = ""
+        self.env["BOTSCHUTZ"] = " https://franksfinanzcheck.de/"
+        self.mock("gh", '''echo "$*" >> "$CALLS"
+if [ "$2" = list ]; then echo 42; fi
+''')
+        self.assertEqual(self.run_step(3).returncode, 0)
+        calls = (self.home / "calls").read_text()
+        self.assertIn("issue close 42", calls)
+        self.assertIn("cf-mitigated", calls)
+
 
 if __name__ == "__main__":
     unittest.main()

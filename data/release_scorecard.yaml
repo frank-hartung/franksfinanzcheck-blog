@@ -186,12 +186,16 @@ checks:
     entscheidung: auto
     quelle: scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)
     pruefung: "Faktencheck-Alter innerhalb des Intervalls (saisonal 30 / YMYL 45 / Standard 90)"
+  # F4 seit 06.12.2026 `auto`: Auftrag des Inhabers (100 % KI-Automatik,
+  # keine menschliche Freigabe). Der KI-Autopilot (scripts/f4_autopilot.py,
+  # täglich in faktenfrische.yml) entscheidet nach festen Regeln und
+  # dokumentiert fassungsgebunden im Ledger als „KI-Autopilot“.
   - id: F4-fachbefund
     dimension: faktenalter
     wirkung: blockiert
-    entscheidung: human
-    quelle: scripts/faktenfrische_befund_ledger.py (via publish_gate.fakten_befund_failures)
-    pruefung: "kein offener Fachbefund ohne menschliche, fassungsgebundene Entscheidung"
+    entscheidung: auto
+    quelle: scripts/faktenfrische_befund_ledger.py (via publish_gate.fakten_befund_failures) + scripts/f4_autopilot.py
+    pruefung: "kein offener Fachbefund ohne fassungsgebundene Entscheidung (KI-Autopilot oder Redaktion)"
   - id: F2-stand-kennzeichnung
     dimension: faktenalter
     wirkung: blockiert
@@ -300,11 +304,13 @@ eskalation:
     weg: "Selbsttest der Wache → Issue im Kanal der Wache → bot_watchdog --route"
   fachlicher_konflikt:
     beispiel: "Quellenlage, Bewertung, Formulierung einer Kernaussage"
-    entscheidung: "Herausgeber Frank Hartung entscheidet als Chefredaktion"
+    entscheidung: "Seit 06.12.2026 (data/betriebsmodell.yaml): der KI-Autopilot nach festen Regeln – im Zweifel streichen oder zurückhalten"
     weg: >
-      Befund mit owner=human (Alert-Routing C14) → Entscheidung im
-      aenderungsgrund dokumentieren → bei Risikoklasse hoch neu versiegeln
-      (editorial_review_gate --seal). Die Maschine entscheidet fachlich NIE.
+      Fachbefund → scripts/f4_autopilot.py (Fortgeltung, deterministische
+      Prüfung, KI-Urteil mit Minimal-Korrektur ohne neue Zahlen/Quellen) →
+      fassungsgebundene Ledger-Entscheidung „KI-Autopilot“. Risikoklasse hoch
+      geht ohne menschliches Siegel nicht neu live – die Maschine hält solche
+      Artikel automatisch zurück, statt einen Menschen zu fragen.
   messkonflikt:
     beispiel: "Scorecard und Publish-Gate melden Verschiedenes (Scheingrün-Verdacht)"
     entscheidung: "Beide nutzen dieselben Collector-Funktionen – Abweichung ist immer ein Defekt"

@@ -874,12 +874,27 @@ class GhClient:
 # --------------------------------------------------------------------------- #
 #  Ausführung
 # --------------------------------------------------------------------------- #
+RUHE_KOMMENTAR = (
+    "🤖 **KI-Autopilot aktiv (seit 06.12.2026)** – dieser Kanal verlangt keine "
+    "menschliche Entscheidung mehr. Auftrag des Inhabers: Betrieb mit 100 % "
+    "KI-Automatik, keine Bestätigungen, keine Aufgaben-Tickets. Was die Maschine "
+    "nicht sicher reparieren kann, hält sie zurück (Artikel bleibt Entwurf, Kanal "
+    "pausiert) – der Blog läuft weiter. SSOT: `data/betriebsmodell.yaml`.")
+
+
 def route(findings: Sequence[Finding],
           client: GhClient,
           now: datetime.datetime | None = None,
           dry_run: bool = False,
-          label_colors: dict[str, str] | None = None) -> dict[str, Any]:
-    """Plant und führt das Routing aus. Wirft nie – sie berichtet."""
+          label_colors: dict[str, str] | None = None,
+          menschen_tickets: bool = True) -> dict[str, Any]:
+    """Plant und führt das Routing aus. Wirft nie – sie berichtet.
+
+    `menschen_tickets=False` (KI-Autopilot, `scripts/betriebsmodell.py`):
+    Befunde mit menschlichem Besitzer eröffnen kein Ticket und eskalieren
+    nicht mehr; ein vorhandenes Menschen-Ticket wird einmalig mit Erklärung
+    geschlossen. Maschinen-Kanäle bleiben unverändert.
+    """
     now = now or datetime.datetime.now(datetime.timezone.utc)
     label_colors = label_colors or {"pinterest": "e60023", "pinterest-token": "d93f0b",
                                     "human-action": "fbca04", GENERIC_CHANNEL: "0e8a16"}
@@ -905,6 +920,15 @@ def route(findings: Sequence[Finding],
                 issue.last_bot_comment_at = client.last_comment_at(issue.number)
                 open_by_channel[channel] = issue
         decisions += plan_channels(findings, open_by_channel, now, state)
+        if not menschen_tickets:
+            for d in decisions:
+                if d.owner != "human" or d.action == "none":
+                    continue
+                if d.issue and d.action in ("comment", "update", "close"):
+                    d.action, d.reason = "close", "KI-Autopilot: keine Menschen-Tickets"
+                    d.body = RUHE_KOMMENTAR
+                elif d.action == "create":
+                    d.action, d.reason = "none", "KI-Autopilot: keine Menschen-Tickets"
 
         for d in decisions:
             entry = {"channel": d.channel, "action": d.action, "reason": d.reason,
@@ -941,7 +965,9 @@ def route(findings: Sequence[Finding],
                 else:
                     entry["delivered"] = False
             elif d.action == "close" and d.issue:
-                if client.close(d.issue, render_close_comment(findings, now)):
+                kommentar = (RUHE_KOMMENTAR if (not menschen_tickets and d.owner == "human")
+                             else render_close_comment(findings, now))
+                if client.close(d.issue, kommentar):
                     ch_state = (state.setdefault("channels", {}).setdefault(d.channel, {}))
                     ch_state.update({"open": False, "closed_at": now.isoformat(),
                                      "last_tier": -1})

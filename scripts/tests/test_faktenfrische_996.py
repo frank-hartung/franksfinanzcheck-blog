@@ -15,6 +15,9 @@ SLUGS = (
     '2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen',
 )
 PRICE = 'https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html'
+# Seit der Ledger-Entscheidung vom 05.12.2026 (PR #1478) belegt der Pilot den
+# Abschnitt zur Preiserhöhung mit dieser BNetzA-Seite.
+PRICE_INCREASE = 'https://www.bundesnetzagentur.de/DE/Vportal/Energie/Preiserhoehungen/start.html'
 HEAT = 'https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892'
 SUPPLY = 'https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/start.html'
 
@@ -57,13 +60,29 @@ class GasBefunde996(unittest.TestCase):
                                     r'beste zeit|preise (?:anzieht|hochtreibt)|hundert euro|5 minuten|über 1\.000|ganzen winter gespart')
 
     def test_regulierungsrahmen_am_text_verlinkt(self):
-        for slug in (SLUGS[0], SLUGS[1], SLUGS[3]):
-            _, body = article(slug)
-            with self.subTest(slug=slug):
-                self.assertIn(PRICE, body)
-                for term in ('Haushaltskunden', 'Monat', 'Sonderkündigungsrecht',
-                             'Grundversorgung', 'Umsatzsteuer', 'separiert'):
-                    self.assertIn(term, body)
+        # 08-24 trägt den vollständigen Rahmen weiterhin selbst.
+        _, body = article(SLUGS[3])
+        self.assertIn(PRICE, body)
+        for term in ('Haushaltskunden', 'Monat', 'Sonderkündigungsrecht',
+                     'Grundversorgung', 'Umsatzsteuer', 'separiert'):
+            self.assertIn(term, body)
+        # Pilot 08-10, Fassung vom 05.12.2026: Monatsfrist, Informations-
+        # pflicht, Sonderkündigungsrecht und Ausnahme mit BNetzA-Beleg.
+        _, body = article(SLUGS[0])
+        self.assertIn(PRICE_INCREASE, body)
+        for term in ('einen Monat vorher', 'Grund, Voraussetzungen und Umfang',
+                     'Sonderkündigungsrecht', 'separierte Preisanpassungsklausel',
+                     'Grund- oder Ersatzversorgung'):
+            with self.subTest(slug=SLUGS[0], term=term):
+                self.assertIn(term, body)
+        # 08-12, Fassung vom 05.12.2026: Die pauschalen Rechtsaussagen sind
+        # bewusst gestrichen (Ledger 5a33a73f…/58c4402b…). Es zählt der
+        # Verweis auf Vertrag, Schreiben und dessen Fristen – und keine
+        # unbelegte Pflichtaussage darf zurückkehren.
+        _, body = article(SLUGS[1])
+        self.assertIn('notiere die im Schreiben genannten Fristen', body)
+        self.assertIn('anhand deines Vertrags und des Schreibens', body)
+        self.assertNotRegex(body.lower(), r'müssen lieferanten[^.]{0,80}einen monat vorher')
         _, body = article(SLUGS[2])
         self.assertIn(SUPPLY, body)
         self.assertIn('Grund- oder Ersatzversorgung', body)
@@ -87,7 +106,16 @@ class GasBefunde996(unittest.TestCase):
         _, body = article(SLUGS[0])
         # NBSP vor € ist Hausstil (unit_guard U3) – typografisches
         # Leerzeichen darf die Behauptung nicht unsichtbar machen.
-        self.assertIn('72 bis 144 €', body.replace('\xa0', ' '))
+        # Fassung vom 05.12.2026: fiktive Tarifrechnung statt Spanne.
+        flach = body.replace('\xa0', ' ')
+        self.assertIn('Fiktives Rechenbeispiel', flach)
+        self.assertIn('keine Marktpreise', flach)
+        self.assertEqual(Decimal('18000') * Decimal('.130') + 200, Decimal('2540'))
+        self.assertEqual(Decimal('18000') * Decimal('.124') + 200, Decimal('2432'))
+        self.assertEqual((Decimal('2540') - Decimal('2432')) / 12, Decimal('9'))
+        for wert in ('2.540 €', '2.432 €', '108 €', '9 € im Monat'):
+            with self.subTest(wert=wert):
+                self.assertIn(wert, flach)
         self.assertEqual(Decimal('18000') * Decimal('.115') + 195, Decimal('2265'))
         self.assertEqual(Decimal('2265') / 12, Decimal('188.75'))
         _, body = article(SLUGS[2])
@@ -95,8 +123,13 @@ class GasBefunde996(unittest.TestCase):
         self.assertIn('188,75', body)
 
 
+# Interne Verlinkung ist Betrieb, keine Aussage (06.12.2026): Für einen
+# Bedeutungs-Anker zählt der sichtbare Linktext, nicht das Linkziel.
+MD_LINK = re.compile(r'!?\[([^\]]*)\]\([^)]*\)')
+
+
 def norm(text):
-    return re.sub(r'\s+', ' ', str(text).lower())
+    return re.sub(r'\s+', ' ', MD_LINK.sub(r'\1', str(text)).lower())
 
 
 class Register996(unittest.TestCase):
@@ -195,8 +228,9 @@ class Werbeflaechen996(unittest.TestCase):
     def test_bonus_kein_stark_versprechen_mehr(self):
         _, body = article(SLUGS[0])
         self.assertNotIn('drückt den Preis im ersten Jahr stark', body)
-        self.assertIn('senkt die Rechnung im ersten Jahr nur, wenn Höhe '
-                      'und Bedingungen erfüllt sind', body)
+        # Fassung vom 05.12.2026: Bonus nur unter Bedingungen, ohne „stark“.
+        self.assertIn('Ein Bonus für neue Kunden kann die Kosten im ersten '
+                      'Jahr senken. Dafür müssen die Bedingungen erfüllt sein.', body)
 
 
 class Systemik996(unittest.TestCase):

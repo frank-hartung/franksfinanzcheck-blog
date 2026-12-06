@@ -67,7 +67,16 @@ ENTITIES = {"&nbsp;": " ", "&ndash;": "-", "&mdash;": "-", "&amp;": "&",
 NEGATION = re.compile(r'\b(nicht|kein|keine|keinen|keinem|keiner|ohne|kaum|nie|niemals|existiert nicht|ist nicht|gibt es nicht)\b')
 
 
+# Interne Verlinkung ist Betrieb, keine Aussage (06.12.2026): Der
+# Verlinker setzt `[Preisgarantie](../../posts/…)` um ein vorhandenes Wort.
+# Für einen Bedeutungs-Anker zählt der sichtbare Linktext, nicht das Ziel –
+# sonst bricht jede neue interne Verlinkung den Rückfallschutz, obwohl kein
+# Satz geändert wurde (Deploy rot seit 04.12.2026, Lauf 47379942587).
+MD_LINK = re.compile(r'!?\[([^\]]*)\]\([^)]*\)')
+
+
 def norm(text):
+    text = MD_LINK.sub(r'\1', str(text))
     for k, v in ENTITIES.items():
         text = text.replace(k, v)
     text = str(text).lower()

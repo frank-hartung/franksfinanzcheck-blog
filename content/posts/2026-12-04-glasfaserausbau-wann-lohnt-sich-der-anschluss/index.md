@@ -6,7 +6,7 @@ draft: true
 tags: ["DSL-Vergleich", "Internet und Mobilfunk", "WLAN verbessern", "DNS und Netzsicherheit"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
-keywords: ["Glasfaseranschluss", "Schnelles Internet", "Glasfaserausbau"]
+keywords: ["Glasfaserausbau", "Glasfaseranschluss", "Schnelles Internet"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"
