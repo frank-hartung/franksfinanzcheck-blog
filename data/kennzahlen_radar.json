@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01",
-  "count": 1,
+  "generated": "2026-12-06",
+  "count": 3,
   "kopplungs_warnungen": [],
   "queue": [
     {
@@ -10,7 +10,7 @@
       "ist_wert": null,
       "stand": "2026-10-13",
       "rhythmus_tage": 42,
-      "alter_tage": 49,
+      "alter_tage": 54,
       "ymyl": true,
       "quelle": "Deutsche Bundesbank – Aktuelle Zinssätze",
       "quelle_url": "https://www.bundesbank.de/de/statistiken/geld-und-kapitalmaerkte/aktuelle-zinssaetze",
@@ -42,6 +42,90 @@
       ],
       "prioritaet": "P1",
       "status": "AKTION (fällig + neues Brief-Signal)"
+    },
+    {
+      "id": "bdew-haushaltsstrompreis",
+      "name": "BDEW-Strompreisanalyse: Haushaltsstrompreis",
+      "einheit": "ct/kWh",
+      "ist_wert": "37,3",
+      "stand": "2026-11-04",
+      "rhythmus_tage": 30,
+      "alter_tage": 32,
+      "ymyl": true,
+      "quelle": "BDEW-Strompreisanalyse (Herbst 2026)",
+      "quelle_url": "https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/",
+      "signale": [],
+      "artikel": [
+        {
+          "slug": "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden",
+          "titel": "Energiediebe stoppen: So kannst du Stromfresser finden",
+          "lastmod": "2026-11-07"
+        },
+        {
+          "slug": "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt",
+          "titel": "Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler lohnt",
+          "lastmod": "2026-12-05"
+        },
+        {
+          "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
+          "titel": "Standby-Kosten: Was ein Stromfresser wirklich kostet",
+          "lastmod": "2026-11-04"
+        },
+        {
+          "slug": "pillar/strom-sparen",
+          "titel": "Strom & Gas sparen: Ratgeber für niedrige Energiekosten",
+          "lastmod": "2026-11-04"
+        }
+      ],
+      "prioritaet": "P2",
+      "status": "FÄLLIG (Prüfintervall überschritten)"
+    },
+    {
+      "id": "bdew-gaspreis-efh",
+      "name": "BDEW-Gaspreisanalyse: Gaspreis Einfamilienhaus",
+      "einheit": "ct/kWh",
+      "ist_wert": "12,23",
+      "stand": "2026-11-04",
+      "rhythmus_tage": 30,
+      "alter_tage": 32,
+      "ymyl": true,
+      "quelle": "BDEW-Gaspreisanalyse (Herbst 2026)",
+      "quelle_url": "https://www.bdew.de/service/daten-und-grafiken/bdew-gaspreisanalyse/",
+      "signale": [],
+      "artikel": [
+        {
+          "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
+          "titel": "Sicher heizen: Welche Kosten sind geschützt",
+          "lastmod": "2026-12-05"
+        },
+        {
+          "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+          "titel": "Preisgarantie Gas: So sicherst du günstige Tarife",
+          "lastmod": "2026-12-05"
+        },
+        {
+          "slug": "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
+          "titel": "Gasrechnung senken: Welche Fehler lassen sich vor",
+          "lastmod": "2026-11-04"
+        },
+        {
+          "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
+          "titel": "Preisgarantie Gas: So prüfst du das Schreiben",
+          "lastmod": "2026-11-07"
+        },
+        {
+          "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
+          "titel": "Heizkosten senken: Raumtemperatur, Lüften, Heizkörper",
+          "lastmod": "2026-11-04"
+        },
+        {
+          "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
+          "titel": "Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen",
+          "lastmod": "2026-11-04"
+        }
+      ],
+      "prioritaet": "P2",
+      "status": "FÄLLIG (Prüfintervall überschritten)"
     }
   ]
 }
