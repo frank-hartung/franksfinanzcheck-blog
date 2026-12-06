@@ -358,6 +358,7 @@ class JsonEinfassungTests(GitSyncTestBase):
     def test_push_only_sieht_was_der_workflow_schon_committet_hat(self):
         """Fremde Workflows committen selbst (`git add -A`) – der Index ist
         dann sauber, nur der HEAD trägt die Chimäre. Die Staged-Prüfung wäre
+        blind; deshalb misst der Push-Modus den vollständigen Stand."""
         blind; deshalb misst der Push-Modus die geänderten HEAD-Dateien."""
         self._commit(self.bot_b, "data/vertrag.json", self.CHIMAERE,
                      "Workflow: Vertrag zusammengelegt")

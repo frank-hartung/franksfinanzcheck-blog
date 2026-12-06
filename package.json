@@ -398,6 +398,8 @@
     "pagefind": "1.6.0"
   },
   "overrides": {
+    "glob": ">=14.0.6",
+    "minimatch": ">=11.0.7"
     "glob": ">=14.0.2",
     "minimatch": ">=11.0.1",
     "ws": "8.23.1"
