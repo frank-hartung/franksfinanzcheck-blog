@@ -1,23 +1,20 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T16:13:27Z",
+  "generated_at": "2026-12-06T14:20:20Z",
   "modus": "live",
-  "commit": null,
-  "generated_at": "2026-12-05T14:15:17Z",
-  "modus": "live",
-  "commit": "d972903fe9d9bfe027eeebef45e2c1a8ca9635eb",
+  "commit": "11df37b23f05d34b75a44afa8d8f65fa76b26e9e",
   "kapazitaet": {
-    "stichtag": "2026-12-05",
-    "basis": "2026-12-05",
+    "stichtag": "2026-12-06",
+    "basis": "2026-12-06",
     "projiziert": false,
     "artikel": 163,
-    "faellig": 8,
+    "faellig": 7,
     "ueberfaellig": 0,
     "ueberfaellig_max_tage": 0,
     "naechste_frist": {
-      "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
-      "frist": "2026-12-07",
-      "restlaufzeit": 2
+      "slug": "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
+      "frist": "2026-12-09",
+      "restlaufzeit": 3
     },
     "budget": 11,
     "laeufe_je_tag": 1.0,
@@ -39,7 +36,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-04",
+      "bis": "2027-04-05",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -141,6 +138,20 @@
       "anzahl": 6
     },
     {
+      "check": "T5-lesbarkeit",
+      "dimension": "technik",
+      "wirkung": "blockiert",
+      "entscheidung": "auto",
+      "quelle": "scripts/readability_check.py (via publish_gate.readability_failures)",
+      "artikel": [
+        "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
+        "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
+        "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet",
+        "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig"
+      ],
+      "anzahl": 4
+    },
+    {
       "check": "RD1-duplikate",
       "dimension": "redundanz",
       "wirkung": "blockiert",
@@ -152,18 +163,6 @@
         "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor"
       ],
       "anzahl": 3
-    },
-    {
-      "check": "T5-lesbarkeit",
-      "dimension": "technik",
-      "wirkung": "blockiert",
-      "entscheidung": "auto",
-      "quelle": "scripts/readability_check.py (via publish_gate.readability_failures)",
-      "artikel": [
-        "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
-        "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor"
-      ],
-      "anzahl": 2
     },
     {
       "check": "T1-zeichenlaenge",
@@ -189,22 +188,16 @@
     }
   ],
   "befundlage": {
-    "offen": 393,
+    "offen": 421,
     "seiten": 103,
-    "live_befunde": 224,
+    "live_befunde": 230,
     "live_seiten": 58,
-    "ueberholt": 309,
-    "offen": 416,
-    "seiten": 105,
-    "live_befunde": 238,
-    "live_seiten": 60,
-    "ueberholt": 318,
+    "ueberholt": 314,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 36,
+    "aeltester_tage": 37,
     "frist_tage": 14,
-    "ueber_frist": 256,
-    "ueber_frist": 262,
+    "ueber_frist": 269,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 2,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 4,
@@ -221,7 +214,7 @@
       "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 4,
       "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 5,
       "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": 1,
-      "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 8,
+      "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 11,
       "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen": 5,
       "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": 2,
       "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": 5,
@@ -283,7 +276,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -296,8 +289,6 @@
     "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas": {
       "sha256": "782029a0d044fe630d0e4a0d0ef62acca1993611e3633258bd6846e6bb0e0299",
       "urteil": "freigabe-reif",
-      "sha256": "b5f27f2927cc49455d418ecb5fd1613d2e8f81f04251e20ed83832ba10ce310e",
-      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
@@ -310,17 +301,8 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
-      "siegel_drift": "geändert – neu geprüft",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "124ff2c3cd3917c274aa (praezision): Die Bewerbung des Vergleichsportals mit dem Superlativ 'Die besten Tarife' erfolgt ohne messbare Daten oder Auswahlkriterien in der Recherchegrundlage.; 4b611238687bb34809ab (luecke): Behauptung, dass eine 24‑Monate‑Garantie nur vorteilhaft ist, wenn der Einstiegspreis nicht massiv über dem Marktdurchschnitt liegt, fehlt jede Marktdaten‑Quelle.; 7bdec96c0329769be"
-        }
-      ]
     },
     "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": {
       "sha256": "c8b50def9e6eb51e8f247db44334d2b8f52ed002075ca20f9af825075127ebd5",
@@ -337,7 +319,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-14",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": {
@@ -355,7 +337,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -368,8 +350,6 @@
     "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": {
       "sha256": "e6afc8277962863f277c37dd87cd89cbc1d6dc7711d28f3d564117374c504be8",
       "urteil": "freigabe-reif",
-      "sha256": "ad5f44c9d136d7699f564cf34c19bdc5ed918b8eab22dbdc1cfb1ad5cc2add44",
-      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
@@ -382,7 +362,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": {
@@ -400,7 +380,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -425,7 +405,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit": {
@@ -443,7 +423,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-29",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -468,7 +448,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -493,7 +473,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -518,7 +498,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -543,7 +523,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-14",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": {
@@ -561,7 +541,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet": {
@@ -579,7 +559,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -604,7 +584,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-22",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -629,7 +609,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -654,7 +634,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -679,7 +659,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-29",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -710,7 +690,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -735,7 +715,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -760,7 +740,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-12",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": {
@@ -778,7 +758,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -809,7 +789,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "T1-zeichenlaenge",
@@ -840,7 +820,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -863,7 +843,7 @@
       ]
     },
     "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": {
-      "sha256": "78a47f7b40b892410d8adfbe6403545970cfc1ee00067fb6af4a0a1d61eda56e",
+      "sha256": "cd976707d22b7b648b6884481e74e6fa8048a542eefe627ea1fdf0fb5d1fa0f4",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -876,8 +856,8 @@
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-07",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-01-05",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -902,7 +882,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -913,7 +893,7 @@
       ]
     },
     "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": {
-      "sha256": "bb1062fd8400ace90f824c439866290c0915d61b4646c870bf4c0b8f3ef3beb9",
+      "sha256": "e9b3dda5ec32a62a0a6e51ecdc6d568c7719809fbb0211d2b796314c22ffddbe",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -927,7 +907,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -952,7 +932,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen": {
@@ -970,7 +950,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-26",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": {
@@ -988,7 +968,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1013,7 +993,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-12",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": {
@@ -1031,7 +1011,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-20",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1056,7 +1036,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-11",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": {
@@ -1074,7 +1054,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-20",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1099,7 +1079,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-21",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1130,7 +1110,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1161,7 +1141,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1186,7 +1166,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-21",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1211,7 +1191,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-21",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1236,7 +1216,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1261,7 +1241,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-25",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1286,7 +1266,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1311,7 +1291,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1348,7 +1328,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1359,11 +1339,11 @@
       ]
     },
     "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": {
-      "sha256": "3c74f54828ebb0b35606ae9a68c58516b7d1ca9551ea47cbc79dde03659339ae",
+      "sha256": "8e227c5d6d5783174a79f4ddd86c153488bb2917a39cd820e7421adff7380a99",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
-        "technik": "bestanden",
+        "technik": "blockiert",
         "quellen": "bestanden",
         "faktenalter": "blockiert",
         "affiliate": "bestanden",
@@ -1373,13 +1353,19 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
           "detail": "68afba3e6a16a364ce45 (praezision): Die Kündigungsfrist in der Grundversorgung ist gesetzlich exakt auf zwei Wochen festgelegt, was für den Leser eine wichtigere Information ist als die vage Bezeichnung 'kurze Fristen'.; dc5ff05c5dda79d01373 (luecke): Es fehlt der Hinweis auf die gesetzliche Befristung der Ersatzversorgung auf maximal drei Monate, nach denen sie automatisch endet."
+        },
+        {
+          "check": "T5-lesbarkeit",
+          "dimension": "technik",
+          "wirkung": "blockiert",
+          "detail": "Flesch 56.4 (Mindestwert 60) – ein Artikel unter dieser Schwelle zieht den Bestands-Durchschnitt nach unten (#585)"
         }
       ]
     },
@@ -1398,7 +1384,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1423,7 +1409,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich": {
@@ -1441,7 +1427,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-11",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": {
@@ -1459,7 +1445,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-08",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1484,7 +1470,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-11",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": {
@@ -1502,7 +1488,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-11",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1519,11 +1505,11 @@
       ]
     },
     "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": {
-      "sha256": "0da909cbfafd980999328ebe230c77edf5d52d02cf3220888cc2df8250851457",
+      "sha256": "bee8f0db8f4ab5348fa2dff60d296d807493ae4bf59c3ce6290694ad07e60b88",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
-        "technik": "bestanden",
+        "technik": "blockiert",
         "quellen": "bestanden",
         "faktenalter": "blockiert",
         "affiliate": "bestanden",
@@ -1533,13 +1519,19 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-02",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
           "detail": "04e40219cb4ff593b415 (praezision): Die Angabe, dass Anbieter den Abschlag auf elf oder zwölf Raten verteilen, ist ohne Beleg ungenau, da die Ratenzahl vertraglich variieren kann.; 1779a7cc061ccc054a53 (praezision): Superlativ, dass Grundversorgung „fast sicher im teuersten Tarif des Marktes“ liegt, ohne Messdaten.; 1b56378df8e0324814ad (luecke): Keine Quelle belegt, dass ein Grad weniger Raumtempe"
+        },
+        {
+          "check": "T5-lesbarkeit",
+          "dimension": "technik",
+          "wirkung": "blockiert",
+          "detail": "Flesch 59.4 (Mindestwert 60) – ein Artikel unter dieser Schwelle zieht den Bestands-Durchschnitt nach unten (#585)"
         }
       ]
     },
@@ -1558,7 +1550,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1583,7 +1575,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-02",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1608,7 +1600,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": {
@@ -1626,7 +1618,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-13",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1651,7 +1643,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1682,7 +1674,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1707,7 +1699,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": {
@@ -1725,7 +1717,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-31",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1750,7 +1742,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-02",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1775,7 +1767,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-31",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1800,7 +1792,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-02",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1825,7 +1817,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-28",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1850,7 +1842,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt": {
@@ -1868,7 +1860,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1893,7 +1885,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-13",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1918,7 +1910,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-31",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": {
@@ -1936,7 +1928,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-13",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1961,7 +1953,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1986,7 +1978,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2011,7 +2003,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-28",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2036,7 +2028,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-31",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2061,7 +2053,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2092,7 +2084,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-11",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2117,7 +2109,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-11",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": {
@@ -2135,7 +2127,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2160,7 +2152,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-12",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": {
@@ -2178,7 +2170,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-14",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": {
@@ -2196,7 +2188,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-14",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": {
@@ -2214,7 +2206,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-16",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -2239,7 +2231,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-20",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2264,7 +2256,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-29",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2289,7 +2281,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-24",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-11-10-wlan-frust-loesen-so-findest-du-den-besten-router-standort": {
@@ -2307,7 +2299,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein": {
@@ -2325,7 +2317,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": [
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -2350,7 +2342,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-28",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom": {
@@ -2368,7 +2360,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-24",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung": {
@@ -2386,7 +2378,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-25",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst": {
@@ -2404,7 +2396,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-11",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": {
@@ -2422,7 +2414,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-09",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": {
@@ -2440,7 +2432,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-24",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": {
@@ -2458,7 +2450,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     }
   }
