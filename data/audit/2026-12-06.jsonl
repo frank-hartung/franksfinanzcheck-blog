@@ -44,3 +44,4 @@
 {"ts": "2026-12-06T17:55:55Z", "module": "fix_dash_eol", "action": "apply", "input": {"files": 2}, "output": {"changes": 13}, "status": "ok", "critical": false, "commit": null}
 {"ts": "2026-12-06T17:58:04Z", "module": "fix_spaces", "action": "apply", "input": {"files": 163}, "output": {"fixes": 0}, "status": "ok", "critical": false, "commit": null}
 {"ts": "2026-12-06T21:30:43Z", "module": "release_isolation", "action": "lauf", "input": {"commit": "51702a2e992e8451a51f3f58b58170556c0ce842"}, "output": {"runden": null, "isoliert": null, "nachgefuellt": 0, "exit": 0}, "status": "ok", "critical": false, "commit": null}
+{"ts": "2026-12-06T23:16:35Z", "module": "release_isolation", "action": "lauf", "input": {"commit": "fce91acd383fd50bccc502b67d3af8a83143cbf7"}, "output": {"runden": null, "isoliert": null, "nachgefuellt": 0, "exit": 0}, "status": "ok", "critical": false, "commit": null}
