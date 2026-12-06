@@ -440,6 +440,14 @@ def _ledger_sperre(pfad: Path):
     zusätzlich über eine temporäre Datei + `os.replace` (atomar), und die
     Gegenprobe `pruefe_belegkette` liest den ENDSTAND.
 
+    Ohne `fcntl` (Windows) läuft es unverriegelt – dieselbe bewusste Grenze
+    wie bei `scripts/pinterest_token.py`; der CI läuft auf Linux.
+    """
+    try:
+        import fcntl
+    except ImportError:      # pragma: no cover – Windows
+        yield False
+        return
     Ohne `fcntl` wird fail-closed abgebrochen. Die Sperre schützt Prozesse
     auf demselben Dateisystem, nicht getrennte CI-Runner oder Git-Merges.
     """
@@ -458,6 +466,7 @@ def _ledger_sperre(pfad: Path):
                 fcntl.flock(handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
                 gesperrt = True
                 break
+            except OSError:
             except BlockingIOError:
                 time.sleep(0.25)
         if not gesperrt:
@@ -476,6 +485,10 @@ def _ledger_sperre(pfad: Path):
                 pass
             finally:
                 handle.close()
+            try:
+                handle.close()
+            except OSError:
+                pass
 
 
 def haenge_beleg_an(
