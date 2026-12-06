@@ -398,3 +398,4 @@
 {"date": "2026-12-04", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-04", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-04", "kritisch": 0, "fest": 0, "modus": "verify"}
+{"date": "2026-12-06", "kritisch": 0, "fest": 1, "modus": "set-current", "geaendert": ["scripts/redaktions_standard.py"]}

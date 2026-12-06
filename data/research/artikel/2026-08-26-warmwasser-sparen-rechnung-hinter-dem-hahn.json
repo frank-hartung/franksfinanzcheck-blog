@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
   "titel": "Warmwasser sparen: Was kostet dich eine Dusche?",
-  "erzeugt": "2026-12-05 13:42 UTC",
+  "erzeugt": "2026-12-06 13:54 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 28 Tagen (Intervall 30 Tage)",
-    "alter_tage": 28,
+    "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+    "alter_tage": 29,
     "intervall": 30,
     "frist": "2026-12-07",
-    "restlaufzeit": 2
+    "restlaufzeit": 1
   },
   "geo": {
     "punkte": 6,
@@ -27,6 +27,19 @@
     }
   },
   "treffer": [
+    {
+      "titel": "Referenzseite bundesnetzagentur.de",
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "datum": "",
+      "quelle": "bundesnetzagentur.de",
+      "kanal": "web",
+      "auszug": "Title: Bundesnetzagentur - Energie\n\n*   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)\n    *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)\n\n*   [Digitales und Telekommunikation](https://www.bundesnetzagentur.de/DE/Vportal/TK/start.html)\n    *   [Energie](https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html)\n    *   [Post](https://www.bundesnetzagentur.de/DE/Vportal/Post/start.html)\n    *   [Anfragen und Beschwerden](https://www.bundesnetzagentur.de/DE/Vportal/AnfragenBeschwerden/start.html)\n    *   [Schlichtung](https://www.bundesnetzagentur.de/DE/Vportal/Schlichtung/start.html)\n    *   [Verbraucherschutz in Zahlen](https://www.bundesnetzagentur.de/DE/Vportal/Verbraucher-Radar/start.html)\n\n*   [Energie (Internationales)](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/start.html)\n\n*   [ACER](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/ACER/start.html)\n            *   [CEER](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/CEER/start.html)\n            *   [PCI](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/PCI/start.html)\n\n1.   [Homepage](https://www.bundesnetzagentur.de/DE/Home/home_node.html \"Zur Startseite\")\n2.   [Fachthemen](https://www.bundesnetzagentur.de/DE/Themen/start.html \"Themen\")\n3.   [UntermenuOeffnen](javascript:void(0))**Energie**[Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html \"Telekommunikation\")[Digitales](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/start.html \"Alle Fachthemen rund um Digitales\")[Post](htt",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Bundesnetzagentur",
+      "rang": 1,
+      "zitierbar": true
+    },
     {
       "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html",
@@ -91,45 +104,30 @@
       "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
       "rang": 9,
       "zitierbar": false
-    },
-    {
-      "titel": "Bundesnetzagentur leitet Aufsichtsverfahren gegen Energielieferanten ein",
-      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261020_VerfahrenEnergie.html",
-      "datum": "",
-      "quelle": "Bundesnetzagentur – Pressemitteilungen",
-      "kanal": "rss",
-      "auszug": "",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
-      "rang": 9,
-      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Ratgeber rät zur Nutzung des eigenen Tarifs für Berechnungen, lässt aber die laut vzbv für 49 % der Haushalte unklare Unterscheidung zwischen Grundversorgung und Sonderverträgen aus.",
+      "text": "Die Aufforderung zur Nutzung des eigenen Tarifs ignoriert, dass 49 % der Haushalte den Unterschied zwischen teurer Grundversorgung und Sonderverträgen nicht kennen.",
       "stelle": "Setze deinen eigenen Tarif ein, um die Ersparnis zu bewerten.",
       "beleg": ""
     },
     {
       "typ": "praezision",
-      "text": "Bei Kostensteigerungen wird nur zur Nachfrage geraten; aktuelle Urteile zeigen jedoch, dass Preiserhöhungen (wie bei ExtraEnergie) unzulässig sein können und rechtlich angefochten werden sollten.",
-      "stelle": "Steigt der Wert deutlich, ohne dass sich dein Verhalten geändert hat, lohnt die Nachfrage bei der Verwaltung oder beim Vermieter.",
+      "text": "Die Kalkulation mit dem eigenen Tarif ist unpräzise, da Marktdaten zeigen, dass Preiserhöhungen (z. B. ExtraEnergie) oft unzulässig sind und die Rechenbasis verfälschen.",
+      "stelle": "Setze deinen eigenen Tarif ein, um die Ersparnis zu bewerten.",
       "beleg": ""
     },
     {
-      "typ": "praezision",
-      "text": "Die Annahme einer stabilen Tarifbasis ist riskant, da Anbieter trotz langjähriger Preisgarantien die Belieferung kurzfristig einstellen können, was Sammelklagen der VZBV nach sich zieht.",
-      "stelle": "Wie viel Euro daraus werden, hängt an deinem Tarif und deiner Nutzung.",
+      "typ": "luecke",
+      "text": "Die Verlässlichkeit von Tarifen mit Preisgarantien ist aktuell eingeschränkt, da Anbieter wie grüüün die Belieferung trotz langfristiger Zusagen eingestellt haben.",
+      "stelle": "Setze deshalb deinen eigenen Tarif ein:",
       "beleg": ""
     }
   ],
-  "fehler": [
-    "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
-  ],
+  "fehler": [],
   "fassung_sha256": "99a017c90645f74cbc9e78a0362f597c8fc2b341b6eced1b8ca38c0812e90499",
   "text_sha256": "2f342fc96481ad8e82fa6eca6514fe188e201de34ad3bdf942fced7f9115b752",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

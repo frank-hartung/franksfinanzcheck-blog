@@ -1,16 +1,35 @@
 # Faktenfrische: Günstige Flüge für den Spätsommer finden
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-05 13:42 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-06 13:54 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-06-guenstige-fluege-fuer-den-spaetsommer-finden/index.md`
 - **Themenwelt:** mietwagen
-- **Fälligkeit:** frisch geprüft vor 28 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **Fälligkeit:** frisch geprüft vor 29 Tagen (Intervall 30 Tage) (Klasse: saisonal)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Günstige Flüge für den Spätsommer finden, Flugtickets günstig, Flugvergleich, Reisebudget sparen, Mietwagen, Kaution, Selbstbeteiligung, Reise, Günstige, Flüge, Spätsommer, finden
 - **Kanäle:** rss:Verbraucherzentrale – Reise, web:verbraucherzentrale.de
 
 ## Fundstellen
+
+### Referenzseite verbraucherzentrale.de
+
+- ✅ belegfähig · Herausgeber: Verbraucherzentrale
+- Quelle: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>
+
+> Title: Reise & Mobilität
+> 
+> URL Source: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet
+> 
+> Markdown Content:
+> [Direkt zum Inhalt](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)
+> 
+> ### [Beratung gesucht?](https://www.verbraucherzentrale.de/wissen/lebensmittel/ernaehrung-fuer-seniorinnen/ernaehrungsberatung-gesucht-so-finden-sie-qualifizierte-hilfe-17735)
+> 
+> Qualifizierte Ernährungsberatung richtig finden ...
+> 
+> *   [Preise, Tarife, Anbieterwechsel](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel) 
+>     *   [Strom sparen](https://www.verbr
 
 ### Reparieren muss einfacher, schneller und kostengünstiger werden
 
@@ -47,24 +66,15 @@
 
 > &amp;amp;lt;p&amp;amp;gt;Ein einfacheres öffentliches Laden und eine bessere Ladeinfrastruktur gehören aus Sicht der Mehrheit der Autofahrer:innen zu wichtigen Voraussetzungen für den Umstieg auf ein E-Auto. Das geht aus einer repräsentativen forsa-Befragung im Auftrag des Verbraucherzentrale Bundesverbands (vzbv) hervor.&amp;amp;lt;/p&amp;amp;gt;
 
-### Flugpreis-Werbung darf keine Rabatte für kostenpflichtiges Bonusprogramm enthalten
-
-- · Signal · Herausgeber: Verbraucherzentrale – Reise · Wed, 17 Jun 2026
-- Quelle: <https://www.vzbv.de/urteile/flugpreis-werbung-darf-keine-rabatte-fuer-kostenpflichtiges-bonusprogramm-enthalten>
-
-> &amp;amp;lt;p&amp;amp;gt;Das Landgericht Berlin hat der spanischen Fluggesellschaft Volotea S.L. verboten, im Internet mit Flugpreisen zu werben, die nur für Mitglieder ihres kostenpflichtigen Kundenbindungsprogramms gelten.&amp;amp;lt;/p&amp;amp;gt;
-
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Fliegen Sie lieber am Dienstag oder Mittwoch – diese Wochentage sind günstiger als Freitag oder Sonntag.
-- **luecke** – Kombinierte Buchungen von Flug und Mietwagen sparen häufig zwischen 5 % und 15 % vom Gesamtpreis.
+- **luecke** – Das empfohlene Buchungsfenster von vier bis acht Wochen ist eine saisonale Preisprognose ohne Beleg durch Marktdaten. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **praezision** – Die behauptete Ersparnis gegenüber Bahntickets ist unpräzise, da die Preisgestaltung im Fernverkehr laut vzbv intransparent und schwer nachvollziehbar ist.
+- **luecke** – Die konkrete Gebührenersparnis für den Online-Check-in (20 bis 50 €) ist nicht durch die vorliegenden Marktdaten belegt. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **praezision** – Die Bewertung des Portals als „sehr gute Hilfe“ ist ein Superlativ ohne messbare Daten oder einen Vergleich der Marktabdeckung. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
 
 ## Offene GEO-Punkte
 
 - Belegkette im Frontmatter (`quellen:` → citation-Schema)
-
-## Kanal-Störungen
-
-- verbraucherzentrale.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

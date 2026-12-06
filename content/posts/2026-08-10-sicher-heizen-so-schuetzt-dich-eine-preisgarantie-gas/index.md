@@ -114,7 +114,7 @@ Beispiel: Du bist zwölf Monate gebunden. Der Schutz gilt aber nur sechs Monate.
 
 Eine Preisgarantie passt nicht zu jeder Person. Die Verbraucherzentrale rät, Preis, Vertragslaufzeit und Umfang gemeinsam zu prüfen. Vergleiche Angebote für deine Adresse. Achte dabei auf:
 
-- den Jahresgesamtpreis mit und ohne Bonus,
+- Den Jahresgesamtpreis mit und ohne Bonus,
 - den Arbeits- und Grundpreis,
 - welche Preisbestandteile die Garantie einschließt oder ausnimmt,
 - ab wann und wie lange der Schutz gilt,

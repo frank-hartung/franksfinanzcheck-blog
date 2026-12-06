@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen",
   "titel": "Günstigen Mietwagen für den Urlaub buchen",
-  "erzeugt": "2026-12-05 13:41 UTC",
+  "erzeugt": "2026-12-06 13:53 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "saisonal",
-    "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
-    "alter_tage": 30,
+    "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 31,
     "intervall": 30,
     "frist": "2026-12-05",
-    "restlaufzeit": 0
+    "restlaufzeit": -1
   },
   "geo": {
     "punkte": 6,
@@ -27,6 +27,19 @@
     }
   },
   "treffer": [
+    {
+      "titel": "Referenzseite verbraucherzentrale.de",
+      "url": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "datum": "",
+      "quelle": "verbraucherzentrale.de",
+      "kanal": "web",
+      "auszug": "Title: Reise & Mobilität\n\nURL Source: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet\n\nMarkdown Content:\n[Direkt zum Inhalt](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)\n\n*   [Preise, Tarife, Anbieterwechsel](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel) \n    *   [Strom sparen](https://www.verbraucherzentrale.de/wissen/energie/strom-sparen) \n    *   [Heizen und Warmwasser](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser) \n    *   [Energetische Sanierung](https://www.verbraucherzentrale.de/wissen/energie/energetische-sanierung) \n    *   [Erneuerbare Energien](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien) \n    *   [Förderprogramme](https://www.verbraucherzentrale.de/wissen/energie/foerderprogramme) \n    *   [E-Mobilität](https://www.verbraucherzentrale.de/wissen/energie/emobilitaet) \n    *   [Probleme mit Verträgen und Rechnungen](https://www.verbraucherzentrale.de/wissen/energie/probleme-mit-vertraegen-und-rechnungen)\n\n*   [Reise](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet)\n\n## [Reise](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet)\n\n*   [Urlaub buchen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen) \n    *   [Hotels und Ferienhäuser](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/hotels-und-ferienhaeuser) \n    *   [Unterwegs sein](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein) \n    *   [E-Mobilität](https://www.verbraucherzentrale.de/wissen/energie/emobilitaet)\n\n### [Reise-Spezial: Urlaub](https://www.verbraucherzentrale.de/reisespezial-tipps-fuer-urlauber)\n\nFlug- oder Reisedaten geändert? Rechte für Urlaub...\n\n### [Musterbriefe](https://www.verbraucherzen",
+      "score": 2,
+      "belegfaehig": true,
+      "herausgeber": "Verbraucherzentrale",
+      "rang": 2,
+      "zitierbar": false
+    },
     {
       "titel": "Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl",
       "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel",
@@ -82,28 +95,38 @@
   ],
   "befunde": [
     {
-      "typ": "praezision",
-      "text": "Die Behauptung geräteabhängiger Preise (Handy vs. Tablet) ist eine Marktdaten-Aussage ohne Beleg oder eigene Messung.",
-      "stelle": "Manchmal ändern sich die Preise je nach Gerät. Das ist eine Beobachtung von vielen Nutzern.",
-      "beleg": ""
+      "typ": "luecke",
+      "text": "Die Angabe zu Preissteigerungen in den letzten drei Wochen ist ein Marktdatum ohne Beleg; die angegebene Quelle ist eine allgemeine Übersichtsseite ohne diese Daten.",
+      "stelle": "Experten sagen: In den letzten drei Wochen steigen die Preise oft an.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+    },
+    {
+      "typ": "luecke",
+      "text": "Die pauschale Ersparnis von 10 bis 20 % in kleinen Städten ist ein Marktfakt ohne Referenzwert; die Themen-Übersicht der Quelle belegt keine konkreten Prozentwerte.",
+      "stelle": "Dort sinken die Preise oft um zehn bis zwanzig Prozent.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
       "typ": "praezision",
-      "text": "Das Versprechen einer Marktübersicht ('viele Firmen auf einen Blick') ist ohne Nennung von Auswahlkriterien unpräzise; Portale zeigen systembedingt nur eine Auswahl.",
-      "stelle": "Nutze Portale wie CHECK24. Dort siehst du viele Firmen auf einen Blick.",
-      "beleg": ""
-    },
-    {
-      "typ": "praezision",
-      "text": "Die Zusicherung eines 'ehrlichen Preises' auf Portalen ignoriert die rechtliche Praxis intransparenter Preisgestaltung in der Reisebranche.",
+      "text": "Das Versprechen eines ehrlichen Endpreises ist ohne Hinweis auf intransparente Preisgestaltungen in der Reisebranche unpräzise.",
       "stelle": "Nur so ist der Preis ehrlich. Du erlebst dann keine böse Überraschung bei der Buchung.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Die saisonale Preisprognose für eine Buchung drei Monate im Voraus ist ohne Datenbasis oder wörtliche Fundstelle in der genannten Quelle aufgeführt.",
+      "stelle": "Faustregel für Frühbucher: Wer drei Monate vorher bucht, zahlt oft am wenigsten.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Aussage zum Endpreis vernachlässigt, dass Preiswerbung laut Rechtsprechung keine Rabatte enthalten darf, die an kostenpflichtige Programme gebunden sind.",
+      "stelle": "Der Endpreis enthält alle Steuern und Gebühren. Das schützt dich vor bösen Überraschungen am Schalter.",
       "beleg": ""
     }
   ],
-  "fehler": [
-    "verbraucherzentrale.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
-  ],
+  "fehler": [],
   "fassung_sha256": "135010392d17368882329fd574b978825edad1fba14de5fcecc0c119aa07997a",
   "text_sha256": "2f222d2bb7c179f21760ee154566399483c3101ddd385f16eb1d1b5e27ea04b9",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 2 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

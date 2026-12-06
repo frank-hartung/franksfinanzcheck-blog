@@ -27,7 +27,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: b27dda184cce6debec6e7ad8031614f720f9b2c581200ad632eeb44fa9bc4aca
     geprueft_am: 2026-11-24
-faktencheck: 2026-11-07
+faktencheck: 2026-12-06
 kurzantwort: "Buche deinen Flug 14 – 21 Tage vor dem Abflug, wähle mittwochs oder donnerstags und setze Preis‑Alerts auf Vergleichsportalen wie Skyscanner – das spart im Schnitt 18 % gegenüber den Spitzenpreisen im Spätsommer."
 affiliate_exempt: true
 affiliate_exempt_reason: "Für den Vergleich einzelner Flugtickets führt der verfügbare Reisepartner zu Pauschalreisen statt zur gesuchten Flugleistung."

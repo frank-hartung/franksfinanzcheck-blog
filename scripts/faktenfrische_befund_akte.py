@@ -68,6 +68,15 @@ STATUS_TEXT = {
 }
 
 
+def _ki_autopilot_aktiv() -> bool:
+    """Betriebsmodell (data/betriebsmodell.yaml) – im Zweifel der Altmodus."""
+    try:
+        import betriebsmodell  # noqa: PLC0415
+        return betriebsmodell.autopilot_aktiv()
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def _config() -> dict:
     """Fristen aus der SSOT (menschlich kuratiert), mit sicheren Vorgaben."""
     try:
@@ -90,9 +99,17 @@ def live_seiten() -> dict[str, dict]:
     # „keine Live-Seiten“: sonst überschreibt --schreiben die Akte samt
     # F4-Vorlage mit einer scheinbar leeren Arbeitsliste. Derselbe strenge
     # JSON-Leser wie beim Ledger weist auch doppelte Schlüssel ab.
+    #
+    # Beide Siegel-Modi tragen den VOLLEN Live-Bestand: Der Deploy schreibt
+    # `kandidaten` (Exit-Scope = heutige Kandidaten), der Tageslauf `live`;
+    # `release_scorecard.durchfuehren` bewertet in beiden jeden Live-Slug,
+    # und `--slug` schreibt gar kein Siegel. Nur `live` zuzulassen, ließ
+    # nach jedem erfolgreichen Deploy die Akte, `abgeleitete_register.py`
+    # und Governance C46 bis zum nächsten Tageslauf rot laufen (Lauf
+    # 47703624063, Commit 075c40f60).
     data = ledger._json_object(SCORECARD_STATE)
     artikel = data.get("artikel")
-    if (data.get("modus") != "live" or not isinstance(artikel, dict)
+    if (data.get("modus") not in ("live", "kandidaten") or not isinstance(artikel, dict)
             or not artikel or any(not isinstance(a, dict) for a in artikel.values())):
         raise ledger.LedgerFehler(
             f"{SCORECARD_STATE.name}: gültiger Live-Artikelbestand fehlt; "
@@ -205,11 +222,22 @@ def akte_bauen(befunde: list[dict], live: dict[str, dict], zustand: dict) -> str
     add(f"| In Eskalation ({zustand['eskalation_tage']} Tage) | "
         f"{zustand['in_eskalation']} |")
     add("")
-    add("## So schließt du einen Befund")
+    autopilot = _ki_autopilot_aktiv()
+    if autopilot:
+        add("> 🤖 **KI-Autopilot aktiv (seit 06.12.2026) – hier ist nichts für dich zu tun.** "
+            "`scripts/f4_autopilot.py` arbeitet diese Liste täglich ab (Workflow "
+            "„Faktenfrische (Bestand)“, Entscheider „KI-Autopilot“). Die Anleitung "
+            "unten gilt nur, wenn du freiwillig selbst entscheiden willst oder in "
+            "`data/betriebsmodell.yaml` den Altmodus einschaltest.")
+        add("")
+    add("## So schließt du einen Befund" + (" (freiwillig)" if autopilot else ""))
     add("")
     add("1. **Text und Beleg prüfen.** Mangel korrigieren (Zahl belegen oder "
         "entfernen, Aussage präzisieren) oder den Befund fachlich begründet "
-        "zurückweisen. Der Text ist redaktionell – die Maschine schreibt ihn nie.")
+        "zurückweisen. "
+        + ("Der KI-Autopilot korrigiert nur minimal (streichen, abschwächen, als "
+           "Beispiel kennzeichnen) und erfindet nie Zahlen oder Quellen."
+           if autopilot else "Der Text ist redaktionell – die Maschine schreibt ihn nie."))
     add("2. **Entscheidung dokumentieren** (eine Zeile, bindet an den heutigen "
         "Text und an genau diesen Befund):")
     add("")
@@ -235,9 +263,11 @@ def akte_bauen(befunde: list[dict], live: dict[str, dict], zustand: dict) -> str
             "markiert): Der Text ist seit dem Befund bereits geändert worden "
             "(Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht "
             "sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, "
-            "nicht den alten Befund abnicken. Diese Prüfung kann dir die "
-            "Maschine nicht abnehmen – "
-        "sie darf sie aber auch nicht verhindern.")
+            "nicht den alten Befund abnicken."
+            + (" Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am "
+               "heutigen Text." if autopilot else
+               " Diese Prüfung kann dir die Maschine nicht abnehmen – "
+               "sie darf sie aber auch nicht verhindern."))
         add("")
     if not befunde:
         add("## Keine offenen Befunde")

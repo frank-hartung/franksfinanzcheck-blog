@@ -1,16 +1,31 @@
 # Faktenfrische: Strom & Gas sparen: Ratgeber für niedrige Energiekosten
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-05 13:42 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-06 13:54 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/pillar/strom-sparen/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** frisch geprüft vor 28 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **Fälligkeit:** frisch geprüft vor 29 Tagen (Intervall 30 Tage) (Klasse: saisonal)
 - **GEO-Reife:** 3/6 (50 %)
 - **Suchbegriffe:** Strom sparen, Gasanbieter wechseln, Stromfresser, Gaspreisgarantie, Heizkosten senken, Dynamische Stromtarife, Wärmepumpenstrom, Strompreis, Gaspreis, Energie, Heizkosten, Photovoltaik
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
 
 ## Fundstellen
+
+### Referenzseite bundesnetzagentur.de
+
+- ✅ belegfähig · Herausgeber: Bundesnetzagentur
+- Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>
+
+> Title: Bundesnetzagentur - Energie
+> 
+> *   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)
+>     *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)
+> 
+> *   [Digitales und Telekommunikation](https://www.bundesnetzagentur.de/DE/Vportal/TK/start.html)
+>     *   [Energie](https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html)
+>     *   [Post](https://www.bundesnetzagentur.de/DE/Vportal/Post/start.html)
+>     *   [Anfragen und Beschwerden](https://www.bundesnetzagentur.de/DE/Vportal/AnfragenBeschwerden/start.ht
 
 ### Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels
 
@@ -43,26 +58,17 @@
 - · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
 - Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html>
 
-### Bundesnetzagentur leitet Aufsichtsverfahren gegen Energielieferanten ein
-
-- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
-- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261020_VerfahrenEnergie.html>
-
 ## Fachliche Befunde (KI-Fachprüfung)
 
 Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **praezision** – Preisgarantien schützen nicht vor einer kurzfristigen Einstellung der Belieferung durch den Anbieter, wie der Fall der Marke „grüüün“ (Münch Energie) zum 31.10.2026 zeigt.
-- **luecke** – Die begriffliche Abgrenzung zwischen Grundversorgung und Sonderverträgen ist für Leser kritisch, da laut vzbv 49 % der Haushalte den Unterschied nicht kennen.
-- **praezision** – Neben der Kündigung können Preiserhöhungen auch rechtlich unzulässig sein; das OLG Hamm gab einer Sammelklage gegen ExtraEnergie wegen unzulässiger Erhöhungen statt.
-- **luecke** – Die Bundesnetzagentur führt aktuell Aufsichtsverfahren gegen Energielieferanten durch; die Aufsicht betrifft somit nicht nur Netzentgelte, sondern auch das Marktverhalten.
+- **praezision** – Eine Preisgarantie schützt nicht vor der einseitigen Einstellung der Belieferung durch den Anbieter, wie der Fall der Marke grüüün (Münch Energie) zum 31.10.2026 trotz 10-jähriger Zusage zeigt.
+- **luecke** – Fast die Hälfte der Haushalte (49 %) kennt den Unterschied zwischen Grundversorgung und Sonderverträgen nicht; eine explizite Abgrenzung fehlt im Ratgeber.
+- **praezision** – Gegen unzulässige Preiserhöhungen ist neben der Kündigung auch der Rechtsweg über Sammelklagen möglich, wie ein erfolgreiches Urteil gegen ExtraEnergie zeigt.
+- **luecke** – Die regulatorische Basis für die Veröffentlichung von Marktdaten wurde durch die Festlegung HEDWIG der Bundesnetzagentur Ende November 2026 neu definiert.
 
 ## Offene GEO-Punkte
 
 - Kurzantwort-Box (direkte Antwort für AI Overviews)
 - FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)
 - Konkrete Zahlen/Euro-Beträge im Text (Zitierbarkeit)
-
-## Kanal-Störungen
-
-- bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

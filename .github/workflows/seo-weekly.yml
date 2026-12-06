@@ -51,6 +51,23 @@ jobs:
         # BUGFIX 13.08. / 26.08.: pyyaml, cryptography, pillow, fonttools, brotli
         run: python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
 
+      # KI-Autopilot (data/betriebsmodell.yaml): keine Aufgaben-Tickets an
+      # Menschen. Die sechs Ticket-Schritte unten fragen
+      # `steps.betriebsmodell.outputs.tickets != 'nein'` ab. Fällt dieser
+      # Schritt aus (Ausgabe leer), bleibt es beim bisherigen Verhalten.
+      # Die Heil-Schritte und Berichte laufen in beiden Modi unverändert.
+      - name: Betriebsmodell lesen (KI-Autopilot = keine Aufgaben-Tickets)
+        id: betriebsmodell
+        run: |
+          tickets_rc=0
+          python3 scripts/betriebsmodell.py --tickets-erlaubt >/dev/null 2>&1 || tickets_rc=$?
+          if [ "$tickets_rc" = "1" ]; then
+            echo "tickets=nein" >> "$GITHUB_OUTPUT"
+            echo "KI-Autopilot aktiv – Befunde stehen im Lauf-Bericht, keine Tickets."
+          else
+            echo "tickets=ja" >> "$GITHUB_OUTPUT"
+          fi
+
       # Vorher: `hugo --minify > /dev/null 2>&1`. Ein Schritt, der rot wird
       # und KEINE Zeile hinterlässt, ist die teuerste Variante von allen.
       - name: Seite bauen (Grundlage des SEO-Audits)
@@ -136,7 +153,7 @@ jobs:
         # bisher weder committet (siehe oben) NOCH gemeldet – der Exit-1
         # verpuffte in continue-on-error. Jetzt dediziertes Issue mit
         # Dedupe (offenes Issue gleichen Titels -> Kommentar statt Duplikat).
-        if: ${{ steps.kw.outcome == 'failure' && !cancelled() }}
+        if: ${{ steps.kw.outcome == 'failure' && !cancelled() && steps.betriebsmodell.outputs.tickets != 'nein' }}
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
@@ -462,7 +479,7 @@ jobs:
         # Greift NUR, wenn nach der Heilung noch etwas übrig ist (Exit 1).
         # Betroffene Artikel werden NIE gelöscht (siehe bestand_gate.py) –
         # nur gemeldet, damit ein Mensch echte Textarbeit leisten kann.
-        if: steps.bestand.outcome == 'failure'
+        if: steps.bestand.outcome == 'failure' && steps.betriebsmodell.outputs.tickets != 'nein'
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
@@ -614,7 +631,7 @@ jobs:
         # Greift NUR wenn nach der automatischen Optimierung noch Probleme
         # übrig sind (Exit 1). Erstellt ein GitHub-Issue mit allen Details –
         # der wöchentliche Lauf ist damit zu 100 % autonom.
-        if: steps.meta_gate.outcome == 'failure'
+        if: steps.meta_gate.outcome == 'failure' && steps.betriebsmodell.outputs.tickets != 'nein'
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
@@ -648,7 +665,7 @@ jobs:
       - name: Issue bei A11y-Problemen erstellen
         # Lücke geschlossen: A11y-Fehler wurden bisher nur geloggt, nie
         # gemeldet. Jetzt automatisches Issue – konsistent zum SEO-Audit.
-        if: steps.a11y.outcome == 'failure'
+        if: steps.a11y.outcome == 'failure' && steps.betriebsmodell.outputs.tickets != 'nein'
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
@@ -707,7 +724,7 @@ jobs:
           fi
 
       - name: Issue bei kritischen SEO-Problemen erstellen
-        if: steps.audit.outcome == 'failure'
+        if: steps.audit.outcome == 'failure' && steps.betriebsmodell.outputs.tickets != 'nein'
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
@@ -726,7 +743,7 @@ jobs:
 
 
       - name: SEO-Cockpit-Befundticket pflegen
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.betriebsmodell.outputs.tickets != 'nein' }}
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         env:
           SEO_COCKPIT_OUTCOME: ${{ steps.seo_cockpit.outcome }}

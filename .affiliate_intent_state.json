@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05 12:50:19 UTC",
+ "generated_at": "2026-12-06 12:48:18 UTC",
  "exit_code": 1,
  "modus": "FIX",
  "checked_articles": 164,
@@ -164,7 +164,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
-   "line": 8,
+   "line": 6,
    "route": "allgemein",
    "slot": "top",
    "owner": "human",
@@ -175,7 +175,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
-   "line": 47,
+   "line": 45,
    "route": "allgemein",
    "slot": "mid",
    "owner": "human",
@@ -186,7 +186,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss",
-   "line": 95,
+   "line": 87,
    "route": "allgemein",
    "slot": "end",
    "owner": "human",
@@ -217,17 +217,6 @@
    "problem": "mid-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Gastarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
   },
   {
-   "code": "IW2",
-   "slug": "2026-12-04-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-   "line": 12,
-   "route": "reisen",
-   "slot": "top",
-   "owner": "human",
-   "severity": "P3",
-   "blocking": false,
-   "problem": "top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
-  },
-  {
    "code": "IW3",
    "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
    "line": 145,
@@ -237,6 +226,17 @@
    "severity": "P1",
    "blocking": true,
    "problem": "Angebot wird falsch benannt: Ziel ist ein Angebot der C24 Bank (CHECK24-Tochter), kein Marktvergleich – der Anker muss das nennen (C24)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-05-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "line": 12,
+   "route": "reisen",
+   "slot": "top",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
   }
  ],
  "errors": []

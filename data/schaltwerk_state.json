@@ -1,7 +1,6 @@
 {
   "ausgeloest": {
     "kanal-konfig-drift::konfig:aa842ff5f9594d2f": "2026-11-06T17:55:19+01:00",
-    "nacht-planung::planung:2026-10-22": "2026-10-22T08:33:11+02:00",
     "nacht-planung::planung:2026-10-23": "2026-10-23T07:17:35+02:00",
     "nacht-planung::planung:2026-10-24": "2026-10-24T08:26:05+02:00",
     "nacht-planung::planung:2026-10-25": "2026-10-25T07:50:45+01:00",
@@ -78,6 +77,7 @@
     "stiller-kanal::stille:mastodon:2026-11-15": "2026-11-15T16:51:11+01:00",
     "stiller-kanal::stille:mastodon:2026-11-22": "2026-11-22T23:27:00+01:00",
     "stiller-kanal::stille:mastodon:2026-11-30": "2026-11-30T05:08:01+01:00",
+    "stiller-kanal::stille:mastodon:2026-12-06": "2026-12-06T21:22:20+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/inland/bericht-aus-berlin-stromsteuer-100.html": "2026-10-26T12:30:43+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/inland/gasreserve-126.html": "2026-11-12T13:34:27+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/inland/innenpolitik/koalitionsausschuss-einigung-stromsteuer-spritpreisdeckel-100.html": "2026-11-18T11:39:37+01:00",
@@ -114,7 +114,7 @@
     "nacht-planung": "2026-12-06T03:41:46+01:00",
     "reach-signale-kuratieren": "2026-12-01T08:14:41+01:00",
     "standby-erinnerung": "2026-11-19T19:38:11+01:00",
-    "stiller-kanal": "2026-11-30T05:08:01+01:00",
+    "stiller-kanal": "2026-12-06T21:22:20+01:00",
     "verbraucher-nachrichten": "2026-12-05T22:28:08+01:00",
     "wochenbericht": "2026-11-08T19:28:44+01:00"
   },
@@ -122,7 +122,6 @@
     "datei:data/social/channels.yaml": "aa842ff5f9594d2f"
   },
   "slots": {
-    "slot:2026-10-22:03:40": "2026-10-22T08:33:11+02:00",
     "slot:2026-10-23:03:40": "2026-10-23T07:17:35+02:00",
     "slot:2026-10-24:03:40": "2026-10-24T08:26:05+02:00",
     "slot:2026-10-25:03:40": "2026-10-25T07:50:45+01:00",
@@ -239,7 +238,8 @@
       "2026-11-08": 1,
       "2026-11-15": 1,
       "2026-11-22": 1,
-      "2026-11-30": 1
+      "2026-11-30": 1,
+      "2026-12-06": 1
     },
     "verbraucher-nachrichten": {
       "2026-10-25": 1,

@@ -1826,6 +1826,22 @@ history:
     #Frugalismus #Geldsparen #HaushaltsbuchFuehren #Sparmethoden'
   ref: '117728886999660565'
   ai: true
+- posted_at: '2026-12-06T21:22:20.832623+01:00'
+  channel: mastodon
+  slug: 2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten
+  title: 'Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand?'
+  angle: zahl
+  url: https://mastodon.social/@FranksFinanzcheck/117741226897418404
+  ok: true
+  text: 'Spare bares Geld – hol das Pfand sofort zurück 💧
+
+    Pfand bleibt bis zur Rückgabe gebundenes Kapital im Haushalt.
+
+    https://franksfinanzcheck.de/posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+    #Gasrechnung #Heizkosten #GastarifWechseln #StromkostenSenken'
+  ref: '117741226897418404'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -1851,4 +1867,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-05T23:22:36.920042+01:00'
+updated_at: '2026-12-06T23:24:19.501323+01:00'

@@ -1,0 +1,233 @@
+#!/usr/bin/env python3
+"""Tests für den KI-Autopilot-Betrieb (Auftrag des Inhabers, 06.12.2026).
+
+Der Inhaber hat am 06.12.2026 entschieden: Der Blog läuft mit 100 % KI-
+Automatik – ohne menschliche Freigabe, ohne Bestätigungen, ohne Aufgaben-
+Tickets. Diese Tests halten fest, was das konkret heißt:
+
+  1. Die SSOT (`data/betriebsmodell.yaml`) steht auf `ki-autopilot`, und
+     eine kaputte SSOT fällt NIE still in den Autopiloten.
+  2. Der F4-Autopilot schließt Fachbefunde nur nach festen Regeln: Er
+     erfindet keine Zahlen, Links oder Quellen, respektiert Siegel und
+     Rückfallschutz-Register und fängt ein falsches „erledigt“ ab.
+  3. Der Alarm-Router eröffnet im Autopilot-Betrieb keine Menschen-Tickets
+     und schließt vorhandene mit Erklärung. Maschinen-Kanäle bleiben.
+  4. Workflow und Scorecard sind verdrahtet (F4 ist `auto`).
+
+Läuft deterministisch ohne Netz.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts"))
+
+import alert_router as ar  # noqa: E402
+import betriebsmodell as bm  # noqa: E402
+import f4_autopilot as ap  # noqa: E402
+
+NOW = dt.datetime(2026, 12, 6, 12, 0, tzinfo=dt.timezone.utc)
+ROH = ("---\ntitle: \"Test\"\ndescription: \"Kurz.\"\ndraft: false\n---\n\n## Rechnen\n\n"
+       "Die Ersparnis liegt bei 145 € pro Woche. Danach geht es weiter.\n\n"
+       "Ein Haus braucht 18.000 kWh im Jahr; das ist ein Modellwert.\n")
+BEFUND = {"id": "b", "slug": "x", "typ": "praezision",
+          "stelle": "Die Ersparnis liegt bei 145 € pro Woche.", "text": "unbelegt"}
+
+
+class Betriebsmodell(unittest.TestCase):
+    def test_repo_laeuft_im_autopiloten(self):
+        daten = bm.lade()
+        self.assertEqual(daten["modus"], bm.AUTOPILOT)
+        self.assertFalse(bm.menschliche_tickets())
+        self.assertEqual(bm.entscheider(), "KI-Autopilot")
+
+    def test_kein_menschenname_als_entscheider(self):
+        # Eine automatische Entscheidung darf nie wie eine menschliche aussehen.
+        self.assertNotIn("Frank", bm.entscheider())
+        self.assertNotIn("Hartung", bm.entscheider())
+
+    def test_kaputte_ssot_aktiviert_den_autopiloten_nie(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "b.yaml"
+            for inhalt in ("modus: irgendwas\n", ": : :\n", ""):
+                p.write_text(inhalt, encoding="utf-8")
+                self.assertFalse(bm.autopilot_aktiv(p), inhalt)
+                self.assertTrue(bm.menschliche_tickets(p), inhalt)
+
+    def test_selbsttest(self):
+        self.assertEqual(bm.selftest(), 0)
+
+
+class F4Autopilot(unittest.TestCase):
+    def test_selbsttest(self):
+        self.assertEqual(ap.selftest(), 0)
+
+    def test_neue_zahlen_links_und_quellen_sind_verboten(self):
+        alt = "Die Ersparnis liegt bei 145 € pro Woche."
+        for neu in ("Die Ersparnis liegt bei 160 € pro Woche.",
+                    "Laut [Studie](https://example.org) gibt es Ersparnis.",
+                    "Die Ersparnis beträgt rund zehn Prozent.",
+                    "Siehe www.example.org für Details."):
+            with self.subTest(neu=neu):
+                self.assertIsNone(ap.korrektur_anwenden(ROH, alt, neu)[0])
+
+    def test_ueberschriften_bleiben_unangetastet(self):
+        self.assertIsNone(ap.korrektur_anwenden(ROH, "## Rechnen", "## Schätzen")[0])
+
+    def test_falsches_erledigt_wird_abgefangen(self):
+        def luegner(_provider, _prompt):
+            return json.dumps({"urteil": "erledigt", "korrekturen": [],
+                               "begruendung": "Alles in Ordnung, nichts zu tun."})
+        ergebnis, _, _ = ap.befund_bearbeiten(
+            BEFUND, ROH, geschuetzt=False, anbieter=["attrappe"], state={"befunde": {}},
+            heute=NOW.date(), fassung="f", einstellungen={}, chat=luegner)
+        self.assertEqual(ergebnis, "unklar")
+
+    def test_schreibschutz_verhindert_jede_textaenderung(self):
+        def korrektor(_provider, _prompt):
+            return json.dumps({"urteil": "korrigieren", "begruendung": "Zahl ohne Beleg im Text.",
+                               "korrekturen": [{"alt": BEFUND["stelle"],
+                                                "neu": "Die Ersparnis hängt vom Angebot ab."}]})
+        ergebnis, _, neu = ap.befund_bearbeiten(
+            BEFUND, ROH, geschuetzt=True, anbieter=["attrappe"], state={"befunde": {}},
+            heute=NOW.date(), fassung="f", einstellungen={}, chat=korrektor)
+        self.assertEqual(ergebnis, "offen")
+        self.assertEqual(neu, ROH)
+
+    def test_ki_budget_begrenzt_aufrufe(self):
+        aufrufe = []
+
+        def zaehler(_provider, _prompt):
+            aufrufe.append(1)
+            return json.dumps({"urteil": "unklar", "begruendung": "Nicht sicher entscheidbar.",
+                               "korrekturen": []})
+        z = {"ki": 0}
+        for _ in range(3):
+            ap.befund_bearbeiten(BEFUND, ROH, geschuetzt=False, anbieter=["a"],
+                                 state={"befunde": {}}, heute=NOW.date(), fassung="f",
+                                 einstellungen={}, chat=zaehler, zaehler=z, ki_budget=1)
+        self.assertEqual(len(aufrufe), 1)
+
+    def test_register_und_testartikel_sind_textgeschuetzt(self):
+        schutz = ap.schutz_slugs()
+        # #996/#1072: genau diese Artikel haben den Deploy vier Tage blockiert.
+        self.assertIn("2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas", schutz)
+        self.assertIn("2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+                      schutz)
+
+    def test_fortgeltung_nur_bei_identischer_aussage(self):
+        class Historie:
+            def __init__(self, blob):
+                self.blob = blob
+
+            def fassung_mit_hash(self, _slug, _hash):
+                return self.blob
+
+        alt = {"geprueft_fassung": "h", "entschieden_von": "Frank Hartung",
+               "entschieden_am": "2026-12-05"}
+        typo = ROH.replace("Danach geht", "Danach  geht").replace("## Rechnen", "## rechnen")
+        self.assertTrue(ap.fortgeltung(BEFUND, ROH, alt, Historie(typo)))
+        inhalt = ROH.replace("145 €", "150 €")
+        self.assertIsNone(ap.fortgeltung(BEFUND, ROH, alt, Historie(inhalt)))
+        self.assertIsNone(ap.fortgeltung(BEFUND, ROH, None, Historie(typo)))
+
+
+class AlarmRouterRuhe(unittest.TestCase):
+    def _client(self, offene):
+        aufrufe = []
+
+        def runner(args, timeout=60):
+            key = " ".join(args)
+            aufrufe.append(key)
+            if "issue list" in key:
+                return (0, json.dumps(offene), "")
+            if "issue create" in key:
+                return (0, "https://github.com/o/r/issues/900\n", "")
+            return (0, "", "")
+        client = ar.GhClient(repo="o/r", runner=runner,
+                             state_path=os.path.join(tempfile.mkdtemp(), "state.json"))
+        return client, aufrufe
+
+    @staticmethod
+    def _mensch():
+        return ar.Finding(id="pinterest-token", title="Token abgelaufen", detail="HTTP 401",
+                          severity="P2", owner="human", channel="pinterest-token")
+
+    def test_kein_neues_menschen_ticket(self):
+        client, aufrufe = self._client([])
+        report = ar.route([self._mensch()], client, now=NOW, menschen_tickets=False)
+        self.assertFalse([a for a in report["actions"] if a["action"] == "create"])
+        self.assertFalse([k for k in aufrufe if "issue create" in k])
+
+    def test_vorhandenes_menschen_ticket_wird_erklaert_geschlossen(self):
+        offen = [{"number": 246, "title": "Token",
+                  "body": ar.MARKER.format(channel="pinterest-token"),
+                  "labels": [], "createdAt": "2026-11-20T00:00:00Z"}]
+        client, aufrufe = self._client(offen)
+        report = ar.route([self._mensch()], client, now=NOW, menschen_tickets=False)
+        schliessen = [a for a in report["actions"]
+                      if a["action"] == "close" and a["channel"] == "pinterest-token"]
+        self.assertEqual(len(schliessen), 1)
+        self.assertTrue([k for k in aufrufe if "issue close" in k and "246" in k])
+
+    def test_maschinen_kanal_bleibt_unveraendert(self):
+        client, _ = self._client([])
+        maschine = ar.Finding(id="cadence", title="Kadenz", detail="0 von 2",
+                              severity="P1", owner="auto")
+        report = ar.route([maschine], client, now=NOW, menschen_tickets=False)
+        self.assertTrue([a for a in report["actions"] if a["action"] == "create"])
+
+    def test_standard_bleibt_rueckwaertskompatibel(self):
+        client, _ = self._client([])
+        report = ar.route([self._mensch()], client, now=NOW)
+        self.assertTrue([a for a in report["actions"] if a["action"] == "create"])
+
+
+class HochrisikoRueckhalt(unittest.TestCase):
+    """Ein gesperrter Live-Artikel friert nicht mehr die ganze Seite ein."""
+
+    def test_selbsttest(self):
+        import hochrisiko_rueckhalt as hr
+        self.assertEqual(hr.selftest(), 0)
+
+    def test_deploy_haelt_vor_dem_ymyl_gate_zurueck(self):
+        wf = (ROOT / ".github/workflows/deploy.yml").read_text(encoding="utf-8")
+        rueckhalt = wf.index("python3 scripts/hochrisiko_rueckhalt.py --fix")
+        gate = wf.index("python3 scripts/editorial_review_gate.py --published --strict")
+        self.assertLess(rueckhalt, gate)
+        # Der Rückhalt muss VOR „Gate-Heilungsdiff merken“ liegen, sonst wird
+        # er weder committet noch neu gebaut.
+        self.assertLess(gate, wf.index("- name: Gate-Heilungsdiff merken"))
+
+
+class Verdrahtung(unittest.TestCase):
+    def test_faktenfrische_faehrt_den_autopiloten(self):
+        wf = (ROOT / ".github/workflows/faktenfrische.yml").read_text(encoding="utf-8")
+        self.assertIn("python3 scripts/f4_autopilot.py", wf)
+        self.assertIn("data/f4_autopilot_state.json", wf)
+        self.assertIn("fetch-depth: 0", wf)
+        self.assertIn("betriebsmodell.py --tickets-erlaubt", wf)
+        # Der Autopilot läuft VOR der Akte, damit die Akte den neuen Stand zeigt.
+        self.assertLess(wf.index("scripts/f4_autopilot.py --selftest"),
+                        wf.index("faktenfrische_befund_akte.py --schreiben"))
+
+    def test_scorecard_f4_ist_maschinenentscheid(self):
+        import yaml
+        daten = yaml.safe_load((ROOT / "data/release_scorecard.yaml").read_text(encoding="utf-8"))
+        f4 = next(c for c in daten["checks"] if c["id"] == "F4-fachbefund")
+        self.assertEqual(f4["entscheidung"], "auto")
+
+    def test_scorecard_ticket_schweigt_im_autopiloten(self):
+        wf = (ROOT / ".github/workflows/release-scorecard.yml").read_text(encoding="utf-8")
+        self.assertIn("betriebsmodell.py --tickets-erlaubt", wf)
+
+
+if __name__ == "__main__":
+    unittest.main()

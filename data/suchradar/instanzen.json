@@ -7,11 +7,11 @@
   "letzte_dauer_ms": 9081.1
  },
  "https://opnxng.com": {
-  "erfolge": 25,
+  "erfolge": 26,
   "fehler": 0,
-  "letzte_antwort": "2026-12-05T16:44:14.584527+02:00",
+  "letzte_antwort": "2026-12-06T16:43:31.830960+02:00",
   "letzter_fehler": "",
-  "letzte_dauer_ms": 13815.7
+  "letzte_dauer_ms": 12557.7
  },
  "https://priv.au": {
   "erfolge": 6,

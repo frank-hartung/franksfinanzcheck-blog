@@ -171,6 +171,7 @@ nicht das Urteil der Wache, und keine Zahl wird hier ein zweites Mal geführt.
 | D21 | Neue Geldfläche = Eintrag in `data/kostensperre.yaml` **und** `kostensperre.wache(<id>)` an der Engstelle; ein gesetztes Secret entsichert nichts. | `ff-ki-automation` → dito |
 | D22 | Layout-Umbauten gehören in eine Variante mit Messung und menschlicher Freigabe, nicht in `assets/css/extended/`. | `ff-oberflaeche` (Basissätze oben, §UI/Design) |
 | D23 | Ein gefangener Fehler ist erst behoben, wenn der Leser weiß, woran er ist (R1–R13, `FFRobust`). | `ff-oberflaeche` → `references/robustheit.md` |
+| D24 | Das Betriebsmodell steht allein in `data/betriebsmodell.yaml` (lesen über `scripts/betriebsmodell.py`). Im KI-Autopilot gibt es keine Arbeits-Tickets an Menschen, Entscheidungen tragen „KI-Autopilot“ und nie Franks Namen; nur D13 braucht weiter einen Menschen. | `ff-ausliefern` → `references/alarme-und-scorecard.md` |
 
 ## Wo welches Detail steht (Skill-Router)
 

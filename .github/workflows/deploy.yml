@@ -1167,8 +1167,30 @@ jobs:
       # Slots. Diese zweite Wache prüft ALLE tatsächlich veröffentlichten
       # Artikel, damit auch ein manueller draft:false-Flip bei einem alten
       # YMYL-Text oder veralteten Artikelstand niemals ins Deploy gelangt.
+      #
+      # KI-AUTOPILOT (06.12.2026, data/betriebsmodell.yaml): Ein Live-Artikel,
+      # den dieses Gate sperren würde (z. B. E10 „Review-Termin überfällig“),
+      # wird vorher EINZELN zurückgehalten (park_state.hold: draft: true mit
+      # Grund, Siegel unverändert) – statt die ganze Auslieferung einzufrieren.
+      # Ohne diesen Schritt hätte am 15.12.2026 der komplette Deploy gestoppt
+      # (zwei Versicherungsartikel mit naechste_pruefung 2026-12-14). Im
+      # Altmodus greift das Skript nicht. Ein Werkzeugfehler ändert nichts:
+      # Das Gate darunter urteilt danach unverändert hart. Der Rückhalt wird
+      # über „Gate-Heilungsdiff merken“ committet und neu gebaut.
       - name: YMYL-Bestand – nur fachlich freigegebene Live-Artikel
-        run: python3 scripts/editorial_review_gate.py --published --strict
+        run: |
+          if python3 scripts/hochrisiko_rueckhalt.py --selftest; then
+            set +e
+            python3 scripts/hochrisiko_rueckhalt.py --fix
+            rueckhalt=$?
+            set -e
+            if [ "$rueckhalt" -ge 2 ]; then
+              echo "::warning title=Hochrisiko-Rückhalt::Werkzeugfehler (Exit $rueckhalt) – nichts zurückgehalten; das YMYL-Gate urteilt unverändert hart."
+            fi
+          else
+            echo "::warning title=Hochrisiko-Rückhalt::Selbsttest rot – Rückhalt bleibt aus; das YMYL-Gate urteilt unverändert hart."
+          fi
+          python3 scripts/editorial_review_gate.py --published --strict
 
       # #1014: Erst NACH Publish-Gate, Auslieferungs-Isolation und YMYL-Bestand
       # steht der endgültige Live-Bestand fest. Das LCP-Manifest wird daraus
