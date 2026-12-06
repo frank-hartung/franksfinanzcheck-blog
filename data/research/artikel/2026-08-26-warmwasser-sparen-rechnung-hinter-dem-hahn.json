@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
-  "titel": "Warmwasser sparen: Die Rechnung hinter – Warmwasserkosten",
-  "erzeugt": "2026-11-07 11:19 UTC",
+  "titel": "Warmwasser sparen: Was kostet dich eine Dusche?",
+  "erzeugt": "2026-12-06 13:54 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
-    "alter_tage": 25,
+    "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+    "alter_tage": 29,
     "intervall": 30,
-    "frist": "2026-11-12",
-    "restlaufzeit": 5
+    "frist": "2026-12-07",
+    "restlaufzeit": 1
   },
   "geo": {
     "punkte": 6,
@@ -39,40 +39,95 @@
       "herausgeber": "Bundesnetzagentur",
       "rang": 1,
       "zitierbar": true
+    },
+    {
+      "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
+      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html",
+      "datum": "",
+      "quelle": "Bundesnetzagentur – Pressemitteilungen",
+      "kanal": "rss",
+      "auszug": "",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen",
+      "datum": "Thu, 29 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband prüft eine Sammelklage gegen die Münch Energie GmbH &amp;amp; Co. KG, die hinter der Marke grüüün steht. Das Unternehmen hat kurzfristig angekündigt, die Belieferung von Privatkund:innen zum 31. Oktober 2026 einzustellen. Dabei hatte grüüün zuvor mit einer Preisgarantie von zehn Jahren geworben. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen",
+      "url": "https://www.vzbv.de/pressemitteilungen/energie-grundversorgung-verbraucherzentrale-fuer-mehr-schutz-vor-hohen-preisen",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Sammelklage gegen Extraenergie erfolgreich",
+      "url": "https://www.vzbv.de/urteile/sammelklage-gegen-extraenergie-erfolgreich",
+      "datum": "Tue, 06 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Hamm hat der Sammelklage des Verbraucherzentrale Bundesverbands gegen die ExtraEnergie GmbH im Wesentlichen stattgegeben. Das Gericht bestätigt damit, dass mehrere Preiserhöhungen unzulässig waren, die ExtraEnergie 2022 vorgenommen hat.  &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
+      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
+      "datum": "",
+      "quelle": "Bundesnetzagentur – Pressemitteilungen",
+      "kanal": "rss",
+      "auszug": "",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
+      "rang": 9,
+      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Die Aussage, dass Warmwasser der zweitgrößte Kostenposten im Haushalt ist, wird nicht durch eine der bereitgestellten Quellen belegt.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+      "text": "Die Aufforderung zur Nutzung des eigenen Tarifs ignoriert, dass 49 % der Haushalte den Unterschied zwischen teurer Grundversorgung und Sonderverträgen nicht kennen.",
+      "stelle": "Setze deinen eigenen Tarif ein, um die Ersparnis zu bewerten.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Kalkulation mit dem eigenen Tarif ist unpräzise, da Marktdaten zeigen, dass Preiserhöhungen (z. B. ExtraEnergie) oft unzulässig sind und die Rechenbasis verfälschen.",
+      "stelle": "Setze deinen eigenen Tarif ein, um die Ersparnis zu bewerten.",
+      "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Die Behauptung, dass Warmwasser in der Heizkostenabrechnung üblicherweise als eigener Block ausgewiesen wird, fehlt eine Quellenangabe.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-    },
-    {
-      "typ": "luecke",
-      "text": "Verweise auf die Verbraucherzentrale (Tipps zum Heizkosten sparen, Heizung optimieren) können nicht mit den angegebenen Fundstellen belegt werden.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-    },
-    {
-      "typ": "luecke",
-      "text": "Angaben zu gesetzlichen Vorgaben für Warmwassertemperaturen zur Vermeidung von Legionellen werden nicht durch die bereitgestellten Quellen gestützt.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
-    },
-    {
-      "typ": "luecke",
-      "text": "Der Preis von 0,30 € pro Kilowattstunde in der Modellrechnung ist nicht mit einer Quelle belegt.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+      "text": "Die Verlässlichkeit von Tarifen mit Preisgarantien ist aktuell eingeschränkt, da Anbieter wie grüüün die Belieferung trotz langfristiger Zusagen eingestellt haben.",
+      "stelle": "Setze deshalb deinen eigenen Tarif ein:",
+      "beleg": ""
     }
   ],
-  "fehler": [
-    "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (<urlopen error timed out>)",
-    "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "69cbd8a400bf4785eb72ca73a7f9e235da4ce561e7f3c073e08b6de7b2f8cfd5",
-  "text_sha256": "25795ff24b53bab6aad9eb3744be66d257d3e3ac97e93b2da6a8a209ca7dea31",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
+  "fehler": [],
+  "fassung_sha256": "99a017c90645f74cbc9e78a0362f597c8fc2b341b6eced1b8ca38c0812e90499",
+  "text_sha256": "2f342fc96481ad8e82fa6eca6514fe188e201de34ad3bdf942fced7f9115b752",
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

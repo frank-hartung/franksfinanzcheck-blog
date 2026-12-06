@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-25",
+  "stand": "2026-12-03",
   "hinweis": "Sperrklinke: nur abwärts. Erzeugt von scripts/titel_klinke.py --seed.",
   "schwellen": {
     "T1_max_zeichen": 60,
@@ -554,59 +554,95 @@
       "titel": "Balkonkraftwerk: Der einfache Einstieg in die Solarenergie",
       "schwere": 0
     },
-    "content/posts/2026-11-25-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/index.md": {
-      "titel": "Carsharing oder eigenes Auto: Welche Kosten fallen an?",
-      "schwere": 0
-    },
-    "content/posts/2026-11-25-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/index.md": {
-      "titel": "Grundlast messen: Wie viel Strom verbraucht dein Haushalt",
-      "schwere": 0
-    },
     "content/posts/2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet/index.md": {
       "titel": "DSL wechseln ohne Ausfall: So sparst du beim Internet",
-      "schwere": 0
-    },
-    "content/posts/2026-11-25-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/index.md": {
-      "titel": "Ferienwohnungen vergleichen: Was kostet eine Nacht mit",
-      "schwere": 0
-    },
-    "content/posts/2026-11-25-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/index.md": {
-      "titel": "Handy-Kosten senken: So entlarvst du teure Tarif-Fallen",
-      "schwere": 0
-    },
-    "content/posts/2026-11-25-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/index.md": {
-      "titel": "Heizperiode Beginn 2026: Warum der Gas-Check im Oktober",
       "schwere": 0
     },
     "content/posts/2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed/index.md": {
       "titel": "Internet tuning kostenlos: DNS-Server für mehr Speed",
       "schwere": 0
     },
-    "content/posts/2026-11-25-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch/index.md": {
+    "content/posts/2026-11-27-festgeld-vs-tagesgeld-wo-gibt-es-die-besten-zinsen/index.md": {
+      "titel": "Festgeld vs. Tagesgeld: Wo gibt es die besten Zinsen?",
+      "schwere": 0
+    },
+    "content/posts/2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes/index.md": {
+      "titel": "Finanzielles Sicherheitsnetz: So schützt du dein Erspartes",
+      "schwere": 0
+    },
+    "content/posts/2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen/index.md": {
+      "titel": "Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen",
+      "schwere": 0
+    },
+    "content/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/index.md": {
+      "titel": "Grundlast messen: Wie viel Strom verbraucht dein Haushalt",
+      "schwere": 0
+    },
+    "content/posts/2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl/index.md": {
+      "titel": "Kabel-Internet vs. DSL: Was ist 2026 die bessere Wahl?",
+      "schwere": 0
+    },
+    "content/posts/2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt/index.md": {
+      "titel": "Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?",
+      "schwere": 0
+    },
+    "content/posts/2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise/index.md": {
+      "titel": "Urlaub trotz kleinem Budget: Clevere Tricks für die Reise",
+      "schwere": 0
+    },
+    "content/posts/2026-12-02-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/index.md": {
+      "titel": "Carsharing oder eigenes Auto: Welche Kosten fallen an?",
+      "schwere": 0
+    },
+    "content/posts/2026-12-02-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/index.md": {
+      "titel": "Ferienwohnungen vergleichen: Was kostet eine Nacht mit",
+      "schwere": 0
+    },
+    "content/posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/index.md": {
+      "titel": "Gas Preisgarantie: Lohnt sich der Schutz für 2026 jetzt?",
+      "schwere": 0
+    },
+    "content/posts/2026-12-02-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/index.md": {
+      "titel": "Handy-Kosten senken: So entlarvst du teure Tarif-Fallen",
+      "schwere": 0
+    },
+    "content/posts/2026-12-02-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/index.md": {
+      "titel": "Heizperiode Beginn 2026: Warum der Gas-Check im Oktober",
+      "schwere": 0
+    },
+    "content/posts/2026-12-02-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus/index.md": {
+      "titel": "Homeoffice zu zweit: Reicht deine Leitung wirklich aus?",
+      "schwere": 0
+    },
+    "content/posts/2026-12-02-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch/index.md": {
       "titel": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
       "schwere": 0
     },
-    "content/posts/2026-11-25-kreditkarte-ohne-fremdwaehrungsgebuehr-2026/index.md": {
+    "content/posts/2026-12-02-kreditkarte-ohne-fremdwaehrungsgebuehr-2026/index.md": {
       "titel": "Kreditkarte: Ohne Fremdwährungsgebühr 2026",
       "schwere": 0
     },
-    "content/posts/2026-11-25-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen/index.md": {
+    "content/posts/2026-12-02-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen/index.md": {
       "titel": "Lebensmittel retten: Clever planen statt teuer wegwerfen",
       "schwere": 0
     },
-    "content/posts/2026-11-25-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage/index.md": {
+    "content/posts/2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug/index.md": {
+      "titel": "Notgroschen anlegen: So parkst du dein Geld 2026 klug",
+      "schwere": 0
+    },
+    "content/posts/2026-12-02-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage/index.md": {
       "titel": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
       "schwere": 0
     },
-    "content/posts/2026-11-25-vorrat-planen-leicht-gemacht-so-sparst-du-beim/index.md": {
+    "content/posts/2026-12-02-stromspar-apps-so-findest-du-stromfresser-im-haushalt/index.md": {
+      "titel": "Stromspar-Apps: So findest du Stromfresser im Haushalt",
+      "schwere": 0
+    },
+    "content/posts/2026-12-02-vorrat-planen-leicht-gemacht-so-sparst-du-beim/index.md": {
       "titel": "Vorrat planen: Wann lohnt sich ein größerer Einkauf?",
       "schwere": 0
     },
-    "content/posts/2026-11-25-weniger-spontankaeufe-dein-essensplan-woche-ohne-reste/index.md": {
-      "titel": "Wochenplan fürs Essen: Weniger Reste und spontane Einkäufe",
-      "schwere": 0
-    },
-    "content/posts/2026-11-25-wlan-verbessern-verstaerker-oder-mesh-was-passt/index.md": {
+    "content/posts/2026-12-02-wlan-verbessern-verstaerker-oder-mesh-was-passt/index.md": {
       "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
       "schwere": 0
     }

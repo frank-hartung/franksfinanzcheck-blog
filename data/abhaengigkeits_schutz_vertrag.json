@@ -25,6 +25,32 @@
       ],
       "seit": "2026-12-02",
       "grund": "Quadratische Compile-Zeit in mergeRows (CVE-2026-140008); vorheriger globparts-Schutz bleibt erhalten."
+      "ab": "11.0.8",
+      "ghsa": [
+        "GHSA-c859-jr93-m5j4",
+        "GHSA-cf2h-pxjq-68xw",
+        "GHSA-g3hv-75wg-m249",
+        "GHSA-hqmv-qgp3-jx75"
+      ],
+      "seit": "2026-11-10",
+      "grund": "minimatch: globparts amplification (GHSA-g3hv-75wg-m249) und Quadratic compile time fuer lange Wildcards (GHSA-hqmv-qgp3-jx75, regression in 11.0.0 `mergeRows`)"
+    },
+    "npm:ws": {
+      "ab": "8.23.0",
+      "ghsa": [
+        "GHSA-37g9-w4hg-h9qr"
+      ],
+      "seit": "2026-12-01",
+      "grund": "ws: Memory exhaustion DoS via unbounded automatic pong responses"
+    },
+    "pip:lxml-html-clean": {
+      "ab": "0.4.7",
+      "ghsa": [
+        "GHSA-5gvf-7wqf-r4cv",
+        "GHSA-vfhw-gfwp-vxfj"
+      ],
+      "seit": "2026-12-05",
+      "grund": "lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values"
     }
   },
   "begruendung": "Dependabot-Alert #79 (GHSA-g3hv-75wg-m249 / CVE-2026-118764, minimatch < 11.0.1) und GHSA-3g3m-2fjr-6pw4 (glob < 14.0.2) kamen am 10.11.2026 über PR #1139 ins Lockfile, weil der Advisory-Audit bei PRs schwieg und kein Offline-Untergrenzen-Vertrag existierte. Jede geheilte Schwachstelle verankert hier ihre first_patched_version dauerhaft für Regel A9."

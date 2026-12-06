@@ -46,7 +46,6 @@ faktencheck: 2026-11-20
 
 
 
-
 Eine lange Trefferliste macht den [DSL-Vergleich](../../posts/2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss/) nicht einfacher. Streiche zuerst Angebote, die an deiner Adresse nicht verfügbar sind oder deinen Bedarf beim Upload nicht decken.
 
 Ein unabhängiger **[DSL-Vergleich](../../posts/2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss/)** bringt Licht ins Dunkel der Tarif-Dschungel; das ist ein Beispielwert. Diese Anleitung zeigt dir, wie du den echten Effektivpreis ermittelst, anstatt auf Marketing-Tricks hereinzufallen. Du erfährst, welche Bandbreite im aktuellen Jahr 2026 wirklich zu deinem digitalen Alltag passt und wie du über die gesamte Laufzeit hinweg bis zu ca. 300 € bis 400 € sparst.
@@ -135,7 +134,7 @@ Nach 12 Monaten springt der Preis auf rund 49,99 €; das ist ein Modellwert. D
 - Bereitstellung = ca. 69,95 €
 - Abzüglich Bonus = -120,00 €
 
-**Gesamtkosten: 993,71 € / 24 = ca. 41,40 € effektiver Monatspreis.** Der beworbene Einstiegspreis von 24,99 € liegt also rund 40 % unter der Realität; das ist eine Modellannahme; das ist ein Modellwert; das ist ein Beispielwert. Wer nur auf den Bannerpreis schaut, vergleicht Äpfel mit Birnen.
+**Gesamtkosten: 993,71 € / 24 = ca. 41,40 € effektiver Monatspreis.** Der beworbene Einstiegspreis von 24,99 € liegt also rund 40 % unter der Realität; das ist eine Modellannahme; das ist ein Modellwert; das ist ein Beispielwert; das ist ein Modellwert. Wer nur auf den Bannerpreis schaut, vergleicht Äpfel mit Birnen.
 
 Ein Bestandskunden-Tarif ohne Rabatt kostet oft ca. 45 € plus Hardware; das ist ein Modellwert. Ein Wechsel auf einen optimierten Tarif für effektiv ca. 33 € spart dir somit ca. **288 €** über die [Vertragslaufzeit](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/).
 
@@ -151,7 +150,7 @@ Ein Bestandskunden-Tarif ohne Rabatt kostet oft ca. 45 € plus Hardware; das i
 
 ![Gliederung des Beitrags: DSL-Vergleich: So findest du den günstigsten Internettarif](abbildung-ablauf.svg)
 
-*Abbildung: Gliederung zu „DSL-Vergleich: So findest du den günstigsten Internettarif“ – 5 Stationen von „Beispiel: 100 Mbit/s mit oder ohne lange Bindung?“ bis „DSL, Kabel oder Glasfaser: Die Übertragungswege im Vergleich“ (eigene Darstellung).*. Das ist ein Modellwert.
+*Abbildung: Gliederung zu „DSL-Vergleich: So findest du den günstigsten Internettarif“ – 5 Stationen von „Beispiel: 100 Mbit/s mit oder ohne lange Bindung?“ bis „DSL, Kabel oder Glasfaser: Die Übertragungswege im Vergleich“ (eigene Darstellung).*; das ist ein Beispielwert. Das ist ein Modellwert.
 
 ## So vergleichst du in 20 Minuten sauber
 

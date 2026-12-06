@@ -102,14 +102,13 @@ budget:
   #  Die Heilung ist nicht „weniger messen“: Die Intervalle oben
   #  bleiben unangetastet. Es wird mehr geliefert.
   auto_skalierung: true         # Budget folgt dem Bedarf (unten)
-  hartes_limit_pro_lauf: 21     # 19 nötige + 2 Reserveplätze im Vollrückstands-Stresstest (22.11.2026)
-  #  22.11.2026: 19 → 21. Gemessen mit `empfohlenes_budget` über den heutigen
-  #  Bestand im Vollrückstand (139 Seiten überfällig, Stichtag 22.02.2027):
-  #  nötig sind 19 Prüfungen pro Lauf, Abbau in 7 Tagen (erlaubt 7). Bei
-  #  Limit 19 bliebe kein einziger Reserveplatz – die Deckungs-Wache hat genau
-  #  das gemeldet (`test_vollrueckstand_nach_97_tagen_behaelt_reserve`).
-  #  Die Regel vom 10.11.2026 (gemessener Bedarf plus zwei Plätze) ist
-  #  unverändert; der Sockel bleibt 10, der Normalbetrieb ändert sich nicht.
+  hartes_limit_pro_lauf: 23     # 21 nötige + 2 Reserveplätze im Vollrückstands-Stresstest (05.12.2026)
+  #  05.12.2026: 21 → 23. Die frische Regression über den aktuellen Bestand
+  #  ergab im Vollrückstand (Stichtag 11.03.2027) einen Bedarf von 21
+  #  Prüfungen je Lauf. Das bisherige Limit 21 ließ keine Reserve und brach
+  #  `test_vollrueckstand_nach_97_tagen_behaelt_reserve`. Die dokumentierte
+  #  Regel „gemessener Bedarf plus zwei Plätze“ bleibt bestehen; daher 23.
+  #  Sockel, Intervalle und Normalbetrieb ändern sich nicht.
   #  Das harte Limit ist der Vertrag mit der Deckungs-Wache
   #  (scripts/faktenfrische_kapazitaet.py, Governance C45): Es muss
   #  den Bedarf auch an einem Spitzentag decken. Reicht es nicht
@@ -207,16 +206,16 @@ themenwelten:
     schlagworte: ["Strompreis", "Gaspreis", "Energie", "Heizkosten", "Photovoltaik", "Grundversorgung"]
     rss:
       - name: "Bundesnetzagentur – Pressemitteilungen"
-        url: "https://www.bundesnetzagentur.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/RSSNewsfeed_Presse.xml"
+        url: "https://www.bundesnetzagentur.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/RSSNewsfeed_Pressemitteilungen.xml?nn=265324"
       - name: "Verbraucherzentrale – Energie"
-        url: "https://www.verbraucherzentrale.de/rss/energie"
+        url: "https://www.vzbv.de/taxonomy/term/11/rss.xml"
     web:
       - "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
   versicherungen:
     schlagworte: ["Versicherung", "Beitrag", "Police", "Schaden", "Kfz-Versicherung", "Haftpflicht"]
     rss:
       - name: "Verbraucherzentrale – Versicherungen"
-        url: "https://www.verbraucherzentrale.de/rss/versicherung"
+        url: "https://www.vzbv.de/taxonomy/term/2/rss.xml"
     web:
       - "https://www.gdv.de/gdv/medien/medieninformationen"
   konto-karten:
@@ -244,7 +243,7 @@ themenwelten:
     schlagworte: ["Mietwagen", "Kaution", "Selbstbeteiligung", "Reise"]
     rss:
       - name: "Verbraucherzentrale – Reise"
-        url: "https://www.verbraucherzentrale.de/rss/reise-mobilitaet"
+        url: "https://www.vzbv.de/taxonomy/term/8/rss.xml"
     web:
       - "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
 
@@ -252,7 +251,7 @@ themenwelten:
 standard:
   rss:
     - name: "Verbraucherzentrale – Aktuelle Meldungen"
-      url: "https://www.verbraucherzentrale.de/rss/aktuelle-meldungen"
+      url: "https://www.vzbv.de/presse/pressemitteilungen/rss.xml"
     - name: "tagesschau – Wirtschaft"
       url: "https://www.tagesschau.de/wirtschaft/index~rss2.xml"
   web:

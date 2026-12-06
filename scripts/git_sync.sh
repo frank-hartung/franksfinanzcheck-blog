@@ -511,6 +511,17 @@ auto_resolve_generated_rebase_conflicts() {
     while IFS= read -r f; do
       [ -n "$f" ] || continue
       case "$f" in
+        hugo-build.log|indexhygiene.log)
+          # #1441: Laufprotokolle sind jetzt ignoriert. Auch Alt-Bots dürfen
+          # sie bei modify/delete- oder add/add-Konflikten nicht zurückholen.
+          # Bewusst nur diese beiden Root-Pfade, niemals pauschal *.log.
+          git rm -f -- "$f" >/dev/null 2>&1 || safe=0
+          ;;
+        data/abhaengigkeits_schutz_belege.jsonl|data/produktions_schutz_belege.jsonl)
+          # Hashketten dürfen niemals durch Zeilen-Union geheilt werden.
+          echo "    ↪ Belegketten-Konflikt: kein automatischer Blind-Merge ($f)"
+          safe=0
+          ;;
         data/*.jsonl|data/**/*.jsonl|*.jsonl)
           # JSONL-Historien sind append-only. Nimm beide Seiten, entferne
           # exakte Duplikate und halte die Datei valides zeilenbasiertes JSON.
@@ -908,7 +919,8 @@ rebase_gegen_origin() {
            "Betroffen: ${offene:-unbekannt}. "\
            "Kein Push – Arbeitsstand bleibt lokal sauber. "\
            "Nur echte Content-Konflikte benötigen manuelles Mergen; "\
-           "generierte Report-/JSONL-Konflikte werden automatisch geheilt. "\
+           "geeignete Report-/JSONL-Konflikte werden automatisch geheilt; "\
+           "Belegketten bleiben ein harter Konflikt. "\
            "Bestands-Artikel kann der Aufrufer per "\
            "GIT_SYNC_BESTAND_POLICY=bestand-gewinnt abgeben (WF-A535 #590)."
     elif printf '%s' "$out" | grep -qi 'autostash'; then
@@ -949,6 +961,7 @@ sync_und_push() {
       # refs/heads/$BRANCH ist deterministisch – erzeugt das Ref, falls es
       # (als gelöscht) nicht mehr existiert.
       konfliktmarker_notbremse push || return 1
+      json_einfassung_notbremse push || return 1
       if out=$(git push origin "HEAD:refs/heads/$BRANCH" 2>&1); then
         saeubere_git_diagnose "$out" | sed 's/^/  push: /'
         return 0
@@ -995,6 +1008,7 @@ sync_und_push() {
           echo "  push: Rettungsanker – Ziel-Ref remote nicht vorhanden,"
           echo "        neu anlegen per vollqualifiziertem Refname (refs/heads/$BRANCH) …"
           konfliktmarker_notbremse push || return 1
+          json_einfassung_notbremse head || return 1
           if out=$(git push origin "HEAD:refs/heads/$BRANCH" 2>&1); then
             printf '%s\n' "$out" | sed 's/^/  push: /'
             echo "  push: Rettungsanker erfolgreich (Ziel-Ref neu angelegt)."
@@ -1027,6 +1041,7 @@ sync_und_push() {
           # Rettungsanker bei detached HEAD + fehlendem Remote-Ref mit
           # Exit 128 – das war genau der #329-Todespfad.
           konfliktmarker_notbremse push || return 1
+          json_einfassung_notbremse push || return 1
           if out=$(git push origin "HEAD:refs/heads/$BRANCH" 2>&1); then
             printf '%s\n' "$out" | sed 's/^/  push: /'
             echo "  push: Rettungsanker erfolgreich (origin war nicht weitergelaufen)."
@@ -1313,6 +1328,130 @@ trigger_notbremse() {
 #    und in der PR-Suite.
 #    $1 = staged (Vollbedienung, Standard) | push (--push-only)
 # ========================================================================
+# ========================================================================
+#  KEIN COMMIT MIT ZUSAMMENGELEGTEN JSON-FASSUNGEN (04.12.2026)
+#  ----------------------------------------------------------------------
+#  DIE LÜCKE: `integrity_guard._doppelte_schluessel` erkennt „Chimären" –
+#  zeilenweise übereinandergelegte Fassungen derselben Datei (erstmals #1039
+#  am Siegel, am 02.12. an drei Dateien gleichzeitig). Die Prüfung lief aber
+#  NUR im Gate, also NACH dem Merge und nach dem Bot-Commit. Genau dort, wo
+#  die Chimäre entsteht (`git add -A` über einen automatisch zusammengeführten
+#  Arbeitsbaum), hat sie niemand angesehen.
+#
+#  Am 02.12. war `main` deshalb rot: `package.json` mit `"ws": ">=8.23.0"`
+#  UND `"ws": "8.23.1"` (kein gültiges JSON), der Schutz-Vertrag mit
+#  doppeltem `seit` (GÜLTIGES JSON – fällt nur der Schlüsselprüfung auf) und
+#  eine zerrissene Belegkette (Wettlauf, seit 04.12. gesperrt + atomar).
+#  eine zerrissene Belegkette (Wettlauf; lokale Sperre und atomarer Ersatz).
+#
+#  Diese Notbremse steht deshalb HIER – im einzigen Push-Trichter – und
+#  prüft beide Wege:
+#    staged (Vollbedienung): was gerade committet werden soll
+#    push   (--push-only)  : den vollständigen Stand, weil Fremd-Workflows
+#                            selbst committen (`git add -A`) und längst
+#                            gepusht haben können
+#  Fail-closed. Ohne python3 oder ohne Wache: Warnung, kein Block – dieselbe
+#  Grenze wie bei allen anderen Notbremsen (das Gate misst es ohnehin).
+#    push   (--push-only)  : geänderte Dateien aus HEAD gegen origin;
+#                            ohne Remote-Ref alle Dateien aus HEAD
+#  Fail-closed: Ohne python3 oder ohne Wache kein Commit und kein Push.
+#  Nach jedem Rebase vor dem Push erneut prüfen: der Commit kann sich ändern.
+# ========================================================================
+json_einfassung_notbremse() {
+  local modus="${1:-staged}"
+  if [ "${DRY_RUN:-0}" = "1" ]; then
+    echo "DRY_RUN – JSON-Einfassung wird nicht geprüft."
+    return 0
+  fi
+  if ! command -v python3 >/dev/null 2>&1; then
+    echo "::warning::git_sync.sh: python3 fehlt – JSON-Einfassung ungeprüft."
+    return 0
+    echo "::error::git_sync.sh: python3 fehlt – JSON-Einfassung ungeprüft, kein Commit/Push."
+    return 1
+  fi
+  if [ ! -f scripts/json_einfassung_wache.py ]; then
+    echo "::error::git_sync.sh: json_einfassung_wache.py fehlt – Prüfung nicht möglich."
+    return 1
+  fi
+  case "$modus" in
+    staged)
+      python3 scripts/json_einfassung_wache.py --staged
+      ;;
+    head)
+      python3 scripts/json_einfassung_wache.py --head
+      ;;
+    push)
+      # KEINE GEISELNAHME: gemessen wird nur, was dieser Push mitbringt.
+      # Eine Chimäre, die schon vorher auf `main` lag, ist Sache des Gates –
+      # sonst könnte kein Bot mehr heilen, weil der Heilungs-Commit an einem
+      # fremden Altbefund hängen bliebe. Ohne auflösbares Remote-Ref wird
+      # vollständig geprüft (lieber prüfen als raten – wie #900).
+      if git rev-parse --verify -q "origin/$BRANCH" >/dev/null 2>&1; then
+        python3 scripts/json_einfassung_wache.py --geaendert "origin/$BRANCH"
+      else
+        python3 scripts/json_einfassung_wache.py --check
+      fi
+      ;;
+    *) return 0 ;;
+        python3 scripts/json_einfassung_wache.py --head
+      fi
+      ;;
+    *) echo "::error::git_sync.sh: unbekannter JSON-Prüfmodus: $modus"; return 1 ;;
+  esac
+}
+
+# ========================================================================
+#  ABGELEITETE REGISTER FOLGEN IHRER QUELLE – IM SELBEN COMMIT (02.12.2026)
+#  ----------------------------------------------------------------------
+#  DIE KLASSE, zum dritten Mal:
+#    09.11.2026  `data/fachpruefung_register.yaml` – Heiler ändert Inhalt,
+#                Ableitung blieb alt -> später roter Lieferketten-Job.
+#    21.11.2026  `BEFUND-AKTE.md` – eigener Nachzug, eigene Sonderregel.
+#    02.12.2026  `data/lcp_images.json` und `F4-ENTSCHEIDUNGSVORLAGE.md` –
+#                beide liefen ihrer Quelle hinterher; der Regression-Job war
+#                rot, obwohl der Bestand korrekt war (nur die Kopie war falsch).
+#  Jedes Mal wurde die Klasse als Einzelfall geheilt. Der nächste Fall wäre
+#  Nummer fünf. Deshalb steht der Nachzug jetzt HIER, im einzigen Push-
+#  Trichter des Hauses (alle Bot-Commits laufen über git_sync.sh): Das
+#  Verzeichnis in `abgeleitete_register.py` ist die Liste, `--push-only` zieht
+#  sie alle nach und meldet, was sich geändert hat. Ein neues Register
+#  braucht damit KEINEN neuen Workflow-Schritt mehr – nur einen Eintrag.
+#
+#  Heiler, kein Gate: Scheitert ein Schreiber, wird gewarnt und weiterge-
+#  pusht. Was offen bleibt, meldet `abgeleitete_register.py --check` (und
+#  damit `scripts/tests/test_abgeleitete_register.py`) hart.
+#  $1 = staged | push  (nur `staged` zieht; bei `push` ist der Commit fertig)
+# ========================================================================
+abgeleitete_register_nachziehen() {
+  local modus="${1:-staged}" ausgabe="" status=0 datei gezogen=0
+  [ -f scripts/abgeleitete_register.py ] || return 0
+  [ "$modus" = "staged" ] || return 0
+  if [ "${DRY_RUN:-0}" = "1" ]; then
+    echo "DRY_RUN – abgeleitete Register bleiben unangetastet."
+    return 0
+  fi
+  if ! command -v python3 >/dev/null 2>&1; then
+    echo "::warning::git_sync.sh: python3 fehlt – abgeleitete Register ungeprüft (kein Nachzug)."
+    return 0
+  fi
+  ausgabe="$(python3 scripts/abgeleitete_register.py --push-only 2>&1)" || status=$?
+  if [ "$status" -ne 0 ]; then
+    echo "::warning::git_sync.sh: Nachzug abgeleiteter Register nicht möglich – sie bleiben, wie sie sind: $(printf '%s' "$ausgabe" | tail -n 2 | tr '\n' ' ')"
+    return 0
+  fi
+  while IFS= read -r datei; do
+    [ -n "$datei" ] || continue
+    [ -f "$datei" ] || continue
+    git add -- "$datei" || true
+    gezogen=$((gezogen + 1))
+  done < <(printf '%s\n' "$ausgabe" | sed -n 's/^ÄNDERUNG //p')
+  if [ "$gezogen" -gt 0 ]; then
+    echo "git_sync.sh: $gezogen abgeleitete(s) Register nachgezogen (kein neuer Inhalt):"
+    printf '%s\n' "$ausgabe" | sed -n 's/^ÄNDERUNG /  ↻ /p' | head -n 6 || true
+  fi
+  return 0
+}
+
 abbildungen_nachziehen() {
   local modus="${1:-staged}" ausgabe="" status=0 datei gezogen=0
   [ -f scripts/abbildungen_ableiten.py ] || return 0
@@ -1448,6 +1587,17 @@ if [ "$PUSH_ONLY" = "1" ]; then
     fi
   fi
 
+  # 02.12.2026: Dasselbe für das GANZE Verzeichnis der Ableitungen – wer
+  # selbst committet (Fremd-Workflow mit `git add -A`), bekommt die
+  # Nachzügler hier als eigenen Commit hinterhergeschoben. Eine Regel,
+  # fünf Register, kein weiterer Sonderfall in den Workflows.
+  abgeleitete_register_nachziehen push
+  if ! git diff --cached --quiet 2>/dev/null; then
+    if git commit -q -m "chore(register): abgeleitete Register aus der Quelle nachgezogen"; then
+      echo "git_sync.sh: abgeleitete Register als eigener Commit angehängt."
+    fi
+  fi
+
   # Nichts zu pushen? Dann ist alles gut (z. B. identischer Commit
   # eines parallelen Laufs) – kein Fehler.
   #
@@ -1481,6 +1631,11 @@ if [ "$PUSH_ONLY" = "1" ]; then
   syntax_notbremse push || exit 1        # #864: kein Push mit kaputtem Skript
   trigger_notbremse push || exit 1       # 22.11.2026: kein Push mit gebrochenem Trigger-Vertrag
   konfliktmarker_notbremse push || exit 1  # #1073+: kein Push mit Merge-Markern
+  # 04.12.2026: Fremd-Workflows committen selbst (`git add -A`) und können
+  # eine Chimäre längst im HEAD tragen – dann ist der Index sauber und die
+  # Staged-Prüfung blind. Hier wird deshalb der vollständige Stand geprüft.
+  # Staged-Prüfung blind. Hier wird die zu pushende HEAD-Fassung geprüft.
+  json_einfassung_notbremse push || exit 1  # kein Push mit zwei Fassungen
   sync_und_push    || exit 1
   echo "git_sync.sh: Push erfolgreich."
   sync_ok
@@ -1520,6 +1675,12 @@ abbildungen_nachziehen staged
 # Stunden später als „veraltet auf main“ (#1229/#1251/#1252).
 faktenfrische_akte_nachziehen staged
 
+# 02.12.2026: Das Verzeichnis in scripts/abgeleitete_register.py ist die
+# EINE Liste der Ableitungen; sie folgen ihrer Quelle im selben Commit.
+# Steht VOR dem Leer-Test, damit ein Nachzug einen sonst leeren Commit
+# sichtbar macht (statt ihn still zu verwerfen).
+abgeleitete_register_nachziehen staged
+
 if [ "$staged" -eq 0 ] || git diff --cached --quiet; then
   echo "git_sync.sh: keine Änderungen – nichts zu committen."
   exit 0
@@ -1555,6 +1716,15 @@ fi
 if ! konfliktmarker_notbremse staged; then
   git reset -q || true
   echo "::error::git_sync.sh: Commit abgebrochen (Konfliktmarker-Notbremse). Keine Änderung gepusht."
+  exit 1
+fi
+
+# 04.12.2026: Kein Commit mit zusammengelegten JSON-Fassungen (Chimären).
+# Steht bewusst NACH den anderen Notbremsen: Syntax/Marker sind billiger und
+# erklären den häufigeren Fall schneller.
+if ! json_einfassung_notbremse staged; then
+  git reset -q || true
+  echo "::error::git_sync.sh: Commit abgebrochen (JSON-Einfassung). Eine Datei trägt zwei Fassungen – EINE wählen, nicht Kommas nachtragen. Reparatur: docs/BETRIEB-WARTUNGSLEITFADEN.md"
   exit 1
 fi
 

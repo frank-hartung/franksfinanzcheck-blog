@@ -387,3 +387,13 @@
 {"zeit": "2026-11-27T14:45:53.596797+00:00", "slug": "2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes", "regel": "RS5", "aktion": "fix-deterministisch"}
 {"zeit": "2026-11-27T14:45:53.596797+00:00", "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen", "regel": "RS5", "aktion": "fix-deterministisch"}
 {"zeit": "2026-11-30T09:56:05.384111+00:00", "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-02T09:49:57.265972+00:00", "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-03T11:57:29.664457+00:00", "slug": "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-03T11:57:29.664457+00:00", "slug": "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-03T11:57:29.664457+00:00", "slug": "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-03T11:57:29.664457+00:00", "slug": "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt", "regel": "RS2", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-03T11:57:29.664457+00:00", "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-03T11:57:29.664457+00:00", "slug": "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
+{"zeit": "2026-12-03T11:57:29.664457+00:00", "slug": "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
+{"zeit": "2026-12-03T11:57:29.664457+00:00", "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
+{"zeit": "2026-12-04T22:22:54.851599+00:00", "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt", "regel": "RS5", "aktion": "fix-deterministisch"}

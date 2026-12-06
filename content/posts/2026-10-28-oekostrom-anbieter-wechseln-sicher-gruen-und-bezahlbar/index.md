@@ -57,6 +57,7 @@ faktencheck: 2026-10-28
 
 
 
+
 Bei einem Ökostromangebot sind zwei Fragen zu trennen: Wie weist der Anbieter die Herkunft des Stroms nach, und was kostet der Tarif bei deinem Verbrauch?
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
@@ -95,7 +96,7 @@ Viele Anbieter locken mit hohen Boni für Neukunden. Diese Rabatte gelten oft nu
 
 Wir schauen uns die Konditionen genau an. Wie lange läuft der Vertrag?
 
-Gibt es eine Preisgarantie? Diese Garantie schützt dich vor Preissprüngen. Du solltest idealerweise die gesamte Mindestvertragslaufzeit abdecken.
+Gibt es eine [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/)? Diese Garantie schützt dich vor Preissprüngen. Du solltest idealerweise die gesamte Mindestvertragslaufzeit abdecken.
 
 Ein weiterer Grund für den Vergleich ist die Transparenz. Neue Anbieter im Jahr 2026 bieten oft monatlich kündbare Verträge an. Das gibt dir maximale Freiheit.
 
@@ -164,7 +165,7 @@ Vermeide auch Tarife mit Paketpreisen. Hier kaufst du zum Beispiel genau 3.000 k
 
 Verbrauchst du weniger, bekommst du kein [Geld zurück](../../posts/2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck/). Verbrauchst du mehr, wird jede zusätzliche Kilowattstunde extrem teuer. Das ist für die meisten Haushalte ein schlechtes Geschäft. Bleib bei Tarifen, die nach tatsächlichem Verbrauch abrechnen.
 
-Achte zudem auf die [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/). Seit 2022 haben sich die Gesetze für Verbraucher verbessert.
+Achte zudem auf die Kündigungsfrist. Seit 2022 haben sich die Gesetze für Verbraucher verbessert.
 
 Verträge, die nach der Mindestlaufzeit weiterlaufen, sind oft monatlich kündbar. Prüfe dies in deinen Unterlagen, bevor du einen neuen Vertrag unterschreibst. So bleibst du flexibel im Kurs.
 

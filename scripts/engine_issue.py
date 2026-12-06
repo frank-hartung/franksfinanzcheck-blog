@@ -507,7 +507,8 @@ def abgleichen(lage: dict, gh=_gh) -> tuple[int, str]:
         r = gh("issue", "comment", nr, "--body", "\n\n".join(texte))
         if r.returncode != 0:
             return 2, f"Fachkanal #{nr} konnte nicht belegt werden: {(r.stderr or '').strip()[:200]}"
-        _titel_setzen(nr, lage, gh=gh)
+        if not _titel_setzen(nr, lage, gh=gh):
+            return 2, f"Fachkanal #{nr} kommentiert, aber Titel nicht aktualisiert."
         return 0, f"Fachkanal #{nr} belegt ({lage['n']}/{lage['ziel']})."
 
     if aktion == "wieder_oeffnen":
@@ -515,7 +516,8 @@ def abgleichen(lage: dict, gh=_gh) -> tuple[int, str]:
         r = gh("issue", "reopen", nr, "--comment", reopen_kommentar(lage))
         if r.returncode != 0:
             return 2, f"Fachkanal #{nr} konnte nicht wieder geöffnet werden: {(r.stderr or '').strip()[:200]}"
-        _titel_setzen(nr, lage, gh=gh)
+        if not _titel_setzen(nr, lage, gh=gh):
+            return 2, f"Fachkanal #{nr} wieder geöffnet, aber Titel nicht aktualisiert."
         return 0, f"Fachkanal #{nr} wieder geöffnet (Zustand war rot)."
 
     # öffnen
@@ -528,16 +530,21 @@ def abgleichen(lage: dict, gh=_gh) -> tuple[int, str]:
     return 0, f"Fachkanal angelegt: {(r.stdout or '').strip().splitlines()[0][:120]}"
 
 
-def _titel_setzen(nr: str, lage: dict, gh=_gh) -> None:
-    """Titel spiegelt den gemessenen Tag/Status (Identität ist der Marker)."""
+def _titel_setzen(nr: str, lage: dict, gh=_gh) -> bool:
+    """Titel spiegelt den gemessenen Tag/Status (Identität ist der Marker).
+
+    Der Kommentar kann schon geschrieben sein, auch wenn der Titel scheitert.
+    Deshalb darf der Aufrufer bei einem fehlgeschlagenen Edit nicht Erfolg
+    melden. Bei fehlgeschlagener Leseprobe wird der Titel erneut gesetzt.
+    """
     r = gh("issue", "view", nr, "--json", "title")
     if r.returncode == 0:
         try:
             if json.loads(r.stdout or "{}").get("title") == titel(lage):
-                return
-        except json.JSONDecodeError:
+                return True
+        except (json.JSONDecodeError, AttributeError):
             pass
-    gh("issue", "edit", nr, "--title", titel(lage))
+    return gh("issue", "edit", nr, "--title", titel(lage)).returncode == 0
 
 
 # =====================================================================

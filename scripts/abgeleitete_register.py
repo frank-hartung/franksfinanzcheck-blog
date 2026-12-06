@@ -133,7 +133,60 @@ REGISTER: Tuple[Register, ...] = (
         # – daran muss die Drift-Erkennung scheitern, unabhängig vom Bestand.
         probe=("| Offene Befunde |", "| Offene Befunde  |"),
     ),
+    # ==================================================================
+    #  02.12.2026 – die KLASSE statt des Einzelfalls.
+    #
+    #  Der Regression-Job war am 01./02.12. rot, weil zwei Ableitungen
+    #  ihrer Quelle hinterherliefen:
+    #    * `data/lcp_images.json` – der Deploy erzeugt es aus dem finalen
+    #      Live-Bestand (`lcp_image_optimizer.py --fix`), aber der
+    #      Content-Bot veröffentlicht danach weiter. Ein Artikel, der
+    #      zwischen Deploy und Testlauf dazukommt, steht im Manifest des
+    #      Deploys, nicht im Text des Artikels: der Test verglich
+    #      gespeicherten Stand gegen frisch abgeleiteten und wurde rot.
+    #    * `F4-ENTSCHEIDUNGSVORLAGE.md` – wurde nur im Nachtlauf der
+    #      Faktenfrische geschrieben, nicht im Commit-Pfad, der die
+    #      Befundlage ändert.
+    #  Beide sind exakt derselbe Fehler wie `fachpruefung_register.yaml`
+    #  am 09.11.: eine Ableitung als Handarbeit. Deshalb stehen sie hier
+    #  und nicht als Sonderfall im Workflow – der Nachzug im Deploy
+    #  (`abgeleitete_register.py --fix`) zieht sie ab jetzt im SELBEN
+    #  Commit nach, der ihre Quelle ändert.
+    # ==================================================================
+    Register(
+        pfad="data/lcp_images.json",
+        skript="scripts/lcp_image_optimizer.py",
+        modul="lcp_image_optimizer",
+        zweck="LCP-Preload-Manifest des finalen Live-Bestands (Cover eager)",
+        check="--check",
+        fix="--fix",
+        # Probe auf das Strategie-Feld: in jeder Fassung vorhanden und
+        # unabhängig vom Artikelbestand stabil.
+        probe=('"preloadFormat": "avif"', '"preloadFormat": "webp"'),
+    ),
+    Register(
+        pfad="F4-ENTSCHEIDUNGSVORLAGE.md",
+        skript="scripts/f4_entscheidungsvorlage.py",
+        modul="f4_entscheidungsvorlage",
+        zweck="Entscheidungsvorlage der offenen Fachbefunde (F4) mit "
+              "fertigem Schließbefehl je Befund",
+        check="--check",
+        fix="",
+        # Probe auf den Statusvertrag des Dokuments („VORSCHLAG"), der in
+        # JEDER Fassung steht – nicht auf eine Befundzahl, die von
+        # redaktionellen Entscheidungen abhängt (dieselbe Lehre wie bei der
+        # Befund-Akte).
+        probe=("**Status: VORSCHLAG", "**Status: ENTSCHIEDEN"),
+    ),
 )
+
+
+def _inhalt(pfad: Path) -> bytes | None:
+    """Bytes einer Ableitung – None, wenn sie (noch) nicht existiert."""
+    try:
+        return pfad.read_bytes()
+    except OSError:
+        return None
 
 
 def _lauf(skript: str, *args: str) -> subprocess.CompletedProcess:
@@ -174,6 +227,39 @@ def bericht() -> int:
         print(f"{'✅' if ok else '🛑'} {register.pfad} – {register.zweck}")
         if text:
             print(f"   {text}")
+    return 0
+
+
+def nachzug() -> int:
+    """Zieht ALLE Register nach und meldet die berührten Pfade.
+
+    Für den Push-Trichter (`scripts/git_sync.sh`), damit die Regel nicht an
+    der Disziplin einzelner Workflows hängt: Jede Ableitung folgt ihrer
+    Quelle, egal welcher Bot die Quelle gerade geändert hat. Meldet genau
+    die Pfade, die sich wirklich geändert haben – dieselbe Bauart wie
+    `abbildungen_ableiten.py --nachzug` (`ÄNDERUNG <pfad>`), damit der
+    Aufrufer exakt diese Pfade stagen kann.
+
+    Heiler, kein Gate: Exit 0, auch wenn ein Schreiber scheitert. Was offen
+    bleibt, meldet `--check` (und damit der Test) hart.
+    """
+    for register in REGISTER:
+        ziel = ROOT / register.pfad
+        # Vorher/Nachher am INHALT messen, nicht am Index: `git diff` gegen
+        # HEAD meldete sonst jeden noch nicht committeten Stand als Änderung
+        # – und der Aufrufer stagt eine Datei, die er selbst nicht geändert
+        # hat (ein Folge-Commit ohne eigenen Grund).
+        vorher = _inhalt(ziel)
+        try:
+            ausgabe = nachziehen(register)
+        except Exception as exc:  # noqa: BLE001 – ein Schreiber darf den Push nicht kippen
+            print(f"⚠ {register.pfad}: Nachzug nicht möglich ({exc})")
+            continue
+        for zeile in ausgabe.splitlines()[:2]:
+            if zeile.strip():
+                print(f"  · {register.pfad}: {zeile.strip()}")
+        if _inhalt(ziel) != vorher:
+            print(f"ÄNDERUNG {register.pfad}")
     return 0
 
 
@@ -252,10 +338,16 @@ def main(argv: Sequence[str] | None = None) -> int:
                        help="Register deterministisch neu erzeugen")
     modus.add_argument("--selftest", action="store_true",
                        help="Sabotage-Schutz für CI")
+    modus.add_argument("--push-only", action="store_true",
+                       help="Nachzug vor dem Push (git_sync.sh): meldet "
+                            "ÄNDERUNG <pfad> für alles, was nachgezogen wurde")
     args = ap.parse_args(argv)
 
     if args.selftest:
         return selftest()
+
+    if args.push_only:
+        return nachzug()
 
     if args.fix:
         for register in REGISTER:

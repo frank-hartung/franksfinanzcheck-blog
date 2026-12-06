@@ -15,12 +15,16 @@ davon ist wirklicher Müll:
      Steht falsch im Root, hängt aber an Referenzen: Verschieben ist opt-in
      (`--move-doku`), weil Links aus Issues auf die Root-Pfade zeigen können.
   3. maschinen-muell – ein Skript/Workflow SCHREIBT die Datei, aber niemand liest
-     oder staged sie: reproduzierbarer Nebenbefund, im Repo nur History-Churn
-     → `git rm --cached`. Die Datei bleibt auf der Platte; `/*-REPORT.md` und
-     `/*-STATUS.md` in .gitignore verhindern den Rückfall.
+     oder staged sie: reproduzierbarer Nebenbefund, im Repo nur History-Churn.
+     Seit 02.12.2026 wird sie ebenfalls nach `docs/archiv/` VERSCHOBEN statt
+     nur ent-versioniert. Grund: `git rm --cached` lässt die Datei auf der
+     Platte liegen, und der tägliche `git add -A` (blog-health-daily) nimmt
+     eine noch nicht ignorierte Datei beim nächsten Lauf wieder auf – der
+     Churn, den man gerade beseitigt hatte, kehrt zurück. Ein Archiv-Umzug ist
+     dagegen dauerhaft und verliert keinen Inhalt.
   4. verwaist     – kein Schreiber, kein Leser, keine Referenz: meist ein manuell
-     geschriebener Projektbericht. Der darf NICHT ent-versioniert werden (kein
-     Skript brächte ihn zurück) → nach docs/ verschoben, Inhalt bleibt erhalten.
+     geschriebener Projektbericht → ebenfalls nach `docs/archiv/` (Endstation,
+     kein Referenzgeber), Inhalt bleibt erhalten.
 
 `--check` ist die dauerhafte Regel: maschinen-muell und verwaiste Berichte im Root
 sind ein Fehler. Damit sammelt sich nichts wieder an, und die erlaubten Sorten
@@ -37,7 +41,7 @@ Git-Operation ist an die Worktree-Sperre gebunden: sie erlaubt Schreiben nur, we
 Nutzung:
     python3 scripts/report_hygiene.py                       # Klassifikation
     python3 scripts/report_hygiene.py --check               # CI-Modus (Exit 1)
-    python3 scripts/report_hygiene.py --apply               # Müll + Verwaistes heilen
+    python3 scripts/report_hygiene.py --apply               # Müll + Verwaistes ins Archiv
     python3 scripts/report_hygiene.py --apply --dry-run     # zeigen, nicht tun
     python3 scripts/report_hygiene.py --apply --move-doku   # + referenzierte Doku
     python3 scripts/report_hygiene.py --selftest
@@ -54,8 +58,21 @@ import subprocess
 import sys
 
 BLOG_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Ablage für abgeschlossene Berichte. Bewusst ein eigener Ort: `docs/` selbst
+# zählt als lebender Referenzgeber (markdown_files), das Archiv ausdrücklich
+# nicht – sonst würden sich archivierte Berichte gegenseitig am Leben halten.
+ARCHIV_DIR = os.path.join("docs", "archiv")
+# Altname für `--move-doku` (referenzierte Doku wandert weiter nach docs/).
 DOCS_DIR = "docs"
 ROOT_REPORT_RE = re.compile(r"^[^/]+-(?:REPORT|STATUS)\.md$")
+# DATIERTE PROJEKTBERICHTE (02.12.2026, Aufräumung): Bis hierher kannte die Wache
+# NUR `*-REPORT.md` / `*-STATUS.md`. Die 250+ Wegwerf-Berichte im Root heißen aber
+# nach dem Muster `<THEMA>-<VORGANG>-<PREMIUM|HIGHEND>-JJJJ-MM-TT.md` – ein Abschlussbericht je
+# Vorgangslauf, den niemand liest und kein Skript je zurückbringt. Genau die lagen
+# monatelang als Ballast im Root, ohne dass `--check` sie sah. Der Ausdruck trifft
+# bewusst nur das Datums-Suffix; lebende Doku im Root (README, DESIGN, PRODUCT,
+# BEFUND-AKTE, Kurz-Radare) trägt kein Datum und bleibt unangetastet.
+DATED_REPORT_RE = re.compile(r"^[^/]+-(?:19|20)\d{2}-\d{2}-\d{2}\.md$")
 # Dateiname mit Endung, Großbuchstaben-Konvention der Reports; bewusst ohne
 # Quote-Klassen drumherum – die umgebenden Zeichen sind im Suchfenster egal.
 FILE_LITERAL_RE = re.compile(r"([A-Z][A-Z0-9_\-]{3,}[.](?:md|json|jsonl|csv))")
@@ -99,7 +116,7 @@ def assert_worktree(root: str) -> str | None:
 # ------------------------------------------------------------------ Bestandsaufnahme
 def tracked_root_reports(root: str) -> list[str]:
     return sorted(f for f in git("ls-files", root=root).splitlines()
-                  if ROOT_REPORT_RE.match(f))
+                  if ROOT_REPORT_RE.match(f) or DATED_REPORT_RE.match(f))
 
 
 def _scan_corpus(root: str) -> list[str]:
@@ -172,9 +189,27 @@ def writers(root: str) -> set[str]:
 
 
 def markdown_files(root: str) -> list[str]:
-    return ([os.path.join(root, "README.md")]
-            + sorted(glob.glob(os.path.join(root, "docs", "*.md")))
-            + sorted(glob.glob(os.path.join(root, "*.md"))))
+    """Dokumentation, die als LEBENDER Leser zählt.
+
+    BEWUSST OHNE die Root-Berichte und ohne docs/archiv (02.12.2026): Vorher
+    zählten alle `*.md` im Root als Referenzgeber – damit hat sich der
+    Report-Friedhof selbst am Leben gehalten (Bericht A verweist auf Bericht B,
+    B zurück auf A: beide „referenzierte Doku", keiner wird je aufgeräumt).
+    Seit der Aufräumung zählt nur, was tatsächlich gelesen wird: README, die
+    gepflegte Doku (docs/, cloudflare/, .claude/, tools/ …) und der Code.
+    Das Archiv ist bewusst Endstation, kein Zeuge.
+    """
+    treffer = []
+    for path in glob.glob(os.path.join(root, "**", "*.md"), recursive=True):
+        rel = os.path.relpath(path, root).replace(os.sep, "/")
+        if "/" not in rel:          # Root-Berichte: nie Referenzgeber
+            continue
+        if rel.startswith("docs/archiv/"):
+            continue
+        if rel.startswith(("node_modules/", ".git/", "public/")):
+            continue
+        treffer.append(path)
+    return [os.path.join(root, "README.md")] + sorted(treffer)
 
 
 def doc_referenced(name: str, root: str) -> list[str]:
@@ -249,37 +284,58 @@ def looks_generated(path: str) -> bool:
     return bool(re.search(r"\*\*Stand:\*\*|erzeugt|Erzeugt|\bModus:\b|\bReport\b.*\bStand\b", head))
 
 
-def untrack(name: str, root: str) -> bool:
-    return name in git("rm", "--cached", "--", name, root=root)
+def archive(name: str, root: str) -> bool:
+    """Verschiebt einen Root-Bericht nach docs/archiv/ – mit Link-Nachzug.
 
-
-def move_to_docs(name: str, root: str) -> bool:
-    if os.path.exists(os.path.join(root, DOCS_DIR, name)):
+    Warum Verschieben statt `git rm --cached`: siehe Docstring oben (Klasse 3).
+    Der alte Pfad wird in allen lebenden Markdown-Dateien mitgezogen, damit
+    kein `](BERICHT.md)` als toter Link zurückbleibt.
+    """
+    ziel_rel = os.path.join(ARCHIV_DIR, name)
+    if os.path.exists(os.path.join(root, ziel_rel)):
         return False
-    git("mv", name, f"{DOCS_DIR}/{name}", root=root)
-    if os.path.exists(os.path.join(root, name)) or \
-            not os.path.exists(os.path.join(root, DOCS_DIR, name)):
+    os.makedirs(os.path.join(root, ARCHIV_DIR), exist_ok=True)
+    if not move_via_git(name, ziel_rel, root):
         return False
     for path in markdown_files(root):
         try:
             text = open(path, encoding="utf-8").read()
         except (OSError, UnicodeDecodeError):
             continue
-        new = re.sub(r"\]\((?:\./)?" + re.escape(name) + r"\)",
-                     "](" + DOCS_DIR + "/" + name + ")", text)
-        if new != text:
+        neu = re.sub(r"\]\((?:\.\./)?(?:\./)?" + re.escape(name) + r"\)",
+                     "](" + ziel_rel.replace(os.sep, "/") + ")", text)
+        if neu != text:
             with open(path, "w", encoding="utf-8") as f:
-                f.write(new)
+                f.write(neu)
     return True
 
 
+def move_via_git(name: str, ziel_rel: str, root: str) -> bool:
+    """`git mv`, mit Dateisystem-Fallback (nicht versioniert / git fehlt)."""
+    r = subprocess.run(["git", "-C", root, "mv", "--", name, ziel_rel],
+                       capture_output=True, text=True, timeout=120)
+    if r.returncode == 0:
+        return True
+    quelle, ziel = os.path.join(root, name), os.path.join(root, ziel_rel)
+    try:
+        os.replace(quelle, ziel)
+        return True
+    except OSError:
+        return False
+
+
 def apply_fixes(buckets: dict, root: str, move_doku: bool, dry: bool) -> tuple[int, int]:
+    """Heilt den Root. Rückgabe: (archiviert, ent-versioniert).
+
+    Zweiter Wert bleibt aus Kompatibilität erhalten (Selbsttest/CI lesen ihn);
+    er ist seit 02.12.2026 immer 0, weil auch Maschinen-Müll ins Archiv wandert.
+    """
     blocked = assert_worktree(root)
     if blocked:
         print(f"🛑 {blocked}")
         return 0, 0
-    moved = untracked = 0
-    todo = list(buckets["verwaist"])
+    archiviert = 0
+    todo = list(buckets["verwaist"]) + list(buckets["maschinen-muell"])
     if move_doku:
         todo += list(buckets["doku"])
     elif buckets["doku"]:
@@ -287,19 +343,12 @@ def apply_fixes(buckets: dict, root: str, move_doku: bool, dry: bool) -> tuple[i
               "(Verschiebung nur mit --apply --move-doku)")
     for name, _why in todo:
         if dry:
-            print(f"  würde verschieben: {name} → {DOCS_DIR}/{name}")
+            print(f"  würde archivieren: {name} → {ARCHIV_DIR}/")
             continue
-        if move_to_docs(name, root):
-            print(f"  ✓ nach {DOCS_DIR}/ verschoben: {name}")
-            moved += 1
-    for name, _why in buckets["maschinen-muell"]:
-        if dry:
-            print(f"  würde ent-versionieren: {name} (bleibt auf der Platte)")
-            continue
-        if untrack(name, root):
-            print(f"  ✓ aus dem Index genommen: {name}")
-            untracked += 1
-    return moved, untracked
+        if archive(name, root):
+            print(f"  ✓ nach {ARCHIV_DIR}/ archiviert: {name}")
+            archiviert += 1
+    return archiviert, 0
 
 
 # ------------------------------------------------------------------------ Selbsttest
@@ -358,32 +407,38 @@ def _selftest() -> int:
         if assert_worktree(os.path.join(tmp, "docs")) is None:
             errs.append("Worktree-Sperre greift nicht bei Unterordner als root")
 
-        # 3) Heilung: Verwaistes bleibt versioniert (nur verschoben), Müll raus
+        # 3) Heilung (seit 02.12.2026): BEIDE Klassen wandern ins Archiv.
+        #    Vorher wurde Maschinen-Müll nur ent-versioniert; der tägliche
+        #    `git add -A` holte ihn dann zurück (genau der Churn, den man
+        #    gerade beseitigt hatte). Verschieben verliert keinen Inhalt.
         moved, untracked = apply_fixes(buckets, tmp, move_doku=False, dry=False)
-        if moved != 1 or untracked != 1:
-            errs.append(f"apply: {moved} verschoben / {untracked} ent-versioniert "
-                        "(erwartet 1/1)")
-        if not os.path.exists(os.path.join(tmp, "VERALTET-REPORT.md")):
-            errs.append("Maschinen-Müll von der Platte gelöscht – darf nicht sein")
+        if moved != 2 or untracked != 0:
+            errs.append(f"apply: {moved} archiviert / {untracked} ent-versioniert "
+                        "(erwartet 2/0)")
+        if os.path.exists(os.path.join(tmp, "VERALTET-REPORT.md")):
+            errs.append("Maschinen-Müll liegt noch im Root")
+        if not os.path.exists(os.path.join(tmp, "docs", "archiv", "VERALTET-REPORT.md")):
+            errs.append("Maschinen-Müll nicht archiviert – Inhalt wäre weg")
         listed = git("ls-files", root=tmp).split()
         if "VERALTET-REPORT.md" in listed:
-            errs.append("Maschinen-Müll weiterhin im Index")
+            errs.append("Maschinen-Müll weiterhin im Root-Index")
         if "HANDNOTIZ-REPORT.md" in listed:
-            errs.append("Verwaister Bericht liegt noch im Root statt in docs/")
-        if "docs/HANDNOTIZ-REPORT.md" not in listed:
-            errs.append("Verwaister Bericht nicht in docs/ versioniert – Inhalt wäre weg")
+            errs.append("Verwaister Bericht liegt noch im Root statt im Archiv")
+        if "docs/archiv/HANDNOTIZ-REPORT.md" not in listed:
+            errs.append("Verwaister Bericht nicht im Archiv versioniert – Inhalt wäre weg")
 
-        # 4) Idempotenz + Opt-in für referenzierte Doku
+        # 4) Idempotenz; --move-doku zieht referenzierte Doku ebenfalls ins Archiv
         again = classify(tmp)
         if again["maschinen-muell"] or again["verwaist"]:
             errs.append("Zweiter Lauf meldet weiter Root-Müll")
         moved2, _ = apply_fixes(again, tmp, move_doku=True, dry=False)
         if moved2 != 1:
             errs.append(f"--move-doku verschob {moved2} (erwartet 1)")
-        if not os.path.exists(os.path.join(tmp, "docs", "VORLESEN-HIGHEND-REPORT.md")):
-            errs.append("Referenzierte Doku liegt nicht in docs/")
+        if not os.path.exists(os.path.join(tmp, "docs", "archiv",
+                                          "VORLESEN-HIGHEND-REPORT.md")):
+            errs.append("Referenzierte Doku liegt nicht im Archiv")
         ref = open(os.path.join(tmp, "docs", "REFERENZ.md"), encoding="utf-8").read()
-        if "docs/VORLESEN-HIGHEND-REPORT.md" not in ref:
+        if "docs/archiv/VORLESEN-HIGHEND-REPORT.md" not in ref:
             errs.append("Referenz nicht mitgezogen")
     except Exception as exc:  # noqa: BLE001
         errs.append(f"Ausführung: {exc.__class__.__name__}: {exc}")
@@ -395,7 +450,7 @@ def _selftest() -> int:
             print("  -", e)
         return 2
     print("✅ Report-Hygiene-Selbsttest: 4 Fälle grün (Klassifikation, Sperre, "
-          "Heilung, Idempotenz).")
+          "Archivierung mit Link-Nachzug, Idempotenz).")
     return 0
 
 
@@ -404,9 +459,9 @@ def main() -> int:
     ap.add_argument("--root", default=BLOG_DIR)
     ap.add_argument("--check", action="store_true", help="CI-Modus: Exit 1 bei Müll")
     ap.add_argument("--apply", action="store_true",
-                    help="verwaiste Berichte nach docs/, Maschinen-Muell aus dem Index")
+                    help="Root-Berichte nach docs/archiv/ archivieren (Inhalt bleibt)")
     ap.add_argument("--move-doku", action="store_true",
-                    help="zusaetzlich referenzierte Doku-Dateien nach docs/ verschieben")
+                    help="zusaetzlich referenzierte Root-Berichte ins Archiv verschieben")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--selftest", action="store_true")
@@ -432,9 +487,9 @@ def main() -> int:
 
     if args.apply:
         print("\n## Anwenden" + (" (Dry-Run)" if args.dry_run else ""))
-        moved, untracked = apply_fixes(buckets, root, args.move_doku, args.dry_run)
-        print(f"→ {moved} nach {DOCS_DIR}/ verschoben, {untracked} ent-versioniert "
-              "(Dateien bleiben auf der Platte)")
+        moved, _ = apply_fixes(buckets, root, args.move_doku, args.dry_run)
+        print(f"→ {moved} nach {ARCHIV_DIR}/ archiviert (Inhalt bleibt, Links "
+              "mitgezogen)")
         return 0
 
     if args.check:

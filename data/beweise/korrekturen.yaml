@@ -28,6 +28,28 @@ meta:
   angelegt: "2026-10-01"
 
 eintraege:
+  - datum: "2026-12-06"
+    typ: system
+    titel: "KI-Autopilot: Standard-Artikel ohne menschliche Einzelprüfung"
+    was: >-
+      Standard-Artikel werden mit KI erstellt, geprüft und bei Bedarf korrigiert – nach
+      festen Regeln und ohne menschliche Einzelprüfung. Eine automatische Korrektur darf
+      eine Aussage nur streichen, abschwächen oder als Beispiel kennzeichnen; neue Zahlen,
+      Quellen oder Links erfindet die Automatik nicht. Hochrisiko-Themen sind weiterhin
+      nur mit dokumentierter menschlicher Freigabe online; ist deren Prüftermin
+      abgelaufen, nimmt die Automatik den Artikel offline.
+    warum: >-
+      Umstellung des Redaktionsbetriebs durch den Herausgeber. Weil kein Mensch mehr
+      jeden Text gegenliest, trägt jeder Artikel sichtbar den Hinweis „Mit KI erstellt
+      oder bearbeitet“; die Methodik beschreibt den Ablauf.
+    quelle:
+      name: "Verordnung (EU) 2024/1689 (KI-Verordnung), Art. 50 – Transparenzpflichten"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    belegklasse: amtlich
+    seiten:
+      - pfad: "/methodik/"
+        name: "Methodik: KI-Autopilot"
+
   - datum: "2026-11-19"
     typ: korrektur
     titel: "Kfz-Wechsel: Vertragsende statt pauschalem November-Stichtag"

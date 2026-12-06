@@ -24,6 +24,11 @@
     "tags:fix": "python3 scripts/tag_governance.py --apply",
     "index:hygiene": "hugo --minify --cleanDestinationDir && python3 scripts/index_hygiene_gate.py",
     "test:index:hygiene": "python3 scripts/tag_governance.py --selftest && python3 scripts/index_hygiene_gate.py --selftest",
+    "hygiene:check": "python3 scripts/report_hygiene.py --check && python3 scripts/root_hygiene_wache.py",
+    "hygiene:fix": "python3 scripts/report_hygiene.py --apply",
+    "automationen:check": "python3 scripts/automationen_wache.py",
+    "test:automationen": "python3 scripts/automationen_wache.py --selftest",
+    "test:hygiene": "python3 scripts/report_hygiene.py --selftest && python3 scripts/root_hygiene_wache.py --selftest",
     "weiterleitungen:check": "python3 scripts/weiterleitungen.py --check && python3 scripts/weiterleitungen.py --verify && python3 scripts/url_wache.py",
     "test:versicherungs-cluster": "python3 -m unittest scripts.tests.test_versicherungs_cluster_verlinkung",
     "test:weiterleitungen": "python3 scripts/publikations_weiterleitung.py --selftest && python3 scripts/weiterleitungen.py --selftest && python3 scripts/konsolidierung.py --selftest && python3 scripts/url_wache.py --selftest && python3 -m unittest scripts.tests.test_weiterleitungen scripts.tests.test_konsolidierung",
@@ -395,5 +400,8 @@
   "overrides": {
     "glob": ">=14.0.6",
     "minimatch": ">=11.0.7"
+    "glob": ">=14.0.2",
+    "minimatch": ">=11.0.1",
+    "ws": "8.23.1"
   }
 }

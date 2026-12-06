@@ -1,17 +1,4 @@
 {
- "2026-11-25": {
-  "searxng": 1,
-  "wikipedia": 19
- },
- "2026-11-26": {
-  "wikipedia": 22
- },
- "2026-11-27": {
-  "wikipedia": 22
- },
- "2026-11-28": {
-  "wikipedia": 22
- },
  "2026-11-29": {
   "searxng": 1,
   "wikipedia": 22
@@ -20,6 +7,20 @@
   "wikipedia": 23
  },
  "2026-12-02": {
+  "wikipedia": 23
+ },
+ "2026-12-03": {
+  "wikipedia": 23
+ },
+ "2026-12-04": {
+  "searxng": 2,
+  "wikipedia": 21
+ },
+ "2026-12-05": {
+  "searxng": 1,
+  "wikipedia": 22
+ },
+ "2026-12-06": {
   "wikipedia": 23
  }
 }

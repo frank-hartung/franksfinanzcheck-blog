@@ -1,33 +1,29 @@
 {
   "slug": "2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen",
   "titel": "Günstigen Mietwagen für den Urlaub buchen",
-  "erzeugt": "2026-11-05 12:42 UTC",
+  "erzeugt": "2026-12-06 13:53 UTC",
   "faellig": {
     "faellig": true,
-    "prio": 0,
+    "prio": 1,
     "klasse": "saisonal",
-    "grund": "Erstrecherche – noch nie faktengeprüft",
-    "alter_tage": null,
+    "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 31,
     "intervall": 30,
-    "frist": null,
-    "restlaufzeit": null
+    "frist": "2026-12-05",
+    "restlaufzeit": -1
   },
   "geo": {
-    "punkte": 3,
+    "punkte": 6,
     "maximum": 6,
-    "prozent": 50,
-    "offen": [
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)",
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
-      "Sichtbares Prüfdatum (`faktencheck:`)"
-    ],
+    "prozent": 100,
+    "offen": [],
     "treffer": {
-      "kurzantwort": false,
+      "kurzantwort": true,
       "faq": true,
-      "quellen": false,
+      "quellen": true,
       "zahlen": true,
       "tabelle": true,
-      "faktencheck": false
+      "faktencheck": true
     }
   },
   "treffer": [
@@ -43,34 +39,94 @@
       "herausgeber": "Verbraucherzentrale",
       "rang": 2,
       "zitierbar": false
+    },
+    {
+      "titel": "Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel",
+      "datum": "Mon, 30 Nov 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband fordert die Bundesregierung auf, einen Margendeckel für Sprit und Heizöl einzuführen. Statt die Preise an der Tankstelle zu deckeln, sollten überhöhte Gewinnmargen von Raffinerien begrenzt werden. Verbraucher:innen würden dadurch wirksamer entlastet als durch den geplanten Spritpreisdeckel. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Bahnpreise: Werbung günstig, Realität teurer?",
+      "url": "https://www.vzbv.de/pressemitteilungen/bahnpreise-werbung-guenstig-realitaet-teurer",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Eine Langzeituntersuchung des Verbraucherzentrale Bundesverbands (vzbv) zeigt, dass verschiedenste Einflussfaktoren die Ticketpreise im Fernverkehr bestimmen können. Dabei zeigt sich, dass die Preisgestaltung für Verbraucher:innen mitunter intransparent und schwer nachvollziehbar sein kann.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten",
+      "url": "https://www.vzbv.de/urteile/unfaire-klauseln-den-reisebedingungen-fuer-aida-kreuzfahrten",
+      "datum": "Mon, 07 Sep 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Rostock hat nach einer Verbraucherzentrale-Klage drei Klauseln des Kreuzfahrtveranstalter AIDA Cruises für unwirksam erklärt. Unter anderem darf der Veranstalter Mehrkosten infolge einer Quarantäne nicht auf die Passagiere abwälzen.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Flugpreis-Werbung darf keine Rabatte für kostenpflichtiges Bonusprogramm enthalten",
+      "url": "https://www.vzbv.de/urteile/flugpreis-werbung-darf-keine-rabatte-fuer-kostenpflichtiges-bonusprogramm-enthalten",
+      "datum": "Wed, 17 Jun 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Landgericht Berlin hat der spanischen Fluggesellschaft Volotea S.L. verboten, im Internet mit Flugpreisen zu werben, die nur für Mitglieder ihres kostenpflichtigen Kundenbindungsprogramms gelten.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Die Preisprognose (Anstieg in den letzten 3 Wochen) und der empfohlene Buchungsvorlauf (3-4 Wochen) sind Marktdaten ohne Beleg durch die Fachquelle.",
+      "text": "Die Angabe zu Preissteigerungen in den letzten drei Wochen ist ein Marktdatum ohne Beleg; die angegebene Quelle ist eine allgemeine Übersichtsseite ohne diese Daten.",
+      "stelle": "Experten sagen: In den letzten drei Wochen steigen die Preise oft an.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+    },
+    {
+      "typ": "luecke",
+      "text": "Die pauschale Ersparnis von 10 bis 20 % in kleinen Städten ist ein Marktfakt ohne Referenzwert; die Themen-Übersicht der Quelle belegt keine konkreten Prozentwerte.",
+      "stelle": "Dort sinken die Preise oft um zehn bis zwanzig Prozent.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
       "typ": "praezision",
-      "text": "Das Versprechen, CHECK24 vergleiche 'alle großen Anbieter', ist ein Vollständigkeitsversprechen ohne Nennung von Auswahlkriterien oder der Marktabdeckung.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+      "text": "Das Versprechen eines ehrlichen Endpreises ist ohne Hinweis auf intransparente Preisgestaltungen in der Reisebranche unpräzise.",
+      "stelle": "Nur so ist der Preis ehrlich. Du erlebst dann keine böse Überraschung bei der Buchung.",
+      "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Die im Rechenbeispiel genutzte Kilometerpauschale von 0,20 €/km wird als Referenzwert ohne Quellenangabe (z. B. Branchenverband) angeführt.",
+      "text": "Die saisonale Preisprognose für eine Buchung drei Monate im Voraus ist ohne Datenbasis oder wörtliche Fundstelle in der genannten Quelle aufgeführt.",
+      "stelle": "Faustregel für Frühbucher: Wer drei Monate vorher bucht, zahlt oft am wenigsten.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
-      "typ": "luecke",
-      "text": "Der als Handlungsschritt empfohlene '4K-Prüfpfad' wird im Text nicht erläutert und ist in der genannten Quelle nicht enthalten.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+      "typ": "praezision",
+      "text": "Die Aussage zum Endpreis vernachlässigt, dass Preiswerbung laut Rechtsprechung keine Rabatte enthalten darf, die an kostenpflichtige Programme gebunden sind.",
+      "stelle": "Der Endpreis enthält alle Steuern und Gebühren. Das schützt dich vor bösen Überraschungen am Schalter.",
+      "beleg": ""
     }
   ],
-  "fehler": [
-    "Verbraucherzentrale – Reise: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "cbc2979ad5cc123f9cdf74a1823644e621e12b8709238db829bb74e3d4391dcf",
-  "text_sha256": "b98958e1b370a3969466a836448cdbdf83564433fa848756398106473272bd2e",
+  "fehler": [],
+  "fassung_sha256": "135010392d17368882329fd574b978825edad1fba14de5fcecc0c119aa07997a",
+  "text_sha256": "2f222d2bb7c179f21760ee154566399483c3101ddd385f16eb1d1b5e27ea04b9",
   "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

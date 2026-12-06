@@ -1,11 +1,11 @@
 ---
 title: "Gasabschlag berechnen: So prüfst du den monatlichen Betrag"
 description: "Berechne den Gasabschlag mit Jahresverbrauch, Arbeitspreis und Grundpreis. Teile durch die Zahl der tatsächlich vorgesehenen Abschlagszahlungen."
-lastmod: 2026-11-04
+lastmod: 2026-12-05
 date: 2026-10-02T21:37:08Z
 draft: false
 reserve_published: 2026-10-02
-faktencheck: 2026-11-03
+faktencheck: 2026-12-03
 tags: ["Gasrechnung prüfen", "Heizkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
@@ -40,15 +40,20 @@ quellen:
     herausgeber: "Verbraucherzentrale"
     datum: "2026-10-02"
   - id: "Q2"
-    titel: "Bundesnetzagentur – Verbraucherportal: Preise, Abschläge und Abrechnung"
-    url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/Preise-table.html"
+    titel: "Bundesnetzagentur – Preise und Abschläge"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html"
     herausgeber: "Bundesnetzagentur"
-    datum: "2026-10-02"
+    datum: "2026-12-05"
   - id: "Q3"
     titel: "BDEW – Gaspreisanalyse"
     url: "https://www.bdew.de/service/daten-und-grafiken/bdew-gaspreisanalyse/"
     herausgeber: "Bundesverband der Energie- und Wasserwirtschaft (BDEW)"
     datum: "2026-10-02"
+  - id: "Q4"
+    titel: "Gesetze im Internet – § 41 EnWG: Energielieferverträge mit Letztverbrauchern"
+    url: "https://www.gesetze-im-internet.de/enwg_2005/__41.html"
+    herausgeber: "Bundesministerium der Justiz und für Verbraucherschutz / Bundesamt für Justiz"
+    datum: "2026-12-05"
 kurzantwort: "Multipliziere den erwarteten Jahresverbrauch mit dem Arbeitspreis und addiere den Jahresgrundpreis. Teile die geschätzten Jahreskosten durch die Zahl der vereinbarten Abschläge. Ein niedrigerer Abschlag ist keine Ersparnis: Entscheidend ist die spätere Abrechnung."
 ---
 
@@ -110,11 +115,13 @@ Der Heizbeginn verschiebt den Zähler in den Schnellgang. Wer seine Zahlen jetzt
 
 ## Was tun bei einer Preiserhöhung mitten im Winter?
 
-Kündigt dein Anbieter einseitig höhere Preise an, kannst du grundsätzlich zum Zeitpunkt der Änderung kündigen (Sonderkündigungsrecht nach § 41 Abs. 3 EnWG); Weg und Ausnahmen beschreibt die [Bundesnetzagentur zur Kündigung](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Kuendigung/start.html). Du musst die teuren neuen Konditionen nicht bis zum Vertragsende erdulden. Wichtig ist, zügig zu handeln, denn die Frist für die Kündigung ist kurz.
+**Ein höherer Abschlag allein ist noch keine Preiserhöhung.** Prüfe zuerst, ob sich der Arbeitspreis oder der Grundpreis ändert – oder ob dein Anbieter lediglich mit einem höheren Verbrauch rechnet.
 
-Prüfe zuerst, ob die Erhöhung formal korrekt ankam und ab wann sie gilt. Rechne dann deinen Abschlag mit dem neuen Arbeitspreis nach, damit du die echte Mehrbelastung kennst. Erst danach entscheidest du, ob ein Wechsel den Aufwand wirklich lohnt.
+Erhöht dein Anbieter außerhalb der Grundversorgung einseitig den vereinbarten Gaspreis, muss er dich als Haushaltskunde grundsätzlich mindestens einen Monat vorher über Anlass, Voraussetzungen und Umfang der Änderung sowie über dein Kündigungsrecht informieren. Nach [§ 41 Abs. 5 EnWG](https://www.gesetze-im-internet.de/enwg_2005/__41.html) kannst du grundsätzlich ohne reguläre Kündigungsfrist zum Zeitpunkt der Änderung kündigen. Die Kündigung muss **vor dem Wirksamwerden der Änderung** beim Anbieter eingehen. In der Grundversorgung gelten eigene Vorgaben; die [Bundesnetzagentur zu Preisen und Abschlägen](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html) erläutert beide Fälle.
 
-Bleibt der Marktpreis über deinem Altvertrag, ist Bleiben manchmal die klügere Wahl. Das klingt überraschend, ist aber in teuren Marktphasen häufig der Fall. Dein alter Vertrag gilt in diesem Fall wie ein Rabatt, den dir kein Neukundenangebot ersetzt.
+Nicht jede Preisänderung löst ein Sonderkündigungsrecht aus. **§ 41 Abs. 6 EnWG** nennt zwei Ausnahmen: Der Anbieter gibt eine gesetzliche Änderung der Umsatzsteuer unverändert weiter oder er gibt eine Entlastung unverändert weiter, die sich aus dem gesunkenen Gesamtsaldo bestimmter gesetzlich benannter Preisbestandteile ergibt. Daneben erläutert die Bundesnetzagentur den Sonderfall einer separaten Preisanpassungsklausel für hoheitlich bedingte Änderungen.
+
+Notiere das Datum, ab dem die neuen Preise gelten. Schätze mit deinem erwarteten Verbrauch die Jahreskosten aus neuem Arbeits- und Grundpreis und vergleiche sie mit verfügbaren Angeboten. Wenn du das Sonderkündigungsrecht nutzt, kündige selbst nachweisbar und lass dir den Beginn der Anschlussbelieferung bestätigen.
 
 > 💶 **Spar-Tipp zwischendurch:** faire Konditionen gibt es online in Minuten: [**Jetzt Gastarif prüfen & sparen**](/go/gas/)
 
@@ -123,7 +130,7 @@ Bleibt der Marktpreis über deinem Altvertrag, ist Bleiben manchmal die klügere
 Bei FranksFinanzcheck prüfen wir Verträge mit dem 4K-Prüfpfad. Er funktioniert für den Gastarif genauso wie für jeden anderen Fixkosten-Posten:
 
 1. **Kosten sehen:** Hole die letzte Jahresrechnung hervor. Notiere Jahresverbrauch, Arbeitspreis, Grundpreis und den aktuellen Abschlag.
-2. **Konditionen rechnen:** Setze deine echten kWh in einen Vergleichsrechner ein. Achte auf Preisgarantie, Laufzeit und Boni statt auf den schönsten Monatspreis.
+2. **Konditionen rechnen:** Setze deine echten kWh in einen Vergleichsrechner ein. Achte auf [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/), Laufzeit und Boni statt auf den schönsten Monatspreis.
 3. **Kündigungsfenster sichern:** Notiere die [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) des Altvertrags und trage dir den spätesten Wechselzeitpunkt in den Kalender ein.
  **Kurs halten:** Lies monatlich den Zählerstand ab und vergleiche nach drei Monaten, ob der neue Abschlag zum Verbrauch passt; das ist ein Beispielwert.
 
@@ -146,7 +153,7 @@ Der Tarif ist nur ein Stellrad. Diese fünf Hebel wirken schon in der laufenden 
 | Abschlag als Festpreis verstehen | Nachzahlung im Frühjahr | Verbrauch selbst monatlich nachführen |
 | Nur den Bonus vergleichen | Teures zweites Vertragsjahr | Gesamtkosten auf 24 Monate rechnen |
 | Zählerstand nie ablesen | Abschlag bleibt Fantasiewert | Erinnerung am Monatsersten setzen |
-| Preiserhöhung hinnnehmen | Teurer Altvertrag läuft weiter | Sonderkündigungsrecht prüfen und wechseln |
+| Preiserhöhung ungeprüft hinnehmen | Höhere Jahreskosten bleiben unbemerkt | Sonderkündigungsrecht prüfen und Jahreskosten vergleichen |
 
  Ein Tarif mit 200 € Sofortbonus, der danach 15 % teurer ist, verliert gegen den ehrlichen Durchschnittstarif fast immer; das ist ein Rechenbeispiel.
 

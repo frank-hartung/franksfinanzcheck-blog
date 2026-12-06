@@ -125,6 +125,10 @@ on:
       # muss DIESER Lauf ihn prüfen – er ist der Kanal, der WF-E813 führt.
       - "scripts/github_kommando.py"
       - "scripts/tests/test_github_kommando.py"
+      # Poppy-HTML-Sanitizer: Gate und Workflow selbst müssen bei Änderungen
+      # wieder durch den Offline-Vertrag und die Sicherheits-Wache laufen.
+      - "scripts/poppy_html_clean_security_gate.py"
+      - ".github/workflows/poppy-werkbank.yml"
       - "requirements*.txt"
       - "requirements-ci.in"
       # WF-E813 / #972 (01.11.2026): Die zuvor AD HOC installierten Pakete
@@ -216,6 +220,10 @@ on:
       - ".github/workflows/code-selbstheilung.yml"
       - "scripts/github_kommando.py"
       - "scripts/tests/test_github_kommando.py"
+      # Poppy-HTML-Sanitizer: Gate und Workflow selbst müssen bei Änderungen
+      # wieder durch den Offline-Vertrag und die Sicherheits-Wache laufen.
+      - "scripts/poppy_html_clean_security_gate.py"
+      - ".github/workflows/poppy-werkbank.yml"
       - "requirements*.txt"
       - "requirements-ci.in"
       # WF-E813 / #972 (01.11.2026): Die zuvor AD HOC installierten Pakete

@@ -42,7 +42,7 @@ Festgeld bedeutet: Du gibst der Bank eine feste Summe. Du legst dich auf eine Ze
 | :--- | :--- | :--- |
 | Zugriff | Nur am Ende der Zeit | Jeden Tag möglich |
 | Zins | Fest für die ganze Zeit | Kann sich täglich ändern |
-| Startgeld | Oft ein paar Tausend Euro | Oft schon ab 100 Euro |
+| Startgeld | Oft ein paar Tausend Euro | Oft schon ab 100 € |
 | Kündigung | Nicht nötig und nicht möglich | Nicht nötig, Geld ist frei |
 
 **Rechenbeispiel:**

@@ -419,7 +419,6 @@ Ja, für fast alle Verbraucherverträge (DSL, Handy, Fitnessstudio, Streaming, Z
 
 ---
 
-👉 **Jetzt regionale DSL- und Glasfaser-Angebote prüfen:** [**→ Jetzt DSL-Tarife vergleichen**](/go/dsl/)  
-👉 **Günstige SIM-Only &amp; Handytarife vergleichen:** [**→ Jetzt Handytarife vergleichen**](/go/handytarife/)
+👉 **Jetzt regionale DSL- und Glasfaser-Angebote prüfen:** [**→ Jetzt DSL-Tarife vergleichen**](/go/dsl/) 👉 **Günstige SIM-Only &amp; Handytarife vergleichen:** [**→ Jetzt Handytarife vergleichen**](/go/handytarife/)
 
 *Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.*

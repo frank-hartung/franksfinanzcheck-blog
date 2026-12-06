@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-11-07
+lastmod: 2026-12-05
 title: "Preisgarantie Gas: So sicherst du günstige Tarife"
 description: "Lege zwei Gasangebote nebeneinander: Rechne mit demselben Jahresverbrauch und prüfe, ob die Preisgarantie so lange läuft wie der Vertrag."
 date: 2026-08-12T08:35:12Z
@@ -17,8 +17,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: b8b188a400751edfad51f070f175f1af163a8b459696183fe85cfb1e327cde14
-    geprueft_am: 2026-11-30
+    sha256: ff7c6aed9b46736724a73f8c5879fe45ea88993b3b16131f3dcfe25d910de327
+    geprueft_am: 2026-12-04
 kurzantwort: "Für einen belastbaren Gasvergleich brauchst du Postleitzahl und echten Jahresverbrauch. Blende Boni zunächst aus, sortiere nach Gesamtpreis und prüfe anschließend Arbeitspreis, Grundpreis, Vertragslaufzeit, Kündigungsfrist und Garantieumfang auf der Anbieterseite. Rechne Jahr eins und das Folgejahr getrennt; meide Vorkasse und unpassende Paketmengen."
 social_posted: true
 keywords: ["Preisgarantie Gas 2026", "Gastarife mit Preisgarantie", "Gaspreise absichern", "Gasanbieter Festpreis", "Heizkosten 2026 senken", "Preisgarantie Gas", "Gasanbieter mit Preisgarantie", "Gaspreisentwicklung 202"]
@@ -40,14 +40,10 @@ quellen:
   - titel: "Referenzseite Bundesnetzagentur – Energie"
     url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     herausgeber: "Bundesnetzagentur"
-  - titel: "BDEW-Gaspreisanalyse Herbst 2026"
-    url: "https://www.bdew.de/service/daten-und-grafiken/bdew-gaspreisanalyse/"
-    herausgeber: "Bundesverband der Energie- und Wasserwirtschaft"
-    datum: "2026-10-28"
-faktencheck: 2026-11-01
+faktencheck: 2026-12-02
 ---
 
-Ein Tarifportal findet in Sekunden hunderte Gastarife. Danach kommt die echte Arbeit: Filter zurücksetzen, Bonus ausblenden und schauen, ob Preisgarantie und Laufzeit zueinander passen.
+Ein Tarifportal findet in Sekunden hunderte Gastarife. Danach kommt die echte Arbeit: Filter zurücksetzen, Bonus ausblenden und schauen, ob [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) und Laufzeit zueinander passen.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
@@ -58,7 +54,7 @@ Dieser Leitfaden führt dich in zehn Minuten von der Jahresrechnung bis zur sich
 💡 **Schnell-Tipp von FranksFinanzcheck:** Tarife kannst du über unseren Partner-Vergleich prüfen: [**Gas-Anbieter vergleichen & wechseln**](/go/gas/)
 _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.)_
 
-## Gaspreisgarantie 2026: So startest du – Preisgarantie Gas 2026
+## Preisgarantie Gas 2026: Gaspreisgarantie 2026: So startest du – Gaspreisgarantie 2026
 
 Lege die letzte Gasrechnung neben den Vertrag. Notiere den Verbrauch in kWh, den Preis je kWh und den festen Preis im Jahr. Mehr brauchst du für den ersten Vergleich nicht. Mit diesen drei Werten erkennst du rasch, ob ein Angebot wirklich zu deinem Haushalt passt.
 
@@ -101,7 +97,7 @@ Nimmst du aus Versehen 18.000 Eurocent statt 18.000 kWh oder nur eine grobe Sch�
 
 Im Beispiel ist das die Vergleichsbasis. Nutze für deine Rechnung deine eigenen Werte. Ein Bonus aus einem früheren Jahr zählt nicht mehr.
 
-**Marktübersicht ist kein Tarifangebot:** Der [BDEW](https://www.bdew.de/service/daten-und-grafiken/bdew-gaspreisanalyse/) nennt zwei Mittelwerte für neue Verträge im laufenden Jahr: 12,23 Cent/kWh im Einfamilienhaus und 11,67 Cent/kWh im Mehrfamilienhaus. Die Zahlen gelten im Oktober 2026. Dein Tarif kann davon abweichen. Rechne mit deinem eigenen Angebot.
+**Marktübersicht ist kein Tarifangebot:** Durchschnittswerte sind kein konkretes Angebot für deine Adresse. Vergleiche deshalb deinen eigenen Tarif mit aktuellen Angeboten vor Ort.
 
 ## Minute 3: Portalfilter neutral einstellen
 
@@ -166,7 +162,7 @@ Rechne zwei Preise:
 
 Meide Vorkasse und Kaution. Wird ein Anbieter insolvent, kann vorausgezahltes Geld gefährdet sein. Monatliche Abschläge verteilen das Risiko sinnvoller.
 
-Bei Pakettarifen kaufst du eine feste Energiemenge. Verbrauchst du weniger, verfällt womöglich ein Teil. Verbrauchst du mehr, kann jede zusätzliche kWh teuer sein. Für schwankenden Heizbedarf sind normale Arbeitspreistarife meist transparenter.
+Bei einem Pakettarif vereinbarst du eine feste Menge. Prüfe im Vertrag, was bei höherem oder niedrigerem Verbrauch gilt und wie zusätzliche Kilowattstunden abgerechnet werden. Vergleiche diese Regeln mit einem Tarif, bei dem du nach tatsächlichem Verbrauch zahlst.
 
 ## Minute 8: Anbieter prüfen
 
@@ -197,13 +193,11 @@ Mach vor dem Abschluss Screenshots oder speichere die Papiere. Abweichungen klä
 
 Für den Abschluss brauchst du meist Zählernummer oder Marktlokations-ID, bisherigen Lieferanten und Kundennummer. Beim normalen Wechsel übernimmt der neue Anbieter oft die Kündigung und den Datenaustausch.
 
-Ausnahmen: Bei sehr knapper Frist kümmerst du dich besser selbst um die Kündigung. Das gilt auch bei einer Sonderkündigung wegen Preiserhöhung oder bei einem Umzug.
+Wenn du wegen einer angekündigten Preisänderung oder eines Umzugs kündigen möchtest, kläre anhand deines Vertrags und des Schreibens, ob das möglich ist, wer kündigen muss und welche Frist gilt.
 
 Notiere den Zählerstand zum Wechseltermin und gib ihn wie verlangt durch. Leitung und Zähler bleiben gleich. Nach der [Bundesnetzagentur zu Vertragsarten](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/start.html) bleibt die Versorgung beim Wechsel über das Netz gesichert. Kommt der neue Lieferant zu spät, greift je nach Fall die Grund- oder Ersatzversorgung; ihre Preise können abweichen.
 
-Kommt ein Preisschreiben, prüfst du vier Punkte: ab wann der neue Preis gilt, warum er steigt, welche Tarifteile betroffen sind und wie lange deine [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) läuft. Lies die Frist in deinem Vertrag nach, nicht im Werbeschreiben.
-
-Bei einer Preisänderung müssen Lieferanten Haushaltskunden grundsätzlich mindestens einen Monat vorher verständlich informieren; in der Grundversorgung gelten weitere Pflichten. Steigt der Preis einseitig, hast du ein Sonderkündigungsrecht: Du kannst zum Zeitpunkt der Änderung kündigen. Ausgenommen ist das, wenn dein Vertrag eine separierte Anpassungsklausel für hoheitlich bedingte [Änderungen](../../posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/) enthält oder wenn lediglich eine Umsatzsteueränderung weitergegeben wird. Details erklärt die [Bundesnetzagentur zu Preisen und Abschlägen](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html).
+Kommt ein Preisschreiben, prüfe das Wirksamkeitsdatum, die Begründung und die betroffenen Tarifbestandteile. Vergleiche es mit deinem Vertrag und notiere die im Schreiben genannten Fristen. Wenn du eine Kündigung erwägst oder unsicher bist, welche Regeln gelten, lass dich beraten, zum Beispiel bei einer Verbraucherzentrale. Ein allgemeiner Ratgeber kann deinen Einzelfall nicht beurteilen.
 
 ## Wie du die mögliche Ersparnis berechnest?
 
@@ -312,7 +306,7 @@ Für viele Haushalte etwa zwölf Monate; das ist ein Modellwert. Längere Laufze
 Nein. Prüfe Preis ohne Bonus, Garantie, Laufzeit, Zahlungsweise und Anbieter direkt.
 
 **Übernimmt der neue Anbieter immer die Kündigung?**
-Beim regulären Wechsel häufig. Bei einer Sonderkündigung, bei Umzug oder knapper Frist solltest du selbst handeln.
+Beim regulären Wechsel häufig. Bei einer Preisänderung, einem Umzug oder knapper Frist prüfe, ob du selbst kündigen musst und welche Frist für deinen Vertrag gilt.
 
 **Kann beim Wechsel die Gasversorgung ausfallen?**
 Der Wechsel ist ein kaufmännischer Prozess. Die Versorgung bleibt über Netz sowie notfalls Grund- oder Ersatzversorgung gesichert.

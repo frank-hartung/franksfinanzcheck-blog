@@ -37,6 +37,9 @@ concurrency:
 permissions:
   issues: write
 
+env:
+  GH_REPO: ${{ github.repository }}
+
 jobs:
   check:
     runs-on: ubuntu-24.04
@@ -46,24 +49,47 @@ jobs:
         id: check
         run: |
           FAILED=""
+          BOTSCHUTZ=""
+          KOPF="$(mktemp)"
           for url in \
             "https://franksfinanzcheck.de/" \
             "https://franksfinanzcheck.de/posts/" \
             "https://franksfinanzcheck.de/pillar/"
           do
-            CODE=$(curl -s -o /tmp/page.html -w "%{http_code}" \
-              -A "UptimeMonitor/1.0" --max-time 25 "$url")
+            : > "$KOPF"
+            # Transportfehler sind Ausfälle, kein vorzeitiger Abbruch ohne Alarm.
+            if CODE=$(curl -sS -o /tmp/page.html -D "$KOPF" -w "%{http_code}" \
+              -A "UptimeMonitor/1.0" --max-time 25 "$url"); then
+              :
+            else
+              CODE="Transportfehler"
+            fi
+            # KI-AUTOPILOT (06.12.2026): Seit 02.12. 18:07 UTC bekam der Monitor
+            # HTTP 403 – alle 30 Minuten ein „weiterhin gestört“-Kommentar in
+            # #1461. Ein 403 MIT `cf-mitigated: challenge` ist Cloudflares
+            # Bot-Abfrage für Rechenzentrums-Abrufe (GitHub-Runner): Die Seite
+            # antwortet, nur der Roboter wird geprüft. Das ist kein Ausfall.
+            # Ein 403 OHNE diesen Kopf (harte Sperre) bleibt ein Alarm.
+            if [ "$CODE" = "403" ] && grep -qi '^cf-mitigated:[[:space:]]*challenge' "$KOPF"; then
+              BOTSCHUTZ="$BOTSCHUTZ $url"
+              continue
+            fi
             if [ "$CODE" != "200" ]; then
               FAILED="$FAILED $url(HTTP $CODE)"
             elif ! grep -qi "FranksFinanzcheck" /tmp/page.html; then
               FAILED="$FAILED $url(Inhalt fehlt)"
             fi
           done
+          rm -f "$KOPF"
+          if [ -n "$BOTSCHUTZ" ]; then
+            echo "BOTSCHUTZ=$BOTSCHUTZ" >> "$GITHUB_ENV"
+            echo "ℹ️ Cloudflare-Bot-Abfrage (kein Ausfall, kein Alarm):$BOTSCHUTZ"
+          fi
           if [ -n "$FAILED" ]; then
             echo "FAILED=$FAILED" >> "$GITHUB_ENV"
             echo "❌ Probleme: $FAILED"
           else
-            echo "✅ Alle URLs erreichbar."
+            echo "✅ Kein Ausfall erkannt."
           fi
 
       - name: Label sicherstellen
@@ -72,7 +98,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh label create uptime --color "d93f0b" \
-            --description "Uptime-Monitor: Site-Ausfall" 2>/dev/null || true
+            --description "Uptime-Monitor: Site-Ausfall" --force
 
       - name: Issue öffnen / kommentieren bei Ausfall
         if: env.FAILED != ''
@@ -81,7 +107,7 @@ jobs:
         run: |
           TS=$(date -u '+%Y-%m-%d %H:%M UTC')
           EXISTING=$(gh issue list --state open --label uptime \
-            --json number --jq '.[0].number' 2>/dev/null || echo "")
+            --json number --jq '.[0].number')
           if [ -z "$EXISTING" ]; then
             BODY=$(printf '**%s** – folgende URLs antworten nicht korrekt:%s\n\nDer Monitor prueft alle 30 Minuten. Das Issue wird automatisch geschlossen, sobald die Site wieder erreichbar ist.' "$TS" "${FAILED}")
             gh issue create --title "Uptime-Alarm: Site nicht erreichbar" \
@@ -89,20 +115,40 @@ jobs:
               --body "$BODY"
             echo "Issue erstellt"
           else
-            BODY=$(printf '**%s** – weiterhin gestoert:%s' "$TS" "${FAILED}")
-            gh issue comment "$EXISTING" --body "$BODY"
-            echo "Issue #$EXISTING kommentiert"
+            # Kein Taktfeuer: Derselbe Befund wird höchstens alle 24 Stunden
+            # kommentiert (vorher alle 30 Minuten = 48 Kommentare am Tag).
+            # Ein neuer Befund wird sofort gemeldet.
+            LETZTE="$(gh issue view "$EXISTING" --json comments,createdAt \
+              --jq '((.comments | last) // {}).createdAt // .createdAt' 2>/dev/null || true)"
+            LETZTER_TEXT="$(gh issue view "$EXISTING" --json comments,body \
+              --jq '((.comments | last) // {}).body // .body' 2>/dev/null || true)"
+            ALTER=999999
+            if [ -n "$LETZTE" ] && STAMP=$(date -u -d "$LETZTE" +%s 2>/dev/null); then
+              ALTER=$(( $(date -u +%s) - STAMP ))
+            fi
+            if [ "$ALTER" -lt 86400 ] && [ -n "$LETZTER_TEXT" ] \
+               && printf '%s' "$LETZTER_TEXT" | grep -Fq -- "${FAILED}"; then
+              echo "Issue #$EXISTING: gleicher Befund, letzte Meldung jünger als 24 h – kein neuer Kommentar."
+            else
+              BODY=$(printf '**%s** – weiterhin gestoert:%s' "$TS" "${FAILED}")
+              gh issue comment "$EXISTING" --body "$BODY"
+              echo "Issue #$EXISTING kommentiert"
+            fi
           fi
 
       - name: Issue schließen bei Erfolg
-        if: env.FAILED == ''
+        if: success() && env.FAILED == ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           EXISTING=$(gh issue list --state open --label uptime \
-            --json number --jq '.[0].number' 2>/dev/null || echo "")
+            --json number --jq '.[0].number')
           if [ -n "$EXISTING" ]; then
-            gh issue close "$EXISTING" \
-              --comment "✅ **$(date -u '+%Y-%m-%d %H:%M UTC')** – Site wieder erreichbar. Monitor bestätigt: alle URLs antworten mit 200."
+            if [ -n "${BOTSCHUTZ:-}" ]; then
+              TEXT="✅ **$(date -u '+%Y-%m-%d %H:%M UTC')** – kein Ausfall: Die Seite antwortet; Cloudflares Bot-Schutz prüft nur den Monitor-Abruf aus dem GitHub-Rechenzentrum (HTTP 403 mit \`cf-mitigated: challenge\`). Kein Handlungsbedarf (KI-Autopilot, data/betriebsmodell.yaml)."
+            else
+              TEXT="✅ **$(date -u '+%Y-%m-%d %H:%M UTC')** – Site wieder erreichbar. Monitor bestätigt: alle URLs antworten mit 200."
+            fi
+            gh issue close "$EXISTING" --comment "$TEXT"
             echo "✅ Issue #$EXISTING geschlossen"
           fi

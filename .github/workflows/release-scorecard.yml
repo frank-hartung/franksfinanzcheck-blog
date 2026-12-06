@@ -219,6 +219,19 @@ jobs:
                     --frisch-ab "$LAUFBEGINN")"
           URSACHE="$(python3 scripts/scorecard_ticket.py --state "$STATE" --ergebnis "$ERGEBNIS" --ursache)"
 
+          # KI-AUTOPILOT (06.12.2026): Ein blockierter Bestand ist ein Zustand
+          # (RELEASE-SCORECARD.md), keine Aufgabe für Menschen – die Maschine
+          # heilt oder hält zurück. Kein neues Ticket; ein offenes wird mit
+          # Erklärung geschlossen.
+          if ! python3 scripts/betriebsmodell.py --tickets-erlaubt >/dev/null; then
+            if [ -n "$NUM" ]; then
+              gh issue close "$NUM" --comment "Geschlossen: Seit dem 06.12.2026 läuft der Blog im KI-Autopilot (data/betriebsmodell.yaml). Offene Fachbefunde schließt scripts/f4_autopilot.py täglich; was die Maschine nicht sicher heilen kann, hält sie zurück. Kein menschlicher Handlungsbedarf – der Stand steht in RELEASE-SCORECARD.md." >/dev/null
+              echo "Ticket #$NUM geschlossen (KI-Autopilot)."
+            else
+              echo "KI-Autopilot aktiv – kein Ticket (Stand: RELEASE-SCORECARD.md)."
+            fi
+            exit 0
+          fi
           if [ "$ERGEBNIS" = "success" ]; then
             if [ -n "$NUM" ]; then
               gh issue comment "$NUM" --body "**$(date -u '+%Y-%m-%d %H:%M') UTC** – Bestand wieder freigabe-reif.

@@ -1,0 +1,69 @@
+# ============================================================
+#  BETRIEBSMODELL – Wer entscheidet im Alltag? (SSOT)
+# ============================================================
+#  Auftrag des Inhabers Frank Hartung vom 06.12.2026 (wörtlich):
+#  „Ich möchte den gesamten Blog anfängerfreundlicher und mit 100 %
+#   KI-Automatik betreiben. Da brauche ich keinerlei menschliche
+#   Freigabe, Bestätigungen oder sonstige Probleme, die ich nicht mehr
+#   bewältigen kann.“
+#
+#  Diese Datei ist die EINE Stelle, an der das Betriebsmodell steht.
+#  Skripte lesen sie über `scripts/betriebsmodell.py`; niemand codiert
+#  den Modus ein zweites Mal.
+#
+#  Was der KI-Autopilot bedeutet – und was nicht:
+#    * Die Maschine entscheidet nach festen, dokumentierten Regeln.
+#      Im Zweifel streicht sie oder hält zurück. Sie fragt nie nach.
+#    * Es wird KEINE menschliche Unterschrift erfunden. Automatische
+#      Entscheidungen tragen immer den Namen „KI-Autopilot“, nie
+#      „Frank Hartung“. Frühere menschliche Entscheidungen bleiben
+#      unverändert stehen (append-only).
+#    * Ohne menschliche Redaktion greift Art. 50 Abs. 4 KI-VO voll:
+#      Jeder Artikel ist sichtbar und maschinenlesbar als KI-erstellt
+#      gekennzeichnet. Die Seite behauptet keine menschliche Prüfung,
+#      die nicht stattfindet.
+# ============================================================
+
+modus: ki-autopilot            # ki-autopilot | herausgeber-freigabe
+seit: "2026-12-06"
+auftrag:
+  von: "Frank Hartung (Inhaber)"
+  datum: "2026-12-06"
+  kanal: "Arena-Agentur-Session, Branch arena/107788b3-franksfinanzcheck-blog"
+
+entscheider:
+  # So steht es im Ledger (`entschieden_von`) und in jedem Bericht.
+  name: "KI-Autopilot"
+
+grundsaetze:
+  - "Die Maschine entscheidet nach festen Regeln. Im Zweifel streicht sie oder hält zurück – sie fragt nie nach."
+  - "Keine erfundene Unterschrift: Automatische Entscheidungen heißen immer KI-Autopilot."
+  - "Korrekturen dürfen Aussagen nur streichen, abschwächen oder als Beispiel kennzeichnen. Neue Zahlen, Quellen oder Links erfindet der Autopilot nie."
+  - "Jeder Artikel ist sichtbar als KI-erstellt gekennzeichnet; die Seite behauptet keine menschliche Einzelprüfung."
+  - "Hochrisiko-Themen (Risikoklasse hoch, z. B. Kredit- oder Anlageentscheidungen) gehen ohne menschliches Siegel nicht neu live. Der Autopilot hält sie automatisch zurück und füllt die Quote aus der Reserve."
+
+f4_autopilot:
+  # Wie viele offene Fachbefunde ein Lauf höchstens anfasst. Grenze ist
+  # das Gratis-Kontingent der Modell-Hoster (Groq ab 14.12.2026: 100/Tag).
+  max_befunde_pro_lauf: 30
+  # Ein Befund, den die KI als „unklar“ einstuft, wird an derselben
+  # Fassung frühestens nach so vielen Tagen erneut vorgelegt.
+  wiederholung_nach_tagen: 7
+  # Höchstens so viele Ersetzungen je Befund (Minimal-Eingriff).
+  max_korrekturen_je_befund: 3
+  # Live-Artikel zuerst; Entwürfe erst, wenn kein Live-Befund offen ist.
+  live_zuerst: true
+
+meldungen:
+  # Keine Aufgaben-Tickets an Menschen. Maschinelle Störungen (Ausfall,
+  # roter Deploy) heilen die Wachen selbst; sie bleiben als technische
+  # Meldung sichtbar, verlangen aber keine Entscheidung.
+  menschliche_tickets: false
+
+# Was keine Software übernehmen kann. Das ist KEINE Tagesaufgabe und
+# erzeugt kein Ticket. Es steht einmal im Betreiber-Merkblatt
+# (docs/KI-AUTOPILOT.md).
+betreiber_grenzen:
+  - "Rechtliche Verantwortung als Herausgeber (Impressum, § 5 DDG, § 18 Abs. 2 MStV) bleibt beim Inhaber. Eine KI kann sie nicht übernehmen."
+  - "Partnerprogramme (CHECK24, Tarifcheck): Änderungsmitteilungen der Partner per E-Mail zur Kenntnis nehmen. Die Wachen prüfen Links und Kennzeichnung täglich automatisch."
+  - "Zugänge (API-Schlüssel, Pinterest-Token) laufen beim Anbieter ab. Bis zur Erneuerung arbeitet der Blog ohne den betroffenen Kanal weiter."

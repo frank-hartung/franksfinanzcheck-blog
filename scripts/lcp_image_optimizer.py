@@ -119,6 +119,17 @@ def image_rule(image: str, *, page_type: str, reason: str, sizes: str) -> dict[s
     }
 
 
+def collect() -> dict[str, Any]:
+    """Die EINE Wahrheit über das Manifest – `--fix` schreibt sie, `--check`
+    vergleicht dagegen, und `scripts/abgeleitete_register.py` beweist die
+    Drift-Erkennung daran (`render`/`collect`-Vertrag des Verzeichnisses)."""
+    return build_manifest()
+
+
+def render(manifest: dict[str, Any]) -> str:
+    return json.dumps(manifest, ensure_ascii=False, sort_keys=True)
+
+
 def build_manifest() -> dict[str, Any]:
     posts = collect_posts()
     pages: dict[str, dict[str, Any]] = {}

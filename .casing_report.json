@@ -1,13 +1,20 @@
 {
- "stand": "2026-12-02T00:24:26Z",
+ "stand": "2026-12-06T14:42:15Z",
  "modus": "fix · Bestand · +Pinterest-Plan",
- "dateien": 0,
- "gepruefte_dateien": 163,
- "woerter": 304131,
- "erkannte_befunde": 0,
+ "dateien": 1,
+ "gepruefte_dateien": 168,
+ "woerter": 311720,
+ "erkannte_befunde": 1,
  "befunde": 0,
  "hart": 0,
- "gefixt": 0,
+ "gefixt": 1,
  "geparkt": [],
- "dateien_liste": []
+ "dateien_liste": [
+  {
+   "pfad": "content/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/index.md",
+   "erkannte_befunde": 1,
+   "befunde": 0,
+   "woerter": 2129
+  }
+ ]
 }

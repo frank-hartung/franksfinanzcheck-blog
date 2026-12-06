@@ -1,5 +1,5 @@
-generated_at: '2026-12-01T21:56:56Z'
-day: '2026-12-01'
+generated_at: '2026-12-06T12:36:53Z'
+day: '2026-12-06'
 mode: deterministic
 teams:
   trending:
@@ -251,59 +251,60 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'DSL-Tarife im Vergleich: Welcher ist der beste?'
-    pillar: internet-dsl
+  - topic: 5 Fehler beim Mietwagen-Buchen und wie du sie vermeidest
+    pillar: mietwagen
     signal: niche_hook
-    source: 'topics:DSL-Tarife im Vergleich: Welcher ist der beste?'
+    source: topics:5 Fehler beim Mietwagen-Buchen und wie du sie vermeidest
     score: 0.55
     keywords:
-    - DSL-Tarife
-    - Internetvergleich
-    - DSL-Anbieter
-  - topic: Die 50-30-20-Regel einfach erklärt
-    pillar: frugalismus
+    - Mietwagen
+    - Fehler
+    - vermeiden
+  - topic: 'Carsharing statt eigenem Wagen: So rechnest du nach'
+    pillar: mietwagen
     signal: niche_hook
-    source: topics:Die 50-30-20-Regel einfach erklärt
-    score: 0.55
-    keywords: []
-  - topic: 'Internetflat mit hoher Geschwindigkeit: Welche Anbieter bieten was?'
-    pillar: internet-dsl
-    signal: niche_hook
-    source: 'topics:Internetflat mit hoher Geschwindigkeit: Welche Anbieter bieten
-      was?'
+    source: 'topics:Carsharing statt eigenem Wagen: So rechnest du nach'
     score: 0.55
     keywords:
-    - Internetflat
-    - Hohe Geschwindigkeit
-    - Anbietervergleich
-  - topic: Stromfresser im Haushalt entlarven
-    pillar: strom-sparen
-    signal: niche_hook
-    source: topics:Stromfresser im Haushalt entlarven
-    score: 0.55
-    keywords:
-    - Stromfresser finden
-    - Strom sparen Tipps
-    - Energiekosten senken
-    - Standby Kosten
-  - topic: Versicherungen für dein Fahrzeug und dich
+    - Carsharing Kosten
+    - Auto teilen
+    - Zweitwagen vermeiden
+  - topic: Kfz-Versicherung vergleichen und sparen
     pillar: versicherungen
     signal: niche_hook
-    source: topics:Versicherungen für dein Fahrzeug und dich
+    source: topics:Kfz-Versicherung vergleichen und sparen
     score: 0.55
     keywords:
-    - Versicherungen
-    - Fahrzeug
-    - Schutz
-  - topic: Wie du mit einem Smart-Plug Energie sparen kannst
-    pillar: strom-sparen
+    - Kfz Versicherung wechseln
+    - Autoversicherung vergleichen
+    - Sparmethoden Auto
+  - topic: 'Kontowechselservice nutzen: So zieht dein Gehalt automatisch um'
+    pillar: konto-karten
     signal: niche_hook
-    source: topics:Wie du mit einem Smart-Plug Energie sparen kannst
+    source: 'topics:Kontowechselservice nutzen: So zieht dein Gehalt automatisch um'
     score: 0.55
     keywords:
-    - Smart-Plug
-    - Energie sparen
-    - Haushaltsgeräte
+    - Kontowechselservice
+    - Gehalt umziehen
+    - Bank wechseln Hilfe
+  - topic: Kreditkarten mit guten Rewards-Programmen
+    pillar: konto-karten
+    signal: niche_hook
+    source: topics:Kreditkarten mit guten Rewards-Programmen
+    score: 0.55
+    keywords:
+    - Kreditkarte
+    - Rewards-Programm
+    - Kartenvergleich
+  - topic: Last-Minute Urlaubsangebote sichern
+    pillar: mietwagen
+    signal: niche_hook
+    source: topics:Last-Minute Urlaubsangebote sichern
+    score: 0.55
+    keywords:
+    - Last Minute Urlaub
+    - Reiseangebote günstig
+    - Sommerurlaub Schnäppchen
 live_web:
   enabled: false
   findings: []

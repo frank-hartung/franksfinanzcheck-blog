@@ -1,13 +1,3 @@
-{"date": "2026-08-14", "kritisch": 0, "fest": 0}
-{"date": "2026-08-14", "kritisch": 0, "fest": 1}
-{"date": "2026-08-14", "kritisch": 0, "fest": 0}
-{"date": "2026-08-14", "kritisch": 1, "fest": 1}
-{"date": "2026-08-14", "kritisch": 0, "fest": 0}
-{"date": "2026-08-14", "kritisch": 0, "fest": 0}
-{"date": "2026-08-14", "kritisch": 0, "fest": 0}
-{"date": "2026-08-14", "kritisch": 0, "fest": 0}
-{"date": "2026-08-14", "kritisch": 0, "fest": 0}
-{"date": "2026-08-14", "kritisch": 0, "fest": 0}
 {"date": "2026-08-14", "kritisch": 1, "fest": 0}
 {"date": "2026-08-14", "kritisch": 0, "fest": 0}
 {"date": "2026-08-14", "kritisch": 0, "fest": 0}
@@ -400,3 +390,12 @@
 {"date": "2026-11-30", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-11-30", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-01", "kritisch": 1, "fest": 0, "modus": "set-current", "geaendert": ["hugo.toml"]}
+{"date": "2026-12-02", "kritisch": 0, "fest": 1, "modus": "verify"}
+{"date": "2026-12-02", "kritisch": 0, "fest": 1, "modus": "verify"}
+{"date": "2026-12-02", "kritisch": 0, "fest": 1, "modus": "heal", "geheilt": ["data/skill_portfolio.yaml"], "head": "49e12a7"}
+{"date": "2026-12-02", "kritisch": 0, "fest": 0, "modus": "verify"}
+{"date": "2026-12-02", "kritisch": 0, "fest": 0, "modus": "verify"}
+{"date": "2026-12-04", "kritisch": 0, "fest": 0, "modus": "verify"}
+{"date": "2026-12-04", "kritisch": 0, "fest": 0, "modus": "verify"}
+{"date": "2026-12-04", "kritisch": 0, "fest": 0, "modus": "verify"}
+{"date": "2026-12-06", "kritisch": 0, "fest": 1, "modus": "set-current", "geaendert": ["scripts/redaktions_standard.py"]}
