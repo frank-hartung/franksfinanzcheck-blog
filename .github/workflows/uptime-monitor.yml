@@ -145,7 +145,7 @@ jobs:
             --json number --jq '.[0].number')
           if [ -n "$EXISTING" ]; then
             if [ -n "${BOTSCHUTZ:-}" ]; then
-              TEXT="✅ **$(date -u '+%Y-%m-%d %H:%M UTC')** – kein Ausfall: Die Seite antwortet; Cloudflares Bot-Schutz prüft nur den Monitor-Abruf aus dem GitHub-Rechenzentrum (HTTP 403 mit \`cf-mitigated: challenge\`). Kein Handlungsbedarf (KI-Autopilot, data/betriebsmodell.yaml)."
+              TEXT="✅ **$(date -u '+%Y-%m-%d %H:%M UTC')** – kein Ausfall erkennbar: Cloudflare beantwortet den Monitor-Abruf aus dem GitHub-Rechenzentrum mit seiner Bot-Abfrage (HTTP 403 mit \`cf-mitigated: challenge\`). Besucher im Browser bestehen diese Abfrage normalerweise unbemerkt; den Server hinter Cloudflare sieht der Monitor in diesem Zustand nicht. Kein Handlungsbedarf (KI-Autopilot, data/betriebsmodell.yaml)."
             else
               TEXT="✅ **$(date -u '+%Y-%m-%d %H:%M UTC')** – Site wieder erreichbar. Monitor bestätigt: alle URLs antworten mit 200."
             fi
