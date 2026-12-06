@@ -1,5 +1,5 @@
-generated_at: '2026-12-05T12:36:35Z'
-day: '2026-12-05'
+generated_at: '2026-12-06T12:36:53Z'
+day: '2026-12-06'
 mode: deterministic
 teams:
   trending:
@@ -251,57 +251,60 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: Günstige Kreditkarten für den Alltag finden
+  - topic: 5 Fehler beim Mietwagen-Buchen und wie du sie vermeidest
+    pillar: mietwagen
+    signal: niche_hook
+    source: topics:5 Fehler beim Mietwagen-Buchen und wie du sie vermeidest
+    score: 0.55
+    keywords:
+    - Mietwagen
+    - Fehler
+    - vermeiden
+  - topic: 'Carsharing statt eigenem Wagen: So rechnest du nach'
+    pillar: mietwagen
+    signal: niche_hook
+    source: 'topics:Carsharing statt eigenem Wagen: So rechnest du nach'
+    score: 0.55
+    keywords:
+    - Carsharing Kosten
+    - Auto teilen
+    - Zweitwagen vermeiden
+  - topic: Kfz-Versicherung vergleichen und sparen
+    pillar: versicherungen
+    signal: niche_hook
+    source: topics:Kfz-Versicherung vergleichen und sparen
+    score: 0.55
+    keywords:
+    - Kfz Versicherung wechseln
+    - Autoversicherung vergleichen
+    - Sparmethoden Auto
+  - topic: 'Kontowechselservice nutzen: So zieht dein Gehalt automatisch um'
     pillar: konto-karten
     signal: niche_hook
-    source: topics:Günstige Kreditkarten für den Alltag finden
+    source: 'topics:Kontowechselservice nutzen: So zieht dein Gehalt automatisch um'
+    score: 0.55
+    keywords:
+    - Kontowechselservice
+    - Gehalt umziehen
+    - Bank wechseln Hilfe
+  - topic: Kreditkarten mit guten Rewards-Programmen
+    pillar: konto-karten
+    signal: niche_hook
+    source: topics:Kreditkarten mit guten Rewards-Programmen
     score: 0.55
     keywords:
     - Kreditkarte
-    - Günstige Karten
-    - Alltag
-  - topic: Günstigen Ratenkredit mit Bestzins sichern
-    pillar: konto-karten
-    signal: niche_hook
-    source: topics:Günstigen Ratenkredit mit Bestzins sichern
-    score: 0.55
-    keywords:
-    - Kreditvergleich
-    - Ratenkredit günstig
-    - Umschuldung sparen
-  - topic: Mietwagen-Kosten im Ausland minimieren
+    - Rewards-Programm
+    - Kartenvergleich
+  - topic: Last-Minute Urlaubsangebote sichern
     pillar: mietwagen
     signal: niche_hook
-    source: topics:Mietwagen-Kosten im Ausland minimieren
+    source: topics:Last-Minute Urlaubsangebote sichern
     score: 0.55
     keywords:
-    - Mietwagen
-    - Ausland
-    - Kosten minimieren
-  - topic: Mietwagen-Verträge vor dem Urlaub checken
-    pillar: mietwagen
-    signal: niche_hook
-    source: topics:Mietwagen-Verträge vor dem Urlaub checken
-    score: 0.55
-    keywords:
-    - Mietwagen
-    - Verträge
-    - Urlaub
-  - topic: Wie du deine monatlichen Ausgaben reduzieren kannst
-    pillar: frugalismus
-    signal: niche_hook
-    source: topics:Wie du deine monatlichen Ausgaben reduzieren kannst
-    score: 0.55
-    keywords: []
-  - topic: 'Ökostrom wechseln: Günstig und seriös im Vergleich'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Ökostrom wechseln: Günstig und seriös im Vergleich'
-    score: 0.55
-    keywords:
-    - Ökostrom Anbieter wechseln
-    - grüner Strom günstig
-    - Ökostrom Tarife vergleichen
+    - Last Minute Urlaub
+    - Reiseangebote günstig
+    - Sommerurlaub Schnäppchen
 live_web:
   enabled: false
   findings: []
