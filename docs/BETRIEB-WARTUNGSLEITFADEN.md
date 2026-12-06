@@ -20,8 +20,8 @@ man anfängt** und **welche Regel gilt, wenn etwas rot ist**.
    → Details: [`README.md`](README.md#ableitungen-folgen-ihrer-quelle--im-selben-commit)
 
 2. **Jeder Bot-Commit geht durch `git_sync.sh`.**
-   Der Trichter macht Fetch-Retry, Rebase, Konfliktheilung und drei
-   Notbremsen (Syntax, Trigger-Vertrag, Merge-Marker). Ein roher
+   Der Trichter macht Fetch-Retry, Rebase, Konfliktheilung und vier
+   Notbremsen (Syntax, Trigger-Vertrag, Merge-Marker, JSON-Einfassung). Ein roher
    `git push` in einem Workflow ist ein Befund der `automationen_wache.py`.
 
 3. **`.gitignore` und Index dürfen sich nicht widersprechen.**
@@ -74,6 +74,24 @@ lesbar über die Check-Runs-API, unabhängig von der Aufbewahrungsfrist.
 | `workflow_aufruf_vertrag.py` | Schalter, die es im Skript nicht gibt | `gate` |
 | `integrity_guard.py` | Drift an versiegelten Dateien | `Integritäts-Siegel` |
 | `konfliktmarker_wache.py` | Merge-Marker in **jedem** Dateityp | Push-Notbremse |
+| `json_einfassung_wache.py` | **zwei Fassungen in einer Datei** (Chimäre): doppelte Schlüssel, halbe JSONL-Zeile, zerrissene Belegkette | Push-Notbremse + `integrity-lock` |
+
+### JSON-Einfassung und Belegkette (#1470)
+
+Die Notbremse liest für `--staged` die **Index-Bytes** und für
+`--geaendert origin/<branch>` die zu pushenden **HEAD-Bytes**. Nach jedem
+Rebase wird vor dem Push erneut geprüft. Bei fehlendem Remote-Ref prüft
+`--head` den gesamten HEAD. Fehler oder fehlendes Python blockieren.
+
+Die Ledger-Sperre schützt konkurrierende Prozesse auf **demselben**
+Dateisystem; getrennte Runner/Arbeitsbäume teilen keine `flock`-Sperre.
+Git-Konflikte an Abhängigkeits- und Produktions-Belegketten stoppt der
+Sync-Trichter ausdrücklich; die Kette muss vor einem erneuten Lauf geprüft
+werden. Ein zeilenweises Mergen von JSONL ist kein Nachweis.
+Atomarer Ersatz schützt vor Teilzeilen bei Prozessabbruch, ist aber keine
+Garantie gegen alle Dateisystem-/Stromausfälle. Fehlende Sperrunterstützung
+stoppt das Schreiben. Bei Befund: Bytes und vollständige Kette prüfen, keine
+Belege erfinden und nicht durch Kommaergänzung zwei Fassungen legitimieren.
 
 Lokal prüfen, ohne CI:
 
@@ -151,12 +169,19 @@ Schritt angefasst (Details in [`archiv/README.md`](archiv/README.md)):
 - **`auto-assign-pr.yml`** – hat kein `concurrency:`, zwei schnelle PRs
   können sich überholen.
 - **Insel-Artikel** (wenige Inlinks) – Inhaltsthema, kein Automatikdefekt.
-- **Zwei Skripte mit Skript-Archiv statt Löschung** (`scripts/archiv/`):
-  `llm_proxy_server.py` (kein Aufrufer, `LLM_PROXY_*` im Worker bewusst
-  leer, wäre ein zweiter Transportweg gegen T6) und `publish_day_check.py`
-  (Aufgabe erfüllt `kadenz-endkontrolle.yml` härter). Beide sind
-  nachweislich tot und nur noch lesbar – Herkunft und Rückholweg stehen in
+- **Ein Skript im Skript-Archiv** (`scripts/archiv/llm_proxy_server.py`):
+  kein Aufrufer, `LLM_PROXY_*` im Worker bewusst leer, und es wäre ein
+  zweiter Transportweg gegen Regel T6. Herkunft und Rückholweg stehen in
   [`scripts/archiv/README.md`](../scripts/archiv/README.md).
+  **Der Gegenfall ist dort genauso dokumentiert:** `publish_day_check.py`
+  wurde zweimal archiviert und zweimal zurückgeholt – es hat keinen
+  *Betriebs*-Aufrufer, wird aber von
+  `scripts/tests/test_publication_reliability.py` importiert. „Kein Aufrufer
+  im Betrieb“ ist nicht „tot“; wer stilllegt, sucht vorher nach `import`.
+  Und nach einem Merge prüft man den **Ist-Stand**
+  (`git ls-tree HEAD <pfad>`): Der Squash-Merge hat die erste Rückholung
+  stillschweigend verworfen, weil sie gegenüber dem Merge-Base nichts
+  änderte.
 - **Ein roter Test im Regressions-Job, der Inhalt ist**
   (`test_faktenfrische_763.test_faktenfrische_queue_haelt_befunde_geschlossen`):
   Die beiden Seiten `2026-10-14-heizperiode-…` und

@@ -5,6 +5,8 @@ contained the unsupported prices and seasonal advice. The test protects the
 actual copy and verifies the fassungsgebundene follow-up decisions; it does
 not certify the article for publication.
 """
+import datetime as dt
+import json
 from pathlib import Path
 import sys
 import unittest
@@ -29,6 +31,58 @@ FINDING_IDS = {
     "5eedec8afbdef6a4ca49",  # bis zu 15 % Mehrkosten
     "81881c5bc61824d25f5a",  # 4-Wochen-/12-Monats-Regel
 }
+
+
+def pruefe_recherche_nachweise(faktencheck, sources, dossier):
+    """Dossierlauf und Quellen-Nachrecherche sind unabhängige Nachweise.
+
+    Eine bestehende Quelle kann älter sein als ein späterer Maschinenlauf.
+    Das bestätigt weder die Aktualität ihrer Aussage noch eine F4-Freigabe.
+    """
+    if not isinstance(dossier, dict) or dossier.get("slug") != SLUG:
+        raise ValueError("Dossier fehlt oder gehört zu einem anderen Artikel")
+    erzeugt = dossier.get("erzeugt")
+    if not isinstance(erzeugt, str):
+        raise ValueError("Dossierzeitpunkt fehlt")
+    try:
+        lauf = dt.datetime.strptime(erzeugt, "%Y-%m-%d %H:%M UTC").date()
+        geprueft = dt.date.fromisoformat(str(faktencheck))
+    except (TypeError, ValueError) as exc:
+        raise ValueError("Dossier oder Faktencheck-Datum ist ungültig") from exc
+    if geprueft != lauf:
+        raise ValueError("Faktencheck stimmt nicht mit dem Dossierlauf überein")
+    if not isinstance(sources, list) or not sources:
+        raise ValueError("Quellen fehlen")
+    for quelle in sources:
+        if not isinstance(quelle, dict) or not quelle.get("recherchiert_am"):
+            raise ValueError("Quellen-Recherchedatum fehlt")
+        try:
+            dt.date.fromisoformat(str(quelle["recherchiert_am"]))
+        except ValueError as exc:
+            raise ValueError("Quellen-Recherchedatum ist ungültig") from exc
+
+
+class RechercheNachweisGegenproben(unittest.TestCase):
+    def setUp(self):
+        self.dossier = {"slug": SLUG, "erzeugt": "2026-12-03 04:19 UTC"}
+        self.quellen = [{"recherchiert_am": "2026-11-13"}]
+
+    def test_aelterer_quellenstand_ist_kein_falscher_lauf(self):
+        pruefe_recherche_nachweise("2026-12-03", self.quellen, self.dossier)
+
+    def test_falscher_oder_fehlender_lauf_wird_abgewiesen(self):
+        for dossier in ({}, {"slug": "fremd", "erzeugt": "2026-12-03 04:19 UTC"},
+                        {"slug": SLUG, "erzeugt": "2026-12-03"}):
+            with self.subTest(dossier=dossier), self.assertRaises(ValueError):
+                pruefe_recherche_nachweise("2026-12-03", self.quellen, dossier)
+        with self.assertRaises(ValueError):
+            pruefe_recherche_nachweise("2026-12-04", self.quellen, self.dossier)
+
+    def test_fehlende_oder_unlesbare_quellendaten_werden_abgewiesen(self):
+        for quellen in ([], [{}], [{"recherchiert_am": "2026-13-01"}],
+                        [{"recherchiert_am": "2026-11-13"}, {}]):
+            with self.subTest(quellen=quellen), self.assertRaises(ValueError):
+                pruefe_recherche_nachweise("2026-12-03", quellen, self.dossier)
 
 
 class Heizol1072Tests(unittest.TestCase):
@@ -86,9 +140,12 @@ class Heizol1072Tests(unittest.TestCase):
             "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
             [source["url"] for source in sources],
         )
-        self.assertTrue(all(source.get("recherchiert_am") for source in sources))
-        self.assertLess(str(self.fm["faktencheck"]),
-                        str(sources[0]["recherchiert_am"]))
+        # Ein späterer Dossierlauf aktualisiert nicht automatisch die Quellen.
+        # F4 bleibt unabhängig davon offen; der Draft-Hold wird oben geprüft.
+        dossier = ROOT / "data" / "research" / "artikel" / f"{SLUG}.json"
+        pruefe_recherche_nachweise(
+            self.fm["faktencheck"], sources,
+            json.loads(dossier.read_text(encoding="utf-8")))
 
     def test_all_five_findings_are_closed_by_current_text_decisions(self):
         fassungen, aliases = ledger.bestand_identitaeten()

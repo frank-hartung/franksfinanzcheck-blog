@@ -4,6 +4,10 @@
 #  Dauerheilung / Rückfallbeseitigung: 03.11.2026
 #  Anker-Nachzug 12.11.2026: N16 an die überarbeitete Fassung gebunden
 #  (der alte Satz ist im Text vom 11.11.2026 ersetzt, die Aussage nicht).
+#  Anker-Nachzug 06.12.2026: N02, N03 und N06 an die Fassungen gebunden, die
+#  Frank Hartung am 05.12.2026 im Ledger entschieden hat (PR #1478). Seitdem
+#  war der Deploy rot, weil dieses Register noch die Sätze vom 03.11.2026
+#  verlangte. Die Verbote (`verboten_behauptend`) sind unverändert.
 #
 #  Dieses Register ist die redaktionelle Schließakte zu den 16
 #  fachlichen Befunden aus Issue #996. Es ersetzt keine Fachprüfung,
@@ -93,15 +97,17 @@ befunde:
     artikel: "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas"
     typ: "luecke"
     befund: "Der für den Verbraucherschutz zentrale Regulierungsrahmen (Sonderkündigungsrecht, Informationspflichten der Versorger) wird in der Fundstelle nicht inhaltlich bestätigt."
-    entscheidung: "Monatsfrist, Informationspflichten (Grund, Voraussetzungen, Umfang, Sonderkündigungsrecht), Grundversorgungs-Zusatzpflichten und die Ausnahmen (separierte Klausel, reine Umsatzsteuer-Weitergabe) stehen mit konkretem BNetzA-Beleg am Text."
+    entscheidung: "Monatsfrist, Informationspflichten (Grund, Voraussetzungen, Umfang), grundsätzliches Sonderkündigungsrecht und die Ausnahme der separierten Preisanpassungsklausel stehen mit dem BNetzA-Beleg „Preiserhöhungen bei Strom und Gas“ am Text (Fassung vom 05.12.2026, Ledger-Entscheidung Frank Hartung)."
     status: "behoben"
     ledger_signatur: "ausstehend"
     belegtyp: "praezisiert"
-    beleg_url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html"
+    # Seit 05.12.2026 (Ledger-Entscheidung Frank Hartung) belegt die
+    # BNetzA-Seite „Preiserhöhungen bei Strom und Gas“ den Abschnitt.
+    beleg_url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Preiserhoehungen/start.html"
     anker:
-      - "müssen Haushaltskunden grundsätzlich mindestens einen Monat vorher klar über Grund, Voraussetzungen und Umfang der Änderung sowie ihr Sonderkündigungsrecht informiert werden"
-      - "der Vertrag endet am Vortag"
-      - "Umsatzsteuer"
+      - "einen Monat vorher über Grund, Voraussetzungen und Umfang informiert werden"
+      - "grundsätzlich ein Sonderkündigungsrecht"
+      - "separierte Preisanpassungsklausel"
     verboten_behauptend:
       - "jederzeit fristlos kündigen"
     rest_risiko: "Die konkrete Klausel und das Änderungsschreiben entscheiden im Einzelfall; keine Rechtsberatung."
@@ -119,7 +125,7 @@ befunde:
     beleg_url: null
     anker:
       - "Tarife kannst du über unseren Partner-Vergleich prüfen"
-      - "senkt die Rechnung im ersten Jahr nur, wenn Höhe und Bedingungen erfüllt sind"
+      - "Dafür müssen die Bedingungen erfüllt sein"
     verboten_behauptend:
       - "die besten Tarife"
       - "sparst bis zu 650 Euro"
@@ -168,14 +174,17 @@ befunde:
     artikel: "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026"
     typ: "luecke"
     befund: "Der Artikel lässt den in der Quelle explizit genannten Regulierungsrahmen der 'Unternehmenspflichten' unerwähnt, der für den Schutz der Verbraucher beim Anbieterwechsel zentral ist."
-    entscheidung: "Pflichten bei Preisänderung (Monatsfrist, Grund/Voraussetzungen/Umfang, Sonderkündigung, Ausnahmen, Grundversorgungs-Zusatzpflichten) stehen mit konkretem BNetzA-Beleg im Artikel."
+    entscheidung: "Fassung vom 05.12.2026 (Ledger-Entscheidung Frank Hartung): Der Tarifvergleich enthält keinen allgemeinen Rechtsüberblick mehr. Statt pauschaler Pflichtaussagen verweist er auf Vertrag, Preisschreiben und die dort genannten Fristen."
     status: "behoben"
     ledger_signatur: "ausstehend"
-    belegtyp: "praezisiert"
-    beleg_url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html"
+    # 05.12.2026 (Ledger-Entscheidung Frank Hartung): Die pauschalen
+    # Rechtsaussagen sind aus diesem Tarifvergleich gestrichen; der Artikel
+    # verweist auf Vertrag, Schreiben und die dort genannten Fristen.
+    belegtyp: "streichung"
+    beleg_url: null
     anker:
-      - "müssen Lieferanten Haushaltskunden grundsätzlich mindestens einen Monat vorher"
-      - "Sonderkündigungsrecht"
+      - "kläre anhand deines Vertrags und des Schreibens"
+      - "notiere die im Schreiben genannten Fristen"
     verboten_behauptend:
       - "ohne jede Ankündigung"
     rest_risiko: "Pflichten gelten für Haushaltskunden; andere Kundengruppen können abweichen."

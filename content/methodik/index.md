@@ -4,12 +4,12 @@ title: "So arbeiten wir: Beweissystem, Methodik & Redaktionsstandards"
 seoTitle: "So arbeiten wir: Beweissystem & Methodik"
 description: "So arbeiten wir mit Quellen, Rechenwegen und Vergleichskriterien. Prüfe, wie Empfehlungen entstehen und wie Änderungen dokumentiert werden."
 draft: false
-lastmod: 2026-10-27
+lastmod: 2026-12-06
 author: "Frank Hartung"
 showToc: true
 ---
 
-<p style="font-size:.9em; color:#555;">Stand: Oktober 2026 · Verantwortlich: Frank Hartung (<a href="/ueber/">Über mich</a>) · Kontakt: kontakt@franksfinanzcheck.de</p>
+<p style="font-size:.9em; color:#555;">Stand: Dezember 2026 · Verantwortlich: Frank Hartung (<a href="/ueber/">Über mich</a>) · Kontakt: kontakt@franksfinanzcheck.de</p>
 
 Auf **FranksFinanzcheck** findest du Spar-Ratgeber und Tarifvergleiche, die du ohne Finanzstudium sofort im Alltag umsetzen kannst. Diese Seite erklärt nicht nur, **wie** unsere Inhalte entstehen – sie ist der Einstieg in unser **Beweissystem**: Jede wichtige Aussage soll hier nachprüfbar sein, nicht nur behauptet. Konkret heißt das: ein öffentliches [Beweis-Register](#beweis-register) mit Fallstudien, Wechselprotokollen, Messreihen und Modellrechnungen, eine [versionierte Vergleichsmethodik je Themenbereich](#vergleichsmethodik-je-themenbereich), [Belegklassen direkt an den Zahlen](#belegklassen-jede-zahl-trägt-ihre-quelle) und ein [öffentliches Änderungsprotokoll](/aenderungsprotokoll/).
 
@@ -113,7 +113,7 @@ Der Freigabeweg ist absichtlich menschlich: Die Redaktion trägt Prüfergebnis u
 
 ## Automatisierte Recherche & Claude-Faktenprüfung
 
-Automatisierte Recherche unterstützt die Redaktion, ersetzt sie aber nicht. Für die fachliche Aktualität bei der Content-Erstellung und im gesamten Artikelbestand nutzen wir ein mehrstufiges Recherche-System:
+**KI-Autopilot seit Dezember 2026:** Standard-Artikel werden mit KI erstellt, geprüft und bei Bedarf korrigiert – nach festen Regeln, ohne menschliche Einzelprüfung. Darum trägt jeder Artikel den Hinweis „Mit KI erstellt oder bearbeitet“. Eine automatische Korrektur darf eine Aussage nur streichen, abschwächen oder als Beispiel kennzeichnen; neue Zahlen, Quellen oder Links erfindet die Automatik nicht. Hochrisiko-Themen bleiben die Ausnahme: Sie sind nur mit dokumentierter menschlicher Freigabe online (siehe oben). Für die fachliche Aktualität bei der Content-Erstellung und im gesamten Artikelbestand nutzen wir ein mehrstufiges Recherche-System:
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐

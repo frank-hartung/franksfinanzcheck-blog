@@ -1,7 +1,7 @@
 ---
 title: "Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler lohnt"
 description: "Ein Nachtstromtarif lohnt sich nicht allein wegen des niedrigen Arbeitspreises. Rechne mit deinem Tages- und Nachtverbrauch sowie den Zählerkosten."
-lastmod: 2026-11-04
+lastmod: 2026-12-05
 date: 2026-08-31T06:10:00Z
 draft: false
 faktencheck: 2026-11-21
@@ -33,10 +33,10 @@ cover:
     geprueft_am: 2026-11-13
 quellen:
   - id: "Q1"
-    titel: "Bundesnetzagentur – Fachthemen Elektrizität und Gas"
-    url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    titel: "Bundesnetzagentur – Preise und Abschläge"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html"
     herausgeber: "Bundesnetzagentur"
-    datum: "2026-08-31"
+    datum: "2026-12-05"
   - id: "Q2"
     titel: "BDEW – Strompreisanalyse (Herbst 2026)"
     url: "https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/"
@@ -63,6 +63,8 @@ kurzantwort: "Ein Doppeltarifzähler erfasst Strom getrennt nach Zeiten: nachts 
 
 
 
+
+
 Die Idee klingt einleuchtend: Strom, der nachts fließt, ist billiger. Also verschiebe ich [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/), Trockner und [Geschirrspüler](../../posts/2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom/) in die Nacht und spare.
 
 Ob das stimmt, entscheidet nicht die Idee, sondern eine einzige Zahl: der Anteil deines Verbrauchs, der tatsächlich in die günstigen Stunden fällt. Wer diesen Anteil nicht kennt, wettet auf einen Rabatt, den er nie erreicht. Wer einen Nachtstromtarif prüft, misst deshalb zuerst den eigenen Nachtanteil – nicht den Rabatt auf dem Papier.
@@ -73,7 +75,7 @@ Ob das stimmt, entscheidet nicht die Idee, sondern eine einzige Zahl: der Anteil
 2. Der Vorteil wirkt nur über den **Nachtanteil** deines Verbrauchs, nicht über die Höhe des Rabatts allein.
  Eine Orientierung liegt bei **30 bis 40 %** Nachtanteil – darunter gewinnt meist der Einheitstarif; das ist ein Modellwert.
 4. Prüfe zusätzlich den Grundpreis: Ein höherer Grundpreis frisst einen Teil des Vorteils auf.
-5. Wie Preise und Tarifbestandteile geregelt sind, beschreibt die [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html); die Kostenstruktur im Markt analysiert die [BDEW-Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/).
+5. Arbeitspreis und Grundpreis erklärt die [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html#doc885730bodyText3); die Kostenstruktur im Markt analysiert die [BDEW-Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/).
 
 ---
 
@@ -167,7 +169,7 @@ Notiere sieben Tage lang, wann deine großen Verbraucher laufen: Waschmaschine, 
 
 Danach vergleichst du deine Liste mit den Zeitfenstern deines Tarifs. Steht der größte Teil deiner Läufe außerhalb des günstigen Fensters, hast du zwei Möglichkeiten: das Verhalten ändern oder den Tarif prüfen. Beides ist legitim. Nur eines davon passt zu deinem Alltag.
 
-Wenn du deinen Verbrauch zusätzlich senken willst, findest du Tipps für den Alltag im [Ratgeber der Verbraucherzentrale zum passenden Strom- oder Gastarif](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/so-finden-sie-den-passenden-strom-oder-gastarif-6436) und in unseren eigenen Spartipps.
+Wenn du einen anderen Tarif suchst, hilft dir der [Tarifvergleich-Ratgeber der Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/so-finden-sie-den-passenden-strom-oder-gastarif-6436): Vergleiche die Jahreskosten zunächst ohne Neukundenbonus. Rechne beim Doppeltarif mit deinem Verbrauch im Hoch- und Niedertarif und addiere den Jahresgrundpreis. So siehst du, welches Angebot auch ohne einmaligen Bonus günstiger ist.
 
 ## Zählerwechsel: Ablauf und Kosten
 

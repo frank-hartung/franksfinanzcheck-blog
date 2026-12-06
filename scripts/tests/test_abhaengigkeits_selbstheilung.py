@@ -14,12 +14,14 @@ from __future__ import annotations
 
 import io
 import json
+import os
 import sys
 import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 from typing import Dict, List, Tuple
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT / "scripts") not in sys.path:
@@ -230,6 +232,55 @@ class HeilungTest(unittest.TestCase):
                 ],
             }
         )
+
+    def test_vollheilung_pypi_alias_lxml_html_clean_xss(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            baum = Path(tmp)
+            _baue_baum(baum)
+            (baum / "requirements-poppy.txt").write_text(
+                "lxml_html_clean==0.4.6\n", encoding="utf-8"
+            )
+            quelle = wache.DateiAdvisoryQuelle(
+                {
+                    "pip:lxml-html-clean@0.4.6": [
+                        {
+                            "ghsa": "GHSA-5gvf-7wqf-r4cv",
+                            "severity": "medium",
+                            "summary": "XSS via iframe srcdoc and SVG animation attributes",
+                            "fixed": "0.4.7",
+                        },
+                        {
+                            "ghsa": "GHSA-vfhw-gfwp-vxfj",
+                            "severity": "medium",
+                            "summary": "XSS via noscript comment breakout",
+                            "fixed": "0.4.7",
+                        },
+                    ]
+                }
+            )
+
+            erg = heiler.ausfuehren(
+                baum,
+                heilen=True,
+                advisory_quelle=quelle,
+                pip_hash_aufloeser=lambda _paket, _version: [],
+            )
+
+            self.assertEqual((erg.klasse, erg.code), (heiler.KLASSE_GEHEILT, 0))
+            self.assertEqual(
+                erg.geheilte_ghsa,
+                ["GHSA-5gvf-7wqf-r4cv", "GHSA-vfhw-gfwp-vxfj"],
+            )
+            self.assertIn("lxml_html_clean==0.4.7", (baum / "requirements-poppy.txt").read_text())
+            vertrag = heiler.lade_vertrag(baum)
+            mindest = vertrag["mindestversionen"]["pip:lxml-html-clean"]
+            self.assertEqual(mindest["ab"], "0.4.7")
+            self.assertEqual(
+                mindest["ghsa"],
+                ["GHSA-5gvf-7wqf-r4cv", "GHSA-vfhw-gfwp-vxfj"],
+            )
+            self.assertEqual(len(heiler.pruefe_belegkette(baum / heiler.LEDGER_PFAD)), 1)
+            self.assertEqual(wache.pruefe_untergrenzen(baum), [])
 
     def test_vollheilung_vorfall_79_und_idempotenz(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -570,6 +621,104 @@ class VerdrahtungUndDiffTest(unittest.TestCase):
         with redirect_stdout(puffer), redirect_stderr(puffer):
             self.assertEqual(heiler.main(["--selftest"]), 0)
             self.assertEqual(heiler.main(["--wache"]), 0)
+
+
+class BelegketteAtomarTest(unittest.TestCase):
+    """04.12.2026: Die Belegkette darf unter Parallelität nicht zerreißen.
+
+    ANLASS: Am 02.12.2026 standen in `data/abhaengigkeits_schutz_belege.jsonl`
+    zwei Zeilen mit `seq: 4` und demselben `prev_sha256`. Ursache war der
+    Erzeuger, nicht der Bestand: `haenge_beleg_an` las den Kopf (`seq`,
+    `prev_sha256`) und hängte danach an – ohne Sperre. Zwei parallele Läufe
+    lasen denselben Kopf und schrieben beide dieselbe Nummer.
+
+    Diese Tests sind ABSICHTLICH mehrprozessig: Ein einzelner Prozess kann
+    den Fehler nicht zeigen, egal wie oft man ihn aufruft.
+    """
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.ledger = Path(self.tmp.name) / "belege.jsonl"
+
+    def _schreibe(self, n: int, prozess: int) -> None:
+        leer = heiler.Messbild(0, [], [], [])
+        for i in range(3):
+            heiler.haenge_beleg_an(
+                self.ledger, klasse="GEHEILT", befund_id=f"p{prozess}{i}",
+                vorher=leer, nachher=leer, geheilte_ghsa=[], schritte=["probe"],
+                install_skript_pakete=[], gruende=["probe"],
+                zeit_utc="2026-12-04T00:00:00Z", lauf_id=f"lauf{prozess}",
+            )
+
+    def test_parallele_laeufe_halten_die_kette_geschlossen(self):
+        import multiprocessing as mp
+
+        ctx = mp.get_context("fork") if hasattr(os, "fork") else mp.get_context()
+        prozesse = [ctx.Process(target=self._schreibe, args=(0, nr)) for nr in range(6)]
+        for p in prozesse:
+            p.start()
+        for p in prozesse:
+            p.join(timeout=90)
+        self.assertTrue(all(p.exitcode == 0 for p in prozesse),
+                        [p.exitcode for p in prozesse])
+
+        zeilen = heiler.pruefe_belegkette(self.ledger)   # wirft bei Bruch
+        self.assertEqual(len(zeilen), 18, "verlorene oder doppelte Belegzeilen")
+        self.assertEqual([z["seq"] for z in zeilen], list(range(1, 19)),
+                         "`seq` ist nicht lückenlos – genau der Befund vom 02.12.")
+
+    def test_schreiber_ist_atomar_und_hinterlaesst_keine_halbzeile(self):
+        """Bricht das Schreiben ab, bleibt die alte Datei unversehrt."""
+        leer = heiler.Messbild(0, [], [], [])
+        heiler.haenge_beleg_an(
+            self.ledger, klasse="GEHEILT", befund_id="a", vorher=leer, nachher=leer,
+            geheilte_ghsa=[], schritte=["p"], install_skript_pakete=[],
+            gruende=["p"], zeit_utc="2026-12-04T00:00:00Z", lauf_id="l",
+        )
+        vorher = self.ledger.read_text(encoding="utf-8")
+        with mock.patch.object(heiler.os, "replace", side_effect=OSError("Platte voll")):
+            with self.assertRaises(OSError):
+                heiler.haenge_beleg_an(
+                    self.ledger, klasse="GEHEILT", befund_id="b", vorher=leer,
+                    nachher=leer, geheilte_ghsa=[], schritte=["p"],
+                    install_skript_pakete=[], gruende=["p"],
+                    zeit_utc="2026-12-04T00:00:00Z", lauf_id="l",
+                )
+        self.assertEqual(self.ledger.read_text(encoding="utf-8"), vorher,
+                         "abgebrochenes Schreiben hat die Kette verändert")
+        self.assertEqual(len(heiler.pruefe_belegkette(self.ledger)), 1)
+        self.assertEqual([p.name for p in self.ledger.parent.glob(".belege-*.tmp")], [],
+                         "temporäre Datei blieb liegen")
+
+    def test_ohne_zeilenende_keine_verkettung_und_keine_aenderung(self):
+        leer = heiler.Messbild(0, [], [], [])
+        self._schreibe(0, 1)
+        self.ledger.write_text(self.ledger.read_text(encoding="utf-8").rstrip("\n"), encoding="utf-8")
+        vorher = self.ledger.read_bytes()
+        with self.assertRaises(heiler.KetteKaputt):
+            heiler.haenge_beleg_an(self.ledger, klasse="GEHEILT", befund_id="x",
+                vorher=leer, nachher=leer, geheilte_ghsa=[], schritte=[],
+                install_skript_pakete=[], gruende=[])
+        self.assertEqual(self.ledger.read_bytes(), vorher)
+
+    def test_schreibabbruch_erhaelt_dateirechte(self):
+        self._schreibe(0, 1)
+        self.ledger.chmod(0o640)
+        self._schreibe(0, 2)
+        self.assertEqual(self.ledger.stat().st_mode & 0o777, 0o640)
+
+    def test_ohne_fcntl_fail_closed(self):
+        import builtins
+        echt = builtins.__import__
+        def ohne_fcntl(name, *args, **kwargs):
+            if name == "fcntl":
+                raise ImportError("nicht vorhanden")
+            return echt(name, *args, **kwargs)
+        with mock.patch("builtins.__import__", side_effect=ohne_fcntl):
+            with self.assertRaises(heiler.NichtBelegbar):
+                self._schreibe(0, 1)
+        self.assertFalse(self.ledger.exists())
 
 
 if __name__ == "__main__":

@@ -1,33 +1,31 @@
 {
   "slug": "2026-11-06-guenstige-fluege-fuer-den-spaetsommer-finden",
   "titel": "Günstige Flüge für den Spätsommer finden",
-  "erzeugt": "2026-11-07 11:17 UTC",
+  "erzeugt": "2026-12-06 13:54 UTC",
   "faellig": {
-    "faellig": true,
-    "prio": 0,
+    "faellig": false,
+    "prio": 9,
     "klasse": "saisonal",
-    "grund": "Erstrecherche – noch nie faktengeprüft",
-    "alter_tage": null,
+    "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
+    "alter_tage": 29,
     "intervall": 30,
-    "frist": null,
-    "restlaufzeit": null
+    "frist": "2026-12-07",
+    "restlaufzeit": 1
   },
   "geo": {
-    "punkte": 3,
+    "punkte": 5,
     "maximum": 6,
-    "prozent": 50,
+    "prozent": 83,
     "offen": [
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)",
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
-      "Sichtbares Prüfdatum (`faktencheck:`)"
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)"
     ],
     "treffer": {
-      "kurzantwort": false,
+      "kurzantwort": true,
       "faq": true,
       "quellen": false,
       "zahlen": true,
       "tabelle": true,
-      "faktencheck": false
+      "faktencheck": true
     }
   },
   "treffer": [
@@ -43,39 +41,101 @@
       "herausgeber": "Verbraucherzentrale",
       "rang": 2,
       "zitierbar": true
+    },
+    {
+      "titel": "Reparieren muss einfacher, schneller und kostengünstiger werden",
+      "url": "https://www.vzbv.de/meldungen/reparieren-muss-einfacher-schneller-und-kostenguenstiger-werden",
+      "datum": "Fri, 26 Jun 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Eine forsa-Befragung zeigt, dass die Reparatur eines Elektrogeräts für viele Verbaucher:innen (80 Prozent) oft zu teuer ist. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel",
+      "datum": "Mon, 30 Nov 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband fordert die Bundesregierung auf, einen Margendeckel für Sprit und Heizöl einzuführen. Statt die Preise an der Tankstelle zu deckeln, sollten überhöhte Gewinnmargen von Raffinerien begrenzt werden. Verbraucher:innen würden dadurch wirksamer entlastet als durch den geplanten Spritpreisdeckel. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Bahnpreise: Werbung günstig, Realität teurer?",
+      "url": "https://www.vzbv.de/pressemitteilungen/bahnpreise-werbung-guenstig-realitaet-teurer",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Eine Langzeituntersuchung des Verbraucherzentrale Bundesverbands (vzbv) zeigt, dass verschiedenste Einflussfaktoren die Ticketpreise im Fernverkehr bestimmen können. Dabei zeigt sich, dass die Preisgestaltung für Verbraucher:innen mitunter intransparent und schwer nachvollziehbar sein kann.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten",
+      "url": "https://www.vzbv.de/urteile/unfaire-klauseln-den-reisebedingungen-fuer-aida-kreuzfahrten",
+      "datum": "Mon, 07 Sep 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Rostock hat nach einer Verbraucherzentrale-Klage drei Klauseln des Kreuzfahrtveranstalter AIDA Cruises für unwirksam erklärt. Unter anderem darf der Veranstalter Mehrkosten infolge einer Quarantäne nicht auf die Passagiere abwälzen.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Verbraucherzentrale für Kaufanreize für günstige E-Autos",
+      "url": "https://www.vzbv.de/meldungen/verbraucherzentrale-fuer-kaufanreize-fuer-guenstige-e-autos",
+      "datum": "Thu, 20 Aug 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Ein einfacheres öffentliches Laden und eine bessere Ladeinfrastruktur gehören aus Sicht der Mehrheit der Autofahrer:innen zu wichtigen Voraussetzungen für den Umstieg auf ein E-Auto. Das geht aus einer repräsentativen forsa-Befragung im Auftrag des Verbraucherzentrale Bundesverbands (vzbv) hervor.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Artikel behauptet, dass im Spätsommer die Nachfrage nach Flügen sinkt und dadurch die Preise fallen, ohne dafür eine Quelle anzugeben.",
+      "text": "Das empfohlene Buchungsfenster von vier bis acht Wochen ist eine saisonale Preisprognose ohne Beleg durch Marktdaten.",
+      "stelle": "Buchen Sie Ihren Flug vier bis acht Wochen vorher.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
-      "typ": "luecke",
-      "text": "Es wird angegeben, dass Flüge an Dienstagen und Mittwochen günstiger seien und an Freitagen bzw. Sonntagen teurer, ohne Beleg.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+      "typ": "praezision",
+      "text": "Die behauptete Ersparnis gegenüber Bahntickets ist unpräzise, da die Preisgestaltung im Fernverkehr laut vzbv intransparent und schwer nachvollziehbar ist.",
+      "stelle": "Die Ersparnis beim Flug ist oft größer als das Bahnticket.",
+      "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Der Text nennt eine angeblich gängige Faustregel von 20 % Rabatt im Spätsommer (Beispiel 300 € → 240 €) ohne Quellenangabe.",
+      "text": "Die konkrete Gebührenersparnis für den Online-Check-in (20 bis 50 €) ist nicht durch die vorliegenden Marktdaten belegt.",
+      "stelle": "Das spart oft 20 bis 50 € pro Person.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
-      "typ": "luecke",
-      "text": "Die Empfehlung, Flüge vier bis acht Wochen im Voraus zu buchen, weil die Preise dann am niedrigsten seien, wird nicht belegt.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-    },
-    {
-      "typ": "luecke",
-      "text": "Behauptet wird, dass Kombi‑Deals für Flug + Mietwagen typischerweise 5–15 % Einsparungen bringen, ohne Nachweis.",
+      "typ": "praezision",
+      "text": "Die Bewertung des Portals als „sehr gute Hilfe“ ist ein Superlativ ohne messbare Daten oder einen Vergleich der Marktabdeckung.",
+      "stelle": "Die Plattform CHECK24 bietet hier eine sehr gute Hilfe.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     }
   ],
-  "fehler": [
-    "Verbraucherzentrale – Reise: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "d3de9e74dca246d48198b40d035722f42ac0715d466ae188d423d77944bc4445",
-  "text_sha256": "34274949237e6edec222ede6b54ad01ed214f9b7f2d857b7f50c7fc5dc088969",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
+  "fehler": [],
+  "fassung_sha256": "914e0e264a0731f77cc28a99ed19162d0abe909d022c454460e3e0d385fa0444",
+  "text_sha256": "5027496e19ab926ded299c1c1dcd07ea164ee2f3ff9844de407738c8791d9402",
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

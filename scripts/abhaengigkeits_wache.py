@@ -56,6 +56,17 @@
 #  der BESTAND den Fix bereits ausliefert – sonst meldet der Lauf
 #  „veralteter Pin“, nicht bloß „betroffen“.
 #
+#  VIERTE BLINDSTELLE · PYPI-NAMEN (05.12.2026)
+#  --------------------------------------------------------------
+#  `requirements-poppy.txt` schrieb `lxml_html_clean`; zwei neue
+#  Advisories (GHSA-5gvf-7wqf-r4cv und GHSA-vfhw-gfwp-vxfj) waren in
+#  GitHubs Advisory-Datenbank dagegen unter der PEP-503-Schreibweise
+#  `lxml-html-clean` indiziert. Die Abfrage mit dem unveränderten
+#  Unterstrich-Namen lieferte still 0 Treffer. Der Audit kanonisiert
+#  deshalb PyPI-Namen vor Abfrage, Deduplizierung und A9-Abgleich:
+#  Bindestrich, Unterstrich und Punkt sind dieselbe Distributions-ID.
+#  Der Pin auf 0.4.7 und A9 halten beide XSS-Fixes dauerhaft fest.
+#
 #  ZWEI BETRIEBSARTEN, WEIL SIE VERSCHIEDENE FRAGEN BEANTWORTEN
 #  ------------------------------------------------------------
 #    --check   OFFLINE, deterministisch, in Sekunden:
@@ -155,6 +166,20 @@ MAX_ABFRAGEN = 900  # 5000/h authentifiziert; Reserve für Wiederholungen
 # --------------------------------------------------------------------------- #
 #  Datenmodell
 # --------------------------------------------------------------------------- #
+def normalisiere_paketname(oekosystem: str, name: str) -> str:
+    """Kanonisiert Registry-Namen für Abgleich und Advisory-Abfragen.
+
+    PyPI/PEP 503 behandelt Bindestriche, Unterstriche und Punkte äquivalent.
+    GitHub führt einzelne Advisories dennoch unter der normalisierten
+    Bindestrich-Schreibweise, daher muss z. B. `lxml_html_clean` vor der
+    Abfrage zu `lxml-html-clean` werden.
+    """
+    wert = name.strip().lower()
+    if oekosystem.strip().lower() in {"pip", "pypi"}:
+        return re.sub(r"[-_.]+", "-", wert)
+    return wert
+
+
 @dataclass(frozen=True)
 class Anforderung:
     """Eine Version, die ausgeliefert wird – mit Herkunft."""
@@ -168,7 +193,8 @@ class Anforderung:
 
     @property
     def schluessel(self) -> Tuple[str, str, str]:
-        return (self.oekosystem, self.name.lower(), self.version)
+        oekosystem = self.oekosystem.lower()
+        return (oekosystem, normalisiere_paketname(oekosystem, self.name), self.version)
 
 
 @dataclass(frozen=True)
@@ -609,7 +635,8 @@ def pruefe_doppelte(root: Path) -> List[Befund]:
         for anforderung in parse_requirements(pfad.read_text(encoding="utf-8"), _rel(pfad, root)):
             if anforderung.herkunft != "pin":
                 continue
-            vorher = gesehen.get(anforderung.name.lower())
+            paket_key = normalisiere_paketname("pip", anforderung.name)
+            vorher = gesehen.get(paket_key)
             if vorher and vorher.version != anforderung.version:
                 befunde.append(
                     Befund(
@@ -621,7 +648,7 @@ def pruefe_doppelte(root: Path) -> List[Befund]:
                         f"({vorher.version} und {anforderung.version}).",
                     )
                 )
-            gesehen[anforderung.name.lower()] = anforderung
+            gesehen[paket_key] = anforderung
     return befunde
 
 
@@ -985,13 +1012,17 @@ def pruefe_untergrenzen(root: Path) -> List[Befund]:
                             )
                         )
                         continue
-                    mindest_map[(oeko.strip().lower(), paket.strip().lower())] = (ab, hinweis)
+                    oeko_key = oeko.strip().lower()
+                    paket_key = normalisiere_paketname(oeko_key, paket)
+                    mindest_map[(oeko_key, paket_key)] = (ab, hinweis)
 
     if mindest_map:
         for dep in sammle_abhaengigkeiten(root):
             if dep.herkunft == "range" or not dep.version:
                 continue
-            vorgabe = mindest_map.get((dep.oekosystem.lower(), dep.name.lower()))
+            vorgabe = mindest_map.get(
+                (dep.oekosystem.lower(), normalisiere_paketname(dep.oekosystem, dep.name))
+            )
             if vorgabe is None:
                 continue
             ab, ghsa_hinweis = vorgabe
@@ -1103,7 +1134,10 @@ class HttpAdvisoryQuelle(AdvisoryQuelle):
         parameter = urllib.parse.urlencode(
             {
                 "ecosystem": anforderung.oekosystem,
-                "affects": f"{anforderung.name}@{anforderung.version}",
+                "affects": (
+                    f"{normalisiere_paketname(anforderung.oekosystem, anforderung.name)}"
+                    f"@{anforderung.version}"
+                ),
                 "per_page": "100",
             }
         )
@@ -1146,8 +1180,18 @@ class DateiAdvisoryQuelle(AdvisoryQuelle):
         return cls(json.loads(pfad.read_text(encoding="utf-8")))
 
     def suche(self, anforderung: Anforderung) -> List[Dict[str, str]]:
-        schluessel = f"{anforderung.oekosystem}:{anforderung.name.lower()}@{anforderung.version}"
-        return list(self.daten.get(schluessel, []))
+        oekosystem = anforderung.oekosystem.lower()
+        namen = dict.fromkeys(
+            (
+                normalisiere_paketname(oekosystem, anforderung.name),
+                anforderung.name.strip().lower(),
+            )
+        )
+        for name in namen:
+            schluessel = f"{oekosystem}:{name}@{anforderung.version}"
+            if schluessel in self.daten:
+                return list(self.daten[schluessel])
+        return []
 
 
 def _normalisiere(
@@ -1178,11 +1222,13 @@ def _normalisiere(
                 paket = eintrag.get("package")
                 if not isinstance(paket, dict):
                     continue
-                p_name = str(paket.get("name") or "").strip().lower()
+                p_name = str(paket.get("name") or "").strip()
                 p_oeko = str(paket.get("ecosystem") or "").strip().lower()
-                if p_name and p_name != anforderung.name.lower():
-                    continue
                 if p_oeko and p_oeko != anforderung.oekosystem.lower():
+                    continue
+                if p_name and normalisiere_paketname(
+                    p_oeko or anforderung.oekosystem, p_name
+                ) != normalisiere_paketname(anforderung.oekosystem, anforderung.name):
                     continue
                 passend_paket.append(eintrag)
             if passend_paket:

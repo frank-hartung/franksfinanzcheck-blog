@@ -485,7 +485,8 @@ class UrsachenTests(unittest.TestCase):
         f4 = ursachen[0]
         self.assertEqual(f4["anzahl"], 2)
         self.assertEqual(f4["artikel"], ["a", "b"])
-        self.assertEqual(f4["entscheidung"], "human")
+        # Seit 06.12.2026 entscheidet der KI-Autopilot (data/betriebsmodell.yaml).
+        self.assertEqual(f4["entscheidung"], "auto")
         self.assertTrue(f4["quelle"])
 
     def test_ausnahmen_und_werkzeugfehler_sind_keine_ursache(self):

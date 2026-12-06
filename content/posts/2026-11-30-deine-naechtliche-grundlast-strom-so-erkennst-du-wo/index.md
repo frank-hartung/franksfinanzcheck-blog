@@ -58,6 +58,8 @@ faktenfrische_aliases:
 ---
 
 
+
+
 Abends gehen in deiner Wohnung alle Lichter aus. Im Keller läuft der Zähler trotzdem weiter.
 
 Kühlschrank, Router, Pumpen und alte Netzteile ziehen rund um die Uhr Strom. Genau dieser stille Bedarf heißt **Grundlast Strom**. Oft entscheidet er darüber, ob deine nächste Rechnung mit einem Plus oder einer Nachzahlung endet.

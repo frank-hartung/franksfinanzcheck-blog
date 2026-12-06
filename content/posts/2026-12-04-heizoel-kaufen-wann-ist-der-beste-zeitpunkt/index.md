@@ -47,7 +47,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 Im Jahresverlauf gibt es typische Schwankungen, die sich aus Angebot, Nachfrage und saisonalen Lagerbeständen ergeben.  
 Im Herbst steigen die Preise häufig, weil die Nachfrage nach Heizöl für die bevorstehende Heizperiode zunimmt.  
 Im Winter erreichen die Preise dann oft ihren Höhepunkt, weil die Lagerbestände schrumpfen und die Lieferketten stärker belastet werden.  
-Im Frühjahr und Sommer sinken die Preise wieder, weil die Nachfrage zurückgeht und Lagerbestände wieder aufgebaut werden.
+Im Frühjahr und Sommer sinken die Preise wieder, weil die Nachfrage zurückgeht und Lagerbestände **erneut** aufgebaut werden.
 
 | Zeitpunkt im Jahr | Typische Preisentwicklung | Hinweis für den Käufer |
 |-------------------|---------------------------|------------------------|
@@ -98,7 +98,7 @@ Ein geordneter Bestellvorgang spart Zeit und verhindert versteckte Zusatzkosten.
 Wenn du diese Punkte vor dem eigentlichen Kauf erledigst, erkennst du sofort, ob ein Angebot wirklich günstig ist oder versteckte Kosten enthält.  
 Ein häufiger Fehler ist, die Liefergebühr erst beim Anruf zu erfahren – das lässt sich vermeiden, wenn du die Lieferbedingungen bereits im Vorfeld prüfst.
 
-## Häufige Fehler beim Heizölkauf – und wie du sie vermeidest
+## Häufige Fehler beim Heizölkauf und wie du sie vermeidest
 
 | Fehler beim Kauf | Warum er teuer wird | Wie du ihn vermeidest |
 |------------------|---------------------|-----------------------|

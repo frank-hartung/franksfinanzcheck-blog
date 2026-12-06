@@ -1399,8 +1399,10 @@ def _heal_rs5_block(block: str, marker_idx: int) -> tuple[str, int]:
             marker = _RS5_DETERMINISTIC_MARKERS[
                 marker_idx % len(_RS5_DETERMINISTIC_MARKERS)
             ]
-            lines[i] = _kennzeichnung_ans_satzende(ln, marker)
-            return "\n".join(lines), marker_idx + 1
+            neu = _kennzeichnung_ans_satzende(ln, marker)
+            if neu != ln:
+                lines[i] = neu
+                return "\n".join(lines), marker_idx + 1
     return block, marker_idx
 
 
@@ -1440,6 +1442,12 @@ def _satzgrenzen(zeile: str) -> list[int]:
     return grenzen
 
 
+# Eine Rechtsnorm darf niemals durch eine Modellkennzeichnung scheinbar
+# belegt werden. RS5 meldet die ungesicherte Stelle weiter; ein Mensch muss
+# sie prüfen bzw. belegen. Beträge im selben Satz bleiben ebenfalls offen.
+_EU_NORM = re.compile(r"\(\s*(?:EU|EG)\s*\)\s*(?:Nr\.\s*)?\d+\s*/\s*\d+\b", re.I)
+
+
 def _kennzeichnung_ans_satzende(zeile: str, marker: str) -> str:
     """Hängt die Kennzeichnung als Teilsatz an das Satzende des Zahlensatzes."""
     nomen = _KENNZEICHNUNG_NOMEN.get(marker, "Modellwert")
@@ -1449,17 +1457,21 @@ def _kennzeichnung_ans_satzende(zeile: str, marker: str) -> str:
     start = 0
     for ende in grenzen:
         satz = zeile[start:ende + 1]
-        if _reserve_numeric_claim_findings(satz) and "§" not in satz:
+        if (_reserve_numeric_claim_findings(satz) and "§" not in satz
+                and not _EU_NORM.search(satz)):
             rumpf = satz[:-1].rstrip().rstrip(",;:")
             termin = satz[-1]
             rest = zeile[ende + 1:]
-            return f"{rumpf}; {sprachkern._praedikativ(nomen)}{termin}{rest}"
+            return f"{zeile[:start]}{rumpf}; {sprachkern._praedikativ(nomen)}{termin}{rest}"
         start = ende + 1
-    # Kein Satzende gefunden (Absatz ohne Punkt): als eigener Satz anhängen.
+    # Nur ein tatsächlich beanstandeter Rest ohne Satzende erhält einen Zusatz.
+    rest = zeile[start:]
+    if (not rest.strip() or not _reserve_numeric_claim_findings(rest)
+            or "§" in rest or _EU_NORM.search(rest)):
+        return zeile
     rumpf = zeile.rstrip()
-    trenner = "" if rumpf.endswith((".", "!", "?")) else "."
     satz = sprachkern._praedikativ(nomen)
-    return f"{rumpf}{trenner} {satz[0].upper()}{satz[1:]}."
+    return f"{rumpf}. {satz[0].upper()}{satz[1:]}."
 
 
 def fix_rs4_rs5_deterministic(body: str) -> tuple[str, list[str]]:
