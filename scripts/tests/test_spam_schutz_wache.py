@@ -18,6 +18,7 @@ import shutil
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(
     os.path.dirname(os.path.abspath(__file__)))), "scripts"))
@@ -196,10 +197,23 @@ class TestVerdict(SpamWacheTempFall):
             self.bauen(ki_anteil_prozent=55), ssw.DEFAULT_BUDGETS)
         self.assertEqual(urteil, "gelb")
 
+    def test_ki_anteil_allein_bremst_nicht_aber_inhaltsfehler_bleiben_rot(self):
+        # KI-Anteil ist ein beobachtbarer Kontextwert, kein Qualitätsbeweis.
+        # Auch 100 % allein darf die Vollautomatik nicht dauerhaft sperren.
+        urteil, probleme = ssw.kpi_verdict(
+            self.bauen(ki_anteil_prozent=100), ssw.DEFAULT_BUDGETS)
+        self.assertEqual(urteil, "gelb")
+        self.assertTrue(any("nicht allein blockierend" in p for p in probleme))
+
+        # Tatsächlicher Compliance-/Qualitätsbefund bleibt dagegen hart rot.
+        urteil, _ = ssw.kpi_verdict(
+            self.bauen(ki_anteil_prozent=100, offenlegung_fehlt=["artikel"]),
+            ssw.DEFAULT_BUDGETS)
+        self.assertEqual(urteil, "rot")
+
     def test_rot_stufen(self):
         for werte in ({"tempo_max_pro_tag": 4},
                       {"tempo_letzte7_tage": 11},
-                      {"ki_anteil_prozent": 70},
                       {"auto_freigaben_letzte7_tage": 4},
                       {"near_dup_paare": 4},
                       {"thin_live": ["x"]},
@@ -224,6 +238,23 @@ class TestNotbremse(SpamWacheTempFall):
         ssw.notbremse_anwenden("rot")
         aktion = ssw.notbremse_anwenden("gruen")
         self.assertIn("NOTBREMSE GELÖST", aktion)
+        text = open(ssw.ENDREDAKTION_CONFIG, encoding="utf-8").read()
+        self.assertRegex(text, r"(?m)^modus:\s*automatisch")
+        self.assertNotIn(ssw.NOTBREMSE_MARKER, text)
+
+    def test_gelb_loest_eigene_bremse_bei_nicht_blockierendem_hinweis(self):
+        ssw.notbremse_anwenden("rot")
+        aktion = ssw.notbremse_anwenden("gelb")
+        self.assertIn("NOTBREMSE GELÖST", aktion)
+        text = open(ssw.ENDREDAKTION_CONFIG, encoding="utf-8").read()
+        self.assertRegex(text, r"(?m)^modus:\s*automatisch")
+        self.assertNotIn(ssw.NOTBREMSE_MARKER, text)
+
+    def test_normaler_wachenlauf_loest_marker_eigenstaendig(self):
+        ssw.notbremse_anwenden("rot")
+        with mock.patch.object(ssw, "lese_live_posts", return_value=[]), \
+                mock.patch.object(sys, "argv", ["spam_schutz_wache.py"]):
+            self.assertEqual(ssw.main(), 0)
         text = open(ssw.ENDREDAKTION_CONFIG, encoding="utf-8").read()
         self.assertRegex(text, r"(?m)^modus:\s*automatisch")
         self.assertNotIn(ssw.NOTBREMSE_MARKER, text)

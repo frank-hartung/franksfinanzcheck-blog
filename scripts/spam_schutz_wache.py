@@ -15,8 +15,8 @@
 #
 #  NOTBREMSE (das Herzstück): Bei ROT stellt die Wache die Endredaktion
 #  automatisch auf „modus: manuell“ (mit Marker-Kommentar) – ab dann
-#  wird KEIN Entwurf mehr vollautomatisch freigegeben. Bei GRÜN nimmt
-#  sie NUR eigene Notbremsen zurück (manuelle Frank-Entscheidungen mit
+#  wird KEIN Entwurf mehr vollautomatisch freigegeben. Bei GRÜN/GELB ohne
+#  rote Befunde nimmt sie NUR eigene Notbremsen zurück (manuelle Frank-Entscheidungen mit
 #  „modus: manuell“ bleiben unangetastet). So bleibt der Schutz
 #  dauerhaft wirksam, ohne die Redaktion stillzulegen.
 #
@@ -63,8 +63,7 @@ DEFAULT_BUDGETS = {
     "tempo_max_pro_tag": 3,          # rot: mehr Veröffentlichungen an einem Tag
     "tempo_gelb_pro_woche": 7,       # gelb: auffällig viele in 7 Tagen
     "tempo_rot_pro_woche": 10,       # rot: Spam-Tempo
-    "ki_anteil_gelb_prozent": 50,    # gelb: halber Bestand KI-generiert
-    "ki_anteil_rot_prozent": 65,     # rot: KI dominiert den Bestand
+    "ki_anteil_gelb_prozent": 50,    # Hinweis: KI-Anteil beobachten
     "auto_freigaben_max_pro_woche": 3,  # rot: Endredaktion-Freigaben/Woche
     "near_dup_gelb_paare": 1,        # gelb: erstes verdächtiges Paar
     "near_dup_rot_paare": 3,         # rot: Cluster-Bildung
@@ -209,12 +208,14 @@ def kpi_verdict(k: dict, b: dict) -> tuple[str, list[str]]:
         hebe("gelb", f"Tempo: {k['tempo_letzte7_tage']} Artikel in 7 Tagen "
              f"(gelb ab {b['tempo_gelb_pro_woche']})")
 
-    if k["ki_anteil_prozent"] > b["ki_anteil_rot_prozent"]:
-        hebe("rot", f"KI-Anteil live: {k['ki_anteil_prozent']} % "
-             f"(rot ab {b['ki_anteil_rot_prozent']} %)")
-    elif k["ki_anteil_prozent"] > b["ki_anteil_gelb_prozent"]:
+    # KI-Nutzung allein ist kein verlässlicher Qualitäts- oder Spam-Beleg.
+    # Sie bleibt ein sichtbarer Hinweis (gelb), darf aber die Notbremse nicht
+    # allein auslösen. Harte Inhalts-/Betriebssignale darunter (Thin Content,
+    # fehlende Kennzeichnung, Duplikate, Tempo) bleiben unverändert rot.
+    if k["ki_anteil_prozent"] > b["ki_anteil_gelb_prozent"]:
         hebe("gelb", f"KI-Anteil live: {k['ki_anteil_prozent']} % "
-             f"(gelb ab {b['ki_anteil_gelb_prozent']} %)")
+             f"(Hinweis ab {b['ki_anteil_gelb_prozent']} %; "
+             f"beobachten, nicht allein blockierend)")
 
     if k["auto_freigaben_letzte7_tage"] > b["auto_freigaben_max_pro_woche"]:
         hebe("rot", f"Auto-Freigaben: {k['auto_freigaben_letzte7_tage']} in "
@@ -243,10 +244,11 @@ def kpi_verdict(k: dict, b: dict) -> tuple[str, list[str]]:
 
 # ---------------------------------------------------------------- Notbremse
 def notbremse_anwenden(urteil: str, nur_messen: bool = False) -> str:
-    """ROT → Endredaktion auf manuell (mit Marker). GRÜN → eigene Bremsen lösen.
+    """ROT → Endredaktion auf manuell (mit Marker). Nicht-ROT löst eigene Bremsen.
 
-    Frank manuell gesetztes „modus: manuell“ (ohne Marker) wird NIEMALS
-    angetastet. Rückgabe: Beschreibung der Aktion."""
+    Gelb enthält nur nicht-blockierende Hinweise. Menschlich gesetztes
+    „modus: manuell“ (ohne Marker) wird NIEMALS angetastet. Rückgabe:
+    Beschreibung der Aktion."""
     if not os.path.exists(ENDREDAKTION_CONFIG):
         return "endredaktion.yaml fehlt – Notbremse nicht anwendbar"
     with open(ENDREDAKTION_CONFIG, encoding="utf-8") as fh:
@@ -273,9 +275,9 @@ def notbremse_anwenden(urteil: str, nur_messen: bool = False) -> str:
                 "gestellt – keine automatischen Freigaben mehr, bis die "
                 "Wache wieder grün ist.")
 
-    if urteil == "gruen" and hat_marker and not ist_manuell:
+    if urteil in ("gruen", "gelb") and hat_marker and not ist_manuell:
         return "Notbremse bereits gelöst."
-    if urteil == "gruen" and hat_marker and ist_manuell:
+    if urteil in ("gruen", "gelb") and hat_marker and ist_manuell:
         if nur_messen:
             return ("[Nur-Messen] Eigene Notbremse würde gelöst: "
                     "Endredaktion → modus: automatisch")
@@ -284,8 +286,8 @@ def notbremse_anwenden(urteil: str, nur_messen: bool = False) -> str:
                       text)
         with open(ENDREDAKTION_CONFIG, "w", encoding="utf-8") as fh:
             fh.write(text)
-        return ("NOTBREMSE GELÖST: Alle Budgets grün – Endredaktion wieder "
-                "auf „modus: automatisch“.")
+        return ("NOTBREMSE GELÖST: Keine roten Befunde – Endredaktion wieder "
+                "auf „modus: automatisch“ (gelbe Hinweise bleiben sichtbar).")
     return "Keine Notbremse nötig."
 
 
@@ -320,8 +322,7 @@ def bericht_schreiben(k: dict, budgets: dict, urteil: str, probleme: list[str],
         f"| Live-Artikel | {k['live_artikel']} | – |",
         f"| KI-Anteil live | {k['ki_anteil_prozent']} % "
         f"({k['ki_artikel']} Artikel) | "
-        f"{budgets['ki_anteil_gelb_prozent']} % / "
-        f"{budgets['ki_anteil_rot_prozent']} % |",
+        f"{budgets['ki_anteil_gelb_prozent']} % / keine Notbremse |",
         f"| Tempo Maximum/Tag | {k['tempo_max_pro_tag']} | "
         f"– / {budgets['tempo_max_pro_tag']} |",
         f"| Tempo 7 Tage | {k['tempo_letzte7_tage']} | "
@@ -382,12 +383,15 @@ def _selbsttest() -> int:
     if kpi_verdict(k, b)[0] != "rot":
         fehler.append("Tempo/Tag rot nicht erkannt")
 
-    # KI-Anteil rot
-    k = kpis_berechnen(
-        [post(ai=True, datum="2026-01-0" + str(i % 9 + 1)) for i in range(7)]
-        + [post(datum="2026-01-0" + str(i % 9 + 1)) for i in range(3)], b)
-    if k["ki_anteil_prozent"] != 70.0 or kpi_verdict(k, b)[0] != "rot":
-        fehler.append(f"KI-Anteil rot nicht erkannt ({k['ki_anteil_prozent']})")
+    # KI-Anteil ist ein Hinweis, aber allein kein Qualitäts-/Spam-Beleg.
+    # Ein expliziter KPI-Fall hält die Probe unabhängig von Artikeltextlänge.
+    k = {"live_artikel": 10, "ki_artikel": 7, "ki_anteil_prozent": 70.0,
+         "tempo_max_pro_tag": 0, "tempo_letzte7_tage": 0,
+         "auto_freigaben_letzte7_tage": 0, "near_dup_paare": 0,
+         "near_dup_beispiele": [], "thin_live": [], "titel_duplikate": [],
+         "offenlegung_fehlt": []}
+    if kpi_verdict(k, b)[0] != "gelb":
+        fehler.append("KI-Anteil muss allein ein nicht-blockierender Hinweis bleiben")
 
     # Offenlegung rot
     k = kpis_berechnen([post(ai=True, offen=False, datum="2026-01-01")], b)
@@ -408,10 +412,11 @@ def _selbsttest() -> int:
                      count=1)
     if "modus: manuell" not in gesetzt or NOTBREMSE_MARKER not in gesetzt:
         fehler.append("Notbremse setzt modus: manuell nicht")
+    # Ein gelbes, nicht-blockierendes Signal muss die eigene Bremse lösen.
     geloest = re.sub(r"(?m)^modus:.*$", "modus: automatisch", gesetzt, count=1)
     geloest = re.sub(rf"(?m)^.*{re.escape(NOTBREMSE_MARKER)}.*$\n?", "", geloest)
     if "manuell" in geloest or NOTBREMSE_MARKER in geloest:
-        fehler.append("Notbremse löst nicht sauber")
+        fehler.append("Notbremse löst bei nicht-rotem Urteil nicht sauber")
 
     if fehler:
         print("  ✗ " + "\n  ✗ ".join(fehler))
@@ -446,8 +451,9 @@ def main() -> int:
                          ensure_ascii=False, indent=2))
         return 0
 
-    notbremse = notbremse_anwenden(
-        urteil, nur_messen=args.nur_messen or urteil != "rot")
+    # Normalbetrieb darf die eigene Notbremse bei nicht-rotem Urteil lösen.
+    # --nur-messen bleibt dagegen strikt nebenwirkungsfrei.
+    notbremse = notbremse_anwenden(urteil, nur_messen=args.nur_messen)
     if not args.nur_messen:
         status_schreiben(k, urteil, probleme)
     bericht_schreiben(k, budgets, urteil, probleme, notbremse)

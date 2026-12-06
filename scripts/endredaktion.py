@@ -697,6 +697,36 @@ def ki_politur(artikel: dict, funde: list[dict], cfg: dict) -> tuple[bool, str]:
     return False, "kein Anbieter bestand den Sicherheitsvertrag"
 
 
+# ---------------------------------------------------------------- Fachfreigabe (YMYL-SSOT)
+def fachfreigabe_pruefen(artikel: dict) -> tuple[bool, str]:
+    """Erlaubt Automation nur innerhalb der Risikoklasse des Review-Gates.
+
+    Standard-Ratgeber können bei grüner Endredaktion automatisch passieren.
+    Hochrisiko und unbekannte/fehlerhafte Einstufungen bleiben fail-closed und
+    brauchen die bestehende fassungsgebundene Fachfreigabe. Die Klassifikation
+    kommt ausschließlich aus editorial_review_gate (keine zweite Musterliste).
+    """
+    try:
+        import editorial_review_gate
+        result = editorial_review_gate.evaluate_path(artikel["path"])
+    except Exception as exc:  # noqa: BLE001 – fehlende Messung = keine Freigabe
+        return False, ("Redaktions-Gate nicht ausführbar – fail-closed "
+                       f"({type(exc).__name__})")
+
+    risk = result.get("risk", "unbekannt")
+    findings = result.get("findings") or []
+    if risk == "unbekannt":
+        return False, "Risikoklasse unbekannt – fail-closed"
+    if risk == editorial_review_gate.RISK_HIGH and not result.get("approved"):
+        codes = ", ".join(sorted({str(f.get("code", "?")) for f in findings}))
+        return False, ("YMYL-Hochrisiko braucht eine gültige, "
+                       f"fassungsgebundene Fachfreigabe ({codes or 'Siegel fehlt'})")
+    if findings:
+        codes = ", ".join(sorted({str(f.get("code", "?")) for f in findings}))
+        return False, f"Redaktions-Gate meldet Blocker ({codes})"
+    return True, ""
+
+
 # ---------------------------------------------------------------- Freigabe (der EINE Weg)
 def gib_frei(artikel: dict) -> bool:
     """Reiht einen grünen Entwurf in die Re-Queue ein (wie --promote).
@@ -904,10 +934,14 @@ def lauf(cfg: dict, *, nur_pruefen: bool = False,
                 zeile["freigabe_grund"] = (
                     f"Wochenbudget ausgeschöpft ({budget_belegt}/"
                     f"{cfg['auto_freigaben_max_pro_woche']})")
-            elif gib_frei(artikel):
-                zeile["freigabe"] = True
-                freigaben += 1
-                summary["freigaben"] += 1
+            else:
+                fach_ok, fach_grund = fachfreigabe_pruefen(artikel)
+                if not fach_ok:
+                    zeile["freigabe_grund"] = fach_grund
+                elif gib_frei(artikel):
+                    zeile["freigabe"] = True
+                    freigaben += 1
+                    summary["freigaben"] += 1
 
         summary[zustand if zustand in ("gruen", "blockiert") else "optimiert"] \
             += 1
