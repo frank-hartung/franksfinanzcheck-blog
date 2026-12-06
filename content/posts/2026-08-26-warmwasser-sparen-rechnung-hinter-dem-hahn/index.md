@@ -66,7 +66,7 @@ quellen:
     url: "https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/"
     herausgeber: "Bundesverband der Energie- und Wasserwirtschaft"
     datum: "2026-10-28"
-faktencheck: 2026-11-07
+faktencheck: 2026-12-06
 kurzantwort: "Warmwasser entsteht entweder in der Heizungsanlage oder in einem elektrischen Gerät. In beiden Fällen zahlen drei Faktoren: die Temperatur, die Wassermenge und die Verluste auf dem Weg zum Hahn. Weil Warmwasser auf vielen Abrechnungen in einem eigenen Block steht, lässt sich der Anteil meist genau ablesen."
 ---
 
