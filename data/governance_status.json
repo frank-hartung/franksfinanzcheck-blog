@@ -5,13 +5,13 @@
     "info": 2,
     "red": 1
   },
-  "fingerprint": "ce0b542bd2f9",
-  "generated": "2026-11-30T16:59:12+00:00",
+  "fingerprint": "85440ded4f46",
+  "generated": "2026-12-06T23:24:10+00:00",
   "issue_action": "report",
   "last": {
     "action": "report",
     "changed": true,
-    "fingerprint": "ce0b542bd2f9",
+    "fingerprint": "85440ded4f46",
     "verdict": "RED"
   },
   "steps": {
@@ -23,7 +23,7 @@
       "level": "green",
       "message": "in Ordnung",
       "report": "/tmp/automation-report.md",
-      "ts": "2026-11-30T16:59:03+00:00"
+      "ts": "2026-12-06T23:23:59+00:00"
     },
     "build": {
       "actionable": false,
@@ -33,7 +33,7 @@
       "level": "green",
       "message": "Schritt erfolgreich (Report folgt nicht)",
       "report": "",
-      "ts": "2026-11-30T16:59:07+00:00"
+      "ts": "2026-12-06T23:24:04+00:00"
     },
     "click-chain": {
       "actionable": false,
@@ -43,7 +43,7 @@
       "level": "green",
       "message": "in Ordnung",
       "report": "CLICK-CHAIN-REPORT.md",
-      "ts": "2026-11-30T16:59:09+00:00"
+      "ts": "2026-12-06T23:24:08+00:00"
     },
     "clicks": {
       "actionable": false,
@@ -53,7 +53,7 @@
       "level": "info",
       "message": "Datenlage offen (noch kein Export/Import)",
       "report": "CLICK-REPORT.md",
-      "ts": "2026-11-30T16:59:09+00:00"
+      "ts": "2026-12-06T23:24:07+00:00"
     },
     "cwv": {
       "actionable": false,
@@ -63,7 +63,7 @@
       "level": "green",
       "message": "in Ordnung",
       "report": "CWV-REPORT.md",
-      "ts": "2026-11-30T16:59:07+00:00"
+      "ts": "2026-12-06T23:24:05+00:00"
     },
     "decay": {
       "actionable": false,
@@ -73,17 +73,17 @@
       "level": "green",
       "message": "in Ordnung",
       "report": "DECAY-REPORT.md",
-      "ts": "2026-11-30T16:59:07+00:00"
+      "ts": "2026-12-06T23:24:04+00:00"
     },
     "lesbarkeit": {
       "actionable": true,
       "code": "red_finding",
       "exit": 1,
-      "findings": 1,
+      "findings": 4,
       "level": "red",
-      "message": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen/index.md – Flesch 51.5 < Floor 60",
+      "message": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen/index.md – Flesch 51.5 < Floor 60; 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet/index.md – Flesch 56.4 < Floor 60; 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/index.md – Flesch 59.4 < Floor 60; 2026-09-",
       "report": "LESBARKEIT-REPORT.md",
-      "ts": "2026-11-30T16:59:09+00:00"
+      "ts": "2026-12-06T23:24:07+00:00"
     },
     "live-policy": {
       "actionable": false,
@@ -93,7 +93,7 @@
       "level": "green",
       "message": "in Ordnung (2 Hinweis(e))",
       "report": "LIVE-POLICY-REPORT.md",
-      "ts": "2026-11-30T16:59:11+00:00"
+      "ts": "2026-12-06T23:24:08+00:00"
     },
     "pflichtcheck": {
       "actionable": true,
@@ -101,9 +101,9 @@
       "exit": 1,
       "findings": 1,
       "level": "amber",
-      "message": "Prüffrist des dokumentierten Dauerzustands (`Integritäts-Siegel` auf `main`, festgestellt 2026-09-19, zu prüfen bis 2026-12-31) läuft in 31 Tag(en) ab – jetzt nachprüfen: entweder den Pflicht-Check aktivieren (Admin-Schritt, Runbook) oder die Frist mit Begründung verlängern. Beides sind Menschen-Ent",
+      "message": "Prüffrist des dokumentierten Dauerzustands (`Integritäts-Siegel` auf `main`, festgestellt 2026-09-19, zu prüfen bis 2026-12-31) läuft in 25 Tag(en) ab – jetzt nachprüfen: entweder den Pflicht-Check aktivieren (Admin-Schritt, Runbook) oder die Frist mit Begründung verlängern. Beides sind Menschen-Ent",
       "report": "/tmp/pflichtcheck-frist-report.md",
-      "ts": "2026-11-30T16:59:03+00:00"
+      "ts": "2026-12-06T23:23:59+00:00"
     },
     "pinperf": {
       "actionable": false,
@@ -113,7 +113,7 @@
       "level": "info",
       "message": "Datenlage offen (noch kein Export/Import)",
       "report": "PINTEREST-PERF-REPORT.md",
-      "ts": "2026-11-30T16:59:09+00:00"
+      "ts": "2026-12-06T23:24:07+00:00"
     },
     "revenue-funnel": {
       "actionable": false,
@@ -123,7 +123,7 @@
       "level": "green",
       "message": "in Ordnung (2 Hinweis(e))",
       "report": "REVENUE-FUNNEL-REPORT.md",
-      "ts": "2026-11-30T16:59:09+00:00"
+      "ts": "2026-12-06T23:24:07+00:00"
     },
     "scorecard": {
       "actionable": false,
@@ -133,7 +133,7 @@
       "level": "green",
       "message": "in Ordnung",
       "report": "EDITORIAL-SCORECARD.md",
-      "ts": "2026-11-30T16:59:12+00:00"
+      "ts": "2026-12-06T23:24:10+00:00"
     },
     "secrets": {
       "actionable": false,
@@ -143,7 +143,7 @@
       "level": "green",
       "message": "in Ordnung",
       "report": "SECRETS-REPORT.md",
-      "ts": "2026-11-30T16:59:08+00:00"
+      "ts": "2026-12-06T23:24:06+00:00"
     }
   },
   "verdict": "RED",
