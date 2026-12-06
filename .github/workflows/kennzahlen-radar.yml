@@ -90,6 +90,19 @@ jobs:
           gh label create kennzahlen-radar --repo "$GITHUB_REPOSITORY" \
             --color "d4a72c" \
             --description "Kennzahlen-Radar: fällige Prüfungen und Brief-Signale" --force || true
+          # KI-Autopilot (data/betriebsmodell.yaml): keine Aufgaben-Tickets an
+          # Menschen – der Bericht KENNZAHLEN-RADAR.md bleibt im Repo. Exit 1 =
+          # gesperrt; jeder andere Ausgang gilt als Altmodus (Ticket wie bisher).
+          tickets_rc=0
+          python3 scripts/betriebsmodell.py --tickets-erlaubt >/dev/null 2>&1 || tickets_rc=$?
+          if [ "$tickets_rc" = "1" ]; then
+            for offen in $(gh issue list --repo "$GITHUB_REPOSITORY" --state open \
+                             --label kennzahlen-radar --json number --jq '.[].number'); do
+              gh issue close "$offen" --repo "$GITHUB_REPOSITORY" --comment "Geschlossen: Der Blog läuft im KI-Autopilot (data/betriebsmodell.yaml). Der Bericht steht weiter in KENNZAHLEN-RADAR.md – freiwillige Lektüre, kein Handlungsbedarf."
+            done
+            echo "KI-Autopilot aktiv – kein Kennzahlen-Ticket (Bericht: KENNZAHLEN-RADAR.md)."
+            exit 0
+          fi
           ANZAHL=$(python3 -c "import json;print(json.load(open('data/kennzahlen_radar.json'))['count'])" 2>/dev/null || echo 0)
           SCHWELLE=$(python3 -c "import yaml;print((yaml.safe_load(open('data/kennzahlen_register.yaml')).get('meta') or {}).get('melden',{}).get('issue_ab_faellig',1))" 2>/dev/null || echo 1)
           if [ "$ANZAHL" -ge "$SCHWELLE" ]; then

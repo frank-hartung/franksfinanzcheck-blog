@@ -952,8 +952,14 @@ def report_schreiben(ergebnis: dict, ssot: dict, abgelaufene: list[dict],
       "(Governance C19) |")
     z("| 2. Was warnt nur? | Checks mit `wirkung: warnung` – sichtbar, "
       "stoppen nicht |")
-    z("| 3. Wer entscheidet fachlich? | Herausgeber Frank Hartung "
-      "(`eskalation` in der SSOT); die Maschine entscheidet fachlich nie |")
+    if _ki_autopilot_aktiv():
+        z("| 3. Wer entscheidet fachlich? | KI-Autopilot nach festen Regeln "
+          "(`data/betriebsmodell.yaml`, `scripts/f4_autopilot.py`); im Zweifel "
+          "streichen oder zurückhalten. Risikoklasse hoch nur mit menschlichem "
+          "Siegel |")
+    else:
+        z("| 3. Wer entscheidet fachlich? | Herausgeber Frank Hartung "
+          "(`eskalation` in der SSOT); die Maschine entscheidet fachlich nie |")
     z("| 4. Falsche Positivmeldungen? | keine zweite Messregel (Scorecard "
       "nutzt die Publish-Gate-Collectoren), fail-closed bei nicht führbarem "
       "Beweis, befristete Ausnahmen mit Ablaufdatum |")

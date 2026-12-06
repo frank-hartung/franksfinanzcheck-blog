@@ -14,9 +14,17 @@
 | Früher | Jetzt |
 |---|---|
 | Offene Fachbefunde (F4) einzeln prüfen und mit `--entscheiden` abzeichnen | Macht der **KI-Autopilot** jeden Morgen selbst (bis zu 30 Befunde pro Lauf) |
-| Tickets wie „Release-Scorecard rot“ oder „Menschliche Aktion nötig“ lesen | Diese Tickets werden **nicht mehr eröffnet**. Vorhandene schließen sich mit einer Erklärung |
+| Arbeits-Tickets lesen: Release-Scorecard, Fachbefunde, SEO, Meta-Daten, Bestand, Governance, Kennzahlen, Authority-Radar, YMYL-Prüfqueue | Diese Tickets werden **nicht mehr eröffnet**. Vorhandene wurden mit einer Erklärung geschlossen. Die Berichte liegen weiter im Repo |
 | Den Uptime-Alarm alle 30 Minuten ertragen | Cloudflares Bot-Abfrage gilt nicht mehr als Ausfall. Echte Ausfälle meldet er höchstens einmal am Tag |
 | Bei einer überfälligen Versicherungs-Prüfung den ganzen Blog stillstehen lassen | Nur **dieser eine Artikel** geht automatisch offline. Alle anderen bleiben live |
+
+**Was du trotzdem noch siehst:**
+
+- **„🔧 Wartung · … · Vorgang WF-…“**: technische Störmeldungen. Die darfst du
+  ignorieren. Sie sind für Technik bzw. einen KI-Coding-Agenten gedacht und
+  schließen sich von selbst, sobald der betroffene Ablauf wieder fehlerfrei läuft.
+- **„⏰ Frist: …“**: rechtliche Erinnerungen (siehe Abschnitt 4). Nur diese
+  betreffen wirklich dich als Herausgeber.
 
 ## 2. Was die Maschine jeden Tag macht
 
@@ -44,18 +52,28 @@ Er arbeitet nach festen Regeln, nicht nach Gefühl:
 
 ## 4. Was keine Software für dich übernehmen kann
 
-Das sind **keine Aufgaben und keine Tickets**. Es ist nur gut zu wissen:
+Das sind **keine Tagesaufgaben**. Nur die rechtlichen Fristen erscheinen als
+Erinnerung („⏰ Frist: …“), weil sie wirklich dich als Herausgeber betreffen:
 
 - **Du bleibst Herausgeber.** Im Impressum stehst du als Verantwortlicher
   (§ 5 DDG, § 18 Abs. 2 MStV). Diese Verantwortung kann keine KI übernehmen.
   Deshalb geht der Autopilot so vorsichtig vor.
 - **Versicherungs- und Kreditartikel (Risikoklasse „hoch“)** gehen ohne menschliche
   Fachprüfung nicht neu online. Ist ihre Prüfung abgelaufen, nimmt der Autopilot
-  sie automatisch offline. Das betrifft zwei Artikel ab dem **15.12.2026** und zwei
-  weitere ab dem **06.01.2027**. *Willst du sie dauerhaft online halten, ist eine
-  neue Fachprüfung der einzige Weg. Das ist freiwillig.*
+  sie automatisch offline. Nach heutigem Stand betrifft das zwei Artikel ab dem
+  **15.12.2026** und zwei weitere ab dem **06.01.2027**. *Willst du sie dauerhaft
+  online halten, ist eine neue Fachprüfung der einzige Weg. Das ist freiwillig.*
+- **Auch andere Artikel** hält der Autopilot einzeln zurück, wenn sie eine
+  Qualitätsprüfung nicht mehr bestehen. Beispiel: Ein Text mit „Stand 2026“ gilt ab
+  Januar 2027 als veraltet (heute betrifft das einen WLAN-Ratgeber). Die Seite
+  bleibt dabei online, nur dieser Artikel nicht.
 - **Post von Partnerprogrammen** (CHECK24, Tarifcheck) kommt per E-Mail an dich.
-  Links und Kennzeichnung prüfen die Wachen täglich selbst.
+  Links und Kennzeichnung prüfen die Wachen täglich selbst. Die Partnerbedingungen
+  kann nur jemand mit deinem Login lesen (Erinnerung: Ticket „⏰ Frist:
+  Partnerbedingungen …“).
+- **KI-Verordnung:** Die sichtbaren KI-Hinweise setzt die Seite selbst. Erklärungen
+  gegenüber Behörden oder Anbietern kann nur der Herausgeber abgeben (Erinnerung:
+  Ticket „⏰ Frist: KI-VO …“).
 - **Zugänge laufen beim Anbieter ab** (z. B. Pinterest-Token, API-Schlüssel). Bis
   zur Erneuerung arbeitet der Blog einfach ohne diesen Kanal weiter.
 - **Cloudflare-Einstellungen** liegen in deinem Cloudflare-Konto, nicht im Repo.
@@ -94,5 +112,12 @@ vorsichtigeren Modus. Den Autopiloten schaltet nie ein Fehler ein.
 - Gesperrte Live-Artikel: `scripts/hochrisiko_rueckhalt.py` (Deploy-Schritt
   „YMYL-Bestand“).
 - Tickets: `alert_router.route(..., menschen_tickets=False)`, plus die
-  Scorecard-Ticket-Sperre in `release-scorecard.yml`.
+  Ticket-Sperre `python3 scripts/betriebsmodell.py --tickets-erlaubt` (Exit 1 =
+  gesperrt, jeder andere Ausgang = Altmodus) in `release-scorecard.yml`,
+  `faktenfrische.yml`, `seo-weekly.yml` (Schritt `betriebsmodell`),
+  `authority-radar.yml`, `kennzahlen-radar.yml`, `premium-governance.yml` und
+  `redaktionelle-ymyl-pruefung.yml`. Bewusst NICHT gesperrt: technische
+  Störmeldungen (`alert-on-failure.yml`, Uptime, Bot-Watchdog,
+  Produktions-Wache, Auslieferung, Integrität), ablaufende Zugänge und rechtliche
+  Fristen (`fristen-check.yml`).
 - Tests: `scripts/tests/test_ki_autopilot.py`, `test_uptime_monitor.py`.

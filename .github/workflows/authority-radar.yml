@@ -61,6 +61,19 @@ jobs:
           # Ticket wird bei jedem Lauf aktualisiert statt mit einem veralteten Body stehen zu bleiben.
           mapfile -t issues < <(gh issue list --state open --label "$label" --limit 100 --json number --jq 'sort_by(.number) | reverse | .[].number')
           keeper="${issues[0]:-}"
+
+          # KI-Autopilot (data/betriebsmodell.yaml): keine Aufgaben-Tickets an
+          # Menschen – der Bericht AUTHORITY-RADAR.md bleibt im Repo. Exit 1 =
+          # gesperrt; jeder andere Ausgang gilt als Altmodus (Ticket wie bisher).
+          tickets_rc=0
+          python3 scripts/betriebsmodell.py --tickets-erlaubt >/dev/null 2>&1 || tickets_rc=$?
+          if [[ "$tickets_rc" == "1" ]]; then
+            for offen in "${issues[@]}"; do
+              gh issue close "$offen" --comment "Geschlossen: Der Blog läuft im KI-Autopilot (data/betriebsmodell.yaml). Der Radar-Bericht steht weiter in AUTHORITY-RADAR.md – freiwillige Lektüre, kein Handlungsbedarf."
+            done
+            echo "KI-Autopilot aktiv – kein Authority-Ticket (Bericht: AUTHORITY-RADAR.md)."
+            exit 0
+          fi
           for duplicate in "${issues[@]:1}"; do
             gh issue close "$duplicate" --comment "Automatisch geschlossen: Das laufende Authority-Radar wird in #${keeper} konsolidiert."
           done
