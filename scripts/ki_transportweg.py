@@ -96,6 +96,8 @@ RUFER = [
     "scripts/claude_writer.py",
     "scripts/news_writer.py",
     "scripts/faktenfrische.py",
+    # KI-Autopilot für offene Fachbefunde (06.12.2026, Kette `faktenpruefung`).
+    "scripts/f4_autopilot.py",
     "scripts/saisonaler_hero_refresh.py",
     "scripts/alt_text_vorschlaege.py",
     "scripts/antwortwerk.py",

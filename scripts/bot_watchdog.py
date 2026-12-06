@@ -2020,12 +2020,20 @@ def route_issues(args):
         print("⚠️  alert_router.py nicht importierbar – Routing übersprungen.")
         return 0
 
+    # KI-Autopilot (06.12.2026): Menschen-Kanäle eröffnen keine Tickets mehr.
+    # Die Entscheidung steht an EINER Stelle (data/betriebsmodell.yaml).
+    try:
+        import betriebsmodell  # noqa: PLC0415
+        menschen_tickets = betriebsmodell.menschliche_tickets()
+    except Exception:  # noqa: BLE001 – im Zweifel der alte, lautere Weg
+        menschen_tickets = True
     client = ar.GhClient()
     if not client.repo:
         print("⚠️  Kein GITHUB_REPOSITORY – Routing nur als Plan (lokaler Lauf).")
-        report = ar.route(findings, client, dry_run=True)
+        report = ar.route(findings, client, dry_run=True, menschen_tickets=menschen_tickets)
     else:
-        report = ar.route(findings, client, dry_run="--dry-run" in args)
+        report = ar.route(findings, client, dry_run="--dry-run" in args,
+                          menschen_tickets=menschen_tickets)
 
     print(json.dumps(report, ensure_ascii=False, indent=2))
     _write_step_summary(findings, report)
