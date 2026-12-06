@@ -236,3 +236,28 @@ einen Menschen, ein Prüfdatum schließt ihn nie.
   `npm run test:faktenfrische` (inkl. `test_faktenfrische_befund_akte`,
   `test_scorecard_ticket`) · Governance **C46**.
   Vorgang: `RELEASE-SCORECARD-912-FACHBEFUND-SCHLIESSWEG-2026-11-03.md`.
+
+### Betriebsmodell KI-Autopilot (seit 06.12.2026, Auftrag des Herausgebers)
+
+Der Satz „Ein Fachbefund braucht einen Menschen“ gilt nur noch im Altmodus.
+Der Herausgeber hat den Betrieb auf 100 % KI-Automatik umgestellt (D24):
+
+- **Eine Quelle:** `data/betriebsmodell.yaml` (`modus: ki-autopilot` oder
+  `herausgeber-freigabe`), gelesen nur über `scripts/betriebsmodell.py`. Eine
+  kaputte Datei schaltet in den Altmodus, nie in den Autopiloten.
+- **F4:** `scripts/f4_autopilot.py` (Regeln 0–6) entscheidet täglich in
+  `faktenfrische.yml` als „KI-Autopilot“. Korrekturen dürfen nur streichen,
+  abschwächen oder als Beispiel kennzeichnen – nie neue Zahlen, Quellen oder
+  Links. Versiegelte Artikel und Register-Slugs bleiben unberührt. Der
+  menschliche Weg (`--entscheiden` mit Name) bleibt gültig und freiwillig.
+- **Tickets:** Arbeits-Tickets an Menschen sperrt
+  `scripts/betriebsmodell.py --tickets-erlaubt` (Exit 1 = gesperrt, jeder
+  andere Ausgang = Altmodus). Technische Störmeldungen, ablaufende Zugänge und
+  rechtliche Fristen bleiben sichtbar. Wer eine neue Ticket-Wache baut, fragt
+  diese Sperre ab.
+- **Rückhalt statt Stillstand:** Blockiert das Gate einen Live-Artikel
+  (z. B. E09/E10 abgelaufene Hochrisiko-Prüfung, E16 „Stand <Vorjahr>“), hält
+  `scripts/hochrisiko_rueckhalt.py` im Deploy genau diesen Artikel zurück.
+- **Ehrlichkeit:** Jeder Live-Artikel trägt `ai_generated: true` und damit
+  „Mit KI erstellt oder bearbeitet“; keine Seite behauptet eine menschliche
+  Prüfung, die nicht stattfindet. Betreiber-Merkblatt: `docs/KI-AUTOPILOT.md`.
