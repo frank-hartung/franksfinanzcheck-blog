@@ -8,7 +8,7 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**232 offene Live-Befunde auf 58 Artikeln.** Für **105** gibt es frühere Entscheidungen zu diesem Befund;
+**227 offene Live-Befunde auf 57 Artikeln.** Für **100** gibt es frühere Entscheidungen zu diesem Befund;
 die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **127** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
@@ -171,68 +171,6 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 
 - Heute in Zeile 46: 200 € – gekennzeichnet („modellwert“)
 - Heute in Zeile 46: 300 € – gekennzeichnet („modellwert“)
-
-## `2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas`
-
-- Offene Live-Befunde: **5**
-
-| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
-|---|---|---|---|---|
-| `124ff2c3cd3917c274aa` | praezision | 2026-12-05 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Bewerbung des Vergleichsportals mit dem Superlativ 'Die besten Tarife' erfolgt ohne messbare Daten oder Auswahlkr… |
-| `4b611238687bb34809ab` | luecke | 2026-12-05 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Behauptung, dass eine 24‑Monate‑Garantie nur vorteilhaft ist, wenn der Einstiegspreis nicht massiv über dem Marktdurc… |
-| `7bdec96c0329769bebe6` | luecke | 2026-12-05 · 3. Entscheidung | 13 Cent in Zeile 87 ohne Kennzeichnung | Die im Artikel als Fakten genannten Gaspreise für Oktober 2026 (11 bis 13 Cent/kWh) sind nicht durch die Fundstelle b… |
-| `96b77913f7e4f800b6ed` | luecke | 2026-12-05 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Keine Quelle belegt, dass Steuern, Umlagen oder Netzentgelte bei einer Gaspreisgarantie vertraglich ausgenommen werde… |
-| `a56734aa032e0ed9e0c4` | luecke | 2026-12-05 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Der für den Verbraucherschutz zentrale Regulierungsrahmen (Sonderkündigungsrecht, Informationspflichten der Versorger… |
-
-### `124ff2c3cd3917c274aa`
-
-**Befund:** Die Bewerbung des Vergleichsportals mit dem Superlativ 'Die besten Tarife' erfolgt ohne messbare Daten oder Auswahlkriterien in der Recherchegrundlage.
-
-**Frühere Entscheidung (2026-12-05):** Frank Hartung
-
-> F4 als durch redaktionelle Korrektur behoben geprüft: Die beanstandete Formulierung 'Die besten Tarife' wurde entfernt. Der aktuelle CTA lädt neutral zum Tarifvergleich ein; die geprüfte Textfassung enthält keine unbelegte Rangbehauptung. Entscheidung gilt nur für die heute geprüfte Fassung.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `4b611238687bb34809ab`
-
-**Befund:** Behauptung, dass eine 24‑Monate‑Garantie nur vorteilhaft ist, wenn der Einstiegspreis nicht massiv über dem Marktdurchschnitt liegt, fehlt jede Marktdaten‑Quelle.
-
-**Frühere Entscheidung (2026-12-05):** Frank Hartung
-
-> F4 als durch redaktionelle Korrektur behoben geprüft: Die frühere pauschale Bedingung zur 24-Monats-Garantie und zum Marktdurchschnitt steht nicht mehr im Text. Die aktuelle Passage empfiehlt den Vergleich von Preis, Laufzeit und Kündigungsbedingungen ohne Marktpreisbehauptung. Gilt für die geprüfte Textfassung.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `7bdec96c0329769bebe6`
-
-**Befund:** Die im Artikel als Fakten genannten Gaspreise für Oktober 2026 (11 bis 13 Cent/kWh) sind nicht durch die Fundstelle belegt, die lediglich eine allgemeine Themenübersicht darstellt.
-
-**Frühere Entscheidung (2026-12-05):** Frank Hartung
-
-> F4 als durch redaktionelle Korrektur behoben geprüft: Die beanstandeten Marktpreise für Oktober 2026 werden nicht mehr als Tatsachen dargestellt. Die Zahlen im Tarifbeispiel sind ausdrücklich fiktive Modellwerte und als keine Marktpreise gekennzeichnet. Gilt für die geprüfte Textfassung.
-
-- Heute in Zeile 87: 13 Cent – **ohne** Kennzeichnung
-
-### `96b77913f7e4f800b6ed`
-
-**Befund:** Keine Quelle belegt, dass Steuern, Umlagen oder Netzentgelte bei einer Gaspreisgarantie vertraglich ausgenommen werden können.
-
-**Frühere Entscheidung (2026-12-05):** Frank Hartung
-
-> F4 als durch redaktionelle Korrektur behoben geprüft: Die Aussage zu ausgenommenen Preisbestandteilen ist eingeschränkt, der konkrete Vertrag als maßgeblich benannt und die Verbraucherzentrale als Quelle verlinkt. Gilt für die geprüfte Textfassung.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `a56734aa032e0ed9e0c4`
-
-**Befund:** Der für den Verbraucherschutz zentrale Regulierungsrahmen (Sonderkündigungsrecht, Informationspflichten der Versorger) wird in der Fundstelle nicht inhaltlich bestätigt.
-
-**Frühere Entscheidung (2026-12-05):** Frank Hartung
-
-> F4 als durch redaktionelle Korrektur behoben geprüft: Informationspflichten und Sonderkündigungsrecht bei Preisänderungen werden mit der einschlägigen Bundesnetzagentur-Seite belegt; die dort genannte Ausnahme wird ausdrücklich benannt und individuelle Klauseln bleiben prüfungsbedürftig. Gilt für die geprüfte Textfassung.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden`
 
@@ -2894,11 +2832,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1b7c9b9cac0290f71242 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ee260c27a6bfdd60fa04 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 124ff2c3cd3917c274aa --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4b611238687bb34809ab --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7bdec96c0329769bebe6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 96b77913f7e4f800b6ed --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden a56734aa032e0ed9e0c4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1d4095501e717fb30d7b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 77520584b5afd8ebd7f7 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a3be3d50280d4fe0a1d8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"

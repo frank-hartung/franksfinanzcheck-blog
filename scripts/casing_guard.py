@@ -1086,7 +1086,8 @@ def render_list(items) -> str:
     return "[" + ", ".join('"' + str(t).replace('"', '\\"') + '"' for t in items) + "]"
 
 
-def fix_prose_line(raw: str, allowed, hits: Sink, lineno: int, prev_raw: str) -> str:
+def fix_prose_line(raw: str, allowed, hits: Sink, lineno: int, prev_raw: str,
+                   einleitung: str | None = None) -> str:
     s = raw.strip()
     if not s:
         return raw
@@ -1106,6 +1107,16 @@ def fix_prose_line(raw: str, allowed, hits: Sink, lineno: int, prev_raw: str) ->
     allowed = allowed if heading else (allowed - {"C17"})
     continuation = bool(prev_raw.rstrip()) and not prev_raw.strip().endswith(
         (".", "!", "?", ":", "”", '"', ")", "*", "|")) and not heading
+    # Listenpunkt nach einer Einleitung mit Doppelpunkt („Achte dabei auf:“)
+    # setzt den Satz fort – klein oder groß ist Sache des Textes, nicht der
+    # Wache. Realer Fund (8b6529b, 06.12.2026): C7 machte nur aus dem ERSTEN
+    # Punkt „- Den Jahresgesamtpreis …“, die übrigen blieben „- den …“.
+    # Die Wache schreibt nur groß, nie klein – hier hält sie sich heraus.
+    # `einleitung` = letzte nicht-leere Zeile davor: In Markdown steht
+    # zwischen „…auf:“ und dem ersten Punkt meist eine Leerzeile.
+    basis = prev_raw if einleitung is None else einleitung
+    if marker and not heading and basis.strip().endswith(":"):
+        continuation = True
     out = apply_rules(body, allowed, hits, lineno, heading=heading,
                       continuation=continuation)
     return marker + out
@@ -1198,7 +1209,12 @@ def process_file(path: Path):
             out.append(raw)
             continue
         prev = lines[i - 1] if i else ""
-        out.append(fix_prose_line(raw, BODY_RULES, hits, i + 1, prev))
+        j = i - 1
+        while j >= 0 and not lines[j].strip():
+            j -= 1
+        einleitung = lines[j] if j >= 0 else ""
+        out.append(fix_prose_line(raw, BODY_RULES, hits, i + 1, prev,
+                                  einleitung=einleitung))
     return list(hits), "\n".join(out)
 
 
@@ -1788,6 +1804,22 @@ FIX_HEAD_CASES = [
 
 def selftest():
     fehler = []
+    # Listenpunkt nach Doppelpunkt-Einleitung bleibt, wie er ist (8b6529b) –
+    # geprüft über den echten Dateiweg, MIT Leerzeile wie im Artikel.
+    import tempfile
+    for punkt in ("- den Jahresgesamtpreis mit und ohne Bonus,",
+                  "- Den Jahresgesamtpreis mit und ohne Bonus,"):
+        with tempfile.TemporaryDirectory() as tmp:
+            datei = Path(tmp) / "index.md"
+            quelle = ("---\ntitle: \"Test\"\n---\n\nAchte dabei auf:\n\n"
+                      f"{punkt}\n- den Arbeitspreis.\n\nnoch ein Absatz.\n")
+            datei.write_text(quelle, encoding="utf-8")
+            _, neu = process_file(datei)
+        if punkt not in neu.split("\n"):
+            fehler.append(f"Listenpunkt nach Doppelpunkt verbogen: {punkt!r}")
+        # Gegenprobe: Der Absatz nach der Leerzeile bekommt weiter C7.
+        if "Noch ein Absatz." not in neu:
+            fehler.append("C7-Absatzanfang nach Leerzeile verloren")
     for src, want, allowed, cont, is_head in FIX_CASES:
         got = apply_rules(src, allowed, Sink(), heading=is_head, continuation=cont)
         if got != want:
