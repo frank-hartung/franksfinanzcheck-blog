@@ -1,15 +1,8 @@
 # 🎯 AFFILIATE-INTENT-REPORT (affiliate_intent_guard.py)
 
-**Stand:** 2026-12-06 12:48:18 UTC · **Modus:** FIX · **Status:** 🔴 1 harte Intent-Funde offen
+**Stand:** 2026-12-06 23:22:46 UTC · **Modus:** FIX · **Status:** 🟢 Jeder Link liefert das versprochene Angebot
 
 **Geprüfte Artikel:** 164 · **Gateway-Links:** 377 · **Routen im Register:** 20 · **Nie-Paare:** 17 · **Geheilt:** 0
-
-## 🔴 Harte Funde (1) – Veröffentlichung gestoppt
-
-### IW3 – Ehrlicher Zielname (1)
-
-- `content/posts/2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt/index.md`:182 [intext] /go/tagesgeld/ «Jetzt Tagesgeld-Anbieter vergleichen» – Angebot wird falsch benannt: Ziel ist ein Angebot der C24 Bank (CHECK24-Tochter), kein Marktvergleich – der Anker muss das nennen (C24) (🧑 Mensch)
-  - Heilung: Satz/Anker redaktionell umbauen, Vorschlag: „Tagesgeld der C24 Bank“ (Angebot der C24 Bank (CHECK24-Tochter) – kein Vergleich mehrerer Banken.)
 
 ## 🟡 Hinweise – nicht blockierend (ehrliches Cross-Selling, redaktioneller Prüfpunkt)
 
@@ -32,7 +25,7 @@
 - `content/posts/2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss/index.md`:118 [end] /go/allgemein/ «→ Jetzt Fixkosten auf CHECK24 prüfen» – end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung) (ℹ️ Hinweis)
 - `content/posts/2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt/index.md`:42 [top] /go/allgemein/ «Jetzt Fixkosten auf CHECK24 prüfen» – top-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Gastarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung) (ℹ️ Hinweis)
 - `content/posts/2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt/index.md`:83 [mid] /go/allgemein/ «Fixkosten auf CHECK24 prüfen» – mid-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Gastarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung) (ℹ️ Hinweis)
-- `content/posts/2026-12-05-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus/index.md`:56 [top] /go/reisen/ «Reiseangebote vergleichen» – top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung) (ℹ️ Hinweis)
+- `content/posts/2026-12-06-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus/index.md`:63 [top] /go/reisen/ «Reiseangebote vergleichen» – top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung) (ℹ️ Hinweis)
 
 ### IW4 – Nie-Paare (2)
 
