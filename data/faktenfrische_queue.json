@@ -9655,9 +9655,9 @@
       "faellig": false,
       "frist": "2026-12-11",
       "geo": 100,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
     },
     {
       "slug": "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht",
@@ -10003,17 +10003,6 @@
       "status": "unvollstaendig"
     },
     {
-      "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
-      "titel": "Strategisch sparen: So kannst du deine Reisekasse füllen",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-11",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
-    },
-    {
       "slug": "2026-10-19-urlaubskasse-clever-aufbessern",
       "titel": "Urlaubskasse clever aufbessern",
       "grund": "frisch geprüft vor 24 Tagen (Intervall 30 Tage)",
@@ -10172,6 +10161,17 @@
     {
       "slug": "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
       "titel": "Heizperiode vorbereiten im Spätsommer",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-11",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
+      "titel": "Strategisch sparen: So kannst du deine Reisekasse füllen",
       "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-11",
