@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-06T19:50:09.653654+00:00",
-  "head": "917203daf",
+  "signed_at": "2026-12-06T23:19:18.898703+00:00",
+  "head": "b65e73f8a",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
@@ -30,7 +30,7 @@
     "scripts/bake_brand.py": "b02e1332152e67fbc0fbbc772699f7d6379bebc22bd750187a81c3e0a52401eb",
     "scripts/blog_doctor.py": "b468c8138496aecd39c93193e501caa4be2810cf644bc61c55ece81312eef93f",
     "scripts/brand_guard.py": "caad0d0abcf8506158218e4e7b51a97b35aec83aedf0055f9f653e9bc7ca5ba7",
-    "scripts/casing_guard.py": "067e0c7902cdadc48373f116b11165e3d16256e75f3b5b81b23ffbdb8050e778",
+    "scripts/casing_guard.py": "ab6e76d08c9037ef2fdf9474c78e728a9cc20ac5cd874417dc616099512167bc",
     "scripts/check24_links.yaml": "054ec34a1b75703d5120b88094253b980a60136baec10358bae70b8705038946",
     "scripts/check_covers.py": "f2d9eb9e9133740bba0bd6eb6812d54783ba4aad086297c2d2d407adc8be1d0d",
     "scripts/content_audit.py": "45e07881f24005e63decd400fd2974499511fcc7d45ae21c5973e997f55695e3",
@@ -59,39 +59,9 @@
     "static/images/brand/logo-light.svg": "fbcf9f4d3c82eb10a4b600ac027ee61afb7dae4a2cef04fe5a7b71fd100fadd4",
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
-  "files_sha256": "0e4403a4ae72de9ff6fd2a67e5beb9104d9ac9940532c6fb4f3ef06ec71b90c4",
-  "audit_start_sha256": "a0e5363a4f3932beb84b3230b41eb6a005491531ae5f1712d887b458d94c7943",
+  "files_sha256": "03e8faf9a04c79d3a8ae8c4901fd8b146c70e8759a2d593e716cf942173fb879",
+  "audit_start_sha256": "30bcd9f50c739461cf7afe23a6b197f94d9810b3487d9386578e25c45b9ac6e3",
   "audit": [
-    {
-      "date": "2026-11-06",
-      "art": "set-current",
-      "head": "b0e5fac",
-      "geaendert": [
-        "scripts/publikations_vertrag.py"
-      ],
-      "herkunft": [
-        {
-          "pfad": "scripts/publikations_vertrag.py",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "b0e5fac",
-              "datum": "2026-11-06",
-              "betreff": "fix(einzigartigkeit): V4 im Publikations-Vertrag verankern und den Diff messen - #1060 / #1027"
-            },
-            {
-              "sha": "8eaef5c",
-              "datum": "2026-11-06",
-              "betreff": "fix(gate): Merge-Marken-Notbremse repo-weit + Fachbefund-Ledger-Folgeentscheidung + Affiliate-Intent (#1073) (#1095)"
-            }
-          ],
-          "commits_art": "letzte-commits"
-        }
-      ],
-      "files_sha256": "3b1aea292580f43cb74f087b868b08bf1479791d437105a8e8d19e0bd0b09462",
-      "prev_sha256": null
-    },
     {
       "date": "2026-11-13",
       "art": "heal",
@@ -115,7 +85,7 @@
         }
       ],
       "files_sha256": "7e28ca760a4f34867103d962168be51e0b6a9396bd9bfd9f8059ffaa22a63096",
-      "prev_sha256": "a0e5363a4f3932beb84b3230b41eb6a005491531ae5f1712d887b458d94c7943"
+      "prev_sha256": null
     },
     {
       "date": "2026-11-14",
@@ -387,8 +357,33 @@
           "commits_art": "letzte-commits"
         }
       ],
-      "prev_sha256": "6a7b63d962746de759fa2810f3b5d7ef04a84ca97ac3d6e445909b67fe55bd0f",
-      "files_sha256": "0e4403a4ae72de9ff6fd2a67e5beb9104d9ac9940532c6fb4f3ef06ec71b90c4"
+      "files_sha256": "0e4403a4ae72de9ff6fd2a67e5beb9104d9ac9940532c6fb4f3ef06ec71b90c4",
+      "prev_sha256": "6a7b63d962746de759fa2810f3b5d7ef04a84ca97ac3d6e445909b67fe55bd0f"
+    },
+    {
+      "date": "2026-12-06",
+      "art": "set-current",
+      "head": "b65e73f8a",
+      "geaendert": [
+        "scripts/casing_guard.py"
+      ],
+      "herkunft": [
+        {
+          "pfad": "scripts/casing_guard.py",
+          "klasse": "fest",
+          "urteil": "VERSIEGELBAR",
+          "commits": [
+            {
+              "sha": "b65e73f8a",
+              "datum": "2026-12-06",
+              "betreff": "fix(casing): Listenpunkt nach Doppelpunkt nicht mehr großschreiben – 5 entschiedene Befunde gelten wieder"
+            }
+          ],
+          "commits_art": "seit-signatur"
+        }
+      ],
+      "prev_sha256": "01704d265d687594425840a1c02df800ad1d59c834511286d920b3b491fdb2be",
+      "files_sha256": "03e8faf9a04c79d3a8ae8c4901fd8b146c70e8759a2d593e716cf942173fb879"
     }
   ]
 }
