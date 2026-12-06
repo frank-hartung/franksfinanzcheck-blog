@@ -24,8 +24,10 @@ tempo_gelb_pro_woche: 7         # gelb: auffällig viele in 7 Tagen
 tempo_rot_pro_woche: 10         # rot: Spam-Tempo
 
 # KI-Anteil im Live-Bestand (ai_generated: true)
-ki_anteil_gelb_prozent: 50      # gelb: halber Bestand KI
-ki_anteil_rot_prozent: 65       # rot: KI dominiert den Bestand
+# Beobachtungswert statt Notbremse: KI-Nutzung allein belegt weder Qualität
+# noch Spam. Gelb bleibt sichtbar; echte Inhalts-/Tempo-/Compliance-Befunde
+# (z. B. Thin Content oder fehlende Werbekennzeichnung) bleiben rot.
+ki_anteil_gelb_prozent: 50      # gelb: Anteil beobachten; keine automatische Sperre
 
 # Auto-Freigaben der Endredaktion (rollende 7 Tage)
 auto_freigaben_max_pro_woche: 3

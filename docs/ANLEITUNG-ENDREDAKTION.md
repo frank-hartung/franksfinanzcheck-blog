@@ -40,6 +40,14 @@ E11 Description-Länge (🟡, Auto-Fix) ·
 E12 Near-Duplicate zum LIVE-Bestand (🔴 bei SimHash-Abstand ≤ 10,
 🟡 bei 11–14; SSOT: plagiat_guard – ein Klon wird NIE freigegeben).
 
+**Risikobahn vor jeder automatischen Einreihung:** Die Endredaktion fragt
+zusätzlich `editorial_review_gate` ab. Standard-Ratgeber können nach grünen
+Qualitäts- und Compliance-Gates automatisch in die Re-Queue. Hochrisiko-
+(YMYL) braucht weiterhin eine aktuelle, fassungsgebundene Fachfreigabe;
+unbekannte Risikoklassen oder Gate-Fehler bleiben gesperrt. So gibt es keine
+manuelle Routine-Abnahme für sichere Fälle und keine automatisierte
+Selbstfreigabe für Versicherungs-, Kredit- oder andere Hochrisiko-Texte.
+
 ## 3. Sicherheitsvertrag der KI-Politur
 
 Jede Antwort wird **verifiziert, bevor sie den Artikel ersetzt** – bei

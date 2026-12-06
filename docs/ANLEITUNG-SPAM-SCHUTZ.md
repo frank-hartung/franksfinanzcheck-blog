@@ -16,9 +16,9 @@
 Die Wache (`scripts/spam_schutz_wache.py`) misst täglich um **07:41 MESZ**
 die Spam-Risiko-KPIs des LIVE-Bestands gegen kalibrierte Budgets
 (`data/spam_schutz.yaml`); bei **ROT** stellt sie die Endredaktion
-automatisch auf `modus: manuell` (Kill-Switch), bei **GRÜN** gibt sie
-nur **eigene** Notbremsen wieder frei – Frank-Entscheidungen bleiben
-immer unangetastet.
+automatisch auf `modus: manuell` (Kill-Switch), bei **GRÜN oder GELB** gibt
+sie nur **eigene** Notbremsen wieder frei – Frank-Entscheidungen bleiben
+immer unangetastet. Gelb bedeutet hier ein nicht-blockierender Hinweis.
 
 ## 2. Die Kontrollschleife (wie alles zusammenspielt)
 
@@ -48,7 +48,7 @@ Mo/Mi/Fr  cadence_guard         veröffentlicht wie gehabt 2–3 Artikel
 |---|---|---|---|
 | Tempo pro Tag | – | > 3 | Massenveröffentlichung an einem Tag |
 | Tempo pro Woche | > 7 | > 10 | Getunneltes Massen-Tempo |
-| KI-Anteil live | > 50 % | > 65 % | „Massenhaft unoriginärer Content“ |
+| KI-Anteil live | > 50 % | – | Beobachtungshinweis; KI-Anteil allein beweist weder Spam noch Qualität |
 | Auto-Freigaben/Woche | – | > 3 | Endredaktion außer Kontrolle |
 | Near-Dup-Paare (SimHash) | ≥ 1 | > 3 | Duplicate Content / Kannibalisierung |
 | Thin Content live | – | > 0 | Artikel ohne Wert unter dem Längen-Floor |
@@ -78,8 +78,8 @@ modus: manuell  # NOTBREMSE (spam-schutz-wache 2026-10-03 – automatisch
 
 - Ab dann: **keine automatischen Freigaben** mehr – die Endredaktion
   läuft weiter und berichtet, veröffentlicht aber nichts.
-- Bei GRÜN löst die Wache **nur Marker-eigene** Bremsen
-  (`modus: automatisch` wiederhergestellt).
+- Bei GRÜN oder GELB (keine roten Befunde) löst die Wache **nur
+  Marker-eigene** Bremsen (`modus: automatisch` wiederhergestellt).
 - **Franks manuelles** `modus: manuell` (ohne Marker) wird von der
   Wache **niemals** angefasst – auch nicht durch Lösen.
 - Der Workflow committet Statusfile + evtl. Notbremse; Exit-Code 2
@@ -113,8 +113,9 @@ Repo-Root) · Maschinen-Wahrheit: `data/spam_schutz_status.json`.
 1. `SPAM-SCHUTZ-REPORT.md` lesen – welche KPI war ROT?
 2. Beheben (z. B. Near-Dup-Paar überarbeiten, Tempo drosseln,
    Offenlegung nachreichen).
-3. `npm run spam:check` – wird die Wache wieder GRÜN, löst sie ihre
-   Notbremse im selben Lauf automatisch.
+3. `npm run spam:check` – sobald keine roten Befunde mehr offen sind,
+   löst die Wache ihre eigene Notbremse automatisch. Gelbe Hinweise bleiben
+   sichtbar und blockieren nicht.
 4. Nichts weiter tun – die Vollautomatik läuft ab dem nächsten
    Endredaktion-Lauf wieder.
 

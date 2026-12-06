@@ -193,6 +193,15 @@ class TestFreigabe(EndredaktionTempFall):
         self.assertRegex(inhalt, r"(?m)^draft:\s*true$")  # NIE selbst live
         self.assertRegex(inhalt, r"(?m)^endredaktion_status:\s*freigegeben$")
 
+    def test_hochrisiko_ohne_fassungsgebundene_pruefung_bleibt_gesperrt(self):
+        pfad = self.schreibe_post(
+            "2026-10-03-versicherung-hochrisiko",
+            titel="Wohngebäudeversicherung: so prüfst du deinen Schutz")
+        artikel = er.artikel_laden(pfad)
+        ok, grund = er.fachfreigabe_pruefen(artikel)
+        self.assertFalse(ok)
+        self.assertIn("Hochrisiko", grund)
+
     def test_deckel_max_eine_freigabe(self):
         self.schreibe_post("2026-10-03-a-gruen")
         self.schreibe_post("2026-10-04-b-gruen")
