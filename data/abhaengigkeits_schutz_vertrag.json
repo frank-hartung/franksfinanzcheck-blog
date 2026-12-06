@@ -18,13 +18,6 @@
       "grund": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`"
     },
     "npm:minimatch": {
-      "ab": "11.0.7",
-      "ghsa": [
-        "GHSA-cf2h-pxjq-68xw",
-        "GHSA-g3hv-75wg-m249"
-      ],
-      "seit": "2026-12-02",
-      "grund": "Quadratische Compile-Zeit in mergeRows (CVE-2026-140008); vorheriger globparts-Schutz bleibt erhalten."
       "ab": "11.0.8",
       "ghsa": [
         "GHSA-c859-jr93-m5j4",

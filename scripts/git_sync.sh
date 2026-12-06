@@ -1341,17 +1341,11 @@ trigger_notbremse() {
 #  Am 02.12. war `main` deshalb rot: `package.json` mit `"ws": ">=8.23.0"`
 #  UND `"ws": "8.23.1"` (kein gültiges JSON), der Schutz-Vertrag mit
 #  doppeltem `seit` (GÜLTIGES JSON – fällt nur der Schlüsselprüfung auf) und
-#  eine zerrissene Belegkette (Wettlauf, seit 04.12. gesperrt + atomar).
 #  eine zerrissene Belegkette (Wettlauf; lokale Sperre und atomarer Ersatz).
 #
 #  Diese Notbremse steht deshalb HIER – im einzigen Push-Trichter – und
 #  prüft beide Wege:
 #    staged (Vollbedienung): was gerade committet werden soll
-#    push   (--push-only)  : den vollständigen Stand, weil Fremd-Workflows
-#                            selbst committen (`git add -A`) und längst
-#                            gepusht haben können
-#  Fail-closed. Ohne python3 oder ohne Wache: Warnung, kein Block – dieselbe
-#  Grenze wie bei allen anderen Notbremsen (das Gate misst es ohnehin).
 #    push   (--push-only)  : geänderte Dateien aus HEAD gegen origin;
 #                            ohne Remote-Ref alle Dateien aus HEAD
 #  Fail-closed: Ohne python3 oder ohne Wache kein Commit und kein Push.
@@ -1364,8 +1358,6 @@ json_einfassung_notbremse() {
     return 0
   fi
   if ! command -v python3 >/dev/null 2>&1; then
-    echo "::warning::git_sync.sh: python3 fehlt – JSON-Einfassung ungeprüft."
-    return 0
     echo "::error::git_sync.sh: python3 fehlt – JSON-Einfassung ungeprüft, kein Commit/Push."
     return 1
   fi
@@ -1389,10 +1381,6 @@ json_einfassung_notbremse() {
       if git rev-parse --verify -q "origin/$BRANCH" >/dev/null 2>&1; then
         python3 scripts/json_einfassung_wache.py --geaendert "origin/$BRANCH"
       else
-        python3 scripts/json_einfassung_wache.py --check
-      fi
-      ;;
-    *) return 0 ;;
         python3 scripts/json_einfassung_wache.py --head
       fi
       ;;
@@ -1633,7 +1621,6 @@ if [ "$PUSH_ONLY" = "1" ]; then
   konfliktmarker_notbremse push || exit 1  # #1073+: kein Push mit Merge-Markern
   # 04.12.2026: Fremd-Workflows committen selbst (`git add -A`) und können
   # eine Chimäre längst im HEAD tragen – dann ist der Index sauber und die
-  # Staged-Prüfung blind. Hier wird deshalb der vollständige Stand geprüft.
   # Staged-Prüfung blind. Hier wird die zu pushende HEAD-Fassung geprüft.
   json_einfassung_notbremse push || exit 1  # kein Push mit zwei Fassungen
   sync_und_push    || exit 1

@@ -20,8 +20,6 @@ und zwar an drei Stellen desselben Musters:
 Die ersten zwei sind „Chimären": Zeilenweise übereinandergelegte Fassungen
 derselben Datei. Das ist derselbe Mechanismus, den
 `integrity_guard._doppelte_schluessel` seit #1039 beschreibt (damals: das
-Siegel). Die dritte ist ein Wettlauf (`open("a")` ohne Sperre) und wird seit
-04.12. vom Erzeuger verhindert.
 Siegel). Die dritte ist ein Wettlauf (`open("a")` ohne Sperre). Die lokale
 Schreibsperre schützt Prozesse auf demselben Dateisystem; getrennte Runner
 teilen diese Sperre nicht.
@@ -79,11 +77,6 @@ BLOG_DIR = Path(__file__).resolve().parents[1]
 # mit „untracked working tree files would be overwritten" ab (17 Tests von
 # `test_git_sync` wurden so rot, ohne dass ein Befund vorlag). Ein Gate darf
 # den Baum, den es messen soll, nicht verändern.
-sys.dont_write_bytecode = True
-if str(BLOG_DIR / "scripts") not in sys.path:
-    sys.path.insert(0, str(BLOG_DIR / "scripts"))
-
-from integrity_guard import _doppelte_schluessel  # noqa: E402
 if str(BLOG_DIR / "scripts") not in sys.path:
     sys.path.insert(0, str(BLOG_DIR / "scripts"))
 
@@ -145,20 +138,6 @@ def _git(root: Path, *args: str) -> str:
 
 
 def json_dateien(root: Path, *, staged: bool = False,
-                 gegen: str | None = None) -> List[Path]:
-    """Alle zu prüfenden `*.json`/`*.jsonl` – Index, Diff oder Bestand."""
-    if staged:
-        namen = _git(root, "diff", "--cached", "--name-only", "--diff-filter=ACMR").splitlines()
-        basis = [root / n for n in namen]
-    elif gegen:
-        namen = _git(root, "diff", "--name-only", "--diff-filter=ACMR", gegen).splitlines()
-        basis = [root / n for n in namen]
-    else:
-        namen = _git(root, "ls-files").splitlines()
-        basis = [root / n for n in namen]
-    treffer = []
-    for pfad in basis:
-        rel = _rel(pfad, root)
                  gegen: str | None = None, head: bool = False) -> List[Path]:
     """Alle zu prüfenden `*.json`/`*.jsonl` – Index, Diff oder Bestand."""
     if staged:
@@ -182,8 +161,6 @@ def json_dateien(root: Path, *, staged: bool = False,
             continue
         if not (rel.endswith(".json") or rel.endswith(".jsonl")):
             continue
-        if not pfad.is_file():
-            continue  # gelöscht (ACMR filtert, aber Sicherheitsnetz)
         if not (staged or gegen or head) and not pfad.is_file() and not pfad.is_symlink():
             continue
         treffer.append(pfad)
@@ -242,7 +219,6 @@ def pruefe_text(text: str, rel: str) -> List[str]:
                 befunde.append(f"J3 {rel}:{nr}: Leerzeile in einer JSONL-Datei")
                 continue
             try:
-                json.loads(zeile)          # J3: Gültigkeit steht vor der Einfassung
                 obj = json.loads(zeile)    # J3: Gültigkeit steht vor der Einfassung
                 if not isinstance(obj, dict):
                     befunde.append(f"J3 {rel}:{nr}: JSONL-Zeile ist kein Objekt")
@@ -297,7 +273,6 @@ def pruefe_belegkette(root: Path) -> List[str]:
     if not pfad.is_file():
         return []          # eigene Prüfung; fehlende Datei ist kein Chimären-Befund
     try:
-        import abhaengigkeits_selbstheilung as heiler
         heiler = _lade_heiler()
         heiler.pruefe_belegkette(pfad)
     except Exception as exc:  # noqa: BLE001 – KetteKaputt und alles andere
@@ -306,15 +281,6 @@ def pruefe_belegkette(root: Path) -> List[str]:
 
 
 def pruefen(root: Path, *, staged: bool = False,
-            gegen: str | None = None) -> List[str]:
-    befund_funktion: List[str] = []
-    for pfad in json_dateien(root, staged=staged, gegen=gegen):
-        befund_funktion.extend(pruefe_datei(pfad, root))
-    # Belegkette nur prüfen, wenn sie im Prüfumfang liegt oder gar kein Filter
-    # gesetzt ist – sonst meldet jede fremde Änderung denselben Befund.
-    if not staged and not gegen:
-        befund_funktion.extend(pruefe_belegkette(root))
-    elif any(_rel(p, root) == BELEGKETTE for p in json_dateien(root, staged=staged, gegen=gegen)):
             gegen: str | None = None, head: bool = False) -> List[str]:
     befund_funktion: List[str] = []
     dateien = json_dateien(root, staged=staged, gegen=gegen, head=head)
@@ -390,7 +356,6 @@ def _selftest() -> int:
 
         # J4: zerrissene Kette (der Befund vom 02.12.)
         try:
-            import abhaengigkeits_selbstheilung as heiler
             heiler = _lade_heiler()
             leer = heiler.Messbild(0, [], [], [])
             kette = root / BELEGKETTE
@@ -437,10 +402,6 @@ def main(argv: Sequence[str] | None = None) -> int:
     if args.selftest:
         return _selftest()
 
-    root = Path(args.root).resolve()
-    try:
-        befund_funktion = pruefen(root, staged=args.staged, gegen=args.geaendert)
-    except (RuntimeError, OSError) as exc:
     if sum((bool(args.staged), bool(args.geaendert), bool(args.head))) > 1:
         ap.error("--staged, --geaendert und --head schließen sich aus")
     root = Path(args.root).resolve()
@@ -454,8 +415,6 @@ def main(argv: Sequence[str] | None = None) -> int:
         for b in befund_funktion[:60]:
             print(f"::error title=JSON-Einfassung::{b}")
         print(f"\n🛑 {len(befund_funktion)} Befund(e): zwei Fassungen in einer Datei. "
-              "Heilen heißt EINE Fassung wählen (Inhaltlich stärkere gewinnt), "
-              "nicht Kommas nachtragen.")
               "Ursache und Fassungen prüfen; nicht blind Kommas nachtragen.")
         return 1
     print("✅ JSON-Einfassung sauber: keine doppelten Schlüssel, keine halbe Zeile.")

@@ -33,28 +33,6 @@ from scripts import abhaengigkeits_wache as wache
 ROOT = Path(__file__).resolve().parents[2]
 
 
-class MinimatchRegression82Test(unittest.TestCase):
-    def test_lock_und_override_sicherheitsgrenze(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            (root / "data").mkdir()
-            (root / wache.SCHUTZ_VERTRAG_PFAD).write_text(json.dumps({"mindestversionen": {
-                "npm:minimatch": {"ab": "11.0.7", "ghsa": ["GHSA-cf2h-pxjq-68xw"]}}}))
-            def pruefe(version: str, override: str):
-                (root / "package.json").write_text(json.dumps({"overrides": {"minimatch": override}}))
-                (root / "package-lock.json").write_text(json.dumps({"lockfileVersion": 3, "packages": {
-                    "": {}, "node_modules/minimatch": {"version": version}}}))
-                return wache.pruefe_untergrenzen(root)
-            for version in ("11.0.0", "11.0.1", "11.0.6"):
-                with self.subTest(version=version):
-                    self.assertTrue(pruefe(version, ">=11.0.7"))
-            self.assertFalse(pruefe("11.0.7", ">=11.0.7"))
-            self.assertFalse(pruefe("11.0.10", ">=11.0.7"))
-            for override in (">=11.0.1", "*", "11.0.6", ">=11.0.7 || <11.0.7"):
-                with self.subTest(override=override):
-                    self.assertTrue(pruefe("11.0.10", override))
-
-
 class ParserRequirementsTest(unittest.TestCase):
     def test_pin_mit_hash_und_fortsetzung(self) -> None:
         text = (

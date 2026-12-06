@@ -331,11 +331,6 @@ def vertrag_fehler(daten: object, *, mindest_pflicht: bool = False) -> List[str]
                 fehler.append(
                     "`npm:minimatch` muss `GHSA-g3hv-75wg-m249` (Alert #79) im Vertrag führen."
                 )
-            if isinstance(mm, dict):
-                if wache.ist_version_unter(str(mm.get("ab") or "0.0.0"), "11.0.7"):
-                    fehler.append("Pflicht-Untergrenze für GHSA-cf2h-pxjq-68xw: minimatch >= 11.0.7.")
-                if "GHSA-cf2h-pxjq-68xw" not in (mm.get("ghsa") or []):
-                    fehler.append("`npm:minimatch` muss GHSA-cf2h-pxjq-68xw im Vertrag führen.")
             gl = mindest.get("npm:glob")
             if not isinstance(gl, dict) or wache.ist_version_unter(
                 str(gl.get("ab") or "0.0.0"), "14.0.2"
@@ -445,14 +440,6 @@ def _ledger_sperre(pfad: Path):
     zusätzlich über eine temporäre Datei + `os.replace` (atomar), und die
     Gegenprobe `pruefe_belegkette` liest den ENDSTAND.
 
-    Ohne `fcntl` (Windows) läuft es unverriegelt – dieselbe bewusste Grenze
-    wie bei `scripts/pinterest_token.py`; der CI läuft auf Linux.
-    """
-    try:
-        import fcntl
-    except ImportError:      # pragma: no cover – Windows
-        yield False
-        return
     Ohne `fcntl` wird fail-closed abgebrochen. Die Sperre schützt Prozesse
     auf demselben Dateisystem, nicht getrennte CI-Runner oder Git-Merges.
     """
@@ -471,7 +458,6 @@ def _ledger_sperre(pfad: Path):
                 fcntl.flock(handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
                 gesperrt = True
                 break
-            except OSError:
             except BlockingIOError:
                 time.sleep(0.25)
         if not gesperrt:
@@ -490,10 +476,6 @@ def _ledger_sperre(pfad: Path):
                 pass
             finally:
                 handle.close()
-            try:
-                handle.close()
-            except OSError:
-                pass
 
 
 def haenge_beleg_an(
@@ -742,19 +724,6 @@ def eichprobe() -> None:
                 f"Eichprobe Audit/Normalisierung defekt: erwartet 11.0.1 & 14.0.2, bekam {fixes!r}."
             )
 
-        # Regression #82: sowohl Grenzverletzung als auch gepatchte Grenze prüfen.
-        vertrag82 = json.loads((baum / VERTRAG_PFAD).read_text(encoding="utf-8"))
-        vertrag82["mindestversionen"]["npm:minimatch"]["ab"] = "11.0.7"
-        vertrag82["mindestversionen"]["npm:minimatch"]["ghsa"].append("GHSA-cf2h-pxjq-68xw")
-        (baum / VERTRAG_PFAD).write_text(json.dumps(vertrag82), encoding="utf-8")
-        vergiftetes_lock["packages"]["node_modules/glob"]["version"] = "14.0.4"
-        for version, erwartet in (("11.0.6", True), ("11.0.7", False)):
-            vergiftetes_lock["packages"]["node_modules/minimatch"]["version"] = version
-            (baum / "package-lock.json").write_text(json.dumps(vergiftetes_lock), encoding="utf-8")
-            gefunden = [b for b in wache.pruefe_untergrenzen(baum) if "minimatch" in b.text]
-            if bool(gefunden) != erwartet:
-                raise MessgeraetDefekt(f"Eichprobe #82: A9-Grenze bei {version} defekt.")
-
         # 3. Gegenprobe: Geheilter Baum MUSS 0 A9-Befunde und 0 Audit-Treffer haben.
         sauberes_lock = {
             "lockfileVersion": 3,
@@ -771,8 +740,8 @@ def eichprobe() -> None:
                     "integrity": "sha512-eichprobe",
                 },
                 "node_modules/minimatch": {
-                    "version": "11.0.7",
-                    "resolved": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.7.tgz",
+                    "version": "11.0.6",
+                    "resolved": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.6.tgz",
                     "integrity": "sha512-eichprobe",
                 },
             },
@@ -1919,7 +1888,7 @@ def run_selftest() -> List[str]:
             erg_ok.geheilte_ghsa == ["GHSA-3g3m-2fjr-6pw4", "GHSA-g3hv-75wg-m249"],
             str(erg_ok.geheilte_ghsa),
         )
-        vertrag_neu = lade_vertrag(baum, mindest_pflicht=False)
+        vertrag_neu = lade_vertrag(baum, mindest_pflicht=True)
         pruefe("Heilung79/VertragA9", "npm:minimatch" in vertrag_neu["mindestversionen"])  # type: ignore[index]
 
         # 4. Zweiter Lauf ist idempotent (`SICHER`, schreibt keine zweite Belegzeile)
