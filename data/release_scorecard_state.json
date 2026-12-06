@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T21:32:51Z",
+  "generated_at": "2026-12-06T23:19:11Z",
   "modus": "kandidaten",
-  "commit": "51702a2e992e8451a51f3f58b58170556c0ce842",
+  "commit": "fce91acd383fd50bccc502b67d3af8a83143cbf7",
   "kapazitaet": {
     "stichtag": "2026-12-06",
     "basis": "2026-12-06",
@@ -301,7 +301,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -697,7 +697,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1360,7 +1360,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2091,7 +2091,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-11",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": {

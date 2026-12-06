@@ -10,7 +10,7 @@
 |---|---|
 | 1. Was blockiert Veröffentlichung? | jeder Check mit `wirkung: blockiert` in der SSOT – maschinell durchgesetzt (Governance C19) |
 | 2. Was warnt nur? | Checks mit `wirkung: warnung` – sichtbar, stoppen nicht |
-| 3. Wer entscheidet fachlich? | Herausgeber Frank Hartung (`eskalation` in der SSOT); die Maschine entscheidet fachlich nie |
+| 3. Wer entscheidet fachlich? | KI-Autopilot nach festen Regeln (`data/betriebsmodell.yaml`, `scripts/f4_autopilot.py`); im Zweifel streichen oder zurückhalten. Risikoklasse hoch nur mit menschlichem Siegel |
 | 4. Falsche Positivmeldungen? | keine zweite Messregel (Scorecard nutzt die Publish-Gate-Collectoren), fail-closed bei nicht führbarem Beweis, befristete Ausnahmen mit Ablaufdatum |
 | 5. Fachliche Freigabe? | Risikoklasse hoch: Prüfer + Belegkette + Zahlenprotokoll + `--seal`; sonst AUTO-Bahn der Gate-Kette |
 | 6. Nachweis der geprüften Version? | Release-Siegel: SHA-256 je Artikel + Dimensionen + Deploy-Commit in `data/release_scorecard_state.json` (Historie append-only) |
