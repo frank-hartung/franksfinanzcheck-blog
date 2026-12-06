@@ -1,4 +1,4 @@
-# Authority-Radar – 2026-12-05
+# Authority-Radar – 2026-12-06
 
 > Belegt externe Autorität, Distribution und Audience-Kennzahlen. `0` heißt **gemessen und null**. `—` heißt **unbekannt**. Unbekannt bleibt unbekannt.
 
@@ -6,7 +6,7 @@
 
 ## Handlungsqueue
 
-- **P1:** Google-Search-Console-Ledger steht seit 25 Tagen (letzter Tag 2026-11-10, erwartet höchstens 5). Ohne Tageslauf ist jede Reichweitenzahl unbelegt: `.github/workflows/gsc-import.yml` prüfen (Status: ok).
+- **P1:** Google-Search-Console-Ledger steht seit 26 Tagen (letzter Tag 2026-11-10, erwartet höchstens 5). Ohne Tageslauf ist jede Reichweitenzahl unbelegt: `.github/workflows/gsc-import.yml` prüfen (Status: ok).
 - **P2:** GSC-Tageszeilen für 2026-11 unvollständig (10/30 Tage). Fehlende Tage in `data/gsc/tagesdaten.jsonl` prüfen, bevor der Monat als belegt gilt.
 - **P2:** Newsletter (Worker/Resend): Aggregate für 2026-11 fehlen (newsletter_subscribers, newsletter_click_rate), fällig seit 2026-12-05. Export belegen und einlesen: `python3 scripts/authority_engine.py --import-audience <datei> --period 2026-11` (Vorlage: `--template`; Runbook: docs/AUTORITAET-DISTRIBUTION-RUNBOOK.md). Unbekannt bleibt unbekannt – eine 0 gilt nur mit Beleg.
 
@@ -23,7 +23,7 @@
 
 - **Conversion/Provision** (nicht_aktiv): Der Klickzähler ist nicht deployt (data/klickmessung.yaml: aktiv=false) und es liegt keine Provisions-Tabelle vor.
 
-Ledger-Kopf: letzter Tag **2026-11-10** (25 Tage alt, Status veraltet, Import ok). Der laufende Monat 2026-12 wird gezeigt, aber nie eingefordert – er ist noch nicht abgeschlossen.
+Ledger-Kopf: letzter Tag **2026-11-10** (26 Tage alt, Status veraltet, Import ok). Der laufende Monat 2026-12 wird gezeigt, aber nie eingefordert – er ist noch nicht abgeschlossen.
 
 ## Audience-Kennzahlen 2026-11
 
