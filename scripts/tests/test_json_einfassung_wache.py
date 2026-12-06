@@ -133,6 +133,111 @@ class SammelTest(unittest.TestCase):
             _git(root, "add", "data/gut.json")
             self.assertEqual(len(wache.pruefen(root, staged=True)), 1)
 
+    def test_index_bytes_statt_arbeitsbaum_in_beide_richtungen(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._repo(root)
+            p = root / "probe.json"
+            p.write_text('{"a": 1}\n', encoding="utf-8")
+            _git(root, "add", "probe.json")
+            _git(root, "commit", "-m", "base")
+            p.write_text('{"a": 1, "a": 2}\n', encoding="utf-8")
+            _git(root, "add", "probe.json")
+            p.write_text('{"a": 3}\n', encoding="utf-8")
+            self.assertTrue(any("J2" in x for x in wache.pruefen(root, staged=True)))
+            p.write_text('{"a": 4}\n', encoding="utf-8")
+            _git(root, "add", "probe.json")
+            p.write_text('{"a": 1, "a": 2}\n', encoding="utf-8")
+            self.assertEqual(wache.pruefen(root, staged=True), [])
+            p.unlink()  # unstaged Löschung darf Indexprüfung nicht unterdrücken
+            self.assertEqual(wache.pruefen(root, staged=True), [])
+
+    def test_push_prueft_head_und_nicht_den_arbeitsbaum(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._repo(root)
+            p = root / "probe.json"
+            p.write_text('{"ok": 1}\n', encoding="utf-8")
+            _git(root, "add", "probe.json")
+            _git(root, "commit", "-m", "base")
+            p.write_text('{"x": 1, "x": 2}\n', encoding="utf-8")
+            _git(root, "add", "probe.json")
+            _git(root, "commit", "-m", "broken")
+            p.write_text('{"ok": 2}\n', encoding="utf-8")
+            self.assertTrue(any("J2" in x for x in wache.pruefen(root, gegen="HEAD~1")))
+            self.assertTrue(any("J2" in x for x in wache.pruefen(root, head=True)))
+            p.write_text('{"ok": 3}\n', encoding="utf-8")
+            _git(root, "add", "probe.json")
+            _git(root, "commit", "-m", "fixed")
+            p.write_text('{"x": 1, "x": 2}\n', encoding="utf-8")
+            self.assertEqual(wache.pruefen(root, gegen="HEAD~1"), [])
+
+    def test_ledger_aus_index_geprueft(self):
+        import abhaengigkeits_selbstheilung as heiler
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._repo(root)
+            p = root / wache.BELEGKETTE
+            p.parent.mkdir()
+            leer = heiler.Messbild(0, [], [], [])
+            heiler.haenge_beleg_an(p, klasse="GEHEILT", befund_id="a", vorher=leer,
+                nachher=leer, geheilte_ghsa=[], schritte=[], install_skript_pakete=[], gruende=[])
+            _git(root, "add", str(wache.BELEGKETTE))
+            _git(root, "commit", "-m", "base")
+            clean = p.read_text(encoding="utf-8")
+            zeile = json.loads(clean)
+            zeile["seq"] = 2
+            p.write_text(json.dumps(zeile) + "\n", encoding="utf-8")
+            _git(root, "add", str(wache.BELEGKETTE))
+            p.write_text(clean, encoding="utf-8")
+            self.assertTrue(any("J4" in x for x in wache.pruefen(root, staged=True)))
+
+    def test_jsonl_wert_muss_objekt_sein(self):
+        self.assertTrue(any("J3" in x for x in wache.pruefe_text('[1, 2]\n', 'data/x.jsonl')))
+        self.assertEqual(wache.pruefe_text('{"liste": [1, 2]}\n', 'data/x.jsonl'), [])
+
+    def test_sonderzeichen_pfad_und_typwechsel(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._repo(root)
+            p = root / "ä\n sonder\t.json"
+            p.write_text('{"a": 1}\n', encoding="utf-8")
+            _git(root, "add", p.name)
+            _git(root, "commit", "-m", "base")
+            p.write_text('{"a": 1, "a": 2}\n', encoding="utf-8")
+            _git(root, "add", p.name)
+            self.assertTrue(any("J2" in x for x in wache.pruefen(root, staged=True)))
+            p.unlink()
+            p.symlink_to('"kein JSON-Inhalt"')
+            _git(root, "add", p.name)
+            self.assertTrue(any("J0" in x for x in wache.pruefen(root, staged=True)))
+            _git(root, "commit", "-m", "symlink")
+            self.assertTrue(any("J0" in x for x in wache.pruefen(root, gegen="HEAD~1")))
+            self.assertTrue(any("J0" in x for x in wache.pruefen(root, head=True)))
+
+    def test_import_veraendert_bytecode_schalter_nicht(self):
+        import os
+        import sys
+        env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
+        code = ("import sys; sys.dont_write_bytecode=False; "
+                "from scripts import json_einfassung_wache as w; "
+                "assert not sys.dont_write_bytecode; w._lade_heiler(); "
+                "assert not sys.dont_write_bytecode")
+        subprocess.run([sys.executable, "-c", code], cwd=Path(__file__).resolve().parents[2],
+                       env=env, check=True)
+
+    def test_ungueltiges_utf8_ist_werkzeugfehler(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._repo(root)
+            p = root / "probe.json"
+            p.write_text('{}\n', encoding="utf-8")
+            _git(root, "add", p.name)
+            _git(root, "commit", "-m", "base")
+            p.write_bytes(b'\xff')
+            _git(root, "add", p.name)
+            self.assertEqual(wache.main(["--root", str(root), "--staged"]), 2)
+
     def test_geaendert_grenzt_auf_den_diff_ein(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

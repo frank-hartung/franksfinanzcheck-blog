@@ -22,6 +22,9 @@ derselben Datei. Das ist derselbe Mechanismus, den
 `integrity_guard._doppelte_schluessel` seit #1039 beschreibt (damals: das
 Siegel). Die dritte ist ein Wettlauf (`open("a")` ohne Sperre) und wird seit
 04.12. vom Erzeuger verhindert.
+Siegel). Die dritte ist ein Wettlauf (`open("a")` ohne Sperre). Die lokale
+Schreibsperre schützt Prozesse auf demselben Dateisystem; getrennte Runner
+teilen diese Sperre nicht.
 
 DIE LÜCKE, DIE DIESE WACHE SCHLIESST
 ------------------------------------
@@ -58,6 +61,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import importlib
 import os
 import re
 import subprocess
@@ -80,6 +84,25 @@ if str(BLOG_DIR / "scripts") not in sys.path:
     sys.path.insert(0, str(BLOG_DIR / "scripts"))
 
 from integrity_guard import _doppelte_schluessel  # noqa: E402
+if str(BLOG_DIR / "scripts") not in sys.path:
+    sys.path.insert(0, str(BLOG_DIR / "scripts"))
+
+_bytecode_vorher = sys.dont_write_bytecode
+sys.dont_write_bytecode = True
+try:
+    from integrity_guard import _doppelte_schluessel  # noqa: E402
+finally:
+    sys.dont_write_bytecode = _bytecode_vorher
+
+def _lade_heiler():
+    # Auch der späte J4-Import darf keinen Git-Arbeitsbaum verschmutzen.
+    vorher = sys.dont_write_bytecode
+    sys.dont_write_bytecode = True
+    try:
+        return importlib.import_module("abhaengigkeits_selbstheilung")
+    finally:
+        sys.dont_write_bytecode = vorher
+
 
 # Nicht prüfen: erzeugte Ausgabe, Fremdcode, Caches. Bewusst eng – was hier
 # fehlt, wird geprüft (lieber ein Fehlalarm als eine übersehene Chimäre).
@@ -136,12 +159,33 @@ def json_dateien(root: Path, *, staged: bool = False,
     treffer = []
     for pfad in basis:
         rel = _rel(pfad, root)
+                 gegen: str | None = None, head: bool = False) -> List[Path]:
+    """Alle zu prüfenden `*.json`/`*.jsonl` – Index, Diff oder Bestand."""
+    if staged:
+        if _git(root, "diff", "--cached", "--name-only", "--diff-filter=U", "-z"):
+            raise RuntimeError("ungelöste Konflikte im Index")
+        namen = _git(root, "diff", "--cached", "--name-only", "--diff-filter=ACMRT", "-z").split("\0")
+        basis = [root / n for n in namen]
+    elif gegen:
+        namen = _git(root, "diff", "--name-only", "--diff-filter=ACMRT", "-z", gegen, "HEAD").split("\0")
+        basis = [root / n for n in namen]
+    elif head:
+        namen = _git(root, "ls-tree", "-r", "--name-only", "-z", "HEAD").split("\0")
+        basis = [root / n for n in namen]
+    else:
+        namen = _git(root, "ls-files", "-z").split("\0")
+        basis = [root / n for n in namen]
+    treffer = []
+    for pfad in basis:
+        rel = pfad.relative_to(root).as_posix()
         if ist_ausgenommen(rel):
             continue
         if not (rel.endswith(".json") or rel.endswith(".jsonl")):
             continue
         if not pfad.is_file():
             continue  # gelöscht (ACMR filtert, aber Sicherheitsnetz)
+        if not (staged or gegen or head) and not pfad.is_file() and not pfad.is_symlink():
+            continue
         treffer.append(pfad)
     return sorted(treffer)
 
@@ -187,6 +231,11 @@ def pruefe_datei(pfad: Path, root: Path) -> List[str]:
     except (OSError, UnicodeDecodeError) as exc:
         return [f"J0 {rel}: nicht lesbar ({exc})"]
 
+    return pruefe_text(text, rel)
+
+
+def pruefe_text(text: str, rel: str) -> List[str]:
+    befunde: List[str] = []
     if rel.endswith(".jsonl"):
         for nr, zeile in enumerate(text.splitlines(), start=1):
             if not zeile.strip():
@@ -194,6 +243,10 @@ def pruefe_datei(pfad: Path, root: Path) -> List[str]:
                 continue
             try:
                 json.loads(zeile)          # J3: Gültigkeit steht vor der Einfassung
+                obj = json.loads(zeile)    # J3: Gültigkeit steht vor der Einfassung
+                if not isinstance(obj, dict):
+                    befunde.append(f"J3 {rel}:{nr}: JSONL-Zeile ist kein Objekt")
+                    continue
             except json.JSONDecodeError as exc:
                 befunde.append(f"J1 {rel}:{nr}: keine gültige JSON-Zeile ({exc.msg}) – "
                                "typisch für ein abgebrochenes Anhängen")
@@ -245,6 +298,7 @@ def pruefe_belegkette(root: Path) -> List[str]:
         return []          # eigene Prüfung; fehlende Datei ist kein Chimären-Befund
     try:
         import abhaengigkeits_selbstheilung as heiler
+        heiler = _lade_heiler()
         heiler.pruefe_belegkette(pfad)
     except Exception as exc:  # noqa: BLE001 – KetteKaputt und alles andere
         return [f"J4 {BELEGKETTE}: Belegkette nicht geschlossen ({exc})"]
@@ -261,6 +315,43 @@ def pruefen(root: Path, *, staged: bool = False,
     if not staged and not gegen:
         befund_funktion.extend(pruefe_belegkette(root))
     elif any(_rel(p, root) == BELEGKETTE for p in json_dateien(root, staged=staged, gegen=gegen)):
+            gegen: str | None = None, head: bool = False) -> List[str]:
+    befund_funktion: List[str] = []
+    dateien = json_dateien(root, staged=staged, gegen=gegen, head=head)
+    modi = {}
+    if staged:
+        eintraege = _git(root, "ls-files", "--stage", "-z").split("\0")
+        for eintrag in filter(None, eintraege):
+            info, name = eintrag.split("\t", 1)
+            mode, _, stage = info.split()
+            if stage == "0":
+                modi[name] = mode
+    elif gegen or head:
+        eintraege = _git(root, "ls-tree", "-r", "-z", "HEAD").split("\0")
+        for eintrag in filter(None, eintraege):
+            info, name = eintrag.split("\t", 1)
+            modi[name] = info.split()[0]
+    for pfad in dateien:
+        rel = pfad.relative_to(root).as_posix()
+        if staged or gegen or head:
+            if modi.get(rel) not in ("100644", "100755"):
+                befund_funktion.append(f"J0 {rel}: kein regulärer Git-Blob ({modi.get(rel, 'fehlt')})")
+                continue
+            # Index bzw. zu pushendes HEAD, niemals ungestagte Bytes.
+            text = _git(root, "show", f":{rel}" if staged else f"HEAD:{rel}")
+            befund_funktion.extend(pruefe_text(text, rel))
+            if rel == BELEGKETTE:
+                try:
+                    heiler = _lade_heiler()
+                    heiler.pruefe_belegkette_text(text, rel)
+                except Exception as exc:  # noqa: BLE001
+                    befund_funktion.append(f"J4 {rel}: Belegkette nicht geschlossen ({exc})")
+        else:
+            if pfad.is_symlink():
+                befund_funktion.append(f"J0 {rel}: symbolischer Link statt regulärer Datei")
+                continue
+            befund_funktion.extend(pruefe_datei(pfad, root))
+    if not staged and not gegen and not head:
         befund_funktion.extend(pruefe_belegkette(root))
     return befund_funktion
 
@@ -300,6 +391,7 @@ def _selftest() -> int:
         # J4: zerrissene Kette (der Befund vom 02.12.)
         try:
             import abhaengigkeits_selbstheilung as heiler
+            heiler = _lade_heiler()
             leer = heiler.Messbild(0, [], [], [])
             kette = root / BELEGKETTE
             for _ in range(2):
@@ -338,6 +430,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                     help="nur den Index prüfen (Aufruf aus scripts/git_sync.sh)")
     ap.add_argument("--geaendert", default=None, metavar="REF",
                     help="nur Dateien, die sich gegen REF geändert haben")
+    ap.add_argument("--head", action="store_true", help="alle Dateien aus HEAD prüfen")
     ap.add_argument("--selftest", action="store_true")
     args = ap.parse_args(argv)
 
@@ -348,6 +441,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     try:
         befund_funktion = pruefen(root, staged=args.staged, gegen=args.geaendert)
     except (RuntimeError, OSError) as exc:
+    if sum((bool(args.staged), bool(args.geaendert), bool(args.head))) > 1:
+        ap.error("--staged, --geaendert und --head schließen sich aus")
+    root = Path(args.root).resolve()
+    try:
+        befund_funktion = pruefen(root, staged=args.staged, gegen=args.geaendert, head=args.head)
+    except (RuntimeError, OSError, UnicodeError, subprocess.TimeoutExpired) as exc:
         print(f"::error title=JSON-Einfassung::Prüfung nicht möglich: {exc}")
         return 2
 
@@ -357,6 +456,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         print(f"\n🛑 {len(befund_funktion)} Befund(e): zwei Fassungen in einer Datei. "
               "Heilen heißt EINE Fassung wählen (Inhaltlich stärkere gewinnt), "
               "nicht Kommas nachtragen.")
+              "Ursache und Fassungen prüfen; nicht blind Kommas nachtragen.")
         return 1
     print("✅ JSON-Einfassung sauber: keine doppelten Schlüssel, keine halbe Zeile.")
     return 0

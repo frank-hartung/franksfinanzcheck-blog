@@ -359,6 +359,7 @@ class JsonEinfassungTests(GitSyncTestBase):
         """Fremde Workflows committen selbst (`git add -A`) – der Index ist
         dann sauber, nur der HEAD trägt die Chimäre. Die Staged-Prüfung wäre
         blind; deshalb misst der Push-Modus den vollständigen Stand."""
+        blind; deshalb misst der Push-Modus die geänderten HEAD-Dateien."""
         self._commit(self.bot_b, "data/vertrag.json", self.CHIMAERE,
                      "Workflow: Vertrag zusammengelegt")
         vorher = self.origin_log()
@@ -388,6 +389,58 @@ class JsonEinfassungTests(GitSyncTestBase):
 
 
 class RaceUndKonfliktTests(GitSyncTestBase):
+    def test_rebase_erzeugt_chimaere_und_push_wird_gestoppt(self):
+        pfad = "data/vertrag.json"
+        basis = '{\n  "a": 1,\n  "fueller": 0,\n  "b": 2\n}\n'
+        self._commit(self.bot_a, pfad, basis, "base json")
+        subprocess.run(["git", "-C", str(self.bot_a), "push", "-q", "origin", "main"], check=True)
+        subprocess.run(["git", "-C", str(self.bot_b), "pull", "-q", "--ff-only"], check=True)
+        self._commit(self.bot_a, pfad, basis.replace('"a": 1', '"c": 1'), "A: rename")
+        subprocess.run(["git", "-C", str(self.bot_a), "push", "-q", "origin", "main"], check=True)
+        self._commit(self.bot_b, pfad, basis.replace('"b": 2', '"c": 2'), "B: rename")
+        vorher = self.origin_log()
+        res = self.run_sync(["--push-only"])
+        self.assertNotEqual(res.returncode, 0, res.stdout + res.stderr)
+        self.assertIn("J2", res.stdout + res.stderr)
+        self.assertEqual(self.origin_log(), vorher)
+        head = subprocess.run(["git", "-C", str(self.bot_b), "show", "HEAD:" + pfad],
+                              check=True, text=True, capture_output=True).stdout
+        self.assertEqual(head.count('"c"'), 2, "Rebase hat keine Chimäre erzeugt")
+
+    def test_getrennte_runner_mit_gueltigen_ketten_stoppen_bei_konflikt(self):
+        sys.path.insert(0, str(REPO_ROOT / "scripts"))
+        try:
+            import abhaengigkeits_selbstheilung as heiler
+        finally:
+            sys.path.pop(0)
+        pfad = "data/abhaengigkeits_schutz_belege.jsonl"
+        leer = heiler.Messbild(0, [], [], [])
+        for repo, name in ((self.bot_a, "a"), (self.bot_b, "b")):
+            heiler.haenge_beleg_an(repo / pfad, klasse="GEHEILT", befund_id=name,
+                vorher=leer, nachher=leer, geheilte_ghsa=[], schritte=[],
+                install_skript_pakete=[], gruende=[])
+            self.assertEqual(len(heiler.pruefe_belegkette(repo / pfad)), 1)
+            subprocess.run(["git", "-C", str(repo), "add", pfad], check=True)
+            subprocess.run(["git", "-C", str(repo), "commit", "-qm", name], check=True)
+        subprocess.run(["git", "-C", str(self.bot_a), "push", "-q", "origin", "main"], check=True)
+        vorher = self.origin_read(pfad)
+        res = self.run_sync(["--push-only"], env_extra={"PYTHONPATH": str(REPO_ROOT / "scripts")})
+        self.assertNotEqual(res.returncode, 0, res.stdout + res.stderr)
+        self.assertIn("Belegketten-Konflikt", res.stdout + res.stderr)
+        self.assertEqual(self.origin_read(pfad), vorher)
+        self.assertEqual(heiler.pruefe_belegkette(self.bot_b / pfad)[0]["befund_id"], "b")
+
+    def test_hashketten_konflikt_wird_nicht_per_union_geloest(self):
+        pfad = "data/produktions_schutz_belege.jsonl"
+        self._commit(self.bot_a, pfad, '{"seq": 1}\n', "A: Kette")
+        subprocess.run(["git", "-C", str(self.bot_a), "push", "-q", "origin", "main"], check=True)
+        self._commit(self.bot_b, pfad, '{"seq": 2}\n', "B: Kette")
+        vorher = self.origin_log()
+        res = self.run_sync(["--push-only"])
+        self.assertNotEqual(res.returncode, 0, res.stdout + res.stderr)
+        self.assertIn("Belegketten-Konflikt", res.stdout + res.stderr)
+        self.assertEqual(self.origin_log(), vorher)
+
     def test_push_race_heilt_per_autorebase(self):
         # Paralleler Bot A pusht, während B auf altem Stand committet.
         self._commit(self.bot_a, "docs/a.md", "A\n", "A: docs")

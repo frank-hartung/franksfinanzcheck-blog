@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 04.12.2026 17:04 (Europe/Berlin)  
+> Automatisch aktualisiert: 06.12.2026 23:24 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -13,8 +13,6 @@
 ## Kommende Beiträge
 
 ### Mo, 07. Dezember 2026
-- **07:30** ⏳ Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand? — _zahl_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/
 - **11:30** ⏳ Notgroschen: Die Wahrheit über das finanzielle Polster — _mythos_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster/
 ### Mi, 09. Dezember 2026
@@ -29,13 +27,13 @@
 ### Mo, 14. Dezember 2026
 - **07:30** ⏳ DNS-Hack testen: Antwortzeit statt gefühltem Tempo — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt/
-- **11:30** ⏳ Sparen im Herbst: Spartipps für die goldene Jahreszeit — _nutzen_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/
+- **11:30** ⏳ Finanzielle Freiheit: Wie du eine Sparroutine aufbaust — _zahl_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/
 ### Mi, 16. Dezember 2026
 - **07:30** ⏳ DSL-Tarif für dein Zuhause: Das passende Angebot finden — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/
-- **11:30** ⏳ Finanzielle Freiheit: Wie du eine Sparroutine aufbaust — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/
+- **11:30** ⏳ Sparen im Herbst: Spartipps für die goldene Jahreszeit — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/
 ### Fr, 18. Dezember 2026
 - **07:30** ⏳ Heizkosten senken: Raumtemperatur, Lüften, Heizkörper — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/
@@ -44,6 +42,7 @@
 
 ## Zuletzt veröffentlicht
 
+- ✅ 06.12.2026 21:22 · Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand? → https://mastodon.social/@FranksFinanzcheck/117741226897418404
 - ✅ 04.12.2026 17:04 · Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick → https://mastodon.social/@FranksFinanzcheck/117728886999660565
 - ✅ 04.12.2026 07:58 · Tagesgeld vergleichen: Was bleibt nach dem Aktionszins? → https://mastodon.social/@FranksFinanzcheck/117726742125436525
 - ✅ 03.12.2026 10:10 · Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten → https://mastodon.social/@FranksFinanzcheck/117721597964384260
@@ -53,7 +52,6 @@
 - ✅ 28.11.2026 00:33 · Mesh-WLAN nachrüsten: Wann lohnt sich die Investition? → https://mastodon.social/@FranksFinanzcheck/117691019121580551
 - ✅ 27.11.2026 16:16 · Kaffeemaschine: Was kostet eine Tasse wirklich? → https://mastodon.social/@FranksFinanzcheck/117689065463151103
 - ✅ 26.11.2026 02:01 · Secondhand-Kleidung kaufen: So prüfst du Stoff, Nähte → https://mastodon.social/@FranksFinanzcheck/117680040155212119
-- ✅ 25.11.2026 16:45 · Geschenkkarte: Was du beim Kauf und Aufladen wissen musst → https://mastodon.social/@FranksFinanzcheck/117677853811296490
 
 ## Zurückgestellt (Autopilot hat blockiert)
 

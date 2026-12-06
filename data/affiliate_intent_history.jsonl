@@ -102,3 +102,5 @@
 {"date": "2026-12-01", "generated_at": "2026-12-01 22:07:53 UTC", "modus": "FIX", "funde": 15, "geheilt": 0, "exit_code": 0}
 {"date": "2026-12-03", "generated_at": "2026-12-03 03:21:22 UTC", "modus": "FIX", "funde": 15, "geheilt": 0, "exit_code": 0}
 {"date": "2026-12-04", "generated_at": "2026-12-04 04:56:02 UTC", "modus": "FIX", "funde": 15, "geheilt": 0, "exit_code": 0}
+{"date": "2026-12-05", "generated_at": "2026-12-05 12:50:19 UTC", "modus": "FIX", "funde": 21, "geheilt": 0, "exit_code": 1}
+{"date": "2026-12-06", "generated_at": "2026-12-06 12:48:18 UTC", "modus": "FIX", "funde": 21, "geheilt": 0, "exit_code": 1}

@@ -1,5 +1,5 @@
-generated_at: '2026-12-04T04:47:41Z'
-day: '2026-12-04'
+generated_at: '2026-12-06T12:36:53Z'
+day: '2026-12-06'
 mode: deterministic
 teams:
   trending:
@@ -251,57 +251,60 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 7 Gewohnheiten für finanzielle Freiheit
-    pillar: frugalismus
-    signal: niche_hook
-    source: topics:7 Gewohnheiten für finanzielle Freiheit
-    score: 0.55
-    keywords: []
-  - topic: 'Berufsunfähigkeitsversicherung für Schreibtischtäter: Auf diese 3 Klauseln
-      kommt es an'
-    pillar: versicherungen
-    signal: niche_hook
-    source: 'topics:Berufsunfähigkeitsversicherung für Schreibtischtäter: Auf diese
-      3 Klauseln kommt es an'
-    score: 0.55
-    keywords:
-    - BU Versicherung Bürojob
-    - Berufsunfähigkeit abstrakte Verweisung
-    - BU Vergleich Rechner
-    - Sinnvolle Versicherungen Angestellte
-  - topic: Die 50-30-20-Regel einfach erklärt
-    pillar: frugalismus
-    signal: niche_hook
-    source: topics:Die 50-30-20-Regel einfach erklärt
-    score: 0.55
-    keywords: []
-  - topic: Die besten Mietwagen-Anbieter für junge Fahrer
+  - topic: 5 Fehler beim Mietwagen-Buchen und wie du sie vermeidest
     pillar: mietwagen
     signal: niche_hook
-    source: topics:Die besten Mietwagen-Anbieter für junge Fahrer
+    source: topics:5 Fehler beim Mietwagen-Buchen und wie du sie vermeidest
     score: 0.55
     keywords:
-    - Mietwagen-Anbieter
-    - junge Fahrer
-    - Mietwagen-Tarife
-  - topic: Energiekosten senken mit intelligenten Heizsystemen
-    pillar: strom-sparen
+    - Mietwagen
+    - Fehler
+    - vermeiden
+  - topic: 'Carsharing statt eigenem Wagen: So rechnest du nach'
+    pillar: mietwagen
     signal: niche_hook
-    source: topics:Energiekosten senken mit intelligenten Heizsystemen
+    source: 'topics:Carsharing statt eigenem Wagen: So rechnest du nach'
     score: 0.55
     keywords:
-    - Energiekosten
-    - Heizsysteme
-    - Energiesparen
-  - topic: 'Smart Home: Diese Geräte sparen wirklich Strom'
-    pillar: strom-sparen
+    - Carsharing Kosten
+    - Auto teilen
+    - Zweitwagen vermeiden
+  - topic: Kfz-Versicherung vergleichen und sparen
+    pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Smart Home: Diese Geräte sparen wirklich Strom'
+    source: topics:Kfz-Versicherung vergleichen und sparen
     score: 0.55
     keywords:
-    - Smart Home
-    - Energie sparen
-    - Smarte Steckdosen
+    - Kfz Versicherung wechseln
+    - Autoversicherung vergleichen
+    - Sparmethoden Auto
+  - topic: 'Kontowechselservice nutzen: So zieht dein Gehalt automatisch um'
+    pillar: konto-karten
+    signal: niche_hook
+    source: 'topics:Kontowechselservice nutzen: So zieht dein Gehalt automatisch um'
+    score: 0.55
+    keywords:
+    - Kontowechselservice
+    - Gehalt umziehen
+    - Bank wechseln Hilfe
+  - topic: Kreditkarten mit guten Rewards-Programmen
+    pillar: konto-karten
+    signal: niche_hook
+    source: topics:Kreditkarten mit guten Rewards-Programmen
+    score: 0.55
+    keywords:
+    - Kreditkarte
+    - Rewards-Programm
+    - Kartenvergleich
+  - topic: Last-Minute Urlaubsangebote sichern
+    pillar: mietwagen
+    signal: niche_hook
+    source: topics:Last-Minute Urlaubsangebote sichern
+    score: 0.55
+    keywords:
+    - Last Minute Urlaub
+    - Reiseangebote günstig
+    - Sommerurlaub Schnäppchen
 live_web:
   enabled: false
   findings: []

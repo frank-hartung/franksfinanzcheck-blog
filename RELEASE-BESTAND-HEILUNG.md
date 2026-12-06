@@ -1,6 +1,6 @@
 # Release-Bestand – Selbstheilung
 
-**Stand:** 2026-12-04T05:52:30Z · **Status:** nichts-zu-heilen
+**Stand:** 2026-12-06T14:19:48Z · **Status:** nichts-zu-heilen
 
 Die Scorecard misst; dieser Lauf heilt nur die sichere, deterministische Teilmenge.
 Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird vollständig zurückgerollt.
@@ -11,9 +11,7 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 ## Übergabe an Redaktion/Fachwache
 
 - `2026-08-10-dsl-wechselbonus-sichern` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
-- `2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
-- `2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
@@ -44,11 +42,11 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor` (F4-fachbefund, RD1-duplikate, T5-lesbarkeit): menschlicher Prüfstand: F4-fachbefund
 - `2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
-- `2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
+- `2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet` (F4-fachbefund, T5-lesbarkeit): menschlicher Prüfstand: F4-fachbefund
 - `2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
-- `2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
+- `2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig` (F4-fachbefund, T5-lesbarkeit): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund
 - `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen` (F4-fachbefund): menschlicher Prüfstand: F4-fachbefund

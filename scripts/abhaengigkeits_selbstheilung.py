@@ -379,8 +379,15 @@ def pruefe_belegkette(pfad: Path) -> List[Dict[str, object]]:
     if not pfad.exists():
         raise KetteKaputt(f"Belegkette fehlt: {pfad}")
     roh = pfad.read_text(encoding="utf-8")
+    return pruefe_belegkette_text(roh, str(pfad))
+
+
+def pruefe_belegkette_text(roh: str, pfad: str = "<Belegkette>") -> List[Dict[str, object]]:
+    """Prüft auch Index-/Commit-Bytes, ohne eine Datei zu schreiben."""
     if not roh.strip():
         return []
+    if not roh.endswith("\n"):
+        raise KetteKaputt(f"{pfad}: letzte Belegzeile ohne Zeilenende – kein Anhängen")
     eintraege: List[Dict[str, object]] = []
     erwartet_prev = GENESIS
     for idx, zeile in enumerate(roh.splitlines(), start=1):
@@ -441,6 +448,13 @@ def _ledger_sperre(pfad: Path):
     except ImportError:      # pragma: no cover – Windows
         yield False
         return
+    Ohne `fcntl` wird fail-closed abgebrochen. Die Sperre schützt Prozesse
+    auf demselben Dateisystem, nicht getrennte CI-Runner oder Git-Merges.
+    """
+    try:
+        import fcntl
+    except ImportError as exc:      # pragma: no cover – Windows
+        raise NichtBelegbar("Belegkette: Dateisperre nicht verfügbar – kein Schreiben") from exc
     lock = pfad.parent / LEDGER_LOCK
     lock.parent.mkdir(parents=True, exist_ok=True)
     handle = None
@@ -453,6 +467,7 @@ def _ledger_sperre(pfad: Path):
                 gesperrt = True
                 break
             except OSError:
+            except BlockingIOError:
                 time.sleep(0.25)
         if not gesperrt:
             raise NichtBelegbar(
@@ -542,6 +557,8 @@ def _beleg_schreiben(
                                     dir=str(pfad.parent))
     try:
         with os.fdopen(fd, "w", encoding="utf-8") as tmp:
+            if pfad.exists():
+                os.fchmod(tmp.fileno(), pfad.stat().st_mode & 0o777)
             if pfad.exists():
                 tmp.write(pfad.read_text(encoding="utf-8"))
             tmp.write(zeile)
@@ -892,7 +909,8 @@ def _sammle_heilbare_ziele(
             # Niemals downgraden: ein nicht streng aufsteigender Fix ist unbrauchbar.
             offene.append(fund)
             continue
-        schluessel = (fund.oekosystem, fund.name.lower())
+        paketname = wache.normalisiere_paketname(fund.oekosystem, fund.name)
+        schluessel = (fund.oekosystem, paketname)
         bisher = ziele.get(schluessel)
         if bisher is None:
             ziele[schluessel] = (fund.fix, [fund])
@@ -1066,7 +1084,7 @@ def _ersetze_pip_pin_in_text(
             i += 1
             continue
         m_name = wache.RE_REQ_NAME.match(gestutzt)
-        if not m_name or m_name.group("name").lower() != paket_klein:
+        if not m_name or wache.normalisiere_paketname("pip", m_name.group("name")) != paket_klein:
             ausgabe.append(zeile)
             i += 1
             continue
@@ -1175,7 +1193,8 @@ def aktualisiere_vertrag_untergrenzen(
     for fund in geheilte_treffer:
         if not fund.fix or fund.oekosystem not in ("npm", "pip"):
             continue
-        key = f"{fund.oekosystem}:{fund.name.lower()}"
+        paketname = wache.normalisiere_paketname(fund.oekosystem, fund.name)
+        key = f"{fund.oekosystem}:{paketname}"
         gruppiert.setdefault(key, []).append(fund)
 
     geaendert = False

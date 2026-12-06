@@ -517,6 +517,11 @@ auto_resolve_generated_rebase_conflicts() {
           # Bewusst nur diese beiden Root-Pfade, niemals pauschal *.log.
           git rm -f -- "$f" >/dev/null 2>&1 || safe=0
           ;;
+        data/abhaengigkeits_schutz_belege.jsonl|data/produktions_schutz_belege.jsonl)
+          # Hashketten dürfen niemals durch Zeilen-Union geheilt werden.
+          echo "    ↪ Belegketten-Konflikt: kein automatischer Blind-Merge ($f)"
+          safe=0
+          ;;
         data/*.jsonl|data/**/*.jsonl|*.jsonl)
           # JSONL-Historien sind append-only. Nimm beide Seiten, entferne
           # exakte Duplikate und halte die Datei valides zeilenbasiertes JSON.
@@ -914,7 +919,8 @@ rebase_gegen_origin() {
            "Betroffen: ${offene:-unbekannt}. "\
            "Kein Push – Arbeitsstand bleibt lokal sauber. "\
            "Nur echte Content-Konflikte benötigen manuelles Mergen; "\
-           "generierte Report-/JSONL-Konflikte werden automatisch geheilt. "\
+           "geeignete Report-/JSONL-Konflikte werden automatisch geheilt; "\
+           "Belegketten bleiben ein harter Konflikt. "\
            "Bestands-Artikel kann der Aufrufer per "\
            "GIT_SYNC_BESTAND_POLICY=bestand-gewinnt abgeben (WF-A535 #590)."
     elif printf '%s' "$out" | grep -qi 'autostash'; then
@@ -955,6 +961,7 @@ sync_und_push() {
       # refs/heads/$BRANCH ist deterministisch – erzeugt das Ref, falls es
       # (als gelöscht) nicht mehr existiert.
       konfliktmarker_notbremse push || return 1
+      json_einfassung_notbremse push || return 1
       if out=$(git push origin "HEAD:refs/heads/$BRANCH" 2>&1); then
         saeubere_git_diagnose "$out" | sed 's/^/  push: /'
         return 0
@@ -1001,6 +1008,7 @@ sync_und_push() {
           echo "  push: Rettungsanker – Ziel-Ref remote nicht vorhanden,"
           echo "        neu anlegen per vollqualifiziertem Refname (refs/heads/$BRANCH) …"
           konfliktmarker_notbremse push || return 1
+          json_einfassung_notbremse head || return 1
           if out=$(git push origin "HEAD:refs/heads/$BRANCH" 2>&1); then
             printf '%s\n' "$out" | sed 's/^/  push: /'
             echo "  push: Rettungsanker erfolgreich (Ziel-Ref neu angelegt)."
@@ -1033,6 +1041,7 @@ sync_und_push() {
           # Rettungsanker bei detached HEAD + fehlendem Remote-Ref mit
           # Exit 128 – das war genau der #329-Todespfad.
           konfliktmarker_notbremse push || return 1
+          json_einfassung_notbremse push || return 1
           if out=$(git push origin "HEAD:refs/heads/$BRANCH" 2>&1); then
             printf '%s\n' "$out" | sed 's/^/  push: /'
             echo "  push: Rettungsanker erfolgreich (origin war nicht weitergelaufen)."
@@ -1333,6 +1342,7 @@ trigger_notbremse() {
 #  UND `"ws": "8.23.1"` (kein gültiges JSON), der Schutz-Vertrag mit
 #  doppeltem `seit` (GÜLTIGES JSON – fällt nur der Schlüsselprüfung auf) und
 #  eine zerrissene Belegkette (Wettlauf, seit 04.12. gesperrt + atomar).
+#  eine zerrissene Belegkette (Wettlauf; lokale Sperre und atomarer Ersatz).
 #
 #  Diese Notbremse steht deshalb HIER – im einzigen Push-Trichter – und
 #  prüft beide Wege:
@@ -1342,6 +1352,10 @@ trigger_notbremse() {
 #                            gepusht haben können
 #  Fail-closed. Ohne python3 oder ohne Wache: Warnung, kein Block – dieselbe
 #  Grenze wie bei allen anderen Notbremsen (das Gate misst es ohnehin).
+#    push   (--push-only)  : geänderte Dateien aus HEAD gegen origin;
+#                            ohne Remote-Ref alle Dateien aus HEAD
+#  Fail-closed: Ohne python3 oder ohne Wache kein Commit und kein Push.
+#  Nach jedem Rebase vor dem Push erneut prüfen: der Commit kann sich ändern.
 # ========================================================================
 json_einfassung_notbremse() {
   local modus="${1:-staged}"
@@ -1352,6 +1366,8 @@ json_einfassung_notbremse() {
   if ! command -v python3 >/dev/null 2>&1; then
     echo "::warning::git_sync.sh: python3 fehlt – JSON-Einfassung ungeprüft."
     return 0
+    echo "::error::git_sync.sh: python3 fehlt – JSON-Einfassung ungeprüft, kein Commit/Push."
+    return 1
   fi
   if [ ! -f scripts/json_einfassung_wache.py ]; then
     echo "::error::git_sync.sh: json_einfassung_wache.py fehlt – Prüfung nicht möglich."
@@ -1360,6 +1376,9 @@ json_einfassung_notbremse() {
   case "$modus" in
     staged)
       python3 scripts/json_einfassung_wache.py --staged
+      ;;
+    head)
+      python3 scripts/json_einfassung_wache.py --head
       ;;
     push)
       # KEINE GEISELNAHME: gemessen wird nur, was dieser Push mitbringt.
@@ -1374,6 +1393,10 @@ json_einfassung_notbremse() {
       fi
       ;;
     *) return 0 ;;
+        python3 scripts/json_einfassung_wache.py --head
+      fi
+      ;;
+    *) echo "::error::git_sync.sh: unbekannter JSON-Prüfmodus: $modus"; return 1 ;;
   esac
 }
 
@@ -1611,6 +1634,7 @@ if [ "$PUSH_ONLY" = "1" ]; then
   # 04.12.2026: Fremd-Workflows committen selbst (`git add -A`) und können
   # eine Chimäre längst im HEAD tragen – dann ist der Index sauber und die
   # Staged-Prüfung blind. Hier wird deshalb der vollständige Stand geprüft.
+  # Staged-Prüfung blind. Hier wird die zu pushende HEAD-Fassung geprüft.
   json_einfassung_notbremse push || exit 1  # kein Push mit zwei Fassungen
   sync_und_push    || exit 1
   echo "git_sync.sh: Push erfolgreich."

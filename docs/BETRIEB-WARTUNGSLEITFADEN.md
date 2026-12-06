@@ -76,6 +76,23 @@ lesbar über die Check-Runs-API, unabhängig von der Aufbewahrungsfrist.
 | `konfliktmarker_wache.py` | Merge-Marker in **jedem** Dateityp | Push-Notbremse |
 | `json_einfassung_wache.py` | **zwei Fassungen in einer Datei** (Chimäre): doppelte Schlüssel, halbe JSONL-Zeile, zerrissene Belegkette | Push-Notbremse + `integrity-lock` |
 
+### JSON-Einfassung und Belegkette (#1470)
+
+Die Notbremse liest für `--staged` die **Index-Bytes** und für
+`--geaendert origin/<branch>` die zu pushenden **HEAD-Bytes**. Nach jedem
+Rebase wird vor dem Push erneut geprüft. Bei fehlendem Remote-Ref prüft
+`--head` den gesamten HEAD. Fehler oder fehlendes Python blockieren.
+
+Die Ledger-Sperre schützt konkurrierende Prozesse auf **demselben**
+Dateisystem; getrennte Runner/Arbeitsbäume teilen keine `flock`-Sperre.
+Git-Konflikte an Abhängigkeits- und Produktions-Belegketten stoppt der
+Sync-Trichter ausdrücklich; die Kette muss vor einem erneuten Lauf geprüft
+werden. Ein zeilenweises Mergen von JSONL ist kein Nachweis.
+Atomarer Ersatz schützt vor Teilzeilen bei Prozessabbruch, ist aber keine
+Garantie gegen alle Dateisystem-/Stromausfälle. Fehlende Sperrunterstützung
+stoppt das Schreiben. Bei Befund: Bytes und vollständige Kette prüfen, keine
+Belege erfinden und nicht durch Kommaergänzung zwei Fassungen legitimieren.
+
 Lokal prüfen, ohne CI:
 
 ```bash
