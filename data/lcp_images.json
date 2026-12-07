@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedBy": "scripts/lcp_image_optimizer.py",
-  "generatedAt": "2026-12-04T23:09:13+00:00",
+  "generatedAt": "2026-12-07T10:53:36+00:00",
   "strategy": {
     "preloadFormat": "avif",
     "widths": [
@@ -1488,6 +1488,38 @@
     },
     "/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/": {
       "image": "images/covers/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo.jpg",
+      "type": "single",
+      "reason": "Artikel-Cover oberhalb des Falzes",
+      "sizes": "(min-width: 768px) 720px, 100vw",
+      "widths": [
+        360,
+        480,
+        620,
+        720
+      ],
+      "format": "avif",
+      "loading": "eager",
+      "fetchpriority": "high",
+      "decoding": "async"
+    },
+    "/posts/2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats/": {
+      "image": "images/covers/2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats.jpg",
+      "type": "single",
+      "reason": "Artikel-Cover oberhalb des Falzes",
+      "sizes": "(min-width: 768px) 720px, 100vw",
+      "widths": [
+        360,
+        480,
+        620,
+        720
+      ],
+      "format": "avif",
+      "loading": "eager",
+      "fetchpriority": "high",
+      "decoding": "async"
+    },
+    "/posts/2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich/": {
+      "image": "images/covers/2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich.jpg",
       "type": "single",
       "reason": "Artikel-Cover oberhalb des Falzes",
       "sizes": "(min-width: 768px) 720px, 100vw",

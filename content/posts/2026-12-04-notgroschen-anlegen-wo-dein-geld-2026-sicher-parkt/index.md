@@ -36,6 +36,7 @@ cover:
 faktencheck: 2026-12-04
 ---
 
+
 Notgroschen anlegen im Check: Die [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) streikt plötzlich. Der Wagen verliert Öl auf der Auffahrt. Solche Momente kosten Nerven und Geld. Wer dann kein Polster hat, greift oft zum teuren Dispokredit.
 
 Doch viele Haushalte lassen ihr Erspartes einfach auf dem Girokonto liegen. Dort bringt es keine Erträge.
@@ -64,7 +65,7 @@ Zudem zahlen die meisten Banken auf dem Girokonto keine Zinsen. Dein Geld liegt 
 
 Im Rahmen meines 4K-Prüfpfads schauen wir uns zuerst den Schritt „Kosten sehen“ an. Ein ungenutztes Guthaben ohne Zinsen ist eine Form von Opportunitätskosten. Du zahlst zwar keine Gebühr, aber du verlierst mögliche Erträge. 
 
-Ein separater „Parkplatz“ schafft Klarheit. Du siehst genau, wie groß dein [Schutzschild](../../posts/2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle/) ist. Das gibt ein beruhigendes Gefühl bei jedem Blick in die Finanzen. Wenn du deinen **[Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/) anlegen** willst, ist die psychologische Trennung genauso wichtig wie die mathematische Rendite.
+Ein separater „Parkplatz“ schafft Klarheit. Du siehst genau, wie groß dein [Schutzschild](../../posts/2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle/) ist. Das gibt ein beruhigendes Gefühl bei jedem Blick in die Finanzen. Wenn du deinen **Notgroschen anlegen** willst, ist die psychologische Trennung genauso wichtig wie die mathematische Rendite.
 
 ## Welche Kriterien muss ein Notfall-Konto erfüllen?
 
@@ -113,7 +114,7 @@ Lass uns ein Beispiel durchrechnen, um den Effekt zu verdeutlichen. Wir betracht
 **Rechenprobe:**
 15.000 € + 480 € = 15.480 € Gesamtkapital nach einem Jahr in Szenario B.
 
-Der Unterschied von 480 € im Jahr zeigt den Hebel. Ohne Aufwand oder Risiko generiert das Geld einen Mehrwert. Dieser Betrag kann bereits eine kleine Reparatur am Haus oder eine neue [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) finanzieren. So sicherst du dir zusätzliche **Zinsen Notfallgeld**, ohne die Verfügbarkeit einzuschränken.
+Der Unterschied von 480 € im Jahr zeigt den Hebel. Ohne Aufwand oder Risiko generiert das Geld einen Mehrwert. Dieser Betrag kann bereits eine kleine Reparatur am Haus oder eine neue Waschmaschine finanzieren. So sicherst du dir zusätzliche **Zinsen Notfallgeld**, ohne die Verfügbarkeit einzuschränken.
 
 
 

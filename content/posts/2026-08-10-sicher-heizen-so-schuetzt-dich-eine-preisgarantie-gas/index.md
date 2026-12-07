@@ -106,13 +106,13 @@ Achte auf drei wichtige Termine. Sie können sich unterscheiden:
 
 Prüfe im Vertrag, ab wann die Garantie gilt. Startet sie mit dem Abschluss oder erst mit der Lieferung? Der Schutz kann schon laufen, bevor Gas bei dir ankommt.
 
-Notiere die Mindestlaufzeit und die Kündigungsfrist. Schreibe auch auf, wann die Garantie endet.
+Notiere die Mindestlaufzeit und die [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/). Schreibe auch auf, wann die Garantie endet.
 
 Beispiel: Du bist zwölf Monate gebunden. Der Schutz gilt aber nur sechs Monate. Dann endet er vor deiner Vertragsbindung. Was danach gilt, hängt vom Vertrag und den geltenden Regeln ab. Bei einer Preiserhöhung prüfe, ob du früher kündigen darfst.
 
 ## Wann Planungssicherheit sinnvoll sein kann
 
-Eine Preisgarantie passt nicht zu jeder Person. Die Verbraucherzentrale rät, Preis, Vertragslaufzeit und Umfang gemeinsam zu prüfen. Vergleiche Angebote für deine Adresse. Achte dabei auf:
+Eine Preisgarantie passt nicht zu jeder Person. Die Verbraucherzentrale rät, Preis, [Vertragslaufzeit](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/) und Umfang gemeinsam zu prüfen. Vergleiche Angebote für deine Adresse. Achte dabei auf:
 
 - den Jahresgesamtpreis mit und ohne Bonus,
 - den Arbeits- und Grundpreis,

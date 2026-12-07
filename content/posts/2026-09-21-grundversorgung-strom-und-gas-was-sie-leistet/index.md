@@ -60,7 +60,7 @@ faktencheck: 2026-11-23
 kurzantwort: "Wer beim Einzug ohne eigenen Liefervertrag Strom oder Gas verbraucht, kommt in der Regel in die Grundversorgung. Verzögert sich dagegen ein bereits eingeleiteter Anbieterwechsel um wenige Tage, greift typischerweise die Ersatzversorgung. Beide übernimmt der örtliche Grundversorger, aber Preise und Bedingungen können sich unterscheiden."
 ---
 
-Grundversorgung Strom im Check: Du ziehst ein und nutzt Strom oder Gas, obwohl du noch keinen Liefervertrag abgeschlossen hast. Das ist etwas anderes als ein bereits vereinbarter Anbieterwechsel, der sich verzögert. In beiden Fällen kann dich dasselbe Unternehmen beliefern, aber nicht unbedingt zu denselben Preisen und Bedingungen.
+Grundversorgung Strom im Check: Du ziehst ein und nutzt Strom oder Gas, obwohl du noch keinen Liefervertrag abgeschlossen hast. Das ist etwas anderes als ein bereits vereinbarter [Anbieterwechsel](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/), der sich verzögert. In beiden Fällen kann dich dasselbe Unternehmen beliefern, aber nicht unbedingt zu denselben Preisen und Bedingungen.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
