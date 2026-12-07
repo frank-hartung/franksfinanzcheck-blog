@@ -2,14 +2,14 @@
   "target": 6,
   "ready": 0,
   "pool_size": 12,
-  "generated_at": "2026-12-07T19:58:01Z",
+  "generated_at": "2026-12-07T20:13:58Z",
   "candidates": [
     {
       "slug": "2026-12-07-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
       "ready": false,
       "sha256": "7a0501855e0a9cff4d9d1754716b7e95ace13ebfca8d9d9f1e8fd601dc760c63",
       "flesch": 69.8,
-      "measured_at": "2026-12-07T19:54:10Z",
+      "measured_at": "2026-12-07T20:09:45Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
         "🛑 2026-12-07-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
@@ -32,7 +32,7 @@
       "ready": false,
       "sha256": "0e5b81f42036cb9843a29a2b12f689fb5ba9489e12688eeee04a2124ba8c61a2",
       "flesch": 63.8,
-      "measured_at": "2026-12-07T19:54:52Z",
+      "measured_at": "2026-12-07T20:10:31Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
         "🛑 2026-12-07-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
@@ -55,7 +55,7 @@
       "ready": false,
       "sha256": "6426ec6138a8a7422f70cd7023695c8ce94a99556af7e34effe1d253c67c2520",
       "flesch": 63.1,
-      "measured_at": "2026-12-07T19:55:34Z",
+      "measured_at": "2026-12-07T20:11:18Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
         "🛑 2026-12-07-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
@@ -78,7 +78,7 @@
       "ready": false,
       "sha256": "98b637b27ad1505e88b02fe0a00dddb893335cec137baf9cd163fc4de69294e6",
       "flesch": 62.4,
-      "measured_at": "2026-12-07T19:56:15Z",
+      "measured_at": "2026-12-07T20:12:03Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
         "🛑 2026-12-07-heizperiode-beginn-2026-warum-der-gas-check-im-oktober: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
@@ -101,7 +101,7 @@
       "ready": false,
       "sha256": "d477ed6cab6cb7359443414d9ccf0aa9a95c13440ddf58e8c3b0e9a95b2997c6",
       "flesch": 60.8,
-      "measured_at": "2026-12-07T19:56:17Z",
+      "measured_at": "2026-12-07T20:12:05Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine.",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine."
@@ -122,7 +122,7 @@
       "ready": false,
       "sha256": "ecbcf985ea7df9b1a6066532fa01de82da1ef9b2c30de50172f6032351ac5849",
       "flesch": 60.2,
-      "measured_at": "2026-12-07T19:57:04Z",
+      "measured_at": "2026-12-07T20:12:56Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-07-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -146,7 +146,7 @@
       "ready": false,
       "sha256": "657b097c5d4600655ab3bbde8539a1aab682814f4a7b25ec8528aba4fd2cf074",
       "flesch": 60.5,
-      "measured_at": "2026-12-07T19:57:07Z",
+      "measured_at": "2026-12-07T20:12:59Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1211 Wörter / 8997 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1211 Wörter / 8997 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -167,7 +167,7 @@
       "ready": false,
       "sha256": "a9da79c8fd31d5395e875dfb967c0cf64791e9978387e324b68a8c9ac277bb84",
       "flesch": 66.5,
-      "measured_at": "2026-12-07T19:57:51Z",
+      "measured_at": "2026-12-07T20:13:47Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-07-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -191,7 +191,7 @@
       "ready": false,
       "sha256": "68d783a1c54bff739a8eee541cb6ff6faffc26eb7d7a2fad0771424fcd4ddc88",
       "flesch": 61.0,
-      "measured_at": "2026-12-07T19:57:54Z",
+      "measured_at": "2026-12-07T20:13:51Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
       "details": [
         "RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
@@ -213,7 +213,7 @@
       "ready": false,
       "sha256": "65b5486a3cc4286c4e402f1f368cc3e8271bcb714e0665af250be6e31b0ac4bd",
       "flesch": 68.4,
-      "measured_at": "2026-12-07T19:57:57Z",
+      "measured_at": "2026-12-07T20:13:53Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 4 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wer nur alle 3 Monate seinen Zähler scannt, verliert den Bezug zum Alltag.",
       "details": [
         "RS5: 4 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wer nur alle 3 Monate seinen Zähler scannt, verliert den Bezug zum Alltag."
@@ -234,7 +234,7 @@
       "ready": false,
       "sha256": "590b59c983958f2a3c40cb898552d3b4fb89df76bd6ce80af57b75d8b181f278",
       "flesch": 64.8,
-      "measured_at": "2026-12-07T19:57:59Z",
+      "measured_at": "2026-12-07T20:13:56Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 935 Wörter / 6266 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 935 Wörter / 6266 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
@@ -256,7 +256,7 @@
       "ready": false,
       "sha256": "7bb9d65ab79b0defd387b4fe5b4ab366b243f10f2fb1e2ddf6addfc9b885887f",
       "flesch": 63.5,
-      "measured_at": "2026-12-07T19:58:01Z",
+      "measured_at": "2026-12-07T20:13:58Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Für ein Haus bis 150 m² reichen meist zwei Knoten.",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Für ein Haus bis 150 m² reichen meist zwei Knoten.",
@@ -275,26 +275,8 @@
     }
   ],
   "measurement": {
-    "kind": "partial",
-    "run_id": "47899217111",
+    "kind": "full",
+    "run_id": "47905338797",
     "run_attempt": "1"
-  },
-  "recert": {
-    "at": "2026-12-07T19:58:01Z",
-    "renewed": [
-      "2026-12-07-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
-      "2026-12-07-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
-      "2026-12-07-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
-      "2026-12-07-heizperiode-beginn-2026-warum-der-gas-check-im-oktober",
-      "2026-12-07-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-      "2026-12-07-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
-      "2026-12-07-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
-      "2026-12-07-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
-      "2026-12-07-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
-      "2026-12-07-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
-      "2026-12-07-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
-      "2026-12-07-wlan-verbessern-verstaerker-oder-mesh-was-passt"
-    ],
-    "tool": "scripts/reserve_recert.py"
   }
 }
