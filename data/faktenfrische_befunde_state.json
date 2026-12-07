@@ -1,11 +1,11 @@
 {
-  "erzeugt": "2026-12-07T11:12:59Z",
+  "erzeugt": "2026-12-07T11:44:20Z",
   "stichtag": "2026-12-07",
   "offen": 435,
   "seiten": 106,
   "live_seiten": 59,
   "live_befunde": 238,
-  "ueberholt": 319,
+  "ueberholt": 322,
   "ohne_fassung": 5,
   "seite_fehlt": 0,
   "entfallen": 3,
@@ -3641,6 +3641,39 @@
       "nicht_entscheidbar_grund": ""
     },
     {
+      "slug": "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
+      "id": "322d9a4f30f54092a766",
+      "typ": "luecke",
+      "text": "Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve zu ermitteln.",
+      "beleg": "",
+      "alter_tage": 0,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
+      "id": "acba89193b1cc19309b2",
+      "typ": "luecke",
+      "text": "Die pauschale Empfehlung von drei Monaten (Annahme) dient nur als grobe Orientierung.",
+      "beleg": "",
+      "alter_tage": 0,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
+      "id": "e89f7062136b15dde8b1",
+      "typ": "luecke",
+      "text": "Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft durch Inflation.",
+      "beleg": "",
+      "alter_tage": 0,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
       "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
       "id": "05be346e82c80b2a8664",
       "typ": "luecke",
@@ -4878,39 +4911,6 @@
       "typ": "luecke",
       "text": "Seit Ende 2021 darf die Mitnahme der Rufnummer zu einem anderen Anbieter für dich nichts mehr kosten.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 0,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
-      "id": "322d9a4f30f54092a766",
-      "typ": "luecke",
-      "text": "Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve zu ermitteln.",
-      "beleg": "",
-      "alter_tage": 0,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
-      "id": "acba89193b1cc19309b2",
-      "typ": "luecke",
-      "text": "Die pauschale Empfehlung von drei Monaten (Annahme) dient nur als grobe Orientierung.",
-      "beleg": "",
-      "alter_tage": 0,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
-      "id": "e89f7062136b15dde8b1",
-      "typ": "luecke",
-      "text": "Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft durch Inflation.",
-      "beleg": "",
       "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
