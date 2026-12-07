@@ -38,6 +38,8 @@ faktencheck: 2026-12-07
 
 Stell dir vor, du schaust auf deine Bank-App. Jeden Monat geht ein fester Betrag für dein Handy ab. Ist dieser Betrag noch zeitgemäß?
 
+**Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+
 Wer heute einen **Handytarif vergleichen** möchte, stellt oft fest: Die Preise sinken, während die Leistung steigt. Du zahlst vielleicht für Technik von gestern den Preis von morgen. Das muss nicht sein. In meinem Fixkosten-Cockpit schauen wir uns heute an, wie du deine Mobilfunkkosten auf den Prüfstand stellst.
 
 **Das Wichtigste in Kürze**
