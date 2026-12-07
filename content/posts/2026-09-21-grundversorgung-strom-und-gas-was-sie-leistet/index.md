@@ -75,7 +75,7 @@ Ein **Sondervertrag** ist dagegen ein bewusst gewählter Liefervertrag außerhal
 
 ### Wann stattdessen die Ersatzversorgung greift
 
-**Ersatzversorgung** kommt zum Beispiel infrage, wenn sich ein bereits eingeleiteter Anbieterwechsel um wenige Tage verzögert. Sie kann auch greifen, wenn dein bisheriger Lieferant nach einer Kündigung seines Netznutzungs- oder Bilanzkreisvertrags nicht mehr liefern kann, etwa infolge einer Insolvenz.
+**Ersatzversorgung** kommt zum Beispiel infrage, wenn sich ein bereits eingeleiteter [Anbieterwechsel](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/) um wenige Tage verzögert. Sie kann auch greifen, wenn dein bisheriger Lieferant nach einer Kündigung seines Netznutzungs- oder Bilanzkreisvertrags nicht mehr liefern kann, etwa infolge einer Insolvenz.
 
 Der Grundversorger kann dafür andere Preise verlangen als in der Grundversorgung. Die Ersatzversorgung endet, sobald die Belieferung auf Grundlage eines neuen Vertrags beginnt, spätestens aber nach drei Monaten ([§ 38 EnWG](https://www.gesetze-im-internet.de/enwg_2005/__38.html)). Die Bundesnetzagentur stellt die [typischen Fälle für Grund- und Ersatzversorgung](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/start.html#doc885782bodyText1) gegenüber. Wenn du dir nicht sicher bist, lass dir vom Grundversorger bestätigen, **welche Versorgungsart ab welchem Datum** für deinen Anschluss gilt.
 

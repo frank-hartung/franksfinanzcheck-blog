@@ -118,7 +118,7 @@ Eine Preisgarantie passt nicht zu jeder Person. Die Verbraucherzentrale rät, Pr
 - den Arbeits- und Grundpreis,
 - welche Preisbestandteile die Garantie einschließt oder ausnimmt,
 - ab wann und wie lange der Schutz gilt,
-- Mindestlaufzeit, Kündigungsfrist und Bedingungen einer Verlängerung.
+- Mindestlaufzeit, [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) und Bedingungen einer Verlängerung.
 
 Steht ein Umzug an? Oder wird sich dein Verbrauch stark ändern? Prüfe dann, was dein Vertrag dazu sagt. Ein Preisvergleich zeigt nur den aktuellen Stand. Ein Durchschnitt ersetzt nicht das Angebot für deine Adresse.
 

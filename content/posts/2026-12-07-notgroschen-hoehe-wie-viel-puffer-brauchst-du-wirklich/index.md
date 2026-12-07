@@ -31,17 +31,17 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 5296eb0851a99befc3f5b2c744e51afa836bc6e84dc3d97e8ace170b851eabd2
     geprueft_am: 2026-12-07
-
+faktencheck: 2026-12-07
 ---
 
 Stell dir vor, du sitzt abends entspannt auf dem Sofa.  
 Plötzlich hörst du ein lautes Poltern aus dem Keller.  
-Deine Waschmaschine hat gerade ihren Dienst quittiert.  
+Deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) hat gerade ihren Dienst quittiert.  
 Am nächsten Morgen springt zudem dein Auto nicht an.  
 Solche Momente prüfen deine [finanzielle](../../posts/2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster/) Belastbarkeit sofort.  
 Ohne eine klare Strategie für die **[Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/) Höhe** gerätst du jetzt in Stress.  
 Ein Blick auf das Girokonto verrät dir, ob du ruhig bleiben kannst.  
-In diesem Moment zählt nur deine greifbare **finanzielle Reserve**.  
+In diesem Moment zählt nur deine greifbare **[finanzielle](../../posts/2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster/) Reserve**.  
 Doch wie viel Geld solltest du für solche Fälle wirklich zur Seite legen?  
 Reichen die oft zitierten drei Monate (Modellrechnung) als Puffer aus?  
 Wir schauen uns an, wie du dein persönliches **Notfallpolster** berechnest.  
@@ -64,7 +64,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 Jeder Haushalt funktioniert anders.  
 Ein Single in einer Mietwohnung trägt ein anderes Risiko als eine vierköpfige Familie mit Eigenheim.  
-Die **Notgroschen Höhe** muss daher exakt zu deinem Leben passen.  
+Die **[Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/) Höhe** muss daher exakt zu deinem Leben passen.  
 Wer zur Miete wohnt, muss sich selten um ein kaputtes Dach kümmern.  
 Hier übernimmt der Vermieter die großen Reparaturen.  
 Als Hausbesitzer sieht das völlig anders aus.  
@@ -115,7 +115,7 @@ Geld auf dem Girokonto gibst du zu schnell aus.
 Es vermischt sich mit dem Geld für den täglichen Bedarf.  
 Das ist gefährlich.  
 Deine **finanzielle Reserve** gehört auf ein separates Konto.  
-Ein Tagesgeldkonto ist dafür ideal.  
+Ein [Tagesgeldkonto](../../posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/) ist dafür ideal.  
 Du kommst jederzeit an dein Geld ran.  
 Es gibt keine Kündigungsfristen wie bei einem Sparbuch.
 
@@ -130,7 +130,7 @@ Achte beim Vergleich von Konten auf die Einlagensicherung.
 In Deutschland sind Beträge bis 100.000 € (Modellwert) pro Bank und Kunde gesetzlich geschützt.  
 Das ist für ein **Notfallpolster** absolut ausreichend.  
 Nutze Angebote mit dauerhaft fairen Konditionen statt kurzfristiger Lockangebote.  
-So vermeidest du ständige Kontowechsel.
+So [vermeidest](../../posts/2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest/) du ständige Kontowechsel.
 
 ## Welche Faktoren beeinflussen die Notgroschen Höhe?
 
