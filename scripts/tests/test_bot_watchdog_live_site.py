@@ -307,5 +307,57 @@ class _proc:
         self.stderr = stderr
 
 
+
+class CloudflareBotschutzTests(unittest.TestCase):
+    """403 + `cf-mitigated: challenge` ist Cloudflares Bot-Abfrage (#1430/#1461).
+
+    Sie trifft nur Maschinen wie den GitHub-Runner. Als „nicht live“ gelesen,
+    hielt sie den P1-Befund dauerhaft offen und löste stündlich unnötige
+    Catchup-Deploys aus. Der Beweis kommt dann aus dem ausgelieferten Stand.
+    """
+
+    SLUG = "2026-11-30-beispiel-artikel"
+
+    def _lauf(self, *, header: str, gh: tuple[int, str, str], repo: str = "o/r"):
+        def run_cmd(argv, timeout=30):
+            if argv[0] == "curl" and "--write-out" in argv:
+                return 0, "403", ""
+            if argv[0] == "curl" and "--dump-header" in argv:
+                return 0, header, ""
+            if argv[0] == "gh":
+                self.assertIn(f"posts/{self.SLUG}/index.html?ref=gh-pages", argv[2])
+                return gh
+            raise AssertionError(f"unerwarteter Aufruf: {argv}")
+        env = {"GITHUB_REPOSITORY": repo} if repo else {}
+        with mock.patch.object(bw, "run_cmd", side_effect=run_cmd), \
+                mock.patch.dict(os.environ, env, clear=False):
+            if not repo:
+                os.environ.pop("GITHUB_REPOSITORY", None)
+            return bw.check_live_site(self.SLUG)
+
+    CHALLENGE = "HTTP/2 403\r\ncf-mitigated: challenge\r\nserver: cloudflare\r\n"
+
+    def test_botschutz_mit_beleg_im_ausgelieferten_stand_ist_live(self) -> None:
+        ok, grund = self._lauf(header=self.CHALLENGE, gh=(0, "3f2a9c\n", ""))
+        self.assertIs(ok, True)
+        self.assertIn("gh-pages", grund)
+
+    def test_botschutz_und_artikel_fehlt_bleibt_befund(self) -> None:
+        ok, grund = self._lauf(header=self.CHALLENGE,
+                               gh=(1, "", "gh: Not Found (HTTP 404)"))
+        self.assertIs(ok, False)
+        self.assertIn("fehlt", grund)
+
+    def test_botschutz_ohne_pruefweg_ist_unbekannt_nicht_rot(self) -> None:
+        ok, grund = self._lauf(header=self.CHALLENGE, gh=(0, "", ""), repo="")
+        self.assertIsNone(ok)
+        self.assertIn("nicht messbar", grund)
+
+    def test_echter_403_ohne_cloudflare_kopf_bleibt_rot(self) -> None:
+        ok, grund = self._lauf(header="HTTP/2 403\r\nserver: GitHub.com\r\n",
+                               gh=(0, "3f2a9c\n", ""))
+        self.assertIs(ok, False)
+        self.assertEqual(grund, "403")
+
 if __name__ == "__main__":
     unittest.main()

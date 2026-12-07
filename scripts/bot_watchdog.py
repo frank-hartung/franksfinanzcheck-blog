@@ -269,6 +269,56 @@ def _curl_status(url: str, request_timeout: int) -> tuple[int, str, str]:
         "--retry", "2", "--retry-delay", "2", "--", url,
     ], timeout=request_timeout + 8)
 
+def _cloudflare_botschutz(url: str, request_timeout: int) -> bool:
+    """403 mit `cf-mitigated: challenge` = Cloudflares Bot-Abfrage, kein Ausfall.
+
+    GitHub-Runner bekommen diese Abfrage, Besucher lösen sie im Browser
+    (Nachweis: Uptime-Lauf 47705613217, Ticket #1461). Gelesen werden nur die
+    Kopfzeilen; derselbe feste curl-Argumentvertrag wie `_curl_status`.
+    """
+    _, out, _ = run_cmd([
+        "curl", "--location", "--silent", "--output", "/dev/null",
+        "--dump-header", "-", "--max-time", str(request_timeout), "--", url,
+    ], timeout=request_timeout + 8)
+    return bool(re.search(r"(?im)^cf-mitigated:\s*challenge\b", out or ""))
+
+
+def _im_ausgelieferten_stand(slug: str) -> bool | None:
+    """Liegt `posts/<slug>/index.html` im ausgelieferten Stand (gh-pages)?
+
+    True = belegt, False = fehlt (GitHub antwortet 404), None = nicht prüfbar
+    (kein Token, kein Netz, anderer Fehler). Der Deploy schreibt jeden
+    ausgelieferten Stand nach gh-pages – das ist der Beweis, den die
+    Bot-Abfrage dem Runner verwehrt.
+    """
+    repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
+        return None
+    pfad = f"repos/{repo}/contents/posts/{quote(slug, safe='-._~')}/index.html?ref=gh-pages"
+    rc, out, err = run_cmd(["gh", "api", pfad, "--jq", ".sha"], timeout=30)
+    if rc == 0 and out.strip():
+        return True
+    if "404" in (err or "") or "Not Found" in (err or ""):
+        return False
+    return None
+
+
+def _nicht_live_oder_botschutz(url: str, slug: str, request_timeout: int, code: str):
+    """Letzte Stufe von `check_live_site`: 403-Bot-Abfrage ehrlich einordnen.
+
+    Ohne diese Stufe galt die Bot-Abfrage als „Neuester Artikel nicht live“
+    (P1, #1430) – und der Watchdog stieß stündlich unnötige Catchup-Deploys an.
+    """
+    if code != "403" or not _cloudflare_botschutz(url, request_timeout):
+        return False, code
+    beleg = _im_ausgelieferten_stand(slug)
+    if beleg is True:
+        return True, "403 Cloudflare-Botschutz – Artikel im ausgelieferten Stand (gh-pages) belegt"
+    if beleg is False:
+        return False, "403 Cloudflare-Botschutz und Artikel fehlt im ausgelieferten Stand (gh-pages)"
+    return None, "403 Cloudflare-Botschutz – aus dem Runner nicht messbar"
+
+
 def newest_slug():
     """Find newest article by frontmatter date (full ISO) + fallback to folder."""
     best = None
@@ -541,6 +591,8 @@ def check_live_site(slug, timeout=20):
         # 301/302 können bei Cloudflare vorkommen, als OK werten wenn Location vorhanden
         if code2 in ("301", "302", "303", "307", "308"):
             return True, f"{code2} (Redirect, als live gewertet)"
+        if code2 == "403":
+            return _nicht_live_oder_botschutz(url, slug.strip(), request_timeout, code2)
         return False, code2 or f"curl rc {rc} / {code}"
     if code in ("301", "302", "303", "307", "308"):
         # Redirects (z.B. trailing slash) sind ok
@@ -550,7 +602,7 @@ def check_live_site(slug, timeout=20):
     code2 = out2.strip()
     if code2 == "200" or code2 in ("301", "302", "303", "307", "308"):
         return True, code2
-    return False, code2 or code
+    return _nicht_live_oder_botschutz(url, slug.strip(), request_timeout, code2 or code)
 
 # ============================================================
 #  CHECK 3b – AUSLIEFERUNGS-KETTE (Dauerheilung #676, 10.10.2026)
