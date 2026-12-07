@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T23:19:11Z",
+  "generated_at": "2026-12-07T08:39:28Z",
   "modus": "kandidaten",
-  "commit": "fce91acd383fd50bccc502b67d3af8a83143cbf7",
+  "commit": "2cb7fb48b474e3189e863cc74fc55a2a87264e09",
   "kapazitaet": {
-    "stichtag": "2026-12-06",
-    "basis": "2026-12-06",
+    "stichtag": "2026-12-07",
+    "basis": "2026-12-07",
     "projiziert": false,
     "artikel": 163,
     "faellig": 7,
@@ -14,7 +14,7 @@
     "naechste_frist": {
       "slug": "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
       "frist": "2026-12-09",
-      "restlaufzeit": 3
+      "restlaufzeit": 2
     },
     "budget": 11,
     "laeufe_je_tag": 1.0,
@@ -36,7 +36,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-05",
+      "bis": "2027-04-06",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -50,7 +50,7 @@
     "empfohlenes_budget": 11,
     "empfehlung_erreicht": true,
     "hartes_limit": 23,
-    "spitze_geprueft": 54
+    "spitze_geprueft": 53
   },
   "ursachen": [
     {
@@ -61,7 +61,6 @@
       "quelle": "scripts/faktenfrische_befund_ledger.py (via publish_gate.fakten_befund_failures) + scripts/f4_autopilot.py",
       "artikel": [
         "2026-08-10-dsl-wechselbonus-sichern",
-        "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
         "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden",
         "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
         "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke",
@@ -119,7 +118,7 @@
         "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
         "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen"
       ],
-      "anzahl": 58
+      "anzahl": 57
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -188,19 +187,18 @@
     }
   ],
   "befundlage": {
-    "offen": 423,
-    "seiten": 103,
-    "live_befunde": 232,
-    "live_seiten": 58,
-    "ueberholt": 316,
+    "offen": 418,
+    "seiten": 102,
+    "live_befunde": 227,
+    "live_seiten": 57,
+    "ueberholt": 311,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 37,
+    "aeltester_tage": 38,
     "frist_tage": 14,
-    "ueber_frist": 269,
+    "ueber_frist": 266,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 2,
-      "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas": 5,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 4,
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 8,
       "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke": 3,
@@ -287,13 +285,13 @@
       ]
     },
     "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas": {
-      "sha256": "2493ce34e2d33dc77549d7a6bf3f21e10c2cc74510d114a03e1d8e7440512e92",
-      "urteil": "blockiert",
+      "sha256": "782029a0d044fe630d0e4a0d0ef62acca1993611e3633258bd6846e6bb0e0299",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -301,15 +299,8 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "124ff2c3cd3917c274aa (praezision): Die Bewerbung des Vergleichsportals mit dem Superlativ 'Die besten Tarife' erfolgt ohne messbare Daten oder Auswahlkriterien in der Recherchegrundlage.; 4b611238687bb34809ab (luecke): Behauptung, dass eine 24‑Monate‑Garantie nur vorteilhaft ist, wenn der Einstiegspreis nicht massiv über dem Marktdurchschnitt liegt, fehlt jede Marktdaten‑Quelle.; 7bdec96c0329769be"
-        }
-      ]
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": []
     },
     "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": {
       "sha256": "c8b50def9e6eb51e8f247db44334d2b8f52ed002075ca20f9af825075127ebd5",
