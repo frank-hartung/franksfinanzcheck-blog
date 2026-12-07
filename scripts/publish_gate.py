@@ -769,6 +769,24 @@ def kurzantwort_failures(candidates):
     return fehlend, None
 
 
+def quellenbasis_vorhanden(content):
+    """Trägt das Frontmatter einen nicht-leeren `quellen:`-Block?
+
+    Die EINE Regel des Quellen-Gates (M4, #1146–#1204) – auch für Vorprüfer
+    wie die Endredaktion, damit niemand eine zweite Fassung nachbaut.
+    `quellen:` mit Listeninhalt (auch eingerückt) zählt; `quellen: []` und
+    ein nacktes `quellen:` ohne Folgetext nicht.
+    """
+    treffer = re.search(
+        r"(?m)^quellen:[ \t]*(?P<inline>[^\n#]*)\n(?P<block>(?:[ \t]+[^\n]*\n?)*)",
+        content,
+    )
+    wert = (treffer.group("inline").strip() if treffer else "")
+    block = (treffer.group("block").strip() if treffer else "")
+    hat_liste = bool(block) or wert.startswith("-")
+    return hat_liste or wert not in ("", "[]", "null", "~")
+
+
 def quellen_failures(candidates):
     """Gate-Kontrolle: jeder Kandidat braucht eine belegte Quellenbasis.
 
@@ -807,16 +825,7 @@ def quellen_failures(candidates):
             continue
         if not re.search(r"(?m)^draft:\s*false\b", content):
             continue
-        # `quellen:` mit Listeninhalt (auch eingerückt) zählt; `quellen: []`
-        # und ein nacktes `quellen:` ohne Folgetext nicht.
-        treffer = re.search(
-            r"(?m)^quellen:[ \t]*(?P<inline>[^\n#]*)\n(?P<block>(?:[ \t]+[^\n]*\n?)*)",
-            content,
-        )
-        wert = (treffer.group("inline").strip() if treffer else "")
-        block = (treffer.group("block").strip() if treffer else "")
-        hat_liste = bool(block) or wert.startswith("-")
-        if not hat_liste and wert in ("", "[]", "null", "~"):
+        if not quellenbasis_vorhanden(content):
             fehlend[slug] = [
                 "Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen "
                 "nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)"

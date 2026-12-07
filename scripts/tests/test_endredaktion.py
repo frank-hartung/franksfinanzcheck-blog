@@ -90,8 +90,16 @@ class EndredaktionTempFall(unittest.TestCase):
         # Wachen-Lauf). Die Sperre testen die eigenen Tests unten.
         with open(er.SPAM_STATUS_FILE, "w", encoding="utf-8") as fh:
             json.dump({"urteil": "gruen", "probleme": []}, fh)
+        # Veröffentlichungsreife (Publish-Gate-Probe, 07.12.2026): Die
+        # Temp-Posts liegen außerhalb des echten Bestands, den publish_gate
+        # liest. Standard hier: „reif“ – die Probe selbst testet
+        # TestVeroeffentlichungsreife unten mit echten Datei-Inhalten.
+        self._reife = mock.patch.object(
+            er, "veroeffentlichungsreife_pruefen", return_value=(True, ""))
+        self._reife.start()
 
     def tearDown(self):
+        self._reife.stop()
         post_utils.POSTS_DIR = self.alt["POSTS_DIR"]
         readability_check.POSTS_DIR = self.alt["READ_POSTS_DIR"]
         er.CONFIG_FILE = self.alt["CONFIG_FILE"]
@@ -125,6 +133,104 @@ class EndredaktionTempFall(unittest.TestCase):
     def lies(self, pfad):
         with open(pfad, encoding="utf-8") as fh:
             return fh.read()
+
+
+class TestVeroeffentlichungsreife(EndredaktionTempFall):
+    """Freigabe nur, wenn das Publish-Gate den Entwurf heute bestehen würde.
+
+    Hintergrund 07.12.2026: Ohne diese Probe reihte die Endredaktion Entwürfe
+    ohne Quellen oder mit offenen Fachbefunden ein; das Publish-Gate stufte
+    sie am Publikationstag sofort zurück und das Wochenbudget war verbraucht.
+    """
+
+    QUELLEN = ('quellen:\n  - id: "Q1"\n    titel: "Strompreise"\n'
+               '    url: "https://www.bundesnetzagentur.de/x"\n')
+
+    def setUp(self):
+        super().setUp()
+        self._reife.stop()           # hier die ECHTE Probe
+        import publish_gate
+        self.pg = publish_gate
+
+    def tearDown(self):
+        self._reife.start()          # Basis-tearDown stoppt sie wieder
+        super().tearDown()
+
+    def _probe(self, pfad, *, kurz=None, fakten=None, befunde=None,
+               fakten_fehler=False, befund_fehler=False):
+        artikel = er.artikel_laden(pfad)
+        er._befund_lage_leeren()
+        with mock.patch.object(self.pg, "kurzantwort_failures",
+                               return_value=(kurz or {}, None)), \
+             mock.patch.object(self.pg, "faktenfrische_failures",
+                               return_value=(fakten or {}, None, fakten_fehler)), \
+             mock.patch.object(self.pg, "fakten_befund_failures",
+                               return_value=(befunde or {}, None, befund_fehler)):
+            return er.veroeffentlichungsreife_pruefen(artikel)
+
+    def test_ohne_quellenbasis_keine_freigabe(self):
+        pfad = self.schreibe_post("2026-10-03-ohne-quellen")
+        ok, grund = self._probe(pfad)
+        self.assertFalse(ok)
+        self.assertIn("Quellenbasis fehlt", grund)
+
+    def test_leere_quellenliste_zaehlt_nicht(self):
+        pfad = self.schreibe_post("2026-10-03-leer", extra_fm="quellen: []\n")
+        self.assertFalse(self._probe(pfad)[0])
+
+    def test_offene_fachbefunde_halten_zurueck(self):
+        slug = "2026-10-03-befund"
+        pfad = self.schreibe_post(slug, extra_fm=self.QUELLEN)
+        ok, grund = self._probe(pfad, befunde={slug: ["a (luecke): x", "b (luecke): y"]})
+        self.assertFalse(ok)
+        self.assertIn("2 offene(r) Fachbefund", grund)
+
+    def test_faelliger_faktencheck_haelt_zurueck(self):
+        slug = "2026-10-03-faellig"
+        pfad = self.schreibe_post(slug, extra_fm=self.QUELLEN)
+        ok, grund = self._probe(pfad, fakten={slug: ["Erstrecherche – noch nie faktengeprüft"]})
+        self.assertFalse(ok)
+        self.assertIn("Faktencheck fällig", grund)
+
+    def test_fehlende_kurzantwort_haelt_zurueck(self):
+        slug = "2026-10-03-kurz"
+        pfad = self.schreibe_post(slug, extra_fm=self.QUELLEN)
+        ok, grund = self._probe(pfad, kurz={slug: ["Kurzantwort fehlt"]})
+        self.assertFalse(ok)
+        self.assertIn("Kurzantwort", grund)
+
+    def test_werkzeugfehler_ist_fail_closed(self):
+        pfad = self.schreibe_post("2026-10-03-werkzeug", extra_fm=self.QUELLEN)
+        self.assertFalse(self._probe(pfad, fakten_fehler=True)[0])
+        self.assertFalse(self._probe(pfad, befund_fehler=True)[0])
+
+    def test_alles_erfuellt_ist_reif(self):
+        pfad = self.schreibe_post("2026-10-03-reif", extra_fm=self.QUELLEN)
+        self.assertEqual(self._probe(pfad), (True, ""))
+
+    def test_befundlage_wird_je_lauf_nur_einmal_gelesen(self):
+        a = self.schreibe_post("2026-10-03-a", extra_fm=self.QUELLEN)
+        b = self.schreibe_post("2026-10-04-b", extra_fm=self.QUELLEN)
+        er._befund_lage_leeren()
+        with mock.patch.object(self.pg, "kurzantwort_failures", return_value=({}, None)), \
+             mock.patch.object(self.pg, "faktenfrische_failures", return_value=({}, None, False)), \
+             mock.patch.object(self.pg, "fakten_befund_failures",
+                               return_value=({"2026-10-04-b": ["x (luecke): y"]}, None, False)) as ledger:
+            ok_a = er.veroeffentlichungsreife_pruefen(er.artikel_laden(a))[0]
+            ok_b = er.veroeffentlichungsreife_pruefen(er.artikel_laden(b))[0]
+        self.assertEqual((ok_a, ok_b), (True, False))
+        self.assertEqual(ledger.call_count, 1)
+
+    def test_unreifer_gruener_entwurf_wird_nicht_eingereiht(self):
+        pfad = self.schreibe_post("2026-10-03-gruen-aber-unreif")
+        with mock.patch.object(er, "veroeffentlichungsreife_pruefen",
+                               return_value=(False, "Quellenbasis fehlt (M4)")):
+            summary = er.lauf(er.lade_config())
+        self.assertEqual(summary["freigaben"], 0)
+        zeile = summary["details"][0]
+        self.assertEqual(zeile["zustand"], "gruen", zeile)
+        self.assertIn("Quellenbasis", zeile.get("freigabe_grund", ""))
+        self.assertNotIn("cadence_wait", self.lies(pfad))
 
 
 class TestGateSuite(EndredaktionTempFall):

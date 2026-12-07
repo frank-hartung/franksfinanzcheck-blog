@@ -727,6 +727,65 @@ def fachfreigabe_pruefen(artikel: dict) -> tuple[bool, str]:
     return True, ""
 
 
+# Offene Fachbefunde einmal je Lauf: Das Ledger zu lesen kostet ~11 s, ein
+# Lauf prüft bis zu ~50 grüne Entwürfe. `fakten_befund_failures(None)` liefert
+# dieselbe Antwort für alle Slugs wie Einzelaufrufe (Slugs ohne offenen Befund
+# fehlen in beiden Fällen) – nur einmal statt fünfzigmal gerechnet.
+_BEFUND_LAGE: dict = {}
+
+
+def _befund_lage_leeren() -> None:
+    _BEFUND_LAGE.clear()
+
+
+def _offene_befunde(publish_gate) -> tuple[dict, bool]:
+    if "befunde" not in _BEFUND_LAGE:
+        befunde, _warn, werkzeug = publish_gate.fakten_befund_failures(None)
+        _BEFUND_LAGE.update(befunde=befunde or {}, werkzeug=bool(werkzeug))
+    return _BEFUND_LAGE["befunde"], _BEFUND_LAGE["werkzeug"]
+
+
+def veroeffentlichungsreife_pruefen(artikel: dict) -> tuple[bool, str]:
+    """Würde der Entwurf das Publish-Gate heute bestehen? (fail-closed)
+
+    KORREKTUR 07.12.2026 (KI-Autopilot): Die Endredaktion prüfte Länge, Stil,
+    Duplikate und die Fachfreigabe – aber nicht die vier Gate-Regeln, an denen
+    seit November fast jeder Entwurf scheitert: Quellenbasis (M4), offene
+    Fachbefunde (F4), fälliger Faktencheck und Kurzantwort. Eine Freigabe
+    ohne diese Probe reiht den Entwurf ein, das Publish-Gate stuft ihn am
+    Publikationstag sofort wieder zurück – und das knappe Wochenbudget
+    (Spam-Schutz) ist verbraucht, ohne dass ein Artikel live ging.
+
+    Gelesen wird ausschließlich aus `publish_gate` (eine Wahrheit, keine
+    zweite Regel). Jede nicht beweisbare Messung heißt: nicht freigeben.
+    """
+    slug = artikel["slug"]
+    try:
+        import publish_gate  # noqa: PLC0415 – SSOT der Gate-Regeln
+        with open(artikel["path"], encoding="utf-8") as fh:
+            roh = fh.read()
+        if not publish_gate.quellenbasis_vorhanden(roh):
+            return False, "Quellenbasis fehlt (M4) – erst nach der Recherche"
+        kurz = publish_gate.kurzantwort_failures([slug])
+        kurz = kurz[0] if isinstance(kurz, tuple) else kurz
+        if slug in (kurz or {}):
+            return False, "Kurzantwort fehlt (M4)"
+        fakten, _warn, werkzeug = publish_gate.faktenfrische_failures([slug])
+        if werkzeug:
+            return False, "Faktenfrische nicht beweisbar – fail-closed"
+        if slug in fakten:
+            return False, "Faktencheck fällig – " + fakten[slug][0][:120]
+        befunde, werkzeug = _offene_befunde(publish_gate)
+        if werkzeug:
+            return False, "Fachbefund-Ledger nicht beweisbar – fail-closed"
+        if slug in befunde:
+            return False, (f"{len(befunde[slug])} offene(r) Fachbefund(e) (F4) – "
+                           "der KI-Autopilot schließt sie zuerst")
+    except Exception as exc:  # noqa: BLE001 – fehlende Messung = keine Freigabe
+        return False, f"Veröffentlichungsreife nicht messbar ({type(exc).__name__})"
+    return True, ""
+
+
 # ---------------------------------------------------------------- Freigabe (der EINE Weg)
 def gib_frei(artikel: dict) -> bool:
     """Reiht einen grünen Entwurf in die Re-Queue ein (wie --promote).
@@ -865,6 +924,7 @@ def wochenbudget_status(cfg: dict) -> tuple[int, bool]:
 def lauf(cfg: dict, *, nur_pruefen: bool = False,
          slug_filter: str | None = None) -> dict:
     """Ein kompletter Lauf. Rückgabe: Zusammenfassung für Report/CLI."""
+    _befund_lage_leeren()            # Ledger-Stand dieses Laufs, nicht des letzten
     entwuerfe = wartende_entwuerfe()
     if slug_filter:
         entwuerfe = [a for a in entwuerfe if a["slug"] == slug_filter]
@@ -936,8 +996,12 @@ def lauf(cfg: dict, *, nur_pruefen: bool = False,
                     f"{cfg['auto_freigaben_max_pro_woche']})")
             else:
                 fach_ok, fach_grund = fachfreigabe_pruefen(artikel)
+                reif_ok, reif_grund = (veroeffentlichungsreife_pruefen(artikel)
+                                       if fach_ok else (False, ""))
                 if not fach_ok:
                     zeile["freigabe_grund"] = fach_grund
+                elif not reif_ok:
+                    zeile["freigabe_grund"] = reif_grund
                 elif gib_frei(artikel):
                     zeile["freigabe"] = True
                     freigaben += 1

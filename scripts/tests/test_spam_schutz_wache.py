@@ -131,6 +131,86 @@ class TestLiveLeseLogic(SpamWacheTempFall):
         self.assertEqual(p["titel"], "stromkosten senken im herbst")
 
 
+class TestFehlalarmKorrektur(SpamWacheTempFall):
+    """Korrektur 07.12.2026: zwei Fehlalarme hielten die Notbremse 7 Wochen.
+
+    1. Werbefreie KI-Artikel (`affiliate_exempt: true`, kein Partnerlink)
+       brauchen keinen Werbehinweis – die gezählte Kennzeichnung („Keine
+       Partnerlinks“) rendert der Artikelkopf.
+    2. Eine vom Inhaber versiegelte Kurzfassung ist kein Thin Content im
+       Spam-Sinn. Ohne gültiges Siegel bleibt Kurz weiterhin ROT.
+    """
+
+    def _schreibe_roh(self, slug, frontmatter, body):
+        pfad = os.path.join(self.posts, f"{slug}.md")
+        with open(pfad, "w", encoding="utf-8") as fh:
+            fh.write("---\n" + frontmatter + "---\n\n" + body + "\n")
+        return pfad
+
+    def _fm(self, extra="", langer_kopf=False):
+        fuell = ("cover:\n  alt: \"" + "x" * 3200 + "\"\n") if langer_kopf else ""
+        return ('title: "Waschmaschine richtig beladen"\n'
+                "date: 2026-11-05T08:00:00Z\n"
+                "ai_generated: true\n" + fuell + extra)
+
+    def test_werbefreier_ki_artikel_braucht_keinen_werbehinweis(self):
+        self._schreibe_roh("2026-11-05-werbefrei",
+                           self._fm("affiliate_exempt: true\n"), BODIES[0])
+        k = ssw.kpis_berechnen(ssw.lese_live_posts(), ssw.lade_budgets())
+        self.assertEqual(k["offenlegung_fehlt"], [])
+        self.assertEqual(k["werbefrei_ohne_hinweis"], ["2026-11-05-werbefrei"])
+
+    def test_ausnahme_hinter_langem_kopf_wird_gefunden(self):
+        # Echter Fall: affiliate_exempt stand in Zeile 76, jenseits von 3000 Zeichen.
+        self._schreibe_roh("2026-11-05-langer-kopf",
+                           self._fm("affiliate_exempt: true\n", langer_kopf=True),
+                           BODIES[1])
+        k = ssw.kpis_berechnen(ssw.lese_live_posts(), ssw.lade_budgets())
+        self.assertEqual(k["offenlegung_fehlt"], [])
+
+    def test_gegenprobe_partnerlink_trotz_ausnahme_bleibt_rot(self):
+        self._schreibe_roh("2026-11-05-mit-link",
+                           self._fm("affiliate_exempt: true\n"),
+                           BODIES[2] + "\n[Tarife vergleichen](/go/strom/)\n")
+        k = ssw.kpis_berechnen(ssw.lese_live_posts(), ssw.lade_budgets())
+        self.assertEqual(k["offenlegung_fehlt"], ["2026-11-05-mit-link"])
+        self.assertEqual(ssw.kpi_verdict(k, ssw.lade_budgets())[0], "rot")
+
+    def test_gegenprobe_ohne_ausnahme_bleibt_rot(self):
+        self._schreibe_roh("2026-11-05-ohne-ausnahme", self._fm(), BODIES[3])
+        k = ssw.kpis_berechnen(ssw.lese_live_posts(), ssw.lade_budgets())
+        self.assertEqual(k["offenlegung_fehlt"], ["2026-11-05-ohne-ausnahme"])
+
+    def test_versiegelte_kurzfassung_ist_kein_thin_content(self):
+        pfad = self.schreibe_post("2026-08-26-kurz-versiegelt", body=ABSATZ * 20)
+        with mock.patch.object(ssw, "hat_menschliches_siegel",
+                               side_effect=lambda p: p == pfad):
+            k = ssw.kpis_berechnen(ssw.lese_live_posts(), ssw.lade_budgets())
+        self.assertEqual(k["thin_live"], [])
+        self.assertEqual(k["thin_live_mit_siegel"], ["2026-08-26-kurz-versiegelt"])
+
+    def test_gegenprobe_kurz_ohne_siegel_bleibt_rot(self):
+        self.schreibe_post("2026-08-26-kurz-ohne-siegel", body=ABSATZ * 20)
+        with mock.patch.object(ssw, "hat_menschliches_siegel", return_value=False):
+            k = ssw.kpis_berechnen(ssw.lese_live_posts(), ssw.lade_budgets())
+        self.assertEqual(k["thin_live"], ["2026-08-26-kurz-ohne-siegel"])
+        self.assertEqual(ssw.kpi_verdict(k, ssw.lade_budgets())[0], "rot")
+
+    def test_siegel_messung_ist_fail_closed(self):
+        self.assertFalse(ssw.hat_menschliches_siegel(
+            os.path.join(self.tmp, "gibt-es-nicht.md")))
+
+    def test_ausnahmen_stehen_im_bericht(self):
+        k = ssw.kpis_berechnen([], ssw.lade_budgets())
+        k["thin_live_mit_siegel"] = ["2026-08-26-kfz"]
+        k["werbefrei_ohne_hinweis"] = ["2026-11-05-waschmaschine"]
+        ssw.bericht_schreiben(k, ssw.lade_budgets(), "gelb", [], "–")
+        with open(ssw.REPORT_FILE, encoding="utf-8") as fh:
+            text = fh.read()
+        self.assertIn("vom Inhaber versiegelt", text)
+        self.assertIn("2026-11-05-waschmaschine", text)
+
+
 class TestKpiMessung(SpamWacheTempFall):
 
     def test_sauberer_bestand_liefert_gruene_werte(self):
