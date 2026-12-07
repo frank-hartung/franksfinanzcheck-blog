@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-06T01:37:11Z",
+  "generated": "2026-12-07T01:49:55Z",
   "overall": "rot",
   "buckets": {
     "Content-Pipeline": {
       "level": "rot",
       "lines": [
         "1 Prüfpunkt(e) auffällig (lesbarkeit) · Artikel-Reserve knapp: 0/6 bereit – Nachschub nötig",
-        "lesbarkeit: 2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen/index.md – Flesch 51.5 < Floor 60",
+        "lesbarkeit: 2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen/index.md – Flesch 51.5 < Floor 60; 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet/index.md – Flesc…",
         "Artikel-Reserve knapp: 0/6 bereit – Nachschub nötig"
       ],
       "sources": [
@@ -55,7 +55,7 @@
       "lines": [
         "1/10 Kanäle live (Mastodon)",
         "9 im Standby ohne Zugangsdaten (Bluesky, LinkedIn, X (Twitter), Threads, Facebook (Seite), Instagram, Pinterest, Telegram (Kanal), Reddit) – docs/RUNBUCH-SOCIAL-SECRETS.md",
-        "letzter erfolgreicher Post vor 1.4 Tag(en)"
+        "letzter erfolgreicher Post vor 0.2 Tag(en)"
       ],
       "sources": [
         "data/social/state.yaml",
@@ -68,7 +68,7 @@
       "level": "rot",
       "lines": [
         "noch kein echter Listenversand protokolliert (nur Tests/Bestätigungen)",
-        "5 Artikel in der Warteschlange, ältester 35 Tag(e) alt"
+        "5 Artikel in der Warteschlange, ältester 36 Tag(e) alt"
       ],
       "sources": [
         "data/newsletter_journal.jsonl",
