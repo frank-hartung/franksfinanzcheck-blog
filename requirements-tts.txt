@@ -18,6 +18,6 @@
 #  pyyaml und pillow stehen bereits in `requirements-ci.txt` –
 #  dort und nur dort, damit es keine zweite Wahrheit gibt.
 # ============================================================
-edge-tts==7.3.1
+edge-tts==7.4.1
 miniaudio==1.73
 piper-tts==1.8.0

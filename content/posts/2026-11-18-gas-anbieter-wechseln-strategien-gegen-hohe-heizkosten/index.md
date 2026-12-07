@@ -32,7 +32,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: ea1697e01387daf32c3c4a4bb48ffe3070afb55a88fdb7a9ffb267671fd03842
     geprueft_am: 2026-11-21
-faktencheck: 2026-11-09
+faktencheck: 2026-12-07
 kurzantwort: "Ein Wechsel des Gasanbieters senkt hohe Heizkosten besonders beim Ausstieg aus der teuren Grundversorgung. Achte beim Vergleich auf Arbeitspreis, Grundpreis, kurze Laufzeiten und eine klare Preisgarantie – die Belieferung läuft während des gesamten Wechsels unterbrechungsfrei weiter."
 quellen:
   - id: "Q1"
@@ -46,7 +46,6 @@ faktenfrische_aliases:
   - "2026-11-13-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten"
   - "2026-11-17-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten"
 ---
-
 
 Draußen sinken die Temperaturen. Im Briefkasten liegt die neue Abrechnung deines Versorgers. Der Blick auf die Nachzahlung löst oft Unbehagen aus. Viele Haushalte nehmen diese Kosten als gegeben hin.
 

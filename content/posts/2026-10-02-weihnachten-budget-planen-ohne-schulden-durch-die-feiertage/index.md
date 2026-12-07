@@ -55,6 +55,7 @@ kurzantwort: "Starte schon im Herbst: Schreibe alle Kosten auf, von Geschenken b
 
 
 
+
 Weihnachten [Budget planen](../../posts/2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026/) im Check: Jedes Jahr läuft es gleich. Im Dezember fließt das Geld für Geschenke, Zutaten und Fahrkarten. Im Januar kommt die Abrechnung der Kreditkarte.
 
 Dabei reichen ein paar Wochen Vorlauf, um das Fest ruhig zu planen. Wer früh startet, verteilt die Kosten auf mehrere Monate. Du bleibst aus dem Dispo und kaufst in Ruhe statt in Panik.
@@ -81,7 +82,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 Genau das ist der Hebel: Weihnachten [Budget planen](../../posts/2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit/).
 
 
-Darum geht es hier konkret: Weihnachten [Budget planen](../../posts/2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit/).
+Darum geht es hier konkret: Weihnachten [Budget planen](../../posts/2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026/).
 
 
 Das Fest trifft deine Kasse gleich doppelt. Der Dezember ist ohnehin ein teurer Monat. Und die Kosten kommen alle auf einmal.
@@ -168,7 +169,7 @@ Nutze dafür ein Unterkonto deiner Bank oder ein kostenloses [Tagesgeldkonto](..
 
 Viele Betriebe zahlen im November ein Weihnachtsgeld. Dieses Geld ist eine Chance, kein Freibrief. Teile es deshalb vorher auf, nicht danach.
 
-Bewährt hat sich eine einfache Drittel-Regel. Ein Drittel geht in das Fest, ein Drittel auf das Tagesgeld, ein Drittel tilgt teure Schulden. Hast du keinen Kredit, wandert dieser Teil in deinen [Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/).
+Eine einfache Drittel‑Regel wird häufig empfohlen; ein Drittel geht in das Fest, ein Drittel auf das Tagesgeld, ein Drittel tilgt teure Schulden; das ist ein Modellwert. Hast du keinen Kredit, wandert dieser Teil in deinen [Notgroschen](././posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/).
 
 Ein Beispiel mit 900 € netto: 300 € für das Fest, 300 € als Rücklage, 300 € gegen den Dispo; das ist eine Modellannahme. Damit senkst du die Zinsen im Januar und hast das Fest trotzdem bezahlt. Wer alles sofort ausgibt, spürt im Februar nichts mehr davon.
 

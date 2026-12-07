@@ -1,0 +1,229 @@
+{
+  "datum": "2026-12-07",
+  "erzeugt_utc": "2026-12-07 19:42 UTC",
+  "agent_reach": "Agent Reach v1.5.0",
+  "kanal_ok": 6,
+  "kanal_fehler": 2,
+  "ergebnisse": {
+    "rss": {
+      "Tagesschau – alle Meldungen": {
+        "treffer": [
+          {
+            "titel": "ARD-Umfrage: Leichte Verschiebung nach rechts",
+            "url": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html",
+            "datum": "2026-12-07T18:20",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
+            "datum": "2026-12-07T18:09",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
+            "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
+            "datum": "2026-12-07T17:25",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Marktbericht: DAX gerät aus dem Tritt",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
+            "datum": "2026-12-07T17:19",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Glatteis sorgt in Deutschland für Unfälle und Stürze",
+            "url": "https://www.tagesschau.de/inland/gesellschaft/glaette-strassen-100.html",
+            "datum": "2026-12-07T16:47",
+            "quelle": "Tagesschau – alle Meldungen"
+          }
+        ],
+        "fehler": null
+      },
+      "DER SPIEGEL – Wirtschaft": {
+        "treffer": [
+          {
+            "titel": "China: Deutschland importiert mehr Maschinen aus China als umgekehrt",
+            "url": "https://www.spiegel.de/wirtschaft/china-deutschland-importiert-mehr-maschinen-aus-china-als-umgekehrt-a-a00a4c59-5c62-4aed-b238-af6ab4c58034#ref=rss",
+            "datum": "Mon, 7 Dec 2026 ",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Audi will weitere 12.500 Jobs streichen",
+            "url": "https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen-a-d502e9cb-39ef-4263-bbf6-d912dc1cb974#ref=rss",
+            "datum": "Mon, 7 Dec 2026 ",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Audi: Aufsichtsrat billigt US-Werk, Standort Neckarsulm erhält Perspektive",
+            "url": "https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss",
+            "datum": "Mon, 7 Dec 2026 ",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Facharzt: Kassenpatienten warten laut Umfrage im Schnitt 14 Tage auf Termin",
+            "url": "https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss",
+            "datum": "Mon, 7 Dec 2026 ",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Donald Trump: Warum der Name des US-Präsidenten plötzlich an Wert verliert",
+            "url": "https://www.spiegel.de/wirtschaft/donald-trump-warum-der-name-des-us-praesidenten-ploetzlich-an-wert-verliert-a-2015de4e-c62f-4b18-bd3f-d9965c4d259c#ref=rss",
+            "datum": "Mon, 7 Dec 2026 ",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          }
+        ],
+        "fehler": null
+      },
+      "heise online (Internet/Telekommunikation)": {
+        "treffer": [
+          {
+            "titel": "Top 10: Bestes Smartphone bis 400 Euro im Test – hier ist Preis-Leistung top",
+            "url": "https://www.heise.de/bestenlisten/testsieger/top-10-bestes-smartphone-bis-400-euro-im-test-hier-ist-preis-leistung-top/22wwybb?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-12-07T20:00",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "KI-Security: „Die Schwachstellen sind nicht neu – neu ist die Geschwindigkeit“",
+            "url": "https://www.heise.de/hintergrund/KI-Security-Die-Schwachstellen-sind-nicht-neu-neu-ist-die-Geschwindigkeit-11552179.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-12-07T18:42",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "Mac-Netzwerkwächter Little Snitch 7: Update mit KI",
+            "url": "https://www.heise.de/news/Mac-Netzwerkwaechter-Little-Snitch-7-Update-mit-KI-11551719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-12-07T18:04",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "Neues Tool: Textverschleierung gegen KI-Scraping",
+            "url": "https://www.heise.de/news/Neues-Tool-Textverschleierung-gegen-KI-Scraping-11551867.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-12-07T17:50",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "G.Skill: Downloads schleusten eine Woche lang Backdoor-Trojaner ein",
+            "url": "https://www.heise.de/news/G-Skill-Downloads-schleusten-eine-Woche-lang-Backdoor-Trojaner-ein-11552157.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-12-07T17:36",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          }
+        ],
+        "fehler": null
+      }
+    },
+    "youtube": {
+      "Strompreis senken Anbieter wechseln": {
+        "treffer": [
+          {
+            "titel": "Treue kostet Geld-Stromanbieter wechseln: kostenlos, ohne Stromausfall, in 24 Stunden | wissomat",
+            "url": "https://www.youtube.com/watch?v=-jttCj3AalA",
+            "kanal": "wissomat",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Geld sparen mit Strom/Gas Anbieter Wechsel | Frugalismus Tipps",
+            "url": "https://www.youtube.com/watch?v=TmCaACcZgN8",
+            "kanal": "BusinessWikinger",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Dein Stromtarifwechsel in nur 5 Schritten - SPARE bis zu €850!",
+            "url": "https://www.youtube.com/watch?v=U4K-J6fDdqw",
+            "kanal": "Verträge, Vorsorge & Sparpotenziale",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Strom oder Gas jetzt wechseln? Wann es sich lohnt und wann nicht",
+            "url": "https://www.youtube.com/watch?v=Pn5xd1bb22o",
+            "kanal": "Miguele Cieslar | Energieberater",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Strom- und Gastarife vergleichen - worauf muss man achten?",
+            "url": "https://www.youtube.com/watch?v=iMg2XuocVgs",
+            "kanal": "Tipps zum Nebenkosten senken",
+            "quelle": "YouTube"
+          }
+        ],
+        "fehler": null
+      },
+      "ETF Sparplan für Anfänger erklärt": {
+        "treffer": [
+          {
+            "titel": "Alles über ETFs in nur 15 Minuten: Index, Sparplan, Steuern",
+            "url": "https://www.youtube.com/watch?v=r80NOOdFIn8",
+            "kanal": "Finanztip",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Alles über ETFs in nur 20 Minuten: Depot, Sparplan, Steuern",
+            "url": "https://www.youtube.com/watch?v=xwxCmCBUc74",
+            "kanal": "Finanztip",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "So fängst du 2026 mit dem Investieren an (in 10 Min!)",
+            "url": "https://www.youtube.com/watch?v=eTCTGwFO1-Y",
+            "kanal": "Finanzfluss",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "ETF Sparplan: Schritt-für-Schritt zum ETF Portfolio",
+            "url": "https://www.youtube.com/watch?v=LCLpqN99_iU",
+            "kanal": "Finanzfluss",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "ETF kaufen 2024: Anleitung zum Sparen mit ETFs - in 3 Schritten zur Geldanlage mit ETF Sparplan",
+            "url": "https://www.youtube.com/watch?v=JoQ9_KliPWk",
+            "kanal": "Stiftung Warentest",
+            "quelle": "YouTube"
+          }
+        ],
+        "fehler": null
+      },
+      "Kreditkarten Vergleich ohne Jahresgebühr": {
+        "treffer": [
+          {
+            "titel": "Kreditkarten Vergleich: Die beste kostenlose Kreditkarte 2026?",
+            "url": "https://www.youtube.com/watch?v=dVq3lTfSZAY",
+            "kanal": "Überfluss",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Kreditkarten-Vergleich 2026: NEUER Testsieger? Die besten kostenlosen Kreditkarten! | Finanzfluss",
+            "url": "https://www.youtube.com/watch?v=jNOYUslvA1I",
+            "kanal": "Finanzfluss",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "0€ Kreditkarten Vergleich (2026) Welche ist die Beste?",
+            "url": "https://www.youtube.com/watch?v=6onQLIHJ-R0",
+            "kanal": "GeldRat",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Kreditkarten Vergleich: Die besten kostenlosen Kreditkarten 2025! | Finanzfluss",
+            "url": "https://www.youtube.com/watch?v=r0VXMVcN1k4",
+            "kanal": "Finanzfluss",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Kreditkarten ohne Auslandsgebühren (2026) Welche lohnt sich wirklich?",
+            "url": "https://www.youtube.com/watch?v=2HuHTzSNDvE",
+            "kanal": "GeldRat",
+            "quelle": "YouTube"
+          }
+        ],
+        "fehler": null
+      }
+    },
+    "github": {
+      "haushaltsbuch": {
+        "treffer": [],
+        "fehler": "gh-Fehler: gh: To use GitHub CLI in a GitHub Actions workflow, set the GH_TOKEN environment variable. Example:"
+      }
+    }
+  }
+}

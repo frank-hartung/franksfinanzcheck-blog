@@ -1842,6 +1842,26 @@ history:
     #Gasrechnung #Heizkosten #GastarifWechseln #StromkostenSenken'
   ref: '117741226897418404'
   ai: true
+- posted_at: '2026-12-07T18:13:18.366677+01:00'
+  channel: mastodon
+  slug: 2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster
+  title: 'Notgroschen: Die Wahrheit über das finanzielle Polster'
+  angle: mythos
+  url: https://mastodon.social/@FranksFinanzcheck/117746146098164722
+  ok: true
+  text: 'Mythos: „Sparen heißt, auf alles zu verzichten.“
+
+
+    Fakt: Ein Notgroschen sollte mindestens drei‑ bis sechs‑mal deine monatlichen
+    Fixkosten betragen – bei 1 000 € Fixausgaben also etwa 3 000 € bis 6 000 €.
+
+
+    https://franksfinanzcheck.de/posts/2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+
+    #Frugalismus #Geldsparen #Tagesgeld #Zinsen'
+  ref: '117746146098164722'
+  ai: false
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -1867,4 +1887,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-06T23:24:19.501323+01:00'
+updated_at: '2026-12-07T18:13:26.432096+01:00'

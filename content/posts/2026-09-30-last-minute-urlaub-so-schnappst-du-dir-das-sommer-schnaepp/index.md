@@ -44,19 +44,8 @@ quellen:
     titel: "BGB § 651r – Insolvenzsicherung. Sicherungsschein"
     url: "https://www.gesetze-im-internet.de/bgb/__651r.html"
     herausgeber: "Bundesministerium der Justiz"
-faktencheck: 2026-11-11
+faktencheck: 2026-12-07
 ---
-
-
-
-
-
-
-
-
-
-
-
 
 ![Merkkarte: Kernaussagen zu Last Minute Urlaub: So findest du echte Reiseschnäppchen](abbildung-merkkarte.svg)
 

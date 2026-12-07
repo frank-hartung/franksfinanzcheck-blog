@@ -60,7 +60,7 @@ faktencheck: 2026-11-23
 kurzantwort: "Wer beim Einzug ohne eigenen Liefervertrag Strom oder Gas verbraucht, kommt in der Regel in die Grundversorgung. Verzögert sich dagegen ein bereits eingeleiteter Anbieterwechsel um wenige Tage, greift typischerweise die Ersatzversorgung. Beide übernimmt der örtliche Grundversorger, aber Preise und Bedingungen können sich unterscheiden."
 ---
 
-Grundversorgung Strom im Check: Du ziehst ein und nutzt Strom oder Gas, obwohl du noch keinen Liefervertrag abgeschlossen hast. Das ist etwas anderes als ein bereits vereinbarter Anbieterwechsel, der sich verzögert. In beiden Fällen kann dich dasselbe Unternehmen beliefern, aber nicht unbedingt zu denselben Preisen und Bedingungen.
+Grundversorgung Strom im Check: Du ziehst ein und nutzt Strom oder Gas, obwohl du noch keinen Liefervertrag abgeschlossen hast. Das ist etwas anderes als ein bereits vereinbarter [Anbieterwechsel](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/), der sich verzögert. In beiden Fällen kann dich dasselbe Unternehmen beliefern, aber nicht unbedingt zu denselben Preisen und Bedingungen.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
@@ -75,7 +75,7 @@ Ein **Sondervertrag** ist dagegen ein bewusst gewählter Liefervertrag außerhal
 
 ### Wann stattdessen die Ersatzversorgung greift
 
-**Ersatzversorgung** kommt zum Beispiel infrage, wenn sich ein bereits eingeleiteter Anbieterwechsel um wenige Tage verzögert. Sie kann auch greifen, wenn dein bisheriger Lieferant nach einer Kündigung seines Netznutzungs- oder Bilanzkreisvertrags nicht mehr liefern kann, etwa infolge einer Insolvenz.
+**Ersatzversorgung** kommt zum Beispiel infrage, wenn sich ein bereits eingeleiteter [Anbieterwechsel](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/) um wenige Tage verzögert. Sie kann auch greifen, wenn dein bisheriger Lieferant nach einer Kündigung seines Netznutzungs- oder Bilanzkreisvertrags nicht mehr liefern kann, etwa infolge einer Insolvenz.
 
 Der Grundversorger kann dafür andere Preise verlangen als in der Grundversorgung. Die Ersatzversorgung endet, sobald die Belieferung auf Grundlage eines neuen Vertrags beginnt, spätestens aber nach drei Monaten ([§ 38 EnWG](https://www.gesetze-im-internet.de/enwg_2005/__38.html)). Die Bundesnetzagentur stellt die [typischen Fälle für Grund- und Ersatzversorgung](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/start.html#doc885782bodyText1) gegenüber. Wenn du dir nicht sicher bist, lass dir vom Grundversorger bestätigen, **welche Versorgungsart ab welchem Datum** für deinen Anschluss gilt.
 

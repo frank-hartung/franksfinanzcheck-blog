@@ -85,3 +85,5 @@
 {"date": "2026-12-04", "mode": "FIX", "healed": 0, "red": 0, "yellow": 0}
 {"date": "2026-12-04", "mode": "FIX+KI", "healed": 0, "red": 0, "yellow": 0}
 {"date": "2026-12-04", "mode": "FIX", "healed": 0, "red": 0, "yellow": 1}
+{"date": "2026-12-07", "mode": "FIX+KI", "healed": 0, "red": 0, "yellow": 0}
+{"date": "2026-12-07", "mode": "FIX", "healed": 0, "red": 0, "yellow": 1}

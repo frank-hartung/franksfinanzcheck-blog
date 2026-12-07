@@ -83,7 +83,7 @@ Ein Check vor der Heizperiode lohnt sich, weil kleine Preisunterschiede bei hohe
 
 Hast du eine Gastherme in der eigenen Wohnung oder ein eigenes Haus, schließt du den Vertrag oft selbst. Dann wählst du Tarif und Anbieter.
 
-Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag meist über den Vermieter oder die Eigentümer. Du bekommst nur eine Abrechnung über die Nebenkosten. Den Versorger kannst du nicht allein wechseln.
+Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag häufig über den Vermieter oder die Eigentümer; das ist jedoch nicht in jedem Fall zwingend, und du erhältst meist nur eine Nebenkostenabrechnung, wobei ein Alleinwechsel des Versorgers selten möglich ist.
 
 | Situation | Dein direkter Hebel |
 |---|---|
@@ -190,7 +190,7 @@ Auch ohne eigenen Gasvertrag kannst du etwas tun. Kontrolliere:
 - angesetzte Brennstoff- und Betriebskosten,
 - Erläuterungen bei Schätzungen.
 
-Bei Fragen kannst du Einsicht in die Belege verlangen. Auffällige Heizkörper, defekte Thermostate oder Zugluft meldest du schnell und schriftlich. Der Vermieter wählt den Vertrag. Du kannst aber auf einen fairen Preis und eine klare Abrechnung achten.
+Bei Fragen kannst du Einsicht in die Belege verlangen. Auffällige Heizkörper, defekte Thermostate oder Zugluft meldest du schnell und schriftlich. Der Vermieter wählt in der Regel den Vertrag, wobei Ausnahmen möglich sind. Du kannst aber auf einen fairen Preis und eine klare Abrechnung achten.
 
 ## Was Haushalte mit eigenem Vertrag beim Tarif prüfen
 
@@ -204,11 +204,11 @@ Vergleiche mit deinem echten Jahresverbrauch. Achte auf:
 - Umfang der [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/),
 - monatliche Zahlung statt Vorkasse.
 
-Die Verbraucherzentrale empfiehlt, Boni im ersten Vergleich zunächst auszublenden. Prüfe Portalangaben immer auch beim Anbieter.
+Es wird empfohlen, Boni im ersten Vergleich zunächst auszublenden. Prüfe Portalangaben immer auch beim Anbieter.
 
 ## Was tun bei einer angekündigten Preiserhöhung?
 
-Lies das Schreiben ganz durch. Laut Bundesnetzagentur muss eine Preisänderung klar angekündigt und begründet sein. Meist darfst du zum Zeitpunkt der Änderung Sonderkündigen – gesetzlich geregelt ist das Sonderkündigungsrecht bei Preiserhöhungen in § 41 Abs. 3 EnWG (Energiewirtschaftsgesetz).
+Lies das Schreiben ganz durch. Laut Bundesnetzagentur sollte eine Preisänderung klar angekündigt und begründet sein; das ist ein Modellwert. Meist darfst du zum Zeitpunkt der Änderung Sonderkündigen – gesetzlich geregelt ist das Sonderkündigungsrecht bei Preiserhöhungen in § 41 Abs. 3 EnWG (Energiewirtschaftsgesetz).
 
 Kündige in diesem Fall selbst, und zwar rechtzeitig. Verlass dich nicht auf den neuen Anbieter, wenn die Frist knapp ist. Heb Schreiben und Kündigungsnachweis gut auf.
 

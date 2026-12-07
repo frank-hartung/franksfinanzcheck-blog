@@ -17,8 +17,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: ff7c6aed9b46736724a73f8c5879fe45ea88993b3b16131f3dcfe25d910de327
-    geprueft_am: 2026-12-04
+    sha256: d9eb7d579ba991f9391d64dfb20fe317eaff7288563952fbf47227d55c2cda06
+    geprueft_am: 2026-12-07
 kurzantwort: "Für einen belastbaren Gasvergleich brauchst du Postleitzahl und echten Jahresverbrauch. Blende Boni zunächst aus, sortiere nach Gesamtpreis und prüfe anschließend Arbeitspreis, Grundpreis, Vertragslaufzeit, Kündigungsfrist und Garantieumfang auf der Anbieterseite. Rechne Jahr eins und das Folgejahr getrennt; meide Vorkasse und unpassende Paketmengen."
 social_posted: true
 keywords: ["Preisgarantie Gas 2026", "Gastarife mit Preisgarantie", "Gaspreise absichern", "Gasanbieter Festpreis", "Heizkosten 2026 senken", "Preisgarantie Gas", "Gasanbieter mit Preisgarantie", "Gaspreisentwicklung 202"]
@@ -274,7 +274,7 @@ Nach der Portalsuche bleiben höchstens drei Kandidaten übrig. Übertrage sie i
 
 Streiche jedes Angebot mit Vorkasse, unklarer Garantie oder einem Preis, der nur durch einen schwer verständlichen Bonus gewinnt. Prüfe bei den übrigen Kandidaten auch, ob der Anbieter den Abschlag monatlich erhebt und ob eine Paketmenge enthalten ist.
 
-Falls zwei Tarife fast gleich teuer sind, gewinnt nicht automatisch der mit dem größten Bonus. Bevorzuge die klarere Klausel, den besseren Preis ohne Bonus und die passendere Kündigungsfrist. Bei den übrigen Tarifen entscheidest du nach Gesamtpreis und gewünschter Sicherheit.
+Falls zwei Tarife fast gleich teuer sind, gewinnt nicht automatisch der mit dem größten Bonus. Bevorzuge die klarere Klausel, den besseren Preis ohne Bonus und die passendere [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/). Bei den übrigen Tarifen entscheidest du nach Gesamtpreis und gewünschter Sicherheit.
 
 Halte auch den Abrufzeitpunkt und deine Postleitzahl fest. So bleibt später klar, für welchen Ort und welchen Verbrauch das Angebot galt. Energiepreise können sich zwischen Suche und Abschluss ändern.
 

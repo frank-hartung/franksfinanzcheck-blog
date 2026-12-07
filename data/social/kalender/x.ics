@@ -6,11 +6,26 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – X (Twitter)
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:x:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-07@franksfina
+UID:x:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo:n
+ utzen:2026-12-07@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261207T181500Z
+DTEND:20261207T183000Z
+SUMMARY:X (Twitter): Grundlast messen: Wie viel Strom verbraucht dein 
+ Haushalt (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
+ el: https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-g
+ rundlast-strom-so-erkennst-du-wo/
+URL:https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gr
+ undlast-strom-so-erkennst-du-wo/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:x:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-08@franksfina
  nzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261207T074500Z
-DTEND:20261207T080000Z
+DTSTAMP:20261207T171327Z
+DTSTART:20261208T074500Z
+DTEND:20261208T080000Z
 SUMMARY:X (Twitter): DSL-Wechselbonus sichern: So sparst du beim Inter
  netvertrag (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -22,10 +37,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
- :nutzen:2026-12-07@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261207T121500Z
-DTEND:20261207T123000Z
+ :nutzen:2026-12-08@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261208T121500Z
+DTEND:20261208T123000Z
 SUMMARY:X (Twitter): Sicher heizen: Welche Kosten sind geschützt (nutz
  en)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -37,10 +52,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nutzen:20
- 26-12-07@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261207T181500Z
-DTEND:20261207T183000Z
+ 26-12-08@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261208T181500Z
+DTEND:20261208T183000Z
 SUMMARY:X (Twitter): Geld abheben im Ausland: Wo die Gebühren wirklich
   entstehen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -51,41 +66,11 @@ URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:x:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo:n
- utzen:2026-12-08@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261208T074500Z
-DTEND:20261208T080000Z
-SUMMARY:X (Twitter): Grundlast messen: Wie viel Strom verbraucht dein 
- Haushalt (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
- el: https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-g
- rundlast-strom-so-erkennst-du-wo/
-URL:https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gr
- undlast-strom-so-erkennst-du-wo/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:x:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterw
- echsel:nutzen:2026-12-08@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261208T121500Z
-DTEND:20261208T123000Z
-SUMMARY:X (Twitter): DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und E
- ffektivpreis (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
- el: https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechse
- ln-praxis-tipps-fuer-den-anbieterwechsel/
-URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
- n-praxis-tipps-fuer-den-anbieterwechsel/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:x:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife
- -fuer-2026:nutzen:2026-12-08@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261208T181500Z
-DTEND:20261208T183000Z
+ -fuer-2026:nutzen:2026-12-09@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261209T074500Z
+DTEND:20261209T080000Z
 SUMMARY:X (Twitter): Preisgarantie Gas: So sicherst du günstige Tarife
   (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -96,26 +81,26 @@ URL:https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:x:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:nutze
- n:2026-12-09@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261209T074500Z
-DTEND:20261209T080000Z
-SUMMARY:X (Twitter): Abos und Verträge: Der stille Posten im Haushalts
- plan (nutzen)
+UID:x:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterw
+ echsel:nutzen:2026-12-09@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261209T121500Z
+DTEND:20261209T123000Z
+SUMMARY:X (Twitter): DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und E
+ ffektivpreis (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
- el: https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-
- stiller-posten-haushaltsplan/
-URL:https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-s
- tiller-posten-haushaltsplan/
+ el: https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechse
+ ln-praxis-tipps-fuer-den-anbieterwechsel/
+URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
+ n-praxis-tipps-fuer-den-anbieterwechsel/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden:nu
  tzen:2026-12-09@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261209T121500Z
-DTEND:20261209T123000Z
+DTSTAMP:20261207T171327Z
+DTSTART:20261209T181500Z
+DTEND:20261209T183000Z
 SUMMARY:X (Twitter): Gasrechnung senken: Welche Fehler lassen sich vor
   (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -126,11 +111,26 @@ URL:https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-f
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:x:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:nutze
+ n:2026-12-10@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261210T074500Z
+DTEND:20261210T080000Z
+SUMMARY:X (Twitter): Abos und Verträge: Der stille Posten im Haushalts
+ plan (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
+ el: https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-
+ stiller-posten-haushaltsplan/
+URL:https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-s
+ tiller-posten-haushaltsplan/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:x:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-ge
- buehren:nutzen:2026-12-09@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261209T181500Z
-DTEND:20261209T183000Z
+ buehren:nutzen:2026-12-10@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261210T121500Z
+DTEND:20261210T123000Z
 SUMMARY:X (Twitter): Kostenloses Girokonto: Ein Konto ohne Gebühren fi
  nden (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -143,9 +143,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet:nut
  zen:2026-12-10@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261210T074500Z
-DTEND:20261210T080000Z
+DTSTAMP:20261207T171327Z
+DTSTART:20261210T181500Z
+DTEND:20261210T183000Z
 SUMMARY:X (Twitter): DSL-Vergleich: So findest du den günstigsten Inte
  rnettarif (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -157,10 +157,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
- :nutzen:2026-12-10@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261210T121500Z
-DTEND:20261210T123000Z
+ :nutzen:2026-12-11@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261211T074500Z
+DTEND:20261211T080000Z
 SUMMARY:X (Twitter): Energiediebe stoppen: So kannst du Stromfresser f
  inden (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -172,10 +172,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier:nutzen:20
- 26-12-10@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261210T181500Z
-DTEND:20261210T183000Z
+ 26-12-11@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261211T121500Z
+DTEND:20261211T123000Z
 SUMMARY:X (Twitter): Haushaltsbuch führen: App\, Excel oder Stift im V
  ergleich (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -188,9 +188,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub:nutzen:20
  26-12-11@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261211T074500Z
-DTEND:20261211T080000Z
+DTSTAMP:20261207T171327Z
+DTSTART:20261211T181500Z
+DTEND:20261211T183000Z
 SUMMARY:X (Twitter): Mietwagen ohne Kautionsfallen: So sparst du im Ur
  laub (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -202,10 +202,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipp
- s:nutzen:2026-12-11@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261211T121500Z
-DTEND:20261211T123000Z
+ s:nutzen:2026-12-12@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261212T074500Z
+DTEND:20261212T080000Z
 SUMMARY:X (Twitter): Frugalismus-Tipps: Mehr Freiheit durch klugen Ver
  zicht (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -217,10 +217,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruen
- gen:nutzen:2026-12-11@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261211T181500Z
-DTEND:20261211T183000Z
+ gen:nutzen:2026-12-12@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261212T121500Z
+DTEND:20261212T123000Z
 SUMMARY:X (Twitter): Preisgarantie Gas: So prüfst du das Schreiben (nu
  tzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -233,9 +233,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet:t
  akeaway:2026-12-12@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261212T074500Z
-DTEND:20261212T080000Z
+DTSTAMP:20261207T171327Z
+DTSTART:20261212T181500Z
+DTEND:20261212T183000Z
 SUMMARY:X (Twitter): DNS-Server wechseln: Datenschutz\, Filter und Ein
  richtung (takeaway)
 DESCRIPTION:Status: geplant\nWinkel: takeaway\nKanal: X (Twitter)\nArt
@@ -247,10 +247,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn:nutzen:202
- 6-12-12@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261212T121500Z
-DTEND:20261212T123000Z
+ 6-12-13@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261213T074500Z
+DTEND:20261213T080000Z
 SUMMARY:X (Twitter): Warmwasser sparen: Was kostet dich eine Dusche? (
  nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -262,10 +262,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke:nutz
- en:2026-12-12@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261212T181500Z
-DTEND:20261212T183000Z
+ en:2026-12-13@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261213T121500Z
+DTEND:20261213T123000Z
 SUMMARY:X (Twitter): WLAN verbessern: So bringst du stabilen Speed in 
  jede Ecke (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -278,9 +278,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen:nutz
  en:2026-12-13@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261213T074500Z
-DTEND:20261213T080000Z
+DTSTAMP:20261207T171327Z
+DTSTART:20261213T181500Z
+DTEND:20261213T183000Z
 SUMMARY:X (Twitter): Lastschrift und Dauerauftrag: Was du prüfen sollt
  est (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -292,10 +292,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-no
- ch-lohnt:nutzen:2026-12-13@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261213T121500Z
-DTEND:20261213T123000Z
+ ch-lohnt:nutzen:2026-12-14@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261214T074500Z
+DTEND:20261214T080000Z
 SUMMARY:X (Twitter): Nachtstrom-Tarife: Wann sich ein Doppeltarifzähle
  r lohnt (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -307,10 +307,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-r
- echte:nutzen:2026-12-13@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261213T181500Z
-DTEND:20261213T183000Z
+ echte:nutzen:2026-12-14@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261214T121500Z
+DTEND:20261214T123000Z
 SUMMARY:X (Twitter): Störung beim Internetanbieter: So sicherst du dei
  ne Rechte (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -323,9 +323,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaep
  pchen:nutzen:2026-12-14@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261214T074500Z
-DTEND:20261214T080000Z
+DTSTAMP:20261207T171327Z
+DTSTART:20261214T181500Z
+DTEND:20261214T183000Z
 SUMMARY:X (Twitter): September-Roadtrip: Clevere Wege zum Mietwagen-Sc
  hnäppchen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -337,10 +337,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-26-handytarif-vergleichen-2026-guenstige-tarife:nutzen:2
- 026-12-14@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261214T121500Z
-DTEND:20261214T123000Z
+ 026-12-15@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261215T074500Z
+DTEND:20261215T080000Z
 SUMMARY:X (Twitter): Handytarife vergleichen: Welches Angebot passt zu
   dir? (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -352,10 +352,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen:nut
- zen:2026-12-14@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261214T181500Z
-DTEND:20261214T183000Z
+ zen:2026-12-15@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261215T121500Z
+DTEND:20261215T123000Z
 SUMMARY:X (Twitter): Kreditkarte vergleichen: Kostenlos und sicher zah
  len (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -368,9 +368,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen:
  nutzen:2026-12-15@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261215T074500Z
-DTEND:20261215T080000Z
+DTSTAMP:20261207T171327Z
+DTSTART:20261215T181500Z
+DTEND:20261215T183000Z
 SUMMARY:X (Twitter): Umzug mit Internet: Anschluss und Rufnummer mitne
  hmen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -382,10 +382,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsu
- m:nutzen:2026-12-15@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261215T121500Z
-DTEND:20261215T123000Z
+ m:nutzen:2026-12-16@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261216T074500Z
+DTEND:20261216T080000Z
 SUMMARY:X (Twitter): Frugalismus für Einsteiger: Mit kleinen Schritten
   sparen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -397,10 +397,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergle
- ich:nutzen:2026-12-15@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261215T181500Z
-DTEND:20261215T183000Z
+ ich:nutzen:2026-12-16@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261216T121500Z
+DTEND:20261216T123000Z
 SUMMARY:X (Twitter): Tagesgeld vergleichen: Was bleibt nach dem Aktion
  szins? (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -413,9 +413,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehle
  r:zahl:2026-12-16@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261216T074500Z
-DTEND:20261216T080000Z
+DTSTAMP:20261207T171327Z
+DTSTART:20261216T181500Z
+DTEND:20261216T183000Z
 SUMMARY:X (Twitter): Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Ü
  berblick (zahl)
 DESCRIPTION:Status: geplant\nWinkel: zahl\nKanal: X (Twitter)\nArtikel
@@ -427,10 +427,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsomm
- er:takeaway:2026-12-16@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261216T121500Z
-DTEND:20261216T123000Z
+ er:takeaway:2026-12-17@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261217T074500Z
+DTEND:20261217T080000Z
 SUMMARY:X (Twitter): Heizungs-Check vor dem Frost: Probelauf\, Thermos
  tate\, Druck (takeaway)
 DESCRIPTION:Status: geplant\nWinkel: takeaway\nKanal: X (Twitter)\nArt
@@ -442,10 +442,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polste
- r:nutzen:2026-12-16@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261216T181500Z
-DTEND:20261216T183000Z
+ r:nutzen:2026-12-17@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261217T121500Z
+DTEND:20261217T123000Z
 SUMMARY:X (Twitter): Notgroschen: Die Wahrheit über das finanzielle Po
  lster (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -458,9 +458,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresse
  r:nutzen:2026-12-17@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261217T074500Z
-DTEND:20261217T080000Z
+DTSTAMP:20261207T171327Z
+DTSTART:20261217T181500Z
+DTEND:20261217T183000Z
 SUMMARY:X (Twitter): Standby-Kosten: Was ein Stromfresser wirklich kos
  tet (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -472,10 +472,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag:nutzen:
- 2026-12-17@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261217T121500Z
-DTEND:20261217T123000Z
+ 2026-12-18@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261218T074500Z
+DTEND:20261218T080000Z
 SUMMARY:X (Twitter): 5 einfache Frugalismus-Tricks für den Alltag: Gel
  d sparen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -487,10 +487,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleu
- nigt:nutzen:2026-12-17@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261217T181500Z
-DTEND:20261217T183000Z
+ nigt:nutzen:2026-12-18@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261218T121500Z
+DTEND:20261218T123000Z
 SUMMARY:X (Twitter): DNS-Hack testen: Antwortzeit statt gefühltem Temp
  o (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -503,9 +503,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026:nu
  tzen:2026-12-18@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261218T074500Z
-DTEND:20261218T080000Z
+DTSTAMP:20261207T171327Z
+DTSTART:20261218T181500Z
+DTEND:20261218T183000Z
 SUMMARY:X (Twitter): 50-30-20-Regel: Beherrsche dein Budget – Fixkoste
  n senken (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -517,10 +517,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhau
- se:nutzen:2026-12-18@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261218T121500Z
-DTEND:20261218T123000Z
+ se:nutzen:2026-12-19@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261219T074500Z
+DTEND:20261219T080000Z
 SUMMARY:X (Twitter): DSL-Tarif für dein Zuhause: Das passende Angebot 
  finden (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -532,10 +532,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich:nutze
- n:2026-12-18@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261218T181500Z
-DTEND:20261218T183000Z
+ n:2026-12-19@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261219T121500Z
+DTEND:20261219T123000Z
 SUMMARY:X (Twitter): Finanzielle Freiheit: Wie du eine Sparroutine auf
  baust (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -548,9 +548,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet:nutzen:
  2026-12-19@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261219T074500Z
-DTEND:20261219T080000Z
+DTSTAMP:20261207T171327Z
+DTSTART:20261219T181500Z
+DTEND:20261219T183000Z
 SUMMARY:X (Twitter): Grundversorgung Strom und Gas: Was sie leistet un
  d kostet (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -562,10 +562,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-golden
- e-jahreszeit:nutzen:2026-12-19@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261219T121500Z
-DTEND:20261219T123000Z
+ e-jahreszeit:nutzen:2026-12-20@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261220T074500Z
+DTEND:20261220T080000Z
 SUMMARY:X (Twitter): Sparen im Herbst: Spartipps für die goldene Jahre
  szeit (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -577,10 +577,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sof
- ort:nutzen:2026-12-19@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261219T181500Z
-DTEND:20261219T183000Z
+ ort:nutzen:2026-12-20@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261220T121500Z
+DTEND:20261220T123000Z
 SUMMARY:X (Twitter): Heizkosten senken: Raumtemperatur\, Lüften\, Heiz
  körper (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -593,9 +593,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug:nu
  tzen:2026-12-20@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261220T074500Z
-DTEND:20261220T080000Z
+DTSTAMP:20261207T171327Z
+DTSTART:20261220T181500Z
+DTEND:20261220T183000Z
 SUMMARY:X (Twitter): Finanzieller Puffer: Der Rechenweg in fünf Minute
  n (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -607,10 +607,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist:nu
- tzen:2026-12-20@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261220T121500Z
-DTEND:20261220T123000Z
+ tzen:2026-12-21@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261221T074500Z
+DTEND:20261221T080000Z
 SUMMARY:X (Twitter): Einlagensicherung: Wie viel Guthaben geschützt is
  t (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -622,10 +622,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsomme
- r-vor:nutzen:2026-12-20@franksfinanzcheck.de
-DTSTAMP:20261206T222420Z
-DTSTART:20261220T181500Z
-DTEND:20261220T183000Z
+ r-vor:nutzen:2026-12-21@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261221T121500Z
+DTEND:20261221T123000Z
 SUMMARY:X (Twitter): Gasrechnung lesen: Zählerstand\, kWh und Abschlag
   einordnen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
@@ -633,6 +633,21 @@ DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
  so-bereitest-du-dich-im-spaetsommer-vor/
 URL:https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senken-s
  o-bereitest-du-dich-im-spaetsommer-vor/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:x:2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklic
+ h:nutzen:2026-12-21@franksfinanzcheck.de
+DTSTAMP:20261207T171327Z
+DTSTART:20261221T181500Z
+DTEND:20261221T183000Z
+SUMMARY:X (Twitter): WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wi
+ rklich? (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: X (Twitter)\nArtik
+ el: https://franksfinanzcheck.de/posts/2026-09-27-wlan-verstaerker-vs
+ -mesh-wlan-was-brauchst-du-wirklich/
+URL:https://franksfinanzcheck.de/posts/2026-09-27-wlan-verstaerker-vs-
+ mesh-wlan-was-brauchst-du-wirklich/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR

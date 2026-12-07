@@ -64,7 +64,7 @@ Ein Gasabschlag ist eine Vorauszahlung. Ob er zu hoch oder zu niedrig ist, häng
 * **Formel:** Jahresverbrauch × Arbeitspreis + 12 × Grundpreis, geteilt durch 12 Monate im Modellfall.
 * Grundversorgung ist oft teurer als selbst gewählte Tarife – prüfen lohnt sich.
 * **[Nachzahlung vermeiden](../../posts/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor/):** Zählerstand regelmäßig ablesen und Abschlag anpassen lassen.
-* Ein Grad weniger Raumtemperatur spart nach Einschätzung der Verbraucherzentralen rund 6 % Heizenergie.
+* Ein Grad weniger Raumtemperatur spart nach Einschätzung der Verbraucherzentralen rund 6 % Heizenergie; das ist ein Modellwert.
 
 
 
@@ -75,7 +75,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 ## Wie setzt sich dein Gasabschlag zusammen?
 
-Dein Gasabschlag ist eine monatliche Anzahlung auf das voraussichtliche Jahresergebnis. Der Anbieter schätzt deinen Verbrauch, rechnet ihn mit deinem Tarif hoch und verteilt die Summe auf die im Vertrag vereinbarte Zahl von Raten (häufig elf oder zwölf). Abgerechnet wird einmal im Jahr anhand des echten Zählerstands.
+Dein Gasabschlag ist eine monatliche Anzahlung auf das voraussichtliche Jahresergebnis. Der Anbieter schätzt deinen Verbrauch, rechnet ihn mit deinem Tarif hoch und verteilt die Summe auf die im Vertrag vereinbarte Zahl von Raten (häufig elf oder zwölf); das ist ein Modellwert. Abgerechnet wird einmal im Jahr anhand des echten Zählerstands.
 
 Zwei Preisbestandteile steuern die Höhe. Der **Arbeitspreis** gilt pro verbrauchter Kilowattstunde. Der **Grundpreis** fällt jeden Monat an, unabhängig vom Verbrauch. Hinzu kommen Steuern, Abgaben und Netzentgelte, die in den Preisen bereits enthalten sind.
 
@@ -109,7 +109,7 @@ Zahlt dein Anbieter mit 150 € im Monat deutlich mehr, verschenkst du ein zins
 
 Der Heizbeginn verschiebt den Zähler in den Schnellgang. Wer seine Zahlen jetzt kennt, reagiert rechtzeitig statt erst bei der Jahresrechnung. Drei Gründe machen den Herbst zum Planungsmonat.
 
- Drittens sitzt du in der Grundversorgung fast sicher im teuersten Tarif des Marktes – und diese Falle lässt sich innerhalb von zwei Wochen verlassen; das ist ein Modellwert.
+ Drittens sitzt du in der Grundversorgung, kann im teureren Tarif des Marktes liegen – und diese Falle lässt sich innerhalb von zwei Wochen verlassen; das ist ein Modellwert.
 
 **Faustregel:** Wer seit über einem Jahr keinen Gastarif mehr verglichen hat, zahlt mit hoher Wahrscheinlichkeit zu viel.
 
@@ -117,9 +117,9 @@ Der Heizbeginn verschiebt den Zähler in den Schnellgang. Wer seine Zahlen jetzt
 
 **Ein höherer Abschlag allein ist noch keine Preiserhöhung.** Prüfe zuerst, ob sich der Arbeitspreis oder der Grundpreis ändert – oder ob dein Anbieter lediglich mit einem höheren Verbrauch rechnet.
 
-Erhöht dein Anbieter außerhalb der Grundversorgung einseitig den vereinbarten Gaspreis, muss er dich als Haushaltskunde grundsätzlich mindestens einen Monat vorher über Anlass, Voraussetzungen und Umfang der Änderung sowie über dein Kündigungsrecht informieren. Nach [§ 41 Abs. 5 EnWG](https://www.gesetze-im-internet.de/enwg_2005/__41.html) kannst du grundsätzlich ohne reguläre Kündigungsfrist zum Zeitpunkt der Änderung kündigen. Die Kündigung muss **vor dem Wirksamwerden der Änderung** beim Anbieter eingehen. In der Grundversorgung gelten eigene Vorgaben; die [Bundesnetzagentur zu Preisen und Abschlägen](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html) erläutert beide Fälle.
+Erhöht dein Anbieter außerhalb der Grundversorgung einseitig den vereinbarten Gaspreis, muss er dich als Haushaltskunde grundsätzlich mindestens einen Monat vorher über Anlass, Voraussetzungen und Umfang der Änderung sowie über dein Kündigungsrecht informieren. Nach [§ 41 Abs. 5 EnWG](https://www.gesetze-im-internet.de/enwg_2005/__41.html) kannst du grundsätzlich ohne reguläre [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) zum Zeitpunkt der Änderung kündigen. Die Kündigung muss **vor dem Wirksamwerden der Änderung** beim Anbieter eingehen. In der Grundversorgung gelten eigene Vorgaben; die [Bundesnetzagentur zu Preisen und Abschlägen](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html) erläutert beide Fälle.
 
-Nicht jede Preisänderung löst ein Sonderkündigungsrecht aus. **§ 41 Abs. 6 EnWG** nennt zwei Ausnahmen: Der Anbieter gibt eine gesetzliche Änderung der Umsatzsteuer unverändert weiter oder er gibt eine Entlastung unverändert weiter, die sich aus dem gesunkenen Gesamtsaldo bestimmter gesetzlich benannter Preisbestandteile ergibt. Daneben erläutert die Bundesnetzagentur den Sonderfall einer separaten Preisanpassungsklausel für hoheitlich bedingte Änderungen.
+Nicht jede Preisänderung löst ein Sonderkündigungsrecht aus. **§ 41 Abs. 6 EnWG** nennt zwei Ausnahmen: Der Anbieter gibt eine gesetzliche Änderung der Umsatzsteuer unverändert weiter oder er gibt eine Entlastung unverändert weiter, die sich aus dem gesunkenen Gesamtsaldo bestimmter gesetzlich benannter Preisbestandteile ergibt. Daneben erläutert die Bundesnetzagentur den Sonderfall einer separaten Preisanpassungsklausel für hoheitlich bedingte [Änderungen](../../posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/).
 
 Notiere das Datum, ab dem die neuen Preise gelten. Schätze mit deinem erwarteten Verbrauch die Jahreskosten aus neuem Arbeits- und Grundpreis und vergleiche sie mit verfügbaren Angeboten. Wenn du das Sonderkündigungsrecht nutzt, kündige selbst nachweisbar und lass dir den Beginn der Anschlussbelieferung bestätigen.
 
@@ -188,7 +188,7 @@ Die Nachzahlung ist fällig, sobald die Jahresrechnung zugestellt ist. Wer eine 
 Die Grundversorgung sichert deine Versorgung auch ohne Vertragswahl ab. Ihre Preise liegen häufig über denen selbst gewählter Tarife. Ein Wechsel in einen aktiv gewählten Tarif ist meist schon nach wenigen Monaten spürbar günstiger.
 
 ### Wie oft sollte ich den Zählerstand ablesen?
-Einmal im Monat reicht völlig aus. Notiere Wert und Datum in einer Tabelle oder fotografiere den Zähler. So erkennst du Entwicklungen früh und hast bei der Jahresrechnung eigene Belege in der Hand.
+Einmal im Monat reicht in vielen Fällen aus; das ist ein Modellwert. Notiere Wert und Datum in einer Tabelle oder fotografiere den Zähler. So erkennst du Entwicklungen früh und hast bei der Jahresrechnung eigene Belege in der Hand.
 
 ### Droht bei einem Anbieterwechsel eine Versorgungslücke?
 Nein. Fällt der neue Anbieter aus oder verzögert sich etwas, springt automatisch die Grundversorgung ein. Das Gas fließt also immer weiter. Du solltest lediglich Tarife mit langer Laufzeit und Vorkasse meiden.
