@@ -31,7 +31,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 911c44e65cedf6264248a8c9b73dabfd24015dea322bbf689015e3cffc00b027
     geprueft_am: 2026-11-22
-faktencheck: 2026-11-09
+faktencheck: 2026-12-07
 kurzantwort: "Ob sich ein Stromtarifwechsel im Herbst lohnt, entscheidet nicht eine unsichere Preisprognose, sondern der Vergleich deiner aktuellen Jahresabrechnung mit verfügbaren Wahltarifen. Prüfe Arbeitspreis, Grundpreis, Laufzeit und den Umfang einer eingeschränkten Preisgarantie, bevor deine Kündigungsfrist abläuft."
 faktenfrische_aliases:
   - "2026-11-09-strompreis-2026-herbst-check-fuer-deine-stromkosten"
@@ -49,7 +49,6 @@ quellen:
     url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     herausgeber: "Bundesnetzagentur"
 ---
-
 
 Draußen färben sich die Blätter bunt und die Tage werden kürzer.  
 Während du die Heizung langsam hochdrehst, landet oft Post in deinem Briefkasten.  

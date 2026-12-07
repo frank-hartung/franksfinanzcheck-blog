@@ -1,16 +1,16 @@
 {
   "slug": "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
   "titel": "Last Minute Urlaub: So findest du echte Reiseschnäppchen",
-  "erzeugt": "2026-11-11 12:06 UTC",
+  "erzeugt": "2026-12-07 16:09 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 28 Tagen (Intervall 30 Tage)",
-    "alter_tage": 28,
+    "grund": "frisch geprüft vor 26 Tagen (Intervall 30 Tage)",
+    "alter_tage": 26,
     "intervall": 30,
-    "frist": "2026-11-13",
-    "restlaufzeit": 2
+    "frist": "2026-12-11",
+    "restlaufzeit": 4
   },
   "geo": {
     "punkte": 6,
@@ -39,39 +39,76 @@
       "herausgeber": "Verbraucherzentrale",
       "rang": 2,
       "zitierbar": false
+    },
+    {
+      "titel": "Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel",
+      "datum": "Mon, 30 Nov 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband fordert die Bundesregierung auf, einen Margendeckel für Sprit und Heizöl einzuführen. Statt die Preise an der Tankstelle zu deckeln, sollten überhöhte Gewinnmargen von Raffinerien begrenzt werden. Verbraucher:innen würden dadurch wirksamer entlastet als durch den geplanten Spritpreisdeckel. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Bahnpreise: Werbung günstig, Realität teurer?",
+      "url": "https://www.vzbv.de/pressemitteilungen/bahnpreise-werbung-guenstig-realitaet-teurer",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Eine Langzeituntersuchung des Verbraucherzentrale Bundesverbands (vzbv) zeigt, dass verschiedenste Einflussfaktoren die Ticketpreise im Fernverkehr bestimmen können. Dabei zeigt sich, dass die Preisgestaltung für Verbraucher:innen mitunter intransparent und schwer nachvollziehbar sein kann.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten",
+      "url": "https://www.vzbv.de/urteile/unfaire-klauseln-den-reisebedingungen-fuer-aida-kreuzfahrten",
+      "datum": "Mon, 07 Sep 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Rostock hat nach einer Verbraucherzentrale-Klage drei Klauseln des Kreuzfahrtveranstalter AIDA Cruises für unwirksam erklärt. Unter anderem darf der Veranstalter Mehrkosten infolge einer Quarantäne nicht auf die Passagiere abwälzen.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Flugpreis-Werbung darf keine Rabatte für kostenpflichtiges Bonusprogramm enthalten",
+      "url": "https://www.vzbv.de/urteile/flugpreis-werbung-darf-keine-rabatte-fuer-kostenpflichtiges-bonusprogramm-enthalten",
+      "datum": "Wed, 17 Jun 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Landgericht Berlin hat der spanischen Fluggesellschaft Volotea S.L. verboten, im Internet mit Flugpreisen zu werben, die nur für Mitglieder ihres kostenpflichtigen Kundenbindungsprogramms gelten.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Behauptung, dass Nachlässe von bis zu 50 % nur Einzelfälle sind, wird ohne Quellenangabe präsentiert.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+      "text": "Keine Quelle für die Angabe, dass Nachlässe von bis zu 50 % nur Einzelfälle sind.",
+      "stelle": "Nachlässe von bis zu 50 % sind Einzelfälle, keine verlässliche Erwartung",
+      "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Definition des Begriffs „Last Minute“ (maximal 14 Tage zwischen Buchung und Abreise) wird mit dem Deutschen Reiseverband angegeben, jedoch fehlt ein Nachweis.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-    },
-    {
-      "typ": "luecke",
-      "text": "Hinweis auf § 651r BGB (Insolvenzsicherung bei Pauschalreisen) enthält keinen Verweis auf eine Rechtsquelle oder Verbraucherzentrale‑Information.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-    },
-    {
-      "typ": "praezision",
-      "text": "Aussage, dass der „beste Zeitpunkt zum Buchen“ ein Modellwert sei, bleibt vage und ohne messbare Daten oder Studien untermauert.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-    },
-    {
-      "typ": "praezision",
-      "text": "Angabe, dass Preisalarme keinen Tiefstpreis garantieren, wird nicht durch konkrete Zahlen oder Vergleichsstudien belegt.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+      "text": "Keine Quelle für die Definition von „Last Minute“ als maximal 14 Tage zwischen Buchung und Abreise.",
+      "stelle": "Der Deutsche Reiseverband definiert Last Minute so: höchstens 14 Tage zwischen Buchung und Abreise; das ist ein Modellwert",
+      "beleg": ""
     }
   ],
-  "fehler": [
-    "Verbraucherzentrale – Reise: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "9b40b227c873706c977355ceb637c72916b53c4428c526e7e9d5a8f9829bed77",
-  "text_sha256": "81a7302bb30d96dcadd0086a4b4afc9b69ad155868c200e99480f330cfaa49b1",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
+  "fehler": [],
+  "fassung_sha256": "9915b17cd5ddaf49c99c939aaa63ba93658badba00ef14885f5b7199f6d45145",
+  "text_sha256": "4da94256267297dfc94bd42227a369ff27a90c2e0394b6be2461f6b36a32ba5b",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

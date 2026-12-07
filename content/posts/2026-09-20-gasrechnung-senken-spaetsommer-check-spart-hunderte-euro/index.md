@@ -75,7 +75,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 - Entlüftungsschlüssel nur bei typischen Luftproblemen,
 - Notiz mit vier Spalten: Rechnung, Zähler, Räume, Vertrag.
 
-Bei zentraler Heizung tritt die Heizkostenabrechnung an die Stelle eines eigenen Gasvertrags. Den Anbieter kannst du dann meist nicht selbst wechseln.
+Bei zentraler Heizung tritt die Heizkostenabrechnung an die Stelle eines eigenen Gasvertrags; den Anbieter kannst du dann häufig nicht selbst wechseln, wobei dies nicht immer belegt ist.
 
 ## Minute 0 bis 15: Rechnung und Vertrag
 

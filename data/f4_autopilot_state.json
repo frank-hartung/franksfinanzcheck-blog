@@ -1,0 +1,58 @@
+{
+ "befunde": {
+  "15d4cb6e0ced7db9fe34": {
+   "fassung": "14e28099c382b7ea69b57a5e8cf34d9c57dc6ef2ce377398bdaa410d6567e22e",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
+   "versuche": 1,
+   "zuletzt": "2026-12-07"
+  },
+  "2d01dc2629ad9c81f569": {
+   "fassung": "89d2e9caf3fef1639b751fc4ff2aeb3ab9b505f0d27595fa42da5d1c52453439",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
+   "versuche": 1,
+   "zuletzt": "2026-12-07"
+  },
+  "2eaf11bd229f7172ddeb": {
+   "fassung": "89d2e9caf3fef1639b751fc4ff2aeb3ab9b505f0d27595fa42da5d1c52453439",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
+   "versuche": 1,
+   "zuletzt": "2026-12-07"
+  },
+  "3a607c5a8d1ea38f6b9c": {
+   "fassung": "a174c1b9a660d5baedcb3ada5f853d238846d9718a0fc72a7a15c186bf36b4ad",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
+   "versuche": 1,
+   "zuletzt": "2026-12-07"
+  },
+  "3fd64026f55df4965cc9": {
+   "fassung": "89d2e9caf3fef1639b751fc4ff2aeb3ab9b505f0d27595fa42da5d1c52453439",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
+   "versuche": 1,
+   "zuletzt": "2026-12-07"
+  },
+  "cbc90c8599328f2fab9b": {
+   "fassung": "54b5fa8da5e1284c3bd6ea5556e10214fe074dba13fd4a81f914fbe25aaac2d8",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
+   "versuche": 1,
+   "zuletzt": "2026-12-07"
+  }
+ },
+ "letzter_lauf": {
+  "am": "2026-12-07",
+  "artikel_geaendert": 4,
+  "erledigt": 45,
+  "geprueft": 427,
+  "korrigiert": 9,
+  "offen": 367,
+  "offen_nachher": 392,
+  "offen_vorher": 446,
+  "unklar": 6
+ },
+ "schema": 1
+}
