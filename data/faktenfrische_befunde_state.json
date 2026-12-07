@@ -1,11 +1,11 @@
 {
-  "erzeugt": "2026-12-07T11:06:05Z",
+  "erzeugt": "2026-12-07T11:12:59Z",
   "stichtag": "2026-12-07",
-  "offen": 429,
-  "seiten": 104,
+  "offen": 435,
+  "seiten": 106,
   "live_seiten": 59,
   "live_befunde": 238,
-  "ueberholt": 320,
+  "ueberholt": 319,
   "ohne_fassung": 5,
   "seite_fehlt": 0,
   "entfallen": 3,
@@ -115,6 +115,8 @@
     "2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss": 5,
     "2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt": 4,
     "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt": 5,
+    "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats": 3,
+    "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich": 3,
     "frugalismus": 3,
     "internet-dsl": 2,
     "konto-karten": 2,
@@ -2957,17 +2959,6 @@
       "nicht_entscheidbar_grund": ""
     },
     {
-      "slug": "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist",
-      "id": "5c096f87730532352820",
-      "typ": "luecke",
-      "text": "Gesetze nennen konkrete Auszahlungsfristen im Einlagensicherungsfall.",
-      "beleg": "",
-      "alter_tage": 14,
-      "fassung_status": "ueberholt",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
       "slug": "2026-11-23-photovoltaik-lohnt-sich-eine-solaranlage-2026",
       "id": "2f7f57dfb8da49a297be",
       "typ": "luecke",
@@ -3865,6 +3856,17 @@
       "text": "Selbstständige sollten sechs‑ bis zwölf‑Monats‑Ausgaben als Reserve planen",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
       "alter_tage": 16,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist",
+      "id": "5c096f87730532352820",
+      "typ": "luecke",
+      "text": "Gesetze nennen konkrete Auszahlungsfristen im Einlagensicherungsfall.",
+      "beleg": "",
+      "alter_tage": 14,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -4844,6 +4846,72 @@
       "text": "Fast die Hälfte der Haushalte (49 %) kennt den Unterschied zwischen Grundversorgung und Sonderverträgen nicht; eine explizite Abgrenzung fehlt im Ratgeber.",
       "beleg": "",
       "alter_tage": 1,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
+      "id": "2d2e36a405dcc778427b",
+      "typ": "luecke",
+      "text": "5G ist längst keine Zukunftsmusik mehr. Im Jahr 2026 ist die Abdeckung in Deutschland sehr weit fortgeschritten.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "alter_tage": 0,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
+      "id": "338fa44e8f897cb6c530",
+      "typ": "luecke",
+      "text": "Regelmäßiges Prüfen der Mobilfunkkosten senkt die monatlichen Fixkosten dauerhaft.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "alter_tage": 0,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
+      "id": "90034cbc0f7553090ad3",
+      "typ": "luecke",
+      "text": "Seit Ende 2021 darf die Mitnahme der Rufnummer zu einem anderen Anbieter für dich nichts mehr kosten.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "alter_tage": 0,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
+      "id": "322d9a4f30f54092a766",
+      "typ": "luecke",
+      "text": "Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve zu ermitteln.",
+      "beleg": "",
+      "alter_tage": 0,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
+      "id": "acba89193b1cc19309b2",
+      "typ": "luecke",
+      "text": "Die pauschale Empfehlung von drei Monaten (Annahme) dient nur als grobe Orientierung.",
+      "beleg": "",
+      "alter_tage": 0,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
+      "id": "e89f7062136b15dde8b1",
+      "typ": "luecke",
+      "text": "Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft durch Inflation.",
+      "beleg": "",
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
