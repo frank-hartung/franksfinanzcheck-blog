@@ -37,3 +37,7 @@
 {"ts": "2026-12-07T18:48:20+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-DCAO6hmh", "empfaenger": "7d5fbdcccb6a9895", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
 {"ts": "2026-12-07T18:52:30+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-L6ufTnh-", "empfaenger": "0b9db2e916f00d7c", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
 {"ts": "2026-12-07T18:54:12+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-FBCY3eJA", "empfaenger": "9f49267debe25b0e", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
+{"ts": "2026-12-07T19:05:44+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-gSHxxkne", "empfaenger": "2f7ae8827e213297", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
+{"ts": "2026-12-07T19:05:50+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-vuVd33YU", "empfaenger": "5767fce5165edec9", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
+{"ts": "2026-12-07T19:05:56+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-3E7DvBGm", "empfaenger": "02355205e662d4f2", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
+{"ts": "2026-12-07T19:06:01+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-XrO489mB", "empfaenger": "cb154bfb94b8a091", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
