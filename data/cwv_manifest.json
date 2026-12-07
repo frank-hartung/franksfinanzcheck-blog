@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "verdict": "GREEN",
   "build_measured": true,
   "strict_build": true,
   "static": {
-    "total_img_bytes": 75335555,
-    "count_img": 2860,
-    "count_covers": 2835,
+    "total_img_bytes": 71393280,
+    "count_img": 2710,
+    "count_covers": 2685,
     "worst_cover_bytes": 129237
   },
   "public": {
@@ -15,7 +15,7 @@
     "css_files": 0,
     "js_bytes": 506454,
     "css_bytes": 0,
-    "html_bytes": 52179276,
+    "html_bytes": 52180394,
     "inline_styles": 0,
     "blocking_js": 0,
     "inline_js": 298,
