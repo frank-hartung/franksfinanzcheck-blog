@@ -77,3 +77,5 @@
 {"ts": "2026-12-07T23:14:47+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-MUf-lHD8", "empfaenger": "776a45b8a3d037c8", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
 {"ts": "2026-12-07T23:42:02+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-wV4k3Dvr", "empfaenger": "b09f5cdfb838ce80", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
 {"ts": "2026-12-07T23:42:08+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-MUf-lHD8", "empfaenger": "776a45b8a3d037c8", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
+{"ts": "2026-12-07T23:42:32+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-MUf-lHD8", "empfaenger": "776a45b8a3d037c8", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
+{"ts": "2026-12-07T23:42:38+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-47isJed7", "empfaenger": "2a0688cbf404ddb7", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
