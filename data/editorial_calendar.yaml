@@ -1,9 +1,9 @@
-generated_at: '2026-12-06T12:36:53Z'
-start_date: '2026-12-07'
+generated_at: '2026-12-07T14:11:59Z'
+start_date: '2026-12-08'
 cadence: Mo/Mi/Fr · 2–3 Artikel/Tag (DAUERVORGABE)
 slots:
-- date: '2026-12-07'
-  weekday: Mon
+- date: '2026-12-09'
+  weekday: Wed
   slot: 1
   topic: 'Grundversorgung raus: So entkommst du dem teuersten Stromtarif'
   pillar: strom-sparen
@@ -23,8 +23,8 @@ slots:
 
     - [news] Im Herbst und Winter flattern die meisten Nachzahlungen der Energieversorger
     ins Haus – der beste Zeitpunkt für einen Tarifcheck ist aber schon vorher.'
-- date: '2026-12-09'
-  weekday: Wed
+- date: '2026-12-11'
+  weekday: Fri
   slot: 2
   topic: 'Ökostrom wechseln: Günstig und seriös im Vergleich'
   pillar: strom-sparen
@@ -47,8 +47,8 @@ slots:
     - [trending] Zwischen variablen Tarifen und Festpreisverträgen gibt es 2026 wieder
     größere Preisunterschiede – pauschale Empfehlungen greifen hier zu kurz, es kommt
     auf den eigenen Verbrauch an.'
-- date: '2026-12-11'
-  weekday: Fri
+- date: '2026-12-14'
+  weekday: Mon
   slot: 3
   topic: 'Kfz-Versicherung wechseln zum 1. Januar: Diese Fristen gelten'
   pillar: versicherungen
@@ -57,8 +57,6 @@ slots:
   cta: Jetzt Kfz-Versicherung vergleichen
   research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
     Fakten erfinden):
-
-    - [niche_hook] Kfz-Versicherung vergleichen und sparen
 
     - [news] Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende
     – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
@@ -69,9 +67,12 @@ slots:
     statt sie automatisch zu verlängern.
 
     - [pain_point] Policen werden automatisch verlängert und Jahr für Jahr teurer
-    – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.'
-- date: '2026-12-14'
-  weekday: Mon
+    – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.
+
+    - [news] Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das
+    erstbeste Ergebnis nimmt, lässt oft bares Geld liegen.'
+- date: '2026-12-16'
+  weekday: Wed
   slot: 4
   topic: 'Jahresrückblick Versicherungen: Diese Policen prüfst du im Dezember'
   pillar: versicherungen
@@ -94,9 +95,54 @@ slots:
 
     - [news] Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das
     erstbeste Ergebnis nimmt, lässt oft bares Geld liegen.'
-- date: '2026-12-16'
-  weekday: Wed
+- date: '2026-12-18'
+  weekday: Fri
   slot: 5
+  topic: 'Riester-Rente: Lohnt sie sich 2026 noch?'
+  pillar: konto-karten
+  source: topics
+  campaign: null
+  cta: Jetzt bei CHECK24 vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [pain_point] Kreditkarten mit Gebühren und Fremdwährungsentgelt fressen im Urlaub
+    unbemerkt Geld – ein Kostenvergleich lohnt sich vor jeder Reise.
+
+    - [trending] Kontoführungsgebühren und Bedingungen für kostenlose Girokonten ändern
+    sich bei vielen Banken deutlich häufiger als früher – ein Vergleich lohnt sich
+    inzwischen öfter als nur beim Kontowechsel.
+
+    - [trending] Bei Tagesgeld und Zinsangeboten lohnt sich aktuell besonders der
+    genaue Blick auf Lockangebote mit befristeten Neukunden-Zinsen, die nach wenigen
+    Monaten wieder fallen.
+
+    - [pain_point] Kontoführungsgebühren steigen oft schleichend – wer nicht jährlich
+    vergleicht, zahlt für Leistungen, die es anderswo gratis gibt.'
+- date: '2026-12-21'
+  weekday: Mon
+  slot: 6
+  topic: Internet-Tarife im Vergleich
+  pillar: internet-dsl
+  source: topics
+  campaign: null
+  cta: Jetzt bei CHECK24 vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [trending] Beim Internet-Tarif zahlen viele Haushalte für mehr Bandbreite, als
+    sie im Alltag tatsächlich nutzen – ein realistischer Bedarfscheck spart oft mehr
+    als der reine Anbieterwechsel.
+
+    - [pain_point] Viele zahlen für Internet-Bandbreite, die sie nie nutzen – die
+    Rechnung bleibt hoch, der Speed trotzdem mau.
+
+    - [viral_outlier] Den richtigen DSL-Tarif finden: Geschwindigkeit richtig wählen
+
+    - [viral_outlier] Internet und DSL wechseln: Praxis-Tipps ohne Ausfall'
+- date: '2026-12-23'
+  weekday: Wed
+  slot: 7
   topic: Energieeffiziente Geräte für dein Zuhause
   pillar: strom-sparen
   source: topics
@@ -116,10 +162,51 @@ slots:
 
     - [trending] Rund um den Jahreswechsel kündigen viele Grundversorger ihre Preise
     neu an – das ist traditionell das größte Zeitfenster für einen günstigeren Wechsel.'
-- date: '2026-12-18'
+- date: '2026-12-25'
   weekday: Fri
-  slot: 6
-  topic: 'Taschengeld für Kinder: So lernst du den Umgang mit Geld'
+  slot: 8
+  topic: Internet-Speed optimieren mit dem richtigen Router
+  pillar: internet-dsl
+  source: topics
+  campaign: null
+  cta: Jetzt bei CHECK24 vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [evergreen] Router-Position optimieren: Mehr Empfang ohne neues Gerät
+
+    - [pain_point] Viele zahlen für Internet-Bandbreite, die sie nie nutzen – die
+    Rechnung bleibt hoch, der Speed trotzdem mau.
+
+    - [viral_outlier] Den richtigen DSL-Tarif finden: Geschwindigkeit richtig wählen
+
+    - [viral_outlier] Internet und DSL wechseln: Praxis-Tipps ohne Ausfall'
+- date: '2026-12-28'
+  weekday: Mon
+  slot: 9
+  topic: Reiseversicherungen im Test
+  pillar: versicherungen
+  source: topics
+  campaign: kfz-wechselsaison-2027
+  cta: Jetzt Kfz-Versicherung vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [evergreen] Günstige Reiseversicherungen für den Urlaub vergleichen
+
+    - [pain_point] Policen werden automatisch verlängert und Jahr für Jahr teurer
+    – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.
+
+    - [news] Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende
+    – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
+    statt sie automatisch zu verlängern.
+
+    - [news] Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das
+    erstbeste Ergebnis nimmt, lässt oft bares Geld liegen.'
+- date: '2026-12-30'
+  weekday: Wed
+  slot: 10
+  topic: 'Reparatur statt Wegwerfen: Wann sich das noch rechnet'
   pillar: frugalismus
   source: topics
   campaign: null
@@ -134,12 +221,11 @@ slots:
     - [pain_point] Frugalismus wird oft als reiner Verzicht missverstanden – dabei
     geht es um bewussten Konsum, nicht um Askese.
 
-    - [news] Rund um den Jahreswechsel kündigen viele Grundversorger ihre Preise neu
-    an – das ist traditionell das größte Zeitfenster für einen günstigeren Wechsel.'
-- date: '2026-12-21'
-  weekday: Mon
-  slot: 7
-  topic: 'Auslandskrankenversicherung für Familien: Was sie kosten darf'
+    - [niche_hook] Ein Jahr ohne neue Kleidung kaufen: Die 365-Tage-Herausforderung'
+- date: '2027-01-01'
+  weekday: Fri
+  slot: 11
+  topic: Günstige Reisezeitpunkte für den Urlaub
   pillar: mietwagen
   source: topics
   campaign: null
@@ -147,60 +233,17 @@ slots:
   research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
     Fakten erfinden):
 
-    - [niche_hook] 5 Fehler beim Mietwagen-Buchen und wie du sie vermeidest
-
-    - [niche_hook] Carsharing statt eigenem Wagen: So rechnest du nach
-
     - [evergreen] Flugverspätung: So bekommst du deine Entschädigung
 
     - [pain_point] Mietwagen-Buchungen mit hoher Kaution und versteckten Zusatzgebühren
-    verderben die Urlaubskasse – die Fallen liegen im Kleingedruckten.'
-- date: '2026-12-23'
-  weekday: Wed
-  slot: 8
-  topic: 'Balkonkraftwerk-Förderung: Diese Zuschüsse gibt es noch'
-  pillar: strom-sparen
-  source: topics
-  campaign: winter-energie-2026-27
-  cta: Jetzt Strom- & Gaspreise vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
+    verderben die Urlaubskasse – die Fallen liegen im Kleingedruckten.
 
-    - [news] Zwischen variablen Tarifen und Festpreisverträgen gibt es 2026 wieder
-    größere Preisunterschiede – pauschale Empfehlungen greifen hier zu kurz, es kommt
-    auf den eigenen Verbrauch an.
+    - [viral_outlier] Spätsommer-Schnäppchen: Mietwagen jetzt günstig buchen
 
-    - [evergreen] Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler noch lohnt
-
-    - [trending] Zwischen variablen Tarifen und Festpreisverträgen gibt es 2026 wieder
-    größere Preisunterschiede – pauschale Empfehlungen greifen hier zu kurz, es kommt
-    auf den eigenen Verbrauch an.
-
-    - [pain_point] Im Herbst flattern die meisten Strom-Nachzahlungen ins Haus – oft
-    merken Haushalte erst dann, dass ihr Tarif zu teuer geworden ist.'
-- date: '2026-12-25'
-  weekday: Fri
-  slot: 9
-  topic: Die besten DSL-Tarife für Zuhause und unterwegs
-  pillar: internet-dsl
-  source: topics
-  campaign: null
-  cta: Jetzt bei CHECK24 vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
-
-    - [pain_point] Viele zahlen für Internet-Bandbreite, die sie nie nutzen – die
-    Rechnung bleibt hoch, der Speed trotzdem mau.
-
-    - [viral_outlier] Internet und DSL wechseln: Praxis-Tipps ohne Ausfall
-
-    - [viral_outlier] Den richtigen DSL-Tarif finden: Geschwindigkeit richtig wählen
-
-    - [pain_point] Funklöcher in Wohnung oder Homeoffice nerven täglich – oft liegt
-    es nicht am Anbieter, sondern an Router und WLAN-Aufbau.'
-- date: '2026-12-28'
+    - [niche_hook] Dein Mietwagen im Ausland am besten buchen'
+- date: '2027-01-04'
   weekday: Mon
-  slot: 10
+  slot: 12
   topic: 'Handyvertrag wechseln: Wann sich der Wechselbonus wirklich lohnt'
   pillar: internet-dsl
   source: topics
@@ -219,43 +262,3 @@ slots:
     als der reine Anbieterwechsel.
 
     - [evergreen] Router-Position optimieren: Mehr Empfang ohne neues Gerät'
-- date: '2026-12-30'
-  weekday: Wed
-  slot: 11
-  topic: Mietwagen-Kosten im Ausland minimieren
-  pillar: mietwagen
-  source: topics
-  campaign: null
-  cta: Jetzt bei CHECK24 vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
-
-    - [pain_point] Mietwagen-Buchungen mit hoher Kaution und versteckten Zusatzgebühren
-    verderben die Urlaubskasse – die Fallen liegen im Kleingedruckten.
-
-    - [viral_outlier] Spätsommer-Schnäppchen: Mietwagen jetzt günstig buchen
-
-    - [niche_hook] 5 Fehler beim Mietwagen-Buchen und wie du sie vermeidest
-
-    - [niche_hook] Carsharing statt eigenem Wagen: So rechnest du nach'
-- date: '2027-01-01'
-  weekday: Fri
-  slot: 12
-  topic: '5G-Router als DSL-Ersatz: Für wen sich der Wechsel lohnt'
-  pillar: internet-dsl
-  source: topics
-  campaign: null
-  cta: Jetzt bei CHECK24 vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
-
-    - [trending] Beim Internet-Tarif zahlen viele Haushalte für mehr Bandbreite, als
-    sie im Alltag tatsächlich nutzen – ein realistischer Bedarfscheck spart oft mehr
-    als der reine Anbieterwechsel.
-
-    - [pain_point] Viele zahlen für Internet-Bandbreite, die sie nie nutzen – die
-    Rechnung bleibt hoch, der Speed trotzdem mau.
-
-    - [evergreen] Router-Position optimieren: Mehr Empfang ohne neues Gerät
-
-    - [viral_outlier] Den richtigen DSL-Tarif finden: Geschwindigkeit richtig wählen'

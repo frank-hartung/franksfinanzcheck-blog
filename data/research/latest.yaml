@@ -1,5 +1,5 @@
-generated_at: '2026-12-06T12:36:53Z'
-day: '2026-12-06'
+generated_at: '2026-12-07T14:11:59Z'
+day: '2026-12-07'
 mode: deterministic
 teams:
   trending:
@@ -251,60 +251,57 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 5 Fehler beim Mietwagen-Buchen und wie du sie vermeidest
+  - topic: Dein Mietwagen im Ausland am besten buchen
     pillar: mietwagen
     signal: niche_hook
-    source: topics:5 Fehler beim Mietwagen-Buchen und wie du sie vermeidest
+    source: topics:Dein Mietwagen im Ausland am besten buchen
     score: 0.55
     keywords:
     - Mietwagen
-    - Fehler
-    - vermeiden
-  - topic: 'Carsharing statt eigenem Wagen: So rechnest du nach'
-    pillar: mietwagen
+    - Ausland
+    - Buchen
+  - topic: Die besten DSL-Tarife für Zuhause und unterwegs
+    pillar: internet-dsl
     signal: niche_hook
-    source: 'topics:Carsharing statt eigenem Wagen: So rechnest du nach'
+    source: topics:Die besten DSL-Tarife für Zuhause und unterwegs
     score: 0.55
     keywords:
-    - Carsharing Kosten
-    - Auto teilen
-    - Zweitwagen vermeiden
-  - topic: Kfz-Versicherung vergleichen und sparen
-    pillar: versicherungen
+    - DSL-Tarife
+    - Zuhause
+    - unterwegs
+  - topic: 'Ein Jahr ohne neue Kleidung kaufen: Die 365-Tage-Herausforderung'
+    pillar: frugalismus
     signal: niche_hook
-    source: topics:Kfz-Versicherung vergleichen und sparen
+    source: 'topics:Ein Jahr ohne neue Kleidung kaufen: Die 365-Tage-Herausforderung'
+    score: 0.55
+    keywords: []
+  - topic: 'Energieeffizienz im Haushalt: 5 einfache Maßnahmen'
+    pillar: strom-sparen
+    signal: niche_hook
+    source: 'topics:Energieeffizienz im Haushalt: 5 einfache Maßnahmen'
     score: 0.55
     keywords:
-    - Kfz Versicherung wechseln
-    - Autoversicherung vergleichen
-    - Sparmethoden Auto
-  - topic: 'Kontowechselservice nutzen: So zieht dein Gehalt automatisch um'
-    pillar: konto-karten
+    - Energieeffizienz
+    - Haushalt
+    - Energie sparen
+  - topic: 'Störung beim Internetanbieter: Diese Rechte hast du'
+    pillar: internet-dsl
     signal: niche_hook
-    source: 'topics:Kontowechselservice nutzen: So zieht dein Gehalt automatisch um'
+    source: 'topics:Störung beim Internetanbieter: Diese Rechte hast du'
     score: 0.55
     keywords:
-    - Kontowechselservice
-    - Gehalt umziehen
-    - Bank wechseln Hilfe
-  - topic: Kreditkarten mit guten Rewards-Programmen
-    pillar: konto-karten
+    - Internetstörung Rechte
+    - Minderung Internetausfall
+    - Anbieter Entschädigung
+  - topic: 'Taschengeld für Kinder: So lernst du den Umgang mit Geld'
+    pillar: frugalismus
     signal: niche_hook
-    source: topics:Kreditkarten mit guten Rewards-Programmen
+    source: 'topics:Taschengeld für Kinder: So lernst du den Umgang mit Geld'
     score: 0.55
     keywords:
-    - Kreditkarte
-    - Rewards-Programm
-    - Kartenvergleich
-  - topic: Last-Minute Urlaubsangebote sichern
-    pillar: mietwagen
-    signal: niche_hook
-    source: topics:Last-Minute Urlaubsangebote sichern
-    score: 0.55
-    keywords:
-    - Last Minute Urlaub
-    - Reiseangebote günstig
-    - Sommerurlaub Schnäppchen
+    - Taschengeld Kinder
+    - Geld lernen
+    - Haushaltsgeld Familie
 live_web:
   enabled: false
   findings: []
