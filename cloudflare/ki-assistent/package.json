@@ -11,7 +11,7 @@
     "test": "node --test"
   },
   "devDependencies": {
-    "wrangler": "^4.166.0"
+    "wrangler": "^4.169.1"
   },
   "overrides": {
     "undici": "7.30.1",
