@@ -169,7 +169,7 @@ Nutze dafür ein Unterkonto deiner Bank oder ein kostenloses [Tagesgeldkonto](..
 
 Viele Betriebe zahlen im November ein Weihnachtsgeld. Dieses Geld ist eine Chance, kein Freibrief. Teile es deshalb vorher auf, nicht danach.
 
-Eine einfache Drittel‑Regel wird häufig empfohlen; ein Drittel geht in das Fest, ein Drittel auf das Tagesgeld, ein Drittel tilgt teure Schulden; das ist ein Modellwert. Hast du keinen Kredit, wandert dieser Teil in deinen [Notgroschen](././posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/).
+Eine einfache Drittel‑Regel wird häufig empfohlen; ein Drittel geht in das Fest, ein Drittel auf das Tagesgeld, ein Drittel tilgt teure Schulden; das ist ein Modellwert. Hast du keinen Kredit, wandert dieser Teil in deinen [Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/).
 
 Ein Beispiel mit 900 € netto: 300 € für das Fest, 300 € als Rücklage, 300 € gegen den Dispo; das ist eine Modellannahme. Damit senkst du die Zinsen im Januar und hast das Fest trotzdem bezahlt. Wer alles sofort ausgibt, spürt im Februar nichts mehr davon.
 

@@ -24,6 +24,7 @@ import os
 import sys
 import tempfile
 import unittest
+import unittest.mock
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -137,6 +138,66 @@ class F4Autopilot(unittest.TestCase):
         inhalt = ROH.replace("145 €", "150 €")
         self.assertIsNone(ap.fortgeltung(BEFUND, ROH, alt, Historie(inhalt)))
         self.assertIsNone(ap.fortgeltung(BEFUND, ROH, None, Historie(typo)))
+
+
+class AutopilotReparatur0712(unittest.TestCase):
+    """07.12.2026: Der Autopilot hat main zweimal gebrochen – nie wieder.
+
+    1. Glätten machte aus `](../../posts/…)` ein `](././posts/…)` → toter Link,
+       Qualitäts-Gate rot.
+    2. Ein Register-Befund (#1072) wurde deterministisch „erledigt“, obwohl der
+       Rückfallschutz ihn bei fehlendem Anker offen verlangt → Deploy rot.
+    """
+
+    ROH = ("---\ntitle: \"Test\"\ndraft: false\n---\n\n## Budget\n\n"
+           "Bewährt hat sich eine einfache Drittel-Regel für jedes Fest. Hast du keinen "
+           "Kredit, wandert dieser Teil in deinen [Notgroschen](../../posts/2026-09-20-puffer/).\n")
+
+    def test_glaetten_laesst_linkziele_und_code_stehen(self):
+        roh = "---\ntitle: x\n---\n\nSatz.. Siehe [A](../../posts/a/) .  Code `x..y`.\n"
+        neu = ap._zeile_glaetten(roh, roh.index("Satz"))
+        self.assertIn("](../../posts/a/)", neu)
+        self.assertIn("`x..y`", neu)
+        self.assertIn("Satz. Siehe", neu)            # Glätten wirkt weiter im Fließtext
+
+    def test_korrektur_neben_link_behaelt_ziel(self):
+        alt = "Bewährt hat sich eine einfache Drittel-Regel für jedes Fest."
+        neu, warum = ap.korrektur_anwenden(
+            self.ROH, alt, "Eine einfache Drittel-Regel ist ein Modellwert.")
+        self.assertIsNotNone(neu, warum)
+        self.assertIn("](../../posts/2026-09-20-puffer/)", neu)
+
+    def test_schutznetz_verwirft_jede_linkziel_aenderung(self):
+        with unittest.mock.patch.object(
+                ap, "_zeile_glaetten",
+                side_effect=lambda text, idx: text.replace("../../posts", "././posts")):
+            neu, warum = ap.korrektur_anwenden(
+                self.ROH, "Bewährt hat sich eine einfache Drittel-Regel für jedes Fest.",
+                "Eine einfache Drittel-Regel ist ein Modellwert.")
+        self.assertIsNone(neu)
+        self.assertIn("Linkziele", warum)
+
+    def test_satz_streichen_darf_link_nur_entfernen(self):
+        neu, _ = ap.satz_streichen(self.ROH, "Bewährt hat sich eine einfache Drittel-Regel")
+        self.assertIsNotNone(neu)
+        self.assertFalse(ap._linkziele(neu) - ap._linkziele(self.ROH))
+
+    def test_register_befund_wird_nicht_deterministisch_geschlossen(self):
+        befund = {"id": "785eee76d888bb05ad96", "typ": "luecke", "stelle": "",
+                  "text": "Kilometerpauschale 0,20 €/km ohne Quelle"}
+        kw = dict(geschuetzt=True, anbieter=[], state={}, heute=dt.date(2026, 12, 7),
+                  fassung="f", einstellungen={}, nur_deterministisch=True)
+        ergebnis, grund, _ = ap.befund_bearbeiten(befund, self.ROH, register_befund=True, **kw)
+        self.assertEqual(ergebnis, "offen")
+        self.assertIn("Register", grund)
+        # Gegenprobe: derselbe Befund ohne Register-Bindung wird erledigt (Wert fehlt).
+        ergebnis, _, _ = ap.befund_bearbeiten(befund, self.ROH, register_befund=False, **kw)
+        self.assertEqual(ergebnis, "erledigt")
+
+    def test_register_ids_kommen_aus_allen_registern(self):
+        ids = ap.register_befund_ids()
+        self.assertIn("785eee76d888bb05ad96", ids)
+        self.assertGreater(len(ids), 50)
 
 
 class AlarmRouterRuhe(unittest.TestCase):

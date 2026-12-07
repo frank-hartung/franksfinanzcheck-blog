@@ -53,6 +53,7 @@ import datetime as dt
 import json
 import os
 import re
+from collections import Counter
 import sys
 import tempfile
 from pathlib import Path
@@ -343,6 +344,8 @@ def korrektur_anwenden(roh: str, alt: str, neu: str) -> tuple[str | None, str]:
         vorher, nachher = frontmatter(roh), frontmatter(kandidat)
     except Exception as exc:  # noqa: BLE001
         return None, f"Frontmatter danach ungültig ({exc.__class__.__name__})"
+    if _linkziele(kandidat) != _linkziele(roh):
+        return None, "Linkziele würden verändert – Korrektur verworfen"
     geaendert = {k for k in set(vorher) | set(nachher) if vorher.get(k) != nachher.get(k)}
     if geaendert - {"description", "kurzantwort", "pin_description"}:
         return None, f"Frontmatter-Felder verändert: {sorted(geaendert)}"
@@ -354,16 +357,43 @@ def korrektur_anwenden(roh: str, alt: str, neu: str) -> tuple[str | None, str]:
     return kandidat, "ok"
 
 
+# Link-Ziele, Inline-Code, Autolinks und nackte URLs sind kein Fließtext.
+# REPARATUR 07.12.2026: Das Glätten machte aus `](../../posts/…)` ein
+# `](././posts/…)` (Regel „doppelte Satzzeichen“) – ein toter interner Link,
+# Qualitäts-Gate rot. Diese Spannen werden vor dem Glätten maskiert.
+_GESCHUETZTE_SPANNE = re.compile(r"\]\([^)\s]*\)|`[^`\n]*`|<[^>\n]*>|https?://\S+")
+_LINKZIEL = re.compile(r"\]\(([^)\s]*)\)")
+
+
+def _linkziele(text: str) -> Counter:
+    """Alle Markdown-Linkziele als Multimenge (Schutznetz gegen Link-Drift)."""
+    return Counter(_LINKZIEL.findall(text or ""))
+
+
+def _ohne_spannen(text: str, glaetten) -> str:
+    teile: list[str] = []
+
+    def maske(m: re.Match) -> str:
+        teile.append(m.group(0))
+        return f"\x00{len(teile) - 1}\x00"
+
+    maskiert = glaetten(_GESCHUETZTE_SPANNE.sub(maske, text))
+    return re.sub(r"\x00(\d+)\x00", lambda m: teile[int(m.group(1))], maskiert)
+
+
 def _zeile_glaetten(text: str, idx: int) -> str:
     """Doppelte Leerzeichen/verwaiste Satzzeichen in der geänderten Zeile."""
     start, ende = _zeile_um(text, min(idx, max(len(text) - 1, 0)))
     zeile = text[start:ende]
     einzug = re.match(r"^\s*(?:[-*+]\s+|\d+\.\s+)?", zeile).group(0)
-    rest = zeile[len(einzug):]
-    rest = re.sub(r" {2,}", " ", rest)
-    rest = re.sub(r"\s+([.,;:!?])", r"\1", rest)
-    rest = re.sub(r"([.;:,])\1+", r"\1", rest)
-    rest = re.sub(r"^[;,.:]\s*", "", rest).strip()
+
+    def glaetten(rest: str) -> str:
+        rest = re.sub(r" {2,}", " ", rest)
+        rest = re.sub(r"\s+([.,;:!?])", r"\1", rest)
+        rest = re.sub(r"([.;:,])\1+", r"\1", rest)
+        return re.sub(r"^[;,.:]\s*", "", rest).strip()
+
+    rest = _ohne_spannen(zeile[len(einzug):], glaetten)
     if not rest:
         # Leere Zeile oder verwaister Listenpunkt: ganze Zeile entfernen.
         weg_ende = ende + 1 if ende < len(text) else ende
@@ -403,6 +433,8 @@ def satz_streichen(roh: str, stelle: str) -> tuple[str | None, str]:
         return None, "Zahl der Stelle bleibt in der Zeile stehen"
     kandidat = roh[:z_start] + neu_zeile + roh[z_ende:]
     kandidat = _zeile_glaetten(kandidat, z_start)
+    if _linkziele(kandidat) - _linkziele(roh):
+        return None, "Linkziel würde verändert – nicht gestrichen"
     return kandidat, "ok"
 
 
@@ -488,6 +520,19 @@ def schutz_slugs(root: Path = ROOT) -> dict[str, str]:
             if slug not in schutz and slug in text:
                 schutz[slug] = f"Regressionstest {test.name}"
     return schutz
+
+
+def register_befund_ids(root: Path = ROOT) -> set[str]:
+    """Alle Befund-IDs der Rückfallschutz-Register (fail-closed wie schutz_slugs)."""
+    import yaml  # noqa: PLC0415
+    ids: set[str] = set()
+    for reg in sorted((root / "data").glob("faktenfrische_befunde_*.yaml")):
+        try:
+            daten = yaml.safe_load(reg.read_text(encoding="utf-8")) or {}
+        except Exception as exc:  # noqa: BLE001
+            raise AutopilotFehler(f"{reg.name} nicht lesbar ({exc.__class__.__name__})") from exc
+        ids |= {str(e["id"]) for e in daten.get("befunde") or [] if isinstance(e, dict) and e.get("id")}
+    return ids
 
 
 # ----------------------------------------------------------------------
@@ -699,7 +744,8 @@ def befund_bearbeiten(befund: dict, roh: str, *, geschuetzt: bool,
                       zaehler: dict | None = None,
                       ki_budget: int | None = None,
                       alte_entscheidung: dict | None = None,
-                      historie: "Historie | None" = None) -> tuple[str, str, str]:
+                      historie: "Historie | None" = None,
+                      register_befund: bool = False) -> tuple[str, str, str]:
     """(ergebnis, begründung, neuer Rohtext). ergebnis ∈ erledigt|korrigiert|unklar|offen.
 
     Deterministische Schlüsse kosten nichts und laufen immer; nur KI-Aufrufe
@@ -709,6 +755,15 @@ def befund_bearbeiten(befund: dict, roh: str, *, geschuetzt: bool,
     fort = fortgeltung(befund, roh, alte_entscheidung, historie)
     if fort:
         return "erledigt", fort, roh
+    if register_befund:
+        # REPARATUR 07.12.2026: Die Rückfallschutz-Register (#911/#996/#1072)
+        # verlangen, dass ein Register-Befund mit verschwundenem Anker als
+        # „überholt“ offen bleibt, bis ein Mensch die neue Fassung prüft
+        # (test_faktenfrische_1072). Ein deterministisches „erledigt“ hat am
+        # 07.12. den Deploy blockiert. Automatisch ist hier nur die Fortgeltung
+        # einer menschlichen Entscheidung bei reiner Typografie-Änderung.
+        return "offen", ("Register-Befund (Rückfallschutz): automatisch nur "
+                         "Fortgeltung – sonst bleibt er offen"), roh
     urteil, grund = deterministisch(befund, roh)
     if urteil == "erledigt":
         return "erledigt", grund, roh
@@ -823,6 +878,7 @@ def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = 
         -max((b.get("alter_tage") or 0) for b in gruppen[s]), s))
     anbieter = [] if nur_deterministisch else ki_anbieter()
     schutz = schutz_slugs()
+    register_ids = register_befund_ids()
     alte = _alte_entscheidungen(aliases)
     historie = Historie()
     state = state_laden()
@@ -848,7 +904,8 @@ def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = 
                     heute=heute, fassung=fassung, einstellungen=einstellungen,
                     chat=chat, nur_deterministisch=nur_deterministisch,
                     zaehler=zaehler, ki_budget=max_befunde,
-                    alte_entscheidung=alte.get((slug, b["id"])), historie=historie)
+                    alte_entscheidung=alte.get((slug, b["id"])), historie=historie,
+                    register_befund=b["id"] in register_ids)
             except AutopilotFehler as exc:
                 bilanz["fehler"].append(f"{slug} · {b['id']}: {exc}")
                 ergebnis, begruendung = "offen", str(exc)
@@ -941,6 +998,12 @@ def selftest() -> int:
            "Ein Haus braucht 18.000 kWh im Jahr; das ist ein Modellwert.\n")
     # Zahlen & Normalisierung
     soll(zahlen("18.000 kWh und 14,9 % sowie 0,130 €") >= {"18000", "14.9", "0.13"}, "Zahlen-Normalform")
+    # Link-Ziele überleben das Glätten (Reparatur 07.12.2026, toter Link `././posts`)
+    lroh = "---\ntitle: x\n---\n\nSatz.. Mehr im [Puffer](../../posts/a/) .\n"
+    soll("](../../posts/a/)" in _zeile_glaetten(lroh, lroh.index("Satz")), "Glätten verändert Linkziel")
+    soll(korrektur_anwenden("---\ntitle: x\n---\n\nEin langer Satz ohne Link hier. [x](../../a/)\n",
+                            "Ein langer Satz ohne Link hier.", "Ein Satz.")[0] is not None,
+         "Korrektur neben Link verworfen")
     soll(norm("[Preisgarantie](../x/) und\u00a0Laufzeit") == "preisgarantie und laufzeit", "Link-Normalform")
     # Deterministisch: Stelle weg + Zahl weg → erledigt
     b1 = {"id": "a", "typ": "praezision", "stelle": "Die Ersparnis liegt bei 99 € pro Tag.", "text": "x"}
