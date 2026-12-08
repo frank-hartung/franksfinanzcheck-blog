@@ -2,7 +2,7 @@
   "target": 6,
   "ready": 0,
   "pool_size": 12,
-  "generated_at": "2026-12-08T03:33:41Z",
+  "generated_at": "2026-12-08T11:54:41Z",
   "candidates": [
     {
       "slug": "2026-12-07-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
@@ -211,9 +211,9 @@
     {
       "slug": "2026-12-07-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
       "ready": false,
-      "sha256": "fa59e0417cec64e3519a7a6b119cb5b79ba35c905d0666796e4f4703191da82d",
+      "sha256": "fe508100dc6f29ad4fc4b281294d399d0f26775107734f1704a2fbd50e6cc472",
       "flesch": 68.4,
-      "measured_at": "2026-12-08T03:33:41Z",
+      "measured_at": "2026-12-08T11:54:41Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 4 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wer nur alle 3 Monate seinen Zähler scannt, verliert den Bezug zum Alltag.",
       "details": [
         "RS5: 4 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wer nur alle 3 Monate seinen Zähler scannt, verliert den Bezug zum Alltag."
@@ -276,21 +276,12 @@
   ],
   "measurement": {
     "kind": "partial",
-    "run_id": "47979154188",
+    "run_id": "48054094908",
     "run_attempt": "1"
   },
   "recert": {
-    "at": "2026-12-08T03:33:41Z",
+    "at": "2026-12-08T11:54:41Z",
     "renewed": [
-      "2026-12-07-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
-      "2026-12-07-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
-      "2026-12-07-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
-      "2026-12-07-heizperiode-beginn-2026-warum-der-gas-check-im-oktober",
-      "2026-12-07-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-      "2026-12-07-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
-      "2026-12-07-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
-      "2026-12-07-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
-      "2026-12-07-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "2026-12-07-stromspar-apps-so-findest-du-stromfresser-im-haushalt"
     ],
     "tool": "scripts/reserve_recert.py"
