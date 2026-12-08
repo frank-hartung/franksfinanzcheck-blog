@@ -20,6 +20,12 @@ test.describe('Startseite', () => {
     await expect(page.getByRole('link', { name: 'Fixkosten-Check starten' })).toHaveAttribute('href', /\/cockpit\/$/);
     await expect(page.getByRole('heading', { name: 'Weitere Spartipps', exact: true })).toBeVisible();
 
+    const einstieg = page.getByRole('region', { name: 'Du brauchst kein Vorwissen – nur eine Rechnung.' });
+    await expect(einstieg).toBeVisible();
+    await expect(einstieg.getByRole('listitem')).toHaveCount(3);
+    await expect(einstieg.getByRole('link', { name: /Schritt-für-Schritt-Anleitung/ })).toHaveAttribute('href', /\/start\/$/);
+    await expect(page.getByRole('link', { name: 'Einfacher Einstieg' })).toHaveAttribute('href', /\/start\/$/);
+
     // Teaser: Pager zeigt 8 Beiträge pro Seite – mindestens 6 erwartet
     const teasers = page.locator('article.post-entry');
     expect(await teasers.count(), 'Startseite: Artikel-Teaser sichtbar').toBeGreaterThanOrEqual(6);
@@ -29,6 +35,18 @@ test.describe('Startseite', () => {
     const datenschutz = page.locator('a[href*="/datenschutz"]');
     expect(await impressum.count(), 'Impressum-Link vorhanden').toBeGreaterThan(0);
     expect(await datenschutz.count(), 'Datenschutz-Link vorhanden').toBeGreaterThan(0);
+  });
+
+  test('Anfänger-Anleitung erklärt sicheren Start, Begriffe und KI-Einsatz', async ({ page }) => {
+    await page.goto('/start/');
+    await expect(page).toHaveTitle(/einfacher Einstieg/i);
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Neu hier?');
+    await expect(page.getByRole('heading', { name: 'In drei kleinen Schritten anfangen' })).toBeVisible();
+    const anleitung = page.locator('#main-content');
+    await expect(anleitung.getByRole('link', { name: /Fixkosten-Cockpit/ })).toHaveAttribute('href', /\/cockpit\/$/);
+    await expect(anleitung.getByRole('link', { name: /kostenlosen Werkzeugen/ })).toHaveAttribute('href', /\/werkzeuge\/$/);
+    await expect(page.getByText(/mit KI erstellt oder bearbeitet/i)).toBeVisible();
+    await expect(page.getByText(/keine individuelle Finanz-, Steuer- oder Rechtsberatung/i)).toBeVisible();
   });
 
   test('Bildpriorität folgt der echten Sichtbarkeit: Listen lazy, Artikel eager', async ({ page }) => {
