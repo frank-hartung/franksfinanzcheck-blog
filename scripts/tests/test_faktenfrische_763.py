@@ -142,6 +142,59 @@ def ausstehende_f4_folgepruefung(befund, entscheidungen, fassungen, aliases):
     return False
 
 
+def gehaltener_entwurfsbefund(befund, *, ist_entwurf, live_slugs, gate_befunde):
+    """Ein neuer Befund an einem ENTWURF, den das Publish-Gate nachweislich hält.
+
+    KI-Autopilot (D24, 08.12.2026): Beide Artikel stehen in diesem Test, also
+    verbietet `f4_autopilot.schutz_slugs()` jede automatische Textänderung an
+    ihnen. Verlangt ein neuer Befund am Entwurf eine Korrektur, könnte sie nur
+    ein Mensch vornehmen – bis dahin wäre die ganze Suite und damit jeder Merge
+    (D11) rot, ohne dass ein Leser etwas davon sieht. Der Leserschutz entsteht
+    nämlich nicht hier, sondern am Publish-Gate (`fakten_befund_failures`,
+    #912): Kein Entwurf mit offenem Fachbefund wird veröffentlicht.
+
+    Gehalten heißt deshalb streng: (1) die Seite ist laut Frontmatter ein
+    Entwurf UND steht nicht im Live-Bestand des Scorecard-Siegels; (2) das
+    Publish-Gate meldet für genau diesen Slug genau diese Befund-ID. Ein
+    Werkzeugfehler des Gates ist nie „gehalten“ (der Aufrufer übergibt dann
+    nichts). Ein neuer Befund an einer Live-Seite bleibt unverändert rot.
+    """
+    slug = befund.get('slug')
+    befund_id = str(befund.get('id') or '')
+    if not ist_entwurf or not befund_id or slug in live_slugs:
+        return False
+    return any(str(grund).startswith(f'{befund_id} (')
+               for grund in (gate_befunde.get(slug) or []))
+
+
+class Faktenfrische763GehaltenerEntwurfTests(unittest.TestCase):
+    """Gegenproben: „gehalten“ ist kein Freibrief für Live-Seiten oder Lücken im Gate."""
+
+    def setUp(self):
+        self.befund = {'slug': '2026-10-14-beispiel', 'id': 'befund-1'}
+        self.gate = {'2026-10-14-beispiel': ['befund-1 (luecke): Beispielsatz.']}
+
+    def pruefe(self, *, befund=None, ist_entwurf=True, live_slugs=(), gate=None):
+        return gehaltener_entwurfsbefund(
+            self.befund if befund is None else befund, ist_entwurf=ist_entwurf,
+            live_slugs=set(live_slugs), gate_befunde=self.gate if gate is None else gate)
+
+    def test_entwurf_den_das_gate_haelt_ist_gehalten(self):
+        self.assertTrue(self.pruefe())
+
+    def test_live_seite_bleibt_rot(self):
+        self.assertFalse(self.pruefe(live_slugs={'2026-10-14-beispiel'}))
+        self.assertFalse(self.pruefe(ist_entwurf=False))
+
+    def test_ohne_passende_gate_meldung_bleibt_rot(self):
+        self.assertFalse(self.pruefe(gate={}))
+        self.assertFalse(self.pruefe(gate={'2026-10-14-beispiel': ['befund-2 (luecke): x']}))
+        self.assertFalse(self.pruefe(gate={'2026-10-14-anderer': ['befund-1 (luecke): x']}))
+        # Präfix-Falle: „befund-1“ darf nicht an „befund-10“ hängen bleiben.
+        self.assertFalse(self.pruefe(gate={'2026-10-14-beispiel': ['befund-10 (luecke): x']}))
+        self.assertFalse(self.pruefe(befund={'slug': '2026-10-14-beispiel', 'id': ''}))
+
+
 class Faktenfrische763FolgepruefungTests(unittest.TestCase):
     """Gegenproben: Die F4-Unterscheidung ist kein Freibrief für neue Funde."""
 
@@ -537,7 +590,10 @@ class Faktenfrische763MetaTests(unittest.TestCase):
         dieser Test noch die neun Text-Invarianten ersetzen.
 
         Ein neuer/erneut gemeldeter Befund ohne passend gebundene Entscheidung
-        macht diese Regression weiterhin rot. Bereits früher entschiedene,
+        macht diese Regression weiterhin rot – außer an einem Entwurf, den das
+        Publish-Gate nachweislich mit genau diesem Befund hält
+        (`gehaltener_entwurfsbefund`, KI-Autopilot D24); auch er muss in der
+        Befundakte stehen. Bereits früher entschiedene,
         heute fassungsoffene Fälle müssen dagegen im echten Ledger, in der
         Befundakte und (bei Live-Seiten) in der F4-Vorlage erscheinen. Die
         Arbeitslisten-Trennung von #1126 bleibt unabhängig davon geschützt.
@@ -555,19 +611,41 @@ class Faktenfrische763MetaTests(unittest.TestCase):
                          'Die Gleis-Sicht darf offene Befunde nicht ausblenden')
         folge = [e for e in offen if ausstehende_f4_folgepruefung(
             e, entscheidungen, fassungen, aliases)]
-        neu = [e for e in offen if e not in folge]
-        self.assertFalse(neu, f'Neuer oder erneut gemeldeter Befund: {neu}')
+        live = akte.live_seiten()
+        kandidaten = [e for e in offen if e not in folge]
+        gehalten, gate_hinweis = [], ''
+        if kandidaten:
+            import publish_gate
+            gate_befunde, gate_warnung, gate_fehler = publish_gate.fakten_befund_failures(
+                sorted({e['slug'] for e in kandidaten}))
+            if gate_fehler:
+                gate_befunde, gate_hinweis = {}, f' (Publish-Gate nicht beweisbar: {gate_warnung})'
+            entwurf = {}
+            for e in kandidaten:
+                if e['slug'] not in entwurf:
+                    try:
+                        fm, _ = read(e['slug'])
+                        entwurf[e['slug']] = (fm or {}).get('draft') is True
+                    except (FileNotFoundError, ValueError):
+                        entwurf[e['slug']] = False
+            gehalten = [e for e in kandidaten if gehaltener_entwurfsbefund(
+                e, ist_entwurf=entwurf[e['slug']], live_slugs=live,
+                gate_befunde=gate_befunde)]
+        neu = [e for e in kandidaten if e not in gehalten]
+        self.assertFalse(neu, f'Neuer oder erneut gemeldeter Befund: {neu}{gate_hinweis}')
 
         status = json_load(ROOT / 'data' / 'faktenfrische_befunde_state.json')
         akten_ids = {(e.get('slug'), e.get('id')) for e in status.get('befunde', [])}
         f4_text = (ROOT / 'F4-ENTSCHEIDUNGSVORLAGE.md').read_text(encoding='utf-8')
-        live = akte.live_seiten()
         for eintrag in folge:
             self.assertIn((eintrag['slug'], eintrag['id']), akten_ids,
                           'Offene Folgeprüfung fehlt in der Befundakte')
             if eintrag['slug'] in live:
                 self.assertIn(eintrag['id'], f4_text,
                               'Offener Live-Befund fehlt in der F4-Vorlage')
+        for eintrag in gehalten:
+            self.assertIn((eintrag['slug'], eintrag['id']), akten_ids,
+                          'Gehaltener Entwurfsbefund fehlt in der Befundakte')
 
         self.assertFalse(eintraege_in_offen((HEIZ, REISE)),
                          "Frisch geprüfte Seite steht als ARBEIT in `offen` "
