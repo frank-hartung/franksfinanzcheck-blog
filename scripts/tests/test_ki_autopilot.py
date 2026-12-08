@@ -70,6 +70,35 @@ class F4Autopilot(unittest.TestCase):
     def test_selbsttest(self):
         self.assertEqual(ap.selftest(), 0)
 
+    def test_fokus_kerne_werden_zuerst_entschieden(self):
+        """#763: Neue Befunde auf HEIZ/REISE dürfen nicht hinter dem
+        Backlog sortieren – sonst steht die Fokus-Regression tagelang rot,
+        während das KI-Budget (30/lauf) die Gruppe nie erreicht."""
+        gruppen = {
+            "2026-01-01-alter-backlogartikel": [{"alter_tage": 90}],
+            "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen":
+                [{"alter_tage": 0}],
+            "2026-10-14-heizperiode-vorbereiten-im-spaetsommer": [{"alter_tage": 0}],
+        }
+        folge = ap.reihenfolge_gruppen(gruppen, lambda s: True)
+        self.assertEqual(folge[:2], [
+            "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
+            "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
+        ])
+        self.assertEqual(folge[-1], "2026-01-01-alter-backlogartikel")
+        # Die Kadenz datiert Entwürfe um (10-24 → 10-25): Kern bleibt Fokus.
+        self.assertEqual(
+            ap.kern_von("2026-10-24-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen"),
+            "strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen")
+        self.assertIn(
+            ap.kern_von("2026-10-24-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen"),
+            ap.FOKUS_KERNE)
+        # Fokus-Kerne stehen auch bei ausgeschaltetem Live-Zuerst voran
+        # (die Regression hängt nicht an der Liveness).
+        self.assertEqual(
+            ap.reihenfolge_gruppen(gruppen, lambda s: False)[:2],
+            folge[:2])
+
     def test_neue_zahlen_links_und_quellen_sind_verboten(self):
         alt = "Die Ersparnis liegt bei 145 € pro Woche."
         for neu in ("Die Ersparnis liegt bei 160 € pro Woche.",

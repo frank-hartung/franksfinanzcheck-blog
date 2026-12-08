@@ -8,7 +8,7 @@ _Stand 2026-12-08 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 |---|---|
 | Offene Befunde | 341 |
 | Seiten betroffen | 102 (davon live: 53) |
-| Text seit dem Befund geändert | 232 |
+| Text seit dem Befund geändert | 240 |
 | Altbestand ohne Fassungs-Hash | 5 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
 | Entfallen (Beitrag entfernt, s. data/faktenfrische_entfernt.yaml) | 3 |
@@ -35,7 +35,7 @@ _Stand 2026-12-08 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 237 von 341 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 245 von 341 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -893,14 +893,14 @@ Seite: `2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen`
 | `843ec148e23841b7bf35` | luecke | 33 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der als Handlungsschritt empfohlene '4K-Prüfpfad' wird im Text nicht erläutert und ist in der genannten Quelle nicht enthalten. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `def43a04853be4c35f7f` | luecke | 33 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Preisprognose (Anstieg in den letzten 3 Wochen) und der empfohlene Buchungsvorlauf (3-4 Wochen) sind Marktdaten ohne Beleg durch die Fachquelle. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `f064ea49ccefde26aef9` | praezision | 33 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Das Versprechen, CHECK24 vergleiche 'alle großen Anbieter', ist ein Vollständigkeitsversprechen ohne Nennung von Auswahlkriterien oder der Marktabdeckung. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `9d7beece3f3b4d9525a9` | praezision | 3 T | Text unverändert seit dem Befund | Die Zusicherung eines 'ehrlichen Preises' auf Portalen ignoriert die rechtliche Praxis intransparenter Preisgestaltung in der Reisebranche. | – |
-| `cbc38336cac13950beaf` | praezision | 3 T | Text unverändert seit dem Befund | Die Behauptung geräteabhängiger Preise (Handy vs. Tablet) ist eine Marktdaten-Aussage ohne Beleg oder eigene Messung. | – |
-| `f8974e370153e12df1f8` | praezision | 3 T | Text unverändert seit dem Befund | Das Versprechen einer Marktübersicht ('viele Firmen auf einen Blick') ist ohne Nennung von Auswahlkriterien unpräzise; Portale zeigen systembedingt nur eine Auswahl. | – |
-| `1557c4212c1192d74934` | praezision | 2 T | Text unverändert seit dem Befund | Die Aussage zum Endpreis vernachlässigt, dass Preiswerbung laut Rechtsprechung keine Rabatte enthalten darf, die an kostenpflichtige Programme gebunden sind. | – |
-| `7a68e4da8a1609e645cc` | luecke | 2 T | Text unverändert seit dem Befund | Die pauschale Ersparnis von 10 bis 20 % in kleinen Städten ist ein Marktfakt ohne Referenzwert; die Themen-Übersicht der Quelle belegt keine konkreten Prozentwerte. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `846d558b185b948e8fc0` | luecke | 2 T | Text unverändert seit dem Befund | Die Angabe zu Preissteigerungen in den letzten drei Wochen ist ein Marktdatum ohne Beleg; die angegebene Quelle ist eine allgemeine Übersichtsseite ohne diese Daten. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `da07e6bf34ab969f5c4b` | luecke | 2 T | Text unverändert seit dem Befund | Die saisonale Preisprognose für eine Buchung drei Monate im Voraus ist ohne Datenbasis oder wörtliche Fundstelle in der genannten Quelle aufgeführt. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `f16af03f7c4758cae21c` | praezision | 2 T | Text unverändert seit dem Befund | Das Versprechen eines ehrlichen Endpreises ist ohne Hinweis auf intransparente Preisgestaltungen in der Reisebranche unpräzise. | – |
+| `9d7beece3f3b4d9525a9` | praezision | 3 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Zusicherung eines 'ehrlichen Preises' auf Portalen ignoriert die rechtliche Praxis intransparenter Preisgestaltung in der Reisebranche. | – |
+| `cbc38336cac13950beaf` | praezision | 3 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Behauptung geräteabhängiger Preise (Handy vs. Tablet) ist eine Marktdaten-Aussage ohne Beleg oder eigene Messung. | – |
+| `f8974e370153e12df1f8` | praezision | 3 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Das Versprechen einer Marktübersicht ('viele Firmen auf einen Blick') ist ohne Nennung von Auswahlkriterien unpräzise; Portale zeigen systembedingt nur eine Auswahl. | – |
+| `1557c4212c1192d74934` | praezision | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Aussage zum Endpreis vernachlässigt, dass Preiswerbung laut Rechtsprechung keine Rabatte enthalten darf, die an kostenpflichtige Programme gebunden sind. | – |
+| `7a68e4da8a1609e645cc` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die pauschale Ersparnis von 10 bis 20 % in kleinen Städten ist ein Marktfakt ohne Referenzwert; die Themen-Übersicht der Quelle belegt keine konkreten Prozentwerte. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `846d558b185b948e8fc0` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Angabe zu Preissteigerungen in den letzten drei Wochen ist ein Marktdatum ohne Beleg; die angegebene Quelle ist eine allgemeine Übersichtsseite ohne diese Daten. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `da07e6bf34ab969f5c4b` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die saisonale Preisprognose für eine Buchung drei Monate im Voraus ist ohne Datenbasis oder wörtliche Fundstelle in der genannten Quelle aufgeführt. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `f16af03f7c4758cae21c` | praezision | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Das Versprechen eines ehrlichen Endpreises ist ohne Hinweis auf intransparente Preisgestaltungen in der Reisebranche unpräzise. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 785eee76d888bb05ad96 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"

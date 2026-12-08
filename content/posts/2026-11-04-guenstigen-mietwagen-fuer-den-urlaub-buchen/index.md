@@ -85,8 +85,9 @@ Viele Verträge haben Tücken. Das steht oft im Kleingedruckten. Achte auf die K
 Andere Regeln sind oft teuer. Manche Firmen füllen den Tank für dich auf. Dafür verlangen sie hohe Preise. Das ist meist teurer als an der Tankstelle. Verhandle daher immer über den Tank. Bring den Wagen selbst vollgetankt zurück. Heb den Beleg von der Tankstelle gut auf. Er dient dir als Beweis.
 
 > **Rechenbeispiel:**
-> Hier ist ein Beispiel für die Kosten. Wir rechnen mit sieben Tagen Miete.
-> Die Miete kostet 40 € am Tag. Das macht 280 €.
+> Hier ist ein Beispiel für die Kosten.
+> Annahme: 7 Tage Mietdauer. Annahme: Kilometerpauschale 0,20 € pro km.
+> Die Miete kostet 40 € am Tag. Das macht 280 €.
 > Dazu kommt der Schutz für 10 € am Tag. Das sind 70 €.
 > Ein zweiter Fahrer kostet 5 € am Tag. Das sind 35 €.
 > Du fährst 300 Kilometer. Jeder Kilometer extra kostet 20 Cent. Das macht 60 €.

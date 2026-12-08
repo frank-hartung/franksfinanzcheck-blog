@@ -1,7 +1,7 @@
 ---
 title: "Neu hier? So startest du mit FranksFinanzcheck"
 seoTitle: "Geld sparen: einfacher Einstieg in Verträge & Fixkosten"
-description: "Ein einfacher Start für Einsteiger: eine Rechnung ansehen, Kosten überschlagen, Fristen notieren und in Ruhe entscheiden – ohne Anmeldung und ohne Wechselzwang."
+description: "Ein einfacher Start für Einsteiger: Rechnung ansehen, Kosten überschlagen, Fristen notieren, in Ruhe entscheiden – ohne Anmeldung, ohne Wechselzwang."
 date: 2026-12-08
 lastmod: 2026-12-08
 draft: false
