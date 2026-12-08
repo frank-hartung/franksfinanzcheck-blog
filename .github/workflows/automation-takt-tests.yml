@@ -16,6 +16,10 @@ on:
   workflow_dispatch: {}
 permissions:
   contents: read
+# PRs/Branches unabhängig halten; laufende Tests nie abbrechen.
+concurrency:
+  group: automation-takt-tests-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   vertrag:
     runs-on: ubuntu-24.04
