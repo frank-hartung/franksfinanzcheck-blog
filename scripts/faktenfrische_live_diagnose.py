@@ -6,6 +6,7 @@ Das Ergebnis ist kein inhaltlicher Faktencheck. Die Limits der Anbieter gelten.
 """
 import contextlib
 import io
+import os
 import re
 import sys
 from unittest.mock import patch
@@ -67,6 +68,13 @@ def main():
         return 1
     for name, result in results:
         print(f'{name}: {result}')
+        # Über die GitHub-Annotations-API auch lesbar, wenn die getrennten
+        # Blob-Hosts für Logs nicht erreichbar sind. Nur feste Statuswerte;
+        # keine Antworttexte, Auszüge, URLs oder Schlüssel.
+        if os.environ.get('GITHUB_ACTIONS') == 'true':
+            safe_name = name if name in ('jina', 'modell', 'gemini', 'groq', 'nvidia', 'cloudflare') else 'anbieter'
+            safe_result = result if re.fullmatch(r'ok|fehlgeschlagen|kein-anbieter-konfiguriert|konfiguration-fehler|HTTP [1-5][0-9]{2}', result) else 'fehlgeschlagen'
+            print(f'::notice title=Faktenfrische-Livediagnose::{safe_name}: {safe_result}')
     print('Nur Transportdiagnose; keine redaktionelle Prüfung und keine Veröffentlichung.')
     return rc
 
