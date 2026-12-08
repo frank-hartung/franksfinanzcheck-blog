@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T16:55:26Z",
-  "modus": "live",
-  "commit": "fc97930a1a9d206478ccae02b953c6c66e2dfc89",
+  "generated_at": "2026-12-08T10:06:42Z",
+  "modus": "kandidaten",
+  "commit": "09d7396ded6c24d751debcd70744f1548b9c3466",
   "kapazitaet": {
-    "stichtag": "2026-12-07",
-    "basis": "2026-12-07",
+    "stichtag": "2026-12-08",
+    "basis": "2026-12-08",
     "projiziert": false,
     "artikel": 166,
     "faellig": 8,
@@ -14,7 +14,7 @@
     "naechste_frist": {
       "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
       "frist": "2026-12-11",
-      "restlaufzeit": 4
+      "restlaufzeit": 3
     },
     "budget": 11,
     "laeufe_je_tag": 1.0,
@@ -36,7 +36,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-06",
+      "bis": "2027-04-07",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -50,7 +50,7 @@
     "empfohlenes_budget": 11,
     "empfehlung_erreicht": true,
     "hartes_limit": 23,
-    "spitze_geprueft": 53
+    "spitze_geprueft": 52
   },
   "ursachen": [
     {
@@ -186,16 +186,16 @@
     }
   ],
   "befundlage": {
-    "offen": 392,
+    "offen": 398,
     "seiten": 104,
-    "live_befunde": 192,
+    "live_befunde": 197,
     "live_seiten": 56,
-    "ueberholt": 277,
+    "ueberholt": 283,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 38,
+    "aeltester_tage": 39,
     "frist_tage": 14,
-    "ueber_frist": 234,
+    "ueber_frist": 249,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 2,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 4,
@@ -232,7 +232,7 @@
       "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": 7,
       "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 3,
       "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss": 2,
-      "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": 2,
+      "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": 6,
       "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": 4,
       "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": 3,
       "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": 7,
@@ -250,7 +250,7 @@
       "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": 3,
       "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": 3,
       "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 4,
-      "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 4,
+      "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
       "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3,
       "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": 3
     }
@@ -672,7 +672,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
+      "sha256": "c2b196466b1303201f57342da68377f16a7a049e1aa7584e5d41ace7fd23e481",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -686,7 +686,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1280,7 +1280,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "RD1-duplikate",
@@ -1544,7 +1544,7 @@
       ]
     },
     "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": {
-      "sha256": "9df4a1608fe239cbba18a0fd5f2cbd5589dfa847079857e57ebf63b679c6ec82",
+      "sha256": "2430c0aca64a96986fff50742821743a485598108ddac57650262c377a0e44fa",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1558,13 +1558,13 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-02",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "1b5e7d775f46dd8c289b (luecke): Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt; 762d9fca4959597198f7 (praezision): Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis"
+          "detail": "0d3a66e46cf1582223b3 (luecke): Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden); 1b5e7d775f46dd8c289b (luecke): Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt; 58f03a64adaaf8125959 (praezision): Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich "
         }
       ]
     },
@@ -1626,7 +1626,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
