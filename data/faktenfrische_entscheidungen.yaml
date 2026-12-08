@@ -9097,40 +9097,6 @@ entscheidungen:
     wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
   vorgaenger_geprueft_fassung: 51a0dcf1434aa863baaf3daa1387edf5968d8cb103eca7813b6fc920a95ec475
   folgeentscheidung: true
-- slug: 2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang
-  befund_ursprung_slug: 2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang
-  befund_id: e6729081522126e972c2
-  befund_fassung: e0467fc165072c1ae734ff7e7a6ab099dfb5d9a9fbeb67676534a0ce005b29c3
-  geprueft_fassung: 2af9c0a50b4a175e473adf15bc21ade581623c4c47fab8d02bc3770560d63c42
-  typ: luecke
-  beanstandung: Angabe, dass ein optimal beladener Trommel (ca. 80 % Kapazität) bis
-    zu 15 % weniger Wasser und Energie verbraucht, wird nicht durch eine Quelle belegt.
-  beleg: ''
-  entschieden_von: KI-Autopilot
-  entschieden_am: '2026-12-07'
-  fassung_wechsel: true
-  begruendung: '[erledigt] Keiner der im Befund genannten Werte (15, 80) steht im
-    heutigen Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
-    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
-  vorgaenger_geprueft_fassung: d2de44d6edf218d75a4c02dfc136f42f017d0244e39312472a8c5d4aa9fc7872
-  folgeentscheidung: true
-- slug: 2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen
-  befund_ursprung_slug: 2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen
-  befund_id: 785eee76d888bb05ad96
-  befund_fassung: cbc2979ad5cc123f9cdf74a1823644e621e12b8709238db829bb74e3d4391dcf
-  geprueft_fassung: 2f222d2bb7c179f21760ee154566399483c3101ddd385f16eb1d1b5e27ea04b9
-  typ: luecke
-  beanstandung: Die im Rechenbeispiel genutzte Kilometerpauschale von 0,20 €/km wird
-    als Referenzwert ohne Quellenangabe (z. B. Branchenverband) angeführt.
-  beleg: ''
-  entschieden_von: KI-Autopilot
-  entschieden_am: '2026-12-07'
-  fassung_wechsel: true
-  begruendung: '[erledigt] Keiner der im Befund genannten Werte (0.2) steht im heutigen
-    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
-    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
-  vorgaenger_geprueft_fassung: 8ac687755f34263c980b7ffd282bb7492f9ac2cc71d10a60c62d5d8dcaf711ff
-  folgeentscheidung: true
 - slug: 2026-11-11-kreditkarte-ohne-jahresgebuehr-die-besten-kostenlosen-karten
   befund_ursprung_slug: 2026-11-11-kreditkarte-ohne-jahresgebuehr-die-besten-kostenlosen-karten
   befund_id: 7728690d5c2f7c141d8d

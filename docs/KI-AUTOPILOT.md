@@ -45,6 +45,14 @@ Er arbeitet nach festen Regeln, nicht nach Gefühl:
   wird der Satz gestrichen.
 - **Geschützte Artikel bleiben, wie sie sind.** Versiegelte Artikel (mit
   menschlicher Fachprüfung) und Artikel mit Rückfallschutz-Test ändert er nicht.
+  Hat so ein geschützter **Entwurf** einen offenen Fachbefund, bleibt er einfach
+  unveröffentlicht – das Publish-Gate hält ihn fest. Das ist kein Fehler, kein
+  roter Testlauf und keine Aufgabe für dich (Regel seit 08.12.2026).
+- **Register-Befunde schließt er nie selbst.** Befunde aus den
+  Rückfallschutz-Registern (#911/#996/#1072) übernimmt er nur, wenn eine frühere
+  menschliche Entscheidung für eine rein typografisch geänderte Fassung fortgilt.
+- **Linkziele bleiben unangetastet.** Eine Korrektur, die ein Linkziel verändern
+  würde, wird verworfen (Lehre aus dem toten Link vom 07.12.2026).
 - **Keine falsche Unterschrift.** Seine Entscheidungen heißen immer „KI-Autopilot“,
   nie „Frank Hartung“. Deine früheren Entscheidungen bleiben unverändert stehen.
 - **Ehrlich zum Leser.** Jeder Artikel zeigt weiter „Mit KI erstellt oder bearbeitet“.

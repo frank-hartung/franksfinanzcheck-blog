@@ -87,6 +87,47 @@ def lade_budgets() -> dict:
     return budgets
 
 
+# ---------------------------------------------------------------- Werbung & Siegel
+# KORREKTUR 07.12.2026 (KI-Autopilot, Notbremse seit 18.10.2026): Die
+# Offenlegungs-KPI verlangte den Werbehinweis von JEDEM KI-Artikel – auch von
+# Artikeln ganz ohne Werbung. Drei werbefreie Ratgeber (`affiliate_exempt:
+# true`, kein einziger Partnerlink) hielten so sieben Wochen lang die
+# Notbremse fest; keine Freigabe kam mehr durch. Ein Artikel ohne Werbung hat
+# nichts offenzulegen – einen Werbehinweis dort zu erzwingen, wäre selbst
+# irreführend. Die sichtbare, gezählte Kennzeichnung („Keine Partnerlinks“ /
+# „3 Partnerlinks …“) rendert ohnehin der Artikelkopf
+# (layouts/_partials/ff_offenlegung.html, Gate O2). Werbefrei heißt hier
+# streng: ausdrücklich ausgenommen UND kein Werbe-Marker im Text.
+WERBE_MARKER = re.compile(
+    r"/go/|check24\.(?:net|de)|partner-versicherung\.de|awin1\.com|tarifcheck",
+    re.IGNORECASE)
+
+
+def ist_werbefrei(kopf: str, body: str) -> bool:
+    """True nur bei `affiliate_exempt: true` UND ohne jeden Werbe-Marker."""
+    if not re.search(r"(?m)^affiliate_exempt:\s*true\s*$", kopf):
+        return False
+    return WERBE_MARKER.search(body) is None
+
+
+def hat_menschliches_siegel(pfad: str) -> bool:
+    """Gültige, fassungsgebundene Fachfreigabe eines Menschen (fail-closed).
+
+    KORREKTUR 07.12.2026: Die Thin-Content-KPI richtet sich gegen ungeprüfte,
+    massenhaft erzeugte KI-Seiten. Am 19.11.2026 hat der Inhaber den
+    Kfz-Ratgeber bewusst auf eine kürzere Fassung gekürzt und diese Fassung
+    versiegelt. Diese Entscheidung ist das Gegenteil von „Scaled Content“; sie
+    darf die Notbremse nicht dauerhaft halten. Gilt nur, solange das Siegel
+    zur heutigen Fassung passt – jede spätere Textänderung macht es ungültig,
+    dann zählt der Artikel wieder. Messfehler zählen als „kein Siegel“.
+    """
+    try:
+        import editorial_review_gate  # noqa: PLC0415 – SSOT der Siegel
+        return editorial_review_gate.evaluate_path(pfad).get("approved") is True
+    except Exception:  # noqa: BLE001 – fail-closed: kein Siegel
+        return False
+
+
 # ---------------------------------------------------------------- Bestand lesen
 def lese_live_posts() -> list[dict]:
     """Live-Artikel mit den Feldern, die die KPIs brauchen."""
@@ -114,6 +155,11 @@ def lese_live_posts() -> list[dict]:
                 r"(?m)^endredaktion_status:\s*freigegeben", kopf) is not None,
             "hat_offenlegung": ("Transparenz:" in body
                                 or "Affiliate-Links (Werbung)" in body),
+            # Ganzes Frontmatter, nicht nur der 3000-Zeichen-Kopf: lange
+            # Kopfblöcke (Cover, KI-Prüfung) schieben die Ausnahme nach hinten.
+            "werbefrei": ist_werbefrei(teile[1] if len(teile) == 3 else kopf,
+                                       body),
+            "siegel": hat_menschliches_siegel(path),
             "body": body,
         })
     return posts
@@ -151,12 +197,14 @@ def kpis_berechnen(posts: list[dict], budgets: dict, heute=None) -> dict:
                               "a": hashes[i][0], "b": hashes[j][0]})
     paare.sort(key=lambda x: x["abstand"])
 
-    thin = []
+    thin, thin_mit_siegel = [], []
     for p in posts:
         try:
             _, zeichen = length_policy.measure(p["body"])
             if zeichen < length_policy.POSTS["target_min_chars"]:
-                thin.append(p["slug"])
+                # Menschlich versiegelte Fassung: bewusst so freigegeben –
+                # sichtbar als Hinweis, aber kein Spam-Befund.
+                (thin_mit_siegel if p.get("siegel") else thin).append(p["slug"])
         except Exception:  # noqa: BLE001 – Messfehler ist kein Dünner
             continue
 
@@ -168,7 +216,11 @@ def kpis_berechnen(posts: list[dict], budgets: dict, heute=None) -> dict:
             titel_seen[p["titel"]] = p["slug"]
 
     offenlegung_fehlt = [p["slug"] for p in posts
-                         if p["ai"] and not p["hat_offenlegung"]]
+                         if p["ai"] and not p["hat_offenlegung"]
+                         and not p.get("werbefrei", False)]
+    werbefrei_ohne_hinweis = [p["slug"] for p in posts
+                              if p["ai"] and not p["hat_offenlegung"]
+                              and p.get("werbefrei", False)]
 
     return {
         "live_artikel": live_n,
@@ -181,8 +233,10 @@ def kpis_berechnen(posts: list[dict], budgets: dict, heute=None) -> dict:
         "near_dup_beispiele": [f"{p['a']} ↔ {p['b']} (d={p['abstand']})"
                                for p in paare[:5]],
         "thin_live": thin,
+        "thin_live_mit_siegel": thin_mit_siegel,
         "titel_duplikate": titel_dups,
         "offenlegung_fehlt": offenlegung_fehlt,
+        "werbefrei_ohne_hinweis": werbefrei_ohne_hinweis,
     }
 
 
@@ -341,6 +395,13 @@ def bericht_schreiben(k: dict, budgets: dict, urteil: str, probleme: list[str],
         f"{budgets['offenlegung_fehlend_max']} |",
         "",
     ]
+    # Ausnahmen bleiben sichtbar – nichts verschwindet still aus der Messung.
+    if k.get("thin_live_mit_siegel"):
+        zeilen += ["**Kurz, aber vom Inhaber versiegelt (kein Spam-Befund):** "
+                   + ", ".join(k["thin_live_mit_siegel"]), ""]
+    if k.get("werbefrei_ohne_hinweis"):
+        zeilen += ["**Werbefrei – keine Werbe-Offenlegung nötig:** "
+                   + ", ".join(k["werbefrei_ohne_hinweis"]), ""]
     if k["near_dup_beispiele"]:
         zeilen += ["**Near-Duplicate-Verdachte:**"]
         zeilen += [f"- {b}" for b in k["near_dup_beispiele"]] + [""]
@@ -374,6 +435,8 @@ def _selbsttest() -> int:
                  "datum": kw.get("datum", ""), "ai": kw.get("ai", False),
                  "endredaktion_freigabe": kw.get("auto", False),
                  "hat_offenlegung": kw.get("offen", True),
+                 "werbefrei": kw.get("werbefrei", False),
+                 "siegel": kw.get("siegel", False),
                  "body": kw.get("body", "Ausreichend langer Text. " * 700)}
         return basis
 
@@ -397,6 +460,30 @@ def _selbsttest() -> int:
     k = kpis_berechnen([post(ai=True, offen=False, datum="2026-01-01")], b)
     if kpi_verdict(k, b)[0] != "rot":
         fehler.append("Fehlende Offenlegung nicht rot")
+
+    # Werbefreier KI-Artikel braucht keinen Werbehinweis (Korrektur 07.12.).
+    k = kpis_berechnen([post(ai=True, offen=False, werbefrei=True,
+                             datum="2026-01-01")], b)
+    if k["offenlegung_fehlt"] or kpi_verdict(k, b)[0] == "rot":
+        fehler.append("Werbefreier Artikel fälschlich ohne Offenlegung")
+    if not ist_werbefrei("affiliate_exempt: true\n", "Text ohne Werbung."):
+        fehler.append("affiliate_exempt ohne Werbe-Marker nicht werbefrei")
+    if ist_werbefrei("affiliate_exempt: true\n", "[Tarife](/go/strom/)"):
+        fehler.append("Gegenprobe: /go/-Link trotz Ausnahme als werbefrei gewertet")
+    if ist_werbefrei("title: x\n", "Text ohne Werbung."):
+        fehler.append("Gegenprobe: ohne affiliate_exempt als werbefrei gewertet")
+
+    # Thin: versiegelte Kurzfassung ist kein Spam-Befund, ungesiegelte schon.
+    kurz = "Kurzer Text. " * 40
+    k = kpis_berechnen([post(slug="kurz", siegel=True, body=kurz,
+                             datum="2026-01-01")], b)
+    if k["thin_live"] or k["thin_live_mit_siegel"] != ["kurz"]:
+        fehler.append("Versiegelte Kurzfassung als Thin Content gezählt")
+    k = kpis_berechnen([post(slug="kurz", body=kurz, datum="2026-01-01")], b)
+    if k["thin_live"] != ["kurz"] or kpi_verdict(k, b)[0] != "rot":
+        fehler.append("Gegenprobe: ungesiegelte Kurzfassung nicht rot")
+    if hat_menschliches_siegel(os.path.join(BLOG_DIR, "gibt-es-nicht.md")):
+        fehler.append("Siegel-Messung nicht fail-closed")
 
     # Near-Dup: zwei identische Körper → 1 Paar → gelb
     k = kpis_berechnen([post(slug="a", datum="2026-01-01"),
