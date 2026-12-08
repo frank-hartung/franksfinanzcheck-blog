@@ -1,15 +1,15 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-07 19:58 UTC  
+**Stand:** 2026-12-08 03:34 UTC  
 **Stufe:** P1  
-**Befund:** Heute (Montag, 2026-12-07) ist ein Publikationstag – der Engine-Lauf ist FEHLGESCHLAGEN und es sind 0 Artikel erschienen (Ziel: 2). – Bestand: 14 von Gates gehalten (ältester 21 Tage: faktenfrische: 05ae2eeee6a578aac17b (luecke): Keine Datenbasis für die Angabe, dass 24‑Monats‑Garantie üblich sei.; 2980f6b227953c5ac8af (luecke): Keine Quelle für die Aussage, …)
+**Befund:** Am letzten Publikationstag (Montag, 2026-12-07) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 14 von Gates gehalten (ältester 22 Tage: faktenfrische: 05ae2eeee6a578aac17b (luecke): Keine Datenbasis für die Angabe, dass 24‑Monats‑Garantie üblich sei.; 2980f6b227953c5ac8af (luecke): Keine Quelle für die Aussage, …)
 
 | Kennzahl | Wert |
 |---|---|
-| Heute | 2026-12-07 (Montag) |
-| Publikationstag heute | ja |
+| Heute | 2026-12-08 (Dienstag) |
+| Publikationstag heute | nein |
 | Artikel letzter Publikationstag (2026-12-07) | 0 |
-| Letzter Artikel überhaupt | 2026-11-30 (7 Tage her) |
+| Letzter Artikel überhaupt | 2026-11-30 (8 Tage her) |
 | Live-Artikel gesamt | 93 |
 | Förderfähig in der Re-Queue | 0 |
 | Von Gates gehalten (braucht Korrektur) | 14 |
