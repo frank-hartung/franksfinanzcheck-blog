@@ -19,6 +19,8 @@ redaktionelle_pruefung:
 
 Im Herbst flattern viele Strom‑Nachzahlungen ins Haus. Du bemerkst dann, dass dein aktueller Tarif beim Heizen zu teuer ist. Ein gezielter Blick auf den Stromtarif für deine Wärmepumpe kann die Heizkosten deutlich senken.
 
+**Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+
 ## Warum ein spezieller Wärmepumpen‑Tarif sinnvoll ist  
 Ein Wärmepumpen‑Tarif bietet oft einen niedrigeren Arbeitspreis für hohe Lasten. Der Tarif richtet sich an Haushalte, die viel Strom zum Heizen verbrauchen. Damit lässt sich die Jahresrechnung reduzieren, wenn du den passenden Tarif wählst.
 
