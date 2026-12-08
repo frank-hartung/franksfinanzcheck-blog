@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T14:28:12Z",
+  "generated_at": "2026-12-08T15:13:06Z",
   "modus": "kandidaten",
-  "commit": "2ddda192cca55263ea18d9dd2a0591d9236498ef",
+  "commit": "25cbc983d64f269b1befebed33fef7db29c25b51",
   "kapazitaet": {
     "stichtag": "2026-12-08",
     "basis": "2026-12-08",
@@ -183,9 +183,9 @@
     }
   ],
   "befundlage": {
-    "offen": 341,
+    "offen": 340,
     "seiten": 102,
-    "live_befunde": 134,
+    "live_befunde": 133,
     "live_seiten": 53,
     "ueberholt": 240,
     "ohne_fassung": 5,
@@ -241,7 +241,7 @@
       "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": 4,
       "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": 2,
       "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": 3,
-      "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen": 4,
+      "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen": 3,
       "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": 2,
       "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 3,
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
@@ -765,7 +765,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "T1-zeichenlaenge",
