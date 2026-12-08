@@ -57,6 +57,12 @@
     </div>
 </article>
 
+{{- /* EINSTIEG FÜR ERSTBESUCHER: Begriffe wie „Fixkosten-Cockpit“ bekommen
+       unmittelbar eine einfache Handlungsanleitung. Die Einstiegskarte ist
+       bewusst vor Saison- und Themeninhalten platziert und funktioniert
+       ohne Anmeldung oder persönliche Daten. */ -}}
+{{- partial "home_einstieg.html" . }}
+
 {{- partial "home_season.html" (dict "modus" "block") }}
 
 <section class="ff-startauswahl" aria-labelledby="startauswahl">
