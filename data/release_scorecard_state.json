@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T21:25:14Z",
+  "generated_at": "2026-12-08T22:06:08Z",
   "modus": "kandidaten",
-  "commit": "26377a60c72cccadd1b05ee390ae046a3f04d356",
+  "commit": "1b58cb2f2c74eb5aa501bf49b680c5a477005bd8",
   "kapazitaet": {
     "stichtag": "2026-12-08",
     "basis": "2026-12-08",
@@ -107,7 +107,6 @@
         "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
         "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks",
         "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
-        "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
         "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht",
         "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
         "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
@@ -115,7 +114,7 @@
         "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten"
       ],
-      "anzahl": 54
+      "anzahl": 53
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -184,10 +183,10 @@
     }
   ],
   "befundlage": {
-    "offen": 344,
-    "seiten": 103,
-    "live_befunde": 137,
-    "live_seiten": 54,
+    "offen": 341,
+    "seiten": 102,
+    "live_befunde": 134,
+    "live_seiten": 53,
     "ueberholt": 240,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
@@ -242,7 +241,6 @@
       "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": 4,
       "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": 2,
       "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": 3,
-      "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen": 3,
       "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": 2,
       "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 3,
       "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": 4,
@@ -2015,12 +2013,12 @@
     },
     "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen": {
       "sha256": "1b3cc5bca0062de5d9787d6842eb769170e3fd8a4777da901509db1c39321ea4",
-      "urteil": "blockiert",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -2029,14 +2027,7 @@
       },
       "naechste_pruefung": "2027-01-07",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "2733677ffe11162d739f (praezision): Die Preisgestaltung bei Bahntickets im Fernverkehr ist laut VZ-Untersuchung oft intransparent; ein einfacher Preisvergleich für die Reisekasse ist daher methodisch erschwert.; 91c0225e11ffb4e26277 (praezision): Bei Kreuzfahrten dürfen Veranstalter Mehrkosten infolge einer Quarantäne nicht auf Passagiere abwälzen (OLG Rostock gegen AIDA); dies schützt das kalkulie"
-        }
-      ]
+      "checks": []
     },
     "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": {
       "sha256": "cfd4a4664c77661b363a9e564397ff8b10e6549b8fba6c80d364c7fcaa1b3be9",
