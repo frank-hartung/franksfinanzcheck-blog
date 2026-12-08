@@ -152,7 +152,7 @@ Den Unterschied zwischen Kontoführung und Kosten findest du im [Ratgeber Giroko
 
  Beginne mit monatlich kündbaren Verträgen und entscheide erst nach drei Monaten, ob du länger binden willst; das ist ein Rechenbeispiel.
 
-**Die Nebenkostenvorauszahlung wird als feste Größe behandelt.** Sie ist eine Prognose. Am Ende des Jahres wird abgerechnet, und die Abweichung kann in beide Richtungen gehen.
+**Die Nebenkostenvorauszahlung wird als feste Größe behandelt; das ist ein Beispiel.** Sie ist eine Prognose. Am Ende des Jahres wird abgerechnet, und die Abweichung kann in beide Richtungen gehen.
 
 **Kleinbeträge werden nicht mitgezählt.** Fünf Euro hier, acht Euro dort; das ist ein Rechenbeispiel. Diese Beträge tauchen nie in einer Aufstellung auf, weil sie nicht als Ausgabe wahrgenommen werden.
 

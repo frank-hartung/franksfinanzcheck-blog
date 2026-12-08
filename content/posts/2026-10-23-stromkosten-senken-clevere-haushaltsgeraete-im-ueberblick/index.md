@@ -121,7 +121,7 @@ Bei einer Annahme von 40 ct pro kWh sparst du in dieser Beispielrechnung jedes 
 - Annahme für die Nutzungsdauer: 10 Jahre.
 
 **Formel der Modellrechnung:** **Ersparnis = (alter Verbrauch – neuer Bedarf) × Strompreis × Jahre.** Der Tausch spart in dieser Beispielrechnung über zehn Jahre rund 520 € an Strom ein.
-Der Kaufpreis zahlt sich oft schon nach wenigen Jahren aus. Danach bleibt dir Jahr für Jahr mehr Geld auf dem Konto. Ein neuer Trockner mit Wärmepumpe spart sogar noch schneller.
+Der Kaufpreis zahlt sich oft schon nach wenigen Jahren aus. Danach bleibt dir Jahr für Jahr mehr Geld auf dem Konto. Ein neuer Trockner mit Wärmepumpe spart sogar noch schneller; das ist ein Modellwert.
 
 In einer Beispielrechnung braucht ein alter Trockner rund 550 kWh im Jahr.
 

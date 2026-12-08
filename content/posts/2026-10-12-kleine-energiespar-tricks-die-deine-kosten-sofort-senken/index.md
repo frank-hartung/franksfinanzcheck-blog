@@ -56,7 +56,7 @@ Schau kurz auf deine Gewohnheiten. So findest du teure Kostenfresser sofort. Mit
 ---
 
 💡 **Schnell-Tipp von FranksFinanzcheck:** Die besten Tarife findest du über unseren Partner-Vergleich: [**Stromanbieter vergleichen & wechseln**](/go/strom/)
-*(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.)*
+*(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – das kann für dich zusätzliche Kosten bedeuten.)*
 
 ## Warum lohnt sich Energie sparen im Alltag?
 
@@ -240,4 +240,4 @@ Wenn du diese Tipps nutzt, senkst du deine Kosten auf Dauer. Du wirst freier von
 
 👉 **Jetzt vergleichen und sparen:** [**→ Stromanbieter vergleichen & wechseln**](/go/strom/)
 
-*Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.*
+*Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – das kann für dich zusätzliche Kosten bedeuten.*

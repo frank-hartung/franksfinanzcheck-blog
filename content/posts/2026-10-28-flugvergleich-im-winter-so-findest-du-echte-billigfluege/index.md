@@ -183,7 +183,7 @@ Ja, da die Preise in der Luftfahrtbranche extrem schwanken. Selbst innerhalb wen
 Nicht unbedingt. Früher war Last‑Minute ein Garant für Schnäppchen. Heute nutzen Airlines Algorithmen, die Preise kurz vor dem Abflug oft anheben. Geschäftsreisende müssen oft kurzfristig buchen und zahlen hohe Preise. Die beste Zeit für Urlauber liegt meist mehrere Wochen vor dem Start.
 
 ### Was muss ich beim Handgepäck beachten?
-Viele Airlines haben ihre Regeln verschärft. Oft ist nur noch eine kleine Tasche erlaubt, die unter den Vordersitz passt. Ein klassischer Rollkoffer kostet meist extra. Miss deine Tasche zu Hause genau nach. Zu große Taschen am Gate kosten häufig eine sehr hohe Strafgebühr.
+Viele Airlines haben ihre Regeln verschärft. Oft ist nur noch eine kleine Tasche erlaubt, die unter den Vordersitz passt. Ein klassischer Rollkoffer kostet meist extra. Miss deine Tasche zu Hause genau nach. Zu große Taschen am Gate können eine hohe Strafgebühr kosten; das ist ein Beispiel.
 
 ### Wie kann ich am Flughafen zusätzlich Reisekosten sparen?
 Nimm dir eine leere Trinkflasche mit durch die Sicherheitskontrolle. Diese kannst du danach an Trinkbrunnen kostenlos auffüllen. Das spart die hohen Preise für Wasser im Sicherheitsbereich. Packe dir zudem Snacks für den Flug ein, da Essen an Bord meist teuer und qualitativ mäßig ist.
