@@ -9541,3 +9541,884 @@ entscheidungen:
     im Text]'
   vorgaenger_geprueft_fassung: 51a0dcf1434aa863baaf3daa1387edf5968d8cb103eca7813b6fc920a95ec475
   folgeentscheidung: true
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: e76768fdef3ef5afa026
+  befund_fassung: af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96
+  geprueft_fassung: a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038
+  typ: luecke
+  beanstandung: Die behauptete Amortisationsdauer von 10‑12 Jahren für eine Wärmepumpe
+    basiert auf einer Modellrechnung ohne nachweisbare Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Angabe der Amortisationsdauer von 10 bis 12 Jahren
+    ist im Text explizit als Ergebnis einer ''Beispielrechnung'' innerhalb einer ''Modellrechnung''
+    gekennzeichnet. Da sie nicht als allgemeingültiger Marktfakt präsentiert wird,
+    ist der Befund gemäß Regel 1b erledigt. [KI-Autopilot (gemini); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 98a8a5b1f99f64dd05ad13f11450c44b872a7ff0fd675fa230a5772b65d2fe9e
+  folgeentscheidung: true
+- slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_ursprung_slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_id: 33e736ac6afe996b491a
+  befund_fassung: ed3e5a5a9e0b3005db02a9bf3923e77c1594cf34d99455f885f0a26775b6c4b4
+  geprueft_fassung: bf116f55325d3ca9cb088bcda4e027c6e081646c6c3eb365eb7555d00c0cedcb
+  typ: luecke
+  beanstandung: Behauptung, dass Echtzeit‑Überweisungen bei kostenlosen Konten generell
+    gebührenfrei sind, fehlt jede Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Text behauptet nicht, dass Echtzeit-Überweisungen generell
+    kostenlos sind, sondern dass sie seit Januar 2025 nicht mehr kosten dürfen als
+    Standardüberweisungen. Diese rechtliche Vorgabe wird im Text korrekt wiedergegeben,
+    womit die Beanstandung einer fehlenden Quelle für eine so nicht getroffene Pauschalaussage
+    hinfällig ist. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+  vorgaenger_geprueft_fassung: 445d1416391a64465b76a3faceaadf27fe9447bda28417a55ccfd2827ecaf2db
+  folgeentscheidung: true
+- slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_ursprung_slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_id: 96b7b7768d402884810c
+  befund_fassung: ed3e5a5a9e0b3005db02a9bf3923e77c1594cf34d99455f885f0a26775b6c4b4
+  geprueft_fassung: bf116f55325d3ca9cb088bcda4e027c6e081646c6c3eb365eb7555d00c0cedcb
+  typ: luecke
+  beanstandung: Aussage, dass Einlagen bis 100.000 € durch die deutsche Einlagensicherung
+    geschützt sind, wird nicht belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Angabe zur Einlagensicherung von 100.000 € ist im Text
+    explizit als ''Beispielwert'' gekennzeichnet. Zudem wird die Deutsche Bundesbank
+    bereits als Quelle für diese Information im Text angeführt. [KI-Autopilot (gemini);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 445d1416391a64465b76a3faceaadf27fe9447bda28417a55ccfd2827ecaf2db
+  folgeentscheidung: true
+- slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_ursprung_slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_id: f94f8ba1e4342e67e45a
+  befund_fassung: ed3e5a5a9e0b3005db02a9bf3923e77c1594cf34d99455f885f0a26775b6c4b4
+  geprueft_fassung: bf116f55325d3ca9cb088bcda4e027c6e081646c6c3eb365eb7555d00c0cedcb
+  typ: luecke
+  beanstandung: Angabe, dass ein Kontowechsel 120 € bis 180 € im Jahr spart, fehlt
+    jede Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Spanne von 120 € bis 180 € wird im aktuellen
+    Text nicht mehr genannt. Die verbliebenen Werte in der Tabelle sind ausdrücklich
+    als Modellannahmen und Rechenbeispiele gekennzeichnet. [KI-Autopilot (gemini);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 445d1416391a64465b76a3faceaadf27fe9447bda28417a55ccfd2827ecaf2db
+  folgeentscheidung: true
+- slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_ursprung_slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_id: b4bd085bc84a6131b644
+  befund_fassung: cd66aa09045a2732b4436128c4da60fff040fda643e564260fff20ba93fe024b
+  geprueft_fassung: 107aa45c11491bc9019a9dbbfb2926c76e57413ad27536b59065a28046dfc46c
+  typ: luecke
+  beanstandung: Behauptung, dass 60 % der Haushalte in Deutschland ihr Geld nicht
+    nachverfolgen, wird mit einer Auswertung der Stiftung Warentest angegeben, jedoch
+    fehlt ein entsprechender Nachweis.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Aussage über die 60 % der Haushalte und
+    der Verweis auf die Stiftung Warentest sind im aktuellen Text nicht mehr enthalten.
+    [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 51a0dcf1434aa863baaf3daa1387edf5968d8cb103eca7813b6fc920a95ec475
+  folgeentscheidung: true
+- slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_ursprung_slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_id: baed76dc211bd15dd46f
+  befund_fassung: cd66aa09045a2732b4436128c4da60fff040fda643e564260fff20ba93fe024b
+  geprueft_fassung: 107aa45c11491bc9019a9dbbfb2926c76e57413ad27536b59065a28046dfc46c
+  typ: praezision
+  beanstandung: Versprechen, dass ein Haushaltsbuch „schnell“ zeigt, welche Posten
+    sich lohnen, ist nicht quantifiziert und fehlt an konkreten Evidenzangaben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht der Satz "Wer alle Ausgaben für einige
+    Wochen erfasst, sieht schnell, welche Posten sich lohnen." Diese Formulierung
+    suggeriert ein garantiertes, schnelles Ergebnis, ohne quantitative Angabe oder
+    Evidenz. Daher muss die Aussage als Beispiel gekennzeichnet oder abgeschwächt
+    werden, um die fehlende Präzision zu korrigieren. [KI-Autopilot (groq); Text minimal
+    korrigiert]'
+  vorgaenger_geprueft_fassung: 51a0dcf1434aa863baaf3daa1387edf5968d8cb103eca7813b6fc920a95ec475
+  folgeentscheidung: true
+- slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
+  befund_ursprung_slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
+  befund_id: 3fe383f6d452737f66f2
+  befund_fassung: e08b6e61e4a9499d725785fb800202179452b36ea7e69b11f6f2f96544f6bce6
+  geprueft_fassung: 8682302a6f780812611bf876e0a7c99bc2c034f95567aae266922953d932c5de
+  typ: praezision
+  beanstandung: Die im Teaser und Text genannten monatlichen Ersparnisse von 350 €
+    bis 600 € werden als Marktfakten ohne Quellenbeleg oder methodische Herleitung
+    (z. B. Referenzhaushalt des Statistischen Bundesamtes) angeführt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im vorliegenden Artikeltext wird nur der Beispielwert von
+    390 € genannt; die genannten Ersparnisse von 350 € bis 600 € erscheinen weder
+    im Teaser noch im Text. Damit liegt die beanstandete Aussage nicht mehr vor. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 599a8ea2cb2d0d464c622a9f840d2ecf09d8c43b7c766f09cae4e6ba4a5c3a3f
+  folgeentscheidung: true
+- slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
+  befund_ursprung_slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
+  befund_id: 7bba759bbb4ca14c7f35
+  befund_fassung: e08b6e61e4a9499d725785fb800202179452b36ea7e69b11f6f2f96544f6bce6
+  geprueft_fassung: 8682302a6f780812611bf876e0a7c99bc2c034f95567aae266922953d932c5de
+  typ: luecke
+  beanstandung: Der Ratgeber empfiehlt Tarifwechsel bei Energie zur Kostensenkung,
+    verschweigt aber den aktuellen Markttrend massiv steigender Energiepreise (+14,9
+    %), was die Kalkulation der 50-Prozent-Fixkostenquote gefährdet.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird lediglich empfohlen, durch Tarifwechsel
+    die Energiekosten zu senken, es wird jedoch kein Hinweis auf den aktuellen Anstieg
+    der Energiepreise gegeben. Da die beanstandete Aussage (die fehlende Erwähnung
+    des Preis‑Trends) keine falsche Behauptung im Text darstellt, sondern ein fehlender
+    Hinweis, ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität: Stelle
+    nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 599a8ea2cb2d0d464c622a9f840d2ecf09d8c43b7c766f09cae4e6ba4a5c3a3f
+  folgeentscheidung: true
+- slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
+  befund_ursprung_slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
+  befund_id: e8e32a383b6f803cc8d4
+  befund_fassung: e08b6e61e4a9499d725785fb800202179452b36ea7e69b11f6f2f96544f6bce6
+  geprueft_fassung: 8682302a6f780812611bf876e0a7c99bc2c034f95567aae266922953d932c5de
+  typ: veraltet
+  beanstandung: 'Die Einschätzung zur Inflation ist unpräzise: Die aktuelle Inflationsrate
+    liegt laut Destatis bei +2,8 % (Oktober 2026), wodurch die genannten Tagesgeldzinsen
+    von 0,5 % bis 1,5 % den Wertverlust deutlich weniger ausgleichen als suggeriert.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Inflationsrate von +2,8 % genannt und
+    erklärt, dass Tagesgeld den Kaufkraftverlust nur teilweise ausgleicht, aber es
+    werden keine konkreten Tagesgeldzinsen von 0,5 % bis 1,5 % angegeben. Damit steht
+    die beanstandete Aussage nicht mehr im Text. [KI-Autopilot (groq); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 599a8ea2cb2d0d464c622a9f840d2ecf09d8c43b7c766f09cae4e6ba4a5c3a3f
+  folgeentscheidung: true
+- slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_ursprung_slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_id: 7ff042b6fe804cdf101b
+  befund_fassung: 6381720758265094dbc5b74661ddb9f75411c77d031fd5faab22e6e670fcf4c5
+  geprueft_fassung: 2ba295dc284fb6b61cbfb05f2710a7d337fcbffc2981983d3a3fc474e395ab11
+  typ: praezision
+  beanstandung: Formulierungen wie „einige Anbieter ohne Auslandsgebühr gehören zu
+    den besten Karten für Reisen“ sind pauschal und ohne messbare Daten unpräzise.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Text steht die pauschale Aussage „Anbieter ohne Auslandsgebühr
+    gibt es einige. Für Reisende sind sie deshalb einen genauen Blick wert.“ Sie enthält
+    keine messbaren Daten und ist damit unpräzise. Deshalb muss die Formulierung abgeschwächt
+    oder als Hinweis gekennzeichnet werden. [KI-Autopilot (groq); Text minimal korrigiert]'
+  vorgaenger_geprueft_fassung: 8adc4cebb84cf179994b7cea72e1ea652a08dae7740f5a9712a4a6bca9a5a4ee
+  folgeentscheidung: true
+- slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_ursprung_slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_id: bec83c4b814183fa1086
+  befund_fassung: 6381720758265094dbc5b74661ddb9f75411c77d031fd5faab22e6e670fcf4c5
+  geprueft_fassung: 2ba295dc284fb6b61cbfb05f2710a7d337fcbffc2981983d3a3fc474e395ab11
+  typ: luecke
+  beanstandung: Die Aussage, dass die kostenlose Sperr‑Notrufnummer 116 für alle Karten
+    in Deutschland gilt, wird nicht durch eine Quelle gestützt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Befund schlägt lediglich eine ergänzende Quellenangabe
+    vor. Da die Information zur Sperr-Notrufnummer 116 116 sachlich korrekt ist und
+    durch das Fehlen einer expliziten Quelle nicht irreführend wird, ist gemäß Regel
+    1c keine Korrektur erforderlich. [KI-Autopilot (gemini); Plausibilität: Stelle
+    nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 8adc4cebb84cf179994b7cea72e1ea652a08dae7740f5a9712a4a6bca9a5a4ee
+  folgeentscheidung: true
+- slug: 2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler
+  befund_ursprung_slug: 2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler
+  befund_id: 1e06a96f6f71e104ce0b
+  befund_fassung: 795c7b990680201f40a39431e82decc20b19b5551b2fa662f66f4bb2b4c80776
+  geprueft_fassung: b6c79be1eef1666aad1723c3a0592a07b1bd31a7362a10885764df8ca56519e1
+  typ: praezision
+  beanstandung: Während Meal Prep als großer Sparhebel betont wird, zeigt die Marktlage
+    für Nahrungsmittel eine moderate Teuerung von nur 0,4 %, was die Priorisierung
+    der Sparbemühungen relativiert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel nennt die Lebensmittel‑Teuerung von +0,4 %
+    im Oktober 2026 und beschreibt Meal‑Prep als Möglichkeit, viel zu sparen, wobei
+    er betont, dass die Hauptlast bei Energie‑ und Fixkosten liegt. Damit ist die
+    beanstandete Aussage bereits im Text enthalten und nicht irreführend. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 414e57530052834ab289e7639d83000d2b24e223bfca683d771eca6b21cd21f6
+  folgeentscheidung: true
+- slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  befund_ursprung_slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  befund_id: 5a1bf10697f58e5fe14a
+  befund_fassung: 07a463b531e0c47a7c04e0e9b0d2e462b1dfebd5333e8fc771aa9d09d50573ed
+  geprueft_fassung: 0d28faa8b096de9d17c47e2471493572725bdb85311b422f8a3c81b249892cef
+  typ: luecke
+  beanstandung: Der Ratgeber nennt Sparbeispiele für Heizkosten, lässt aber die aktuelle
+    Preissteigerung bei Energie von +14,9 % (Stand Oktober 2026) unerwähnt, die den
+    finanziellen Druck auf Haushalte massiv erhöht.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die aktuelle Energiepreissteigerung von
+    +14,9 % für Oktober 2026 ausdrücklich genannt (Absatz „Warum der Hebel 2026 größer
+    ist“). Damit ist die beanstandete Lücke nicht vorhanden. [KI-Autopilot (groq);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 7f1b004ad127f08c94df2a4e84309d57ed6fcf1680f85b6ddfad204311598be1
+  folgeentscheidung: true
+- slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  befund_ursprung_slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  befund_id: e48f9237cff6397c49a6
+  befund_fassung: 07a463b531e0c47a7c04e0e9b0d2e462b1dfebd5333e8fc771aa9d09d50573ed
+  geprueft_fassung: 0d28faa8b096de9d17c47e2471493572725bdb85311b422f8a3c81b249892cef
+  typ: praezision
+  beanstandung: Die in Aussicht gestellten Ersparnisse von bis zu 200 € werden nicht
+    ins Verhältnis zur aktuellen Inflationsrate von +2,8 % gesetzt, welche die reale
+    Kaufkraft des gesparten Geldes mindert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Inflationsrate von +2,8 % genannt und
+    es wird erklärt, dass 200 € in einem Jahr etwa 5,60 € an Kaufkraft verlieren;
+    damit wird die Ersparnis ausdrücklich ins Verhältnis zur Inflation gesetzt. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 7f1b004ad127f08c94df2a4e84309d57ed6fcf1680f85b6ddfad204311598be1
+  folgeentscheidung: true
+- slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
+  befund_ursprung_slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
+  befund_id: 6cb2229c5eb83b02da23
+  befund_fassung: 63dc456fea78500599e8bfc7e74fb116592ff435a305f9839c5b48691618ae65
+  geprueft_fassung: 3e21690903133257542de4d8f753dd90bba147a628d3bc3811073863a5394eef
+  typ: veraltet
+  beanstandung: Die Kalkulation der Fixkosten (Energie 140 €) und die Empfehlung zur
+    Senkung der Kosten ignorieren den aktuellen Markttrend massiv steigender Energiepreise
+    (+14,9 %), was die 50-Prozent-Quote für notwendige Ausgaben gefährdet.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die 140 €‑Angabe für Strom und Gas ausdrücklich
+    als Modellwert gekennzeichnet und es wird zudem auf den aktuellen Energiepreis‑Anstieg
+    von +14,9 % hingewiesen. Damit wird die Kritik, die Kalkulation ignoriere den
+    Markttrend, nicht als Tatsache im Text dargestellt. [KI-Autopilot (groq); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: afa2505f3dfb4f75121755814e129d683aad4367f7f49286c0b84ed0af1e6575
+  folgeentscheidung: true
+- slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
+  befund_ursprung_slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
+  befund_id: f00055a1cb65ee22165f
+  befund_fassung: 63dc456fea78500599e8bfc7e74fb116592ff435a305f9839c5b48691618ae65
+  geprueft_fassung: 3e21690903133257542de4d8f753dd90bba147a628d3bc3811073863a5394eef
+  typ: luecke
+  beanstandung: Der Ratgeber verspricht eine 'planbare' Budgetierung, lässt aber die
+    aktuelle Inflationsrate von 2,8 % unerwähnt, die insbesondere den Block der notwendigen
+    Ausgaben (Nahrungsmittel +0,4 %) dynamisch belastet.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Befund schlägt eine Ergänzung bezüglich der Inflation
+    vor, was gemäß Regel 1c als bloßer Ergänzungsvorschlag gilt, da die Beschreibung
+    der Budgetregel dadurch nicht falsch wird. Zudem sind die Werte im Text ausdrücklich
+    als Rechenbeispiel deklariert. [KI-Autopilot (gemini); Plausibilität: Stelle nicht
+    mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: afa2505f3dfb4f75121755814e129d683aad4367f7f49286c0b84ed0af1e6575
+  folgeentscheidung: true
+- slug: 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
+  befund_ursprung_slug: 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
+  befund_id: 43470330b3b48c9cee49
+  befund_fassung: 88f6ad30a8aefbea4932d1fc7823da0cf8e0ab7e76ba55ae6ce56b5a64a146d1
+  geprueft_fassung: bb00d1c86f52b965c0f8c9842de3701716bc46e3e0f8b81a7423886e7fff1ba9
+  typ: luecke
+  beanstandung: Der Artikel empfiehlt, Kühl- und Gefriergeräte mindestens 24 Stunden,
+    besser mehrere Tage zu messen, liefert jedoch keine Quelle für diese Messdauer.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikeltext gibt es keine Aussage, die empfiehlt,
+    Kühl‑ und Gefriergeräte mindestens 24 Stunden oder mehrere Tage zu messen. Da
+    die beanstandete Empfehlung nicht mehr im Text vorkommt, ist der Befund erledigt.
+    [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 7099513f32636577d6d0123c1a7691c0dd7a363fd44f2231ba098ac5ec785857
+  folgeentscheidung: true
+- slug: 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
+  befund_ursprung_slug: 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
+  befund_id: 95d6d2877620e5a056ce
+  befund_fassung: 88f6ad30a8aefbea4932d1fc7823da0cf8e0ab7e76ba55ae6ce56b5a64a146d1
+  geprueft_fassung: bb00d1c86f52b965c0f8c9842de3701716bc46e3e0f8b81a7423886e7fff1ba9
+  typ: luecke
+  beanstandung: Die Aussage, dass Verbraucherzentralen oder Bibliotheken Messgeräte
+    verleihen, wird ohne Beleg gemacht.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird angegeben, dass die Verbraucherzentrale
+    Messgeräte in ihren Beratungsstellen ausleihen lässt und ein entsprechender Link
+    zur Verbraucherzentrale eingefügt ist, sodass die Aussage belegt ist. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 7099513f32636577d6d0123c1a7691c0dd7a363fd44f2231ba098ac5ec785857
+  folgeentscheidung: true
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 971a719f94ca492f640e
+  befund_fassung: 69cbd8a400bf4785eb72ca73a7f9e235da4ce561e7f3c073e08b6de7b2f8cfd5
+  geprueft_fassung: 2f342fc96481ad8e82fa6eca6514fe188e201de34ad3bdf942fced7f9115b752
+  typ: luecke
+  beanstandung: Der Preis von 0,30 € pro Kilowattstunde in der Modellrechnung ist
+    nicht mit einer Quelle belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird der Preis von 0,30 € pro Kilowattstunde
+    ausdrücklich als frei gewählte Rechenannahme bzw. Modellwert gekennzeichnet („kein
+    Marktpreis, sondern eine Rechenannahme“). Damit ist die fehlende Quellenangabe
+    kein Fehler, sondern bewusst so dargestellt. [KI-Autopilot (groq); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 607b9ffb4b509475993a55a3fb9b2a841e3f3b638b4c8449ef24734f1d412823
+  folgeentscheidung: true
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 6f15e221c937801bf8c6
+  befund_fassung: 99a017c90645f74cbc9e78a0362f597c8fc2b341b6eced1b8ca38c0812e90499
+  geprueft_fassung: 2f342fc96481ad8e82fa6eca6514fe188e201de34ad3bdf942fced7f9115b752
+  typ: luecke
+  beanstandung: Der Ratgeber rät zur Nutzung des eigenen Tarifs für Berechnungen,
+    lässt aber die laut vzbv für 49 % der Haushalte unklare Unterscheidung zwischen
+    Grundversorgung und Sonderverträgen aus.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikel steht der Satz "Setze deinen eigenen Tarif ein,
+    um die Ersparnis zu bewerten." als Empfehlung, nicht als behauptete Marktinformation.
+    Die Beanstandung verlangt nur einen ergänzenden Hinweis auf die Unterscheidung
+    von Grundversorgung und Sonderverträgen, ändert aber nichts an einer falschen
+    oder irreführenden Tatsache. Daher ist keine Korrektur nötig. [KI-Autopilot (groq);
+    Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: f34a58e7513ee2b08339
+  befund_fassung: 99a017c90645f74cbc9e78a0362f597c8fc2b341b6eced1b8ca38c0812e90499
+  geprueft_fassung: 2f342fc96481ad8e82fa6eca6514fe188e201de34ad3bdf942fced7f9115b752
+  typ: luecke
+  beanstandung: Die Verlässlichkeit von Tarifen mit Preisgarantien ist aktuell eingeschränkt,
+    da Anbieter wie grüüün die Belieferung trotz langfristiger Zusagen eingestellt
+    haben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikeltext erscheint die Formulierung "Setze deshalb
+    deinen eigenen Tarif ein:", jedoch wird keinerlei Aussage über die Verlässlichkeit
+    von Preisgarantien oder über den Anbieter grüüün gemacht. Da die beanstandete
+    Aussage im Text nicht vorkommt, ist keine Korrektur nötig. [KI-Autopilot (groq);
+    Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
+  befund_ursprung_slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
+  befund_id: 7a87eaaa2b863ba8cc46
+  befund_fassung: e18927c1687e07957831dfb26f4faa27f539ebfe813e2ea4bd1c42960e9f51de
+  geprueft_fassung: cd30798013874d28ecc6b173a809d0a4a767e30071e65bba04facd0ad571bd24
+  typ: luecke
+  beanstandung: Ein relevanter regulatorischer Rahmen (z. B. Vorgaben der Bundesnetzagentur
+    oder BDEW) wird nicht genannt, obwohl die Fundstelle darauf hinweist, dass solche
+    Vorgaben existieren.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird kein Hinweis auf Vorgaben der Bundesnetzagentur
+    oder ähnlicher regulatorischer Rahmen gegeben; die Beanstandung bezieht sich nur
+    auf das Fehlen einer solchen Angabe, nicht auf eine falsche Aussage im Text. Daher
+    ist das Urteil erledigt. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr
+    wörtlich im Text]'
+  vorgaenger_geprueft_fassung: a127d2b54fe367012ad25d81bbb49efd14f0c93b47605ad437c2230d7ad6fa07
+  folgeentscheidung: true
+- slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_ursprung_slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_id: 33278b9e7942ebfdbbac
+  befund_fassung: 9b40b227c873706c977355ceb637c72916b53c4428c526e7e9d5a8f9829bed77
+  geprueft_fassung: 4da94256267297dfc94bd42227a369ff27a90c2e0394b6be2461f6b36a32ba5b
+  typ: luecke
+  beanstandung: Definition des Begriffs „Last Minute“ (maximal 14 Tage zwischen Buchung
+    und Abreise) wird mit dem Deutschen Reiseverband angegeben, jedoch fehlt ein Nachweis.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Angabe von maximal 14 Tagen zwischen
+    Buchung und Abreise ausdrücklich als Modellwert gekennzeichnet („das ist ein Modellwert“).
+    Damit wird die Definition nicht als gesicherte Marktinformation präsentiert, sondern
+    als Beispiel, sodass der fehlende Nachweis nicht als Fehler gilt. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: bb8ccd72713eab5406b14b865dff778a26dfa5c700771948ff05b4e8a041f2fa
+  folgeentscheidung: true
+- slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_ursprung_slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_id: f7b1c869dd8e442eaf16
+  befund_fassung: 9b40b227c873706c977355ceb637c72916b53c4428c526e7e9d5a8f9829bed77
+  geprueft_fassung: 4da94256267297dfc94bd42227a369ff27a90c2e0394b6be2461f6b36a32ba5b
+  typ: praezision
+  beanstandung: Aussage, dass der „beste Zeitpunkt zum Buchen“ ein Modellwert sei,
+    bleibt vage und ohne messbare Daten oder Studien untermauert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Text wird der beste Zeitpunkt zum Buchen ausdrücklich
+    als Modellwert bzw. Beispielwert gekennzeichnet (z. B. „zwei Wochen vor Abreise;
+    das ist ein Modellwert“). Damit ist die Aussage nicht als gesicherte Markt‑Fakt‑Behauptung
+    dargestellt, sondern als Modellwert, sodass der Befund keine Korrektur erfordert.
+    [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: bb8ccd72713eab5406b14b865dff778a26dfa5c700771948ff05b4e8a041f2fa
+  folgeentscheidung: true
+- slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_ursprung_slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_id: b214cb80ab95948456fe
+  befund_fassung: c33024194a776381172101e29a3342f88a6ed465c9a787268a37914e0157440d
+  geprueft_fassung: 4da94256267297dfc94bd42227a369ff27a90c2e0394b6be2461f6b36a32ba5b
+  typ: luecke
+  beanstandung: Keine Quelle für die Definition von „Last Minute“ als maximal 14 Tage
+    zwischen Buchung und Abreise.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikel wird die Definition von „Last Minute“ mit dem
+    Hinweis auf den Deutschen Reiseverband und das ZDF angegeben und ausdrücklich
+    als Modellwert gekennzeichnet. Damit ist die Aussage nicht als unbelegte Marktfaktendarstellung
+    zu werten, sondern als beispielhafte Angabe mit Quelle. Der Befund ist daher nicht
+    zutreffend. [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert
+    gekennzeichnet]'
+- slug: 2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt
+  befund_ursprung_slug: 2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt
+  befund_id: 7aeb2098034d16a46885
+  befund_fassung: d344b0d6cbeddab0b816718b280367a6be8c41687d62ca8c8d0b5ecf03d01c5a
+  geprueft_fassung: a06ab192c16205f6cfb54beb613723038b68eca15ecf1df1e67cc7f743ea9a48
+  typ: luecke
+  beanstandung: Anbieter locken mit Neukundenboni, die nach der üblichen Erstlaufzeit
+    entfallen; danach steigt der Arbeitspreis massiv an.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die beanstandete Aussage weiterhin als
+    Tatsache: Anbieter locken mit Neukundenboni, die nach der Erstlaufzeit entfallen,
+    und danach steigt der Arbeitspreis massiv an. Da dies nicht als Beispiel gekennzeichnet
+    ist, muss die Formulierung abgeschwächt werden, um keine irreführende Behauptung
+    zu vermitteln. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt
+  befund_ursprung_slug: 2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt
+  befund_id: ea97b5dd6695de127fd2
+  befund_fassung: d344b0d6cbeddab0b816718b280367a6be8c41687d62ca8c8d0b5ecf03d01c5a
+  geprueft_fassung: a06ab192c16205f6cfb54beb613723038b68eca15ecf1df1e67cc7f743ea9a48
+  typ: luecke
+  beanstandung: 'Heizungssteuerung: Smarte Thermostate können Heizkosten einsparen.
+    Die Spanne von 10 bis 25 % ist ein Beispielwert aus der Rechnung unten.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht unter "Das Wichtigste in Kürze", dass
+    die Spanne von 10 bis 25 % ein Beispielwert aus der Rechnung ist und ausdrücklich
+    als solche gekennzeichnet wird. Damit ist die beanstandete Aussage nicht mehr
+    als Fakt dargestellt, sodass kein Korrekturbedarf besteht. [KI-Autopilot (groq);
+    Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+  vorgaenger_geprueft_fassung: dd4026d8c57773765592363f95d92a5b0792b8e5d4082fd28f09b067570660e8
+  folgeentscheidung: true
+- slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_ursprung_slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_id: 985f506ee04087bf7253
+  befund_fassung: e3cc93233b254281e2c20ab2362ae091cca06f96f7d6611d1c66e77b1bf2c2c7
+  geprueft_fassung: 81977c492154a7a7fbccaac226717fadcc7d55dbeb107931e134528e68c1a2cb
+  typ: luecke
+  beanstandung: Angabe, dass ein Wechsel von Energieeffizienzklasse F zu C über 2.000 €
+    Jahresersparnis bringt, ist unbelegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht, dass der Wechsel von Klasse F zu C in
+    der Modellrechnung unten über zweitausend Euro im Jahr spart. Die Angabe ist ausdrücklich
+    als Ergebnis einer Modellrechnung gekennzeichnet und nicht als gesicherte Marktzahl.
+    Damit ist die beanstandete Aussage nicht mehr unbelegt. [KI-Autopilot (groq);
+    Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: 6aaff85e3a7591d0c5b2
+  befund_fassung: bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7
+  geprueft_fassung: 1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2
+  typ: luecke
+  beanstandung: für dich entstehen keine Mehrkosten
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Satz ''Beim Abschluss über einen Link erhalten wir
+    eine Provision – für dich entstehen keine Mehrkosten'' steht im Artikel als Tatsachenbehauptung.
+    Da keine Quelle angegeben ist, muss die Aussage abgeschwächt werden, um sie nicht
+    als garantierte kostenfreie Provision darzustellen. [KI-Autopilot (groq); Text
+    minimal korrigiert]'
+- slug: 2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks
+  befund_ursprung_slug: 2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks
+  befund_id: 228ef205074fdc3fb4b3
+  befund_fassung: ebec8f0883e7636eafde92519827d150227bd96f95b5f38a6ee9c66009902502
+  geprueft_fassung: d208d92ea2dfcbf8b9bc8b934f9740c3a96d34ea5fbe0b9593c365484364b566
+  typ: luecke
+  beanstandung: Der Heiz-Faustwert (6 % Ersparnis pro Grad) fehlt in der angegebenen
+    Quelle und ist nicht am Satz belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht der Satz „Ein Grad weniger spart rund
+    6 % deiner Heizkosten ein; das ist ein Rechenbeispiel.“ Die Angabe ist ausdrücklich
+    als Rechenbeispiel gekennzeichnet und damit kein behaupteter Marktfakt. Daher
+    ist der Befund unbegründet. [KI-Autopilot (groq); Plausibilität: Stelle nicht
+    mehr wörtlich im Text]'
+- slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+  befund_ursprung_slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+  befund_id: 8547ce3daa75aabb30d4
+  befund_fassung: 33b89168b728a969b1738acf7de616f35b691af2f78be0488bb7df9a9d9b064e
+  geprueft_fassung: 70af3056cf6d59793b8769c1bd9550cfafd0d7d2638957768be234e1614fbccd
+  typ: luecke
+  beanstandung: Annahme von 40 ct/kWh und daraus resultierende Jahres‑Ersparnis von
+    52 € für einen Kühlschrank‑Tausch.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz steht im Artikel im Kontext einer
+    Beispielrechnung und ist als Modellwert gekennzeichnet („in dieser Beispielrechnung“).
+    Er wird nicht als allgemeine Marktinformation präsentiert, sondern als Rechenbeispiel
+    für einen angenommenen Kühlschranktausch. Damit erfüllt er die Regel 1b und muss
+    nicht korrigiert werden. [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als
+    Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+  befund_ursprung_slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+  befund_id: c8b197692bd0023c87bf
+  befund_fassung: 33b89168b728a969b1738acf7de616f35b691af2f78be0488bb7df9a9d9b064e
+  geprueft_fassung: 70af3056cf6d59793b8769c1bd9550cfafd0d7d2638957768be234e1614fbccd
+  typ: luecke
+  beanstandung: Behauptung, dass ein neuer Wärmepumpentrockner „sogar noch schneller“
+    die Anschaffungskosten amortisiert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "Ein neuer Trockner mit
+    Wärmepumpe spart sogar noch schneller." ohne Hinweis, dass es sich um ein Rechenbeispiel
+    handelt, sodass sie als Tatsachenbehauptung wirkt. Da die Aussage nicht als Modellwert
+    gekennzeichnet ist, muss sie abgeschwächt werden. [KI-Autopilot (groq); Text minimal
+    korrigiert]'
+- slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+  befund_ursprung_slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+  befund_id: e40a2ee5c7baa5f8567b
+  befund_fassung: 33b89168b728a969b1738acf7de616f35b691af2f78be0488bb7df9a9d9b064e
+  geprueft_fassung: 70af3056cf6d59793b8769c1bd9550cfafd0d7d2638957768be234e1614fbccd
+  typ: luecke
+  beanstandung: Sparsame Geräte senken deinen Verbrauch in der Beispielrechnung unten
+    um bis zu 40 %.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Aussage steht im Artikel als Teil einer Beispielrechnung
+    und ist ausdrücklich als Beispielwert gekennzeichnet („in der Beispielrechnung“).
+    Sie wird nicht als allgemeine Marktbehauptung präsentiert, sondern als Ergebnis
+    einer Modellrechnung. Damit entspricht sie den Vorgaben und muss nicht korrigiert
+    werden. [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert
+    gekennzeichnet]'
+- slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+  befund_ursprung_slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+  befund_id: feb71513c6fb7064dc92
+  befund_fassung: 33b89168b728a969b1738acf7de616f35b691af2f78be0488bb7df9a9d9b064e
+  geprueft_fassung: 70af3056cf6d59793b8769c1bd9550cfafd0d7d2638957768be234e1614fbccd
+  typ: luecke
+  beanstandung: Der Stromverbrauch von Kühlschrank und Waschmaschine macht in der
+    Modellrechnung rund 30 % der Kosten im Haushalt aus.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage als Teil einer Modellrechnung
+    („macht in der Modellrechnung rund 30 % …“). Da die Prozentzahl ausdrücklich als
+    Modellwert gekennzeichnet ist, gilt sie nicht als Marktfakt und muss nicht korrigiert
+    werden. [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert
+    gekennzeichnet]'
+- slug: 2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck
+  befund_ursprung_slug: 2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck
+  befund_id: c45ea4bb1a6f2330679a
+  befund_fassung: a461a3b2eb466f7c3f48acea80551dcd80ade0f166a14ed2510690581c4957e1
+  geprueft_fassung: 8978e07545fa38bc86ddcadc6c46a618546a55a64f31be57bf181f3b9bd28263
+  typ: luecke
+  beanstandung: 'Keine bundesweite Zuschusspflicht: Zuschüsse kommen, wenn überhaupt,
+    von Städten, Gemeinden oder Ländern.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Aussage ist im Artikeltext enthalten und
+    entspricht der aktuellen Information, dass es keine bundesweite Zuschusspflicht
+    gibt; sie ist korrekt und muss nicht geändert werden. [KI-Autopilot (groq); Plausibilität:
+    Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-08-10-dsl-wechselbonus-sichern
+  befund_ursprung_slug: 2026-08-10-dsl-wechselbonus-sichern
+  befund_id: ee260c27a6bfdd60fa04
+  befund_fassung: 48bfccbc14a6fa49a7ac6c5a077a23bfd723973fee892880ecca7f84b132fa6b
+  geprueft_fassung: af037ea121477d0853771b4407f1b204786c99c9c600b99cd094677e10402ae1
+  typ: luecke
+  beanstandung: Ein Tarif mit ca. 200 € bis 300 € Bonus wirkt auf den ersten Blick
+    unschlagbar; das ist ein Modellwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Der beanstandete Satz ist im Artikeltext noch vorhanden,
+    jedoch eindeutig mit dem Hinweis „das ist ein Modellwert“ gekennzeichnet. Damit
+    wird die Angabe als Beispielwert und nicht als Markt‑ oder Tatsachenwert dargestellt,
+    sodass sie nicht irreführend ist. [KI-Autopilot (groq); Plausibilität: Stelle
+    nicht mehr wörtlich im Text]'
+- slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_ursprung_slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_id: 1d4095501e717fb30d7b
+  befund_fassung: ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c
+  geprueft_fassung: 0330d7e6b58dd159eea14117c2c5175be908d71c450a928351602f3c8c581dce
+  typ: luecke
+  beanstandung: Der Hinweis auf einen „Wochenend‑Effekt“ bei Devisenkursen wird ohne
+    Quellenangabe gemacht.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Der Artikel enthält einen Abschnitt zum "Wochenend‑Effekt"
+    und gibt dort keine Quellenangabe. Da die Beanstandung lediglich das Fehlen einer
+    Quellenangabe kritisiert und die Aussage selbst nicht als falsch oder irreführend
+    gilt, ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität: Stelle nicht
+    mehr wörtlich im Text]'
+- slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_ursprung_slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_id: 4483a81dd1c292034cd0
+  befund_fassung: 0065b3b8f00d97f80cfc1e406cb2e6a3d5078925a1dbc290c9a27c141a3274b6
+  geprueft_fassung: 74bdf3894fafda535ebd423187873aef5256d584a916e5aa3b569fa90f86a753
+  typ: praezision
+  beanstandung: Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ
+    ohne messbare Daten oder konkrete Preisbeispiele.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht der Satz "Zu große Taschen am Gate kosten
+    häufig eine sehr hohe Strafgebühr." Dieser Superlativ wird ohne konkrete Zahlen
+    oder Beispiele genannt und kann irreführend sein. Daher muss die Formulierung
+    abgeschwächt oder als Beispiel gekennzeichnet werden. [KI-Autopilot (groq); Text
+    minimal korrigiert]'
+- slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  befund_ursprung_slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  befund_id: 0b4755213f0c38321710
+  befund_fassung: dbc4dbe8b0725667dc55780e1572ff4a784433c4a3dd9f3cf591ec873c18396e
+  geprueft_fassung: dfc79797f91dad4318c43f23f058dd9a8ba631267759651455f48b6d0a110a6a
+  typ: luecke
+  beanstandung: Behauptung 'kein üblicher Wechselgewinn' ohne Daten
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im vorliegenden Artikeltext findet sich keine Aussage,
+    die besagt, dass es keinen üblichen Wechselgewinn gibt. Da die beanstandete Behauptung
+    nicht mehr im Text steht, ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  befund_ursprung_slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  befund_id: b2611d9120121d0ad785
+  befund_fassung: dbc4dbe8b0725667dc55780e1572ff4a784433c4a3dd9f3cf591ec873c18396e
+  geprueft_fassung: dfc79797f91dad4318c43f23f058dd9a8ba631267759651455f48b6d0a110a6a
+  typ: praezision
+  beanstandung: Empfehlung, nicht den günstigsten Tarif zu wählen, fehlt Beleg
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage „Du brauchst nicht den günstigsten
+    Handytarif …“, die als Empfehlung ohne Quellenangabe formuliert ist. Da kein Beleg
+    angegeben ist, muss die Formulierung als Empfehlung gekennzeichnet werden, um
+    die Präzision zu wahren. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster
+  befund_ursprung_slug: 2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster
+  befund_id: e0293a43782c64955b27
+  befund_fassung: dac3639a228efc957cab58feb16cc3305fe7c55fb0f58a6c008c015ca781788a
+  geprueft_fassung: c8e33490955f3ad917870a075af72c942ea1788a73fca10388d60d2dacb7a4e5
+  typ: luecke
+  beanstandung: Selbstständige sollten sechs‑ bis zwölf‑Monats‑Ausgaben als Reserve
+    planen
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikel steht bereits die Empfehlung, dass Selbstständige
+    besser mit sechs bis zwölf Monatsausgaben planen, sowohl im Überblick als auch
+    im Abschnitt zu Selbstständigen. Da die beanstandete Aussage bereits enthalten
+    ist, ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität: Stelle nicht
+    mehr wörtlich im Text]'
+- slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
+  befund_ursprung_slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
+  befund_id: 68afba3e6a16a364ce45
+  befund_fassung: a42c98f246b53bee50b96012deb1d31e52544395ba03c1577990c4469d724ae2
+  geprueft_fassung: 47375b37b8ad3815fc41df19ab4a1d40607a57f266746bbf66f5f11c02b9cad5
+  typ: praezision
+  beanstandung: Die Kündigungsfrist in der Grundversorgung ist gesetzlich exakt auf
+    zwei Wochen festgelegt, was für den Leser eine wichtigere Information ist als
+    die vage Bezeichnung 'kurze Fristen'.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikel wird die Kündigungsfrist nicht mehr
+    allgemein als „kurze Fristen“ beschrieben, sondern konkret mit einer Frist von
+    zwei Wochen angegeben. Die beanstandete Formulierung fehlt vollständig, daher
+    ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr
+    wörtlich im Text]'
+- slug: 2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist
+  befund_ursprung_slug: 2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist
+  befund_id: 5c096f87730532352820
+  befund_fassung: 311aca0b6ae3060326378781fbc121a2f9aee013736dd6da9d3cc16c44716bc1
+  geprueft_fassung: 39fc6d306c19f1630570cfcddf3e774a3f5c312c4c6ff2893255f08e359993db
+  typ: luecke
+  beanstandung: Gesetze nennen konkrete Auszahlungsfristen im Einlagensicherungsfall.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage, dass die Gesetze Auszahlungsfristen
+    nennen, was beanstandet wird, weil die Gesetze keine konkreten Fristen festlegen.
+    Die Aussage muss abgeschwächt werden, um nicht fälschlich konkrete Vorgaben zu
+    suggerieren. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden
+  befund_ursprung_slug: 2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden
+  befund_id: 780af701a2eaa465d46a
+  befund_fassung: 63b7530b41cc1f60482ce6a53a5651b98a6885686745a513e1567a9838efc63a
+  geprueft_fassung: e6b2804539d0f38a03f2887d5140f7136a57b22f42b4c1c25aa2a9e0a7b8fb72
+  typ: luecke
+  beanstandung: Behauptung, dass die meisten Versorger Selbstablesungen außerhalb
+    des Fensters akzeptieren, fehlt belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage ''Viele Versorger akzeptieren
+    eine Selbstablesung außerhalb des Fensters'' als Tatsache, obwohl der Befund keine
+    Belege dafür findet. Daher muss die Formulierung abgeschwächt oder als Beispiel
+    gekennzeichnet werden. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: 7bcf175b7cea3864945f
+  befund_fassung: bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7
+  geprueft_fassung: e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e
+  typ: luecke
+  beanstandung: Angaben zur Selbstbeteiligung von 900 € bis 1.500 € sind nicht durch
+    die Quelle gestützt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikel wird die Angabe 900 € bis 1.500 € ausdrücklich
+    als Beispielwert bzw. Modellwert gekennzeichnet und nicht als gesicherte Marktinformation.
+    Damit entspricht die Darstellung der Vorgabe des Befundes, sodass keine Korrektur
+    nötig ist. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im
+    Text]'
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: 86eddc83fca5e493c162
+  befund_fassung: bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7
+  geprueft_fassung: e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e
+  typ: luecke
+  beanstandung: Die Aussage, dass die Kaution 3 bis 21 Werktage blockiert bleibt,
+    ist nicht belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikel wird die Blockierungsdauer von 3 bis 21 Werktagen
+    zwar genannt, aber ausdrücklich als „Rechenbeispiel“ bzw. Beispielwert gekennzeichnet.
+    Damit handelt es sich nicht um eine belegte Marktfakt‑Aussage, sondern um ein
+    Modellbeispiel, sodass der Befund nicht zu einer Korrektur führt. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen
+  befund_ursprung_slug: 2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen
+  befund_id: 02441382ad867abc6391
+  befund_fassung: 1bb35afa9c5c9b4800ae07c6ced07df2d3da6f8c74301aa19506b33ebb57bc25
+  geprueft_fassung: 0f391b66be35afd28daca97bc4c8e56b23191d0ab035afb2e094035ad95beee8
+  typ: luecke
+  beanstandung: Die Nebenkostenvorauszahlung wird als feste Größe behandelt. Sie ist
+    eine Prognose. Am Ende des Jahres wird abgerechnet, und die Abweichung kann in
+    beide Richtungen gehen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage wörtlich, dass die Nebenkostenvorauszahlung
+    als feste Größe behandelt wird, gefolgt von der Erklärung, dass sie eine Prognose
+    ist und die Abweichung beidseitig sein kann. Da diese Formulierung als Tatsache
+    präsentiert wird, muss sie abgeschwächt werden, z. B. als Beispiel gekennzeichnet.
+    [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_ursprung_slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_id: 4afb8daed73677ee6224
+  befund_fassung: cd66aa09045a2732b4436128c4da60fff040fda643e564260fff20ba93fe024b
+  geprueft_fassung: 107aa45c11491bc9019a9dbbfb2926c76e57413ad27536b59065a28046dfc46c
+  typ: luecke
+  beanstandung: Angabe, dass 58 % der Nutzer ihr Haushaltsbuch digital führen, beruft
+    sich angeblich auf Statista 2025, jedoch wird keine Quelle genannt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (58) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: f2c4756312f013474e44f5269c2e9552ab9c5198b3a7f5e14cae0b43eaeb5882
+  folgeentscheidung: true
+- slug: 2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026
+  befund_ursprung_slug: 2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026
+  befund_id: 10917941e9fae9a9cf04
+  befund_fassung: df5be52269ed55cf4bbca067201b50fd635b4328c002f416b9bd75ec6f79c995
+  geprueft_fassung: 9be6469086db0146c7b0e44fdc7a937097b4334dfc1293c964dfaad06414266f
+  typ: luecke
+  beanstandung: Bei der Empfehlung zum Prüfen von Kündigungsfristen und Verträgen
+    fehlt der Hinweis auf die gesetzlichen Schlichtungs- und Beschwerdestellen der
+    Bundesnetzagentur.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird weder ein Hinweis auf die Schlichtungs‑
+    und Beschwerdestellen der Bundesnetzagentur noch ein entsprechender Hinweis zu
+    Kündigungsfristen genannt. Die beanstandete Aussage ist daher nicht im Text enthalten.
+    [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'

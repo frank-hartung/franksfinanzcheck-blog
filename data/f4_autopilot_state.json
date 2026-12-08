@@ -14,6 +14,20 @@
    "versuche": 1,
    "zuletzt": "2026-12-07"
   },
+  "25d6b9a720f981e8e9df": {
+   "fassung": "e78c67b69084f33ed410690ec87cf612457af52df4e6f9436bdfeb4833117e85",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
+   "versuche": 1,
+   "zuletzt": "2026-12-08"
+  },
+  "278d89267d9122a1e9d8": {
+   "fassung": "2f342fc96481ad8e82fa6eca6514fe188e201de34ad3bdf942fced7f9115b752",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
+   "versuche": 1,
+   "zuletzt": "2026-12-08"
+  },
   "2d01dc2629ad9c81f569": {
    "fassung": "89d2e9caf3fef1639b751fc4ff2aeb3ab9b505f0d27595fa42da5d1c52453439",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
@@ -27,6 +41,13 @@
    "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
    "versuche": 1,
    "zuletzt": "2026-12-07"
+  },
+  "3a3269aa4a2e95d780ad": {
+   "fassung": "ba07f2dd735871fd9ec8895d85a3f89c5a139be0538a082652329d83fac0b034",
+   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
+   "slug": "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
+   "versuche": 1,
+   "zuletzt": "2026-12-08"
   },
   "3a607c5a8d1ea38f6b9c": {
    "fassung": "a174c1b9a660d5baedcb3ada5f853d238846d9718a0fc72a7a15c186bf36b4ad",
@@ -42,10 +63,24 @@
    "versuche": 1,
    "zuletzt": "2026-12-07"
   },
+  "4d0125136c5b940946e4": {
+   "fassung": "a06ab192c16205f6cfb54beb613723038b68eca15ecf1df1e67cc7f743ea9a48",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
+   "versuche": 1,
+   "zuletzt": "2026-12-08"
+  },
   "5c63bac8285f4680dae4": {
    "fassung": "a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
    "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
+   "versuche": 1,
+   "zuletzt": "2026-12-08"
+  },
+  "a7f69a854430d62a4a3e": {
+   "fassung": "cd30798013874d28ecc6b173a809d0a4a767e30071e65bba04facd0ad571bd24",
+   "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
+   "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
    "versuche": 1,
    "zuletzt": "2026-12-08"
   },
@@ -55,18 +90,25 @@
    "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
    "versuche": 1,
    "zuletzt": "2026-12-07"
+  },
+  "ed2161154dcee85da1ee": {
+   "fassung": "89b17547ba6e352dc363a63dc0c01f260b04413636eb4c294efe3ee5e6237e7a",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
+   "versuche": 1,
+   "zuletzt": "2026-12-08"
   }
  },
  "letzter_lauf": {
   "am": "2026-12-08",
-  "artikel_geaendert": 1,
-  "erledigt": 21,
-  "geprueft": 392,
-  "korrigiert": 2,
-  "offen": 367,
-  "offen_nachher": 388,
-  "offen_vorher": 411,
-  "unklar": 2
+  "artikel_geaendert": 0,
+  "erledigt": 2,
+  "geprueft": 324,
+  "korrigiert": 0,
+  "offen": 322,
+  "offen_nachher": 341,
+  "offen_vorher": 343,
+  "unklar": 0
  },
  "schema": 1
 }

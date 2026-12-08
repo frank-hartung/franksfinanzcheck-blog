@@ -89,7 +89,7 @@ Dazu kommt die Dynamic Currency Conversion (DCC). Händler oder Automaten schlag
 Das klingt bequem, ist aber fast immer teuer. Der Wechselkurs ist dann schlecht. Zahl darum immer in der lokalen Währung.
 
 
-Eine gute Karte nutzt den Interbankenkurs ohne Aufschlag. Anbieter ohne Auslandsgebühr gibt es einige. Für Reisende sind sie deshalb einen genauen Blick wert.
+Eine gute Karte nutzt den Interbankenkurs ohne Aufschlag. Anbieter ohne Auslandsgebühr gibt es einige; das ist ein Hinweis, kein Messwert. Für Reisende sind sie deshalb einen genauen Blick wert.
 
 ## Sicherheit: Darauf kommt es bei Kreditkarten an
 

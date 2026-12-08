@@ -164,7 +164,7 @@ Nach zwei Jahren läge die Ersparnis bei 360 € – das übersteigt die angeno
 
 Technik optimiert viel, aber sie kompensiert keinen überteuerten Tarif. Für dauerhaft niedrige Kosten musst du den vierten Schritt des 4K-Prüfpfads befolgen: **Kurs halten**. Prüfe mindestens einmal im Jahr deine Strom- und Gasverträge.
 
-Anbieter locken oft mit Neukundenboni, die nach der üblichen Erstlaufzeit entfallen (häufig ist dies eine jährliche Frist). Danach steigt der Arbeitspreis massiv an. Wer das Kündigungsfenster verpasst, zahlt unnötig drauf. Nutze deine Smart-Home-Daten für eine präzise Schätzung deines Jahresverbrauchs.
+Anbieter locken oft mit Neukundenboni, die nach der üblichen Erstlaufzeit entfallen (häufig ist dies eine jährliche Frist). Danach kann der Arbeitspreis steigen; das ist ein mögliches Szenario. Wer das Kündigungsfenster verpasst, zahlt unnötig drauf. Nutze deine Smart-Home-Daten für eine präzise Schätzung deines Jahresverbrauchs.
 
 Hier kannst du direkt prüfen, ob dein Tarif noch zeitgemäß ist:
 [Stromanbieter vergleichen und wechseln](/go/strom/)

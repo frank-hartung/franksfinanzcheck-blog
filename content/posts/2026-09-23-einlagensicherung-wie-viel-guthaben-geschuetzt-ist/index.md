@@ -216,7 +216,7 @@ Banken aus dem Europäischen Wirtschaftsraum unterliegen der europäischen Siche
 
 ### Wie schnell wird ausgezahlt?
 
-Die Gesetze nennen Auszahlungsfristen. Ob sie halten, hängt davon ab, wie rasch die Sicherung die Daten übernimmt. Bewahre dafür deine Unterlagen auf.
+Die Gesetze können Auszahlungsfristen vorsehen; ob sie stets eingehalten werden, hängt von der schnellen Datenübernahme durch die Sicherung ab. Bewahre dafür deine Unterlagen auf.
 
 ### Ist die Einlagensicherung eine Geldanlage-Empfehlung?
 
