@@ -1,6 +1,6 @@
 # Faktenfrische: Stromanbieter wechseln: Tarife prüfen und Kosten senken
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-08 12:30 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-08 15:52 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen/index.md`
@@ -11,21 +11,6 @@
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
 
 ## Fundstellen
-
-### Referenzseite bundesnetzagentur.de
-
-- ✅ belegfähig · Herausgeber: Bundesnetzagentur
-- Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>
-
-> Title: Bundesnetzagentur - Energie
-> 
-> *   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)
->     *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)
-> 
-> *   [Breitbandversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)
->         *   [Kupfer-Glas-Migration](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)
->         *   [Funk und Frequenzen](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)
->   
 
 ### Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün
 
@@ -58,6 +43,11 @@
 - · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
 - Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html>
 
+### Bundesnetzagentur leitet Aufsichtsverfahren gegen Energielieferanten ein
+
+- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
+- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261020_VerfahrenEnergie.html>
+
 ## Fachliche Befunde (KI-Fachprüfung)
 
 Status: Fehler: gemini: HTTPError; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare: HTTPError
@@ -67,3 +57,7 @@ _Keine Befunde gemeldet; Prüfstatus siehe oben._
 ## Offene GEO-Punkte
 
 - keine
+
+## Kanal-Störungen
+
+- bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

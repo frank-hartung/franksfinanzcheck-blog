@@ -109,13 +109,13 @@
  "letzter_lauf": {
   "am": "2026-12-08",
   "artikel_geaendert": 0,
-  "erledigt": 1,
-  "geprueft": 322,
+  "erledigt": 0,
+  "geprueft": 325,
   "korrigiert": 0,
-  "offen": 320,
-  "offen_nachher": 340,
-  "offen_vorher": 341,
-  "unklar": 1
+  "offen": 325,
+  "offen_nachher": 344,
+  "offen_vorher": 344,
+  "unklar": 0
  },
  "schema": 1
 }
