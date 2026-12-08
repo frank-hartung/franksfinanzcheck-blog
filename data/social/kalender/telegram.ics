@@ -6,63 +6,78 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Telegram (Kanal)
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:telegram:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-
- du-wo:nutzen:2026-12-12@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261212T060000Z
-DTEND:20261212T061500Z
-SUMMARY:Telegram (Kanal): Grundlast messen: Wie viel Strom verbraucht 
- dein Haushalt (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtli
- che-grundlast-strom-so-erkennst-du-wo/
-URL:https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gr
- undlast-strom-so-erkennst-du-wo/
+UID:telegram:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige
+ -tarife-fuer-2026:vergleich:2026-12-08@franksfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261208T170000Z
+DTEND:20261208T171500Z
+SUMMARY:Telegram (Kanal): Preisgarantie Gas: So sicherst du günstige T
+ arife (vergleich)
+DESCRIPTION:Status: geplant\nWinkel: vergleich\nKanal: Telegram (Kanal
+ )\nArtikel: https://franksfinanzcheck.de/posts/2026-08-12-preisgarant
+ ie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/
+URL:https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so
+ -sicherst-du-dir-guenstige-tarife-fuer-2026/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-13@fra
- nksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261213T060000Z
-DTEND:20261213T061500Z
+UID:telegram:2026-08-10-dsl-wechselbonus-sichern:takeaway:2026-12-12@f
+ ranksfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261212T060000Z
+DTEND:20261212T061500Z
 SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
- Internetvertrag (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbon
- us-sichern/
+ Internetvertrag (takeaway)
+DESCRIPTION:Status: geplant\nWinkel: takeaway\nKanal: Telegram (Kanal)
+ \nArtikel: https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselb
+ onus-sichern/
 URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
  hern/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:telegram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
- tie-gas:nutzen:2026-12-19@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261219T060000Z
-DTEND:20261219T061500Z
-SUMMARY:Telegram (Kanal): Sicher heizen: Welche Kosten sind geschützt 
- (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-
- so-schuetzt-dich-eine-preisgarantie-gas/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
- uetzt-dich-eine-preisgarantie-gas/
+UID:telegram:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-
+ du-wo:zahl:2026-12-13@franksfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261213T060000Z
+DTEND:20261213T061500Z
+SUMMARY:Telegram (Kanal): Grundlast messen: Wie viel Strom verbraucht 
+ dein Haushalt (zahl)
+DESCRIPTION:Status: geplant\nWinkel: zahl\nKanal: Telegram (Kanal)\nAr
+ tikel: https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtlich
+ e-grundlast-strom-so-erkennst-du-wo/
+URL:https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gr
+ undlast-strom-so-erkennst-du-wo/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:telegram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
- tzen:2026-12-20@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261220T060000Z
-DTEND:20261220T061500Z
+UID:telegram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:za
+ hl:2026-12-19@franksfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261219T060000Z
+DTEND:20261219T061500Z
 SUMMARY:Telegram (Kanal): Geld abheben im Ausland: Wo die Gebühren wir
- klich entstehen (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-i
- m-ausland-gebuehren-vermeiden/
+ klich entstehen (zahl)
+DESCRIPTION:Status: geplant\nWinkel: zahl\nKanal: Telegram (Kanal)\nAr
+ tikel: https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-
+ ausland-gebuehren-vermeiden/
 URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
  and-gebuehren-vermeiden/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
+ tie-gas:zahl:2026-12-20@franksfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261220T060000Z
+DTEND:20261220T061500Z
+SUMMARY:Telegram (Kanal): Sicher heizen: Welche Kosten sind geschützt 
+ (zahl)
+DESCRIPTION:Status: geplant\nWinkel: zahl\nKanal: Telegram (Kanal)\nAr
+ tikel: https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so
+ -schuetzt-dich-eine-preisgarantie-gas/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
+ uetzt-dich-eine-preisgarantie-gas/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR
