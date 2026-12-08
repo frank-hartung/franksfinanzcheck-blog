@@ -10388,3 +10388,37 @@ entscheidungen:
     ist und die Abweichung beidseitig sein kann. Da diese Formulierung als Tatsache
     präsentiert wird, muss sie abgeschwächt werden, z. B. als Beispiel gekennzeichnet.
     [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_ursprung_slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_id: 4afb8daed73677ee6224
+  befund_fassung: cd66aa09045a2732b4436128c4da60fff040fda643e564260fff20ba93fe024b
+  geprueft_fassung: 107aa45c11491bc9019a9dbbfb2926c76e57413ad27536b59065a28046dfc46c
+  typ: luecke
+  beanstandung: Angabe, dass 58 % der Nutzer ihr Haushaltsbuch digital führen, beruft
+    sich angeblich auf Statista 2025, jedoch wird keine Quelle genannt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (58) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: f2c4756312f013474e44f5269c2e9552ab9c5198b3a7f5e14cae0b43eaeb5882
+  folgeentscheidung: true
+- slug: 2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026
+  befund_ursprung_slug: 2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026
+  befund_id: 10917941e9fae9a9cf04
+  befund_fassung: df5be52269ed55cf4bbca067201b50fd635b4328c002f416b9bd75ec6f79c995
+  geprueft_fassung: 9be6469086db0146c7b0e44fdc7a937097b4334dfc1293c964dfaad06414266f
+  typ: luecke
+  beanstandung: Bei der Empfehlung zum Prüfen von Kündigungsfristen und Verträgen
+    fehlt der Hinweis auf die gesetzlichen Schlichtungs- und Beschwerdestellen der
+    Bundesnetzagentur.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird weder ein Hinweis auf die Schlichtungs‑
+    und Beschwerdestellen der Bundesnetzagentur noch ein entsprechender Hinweis zu
+    Kündigungsfristen genannt. Die beanstandete Aussage ist daher nicht im Text enthalten.
+    [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'

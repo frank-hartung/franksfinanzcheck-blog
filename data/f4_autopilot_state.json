@@ -101,14 +101,14 @@
  },
  "letzter_lauf": {
   "am": "2026-12-08",
-  "artikel_geaendert": 10,
-  "erledigt": 37,
-  "geprueft": 369,
-  "korrigiert": 10,
-  "offen": 316,
-  "offen_nachher": 343,
-  "offen_vorher": 388,
-  "unklar": 6
+  "artikel_geaendert": 0,
+  "erledigt": 2,
+  "geprueft": 324,
+  "korrigiert": 0,
+  "offen": 322,
+  "offen_nachher": 341,
+  "offen_vorher": 343,
+  "unklar": 0
  },
  "schema": 1
 }
