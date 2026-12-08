@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-08 05:48 UTC  
+**Stand:** 2026-12-08 06:43 UTC  
 **Stufe:** P1  
-**Befund:** Am letzten Publikationstag (Montag, 2026-12-07) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 14 von Gates gehalten (ältester 22 Tage: faktenfrische: 22e300c6973fedbbd737 (luecke): Keine Quelle für die Behauptung, dass nach 24 Monaten mit ein‑monatiger Frist gekündigt werden kann.; 44c5160c5216180ebd6a (luecke)…)
+**Befund:** Am letzten Publikationstag (Montag, 2026-12-07) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 14 von Gates gehalten (ältester 22 Tage: faktenfrische: 05ae2eeee6a578aac17b (luecke): Keine Datenbasis für die Angabe, dass 24‑Monats‑Garantie üblich sei.; 2980f6b227953c5ac8af (luecke): Keine Quelle für die Aussage, …)
 
 | Kennzahl | Wert |
 |---|---|
