@@ -547,9 +547,16 @@ class Faktenfrische911MetaTests(unittest.TestCase):
         führen (Turnus, Vorlauf), ein Befund darf dort nicht mitreisen."""
         self.assertFalse(offene_befunde((STROM, GAS)),
                          'Queue meldet offenen Befund für eine der zwei Seiten')
-        self.assertFalse(eintraege_in_offen((STROM, GAS)),
-                         'Frisch geprüfte Seite steht als ARBEIT in `offen` '
-                         '(#1126) – sie gehört in den Vorlauf')
+        # Eine historische Heilung bedeutet nicht, dass spätere Recherche
+        # nie wieder fehlschlagen oder erneut fällig werden kann. Die echte
+        # Queue-Invariante verlangt für unvollständige Arbeit einen Beleg und
+        # bewacht die Trennung von Vorlauf und Arbeit unverändert.
+        self.assertFalse(faktenfrische.queue_invariante(queue),
+                         'Queue enthält unbelegte Arbeit oder Strukturfehler')
+        for eintrag in eintraege_in_offen((STROM, GAS)):
+            self.assertIn(eintrag.get('status'), faktenfrische.QUEUE_STATUS_ARBEIT)
+            self.assertEqual(eintrag.get('status'),
+                             faktenfrische.queue_status_von(eintrag))
         self.assertFalse(arbeitsliste_traegt_befunde((STROM, GAS)),
                          'Queue-Eintrag transportiert einen Befund')
         # Der Register-Eintrag muss den Lauf und die Heilung datieren.

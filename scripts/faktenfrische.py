@@ -673,6 +673,11 @@ def sammle_web(url: str, begriffe: list[str], max_zeichen: int) -> tuple[dict | 
     except Exception as exc:  # noqa: BLE001
         return None, f"{domain_von(url)}: Jina-Reader-Abruf fehlgeschlagen ({exc})"
     text = re.sub(r"\n{3,}", "\n\n", text).strip()
+    # Ein HTTP-200 ohne Text ist kein Rechercheergebnis: sonst wird die URL
+    # als Fundstelle gezählt und kann ohne lesbaren Beleg in der Fachprüfung
+    # landen. Das Ziel bleibt in der Fehlerliste und die Prüfung fail-closed.
+    if not text:
+        return None, f"{domain_von(url)}: Jina Reader lieferte keinen lesbaren Text"
     # Nur die Absätze mit Artikelbezug – sonst ist das Dossier Rauschen.
     absaetze = [a.strip() for a in text.split("\n\n") if passt(a, begriffe) > 0]
     auszug = "\n\n".join(absaetze)[:max_zeichen] or text[:max_zeichen]
@@ -970,8 +975,17 @@ def claude_fachpruefung(art: dict, dossier: dict, cfg: dict,
                 max_tokens=int(ccfg.get("max_tokens", 8192)),
                 timeout=int(ccfg.get("timeout", 60)), attempts=int(ccfg.get("versuche", 2)),
                 require_complete=True, raise_on_error=True, log_errors=False)
+        except urllib.error.HTTPError as exc:
+            # Nur den numerischen Status protokollieren – URLs, Header und
+            # Fehlertexte können Zugangsdaten enthalten. Authentifizierung,
+            # Rate-Limit und fehlerhafte Modellkonfiguration bleiben so
+            # unterscheidbar, ohne die Ursache zu erraten.
+            code = exc.code if isinstance(exc.code, int) and 100 <= exc.code <= 599 else 0
+            fehler.append(f"{provider}/{modell}: HTTP {code}" if code
+                          else f"{provider}/{modell}: HTTPError")
+            continue
         except Exception as exc:  # noqa: BLE001 - Lauf darf daran nicht sterben
-            fehler.append(f"{provider}: {type(exc).__name__}")
+            fehler.append(f"{provider}/{modell}: {type(exc).__name__}")
             continue
         if isinstance(antwort, str) and antwort.strip():
             daten = _antwort_daten(antwort)
