@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T15:58:07Z",
-  "modus": "kandidaten",
-  "commit": "8fdee7e63b1f36afaf908518028453033f5473d4",
+  "generated_at": "2026-12-08T16:37:55Z",
+  "modus": "live",
+  "commit": "2e4c6202aa8edcb4d167020e29cac16f638118ce",
   "kapazitaet": {
     "stichtag": "2026-12-08",
     "basis": "2026-12-08",
@@ -110,11 +110,12 @@
         "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
         "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht",
         "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
+        "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
         "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
         "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten"
       ],
-      "anzahl": 53
+      "anzahl": 54
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -183,10 +184,10 @@
     }
   ],
   "befundlage": {
-    "offen": 340,
-    "seiten": 102,
-    "live_befunde": 133,
-    "live_seiten": 53,
+    "offen": 344,
+    "seiten": 103,
+    "live_befunde": 137,
+    "live_seiten": 54,
     "ueberholt": 240,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
@@ -244,6 +245,7 @@
       "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen": 3,
       "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": 2,
       "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 3,
+      "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": 4,
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
       "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3,
       "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": 3
@@ -673,7 +675,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": {
@@ -1253,7 +1255,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "RD1-duplikate",
@@ -1585,7 +1587,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2088,12 +2090,12 @@
     },
     "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": {
       "sha256": "436b399abedc13b3ab8c5afce98c651551ceb9117bbde9f6b617d9882ccf60b9",
-      "urteil": "freigabe-reif",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -2102,7 +2104,14 @@
       },
       "naechste_pruefung": "2026-12-12",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "c08b944bb13dd55b2193 (praezision): Erklärung, dass Ökostromtarif den Verbrauch Strom aus grünen Quellen zuordnet, aber nicht exakt liefert, ohne Quellenangabe; e8fda8bf680cbcccf982 (luecke): Aussage, dass im Jahr 2026 viele Zähler digital sind; f4d56a75ae2d0043e372 (praezision): Preisgarantie‑Definitionen (Voll‑ vs. Nettopreisgarantie) ohne klare Quellenangabe; f51de60f63472dd2c3dc (luecke): Behau"
+        }
+      ]
     },
     "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": {
       "sha256": "8df02eee3ae3036008af8effc2737182c55d5508a2f8ee2728c8f218a4ba4264",
