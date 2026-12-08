@@ -126,6 +126,7 @@ on:
       - "Content-Reserve (täglicher Vorrat)"
       - "Publication Delivery (öffentlicher Nachweis)"
       - "Publication reliability regression tests"  # PREM-AUDIT 08.09.: CI-Regression war blind
+      - "Automation-Takt Vertragstests"  # Produktions-Tests des externen Wiederanlaufs
       - "Content-Engine v2"          # Herzstück (ersetzt daily-content, entfernt 2026-08-10)
       - "KI-Redaktion"           # PREM-AUDIT 08.09.: Redaktions-Stilautomatik war blind
       - "Pinterest-AI"           # Pins würden still ausfallen
@@ -803,6 +804,12 @@ jobs:
               /Snippet-Gate|Metadaten-Wache|Linktext-Wache|H1-Wache/i.test(String(s)));
             const ersterRoterSchritt = String(failedStepNames[0] || '');
             const selbsttestFailed = /Selbsttest|Selftest/i.test(ersterRoterSchritt) || workerTestsFailed;
+            // Nur der erste rote Schritt rechtfertigt diese Triage. Ein späteres
+            // End-Gate kann Folge eines früheren Werkzeug- oder Baufehlers sein.
+            const healthKadenzGate = wfName === 'Blog-Gesundheits-Check (täglich)' &&
+              ersterRoterSchritt === 'Fehltag-Wache (Kadenz-Prüffenster, hartes Gate)';
+            const reserveEndGate = wfName === 'Content-Reserve (täglicher Vorrat)' &&
+              ersterRoterSchritt === 'Stock shortage must not look successful';
             // ================================================================
             //  KLASSE DES RATS (WF-9E5A / #761, 15.10.2026)
             //  --------------------------------------------------------------
@@ -816,6 +823,8 @@ jobs:
               : engineFinalClassifierFailed ? 'engine-schlussklassifikation'
               : kadenzReleaseCrash ? 'kadenz-release-crash'
               : kadenzGateCrash ? 'kadenz-gate-crash'
+              : healthKadenzGate ? 'health-kadenz'
+              : reserveEndGate ? 'reserve-endgate'
               : rollenpaarWache ? 'rollenpaar-wache'
               : weiterleitungenKomposit ? 'weiterleitungen-gate'
               : (backupEinrichtung || backupFrischEinrichtung) ? 'backup-einrichtung'
@@ -1265,6 +1274,18 @@ jobs:
                             '3. **Der stärkste Zusatzhinweis:** Fällt der Laborlauf (Chromium/Lighthouse) im selben Lauf ebenfalls mit Exit 2 aus, teilen sich beide Messungen denselben Grund – Netz, DNS oder TLS des Runners. Zwei unabhängige Werkzeuge scheitern nicht gleichzeitig an derselben Seite.',
                             '4. **Nachfahren (kein Schlüssel nötig):** `python3 scripts/cwv_feld_wache.py --schreiben` zeigt je Zielseite den konkreten Fehler (z. B. `URLError – TLS/SSL connection has been closed`) und die Diagnose-Klasse. Ist die Live-Seite aus dem Runner nicht erreichbar, prüfen: Deploy-Lauf jener Woche, `hugo.toml` → `baseURL`, DNS des Domain-Providers, Zertifikat der Pages-Domain.',
                             '5. **Kein Performance-Tuning auf Verdacht:** Bei Exit 2 gibt es keinen Grund, Ladezeiten zu optimieren – es liegt keine Messung vor, die das begründen könnte. C2 bleibt: Die Wache gibt ohne Felddaten bewusst kein Grün, und diese Meldung schließt sich erst mit einem Lauf, in dem Felddaten wirklich vorliegen.'
+                          ]
+                      : runbookKlasse === 'health-kadenz'
+                        ? [
+                            '1. **Kadenz-Gate rot, Ursache noch nicht klassifiziert.** `cadence_guard.py --check` prüft unter anderem Fehltage im Fenster, Veröffentlichungen an Ruhetagen, Überschreitungen und verlorene Queue-Flags. Auch ein Werkzeugfehler ist möglich. Die konkrete Ausgabe des Schritts entscheidet; ein roter Schritt allein beweist weder einen Fehltag noch einen API-Key-Ausfall.',
+                            '2. **Nachfahren:** `python3 scripts/cadence_guard.py --check` und das Log des ursprünglichen Laufs vergleichen. Das Prüffenster umfasst die letzten drei abgeschlossenen Publikationstage; der laufende Tag ist nicht enthalten. Verzögerte Zeitpläne können das gemessene Fenster verschieben.',
+                            '3. **Bei echtem Defizit:** Slot- und Engine-Läufe sowie die Qualitätsblocker prüfen (`python3 scripts/engine_issue.py --lage`, `python3 scripts/slot_wache.py --pruefen --ohne-dispatch`). Vergangene Tage nicht rückdatieren und Gates nicht umgehen. Bei Queue- oder Werkzeugfehler zuerst den konkreten Befund beheben.'
+                          ]
+                      : runbookKlasse === 'reserve-endgate'
+                        ? [
+                            '1. **Reserve-Endkontrolle rot:** Der Schritt kann einen zu kleinen zertifizierten Vorrat ODER eine unvollständige/fehlgeschlagene Messkette melden. Den tatsächlichen Grund in `reserve-end.log` und `.cache/content-reserve/reserve-end.json` im Laufartefakt nachsehen; die Schrittbezeichnung allein beweist keinen Engpass.',
+                            '2. **Kette prüfen:** Log und Nachweise der Stufen Produktion, Finisher, Readiness, Konvergenz und Push ansehen. Frühere Fehler zuerst beheben; bei fehlender Messung keine Vorratszahl erfinden. `data/reserve-readiness.json` enthält den Zertifizierungsstand, nicht automatisch den aktuellen öffentlichen Bestand.',
+                            '3. **Bei bestätigtem Engpass:** die konkreten Qualitäts- und Quellenblocker der Kandidaten beheben und Reserve erneut zertifizieren lassen. Keine Sicherheits- oder Qualitätsgates umgehen und keine Artikel ohne fachliche Freigabe veröffentlichen.'
                           ]
                       : runbookKlasse === 'selbsttest'
                         ? [

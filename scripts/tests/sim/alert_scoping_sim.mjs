@@ -1276,6 +1276,45 @@ await run('COMMIT-PUSH Gegenprobe: roter Selbsttest bleibt Code-Regression',
              steps: [{ name: 'Selbsttest der Wachen', conclusion: 'failure' }] }] },
   true, ['<!-- alert-runbook: selbsttest -->'], null, ['commit-push']);
 
+// #1389/#1230: Ein Gate-Name ist kein Ursachenbeweis. Auch ein früherer
+// unabhängiger Fehler darf nicht vom nachlaufenden End-Gate verdeckt werden.
+const fehlTagStep = { name: 'Fehltag-Wache (Kadenz-Prüffenster, hartes Gate)', conclusion: 'failure' };
+const reserveStep = { name: 'Stock shortage must not look successful', conclusion: 'failure' };
+const reserveName = 'Content-Reserve (täglicher Vorrat)';
+await run('#1389: Kadenz-Gate erhält differenzierte Diagnose',
+  { workflowName: healthName, branch: 'main', event: 'schedule', conclusion: 'failure',
+    jobs: [{ name: 'health', conclusion: 'failure', html_url: 'https://x/jobs/1389', steps: [fehlTagStep] }] },
+  true, ['<!-- alert-runbook: health-kadenz -->', 'Queue-Flags', 'Werkzeugfehler', 'nicht rückdatieren'],
+  null, ['API-Key abgelaufen', 'Häufigste Ursachen']);
+await run('#1230: Reserve-Endgate trennt Engpass und Messfehler',
+  { workflowName: reserveName, branch: 'main', event: 'schedule', conclusion: 'failure',
+    jobs: [{ name: 'reserve', conclusion: 'failure', html_url: 'https://x/jobs/1230', steps: [reserveStep] }] },
+  true, ['<!-- alert-runbook: reserve-endgate -->', 'unvollständige/fehlgeschlagene Messkette', 'reserve-end.log'],
+  null, ['API-Key abgelaufen', 'Häufigste Ursachen']);
+await run('#1230: allgemeiner Rat wird auf Reserve-Triage nachgeführt',
+  { workflowName: reserveName, branch: 'main', event: 'schedule', conclusion: 'failure', runId: 47835913891,
+    jobs: [{ name: 'reserve', conclusion: 'failure', html_url: 'https://x/jobs/1230', steps: [reserveStep] }],
+    openIssues: [{ number: 1230, title: 'Wartung', body: '<!-- alert-key: WF-D4E0 -->\n<!-- alert-runbook: allgemein -->',
+      created_at: '2026-09-20T00:00:00Z', labels: [{ name: 'auto-report' }] }] },
+  false, [], { anzahl: 1, nummer: 1230, imBody: ['<!-- alert-runbook: reserve-endgate -->', 'reserve-end.log'],
+               nichtImBody: ['API-Key abgelaufen'] });
+await run('Reserve: früherer Selbsttest wird nicht vom Endgate verdeckt',
+  { workflowName: reserveName, branch: 'main', event: 'schedule', conclusion: 'failure',
+    jobs: [{ name: 'reserve', conclusion: 'failure', html_url: 'https://x/jobs/mixed',
+      steps: [{ name: 'Selbsttest der Wachen', conclusion: 'failure' }, reserveStep] }] },
+  true, ['<!-- alert-runbook: selbsttest -->'], null, ['alert-runbook: reserve-endgate']);
+await run('Gleichnamiges Gate in anderem Workflow bleibt unverwechselt',
+  { workflowName: 'Layout-AI', branch: 'main', event: 'schedule', conclusion: 'failure',
+    jobs: [{ name: 'layout-audit', conclusion: 'failure', html_url: 'https://x/jobs/other', steps: [fehlTagStep, reserveStep] }] },
+  true, ['<!-- alert-runbook: layout-audit -->'], null, ['alert-runbook: health-kadenz', 'alert-runbook: reserve-endgate']);
+await run('#1389: bestehender allgemeiner Rat wird nachgeführt',
+  { workflowName: healthName, branch: 'main', event: 'schedule', conclusion: 'failure', runId: 47880346968,
+    jobs: [{ name: 'health', conclusion: 'failure', html_url: 'https://x/jobs/1389', steps: [fehlTagStep] }],
+    openIssues: [{ number: 1389, title: 'Wartung', body: '<!-- alert-key: WF-3CAD -->\n<!-- alert-runbook: allgemein -->',
+      created_at: '2026-09-20T00:00:00Z', labels: [{ name: 'auto-report' }] }] },
+  false, [], { anzahl: 1, nummer: 1389, imBody: ['<!-- alert-runbook: health-kadenz -->'],
+               nichtImBody: ['API-Key abgelaufen'] });
+
 console.log(failed === 0
   ? `\n✅ SIMULATION: alle ${count} Szenarien korrekt`
   : `\n❌ SIMULATION: ${failed} von ${count} Szenarien falsch`);
