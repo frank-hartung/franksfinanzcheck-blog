@@ -1,5 +1,5 @@
-generated_at: '2026-11-07T10:40:30Z'
-day: '2026-11-07'
+generated_at: '2026-12-08T14:53:56Z'
+day: '2026-12-08'
 mode: deterministic
 teams:
   trending:
@@ -15,6 +15,13 @@ teams:
     signal: trending
     source: aktuelle_entwicklungen:energie-jahreswechsel-wechselfenster
     score: 0.75
+  - topic: Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende –
+      ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
+      statt sie automatisch zu verlängern.
+    pillar: versicherungen
+    signal: trending
+    source: aktuelle_entwicklungen:versicherung-beitragsanpassung-jahresende
+    score: 0.75
   - topic: Zwischen variablen Tarifen und Festpreisverträgen gibt es 2026 wieder größere
       Preisunterschiede – pauschale Empfehlungen greifen hier zu kurz, es kommt auf
       den eigenen Verbrauch an.
@@ -22,39 +29,32 @@ teams:
     signal: trending
     source: aktuelle_entwicklungen:energie-variable-vs-fest
     score: 0.75
-  - topic: Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende –
-      ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
-      statt sie automatisch zu verlängern.
-    pillar: versicherungen
-    signal: trending
-    source: aktuelle_entwicklungen:versicherung-beitragsanpassung-jahresende
-    score: 0.7
   - topic: Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das erstbeste
       Ergebnis nimmt, lässt oft bares Geld liegen.
     pillar: versicherungen
     signal: trending
     source: aktuelle_entwicklungen:versicherung-vergleichsportale-nicht-vollstaendig
-    score: 0.7
+    score: 0.75
   - topic: Kontoführungsgebühren und Bedingungen für kostenlose Girokonten ändern
       sich bei vielen Banken deutlich häufiger als früher – ein Vergleich lohnt sich
       inzwischen öfter als nur beim Kontowechsel.
     pillar: konto-karten
     signal: trending
     source: aktuelle_entwicklungen:konto-gebuehren-transparenz
-    score: 0.6
-  - topic: Beim Internet-Tarif zahlen viele Haushalte für mehr Bandbreite, als sie
-      im Alltag tatsächlich nutzen – ein realistischer Bedarfscheck spart oft mehr
-      als der reine Anbieterwechsel.
-    pillar: internet-dsl
-    signal: trending
-    source: aktuelle_entwicklungen:internet-tarifdschungel-bandbreite
-    score: 0.6
+    score: 0.65
   - topic: Bei Tagesgeld und Zinsangeboten lohnt sich aktuell besonders der genaue
       Blick auf Lockangebote mit befristeten Neukunden-Zinsen, die nach wenigen Monaten
       wieder fallen.
     pillar: konto-karten
     signal: trending
     source: aktuelle_entwicklungen:zinsumfeld-tagesgeld
+    score: 0.65
+  - topic: Beim Internet-Tarif zahlen viele Haushalte für mehr Bandbreite, als sie
+      im Alltag tatsächlich nutzen – ein realistischer Bedarfscheck spart oft mehr
+      als der reine Anbieterwechsel.
+    pillar: internet-dsl
+    signal: trending
+    source: aktuelle_entwicklungen:internet-tarifdschungel-bandbreite
     score: 0.6
   - topic: Ein jährlicher Vertrags-Check – Strom, Versicherung, Konto, Internet an
       einem Nachmittag – deckt erfahrungsgemäß mehr Sparpotenzial auf als einzelne
@@ -76,6 +76,13 @@ teams:
     signal: news
     source: aktuelle_entwicklungen:energie-jahreswechsel-wechselfenster
     score: 0.85
+  - topic: Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende –
+      ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
+      statt sie automatisch zu verlängern.
+    pillar: versicherungen
+    signal: news
+    source: aktuelle_entwicklungen:versicherung-beitragsanpassung-jahresende
+    score: 0.85
   - topic: Zwischen variablen Tarifen und Festpreisverträgen gibt es 2026 wieder größere
       Preisunterschiede – pauschale Empfehlungen greifen hier zu kurz, es kommt auf
       den eigenen Verbrauch an.
@@ -83,72 +90,64 @@ teams:
     signal: news
     source: aktuelle_entwicklungen:energie-variable-vs-fest
     score: 0.85
-  - topic: Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende –
-      ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
-      statt sie automatisch zu verlängern.
-    pillar: versicherungen
-    signal: news
-    source: aktuelle_entwicklungen:versicherung-beitragsanpassung-jahresende
-    score: 0.8
   - topic: Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das erstbeste
       Ergebnis nimmt, lässt oft bares Geld liegen.
     pillar: versicherungen
     signal: news
     source: aktuelle_entwicklungen:versicherung-vergleichsportale-nicht-vollstaendig
-    score: 0.8
+    score: 0.85
   evergreen:
-  - topic: 'Ein Jahr ohne neue Kleidung kaufen: Die 365-Tage-Herausforderung'
+  - topic: 5 einfache Frugalismus-Tricks für den Alltag
     pillar: frugalismus
     signal: evergreen
-    source: 'topics:Ein Jahr ohne neue Kleidung kaufen: Die 365-Tage-Herausforderung'
+    source: topics:5 einfache Frugalismus-Tricks für den Alltag
     score: 0.85
     keywords: []
-  - topic: Heizperiode vorbereiten im Spätsommer
+  - topic: 'Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler noch lohnt'
     pillar: strom-sparen
     signal: evergreen
-    source: topics:Heizperiode vorbereiten im Spätsommer
+    source: 'topics:Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler noch lohnt'
     score: 0.85
     keywords:
-    - Gasrechnung senken
-    - Heizkosten sparen
-    - Herbst Vorbereitung
-    - Heizung prüfen
-  - topic: Die besten DSL-Tarife für Zuhause und unterwegs
+    - Nachtstrom
+    - Doppeltarifzähler
+    - Stromtarif Nacht
+  - topic: 'Router-Position optimieren: Mehr Empfang ohne neues Gerät'
     pillar: internet-dsl
     signal: evergreen
-    source: topics:Die besten DSL-Tarife für Zuhause und unterwegs
+    source: 'topics:Router-Position optimieren: Mehr Empfang ohne neues Gerät'
     score: 0.85
     keywords:
-    - DSL-Tarife
-    - Zuhause
-    - unterwegs
-  - topic: Mietwagen-Tarife im Vergleich für den Urlaub
+    - Router Standort
+    - WLAN Empfang verbessern
+    - WLAN Tipps
+  - topic: 'Flugverspätung: So bekommst du deine Entschädigung'
     pillar: mietwagen
     signal: evergreen
-    source: topics:Mietwagen-Tarife im Vergleich für den Urlaub
+    source: 'topics:Flugverspätung: So bekommst du deine Entschädigung'
     score: 0.85
     keywords:
-    - Mietwagen
-    - Tarife
-    - Vergleich
-  - topic: Kontoeröffnung mit günstigen Gebühren
+    - Flugverspätung Entschädigung
+    - Fluggastrechte
+    - Entschädigung beantragen
+  - topic: Kostenloses Girokonto ohne Gebühren finden
     pillar: konto-karten
     signal: evergreen
-    source: topics:Kontoeröffnung mit günstigen Gebühren
+    source: topics:Kostenloses Girokonto ohne Gebühren finden
     score: 0.85
     keywords:
-    - Kontoeröffnung
-    - Günstige Gebühren
-    - Kontenvergleich
-  - topic: 'Jahresrückblick Versicherungen: Diese Policen prüfst du im Dezember'
+    - Kostenloses Girokonto
+    - Girokonto Vergleich
+    - Kontoführungsgebühren sparen
+  - topic: Günstige Reiseversicherungen für den Urlaub vergleichen
     pillar: versicherungen
     signal: evergreen
-    source: 'topics:Jahresrückblick Versicherungen: Diese Policen prüfst du im Dezember'
+    source: topics:Günstige Reiseversicherungen für den Urlaub vergleichen
     score: 0.85
     keywords:
-    - Versicherungen prüfen Jahresende
-    - Policen kündigen Dezember
-    - überversichert was kündigen
+    - Reiseversicherung
+    - Urlaub
+    - Vergleich
   pain_points:
   - topic: Im Herbst flattern die meisten Strom-Nachzahlungen ins Haus – oft merken
       Haushalte erst dann, dass ihr Tarif zu teuer geworden ist.
@@ -252,63 +251,63 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: Die Vorteile von Prepaid-Karten für den Urlaub
-    pillar: konto-karten
-    signal: niche_hook
-    source: topics:Die Vorteile von Prepaid-Karten für den Urlaub
-    score: 0.55
-    keywords:
-    - Prepaid-Karten
-    - Urlaub
-    - Karten
-  - topic: Die besten Strategien für den Aufbau eines Notgroschens
+  - topic: Die besten Apps für das Sparen von Geld
     pillar: frugalismus
     signal: niche_hook
-    source: topics:Die besten Strategien für den Aufbau eines Notgroschens
+    source: topics:Die besten Apps für das Sparen von Geld
     score: 0.55
     keywords:
-    - Notgroschen
-    - Aufbau
-    - Strategien
-  - topic: Stromkosten senken mit cleveren Haushaltsgeräten
-    pillar: strom-sparen
+    - Apps
+    - sparen
+    - Geld
+  - topic: 'Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
+    pillar: frugalismus
     signal: niche_hook
-    source: topics:Stromkosten senken mit cleveren Haushaltsgeräten
+    source: 'topics:Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
     score: 0.55
     keywords:
-    - Stromkosten
-    - Haushaltsgeräte
-    - Energieeffizienz
-  - topic: 'WLAN-Repeater oder Powerline: Was durch Wände wirklich kommt'
+    - Fitnessstudio kündigen
+    - Mitgliedschaft beenden
+    - Vertragsstrafe vermeiden
+  - topic: 'Haushaltsbuch-Apps im Vergleich: Die beste kostenlose Lösung'
+    pillar: frugalismus
+    signal: niche_hook
+    source: 'topics:Haushaltsbuch-Apps im Vergleich: Die beste kostenlose Lösung'
+    score: 0.55
+    keywords:
+    - Haushaltsbuch App
+    - Ausgaben tracken
+    - Budgetplanung App
+  - topic: 'Restschuldversicherung beim Ratenkredit: Wann sie sinnvoll ist und wie
+      du sie widerrufst'
+    pillar: konto-karten
+    signal: niche_hook
+    source: 'topics:Restschuldversicherung beim Ratenkredit: Wann sie sinnvoll ist
+      und wie du sie widerrufst'
+    score: 0.55
+    keywords:
+    - Restschuldversicherung widerrufen
+    - Ratenkredit Absicherung sinnvoll
+    - Kredit Umschuldung Kosten
+    - Versteckte Kreditgebühren
+  - topic: Schnellstes Internet für Zuhause finden
     pillar: internet-dsl
     signal: niche_hook
-    source: 'topics:WLAN-Repeater oder Powerline: Was durch Wände wirklich kommt'
+    source: topics:Schnellstes Internet für Zuhause finden
     score: 0.55
     keywords:
-    - WLAN Repeater
-    - Powerline Vergleich
-    - WLAN verstärken
-  - topic: 'Wechsel-Wahnsinn im November: Wie du deine alte Kfz-Versicherung richtig
-      kündigst'
-    pillar: versicherungen
-    signal: niche_hook
-    source: 'topics:Wechsel-Wahnsinn im November: Wie du deine alte Kfz-Versicherung
-      richtig kündigst'
-    score: 0.55
-    keywords:
-    - Kfz Versicherung kündigen Frist
-    - Wechselsaison November
-    - Sonderkündigungsrecht Autoversicherung
-    - Stichtag 30. November
-  - topic: 'Wäschetrockner: Wann die Wäscheleine wirklich günstiger ist'
+    - Schnelles Internet
+    - Zuhause
+    - Internetanbieter
+  - topic: Strompreis-Anpassung im Sommer ausnutzen
     pillar: strom-sparen
     signal: niche_hook
-    source: 'topics:Wäschetrockner: Wann die Wäscheleine wirklich günstiger ist'
+    source: topics:Strompreis-Anpassung im Sommer ausnutzen
     score: 0.55
     keywords:
-    - Wäschetrockner Kosten
-    - Wäsche aufhängen
-    - Trockner Stromverbrauch
+    - Strompreis
+    - Energiekosten
+    - Stromsparen
 live_web:
   enabled: false
   findings: []
