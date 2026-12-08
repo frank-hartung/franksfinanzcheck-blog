@@ -1,6 +1,6 @@
 # Faktenfrische: Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-08 12:29 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-08 15:52 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar/index.md`
@@ -11,21 +11,6 @@
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
 
 ## Fundstellen
-
-### Referenzseite bundesnetzagentur.de
-
-- ✅ belegfähig · Herausgeber: Bundesnetzagentur
-- Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>
-
-> Title: Bundesnetzagentur - Energie
-> 
-> *   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)
->     *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)
-> 
-> *   [Breitbandversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)
->         *   [Kupfer-Glas-Migration](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)
->         *   [Funk und Frequenzen](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)
->   
 
 ### Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen
 
@@ -58,12 +43,24 @@
 - · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
 - Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html>
 
+### Bundesnetzagentur leitet Aufsichtsverfahren gegen Energielieferanten ein
+
+- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
+- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261020_VerfahrenEnergie.html>
+
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: gemini: HTTPError; groq: HTTPError; cloudflare: HTTPError
+Status: geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **praezision** – Preisgarantie‑Definitionen (Voll‑ vs. Nettopreisgarantie) ohne klare Quellenangabe
+- **luecke** – Behauptung, dass Neukunden‑Boni meist nur im ersten Jahr gelten und danach die Preise stark steigen
+- **luecke** – Aussage, dass im Jahr 2026 viele Zähler digital sind
+- **praezision** – Erklärung, dass Ökostromtarif den Verbrauch Strom aus grünen Quellen zuordnet, aber nicht exakt liefert, ohne Quellenangabe
 
 ## Offene GEO-Punkte
 
 - Mindestens eine Tabelle (extrahierbare Struktur)
+
+## Kanal-Störungen
+
+- bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

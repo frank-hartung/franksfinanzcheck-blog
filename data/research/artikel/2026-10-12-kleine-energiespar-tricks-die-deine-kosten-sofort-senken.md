@@ -1,6 +1,6 @@
 # Faktenfrische: Energie sparen: Welche kleinen Änderungen sich im Alltag
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-08 12:30 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-08 15:52 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/index.md`
@@ -11,21 +11,6 @@
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
 
 ## Fundstellen
-
-### Referenzseite bundesnetzagentur.de
-
-- ✅ belegfähig · Herausgeber: Bundesnetzagentur
-- Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>
-
-> Title: Bundesnetzagentur - Energie
-> 
-> *   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)
->     *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)
-> 
-> *   [Digitales und Telekommunikation](https://www.bundesnetzagentur.de/DE/Vportal/TK/start.html)
->     *   [Energie](https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html)
->     *   [Post](https://www.bundesnetzagentur.de/DE/Vportal/Post/start.html)
->     *   [Anfragen und Beschwerden](https://www.bundesnetzagentur.de/DE/Vportal/AnfragenBeschwerden/start.ht
 
 ### Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels
 
@@ -58,6 +43,11 @@
 - · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
 - Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html>
 
+### Bundesnetzagentur leitet Aufsichtsverfahren gegen Energielieferanten ein
+
+- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
+- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261020_VerfahrenEnergie.html>
+
 ## Fachliche Befunde (KI-Fachprüfung)
 
 Status: Fehler: gemini: HTTPError; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare: HTTPError
@@ -67,3 +57,7 @@ _Keine Befunde gemeldet; Prüfstatus siehe oben._
 ## Offene GEO-Punkte
 
 - keine
+
+## Kanal-Störungen
+
+- bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

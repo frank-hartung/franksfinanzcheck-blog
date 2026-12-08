@@ -7,39 +7,39 @@ X-WR-CALNAME:FranksFinanzcheck – LinkedIn
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:linkedin:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-
- du-wo:nutzen:2026-12-08@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261208T064500Z
-DTEND:20261208T070000Z
+ du-wo:vergleich:2026-12-09@franksfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261209T064500Z
+DTEND:20261209T070000Z
 SUMMARY:LinkedIn: Grundlast messen: Wie viel Strom verbraucht dein Hau
- shalt (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
-  https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-grun
- dlast-strom-so-erkennst-du-wo/
+ shalt (vergleich)
+DESCRIPTION:Status: geplant\nWinkel: vergleich\nKanal: LinkedIn\nArtik
+ el: https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-g
+ rundlast-strom-so-erkennst-du-wo/
 URL:https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gr
  undlast-strom-so-erkennst-du-wo/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:linkedin:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-09@fra
- nksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261209T064500Z
-DTEND:20261209T070000Z
+UID:linkedin:2026-08-10-dsl-wechselbonus-sichern:zahl:2026-12-10@frank
+ sfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261210T064500Z
+DTEND:20261210T070000Z
 SUMMARY:LinkedIn: DSL-Wechselbonus sichern: So sparst du beim Internet
- vertrag (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
-  https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
+ vertrag (zahl)
+DESCRIPTION:Status: geplant\nWinkel: zahl\nKanal: LinkedIn\nArtikel: h
+ ttps://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
 URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
  hern/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
- tie-gas:nutzen:2026-12-10@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261210T064500Z
-DTEND:20261210T070000Z
+ tie-gas:nutzen:2026-12-11@franksfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261211T064500Z
+DTEND:20261211T070000Z
 SUMMARY:LinkedIn: Sicher heizen: Welche Kosten sind geschützt (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
   https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schue
@@ -49,101 +49,101 @@ URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:linkedin:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
- tzen:2026-12-11@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261211T064500Z
-DTEND:20261211T070000Z
+UID:linkedin:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:za
+ hl:2026-12-14@franksfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261214T064500Z
+DTEND:20261214T070000Z
 SUMMARY:LinkedIn: Geld abheben im Ausland: Wo die Gebühren wirklich en
- tstehen (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
-  https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-auslan
- d-gebuehren-vermeiden/
+ tstehen (zahl)
+DESCRIPTION:Status: geplant\nWinkel: zahl\nKanal: LinkedIn\nArtikel: h
+ ttps://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausland-
+ gebuehren-vermeiden/
 URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
  and-gebuehren-vermeiden/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige
- -tarife-fuer-2026:nutzen:2026-12-14@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261214T064500Z
-DTEND:20261214T070000Z
-SUMMARY:LinkedIn: Preisgarantie Gas: So sicherst du günstige Tarife (n
- utzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
-  https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so-s
- icherst-du-dir-guenstige-tarife-fuer-2026/
+ -tarife-fuer-2026:frage:2026-12-15@franksfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261215T064500Z
+DTEND:20261215T070000Z
+SUMMARY:LinkedIn: Preisgarantie Gas: So sicherst du günstige Tarife (f
+ rage)
+DESCRIPTION:Status: geplant\nWinkel: frage\nKanal: LinkedIn\nArtikel: 
+ https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so-si
+ cherst-du-dir-guenstige-tarife-fuer-2026/
 URL:https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so
  -sicherst-du-dir-guenstige-tarife-fuer-2026/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-an
- bieterwechsel:nutzen:2026-12-15@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261215T064500Z
-DTEND:20261215T070000Z
+ bieterwechsel:vergleich:2026-12-16@franksfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261216T064500Z
+DTEND:20261216T070000Z
 SUMMARY:LinkedIn: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Effe
- ktivpreis (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
-  https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechseln-
- praxis-tipps-fuer-den-anbieterwechsel/
+ ktivpreis (vergleich)
+DESCRIPTION:Status: geplant\nWinkel: vergleich\nKanal: LinkedIn\nArtik
+ el: https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechse
+ ln-praxis-tipps-fuer-den-anbieterwechsel/
 URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
  n-praxis-tipps-fuer-den-anbieterwechsel/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verme
- iden:nutzen:2026-12-16@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261216T064500Z
-DTEND:20261216T070000Z
-SUMMARY:LinkedIn: Gasrechnung senken: Welche Fehler lassen sich vor (n
- utzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
-  https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-feh
- ler-im-spaetsommer-vermeiden/
+ iden:zitat:2026-12-17@franksfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261217T064500Z
+DTEND:20261217T070000Z
+SUMMARY:LinkedIn: Gasrechnung senken: Welche Fehler lassen sich vor (z
+ itat)
+DESCRIPTION:Status: geplant\nWinkel: zitat\nKanal: LinkedIn\nArtikel: 
+ https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-fehl
+ er-im-spaetsommer-vermeiden/
 URL:https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-f
  ehler-im-spaetsommer-vermeiden/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-17-abos-und-vertraege-stiller-posten-haushaltspla
- n:nutzen:2026-12-17@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261217T064500Z
-DTEND:20261217T070000Z
+ n:zitat:2026-12-18@franksfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261218T064500Z
+DTEND:20261218T070000Z
 SUMMARY:LinkedIn: Abos und Verträge: Der stille Posten im Haushaltspla
- n (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
-  https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-sti
- ller-posten-haushaltsplan/
+ n (zitat)
+DESCRIPTION:Status: geplant\nWinkel: zitat\nKanal: LinkedIn\nArtikel: 
+ https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-stil
+ ler-posten-haushaltsplan/
 URL:https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-s
  tiller-posten-haushaltsplan/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-
- ohne-gebuehren:nutzen:2026-12-18@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261218T064500Z
-DTEND:20261218T070000Z
+ ohne-gebuehren:takeaway:2026-12-21@franksfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261221T064500Z
+DTEND:20261221T070000Z
 SUMMARY:LinkedIn: Kostenloses Girokonto: Ein Konto ohne Gebühren finde
- n (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
-  https://franksfinanzcheck.de/posts/2026-08-17-kostenloses-girokonto-
- so-findest-du-ein-konto-ohne-gebuehren/
+ n (takeaway)
+DESCRIPTION:Status: geplant\nWinkel: takeaway\nKanal: LinkedIn\nArtike
+ l: https://franksfinanzcheck.de/posts/2026-08-17-kostenloses-girokont
+ o-so-findest-du-ein-konto-ohne-gebuehren/
 URL:https://franksfinanzcheck.de/posts/2026-08-17-kostenloses-girokont
  o-so-findest-du-ein-konto-ohne-gebuehren/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-inter
- net:nutzen:2026-12-21@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261221T064500Z
-DTEND:20261221T070000Z
+ net:nutzen:2026-12-22@franksfinanzcheck.de
+DTSTAMP:20261208T165503Z
+DTSTART:20261222T064500Z
+DTEND:20261222T070000Z
 SUMMARY:LinkedIn: DSL-Vergleich: So findest du den günstigsten Interne
  ttarif (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
@@ -151,21 +151,6 @@ DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
  st-du-guenstigeres-internet/
 URL:https://franksfinanzcheck.de/posts/2026-08-19-dsl-vergleich-so-fin
  dest-du-guenstigeres-internet/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:linkedin:2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser
- -finden:nutzen:2026-12-22@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
-DTSTART:20261222T064500Z
-DTEND:20261222T070000Z
-SUMMARY:LinkedIn: Energiediebe stoppen: So kannst du Stromfresser find
- en (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
-  https://franksfinanzcheck.de/posts/2026-08-19-energiediebe-stoppen-s
- o-kannst-du-stromfresser-finden/
-URL:https://franksfinanzcheck.de/posts/2026-08-19-energiediebe-stoppen
- -so-kannst-du-stromfresser-finden/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR
