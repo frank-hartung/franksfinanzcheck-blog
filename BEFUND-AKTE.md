@@ -835,7 +835,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden c50fa5aac65321c9817
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden fbf03940d647d0866136 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` · **LIVE** · Risikoklasse standard · 4 Befund(e)
+### `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` · **LIVE** (blockiert) · Risikoklasse standard · 4 Befund(e)
 
 Datei: `content/posts/2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar/index.md`
 
