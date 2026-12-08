@@ -5,19 +5,4 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Reddit
 X-WR-TIMEZONE:Europe/Berlin
-BEGIN:VEVENT
-UID:reddit:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeid
- en:takeaway:2026-12-08@franksfinanzcheck.de
-DTSTAMP:20261208T165503Z
-DTSTART:20261208T131500Z
-DTEND:20261208T133000Z
-SUMMARY:Reddit: Gasrechnung senken: Welche Fehler lassen sich vor (tak
- eaway)
-DESCRIPTION:Status: geplant\nWinkel: takeaway\nKanal: Reddit\nArtikel:
-  https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-feh
- ler-im-spaetsommer-vermeiden/
-URL:https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-f
- ehler-im-spaetsommer-vermeiden/
-STATUS:TENTATIVE
-END:VEVENT
 END:VCALENDAR
