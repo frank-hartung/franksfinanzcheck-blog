@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T13:10:42Z",
+  "generated_at": "2026-12-08T14:28:12Z",
   "modus": "kandidaten",
-  "commit": "d9d0a38007696a7c98cccebf033b5a163b7cfcc6",
+  "commit": "2ddda192cca55263ea18d9dd2a0591d9236498ef",
   "kapazitaet": {
     "stichtag": "2026-12-08",
     "basis": "2026-12-08",
@@ -187,7 +187,7 @@
     "seiten": 102,
     "live_befunde": 134,
     "live_seiten": 53,
-    "ueberholt": 232,
+    "ueberholt": 240,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 39,
@@ -751,7 +751,7 @@
       ]
     },
     "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen": {
-      "sha256": "6da27aad419bd3da24aed398ee7a46240b4743145a4d96e0aa6e288548d98e52",
+      "sha256": "39908d52f45324e39d3302e7aaf0bba67868c4601750c6d3e8287ace015226e7",
       "urteil": "blockiert",
       "risikoklasse": "hoch",
       "dimensionen": {
@@ -765,7 +765,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "T1-zeichenlaenge",
