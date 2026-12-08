@@ -169,11 +169,18 @@ def cron_zeiten_heute(cron: str, tag: dt.date) -> list[dt.datetime]:
         return []  # Minuten-Listen/Schritte benutzt dieses Repo nicht
     stunden = _cron_feld_ints(stunde_s)
     if stunden is None:
-        stunden = list(range(24))  # „*“
+        if stunde_s != "*":
+            return []
+        stunden = list(range(24))
+    if any(not 0 <= h <= 23 for h in stunden):
+        return []
     dows = _cron_feld_ints(dow_s)
     if dows is None:
-        pass  # „*“ – jeder Tag
+        if dow_s != "*":
+            return []
     else:
+        if any(not 0 <= d <= 7 for d in dows):
+            return []
         # cron zählt Sonntag=0/7, Python weekday() Montag=0.
         py_dows = {(d - 1) % 7 for d in dows}
         if tag.weekday() not in py_dows:
@@ -353,7 +360,7 @@ def _gh(args: list[str]) -> subprocess.CompletedProcess:
 def lade_laeufe(repo: str, workflow_datei: str) -> list[dict]:
     """Die letzten Runs eines Workflows (jede Statuslage)."""
     pfad = (f"repos/{repo}/actions/workflows/{workflow_datei}/runs"
-            f"?per_page=50")
+            f"?per_page=50&branch=main")
     r = _gh(["api", pfad, "--jq",
              '.workflow_runs[] | {id: (.id|tostring), status: .status, '
              'conclusion: .conclusion, created_at: .created_at, '
@@ -368,8 +375,15 @@ def lade_laeufe(repo: str, workflow_datei: str) -> list[dict]:
             continue
         try:
             laeufe.append(json.loads(zeile))
-        except json.JSONDecodeError:
-            continue
+        except json.JSONDecodeError as exc:
+            raise RuntimeError("Laufbuch enthält ungültiges JSON") from exc
+        eintrag = laeufe[-1]
+        if not isinstance(eintrag, dict) or not eintrag.get("id") or not eintrag.get("status"):
+            raise RuntimeError("Laufbuch enthält einen unvollständigen Lauf")
+        try:
+            parse_ts(eintrag["created_at"])
+        except (KeyError, ValueError, TypeError) as exc:
+            raise RuntimeError("Laufbuch enthält einen ungültigen Zeitstempel") from exc
     return laeufe
 
 
@@ -471,10 +485,16 @@ def pruefen(repo: str, *, jetzt: dt.datetime | None = None, ref: str = "main",
         try:
             live_heute, minimum = _lese_quote()
         except Exception as exc:  # noqa: BLE001 – Quoten-Messung darf brechen
-            live_heute, minimum = live_heute or 0, minimum or 2
             warnungen.append(f"Quoten-Messung aus dem Bestand fehlgeschlagen "
-                             f"({exc.__class__.__name__}: {exc}) – gezählt mit "
-                             f"{live_heute}/{minimum}.")
+                             f"({exc.__class__.__name__}: {exc}) – Quote unbekannt; "
+                             f"kein Dispatch und keine Defizitmeldung auf Verdacht.")
+            erg = entscheide(jetzt, [], {}, 0, 2)
+            erg.update({"repo": repo, "ref": ref, "warnungen": warnungen,
+                        "live_heute": "unbekannt", "minimum": "unbekannt",
+                        "ziel_erreicht": False, "handlung": "blind",
+                        "befund": "Quoten-Messung fehlgeschlagen – Zustand unbekannt.",
+                        "dispatches": [], "defizit_meldung": "", "rc": 1})
+            return erg
 
     messbar = bool(repo)
     messfehler: dict[str, str] = {}
@@ -505,6 +525,8 @@ def pruefen(repo: str, *, jetzt: dt.datetime | None = None, ref: str = "main",
     # vermeintlich verpasster Slot könnte längst laufen. Stattdessen wird
     # der Zustand ehrlich „unbekannt“ und der Befund laut (rc=1).
     if messfehler:
+        # Auch ohne aktuell überfälligen Slot ist eine blinde Wache nicht grün.
+        erg["rc"] = 1
         for eintrag in erg.get("slots", []):
             if eintrag["datei"] in messfehler and eintrag["zustand"] == "verpasst":
                 eintrag["zustand"] = "unbekannt"
@@ -526,12 +548,15 @@ def pruefen(repo: str, *, jetzt: dt.datetime | None = None, ref: str = "main",
         erg["rc"] = 1
         return erg
 
+    dispatch_fehler = False
     if erg["handlung"] == "nachholen":
         if ohne_dispatch:
+            dispatch_fehler = True
             erg["dispatches"] = [f"{d}: übersprungen (Trockenlauf)"
                                  for d in erg["nachholen"]]
             erg["rc"] = 1  # ein Befund, der Nachholung verlangt
         elif not messbar:
+            dispatch_fehler = True
             erg["dispatches"] = [f"{d}: nicht möglich (kein Repo/gh)"
                                  for d in erg["nachholen"]]
             erg["rc"] = 1
@@ -540,6 +565,7 @@ def pruefen(repo: str, *, jetzt: dt.datetime | None = None, ref: str = "main",
                 code, meldung = hole_nach(repo, datei, ref)
                 erg["dispatches"].append(meldung)
                 if code != 0:
+                    dispatch_fehler = True
                     erg["rc"] = 1
 
     # Defizit melden – aber NIE, solange noch ein Nachhol-Lauf das Tagesziel
@@ -547,10 +573,12 @@ def pruefen(repo: str, *, jetzt: dt.datetime | None = None, ref: str = "main",
     # (engine_issue --deficit läuft in beiden Workflows). Gemeldet wird erst,
     # wenn nichts mehr nachholbar ist oder ein Nachhol-Dispatch gescheitert
     # ist – sonst klänge der Alarm, während die Heilung schon läuft.
-    nachholbar_ohne_erfolg = (erg.get("nachholen")
-                              and (ohne_dispatch or not messbar
-                                   or erg["rc"] != 0))
-    if erg.get("defizit") and (not erg.get("nachholen") or nachholbar_ohne_erfolg):
+    nachholbar_ohne_erfolg = erg.get("nachholen") and dispatch_fehler
+    # Ohne vollständiges Laufbuch ist auch die Aussage „alle Slots bedient“
+    # nicht belegt. Ein Defizit-Alarm darf nicht aus dieser Blindheit raten.
+    if erg.get("defizit") and messfehler:
+        erg["defizit_meldung"] = "Nicht gemeldet – Laufbuch unvollständig."
+    elif erg.get("defizit") and (not erg.get("nachholen") or nachholbar_ohne_erfolg):
         if ohne_dispatch:
             erg["defizit_meldung"] = ("übersprungen (Trockenlauf) – Quote "
                                       "weiterhin offen.")

@@ -121,9 +121,9 @@ BLOG_LAUNCH = datetime.date(2026, 8, 8)
 # mehr heilen, sie stehen nur im Report.
 # Fensterbreite 3 (= eine Kalenderwoche Mo/Mi/Fr, Dauerheilung 13.10.2026):
 # blog-health-daily ruft `--check` täglich auf – ein Fehltag macht den Lauf
-# spätestens am nächsten Morgen rot, solange die Nachlieferung (Governance
-# C23) noch in derselben Woche möglich ist. Breitere Fenster alarmierten
-# später und hielten den Lauf danach länger rot.
+# beim nächsten Lauf rot. Abgeschlossene Fehltage sind nicht nachholbar;
+# spätere Veröffentlichungen reparieren die Ursache, nicht die Vergangenheit.
+# Breitere Fenster hielten den Lauf länger rot.
 DEFIZIT_FENSTER_PUBLIKATIONSTAGE = 3
 
 DAYS_DE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag",
@@ -548,7 +548,7 @@ def write_report(off_day, over_cap, under_days, healed, promoted,
             if day in im_fenster:
                 L.append(f"- 🛑 {day.isoformat()} ({DAYS_DE[day.weekday()]}): "
                          f"nur {n} von {min_d}–{max_d} – im Prüffenster "
-                         f"(`--check` Exit 1, Nachlieferung nötig)")
+                         f"(`--check` Exit 1; vergangener Tag nicht nachholbar)")
             else:
                 L.append(f"- ⚠️ {day.isoformat()} ({DAYS_DE[day.weekday()]}): "
                          f"nur {n} von {min_d}–{max_d} – Altbefund "
@@ -1020,7 +1020,7 @@ def main():
             if day in im_fenster:
                 print(f"   🛑 {day.isoformat()}: nur {n} Posts (Min {min_d_log}) "
                       f"– Fehltag im Prüffenster, nicht durch Fallback-Slots "
-                      f"heilbar, Nachlieferung nötig.")
+                      f"heilbar; vergangener Tag nicht nachholbar.")
             else:
                 print(f"   ⚠️ {day.isoformat()}: nur {n} Posts (Min {min_d_log}) "
                       f"– Altbefund außerhalb des Prüffensters.")
@@ -1032,8 +1032,9 @@ def main():
         if im_fenster:
             print(f"🛑 {len(im_fenster)} Mindestziel-Fehltag/-tage im "
                   f"Prüffenster ({DEFIZIT_FENSTER_PUBLIKATIONSTAGE} "
-                  f"Publikationstage). Nachlieferung über Redaktion/Engine, "
-                  f"danach erneut prüfen.")
+                  f"Publikationstage). Ursache über Redaktion/Engine beheben; "
+                  f"keine Rückdatierung. Das Fenster rückt mit weiteren "
+                  f"abgeschlossenen Publikationstagen vor.")
             sys.exit(1)
         sys.exit(0)
     if do_fix:

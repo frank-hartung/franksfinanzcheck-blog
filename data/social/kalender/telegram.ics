@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:telegram:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-
  du-wo:nutzen:2026-12-12@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
+DTSTAMP:20261208T193703Z
 DTSTART:20261212T060000Z
 DTEND:20261212T061500Z
 SUMMARY:Telegram (Kanal): Grundlast messen: Wie viel Strom verbraucht 
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-13@fra
  nksfinanzcheck.de
-DTSTAMP:20261208T054321Z
+DTSTAMP:20261208T193703Z
 DTSTART:20261213T060000Z
 DTEND:20261213T061500Z
 SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
@@ -38,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
  tie-gas:nutzen:2026-12-19@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
+DTSTAMP:20261208T193703Z
 DTSTART:20261219T060000Z
 DTEND:20261219T061500Z
 SUMMARY:Telegram (Kanal): Sicher heizen: Welche Kosten sind geschützt 
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
  tzen:2026-12-20@franksfinanzcheck.de
-DTSTAMP:20261208T054321Z
+DTSTAMP:20261208T193703Z
 DTSTART:20261220T060000Z
 DTEND:20261220T061500Z
 SUMMARY:Telegram (Kanal): Geld abheben im Ausland: Wo die Gebühren wir

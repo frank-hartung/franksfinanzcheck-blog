@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-08",
   "count": 3,
   "kopplungs_warnungen": [],
   "queue": [
@@ -10,11 +10,18 @@
       "ist_wert": null,
       "stand": "2026-10-13",
       "rhythmus_tage": 42,
-      "alter_tage": 54,
+      "alter_tage": 56,
       "ymyl": true,
       "quelle": "Deutsche Bundesbank – Aktuelle Zinssätze",
       "quelle_url": "https://www.bundesbank.de/de/statistiken/geld-und-kapitalmaerkte/aktuelle-zinssaetze",
       "signale": [
+        {
+          "datei": "data/research/2026-12-07-internet-recherche.md",
+          "datum": "2026-12-07",
+          "begriffe": [
+            "Zinsentscheid"
+          ]
+        },
         {
           "datei": "data/research/2026-10-26-internet-recherche.md",
           "datum": "2026-10-26",
@@ -50,7 +57,7 @@
       "ist_wert": "37,3",
       "stand": "2026-11-04",
       "rhythmus_tage": 30,
-      "alter_tage": 32,
+      "alter_tage": 34,
       "ymyl": true,
       "quelle": "BDEW-Strompreisanalyse (Herbst 2026)",
       "quelle_url": "https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/",
@@ -87,7 +94,7 @@
       "ist_wert": "12,23",
       "stand": "2026-11-04",
       "rhythmus_tage": 30,
-      "alter_tage": 32,
+      "alter_tage": 34,
       "ymyl": true,
       "quelle": "BDEW-Gaspreisanalyse (Herbst 2026)",
       "quelle_url": "https://www.bdew.de/service/daten-und-grafiken/bdew-gaspreisanalyse/",
