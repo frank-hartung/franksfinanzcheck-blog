@@ -10440,3 +10440,54 @@ entscheidungen:
     ein Hinweis zum Vergleich von Mietwagenangeboten, der nichts mit dem beanstandeten
     Inhalt zu tun hat. Daher liegt kein falscher Fakt vor. [KI-Autopilot (groq); Plausibilität:
     Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen
+  befund_ursprung_slug: 2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen
+  befund_id: 2733677ffe11162d739f
+  befund_fassung: 1885e85df6a4af519b5c1720c3175a6edcbfb61b0e1dc7c322bc94f20e6a7f57
+  geprueft_fassung: 7113c4c203b693370addacb6ac0c7cf8e2c1560beb881fa185861e413afdaeba
+  typ: praezision
+  beanstandung: Die Preisgestaltung bei Bahntickets im Fernverkehr ist laut VZ-Untersuchung
+    oft intransparent; ein einfacher Preisvergleich für die Reisekasse ist daher methodisch
+    erschwert.
+  beleg: https://www.vzbv.de/pressemitteilungen/bahnpreise-werbung-guenstig-realitaet-teurer
+  entschieden_von: Betreiber (Freigabe im Arena-Dialog)
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: 'Aktueller Text empfiehlt, Angebote und Nebenkosten zusammenzurechnen,
+    behauptet aber keine Bahnpreisstatistik. Die Untersuchung betrifft eine begrenzte
+    Auswahl von Direktverbindungen. Redaktionelle Freigabe: kein zusätzlicher Bahnpreiszusatz
+    in dieser Fassung.'
+- slug: 2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen
+  befund_ursprung_slug: 2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen
+  befund_id: 91c0225e11ffb4e26277
+  befund_fassung: 1885e85df6a4af519b5c1720c3175a6edcbfb61b0e1dc7c322bc94f20e6a7f57
+  geprueft_fassung: 7113c4c203b693370addacb6ac0c7cf8e2c1560beb881fa185861e413afdaeba
+  typ: praezision
+  beanstandung: Bei Kreuzfahrten dürfen Veranstalter Mehrkosten infolge einer Quarantäne
+    nicht auf Passagiere abwälzen (OLG Rostock gegen AIDA); dies schützt das kalkulierte
+    Reisebudget.
+  beleg: https://www.verbraucherzentrale.de/verbandsklagen/klage-gegen-aida-cruises-german-branch-of-costa-crociere-spa-110426
+  entschieden_von: Betreiber (Freigabe im Arena-Dialog)
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: 'Der aktuelle Text beschreibt allgemein Pauschalreiserecht und enthält
+    keine Behauptung zu AIDA oder Quarantänekosten. Das Verfahrensregister allein
+    belegt die behauptete allgemeine Regel nicht. Redaktionelle Freigabe: kein solcher
+    Rechtszusatz in dieser Fassung.'
+- slug: 2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen
+  befund_ursprung_slug: 2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen
+  befund_id: ddb26601f48978f2e04f
+  befund_fassung: 1885e85df6a4af519b5c1720c3175a6edcbfb61b0e1dc7c322bc94f20e6a7f57
+  geprueft_fassung: 7113c4c203b693370addacb6ac0c7cf8e2c1560beb881fa185861e413afdaeba
+  typ: luecke
+  beanstandung: 'Bei Flugpreisen ist Vorsicht geboten: Rabatte, die an kostenpflichtige
+    Bonusprogramme gebunden sind, wurden gerichtlich als unzulässig in der Werbung
+    eingestuft (LG Berlin gegen Volotea).'
+  beleg: https://www.verbraucherzentrale.de/verbandsklagen/klage-gegen-volotea-sl-98096
+  entschieden_von: Betreiber (Freigabe im Arena-Dialog)
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: 'Der aktuelle Text empfiehlt Endpreisvergleich bei Cashback und behauptet
+    nichts zum Volotea-Verfahren. Das Verfahrensregister allein belegt kein allgemeines
+    Verbot von Rabatten bei kostenpflichtigen Bonusprogrammen. Redaktionelle Freigabe:
+    kein solcher Rechtszusatz in dieser Fassung.'

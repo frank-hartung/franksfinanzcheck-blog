@@ -39,6 +39,27 @@ class FaktenfrischeRobustheit(unittest.TestCase):
         with patch.object(ff, 'verfuegbare_anbieter', return_value=['a', 'b']), patch.object(ff.llm_client, 'model_for', return_value='model'), patch.object(ff.llm_client, 'chat', side_effect=['{}', good]):
             self.assertIn('geprüft (b:', ff.claude_fachpruefung(art, self.dossier, self.cfg)[2])
 
+    def test_leerer_jina_text_ist_keine_fundstelle(self):
+        for antwort in (b'', b'  \n\t  '):
+            with self.subTest(antwort=antwort), patch.object(ff, '_abruf_mit_kurzretry', return_value=antwort):
+                treffer, fehler = ff.sammle_web(self.url, ['strom'], 1800)
+                self.assertIsNone(treffer)
+                self.assertIn('keinen lesbaren Text', fehler)
+
+    def test_jina_text_erhaelt_ursprungsquelle(self):
+        with patch.object(ff, '_abruf_mit_kurzretry', return_value='Ein überprüfbarer Strompreistext.'.encode()):
+            treffer, fehler = ff.sammle_web(self.url, ['strom'], 1800)
+        self.assertIsNone(fehler)
+        self.assertEqual(treffer['url'], self.url)
+        self.assertIn('Strompreistext', treffer['auszug'])
+
+    def test_jina_401_ist_fehler_nicht_gruen(self):
+        from urllib.error import HTTPError
+        with patch.object(ff, '_abruf_mit_kurzretry', side_effect=HTTPError(self.url, 401, 'Unauthorized', {}, None)):
+            treffer, fehler = ff.sammle_web(self.url, ['strom'], 1800)
+        self.assertIsNone(treffer)
+        self.assertIn('401', fehler)
+
     def test_source_limit_and_allowlist(self):
         cfg = dict(self.cfg, budget={'max_quellen_frontmatter': 0})
         self.assertEqual(ff.quellen_aus_dossier(self.dossier, cfg), [])
@@ -85,6 +106,23 @@ class FaktenfrischeRobustheit(unittest.TestCase):
             status = ff.claude_fachpruefung(art, self.dossier, self.cfg)[2]
             self.assertNotIn('secret', status)
             self.assertIn('RuntimeError', status)
+
+    def test_http_status_diagnose_ohne_zugangsdaten_und_fallback(self):
+        from urllib.error import HTTPError
+        art = {"titel": "Test", "beschreibung": "", "body": ""}
+        good = json.dumps({"artikel_sha256": ff.ledger.pruef_hash(art),
+                           "befunde": [], "quellen": []})
+        error = HTTPError('https://example.org/?key=secret', 401, 'secret', {}, None)
+        with patch.object(ff, 'verfuegbare_anbieter', return_value=['gemini']), \
+             patch.object(ff.llm_client, 'model_for', return_value='model'), \
+             patch.object(ff.llm_client, 'chat', side_effect=error):
+            status = ff.claude_fachpruefung(art, self.dossier, self.cfg)[2]
+        self.assertIn('gemini/model: HTTP 401', status)
+        self.assertNotIn('secret', status)
+        with patch.object(ff, 'verfuegbare_anbieter', return_value=['gemini', 'groq']), \
+             patch.object(ff.llm_client, 'model_for', return_value='model'), \
+             patch.object(ff.llm_client, 'chat', side_effect=[error, good]):
+            self.assertIn('geprüft (groq:', ff.claude_fachpruefung(art, self.dossier, self.cfg)[2])
 
     def test_apply_failure_keeps_item_in_queue(self):
         art = {'slug': 'test', 'titel': 'Test', 'beschreibung': '', 'body': '', 'faktencheck': None}

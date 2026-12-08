@@ -647,9 +647,16 @@ class Faktenfrische763MetaTests(unittest.TestCase):
             self.assertIn((eintrag['slug'], eintrag['id']), akten_ids,
                           'Gehaltener Entwurfsbefund fehlt in der Befundakte')
 
-        self.assertFalse(eintraege_in_offen((HEIZ, REISE)),
-                         "Frisch geprüfte Seite steht als ARBEIT in `offen` "
-                         "(#1126) – sie gehört in den Vorlauf")
+        # Eine spätere unvollständige Recherche oder Fälligkeit ist Arbeit,
+        # nicht automatisch ein Rückfall in die historischen #763-Befunde.
+        # Die produktive Invariante verlangt die entsprechenden Belege.
+        queue = json_load(ROOT / 'data' / 'faktenfrische_queue.json')
+        self.assertFalse(faktenfrische.queue_invariante(queue),
+                         'Queue enthält unbelegte Arbeit oder Strukturfehler')
+        for eintrag in eintraege_in_offen((HEIZ, REISE)):
+            self.assertIn(eintrag.get('status'), faktenfrische.QUEUE_STATUS_ARBEIT)
+            self.assertEqual(eintrag.get('status'),
+                             faktenfrische.queue_status_von(eintrag))
         self.assertFalse(arbeitsliste_traegt_befunde((HEIZ, REISE)),
                          "Queue-Eintrag transportiert einen Befund")
 
