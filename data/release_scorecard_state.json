@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T10:06:42Z",
+  "generated_at": "2026-12-08T11:00:37Z",
   "modus": "kandidaten",
-  "commit": "09d7396ded6c24d751debcd70744f1548b9c3466",
+  "commit": "84dcce4ca235f5f87b6cfcf69e8fdf431eacf0ac",
   "kapazitaet": {
     "stichtag": "2026-12-08",
     "basis": "2026-12-08",
     "projiziert": false,
     "artikel": 166,
-    "faellig": 8,
+    "faellig": 7,
     "ueberfaellig": 0,
     "ueberfaellig_max_tage": 0,
     "naechste_frist": {
-      "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
-      "frist": "2026-12-11",
-      "restlaufzeit": 3
+      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+      "frist": "2026-12-12",
+      "restlaufzeit": 4
     },
     "budget": 11,
     "laeufe_je_tag": 1.0,
@@ -50,7 +50,7 @@
     "empfohlenes_budget": 11,
     "empfehlung_erreicht": true,
     "hartes_limit": 23,
-    "spitze_geprueft": 52
+    "spitze_geprueft": 53
   },
   "ursachen": [
     {
@@ -95,7 +95,6 @@
         "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
         "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
         "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
-        "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
         "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
         "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
         "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
@@ -112,12 +111,14 @@
         "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
         "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks",
         "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
+        "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
+        "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht",
         "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
         "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
         "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten"
       ],
-      "anzahl": 56
+      "anzahl": 57
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -186,27 +187,27 @@
     }
   ],
   "befundlage": {
-    "offen": 398,
-    "seiten": 104,
-    "live_befunde": 197,
-    "live_seiten": 56,
-    "ueberholt": 283,
+    "offen": 388,
+    "seiten": 106,
+    "live_befunde": 180,
+    "live_seiten": 57,
+    "ueberholt": 263,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 39,
     "frist_tage": 14,
-    "ueber_frist": 249,
+    "ueber_frist": 232,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 2,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 4,
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 2,
       "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke": 3,
       "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 4,
-      "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren": 4,
+      "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren": 3,
       "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet": 2,
       "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden": 5,
       "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause": 2,
-      "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": 4,
+      "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": 3,
       "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": 4,
       "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": 3,
       "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 4,
@@ -232,23 +233,24 @@
       "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": 7,
       "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 3,
       "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss": 2,
-      "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": 6,
       "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": 4,
       "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": 3,
-      "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": 7,
+      "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": 2,
       "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": 2,
-      "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen": 7,
+      "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen": 2,
       "2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken": 1,
       "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck": 2,
       "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt": 3,
       "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt": 2,
       "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten": 4,
       "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": 4,
-      "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": 7,
+      "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": 2,
       "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick": 5,
       "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": 4,
       "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": 3,
       "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": 3,
+      "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen": 4,
+      "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": 2,
       "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 4,
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
       "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3,
@@ -500,7 +502,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "33e736ac6afe996b491a (luecke): Behauptung, dass Echtzeit‑Überweisungen bei kostenlosen Konten generell gebührenfrei sind, fehlt jede Quelle.; 96b7b7768d402884810c (luecke): Aussage, dass Einlagen bis 100.000 € durch die deutsche Einlagensicherung geschützt sind, wird nicht belegt.; a25bb6bbcb25ba8b0e22 (luecke): Angabe von Dispozinsen von 8 % bis 11 % ohne Quellenangabe.; f94f8ba1e4342e67e45a (lue"
+          "detail": "33e736ac6afe996b491a (luecke): Behauptung, dass Echtzeit‑Überweisungen bei kostenlosen Konten generell gebührenfrei sind, fehlt jede Quelle.; 96b7b7768d402884810c (luecke): Aussage, dass Einlagen bis 100.000 € durch die deutsche Einlagensicherung geschützt sind, wird nicht belegt.; f94f8ba1e4342e67e45a (luecke): Angabe, dass ein Kontowechsel 120 € bis 180 € im Jahr spart, fehlt jede Quelle."
         }
       ]
     },
@@ -636,7 +638,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "9eb9a90899cc8ca66020 (luecke): Sparpotenzial‑Beispiele (z. B. DSL‑Tarifwechsel von 44 € auf 24 €) enthalten konkrete Zahlen ohne Quellenangabe.; b4bd085bc84a6131b644 (luecke): Behauptung, dass 60 % der Haushalte in Deutschland ihr Geld nicht nachverfolgen, wird mit einer Auswertung der Stiftung Warentest angegeben, jedoch fehlt ein entsprechender Nachweis.; baed76dc211bd15dd46f (praezision): Versp"
+          "detail": "b4bd085bc84a6131b644 (luecke): Behauptung, dass 60 % der Haushalte in Deutschland ihr Geld nicht nachverfolgen, wird mit einer Auswertung der Stiftung Warentest angegeben, jedoch fehlt ein entsprechender Nachweis.; baed76dc211bd15dd46f (praezision): Versprechen, dass ein Haushaltsbuch „schnell“ zeigt, welche Posten sich lohnen, ist nicht quantifiziert und fehlt an konkreten Evidenzangaben.; d7c3cf"
         }
       ]
     },
@@ -686,7 +688,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1544,13 +1546,13 @@
       ]
     },
     "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": {
-      "sha256": "2430c0aca64a96986fff50742821743a485598108ddac57650262c377a0e44fa",
-      "urteil": "blockiert",
+      "sha256": "3e07695f64141e40a37392cb2ccceb8113897d5a79737c01044b0171a533d06e",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1559,14 +1561,7 @@
       },
       "naechste_pruefung": "2027-01-02",
       "siegel_drift": "geändert – neu geprüft",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "0d3a66e46cf1582223b3 (luecke): Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden); 1b5e7d775f46dd8c289b (luecke): Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt; 58f03a64adaaf8125959 (praezision): Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich "
-        }
-      ]
+      "checks": []
     },
     "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest": {
       "sha256": "50867061334c4b577c556300c08d8921154f06a06b43852ba1554a957814e3cc",
@@ -1663,7 +1658,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "089b89138417e63a3dcf (luecke): Es fehlt der für Campingbuchungen relevante Regulierungsrahmen (Unterscheidung Mietrecht bei Stellplätzen vs. Reiserecht), den die Fundstelle für den Bereich Reise nur allgemein andeutet.; 0f2e858bcc88bc896619 (luecke): Ein einfacher Plan senkt die Zahl der spontanen Einkäufe.; 1158934e7a18c7b2099b (luecke): Die Preisangabe von 20 bis 45 € pro Nacht wird als realisti"
+          "detail": "13f8cc92fccd1df81bd0 (praezision): Ein teurerer Platz kann sich lohnen, wenn er wichtige Leistungen schon enthält.; a1617bdcc28149802f6d (praezision): Ein günstiger Stellplatz kann mehr Fahrten oder zusätzliche Anschaffungen nötig machen."
         }
       ]
     },
@@ -1731,7 +1726,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "5204dfa2373f7ace266c (luecke): Keine Quelle belegt die Empfehlung der Verbraucherzentrale, größere Ausgaben vorauszuplanen.; 7067eabb89a917ae67a4 (luecke): Die Verbraucherzentrale sammelt Hinweise zu Reisebuchungen, auch zu unklaren Angeboten und Problemen mit Online-Buchungen.; af2ccb4222eeb195222f (praezision): Ein Mietwagenvergleich kann Angebote sichtbar machen, prüft aber nicht automatisch, o"
+          "detail": "5204dfa2373f7ace266c (luecke): Keine Quelle belegt die Empfehlung der Verbraucherzentrale, größere Ausgaben vorauszuplanen.; d6c7c3fa163d2d132d7f (luecke): Keine Quelle belegt, dass der erste angezeigte Preis selten die ganze Reise abdeckt."
         }
       ]
     },
@@ -1942,7 +1937,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "34e4bb2acfa235699da5 (luecke): Der Artikel erwähnt keinen regulatorischen Rahmen (z. B. Bundesnetzagentur) obwohl diese Institution für Strom‑ und Gasmärkte zuständig ist.; 42b9d842341d892d42d0 (luecke): Angaben zu staatlichen Zuschüssen (bis zu 70 %) und deren Auswirkung auf den Eigenanteil fehlen eine Quellenangabe.; 5c63bac8285f4680dae4 (luecke): Staatliche Zuschüsse senken deinen Eigenanteil i"
+          "detail": "5c63bac8285f4680dae4 (luecke): Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 %; e76768fdef3ef5afa026 (luecke): Die behauptete Amortisationsdauer von 10‑12 Jahren für eine Wärmepumpe basiert auf einer Modellrechnung ohne nachweisbare Quelle."
         }
       ]
     },
@@ -2053,40 +2048,54 @@
       ]
     },
     "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen": {
-      "sha256": "2464d473c3ee359ac45bb3a791cc82a1f417b423232c3ad44a0f4e66bf2c2c6b",
-      "urteil": "freigabe-reif",
+      "sha256": "1b3cc5bca0062de5d9787d6842eb769170e3fd8a4777da901509db1c39321ea4",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-11",
-      "siegel_drift": "unverändert",
-      "checks": []
+      "naechste_pruefung": "2027-01-07",
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": [
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "2733677ffe11162d739f (praezision): Die Preisgestaltung bei Bahntickets im Fernverkehr ist laut VZ-Untersuchung oft intransparent; ein einfacher Preisvergleich für die Reisekasse ist daher methodisch erschwert.; 91c0225e11ffb4e26277 (praezision): Bei Kreuzfahrten dürfen Veranstalter Mehrkosten infolge einer Quarantäne nicht auf Passagiere abwälzen (OLG Rostock gegen AIDA); dies schützt das kalkulie"
+        }
+      ]
     },
     "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": {
-      "sha256": "8677ae773b878ad24e576ce84754114c80d6487289a73efb08d50b21c0a3d926",
-      "urteil": "freigabe-reif",
+      "sha256": "cfd4a4664c77661b363a9e564397ff8b10e6549b8fba6c80d364c7fcaa1b3be9",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-11",
-      "siegel_drift": "unverändert",
-      "checks": []
+      "naechste_pruefung": "2027-01-22",
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": [
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "c50fa5aac65321c98175 (luecke): Die massive Preissteigerung bei Energie von +12,7 % wird nicht als Ursache für die „Anspannung“ bei der Abrechnung angeführt, obwohl die Quelle dies explizit ausweist.; fbf03940d647d0866136 (luecke): Der Artikel versäumt es, die aktuelle Inflationsrate von +2,6 % (Stand November 2026) zu nennen, um den beschriebenen finanziellen Druck statistisch zu untermauern."
+        }
+      ]
     },
     "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": {
       "sha256": "a0efb245264e2058903cb3eaf2f9005e82dae608e3e6ffafe0d2787169a2d497",
