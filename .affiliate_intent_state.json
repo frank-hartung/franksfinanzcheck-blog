@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 14:32:46 UTC",
+ "generated_at": "2026-12-08 15:06:49 UTC",
  "exit_code": 0,
  "modus": "FIX",
- "checked_articles": 166,
- "checked_links": 383,
+ "checked_articles": 167,
+ "checked_links": 384,
  "healed_count": 0,
  "healed": [],
  "findings": [
@@ -218,7 +218,29 @@
   },
   {
    "code": "IW2",
-   "slug": "2026-12-06-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
+   "line": 78,
+   "route": "dsl",
+   "slot": "mid",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "mid-CTA führt zu „DSL- & Internettarife“, das Artikelthema ist aber „Handytarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-07-stromtarif-fuer-waermepumpe-so-sparst-du-beim-heizen",
+   "line": 88,
+   "route": "allgemein",
+   "slot": "end",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Stromtarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-08-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
    "line": 18,
    "route": "reisen",
    "slot": "top",
@@ -226,17 +248,6 @@
    "severity": "P3",
    "blocking": false,
    "problem": "top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
-  },
-  {
-   "code": "IW2",
-   "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
-   "line": 76,
-   "route": "dsl",
-   "slot": "mid",
-   "owner": "human",
-   "severity": "P3",
-   "blocking": false,
-   "problem": "mid-CTA führt zu „DSL- & Internettarife“, das Artikelthema ist aber „Handytarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
   }
  ],
  "errors": []

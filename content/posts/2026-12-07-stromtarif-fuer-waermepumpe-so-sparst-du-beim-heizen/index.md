@@ -3,10 +3,10 @@ title: "Stromtarif für Wärmepumpe: So sparst du beim Heizen"
 description: "Stromtarif für Wärmepumpe: So sparst du beim Heizen – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen…"
 date: 2026-12-07T16:27:38Z
 draft: true
-tags: ["Heizkosten senken"]
+tags: ["Heizkosten senken", "Gastarif wechseln"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
-keywords: ["Wärmepumpen-Tarif", "Stromtarif Heizen", "Heizkosten senken"]
+keywords: ["Wärmepumpen-Tarif", "Stromtarif Heizen", "Heizkosten senken", "Stromtarif für Wärmepumpe", "Stromtarif", "Wärmepumpe", "Gaspreisgarantie", "Gastarif wechseln"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"
@@ -16,6 +16,19 @@ redaktionelle_pruefung:
   status: "ausstehend"
   aenderungsgrund: "Erstentwurf – Risikoklasse bei der Redaktion vorgemerkt"
 faktencheck: 2026-12-08
+pin_title: "Stromtarif für Wärmepumpe: So sparst du beim Heizen"
+pin_description: "*Werbung | Stromtarif für Wärmepumpe: So sparst du beim Heizen – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen… Mehr Spartipps auf FranksFinanzcheck! #waermepumpentarif #stromtarif #heizen"
+cover:
+  image: "images/covers/2026-12-07-stromtarif-fuer-waermepumpe-so-sparst-du-beim-heizen.jpg"
+  alt: "Stromtarif für Wärmepumpe: So sparst du beim Heizen"
+  caption: "Tipp von FranksFinanzcheck"
+  ki_pruefung:
+    digital_source_type: algorithmicMedia
+    variante: renderer-v3
+    verfahren: "generate_covers.py (Pillow, deterministisch)"
+    sha256: 4e854a610955bb4a594f0226b9ee5aef75744bd0bc632f8ff640f0d643f89134
+    geprueft_am: 2026-12-08
+
 ---
 
 Im Herbst flattern viele Strom‑Nachzahlungen ins Haus. Du bemerkst dann, dass dein aktueller Tarif beim Heizen zu teuer ist. Ein gezielter Blick auf den Stromtarif für deine Wärmepumpe kann die Heizkosten deutlich senken.

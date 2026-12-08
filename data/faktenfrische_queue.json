@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-08 14:35 UTC",
+  "erzeugt": "2026-12-08 15:52 UTC",
   "uebersicht": {
     "gesamt": 166,
     "ratgeber": 6,
     "faellig": 7,
     "vorlauf": 33,
-    "bearbeitet": 1,
-    "budget": 1,
-    "budget_quelle": "--max",
+    "bearbeitet": 11,
+    "budget": 11,
+    "budget_quelle": "Auto-Skalierung (Deckungsrechnung)",
     "geo_schnitt": 90,
-    "befunde": 344,
-    "befunde_im_lauf": 0,
+    "befunde": 347,
+    "befunde_im_lauf": 4,
     "fachbefunde": [
       {
         "id": "1b7c9b9cac0290f71242",
@@ -1720,17 +1720,6 @@
       },
       {
         "typ": "luecke",
-        "text": "Bei der Kalkulation von Autoreisen sind Spritpreise ein Unsicherheitsfaktor; die VZ kritisiert aktuell überhöhte Gewinnmargen der Raffinerien, was die Kostenprognose erschwert.",
-        "stelle": "Brauchst du wirklich eines, vergleiche Angebote für dasselbe Datum und dieselbe Leistung.",
-        "beleg": "",
-        "id": "a27a72a51443f8c7f685",
-        "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
-        "fassung_sha256": "1885e85df6a4af519b5c1720c3175a6edcbfb61b0e1dc7c322bc94f20e6a7f57",
-        "text_sha256": "7113c4c203b693370addacb6ac0c7cf8e2c1560beb881fa185861e413afdaeba",
-        "zuletzt_gesehen": "2026-12-08 10:41 UTC"
-      },
-      {
-        "typ": "luecke",
         "text": "Bei Flugpreisen ist Vorsicht geboten: Rabatte, die an kostenpflichtige Bonusprogramme gebunden sind, wurden gerichtlich als unzulässig in der Werbung eingestuft (LG Berlin gegen Volotea).",
         "stelle": "Ein Endpreis schlägt jeden Bonus",
         "beleg": "",
@@ -1839,6 +1828,50 @@
         "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
         "zuletzt_gesehen": "2026-11-19 13:51 UTC",
         "herkunft": "dossier-nachlese"
+      },
+      {
+        "typ": "praezision",
+        "text": "Erklärung, dass Ökostromtarif den Verbrauch Strom aus grünen Quellen zuordnet, aber nicht exakt liefert, ohne Quellenangabe",
+        "stelle": "Ein Ökotarif ordnet deinem Verbrauch Strom aus grünen Quellen zu. Das heißt nicht, dass genau dieser Strom bei dir ankommt.",
+        "beleg": "",
+        "id": "c08b944bb13dd55b2193",
+        "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+        "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+        "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+        "zuletzt_gesehen": "2026-12-08 15:52 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Aussage, dass im Jahr 2026 viele Zähler digital sind",
+        "stelle": "Der deutsche Strommarkt hat sich stark gewandelt. Im Jahr 2026 sind viele Zähler digital.",
+        "beleg": "",
+        "id": "e8fda8bf680cbcccf982",
+        "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+        "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+        "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+        "zuletzt_gesehen": "2026-12-08 15:52 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Preisgarantie‑Definitionen (Voll‑ vs. Nettopreisgarantie) ohne klare Quellenangabe",
+        "stelle": "Die „Vollpreisgarantie“ deckt alle Bestandteile ab, auch Steuern und Abgaben. Die „Nettopreisgarantie“ schützt nur vor Erhöhungen durch den Anbieter selbst.",
+        "beleg": "",
+        "id": "f4d56a75ae2d0043e372",
+        "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+        "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+        "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+        "zuletzt_gesehen": "2026-12-08 15:52 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Behauptung, dass Neukunden‑Boni meist nur im ersten Jahr gelten und danach die Preise stark steigen",
+        "stelle": "Viele Anbieter locken mit hohen Boni für Neukunden. Diese Rabatte gelten oft nur im ersten Jahr. Im zweiten Jahr steigen die Kosten dann deutlich an.",
+        "beleg": "",
+        "id": "f51de60f63472dd2c3dc",
+        "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+        "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+        "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+        "zuletzt_gesehen": "2026-12-08 15:52 UTC"
       },
       {
         "id": "176642ea8acfa44f1152",
@@ -3713,9 +3746,9 @@
       "Sichtbares Prüfdatum (`faktencheck:`)": 7,
       "FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)": 3
     },
-    "deckung_prozent": 25.1,
+    "deckung_prozent": 276.5,
     "bedarf_je_woche": 27.8,
-    "abbau_tage": 6,
+    "abbau_tage": 0,
     "nachhol_frist_tage": 7,
     "abbrueche": 0
   },
@@ -7068,6 +7101,50 @@
       "herkunft": "dossier-nachlese"
     },
     {
+      "typ": "praezision",
+      "text": "Erklärung, dass Ökostromtarif den Verbrauch Strom aus grünen Quellen zuordnet, aber nicht exakt liefert, ohne Quellenangabe",
+      "stelle": "Ein Ökotarif ordnet deinem Verbrauch Strom aus grünen Quellen zu. Das heißt nicht, dass genau dieser Strom bei dir ankommt.",
+      "beleg": "",
+      "id": "c08b944bb13dd55b2193",
+      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+      "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+      "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+      "zuletzt_gesehen": "2026-12-08 15:52 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Aussage, dass im Jahr 2026 viele Zähler digital sind",
+      "stelle": "Der deutsche Strommarkt hat sich stark gewandelt. Im Jahr 2026 sind viele Zähler digital.",
+      "beleg": "",
+      "id": "e8fda8bf680cbcccf982",
+      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+      "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+      "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+      "zuletzt_gesehen": "2026-12-08 15:52 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Preisgarantie‑Definitionen (Voll‑ vs. Nettopreisgarantie) ohne klare Quellenangabe",
+      "stelle": "Die „Vollpreisgarantie“ deckt alle Bestandteile ab, auch Steuern und Abgaben. Die „Nettopreisgarantie“ schützt nur vor Erhöhungen durch den Anbieter selbst.",
+      "beleg": "",
+      "id": "f4d56a75ae2d0043e372",
+      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+      "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+      "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+      "zuletzt_gesehen": "2026-12-08 15:52 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Behauptung, dass Neukunden‑Boni meist nur im ersten Jahr gelten und danach die Preise stark steigen",
+      "stelle": "Viele Anbieter locken mit hohen Boni für Neukunden. Diese Rabatte gelten oft nur im ersten Jahr. Im zweiten Jahr steigen die Kosten dann deutlich an.",
+      "beleg": "",
+      "id": "f51de60f63472dd2c3dc",
+      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+      "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+      "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+      "zuletzt_gesehen": "2026-12-08 15:52 UTC"
+    },
+    {
       "id": "176642ea8acfa44f1152",
       "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
       "fassung_sha256": "84d8b5643fc7bdd1ad750d8d3acc88d309ed6b10586b30c7bde1eb05f2a418ac",
@@ -9108,286 +9185,39 @@
       "frist": "2026-12-12",
       "restlaufzeit": 4
     },
-    "budget": 1,
+    "budget": 11,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 1.0,
+    "kapazitaet_je_tag": 11.0,
     "bedarf_je_tag": 3.978,
     "bedarf_je_woche": 27.8,
-    "deckung_prozent": 25.1,
+    "deckung_prozent": 276.5,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
-    "abbau_tage": 6,
+    "abbau_tage": 0,
     "verletzungen_alt": 0,
-    "verletzungen_neu": 165,
-    "verletzungen_folge": 85,
-    "verletzungen_folge_seiten": 85,
-    "verletzungen": [
-      {
-        "slug": "2026-12-08-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
-        "titel": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
-        "frist": "2026-12-08",
-        "tag": "2026-12-09",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-12-08-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
-        "titel": "Kreditkarte: Ohne Fremdwährungsgebühr 2026",
-        "frist": "2026-12-08",
-        "tag": "2026-12-09",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-12-08-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
-        "titel": "Lebensmittel retten: Clever planen statt teuer wegwerfen",
-        "frist": "2026-12-08",
-        "tag": "2026-12-09",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-12-08-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
-        "titel": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
-        "frist": "2026-12-08",
-        "tag": "2026-12-09",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-12-08-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
-        "titel": "Stromspar-Apps: So findest du Stromfresser im Haushalt",
-        "frist": "2026-12-08",
-        "tag": "2026-12-09",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-12-08-wlan-verbessern-verstaerker-oder-mesh-was-passt",
-        "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
-        "frist": "2026-12-08",
-        "tag": "2026-12-09",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
-        "titel": "Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen",
-        "frist": "2026-12-12",
-        "tag": "2026-12-13",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
-        "titel": "Energieausweis: Was er für deine Fixkosten bedeutet",
-        "frist": "2026-12-13",
-        "tag": "2026-12-14",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
-        "titel": "Energie sparen: Welche kleinen Änderungen sich im Alltag",
-        "frist": "2026-12-13",
-        "tag": "2026-12-14",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
-        "titel": "Stromanbieter wechseln: Tarife prüfen und Kosten senken",
-        "frist": "2026-12-13",
-        "tag": "2026-12-14",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
-        "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
-        "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
-        "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
-        "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
-        "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
-        "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
-        "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
-        "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
-        "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
-        "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
-        "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
-        "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
-        "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
-        "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
-        "titel": "Internet-Flats vergleichen: Was kostet der Anschluss",
-        "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
-        "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
-        "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
-        "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
-        "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      }
-    ],
+    "verletzungen_neu": 0,
+    "verletzungen_folge": 0,
+    "verletzungen_folge_seiten": 0,
+    "verletzungen": [],
     "offen_im_horizont": 166,
-    "puenktlich": false,
+    "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
       "bis": "2027-04-07",
       "tage": 120,
-      "weg_frei": false,
-      "erstverletzung": "2026-12-09",
-      "erstverletzung_seite": "2026-12-08-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
-      "erstverletzung_frist": "2026-12-08",
-      "verletzungen": 250,
-      "seiten": 166,
+      "weg_frei": true,
+      "erstverletzung": null,
+      "erstverletzung_seite": null,
+      "erstverletzung_frist": null,
+      "verletzungen": 0,
+      "seiten": 0,
       "rueckstand_verletzungen": 0
     }
   },
   "abbrueche": [],
   "arbeitsvorrat": [
-    {
-      "slug": "2026-12-08-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
-      "titel": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "faellig": true,
-      "frist": null,
-      "geo": 67,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "faellig"
-    },
-    {
-      "slug": "2026-12-08-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
-      "titel": "Kreditkarte: Ohne Fremdwährungsgebühr 2026",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "faellig": true,
-      "frist": null,
-      "geo": 67,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "faellig"
-    },
-    {
-      "slug": "2026-12-08-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
-      "titel": "Lebensmittel retten: Clever planen statt teuer wegwerfen",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "faellig": true,
-      "frist": null,
-      "geo": 67,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "faellig"
-    },
-    {
-      "slug": "2026-12-08-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
-      "titel": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "faellig": true,
-      "frist": null,
-      "geo": 67,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "faellig"
-    },
-    {
-      "slug": "2026-12-08-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
-      "titel": "Stromspar-Apps: So findest du Stromfresser im Haushalt",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "faellig": true,
-      "frist": null,
-      "geo": 50,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "faellig"
-    },
-    {
-      "slug": "2026-12-08-wlan-verbessern-verstaerker-oder-mesh-was-passt",
-      "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "faellig": true,
-      "frist": null,
-      "geo": 67,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "faellig"
-    },
     {
       "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
       "titel": "Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen",
@@ -9395,9 +9225,9 @@
       "faellig": false,
       "frist": "2026-12-12",
       "geo": 83,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
@@ -9407,8 +9237,8 @@
       "frist": "2026-12-13",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
@@ -9418,8 +9248,8 @@
       "frist": "2026-12-13",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
@@ -9429,8 +9259,8 @@
       "frist": "2026-12-13",
       "geo": 100,
       "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
@@ -9754,70 +9584,15 @@
   ],
   "offen": [
     {
-      "slug": "2026-12-08-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
-      "titel": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "faellig": true,
-      "frist": null,
-      "geo": 67,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "faellig"
-    },
-    {
-      "slug": "2026-12-08-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
-      "titel": "Kreditkarte: Ohne Fremdwährungsgebühr 2026",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "faellig": true,
-      "frist": null,
-      "geo": 67,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "faellig"
-    },
-    {
-      "slug": "2026-12-08-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
-      "titel": "Lebensmittel retten: Clever planen statt teuer wegwerfen",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "faellig": true,
-      "frist": null,
-      "geo": 67,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "faellig"
-    },
-    {
-      "slug": "2026-12-08-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
-      "titel": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "faellig": true,
-      "frist": null,
-      "geo": 67,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "faellig"
-    },
-    {
-      "slug": "2026-12-08-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
-      "titel": "Stromspar-Apps: So findest du Stromfresser im Haushalt",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "faellig": true,
-      "frist": null,
-      "geo": 50,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "faellig"
-    },
-    {
-      "slug": "2026-12-08-wlan-verbessern-verstaerker-oder-mesh-was-passt",
-      "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "faellig": true,
-      "frist": null,
-      "geo": 67,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "faellig"
+      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+      "titel": "Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen",
+      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-12",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
@@ -9827,8 +9602,8 @@
       "frist": "2026-12-13",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
@@ -9838,8 +9613,19 @@
       "frist": "2026-12-13",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
+      "titel": "Stromanbieter wechseln: Tarife prüfen und Kosten senken",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-13",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
@@ -9997,28 +9783,6 @@
     }
   ],
   "vorlauf": [
-    {
-      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
-      "titel": "Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen",
-      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-12",
-      "geo": 83,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
-      "titel": "Stromanbieter wechseln: Tarife prüfen und Kosten senken",
-      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-13",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
     {
       "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
       "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
@@ -10202,6 +9966,201 @@
       "aenderungen": [
         "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
       ]
+    },
+    {
+      "slug": "2026-12-08-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "titel": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
+      "fassung_sha256": "65b45e6314895ce5c8f57c98cb877bfb550ab9cf6f05f4236193b91450892e25",
+      "text_sha256": "0b669f40c77ba0dafb5f607a6112da6c1af178a7d1289fec4650b53d08c40408",
+      "bereich": "artikel",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 67,
+      "fehler": [],
+      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
+      "aenderungen": [
+        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
+      ]
+    },
+    {
+      "slug": "2026-12-08-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
+      "titel": "Kreditkarte: Ohne Fremdwährungsgebühr 2026",
+      "fassung_sha256": "f123004a44651b57c77dc51ee58100840107af53862095698f4c665d85efcdfc",
+      "text_sha256": "c267e578a3730631dd0fa12fa0841826e4300fa233ab31a94036db153f889ad4",
+      "bereich": "artikel",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 67,
+      "fehler": [],
+      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
+      "aenderungen": [
+        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
+      ]
+    },
+    {
+      "slug": "2026-12-08-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
+      "titel": "Lebensmittel retten: Clever planen statt teuer wegwerfen",
+      "fassung_sha256": "5d809dea919ddf19b84bef5c800da4816d7f4dc1346f09c52282bded2f82295d",
+      "text_sha256": "5dc73814974703534a4c4c75f75a3e9003298157e38b9950bb8d351ccf015444",
+      "bereich": "artikel",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 67,
+      "fehler": [],
+      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
+      "aenderungen": [
+        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
+      ]
+    },
+    {
+      "slug": "2026-12-08-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "titel": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
+      "fassung_sha256": "e8a864d51ce7ee3a0bfa232196febe7e7092cebebad421dfc467143034546728",
+      "text_sha256": "8a20a088fb9a85cc2da27f2fc7f5577a6a6f4e9a4af608ed51039333f43592f3",
+      "bereich": "artikel",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 67,
+      "fehler": [],
+      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
+      "aenderungen": [
+        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
+      ]
+    },
+    {
+      "slug": "2026-12-08-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
+      "titel": "Stromspar-Apps: So findest du Stromfresser im Haushalt",
+      "fassung_sha256": "a0914804bd2786f3c5b25f687eec1bbd64c6ba59a7f0b48f387371e629b1e2ec",
+      "text_sha256": "b2a792c9145a153fcb9d3878b4b2425e5813224f350e8e50597d76425beed654",
+      "bereich": "artikel",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 50,
+      "fehler": [],
+      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
+      "aenderungen": [
+        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
+      ]
+    },
+    {
+      "slug": "2026-12-08-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+      "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
+      "fassung_sha256": "dfc00e0467cb66a1a48e2588e8b87ee75d9e2802f34747fa823a394a33549233",
+      "text_sha256": "8e3fbc2c6fdd13655818f451898b1c861e218ab2350449f1d021c9665ab29462",
+      "bereich": "artikel",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 67,
+      "fehler": [],
+      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
+      "aenderungen": [
+        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
+      ]
+    },
+    {
+      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+      "titel": "Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen",
+      "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+      "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+      "bereich": "artikel",
+      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
+      "treffer": 6,
+      "quellen": 0,
+      "befunde": [
+        {
+          "typ": "praezision",
+          "text": "Preisgarantie‑Definitionen (Voll‑ vs. Nettopreisgarantie) ohne klare Quellenangabe",
+          "stelle": "Die „Vollpreisgarantie“ deckt alle Bestandteile ab, auch Steuern und Abgaben. Die „Nettopreisgarantie“ schützt nur vor Erhöhungen durch den Anbieter selbst.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Behauptung, dass Neukunden‑Boni meist nur im ersten Jahr gelten und danach die Preise stark steigen",
+          "stelle": "Viele Anbieter locken mit hohen Boni für Neukunden. Diese Rabatte gelten oft nur im ersten Jahr. Im zweiten Jahr steigen die Kosten dann deutlich an.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Aussage, dass im Jahr 2026 viele Zähler digital sind",
+          "stelle": "Der deutsche Strommarkt hat sich stark gewandelt. Im Jahr 2026 sind viele Zähler digital.",
+          "beleg": ""
+        },
+        {
+          "typ": "praezision",
+          "text": "Erklärung, dass Ökostromtarif den Verbrauch Strom aus grünen Quellen zuordnet, aber nicht exakt liefert, ohne Quellenangabe",
+          "stelle": "Ein Ökotarif ordnet deinem Verbrauch Strom aus grünen Quellen zu. Das heißt nicht, dass genau dieser Strom bei dir ankommt.",
+          "beleg": ""
+        }
+      ],
+      "geo": 83,
+      "fehler": [
+        "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
+      "titel": "Energieausweis: Was er für deine Fixkosten bedeutet",
+      "fassung_sha256": "df153336be49a5900d6005f59f064f6084b1354f859141f88e48bac9b44e8bed",
+      "text_sha256": "81977c492154a7a7fbccaac226717fadcc7d55dbeb107931e134528e68c1a2cb",
+      "bereich": "artikel",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "treffer": 6,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 100,
+      "fehler": [
+        "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "Fehler: gemini: HTTPError; groq: HTTPError; cloudflare: HTTPError",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
+      "titel": "Energie sparen: Welche kleinen Änderungen sich im Alltag",
+      "fassung_sha256": "fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896",
+      "text_sha256": "1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2",
+      "bereich": "artikel",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "treffer": 6,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 100,
+      "fehler": [
+        "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "Fehler: gemini: HTTPError; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare: HTTPError",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
+      "titel": "Stromanbieter wechseln: Tarife prüfen und Kosten senken",
+      "fassung_sha256": "02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6",
+      "text_sha256": "78ceade81917b96ffa01ebc3c025531d5ab5db0a9f6217ff974fbbfb8f76258d",
+      "bereich": "artikel",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
+      "treffer": 6,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 100,
+      "fehler": [
+        "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "Fehler: gemini: HTTPError; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare: HTTPError",
+      "aenderungen": []
     }
   ]
 }
