@@ -96,6 +96,7 @@ function ratgeberSeiten() {
 function festSeiten() {
   return [
     '/',
+    '/start/',
     '/werkzeuge/',
     '/cockpit/',
     '/suche/',
