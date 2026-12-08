@@ -38,9 +38,8 @@ quellen:
     url: "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
     herausgeber: "Statistisches Bundesamt"
     datum: "2024-01-01"
-faktencheck: 2026-10-27
+faktencheck: 2026-12-08
 ---
-
 
 [Frugalismus](../../posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/) Familie im Check: Der Briefkasten klappert.
 Darin liegt die neue Abrechnung für Gas oder Strom.

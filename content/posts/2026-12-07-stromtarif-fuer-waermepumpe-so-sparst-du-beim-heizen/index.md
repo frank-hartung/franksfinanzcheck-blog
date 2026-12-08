@@ -15,6 +15,7 @@ redaktionelle_pruefung:
   risikoklasse: "erhoeht"
   status: "ausstehend"
   aenderungsgrund: "Erstentwurf – Risikoklasse bei der Redaktion vorgemerkt"
+faktencheck: 2026-12-08
 ---
 
 Im Herbst flattern viele Strom‑Nachzahlungen ins Haus. Du bemerkst dann, dass dein aktueller Tarif beim Heizen zu teuer ist. Ein gezielter Blick auf den Stromtarif für deine Wärmepumpe kann die Heizkosten deutlich senken.

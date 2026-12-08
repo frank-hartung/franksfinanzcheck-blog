@@ -8,8 +8,8 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**197 offene Live-Befunde auf 56 Artikeln.** Für **75** gibt es frühere Entscheidungen zu diesem Befund;
-die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **122** Befunde haben keine frühere aktive Entscheidung.
+**180 offene Live-Befunde auf 57 Artikeln.** Für **57** gibt es frühere Entscheidungen zu diesem Befund;
+die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **123** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
 `data/faktenfrische_entscheidungen.yaml`, dem Scorecard-Siegel und den heutigen Artikeln.
@@ -80,8 +80,6 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `2eaf11bd229f7172ddeb` · `2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig` · Behauptung, dass Grundversorgung häufig teurer ist, wird nicht durch die angegebenen Quellen gestützt.
 - `6b5921bdc76490587167` · `2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss` · Seit 2026 nutzen die großen Anbieter die Technik mit dem Namen Vectoring; das ist ein Modellwert. Sie senkt das Rauschen auf der Leitung. In der Stadt sind damit bis zu 250 Mbps stabil drin.
 - `a4ff01e649b789f19e6a` · `2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss` · Für 50 Mbps zahlst du heute meist ca. 20–40 € im Monat; das ist ein Beispielwert.
-- `1b5e7d775f46dd8c289b` · `2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage` · Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt
-- `762d9fca4959597198f7` · `2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage` · Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis
 - `02441382ad867abc6391` · `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen` · Die Nebenkostenvorauszahlung wird als feste Größe behandelt. Sie ist eine Prognose. Am Ende des Jahres wird abgerechnet, und die Abweichung kann in beide Richtungen gehen.
 - `42ccdfc1be1b43090a40` · `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen` · Ein niedriger Startpreis mit teurem Gerät und hoher Folgegebühr ist über 24 Monate nicht günstiger als ein höherer Preis ohne Zusatzkosten; das ist ein Modellwert.
 - `a67440a0785b3016ff83` · `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen` · Ein Wechsel ist heute meist in wenigen Wochen erledigt.
@@ -89,10 +87,8 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `25d6b9a720f981e8e9df` · `2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit` · Bei der Bewertung flexibler Kosten sollte die moderate Preisentwicklung bei Nahrungsmitteln (+0,4 %) den stark steigenden Energiekosten gegenübergestellt werden, um Sparpotenziale zu priorisieren.
 - `3693b612533c24dcd1ea` · `2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit` · Der Ratgeber empfiehlt die Prüfung von Stromverträgen, vernachlässigt aber den massiven Preistrend bei Energie von +12,2 %, der die Kalkulation der Fixkosten aktuell dominiert.
 - `c877eeff8842942c0071` · `2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit` · Die allgemeine Budget-Transparenz ist ohne Einbezug der Inflationsrate von 2,8 % unvollständig, da Preissteigerungen die Planungssicherheit der 'festen Kosten' kontinuierlich untergraben.
-- `0f2e858bcc88bc896619` · `2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust` · Ein einfacher Plan senkt die Zahl der spontanen Einkäufe.
 - `13f8cc92fccd1df81bd0` · `2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust` · Ein teurerer Platz kann sich lohnen, wenn er wichtige Leistungen schon enthält.
 - `a1617bdcc28149802f6d` · `2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust` · Ein günstiger Stellplatz kann mehr Fahrten oder zusätzliche Anschaffungen nötig machen.
-- `c65cde888121a4bf6bfb` · `2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust` · Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 - `26b1c694d76bcc7af50f` · `2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung` · Der Ratgeber versäumt es, den für den Verbraucherschutz zentralen Regulierungsrahmen der 'Unternehmenspflichten' zu nennen, den die Bundesnetzagentur explizit als Fachthema führt.
 - `9593e535bce55f4283e6` · `2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung` · Die Empfehlung zum Preisvergleich lässt den aktuellen Marktdruck (sinkende Umsätze bei O2) außer Acht, der für die Verhandlung von Rückholangeboten bei Kündigung entscheidend sein kann.
 - `5204dfa2373f7ace266c` · `2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen` · Keine Quelle belegt die Empfehlung der Verbraucherzentrale, größere Ausgaben vorauszuplanen.
@@ -113,7 +109,6 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `7e6087a4117a857a92c8` · `2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken` · Durch diese zwei Maßnahmen sparst du in dieser Beispielrechnung jährlich rund 140 €
 - `e28b4ad1f6d608d2ec77` · `2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken` · Strom (LED‑Umrüstung) | 100 € – 140 € | etwa 8 %
 - `5c63bac8285f4680dae4` · `2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig` · Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 %
-- `9699ad0b7d870208a4bb` · `2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig` · Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr an reinen Heizkosten
 - `1eae5c7e2bbd95a3362c` · `2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick` · Tabelle mit konkreten kWh‑Werten und Euro‑Ersparnissen für neue vs. alte Geräte.
 - `8547ce3daa75aabb30d4` · `2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick` · Annahme von 40 ct/kWh und daraus resultierende Jahres‑Ersparnis von 52 € für einen Kühlschrank‑Tausch.
 - `c8b197692bd0023c87bf` · `2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick` · Behauptung, dass ein neuer Wärmepumpentrockner „sogar noch schneller“ die Anschaffungskosten amortisiert.
@@ -129,6 +124,12 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `3bfeb0118af92a780a47` · `2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen` · Bei 5 % Rendite im Jahr entstehen rund 30.000 € – keine Quelle für die angenommene Rendite angegeben.
 - `ed2161154dcee85da1ee` · `2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen` · Angabe, dass die Einrichtung eines Sparplans meist weniger als 15 Minuten dauert, fehlt belegt.
 - `f593fe21275bd9dcefef` · `2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen` · Behauptung, dass einige Broker bereits ab 1 € monatlich starten, ohne Quelle.
+- `2733677ffe11162d739f` · `2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen` · Die Preisgestaltung bei Bahntickets im Fernverkehr ist laut VZ-Untersuchung oft intransparent; ein einfacher Preisvergleich für die Reisekasse ist daher methodisch erschwert.
+- `91c0225e11ffb4e26277` · `2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen` · Bei Kreuzfahrten dürfen Veranstalter Mehrkosten infolge einer Quarantäne nicht auf Passagiere abwälzen (OLG Rostock gegen AIDA); dies schützt das kalkulierte Reisebudget.
+- `a27a72a51443f8c7f685` · `2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen` · Bei der Kalkulation von Autoreisen sind Spritpreise ein Unsicherheitsfaktor; die VZ kritisiert aktuell überhöhte Gewinnmargen der Raffinerien, was die Kostenprognose erschwert.
+- `ddb26601f48978f2e04f` · `2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen` · Bei Flugpreisen ist Vorsicht geboten: Rabatte, die an kostenpflichtige Bonusprogramme gebunden sind, wurden gerichtlich als unzulässig in der Werbung eingestuft (LG Berlin gegen Volotea).
+- `c50fa5aac65321c98175` · `2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht` · Die massive Preissteigerung bei Energie von +12,7 % wird nicht als Ursache für die „Anspannung“ bei der Abrechnung angeführt, obwohl die Quelle dies explizit ausweist.
+- `fbf03940d647d0866136` · `2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht` · Der Artikel versäumt es, die aktuelle Inflationsrate von +2,6 % (Stand November 2026) zu nennen, um den beschriebenen finanziellen Druck statistisch zu untermauern.
 - `381dd90113dd1ee72f39` · `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` · Das Versprechen, 'alle Gebühren' auf Portalen zu sehen, ist ohne Messgröße unpräzise, da Portale systembedingt nur eine Marktauswahl zeigen.
 - `4483a81dd1c292034cd0` · `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` · Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ ohne messbare Daten oder konkrete Preisbeispiele.
 - `6f4b591e9cadb27adf49` · `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` · Bei der Erwähnung von Stornierungen durch Airlines fehlt der Hinweis auf den rechtlichen Rahmen (z. B. EU-Fluggastrechte).
@@ -316,13 +317,12 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren`
 
-- Offene Live-Befunde: **4**
+- Offene Live-Befunde: **3**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `33e736ac6afe996b491a` | luecke | 2026-11-17 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Behauptung, dass Echtzeit‑Überweisungen bei kostenlosen Konten generell gebührenfrei sind, fehlt jede Quelle. |
 | `96b7b7768d402884810c` | luecke | 2026-11-17 · 3. Entscheidung | 100.000 € in Zeile 219 gekennzeichnet | Aussage, dass Einlagen bis 100.000 € durch die deutsche Einlagensicherung geschützt sind, wird nicht belegt. |
-| `a25bb6bbcb25ba8b0e22` | luecke | 2026-11-17 · 3. Entscheidung | 8 % in Zeile 5 gekennzeichnet · 11 % in Zeile 78 gekennzeichnet | Angabe von Dispozinsen von 8 % bis 11 % ohne Quellenangabe. |
 | `f94f8ba1e4342e67e45a` | luecke | 2026-11-17 · 3. Entscheidung | nicht mehr im Text: 180 € · 120 € in Zeile 90 gekennzeichnet | Angabe, dass ein Kontowechsel 120 € bis 180 € im Jahr spart, fehlt jede Quelle. |
 
 ### `33e736ac6afe996b491a`
@@ -344,17 +344,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 > Am 17.11.2026 gegen die Primärquelle geprüft. Die früher verlinkte Bundesbank-Seite .../bankenaufsicht/einlagensicherung/einlagensicherung-602936 ist tot (läuft ins Leere); im FAQ-Antworttext und im Frontmatter-Block quellen steht jetzt die geprüfte Seite 'Einlagensicherung' (.../finanzaufsicht/einzelaspekte/einlagensicherung-597886). Inhaltlich übernommen: gesetzlicher Anspruch bis 100.000 Euro je Einleger und je Bank einschließlich Zinsansprüchen, Auszahlung spätestens sieben Arbeitstage nach Feststellung des Entschädigungsfalls, erhöhter Schutz von 500.000 Euro für bis zu sechs Monate bei besonders schutzwürdigen Einlagen. Ergänzt wurde außerdem der fehlende Punkt vor 'Moderne Apps sind zudem sicher'. Die Aussage ist damit belegt statt nur behauptet.
 
 - Heute in Zeile 219: 100.000 € – gekennzeichnet („beispielwert“)
-
-### `a25bb6bbcb25ba8b0e22`
-
-**Befund:** Angabe von Dispozinsen von 8 % bis 11 % ohne Quellenangabe.
-
-**Frühere Entscheidung (2026-11-17):** Arena-Redaktion (Auftrag: Frank Hartung), 17.11.2026
-
-> Die Spanne 'ca. 8 % bis 11 %' hatte keine Quelle und ist aus der Vergleichstabelle entfernt. An ihre Stelle tritt der amtliche Messwert: Bundesbank MFI-Zinsstatistik, Bestände, Zeitreihe BBIM1.M.DE.B.A2Z1.A.R.A.2250.EUR.N - revolvierende Kredite und Überziehungskredite an private Haushalte, September 2026: 9,59 % p.a. effektiv bei 28.552 Mio Euro Volumen; die acht Vormonate lagen zwischen 9,19 % und 9,46 % (Statistikstand laut Seitenstempel 02.11.2026, geprüft am 17.11.2026). Der Artikel benennt den Wert ausdrücklich als Durchschnitt über alle Banken und verweist für den eigenen Satz auf das Preisverzeichnis des Kontomodells.
-
-- Heute in Zeile 5: 8 % – gekennzeichnet („modellwert“)
-- Heute in Zeile 78: 11 % – gekennzeichnet („modellwert“)
 
 ### `f94f8ba1e4342e67e45a`
 
@@ -484,25 +473,13 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier`
 
-- Offene Live-Befunde: **4**
+- Offene Live-Befunde: **3**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `9eb9a90899cc8ca66020` | luecke | 2026-11-11 · 2. Entscheidung | 44 € in Zeile 119 ohne Kennzeichnung · 24 € in Zeile 14 ohne Kennzeichnung | Sparpotenzial‑Beispiele (z. B. DSL‑Tarifwechsel von 44 € auf 24 €) enthalten konkrete Zahlen ohne Quellenangabe. |
 | `b4bd085bc84a6131b644` | luecke | 2026-11-11 · 2. Entscheidung | 60 % in Zeile 122 ohne Kennzeichnung | Behauptung, dass 60 % der Haushalte in Deutschland ihr Geld nicht nachverfolgen, wird mit einer Auswertung der Stiftu… |
 | `baed76dc211bd15dd46f` | praezision | 2026-11-11 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Versprechen, dass ein Haushaltsbuch „schnell“ zeigt, welche Posten sich lohnen, ist nicht quantifiziert und fehlt an… |
 | `d7c3cfb422310cf26ca6` | praezision | 2026-11-11 · 2. Entscheidung | 2.500 € in Zeile 100 gekennzeichnet | Die Aussage, dass die 50‑30‑20‑Regel für ein Nettoeinkommen von 2.500 € realistisch sei, wird ohne Hinweis auf region… |
-
-### `9eb9a90899cc8ca66020`
-
-**Befund:** Sparpotenzial‑Beispiele (z. B. DSL‑Tarifwechsel von 44 € auf 24 €) enthalten konkrete Zahlen ohne Quellenangabe.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Das DSL-Beispiel (44 € → 24 €) steht ausschließlich in der Tabelle „Modell-Monatsersparnis“; Überschrift und Summenzeile kennzeichnen die Werte als Annahmen. Eine Marktbehauptung ist nicht mehr enthalten.
-
-- Heute in Zeile 119: 44 € – **ohne** Kennzeichnung
-- Heute in Zeile 14: 24 € – **ohne** Kennzeichnung
 
 ### `b4bd085bc84a6131b644`
 
@@ -1546,77 +1523,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 - Heute in Zeile 70: 40 € – gekennzeichnet („beispielwert“)
 
-## `2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage`
-
-- Offene Live-Befunde: **6**
-
-| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
-|---|---|---|---|---|
-| `0d3a66e46cf1582223b3` | luecke | 2026-12-07 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden) |
-| `1b5e7d775f46dd8c289b` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt |
-| `58f03a64adaaf8125959` | praezision | 2026-12-07 · 3. Entscheidung | 0,4 % in Zeile 63 gekennzeichnet | Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis… |
-| `762d9fca4959597198f7` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis |
-| `a7f5f01ef15a38839a0d` | praezision | 2026-12-07 · 3. Entscheidung | 10 % in Zeile 30 ohne Kennzeichnung · 14,9 % in Zeile 63 gekennzeichnet | Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preisstei… |
-| `bcc2bdf06220d5097133` | luecke | 2026-12-07 · 3. Entscheidung | 600 € in Zeile 63 gekennzeichnet · 2,8 % in Zeile 63 gekennzeichnet | Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle Teuerungsrate unberücksichtigt. Laut Statistis… |
-
-### `0d3a66e46cf1582223b3`
-
-**Befund:** Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)
-
-**Frühere Entscheidung (2026-12-07):** KI-Autopilot
-
-> [korrigiert] Im Artikel wird die „Drittel‑Regel“ als bewährte Tatsache dargestellt, obwohl keine Quelle angegeben ist. Die Aussage muss als Vorschlag bzw. Modellwert gekennzeichnet werden, um den fehlenden Nachweis zu berücksichtigen. [KI-Autopilot (cloudflare); Text minimal korrigiert]
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `1b5e7d775f46dd8c289b`
-
-**Befund:** Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `58f03a64adaaf8125959`
-
-**Befund:** Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich +0,4 % und damit deutlich unter der allgemeinen Inflation.
-
-**Frühere Entscheidung (2026-12-07):** KI-Autopilot
-
-> [erledigt] Im Artikel wird die Preissteigerung von Nahrungsmitteln im Oktober 2026 mit +0,4 % angegeben und als deutlich niedriger als die Gesamtinflation (+2,8 %) gekennzeichnet; diese Angabe ist als Modellwert/Beispiel gekennzeichnet. Eine Warnung vor hohen Kosten für Festmenüs fehlt im Text, sodass die beanstandete Aussage nicht mehr im Artikel steht. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]
-
-- Heute in Zeile 63: 0,4 % – gekennzeichnet („modellrechnung“)
-
-### `762d9fca4959597198f7`
-
-**Befund:** Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `a7f5f01ef15a38839a0d`
-
-**Befund:** Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten im Vergleich zum Vorjahr massiv verteuern kann.
-
-**Frühere Entscheidung (2026-12-07):** KI-Autopilot
-
-> [erledigt] Der Artikel weist ausdrücklich darauf hin, dass die Anreise‑Pauschale ein Platzhalter ist und empfiehlt, die tatsächlichen Fahrtkosten wegen der hohen Energiepreissteigerung von +14,9 % zu prüfen, sodass die beanstandete Aussage nicht mehr im Text steht. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]
-
-- Heute in Zeile 30: 10 % – **ohne** Kennzeichnung
-- Heute in Zeile 63: 14,9 % – gekennzeichnet („modellrechnung“)
-
-### `bcc2bdf06220d5097133`
-
-**Befund:** Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr fehlt.
-
-**Frühere Entscheidung (2026-12-07):** KI-Autopilot
-
-> [erledigt] Der Artikel nennt die Inflationsrate von +2,8 % für Oktober 2026 und weist ausdrücklich darauf hin, dass man nicht mit einem pauschalen Teuerungsaufschlag planen soll. Die beanstandete Aussage ist daher nicht als Tatsache im Text enthalten, sondern ein Kritikpunkt, der keine falsche Behauptung korrigieren muss. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]
-
-- Heute in Zeile 63: 600 € – gekennzeichnet („modellrechnung“)
-- Heute in Zeile 63: 2,8 % – gekennzeichnet („modellrechnung“)
-
 ## `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen`
 
 - Offene Live-Befunde: **4**
@@ -1696,45 +1602,12 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust`
 
-- Offene Live-Befunde: **7**
+- Offene Live-Befunde: **2**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `089b89138417e63a3dcf` | luecke | 2026-11-11 · 4. Entscheidung | kein Wert genannt (Aussage/Präzision) | Es fehlt der für Campingbuchungen relevante Regulierungsrahmen (Unterscheidung Mietrecht bei Stellplätzen vs. Reisere… |
-| `0f2e858bcc88bc896619` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Ein einfacher Plan senkt die Zahl der spontanen Einkäufe. |
-| `1158934e7a18c7b2099b` | luecke | 2026-11-11 · 4. Entscheidung | nicht mehr im Text: 45 € | Die Preisangabe von 20 bis 45 € pro Nacht wird als realistischer Wert positioniert, ist jedoch nicht durch Marktdaten… |
 | `13f8cc92fccd1df81bd0` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Ein teurerer Platz kann sich lohnen, wenn er wichtige Leistungen schon enthält. |
-| `3716cfd3ab5aec6d774b` | praezision | 2026-11-11 · 4. Entscheidung | kein Wert genannt (Aussage/Präzision) | Der Verweis auf die Verbraucherzentrale zur Prüfung von Buchungsangaben führt auf eine allgemeine Übersichtsseite ohn… |
 | `a1617bdcc28149802f6d` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Ein günstiger Stellplatz kann mehr Fahrten oder zusätzliche Anschaffungen nötig machen. |
-| `c65cde888121a4bf6bfb` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehr… |
-
-### `089b89138417e63a3dcf`
-
-**Befund:** Es fehlt der für Campingbuchungen relevante Regulierungsrahmen (Unterscheidung Mietrecht bei Stellplätzen vs. Reiserecht), den die Fundstelle für den Bereich Reise nur allgemein andeutet.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Der Rahmen ist unterschieden: „Eine einzelne Stellplatzbuchung ist nicht automatisch eine Pauschalreise. Ob Mietrecht, ein anderer Vertrag oder Pauschalreiserecht relevant ist, hängt von den konkret gebuchten Leistungen und dem Vertrag ab.“ Die pauschale Mietrechtszuordnung ist weg.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `0f2e858bcc88bc896619`
-
-**Befund:** Ein einfacher Plan senkt die Zahl der spontanen Einkäufe.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `1158934e7a18c7b2099b`
-
-**Befund:** Die Preisangabe von 20 bis 45 € pro Nacht wird als realistischer Wert positioniert, ist jedoch nicht durch Marktdaten oder eine Referenzstelle in den Fundstellen belegt.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Die Spanne 20–45 € pro Nacht steht nicht mehr im Artikel. Der Platzpreis ist heute eine offene Modellrechnung: „Angenommen, ein Stellplatz kostet 31 € je Nacht … Der Betrag ist frei gewählt und kein Durchschnittspreis.“
-
-- Im heutigen Text nicht mehr vorhanden: 45 €
 
 ### `13f8cc92fccd1df81bd0`
 
@@ -1744,27 +1617,9 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
-### `3716cfd3ab5aec6d774b`
-
-**Befund:** Der Verweis auf die Verbraucherzentrale zur Prüfung von Buchungsangaben führt auf eine allgemeine Übersichtsseite ohne konkrete Checklisten für Camping-Angebote.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Am heutigen Text geprüft (SHA-256 aaf1b8fc6568): Die verlangte Quelle steht im Abschnitt „Welche Kosten gehören in ein Campingbudget?“ inline – „Die Verbraucherzentrale erklärt in ihrem Ratgeber [Online-Reisebüros](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen/onlinereisebueros-so-vermeiden-sie-pr“. Der Befund trifft die heutige Fassung damit nicht mehr.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
 ### `a1617bdcc28149802f6d`
 
 **Befund:** Ein günstiger Stellplatz kann mehr Fahrten oder zusätzliche Anschaffungen nötig machen.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `c65cde888121a4bf6bfb`
-
-**Befund:** Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
@@ -1797,17 +1652,12 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen`
 
-- Offene Live-Befunde: **7**
+- Offene Live-Befunde: **2**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `5204dfa2373f7ace266c` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Keine Quelle belegt die Empfehlung der Verbraucherzentrale, größere Ausgaben vorauszuplanen. |
-| `7067eabb89a917ae67a4` | luecke | 2026-11-11 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Verbraucherzentrale sammelt Hinweise zu Reisebuchungen, auch zu unklaren Angeboten und Problemen mit Online-Buchu… |
-| `af2ccb4222eeb195222f` | praezision | 2026-11-11 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Ein Mietwagenvergleich kann Angebote sichtbar machen, prüft aber nicht automatisch, ob das Auto zum individuellen Url… |
 | `d6c7c3fa163d2d132d7f` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Keine Quelle belegt, dass der erste angezeigte Preis selten die ganze Reise abdeckt. |
-| `d9c8b522bf1dcaed0340` | luecke | 2026-11-11 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Verbraucherzentrale beschreibt, dass sich eine Pauschalreise unter bestimmten Bedingungen auf eine andere Person… |
-| `e2975509f3f130de0755` | luecke | 2026-11-11 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Verbraucherzentrale empfiehlt, größere Ausgaben vorauszuplanen und das eigene Budget im Blick zu behalten. |
-| `f1704e45e970a8f4b078` | luecke | 2026-11-11 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Bei einer Pauschalreise gilt die Mitteilung als rechtzeitig, wenn sie dem Veranstalter spätestens sieben Tage vor Rei… |
 
 ### `5204dfa2373f7ace266c`
 
@@ -1817,61 +1667,11 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
-### `7067eabb89a917ae67a4`
-
-**Befund:** Die Verbraucherzentrale sammelt Hinweise zu Reisebuchungen, auch zu unklaren Angeboten und Problemen mit Online-Buchungen.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Am heutigen Text geprüft (SHA-256 de2780e91953): Die verlangte Quelle steht im Abschnitt „Wie setzt du ein realistisches Reisebudget?“ inline – „Die Verbraucherzentrale sammelt [Hinweise zu Reisebuchungen und Problemen mit Online-Buchungen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen), wenn ein “. Der Befund trifft die heutige Fassung damit nicht mehr.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `af2ccb4222eeb195222f`
-
-**Befund:** Ein Mietwagenvergleich kann Angebote sichtbar machen, prüft aber nicht automatisch, ob das Auto zum individuellen Urlaub passt – ohne Messgröße bleibt die Aussage ungenau.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Am heutigen Text geprüft (SHA-256 de2780e91953): Die verlangte Quelle steht im Abschnitt „Wie setzt du ein realistisches Reisebudget?“ inline – „Die Verbraucherzentrale sammelt [Hinweise zu Reisebuchungen und Problemen mit Online-Buchungen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen), wenn ein “. Der Befund trifft die heutige Fassung damit nicht mehr.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
 ### `d6c7c3fa163d2d132d7f`
 
 **Befund:** Keine Quelle belegt, dass der erste angezeigte Preis selten die ganze Reise abdeckt.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `d9c8b522bf1dcaed0340`
-
-**Befund:** Die Verbraucherzentrale beschreibt, dass sich eine Pauschalreise unter bestimmten Bedingungen auf eine andere Person übertragen lässt.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Am heutigen Text geprüft (SHA-256 de2780e91953): Die verlangte Quelle steht im Abschnitt „Wie setzt du ein realistisches Reisebudget?“ inline – „Die Verbraucherzentrale sammelt [Hinweise zu Reisebuchungen und Problemen mit Online-Buchungen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen), wenn ein “. Der Befund trifft die heutige Fassung damit nicht mehr.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `e2975509f3f130de0755`
-
-**Befund:** Die Verbraucherzentrale empfiehlt, größere Ausgaben vorauszuplanen und das eigene Budget im Blick zu behalten.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Am heutigen Text geprüft (SHA-256 de2780e91953): Die verlangte Quelle steht im Abschnitt „Wie setzt du ein realistisches Reisebudget?“ inline – „Die Verbraucherzentrale sammelt [Hinweise zu Reisebuchungen und Problemen mit Online-Buchungen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen), wenn ein “. Der Befund trifft die heutige Fassung damit nicht mehr.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `f1704e45e970a8f4b078`
-
-**Befund:** Bei einer Pauschalreise gilt die Mitteilung als rechtzeitig, wenn sie dem Veranstalter spätestens sieben Tage vor Reisebeginn zugeht (§ 651e BGB).
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Am heutigen Text geprüft (SHA-256 de2780e91953): Die verlangte Quelle steht im Abschnitt „Wie setzt du ein realistisches Reisebudget?“ inline – „Die Verbraucherzentrale sammelt [Hinweise zu Reisebuchungen und Problemen mit Online-Buchungen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen), wenn ein “. Der Befund trifft die heutige Fassung damit nicht mehr.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
@@ -2067,37 +1867,12 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig`
 
-- Offene Live-Befunde: **7**
+- Offene Live-Befunde: **2**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `34e4bb2acfa235699da5` | luecke | 2026-11-04 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Der Artikel erwähnt keinen regulatorischen Rahmen (z. B. Bundesnetzagentur) obwohl diese Institution für Strom‑ und G… |
-| `42b9d842341d892d42d0` | luecke | 2026-11-04 · 1. Entscheidung | 70 % in Zeile 13 gekennzeichnet | Angaben zu staatlichen Zuschüssen (bis zu 70 %) und deren Auswirkung auf den Eigenanteil fehlen eine Quellenangabe. |
 | `5c63bac8285f4680dae4` | luecke | **neu** | 70 % in Zeile 13 gekennzeichnet | Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 % |
-| `866d8b711dc2de369444` | luecke | 2026-11-04 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Hinweis, dass ein spezieller Stromtarif für Wärmepumpen die Kosten senkt, wird nicht durch eine Quelle belegt. |
-| `9699ad0b7d870208a4bb` | luecke | **neu** | 375 € in Zeile 169 gekennzeichnet | Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr an reinen Heizkosten |
-| `bd4c46a336f33a639f05` | luecke | 2026-11-04 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Preisannahmen für Strom (30 ¢/kWh), Gas (10 ¢/kWh) und CO₂‑Aufschlag (5 ¢/kWh) werden ohne belegbare Daten präsentiert. |
 | `e76768fdef3ef5afa026` | luecke | 2026-11-04 · 1. Entscheidung | 12 Jahre in Zeile 14 ohne Kennzeichnung | Die behauptete Amortisationsdauer von 10‑12 Jahren für eine Wärmepumpe basiert auf einer Modellrechnung ohne nachweis… |
-
-### `34e4bb2acfa235699da5`
-
-**Befund:** Der Artikel erwähnt keinen regulatorischen Rahmen (z. B. Bundesnetzagentur) obwohl diese Institution für Strom‑ und Gasmärkte zuständig ist.
-
-**Frühere Entscheidung (2026-11-04):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 04.11.2026)
-
-> Preisannahmen als Modellrechnung mit Annahmen gekennzeichnet; Förderhinweis (bis 70 %) mit Quellenangabe versehen; Wärmepumpen-Tarif relativiert; Regulierungsrahmen Bundesnetzagentur erwähnt.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `42b9d842341d892d42d0`
-
-**Befund:** Angaben zu staatlichen Zuschüssen (bis zu 70 %) und deren Auswirkung auf den Eigenanteil fehlen eine Quellenangabe.
-
-**Frühere Entscheidung (2026-11-04):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 04.11.2026)
-
-> Preisannahmen als Modellrechnung mit Annahmen gekennzeichnet; Förderhinweis (bis 70 %) mit Quellenangabe versehen; Wärmepumpen-Tarif relativiert; Regulierungsrahmen Bundesnetzagentur erwähnt.
-
-- Heute in Zeile 13: 70 % – gekennzeichnet („beispielrechnung“)
 
 ### `5c63bac8285f4680dae4`
 
@@ -2106,34 +1881,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
 - Heute in Zeile 13: 70 % – gekennzeichnet („beispielrechnung“)
-
-### `866d8b711dc2de369444`
-
-**Befund:** Hinweis, dass ein spezieller Stromtarif für Wärmepumpen die Kosten senkt, wird nicht durch eine Quelle belegt.
-
-**Frühere Entscheidung (2026-11-04):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 04.11.2026)
-
-> Preisannahmen als Modellrechnung mit Annahmen gekennzeichnet; Förderhinweis (bis 70 %) mit Quellenangabe versehen; Wärmepumpen-Tarif relativiert; Regulierungsrahmen Bundesnetzagentur erwähnt.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `9699ad0b7d870208a4bb`
-
-**Befund:** Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr an reinen Heizkosten
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 169: 375 € – gekennzeichnet („beispielrechnung“)
-
-### `bd4c46a336f33a639f05`
-
-**Befund:** Preisannahmen für Strom (30 ¢/kWh), Gas (10 ¢/kWh) und CO₂‑Aufschlag (5 ¢/kWh) werden ohne belegbare Daten präsentiert.
-
-**Frühere Entscheidung (2026-11-04):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 04.11.2026)
-
-> Preisannahmen als Modellrechnung mit Annahmen gekennzeichnet; Förderhinweis (bis 70 %) mit Quellenangabe versehen; Wärmepumpen-Tarif relativiert; Regulierungsrahmen Bundesnetzagentur erwähnt.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ### `e76768fdef3ef5afa026`
 
@@ -2310,6 +2057,74 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
 - Heute in Zeile 13: 1 € – **ohne** Kennzeichnung
+
+## `2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen`
+
+- Offene Live-Befunde: **4**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `2733677ffe11162d739f` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Preisgestaltung bei Bahntickets im Fernverkehr ist laut VZ-Untersuchung oft intransparent; ein einfacher Preisver… |
+| `91c0225e11ffb4e26277` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Bei Kreuzfahrten dürfen Veranstalter Mehrkosten infolge einer Quarantäne nicht auf Passagiere abwälzen (OLG Rostock g… |
+| `a27a72a51443f8c7f685` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Bei der Kalkulation von Autoreisen sind Spritpreise ein Unsicherheitsfaktor; die VZ kritisiert aktuell überhöhte Gewi… |
+| `ddb26601f48978f2e04f` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Bei Flugpreisen ist Vorsicht geboten: Rabatte, die an kostenpflichtige Bonusprogramme gebunden sind, wurden gerichtli… |
+
+### `2733677ffe11162d739f`
+
+**Befund:** Die Preisgestaltung bei Bahntickets im Fernverkehr ist laut VZ-Untersuchung oft intransparent; ein einfacher Preisvergleich für die Reisekasse ist daher methodisch erschwert.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `91c0225e11ffb4e26277`
+
+**Befund:** Bei Kreuzfahrten dürfen Veranstalter Mehrkosten infolge einer Quarantäne nicht auf Passagiere abwälzen (OLG Rostock gegen AIDA); dies schützt das kalkulierte Reisebudget.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `a27a72a51443f8c7f685`
+
+**Befund:** Bei der Kalkulation von Autoreisen sind Spritpreise ein Unsicherheitsfaktor; die VZ kritisiert aktuell überhöhte Gewinnmargen der Raffinerien, was die Kostenprognose erschwert.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `ddb26601f48978f2e04f`
+
+**Befund:** Bei Flugpreisen ist Vorsicht geboten: Rabatte, die an kostenpflichtige Bonusprogramme gebunden sind, wurden gerichtlich als unzulässig in der Werbung eingestuft (LG Berlin gegen Volotea).
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+## `2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht`
+
+- Offene Live-Befunde: **2**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `c50fa5aac65321c98175` | luecke | **neu** | nicht mehr im Text: 12,7 % | Die massive Preissteigerung bei Energie von +12,7 % wird nicht als Ursache für die „Anspannung“ bei der Abrechnung an… |
+| `fbf03940d647d0866136` | luecke | **neu** | 2,6 % in Zeile 3 ohne Kennzeichnung | Der Artikel versäumt es, die aktuelle Inflationsrate von +2,6 % (Stand November 2026) zu nennen, um den beschriebenen… |
+
+### `c50fa5aac65321c98175`
+
+**Befund:** Die massive Preissteigerung bei Energie von +12,7 % wird nicht als Ursache für die „Anspannung“ bei der Abrechnung angeführt, obwohl die Quelle dies explizit ausweist.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Im heutigen Text nicht mehr vorhanden: 12,7 %
+
+### `fbf03940d647d0866136`
+
+**Befund:** Der Artikel versäumt es, die aktuelle Inflationsrate von +2,6 % (Stand November 2026) zu nennen, um den beschriebenen finanziellen Druck statistisch zu untermauern.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Heute in Zeile 3: 2,6 % – **ohne** Kennzeichnung
 
 ## `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege`
 
@@ -2510,7 +2325,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden ec052a0155f98740a3b
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ee3a722844f4b84b84b8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 33e736ac6afe996b491a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 96b7b7768d402884810c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden a25bb6bbcb25ba8b0e22 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f94f8ba1e4342e67e45a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 991bda7b2298b751f4e6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ae71596724d7a243217b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -2521,7 +2335,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden ab16029999747466a63
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b057dee3603e09f494b5 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 91894b9b1535765acdca --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f7b9c93c6a9be1368b06 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9eb9a90899cc8ca66020 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b4bd085bc84a6131b644 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden baed76dc211bd15dd46f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d7c3cfb422310cf26ca6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -2608,12 +2421,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2eaf11bd229f7172dde
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3fd64026f55df4965cc9 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6b5921bdc76490587167 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a4ff01e649b789f19e6a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0d3a66e46cf1582223b3 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1b5e7d775f46dd8c289b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 58f03a64adaaf8125959 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 762d9fca4959597198f7 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden a7f5f01ef15a38839a0d --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden bcc2bdf06220d5097133 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 02441382ad867abc6391 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 42ccdfc1be1b43090a40 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a67440a0785b3016ff83 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -2621,22 +2428,12 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden c92de62eaad3f27928c
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 25d6b9a720f981e8e9df --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3693b612533c24dcd1ea --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c877eeff8842942c0071 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 089b89138417e63a3dcf --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0f2e858bcc88bc896619 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1158934e7a18c7b2099b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 13f8cc92fccd1df81bd0 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3716cfd3ab5aec6d774b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a1617bdcc28149802f6d --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden c65cde888121a4bf6bfb --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 26b1c694d76bcc7af50f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9593e535bce55f4283e6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5204dfa2373f7ace266c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7067eabb89a917ae67a4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden af2ccb4222eeb195222f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d6c7c3fa163d2d132d7f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden d9c8b522bf1dcaed0340 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden e2975509f3f130de0755 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden f1704e45e970a8f4b078 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a10511ed618384aa7b88 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a74029dd4e284794d697 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c45ea4bb1a6f2330679a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -2653,12 +2450,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 372bb51051e8bd7c5f7
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6aaff85e3a7591d0c5b2 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7e6087a4117a857a92c8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e28b4ad1f6d608d2ec77 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 34e4bb2acfa235699da5 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 42b9d842341d892d42d0 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5c63bac8285f4680dae4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 866d8b711dc2de369444 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9699ad0b7d870208a4bb --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden bd4c46a336f33a639f05 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e76768fdef3ef5afa026 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1eae5c7e2bbd95a3362c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8547ce3daa75aabb30d4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -2675,6 +2467,12 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden d7c301604b02d49e8d6
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3bfeb0118af92a780a47 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ed2161154dcee85da1ee --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f593fe21275bd9dcefef --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2733677ffe11162d739f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 91c0225e11ffb4e26277 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a27a72a51443f8c7f685 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ddb26601f48978f2e04f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c50fa5aac65321c98175 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden fbf03940d647d0866136 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 381dd90113dd1ee72f39 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4483a81dd1c292034cd0 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6f4b591e9cadb27adf49 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"

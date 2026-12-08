@@ -1,5 +1,12 @@
 {
  "befunde": {
+  "13f8cc92fccd1df81bd0": {
+   "fassung": "9cadba86a845cd5cd8b0c1443bbad5b04a72a98c288d228f424aa344f1791775",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
+   "versuche": 1,
+   "zuletzt": "2026-12-08"
+  },
   "15d4cb6e0ced7db9fe34": {
    "fassung": "14e28099c382b7ea69b57a5e8cf34d9c57dc6ef2ce377398bdaa410d6567e22e",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
@@ -35,6 +42,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-07"
   },
+  "5c63bac8285f4680dae4": {
+   "fassung": "a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
+   "versuche": 1,
+   "zuletzt": "2026-12-08"
+  },
   "cbc90c8599328f2fab9b": {
    "fassung": "54b5fa8da5e1284c3bd6ea5556e10214fe074dba13fd4a81f914fbe25aaac2d8",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
@@ -44,15 +58,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-07",
-  "artikel_geaendert": 4,
-  "erledigt": 45,
-  "geprueft": 427,
-  "korrigiert": 9,
+  "am": "2026-12-08",
+  "artikel_geaendert": 1,
+  "erledigt": 21,
+  "geprueft": 392,
+  "korrigiert": 2,
   "offen": 367,
-  "offen_nachher": 392,
-  "offen_vorher": 446,
-  "unklar": 6
+  "offen_nachher": 388,
+  "offen_vorher": 411,
+  "unklar": 2
  },
  "schema": 1
 }

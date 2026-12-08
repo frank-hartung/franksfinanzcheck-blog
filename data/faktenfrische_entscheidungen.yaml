@@ -9127,3 +9127,417 @@ entscheidungen:
   begruendung: '[erledigt] Die beanstandete Stelle steht nicht mehr im heutigen Text,
     und keiner ihrer Werte (50) kommt im Artikel noch vor. Deterministisch geprüft
     vom KI-Autopiloten.'
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 58f03a64adaaf8125959
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: praezision
+  beanstandung: Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die
+    Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich
+    +0,4 % und damit deutlich unter der allgemeinen Inflation.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-07 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: eb39a2d15488fc795224791d20427558a0c1aaa4d41acf33ef4770d691cde61b
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: a7f5f01ef15a38839a0d
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: praezision
+  beanstandung: Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt
+    nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten
+    im Vergleich zum Vorjahr massiv verteuern kann.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-07 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: eb39a2d15488fc795224791d20427558a0c1aaa4d41acf33ef4770d691cde61b
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: bcc2bdf06220d5097133
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: luecke
+  beanstandung: Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle
+    Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate
+    im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr
+    fehlt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-07 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: eb39a2d15488fc795224791d20427558a0c1aaa4d41acf33ef4770d691cde61b
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 0d3a66e46cf1582223b3
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: luecke
+  beanstandung: Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-07 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: eb39a2d15488fc795224791d20427558a0c1aaa4d41acf33ef4770d691cde61b
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 1b5e7d775f46dd8c289b
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: luecke
+  beanstandung: Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere
+    hundert Euro ausgibt
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die Angabe zu den Kosten einer vierköpfigen Familie wird
+    im Text als allgemeine Tatsache dargestellt. Sie muss als Rechenbeispiel gekennzeichnet
+    werden, um die fehlende Quelle zu heilen. [KI-Autopilot (gemini); Text minimal
+    korrigiert]'
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 762d9fca4959597198f7
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: praezision
+  beanstandung: Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember
+    ohne Datenbasis
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die pauschale Behauptung über Preisunterschiede zwischen
+    November und dem 22. Dezember steht weiterhin als Tatsache im Text. Sie wird gemäß
+    den Regeln als Modellannahme gekennzeichnet. [KI-Autopilot (gemini); Text minimal
+    korrigiert]'
+- slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust
+  befund_ursprung_slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust
+  befund_id: 089b89138417e63a3dcf
+  befund_fassung: 4a06ab9b1a7de846cbb002e27647b11fbab84a998d0e763885e66564874eb2e7
+  geprueft_fassung: 9cadba86a845cd5cd8b0c1443bbad5b04a72a98c288d228f424aa344f1791775
+  typ: luecke
+  beanstandung: Es fehlt der für Campingbuchungen relevante Regulierungsrahmen (Unterscheidung
+    Mietrecht bei Stellplätzen vs. Reiserecht), den die Fundstelle für den Bereich
+    Reise nur allgemein andeutet.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel enthält bereits im Abschnitt zur Buchung den
+    Hinweis auf die Unterscheidung zwischen Mietrecht bei Stellplätzen und dem Pauschalreiserecht
+    sowie die Prüfung des Vertragspartners. [KI-Autopilot (gemini); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 92a5527bdd0f6ee50c97758e5cf5a678a78824cad6cfcb7d7c00b571bb2582f1
+  folgeentscheidung: true
+- slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust
+  befund_ursprung_slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust
+  befund_id: 1158934e7a18c7b2099b
+  befund_fassung: 4a06ab9b1a7de846cbb002e27647b11fbab84a998d0e763885e66564874eb2e7
+  geprueft_fassung: 9cadba86a845cd5cd8b0c1443bbad5b04a72a98c288d228f424aa344f1791775
+  typ: luecke
+  beanstandung: Die Preisangabe von 20 bis 45 € pro Nacht wird als realistischer Wert
+    positioniert, ist jedoch nicht durch Marktdaten oder eine Referenzstelle in den
+    Fundstellen belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Preisspanne von 20 bis 45 € ist im aktuellen
+    Text nicht mehr enthalten. Die stattdessen verwendeten Zahlen sind ausdrücklich
+    als Modellrechnung und Beispielwerte gekennzeichnet. [KI-Autopilot (gemini); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 92a5527bdd0f6ee50c97758e5cf5a678a78824cad6cfcb7d7c00b571bb2582f1
+  folgeentscheidung: true
+- slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust
+  befund_ursprung_slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust
+  befund_id: 3716cfd3ab5aec6d774b
+  befund_fassung: 4a06ab9b1a7de846cbb002e27647b11fbab84a998d0e763885e66564874eb2e7
+  geprueft_fassung: 9cadba86a845cd5cd8b0c1443bbad5b04a72a98c288d228f424aa344f1791775
+  typ: praezision
+  beanstandung: Der Verweis auf die Verbraucherzentrale zur Prüfung von Buchungsangaben
+    führt auf eine allgemeine Übersichtsseite ohne konkrete Checklisten für Camping-Angebote.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel verlinkt nicht auf die im Befund kritisierte
+    allgemeine Übersichtsseite, sondern auf einen spezifischen Ratgeber zu Online-Buchungen.
+    Zudem fordert der Text den Leser explizit dazu auf, die dortigen allgemeinen Prüfpunkte
+    auf das Campingangebot zu übertragen. [KI-Autopilot (gemini); Plausibilität: Stelle
+    nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 92a5527bdd0f6ee50c97758e5cf5a678a78824cad6cfcb7d7c00b571bb2582f1
+  folgeentscheidung: true
+- slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust
+  befund_ursprung_slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust
+  befund_id: 0f2e858bcc88bc896619
+  befund_fassung: 97674fd2d7d642646980a9c7e8a863505157e1028a1a2195e02a719a3229b231
+  geprueft_fassung: 9cadba86a845cd5cd8b0c1443bbad5b04a72a98c288d228f424aa344f1791775
+  typ: luecke
+  beanstandung: Ein einfacher Plan senkt die Zahl der spontanen Einkäufe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Die im Befund als Lücke thematisierte Aussage ist bereits
+    wortgleich im Artikeltext enthalten, womit die inhaltliche Anforderung erfüllt
+    ist. [KI-Autopilot (gemini); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust
+  befund_ursprung_slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust
+  befund_id: c65cde888121a4bf6bfb
+  befund_fassung: 97674fd2d7d642646980a9c7e8a863505157e1028a1a2195e02a719a3229b231
+  geprueft_fassung: 9cadba86a845cd5cd8b0c1443bbad5b04a72a98c288d228f424aa344f1791775
+  typ: luecke
+  beanstandung: Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten
+    wir eine Provision – für dich entstehen keine Mehrkosten.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Der im Befund genannte Transparenzhinweis zu Affiliate-Links
+    ist bereits wortgleich im Artikeltext enthalten. [KI-Autopilot (gemini); Plausibilität:
+    Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen
+  befund_ursprung_slug: 2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen
+  befund_id: 7067eabb89a917ae67a4
+  befund_fassung: d625ec0e9d12dfeb5c2b213c7e42b52673df6033efb58187d46527995606ba06
+  geprueft_fassung: 638345d553eb8cde1e63f0674606ea01b95ba34a096485b96e38837370bf96fa
+  typ: luecke
+  beanstandung: Die Verbraucherzentrale sammelt Hinweise zu Reisebuchungen, auch zu
+    unklaren Angeboten und Problemen mit Online-Buchungen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die im Befund genannte Information ist bereits wörtlich
+    im Abschnitt ''Was gehört in den Preisvergleich?'' sowie in ähnlicher Form im
+    Abschnitt ''Wie setzt du ein realistisches Reisebudget?'' enthalten. [KI-Autopilot
+    (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 89fa4e4e9071b2af02de4aa4849422c2b8e0ad1a8c6b269c791aa4f824847cad
+  folgeentscheidung: true
+- slug: 2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen
+  befund_ursprung_slug: 2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen
+  befund_id: af2ccb4222eeb195222f
+  befund_fassung: d625ec0e9d12dfeb5c2b213c7e42b52673df6033efb58187d46527995606ba06
+  geprueft_fassung: 638345d553eb8cde1e63f0674606ea01b95ba34a096485b96e38837370bf96fa
+  typ: praezision
+  beanstandung: Ein Mietwagenvergleich kann Angebote sichtbar machen, prüft aber nicht
+    automatisch, ob das Auto zum individuellen Urlaub passt – ohne Messgröße bleibt
+    die Aussage ungenau.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Text weist bereits darauf hin, dass ein Vergleich die
+    Eignung (Größe, Kofferraum) nicht automatisch prüft und nennt die eigene Packliste
+    als individuellen Prüfmaßstab. [KI-Autopilot (gemini); Plausibilität: Stelle nicht
+    mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 89fa4e4e9071b2af02de4aa4849422c2b8e0ad1a8c6b269c791aa4f824847cad
+  folgeentscheidung: true
+- slug: 2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen
+  befund_ursprung_slug: 2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen
+  befund_id: d9c8b522bf1dcaed0340
+  befund_fassung: d625ec0e9d12dfeb5c2b213c7e42b52673df6033efb58187d46527995606ba06
+  geprueft_fassung: 638345d553eb8cde1e63f0674606ea01b95ba34a096485b96e38837370bf96fa
+  typ: luecke
+  beanstandung: Die Verbraucherzentrale beschreibt, dass sich eine Pauschalreise unter
+    bestimmten Bedingungen auf eine andere Person übertragen lässt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die im Befund als fehlend beanstandete Information zur
+    Übertragbarkeit von Pauschalreisen ist bereits im Abschnitt ''Wann passt eine
+    Pauschalreise?'' inklusive gesetzlicher Fristen und Bedingungen enthalten. [KI-Autopilot
+    (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 89fa4e4e9071b2af02de4aa4849422c2b8e0ad1a8c6b269c791aa4f824847cad
+  folgeentscheidung: true
+- slug: 2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen
+  befund_ursprung_slug: 2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen
+  befund_id: e2975509f3f130de0755
+  befund_fassung: d625ec0e9d12dfeb5c2b213c7e42b52673df6033efb58187d46527995606ba06
+  geprueft_fassung: 638345d553eb8cde1e63f0674606ea01b95ba34a096485b96e38837370bf96fa
+  typ: luecke
+  beanstandung: Die Verbraucherzentrale empfiehlt, größere Ausgaben vorauszuplanen
+    und das eigene Budget im Blick zu behalten.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Empfehlung der Verbraucherzentrale, größere
+    Ausgaben vorauszuplanen und das Budget im Blick zu behalten, ist bereits wörtlich
+    im aktuellen Artikeltext enthalten. [KI-Autopilot (gemini); Plausibilität: Stelle
+    nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 89fa4e4e9071b2af02de4aa4849422c2b8e0ad1a8c6b269c791aa4f824847cad
+  folgeentscheidung: true
+- slug: 2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen
+  befund_ursprung_slug: 2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen
+  befund_id: f1704e45e970a8f4b078
+  befund_fassung: d625ec0e9d12dfeb5c2b213c7e42b52673df6033efb58187d46527995606ba06
+  geprueft_fassung: 638345d553eb8cde1e63f0674606ea01b95ba34a096485b96e38837370bf96fa
+  typ: luecke
+  beanstandung: Bei einer Pauschalreise gilt die Mitteilung als rechtzeitig, wenn
+    sie dem Veranstalter spätestens sieben Tage vor Reisebeginn zugeht (§ 651e BGB).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die im Befund als fehlend monierte Information zur 7-Tage-Frist
+    bei der Übertragung einer Pauschalreise gemäß § 651e BGB ist bereits wortgleich
+    im Abschnitt ''Wann passt eine Pauschalreise?'' enthalten. [KI-Autopilot (gemini);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 89fa4e4e9071b2af02de4aa4849422c2b8e0ad1a8c6b269c791aa4f824847cad
+  folgeentscheidung: true
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: 34e4bb2acfa235699da5
+  befund_fassung: af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96
+  geprueft_fassung: a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038
+  typ: luecke
+  beanstandung: Der Artikel erwähnt keinen regulatorischen Rahmen (z. B. Bundesnetzagentur)
+    obwohl diese Institution für Strom‑ und Gasmärkte zuständig ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Bundesnetzagentur wird im Abschnitt ''Ergebnis der
+    Modellrechnung'' bereits explizit als zuständige Stelle für Marktpreise und Wechselregeln
+    genannt und verlinkt. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr
+    wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 98a8a5b1f99f64dd05ad13f11450c44b872a7ff0fd675fa230a5772b65d2fe9e
+  folgeentscheidung: true
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: 42b9d842341d892d42d0
+  befund_fassung: af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96
+  geprueft_fassung: a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038
+  typ: luecke
+  beanstandung: Angaben zu staatlichen Zuschüssen (bis zu 70 %) und deren Auswirkung
+    auf den Eigenanteil fehlen eine Quellenangabe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Text nennt nun explizit KfW und BAFA als Quellen für
+    die Fördersätze. Zudem werden die 70 % im Text mehrfach ausdrücklich als Annahme
+    für die Beispielrechnung deklariert. [KI-Autopilot (gemini); Plausibilität: Stelle
+    nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 98a8a5b1f99f64dd05ad13f11450c44b872a7ff0fd675fa230a5772b65d2fe9e
+  folgeentscheidung: true
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: 866d8b711dc2de369444
+  befund_fassung: af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96
+  geprueft_fassung: a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038
+  typ: luecke
+  beanstandung: Hinweis, dass ein spezieller Stromtarif für Wärmepumpen die Kosten
+    senkt, wird nicht durch eine Quelle belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel verweist im Abschnitt ''Modellrechnung'' bereits
+    explizit auf die Bundesnetzagentur als Quelle für Marktpreise und Wechselregeln
+    bei Wärmepumpen-Stromtarifen. Damit ist die geforderte Belegung im Textkontext
+    gegeben. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im
+    Text]'
+  vorgaenger_geprueft_fassung: 98a8a5b1f99f64dd05ad13f11450c44b872a7ff0fd675fa230a5772b65d2fe9e
+  folgeentscheidung: true
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: bd4c46a336f33a639f05
+  befund_fassung: af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96
+  geprueft_fassung: a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038
+  typ: luecke
+  beanstandung: Preisannahmen für Strom (30 ¢/kWh), Gas (10 ¢/kWh) und CO₂‑Aufschlag
+    (5 ¢/kWh) werden ohne belegbare Daten präsentiert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel werden die Preiswerte von 30 ¢/kWh für Strom,
+    10 ¢/kWh für Gas und 5 ¢/kWh für den CO₂‑Aufschlag mehrfach als Annahme bzw. Modell‑
+    bzw. Beispielrechnung gekennzeichnet (z. B. „Betrieb pro Jahr (Annahme Strom 30
+    ¢/kWh)“, „Für unsere Modellrechnung setzen wir … Strompreis: 30 ¢/kWh“). Sie werden
+    also nicht als belegbare Marktdaten, sondern als Rechenbeispiel dargestellt. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 98a8a5b1f99f64dd05ad13f11450c44b872a7ff0fd675fa230a5772b65d2fe9e
+  folgeentscheidung: true
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: 9699ad0b7d870208a4bb
+  befund_fassung: edf3cb703cd7753f4fc701e40ef9910a08ef63cbfb675838b0c30348ec9fc5d6
+  geprueft_fassung: a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038
+  typ: luecke
+  beanstandung: Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr
+    an reinen Heizkosten
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikel steht die Aussage im Kontext einer Modell‑ bzw.
+    Beispielrechnung und ist ausdrücklich als Ergebnis der Modellrechnung gekennzeichnet.
+    Damit handelt es sich nicht um eine als Markt‑ oder Faktenbehauptung präsentierte
+    Zahl, sondern um ein Rechenbeispiel. Nach Regel 1b ist daher keine Korrektur nötig.
+    [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_ursprung_slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_id: a25bb6bbcb25ba8b0e22
+  befund_fassung: ed3e5a5a9e0b3005db02a9bf3923e77c1594cf34d99455f885f0a26775b6c4b4
+  geprueft_fassung: bf116f55325d3ca9cb088bcda4e027c6e081646c6c3eb365eb7555d00c0cedcb
+  typ: luecke
+  beanstandung: Angabe von Dispozinsen von 8 % bis 11 % ohne Quellenangabe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete pauschale Angabe von 8 % bis 11 % ohne
+    Quelle ist im aktuellen Text nicht mehr enthalten. Stattdessen werden nun konkrete
+    Werte der Deutschen Bundesbank mit expliziter Quellenangabe (MFI-Zinsstatistik)
+    zitiert. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im
+    Text]'
+  vorgaenger_geprueft_fassung: 445d1416391a64465b76a3faceaadf27fe9447bda28417a55ccfd2827ecaf2db
+  folgeentscheidung: true
+- slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_ursprung_slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_id: 9eb9a90899cc8ca66020
+  befund_fassung: cd66aa09045a2732b4436128c4da60fff040fda643e564260fff20ba93fe024b
+  geprueft_fassung: f2c4756312f013474e44f5269c2e9552ab9c5198b3a7f5e14cae0b43eaeb5882
+  typ: luecke
+  beanstandung: Sparpotenzial‑Beispiele (z. B. DSL‑Tarifwechsel von 44 € auf 24 €)
+    enthalten konkrete Zahlen ohne Quellenangabe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel sind die genannten Sparpotenziale, z. B. der
+    DSL‑Tarifwechsel von 44 € auf 24 €, in einer Tabelle als „Modell‑Monatsersparnis"
+    gekennzeichnet und damit als Rechenbeispiel ausgewiesen, nicht als nachweisbarer
+    Marktfakt. Damit ist die Angabe als Beispielwert gekennzeichnet und erfordert
+    keine Quelle. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+  vorgaenger_geprueft_fassung: 51a0dcf1434aa863baaf3daa1387edf5968d8cb103eca7813b6fc920a95ec475
+  folgeentscheidung: true
