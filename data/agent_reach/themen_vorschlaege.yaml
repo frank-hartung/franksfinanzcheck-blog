@@ -9,6 +9,20 @@
 # ============================================================
 version: 1
 vorschlaege:
+- titel: Strom oder Gas jetzt wechseln? Wann es sich lohnt und wann nicht
+  url: https://www.youtube.com/watch?v=Pn5xd1bb22o
+  quelle: YouTube
+  erfasst: '2026-12-08T01:45:32'
+  brief: 2026-12-07-internet-recherche.json
+  status: offen
+  notiz: Automatisch erfasst aus 2026-12-07-internet-recherche.json – Quellenprüfung erforderlich.
+- titel: 'Top 10: Bestes Smartphone bis 400 Euro im Test – hier ist Preis-Leistung top'
+  url: https://www.heise.de/bestenlisten/testsieger/top-10-bestes-smartphone-bis-400-euro-im-test-hier-ist-preis-leistung-top/22wwybb?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+  quelle: heise online (Internet/Telekommunikation)
+  erfasst: '2026-12-08T01:45:32'
+  brief: 2026-12-07-internet-recherche.json
+  status: offen
+  notiz: Automatisch erfasst aus 2026-12-07-internet-recherche.json – Quellenprüfung erforderlich.
 - titel: Warum Unternehmen aus Tarifverträgen aussteigen
   url: https://www.tagesschau.de/wirtschaft/arbeitsmarkt/tarifbindung-ausstieg-100.html
   quelle: Tagesschau Wirtschaft (RSS)
@@ -506,4 +520,4 @@ vorschlaege:
   brief: 2026-09-28-internet-recherche.json
   status: offen
   notiz: Automatisch erfasst aus 2026-09-28-internet-recherche.json – Quellenprüfung erforderlich.
-zuletzt_ergaenzt: '2026-12-07T12:26:38'
+zuletzt_ergaenzt: '2026-12-08T01:45:32'

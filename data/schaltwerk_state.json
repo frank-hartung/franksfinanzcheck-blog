@@ -47,6 +47,7 @@
     "nacht-planung::planung:2026-12-06": "2026-12-06T03:41:46+01:00",
     "nacht-planung::planung:2026-12-07": "2026-12-07T12:26:38+01:00",
     "reach-signale-kuratieren::signal:https://www.heise.de/bestenlisten/testbericht/saugroboter-eufy-c30-edge-im-test-kleine-station-fairer-preis-grosse-leistung/34bhq0b?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag": "2026-11-09T21:39:50+01:00",
+    "reach-signale-kuratieren::signal:https://www.heise.de/bestenlisten/testsieger/top-10-bestes-smartphone-bis-400-euro-im-test-hier-ist-preis-leistung-top/22wwybb?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag": "2026-12-08T01:45:32+01:00",
     "reach-signale-kuratieren::signal:https://www.heise.de/news/Daenemark-will-Mobilfunknutzung-in-der-Schule-verbieten-11535292.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag": "2026-11-24T01:18:04+01:00",
     "reach-signale-kuratieren::signal:https://www.spiegel.de/wirtschaft/berlin-koalition-verhandelt-weiter-ueber-details-bei-oekostrom-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0#ref=rss": "2026-12-01T08:14:41+01:00",
     "reach-signale-kuratieren::signal:https://www.spiegel.de/wirtschaft/importpreise-steigen-so-stark-wie-seit-fast-vier-jahren-nicht-mehr-a-1b9661f3-c6d3-4597-880e-2553ade1f2ec#ref=rss": "2026-12-01T08:14:41+01:00",
@@ -61,6 +62,7 @@
     "reach-signale-kuratieren::signal:https://www.youtube.com/watch?v=2HuHTzSNDvE": "2026-10-26T18:38:08+01:00",
     "reach-signale-kuratieren::signal:https://www.youtube.com/watch?v=4r_1J0YeLY4": "2026-10-26T18:38:08+01:00",
     "reach-signale-kuratieren::signal:https://www.youtube.com/watch?v=AV6klzZwCeo": "2026-11-02T19:13:37+01:00",
+    "reach-signale-kuratieren::signal:https://www.youtube.com/watch?v=Pn5xd1bb22o": "2026-12-08T01:45:32+01:00",
     "reach-signale-kuratieren::signal:https://www.youtube.com/watch?v=TmCaACcZgN8": "2026-11-19T02:27:29+01:00",
     "reach-signale-kuratieren::signal:https://www.youtube.com/watch?v=U4K-J6fDdqw": "2026-11-19T02:27:29+01:00",
     "reach-signale-kuratieren::signal:https://www.youtube.com/watch?v=a6flroWreNk": "2026-11-02T19:13:37+01:00",
@@ -113,7 +115,7 @@
   "letzter_lauf": {
     "kanal-konfig-drift": "2026-11-06T17:55:19+01:00",
     "nacht-planung": "2026-12-07T12:26:38+01:00",
-    "reach-signale-kuratieren": "2026-12-01T08:14:41+01:00",
+    "reach-signale-kuratieren": "2026-12-08T01:45:32+01:00",
     "standby-erinnerung": "2026-11-19T19:38:11+01:00",
     "stiller-kanal": "2026-12-06T21:22:20+01:00",
     "verbraucher-nachrichten": "2026-12-07T12:26:38+01:00",
@@ -176,7 +178,6 @@
       "2026-11-06": 1
     },
     "nacht-planung": {
-      "2026-10-23": 1,
       "2026-10-24": 1,
       "2026-10-25": 1,
       "2026-10-26": 1,
@@ -230,7 +231,8 @@
       "2026-11-16": 1,
       "2026-11-19": 3,
       "2026-11-24": 1,
-      "2026-12-01": 4
+      "2026-12-01": 4,
+      "2026-12-08": 2
     },
     "standby-erinnerung": {
       "2026-11-19": 8
