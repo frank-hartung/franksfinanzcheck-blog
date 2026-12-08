@@ -1,0 +1,102 @@
+// Unabhängiger Taktgeber: nur die bestehenden Wachen nach längerer Funkstille
+// starten. Kein direkter Artikel-Dispatch, kein beliebiges Repo/URL-Input.
+const API = 'https://api.github.com/repos/frank-hartung/franksfinanzcheck-blog';
+const TARGETS = Object.freeze([
+  { file: 'slot-wache.yml', staleMs: 60 * 60_000, inputs: {} },
+  { file: 'bot-watchdog.yml', staleMs: 2 * 60 * 60_000, inputs: { takt: 'triage' } },
+]);
+const COOLDOWN_MS = 40 * 60_000;
+const TIMEOUT_MS = 3_000; // 6 HTTP calls max: below Durable Object 30s block limit.
+
+async function request(fetchFn, token, path, options = {}) {
+  const response = await fetchFn(API + path, {
+    ...options,
+    headers: {
+      'Accept': 'application/vnd.github+json',
+      'Authorization': `Bearer ${token}`,
+      'User-Agent': 'blog-automation-takt',
+      'X-GitHub-Api-Version': '2022-11-28',
+      ...(options.headers || {}),
+    },
+    signal: AbortSignal.timeout(TIMEOUT_MS),
+    redirect: 'error',
+  });
+  if (!response.ok) throw new Error(`GitHub HTTP ${response.status}`);
+  return response;
+}
+
+// Injectable I/O for deterministic tests. Last attempt is persisted BEFORE
+// POST: even a timeout after GitHub accepted a request cannot cause a retry
+// storm. An absent or failed reading never authorizes a dispatch.
+export async function tick({ storage, fetchFn, token, now = Date.now(), log = console }) {
+  if (typeof token !== 'string' || !token.trim()) throw new Error('GITHUB_TOKEN fehlt');
+  if (!Number.isFinite(now)) throw new Error('Uhrzeit ungültig');
+  const results = [];
+  for (const target of TARGETS) {
+    try {
+      const meta = await (await request(fetchFn, token, `/actions/workflows/${target.file}`)).json();
+      if (meta.state !== 'active') throw new Error('Workflow nicht aktiv');
+      const data = await (await request(fetchFn, token,
+        `/actions/workflows/${target.file}/runs?branch=main&per_page=50`)).json();
+      if (!Array.isArray(data.workflow_runs)) throw new Error('Laufbuch unlesbar');
+      const runs = data.workflow_runs;
+      for (const run of runs) {
+        if (!run || run.head_branch !== 'main' || !run.status ||
+            !Number.isFinite(Date.parse(run.created_at)) || Date.parse(run.created_at) > now + 60_000) {
+          throw new Error('Laufbuch enthält ungültige oder fremde Läufe');
+        }
+      }
+      // Queued/in_progress/waiting/pending und unbekannte Status bleiben
+      // absichtlich ein Hindernis: keine parallele Heilung auf Verdacht.
+      if (runs.some(run => run.status !== 'completed')) {
+        results.push({ workflow: target.file, state: 'laufend' });
+        continue;
+      }
+      const latest = Math.max(0, ...runs.map(run => Date.parse(run.created_at)));
+      if (latest && now - latest < target.staleMs) {
+        results.push({ workflow: target.file, state: 'frisch' });
+        continue;
+      }
+      const lastAttempt = await storage.get(target.file);
+      if (lastAttempt !== undefined && (!Number.isFinite(lastAttempt) || now - lastAttempt < COOLDOWN_MS)) {
+        results.push({ workflow: target.file, state: 'wartezeit' });
+        continue;
+      }
+      await storage.put(target.file, now);
+      await request(fetchFn, token, `/actions/workflows/${target.file}/dispatches`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ref: 'main', inputs: target.inputs }),
+      });
+      results.push({ workflow: target.file, state: 'dispatch-angenommen' });
+    } catch (error) {
+      // Keine Antworttexte von GitHub oder Token ausgeben.
+      const message = error instanceof Error && /^(GitHub HTTP \d+|Workflow nicht aktiv|Laufbuch unlesbar|Laufbuch enthält ungültige oder fremde Läufe)$/.test(error.message)
+        ? error.message : 'Transport- oder Speicherfehler';
+      results.push({ workflow: target.file, state: 'fehler', message });
+    }
+  }
+  log.log(JSON.stringify({ component: 'blog-automation-takt', results }));
+  if (results.some(result => result.state === 'fehler')) throw new Error('Taktgeber: mindestens ein Workflow nicht geprüft oder ausgelöst');
+  return results;
+}
+
+export class Takt {
+  constructor(state, env) { this.state = state; this.env = env; }
+  async fetch() {
+    // Ein einzelnes Objekt + Blockierung über die gesamte Messung und den
+    // Dispatch verhindern parallele Ticks; Cooldown überlebt Neustarts.
+    await this.state.blockConcurrencyWhile(() => tick({
+      storage: this.state.storage, fetchFn: fetch, token: this.env.GITHUB_TOKEN,
+    }));
+    return new Response(null, { status: 204 });
+  }
+}
+
+export default {
+  async scheduled(_event, env, ctx) {
+    const id = env.TAKT.idFromName('einziger-takt');
+    ctx.waitUntil(env.TAKT.get(id).fetch('https://takt.internal/tick').then(response => {
+      if (!response.ok) throw new Error(`Taktgeber intern HTTP ${response.status}`);
+    }));
+  },
+};

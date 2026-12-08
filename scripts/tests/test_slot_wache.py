@@ -33,6 +33,7 @@ import datetime as dt
 import subprocess
 import sys
 import unittest
+from unittest import mock
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -90,6 +91,10 @@ class SlotPlanTests(unittest.TestCase):
         self.assertEqual(sw.cron_zeiten_heute("*/20 * * * *", MONTAG), [])
         self.assertEqual(sw.cron_zeiten_heute("10 6 5 10 *", MONTAG), [])
         self.assertEqual(sw.cron_zeiten_heute("10-12 6 * * 1", MONTAG), [])
+        for cron in ("10 */2 * * 1", "10 6 * * 1-5", "10 6 * * 8",
+                     "10 24 * * 1", "10 6 * * 1,", "10 6 * * foo"):
+            with self.subTest(cron=cron):
+                self.assertEqual(sw.cron_zeiten_heute(cron, MONTAG), [])
         # DOW-Wandlung: cron zählt Sonntag=0, Python Montag=0.
         sonntag = sw.cron_zeiten_heute("10 6 * * 0", dt.date(2026, 10, 11))
         self.assertEqual([z.weekday() for z in sonntag], [6])
@@ -273,6 +278,64 @@ class VerdrahtungsTests(unittest.TestCase):
                         if s["datei"] == "content-engine-v2.yml"]
         self.assertIn(("17:40", "unbekannt"), engine_slots)
         self.assertNotIn(("17:40", "verpasst"), engine_slots)
+
+
+class MessungSicherheitTests(unittest.TestCase):
+    def test_unbekannte_quote_fuehrt_nie_zu_dispatch_oder_defizit(self):
+        jetzt = dt.datetime(2026, 10, 5, 22, 30, tzinfo=dt.timezone.utc)
+        with (mock.patch.object(sw, '_lese_quote', side_effect=RuntimeError('kaputt')),
+              mock.patch.object(sw, 'hole_nach') as dispatch,
+              mock.patch.object(sw, 'melde_defizit') as melden,
+              mock.patch.object(sw, 'lade_laeufe') as laden):
+            erg = sw.pruefen('org/repo', jetzt=jetzt, slots=slots_montag())
+        self.assertEqual((erg['rc'], erg['handlung']), (1, 'blind'))
+        self.assertEqual(erg['live_heute'], 'unbekannt')
+        self.assertIn('Quote unbekannt', erg['warnungen'][0])
+        dispatch.assert_not_called()
+        melden.assert_not_called()
+        laden.assert_not_called()
+        self.assertIn('unbekannt', sw.als_md(erg))
+
+    def test_blindes_laufbuch_ist_auch_vor_erstem_slot_rot(self):
+        jetzt = dt.datetime(2026, 10, 5, 5, 0, tzinfo=dt.timezone.utc)
+        def lader(_repo, _datei):
+            raise RuntimeError('API nicht erreichbar')
+        erg = sw.pruefen('org/repo', jetzt=jetzt, live_heute=1, minimum=2,
+                         slots=slots_montag(), lade_laeufe_fn=lader)
+        self.assertEqual(erg['rc'], 1)
+        self.assertEqual(erg['nachholen'], [])
+
+    def test_blindes_laufbuch_verhindert_voreilige_defizitmeldung(self):
+        jetzt = dt.datetime(2026, 10, 5, 22, 30, tzinfo=dt.timezone.utc)
+        def lader(_repo, datei):
+            if datei == 'content-engine-v2.yml':
+                raise RuntimeError('API nicht erreichbar')
+            return []
+        with (mock.patch.object(sw, 'hole_nach', return_value=(0, 'angenommen')) as dispatch,
+              mock.patch.object(sw, 'melde_defizit') as melden):
+            erg = sw.pruefen('org/repo', jetzt=jetzt, live_heute=0, minimum=2,
+                             slots=slots_montag(), lade_laeufe_fn=lader)
+        self.assertEqual(erg['rc'], 1)
+        dispatch.assert_called_once_with('org/repo', 'kadenz-endkontrolle.yml', 'main')
+        melden.assert_not_called()
+        self.assertIn('unvollständig', erg['defizit_meldung'])
+
+    def test_laufbuch_nur_main_und_ungueltige_antwort_nicht_als_leer_werten(self):
+        for antwort in ('nicht-json', '{}', '{"id":"1","status":"completed","created_at":"defekt"}'):
+            with self.subTest(antwort=antwort), mock.patch.object(sw, '_gh') as gh:
+                gh.return_value = subprocess.CompletedProcess([], 0, antwort, '')
+                with self.assertRaises(RuntimeError):
+                    sw.lade_laeufe('org/repo', 'content-engine-v2.yml')
+                self.assertIn('branch=main', gh.call_args.args[0][1])
+
+    def test_leeres_valide_laufbuch_und_guter_lauf(self):
+        import json
+        with mock.patch.object(sw, '_gh') as gh:
+            gh.return_value = subprocess.CompletedProcess([], 0, '', '')
+            self.assertEqual(sw.lade_laeufe('org/repo', 'content-engine-v2.yml'), [])
+            eintrag = lauf('1', '2026-10-05T06:12:00Z')
+            gh.return_value = subprocess.CompletedProcess([], 0, json.dumps(eintrag), '')
+            self.assertEqual(sw.lade_laeufe('org/repo', 'content-engine-v2.yml'), [eintrag])
 
 
 class WorkflowVertragTests(unittest.TestCase):

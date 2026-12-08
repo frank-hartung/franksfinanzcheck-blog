@@ -1,0 +1,30 @@
+name: Automation-Takt Vertragstests
+on:
+  pull_request:
+    paths:
+      - 'cloudflare/automation-takt/**'
+      - 'scripts/slot_wache.py'
+      - 'scripts/tests/test_slot_wache.py'
+      - '.github/workflows/automation-takt-tests.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'cloudflare/automation-takt/**'
+      - 'scripts/slot_wache.py'
+      - 'scripts/tests/test_slot_wache.py'
+      - '.github/workflows/automation-takt-tests.yml'
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  vertrag:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Externen Takt offline simulieren
+        run: node --test cloudflare/automation-takt/test/worker.test.mjs
+      - name: Slot-Wache und Selbsttest prüfen
+        run: |
+          python3 -m unittest scripts.tests.test_slot_wache
+          python3 scripts/slot_wache.py --selftest
