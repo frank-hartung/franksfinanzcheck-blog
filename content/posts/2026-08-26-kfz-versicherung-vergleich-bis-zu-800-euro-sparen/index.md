@@ -12,8 +12,8 @@ pillar: "versicherungen"
 author: Frank Hartung
 ai_generated: true
 cover:
-  image: images/covers/2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen.jpg
-  alt: Titelbild zum Vergleich von Kfz-Versicherungen
+  image: "images/covers/2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen.jpg"
+  alt: "Titelbild zum Vergleich von Kfz-Versicherungen"
   caption: Tipp von FranksFinanzcheck
   ki_pruefung:
     digital_source_type: algorithmicMedia
