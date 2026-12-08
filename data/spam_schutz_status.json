@@ -1,10 +1,8 @@
 {
-  "stand": "2026-12-07T17:29:42Z",
-  "urteil": "rot",
+  "stand": "2026-12-08T17:07:24Z",
+  "urteil": "gelb",
   "probleme": [
-    "KI-Anteil live: 100.0 % (Hinweis ab 50 %; beobachten, nicht allein blockierend)",
-    "Thin Content live: 2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
-    "KI-Artikel ohne Werbe-Offenlegung: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten, 2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang, 2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen"
+    "KI-Anteil live: 100.0 % (Hinweis ab 50 %; beobachten, nicht allein blockierend)"
   ],
   "kpis": {
     "live_artikel": 93,
@@ -15,11 +13,13 @@
     "auto_freigaben_letzte7_tage": 0,
     "near_dup_paare": 0,
     "near_dup_beispiele": [],
-    "thin_live": [
+    "thin_live": [],
+    "thin_live_mit_siegel": [
       "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen"
     ],
     "titel_duplikate": [],
-    "offenlegung_fehlt": [
+    "offenlegung_fehlt": [],
+    "werbefrei_ohne_hinweis": [
       "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
       "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
