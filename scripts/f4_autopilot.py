@@ -78,6 +78,37 @@ KENNZEICHNUNG = "; das ist ein Modellwert."
 FM_FELDER_EDITIERBAR = ("description:", "kurzantwort:", "pin_description:")
 MAX_KORREKTUR_ALT = 400
 MIN_KORREKTUR_ALT = 12
+
+# FOKUS-KERNE DER FOKUS-REGRESSION (#763): Ein NEUER Befund auf diesen zwei
+# Artikeln macht die Regression sofort rot – die alterste-zuerst-Reihenfolge
+# sortiert ihn jedoch hinter das gesamte Backlog (Messung 08.12.2026:
+# Reisekasse Position 56/101, 174 Findings Vorlauf, KI-Budget 30/lauf →
+# tagelang unerreichbar, während der Test durchgehend rot steht). Der
+# Autopilot entscheidet diese Gruppen deshalb IMMER zuerst. Die Gruppen
+# bleiben klein, weil sie sofort entschieden werden – das Restbudget geht
+# unverändert an das Backlog.
+FOKUS_KERNE = frozenset({
+    "heizperiode-vorbereiten-im-spaetsommer",                       # HEIZ (#763)
+    "strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",     # REISE (#763)
+})
+
+
+def kern_von(slug: str) -> str:
+    """Slug ohne Datumspräfix – die Kadenz datiert Entwürfe um."""
+    return re.sub(r"^\d{4}-\d{2}-\d{2}-", "", slug or "")
+
+
+def reihenfolge_gruppen(gruppen: dict, ist_live) -> list[str]:
+    """Entscheidungsreihenfolge der Artikelgruppen.
+
+    Fokus-Kerne (#763) zuerst, dann – sofern im Betriebsmodell aktiv –
+    live zuerst, dann älteste Gruppe zuerst, sonst slug.
+    """
+    return sorted(gruppen, key=lambda s: (
+        0 if kern_von(s) in FOKUS_KERNE else 1,
+        0 if ist_live(s) else 1,
+        -max((b.get("alter_tage") or 0) for b in gruppen[s]),
+        s))
 MAX_TEXT_FUER_KI = 14000
 
 
@@ -873,9 +904,9 @@ def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = 
     for b in offen:
         if (POSTS / b["slug"] / "index.md").is_file():
             gruppen.setdefault(b["slug"], []).append(b)
-    reihenfolge = sorted(gruppen, key=lambda s: (
-        0 if (einstellungen.get("live_zuerst", True) and ist_live(s)) else 1,
-        -max((b.get("alter_tage") or 0) for b in gruppen[s]), s))
+    live_zuerst = bool(einstellungen.get("live_zuerst", True))
+    reihenfolge = reihenfolge_gruppen(
+        gruppen, lambda s: ist_live(s) if live_zuerst else False)
     anbieter = [] if nur_deterministisch else ki_anbieter()
     schutz = schutz_slugs()
     register_ids = register_befund_ids()
@@ -1078,11 +1109,29 @@ def selftest() -> int:
         soll(lade.get("modus") in bm.MODI, "Betriebsmodell lesbar")
     except bm.BetriebsmodellFehler as exc:
         fehler.append(f"Betriebsmodell: {exc}")
+    # R7: Fokus-Kerne (#763) vor dem Backlog – sonst steht der Test rot,
+    # während das KI-Budget die neuen Befunde erst in Tagen erreicht.
+    gruppen_r7 = {
+        "2026-01-01-alter-backlogartikel": [{"alter_tage": 90}],
+        "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen":
+            [{"alter_tage": 0}],
+        "2026-10-14-heizperiode-vorbereiten-im-spaetsommer": [{"alter_tage": 0}],
+        "2026-06-01-zweiter-backlogartikel": [{"alter_tage": 40}],
+    }
+    folge_r7 = reihenfolge_gruppen(gruppen_r7, lambda s: True)
+    soll(folge_r7[:2] == [
+        "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
+        "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
+    ] and folge_r7[2:] == [
+        "2026-01-01-alter-backlogartikel",
+        "2026-06-01-zweiter-backlogartikel",
+    ], f"R7: Fokus-Kerne zuerst, dann älteste zuerst ({folge_r7})")
     if fehler:
         for f in fehler:
             print(f"✗ {f}")
         return 1
-    print("✅ F4-Autopilot-Selbsttest grün (Regeln 1–6, Korrektur-Schranken, Attrappen-Lauf).")
+    print("✅ F4-Autopilot-Selbsttest grün (Regeln 1–6, Korrektur-Schranken, "
+          "Attrappen-Lauf, Fokus-Reihenfolge).")
     return 0
 
 
