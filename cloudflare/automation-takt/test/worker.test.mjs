@@ -1,0 +1,84 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { tick, Takt } from '../worker.mjs';
+
+const NOW = Date.parse('2026-12-09T12:00:00Z');
+const silent = { log() {} };
+function storage() {
+  const values = new Map();
+  return { get: async key => values.get(key), put: async (key, value) => values.set(key, value), values };
+}
+function harness({ runs = [], meta = 'active', failGet = false, failPost = false } = {}) {
+  const calls = [];
+  const fetchFn = async (url, options) => {
+    calls.push({ url, options });
+    if (options.method === 'POST') return new Response(null, { status: failPost ? 503 : 204 });
+    if (failGet) return new Response(null, { status: 503 });
+    return Response.json(url.includes('/runs?') ? { workflow_runs: runs } : { state: meta });
+  };
+  return { calls, fetchFn };
+}
+async function run(h, store = storage(), now = NOW, token = 'test-secret') {
+  return tick({ storage: store, fetchFn: h.fetchFn, token, now, log: silent });
+}
+function entry(age, status = 'completed', branch = 'main') {
+  return { head_branch: branch, status, created_at: new Date(NOW - age).toISOString() };
+}
+
+test('frische und laufende Läufe unterdrücken Dispatch unabhängig vom Ergebnis', async () => {
+  for (const runs of [[entry(10_000)], [entry(5 * 3600_000, 'queued')], [entry(5 * 3600_000, 'in_progress')]]) {
+    const h = harness({ runs });
+    await run(h);
+    assert.equal(h.calls.filter(c => c.options.method === 'POST').length, 0);
+  }
+});
+test('nur feste Wachen auf main mit triage und persistentem Cooldown', async () => {
+  const h = harness({ runs: [entry(5 * 3600_000)] });
+  const store = storage();
+  assert.deepEqual((await run(h, store)).map(x => x.state), ['dispatch-angenommen', 'dispatch-angenommen']);
+  const posts = h.calls.filter(c => c.options.method === 'POST');
+  assert.equal(posts.length, 2);
+  assert.deepEqual(JSON.parse(posts[0].options.body), { ref: 'main', inputs: {} });
+  assert.deepEqual(JSON.parse(posts[1].options.body), { ref: 'main', inputs: { takt: 'triage' } });
+  await run(h, store, NOW + 20 * 60_000);
+  assert.equal(h.calls.filter(c => c.options.method === 'POST').length, 2);
+});
+test('jede Wache hat ihre eigene Altersgrenze', async () => {
+  const h = harness({ runs: [entry(90 * 60_000)] });
+  const result = await run(h);
+  assert.deepEqual(result.map(x => x.state), ['dispatch-angenommen', 'frisch']);
+  assert.equal(h.calls.filter(c => c.options.method === 'POST').length, 1);
+});
+test('fehlgeschlagener oder zeitlich unklarer POST wird nicht sofort wiederholt', async () => {
+  const h = harness({ failPost: true });
+  const store = storage();
+  await assert.rejects(run(h, store));
+  assert.equal(h.calls.filter(c => c.options.method === 'POST').length, 2);
+  assert.deepEqual((await run(h, store, NOW + 20 * 60_000)).map(x => x.state), ['wartezeit', 'wartezeit']);
+  assert.equal(h.calls.filter(c => c.options.method === 'POST').length, 2);
+});
+test('kein blindes Dispatch bei unlesbarem Laufbuch, falschem Branch oder deaktiviertem Workflow', async () => {
+  for (const opts of [ { failGet: true }, { meta: 'disabled_manually' }, { runs: [entry(1000, 'completed', 'arena/test')] },
+    { runs: [{ head_branch: 'main', status: 'completed', created_at: 'invalid' }] } ]) {
+    const h = harness(opts);
+    await assert.rejects(run(h));
+    assert.equal(h.calls.filter(c => c.options.method === 'POST').length, 0);
+  }
+});
+test('Token fehlt: fail closed; Fehlerprotokoll gibt keinen Token aus', async () => {
+  const h = harness();
+  await assert.rejects(run(h, storage(), NOW, ''));
+  assert.equal(h.calls.length, 0);
+  const logs = [];
+  const store = storage();
+  await assert.rejects(tick({ storage: store, token: 'sensitive-token', now: NOW,
+    fetchFn: async () => { throw new Error('sensitive-token'); }, log: { log: v => logs.push(v) } }));
+  assert.ok(!JSON.stringify(logs).includes('sensitive-token'));
+});
+test('Durable Object serialisiert Messung und Dispatch', async () => {
+  let called = false;
+  const state = { storage: storage(), blockConcurrencyWhile: async fn => { called = true; return fn(); } };
+  const object = new Takt(state, { GITHUB_TOKEN: '' });
+  await assert.rejects(object.fetch());
+  assert.equal(called, true);
+});
