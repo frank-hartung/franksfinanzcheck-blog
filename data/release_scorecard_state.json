@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T17:25:14Z",
+  "generated_at": "2026-12-08T19:43:08Z",
   "modus": "kandidaten",
-  "commit": "e86a69e4633ddb7d72edaea243e69c9ff952abac",
+  "commit": "3743087321398dba83f4021213f4faf646ec8db3",
   "kapazitaet": {
     "stichtag": "2026-12-08",
     "basis": "2026-12-08",
@@ -675,7 +675,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": {
