@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: c9970cd02c102c674cefa9f5426fa2b97bff042af0221c0b6b099ecb7fa8b6a1
+    sha256: 52e71f02b7631e0824440c7975d697668ed376c7e2ec949f7df36099c8569ff4
     geprueft_am: 2026-12-08
 faktenfrische_aliases:
   - "2026-11-24-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage"

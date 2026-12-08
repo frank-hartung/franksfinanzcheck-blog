@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 7c20dacf4404df077ec185fb697282dc3a5af7cd807c0df979f612dc5bdf8dd3
+    sha256: 9dc0f06fb85e213d44c1cc88a8ca1ccc20800761bcecf3a8fed3a093cbd69a2e
     geprueft_am: 2026-12-08
 faktenfrische_aliases:
   - "2026-11-26-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus"
