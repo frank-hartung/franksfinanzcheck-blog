@@ -2,19 +2,19 @@
   "target": 6,
   "ready": 0,
   "pool_size": 12,
-  "generated_at": "2026-12-08T11:54:41Z",
+  "generated_at": "2026-12-08T12:26:51Z",
   "candidates": [
     {
-      "slug": "2026-12-07-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
+      "slug": "2026-12-08-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
       "ready": false,
-      "sha256": "f62f8519a390c68de5ebea06f1a5e9322791449b5a577aaa05b863cca0f3fd95",
+      "sha256": "9d659da463e08f0f2648080bdfbb378e2946df531bf263551841f3bccdc61d7d",
       "flesch": 69.8,
-      "measured_at": "2026-12-08T03:31:17Z",
+      "measured_at": "2026-12-08T12:24:05Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
-        "🛑 2026-12-07-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
+        "🛑 2026-12-08-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
-        "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
+        "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
       ],
       "score": 0.966,
       "parts": {
@@ -28,16 +28,16 @@
       }
     },
     {
-      "slug": "2026-12-07-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
+      "slug": "2026-12-08-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
       "ready": false,
-      "sha256": "6c4d02da9582800fa6b29f0896940c668be0e9c750f5cc9b3634359c4bcc7da7",
+      "sha256": "7c9a57919118a29518f8f2fb538245aca07ca34a8f19f40ce0ec48e905b3fd90",
       "flesch": 63.8,
-      "measured_at": "2026-12-08T03:31:43Z",
+      "measured_at": "2026-12-08T12:24:35Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
-        "🛑 2026-12-07-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
+        "🛑 2026-12-08-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
-        "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
+        "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
       ],
       "score": 0.972,
       "parts": {
@@ -51,16 +51,16 @@
       }
     },
     {
-      "slug": "2026-12-07-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
+      "slug": "2026-12-08-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
       "ready": false,
-      "sha256": "2d278adbe1b4b9d6d07e680adefc112744b9fb1a6ba81e3e29ea22e53df2ae9a",
+      "sha256": "1e41dba835c004967bbcdc2aec195efb4034f64d5ebf4e1e0fd895535d053469",
       "flesch": 63.1,
-      "measured_at": "2026-12-08T03:32:10Z",
+      "measured_at": "2026-12-08T12:25:05Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
-        "🛑 2026-12-07-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
+        "🛑 2026-12-08-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
-        "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
+        "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
       ],
       "score": 0.968,
       "parts": {
@@ -74,16 +74,16 @@
       }
     },
     {
-      "slug": "2026-12-07-heizperiode-beginn-2026-warum-der-gas-check-im-oktober",
+      "slug": "2026-12-08-heizperiode-beginn-2026-warum-der-gas-check-im-oktober",
       "ready": false,
-      "sha256": "95ddfcee9dc9566017784d0b5d4ec7af9f9eb56eee8d0c9d20e5fde7755323e4",
+      "sha256": "1003472f5466283710ca94a216d29694e8b8a0a95e10e57d48ad2ce8b66d469c",
       "flesch": 62.4,
-      "measured_at": "2026-12-08T03:32:36Z",
+      "measured_at": "2026-12-08T12:25:34Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
-        "🛑 2026-12-07-heizperiode-beginn-2026-warum-der-gas-check-im-oktober: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
+        "🛑 2026-12-08-heizperiode-beginn-2026-warum-der-gas-check-im-oktober: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
-        "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
+        "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
       ],
       "score": 0.984,
       "parts": {
@@ -97,11 +97,11 @@
       }
     },
     {
-      "slug": "2026-12-07-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+      "slug": "2026-12-08-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "ready": false,
-      "sha256": "ad4ef6ba9ab3c3c0a8a78e67e01c04e6d42d2cedcaf70bd4ce80c109e6182981",
+      "sha256": "4b3fe45ea21c2fad09774f85c54536eb2ae19a3d0de18c484b542094052fac95",
       "flesch": 60.8,
-      "measured_at": "2026-12-08T03:32:38Z",
+      "measured_at": "2026-12-08T12:25:36Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine.",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine."
@@ -118,14 +118,14 @@
       }
     },
     {
-      "slug": "2026-12-07-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "slug": "2026-12-08-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "ready": false,
-      "sha256": "0435ec003cc981a0cf1bfdcd6be6d891331ea9031a7e5fdbfb83918f0e5fcc20",
+      "sha256": "a531de8732601ce65300b00d4c6f778f7b8cfe1eab52f215f17ec9b28828a874",
       "flesch": 60.2,
-      "measured_at": "2026-12-08T03:33:08Z",
+      "measured_at": "2026-12-08T12:26:10Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
-        "🛑 2026-12-07-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
+        "🛑 2026-12-08-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
         "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
@@ -142,11 +142,11 @@
       }
     },
     {
-      "slug": "2026-12-07-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
+      "slug": "2026-12-08-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
       "ready": false,
-      "sha256": "637d7e330a27f9a09d09a258ff811cfca8efdcb1b4f8280ea5e5e1492f186075",
+      "sha256": "e857470377956fea652cc82b329cf8de95fc69db75ca49dc7bafb3cde0f22495",
       "flesch": 60.5,
-      "measured_at": "2026-12-08T03:33:09Z",
+      "measured_at": "2026-12-08T12:26:12Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1211 Wörter / 8997 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1211 Wörter / 8997 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -163,14 +163,14 @@
       }
     },
     {
-      "slug": "2026-12-07-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
+      "slug": "2026-12-08-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
       "ready": false,
-      "sha256": "c85d98733ba88368fe9115bb3845d3d95f70ac0226ec56cdcae34679165b1eee",
+      "sha256": "f72d80dd03833945bcad0887ae902826fac2514fdb93d7f39d40105b88241673",
       "flesch": 66.5,
-      "measured_at": "2026-12-08T03:33:37Z",
+      "measured_at": "2026-12-08T12:26:43Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
-        "🛑 2026-12-07-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
+        "🛑 2026-12-08-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
         "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
@@ -187,11 +187,11 @@
       }
     },
     {
-      "slug": "2026-12-07-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "slug": "2026-12-08-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "ready": false,
-      "sha256": "fbda7144bfe69fb22d92f8116ac836427f2bac36e860486bf7117f465aa3d7ff",
+      "sha256": "68955f7f1551d6b5f1746c3c47a31b8379a86ce1ed7925a8182d894db1c36230",
       "flesch": 61.0,
-      "measured_at": "2026-12-08T03:33:40Z",
+      "measured_at": "2026-12-08T12:26:46Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
       "details": [
         "RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
@@ -209,11 +209,11 @@
       }
     },
     {
-      "slug": "2026-12-07-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
+      "slug": "2026-12-08-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
       "ready": false,
-      "sha256": "fe508100dc6f29ad4fc4b281294d399d0f26775107734f1704a2fbd50e6cc472",
+      "sha256": "d8fd025c61cdebb6c4b1569608dafe979ffffe9560a52ceb4bc234d0025831ef",
       "flesch": 68.4,
-      "measured_at": "2026-12-08T11:54:41Z",
+      "measured_at": "2026-12-08T12:26:48Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 4 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wer nur alle 3 Monate seinen Zähler scannt, verliert den Bezug zum Alltag.",
       "details": [
         "RS5: 4 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wer nur alle 3 Monate seinen Zähler scannt, verliert den Bezug zum Alltag."
@@ -230,14 +230,14 @@
       }
     },
     {
-      "slug": "2026-12-07-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
+      "slug": "2026-12-08-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
       "ready": false,
-      "sha256": "590b59c983958f2a3c40cb898552d3b4fb89df76bd6ce80af57b75d8b181f278",
-      "flesch": 64.8,
-      "measured_at": "2026-12-07T22:34:48Z",
-      "reason": "Reserve-Qualitäts-Gate: Umfang: 935 Wörter / 6266 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+      "sha256": "c0269d844ad2e6e3eaf1feb2607dbb76737973b1df428247d220866cbc12997c",
+      "flesch": 64.9,
+      "measured_at": "2026-12-08T12:26:49Z",
+      "reason": "Reserve-Qualitäts-Gate: Umfang: 935 Wörter / 6261 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
-        "Umfang: 935 Wörter / 6266 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+        "Umfang: 935 Wörter / 6261 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
         "FAQ: nur 3 Fragen (Premium verlangt 4)"
       ],
       "score": 0.925,
@@ -252,11 +252,11 @@
       }
     },
     {
-      "slug": "2026-12-07-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+      "slug": "2026-12-08-wlan-verbessern-verstaerker-oder-mesh-was-passt",
       "ready": false,
-      "sha256": "7bb9d65ab79b0defd387b4fe5b4ab366b243f10f2fb1e2ddf6addfc9b885887f",
+      "sha256": "37ffe7041ccb41a51d68be10637d0b56e4cf478cc9307d7912cb2e258887a824",
       "flesch": 63.5,
-      "measured_at": "2026-12-07T22:34:49Z",
+      "measured_at": "2026-12-08T12:26:51Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Für ein Haus bis 150 m² reichen meist zwei Knoten.",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Für ein Haus bis 150 m² reichen meist zwei Knoten.",
@@ -275,15 +275,22 @@
     }
   ],
   "measurement": {
-    "kind": "partial",
-    "run_id": "48054094908",
+    "kind": "full",
+    "run_id": "48054467952",
     "run_attempt": "1"
   },
-  "recert": {
-    "at": "2026-12-08T11:54:41Z",
-    "renewed": [
-      "2026-12-07-stromspar-apps-so-findest-du-stromfresser-im-haushalt"
-    ],
-    "tool": "scripts/reserve_recert.py"
-  }
+  "geschont": [
+    {
+      "slug": "2026-12-08-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+      "klasse": "heilbar",
+      "hits": 2,
+      "heiler": [
+        "redaktions_standard.py",
+        "check_titles.py",
+        "lesbarkeit_heiler.py",
+        "profi_polish.py"
+      ],
+      "warum": "Vorab-Befunde des Reserve-Qualitäts-Gates (RS1–RS8, Titel R1–R5, Flesch) heilen redaktions_standard.py, check_titles.py und lesbarkeit_heiler.py in der Reserve-Kette (#710)."
+    }
+  ]
 }
