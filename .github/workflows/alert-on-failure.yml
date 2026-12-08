@@ -126,6 +126,7 @@ on:
       - "Content-Reserve (täglicher Vorrat)"
       - "Publication Delivery (öffentlicher Nachweis)"
       - "Publication reliability regression tests"  # PREM-AUDIT 08.09.: CI-Regression war blind
+      - "Automation-Takt Vertragstests"  # Produktions-Tests des externen Wiederanlaufs
       - "Content-Engine v2"          # Herzstück (ersetzt daily-content, entfernt 2026-08-10)
       - "KI-Redaktion"           # PREM-AUDIT 08.09.: Redaktions-Stilautomatik war blind
       - "Pinterest-AI"           # Pins würden still ausfallen
