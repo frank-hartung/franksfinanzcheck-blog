@@ -76,6 +76,11 @@ on:
         description: "KI-Autopilot: höchstens so viele KI-Prüfungen offener Fachbefunde (leer = data/betriebsmodell.yaml)"
         required: false
         default: ""
+      diagnose:
+        description: "Nur Live-Transportdiagnose (keine Artikel/Queue/Entscheidungen schreiben)"
+        type: boolean
+        default: false
+        required: false
 
 permissions:
   contents: write
@@ -86,7 +91,31 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  diagnose:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.diagnose }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r requirements-ci.txt
+      - name: Leser und konfigurierte Modellanbieter prüfen (ohne Schreiben)
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          set -o pipefail
+          python3 scripts/faktenfrische_live_diagnose.py | tee -a "$GITHUB_STEP_SUMMARY"
+
   recherche:
+    if: ${{ github.event_name != 'workflow_dispatch' || !inputs.diagnose }}
     runs-on: ubuntu-24.04
     # 91 s für 3 Seiten (Lauf 2026-10-27) ≈ 30 s/Seite – das harte
     # Budget-Limit 16 braucht also ~8 min. 25 min waren die Reserve für
