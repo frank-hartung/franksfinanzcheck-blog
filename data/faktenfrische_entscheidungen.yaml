@@ -10422,3 +10422,21 @@ entscheidungen:
     und Beschwerdestellen der Bundesnetzagentur noch ein entsprechender Hinweis zu
     Kündigungsfristen genannt. Die beanstandete Aussage ist daher nicht im Text enthalten.
     [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen
+  befund_ursprung_slug: 2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen
+  befund_id: a27a72a51443f8c7f685
+  befund_fassung: 1885e85df6a4af519b5c1720c3175a6edcbfb61b0e1dc7c322bc94f20e6a7f57
+  geprueft_fassung: 7113c4c203b693370addacb6ac0c7cf8e2c1560beb881fa185861e413afdaeba
+  typ: luecke
+  beanstandung: Bei der Kalkulation von Autoreisen sind Spritpreise ein Unsicherheitsfaktor;
+    die VZ kritisiert aktuell überhöhte Gewinnmargen der Raffinerien, was die Kostenprognose
+    erschwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-08'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikeltext erscheint die beanstandete Aussage über
+    Spritpreise und Raffinerie‑Gewinnmargen nicht; die einzige zitierte Passage ist
+    ein Hinweis zum Vergleich von Mietwagenangeboten, der nichts mit dem beanstandeten
+    Inhalt zu tun hat. Daher liegt kein falscher Fakt vor. [KI-Autopilot (groq); Plausibilität:
+    Stelle ohne Zahl und keine Präzisionsrüge]'

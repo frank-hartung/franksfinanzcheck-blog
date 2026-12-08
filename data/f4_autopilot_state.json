@@ -77,6 +77,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-08"
   },
+  "91c0225e11ffb4e26277": {
+   "fassung": "7113c4c203b693370addacb6ac0c7cf8e2c1560beb881fa185861e413afdaeba",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
+   "versuche": 1,
+   "zuletzt": "2026-12-08"
+  },
   "a7f69a854430d62a4a3e": {
    "fassung": "cd30798013874d28ecc6b173a809d0a4a767e30071e65bba04facd0ad571bd24",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
@@ -102,13 +109,13 @@
  "letzter_lauf": {
   "am": "2026-12-08",
   "artikel_geaendert": 0,
-  "erledigt": 2,
-  "geprueft": 324,
+  "erledigt": 1,
+  "geprueft": 322,
   "korrigiert": 0,
-  "offen": 322,
-  "offen_nachher": 341,
-  "offen_vorher": 343,
-  "unklar": 0
+  "offen": 320,
+  "offen_nachher": 340,
+  "offen_vorher": 341,
+  "unklar": 1
  },
  "schema": 1
 }
