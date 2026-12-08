@@ -937,7 +937,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3089c1619ee4735513b
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden bbe384d44dcda4d6e7ee --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen` · **LIVE** · Risikoklasse standard · 4 Befund(e)
+### `2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen` · **LIVE** (blockiert) · Risikoklasse standard · 4 Befund(e)
 
 Datei: `content/posts/2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen/index.md`
 
@@ -955,7 +955,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden a27a72a51443f8c7f68
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ddb26601f48978f2e04f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht` · **LIVE** · Risikoklasse standard · 2 Befund(e)
+### `2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht` · **LIVE** (blockiert) · Risikoklasse standard · 2 Befund(e)
 
 Datei: `content/posts/2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht/index.md`
 
