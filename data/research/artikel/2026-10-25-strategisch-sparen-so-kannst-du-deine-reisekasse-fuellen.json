@@ -1,7 +1,7 @@
 {
   "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
   "titel": "Strategisch sparen: So kannst du deine Reisekasse füllen",
-  "erzeugt": "2026-11-11 12:07 UTC",
+  "erzeugt": "2026-12-08 10:40 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -9,7 +9,7 @@
     "grund": "frisch geprüft vor 27 Tagen (Intervall 30 Tage)",
     "alter_tage": 27,
     "intervall": 30,
-    "frist": "2026-11-14",
+    "frist": "2026-12-11",
     "restlaufzeit": 3
   },
   "geo": {
@@ -39,29 +39,88 @@
       "herausgeber": "Verbraucherzentrale",
       "rang": 2,
       "zitierbar": false
+    },
+    {
+      "titel": "Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel",
+      "datum": "Mon, 30 Nov 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband fordert die Bundesregierung auf, einen Margendeckel für Sprit und Heizöl einzuführen. Statt die Preise an der Tankstelle zu deckeln, sollten überhöhte Gewinnmargen von Raffinerien begrenzt werden. Verbraucher:innen würden dadurch wirksamer entlastet als durch den geplanten Spritpreisdeckel. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Bahnpreise: Werbung günstig, Realität teurer?",
+      "url": "https://www.vzbv.de/pressemitteilungen/bahnpreise-werbung-guenstig-realitaet-teurer",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Eine Langzeituntersuchung des Verbraucherzentrale Bundesverbands (vzbv) zeigt, dass verschiedenste Einflussfaktoren die Ticketpreise im Fernverkehr bestimmen können. Dabei zeigt sich, dass die Preisgestaltung für Verbraucher:innen mitunter intransparent und schwer nachvollziehbar sein kann.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten",
+      "url": "https://www.vzbv.de/urteile/unfaire-klauseln-den-reisebedingungen-fuer-aida-kreuzfahrten",
+      "datum": "Mon, 07 Sep 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Rostock hat nach einer Verbraucherzentrale-Klage drei Klauseln des Kreuzfahrtveranstalter AIDA Cruises für unwirksam erklärt. Unter anderem darf der Veranstalter Mehrkosten infolge einer Quarantäne nicht auf die Passagiere abwälzen.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Flugpreis-Werbung darf keine Rabatte für kostenpflichtiges Bonusprogramm enthalten",
+      "url": "https://www.vzbv.de/urteile/flugpreis-werbung-darf-keine-rabatte-fuer-kostenpflichtiges-bonusprogramm-enthalten",
+      "datum": "Wed, 17 Jun 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Landgericht Berlin hat der spanischen Fluggesellschaft Volotea S.L. verboten, im Internet mit Flugpreisen zu werben, die nur für Mitglieder ihres kostenpflichtigen Kundenbindungsprogramms gelten.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
     }
   ],
   "befunde": [
     {
-      "typ": "luecke",
-      "text": "Das Sparversprechen von '500 € mehr' in der PIN-Beschreibung nutzt im Text Referenzwerte (120 € Strom, 80 € Kfz), für die in der Quelle keine Marktdaten oder Durchschnittswerte als Beleg vorliegen.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+      "typ": "praezision",
+      "text": "Die Preisgestaltung bei Bahntickets im Fernverkehr ist laut VZ-Untersuchung oft intransparent; ein einfacher Preisvergleich für die Reisekasse ist daher methodisch erschwert.",
+      "stelle": "Hole Angebote ein und zähle alles zusammen: Gepäck, Transfer, Parken, Gebühren, Puffer.",
+      "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Der Ratgeber nennt keinen Regulierungsrahmen für Reisebuchungen (z. B. Fluggastrechte oder Stornierungsregeln), obwohl die Quelle diese als zentrale Informationsbereiche ausweist.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+      "text": "Bei Flugpreisen ist Vorsicht geboten: Rabatte, die an kostenpflichtige Bonusprogramme gebunden sind, wurden gerichtlich als unzulässig in der Werbung eingestuft (LG Berlin gegen Volotea).",
+      "stelle": "Ein Endpreis schlägt jeden Bonus",
+      "beleg": ""
     },
     {
       "typ": "praezision",
-      "text": "Die Einschätzung zur Datensicherheit von Cashback-Apps bleibt ohne Nennung konkreter rechtlicher Grundlagen (DSGVO) unpräzise, während die Quelle explizit auf rechtliche Verbraucherthemen fokussiert.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+      "text": "Bei Kreuzfahrten dürfen Veranstalter Mehrkosten infolge einer Quarantäne nicht auf Passagiere abwälzen (OLG Rostock gegen AIDA); dies schützt das kalkulierte Reisebudget.",
+      "stelle": "Reguliert ist dabei nur, was der Anbieter schuldet, nicht was du sparst: Bei Pauschalreisen gilt das Pauschalreiserecht mit Storno- und Insolvenzregeln (§§ 651a ff. BGB).",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Bei der Kalkulation von Autoreisen sind Spritpreise ein Unsicherheitsfaktor; die VZ kritisiert aktuell überhöhte Gewinnmargen der Raffinerien, was die Kostenprognose erschwert.",
+      "stelle": "Brauchst du wirklich eines, vergleiche Angebote für dasselbe Datum und dieselbe Leistung.",
+      "beleg": ""
     }
   ],
-  "fehler": [
-    "Verbraucherzentrale – Reise: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "66ed7c316cbe7b939230e8e79bda1f6fc9dcd44ef556c3aacf4f5c9dde9e92f7",
-  "text_sha256": "9d3e7348ac4c2ca094790fba67036b4b9ed1f63ef5457597af0b1d4c8aa51b75",
+  "fehler": [],
+  "fassung_sha256": "1885e85df6a4af519b5c1720c3175a6edcbfb61b0e1dc7c322bc94f20e6a7f57",
+  "text_sha256": "7113c4c203b693370addacb6ac0c7cf8e2c1560beb881fa185861e413afdaeba",
   "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

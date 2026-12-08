@@ -47,7 +47,7 @@ quellen:
     url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein/fluggastrechte-auf-einen-blick-wann-habe-ich-welchen-anspruch-10366"
     herausgeber: "Verbraucherzentrale"
     recherchiert_am: 2026-11-13
-faktencheck: 2026-11-11
+faktencheck: 2026-12-08
 lastmod: 2026-11-13
 kurzantwort: "Rechne die Sparrate so: Reisekosten minus bereits Erspartem, geteilt durch die Monate bis zur Zahlung. Cashback ist ein Extra, keine Grundlage. Modellrechnungen nennen ihre Annahmen."
 faktenfrische_aliases:

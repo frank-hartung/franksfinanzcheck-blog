@@ -87,11 +87,11 @@ Darum geht es hier konkret: Weihnachten [Budget planen](../../posts/2026-09-11-5
 
 Das Fest trifft deine Kasse gleich doppelt. Der Dezember ist ohnehin ein teurer Monat. Und die Kosten kommen alle auf einmal.
 
-Eine Familie mit vier Köpfen zahlt für Geschenke, Essen, Baum und Fahrt schnell mehrere hundert Euro. Ohne Plan hängt diese Summe am Gehalt vom Dezember. Oder sie landet auf der Kreditkarte.
+Eine Familie mit vier Köpfen zahlt für Geschenke, Essen, Baum und Fahrt in diesem Rechenbeispiel mehrere hundert Euro. Ohne Plan hängt diese Summe am Gehalt vom Dezember. Oder sie landet auf der Kreditkarte.
 
 Mit zehn Wochen Vorlauf sieht das anders aus; das ist ein Modellwert. Aus einem dicken Betrag werden kleine Raten, die kaum wehtun. Nebenbei gewinnst du Zeit zum Vergleichen.
 
-Wer im November kauft, zahlt den normalen Preis. Wer am 22. Dezember durch die Läden hetzt, zahlt den Preis der Eile.
+Wer im November kauft, zahlt den normalen Preis. Wer am 22. Dezember durch die Läden hetzt, zahlt den Preis der Eile; das ist eine Modellannahme.
 
 **Faustregel:** Plane dein Festbudget stets mit dem Geld, das du bereits verdient hast – niemals mit dem Weihnachtsgeld, das vielleicht noch kommt.
 
