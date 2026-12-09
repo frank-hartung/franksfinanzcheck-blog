@@ -1862,6 +1862,19 @@ history:
     #Frugalismus #Geldsparen #Tagesgeld #Zinsen'
   ref: '117746146098164722'
   ai: false
+- posted_at: '2026-12-09T20:05:42.099533+01:00'
+  channel: mastodon
+  slug: 2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer
+  title: 'Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck'
+  angle: zahl
+  url: https://mastodon.social/@FranksFinanzcheck/117757912526701610
+  ok: true
+  text: '💡 Spare Heizkosten, indem du vor dem Frost einen Probelauf machst. Starte
+    den Probelauf, prüfe Thermostate und kontrolliere den Anlagendruck nach Sollwert.
+    https://franksfinanzcheck.de/posts/2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+    #Gaspreis #Preisgarantie #Gasrechnung #Heizkosten'
+  ref: '117757912526701610'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -1887,4 +1900,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-08T20:37:01.735775+01:00'
+updated_at: '2026-12-09T20:05:48.353486+01:00'
