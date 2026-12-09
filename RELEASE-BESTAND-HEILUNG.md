@@ -1,6 +1,6 @@
 # Release-Bestand – Selbstheilung
 
-**Stand:** 2026-12-08T16:36:59Z · **Status:** zurueckgerollt
+**Stand:** 2026-12-09T18:52:54Z · **Status:** zurueckgerollt
 
 Die Scorecard misst; dieser Lauf heilt nur die sichere, deterministische Teilmenge.
 Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird vollständig zurückgerollt.
@@ -18,9 +18,7 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
-- `2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
-- `2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-26-handytarif-vergleichen-2026-guenstige-tarife` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
@@ -31,9 +29,7 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
-- `2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
-- `2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
@@ -55,7 +51,6 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
-- `2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
