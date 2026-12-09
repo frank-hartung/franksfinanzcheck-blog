@@ -8,7 +8,7 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**132 offene Live-Befunde auf 49 Artikeln.** Für **26** gibt es frühere Entscheidungen zu diesem Befund;
+**135 offene Live-Befunde auf 49 Artikeln.** Für **29** gibt es frühere Entscheidungen zu diesem Befund;
 die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **106** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
@@ -601,12 +601,25 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen`
 
-- Offene Live-Befunde: **2**
+- Offene Live-Befunde: **5**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
+| `16b3b8584ff802803aa9` | luecke | 2026-12-09 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Angaben zum Fremdwährungsentgelt von „fast zwei Prozent“ bei Zahlungen in fremder Währung fehlen jede belegbare Refer… |
 | `7ff042b6fe804cdf101b` | praezision | 2026-12-08 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Formulierungen wie „einige Anbieter ohne Auslandsgebühr gehören zu den besten Karten für Reisen“ sind pauschal und oh… |
 | `bec83c4b814183fa1086` | luecke | 2026-12-08 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Aussage, dass die kostenlose Sperr‑Notrufnummer 116 für alle Karten in Deutschland gilt, wird nicht durch eine Qu… |
+| `f9aff86b6eba71b153a6` | luecke | 2026-12-09 · 3. Entscheidung | 12 % in Zeile 147 ohne Kennzeichnung · 20 % in Zeile 9 ohne Kennzeichnung | Die Angabe, dass Sollzinsen bei Teilzahlung zwischen 12 % und 20 % liegen, ist nicht mit einer Quelle belegt. |
+| `fed9215b770ea4879eda` | luecke | 2026-12-09 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Behauptung, dass eine gute Kreditkarte im Jahr nichts kostet (keine Jahres‑ und keine Fremdwährungsgebühr), wird… |
+
+### `16b3b8584ff802803aa9`
+
+**Befund:** Angaben zum Fremdwährungsentgelt von „fast zwei Prozent“ bei Zahlungen in fremder Währung fehlen jede belegbare Referenz.
+
+**Frühere Entscheidung (2026-12-09):** KI-Autopilot
+
+> [erledigt] Die Angabe von zwei Prozent wird im Text ausdrücklich als Teil eines Modellfalls eingeleitet und nicht als allgemeingültiger Marktfakt dargestellt. Zudem wurde die beanstandete Formulierung 'fast zwei Prozent' entfernt. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ### `7ff042b6fe804cdf101b`
 
@@ -625,6 +638,27 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Frühere Entscheidung (2026-12-08):** KI-Autopilot
 
 > [erledigt] Der Befund schlägt lediglich eine ergänzende Quellenangabe vor. Da die Information zur Sperr-Notrufnummer 116 116 sachlich korrekt ist und durch das Fehlen einer expliziten Quelle nicht irreführend wird, ist gemäß Regel 1c keine Korrektur erforderlich. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `f9aff86b6eba71b153a6`
+
+**Befund:** Die Angabe, dass Sollzinsen bei Teilzahlung zwischen 12 % und 20 % liegen, ist nicht mit einer Quelle belegt.
+
+**Frühere Entscheidung (2026-12-09):** KI-Autopilot
+
+> [erledigt] Die beanstandeten Zahlenwerte (12 % bis 20 %) für Sollzinsen sind im aktuellen Artikeltext nicht mehr enthalten. Es wird lediglich allgemein auf hohe Zinsen bei Teilzahlung hingewiesen. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]
+
+- Heute in Zeile 147: 12 % – **ohne** Kennzeichnung
+- Heute in Zeile 9: 20 % – **ohne** Kennzeichnung
+
+### `fed9215b770ea4879eda`
+
+**Befund:** Die Behauptung, dass eine gute Kreditkarte im Jahr nichts kostet (keine Jahres‑ und keine Fremdwährungsgebühr), wird ohne jegliche Quelle angegeben.
+
+**Frühere Entscheidung (2026-12-09):** KI-Autopilot
+
+> [korrigiert] Die Aussage, dass eine gute Kreditkarte keine Gebühren verursacht, wird an mehreren Stellen als Tatsache ohne Beleg angeführt. Durch die Kennzeichnung als Modell- oder Beispielwert wird die strikte Beweislast gemäß den Regeln abgemildert. [KI-Autopilot (gemini); Text minimal korrigiert]
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
@@ -1769,8 +1803,11 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8230373c2c33722d66d
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden efee7b0cefffa501cc57 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden dc1e5d50a58f50e0ade1 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden def8ad23c34566c795fe --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 16b3b8584ff802803aa9 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7ff042b6fe804cdf101b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden bec83c4b814183fa1086 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f9aff86b6eba71b153a6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden fed9215b770ea4879eda --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 20c08cb650ef6e24af64 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6aafb23c0c6dbb06ce3b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 24f05ddc03ffdd50118f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"

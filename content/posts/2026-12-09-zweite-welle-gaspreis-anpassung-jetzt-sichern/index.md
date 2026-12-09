@@ -19,6 +19,8 @@ redaktionelle_pruefung:
 
 Im Herbst steigt die Abschlagsrechnung für Gas plötzlich an – das passiert vielen Haushalten, wenn die zweite Welle der Gaspreis‑Anpassung wirksam wird. Du fragst dich, ob du jetzt noch etwas tun kannst, bevor die Heizkosten weiter steigen? Dieser Ratgeber zeigt dir, wie du den Gastarif prüfst, versteckte Kosten erkennst und mit gezielten Schritten deine Heizkosten senkst.
 
+**Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+
 ## Warum die zweite Welle der Gaspreis‑Anpassung deine Haushaltsrechnung beeinflusst  
 
 Die zweite Anpassungsrunde folgt meist auf steigende Beschaffungskosten der Versorger. Das wirkt sich vor allem auf drei Kostenbestandteile aus:  
