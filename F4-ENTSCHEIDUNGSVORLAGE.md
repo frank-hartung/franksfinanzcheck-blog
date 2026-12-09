@@ -8,7 +8,7 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**146 offene Live-Befunde auf 51 Artikeln.** Für **40** gibt es frühere Entscheidungen zu diesem Befund;
+**159 offene Live-Befunde auf 53 Artikeln.** Für **53** gibt es frühere Entscheidungen zu diesem Befund;
 die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **106** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
@@ -126,11 +126,12 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 
 ## `2026-08-10-dsl-wechselbonus-sichern`
 
-- Offene Live-Befunde: **1**
+- Offene Live-Befunde: **2**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `1b7c9b9cac0290f71242` | luecke | **neu** | 10 € in Zeile 22 ohne Kennzeichnung · 25 € in Zeile 22 ohne Kennzeichnung | Aktuelle Wechselangebote ermöglichen oft Einsparungen von ca. 10 € bis 25 € pro Monat im Vergleich zu veralteten Best… |
+| `ee260c27a6bfdd60fa04` | luecke | 2026-12-08 · 1. Entscheidung | 200 € in Zeile 48 gekennzeichnet · 300 € in Zeile 48 gekennzeichnet | Ein Tarif mit ca. 200 € bis 300 € Bonus wirkt auf den ersten Blick unschlagbar; das ist ein Modellwert. |
 
 ### `1b7c9b9cac0290f71242`
 
@@ -140,6 +141,17 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 
 - Heute in Zeile 22: 10 € – **ohne** Kennzeichnung
 - Heute in Zeile 22: 25 € – **ohne** Kennzeichnung
+
+### `ee260c27a6bfdd60fa04`
+
+**Befund:** Ein Tarif mit ca. 200 € bis 300 € Bonus wirkt auf den ersten Blick unschlagbar; das ist ein Modellwert.
+
+**Frühere Entscheidung (2026-12-08):** KI-Autopilot
+
+> [erledigt] Der beanstandete Satz ist im Artikeltext noch vorhanden, jedoch eindeutig mit dem Hinweis „das ist ein Modellwert“ gekennzeichnet. Damit wird die Angabe als Beispielwert und nicht als Markt‑ oder Tatsachenwert dargestellt, sodass sie nicht irreführend ist. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]
+
+- Heute in Zeile 48: 200 € – gekennzeichnet („modellwert“)
+- Heute in Zeile 48: 300 € – gekennzeichnet („modellwert“)
 
 ## `2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas`
 
@@ -234,6 +246,79 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Befund:** Die Empfehlung, nur Automaten von Banken und nicht von Aufstellern in Touristenzonen zu nutzen, ist unspezifisch und nicht durch Daten belegt.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+## `2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026`
+
+- Offene Live-Befunde: **6**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `30caa57be394afb62947` | luecke | 2026-12-07 · 7. Entscheidung | nicht mehr im Text: 11,93 Cent | Für den angeführten BDEW-Durchschnittspreis von 11,93 Cent/kWh fehlt in den Recherche-Fundstellen ein entsprechender… |
+| `32a3ea879f2cf126b3a7` | luecke | 2026-12-07 · 7. Entscheidung | kein Wert genannt (Aussage/Präzision) | Der Artikel lässt den in der Quelle explizit genannten Regulierungsrahmen der 'Unternehmenspflichten' unerwähnt, der… |
+| `58c4402b0ff3bc45d5cc` | luecke | 2026-12-07 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die genannten Sonderkündigungsrechte bei einseitiger Preiserhöhung werden in den bereitgestellten Quellen nicht behan… |
+| `5a33a73fefff74aa0a57` | luecke | 2026-12-07 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Keine Quelle aus den bereitgestellten URLs bestätigt die Pflicht zur ein‑monatigen Vorabinformation bei Preisänderung… |
+| `c583efe1ce02df3ca2d7` | luecke | 2026-12-07 · 7. Entscheidung | nicht mehr im Text: 360 € | Die im Artikel genannte Ersparnis-Berechnung der Bundesnetzagentur für Januar 2026 (360 €) wird durch die allgemeine… |
+| `d6ae25dfbe5a1b2f622d` | luecke | 2026-12-07 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Keine der angegebenen Quellen erklärt die Funktionsweise von Pakettarifen und die mögliche Verfall‑Risiken bei Unterv… |
+
+### `30caa57be394afb62947`
+
+**Befund:** Für den angeführten BDEW-Durchschnittspreis von 11,93 Cent/kWh fehlt in den Recherche-Fundstellen ein entsprechender Beleg.
+
+**Frühere Entscheidung (2026-12-07):** KI-Autopilot
+
+> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-05 (Frank Hartung) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
+
+- Im heutigen Text nicht mehr vorhanden: 11,93 Cent
+
+### `32a3ea879f2cf126b3a7`
+
+**Befund:** Der Artikel lässt den in der Quelle explizit genannten Regulierungsrahmen der 'Unternehmenspflichten' unerwähnt, der für den Schutz der Verbraucher beim Anbieterwechsel zentral ist.
+
+**Frühere Entscheidung (2026-12-07):** KI-Autopilot
+
+> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-05 (Frank Hartung) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `58c4402b0ff3bc45d5cc`
+
+**Befund:** Die genannten Sonderkündigungsrechte bei einseitiger Preiserhöhung werden in den bereitgestellten Quellen nicht behandelt.
+
+**Frühere Entscheidung (2026-12-07):** KI-Autopilot
+
+> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-05 (Frank Hartung) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `5a33a73fefff74aa0a57`
+
+**Befund:** Keine Quelle aus den bereitgestellten URLs bestätigt die Pflicht zur ein‑monatigen Vorabinformation bei Preisänderungen für Haushaltskunden.
+
+**Frühere Entscheidung (2026-12-07):** KI-Autopilot
+
+> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-05 (Frank Hartung) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `c583efe1ce02df3ca2d7`
+
+**Befund:** Die im Artikel genannte Ersparnis-Berechnung der Bundesnetzagentur für Januar 2026 (360 €) wird durch die allgemeine Übersichtsseite der Behörde nicht gestützt.
+
+**Frühere Entscheidung (2026-12-07):** KI-Autopilot
+
+> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-05 (Frank Hartung) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
+
+- Im heutigen Text nicht mehr vorhanden: 360 €
+
+### `d6ae25dfbe5a1b2f622d`
+
+**Befund:** Keine der angegebenen Quellen erklärt die Funktionsweise von Pakettarifen und die mögliche Verfall‑Risiken bei Unterverbrauch.
+
+**Frühere Entscheidung (2026-12-07):** KI-Autopilot
+
+> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-05 (Frank Hartung) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
@@ -392,6 +477,69 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+## `2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier`
+
+- Offene Live-Befunde: **5**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `4afb8daed73677ee6224` | luecke | 2026-12-08 · 4. Entscheidung | nicht mehr im Text: 58 % | Angabe, dass 58 % der Nutzer ihr Haushaltsbuch digital führen, beruft sich angeblich auf Statista 2025, jedoch wird k… |
+| `9eb9a90899cc8ca66020` | luecke | 2026-12-09 · 4. Entscheidung | 44 € in Zeile 119 ohne Kennzeichnung · 24 € in Zeile 14 ohne Kennzeichnung | Sparpotenzial‑Beispiele (z. B. DSL‑Tarifwechsel von 44 € auf 24 €) enthalten konkrete Zahlen ohne Quellenangabe. |
+| `b4bd085bc84a6131b644` | luecke | 2026-12-08 · 3. Entscheidung | 60 % in Zeile 122 ohne Kennzeichnung | Behauptung, dass 60 % der Haushalte in Deutschland ihr Geld nicht nachverfolgen, wird mit einer Auswertung der Stiftu… |
+| `baed76dc211bd15dd46f` | praezision | 2026-12-08 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Versprechen, dass ein Haushaltsbuch „schnell“ zeigt, welche Posten sich lohnen, ist nicht quantifiziert und fehlt an… |
+| `d7c3cfb422310cf26ca6` | praezision | 2026-12-09 · 3. Entscheidung | 2.500 € in Zeile 100 gekennzeichnet | Die Aussage, dass die 50‑30‑20‑Regel für ein Nettoeinkommen von 2.500 € realistisch sei, wird ohne Hinweis auf region… |
+
+### `4afb8daed73677ee6224`
+
+**Befund:** Angabe, dass 58 % der Nutzer ihr Haushaltsbuch digital führen, beruft sich angeblich auf Statista 2025, jedoch wird keine Quelle genannt.
+
+**Frühere Entscheidung (2026-12-08):** KI-Autopilot
+
+> [erledigt] Keiner der im Befund genannten Werte (58) steht im heutigen Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.
+
+- Im heutigen Text nicht mehr vorhanden: 58 %
+
+### `9eb9a90899cc8ca66020`
+
+**Befund:** Sparpotenzial‑Beispiele (z. B. DSL‑Tarifwechsel von 44 € auf 24 €) enthalten konkrete Zahlen ohne Quellenangabe.
+
+**Frühere Entscheidung (2026-12-09):** KI-Autopilot
+
+> [erledigt] Die beanstandeten Zahlen in der Tabelle sind durch die Spaltenüberschrift „Modell-Monatsersparnis“ sowie den Hinweis „Summe der Annahmen“ in der Summenzeile ausdrücklich als Modellwerte und Annahmen gekennzeichnet. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]
+
+- Heute in Zeile 119: 44 € – **ohne** Kennzeichnung
+- Heute in Zeile 14: 24 € – **ohne** Kennzeichnung
+
+### `b4bd085bc84a6131b644`
+
+**Befund:** Behauptung, dass 60 % der Haushalte in Deutschland ihr Geld nicht nachverfolgen, wird mit einer Auswertung der Stiftung Warentest angegeben, jedoch fehlt ein entsprechender Nachweis.
+
+**Frühere Entscheidung (2026-12-08):** KI-Autopilot
+
+> [erledigt] Die beanstandete Aussage über die 60 % der Haushalte und der Verweis auf die Stiftung Warentest sind im aktuellen Text nicht mehr enthalten. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]
+
+- Heute in Zeile 122: 60 % – **ohne** Kennzeichnung
+
+### `baed76dc211bd15dd46f`
+
+**Befund:** Versprechen, dass ein Haushaltsbuch „schnell“ zeigt, welche Posten sich lohnen, ist nicht quantifiziert und fehlt an konkreten Evidenzangaben.
+
+**Frühere Entscheidung (2026-12-08):** KI-Autopilot
+
+> [korrigiert] Im Artikel steht der Satz "Wer alle Ausgaben für einige Wochen erfasst, sieht schnell, welche Posten sich lohnen." Diese Formulierung suggeriert ein garantiertes, schnelles Ergebnis, ohne quantitative Angabe oder Evidenz. Daher muss die Aussage als Beispiel gekennzeichnet oder abgeschwächt werden, um die fehlende Präzision zu korrigieren. [KI-Autopilot (groq); Text minimal korrigiert]
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `d7c3cfb422310cf26ca6`
+
+**Befund:** Die Aussage, dass die 50‑30‑20‑Regel für ein Nettoeinkommen von 2.500 € realistisch sei, wird ohne Hinweis auf regionale Unterschiede oder empirische Daten präsentiert.
+
+**Frühere Entscheidung (2026-12-09):** KI-Autopilot
+
+> [erledigt] Die Berechnung mit 2.500 € Nettoeinkommen ist im Text explizit als Beispielwert gekennzeichnet. Zudem weist der FAQ-Bereich ausdrücklich darauf hin, dass die Fixkostenanteile je nach Wohnort und Miete variieren können. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]
+
+- Heute in Zeile 100: 2.500 € – gekennzeichnet („beispielwert“)
 
 ## `2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub`
 
@@ -1650,11 +1798,12 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege`
 
-- Offene Live-Befunde: **3**
+- Offene Live-Befunde: **4**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `381dd90113dd1ee72f39` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Das Versprechen, 'alle Gebühren' auf Portalen zu sehen, ist ohne Messgröße unpräzise, da Portale systembedingt nur ei… |
+| `4483a81dd1c292034cd0` | praezision | 2026-12-08 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ ohne messbare Daten oder konkrete Preisbeis… |
 | `6f4b591e9cadb27adf49` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Bei der Erwähnung von Stornierungen durch Airlines fehlt der Hinweis auf den rechtlichen Rahmen (z. B. EU-Fluggastrec… |
 | `cf60024b74a5e86b50c0` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Die statistische Aussage zur Preisgünstigkeit von Dienstag und Mittwoch ist eine Marktprognose ohne Beleg in der gena… |
 
@@ -1663,6 +1812,16 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Befund:** Das Versprechen, 'alle Gebühren' auf Portalen zu sehen, ist ohne Messgröße unpräzise, da Portale systembedingt nur eine Marktauswahl zeigen.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `4483a81dd1c292034cd0`
+
+**Befund:** Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ ohne messbare Daten oder konkrete Preisbeispiele.
+
+**Frühere Entscheidung (2026-12-08):** KI-Autopilot
+
+> [korrigiert] Im Artikel steht der Satz "Zu große Taschen am Gate kosten häufig eine sehr hohe Strafgebühr." Dieser Superlativ wird ohne konkrete Zahlen oder Beispiele genannt und kann irreführend sein. Daher muss die Formulierung abgeschwächt oder als Beispiel gekennzeichnet werden. [KI-Autopilot (groq); Text minimal korrigiert]
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
@@ -1901,6 +2060,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1b7c9b9cac0290f71242 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ee260c27a6bfdd60fa04 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 124ff2c3cd3917c274aa --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4b611238687bb34809ab --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7bdec96c0329769bebe6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -1909,6 +2069,12 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden a56734aa032e0ed9e0c
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 77520584b5afd8ebd7f7 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a3be3d50280d4fe0a1d8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d6cc7bae16dead3e610b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 30caa57be394afb62947 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 32a3ea879f2cf126b3a7 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 58c4402b0ff3bc45d5cc --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5a33a73fefff74aa0a57 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c583efe1ce02df3ca2d7 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d6ae25dfbe5a1b2f622d --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 15d4cb6e0ced7db9fe34 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d1c2882100e34a8e3f00 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 29eea3c457afaba3d7bd --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -1922,6 +2088,11 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 991bda7b2298b751f4e
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ae71596724d7a243217b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 91894b9b1535765acdca --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f7b9c93c6a9be1368b06 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4afb8daed73677ee6224 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9eb9a90899cc8ca66020 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b4bd085bc84a6131b644 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden baed76dc211bd15dd46f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d7c3cfb422310cf26ca6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d5fb8c9586bba14c7d5c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden dc6c6317742d5982ffa4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8f979be0c97c3b1b430f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -2025,6 +2196,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden f593fe21275bd9dcefe
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c50fa5aac65321c98175 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden fbf03940d647d0866136 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 381dd90113dd1ee72f39 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4483a81dd1c292034cd0 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6f4b591e9cadb27adf49 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cf60024b74a5e86b50c0 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 294a7c7c900cfc2ad45e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
