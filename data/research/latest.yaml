@@ -1,5 +1,5 @@
-generated_at: '2026-12-08T14:53:56Z'
-day: '2026-12-08'
+generated_at: '2026-12-09T17:21:06Z'
+day: '2026-12-09'
 mode: deterministic
 teams:
   trending:
@@ -251,63 +251,60 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: Die besten Apps für das Sparen von Geld
+  - topic: 'Fixkosten-Check: In 30 Minuten dein größtes Sparpotenzial finden'
     pillar: frugalismus
     signal: niche_hook
-    source: topics:Die besten Apps für das Sparen von Geld
+    source: 'topics:Fixkosten-Check: In 30 Minuten dein größtes Sparpotenzial finden'
     score: 0.55
     keywords:
-    - Apps
-    - sparen
-    - Geld
-  - topic: 'Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
-    pillar: frugalismus
-    signal: niche_hook
-    source: 'topics:Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
-    score: 0.55
-    keywords:
-    - Fitnessstudio kündigen
-    - Mitgliedschaft beenden
-    - Vertragsstrafe vermeiden
-  - topic: 'Haushaltsbuch-Apps im Vergleich: Die beste kostenlose Lösung'
-    pillar: frugalismus
-    signal: niche_hook
-    source: 'topics:Haushaltsbuch-Apps im Vergleich: Die beste kostenlose Lösung'
-    score: 0.55
-    keywords:
-    - Haushaltsbuch App
-    - Ausgaben tracken
-    - Budgetplanung App
-  - topic: 'Restschuldversicherung beim Ratenkredit: Wann sie sinnvoll ist und wie
-      du sie widerrufst'
-    pillar: konto-karten
-    signal: niche_hook
-    source: 'topics:Restschuldversicherung beim Ratenkredit: Wann sie sinnvoll ist
-      und wie du sie widerrufst'
-    score: 0.55
-    keywords:
-    - Restschuldversicherung widerrufen
-    - Ratenkredit Absicherung sinnvoll
-    - Kredit Umschuldung Kosten
-    - Versteckte Kreditgebühren
-  - topic: Schnellstes Internet für Zuhause finden
-    pillar: internet-dsl
-    signal: niche_hook
-    source: topics:Schnellstes Internet für Zuhause finden
-    score: 0.55
-    keywords:
-    - Schnelles Internet
-    - Zuhause
-    - Internetanbieter
-  - topic: Strompreis-Anpassung im Sommer ausnutzen
+    - Fixkosten senken
+    - Sparpotenzial finden
+    - Haushaltsbudget prüfen
+  - topic: 'Mehrwegflaschen: So rechnet sich die Rückgabe'
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Strompreis-Anpassung im Sommer ausnutzen
+    source: 'topics:Mehrwegflaschen: So rechnet sich die Rückgabe'
     score: 0.55
     keywords:
-    - Strompreis
-    - Energiekosten
-    - Stromsparen
+    - Mehrwegflaschen Pfand
+    - Pfand zurückholen
+    - Getränke sparen
+  - topic: Preiswerter DSL-Anschluss für Zuhause
+    pillar: internet-dsl
+    signal: niche_hook
+    source: topics:Preiswerter DSL-Anschluss für Zuhause
+    score: 0.55
+    keywords:
+    - DSL
+    - Anschluss
+    - Preiswert
+  - topic: 'Risikolebensversicherung für Familien: Die richtige Summe finden'
+    pillar: versicherungen
+    signal: niche_hook
+    source: 'topics:Risikolebensversicherung für Familien: Die richtige Summe finden'
+    score: 0.55
+    keywords:
+    - Risikolebensversicherung
+    - Versicherungssumme berechnen
+    - Familie absichern
+  - topic: 'Störung beim Internetanbieter: Diese Rechte hast du'
+    pillar: internet-dsl
+    signal: niche_hook
+    source: 'topics:Störung beim Internetanbieter: Diese Rechte hast du'
+    score: 0.55
+    keywords:
+    - Internetstörung Rechte
+    - Minderung Internetausfall
+    - Anbieter Entschädigung
+  - topic: 'WLAN-Repeater oder Powerline: Was durch Wände wirklich kommt'
+    pillar: internet-dsl
+    signal: niche_hook
+    source: 'topics:WLAN-Repeater oder Powerline: Was durch Wände wirklich kommt'
+    score: 0.55
+    keywords:
+    - WLAN Repeater
+    - Powerline Vergleich
+    - WLAN verstärken
 live_web:
   enabled: false
   findings: []
