@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T22:06:08Z",
+  "generated_at": "2026-12-09T06:06:49Z",
   "modus": "kandidaten",
-  "commit": "1b58cb2f2c74eb5aa501bf49b680c5a477005bd8",
+  "commit": "61ecb572ebe38362b0d5780e01ecb09e30ce0bcb",
   "kapazitaet": {
-    "stichtag": "2026-12-08",
-    "basis": "2026-12-08",
+    "stichtag": "2026-12-09",
+    "basis": "2026-12-09",
     "projiziert": false,
     "artikel": 166,
     "faellig": 7,
@@ -14,7 +14,7 @@
     "naechste_frist": {
       "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
       "frist": "2026-12-12",
-      "restlaufzeit": 4
+      "restlaufzeit": 3
     },
     "budget": 11,
     "laeufe_je_tag": 1.0,
@@ -36,7 +36,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-07",
+      "bis": "2027-04-08",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -50,7 +50,7 @@
     "empfohlenes_budget": 11,
     "empfehlung_erreicht": true,
     "hartes_limit": 23,
-    "spitze_geprueft": 53
+    "spitze_geprueft": 52
   },
   "ursachen": [
     {
@@ -190,9 +190,9 @@
     "ueberholt": 240,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 39,
+    "aeltester_tage": 40,
     "frist_tage": 14,
-    "ueber_frist": 192,
+    "ueber_frist": 194,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 3,
@@ -1324,6 +1324,24 @@
           "detail": "Flesch 56.4 (Mindestwert 60) – ein Artikel unter dieser Schwelle zieht den Bestands-Durchschnitt nach unten (#585)"
         }
       ]
+    },
+    "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen": {
+      "sha256": "31f81238e709b5eb726af71804a467dde22f7c10b68c619489947d9a6839fc55",
+      "urteil": "freigabe-reif",
+      "risikoklasse": "hoch",
+      "dimensionen": {
+        "technik": "bestanden",
+        "quellen": "bestanden",
+        "faktenalter": "bestanden",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "bestanden",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2026-12-14",
+      "siegel_drift": "neu versiegelt",
+      "checks": []
     },
     "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": {
       "sha256": "37356cbe2a2f716a17a7c3fd20623787c966f6b27f21911f61994f2d2a1a2c12",
