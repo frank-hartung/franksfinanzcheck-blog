@@ -66,7 +66,7 @@ Ein typisches Rechenbeispiel zeigt, wie du den Verbrauch ermittelst.
 
 Ein weiterer Punkt ist der Doppeltarifzähler. Wenn du nachts viel heizst, kann ein Nachtstrom‑Tarif günstiger sein. Doch nur ein klarer Unterschied zwischen Tag‑ und Nachtverbrauch lohnt sich.
 
-## Rechenbeispiel: Wie viel du sparen kannst Nehmen wir an, dein Jahresverbrauch liegt bei 4 000 kWh. Der Grundtarif kostet 30 Cent pro kWh, der Wärmepumpen‑Tarif 25 Cent. Der Grundpreis bleibt bei 10 Euro pro Monat gleich.
+## Rechenbeispiel: Wie viel du sparen kannst Nehmen wir an, dein Jahresverbrauch liegt bei 4 000 kWh. Der Grundtarif kostet 30 Cent pro kWh, der Wärmepumpen‑Tarif 25 Cent. Der Grundpreis bleibt bei 10 € pro Monat gleich.
 
 | Tarif                | Arbeitspreis | Jahresverbrauch | Jahreskosten Arbeitspreis | Grundpreis (12 Monate) | Gesamtkosten |
 |----------------------|--------------|-----------------|---------------------------|------------------------|--------------|
@@ -94,15 +94,25 @@ Der größte Hebel ist die Gesamtkosten‑Betrachtung. Nur so erkennst du, ob 
 
 ## FAQ – die wichtigsten Fragen kurz beantwortet
 
-### Wie finde ich heraus, ob mein Stromzähler ein Doppeltarifgerät ist? Im Zählerdeckel steht häufig „HT/NT“ oder du siehst zwei Anzeigen für Tag‑ und Nachtverbrauch. Falls nicht, fragst du beim Netzbetreiber nach.
+### Wie finde ich heraus, ob mein Stromzähler ein Doppeltarifgerät ist?
 
-### Wann lohnt sich ein spezieller Wärmepumpen‑Tarif? Wenn dein Jahresverbrauch über 3 000 kWh liegt und du das ganze Jahr über heizst, ist ein solcher Tarif meist günstiger.
+Im Zählerdeckel steht häufig „HT/NT“ oder du siehst zwei Anzeigen für Tag‑ und Nachtverbrauch. Falls nicht, fragst du beim Netzbetreiber nach.
 
-### Was muss ich bei der Kündigungsfrist beachten? Die Frist beträgt häufig drei Monate zum Ende der Mindestlaufzeit. Markiere das Datum im Kalender, um rechtzeitig zu handeln.
+### Wann lohnt sich ein spezieller Wärmepumpen‑Tarif?
 
-### Wie kann ich den Stromverbrauch meiner Wärmepumpe genauer messen? Ein separates Messgerät zwischen Zähler und Wärmepumpe liefert den genauen Verbrauch in kWh.
+Wenn dein Jahresverbrauch über 3 000 kWh liegt und du das ganze Jahr über heizst, ist ein solcher Tarif meist günstiger.
 
-### Ist ein Bonus bei einem neuen Vertrag immer sinnvoll? Ein Bonus reduziert die Anfangskosten, kann aber an eine lange Mindestlaufzeit gebunden sein. Rechne die Gesamtkosten über die gesamte Laufzeit, bevor du dich entscheidest.
+### Was muss ich bei der Kündigungsfrist beachten?
+
+Die Frist beträgt häufig drei Monate zum Ende der Mindestlaufzeit. Markiere das Datum im Kalender, um rechtzeitig zu handeln.
+
+### Wie kann ich den Stromverbrauch meiner Wärmepumpe genauer messen?
+
+Ein separates Messgerät zwischen Zähler und Wärmepumpe liefert den genauen Verbrauch in kWh.
+
+### Ist ein Bonus bei einem neuen Vertrag immer sinnvoll?
+
+Ein Bonus reduziert die Anfangskosten, kann aber an eine lange Mindestlaufzeit gebunden sein. Rechne die Gesamtkosten über die gesamte Laufzeit, bevor du dich entscheidest.
 
 Jetzt ist der richtige Moment, deine Heizkosten zu senken. Erstelle zuerst eine Übersicht deiner aktuellen Kosten, dann nutze CHECK24, um passende Tarife zu vergleichen. Setze dir ein konkretes Datum für den Tarifwechsel – idealerweise zum Jahreswechsel – und prüfe die Kündigungsfristen. So behältst du die Kontrolle und sparst langfristig beim Heizen.
 

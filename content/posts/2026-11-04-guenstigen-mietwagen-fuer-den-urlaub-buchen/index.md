@@ -86,8 +86,8 @@ Andere Regeln sind oft teuer. Manche Firmen füllen den Tank für dich auf. Daf�
 
 > **Rechenbeispiel:**
 > Hier ist ein Beispiel für die Kosten.
-> Annahme: 7 Tage Mietdauer. Annahme: Kilometerpauschale 0,20 € pro km.
-> Die Miete kostet 40 € am Tag. Das macht 280 €.
+> Annahme: 7 Tage Mietdauer. Annahme: Kilometerpauschale 0,20 € pro km.
+> Die Miete kostet 40 € am Tag. Das macht 280 €.
 > Dazu kommt der Schutz für 10 € am Tag. Das sind 70 €.
 > Ein zweiter Fahrer kostet 5 € am Tag. Das sind 35 €.
 > Du fährst 300 Kilometer. Jeder Kilometer extra kostet 20 Cent. Das macht 60 €.

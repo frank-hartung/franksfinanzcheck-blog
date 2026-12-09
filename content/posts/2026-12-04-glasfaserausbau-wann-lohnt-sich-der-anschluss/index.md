@@ -57,7 +57,7 @@ Ein Anschluss lohnt sich, wenn die Kosten zum Nutzen passen. Der größte Hebel 
 > Wenn mehr als drei Personen im Haus gleichzeitig das Netz nutzen, lohnt sich Glasfaser fast immer. Das gilt besonders, wenn zwei davon im Home-Office arbeiten oder Filme streamen.
 
 > **Rechenbeispiel:**
-> Dein alter DSL-Tarif kostet dich 30 Euro im Monat. Dafür bekommst du eine Rate von 50 Mbit/s. Du merkst aber, dass das oft nicht reicht. Das Bild bei Filmen ruckelt ständig. Also buchst du oft kleine Extras dazu. Diese Daten-Pakete kosten dich im Schnitt 10 Euro extra. Deine Kosten liegen also bei 40 Euro. Ein neuer Glasfaser-Tarif bietet dir 200 Mbit/s für 45 Euro. Das sind erst einmal 5 Euro mehr im Monat. Aber du brauchst keine Extras mehr. Die Leitung ist so schnell, dass alles glatt läuft. Auf das Jahr gerechnet zahlst du 60 Euro mehr für den Grundpreis. Aber du sparst 120 Euro für die Extras. Am Ende hast du 60 Euro mehr in der Tasche. Und du hast viermal so viel Tempo wie vorher. Das ist ein echter Gewinn für deinen Alltag.
+> Dein alter DSL-Tarif kostet dich 30 € im Monat. Dafür bekommst du eine Rate von 50 Mbit/s. Du merkst aber, dass das oft nicht reicht. Das Bild bei Filmen ruckelt ständig. Also buchst du oft kleine Extras dazu. Diese Daten-Pakete kosten dich im Schnitt 10 € extra. Deine Kosten liegen also bei 40 €. Ein neuer Glasfaser-Tarif bietet dir 200 Mbit/s für 45 €. Das sind erst einmal 5 € mehr im Monat. Aber du brauchst keine Extras mehr. Die Leitung ist so schnell, dass alles glatt läuft. Auf das Jahr gerechnet zahlst du 60 € mehr für den Grundpreis. Aber du sparst 120 € für die Extras. Am Ende hast du 60 € mehr in der Tasche. Und du hast viermal so viel Tempo wie vorher. Das ist ein echter Gewinn für deinen Alltag.
 
 Die Rechnung zeigt einen wichtigen Punkt. Der reine Preis ist nicht alles. Wichtig ist, ob du durch das Tempo andere Kosten sparst. Wer beruflich auf das Netz setzt, verdient mit einer guten Leitung oft mehr Geld. Ausfälle kosten in diesem Fall echtes Einkommen.
 
@@ -85,7 +85,7 @@ Durch diesen Weg behältst du die volle Kontrolle. Du vermeidest böse Überrasc
 | Falschen Bedarf wählen | Zu viel Tempo kostet unnötig Geld | Checke monatlich deine echte Nutzung |
 | Ohne Check buchen | Ohne Leitung vor Ort gibt es kein Netz | Nutze CHECK24 für den Netz-Check |
 
-Der größte Fehler ist oft der Blick auf den reinen Preis. Viele Kunden vergessen die Kosten für die Hardware. Ein guter Router kann im Monat fünf Euro oder mehr kosten. Über zwei Jahre sind das 120 Euro extra. Nutze die Tabelle, um diese Fallen zu umgehen. Achte auch auf die Kosten für den Einbau im Haus. Oft gibt es vom Amt oder der Stadt Hilfen für den Ausbau. Diese Gelder senken deine Kosten für den Start sehr stark. Wer sich vorher schlau macht, spart hier oft mehrere hundert Euro.
+Der größte Fehler ist oft der Blick auf den reinen Preis. Viele Kunden vergessen die Kosten für die Hardware. Ein guter Router kann im Monat fünf Euro oder mehr kosten. Über zwei Jahre sind das 120 € extra. Nutze die Tabelle, um diese Fallen zu umgehen. Achte auch auf die Kosten für den Einbau im Haus. Oft gibt es vom Amt oder der Stadt Hilfen für den Ausbau. Diese Gelder senken deine Kosten für den Start sehr stark. Wer sich vorher schlau macht, spart hier oft mehrere hundert Euro.
 
 ## Fazit: Glasfaserausbau – Wann lohnt sich der Anschluss
 
