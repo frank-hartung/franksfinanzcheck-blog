@@ -37,6 +37,8 @@ cover:
 
 Heizung Wartung im Check: Der erste kühle Abend im August oder September kommt oft überraschend. Gestern saßt du noch bei Hitze auf dem Balkon. Heute spürst du einen klammen Luftzug in der Wohnung. Du denkst über den ersten Griff zum Thermostat nach.
 
+**Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+
 Doch genau hier lauert eine Kostenfalle für viele Haushalte. Eine schlecht vorbereitete Anlage verbraucht unnötig viel Energie.
 
 Eine rechtzeitige **Heizung Wartung** ist die Basis für einen günstigen Winter. Wer erst im November reagiert, zahlt oft doppelt. Die Handwerker sind ausgebucht und die Preise für Energie ziehen meist an, wenn alle gleichzeitig suchen. Dein Spätsommer bietet dir das perfekte Fenster für den Fixkosten-Check.
