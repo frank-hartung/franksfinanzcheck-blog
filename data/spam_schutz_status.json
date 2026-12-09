@@ -1,16 +1,16 @@
 {
-  "stand": "2026-12-08T17:07:24Z",
+  "stand": "2026-12-09T19:22:53Z",
   "urteil": "gelb",
   "probleme": [
     "KI-Anteil live: 100.0 % (Hinweis ab 50 %; beobachten, nicht allein blockierend)"
   ],
   "kpis": {
-    "live_artikel": 93,
-    "ki_artikel": 93,
+    "live_artikel": 94,
+    "ki_artikel": 94,
     "ki_anteil_prozent": 100.0,
     "tempo_max_pro_tag": 2,
-    "tempo_letzte7_tage": 0,
-    "auto_freigaben_letzte7_tage": 0,
+    "tempo_letzte7_tage": 1,
+    "auto_freigaben_letzte7_tage": 1,
     "near_dup_paare": 0,
     "near_dup_beispiele": [],
     "thin_live": [],
