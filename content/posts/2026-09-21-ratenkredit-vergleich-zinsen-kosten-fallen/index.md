@@ -1,13 +1,10 @@
 ---
 title: "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen"
-lastmod: 2026-10-14
+lastmod: 2026-12-09
 description: "Ratenkredit Vergleich 2026: Welche Zinsen realistisch sind, wann sich Umschuldung und Dispo-Ablösung lohnen und welche 5 Fallen du umgehen musst."
-date: 2026-09-23T08:00:00Z
-draft: true
+date: 2026-12-09T05:51:08Z
+draft: false
 endredaktion_status: freigegeben
-cadence_wait: true
-cadence_demoted: 2026-12-08T17:11:06Z
-cadence_grund: "Endredaktion: alle Gates grün – automatisch freigegeben (2026-12-08)"
 tags: ["Kreditkarte und Kredit"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
