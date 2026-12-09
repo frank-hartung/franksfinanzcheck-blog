@@ -1,18 +1,8 @@
 {
- "stand": "2026-12-08T19:21:29.346002+02:00",
+ "stand": "2026-12-09T21:36:28.977492+02:00",
  "rankings": [
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "E-Auto Ladekosten",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -162,13 +152,23 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Energiekosten",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "searxng",
+   "quelle": "wikipedia",
    "sichtbar": false
   },
   {

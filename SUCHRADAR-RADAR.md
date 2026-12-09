@@ -1,6 +1,6 @@
 # SUCHRADAR – Status
 
-> Stand: 2026-12-08 19:21:29 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
+> Stand: 2026-12-09 21:36:28 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
 > Schlüssellos · 0 € · Anleitung: `docs/ANLEITUNG-SUCHRADAR.md`
 
 ## Lauf
@@ -12,19 +12,19 @@
 | Aus dem Zwischenspeicher | 0 |
 | Fehlgeschlagen | 2 |
 | Übersprungen (Budget) | 0 |
-| Treffer gesamt | 201 |
-| Davon organisch | 10 |
+| Treffer gesamt | 207 |
+| Davon organisch | 0 |
 | Eigene Treffer | 0 von 23 Anfragen |
 
 ## Datenqualität
 
 | Kennzahl | Wert |
 |---|---|
-| Anfragen mit echtem Suchindex | 1 von 23 |
-| Anfragen nur mit Wissens-Rückfall | 22 |
-| Organische Treffer | 10 von 201 |
-| Rückfall-Anteil | 95 % |
-| Aussagekraft | eingeschraenkt |
+| Anfragen mit echtem Suchindex | 0 von 23 |
+| Anfragen nur mit Wissens-Rückfall | 23 |
+| Organische Treffer | 0 von 207 |
+| Rückfall-Anteil | 100 % |
+| Aussagekraft | keine |
 
 _Nur organische Treffer gehen in Rang und Wettbewerb ein. Der Wikipedia-Rückfall verhindert leere Läufe, ist aber kein Ranking._
 
@@ -32,8 +32,7 @@ _Nur organische Treffer gehen in Rang und Wettbewerb ein. Der Wikipedia-Rückfal
 
 | Anbieter | Abrufe | Limit |
 |---|---|---|
-| searxng | 1 | 400 |
-| wikipedia | 22 | 300 |
+| wikipedia | 23 | 300 |
 
 ## Eigene Sichtbarkeit
 
@@ -41,18 +40,7 @@ _Kein eigener Treffer in den gemessenen Anfragen._
 
 ## Wettbewerb
 
-| Domäne | Treffer | Top 3 | Ø Rang | Bester Rang |
-|---|---|---|---|---|
-| ing.de | 1 | 1 | 1.0 | 1 |
-| lexware.de | 1 | 1 | 2.0 | 2 |
-| sparkasse.de | 1 | 1 | 3.0 | 3 |
-| peaks.com | 1 | 0 | 4.0 | 4 |
-| ndr.de | 1 | 0 | 5.0 | 5 |
-| meetadam.io | 1 | 0 | 6.0 | 6 |
-| vr.de | 1 | 0 | 7.0 | 7 |
-| check24.at | 1 | 0 | 8.0 | 8 |
-| sparkasse-koelnbonn.de | 1 | 0 | 9.0 | 9 |
-| bank99.at | 1 | 0 | 10.0 | 10 |
+_Keine Treffer ausgewertet._
 
 ## Störungen
 
