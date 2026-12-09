@@ -57,6 +57,7 @@ quellen:
 kurzantwort: "Multipliziere den erwarteten Jahresverbrauch mit dem Arbeitspreis und addiere den Jahresgrundpreis. Teile die geschätzten Jahreskosten durch die Zahl der vereinbarten Abschläge. Ein niedrigerer Abschlag ist keine Ersparnis: Entscheidend ist die spätere Abrechnung."
 ---
 
+
 Ein Gasabschlag ist eine Vorauszahlung. Ob er zu hoch oder zu niedrig ist, hängt vom erwarteten Verbrauch, dem Tarif und der Anzahl der Abschläge im Abrechnungszeitraum ab.
 
 **Das Wichtigste in Kürze**

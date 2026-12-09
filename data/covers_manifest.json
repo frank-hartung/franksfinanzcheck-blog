@@ -4309,5 +4309,23 @@
    "badge": "STROM & GAS SPAREN",
    "savings": ""
   }
+ },
+ "2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken": {
+  "title": "Heizungswartung: Gaskosten im Spätsommer clever senken",
+  "ts": "2026-12-09T21:09:46+00:00",
+  "design": {
+   "v": 3,
+   "badge": "STROM & GAS SPAREN",
+   "savings": ""
+  }
+ },
+ "2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern": {
+  "title": "Zweite Welle Gaspreis-Anpassung: Jetzt sichern",
+  "ts": "2026-12-09T21:09:48+00:00",
+  "design": {
+   "v": 3,
+   "badge": "STROM & GAS SPAREN",
+   "savings": ""
+  }
  }
 }

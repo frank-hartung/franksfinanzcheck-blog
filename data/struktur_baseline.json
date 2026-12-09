@@ -854,6 +854,16 @@
       "mikro": 0,
       "serien": 0,
       "ueberlang": false
+    },
+    "2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken": {
+      "mikro": 0,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern": {
+      "mikro": 2,
+      "serien": 0,
+      "ueberlang": false
     }
   },
   "hinweis": "Sperrklinke des Struktur-Guards: je Artikel der akzeptierte Stand an Mikro-Abschnitten/Serien. Werte dürfen nur kleiner werden – Zuwachs ist ein Fund (scripts/struktur_guard.py).",
@@ -862,5 +872,5 @@
     "neu_toleranz": 2,
     "serie_min": 3
   },
-  "stand": "2026-12-07"
+  "stand": "2026-12-09"
 }

@@ -49,7 +49,8 @@ faktencheck: 2026-12-02
 
 
 
-Du willst sicher heizen? Eine [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) kann helfen, deine Gaskosten besser zu planen.
+
+Du willst sicher heizen? Eine [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) kann helfen, deine [Gaskosten](../../posts/2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken/) besser zu planen.
 
 Sie ist aber keine Flatrate fürs Heizen. Sie hält nur bestimmte Teile des Preises fest. Verbrauchst du mehr oder steigen nicht geschützte Preisbestandteile, kann die Rechnung trotzdem höher werden.
 
@@ -118,7 +119,7 @@ Eine Preisgarantie passt nicht zu jeder Person. Die Verbraucherzentrale rät, Pr
 - den Arbeits- und Grundpreis,
 - welche Preisbestandteile die Garantie einschließt oder ausnimmt,
 - ab wann und wie lange der Schutz gilt,
-- Mindestlaufzeit, [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) und Bedingungen einer Verlängerung.
+- Mindestlaufzeit, Kündigungsfrist und Bedingungen einer Verlängerung.
 
 Steht ein Umzug an? Oder wird sich dein Verbrauch stark ändern? Prüfe dann, was dein Vertrag dazu sagt. Ein Preisvergleich zeigt nur den aktuellen Stand. Ein Durchschnitt ersetzt nicht das Angebot für deine Adresse.
 

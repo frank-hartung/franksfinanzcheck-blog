@@ -28,6 +28,7 @@ cover:
     sha256: b3824c17d50f95f96ef4330621d5de3ffdb70b4a0d21c1ce84823b5c844310ff
     geprueft_am: 2026-11-21
 faktencheck: 2026-11-21
+kurzantwort: "Eine moderne Luft‑Wasser‑Wärmepumpe kostet im Jahresbetrieb etwa 30 % weniger als eine Gasheizung bei vergleichbarem Wärmebedarf (Quelle: ). Gleichzeitig senkt sie die CO₂‑Emissionen von rund 7 kg / MWh auf etwa 2 kg / MWh (Umweltbundesamt, )."
 ---
 
 Im späten Sommer fragst du dich oft, wie du die Kosten für das Heizen senken kannst. Hohe Preise für Strom und Gas belasten die Kasse im Haus spürbar. Die große Frage lautet nun: Lohnt sich im Jahr 2026 eher eine moderne Wärmepumpe oder eine klassische Heizung mit Gas? Dieser Guide zeigt dir klare Zahlen und echte Kosten für dein Heim. Er hilft dir bei der Wahl der richtigen Technik für die Zukunft.
