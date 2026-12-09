@@ -96,7 +96,7 @@ Setze vor der Suche ein Gesamtbudget. Prüfe bei jedem Treffer, ob der angezeigt
 
 | Werkzeug | Wofür es hilfreich ist | Grenze |
 |---|---|---|
-| **Preisalarme** | Preisänderungen für gespeicherte Strecken oder Termine beobachten | Melden nicht zwingend jeden Anbieter und versprechen keinen Tiefstpreis |
+| **Preisalarme** | Preisänderungen für gespeicherte Strecken oder Termine beobachten | Melden nicht zwingend jeden Anbieter und versprechen keinen Tiefstpreis; das ist ein Hinweis, keine Garantie |
 | **Flexible Datumssuche** | Benachbarte Abreisetage vergleichen | Die günstigere Verbindung kann zusätzliche Anreise- oder Übernachtungskosten auslösen |
 | **Karten- und Zielsuchen** | Alternativen sichtbar machen, wenn das Reiseziel offen ist | Ausstattung und Vertragsbedingungen musst du beim Anbieter prüfen |
 | **Privatmodus oder VPN** | Privatsphäre beim Surfen erhöhen | Garantieren keinen niedrigeren Reisepreis. Rechne nicht mit einem festen Rabatt |

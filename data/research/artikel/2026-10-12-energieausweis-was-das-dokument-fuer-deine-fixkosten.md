@@ -1,11 +1,11 @@
 # Faktenfrische: Energieausweis: Was er für deine Fixkosten bedeutet
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-08 15:52 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-09 18:21 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** frisch geprüft vor 25 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **Fälligkeit:** frisch geprüft vor 26 Tagen (Intervall 30 Tage) (Klasse: saisonal)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Energieausweis, Energieausweis Kosten, Energieeffizienzklasse Haus, Strompreis, Gaspreis, Energie, Heizkosten, Photovoltaik, Grundversorgung, deine, Fixkosten, bedeutet
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
@@ -43,16 +43,20 @@
 - · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
 - Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html>
 
-### Bundesnetzagentur leitet Aufsichtsverfahren gegen Energielieferanten ein
+### Gebäudetyp E: Was der neue Baustandard für Verbraucher bedeutet
 
-- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
-- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261020_VerfahrenEnergie.html>
+- · Signal · Herausgeber: Verbraucherzentrale – Energie · Tue, 10 Nov 2026
+- Quelle: <https://www.vzbv.de/meldungen/gebaeudetyp-e-was-der-neue-baustandard-fuer-verbraucher-bedeutet>
+
+> &amp;amp;lt;p&amp;amp;gt;Der Gebäudetyp E soll nach Plänen des Bundesministeriums für Justiz und Verbraucherschutz (BMJV) und des Bundesministeriums für Wohnen, Stadtentwicklung und Bauwesen (BMWSB) das Bauen günstiger machen. Das gelingt aus Sicht des Verbraucherzentrale Bundesverband (vzbv) jedoch nur, wenn klare Transparenz, gesicherte Qualität, Rechtssicherheit und die Weitergabe der Kostenvor
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: gemini: HTTPError; groq: HTTPError; cloudflare: HTTPError
+Status: geprüft (gemini:gemini-3-flash-preview)
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Das Versprechen stabiler Fixkosten durch die Energieklasse ignoriert das Marktrisiko plötzlicher Lieferstopps trotz langfristiger Preisgarantien.
+- **luecke** – Für die behauptete volle Kontrolle fehlt der Hinweis auf den Unterschied zwischen Grundversorgung und Sonderverträgen, den 49 % der Haushalte nicht kennen.
+- **praezision** – Die Modellrechnung suggeriert kalkulierbare Kosten, lässt aber das Risiko unzulässiger Preiserhöhungen durch Anbieter außer Acht.
 
 ## Offene GEO-Punkte
 

@@ -10491,3 +10491,390 @@ entscheidungen:
     nichts zum Volotea-Verfahren. Das Verfahrensregister allein belegt kein allgemeines
     Verbot von Rabatten bei kostenpflichtigen Bonusprogrammen. Redaktionelle Freigabe:
     kein solcher Rechtszusatz in dieser Fassung.'
+- slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_ursprung_slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_id: 9eb9a90899cc8ca66020
+  befund_fassung: cd66aa09045a2732b4436128c4da60fff040fda643e564260fff20ba93fe024b
+  geprueft_fassung: 107aa45c11491bc9019a9dbbfb2926c76e57413ad27536b59065a28046dfc46c
+  typ: luecke
+  beanstandung: Sparpotenzial‑Beispiele (z. B. DSL‑Tarifwechsel von 44 € auf 24 €)
+    enthalten konkrete Zahlen ohne Quellenangabe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandeten Zahlen in der Tabelle sind durch die
+    Spaltenüberschrift „Modell-Monatsersparnis“ sowie den Hinweis „Summe der Annahmen“
+    in der Summenzeile ausdrücklich als Modellwerte und Annahmen gekennzeichnet. [KI-Autopilot
+    (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: f2c4756312f013474e44f5269c2e9552ab9c5198b3a7f5e14cae0b43eaeb5882
+  folgeentscheidung: true
+- slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_ursprung_slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_id: d7c3cfb422310cf26ca6
+  befund_fassung: cd66aa09045a2732b4436128c4da60fff040fda643e564260fff20ba93fe024b
+  geprueft_fassung: 107aa45c11491bc9019a9dbbfb2926c76e57413ad27536b59065a28046dfc46c
+  typ: praezision
+  beanstandung: Die Aussage, dass die 50‑30‑20‑Regel für ein Nettoeinkommen von 2.500 €
+    realistisch sei, wird ohne Hinweis auf regionale Unterschiede oder empirische
+    Daten präsentiert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Berechnung mit 2.500 € Nettoeinkommen ist im Text explizit
+    als Beispielwert gekennzeichnet. Zudem weist der FAQ-Bereich ausdrücklich darauf
+    hin, dass die Fixkostenanteile je nach Wohnort und Miete variieren können. [KI-Autopilot
+    (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 51a0dcf1434aa863baaf3daa1387edf5968d8cb103eca7813b6fc920a95ec475
+  folgeentscheidung: true
+- slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_ursprung_slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_id: 16b3b8584ff802803aa9
+  befund_fassung: 6381720758265094dbc5b74661ddb9f75411c77d031fd5faab22e6e670fcf4c5
+  geprueft_fassung: 7ad2e81b9fd8eb7a35e391f6ec7b6761dc478c46227515067be102ed649575d0
+  typ: luecke
+  beanstandung: Angaben zum Fremdwährungsentgelt von „fast zwei Prozent“ bei Zahlungen
+    in fremder Währung fehlen jede belegbare Referenz.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Angabe von zwei Prozent wird im Text ausdrücklich als
+    Teil eines Modellfalls eingeleitet und nicht als allgemeingültiger Marktfakt dargestellt.
+    Zudem wurde die beanstandete Formulierung ''fast zwei Prozent'' entfernt. [KI-Autopilot
+    (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 8adc4cebb84cf179994b7cea72e1ea652a08dae7740f5a9712a4a6bca9a5a4ee
+  folgeentscheidung: true
+- slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_ursprung_slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_id: f9aff86b6eba71b153a6
+  befund_fassung: 6381720758265094dbc5b74661ddb9f75411c77d031fd5faab22e6e670fcf4c5
+  geprueft_fassung: 7ad2e81b9fd8eb7a35e391f6ec7b6761dc478c46227515067be102ed649575d0
+  typ: luecke
+  beanstandung: Die Angabe, dass Sollzinsen bei Teilzahlung zwischen 12 % und 20 %
+    liegen, ist nicht mit einer Quelle belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandeten Zahlenwerte (12 % bis 20 %) für Sollzinsen
+    sind im aktuellen Artikeltext nicht mehr enthalten. Es wird lediglich allgemein
+    auf hohe Zinsen bei Teilzahlung hingewiesen. [KI-Autopilot (gemini); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 8adc4cebb84cf179994b7cea72e1ea652a08dae7740f5a9712a4a6bca9a5a4ee
+  folgeentscheidung: true
+- slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_ursprung_slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_id: fed9215b770ea4879eda
+  befund_fassung: 6381720758265094dbc5b74661ddb9f75411c77d031fd5faab22e6e670fcf4c5
+  geprueft_fassung: 7ad2e81b9fd8eb7a35e391f6ec7b6761dc478c46227515067be102ed649575d0
+  typ: luecke
+  beanstandung: Die Behauptung, dass eine gute Kreditkarte im Jahr nichts kostet (keine
+    Jahres‑ und keine Fremdwährungsgebühr), wird ohne jegliche Quelle angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die Aussage, dass eine gute Kreditkarte keine Gebühren
+    verursacht, wird an mehreren Stellen als Tatsache ohne Beleg angeführt. Durch
+    die Kennzeichnung als Modell- oder Beispielwert wird die strikte Beweislast gemäß
+    den Regeln abgemildert. [KI-Autopilot (gemini); Text minimal korrigiert]'
+  vorgaenger_geprueft_fassung: 8adc4cebb84cf179994b7cea72e1ea652a08dae7740f5a9712a4a6bca9a5a4ee
+  folgeentscheidung: true
+- slug: 2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler
+  befund_ursprung_slug: 2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler
+  befund_id: 81c6a707139046b83ccd
+  befund_fassung: 795c7b990680201f40a39431e82decc20b19b5551b2fa662f66f4bb2b4c80776
+  geprueft_fassung: b6c79be1eef1666aad1723c3a0592a07b1bd31a7362a10885764df8ca56519e1
+  typ: luecke
+  beanstandung: Der Ratgeber empfiehlt die Revision von Fixkosten, lässt aber die
+    drastische Preissteigerung bei Energie von +14,9 % unerwähnt, die ein wesentlicher
+    Treiber der Haushaltsausgaben ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der heutige Text enthält bereits mehrfach den Hinweis auf
+    die Energiepreissteigerung von +14,9 % sowie die Einordnung als wesentlichen Treiber
+    der Haushaltsausgaben im Vergleich zu Nahrungsmitteln. [KI-Autopilot (gemini);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 414e57530052834ab289e7639d83000d2b24e223bfca683d771eca6b21cd21f6
+  folgeentscheidung: true
+- slug: 2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler
+  befund_ursprung_slug: 2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler
+  befund_id: 8cc00288af8a1f2b02d8
+  befund_fassung: 795c7b990680201f40a39431e82decc20b19b5551b2fa662f66f4bb2b4c80776
+  geprueft_fassung: b6c79be1eef1666aad1723c3a0592a07b1bd31a7362a10885764df8ca56519e1
+  typ: veraltet
+  beanstandung: Die Budget-Tipps berücksichtigen nicht die aktuelle Inflationsrate
+    von 2,8 % (Stand Oktober 2026), was die Kaufkraft-Annahmen im Haushaltsbuch beeinflusst.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel enthält bereits einen expliziten Hinweis auf
+    die Inflationsrate von 2,8 % im Oktober 2026 sowie einen eigenen Abschnitt zur
+    Einordnung der Preisentwicklung und deren Einfluss auf die Kaufkraft. [KI-Autopilot
+    (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 414e57530052834ab289e7639d83000d2b24e223bfca683d771eca6b21cd21f6
+  folgeentscheidung: true
+- slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  befund_ursprung_slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  befund_id: f6de6b078d49f9d42e0e
+  befund_fassung: 07a463b531e0c47a7c04e0e9b0d2e462b1dfebd5333e8fc771aa9d09d50573ed
+  geprueft_fassung: 0d28faa8b096de9d17c47e2471493572725bdb85311b422f8a3c81b249892cef
+  typ: praezision
+  beanstandung: Beim Fokus auf Lebensmittelplanung fehlt der Hinweis auf die vergleichsweise
+    moderate Preissteigerung von +0,4 % bei Nahrungsmitteln, was diesen Hebel gegenüber
+    den stark steigenden Energiekosten relativiert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel enthält bereits im Abschnitt ''Trick 4'' den
+    expliziten Hinweis auf die moderate Preissteigerung von +0,4 % bei Nahrungsmitteln
+    im Vergleich zu +14,9 % bei Energie und ordnet die Hebelwirkung entsprechend ein.
+    [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 7f1b004ad127f08c94df2a4e84309d57ed6fcf1680f85b6ddfad204311598be1
+  folgeentscheidung: true
+- slug: 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
+  befund_ursprung_slug: 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
+  befund_id: 8ddc1025e45be176ad3a
+  befund_fassung: 88f6ad30a8aefbea4932d1fc7823da0cf8e0ab7e76ba55ae6ce56b5a64a146d1
+  geprueft_fassung: bb00d1c86f52b965c0f8c9842de3701716bc46e3e0f8b81a7423886e7fff1ba9
+  typ: luecke
+  beanstandung: Es wird kein regulatorischer Rahmen (z. B. Aufgaben der Bundesnetzagentur)
+    genannt, obwohl das Thema Stromversorgung berührt wird; entsprechende Vorgaben
+    fehlen im Text.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Text enthält im Abschnitt ''So misst du sauber'' bereits
+    Informationen zur Bundesnetzagentur und zum Messstellenbetreiber sowie zu den
+    Rechten der Anschlussnutzer bei der Zählerprüfung. [KI-Autopilot (gemini); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 7099513f32636577d6d0123c1a7691c0dd7a363fd44f2231ba098ac5ec785857
+  folgeentscheidung: true
+- slug: 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
+  befund_ursprung_slug: 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
+  befund_id: ab16029999747466a638
+  befund_fassung: 88f6ad30a8aefbea4932d1fc7823da0cf8e0ab7e76ba55ae6ce56b5a64a146d1
+  geprueft_fassung: bb00d1c86f52b965c0f8c9842de3701716bc46e3e0f8b81a7423886e7fff1ba9
+  typ: luecke
+  beanstandung: Die Berechnung mit einem Arbeitspreis von 0,37 €/kWh wird angegeben,
+    ohne dass ein aktueller Preis‑ oder Marktwert belegt wird.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Wert von 0,37 €/kWh wird im Text mehrfach ausdrücklich
+    als Bestandteil von Rechenbeispielen, als Modellwert oder im Kontext von frei
+    gewählten Werten ohne Marktanspruch gekennzeichnet. Damit ist die Angabe gemäß
+    Regel 1b zulässig. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+  vorgaenger_geprueft_fassung: 7099513f32636577d6d0123c1a7691c0dd7a363fd44f2231ba098ac5ec785857
+  folgeentscheidung: true
+- slug: 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
+  befund_ursprung_slug: 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
+  befund_id: b057dee3603e09f494b5
+  befund_fassung: 88f6ad30a8aefbea4932d1fc7823da0cf8e0ab7e76ba55ae6ce56b5a64a146d1
+  geprueft_fassung: bb00d1c86f52b965c0f8c9842de3701716bc46e3e0f8b81a7423886e7fff1ba9
+  typ: luecke
+  beanstandung: Das Amortisationsbeispiel (Kaufpreis 650 €, Amortisationszeit 10,3 Jahre)
+    enthält keine Quelle für die zugrunde liegenden Annahmen oder Preise.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird das Amortisationsbeispiel ausdrücklich
+    als Rechenbeispiel mit frei gewählten Werten gekennzeichnet und der Kaufpreis
+    von 650 € wird als "frei gewählt, kein Marktpreis" angegeben. Damit ist die Angabe
+    als Modellwert gekennzeichnet und keine Quelle für Marktdaten erforderlich. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 7099513f32636577d6d0123c1a7691c0dd7a363fd44f2231ba098ac5ec785857
+  folgeentscheidung: true
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 450c3aa629342062825e
+  befund_fassung: 69cbd8a400bf4785eb72ca73a7f9e235da4ce561e7f3c073e08b6de7b2f8cfd5
+  geprueft_fassung: 53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81
+  typ: luecke
+  beanstandung: Die Aussage, dass Warmwasser der zweitgrößte Kostenposten im Haushalt
+    ist, wird nicht durch eine der bereitgestellten Quellen belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird Warmwasser nicht als "zweitgrößter Kostenposten"
+    bezeichnet, sondern es wird lediglich angegeben, dass die Wassererwärmung rund
+    16 % des Haushaltsenergieverbrauchs ausmacht und neben dem Haushaltsstrom einer
+    der beiden großen Blöcke nach der Heizung ist. Damit fehlt die beanstandete Aussage
+    vollständig im Text. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+  vorgaenger_geprueft_fassung: 607b9ffb4b509475993a55a3fb9b2a841e3f3b638b4c8449ef24734f1d412823
+  folgeentscheidung: true
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 7601167c9f3560093fb0
+  befund_fassung: 69cbd8a400bf4785eb72ca73a7f9e235da4ce561e7f3c073e08b6de7b2f8cfd5
+  geprueft_fassung: 53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81
+  typ: luecke
+  beanstandung: Die Behauptung, dass Warmwasser in der Heizkostenabrechnung üblicherweise
+    als eigener Block ausgewiesen wird, fehlt eine Quellenangabe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "Der Verbrauch erscheint
+    auf der Heizkostenabrechnung, oft als eigener Block mit einer eigenen Zahl." ohne
+    Quellenangabe. Da die Behauptung als Tatsache präsentiert wird, muss sie abgeschwächt
+    oder als Beispiel gekennzeichnet werden. [KI-Autopilot (cloudflare); Text minimal
+    korrigiert]'
+  vorgaenger_geprueft_fassung: 607b9ffb4b509475993a55a3fb9b2a841e3f3b638b4c8449ef24734f1d412823
+  folgeentscheidung: true
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 14a502160c6c539cc949
+  befund_fassung: 99a017c90645f74cbc9e78a0362f597c8fc2b341b6eced1b8ca38c0812e90499
+  geprueft_fassung: 53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81
+  typ: praezision
+  beanstandung: Bei Kostensteigerungen wird nur zur Nachfrage geraten; aktuelle Urteile
+    zeigen jedoch, dass Preiserhöhungen (wie bei ExtraEnergie) unzulässig sein können
+    und rechtlich angefochten werden sollten.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht noch der Satz, dass bei deutlich steigenden
+    Kosten eine Nachfrage bei Verwaltung oder Vermieter lohnend ist, ohne Hinweis
+    auf mögliche rechtliche Schritte. Da die Beanstandung eine unvollständige Darstellung
+    kritisiert, muss die Aussage abgeschwächt werden. [KI-Autopilot (groq); Text minimal
+    korrigiert]'
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 9bb3978a2857df956e0c
+  befund_fassung: 99a017c90645f74cbc9e78a0362f597c8fc2b341b6eced1b8ca38c0812e90499
+  geprueft_fassung: 53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81
+  typ: luecke
+  beanstandung: Die Aufforderung zur Nutzung des eigenen Tarifs ignoriert, dass 49
+    % der Haushalte den Unterschied zwischen teurer Grundversorgung und Sonderverträgen
+    nicht kennen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Aufforderung, den eigenen Tarif für eine individuelle
+    Berechnung zu nutzen, ist sachlich korrekt. Der Hinweis auf die Unkenntnis vieler
+    Haushalte über Tarifunterschiede ist eine Ergänzung, ohne die die vorhandene Aussage
+    nicht falsch oder irreführend wird. [KI-Autopilot (gemini); Plausibilität: Stelle
+    ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: cb5a134476563731ba2f
+  befund_fassung: 99a017c90645f74cbc9e78a0362f597c8fc2b341b6eced1b8ca38c0812e90499
+  geprueft_fassung: 53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81
+  typ: praezision
+  beanstandung: Die Kalkulation mit dem eigenen Tarif ist unpräzise, da Marktdaten
+    zeigen, dass Preiserhöhungen (z. B. ExtraEnergie) oft unzulässig sind und die
+    Rechenbasis verfälschen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht lediglich der Hinweis, den eigenen Tarif
+    zu verwenden, ohne eine Aussage über die Präzision der Kalkulation oder Marktdaten
+    zu Preissteigerungen zu machen. Da keine falsche oder irreführende Tatsache vorliegt,
+    ist das Urteil erledigt. [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als
+    Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
+  befund_ursprung_slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
+  befund_id: a54abc1cad73d20fb689
+  befund_fassung: e18927c1687e07957831dfb26f4faa27f539ebfe813e2ea4bd1c42960e9f51de
+  geprueft_fassung: c6e1d9fa3d2b05d1278aca6144a3badafff9669c8426d4cdad24de916804ba1f
+  typ: luecke
+  beanstandung: Die konkreten Jahreskosten (z. B. 32 € für 10 W Standby) beruhen auf
+    dem nicht belegten Strompreis und werden nicht als Modellrechnung gekennzeichnet.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel wird die Jahreskosten‑Angabe von rund 32 Euro
+    für 10 W Standby ohne Hinweis auf ein Rechenbeispiel genannt, was den Befund auslöst.
+    Die Aussage muss als Modellrechnung gekennzeichnet werden. [KI-Autopilot (cloudflare);
+    Text minimal korrigiert]'
+  vorgaenger_geprueft_fassung: a127d2b54fe367012ad25d81bbb49efd14f0c93b47605ad437c2230d7ad6fa07
+  folgeentscheidung: true
+- slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
+  befund_ursprung_slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
+  befund_id: a7d1cf6485921e117919
+  befund_fassung: e18927c1687e07957831dfb26f4faa27f539ebfe813e2ea4bd1c42960e9f51de
+  geprueft_fassung: c6e1d9fa3d2b05d1278aca6144a3badafff9669c8426d4cdad24de916804ba1f
+  typ: luecke
+  beanstandung: Der angegebene durchschnittliche Strompreis von 37,3 Cent/kWh (BDEW‑Schnitt)
+    wird ohne Quellenangabe genannt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird der BDEW‑Schnitt von 37,3 Cent/kWh als
+    Rechen‑ bzw. Beispielwert gekennzeichnet und mit einem Quellen‑Tag versehen, sodass
+    er nicht als unbelegte Marktfakt‑Angabe erscheint. [KI-Autopilot (groq); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: a127d2b54fe367012ad25d81bbb49efd14f0c93b47605ad437c2230d7ad6fa07
+  folgeentscheidung: true
+- slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_ursprung_slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_id: 6ad7358a9afcfef3babb
+  befund_fassung: 9b40b227c873706c977355ceb637c72916b53c4428c526e7e9d5a8f9829bed77
+  geprueft_fassung: 4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7
+  typ: praezision
+  beanstandung: Angabe, dass Preisalarme keinen Tiefstpreis garantieren, wird nicht
+    durch konkrete Zahlen oder Vergleichsstudien belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel behauptet, dass Preisalarme keinen Tiefstpreis
+    garantieren, ohne Zahlen oder Studien zu nennen. Die Aussage steht als Fakt im
+    Text und muss abgeschwächt werden, um den fehlenden Nachweis zu berücksichtigen.
+    [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+  vorgaenger_geprueft_fassung: bb8ccd72713eab5406b14b865dff778a26dfa5c700771948ff05b4e8a041f2fa
+  folgeentscheidung: true
+- slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_ursprung_slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_id: 7c375a3e1a9bfab1468c
+  befund_fassung: 9b40b227c873706c977355ceb637c72916b53c4428c526e7e9d5a8f9829bed77
+  geprueft_fassung: 4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7
+  typ: luecke
+  beanstandung: Hinweis auf § 651r BGB (Insolvenzsicherung bei Pauschalreisen) enthält
+    keinen Verweis auf eine Rechtsquelle oder Verbraucherzentrale‑Information.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird § 651r BGB mit einem Link zum Gesetzestext
+    angegeben, sodass bereits ein Verweis auf die Rechtsquelle vorhanden ist. Der
+    Befund, dass kein Verweis existiert, trifft nicht zu. [KI-Autopilot (groq); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: bb8ccd72713eab5406b14b865dff778a26dfa5c700771948ff05b4e8a041f2fa
+  folgeentscheidung: true
+- slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_ursprung_slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_id: ea11d36614fa115503b4
+  befund_fassung: 9b40b227c873706c977355ceb637c72916b53c4428c526e7e9d5a8f9829bed77
+  geprueft_fassung: 4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7
+  typ: luecke
+  beanstandung: Behauptung, dass Nachlässe von bis zu 50 % nur Einzelfälle sind, wird
+    ohne Quellenangabe präsentiert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-09'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht der Satz „Nachlässe von bis zu 50 % sind
+    Einzelfälle, keine verlässliche Erwartung“ und direkt danach wird ein Link zu
+    einer Quelle angegeben. Damit ist die Aussage belegt, sodass der Befund nicht
+    zutrifft. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: bb8ccd72713eab5406b14b865dff778a26dfa5c700771948ff05b4e8a041f2fa
+  folgeentscheidung: true

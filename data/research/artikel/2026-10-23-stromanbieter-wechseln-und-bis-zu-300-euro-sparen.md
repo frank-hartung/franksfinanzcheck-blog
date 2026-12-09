@@ -1,11 +1,11 @@
 # Faktenfrische: Stromanbieter wechseln: Tarife prüfen und Kosten senken
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-08 15:52 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-09 18:22 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** frisch geprüft vor 40 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 41 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Stromanbieter wechseln, Stromvergleich, Stromkosten senken, Stromtarif vergleichen, Stromanbieter, Strompreis, Gaspreis, Energie, Heizkosten, Photovoltaik, Grundversorgung, wechseln
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
@@ -43,16 +43,14 @@
 - · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
 - Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html>
 
-### Bundesnetzagentur leitet Aufsichtsverfahren gegen Energielieferanten ein
-
-- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
-- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261020_VerfahrenEnergie.html>
-
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: gemini: HTTPError; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare: HTTPError
+Status: geprüft (gemini:gemini-3-flash-preview)
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Der Artikel vernachlässigt die Einordnung der Grundversorgung; laut vzbv kennen 49 % der Haushalte den Unterschied zum Sondervertrag nicht, was für die Bewertung des Sparpotenzials entscheidend ist.
+- **praezision** – Preisgarantien (selbst über 10 Jahre) schützen nicht vor einer kurzfristigen Einstellung der Belieferung durch den Anbieter, wie der Fall der Marke grüüün zum 31.10.2026 belegt.
+- **luecke** – Der Hinweis auf kollektiven Rechtsschutz fehlt; Sammelklagen gegen unzulässige Preiserhöhungen waren im Oktober 2026 (Urteil gegen ExtraEnergie) erfolgreich.
+- **praezision** – Die Ersatzversorgung greift nicht nur bei Insolvenz, sondern auch bei einseitiger Einstellung der Belieferung durch den Anbieter (z. B. Münch Energie zum 31.10.2026).
 
 ## Offene GEO-Punkte
 

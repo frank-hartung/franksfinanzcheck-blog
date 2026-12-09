@@ -1,11 +1,11 @@
 # Faktenfrische: Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-08 15:52 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-09 18:21 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** frisch geprüft vor 41 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 42 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Ökostrom Anbieter wechseln, Grüner Strom günstig, Ökostrom Tarife vergleichen, Ökostromanbieter wechseln, Ökostromanbieter, Strompreis, Gaspreis, Energie, Heizkosten, Photovoltaik, Grundversorgung, wechseln
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
@@ -43,19 +43,14 @@
 - · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
 - Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html>
 
-### Bundesnetzagentur leitet Aufsichtsverfahren gegen Energielieferanten ein
-
-- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
-- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261020_VerfahrenEnergie.html>
-
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **praezision** – Preisgarantie‑Definitionen (Voll‑ vs. Nettopreisgarantie) ohne klare Quellenangabe
-- **luecke** – Behauptung, dass Neukunden‑Boni meist nur im ersten Jahr gelten und danach die Preise stark steigen
-- **luecke** – Aussage, dass im Jahr 2026 viele Zähler digital sind
-- **praezision** – Erklärung, dass Ökostromtarif den Verbrauch Strom aus grünen Quellen zuordnet, aber nicht exakt liefert, ohne Quellenangabe
+- **praezision** – Eine Preisgarantie bietet keine absolute Sicherheit; Anbieter wie 'grüüün' stellten trotz 10-jähriger Garantie die Belieferung kurzfristig ein.
+- **praezision** – Garantien schützen nicht faktisch vor Preissprüngen, da Anbieter (z. B. ExtraEnergie) unzulässige Erhöhungen vornahmen, die gerichtlich gestoppt werden mussten.
+- **luecke** – Die Unkenntnis über Tarifunterschiede ist ein quantifizierbares Marktrisiko: 49 % der Haushalte kennen den Unterschied zwischen Grundversorgung und Sondervertrag nicht.
+- **luecke** – Die Markttransparenz wird Ende 2026 durch die neue HEDWIG-Festlegung der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten regulatorisch verschärft.
 
 ## Offene GEO-Punkte
 

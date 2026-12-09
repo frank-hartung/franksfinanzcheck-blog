@@ -1,16 +1,16 @@
 {
   "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
   "titel": "Energieausweis: Was er für deine Fixkosten bedeutet",
-  "erzeugt": "2026-12-08 15:52 UTC",
+  "erzeugt": "2026-12-09 18:21 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
-    "alter_tage": 25,
+    "grund": "frisch geprüft vor 26 Tagen (Intervall 30 Tage)",
+    "alter_tage": 26,
     "intervall": 30,
     "frist": "2026-12-13",
-    "restlaufzeit": 5
+    "restlaufzeit": 4
   },
   "geo": {
     "punkte": 6,
@@ -93,24 +93,43 @@
       "zitierbar": false
     },
     {
-      "titel": "Bundesnetzagentur leitet Aufsichtsverfahren gegen Energielieferanten ein",
-      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261020_VerfahrenEnergie.html",
-      "datum": "",
-      "quelle": "Bundesnetzagentur – Pressemitteilungen",
+      "titel": "Gebäudetyp E: Was der neue Baustandard für Verbraucher bedeutet",
+      "url": "https://www.vzbv.de/meldungen/gebaeudetyp-e-was-der-neue-baustandard-fuer-verbraucher-bedeutet",
+      "datum": "Tue, 10 Nov 2026",
+      "quelle": "Verbraucherzentrale – Energie",
       "kanal": "rss",
-      "auszug": "",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Gebäudetyp E soll nach Plänen des Bundesministeriums für Justiz und Verbraucherschutz (BMJV) und des Bundesministeriums für Wohnen, Stadtentwicklung und Bauwesen (BMWSB) das Bauen günstiger machen. Das gelingt aus Sicht des Verbraucherzentrale Bundesverband (vzbv) jedoch nur, wenn klare Transparenz, gesicherte Qualität, Rechtssicherheit und die Weitergabe der Kostenvor",
       "score": 1,
       "belegfaehig": false,
-      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
+      "herausgeber": "Verbraucherzentrale – Energie",
       "rang": 9,
       "zitierbar": false
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Das Versprechen stabiler Fixkosten durch die Energieklasse ignoriert das Marktrisiko plötzlicher Lieferstopps trotz langfristiger Preisgarantien.",
+      "stelle": "Die Klasse bestimmt deine monatlichen Fixkosten stark. Ein Wechsel von Klasse F zu C spart in der Modellrechnung unten über zweitausend Euro im Jahr.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Für die behauptete volle Kontrolle fehlt der Hinweis auf den Unterschied zwischen Grundversorgung und Sonderverträgen, den 49 % der Haushalte nicht kennen.",
+      "stelle": "Nur wer seine Zahlen kennt, behält die volle Kontrolle. So hältst du deine Wohnkosten dauerhaft niedrig.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Modellrechnung suggeriert kalkulierbare Kosten, lässt aber das Risiko unzulässiger Preiserhöhungen durch Anbieter außer Acht.",
+      "stelle": "Bei einer Annahme von 0,12 € pro kWh Gas zahlst du in dieser Beispielrechnung jährlich 1.344 €.",
+      "beleg": ""
+    }
+  ],
   "fehler": [
     "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
   ],
   "fassung_sha256": "df153336be49a5900d6005f59f064f6084b1354f859141f88e48bac9b44e8bed",
   "text_sha256": "81977c492154a7a7fbccaac226717fadcc7d55dbeb107931e134528e68c1a2cb",
-  "fachpruefung": "Fehler: gemini: HTTPError; groq: HTTPError; cloudflare: HTTPError"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

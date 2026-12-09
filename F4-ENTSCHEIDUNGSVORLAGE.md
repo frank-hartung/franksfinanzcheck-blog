@@ -8,8 +8,8 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**134 offene Live-Befunde auf 53 Artikeln.** Für **35** gibt es frühere Entscheidungen zu diesem Befund;
-die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **99** Befunde haben keine frühere aktive Entscheidung.
+**132 offene Live-Befunde auf 49 Artikeln.** Für **26** gibt es frühere Entscheidungen zu diesem Befund;
+die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **106** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
 `data/faktenfrische_entscheidungen.yaml`, dem Scorecard-Siegel und den heutigen Artikeln.
@@ -43,10 +43,7 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `ae90ebae2842ff9f97f1` · `2026-08-26-handytarif-vergleichen-2026-guenstige-tarife` · Aussage über Downloadwert vs Gesprächsqualität ohne Beleg
 - `fcb8168c18bd423c5180` · `2026-08-26-handytarif-vergleichen-2026-guenstige-tarife` · Unterschiedliche Aufgaben von 2‑Jahres‑ vs monatlich kündbarem Vertrag ohne Beleg
 - `3ad12cdcf94bd8459bd8` · `2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich` · Bei der Erläuterung von Vermittlungsportalen fehlt die Einordnung als 'Kreditdienstleistungsinstitute', die die Bundesbank als spezifischen Aspekt der Finanzaufsicht führt.
-- `14a502160c6c539cc949` · `2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn` · Bei Kostensteigerungen wird nur zur Nachfrage geraten; aktuelle Urteile zeigen jedoch, dass Preiserhöhungen (wie bei ExtraEnergie) unzulässig sein können und rechtlich angefochten werden sollten.
 - `955e7ce750cd60cbfb4c` · `2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn` · Die Annahme einer stabilen Tarifbasis ist riskant, da Anbieter trotz langjähriger Preisgarantien die Belieferung kurzfristig einstellen können, was Sammelklagen der VZBV nach sich zieht.
-- `9bb3978a2857df956e0c` · `2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn` · Die Aufforderung zur Nutzung des eigenen Tarifs ignoriert, dass 49 % der Haushalte den Unterschied zwischen teurer Grundversorgung und Sonderverträgen nicht kennen.
-- `cb5a134476563731ba2f` · `2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn` · Die Kalkulation mit dem eigenen Tarif ist unpräzise, da Marktdaten zeigen, dass Preiserhöhungen (z. B. ExtraEnergie) oft unzulässig sind und die Rechenbasis verfälschen.
 - `1cc830a25d3ae505dd0e` · `2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen` · Die Frist von acht Wochen gilt für autorisierte Lastschriften (ohne Angabe von Gründen). Bei unautorisierten Lastschriften (ohne Mandat) beträgt die gesetzliche Frist zur Rückgabe 13 Monate.
 - `32f827af8f4695488e97` · `2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen` · Banken dürfen vom Zahler (Kontoinhaber) in der Regel kein Entgelt für eine Rücklastschrift verlangen, die mangels Deckung oder wegen eines berechtigten Widerspruchs erfolgt.
 - `642d9c53e557ff642257` · `2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen` · Es fehlt der Hinweis auf die gesetzliche 13-Monats-Frist gemäß Zahlungsdiensterecht (PSD2) für die Meldung nicht autorisierter oder fehlerhafter Kartenzahlungen.
@@ -84,11 +81,17 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `4d0125136c5b940946e4` · `2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt` · Lichtsteuerung: Bedarfssteuerung – 2 bis 5 % des Stromverbrauchs.
 - `7c2624072c861d136c96` · `2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt` · Die pauschale Behauptung zu Preisunterschieden zwischen Standardtarifen und Angeboten ist ein Marktdatum ohne Beleg oder eigene Messung (Regel 9a/9e).
 - `d9d3004fbc05895c3f79` · `2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt` · Die Aussage zum steigenden Strompreis ist unpräzise; die Quelle belegt einen konkreten Anstieg der Energiepreise um +12,7 %.
+- `0bc3c32748dd7fd7b2be` · `2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten` · Für die behauptete volle Kontrolle fehlt der Hinweis auf den Unterschied zwischen Grundversorgung und Sonderverträgen, den 49 % der Haushalte nicht kennen.
+- `188eeb2e94dcb37798ce` · `2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten` · Das Versprechen stabiler Fixkosten durch die Energieklasse ignoriert das Marktrisiko plötzlicher Lieferstopps trotz langfristiger Preisgarantien.
 - `1dc0f20f9ab3a6b783bc` · `2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten` · Behauptung, dass ein fehlender Ausweis zu empfindlichen Bußgeldern führt, fehlt eine belegbare Quelle.
 - `7b94ca07b36c0b7cb1cc` · `2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten` · Aussage, dass Baudenkmäler von der Ausweispflicht befreit sind, wird nicht durch die angegebene Quelle gestützt.
+- `d80fab5e57c1d253cfec` · `2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten` · Die Modellrechnung suggeriert kalkulierbare Kosten, lässt aber das Risiko unzulässiger Preiserhöhungen durch Anbieter außer Acht.
 - `ee321fa37210590f7e9b` · `2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten` · Keine Quelle für die Angabe, dass ein Energieausweis ein volles Jahrzehnt gültig ist, sofern keine größeren Umbauten erfolgen.
+- `160952f2b75799295e08` · `2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken` · Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht.
+- `1f858dcbf40cca0ffc49` · `2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken` · Die Aussage zu dauerhaft stabilen Kosten ignoriert die aktuellen wettbewerblichen und regulatorischen Herausforderungen auf den Energiemärkten.
 - `372bb51051e8bd7c5f71` · `2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken` · Viele Anbieter belohnen einen niedrigen Verbrauch mit besseren Konditionen
 - `7e6087a4117a857a92c8` · `2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken` · Durch diese zwei Maßnahmen sparst du in dieser Beispielrechnung jährlich rund 140 €
+- `97a5ffcafe13478133a4` · `2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken` · Bei der Analyse der Jahresabrechnung fehlt der Hinweis, dass Preiserhöhungen rechtlich unzulässig sein können und erfolgreich beklagt werden (Fall ExtraEnergie).
 - `e28b4ad1f6d608d2ec77` · `2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken` · Strom (LED‑Umrüstung) | 100 € – 140 € | etwa 8 %
 - `5c63bac8285f4680dae4` · `2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig` · Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 %
 - `1eae5c7e2bbd95a3362c` · `2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick` · Tabelle mit konkreten kWh‑Werten und Euro‑Ersparnissen für neue vs. alte Geräte.
@@ -106,8 +109,12 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `381dd90113dd1ee72f39` · `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` · Das Versprechen, 'alle Gebühren' auf Portalen zu sehen, ist ohne Messgröße unpräzise, da Portale systembedingt nur eine Marktauswahl zeigen.
 - `6f4b591e9cadb27adf49` · `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` · Bei der Erwähnung von Stornierungen durch Airlines fehlt der Hinweis auf den rechtlichen Rahmen (z. B. EU-Fluggastrechte).
 - `cf60024b74a5e86b50c0` · `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` · Die statistische Aussage zur Preisgünstigkeit von Dienstag und Mittwoch ist eine Marktprognose ohne Beleg in der genannten Quelle.
+- `294a7c7c900cfc2ad45e` · `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` · Eine Preisgarantie bietet keine absolute Sicherheit; Anbieter wie 'grüüün' stellten trotz 10-jähriger Garantie die Belieferung kurzfristig ein.
+- `bd24be597976801c89c2` · `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` · Die Unkenntnis über Tarifunterschiede ist ein quantifizierbares Marktrisiko: 49 % der Haushalte kennen den Unterschied zwischen Grundversorgung und Sondervertrag nicht.
 - `c08b944bb13dd55b2193` · `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` · Erklärung, dass Ökostromtarif den Verbrauch Strom aus grünen Quellen zuordnet, aber nicht exakt liefert, ohne Quellenangabe
+- `e794266c45e96d579c02` · `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` · Die Markttransparenz wird Ende 2026 durch die neue HEDWIG-Festlegung der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten regulatorisch verschärft.
 - `e8fda8bf680cbcccf982` · `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` · Aussage, dass im Jahr 2026 viele Zähler digital sind
+- `eba3aa50dc083b67f7ed` · `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` · Garantien schützen nicht faktisch vor Preissprüngen, da Anbieter (z. B. ExtraEnergie) unzulässige Erhöhungen vornahmen, die gerichtlich gestoppt werden mussten.
 - `f4d56a75ae2d0043e372` · `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` · Preisgarantie‑Definitionen (Voll‑ vs. Nettopreisgarantie) ohne klare Quellenangabe
 - `f51de60f63472dd2c3dc` · `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` · Behauptung, dass Neukunden‑Boni meist nur im ersten Jahr gelten und danach die Preise stark steigen
 - `2e13614d0439afbe45d7` · `2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen` · Ein Haus braucht immer einen gewissen Luftaustausch; hermetisches Verschließen erhöht Luftfeuchtigkeit
@@ -297,47 +304,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
-## `2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden`
-
-- Offene Live-Befunde: **3**
-
-| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
-|---|---|---|---|---|
-| `8ddc1025e45be176ad3a` | luecke | 2026-11-11 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Es wird kein regulatorischer Rahmen (z. B. Aufgaben der Bundesnetzagentur) genannt, obwohl das Thema Stromversorgung… |
-| `ab16029999747466a638` | luecke | 2026-11-11 · 2. Entscheidung | 0,37 € in Zeile 104 gekennzeichnet | Die Berechnung mit einem Arbeitspreis von 0,37 €/kWh wird angegeben, ohne dass ein aktueller Preis‑ oder Marktwert be… |
-| `b057dee3603e09f494b5` | luecke | 2026-11-11 · 2. Entscheidung | 650 € in Zeile 127 ohne Kennzeichnung · 10,3 Jahre in Zeile 128 ohne Kennzeichnung | Das Amortisationsbeispiel (Kaufpreis 650 €, Amortisationszeit 10,3 Jahre) enthält keine Quelle für die zugrunde liege… |
-
-### `8ddc1025e45be176ad3a`
-
-**Befund:** Es wird kein regulatorischer Rahmen (z. B. Aufgaben der Bundesnetzagentur) genannt, obwohl das Thema Stromversorgung berührt wird; entsprechende Vorgaben fehlen im Text.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Am heutigen Text geprüft (SHA-256 01a0b2abe713): Die verlangte Quelle steht im Abschnitt „So misst du sauber statt nur kurz draufzuschauen“ inline – „Die [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Metering/artikel.html) erklärt dazu die Rechte der Anschlussnutzer: Bei Zweifeln an der messtechnischen “. Der Befund trifft die heutige Fassung damit nicht mehr.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `ab16029999747466a638`
-
-**Befund:** Die Berechnung mit einem Arbeitspreis von 0,37 €/kWh wird angegeben, ohne dass ein aktueller Preis‑ oder Marktwert belegt wird.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Am heutigen Text geprüft (SHA-256 01a0b2abe713): Die verlangte Quelle steht im Abschnitt „Die Kostenformel, die du wirklich brauchst“ inline – „Der [BDEW](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) nennt für Haushalte im Oktober 2026 einen Durchschnittspreis von 37,3 Cent je kWh.“. Der Befund trifft die heutige Fassung damit nicht mehr.
-
-- Heute in Zeile 104: 0,37 € – gekennzeichnet („modellwert“)
-
-### `b057dee3603e09f494b5`
-
-**Befund:** Das Amortisationsbeispiel (Kaufpreis 650 €, Amortisationszeit 10,3 Jahre) enthält keine Quelle für die zugrunde liegenden Annahmen oder Preise.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Am heutigen Text geprüft (SHA-256 01a0b2abe713): Die verlangte Quelle steht im Abschnitt „Die Kostenformel, die du wirklich brauchst“ inline – „Der [BDEW](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) nennt für Haushalte im Oktober 2026 einen Durchschnittspreis von 37,3 Cent je kWh.“. Der Befund trifft die heutige Fassung damit nicht mehr.
-
-- Heute in Zeile 127: 650 € – **ohne** Kennzeichnung
-- Heute in Zeile 128: 10,3 Jahre – **ohne** Kennzeichnung
-
 ## `2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause`
 
 - Offene Live-Befunde: **2**
@@ -364,36 +330,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-## `2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier`
-
-- Offene Live-Befunde: **2**
-
-| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
-|---|---|---|---|---|
-| `9eb9a90899cc8ca66020` | luecke | 2026-12-08 · 3. Entscheidung | 44 € in Zeile 119 ohne Kennzeichnung · 24 € in Zeile 14 ohne Kennzeichnung | Sparpotenzial‑Beispiele (z. B. DSL‑Tarifwechsel von 44 € auf 24 €) enthalten konkrete Zahlen ohne Quellenangabe. |
-| `d7c3cfb422310cf26ca6` | praezision | 2026-11-11 · 2. Entscheidung | 2.500 € in Zeile 100 gekennzeichnet | Die Aussage, dass die 50‑30‑20‑Regel für ein Nettoeinkommen von 2.500 € realistisch sei, wird ohne Hinweis auf region… |
-
-### `9eb9a90899cc8ca66020`
-
-**Befund:** Sparpotenzial‑Beispiele (z. B. DSL‑Tarifwechsel von 44 € auf 24 €) enthalten konkrete Zahlen ohne Quellenangabe.
-
-**Frühere Entscheidung (2026-12-08):** KI-Autopilot
-
-> [erledigt] Im Artikel sind die genannten Sparpotenziale, z. B. der DSL‑Tarifwechsel von 44 € auf 24 €, in einer Tabelle als „Modell‑Monatsersparnis" gekennzeichnet und damit als Rechenbeispiel ausgewiesen, nicht als nachweisbarer Marktfakt. Damit ist die Angabe als Beispielwert gekennzeichnet und erfordert keine Quelle. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]
-
-- Heute in Zeile 119: 44 € – **ohne** Kennzeichnung
-- Heute in Zeile 14: 24 € – **ohne** Kennzeichnung
-
-### `d7c3cfb422310cf26ca6`
-
-**Befund:** Die Aussage, dass die 50‑30‑20‑Regel für ein Nettoeinkommen von 2.500 € realistisch sei, wird ohne Hinweis auf regionale Unterschiede oder empirische Daten präsentiert.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Am heutigen Text geprüft (SHA-256 905288727fca): Die Zahl steht weiterhin im Artikel, ist aber ausdrücklich als Modell-/Beispielwert gekennzeichnet: „Bei 2.500 € netto heißt das: 1.250 € Fixkosten, 750 € Freizeit, 500 € Sparrate; das ist ein Beispielwert.“. Beanstandet war die Zahl OHNE Kennzeichnung; das trifft nicht mehr zu.
-
-- Heute in Zeile 100: 2.500 € – gekennzeichnet („beispielwert“)
 
 ## `2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub`
 
@@ -517,26 +453,16 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn`
 
-- Offene Live-Befunde: **8**
+- Offene Live-Befunde: **6**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `14a502160c6c539cc949` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Bei Kostensteigerungen wird nur zur Nachfrage geraten; aktuelle Urteile zeigen jedoch, dass Preiserhöhungen (wie bei… |
 | `278d89267d9122a1e9d8` | luecke | 2026-11-11 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Angaben zu gesetzlichen Vorgaben für Warmwassertemperaturen zur Vermeidung von Legionellen werden nicht durch die ber… |
-| `450c3aa629342062825e` | luecke | 2026-11-11 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Aussage, dass Warmwasser der zweitgrößte Kostenposten im Haushalt ist, wird nicht durch eine der bereitgestellten… |
-| `7601167c9f3560093fb0` | luecke | 2026-11-11 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Behauptung, dass Warmwasser in der Heizkostenabrechnung üblicherweise als eigener Block ausgewiesen wird, fehlt e… |
+| `6f15e221c937801bf8c6` | luecke | 2026-12-08 · 1. Entscheidung | nicht mehr im Text: 49 % | Der Ratgeber rät zur Nutzung des eigenen Tarifs für Berechnungen, lässt aber die laut vzbv für 49 % der Haushalte unk… |
 | `7efbcd7a4275fe1577bb` | luecke | 2026-11-11 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Verweise auf die Verbraucherzentrale (Tipps zum Heizkosten sparen, Heizung optimieren) können nicht mit den angegeben… |
 | `955e7ce750cd60cbfb4c` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Annahme einer stabilen Tarifbasis ist riskant, da Anbieter trotz langjähriger Preisgarantien die Belieferung kurz… |
-| `9bb3978a2857df956e0c` | luecke | **neu** | nicht mehr im Text: 49 % | Die Aufforderung zur Nutzung des eigenen Tarifs ignoriert, dass 49 % der Haushalte den Unterschied zwischen teurer Gr… |
-| `cb5a134476563731ba2f` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Kalkulation mit dem eigenen Tarif ist unpräzise, da Marktdaten zeigen, dass Preiserhöhungen (z. B. ExtraEnergie)… |
-
-### `14a502160c6c539cc949`
-
-**Befund:** Bei Kostensteigerungen wird nur zur Nachfrage geraten; aktuelle Urteile zeigen jedoch, dass Preiserhöhungen (wie bei ExtraEnergie) unzulässig sein können und rechtlich angefochten werden sollten.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+| `971a719f94ca492f640e` | luecke | 2026-12-08 · 3. Entscheidung | 0,30 € in Zeile 53 gekennzeichnet | Der Preis von 0,30 € pro Kilowattstunde in der Modellrechnung ist nicht mit einer Quelle belegt. |
+| `f34a58e7513ee2b08339` | luecke | 2026-12-08 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Verlässlichkeit von Tarifen mit Preisgarantien ist aktuell eingeschränkt, da Anbieter wie grüüün die Belieferung… |
 
 ### `278d89267d9122a1e9d8`
 
@@ -548,25 +474,15 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
-### `450c3aa629342062825e`
+### `6f15e221c937801bf8c6`
 
-**Befund:** Die Aussage, dass Warmwasser der zweitgrößte Kostenposten im Haushalt ist, wird nicht durch eine der bereitgestellten Quellen belegt.
+**Befund:** Der Ratgeber rät zur Nutzung des eigenen Tarifs für Berechnungen, lässt aber die laut vzbv für 49 % der Haushalte unklare Unterscheidung zwischen Grundversorgung und Sonderverträgen aus.
 
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
+**Frühere Entscheidung (2026-12-08):** KI-Autopilot
 
-> Am heutigen Text geprüft (SHA-256 e30b40915c72): Die verlangte Quelle steht im Abschnitt „(Einleitung)“ inline – „Über das Jahr kommt viel zusammen: [co2online](https://www.co2online.de/energie-sparen/) beziffert die Wassererwärmung auf rund 16 Prozent des gesamten Haushalts-Energieverbrauchs,“. Der Befund trifft die heutige Fassung damit nicht mehr.
+> [erledigt] Im Artikel steht der Satz "Setze deinen eigenen Tarif ein, um die Ersparnis zu bewerten." als Empfehlung, nicht als behauptete Marktinformation. Die Beanstandung verlangt nur einen ergänzenden Hinweis auf die Unterscheidung von Grundversorgung und Sonderverträgen, ändert aber nichts an einer falschen oder irreführenden Tatsache. Daher ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]
 
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `7601167c9f3560093fb0`
-
-**Befund:** Die Behauptung, dass Warmwasser in der Heizkostenabrechnung üblicherweise als eigener Block ausgewiesen wird, fehlt eine Quellenangabe.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Die Pflicht zur Kostentrennung ist mit der Verordnung belegt: „Bei zentraler Versorgung ist diese Trennung vorgeschrieben: [§ 9 Heizkostenverordnung] verlangt, die gemeinsam entstandenen Kosten einer verbundenen Anlage zu trennen“; § 9 Heizkostenverordnung steht zusätzlich in den Quellen.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+- Im heutigen Text nicht mehr vorhanden: 49 %
 
 ### `7efbcd7a4275fe1577bb`
 
@@ -586,19 +502,23 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
-### `9bb3978a2857df956e0c`
+### `971a719f94ca492f640e`
 
-**Befund:** Die Aufforderung zur Nutzung des eigenen Tarifs ignoriert, dass 49 % der Haushalte den Unterschied zwischen teurer Grundversorgung und Sonderverträgen nicht kennen.
+**Befund:** Der Preis von 0,30 € pro Kilowattstunde in der Modellrechnung ist nicht mit einer Quelle belegt.
 
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
+**Frühere Entscheidung (2026-12-08):** KI-Autopilot
 
-- Im heutigen Text nicht mehr vorhanden: 49 %
+> [erledigt] Im Artikel wird der Preis von 0,30 € pro Kilowattstunde ausdrücklich als frei gewählte Rechenannahme bzw. Modellwert gekennzeichnet („kein Marktpreis, sondern eine Rechenannahme“). Damit ist die fehlende Quellenangabe kein Fehler, sondern bewusst so dargestellt. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]
 
-### `cb5a134476563731ba2f`
+- Heute in Zeile 53: 0,30 € – gekennzeichnet („rechenannahme“)
 
-**Befund:** Die Kalkulation mit dem eigenen Tarif ist unpräzise, da Marktdaten zeigen, dass Preiserhöhungen (z. B. ExtraEnergie) oft unzulässig sind und die Rechenbasis verfälschen.
+### `f34a58e7513ee2b08339`
 
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
+**Befund:** Die Verlässlichkeit von Tarifen mit Preisgarantien ist aktuell eingeschränkt, da Anbieter wie grüüün die Belieferung trotz langfristiger Zusagen eingestellt haben.
+
+**Frühere Entscheidung (2026-12-08):** KI-Autopilot
+
+> [erledigt] Im Artikeltext erscheint die Formulierung "Setze deshalb deinen eigenen Tarif ein:", jedoch wird keinerlei Aussage über die Verlässlichkeit von Preisgarantien oder über den Anbieter grüüün gemacht. Da die beanstandete Aussage im Text nicht vorkommt, ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
@@ -681,42 +601,30 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen`
 
-- Offene Live-Befunde: **3**
+- Offene Live-Befunde: **2**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `16b3b8584ff802803aa9` | luecke | 2026-11-11 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Angaben zum Fremdwährungsentgelt von „fast zwei Prozent“ bei Zahlungen in fremder Währung fehlen jede belegbare Refer… |
-| `f9aff86b6eba71b153a6` | luecke | 2026-11-11 · 2. Entscheidung | 12 % in Zeile 147 ohne Kennzeichnung · 20 % in Zeile 9 ohne Kennzeichnung | Die Angabe, dass Sollzinsen bei Teilzahlung zwischen 12 % und 20 % liegen, ist nicht mit einer Quelle belegt. |
-| `fed9215b770ea4879eda` | luecke | 2026-11-11 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Behauptung, dass eine gute Kreditkarte im Jahr nichts kostet (keine Jahres‑ und keine Fremdwährungsgebühr), wird… |
+| `7ff042b6fe804cdf101b` | praezision | 2026-12-08 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Formulierungen wie „einige Anbieter ohne Auslandsgebühr gehören zu den besten Karten für Reisen“ sind pauschal und oh… |
+| `bec83c4b814183fa1086` | luecke | 2026-12-08 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Aussage, dass die kostenlose Sperr‑Notrufnummer 116 für alle Karten in Deutschland gilt, wird nicht durch eine Qu… |
 
-### `16b3b8584ff802803aa9`
+### `7ff042b6fe804cdf101b`
 
-**Befund:** Angaben zum Fremdwährungsentgelt von „fast zwei Prozent“ bei Zahlungen in fremder Währung fehlen jede belegbare Referenz.
+**Befund:** Formulierungen wie „einige Anbieter ohne Auslandsgebühr gehören zu den besten Karten für Reisen“ sind pauschal und ohne messbare Daten unpräzise.
 
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
+**Frühere Entscheidung (2026-12-08):** KI-Autopilot
 
-> Die unbelegte Spanne „fast zwei Prozent“ ist weg. Der Einstieg nennt sie nur noch als Größe im gekennzeichneten Modellfall („Für viele ist die Kreditkarte eine unsichtbare Gebührenquelle im Modellfall. Zwölf Euro im Jahr hier, zwei Prozent im Ausland dort.“); die Entscheidungskriterien stehen ohne Prozentsatz in der Liste.
+> [korrigiert] Im Text steht die pauschale Aussage „Anbieter ohne Auslandsgebühr gibt es einige. Für Reisende sind sie deshalb einen genauen Blick wert.“ Sie enthält keine messbaren Daten und ist damit unpräzise. Deshalb muss die Formulierung abgeschwächt oder als Hinweis gekennzeichnet werden. [KI-Autopilot (groq); Text minimal korrigiert]
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
-### `f9aff86b6eba71b153a6`
+### `bec83c4b814183fa1086`
 
-**Befund:** Die Angabe, dass Sollzinsen bei Teilzahlung zwischen 12 % und 20 % liegen, ist nicht mit einer Quelle belegt.
+**Befund:** Die Aussage, dass die kostenlose Sperr‑Notrufnummer 116 für alle Karten in Deutschland gilt, wird nicht durch eine Quelle gestützt.
 
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
+**Frühere Entscheidung (2026-12-08):** KI-Autopilot
 
-> Die Spanne „12 % bis 20 %“ steht nicht mehr im Artikel; die Passage sagt jetzt „Die Sollzinsen stehen im Preisverzeichnis und sind in der Regel hoch“ und verweist damit auf die individuelle Vertragsunterlage statt auf eine unbelegte Marktspanne.
-
-- Heute in Zeile 147: 12 % – **ohne** Kennzeichnung
-- Heute in Zeile 9: 20 % – **ohne** Kennzeichnung
-
-### `fed9215b770ea4879eda`
-
-**Befund:** Die Behauptung, dass eine gute Kreditkarte im Jahr nichts kostet (keine Jahres‑ und keine Fremdwährungsgebühr), wird ohne jegliche Quelle angegeben.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Die Pauschalaussage ist entschärft: „Eine gute Kreditkarte kann im Jahr ohne Jahresgebühr auskommen und außerhalb Europas ohne Zusatzentgelt funktionieren – der Preis sitzt im Fremdwährungsentgelt und in der Teilzahlung.“ Die Kurzantwort sagt „kann dich im Jahr nichts kosten: Es gibt Karten ohne …“.
+> [erledigt] Der Befund schlägt lediglich eine ergänzende Quellenangabe vor. Da die Information zur Sperr-Notrufnummer 116 116 sachlich korrekt ist und durch das Fehlen einer expliziten Quelle nicht irreführend wird, ist gemäß Regel 1c keine Korrektur erforderlich. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
@@ -790,35 +698,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 - Heute in Zeile 174: 2,8 % – **ohne** Kennzeichnung
 
-## `2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler`
-
-- Offene Live-Befunde: **2**
-
-| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
-|---|---|---|---|---|
-| `81c6a707139046b83ccd` | luecke | 2026-11-11 · 3. Entscheidung | 14,9 % in Zeile 44 ohne Kennzeichnung | Der Ratgeber empfiehlt die Revision von Fixkosten, lässt aber die drastische Preissteigerung bei Energie von +14,9 %… |
-| `8cc00288af8a1f2b02d8` | veraltet | 2026-11-11 · 3. Entscheidung | 2,8 % in Zeile 44 ohne Kennzeichnung | Die Budget-Tipps berücksichtigen nicht die aktuelle Inflationsrate von 2,8 % (Stand Oktober 2026), was die Kaufkraft-… |
-
-### `81c6a707139046b83ccd`
-
-**Befund:** Der Ratgeber empfiehlt die Revision von Fixkosten, lässt aber die drastische Preissteigerung bei Energie von +14,9 % unerwähnt, die ein wesentlicher Treiber der Haushaltsausgaben ist.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Am heutigen Text geprüft (SHA-256 5708f03841d4): Die verlangte Quelle steht im Abschnitt „Warum diese Frugalismus-Tipps dein Mindset verändern“ inline – „**Hinweis zum Stand der Preise:** Im Oktober 2026 lagen die Verbraucherpreise um **+2,8 %** über dem Vorjahr, Energie um **+14,9 %** und Nahrungsmittel um **+0,4 %** ([Statistische“. Der Befund trifft die heutige Fassung damit nicht mehr.
-
-- Heute in Zeile 44: 14,9 % – **ohne** Kennzeichnung
-
-### `8cc00288af8a1f2b02d8`
-
-**Befund:** Die Budget-Tipps berücksichtigen nicht die aktuelle Inflationsrate von 2,8 % (Stand Oktober 2026), was die Kaufkraft-Annahmen im Haushaltsbuch beeinflusst.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Am heutigen Text geprüft (SHA-256 5708f03841d4): Die verlangte Quelle steht im Abschnitt „Warum diese Frugalismus-Tipps dein Mindset verändern“ inline – „**Hinweis zum Stand der Preise:** Im Oktober 2026 lagen die Verbraucherpreise um **+2,8 %** über dem Vorjahr, Energie um **+14,9 %** und Nahrungsmittel um **+0,4 %** ([Statistische“. Der Befund trifft die heutige Fassung damit nicht mehr.
-
-- Heute in Zeile 44: 2,8 % – **ohne** Kennzeichnung
-
 ## `2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort`
 
 - Offene Live-Befunde: **1**
@@ -851,34 +730,25 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
-## `2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag`
-
-- Offene Live-Befunde: **1**
-
-| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
-|---|---|---|---|---|
-| `f6de6b078d49f9d42e0e` | praezision | 2026-11-11 · 3. Entscheidung | 0,4 % in Zeile 38 ohne Kennzeichnung | Beim Fokus auf Lebensmittelplanung fehlt der Hinweis auf die vergleichsweise moderate Preissteigerung von +0,4 % bei… |
-
-### `f6de6b078d49f9d42e0e`
-
-**Befund:** Beim Fokus auf Lebensmittelplanung fehlt der Hinweis auf die vergleichsweise moderate Preissteigerung von +0,4 % bei Nahrungsmitteln, was diesen Hebel gegenüber den stark steigenden Energiekosten relativiert.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Am heutigen Text geprüft (SHA-256 86d47ae20559): Die verlangte Quelle steht im Abschnitt „(Einleitung)“ inline – „**Damit du die Summe richtig einordnest:** Die Inflationsrate lag im Oktober 2026 bei **+2,8 %** ([Statistisches Bundesamt](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verb“. Der Befund trifft die heutige Fassung damit nicht mehr.
-
-- Heute in Zeile 38: 0,4 % – **ohne** Kennzeichnung
-
 ## `2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser`
 
-- Offene Live-Befunde: **4**
+- Offene Live-Befunde: **3**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
+| `7a87eaaa2b863ba8cc46` | luecke | 2026-12-08 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Ein relevanter regulatorischer Rahmen (z. B. Vorgaben der Bundesnetzagentur oder BDEW) wird nicht genannt, obwohl die… |
 | `9d67a5e6bd11212c7c1e` | praezision | 2026-11-11 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Aussage, dass bestimmte Gerätegruppen (TV‑Ecke, Homeoffice, alte Audio‑Technik) zuerst zu senken „lohnt“, wird oh… |
-| `a54abc1cad73d20fb689` | luecke | 2026-11-11 · 1. Entscheidung | 32 € in Zeile 29 ohne Kennzeichnung | Die konkreten Jahreskosten (z. B. 32 € für 10 W Standby) beruhen auf dem nicht belegten Strompreis und werden nicht a… |
-| `a7d1cf6485921e117919` | luecke | 2026-11-11 · 1. Entscheidung | 37,3 Cent in Zeile 51 gekennzeichnet | Der angegebene durchschnittliche Strompreis von 37,3 Cent/kWh (BDEW‑Schnitt) wird ohne Quellenangabe genannt. |
 | `a7f69a854430d62a4a3e` | luecke | 2026-11-11 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Empfehlung, dass ein günstigerer Arbeitspreis der zweite wichtigste Hebel sei, fehlt jede Quelle oder regulatoris… |
+
+### `7a87eaaa2b863ba8cc46`
+
+**Befund:** Ein relevanter regulatorischer Rahmen (z. B. Vorgaben der Bundesnetzagentur oder BDEW) wird nicht genannt, obwohl die Fundstelle darauf hinweist, dass solche Vorgaben existieren.
+
+**Frühere Entscheidung (2026-12-08):** KI-Autopilot
+
+> [erledigt] Im Artikel wird kein Hinweis auf Vorgaben der Bundesnetzagentur oder ähnlicher regulatorischer Rahmen gegeben; die Beanstandung bezieht sich nur auf das Fehlen einer solchen Angabe, nicht auf eine falsche Aussage im Text. Daher ist das Urteil erledigt. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ### `9d67a5e6bd11212c7c1e`
 
@@ -889,26 +759,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 > Die Reihenfolge ist keine Behauptung mehr, sondern folgt der Rechentabelle (1/5/10/20/30 Watt mit Jahresverbrauch und Kosten bei 0,37 €/kWh), samt Einordnung „Ein Ladegerät mit 0,1 Watt Leerlauf lohnt keine Mühe“. Der Leser kann die Gruppen selbst nachrechnen.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `a54abc1cad73d20fb689`
-
-**Befund:** Die konkreten Jahreskosten (z. B. 32 € für 10 W Standby) beruhen auf dem nicht belegten Strompreis und werden nicht als Modellrechnung gekennzeichnet.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Die Rechnung ist als Modell gekennzeichnet: „10 Watt rund um die Uhr entsprechen 87,6 kWh und bei 0,37 €/kWh rund 32 € im Jahr (Rechenbeispiel)“, dazu die Tabelle mit dem Rechenweg. Der Preis ist Rechenwert mit BDEW-Beleg.
-
-- Heute in Zeile 29: 32 € – **ohne** Kennzeichnung
-
-### `a7d1cf6485921e117919`
-
-**Befund:** Der angegebene durchschnittliche Strompreis von 37,3 Cent/kWh (BDEW‑Schnitt) wird ohne Quellenangabe genannt.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Am heutigen Text geprüft (SHA-256 0964b3927ad1): Die verlangte Quelle steht im Abschnitt „So rechnest du wenige Watt in Jahreskosten um“ inline – „Der BDEW-Schnitt von 37,3 Cent pro kWh{{< beleg kennzahl="bdew-haushaltsstrompreis" kurz="BDEW" >}} dient hier nur als Rechenwert.“. Der Befund trifft die heutige Fassung damit nicht mehr.
-
-- Heute in Zeile 51: 37,3 Cent – gekennzeichnet („beispielwert“)
 
 ### `a7f69a854430d62a4a3e`
 
@@ -1020,20 +870,20 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `6ad7358a9afcfef3babb` | praezision | 2026-11-11 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Angabe, dass Preisalarme keinen Tiefstpreis garantieren, wird nicht durch konkrete Zahlen oder Vergleichsstudien belegt. |
+| `33278b9e7942ebfdbbac` | luecke | 2026-12-08 · 2. Entscheidung | 14 Tage in Zeile 14 gekennzeichnet | Definition des Begriffs „Last Minute“ (maximal 14 Tage zwischen Buchung und Abreise) wird mit dem Deutschen Reiseverb… |
 | `74ebb28f8045ce060b8e` | luecke | **neu** | 50 % in Zeile 10 ohne Kennzeichnung | Keine Quelle für die Angabe, dass Nachlässe von bis zu 50 % nur Einzelfälle sind. |
-| `7c375a3e1a9bfab1468c` | luecke | 2026-11-11 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Hinweis auf § 651r BGB (Insolvenzsicherung bei Pauschalreisen) enthält keinen Verweis auf eine Rechtsquelle oder Verb… |
-| `ea11d36614fa115503b4` | luecke | 2026-11-11 · 1. Entscheidung | 50 % in Zeile 10 ohne Kennzeichnung | Behauptung, dass Nachlässe von bis zu 50 % nur Einzelfälle sind, wird ohne Quellenangabe präsentiert. |
+| `b214cb80ab95948456fe` | luecke | 2026-12-08 · 1. Entscheidung | 14 Tage in Zeile 14 gekennzeichnet | Keine Quelle für die Definition von „Last Minute“ als maximal 14 Tage zwischen Buchung und Abreise. |
+| `f7b1c869dd8e442eaf16` | praezision | 2026-12-08 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Aussage, dass der „beste Zeitpunkt zum Buchen“ ein Modellwert sei, bleibt vage und ohne messbare Daten oder Studien u… |
 
-### `6ad7358a9afcfef3babb`
+### `33278b9e7942ebfdbbac`
 
-**Befund:** Angabe, dass Preisalarme keinen Tiefstpreis garantieren, wird nicht durch konkrete Zahlen oder Vergleichsstudien belegt.
+**Befund:** Definition des Begriffs „Last Minute“ (maximal 14 Tage zwischen Buchung und Abreise) wird mit dem Deutschen Reiseverband angegeben, jedoch fehlt ein Nachweis.
 
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
+**Frühere Entscheidung (2026-12-08):** KI-Autopilot
 
-> Der Befund verlangt Messdaten für eine Einschränkung. Der Text behauptet keine Wirkung, er begrenzt sie: „Ein Preisalarm ist ein Hinweis, aber kein Beleg für den niedrigsten verfügbaren Preis“, in der Werkzeug-Tabelle „versprechen keinen Tiefstpreis“. Eine Wirkungsstudie ist für diese Grenze nicht zu führen; Befund abgelehnt.
+> [erledigt] Im Artikel wird die Angabe von maximal 14 Tagen zwischen Buchung und Abreise ausdrücklich als Modellwert gekennzeichnet („das ist ein Modellwert“). Damit wird die Definition nicht als gesicherte Marktinformation präsentiert, sondern als Beispiel, sodass der fehlende Nachweis nicht als Fehler gilt. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]
 
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+- Heute in Zeile 14: 14 Tage – gekennzeichnet („modellwert“)
 
 ### `74ebb28f8045ce060b8e`
 
@@ -1043,25 +893,25 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 - Heute in Zeile 10: 50 % – **ohne** Kennzeichnung
 
-### `7c375a3e1a9bfab1468c`
+### `b214cb80ab95948456fe`
 
-**Befund:** Hinweis auf § 651r BGB (Insolvenzsicherung bei Pauschalreisen) enthält keinen Verweis auf eine Rechtsquelle oder Verbraucherzentrale‑Information.
+**Befund:** Keine Quelle für die Definition von „Last Minute“ als maximal 14 Tage zwischen Buchung und Abreise.
 
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
+**Frühere Entscheidung (2026-12-08):** KI-Autopilot
 
-> Trifft nicht zu: Der Artikel verlinkt den Gesetzestext direkt am Satz – „§ 651r BGB regelt den Sicherungsschein … ([Gesetzestext](https://www.gesetze-im-internet.de/bgb/__651r.html))“ – und führt dieselbe URL in den Quellen.
+> [erledigt] Im Artikel wird die Definition von „Last Minute“ mit dem Hinweis auf den Deutschen Reiseverband und das ZDF angegeben und ausdrücklich als Modellwert gekennzeichnet. Damit ist die Aussage nicht als unbelegte Marktfaktendarstellung zu werten, sondern als beispielhafte Angabe mit Quelle. Der Befund ist daher nicht zutreffend. [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]
+
+- Heute in Zeile 14: 14 Tage – gekennzeichnet („modellwert“)
+
+### `f7b1c869dd8e442eaf16`
+
+**Befund:** Aussage, dass der „beste Zeitpunkt zum Buchen“ ein Modellwert sei, bleibt vage und ohne messbare Daten oder Studien untermauert.
+
+**Frühere Entscheidung (2026-12-08):** KI-Autopilot
+
+> [erledigt] Im Text wird der beste Zeitpunkt zum Buchen ausdrücklich als Modellwert bzw. Beispielwert gekennzeichnet (z. B. „zwei Wochen vor Abreise; das ist ein Modellwert“). Damit ist die Aussage nicht als gesicherte Markt‑Fakt‑Behauptung dargestellt, sondern als Modellwert, sodass der Befund keine Korrektur erfordert. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `ea11d36614fa115503b4`
-
-**Befund:** Behauptung, dass Nachlässe von bis zu 50 % nur Einzelfälle sind, wird ohne Quellenangabe präsentiert.
-
-**Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
-
-> Die Passage ist an die Fundstelle gebunden und ohne Zahlenversprechen: „Nachlässe von bis zu 50 % sind Einzelfälle, keine verlässliche Erwartung“ mit Link auf die Einordnung zu Last-Minute-Angeboten. Die frühere Modellwert-Formulierung ist entfernt; der Befund trifft die heutige Fassung nicht mehr.
-
-- Heute in Zeile 10: 50 % – **ohne** Kennzeichnung
 
 ## `2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig`
 
@@ -1344,13 +1194,32 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten`
 
-- Offene Live-Befunde: **3**
+- Offene Live-Befunde: **6**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
+| `0bc3c32748dd7fd7b2be` | luecke | **neu** | nicht mehr im Text: 49 % | Für die behauptete volle Kontrolle fehlt der Hinweis auf den Unterschied zwischen Grundversorgung und Sonderverträgen… |
+| `188eeb2e94dcb37798ce` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Das Versprechen stabiler Fixkosten durch die Energieklasse ignoriert das Marktrisiko plötzlicher Lieferstopps trotz l… |
 | `1dc0f20f9ab3a6b783bc` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Behauptung, dass ein fehlender Ausweis zu empfindlichen Bußgeldern führt, fehlt eine belegbare Quelle. |
 | `7b94ca07b36c0b7cb1cc` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Aussage, dass Baudenkmäler von der Ausweispflicht befreit sind, wird nicht durch die angegebene Quelle gestützt. |
+| `d80fab5e57c1d253cfec` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Modellrechnung suggeriert kalkulierbare Kosten, lässt aber das Risiko unzulässiger Preiserhöhungen durch Anbieter… |
 | `ee321fa37210590f7e9b` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Keine Quelle für die Angabe, dass ein Energieausweis ein volles Jahrzehnt gültig ist, sofern keine größeren Umbauten… |
+
+### `0bc3c32748dd7fd7b2be`
+
+**Befund:** Für die behauptete volle Kontrolle fehlt der Hinweis auf den Unterschied zwischen Grundversorgung und Sonderverträgen, den 49 % der Haushalte nicht kennen.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Im heutigen Text nicht mehr vorhanden: 49 %
+
+### `188eeb2e94dcb37798ce`
+
+**Befund:** Das Versprechen stabiler Fixkosten durch die Energieklasse ignoriert das Marktrisiko plötzlicher Lieferstopps trotz langfristiger Preisgarantien.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ### `1dc0f20f9ab3a6b783bc`
 
@@ -1368,6 +1237,14 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
+### `d80fab5e57c1d253cfec`
+
+**Befund:** Die Modellrechnung suggeriert kalkulierbare Kosten, lässt aber das Risiko unzulässiger Preiserhöhungen durch Anbieter außer Acht.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
 ### `ee321fa37210590f7e9b`
 
 **Befund:** Keine Quelle für die Angabe, dass ein Energieausweis ein volles Jahrzehnt gültig ist, sofern keine größeren Umbauten erfolgen.
@@ -1378,13 +1255,32 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken`
 
-- Offene Live-Befunde: **3**
+- Offene Live-Befunde: **6**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
+| `160952f2b75799295e08` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt ken… |
+| `1f858dcbf40cca0ffc49` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Aussage zu dauerhaft stabilen Kosten ignoriert die aktuellen wettbewerblichen und regulatorischen Herausforderung… |
 | `372bb51051e8bd7c5f71` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Viele Anbieter belohnen einen niedrigen Verbrauch mit besseren Konditionen |
 | `7e6087a4117a857a92c8` | luecke | **neu** | 140 € in Zeile 34 ohne Kennzeichnung | Durch diese zwei Maßnahmen sparst du in dieser Beispielrechnung jährlich rund 140 € |
+| `97a5ffcafe13478133a4` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Bei der Analyse der Jahresabrechnung fehlt der Hinweis, dass Preiserhöhungen rechtlich unzulässig sein können und erf… |
 | `e28b4ad1f6d608d2ec77` | luecke | **neu** | 100 € in Zeile 34 ohne Kennzeichnung · 140 € in Zeile 34 ohne Kennzeichnung · 8 % in Zeile 34 ohne Kennzeichnung | Strom (LED‑Umrüstung) \| 100 € – 140 € \| etwa 8 % |
+
+### `160952f2b75799295e08`
+
+**Befund:** Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `1f858dcbf40cca0ffc49`
+
+**Befund:** Die Aussage zu dauerhaft stabilen Kosten ignoriert die aktuellen wettbewerblichen und regulatorischen Herausforderungen auf den Energiemärkten.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ### `372bb51051e8bd7c5f71`
 
@@ -1401,6 +1297,14 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
 - Heute in Zeile 34: 140 € – **ohne** Kennzeichnung
+
+### `97a5ffcafe13478133a4`
+
+**Befund:** Bei der Analyse der Jahresabrechnung fehlt der Hinweis, dass Preiserhöhungen rechtlich unzulässig sein können und erfolgreich beklagt werden (Fall ExtraEnergie).
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ### `e28b4ad1f6d608d2ec77`
 
@@ -1609,14 +1513,34 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar`
 
-- Offene Live-Befunde: **4**
+- Offene Live-Befunde: **8**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
+| `294a7c7c900cfc2ad45e` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Eine Preisgarantie bietet keine absolute Sicherheit; Anbieter wie 'grüüün' stellten trotz 10-jähriger Garantie die Be… |
+| `bd24be597976801c89c2` | luecke | **neu** | nicht mehr im Text: 49 % | Die Unkenntnis über Tarifunterschiede ist ein quantifizierbares Marktrisiko: 49 % der Haushalte kennen den Unterschie… |
 | `c08b944bb13dd55b2193` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Erklärung, dass Ökostromtarif den Verbrauch Strom aus grünen Quellen zuordnet, aber nicht exakt liefert, ohne Quellen… |
+| `e794266c45e96d579c02` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Die Markttransparenz wird Ende 2026 durch die neue HEDWIG-Festlegung der Bundesnetzagentur zur Veröffentlichung von E… |
 | `e8fda8bf680cbcccf982` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Aussage, dass im Jahr 2026 viele Zähler digital sind |
+| `eba3aa50dc083b67f7ed` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Garantien schützen nicht faktisch vor Preissprüngen, da Anbieter (z. B. ExtraEnergie) unzulässige Erhöhungen vornahme… |
 | `f4d56a75ae2d0043e372` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Preisgarantie‑Definitionen (Voll‑ vs. Nettopreisgarantie) ohne klare Quellenangabe |
 | `f51de60f63472dd2c3dc` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Behauptung, dass Neukunden‑Boni meist nur im ersten Jahr gelten und danach die Preise stark steigen |
+
+### `294a7c7c900cfc2ad45e`
+
+**Befund:** Eine Preisgarantie bietet keine absolute Sicherheit; Anbieter wie 'grüüün' stellten trotz 10-jähriger Garantie die Belieferung kurzfristig ein.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `bd24be597976801c89c2`
+
+**Befund:** Die Unkenntnis über Tarifunterschiede ist ein quantifizierbares Marktrisiko: 49 % der Haushalte kennen den Unterschied zwischen Grundversorgung und Sondervertrag nicht.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Im heutigen Text nicht mehr vorhanden: 49 %
 
 ### `c08b944bb13dd55b2193`
 
@@ -1626,9 +1550,25 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
+### `e794266c45e96d579c02`
+
+**Befund:** Die Markttransparenz wird Ende 2026 durch die neue HEDWIG-Festlegung der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten regulatorisch verschärft.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
 ### `e8fda8bf680cbcccf982`
 
 **Befund:** Aussage, dass im Jahr 2026 viele Zähler digital sind
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `eba3aa50dc083b67f7ed`
+
+**Befund:** Garantien schützen nicht faktisch vor Preissprüngen, da Anbieter (z. B. ExtraEnergie) unzulässige Erhöhungen vornahmen, die gerichtlich gestoppt werden mussten.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
@@ -1804,13 +1744,8 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden ec052a0155f98740a3b
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ee3a722844f4b84b84b8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 991bda7b2298b751f4e6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ae71596724d7a243217b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8ddc1025e45be176ad3a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ab16029999747466a638 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b057dee3603e09f494b5 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 91894b9b1535765acdca --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f7b9c93c6a9be1368b06 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9eb9a90899cc8ca66020 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden d7c3cfb422310cf26ca6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d5fb8c9586bba14c7d5c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden dc6c6317742d5982ffa4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8f979be0c97c3b1b430f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -1821,14 +1756,12 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3e0c5fa74179e97866b
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ae90ebae2842ff9f97f1 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden fcb8168c18bd423c5180 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3ad12cdcf94bd8459bd8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 14a502160c6c539cc949 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 278d89267d9122a1e9d8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 450c3aa629342062825e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7601167c9f3560093fb0 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6f15e221c937801bf8c6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7efbcd7a4275fe1577bb --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 955e7ce750cd60cbfb4c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9bb3978a2857df956e0c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden cb5a134476563731ba2f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 971a719f94ca492f640e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f34a58e7513ee2b08339 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1cc830a25d3ae505dd0e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 32f827af8f4695488e97 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 642d9c53e557ff642257 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -1836,22 +1769,17 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8230373c2c33722d66d
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden efee7b0cefffa501cc57 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden dc1e5d50a58f50e0ade1 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden def8ad23c34566c795fe --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 16b3b8584ff802803aa9 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden f9aff86b6eba71b153a6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden fed9215b770ea4879eda --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7ff042b6fe804cdf101b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden bec83c4b814183fa1086 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 20c08cb650ef6e24af64 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6aafb23c0c6dbb06ce3b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 24f05ddc03ffdd50118f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4816322f061dfdc03bcd --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7017065ee7c74c7ae452 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 81c6a707139046b83ccd --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8cc00288af8a1f2b02d8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3a607c5a8d1ea38f6b9c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 009906e47bcc8265b36a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden f6de6b078d49f9d42e0e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7a87eaaa2b863ba8cc46 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9d67a5e6bd11212c7c1e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden a54abc1cad73d20fb689 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden a7d1cf6485921e117919 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a7f69a854430d62a4a3e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3eab428a91b1b16b7df8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7da9383cbc6a45e1a3ac --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -1860,10 +1788,10 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden cbc90c8599328f2fab9
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden dc5ff05c5dda79d01373 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 06bc5a6bc11098317697 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 471944cae24a034c7c00 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6ad7358a9afcfef3babb --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 33278b9e7942ebfdbbac --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 74ebb28f8045ce060b8e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7c375a3e1a9bfab1468c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ea11d36614fa115503b4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b214cb80ab95948456fe --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f7b1c869dd8e442eaf16 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2d01dc2629ad9c81f569 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2eaf11bd229f7172ddeb --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3fd64026f55df4965cc9 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -1886,11 +1814,17 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden a74029dd4e284794d69
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4d0125136c5b940946e4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7c2624072c861d136c96 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d9d3004fbc05895c3f79 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0bc3c32748dd7fd7b2be --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 188eeb2e94dcb37798ce --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1dc0f20f9ab3a6b783bc --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7b94ca07b36c0b7cb1cc --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d80fab5e57c1d253cfec --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ee321fa37210590f7e9b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 160952f2b75799295e08 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1f858dcbf40cca0ffc49 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 372bb51051e8bd7c5f71 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7e6087a4117a857a92c8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 97a5ffcafe13478133a4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e28b4ad1f6d608d2ec77 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5c63bac8285f4680dae4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1eae5c7e2bbd95a3362c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -1908,8 +1842,12 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden fbf03940d647d086613
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 381dd90113dd1ee72f39 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6f4b591e9cadb27adf49 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cf60024b74a5e86b50c0 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 294a7c7c900cfc2ad45e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden bd24be597976801c89c2 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c08b944bb13dd55b2193 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e794266c45e96d579c02 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e8fda8bf680cbcccf982 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden eba3aa50dc083b67f7ed --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f4d56a75ae2d0043e372 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f51de60f63472dd2c3dc --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4284fd2d9c9005e7af8f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"

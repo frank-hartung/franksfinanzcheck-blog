@@ -1,11 +1,11 @@
 # Faktenfrische: Energie sparen: Welche kleinen Änderungen sich im Alltag
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-08 15:52 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-09 18:21 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** frisch geprüft vor 25 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **Fälligkeit:** frisch geprüft vor 26 Tagen (Intervall 30 Tage) (Klasse: saisonal)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Kleine Energiespar‑Tricks, Energiespar, Stromkosten senken, Energie sparen, Änderungen, Frugalismus, Geld sparen, minimalistisch leben, Strompreis, Gaspreis, Energie, Heizkosten
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
@@ -43,16 +43,13 @@
 - · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
 - Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html>
 
-### Bundesnetzagentur leitet Aufsichtsverfahren gegen Energielieferanten ein
-
-- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
-- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261020_VerfahrenEnergie.html>
-
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: gemini: HTTPError; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare: HTTPError
+Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **praezision** – Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht.
+- **luecke** – Bei der Analyse der Jahresabrechnung fehlt der Hinweis, dass Preiserhöhungen rechtlich unzulässig sein können und erfolgreich beklagt werden (Fall ExtraEnergie).
+- **praezision** – Die Aussage zu dauerhaft stabilen Kosten ignoriert die aktuellen wettbewerblichen und regulatorischen Herausforderungen auf den Energiemärkten.
 
 ## Offene GEO-Punkte
 

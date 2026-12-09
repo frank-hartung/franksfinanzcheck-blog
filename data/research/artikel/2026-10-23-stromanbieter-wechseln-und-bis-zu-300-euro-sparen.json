@@ -1,16 +1,16 @@
 {
   "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
   "titel": "Stromanbieter wechseln: Tarife prüfen und Kosten senken",
-  "erzeugt": "2026-12-08 15:52 UTC",
+  "erzeugt": "2026-12-09 18:22 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
-    "alter_tage": 40,
+    "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
+    "alter_tage": 41,
     "intervall": 45,
     "frist": "2026-12-13",
-    "restlaufzeit": 5
+    "restlaufzeit": 4
   },
   "geo": {
     "punkte": 6,
@@ -91,26 +91,38 @@
       "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
       "rang": 9,
       "zitierbar": false
-    },
-    {
-      "titel": "Bundesnetzagentur leitet Aufsichtsverfahren gegen Energielieferanten ein",
-      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261020_VerfahrenEnergie.html",
-      "datum": "",
-      "quelle": "Bundesnetzagentur – Pressemitteilungen",
-      "kanal": "rss",
-      "auszug": "",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
-      "rang": 9,
-      "zitierbar": false
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Der Artikel vernachlässigt die Einordnung der Grundversorgung; laut vzbv kennen 49 % der Haushalte den Unterschied zum Sondervertrag nicht, was für die Bewertung des Sparpotenzials entscheidend ist.",
+      "stelle": "Ob du sparst, hängt von deinem alten Tarif, deinem Verbrauch und dem neuen Angebot ab.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Preisgarantien (selbst über 10 Jahre) schützen nicht vor einer kurzfristigen Einstellung der Belieferung durch den Anbieter, wie der Fall der Marke grüüün zum 31.10.2026 belegt.",
+      "stelle": "Eine Garantie schützt nur die Preisteile, die sie ausdrücklich umfasst.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Hinweis auf kollektiven Rechtsschutz fehlt; Sammelklagen gegen unzulässige Preiserhöhungen waren im Oktober 2026 (Urteil gegen ExtraEnergie) erfolgreich.",
+      "stelle": "Reagiert der Anbieter nicht, ist ein Beschwerde- und Schlichtungsverfahren möglich (Q2).",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Ersatzversorgung greift nicht nur bei Insolvenz, sondern auch bei einseitiger Einstellung der Belieferung durch den Anbieter (z. B. Münch Energie zum 31.10.2026).",
+      "stelle": "Die Versorgung ist über die Ersatzversorgung gesichert, dein vorausgezahltes Geld nicht.",
+      "beleg": ""
+    }
+  ],
   "fehler": [
     "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
   ],
   "fassung_sha256": "02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6",
   "text_sha256": "78ceade81917b96ffa01ebc3c025531d5ab5db0a9f6217ff974fbbfb8f76258d",
-  "fachpruefung": "Fehler: gemini: HTTPError; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare: HTTPError"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

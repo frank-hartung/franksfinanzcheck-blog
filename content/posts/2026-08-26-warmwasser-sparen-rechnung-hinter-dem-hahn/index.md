@@ -80,7 +80,7 @@ Der Posten ist deshalb so schwer zu greifen, weil er an mehreren Stellen gleichz
 
 Wie dein Warmwasser entsteht, entscheidet über die Rechnung. Es gibt zwei Grundwege.
 
-**Zentral über die Heizung.** Ein Kessel, eine Therme oder eine [Wärmepumpe](../../posts/2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig/) erwärmt das Wasser in einem Speicher. Der Verbrauch erscheint auf der Heizkostenabrechnung, oft als eigener Block mit einer eigenen Zahl.
+**Zentral über die Heizung.** Ein Kessel, eine Therme oder eine [Wärmepumpe](../../posts/2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig/) erwärmt das Wasser in einem Speicher. Der Verbrauch kann auf der Heizkostenabrechnung erscheinen, zum Beispiel als eigener Block.
 
 **Dezentral im Gerät.** Ein Durchlauferhitzer oder ein Boiler erwärmt das Wasser direkt dort, wo du es brauchst. Der Verbrauch erscheint auf deiner Stromrechnung. Bei Durchlauferhitzern fällt das an der Stromrechnung auf, weil die Leistungsaufnahme hoch ist.
 
@@ -90,7 +90,7 @@ Wichtig ist, dass du weißt, welcher Weg in [deiner Wohnung](../../posts/2026-09
 
 Bei zentraler Versorgung ist diese Trennung vorgeschrieben: [§ 9 Heizkostenverordnung](https://www.gesetze-im-internet.de/heizkostenv/__9.html) verlangt, die gemeinsam entstandenen Kosten einer verbundenen Anlage in einen Heiz- und einen Warmwasseranteil aufzuteilen. Die Warmwassermenge soll dafür mit einem Wärmezähler gemessen werden; Ersatzformeln sind nur bei unzumutbarem Aufwand zulässig. Verteilt werden beide Anteile getrennt – Wärme nach § 7, Warmwasser nach § 8.
 
-Diese Trennung hat einen praktischen Vorteil: Du kannst deinen Anteil ablesen und mit anderen Jahren vergleichen. Steigt der Wert deutlich, ohne dass sich dein Verhalten geändert hat, lohnt die Nachfrage bei der Verwaltung oder beim Vermieter. Was du selbst steuern kannst und was Sache der Anlagentechnik bleibt, beschreibt die Verbraucherzentrale im Ratgeber [Kosten für Warmwasser senken](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/kosten-fuer-warmwasser-senken-das-koennen-sie-als-hausbesitzer-tun-17755).
+Diese Trennung hat einen praktischen Vorteil: Du kannst deinen Anteil ablesen und mit anderen Jahren vergleichen. Steigt der Wert deutlich, ohne dass sich dein Verhalten geändert hat, kann es sinnvoll sein, bei der Verwaltung oder beim Vermieter nachzufragen; das ist ein Hinweis. Was du selbst steuern kannst und was Sache der Anlagentechnik bleibt, beschreibt die Verbraucherzentrale im Ratgeber [Kosten für Warmwasser senken](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/kosten-fuer-warmwasser-senken-das-koennen-sie-als-hausbesitzer-tun-17755).
 
 ## Die vier Stellschrauben
 

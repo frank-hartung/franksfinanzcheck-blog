@@ -1,16 +1,16 @@
 {
   "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
   "titel": "Energie sparen: Welche kleinen Änderungen sich im Alltag",
-  "erzeugt": "2026-12-08 15:52 UTC",
+  "erzeugt": "2026-12-09 18:21 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
-    "alter_tage": 25,
+    "grund": "frisch geprüft vor 26 Tagen (Intervall 30 Tage)",
+    "alter_tage": 26,
     "intervall": 30,
     "frist": "2026-12-13",
-    "restlaufzeit": 5
+    "restlaufzeit": 4
   },
   "geo": {
     "punkte": 6,
@@ -91,26 +91,32 @@
       "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
       "rang": 9,
       "zitierbar": false
-    },
-    {
-      "titel": "Bundesnetzagentur leitet Aufsichtsverfahren gegen Energielieferanten ein",
-      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261020_VerfahrenEnergie.html",
-      "datum": "",
-      "quelle": "Bundesnetzagentur – Pressemitteilungen",
-      "kanal": "rss",
-      "auszug": "",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
-      "rang": 9,
-      "zitierbar": false
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "praezision",
+      "text": "Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht.",
+      "stelle": "Ermittle deinen Preis pro Kilowattstunde inklusive aller Grundgebühren. Vergleiche diesen Wert mit aktuellen Angeboten, um Einsparungen zu finden.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Bei der Analyse der Jahresabrechnung fehlt der Hinweis, dass Preiserhöhungen rechtlich unzulässig sein können und erfolgreich beklagt werden (Fall ExtraEnergie).",
+      "stelle": "Analysiere deinen aktuellen Energieverbrauch anhand der letzten Jahresabrechnung. Notiere dir die verbrauchten Kilowattstunden und den fälligen Euro‑Betrag.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Aussage zu dauerhaft stabilen Kosten ignoriert die aktuellen wettbewerblichen und regulatorischen Herausforderungen auf den Energiemärkten.",
+      "stelle": "Zusätzlich sinkt dein CO2-Ausstoß. Das hält deine Kosten auf Dauer stabil.",
+      "beleg": ""
+    }
+  ],
   "fehler": [
     "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
   ],
   "fassung_sha256": "fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896",
   "text_sha256": "1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2",
-  "fachpruefung": "Fehler: gemini: HTTPError; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare: HTTPError"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

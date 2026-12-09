@@ -1,16 +1,16 @@
 {
   "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
   "titel": "Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen",
-  "erzeugt": "2026-12-08 15:52 UTC",
+  "erzeugt": "2026-12-09 18:21 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
-    "alter_tage": 41,
+    "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
+    "alter_tage": 42,
     "intervall": 45,
     "frist": "2026-12-12",
-    "restlaufzeit": 4
+    "restlaufzeit": 3
   },
   "geo": {
     "punkte": 5,
@@ -93,44 +93,31 @@
       "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
       "rang": 9,
       "zitierbar": false
-    },
-    {
-      "titel": "Bundesnetzagentur leitet Aufsichtsverfahren gegen Energielieferanten ein",
-      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261020_VerfahrenEnergie.html",
-      "datum": "",
-      "quelle": "Bundesnetzagentur – Pressemitteilungen",
-      "kanal": "rss",
-      "auszug": "",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
-      "rang": 9,
-      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "praezision",
-      "text": "Preisgarantie‑Definitionen (Voll‑ vs. Nettopreisgarantie) ohne klare Quellenangabe",
-      "stelle": "Die „Vollpreisgarantie“ deckt alle Bestandteile ab, auch Steuern und Abgaben. Die „Nettopreisgarantie“ schützt nur vor Erhöhungen durch den Anbieter selbst.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Behauptung, dass Neukunden‑Boni meist nur im ersten Jahr gelten und danach die Preise stark steigen",
-      "stelle": "Viele Anbieter locken mit hohen Boni für Neukunden. Diese Rabatte gelten oft nur im ersten Jahr. Im zweiten Jahr steigen die Kosten dann deutlich an.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Aussage, dass im Jahr 2026 viele Zähler digital sind",
-      "stelle": "Der deutsche Strommarkt hat sich stark gewandelt. Im Jahr 2026 sind viele Zähler digital.",
+      "text": "Eine Preisgarantie bietet keine absolute Sicherheit; Anbieter wie 'grüüün' stellten trotz 10-jähriger Garantie die Belieferung kurzfristig ein.",
+      "stelle": "Eine Preisgarantie gibt dir Sicherheit.",
       "beleg": ""
     },
     {
       "typ": "praezision",
-      "text": "Erklärung, dass Ökostromtarif den Verbrauch Strom aus grünen Quellen zuordnet, aber nicht exakt liefert, ohne Quellenangabe",
-      "stelle": "Ein Ökotarif ordnet deinem Verbrauch Strom aus grünen Quellen zu. Das heißt nicht, dass genau dieser Strom bei dir ankommt.",
+      "text": "Garantien schützen nicht faktisch vor Preissprüngen, da Anbieter (z. B. ExtraEnergie) unzulässige Erhöhungen vornahmen, die gerichtlich gestoppt werden mussten.",
+      "stelle": "Diese Garantie schützt dich vor Preissprüngen.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Unkenntnis über Tarifunterschiede ist ein quantifizierbares Marktrisiko: 49 % der Haushalte kennen den Unterschied zwischen Grundversorgung und Sondervertrag nicht.",
+      "stelle": "Viele bleiben jahrelang in der teuren Grundversorgung.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Markttransparenz wird Ende 2026 durch die neue HEDWIG-Festlegung der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten regulatorisch verschärft.",
+      "stelle": "Im Jahr 2026 sind viele Zähler digital. Das macht den Markt klarer.",
       "beleg": ""
     }
   ],
@@ -139,5 +126,5 @@
   ],
   "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
   "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

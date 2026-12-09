@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-08 15:52 UTC",
+  "erzeugt": "2026-12-09 18:23 UTC",
   "uebersicht": {
     "gesamt": 166,
     "ratgeber": 6,
@@ -10,8 +10,8 @@
     "budget": 11,
     "budget_quelle": "Auto-Skalierung (Deckungsrechnung)",
     "geo_schnitt": 90,
-    "befunde": 347,
-    "befunde_im_lauf": 4,
+    "befunde": 358,
+    "befunde_im_lauf": 14,
     "fachbefunde": [
       {
         "id": "1b7c9b9cac0290f71242",
@@ -1324,6 +1324,28 @@
       },
       {
         "typ": "luecke",
+        "text": "Für die behauptete volle Kontrolle fehlt der Hinweis auf den Unterschied zwischen Grundversorgung und Sonderverträgen, den 49 % der Haushalte nicht kennen.",
+        "stelle": "Nur wer seine Zahlen kennt, behält die volle Kontrolle. So hältst du deine Wohnkosten dauerhaft niedrig.",
+        "beleg": "",
+        "id": "0bc3c32748dd7fd7b2be",
+        "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
+        "fassung_sha256": "df153336be49a5900d6005f59f064f6084b1354f859141f88e48bac9b44e8bed",
+        "text_sha256": "81977c492154a7a7fbccaac226717fadcc7d55dbeb107931e134528e68c1a2cb",
+        "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Das Versprechen stabiler Fixkosten durch die Energieklasse ignoriert das Marktrisiko plötzlicher Lieferstopps trotz langfristiger Preisgarantien.",
+        "stelle": "Die Klasse bestimmt deine monatlichen Fixkosten stark. Ein Wechsel von Klasse F zu C spart in der Modellrechnung unten über zweitausend Euro im Jahr.",
+        "beleg": "",
+        "id": "188eeb2e94dcb37798ce",
+        "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
+        "fassung_sha256": "df153336be49a5900d6005f59f064f6084b1354f859141f88e48bac9b44e8bed",
+        "text_sha256": "81977c492154a7a7fbccaac226717fadcc7d55dbeb107931e134528e68c1a2cb",
+        "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Behauptung, dass ein fehlender Ausweis zu empfindlichen Bußgeldern führt, fehlt eine belegbare Quelle.",
         "stelle": "Ein fehlender Energieausweis kann beim Verkauf oder bei der Vermietung teure Bußgelder auslösen.",
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
@@ -1345,6 +1367,17 @@
         "zuletzt_gesehen": "2026-11-13 12:35 UTC"
       },
       {
+        "typ": "praezision",
+        "text": "Die Modellrechnung suggeriert kalkulierbare Kosten, lässt aber das Risiko unzulässiger Preiserhöhungen durch Anbieter außer Acht.",
+        "stelle": "Bei einer Annahme von 0,12 € pro kWh Gas zahlst du in dieser Beispielrechnung jährlich 1.344 €.",
+        "beleg": "",
+        "id": "d80fab5e57c1d253cfec",
+        "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
+        "fassung_sha256": "df153336be49a5900d6005f59f064f6084b1354f859141f88e48bac9b44e8bed",
+        "text_sha256": "81977c492154a7a7fbccaac226717fadcc7d55dbeb107931e134528e68c1a2cb",
+        "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+      },
+      {
         "typ": "luecke",
         "text": "Keine Quelle für die Angabe, dass ein Energieausweis ein volles Jahrzehnt gültig ist, sofern keine größeren Umbauten erfolgen.",
         "stelle": "Einmal erstellt, bleibt das Dokument ein volles Jahrzehnt gültig, sofern du keine größeren Umbauten vornimmst.",
@@ -1354,6 +1387,28 @@
         "fassung_sha256": "e3cc93233b254281e2c20ab2362ae091cca06f96f7d6611d1c66e77b1bf2c2c7",
         "text_sha256": "e025e64e10e2488d534aa64efb002e97c865c59247b5f7d85c3b18615776b5e6",
         "zuletzt_gesehen": "2026-11-13 12:35 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht.",
+        "stelle": "Ermittle deinen Preis pro Kilowattstunde inklusive aller Grundgebühren. Vergleiche diesen Wert mit aktuellen Angeboten, um Einsparungen zu finden.",
+        "beleg": "",
+        "id": "160952f2b75799295e08",
+        "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
+        "fassung_sha256": "fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896",
+        "text_sha256": "1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2",
+        "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Die Aussage zu dauerhaft stabilen Kosten ignoriert die aktuellen wettbewerblichen und regulatorischen Herausforderungen auf den Energiemärkten.",
+        "stelle": "Zusätzlich sinkt dein CO2-Ausstoß. Das hält deine Kosten auf Dauer stabil.",
+        "beleg": "",
+        "id": "1f858dcbf40cca0ffc49",
+        "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
+        "fassung_sha256": "fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896",
+        "text_sha256": "1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2",
+        "zuletzt_gesehen": "2026-12-09 18:23 UTC"
       },
       {
         "typ": "luecke",
@@ -1376,6 +1431,17 @@
         "fassung_sha256": "bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7",
         "text_sha256": "0399423175fb79eae576b517f4dc86f78e30835d8ea72462abe719f676d7501b",
         "zuletzt_gesehen": "2026-11-13 12:35 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Bei der Analyse der Jahresabrechnung fehlt der Hinweis, dass Preiserhöhungen rechtlich unzulässig sein können und erfolgreich beklagt werden (Fall ExtraEnergie).",
+        "stelle": "Analysiere deinen aktuellen Energieverbrauch anhand der letzten Jahresabrechnung. Notiere dir die verbrauchten Kilowattstunden und den fälligen Euro‑Betrag.",
+        "beleg": "",
+        "id": "97a5ffcafe13478133a4",
+        "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
+        "fassung_sha256": "fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896",
+        "text_sha256": "1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2",
+        "zuletzt_gesehen": "2026-12-09 18:23 UTC"
       },
       {
         "typ": "luecke",
@@ -1587,6 +1653,50 @@
         "zuletzt_gesehen": "2026-11-17 13:49 UTC"
       },
       {
+        "typ": "praezision",
+        "text": "Preisgarantien (selbst über 10 Jahre) schützen nicht vor einer kurzfristigen Einstellung der Belieferung durch den Anbieter, wie der Fall der Marke grüüün zum 31.10.2026 belegt.",
+        "stelle": "Eine Garantie schützt nur die Preisteile, die sie ausdrücklich umfasst.",
+        "beleg": "",
+        "id": "2b3d6fe198bc8ba0ef97",
+        "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
+        "fassung_sha256": "02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6",
+        "text_sha256": "78ceade81917b96ffa01ebc3c025531d5ab5db0a9f6217ff974fbbfb8f76258d",
+        "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Die Ersatzversorgung greift nicht nur bei Insolvenz, sondern auch bei einseitiger Einstellung der Belieferung durch den Anbieter (z. B. Münch Energie zum 31.10.2026).",
+        "stelle": "Die Versorgung ist über die Ersatzversorgung gesichert, dein vorausgezahltes Geld nicht.",
+        "beleg": "",
+        "id": "48acd7fdf979e16c16a8",
+        "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
+        "fassung_sha256": "02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6",
+        "text_sha256": "78ceade81917b96ffa01ebc3c025531d5ab5db0a9f6217ff974fbbfb8f76258d",
+        "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Der Artikel vernachlässigt die Einordnung der Grundversorgung; laut vzbv kennen 49 % der Haushalte den Unterschied zum Sondervertrag nicht, was für die Bewertung des Sparpotenzials entscheidend ist.",
+        "stelle": "Ob du sparst, hängt von deinem alten Tarif, deinem Verbrauch und dem neuen Angebot ab.",
+        "beleg": "",
+        "id": "98aea7f3e05e6c5a273b",
+        "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
+        "fassung_sha256": "02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6",
+        "text_sha256": "78ceade81917b96ffa01ebc3c025531d5ab5db0a9f6217ff974fbbfb8f76258d",
+        "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Der Hinweis auf kollektiven Rechtsschutz fehlt; Sammelklagen gegen unzulässige Preiserhöhungen waren im Oktober 2026 (Urteil gegen ExtraEnergie) erfolgreich.",
+        "stelle": "Reagiert der Anbieter nicht, ist ein Beschwerde- und Schlichtungsverfahren möglich (Q2).",
+        "beleg": "",
+        "id": "f2c7621853bdae8e8503",
+        "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
+        "fassung_sha256": "02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6",
+        "text_sha256": "78ceade81917b96ffa01ebc3c025531d5ab5db0a9f6217ff974fbbfb8f76258d",
+        "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+      },
+      {
         "typ": "luecke",
         "text": "Tabelle mit konkreten kWh‑Werten und Euro‑Ersparnissen für neue vs. alte Geräte.",
         "stelle": "| Gerät | Verbrauch Neu (kWh in Beispielrechnung) | Verbrauch Alt (kWh in Beispielrechnung) | Ersparnis (Beispielrechnung bei 40 ct/kWh) |",
@@ -1697,39 +1807,6 @@
         "zuletzt_gesehen": "2026-11-17 13:49 UTC"
       },
       {
-        "typ": "praezision",
-        "text": "Die Preisgestaltung bei Bahntickets im Fernverkehr ist laut VZ-Untersuchung oft intransparent; ein einfacher Preisvergleich für die Reisekasse ist daher methodisch erschwert.",
-        "stelle": "Hole Angebote ein und zähle alles zusammen: Gepäck, Transfer, Parken, Gebühren, Puffer.",
-        "beleg": "",
-        "id": "2733677ffe11162d739f",
-        "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
-        "fassung_sha256": "1885e85df6a4af519b5c1720c3175a6edcbfb61b0e1dc7c322bc94f20e6a7f57",
-        "text_sha256": "7113c4c203b693370addacb6ac0c7cf8e2c1560beb881fa185861e413afdaeba",
-        "zuletzt_gesehen": "2026-12-08 10:41 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Bei Kreuzfahrten dürfen Veranstalter Mehrkosten infolge einer Quarantäne nicht auf Passagiere abwälzen (OLG Rostock gegen AIDA); dies schützt das kalkulierte Reisebudget.",
-        "stelle": "Reguliert ist dabei nur, was der Anbieter schuldet, nicht was du sparst: Bei Pauschalreisen gilt das Pauschalreiserecht mit Storno- und Insolvenzregeln (§§ 651a ff. BGB).",
-        "beleg": "",
-        "id": "91c0225e11ffb4e26277",
-        "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
-        "fassung_sha256": "1885e85df6a4af519b5c1720c3175a6edcbfb61b0e1dc7c322bc94f20e6a7f57",
-        "text_sha256": "7113c4c203b693370addacb6ac0c7cf8e2c1560beb881fa185861e413afdaeba",
-        "zuletzt_gesehen": "2026-12-08 10:41 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Bei Flugpreisen ist Vorsicht geboten: Rabatte, die an kostenpflichtige Bonusprogramme gebunden sind, wurden gerichtlich als unzulässig in der Werbung eingestuft (LG Berlin gegen Volotea).",
-        "stelle": "Ein Endpreis schlägt jeden Bonus",
-        "beleg": "",
-        "id": "ddb26601f48978f2e04f",
-        "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
-        "fassung_sha256": "1885e85df6a4af519b5c1720c3175a6edcbfb61b0e1dc7c322bc94f20e6a7f57",
-        "text_sha256": "7113c4c203b693370addacb6ac0c7cf8e2c1560beb881fa185861e413afdaeba",
-        "zuletzt_gesehen": "2026-12-08 10:41 UTC"
-      },
-      {
         "typ": "luecke",
         "text": "Die massive Preissteigerung bei Energie von +12,7 % wird nicht als Ursache für die „Anspannung“ bei der Abrechnung angeführt, obwohl die Quelle dies explizit ausweist.",
         "stelle": "Darin liegt die neue Abrechnung für Gas oder Strom. Viele Eltern kennen diesen Moment der Anspannung.",
@@ -1831,6 +1908,28 @@
       },
       {
         "typ": "praezision",
+        "text": "Eine Preisgarantie bietet keine absolute Sicherheit; Anbieter wie 'grüüün' stellten trotz 10-jähriger Garantie die Belieferung kurzfristig ein.",
+        "stelle": "Eine Preisgarantie gibt dir Sicherheit.",
+        "beleg": "",
+        "id": "294a7c7c900cfc2ad45e",
+        "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+        "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+        "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+        "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Die Unkenntnis über Tarifunterschiede ist ein quantifizierbares Marktrisiko: 49 % der Haushalte kennen den Unterschied zwischen Grundversorgung und Sondervertrag nicht.",
+        "stelle": "Viele bleiben jahrelang in der teuren Grundversorgung.",
+        "beleg": "",
+        "id": "bd24be597976801c89c2",
+        "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+        "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+        "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+        "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+      },
+      {
+        "typ": "praezision",
         "text": "Erklärung, dass Ökostromtarif den Verbrauch Strom aus grünen Quellen zuordnet, aber nicht exakt liefert, ohne Quellenangabe",
         "stelle": "Ein Ökotarif ordnet deinem Verbrauch Strom aus grünen Quellen zu. Das heißt nicht, dass genau dieser Strom bei dir ankommt.",
         "beleg": "",
@@ -1842,6 +1941,17 @@
       },
       {
         "typ": "luecke",
+        "text": "Die Markttransparenz wird Ende 2026 durch die neue HEDWIG-Festlegung der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten regulatorisch verschärft.",
+        "stelle": "Im Jahr 2026 sind viele Zähler digital. Das macht den Markt klarer.",
+        "beleg": "",
+        "id": "e794266c45e96d579c02",
+        "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+        "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+        "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+        "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Aussage, dass im Jahr 2026 viele Zähler digital sind",
         "stelle": "Der deutsche Strommarkt hat sich stark gewandelt. Im Jahr 2026 sind viele Zähler digital.",
         "beleg": "",
@@ -1850,6 +1960,17 @@
         "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
         "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
         "zuletzt_gesehen": "2026-12-08 15:52 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Garantien schützen nicht faktisch vor Preissprüngen, da Anbieter (z. B. ExtraEnergie) unzulässige Erhöhungen vornahmen, die gerichtlich gestoppt werden mussten.",
+        "stelle": "Diese Garantie schützt dich vor Preissprüngen.",
+        "beleg": "",
+        "id": "eba3aa50dc083b67f7ed",
+        "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+        "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+        "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+        "zuletzt_gesehen": "2026-12-09 18:23 UTC"
       },
       {
         "typ": "praezision",
@@ -6275,6 +6396,28 @@
     },
     {
       "typ": "luecke",
+      "text": "Für die behauptete volle Kontrolle fehlt der Hinweis auf den Unterschied zwischen Grundversorgung und Sonderverträgen, den 49 % der Haushalte nicht kennen.",
+      "stelle": "Nur wer seine Zahlen kennt, behält die volle Kontrolle. So hältst du deine Wohnkosten dauerhaft niedrig.",
+      "beleg": "",
+      "id": "0bc3c32748dd7fd7b2be",
+      "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
+      "fassung_sha256": "df153336be49a5900d6005f59f064f6084b1354f859141f88e48bac9b44e8bed",
+      "text_sha256": "81977c492154a7a7fbccaac226717fadcc7d55dbeb107931e134528e68c1a2cb",
+      "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Das Versprechen stabiler Fixkosten durch die Energieklasse ignoriert das Marktrisiko plötzlicher Lieferstopps trotz langfristiger Preisgarantien.",
+      "stelle": "Die Klasse bestimmt deine monatlichen Fixkosten stark. Ein Wechsel von Klasse F zu C spart in der Modellrechnung unten über zweitausend Euro im Jahr.",
+      "beleg": "",
+      "id": "188eeb2e94dcb37798ce",
+      "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
+      "fassung_sha256": "df153336be49a5900d6005f59f064f6084b1354f859141f88e48bac9b44e8bed",
+      "text_sha256": "81977c492154a7a7fbccaac226717fadcc7d55dbeb107931e134528e68c1a2cb",
+      "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Behauptung, dass ein fehlender Ausweis zu empfindlichen Bußgeldern führt, fehlt eine belegbare Quelle.",
       "stelle": "Ein fehlender Energieausweis kann beim Verkauf oder bei der Vermietung teure Bußgelder auslösen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
@@ -6307,6 +6450,17 @@
       "zuletzt_gesehen": "2026-11-13 12:35 UTC"
     },
     {
+      "typ": "praezision",
+      "text": "Die Modellrechnung suggeriert kalkulierbare Kosten, lässt aber das Risiko unzulässiger Preiserhöhungen durch Anbieter außer Acht.",
+      "stelle": "Bei einer Annahme von 0,12 € pro kWh Gas zahlst du in dieser Beispielrechnung jährlich 1.344 €.",
+      "beleg": "",
+      "id": "d80fab5e57c1d253cfec",
+      "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
+      "fassung_sha256": "df153336be49a5900d6005f59f064f6084b1354f859141f88e48bac9b44e8bed",
+      "text_sha256": "81977c492154a7a7fbccaac226717fadcc7d55dbeb107931e134528e68c1a2cb",
+      "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+    },
+    {
       "typ": "luecke",
       "text": "Keine Quelle für die Angabe, dass ein Energieausweis ein volles Jahrzehnt gültig ist, sofern keine größeren Umbauten erfolgen.",
       "stelle": "Einmal erstellt, bleibt das Dokument ein volles Jahrzehnt gültig, sofern du keine größeren Umbauten vornimmst.",
@@ -6318,6 +6472,17 @@
       "zuletzt_gesehen": "2026-11-13 12:35 UTC"
     },
     {
+      "typ": "praezision",
+      "text": "Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht.",
+      "stelle": "Ermittle deinen Preis pro Kilowattstunde inklusive aller Grundgebühren. Vergleiche diesen Wert mit aktuellen Angeboten, um Einsparungen zu finden.",
+      "beleg": "",
+      "id": "160952f2b75799295e08",
+      "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
+      "fassung_sha256": "fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896",
+      "text_sha256": "1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2",
+      "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+    },
+    {
       "typ": "luecke",
       "text": "Thermostat um 1 °C senken | 4 % – 6 % der Heizkosten",
       "stelle": "Thermostat um 1 °C senken | 4 % – 6 % der Heizkosten",
@@ -6327,6 +6492,17 @@
       "fassung_sha256": "bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7",
       "text_sha256": "0399423175fb79eae576b517f4dc86f78e30835d8ea72462abe719f676d7501b",
       "zuletzt_gesehen": "2026-11-13 12:35 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Aussage zu dauerhaft stabilen Kosten ignoriert die aktuellen wettbewerblichen und regulatorischen Herausforderungen auf den Energiemärkten.",
+      "stelle": "Zusätzlich sinkt dein CO2-Ausstoß. Das hält deine Kosten auf Dauer stabil.",
+      "beleg": "",
+      "id": "1f858dcbf40cca0ffc49",
+      "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
+      "fassung_sha256": "fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896",
+      "text_sha256": "1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2",
+      "zuletzt_gesehen": "2026-12-09 18:23 UTC"
     },
     {
       "typ": "luecke",
@@ -6360,6 +6536,17 @@
       "fassung_sha256": "bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7",
       "text_sha256": "0399423175fb79eae576b517f4dc86f78e30835d8ea72462abe719f676d7501b",
       "zuletzt_gesehen": "2026-11-13 12:35 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Bei der Analyse der Jahresabrechnung fehlt der Hinweis, dass Preiserhöhungen rechtlich unzulässig sein können und erfolgreich beklagt werden (Fall ExtraEnergie).",
+      "stelle": "Analysiere deinen aktuellen Energieverbrauch anhand der letzten Jahresabrechnung. Notiere dir die verbrauchten Kilowattstunden und den fälligen Euro‑Betrag.",
+      "beleg": "",
+      "id": "97a5ffcafe13478133a4",
+      "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
+      "fassung_sha256": "fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896",
+      "text_sha256": "1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2",
+      "zuletzt_gesehen": "2026-12-09 18:23 UTC"
     },
     {
       "typ": "luecke",
@@ -6716,6 +6903,50 @@
       "fassung_sha256": "0f027cd79211fc676ca65a91d1c6abe2cf17c4781726c095c237a004336622d2",
       "text_sha256": "8d7241723f528fe89fbca9cca77abd35ad556a0020989735c562ad28926a77e9",
       "zuletzt_gesehen": "2026-11-17 13:49 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Preisgarantien (selbst über 10 Jahre) schützen nicht vor einer kurzfristigen Einstellung der Belieferung durch den Anbieter, wie der Fall der Marke grüüün zum 31.10.2026 belegt.",
+      "stelle": "Eine Garantie schützt nur die Preisteile, die sie ausdrücklich umfasst.",
+      "beleg": "",
+      "id": "2b3d6fe198bc8ba0ef97",
+      "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
+      "fassung_sha256": "02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6",
+      "text_sha256": "78ceade81917b96ffa01ebc3c025531d5ab5db0a9f6217ff974fbbfb8f76258d",
+      "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Ersatzversorgung greift nicht nur bei Insolvenz, sondern auch bei einseitiger Einstellung der Belieferung durch den Anbieter (z. B. Münch Energie zum 31.10.2026).",
+      "stelle": "Die Versorgung ist über die Ersatzversorgung gesichert, dein vorausgezahltes Geld nicht.",
+      "beleg": "",
+      "id": "48acd7fdf979e16c16a8",
+      "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
+      "fassung_sha256": "02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6",
+      "text_sha256": "78ceade81917b96ffa01ebc3c025531d5ab5db0a9f6217ff974fbbfb8f76258d",
+      "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Artikel vernachlässigt die Einordnung der Grundversorgung; laut vzbv kennen 49 % der Haushalte den Unterschied zum Sondervertrag nicht, was für die Bewertung des Sparpotenzials entscheidend ist.",
+      "stelle": "Ob du sparst, hängt von deinem alten Tarif, deinem Verbrauch und dem neuen Angebot ab.",
+      "beleg": "",
+      "id": "98aea7f3e05e6c5a273b",
+      "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
+      "fassung_sha256": "02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6",
+      "text_sha256": "78ceade81917b96ffa01ebc3c025531d5ab5db0a9f6217ff974fbbfb8f76258d",
+      "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Hinweis auf kollektiven Rechtsschutz fehlt; Sammelklagen gegen unzulässige Preiserhöhungen waren im Oktober 2026 (Urteil gegen ExtraEnergie) erfolgreich.",
+      "stelle": "Reagiert der Anbieter nicht, ist ein Beschwerde- und Schlichtungsverfahren möglich (Q2).",
+      "beleg": "",
+      "id": "f2c7621853bdae8e8503",
+      "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
+      "fassung_sha256": "02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6",
+      "text_sha256": "78ceade81917b96ffa01ebc3c025531d5ab5db0a9f6217ff974fbbfb8f76258d",
+      "zuletzt_gesehen": "2026-12-09 18:23 UTC"
     },
     {
       "typ": "luecke",
@@ -7102,6 +7333,28 @@
     },
     {
       "typ": "praezision",
+      "text": "Eine Preisgarantie bietet keine absolute Sicherheit; Anbieter wie 'grüüün' stellten trotz 10-jähriger Garantie die Belieferung kurzfristig ein.",
+      "stelle": "Eine Preisgarantie gibt dir Sicherheit.",
+      "beleg": "",
+      "id": "294a7c7c900cfc2ad45e",
+      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+      "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+      "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+      "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Unkenntnis über Tarifunterschiede ist ein quantifizierbares Marktrisiko: 49 % der Haushalte kennen den Unterschied zwischen Grundversorgung und Sondervertrag nicht.",
+      "stelle": "Viele bleiben jahrelang in der teuren Grundversorgung.",
+      "beleg": "",
+      "id": "bd24be597976801c89c2",
+      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+      "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+      "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+      "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+    },
+    {
+      "typ": "praezision",
       "text": "Erklärung, dass Ökostromtarif den Verbrauch Strom aus grünen Quellen zuordnet, aber nicht exakt liefert, ohne Quellenangabe",
       "stelle": "Ein Ökotarif ordnet deinem Verbrauch Strom aus grünen Quellen zu. Das heißt nicht, dass genau dieser Strom bei dir ankommt.",
       "beleg": "",
@@ -7113,6 +7366,17 @@
     },
     {
       "typ": "luecke",
+      "text": "Die Markttransparenz wird Ende 2026 durch die neue HEDWIG-Festlegung der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten regulatorisch verschärft.",
+      "stelle": "Im Jahr 2026 sind viele Zähler digital. Das macht den Markt klarer.",
+      "beleg": "",
+      "id": "e794266c45e96d579c02",
+      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+      "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+      "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+      "zuletzt_gesehen": "2026-12-09 18:23 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Aussage, dass im Jahr 2026 viele Zähler digital sind",
       "stelle": "Der deutsche Strommarkt hat sich stark gewandelt. Im Jahr 2026 sind viele Zähler digital.",
       "beleg": "",
@@ -7121,6 +7385,17 @@
       "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
       "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
       "zuletzt_gesehen": "2026-12-08 15:52 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Garantien schützen nicht faktisch vor Preissprüngen, da Anbieter (z. B. ExtraEnergie) unzulässige Erhöhungen vornahmen, die gerichtlich gestoppt werden mussten.",
+      "stelle": "Diese Garantie schützt dich vor Preissprüngen.",
+      "beleg": "",
+      "id": "eba3aa50dc083b67f7ed",
+      "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+      "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
+      "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
+      "zuletzt_gesehen": "2026-12-09 18:23 UTC"
     },
     {
       "typ": "praezision",
@@ -9173,8 +9448,8 @@
     }
   ],
   "kapazitaet": {
-    "stichtag": "2026-12-08",
-    "basis": "2026-12-08",
+    "stichtag": "2026-12-09",
+    "basis": "2026-12-09",
     "projiziert": false,
     "artikel": 166,
     "faellig": 7,
@@ -9183,7 +9458,7 @@
     "naechste_frist": {
       "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
       "frist": "2026-12-12",
-      "restlaufzeit": 4
+      "restlaufzeit": 3
     },
     "budget": 11,
     "laeufe_je_tag": 1.0,
@@ -9205,7 +9480,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-07",
+      "bis": "2027-04-08",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -9221,7 +9496,7 @@
     {
       "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
       "titel": "Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen",
-      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-12",
       "geo": 83,
@@ -9232,7 +9507,7 @@
     {
       "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
       "titel": "Energieausweis: Was er für deine Fixkosten bedeutet",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 26 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-13",
       "geo": 100,
@@ -9243,7 +9518,7 @@
     {
       "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
       "titel": "Energie sparen: Welche kleinen Änderungen sich im Alltag",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 26 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-13",
       "geo": 100,
@@ -9254,18 +9529,18 @@
     {
       "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
       "titel": "Stromanbieter wechseln: Tarife prüfen und Kosten senken",
-      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-13",
       "geo": 100,
-      "befund": false,
+      "befund": true,
       "unvollstaendig": true,
       "status": "unvollstaendig"
     },
     {
       "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
       "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9276,7 +9551,7 @@
     {
       "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
       "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9287,7 +9562,7 @@
     {
       "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
       "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9298,7 +9573,7 @@
     {
       "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
       "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9309,7 +9584,7 @@
     {
       "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
       "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9320,7 +9595,7 @@
     {
       "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
       "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9331,7 +9606,7 @@
     {
       "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
       "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9342,18 +9617,18 @@
     {
       "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
       "titel": "Internet-Flats vergleichen: Was kostet der Anschluss",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
       "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9364,7 +9639,7 @@
     {
       "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
       "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 83,
@@ -9375,18 +9650,18 @@
     {
       "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
       "titel": "Kostenloses Girokonto ohne Gebühren finden",
-      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-15",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
       "titel": "Flugverspätung: Wann kommt eine Entschädigung infrage?",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-16",
       "geo": 100,
@@ -9397,18 +9672,18 @@
     {
       "slug": "2026-10-21-mietwagen-fallen-im-urlaub-vermeiden",
       "titel": "Mietwagen-Fallen im Urlaub vermeiden",
-      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-17",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-18",
       "geo": 100,
@@ -9419,7 +9694,7 @@
     {
       "slug": "mietwagen",
       "titel": "Mietwagen & Reisen: Der große Ratgeber zum Geld sparen",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 83,
@@ -9430,18 +9705,18 @@
     {
       "slug": "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
       "titel": "Haushaltsbuch führen: App, Excel oder Stift im Vergleich",
-      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
       "titel": "Frugalismus-Tipps: Mehr Freiheit durch klugen Verzicht",
-      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
@@ -9452,7 +9727,7 @@
     {
       "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
       "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
@@ -9463,84 +9738,84 @@
     {
       "slug": "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
       "titel": "Kreditkarte vergleichen: Kostenlos und sicher zahlen",
-      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
       "titel": "Flugvergleich im Winter: So findest du echte Billigflüge",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
       "titel": "Finanzielle Freiheit: Wie du eine Sparroutine aufbaust",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
       "titel": "Frugalismus für Einsteiger: Mit kleinen Schritten sparen",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
       "titel": "Waschmaschine beladen: Weniger Kosten bei jedem Waschgang",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
       "titel": "Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
       "titel": "5 einfache Frugalismus-Tricks für den Alltag: Geld sparen",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
       "titel": "50-30-20-Regel: Beherrsche dein Budget – Fixkosten senken",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
@@ -9551,42 +9826,42 @@
     {
       "slug": "2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag",
       "titel": "5 einfache Frugalismus-Tricks für den Alltag",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026",
       "titel": "Wärmepumpe vs. Gasheizung: Was lohnt sich 2026?",
-      "grund": "frisch geprüft vor 17 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 67,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden",
       "titel": "Energiediebe stoppen: So kannst du Stromfresser finden",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-22",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     }
   ],
   "offen": [
     {
       "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
       "titel": "Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen",
-      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-12",
       "geo": 83,
@@ -9597,7 +9872,7 @@
     {
       "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
       "titel": "Energieausweis: Was er für deine Fixkosten bedeutet",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 26 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-13",
       "geo": 100,
@@ -9608,7 +9883,7 @@
     {
       "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
       "titel": "Energie sparen: Welche kleinen Änderungen sich im Alltag",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 26 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-13",
       "geo": 100,
@@ -9619,174 +9894,174 @@
     {
       "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
       "titel": "Stromanbieter wechseln: Tarife prüfen und Kosten senken",
-      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-13",
       "geo": 100,
-      "befund": false,
+      "befund": true,
       "unvollstaendig": true,
       "status": "unvollstaendig"
     },
     {
       "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
       "titel": "Internet-Flats vergleichen: Was kostet der Anschluss",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
       "titel": "Kostenloses Girokonto ohne Gebühren finden",
-      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-15",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-21-mietwagen-fallen-im-urlaub-vermeiden",
       "titel": "Mietwagen-Fallen im Urlaub vermeiden",
-      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-17",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
       "titel": "Haushaltsbuch führen: App, Excel oder Stift im Vergleich",
-      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
       "titel": "Kreditkarte vergleichen: Kostenlos und sicher zahlen",
-      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
       "titel": "Flugvergleich im Winter: So findest du echte Billigflüge",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
       "titel": "Finanzielle Freiheit: Wie du eine Sparroutine aufbaust",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
       "titel": "Frugalismus für Einsteiger: Mit kleinen Schritten sparen",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
       "titel": "Waschmaschine beladen: Weniger Kosten bei jedem Waschgang",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
       "titel": "Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
       "titel": "5 einfache Frugalismus-Tricks für den Alltag: Geld sparen",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag",
       "titel": "5 einfache Frugalismus-Tricks für den Alltag",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026",
       "titel": "Wärmepumpe vs. Gasheizung: Was lohnt sich 2026?",
-      "grund": "frisch geprüft vor 17 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 67,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden",
       "titel": "Energiediebe stoppen: So kannst du Stromfresser finden",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-22",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     }
   ],
   "vorlauf": [
     {
       "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
       "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9797,7 +10072,7 @@
     {
       "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
       "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9808,7 +10083,7 @@
     {
       "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
       "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9819,7 +10094,7 @@
     {
       "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
       "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9830,7 +10105,7 @@
     {
       "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
       "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9841,7 +10116,7 @@
     {
       "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
       "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9852,7 +10127,7 @@
     {
       "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
       "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9863,7 +10138,7 @@
     {
       "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
       "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -9874,7 +10149,7 @@
     {
       "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
       "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 83,
@@ -9885,7 +10160,7 @@
     {
       "slug": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
       "titel": "Flugverspätung: Wann kommt eine Entschädigung infrage?",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-16",
       "geo": 100,
@@ -9896,7 +10171,7 @@
     {
       "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-18",
       "geo": 100,
@@ -9907,7 +10182,7 @@
     {
       "slug": "mietwagen",
       "titel": "Mietwagen & Reisen: Der große Ratgeber zum Geld sparen",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 83,
@@ -9918,7 +10193,7 @@
     {
       "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
       "titel": "Frugalismus-Tipps: Mehr Freiheit durch klugen Verzicht",
-      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
@@ -9929,7 +10204,7 @@
     {
       "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
       "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
@@ -9940,7 +10215,7 @@
     {
       "slug": "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
       "titel": "50-30-20-Regel: Beherrsche dein Budget – Fixkosten senken",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
@@ -10055,8 +10330,8 @@
     {
       "slug": "2026-12-08-wlan-verbessern-verstaerker-oder-mesh-was-passt",
       "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
-      "fassung_sha256": "dfc00e0467cb66a1a48e2588e8b87ee75d9e2802f34747fa823a394a33549233",
-      "text_sha256": "8e3fbc2c6fdd13655818f451898b1c861e218ab2350449f1d021c9665ab29462",
+      "fassung_sha256": "1d91f1ff528171180fd553fe81def89bb6b1face0578046af45d7528b9b74dc6",
+      "text_sha256": "02ca3a3307d432b8b3952d9cc7af365dd81093dbec98acd9596d6f181ff3c9b4",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 0,
@@ -10075,32 +10350,32 @@
       "fassung_sha256": "2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f",
       "text_sha256": "6930f55d65cd3475f2a15c8570b1ded057b9baf4652cc70a7c416d2376ab29de",
       "bereich": "artikel",
-      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
-      "treffer": 6,
+      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
+      "treffer": 5,
       "quellen": 0,
       "befunde": [
         {
           "typ": "praezision",
-          "text": "Preisgarantie‑Definitionen (Voll‑ vs. Nettopreisgarantie) ohne klare Quellenangabe",
-          "stelle": "Die „Vollpreisgarantie“ deckt alle Bestandteile ab, auch Steuern und Abgaben. Die „Nettopreisgarantie“ schützt nur vor Erhöhungen durch den Anbieter selbst.",
-          "beleg": ""
-        },
-        {
-          "typ": "luecke",
-          "text": "Behauptung, dass Neukunden‑Boni meist nur im ersten Jahr gelten und danach die Preise stark steigen",
-          "stelle": "Viele Anbieter locken mit hohen Boni für Neukunden. Diese Rabatte gelten oft nur im ersten Jahr. Im zweiten Jahr steigen die Kosten dann deutlich an.",
-          "beleg": ""
-        },
-        {
-          "typ": "luecke",
-          "text": "Aussage, dass im Jahr 2026 viele Zähler digital sind",
-          "stelle": "Der deutsche Strommarkt hat sich stark gewandelt. Im Jahr 2026 sind viele Zähler digital.",
+          "text": "Eine Preisgarantie bietet keine absolute Sicherheit; Anbieter wie 'grüüün' stellten trotz 10-jähriger Garantie die Belieferung kurzfristig ein.",
+          "stelle": "Eine Preisgarantie gibt dir Sicherheit.",
           "beleg": ""
         },
         {
           "typ": "praezision",
-          "text": "Erklärung, dass Ökostromtarif den Verbrauch Strom aus grünen Quellen zuordnet, aber nicht exakt liefert, ohne Quellenangabe",
-          "stelle": "Ein Ökotarif ordnet deinem Verbrauch Strom aus grünen Quellen zu. Das heißt nicht, dass genau dieser Strom bei dir ankommt.",
+          "text": "Garantien schützen nicht faktisch vor Preissprüngen, da Anbieter (z. B. ExtraEnergie) unzulässige Erhöhungen vornahmen, die gerichtlich gestoppt werden mussten.",
+          "stelle": "Diese Garantie schützt dich vor Preissprüngen.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Die Unkenntnis über Tarifunterschiede ist ein quantifizierbares Marktrisiko: 49 % der Haushalte kennen den Unterschied zwischen Grundversorgung und Sondervertrag nicht.",
+          "stelle": "Viele bleiben jahrelang in der teuren Grundversorgung.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Die Markttransparenz wird Ende 2026 durch die neue HEDWIG-Festlegung der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten regulatorisch verschärft.",
+          "stelle": "Im Jahr 2026 sind viele Zähler digital. Das macht den Markt klarer.",
           "beleg": ""
         }
       ],
@@ -10108,7 +10383,7 @@
       "fehler": [
         "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
       ],
-      "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen",
+      "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)",
       "aenderungen": []
     },
     {
@@ -10117,15 +10392,34 @@
       "fassung_sha256": "df153336be49a5900d6005f59f064f6084b1354f859141f88e48bac9b44e8bed",
       "text_sha256": "81977c492154a7a7fbccaac226717fadcc7d55dbeb107931e134528e68c1a2cb",
       "bereich": "artikel",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 26 Tagen (Intervall 30 Tage)",
       "treffer": 6,
       "quellen": 0,
-      "befunde": [],
+      "befunde": [
+        {
+          "typ": "luecke",
+          "text": "Das Versprechen stabiler Fixkosten durch die Energieklasse ignoriert das Marktrisiko plötzlicher Lieferstopps trotz langfristiger Preisgarantien.",
+          "stelle": "Die Klasse bestimmt deine monatlichen Fixkosten stark. Ein Wechsel von Klasse F zu C spart in der Modellrechnung unten über zweitausend Euro im Jahr.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Für die behauptete volle Kontrolle fehlt der Hinweis auf den Unterschied zwischen Grundversorgung und Sonderverträgen, den 49 % der Haushalte nicht kennen.",
+          "stelle": "Nur wer seine Zahlen kennt, behält die volle Kontrolle. So hältst du deine Wohnkosten dauerhaft niedrig.",
+          "beleg": ""
+        },
+        {
+          "typ": "praezision",
+          "text": "Die Modellrechnung suggeriert kalkulierbare Kosten, lässt aber das Risiko unzulässiger Preiserhöhungen durch Anbieter außer Acht.",
+          "stelle": "Bei einer Annahme von 0,12 € pro kWh Gas zahlst du in dieser Beispielrechnung jährlich 1.344 €.",
+          "beleg": ""
+        }
+      ],
       "geo": 100,
       "fehler": [
         "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
       ],
-      "fachpruefung": "Fehler: gemini: HTTPError; groq: HTTPError; cloudflare: HTTPError",
+      "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)",
       "aenderungen": []
     },
     {
@@ -10134,15 +10428,34 @@
       "fassung_sha256": "fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896",
       "text_sha256": "1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2",
       "bereich": "artikel",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
-      "treffer": 6,
+      "grund": "frisch geprüft vor 26 Tagen (Intervall 30 Tage)",
+      "treffer": 5,
       "quellen": 0,
-      "befunde": [],
+      "befunde": [
+        {
+          "typ": "praezision",
+          "text": "Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht.",
+          "stelle": "Ermittle deinen Preis pro Kilowattstunde inklusive aller Grundgebühren. Vergleiche diesen Wert mit aktuellen Angeboten, um Einsparungen zu finden.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Bei der Analyse der Jahresabrechnung fehlt der Hinweis, dass Preiserhöhungen rechtlich unzulässig sein können und erfolgreich beklagt werden (Fall ExtraEnergie).",
+          "stelle": "Analysiere deinen aktuellen Energieverbrauch anhand der letzten Jahresabrechnung. Notiere dir die verbrauchten Kilowattstunden und den fälligen Euro‑Betrag.",
+          "beleg": ""
+        },
+        {
+          "typ": "praezision",
+          "text": "Die Aussage zu dauerhaft stabilen Kosten ignoriert die aktuellen wettbewerblichen und regulatorischen Herausforderungen auf den Energiemärkten.",
+          "stelle": "Zusätzlich sinkt dein CO2-Ausstoß. Das hält deine Kosten auf Dauer stabil.",
+          "beleg": ""
+        }
+      ],
       "geo": 100,
       "fehler": [
         "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
       ],
-      "fachpruefung": "Fehler: gemini: HTTPError; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare: HTTPError",
+      "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen",
       "aenderungen": []
     },
     {
@@ -10151,15 +10464,40 @@
       "fassung_sha256": "02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6",
       "text_sha256": "78ceade81917b96ffa01ebc3c025531d5ab5db0a9f6217ff974fbbfb8f76258d",
       "bereich": "artikel",
-      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
-      "treffer": 6,
+      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
+      "treffer": 5,
       "quellen": 0,
-      "befunde": [],
+      "befunde": [
+        {
+          "typ": "luecke",
+          "text": "Der Artikel vernachlässigt die Einordnung der Grundversorgung; laut vzbv kennen 49 % der Haushalte den Unterschied zum Sondervertrag nicht, was für die Bewertung des Sparpotenzials entscheidend ist.",
+          "stelle": "Ob du sparst, hängt von deinem alten Tarif, deinem Verbrauch und dem neuen Angebot ab.",
+          "beleg": ""
+        },
+        {
+          "typ": "praezision",
+          "text": "Preisgarantien (selbst über 10 Jahre) schützen nicht vor einer kurzfristigen Einstellung der Belieferung durch den Anbieter, wie der Fall der Marke grüüün zum 31.10.2026 belegt.",
+          "stelle": "Eine Garantie schützt nur die Preisteile, die sie ausdrücklich umfasst.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Der Hinweis auf kollektiven Rechtsschutz fehlt; Sammelklagen gegen unzulässige Preiserhöhungen waren im Oktober 2026 (Urteil gegen ExtraEnergie) erfolgreich.",
+          "stelle": "Reagiert der Anbieter nicht, ist ein Beschwerde- und Schlichtungsverfahren möglich (Q2).",
+          "beleg": ""
+        },
+        {
+          "typ": "praezision",
+          "text": "Die Ersatzversorgung greift nicht nur bei Insolvenz, sondern auch bei einseitiger Einstellung der Belieferung durch den Anbieter (z. B. Münch Energie zum 31.10.2026).",
+          "stelle": "Die Versorgung ist über die Ersatzversorgung gesichert, dein vorausgezahltes Geld nicht.",
+          "beleg": ""
+        }
+      ],
       "geo": 100,
       "fehler": [
         "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
       ],
-      "fachpruefung": "Fehler: gemini: HTTPError; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare: HTTPError",
+      "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)",
       "aenderungen": []
     }
   ]

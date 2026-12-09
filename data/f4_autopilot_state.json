@@ -77,12 +77,40 @@
    "versuche": 1,
    "zuletzt": "2026-12-08"
   },
-  "91c0225e11ffb4e26277": {
-   "fassung": "7113c4c203b693370addacb6ac0c7cf8e2c1560beb881fa185861e413afdaeba",
+  "74ebb28f8045ce060b8e": {
+   "fassung": "4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
-   "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
+   "slug": "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
    "versuche": 1,
-   "zuletzt": "2026-12-08"
+   "zuletzt": "2026-12-09"
+  },
+  "7efbcd7a4275fe1577bb": {
+   "fassung": "53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81",
+   "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
+   "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
+   "versuche": 1,
+   "zuletzt": "2026-12-09"
+  },
+  "90e4f8c69808695989b8": {
+   "fassung": "e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
+   "versuche": 1,
+   "zuletzt": "2026-12-09"
+  },
+  "955e7ce750cd60cbfb4c": {
+   "fassung": "53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
+   "versuche": 1,
+   "zuletzt": "2026-12-09"
+  },
+  "9d67a5e6bd11212c7c1e": {
+   "fassung": "c6e1d9fa3d2b05d1278aca6144a3badafff9669c8426d4cdad24de916804ba1f",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
+   "versuche": 1,
+   "zuletzt": "2026-12-09"
   },
   "a7f69a854430d62a4a3e": {
    "fassung": "cd30798013874d28ecc6b173a809d0a4a767e30071e65bba04facd0ad571bd24",
@@ -104,18 +132,25 @@
    "slug": "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
    "versuche": 1,
    "zuletzt": "2026-12-08"
+  },
+  "fb21e86bf29ede217351": {
+   "fassung": "e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
+   "versuche": 1,
+   "zuletzt": "2026-12-09"
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-08",
-  "artikel_geaendert": 0,
-  "erledigt": 0,
-  "geprueft": 325,
-  "korrigiert": 0,
-  "offen": 325,
-  "offen_nachher": 344,
-  "offen_vorher": 344,
-  "unklar": 0
+  "am": "2026-12-09",
+  "artikel_geaendert": 4,
+  "erledigt": 16,
+  "geprueft": 336,
+  "korrigiert": 5,
+  "offen": 309,
+  "offen_nachher": 343,
+  "offen_vorher": 355,
+  "unklar": 6
  },
  "schema": 1
 }
