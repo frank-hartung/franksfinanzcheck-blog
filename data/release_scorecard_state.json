@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T18:53:30Z",
-  "modus": "live",
-  "commit": "6a0465817b6ef59feb2485db1940b3ae15ced2da",
+  "generated_at": "2026-12-09T19:45:32Z",
+  "modus": "kandidaten",
+  "commit": "56f4e5b9e8f6544c50d36e75fe34ff0ff93cda4e",
   "kapazitaet": {
     "stichtag": "2026-12-09",
     "basis": "2026-12-09",
@@ -178,16 +178,16 @@
     }
   ],
   "befundlage": {
-    "offen": 343,
+    "offen": 346,
     "seiten": 99,
-    "live_befunde": 132,
+    "live_befunde": 135,
     "live_seiten": 49,
-    "ueberholt": 233,
+    "ueberholt": 236,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 40,
     "frist_tage": 14,
-    "ueber_frist": 182,
+    "ueber_frist": 185,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 3,
@@ -203,7 +203,7 @@
       "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 6,
       "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen": 5,
       "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": 2,
-      "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": 2,
+      "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": 5,
       "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": 2,
       "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": 3,
       "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": 1,
@@ -636,7 +636,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
+      "sha256": "c2b196466b1303201f57342da68377f16a7a049e1aa7584e5d41ace7fd23e481",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -650,7 +650,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": {
@@ -907,7 +907,7 @@
       "checks": []
     },
     "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": {
-      "sha256": "3818791fa929e998d634dfd7dd547104b53c5ce3be798e64ab4954f012af89dd",
+      "sha256": "ea205d8a31c4aa28ed9587a74f933661d9f8de93f85849e43010968c179b2017",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -921,13 +921,13 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "7ff042b6fe804cdf101b (praezision): Formulierungen wie „einige Anbieter ohne Auslandsgebühr gehören zu den besten Karten für Reisen“ sind pauschal und ohne messbare Daten unpräzise.; bec83c4b814183fa1086 (luecke): Die Aussage, dass die kostenlose Sperr‑Notrufnummer 116 für alle Karten in Deutschland gilt, wird nicht durch eine Quelle gestützt."
+          "detail": "16b3b8584ff802803aa9 (luecke): Angaben zum Fremdwährungsentgelt von „fast zwei Prozent“ bei Zahlungen in fremder Währung fehlen jede belegbare Referenz.; 7ff042b6fe804cdf101b (praezision): Formulierungen wie „einige Anbieter ohne Auslandsgebühr gehören zu den besten Karten für Reisen“ sind pauschal und ohne messbare Daten unpräzise.; bec83c4b814183fa1086 (luecke): Die Aussage, dass die kostenlose "
         }
       ]
     },
@@ -1217,7 +1217,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "RD1-duplikate",
@@ -1567,7 +1567,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
