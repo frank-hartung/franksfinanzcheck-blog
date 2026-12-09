@@ -398,3 +398,4 @@
 {"zeit": "2026-12-04T22:22:54.851599+00:00", "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt", "regel": "RS5", "aktion": "fix-deterministisch"}
 {"zeit": "2026-12-07T10:58:29.903420+00:00", "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats", "regel": "RS5", "aktion": "fix-deterministisch"}
 {"zeit": "2026-12-09T21:13:51.498587+00:00", "slug": "2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-09T22:00:29.749302+00:00", "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen", "regel": "YMYL", "aktion": "ki-heilung-ymyl-skip", "grund": "Hochrisiko-Artikel mit gültigem Siegel – keine KI-Umschreibung"}
