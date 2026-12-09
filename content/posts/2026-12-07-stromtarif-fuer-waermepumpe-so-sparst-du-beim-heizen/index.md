@@ -87,6 +87,11 @@ Die **50‑30‑20‑Regel** empfiehlt, 50 % des Nettoeinkommens für feste Au
 
 Der größte Hebel ist die Gesamtkosten‑Betrachtung. Nur so erkennst du, ob ein günstiger Arbeitspreis durch einen hohen Grundpreis ausgeglichen wird. Setze dir einen festen Prüftermin, zum Beispiel zum Jahreswechsel, wenn viele Anbieter ihre Preise neu anpassen.
 
+
+
+**Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/)
+**Lesetipp:** [Heizungswartung: Gaskosten im Spätsommer clever senken](../../posts/2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken/)
+
 ## FAQ – die wichtigsten Fragen kurz beantwortet
 
 ### Wie finde ich heraus, ob mein Stromzähler ein Doppeltarifgerät ist? Im Zählerdeckel steht häufig „HT/NT“ oder du siehst zwei Anzeigen für Tag‑ und Nachtverbrauch. Falls nicht, fragst du beim Netzbetreiber nach.
