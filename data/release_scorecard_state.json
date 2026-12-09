@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T06:06:49Z",
+  "generated_at": "2026-12-09T17:53:17Z",
   "modus": "kandidaten",
-  "commit": "61ecb572ebe38362b0d5780e01ecb09e30ce0bcb",
+  "commit": "7391f6f963b22206fb67b241e5e855c4c582ac48",
   "kapazitaet": {
     "stichtag": "2026-12-09",
     "basis": "2026-12-09",
@@ -1340,7 +1340,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-14",
-      "siegel_drift": "neu versiegelt",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": {
