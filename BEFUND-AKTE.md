@@ -2,18 +2,18 @@
 
 _Stand 2026-12-09 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**367 offene Befunde auf 103 Seiten · davon 52 Live-Seiten mit 153 Befunden · ältester 40 Tage · Frist 14 Tage.**
+**373 offene Befunde auf 104 Seiten · davon 53 Live-Seiten mit 159 Befunden · ältester 40 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 367 |
-| Seiten betroffen | 103 (davon live: 52) |
-| Text seit dem Befund geändert | 258 |
+| Offene Befunde | 373 |
+| Seiten betroffen | 104 (davon live: 53) |
+| Text seit dem Befund geändert | 268 |
 | Altbestand ohne Fassungs-Hash | 5 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
 | Entfallen (Beitrag entfernt, s. data/faktenfrische_entfernt.yaml) | 3 |
-| Über der Frist (14 Tage) | 199 |
-| In Eskalation (21 Tage) | 137 |
+| Über der Frist (14 Tage) | 202 |
+| In Eskalation (21 Tage) | 140 |
 
 > 🤖 **KI-Autopilot aktiv (seit 06.12.2026) – hier ist nichts für dich zu tun.** `scripts/f4_autopilot.py` arbeitet diese Liste täglich ab (Workflow „Faktenfrische (Bestand)“, Entscheider „KI-Autopilot“). Die Anleitung unten gilt nur, wenn du freiwillig selbst entscheiden willst oder in `data/betriebsmodell.yaml` den Altmodus einschaltest.
 
@@ -35,7 +35,7 @@ _Stand 2026-12-09 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 263 von 367 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 273 von 373 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -845,6 +845,28 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden e794266c45e96d579c0
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden eba3aa50dc083b67f7ed --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
+### `2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026` · **LIVE** · Risikoklasse standard · 6 Befund(e)
+
+Datei: `content/posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/index.md`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `30caa57be394afb62947` | luecke | 38 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Für den angeführten BDEW-Durchschnittspreis von 11,93 Cent/kWh fehlt in den Recherche-Fundstellen ein entsprechender Beleg. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `32a3ea879f2cf126b3a7` | luecke | 38 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel lässt den in der Quelle explizit genannten Regulierungsrahmen der 'Unternehmenspflichten' unerwähnt, der für den Schutz der Verbraucher beim Anbieterwechsel zentral ist. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `c583efe1ce02df3ca2d7` | luecke | 38 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die im Artikel genannte Ersparnis-Berechnung der Bundesnetzagentur für Januar 2026 (360 €) wird durch die allgemeine Übersichtsseite der Behörde nicht gestützt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `58c4402b0ff3bc45d5cc` | luecke | 7 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die genannten Sonderkündigungsrechte bei einseitiger Preiserhöhung werden in den bereitgestellten Quellen nicht behandelt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `5a33a73fefff74aa0a57` | luecke | 7 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle aus den bereitgestellten URLs bestätigt die Pflicht zur ein‑monatigen Vorabinformation bei Preisänderungen für Haushaltskunden. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `d6ae25dfbe5a1b2f622d` | luecke | 7 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine der angegebenen Quellen erklärt die Funktionsweise von Pakettarifen und die mögliche Verfall‑Risiken bei Unterverbrauch. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 30caa57be394afb62947 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 32a3ea879f2cf126b3a7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c583efe1ce02df3ca2d7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 58c4402b0ff3bc45d5cc --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5a33a73fefff74aa0a57 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d6ae25dfbe5a1b2f622d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
 ### `2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier` · **LIVE** · Risikoklasse standard · 5 Befund(e)
 
 Datei: `content/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/index.md`
@@ -1579,6 +1601,24 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden acba89193b1cc19309b
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e89f7062136b15dde8b1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
+### `2026-12-07-stromtarif-fuer-waermepumpe-so-sparst-du-beim-heizen` · nicht im Live-Bestand · 4 Befund(e)
+
+Seite: `2026-12-07-stromtarif-fuer-waermepumpe-so-sparst-du-beim-heizen`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `5d4144a382a4daa21e40` | praezision | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Verbrauchs-Schwelle von 3.000 kWh als Tarifregel ist ohne aktuelle Marktdaten nicht belegt; die Wahl hängt vom individuellen Preisrisiko ab. | – |
+| `5d6562c4cfdfb7cd62e4` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Hinweis auf AGB-Prüfung reicht nicht aus; Verbraucher sollten das Risiko unzulässiger Preiserhöhungen (siehe Urteil gegen ExtraEnergie) kennen. | – |
+| `64d8181099ad4d0ddd89` | praezision | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Preisgarantien bieten keinen Schutz vor plötzlicher Einstellung der Belieferung, wie der aktuelle Fall des Anbieters grüüün (Münch Energie) zeigt. | – |
+| `691c5625e164529dded5` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel vernachlässigt die wichtige Unterscheidung zwischen Grundversorgung und Sonderverträgen, die 49 % der Haushalte laut Gutachten nicht bekannt ist. | – |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5d4144a382a4daa21e40 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5d6562c4cfdfb7cd62e4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 64d8181099ad4d0ddd89 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 691c5625e164529dded5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
 ### `2026-10-28-dsl-und-internet-flat-guenstig-sichern` · nicht im Live-Bestand · 5 Befund(e)
 
 Seite: `2026-10-28-dsl-und-internet-flat-guenstig-sichern`
@@ -1755,24 +1795,6 @@ Seite: `2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats`
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2d2e36a405dcc778427b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 338fa44e8f897cb6c530 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 90034cbc0f7553090ad3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-07-stromtarif-fuer-waermepumpe-so-sparst-du-beim-heizen` · nicht im Live-Bestand · 4 Befund(e)
-
-Seite: `2026-12-07-stromtarif-fuer-waermepumpe-so-sparst-du-beim-heizen`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `5d4144a382a4daa21e40` | praezision | 1 T | Text unverändert seit dem Befund | Die Verbrauchs-Schwelle von 3.000 kWh als Tarifregel ist ohne aktuelle Marktdaten nicht belegt; die Wahl hängt vom individuellen Preisrisiko ab. | – |
-| `5d6562c4cfdfb7cd62e4` | luecke | 1 T | Text unverändert seit dem Befund | Der Hinweis auf AGB-Prüfung reicht nicht aus; Verbraucher sollten das Risiko unzulässiger Preiserhöhungen (siehe Urteil gegen ExtraEnergie) kennen. | – |
-| `64d8181099ad4d0ddd89` | praezision | 1 T | Text unverändert seit dem Befund | Preisgarantien bieten keinen Schutz vor plötzlicher Einstellung der Belieferung, wie der aktuelle Fall des Anbieters grüüün (Münch Energie) zeigt. | – |
-| `691c5625e164529dded5` | luecke | 1 T | Text unverändert seit dem Befund | Der Artikel vernachlässigt die wichtige Unterscheidung zwischen Grundversorgung und Sonderverträgen, die 49 % der Haushalte laut Gutachten nicht bekannt ist. | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5d4144a382a4daa21e40 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5d6562c4cfdfb7cd62e4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 64d8181099ad4d0ddd89 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 691c5625e164529dded5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen` · nicht im Live-Bestand · 4 Befund(e)
