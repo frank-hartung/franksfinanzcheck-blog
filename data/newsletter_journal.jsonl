@@ -200,3 +200,5 @@
 {"ts": "2026-12-09T22:27:16+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-fHJGexBm", "empfaenger": "b93d6681a73b64ec", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
 {"ts": "2026-12-09T22:42:27+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-B6_qgr5A", "empfaenger": "d1c300e9f129ad58", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
 {"ts": "2026-12-09T22:42:33+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-TGz8LIDP", "empfaenger": "4cdd214a75871054", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
+{"ts": "2026-12-09T23:18:11+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-B6_qgr5A", "empfaenger": "d1c300e9f129ad58", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
+{"ts": "2026-12-09T23:18:17+00:00", "modus": "sendefile", "ausgabe": "bestaetigung-nachgang-TGz8LIDP", "empfaenger": "4cdd214a75871054", "bytes": 2133, "transport": "resend", "status": "zugestellt", "detail": "annimmt"}
