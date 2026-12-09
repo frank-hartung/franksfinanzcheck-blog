@@ -1,13 +1,20 @@
 {
- "stand": "2026-12-08T17:12:04Z",
+ "stand": "2026-12-09T19:27:35Z",
  "modus": "fix · Bestand · +Pinterest-Plan",
- "dateien": 0,
- "gepruefte_dateien": 171,
- "woerter": 316416,
- "erkannte_befunde": 0,
+ "dateien": 1,
+ "gepruefte_dateien": 172,
+ "woerter": 317422,
+ "erkannte_befunde": 1,
  "befunde": 0,
  "hart": 0,
- "gefixt": 0,
+ "gefixt": 1,
  "geparkt": [],
- "dateien_liste": []
+ "dateien_liste": [
+  {
+   "pfad": "content/posts/2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen/index.md",
+   "erkannte_befunde": 1,
+   "befunde": 0,
+   "woerter": 1780
+  }
+ ]
 }
