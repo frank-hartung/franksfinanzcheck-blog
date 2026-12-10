@@ -46,10 +46,6 @@ quellen:
 faktencheck: 2026-12-02
 ---
 
-
-
-
-
 Du willst sicher heizen? Eine [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) kann helfen, deine [Gaskosten](../../posts/2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken/) besser zu planen.
 
 Sie ist aber keine Flatrate fürs Heizen. Sie hält nur bestimmte Teile des Preises fest. Verbrauchst du mehr oder steigen nicht geschützte Preisbestandteile, kann die Rechnung trotzdem höher werden.
@@ -73,7 +69,7 @@ Schätze danach deinen Verbrauch im Jahr. Hole dir mit dieser Zahl mindestens zw
 
 Nutze für den Vergleich deinen eigenen Jahresverbrauch. Prüfe auch den Preis nach dem ersten Jahr. Ein hoher Rabatt am Anfang sagt wenig über die Kosten danach aus.
 
-Lege eine Erinnerung für den Tarifvergleich an. Acht Wochen vor Garantieende können dafür ein guter Zeitpunkt sein. Das ist ein Beispiel, keine gesetzliche Frist.
+Lege eine Erinnerung für den Tarifvergleich an. Acht Wochen vor Garantieende können dafür ein guter Zeitpunkt sein; das ist ein Modellwert. Das ist ein Beispiel, keine gesetzliche Frist.
 
 Lies den Kündigungstermin im Vertrag ab. Setze auch dafür eine Erinnerung. Bei einer Preisänderung gelten die Fristen aus dem Schreiben.
 
@@ -109,7 +105,7 @@ Prüfe im Vertrag, ab wann die Garantie gilt. Startet sie mit dem Abschluss oder
 
 Notiere die Mindestlaufzeit und die [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/). Schreibe auch auf, wann die Garantie endet.
 
-Beispiel: Du bist zwölf Monate gebunden. Der Schutz gilt aber nur sechs Monate. Dann endet er vor deiner Vertragsbindung. Was danach gilt, hängt vom Vertrag und den geltenden Regeln ab. Bei einer Preiserhöhung prüfe, ob du früher kündigen darfst.
+Beispiel: Du bist zwölf Monate gebunden; das ist ein Beispielwert. Der Schutz gilt aber nur sechs Monate. Dann endet er vor deiner Vertragsbindung. Was danach gilt, hängt vom Vertrag und den geltenden Regeln ab. Bei einer Preiserhöhung prüfe, ob du früher kündigen darfst.
 
 ## Wann Planungssicherheit sinnvoll sein kann
 
@@ -217,7 +213,7 @@ Bei einer Insolvenz ist die Versorgung laut [Bundesnetzagentur grundsätzlich ge
 
 Zum Ende einer Preisgarantie hilft diese Checkliste:
 
-1. **Etwa acht Wochen vorher:** Vergleiche den Gesamtpreis und die Vertragsbedingungen am Wohnort. Das ist ein Organisationsbeispiel, keine gesetzliche Frist.
+1. **Etwa acht Wochen vorher:** Vergleiche den Gesamtpreis und die Vertragsbedingungen am Wohnort; das ist ein Modellwert. Das ist ein Organisationsbeispiel, keine gesetzliche Frist.
 2. **Vertragsklauseln prüfen:** Achte auf den neuen Preis, die Laufzeit, den Garantieumfang und den Kündigungstermin.
 3. **Fristen aus dem Vertrag notieren:** Wenn du wechseln oder kündigen willst, richte dich nach dem Vertrag und einer etwaigen Preisänderungsmitteilung.
 

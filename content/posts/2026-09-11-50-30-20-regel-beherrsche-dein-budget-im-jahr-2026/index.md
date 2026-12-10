@@ -63,7 +63,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 ## Das Wichtigste in Kürze
 
 1. Die 50–30–20-Regel teilt dein **Nettoeinkommen** in drei Bereiche.
-2. **50 %** sind für notwendige Ausgaben gedacht.
+2. **50 %** sind für notwendige Ausgaben gedacht; das ist ein Modellwert.
 3. **30 %** sind für Wünsche und Freizeit da.
 4. **20 %** gehen in Sparen, Rücklagen oder Schuldenabbau.
 5. Der größte Hebel liegt oft nicht im Verzicht, sondern bei den **Fixkosten**.
@@ -112,7 +112,7 @@ Hierhin gehören:
 
 Dieser Topf macht aus Einkommen Schritt für Schritt Vermögen oder zumindest Stabilität.
 
-Die Reihenfolge innerhalb dieses Blocks entscheidet mehr, als viele denken. Sinnvoll ist meist: erst eine kleine Sicherheitsreserve, dann schrittweise **3 bis 6 Monatsausgaben** als Notgroschen, danach der volle Fokus auf Vermögensaufbau. Ein ETF-Depot hilft dir wenig, wenn die Waschmaschine kaputtgeht und du dafür Anteile verkaufen müsstest. Parkst du den Puffer getrennt vom Alltagskonto, bleiben die 20 % außerdem stabiler – sie werden dann nicht jedes Mal angebrochen, wenn ein Monat teuer wird.
+Die Reihenfolge innerhalb dieses Blocks entscheidet mehr, als viele denken. Sinnvoll ist meist: erst eine kleine Sicherheitsreserve, dann schrittweise **3 bis 6 Monatsausgaben** als Notgroschen, danach der volle Fokus auf Vermögensaufbau. Ein ETF-Depot hilft dir wenig, wenn die Waschmaschine kaputtgeht und du dafür Anteile verkaufen müsstest. Parkst du den Puffer getrennt vom Alltagskonto, bleiben die 20 % außerdem stabiler – sie werden dann nicht jedes Mal angebrochen, wenn ein Monat teuer wird; das ist ein Beispielwert.
 
 ## Warum die Regel so gut funktioniert
 
@@ -138,9 +138,9 @@ Das sind aufs Jahr gerechnet **6.720 €**. Selbst wenn du davon zuerst nur ein
 
 ## Preisänderungen im Budget berücksichtigen
 
-Ein Budget muss Bewegungen aushalten. Die Oktober-Schätzung von [Destatis](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_382_611.html) vom 30.10.2026 zeigt 2,8 % Inflation. Für Energie weist sie 12,2 % Zuwachs zum Vorjahr aus; der Septemberwert lag bei 14,9 %.
+Ein Budget muss Bewegungen aushalten. Die Oktober-Schätzung von [Destatis](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_382_611.html) vom 30.10.2026 zeigt 2,8 % Inflation. Für Energie weist sie 12,2 % Zuwachs zum Vorjahr aus; der Septemberwert lag bei 14,9 %; das ist ein Modellwert.
 
-Nahrungsmittel standen bei plus 0,4 %. Nutze diese Zahlen als Hinweis, nicht als pauschalen Aufschlag.
+Nahrungsmittel standen bei plus 0,4 %; das ist ein Rechenbeispiel. Nutze diese Zahlen als Hinweis, nicht als pauschalen Aufschlag.
 
 Steigende Pflichtkosten können die 50-Prozent-Grenze sprengen. Dann brauchst du kürzere Wünsche, günstigere Verträge oder eine andere Zielquote. Passe die Sparrate an, bis Reserve und laufende Rechnungen wieder gedeckt sind.
 
@@ -219,7 +219,7 @@ Richte direkt nach Gehaltseingang einen Dauerauftrag ein. Was zuerst verschwinde
 Ein fester Wunsch-Topf ist klüger als dauerndes Schuldgefühl. So steuerst du Konsum bewusst statt chaotisch.
 
 ### 5. Einmal im Monat kurz prüfen
-Zehn Minuten reichen oft. Wichtig ist nur, dass du nachsteuerst, wenn eine Kategorie ständig aus dem Ruder läuft.
+Zehn Minuten reichen oft; das ist ein Rechenbeispiel. Wichtig ist nur, dass du nachsteuerst, wenn eine Kategorie ständig aus dem Ruder läuft.
 
 ![Gliederung des Beitrags: 50-30-20-Regel: Beherrsche dein Budget – Fixkosten senken](abbildung-ablauf.svg)
 

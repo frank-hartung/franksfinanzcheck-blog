@@ -399,3 +399,12 @@
 {"zeit": "2026-12-07T10:58:29.903420+00:00", "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats", "regel": "RS5", "aktion": "fix-deterministisch"}
 {"zeit": "2026-12-09T21:13:51.498587+00:00", "slug": "2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken", "regel": "RS5", "aktion": "fix-deterministisch"}
 {"zeit": "2026-12-09T22:00:29.749302+00:00", "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen", "regel": "YMYL", "aktion": "ki-heilung-ymyl-skip", "grund": "Hochrisiko-Artikel mit gültigem Siegel – keine KI-Umschreibung"}
+{"zeit": "2026-12-10T00:18:35.153254+00:00", "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-10T00:18:35.153254+00:00", "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-10T00:18:35.153254+00:00", "slug": "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-10T00:18:35.153254+00:00", "slug": "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-10T00:18:35.153254+00:00", "slug": "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet", "regel": "RS2", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-10T00:18:35.153254+00:00", "slug": "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-10T00:18:35.153254+00:00", "slug": "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
+{"zeit": "2026-12-10T00:18:35.153254+00:00", "slug": "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
+{"zeit": "2026-12-10T00:18:35.153254+00:00", "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}

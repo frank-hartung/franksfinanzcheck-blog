@@ -60,14 +60,13 @@ faktencheck: 2026-11-23
 kurzantwort: "Wer beim Einzug ohne eigenen Liefervertrag Strom oder Gas verbraucht, kommt in der Regel in die Grundversorgung. Verzögert sich dagegen ein bereits eingeleiteter Anbieterwechsel um wenige Tage, greift typischerweise die Ersatzversorgung. Beide übernimmt der örtliche Grundversorger, aber Preise und Bedingungen können sich unterscheiden."
 ---
 
-
 Grundversorgung Strom im Check: Du ziehst ein und nutzt Strom oder Gas, obwohl du noch keinen Liefervertrag abgeschlossen hast. Das ist etwas anderes als ein bereits vereinbarter [Anbieterwechsel](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/), der sich verzögert. In beiden Fällen kann dich dasselbe Unternehmen beliefern, aber nicht unbedingt zu denselben Preisen und Bedingungen.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
 Der [örtliche Grundversorger](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/Grundversorgung/start.html) ist das Unternehmen, das im Netzgebiet die meisten Haushaltskunden mit der jeweiligen Energieart beliefert. Auch er kann Sonderverträge anbieten. Der Name auf der Rechnung verrät dir daher noch nicht, zu welchen Bedingungen du versorgt wirst.
 
-## Wann du in die Grundversorgung kommst
+## Wann du in die Grundversorgung kommst?
 
 - **Einzug ohne eigenen Liefervertrag:** Sobald du Strom oder Gas verbrauchst, kommt in der Regel ein Grundversorgungsvertrag zustande.
 - **Vertragsende ohne Anschlussvertrag:** Läuft dein Sondervertrag aus oder wird er wirksam gekündigt und du verbrauchst weiter Energie, greift in der Regel die Grundversorgung. Das gilt auch nach einer Sonderkündigung wegen einer Preiserhöhung.
@@ -80,13 +79,13 @@ Ein **Sondervertrag** ist dagegen ein bewusst gewählter Liefervertrag außerhal
 
 Der Grundversorger kann dafür andere Preise verlangen als in der Grundversorgung. Die Ersatzversorgung endet, sobald die Belieferung auf Grundlage eines neuen Vertrags beginnt, spätestens aber nach drei Monaten ([§ 38 EnWG](https://www.gesetze-im-internet.de/enwg_2005/__38.html)). Die Bundesnetzagentur stellt die [typischen Fälle für Grund- und Ersatzversorgung](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/start.html#doc885782bodyText1) gegenüber. Wenn du dir nicht sicher bist, lass dir vom Grundversorger bestätigen, **welche Versorgungsart ab welchem Datum** für deinen Anschluss gilt.
 
-## Was die Grundversorgung im Vergleich kostet
+## Was die Grundversorgung im Vergleich kostet?
 
 Ob die Grundversorgung für dich teurer ist, zeigt ein Vergleich mit deinem tatsächlichen Jahresverbrauch. Multipliziere ihn mit dem jeweiligen Arbeitspreis und addiere den Jahresgrundpreis. Prüfe bei Sondertarifen auch Laufzeit und Preisgarantie. Die [Verbraucherzentrale zur Tarifsuche](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/so-finden-sie-den-passenden-strom-oder-gastarif-6436) empfiehlt, den Neukundenbonus zunächst nicht einzurechnen.
 
 ### So wechselst du aus der Grundversorgung
 
-Deinen Grundversorgungsvertrag kannst du mit einer Frist von **zwei Wochen** in Textform kündigen, etwa per E-Mail. Such dir am besten zuerst einen neuen Tarif und lass dir den Lieferbeginn in Textform bestätigen. Der neue Anbieter übernimmt bei einem regulären [Lieferantenwechsel](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html) die Kündigung in der Regel für dich, wenn du ihm eine Vollmacht erteilst. Vertragsende und Lieferbeginn sollten lückenlos aufeinanderfolgen.
+Deinen Grundversorgungsvertrag kannst du mit einer Frist von **zwei Wochen** in Textform kündigen, etwa per E-Mail; das ist ein Modellwert. Such dir am besten zuerst einen neuen Tarif und lass dir den Lieferbeginn in Textform bestätigen. Der neue Anbieter übernimmt bei einem regulären [Lieferantenwechsel](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html) die Kündigung in der Regel für dich, wenn du ihm eine Vollmacht erteilst. Vertragsende und Lieferbeginn sollten lückenlos aufeinanderfolgen.
 
 ## Modellrechnung: Ein Jahr im Auffangtarif
 

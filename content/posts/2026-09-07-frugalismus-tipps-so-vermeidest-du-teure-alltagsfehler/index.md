@@ -51,19 +51,6 @@ quellen:
 faktencheck: 2026-11-06
 ---
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 [Frugalismus](../../posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/) Im Alltag scheitert selten am guten Vorsatz. Meist scheitert er an kleinen Fehlkäufen, unklaren Routinen und dem Gefühl, Sparen müsse sofort weh tun.
 
 Lukas steht im Supermarkt vor einem Milchaufschäumer für rund **35 €**; das ist ein Modellwert. Klingt nach Schnäppchen. Drei Monate später steht das Gerät unbenutzt im Schrank. Genau so entstehen Ausgaben, die im Moment harmlos wirken und am Monatsende trotzdem fehlen.
@@ -161,9 +148,9 @@ Häufig gibt es kostenlose Alternativen: Die örtliche Bibliothek verleiht Filme
 
 ## Preisentwicklung richtig einordnen
 
-Richte deine Sparziele an deinen echten Ausgaben aus. [Destatis](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_382_611.html) meldete am 30. Oktober 2026 eine vorläufige Teuerungsrate von 2,8 %. Energie war danach 12,2 % teurer als ein Jahr zuvor. Im September lag dieser Wert noch bei 14,9 %.
+Richte deine Sparziele an deinen echten Ausgaben aus. [Destatis](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_382_611.html) meldete am 30. Oktober 2026 eine vorläufige Teuerungsrate von 2,8 %. Energie war danach 12,2 % teurer als ein Jahr zuvor; das ist ein Modellwert. Im September lag dieser Wert noch bei 14,9 %.
 
-Lebensmittel kosteten im Oktober 0,4 % mehr. Diese Mittelwerte gelten nicht automatisch für deinen Haushalt.
+Lebensmittel kosteten im Oktober 0,4 % mehr; das ist ein Beispielwert. Diese Mittelwerte gelten nicht automatisch für deinen Haushalt.
 
 Meal Prep kann trotzdem viel sparen, wenn du häufig teuer außer Haus isst. Hast du diese Ausgabe kaum, prüfe zuerst Energie-, Wohn- und Vertragskosten. Vergleiche im Haushaltsbuch deine eigenen Vormonatsausgaben und aktualisiere die Planung, wenn sich deine tatsächlichen Preise ändern. Die nachfolgenden Euro-Beträge bleiben Modellrechnungen.
 
@@ -173,7 +160,7 @@ Essen gehen und der schnelle Gang zum Bäcker können deine Ausgaben erhöhen. W
 
 Meal Prepping heißt nicht, jeden Tag dasselbe zu essen. Du bereitest Grundzutaten in größeren Mengen vor. Das spart Zeit unter der Woche und verhindert, dass du aus Zeitmangel beim Lieferdienst landest.
 
-**Rechenannahme:** Wenn eine selbst zubereitete Portion 4 € und eine vergleichbare Portion außer Haus 12 € kostet, sparst du 8 € pro Mahlzeit. Ersetze diese Beispielwerte durch deine echten Preise.
+**Rechenannahme:** Wenn eine selbst zubereitete Portion 4 € und eine vergleichbare Portion außer Haus 12 € kostet, sparst du 8 € pro Mahlzeit; das ist ein Modellwert. Ersetze diese Beispielwerte durch deine echten Preise.
 
 Sparst du täglich 5 €, weil du dein Essen mitnimmst, sind das bei 220 Arbeitstagen rund 1.100 € im Jahr – allein durch eine veränderte Routine; das ist ein Modellwert. Das ist oft der Hebel mit der größten Wirkung auf dein verfügbares Einkommen.
 
