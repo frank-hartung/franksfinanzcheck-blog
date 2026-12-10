@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-10 05:01 UTC  
+**Stand:** 2026-12-10 07:08 UTC  
 **Stufe:** P2  
-**Befund:** Am letzten Publikationstag (2026-12-09) nur 1/2 Artikel – unter Mindestziel. – Bestand: 15 von Gates gehalten (ältester 24 Tage: faktenfrische: 7e668458569543e65dc1 (luecke): In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und Kunde gesetzlich geschützt; das ist ein Modellwert.; 881c9d419586…)
+**Befund:** Am letzten Publikationstag (2026-12-09) nur 1/2 Artikel – unter Mindestziel. – Bestand: 15 von Gates gehalten (ältester 24 Tage: faktenfrische: 35d43e7146e4b6a23a6e (luecke): Der als Rechenbasis genutzte Zinssatz von 3,5 % für Tagesgeld ist nicht durch aktuelle Marktdaten oder Zinsstatistiken in den Funds…)
 
 | Kennzahl | Wert |
 |---|---|
