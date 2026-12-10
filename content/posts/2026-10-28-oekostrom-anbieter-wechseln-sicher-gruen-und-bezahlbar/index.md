@@ -47,16 +47,8 @@ quellen:
     url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/Ersatzversorgung/start.html"
     herausgeber: "Bundesnetzagentur"
     recherchiert_am: 2026-11-13
-faktencheck: 2026-10-28
+faktencheck: 2026-12-10
 ---
-
-
-
-
-
-
-
-
 
 Bei einem Ökostromangebot sind zwei Fragen zu trennen: Wie weist der Anbieter die Herkunft des Stroms nach, und was kostet der Tarif bei deinem Verbrauch?
 

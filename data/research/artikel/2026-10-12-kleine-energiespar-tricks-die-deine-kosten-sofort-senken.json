@@ -1,16 +1,16 @@
 {
   "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
   "titel": "Energie sparen: Welche kleinen Änderungen sich im Alltag",
-  "erzeugt": "2026-12-09 18:21 UTC",
+  "erzeugt": "2026-12-10 20:07 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 26 Tagen (Intervall 30 Tage)",
-    "alter_tage": 26,
+    "grund": "frisch geprüft vor 27 Tagen (Intervall 30 Tage)",
+    "alter_tage": 27,
     "intervall": 30,
     "frist": "2026-12-13",
-    "restlaufzeit": 4
+    "restlaufzeit": 3
   },
   "geo": {
     "punkte": 6,
@@ -27,6 +27,19 @@
     }
   },
   "treffer": [
+    {
+      "titel": "Referenzseite bundesnetzagentur.de",
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "datum": "",
+      "quelle": "bundesnetzagentur.de",
+      "kanal": "web",
+      "auszug": "Title: Bundesnetzagentur - Energie\n\n*   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)\n    *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)\n\n*   [Digitales und Telekommunikation](https://www.bundesnetzagentur.de/DE/Vportal/TK/start.html)\n    *   [Energie](https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html)\n    *   [Post](https://www.bundesnetzagentur.de/DE/Vportal/Post/start.html)\n    *   [Anfragen und Beschwerden](https://www.bundesnetzagentur.de/DE/Vportal/AnfragenBeschwerden/start.html)\n    *   [Schlichtung](https://www.bundesnetzagentur.de/DE/Vportal/Schlichtung/start.html)\n    *   [Verbraucherschutz in Zahlen](https://www.bundesnetzagentur.de/DE/Vportal/Verbraucher-Radar/start.html)\n\n*   [Energie (Internationales)](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/start.html)\n\n*   [ACER](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/ACER/start.html)\n            *   [CEER](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/CEER/start.html)\n            *   [PCI](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/PCI/start.html)\n\n1.   [Homepage](https://www.bundesnetzagentur.de/DE/Home/home_node.html \"Zur Startseite\")\n2.   [Fachthemen](https://www.bundesnetzagentur.de/DE/Themen/start.html \"Themen\")\n3.   [UntermenuOeffnen](javascript:void(0))**Energie**[Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html \"Telekommunikation\")[Digitales](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/start.html \"Alle Fachthemen rund um Digitales\")[Post](htt",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Bundesnetzagentur",
+      "rang": 1,
+      "zitierbar": true
+    },
     {
       "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html",
@@ -95,28 +108,38 @@
   ],
   "befunde": [
     {
-      "typ": "praezision",
-      "text": "Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht.",
+      "typ": "luecke",
+      "text": "Der Ratgeber empfiehlt den Anbieterwechsel, verschweigt aber das Risiko plötzlicher Lieferstopps trotz Preisgarantien, wie das Beispiel des Anbieters 'grüüün' zeigt.",
       "stelle": "Ermittle deinen Preis pro Kilowattstunde inklusive aller Grundgebühren. Vergleiche diesen Wert mit aktuellen Angeboten, um Einsparungen zu finden.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Bei der Analyse der Jahresabrechnung fehlt der Hinweis, dass Preiserhöhungen rechtlich unzulässig sein können und erfolgreich beklagt werden (Fall ExtraEnergie).",
-      "stelle": "Analysiere deinen aktuellen Energieverbrauch anhand der letzten Jahresabrechnung. Notiere dir die verbrauchten Kilowattstunden und den fälligen Euro‑Betrag.",
+      "text": "Für den Preisvergleich fehlt die essenzielle Unterscheidung zwischen Grundversorgung und Sondervertrag; laut VZBV kennen 49 % der Haushalte diesen Unterschied nicht.",
+      "stelle": "Ermittle deinen Preis pro Kilowattstunde inklusive aller Grundgebühren. Vergleiche diesen Wert mit aktuellen Angeboten, um Einsparungen zu finden.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Referenzwert von 6 % Heizkostenersparnis wird der Verbraucherzentrale zugeschrieben, findet sich jedoch in keiner der bereitgestellten Fachquellen der VZBV.",
+      "stelle": "Richtwert zur Thermostat-Zeile: rund 6 % Heizkosten je Grad Absenkung (Verbraucherzentrale) – als Orientierung, keine Festzusage.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Prüfpfad ignoriert das Risiko unzulässiger Preiserhöhungen durch Anbieter, gegen die Verbraucherschützer erfolgreich Sammelklagen führen.",
+      "stelle": "Dieser strukturierte Ablauf sichert dir den Überblick über deine Finanzen. Damit verhinderst du, dass Einsparungen durch kleine Mehrverbräuche verloren gehen.",
       "beleg": ""
     },
     {
       "typ": "praezision",
-      "text": "Die Aussage zu dauerhaft stabilen Kosten ignoriert die aktuellen wettbewerblichen und regulatorischen Herausforderungen auf den Energiemärkten.",
-      "stelle": "Zusätzlich sinkt dein CO2-Ausstoß. Das hält deine Kosten auf Dauer stabil.",
+      "text": "Das Leistungsversprechen 'massiv' ist ein Superlativ ohne messbare Daten oder Nennung von Systemgrenzen (z. B. Referenzverbrauch eines Standard-Duschkopfs).",
+      "stelle": "Sparduschköpfe reduzieren den Warmwasserverbrauch massiv.",
       "beleg": ""
     }
   ],
-  "fehler": [
-    "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
-  ],
+  "fehler": [],
   "fassung_sha256": "fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896",
   "text_sha256": "1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

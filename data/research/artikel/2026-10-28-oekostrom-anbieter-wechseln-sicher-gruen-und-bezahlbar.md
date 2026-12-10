@@ -1,16 +1,31 @@
 # Faktenfrische: Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-09 18:21 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-10 20:07 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** frisch geprüft vor 42 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 43 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Ökostrom Anbieter wechseln, Grüner Strom günstig, Ökostrom Tarife vergleichen, Ökostromanbieter wechseln, Ökostromanbieter, Strompreis, Gaspreis, Energie, Heizkosten, Photovoltaik, Grundversorgung, wechseln
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
 
 ## Fundstellen
+
+### Referenzseite bundesnetzagentur.de
+
+- ✅ belegfähig · Herausgeber: Bundesnetzagentur
+- Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>
+
+> Title: Bundesnetzagentur - Energie
+> 
+> *   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)
+>     *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)
+> 
+> *   [Breitbandversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)
+>         *   [Kupfer-Glas-Migration](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)
+>         *   [Funk und Frequenzen](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)
+>   
 
 ### Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen
 
@@ -47,15 +62,11 @@
 
 Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **praezision** – Eine Preisgarantie bietet keine absolute Sicherheit; Anbieter wie 'grüüün' stellten trotz 10-jähriger Garantie die Belieferung kurzfristig ein.
-- **praezision** – Garantien schützen nicht faktisch vor Preissprüngen, da Anbieter (z. B. ExtraEnergie) unzulässige Erhöhungen vornahmen, die gerichtlich gestoppt werden mussten.
-- **luecke** – Die Unkenntnis über Tarifunterschiede ist ein quantifizierbares Marktrisiko: 49 % der Haushalte kennen den Unterschied zwischen Grundversorgung und Sondervertrag nicht.
-- **luecke** – Die Markttransparenz wird Ende 2026 durch die neue HEDWIG-Festlegung der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten regulatorisch verschärft.
+- **luecke** – Die Relevanz der Aufklärung ist hoch, da laut vzbv-Gutachten 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht kennen.
+- **praezision** – Eine Preisgarantie schützt nicht vor plötzlicher Einstellung der Belieferung; der Anbieter 'grüüün' kündigte dies trotz 10-jähriger Garantie zum 31.10.2026 an (vzbv prüft Sammelklage).
+- **praezision** – Preiserhöhungen können trotz vertraglicher Bindung unzulässig sein, wie ein erfolgreiches Urteil gegen ExtraEnergie wegen unberechtigter Erhöhungen zeigt.
+- **luecke** – Die Markttransparenz wird regulatorisch durch die neue Festlegung HEDWIG der Bundesnetzagentur zur Erhebung von Energiemarktdaten gestützt.
 
 ## Offene GEO-Punkte
 
 - Mindestens eine Tabelle (extrahierbare Struktur)
-
-## Kanal-Störungen
-
-- bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

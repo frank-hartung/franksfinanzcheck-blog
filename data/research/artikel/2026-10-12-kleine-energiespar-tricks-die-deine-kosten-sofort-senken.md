@@ -1,16 +1,31 @@
 # Faktenfrische: Energie sparen: Welche kleinen Änderungen sich im Alltag
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-09 18:21 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-10 20:07 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** frisch geprüft vor 26 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **Fälligkeit:** frisch geprüft vor 27 Tagen (Intervall 30 Tage) (Klasse: saisonal)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Kleine Energiespar‑Tricks, Energiespar, Stromkosten senken, Energie sparen, Änderungen, Frugalismus, Geld sparen, minimalistisch leben, Strompreis, Gaspreis, Energie, Heizkosten
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
 
 ## Fundstellen
+
+### Referenzseite bundesnetzagentur.de
+
+- ✅ belegfähig · Herausgeber: Bundesnetzagentur
+- Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>
+
+> Title: Bundesnetzagentur - Energie
+> 
+> *   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)
+>     *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)
+> 
+> *   [Digitales und Telekommunikation](https://www.bundesnetzagentur.de/DE/Vportal/TK/start.html)
+>     *   [Energie](https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html)
+>     *   [Post](https://www.bundesnetzagentur.de/DE/Vportal/Post/start.html)
+>     *   [Anfragen und Beschwerden](https://www.bundesnetzagentur.de/DE/Vportal/AnfragenBeschwerden/start.ht
 
 ### Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels
 
@@ -45,16 +60,14 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **praezision** – Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht.
-- **luecke** – Bei der Analyse der Jahresabrechnung fehlt der Hinweis, dass Preiserhöhungen rechtlich unzulässig sein können und erfolgreich beklagt werden (Fall ExtraEnergie).
-- **praezision** – Die Aussage zu dauerhaft stabilen Kosten ignoriert die aktuellen wettbewerblichen und regulatorischen Herausforderungen auf den Energiemärkten.
+- **luecke** – Der Ratgeber empfiehlt den Anbieterwechsel, verschweigt aber das Risiko plötzlicher Lieferstopps trotz Preisgarantien, wie das Beispiel des Anbieters 'grüüün' zeigt.
+- **luecke** – Für den Preisvergleich fehlt die essenzielle Unterscheidung zwischen Grundversorgung und Sondervertrag; laut VZBV kennen 49 % der Haushalte diesen Unterschied nicht.
+- **luecke** – Der Referenzwert von 6 % Heizkostenersparnis wird der Verbraucherzentrale zugeschrieben, findet sich jedoch in keiner der bereitgestellten Fachquellen der VZBV.
+- **luecke** – Der Prüfpfad ignoriert das Risiko unzulässiger Preiserhöhungen durch Anbieter, gegen die Verbraucherschützer erfolgreich Sammelklagen führen.
+- **praezision** – Das Leistungsversprechen 'massiv' ist ein Superlativ ohne messbare Daten oder Nennung von Systemgrenzen (z. B. Referenzverbrauch eines Standard-Duschkopfs).
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

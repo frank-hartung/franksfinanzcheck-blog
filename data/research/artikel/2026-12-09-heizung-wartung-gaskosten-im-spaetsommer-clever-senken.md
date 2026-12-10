@@ -1,6 +1,6 @@
 # Faktenfrische: Heizungswartung: Gaskosten im Spätsommer clever senken
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-09 21:26 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-10 20:06 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken/index.md`
@@ -60,9 +60,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: gemini/gemini-3-flash-preview: HTTP 429; groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: ungültiges Antwortformat
+Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Der Artikel suggeriert Planungssicherheit durch Kündigungsfristen, lässt aber das Risiko eines plötzlichen Belieferungsstopps durch den Anbieter (trotz Preisgarantie) unerwähnt.
+- **luecke** – Bei Preiserhöhungen wird nur der Wechsel als Option genannt; dass Erhöhungen rechtlich unzulässig sein können und erfolgreich beklagt wurden, wird nicht erwähnt.
+- **luecke** – Für den Tarifvergleich fehlt der Hinweis auf die neue regulatorische Festlegung (HEDWIG) zur verbesserten Veröffentlichung von Energiemarktdaten durch die Aufsichtsbehörde.
 
 ## Offene GEO-Punkte
 

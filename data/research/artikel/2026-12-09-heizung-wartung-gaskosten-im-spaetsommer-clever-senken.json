@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken",
   "titel": "Heizungswartung: Gaskosten im Spätsommer clever senken",
-  "erzeugt": "2026-12-09 21:26 UTC",
+  "erzeugt": "2026-12-10 20:06 UTC",
   "faellig": {
     "faellig": true,
     "prio": 0,
@@ -110,9 +110,28 @@
       "zitierbar": false
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Der Artikel suggeriert Planungssicherheit durch Kündigungsfristen, lässt aber das Risiko eines plötzlichen Belieferungsstopps durch den Anbieter (trotz Preisgarantie) unerwähnt.",
+      "stelle": "Dank des 4K-Prüfpfads weißt du genau, wann dein Kündigungsfenster offen ist. Du handelst proaktiv statt reaktiv.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Bei Preiserhöhungen wird nur der Wechsel als Option genannt; dass Erhöhungen rechtlich unzulässig sein können und erfolgreich beklagt wurden, wird nicht erwähnt.",
+      "stelle": "Oder du stellst fest, dass dein Gasversorger die Preise erhöht hat. Dank des 4K-Prüfpfads weißt du genau, wann dein Kündigungsfenster offen ist.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Für den Tarifvergleich fehlt der Hinweis auf die neue regulatorische Festlegung (HEDWIG) zur verbesserten Veröffentlichung von Energiemarktdaten durch die Aufsichtsbehörde.",
+      "stelle": "Vergleiche deinen aktuellen Tarif mit dem Markt. Achte dabei nicht nur auf den Neukundenbonus.",
+      "beleg": ""
+    }
+  ],
   "fehler": [],
-  "fassung_sha256": "5e17a4d81f72e2bacdec1469fb60da6484f264dd366f087b402468d06c7e4cbb",
-  "text_sha256": "6ecf09c814b6b31ba6c6f87e66f5a695e18629d5b2ba4a9dbd340189cff38434",
-  "fachpruefung": "Fehler: gemini/gemini-3-flash-preview: HTTP 429; groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: ungültiges Antwortformat"
+  "fassung_sha256": "24a318d60a6b311b0c4b14f207279e498c6ae8e3d89cc0cd28671a13c745c747",
+  "text_sha256": "cdf5d18fba7f349f9872008d26e0dda903aadeff948b1901839f0745b5dde341",
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

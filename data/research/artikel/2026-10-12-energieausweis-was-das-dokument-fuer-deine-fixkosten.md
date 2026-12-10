@@ -1,16 +1,31 @@
 # Faktenfrische: Energieausweis: Was er für deine Fixkosten bedeutet
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-09 18:21 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-10 20:07 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** frisch geprüft vor 26 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **Fälligkeit:** frisch geprüft vor 27 Tagen (Intervall 30 Tage) (Klasse: saisonal)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Energieausweis, Energieausweis Kosten, Energieeffizienzklasse Haus, Strompreis, Gaspreis, Energie, Heizkosten, Photovoltaik, Grundversorgung, deine, Fixkosten, bedeutet
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
 
 ## Fundstellen
+
+### Referenzseite bundesnetzagentur.de
+
+- ✅ belegfähig · Herausgeber: Bundesnetzagentur
+- Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>
+
+> Title: Bundesnetzagentur - Energie
+> 
+> *   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)
+>     *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)
+> 
+> *   [Breitbandversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)
+>         *   [Kupfer-Glas-Migration](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)
+>         *   [Funk und Frequenzen](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)
+>   
 
 ### Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen
 
@@ -43,25 +58,13 @@
 - · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
 - Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html>
 
-### Gebäudetyp E: Was der neue Baustandard für Verbraucher bedeutet
-
-- · Signal · Herausgeber: Verbraucherzentrale – Energie · Tue, 10 Nov 2026
-- Quelle: <https://www.vzbv.de/meldungen/gebaeudetyp-e-was-der-neue-baustandard-fuer-verbraucher-bedeutet>
-
-> &amp;amp;lt;p&amp;amp;gt;Der Gebäudetyp E soll nach Plänen des Bundesministeriums für Justiz und Verbraucherschutz (BMJV) und des Bundesministeriums für Wohnen, Stadtentwicklung und Bauwesen (BMWSB) das Bauen günstiger machen. Das gelingt aus Sicht des Verbraucherzentrale Bundesverband (vzbv) jedoch nur, wenn klare Transparenz, gesicherte Qualität, Rechtssicherheit und die Weitergabe der Kostenvor
-
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview)
+Status: geprüft (gemini:gemini-3-flash-preview); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Das Versprechen stabiler Fixkosten durch die Energieklasse ignoriert das Marktrisiko plötzlicher Lieferstopps trotz langfristiger Preisgarantien.
-- **luecke** – Für die behauptete volle Kontrolle fehlt der Hinweis auf den Unterschied zwischen Grundversorgung und Sonderverträgen, den 49 % der Haushalte nicht kennen.
-- **praezision** – Die Modellrechnung suggeriert kalkulierbare Kosten, lässt aber das Risiko unzulässiger Preiserhöhungen durch Anbieter außer Acht.
+- **luecke** – Der Referenzwert von 0,12 €/kWh Gas für die Ersparnisrechnung ist nicht durch aktuelle Marktdaten (z. B. Monitoringbericht 2026) belegt (Verstoß gegen Regel 11b).
+- **luecke** – Der Ratgeber ignoriert die für die Fixkosten zentrale Unterscheidung zwischen Grundversorgung und Sonderverträgen, die laut vzbv fast der Hälfte der Haushalte unbekannt ist.
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

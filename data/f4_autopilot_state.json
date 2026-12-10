@@ -21,13 +21,6 @@
    "versuche": 1,
    "zuletzt": "2026-12-08"
   },
-  "278d89267d9122a1e9d8": {
-   "fassung": "2f342fc96481ad8e82fa6eca6514fe188e201de34ad3bdf942fced7f9115b752",
-   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
-   "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
-   "versuche": 1,
-   "zuletzt": "2026-12-08"
-  },
   "2d01dc2629ad9c81f569": {
    "fassung": "89d2e9caf3fef1639b751fc4ff2aeb3ab9b505f0d27595fa42da5d1c52453439",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
@@ -113,11 +106,11 @@
    "zuletzt": "2026-12-09"
   },
   "a7f69a854430d62a4a3e": {
-   "fassung": "cd30798013874d28ecc6b173a809d0a4a767e30071e65bba04facd0ad571bd24",
+   "fassung": "c6e1d9fa3d2b05d1278aca6144a3badafff9669c8426d4cdad24de916804ba1f",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
    "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
    "versuche": 1,
-   "zuletzt": "2026-12-08"
+   "zuletzt": "2026-12-10"
   },
   "cbc90c8599328f2fab9b": {
    "fassung": "54b5fa8da5e1284c3bd6ea5556e10214fe074dba13fd4a81f914fbe25aaac2d8",
@@ -142,15 +135,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-09",
-  "artikel_geaendert": 4,
-  "erledigt": 16,
-  "geprueft": 336,
-  "korrigiert": 5,
-  "offen": 309,
-  "offen_nachher": 343,
-  "offen_vorher": 355,
-  "unklar": 6
+  "am": "2026-12-10",
+  "artikel_geaendert": 0,
+  "erledigt": 36,
+  "geprueft": 367,
+  "korrigiert": 0,
+  "offen": 330,
+  "offen_nachher": 350,
+  "offen_vorher": 386,
+  "unklar": 1
  },
  "schema": 1
 }
