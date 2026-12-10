@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – LinkedIn
 
-> Automatisch aktualisiert: 09.12.2026 20:05 (Europe/Berlin)  
+> Automatisch aktualisiert: 10.12.2026 09:21 (Europe/Berlin)  
 > Profil: https://www.linkedin.com/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `linkedin.ics`
 
@@ -13,7 +13,7 @@
 ## Kommende Beiträge
 
 ### Do, 10. Dezember 2026
-- **07:45** ⏳ Grundlast messen: Wie viel Strom verbraucht dein Haushalt — _nutzen_ · Launch  
+- **11:45** ⏳ Grundlast messen: Wie viel Strom verbraucht dein Haushalt — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/
 ### Fr, 11. Dezember 2026
 - **07:45** ⏳ Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen — _nutzen_ · Launch  
@@ -42,6 +42,9 @@
 ### Mi, 23. Dezember 2026
 - **07:45** ⏳ Kostenloses Girokonto: Ein Konto ohne Gebühren finden — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren/
+### Do, 24. Dezember 2026
+- **07:45** ⏳ DSL-Vergleich: So findest du den günstigsten Internettarif — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet/
 
 ## Zuletzt veröffentlicht
 

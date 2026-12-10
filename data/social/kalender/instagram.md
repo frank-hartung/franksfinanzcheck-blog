@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Instagram
 
-> Automatisch aktualisiert: 09.12.2026 20:05 (Europe/Berlin)  
+> Automatisch aktualisiert: 10.12.2026 09:21 (Europe/Berlin)  
 > Profil: https://www.instagram.com/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `instagram.ics`
 
@@ -16,14 +16,14 @@
 - **11:45** ⏳ Geld abheben im Ausland: Wo die Gebühren wirklich entstehen — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden/
 ### Sa, 12. Dezember 2026
-- **11:45** ⏳ Grundlast messen: Wie viel Strom verbraucht dein Haushalt — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/
-### So, 13. Dezember 2026
-- **11:45** ⏳ Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/
-### Di, 15. Dezember 2026
 - **11:45** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
+### So, 13. Dezember 2026
+- **11:45** ⏳ Grundlast messen: Wie viel Strom verbraucht dein Haushalt — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/
+### Di, 15. Dezember 2026
+- **11:45** ⏳ Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/
 ### Do, 17. Dezember 2026
 - **11:45** ⏳ Sicher heizen: Welche Kosten sind geschützt — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/
@@ -36,6 +36,9 @@
 ### Di, 22. Dezember 2026
 - **11:45** ⏳ Abos und Verträge: Der stille Posten im Haushaltsplan — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan/
+### Do, 24. Dezember 2026
+- **11:45** ⏳ Gasrechnung senken: Welche Fehler lassen sich vor — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/
 
 ## Zuletzt veröffentlicht
 

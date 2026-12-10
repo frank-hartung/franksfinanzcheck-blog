@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 09.12.2026 20:05 (Europe/Berlin)  
+> Automatisch aktualisiert: 10.12.2026 09:21 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -33,16 +33,17 @@
 ### Mo, 21. Dezember 2026
 - **07:30** ⏳ Heizkosten senken: Raumtemperatur, Lüften, Heizkörper — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/
-- **11:30** ⏳ 5 einfache Frugalismus-Tricks für den Alltag: Geld sparen — _nutzen_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/
+- **11:30** ⏳ Finanzieller Puffer: Der Rechenweg in fünf Minuten — _zahl_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/
 ### Mi, 23. Dezember 2026
 - **07:30** ⏳ Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor/
-- **11:30** ⏳ Finanzieller Puffer: Der Rechenweg in fünf Minuten — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/
+- **11:30** ⏳ 5 einfache Frugalismus-Tricks für den Alltag: Geld sparen — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/
 
 ## Zuletzt veröffentlicht
 
+- ✅ 10.12.2026 09:21 · Standby-Kosten: Was ein Stromfresser wirklich kostet → https://mastodon.social/@FranksFinanzcheck/117761040613006525
 - ✅ 09.12.2026 20:05 · Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck → https://mastodon.social/@FranksFinanzcheck/117757912526701610
 - ✅ 07.12.2026 18:13 · Notgroschen: Die Wahrheit über das finanzielle Polster → https://mastodon.social/@FranksFinanzcheck/117746146098164722
 - ✅ 06.12.2026 21:22 · Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand? → https://mastodon.social/@FranksFinanzcheck/117741226897418404
@@ -52,7 +53,6 @@
 - ✅ 02.12.2026 08:02 · Frugalismus für Einsteiger: Mit kleinen Schritten sparen → https://mastodon.social/@FranksFinanzcheck/117715433956474853
 - ✅ 30.11.2026 18:05 · Energieeffiziente Geräte: So sinken deine Fixkosten → https://mastodon.social/@FranksFinanzcheck/117706480429272647
 - ✅ 30.11.2026 05:08 · Kreditkarte vergleichen: Kostenlos und sicher zahlen → https://mastodon.social/@FranksFinanzcheck/117703422263603681
-- ✅ 28.11.2026 00:33 · Mesh-WLAN nachrüsten: Wann lohnt sich die Investition? → https://mastodon.social/@FranksFinanzcheck/117691019121580551
 
 ## Zurückgestellt (Autopilot hat blockiert)
 

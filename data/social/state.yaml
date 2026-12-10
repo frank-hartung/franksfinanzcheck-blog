@@ -1875,6 +1875,22 @@ history:
     #Gaspreis #Preisgarantie #Gasrechnung #Heizkosten'
   ref: '117757912526701610'
   ai: true
+- posted_at: '2026-12-10T09:21:12.122049+01:00'
+  channel: mastodon
+  slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
+  title: 'Standby-Kosten: Was ein Stromfresser wirklich kostet'
+  angle: zahl
+  url: https://mastodon.social/@FranksFinanzcheck/117761040613006525
+  ok: true
+  text: 'Spare bis zu 32 € im Jahr, indem du Standby‑Geräte ausschaltest ⚡
+
+    10 W Dauerlast = 87,6 kWh → 0,37 €/kWh ≈ 32 € Jahreskosten.
+
+    https://franksfinanzcheck.de/posts/2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+    #Stromsparen #Energiekosten #StromkostenSenken #StandbyKosten'
+  ref: '117761040613006525'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -1900,4 +1916,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-09T20:05:48.353486+01:00'
+updated_at: '2026-12-10T09:21:18.683979+01:00'
