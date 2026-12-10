@@ -401,3 +401,5 @@
 {"ts": "2026-12-09T22:47:58Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken", "rules": ["B2", "B3", "B5"]}
 {"ts": "2026-12-09T22:47:58Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
 {"ts": "2026-12-09T22:47:58Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 9}
+{"ts": "2026-12-10T00:24:44Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-10T00:24:44Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
