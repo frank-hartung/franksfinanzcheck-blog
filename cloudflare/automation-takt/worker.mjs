@@ -33,11 +33,17 @@ export async function tick({ storage, fetchFn, token, now = Date.now(), log = co
   if (!Number.isFinite(now)) throw new Error('Uhrzeit ungültig');
   const results = [];
   for (const target of TARGETS) {
+    let phase = 'workflow-abruf';
     try {
-      const meta = await (await request(fetchFn, token, `/actions/workflows/${target.file}`)).json();
+      const metaResponse = await request(fetchFn, token, `/actions/workflows/${target.file}`);
+      phase = 'workflow-json';
+      const meta = await metaResponse.json();
       if (meta.state !== 'active') throw new Error('Workflow nicht aktiv');
-      const data = await (await request(fetchFn, token,
-        `/actions/workflows/${target.file}/runs?branch=main&per_page=50`)).json();
+      phase = 'laufbuch-abruf';
+      const runsResponse = await request(fetchFn, token,
+        `/actions/workflows/${target.file}/runs?branch=main&per_page=50`);
+      phase = 'laufbuch-json';
+      const data = await runsResponse.json();
       if (!Array.isArray(data.workflow_runs)) throw new Error('Laufbuch unlesbar');
       const runs = data.workflow_runs;
       for (const run of runs) {
@@ -57,12 +63,15 @@ export async function tick({ storage, fetchFn, token, now = Date.now(), log = co
         results.push({ workflow: target.file, state: 'frisch' });
         continue;
       }
+      phase = 'cooldown-lesen';
       const lastAttempt = await storage.get(target.file);
       if (lastAttempt !== undefined && (!Number.isFinite(lastAttempt) || now - lastAttempt < COOLDOWN_MS)) {
         results.push({ workflow: target.file, state: 'wartezeit' });
         continue;
       }
+      phase = 'cooldown-schreiben';
       await storage.put(target.file, now);
+      phase = 'dispatch';
       await request(fetchFn, token, `/actions/workflows/${target.file}/dispatches`, {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ ref: 'main', inputs: target.inputs }),
@@ -72,7 +81,12 @@ export async function tick({ storage, fetchFn, token, now = Date.now(), log = co
       // Keine Antworttexte von GitHub oder Token ausgeben.
       const message = error instanceof Error && /^(GitHub HTTP \d+|Workflow nicht aktiv|Laufbuch unlesbar|Laufbuch enthält ungültige oder fremde Läufe)$/.test(error.message)
         ? error.message : 'Transport- oder Speicherfehler';
-      results.push({ workflow: target.file, state: 'fehler', message });
+      // Fixed phase and error-class allowlists make the failed operation
+      // diagnosable without exposing request headers, URL, exception text or
+      // response bodies. Unknown error names collapse to "other".
+      const name = error && typeof error.name === 'string' ? error.name : '';
+      const type = ['TypeError', 'SyntaxError', 'TimeoutError', 'AbortError'].includes(name) ? name : 'other';
+      results.push({ workflow: target.file, state: 'fehler', message, phase, type });
     }
   }
   log.log(JSON.stringify({ component: 'blog-automation-takt', results }));
