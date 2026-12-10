@@ -515,12 +515,16 @@ cluster:
         status: live
         rolle: "Karte: Einlösbarkeit, Frist und Restguthaben"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
+      - slug: "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen"
+        status: live
+        rolle: "Ratenkredit: Effektivzins, Gesamtkosten und Vertragsfallen vergleichen"
+        status_massnahme: "Rolle aus Titel und Artikelinhalt abgeleitet; keine zusätzliche redaktionelle Freigabe"
       - slug: "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug"
         status: live
         rolle: "Parkposition Notfallgeld: verfügbar und verzinsend statt Girokonto"
         titel: "Notgroschen anlegen: So parkst du dein Geld 2026 klug"
         status_massnahme: "neu 02.12.2026: Rolle aus Titel/Description/H2 abgeleitet (Katalog-Methode); Abnahme/Anpassung durch Betreiber möglich"
-    entscheidung: "Sieben Rollen entlang der Kontofläche: Werkzeugwahl fürs Haushaltsbuch, Zins nach der Aktion, Zahlungsart, Schutzgrenze, Kontogebühren, Geschenkkarte, Parkposition Notfallgeld. Der Unterschied zwischen „Konto\" und „Karte\" bleibt sichtbar, weil die Gebühren an unterschiedlichen Stellen entstehen."
+    entscheidung: "Acht Rollen entlang der Kontofläche: Werkzeugwahl fürs Haushaltsbuch, Zins nach der Aktion, Zahlungsart, Schutzgrenze, Kontogebühren, Geschenkkarte, Parkposition Notfallgeld und Ratenkredit-Vergleich. Der Unterschied zwischen „Konto\" und „Karte\" bleibt sichtbar, weil die Gebühren an unterschiedlichen Stellen entstehen."
 
   # --- K15-reise-budget (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K15-reise-budget

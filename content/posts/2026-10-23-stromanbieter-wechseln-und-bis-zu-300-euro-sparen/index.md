@@ -38,6 +38,22 @@ quellen:
     titel: "Strom- und Gaspreise: Preisänderungen und Abschläge"
     url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html"
     herausgeber: "Bundesnetzagentur"
+  - id: "Q3"
+    titel: "Ersatzversorgung"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/Ersatzversorgung/start.html"
+    herausgeber: "Bundesnetzagentur"
+  - id: "Q4"
+    titel: "Arten der Energiebelieferung"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/artikel.html"
+    herausgeber: "Bundesnetzagentur"
+  - id: "Q5"
+    titel: "Sammelklage gegen Extraenergie erfolgreich"
+    url: "https://www.verbraucherzentrale.de/verfahren/extraenergie"
+    herausgeber: "Verbraucherzentrale Bundesverband"
+  - id: "Q6"
+    titel: "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün"
+    url: "https://www.verbraucherzentrale.de/verfahren/gr%C3%BC%C3%BC%C3%BCn"
+    herausgeber: "Verbraucherzentrale Bundesverband"
 faktencheck: 2026-10-29
 ---
 
@@ -112,7 +128,7 @@ Als Haushaltskunde muss dich dein Anbieter spätestens einen Monat vor einer Pre
 
 Die Kündigung muss vor dem Tag beim Anbieter ankommen, ab dem der neue Preis gilt. Der Vertrag endet dann am Vortag. Eine Ausnahme gilt bei einer getrennten Anpassungsklausel, wenn der Anbieter nur hoheitlich bedingte Kosten weitergibt. Lies die Mitteilung deshalb genau.
 
-Hältst du die Erhöhung für unzulässig, kannst du widersprechen. Nenne den Grund, zum Beispiel eine bestehende Garantie oder eine zu kurze Ankündigungsfrist. Reagiert der Anbieter nicht, ist ein Beschwerde- und Schlichtungsverfahren möglich (Q2).
+Hältst du die Erhöhung für unzulässig, kannst du widersprechen. Nenne den Grund, zum Beispiel eine bestehende Garantie oder eine zu kurze Ankündigungsfrist. Reagiert der Anbieter nicht, ist ein Beschwerde- und Schlichtungsverfahren möglich (Q2). Auch eine Sammelklage kann helfen. Prüfe, ob du dich noch anmelden kannst. Beim Fall Extraenergie ist die Frist bereits vorbei (Q5).
 
 ## Wechsel in 24 Stunden: Was die Regel bedeutet
 
@@ -124,11 +140,13 @@ Der neue Anbieter kündigt im Regelfall für dich. Dafür braucht er deine Vollm
 
 ## Vertrag, Garantie und Laufzeit
 
-Für Laufzeit, Frist und Garantie gibt es keine einheitliche Standarddauer. Maßgeblich ist, was in deinem Angebot und in deinem Vertrag steht. Eine Garantie schützt nur die Preisteile, die sie ausdrücklich umfasst. Steuern, Abgaben, Umlagen und Netzentgelte können ausgenommen sein.
+Für Laufzeit, Frist und Garantie gibt es keine einheitliche Standarddauer. Maßgeblich ist, was in deinem Angebot und in deinem Vertrag steht. Eine Garantie schützt nur die Preisteile, die sie ausdrücklich umfasst. Steuern, Abgaben, Umlagen und Netzentgelte können ausgenommen sein. Auch mit Preisgarantie kann ein Anbieter die Lieferung stoppen. Das zeigt der Fall grüüün: Trotz der beworbenen Garantie kündigte er einen Lieferstopp an (Q6).
 
 Prüfe zwei Termine: das Ende der Bindung und das Ende der Garantie. Danach gilt der dann aktuelle Preis. Eine Erinnerung im Kalender hilft mehr als eine pauschale Annahme über die Dauer von Garantien.
 
-Vorsicht bei Vorkasse. Die Behörde warnt, dass Vorauszahlungen bei einer Insolvenz des Anbieters verloren gehen können (Q1). Die Versorgung ist über die Ersatzversorgung gesichert, dein vorausgezahltes Geld nicht.
+Vorsicht bei Vorkasse. Die Behörde warnt, dass Vorauszahlungen bei einer Insolvenz des Anbieters verloren gehen können (Q1). Ist dein Bezug keinem Liefervertrag zugeordnet, springt der Grundversorger ein. Das kann auch ohne Insolvenz passieren. Du musst dafür keinen Vertrag abschließen. Die Preise können abweichen (Q3). Dein vorausgezahltes Geld ist dadurch nicht abgesichert.
+
+Grundversorgung und Sondervertrag sind nicht dasselbe. Die Grundversorgung ist gesetzlich geregelt. Sie kommt vom örtlichen Grundversorger. Einen Sondervertrag schließt du für einen eigenen Tarif ab. Vergleiche in beiden Fällen Kosten und Bedingungen (Q4).
 
 ### Häufige Fehler beim Wechsel
 

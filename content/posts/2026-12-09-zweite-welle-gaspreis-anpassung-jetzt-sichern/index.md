@@ -6,7 +6,7 @@ draft: true
 tags: ["Gastarif wechseln", "Heizkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
-keywords: ["Gastarif wechseln", "Heizkosten senken", "Zweite Welle Gaspreis-Anpassung", "Zweite Welle Gaspreis Anpassung", "Gaspreis-Anpassung", "Gaspreisgarantie"]
+keywords: ["Zweite Welle Gaspreis-Anpassung", "Gastarif wechseln", "Heizkosten senken", "Zweite Welle Gaspreis Anpassung", "Gaspreis-Anpassung", "Gaspreisgarantie"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

@@ -80,13 +80,35 @@ export async function tick({ storage, fetchFn, token, now = Date.now(), log = co
   return results;
 }
 
+// Healthchecks-URL is a bearer credential. Fixed HTTPS host and UUID path
+// prevent sending it to arbitrary hosts or following redirects. The heartbeat
+// means only that the tick completed; it is NOT a GitHub workflow success.
+export async function monitoredTick({ storage, fetchFn, token, heartbeatUrl, now = Date.now(), log = console }) {
+  if (typeof heartbeatUrl !== 'string' ||
+      !/^https:\/\/hc-ping\.com\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(heartbeatUrl)) {
+    throw new Error('Monitoring fehlt oder ist ungültig');
+  }
+  const results = await tick({ storage, fetchFn, token, now, log });
+  try {
+    const response = await fetchFn(heartbeatUrl, {
+      method: 'POST', redirect: 'error', signal: AbortSignal.timeout(TIMEOUT_MS),
+    });
+    if (!response.ok) throw new Error('heartbeat failed');
+  } catch {
+    // Never echo the secret URL, exception text or response body.
+    throw new Error('Monitoring-Signal fehlgeschlagen');
+  }
+  return results;
+}
+
 export class Takt {
   constructor(state, env) { this.state = state; this.env = env; }
   async fetch() {
     // Ein einzelnes Objekt + Blockierung über die gesamte Messung und den
     // Dispatch verhindern parallele Ticks; Cooldown überlebt Neustarts.
-    await this.state.blockConcurrencyWhile(() => tick({
+    await this.state.blockConcurrencyWhile(() => monitoredTick({
       storage: this.state.storage, fetchFn: fetch, token: this.env.GITHUB_TOKEN,
+      heartbeatUrl: this.env.HEALTHCHECKS_URL,
     }));
     return new Response(null, { status: 204 });
   }

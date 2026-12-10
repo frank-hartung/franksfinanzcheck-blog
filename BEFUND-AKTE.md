@@ -2,12 +2,12 @@
 
 _Stand 2026-12-10 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**376 offene Befunde auf 106 Seiten · davon 55 Live-Seiten mit 162 Befunden · ältester 41 Tage · Frist 14 Tage.**
+**372 offene Befunde auf 105 Seiten · davon 55 Live-Seiten mit 162 Befunden · ältester 41 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 376 |
-| Seiten betroffen | 106 (davon live: 55) |
+| Offene Befunde | 372 |
+| Seiten betroffen | 105 (davon live: 55) |
 | Text seit dem Befund geändert | 268 |
 | Altbestand ohne Fassungs-Hash | 5 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
@@ -35,7 +35,7 @@ _Stand 2026-12-10 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 273 von 376 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 273 von 372 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -1821,24 +1821,6 @@ Seite: `2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats`
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2d2e36a405dcc778427b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 338fa44e8f897cb6c530 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 90034cbc0f7553090ad3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen` · nicht im Live-Bestand · 4 Befund(e)
-
-Seite: `2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `2b3d6fe198bc8ba0ef97` | praezision | 1 T | Text unverändert seit dem Befund | Preisgarantien (selbst über 10 Jahre) schützen nicht vor einer kurzfristigen Einstellung der Belieferung durch den Anbieter, wie der Fall der Marke grüüün zum 31.10.2026 belegt. | – |
-| `48acd7fdf979e16c16a8` | praezision | 1 T | Text unverändert seit dem Befund | Die Ersatzversorgung greift nicht nur bei Insolvenz, sondern auch bei einseitiger Einstellung der Belieferung durch den Anbieter (z. B. Münch Energie zum 31.10.2026). | – |
-| `98aea7f3e05e6c5a273b` | luecke | 1 T | Text unverändert seit dem Befund | Der Artikel vernachlässigt die Einordnung der Grundversorgung; laut vzbv kennen 49 % der Haushalte den Unterschied zum Sondervertrag nicht, was für die Bewertung des Sparpotenzials entscheidend ist. | – |
-| `f2c7621853bdae8e8503` | luecke | 1 T | Text unverändert seit dem Befund | Der Hinweis auf kollektiven Rechtsschutz fehlt; Sammelklagen gegen unzulässige Preiserhöhungen waren im Oktober 2026 (Urteil gegen ExtraEnergie) erfolgreich. | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2b3d6fe198bc8ba0ef97 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 48acd7fdf979e16c16a8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 98aea7f3e05e6c5a273b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden f2c7621853bdae8e8503 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern` · nicht im Live-Bestand · 2 Befund(e)

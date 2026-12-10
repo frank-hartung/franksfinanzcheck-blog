@@ -168,9 +168,9 @@ cluster:
     pillar: konto-karten
     primaerkeyword: "Konto und Karte"
     entscheidung: >-
-      Sechs Rollen entlang der Kontofläche: Werkzeugwahl fürs Haushaltsbuch,
+      Sieben Rollen entlang der Kontofläche: Werkzeugwahl fürs Haushaltsbuch,
       Zins nach der Aktion, Zahlungsart, Schutzgrenze, Kontogebühren,
-      Geschenkkarte. Der Unterschied zwischen „Konto" und „Karte" bleibt
+      Geschenkkarte und Ratenkredit-Vergleich. Der Unterschied zwischen „Konto" und „Karte" bleibt
       sichtbar, weil die Gebühren an unterschiedlichen Stellen entstehen.
     beitraege:
       - slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
@@ -185,6 +185,8 @@ cluster:
         rolle: "Kontogebühren an echten Buchungen prüfen"
       - slug: 2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst
         rolle: "Karte: Einlösbarkeit, Frist und Restguthaben"
+      - slug: 2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen
+        rolle: "Ratenkredit: Effektivzins, Gesamtkosten und Vertragsfallen vergleichen"
 
   - id: K15-reise-budget
     pillar: mietwagen

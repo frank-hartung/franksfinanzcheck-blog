@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { tick, Takt } from '../worker.mjs';
+import { tick, monitoredTick, Takt } from '../worker.mjs';
 
 const NOW = Date.parse('2026-12-09T12:00:00Z');
 const silent = { log() {} };
@@ -81,4 +81,36 @@ test('Durable Object serialisiert Messung und Dispatch', async () => {
   const object = new Takt(state, { GITHUB_TOKEN: '' });
   await assert.rejects(object.fetch());
   assert.equal(called, true);
+});
+
+const HEARTBEAT = 'https://hc-ping.com/00000000-0000-4000-8000-000000000001';
+test('Monitoring nur nach erfolgreichem Tick und ohne GitHub-Token', async () => {
+  const h = harness({ runs: [entry(1000)] });
+  const calls = [];
+  const fetchFn = async (url, options) => {
+    if (url === HEARTBEAT) { calls.push(options); return new Response(null, { status: 200 }); }
+    return h.fetchFn(url, options);
+  };
+  await monitoredTick({ storage: storage(), fetchFn, token: 'test-secret', heartbeatUrl: HEARTBEAT, now: NOW, log: silent });
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].method, 'POST');
+  assert.equal(calls[0].redirect, 'error');
+  assert.ok(!JSON.stringify(calls).includes('test-secret'));
+});
+test('Monitoring-Fehler und fremde URLs sind fail-closed und geben keine Secrets aus', async () => {
+  const h = harness({ runs: [entry(1000)] });
+  for (const heartbeatUrl of ['', 'http://hc-ping.com/00000000-0000-4000-8000-000000000001', HEARTBEAT + '?x=1', HEARTBEAT.replace('hc-ping.com', 'evil.test')]) {
+    await assert.rejects(monitoredTick({ storage: storage(), fetchFn: h.fetchFn, token: 'test-secret', heartbeatUrl, now: NOW, log: silent }), /Monitoring fehlt/);
+    assert.equal(h.calls.length, 0);
+  }
+  await assert.rejects(monitoredTick({ storage: storage(), token: 'test-secret', heartbeatUrl: HEARTBEAT, now: NOW, log: silent,
+    fetchFn: async (url, opts) => url === HEARTBEAT ? Promise.reject(new Error(HEARTBEAT)) : h.fetchFn(url, opts),
+  }), e => e.message === 'Monitoring-Signal fehlgeschlagen');
+});
+test('GitHub-Fehler sendet keinen positiven Heartbeat', async () => {
+  let heartbeat = 0;
+  await assert.rejects(monitoredTick({ storage: storage(), token: 'test-secret', heartbeatUrl: HEARTBEAT, now: NOW, log: silent,
+    fetchFn: async url => { if (url === HEARTBEAT) heartbeat++; return new Response(null, { status: 503 }); },
+  }));
+  assert.equal(heartbeat, 0);
 });
