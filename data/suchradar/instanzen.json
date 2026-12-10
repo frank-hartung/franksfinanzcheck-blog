@@ -7,17 +7,17 @@
   "letzte_dauer_ms": 6574.8
  },
  "https://opnxng.com": {
-  "erfolge": 27,
+  "erfolge": 28,
   "fehler": 0,
-  "letzte_antwort": "2026-12-08T19:13:34.411176+02:00",
+  "letzte_antwort": "2026-12-10T23:25:43.548206+02:00",
   "letzter_fehler": "",
-  "letzte_dauer_ms": 11032.0
+  "letzte_dauer_ms": 13157.8
  },
  "https://priv.au": {
-  "erfolge": 6,
+  "erfolge": 7,
   "fehler": 0,
-  "letzte_antwort": "2026-12-05T16:44:24.652484+02:00",
+  "letzte_antwort": "2026-12-10T23:25:51.031371+02:00",
   "letzter_fehler": "",
-  "letzte_dauer_ms": 8708.2
+  "letzte_dauer_ms": 6401.7
  }
 }
