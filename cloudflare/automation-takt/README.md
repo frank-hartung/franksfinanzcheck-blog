@@ -21,10 +21,12 @@ direkt veröffentlicht und kein historischer Tag rückdatiert.
   gespeicherter 40-Minuten-Cooldown begrenzt Duplikate selbst bei unklarem
   POST-Ergebnis. GitHub-Cron kann trotzdem gleichzeitig oder verspätet starten;
   die vorhandenen GitHub-Concurrency-Gruppen und Gates bleiben erforderlich.
-- Ausfall des Cloudflare-Takts oder des GitHub-API-Zugangs kann nicht durch
-  diesen Worker selbst zuverlässig alarmiert werden. Ein **unabhängiges**
-  Monitoring der Worker-Fehler und des Alters der GitHub-Läufe ist Pflicht.
-  Logs belegen höchstens eine angenommene Auslösung, nicht den Erfolg des Runs.
+- Der Worker sendet nach einem vollständig geprüften Tick ein Signal an einen
+  unabhängigen Healthchecks.io-Check. Die geheime URL muss als
+  `HEALTHCHECKS_URL` gesetzt sein; bei fehlender/ungültiger URL startet er
+  keine GitHub-Auslösung. Der Check alarmiert auch, wenn Cloudflare ausfällt.
+  Das Signal beweist weder erfolgreichen Abschluss noch inhaltlichen Erfolg
+  der GitHub-Läufe. Deren Alter und Ergebnis bleiben getrennt zu überwachen.
   Cloudflare Cron, GitHub-Queue und Workflow-Fehler bleiben externe Risiken.
 - Dieser Takt ersetzt weder die täglichen Faktenfrische-/Health-Läufe noch
   menschliche Quellen- und Rechtsprüfung. Die Slot-Wache ist an Ruhetagen
@@ -48,20 +50,28 @@ direkt veröffentlicht und kein historischer Tag rückdatiert.
    cd cloudflare/automation-takt
    npx wrangler deploy --dry-run
    npx wrangler secret put GITHUB_TOKEN
+   npx wrangler secret put HEALTHCHECKS_URL
    npx wrangler deploy
    ```
 
    Die letzten beiden Befehle verändern Cloudflare und aktivieren den Cron;
    nur mit Betriebsfreigabe ausführen. Wrangler- und Konto-Version/DO-Tarif
    im eigenen Umfeld prüfen. Kein Tokenwert als Argument übergeben.
-4. Worker-Logs und GitHub-Laufbücher unabhängig kontrollieren. Zunächst einen
+4. Vor dem Deployment bei Healthchecks.io einen Check mit Intervall 20 Minuten
+   und z. B. 40 Minuten Toleranz anlegen und einen überprüften E-Mail-Alarm
+   zuordnen. Die persönliche Ping-URL (Format `https://hc-ping.com/<UUID>`)
+   ist ein Secret: ausschließlich interaktiv mit `secret put HEALTHCHECKS_URL`
+   eingeben, nie im Chat, Git, Kommandoargument oder Log. Eine ausgelöste und
+   zugestellte Testwarnung muss nachgewiesen werden; ein neuer Check meldet
+   gewöhnlich erst nach dem ersten Signal einen späteren Ausfall.
+5. Worker-Logs und GitHub-Laufbücher unabhängig kontrollieren. Zunächst einen
    manuellen `workflow_dispatch` der beiden Wachen verifizieren; danach einen
    echten Scheduler-Ausfall unter kontrollierten Bedingungen nachstellen und
    prüfen: ein Dispatch, `main`, korrekter Input, erfolgreicher Abschluss,
    kein Doppel-Dispatch und keine Änderungen außerhalb bestehender Gates.
    Cloudflare-Cron-Änderungen können verzögert wirksam werden. Ohne diese
    Live-Abnahme bleibt die Lösung nicht nachgewiesen.
-5. Unabhängige Alarmierung für ausbleibende Ticks, GitHub-Runs und Fehler
+6. Unabhängige Alarmierung für ausbleibende Ticks, GitHub-Runs und Fehler
    konfigurieren; Zuständigkeit, Grenzwerte und Tokenrotation dokumentieren.
 
 ## Rückbau / Störung
