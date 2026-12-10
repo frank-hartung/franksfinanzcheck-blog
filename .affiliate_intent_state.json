@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09 17:33:38 UTC",
+ "generated_at": "2026-12-10 19:07:18 UTC",
  "exit_code": 0,
  "modus": "FIX",
- "checked_articles": 167,
- "checked_links": 384,
+ "checked_articles": 169,
+ "checked_links": 390,
  "healed_count": 0,
  "healed": [],
  "findings": [
@@ -32,7 +32,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 31,
+   "line": 32,
    "route": "strom",
    "slot": "top",
    "owner": "human",
@@ -43,7 +43,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 206,
+   "line": 207,
    "route": "strom",
    "slot": "end",
    "owner": "human",
@@ -230,7 +230,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-07-stromtarif-fuer-waermepumpe-so-sparst-du-beim-heizen",
-   "line": 88,
+   "line": 93,
    "route": "allgemein",
    "slot": "end",
    "owner": "human",
@@ -248,6 +248,39 @@
    "severity": "P3",
    "blocking": false,
    "problem": "top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern",
+   "line": 10,
+   "route": "allgemein",
+   "slot": "top",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "top-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Gastarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern",
+   "line": 64,
+   "route": "allgemein",
+   "slot": "mid",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "mid-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Gastarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern",
+   "line": 136,
+   "route": "allgemein",
+   "slot": "end",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Gastarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
   }
  ],
  "errors": []
