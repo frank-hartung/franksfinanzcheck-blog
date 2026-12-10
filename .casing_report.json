@@ -1,20 +1,20 @@
 {
- "stand": "2026-12-09T23:21:34Z",
+ "stand": "2026-12-10T21:23:03Z",
  "modus": "fix · Bestand · +Pinterest-Plan",
  "dateien": 1,
  "gepruefte_dateien": 173,
- "woerter": 319719,
- "erkannte_befunde": 10,
- "befunde": 10,
+ "woerter": 319860,
+ "erkannte_befunde": 5,
+ "befunde": 5,
  "hart": 0,
  "gefixt": 0,
  "geparkt": [],
  "dateien_liste": [
   {
    "pfad": "content/posts/2026-12-07-stromtarif-fuer-waermepumpe-so-sparst-du-beim-heizen/index.md",
-   "erkannte_befunde": 10,
-   "befunde": 10,
-   "woerter": 860
+   "erkannte_befunde": 5,
+   "befunde": 5,
+   "woerter": 859
   }
  ]
 }
