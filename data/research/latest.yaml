@@ -1,5 +1,5 @@
-generated_at: '2026-12-09T17:21:06Z'
-day: '2026-12-09'
+generated_at: '2026-12-10T18:55:15Z'
+day: '2026-12-10'
 mode: deterministic
 teams:
   trending:
@@ -251,60 +251,63 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'Fixkosten-Check: In 30 Minuten dein größtes Sparpotenzial finden'
-    pillar: frugalismus
-    signal: niche_hook
-    source: 'topics:Fixkosten-Check: In 30 Minuten dein größtes Sparpotenzial finden'
-    score: 0.55
-    keywords:
-    - Fixkosten senken
-    - Sparpotenzial finden
-    - Haushaltsbudget prüfen
-  - topic: 'Mehrwegflaschen: So rechnet sich die Rückgabe'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Mehrwegflaschen: So rechnet sich die Rückgabe'
-    score: 0.55
-    keywords:
-    - Mehrwegflaschen Pfand
-    - Pfand zurückholen
-    - Getränke sparen
-  - topic: Preiswerter DSL-Anschluss für Zuhause
-    pillar: internet-dsl
-    signal: niche_hook
-    source: topics:Preiswerter DSL-Anschluss für Zuhause
-    score: 0.55
-    keywords:
-    - DSL
-    - Anschluss
-    - Preiswert
-  - topic: 'Risikolebensversicherung für Familien: Die richtige Summe finden'
+  - topic: 'Berufsunfähigkeitsversicherung für Schreibtischtäter: Auf diese 3 Klauseln
+      kommt es an'
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Risikolebensversicherung für Familien: Die richtige Summe finden'
+    source: 'topics:Berufsunfähigkeitsversicherung für Schreibtischtäter: Auf diese
+      3 Klauseln kommt es an'
     score: 0.55
     keywords:
-    - Risikolebensversicherung
-    - Versicherungssumme berechnen
-    - Familie absichern
-  - topic: 'Störung beim Internetanbieter: Diese Rechte hast du'
+    - BU Versicherung Bürojob
+    - Berufsunfähigkeit abstrakte Verweisung
+    - BU Vergleich Rechner
+    - Sinnvolle Versicherungen Angestellte
+  - topic: DNS-Server ändern für schnelleres Internet
     pillar: internet-dsl
     signal: niche_hook
-    source: 'topics:Störung beim Internetanbieter: Diese Rechte hast du'
+    source: topics:DNS-Server ändern für schnelleres Internet
     score: 0.55
     keywords:
-    - Internetstörung Rechte
-    - Minderung Internetausfall
-    - Anbieter Entschädigung
-  - topic: 'WLAN-Repeater oder Powerline: Was durch Wände wirklich kommt'
-    pillar: internet-dsl
+    - DNS Server wechseln
+    - Internet schneller machen
+    - DSL Tipps
+  - topic: Die besten Kreditkarten für den Alltag im Vergleich
+    pillar: konto-karten
     signal: niche_hook
-    source: 'topics:WLAN-Repeater oder Powerline: Was durch Wände wirklich kommt'
+    source: topics:Die besten Kreditkarten für den Alltag im Vergleich
     score: 0.55
     keywords:
-    - WLAN Repeater
-    - Powerline Vergleich
-    - WLAN verstärken
+    - Kreditkarte
+    - Alltag
+    - Vergleich
+  - topic: 'Gebrauchte Möbel: So erkennst du solide Ware'
+    pillar: frugalismus
+    signal: niche_hook
+    source: 'topics:Gebrauchte Möbel: So erkennst du solide Ware'
+    score: 0.55
+    keywords:
+    - Gebrauchte Möbel
+    - Secondhand Möbel
+    - Möbel aufarbeiten
+  - topic: Günstige Kreditkarten für den Online-Einkauf
+    pillar: konto-karten
+    signal: niche_hook
+    source: topics:Günstige Kreditkarten für den Online-Einkauf
+    score: 0.55
+    keywords:
+    - Kreditkarte
+    - Online-Einkauf
+    - Günstig
+  - topic: 'Krankenzusatzversicherung: Welche Bausteine sich lohnen'
+    pillar: versicherungen
+    signal: niche_hook
+    source: 'topics:Krankenzusatzversicherung: Welche Bausteine sich lohnen'
+    score: 0.55
+    keywords:
+    - Krankenzusatz
+    - Versicherung
+    - Zahnzusatz
 live_web:
   enabled: false
   findings: []
