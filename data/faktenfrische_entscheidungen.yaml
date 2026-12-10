@@ -10878,3 +10878,67 @@ entscheidungen:
     zutrifft. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
   vorgaenger_geprueft_fassung: bb8ccd72713eab5406b14b865dff778a26dfa5c700771948ff05b4e8a041f2fa
   folgeentscheidung: true
+- slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_ursprung_slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_id: 2b3d6fe198bc8ba0ef97
+  befund_fassung: 02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6
+  geprueft_fassung: 5b6e99fbd194fee0798266343d49ad82857dc4366d15e9e7d534af8b4e05400d
+  typ: praezision
+  beanstandung: Preisgarantien (selbst über 10 Jahre) schützen nicht vor einer kurzfristigen
+    Einstellung der Belieferung durch den Anbieter, wie der Fall der Marke grüüün
+    zum 31.10.2026 belegt.
+  beleg: https://www.verbraucherzentrale.de/verfahren/gr%C3%BC%C3%BC%C3%BCn
+  entschieden_von: Betreiber (Freigabe im Arena-Dialog)
+  entschieden_am: '2026-12-10'
+  fassung_wechsel: true
+  begruendung: Den Unterschied zwischen Preisgarantie und Lieferstopp ergänzt; die
+    Verbraucherzentrale dokumentiert die Ankündigung bei grüüün trotz beworbener zehnjähriger
+    Garantie. Keine abschließende rechtliche Bewertung behauptet.
+- slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_ursprung_slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_id: 48acd7fdf979e16c16a8
+  befund_fassung: 02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6
+  geprueft_fassung: 5b6e99fbd194fee0798266343d49ad82857dc4366d15e9e7d534af8b4e05400d
+  typ: praezision
+  beanstandung: Die Ersatzversorgung greift nicht nur bei Insolvenz, sondern auch
+    bei einseitiger Einstellung der Belieferung durch den Anbieter (z. B. Münch Energie
+    zum 31.10.2026).
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/Ersatzversorgung/start.html
+  entschieden_von: Betreiber (Freigabe im Arena-Dialog)
+  entschieden_am: '2026-12-10'
+  fassung_wechsel: true
+  begruendung: 'Ersatzversorgung nach dem Maßstab der Bundesnetzagentur präzisiert:
+    Sie greift bei nicht zuordenbarem Energiebezug und ist nicht auf Insolvenz beschränkt;
+    Preise können abweichen.'
+- slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_ursprung_slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_id: 98aea7f3e05e6c5a273b
+  befund_fassung: 02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6
+  geprueft_fassung: 5b6e99fbd194fee0798266343d49ad82857dc4366d15e9e7d534af8b4e05400d
+  typ: luecke
+  beanstandung: Der Artikel vernachlässigt die Einordnung der Grundversorgung; laut
+    vzbv kennen 49 % der Haushalte den Unterschied zum Sondervertrag nicht, was für
+    die Bewertung des Sparpotenzials entscheidend ist.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/artikel.html
+  entschieden_von: Betreiber (Freigabe im Arena-Dialog)
+  entschieden_am: '2026-12-10'
+  fassung_wechsel: true
+  begruendung: Grundversorgung und Sondervertrag anhand der Bundesnetzagentur knapp
+    unterschieden; Kostenvergleich bleibt einzelfallbezogen. Die befragungsbezogene
+    Zahl wurde für diesen praktischen Ratgeber nicht übernommen.
+- slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_ursprung_slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_id: f2c7621853bdae8e8503
+  befund_fassung: 02ecc4a2a695c8d9bd11fba5aef46b12d0c8a3c87812103ea0aedc5e5b814bc6
+  geprueft_fassung: 5b6e99fbd194fee0798266343d49ad82857dc4366d15e9e7d534af8b4e05400d
+  typ: luecke
+  beanstandung: Der Hinweis auf kollektiven Rechtsschutz fehlt; Sammelklagen gegen
+    unzulässige Preiserhöhungen waren im Oktober 2026 (Urteil gegen ExtraEnergie)
+    erfolgreich.
+  beleg: https://www.verbraucherzentrale.de/verfahren/extraenergie
+  entschieden_von: Betreiber (Freigabe im Arena-Dialog)
+  entschieden_am: '2026-12-10'
+  fassung_wechsel: true
+  begruendung: Möglichkeit kollektiven Rechtsschutzes mit Hinweis auf Teilnahmefristen
+    ergänzt; beim Extraenergie-Verfahren keine aktuelle Anmeldung oder bereits rechtskräftiges
+    Urteil behauptet.
