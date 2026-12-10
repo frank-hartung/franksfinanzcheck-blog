@@ -1,6 +1,6 @@
 # Release-Bestand – Selbstheilung
 
-**Stand:** 2026-12-09T18:52:54Z · **Status:** zurueckgerollt
+**Stand:** 2026-12-10T20:47:39Z · **Status:** zurueckgerollt
 
 Die Scorecard misst; dieser Lauf heilt nur die sichere, deterministische Teilmenge.
 Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird vollständig zurückgerollt.
@@ -14,6 +14,7 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 
 - `2026-08-10-dsl-wechselbonus-sichern` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
+- `2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
@@ -26,7 +27,6 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
-- `2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
