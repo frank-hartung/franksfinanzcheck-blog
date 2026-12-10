@@ -105,7 +105,7 @@ test('Monitoring-Fehler und fremde URLs sind fail-closed und geben keine Secrets
   }
   await assert.rejects(monitoredTick({ storage: storage(), token: 'test-secret', heartbeatUrl: HEARTBEAT, now: NOW, log: silent,
     fetchFn: async (url, opts) => url === HEARTBEAT ? Promise.reject(new Error(HEARTBEAT)) : h.fetchFn(url, opts),
-  }), e => e.message === 'Monitoring-Signal fehlgeschlagen' && !e.message.includes(HEARTBEAT));
+  }), e => e.message === 'Monitoring-Signal fehlgeschlagen');
 });
 test('GitHub-Fehler sendet keinen positiven Heartbeat', async () => {
   let heartbeat = 0;
