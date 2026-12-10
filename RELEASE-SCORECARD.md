@@ -136,7 +136,7 @@ _Die Dimension sagt, wo es weh tut; der Check sagt, was zu tun ist. Besitz und E
 
 ## Offene Fachbefunde (F4) – in Arbeit beim KI-Autopiloten
 
-**376** offene Befunde auf **106** Seiten (live: 162 auf 55 Artikeln) · ältester **41 Tage** · Frist 14 Tage · über der Frist: **216**.
+**372** offene Befunde auf **105** Seiten (live: 162 auf 55 Artikeln) · ältester **41 Tage** · Frist 14 Tage · über der Frist: **216**.
 
 **Ein Prüfdatum schließt keinen Fachbefund.** F1 (Alter) und F4 (Inhalt) sind getrennte Verträge. Kein menschlicher Handlungsbedarf: `scripts/f4_autopilot.py` arbeitet die Befunde täglich ab (Workflow „Faktenfrische (Bestand)“) – Fortgeltung bei reiner Typografie, deterministische Prüfung, KI-Urteil mit Minimal-Korrektur ohne neue Zahlen oder Quellen. Jede Entscheidung steht fassungsgebunden im Ledger (`KI-Autopilot`); der Stand je Befund steht in `BEFUND-AKTE.md`.
 

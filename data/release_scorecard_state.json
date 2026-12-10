@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T09:49:55Z",
+  "generated_at": "2026-12-10T12:26:02Z",
   "modus": "kandidaten",
-  "commit": "bdc95a2a165a9aeb77f4c776f65d6555026ce3ff",
+  "commit": "4a420a9c3e21f8559a8639675aa28d4eaf7237f5",
   "kapazitaet": {
     "stichtag": "2026-12-10",
     "basis": "2026-12-10",
@@ -185,8 +185,8 @@
     }
   ],
   "befundlage": {
-    "offen": 376,
-    "seiten": 106,
+    "offen": 372,
+    "seiten": 105,
     "live_befunde": 162,
     "live_seiten": 55,
     "ueberholt": 268,
@@ -1225,7 +1225,7 @@
       ]
     },
     "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug": {
-      "sha256": "a12a6f9862486ea032a73e721658f67a759e883e9bac441d86430ea3919e447b",
+      "sha256": "b2b5776ca3e0de36e9d3b0a2505e1ab1457ad4a6f4a119c0961334242b4d34bd",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1239,7 +1239,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
