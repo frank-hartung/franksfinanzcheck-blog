@@ -114,3 +114,26 @@ test('GitHub-Fehler sendet keinen positiven Heartbeat', async () => {
   }));
   assert.equal(heartbeat, 0);
 });
+
+test('Transportdiagnose meldet Phase und feste Fehlerklasse, nie den Fehlertext', async () => {
+  const logs = [];
+  const secret = 'sensitive-credential';
+  const fetchFn = async () => { throw new TypeError(secret); };
+  await assert.rejects(tick({ storage: storage(), token: secret, now: NOW, fetchFn, log: { log: x => logs.push(x) } }));
+  const output = JSON.parse(logs[0]);
+  assert.equal(output.results.length, 2);
+  for (const result of output.results) {
+    assert.equal(result.phase, 'workflow-abruf');
+    assert.equal(result.type, 'TypeError');
+    assert.equal(result.message, 'Transport- oder Speicherfehler');
+  }
+  assert.ok(!JSON.stringify(output).includes(secret));
+});
+test('Unlesbares JSON ist als eigene Phase und Fehlerklasse sichtbar', async () => {
+  const logs = [];
+  const fetchFn = async () => new Response('{invalid', { status: 200 });
+  await assert.rejects(tick({ storage: storage(), token: 'test-secret', now: NOW, fetchFn, log: { log: x => logs.push(x) } }));
+  const result = JSON.parse(logs[0]).results[0];
+  assert.equal(result.phase, 'workflow-json');
+  assert.equal(result.type, 'SyntaxError');
+});
