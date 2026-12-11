@@ -3,7 +3,9 @@ lastmod: 2026-12-11
 title: "Tierkrankenversicherung für Hund & Katze: Kosten realistisch"
 description: "Tierkrankenversicherung für Hund & Katze: Wann sich OP-Schutz oder Vollschutz lohnt, was Tarife kosten und worauf du im Kleingedruckten achtest."
 date: 2026-12-11T00:10:54Z
-draft: false
+draft: true
+cadence_demoted: 2026-12-11T23:25:14Z
+cadence_grund: "Redaktions-Standard: RS2, RS3"
 endredaktion_status: freigegeben
 tags: ["Versicherungen vergleichen", "Gesundheit und Vorsorge"]
 categories: ["Ratgeber"]

@@ -3,7 +3,9 @@ lastmod: 2026-10-14
 title: "Zahnzusatzversicherung 2026: Tarife & Erstattung"
 description: "Zahnzusatzversicherung vergleichen: Kosten, Erstattung und Zahnstaffel verstehen und Gesundheitsfragen vor dem Abschluss prüfen."
 date: 2026-12-11T23:22:20Z
-draft: false
+draft: true
+cadence_demoted: 2026-12-11T23:25:15Z
+cadence_grund: "Redaktions-Standard: RS3"
 endredaktion_status: freigegeben
 tags: ["Gesundheit und Vorsorge"]
 categories: ["Ratgeber"]

@@ -408,3 +408,7 @@
 {"zeit": "2026-12-10T00:18:35.153254+00:00", "slug": "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
 {"zeit": "2026-12-10T00:18:35.153254+00:00", "slug": "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
 {"zeit": "2026-12-10T00:18:35.153254+00:00", "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
+{"zeit": "2026-12-11T23:26:14.753850+00:00", "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten", "regel": "YMYL", "aktion": "ki-heilung-ymyl-skip", "grund": "Hochrisiko-Artikel mit gültigem Siegel – keine KI-Umschreibung"}
+{"zeit": "2026-12-11T23:26:14.753850+00:00", "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich", "regel": "YMYL", "aktion": "ki-heilung-ymyl-skip", "grund": "Hochrisiko-Artikel mit gültigem Siegel – keine KI-Umschreibung"}
+{"zeit": "2026-12-11T23:26:15.040174+00:00", "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten", "regel": "GATE", "aktion": "draft (hold)"}
+{"zeit": "2026-12-11T23:26:15.040174+00:00", "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich", "regel": "GATE", "aktion": "draft (hold)"}
