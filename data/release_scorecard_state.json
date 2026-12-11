@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T21:35:54Z",
+  "generated_at": "2026-12-11T00:53:38Z",
   "modus": "kandidaten",
-  "commit": "ef2552995554db657c819fca42759e6943623d6f",
+  "commit": "60aa52beb7481e6ae6ae7393d7b3a551f351357f",
   "kapazitaet": {
-    "stichtag": "2026-12-10",
-    "basis": "2026-12-10",
+    "stichtag": "2026-12-11",
+    "basis": "2026-12-11",
     "projiziert": false,
     "artikel": 168,
     "faellig": 7,
@@ -14,7 +14,7 @@
     "naechste_frist": {
       "slug": "2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen",
       "frist": "2026-12-13",
-      "restlaufzeit": 3
+      "restlaufzeit": 2
     },
     "budget": 11,
     "laeufe_je_tag": 1.0,
@@ -36,7 +36,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-09",
+      "bis": "2027-04-10",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -50,7 +50,7 @@
     "empfohlenes_budget": 11,
     "empfehlung_erreicht": true,
     "hartes_limit": 23,
-    "spitze_geprueft": 53
+    "spitze_geprueft": 52
   },
   "ursachen": [
     {
@@ -185,7 +185,7 @@
     "ueberholt": 232,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 41,
+    "aeltester_tage": 42,
     "frist_tage": 14,
     "ueber_frist": 191,
     "je_slug": {
@@ -657,7 +657,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": {
@@ -1305,6 +1305,24 @@
       },
       "naechste_pruefung": "2026-12-14",
       "siegel_drift": "unverändert",
+      "checks": []
+    },
+    "2026-09-21-tierkrankenversicherung-hund-katze-kosten": {
+      "sha256": "2113f6bd170487c2be6f77bddd61d3d9b104dc952580f8877a7f80c53ffbb4c2",
+      "urteil": "freigabe-reif",
+      "risikoklasse": "hoch",
+      "dimensionen": {
+        "technik": "bestanden",
+        "quellen": "bestanden",
+        "faktenalter": "bestanden",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "bestanden",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2026-12-14",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     },
     "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": {
