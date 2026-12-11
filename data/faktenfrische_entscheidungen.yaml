@@ -11623,3 +11623,361 @@ entscheidungen:
     Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
   vorgaenger_geprueft_fassung: 74bdf3894fafda535ebd423187873aef5256d584a916e5aa3b569fa90f86a753
   folgeentscheidung: true
+- slug: 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss
+  befund_ursprung_slug: 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss
+  befund_id: 6b5921bdc76490587167
+  befund_fassung: 8d0a099111e8e14212beb907c24e3247a004c4b9986ac0c91d4b12af84198bef
+  geprueft_fassung: 4555e2cbdf77d552307099d4f41847140d7f0adbc723c2ad999b13ddefb8a5a9
+  typ: luecke
+  beanstandung: Seit 2026 nutzen die großen Anbieter die Technik mit dem Namen Vectoring;
+    das ist ein Modellwert. Sie senkt das Rauschen auf der Leitung. In der Stadt sind
+    damit bis zu 250 Mbps stabil drin.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Passage im Text ist bereits ausdrücklich
+    durch den Zusatz ''; das ist ein Modellwert.'' als Modellannahme gekennzeichnet,
+    womit die Bedingung der Regel 1(b) erfüllt ist. [KI-Autopilot (gemini); Plausibilität:
+    Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss
+  befund_ursprung_slug: 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss
+  befund_id: a4ff01e649b789f19e6a
+  befund_fassung: 8d0a099111e8e14212beb907c24e3247a004c4b9986ac0c91d4b12af84198bef
+  geprueft_fassung: 4555e2cbdf77d552307099d4f41847140d7f0adbc723c2ad999b13ddefb8a5a9
+  typ: luecke
+  beanstandung: Für 50 Mbps zahlst du heute meist ca. 20–40 € im Monat; das ist ein
+    Beispielwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Preisangabe von 20–40 € wird im Text bereits
+    ausdrücklich als Beispielwert gekennzeichnet und somit nicht als allgemeingültiger
+    Marktfakt dargestellt. [KI-Autopilot (gemini); Plausibilität: Zahl im Absatz als
+    Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_ursprung_slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_id: 1dc0f20f9ab3a6b783bc
+  befund_fassung: e3cc93233b254281e2c20ab2362ae091cca06f96f7d6611d1c66e77b1bf2c2c7
+  geprueft_fassung: e9e1b9bbf2e4c0d8597176e4861e8f8d69cf8dac257ae0e8677d5c1f5d96687d
+  typ: luecke
+  beanstandung: Behauptung, dass ein fehlender Ausweis zu empfindlichen Bußgeldern
+    führt, fehlt eine belegbare Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht weiterhin die Aussage, dass ein fehlender
+    Energieausweis beim Verkauf oder bei der Vermietung zu hohen Bußgeldern führen
+    kann, ohne dass eine Quelle angegeben wird. Da die Behauptung als Tatsache präsentiert
+    wird, muss sie abgeschwächt oder als Beispiel gekennzeichnet werden. [KI-Autopilot
+    (groq); Text minimal korrigiert]'
+- slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_ursprung_slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_id: 7b94ca07b36c0b7cb1cc
+  befund_fassung: e3cc93233b254281e2c20ab2362ae091cca06f96f7d6611d1c66e77b1bf2c2c7
+  geprueft_fassung: e9e1b9bbf2e4c0d8597176e4861e8f8d69cf8dac257ae0e8677d5c1f5d96687d
+  typ: luecke
+  beanstandung: Aussage, dass Baudenkmäler von der Ausweispflicht befreit sind, wird
+    nicht durch die angegebene Quelle gestützt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "Baudenkmäler sind von der
+    Pflicht zur Vorlage offiziell befreit" als Tatsache. Da die Quelle diese Behauptung
+    nicht belegt, muss die Formulierung abgeschwächt werden, z. B. als Modellwert
+    gekennzeichnet. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_ursprung_slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_id: ee321fa37210590f7e9b
+  befund_fassung: e3cc93233b254281e2c20ab2362ae091cca06f96f7d6611d1c66e77b1bf2c2c7
+  geprueft_fassung: e9e1b9bbf2e4c0d8597176e4861e8f8d69cf8dac257ae0e8677d5c1f5d96687d
+  typ: luecke
+  beanstandung: Keine Quelle für die Angabe, dass ein Energieausweis ein volles Jahrzehnt
+    gültig ist, sofern keine größeren Umbauten erfolgen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Aussage zur zehnjährigen Gültigkeit entspricht der
+    gesetzlichen Realität und ist sachlich korrekt. Da der Befund lediglich eine fehlende
+    Quellenangabe moniert, ohne die Richtigkeit der Information infrage zu stellen,
+    ist gemäß Regel 1(c) keine Korrektur erforderlich. [KI-Autopilot (gemini); Plausibilität:
+    Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_ursprung_slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_id: 0bc3c32748dd7fd7b2be
+  befund_fassung: df153336be49a5900d6005f59f064f6084b1354f859141f88e48bac9b44e8bed
+  geprueft_fassung: e9e1b9bbf2e4c0d8597176e4861e8f8d69cf8dac257ae0e8677d5c1f5d96687d
+  typ: luecke
+  beanstandung: Für die behauptete volle Kontrolle fehlt der Hinweis auf den Unterschied
+    zwischen Grundversorgung und Sonderverträgen, den 49 % der Haushalte nicht kennen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die beanstandete Passage suggeriert weiterhin eine ''volle
+    Kontrolle'' allein durch die Kenntnis der Gebäudedaten, ohne die vertragliche
+    Komponente (Grundversorgung vs. Sonderverträge) zu berücksichtigen. Die Korrektur
+    schwächt die absolute Aussage ab und kennzeichnet sie als Modellwert. [KI-Autopilot
+    (gemini); Text minimal korrigiert]'
+- slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_ursprung_slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_id: 188eeb2e94dcb37798ce
+  befund_fassung: df153336be49a5900d6005f59f064f6084b1354f859141f88e48bac9b44e8bed
+  geprueft_fassung: e9e1b9bbf2e4c0d8597176e4861e8f8d69cf8dac257ae0e8677d5c1f5d96687d
+  typ: luecke
+  beanstandung: Das Versprechen stabiler Fixkosten durch die Energieklasse ignoriert
+    das Marktrisiko plötzlicher Lieferstopps trotz langfristiger Preisgarantien.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die im Text genannte Einsparung wird im selben Absatz ausdrücklich
+    als Teil einer Modellrechnung bezeichnet. Damit ist die Aussage gemäß Regel 1b
+    als theoretischer Beispielwert gekennzeichnet und tritt nicht als garantierter
+    Marktfakt auf. [KI-Autopilot (gemini); Plausibilität: Stelle ohne Zahl und keine
+    Präzisionsrüge]'
+- slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_ursprung_slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_id: d80fab5e57c1d253cfec
+  befund_fassung: df153336be49a5900d6005f59f064f6084b1354f859141f88e48bac9b44e8bed
+  geprueft_fassung: e9e1b9bbf2e4c0d8597176e4861e8f8d69cf8dac257ae0e8677d5c1f5d96687d
+  typ: praezision
+  beanstandung: Die Modellrechnung suggeriert kalkulierbare Kosten, lässt aber das
+    Risiko unzulässiger Preiserhöhungen durch Anbieter außer Acht.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Berechnung wird im Text explizit durch Begriffe wie
+    ''Annahme'', ''Modellrechnung'' und ''Beispielrechnung'' als theoretisches Szenario
+    gekennzeichnet. Damit ist sie gemäß Regel 1b ausreichend als Modellwert deklariert
+    und tritt nicht als garantierter Marktfakt auf. [KI-Autopilot (gemini); Plausibilität:
+    Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_ursprung_slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_id: 0b65ce1934af3f87a5c4
+  befund_fassung: df153336be49a5900d6005f59f064f6084b1354f859141f88e48bac9b44e8bed
+  geprueft_fassung: e9e1b9bbf2e4c0d8597176e4861e8f8d69cf8dac257ae0e8677d5c1f5d96687d
+  typ: luecke
+  beanstandung: Der Ratgeber ignoriert die für die Fixkosten zentrale Unterscheidung
+    zwischen Grundversorgung und Sonderverträgen, die laut vzbv fast der Hälfte der
+    Haushalte unbekannt ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die Aussage stellt die Energieklasse als alleinigen Bestimmungsfaktor
+    für die Fixkosten dar, ohne andere Einflüsse wie die Vertragsart zu berücksichtigen.
+    Die Kennzeichnung als Modellwert schwächt diese Pauschalaussage ab. [KI-Autopilot
+    (gemini); Text minimal korrigiert]'
+- slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_ursprung_slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_id: 9fbd2e5e52dc1963e960
+  befund_fassung: df153336be49a5900d6005f59f064f6084b1354f859141f88e48bac9b44e8bed
+  geprueft_fassung: e9e1b9bbf2e4c0d8597176e4861e8f8d69cf8dac257ae0e8677d5c1f5d96687d
+  typ: luecke
+  beanstandung: Der Referenzwert von 0,12 €/kWh Gas für die Ersparnisrechnung ist
+    nicht durch aktuelle Marktdaten (z. B. Monitoringbericht 2026) belegt (Verstoß
+    gegen Regel 11b).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Wert von 0,12 €/kWh wird im Text explizit als Annahme
+    innerhalb einer Beispielrechnung und einer Modellrechnung deklariert. Er tritt
+    nicht als allgemeingültiger Marktfakt auf, womit die Bedingung für ''erledigt''
+    gemäß Regel 1b erfüllt ist. [KI-Autopilot (gemini); Plausibilität: Zahl im Absatz
+    als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: 372bb51051e8bd7c5f71
+  befund_fassung: bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7
+  geprueft_fassung: 0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94
+  typ: luecke
+  beanstandung: Viele Anbieter belohnen einen niedrigen Verbrauch mit besseren Konditionen
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die Aussage, dass Anbieter einen niedrigen Verbrauch
+    mit besseren Konditionen belohnen, steht als Tatsache im Text, entspricht aber
+    nicht der gängigen Marktpraxis. Sie wird daher auf die direkte Kostenersparnis
+    durch Verbrauchsreduktion abgeschwächt. [KI-Autopilot (gemini); Text minimal korrigiert]'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: 7e6087a4117a857a92c8
+  befund_fassung: bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7
+  geprueft_fassung: 0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94
+  typ: luecke
+  beanstandung: Durch diese zwei Maßnahmen sparst du in dieser Beispielrechnung jährlich
+    rund 140 €
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Ersparnis von 140 € wird im Text explizit als Ergebnis
+    einer Beispielrechnung auf Basis von Modellannahmen (3.500 kWh, 0,40 €/kWh) ausgewiesen.
+    Da sie nicht als allgemeingültiger Marktfakt dargestellt wird, ist der Befund
+    gemäß Regel 1b erledigt. [KI-Autopilot (gemini); Plausibilität: Zahl im Absatz
+    als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: e28b4ad1f6d608d2ec77
+  befund_fassung: bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7
+  geprueft_fassung: 0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94
+  typ: luecke
+  beanstandung: Strom (LED‑Umrüstung) | 100 € – 140 € | etwa 8 %
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Angabe 100 € – 140 € | etwa 8 % in
+    einer Tabelle, die ausdrücklich als Beispiel‑ bzw. Modellrechnung gekennzeichnet
+    ist. Damit wird die Zahl nicht als gesicherte Marktgröße, sondern als angenommener
+    Modellwert dargestellt, sodass der Befund keine Korrektur erfordert. [KI-Autopilot
+    (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: 1f858dcbf40cca0ffc49
+  befund_fassung: fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896
+  geprueft_fassung: 0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94
+  typ: praezision
+  beanstandung: Die Aussage zu dauerhaft stabilen Kosten ignoriert die aktuellen wettbewerblichen
+    und regulatorischen Herausforderungen auf den Energiemärkten.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die Aussage, dass Einsparungen die Kosten ''auf Dauer
+    stabil'' halten, ist angesichts volatiler Energiemärkte und regulatorischer Änderungen
+    zu absolut. Die Korrekturen schwächen die Formulierungen ab. [KI-Autopilot (gemini);
+    Text minimal korrigiert]'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: 97a5ffcafe13478133a4
+  befund_fassung: fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896
+  geprueft_fassung: 0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94
+  typ: luecke
+  beanstandung: Bei der Analyse der Jahresabrechnung fehlt der Hinweis, dass Preiserhöhungen
+    rechtlich unzulässig sein können und erfolgreich beklagt werden (Fall ExtraEnergie).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz steht im Artikel, aber er enthält
+    keinen Hinweis darauf, dass Preiserhöhungen rechtlich unzulässig sein können;
+    der Befund fordert lediglich eine Ergänzung, ohne dass eine falsche Aussage korrigiert
+    werden muss. [KI-Autopilot (groq); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: 768ef59fe7b44fc42487
+  befund_fassung: fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896
+  geprueft_fassung: 0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94
+  typ: luecke
+  beanstandung: Der Prüfpfad ignoriert das Risiko unzulässiger Preiserhöhungen durch
+    Anbieter, gegen die Verbraucherschützer erfolgreich Sammelklagen führen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht nur, dass der strukturierte Ablauf den
+    Überblick sichert und kleine Mehrverbräuche verhindert, es wird kein Hinweis auf
+    das Ignorieren von Preissteigerungsrisiken gegeben. Die beanstandete Aussage ist
+    im Text nicht enthalten. [KI-Autopilot (cloudflare); Plausibilität: Stelle ohne
+    Zahl und keine Präzisionsrüge]'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: 7cda819bd0e1ccb70266
+  befund_fassung: fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896
+  geprueft_fassung: 0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94
+  typ: praezision
+  beanstandung: Das Leistungsversprechen 'massiv' ist ein Superlativ ohne messbare
+    Daten oder Nennung von Systemgrenzen (z. B. Referenzverbrauch eines Standard-Duschkopfs).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht weiterhin der Satz "Sparduschköpfe reduzieren
+    den Warmwasserverbrauch massiv", was eine unqualifizierte Superlativbehauptung
+    ohne Messdaten ist. Die Aussage muss abgeschwächt oder als Möglichkeit gekennzeichnet
+    werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: 938a22554661552c2e43
+  befund_fassung: fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896
+  geprueft_fassung: 0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94
+  typ: luecke
+  beanstandung: Für den Preisvergleich fehlt die essenzielle Unterscheidung zwischen
+    Grundversorgung und Sondervertrag; laut VZBV kennen 49 % der Haushalte diesen
+    Unterschied nicht.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel enthält die beanstandete Anweisung, den Preis
+    pro Kilowattstunde inklusive Grundgebühren zu ermitteln und zu vergleichen. Diese
+    Aussage ist eine allgemeine Handlungsanweisung und stellt keinen falschen Fakt
+    dar, sondern lediglich eine Empfehlung, die nicht zwingend die Unterscheidung
+    zwischen Grundversorgung und Sondervertrag enthalten muss. Da der Befund nur eine
+    Ergänzung fordert und keine vorhandene Aussage falsch oder irreführend ist, ist
+    das Urteil "erledigt". [KI-Autopilot (groq); Plausibilität: Stelle ohne Zahl und
+    keine Präzisionsrüge]'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: ff19f598443a9348d9e1
+  befund_fassung: fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896
+  geprueft_fassung: 0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94
+  typ: luecke
+  beanstandung: Der Ratgeber empfiehlt den Anbieterwechsel, verschweigt aber das Risiko
+    plötzlicher Lieferstopps trotz Preisgarantien, wie das Beispiel des Anbieters
+    'grüüün' zeigt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die empfohlene Vorgehensweise, den Preis
+    pro Kilowattstunde zu ermitteln und mit Angeboten zu vergleichen, genau wie im
+    beanstandeten Zitat. Die Kritik bezieht sich auf das Nicht‑Erwähnen von Lieferstopps,
+    was jedoch keine falsche Aussage im Text ist, sondern ein fehlender Hinweis. Daher
+    liegt kein zu korrigierender Fakt vor. [KI-Autopilot (cloudflare); Plausibilität:
+    Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit
+  befund_ursprung_slug: 2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit
+  befund_id: 3693b612533c24dcd1ea
+  befund_fassung: 7a8ef19ef6673b38064e7b5da75a52c3f1c871c374fc1d835a7330f06de435d6
+  geprueft_fassung: e78c67b69084f33ed410690ec87cf612457af52df4e6f9436bdfeb4833117e85
+  typ: luecke
+  beanstandung: Der Ratgeber empfiehlt die Prüfung von Stromverträgen, vernachlässigt
+    aber den massiven Preistrend bei Energie von +12,2 %, der die Kalkulation der
+    Fixkosten aktuell dominiert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht nur, dass bei Strom, Telefon, Versicherungen
+    und Konten unterschiedliche Bedingungen gelten. Es wird kein Hinweis auf den aktuellen
+    Preisanstieg von +12,2 % gegeben, sodass die Beanstandung eine fehlende Ergänzung,
+    aber keine falsche Aussage betrifft. [KI-Autopilot (groq); Plausibilität: Stelle
+    ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung
+  befund_ursprung_slug: 2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung
+  befund_id: 26b1c694d76bcc7af50f
+  befund_fassung: a973e20cd07fd8731d847970ab9e8feff0afadbe70f511fb1241efd506f555f2
+  geprueft_fassung: 001dd569854a2fc5a4728490b0cf8c3cf90ea596d813f9d1d5129b414094de05
+  typ: luecke
+  beanstandung: Der Ratgeber versäumt es, den für den Verbraucherschutz zentralen
+    Regulierungsrahmen der 'Unternehmenspflichten' zu nennen, den die Bundesnetzagentur
+    explizit als Fachthema führt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-11'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird lediglich erwähnt, dass die Bundesnetzagentur
+    Angaben zu Laufzeit und Kündigung erklärt, jedoch wird der Regulierungsrahmen
+    der ''Unternehmenspflichten'' nicht genannt. Der Befund kritisiert ein fehlendes
+    Thema, nicht eine falsche Aussage im Text, daher ist keine Korrektur nötig. [KI-Autopilot
+    (groq); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'

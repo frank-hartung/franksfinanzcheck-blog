@@ -62,9 +62,9 @@ Schau kurz auf deine Gewohnheiten. So findest du teure Kostenfresser sofort. Mit
 
 Energie frisst jeden Monat einen großen Teil deines Budgets. Schon kleine Schritte beim Verbrauch sparen dir in der Beispielrechnung unten hunderte Euro im Jahr. Dieses Geld steckst du lieber in dein Vermögen oder in deine Freizeit.
 
-Zusätzlich sinkt dein CO2-Ausstoß. Das hält deine Kosten auf Dauer stabil. Viele Anbieter belohnen einen niedrigen Verbrauch mit besseren Konditionen.
+Zusätzlich sinkt dein CO2-Ausstoß. Das hilft dir, deine Kosten besser zu kontrollieren. Ein niedrigerer Verbrauch reduziert direkt deine monatliche Belastung.
 
-Oft reicht eine Optimierung deiner Nutzung aus. Du sparst doppelt durch niedrigere Kosten und bessere Verträge. Kleine Energiefresser bleiben im Alltag oft unentdeckt – sie verursachen aber hohe Summen auf der Abrechnung.
+Oft reicht eine Optimierung deiner Nutzung aus. Du sparst durch niedrigere Kosten und eine bessere Übersicht. Kleine Energiefresser bleiben im Alltag oft unentdeckt – sie verursachen aber hohe Summen auf der Abrechnung.
 
 Ein bewusster Umgang mit Licht, Geräten und Heizung macht den Unterschied. Schon einfache Routinen verhindern, dass dein Geld ungenutzt verpufft. Du behältst die Kontrolle über deine Ausgaben.
 
@@ -137,7 +137,7 @@ Dieser strukturierte Ablauf sichert dir den Überblick über deine Finanzen. Dam
 - **Heizung komplett ausschalten** – Das Auskühlen der Wände erhöht den Energiebedarf beim Wiederaufheizen massiv.
 - **Wartung vernachlässigen** – Verstaubte Kühlschrankgitter oder verkalkte Wasserkocher arbeiten ineffizient und verbrauchen mehr Energie.
 
-Vermeide diese Stolperfallen, um deine Kosten dauerhaft niedrig zu halten. Schon kleine Korrekturen schützen dein Budget vor unnötigen Belastungen. Wende diese kleinen Energiespar‑Tricks konsequent in deiner Wohnung an.
+Vermeide diese Stolperfallen, um deine Kosten besser im Griff zu behalten. Schon kleine Korrekturen schützen dein Budget vor unnötigen Belastungen. Wende diese kleinen Energiespar‑Tricks konsequent in deiner Wohnung an.
 
 > 💶 **Spar-Tipp zwischendurch:** faire Konditionen gibt es online in Minuten: [**Stromanbieter vergleichen & sparen**](/go/strom/)
 
@@ -192,7 +192,7 @@ Als Mieter hast du oft keinen Einfluss auf die Heizungsanlage. Dennoch bleiben d
 
 Günstige Schaumstoffbänder aus dem Baumarkt stoppen Zugluft an Fenstern. Das hält die Wärme im Raum und senkt die Heizkosten. Programmierbare Thermostate steuern die Temperatur zeitgenau nach deinem Bedarf.
 
-Sparduschköpfe reduzieren den Warmwasserverbrauch massiv. Der Wasserstrahl wirkt dabei trotzdem angenehm kräftig. Beim Auszug nimmst du diese Technik einfach in die neue Wohnung mit.
+Sparduschköpfe können den Warmwasserverbrauch reduzieren. Der Wasserstrahl wirkt dabei trotzdem angenehm kräftig. Beim Auszug nimmst du diese Technik einfach in die neue Wohnung mit.
 
 ## Smart‑Home‑Lösungen für noch mehr Kontrolle
 
@@ -234,7 +234,7 @@ Zuschüsse vom Staat senken deine Kosten für neue Technik oft stark. Prüfe vor
 
 ---
 
-Wenn du diese Tipps nutzt, senkst du deine Kosten auf Dauer. Du wirst freier von hohen Preisen und schonst dein Konto. Der 4‑K‑Prüfpfad von FranksFinanzcheck gibt dir dafür einen klaren Plan. Fang heute an und drücke deine Kosten mit wenig Aufwand.
+Wenn du diese Tipps nutzt, senkst du deinen Verbrauch. Du wirst unabhängiger von hohen Preisen und schonst dein Konto. Der 4‑K‑Prüfpfad von FranksFinanzcheck gibt dir dafür einen klaren Plan. Fang heute an und drücke deine Kosten mit wenig Aufwand.
 
 ---
 

@@ -1,0 +1,100 @@
+{
+  "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+  "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
+  "erzeugt": "2026-12-11 21:22 UTC",
+  "faellig": {
+    "faellig": false,
+    "prio": 9,
+    "klasse": "YMYL",
+    "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
+    "alter_tage": 42,
+    "intervall": 45,
+    "frist": "2026-12-14",
+    "restlaufzeit": 3
+  },
+  "geo": {
+    "punkte": 6,
+    "maximum": 6,
+    "prozent": 100,
+    "offen": [],
+    "treffer": {
+      "kurzantwort": true,
+      "faq": true,
+      "quellen": true,
+      "zahlen": true,
+      "tabelle": true,
+      "faktencheck": true
+    }
+  },
+  "treffer": [
+    {
+      "titel": "Referenzseite gdv.de",
+      "url": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "datum": "",
+      "quelle": "gdv.de",
+      "kanal": "web",
+      "auszug": "*   [Rente & Vorsorge](https://www.gdv.de/gdv/themen/leben \"Rente & Vorsorge\")\n        *   [Naturgefahren](https://www.gdv.de/gdv/themen/klima \"Naturgefahren\")\n        *   [Digitalisierung](https://www.gdv.de/gdv/themen/digitalisierung \"Digitalisierung\")\n        *   [Gesellschaft](https://www.gdv.de/gdv/themen/gesellschaft \"Gesellschaft\")\n        *   [Industrieversicherung](https://www.gdv.de/gdv/themen/industrieversicherung \"Industrieversicherung\")\n        *   [Konjunktur & Märkte](https://www.gdv.de/gdv/themen/wirtschaft \"Konjunktur & Märkte\")\n        *   [Mobilität](https://www.gdv.de/gdv/themen/mobilitaet \"Mobilität\")\n        *   [Nachhaltigkeit](https://www.gdv.de/gdv/themen/nachhaltigkeit \"Nachhaltigkeit\")\n        *   [Regulierung & Recht](https://www.gdv.de/gdv/themen/regulierung-und-recht \"Regulierung & Recht\")\n        *   [Schaden & Unfall](https://www.gdv.de/gdv/themen/schaden-unfall \"Schaden & Unfall\")\n        *   [Versicherungswirtschaft](https://www.gdv.de/gdv/themen/versicherungswirtschaft \"Versicherungswirtschaft\")\n\n*   [Musterbedingungen](https://www.gdv.de/gdv/service/musterbedingungen \"Musterbedingungen\")\n        *   [Verbraucherleitbild](https://www.gdv.de/gdv/service/verbraucherleitbild \"Verbraucherleitbild\")\n        *   [Datenschutzkodex](https://www.gdv.de/gdv/service/datenschutzkodex \"Datenschutzkodex\")\n        *   [Verhaltenskodex für den Vertrieb](https://www.gdv.de/gdv/service/verhaltenskodex-fuer-den-vertrieb \"Verhaltenskodex für den Vertrieb\")\n        *   [Schadenverhütung](https://www.gdv.de/gdv/service/schadenverhuetung \"Schadenverhütung\")\n        *   [Newsletter](https://www.gdv.de/gdv/service/gdv-newsletter \"Newsletter\")\n        *   [Glossar](https://www.gdv.de/gdv/service/glossar \"Glossar\")\n        *   [Wer versichert was](https://www.gd",
+      "score": 2,
+      "belegfaehig": true,
+      "herausgeber": "Gesamtverband der Deutschen Versicherungswirtschaft",
+      "rang": 2,
+      "zitierbar": false
+    },
+    {
+      "titel": "Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen",
+      "url": "https://www.vzbv.de/meldungen/elementarschadenversicherung-wohngebaeude-auch-vor-hochwasser-und-starkregen-schuetzen",
+      "datum": "Thu, 03 Dec 2026",
+      "quelle": "Verbraucherzentrale – Versicherungen",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Rund acht Millionen Wohngebäude in Deutschland sind nicht gegen Hochwasser, Starkregen und andere Naturgefahren versichert. Mit der Klimakrise nimmt Extremwetter zu, und damit wächst auch das finanzielle Risiko für Hauseigentümer:innen. Der Verbraucherzentrale Bundesverband fordert die Bundesregierung deshalb auf, die im Koalitionsvertrag angekündigte Weiterentwicklung der",
+      "score": 2,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Versicherungen",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Debeka-Sammelklage: Jetzt Ansprüche sichern",
+      "url": "https://www.vzbv.de/pressemitteilungen/debeka-sammelklage-jetzt-ansprueche-sichern",
+      "datum": "Tue, 17 Nov 2026",
+      "quelle": "Verbraucherzentrale – Versicherungen",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Die Verbraucherzentrale weist darauf hin, dass Menschen, die eine Debeka-Lebens- oder Rentenversicherung vorzeitig gekündigt haben, womöglich mehrere tausend Euro zu viel Stornogebühr bezahlt haben. Wer den in 2023 einbehaltenen kapitalmarktabhängigen Stornoabzug individuell einklagen möchte, kann dies nur noch bis zum 31. Dezember 2026 tun.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Versicherungen",
+      "rang": 9,
+      "zitierbar": true
+    }
+  ],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes; laut vzbv sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Elementarschäden wie Hochwasser und Starkregen versichert.",
+      "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema. In der Praxis reicht aber oft schon ein starker Regen, um Keller, Böden oder Technik teuer zu beschädigen.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Der relevante Regulierungsrahmen fehlt; der vzbv fordert aktuell eine gesetzliche Weiterentwicklung (Pflichtversicherung), um das wachsende finanzielle Risiko durch die Klimakrise abzufedern.",
+      "stelle": "Elementarschutz ist oft ein extra Baustein.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Deklaration als \"wichtigste Vergleichsregel\" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.",
+      "stelle": "Darum gilt die wichtigste Vergleichsregel: erst Leistung, dann Beitrag.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Artikel versäumt es, die Klimakrise als Ursache für das steigende Risiko zu benennen; laut vzbv nimmt Extremwetter zu, was den Elementarschutz zur finanziellen Notwendigkeit macht.",
+      "stelle": "Genau deshalb sollte Elementarschutz nicht als Luxus wirken, sondern als nüchterne Risiko-Frage.",
+      "beleg": ""
+    }
+  ],
+  "fehler": [],
+  "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+  "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
+}

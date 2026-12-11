@@ -54,7 +54,7 @@ quellen:
     titel: "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün"
     url: "https://www.verbraucherzentrale.de/verfahren/gr%C3%BC%C3%BC%C3%BCn"
     herausgeber: "Verbraucherzentrale Bundesverband"
-faktencheck: 2026-10-29
+faktencheck: 2026-12-11
 ---
 
 **Fachlich überarbeitet am 30.10.2026.** Für diesen Ratgeber wurden die Regeln zum Wechsel und zu Preisänderungen mit den Veröffentlichungen der Bundesnetzagentur abgeglichen. Dein Vertrag kann im Einzelfall abweichen.

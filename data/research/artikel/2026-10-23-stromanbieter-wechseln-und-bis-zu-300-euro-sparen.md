@@ -1,16 +1,31 @@
 # Faktenfrische: Stromanbieter wechseln: Tarife prüfen und Kosten senken
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-09 18:22 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-11 21:20 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** frisch geprüft vor 41 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 43 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Stromanbieter wechseln, Stromvergleich, Stromkosten senken, Stromtarif vergleichen, Stromanbieter, Strompreis, Gaspreis, Energie, Heizkosten, Photovoltaik, Grundversorgung, wechseln
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
 
 ## Fundstellen
+
+### Referenzseite bundesnetzagentur.de
+
+- ✅ belegfähig · Herausgeber: Bundesnetzagentur
+- Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>
+
+> Title: Bundesnetzagentur - Energie
+> 
+> *   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)
+>     *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)
+> 
+> *   [Breitbandversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)
+>         *   [Kupfer-Glas-Migration](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)
+>         *   [Funk und Frequenzen](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)
+>   
 
 ### Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün
 
@@ -47,15 +62,11 @@
 
 Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **luecke** – Der Artikel vernachlässigt die Einordnung der Grundversorgung; laut vzbv kennen 49 % der Haushalte den Unterschied zum Sondervertrag nicht, was für die Bewertung des Sparpotenzials entscheidend ist.
-- **praezision** – Preisgarantien (selbst über 10 Jahre) schützen nicht vor einer kurzfristigen Einstellung der Belieferung durch den Anbieter, wie der Fall der Marke grüüün zum 31.10.2026 belegt.
-- **luecke** – Der Hinweis auf kollektiven Rechtsschutz fehlt; Sammelklagen gegen unzulässige Preiserhöhungen waren im Oktober 2026 (Urteil gegen ExtraEnergie) erfolgreich.
-- **praezision** – Die Ersatzversorgung greift nicht nur bei Insolvenz, sondern auch bei einseitiger Einstellung der Belieferung durch den Anbieter (z. B. Münch Energie zum 31.10.2026).
+- **praezision** – Der Lieferstopp durch grüüün erfolgte zum 31.10.2026; die zuvor beworbene Preisgarantie betrug zehn Jahre.
+- **praezision** – Die Sammelklage gegen ExtraEnergie war bereits erfolgreich; das OLG Hamm bestätigte am 06.10.2026 die Unzulässigkeit der Preiserhöhungen von 2022.
+- **luecke** – Laut vzbv-Gutachten kennen 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht, was die Relevanz der Tarifprüfung unterstreicht.
+- **luecke** – Die allgemeine Übersichtsseite der Bundesnetzagentur belegt keine konkreten Fristen oder Stichtage für den 24-Stunden-Wechsel. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

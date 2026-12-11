@@ -14,6 +14,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-07"
   },
+  "160952f2b75799295e08": {
+   "fassung": "0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
+   "versuche": 1,
+   "zuletzt": "2026-12-11"
+  },
   "25d6b9a720f981e8e9df": {
    "fassung": "e78c67b69084f33ed410690ec87cf612457af52df4e6f9436bdfeb4833117e85",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
@@ -112,6 +119,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-10"
   },
+  "b7469099f04c0a8ccca5": {
+   "fassung": "0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
+   "versuche": 1,
+   "zuletzt": "2026-12-11"
+  },
   "cbc90c8599328f2fab9b": {
    "fassung": "54b5fa8da5e1284c3bd6ea5556e10214fe074dba13fd4a81f914fbe25aaac2d8",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
@@ -135,15 +149,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-10",
-  "artikel_geaendert": 0,
-  "erledigt": 36,
-  "geprueft": 367,
-  "korrigiert": 0,
-  "offen": 330,
-  "offen_nachher": 350,
-  "offen_vorher": 386,
-  "unklar": 1
+  "am": "2026-12-11",
+  "artikel_geaendert": 2,
+  "erledigt": 14,
+  "geprueft": 348,
+  "korrigiert": 7,
+  "offen": 325,
+  "offen_nachher": 349,
+  "offen_vorher": 367,
+  "unklar": 2
  },
  "schema": 1
 }
