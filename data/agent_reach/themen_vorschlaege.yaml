@@ -9,6 +9,13 @@
 # ============================================================
 version: 1
 vorschlaege:
+- titel: Bundestag beschließt neue Regeln für Wind- und Solarstrom
+  url: https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html
+  quelle: Tagesschau Wirtschaft (RSS)
+  erfasst: '2026-12-11T22:53:27'
+  brief: ''
+  status: offen
+  notiz: RSS-Trigger des Schaltwerks – Quellenprüfung erforderlich.
 - titel: 'Kampf gegen Inflation: Fed hebt Leitzins an'
   url: https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html
   quelle: Tagesschau Wirtschaft (RSS)
@@ -527,4 +534,4 @@ vorschlaege:
   brief: 2026-09-28-internet-recherche.json
   status: offen
   notiz: Automatisch erfasst aus 2026-09-28-internet-recherche.json – Quellenprüfung erforderlich.
-zuletzt_ergaenzt: '2026-12-10T00:22:35'
+zuletzt_ergaenzt: '2026-12-11T22:53:27'
