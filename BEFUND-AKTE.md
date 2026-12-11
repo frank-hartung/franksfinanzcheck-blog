@@ -757,7 +757,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden c5f8ad70e876aa5dc07
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f93c9b2ca81b485fbc4a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · **LIVE** · Risikoklasse hoch · 5 Befund(e)
+### `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · **LIVE** (blockiert) · Risikoklasse hoch · 5 Befund(e)
 
 Datei: `content/posts/2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026/index.md`
 
@@ -777,7 +777,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5ac1b9e16058723c3d9
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9d0211513f286631e682 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · **LIVE** · Risikoklasse hoch · 4 Befund(e)
+### `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · **LIVE** (blockiert) · Risikoklasse hoch · 4 Befund(e)
 
 Datei: `content/posts/2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet/index.md`
 
@@ -795,7 +795,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden b30ff6bb0e30b34853b
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f66e2859fec38cf18b98 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · **LIVE** · Risikoklasse hoch · 4 Befund(e)
+### `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · **LIVE** (blockiert) · Risikoklasse hoch · 4 Befund(e)
 
 Datei: `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/index.md`
 
