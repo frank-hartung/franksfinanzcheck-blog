@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:telegram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
  tzen:2026-12-12@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+DTSTAMP:20261211T220629Z
 DTSTART:20261212T060000Z
 DTEND:20261212T061500Z
 SUMMARY:Telegram (Kanal): Geld abheben im Ausland: Wo die Gebühren wir
@@ -21,24 +21,24 @@ URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:telegram:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-
- du-wo:nutzen:2026-12-13@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+UID:telegram:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige
+ -tarife-fuer-2026:nutzen:2026-12-13@franksfinanzcheck.de
+DTSTAMP:20261211T220629Z
 DTSTART:20261213T060000Z
 DTEND:20261213T061500Z
-SUMMARY:Telegram (Kanal): Grundlast messen: Wie viel Strom verbraucht 
- dein Haushalt (nutzen)
+SUMMARY:Telegram (Kanal): Preisgarantie Gas: So sicherst du günstige T
+ arife (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtli
- che-grundlast-strom-so-erkennst-du-wo/
-URL:https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gr
- undlast-strom-so-erkennst-du-wo/
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-
+ gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/
+URL:https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so
+ -sicherst-du-dir-guenstige-tarife-fuer-2026/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen:nut
  zen:2026-12-19@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+DTSTAMP:20261211T220629Z
 DTSTART:20261219T060000Z
 DTEND:20261219T061500Z
 SUMMARY:Telegram (Kanal): Ratenkredit Vergleich 2026: Zinsen\, Kosten 
@@ -51,18 +51,18 @@ URL:https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleic
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:telegram:2026-09-21-tierkrankenversicherung-hund-katze-kosten:nutz
- en:2026-12-20@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+UID:telegram:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-
+ du-wo:nutzen:2026-12-20@franksfinanzcheck.de
+DTSTAMP:20261211T220629Z
 DTSTART:20261220T060000Z
 DTEND:20261220T061500Z
-SUMMARY:Telegram (Kanal): Tierkrankenversicherung für Hund & Katze: Ko
- sten realistisch (nutzen)
+SUMMARY:Telegram (Kanal): Grundlast messen: Wie viel Strom verbraucht 
+ dein Haushalt (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-09-21-tierkrankenver
- sicherung-hund-katze-kosten/
-URL:https://franksfinanzcheck.de/posts/2026-09-21-tierkrankenversicher
- ung-hund-katze-kosten/
+ Artikel: https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtli
+ che-grundlast-strom-so-erkennst-du-wo/
+URL:https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gr
+ undlast-strom-so-erkennst-du-wo/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR

@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:instagram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgara
  ntie-gas:nutzen:2026-12-12@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+DTSTAMP:20261211T220629Z
 DTSTART:20261212T104500Z
 DTEND:20261212T110000Z
 SUMMARY:Instagram: Sicher heizen: Welche Kosten sind geschützt (nutzen)
@@ -20,24 +20,24 @@ URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:instagram:2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen:nu
- tzen:2026-12-13@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+UID:instagram:2026-09-21-tierkrankenversicherung-hund-katze-kosten:nut
+ zen:2026-12-13@franksfinanzcheck.de
+DTSTAMP:20261211T220629Z
 DTSTART:20261213T104500Z
 DTEND:20261213T110000Z
-SUMMARY:Instagram: Ratenkredit Vergleich 2026: Zinsen\, Kosten & Falle
- n (nutzen)
+SUMMARY:Instagram: Tierkrankenversicherung für Hund & Katze: Kosten re
+ alistisch (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleich
- -zinsen-kosten-fallen/
-URL:https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleic
- h-zinsen-kosten-fallen/
+ : https://franksfinanzcheck.de/posts/2026-09-21-tierkrankenversicheru
+ ng-hund-katze-kosten/
+URL:https://franksfinanzcheck.de/posts/2026-09-21-tierkrankenversicher
+ ung-hund-katze-kosten/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst
  -du-wo:nutzen:2026-12-15@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+DTSTAMP:20261211T220629Z
 DTSTART:20261215T104500Z
 DTEND:20261215T110000Z
 SUMMARY:Instagram: Grundlast messen: Wie viel Strom verbraucht dein Ha
@@ -50,24 +50,24 @@ URL:https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gr
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:instagram:2026-09-21-tierkrankenversicherung-hund-katze-kosten:nut
- zen:2026-12-17@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+UID:instagram:2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen:nu
+ tzen:2026-12-17@franksfinanzcheck.de
+DTSTAMP:20261211T220629Z
 DTSTART:20261217T104500Z
 DTEND:20261217T110000Z
-SUMMARY:Instagram: Tierkrankenversicherung für Hund & Katze: Kosten re
- alistisch (nutzen)
+SUMMARY:Instagram: Ratenkredit Vergleich 2026: Zinsen\, Kosten & Falle
+ n (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-09-21-tierkrankenversicheru
- ng-hund-katze-kosten/
-URL:https://franksfinanzcheck.de/posts/2026-09-21-tierkrankenversicher
- ung-hund-katze-kosten/
+ : https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleich
+ -zinsen-kosten-fallen/
+URL:https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleic
+ h-zinsen-kosten-fallen/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-19@fr
  anksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+DTSTAMP:20261211T220629Z
 DTSTART:20261219T104500Z
 DTEND:20261219T110000Z
 SUMMARY:Instagram: DSL-Wechselbonus sichern: So sparst du beim Interne
@@ -82,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:n
  utzen:2026-12-20@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+DTSTAMP:20261211T220629Z
 DTSTART:20261220T104500Z
 DTEND:20261220T110000Z
 SUMMARY:Instagram: Geld abheben im Ausland: Wo die Gebühren wirklich e
@@ -97,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstig
  e-tarife-fuer-2026:nutzen:2026-12-22@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+DTSTAMP:20261211T220629Z
 DTSTART:20261222T104500Z
 DTEND:20261222T110000Z
 SUMMARY:Instagram: Preisgarantie Gas: So sicherst du günstige Tarife (
@@ -112,7 +112,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-a
  nbieterwechsel:nutzen:2026-12-24@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+DTSTAMP:20261211T220629Z
 DTSTART:20261224T104500Z
 DTEND:20261224T110000Z
 SUMMARY:Instagram: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Eff

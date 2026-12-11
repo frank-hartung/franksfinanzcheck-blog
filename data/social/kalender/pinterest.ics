@@ -6,40 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Pinterest
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:pinterest:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgara
- ntie-gas:nutzen:2026-12-12@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+UID:pinterest:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:n
+ utzen:2026-12-12@franksfinanzcheck.de
+DTSTAMP:20261211T220629Z
 DTSTART:20261212T091500Z
 DTEND:20261212T093000Z
-SUMMARY:Pinterest: Sicher heizen: Welche Kosten sind geschützt (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schu
- etzt-dich-eine-preisgarantie-gas/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
- uetzt-dich-eine-preisgarantie-gas/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:pinterest:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-13@fr
- anksfinanzcheck.de
-DTSTAMP:20261211T024400Z
-DTSTART:20261213T091500Z
-DTEND:20261213T093000Z
-SUMMARY:Pinterest: DSL-Wechselbonus sichern: So sparst du beim Interne
- tvertrag (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sich
- ern/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
- hern/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:pinterest:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:n
- utzen:2026-12-15@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
-DTSTART:20261215T091500Z
-DTEND:20261215T093000Z
 SUMMARY:Pinterest: Geld abheben im Ausland: Wo die Gebühren wirklich e
  ntstehen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
@@ -50,9 +21,38 @@ URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:pinterest:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgara
+ ntie-gas:nutzen:2026-12-13@franksfinanzcheck.de
+DTSTAMP:20261211T220629Z
+DTSTART:20261213T091500Z
+DTEND:20261213T093000Z
+SUMMARY:Pinterest: Sicher heizen: Welche Kosten sind geschützt (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schu
+ etzt-dich-eine-preisgarantie-gas/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
+ uetzt-dich-eine-preisgarantie-gas/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:pinterest:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-15@fr
+ anksfinanzcheck.de
+DTSTAMP:20261211T220629Z
+DTSTART:20261215T091500Z
+DTEND:20261215T093000Z
+SUMMARY:Pinterest: DSL-Wechselbonus sichern: So sparst du beim Interne
+ tvertrag (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sich
+ ern/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
+ hern/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:pinterest:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstig
  e-tarife-fuer-2026:nutzen:2026-12-17@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+DTSTAMP:20261211T220629Z
 DTSTART:20261217T091500Z
 DTEND:20261217T093000Z
 SUMMARY:Pinterest: Preisgarantie Gas: So sicherst du günstige Tarife (
@@ -67,7 +67,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pinterest:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-a
  nbieterwechsel:nutzen:2026-12-19@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+DTSTAMP:20261211T220629Z
 DTSTART:20261219T091500Z
 DTEND:20261219T093000Z
 SUMMARY:Pinterest: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Eff
@@ -82,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pinterest:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verm
  eiden:nutzen:2026-12-20@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+DTSTAMP:20261211T220629Z
 DTSTART:20261220T091500Z
 DTEND:20261220T093000Z
 SUMMARY:Pinterest: Gasrechnung senken: Welche Fehler lassen sich vor (
@@ -97,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pinterest:2026-08-17-abos-und-vertraege-stiller-posten-haushaltspl
  an:nutzen:2026-12-22@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+DTSTAMP:20261211T220629Z
 DTSTART:20261222T091500Z
 DTEND:20261222T093000Z
 SUMMARY:Pinterest: Abos und Verträge: Der stille Posten im Haushaltspl
@@ -112,7 +112,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pinterest:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto
  -ohne-gebuehren:nutzen:2026-12-24@franksfinanzcheck.de
-DTSTAMP:20261211T024400Z
+DTSTAMP:20261211T220629Z
 DTSTART:20261224T091500Z
 DTEND:20261224T093000Z
 SUMMARY:Pinterest: Kostenloses Girokonto: Ein Konto ohne Gebühren find
