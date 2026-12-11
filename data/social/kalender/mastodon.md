@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 10.12.2026 09:21 (Europe/Berlin)  
+> Automatisch aktualisiert: 11.12.2026 03:44 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -23,23 +23,28 @@
 ### Mi, 16. Dezember 2026
 - **07:30** ⏳ DNS-Hack testen: Antwortzeit statt gefühltem Tempo — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt/
-- **11:30** ⏳ Finanzielle Freiheit: Wie du eine Sparroutine aufbaust — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/
+- **07:30** ⏳ Sparen im Herbst: Spartipps für die goldene Jahreszeit — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/
 ### Fr, 18. Dezember 2026
+- **07:30** ⏳ Finanzielle Freiheit: Wie du eine Sparroutine aufbaust — _vergleich_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/
 - **07:30** ⏳ DSL-Tarif für dein Zuhause: Das passende Angebot finden — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/
-- **11:30** ⏳ Sparen im Herbst: Spartipps für die goldene Jahreszeit — _nutzen_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/
 ### Mo, 21. Dezember 2026
+- **07:30** ⏳ Finanzieller Puffer: Der Rechenweg in fünf Minuten — _zahl_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/
+- **11:30** ⏳ Tierkrankenversicherung für Hund & Katze: Kosten realistisch — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-21-tierkrankenversicherung-hund-katze-kosten/
+### Mi, 23. Dezember 2026
 - **07:30** ⏳ Heizkosten senken: Raumtemperatur, Lüften, Heizkörper — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/
-- **11:30** ⏳ Finanzieller Puffer: Der Rechenweg in fünf Minuten — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/
-### Mi, 23. Dezember 2026
-- **07:30** ⏳ Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor/
 - **11:30** ⏳ 5 einfache Frugalismus-Tricks für den Alltag: Geld sparen — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/
+### Fr, 25. Dezember 2026
+- **07:30** ⏳ Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen — _zahl_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor/
+- **11:30** ⏳ WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich? — _zahl_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich/
 
 ## Zuletzt veröffentlicht
 
