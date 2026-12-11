@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T21:55:50Z",
-  "modus": "live",
-  "commit": "ed4d7acbfcd3304dadf073f2e1fb3d799a7b066e",
+  "generated_at": "2026-12-11T22:54:19Z",
+  "modus": "kandidaten",
+  "commit": "04faf689cce599bf875d9f9ac313988a018f5cb4",
   "kapazitaet": {
     "stichtag": "2026-12-11",
     "basis": "2026-12-11",
@@ -150,11 +150,10 @@
       "entscheidung": "auto",
       "quelle": "scripts/duplikat_guard.py D1–D6 (via publish_gate.duplicate_failures)",
       "artikel": [
-        "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich",
         "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
         "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor"
       ],
-      "anzahl": 3
+      "anzahl": 2
     },
     {
       "check": "T1-zeichenlaenge",
@@ -184,7 +183,7 @@
     "seiten": 103,
     "live_befunde": 132,
     "live_seiten": 51,
-    "ueberholt": 227,
+    "ueberholt": 233,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 42,
@@ -668,7 +667,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
+      "sha256": "c2b196466b1303201f57342da68377f16a7a049e1aa7584e5d41ace7fd23e481",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -682,7 +681,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": {
@@ -799,7 +798,7 @@
         "quellen": "bestanden",
         "faktenalter": "blockiert",
         "affiliate": "bestanden",
-        "redundanz": "blockiert",
+        "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
@@ -812,12 +811,6 @@
           "dimension": "faktenalter",
           "wirkung": "blockiert",
           "detail": "3ad12cdcf94bd8459bd8 (luecke): Bei der Erläuterung von Vermittlungsportalen fehlt die Einordnung als 'Kreditdienstleistungsinstitute', die die Bundesbank als spezifischen Aspekt der Finanzaufsicht führt."
-        },
-        {
-          "check": "RD1-duplikate",
-          "dimension": "redundanz",
-          "wirkung": "blockiert",
-          "detail": "D3-X: Absatz wortgleich in 2 Artikeln (content/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/index.md ≈ content/posts/2026-11-30-notgroschen-hoehe-wie-viel-pu; D4-X: Fast-Duplikat über Artikel (Ratio 1.00, content/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/index.md ≈ content/posts/2026-11-30-notgroschen-hoehe-wie-"
         },
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -1242,7 +1235,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "RD1-duplikate",
@@ -1603,7 +1596,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
