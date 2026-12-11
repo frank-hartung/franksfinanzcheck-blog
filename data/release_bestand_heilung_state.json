@@ -1,12 +1,16 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T20:47:39Z",
+  "generated_at": "2026-12-11T21:55:13Z",
   "modus": "apply",
   "status": "zurueckgerollt",
-  "basis_commit": "e5a13b6b35611e76afdb482dc2f16d37cf7319e4",
+  "basis_commit": "ed4d7acbfcd3304dadf073f2e1fb3d799a7b066e",
   "baseline_blocker": [
     [
       "2026-08-10-dsl-wechselbonus-sichern",
+      "F4-fachbefund"
+    ],
+    [
+      "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
       "F4-fachbefund"
     ],
     [
@@ -27,6 +31,14 @@
     ],
     [
       "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
+      "F4-fachbefund"
+    ],
+    [
+      "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "F4-fachbefund"
+    ],
+    [
+      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
       "F4-fachbefund"
     ],
     [
@@ -140,10 +152,6 @@
     [
       "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
       "T5-lesbarkeit"
-    ],
-    [
-      "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
-      "F4-fachbefund"
     ],
     [
       "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
@@ -285,6 +293,7 @@
     "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro": "a78b7bbac3efee4241ea4c7c5fd5c58781bf1f0b510badf29344a4f492b15b32",
     "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": "2ad3a7229871ecd1c0b538dd066ffbdb7a972e6acb42e74d509262aecb80b052",
     "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen": "31f81238e709b5eb726af71804a467dde22f7c10b68c619489947d9a6839fc55",
+    "2026-09-21-tierkrankenversicherung-hund-katze-kosten": "2113f6bd170487c2be6f77bddd61d3d9b104dc952580f8877a7f80c53ffbb4c2",
     "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": "75c24b61a45cc9b0fc2f3c093941eb125a9a5b8c0a9ca806e0d745c1cf0338f8",
     "2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert": "1a10d28b2299b364768d5e2d0517ff28b970f33fa6c2f56e75d67c4417b66ecf",
     "2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich": "a932ee391ffcfaee8d390067cb8e6354a58b7467bcec76d2a5a637bc3a1c62e9",
@@ -306,9 +315,9 @@
     "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt": "d9c99a6c2be82a0ba593cfa1452452e6e68fc7d2147feb704abdf2e9c16495ef",
     "2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle": "61ea7189f46dcc44c00a8e795fb927e1e0fc08101bf3f400d1499100235bcd10",
     "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt": "c91dca44a59f485d245aa029738cc0bfd2c3354e704f6241fd002b51c7e76cf0",
-    "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten": "58eb96419e41e714c471fd5d6616ac9116ebeaa74ff42287d34c83a12bb680da",
+    "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten": "8e9a4a0e66debff0c2ab8ca198ae17e955e4f9a21a6ecd624aa977895926c16b",
     "2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle": "6c464c548824b5b108f42adf1cbbca85536812357c6eb8d20d1b605c4e34c152",
-    "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": "4e8253d339382814423fd6ce5449179c2d4e8e6551e82e2953bdeea05de6e1de",
+    "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": "e32fa0980e381bf269d9c2c494fc19f97ee2e5da2b0c4e7cf047d5c26285a4f2",
     "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": "0f1edeb502c2de920556e7ef4959cf2ad34f1d3733275044709ff57a7d001fbe",
     "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick": "5dfde0a81a70fa650b0e776e8dccdd8ac433b118a170e8ab3c61390e73b49169",
     "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": "2650e9fe6742cee2190119ca41dcfe48cbaaa7d853d707d4ca81f1f4b783a7a8",
@@ -370,6 +379,13 @@
       ]
     },
     {
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "checks": [
+        "F4-fachbefund"
+      ]
+    },
+    {
       "slug": "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
@@ -399,6 +415,20 @@
     },
     {
       "slug": "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
+      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "checks": [
+        "F4-fachbefund"
+      ]
+    },
+    {
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "checks": [
+        "F4-fachbefund"
+      ]
+    },
+    {
+      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
         "F4-fachbefund"
@@ -519,13 +549,6 @@
     },
     {
       "slug": "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
-      "grund": "kein sicherer deterministischer Bestandsheiler",
-      "checks": [
-        "F4-fachbefund"
-      ]
-    },
-    {
-      "slug": "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
         "F4-fachbefund"

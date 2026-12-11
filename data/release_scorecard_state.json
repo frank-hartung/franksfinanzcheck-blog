@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T21:47:53Z",
-  "modus": "kandidaten",
-  "commit": "fd4b99aa5c969537b01049e264947ef9a8b217f3",
+  "generated_at": "2026-12-11T21:55:50Z",
+  "modus": "live",
+  "commit": "ed4d7acbfcd3304dadf073f2e1fb3d799a7b066e",
   "kapazitaet": {
     "stichtag": "2026-12-11",
     "basis": "2026-12-11",
@@ -682,7 +682,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": {
@@ -1242,7 +1242,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "RD1-duplikate",
@@ -1603,7 +1603,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1845,7 +1845,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-09",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1888,7 +1888,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-09",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
