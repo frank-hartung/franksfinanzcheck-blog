@@ -1,28 +1,8 @@
 {
- "stand": "2026-12-10T23:33:31.647684+02:00",
+ "stand": "2026-12-12T00:36:07.956668+02:00",
  "rankings": [
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "E-Bike versichern",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Effizienz",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -152,7 +132,7 @@
    "sichtbar": false
   },
   {
-   "anfrage": "Energiekosten senken",
+   "anfrage": "Energiesparen",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -168,11 +148,21 @@
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "searxng",
+   "quelle": "wikipedia",
    "sichtbar": false
   },
   {
    "anfrage": "FranksFinanzcheck",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Haushaltsbudget Rechner",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,

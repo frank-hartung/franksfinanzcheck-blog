@@ -55,3 +55,4 @@
 {"zeitstempel": "2026-12-08T19:21:29.346002+02:00", "anfragen": 25, "zaehlung": {"ok": 23, "cache": 0, "fehler": 2, "uebersprungen": 0}, "treffer": 201, "sichtbar": 0}
 {"zeitstempel": "2026-12-09T21:36:28.977492+02:00", "anfragen": 25, "zaehlung": {"ok": 23, "cache": 0, "fehler": 2, "uebersprungen": 0}, "treffer": 207, "sichtbar": 0}
 {"zeitstempel": "2026-12-10T23:33:31.647684+02:00", "anfragen": 25, "zaehlung": {"ok": 23, "cache": 0, "fehler": 2, "uebersprungen": 0}, "treffer": 207, "sichtbar": 0}
+{"zeitstempel": "2026-12-12T00:36:07.956668+02:00", "anfragen": 25, "zaehlung": {"ok": 22, "cache": 0, "fehler": 3, "uebersprungen": 0}, "treffer": 190, "sichtbar": 0}
