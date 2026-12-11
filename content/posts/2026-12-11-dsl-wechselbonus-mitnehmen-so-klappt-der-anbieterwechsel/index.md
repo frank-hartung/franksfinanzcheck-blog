@@ -19,6 +19,8 @@ redaktionelle_pruefung:
 
 Du hast gerade deine monatliche Rechnung erhalten und bemerkst, dass der DSL‑Tarif mehr kostet als nötig. Der Gedanke, zum günstigeren Anbieter zu wechseln, klingt verlockend – besonders, wenn ein Wechselbonus winkt. In diesem Ratgeber zeige ich dir Schritt für Schritt, wie du den Bonus sicher mitnimmst, versteckte Kosten vermeidest und langfristig vom neuen Vertrag profitierst.
 
+**Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+
 ## Kosten sehen – deine aktuelle DSL‑Last
 
 Zuerst musst du deine bestehenden Ausgaben transparent machen. Nur wenn du weißt, was du monatlich zahlst, kannst du den potenziellen Nutzen des Wechsels beurteilen.
