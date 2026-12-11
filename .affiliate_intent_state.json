@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10 19:07:18 UTC",
+ "generated_at": "2026-12-11 20:21:30 UTC",
  "exit_code": 0,
  "modus": "FIX",
  "checked_articles": 169,
@@ -240,17 +240,6 @@
   },
   {
    "code": "IW2",
-   "slug": "2026-12-08-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-   "line": 18,
-   "route": "reisen",
-   "slot": "top",
-   "owner": "human",
-   "severity": "P3",
-   "blocking": false,
-   "problem": "top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
-  },
-  {
-   "code": "IW2",
    "slug": "2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern",
    "line": 10,
    "route": "allgemein",
@@ -281,6 +270,17 @@
    "severity": "P3",
    "blocking": false,
    "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Gastarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-10-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "line": 18,
+   "route": "reisen",
+   "slot": "top",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
   }
  ],
  "errors": []

@@ -1,8 +1,8 @@
 # 🔗 AFFILIATE-INTEGRITY-REPORT (affiliate_integrity_gate.py)
 
-**Stand:** 2026-12-10 19:07:13 UTC · **Status:** 🟢 Alle Affiliate-Links intakt, registriert und im gebauten HTML bewiesen
+**Stand:** 2026-12-11 20:21:25 UTC · **Status:** 🟢 Alle Affiliate-Links intakt, registriert und im gebauten HTML bewiesen
 
-**Geprüfte Live-Artikel:** 94 · **Automatisch geheilt:** 0 (–) · **Struktur-Funde:** 0 · **Render-Funde:** 0 · **Registry-Routen:** 20 · **Begründete Ausnahmen:** 5
+**Geprüfte Live-Artikel:** 95 · **Automatisch geheilt:** 0 (–) · **Struktur-Funde:** 0 · **Render-Funde:** 0 · **Registry-Routen:** 20 · **Begründete Ausnahmen:** 5
 
 **Build:** public/ aktuell (kein Rebuild nötig)
 
@@ -58,6 +58,7 @@
 | 2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro | 2 → 3 ✅ | /go/gas/ |
 | 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet | 0 → 1 ✅ | /go/strom/ |
 | 2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen | 2 → 3 ✅ | /go/kredit/ |
+| 2026-09-21-tierkrankenversicherung-hund-katze-kosten | 1 → 3 ✅ | /go/hunde/ |
 | 2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist | 0 → 1 ✅ | /go/tagesgeld/ |
 | 2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert | 1 → 2 ✅ | /go/dsl/ |
 | 2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich | 1 → 2 ✅ | /go/dsl/ |
