@@ -1,5 +1,5 @@
-generated_at: '2026-12-10T18:55:15Z'
-day: '2026-12-10'
+generated_at: '2026-12-11T20:05:55Z'
+day: '2026-12-11'
 mode: deterministic
 teams:
   trending:
@@ -251,63 +251,61 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'Berufsunfähigkeitsversicherung für Schreibtischtäter: Auf diese 3 Klauseln
-      kommt es an'
-    pillar: versicherungen
-    signal: niche_hook
-    source: 'topics:Berufsunfähigkeitsversicherung für Schreibtischtäter: Auf diese
-      3 Klauseln kommt es an'
-    score: 0.55
-    keywords:
-    - BU Versicherung Bürojob
-    - Berufsunfähigkeit abstrakte Verweisung
-    - BU Vergleich Rechner
-    - Sinnvolle Versicherungen Angestellte
-  - topic: DNS-Server ändern für schnelleres Internet
+  - topic: DSL-Tarife mit hoher Geschwindigkeit vergleichen
     pillar: internet-dsl
     signal: niche_hook
-    source: topics:DNS-Server ändern für schnelleres Internet
+    source: topics:DSL-Tarife mit hoher Geschwindigkeit vergleichen
     score: 0.55
     keywords:
-    - DNS Server wechseln
-    - Internet schneller machen
-    - DSL Tipps
-  - topic: Die besten Kreditkarten für den Alltag im Vergleich
-    pillar: konto-karten
+    - DSL-Tarif
+    - Internetgeschwindigkeit
+    - Tarife vergleichen
+  - topic: Günstige Flüge für den Spätsommer finden
+    pillar: mietwagen
     signal: niche_hook
-    source: topics:Die besten Kreditkarten für den Alltag im Vergleich
+    source: topics:Günstige Flüge für den Spätsommer finden
     score: 0.55
     keywords:
-    - Kreditkarte
-    - Alltag
-    - Vergleich
-  - topic: 'Gebrauchte Möbel: So erkennst du solide Ware'
-    pillar: frugalismus
+    - Günstige Flüge für den Spätsommer finden
+    - Flugtickets günstig
+    - Flugvergleich
+    - Reisebudget sparen
+  - topic: Günstigen Mietwagen für den Urlaub buchen
+    pillar: mietwagen
     signal: niche_hook
-    source: 'topics:Gebrauchte Möbel: So erkennst du solide Ware'
+    source: topics:Günstigen Mietwagen für den Urlaub buchen
     score: 0.55
     keywords:
-    - Gebrauchte Möbel
-    - Secondhand Möbel
-    - Möbel aufarbeiten
-  - topic: Günstige Kreditkarten für den Online-Einkauf
-    pillar: konto-karten
+    - Mietwagen buchen
+    - Günstige Mietwagen
+    - Mietwagen Vergleich
+  - topic: 'Internettarif kündigen: Fristen und Fallstricke im Überblick'
+    pillar: internet-dsl
     signal: niche_hook
-    source: topics:Günstige Kreditkarten für den Online-Einkauf
+    source: 'topics:Internettarif kündigen: Fristen und Fallstricke im Überblick'
     score: 0.55
     keywords:
-    - Kreditkarte
-    - Online-Einkauf
-    - Günstig
-  - topic: 'Krankenzusatzversicherung: Welche Bausteine sich lohnen'
-    pillar: versicherungen
+    - Internetvertrag kündigen
+    - Kündigungsfrist DSL
+    - Vertragsfalle Internet
+  - topic: 'Smart Home: Diese Geräte sparen wirklich Strom'
+    pillar: strom-sparen
     signal: niche_hook
-    source: 'topics:Krankenzusatzversicherung: Welche Bausteine sich lohnen'
+    source: 'topics:Smart Home: Diese Geräte sparen wirklich Strom'
     score: 0.55
     keywords:
-    - Krankenzusatz
-    - Versicherung
-    - Zahnzusatz
+    - Smart Home
+    - Energie sparen
+    - Smarte Steckdosen
+  - topic: 'Stromanbieter wechseln: Tarife prüfen und Kosten senken'
+    pillar: strom-sparen
+    signal: niche_hook
+    source: 'topics:Stromanbieter wechseln: Tarife prüfen und Kosten senken'
+    score: 0.55
+    keywords:
+    - Stromanbieter wechseln
+    - Stromvergleich
+    - Stromkosten senken
 live_web:
   enabled: false
   findings: []
