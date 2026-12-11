@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedBy": "scripts/lcp_image_optimizer.py",
-  "generatedAt": "2026-12-09T21:58:49+00:00",
+  "generatedAt": "2026-12-11T00:38:47+00:00",
   "strategy": {
     "preloadFormat": "avif",
     "widths": [
@@ -736,6 +736,22 @@
     },
     "/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/": {
       "image": "images/covers/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen.jpg",
+      "type": "single",
+      "reason": "Artikel-Cover oberhalb des Falzes",
+      "sizes": "(min-width: 768px) 720px, 100vw",
+      "widths": [
+        360,
+        480,
+        620,
+        720
+      ],
+      "format": "avif",
+      "loading": "eager",
+      "fetchpriority": "high",
+      "decoding": "async"
+    },
+    "/posts/2026-09-21-tierkrankenversicherung-hund-katze-kosten/": {
+      "image": "images/covers/2026-09-21-tierkrankenversicherung-hund-katze-kosten.jpg",
       "type": "single",
       "reason": "Artikel-Cover oberhalb des Falzes",
       "sizes": "(min-width: 768px) 720px, 100vw",
