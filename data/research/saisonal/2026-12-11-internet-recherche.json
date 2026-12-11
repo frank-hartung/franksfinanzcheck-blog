@@ -1,0 +1,129 @@
+{
+  "datum": "2026-12-11",
+  "erzeugt_utc": "2026-12-11 22:15 UTC",
+  "agent_reach": "Agent Reach v1.5.0",
+  "kanal_ok": 7,
+  "kanal_fehler": 0,
+  "ergebnisse": {
+    "rss": {
+      "vzbv – Energie": {
+        "treffer": [
+          {
+            "titel": "„Senkung der Stromsteuer muss dauerhaft gesichert werden“",
+            "url": "https://www.vzbv.de/meldungen/senkung-der-stromsteuer-muss-dauerhaft-gesichert-werden",
+            "datum": "Wed, 18 Nov 2026",
+            "quelle": "vzbv – Energie"
+          },
+          {
+            "titel": "Haushaltsverhandlungen: „Senkung der Stromsteuer wird zur Farce“",
+            "url": "https://www.vzbv.de/meldungen/haushaltsverhandlungen-senkung-der-stromsteuer-wird-zur-farce",
+            "datum": "Thu, 12 Nov 2026",
+            "quelle": "vzbv – Energie"
+          },
+          {
+            "titel": "Gebäudetyp E: Was der neue Baustandard für Verbraucher bedeutet",
+            "url": "https://www.vzbv.de/meldungen/gebaeudetyp-e-was-der-neue-baustandard-fuer-verbraucher-bedeutet",
+            "datum": "Tue, 10 Nov 2026",
+            "quelle": "vzbv – Energie"
+          },
+          {
+            "titel": "Stromsteuersenkung: Entlastung darf keine Fata Morgana werden",
+            "url": "https://www.vzbv.de/meldungen/stromsteuersenkung-entlastung-darf-keine-fata-morgana-werden",
+            "datum": "Fri, 30 Oct 2026",
+            "quelle": "vzbv – Energie"
+          }
+        ],
+        "fehler": null
+      },
+      "vzbv – Finanzen": {
+        "treffer": [
+          {
+            "titel": "Bargeld und Digitaler Euro: Wahlfreiheit für Verbraucher:innen sichern",
+            "url": "https://www.vzbv.de/meldungen/bargeld-und-digitaler-euro-wahlfreiheit-fuer-verbraucherinnen-sichern",
+            "datum": "Thu, 10 Dec 2026",
+            "quelle": "vzbv – Finanzen"
+          },
+          {
+            "titel": "Wenn ein Klick das Konto leert: Verbraucher:innen besser vor Betrug schützen",
+            "url": "https://www.vzbv.de/pressemitteilungen/wenn-ein-klick-das-konto-leert-verbraucherinnen-besser-vor-betrug-schuetzen",
+            "datum": "Thu, 10 Dec 2026",
+            "quelle": "vzbv – Finanzen"
+          },
+          {
+            "titel": "Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen",
+            "url": "https://www.vzbv.de/meldungen/elementarschadenversicherung-wohngebaeude-auch-vor-hochwasser-und-starkregen-schuetzen",
+            "datum": "Thu, 03 Dec 2026",
+            "quelle": "vzbv – Finanzen"
+          },
+          {
+            "titel": "Altersvorsorgedepot auch in der betrieblichen Altersvorsorge nutzen",
+            "url": "https://www.vzbv.de/meldungen/altersvorsorgedepot-auch-der-betrieblichen-altersvorsorge-nutzen",
+            "datum": "Tue, 17 Nov 2026",
+            "quelle": "vzbv – Finanzen"
+          }
+        ],
+        "fehler": null
+      },
+      "Bundesnetzagentur – Presse": {
+        "treffer": [
+          {
+            "titel": "Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene",
+            "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261211_Eisenbahn.html",
+            "datum": "",
+            "quelle": "Bundesnetzagentur – Presse"
+          },
+          {
+            "titel": "Bundesnetzagentur bestätigt Netzentwicklungsplan Strom 2025-2037/2045",
+            "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_NEP.html",
+            "datum": "",
+            "quelle": "Bundesnetzagentur – Presse"
+          },
+          {
+            "titel": "Bundesnetzagentur konsultiert Festlegungsentwurf für Wasserstoffnetze",
+            "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_Wonka.html",
+            "datum": "",
+            "quelle": "Bundesnetzagentur – Presse"
+          },
+          {
+            "titel": "Bundesnetzagentur hat erste Streitbeilegungsstelle für den Data Act zugelassen",
+            "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261209_DataAct_.html",
+            "datum": "",
+            "quelle": "Bundesnetzagentur – Presse"
+          }
+        ],
+        "fehler": null
+      },
+      "Bundesnetzagentur – Gasversorgung": {
+        "treffer": [
+          {
+            "titel": "Situationsbericht Lage der Gasversorgung in Deutschland (Stand 26. Oktober 2023; 13:00 Uhr)",
+            "url": "http://www.bundesnetzagentur.de/DE/Gasversorgung/aktuelle_gasversorgung/_downloads/2023/10_Oktober/231026_gaslage.html",
+            "datum": "",
+            "quelle": "Bundesnetzagentur – Gasversorgung"
+          },
+          {
+            "titel": "Situationsbericht Lage der Gasversorgung in Deutschland (Stand 19. Oktober 2023; 13:00 Uhr)",
+            "url": "http://www.bundesnetzagentur.de/DE/Gasversorgung/aktuelle_gasversorgung/_downloads/2023/10_Oktober/231019_gaslage.html",
+            "datum": "",
+            "quelle": "Bundesnetzagentur – Gasversorgung"
+          },
+          {
+            "titel": "Situationsbericht Lage der Gasversorgung in Deutschland (Stand 12. Oktober 2023; 13:00 Uhr)",
+            "url": "http://www.bundesnetzagentur.de/DE/Gasversorgung/aktuelle_gasversorgung/_downloads/2023/10_Oktober/231012_gaslage.html",
+            "datum": "",
+            "quelle": "Bundesnetzagentur – Gasversorgung"
+          },
+          {
+            "titel": "Situationsbericht Lage der Gasversorgung in Deutschland (Stand 5. Oktober 2023; 13:00 Uhr)",
+            "url": "http://www.bundesnetzagentur.de/DE/Gasversorgung/aktuelle_gasversorgung/_downloads/2023/10_Oktober/231005_gaslage.html",
+            "datum": "",
+            "quelle": "Bundesnetzagentur – Gasversorgung"
+          }
+        ],
+        "fehler": null
+      }
+    },
+    "youtube": {},
+    "github": {}
+  }
+}
