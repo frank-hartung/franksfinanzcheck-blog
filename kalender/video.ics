@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FranksFinanzcheck//Shorts-Schmiede Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FranksFinanzcheck – Reels & Shorts
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:video-20261212@franksfinanzcheck.de
+DTSTAMP:20261211T220629Z
+DTSTART:20261212T062000Z
+DTEND:20261212T070500Z
+SUMMARY:Shorts-Schmiede: Reels & Shorts produzieren
+DESCRIPTION:Bis zu 2 vertikale Kurzvideos (9:16) aus jungen Artikeln\,
+  Upload auf YouTube Shorts / Instagram Reels.
+STATUS:TENTATIVE
+RRULE:FREQ=WEEKLY;BYDAY=TU,SA;COUNT=1
+END:VEVENT
+BEGIN:VEVENT
+UID:video-20261215@franksfinanzcheck.de
+DTSTAMP:20261211T220629Z
+DTSTART:20261215T062000Z
+DTEND:20261215T070500Z
+SUMMARY:Shorts-Schmiede: Reels & Shorts produzieren
+DESCRIPTION:Bis zu 2 vertikale Kurzvideos (9:16) aus jungen Artikeln\,
+  Upload auf YouTube Shorts / Instagram Reels.
+STATUS:TENTATIVE
+RRULE:FREQ=WEEKLY;BYDAY=TU,SA;COUNT=1
+END:VEVENT
+BEGIN:VEVENT
+UID:video-20261219@franksfinanzcheck.de
+DTSTAMP:20261211T220629Z
+DTSTART:20261219T062000Z
+DTEND:20261219T070500Z
+SUMMARY:Shorts-Schmiede: Reels & Shorts produzieren
+DESCRIPTION:Bis zu 2 vertikale Kurzvideos (9:16) aus jungen Artikeln\,
+  Upload auf YouTube Shorts / Instagram Reels.
+STATUS:TENTATIVE
+RRULE:FREQ=WEEKLY;BYDAY=TU,SA;COUNT=1
+END:VEVENT
+BEGIN:VEVENT
+UID:video-20261222@franksfinanzcheck.de
+DTSTAMP:20261211T220629Z
+DTSTART:20261222T062000Z
+DTEND:20261222T070500Z
+SUMMARY:Shorts-Schmiede: Reels & Shorts produzieren
+DESCRIPTION:Bis zu 2 vertikale Kurzvideos (9:16) aus jungen Artikeln\,
+  Upload auf YouTube Shorts / Instagram Reels.
+STATUS:TENTATIVE
+RRULE:FREQ=WEEKLY;BYDAY=TU,SA;COUNT=1
+END:VEVENT
+BEGIN:VEVENT
+UID:video-20261226@franksfinanzcheck.de
+DTSTAMP:20261211T220629Z
+DTSTART:20261226T062000Z
+DTEND:20261226T070500Z
+SUMMARY:Shorts-Schmiede: Reels & Shorts produzieren
+DESCRIPTION:Bis zu 2 vertikale Kurzvideos (9:16) aus jungen Artikeln\,
+  Upload auf YouTube Shorts / Instagram Reels.
+STATUS:TENTATIVE
+RRULE:FREQ=WEEKLY;BYDAY=TU,SA;COUNT=1
+END:VEVENT
+BEGIN:VEVENT
+UID:video-20261229@franksfinanzcheck.de
+DTSTAMP:20261211T220629Z
+DTSTART:20261229T062000Z
+DTEND:20261229T070500Z
+SUMMARY:Shorts-Schmiede: Reels & Shorts produzieren
+DESCRIPTION:Bis zu 2 vertikale Kurzvideos (9:16) aus jungen Artikeln\,
+  Upload auf YouTube Shorts / Instagram Reels.
+STATUS:TENTATIVE
+RRULE:FREQ=WEEKLY;BYDAY=TU,SA;COUNT=1
+END:VEVENT
+END:VCALENDAR
