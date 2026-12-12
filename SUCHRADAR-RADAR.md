@@ -1,6 +1,6 @@
 # SUCHRADAR – Status
 
-> Stand: 2026-12-12 00:36:07 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
+> Stand: 2026-12-12 23:13:00 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
 > Schlüssellos · 0 € · Anleitung: `docs/ANLEITUNG-SUCHRADAR.md`
 
 ## Lauf
@@ -8,23 +8,23 @@
 | Kennzahl | Wert |
 |---|---|
 | Anfragen geplant | 25 |
-| Erfolgreich | 22 |
+| Erfolgreich | 23 |
 | Aus dem Zwischenspeicher | 0 |
-| Fehlgeschlagen | 3 |
+| Fehlgeschlagen | 2 |
 | Übersprungen (Budget) | 0 |
-| Treffer gesamt | 190 |
-| Davon organisch | 0 |
-| Eigene Treffer | 0 von 22 Anfragen |
+| Treffer gesamt | 206 |
+| Davon organisch | 20 |
+| Eigene Treffer | 1 von 23 Anfragen |
 
 ## Datenqualität
 
 | Kennzahl | Wert |
 |---|---|
-| Anfragen mit echtem Suchindex | 0 von 22 |
-| Anfragen nur mit Wissens-Rückfall | 22 |
-| Organische Treffer | 0 von 190 |
-| Rückfall-Anteil | 100 % |
-| Aussagekraft | keine |
+| Anfragen mit echtem Suchindex | 2 von 23 |
+| Anfragen nur mit Wissens-Rückfall | 21 |
+| Organische Treffer | 20 von 206 |
+| Rückfall-Anteil | 90 % |
+| Aussagekraft | eingeschraenkt |
 
 _Nur organische Treffer gehen in Rang und Wettbewerb ein. Der Wikipedia-Rückfall verhindert leere Läufe, ist aber kein Ranking._
 
@@ -32,15 +32,31 @@ _Nur organische Treffer gehen in Rang und Wettbewerb ein. Der Wikipedia-Rückfal
 
 | Anbieter | Abrufe | Limit |
 |---|---|---|
-| wikipedia | 22 | 300 |
+| searxng | 2 | 400 |
+| wikipedia | 43 | 300 |
 
 ## Eigene Sichtbarkeit
 
-_Kein eigener Treffer in den gemessenen Anfragen._
+| Suchbegriff | Rang | Vorher | Δ | Quelle |
+|---|---|---|---|---|
+| FranksFinanzcheck | 1 | – | · 0 | searxng |
 
 ## Wettbewerb
 
-_Keine Treffer ausgewertet._
+| Domäne | Treffer | Top 3 | Ø Rang | Bester Rang |
+|---|---|---|---|---|
+| franksfinanzcheck.de | 2 | 1 | 5.5 | 1 |
+| ing.de | 1 | 1 | 1.0 | 1 |
+| bank99.at | 1 | 1 | 2.0 | 2 |
+| linkedin.com | 1 | 1 | 2.0 | 2 |
+| lexware.de | 1 | 1 | 3.0 | 3 |
+| xing.com | 1 | 1 | 3.0 | 3 |
+| lswf.de | 1 | 0 | 4.0 | 4 |
+| peaks.com | 1 | 0 | 4.0 | 4 |
+| freshfields.com | 1 | 0 | 5.0 | 5 |
+| ndr.de | 1 | 0 | 5.0 | 5 |
+| kfw.de | 1 | 0 | 6.0 | 6 |
+| sparkasse.de | 1 | 0 | 6.0 | 6 |
 
 ## Störungen
 
@@ -48,7 +64,6 @@ _Keine Treffer ausgewertet._
 |---|---|
 | franksfinanzcheck.de | Kein Anbieter lieferte Treffer für 'franksfinanzcheck.de': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / ht |
 | Gaskosten senken | Kein Anbieter lieferte Treffer für 'Gaskosten senken': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / https: |
-| Energiekosten senken | Kein Anbieter lieferte Treffer für 'Energiekosten senken': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / ht |
 
 ## Einordnung
 

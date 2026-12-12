@@ -1,6 +1,16 @@
 {
- "stand": "2026-12-12T00:36:07.956668+02:00",
+ "stand": "2026-12-12T23:13:00.575432+02:00",
  "rankings": [
+  {
+   "anfrage": "FranksFinanzcheck",
+   "eigener_rang": 1,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "https://franksfinanzcheck.de/ueber/",
+   "quelle": "searxng",
+   "sichtbar": true
+  },
   {
    "anfrage": "DSL Anbieter Vergleich",
    "eigener_rang": 0,
@@ -132,6 +142,16 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Energiekosten senken",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Energiesparen",
    "eigener_rang": 0,
    "vorher": 0,
@@ -148,17 +168,7 @@
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "FranksFinanzcheck",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
+   "quelle": "searxng",
    "sichtbar": false
   },
   {
