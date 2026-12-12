@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'cloudflare/automation-takt/**'
+      - 'scripts/manifest_guard.py'
       - 'scripts/slot_wache.py'
       - 'scripts/tests/test_slot_wache.py'
       - '.github/workflows/automation-takt-tests.yml'
@@ -10,6 +11,7 @@ on:
     branches: [main]
     paths:
       - 'cloudflare/automation-takt/**'
+      - 'scripts/manifest_guard.py'
       - 'scripts/slot_wache.py'
       - 'scripts/tests/test_slot_wache.py'
       - '.github/workflows/automation-takt-tests.yml'
