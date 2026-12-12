@@ -1,6 +1,6 @@
 {
-  "erzeugt": "2026-12-11T22:38:22Z",
-  "stichtag": "2026-12-11",
+  "erzeugt": "2026-12-12T00:50:01Z",
+  "stichtag": "2026-12-12",
   "offen": 349,
   "seiten": 103,
   "live_seiten": 51,
@@ -10,11 +10,11 @@
   "seite_fehlt": 0,
   "entfallen": 3,
   "nicht_entscheidbar": 0,
-  "aeltester_tage": 42,
+  "aeltester_tage": 43,
   "frist_tage": 14,
   "eskalation_tage": 21,
-  "ueber_frist": 184,
-  "in_eskalation": 134,
+  "ueber_frist": 192,
+  "in_eskalation": 150,
   "je_seite": {
     "2026-08-10-dsl-wechselbonus-sichern": 1,
     "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": 5,
@@ -127,7 +127,7 @@
       "typ": "luecke",
       "text": "Behauptung, dass Inlands‑Überweisungen in der Regel kostenlos sind, fehlt eine entsprechende Quelle.",
       "beleg": "",
-      "alter_tage": 41,
+      "alter_tage": 42,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -138,7 +138,7 @@
       "typ": "luecke",
       "text": "Behauptung, dass ein kostenloses Girokonto keine reguläre Kontoführungsgebühr erhebt, wird nicht durch die bereitgestellten Quellen belegt.",
       "beleg": "",
-      "alter_tage": 41,
+      "alter_tage": 42,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -149,7 +149,7 @@
       "typ": "luecke",
       "text": "Quantitative Aussage, dass ein kostenloses Girokonto mindestens ein Drittel der bisherigen Kontokosten einsparen kann, ist unbelegt.",
       "beleg": "",
-      "alter_tage": 41,
+      "alter_tage": 42,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -160,7 +160,7 @@
       "typ": "luecke",
       "text": "Zeitangabe, dass die Kontoeröffnung meist innerhalb weniger Werktage abgeschlossen ist, wird nicht durch die genannten Quellen gestützt.",
       "beleg": "",
-      "alter_tage": 41,
+      "alter_tage": 42,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -171,7 +171,7 @@
       "typ": "luecke",
       "text": "Angabe, dass die meisten Banken ein Mindestguthaben von ein paar hundert Euro verlangen, fehlt eine fundierte Quelle.",
       "beleg": "",
-      "alter_tage": 41,
+      "alter_tage": 42,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -182,7 +182,7 @@
       "typ": "luecke",
       "text": "Für den angeführten BDEW-Durchschnittspreis von 11,93 Cent/kWh fehlt in den Recherche-Fundstellen ein entsprechender Beleg.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 40,
+      "alter_tage": 41,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -193,7 +193,7 @@
       "typ": "luecke",
       "text": "Der Artikel lässt den in der Quelle explizit genannten Regulierungsrahmen der 'Unternehmenspflichten' unerwähnt, der für den Schutz der Verbraucher beim Anbieterwechsel zentral ist.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 40,
+      "alter_tage": 41,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -204,7 +204,7 @@
       "typ": "luecke",
       "text": "Die im Artikel genannte Ersparnis-Berechnung der Bundesnetzagentur für Januar 2026 (360 €) wird durch die allgemeine Übersichtsseite der Behörde nicht gestützt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 40,
+      "alter_tage": 41,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -215,7 +215,7 @@
       "typ": "luecke",
       "text": "Die Aussage, dass die Grundversorgung fast immer der teuerste Tarif ist, wird nicht durch eine Quelle belegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 38,
+      "alter_tage": 39,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -226,7 +226,7 @@
       "typ": "luecke",
       "text": "Die Angabe, dass ein Grad weniger Raumtemperatur rund 6 % Heizenergie einspart, fehlt eine Quellenangabe.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 38,
+      "alter_tage": 39,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -237,7 +237,7 @@
       "typ": "luecke",
       "text": "Die 50‑30‑20‑Regel für die Urlaubsbudget‑Aufteilung wird ohne Quellenangabe präsentiert.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 38,
+      "alter_tage": 39,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -248,7 +248,7 @@
       "typ": "luecke",
       "text": "Die Angabe, dass das Weglassen der Vollkasko‑Selbstbeteiligung die Kosten um 10 % bis 20 % senken kann, ist nicht mit einer Quelle belegt.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 38,
+      "alter_tage": 39,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -259,7 +259,7 @@
       "typ": "luecke",
       "text": "Die Aussage, dass Stornogebühren häufig einem Tagespreis entsprechen, ist unbelegt.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 38,
+      "alter_tage": 39,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -270,7 +270,7 @@
       "typ": "luecke",
       "text": "Die Behauptung, dass Last‑Minute‑Deals wegen Restkapazitäten zu niedrigeren Preisen führen, fehlt eine fundierte Quelle.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 38,
+      "alter_tage": 39,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -281,7 +281,7 @@
       "typ": "praezision",
       "text": "Die Empfehlung, ausschließlich CHECK24 für den Mietwagenvergleich zu nutzen, ist ein unqualifiziertes Superlativ ohne Messgrundlage.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 38,
+      "alter_tage": 39,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -292,7 +292,7 @@
       "typ": "luecke",
       "text": "Der Ratgeber vernachlässigt bei der Kalkulation der Sparfähigkeit die massive Preissteigerung bei Energie (+14,9 %), die das Budget für monatliche Sparraten erheblich belastet.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 36,
+      "alter_tage": 37,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -303,7 +303,7 @@
       "typ": "veraltet",
       "text": "Die im Rechenbeispiel zur Realrendite genutzte Inflationsrate von 2 % ist veraltet; die vorläufige Rate für Oktober 2026 beträgt laut Statistischem Bundesamt 2,8 %.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 36,
+      "alter_tage": 37,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -314,7 +314,7 @@
       "typ": "praezision",
       "text": "Die Kalkulation der Fixkostenersparnis bei Energie (Strom/Gas) ist unpräzise, da sie den aktuellen Preisanstieg von +14,9 % bei Energieprodukten nicht einbezieht.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 36,
+      "alter_tage": 37,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -325,7 +325,7 @@
       "typ": "luecke",
       "text": "Bei den Einsparpotenzialen für Lebensmittel fehlt der Bezug zur aktuellen Preissteigerung von +0,4 % bei Nahrungsmitteln.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 36,
+      "alter_tage": 37,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -336,7 +336,7 @@
       "typ": "veraltet",
       "text": "Der Artikel nutzt Kostenszenarien für 2024/2025, während aktuelle Daten für Oktober 2026 eine Inflationsrate von +2,8 % ausweisen.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 36,
+      "alter_tage": 37,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -347,7 +347,7 @@
       "typ": "luecke",
       "text": "Die im Rechenbeispiel genutzte Kilometerpauschale von 0,20 €/km wird als Referenzwert ohne Quellenangabe (z. B. Branchenverband) angeführt.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 36,
+      "alter_tage": 37,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -358,7 +358,7 @@
       "typ": "luecke",
       "text": "Der als Handlungsschritt empfohlene '4K-Prüfpfad' wird im Text nicht erläutert und ist in der genannten Quelle nicht enthalten.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 36,
+      "alter_tage": 37,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -369,7 +369,7 @@
       "typ": "luecke",
       "text": "Die Preisprognose (Anstieg in den letzten 3 Wochen) und der empfohlene Buchungsvorlauf (3-4 Wochen) sind Marktdaten ohne Beleg durch die Fachquelle.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 36,
+      "alter_tage": 37,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -380,7 +380,7 @@
       "typ": "praezision",
       "text": "Das Versprechen, CHECK24 vergleiche 'alle großen Anbieter', ist ein Vollständigkeitsversprechen ohne Nennung von Auswahlkriterien oder der Marktabdeckung.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 36,
+      "alter_tage": 37,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -391,7 +391,7 @@
       "typ": "praezision",
       "text": "Behauptung, dass Überladung der Maschine zu schnellerem Verschleiß und teuren Reparaturen führt, wird ohne konkrete Daten oder Messgröße angegeben.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 36,
+      "alter_tage": 37,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -402,7 +402,7 @@
       "typ": "praezision",
       "text": "Aussage, dass das richtige Beladen allein die Fixkosten senkt, ohne weitere Maßnahmen, ist ein pauschales Leistungsversprechen ohne Nennung von Mechanismen oder Grenzen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 36,
+      "alter_tage": 37,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -413,7 +413,7 @@
       "typ": "luecke",
       "text": "Die Modellrechnung (0,9 kWh/50 L bei vollem Waschgang, 0,6 kWh/35 L bei halbem Waschgang, Strompreis 0,40 €/kWh, Wasserpreis 0,005 €/L) und die daraus resultierende Jahresersparnis von 22 € fehlen einer fundierten Quelle.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 36,
+      "alter_tage": 37,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -424,7 +424,7 @@
       "typ": "luecke",
       "text": "Die Aussage, dass bei 4 Waschgängen pro Woche ein durchschnittlicher Haushalt rund 5 € jährlich an Strom‑ und Wasserkosten spart, ist nicht mit einer Quelle belegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 36,
+      "alter_tage": 37,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -435,7 +435,7 @@
       "typ": "luecke",
       "text": "Angabe, dass ein optimal beladener Trommel (ca. 80 % Kapazität) bis zu 15 % weniger Wasser und Energie verbraucht, wird nicht durch eine Quelle belegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 36,
+      "alter_tage": 37,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -446,7 +446,7 @@
       "typ": "luecke",
       "text": "Die kalkulierte Ersparnis bei Energiekosten (15 €/Monat) berücksichtigt nicht den aktuellen Markttrend massiv steigender Preise (+14,9 % bei Energie).",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 35,
+      "alter_tage": 36,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -457,7 +457,7 @@
       "typ": "luecke",
       "text": "Die pauschalen Jahressparwerte von 300 € bis 1.000 € werden in Marktfakten-Positur ohne Nennung einer Referenzquelle oder eines Absenders (z. B. Destatis) aufgeführt.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 35,
+      "alter_tage": 36,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -468,7 +468,7 @@
       "typ": "praezision",
       "text": "Die Sparversprechen im Bereich Lebensmittel vernachlässigen die Inflationsrate bei Nahrungsmitteln (+0,4 %), was Modellrechnungen ohne Inflationsbereinigung ungenau macht.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 35,
+      "alter_tage": 36,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -479,7 +479,7 @@
       "typ": "luecke",
       "text": "Verweise auf die Verbraucherzentrale (Tipps zum Heizkosten sparen, Heizung optimieren) können nicht mit den angegebenen Fundstellen belegt werden.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 34,
+      "alter_tage": 35,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -490,7 +490,7 @@
       "typ": "luecke",
       "text": "Der Text nennt eine angeblich gängige Faustregel von 20 % Rabatt im Spätsommer (Beispiel 300 € → 240 €) ohne Quellenangabe.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 34,
+      "alter_tage": 35,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -501,7 +501,7 @@
       "typ": "luecke",
       "text": "Es wird angegeben, dass Flüge an Dienstagen und Mittwochen günstiger seien und an Freitagen bzw. Sonntagen teurer, ohne Beleg.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 34,
+      "alter_tage": 35,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -512,7 +512,7 @@
       "typ": "luecke",
       "text": "Die Empfehlung, Flüge vier bis acht Wochen im Voraus zu buchen, weil die Preise dann am niedrigsten seien, wird nicht belegt.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 34,
+      "alter_tage": 35,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -523,7 +523,7 @@
       "typ": "luecke",
       "text": "Der Artikel behauptet, dass im Spätsommer die Nachfrage nach Flügen sinkt und dadurch die Preise fallen, ohne dafür eine Quelle anzugeben.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 34,
+      "alter_tage": 35,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -534,7 +534,7 @@
       "typ": "luecke",
       "text": "Behauptet wird, dass Kombi‑Deals für Flug + Mietwagen typischerweise 5–15 % Einsparungen bringen, ohne Nachweis.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 34,
+      "alter_tage": 35,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -545,7 +545,7 @@
       "typ": "luecke",
       "text": "Die im Marktradar angegebenen Durchschnittspreise für Strom (37,3 ct/kWh) und Gas (12,23 ct/kWh) werden ohne Quellenangabe genannt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 34,
+      "alter_tage": 35,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -556,7 +556,7 @@
       "typ": "luecke",
       "text": "Die Aussage, dass bei Preiserhöhungen ein gesetzliches 14‑tägiges Sonderkündigungsrecht besteht, fehlt eine rechtliche Quellenangabe.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 34,
+      "alter_tage": 35,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -567,7 +567,7 @@
       "typ": "luecke",
       "text": "Die Behauptung, dass ein Lieferantenwechsel und ein technischer Anschlusswechsel nicht dasselbe seien, wird nicht durch eine Quelle belegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 34,
+      "alter_tage": 35,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -579,7 +579,7 @@
       "typ": "luecke",
       "text": "Der Hinweis, dass ein Anbieterwechsel im Durchschnitt 3‑6 Wochen dauert, fehlt eine nachweisbare Quelle.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 32,
+      "alter_tage": 33,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -591,7 +591,7 @@
       "typ": "praezision",
       "text": "Die Empfehlung, dynamische Tarife erforderten zwingend einen Smart Meter, wird ohne Angabe von Voraussetzungen, Kosten oder Verfügbarkeit präzisiert.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 32,
+      "alter_tage": 33,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -603,7 +603,7 @@
       "typ": "luecke",
       "text": "Es wird eine Prognose für den Strompreis 2026 angegeben („Trends erkennen“, „Netzentgelte steigen“), ohne dass dafür aktuelle Marktdaten oder offizielle Prognosen genannt werden.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 32,
+      "alter_tage": 33,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -615,7 +615,7 @@
       "typ": "luecke",
       "text": "Die Aussage, dass Ökostrom‑Tarife häufig günstiger als die Grundversorgung seien, wird nicht durch eine Quelle belegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 32,
+      "alter_tage": 33,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -626,7 +626,7 @@
       "typ": "praezision",
       "text": "Die Aussage, dass bestimmte Gerätegruppen (TV‑Ecke, Homeoffice, alte Audio‑Technik) zuerst zu senken „lohnt“, wird ohne messbare Daten oder Vergleichskriterien gemacht.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 31,
+      "alter_tage": 32,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -637,7 +637,7 @@
       "typ": "luecke",
       "text": "Die Empfehlung, dass ein günstigerer Arbeitspreis der zweite wichtigste Hebel sei, fehlt jede Quelle oder regulatorische Einordnung.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 31,
+      "alter_tage": 32,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -648,7 +648,7 @@
       "typ": "luecke",
       "text": "Der Hinweis, dass Festpreis‑Tarife in der Regel einen Aufschlag enthalten, fehlt jede Beleggrundlage.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 31,
+      "alter_tage": 32,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -659,7 +659,7 @@
       "typ": "luecke",
       "text": "Die Behauptung, die Bundesnetzagentur fordere die getrennte Angabe von Grund‑ und Arbeitspreis, wird nicht durch die verlinkte Quelle belegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 31,
+      "alter_tage": 32,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -670,7 +670,7 @@
       "typ": "praezision",
       "text": "Die Aussage, dass variable Tarife mit Preisgarantie oder Deckel im Vergleich „selten ganz oben“ stehen, ist ein untermauertes Superlativ ohne Messgröße.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 31,
+      "alter_tage": 32,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -681,7 +681,7 @@
       "typ": "luecke",
       "text": "Die Aussage, dass variable Tarife das Marktpreisrisiko vollständig auf den Kunden übertragen, wird ohne Quellenangabe gemacht.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 31,
+      "alter_tage": 32,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -692,7 +692,7 @@
       "typ": "luecke",
       "text": "Die Behauptung, dass sich die Energiemärkte 2026 wieder stärker bewegen, wird ohne aktuelle Marktdaten belegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 31,
+      "alter_tage": 32,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -703,7 +703,7 @@
       "typ": "luecke",
       "text": "Empfehlung, den Handytarif einmal jährlich bzw. vierteljährlich zu prüfen, fehlt eine Quellenangabe.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 31,
+      "alter_tage": 32,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -714,7 +714,7 @@
       "typ": "luecke",
       "text": "Der Artikel behauptet, dass Verträge nach sechs Monaten die Preise erhöhen, ohne dafür eine Quelle anzugeben.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 31,
+      "alter_tage": 32,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -725,7 +725,7 @@
       "typ": "praezision",
       "text": "Die Regel „Datenvolumen halbieren, das du wirklich brauchst“ wird als allgemeine Faustregel präsentiert, ohne Messdaten oder Quelle.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 31,
+      "alter_tage": 32,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -736,7 +736,7 @@
       "typ": "luecke",
       "text": "Die Faustregel, dass zusätzliche Gebühren mindestens 5 % der Grundgebühr betragen müssen, wird nicht belegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 31,
+      "alter_tage": 32,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -747,7 +747,7 @@
       "typ": "luecke",
       "text": "Für die herkömmliche Girocard werden häufig Gebühren von etwa 0,99 Euro monatlich erhoben – Angabe fehlt in den bereitgestellten Quellen.",
       "beleg": "https://www.verbraucherzentrale.de/aktuelle-meldungen",
-      "alter_tage": 30,
+      "alter_tage": 31,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -758,7 +758,7 @@
       "typ": "luecke",
       "text": "Ein schneller Kontowechsel sei jederzeit kostenlos und sichere dauerhaft die besten Zinsen – diese Aussage fehlt in den bereitgestellten Quellen.",
       "beleg": "https://www.tagesschau.de/wirtschaft/unternehmen/faq-nvidia-spionage-100.html",
-      "alter_tage": 30,
+      "alter_tage": 31,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -769,7 +769,7 @@
       "typ": "luecke",
       "text": "Die Maestro‑Funktion soll seit Juli 2023 schrittweise eingestellt werden – keine Quelle dafür vorhanden.",
       "beleg": "https://www.verbraucherzentrale.de/aktuelle-meldungen",
-      "alter_tage": 30,
+      "alter_tage": 31,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -780,7 +780,7 @@
       "typ": "luecke",
       "text": "Befristete Sonderzinsen bei Tagesgeldkonten und deren starke Absenkung nach der Aktionsphase werden behauptet, ohne dass die angegebenen Quellen dies belegen.",
       "beleg": "https://www.tagesschau.de/wirtschaft/unternehmen/faq-nvidia-spionage-100.html",
-      "alter_tage": 30,
+      "alter_tage": 31,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -791,7 +791,7 @@
       "typ": "luecke",
       "text": "Viele Banken stellen ihre Standardkarten auf kostenlose Debit‑Visas oder Mastercards um – ohne aktuelle Quelle belegt.",
       "beleg": "https://www.verbraucherzentrale.de/aktuelle-meldungen",
-      "alter_tage": 30,
+      "alter_tage": 31,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -802,7 +802,7 @@
       "typ": "luecke",
       "text": "Die im 'Zins-Marktradar Q4 2026' genannten Benchmark-Daten für Tagesgeld (3,10–3,45 %) und Dispozinsen (11,5–13,8 %) werden der Bundesbank und BaFin zugeschrieben, sind jedoch in den Recherche-Fundstellen nicht belegt.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 30,
+      "alter_tage": 31,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -813,7 +813,7 @@
       "typ": "praezision",
       "text": "Der Ratgeber thematisiert Fixkosten-Senkungen allgemein, lässt aber die laut Destatis signifikante Preissteigerung bei Energie (+12,2 %) unerwähnt, die den Spielraum für die angestrebte 50-Prozent-Quote prägt.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 30,
+      "alter_tage": 31,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -824,7 +824,7 @@
       "typ": "luecke",
       "text": "Die 50–30–20-Budgetformel wird als Destatis-Standardmodell ausgewiesen; die angegebene Quelle des Statistischen Bundesamtes enthält jedoch nur Daten zum Verbraucherpreisindex, keine Budget-Verteilungsschlüssel.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 30,
+      "alter_tage": 31,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -835,7 +835,7 @@
       "typ": "luecke",
       "text": "Ein Mietwagen ist oft ein teurer Posten. Er kostet meistens fast so viel wie der Flug oder das Hotel.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 29,
+      "alter_tage": 30,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -846,7 +846,7 @@
       "typ": "luecke",
       "text": "Geld sollte innerhalb von 48 Stunden zurück sein.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 29,
+      "alter_tage": 30,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -857,7 +857,7 @@
       "typ": "luecke",
       "text": "Die Preise werden dort fair und offen gezeigt.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 29,
+      "alter_tage": 30,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -868,7 +868,7 @@
       "typ": "luecke",
       "text": "Eine typische Auslandseinsatzgebühr liegt bei 1 % des Umsatzes.",
       "beleg": "",
-      "alter_tage": 29,
+      "alter_tage": 30,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -879,7 +879,7 @@
       "typ": "luecke",
       "text": "Du investierst 15 Minuten in den CHECK24‑Filter und sparst im Schnitt 5 Minuten pro Anbieter.",
       "beleg": "",
-      "alter_tage": 29,
+      "alter_tage": 30,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -890,7 +890,7 @@
       "typ": "luecke",
       "text": "Keine versteckten Kosten, wenn die Karte „keine Jahres‑ und keine Auslandseinsatzgebühr“ nennt.",
       "beleg": "",
-      "alter_tage": 29,
+      "alter_tage": 30,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -901,7 +901,7 @@
       "typ": "luecke",
       "text": "Lichtsteuerung: Bedarfssteuerung – 2 bis 5 % des Stromverbrauchs.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 28,
+      "alter_tage": 29,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -912,7 +912,7 @@
       "typ": "luecke",
       "text": "Angabe, dass ein Wechsel von Energieeffizienzklasse F zu C über 2.000 € Jahresersparnis bringt, ist unbelegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 28,
+      "alter_tage": 29,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -923,7 +923,7 @@
       "typ": "luecke",
       "text": "Thermostat um 1 °C senken | 4 % – 6 % der Heizkosten",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 28,
+      "alter_tage": 29,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -934,7 +934,7 @@
       "typ": "luecke",
       "text": "für dich entstehen keine Mehrkosten",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 28,
+      "alter_tage": 29,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -945,7 +945,7 @@
       "typ": "luecke",
       "text": "Ein kurzer Check spart dir oft mehrere hundert Euro im Jahr.",
       "beleg": "",
-      "alter_tage": 28,
+      "alter_tage": 29,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -956,7 +956,7 @@
       "typ": "luecke",
       "text": "Faustregel: ... mehr als 5 % deines Nettoeinkommens ... Meist sinken diese Kosten um über 80 %",
       "beleg": "",
-      "alter_tage": 28,
+      "alter_tage": 29,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -967,7 +967,7 @@
       "typ": "luecke",
       "text": "Ein Wechsel ist für dich in der Regel komplett kostenlos als Beispielwert.",
       "beleg": "",
-      "alter_tage": 28,
+      "alter_tage": 29,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -978,7 +978,7 @@
       "typ": "luecke",
       "text": "Bei einem normalen Einkommen sollten die Gebühren fast Null sein.",
       "beleg": "",
-      "alter_tage": 28,
+      "alter_tage": 29,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -989,7 +989,7 @@
       "typ": "praezision",
       "text": "Bei der Bewertung flexibler Kosten sollte die moderate Preisentwicklung bei Nahrungsmitteln (+0,4 %) den stark steigenden Energiekosten gegenübergestellt werden, um Sparpotenziale zu priorisieren.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 26,
+      "alter_tage": 27,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1000,7 +1000,7 @@
       "typ": "praezision",
       "text": "Die allgemeine Budget-Transparenz ist ohne Einbezug der Inflationsrate von 2,8 % unvollständig, da Preissteigerungen die Planungssicherheit der 'festen Kosten' kontinuierlich untergraben.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 26,
+      "alter_tage": 27,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1011,7 +1011,7 @@
       "typ": "luecke",
       "text": "Auszahlungsgebühr – selten, aber bei manchen Anbietern möglich.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 26,
+      "alter_tage": 27,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1022,7 +1022,7 @@
       "typ": "luecke",
       "text": "Durch die gesetzliche Einlagensicherung ist dein Geld bis zu einem hohen Betrag geschützt.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 26,
+      "alter_tage": 27,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1033,7 +1033,7 @@
       "typ": "luecke",
       "text": "Mindesteinlage – manchmal 1 000 €, häufig aber keine Mindestgrenze.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 26,
+      "alter_tage": 27,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1044,7 +1044,7 @@
       "typ": "luecke",
       "text": "Neukunden‑Zins – Oft 6‑12 Monate, danach Rückkehr zum Basissatz.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 26,
+      "alter_tage": 27,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1055,7 +1055,7 @@
       "typ": "luecke",
       "text": "Kündigungsfrist – in der Regel sofort, bei Sonderkonditionen kann es Einschränkungen geben.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 26,
+      "alter_tage": 27,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1066,7 +1066,7 @@
       "typ": "praezision",
       "text": "Die Empfehlung zum Preisvergleich lässt den aktuellen Marktdruck (sinkende Umsätze bei O2) außer Acht, der für die Verhandlung von Rückholangeboten bei Kündigung entscheidend sein kann.",
       "beleg": "https://www.heise.de/news/O2-mit-maessigen-Geschaeftszahlen-11525319.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "alter_tage": 25,
+      "alter_tage": 26,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1077,7 +1077,7 @@
       "typ": "luecke",
       "text": "Der Artikel nennt keine regulatorischen Vorgaben oder Zertifizierungen (z. B. CE‑Kennzeichnung, Sicherheitsanforderungen) für Smart‑Home‑Geräte, obwohl solche Vorgaben von der Bundesnetzagentur beschrieben werden.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 25,
+      "alter_tage": 26,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1088,7 +1088,7 @@
       "typ": "praezision",
       "text": "Die Bezeichnung als 'beste Tarife' ist ein Superlativ ohne messbare Daten oder eigene Vergleichsmetrik.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 25,
+      "alter_tage": 26,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1099,7 +1099,7 @@
       "typ": "luecke",
       "text": "Der behauptete Budgetanteil von 30 % für Energie ist ein spezifischer Marktwert, der in der angegebenen Quelle nicht vorkommt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 25,
+      "alter_tage": 26,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1110,7 +1110,7 @@
       "typ": "luecke",
       "text": "20 % des Einkommens für Sparen/Vorsorge",
       "beleg": "",
-      "alter_tage": 25,
+      "alter_tage": 26,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1121,7 +1121,7 @@
       "typ": "luecke",
       "text": "Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf",
       "beleg": "",
-      "alter_tage": 25,
+      "alter_tage": 26,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1132,7 +1132,7 @@
       "typ": "luecke",
       "text": "50 % des Einkommens in lebensnotwendige Ausgaben",
       "beleg": "",
-      "alter_tage": 25,
+      "alter_tage": 26,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1143,7 +1143,7 @@
       "typ": "luecke",
       "text": "Vertragschecks senken die Fixlast",
       "beleg": "",
-      "alter_tage": 25,
+      "alter_tage": 26,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1154,7 +1154,7 @@
       "typ": "luecke",
       "text": "30 % des Einkommens für Wünsche",
       "beleg": "",
-      "alter_tage": 25,
+      "alter_tage": 26,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1165,7 +1165,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die Aussage, welche Kosten von einer Preisgarantie tatsächlich abgedeckt werden.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 25,
+      "alter_tage": 26,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1176,7 +1176,7 @@
       "typ": "luecke",
       "text": "Unbelegte Behauptung zur Ersatzversorgung bei Anbieterinsolvenz.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 25,
+      "alter_tage": 26,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1187,7 +1187,7 @@
       "typ": "praezision",
       "text": "Die Faustregel lautet: Jede Zusatzoption sollte höchstens ein Drittel der Miete kosten.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 24,
+      "alter_tage": 25,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1198,7 +1198,7 @@
       "typ": "praezision",
       "text": "Ein Navi kostet oft zehn Euro oder mehr pro Tag.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 24,
+      "alter_tage": 25,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1209,7 +1209,7 @@
       "typ": "praezision",
       "text": "Ein Schutz ohne Eigenanteil ist meist teurer pro Tag.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 24,
+      "alter_tage": 25,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1220,7 +1220,7 @@
       "typ": "luecke",
       "text": "Frühbucherrabatte gelten meist nur bis zu einer bestimmten Anzahl Tage vor Mietbeginn.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 24,
+      "alter_tage": 25,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1231,7 +1231,7 @@
       "typ": "luecke",
       "text": "Tabelle mit konkreten kWh‑Werten und Euro‑Ersparnissen für neue vs. alte Geräte.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 24,
+      "alter_tage": 25,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1242,7 +1242,7 @@
       "typ": "luecke",
       "text": "Bei 5 % Rendite im Jahr entstehen rund 30.000 € – keine Quelle für die angenommene Rendite angegeben.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 24,
+      "alter_tage": 25,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1253,7 +1253,7 @@
       "typ": "luecke",
       "text": "Angabe, dass die Einrichtung eines Sparplans meist weniger als 15 Minuten dauert, fehlt belegt.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 24,
+      "alter_tage": 25,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1264,7 +1264,7 @@
       "typ": "luecke",
       "text": "Behauptung, dass einige Broker bereits ab 1 € monatlich starten, ohne Quelle.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 24,
+      "alter_tage": 25,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1276,7 +1276,7 @@
       "typ": "luecke",
       "text": "Muffiger Geruch deutet oft auf tiefliegenden Schimmel oder Feuchtigkeit hin.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 24,
+      "alter_tage": 25,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1288,7 +1288,7 @@
       "typ": "luecke",
       "text": "Neue Möbel verlieren oft sofort nach dem Kauf massiv an Wert.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 24,
+      "alter_tage": 25,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1300,7 +1300,7 @@
       "typ": "luecke",
       "text": "Die Eigenleistung lohnt sich finanziell, wenn die Ersparnis den Zeitaufwand rechtfertigt.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 24,
+      "alter_tage": 25,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1311,7 +1311,7 @@
       "typ": "praezision",
       "text": "Ein Konto für Tagesgeld ist die beste Wahl für dich.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 23,
+      "alter_tage": 24,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1322,7 +1322,7 @@
       "typ": "luecke",
       "text": "Die 50–30–20-Regel hilft dir bei der Ordnung deines Geldes.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 23,
+      "alter_tage": 24,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1333,7 +1333,7 @@
       "typ": "luecke",
       "text": "Als sicherer Rahmen gilt seit langer Zeit eine einfache Faustregel. Spare etwa drei bis sechs Netto-Monatslöhne an.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 23,
+      "alter_tage": 24,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1344,7 +1344,7 @@
       "typ": "praezision",
       "text": "Dein Sparbetrag steigt dadurch leicht um fünf bis zehn Prozent an.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 23,
+      "alter_tage": 24,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1355,7 +1355,7 @@
       "typ": "luecke",
       "text": "Viele Experten raten zu 10 % des Nettolohns.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 23,
+      "alter_tage": 24,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1366,7 +1366,7 @@
       "typ": "luecke",
       "text": "Eine separate Meldung beim Netzbetreiber ist im Standardfall nicht mehr nötig.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 23,
+      "alter_tage": 24,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1377,7 +1377,7 @@
       "typ": "luecke",
       "text": "Die pauschale Behauptung zu Preisunterschieden zwischen Standardtarifen und Angeboten ist ein Marktdatum ohne Beleg oder eigene Messung (Regel 9a/9e).",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1388,7 +1388,7 @@
       "typ": "praezision",
       "text": "Die Aussage zum steigenden Strompreis ist unpräzise; die Quelle belegt einen konkreten Anstieg der Energiepreise um +12,7 %.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1399,7 +1399,7 @@
       "typ": "praezision",
       "text": "Das Versprechen, 'alle Gebühren' auf Portalen zu sehen, ist ohne Messgröße unpräzise, da Portale systembedingt nur eine Marktauswahl zeigen.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1410,7 +1410,7 @@
       "typ": "luecke",
       "text": "Bei der Erwähnung von Stornierungen durch Airlines fehlt der Hinweis auf den rechtlichen Rahmen (z. B. EU-Fluggastrechte).",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1421,7 +1421,7 @@
       "typ": "luecke",
       "text": "Die statistische Aussage zur Preisgünstigkeit von Dienstag und Mittwoch ist eine Marktprognose ohne Beleg in der genannten Quelle.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1432,7 +1432,7 @@
       "typ": "luecke",
       "text": "Der Artikel nutzt einen Pauschalpreis von 30 Cent/kWh als Marktfakt ohne Quellenbeleg. Referenzwerte für den Energiemarkt unterliegen der Aufsicht der Bundesnetzagentur.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1443,7 +1443,7 @@
       "typ": "luecke",
       "text": "Der relevante Regulierungsrahmen für den Energiemarkt und die damit verbundenen Unternehmenspflichten gegenüber Verbrauchern werden nicht erwähnt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1454,7 +1454,7 @@
       "typ": "praezision",
       "text": "Die Empfehlung eines einzelnen Portals zur Prüfung von Förderungen oder Tarifen suggeriert eine Marktvollständigkeit, die ohne Nennung von Auswahlkriterien unpräzise ist.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1465,7 +1465,7 @@
       "typ": "praezision",
       "text": "Die Bezeichnung als 'Markt-Benchmarks' suggeriert eine Marktabdeckung ohne Nennung von Messgrößen, Datenbasis oder Auswahlkriterien.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1476,7 +1476,7 @@
       "typ": "praezision",
       "text": "Die BNetzA 'garantiert' die Weiterversorgung nicht selbst; sie überwacht die gesetzlichen Anbieterpflichten, die den technischen Prozess regeln.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1487,7 +1487,7 @@
       "typ": "luecke",
       "text": "Ein Wechsel zum modernen Provider bringt oft über 350 € in 24 Monaten; das ist eine Modellannahme.",
       "beleg": "",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1498,7 +1498,7 @@
       "typ": "praezision",
       "text": "Ein freier Standplatz steigert den Empfang um bis zu 40 %.",
       "beleg": "",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1509,7 +1509,7 @@
       "typ": "luecke",
       "text": "Im Check: Du zahlst jeden Monat rund 45 € für einen schnellen Anschluss; das ist ein Modellwert.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1520,7 +1520,7 @@
       "typ": "luecke",
       "text": "Ein Jahresabo ohne Abbuchung im letzten Monat ist im Haushalt trotzdem eine laufende Verpflichtung",
       "beleg": "",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1531,7 +1531,7 @@
       "typ": "luecke",
       "text": "Bei einer Lastschrift kannst du die Abbuchung über deine Bank zurückgeben lassen",
       "beleg": "",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1542,7 +1542,7 @@
       "typ": "praezision",
       "text": "Ein Dienst, der gegen Gebühr kündigt, ändert nichts an den Fristen",
       "beleg": "",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1553,7 +1553,7 @@
       "typ": "luecke",
       "text": "Die häufigste Panne ist die Kündigung zum falschen Zeitpunkt",
       "beleg": "",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1564,7 +1564,7 @@
       "typ": "praezision",
       "text": "Die Behauptung einer garantierten Versorgung ist rechtlich zu weitgehend; die Bundesnetzagentur führt lediglich Unternehmenspflichten und die Grundversorgung als Aufsichtsthemen auf.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1575,7 +1575,7 @@
       "typ": "luecke",
       "text": "Der Artikel ignoriert die regulatorisch und technisch relevante Kupfer-Glas-Migration, welche die langfristige Verfügbarkeit und den Wechselzwang von DSL-Anschlüssen maßgeblich beeinflusst.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1586,7 +1586,7 @@
       "typ": "luecke",
       "text": "Der Artikel versäumt es, den gesetzlichen Regulierungsrahmen (z. B. Entschädigung bei Wechselproblemen) zu nennen, obwohl die Fachseite der Aufsichtsbehörde als Beleg angeführt wird.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1597,7 +1597,7 @@
       "typ": "veraltet",
       "text": "Die Einstufung von Glasfaser als teure 'Premium-Variante' ist überholt, da neue Schnäppchentarife den Markt preislich verändern.",
       "beleg": "https://www.heise.de/ratgeber/Router-Vertragslaufzeit-Tempo-So-finden-Sie-den-richtigen-Glasfasertarif-11526708.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1608,7 +1608,7 @@
       "typ": "luecke",
       "text": "Preisangabe 9,99 € monatlich ohne Quelle",
       "beleg": "https://www.heise.de/news/Glasfaserausbau-Kupfer-steht-halt-im-Weg-11531556.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1619,7 +1619,7 @@
       "typ": "praezision",
       "text": "Aussage über Downloadwert vs Gesprächsqualität ohne Beleg",
       "beleg": "https://www.heise.de/ratgeber/Router-Vertragslaufzeit-Tempo-So-finden-Sie-den-richtigen-Glasfasertarif-11526708.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1630,7 +1630,7 @@
       "typ": "praezision",
       "text": "Unterschiedliche Aufgaben von 2‑Jahres‑ vs monatlich kündbarem Vertrag ohne Beleg",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1641,7 +1641,7 @@
       "typ": "luecke",
       "text": "Der Referenzwert für den Strompreis (0,35 €/kWh) wird als Rechenbasis genutzt, findet sich aber nicht in der Fachquelle der Bundesnetzagentur.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1652,7 +1652,7 @@
       "typ": "luecke",
       "text": "Die Angabe zum gesetzlichen Grenzwert für den Standby-Verbrauch (0,5 Watt) wird als Fakt dargestellt, ist aber in der Quelle zur Produktsicherheit nicht belegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 21,
+      "alter_tage": 22,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1663,7 +1663,7 @@
       "typ": "luecke",
       "text": "Bei der Erläuterung von Vermittlungsportalen fehlt die Einordnung als 'Kreditdienstleistungsinstitute', die die Bundesbank als spezifischen Aspekt der Finanzaufsicht führt.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 20,
+      "alter_tage": 21,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1674,7 +1674,7 @@
       "typ": "luecke",
       "text": "Die verlinkte Seite der Bundesnetzagentur ist eine reine Navigations-Übersicht und enthält keine der im Text versprochenen Beschreibungen zu Tarifbestandteilen oder Preisregelungen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 20,
+      "alter_tage": 21,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1685,7 +1685,7 @@
       "typ": "praezision",
       "text": "Die Verknüpfung der HT/NT-Definition mit der Bundesnetzagentur ist unpräzise, da die verlinkte Seite lediglich eine Themenübersicht ohne fachliche Definitionen darstellt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 20,
+      "alter_tage": 21,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1696,7 +1696,7 @@
       "typ": "luecke",
       "text": "Die Prognose zu Preisunterschieden zwischen variablen und Festpreisen ist ein Marktdatum, das ohne Bezug auf offizielle Monitoring-Daten der Aufsichtsbehörde bleibt.",
       "beleg": "",
-      "alter_tage": 20,
+      "alter_tage": 21,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1707,7 +1707,7 @@
       "typ": "luecke",
       "text": "Bei der Empfehlung zum Prüfen von Kündigungsfristen und Verträgen fehlt der Hinweis auf die gesetzlichen Schlichtungs- und Beschwerdestellen der Bundesnetzagentur.",
       "beleg": "",
-      "alter_tage": 20,
+      "alter_tage": 21,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1718,7 +1718,7 @@
       "typ": "luecke",
       "text": "Der Artikel führt Marktdaten und Preis-Szenarien für 2026 an, ohne die Bundesnetzagentur als zuständige Aufsichtsbehörde für die Marktbeobachtung zu nennen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 20,
+      "alter_tage": 21,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1729,7 +1729,7 @@
       "typ": "luecke",
       "text": "Die aktuelle Inflationsrate von +2,8 % wird nicht genannt, obwohl sie für die empfohlene regelmäßige Prüfung der Pufferhöhe die zentrale Rechengröße darstellt.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 18,
+      "alter_tage": 19,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1740,7 +1740,7 @@
       "typ": "praezision",
       "text": "Der Modellwert für Lebensmittel (320 €) wird nicht mit der aktuellen Preissteigerung von +0,4 % abgeglichen, um die Validität der Kalkulationsbasis zu stützen.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 18,
+      "alter_tage": 19,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1751,7 +1751,7 @@
       "typ": "praezision",
       "text": "Die Modellrechnung für Fixkosten berücksichtigt nicht die spezifische Teuerung bei Energie (+12,7 %), was bei der Kalkulation von Strom und Gas zu einer Unterdeckung führen kann.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 18,
+      "alter_tage": 19,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1762,7 +1762,7 @@
       "typ": "praezision",
       "text": "Die Kündigungsfrist in der Grundversorgung ist gesetzlich exakt auf zwei Wochen festgelegt, was für den Leser eine wichtigere Information ist als die vage Bezeichnung 'kurze Fristen'.",
       "beleg": "",
-      "alter_tage": 18,
+      "alter_tage": 19,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1773,7 +1773,7 @@
       "typ": "luecke",
       "text": "Es fehlt der Hinweis auf die gesetzliche Befristung der Ersatzversorgung auf maximal drei Monate, nach denen sie automatisch endet.",
       "beleg": "",
-      "alter_tage": 18,
+      "alter_tage": 19,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1784,7 +1784,7 @@
       "typ": "luecke",
       "text": "Keine Fundstelle für die Faustregel, dass die jährliche Einsparung mindestens 10 % der Investitionssumme betragen muss.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 18,
+      "alter_tage": 19,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1795,7 +1795,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die Angabe, dass pro 1 000 kWh Jahresverbrauch etwa 1 kW installierte PV‑Leistung empfohlen wird.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 18,
+      "alter_tage": 19,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1806,7 +1806,7 @@
       "typ": "praezision",
       "text": "Die Aussage, dass nach der Amortisation „kostenloser Strom“ entsteht, lässt die weiterhin anfallenden Betriebs‑ und Wartungskosten sowie die Degradation der Module außer Acht.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 18,
+      "alter_tage": 19,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1817,7 +1817,7 @@
       "typ": "luecke",
       "text": "Fehlende Quelle für den durchschnittlichen Netzpreis von 0,30 €/kWh, der als Basis für die Einsparungsrechnung dient.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 18,
+      "alter_tage": 19,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1828,7 +1828,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für Umrechnungsfaktor von Kubikmetern in Kilowattstunden angegeben.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 17,
+      "alter_tage": 18,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1839,7 +1839,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für Aufbewahrungsfrist von drei Jahren angegeben.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 17,
+      "alter_tage": 18,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1850,7 +1850,7 @@
       "typ": "luecke",
       "text": "Amortisationsdauer von etwa zehn Jahren entspricht einer gängigen Erwartungshaltung für kleine Solaranlagen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 16,
+      "alter_tage": 17,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1861,7 +1861,7 @@
       "typ": "luecke",
       "text": "Die Meldung ist in der Regel unverbindlich und kostet kaum etwas.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 16,
+      "alter_tage": 17,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1872,7 +1872,7 @@
       "typ": "luecke",
       "text": "Für Balkonkraftwerke gibt es derzeit keine speziellen Förderprogramme.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 16,
+      "alter_tage": 17,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1883,7 +1883,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die Behauptung, dass nach 24 Monaten mit ein‑monatiger Frist gekündigt werden kann.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 16,
+      "alter_tage": 17,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1894,7 +1894,7 @@
       "typ": "luecke",
       "text": "Unbelegte Angabe, dass eine Unterbrechung gesetzlich auf einen Arbeitstag begrenzt ist.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 16,
+      "alter_tage": 17,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1905,7 +1905,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die Aussage, dass die Versorgungssicherheit beim Anbieterwechsel gesetzlich garantiert ist.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 16,
+      "alter_tage": 17,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1916,7 +1916,7 @@
       "typ": "praezision",
       "text": "Pauschale 15 %‑Ersparnis‑Regel ohne Quellenangabe oder Modellkennzeichnung.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 16,
+      "alter_tage": 17,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1927,7 +1927,7 @@
       "typ": "luecke",
       "text": "Fehlende Belegangabe, dass der neue Anbieter die Kündigung beim alten übernimmt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 16,
+      "alter_tage": 17,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1938,7 +1938,7 @@
       "typ": "luecke",
       "text": "Aussage, dass alle genannten DNS‑Dienste dauerhaft kostenlos sind, fehlt eine Quelle.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 16,
+      "alter_tage": 17,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1949,7 +1949,7 @@
       "typ": "luecke",
       "text": "Versprechen, dass der Geschwindigkeits‑Effekt bei jedem neuen Tab sofort spürbar ist, ohne Evidenz.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 16,
+      "alter_tage": 17,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1960,7 +1960,7 @@
       "typ": "luecke",
       "text": "Behauptung, dass ein schnellerer DNS-Server die Wartezeit beim Seitenaufruf spürbar verkürzt, ohne Quellenangabe.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 16,
+      "alter_tage": 17,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1971,7 +1971,7 @@
       "typ": "luecke",
       "text": "Der Freibetrag beträgt 1.000 € für Alleinstehende, 2.000 € für Verheiratete.",
       "beleg": "",
-      "alter_tage": 14,
+      "alter_tage": 15,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1982,7 +1982,7 @@
       "typ": "praezision",
       "text": "Der CHECK24‑Vergleichsrechner hilft, aktuelle Angebote schnell zu überblicken.",
       "beleg": "",
-      "alter_tage": 14,
+      "alter_tage": 15,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -1993,7 +1993,7 @@
       "typ": "luecke",
       "text": "Zinsen aus beiden Produkten unterliegen der Abgeltungssteuer.",
       "beleg": "",
-      "alter_tage": 14,
+      "alter_tage": 15,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2004,7 +2004,7 @@
       "typ": "luecke",
       "text": "In der Regel gibt es keine vorzeitige Kündigung ohne Kosten.",
       "beleg": "",
-      "alter_tage": 14,
+      "alter_tage": 15,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2015,7 +2015,7 @@
       "typ": "luecke",
       "text": "In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und Kunde gesetzlich geschützt; das ist ein Modellwert.",
       "beleg": "",
-      "alter_tage": 14,
+      "alter_tage": 15,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2026,7 +2026,7 @@
       "typ": "luecke",
       "text": "Die Zinsen für überzogene Konten sind in Deutschland traditionell sehr hoch.",
       "beleg": "",
-      "alter_tage": 14,
+      "alter_tage": 15,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2037,7 +2037,7 @@
       "typ": "luecke",
       "text": "Die ideale Höhe liegt oft zwischen drei und sechs Monatsausgaben (Modellannahme für Privathaushalte).",
       "beleg": "",
-      "alter_tage": 14,
+      "alter_tage": 15,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2048,7 +2048,7 @@
       "typ": "luecke",
       "text": "Die Zinsen für Dispokredit liegen oft im zweistelligen Bereich.",
       "beleg": "",
-      "alter_tage": 14,
+      "alter_tage": 15,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2059,7 +2059,7 @@
       "typ": "luecke",
       "text": "Ein niedriger Startpreis mit teurem Gerät und hoher Folgegebühr ist über 24 Monate nicht günstiger als ein höherer Preis ohne Zusatzkosten; das ist ein Modellwert.",
       "beleg": "",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2070,7 +2070,7 @@
       "typ": "praezision",
       "text": "Ein Wechsel ist heute meist in wenigen Wochen erledigt.",
       "beleg": "",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2081,7 +2081,7 @@
       "typ": "luecke",
       "text": "Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kannst du mit einem Monat Vorlauf aussteigen.",
       "beleg": "",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2092,7 +2092,7 @@
       "typ": "luecke",
       "text": "Der als Rechenbasis genutzte Zinssatz von 3,5 % für Tagesgeld ist nicht durch aktuelle Marktdaten oder Zinsstatistiken in den Fundstellen belegt.",
       "beleg": "",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2103,7 +2103,7 @@
       "typ": "praezision",
       "text": "Die Einstufung als 'beste Wahl' ist ein Superlativ ohne hinterlegte Vergleichsmetrik oder Marktanalyse in den Recherche-Fundstellen.",
       "beleg": "",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2114,7 +2114,7 @@
       "typ": "luecke",
       "text": "Die beispielhafte Inflationsrate von 2 % wird in den Fundstellen nicht durch aktuelle Daten der Bundesbank validiert.",
       "beleg": "",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2125,7 +2125,7 @@
       "typ": "luecke",
       "text": "Die gesetzliche Einlagensicherungsgrenze von 100.000 € wird in der Recherchequelle (Bundesbank-Presseportal) nicht durch konkrete Daten oder Verweise auf das Einlagensicherungsgesetz gestützt.",
       "beleg": "",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2136,7 +2136,7 @@
       "typ": "luecke",
       "text": "Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich.",
       "beleg": "",
-      "alter_tage": 11,
+      "alter_tage": 12,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2147,7 +2147,7 @@
       "typ": "luecke",
       "text": "Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate.",
       "beleg": "",
-      "alter_tage": 11,
+      "alter_tage": 12,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2158,7 +2158,7 @@
       "typ": "luecke",
       "text": "In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze gesetzlich geschützt.",
       "beleg": "",
-      "alter_tage": 11,
+      "alter_tage": 12,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2169,7 +2169,7 @@
       "typ": "luecke",
       "text": "Die Modellrechnung nutzt Referenzwerte für jährliche Ersparnisse (z. B. 120 € bei Strom), ohne eine Primärquelle oder einen Absender (wie BDEW oder VZ) für diese Marktdaten zu nennen.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 11,
+      "alter_tage": 12,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2180,7 +2180,7 @@
       "typ": "luecke",
       "text": "Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (z. B. Fahrgastrechte oder Pauschalreiserecht), den die Verbraucherzentrale als zentrales Wissen für diesen Bereich ausweist.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 11,
+      "alter_tage": 12,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2191,7 +2191,7 @@
       "typ": "praezision",
       "text": "Die Aussage zu günstigeren Flugpreisen an Dienstagen ist ein unbelegter Markttrend; die Quelle führt 'Preise & Tarife' allgemein auf, ohne diesen spezifischen Wochentags-Vorteil zu stützen.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 11,
+      "alter_tage": 12,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2202,7 +2202,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für den behaupteten Preis von 1 Cent pro kWh bei 18.000 kWh Jahresverbrauch, obwohl im Text 180 € Jahresersparnis gerechnet werden.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2213,7 +2213,7 @@
       "typ": "luecke",
       "text": "In Deutschland fallen für den Wechsel des Gasanbieters normalerweise keine Gebühren an.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2224,7 +2224,7 @@
       "typ": "luecke",
       "text": "Eine Preisgarantie schützt oft nur vor Schwankungen beim Energiepreis, nicht vor Steuern oder staatlichen Umlagen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2235,7 +2235,7 @@
       "typ": "praezision",
       "text": "Eine Preisgarantie ist besonders dann sinnvoll, wenn sie mindestens die gesamte kommende Heizperiode abdeckt und die Laufzeit mit der Garantiedauer identisch ist.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2246,7 +2246,7 @@
       "typ": "luecke",
       "text": "Die Grundversorgung ist gesetzlich verpflichtet, jeden zu beliefern, ist aber fast immer der teuerste Tarif am Markt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2257,7 +2257,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die Aussage, dass die Zinsen 2026 nicht mehr auf dem Nullpunkt seien, angegeben.",
       "beleg": "",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2268,7 +2268,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die angenommene Tagesgeldzinsen von 3,5 % pro Jahr angegeben.",
       "beleg": "",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2279,7 +2279,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026) angegeben.",
       "beleg": "",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2290,7 +2290,7 @@
       "typ": "luecke",
       "text": "Behauptung, dass Grundversorgung häufig teurer ist, wird nicht durch die angegebenen Quellen gestützt.",
       "beleg": "",
-      "alter_tage": 8,
+      "alter_tage": 9,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2301,7 +2301,7 @@
       "typ": "luecke",
       "text": "Preisangabe für einen 200 Mbit/s Glasfaser‑Tarif fehlt völlig belegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2312,7 +2312,7 @@
       "typ": "luecke",
       "text": "Behauptung einer einheitlichen dreimonatigen Kündigungsfrist ist unbelegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2323,7 +2323,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die angegebenen typischen Geschwindigkeiten und Latenzwerte von DSL, Kabel‑Internet und Glasfaser.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2334,7 +2334,7 @@
       "typ": "praezision",
       "text": "Angabe zu den Installationskosten ist vage und nicht durch Quelle belegt, obwohl ein Heise‑Artikel konkrete Probleme beschreibt.",
       "beleg": "https://www.heise.de/news/Vorsicht-Kunde-Wenn-die-Glasfaser-nicht-im-Haus-ankommt-11548624.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2345,7 +2345,7 @@
       "typ": "luecke",
       "text": "Aussage über kommunale und bundesweite Förderprogramme fehlt jede Quellenangabe.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2356,7 +2356,7 @@
       "typ": "luecke",
       "text": "Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr. Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst … Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 900 € … Der Unterschied von 100 € entspricht einer Einsparung von rund 5 % – das ist ein typischer Effekt, den du mit rechtzeitigem Timing erzielen kannst.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2367,7 +2367,7 @@
       "typ": "praezision",
       "text": "Im Frühjahr, insbesondere von Februar bis April, liegt die Nachfrage niedrig und die Preise tendieren nach unten.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2378,7 +2378,7 @@
       "typ": "luecke",
       "text": "Preisgarantien gibt es, aber sie sind meist an Mindestabnahmemengen und längere Laufzeiten gebunden. Prüfe die Bedingungen genau.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2389,7 +2389,7 @@
       "typ": "praezision",
       "text": "Im Winter erreichen die Preise dann oft ihren Höhepunkt, weil die Lagerbestände schrumpfen und die Lieferketten stärker belastet werden.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2400,7 +2400,7 @@
       "typ": "luecke",
       "text": "In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert.",
       "beleg": "",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2411,7 +2411,7 @@
       "typ": "praezision",
       "text": "Ein Notgroschen sollte nicht unendlich groß sein. Alles, was über die sechs Monatsgehälter hinausgeht, könnte langfristig rentabler in ETFs angelegt werden.",
       "beleg": "",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2422,7 +2422,7 @@
       "typ": "luecke",
       "text": "Du musst innerhalb von 24 bis 48 Stunden über den Betrag verfügen können; das ist ein Modellwert.",
       "beleg": "",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2433,7 +2433,7 @@
       "typ": "luecke",
       "text": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
       "beleg": "",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2444,7 +2444,7 @@
       "typ": "luecke",
       "text": "Ein guter Tagesgeld Vergleich hilft dir, Anbieter mit fairen Konditionen zu finden. Achte dabei nicht nur auf den hohen Lockzins für Neukunden. Oft sinkt dieser nach wenigen Monaten drastisch ab.",
       "beleg": "",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2455,7 +2455,7 @@
       "typ": "praezision",
       "text": "Die Annahme einer stabilen Tarifbasis ist riskant, da Anbieter trotz langjähriger Preisgarantien die Belieferung kurzfristig einstellen können, was Sammelklagen der VZBV nach sich zieht.",
       "beleg": "",
-      "alter_tage": 6,
+      "alter_tage": 7,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2466,7 +2466,7 @@
       "typ": "praezision",
       "text": "Die Zusicherung eines 'ehrlichen Preises' auf Portalen ignoriert die rechtliche Praxis intransparenter Preisgestaltung in der Reisebranche.",
       "beleg": "",
-      "alter_tage": 6,
+      "alter_tage": 7,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2477,7 +2477,7 @@
       "typ": "praezision",
       "text": "Die Behauptung geräteabhängiger Preise (Handy vs. Tablet) ist eine Marktdaten-Aussage ohne Beleg oder eigene Messung.",
       "beleg": "",
-      "alter_tage": 6,
+      "alter_tage": 7,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2488,7 +2488,7 @@
       "typ": "praezision",
       "text": "Das Versprechen einer Marktübersicht ('viele Firmen auf einen Blick') ist ohne Nennung von Auswahlkriterien unpräzise; Portale zeigen systembedingt nur eine Auswahl.",
       "beleg": "",
-      "alter_tage": 6,
+      "alter_tage": 7,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2499,7 +2499,7 @@
       "typ": "praezision",
       "text": "Die Aussage zum Endpreis vernachlässigt, dass Preiswerbung laut Rechtsprechung keine Rabatte enthalten darf, die an kostenpflichtige Programme gebunden sind.",
       "beleg": "",
-      "alter_tage": 5,
+      "alter_tage": 6,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2510,7 +2510,7 @@
       "typ": "luecke",
       "text": "Die pauschale Ersparnis von 10 bis 20 % in kleinen Städten ist ein Marktfakt ohne Referenzwert; die Themen-Übersicht der Quelle belegt keine konkreten Prozentwerte.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 5,
+      "alter_tage": 6,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2521,7 +2521,7 @@
       "typ": "luecke",
       "text": "Die Angabe zu Preissteigerungen in den letzten drei Wochen ist ein Marktdatum ohne Beleg; die angegebene Quelle ist eine allgemeine Übersichtsseite ohne diese Daten.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 5,
+      "alter_tage": 6,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2532,7 +2532,7 @@
       "typ": "luecke",
       "text": "Die saisonale Preisprognose für eine Buchung drei Monate im Voraus ist ohne Datenbasis oder wörtliche Fundstelle in der genannten Quelle aufgeführt.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 5,
+      "alter_tage": 6,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2543,7 +2543,7 @@
       "typ": "praezision",
       "text": "Das Versprechen eines ehrlichen Endpreises ist ohne Hinweis auf intransparente Preisgestaltungen in der Reisebranche unpräzise.",
       "beleg": "",
-      "alter_tage": 5,
+      "alter_tage": 6,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2554,7 +2554,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die Angabe, dass Nachlässe von bis zu 50 % nur Einzelfälle sind.",
       "beleg": "",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2565,7 +2565,7 @@
       "typ": "luecke",
       "text": "5G ist längst keine Zukunftsmusik mehr. Im Jahr 2026 ist die Abdeckung in Deutschland sehr weit fortgeschritten.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2576,7 +2576,7 @@
       "typ": "luecke",
       "text": "Regelmäßiges Prüfen der Mobilfunkkosten senkt die monatlichen Fixkosten dauerhaft.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2587,7 +2587,7 @@
       "typ": "luecke",
       "text": "Seit Ende 2021 darf die Mitnahme der Rufnummer zu einem anderen Anbieter für dich nichts mehr kosten.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2598,7 +2598,7 @@
       "typ": "luecke",
       "text": "Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve zu ermitteln.",
       "beleg": "",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2609,7 +2609,7 @@
       "typ": "luecke",
       "text": "Die pauschale Empfehlung von drei Monaten (Annahme) dient nur als grobe Orientierung.",
       "beleg": "",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2620,7 +2620,7 @@
       "typ": "luecke",
       "text": "Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft durch Inflation.",
       "beleg": "",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2631,7 +2631,7 @@
       "typ": "praezision",
       "text": "Die Verbrauchs-Schwelle von 3.000 kWh als Tarifregel ist ohne aktuelle Marktdaten nicht belegt; die Wahl hängt vom individuellen Preisrisiko ab.",
       "beleg": "",
-      "alter_tage": 3,
+      "alter_tage": 4,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2642,7 +2642,7 @@
       "typ": "luecke",
       "text": "Der Hinweis auf AGB-Prüfung reicht nicht aus; Verbraucher sollten das Risiko unzulässiger Preiserhöhungen (siehe Urteil gegen ExtraEnergie) kennen.",
       "beleg": "",
-      "alter_tage": 3,
+      "alter_tage": 4,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2653,7 +2653,7 @@
       "typ": "praezision",
       "text": "Preisgarantien bieten keinen Schutz vor plötzlicher Einstellung der Belieferung, wie der aktuelle Fall des Anbieters grüüün (Münch Energie) zeigt.",
       "beleg": "",
-      "alter_tage": 3,
+      "alter_tage": 4,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2664,7 +2664,7 @@
       "typ": "luecke",
       "text": "Der Artikel vernachlässigt die wichtige Unterscheidung zwischen Grundversorgung und Sonderverträgen, die 49 % der Haushalte laut Gutachten nicht bekannt ist.",
       "beleg": "",
-      "alter_tage": 3,
+      "alter_tage": 4,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2675,7 +2675,7 @@
       "typ": "praezision",
       "text": "Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht.",
       "beleg": "",
-      "alter_tage": 2,
+      "alter_tage": 3,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2686,7 +2686,7 @@
       "typ": "luecke",
       "text": "Der Referenzwert von 6 % Heizkostenersparnis wird der Verbraucherzentrale zugeschrieben, findet sich jedoch in keiner der bereitgestellten Fachquellen der VZBV.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 2,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2697,7 +2697,7 @@
       "typ": "luecke",
       "text": "Wechselboni von 50 € bis 100 € werden genannt, jedoch fehlt jede belegbare Angabe zu deren Höhe oder Häufigkeit.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 42,
+      "alter_tage": 43,
       "fassung_status": "ohne-fassung",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2708,7 +2708,7 @@
       "typ": "luecke",
       "text": "Der Artikel erwähnt keinen regulatorischen Rahmen (z. B. Informations‑ und Preisbindungspflichten der Bundesnetzagentur) obwohl die Fundstelle darauf hinweist, dass solche Vorgaben existieren.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 42,
+      "alter_tage": 43,
       "fassung_status": "ohne-fassung",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2719,7 +2719,7 @@
       "typ": "luecke",
       "text": "Der Artikel behauptet, dass DSL‑Verträge häufig eine Laufzeit von 24 Monaten haben und danach eine Kündigungsfrist von einem Monat gilt, ohne dafür eine Quelle anzugeben.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 42,
+      "alter_tage": 43,
       "fassung_status": "ohne-fassung",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2730,7 +2730,7 @@
       "typ": "luecke",
       "text": "Die 50‑30‑20‑Regel wird als allgemein gültige Budget‑Methode dargestellt, ohne Hinweis, dass es sich um ein Modell handelt oder Quelle dafür zu nennen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 42,
+      "alter_tage": 43,
       "fassung_status": "ohne-fassung",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2741,7 +2741,7 @@
       "typ": "praezision",
       "text": "Die Angabe, dass für zwei HD‑Streams gleichzeitig etwa 30 Mbit/s benötigt werden, ist nicht durch Daten belegt und lässt Spielraum für Fehlinterpretationen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 42,
+      "alter_tage": 43,
       "fassung_status": "ohne-fassung",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2752,7 +2752,7 @@
       "typ": "luecke",
       "text": "Aktuelle Wechselangebote ermöglichen oft Einsparungen von ca. 10 € bis 25 € pro Monat im Vergleich zu veralteten Bestandskundentarifen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2763,7 +2763,7 @@
       "typ": "luecke",
       "text": "Es wird angegeben, dass der Kurs am Automaten häufig über dem Referenzkurs der Bank liegt, jedoch fehlt ein Beleg dafür.",
       "beleg": "",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2774,7 +2774,7 @@
       "typ": "luecke",
       "text": "Der Artikel behauptet, dass der Betreiber des Automaten ein eigenes Entgelt verlangt, ohne dafür eine Quelle anzugeben.",
       "beleg": "",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2785,7 +2785,7 @@
       "typ": "praezision",
       "text": "Die Empfehlung, nur Automaten von Banken und nicht von Aufstellern in Touristenzonen zu nutzen, ist unspezifisch und nicht durch Daten belegt.",
       "beleg": "",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2796,7 +2796,7 @@
       "typ": "praezision",
       "text": "Superlativ „Mehrfach als Testsieger ausgezeichnet“ ohne messbare Daten oder Quelle.",
       "beleg": "",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2807,7 +2807,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die Aussage, dass viele Banken Neukunden‑Zinsgarantien für drei bis sechs Monate bieten.",
       "beleg": "",
-      "alter_tage": 22,
+      "alter_tage": 23,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2818,7 +2818,7 @@
       "typ": "praezision",
       "text": "Die Frist von acht Wochen gilt für autorisierte Lastschriften (ohne Angabe von Gründen). Bei unautorisierten Lastschriften (ohne Mandat) beträgt die gesetzliche Frist zur Rückgabe 13 Monate.",
       "beleg": "",
-      "alter_tage": 20,
+      "alter_tage": 21,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2829,7 +2829,7 @@
       "typ": "praezision",
       "text": "Banken dürfen vom Zahler (Kontoinhaber) in der Regel kein Entgelt für eine Rücklastschrift verlangen, die mangels Deckung oder wegen eines berechtigten Widerspruchs erfolgt.",
       "beleg": "",
-      "alter_tage": 20,
+      "alter_tage": 21,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2840,7 +2840,7 @@
       "typ": "luecke",
       "text": "Es fehlt der Hinweis auf die gesetzliche 13-Monats-Frist gemäß Zahlungsdiensterecht (PSD2) für die Meldung nicht autorisierter oder fehlerhafter Kartenzahlungen.",
       "beleg": "",
-      "alter_tage": 20,
+      "alter_tage": 21,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2851,7 +2851,7 @@
       "typ": "praezision",
       "text": "Die Bezeichnung als 'wirksamste Maßnahme' ist ein Superlativ ohne messbare Datenbasis oder Vergleich mit anderen Sicherheitsmechanismen.",
       "beleg": "",
-      "alter_tage": 20,
+      "alter_tage": 21,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2862,7 +2862,7 @@
       "typ": "praezision",
       "text": "Stromabschläge sind untypisch für Daueraufträge, da sich die Beträge nach Jahresabrechnungen meist ändern; hier ist die Lastschrift der Standard, um Zahlungsfehler zu vermeiden.",
       "beleg": "",
-      "alter_tage": 20,
+      "alter_tage": 21,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2873,7 +2873,7 @@
       "typ": "luecke",
       "text": "Angestellte reichen oft drei bis sechs Monatsausgaben als Sicherheit",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 20,
+      "alter_tage": 21,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2884,7 +2884,7 @@
       "typ": "luecke",
       "text": "Preisangaben für Zusatzfahrer (8 €–15 € pro Tag) fehlen einer fundierten Quelle.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2895,7 +2895,7 @@
       "typ": "luecke",
       "text": "Keine Quelle belegt die genannte Kautionshöhe von 900 € bis 2.500 € bei Mietwagen.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2906,7 +2906,7 @@
       "typ": "luecke",
       "text": "Besonders wichtig ist der 30. November bei der Kfz-Versicherung.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2917,7 +2917,7 @@
       "typ": "luecke",
       "text": "Ein guter Jahresend-Check spart oft 100 € bis 500 € pro Jahr.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2928,7 +2928,7 @@
       "typ": "luecke",
       "text": "Sonderkündigungsrecht bei Beitragserhöhung ohne Mehrleistung.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2939,7 +2939,7 @@
       "typ": "luecke",
       "text": "Viele Versicherer passen Beiträge zum Jahresende an.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2950,7 +2950,7 @@
       "typ": "luecke",
       "text": "Die Rendite-Referenzwerte für ETFs (6-8 % p.a.) fehlen in der als Beleg angeführten Destatis-Quelle.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2961,7 +2961,7 @@
       "typ": "veraltet",
       "text": "Die aktuelle Inflationsrate liegt laut Statistisches Bundesamt bei 2,8 %, nicht bei 3,3 %.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2972,7 +2972,7 @@
       "typ": "veraltet",
       "text": "Die Verbraucherpreise für Energie sind laut Destatis um 12,7 % gestiegen, nicht um 14,9 %.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2983,7 +2983,7 @@
       "typ": "luecke",
       "text": "Der Referenzwert für den Notgroschen (3–6 Monatsgehälter) wird ohne Fundstelle in der Quelle genannt.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -2994,7 +2994,7 @@
       "typ": "luecke",
       "text": "Die technischen Referenzwerte für den Stand-by-Verbrauch aktueller Geräte (0,5 bis 2 Watt) sind in der angegebenen Quelle nicht enthalten.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3005,7 +3005,7 @@
       "typ": "luecke",
       "text": "Eine offizielle Empfehlung der Bundesnetzagentur zur Amortisationsdauer von fünf Jahren für Neukäufe ist auf der verlinkten Fachseite nicht belegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3016,7 +3016,7 @@
       "typ": "luecke",
       "text": "Der als Marktfakt dargestellte Durchschnittspreis von 40 Cent/kWh für Haushalte wird auf der angegebenen Quellseite nicht aufgeführt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3027,7 +3027,7 @@
       "typ": "luecke",
       "text": "Ein Haus braucht immer einen gewissen Luftaustausch; hermetisches Verschließen erhöht Luftfeuchtigkeit",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3038,7 +3038,7 @@
       "typ": "luecke",
       "text": "Abdichten reduziert Schall von außen",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3049,7 +3049,7 @@
       "typ": "luecke",
       "text": "Schaumstoffstreifen halten nur 1‑2 Jahre",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3060,7 +3060,7 @@
       "typ": "luecke",
       "text": "Angabe einer dreimonatigen Kündigungsfrist für die meisten Sachversicherungen (Haftpflicht, Hausrat) fehlt eine belegbare Quelle.",
       "beleg": "",
-      "alter_tage": 12,
+      "alter_tage": 13,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3071,7 +3071,7 @@
       "typ": "luecke",
       "text": "Kabel‑Internet kann also höhere Spitzenwerte erreichen, weil das Signal weniger gedämpft wird.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 11,
+      "alter_tage": 12,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3082,7 +3082,7 @@
       "typ": "luecke",
       "text": "DSL bleibt jedoch überall dort verfügbar, wo ein Telefonanschluss existiert.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 11,
+      "alter_tage": 12,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3093,7 +3093,7 @@
       "typ": "luecke",
       "text": "Ein regelmäßiger Anbieterwechsel sichert dir attraktive Neukunden- und Wechselboni für schnelles Internet zum Bestpreis.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 11,
+      "alter_tage": 12,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3104,7 +3104,7 @@
       "typ": "luecke",
       "text": "Bei angenommenen 18.000 kWh im Jahr ergibt ein Cent Unterschied je kWh rechnerisch 180 € im Jahr.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3115,7 +3115,7 @@
       "typ": "praezision",
       "text": "Ein sehr kleiner Preis je kWh geht oft mit einem hohen Grundpreis einher.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3126,7 +3126,7 @@
       "typ": "praezision",
       "text": "Unklar, welche Preisbestandteile exakt von einer Preisgarantie erfasst werden; die Aussage fehlt an einer konkreten Definition.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3137,7 +3137,7 @@
       "typ": "luecke",
       "text": "Keine Quelle belegt, dass für die Grundversorgung strengere Regeln nach § 5 StromGVV/GasGVV gelten.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3148,7 +3148,7 @@
       "typ": "praezision",
       "text": "Die pauschale Aussage, dass bei jeder einseitigen Preisänderung grundsätzlich Sonderkündigungsrecht besteht, ist zu allgemein und nennt keine gesetzlichen Voraussetzungen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3159,7 +3159,7 @@
       "typ": "luecke",
       "text": "Keine Quelle belegt, dass beim Lieferantenwechsel der technische Anschluss unverändert bleibt und bei Verzögerung Grund‑ oder Ersatzversorgung greift.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3170,7 +3170,7 @@
       "typ": "luecke",
       "text": "Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad als Faustwert im Modellfall.",
       "beleg": "",
-      "alter_tage": 9,
+      "alter_tage": 10,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3181,7 +3181,7 @@
       "typ": "luecke",
       "text": "Keine Quelle belegt die Empfehlung der Verbraucherzentrale, größere Ausgaben vorauszuplanen.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 8,
+      "alter_tage": 9,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3192,7 +3192,7 @@
       "typ": "luecke",
       "text": "Keine Quelle belegt, dass der erste angezeigte Preis selten die ganze Reise abdeckt.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 8,
+      "alter_tage": 9,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3203,7 +3203,7 @@
       "typ": "luecke",
       "text": "Die Kosten sinken scheinbar kurz vor dem Start der Reise.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 8,
+      "alter_tage": 9,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3214,7 +3214,7 @@
       "typ": "luecke",
       "text": "Die Firmen verlangen Preise weit über dem Markt. Das vermeidest du durch eine gute Planung.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 8,
+      "alter_tage": 9,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3225,7 +3225,7 @@
       "typ": "luecke",
       "text": "Viele Verträge erlauben eine kostenlose Stornierung. Das geht oft bis 24 Stunden vor dem Start der Miete.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 8,
+      "alter_tage": 9,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3236,7 +3236,7 @@
       "typ": "luecke",
       "text": "Ein voller Tank senkt den Aufwand je Liter oft.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 8,
+      "alter_tage": 9,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3247,7 +3247,7 @@
       "typ": "praezision",
       "text": "Ein voller Tank senkt den Aufwand je Liter oft.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 8,
+      "alter_tage": 9,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3258,7 +3258,7 @@
       "typ": "praezision",
       "text": "Ein teurerer Platz kann sich lohnen, wenn er wichtige Leistungen schon enthält.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3269,7 +3269,7 @@
       "typ": "praezision",
       "text": "Ein günstiger Stellplatz kann mehr Fahrten oder zusätzliche Anschaffungen nötig machen.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3280,7 +3280,7 @@
       "typ": "luecke",
       "text": "Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 %",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 7,
+      "alter_tage": 8,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3291,7 +3291,7 @@
       "typ": "luecke",
       "text": "Kombinierte Buchungen von Flug und Mietwagen sparen häufig zwischen 5 % und 15 % vom Gesamtpreis.",
       "beleg": "",
-      "alter_tage": 6,
+      "alter_tage": 7,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3302,7 +3302,7 @@
       "typ": "luecke",
       "text": "Fliegen Sie lieber am Dienstag oder Mittwoch – diese Wochentage sind günstiger als Freitag oder Sonntag.",
       "beleg": "",
-      "alter_tage": 6,
+      "alter_tage": 7,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3313,7 +3313,7 @@
       "typ": "luecke",
       "text": "Die Bundesnetzagentur führt aktuell Aufsichtsverfahren gegen Energielieferanten durch; die Aufsicht betrifft somit nicht nur Netzentgelte, sondern auch das Marktverhalten.",
       "beleg": "",
-      "alter_tage": 6,
+      "alter_tage": 7,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3324,7 +3324,7 @@
       "typ": "luecke",
       "text": "Die begriffliche Abgrenzung zwischen Grundversorgung und Sonderverträgen ist für Leser kritisch, da laut vzbv 49 % der Haushalte den Unterschied nicht kennen.",
       "beleg": "",
-      "alter_tage": 6,
+      "alter_tage": 7,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3335,7 +3335,7 @@
       "typ": "praezision",
       "text": "Neben der Kündigung können Preiserhöhungen auch rechtlich unzulässig sein; das OLG Hamm gab einer Sammelklage gegen ExtraEnergie wegen unzulässiger Erhöhungen statt.",
       "beleg": "",
-      "alter_tage": 6,
+      "alter_tage": 7,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3346,7 +3346,7 @@
       "typ": "praezision",
       "text": "Preisgarantien schützen nicht vor einer kurzfristigen Einstellung der Belieferung durch den Anbieter, wie der Fall der Marke „grüüün“ (Münch Energie) zum 31.10.2026 zeigt.",
       "beleg": "",
-      "alter_tage": 6,
+      "alter_tage": 7,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3357,7 +3357,7 @@
       "typ": "luecke",
       "text": "Die konkrete Gebührenersparnis für den Online-Check-in (20 bis 50 €) ist nicht durch die vorliegenden Marktdaten belegt.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 5,
+      "alter_tage": 6,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3368,7 +3368,7 @@
       "typ": "praezision",
       "text": "Die Bewertung des Portals als „sehr gute Hilfe“ ist ein Superlativ ohne messbare Daten oder einen Vergleich der Marktabdeckung.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 5,
+      "alter_tage": 6,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3379,7 +3379,7 @@
       "typ": "praezision",
       "text": "Die behauptete Ersparnis gegenüber Bahntickets ist unpräzise, da die Preisgestaltung im Fernverkehr laut vzbv intransparent und schwer nachvollziehbar ist.",
       "beleg": "",
-      "alter_tage": 5,
+      "alter_tage": 6,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3390,7 +3390,7 @@
       "typ": "luecke",
       "text": "Das empfohlene Buchungsfenster von vier bis acht Wochen ist eine saisonale Preisprognose ohne Beleg durch Marktdaten.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 5,
+      "alter_tage": 6,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3401,7 +3401,7 @@
       "typ": "praezision",
       "text": "Eine Preisgarantie schützt nicht vor der einseitigen Einstellung der Belieferung durch den Anbieter, wie der Fall der Marke grüüün (Münch Energie) zum 31.10.2026 trotz 10-jähriger Zusage zeigt.",
       "beleg": "",
-      "alter_tage": 5,
+      "alter_tage": 6,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3412,7 +3412,7 @@
       "typ": "luecke",
       "text": "Die regulatorische Basis für die Veröffentlichung von Marktdaten wurde durch die Festlegung HEDWIG der Bundesnetzagentur Ende November 2026 neu definiert.",
       "beleg": "",
-      "alter_tage": 5,
+      "alter_tage": 6,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3423,7 +3423,7 @@
       "typ": "praezision",
       "text": "Gegen unzulässige Preiserhöhungen ist neben der Kündigung auch der Rechtsweg über Sammelklagen möglich, wie ein erfolgreiches Urteil gegen ExtraEnergie zeigt.",
       "beleg": "",
-      "alter_tage": 5,
+      "alter_tage": 6,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3434,7 +3434,7 @@
       "typ": "luecke",
       "text": "Fast die Hälfte der Haushalte (49 %) kennt den Unterschied zwischen Grundversorgung und Sonderverträgen nicht; eine explizite Abgrenzung fehlt im Ratgeber.",
       "beleg": "",
-      "alter_tage": 5,
+      "alter_tage": 6,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3445,7 +3445,7 @@
       "typ": "luecke",
       "text": "Kalte Winter treiben die Kosten für Gas nach oben.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3456,7 +3456,7 @@
       "typ": "praezision",
       "text": "Ein Wert von 20 Grad kann ein guter Start für den Wohnraum sein.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3467,7 +3467,7 @@
       "typ": "luecke",
       "text": "Ein Router im Betrieb braucht mehr Strom als ein Gerät im Standby.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3478,7 +3478,7 @@
       "typ": "praezision",
       "text": "Portale zeigen nicht immer alle Angebote am Markt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3489,7 +3489,7 @@
       "typ": "luecke",
       "text": "Der Hinweis, man habe meist nur zwei Wochen Zeit für die Kündigung, fehlt eine Quellenangabe.",
       "beleg": "",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3500,7 +3500,7 @@
       "typ": "luecke",
       "text": "Der Artikel behauptet, ein Wechsel sei technisch sicher und ohne Unterbrechung der Versorgung möglich, liefert aber keinen Nachweis dafür.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3511,7 +3511,7 @@
       "typ": "luecke",
       "text": "Es wird angegeben, dass viele Versorger den Preis nach dem ersten Jahr anheben, ohne dafür eine Quelle zu nennen.",
       "beleg": "",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3522,7 +3522,7 @@
       "typ": "luecke",
       "text": "Bei einer Insolvenz springt sofort der örtliche Grundversorger ein.",
       "beleg": "",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3533,7 +3533,7 @@
       "typ": "luecke",
       "text": "Ein Wechsel dauert meist nur 15 Minuten (Beispielrechnung).",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 4,
+      "alter_tage": 5,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3544,7 +3544,7 @@
       "typ": "praezision",
       "text": "Die Behauptung, Portale zeigten alle Kosten 'fair und offen', widerspricht der Feststellung der Verbraucherzentrale zur Intransparenz bei Reisepreisen.",
       "beleg": "",
-      "alter_tage": 3,
+      "alter_tage": 4,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3555,7 +3555,7 @@
       "typ": "luecke",
       "text": "Die genannte Obergrenze für Kautionen (doppelter Wochenpreis) ist ein Referenzwert ohne Fundstelle in der Belegquelle.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 3,
+      "alter_tage": 4,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3566,7 +3566,7 @@
       "typ": "luecke",
       "text": "Die geforderte Rückzahlungsfrist für Kautionen von 48 Stunden wird in der angegebenen Fachquelle nicht erwähnt.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 3,
+      "alter_tage": 4,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3577,7 +3577,7 @@
       "typ": "luecke",
       "text": "Die massive Preissteigerung bei Energie von +12,7 % wird nicht als Ursache für die „Anspannung“ bei der Abrechnung angeführt, obwohl die Quelle dies explizit ausweist.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 3,
+      "alter_tage": 4,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3588,7 +3588,7 @@
       "typ": "luecke",
       "text": "Der Artikel versäumt es, die aktuelle Inflationsrate von +2,6 % (Stand November 2026) zu nennen, um den beschriebenen finanziellen Druck statistisch zu untermauern.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 3,
+      "alter_tage": 4,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3599,7 +3599,7 @@
       "typ": "praezision",
       "text": "Erklärung, dass Ökostromtarif den Verbrauch Strom aus grünen Quellen zuordnet, aber nicht exakt liefert, ohne Quellenangabe",
       "beleg": "",
-      "alter_tage": 3,
+      "alter_tage": 4,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3610,7 +3610,7 @@
       "typ": "luecke",
       "text": "Aussage, dass im Jahr 2026 viele Zähler digital sind",
       "beleg": "",
-      "alter_tage": 3,
+      "alter_tage": 4,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3621,7 +3621,7 @@
       "typ": "praezision",
       "text": "Preisgarantie‑Definitionen (Voll‑ vs. Nettopreisgarantie) ohne klare Quellenangabe",
       "beleg": "",
-      "alter_tage": 3,
+      "alter_tage": 4,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3632,7 +3632,7 @@
       "typ": "luecke",
       "text": "Behauptung, dass Neukunden‑Boni meist nur im ersten Jahr gelten und danach die Preise stark steigen",
       "beleg": "",
-      "alter_tage": 3,
+      "alter_tage": 4,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3643,7 +3643,7 @@
       "typ": "praezision",
       "text": "Eine Preisgarantie bietet keine absolute Sicherheit; Anbieter wie 'grüüün' stellten trotz 10-jähriger Garantie die Belieferung kurzfristig ein.",
       "beleg": "",
-      "alter_tage": 2,
+      "alter_tage": 3,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3654,7 +3654,7 @@
       "typ": "luecke",
       "text": "Die Unkenntnis über Tarifunterschiede ist ein quantifizierbares Marktrisiko: 49 % der Haushalte kennen den Unterschied zwischen Grundversorgung und Sondervertrag nicht.",
       "beleg": "",
-      "alter_tage": 2,
+      "alter_tage": 3,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3665,7 +3665,7 @@
       "typ": "luecke",
       "text": "Die Markttransparenz wird Ende 2026 durch die neue HEDWIG-Festlegung der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten regulatorisch verschärft.",
       "beleg": "",
-      "alter_tage": 2,
+      "alter_tage": 3,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3676,7 +3676,7 @@
       "typ": "praezision",
       "text": "Garantien schützen nicht faktisch vor Preissprüngen, da Anbieter (z. B. ExtraEnergie) unzulässige Erhöhungen vornahmen, die gerichtlich gestoppt werden mussten.",
       "beleg": "",
-      "alter_tage": 2,
+      "alter_tage": 3,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3687,7 +3687,7 @@
       "typ": "luecke",
       "text": "Nach einer Preissteigerung von 15 % beim Arbeitspreis beträgt der neue Arbeitspreis 11,5 Cent/kWh.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 2,
+      "alter_tage": 3,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3698,7 +3698,7 @@
       "typ": "luecke",
       "text": "Du sparst 180 € im Jahr – das entspricht etwa 15 % deiner bisherigen Heizkosten.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 2,
+      "alter_tage": 3,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3709,7 +3709,7 @@
       "typ": "praezision",
       "text": "Preiserhöhungen können trotz vertraglicher Bindung unzulässig sein, wie ein erfolgreiches Urteil gegen ExtraEnergie wegen unberechtigter Erhöhungen zeigt.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 2,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3720,7 +3720,7 @@
       "typ": "luecke",
       "text": "Die Markttransparenz wird regulatorisch durch die neue Festlegung HEDWIG der Bundesnetzagentur zur Erhebung von Energiemarktdaten gestützt.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 2,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3731,7 +3731,7 @@
       "typ": "praezision",
       "text": "Eine Preisgarantie schützt nicht vor plötzlicher Einstellung der Belieferung; der Anbieter 'grüüün' kündigte dies trotz 10-jähriger Garantie zum 31.10.2026 an (vzbv prüft Sammelklage).",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 2,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3742,7 +3742,7 @@
       "typ": "luecke",
       "text": "Die Relevanz der Aufklärung ist hoch, da laut vzbv-Gutachten 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht kennen.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 2,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3753,7 +3753,7 @@
       "typ": "luecke",
       "text": "Für den Tarifvergleich fehlt der Hinweis auf die neue regulatorische Festlegung (HEDWIG) zur verbesserten Veröffentlichung von Energiemarktdaten durch die Aufsichtsbehörde.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 2,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3764,7 +3764,7 @@
       "typ": "luecke",
       "text": "Der Artikel suggeriert Planungssicherheit durch Kündigungsfristen, lässt aber das Risiko eines plötzlichen Belieferungsstopps durch den Anbieter (trotz Preisgarantie) unerwähnt.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 2,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3775,7 +3775,7 @@
       "typ": "luecke",
       "text": "Bei Preiserhöhungen wird nur der Wechsel als Option genannt; dass Erhöhungen rechtlich unzulässig sein können und erfolgreich beklagt wurden, wird nicht erwähnt.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 2,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3786,7 +3786,7 @@
       "typ": "luecke",
       "text": "Der relevante Regulierungsrahmen (geplante Weiterentwicklung laut Koalitionsvertrag) wird trotz Relevanz für den Elementarschutz nicht erwähnt.",
       "beleg": "",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3797,7 +3797,7 @@
       "typ": "luecke",
       "text": "Die genannten Schadenssummen für Rückstau und Einbruch sind Referenzwerte ohne Beleg in den aktuellen Marktdaten der Fundstellen.",
       "beleg": "",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3808,7 +3808,7 @@
       "typ": "luecke",
       "text": "Das Ausmaß der Versicherungslücke (8 Mio. Gebäude ohne Schutz) fehlt; die Quelle belegt ein massives Fehlen von Policen, nicht nur Detailmängel.",
       "beleg": "",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3819,7 +3819,7 @@
       "typ": "luecke",
       "text": "Die detaillierte Schadenskalkulation (6.800 € bis 21.000 €) ist eine Zahlen-Positur ohne Fundstelle in den Marktdaten.",
       "beleg": "",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3830,7 +3830,7 @@
       "typ": "luecke",
       "text": "Die Behauptung eines stabilen oder sinkenden Preistrends bei besseren Leistungen ist eine unbelegte Marktdaten-Annahme.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3841,7 +3841,7 @@
       "typ": "luecke",
       "text": "„Darum nennen Fachleute sie unverzichtbar.“",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3852,7 +3852,7 @@
       "typ": "luecke",
       "text": "Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr).",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3863,7 +3863,7 @@
       "typ": "luecke",
       "text": "Kosten für den Austausch einer Schließanlage können ca. 3.000 € bis 15.000 € betragen.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3874,7 +3874,7 @@
       "typ": "luecke",
       "text": "Der Schutz kostet nur wenige Euro im Monat.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3885,7 +3885,7 @@
       "typ": "praezision",
       "text": "Die Deklaration als \"wichtigste Vergleichsregel\" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.",
       "beleg": "",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3896,7 +3896,7 @@
       "typ": "luecke",
       "text": "Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes; laut vzbv sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Elementarschäden wie Hochwasser und Starkregen versichert.",
       "beleg": "",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3907,7 +3907,7 @@
       "typ": "luecke",
       "text": "Der relevante Regulierungsrahmen fehlt; der vzbv fordert aktuell eine gesetzliche Weiterentwicklung (Pflichtversicherung), um das wachsende finanzielle Risiko durch die Klimakrise abzufedern.",
       "beleg": "",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3918,7 +3918,7 @@
       "typ": "luecke",
       "text": "Der Artikel versäumt es, die Klimakrise als Ursache für das steigende Risiko zu benennen; laut vzbv nimmt Extremwetter zu, was den Elementarschutz zur finanziellen Notwendigkeit macht.",
       "beleg": "",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3929,7 +3929,7 @@
       "typ": "praezision",
       "text": "Der Lieferstopp durch grüüün erfolgte zum 31.10.2026; die zuvor beworbene Preisgarantie betrug zehn Jahre.",
       "beleg": "",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3940,7 +3940,7 @@
       "typ": "praezision",
       "text": "Die Sammelklage gegen ExtraEnergie war bereits erfolgreich; das OLG Hamm bestätigte am 06.10.2026 die Unzulässigkeit der Preiserhöhungen von 2022.",
       "beleg": "",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3951,7 +3951,7 @@
       "typ": "luecke",
       "text": "Die allgemeine Übersichtsseite der Bundesnetzagentur belegt keine konkreten Fristen oder Stichtage für den 24-Stunden-Wechsel.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -3962,7 +3962,7 @@
       "typ": "luecke",
       "text": "Laut vzbv-Gutachten kennen 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht, was die Relevanz der Tarifprüfung unterstreicht.",
       "beleg": "",
-      "alter_tage": 0,
+      "alter_tage": 1,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
