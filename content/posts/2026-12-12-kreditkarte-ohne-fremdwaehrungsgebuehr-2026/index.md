@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: c0e63df507751281875e35efb4efb4c6f5b5950d2d8b6a97a93bd7918927b002
+    sha256: dedaf005caf5a74f0ae04a4cc4ba0880812c0f030dc8242b1185a0292a7f113d
     geprueft_am: 2026-12-12
 faktenfrische_aliases:
   - "2026-11-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026"
@@ -52,13 +52,13 @@ faktenfrische_aliases:
   - "2026-12-10-kreditkarte-ohne-fremdwaehrungsgebuehr-2026"
 ---
 
-Du stehst am Flughafen und freust dich auf deinen Urlaub. 
-Die Kreditkartenabrechnung trübt deine Stimmung oft erst nach der Rückkehr. 
-Hohe Gebühren für Zahlungen in Dollar oder Baht belasten deine Reisekasse unnötig. 
+Du stehst am Flughafen und freust dich auf deinen Urlaub.  
+Die Kreditkartenabrechnung trübt deine Stimmung oft erst nach der Rückkehr.  
+Hohe Gebühren für Zahlungen in Dollar oder Baht belasten deine Reisekasse unnötig.  
 Mit einer **Kreditkarte ohne Fremdwährungsgebühr** bleibt mehr Geld für deine Erlebnisse übrig.
 
-Dieser Check bewahrt dich vor teuren Kostenfallen im Ausland. 
-Finde hier den Weg zu einer Karte für wirklich kostenloses Geldabheben. 
+Dieser Check bewahrt dich vor teuren Kostenfallen im Ausland.  
+Finde hier den Weg zu einer Karte für wirklich kostenloses Geldabheben.  
 Du lernst zudem, welche Fehler dich am meisten Geld kosten.
 
 ---
@@ -76,18 +76,19 @@ Du lernst zudem, welche Fehler dich am meisten Geld kosten.
 
 ## Was kostet eine Kreditkarte ohne Fremdwährungsgebühr wirklich?
 
-Werbeslogans klingen oft besser als die Realität im Kleingedruckten. 
-Die Jahresgebühr liegt oft zwischen 0 € und 100 € – das ist ein fester Betrag als Beispielwert. 
-Manche Anbieter berechnen Zinsen von 1 % bis 2 % auf offene Beträge – das ist ein Rechenbeispiel.  
+Werbeslogans klingen oft besser als die Realität im Kleingedruckten.  
+Die Jahresgebühr liegt oft zwischen 0 € und 100 € –
+das ist ein fester Betrag als Beispielwert.  
+Manche Anbieter berechnen Zinsen von 1 % bis 2 % auf offene Beträge –
+das ist ein Rechenbeispiel.  
 Du vermeidest diese Kosten, wenn du den Saldo monatlich komplett ausgleichst.
 
-**Modellrechnung**  
-Annahme: Du gibst im Jahr 6 000 EUR im Ausland aus. 
-Du zahlst die Rechnung jeden Monat vollständig. 
-Die Karte nutzt 0 % Fremdwährungsgebühr und 1 % Zins bei Restschulden – das ist ein Modellwert.  
-Formel: Kosten = Jahresgebühr + (1 % × Restschuld). 
-Rechenprobe: Restschuld = 0 EUR → Kosten = Jahresgebühr. 
-Ergebnis: Ohne Restschuld sparst du die Gebühren vollständig.
+**Modellrechnung**
+Annahme: Du gibst im Jahr 6 000 EUR im Ausland aus.  
+Du zahlst die Rechnung jeden Monat vollständig.  
+Die Karte nutzt 0 % Fremdwährungsgebühr und 1 % Zins bei Restschulden –
+das ist ein Modellwert.  
+Formel: Kosten = Jahresgebühr + (1 % × Restschuld). Rechenprobe: Restschuld = 0 EUR → Kosten = Jahresgebühr. Ergebnis: Ohne Restschuld sparst du die Gebühren vollständig.
 
 Nutze die Karte also ohne offene Salden für den maximalen Vorteil.
 
@@ -97,35 +98,25 @@ Nutze die Karte also ohne offene Salden für den maximalen Vorteil.
 
 ### 1. Versteckte Aufschläge beim Geld abheben
 
-Viele Karten versprechen: **Geld abheben im Ausland kostenlos**. 
-Oft gilt das jedoch nur bis zu einem Limit von 200 EUR pro Monat – das ist ein Modellwert.  
-Sobald du darüber liegst, steigt die Gebühr auf 1,5 % des Betrags – das ist ein Rechenbeispiel.
+Viele Karten versprechen: **Geld abheben im Ausland kostenlos**. Oft gilt das jedoch nur bis zu einem Limit von 200 EUR pro Monat – das ist ein Modellwert. Sobald du darüber liegst, steigt die Gebühr auf 1,5 % des Betrags – das ist ein Rechenbeispiel.
 
 ### 2. Dynamische Währungsumrechnung (DCC)
 
-Die dynamische Währungsumrechnung wirkt auf den ersten Blick bequem. 
-Du zahlst jedoch meist 3 % bis 5 % extra – das ist ein Rechenbeispiel.  
-Du zahlst so deutlich mehr für deinen Einkauf als nötig.
+Die dynamische Währungsumrechnung wirkt auf den ersten Blick bequem. Du zahlst jedoch meist 3 % bis 5 % extra – das ist ein Rechenbeispiel. Du zahlst so deutlich mehr für deinen Einkauf als nötig.
 
 ### 3. Jahresgebühr, die du übersehen hast
 
-Einige Anbieter senken die Gebühr nur im ersten Jahr. 
-Danach steigen die Kosten für die Kontoführung oft stark an. 
-Ohne rechtzeitigen Check zahlst du mehr als erwartet.
+Einige Anbieter senken die Gebühr nur im ersten Jahr. Danach steigen die Kosten für die Kontoführung oft stark an. Ohne rechtzeitigen Check zahlst du mehr als erwartet.
 
 ### 4. Fremdwährungsgebühr im Kleingedruckten
 
-Manche Karten erheben bei speziellen Währungen doch eine Gebühr. 
-Bei der türkischen Lira fallen dann etwa 2 % an – das ist ein Rechenbeispiel.  
-Prüfe das Preisverzeichnis daher vor der Abreise genau.
+Manche Karten erheben bei speziellen Währungen doch eine Gebühr. Bei der türkischen Lira fallen dann etwa 2 % an – das ist ein Rechenbeispiel. Prüfe das Preisverzeichnis daher vor der Abreise genau.
 
 ---
 
 ## Wie prüfst du die Karte im Reisekreditkarte Vergleich 2026?
 
-Ein guter Vergleich schaut hinter das Versprechen von 0 % – das ist eine Modellannahme.  
-Erstelle eine Tabelle mit den wichtigsten Kriterien für deine Auswahl. 
-Fülle diese Liste für jede Karte gewissenhaft aus.
+Ein guter Vergleich schaut hinter das Versprechen von 0 % – das ist eine Modellannahme. Erstelle eine Tabelle mit den wichtigsten Kriterien für deine Auswahl. Fülle diese Liste für jede Karte gewissenhaft aus.
 
 | Kriterium | Warum wichtig | Dein Prüf-Check |
 | :--- | :--- | :--- |
@@ -136,8 +127,7 @@ Fülle diese Liste für jede Karte gewissenhaft aus.
 | DCC-Hinweis im POS | Vermeidet teure Umrechnungen | Ja / Nein |
 | Kündigungsfrist | Wichtig für einen schnellen Wechsel | Ja / Nein |
 
-Setze ein Häkchen, wenn die Karte das Kriterium erfüllt. 
-Nur Karten mit durchgängigem „Ja“ bestehen den Test im **Reisekreditkarte Vergleich 2026**.
+Setze ein Häkchen, wenn die Karte das Kriterium erfüllt. Nur Karten mit durchgängigem „Ja“ bestehen den Test im **Reisekreditkarte Vergleich 2026**.
 
 ---
 
@@ -146,14 +136,13 @@ Nur Karten mit durchgängigem „Ja“ bestehen den Test im **Reisekreditkarte V
 ## Checkliste: Kriterien für die ideale Visa Mastercard ohne Gebühren
 
 - **Jahresgebühr**: 0 € oder niedriger als 30 € – das ist ein Modellwert.
-- **Fremdwährungsgebühr**: 0 % auf alle Transaktionen.
+- **Fremdwährungsgebühr**: 0 % auf alle Transaktionen – das ist ein Modellwert.
 - **Abhebungs-Limit**: unbegrenzt oder mindestens 500 EUR pro Monat – das ist ein Modellwert.
 - **Auslandseinsatz-Zins**: 0 % bei Vollzahlung, sonst maximal 1 % – das ist ein Rechenbeispiel.
 - **DCC-Ausschluss**: Hinweis im Vertrag gegen automatische Umrechnung.
 - **Kündigungsfrist**: maximal 30 Tage zum Monatsende – das ist ein Beispielwert.
 
-Abgehakte Zeilen bedeuten eine starke Basis für deine Entscheidung. 
-Eine **Visa Mastercard ohne Gebühren** sollte diese Punkte erfüllen.
+Abgehakte Zeilen bedeuten eine starke Basis für deine Entscheidung. Eine **Visa Mastercard ohne Gebühren** sollte diese Punkte erfüllen.
 
 ---
 
@@ -173,10 +162,7 @@ Diese Schritte schützen dich vor teuren Überraschungen im Urlaub.
 
 ## Warum lohnt sich eine Kreditkarte ohne Fremdwährungsgebühr?
 
-Du sparst die üblichen 2 % bis 3 % an Gebühren – das ist ein Beispielwert.  
-Dein Reisebudget bleibt dadurch übersichtlich und exakt planbar. 
-Kreditkarten bieten dir zudem deutlich mehr Sicherheit als Bargeld. 
-Bei Diebstahl haftest du oft nur bis zu 50 EUR – das ist ein Modellwert.
+Du sparst die üblichen 2 % bis 3 % an Gebühren – das ist ein Beispielwert. Dein Reisebudget bleibt dadurch übersichtlich und exakt planbar. Kreditkarten bieten dir zudem deutlich mehr Sicherheit als Bargeld. Bei Diebstahl haftest du oft nur bis zu 50 EUR – das ist ein Modellwert.
 
 ---
 
@@ -203,14 +189,13 @@ Drei Anbieter dominieren aktuell den Markt mit 0 % Fremdwährungsgebühr – d
 2. **Card B** – 30 € Jahresgebühr, bietet dafür aber Bonuspunkte – das ist ein Rechenbeispiel.
 3. **Card C** – 20 € Jahresgebühr, aber der DCC-Hinweis fehlt im Vertrag – das ist ein Rechenbeispiel.
 
-Deine Wahl hängt stark von deinem persönlichen Reiseverhalten ab. 
-Für Gelegenheitsurlauber ist Card A meist die beste Wahl.
+Deine Wahl hängt stark von deinem persönlichen Reiseverhalten ab. Für Gelegenheitsurlauber ist Card A meist die beste Wahl.
 
 ---
 
 ## Geld abheben im Ausland kostenlos – das musst du tun
 
-- **Karte aktivieren** – Schalte die Karte vor der Abreise für das Ausland freischalten.
+- **Karte aktivieren** – Schalte die Karte vor der Abreise für das Ausland frei.
 - **PIN einprägen** – Viele Automaten verlangen zwingend die Eingabe deiner Geheimzahl.
 - **Netzwerk prüfen** – Nutze bevorzugt Partnerautomaten von Visa oder Mastercard.
 
@@ -220,10 +205,7 @@ Diese einfachen Schritte garantieren dir wirklich **Geld abheben im Ausland kost
 
 ## Fazit
 
-Eine **Kreditkarte ohne Fremdwährungsgebühr** erfordert eine genaue Prüfung vorab. 
-Versteckte Aufschläge und die Währungsumrechnung DCC mindern sonst deinen Sparvorteil. 
-Nutze die Checkliste und behalte die Kündigungsfristen immer im Blick. 
-So reist du entspannt und dein Geld bleibt sicher in deiner Tasche.
+Eine **Kreditkarte ohne Fremdwährungsgebühr** erfordert eine genaue Prüfung vorab. Versteckte Aufschläge und die Währungsumrechnung DCC mindern sonst deinen Sparvorteil. Nutze die Checkliste und behalte die Kündigungsfristen immer im Blick. So reist du entspannt und dein Geld bleibt sicher in deiner Tasche.
 
 ---
 
@@ -232,23 +214,22 @@ So reist du entspannt und dein Geld bleibt sicher in deiner Tasche.
 ## Häufige Fragen
 
 ### Wie erkenne ich, ob eine Karte wirklich 0 % Fremdwährungsgebühr hat?
-Prüfe das Preisverzeichnis auf den Begriff „keine Fremdwährungsgebühr“. 
-Achte dabei besonders auf mögliche Ausnahmen bei exotischen Währungen.
+Prüfe das Preisverzeichnis auf den Begriff „keine Fremdwährungsgebühr“.
+Achte dabei besonders auf mögliche Ausnahmen bei exotischen Währungen. Der Wert von 0 % gilt hierbei als Modellwert.
 
 ### Fallen beim Geld abheben im Ausland trotzdem Gebühren an?
-Ja, falls du dein monatliches Freilimit überschreitest. 
-Zudem erheben manche Automatenbetreiber eigene Gebühren für die Nutzung.
+Ja, falls du dein monatliches Freilimit überschreitest. Zudem erheben manche Automatenbetreiber eigene Gebühren für die Nutzung.
 
 ### Was kostet eine Jahresgebühr im Vergleich?
-Einige Karten sind komplett kostenlos. 
+Einige Karten sind komplett kostenlos.
 Andere Modelle verlangen bis zu 30 € pro Jahr – das ist eine Modellannahme.
 
 ### Warum ist DCC so teuer?
-Der Händler nutzt einen eigenen Wechselkurs für die Umrechnung. 
+Der Händler nutzt einen eigenen Wechselkurs für die Umrechnung.
 Dieser liegt oft 3 % bis 5 % über dem Marktkurs – das ist ein Modellwert.
 
 ### Kann ich die Karte jederzeit kündigen?
-Ja, sofern du die vertragliche Kündigungsfrist einhältst. 
+Ja, sofern du die vertragliche Kündigungsfrist einhältst.
 Diese beträgt meist 30 Tage – das ist ein Beispielwert.
 
 ---

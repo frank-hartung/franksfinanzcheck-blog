@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 49723a425293481bba67d9e532d4ae987ab5a05dfc6591ddb7c61cac0bab51cf
+    sha256: 21b7d47c4ba4dfb257bafc97de4ea9ba9e6cee085d4733735a7701b1dec3e64f
     geprueft_am: 2026-12-12
 faktenfrische_aliases:
   - "2026-11-21-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen"
@@ -54,7 +54,7 @@ faktenfrische_aliases:
 ---
 
 Lebensmittel retten im Check: Du öffnest den Kühlschrank.  
-Ein welker Salatkopf starrt dich an.  
+Ein welker Salatkopf starrt dich an.
 Daneben steht ein abgelaufener Joghurt.  
 Mit einem schlechten Gefühl wandert beides direkt in die Tonne.
 
@@ -63,8 +63,7 @@ Jedes Produkt, das du achtlos **Wegwerfen** musst, belastet dein Budget.
 Betrachte diese Verluste als versteckte Fixkosten deines Haushalts.
 
 Wer konsequent **Lebensmittel retten** will, schont die Umwelt und sein Portemonnaie.  
-Dieser Artikel zeigt dir den Weg zu einer effizienten Vorratsverwaltung.  
-Du behältst den Überblick und sparst aktiv bei jedem Einkauf.
+Dieser Artikel zeigt dir den Weg zu einer effizienten Vorratsverwaltung. Du behältst den Überblick und sparst aktiv bei jedem Einkauf.
 
 **Das Wichtigste in Kürze**
 * Strukturierte Planung reduziert teure Spontankäufe im Supermarkt.
@@ -87,8 +86,7 @@ Frugalisten wissen: Jeder gesparte Euro arbeitet später für dich.
 Du musst dafür nicht hungern, sondern dich lediglich besser organisieren.
 
 Stell dir vor, dein Geldbeutel hätte ein Loch.  
-Jedes Mal, wenn du Essen wegwirfst, fällt eine Münze heraus.  
-Genau das passiert in vielen Haushalten jeden Tag.
+Jedes Mal, wenn du Essen wegwirfst, fällt eine Münze heraus. Genau das passiert in vielen Haushalten jeden Tag.
 
 Wer seine Ausgaben im Griff haben will, fängt in der Küche an.  
 Hier liegt oft dein größtes Sparpotenzial. Es ist meist einfacher, beim Essen zu sparen als bei der Miete – du hast die volle Kontrolle über deinen Einkaufswagen.

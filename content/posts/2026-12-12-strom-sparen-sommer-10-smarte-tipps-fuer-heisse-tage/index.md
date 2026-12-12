@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 1f3b5bbd439a8cc50a550e0ad129b00aae707a60203f2f121f583a93a89a14fc
+    sha256: 92bfcea12839c19c7dfc0cf99c72c2f0d70ace9793754dcc9d82606c21454379
     geprueft_am: 2026-12-12
 faktenfrische_aliases:
   - "2026-11-24-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage"
@@ -77,8 +77,7 @@ Eine alte Klimaanlage kann das Dreifache eines modernen Modells verbrauchen.
 Im Stand‑by‑Modus zieht das nächtliche Laden von Smartphones weiter Strom.  
 
 ## Wie nutzt du die Klimaanlage effizient?
-Eine gut eingestellte Klimaanlage senkt die Raumtemperatur um 5 °C, ohne den Verbrauch zu explodieren.  
-Stelle die Temperatur auf 24 °C ein – das reicht für Komfort und schont den Geldbeutel.
+Eine gut eingestellte Klimaanlage senkt die Raumtemperatur um 5 °C, ohne den Verbrauch zu explodieren. Stelle die Temperatur auf 24 °C ein – das reicht für Komfort und schont den Geldbeutel.
 Aktiviere den Eco‑Modus, damit die Leistung automatisch reduziert wird, sobald das Zimmer kühl genug ist.  
 
 **Faustregel:** Jede Grad‑Erhöhung der Raumtemperatur spart etwa 6 % des Stromverbrauchs der Klimaanlage.

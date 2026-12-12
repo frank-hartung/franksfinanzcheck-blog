@@ -31,7 +31,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: d26eb45fd9bd154e628e38c3749d43faacfe26684d66abd29d23e74c9f41fa0c
+    sha256: 8595c780560bd739afd63903a15e71889d773c6cbe40eb744a9382625ce76113
     geprueft_am: 2026-12-12
 faktencheck: 2026-11-17
 faktenfrische_aliases:
@@ -97,8 +97,7 @@ Zähle die Tage bis zu deinem nächsten Supermarktbesuch.
 Bestimme, wie viele Mahlzeiten du in dieser Zeit zu Hause kochst.  
 Besuch von Gästen oder anstehende Reisen verändern den Bedarf sofort.  
 
-Nutze deinen Platz nicht für riesige Mengen ohne konkreten Plan.  
-Vergleiche eine normale Arbeitswoche mit einer besonders stressigen Zeit.  
+Nutze deinen Platz nicht für riesige Mengen ohne konkreten Plan. Vergleiche eine normale Arbeitswoche mit einer besonders stressigen Zeit.
 So findest du dauerhaft deinen idealen Einkauf Rhythmus.  
 
 | Frage | Was sie für den Einkauf bedeutet |
@@ -109,34 +108,27 @@ So findest du dauerhaft deinen idealen Einkauf Rhythmus.
 
 ## Wann wird der Mengenrabatt zur Kostenfalle?
 
-In dieser Modellrechnung betrachten wir vier Wochen.  
-Wir gehen von einem Bedarf von 40 Portionen aus.  
+In dieser Modellrechnung betrachten wir vier Wochen. Wir gehen von einem Bedarf von 40 Portionen aus.
 Eine Portion kostet in dieser Beispielrechnung 1 €.  
 
-Die große Packung senkt den Preis laut Modellrechnung auf 0,90 € pro Stück.  
-Isst du alles, zahlst du laut Modellrechnung 36 € statt 40 €.  
+Die große Packung senkt den Preis laut Modellrechnung auf 0,90 € pro Stück. Isst du alles, zahlst du laut Modellrechnung 36 € statt 40 €.
 Du sparst laut Beispielrechnung 4 € im Monat.  
 
-Landen nur vier Portionen im Müll, ist dein ganzer Vorteil weg.  
-Die Kosten für 36 einzelne Stücke lägen in diesem Rechenbeispiel ebenfalls bei 36 €.  
+Landen nur vier Portionen im Müll, ist dein ganzer Vorteil weg. Die Kosten für 36 einzelne Stücke lägen in diesem Rechenbeispiel ebenfalls bei 36 €.
 Nur ein haltbarer Lebensmittel Vorrat, den du wirklich isst, bringt dir ein Plus.  
 
-Schreibe auf, welche Lebensmittel du am Ende der Woche wegwirfst.  
-Durch diese einfache Liste erkennst du schnell deine persönlichen Trends.  
+Schreibe auf, welche Lebensmittel du am Ende der Woche wegwirfst. Durch diese einfache Liste erkennst du schnell deine persönlichen Trends.
 So passt du deine Mengen beim nächsten Mal besser an.  
 
 ## Wie gelingt der Test für den nächsten Einkauf?
 
-Wähle zu Beginn ein Produkt, das du sehr oft nutzt.  
-Notiere deinen aktuellen Bestand und den dafür gezahlten Preis.  
+Wähle zu Beginn ein Produkt, das du sehr oft nutzt. Notiere deinen aktuellen Bestand und den dafür gezahlten Preis.
 So prüfst du deinen Plan und behältst die Kosten im Griff.  
 
-Beim nächsten Kauf vergleichst du deinen Verbrauch mit dem alten Plan.  
-Passt die gewählte Packungsgröße wirklich zu deinem Alltag?  
+Beim nächsten Kauf vergleichst du deinen Verbrauch mit dem alten Plan. Passt die gewählte Packungsgröße wirklich zu deinem Alltag?
 Vorrat planen leicht gemacht bedeutet, den Überblick über deine Bestände zu behalten.  
 
-Passe deine Planung flexibel an Termine oder anstehende Reisen an.  
-Kaufe frische Lebensmittel nur für die Tage bis zu deiner Abfahrt.  
+Passe deine Planung flexibel an Termine oder anstehende Reisen an. Kaufe frische Lebensmittel nur für die Tage bis zu deiner Abfahrt.
 Ein Vorrat, der zu deinem Kalender passt, schont deine Nerven und dein Konto.  
 
 ### So gehst du vor
@@ -153,9 +145,7 @@ Ein Vorrat, der zu deinem Kalender passt, schont deine Nerven und dein Konto.
 
 ## Fazit: Vorrat planen – Wann lohnt sich ein größerer Einkauf
 
-Der Hebel beim Vorrat planen liegt im genauen Nachrechnen – nicht im bloßen Verzicht.  
-Kleine Änderungen beim Kauf und ein Check der Verträge sparen viel Geld.  
-Prüfe deine monatlichen Kosten und notiere den Unterschied.  
+Der Hebel beim Vorrat planen liegt im genauen Nachrechnen – nicht im bloßen Verzicht. Kleine Änderungen beim Kauf und ein Check der Verträge sparen viel Geld. Prüfe deine monatlichen Kosten und notiere den Unterschied.
 Wiederhole diesen kurzen Check einmal im Jahr.  
 
 ## Häufige Fragen

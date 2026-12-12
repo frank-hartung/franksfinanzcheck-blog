@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 7e30ca8e5c10bced3979994e049fa336b41e10c9d0dbb0ac24e125d40eb0a9c0
+    sha256: 7ddf89620b2972a615140141d97a2fdae8384399f71c97819c42d0144fc89e4d
     geprueft_am: 2026-12-12
 faktenfrische_aliases:
   - "2026-11-26-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus"
@@ -54,7 +54,8 @@ Dein Partner beginnt im Nebenzimmer ebenfalls ein Meeting.
 Deine Stimme klingt plötzlich wie ein Roboter.
 In vielen Haushalten scheitert das **Homeoffice zu zweit** an der digitalen Kapazität.
 Oft liegt es nicht an der Technik, sondern an der fehlenden Planung.
-Wer sich die Leitung teilen muss, braucht einen klaren Blick auf den Bedarf. So behältst du deine Fixkosten im Griff und arbeitest trotzdem flüssig.
+Wer sich die Leitung teilen muss, braucht einen klaren Blick auf den Bedarf.
+So behältst du deine Fixkosten im Griff und arbeitest trotzdem flüssig.
 
 **Das Wichtigste in Kürze**
 * **Upload ist entscheidend:** Für Video-Calls zählt die Sende-Leistung mehr als der reine Download.
@@ -71,8 +72,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 Zwei Personen am Schreibtisch verdoppeln den Datenstrom nicht einfach nur.
 Die Anforderungen an die Stabilität steigen massiv an.
-Viele private Anschlüsse arbeiten asymmetrisch.
-Du empfängst Daten schnell, sendest sie aber nur langsam.
+Viele private Anschlüsse arbeiten asymmetrisch – du empfängst Daten schnell, sendest sie aber nur langsam.
 Beim **Leitung teilen** wird genau dieser Sende-Weg (Upload) oft zum Problem.
 Während du Daten für dein Meeting sendest, tut dein Partner das Gleiche.
 
@@ -98,10 +98,10 @@ Hier ist eine Übersicht zur Orientierung:
 
 | Tätigkeit | Download-Bedarf (Modell) | Upload-Bedarf (Modell) |
 | :--- | :--- | :--- |
-| Einfaches Surfen & E-Mails | 2 Mbit/s | 0,5 Mbit/s |
-| Video-Konferenz (HD) | 5 Mbit/s | 3 Mbit/s |
-| Große Datei-Uploads (Cloud) | 10 Mbit/s | 10 Mbit/s |
-| **Summe für 2 Personen (Peak)** | **34 Mbit/s** | **27 Mbit/s** |
+| Einfaches Surfen & E-Mails | 2 Mbit/s (Modell) | 0,5 Mbit/s (Modell) |
+| Video-Konferenz (HD) | 5 Mbit/s (Modell) | 3 Mbit/s (Modell) |
+| Große Datei-Uploads (Cloud) | 10 Mbit/s (Modell) | 10 Mbit/s (Modell) |
+| **Summe für 2 Personen (Peak)** | **34 Mbit/s (Modell)** | **27 Mbit/s (Modell)** |
 
 *Hinweis: Diese Werte dienen als Beispielrechnung für eine gleichzeitige, intensive Nutzung beider Arbeitsplätze (Annahme: parallele Cloud-Sicherung und HD-Telefonie).*
 
@@ -217,7 +217,7 @@ So minimierst du Wartezeiten beim **Leitung teilen**.
 Wer im Homeoffice arbeitet, kann einen Teil der Internetkosten als Werbungskosten geltend machen.
 Oft akzeptiert das Finanzamt eine Pauschale oder berechnet die Kosten anteilig.
 In unserer Beispielrechnung nehmen wir eine berufliche Nutzung von 50 % an (Annahme: plausible Aufteilung).
-Bei monatlichen Kosten von 40 € (Modellrechnung) entspräche das einem Betrag von 20 €, der steuerlich relevant sein könnte.
+Bei monatlichen Kosten von 40 € (Modellrechnung) entspräche das einem Betrag von 20 €, der steuerlich relevant sein könnte.
 
 ### Was tun, wenn das WLAN trotz schnellem Tarif zu schwach ist?
 Prüfe zuerst die Position des Routers.

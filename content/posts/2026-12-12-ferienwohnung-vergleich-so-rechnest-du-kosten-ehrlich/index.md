@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: a5f517fb4960ff36ea66cf9fd04d629941bd8f71a0bb5093574cbb59bdb92a5e
+    sha256: e458eb0ffbf854d990612c8de170568b92dfdb3b6b5077dd75818040278b49c0
     geprueft_am: 2026-12-12
 faktenfrische_aliases:
   - "2026-11-18-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
