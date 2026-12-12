@@ -32,6 +32,10 @@ jobs:
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: '22'
+      - name: Manifest-Wache vor npm ci
+        run: |
+          python3 scripts/manifest_guard.py --selftest
+          python3 scripts/manifest_guard.py
       - name: Abhängigkeiten für Cloudflare-Laufzeit installieren
         working-directory: cloudflare/automation-takt
         run: npm ci --ignore-scripts --no-audit --no-fund
