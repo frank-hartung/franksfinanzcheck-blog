@@ -1,0 +1,8 @@
+{
+  "name": "blog-automation-takt-tests",
+  "private": true,
+  "version": "1.0.0",
+  "devDependencies": {
+    "miniflare": "4.20251210.0"
+  }
+}

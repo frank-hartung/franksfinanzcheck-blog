@@ -13,6 +13,10 @@ direkt veröffentlicht und kein historischer Tag rückdatiert.
 
 - Feste Repository-/Workflow-Allowlist, kein HTTP-Endpunkt und kein vom Aufrufer
   wählbares Ziel. Separater Worker: bestehende produktive Worker unverändert.
+- Ausgehende Anfragen folgen keinen Weiterleitungen: `redirect: manual` wird
+  von Workers unterstützt; jede 3xx-Antwort gilt als Fehler. Das schützt auch
+  GitHub-Token und Healthchecks-URL vor Weitergabe an ein Redirect-Ziel.
+  Neben Node-Tests prüft CI die Request-Erzeugung im echten workerd.
 - Aktiver Workflow und lesbares Laufbuch auf `main` sind Voraussetzung; Fehler,
   deaktivierte Workflows oder ungültige Antworten führen nicht zu Dispatches.
   Laufende/queued/wartende Läufe unterdrücken eine Auslösung, auch wenn sie

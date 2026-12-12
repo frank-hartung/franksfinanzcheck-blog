@@ -94,7 +94,7 @@ test('Monitoring nur nach erfolgreichem Tick und ohne GitHub-Token', async () =>
   await monitoredTick({ storage: storage(), fetchFn, token: 'test-secret', heartbeatUrl: HEARTBEAT, now: NOW, log: silent });
   assert.equal(calls.length, 1);
   assert.equal(calls[0].method, 'POST');
-  assert.equal(calls[0].redirect, 'error');
+  assert.equal(calls[0].redirect, 'manual');
   assert.ok(!JSON.stringify(calls).includes('test-secret'));
 });
 test('Monitoring-Fehler und fremde URLs sind fail-closed und geben keine Secrets aus', async () => {
@@ -169,4 +169,43 @@ test('Anfragevorbereitung und Fetch sind getrennt diagnostizierbar', async () =>
   const output = JSON.parse(logs[0]);
   assert.ok(output.results.every(result => result.detail === 'anfrage-vorbereitung' && result.type === 'TypeError'));
   assert.ok(!JSON.stringify(output).includes('sensitive-credential'));
+});
+
+
+test('GitHub-Weiterleitung wird nicht verfolgt und löst keinen Heartbeat aus', async () => {
+  const calls = [];
+  await assert.rejects(monitoredTick({ storage: storage(), token: 'test-secret', heartbeatUrl: HEARTBEAT, now: NOW,
+    fetchFn: async (url, options) => {
+      calls.push({url, options});
+      return new Response(null, {status: 302, headers: {Location: 'https://evil.test/'}});
+    }, log: silent,
+  }));
+  assert.equal(calls.length, 2);
+  assert.ok(calls.every(c => c.options.redirect === 'manual' && c.url.startsWith('https://api.github.com/')));
+});
+test('Dispatch-Weiterleitung bleibt Fehler und der Cooldown bleibt bestehen', async () => {
+  const store = storage(); const calls = [];
+  const fetchFn = async (url, options) => {
+    calls.push({url, options});
+    if (options.method === 'POST') return new Response(null, {status: 307, headers: {Location: 'https://evil.test/'}});
+    return Response.json(url.includes('/runs?') ? {workflow_runs: []} : {state: 'active'});
+  };
+  await assert.rejects(tick({storage: store, fetchFn, token: 'test-secret', now: NOW, log: silent}));
+  assert.equal(calls.filter(c => c.options.method === 'POST').length, 2);
+  assert.ok(calls.every(c => c.options.redirect === 'manual' && c.url.startsWith('https://api.github.com/')));
+  const second = await tick({storage: store, fetchFn, token: 'test-secret', now: NOW+60_000, log: silent});
+  assert.deepEqual(second.map(x => x.state), ['wartezeit', 'wartezeit']);
+  assert.equal(calls.filter(c => c.options.method === 'POST').length, 2);
+});
+test('Weiterleitung beim Monitoring ist ein Fehler und wird nicht verfolgt', async () => {
+  const h = harness({runs: [entry(1000)]}); const calls = [];
+  await assert.rejects(monitoredTick({storage:storage(), token:'test-secret', heartbeatUrl:HEARTBEAT, now:NOW, log:silent,
+    fetchFn: async (url, options) => {
+      calls.push({url, options});
+      return url === HEARTBEAT ? new Response(null, {status:302, headers:{Location:'https://evil.test/'}}) : h.fetchFn(url, options);
+    },
+  }), /Monitoring-Signal fehlgeschlagen/);
+  assert.equal(calls.filter(c => c.url === HEARTBEAT).length, 1);
+  assert.ok(calls.every(c => c.options.redirect === 'manual'));
+  assert.ok(calls.every(c => c.url !== 'https://evil.test/'));
 });
