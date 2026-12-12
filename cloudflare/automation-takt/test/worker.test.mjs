@@ -125,6 +125,7 @@ test('Transportdiagnose meldet Phase und feste Fehlerklasse, nie den Fehlertext'
   for (const result of output.results) {
     assert.equal(result.phase, 'workflow-abruf');
     assert.equal(result.type, 'TypeError');
+    assert.equal(result.detail, 'fetch-aufruf');
     assert.equal(result.message, 'Transport- oder Speicherfehler');
   }
   assert.ok(!JSON.stringify(output).includes(secret));
@@ -136,4 +137,36 @@ test('Unlesbares JSON ist als eigene Phase und Fehlerklasse sichtbar', async () 
   const result = JSON.parse(logs[0]).results[0];
   assert.equal(result.phase, 'workflow-json');
   assert.equal(result.type, 'SyntaxError');
+});
+
+
+test('Fehlerhaftes Tokenformat wird ohne Abruf oder Heartbeat erkannt und geheim gehalten', async () => {
+  for (const secret of ['private\nvalue', 'private value', 'private\u0000value', 'privateävalue']) {
+    const logs = [];
+    let calls = 0;
+    await assert.rejects(monitoredTick({ storage: storage(), token: secret, heartbeatUrl: HEARTBEAT, now: NOW,
+      fetchFn: async () => { calls++; throw new Error(secret); }, log: { log: x => logs.push(x) },
+    }));
+    assert.equal(calls, 0);
+    const output = JSON.parse(logs[0]);
+    assert.ok(output.results.every(result => result.detail === 'token-format' && result.phase === 'workflow-abruf'));
+    assert.ok(!JSON.stringify(output).includes(secret));
+    assert.ok(!JSON.stringify(output).includes('private'));
+  }
+});
+
+test('Anfragevorbereitung und Fetch sind getrennt diagnostizierbar', async () => {
+  const original = globalThis.Request;
+  const logs = [];
+  let calls = 0;
+  try {
+    globalThis.Request = class { constructor() { throw new TypeError('sensitive-credential'); } };
+    await assert.rejects(tick({ storage: storage(), token: 'sensitive-credential', now: NOW,
+      fetchFn: async () => { calls++; }, log: { log: x => logs.push(x) },
+    }));
+  } finally { globalThis.Request = original; }
+  assert.equal(calls, 0);
+  const output = JSON.parse(logs[0]);
+  assert.ok(output.results.every(result => result.detail === 'anfrage-vorbereitung' && result.type === 'TypeError'));
+  assert.ok(!JSON.stringify(output).includes('sensitive-credential'));
 });

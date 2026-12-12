@@ -88,7 +88,7 @@ Deine **finanzielle Reserve** gehört nicht auf das normale Girokonto. Dort gibs
 
 Es trennt den Notgroschen klar vom täglichen Konsum. Du kommst innerhalb von einem Werktag an dein Geld. Gleichzeitig nutzt du die aktuellen **tagesgeld Zinsen**. Auch wenn die Zinsen sich ändern, ist jeder Euro Ertrag gut. Auf dem Gehaltskonto bekommst du meist gar nichts.
 
-**Falls du ein Angebot prüfen möchtest:** Beim [Tagesgeldangebot der C24 Bank (Affiliate-Link)](/go/tagesgeld/) gelten die Konditionen direkt vor dem Abschluss. Achte beim Vergleich der Konten immer auf den Schutz der Einlagen. In der EU ist dein Guthaben bis zu einer festen Grenze gesetzlich sicher.
+**Falls du ein Angebot prüfen möchtest:** Beim [Tagesgeldangebot der C24 Bank (Affiliate-Link)](/go/tagesgeld/) gelten die Konditionen direkt vor dem Abschluss. Achte bei der Auswahl deines Kontos immer auf den Schutz der Einlagen. In der EU ist dein Guthaben bis zu einer festen Grenze gesetzlich sicher.
 
 Das ist für einen Baustein der Sicherheit sehr wichtig. Stecke dieses Geld nicht in Aktien oder Fonds. Diese Anlagen sind für den Aufbau von Vermögen über viele Jahre gedacht. Bei einem Notfall willst du keine Anteile mit Verlust verkaufen müssen.
 

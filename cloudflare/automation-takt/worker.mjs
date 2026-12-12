@@ -8,19 +8,49 @@ const TARGETS = Object.freeze([
 const COOLDOWN_MS = 40 * 60_000;
 const TIMEOUT_MS = 3_000; // 6 HTTP calls max: below Durable Object 30s block limit.
 
+// Only fixed stage labels are logged; never retain or expose a cause or token.
+class RequestDiagnostic extends Error {
+  constructor(stage, type = 'other') {
+    super('GitHub-Anfrage fehlgeschlagen');
+    this.stage = stage;
+    this.diagnosticType = type;
+  }
+}
+const errorType = error => {
+  const name = error && typeof error.name === 'string' ? error.name : '';
+  return ['TypeError', 'SyntaxError', 'TimeoutError', 'AbortError'].includes(name) ? name : 'other';
+};
+
 async function request(fetchFn, token, path, options = {}) {
-  const response = await fetchFn(API + path, {
-    ...options,
-    headers: {
-      'Accept': 'application/vnd.github+json',
-      'Authorization': `Bearer ${token}`,
-      'User-Agent': 'blog-automation-takt',
-      'X-GitHub-Api-Version': '2022-11-28',
-      ...(options.headers || {}),
-    },
-    signal: AbortSignal.timeout(TIMEOUT_MS),
-    redirect: 'error',
-  });
+  // GitHub bearer tokens must not contain whitespace, control or non-ASCII
+  // characters. Do not trim: silently changing a credential hides the cause.
+  if (!/^[\x21-\x7e]+$/.test(token)) throw new RequestDiagnostic('token-format');
+  let requestOptions;
+  try {
+    requestOptions = {
+      ...options,
+      headers: {
+        'Accept': 'application/vnd.github+json',
+        'Authorization': `Bearer ${token}`,
+        'User-Agent': 'blog-automation-takt',
+        'X-GitHub-Api-Version': '2022-11-28',
+        ...(options.headers || {}),
+      },
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+      redirect: 'error',
+    };
+    // Validate request creation before network I/O; discard the object and
+    // never log its headers. fetch still receives the existing testable API.
+    new Request(API + path, requestOptions);
+  } catch (error) {
+    throw new RequestDiagnostic('anfrage-vorbereitung', errorType(error));
+  }
+  let response;
+  try {
+    response = await fetchFn(API + path, requestOptions);
+  } catch (error) {
+    throw new RequestDiagnostic('fetch-aufruf', errorType(error));
+  }
   if (!response.ok) throw new Error(`GitHub HTTP ${response.status}`);
   return response;
 }
@@ -84,9 +114,9 @@ export async function tick({ storage, fetchFn, token, now = Date.now(), log = co
       // Fixed phase and error-class allowlists make the failed operation
       // diagnosable without exposing request headers, URL, exception text or
       // response bodies. Unknown error names collapse to "other".
-      const name = error && typeof error.name === 'string' ? error.name : '';
-      const type = ['TypeError', 'SyntaxError', 'TimeoutError', 'AbortError'].includes(name) ? name : 'other';
-      results.push({ workflow: target.file, state: 'fehler', message, phase, type });
+      const type = error instanceof RequestDiagnostic ? error.diagnosticType : errorType(error);
+      const detail = error instanceof RequestDiagnostic ? { detail: error.stage } : {};
+      results.push({ workflow: target.file, state: 'fehler', message, phase, type, ...detail });
     }
   }
   log.log(JSON.stringify({ component: 'blog-automation-takt', results }));

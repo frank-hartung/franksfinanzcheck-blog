@@ -2,12 +2,12 @@
 
 _Stand 2026-12-12 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**349 offene Befunde auf 103 Seiten · davon 51 Live-Seiten mit 132 Befunden · ältester 43 Tage · Frist 14 Tage.**
+**345 offene Befunde auf 102 Seiten · davon 51 Live-Seiten mit 132 Befunden · ältester 43 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 349 |
-| Seiten betroffen | 103 (davon live: 51) |
+| Offene Befunde | 345 |
+| Seiten betroffen | 102 (davon live: 51) |
 | Text seit dem Befund geändert | 233 |
 | Altbestand ohne Fassungs-Hash | 5 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
@@ -35,7 +35,7 @@ _Stand 2026-12-12 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 238 von 349 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 238 von 345 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -1751,24 +1751,6 @@ Seite: `2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken`
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1c3b312ea78cfd6b7026 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9c5588a2756c7e523d84 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a94cc3c5c90095a1e19f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen` · nicht im Live-Bestand · 4 Befund(e)
-
-Seite: `2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `6bc73d71d1f55462d8de` | praezision | 1 T | Text unverändert seit dem Befund | Der Lieferstopp durch grüüün erfolgte zum 31.10.2026; die zuvor beworbene Preisgarantie betrug zehn Jahre. | – |
-| `9b58d0e1ff3edbaa3971` | praezision | 1 T | Text unverändert seit dem Befund | Die Sammelklage gegen ExtraEnergie war bereits erfolgreich; das OLG Hamm bestätigte am 06.10.2026 die Unzulässigkeit der Preiserhöhungen von 2022. | – |
-| `d769e745478d5c9de898` | luecke | 1 T | Text unverändert seit dem Befund | Die allgemeine Übersichtsseite der Bundesnetzagentur belegt keine konkreten Fristen oder Stichtage für den 24-Stunden-Wechsel. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `fada250681f4b3454750` | luecke | 1 T | Text unverändert seit dem Befund | Laut vzbv-Gutachten kennen 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht, was die Relevanz der Tarifprüfung unterstreicht. | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6bc73d71d1f55462d8de --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9b58d0e1ff3edbaa3971 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden d769e745478d5c9de898 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden fada250681f4b3454750 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-09-wlan-verbessern-mesh-system-oder-repeater-im-check` · nicht im Live-Bestand · 3 Befund(e)
