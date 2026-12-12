@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 20:21:30 UTC",
+ "generated_at": "2026-12-12 19:11:06 UTC",
  "exit_code": 0,
  "modus": "FIX",
- "checked_articles": 169,
- "checked_links": 390,
+ "checked_articles": 170,
+ "checked_links": 391,
  "healed_count": 0,
  "healed": [],
  "findings": [
@@ -87,7 +87,7 @@
   {
    "code": "IW2",
    "slug": "2026-11-25-balkonkraftwerk-der-einfache-einstieg-in-die-solarenergie",
-   "line": 10,
+   "line": 8,
    "route": "allgemein",
    "slot": "top",
    "owner": "human",
@@ -98,7 +98,7 @@
   {
    "code": "IW2",
    "slug": "2026-11-25-balkonkraftwerk-der-einfache-einstieg-in-die-solarenergie",
-   "line": 45,
+   "line": 44,
    "route": "allgemein",
    "slot": "mid",
    "owner": "human",
@@ -109,7 +109,7 @@
   {
    "code": "IW2",
    "slug": "2026-11-25-balkonkraftwerk-der-einfache-einstieg-in-die-solarenergie",
-   "line": 108,
+   "line": 99,
    "route": "allgemein",
    "slot": "end",
    "owner": "human",
@@ -219,7 +219,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
-   "line": 78,
+   "line": 65,
    "route": "dsl",
    "slot": "mid",
    "owner": "human",
@@ -273,7 +273,18 @@
   },
   {
    "code": "IW2",
-   "slug": "2026-12-10-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "slug": "2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel",
+   "line": 109,
+   "route": "allgemein",
+   "slot": "end",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-12-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
    "line": 18,
    "route": "reisen",
    "slot": "top",
