@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T20:06:22Z",
-  "modus": "kandidaten",
-  "commit": "5af43e9352258ca993a2a55c67841bab7c483dcf",
+  "generated_at": "2026-12-12T20:41:04Z",
+  "modus": "live",
+  "commit": "dc91505fd2dee2feed53f104b15f35e53388b81c",
   "kapazitaet": {
     "stichtag": "2026-12-12",
     "basis": "2026-12-12",
     "projiziert": false,
     "artikel": 169,
-    "faellig": 8,
+    "faellig": 7,
     "ueberfaellig": 0,
     "ueberfaellig_max_tage": 0,
     "naechste_frist": {
@@ -50,7 +50,7 @@
     "empfohlenes_budget": 11,
     "empfehlung_erreicht": true,
     "hartes_limit": 23,
-    "spitze_geprueft": 52
+    "spitze_geprueft": 54
   },
   "ursachen": [
     {
@@ -65,7 +65,6 @@
         "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden",
         "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
         "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
-        "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke",
         "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
         "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
@@ -94,14 +93,11 @@
         "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
         "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung",
         "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen",
-        "2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken",
         "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck",
         "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
         "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt",
-        "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
         "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
         "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
-        "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick",
         "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
         "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks",
         "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
@@ -112,7 +108,7 @@
         "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten"
       ],
-      "anzahl": 51
+      "anzahl": 47
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -179,26 +175,25 @@
     }
   ],
   "befundlage": {
-    "offen": 345,
-    "seiten": 102,
-    "live_befunde": 132,
-    "live_seiten": 51,
-    "ueberholt": 233,
+    "offen": 343,
+    "seiten": 99,
+    "live_befunde": 127,
+    "live_seiten": 47,
+    "ueberholt": 221,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 43,
     "frist_tage": 14,
-    "ueber_frist": 192,
+    "ueber_frist": 177,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
-      "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": 5,
-      "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 3,
+      "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": 9,
+      "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
       "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 3,
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 2,
-      "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke": 3,
       "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 4,
-      "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet": 4,
-      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 4,
+      "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet": 8,
+      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 6,
       "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet": 2,
       "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause": 2,
       "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": 2,
@@ -224,19 +219,16 @@
       "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": 2,
       "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": 1,
       "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen": 2,
-      "2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken": 1,
       "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck": 1,
       "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt": 1,
       "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt": 2,
-      "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten": 1,
-      "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": 4,
+      "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": 2,
       "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": 1,
-      "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick": 1,
-      "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": 4,
-      "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": 2,
-      "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": 3,
+      "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": 3,
+      "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": 1,
+      "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": 1,
       "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": 2,
-      "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 3,
+      "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 2,
       "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": 12,
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
       "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3,
@@ -309,12 +301,12 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "16bb1371279728518137 (luecke): Der relevante Regulierungsrahmen (geplante Weiterentwicklung laut Koalitionsvertrag) wird trotz Relevanz für den Elementarschutz nicht erwähnt.; 48fbfe3b9bdd07aaeda8 (luecke): Die genannten Schadenssummen für Rückstau und Einbruch sind Referenzwerte ohne Beleg in den aktuellen Marktdaten der Fundstellen.; 4abc18b945a7bc79fb33 (luecke): Das Ausmaß der Versicherungslüc"
+          "detail": "16bb1371279728518137 (luecke): Der relevante Regulierungsrahmen (geplante Weiterentwicklung laut Koalitionsvertrag) wird trotz Relevanz für den Elementarschutz nicht erwähnt.; 1bcb2c33b9d490854f3a (praezision): Die Relevanz des Elementarschutzes lässt sich konkretisieren: Rund acht Millionen Wohngebäude in Deutschland sind aktuell nicht gegen Naturgefahren versichert.; 48fbfe3b9bdd07aaeda8 (luecke"
         }
       ]
     },
     "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": {
-      "sha256": "f844c911d647376418b076950aaaac984acaf6f154999ace9553ecd8925e1daf",
+      "sha256": "69f08d67b5c2703173b9b654100e76a487648d1a0076da50043364295824a209",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -334,7 +326,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "77520584b5afd8ebd7f7 (luecke): Es wird angegeben, dass der Kurs am Automaten häufig über dem Referenzkurs der Bank liegt, jedoch fehlt ein Beleg dafür.; a3be3d50280d4fe0a1d8 (luecke): Der Artikel behauptet, dass der Betreiber des Automaten ein eigenes Entgelt verlangt, ohne dafür eine Quelle anzugeben.; d6cc7bae16dead3e610b (praezision): Die Empfehlung, nur Automaten von Banken und nicht von Aufst"
+          "detail": "1d4095501e717fb30d7b (luecke): Der Hinweis auf einen „Wochenend‑Effekt“ bei Devisenkursen wird ohne Quellenangabe gemacht."
         }
       ]
     },
@@ -432,13 +424,13 @@
       ]
     },
     "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke": {
-      "sha256": "2b27e53be8b6a462ca337520adba5eb65b9da6dc202bf01558e25850769c21ed",
-      "urteil": "blockiert",
+      "sha256": "3e9584498e22b88662f20838e25bc8d6599460f64ad2c0e9b153ffa859f35c3a",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -447,14 +439,7 @@
       },
       "naechste_pruefung": "2027-01-04",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "29eea3c457afaba3d7bd (luecke): Ein Wechsel zum modernen Provider bringt oft über 350 € in 24 Monaten; das ist eine Modellannahme.; 8a0df5531569ec042ec4 (praezision): Ein freier Standplatz steigert den Empfang um bis zu 40 %.; bda1b543db068b3e00ff (luecke): Im Check: Du zahlst jeden Monat rund 45 € für einen schnellen Anschluss; das ist ein Modellwert."
-        }
-      ]
+      "checks": []
     },
     "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": {
       "sha256": "d25ec05cdf4e7c9026a109208bbf0e36fee2449cc0e32fbe0a8ed96edd971808",
@@ -520,7 +505,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "7209e2ad7a97835dcfe9 (luecke): „Darum nennen Fachleute sie unverzichtbar.“; 75cf7b56a46553b69cc2 (luecke): Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr).; b30ff6bb0e30b34853b6 (luecke): Kosten für den Austausch einer Schließanlage können ca. 3.000 € bis 15.000 € betragen.; f66e2859fec38cf18b98 (luecke): Der Schutz kostet nur wenige Euro im Monat."
+          "detail": "2ce80e59004cbd9e77d3 (praezision): Die Erwähnung eines „Testsiegers“ ohne Nennung der zugrunde liegenden Messung oder des konkreten Vergleichszeitraums ist ein Pauschalurteil ohne belegte Datenbasis.; 4596ec48238e7de46a59 (luecke): Die genannten Jahresbeiträge für 2026 (z. B. Single 45–75 €) sind Marktdaten ohne Quellenbeleg; die allgemeine Themenübersicht des GDV bietet keine Grundlage für diese "
         }
       ]
     },
@@ -545,7 +530,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "7890acbc296922e688ac (praezision): Die Deklaration als \"wichtigste Vergleichsregel\" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.; a4bf64b9c8e925f6b4a1 (luecke): Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes; laut vzbv sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Elementarschäden"
+          "detail": "7890acbc296922e688ac (praezision): Die Deklaration als \"wichtigste Vergleichsregel\" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.; 801e27d72e94324054bb (praezision): Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterere"
         }
       ]
     },
@@ -681,7 +666,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": {
@@ -1235,7 +1220,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "RD1-duplikate",
@@ -1578,7 +1563,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1689,12 +1674,12 @@
     },
     "2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken": {
       "sha256": "8fccbebdce7d61253754a9b65a4691b1d890571b443e0a24b73f6c67f55a584d",
-      "urteil": "blockiert",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1703,17 +1688,10 @@
       },
       "naechste_pruefung": "2026-12-31",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "a10511ed618384aa7b88 (luecke): Der Artikel nennt keine regulatorischen Vorgaben oder Zertifizierungen (z. B. CE‑Kennzeichnung, Sicherheitsanforderungen) für Smart‑Home‑Geräte, obwohl solche Vorgaben von der Bundesnetzagentur beschrieben werden."
-        }
-      ]
+      "checks": []
     },
     "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck": {
-      "sha256": "71c82846637b06b810907ef648bcb17e050922a421cdf5ca585ef3f4903d8caa",
+      "sha256": "cbcd1d165f12f3f72618b9df890f0f841d0dbe88bbf7600f84e197fb9155e71b",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1733,7 +1711,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "a74029dd4e284794d697 (luecke): Eine separate Meldung beim Netzbetreiber ist im Standardfall nicht mehr nötig."
+          "detail": "c45ea4bb1a6f2330679a (luecke): Keine bundesweite Zuschusspflicht: Zuschüsse kommen, wenn überhaupt, von Städten, Gemeinden oder Ländern."
         }
       ]
     },
@@ -1807,12 +1785,12 @@
     },
     "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten": {
       "sha256": "8e9a4a0e66debff0c2ab8ca198ae17e955e4f9a21a6ecd624aa977895926c16b",
-      "urteil": "blockiert",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1821,14 +1799,7 @@
       },
       "naechste_pruefung": "2027-01-09",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "985f506ee04087bf7253 (luecke): Angabe, dass ein Wechsel von Energieeffizienzklasse F zu C über 2.000 € Jahresersparnis bringt, ist unbelegt."
-        }
-      ]
+      "checks": []
     },
     "2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle": {
       "sha256": "6c464c548824b5b108f42adf1cbbca85536812357c6eb8d20d1b605c4e34c152",
@@ -1869,7 +1840,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "160952f2b75799295e08 (praezision): Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht.; 19ab248b17415c73edfb (luecke): Thermostat um 1 °C senken | 4 % – 6 % der Heizkosten; 6aaff85e3a7591d0c5b2 (luecke): für dich entstehen keine Mehrkosten; b7469099f04c0a8ccca5 (luecke): Der Referenzwe"
+          "detail": "160952f2b75799295e08 (praezision): Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht.; b7469099f04c0a8ccca5 (luecke): Der Referenzwert von 6 % Heizkostenersparnis wird der Verbraucherzentrale zugeschrieben, findet sich jedoch in keiner der bereitgestellten Fachquellen der VZBV."
         }
       ]
     },
@@ -1900,12 +1871,12 @@
     },
     "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick": {
       "sha256": "5dfde0a81a70fa650b0e776e8dccdd8ac433b118a170e8ab3c61390e73b49169",
-      "urteil": "blockiert",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1914,14 +1885,7 @@
       },
       "naechste_pruefung": "2027-01-01",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "1eae5c7e2bbd95a3362c (luecke): Tabelle mit konkreten kWh‑Werten und Euro‑Ersparnissen für neue vs. alte Geräte."
-        }
-      ]
+      "checks": []
     },
     "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": {
       "sha256": "2650e9fe6742cee2190119ca41dcfe48cbaaa7d853d707d4ca81f1f4b783a7a8",
@@ -1944,7 +1908,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "04ae33652c1c5eb4e2b8 (luecke): Ein kurzer Check spart dir oft mehrere hundert Euro im Jahr.; 5223a3c7287ff81939cd (luecke): Faustregel: ... mehr als 5 % deines Nettoeinkommens ... Meist sinken diese Kosten um über 80 %; 9800545ae945ec280b34 (luecke): Ein Wechsel ist für dich in der Regel komplett kostenlos als Beispielwert.; bc0e4f2eb357a682c674 (luecke): Bei einem normalen Einkommen sollten die G"
+          "detail": "04ae33652c1c5eb4e2b8 (luecke): Ein kurzer Check spart dir oft mehrere hundert Euro im Jahr.; 5223a3c7287ff81939cd (luecke): Faustregel: ... mehr als 5 % deines Nettoeinkommens ... Meist sinken diese Kosten um über 80 %; bc0e4f2eb357a682c674 (luecke): Bei einem normalen Einkommen sollten die Gebühren fast Null sein."
         }
       ]
     },
@@ -1969,12 +1933,12 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "0d1977a0b6a7b59136f2 (praezision): Die Bezeichnung als 'beste Tarife' ist ein Superlativ ohne messbare Daten oder eigene Vergleichsmetrik.; d7c301604b02d49e8d65 (luecke): Der behauptete Budgetanteil von 30 % für Energie ist ein spezifischer Marktwert, der in der angegebenen Quelle nicht vorkommt."
+          "detail": "0d1977a0b6a7b59136f2 (praezision): Die Bezeichnung als 'beste Tarife' ist ein Superlativ ohne messbare Daten oder eigene Vergleichsmetrik."
         }
       ]
     },
     "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": {
-      "sha256": "4bd5994900d1e794cae7c4f359305b5d694b64662c48a456159adbdd6b7ebead",
+      "sha256": "94bcfdd0286c91197400d6a766be060d8131219ec9f5befb489eeac8fa649e42",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1994,13 +1958,13 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "3bfeb0118af92a780a47 (luecke): Bei 5 % Rendite im Jahr entstehen rund 30.000 € – keine Quelle für die angenommene Rendite angegeben.; ed2161154dcee85da1ee (luecke): Angabe, dass die Einrichtung eines Sparplans meist weniger als 15 Minuten dauert, fehlt belegt.; f593fe21275bd9dcefef (luecke): Behauptung, dass einige Broker bereits ab 1 € monatlich starten, ohne Quelle."
+          "detail": "ed2161154dcee85da1ee (luecke): Angabe, dass die Einrichtung eines Sparplans meist weniger als 15 Minuten dauert, fehlt belegt."
         },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
           "wirkung": "warnung",
-          "detail": "Zeichenlänge unter-optimum (10427 Zeichen, Optimum 12.000–18.000)"
+          "detail": "Zeichenlänge unter-optimum (10453 Zeichen, Optimum 12.000–18.000)"
         }
       ]
     },
@@ -2048,7 +2012,7 @@
       ]
     },
     "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": {
-      "sha256": "05919205a73f6de9d7af97a1f791581c719d0c65552b198543b7e8b7d014c3c1",
+      "sha256": "9a0d94def4f07810c90d2b659c17ff1542427572c8717840ddad56caf491bcbc",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2068,7 +2032,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "381dd90113dd1ee72f39 (praezision): Das Versprechen, 'alle Gebühren' auf Portalen zu sehen, ist ohne Messgröße unpräzise, da Portale systembedingt nur eine Marktauswahl zeigen.; 6f4b591e9cadb27adf49 (luecke): Bei der Erwähnung von Stornierungen durch Airlines fehlt der Hinweis auf den rechtlichen Rahmen (z. B. EU-Fluggastrechte).; cf60024b74a5e86b50c0 (luecke): Die statistische Aussage zur Preisgün"
+          "detail": "4483a81dd1c292034cd0 (praezision): Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ ohne messbare Daten oder konkrete Preisbeispiele.; cf60024b74a5e86b50c0 (luecke): Die statistische Aussage zur Preisgünstigkeit von Dienstag und Mittwoch ist eine Marktprognose ohne Beleg in der genannten Quelle."
         }
       ]
     },
