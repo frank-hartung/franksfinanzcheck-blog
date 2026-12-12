@@ -1,5 +1,5 @@
-generated_at: '2026-12-11T20:05:55Z'
-day: '2026-12-11'
+generated_at: '2026-12-12T18:55:04Z'
+day: '2026-12-12'
 mode: deterministic
 teams:
   trending:
@@ -251,61 +251,60 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: DSL-Tarife mit hoher Geschwindigkeit vergleichen
-    pillar: internet-dsl
-    signal: niche_hook
-    source: topics:DSL-Tarife mit hoher Geschwindigkeit vergleichen
-    score: 0.55
-    keywords:
-    - DSL-Tarif
-    - Internetgeschwindigkeit
-    - Tarife vergleichen
-  - topic: Günstige Flüge für den Spätsommer finden
-    pillar: mietwagen
-    signal: niche_hook
-    source: topics:Günstige Flüge für den Spätsommer finden
-    score: 0.55
-    keywords:
-    - Günstige Flüge für den Spätsommer finden
-    - Flugtickets günstig
-    - Flugvergleich
-    - Reisebudget sparen
-  - topic: Günstigen Mietwagen für den Urlaub buchen
-    pillar: mietwagen
-    signal: niche_hook
-    source: topics:Günstigen Mietwagen für den Urlaub buchen
-    score: 0.55
-    keywords:
-    - Mietwagen buchen
-    - Günstige Mietwagen
-    - Mietwagen Vergleich
-  - topic: 'Internettarif kündigen: Fristen und Fallstricke im Überblick'
-    pillar: internet-dsl
-    signal: niche_hook
-    source: 'topics:Internettarif kündigen: Fristen und Fallstricke im Überblick'
-    score: 0.55
-    keywords:
-    - Internetvertrag kündigen
-    - Kündigungsfrist DSL
-    - Vertragsfalle Internet
-  - topic: 'Smart Home: Diese Geräte sparen wirklich Strom'
+  - topic: 'Balkonkraftwerk: Der einfache Einstieg in die Solarenergie'
     pillar: strom-sparen
     signal: niche_hook
-    source: 'topics:Smart Home: Diese Geräte sparen wirklich Strom'
+    source: 'topics:Balkonkraftwerk: Der einfache Einstieg in die Solarenergie'
     score: 0.55
     keywords:
-    - Smart Home
-    - Energie sparen
-    - Smarte Steckdosen
-  - topic: 'Stromanbieter wechseln: Tarife prüfen und Kosten senken'
-    pillar: strom-sparen
+    - Balkonkraftwerk
+    - Mini-Solaranlage
+    - Stecker-Solargerät
+  - topic: Günstige Internet-Tarife für Zuhause finden
+    pillar: internet-dsl
     signal: niche_hook
-    source: 'topics:Stromanbieter wechseln: Tarife prüfen und Kosten senken'
+    source: topics:Günstige Internet-Tarife für Zuhause finden
     score: 0.55
     keywords:
-    - Stromanbieter wechseln
-    - Stromvergleich
-    - Stromkosten senken
+    - Internet-Tarife
+    - Zuhause
+    - Günstig
+  - topic: Günstige Kredite für deine Finanzierung finden
+    pillar: konto-karten
+    signal: niche_hook
+    source: topics:Günstige Kredite für deine Finanzierung finden
+    score: 0.55
+    keywords:
+    - Kredite
+    - Finanzierung
+    - günstig
+  - topic: Günstigen Ratenkredit mit Bestzins sichern
+    pillar: konto-karten
+    signal: niche_hook
+    source: topics:Günstigen Ratenkredit mit Bestzins sichern
+    score: 0.55
+    keywords:
+    - Kreditvergleich
+    - Ratenkredit günstig
+    - Umschuldung sparen
+  - topic: Jahreskosten fürs Auto minimieren
+    pillar: frugalismus
+    signal: niche_hook
+    source: topics:Jahreskosten fürs Auto minimieren
+    score: 0.55
+    keywords:
+    - Autokosten
+    - Versicherungen
+    - Kraftstoff
+  - topic: 'Router-Position optimieren: Mehr Empfang ohne neues Gerät'
+    pillar: internet-dsl
+    signal: niche_hook
+    source: 'topics:Router-Position optimieren: Mehr Empfang ohne neues Gerät'
+    score: 0.55
+    keywords:
+    - Router Standort
+    - WLAN Empfang verbessern
+    - WLAN Tipps
 live_web:
   enabled: false
   findings: []
