@@ -11981,3 +11981,67 @@ entscheidungen:
     der ''Unternehmenspflichten'' nicht genannt. Der Befund kritisiert ein fehlendes
     Thema, nicht eine falsche Aussage im Text, daher ist keine Korrektur nötig. [KI-Autopilot
     (groq); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_ursprung_slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_id: 6bc73d71d1f55462d8de
+  befund_fassung: de8e2e4a222f851261b37df9c9277d1c46e6a53ab801619dc758a465ad5a49a5
+  geprueft_fassung: 5b6e99fbd194fee0798266343d49ad82857dc4366d15e9e7d534af8b4e05400d
+  typ: praezision
+  beanstandung: Der Lieferstopp durch grüüün erfolgte zum 31.10.2026; die zuvor beworbene
+    Preisgarantie betrug zehn Jahre.
+  beleg: https://www.verbraucherzentrale.de/verfahren/gr%C3%BC%C3%BC%C3%BCn
+  entschieden_von: Betreiber (Freigabe im Arena-Dialog)
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: false
+  begruendung: Die aktuelle Fassung beschreibt die angekündigte Liefereinstellung
+    trotz Preisgarantie ohne Aussage zu einem rechtskräftigen Ergebnis. Datum und
+    Garantiedauer sind für diese allgemeine Einordnung nicht erforderlich; die Verbraucherzentrale
+    nennt zehn Jahre und den angekündigten Lieferstopp zum 31.10.2026.
+- slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_ursprung_slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_id: 9b58d0e1ff3edbaa3971
+  befund_fassung: de8e2e4a222f851261b37df9c9277d1c46e6a53ab801619dc758a465ad5a49a5
+  geprueft_fassung: 5b6e99fbd194fee0798266343d49ad82857dc4366d15e9e7d534af8b4e05400d
+  typ: praezision
+  beanstandung: Die Sammelklage gegen ExtraEnergie war bereits erfolgreich; das OLG
+    Hamm bestätigte am 06.10.2026 die Unzulässigkeit der Preiserhöhungen von 2022.
+  beleg: https://www.verbraucherzentrale.de/verfahren/extraenergie
+  entschieden_von: Betreiber (Freigabe im Arena-Dialog)
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: false
+  begruendung: Die aktuelle Fassung verweist auf die abgelaufene Anmeldefrist und
+    behauptet kein rechtskräftiges Ergebnis. Die Verbraucherzentrale nennt die Revision
+    zum BGH und als Datum des OLG-Urteils den 05.10.2026, nicht den im Befund genannten
+    06.10.
+- slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_ursprung_slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_id: d769e745478d5c9de898
+  befund_fassung: de8e2e4a222f851261b37df9c9277d1c46e6a53ab801619dc758a465ad5a49a5
+  geprueft_fassung: 5b6e99fbd194fee0798266343d49ad82857dc4366d15e9e7d534af8b4e05400d
+  typ: luecke
+  beanstandung: Die allgemeine Übersichtsseite der Bundesnetzagentur belegt keine
+    konkreten Fristen oder Stichtage für den 24-Stunden-Wechsel.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html
+  entschieden_von: Betreiber (Freigabe im Arena-Dialog)
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: false
+  begruendung: Die tatsächlich als Q1 im Artikel verlinkte Bundesnetzagentur-Seite
+    zum Lieferantenwechsel belegt den technischen Stromwechsel ab 06.06.2025 binnen
+    24 Stunden an Werktagen und den Fortbestand vertraglicher Kündigungsfristen; der
+    Befund verweist auf eine andere allgemeine Übersichtsseite.
+- slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_ursprung_slug: 2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen
+  befund_id: fada250681f4b3454750
+  befund_fassung: de8e2e4a222f851261b37df9c9277d1c46e6a53ab801619dc758a465ad5a49a5
+  geprueft_fassung: 5b6e99fbd194fee0798266343d49ad82857dc4366d15e9e7d534af8b4e05400d
+  typ: luecke
+  beanstandung: Laut vzbv-Gutachten kennen 49 % der Haushalte den Unterschied zwischen
+    Grundversorgung und Sondervertrag nicht, was die Relevanz der Tarifprüfung unterstreicht.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/artikel.html
+  entschieden_von: Betreiber (Freigabe im Arena-Dialog)
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: false
+  begruendung: Die aktuelle Fassung unterscheidet Grundversorgung und Sondervertrag
+    knapp anhand der Bundesnetzagentur und verweist auf Kosten und Bedingungen. Die
+    genannte Umfragezahl ist für diese Erklärung nicht erforderlich und wird nicht
+    als Tatsache übernommen.
