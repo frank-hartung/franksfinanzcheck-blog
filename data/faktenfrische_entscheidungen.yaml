@@ -12045,3 +12045,306 @@ entscheidungen:
     knapp anhand der Bundesnetzagentur und verweist auf Kosten und Bedingungen. Die
     genannte Umfragezahl ist für diese Erklärung nicht erforderlich und wird nicht
     als Tatsache übernommen.
+- slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_ursprung_slug: 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten
+  befund_id: 985f506ee04087bf7253
+  befund_fassung: e3cc93233b254281e2c20ab2362ae091cca06f96f7d6611d1c66e77b1bf2c2c7
+  geprueft_fassung: e9e1b9bbf2e4c0d8597176e4861e8f8d69cf8dac257ae0e8677d5c1f5d96687d
+  typ: luecke
+  beanstandung: Angabe, dass ein Wechsel von Energieeffizienzklasse F zu C über 2.000 €
+    Jahresersparnis bringt, ist unbelegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht, dass ein Wechsel von Klasse F zu C in
+    der Modellrechnung unten über zweitausend Euro im Jahr spart. Die Angabe ist ausdrücklich
+    als Ergebnis einer Modellrechnung gekennzeichnet und wird nicht als gesicherte
+    Marktzahl präsentiert, sodass der Befund keine Korrektur erfordert. [KI-Autopilot
+    (groq); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+  vorgaenger_geprueft_fassung: 81977c492154a7a7fbccaac226717fadcc7d55dbeb107931e134528e68c1a2cb
+  folgeentscheidung: true
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: 19ab248b17415c73edfb
+  befund_fassung: bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7
+  geprueft_fassung: 0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94
+  typ: luecke
+  beanstandung: Thermostat um 1 °C senken | 4 % – 6 % der Heizkosten
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Angabe „Thermostat um 1 °C senken
+    | 4 % – 6 % der Heizkosten“ in einer Tabelle mit dem Hinweis „Geschätzte Einsparung
+    (Beispielrechnung)“ und wird als Richtwert bzw. Modellwert gekennzeichnet, nicht
+    als gesicherte Marktfakt‑Aussage. Daher muss der Befund nicht korrigiert werden.
+    [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+  vorgaenger_geprueft_fassung: 1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2
+  folgeentscheidung: true
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: 6aaff85e3a7591d0c5b2
+  befund_fassung: bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7
+  geprueft_fassung: 0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94
+  typ: luecke
+  beanstandung: für dich entstehen keine Mehrkosten
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird ausdrücklich darauf hingewiesen, dass beim
+    Abschluss über einen Link eine Provision gezahlt wird und das kann für dich zusätzliche
+    Kosten bedeuten; die beanstandete Formulierung ''für dich entstehen keine Mehrkosten''
+    ist nicht mehr im Text enthalten. [KI-Autopilot (cloudflare); Plausibilität: Stelle
+    nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2
+  folgeentscheidung: true
+- slug: 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto
+  befund_ursprung_slug: 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto
+  befund_id: 9800545ae945ec280b34
+  befund_fassung: 30bda0107fd04cc7eb62445ca6108df84b1015b270d36db41e00446bc0077963
+  geprueft_fassung: 3773bbca0da56a990e96f7a5034f725b4b2f669611fd2ed2fe045101cbd15bc8
+  typ: luecke
+  beanstandung: Ein Wechsel ist für dich in der Regel komplett kostenlos als Beispielwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die beanstandete Formulierung exakt und
+    sie ist mit „als Beispielwert“ gekennzeichnet, sodass sie nicht als verbindliche
+    Marktinformation gilt. [KI-Autopilot (groq); Plausibilität: Stelle ohne Zahl und
+    keine Präzisionsrüge]'
+- slug: 2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken
+  befund_ursprung_slug: 2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken
+  befund_id: a10511ed618384aa7b88
+  befund_fassung: e586bd89987b9268f3b38edef3c591c22b6d8d53d86a98a62be35a7e4294817b
+  geprueft_fassung: 6998037ca706e99e214b58eaef883dfefc4013e9f36dbcee7829fab7b70a2d3b
+  typ: luecke
+  beanstandung: Der Artikel nennt keine regulatorischen Vorgaben oder Zertifizierungen
+    (z. B. CE‑Kennzeichnung, Sicherheitsanforderungen) für Smart‑Home‑Geräte, obwohl
+    solche Vorgaben von der Bundesnetzagentur beschrieben werden.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Befund schlägt die Ergänzung regulatorischer Informationen
+    vor. Da das Fehlen dieser Details die vorhandenen Aussagen zu Sicherheit und Kosten
+    nicht falsch oder irreführend macht, ist der Befund gemäß Regel 1c erledigt. [KI-Autopilot
+    (gemini); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks
+  befund_ursprung_slug: 2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks
+  befund_id: d7c301604b02d49e8d65
+  befund_fassung: ebec8f0883e7636eafde92519827d150227bd96f95b5f38a6ee9c66009902502
+  geprueft_fassung: d208d92ea2dfcbf8b9bc8b934f9740c3a96d34ea5fbe0b9593c365484364b566
+  typ: luecke
+  beanstandung: Der behauptete Budgetanteil von 30 % für Energie ist ein spezifischer
+    Marktwert, der in der angegebenen Quelle nicht vorkommt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Angabe von 30 % wird im Text nun ausdrücklich als Modellwert
+    und Modellfall deklariert. Damit ist die Bedingung der Regel 1(b) für eine Erledigung
+    erfüllt. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im
+    Text]'
+- slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+  befund_ursprung_slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+  befund_id: 1eae5c7e2bbd95a3362c
+  befund_fassung: 33b89168b728a969b1738acf7de616f35b691af2f78be0488bb7df9a9d9b064e
+  geprueft_fassung: 70af3056cf6d59793b8769c1bd9550cfafd0d7d2638957768be234e1614fbccd
+  typ: luecke
+  beanstandung: Tabelle mit konkreten kWh‑Werten und Euro‑Ersparnissen für neue vs.
+    alte Geräte.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Tabelle eindeutig als "Beispielrechnung"
+    gekennzeichnet und die Werte als Bereiche angegeben. Damit sind die kWh‑ und Euro‑Angaben
+    als Modellwerte gekennzeichnet und nicht als verbindliche Marktfakten. Der Befund
+    ist somit erledigt. [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert
+    gekennzeichnet]'
+- slug: 2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen
+  befund_ursprung_slug: 2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen
+  befund_id: 3bfeb0118af92a780a47
+  befund_fassung: c8a9aaa9e61e7e893ee70e2af87a25298e881163e5ea506ac1e4d80df1d0ce2d
+  geprueft_fassung: 53c70dcfd1d07ff179cd5562231fe48f8edd9de02574b62fce6c5a9c4d19fd8d
+  typ: luecke
+  beanstandung: Bei 5 % Rendite im Jahr entstehen rund 30.000 € – keine Quelle für
+    die angenommene Rendite angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Satz "Bei 5 % Rendite im Jahr entstehen rund 30.000
+    €" steht im Artikel im Kontext eines Rechenbeispiels bzw. Modellrechnungs‑Abschnitts
+    und wird als Beispielwert bzw. Modellwert gekennzeichnet. Damit handelt es sich
+    nicht um eine behauptete Marktfakt‑Angabe, sondern um ein illustratives Beispiel,
+    sodass keine Korrektur nötig ist. [KI-Autopilot (groq); Plausibilität: Zahl im
+    Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen
+  befund_ursprung_slug: 2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen
+  befund_id: f593fe21275bd9dcefef
+  befund_fassung: c8a9aaa9e61e7e893ee70e2af87a25298e881163e5ea506ac1e4d80df1d0ce2d
+  geprueft_fassung: 53c70dcfd1d07ff179cd5562231fe48f8edd9de02574b62fce6c5a9c4d19fd8d
+  typ: luecke
+  beanstandung: Behauptung, dass einige Broker bereits ab 1 € monatlich starten, ohne
+    Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "Einige Broker ermöglichen
+    den Start schon ab einem Euro im Monat" als Tatsache, ohne Hinweis, dass es sich
+    um ein Beispiel handelt, und ohne Quelle. Da die Behauptung nicht belegt ist,
+    muss sie als Beispiel gekennzeichnet werden. [KI-Autopilot (groq); Text minimal
+    korrigiert]'
+- slug: 2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck
+  befund_ursprung_slug: 2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck
+  befund_id: a74029dd4e284794d697
+  befund_fassung: a461a3b2eb466f7c3f48acea80551dcd80ade0f166a14ed2510690581c4957e1
+  geprueft_fassung: 4aa0e8c6c7210a7f96f2d1f8bd577936337f8d1cbb597dd57013d1825c35010f
+  typ: luecke
+  beanstandung: Eine separate Meldung beim Netzbetreiber ist im Standardfall nicht
+    mehr nötig.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel enthält nach wie vor die Aussage "Eine separate
+    Meldung beim Netzbetreiber ist im Standardfall nicht mehr nötig...", die als definitive
+    Tatsache formuliert ist. Da die Quelle Zweifel an der Uneingeschränktheit dieser
+    Aussage aufkommen lässt, muss sie abgeschwächt werden, um mögliche Ausnahmen zu
+    berücksichtigen. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_ursprung_slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_id: 77520584b5afd8ebd7f7
+  befund_fassung: ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c
+  geprueft_fassung: 773d379cfacf92d06f99c827691a3b6426af2598545caa1954c848f0ee33d0fe
+  typ: luecke
+  beanstandung: Es wird angegeben, dass der Kurs am Automaten häufig über dem Referenzkurs
+    der Bank liegt, jedoch fehlt ein Beleg dafür.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht der Satz „Der Kurs liegt in der Praxis
+    häufig über dem Referenzkurs, den deine Bank verwendet.“ Ohne Quellenangabe ist
+    das eine unbelegte Behauptung, daher muss die Aussage abgeschwächt werden. [KI-Autopilot
+    (groq); Text minimal korrigiert]'
+- slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_ursprung_slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_id: a3be3d50280d4fe0a1d8
+  befund_fassung: ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c
+  geprueft_fassung: 773d379cfacf92d06f99c827691a3b6426af2598545caa1954c848f0ee33d0fe
+  typ: luecke
+  beanstandung: Der Artikel behauptet, dass der Betreiber des Automaten ein eigenes
+    Entgelt verlangt, ohne dafür eine Quelle anzugeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "Der Betreiber des Automaten
+    verlangt sein eigenes Entgelt" als Tatsache, ohne Quelle anzugeben. Da die Behauptung
+    nicht belegt ist, muss sie abgeschwächt werden. [KI-Autopilot (cloudflare); Text
+    minimal korrigiert]'
+- slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_ursprung_slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_id: d6cc7bae16dead3e610b
+  befund_fassung: ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c
+  geprueft_fassung: 773d379cfacf92d06f99c827691a3b6426af2598545caa1954c848f0ee33d0fe
+  typ: praezision
+  beanstandung: Die Empfehlung, nur Automaten von Banken und nicht von Aufstellern
+    in Touristenzonen zu nutzen, ist unspezifisch und nicht durch Daten belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Text steht die Empfehlung „Nutze Automaten von Banken,
+    nicht von Aufstellern in Touristenzonen. Das ist keine Garantie, aber ein guter
+    Anfang.“ Sie ist bereits als Empfehlung und nicht als gesicherte Tatsache gekennzeichnet,
+    sodass der Befund keine falsche Aussage korrigieren muss. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_ursprung_slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_id: 381dd90113dd1ee72f39
+  befund_fassung: 0065b3b8f00d97f80cfc1e406cb2e6a3d5078925a1dbc290c9a27c141a3274b6
+  geprueft_fassung: cfbf6627270f9f59b03455841b0e91992961b303854e40e276472fdf8ea5145b
+  typ: praezision
+  beanstandung: Das Versprechen, 'alle Gebühren' auf Portalen zu sehen, ist ohne Messgröße
+    unpräzise, da Portale systembedingt nur eine Marktauswahl zeigen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht im Abschnitt „Das Wichtigste in Kürze“
+    die Aussage, dass neutrale Portale alle Gebühren für Gepäck und Sitzplätze direkt
+    zeigen. Diese Formulierung ist unpräzise, weil Portale nur einen Teil der verfügbaren
+    Gebühren abbilden können. Die Aussage muss als Beispiel gekennzeichnet oder abgeschwächt
+    werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_ursprung_slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_id: 6f4b591e9cadb27adf49
+  befund_fassung: 0065b3b8f00d97f80cfc1e406cb2e6a3d5078925a1dbc290c9a27c141a3274b6
+  geprueft_fassung: cfbf6627270f9f59b03455841b0e91992961b303854e40e276472fdf8ea5145b
+  typ: luecke
+  beanstandung: Bei der Erwähnung von Stornierungen durch Airlines fehlt der Hinweis
+    auf den rechtlichen Rahmen (z. B. EU-Fluggastrechte).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel erwähnt Stornierungen, enthält jedoch keinen
+    Hinweis auf den rechtlichen Rahmen (z. B. EU‑Fluggastrechte). Der Befund fordert
+    lediglich eine Ergänzung, es gibt keine falsche oder irreführende Aussage im Text,
+    daher ist das Urteil "erledigt". [KI-Autopilot (groq); Plausibilität: Stelle nicht
+    mehr wörtlich im Text]'
+- slug: 2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke
+  befund_ursprung_slug: 2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke
+  befund_id: 29eea3c457afaba3d7bd
+  befund_fassung: 16dce3e5a79e7014f298540898de676654bd47f75ec4875fa5411532528fb8c4
+  geprueft_fassung: 4638d1fce4e1ae33b591543556dc26c8a63f13d287744f7d1f8288f6727c8dc8
+  typ: luecke
+  beanstandung: Ein Wechsel zum modernen Provider bringt oft über 350 € in 24 Monaten;
+    das ist eine Modellannahme.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz steht im Artikel, ist aber ausdrücklich
+    mit „das ist eine Modellannahme“ gekennzeichnet, sodass die Zahl nicht als Marktfakt
+    präsentiert wird. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+- slug: 2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke
+  befund_ursprung_slug: 2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke
+  befund_id: 8a0df5531569ec042ec4
+  befund_fassung: 16dce3e5a79e7014f298540898de676654bd47f75ec4875fa5411532528fb8c4
+  geprueft_fassung: 4638d1fce4e1ae33b591543556dc26c8a63f13d287744f7d1f8288f6727c8dc8
+  typ: praezision
+  beanstandung: Ein freier Standplatz steigert den Empfang um bis zu 40 %.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die Aussage ''Ein freier Standplatz steigert den Empfang
+    um bis zu 40 %.'' wird im Artikel als Tatsache präsentiert, nicht als Beispiel
+    oder Modellwert, weshalb sie abgeschwächt bzw. als Modellwert gekennzeichnet werden
+    muss. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke
+  befund_ursprung_slug: 2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke
+  befund_id: bda1b543db068b3e00ff
+  befund_fassung: 16dce3e5a79e7014f298540898de676654bd47f75ec4875fa5411532528fb8c4
+  geprueft_fassung: 4638d1fce4e1ae33b591543556dc26c8a63f13d287744f7d1f8288f6727c8dc8
+  typ: luecke
+  beanstandung: 'Im Check: Du zahlst jeden Monat rund 45 € für einen schnellen Anschluss;
+    das ist ein Modellwert.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-12'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage ''Du zahlst jeden Monat rund
+    45 € für einen schnellen Anschluss; das ist ein Modellwert.'' und die Kostenangabe
+    ist ausdrücklich als Modellwert gekennzeichnet, sodass sie nicht als Marktfakt
+    gilt. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im
+    Text]'

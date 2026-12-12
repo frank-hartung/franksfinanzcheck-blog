@@ -1,11 +1,11 @@
 # Faktenfrische: Dein Haus sicher schützen: Das neue Vorsorge-Update 2026
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-11 21:21 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-12 20:01 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** frisch geprüft vor 42 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 43 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Dein Haus sicher schützen, Hausversicherung, Hausratversicherung, Elementarschadenversicherung, Wohngebäudeversicherung, Unterversicherung vermeiden, Vorsorge-Update, Haus Schutz Kosten, Versicherung, Beitrag, Police, Schaden
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -43,11 +43,10 @@
 
 Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **luecke** – Das Ausmaß der Versicherungslücke (8 Mio. Gebäude ohne Schutz) fehlt; die Quelle belegt ein massives Fehlen von Policen, nicht nur Detailmängel.
-- **luecke** – Der relevante Regulierungsrahmen (geplante Weiterentwicklung laut Koalitionsvertrag) wird trotz Relevanz für den Elementarschutz nicht erwähnt.
-- **luecke** – Die genannten Schadenssummen für Rückstau und Einbruch sind Referenzwerte ohne Beleg in den aktuellen Marktdaten der Fundstellen.
-- **luecke** – Die detaillierte Schadenskalkulation (6.800 € bis 21.000 €) ist eine Zahlen-Positur ohne Fundstelle in den Marktdaten.
-- **luecke** – Die Behauptung eines stabilen oder sinkenden Preistrends bei besseren Leistungen ist eine unbelegte Marktdaten-Annahme. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Der spezifische Richtwert von 650 € pro m² wird in den aktuellen Meldungen der Verbraucherzentrale nicht bestätigt; Referenzwerte benötigen laut Regel 11b eine wörtliche Fundstelle.
+- **luecke** – Die genannten Schadenskosten zwischen 6.000 € und 25.000 € sind als Marktfakten positioniert, entbehren aber einer Grundlage in den vorliegenden Quellen (Regel 9b). (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **praezision** – Die Relevanz des Elementarschutzes lässt sich konkretisieren: Rund acht Millionen Wohngebäude in Deutschland sind aktuell nicht gegen Naturgefahren versichert.
+- **luecke** – Der Beitragsvergleich suggeriert konkrete Marktpreise ohne Beleg; solche Pauschalen sind ohne Fundstelle als Lücke einzustufen (Regel 9a). (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
 
 ## Offene GEO-Punkte
 

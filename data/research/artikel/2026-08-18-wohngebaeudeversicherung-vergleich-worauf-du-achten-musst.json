@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
   "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
-  "erzeugt": "2026-12-11 21:22 UTC",
+  "erzeugt": "2026-12-12 20:02 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
-    "alter_tage": 42,
+    "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+    "alter_tage": 43,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": 3
+    "restlaufzeit": 2
   },
   "geo": {
     "punkte": 6,
@@ -70,26 +70,14 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes; laut vzbv sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Elementarschäden wie Hochwasser und Starkregen versichert.",
-      "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema. In der Praxis reicht aber oft schon ein starker Regen, um Keller, Böden oder Technik teuer zu beschädigen.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Der relevante Regulierungsrahmen fehlt; der vzbv fordert aktuell eine gesetzliche Weiterentwicklung (Pflichtversicherung), um das wachsende finanzielle Risiko durch die Klimakrise abzufedern.",
-      "stelle": "Elementarschutz ist oft ein extra Baustein.",
+      "text": "Der relevante Regulierungsrahmen fehlt: Der vzbv fordert von der Bundesregierung eine Weiterentwicklung der im Koalitionsvertrag angekündigten Elementarschadenversicherung.",
+      "stelle": "Genau deshalb sollte Elementarschutz nicht als Luxus wirken, sondern als nüchterne Risiko-Frage.",
       "beleg": ""
     },
     {
       "typ": "praezision",
-      "text": "Die Deklaration als \"wichtigste Vergleichsregel\" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.",
-      "stelle": "Darum gilt die wichtigste Vergleichsregel: erst Leistung, dann Beitrag.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Der Artikel versäumt es, die Klimakrise als Ursache für das steigende Risiko zu benennen; laut vzbv nimmt Extremwetter zu, was den Elementarschutz zur finanziellen Notwendigkeit macht.",
-      "stelle": "Genau deshalb sollte Elementarschutz nicht als Luxus wirken, sondern als nüchterne Risiko-Frage.",
+      "text": "Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterereignissen.",
+      "stelle": "Warum Elementarschutz heute so wichtig ist?",
       "beleg": ""
     }
   ],

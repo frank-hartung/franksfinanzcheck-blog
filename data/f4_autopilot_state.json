@@ -1,5 +1,12 @@
 {
  "befunde": {
+  "0d1977a0b6a7b59136f2": {
+   "fassung": "d208d92ea2dfcbf8b9bc8b934f9740c3a96d34ea5fbe0b9593c365484364b566",
+   "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
+   "slug": "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks",
+   "versuche": 1,
+   "zuletzt": "2026-12-12"
+  },
   "13f8cc92fccd1df81bd0": {
    "fassung": "9cadba86a845cd5cd8b0c1443bbad5b04a72a98c288d228f424aa344f1791775",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
@@ -105,6 +112,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-09"
   },
+  "9593e535bce55f4283e6": {
+   "fassung": "001dd569854a2fc5a4728490b0cf8c3cf90ea596d813f9d1d5129b414094de05",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung",
+   "versuche": 1,
+   "zuletzt": "2026-12-12"
+  },
   "9d67a5e6bd11212c7c1e": {
    "fassung": "c6e1d9fa3d2b05d1278aca6144a3badafff9669c8426d4cdad24de916804ba1f",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
@@ -133,6 +147,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-07"
   },
+  "cf60024b74a5e86b50c0": {
+   "fassung": "cfbf6627270f9f59b03455841b0e91992961b303854e40e276472fdf8ea5145b",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
+   "versuche": 1,
+   "zuletzt": "2026-12-12"
+  },
   "ed2161154dcee85da1ee": {
    "fassung": "89b17547ba6e352dc363a63dc0c01f260b04413636eb4c294efe3ee5e6237e7a",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
@@ -149,15 +170,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-11",
-  "artikel_geaendert": 2,
-  "erledigt": 14,
-  "geprueft": 348,
-  "korrigiert": 7,
-  "offen": 325,
-  "offen_nachher": 349,
-  "offen_vorher": 367,
-  "unklar": 2
+  "am": "2026-12-12",
+  "artikel_geaendert": 5,
+  "erledigt": 12,
+  "geprueft": 339,
+  "korrigiert": 6,
+  "offen": 318,
+  "offen_nachher": 343,
+  "offen_vorher": 358,
+  "unklar": 3
  },
  "schema": 1
 }

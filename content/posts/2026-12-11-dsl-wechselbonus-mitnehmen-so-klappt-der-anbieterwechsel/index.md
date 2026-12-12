@@ -27,7 +27,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 7399ea7f83341b33cdc6e0d0f2d02b8a0db7203f8d96fc047c2263b388dbc8ce
     geprueft_am: 2026-12-12
-
+faktencheck: 2026-12-12
 ---
 
 Du hast gerade deine monatliche Rechnung erhalten und bemerkst, dass der DSL‑Tarif mehr kostet als nötig. Der Gedanke, zum günstigeren Anbieter zu wechseln, klingt verlockend – besonders, wenn ein Wechselbonus winkt. In diesem Ratgeber zeige ich dir Schritt für Schritt, wie du den Bonus sicher mitnimmst, versteckte Kosten vermeidest und langfristig vom neuen Vertrag profitierst.

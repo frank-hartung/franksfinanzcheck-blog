@@ -1,11 +1,11 @@
 # Faktenfrische: Privathaftpflicht: Warum so wichtig und was sie kostet
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-11 21:21 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-12 20:01 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** frisch geprüft vor 42 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 43 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Privathaftpflicht, Privathaftpflichtversicherung, Haftpflichtversicherung Kosten, Haftpflicht Vergleich, Deckungssumme Haftpflicht, Privathaftpflicht Vergleich, Privathaftpflicht Kosten, Versicherung, Beitrag, Police, Schaden, Kfz-Versicherung
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -41,12 +41,12 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Der Schutz kostet nur wenige Euro im Monat. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **luecke** – Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr). (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **luecke** – Kosten für den Austausch einer Schließanlage können ca. 3.000 € bis 15.000 € betragen. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **luecke** – „Darum nennen Fachleute sie unverzichtbar.“ (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Die genannten Jahresbeiträge für 2026 (z. B. Single 45–75 €) sind Marktdaten ohne Quellenbeleg; die allgemeine Themenübersicht des GDV bietet keine Grundlage für diese spezifischen Werte. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Die Empfehlung einer Deckungssumme von 30 bis 50 Mio. Euro ist ein Referenzwert ohne Nennung einer wörtlichen Fundstelle oder eines Absenders (z. B. GDV oder BaFin). (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **praezision** – Die Erwähnung eines „Testsiegers“ ohne Nennung der zugrunde liegenden Messung oder des konkreten Vergleichszeitraums ist ein Pauschalurteil ohne belegte Datenbasis. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Die Kostenspannen für Alltagsschäden (z. B. Schlüsselverlust bis 12.000 €) sind Marktfakten, die weder als Modellrechnung markiert noch durch eine Fundstelle belegt sind. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
 
 ## Offene GEO-Punkte
 

@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
   "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
-  "erzeugt": "2026-12-11 21:21 UTC",
+  "erzeugt": "2026-12-12 20:01 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
-    "alter_tage": 42,
+    "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+    "alter_tage": 43,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": 3
+    "restlaufzeit": 2
   },
   "geo": {
     "punkte": 6,
@@ -70,31 +70,31 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Schutz kostet nur wenige Euro im Monat.",
-      "stelle": "Der Schutz kostet nur wenige Euro im Monat.",
+      "text": "Die genannten Jahresbeiträge für 2026 (z. B. Single 45–75 €) sind Marktdaten ohne Quellenbeleg; die allgemeine Themenübersicht des GDV bietet keine Grundlage für diese spezifischen Werte.",
+      "stelle": "Single | ca. 45 € bis 75 €",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     },
     {
       "typ": "luecke",
-      "text": "Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr).",
-      "stelle": "Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr)",
+      "text": "Die Empfehlung einer Deckungssumme von 30 bis 50 Mio. Euro ist ein Referenzwert ohne Nennung einer wörtlichen Fundstelle oder eines Absenders (z. B. GDV oder BaFin).",
+      "stelle": "Heute gelten 30 bis 50 Millionen Euro als Standard (Stand: Oktober 2026).",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Erwähnung eines „Testsiegers“ ohne Nennung der zugrunde liegenden Messung oder des konkreten Vergleichszeitraums ist ein Pauschalurteil ohne belegte Datenbasis.",
+      "stelle": "Zwischen dem Testsieger und dem billigsten Tarif liegen oft nur 10 € bis 25 € pro Jahr.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     },
     {
       "typ": "luecke",
-      "text": "Kosten für den Austausch einer Schließanlage können ca. 3.000 € bis 15.000 € betragen.",
-      "stelle": "Eine elektronische Schließanlage ist teuer. In einem großen Haus kann der Tausch Kosten von **ca. 3.000 € bis 15.000 €** verursachen.",
-      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
-    },
-    {
-      "typ": "luecke",
-      "text": "„Darum nennen Fachleute sie unverzichtbar.“",
-      "stelle": "Darum nennen Fachleute sie unverzichtbar.",
+      "text": "Die Kostenspannen für Alltagsschäden (z. B. Schlüsselverlust bis 12.000 €) sind Marktfakten, die weder als Modellrechnung markiert noch durch eine Fundstelle belegt sind.",
+      "stelle": "Verlust einer Schließanlagen-Card/Schlüssel | ca. 2.500 € bis 12.000 €",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     }
   ],
   "fehler": [],
   "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
   "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

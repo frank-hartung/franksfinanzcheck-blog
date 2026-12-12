@@ -146,7 +146,7 @@ Die Registrierung ist ein Pflichtschritt. Vergiss sie nach der Installation nich
 
 Du brauchst dafür ein Benutzerkonto. Außerdem nennst du die Adresse der Anlage. Dazu kommen das Inbetriebnahmedatum und die technischen Eckdaten von Modul und Wechselrichter. Die Anmeldung ist kostenlos. Lass dir von niemandem einreden, dass du dafür bezahlen musst.
 
-Eine separate Meldung beim Netzbetreiber ist im Standardfall nicht mehr nötig. Voraussetzung ist, dass die Anlage innerhalb der Grenzen bleibt und der Strom unentgeltlich ins Hausnetz geht. Wer die Grenzen überschreitet, fällt aus dem vereinfachten Verfahren heraus. Prüfe das deshalb vor dem Kauf.
+Eine separate Meldung beim Netzbetreiber ist im Standardfall nicht mehr nötig; im Einzelfall kann sie jedoch erforderlich sein. Voraussetzung ist, dass die Anlage innerhalb der Grenzen bleibt und der Strom unentgeltlich ins Hausnetz geht. Wer die Grenzen überschreitet, fällt aus dem vereinfachten Verfahren heraus. Prüfe das deshalb vor dem Kauf.
 
 ## Nach der Installation: Was du regelmäßig prüfst
 

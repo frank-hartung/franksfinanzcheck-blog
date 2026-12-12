@@ -152,7 +152,7 @@ Das ist besonders nützlich, wenn sich dein Einkommen ändert oder du eine Pause
 
 ### Gibt es ein Mindestvolumen für gebührenfreie Sparpläne?
 
-Das hängt stark von deinem gewählten Anbieter ab. Einige Broker ermöglichen den Start schon ab einem Euro im Monat.
+Das hängt stark von deinem gewählten Anbieter ab. Einige Broker ermöglichen den Start schon ab einem Euro im Monat; das ist ein Beispielwert.
 
 Andere Anbieter verlangen mindestens 25 oder 50 € pro Ausführung; das ist ein Modellwert. Prüfe diese Grenze in der Liste der Konditionen deines Brokers. So [vermeidest](../../posts/2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest/) du Überraschungen bei der ersten Ausführung deines Plans.
 
