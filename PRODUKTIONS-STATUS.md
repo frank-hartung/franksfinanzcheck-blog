@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-12 08:58 UTC  
+**Stand:** 2026-12-12 10:29 UTC  
 **Stufe:** P1  
-**Befund:** Am letzten Publikationstag (Freitag, 2026-12-11) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 17 von Gates gehalten (ältester 26 Tage: faktenfrische: 5a447ca1fb86e112454d (luecke): Die Modellrechnung nutzt Referenzwerte für jährliche Ersparnisse (z. B. 120 € bei Strom), ohne eine Primärquelle oder einen Absende…)
+**Befund:** Am letzten Publikationstag (Freitag, 2026-12-11) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 17 von Gates gehalten (ältester 26 Tage: faktenfrische: 322d9a4f30f54092a766 (luecke): Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve z…)
 
 | Kennzahl | Wert |
 |---|---|
