@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-12 07:09 UTC  
+**Stand:** 2026-12-12 08:58 UTC  
 **Stufe:** P1  
-**Befund:** Am letzten Publikationstag (Freitag, 2026-12-11) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 17 von Gates gehalten (ältester 26 Tage: faktenfrische: 30d4af7eef58e74bd3b6 (luecke): 20 % des Einkommens für Sparen/Vorsorge; 676ef4593c35f53c18f1 (luecke): Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf; 7fe…)
+**Befund:** Am letzten Publikationstag (Freitag, 2026-12-11) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 17 von Gates gehalten (ältester 26 Tage: faktenfrische: 5a447ca1fb86e112454d (luecke): Die Modellrechnung nutzt Referenzwerte für jährliche Ersparnisse (z. B. 120 € bei Strom), ohne eine Primärquelle oder einen Absende…)
 
 | Kennzahl | Wert |
 |---|---|
