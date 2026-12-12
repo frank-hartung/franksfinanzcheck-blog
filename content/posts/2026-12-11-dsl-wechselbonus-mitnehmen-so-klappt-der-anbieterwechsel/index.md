@@ -6,7 +6,7 @@ draft: true
 tags: ["DSL-Vergleich"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
-keywords: ["DSL Wechsel", "Wechselbonus", "Internet sparen"]
+keywords: ["DSL Wechsel", "Wechselbonus", "Internet sparen", "DSL-Wechselbonus mitnehmen", "DSL Wechselbonus mitnehmen", "DSL-Wechselbonus", "Anbieterwechsel"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"
@@ -15,6 +15,19 @@ redaktionelle_pruefung:
   risikoklasse: "standard"
   status: "ausstehend"
   aenderungsgrund: "Erstentwurf – Risikoklasse bei der Redaktion vorgemerkt"
+pin_title: "DSL-Wechselbonus mitnehmen: So klappt der Anbieterwechsel"
+pin_description: "*Werbung | DSL-Wechselbonus mitnehmen: So klappt der Anbieterwechsel – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit… Mehr Spartipps auf FranksFinanzcheck! #dsl #wechsel #wechselbonus"
+cover:
+  image: "images/covers/2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel.jpg"
+  alt: "DSL-Wechselbonus mitnehmen: So klappt der Anbieterwechsel"
+  caption: "Tipp von FranksFinanzcheck"
+  ki_pruefung:
+    digital_source_type: algorithmicMedia
+    variante: renderer-v3
+    verfahren: "generate_covers.py (Pillow, deterministisch)"
+    sha256: 7399ea7f83341b33cdc6e0d0f2d02b8a0db7203f8d96fc047c2263b388dbc8ce
+    geprueft_am: 2026-12-12
+
 ---
 
 Du hast gerade deine monatliche Rechnung erhalten und bemerkst, dass der DSL‑Tarif mehr kostet als nötig. Der Gedanke, zum günstigeren Anbieter zu wechseln, klingt verlockend – besonders, wenn ein Wechselbonus winkt. In diesem Ratgeber zeige ich dir Schritt für Schritt, wie du den Bonus sicher mitnimmst, versteckte Kosten vermeidest und langfristig vom neuen Vertrag profitierst.
