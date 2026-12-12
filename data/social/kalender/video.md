@@ -1,6 +1,6 @@
 # 🎬 Veröffentlichungskalender – Reels · Shorts · Video
 
-> Automatisch aktualisiert: 12.12.2026 21:52 (Europe/Berlin)  
+> Automatisch aktualisiert: 12.12.2026 21:54 (Europe/Berlin)  
 > Aktive Ziel-Plattformen: YouTube Shorts, Instagram Reels  
 > Zum Abonnieren: `video.ics`
 
@@ -22,6 +22,7 @@
 
 ## Zuletzt produziert
 
+- ✅  · Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen
 - ✅  · Streaming-Bandbreite: Wie viel brauchst du wirklich?
 - ✅  · Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen
 - ✅  · Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?

@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:telegram:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verme
  iden:nutzen:2026-12-13@franksfinanzcheck.de
-DTSTAMP:20261212T205224Z
+DTSTAMP:20261212T205449Z
 DTSTART:20261213T060000Z
 DTEND:20261213T061500Z
 SUMMARY:Telegram (Kanal): Gasrechnung senken: Welche Fehler lassen sic
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen:nut
  zen:2026-12-19@franksfinanzcheck.de
-DTSTAMP:20261212T205224Z
+DTSTAMP:20261212T205449Z
 DTSTART:20261219T060000Z
 DTEND:20261219T061500Z
 SUMMARY:Telegram (Kanal): Ratenkredit Vergleich 2026: Zinsen\, Kosten 
@@ -38,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-20@fra
  nksfinanzcheck.de
-DTSTAMP:20261212T205224Z
+DTSTAMP:20261212T205449Z
 DTSTART:20261220T060000Z
 DTEND:20261220T061500Z
 SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
  tie-gas:nutzen:2026-12-26@franksfinanzcheck.de
-DTSTAMP:20261212T205224Z
+DTSTAMP:20261212T205449Z
 DTSTART:20261226T060000Z
 DTEND:20261226T061500Z
 SUMMARY:Telegram (Kanal): Sicher heizen: Welche Kosten sind geschützt 
