@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { Miniflare } from 'miniflare';
+import { Miniflare, convertV4MiniflareOptions } from 'miniflare';
 
 // Real workerd Request construction inside a Durable Object. All I/O is a
 // deterministic stub: neither GitHub nor Healthchecks is actually contacted.
@@ -45,15 +45,15 @@ export default { async fetch(req,env) {
 
 test('workerd: echter Request im Durable Object und keine Redirects folgen', async () => {
   const worker = await readFile(new URL('../worker.mjs', import.meta.url), 'utf8');
-  const mf = new Miniflare({
+  const mf = new Miniflare(convertV4MiniflareOptions({
     modules: [
       {type:'ESModule', path:'probe.mjs', contents:probe},
       {type:'ESModule', path:'worker.mjs', contents:worker},
     ],
-    // Runtime packaged with pinned Wrangler; deliberately exercises the older
-    // supported Request implementation where redirect: error is rejected.
+    // Exercise the production compatibility behavior before redirect:error
+    // became available; all network traffic remains stubbed.
     compatibilityDate: '2025-12-10', durableObjects: {PROBE:'Probe'},
-  });
+  }));
   try {
     for (const [mode, success, expectedCalls] of [
       ['/success', true, 5], ['/github-redirect', false, 2], ['/heartbeat-redirect', false, 5],
