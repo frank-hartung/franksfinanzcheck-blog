@@ -31,13 +31,22 @@
 # erreicht der Dispatch den Workflow nicht (Rate-Limit, GitHub-Wartung) oder
 # kam die Mail nicht an, holt der Nachgang offene Bestätigungen aus dem
 # Worker-Export (/export/pending) – erst nach NEWSLETTER_NACHGANG_MIN_MINUTEN,
-# max. 3 Versuche, danach „abgelaufen“ im Worker (die Seite zeigt dann den
-# ehrlichen Weg). Details: scripts/newsletter_versand.py (sende_nachgang).
+# max. 3 Zustellungen je Adresse, mindestens 60 Minuten Abstand zwischen zwei
+# Mails an dieselbe Adresse. Nach der dritten Mail wird die Anmeldung NICHT
+# sofort geschlossen: der Link bleibt bis zum Ablauf der Bestätigungsfrist
+# (14 Tage) gültig – sonst wäre die dritte Bestätigungsmail eine Mail mit
+# totem Link (Befund P1, 13.12.2026). Ein Fehlschlag beim Anbieter wird NICHT
+# als Zustellung gebucht; der nächste Lauf versucht es erneut
+# (scripts/newsletter_versand.py, bestaetigung_zustellen/sende_nachgang).
 name: Newsletter-Lifecycle (Bestätigung + Nachgang)
 
 on:
   schedule:
-    - cron: "17 * * * *"      # stündlich, offset vom :05-Digest-Lauf
+    # Stündlich, aber BEWUSST nicht :17: der Cloudflare-Worker dispatcht den
+    # Nachgang seit 13.12.2026 um :37. Zwei Läufe derselben Minute waren eine
+    # Doppelquelle (Befund P1); zusätzlich sperrt der Mailer 60 Minuten je
+    # Adresse. 37 Minuten Abstand fängt beide Taktgeber auf.
+    - cron: "37 * * * *"
   workflow_dispatch:
     inputs:
       aktion:

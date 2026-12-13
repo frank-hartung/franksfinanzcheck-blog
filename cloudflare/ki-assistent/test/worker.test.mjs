@@ -244,3 +244,51 @@ test('#1028: der Hinweis im Körper nennt KI und Beratungsgrenze', async () => {
   assert.match(daten.hinweis, /keine Anlage-/);
   assert.equal(daten.ki, true, 'das Feld `ki` ist die maschinenlesbare Marke im Körper');
 });
+
+// Befund P2 (13.12.2026): `request.text()` puffert den ganzen Körper, bevor
+// die 32-KiB-Grenze greift. Der Stream bricht jetzt am Limit ab.
+function streamAnfrage(stuecke) {
+  const körper = new ReadableStream({
+    start(controller) {
+      for (const s of stuecke) controller.enqueue(s);
+      controller.close();
+    },
+  });
+  return new Request('https://ki.franksfinanzcheck.de/chat', {
+    method: 'POST',
+    headers: { Origin: 'https://franksfinanzcheck.de', 'Content-Type': 'application/json' },
+    body: körper,
+    duplex: 'half',
+  });
+}
+
+test('P2: ohne Content-Length bricht der Körper am Limit ab (413, kein Vollpuffern)', async () => {
+  const n = netz();
+  const stueck = new Uint8Array(4096).fill(0x20);
+  let ausgeliefert = 0;
+  const körper = new ReadableStream({
+    pull(controller) {
+      ausgeliefert += stueck.byteLength;
+      controller.enqueue(stueck); // endlos – nur der Abbruch beendet es
+    },
+  });
+  const antwort = await handle(new Request('https://ki.franksfinanzcheck.de/chat', {
+    method: 'POST',
+    headers: { Origin: 'https://franksfinanzcheck.de', 'Content-Type': 'application/json' },
+    body: körper,
+    duplex: 'half',
+  }), BASIS_ENV, n.holen);
+  assert.equal(antwort.status, 413);
+  assert.ok(ausgeliefert <= 256 * 1024,
+    `es wurden ${ausgeliefert} Bytes gezogen – der Abbruch greift nicht am Limit`);
+  assert.equal(n.aufrufe.length, 0, 'keine Modell-/Turnstile-Anfrage bei zu großem Körper');
+});
+
+test('P2: fehlende Content-Length und mehrbyte-UTF-8 bleiben gültig', async () => {
+  const n = netz();
+  const roh = new TextEncoder().encode(JSON.stringify({ question: 'Wie hoch ist mein Notgroschen? äöü', turnstileToken: GUT.turnstileToken }));
+  const stuecke = [];
+  for (let i = 0; i < roh.byteLength; i += 5) stuecke.push(roh.slice(i, i + 5));
+  const antwort = await handle(streamAnfrage(stuecke), BASIS_ENV, n.holen);
+  assert.equal(antwort.status, 200, 'ein gestückelter, gültiger Körper wird angenommen');
+});

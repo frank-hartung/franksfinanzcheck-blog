@@ -326,6 +326,40 @@ const KI_KOPFZEILE_WERT =
   "true; interactiv=chatbot; disclosure=visible-in-widget; ai-act=art-50-1";
 const MAX_BODY_BYTES = 32 * 1024;
 
+/**
+ * Liest höchstens `maxBytes` aus dem Request-Stream; `null` = zu groß.
+ * Der Rest wird nicht gelesen (Stream wird abgebrochen) – so kostet ein
+ * 1-MiB-Körper bei 32-KiB-Limit nur ein paar KiB Arbeit.
+ */
+async function koerper_begrenzt(request, maxBytes) {
+  if (!request.body || typeof request.body.getReader !== "function") {
+    const text = await request.text();
+    const bytes = new TextEncoder().encode(text);
+    return bytes.byteLength > maxBytes ? null : bytes;
+  }
+  const reader = request.body.getReader();
+  const teile = [];
+  let bytes = 0;
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      bytes += value.byteLength;
+      if (bytes > maxBytes) {
+        try { await reader.cancel(); } catch { /* Körper wird verworfen */ }
+        return null;
+      }
+      teile.push(value);
+    }
+  } catch {
+    return null;
+  }
+  const aus = new Uint8Array(bytes);
+  let versatz = 0;
+  for (const teil of teile) { aus.set(teil, versatz); versatz += teil.byteLength; }
+  return aus;
+}
+
 function json(daten, status, cors, extra = {}) {
   return new Response(JSON.stringify(daten), {
     status,
@@ -381,16 +415,34 @@ async function handle(request, env, holen = fetch) {
   }
 
   // Request parsen (mit Größengrenze)
+  // Befund P2 (13.12.2026): `request.text()` puffert den GANZEN Körper, bevor
+  // die Prüfung greift. Ohne Content-Length (chunked) wurden so bis zu 1 MiB
+  // gelesen, obwohl das Limit 32 KiB ist. Jetzt zählt der Stream Bytes und
+  // bricht beim Überschreiten ab.
   const laenge = Number(request.headers.get("Content-Length") || 0);
   if (laenge > MAX_BODY_BYTES) {
     return json({ error: "Anfrage zu groß." }, 413, cors);
   }
+  let rohBytes;
+  try {
+    rohBytes = await koerper_begrenzt(request, MAX_BODY_BYTES);
+  } catch {
+    rohBytes = null;
+  }
+  if (rohBytes === null) {
+    return json({ error: "Anfrage zu groß." }, 413, cors);
+  }
+  let text;
+  try {
+    text = new TextDecoder("utf-8", { fatal: true }).decode(rohBytes);
+  } catch {
+    return json({ error: "Ungültige Anfrage." }, 400, cors);
+  }
+  if (text.length > MAX_BODY_BYTES) {
+    return json({ error: "Anfrage zu groß." }, 413, cors);
+  }
   let body;
   try {
-    const text = await request.text();
-    if (text.length > MAX_BODY_BYTES) {
-      return json({ error: "Anfrage zu groß." }, 413, cors);
-    }
     body = JSON.parse(text);
   } catch {
     return json({ error: "Ungültige Anfrage." }, 400, cors);

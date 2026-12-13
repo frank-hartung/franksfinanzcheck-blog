@@ -39,7 +39,9 @@ import urllib.parse
 import urllib.request
 
 __all__ = [
+    "CREDENTIAL_KOPFZEILEN",
     "DEFAULT_MAX_BYTES",
+    "entferne_credentials",
     "UnsicheresZielFehler",
     "ist_loopback_ziel",
     "pruefe_ip",
@@ -166,8 +168,42 @@ def pruefe_url_ziel(
     return True, "ok"
 
 
+# Kopfzeilen, die eine Berechtigung tragen. urllib kopiert bei einer
+# Weiterleitung ALLE Kopfzeilen mit – auch an einen fremden Host.
+CREDENTIAL_KOPFZEILEN = frozenset({
+    "authorization", "cookie", "proxy-authorization", "x-ff-key",
+    "x-api-key", "api-key", "x-auth-token",
+})
+
+
+def _ziel_teile(url: str) -> tuple[str, str, int]:
+    teile = urllib.parse.urlsplit(url)
+    schema = (teile.scheme or "").lower()
+    host = (teile.hostname or "").lower()
+    port = teile.port or (443 if schema == "https" else 80)
+    return schema, host, port
+
+
+def entferne_credentials(kopf: dict[str, str]) -> dict[str, str]:
+    """Kopie der Kopfzeilen ohne jede Berechtigung."""
+    return {k: v for k, v in kopf.items() if str(k).lower() not in CREDENTIAL_KOPFZEILEN}
+
+
 class _SichererRedirectHandler(urllib.request.HTTPRedirectHandler):
-    """Prüft jedes 3xx-Weiterleitungsziel vor dem Folgen (inkl. Cross-Zone-Schutz)."""
+    """Prüft jedes 3xx-Weiterleitungsziel vor dem Folgen (inkl. Cross-Zone-Schutz).
+
+    SICHERHEIT (Befund P2, 13.12.2026): Python kopiert beim Folgen einer
+    Weiterleitung ALLE Kopfzeilen der Ursprungsanfrage mit – auch
+    `Authorization` und `X-FF-Key`. Die Zielprüfung allein verhinderte nur
+    interne Ziele, nicht den Abfluss eines Secrets an einen fremden Host.
+    Regeln jetzt:
+      * gleicher Origin (Schema+Host+Port) → Kopfzeilen bleiben;
+      * Wechsel des Origins oder des Schemas (http→https/https→http) →
+        Berechtigungs-Kopfzeilen werden ENTFERNT; die Anfrage läuft ohne
+        Secret weiter (ein öffentliches Weiterleitungsziel braucht keins);
+      * die Zielprüfung (SSRF/Loopback/Schema) bleibt unverändert davor.
+    Ein Test in `test_unabhaengiger_tiefencheck` hält das fest.
+    """
 
     def __init__(self, *, erlaube_loopback: bool) -> None:
         super().__init__()
@@ -185,7 +221,17 @@ class _SichererRedirectHandler(urllib.request.HTTPRedirectHandler):
         )
         if not ok:
             raise UnsicheresZielFehler(f"Weiterleitung blockiert: {grund}")
-        return super().redirect_request(req, fp, code, msg, headers, absolut)
+        neu = super().redirect_request(req, fp, code, msg, headers, absolut)
+        if neu is None:  # z. B. 304 – kein Folgen
+            return neu
+        if _ziel_teile(req.full_url) != _ziel_teile(absolut):
+            # Cross-Origin oder Schemawechsel: keine Berechtigung mitnehmen.
+            neu.headers = entferne_credentials(getattr(neu, "headers", {}))
+            # `unredirected_hdrs` traegt bei urllib ebenfalls Kopfzeilen.
+            for name in list(getattr(neu, "unredirected_hdrs", {}) or {}):
+                if str(name).lower() in CREDENTIAL_KOPFZEILEN:
+                    del neu.unredirected_hdrs[name]
+        return neu
 
 
 def sicherer_abruf(
@@ -312,11 +358,49 @@ def selftest() -> int:
     except UnsicheresZielFehler:
         pass
 
+    # Credential-Abfluss über eine Weiterleitung (Befund P2, 13.12.2026):
+    # Ein Secret darf einen Hostwechsel NIE mitmachen.
+    mit_secret = urllib.request.Request(
+        "https://93.184.216.34/start",
+        headers={"Authorization": "Bearer geheim", "X-FF-Key": "auch-geheim",
+                 "Accept": "application/json"})
+    try:
+        # Öffentliche IP statt Name: der Selbsttest läuft ohne DNS.
+        neu = handler.redirect_request(mit_secret, None, 302, "Found", {},
+                                       "https://93.184.216.35/ziel")
+        kopf = {str(k).lower(): v for k, v in (neu.headers or {}).items()}
+        if "authorization" in kopf or "x-ff-key" in kopf:
+            fehler.append("Weiterleitung zu fremdem Host nimmt Berechtigungen mit")
+        if kopf.get("accept") != "application/json":
+            fehler.append("Weiterleitung verliert harmlose Kopfzeilen (Accept)")
+    except UnsicheresZielFehler as exc:  # pragma: no cover – Ablehnung ist auch okay
+        fehler.append(f"Weiterleitung zu fremdem Host unerwartet blockiert: {exc}")
+    # Gleicher Origin: Kopfzeilen bleiben (kein Bruch bestehender Aufrufe).
+    try:
+        gleich = handler.redirect_request(mit_secret, None, 302, "Found", {},
+                                          "/ziel")
+        kopf_gleich = {str(k).lower(): v for k, v in (gleich.headers or {}).items()}
+        if kopf_gleich.get("authorization") != "Bearer geheim":
+            fehler.append("gleicher Origin verliert die Berechtigung")
+    except UnsicheresZielFehler as exc:
+        fehler.append(f"Weiterleitung im selben Origin blockiert: {exc}")
+    # Schemawechsel (http -> https) gilt ebenfalls als Wechsel.
+    http_req = urllib.request.Request("http://example.org/start",
+                                      headers={"Authorization": "Bearer geheim"})
+    try:
+        wechsel = handler.redirect_request(http_req, None, 301, "Moved", {},
+                                           "https://93.184.216.36/ziel")
+        kopf_wechsel = {str(k).lower(): v for k, v in (wechsel.headers or {}).items()}
+        if "authorization" in kopf_wechsel:
+            fehler.append("Schemawechsel nimmt die Berechtigung mit")
+    except UnsicheresZielFehler as exc:
+        fehler.append(f"Schemawechsel unerwartet blockiert: {exc}")
+
     if fehler:
         for eintrag in fehler:
             print(f"❌ net_safety-Selbsttest: {eintrag}", file=sys.stderr)
         return 2
-    print("✅ net_safety-Selbsttest: 21 Fälle grün (Schema, LFI, Cloud-Metadaten, RFC1918, Loopback, Cross-Zone-Redirect).")
+    print("✅ net_safety-Selbsttest: 27 Fälle grün (Schema, LFI, Cloud-Metadaten, RFC1918, Loopback, Cross-Zone-Redirect).")
     return 0
 
 

@@ -103,7 +103,7 @@
     "cockpit:check": "python3 scripts/fixkosten_kompass_guard.py --selftest && python3 scripts/fixkosten_kompass_guard.py --source-only && hugo --minify --cleanDestinationDir && python3 scripts/fixkosten_kompass_guard.py --public public",
     "test:cockpit": "python3 -m unittest scripts.tests.test_fixkosten_kompass && node --test tools/fixkosten-cockpit.test.mjs",
     "werkzeuge:check": "python3 scripts/werkzeuge_gate.py --selftest && python3 scripts/werkzeuge_gate.py --source-only && hugo --minify --cleanDestinationDir && python3 scripts/werkzeuge_gate.py --public public",
-    "test:werkzeuge": "python3 -m unittest scripts.tests.test_werkzeuge_gate && node --test tools/werkzeuge.test.mjs",
+    "test:werkzeuge": "python3 -m unittest scripts.tests.test_werkzeuge_gate && node --test tools/werkzeuge.test.mjs && node --test tools/ff-rechner.test.cjs",
     "robustheit": "python3 scripts/robustheits_gate.py --source-only",
     "robustheit:check": "python3 scripts/robustheits_gate.py --selftest && python3 scripts/robustheits_gate.py --source-only && hugo --minify --cleanDestinationDir && python3 scripts/robustheits_gate.py --public public --strict",
     "robustheit:strict": "python3 scripts/robustheits_gate.py --source-only --json --strict",
@@ -385,7 +385,8 @@
     "wache:nachlauf": "python3 scripts/veroeffentlichungs_wache.py --wache",
     "wache:nachlauf:issue": "python3 scripts/veroeffentlichungs_wache.py --wache --issue",
     "test:social:claims": "python3 scripts/social_claims.py --selftest",
-    "test:wache:nachlauf": "python3 scripts/veroeffentlichungs_wache.py --selftest"
+    "test:wache:nachlauf": "python3 scripts/veroeffentlichungs_wache.py --selftest",
+    "test:rechner": "node --test tools/ff-rechner.test.cjs"
   },
   "devDependencies": {
     "@playwright/test": "1.65.1",
