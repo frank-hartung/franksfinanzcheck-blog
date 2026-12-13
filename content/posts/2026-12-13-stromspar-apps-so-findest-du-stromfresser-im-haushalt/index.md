@@ -33,15 +33,15 @@ faktenfrische_aliases:
   - "2026-12-10-stromspar-apps-so-findest-du-stromfresser-im-haushalt"
   - "2026-12-12-stromspar-apps-so-findest-du-stromfresser-im-haushalt"
 cover:
-  image: "images/covers/2026-12-12-stromspar-apps-so-findest-du-stromfresser-im-haushalt.jpg"
+  image: "images/covers/2026-12-13-stromspar-apps-so-findest-du-stromfresser-im-haushalt.jpg"
   alt: "Stromspar-Apps: So findest du Stromfresser im Haushalt"
   caption: "Tipp von FranksFinanzcheck"
   ki_pruefung:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 043ac6bef25e0314ad4dabc1a207c9f810ff1413b2acea5589edc7c07f912474
-    geprueft_am: 2026-12-12
+    sha256: f87b05392b28d6e6a37d25d9c2f65a1e01eb21be26361d380f6862c79d01aaf3
+    geprueft_am: 2026-12-13
 
 ---
 
