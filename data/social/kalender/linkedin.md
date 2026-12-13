@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – LinkedIn
 
-> Automatisch aktualisiert: 12.12.2026 21:54 (Europe/Berlin)  
+> Automatisch aktualisiert: 13.12.2026 21:02 (Europe/Berlin)  
 > Profil: https://www.linkedin.com/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `linkedin.ics`
 
@@ -13,11 +13,11 @@
 ## Kommende Beiträge
 
 ### Mo, 14. Dezember 2026
-- **07:45** ⏳ Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/
-### Di, 15. Dezember 2026
 - **07:45** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
+### Di, 15. Dezember 2026
+- **07:45** ⏳ Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/
 ### Mi, 16. Dezember 2026
 - **07:45** ⏳ Sicher heizen: Welche Kosten sind geschützt — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/
