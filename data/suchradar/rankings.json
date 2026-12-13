@@ -1,16 +1,6 @@
 {
- "stand": "2026-12-12T23:13:00.575432+02:00",
+ "stand": "2026-12-13T22:33:52.630561+02:00",
  "rankings": [
-  {
-   "anfrage": "FranksFinanzcheck",
-   "eigener_rang": 1,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "https://franksfinanzcheck.de/ueber/",
-   "quelle": "searxng",
-   "sichtbar": true
-  },
   {
    "anfrage": "DSL Anbieter Vergleich",
    "eigener_rang": 0,
@@ -23,16 +13,6 @@
   },
   {
    "anfrage": "Einkauf Rhythmus",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Einkauf planen",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -162,6 +142,16 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Entschädigung beantragen",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
@@ -169,6 +159,16 @@
    "titel": "",
    "url": "",
    "quelle": "searxng",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "FranksFinanzcheck",
+   "eigener_rang": 0,
+   "vorher": 1,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
    "sichtbar": false
   },
   {
