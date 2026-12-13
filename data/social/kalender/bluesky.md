@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Bluesky
 
-> Automatisch aktualisiert: 11.12.2026 23:06 (Europe/Berlin)  
+> Automatisch aktualisiert: 12.12.2026 21:54 (Europe/Berlin)  
 > Profil: https://bsky.app/profile/franksfinanzcheck.de  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `bluesky.ics`
 
@@ -12,14 +12,9 @@
 
 ## Kommende Beiträge
 
-### Sa, 12. Dezember 2026
-- **08:15** ⏳ Grundlast messen: Wie viel Strom verbraucht dein Haushalt — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/
-- **12:15** ⏳ Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/
 ### So, 13. Dezember 2026
-- **08:15** ⏳ Tierkrankenversicherung für Hund & Katze: Kosten realistisch — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-09-21-tierkrankenversicherung-hund-katze-kosten/
+- **08:15** ⏳ Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/
 - **12:15** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
 ### Mo, 14. Dezember 2026
@@ -82,6 +77,11 @@
   https://franksfinanzcheck.de/posts/2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen/
 - **12:15** ⏳ Frugalismus für Einsteiger: Mit kleinen Schritten sparen — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/
+### Sa, 26. Dezember 2026
+- **08:15** ⏳ Tagesgeld vergleichen: Was bleibt nach dem Aktionszins? — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/
+- **12:15** ⏳ Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick — _zahl_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler/
 
 ## Zuletzt veröffentlicht
 

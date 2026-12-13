@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 20:21:25 UTC",
+ "generated_at": "2026-12-12 19:11:03 UTC",
  "verdict_changed": true,
  "state_schema_version": 2,
  "exit_code": 0,
- "checked": 95,
+ "checked": 94,
  "healed": [],
  "healed_count": 0,
  "content_problems": [],

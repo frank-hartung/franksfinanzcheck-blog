@@ -61,7 +61,7 @@ Es geht nicht nur darum, den erstbesten Preis zu klicken. Es geht darum, das Sys
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
 **Das Wichtigste in Kürze**
-- **Transparenz schaffen:** Nutze neutrale Portale, um alle Gebühren für Gepäck und Sitzplätze direkt zu sehen.
+- **Transparenz schaffen:** Nutze neutrale Portale, um Gebühren für Gepäck und Sitzplätze zu prüfen; das ist ein Beispiel.
 - **Flexibilität nutzen:** Fliege lieber Dienstag oder Mittwoch statt am teuren Wochenende.
 - **Modellrechnung beachten:** Ein vermeintlicher Billigflug für 50 € kann durch Koffergebühren schnell doppelt so teuer werden wie ein Linienflug (Annahme: 50 € Basispreis + 30 € Koffer pro Strecke).
 - **Fixkosten‑Blick:** Plane dein [Reisebudget](../../posts/2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust/) als festen Teil deiner jährlichen Ausgaben ein, um Nachzahlungen im Winter abzufedern.

@@ -54,7 +54,7 @@ Am Strandautomaten in Portugal oder Kroatien dauert das Abheben keine Minute. Di
 
 Sie passt oft nicht zum abgehobenen Betrag. Genau an dieser Stelle entsteht der Eindruck, die Bank habe sich vertan. Meistens hat sie nicht.
 
-Beim Geldabheben im Ausland treffen zwei getrennte Abrechnungswelten aufeinander. Der Betreiber des Automaten verlangt sein eigenes Entgelt. Deine Bank berechnet, was sie für die Nutzung deiner Karte außerhalb des Euro-Raums vorsieht.
+Beim Geldabheben im Ausland treffen zwei getrennte Abrechnungswelten aufeinander. Der Betreiber des Automaten kann ein Entgelt verlangen. Deine Bank berechnet, was sie für die Nutzung deiner Karte außerhalb des Euro-Raums vorsieht.
 
 Wer diese zwei Posten auseinanderhält, kann schon vor der Reise entscheiden, mit welcher Karte er unterwegs ist. Geld abheben im Ausland ist eine Rechnung mit zwei Zeilen: der Automat und deine Bank. Wer beide kennt, gibt weniger Geld aus. Und er ärgert sich später seltener.
 
@@ -96,7 +96,7 @@ Wenn du dein eigenes Verzeichnis nicht zur Hand hast, genügt ein Blick in die P
 
 Viele Automaten bieten dir an, den Betrag direkt in Euro abzurechnen. Der Fachbegriff dafür lautet dynamische Währungsumrechnung. Für dich bedeutet das: Der Automat rechnet selbst um und legt seinen eigenen Kurs zugrunde. Dieses Angebot ist kein Service, sondern ein Geschäft.
 
-Nimmst du das Euro-Angebot an, kennst du den Endpreis sofort. Das ist bequem, aber selten günstig. Der Kurs liegt in der Praxis häufig über dem Referenzkurs, den deine Bank verwendet. Lehne das Angebot ab, wird der Betrag in Landeswährung abgerechnet und deine Bank rechnet später um.
+Nimmst du das Euro-Angebot an, kennst du den Endpreis sofort. Das ist bequem, aber selten günstig. Der Kurs liegt in der Praxis häufig über dem Referenzkurs, den deine Bank verwendet; das ist ein Hinweis, kein belegter Fakt. Lehne das Angebot ab, wird der Betrag in Landeswährung abgerechnet und deine Bank rechnet später um.
 
 Umgekehrt gilt: In manchen Ländern und an manchen Automaten ist das Euro-Angebot der einzige Weg. Dann bleibt nur die Entscheidung, ob dir der angezeigte Kurs für diese eine Abhebung reicht. Prüfe den angezeigten Kurs kurz gegen den Kurs, den dir deine Banking-App für heute zeigt. Diese Gegenprobe dauert zehn Sekunden.
 

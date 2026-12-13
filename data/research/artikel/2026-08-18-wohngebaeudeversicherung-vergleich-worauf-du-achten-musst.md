@@ -1,11 +1,11 @@
 # Faktenfrische: Wohngebäudeversicherung Vergleich: Worauf du achten musst
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-11 21:22 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-12 20:02 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** frisch geprüft vor 42 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 43 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Wohngebäudeversicherung Vergleich, Gebäudeversicherung Elementarschutz, Haus Versicherung Vergleich, Wohngebäude Tarifcheck, Grobe Fahrlässigkeit Gebäude, Wohngebäudeversicherung, Versicherung, Beitrag, Police, Schaden, Kfz-Versicherung, Haftpflicht
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -43,10 +43,8 @@
 
 Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes; laut vzbv sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Elementarschäden wie Hochwasser und Starkregen versichert.
-- **luecke** – Der relevante Regulierungsrahmen fehlt; der vzbv fordert aktuell eine gesetzliche Weiterentwicklung (Pflichtversicherung), um das wachsende finanzielle Risiko durch die Klimakrise abzufedern.
-- **praezision** – Die Deklaration als "wichtigste Vergleichsregel" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.
-- **luecke** – Der Artikel versäumt es, die Klimakrise als Ursache für das steigende Risiko zu benennen; laut vzbv nimmt Extremwetter zu, was den Elementarschutz zur finanziellen Notwendigkeit macht.
+- **luecke** – Der relevante Regulierungsrahmen fehlt: Der vzbv fordert von der Bundesregierung eine Weiterentwicklung der im Koalitionsvertrag angekündigten Elementarschadenversicherung.
+- **praezision** – Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterereignissen.
 
 ## Offene GEO-Punkte
 

@@ -63,7 +63,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 Bevor du Geld für neue Hardware ausgibst, prüfe die Störfaktoren in der Wohnung. Diese Punkte bremsen WLAN am häufigsten:
 
-* **Schlechter Router-Standort:** Steht der Router im geschlossenen Metallschrank, hinter dem Smart-TV oder auf dem Fußboden in der Zimmerecke, wird das Funksignal direkt am Entstehungsort absorbiert als Modellwert. Ein freier Standplatz steigert den Empfang um bis zu 40 %.
+* **Schlechter Router-Standort:** Steht der Router im geschlossenen Metallschrank, hinter dem Smart-TV oder auf dem Fußboden in der Zimmerecke, wird das Funksignal direkt am Entstehungsort absorbiert als Modellwert. Ein freier Standplatz kann den Empfang um bis zu 40 % steigern; das ist ein Modellwert.
 * **Störquellen aus dem 2,4-GHz-Band:** Mikrowellen, schnurlose DECT-Telefone, Babyfone und Funkmäuse funken auf denselben Frequenzen und erzeugen messbare Paketverluste. Halte mindestens zwei Meter Abstand zu solchen Geräten ein.
 * **Kanal-Überlastung durch Nachbarn:** In Mehrfamilienhäusern funken oft zwanzig Router auf demselben Funkkanal. Ein manueller Wechsel auf einen freien Funkkanal (z. B. Kanal 1, 6 oder 11 im 2,4-GHz-Bereich) verdoppelt oft die effektive Datenrate.
 * **Wasser und Metall im Mauerwerk:** Stahlbetondecken, Fußbodenheizungsrohre und große Wandspiegel dämpfen die Funkwellen um mehr als 70 %.
