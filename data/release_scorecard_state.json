@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T23:17:07Z",
-  "modus": "kandidaten",
-  "commit": "a771e6fffce72ca50da0e96e00a634d510046d2a",
+  "generated_at": "2026-12-13T19:54:04Z",
+  "modus": "live",
+  "commit": "749d0ce7e73e9b6adf0f2bef8b08cafac6dba21d",
   "kapazitaet": {
-    "stichtag": "2026-12-12",
-    "basis": "2026-12-12",
+    "stichtag": "2026-12-13",
+    "basis": "2026-12-13",
     "projiziert": false,
     "artikel": 169,
     "faellig": 7,
@@ -14,14 +14,14 @@
     "naechste_frist": {
       "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
       "frist": "2026-12-14",
-      "restlaufzeit": 2
+      "restlaufzeit": 1
     },
-    "budget": 11,
+    "budget": 12,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 11.0,
+    "kapazitaet_je_tag": 12.0,
     "bedarf_je_tag": 4.056,
     "bedarf_je_woche": 28.4,
-    "deckung_prozent": 271.2,
+    "deckung_prozent": 295.9,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -36,7 +36,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-11",
+      "bis": "2027-04-12",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -46,11 +46,11 @@
       "seiten": 0,
       "rueckstand_verletzungen": 0
     },
-    "sockel": 11,
-    "empfohlenes_budget": 11,
+    "sockel": 12,
+    "empfohlenes_budget": 12,
     "empfehlung_erreicht": true,
     "hartes_limit": 23,
-    "spitze_geprueft": 54
+    "spitze_geprueft": 53
   },
   "ursachen": [
     {
@@ -68,14 +68,10 @@
         "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
         "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
-        "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet",
-        "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause",
         "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
         "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
-        "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich",
         "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
-        "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen",
         "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt",
         "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
         "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
@@ -85,6 +81,7 @@
         "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug",
         "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
         "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet",
+        "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden",
         "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
         "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
@@ -93,7 +90,6 @@
         "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
         "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung",
         "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen",
-        "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck",
         "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
         "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt",
         "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
@@ -108,7 +104,7 @@
         "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten"
       ],
-      "anzahl": 47
+      "anzahl": 43
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -119,11 +115,10 @@
       "artikel": [
         "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
-        "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich",
         "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
         "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen"
       ],
-      "anzahl": 5
+      "anzahl": 4
     },
     {
       "check": "T5-lesbarkeit",
@@ -176,32 +171,28 @@
   ],
   "befundlage": {
     "offen": 343,
-    "seiten": 99,
-    "live_befunde": 127,
-    "live_seiten": 47,
-    "ueberholt": 224,
+    "seiten": 96,
+    "live_befunde": 123,
+    "live_seiten": 43,
+    "ueberholt": 219,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 43,
+    "aeltester_tage": 44,
     "frist_tage": 14,
-    "ueber_frist": 177,
+    "ueber_frist": 164,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
-      "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": 9,
-      "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
+      "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": 13,
+      "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 3,
       "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 3,
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 2,
-      "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 4,
-      "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet": 8,
-      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 6,
-      "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet": 2,
-      "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause": 2,
+      "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 1,
+      "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet": 11,
+      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 7,
       "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": 2,
       "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 4,
-      "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 3,
-      "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": 1,
+      "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 2,
       "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 2,
-      "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen": 5,
       "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": 2,
       "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": 2,
       "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": 3,
@@ -211,6 +202,7 @@
       "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug": 3,
       "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro": 1,
       "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": 2,
+      "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen": 2,
       "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": 2,
       "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": 1,
       "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 3,
@@ -219,16 +211,15 @@
       "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": 2,
       "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": 1,
       "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen": 2,
-      "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck": 1,
       "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt": 1,
-      "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt": 2,
+      "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt": 1,
       "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": 2,
       "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": 1,
       "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": 3,
       "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": 1,
-      "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": 1,
+      "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": 2,
       "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": 2,
-      "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 2,
+      "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 1,
       "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": 12,
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
       "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3,
@@ -301,12 +292,12 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "16bb1371279728518137 (luecke): Der relevante Regulierungsrahmen (geplante Weiterentwicklung laut Koalitionsvertrag) wird trotz Relevanz für den Elementarschutz nicht erwähnt.; 1bcb2c33b9d490854f3a (praezision): Die Relevanz des Elementarschutzes lässt sich konkretisieren: Rund acht Millionen Wohngebäude in Deutschland sind aktuell nicht gegen Naturgefahren versichert.; 48fbfe3b9bdd07aaeda8 (luecke"
+          "detail": "01f037fdeadb125619b7 (praezision): Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle.; 16bb1371279728518137 (luecke): Der relevante Regulierungsrahmen (geplante Weiterentwicklung laut Koalitionsvertrag) wird trotz Relevanz für den Elementarschutz nicht erwähnt.; 1bcb2c33b9d490854f3a (praezision): Die Relevanz des Elemen"
         }
       ]
     },
     "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": {
-      "sha256": "69f08d67b5c2703173b9b654100e76a487648d1a0076da50043364295824a209",
+      "sha256": "d1bfad75b4040fbfca697a84c04683a0a63cbe779b549c8ca4cea65b366c9dda",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -326,7 +317,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "1d4095501e717fb30d7b (luecke): Der Hinweis auf einen „Wochenend‑Effekt“ bei Devisenkursen wird ohne Quellenangabe gemacht."
+          "detail": "77520584b5afd8ebd7f7 (luecke): Es wird angegeben, dass der Kurs am Automaten häufig über dem Referenzkurs der Bank liegt, jedoch fehlt ein Beleg dafür.; a3be3d50280d4fe0a1d8 (luecke): Der Artikel behauptet, dass der Betreiber des Automaten ein eigenes Entgelt verlangt, ohne dafür eine Quelle anzugeben.; d6cc7bae16dead3e610b (praezision): Die Empfehlung, nur Automaten von Banken und nicht von Aufst"
         }
       ]
     },
@@ -442,7 +433,7 @@
       "checks": []
     },
     "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": {
-      "sha256": "d25ec05cdf4e7c9026a109208bbf0e36fee2449cc0e32fbe0a8ed96edd971808",
+      "sha256": "4f13a2210f777221fa4592df50a88f8c179ce963ef6188f8008d53599f46fec8",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -462,7 +453,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "3a3269aa4a2e95d780ad (luecke): Ein Jahresabo ohne Abbuchung im letzten Monat ist im Haushalt trotzdem eine laufende Verpflichtung; c3ff13d7ca048da95112 (luecke): Bei einer Lastschrift kannst du die Abbuchung über deine Bank zurückgeben lassen; ec052a0155f98740a3b5 (praezision): Ein Dienst, der gegen Gebühr kündigt, ändert nichts an den Fristen; ee3a722844f4b84b84b8 (luecke): Die häufigste Panne is"
+          "detail": "3a3269aa4a2e95d780ad (luecke): Ein Jahresabo ohne Abbuchung im letzten Monat ist im Haushalt trotzdem eine laufende Verpflichtung"
         }
       ]
     },
@@ -535,13 +526,13 @@
       ]
     },
     "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet": {
-      "sha256": "15823878b472f06ed5684cfcadbd2c222d24962c4b464cf58c3468f951a84099",
-      "urteil": "blockiert",
+      "sha256": "8b07ae455000410d607fefb5f75c58557ace68a1877ba183aa8162315439a8b7",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -550,14 +541,7 @@
       },
       "naechste_pruefung": "2027-01-04",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "991bda7b2298b751f4e6 (praezision): Die Behauptung einer garantierten Versorgung ist rechtlich zu weitgehend; die Bundesnetzagentur führt lediglich Unternehmenspflichten und die Grundversorgung als Aufsichtsthemen auf.; ae71596724d7a243217b (luecke): Der Artikel ignoriert die regulatorisch und technisch relevante Kupfer-Glas-Migration, welche die langfristige Verfügbarkeit und den Wechselzwang von "
-        }
-      ]
+      "checks": []
     },
     "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden": {
       "sha256": "8de473b062675d422179aeb1e7619c1cf621a440cc434e2fabb77b37cbbfb254",
@@ -578,13 +562,13 @@
       "checks": []
     },
     "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause": {
-      "sha256": "5eee9cd7ed27ffc4f660e4b12828bfa7193be6afafab396d9e966bfbfd52e905",
-      "urteil": "blockiert",
+      "sha256": "c88314fe9a44ce2b5abdc912a5c8acdbc620983f369a8352f72b3167802a471b",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -593,14 +577,7 @@
       },
       "naechste_pruefung": "2027-01-04",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "91894b9b1535765acdca (luecke): Der Artikel versäumt es, den gesetzlichen Regulierungsrahmen (z. B. Entschädigung bei Wechselproblemen) zu nennen, obwohl die Fachseite der Aufsichtsbehörde als Beleg angeführt wird.; f7b9c93c6a9be1368b06 (veraltet): Die Einstufung von Glasfaser als teure 'Premium-Variante' ist überholt, da neue Schnäppchentarife den Markt preislich verändern."
-        }
-      ]
+      "checks": []
     },
     "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": {
       "sha256": "1c7d4cc0740c766d5aa947e659cdd819ded4fee3121edae61cd8d28d3d94f568",
@@ -652,7 +629,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "c2b196466b1303201f57342da68377f16a7a049e1aa7584e5d41ace7fd23e481",
+      "sha256": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -713,7 +690,7 @@
       "checks": []
     },
     "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": {
-      "sha256": "a5ade89c2e6aa61c038df185ec40a65a2322597efbc29eb44b84ccefae58b58c",
+      "sha256": "689264a4de7744bc0de552a4992e40724bdda659d9312c0afc122134014569e5",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -733,13 +710,13 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "3e0c5fa74179e97866b8 (luecke): Preisangabe 9,99 € monatlich ohne Quelle; ae90ebae2842ff9f97f1 (praezision): Aussage über Downloadwert vs Gesprächsqualität ohne Beleg; fcb8168c18bd423c5180 (praezision): Unterschiedliche Aufgaben von 2‑Jahres‑ vs monatlich kündbarem Vertrag ohne Beleg"
+          "detail": "0b4755213f0c38321710 (luecke): Behauptung 'kein üblicher Wechselgewinn' ohne Daten; b2611d9120121d0ad785 (praezision): Empfehlung, nicht den günstigsten Tarif zu wählen, fehlt Beleg"
         },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
           "wirkung": "warnung",
-          "detail": "Zeichenlänge unter-optimum (10686 Zeichen, Optimum 12.000–18.000)"
+          "detail": "Zeichenlänge unter-optimum (10712 Zeichen, Optimum 12.000–18.000)"
         }
       ]
     },
@@ -776,12 +753,12 @@
     },
     "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": {
       "sha256": "7f45e492d523b65aba4f8776ceed2fce45db5bdbd787e1a3994fc973d0bc36ba",
-      "urteil": "blockiert",
+      "urteil": "warnung",
       "risikoklasse": "erhoeht",
       "dimensionen": {
         "technik": "warnung",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -791,12 +768,6 @@
       "naechste_pruefung": "2027-01-05",
       "siegel_drift": "unverändert",
       "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "3ad12cdcf94bd8459bd8 (luecke): Bei der Erläuterung von Vermittlungsportalen fehlt die Einordnung als 'Kreditdienstleistungsinstitute', die die Bundesbank als spezifischen Aspekt der Finanzaufsicht führt."
-        },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
@@ -831,13 +802,13 @@
       ]
     },
     "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen": {
-      "sha256": "70dde77cb5d853294ddb4aecac3f86214d2736a0ab8928234663192ba2a0c4c3",
-      "urteil": "blockiert",
+      "sha256": "7aaabe8d0015d53278464faad71338f0adeb053b461092418d82425e090ec2e6",
+      "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -846,14 +817,7 @@
       },
       "naechste_pruefung": "2027-01-05",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "1cc830a25d3ae505dd0e (praezision): Die Frist von acht Wochen gilt für autorisierte Lastschriften (ohne Angabe von Gründen). Bei unautorisierten Lastschriften (ohne Mandat) beträgt die gesetzliche Frist zur Rückgabe 13 Monate.; 32f827af8f4695488e97 (praezision): Banken dürfen vom Zahler (Kontoinhaber) in der Regel kein Entgelt für eine Rücklastschrift verlangen, die mangels Deckung oder wegen eines"
-        }
-      ]
+      "checks": []
     },
     "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": {
       "sha256": "d761d9dd899dcebf7961bc458d6a6319ba8d32be59e7cb6a1bcc39ef28b114bb",
@@ -1220,7 +1184,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "RD1-duplikate",
@@ -1294,12 +1258,12 @@
     },
     "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen": {
       "sha256": "31f81238e709b5eb726af71804a467dde22f7c10b68c619489947d9a6839fc55",
-      "urteil": "freigabe-reif",
+      "urteil": "blockiert",
       "risikoklasse": "hoch",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1308,7 +1272,14 @@
       },
       "naechste_pruefung": "2026-12-14",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "1a8f890aa4b4fd58b4c4 (luecke): Keine Quelle belegt den durchschnittlichen Effektivzins von 7,60 % für Ratenkredite im Jahr 2026.; d411660ec266386a310f (luecke): Keine Quelle belegt den durchschnittlichen Dispozins von 11,30 % im Jahr 2026."
+        }
+      ]
     },
     "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": {
       "sha256": "75c24b61a45cc9b0fc2f3c093941eb125a9a5b8c0a9ca806e0d745c1cf0338f8",
@@ -1563,7 +1534,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1692,12 +1663,12 @@
     },
     "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck": {
       "sha256": "cbcd1d165f12f3f72618b9df890f0f841d0dbe88bbf7600f84e197fb9155e71b",
-      "urteil": "blockiert",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1706,14 +1677,7 @@
       },
       "naechste_pruefung": "2027-01-02",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "c45ea4bb1a6f2330679a (luecke): Keine bundesweite Zuschusspflicht: Zuschüsse kommen, wenn überhaupt, von Städten, Gemeinden oder Ländern."
-        }
-      ]
+      "checks": []
     },
     "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt": {
       "sha256": "d9c99a6c2be82a0ba593cfa1452452e6e68fc7d2147feb704abdf2e9c16495ef",
@@ -1779,7 +1743,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "7c2624072c861d136c96 (luecke): Die pauschale Behauptung zu Preisunterschieden zwischen Standardtarifen und Angeboten ist ein Marktdatum ohne Beleg oder eigene Messung (Regel 9a/9e).; d9d3004fbc05895c3f79 (praezision): Die Aussage zum steigenden Strompreis ist unpräzise; die Quelle belegt einen konkreten Anstieg der Energiepreise um +12,7 %."
+          "detail": "7c2624072c861d136c96 (luecke): Die pauschale Behauptung zu Preisunterschieden zwischen Standardtarifen und Angeboten ist ein Marktdatum ohne Beleg oder eigene Messung (Regel 9a/9e)."
         }
       ]
     },
@@ -1938,7 +1902,7 @@
       ]
     },
     "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": {
-      "sha256": "94bcfdd0286c91197400d6a766be060d8131219ec9f5befb489eeac8fa649e42",
+      "sha256": "d07a7ae362dbd3a6a8c720c675f5fa55c1e93e7347b63bf2fbe37367009e05ae",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1958,13 +1922,13 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "ed2161154dcee85da1ee (luecke): Angabe, dass die Einrichtung eines Sparplans meist weniger als 15 Minuten dauert, fehlt belegt."
+          "detail": "3bfeb0118af92a780a47 (luecke): Bei 5 % Rendite im Jahr entstehen rund 30.000 € – keine Quelle für die angenommene Rendite angegeben.; f593fe21275bd9dcefef (luecke): Behauptung, dass einige Broker bereits ab 1 € monatlich starten, ohne Quelle."
         },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
           "wirkung": "warnung",
-          "detail": "Zeichenlänge unter-optimum (10453 Zeichen, Optimum 12.000–18.000)"
+          "detail": "Zeichenlänge unter-optimum (10477 Zeichen, Optimum 12.000–18.000)"
         }
       ]
     },
@@ -2032,7 +1996,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "4483a81dd1c292034cd0 (praezision): Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ ohne messbare Daten oder konkrete Preisbeispiele.; cf60024b74a5e86b50c0 (luecke): Die statistische Aussage zur Preisgünstigkeit von Dienstag und Mittwoch ist eine Marktprognose ohne Beleg in der genannten Quelle."
+          "detail": "cf60024b74a5e86b50c0 (luecke): Die statistische Aussage zur Preisgünstigkeit von Dienstag und Mittwoch ist eine Marktprognose ohne Beleg in der genannten Quelle."
         }
       ]
     },
