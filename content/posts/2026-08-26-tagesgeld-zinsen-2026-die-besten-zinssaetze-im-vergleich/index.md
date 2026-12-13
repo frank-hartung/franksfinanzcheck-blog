@@ -196,4 +196,4 @@ Zinsen zählen zu den Kapitalerträgen. Mit einem passenden Freistellungsauftrag
 
 Das Angebot steht hier nicht stellvertretend für den Markt. Rechne mindestens eine Alternative mit demselben Betrag und Zeitraum durch.
 
-**Weiterlesen:** [Ratgeber Konto & Karten](../../pillar/konto-karten/) · [Notgroschen-Rechner](../../werkzeuge/notgroschen-rechner/)
+**Weiterlesen:** [Ratgeber Konto & Karten](../../pillar/konto-karten/) · [Notgroschen-Rechner](../../werkzeuge/notgroschen-rechner/) · [Ratenkredit Vergleich 2026](../../posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/)

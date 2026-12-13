@@ -1,32 +1,21 @@
 {
- "auftrag": 2,
+ "auftrag": 1,
  "eingefuegt": [
   {
    "grund": "gleicher Pillar",
-   "inlinks_jetzt": 0,
+   "inlinks_jetzt": 1,
    "meldung": "eingefügt",
-   "quelle": "/posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/",
-   "ziel": "/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/"
-  },
-  {
-   "grund": "gleicher Pillar",
-   "inlinks_jetzt": 0,
-   "meldung": "eingefügt",
-   "quelle": "/posts/2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig/",
-   "ziel": "/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/"
+   "quelle": "/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/",
+   "ziel": "/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/"
   }
  ],
- "geheilt": [
-  "/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/"
- ],
+ "geheilt": [],
  "geschrieben": true,
  "max": 10,
  "nachher_ohne_inlink": [],
  "offen": [],
- "stand": "2026-12-01T11:37:17Z",
- "status": "geheilt",
+ "stand": "2026-12-13T19:53:50Z",
+ "status": "sauber",
  "verweigert": [],
- "vorher_ohne_inlink": [
-  "/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/"
- ]
+ "vorher_ohne_inlink": []
 }
