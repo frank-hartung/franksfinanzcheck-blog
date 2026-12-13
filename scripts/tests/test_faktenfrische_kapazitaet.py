@@ -1297,12 +1297,12 @@ class WacheAusgabeTest(unittest.TestCase):
 class AusfallToleranzTest(unittest.TestCase):
     """Die Ausfalltoleranz von 7 Tagen trägt der Vorlauf (#1107, 06.11.2026).
 
-    Ausfalltoleranz 7 Tage. Die Messung vom 18.11.2026 am erweiterten
-    Bestand zeigte 14 Fristüberschreitungen mit Sockel 5 ab Tag 3; Sockel 10
-    ist die kleinste gemessene Anpassung, die die Ausfallstarts an Tag 3, 10
-    und 20 abfängt. Das ist eine Betriebsreserve, keine Änderung fachlicher
-    Intervalle. Gemessen wird mit der ECHTEN Automatik (`empfohlenes_budget`
-    an jedem Lauftag), nicht mit einem festen Budget.
+    Ausfalltoleranz 7 Tage. Bei 169 Artikeln und letztem Faktencheck am
+    12.12.2026 zeigte Sockel 11 zwei Fristüberschreitungen ab Tag 3; Sockel 12
+    ist die kleinste getestete Anpassung ohne Verletzung an den Starttagen 3,
+    10 und 20. Die reale Providerverfügbarkeit ist damit nicht nachgewiesen.
+    Fachintervalle bleiben unverändert. Gemessen wird mit der ECHTEN Automatik
+    (`empfohlenes_budget` an jedem Lauftag), nicht mit einem festen Budget.
 
     Verletzung = zwischen zwei Prüfterminen liegt mehr als das Intervall und
     die Frist liegt im Beobachtungsfenster. Starttage 1 und 2 bleiben bewusst
@@ -1351,10 +1351,10 @@ class AusfallToleranzTest(unittest.TestCase):
                     verletzt += 1
         return verletzt
 
-    def test_sieben_tage_ausfall_ist_mit_sockel_5_und_vorlauf_14_tragbar(self):
+    def test_sieben_tage_ausfall_ist_mit_sockel_12_und_vorlauf_14_tragbar(self):
         cfg = ff.lade_config()
-        self.assertEqual(int(cfg["budget"]["max_artikel_pro_lauf"]), 11,
-                         "Gemessene Betriebsuntergrenze: Sockel 11 (26.11.2026, #1376)")
+        self.assertEqual(int(cfg["budget"]["max_artikel_pro_lauf"]), 12,
+                         "Gemessene Betriebsuntergrenze: Sockel 12 (169 Artikel)")
         self.assertEqual(int(cfg["planung"]["vorlauf_tage"]), 14,
                          "Der Vorlauf trägt die 7-Tage-Toleranz")
         for start in (3, 10, 20):

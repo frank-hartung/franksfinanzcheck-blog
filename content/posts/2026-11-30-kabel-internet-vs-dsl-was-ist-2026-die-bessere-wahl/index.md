@@ -94,11 +94,11 @@ Ein kleiner Preis lockt viele Kunden an. Doch die Regeln im Vertrag sind oft str
 
 Vorsicht vor der automatischen Verlängerung deines Vertrags. Viele Verträge laufen einfach weiter, wenn du nicht handelst. Früher waren das oft zwölf weitere Monate. Heute kannst du nach der ersten Zeit meist monatlich kündigen. Dennoch zahlst du dann oft den hohen Preis ohne Rabatt. Der größte Hebel ist eine Notiz im Kalender. Kündige rechtzeitig und suche dir ein neues Angebot. So sicherst du dir dauerhaft kleine Preise.
 
-## Häufige Fehler beim Tarifwechsel und wie du sie vermeidest
+## Worauf du beim Wechsel zwischen Kabel und DSL achten solltest
 
 Der Wechsel der Technik klingt oft sehr einfach. Doch typische Fehler kosten dich viel Geld. Auch deine Nerven leiden unter einer schlechten Planung. Hier findest du eine Liste der größten Fallen. So vermeidest du Fehler bei deiner Entscheidung. Ein guter Plan spart dir viel Ärger beim Umzug deines Anschlusses.
 
-| Fehler | Warum er teuer wird | Wie du ihn vermeidest |
+| Prüfpunkt | Mögliche Folge | Das kannst du tun |
 | :--- | :--- | :--- |
 | Nur Startpreis sehen | Miete und Gebühren fehlen | Liste alle Kosten in einer Tabelle auf |
 | Laufzeit ignorieren | Kündigung kostet oft extra | Notiere die Frist in deinem Plan |

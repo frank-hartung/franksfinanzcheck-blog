@@ -137,7 +137,7 @@ Auch die fehlende Kontrolle der Kündigungsfristen kostet bares Geld. Wer das En
 
 ## So gehst du vor: Schritt für Schritt zum Budget
 
-Die Umsetzung erfordert am Anfang etwas Zeit. Danach läuft das System fast von allein. Folge diesen Schritten, um Ordnung in deine Finanzen zu bringen:
+Für dein 50–30–20-Budget sammelst du zunächst die nötigen Zahlen. Anschließend legst du fest, wie du die drei Anteile im Alltag verfolgen möchtest:
 
 1. **Einkommen ermitteln:** Notiere dein durchschnittliches Nettoeinkommen der letzten Monate.
 2. **[Fixkosten prüfen](../../posts/2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit/):** Nutze den 4K-Prüfpfad. Erfasse alle laufenden Verträge und deren Kosten.

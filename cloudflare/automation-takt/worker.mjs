@@ -37,7 +37,7 @@ async function request(fetchFn, token, path, options = {}) {
         ...(options.headers || {}),
       },
       signal: AbortSignal.timeout(TIMEOUT_MS),
-      redirect: 'error',
+      redirect: 'manual',
     };
     // Validate request creation before network I/O; discard the object and
     // never log its headers. fetch still receives the existing testable API.
@@ -51,6 +51,7 @@ async function request(fetchFn, token, path, options = {}) {
   } catch (error) {
     throw new RequestDiagnostic('fetch-aufruf', errorType(error));
   }
+  // Manual redirects are never followed; 3xx remains a failure.
   if (!response.ok) throw new Error(`GitHub HTTP ${response.status}`);
   return response;
 }
@@ -135,7 +136,7 @@ export async function monitoredTick({ storage, fetchFn, token, heartbeatUrl, now
   const results = await tick({ storage, fetchFn, token, now, log });
   try {
     const response = await fetchFn(heartbeatUrl, {
-      method: 'POST', redirect: 'error', signal: AbortSignal.timeout(TIMEOUT_MS),
+      method: 'POST', redirect: 'manual', signal: AbortSignal.timeout(TIMEOUT_MS),
     });
     if (!response.ok) throw new Error('heartbeat failed');
   } catch {
