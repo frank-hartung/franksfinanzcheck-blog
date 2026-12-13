@@ -57,7 +57,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 Hinter dem Begriff verbirgt sich das Versprechen deines Anbieters, den Preis für einen festgelegten Zeitraum stabil zu halten. Das klingt zunächst nach absoluter Sicherheit.
 
-In der Praxis unterscheidet die Branche jedoch zwischen verschiedenen Formen der Absicherung. Die "volle Preisgarantie" umfasst alle Preisbestandteile. Das ist jedoch selten geworden. Häufiger begegnet dir die "eingeschränkte Preisgarantie".
+In der Praxis unterscheiden sich die garantierten Bestandteile je nach Tarif. Eine vollständige Garantie bezieht sich auf den gesamten Preis, ist aber selten. Häufiger wird nur ein Teil des Preises abgesichert.
 
 Diese eingeschränkte Variante deckt meist nur die Beschaffungskosten und die Vertriebskosten ab. Steigen hingegen staatliche Steuern, Abgaben oder die Netzentgelte, darf der Versorger diese Erhöhungen oft an dich weitergeben. Du sicherst dir also nur den Teil des Preises, den der Anbieter selbst beeinflussen kann. Das ist dennoch ein wichtiger Hebel, um die eigene **Gasrechnung sparen** zu können.
 
@@ -89,7 +89,7 @@ Um deine Fixkosten nachhaltig zu senken, hilft kein spontaner Klick auf das erst
 
 So gehst du vor:
 
-1. **Kosten sehen:** Nimm deine letzte Jahresabrechnung zur Hand. Notiere dir deinen Jahresverbrauch in Kilowattstunden (kWh) und deinen aktuellen Grund- sowie Arbeitspreis.
+1. **Kosten sehen:** Lies aus der letzten Jahresabrechnung den Verbrauch in kWh sowie Grund- und Arbeitspreis ab. Halte diese Werte für den Tarifvergleich fest.
 2. **Konditionen rechnen:** Vergleiche neue Angebote nicht nur nach dem Bonus. Rechne die Gesamtkosten für das erste Jahr ohne Einmalzahlungen aus. Prüfe, welche Bestandteile die **gas preisgarantie** wirklich umfasst.
 3. **Kündigungsfenster sichern:** Schau in deinen Kalender. Wann endet die aktuelle Laufzeit? Setze dir eine Erinnerung drei Monate vor Ablauf, um nicht automatisch in die meist teure Verlängerung zu rutschen.
 4. **Kurs halten:** Wenn die Rechnung ergibt, dass ein Wechsel sinnvoll ist, schließe den neuen Vertrag ab. Prüfe danach jährlich, ob die Konditionen noch zu deinem Verbrauchsverhalten passen.

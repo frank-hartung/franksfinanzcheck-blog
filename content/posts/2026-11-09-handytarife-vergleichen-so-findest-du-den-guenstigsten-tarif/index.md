@@ -60,7 +60,7 @@ Du zahlst also das Doppelte durch kleine Extras.
 
 Kosten sehen bedeutet volle Klarheit für dich. Nimm dir deine letzten drei Rechnungen vor. Addiere alle Beträge für diesen Zeitraum. Suche nach Posten für Anrufe ins Ausland. Auch Sondernummern kosten oft viel Geld. Notiere dir den Durchschnitt pro Monat. Das ist dein Startpunkt für den Vergleich.
 
-Konditionen rechnen braucht ein wenig Zeit. Schau nicht nur auf den Preis im ersten Monat. Viele Anbieter geben Rabatte für eine kurze Zeit. Danach wird der Tarif oft teuer. Rechne die Kosten für zwei Jahre aus. Teile diese Summe dann durch 24 Monate. Das ist der echte Preis pro Monat. Nur dieser Wert zählt beim echten Vergleich.
+Konditionen rechnen heißt: Erfasse beim SIM-Tarif nicht nur den Einstiegspreis, sondern auch den Betrag nach Ablauf eines Rabatts. Addiere Grundgebühren und einmalige Kosten für die gewählte Vertragsdauer. Teile die Gesamtsumme anschließend durch die Zahl der Vertragsmonate. So kannst du Angebote mit unterschiedlichen Rabattphasen besser vergleichen.
 
 Kündigungsfenster sichern schützt dich vor Kosten. Markiere den Tag der Kündigung fett im Kalender. Viele Verträge verlängern sich sonst automatisch. Ein kurzer Blick in deine App hilft hier oft. Setze dir einen Wecker in deinem Handy. So verpasst du den Termin für den Wechsel nie wieder.
 
@@ -105,7 +105,7 @@ Anschlussgebühren sind eine weitere Falle beim Wechsel. Viele Anbieter verlange
 | Roaming-Kosten | Gebühr im Ausland | Roaming im Handy sperren |
 | Bindung | Lange Laufzeit | Frist genau notieren |
 
-## Häufige Fehler beim Tarifwechsel – und wie du sie vermeidest
+## Fallstricke beim Wechsel des Mobilfunktarifs
 
 Das Timing beim Wechsel ist sehr wichtig. Viele Nutzer warten oft viel zu lange. Dann verpassen sie die wichtige Frist zur Kündigung. Andere Nutzer wechseln dagegen viel zu früh. Dann zahlen sie zwei Verträge zur gleichen Zeit. Das nennt man eine teure Doppelzahlung. Das vernichtet deine Ersparnis im ersten Jahr sofort.
 
@@ -114,7 +114,7 @@ Du findest einen neuen Deal für 27 €. Dein alter Vertrag kostet 28 € im M
 
 Ein weiterer Fehler ist der Fokus auf Rabatte. Ein Rabatt von 50 % klingt erst einmal super. Er gilt aber oft nur für drei Monate. Danach zahlst du den vollen Preis für den Rest. Rechne immer die Summe über die ganze Zeit aus. Nur der Durchschnittspreis zeigt dir die Wahrheit. Lass dich nicht von großen Prozentzeichen blenden.
 
-| Typischer Fehler | Warum er teuer wird | Wie du ihn vermeidest |
+| Mobilfunk-Falle | Mögliche Folge | Was du prüfen kannst |
 |------------------|---------------------|-----------------------|
 | Wechsel ohne Bedarf | Überzahlung für Daten | Verbrauch vorher messen |
 | Frist übersehen | Doppelte Zahlung | Wecker 30 Tage vorher stellen |

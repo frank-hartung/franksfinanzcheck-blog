@@ -63,7 +63,7 @@ Zweitens: Es soll während der Wartezeit nicht an Kaufkraft verlieren. Viele Men
 
 Sie lassen das Geld auf dem Gehaltskonto. Das ist riskant. Die Gefahr ist groß, den Puffer unbewusst für Konsum auszugeben. 
 
-Ein separates Konto schafft Klarheit. Du siehst genau, wie viel Reserve du hast. Im Rahmen meines 4K-Prüfpfads fällt dieser Schritt unter "Kosten sehen". Du identifizierst deine monatlichen Fixkosten.
+Auf einem eigenen Tagesgeldkonto lässt sich der verfügbare Notfallbetrag vom Alltagsbudget trennen. Im Schritt "Kosten sehen" stellst du diesem Betrag deine laufenden monatlichen Ausgaben gegenüber.
 
 Nur wer weiß, was er monatlich ausgibt, kann die Höhe des Puffers festlegen. Im Jahr 2026 hat sich der Markt stabilisiert. Die Zinsen sind nicht mehr auf dem Nullpunkt. Wer sein Geld einfach liegen lässt, verschenkt bares Geld.
 
@@ -71,13 +71,13 @@ Nur wer weiß, was er monatlich ausgibt, kann die Höhe des Puffers festlegen. I
 
 ## Wo solltest du dein Geld sicher parken?
 
-Sicherheit ist das oberste Gebot für dein Notfallgeld. Es bringt dir nichts, wenn dein Puffer in einem Aktiendepot steckt und die Kurse gerade im Keller sind. Du brauchst einen Ort, an dem du dein Geld sicher parken kannst.
+Für die Reserve zählen Verfügbarkeit und der Umgang mit Verlustrisiken. Im Aktiendepot können Kurse gerade dann gefallen sein, wenn du Geld für eine ungeplante Rechnung brauchst. Prüfe deshalb, wie schnell du über das gewählte Konto verfügen kannst.
 
 Das klassische Sparbuch hat ausgedient. Die Zinsen sind dort meist ein Witz. Auch langfristige Festgelder fallen aus. Dort kommst du im Notfall nicht an dein Kapital.
 
 Die beste Wahl bleibt das [Tagesgeldkonto](../../posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/). Hier kommst du an jedem Bankarbeitstag an dein Geld. Es gibt keine Kündigungsfristen. Zudem greift in der EU die gesetzliche Einlagensicherung.
 
-Diese schützt Beträge bis zu einer bestimmten Summe pro Bank und Kunde. Achte bei der Wahl darauf, dass die Bank ihren Sitz in einem Land mit hoher Bonität hat.
+Prüfe, welches Einlagensicherungssystem für die Bank zuständig ist und welche gesetzliche Grenze für deine Einlagen gilt. Auch das Land, in dem das Institut sitzt, gehört zu den Kriterien bei der Auswahl.
 
 Ein Blick in die Details lohnt sich immer. Manche Banken bieten verzinste Unterkonten direkt in der Banking-App an. Das macht die Verwaltung einfach.
 
@@ -123,11 +123,11 @@ Bei einer monatlichen Gutschrift profitierst du vom Zinseszins-Effekt. Dein Guth
 
  Wer 50.000 € auf dem Tagesgeld parkt, obwohl er nur 5.000 € als Puffer braucht, verliert Rendite; das ist ein Modellwert. Das Geld, das über den Notgroschen hinausgeht, sollte produktiver arbeiten. Zum Beispiel in einem breit gestreuten ETF.
 
-Hier greift der 4K-Schritt "Kurs halten". Prüfe quartalsweise, ob die Höhe deines Notgroschens noch zu deiner Lebenssituation passt. Hast du einen Kredit abbezahlt? Dann sinken deine Fixkosten und der Puffer darf kleiner werden.
+Im 4K-Schritt "Kurs halten" überprüfst du deine Reserve regelmäßig. Fällt etwa eine Kreditrate nach der vollständigen Tilgung weg, rechne deine monatlichen Ausgaben neu aus. Ob ein kleinerer Puffer passt, hängt auch von deinen übrigen Risiken und Verpflichtungen ab.
 
 ## So gehst du vor: In vier Schritten zum perfekten Puffer
 
-Wenn du dich entschieden hast, dein Geld sinnvoll zu parken, ist der Prozess einfach. Folge diesen Schritten, um Ordnung in deine Finanzen zu bringen:
+Die Auswahl des Reservekontos lässt sich in vier Entscheidungen gliedern: Bedarf festlegen, Angebote vergleichen, Konto eröffnen und den Aufbau automatisieren:
 
 1. **Bedarf ermitteln:** Rechne deine monatlichen Fixkosten zusammen. Multipliziere diese Summe mit drei. Das ist dein minimaler Zielbetrag für den Notgroschen.
 2. **Angebote prüfen:** Nutze einen unabhängigen Vergleich, um Konten mit hoher Sicherheit und fairen Zinsen zu finden. Achte besonders auf die Bedingungen nach der Neukundenphase.

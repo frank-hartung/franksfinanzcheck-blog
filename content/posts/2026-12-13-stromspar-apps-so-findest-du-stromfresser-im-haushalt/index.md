@@ -226,7 +226,7 @@ Verbrauchst du wenig?
 Dann achte eher auf einen geringen Grundpreis.
 Die Daten aus deinem persönlichen **Test** sind dein Hebel beim Wechsel.
 
-Hier kannst du direkt prüfen, ob ein Wechsel für dich sinnvoll ist:
+Mit deinen gemessenen Verbrauchswerten kannst du hier Stromangebote vergleichen:
 [Stromanbieter vergleichen und Fixkosten senken](/go/strom/){:rel="sponsored"}
 
 Ein Wechsel des Anbieters ist oft der schnellste Weg zu mehr Geld.

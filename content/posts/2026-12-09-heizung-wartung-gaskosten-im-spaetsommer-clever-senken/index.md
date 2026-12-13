@@ -83,12 +83,12 @@ Diese Schritte helfen dir, deine **Wohnung winterfest zu machen**. Es sind oft H
 
 ## Gaskosten senken durch den 4K-Prüfpfad
 
-Bei FranksFinanzcheck nutzen wir den 4K-Prüfpfad. Dieses System hilft dir, deine Fixkosten ohne Druck zu kontrollieren. Gerade beim Thema Energie ist diese Struktur wertvoll. Du handelst nicht aus einem Impuls heraus, sondern nach einer klaren Rechnung.
+Für den Heizkosten-Check ordnet der 4K-Prüfpfad Verbrauch, Tarif und Kündigungstermin. So kannst du die Wartung deiner Anlage und einen möglichen Tarifwechsel getrennt betrachten, statt eine Entscheidung nur auf den aktuellen Monatspreis zu stützen.
 
 1. **Kosten sehen:** Nimm deine letzte Jahresabrechnung zur Hand. Wie viele Kilowattstunden (kWh) hast du verbraucht? Wie hoch ist dein aktueller Arbeitspreis? Nur wer seine Zahlen kennt, kann sie vergleichen.
 2. **Konditionen rechnen:** Vergleiche deinen aktuellen Tarif mit dem Markt. Achte dabei nicht nur auf den Neukundenbonus. Der reine Arbeitspreis pro kWh ist für die langfristigen Kosten entscheidend.
-3. **Kündigungsfenster sichern:** Wann endet dein aktueller Vertrag? Viele Gasverträge haben lange Laufzeiten oder kurze Kündigungsfristen. Markiere dir diesen Termin fett im Kalender.
-4. **Kurs halten:** Ein Wechsel lohnt sich nur, wenn die Ersparnis deine Zeit rechtfertigt. Prüfe deine Verträge einmal im Quartal. So bleibst du Herr über dein Budget.
+3. **Kündigungsfenster sichern:** Lies in deinem Gasvertrag nach, wann er endet und welche Frist gilt. Trage dir eine Erinnerung vor diesem Zeitpunkt ein.
+4. **Kurs halten:** Stelle eine mögliche Ersparnis dem Aufwand gegenüber. Ein vierteljährlicher Blick auf deine Vertragsdaten hilft dir, Änderungen rechtzeitig zu bemerken.
 
 Wenn du deine **Gaskosten senken** willst, ist der Spätsommer der ideale Zeitpunkt für Schritt 2 und 3. Die Preise am Energiemarkt schwanken.
 
