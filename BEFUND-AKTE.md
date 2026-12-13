@@ -2,18 +2,18 @@
 
 _Stand 2026-12-13 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**344 offene Befunde auf 99 Seiten · davon 47 Live-Seiten mit 127 Befunden · ältester 44 Tage · Frist 14 Tage.**
+**343 offene Befunde auf 96 Seiten · davon 43 Live-Seiten mit 123 Befunden · ältester 44 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 344 |
-| Seiten betroffen | 99 (davon live: 47) |
-| Text seit dem Befund geändert | 228 |
+| Offene Befunde | 343 |
+| Seiten betroffen | 96 (davon live: 43) |
+| Text seit dem Befund geändert | 219 |
 | Altbestand ohne Fassungs-Hash | 5 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
 | Entfallen (Beitrag entfernt, s. data/faktenfrische_entfernt.yaml) | 3 |
-| Über der Frist (14 Tage) | 178 |
-| In Eskalation (21 Tage) | 148 |
+| Über der Frist (14 Tage) | 164 |
+| In Eskalation (21 Tage) | 134 |
 
 > 🤖 **KI-Autopilot aktiv (seit 06.12.2026) – hier ist nichts für dich zu tun.** `scripts/f4_autopilot.py` arbeitet diese Liste täglich ab (Workflow „Faktenfrische (Bestand)“, Entscheider „KI-Autopilot“). Die Anleitung unten gilt nur, wenn du freiwillig selbst entscheiden willst oder in `data/betriebsmodell.yaml` den Altmodus einschaltest.
 
@@ -35,7 +35,7 @@ _Stand 2026-12-13 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 233 von 344 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 224 von 343 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -215,142 +215,84 @@ Datei: `content/posts/2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartri
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0d1977a0b6a7b59136f2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen` · **LIVE** (blockiert) · Risikoklasse erhoeht · 1 Befund(e)
+### `2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen` · **LIVE** (blockiert) · Risikoklasse erhoeht · 2 Befund(e)
 
 Datei: `content/posts/2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen/index.md`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `ed2161154dcee85da1ee` | luecke | 26 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Angabe, dass die Einrichtung eines Sparplans meist weniger als 15 Minuten dauert, fehlt belegt. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `3bfeb0118af92a780a47` | luecke | 26 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Bei 5 % Rendite im Jahr entstehen rund 30.000 € – keine Quelle für die angenommene Rendite angegeben. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `f593fe21275bd9dcefef` | luecke | 26 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung, dass einige Broker bereits ab 1 € monatlich starten, ohne Quelle. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
 
 ```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ed2161154dcee85da1ee --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3bfeb0118af92a780a47 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f593fe21275bd9dcefef --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck` · **LIVE** (blockiert) · Risikoklasse standard · 1 Befund(e)
-
-Datei: `content/posts/2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck/index.md`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `c45ea4bb1a6f2330679a` | luecke | 25 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine bundesweite Zuschusspflicht: Zuschüsse kommen, wenn überhaupt, von Städten, Gemeinden oder Ländern. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden c45ea4bb1a6f2330679a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden` · **LIVE** (blockiert) · Risikoklasse erhoeht · 1 Befund(e)
+### `2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden` · **LIVE** (blockiert) · Risikoklasse erhoeht · 3 Befund(e)
 
 Datei: `content/posts/2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden/index.md`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `1d4095501e717fb30d7b` | luecke | 24 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Hinweis auf einen „Wochenend‑Effekt“ bei Devisenkursen wird ohne Quellenangabe gemacht. | – |
+| `77520584b5afd8ebd7f7` | luecke | 24 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Es wird angegeben, dass der Kurs am Automaten häufig über dem Referenzkurs der Bank liegt, jedoch fehlt ein Beleg dafür. | – |
+| `a3be3d50280d4fe0a1d8` | luecke | 24 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel behauptet, dass der Betreiber des Automaten ein eigenes Entgelt verlangt, ohne dafür eine Quelle anzugeben. | – |
+| `d6cc7bae16dead3e610b` | praezision | 24 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Empfehlung, nur Automaten von Banken und nicht von Aufstellern in Touristenzonen zu nutzen, ist unspezifisch und nicht durch Daten belegt. | – |
 
 ```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1d4095501e717fb30d7b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 77520584b5afd8ebd7f7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a3be3d50280d4fe0a1d8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d6cc7bae16dead3e610b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt` · **LIVE** (blockiert) · Risikoklasse standard · 2 Befund(e)
+### `2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt` · **LIVE** (blockiert) · Risikoklasse standard · 1 Befund(e)
 
 Datei: `content/posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/index.md`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
 | `7c2624072c861d136c96` | luecke | 24 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die pauschale Behauptung zu Preisunterschieden zwischen Standardtarifen und Angeboten ist ein Marktdatum ohne Beleg oder eigene Messung (Regel 9a/9e). | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `d9d3004fbc05895c3f79` | praezision | 24 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Aussage zum steigenden Strompreis ist unpräzise; die Quelle belegt einen konkreten Anstieg der Energiepreise um +12,7 %. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7c2624072c861d136c96 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden d9d3004fbc05895c3f79 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` · **LIVE** (blockiert) · Risikoklasse standard · 2 Befund(e)
+### `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` · **LIVE** (blockiert) · Risikoklasse standard · 1 Befund(e)
 
 Datei: `content/posts/2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege/index.md`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `4483a81dd1c292034cd0` | praezision | 24 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ ohne messbare Daten oder konkrete Preisbeispiele. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `cf60024b74a5e86b50c0` | luecke | 24 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die statistische Aussage zur Preisgünstigkeit von Dienstag und Mittwoch ist eine Marktprognose ohne Beleg in der genannten Quelle. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 
 ```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4483a81dd1c292034cd0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cf60024b74a5e86b50c0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan` · **LIVE** (blockiert) · Risikoklasse erhoeht · 4 Befund(e)
+### `2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan` · **LIVE** (blockiert) · Risikoklasse erhoeht · 1 Befund(e)
 
 Datei: `content/posts/2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan/index.md`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
 | `3a3269aa4a2e95d780ad` | luecke | 23 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Jahresabo ohne Abbuchung im letzten Monat ist im Haushalt trotzdem eine laufende Verpflichtung | – |
-| `c3ff13d7ca048da95112` | luecke | 23 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Bei einer Lastschrift kannst du die Abbuchung über deine Bank zurückgeben lassen | – |
-| `ec052a0155f98740a3b5` | praezision | 23 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Dienst, der gegen Gebühr kündigt, ändert nichts an den Fristen | – |
-| `ee3a722844f4b84b84b8` | luecke | 23 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die häufigste Panne ist die Kündigung zum falschen Zeitpunkt | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3a3269aa4a2e95d780ad --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden c3ff13d7ca048da95112 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ec052a0155f98740a3b5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ee3a722844f4b84b84b8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet` · **LIVE** (blockiert) · Risikoklasse standard · 2 Befund(e)
-
-Datei: `content/posts/2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet/index.md`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `991bda7b2298b751f4e6` | praezision | 23 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Behauptung einer garantierten Versorgung ist rechtlich zu weitgehend; die Bundesnetzagentur führt lediglich Unternehmenspflichten und die Grundversorgung als Aufsichtsthemen auf. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `ae71596724d7a243217b` | luecke | 23 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel ignoriert die regulatorisch und technisch relevante Kupfer-Glas-Migration, welche die langfristige Verfügbarkeit und den Wechselzwang von DSL-Anschlüssen maßgeblich beeinflusst. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 991bda7b2298b751f4e6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ae71596724d7a243217b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause` · **LIVE** (blockiert) · Risikoklasse standard · 2 Befund(e)
-
-Datei: `content/posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/index.md`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `91894b9b1535765acdca` | luecke | 23 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel versäumt es, den gesetzlichen Regulierungsrahmen (z. B. Entschädigung bei Wechselproblemen) zu nennen, obwohl die Fachseite der Aufsichtsbehörde als Beleg angeführt wird. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `f7b9c93c6a9be1368b06` | veraltet | 23 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Einstufung von Glasfaser als teure 'Premium-Variante' ist überholt, da neue Schnäppchentarife den Markt preislich verändern. | [Quelle](https://www.heise.de/ratgeber/Router-Vertragslaufzeit-Tempo-So-finden-Sie-den-richtigen-Glasfasertarif-11526708.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 91894b9b1535765acdca --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden f7b9c93c6a9be1368b06 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-08-26-handytarif-vergleichen-2026-guenstige-tarife` · **LIVE** (blockiert) · Risikoklasse standard · 3 Befund(e)
+### `2026-08-26-handytarif-vergleichen-2026-guenstige-tarife` · **LIVE** (blockiert) · Risikoklasse standard · 2 Befund(e)
 
 Datei: `content/posts/2026-08-26-handytarif-vergleichen-2026-guenstige-tarife/index.md`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `3e0c5fa74179e97866b8` | luecke | 23 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Preisangabe 9,99 € monatlich ohne Quelle | [Quelle](https://www.heise.de/news/Glasfaserausbau-Kupfer-steht-halt-im-Weg-11531556.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag) |
-| `ae90ebae2842ff9f97f1` | praezision | 23 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Aussage über Downloadwert vs Gesprächsqualität ohne Beleg | [Quelle](https://www.heise.de/ratgeber/Router-Vertragslaufzeit-Tempo-So-finden-Sie-den-richtigen-Glasfasertarif-11526708.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus) |
-| `fcb8168c18bd423c5180` | praezision | 23 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Unterschiedliche Aufgaben von 2‑Jahres‑ vs monatlich kündbarem Vertrag ohne Beleg | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `0b4755213f0c38321710` | luecke | 23 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung 'kein üblicher Wechselgewinn' ohne Daten | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `b2611d9120121d0ad785` | praezision | 23 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Empfehlung, nicht den günstigsten Tarif zu wählen, fehlt Beleg | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 
 ```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3e0c5fa74179e97866b8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ae90ebae2842ff9f97f1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden fcb8168c18bd423c5180 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich` · **LIVE** (blockiert) · Risikoklasse erhoeht · 1 Befund(e)
-
-Datei: `content/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/index.md`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `3ad12cdcf94bd8459bd8` | luecke | 22 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Bei der Erläuterung von Vermittlungsportalen fehlt die Einordnung als 'Kreditdienstleistungsinstitute', die die Bundesbank als spezifischen Aspekt der Finanzaufsicht führt. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3ad12cdcf94bd8459bd8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0b4755213f0c38321710 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b2611d9120121d0ad785 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt` · **LIVE** (blockiert) · Risikoklasse erhoeht · 2 Befund(e)
@@ -475,26 +417,6 @@ Datei: `content/posts/2026-08-10-dsl-wechselbonus-sichern/index.md`
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1b7c9b9cac0290f71242 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen` · **LIVE** (blockiert) · Risikoklasse erhoeht · 5 Befund(e)
-
-Datei: `content/posts/2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen/index.md`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `1cc830a25d3ae505dd0e` | praezision | 22 T | Text unverändert seit dem Befund | Die Frist von acht Wochen gilt für autorisierte Lastschriften (ohne Angabe von Gründen). Bei unautorisierten Lastschriften (ohne Mandat) beträgt die gesetzliche Frist zur Rückgabe 13 Monate. | – |
-| `32f827af8f4695488e97` | praezision | 22 T | Text unverändert seit dem Befund | Banken dürfen vom Zahler (Kontoinhaber) in der Regel kein Entgelt für eine Rücklastschrift verlangen, die mangels Deckung oder wegen eines berechtigten Widerspruchs erfolgt. | – |
-| `642d9c53e557ff642257` | luecke | 22 T | Text unverändert seit dem Befund | Es fehlt der Hinweis auf die gesetzliche 13-Monats-Frist gemäß Zahlungsdiensterecht (PSD2) für die Meldung nicht autorisierter oder fehlerhafter Kartenzahlungen. | – |
-| `8230373c2c33722d66d8` | praezision | 22 T | Text unverändert seit dem Befund | Die Bezeichnung als 'wirksamste Maßnahme' ist ein Superlativ ohne messbare Datenbasis oder Vergleich mit anderen Sicherheitsmechanismen. | – |
-| `efee7b0cefffa501cc57` | praezision | 22 T | Text unverändert seit dem Befund | Stromabschläge sind untypisch für Daueraufträge, da sich die Beträge nach Jahresabrechnungen meist ändern; hier ist die Lastschrift der Standard, um Zahlungsfehler zu vermeiden. | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1cc830a25d3ae505dd0e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 32f827af8f4695488e97 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 642d9c53e557ff642257 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8230373c2c33722d66d8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden efee7b0cefffa501cc57 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster` · **LIVE** (blockiert) · Risikoklasse standard · 1 Befund(e)
@@ -687,7 +609,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden c5f8ad70e876aa5dc07
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f93c9b2ca81b485fbc4a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · **LIVE** (blockiert) · Risikoklasse hoch · 9 Befund(e)
+### `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · **LIVE** (blockiert) · Risikoklasse hoch · 13 Befund(e)
 
 Datei: `content/posts/2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026/index.md`
 
@@ -702,6 +624,10 @@ Datei: `content/posts/2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-up
 | `8a6754549dec13a381f1` | luecke | 1 T | Text unverändert seit dem Befund | Der Beitragsvergleich suggeriert konkrete Marktpreise ohne Beleg; solche Pauschalen sind ohne Fundstelle als Lücke einzustufen (Regel 9a). | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 | `b642592f660eb5724928` | luecke | 1 T | Text unverändert seit dem Befund | Die genannten Schadenskosten zwischen 6.000 € und 25.000 € sind als Marktfakten positioniert, entbehren aber einer Grundlage in den vorliegenden Quellen (Regel 9b). | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 | `dd12a9c8c0795c44a83f` | luecke | 1 T | Text unverändert seit dem Befund | Der spezifische Richtwert von 650 € pro m² wird in den aktuellen Meldungen der Verbraucherzentrale nicht bestätigt; Referenzwerte benötigen laut Regel 11b eine wörtliche Fundstelle. | – |
+| `01f037fdeadb125619b7` | praezision | 0 T | Text unverändert seit dem Befund | Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `3418a8efcf3ec168398b` | luecke | 0 T | Text unverändert seit dem Befund | Der relevante Regulierungsrahmen (politische Forderung nach Weiterentwicklung der Elementarversicherung) wird trotz aktueller vzbv-Meldung nicht erwähnt. | – |
+| `83d03dfe7f38f1173172` | luecke | 0 T | Text unverändert seit dem Befund | Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeichnung als Modellannahme. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `aeb9264c7161e31cb086` | luecke | 0 T | Text unverändert seit dem Befund | Der Referenzwert von 650 €/m² wird der Verbraucherzentrale zugeschrieben, findet sich aber nicht in den aktuellen Meldungen der Organisation wieder. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 16bb1371279728518137 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -713,9 +639,13 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1bcb2c33b9d490854f3
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8a6754549dec13a381f1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b642592f660eb5724928 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden dd12a9c8c0795c44a83f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 01f037fdeadb125619b7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3418a8efcf3ec168398b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 83d03dfe7f38f1173172 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden aeb9264c7161e31cb086 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · **LIVE** (blockiert) · Risikoklasse hoch · 8 Befund(e)
+### `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · **LIVE** (blockiert) · Risikoklasse hoch · 11 Befund(e)
 
 Datei: `content/posts/2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet/index.md`
 
@@ -729,6 +659,9 @@ Datei: `content/posts/2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-
 | `4596ec48238e7de46a59` | luecke | 1 T | Text unverändert seit dem Befund | Die genannten Jahresbeiträge für 2026 (z. B. Single 45–75 €) sind Marktdaten ohne Quellenbeleg; die allgemeine Themenübersicht des GDV bietet keine Grundlage für diese spezifischen Werte. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 | `a92fb678f4728499b1ab` | luecke | 1 T | Text unverändert seit dem Befund | Die Empfehlung einer Deckungssumme von 30 bis 50 Mio. Euro ist ein Referenzwert ohne Nennung einer wörtlichen Fundstelle oder eines Absenders (z. B. GDV oder BaFin). | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 | `e1ec79471dae31eb7897` | luecke | 1 T | Text unverändert seit dem Befund | Die Kostenspannen für Alltagsschäden (z. B. Schlüsselverlust bis 12.000 €) sind Marktfakten, die weder als Modellrechnung markiert noch durch eine Fundstelle belegt sind. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `b9e7704ef805029adb92` | praezision | 0 T | Text unverändert seit dem Befund | Die Erwähnung eines 'Testsiegers' ohne Nennung der zugrunde liegenden Untersuchung oder Messgröße ist ein unbelegtes Pauschalurteil. | – |
+| `c129511e5ebead988fb4` | luecke | 0 T | Text unverändert seit dem Befund | Für die konkreten Schadensummen bei Schlüsselverlust fehlt ein Herkunftsnachweis oder die Kennzeichnung als Modellrechnung. | – |
+| `e9e29cfe3a0826c5b1c3` | luecke | 0 T | Text unverändert seit dem Befund | Die Einordnung von 50 Mio. Euro als Marktstandard ist durch die Quellen nicht gedeckt; die Verbraucherzentrale nennt dort keine konkrete Summe. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7209e2ad7a97835dcfe9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -739,9 +672,12 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2ce80e59004cbd9e77d
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4596ec48238e7de46a59 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a92fb678f4728499b1ab --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e1ec79471dae31eb7897 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b9e7704ef805029adb92 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c129511e5ebead988fb4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e9e29cfe3a0826c5b1c3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · **LIVE** (blockiert) · Risikoklasse hoch · 6 Befund(e)
+### `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · **LIVE** (blockiert) · Risikoklasse hoch · 7 Befund(e)
 
 Datei: `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/index.md`
 
@@ -753,6 +689,7 @@ Datei: `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-ac
 | `c05585d8490a00ed6a2d` | luecke | 2 T | Text unverändert seit dem Befund | Der Artikel versäumt es, die Klimakrise als Ursache für das steigende Risiko zu benennen; laut vzbv nimmt Extremwetter zu, was den Elementarschutz zur finanziellen Notwendigkeit macht. | – |
 | `801e27d72e94324054bb` | praezision | 1 T | Text unverändert seit dem Befund | Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterereignissen. | – |
 | `cbe3541943b9f672a035` | luecke | 1 T | Text unverändert seit dem Befund | Der relevante Regulierungsrahmen fehlt: Der vzbv fordert von der Bundesregierung eine Weiterentwicklung der im Koalitionsvertrag angekündigten Elementarschadenversicherung. | – |
+| `e123244a63264d09c1c0` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren versichert. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7890acbc296922e688ac --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -761,6 +698,21 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden b0c9d35baec72cee98c
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c05585d8490a00ed6a2d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 801e27d72e94324054bb --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cbe3541943b9f672a035 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e123244a63264d09c1c0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen` · **LIVE** · Risikoklasse hoch · 2 Befund(e)
+
+Datei: `content/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/index.md`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `1a8f890aa4b4fd58b4c4` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle belegt den durchschnittlichen Effektivzins von 7,60 % für Ratenkredite im Jahr 2026. | – |
+| `d411660ec266386a310f` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle belegt den durchschnittlichen Dispozins von 11,30 % im Jahr 2026. | – |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1a8f890aa4b4fd58b4c4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d411660ec266386a310f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden` · nicht im Live-Bestand · 5 Befund(e)
@@ -1719,6 +1671,22 @@ Seite: `2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel`
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0cd9f24f18195a9b4004 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9f0b00856f3471d07cd7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d2c7a0afbb2782c2ec37 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-09-21-tierkrankenversicherung-hund-katze-kosten` · nicht im Live-Bestand · 3 Befund(e)
+
+Seite: `2026-09-21-tierkrankenversicherung-hund-katze-kosten`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `691d9f6502c3ab27ab1f` | luecke | 0 T | Text unverändert seit dem Befund | Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten Ordnung. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `92791afa8961fe131b43` | luecke | 0 T | Text unverändert seit dem Befund | Beitragsspannen von rund 8 bis über 60 € monatlich zeigen, wie weit der Markt auseinanderliegt. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `f3e72ee66b01870f85af` | luecke | 0 T | Text unverändert seit dem Befund | Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 € | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 691d9f6502c3ab27ab1f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 92791afa8961fe131b43 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f3e72ee66b01870f85af --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-09-wlan-verbessern-mesh-system-oder-repeater-im-check` · nicht im Live-Bestand · 3 Befund(e)

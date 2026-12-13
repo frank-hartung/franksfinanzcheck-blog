@@ -1,16 +1,16 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-12 20:02 UTC",
+  "erzeugt": "2026-12-13 19:31 UTC",
   "uebersicht": {
     "gesamt": 169,
     "ratgeber": 6,
-    "faellig": 8,
-    "vorlauf": 39,
-    "bearbeitet": 11,
-    "budget": 11,
+    "faellig": 7,
+    "vorlauf": 43,
+    "bearbeitet": 12,
+    "budget": 12,
     "budget_quelle": "Auto-Skalierung (Deckungsrechnung)",
     "geo_schnitt": 90,
-    "befunde": 361,
+    "befunde": 360,
     "befunde_im_lauf": 13,
     "fachbefunde": [
       {
@@ -23,6 +23,17 @@
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
         "zuletzt_gesehen": "2026-11-19 13:54 UTC",
         "herkunft": "dossier-nachlese"
+      },
+      {
+        "typ": "praezision",
+        "text": "Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle.",
+        "stelle": "Ein zeitgemäßer Vertrag mit besseren Leistungen ist oft nicht teurer als ein veralteter Altvertrag.",
+        "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+        "id": "01f037fdeadb125619b7",
+        "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+        "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+        "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+        "zuletzt_gesehen": "2026-12-13 19:31 UTC"
       },
       {
         "typ": "luecke",
@@ -45,6 +56,17 @@
         "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
         "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
         "zuletzt_gesehen": "2026-12-12 20:02 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Der relevante Regulierungsrahmen (politische Forderung nach Weiterentwicklung der Elementarversicherung) wird trotz aktueller vzbv-Meldung nicht erwähnt.",
+        "stelle": "Ein umfassender Elementarschutz ist angesichts der klimatischen Veränderungen heute unverzichtbar.",
+        "beleg": "",
+        "id": "3418a8efcf3ec168398b",
+        "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+        "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+        "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+        "zuletzt_gesehen": "2026-12-13 19:31 UTC"
       },
       {
         "typ": "luecke",
@@ -81,6 +103,17 @@
       },
       {
         "typ": "luecke",
+        "text": "Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeichnung als Modellannahme.",
+        "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten.",
+        "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+        "id": "83d03dfe7f38f1173172",
+        "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+        "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+        "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+        "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Der Beitragsvergleich suggeriert konkrete Marktpreise ohne Beleg; solche Pauschalen sind ohne Fundstelle als Lücke einzustufen (Regel 9a).",
         "stelle": "| Gesamtkosten pro Jahr | 135 € | 130 € |",
         "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
@@ -100,6 +133,17 @@
         "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
         "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
         "zuletzt_gesehen": "2026-12-11 21:23 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Der Referenzwert von 650 €/m² wird der Verbraucherzentrale zugeschrieben, findet sich aber nicht in den aktuellen Meldungen der Organisation wieder.",
+        "stelle": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)",
+        "beleg": "",
+        "id": "aeb9264c7161e31cb086",
+        "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+        "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+        "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+        "zuletzt_gesehen": "2026-12-13 19:31 UTC"
       },
       {
         "typ": "luecke",
@@ -124,34 +168,12 @@
         "zuletzt_gesehen": "2026-12-12 20:02 UTC"
       },
       {
-        "id": "77520584b5afd8ebd7f7",
+        "id": "1d4095501e717fb30d7b",
         "slug": "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden",
         "fassung_sha256": "ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c",
         "text_sha256": "0330d7e6b58dd159eea14117c2c5175be908d71c450a928351602f3c8c581dce",
         "typ": "luecke",
-        "text": "Es wird angegeben, dass der Kurs am Automaten häufig über dem Referenzkurs der Bank liegt, jedoch fehlt ein Beleg dafür.",
-        "beleg": "",
-        "zuletzt_gesehen": "2026-11-19 13:55 UTC",
-        "herkunft": "dossier-nachlese"
-      },
-      {
-        "id": "a3be3d50280d4fe0a1d8",
-        "slug": "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden",
-        "fassung_sha256": "ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c",
-        "text_sha256": "0330d7e6b58dd159eea14117c2c5175be908d71c450a928351602f3c8c581dce",
-        "typ": "luecke",
-        "text": "Der Artikel behauptet, dass der Betreiber des Automaten ein eigenes Entgelt verlangt, ohne dafür eine Quelle anzugeben.",
-        "beleg": "",
-        "zuletzt_gesehen": "2026-11-19 13:55 UTC",
-        "herkunft": "dossier-nachlese"
-      },
-      {
-        "id": "d6cc7bae16dead3e610b",
-        "slug": "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden",
-        "fassung_sha256": "ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c",
-        "text_sha256": "0330d7e6b58dd159eea14117c2c5175be908d71c450a928351602f3c8c581dce",
-        "typ": "praezision",
-        "text": "Die Empfehlung, nur Automaten von Banken und nicht von Aufstellern in Touristenzonen zu nutzen, ist unspezifisch und nicht durch Daten belegt.",
+        "text": "Der Hinweis auf einen „Wochenend‑Effekt“ bei Devisenkursen wird ohne Quellenangabe gemacht.",
         "beleg": "",
         "zuletzt_gesehen": "2026-11-19 13:55 UTC",
         "herkunft": "dossier-nachlese"
@@ -204,39 +226,6 @@
         "fassung_sha256": "1c0907af78d9c00e2fd23efa4a88dcb86615e296a35680ccf76c592c196eba97",
         "text_sha256": "14e28099c382b7ea69b57a5e8cf34d9c57dc6ef2ce377398bdaa410d6567e22e",
         "zuletzt_gesehen": "2026-12-02 11:56 UTC"
-      },
-      {
-        "id": "29eea3c457afaba3d7bd",
-        "slug": "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke",
-        "fassung_sha256": "16dce3e5a79e7014f298540898de676654bd47f75ec4875fa5411532528fb8c4",
-        "text_sha256": "0a7e7319cf393202d7ca47252ff6b77a07342de861e672f7c93240865ffdd258",
-        "typ": "luecke",
-        "text": "Ein Wechsel zum modernen Provider bringt oft über 350 € in 24 Monaten; das ist eine Modellannahme.",
-        "beleg": "",
-        "zuletzt_gesehen": "2026-11-20 13:33 UTC",
-        "herkunft": "dossier-nachlese"
-      },
-      {
-        "id": "8a0df5531569ec042ec4",
-        "slug": "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke",
-        "fassung_sha256": "16dce3e5a79e7014f298540898de676654bd47f75ec4875fa5411532528fb8c4",
-        "text_sha256": "0a7e7319cf393202d7ca47252ff6b77a07342de861e672f7c93240865ffdd258",
-        "typ": "praezision",
-        "text": "Ein freier Standplatz steigert den Empfang um bis zu 40 %.",
-        "beleg": "",
-        "zuletzt_gesehen": "2026-11-20 13:33 UTC",
-        "herkunft": "dossier-nachlese"
-      },
-      {
-        "id": "bda1b543db068b3e00ff",
-        "slug": "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke",
-        "fassung_sha256": "16dce3e5a79e7014f298540898de676654bd47f75ec4875fa5411532528fb8c4",
-        "text_sha256": "0a7e7319cf393202d7ca47252ff6b77a07342de861e672f7c93240865ffdd258",
-        "typ": "luecke",
-        "text": "Im Check: Du zahlst jeden Monat rund 45 € für einen schnellen Anschluss; das ist ein Modellwert.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-        "zuletzt_gesehen": "2026-11-20 13:33 UTC",
-        "herkunft": "dossier-nachlese"
       },
       {
         "id": "3a3269aa4a2e95d780ad",
@@ -349,6 +338,28 @@
         "zuletzt_gesehen": "2026-12-11 21:23 UTC"
       },
       {
+        "typ": "praezision",
+        "text": "Die Erwähnung eines 'Testsiegers' ohne Nennung der zugrunde liegenden Untersuchung oder Messgröße ist ein unbelegtes Pauschalurteil.",
+        "stelle": "Zwischen dem Testsieger und dem billigsten Tarif liegen oft nur 10 € bis 25 € pro Jahr.",
+        "beleg": "",
+        "id": "b9e7704ef805029adb92",
+        "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+        "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+        "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+        "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Für die konkreten Schadensummen bei Schlüsselverlust fehlt ein Herkunftsnachweis oder die Kennzeichnung als Modellrechnung.",
+        "stelle": "In einem großen Haus kann der Tausch Kosten von ca. 3.000 € bis 15.000 € verursachen.",
+        "beleg": "",
+        "id": "c129511e5ebead988fb4",
+        "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+        "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+        "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+        "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+      },
+      {
         "typ": "luecke",
         "text": "Die Kostenspannen für Alltagsschäden (z. B. Schlüsselverlust bis 12.000 €) sind Marktfakten, die weder als Modellrechnung markiert noch durch eine Fundstelle belegt sind.",
         "stelle": "Verlust einer Schließanlagen-Card/Schlüssel | ca. 2.500 € bis 12.000 €",
@@ -358,6 +369,17 @@
         "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
         "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
         "zuletzt_gesehen": "2026-12-12 20:02 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Die Einordnung von 50 Mio. Euro als Marktstandard ist durch die Quellen nicht gedeckt; die Verbraucherzentrale nennt dort keine konkrete Summe.",
+        "stelle": "Heute gelten 30 bis 50 Millionen Euro als Standard (Stand: Oktober 2026).",
+        "beleg": "",
+        "id": "e9e29cfe3a0826c5b1c3",
+        "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+        "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+        "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+        "zuletzt_gesehen": "2026-12-13 19:31 UTC"
       },
       {
         "typ": "luecke",
@@ -435,6 +457,17 @@
         "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
         "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
         "zuletzt_gesehen": "2026-12-12 20:02 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren versichert.",
+        "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema. In der Praxis reicht aber oft schon ein starker Regen, um Keller, Böden oder Technik teuer zu beschädigen.",
+        "beleg": "",
+        "id": "e123244a63264d09c1c0",
+        "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+        "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+        "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+        "zuletzt_gesehen": "2026-12-13 19:31 UTC"
       },
       {
         "id": "991bda7b2298b751f4e6",
@@ -892,6 +925,61 @@
       },
       {
         "typ": "luecke",
+        "text": "Keine Quelle belegt den durchschnittlichen Effektivzins von 7,60 % für Ratenkredite im Jahr 2026.",
+        "stelle": "Ein Ratenkredit kostet laut Bundesbank im Schnitt nur 7,60 % – und löst den Dispo mit einer einzigen Überweisung ab.",
+        "beleg": "",
+        "id": "1a8f890aa4b4fd58b4c4",
+        "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
+        "fassung_sha256": "435d12e3a9c96887820f6104b31709de99a619ac5f957392a1287ce8fa4d83a0",
+        "text_sha256": "09eac2e7ea43392ff83c3d2b1f192f3fe15e89bcb1e57cea4b2c1b34c375c0ab",
+        "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle belegt den durchschnittlichen Dispozins von 11,30 % im Jahr 2026.",
+        "stelle": "Der Dispo verlangt dafür im Schnitt 11,30 % Zinsen im Jahr.",
+        "beleg": "",
+        "id": "d411660ec266386a310f",
+        "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
+        "fassung_sha256": "435d12e3a9c96887820f6104b31709de99a619ac5f957392a1287ce8fa4d83a0",
+        "text_sha256": "09eac2e7ea43392ff83c3d2b1f192f3fe15e89bcb1e57cea4b2c1b34c375c0ab",
+        "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten Ordnung.",
+        "stelle": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten O",
+        "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+        "id": "691d9f6502c3ab27ab1f",
+        "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+        "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+        "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+        "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Beitragsspannen von rund 8 bis über 60 € monatlich zeigen, wie weit der Markt auseinanderliegt.",
+        "stelle": "Beitragsspannen von rund 8 bis über 60 € monatlich zeigen, wie weit der Markt auseinanderliegt.",
+        "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+        "id": "92791afa8961fe131b43",
+        "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+        "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+        "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+        "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €",
+        "stelle": "Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €",
+        "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+        "id": "f3e72ee66b01870f85af",
+        "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+        "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+        "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+        "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Die kalkulierte Ersparnis bei Energiekosten (15 €/Monat) berücksichtigt nicht den aktuellen Markttrend massiv steigender Preise (+14,9 % bei Energie).",
         "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
         "id": "82cc87314e0d4fcb21e9",
@@ -1199,17 +1287,6 @@
       },
       {
         "typ": "luecke",
-        "text": "Der Artikel nennt keine regulatorischen Vorgaben oder Zertifizierungen (z. B. CE‑Kennzeichnung, Sicherheitsanforderungen) für Smart‑Home‑Geräte, obwohl solche Vorgaben von der Bundesnetzagentur beschrieben werden.",
-        "stelle": "Lies, welche Funktionen ohne laufendes Abo verfügbar bleiben. Manche Geräte brauchen außerdem Batterien oder Ersatzteile.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "a10511ed618384aa7b88",
-        "slug": "2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken",
-        "fassung_sha256": "e586bd89987b9268f3b38edef3c591c22b6d8d53d86a98a62be35a7e4294817b",
-        "text_sha256": "664ed6948fcb3849aaceb532f98e52da36936a8f281a86bbd25465d887edf65d",
-        "zuletzt_gesehen": "2026-11-16 13:08 UTC"
-      },
-      {
-        "typ": "luecke",
         "text": "Der Hinweis, dass Festpreis‑Tarife in der Regel einen Aufschlag enthalten, fehlt jede Beleggrundlage.",
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
         "id": "1d448c9cdc2618ef9bdf",
@@ -1304,10 +1381,10 @@
       },
       {
         "typ": "luecke",
-        "text": "Eine separate Meldung beim Netzbetreiber ist im Standardfall nicht mehr nötig.",
-        "stelle": "Eine separate Meldung beim Netzbetreiber ist im Standardfall nicht mehr nötig. Voraussetzung ist, dass die Anlage innerhalb der Grenzen bleibt und der Strom unentgeltlich ins Hausnetz geht.",
+        "text": "Keine bundesweite Zuschusspflicht: Zuschüsse kommen, wenn überhaupt, von Städten, Gemeinden oder Ländern.",
+        "stelle": "* **Keine bundesweite Zuschusspflicht:** Zuschüsse kommen, wenn überhaupt, von Städten, Gemeinden oder Ländern. Sie sind oft budgetabhängig.",
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "a74029dd4e284794d697",
+        "id": "c45ea4bb1a6f2330679a",
         "slug": "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck",
         "fassung_sha256": "a461a3b2eb466f7c3f48acea80551dcd80ade0f166a14ed2510690581c4957e1",
         "text_sha256": "9d68095037e00e584f2dcee16ff4a2d6fb6e588fd7392621976a08fc5ecc0274",
@@ -1347,17 +1424,6 @@
         "herkunft": "dossier-nachlese"
       },
       {
-        "typ": "luecke",
-        "text": "Angabe, dass ein Wechsel von Energieeffizienzklasse F zu C über 2.000 € Jahresersparnis bringt, ist unbelegt.",
-        "stelle": "Ein Wechsel von Klasse F zu C spart in der Modellrechnung unten über zweitausend Euro im Jahr.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "985f506ee04087bf7253",
-        "slug": "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
-        "fassung_sha256": "e3cc93233b254281e2c20ab2362ae091cca06f96f7d6611d1c66e77b1bf2c2c7",
-        "text_sha256": "e025e64e10e2488d534aa64efb002e97c865c59247b5f7d85c3b18615776b5e6",
-        "zuletzt_gesehen": "2026-11-13 12:35 UTC"
-      },
-      {
         "typ": "praezision",
         "text": "Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht.",
         "stelle": "Ermittle deinen Preis pro Kilowattstunde inklusive aller Grundgebühren. Vergleiche diesen Wert mit aktuellen Angeboten, um Einsparungen zu finden.",
@@ -1367,28 +1433,6 @@
         "fassung_sha256": "fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896",
         "text_sha256": "1c01d0197949b1ad9bfd03b9183a875e08271e9302a8f344e3545f96cae48df2",
         "zuletzt_gesehen": "2026-12-09 18:23 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Thermostat um 1 °C senken | 4 % – 6 % der Heizkosten",
-        "stelle": "Thermostat um 1 °C senken | 4 % – 6 % der Heizkosten",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "19ab248b17415c73edfb",
-        "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
-        "fassung_sha256": "bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7",
-        "text_sha256": "0399423175fb79eae576b517f4dc86f78e30835d8ea72462abe719f676d7501b",
-        "zuletzt_gesehen": "2026-11-13 12:35 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "für dich entstehen keine Mehrkosten",
-        "stelle": "Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "6aaff85e3a7591d0c5b2",
-        "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
-        "fassung_sha256": "bb973757400a0c282f7eb2595a9a52e345e065a5e1f16d563574c603a2e50ac7",
-        "text_sha256": "0399423175fb79eae576b517f4dc86f78e30835d8ea72462abe719f676d7501b",
-        "zuletzt_gesehen": "2026-11-13 12:35 UTC"
       },
       {
         "typ": "luecke",
@@ -1601,17 +1645,6 @@
       },
       {
         "typ": "luecke",
-        "text": "Tabelle mit konkreten kWh‑Werten und Euro‑Ersparnissen für neue vs. alte Geräte.",
-        "stelle": "| Gerät | Verbrauch Neu (kWh in Beispielrechnung) | Verbrauch Alt (kWh in Beispielrechnung) | Ersparnis (Beispielrechnung bei 40 ct/kWh) |",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "1eae5c7e2bbd95a3362c",
-        "slug": "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick",
-        "fassung_sha256": "33b89168b728a969b1738acf7de616f35b691af2f78be0488bb7df9a9d9b064e",
-        "text_sha256": "b432f5d4eedd55e28c2be782e0713f02c71717c8ad34672f3514fa263610f6dc",
-        "zuletzt_gesehen": "2026-11-17 13:49 UTC"
-      },
-      {
-        "typ": "luecke",
         "text": "Ein kurzer Check spart dir oft mehrere hundert Euro im Jahr.",
         "stelle": "Ein kurzer Check spart dir oft mehrere hundert Euro im Jahr.",
         "beleg": "",
@@ -1627,17 +1660,6 @@
         "stelle": "Faustregel: Zahlst du monatlich mehr als 5 % deines Nettoeinkommens für Bankgebühren? Dann wechsle deine Strategie. Meist sinken diese Kosten um über 80 %.",
         "beleg": "",
         "id": "5223a3c7287ff81939cd",
-        "slug": "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
-        "fassung_sha256": "30bda0107fd04cc7eb62445ca6108df84b1015b270d36db41e00446bc0077963",
-        "text_sha256": "7bf1cf6b4735dd6531e88e83d7e6eae748c934a9bda5926dfefe53c738eb33aa",
-        "zuletzt_gesehen": "2026-11-13 12:35 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Ein Wechsel ist für dich in der Regel komplett kostenlos als Beispielwert.",
-        "stelle": "Ein Wechsel ist für dich in der Regel komplett kostenlos als Beispielwert.",
-        "beleg": "",
-        "id": "9800545ae945ec280b34",
         "slug": "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
         "fassung_sha256": "30bda0107fd04cc7eb62445ca6108df84b1015b270d36db41e00446bc0077963",
         "text_sha256": "7bf1cf6b4735dd6531e88e83d7e6eae748c934a9bda5926dfefe53c738eb33aa",
@@ -1667,43 +1689,10 @@
       },
       {
         "typ": "luecke",
-        "text": "Der behauptete Budgetanteil von 30 % für Energie ist ein spezifischer Marktwert, der in der angegebenen Quelle nicht vorkommt.",
-        "stelle": "Deutsche Haushalte geben rund 30 % ihres Budgets für Energie aus.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "d7c301604b02d49e8d65",
-        "slug": "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks",
-        "fassung_sha256": "ebec8f0883e7636eafde92519827d150227bd96f95b5f38a6ee9c66009902502",
-        "text_sha256": "a936e4db4dfcf80f6d0dfa6c860e5e89dc0d0bd20d2bd121bc24d93442f23a7d",
-        "zuletzt_gesehen": "2026-11-16 13:08 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Bei 5 % Rendite im Jahr entstehen rund 30.000 € – keine Quelle für die angenommene Rendite angegeben.",
-        "stelle": "Bei 5 % Rendite im Jahr entstehen rund 30.000 €.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "3bfeb0118af92a780a47",
-        "slug": "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
-        "fassung_sha256": "c8a9aaa9e61e7e893ee70e2af87a25298e881163e5ea506ac1e4d80df1d0ce2d",
-        "text_sha256": "e2ac4d8f548d4dfeb2671848cdc8f34efeb572bfc4d160332cd53b90b2e679e3",
-        "zuletzt_gesehen": "2026-11-17 13:49 UTC"
-      },
-      {
-        "typ": "luecke",
         "text": "Angabe, dass die Einrichtung eines Sparplans meist weniger als 15 Minuten dauert, fehlt belegt.",
         "stelle": "Faustregel: Die Einrichtung dauert meist weniger als 15 Minuten deiner Zeit.",
         "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
         "id": "ed2161154dcee85da1ee",
-        "slug": "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
-        "fassung_sha256": "c8a9aaa9e61e7e893ee70e2af87a25298e881163e5ea506ac1e4d80df1d0ce2d",
-        "text_sha256": "e2ac4d8f548d4dfeb2671848cdc8f34efeb572bfc4d160332cd53b90b2e679e3",
-        "zuletzt_gesehen": "2026-11-17 13:49 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Behauptung, dass einige Broker bereits ab 1 € monatlich starten, ohne Quelle.",
-        "stelle": "Einige Broker ermöglichen den Start schon ab einem Euro im Monat.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "f593fe21275bd9dcefef",
         "slug": "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
         "fassung_sha256": "c8a9aaa9e61e7e893ee70e2af87a25298e881163e5ea506ac1e4d80df1d0ce2d",
         "text_sha256": "e2ac4d8f548d4dfeb2671848cdc8f34efeb572bfc4d160332cd53b90b2e679e3",
@@ -1777,23 +1766,12 @@
         "zuletzt_gesehen": "2026-10-30 11:01 UTC"
       },
       {
-        "id": "381dd90113dd1ee72f39",
+        "id": "4483a81dd1c292034cd0",
         "slug": "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
         "fassung_sha256": "0065b3b8f00d97f80cfc1e406cb2e6a3d5078925a1dbc290c9a27c141a3274b6",
         "text_sha256": "048e53bc3ce9e801c73fed65c3e1edd5b2467d4ddfded1772047532e130b9cb9",
         "typ": "praezision",
-        "text": "Das Versprechen, 'alle Gebühren' auf Portalen zu sehen, ist ohne Messgröße unpräzise, da Portale systembedingt nur eine Marktauswahl zeigen.",
-        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-        "zuletzt_gesehen": "2026-11-19 13:51 UTC",
-        "herkunft": "dossier-nachlese"
-      },
-      {
-        "id": "6f4b591e9cadb27adf49",
-        "slug": "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
-        "fassung_sha256": "0065b3b8f00d97f80cfc1e406cb2e6a3d5078925a1dbc290c9a27c141a3274b6",
-        "text_sha256": "048e53bc3ce9e801c73fed65c3e1edd5b2467d4ddfded1772047532e130b9cb9",
-        "typ": "luecke",
-        "text": "Bei der Erwähnung von Stornierungen durch Airlines fehlt der Hinweis auf den rechtlichen Rahmen (z. B. EU-Fluggastrechte).",
+        "text": "Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ ohne messbare Daten oder konkrete Preisbeispiele.",
         "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
         "zuletzt_gesehen": "2026-11-19 13:51 UTC",
         "herkunft": "dossier-nachlese"
@@ -2378,6 +2356,16 @@
         "text": "Der Artikel behauptet, dass Verträge nach sechs Monaten die Preise erhöhen, ohne dafür eine Quelle anzugeben.",
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
         "id": "49c1a762c2df16c52b7a",
+        "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
+        "fassung_sha256": "99ac16bb17807df7665e658d6c02bd867f0875e986125ae5f06bbbe2e493ef60",
+        "text_sha256": "6849b2fed4695900343dff1bf8fb451c2e5a543c6d7b416e18008f20f92862da",
+        "zuletzt_gesehen": "2026-11-10 12:57 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Die Aussage, dass CHECK24 alle aktuellen Angebote liefert, ist ein Vollständigkeitsversprechen ohne Messgröße.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+        "id": "56c5b1f92a70c6ebeb0b",
         "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
         "fassung_sha256": "99ac16bb17807df7665e658d6c02bd867f0875e986125ae5f06bbbe2e493ef60",
         "text_sha256": "6849b2fed4695900343dff1bf8fb451c2e5a543c6d7b416e18008f20f92862da",
@@ -3910,10 +3898,10 @@
       "Mindestens eine Tabelle (extrahierbare Struktur)": 22,
       "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 40,
       "Kurzantwort-Box (direkte Antwort für AI Overviews)": 15,
-      "Sichtbares Prüfdatum (`faktencheck:`)": 8,
+      "Sichtbares Prüfdatum (`faktencheck:`)": 7,
       "FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)": 3
     },
-    "deckung_prozent": 271.2,
+    "deckung_prozent": 295.9,
     "bedarf_je_woche": 28.4,
     "abbau_tage": 0,
     "nachhol_frist_tage": 7,
@@ -3992,6 +3980,17 @@
       "zuletzt_gesehen": "2026-11-01 11:29 UTC"
     },
     {
+      "typ": "praezision",
+      "text": "Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle.",
+      "stelle": "Ein zeitgemäßer Vertrag mit besseren Leistungen ist oft nicht teurer als ein veralteter Altvertrag.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "id": "01f037fdeadb125619b7",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+    },
+    {
       "typ": "luecke",
       "text": "Der relevante Regulierungsrahmen (geplante Weiterentwicklung laut Koalitionsvertrag) wird trotz Relevanz für den Elementarschutz nicht erwähnt.",
       "stelle": "Elementarschutz als essenzieller Zusatzbaustein",
@@ -4012,6 +4011,17 @@
       "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
       "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
       "zuletzt_gesehen": "2026-12-12 20:02 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der relevante Regulierungsrahmen (politische Forderung nach Weiterentwicklung der Elementarversicherung) wird trotz aktueller vzbv-Meldung nicht erwähnt.",
+      "stelle": "Ein umfassender Elementarschutz ist angesichts der klimatischen Veränderungen heute unverzichtbar.",
+      "beleg": "",
+      "id": "3418a8efcf3ec168398b",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "zuletzt_gesehen": "2026-12-13 19:31 UTC"
     },
     {
       "typ": "luecke",
@@ -4048,6 +4058,17 @@
     },
     {
       "typ": "luecke",
+      "text": "Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeichnung als Modellannahme.",
+      "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "id": "83d03dfe7f38f1173172",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Der Beitragsvergleich suggeriert konkrete Marktpreise ohne Beleg; solche Pauschalen sind ohne Fundstelle als Lücke einzustufen (Regel 9a).",
       "stelle": "| Gesamtkosten pro Jahr | 135 € | 130 € |",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
@@ -4067,6 +4088,17 @@
       "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
       "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
       "zuletzt_gesehen": "2026-12-11 21:23 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Referenzwert von 650 €/m² wird der Verbraucherzentrale zugeschrieben, findet sich aber nicht in den aktuellen Meldungen der Organisation wieder.",
+      "stelle": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)",
+      "beleg": "",
+      "id": "aeb9264c7161e31cb086",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "zuletzt_gesehen": "2026-12-13 19:31 UTC"
     },
     {
       "typ": "luecke",
@@ -4511,6 +4543,28 @@
       "zuletzt_gesehen": "2026-12-11 21:23 UTC"
     },
     {
+      "typ": "praezision",
+      "text": "Die Erwähnung eines 'Testsiegers' ohne Nennung der zugrunde liegenden Untersuchung oder Messgröße ist ein unbelegtes Pauschalurteil.",
+      "stelle": "Zwischen dem Testsieger und dem billigsten Tarif liegen oft nur 10 € bis 25 € pro Jahr.",
+      "beleg": "",
+      "id": "b9e7704ef805029adb92",
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+      "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+      "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Für die konkreten Schadensummen bei Schlüsselverlust fehlt ein Herkunftsnachweis oder die Kennzeichnung als Modellrechnung.",
+      "stelle": "In einem großen Haus kann der Tausch Kosten von ca. 3.000 € bis 15.000 € verursachen.",
+      "beleg": "",
+      "id": "c129511e5ebead988fb4",
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+      "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+      "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+    },
+    {
       "typ": "luecke",
       "text": "Die Kostenspannen für Alltagsschäden (z. B. Schlüsselverlust bis 12.000 €) sind Marktfakten, die weder als Modellrechnung markiert noch durch eine Fundstelle belegt sind.",
       "stelle": "Verlust einer Schließanlagen-Card/Schlüssel | ca. 2.500 € bis 12.000 €",
@@ -4520,6 +4574,17 @@
       "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
       "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
       "zuletzt_gesehen": "2026-12-12 20:02 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Einordnung von 50 Mio. Euro als Marktstandard ist durch die Quellen nicht gedeckt; die Verbraucherzentrale nennt dort keine konkrete Summe.",
+      "stelle": "Heute gelten 30 bis 50 Millionen Euro als Standard (Stand: Oktober 2026).",
+      "beleg": "",
+      "id": "e9e29cfe3a0826c5b1c3",
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+      "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+      "zuletzt_gesehen": "2026-12-13 19:31 UTC"
     },
     {
       "typ": "luecke",
@@ -4597,6 +4662,17 @@
       "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
       "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
       "zuletzt_gesehen": "2026-12-12 20:02 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren versichert.",
+      "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema. In der Praxis reicht aber oft schon ein starker Regen, um Keller, Böden oder Technik teuer zu beschädigen.",
+      "beleg": "",
+      "id": "e123244a63264d09c1c0",
+      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+      "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+      "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+      "zuletzt_gesehen": "2026-12-13 19:31 UTC"
     },
     {
       "id": "991bda7b2298b751f4e6",
@@ -5824,6 +5900,61 @@
       "fassung_sha256": "a42c98f246b53bee50b96012deb1d31e52544395ba03c1577990c4469d724ae2",
       "text_sha256": "f7e828d26c9b52d013cf2d3e62e8375f7e109e0121fc0b35a24caa2f0038bf56",
       "zuletzt_gesehen": "2026-11-23 15:18 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle belegt den durchschnittlichen Effektivzins von 7,60 % für Ratenkredite im Jahr 2026.",
+      "stelle": "Ein Ratenkredit kostet laut Bundesbank im Schnitt nur 7,60 % – und löst den Dispo mit einer einzigen Überweisung ab.",
+      "beleg": "",
+      "id": "1a8f890aa4b4fd58b4c4",
+      "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
+      "fassung_sha256": "435d12e3a9c96887820f6104b31709de99a619ac5f957392a1287ce8fa4d83a0",
+      "text_sha256": "09eac2e7ea43392ff83c3d2b1f192f3fe15e89bcb1e57cea4b2c1b34c375c0ab",
+      "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle belegt den durchschnittlichen Dispozins von 11,30 % im Jahr 2026.",
+      "stelle": "Der Dispo verlangt dafür im Schnitt 11,30 % Zinsen im Jahr.",
+      "beleg": "",
+      "id": "d411660ec266386a310f",
+      "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
+      "fassung_sha256": "435d12e3a9c96887820f6104b31709de99a619ac5f957392a1287ce8fa4d83a0",
+      "text_sha256": "09eac2e7ea43392ff83c3d2b1f192f3fe15e89bcb1e57cea4b2c1b34c375c0ab",
+      "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten Ordnung.",
+      "stelle": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten O",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "id": "691d9f6502c3ab27ab1f",
+      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+      "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+      "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+      "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Beitragsspannen von rund 8 bis über 60 € monatlich zeigen, wie weit der Markt auseinanderliegt.",
+      "stelle": "Beitragsspannen von rund 8 bis über 60 € monatlich zeigen, wie weit der Markt auseinanderliegt.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "id": "92791afa8961fe131b43",
+      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+      "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+      "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+      "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €",
+      "stelle": "Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "id": "f3e72ee66b01870f85af",
+      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+      "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+      "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+      "zuletzt_gesehen": "2026-12-13 19:31 UTC"
     },
     {
       "typ": "luecke",
@@ -10000,24 +10131,24 @@
     }
   ],
   "kapazitaet": {
-    "stichtag": "2026-12-12",
-    "basis": "2026-12-12",
+    "stichtag": "2026-12-13",
+    "basis": "2026-12-13",
     "projiziert": false,
     "artikel": 169,
-    "faellig": 8,
+    "faellig": 7,
     "ueberfaellig": 0,
     "ueberfaellig_max_tage": 0,
     "naechste_frist": {
       "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
       "frist": "2026-12-14",
-      "restlaufzeit": 2
+      "restlaufzeit": 1
     },
-    "budget": 11,
+    "budget": 12,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 11.0,
+    "kapazitaet_je_tag": 12.0,
     "bedarf_je_tag": 4.056,
     "bedarf_je_woche": 28.4,
-    "deckung_prozent": 271.2,
+    "deckung_prozent": 295.9,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -10032,7 +10163,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-11",
+      "bis": "2027-04-12",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -10048,7 +10179,7 @@
     {
       "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
       "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -10059,7 +10190,7 @@
     {
       "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
       "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -10070,7 +10201,7 @@
     {
       "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
       "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -10081,29 +10212,29 @@
     {
       "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
       "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
       "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
       "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -10114,7 +10245,7 @@
     {
       "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
       "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -10125,18 +10256,18 @@
     {
       "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
       "titel": "Internet-Flats vergleichen: Was kostet der Anschluss",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
       "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -10147,7 +10278,7 @@
     {
       "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
       "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 83,
@@ -10158,18 +10289,18 @@
     {
       "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
       "titel": "Kostenloses Girokonto ohne Gebühren finden",
-      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-15",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
       "titel": "Flugverspätung: Wann kommt eine Entschädigung infrage?",
-      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-16",
       "geo": 100,
@@ -10180,18 +10311,18 @@
     {
       "slug": "2026-10-21-mietwagen-fallen-im-urlaub-vermeiden",
       "titel": "Mietwagen-Fallen im Urlaub vermeiden",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 26 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-17",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
-      "grund": "frisch geprüft vor 24 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-18",
       "geo": 100,
@@ -10202,7 +10333,7 @@
     {
       "slug": "mietwagen",
       "titel": "Mietwagen & Reisen: Der große Ratgeber zum Geld sparen",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 24 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 83,
@@ -10213,7 +10344,7 @@
     {
       "slug": "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
       "titel": "Haushaltsbuch führen: App, Excel oder Stift im Vergleich",
-      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
@@ -10224,7 +10355,7 @@
     {
       "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
       "titel": "Frugalismus-Tipps: Mehr Freiheit durch klugen Verzicht",
-      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
@@ -10235,7 +10366,7 @@
     {
       "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
       "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 24 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
@@ -10246,7 +10377,7 @@
     {
       "slug": "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
       "titel": "Kreditkarte vergleichen: Kostenlos und sicher zahlen",
-      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
@@ -10257,51 +10388,51 @@
     {
       "slug": "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
       "titel": "Flugvergleich im Winter: So findest du echte Billigflüge",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 24 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
       "titel": "Finanzielle Freiheit: Wie du eine Sparroutine aufbaust",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
       "titel": "Frugalismus für Einsteiger: Mit kleinen Schritten sparen",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
       "titel": "Waschmaschine beladen: Weniger Kosten bei jedem Waschgang",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
       "titel": "Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
@@ -10312,7 +10443,7 @@
     {
       "slug": "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
       "titel": "5 einfache Frugalismus-Tricks für den Alltag: Geld sparen",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
@@ -10323,7 +10454,7 @@
     {
       "slug": "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
       "titel": "50-30-20-Regel: Beherrsche dein Budget – Fixkosten senken",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
@@ -10334,29 +10465,29 @@
     {
       "slug": "2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag",
       "titel": "5 einfache Frugalismus-Tricks für den Alltag",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026",
       "titel": "Wärmepumpe vs. Gasheizung: Was lohnt sich 2026?",
-      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden",
       "titel": "Energiediebe stoppen: So kannst du Stromfresser finden",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-22",
       "geo": 100,
@@ -10367,7 +10498,7 @@
     {
       "slug": "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee",
       "titel": "Kaffeemaschine: Was kostet eine Tasse wirklich?",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-24",
       "geo": 100,
@@ -10378,7 +10509,7 @@
     {
       "slug": "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom",
       "titel": "Geschirrspüler voll beladen: Wasser und Strom sparen",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-24",
       "geo": 100,
@@ -10389,7 +10520,7 @@
     {
       "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
       "titel": "Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand?",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-24",
       "geo": 83,
@@ -10400,40 +10531,40 @@
     {
       "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
       "titel": "Standby-Kosten: Was ein Stromfresser wirklich kostet",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-25",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Energiepreise 2026: Strom- und Gasvertrag prüfen",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-25",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
       "titel": "Handytarife vergleichen: Welche Leistungen nutzt",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-25",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung",
       "titel": "Mesh-WLAN nachrüsten: Wann lohnt sich die Investition?",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-25",
       "geo": 100,
@@ -10444,18 +10575,18 @@
     {
       "slug": "frugalismus",
       "titel": "Haushaltsbudget & Frugalismus: Ratgeber für Notgroschen",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-26",
       "geo": 67,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen",
       "titel": "September-Roadtrip: Clevere Wege zum Mietwagen-Schnäppchen",
-      "grund": "frisch geprüft vor 76 Tagen (Intervall 90 Tage)",
+      "grund": "frisch geprüft vor 77 Tagen (Intervall 90 Tage)",
       "faellig": false,
       "frist": "2026-12-26",
       "geo": 100,
@@ -10466,20 +10597,64 @@
     {
       "slug": "2026-09-29-konto-karten-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Girocard, Debitkarte oder Maestro: Welche Karte passt?",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-26",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
+      "titel": "Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-27",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest",
+      "titel": "Büroausstattung steuerlich clever absetzen: So geht's",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-27",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-11-11-kreditkarte-ohne-jahresgebuehr-die-besten-kostenlosen-karten",
+      "titel": "Kreditkarte ohne Jahresgebühr: Kosten richtig vergleichen",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-27",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
+      "titel": "Grundlast messen: Wie viel Strom verbraucht dein Haushalt",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-27",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
     }
   ],
   "offen": [
     {
       "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
       "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -10490,7 +10665,7 @@
     {
       "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
       "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -10501,7 +10676,29 @@
     {
       "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
       "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
+      "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+      "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -10512,185 +10709,174 @@
     {
       "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
       "titel": "Internet-Flats vergleichen: Was kostet der Anschluss",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
       "titel": "Kostenloses Girokonto ohne Gebühren finden",
-      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-15",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-21-mietwagen-fallen-im-urlaub-vermeiden",
       "titel": "Mietwagen-Fallen im Urlaub vermeiden",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 26 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-17",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
       "titel": "Flugvergleich im Winter: So findest du echte Billigflüge",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 24 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
       "titel": "Finanzielle Freiheit: Wie du eine Sparroutine aufbaust",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
       "titel": "Frugalismus für Einsteiger: Mit kleinen Schritten sparen",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
       "titel": "Waschmaschine beladen: Weniger Kosten bei jedem Waschgang",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag",
       "titel": "5 einfache Frugalismus-Tricks für den Alltag",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026",
       "titel": "Wärmepumpe vs. Gasheizung: Was lohnt sich 2026?",
-      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
       "titel": "Standby-Kosten: Was ein Stromfresser wirklich kostet",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-25",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Energiepreise 2026: Strom- und Gasvertrag prüfen",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-25",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
       "titel": "Handytarife vergleichen: Welche Leistungen nutzt",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-25",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "frugalismus",
       "titel": "Haushaltsbudget & Frugalismus: Ratgeber für Notgroschen",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-26",
       "geo": 67,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-29-konto-karten-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Girocard, Debitkarte oder Maestro: Welche Karte passt?",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-26",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-11-kreditkarte-ohne-jahresgebuehr-die-besten-kostenlosen-karten",
+      "titel": "Kreditkarte ohne Jahresgebühr: Kosten richtig vergleichen",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-27",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
     }
   ],
   "vorlauf": [
     {
-      "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
-      "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
-      "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
       "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
       "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -10701,7 +10887,7 @@
     {
       "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
       "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -10712,7 +10898,7 @@
     {
       "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
       "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
@@ -10723,7 +10909,7 @@
     {
       "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
       "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 83,
@@ -10734,7 +10920,7 @@
     {
       "slug": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
       "titel": "Flugverspätung: Wann kommt eine Entschädigung infrage?",
-      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-16",
       "geo": 100,
@@ -10745,7 +10931,7 @@
     {
       "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
-      "grund": "frisch geprüft vor 24 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-18",
       "geo": 100,
@@ -10756,7 +10942,7 @@
     {
       "slug": "mietwagen",
       "titel": "Mietwagen & Reisen: Der große Ratgeber zum Geld sparen",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 24 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 83,
@@ -10767,7 +10953,7 @@
     {
       "slug": "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
       "titel": "Haushaltsbuch führen: App, Excel oder Stift im Vergleich",
-      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
@@ -10778,7 +10964,7 @@
     {
       "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
       "titel": "Frugalismus-Tipps: Mehr Freiheit durch klugen Verzicht",
-      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
@@ -10789,7 +10975,7 @@
     {
       "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
       "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 24 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
@@ -10800,7 +10986,7 @@
     {
       "slug": "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
       "titel": "Kreditkarte vergleichen: Kostenlos und sicher zahlen",
-      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-19",
       "geo": 100,
@@ -10811,7 +10997,7 @@
     {
       "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
       "titel": "Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
@@ -10822,7 +11008,7 @@
     {
       "slug": "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
       "titel": "5 einfache Frugalismus-Tricks für den Alltag: Geld sparen",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
@@ -10833,7 +11019,7 @@
     {
       "slug": "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
       "titel": "50-30-20-Regel: Beherrsche dein Budget – Fixkosten senken",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-21",
       "geo": 100,
@@ -10844,7 +11030,7 @@
     {
       "slug": "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden",
       "titel": "Energiediebe stoppen: So kannst du Stromfresser finden",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-22",
       "geo": 100,
@@ -10855,7 +11041,7 @@
     {
       "slug": "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee",
       "titel": "Kaffeemaschine: Was kostet eine Tasse wirklich?",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-24",
       "geo": 100,
@@ -10866,7 +11052,7 @@
     {
       "slug": "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom",
       "titel": "Geschirrspüler voll beladen: Wasser und Strom sparen",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-24",
       "geo": 100,
@@ -10877,7 +11063,7 @@
     {
       "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
       "titel": "Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand?",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-24",
       "geo": 83,
@@ -10888,7 +11074,7 @@
     {
       "slug": "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung",
       "titel": "Mesh-WLAN nachrüsten: Wann lohnt sich die Investition?",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-25",
       "geo": 100,
@@ -10899,9 +11085,42 @@
     {
       "slug": "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen",
       "titel": "September-Roadtrip: Clevere Wege zum Mietwagen-Schnäppchen",
-      "grund": "frisch geprüft vor 76 Tagen (Intervall 90 Tage)",
+      "grund": "frisch geprüft vor 77 Tagen (Intervall 90 Tage)",
       "faellig": false,
       "frist": "2026-12-26",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
+      "titel": "Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-27",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest",
+      "titel": "Büroausstattung steuerlich clever absetzen: So geht's",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-27",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
+      "titel": "Grundlast messen: Wie viel Strom verbraucht dein Haushalt",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-27",
       "geo": 100,
       "befund": false,
       "unvollstaendig": false,
@@ -10910,46 +11129,10 @@
   ],
   "laeufe": [
     {
-      "slug": "2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel",
-      "titel": "DSL-Wechselbonus mitnehmen: So klappt der Anbieterwechsel",
-      "fassung_sha256": "bc2f85b5bd5e7eb19eb69c58059f23d9b6d57b2913f3b0653b987e6c614f391a",
-      "text_sha256": "a77169155d97e5fc9ca530101e3d1aef8a5145f93c974d82e82cd372a805e801",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 2,
-      "quellen": 2,
-      "befunde": [
-        {
-          "typ": "luecke",
-          "text": "Die Warnung vor einer 12-monatigen automatischen Verlängerung lässt den aktuellen Regulierungsrahmen der „Unternehmenspflichten“ aus, der verbraucherschützende Regeln für Vertragslaufzeiten vorgibt.",
-          "stelle": "Sie verlängert den Vertrag stillschweigend um weitere 12 Monate, wenn du nicht rechtzeitig kündigst.",
-          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
-        },
-        {
-          "typ": "praezision",
-          "text": "Die Empfehlung zur Router-Nutzung vernachlässigt die technische Systemgrenze des „passiven Netzabschlusspunkts“, der für die rechtliche Durchsetzung der Routerfreiheit maßgeblich ist.",
-          "stelle": "Du kannst deinen bestehenden Router weiterverwenden, solange er mit dem neuen Anschluss kompatibel ist.",
-          "beleg": "https://www.heise.de/news/EU-Parlament-Binnenmarktausschuss-staerkt-Routerfreiheit-nur-unverbindlich-11558284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-        },
-        {
-          "typ": "luecke",
-          "text": "Bei der Erörterung von Kündigungsfolgen fehlt der Hinweis auf die gesetzliche „Grundversorgung“, die den unterbrechungsfreien Internetzugang beim Anbieterwechsel absichert.",
-          "stelle": "Was passiert, wenn ich den Altvertrag vorzeitig kündige?",
-          "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
-        }
-      ],
-      "geo": 50,
-      "fehler": [],
-      "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)",
-      "aenderungen": [
-        "faktencheck: 2026-12-12"
-      ]
-    },
-    {
-      "slug": "2026-12-12-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+      "slug": "2026-12-13-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "titel": "Homeoffice zu zweit: Reicht deine Leitung wirklich aus?",
-      "fassung_sha256": "59e94a68e86b9bc1d5a63c7a31a3bdb1d9a5ee5c69da9019b1084bfcc7272ea4",
-      "text_sha256": "f28d32201d366a2652a6693753317fd14d7ca8676eaede79a6ac78636ed7d706",
+      "fassung_sha256": "1350adac16de69e20ace2d62ccfc3fefde5f9f96db1393a110e9f94dd158d9f4",
+      "text_sha256": "4d915b0cfddedb1baa2969f497c52279b0d435201abdc0c526858af6aa6588fd",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 0,
@@ -10963,7 +11146,7 @@
       ]
     },
     {
-      "slug": "2026-12-12-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "slug": "2026-12-13-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "titel": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
       "fassung_sha256": "cb791330f901a717b036836d941d30189f6de7e04f13145b21bc55aecf15cec5",
       "text_sha256": "0b669f40c77ba0dafb5f607a6112da6c1af178a7d1289fec4650b53d08c40408",
@@ -10980,7 +11163,7 @@
       ]
     },
     {
-      "slug": "2026-12-12-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
+      "slug": "2026-12-13-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
       "titel": "Kreditkarte: Ohne Fremdwährungsgebühr 2026",
       "fassung_sha256": "520ed4c426fb999681bae133a3b094d8954db45ba3e840d22e56a4ffedecef18",
       "text_sha256": "6011556b88da50e37ed2e2245a3694dfd2172aa4fae3f4e54d102bcffda9e259",
@@ -10997,7 +11180,7 @@
       ]
     },
     {
-      "slug": "2026-12-12-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
+      "slug": "2026-12-13-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
       "titel": "Lebensmittel retten: Clever planen statt teuer wegwerfen",
       "fassung_sha256": "aa5a16892709be3877cf60499519d6b0225debda51c5515e8c50407f2c22245f",
       "text_sha256": "5dc73814974703534a4c4c75f75a3e9003298157e38b9950bb8d351ccf015444",
@@ -11014,9 +11197,9 @@
       ]
     },
     {
-      "slug": "2026-12-12-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "slug": "2026-12-13-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "titel": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
-      "fassung_sha256": "fa40e2ee72921911b02ea7d190a624ceee2053618538e5552297f9aa642a9551",
+      "fassung_sha256": "eb01ac40f437951d07788545778ef3449aa124f374d38c85ca817b416a0032f5",
       "text_sha256": "8a20a088fb9a85cc2da27f2fc7f5577a6a6f4e9a4af608ed51039333f43592f3",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
@@ -11031,10 +11214,10 @@
       ]
     },
     {
-      "slug": "2026-12-12-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
+      "slug": "2026-12-13-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
       "titel": "Stromspar-Apps: So findest du Stromfresser im Haushalt",
-      "fassung_sha256": "aef6e87c9149be31b29f2c0bd882e1bdcb483f2d210e45f8d482ec557bd740cf",
-      "text_sha256": "c0f821b2ad9fc9b9f9d133f7816030be4233a08be26d00baf14d8792fd977a45",
+      "fassung_sha256": "75884f2543e8f048ca4244d5de086eddfcb08c9a7634e8ba10aa94755b488047",
+      "text_sha256": "400387044c85e6d4919866b7437b85703177813d8fdaed199a09268d25a691e2",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 0,
@@ -11048,10 +11231,10 @@
       ]
     },
     {
-      "slug": "2026-12-12-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+      "slug": "2026-12-13-wlan-verbessern-verstaerker-oder-mesh-was-passt",
       "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
-      "fassung_sha256": "58f2f8cabecda6c6076acac2b793dcc336cf5f8926d6eb2fb50cad4fb4386dcf",
-      "text_sha256": "02ca3a3307d432b8b3952d9cc7af365dd81093dbec98acd9596d6f181ff3c9b4",
+      "fassung_sha256": "695531e514fd1c933320e84b09f69e375f271da2d7d54eda7a6a86f398debe51",
+      "text_sha256": "33a1f64955a175bb0616548247a768501fcbafa5de66042ea8e758a4ef1c9543",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 0,
@@ -11070,32 +11253,32 @@
       "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
       "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
       "bereich": "artikel",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "treffer": 3,
       "quellen": 1,
       "befunde": [
         {
           "typ": "luecke",
-          "text": "Der spezifische Richtwert von 650 € pro m² wird in den aktuellen Meldungen der Verbraucherzentrale nicht bestätigt; Referenzwerte benötigen laut Regel 11b eine wörtliche Fundstelle.",
+          "text": "Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeichnung als Modellannahme.",
+          "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten.",
+          "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+        },
+        {
+          "typ": "luecke",
+          "text": "Der Referenzwert von 650 €/m² wird der Verbraucherzentrale zugeschrieben, findet sich aber nicht in den aktuellen Meldungen der Organisation wieder.",
           "stelle": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)",
           "beleg": ""
         },
         {
           "typ": "luecke",
-          "text": "Die genannten Schadenskosten zwischen 6.000 € und 25.000 € sind als Marktfakten positioniert, entbehren aber einer Grundlage in den vorliegenden Quellen (Regel 9b).",
-          "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten.",
-          "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
-        },
-        {
-          "typ": "praezision",
-          "text": "Die Relevanz des Elementarschutzes lässt sich konkretisieren: Rund acht Millionen Wohngebäude in Deutschland sind aktuell nicht gegen Naturgefahren versichert.",
+          "text": "Der relevante Regulierungsrahmen (politische Forderung nach Weiterentwicklung der Elementarversicherung) wird trotz aktueller vzbv-Meldung nicht erwähnt.",
           "stelle": "Ein umfassender Elementarschutz ist angesichts der klimatischen Veränderungen heute unverzichtbar.",
           "beleg": ""
         },
         {
-          "typ": "luecke",
-          "text": "Der Beitragsvergleich suggeriert konkrete Marktpreise ohne Beleg; solche Pauschalen sind ohne Fundstelle als Lücke einzustufen (Regel 9a).",
-          "stelle": "| Gesamtkosten pro Jahr | 135 € | 130 € |",
+          "typ": "praezision",
+          "text": "Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle.",
+          "stelle": "Ein zeitgemäßer Vertrag mit besseren Leistungen ist oft nicht teurer als ein veralteter Altvertrag.",
           "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
         }
       ],
@@ -11112,33 +11295,27 @@
       "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
       "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
       "bereich": "artikel",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "treffer": 3,
       "quellen": 1,
       "befunde": [
         {
           "typ": "luecke",
-          "text": "Die genannten Jahresbeiträge für 2026 (z. B. Single 45–75 €) sind Marktdaten ohne Quellenbeleg; die allgemeine Themenübersicht des GDV bietet keine Grundlage für diese spezifischen Werte.",
-          "stelle": "Single | ca. 45 € bis 75 €",
-          "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
-        },
-        {
-          "typ": "luecke",
-          "text": "Die Empfehlung einer Deckungssumme von 30 bis 50 Mio. Euro ist ein Referenzwert ohne Nennung einer wörtlichen Fundstelle oder eines Absenders (z. B. GDV oder BaFin).",
-          "stelle": "Heute gelten 30 bis 50 Millionen Euro als Standard (Stand: Oktober 2026).",
-          "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+          "text": "Für die konkreten Schadensummen bei Schlüsselverlust fehlt ein Herkunftsnachweis oder die Kennzeichnung als Modellrechnung.",
+          "stelle": "In einem großen Haus kann der Tausch Kosten von ca. 3.000 € bis 15.000 € verursachen.",
+          "beleg": ""
         },
         {
           "typ": "praezision",
-          "text": "Die Erwähnung eines „Testsiegers“ ohne Nennung der zugrunde liegenden Messung oder des konkreten Vergleichszeitraums ist ein Pauschalurteil ohne belegte Datenbasis.",
+          "text": "Die Erwähnung eines 'Testsiegers' ohne Nennung der zugrunde liegenden Untersuchung oder Messgröße ist ein unbelegtes Pauschalurteil.",
           "stelle": "Zwischen dem Testsieger und dem billigsten Tarif liegen oft nur 10 € bis 25 € pro Jahr.",
-          "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+          "beleg": ""
         },
         {
           "typ": "luecke",
-          "text": "Die Kostenspannen für Alltagsschäden (z. B. Schlüsselverlust bis 12.000 €) sind Marktfakten, die weder als Modellrechnung markiert noch durch eine Fundstelle belegt sind.",
-          "stelle": "Verlust einer Schließanlagen-Card/Schlüssel | ca. 2.500 € bis 12.000 €",
-          "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+          "text": "Die Einordnung von 50 Mio. Euro als Marktstandard ist durch die Quellen nicht gedeckt; die Verbraucherzentrale nennt dort keine konkrete Summe.",
+          "stelle": "Heute gelten 30 bis 50 Millionen Euro als Standard (Stand: Oktober 2026).",
+          "beleg": ""
         }
       ],
       "geo": 100,
@@ -11154,26 +11331,88 @@
       "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
       "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
       "bereich": "artikel",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "treffer": 3,
       "quellen": 1,
       "befunde": [
         {
           "typ": "luecke",
-          "text": "Der relevante Regulierungsrahmen fehlt: Der vzbv fordert von der Bundesregierung eine Weiterentwicklung der im Koalitionsvertrag angekündigten Elementarschadenversicherung.",
-          "stelle": "Genau deshalb sollte Elementarschutz nicht als Luxus wirken, sondern als nüchterne Risiko-Frage.",
-          "beleg": ""
-        },
-        {
-          "typ": "praezision",
-          "text": "Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterereignissen.",
-          "stelle": "Warum Elementarschutz heute so wichtig ist?",
+          "text": "Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren versichert.",
+          "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema. In der Praxis reicht aber oft schon ein starker Regen, um Keller, Böden oder Technik teuer zu beschädigen.",
           "beleg": ""
         }
       ],
       "geo": 100,
       "fehler": [],
-      "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen",
+      "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 2 Befund(e) ohne belegbaren Textanker verworfen",
+      "aenderungen": [
+        "ABGEBROCHEN: versiegelte YMYL-Freigabe – Faktenfrische schreibt nicht; den Takt gibt der Review-Termin vor (Prüfqueue #826)"
+      ]
+    },
+    {
+      "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
+      "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
+      "fassung_sha256": "435d12e3a9c96887820f6104b31709de99a619ac5f957392a1287ce8fa4d83a0",
+      "text_sha256": "09eac2e7ea43392ff83c3d2b1f192f3fe15e89bcb1e57cea4b2c1b34c375c0ab",
+      "bereich": "artikel",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
+      "treffer": 1,
+      "quellen": 1,
+      "befunde": [
+        {
+          "typ": "luecke",
+          "text": "Keine Quelle belegt den durchschnittlichen Effektivzins von 7,60 % für Ratenkredite im Jahr 2026.",
+          "stelle": "Ein Ratenkredit kostet laut Bundesbank im Schnitt nur 7,60 % – und löst den Dispo mit einer einzigen Überweisung ab.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Keine Quelle belegt den durchschnittlichen Dispozins von 11,30 % im Jahr 2026.",
+          "stelle": "Der Dispo verlangt dafür im Schnitt 11,30 % Zinsen im Jahr.",
+          "beleg": ""
+        }
+      ],
+      "geo": 100,
+      "fehler": [
+        "Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
+      ],
+      "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen",
+      "aenderungen": [
+        "ABGEBROCHEN: versiegelte YMYL-Freigabe – Faktenfrische schreibt nicht; den Takt gibt der Review-Termin vor (Prüfqueue #826)"
+      ]
+    },
+    {
+      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+      "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
+      "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+      "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+      "bereich": "artikel",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
+      "treffer": 3,
+      "quellen": 1,
+      "befunde": [
+        {
+          "typ": "luecke",
+          "text": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten Ordnung.",
+          "stelle": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten O",
+          "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+        },
+        {
+          "typ": "luecke",
+          "text": "Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €",
+          "stelle": "Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €",
+          "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+        },
+        {
+          "typ": "luecke",
+          "text": "Beitragsspannen von rund 8 bis über 60 € monatlich zeigen, wie weit der Markt auseinanderliegt.",
+          "stelle": "Beitragsspannen von rund 8 bis über 60 € monatlich zeigen, wie weit der Markt auseinanderliegt.",
+          "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+        }
+      ],
+      "geo": 100,
+      "fehler": [],
+      "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen",
       "aenderungen": [
         "ABGEBROCHEN: versiegelte YMYL-Freigabe – Faktenfrische schreibt nicht; den Takt gibt der Review-Termin vor (Prüfqueue #826)"
       ]

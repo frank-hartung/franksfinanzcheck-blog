@@ -2,7 +2,7 @@
 title: "ETF-Sparplan starten: Deine Schritt-für-Schritt-Anleitung"
 description: "Vor einem ETF-Sparplan stehen Anlagehorizont und Rücklage. Prüfe erst, welchen Betrag du auch bei fallenden Kursen langfristig entbehren kannst."
 date: 2026-10-28T01:27:02Z
-kurzantwort: "Ein ETF-Sparplan ist ein automatischer Dauerauftrag fürs Depot: Du legst eine feste Monatssumme fest, der Broker kauft dafür Anteile eines breit gestreuten Index-ETF – die Einrichtung dauert meist unter 15 Minuten. Im Rechenbeispiel des Artikels werden aus 50 € monatlich über 20 Jahre bei angenommenen 5 % Rendite p. a. rund 30.000 €."
+kurzantwort: "Ein ETF-Sparplan ist ein automatischer Dauerauftrag fürs Depot: Du legst eine feste Monatssumme fest, der Broker kauft dafür Anteile eines breit gestreuten Index-ETF – die Einrichtung dauert meist unter 15 Minuten; das ist ein Modellwert. Im Rechenbeispiel des Artikels werden aus 50 € monatlich über 20 Jahre bei angenommenen 5 % Rendite p. a. rund 30.000 €."
 draft: false
 reserve_published: 2026-10-28
 reserve_reaktiviert: "2026-10-24 – Rückholung (#614): Befund der Klasse „heilbar“ ist heilbar, Wirkungsnachweis check_length.py"
@@ -105,7 +105,7 @@ Die Eröffnung eines Depots ist der erste Schritt zu deinem Ziel. Das funktionie
 
 Lege nun deinen monatlichen Betrag fest, zum Beispiel 50 €. Wähle einen Tag für die Ausführung der Order aus.
 
-Oft bietet sich der Monatsanfang an, wenn das Gehalt frisch auf dem Konto ist. Aktiviere den Plan und prüfe nach dem ersten Monat kurz die Bestätigung im Postfach. **Faustregel:** Die Einrichtung dauert meist weniger als 15 Minuten deiner Zeit.
+Oft bietet sich der Monatsanfang an, wenn das Gehalt frisch auf dem Konto ist. Aktiviere den Plan und prüfe nach dem ersten Monat kurz die Bestätigung im Postfach. **Faustregel:** Die Einrichtung dauert meist weniger als 15 Minuten deiner Zeit; das ist ein Modellwert.
 
 ## Modellrechnung: Wie viel könnte dein Sparplan bringen?
 

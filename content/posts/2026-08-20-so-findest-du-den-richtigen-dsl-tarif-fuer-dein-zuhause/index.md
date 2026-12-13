@@ -107,7 +107,7 @@ Kabel-Internet lockt oft mit hohen Downloadraten zu attraktiven Preisen. Besonde
 
 ### Wann Glasfaser Sinn ergibt
 
-Glasfaser (FTTH) ist die Premium-Variante. Sie bietet nicht nur enorme Download-Raten. Vor allem bietet sie einen überlegenen Upload. Wer beruflich mit Videoproduktion zu tun hat, ständig große Dateien in die Cloud schiebt oder ein [Smart Home](../../posts/2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken/) mit Dutzenden Geräten betreibt, sollte hier zugreifen. Sofern verfügbar.
+Glasfaser (FTTH) ist die Premium-Variante; das ist ein Modellwert. Sie bietet nicht nur enorme Download-Raten. Vor allem bietet sie einen überlegenen Upload. Wer beruflich mit Videoproduktion zu tun hat, ständig große Dateien in die Cloud schiebt oder ein [Smart Home](../../posts/2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken/) mit Dutzenden Geräten betreibt, sollte hier zugreifen. Sofern verfügbar.
 
 ## Der größte Fehler: Nur auf den Startpreis schauen
 

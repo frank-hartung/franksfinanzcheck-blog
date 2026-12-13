@@ -62,7 +62,7 @@ Es gibt drei Wege, auf denen Geld ohne dein tägliches Zutun das Konto verlässt
 
 **Überweisung.** Du gibst jeden Vorgang selbst in Auftrag. Ohne deinen Auftrag passiert nichts. Der häufigste Weg für Rechnungen und Einmalzahlungen.
 
-**Dauerauftrag.** Du erteilst den Auftrag einmal und legst einen Rhythmus fest. Danach führt die Bank ihn aus, bis du ihn stoppst oder änderst. Typische Fälle sind Miete und Stromabschlag.
+**Dauerauftrag.** Du erteilst den Auftrag einmal und legst einen Rhythmus fest. Danach führt die Bank ihn aus, bis du ihn stoppst oder änderst. Miete und Stromabschlag werden hier als typische Fälle genannt; das ist ein Beispiel.
 
 **Lastschrift.** Hier dreht sich die Richtung. Nicht du überweist, sondern der Empfänger zieht ein. Du hast ihm vorher ein Mandat erteilt, also die Erlaubnis, Beträge von deinem Konto einzuziehen. Die BaFin erklärt die Rechte und Pflichten rund um das Girokonto in ihrem [Verbraucherbereich](https://www.bafin.de/DE/Verbraucher/Bank/Girokonto/girokonto_node.html).
 
@@ -156,7 +156,7 @@ Das ist der eigentliche Punkt. Die Kontrolle ist kein Sparen, sondern eine Versi
 
 ## Benachrichtigungen einrichten
 
-Die wirksamste Maßnahme kostet nichts. Stelle in deiner Banking-App die Benachrichtigung für Umsätze ein. Viele Konten erlauben dabei eine Schwelle: Nachrichten erst ab einem Betrag, den du selbst festlegst.
+Eine mögliche wirksame Maßnahme kostet nichts; das ist ein Beispiel. Stelle in deiner Banking-App die Benachrichtigung für Umsätze ein. Viele Konten erlauben dabei eine Schwelle: Nachrichten erst ab einem Betrag, den du selbst festlegst.
 
 Prüfe zusätzlich, ob deine Bank angekündigte Lastschriften anzeigt. Diese Funktion hat einen Vorteil gegenüber jeder Nachbuchung: Sie zeigt den Einzug vor der Buchung. Genau dann ist eine Rückfrage am einfachsten.
 

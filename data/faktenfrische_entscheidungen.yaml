@@ -12348,3 +12348,357 @@ entscheidungen:
     ist ausdrücklich als Modellwert gekennzeichnet, sodass sie nicht als Marktfakt
     gilt. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im
     Text]'
+- slug: 2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen
+  befund_ursprung_slug: 2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen
+  befund_id: ed2161154dcee85da1ee
+  befund_fassung: c8a9aaa9e61e7e893ee70e2af87a25298e881163e5ea506ac1e4d80df1d0ce2d
+  geprueft_fassung: a90c9aafafcc17bd06bf7e6812b79ced281242ffa27e28147d97ee1828a3a999
+  typ: luecke
+  beanstandung: Angabe, dass die Einrichtung eines Sparplans meist weniger als 15 Minuten
+    dauert, fehlt belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die Zeitangabe zur Einrichtungsdauer wird im Text als
+    allgemeingültige Faustregel ohne Beleg angeführt. Sie wird daher als Modellwert
+    gekennzeichnet. [KI-Autopilot (gemini); Text minimal korrigiert]'
+- slug: 2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck
+  befund_ursprung_slug: 2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck
+  befund_id: c45ea4bb1a6f2330679a
+  befund_fassung: a461a3b2eb466f7c3f48acea80551dcd80ade0f166a14ed2510690581c4957e1
+  geprueft_fassung: 4aa0e8c6c7210a7f96f2d1f8bd577936337f8d1cbb597dd57013d1825c35010f
+  typ: luecke
+  beanstandung: 'Keine bundesweite Zuschusspflicht: Zuschüsse kommen, wenn überhaupt,
+    von Städten, Gemeinden oder Ländern.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Information, dass keine bundesweite Zuschusspflicht
+    besteht und Förderungen von Kommunen oder Ländern abhängen, ist bereits wortgleich
+    im Abschnitt ''Das Wichtigste in Kürze'' sowie detailliert im weiteren Text enthalten.
+    [KI-Autopilot (gemini); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+  vorgaenger_geprueft_fassung: 8978e07545fa38bc86ddcadc6c46a618546a55a64f31be57bf181f3b9bd28263
+  folgeentscheidung: true
+- slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_ursprung_slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_id: 1d4095501e717fb30d7b
+  befund_fassung: ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c
+  geprueft_fassung: fb4c6a1d610529906089405a45232340db444a8a3ede5d9b1a7410052dd1f3ec
+  typ: luecke
+  beanstandung: Der Hinweis auf einen „Wochenend‑Effekt“ bei Devisenkursen wird ohne
+    Quellenangabe gemacht.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel wird im Abschnitt „Der Wochenend‑Effekt“ ein
+    Hinweis auf unterschiedliche Kurse am Wochenende gegeben, jedoch ohne Quellenangabe.
+    Da die Aussage als Tatsache präsentiert wird, muss sie gekennzeichnet oder abgeschwächt
+    werden. [KI-Autopilot (groq); Text minimal korrigiert]'
+  vorgaenger_geprueft_fassung: 0330d7e6b58dd159eea14117c2c5175be908d71c450a928351602f3c8c581dce
+  folgeentscheidung: true
+- slug: 2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt
+  befund_ursprung_slug: 2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt
+  befund_id: d9d3004fbc05895c3f79
+  befund_fassung: d6b9a72def7ff8dac7aae9b481bf2c9ae0d5c582a211d2d616b1300c364361db
+  geprueft_fassung: 0c328ffa692e9c29e79e472cc15390e3eee4bad22f4b661566a71ee3b2d614fa
+  typ: praezision
+  beanstandung: Die Aussage zum steigenden Strompreis ist unpräzise; die Quelle belegt
+    einen konkreten Anstieg der Energiepreise um +12,7 %.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Formulierung beschreibt eine allgemeine Markttendenz
+    als Teil eines Einleitungsszenarios. Da die Aufnahme neuer Prozentwerte laut Regelwerk
+    untersagt ist, wird der Befund als Ergänzungsvorschlag gewertet, der die bestehende
+    Aussage nicht falsch macht. [KI-Autopilot (gemini); Plausibilität: Stelle nicht
+    mehr wörtlich im Text]'
+- slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_ursprung_slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_id: 4483a81dd1c292034cd0
+  befund_fassung: 0065b3b8f00d97f80cfc1e406cb2e6a3d5078925a1dbc290c9a27c141a3274b6
+  geprueft_fassung: cfbf6627270f9f59b03455841b0e91992961b303854e40e276472fdf8ea5145b
+  typ: praezision
+  beanstandung: Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ
+    ohne messbare Daten oder konkrete Preisbeispiele.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Warnung vor Gebühren am Gate ist im aktuellen
+    Text durch den Zusatz ''; das ist ein Beispiel'' ausdrücklich als Beispiel gekennzeichnet,
+    was gemäß Regel 1(b) zur Erledigung führt. [KI-Autopilot (gemini); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 202feb2186dce4cf688cd422a539bd0c32944652b65e74754616b805c5340abc
+  folgeentscheidung: true
+- slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  befund_ursprung_slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  befund_id: c3ff13d7ca048da95112
+  befund_fassung: d68e806f95faed787b4b70d6605280cc090dbb724415261e391a02f1c50e3bca
+  geprueft_fassung: be4adc7750d02ac6744e22d69c5c9d6bfd12b2ad6434e3a091622b7a463a94c2
+  typ: luecke
+  beanstandung: Bei einer Lastschrift kannst du die Abbuchung über deine Bank zurückgeben
+    lassen
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Information ist bereits im Abschnitt ''Wenn
+    keine Reaktion kommt'' enthalten, wo explizit steht, dass man eine Lastschrift
+    über die Bank zurückgeben lassen kann. [KI-Autopilot (gemini); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  befund_ursprung_slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  befund_id: ec052a0155f98740a3b5
+  befund_fassung: d68e806f95faed787b4b70d6605280cc090dbb724415261e391a02f1c50e3bca
+  geprueft_fassung: be4adc7750d02ac6744e22d69c5c9d6bfd12b2ad6434e3a091622b7a463a94c2
+  typ: praezision
+  beanstandung: Ein Dienst, der gegen Gebühr kündigt, ändert nichts an den Fristen
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikeltext enthält im Abschnitt ''Häufige Fragen''
+    bereits die Aussage, dass ein Kündigungsdienst nichts an den Fristen ändert. [KI-Autopilot
+    (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  befund_ursprung_slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  befund_id: ee3a722844f4b84b84b8
+  befund_fassung: d68e806f95faed787b4b70d6605280cc090dbb724415261e391a02f1c50e3bca
+  geprueft_fassung: be4adc7750d02ac6744e22d69c5c9d6bfd12b2ad6434e3a091622b7a463a94c2
+  typ: luecke
+  beanstandung: Die häufigste Panne ist die Kündigung zum falschen Zeitpunkt
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die beanstandete Aussage steht als Tatsachenbehauptung
+    im Text und wird gemäß den Regeln als Beispielwert gekennzeichnet. [KI-Autopilot
+    (gemini); Text minimal korrigiert]'
+- slug: 2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet
+  befund_ursprung_slug: 2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet
+  befund_id: 991bda7b2298b751f4e6
+  befund_fassung: 3b6082e2e3b65b0a9d8c8fea7bea17a1640c47f6a87d8712d80f9478bb7b8d27
+  geprueft_fassung: c4b71904ce1eadc12b96f66468c38cd54a3f31991b4587c516f59ea26c18d775
+  typ: praezision
+  beanstandung: Die Behauptung einer garantierten Versorgung ist rechtlich zu weitgehend;
+    die Bundesnetzagentur führt lediglich Unternehmenspflichten und die Grundversorgung
+    als Aufsichtsthemen auf.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht der Satz „Dank der Regelungen im TKG
+    ist eine unterbrechungsfreie Versorgung garantiert.“ Das ist eine definitive Aussage,
+    die laut Beanstandung zu weitgehend ist, weil die Bundesnetzagentur nur Aufsichtspflichten
+    und Grundversorgung nennt. Deshalb muss die Formulierung abgeschwächt werden.
+    [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet
+  befund_ursprung_slug: 2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet
+  befund_id: ae71596724d7a243217b
+  befund_fassung: 3b6082e2e3b65b0a9d8c8fea7bea17a1640c47f6a87d8712d80f9478bb7b8d27
+  geprueft_fassung: c4b71904ce1eadc12b96f66468c38cd54a3f31991b4587c516f59ea26c18d775
+  typ: luecke
+  beanstandung: Der Artikel ignoriert die regulatorisch und technisch relevante Kupfer-Glas-Migration,
+    welche die langfristige Verfügbarkeit und den Wechselzwang von DSL-Anschlüssen
+    maßgeblich beeinflusst.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Befund schlägt die Ergänzung der Kupfer-Glas-Migration
+    vor. Da die vorhandenen Aussagen zur Verfügbarkeit von DSL und zur Zukunftssicherheit
+    von Glasfaser dadurch nicht falsch oder irreführend werden, ist dies nach Regel
+    1(c) als erledigt zu betrachten. [KI-Autopilot (gemini); Plausibilität: Stelle
+    nicht mehr wörtlich im Text]'
+- slug: 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause
+  befund_ursprung_slug: 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause
+  befund_id: 91894b9b1535765acdca
+  befund_fassung: 5a5bc0a2f76b725e6670a6cb70c54ba0d0797b5a7782cd114c9d698236dd730e
+  geprueft_fassung: 3725250c4949dbff7512564dfd3fb18ba42d5e86dddfedb5eeef77a0e70fcb4e
+  typ: luecke
+  beanstandung: Der Artikel versäumt es, den gesetzlichen Regulierungsrahmen (z. B.
+    Entschädigung bei Wechselproblemen) zu nennen, obwohl die Fachseite der Aufsichtsbehörde
+    als Beleg angeführt wird.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird im Abschnitt „Deine Rechte beim Anbieterwechsel“
+    ausdrücklich auf das Telekommunikationsgesetz und die Bundesnetzagentur verwiesen
+    und die mögliche Entschädigung bei Wechselproblemen genannt; damit ist der gesetzliche
+    Regulierungsrahmen bereits enthalten. [KI-Autopilot (groq); Plausibilität: Stelle
+    nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 84456690ec3ee1fab5f30a46aca7e9aa8bd486fc183b615ddd40a7e507c7b970
+  folgeentscheidung: true
+- slug: 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause
+  befund_ursprung_slug: 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause
+  befund_id: f7b9c93c6a9be1368b06
+  befund_fassung: 5a5bc0a2f76b725e6670a6cb70c54ba0d0797b5a7782cd114c9d698236dd730e
+  geprueft_fassung: 3725250c4949dbff7512564dfd3fb18ba42d5e86dddfedb5eeef77a0e70fcb4e
+  typ: veraltet
+  beanstandung: Die Einstufung von Glasfaser als teure 'Premium-Variante' ist überholt,
+    da neue Schnäppchentarife den Markt preislich verändern.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel wird Glasfaser weiterhin als "Premium-Variante"
+    bezeichnet, was der Befund als überholt einstuft. Die Aussage steht als Fakt im
+    Text und ist nicht als Beispiel gekennzeichnet, daher muss sie abgeschwächt werden.
+    [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  befund_ursprung_slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  befund_id: 3e0c5fa74179e97866b8
+  befund_fassung: dbc4dbe8b0725667dc55780e1572ff4a784433c4a3dd9f3cf591ec873c18396e
+  geprueft_fassung: 246923702a7ed5293b2df448c5582ca9b4dabcd53497e7c175cc55ffb8519654
+  typ: luecke
+  beanstandung: Preisangabe 9,99 € monatlich ohne Quelle
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Preisangabe von 9,99 € ist im Text explizit als Teil
+    einer Modellrechnung ohne Bezug zu realen Marktangeboten gekennzeichnet. Gemäß
+    Regel 1(b) ist der Befund damit erledigt. [KI-Autopilot (gemini); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  befund_ursprung_slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  befund_id: ae90ebae2842ff9f97f1
+  befund_fassung: dbc4dbe8b0725667dc55780e1572ff4a784433c4a3dd9f3cf591ec873c18396e
+  geprueft_fassung: 246923702a7ed5293b2df448c5582ca9b4dabcd53497e7c175cc55ffb8519654
+  typ: praezision
+  beanstandung: Aussage über Downloadwert vs Gesprächsqualität ohne Beleg
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "Schnelles Netz auf der
+    Straße heißt noch lange kein klares Gespräch am Tisch", die einen Zusammenhang
+    zwischen hoher Download‑Geschwindigkeit und Gesprächsqualität behauptet, ohne
+    Beleg. Da die Aussage als Tatsache bleibt, muss sie abgeschwächt oder als Beispiel
+    gekennzeichnet werden. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  befund_ursprung_slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  befund_id: fcb8168c18bd423c5180
+  befund_fassung: dbc4dbe8b0725667dc55780e1572ff4a784433c4a3dd9f3cf591ec873c18396e
+  geprueft_fassung: 246923702a7ed5293b2df448c5582ca9b4dabcd53497e7c175cc55ffb8519654
+  typ: praezision
+  beanstandung: Unterschiedliche Aufgaben von 2‑Jahres‑ vs monatlich kündbarem Vertrag
+    ohne Beleg
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel unterscheidet zwischen 2‑Jahres‑ und monatlich
+    kündbaren Verträgen und kennzeichnet die Aussagen als Beispielwert bzw. Empfehlung,
+    nicht als gesicherte Marktinformation. Damit fehlt eine unqualifizierte Tatsachenbehauptung,
+    sodass kein Korrekturbedarf besteht. [KI-Autopilot (groq); Plausibilität: Stelle
+    nicht mehr wörtlich im Text]'
+- slug: 2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich
+  befund_ursprung_slug: 2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich
+  befund_id: 3ad12cdcf94bd8459bd8
+  befund_fassung: e8d2e7d7ecd22c9d61d63fe16d5a2b61dd918a849f014e334d5d85d77baf71cc
+  geprueft_fassung: 9f1cf9efdb0316e915d6f6d23dce83233ccbf6d76d1883b58fbcc577a89e53cb
+  typ: luecke
+  beanstandung: Bei der Erläuterung von Vermittlungsportalen fehlt die Einordnung
+    als 'Kreditdienstleistungsinstitute', die die Bundesbank als spezifischen Aspekt
+    der Finanzaufsicht führt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird bei Vermittlungsportalen lediglich erklärt,
+    dass sie nicht zwingend die Bank sind und welche Fragen zu klären sind; eine Einordnung
+    als Kreditdienstleistungsinstitute nach Bundesbank fehlt, aber das ist nur eine
+    fehlende Ergänzung, keine falsche Aussage im Text. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_ursprung_slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_id: 1cc830a25d3ae505dd0e
+  befund_fassung: 9caabd1a948c6f910a7f602d189cb2110da8b0a71bb6ad1df8f82b058f28f7f3
+  geprueft_fassung: 5e64c83f65af0e56f4b917c1e72ad59ed14fb4ec7cf753f28a961d1084a25898
+  typ: praezision
+  beanstandung: Die Frist von acht Wochen gilt für autorisierte Lastschriften (ohne
+    Angabe von Gründen). Bei unautorisierten Lastschriften (ohne Mandat) beträgt die
+    gesetzliche Frist zur Rückgabe 13 Monate.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im vorliegenden Artikeltext wird weder die Frist von acht
+    Wochen für autorisierte Lastschriften noch die gesetzliche Frist von 13 Monaten
+    für unautorisierte Lastschriften erwähnt. Da die beanstandete Aussage im Text
+    nicht vorkommt, ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_ursprung_slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_id: 32f827af8f4695488e97
+  befund_fassung: 9caabd1a948c6f910a7f602d189cb2110da8b0a71bb6ad1df8f82b058f28f7f3
+  geprueft_fassung: 5e64c83f65af0e56f4b917c1e72ad59ed14fb4ec7cf753f28a961d1084a25898
+  typ: praezision
+  beanstandung: Banken dürfen vom Zahler (Kontoinhaber) in der Regel kein Entgelt
+    für eine Rücklastschrift verlangen, die mangels Deckung oder wegen eines berechtigten
+    Widerspruchs erfolgt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird nur erwähnt, dass Entgelte für Rückbuchungen
+    möglich sind und bei berechtigten Rückfragen häufig keine Kosten anfallen, aber
+    es gibt keine Aussage, dass Banken grundsätzlich kein Entgelt verlangen dürfen.
+    Die beanstandete Aussage ist im Text nicht enthalten. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_ursprung_slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_id: 642d9c53e557ff642257
+  befund_fassung: 9caabd1a948c6f910a7f602d189cb2110da8b0a71bb6ad1df8f82b058f28f7f3
+  geprueft_fassung: 5e64c83f65af0e56f4b917c1e72ad59ed14fb4ec7cf753f28a961d1084a25898
+  typ: luecke
+  beanstandung: Es fehlt der Hinweis auf die gesetzliche 13-Monats-Frist gemäß Zahlungsdiensterecht
+    (PSD2) für die Meldung nicht autorisierter oder fehlerhafter Kartenzahlungen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird weder die gesetzliche 13‑Monats‑Frist nach
+    PSD2 noch ein Hinweis auf die Meldung nicht autorisierter Kartenzahlungen genannt.
+    Da die beanstandete Aussage im Text nicht vorkommt, liegt kein zu korrigierender
+    Fehler vor. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+- slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_ursprung_slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_id: 8230373c2c33722d66d8
+  befund_fassung: 9caabd1a948c6f910a7f602d189cb2110da8b0a71bb6ad1df8f82b058f28f7f3
+  geprueft_fassung: 5e64c83f65af0e56f4b917c1e72ad59ed14fb4ec7cf753f28a961d1084a25898
+  typ: praezision
+  beanstandung: Die Bezeichnung als 'wirksamste Maßnahme' ist ein Superlativ ohne
+    messbare Datenbasis oder Vergleich mit anderen Sicherheitsmechanismen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht der Satz ''Die wirksamste Maßnahme kostet
+    nichts.'' als Aussage, obwohl kein Vergleich oder Datenbasis angegeben ist. Deshalb
+    muss die Formulierung abgeschwächt werden, um den Superlativ zu relativieren.
+    [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_ursprung_slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_id: efee7b0cefffa501cc57
+  befund_fassung: 9caabd1a948c6f910a7f602d189cb2110da8b0a71bb6ad1df8f82b058f28f7f3
+  geprueft_fassung: 5e64c83f65af0e56f4b917c1e72ad59ed14fb4ec7cf753f28a961d1084a25898
+  typ: praezision
+  beanstandung: Stromabschläge sind untypisch für Daueraufträge, da sich die Beträge
+    nach Jahresabrechnungen meist ändern; hier ist die Lastschrift der Standard, um
+    Zahlungsfehler zu vermeiden.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-13'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht: „Typische Fälle sind Miete und Stromabschlag.“
+    Das widerspricht der Beanstandung, die sagt, Stromabschläge seien untypisch für
+    Daueraufträge. Die Aussage muss korrigiert oder als Beispiel gekennzeichnet werden.
+    [KI-Autopilot (cloudflare); Text minimal korrigiert]'

@@ -140,6 +140,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-11"
   },
+  "c877eeff8842942c0071": {
+   "fassung": "e78c67b69084f33ed410690ec87cf612457af52df4e6f9436bdfeb4833117e85",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
+   "versuche": 1,
+   "zuletzt": "2026-12-13"
+  },
   "cbc90c8599328f2fab9b": {
    "fassung": "54b5fa8da5e1284c3bd6ea5556e10214fe074dba13fd4a81f914fbe25aaac2d8",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
@@ -154,12 +161,12 @@
    "versuche": 1,
    "zuletzt": "2026-12-12"
   },
-  "ed2161154dcee85da1ee": {
-   "fassung": "89b17547ba6e352dc363a63dc0c01f260b04413636eb4c294efe3ee5e6237e7a",
+  "dc1e5d50a58f50e0ade1": {
+   "fassung": "49b6bede970635fbffb2c724fc029b06887ba37ee32c1ff880272631037bbf85",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
-   "slug": "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
+   "slug": "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt",
    "versuche": 1,
-   "zuletzt": "2026-12-08"
+   "zuletzt": "2026-12-13"
   },
   "fb21e86bf29ede217351": {
    "fassung": "e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757",
@@ -170,15 +177,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-12",
-  "artikel_geaendert": 5,
-  "erledigt": 12,
-  "geprueft": 339,
-  "korrigiert": 6,
-  "offen": 318,
+  "am": "2026-12-13",
+  "artikel_geaendert": 7,
+  "erledigt": 13,
+  "geprueft": 338,
+  "korrigiert": 8,
+  "offen": 315,
   "offen_nachher": 343,
-  "offen_vorher": 358,
-  "unklar": 3
+  "offen_vorher": 357,
+  "unklar": 2
  },
  "schema": 1
 }

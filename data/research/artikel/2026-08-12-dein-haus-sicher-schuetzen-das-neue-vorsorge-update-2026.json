@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
   "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
-  "erzeugt": "2026-12-12 20:01 UTC",
+  "erzeugt": "2026-12-13 19:27 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
-    "alter_tage": 43,
+    "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
+    "alter_tage": 44,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": 2
+    "restlaufzeit": 1
   },
   "geo": {
     "punkte": 6,
@@ -70,26 +70,26 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der spezifische Richtwert von 650 € pro m² wird in den aktuellen Meldungen der Verbraucherzentrale nicht bestätigt; Referenzwerte benötigen laut Regel 11b eine wörtliche Fundstelle.",
+      "text": "Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeichnung als Modellannahme.",
+      "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Referenzwert von 650 €/m² wird der Verbraucherzentrale zugeschrieben, findet sich aber nicht in den aktuellen Meldungen der Organisation wieder.",
       "stelle": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Die genannten Schadenskosten zwischen 6.000 € und 25.000 € sind als Marktfakten positioniert, entbehren aber einer Grundlage in den vorliegenden Quellen (Regel 9b).",
-      "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten.",
-      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
-    },
-    {
-      "typ": "praezision",
-      "text": "Die Relevanz des Elementarschutzes lässt sich konkretisieren: Rund acht Millionen Wohngebäude in Deutschland sind aktuell nicht gegen Naturgefahren versichert.",
+      "text": "Der relevante Regulierungsrahmen (politische Forderung nach Weiterentwicklung der Elementarversicherung) wird trotz aktueller vzbv-Meldung nicht erwähnt.",
       "stelle": "Ein umfassender Elementarschutz ist angesichts der klimatischen Veränderungen heute unverzichtbar.",
       "beleg": ""
     },
     {
-      "typ": "luecke",
-      "text": "Der Beitragsvergleich suggeriert konkrete Marktpreise ohne Beleg; solche Pauschalen sind ohne Fundstelle als Lücke einzustufen (Regel 9a).",
-      "stelle": "| Gesamtkosten pro Jahr | 135 € | 130 € |",
+      "typ": "praezision",
+      "text": "Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle.",
+      "stelle": "Ein zeitgemäßer Vertrag mit besseren Leistungen ist oft nicht teurer als ein veralteter Altvertrag.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     }
   ],

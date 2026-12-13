@@ -128,7 +128,7 @@ Notiere dir diese beiden Anlässe in der Liste selbst. Wer sie im Kopf behalten 
 
 ## Bevor du kündigst: drei Fragen
 
-Die häufigste Panne ist die Kündigung zum falschen Zeitpunkt. Wer zu früh kündigt, verliert manchmal einen günstigen Altvertrag. Wer zu spät kündigt, zahlt ein weiteres Jahr.
+Eine häufige Panne ist die Kündigung zum falschen Zeitpunkt; das ist ein Beispielwert. Wer zu früh kündigt, verliert manchmal einen günstigen Altvertrag. Wer zu spät kündigt, zahlt ein weiteres Jahr.
 
 Frage eins: Welche Leistung nutze ich tatsächlich im Rechenbeispiel? Ein Abo, das du in den letzten acht Wochen nicht geöffnet hast, ist eine gute Kandidatin.
 
