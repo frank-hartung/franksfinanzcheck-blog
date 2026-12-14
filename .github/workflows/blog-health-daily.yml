@@ -239,6 +239,21 @@ jobs:
       # beantwortet. Sie ersetzt keine Schwelle: Regel F bleibt unverändert
       # streng, die Alternative wird nur prüfbar.
       - run: python3 scripts/konsolidierung.py --selftest
+      # ROLLENPAAR-NEUBEWERTUNG (Dauerheilung 14.12.2026, WF-54C4 / #1542)
+      # Die Wiedervorlage des Paares Kontrollpfad/Jahresplan lief am 12.12.2026
+      # ab, während der GSC-Import 14.11.–12.12. auslag. Der Deploy wurde rot,
+      # obwohl sich an den Seiten nichts geändert hatte. Diese Stufe rechnet
+      # VOR der fail-closed-Wache nach denselben Regeln nach und schreibt –
+      # nur mit frischer Messung und nur im KI-Autopilot – eine neue, datierte
+      # Entscheidung ins Register. Ohne frische Messung ändert sie nichts;
+      # die Wache darunter bleibt unverändert hart. Der Selbsttest beweist,
+      # dass sie nicht verlängert, was sie nicht belegen kann.
+      - name: Rollenpaare – Selbsttest der Neubewertung (muss lauffähig sein)
+        run: python3 scripts/rollenpaar_neubewertung.py --selftest
+      - name: Rollenpaare – fällige Wiedervorlage belegt neu bewerten
+        # Schreibt das Register; der Commit unten nimmt es mit. Ein Fehler
+        # hier darf die Wache darunter nicht überspringen (kein `|| true`).
+        run: python3 scripts/rollenpaar_neubewertung.py --anwenden
       - name: Rollenpaare – Struktur, Wiedervorlage und Rollenlinks (fail-closed)
         run: python3 scripts/konsolidierung.py --rollenpaare
 

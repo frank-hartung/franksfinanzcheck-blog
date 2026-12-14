@@ -32,7 +32,7 @@
     "weiterleitungen:check": "python3 scripts/weiterleitungen.py --check && python3 scripts/weiterleitungen.py --verify && python3 scripts/url_wache.py",
     "test:versicherungs-cluster": "python3 -m unittest scripts.tests.test_versicherungs_cluster_verlinkung",
     "test:weiterleitungen": "python3 scripts/publikations_weiterleitung.py --selftest && python3 scripts/weiterleitungen.py --selftest && python3 scripts/konsolidierung.py --selftest && python3 scripts/url_wache.py --selftest && python3 -m unittest scripts.tests.test_weiterleitungen scripts.tests.test_konsolidierung",
-    "test:konsolidierung": "python3 scripts/konsolidierung.py --selftest && python3 -m unittest scripts.tests.test_konsolidierung",
+    "test:konsolidierung": "python3 scripts/konsolidierung.py --selftest && python3 scripts/rollenpaar_neubewertung.py --selftest && python3 -m unittest scripts.tests.test_konsolidierung scripts.tests.test_rollenpaar_neubewertung",
     "gsc:bestand": "python3 scripts/indexierbare_seiten.py",
     "gsc:bestand:live": "python3 scripts/indexierbare_seiten.py --live",
     "gsc:verifikation": "hugo --minify --cleanDestinationDir && python3 scripts/gsc_verifikations_guard.py",
