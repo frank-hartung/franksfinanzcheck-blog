@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
   "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
-  "erzeugt": "2026-12-13 19:28 UTC",
+  "erzeugt": "2026-12-14 21:31 UTC",
   "faellig": {
-    "faellig": false,
-    "prio": 9,
+    "faellig": true,
+    "prio": 1,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
-    "alter_tage": 44,
+    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 45,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": 1
+    "restlaufzeit": 0
   },
   "geo": {
     "punkte": 6,
@@ -27,19 +27,6 @@
     }
   },
   "treffer": [
-    {
-      "titel": "Referenzseite gdv.de",
-      "url": "https://www.gdv.de/gdv/medien/medieninformationen",
-      "datum": "",
-      "quelle": "gdv.de",
-      "kanal": "web",
-      "auszug": "*   [Rente & Vorsorge](https://www.gdv.de/gdv/themen/leben \"Rente & Vorsorge\")\n        *   [Naturgefahren](https://www.gdv.de/gdv/themen/klima \"Naturgefahren\")\n        *   [Digitalisierung](https://www.gdv.de/gdv/themen/digitalisierung \"Digitalisierung\")\n        *   [Gesellschaft](https://www.gdv.de/gdv/themen/gesellschaft \"Gesellschaft\")\n        *   [Industrieversicherung](https://www.gdv.de/gdv/themen/industrieversicherung \"Industrieversicherung\")\n        *   [Konjunktur & Märkte](https://www.gdv.de/gdv/themen/wirtschaft \"Konjunktur & Märkte\")\n        *   [Mobilität](https://www.gdv.de/gdv/themen/mobilitaet \"Mobilität\")\n        *   [Nachhaltigkeit](https://www.gdv.de/gdv/themen/nachhaltigkeit \"Nachhaltigkeit\")\n        *   [Regulierung & Recht](https://www.gdv.de/gdv/themen/regulierung-und-recht \"Regulierung & Recht\")\n        *   [Schaden & Unfall](https://www.gdv.de/gdv/themen/schaden-unfall \"Schaden & Unfall\")\n        *   [Versicherungswirtschaft](https://www.gdv.de/gdv/themen/versicherungswirtschaft \"Versicherungswirtschaft\")\n\n*   [Musterbedingungen](https://www.gdv.de/gdv/service/musterbedingungen \"Musterbedingungen\")\n        *   [Verbraucherleitbild](https://www.gdv.de/gdv/service/verbraucherleitbild \"Verbraucherleitbild\")\n        *   [Datenschutzkodex](https://www.gdv.de/gdv/service/datenschutzkodex \"Datenschutzkodex\")\n        *   [Verhaltenskodex für den Vertrieb](https://www.gdv.de/gdv/service/verhaltenskodex-fuer-den-vertrieb \"Verhaltenskodex für den Vertrieb\")\n        *   [Schadenverhütung](https://www.gdv.de/gdv/service/schadenverhuetung \"Schadenverhütung\")\n        *   [Newsletter](https://www.gdv.de/gdv/service/gdv-newsletter \"Newsletter\")\n        *   [Glossar](https://www.gdv.de/gdv/service/glossar \"Glossar\")\n        *   [Wer versichert was](https://www.gd",
-      "score": 2,
-      "belegfaehig": true,
-      "herausgeber": "Gesamtverband der Deutschen Versicherungswirtschaft",
-      "rang": 2,
-      "zitierbar": false
-    },
     {
       "titel": "Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen",
       "url": "https://www.vzbv.de/meldungen/elementarschadenversicherung-wohngebaeude-auch-vor-hochwasser-und-starkregen-schuetzen",
@@ -70,13 +57,21 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren versichert.",
-      "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema. In der Praxis reicht aber oft schon ein starker Regen, um Keller, Böden oder Technik teuer zu beschädigen.",
+      "text": "Standard sind meist Feuer, Leitungswasser, Sturm und Hagel.",
+      "stelle": "Standard sind meist **Feuer, Leitungswasser, Sturm und Hagel**.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Elementarschutz ist oft ein extra Baustein.",
+      "stelle": "**Elementarschutz** ist oft ein extra Baustein.",
       "beleg": ""
     }
   ],
-  "fehler": [],
+  "fehler": [
+    "gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+  ],
   "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
   "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 2 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
 }

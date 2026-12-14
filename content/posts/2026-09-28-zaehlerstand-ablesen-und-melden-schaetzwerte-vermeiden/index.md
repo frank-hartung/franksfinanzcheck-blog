@@ -89,7 +89,7 @@ Die häufigste Verwechslung betrifft die Nachkommastellen. Auf vielen Zählwerke
 
 Lies die Zahlen von links nach rechts, wie sie stehen. Verdrehe und rechne nichts um.
 
-Gaszähler zeigen den Stand in Kubikmetern. Für die Umrechnung in Kilowattstunden nutzt der Versorger einen eigenen Faktor. Er steht auf der Rechnung.
+Gaszähler zeigen den Stand in Kubikmetern. Für die Umrechnung in Kilowattstunden nutzt der Versorger einen eigenen Faktor; die genaue Herkunft dieses Faktors wird nicht angegeben.
 
 Zeigt der Zähler zwei Anzeigen, zum Beispiel für verschiedene Tarifzeiten, übermittle beide Werte. Ein zusätzliches Display darfst du ignorieren – es sei denn, es gilt als Hauptanzeige.
 

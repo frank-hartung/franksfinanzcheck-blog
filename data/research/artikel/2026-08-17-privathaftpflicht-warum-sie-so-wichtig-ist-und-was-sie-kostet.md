@@ -1,29 +1,16 @@
 # Faktenfrische: Privathaftpflicht: Warum so wichtig und was sie kostet
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-13 19:27 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:30 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** frisch geprüft vor 44 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Privathaftpflicht, Privathaftpflichtversicherung, Haftpflichtversicherung Kosten, Haftpflicht Vergleich, Deckungssumme Haftpflicht, Privathaftpflicht Vergleich, Privathaftpflicht Kosten, Versicherung, Beitrag, Police, Schaden, Kfz-Versicherung
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
 
 ## Fundstellen
-
-### Referenzseite gdv.de
-
-- ✅ belegfähig · Herausgeber: Gesamtverband der Deutschen Versicherungswirtschaft
-- Quelle: <https://www.gdv.de/gdv/medien/medieninformationen>
-
-> *   [Rente & Vorsorge](https://www.gdv.de/gdv/themen/leben "Rente & Vorsorge")
->         *   [Naturgefahren](https://www.gdv.de/gdv/themen/klima "Naturgefahren")
->         *   [Digitalisierung](https://www.gdv.de/gdv/themen/digitalisierung "Digitalisierung")
->         *   [Gesellschaft](https://www.gdv.de/gdv/themen/gesellschaft "Gesellschaft")
->         *   [Industrieversicherung](https://www.gdv.de/gdv/themen/industrieversicherung "Industrieversicherung")
->         *   [Konjunktur & Märkte](https://www.gdv.de/gdv/themen/wirtschaft "Konjunktur & Märkte")
->         *   [Mobilität](https://www.gdv.de/gdv/t
 
 ### Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen
 
@@ -41,12 +28,18 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (groq:openai/gpt-oss-120b)
 
-- **luecke** – Für die konkreten Schadensummen bei Schlüsselverlust fehlt ein Herkunftsnachweis oder die Kennzeichnung als Modellrechnung.
-- **praezision** – Die Erwähnung eines 'Testsiegers' ohne Nennung der zugrunde liegenden Untersuchung oder Messgröße ist ein unbelegtes Pauschalurteil.
-- **luecke** – Die Einordnung von 50 Mio. Euro als Marktstandard ist durch die Quellen nicht gedeckt; die Verbraucherzentrale nennt dort keine konkrete Summe.
+- **luecke** – Der Schutz kostet nur wenige Euro im Monat.
+- **luecke** – Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr).
+- **luecke** – Schlüsselverlust kann Kosten von ca. 3.000 € bis 15.000 € verursachen.
+- **praezision** – Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung.
+- **luecke** – Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich.
 
 ## Offene GEO-Punkte
 
 - keine
+
+## Kanal-Störungen
+
+- gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

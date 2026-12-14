@@ -1,29 +1,16 @@
 # Faktenfrische: Dein Haus sicher schützen: Das neue Vorsorge-Update 2026
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-13 19:27 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:30 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** frisch geprüft vor 44 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Dein Haus sicher schützen, Hausversicherung, Hausratversicherung, Elementarschadenversicherung, Wohngebäudeversicherung, Unterversicherung vermeiden, Vorsorge-Update, Haus Schutz Kosten, Versicherung, Beitrag, Police, Schaden
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
 
 ## Fundstellen
-
-### Referenzseite gdv.de
-
-- ✅ belegfähig · Herausgeber: Gesamtverband der Deutschen Versicherungswirtschaft
-- Quelle: <https://www.gdv.de/gdv/medien/medieninformationen>
-
-> *   [Rente & Vorsorge](https://www.gdv.de/gdv/themen/leben "Rente & Vorsorge")
->         *   [Naturgefahren](https://www.gdv.de/gdv/themen/klima "Naturgefahren")
->         *   [Digitalisierung](https://www.gdv.de/gdv/themen/digitalisierung "Digitalisierung")
->         *   [Gesellschaft](https://www.gdv.de/gdv/themen/gesellschaft "Gesellschaft")
->         *   [Industrieversicherung](https://www.gdv.de/gdv/themen/industrieversicherung "Industrieversicherung")
->         *   [Konjunktur & Märkte](https://www.gdv.de/gdv/themen/wirtschaft "Konjunktur & Märkte")
->         *   [Mobilität](https://www.gdv.de/gdv/t
 
 ### Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen
 
@@ -41,13 +28,18 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview)
+Status: geprüft (groq:openai/gpt-oss-120b)
 
-- **luecke** – Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeichnung als Modellannahme. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **luecke** – Der Referenzwert von 650 €/m² wird der Verbraucherzentrale zugeschrieben, findet sich aber nicht in den aktuellen Meldungen der Organisation wieder.
-- **luecke** – Der relevante Regulierungsrahmen (politische Forderung nach Weiterentwicklung der Elementarversicherung) wird trotz aktueller vzbv-Meldung nicht erwähnt.
-- **praezision** – Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig.
+- **luecke** – Der Markt ist in Bewegung. Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.
+- **luecke** – Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)
+- **praezision** – Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht.
+- **praezision** – Ein moderner Tarif fängt die ganze Summe auf.
 
 ## Offene GEO-Punkte
 
 - keine
+
+## Kanal-Störungen
+
+- gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

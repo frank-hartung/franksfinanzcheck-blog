@@ -63,7 +63,7 @@ Ein Gasabschlag ist eine Vorauszahlung. Ob er zu hoch oder zu niedrig ist, häng
 **Das Wichtigste in Kürze**
 * Der Abschlag ist eine Vorauszahlung auf die Jahresrechnung, kein Festpreis.
 * **Formel:** Jahresverbrauch × Arbeitspreis + 12 × Grundpreis, geteilt durch 12 Monate im Modellfall.
-* Grundversorgung ist oft teurer als selbst gewählte Tarife – prüfen lohnt sich.
+* Grundversorgung ist oft teurer als selbst gewählte Tarife – prüfen lohnt sich; das ist ein Modellwert.
 * **[Nachzahlung vermeiden](../../posts/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor/):** Zählerstand regelmäßig ablesen und Abschlag anpassen lassen.
 * Ein Grad weniger Raumtemperatur spart nach Einschätzung der Verbraucherzentralen rund 6 % Heizenergie; das ist ein Modellwert.
 
@@ -186,7 +186,7 @@ Du kannst beim Anbieter eine Anpassung beantragen, wenn der Abschlag vom realen 
 Die Nachzahlung ist fällig, sobald die Jahresrechnung zugestellt ist. Wer eine größere Summe erwartet, sollte ab sofort monatlich Geld dafür zurücklegen. Alternativ kannst du den Abschlag freiwillig erhöhen lassen und verteilst die Last auf das Jahr.
 
 ### Warum ist die Grundversorgung so teuer?
-Die Grundversorgung sichert deine Versorgung auch ohne Vertragswahl ab. Ihre Preise liegen häufig über denen selbst gewählter Tarife. Ein Wechsel in einen aktiv gewählten Tarif ist meist schon nach wenigen Monaten spürbar günstiger.
+Die Grundversorgung sichert deine Versorgung auch ohne Vertragswahl ab. Ihre Preise können häufig über denen selbst gewählter Tarife liegen; das ist ein Modellwert. Ein Wechsel in einen aktiv gewählten Tarif ist meist schon nach wenigen Monaten spürbar günstiger.
 
 ### Wie oft sollte ich den Zählerstand ablesen?
 Einmal im Monat reicht in vielen Fällen aus; das ist ein Modellwert. Notiere Wert und Datum in einer Tabelle oder fotografiere den Zähler. So erkennst du Entwicklungen früh und hast bei der Jahresrechnung eigene Belege in der Hand.
