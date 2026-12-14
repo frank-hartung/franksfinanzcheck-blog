@@ -19,6 +19,8 @@ redaktionelle_pruefung:
 
 Ein neues Depot klingt verlockend, doch der Einstieg ist leicht zu verkomplizieren. Du willst dein Geld anlegen, ohne versteckte Kosten zu übersehen, und suchst nach einem klaren Fahrplan für 2026. Dieser Ratgeber führt dich Schritt für Schritt durch die wichtigsten Entscheidungen und zeigt, wo du sparen kannst.
 
+**Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+
 ## Grundlagen: Was ist ein Depot und welche Varianten gibt es
 
 Ein Depot ist ein Konto, auf dem Wertpapiere verwahrt und gehandelt werden. Es gibt vier gängige Varianten, die sich in Kosten, Service und Selbstbestimmtheit unterscheiden.
