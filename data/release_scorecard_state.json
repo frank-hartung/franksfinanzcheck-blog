@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T22:24:49Z",
-  "modus": "live",
-  "commit": "37fed41f9b828585052272ec236ea02eb4ece3a6",
+  "generated_at": "2026-12-14T23:11:49Z",
+  "modus": "kandidaten",
+  "commit": "7341276139a153e47d26d00260fcc435d4e282aa",
   "kapazitaet": {
     "stichtag": "2026-12-14",
     "basis": "2026-12-14",
@@ -1208,7 +1208,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "RD1-duplikate",
@@ -1558,7 +1558,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
