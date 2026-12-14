@@ -84,6 +84,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-08"
   },
+  "5fbc934e00d504cf392c": {
+   "fassung": "53ea8caff0792f0b293a46b12ed54c84c70331de1f428cfb7ffce0a8a16821ba",
+   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
+   "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
+   "versuche": 1,
+   "zuletzt": "2026-12-14"
+  },
   "74ebb28f8045ce060b8e": {
    "fassung": "4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
@@ -133,6 +140,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-10"
   },
+  "acc219bc2c81a68fda1d": {
+   "fassung": "25ec08429f03b5c471d6b91452b0d58273c072e9df63994b3c173d9bcb441f47",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+   "versuche": 1,
+   "zuletzt": "2026-12-14"
+  },
   "b7469099f04c0a8ccca5": {
    "fassung": "0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
@@ -177,14 +191,14 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-13",
-  "artikel_geaendert": 7,
+  "am": "2026-12-14",
+  "artikel_geaendert": 8,
   "erledigt": 13,
-  "geprueft": 338,
-  "korrigiert": 8,
-  "offen": 315,
-  "offen_nachher": 343,
-  "offen_vorher": 357,
+  "geprueft": 355,
+  "korrigiert": 13,
+  "offen": 327,
+  "offen_nachher": 348,
+  "offen_vorher": 374,
   "unklar": 2
  },
  "schema": 1

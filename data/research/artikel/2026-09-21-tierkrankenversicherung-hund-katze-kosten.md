@@ -1,11 +1,11 @@
 # Faktenfrische: Tierkrankenversicherung für Hund & Katze: Kosten realistisch
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-13 19:30 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:20 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-tierkrankenversicherung-hund-katze-kosten/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** frisch geprüft vor 44 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Tierkrankenversicherung Hund, Tierkrankenversicherung Katze, Tierarztkosten absichern, Haustier Versicherung, OP Versicherung Tier, Tierkrankenversicherung für Hund & Katze, Tierkrankenversicherung, realistisch, Versicherung, Beitrag, Police, Schaden
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -41,11 +41,10 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
 
 - **luecke** – Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten Ordnung. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **luecke** – Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 € (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **luecke** – Beitragsspannen von rund 8 bis über 60 € monatlich zeigen, wie weit der Markt auseinanderliegt. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Der 3.000‑Euro‑Test: Stell dir eine Rechnung über 3.000 € vor, fällig innerhalb von 14 Tagen.
 
 ## Offene GEO-Punkte
 

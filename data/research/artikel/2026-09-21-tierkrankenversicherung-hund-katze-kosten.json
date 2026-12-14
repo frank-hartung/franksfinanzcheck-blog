@@ -1,16 +1,16 @@
 {
   "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
   "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
-  "erzeugt": "2026-12-13 19:30 UTC",
+  "erzeugt": "2026-12-14 21:20 UTC",
   "faellig": {
-    "faellig": false,
-    "prio": 9,
+    "faellig": true,
+    "prio": 1,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
-    "alter_tage": 44,
+    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 45,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": 1
+    "restlaufzeit": 0
   },
   "geo": {
     "punkte": 6,
@@ -76,19 +76,13 @@
     },
     {
       "typ": "luecke",
-      "text": "Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €",
-      "stelle": "Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €",
-      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
-    },
-    {
-      "typ": "luecke",
-      "text": "Beitragsspannen von rund 8 bis über 60 € monatlich zeigen, wie weit der Markt auseinanderliegt.",
-      "stelle": "Beitragsspannen von rund 8 bis über 60 € monatlich zeigen, wie weit der Markt auseinanderliegt.",
-      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+      "text": "Der 3.000‑Euro‑Test: Stell dir eine Rechnung über 3.000 € vor, fällig innerhalb von 14 Tagen.",
+      "stelle": "Stell dir eine Rechnung über 3.000 € vor, fällig innerhalb von 14 Tagen.",
+      "beleg": ""
     }
   ],
   "fehler": [],
   "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
   "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
 }

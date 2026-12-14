@@ -1,11 +1,11 @@
 # Faktenfrische: Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-13 19:29 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:19 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** frisch geprüft vor 44 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Ratenkredit, Ratenkredit Vergleich, Ratenkredit Zinsen, effektiver Jahreszins, Umschuldung, Dispo ablösen, Restschuldversicherung, Kredit aufnehmen, Girokonto, Kreditkarte, Zinsen, Tagesgeld
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
@@ -36,13 +36,9 @@
 
 Status: geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Keine Quelle belegt den durchschnittlichen Effektivzins von 7,60 % für Ratenkredite im Jahr 2026.
-- **luecke** – Keine Quelle belegt den durchschnittlichen Dispozins von 11,30 % im Jahr 2026.
+- **luecke** – Der Ratenkredit kostet im Schnitt 7,60 % – und löst den Dispo mit einer einzigen Überweisung ab.
+- **praezision** – „Die Ablösung spart dreistellig“ – unklare Größenangabe ohne Messgrundlage
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

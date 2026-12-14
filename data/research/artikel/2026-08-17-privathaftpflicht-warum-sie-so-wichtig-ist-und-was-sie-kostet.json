@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
   "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
-  "erzeugt": "2026-12-13 19:27 UTC",
+  "erzeugt": "2026-12-14 21:17 UTC",
   "faellig": {
-    "faellig": false,
-    "prio": 9,
+    "faellig": true,
+    "prio": 1,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
-    "alter_tage": 44,
+    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 45,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": 1
+    "restlaufzeit": 0
   },
   "geo": {
     "punkte": 6,
@@ -70,25 +70,37 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Für die konkreten Schadensummen bei Schlüsselverlust fehlt ein Herkunftsnachweis oder die Kennzeichnung als Modellrechnung.",
-      "stelle": "In einem großen Haus kann der Tausch Kosten von ca. 3.000 € bis 15.000 € verursachen.",
-      "beleg": ""
+      "text": "Der Schutz kostet nur wenige Euro im Monat.",
+      "stelle": "Der Schutz kostet nur wenige Euro im Monat.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     },
     {
-      "typ": "praezision",
-      "text": "Die Erwähnung eines 'Testsiegers' ohne Nennung der zugrunde liegenden Untersuchung oder Messgröße ist ein unbelegtes Pauschalurteil.",
-      "stelle": "Zwischen dem Testsieger und dem billigsten Tarif liegen oft nur 10 € bis 25 € pro Jahr.",
+      "typ": "luecke",
+      "text": "Typischer Jahresbeitrag (ca.) Single 45 € bis 75 €",
+      "stelle": "| Single | ca. 45 € bis 75 € |",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Die Einordnung von 50 Mio. Euro als Marktstandard ist durch die Quellen nicht gedeckt; die Verbraucherzentrale nennt dort keine konkrete Summe.",
+      "text": "Schlüsselverlust kann Kosten von ca. 3.000 € bis 15.000 € verursachen.",
+      "stelle": "Eine elektronische Schließanlage ist teuer. In einem großen Haus kann der Tausch Kosten von **ca. 3.000 € bis 15.000 €** verursachen.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Deckungssumme 30 bis 50 Millionen Euro gilt als Standard (Stand: Oktober 2026).",
       "stelle": "Heute gelten 30 bis 50 Millionen Euro als Standard (Stand: Oktober 2026).",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+    },
+    {
+      "typ": "luecke",
+      "text": "Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen.",
+      "stelle": "Insbesondere Personenschäden können im Ernstfall schnell Forderungen in **sechs- oder siebenstelliger Höhe** nach sich ziehen.",
       "beleg": ""
     }
   ],
   "fehler": [],
   "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
   "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
 }

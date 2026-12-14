@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
   "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
-  "erzeugt": "2026-12-13 19:28 UTC",
+  "erzeugt": "2026-12-14 21:18 UTC",
   "faellig": {
-    "faellig": false,
-    "prio": 9,
+    "faellig": true,
+    "prio": 1,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
-    "alter_tage": 44,
+    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 45,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": 1
+    "restlaufzeit": 0
   },
   "geo": {
     "punkte": 6,
@@ -70,13 +70,25 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren versichert.",
-      "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema. In der Praxis reicht aber oft schon ein starker Regen, um Keller, Böden oder Technik teuer zu beschädigen.",
+      "text": "Der Artikel unterschätzt die Relevanz der Marktlücke; laut VZBV sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Elementarschäden versichert.",
+      "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Dringlichkeit des Schutzes ergibt sich aus der Klimakrise und der Zunahme von Extremwetter, was als konkreter Risikotreiber im Text fehlt.",
+      "stelle": "Genau deshalb sollte Elementarschutz nicht als Luxus wirken, sondern als nüchterne Risiko-Frage.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Es fehlt der Hinweis auf die im Koalitionsvertrag angekündigte Weiterentwicklung der Elementarschadenversicherung, die für die langfristige Planung relevant ist.",
+      "stelle": "Ein neuer Vergleich ist besonders sinnvoll, wenn …",
       "beleg": ""
     }
   ],
   "fehler": [],
   "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
   "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 2 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

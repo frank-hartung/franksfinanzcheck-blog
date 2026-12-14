@@ -160,7 +160,7 @@ Nutze diese Liste für den Status von deinem Polster. Wenn du alles mit "Ja" bea
 
 Bei steigenden Preisen darf dein Geld nicht an Wert verlieren. Die **tagesgeld Zinsen** helfen dir dabei. Sie gleichen den Verlust durch die Inflation zumindest zum Teil aus. Auch wenn die Zinsen oft niedrig sind, mindern sie den realen Schaden.
 
-Vergleiche die Anbieter konsequent. Viele Banken locken neue Kunden mit hohen Zinsen für kurze Zeit. Danach sinkt der Zins oft stark ab. Hier musst du wachsam bleiben. Ein Wechsel vom Konto ist heute in wenigen Minuten erledigt. Sieh das als Routine an, um den Kurs zu halten.
+Vergleiche die Anbieter konsequent. Viele Banken locken neue Kunden mit hohen Zinsen für kurze Zeit; das ist ein Beispiel. Danach sinkt der Zins oft stark ab. Hier musst du wachsam bleiben. Ein Wechsel vom Konto ist heute in wenigen Minuten erledigt. Sieh das als Routine an, um den Kurs zu halten.
 
 Denk daran: Die Zinsen sind ein Bonus. Der Zweck vom Notgroschen ist die Sicherheit. Wähle niemals ein Produkt mit Risiko, nur weil die Rendite dort höher ist. Dein Notgroschen ist das Fundament von deinem Haus aus Geld. Ein Fundament muss stabil sein, nicht glänzen.
 

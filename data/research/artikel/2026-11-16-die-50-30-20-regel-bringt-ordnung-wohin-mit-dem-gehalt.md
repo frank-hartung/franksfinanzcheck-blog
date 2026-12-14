@@ -1,12 +1,12 @@
 # Faktenfrische: Die 50-30-20-Regel bringt Ordnung: Wohin mit dem Gehalt?
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-16 15:54 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:14 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** Erstrecherche – noch nie faktengeprüft (Klasse: YMYL)
-- **GEO-Reife:** 4/6 (67 %)
+- **Fälligkeit:** frisch geprüft vor 28 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Wohin mit dem gehalt, 50 30 20 Regel Budget, Kontomodell, Geld einteilen lernen, Die 50-30-20-Regel bringt Ordnung, Die 50 30 20 Regel bringt Ordnung, 50-30-20-Regel, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
 
@@ -34,19 +34,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b)
+Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – 50 % des Einkommens in lebensnotwendige Ausgaben
-- **luecke** – 30 % des Einkommens für Wünsche
-- **luecke** – 20 % des Einkommens für Sparen/Vorsorge
-- **luecke** – Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf
-- **luecke** – Vertragschecks senken die Fixlast
+- **praezision** – Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien oder einer Vergleichsmetrik.
+- **luecke** – Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustregel ohne Quellenbeleg oder Datengrundlage angeführt.
 
 ## Offene GEO-Punkte
 
 - Belegkette im Frontmatter (`quellen:` → citation-Schema)
-- Sichtbares Prüfdatum (`faktencheck:`)
-
-## Kanal-Störungen
-
-- Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

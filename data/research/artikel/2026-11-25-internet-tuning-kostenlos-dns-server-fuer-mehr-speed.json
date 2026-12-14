@@ -1,25 +1,24 @@
 {
   "slug": "2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed",
   "titel": "Internet tuning kostenlos: DNS-Server für mehr Speed",
-  "erzeugt": "2026-11-25 14:53 UTC",
+  "erzeugt": "2026-12-14 21:16 UTC",
   "faellig": {
-    "faellig": true,
-    "prio": 0,
+    "faellig": false,
+    "prio": 9,
     "klasse": "standard",
-    "grund": "Erstrecherche – noch nie faktengeprüft",
-    "alter_tage": null,
+    "grund": "frisch geprüft vor 19 Tagen (Intervall 90 Tage)",
+    "alter_tage": 19,
     "intervall": 90,
-    "frist": null,
-    "restlaufzeit": null
+    "frist": "2027-02-23",
+    "restlaufzeit": 71
   },
   "geo": {
-    "punkte": 3,
+    "punkte": 4,
     "maximum": 6,
-    "prozent": 50,
+    "prozent": 67,
     "offen": [
       "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
-      "Konkrete Zahlen/Euro-Beträge im Text (Zitierbarkeit)",
-      "Sichtbares Prüfdatum (`faktencheck:`)"
+      "Konkrete Zahlen/Euro-Beträge im Text (Zitierbarkeit)"
     ],
     "treffer": {
       "kurzantwort": true,
@@ -27,7 +26,7 @@
       "quellen": false,
       "zahlen": false,
       "tabelle": true,
-      "faktencheck": false
+      "faktencheck": true
     }
   },
   "treffer": [
@@ -48,25 +47,37 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Behauptung, dass ein schnellerer DNS-Server die Wartezeit beim Seitenaufruf spürbar verkürzt, ohne Quellenangabe.",
-      "stelle": "*Mehr Tempo:* Ein schnellerer DNS-Server verkürzt die Wartezeit beim Seitenaufruf spürbar.",
+      "text": "Der Artikel thematisiert Performance-Probleme der Anbieter, lässt aber den regulatorischen Rahmen der Unternehmenspflichten gemäß Bundesnetzagentur unerwähnt.",
+      "stelle": "Oft liegt das Problem nicht an deiner Leitung selbst. Dein Anbieter nutzt meist einen trägen Standard-Server für die Adresssuche.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Das Versprechen einer schnelleren Reaktion differenziert nicht zwischen der Software-Latenz (DNS) und der regulatorisch definierten Breitbandversorgung.",
+      "stelle": "In wenigen Minuten reagiert dein Internet spürbar flinker.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Bei der Erörterung von Sicherheit und Phishing fehlt der Bezug zur staatlich überwachten Technik- und Produktsicherheit oder der Öffentlichen Sicherheit.",
+      "stelle": "Sicherheit im Netz betrifft jeden privaten Nutzer. Kriminelle locken dich oft auf gefälschte Webseiten.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Einstufung 'Extrem schnell' für Cloudflare ist ein Superlativ ohne messbare Datenbasis; hier ist eine eigene Messung statt eines Pauschalurteils erforderlich.",
+      "stelle": "| Cloudflare | 1.1.1.1 | Speed | Extrem schnell, Fokus auf Privatsphäre |",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
     },
     {
       "typ": "luecke",
-      "text": "Aussage, dass alle genannten DNS‑Dienste dauerhaft kostenlos sind, fehlt eine Quelle.",
-      "stelle": "Alle genannten Dienste sind dauerhaft kostenlos.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
-    },
-    {
-      "typ": "luecke",
-      "text": "Versprechen, dass der Geschwindigkeits‑Effekt bei jedem neuen Tab sofort spürbar ist, ohne Evidenz.",
-      "stelle": "Der Effekt ist bei jedem neuen Tab sofort spürbar.",
+      "text": "Der Ratgeber empfiehlt bei Performance-Problemen den Anbieterwechsel, lässt aber den gesetzlichen Anspruch auf Grundversorgung unerwähnt.",
+      "stelle": "Falls dein Anschluss trotz Tuning langsam bleibt, liegt es oft am Basistarif. Vergleiche dann deine Fixkosten für den Anschluss.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
     }
   ],
   "fehler": [],
-  "fassung_sha256": "6374b2938d40a37b693edd049d1cbb07cbc357c39ae99c154490022a84f824b5",
-  "text_sha256": "3786d161f15a6501039b6edc5b32ae18d9c288b184668124144b813fd7f3c6aa",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
+  "fassung_sha256": "0d2f09c999e4775dd37b3041056682a6d59e285db6993cb8d5536470185db40d",
+  "text_sha256": "1c0ff9c3a501aeb151a67e7fc7126443738a95cb235ea67f2efcb57d7c695b49",
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

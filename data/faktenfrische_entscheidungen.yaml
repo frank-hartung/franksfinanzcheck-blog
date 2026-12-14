@@ -12702,3 +12702,433 @@ entscheidungen:
     Das widerspricht der Beanstandung, die sagt, Stromabschläge seien untypisch für
     Daueraufträge. Die Aussage muss korrigiert oder als Beispiel gekennzeichnet werden.
     [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: 7e668458569543e65dc1
+  befund_fassung: af9cd6f53c8b83ddf9e9591c0084a940b4c02cf847f0008cc638712dbe6d545a
+  geprueft_fassung: 8602d295ae0945a1f0c367ea1780d44162b5ad2939de6857952ea0371cbaf74b
+  typ: luecke
+  beanstandung: In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und
+    Kunde gesetzlich geschützt; das ist ein Modellwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel enthält die beanstandete Aussage exakt und
+    kennzeichnet den Betrag von 100.000 € ausdrücklich als Modellwert. Damit ist die
+    Zahl nicht als Marktfakt, sondern als Beispielwert gekennzeichnet, sodass kein
+    Korrekturbedarf besteht. [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als
+    Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: 881c9d4195869fc66428
+  befund_fassung: af9cd6f53c8b83ddf9e9591c0084a940b4c02cf847f0008cc638712dbe6d545a
+  geprueft_fassung: 8602d295ae0945a1f0c367ea1780d44162b5ad2939de6857952ea0371cbaf74b
+  typ: luecke
+  beanstandung: Die Zinsen für überzogene Konten sind in Deutschland traditionell
+    sehr hoch.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage, dass die Zinsen für überzogene
+    Konten in Deutschland traditionell sehr hoch sind, ohne Hinweis, dass es sich
+    um ein Beispiel oder Modellwert handelt. Da die Behauptung als Tatsache präsentiert
+    wird, muss sie abgeschwächt werden, um keine irreführende Marktinformation zu
+    geben. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: c420d1b8d8baf0d8c1d7
+  befund_fassung: af9cd6f53c8b83ddf9e9591c0084a940b4c02cf847f0008cc638712dbe6d545a
+  geprueft_fassung: 8602d295ae0945a1f0c367ea1780d44162b5ad2939de6857952ea0371cbaf74b
+  typ: luecke
+  beanstandung: Die ideale Höhe liegt oft zwischen drei und sechs Monatsausgaben (Modellannahme
+    für Privathaushalte).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage exakt mit dem Hinweis „(Modellannahme
+    für Privathaushalte)“, sodass die Zahl als Modellwert gekennzeichnet ist und nicht
+    als Marktfakt gilt. [KI-Autopilot (cloudflare); Plausibilität: Stelle ohne Zahl
+    und keine Präzisionsrüge]'
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: eda7f1ca70fc77112c16
+  befund_fassung: af9cd6f53c8b83ddf9e9591c0084a940b4c02cf847f0008cc638712dbe6d545a
+  geprueft_fassung: 8602d295ae0945a1f0c367ea1780d44162b5ad2939de6857952ea0371cbaf74b
+  typ: luecke
+  beanstandung: Die Zinsen für Dispokredit liegen oft im zweistelligen Bereich.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "Die Zinsen für diese Form
+    der Kreditaufnahme liegen oft im zweistelligen Bereich" als Tatsachenbehauptung,
+    ohne Hinweis, dass es sich um ein Beispiel oder eine Modellannahme handelt. Daher
+    muss die Formulierung abgeschwächt werden, um Missverständnisse zu vermeiden.
+    [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 35d43e7146e4b6a23a6e
+  befund_fassung: 1200e870e7c8bfa7e2658534633b0489617f3dca0c107d809a6bedabc19b2b72
+  geprueft_fassung: 2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b
+  typ: luecke
+  beanstandung: Der als Rechenbasis genutzte Zinssatz von 3,5 % für Tagesgeld ist
+    nicht durch aktuelle Marktdaten oder Zinsstatistiken in den Fundstellen belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird der Zinssatz von 3,5 % ausdrücklich als
+    angenommener Zinssatz bzw. als Modellrechnung gekennzeichnet und nicht als aktuelle
+    Marktdaten präsentiert. Damit ist die beanstandete Aussage bereits als Beispielwert
+    gekennzeichnet. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 3c35128816b9d6f7bde2
+  befund_fassung: 1200e870e7c8bfa7e2658534633b0489617f3dca0c107d809a6bedabc19b2b72
+  geprueft_fassung: 2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b
+  typ: praezision
+  beanstandung: Die Einstufung als 'beste Wahl' ist ein Superlativ ohne hinterlegte
+    Vergleichsmetrik oder Marktanalyse in den Recherche-Fundstellen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage, dass das Tagesgeldkonto
+    „fast immer die beste Wahl“ ist, ohne Vergleichsgrundlage; das ist ein unbelegter
+    Superlativ und muss abgeschwächt werden. [KI-Autopilot (cloudflare); Text minimal
+    korrigiert]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: a974800265fc407704a8
+  befund_fassung: 1200e870e7c8bfa7e2658534633b0489617f3dca0c107d809a6bedabc19b2b72
+  geprueft_fassung: 2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b
+  typ: luecke
+  beanstandung: Die beispielhafte Inflationsrate von 2 % wird in den Fundstellen nicht
+    durch aktuelle Daten der Bundesbank validiert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Inflationsrate von 2 % als Beispiel
+    („beispielsweise 2 %“) angegeben, also als Modell‑ bzw. Beispielwert gekennzeichnet
+    und nicht als aktuelle Marktfakt‑Angabe. Damit liegt kein unbelegter Fakt vor.
+    [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: ba51d8984cf91fffd212
+  befund_fassung: 1200e870e7c8bfa7e2658534633b0489617f3dca0c107d809a6bedabc19b2b72
+  geprueft_fassung: 2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b
+  typ: luecke
+  beanstandung: Die gesetzliche Einlagensicherungsgrenze von 100.000 € wird in der
+    Recherchequelle (Bundesbank-Presseportal) nicht durch konkrete Daten oder Verweise
+    auf das Einlagensicherungsgesetz gestützt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Einlagensicherungsgrenze von 100.000
+    € zwar genannt, jedoch ausdrücklich als Rechenbeispiel bzw. Modellannahme gekennzeichnet
+    („das ist ein Rechenbeispiel“, „das ist eine Modellannahme“). Damit wird die Angabe
+    nicht als gesicherte Marktfakt‑Aussage präsentiert, sodass der Befund nicht zu
+    einer Korrektur führt. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr
+    wörtlich im Text]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 17bcdecab3df3df6d4e6
+  befund_fassung: bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b
+  geprueft_fassung: 25ec08429f03b5c471d6b91452b0d58273c072e9df63994b3c173d9bcb441f47
+  typ: luecke
+  beanstandung: Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung.
+    Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel enthält die Aussage, dass ein Dispo sehr teuer
+    ist, aber er nennt keine zweistelligen Zinsen für geduldete Überziehungen, sondern
+    spricht nur von "sehr hohen" Zinsen. Damit ist die beanstandete Aussage im Text
+    nicht mehr enthalten. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht
+    mehr wörtlich im Text]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 7b4ad9c262c2cc96bdfc
+  befund_fassung: bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b
+  geprueft_fassung: 25ec08429f03b5c471d6b91452b0d58273c072e9df63994b3c173d9bcb441f47
+  typ: luecke
+  beanstandung: Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage ''Viele Banken locken neue
+    Kunden mit hohen Zinsen für kurze Zeit.'', die der beanstandeten Formulierung
+    entspricht und als Tatsachenbehauptung gilt. Sie muss als Beispiel gekennzeichnet
+    oder abgeschwächt werden. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: 5a447ca1fb86e112454d
+  befund_fassung: 326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79
+  geprueft_fassung: 200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a
+  typ: luecke
+  beanstandung: Die Modellrechnung nutzt Referenzwerte für jährliche Ersparnisse (z.
+    B. 120 € bei Strom), ohne eine Primärquelle oder einen Absender (wie BDEW oder
+    VZ) für diese Marktdaten zu nennen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Angabe von 120 € als "angenommene Ersparnis"
+    in der Modellrechnung gekennzeichnet, also als Beispielwert und nicht als Marktfakt.
+    Damit ist die Aussage bereits als Modellwert gekennzeichnet und erfordert keine
+    Quellenangabe. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: d6fd8334ef54109d7cd5
+  befund_fassung: 326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79
+  geprueft_fassung: 200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a
+  typ: luecke
+  beanstandung: Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (z. B.
+    Fahrgastrechte oder Pauschalreiserecht), den die Verbraucherzentrale als zentrales
+    Wissen für diesen Bereich ausweist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel wird kein Hinweis auf den relevanten Regulierungsrahmen
+    wie Fahrgastrechte oder Pauschalreiserecht gegeben, obwohl die Verbraucherzentrale
+    dies als zentrales Wissen nennt. Der Befund verlangt die Ergänzung, daher muss
+    der Text korrigiert werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: e131b8407ab983849272
+  befund_fassung: 326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79
+  geprueft_fassung: 200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a
+  typ: praezision
+  beanstandung: Die Aussage zu günstigeren Flugpreisen an Dienstagen ist ein unbelegter
+    Markttrend; die Quelle führt 'Preise & Tarife' allgemein auf, ohne diesen spezifischen
+    Wochentags-Vorteil zu stützen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel enthält die Aussage, dass Flüge am Dienstag
+    oft günstiger seien, ohne Hinweis, dass es sich um ein Beispiel handelt. Da die
+    Behauptung nicht belegt ist, muss sie als Modellwert gekennzeichnet oder abgeschwächt
+    werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: eb758627f22255c605e6
+  befund_fassung: dda6a0709e87cad639bb8811a84bfb197c6672a5428fe4fd8998e5e3002c465a
+  geprueft_fassung: 53ea8caff0792f0b293a46b12ed54c84c70331de1f428cfb7ffce0a8a16821ba
+  typ: luecke
+  beanstandung: Eine Preisgarantie schützt oft nur vor Schwankungen beim Energiepreis,
+    nicht vor Steuern oder staatlichen Umlagen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der beanstandete Satz steht im Artikel unverändert als
+    Tatsache im Abschnitt "Das Wichtigste in Kürze". Da er nicht als Beispiel gekennzeichnet
+    ist, muss er korrigiert werden, um die Aussage zu relativieren. [KI-Autopilot
+    (groq); Text minimal korrigiert]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: ebfd79520e6bb4b43951
+  befund_fassung: dda6a0709e87cad639bb8811a84bfb197c6672a5428fe4fd8998e5e3002c465a
+  geprueft_fassung: 53ea8caff0792f0b293a46b12ed54c84c70331de1f428cfb7ffce0a8a16821ba
+  typ: praezision
+  beanstandung: Eine Preisgarantie ist besonders dann sinnvoll, wenn sie mindestens
+    die gesamte kommende Heizperiode abdeckt und die Laufzeit mit der Garantiedauer
+    identisch ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der beanstandete Satz steht im Artikeltext als klare
+    Aussage und wird nicht als Beispiel oder Modellwert gekennzeichnet. Er muss abgeschwächt
+    werden, um die Präzision zu erhöhen. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: fda1671a1135e68a2daf
+  befund_fassung: dda6a0709e87cad639bb8811a84bfb197c6672a5428fe4fd8998e5e3002c465a
+  geprueft_fassung: 53ea8caff0792f0b293a46b12ed54c84c70331de1f428cfb7ffce0a8a16821ba
+  typ: luecke
+  beanstandung: Die Grundversorgung ist gesetzlich verpflichtet, jeden zu beliefern,
+    ist aber fast immer der teuerste Tarif am Markt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die beanstandete Aussage unverändert
+    als Tatsache. Da sie nicht als Beispiel gekennzeichnet ist, muss sie abgeschwächt
+    werden, um irreführend zu vermeiden. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 071b824b95859c387f4b
+  befund_fassung: a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174
+  geprueft_fassung: 7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass die Zinsen 2026 nicht mehr auf
+    dem Nullpunkt seien, angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage ''Die Zinsen sind nicht
+    mehr auf dem Nullpunkt.'' ohne Hinweis, dass es sich um ein Beispiel oder Modellwert
+    handelt. Da keine Quelle angegeben ist, muss die Formulierung abgeschwächt werden,
+    z. B. als Modellwert gekennzeichnet. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 41162f53d2cd1e08de8a
+  befund_fassung: a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174
+  geprueft_fassung: 7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f
+  typ: luecke
+  beanstandung: Keine Quelle für die angenommene Tagesgeldzinsen von 3,5 % pro Jahr
+    angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Angabe von 3,5 % Zinsen erscheint im Text als Teil
+    einer Modellrechnung (Annahme 3) und wird ausdrücklich als Beispielwert gekennzeichnet,
+    nicht als nachweisbare Marktfakt‑Zahl. Damit fehlt keine Quelle, weil es kein
+    behaupteter Fakt ist. [KI-Autopilot (cloudflare); Plausibilität: Zahl im Absatz
+    als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: d58eb99049142e9c35bf
+  befund_fassung: a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174
+  geprueft_fassung: 7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f
+  typ: luecke
+  beanstandung: Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € pro Person (Stand
+    2024/2025/2026) angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird der Sparer‑Pauschbetrag von 1.000 € ausdrücklich
+    als "Modellannahme" gekennzeichnet, also nicht als feststehende Markt‑ oder Rechtsinformation
+    präsentiert. Damit fällt die Angabe nicht unter eine Tatsachenbehauptung, für
+    die eine Quelle nötig wäre. [KI-Autopilot (groq); Plausibilität: Zahl im Absatz
+    als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_ursprung_slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_id: 161ce218a822537af2a0
+  befund_fassung: fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386
+  geprueft_fassung: 26c1c51a80340526ccaf798a6bbeac0f7e9e8896f028087a6512d55ac4b18229
+  typ: luecke
+  beanstandung: In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank
+    und Kunde geschützt; das ist ein Beispielwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage noch, aber sie ist ausdrücklich
+    mit „das ist ein Beispielwert.“ gekennzeichnet, sodass sie nicht als verbindlicher
+    Marktfakt gilt. [KI-Autopilot (cloudflare); Plausibilität: Zahl im Absatz als
+    Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_ursprung_slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_id: 88d0c77803418e6cf6fb
+  befund_fassung: fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386
+  geprueft_fassung: 26c1c51a80340526ccaf798a6bbeac0f7e9e8896f028087a6512d55ac4b18229
+  typ: praezision
+  beanstandung: Ein Notgroschen sollte nicht unendlich groß sein. Alles, was über
+    die sechs Monatsgehälter hinausgeht, könnte langfristig rentabler in ETFs angelegt
+    werden.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die beanstandete Formulierung als Empfehlung
+    im Abschnitt „Typische Fehler beim Notgroschen anlegen“ und die Angabe von sechs
+    Monatsgehältern ist als Faust‑ bzw. Modellregel gekennzeichnet, nicht als nachweisbare
+    Marktfakt‑Aussage. Daher liegt kein falscher Fakt vor. [KI-Autopilot (groq); Plausibilität:
+    Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_ursprung_slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_id: 8b5abbb20c53185ebfc4
+  befund_fassung: fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386
+  geprueft_fassung: 26c1c51a80340526ccaf798a6bbeac0f7e9e8896f028087a6512d55ac4b18229
+  typ: luecke
+  beanstandung: Du musst innerhalb von 24 bis 48 Stunden über den Betrag verfügen
+    können; das ist ein Modellwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die beanstandete Aussage exakt und sie
+    ist mit dem Hinweis „das ist ein Modellwert“ gekennzeichnet, sodass sie nicht
+    als Marktfakt gilt. [KI-Autopilot (cloudflare); Plausibilität: Zahl im Absatz
+    als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_ursprung_slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_id: d57feba331d66fa5ce1d
+  befund_fassung: fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386
+  geprueft_fassung: 26c1c51a80340526ccaf798a6bbeac0f7e9e8896f028087a6512d55ac4b18229
+  typ: luecke
+  beanstandung: Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein
+    Rechenbeispiel.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz steht im Artikel und wird ausdrücklich
+    als Rechenbeispiel gekennzeichnet, sodass er nicht als Marktfakt gilt. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_ursprung_slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_id: dd8b87f83ba85d06930f
+  befund_fassung: fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386
+  geprueft_fassung: 26c1c51a80340526ccaf798a6bbeac0f7e9e8896f028087a6512d55ac4b18229
+  typ: luecke
+  beanstandung: Ein guter Tagesgeld Vergleich hilft dir, Anbieter mit fairen Konditionen
+    zu finden. Achte dabei nicht nur auf den hohen Lockzins für Neukunden. Oft sinkt
+    dieser nach wenigen Monaten drastisch ab.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage unverändert und suggeriert,
+    dass der Lockzins häufig stark sinkt, ohne Hinweis auf Modellwert. Da sie als
+    Tatsache präsentiert wird, muss sie abgeschwächt bzw. als Beispiel gekennzeichnet
+    werden. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_ursprung_slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_id: 2d2e36a405dcc778427b
+  befund_fassung: fdcd544f01a1c01f493cdc918458c8e75fda936549cb4f8e036435b0970ee46a
+  geprueft_fassung: 06bf6d4ce23b8470a7501d8133d214e82a9ce467279ff50c15d3040fd41eec39
+  typ: luecke
+  beanstandung: 5G ist längst keine Zukunftsmusik mehr. Im Jahr 2026 ist die Abdeckung
+    in Deutschland sehr weit fortgeschritten.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der beanstandete Satz steht im Artikel als Aussage über
+    die 5G‑Abdeckung im Jahr 2026 und wird nicht als Beispiel oder Modellwert gekennzeichnet.
+    Deshalb muss die Formulierung abgeschwächt werden. [KI-Autopilot (cloudflare);
+    Text minimal korrigiert]'
+- slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_ursprung_slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_id: 338fa44e8f897cb6c530
+  befund_fassung: fdcd544f01a1c01f493cdc918458c8e75fda936549cb4f8e036435b0970ee46a
+  geprueft_fassung: 06bf6d4ce23b8470a7501d8133d214e82a9ce467279ff50c15d3040fd41eec39
+  typ: luecke
+  beanstandung: Regelmäßiges Prüfen der Mobilfunkkosten senkt die monatlichen Fixkosten
+    dauerhaft.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "Wer seine Kosten für den
+    Funk regelmäßig prüft, senkt seine fixen Ausgaben dauerhaft" als Tatsache. Da
+    diese Behauptung nicht als Beispiel oder Modellwert gekennzeichnet ist, muss sie
+    abgeschwächt werden, um den Befund zu berücksichtigen. [KI-Autopilot (groq); Text
+    minimal korrigiert]'

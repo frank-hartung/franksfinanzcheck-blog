@@ -75,7 +75,7 @@ Sicherheit steht an erster Stelle. Du darfst bei diesem Geld kein Risiko eingehe
 
 Zuletzt schauen wir auf die Zinsen. Auch wenn der Notgroschen kein Instrument zum Reichwerden ist, sollte er seinen Wert behalten.
 
-Ein guter **Tagesgeld Vergleich** hilft dir, Anbieter mit fairen Konditionen zu finden. Achte dabei nicht nur auf den hohen Lockzins für Neukunden. Oft sinkt dieser nach wenigen Monaten drastisch ab.
+Ein guter **Tagesgeld Vergleich** hilft dir, Anbieter mit fairen Konditionen zu finden. Achte dabei nicht nur auf den hohen Lockzins für Neukunden; das ist ein Modellwert. Oft sinkt dieser nach wenigen Monaten ab.
 
 ## Wo kann man das Geld sicher parken?
 

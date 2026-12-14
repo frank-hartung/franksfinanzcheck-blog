@@ -1,11 +1,11 @@
 # Faktenfrische: Wohngebäudeversicherung Vergleich: Worauf du achten musst
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-13 19:28 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:18 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** frisch geprüft vor 44 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Wohngebäudeversicherung Vergleich, Gebäudeversicherung Elementarschutz, Haus Versicherung Vergleich, Wohngebäude Tarifcheck, Grobe Fahrlässigkeit Gebäude, Wohngebäudeversicherung, Versicherung, Beitrag, Police, Schaden, Kfz-Versicherung, Haftpflicht
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -41,9 +41,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **luecke** – Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren versichert.
+- **luecke** – Der Artikel unterschätzt die Relevanz der Marktlücke; laut VZBV sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Elementarschäden versichert.
+- **praezision** – Die Dringlichkeit des Schutzes ergibt sich aus der Klimakrise und der Zunahme von Extremwetter, was als konkreter Risikotreiber im Text fehlt.
+- **luecke** – Es fehlt der Hinweis auf die im Koalitionsvertrag angekündigte Weiterentwicklung der Elementarschadenversicherung, die für die langfristige Planung relevant ist.
 
 ## Offene GEO-Punkte
 

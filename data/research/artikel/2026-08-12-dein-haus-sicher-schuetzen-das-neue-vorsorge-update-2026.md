@@ -1,11 +1,11 @@
 # Faktenfrische: Dein Haus sicher schützen: Das neue Vorsorge-Update 2026
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-13 19:27 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:17 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** frisch geprüft vor 44 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Dein Haus sicher schützen, Hausversicherung, Hausratversicherung, Elementarschadenversicherung, Wohngebäudeversicherung, Unterversicherung vermeiden, Vorsorge-Update, Haus Schutz Kosten, Versicherung, Beitrag, Police, Schaden
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -41,12 +41,13 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview)
+Status: geprüft (groq:openai/gpt-oss-120b)
 
-- **luecke** – Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeichnung als Modellannahme. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **luecke** – Der Referenzwert von 650 €/m² wird der Verbraucherzentrale zugeschrieben, findet sich aber nicht in den aktuellen Meldungen der Organisation wieder.
-- **luecke** – Der relevante Regulierungsrahmen (politische Forderung nach Weiterentwicklung der Elementarversicherung) wird trotz aktueller vzbv-Meldung nicht erwähnt.
-- **praezision** – Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Preisangaben zu Schäden (6.000 € bis 25.000 € bzw. sechsstellige Beträge) ohne belegbare Quelle (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Behauptung, neue Tarife seien oft günstiger oder gleich teuer wie alte, ohne Datenbasis (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Aussage zur proportionalen Kürzung bei Unterversicherung ohne rechtliche Referenz (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **praezision** – Superlativ „der wichtigste Punkt“ für Elementarschutz ohne messbare Grundlage
+- **praezision** – Behauptung, ein moderner Tarif deckt die gesamte Schadenssumme ab, ohne Grenzen zu nennen
 
 ## Offene GEO-Punkte
 

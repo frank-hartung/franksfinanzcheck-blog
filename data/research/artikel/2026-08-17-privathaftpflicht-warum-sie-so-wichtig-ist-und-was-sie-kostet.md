@@ -1,11 +1,11 @@
 # Faktenfrische: Privathaftpflicht: Warum so wichtig und was sie kostet
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-13 19:27 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:17 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** frisch geprüft vor 44 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Privathaftpflicht, Privathaftpflichtversicherung, Haftpflichtversicherung Kosten, Haftpflicht Vergleich, Deckungssumme Haftpflicht, Privathaftpflicht Vergleich, Privathaftpflicht Kosten, Versicherung, Beitrag, Police, Schaden, Kfz-Versicherung
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -41,11 +41,13 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
 
-- **luecke** – Für die konkreten Schadensummen bei Schlüsselverlust fehlt ein Herkunftsnachweis oder die Kennzeichnung als Modellrechnung.
-- **praezision** – Die Erwähnung eines 'Testsiegers' ohne Nennung der zugrunde liegenden Untersuchung oder Messgröße ist ein unbelegtes Pauschalurteil.
-- **luecke** – Die Einordnung von 50 Mio. Euro als Marktstandard ist durch die Quellen nicht gedeckt; die Verbraucherzentrale nennt dort keine konkrete Summe.
+- **luecke** – Der Schutz kostet nur wenige Euro im Monat. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Typischer Jahresbeitrag (ca.) Single 45 € bis 75 €
+- **luecke** – Schlüsselverlust kann Kosten von ca. 3.000 € bis 15.000 € verursachen.
+- **luecke** – Deckungssumme 30 bis 50 Millionen Euro gilt als Standard (Stand: Oktober 2026). (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen.
 
 ## Offene GEO-Punkte
 

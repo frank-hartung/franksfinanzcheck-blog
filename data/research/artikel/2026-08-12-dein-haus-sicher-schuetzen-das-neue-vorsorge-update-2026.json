@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
   "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
-  "erzeugt": "2026-12-13 19:27 UTC",
+  "erzeugt": "2026-12-14 21:17 UTC",
   "faellig": {
-    "faellig": false,
-    "prio": 9,
+    "faellig": true,
+    "prio": 1,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
-    "alter_tage": 44,
+    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 45,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": 1
+    "restlaufzeit": 0
   },
   "geo": {
     "punkte": 6,
@@ -70,31 +70,37 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeichnung als Modellannahme.",
-      "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten.",
+      "text": "Preisangaben zu Schäden (6.000 € bis 25.000 € bzw. sechsstellige Beträge) ohne belegbare Quelle",
+      "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     },
     {
       "typ": "luecke",
-      "text": "Der Referenzwert von 650 €/m² wird der Verbraucherzentrale zugeschrieben, findet sich aber nicht in den aktuellen Meldungen der Organisation wieder.",
-      "stelle": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)",
-      "beleg": ""
+      "text": "Behauptung, neue Tarife seien oft günstiger oder gleich teuer wie alte, ohne Datenbasis",
+      "stelle": "Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     },
     {
       "typ": "luecke",
-      "text": "Der relevante Regulierungsrahmen (politische Forderung nach Weiterentwicklung der Elementarversicherung) wird trotz aktueller vzbv-Meldung nicht erwähnt.",
-      "stelle": "Ein umfassender Elementarschutz ist angesichts der klimatischen Veränderungen heute unverzichtbar.",
+      "text": "Aussage zur proportionalen Kürzung bei Unterversicherung ohne rechtliche Referenz",
+      "stelle": "Die Versicherung darf ihre Zahlung im gleichen Verhältnis kürzen.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+    },
+    {
+      "typ": "praezision",
+      "text": "Superlativ „der wichtigste Punkt“ für Elementarschutz ohne messbare Grundlage",
+      "stelle": "Das ist heute der wichtigste Punkt.",
       "beleg": ""
     },
     {
       "typ": "praezision",
-      "text": "Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle.",
-      "stelle": "Ein zeitgemäßer Vertrag mit besseren Leistungen ist oft nicht teurer als ein veralteter Altvertrag.",
-      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+      "text": "Behauptung, ein moderner Tarif deckt die gesamte Schadenssumme ab, ohne Grenzen zu nennen",
+      "stelle": "Ein moderner Tarif fängt die ganze Summe auf.",
+      "beleg": ""
     }
   ],
   "fehler": [],
   "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
   "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
 }
