@@ -2,7 +2,7 @@
   "target": 6,
   "ready": 0,
   "pool_size": 12,
-  "generated_at": "2026-12-13T18:23:31Z",
+  "generated_at": "2026-12-13T23:59:56Z",
   "candidates": [
     {
       "slug": "2026-12-13-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
@@ -189,9 +189,9 @@
     {
       "slug": "2026-12-13-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "ready": false,
-      "sha256": "ae0f4556559446afcfb61cfcee47aaaa9243eb7cbd3f9b40bcacdd163b8f8bb6",
+      "sha256": "2f8834b008068fb7d9e6e24d5682e85265bcc475b789602358cee815e97a516b",
       "flesch": 61.0,
-      "measured_at": "2026-12-13T18:23:24Z",
+      "measured_at": "2026-12-13T23:59:51Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
       "details": [
         "RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
@@ -211,9 +211,9 @@
     {
       "slug": "2026-12-13-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
       "ready": false,
-      "sha256": "1ab2887ac9a8cabce3c3d425b972bacf0db923a96dd384738a089e2c05d7a9a1",
+      "sha256": "dcb548b4988b22ce5eaf44d75d8099a3745e01c71c87af1ebafea029fa7d0eb0",
       "flesch": 67.8,
-      "measured_at": "2026-12-13T18:23:27Z",
+      "measured_at": "2026-12-13T23:59:53Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild."
@@ -232,9 +232,9 @@
     {
       "slug": "2026-12-13-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
       "ready": false,
-      "sha256": "d3d9c5fb226064a659a141c9f00570db1f6df32b6ef44bb317fc5d00a10bef58",
+      "sha256": "2ba44d4754dc60e22967a316b49b6eff16ad9c05c7d6c7d1792b2d2a6f39b446",
       "flesch": 63.4,
-      "measured_at": "2026-12-13T18:23:29Z",
+      "measured_at": "2026-12-13T23:59:54Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 857 Wörter / 5819 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 857 Wörter / 5819 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
@@ -254,9 +254,9 @@
     {
       "slug": "2026-12-13-wlan-verbessern-verstaerker-oder-mesh-was-passt",
       "ready": false,
-      "sha256": "af5f67b625720754282a658fc383b5a2c34c8a8ac48dc99f6f9632b001f7d27d",
+      "sha256": "c5072dd8a3efae347fd5fd761048a5d5e23c1ef0602fbf1113c290d1745eb64f",
       "flesch": 62.7,
-      "measured_at": "2026-12-13T18:23:31Z",
+      "measured_at": "2026-12-13T23:59:56Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Für ein Haus bis 150 m² reichen meist zwei Knoten.",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Für ein Haus bis 150 m² reichen meist zwei Knoten.",
@@ -275,8 +275,18 @@
     }
   ],
   "measurement": {
-    "kind": "full",
-    "run_id": "49144816124",
+    "kind": "partial",
+    "run_id": "49181968395",
     "run_attempt": "1"
+  },
+  "recert": {
+    "at": "2026-12-13T23:59:56Z",
+    "renewed": [
+      "2026-12-13-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "2026-12-13-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
+      "2026-12-13-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
+      "2026-12-13-wlan-verbessern-verstaerker-oder-mesh-was-passt"
+    ],
+    "tool": "scripts/reserve_recert.py"
   }
 }
