@@ -160,7 +160,7 @@ In vielen Ländern ist der Automat der günstigere Weg. Der Grund ist unspektaku
 
 ## Der Wochenend-Effekt
 
-Devisenkurse werden an Handelstagen gestellt. Am Wochenende ruht der Handel. Manche Institute verwenden deshalb für Buchungen am Samstag und Sonntag einen Kurs, der vom Freitag stammt. Andere rechnen mit einem Aufschlag.
+Devisenkurse werden an Handelstagen gestellt. Am Wochenende ruht der Handel. Manche Institute verwenden deshalb für Buchungen am Samstag und Sonntag einen Kurs, der vom Freitag stammt. Andere rechnen mit einem Aufschlag; das ist ein Hinweis ohne Quellenangabe.
 
 Für dich heißt das: Der Tag der Abhebung kann den Kurs beeinflussen. Wenn du flexibel bist, hebe an einem Werktag ab. Das ist keine Garantie für einen besseren Kurs, aber es vermeidet den Sonderfall.
 

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T20:40:28Z",
+  "generated_at": "2026-12-13T19:53:24Z",
   "modus": "apply",
   "status": "zurueckgerollt",
-  "basis_commit": "dc91505fd2dee2feed53f104b15f35e53388b81c",
+  "basis_commit": "749d0ce7e73e9b6adf0f2bef8b08cafac6dba21d",
   "baseline_blocker": [
     [
       "2026-08-10-dsl-wechselbonus-sichern",
@@ -38,14 +38,6 @@
       "F4-fachbefund"
     ],
     [
-      "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet",
-      "F4-fachbefund"
-    ],
-    [
-      "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause",
-      "F4-fachbefund"
-    ],
-    [
       "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
       "F4-fachbefund"
     ],
@@ -66,15 +58,7 @@
       "T5-lesbarkeit"
     ],
     [
-      "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich",
-      "F4-fachbefund"
-    ],
-    [
       "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
-      "F4-fachbefund"
-    ],
-    [
-      "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen",
       "F4-fachbefund"
     ],
     [
@@ -130,6 +114,10 @@
       "T5-lesbarkeit"
     ],
     [
+      "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
+      "F4-fachbefund"
+    ],
+    [
       "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden",
       "F4-fachbefund"
     ],
@@ -167,10 +155,6 @@
     ],
     [
       "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen",
-      "F4-fachbefund"
-    ],
-    [
-      "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck",
       "F4-fachbefund"
     ],
     [
@@ -230,29 +214,29 @@
     "2026-08-10-dsl-wechselbonus-sichern": "bc8c8c8c72ef53d6a81bcec13931570528650af28063c7df0a3880694d00d4fa",
     "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas": "86105d9584f0bda69c602327fbc5ce0dd6501c9320f91b75c90774085e499065",
     "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": "c8b50def9e6eb51e8f247db44334d2b8f52ed002075ca20f9af825075127ebd5",
-    "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": "69f08d67b5c2703173b9b654100e76a487648d1a0076da50043364295824a209",
+    "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": "d1bfad75b4040fbfca697a84c04683a0a63cbe779b549c8ca4cea65b366c9dda",
     "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": "86316b3dcb06c74587579e800f5363ae894253ad334298b28ecb2476e3c249e4",
     "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": "ee7d4c0c6f5f6c58e115ab77968bc2be4496533f857b4227a3f879590585429d",
     "2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel": "f21b7e8ea74798a6218da2cc8b9106ad70adc5e351060e6c5dd1d1ee7387d43a",
     "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit": "1bd7b80ea26a74e3139514a8bf1ddf2699b756fc69c644237a6025e90a7d1e1f",
     "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke": "3e9584498e22b88662f20838e25bc8d6599460f64ad2c0e9b153ffa859f35c3a",
-    "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": "d25ec05cdf4e7c9026a109208bbf0e36fee2449cc0e32fbe0a8ed96edd971808",
+    "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": "4f13a2210f777221fa4592df50a88f8c179ce963ef6188f8008d53599f46fec8",
     "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren": "b42995eb0dfd6ad543c6517e09f7bd74b44621569aa8411a4be206569d588de3",
     "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet": "0307520adcfb9497d0b6dd6fde5962f01c9c1e87335aba6e1711d4e13f68ecb0",
     "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": "9078e2412b494d3fb25cc238e1f644c508156cb2674d18f798b3df516e77c6dc",
-    "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet": "15823878b472f06ed5684cfcadbd2c222d24962c4b464cf58c3468f951a84099",
+    "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet": "8b07ae455000410d607fefb5f75c58557ace68a1877ba183aa8162315439a8b7",
     "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden": "8de473b062675d422179aeb1e7619c1cf621a440cc434e2fabb77b37cbbfb254",
-    "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause": "5eee9cd7ed27ffc4f660e4b12828bfa7193be6afafab396d9e966bfbfd52e905",
+    "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause": "c88314fe9a44ce2b5abdc912a5c8acdbc620983f369a8352f72b3167802a471b",
     "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": "1c7d4cc0740c766d5aa947e659cdd819ded4fee3121edae61cd8d28d3d94f568",
     "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": "898441f97fd6ccf6afe7794effba7b6bdf389bfd74be0c613bd00ee92ebb56ac",
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": "b55c1cbf46cac8f0c1af76da8dc351850f11dd636718a5d3a3b192eb991508bf",
     "2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet": "35b4a73d33a20c3a56f796b062ad30198d26040682496af0d62a4ec046a71030",
-    "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": "a5ade89c2e6aa61c038df185ec40a65a2322597efbc29eb44b84ccefae58b58c",
+    "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": "689264a4de7744bc0de552a4992e40724bdda659d9312c0afc122134014569e5",
     "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen": "39908d52f45324e39d3302e7aaf0bba67868c4601750c6d3e8287ace015226e7",
     "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": "7f45e492d523b65aba4f8776ceed2fce45db5bdbd787e1a3994fc973d0bc36ba",
     "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": "b1daa02618f231237e0b7750fc59e572910f5bc22deb7ca31619929ba9b3ba7e",
-    "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen": "70dde77cb5d853294ddb4aecac3f86214d2736a0ab8928234663192ba2a0c4c3",
+    "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen": "7aaabe8d0015d53278464faad71338f0adeb053b461092418d82425e090ec2e6",
     "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": "d761d9dd899dcebf7961bc458d6a6319ba8d32be59e7cb6a1bcc39ef28b114bb",
     "2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte": "e21d94a96b7cea74b7bfaa294f0f6028c3da446ed099acd87420ebc5071caee3",
     "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen": "6a61494e9f951d9754809ea29400c811248981493a5a4dc888ddfbb6da8ff1d2",
@@ -301,7 +285,7 @@
     "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick": "5dfde0a81a70fa650b0e776e8dccdd8ac433b118a170e8ab3c61390e73b49169",
     "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": "2650e9fe6742cee2190119ca41dcfe48cbaaa7d853d707d4ca81f1f4b783a7a8",
     "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": "7a43b97fcd3e7e077d56364945d1fbbd27ffd795169586351bf662eb2b06077c",
-    "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": "94bcfdd0286c91197400d6a766be060d8131219ec9f5befb489eeac8fa649e42",
+    "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": "d07a7ae362dbd3a6a8c720c675f5fa55c1e93e7347b63bf2fbe37367009e05ae",
     "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen": "1b3cc5bca0062de5d9787d6842eb769170e3fd8a4777da901509db1c39321ea4",
     "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": "cfd4a4664c77661b363a9e564397ff8b10e6549b8fba6c80d364c7fcaa1b3be9",
     "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": "9a0d94def4f07810c90d2b659c17ff1542427572c8717840ddad56caf491bcbc",
@@ -407,20 +391,6 @@
       ]
     },
     {
-      "slug": "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet",
-      "grund": "kein sicherer deterministischer Bestandsheiler",
-      "checks": [
-        "F4-fachbefund"
-      ]
-    },
-    {
-      "slug": "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause",
-      "grund": "kein sicherer deterministischer Bestandsheiler",
-      "checks": [
-        "F4-fachbefund"
-      ]
-    },
-    {
       "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
@@ -450,21 +420,7 @@
       ]
     },
     {
-      "slug": "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich",
-      "grund": "kein sicherer deterministischer Bestandsheiler",
-      "checks": [
-        "F4-fachbefund"
-      ]
-    },
-    {
       "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
-      "grund": "kein sicherer deterministischer Bestandsheiler",
-      "checks": [
-        "F4-fachbefund"
-      ]
-    },
-    {
-      "slug": "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
         "F4-fachbefund"
@@ -520,6 +476,13 @@
       ]
     },
     {
+      "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
+      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "checks": [
+        "F4-fachbefund"
+      ]
+    },
+    {
       "slug": "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
@@ -556,13 +519,6 @@
     },
     {
       "slug": "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen",
-      "grund": "kein sicherer deterministischer Bestandsheiler",
-      "checks": [
-        "F4-fachbefund"
-      ]
-    },
-    {
-      "slug": "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
         "F4-fachbefund"

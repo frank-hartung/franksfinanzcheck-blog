@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
   "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
-  "erzeugt": "2026-12-12 20:02 UTC",
+  "erzeugt": "2026-12-13 19:28 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
-    "alter_tage": 43,
+    "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
+    "alter_tage": 44,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": 2
+    "restlaufzeit": 1
   },
   "geo": {
     "punkte": 6,
@@ -70,19 +70,13 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der relevante Regulierungsrahmen fehlt: Der vzbv fordert von der Bundesregierung eine Weiterentwicklung der im Koalitionsvertrag angekündigten Elementarschadenversicherung.",
-      "stelle": "Genau deshalb sollte Elementarschutz nicht als Luxus wirken, sondern als nüchterne Risiko-Frage.",
-      "beleg": ""
-    },
-    {
-      "typ": "praezision",
-      "text": "Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterereignissen.",
-      "stelle": "Warum Elementarschutz heute so wichtig ist?",
+      "text": "Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren versichert.",
+      "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema. In der Praxis reicht aber oft schon ein starker Regen, um Keller, Böden oder Technik teuer zu beschädigen.",
       "beleg": ""
     }
   ],
   "fehler": [],
   "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
   "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 2 Befund(e) ohne belegbaren Textanker verworfen"
 }

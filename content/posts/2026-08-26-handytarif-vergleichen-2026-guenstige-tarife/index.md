@@ -61,7 +61,7 @@ Auch eine Drosselung kann das Bild trüben. Wer ab Monatsmitte kaum noch streame
 
 Der Name auf der SIM-Karte sagt noch nichts über den Empfang in [deiner Wohnung](../../posts/2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich/). Prüfe zuerst das genutzte Netz und die Karte des Betreibers. Schau nicht nur auf dein Zuhause, sondern auch auf Büro und Pendelstrecke. Eine Karte hilft grob, garantiert aber keinen guten Empfang im Gebäude.
 
-Ist guter Empfang für den Job wichtig, teste vor Ort. Schnelles Netz auf der Straße heißt noch lange kein klares Gespräch am Tisch.
+Ist guter Empfang für den Job wichtig, teste vor Ort. Schnelles Netz auf der Straße heißt noch lange kein klares Gespräch am Tisch; das ist ein Beispielwert.
 
 Für Videoanrufe zählt zudem der Upload. Prüfe vorab, was dein Handy technisch kann, bevor du für mehr Tempo zahlst.
 

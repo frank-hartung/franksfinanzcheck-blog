@@ -116,7 +116,7 @@ Welcher Speed ist 2026 der richtige? Diese Übersicht hilft dir bei der Einordnu
 
 1. **Standort-Check:** Gib deine Adresse in den Rechner ein, um die tatsächlich verfügbaren Techniken an deinem Wohnhaus zu ermitteln.
 2. **Tarif wählen & Wechsel starten:** Wähle deinen Favoriten aus und beauftrage den neuen Anbieter. In der Regel übernimmt dieser die Kündigung deines alten Vertrags für dich.
-3. **Nahtloser Übergang:** Dank der Regelungen im TKG ist eine unterbrechungsfreie Versorgung garantiert. Der Umschalttermin wird zwischen den Providern abgestimmt.
+3. **Nahtloser Übergang:** Dank der Regelungen im TKG ist eine unterbrechungsfreie Versorgung angestrebt. Der Umschalttermin wird zwischen den Providern abgestimmt.
 
 Möchtest du noch mehr Details? Dann wirf einen Blick in die Guides zu DSL-Gutschriften und Willkommensboni. Auch unsere Tipps für besseren [WLAN-Empfang](../../posts/2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke/) unterstützen dich. Die [Themenseite Internet & DSL](../../pillar/internet-dsl/) bündelt zudem alle aktuellen Informationen.
 

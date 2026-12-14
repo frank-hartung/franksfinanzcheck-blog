@@ -1,11 +1,11 @@
 # Faktenfrische: Wohngebäudeversicherung Vergleich: Worauf du achten musst
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-12 20:02 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-13 19:28 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** frisch geprüft vor 43 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 44 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Wohngebäudeversicherung Vergleich, Gebäudeversicherung Elementarschutz, Haus Versicherung Vergleich, Wohngebäude Tarifcheck, Grobe Fahrlässigkeit Gebäude, Wohngebäudeversicherung, Versicherung, Beitrag, Police, Schaden, Kfz-Versicherung, Haftpflicht
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -41,10 +41,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (gemini:gemini-3-flash-preview); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Der relevante Regulierungsrahmen fehlt: Der vzbv fordert von der Bundesregierung eine Weiterentwicklung der im Koalitionsvertrag angekündigten Elementarschadenversicherung.
-- **praezision** – Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterereignissen.
+- **luecke** – Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren versichert.
 
 ## Offene GEO-Punkte
 

@@ -1,6 +1,6 @@
 # SUCHRADAR – Status
 
-> Stand: 2026-12-12 23:13:00 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
+> Stand: 2026-12-13 22:33:52 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
 > Schlüssellos · 0 € · Anleitung: `docs/ANLEITUNG-SUCHRADAR.md`
 
 ## Lauf
@@ -12,18 +12,18 @@
 | Aus dem Zwischenspeicher | 0 |
 | Fehlgeschlagen | 2 |
 | Übersprungen (Budget) | 0 |
-| Treffer gesamt | 206 |
-| Davon organisch | 20 |
-| Eigene Treffer | 1 von 23 Anfragen |
+| Treffer gesamt | 200 |
+| Davon organisch | 10 |
+| Eigene Treffer | 0 von 23 Anfragen |
 
 ## Datenqualität
 
 | Kennzahl | Wert |
 |---|---|
-| Anfragen mit echtem Suchindex | 2 von 23 |
-| Anfragen nur mit Wissens-Rückfall | 21 |
-| Organische Treffer | 20 von 206 |
-| Rückfall-Anteil | 90 % |
+| Anfragen mit echtem Suchindex | 1 von 23 |
+| Anfragen nur mit Wissens-Rückfall | 22 |
+| Organische Treffer | 10 von 200 |
+| Rückfall-Anteil | 95 % |
 | Aussagekraft | eingeschraenkt |
 
 _Nur organische Treffer gehen in Rang und Wettbewerb ein. Der Wikipedia-Rückfall verhindert leere Läufe, ist aber kein Ranking._
@@ -32,31 +32,27 @@ _Nur organische Treffer gehen in Rang und Wettbewerb ein. Der Wikipedia-Rückfal
 
 | Anbieter | Abrufe | Limit |
 |---|---|---|
-| searxng | 2 | 400 |
-| wikipedia | 43 | 300 |
+| searxng | 1 | 400 |
+| wikipedia | 22 | 300 |
 
 ## Eigene Sichtbarkeit
 
-| Suchbegriff | Rang | Vorher | Δ | Quelle |
-|---|---|---|---|---|
-| FranksFinanzcheck | 1 | – | · 0 | searxng |
+_Kein eigener Treffer in den gemessenen Anfragen._
 
 ## Wettbewerb
 
 | Domäne | Treffer | Top 3 | Ø Rang | Bester Rang |
 |---|---|---|---|---|
-| franksfinanzcheck.de | 2 | 1 | 5.5 | 1 |
-| ing.de | 1 | 1 | 1.0 | 1 |
-| bank99.at | 1 | 1 | 2.0 | 2 |
-| linkedin.com | 1 | 1 | 2.0 | 2 |
-| lexware.de | 1 | 1 | 3.0 | 3 |
-| xing.com | 1 | 1 | 3.0 | 3 |
-| lswf.de | 1 | 0 | 4.0 | 4 |
-| peaks.com | 1 | 0 | 4.0 | 4 |
-| freshfields.com | 1 | 0 | 5.0 | 5 |
-| ndr.de | 1 | 0 | 5.0 | 5 |
-| kfw.de | 1 | 0 | 6.0 | 6 |
-| sparkasse.de | 1 | 0 | 6.0 | 6 |
+| bank99.at | 1 | 1 | 1.0 | 1 |
+| ing.de | 1 | 1 | 2.0 | 2 |
+| sparkasse.de | 1 | 1 | 3.0 | 3 |
+| lexware.de | 1 | 0 | 4.0 | 4 |
+| fonio.ai | 1 | 0 | 5.0 | 5 |
+| ndr.de | 1 | 0 | 6.0 | 6 |
+| mlp-financify.de | 1 | 0 | 7.0 | 7 |
+| check24.at | 1 | 0 | 8.0 | 8 |
+| meetadam.io | 1 | 0 | 9.0 | 9 |
+| duckduckgo.com | 1 | 0 | 10.0 | 10 |
 
 ## Störungen
 

@@ -1,5 +1,5 @@
-generated_at: '2026-12-12T18:55:04Z'
-day: '2026-12-12'
+generated_at: '2026-12-13T18:27:26Z'
+day: '2026-12-13'
 mode: deterministic
 teams:
   trending:
@@ -251,33 +251,24 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'Balkonkraftwerk: Der einfache Einstieg in die Solarenergie'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Balkonkraftwerk: Der einfache Einstieg in die Solarenergie'
-    score: 0.55
-    keywords:
-    - Balkonkraftwerk
-    - Mini-Solaranlage
-    - Stecker-Solargerät
-  - topic: Günstige Internet-Tarife für Zuhause finden
-    pillar: internet-dsl
-    signal: niche_hook
-    source: topics:Günstige Internet-Tarife für Zuhause finden
-    score: 0.55
-    keywords:
-    - Internet-Tarife
-    - Zuhause
-    - Günstig
-  - topic: Günstige Kredite für deine Finanzierung finden
+  - topic: Dein Online-Banking und Kontomanagement optimieren
     pillar: konto-karten
     signal: niche_hook
-    source: topics:Günstige Kredite für deine Finanzierung finden
+    source: topics:Dein Online-Banking und Kontomanagement optimieren
     score: 0.55
     keywords:
-    - Kredite
-    - Finanzierung
-    - günstig
+    - Online-Banking
+    - Kontomanagement
+    - Optimieren
+  - topic: Günstige Kreditkarten für den Online-Einkauf
+    pillar: konto-karten
+    signal: niche_hook
+    source: topics:Günstige Kreditkarten für den Online-Einkauf
+    score: 0.55
+    keywords:
+    - Kreditkarte
+    - Online-Einkauf
+    - Günstig
   - topic: Günstigen Ratenkredit mit Bestzins sichern
     pillar: konto-karten
     signal: niche_hook
@@ -287,24 +278,34 @@ teams:
     - Kreditvergleich
     - Ratenkredit günstig
     - Umschuldung sparen
-  - topic: Jahreskosten fürs Auto minimieren
+  - topic: 'Krankenzusatzversicherung: Welche Bausteine sich lohnen'
+    pillar: versicherungen
+    signal: niche_hook
+    source: 'topics:Krankenzusatzversicherung: Welche Bausteine sich lohnen'
+    score: 0.55
+    keywords:
+    - Krankenzusatz
+    - Versicherung
+    - Zahnzusatz
+  - topic: 'Vorratsplanung im Haushalt: So kaufst du seltener und günstiger ein'
     pillar: frugalismus
     signal: niche_hook
-    source: topics:Jahreskosten fürs Auto minimieren
+    source: 'topics:Vorratsplanung im Haushalt: So kaufst du seltener und günstiger
+      ein'
     score: 0.55
     keywords:
-    - Autokosten
-    - Versicherungen
-    - Kraftstoff
-  - topic: 'Router-Position optimieren: Mehr Empfang ohne neues Gerät'
-    pillar: internet-dsl
+    - Vorrat planen
+    - Einkauf Rhythmus
+    - Lebensmittel Vorrat
+  - topic: 'Wäschetrockner: Wann die Wäscheleine wirklich günstiger ist'
+    pillar: strom-sparen
     signal: niche_hook
-    source: 'topics:Router-Position optimieren: Mehr Empfang ohne neues Gerät'
+    source: 'topics:Wäschetrockner: Wann die Wäscheleine wirklich günstiger ist'
     score: 0.55
     keywords:
-    - Router Standort
-    - WLAN Empfang verbessern
-    - WLAN Tipps
+    - Wäschetrockner Kosten
+    - Wäsche aufhängen
+    - Trockner Stromverbrauch
 live_web:
   enabled: false
   findings: []

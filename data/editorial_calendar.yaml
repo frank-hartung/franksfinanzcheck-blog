@@ -1,5 +1,5 @@
-generated_at: '2026-12-12T18:55:04Z'
-start_date: '2026-12-13'
+generated_at: '2026-12-13T18:27:26Z'
+start_date: '2026-12-14'
 cadence: Mo/Mi/Fr · 2–3 Artikel/Tag (DAUERVORGABE)
 slots:
 - date: '2026-12-14'
@@ -66,11 +66,10 @@ slots:
     – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
     statt sie automatisch zu verlängern.
 
-    - [pain_point] Policen werden automatisch verlängert und Jahr für Jahr teurer
-    – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.
+    - [niche_hook] Krankenzusatzversicherung: Welche Bausteine sich lohnen
 
-    - [news] Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das
-    erstbeste Ergebnis nimmt, lässt oft bares Geld liegen.'
+    - [pain_point] Policen werden automatisch verlängert und Jahr für Jahr teurer
+    – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.'
 - date: '2026-12-21'
   weekday: Mon
   slot: 4
@@ -98,7 +97,26 @@ slots:
 - date: '2026-12-23'
   weekday: Wed
   slot: 5
-  topic: 'Privathaftpflicht: Warum sie Pflicht ist und was sie kostet'
+  topic: DSL-Anbieter wechseln und Geld sparen
+  pillar: internet-dsl
+  source: topics
+  campaign: null
+  cta: Jetzt bei CHECK24 vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [viral_outlier] Internet und DSL wechseln: Praxis-Tipps ohne Ausfall
+
+    - [pain_point] Funklöcher in Wohnung oder Homeoffice nerven täglich – oft liegt
+    es nicht am Anbieter, sondern an Router und WLAN-Aufbau.
+
+    - [viral_outlier] Den richtigen DSL-Tarif finden: Geschwindigkeit richtig wählen
+
+    - [evergreen] Router-Position optimieren: Mehr Empfang ohne neues Gerät'
+- date: '2026-12-25'
+  weekday: Fri
+  slot: 6
+  topic: 'Hund & Katze: Lohnt sich eine Tierversicherung?'
   pillar: versicherungen
   source: topics
   campaign: kfz-wechselsaison-2027
@@ -106,8 +124,7 @@ slots:
   research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
     Fakten erfinden):
 
-    - [pain_point] Viele unterschätzen, was Hausrat im Ernstfall wirklich kostet –
-    oder zahlen umgekehrt für überhöhte Summen ohne Prüfung.
+    - [niche_hook] Krankenzusatzversicherung: Welche Bausteine sich lohnen
 
     - [pain_point] Policen werden automatisch verlängert und Jahr für Jahr teurer
     – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.
@@ -116,11 +133,77 @@ slots:
     – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
     statt sie automatisch zu verlängern.
 
-    - [evergreen] Günstige Reiseversicherungen für den Urlaub vergleichen'
-- date: '2026-12-25'
+    - [news] Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das
+    erstbeste Ergebnis nimmt, lässt oft bares Geld liegen.'
+- date: '2026-12-28'
+  weekday: Mon
+  slot: 7
+  topic: 'Geld-Vorsätze 2027: Die 8 Neujahrsziele, die wirklich funktionieren'
+  pillar: frugalismus
+  source: topics
+  campaign: null
+  cta: Jetzt bei CHECK24 vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [evergreen] 5 einfache Frugalismus-Tricks für den Alltag
+
+    - [viral_outlier] Frugalismus-Tipps: Mehr Freiheit durch klugen Verzicht
+
+    - [pain_point] Frugalismus wird oft als reiner Verzicht missverstanden – dabei
+    geht es um bewussten Konsum, nicht um Askese.
+
+    - [niche_hook] Vorratsplanung im Haushalt: So kaufst du seltener und günstiger
+    ein'
+- date: '2026-12-30'
+  weekday: Wed
+  slot: 8
+  topic: 'Geschenkkarten: Worauf du beim Aufladen achtest'
+  pillar: konto-karten
+  source: topics
+  campaign: null
+  cta: Jetzt bei CHECK24 vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [trending] Kontoführungsgebühren und Bedingungen für kostenlose Girokonten ändern
+    sich bei vielen Banken deutlich häufiger als früher – ein Vergleich lohnt sich
+    inzwischen öfter als nur beim Kontowechsel.
+
+    - [pain_point] Kontoführungsgebühren steigen oft schleichend – wer nicht jährlich
+    vergleicht, zahlt für Leistungen, die es anderswo gratis gibt.
+
+    - [evergreen] Kostenloses Girokonto ohne Gebühren finden
+
+    - [viral_outlier] Haushaltsbuch führen: App, Excel oder Papier?'
+- date: '2027-01-01'
   weekday: Fri
-  slot: 6
-  topic: 'Umzug: Diese Versicherungen und Verträge musst du ummelden'
+  slot: 9
+  topic: 'Altersvorsorge: Die besten Wege für deine Rente'
+  pillar: konto-karten
+  source: topics
+  campaign: null
+  cta: Jetzt bei CHECK24 vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [pain_point] Kontoführungsgebühren steigen oft schleichend – wer nicht jährlich
+    vergleicht, zahlt für Leistungen, die es anderswo gratis gibt.
+
+    - [trending] Kontoführungsgebühren und Bedingungen für kostenlose Girokonten ändern
+    sich bei vielen Banken deutlich häufiger als früher – ein Vergleich lohnt sich
+    inzwischen öfter als nur beim Kontowechsel.
+
+    - [trending] Bei Tagesgeld und Zinsangeboten lohnt sich aktuell besonders der
+    genaue Blick auf Lockangebote mit befristeten Neukunden-Zinsen, die nach wenigen
+    Monaten wieder fallen.
+
+    - [niche_hook] Günstige Kreditkarten für den Online-Einkauf'
+- date: '2027-01-04'
+  weekday: Mon
+  slot: 10
+  topic: 'Winterreifen-Pflicht 2026: Zahlt die Kaskoversicherung bei einem Unfall
+    auf Sommerreifen?'
   pillar: versicherungen
   source: topics
   campaign: kfz-wechselsaison-2027
@@ -139,32 +222,30 @@ slots:
     erstbeste Ergebnis nimmt, lässt oft bares Geld liegen.
 
     - [evergreen] Günstige Reiseversicherungen für den Urlaub vergleichen'
-- date: '2026-12-28'
-  weekday: Mon
-  slot: 7
-  topic: Versicherungen für dein Fahrzeug und dich
-  pillar: versicherungen
+- date: '2027-01-06'
+  weekday: Wed
+  slot: 11
+  topic: 'Lebensmittel retten: So wirfst du weniger weg'
+  pillar: frugalismus
   source: topics
-  campaign: kfz-wechselsaison-2027
-  cta: Jetzt Kfz-Versicherung vergleichen
+  campaign: null
+  cta: Jetzt bei CHECK24 vergleichen
   research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
     Fakten erfinden):
 
-    - [pain_point] Policen werden automatisch verlängert und Jahr für Jahr teurer
-    – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.
+    - [niche_hook] Vorratsplanung im Haushalt: So kaufst du seltener und günstiger
+    ein
 
-    - [evergreen] Günstige Reiseversicherungen für den Urlaub vergleichen
+    - [evergreen] 5 einfache Frugalismus-Tricks für den Alltag
 
-    - [pain_point] Viele unterschätzen, was Hausrat im Ernstfall wirklich kostet –
-    oder zahlen umgekehrt für überhöhte Summen ohne Prüfung.
+    - [viral_outlier] Frugalismus-Tipps: Mehr Freiheit durch klugen Verzicht
 
-    - [news] Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende
-    – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
-    statt sie automatisch zu verlängern.'
-- date: '2026-12-30'
-  weekday: Wed
-  slot: 8
-  topic: Wie du mit einem Budget-App deine Ausgaben kontrollieren kannst
+    - [pain_point] Frugalismus wird oft als reiner Verzicht missverstanden – dabei
+    geht es um bewussten Konsum, nicht um Askese.'
+- date: '2027-01-08'
+  weekday: Fri
+  slot: 12
+  topic: SparTipps für den Alltag
   pillar: frugalismus
   source: topics
   campaign: null
@@ -179,94 +260,5 @@ slots:
     - [pain_point] Frugalismus wird oft als reiner Verzicht missverstanden – dabei
     geht es um bewussten Konsum, nicht um Askese.
 
-    - [niche_hook] Jahreskosten fürs Auto minimieren'
-- date: '2027-01-01'
-  weekday: Fri
-  slot: 9
-  topic: Günstige Angebote für Internet und TV
-  pillar: internet-dsl
-  source: topics
-  campaign: null
-  cta: Jetzt bei CHECK24 vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
-
-    - [niche_hook] Günstige Internet-Tarife für Zuhause finden
-
-    - [pain_point] Viele zahlen für Internet-Bandbreite, die sie nie nutzen – die
-    Rechnung bleibt hoch, der Speed trotzdem mau.
-
-    - [viral_outlier] Internet und DSL wechseln: Praxis-Tipps ohne Ausfall
-
-    - [trending] Beim Internet-Tarif zahlen viele Haushalte für mehr Bandbreite, als
-    sie im Alltag tatsächlich nutzen – ein realistischer Bedarfscheck spart oft mehr
-    als der reine Anbieterwechsel.'
-- date: '2027-01-04'
-  weekday: Mon
-  slot: 10
-  topic: 'Tagesgeld-Hopping 2026: Lohnt sich der Zins-Wechsel für Neukunden noch?'
-  pillar: konto-karten
-  source: topics
-  campaign: null
-  cta: Jetzt bei CHECK24 vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
-
-    - [trending] Bei Tagesgeld und Zinsangeboten lohnt sich aktuell besonders der
-    genaue Blick auf Lockangebote mit befristeten Neukunden-Zinsen, die nach wenigen
-    Monaten wieder fallen.
-
-    - [pain_point] Kreditkarten mit Gebühren und Fremdwährungsentgelt fressen im Urlaub
-    unbemerkt Geld – ein Kostenvergleich lohnt sich vor jeder Reise.
-
-    - [trending] Kontoführungsgebühren und Bedingungen für kostenlose Girokonten ändern
-    sich bei vielen Banken deutlich häufiger als früher – ein Vergleich lohnt sich
-    inzwischen öfter als nur beim Kontowechsel.
-
-    - [pain_point] Kontoführungsgebühren steigen oft schleichend – wer nicht jährlich
-    vergleicht, zahlt für Leistungen, die es anderswo gratis gibt.'
-- date: '2027-01-06'
-  weekday: Wed
-  slot: 11
-  topic: Jahresvergleich für deine Versicherungen
-  pillar: versicherungen
-  source: topics
-  campaign: kfz-wechselsaison-2027
-  cta: Jetzt Kfz-Versicherung vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
-
-    - [evergreen] Günstige Reiseversicherungen für den Urlaub vergleichen
-
-    - [pain_point] Policen werden automatisch verlängert und Jahr für Jahr teurer
-    – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.
-
-    - [pain_point] Viele unterschätzen, was Hausrat im Ernstfall wirklich kostet –
-    oder zahlen umgekehrt für überhöhte Summen ohne Prüfung.
-
-    - [news] Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende
-    – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
-    statt sie automatisch zu verlängern.'
-- date: '2027-01-08'
-  weekday: Fri
-  slot: 12
-  topic: Kfz-Versicherung vergleichen und sparen
-  pillar: versicherungen
-  source: topics
-  campaign: kfz-wechselsaison-2027
-  cta: Jetzt Kfz-Versicherung vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
-
-    - [pain_point] Policen werden automatisch verlängert und Jahr für Jahr teurer
-    – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.
-
-    - [news] Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende
-    – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
-    statt sie automatisch zu verlängern.
-
-    - [evergreen] Günstige Reiseversicherungen für den Urlaub vergleichen
-
-    - [trending] Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende
-    – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
-    statt sie automatisch zu verlängern.'
+    - [niche_hook] Vorratsplanung im Haushalt: So kaufst du seltener und günstiger
+    ein'
