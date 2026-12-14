@@ -1,28 +1,8 @@
 {
- "stand": "2026-12-13T22:33:52.630561+02:00",
+ "stand": "2026-12-15T01:40:42.702138+02:00",
  "rankings": [
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Einkauf Rhythmus",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Elektromobilität",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -152,19 +132,39 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Entwicklung",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Essensplan Woche",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "searxng",
+   "quelle": "wikipedia",
    "sichtbar": false
   },
   {
    "anfrage": "FranksFinanzcheck",
    "eigener_rang": 0,
-   "vorher": 1,
+   "vorher": 0,
    "delta": 0,
    "titel": "",
    "url": "",
