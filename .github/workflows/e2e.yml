@@ -198,6 +198,13 @@ jobs:
       - name: Werkzeuge – Rechenkern und Produktvertrag
         run: npm run test:werkzeuge
 
+      # Eigene Zeile mit eigenem Namen (Befund P3, 13.12.2026): Die Suite
+      # tools/ff-rechner.test.cjs stand im Repo, lief aber in keinem Workflow.
+      # Ein falsch rechnender Rechner ist eine falsche Finanzauskunft – der
+      # Test gehört sichtbar in die Prüfkette, nicht als Anhängsel.
+      - name: Ratgeber-Rechner – Rechenkern (alle fünf Typen, Zahlen-Notation)
+        run: npm run test:rechner
+
       - name: Website bauen
         uses: ./.github/actions/hugo-build
         with:

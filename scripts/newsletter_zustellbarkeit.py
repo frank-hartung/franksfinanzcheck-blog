@@ -1243,7 +1243,7 @@ def _selftest() -> int:
                    "status": "dispatched", "http": 204, "versuche": 1, "warum": None}
         eintrag.update(letzte_digest)
         return {"ok": True, "kv": "ok",
-                "takt": {"crons": ["30 4 * * TUE,FRI", "5 5 * * TUE,FRI", "17 * * * *"],
+                "takt": {"crons": ["30 4 * * TUE,FRI", "5 5 * * TUE,FRI", "37 * * * *"],
                          "letzte": {"digest": eintrag}}}
 
     global AUFLOESER, NETZ_RUF

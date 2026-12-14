@@ -151,6 +151,21 @@ Drei Dinge sind daraus geworden:
 > dort ein Element ersetzt (CSS statt Knoten, Textknoten statt `<span>`), oder
 > das Feature wird kleiner. 1200 ist das Ziel, 1400 die Wand.
 
+**Nachtrag 14.12.2026 – der Lauf war wieder rot, geheilt ohne Budgetänderung.**
+`/pillar/strom-sparen/` lag zur Laufzeit bei **1202** Elementen (Ziel 1200) –
+genau an einer Stelle zu viel: `<span class="ff-pc-card__cover">` war eine
+reine Hülle um `<picture>`. Die Klasse sitzt jetzt direkt auf `<picture>`
+(CSS unverändert: `display: block; overflow: hidden`), ein Element weniger je
+Karte – **1202 → 1169** auf dem Strom-Ratgeber (1128 → 1095 ausgeliefert),
+schwerste Seite bleibt `/posts/2026-08-12-dein-haus-sicher-…/` mit 1199.
+`layout_audit.py` ist wieder grün (die Element-Frühwarnung 1100 auf
+`/pillar/strom-sparen/` ist mit weg). Der Rückbau ist festgehalten in
+`scripts/tests/test_dom_audit.py` (`test_keine_span_huelle_um_das_karten_cover`:
+Markup im Template, Klasse auf `<picture>`, Fallback bleibt ein `<span>`,
+CSS-Regel trägt `display:block` und `overflow:hidden`).
+`layouts/pillar/single.html` steht unter dem Integritäts-Siegel (Klasse FEST):
+neu signiert mit `--heal`, Herkunft im Lock.
+
 ---
 
 ## 2. Wurzelursachen von #338 (alle fünf behoben)

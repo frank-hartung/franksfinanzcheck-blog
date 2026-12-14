@@ -325,7 +325,7 @@ class WorkerRegelTest(unittest.TestCase):
         eintrag.update(digest)
         return json.dumps({"ok": True, "kv": "ok",
                            "takt": {"crons": ["30 4 * * TUE,FRI", "5 5 * * TUE,FRI",
-                                              "17 * * * *"],
+                                              "37 * * * *"],
                                     "letzte": {"digest": eintrag}}})
 
     def test_alter_worker_ohne_takt_ist_fund(self):

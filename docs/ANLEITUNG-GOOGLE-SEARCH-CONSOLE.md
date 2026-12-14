@@ -463,6 +463,49 @@ Der Wochenlauf (`gsc-abdeckung-woche.yml`) ruft das Blatt montags auf und
 schreibt es in die Lauf-Zusammenfassung; die Wache läuft dort **ohne**
 `--wache`, weil ein Bericht nicht rot werden soll – der Befund steht im Text.
 
+### 10.1d Rollenpaar-Wiedervorlage: belegt neu bewerten statt blind verlängern
+
+Seit 14.12.2026 (`scripts/rollenpaar_neubewertung.py`, Vorgang WF-54C4 / #1542)
+läuft vor der fail-closed-Wache `konsolidierung.py --rollenpaare` eine Stufe,
+die eine **abgelaufene** Wiedervorlage eines dokumentierten Rollenpaares neu
+bewertet – nach denselben Regeln, die die Wache prüft, und mit dem Namen
+`KI-Autopilot` (Betriebsmodell).
+
+Der Anlass: Die Wiedervorlage des Paares Kontrollpfad/Jahresplan lief am
+12.12.2026 ab, während der GSC-Import vom 14.11. bis 12.12. auslag. Der Deploy
+wurde am 13.12. um 02:58 UTC rot, obwohl sich an den Seiten nichts geändert
+hatte. Die Frist zu verlängern oder die Wache zu lockern hätte eine Prüfung
+behauptet, die nicht stattgefunden hat.
+
+Die Stufe schreibt **nur**, wenn alle drei Bedingungen stehen:
+
+| Bedingung | Warum |
+|---|---|
+| **Frische Messung:** `data/gsc/meta.json` trägt `status: ok`, der Stand ist höchstens `BEOBACHTUNG_FRIST_TAGE` (14) Tage alt, `top_seiten_28t.json` ist lesbar | Ein dunkles Fenster ist kein Beweis. Ohne frische Messung bleibt das Register unverändert und die Wache rot. |
+| **Belegte Trennung:** keine gemeinsamen Zwischenüberschriften, höchstens `SCHWELLE_STRUKTUR` wörtliche Sätze, Rollenlink in beide Richtungen, Eigentümer gesetzt | Dieselbe Rechnung wie die Wache – nicht weniger. |
+| **Regel F bleibt unzulässig** (`konsolidierung.urteil` in beide Richtungen) | Wäre eine Zusammenführung zulässig, ist eine Konsolidierung zu prüfen – das ist eine Entscheidung, keine Frist. Dann schreibt die Stufe nichts und meldet den Befund. |
+
+Dazu kommt: Im Altmodus (`data/betriebsmodell.yaml`: `modus:
+herausgeber-freigabe`) entscheidet keine Maschine; die Stufe meldet und lässt
+das Gate zuständig. Die neue Frist ist die SLA des Prioritätsniveaus aus
+derselben Quelle wie im Register (`SLA_TAGE["P2"]` = 30 Tage) – keine eigene
+Zahl. Jede Neubewertung wird append-only protokolliert in
+`data/gsc/abdeckung/rollenpaar_neubewertung.jsonl` (vorherige Frist, neue Frist,
+Messstand, gerechnete Belege).
+
+```bash
+python3 scripts/rollenpaar_neubewertung.py            # Trockenlauf
+python3 scripts/rollenpaar_neubewertung.py --anwenden # schreiben (Workflows)
+python3 scripts/rollenpaar_neubewertung.py --selftest # 19 Fixtures, festes Datum
+```
+
+Die Stufe steht in `blog-health-daily.yml` und `deploy.yml` **vor** der Wache,
+mit eigenem Selbsttest davor; ihr Schreibfehler wird nicht verschluckt (kein
+`|| true`). Der Blustradius-Eintrag in `data/blustradius-deploy.yml` erklärt
+beide Schritte, und `governance_contract.py` führt das Werkzeug in `GUARDS`
+(C6), damit der Selbsttest vertraglich läuft. Ein Fehler der Stufe wird vom
+zentralen Alarm der Klasse `rollenpaar-wache` zugeordnet.
+
 ### 10.2 Verlinkung schreiben – warum nur die „Weiterlesen“-Zeile
 
 `--verlinkung --apply` hängt neue Links ausschließlich an die kuratierte Zeile

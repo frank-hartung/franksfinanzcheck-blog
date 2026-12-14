@@ -3,7 +3,8 @@
 
 Sichert die sechs gehärteten Fehler- und Sicherheitsklassen dauerhaft ab:
   1. XML-Härtung (`safe_xml.py`): Billion-Laughs, XXE, externe DTD, Größenlimit
-  2. Netz-/SSRF-/LFI-Schutz (`net_safety.py`, Adapter, `render.mjs`)
+  2. Netz-/SSRF-/LFI-Schutz (`net_safety.py`, Adapter, `render.mjs`) –
+     inklusive Credential-Abfluss über Weiterleitungen (Befund P2, 13.12.2026)
   3. Laufzeitfehler `F823` (`UnboundLocalError: re`) in `engine_generate.py`
   4. Keyword-Splitting-Bug (`r"[,\\n;]"` -> `r"[,\n;]"`) in `keyword_optimizer.py`
   5. URL-Host-Spoofing-Abwehr in `pinterest_plan_guard.py` (`url_host.py`)
@@ -82,6 +83,54 @@ class NetSafetyUndSsrfTests(unittest.TestCase):
             handler.redirect_request(
                 start, None, 302, "Found", {}, "http://127.0.0.1:5678/"
             )
+
+    def test_weiterleitung_gibt_nie_berechtigungen_an_fremde_hosts_weiter(self):
+        """Befund P2 (13.12.2026): urllib kopiert Kopfzeilen mit.
+
+        Ein Secret (`Authorization`, `X-FF-Key`, `Cookie`, …) darf einen
+        Origin- oder Schemawechsel NIE mitmachen. Der harmlose Rest der
+        Kopfzeilen bleibt erhalten – ein öffentliches Weiterleitungsziel darf
+        die Anfrage nicht kaputtmachen.
+        """
+        handler = net_safety._SichererRedirectHandler(erlaube_loopback=True)
+        mit_secret = urllib.request.Request(
+            "https://93.184.216.34/start",
+            headers={"Authorization": "Bearer geheim", "X-FF-Key": "auch-geheim",
+                     "Cookie": "sitzung=1", "Accept": "application/json"},
+        )
+
+        # 1) Fremder Host: alle Berechtigungen weg, Accept bleibt.
+        fremd = handler.redirect_request(
+            mit_secret, None, 302, "Found", {}, "https://93.184.216.35/ziel")
+        kopf = {str(k).lower(): v for k, v in (fremd.headers or {}).items()}
+        for verboten in ("authorization", "x-ff-key", "cookie"):
+            self.assertNotIn(verboten, kopf,
+                             f"{verboten} wurde an einen fremden Host weitergegeben")
+        self.assertEqual(kopf.get("accept"), "application/json")
+
+        # 2) Gleicher Origin: Berechtigung bleibt (kein Bruch bestehender Aufrufe).
+        gleich = handler.redirect_request(mit_secret, None, 302, "Found", {}, "/ziel")
+        kopf_gleich = {str(k).lower(): v for k, v in (gleich.headers or {}).items()}
+        self.assertEqual(kopf_gleich.get("authorization"), "Bearer geheim")
+        self.assertEqual(kopf_gleich.get("x-ff-key"), "auch-geheim")
+
+        # 3) Schemawechsel http -> https zählt als Wechsel.
+        http_req = urllib.request.Request(
+            "http://example.org/start", headers={"Authorization": "Bearer geheim"})
+        wechsel = handler.redirect_request(
+            http_req, None, 301, "Moved", {}, "https://93.184.216.36/ziel")
+        kopf_wechsel = {str(k).lower(): v for k, v in (wechsel.headers or {}).items()}
+        self.assertNotIn("authorization", kopf_wechsel)
+
+        # 4) Die Zielprüfung bleibt davor: ein Loopback-Ziel wird weiter blockiert.
+        with self.assertRaises(net_safety.UnsicheresZielFehler):
+            handler.redirect_request(mit_secret, None, 302, "Found", {},
+                                     "http://127.0.0.1:8765/health")
+
+        # 5) Sicherheitsfunktion direkt: entfernt genau die Berechtigungen.
+        rest = net_safety.entferne_credentials(
+            {"Authorization": "x", "Cookie": "y", "X-FF-Key": "z", "Accept": "*/*"})
+        self.assertEqual(rest, {"Accept": "*/*"})
 
     def test_adapter_weisen_datei_und_metadaten_urls_ab(self):
         import agent_reach_research

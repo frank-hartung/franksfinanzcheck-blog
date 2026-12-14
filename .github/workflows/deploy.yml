@@ -747,12 +747,33 @@ jobs:
           python3 scripts/konsolidierung.py --selftest
           python3 scripts/ci_tests.py --titel "Konsolidierung – Tests" -- \
             python3 -m unittest scripts.tests.test_konsolidierung
+          # Die Neubewertung der Rollenpaar-Wiedervorlage (WF-54C4 / #1542)
+          # hat einen eigenen Vertragstest: Sie darf nicht verlängern, was sie
+          # nicht mit frischer Messung belegen kann, und sie muss vor der
+          # fail-closed-Wache stehen.
+          python3 scripts/ci_tests.py --titel "Rollenpaar-Neubewertung – Tests" -- \
+            python3 -m unittest scripts.tests.test_rollenpaar_neubewertung
 
       # Die Alternative zur Konsolidierung bleibt ein hartes Gate: Für jedes
       # Rollenpaar müssen Struktur, Entscheidung, Frist und Rollenlinks stehen.
       # Eigener Schritt seit #1216: Ein überfälliger Redaktionsentscheid darf
       # nicht als defekter Selbsttest oder API-Key-Problem fehlklassifiziert
       # werden. Der Schutz wird dadurch weder abgeschwächt noch umgangen.
+      #
+      # SELBSTHEILUNG VOR DER WACHE (Dauerheilung 14.12.2026, WF-54C4 / #1542):
+      # Am 13.12.2026 um 02:58 UTC brach die Auslieferung ab, weil die
+      # Wiedervorlage des Paares Kontrollpfad/Jahresplan am 12.12. ablief –
+      # während der GSC-Import vom 14.11. bis 12.12. auslag und es keine frische
+      # Messung gab. `rollenpaar_neubewertung.py --anwenden` rechnet die
+      # Rollentrennung VOR dieser Wache nach denselben Regeln nach und schreibt
+      # nur mit frischer Messung und nur im KI-Autopilot eine neue, datierte
+      # Entscheidung ins Register. Ohne frische Messung ändert sie nichts, und
+      # die Wache darunter bleibt unverändert fail-closed. Der Selbsttest
+      # beweist, dass sie nicht verlängert, was sie nicht belegen kann.
+      - name: Rollenpaare – Selbsttest der Neubewertung (muss lauffähig sein)
+        run: python3 scripts/rollenpaar_neubewertung.py --selftest
+      - name: Rollenpaare – fällige Wiedervorlage belegt neu bewerten
+        run: python3 scripts/rollenpaar_neubewertung.py --anwenden
       - name: Rollenpaare – Struktur, Wiedervorlage und Rollenlinks (fail-closed)
         run: python3 scripts/konsolidierung.py --rollenpaare
 

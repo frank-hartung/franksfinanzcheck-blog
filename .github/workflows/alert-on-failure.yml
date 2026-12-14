@@ -659,7 +659,13 @@ jobs:
             const rollenpaarWache =
               (wfName === 'Blog-Gesundheits-Check (täglich)' || wfName === 'Deploy auf GitHub Pages') &&
               (ersteFehlerzeile === 'Run python3 scripts/konsolidierung.py --rollenpaare' ||
-               ersteFehlerzeile === 'Rollenpaare – Struktur, Wiedervorlage und Rollenlinks (fail-closed)');
+               ersteFehlerzeile === 'Rollenpaare – Struktur, Wiedervorlage und Rollenlinks (fail-closed)' ||
+               // WF-54C4 / #1542 (14.12.2026): Die Neubewertung steht seit
+               // 14.12. direkt VOR der Wache. Scheitert sie (Werkzeugfehler
+               // oder Schreibfehler), ist das dieselbe Familie – kein
+               // API-Key-Problem, sondern eine Rollenpaar-Frage.
+               ersteFehlerzeile === 'Rollenpaare – Selbsttest der Neubewertung (muss lauffähig sein)' ||
+               ersteFehlerzeile === 'Rollenpaare – fällige Wiedervorlage belegt neu bewerten');
             // Vor dem eigenen Rollenpaar-Schritt bündelte der Deploy unter
             // diesem Namen Selbsttests, Quellen, Unit-Tests UND Rollenpaare.
             // Aus dem Namen allein ist die Ursache nicht beweisbar.
@@ -1087,7 +1093,7 @@ jobs:
                 ? [
                     '1. **Rollenpaar-Prüfung rot:** Der Schritt misst Seitenstruktur, dokumentierte Entscheidung, Wiedervorlage, Eigentümer, Rollenlinks und Nachfrage. Ein roter Schritt allein beweist noch nicht, welcher dieser Befunde oder ob ein Werkzeugfehler vorliegt.',
                     '2. Das Schrittlog öffnen oder lokal `python3 scripts/konsolidierung.py --rollenpaare --json` ausführen. Bei einem Werkzeugfehler zusätzlich `python3 scripts/konsolidierung.py --selftest` und die Fehlermeldung prüfen.',
-                    '3. Eine überfällige Wiedervorlage in `data/gsc/abdeckung/entscheidungen.yaml` braucht eine tatsächlich belegte redaktionelle Neubewertung. Fristen nicht bloß verlängern und fehlende Rollenlinks oder Nachfragebelege nicht als erledigt behaupten.',
+                    '3. Eine überfällige Wiedervorlage in `data/gsc/abdeckung/entscheidungen.yaml` braucht eine tatsächlich belegte redaktionelle Neubewertung. Fristen nicht bloß verlängern und fehlende Rollenlinks oder Nachfragebelege nicht als erledigt behaupten. Seit 14.12.2026 läuft dafür `python3 scripts/rollenpaar_neubewertung.py --anwenden` VOR der Wache: Sie schreibt nur mit frischer GSC-Messung (`data/gsc/meta.json`, Stand ≤ 14 Tage) und nur im KI-Autopilot; ohne frische Messung bleibt das Register unverändert. Selbsttest: `python3 scripts/rollenpaar_neubewertung.py --selftest`.',
                     '4. Anschließend den nächsten erfolgreichen Lauf auf `main` abwarten. Ein Neustart oder ein lokaler Test allein ist kein Produktionsnachweis.'
                   ]
               : runbookKlasse === 'weiterleitungen-gate'

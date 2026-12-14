@@ -5,10 +5,12 @@
  * ein Formular mit data-ff-rechner, data-typ, Pflichtfeldern mit
  * data-feld und einem Ergebnisbereich data-ff-rechner-ergebnis).
  *
- * DREI TYPEN (Konkurrenz-Parität Finanztip /rechner/, in Franks
+ * FÜNF TYPEN (Konkurrenz-Parität Finanztip /rechner/, in Franks
  * Kern-Nischen):
  *   notgroschen    – 3–6 Monatsausgaben als Ziel + Sparraten
+ *   budget-503020  – 50/30/20-Aufteilung + Fixkostenquote
  *   strom-abschlag – fairer Monatsabschlag aus Verbrauch + Preisen
+ *   gas-abschlag   – dasselbe für Gas
  *   dsl-effektiv   – Effektivpreis über die Laufzeit inkl. Bonus
  *
  * QUALITÄTS-VERTRAG (CLAUDE.md / PRODUCT.md):
@@ -17,7 +19,8 @@
  *   * Keine Frameworks, kein Build. Skript lädt deferred.
  *   * Barrierefrei: echtes <form>, <label>, Enter funktioniert,
  *     Ergebnis landet in aria-live="polite".
- *   * Eingaben: deutsche Notation („1.500" und „37,5" verstehen).
+ *   * Eingaben: deutsche UND englische Notation („1.500", „37,5", „36.8") –
+ *     mehrdeutige Eingaben werden abgelehnt, nicht geraten (siehe zuZahl).
  *   * Ausgaben NIEMALS als innerHTML aus Nutzereingaben – alle Werte
  *     laufen durch Number() und toLocaleString('de-DE').
  *
@@ -30,14 +33,76 @@
 
   /* ---------- Zahl-Helfer (deutsche Notation) ---------- */
 
+  /**
+   * Wandelt Nutzereingaben in eine Zahl – deutsch UND englisch, ohne Raten.
+   *
+   * BEFUND 13.12.2026 (P2): Vorher wurden ALLE Punkte gelöscht. „36.8 ct/kWh“
+   * wurde damit zu 368 – der Rechner zeigte in einem 4.000-kWh-Beispiel
+   * 1.238,67 € statt 134,67 € Monatsabschlag. Eine falsche Finanzauskunft
+   * ist teurer als eine abgelehnte Eingabe. Deshalb gelten jetzt feste
+   * Regeln:
+   *
+   *   „1.500“  „12.345,60“  „1.234.567“  → Punkt = Tausendertrenner
+   *   „37,5“   „36,8“       „1.500,25“   → Komma = Dezimalzeichen
+   *   „36.8“   „1,234.56“   „1500.25“    → Punkt = Dezimalzeichen (englisch)
+   *   „1,500.25“                          → letztes Zeichen zählt: 1500,25
+   *   „1.500.25“ „1.5.0“ „1 500“          → mehrdeutig/kaputt ⇒ NaN
+   *
+   * Mehrdeutig heißt: mehrere Punkte, die KEINE 3er-Gruppen bilden,
+   * Buchstaben, Leerzeichen, mehrere Minus. Dann rechnet der Rechner nicht
+   * (die Oberfläche sagt „Bitte fülle die Felder aus“) – statt eine Zahl zu
+   * erfinden.
+   */
   function zuZahl(roh) {
     if (typeof roh === 'number') return isFinite(roh) ? roh : NaN;
     var s = String(roh == null ? '' : roh).trim();
     if (!s) return NaN;
-    // „1.500" (Tausender) und „37,5" (Komma) verstehen:
-    s = s.replace(/\./g, '').replace(',', '.');
+    // Erlaubt: Ziffern, ein Minus am Anfang, Punkt, Komma, höchstens ein €.
+    // Ein Leerzeichen/eine geschützte Lücke als Tausendertrenner („1 500“)
+    // wäre mehrdeutig – dann lieber keine Zahl als eine geratene.
+    s = s.replace(/€\s*$/, '').trim();
+    if (!/^-?[0-9.,]+$/.test(s)) return NaN;
+    var negativ = s.charAt(0) === '-';
+    if (negativ) s = s.slice(1);
+    if (!s || s.indexOf('-') !== -1) return NaN;
+
+    var hatPunkt = s.indexOf('.') !== -1;
+    var hatKomma = s.indexOf(',') !== -1;
+
+    if (hatPunkt && hatKomma) {
+      // Das ZULETZT stehende Zeichen ist das Dezimalzeichen.
+      var letzterPunkt = s.lastIndexOf('.');
+      var letztesKomma = s.lastIndexOf(',');
+      if (letzterPunkt > letztesKomma) {
+        // 1,234.56 → Punkt dezimal, Komma trennt Tausender (3er-Gruppen).
+        if (!/^\d{1,3}(,\d{3})*\.\d+$/.test(s)) return NaN;
+        s = s.replace(/,/g, '');
+      } else {
+        // 1.234,56 → Komma dezimal, Punkt trennt Tausender (3er-Gruppen).
+        if (!/^\d{1,3}(\.\d{3})*,\d+$/.test(s)) return NaN;
+        s = s.replace(/\./g, '').replace(',', '.');
+      }
+    } else if (hatKomma) {
+      if (!/^\d{1,3}(\.\d{3})*,\d+$/.test(s) && !/^\d+,\d+$/.test(s)) return NaN;
+      s = s.replace(/\./g, '').replace(',', '.');
+    } else if (hatPunkt) {
+      var gruppen = s.split('.');
+      var nurGruppen = gruppen.length > 1
+        && gruppen[0].length >= 1 && gruppen[0].length <= 3
+        && gruppen.slice(1).every(function (g) { return g.length === 3; });
+      if (nurGruppen) {
+        // 1.500 / 12.345.678 → Tausendertrenner.
+        s = s.replace(/\./g, '');
+      } else {
+        // 36.8 / 1500.25 → englisches Dezimalzeichen. Mehr als ein Punkt
+        // ohne 3er-Gruppen ist kaputt (1.5.0).
+        if (gruppen.length > 2) return NaN;
+        if (!/^\d+\.\d+$/.test(s)) return NaN;
+      }
+    }
     var n = Number(s);
-    return isFinite(n) ? n : NaN;
+    if (!isFinite(n)) return NaN;
+    return negativ ? -n : n;
   }
 
   function euro(n, nachkommastellen) {
