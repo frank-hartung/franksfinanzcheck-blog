@@ -8,7 +8,7 @@ _Stand 2026-12-14 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 |---|---|
 | Offene Befunde | 356 |
 | Seiten betroffen | 96 (davon live: 42) |
-| Text seit dem Befund geändert | 215 |
+| Text seit dem Befund geändert | 218 |
 | Altbestand ohne Fassungs-Hash | 5 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
 | Entfallen (Beitrag entfernt, s. data/faktenfrische_entfernt.yaml) | 3 |
@@ -35,7 +35,7 @@ _Stand 2026-12-14 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 220 von 356 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 223 von 356 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -1521,6 +1521,22 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9c5588a2756c7e523d8
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a94cc3c5c90095a1e19f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
+### `2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel` · nicht im Live-Bestand · 3 Befund(e)
+
+Seite: `2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `0cd9f24f18195a9b4004` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Warnung vor einer 12-monatigen automatischen Verlängerung lässt den aktuellen Regulierungsrahmen der „Unternehmenspflichten“ aus, der verbraucherschützende Regeln für Vertragslaufzeiten vorgibt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `9f0b00856f3471d07cd7` | praezision | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Empfehlung zur Router-Nutzung vernachlässigt die technische Systemgrenze des „passiven Netzabschlusspunkts“, der für die rechtliche Durchsetzung der Routerfreiheit maßgeblich ist. | [Quelle](https://www.heise.de/news/EU-Parlament-Binnenmarktausschuss-staerkt-Routerfreiheit-nur-unverbindlich-11558284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag) |
+| `d2c7a0afbb2782c2ec37` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Bei der Erörterung von Kündigungsfolgen fehlt der Hinweis auf die gesetzliche „Grundversorgung“, die den unterbrechungsfreien Internetzugang beim Anbieterwechsel absichert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0cd9f24f18195a9b4004 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9f0b00856f3471d07cd7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d2c7a0afbb2782c2ec37 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
 ### `2026-10-28-dsl-und-internet-flat-guenstig-sichern` · nicht im Live-Bestand · 5 Befund(e)
 
 Seite: `2026-10-28-dsl-und-internet-flat-guenstig-sichern`
@@ -1663,22 +1679,6 @@ Seite: `2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern`
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b62fb8e8af2cfc216633 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden fe2033d2d4306ce9e954 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel` · nicht im Live-Bestand · 3 Befund(e)
-
-Seite: `2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `0cd9f24f18195a9b4004` | luecke | 2 T | Text unverändert seit dem Befund | Die Warnung vor einer 12-monatigen automatischen Verlängerung lässt den aktuellen Regulierungsrahmen der „Unternehmenspflichten“ aus, der verbraucherschützende Regeln für Vertragslaufzeiten vorgibt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `9f0b00856f3471d07cd7` | praezision | 2 T | Text unverändert seit dem Befund | Die Empfehlung zur Router-Nutzung vernachlässigt die technische Systemgrenze des „passiven Netzabschlusspunkts“, der für die rechtliche Durchsetzung der Routerfreiheit maßgeblich ist. | [Quelle](https://www.heise.de/news/EU-Parlament-Binnenmarktausschuss-staerkt-Routerfreiheit-nur-unverbindlich-11558284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag) |
-| `d2c7a0afbb2782c2ec37` | luecke | 2 T | Text unverändert seit dem Befund | Bei der Erörterung von Kündigungsfolgen fehlt der Hinweis auf die gesetzliche „Grundversorgung“, die den unterbrechungsfreien Internetzugang beim Anbieterwechsel absichert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0cd9f24f18195a9b4004 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9f0b00856f3471d07cd7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden d2c7a0afbb2782c2ec37 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-09-21-tierkrankenversicherung-hund-katze-kosten` · nicht im Live-Bestand · 3 Befund(e)

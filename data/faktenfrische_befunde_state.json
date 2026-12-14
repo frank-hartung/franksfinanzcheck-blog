@@ -1,11 +1,11 @@
 {
-  "erzeugt": "2026-12-14T21:43:16Z",
+  "erzeugt": "2026-12-14T23:39:27Z",
   "stichtag": "2026-12-14",
   "offen": 356,
   "seiten": 96,
   "live_seiten": 42,
   "live_befunde": 132,
-  "ueberholt": 215,
+  "ueberholt": 218,
   "ohne_fassung": 5,
   "seite_fehlt": 0,
   "entfallen": 3,
@@ -2487,6 +2487,39 @@
       "nicht_entscheidbar_grund": ""
     },
     {
+      "slug": "2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel",
+      "id": "0cd9f24f18195a9b4004",
+      "typ": "luecke",
+      "text": "Die Warnung vor einer 12-monatigen automatischen Verlängerung lässt den aktuellen Regulierungsrahmen der „Unternehmenspflichten“ aus, der verbraucherschützende Regeln für Vertragslaufzeiten vorgibt.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "alter_tage": 2,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel",
+      "id": "9f0b00856f3471d07cd7",
+      "typ": "praezision",
+      "text": "Die Empfehlung zur Router-Nutzung vernachlässigt die technische Systemgrenze des „passiven Netzabschlusspunkts“, der für die rechtliche Durchsetzung der Routerfreiheit maßgeblich ist.",
+      "beleg": "https://www.heise.de/news/EU-Parlament-Binnenmarktausschuss-staerkt-Routerfreiheit-nur-unverbindlich-11558284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "alter_tage": 2,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel",
+      "id": "d2c7a0afbb2782c2ec37",
+      "typ": "luecke",
+      "text": "Bei der Erörterung von Kündigungsfolgen fehlt der Hinweis auf die gesetzliche „Grundversorgung“, die den unterbrechungsfreien Internetzugang beim Anbieterwechsel absichert.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "alter_tage": 2,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
       "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
       "id": "05be346e82c80b2a8664",
       "typ": "luecke",
@@ -3636,39 +3669,6 @@
       "typ": "luecke",
       "text": "Der relevante Regulierungsrahmen fehlt: Der vzbv fordert von der Bundesregierung eine Weiterentwicklung der im Koalitionsvertrag angekündigten Elementarschadenversicherung.",
       "beleg": "",
-      "alter_tage": 2,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel",
-      "id": "0cd9f24f18195a9b4004",
-      "typ": "luecke",
-      "text": "Die Warnung vor einer 12-monatigen automatischen Verlängerung lässt den aktuellen Regulierungsrahmen der „Unternehmenspflichten“ aus, der verbraucherschützende Regeln für Vertragslaufzeiten vorgibt.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 2,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel",
-      "id": "9f0b00856f3471d07cd7",
-      "typ": "praezision",
-      "text": "Die Empfehlung zur Router-Nutzung vernachlässigt die technische Systemgrenze des „passiven Netzabschlusspunkts“, der für die rechtliche Durchsetzung der Routerfreiheit maßgeblich ist.",
-      "beleg": "https://www.heise.de/news/EU-Parlament-Binnenmarktausschuss-staerkt-Routerfreiheit-nur-unverbindlich-11558284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "alter_tage": 2,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel",
-      "id": "d2c7a0afbb2782c2ec37",
-      "typ": "luecke",
-      "text": "Bei der Erörterung von Kündigungsfolgen fehlt der Hinweis auf die gesetzliche „Grundversorgung“, die den unterbrechungsfreien Internetzugang beim Anbieterwechsel absichert.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
       "alter_tage": 2,
       "fassung_status": "aktuell",
       "entscheidbar": true,
