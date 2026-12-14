@@ -53,6 +53,13 @@ f4_autopilot:
   max_korrekturen_je_befund: 3
   # Live-Artikel zuerst; Entwürfe erst, wenn kein Live-Befund offen ist.
   live_zuerst: true
+  # 14.12.2026 (#1536, Arena-Session): Cadence-Holds zuerst. Ein Hold mit
+  # eindeutigem „faktenfrische:“-Grund blockiert die Publikation, solange
+  # sein Befund offen ist – er ist dringlicher als jede Verbesserung an einem
+  # Live-Artikel. Ohne diese Rangfolge verhungerten 201 Entwurfs-Befunde
+  # hinter 123 Live-Befunden, und die Publikationstage blieben aus
+  # (TAGESDEFIZIT). Der Live-Vorrang bleibt daneben bestehen.
+  holds_zuerst: true
 
 meldungen:
   # Keine Aufgaben-Tickets an Menschen. Maschinelle Störungen (Ausfall,

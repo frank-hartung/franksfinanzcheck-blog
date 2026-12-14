@@ -110,6 +110,13 @@ QUEUE_PFAD = os.path.join(BLOG_DIR, "data", "faktenfrische_queue.json")
 HISTORIE_PFAD = os.path.join(BLOG_DIR, "data", "faktenfrische_history.jsonl")
 REPORT_PFAD = os.path.join(BLOG_DIR, "FAKTENFRISCHE-REPORT.md")
 
+# HOLD-QUOTE (Reparatur 14.12.2026, Arena #1536): Wie viele Cadence-Holds mit
+# eindeutigem „faktenfrische:“-Grund ein Korpus-Lauf höchstens vorn einreiht.
+# Sie blockieren die Publikation und sind deshalb dringlicher als jede Frist;
+# die Quote bleibt klein, damit sie das Budget der fälligen Seiten nicht
+# auffressen. Ein Hold ist eine Arbeitsanweisung, keine Fristangelegenheit.
+HALT_QUOTE = 5
+
 USER_AGENT = "franksfinanzcheck-faktenfrische/1.0 (Agent-Reach-Integration)"
 TIMEOUT_STD = 30
 MAX_ABRUF_BYTES = 2 * 1024 * 1024
@@ -1406,18 +1413,38 @@ def budget_fuer_lauf(cfg: dict, artikel: list[dict], stichtag: dt.date | None = 
     }
 
 
+def ist_faktenfrische_hold(art: dict) -> bool:
+    """Trägt der Artikel einen Faktenfrische-Halt (Cadence-Parkgrund)?
+
+    `publish_gate` hält einen Inhalt mit dem eindeutigen Präfix `faktenfrische:`
+    in `cadence_grund` und setzt bewusst KEIN `cadence_wait` – er darf nicht
+    still befördert werden, bis die Recherche neu lief. Genau dieser Hold ist
+    eine Arbeitsanweisung an diesen Lauf, keine Fristangelegenheit.
+    """
+    return str(art.get("cadence_grund") or "").startswith("faktenfrische:")
+
+
 def arbeitsvorrat(bestand: list[dict], cfg: dict,
                   stichtag: dt.date | None = None, *,
                   vorlauf_tage: int = 7, neu: bool = False,
-                  erzwinge: bool = False) -> tuple[list[dict], list[dict],
-                                                    dict[str, int], list]:
+                  erzwinge: bool = False,
+                  halte: bool = False) -> tuple[list[dict], list[dict],
+                                                list[dict], dict[str, int],
+                                                list]:
     """Wählt die Seiten dieses Laufs aus – und sagt, wer sie arbeitbar macht.
 
-    Drei Wege in den Arbeitsvorrat:
+    Vier Wege in den Arbeitsvorrat:
       * fällig (`faellig`) – die Frist ist erreicht;
       * Vorlauf – die Frist liegt innerhalb `vorlauf_tage` vor (#912);
-      * `erzwinge` – die Reserve-Kette hat genau diese Einzeldatei
-        ausdrücklich beauftragt (`--file <pfad> --erlaube-reserve`).
+      * `erzwinge` – der Aufrufer hat genau diese Einzeldatei ausdrücklich
+        benannt (`--file <pfad>`). Das ist der Reserve-Kette
+        (`--erlaube-reserve`) und der gezielten Hold-Rettung gemeinsam;
+      * `halte` – Cadence-Holds mit eindeutigem `cadence_grund:
+        „faktenfrische: …“`. Sie landen in einer eigene Liste, damit der
+        Aufrufer sie mit einer begrenzten Quote vorn einreihen kann, ohne
+        die Fristenordnung zu brechen.
+
+    Rückgabe: (fällig, Vorlauf, Holds, GEO-Lücken, GEO-Werte).
 
     DER ERZWUNGENE PFAD (Reparatur 14.12.2026, Arena #1536/#1279):
     Ohne ihn blieb die Auswahl an `faelligkeit()` hängen – und `--file`
@@ -1426,14 +1453,17 @@ def arbeitsvorrat(bestand: list[dict], cfg: dict,
     leer, und der in der Reserve-Kette verdrahtete Quellen-Heiler
     (`reserve_finisher.HEALER_CHAIN`) arbeitete an nichts: „0 in diesem Lauf“.
     Vier Quellen-Kandidaten blieben so ohne Belegkette im Pool, der Vorrat
-    konnte nicht reifen, und die Publikationstage blieben aus.
+    konnte nicht reifen, und die Publikationstage blieben aus. Dasselbe Schweigen
+    traf die Cadence-Holds (`cadence_grund: „faktenfrische: …“`) – sie waren
+    nicht fällig und wurden nie recherchiert.
 
-    Die Erzwingung gilt bewusst NUR im geschützten Einzelpfad: der
-    Körpers-Lauf (C45-Fristen) bleibt unverändert, und `--file` ohne
-    `--erlaube-reserve` bleibt ein reiner Diagnose-Lauf.
+    Die Erzwingung gilt bewusst NUR im Einzelpfad: der Korpus-Lauf (C45-
+    Fristen) bleibt unverändert, und `--file` ohne `--apply` bleibt ein
+    Diagnose-Lauf, der nichts schreibt.
     """
     kandidaten: list[dict] = []
     vorlauf_kandidaten: list[dict] = []
+    halt_kandidaten: list[dict] = []
     geo_luecken: dict[str, int] = {}
     geo_werte = []
     for art in bestand:
@@ -1451,10 +1481,17 @@ def arbeitsvorrat(bestand: list[dict], cfg: dict,
         # Kettenseite (`--erlaube-reserve` ist ohnehin nur mit `--file` frei).
         if f["faellig"] or (erzwinge and len(bestand) == 1):
             kandidaten.append(art)
+        elif halte and ist_faktenfrische_hold(art):
+            # Hold-Rettung: Ein Cadence-Hold mit eindeutigem Faktenfrische-
+            # Grund ist eine Arbeitsanweisung, keine Fristangelegenheit.
+            # Ohne diese Liste wählte der Korpus-Lauf ihn nie – er war nicht
+            # fällig – und die Publikation blieb aus (TAGESDEFIZIT #1536).
+            halt_kandidaten.append(art)
         elif (f.get("restlaufzeit") is not None
               and f["restlaufzeit"] <= vorlauf_tage):
             vorlauf_kandidaten.append(art)
-    return kandidaten, vorlauf_kandidaten, geo_luecken, geo_werte
+    return (kandidaten, vorlauf_kandidaten, halt_kandidaten,
+            geo_luecken, geo_werte)
 
 
 def _de_zahl(wert, stellen: int = 2) -> str:
@@ -2523,9 +2560,19 @@ def main() -> int:
 
     # Reserve-/Entwurfsartikel zählen als „neu“ – sie sollen VOR der
     # Veröffentlichung ihre Erstrecherche bekommen.
-    kandidaten, vorlauf_kandidaten, geo_luecken, geo_werte = arbeitsvorrat(
-        bestand, cfg, stichtag, vorlauf_tage=vorlauf, neu=bool(args.neu),
-        erzwinge=bool(args.erlaube_reserve and args.file))
+    # `--file` ist ein ausdrücklicher Auftrag des Aufrufers an genau EINE
+    # Datei – der Kette (Reserve) ebenso wie einer gezielten Hold-Rettung.
+    # Der Korpus-Lauf bleibt an die Fristen gebunden (C45); die Erzwingung
+    # ist ein Einzelpflaster (siehe arbeitsvorrat).
+    # Halte retten den Korpus-Lauf aus dem Stillstand: Ein Cadence-Hold mit
+    # eindeutigem „faktenfrische:“-Grund ist eine Arbeitsanweisung, keine
+    # Fristangelegenheit – im Erstellungstakt (`--neu`) und im Einzelpfad
+    # (`--file`) gibt es sie bewusst nicht.
+    halte_beruecksichtigen = not (args.neu or args.file)
+    kandidaten, vorlauf_kandidaten, halt_kandidaten, geo_luecken, geo_werte = \
+        arbeitsvorrat(bestand, cfg, stichtag, vorlauf_tage=vorlauf,
+                      neu=bool(args.neu), erzwinge=bool(args.file),
+                      halte=halte_beruecksichtigen)
 
     # Reihenfolge: EDF (früheste Frist zuerst) → Erstrecherche vor allem
     # → Ratgeber-Silo vor Einzelartikel (eine Silo-Seite trägt die interne
@@ -2537,12 +2584,22 @@ def main() -> int:
     # obwohl sie längst überfällig waren – die Klasse war stärker als die
     # Frist. Earliest-Deadline-First ist die Reihenfolge, die nachweislich
     # die wenigsten Fristen reißt, und sie macht Verhungern unmöglich.
-    arbeitsvorrat = sorted(kandidaten + vorlauf_kandidaten,
+    reihenfolge = sorted(kandidaten + vorlauf_kandidaten,
                            key=lambda a: edf_schluessel(a, a["_faellig"]))
-    auswahl = arbeitsvorrat[:budget]
+
+    # HOLD-QUOTE (Reparatur 14.12.2026, Arena #1536): Ein Hold blockiert die
+    # Publikation, solange seine Befunde offen sind – er ist dringlicher als
+    # jede Frist. Deshalb bekommt er eine eigene Quote vorn; die Fristen
+    # bleiben daneben und verhungern nicht, weil die Quote begrenzt ist.
+    halt_auswahl = halt_kandidaten[:HALT_QUOTE]
+    halt_slugs = {a.get("slug") for a in halt_auswahl}
+    auswahl = (halt_auswahl
+               + [a for a in reihenfolge if a.get("slug") not in halt_slugs])
+    auswahl = auswahl[:budget]
 
     print(f"Faktenfrische: {len(bestand)} Artikel im Blick · {len(kandidaten)} fällig · "
           f"{len(vorlauf_kandidaten)} im Vorlauf ({vorlauf} Tage) · "
+          f"{len(halt_auswahl)} Hold-Rettung · "
           f"{len(auswahl)} in diesem Lauf (Budget {budget}, {budget_info['quelle']})"
           + (" · OFFLINE" if args.offline else ""))
 
@@ -2630,7 +2687,7 @@ def main() -> int:
 
     arbeitsvorrat_eintraege = (
         [vorrats_eintrag(a, abgebrochen=True) for a in unvollstaendig]
-        + [vorrats_eintrag(a) for a in arbeitsvorrat[budget:]])
+        + [vorrats_eintrag(a) for a in reihenfolge[budget:]])
     try:
         queue_daten = queue_daten_bauen(
             uebersicht=uebersicht, fachbefunde=fachbefunde,
