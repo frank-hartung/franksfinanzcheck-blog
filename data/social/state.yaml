@@ -1903,6 +1903,20 @@ history:
     #Stromsparen #Energiekosten #StromkostenSenken #GrundlastStrom'
   ref: '117769947616009226'
   ai: true
+- posted_at: '2026-12-14T23:55:14.273493+01:00'
+  channel: mastodon
+  slug: 2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen
+  title: 'Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen'
+  angle: thread
+  url: https://mastodon.social/@FranksFinanzcheck/117787127193824299
+  ok: true
+  text: 'Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen
+
+
+    Ein Ratenkredit kostet im Schnitt rund 7,6 Prozent effektiv im Jahr (Bundesbank
+    Mitte 2026), Top-Angebote starten bei guter Bonität bei rund 4 Prozent.'
+  ref: '117787127193824299'
+  ai: false
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -1928,4 +1942,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-14T09:43:57.138834+01:00'
+updated_at: '2026-12-14T23:55:29.598563+01:00'

@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 13.12.2026 21:02 (Europe/Berlin)  
+> Automatisch aktualisiert: 14.12.2026 23:55 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -12,10 +12,6 @@
 
 ## Kommende Beiträge
 
-### Mo, 14. Dezember 2026
-- **07:30** ⏳ Notgroschen hoehe wie viel puffer brauchst du wirklich — _frage_ · Launch
-- **07:30** ⏳ Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen — _thread_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/
 ### Mi, 16. Dezember 2026
 - **07:30** ⏳ DNS-Hack testen: Antwortzeit statt gefühltem Tempo — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt/
@@ -36,13 +32,19 @@
 - **07:30** ⏳ 5 einfache Frugalismus-Tricks für den Alltag: Geld sparen — _vergleich_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/
 ### Fr, 25. Dezember 2026
-- **07:30** ⏳ Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor/
+- **07:30** ⏳ Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung — _zahl_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro/
 - **11:30** ⏳ WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich? — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich/
+### Mo, 28. Dezember 2026
+- **07:30** ⏳ Last Minute Urlaub: So findest du echte Reiseschnäppchen — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp/
+- **11:30** ⏳ Gasabschlag berechnen: So prüfst du den monatlichen Betrag — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/
 
 ## Zuletzt veröffentlicht
 
+- ✅ 14.12.2026 23:55 · Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen → https://mastodon.social/@FranksFinanzcheck/117787127193824299
 - ✅ 11.12.2026 23:06 · Grundlast messen: Wie viel Strom verbraucht dein Haushalt → https://mastodon.social/@FranksFinanzcheck/117769947616009226
 - ✅ 10.12.2026 09:21 · Standby-Kosten: Was ein Stromfresser wirklich kostet → https://mastodon.social/@FranksFinanzcheck/117761040613006525
 - ✅ 09.12.2026 20:05 · Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck → https://mastodon.social/@FranksFinanzcheck/117757912526701610
@@ -52,14 +54,13 @@
 - ✅ 04.12.2026 07:58 · Tagesgeld vergleichen: Was bleibt nach dem Aktionszins? → https://mastodon.social/@FranksFinanzcheck/117726742125436525
 - ✅ 03.12.2026 10:10 · Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten → https://mastodon.social/@FranksFinanzcheck/117721597964384260
 - ✅ 02.12.2026 08:02 · Frugalismus für Einsteiger: Mit kleinen Schritten sparen → https://mastodon.social/@FranksFinanzcheck/117715433956474853
-- ✅ 30.11.2026 18:05 · Energieeffiziente Geräte: So sinken deine Fixkosten → https://mastodon.social/@FranksFinanzcheck/117706480429272647
 
 ## Zurückgestellt (Autopilot hat blockiert)
 
-- 🚫 14.11. 17:30 · Wohngebäudeversicherung Vergleich: Worauf du achten musst · Mo/Mi/Fr-Kadenz: Sendetermin Sa 14.11.2026 fiel auf keinen Publikationstag; seit Umstellung vom 06.11.2026 (nur Mo/Mi/Fr) stellt der Plan-Roll die Artikel automatisch auf den nächsten Publikationstag ein.
 - 🚫 19.11. 07:30 · Kreditkarte vergleichen: Kostenlos und sicher zahlen · Mo/Mi/Fr-Kadenz: Sendetermin Do 19.11.2026 fiel auf keinen Publikationstag; seit Umstellung vom 06.11.2026 (nur Mo/Mi/Fr) stellt der Plan-Roll die Artikel automatisch auf den nächsten Publikationstag ein.
 - 🚫 07.12. 17:30 · Handytarif vergleichen 2026 so sparst du bei allnet flats · Artikel nicht mehr im Bestand
 - 🚫 11.12. 07:30 · Finanzielles sicherheitsnetz so schuetzt du dein erspartes · Artikel nicht mehr im Bestand
+- 🚫 14.12. 07:30 · Notgroschen hoehe wie viel puffer brauchst du wirklich · Artikel nicht mehr im Bestand
 
 ---
 *Erzeugt von `scripts/social_calendar.py` aus dem versionierten Plan `data/social/schedule.yaml`. Der Plan selbst kommt vom Social-Autopilot (`scripts/social_studio.py`). Regeln: `data/social/channels.yaml`.*
