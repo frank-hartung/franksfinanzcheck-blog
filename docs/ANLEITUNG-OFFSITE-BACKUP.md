@@ -280,7 +280,7 @@ Marken-Oberflächen-Wache vom 20.09.2026:
 | `budget:` | Tagesbudget Anmeldung/Feedback (TTL) | Betrieb, nicht personenbezogen | Worker `ABO` |
 | `exportlog:` | Export-Protokoll (TTL 30 d) | Betrieb | Worker `ABO` |
 | `takt:` | Taktgeber letzte Läufe | Betrieb | Worker `ABO` |
-| `feedback:` + `fbtag:` | Artikel-Feedback je Tag | Betrieb | Worker `ABO` |
+| `feedback:` + `fbtag:` | Artikel-Feedback je Tag; `tage` in `feedback:<slug>` ist das Buchungsmerkmal des Rollups (je Tag/Slug, 60 Tage) | Betrieb, nicht personenbezogen | Worker `ABO` |
 | D1 | Klick-Zähler (optional) | Betrieb | Cloudflare D1 |
 
 > Alle KV-Schlüssel werden gesichert – nicht nur die drei Pflicht-Präfixe.

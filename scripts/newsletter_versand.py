@@ -91,7 +91,22 @@ DEFAULT_RAT_PRO_MINUTE = 40
 MAX_RETRY_PAUSE_SEK = 20
 NACHGANG_MIN_MINUTEN_DEFAULT = 15
 NACHGANG_MAX_VERSUCHE = 3
+# Mindestabstand zwischen zwei Nachgang-Mails an DIESELBE Adresse – UNABHÄNGIG
+# vom Alter der Anmeldung (Befund P1, 13.12.2026). Vorher stand hier ein
+# „und“: die Pause galt nur, solange die Anmeldung jünger als
+# NACHGANG_MIN_MINUTEN war. 15 Minuten nach der Anmeldung fiel die Sperre weg –
+# ein Lauf um :17 nach einem Lauf um :05 schickte dieselbe Mail erneut.
+NACHGANG_SPERRE_MINUTEN = 60
 SMTP_PORT_DEFAULT = 587
+# Referenz auf das Standard-urlopen: ist es ersetzt (Selbsttest), gilt die
+# Ersetzung als Netzgrenze (Muster aus net_safety).
+_STDLIB_URLOPEN = urllib.request.urlopen
+# Live-Transporte (resend/smtp) brauchen einen STABILEN Hash-Schlüssel: ohne
+# ihn wäre hash16 ein ungesalzener SHA-256 und im öffentlichen Journal gegen
+# geratene Adressen nachrechenbar (Befund P2, 13.12.2026). Die Altverfahren-
+# Ausnahme gilt nur noch für dryrun/Selbsttest und ausdrücklich per
+# FF_NEWSLETTER_TESTMODUS=1.
+LIVE_TRANSPORTE = ("resend", "smtp")
 
 
 # ------------------------------------------------------------------ Grundlagen
@@ -99,28 +114,61 @@ def jetzt_iso() -> str:
     return datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
 
 
-def _hash_schluessel() -> bytes:
+def _hash_schluessel(env: dict | None = None) -> bytes:
     """Geheimer Schlüssel für hash16 (Sicherheitsaudit 14.10.2026, H-04).
 
     Reihenfolge:
       1. Secret NEWSLETTER_HASH_KEY (empfohlen, ≥ 32 Zeichen)
-      2. abgeleitet aus RESEND_API_KEY (ist in jedem Versandlauf gesetzt) –
-         stabil über Läufe, damit der Duplikatsschutz (letzte_ausgabe)
-         weiter greift, aber für Außenstehende nicht nachrechenbar
-      3. kein Schlüssel (Selbsttest/Trockenlauf ohne Secrets): Altverfahren
+      2. abgeleitet aus RESEND_API_KEY (ist in jedem Resend-Versandlauf
+         gesetzt) – stabil über Läufe, damit der Duplikatsschutz
+         (letzte_ausgabe) weiter greift, aber für Außenstehende nicht
+         nachrechenbar
+      3. kein Schlüssel: NUR für den Selbsttest/Trockenlauf (dryrun).
+         Für einen echten Versand verweigert `pruefe_hash_schluessel`
+         den Start (Befund P2, 13.12.2026: hash16 fiel im Live-SMTP-Betrieb
+         auf ungesalzenes SHA-256 zurück – im öffentlichen Journal gegen
+         geratene Adressen prüfbar).
     """
     import hashlib
     import hmac
-    eigen = os.environ.get("NEWSLETTER_HASH_KEY", "").strip()
+    env = env if env is not None else os.environ
+    eigen = (env.get("NEWSLETTER_HASH_KEY") or "").strip()
     if eigen:
         return eigen.encode("utf-8")
-    resend = os.environ.get("RESEND_API_KEY", "").strip()
+    resend = (env.get("RESEND_API_KEY") or "").strip()
     if resend:
         # Ableitung per HMAC (Secret als Schlüssel, fester Kontext) – kein
         # nackter Hash über das Secret (CodeQL py/weak-sensitive-data-hashing).
         return hmac.new(resend.encode("utf-8"), b"ff-newsletter-hash16|v1",
                         hashlib.sha256).digest()
     return b""
+
+
+def _testmodus(env: dict | None = None) -> bool:
+    """True = isolierter Test-/Trockenlauf (darf ohne Hash-Schlüssel laufen)."""
+    env = env if env is not None else os.environ
+    return (env.get("FF_NEWSLETTER_TESTMODUS") or "").strip() == "1"
+
+
+def pruefe_hash_schluessel(env: dict | None = None) -> None:
+    """Fail-closed: Live-Versand ohne stabilen Hash-Schlüssel ist gesperrt.
+
+    Warum (Befund P2, 13.12.2026): SMTP war ohne NEWSLETTER_HASH_KEY UND ohne
+    RESEND_API_KEY erlaubt. Dann lieferte `hash16` die ersten 16 Zeichen eines
+    ungesalzenen SHA-256 – und genau dieser Hash steht im öffentlichen Journal
+    (data/newsletter_journal.jsonl). Wer eine Adresse vermutet, rechnet den
+    Hash nach und weiß, ob diese Person den Newsletter bekommt (Audit H-04).
+
+    Ein Trockenlauf oder ein isolierter Test (`FF_NEWSLETTER_TESTMODUS=1`)
+    braucht keinen Schlüssel; ein echter Versand schon.
+    """
+    if _testmodus(env) or _hash_schluessel(env):
+        return
+    raise SystemExit(
+        "❌ Newsletter-Versand ohne stabilen Hash-Schlüssel gesperrt: "
+        "RESEND_API_KEY oder NEWSLETTER_HASH_KEY setzen (openssl rand -hex 32) – "
+        "sonst stünden im öffentlichen Journal nachrechenbare Adress-Hashes "
+        "(ungesalzener SHA-256). Nichts versendet.")
 
 
 def hash16(adresse: str) -> str:
@@ -188,12 +236,40 @@ def kanten_block(status: int, koerper: str) -> bool:
     return bool(KANTEN_MUSTER.search(koerper or ""))
 
 
+def _oeffne(anfrage: urllib.request.Request, zeit_limited: float):
+    """Öffnet eine Anfrage mit Schutz gegen Credential-Abfluss per Redirect.
+
+    Befund P2 (13.12.2026): urllib kopiert bei einer 3xx-Weiterleitung ALLE
+    Kopfzeilen mit – auch `Authorization`/`X-FF-Key` an einen fremden Host.
+    Unser eigener Weiterleitungs-Handler aus `net_safety` prüft das Ziel UND
+    entfernt Berechtigungen bei einem Origin-/Schemawechsel.
+    """
+    if urllib.request.urlopen is not _STDLIB_URLOPEN:
+        # Testfall: `urlopen` ist kontrolliert ersetzt (Selbsttest). Dann ist
+        # das die ehrliche Netzgrenze – kein echter Aufruf daneben.
+        return urllib.request.urlopen(anfrage, timeout=zeit_limited)
+    import sys as _sys
+    skript_verzeichnis = os.path.dirname(os.path.abspath(__file__))
+    if skript_verzeichnis not in _sys.path:
+        _sys.path.insert(0, skript_verzeichnis)
+    try:
+        import net_safety as _net
+    except ImportError:  # pragma: no cover – Mailer läuft auch ohne Nachbarmodul
+        return urllib.request.urlopen(anfrage, timeout=zeit_limited)
+    oeffner = urllib.request.build_opener(
+        _net._SichererRedirectHandler(erlaube_loopback=False))
+    return oeffner.open(anfrage, timeout=zeit_limited)
+
+
 def _http_json(url: str, payload: dict | None = None, key: str | None = None,
                methode: str | None = None, zeit_limited: int = 30,
                headers: dict | None = None) -> tuple[int, dict | str]:
     """POST/GET als JSON. key = Bearer; `headers` ergänzt (z. B. `x-ff-key`).
     → (HTTP-Status, geparst-JSON-oder-Rohstring)."""
-    kopf = api_headers(key or "", json_body=payload is not None)
+    # `key` ist der BEARER des Anbieters (Resend). Der Worker-Export schickt
+    # den Schlüssel NUR als `x-ff-key` – ein Bearer an abos.… wäre ein zweites
+    # Secret im Klartext, das dort niemand liest.
+    kopf = api_headers("" if headers else (key or ""), json_body=payload is not None)
     kopf.update(headers or {})
     daten = None
     if payload is not None:
@@ -201,7 +277,7 @@ def _http_json(url: str, payload: dict | None = None, key: str | None = None,
     anfrage = urllib.request.Request(url, data=daten, headers=kopf,
                                      method=methode or ("POST" if daten else "GET"))
     try:
-        with urllib.request.urlopen(anfrage, timeout=zeit_limited) as antwort:
+        with _oeffne(anfrage, zeit_limited) as antwort:
             roh = antwort.read().decode("utf-8", "replace")
             try:
                 return antwort.status, json.loads(roh)
@@ -517,9 +593,14 @@ def worker_abfrage(pfad: str, param: dict | None = None, *, base: str, key: str,
     raise RuntimeError(f"Worker-Antwort {status} ({pfad}): {str(meldung)[:200]}")
 
 
-def worker_melden(base: str, key: str, token: str, ergebnis: str) -> None:
+def worker_melden(base: str, key: str, token: str, ergebnis: str) -> bool:
     """Versuch/Bounce ans Worker-Backend melden. Fail-laut, nicht fail-hard:
-    die Mail ist raus; der Status-Nachtrag darf den Lauf nicht roten."""
+    die Mail ist raus; der Status-Nachtrag darf den Lauf nicht roten.
+
+    Rückgabe True = der Worker hat die Meldung bestätigt (HTTP 200/204).
+    Vorher gab es keine Rückmeldung – ein 500er des Workers galt als Erfolg
+    (Befund P1, 13.12.2026).
+    """
     try:
         anfrage = urllib.request.Request(
             base + "/export/versuch",
@@ -528,12 +609,15 @@ def worker_melden(base: str, key: str, token: str, ergebnis: str) -> None:
             headers={"Content-Type": "application/x-www-form-urlencoded",
                      "X-FF-Key": key, "User-Agent": UA_KENNUNG})
         with urllib.request.urlopen(anfrage, timeout=20) as antwort:
-            if antwort.status not in (200, 204):
+            if int(getattr(antwort, "status", 0)) not in (200, 204):
                 print(f"   ⚠ Worker-Statusnachtrag unbeantwortet (HTTP {antwort.status}) – "
                       "Empfänger-Zustand im Worker prüfen.")
-    except (urllib.error.URLError, OSError) as exc:
+                return False
+            return True
+    except (urllib.error.URLError, socket.timeout, OSError) as exc:
         print(f"   ⚠ Worker-Statusnachtrag fehlgeschlagen ({exc}) – "
               "Empfänger-Zustand im Worker prüfen.")
+        return False
 
 
 # ------------------------------------------------------------------ Sendefile
@@ -558,6 +642,11 @@ def sende_datei(datei: str, root: str = BLOG_DIR, env: dict | None = None,
     if transport == "smtp" and not einstellungen["smtp_host"]:
         raise SystemExit("❌ Versand transport=smtp, aber NEWSLETTER_SMTP_HOST fehlt – "
                          "nichts versendet.")
+    if transport in LIVE_TRANSPORTE:
+        # Ein echter Versand schreibt Adress-Hashes ins ÖFFENTLICHE Journal.
+        # Ohne stabilen Schlüssel wäre das ein ungesalzener SHA-256 und damit
+        # gegen geratene Adressen nachrechenbar (Befund P2, 13.12.2026).
+        pruefe_hash_schluessel(env)
     ausgabe = daten.get("ausgabe") or "ohne-nummer"
     betreff = daten.get("betreff") or ""
     preheader = daten.get("preheader") or ""
@@ -704,8 +793,8 @@ def bestaetigung_html(token: str, konf: dict, env: dict | None = None) -> tuple[
 
 def sende_bestaetigung(token: str, root: str = BLOG_DIR, env: dict | None = None,
                        schlafen=None) -> int:
-    """Bestätigungs-Mail für EINEN Token: Worker-Abfrage → Versand →
-    Versuch melden. Exit 0 = raus, 1 = Teilzustand (Adresse offen), 2 = Fehler."""
+    """Bestätigungs-Mail für EINEN Token: Worker-Abfrage → Versand → Versuch
+    melden. Exit 0 = raus, 1 = Teilzustand (Adresse offen), 2 = Fehler."""
     env = env if env is not None else os.environ
     konf = studio.konfiguration(root, streng=False)
     base, _ = worker_konfig(env)
@@ -729,10 +818,82 @@ def sende_bestaetigung(token: str, root: str = BLOG_DIR, env: dict | None = None
         print(f"⚠ Bestätigung: unerwarteter Zustand „{status}“ – nichts versendet, "
               "Worker-Zustand prüfen.")
         return 2
+    ergebnis = bestaetigung_zustellen(
+        {"email": email, "token": token, "versuche": int(antwort.get("versuche") or 0)},
+        base=base, schreibschluessel=schreibschluessel, konf=konf, env=env,
+        root=root, schlafen=schlafen)
+    if ergebnis == "zugestellt":
+        print(f"✅ Bestätigungsmail versendet an {hash16(email)} (Ref {hash16(token)[:8]}).")
+        return 0
+    if ergebnis == "fehler":
+        print(f"❌ Bestätigung an {hash16(email)} NICHT angenommen "
+              "(Transport-/Anbieterfehler) – der Versuch bleibt offen und wird "
+              "nicht als gesendet gebucht. Ursache im Journal prüfen.")
+        return 2
+    print(f"⚠ Bestätigung an {hash16(email)}: Zustand „{ergebnis}“ – nichts gesendet.")
+    return 0 if ergebnis in ("abgelaufen", "bereits-bestellt") else 1
+
+
+def bestaetigung_zustellen(person: dict, *, base: str, schreibschluessel: str,
+                           konf: dict, env: dict, root: str = BLOG_DIR,
+                           schlafen=None) -> str:
+    """EINE Bestätigungs-Zustellung – für Erstversand UND Nachgang.
+
+    Reihenfolge ist der Vertrag (Befunde P1, 13.12.2026):
+
+      1. **Anspruch zuerst, Versand danach.** `POST /export/versuch` mit
+         `ergebnis=anspruch` zählt den Versuch hoch und setzt die Sperre,
+         BEVOR eine Mail entsteht. Scheitert der erste Lauf nach dem
+         Anspruch, verfällt der Versuch (max. 3) – eine Adresse bekommt
+         aber nie mehr als drei Mails, und zwei gleichzeitige Läufe (:05 und
+         :17) können nicht beide senden.
+      2. **Erst nach bestätigter Annahme `gesendet` melden.** Liefert der
+         Transport einen Fehler (Exit 2 / kein Erfolg), wird NICHTS gebucht –
+         der Versuch bleibt offen und der nächste Lauf darf es erneut
+         versuchen. Vorher wurde auch ein Fehlschlag als „gesendet“ gebucht
+         und die Adresse nach drei Fehlversuchen ohne eine einzige Mail
+         gesperrt.
+      3. **Der „abgelaufen“-Zustand entsteht nie hier.** Der Worker hält eine
+         Adresse mit drei Versuchen OFFEN, bis die Bestätigungsfrist
+         abläuft – sonst wäre der Link in der dritten Mail schon ungültig.
+         Eine Adresse, die drei Mails bekam und nicht klickt, wird durch die
+         Frist (GET /bestaetigung → 410) bzw. die Datenschutz-Pflege
+         geschlossen.
+
+    Rückgabe: "zugestellt" · "fehler" · "abgelaufen" (Worker sagt: nicht mehr
+    offen) · "bereits-bestellt" (Anspruch abgelehnt) · "kein-anspruch"
+    (Anspruch nicht bestätigt, deshalb kein Versand).
+    """
+    schlafen = schlafen or time.sleep
+    token = person.get("token") or ""
+    if not token:
+        return "abgelaufen"
+    try:
+        anspruch = worker_abfrage("/export/versuch", {"token": token,
+                                                     "ergebnis": "anspruch"},
+                                  base=base, key=schreibschluessel, methode="POST")
+    except RuntimeError as exc:
+        # Kein Anspruch = kein Versand. Sonst entstünde eine Mail, die der
+        # Worker nie gezählt hat – und der 3er-Deckel wäre umgangen.
+        print(f"⚠ Bestätigung: Versuchs-Anspruch nicht möglich ({exc}) – "
+              "es wird NICHTS versendet (nächster Lauf versucht es erneut).")
+        return "kein-anspruch"
+    zustand = str(anspruch.get("status") or "")
+    if zustand != "ok":
+        print(f"⚠ Bestätigung: Versuchs-Anspruch unbeantwortet ({zustand or 'leer'}) – "
+              "nichts versendet, nächster Lauf versucht es erneut.")
+        return "kein-anspruch"
+    abo_status = str(anspruch.get("abo_status") or "")
+    if abo_status and abo_status != "pending":
+        print(f"ℹ️ Bestätigung: Adresse steht im Zustand „{abo_status}“ – nichts versendet.")
+        return "abgelaufen"
+    if anspruch.get("anspruch") is False:
+        print(f"🚫 Bestätigung: nach {anspruch.get('versuche', '?')} Zustellungen "
+              "keine weitere Mail (3er-Deckel) – der zuletzt gesendete Link bleibt "
+              "bis zum Ablauf gültig. Nichts versendet.")
+        return "bereits-bestellt"
+
     html_seite, text_alt, betreff = bestaetigung_html(token, konf, env)
-    # Empfängeradresse und Token stehen in dieser temporären Payload. Nutze
-    # eine exklusive, zufällige Datei (0600), nicht einen vorhersagbaren Namen:
-    # verhindert Symlink-Überschreiben und Kollision paralleler Nachgänge.
     datei = None
     try:
         with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8",
@@ -742,7 +903,7 @@ def sende_bestaetigung(token: str, root: str = BLOG_DIR, env: dict | None = None
             json.dump({
                 "ausgabe": f"bestaetigung-{token[:8]}",
                 "betreff": betreff,
-                "empfaenger": [{"email": email, "token": token,
+                "empfaenger": [{"email": person.get("email", ""), "token": token,
                                 "html": html_seite, "text": text_alt,
                                 "transaktional": True}],
             }, fh, ensure_ascii=False)
@@ -753,29 +914,49 @@ def sende_bestaetigung(token: str, root: str = BLOG_DIR, env: dict | None = None
                 os.remove(datei)
             except OSError:
                 pass
-    if rc == 0:
-        worker_melden(base, schreibschluessel, token, "gesendet")
-        print(f"✅ Bestätigungsmail versendet an {hash16(email)} (Ref {hash16(token)[:8]}).")
-    elif rc == 1:
-        worker_melden(base, schreibschluessel, token, "gesendet")
-        print(f"⚠ Bestätigungsmail TEILWEISE an {hash16(email)} – Nachgang holt nach.")
-    return rc
+    if rc != 0:
+        # KEIN „gesendet“: der Worker hat den Versuch schon gezählt, aber die
+        # Mail wurde nicht angenommen. Der nächste Lauf darf es erneut
+        # versuchen (der 3er-Deckel gilt für die Ansprüche, nicht für
+        # behauptete Zustellungen).
+        return "fehler"
+    gemeldet = worker_melden(base, schreibschluessel, token, "gesendet")
+    if not gemeldet:
+        print("⚠ Bestätigung ist raus, der Status-Nachtrag aber nicht angekommen – "
+              "der nächste Lauf bucht ihn nach (idempotent über den Versuchsdeckel).")
+    return "zugestellt"
 
 
 # ------------------------------------------------------------------ Nachgang
 def sende_nachgang(root: str = BLOG_DIR, env: dict | None = None, schlafen=None) -> int:
-    """Stündlicher Catch-up: offene Bestätigungen, die den Dispatch nicht
-    erreicht haben (Rate-Limit, GitHub-Wartung) oder deren Mail nie ankam.
-    Regeln: erst nach NACHGANG_MIN_MINUTEN, max. NACHGANG_MAX_VERSUCHE,
-    danach „abgelaufen“ im Worker. Exit 0 = nichts übrig, 1 = Rest offen."""
+    """Stündlicher Catch-up für offene Bestätigungen (Double-Opt-In).
+
+    Regeln (13.12.2026 geschärft):
+      * Erst nach NACHGANG_MIN_MINUTEN (frische Anmeldungen macht der
+        Dispatch sofort).
+      * Zwischen zwei Mails an DIESELBE Adresse liegen mindestens
+        NACHGANG_SPERRE_MINUTEN – unabhängig vom Alter der Anmeldung.
+      * Höchstens NACHGANG_MAX_VERSUCHE Zustellungen; danach keine Mail
+        mehr, der zuletzt gesendete Link bleibt bis zur Frist gültig.
+      * Ein Fehlschlag wird NICHT als Zustellung gebucht.
+
+    Exit 0 = jede offene Adresse ist erledigt oder darf (noch) warten,
+    1 = mindestens eine Adresse blieb unversorgt (Rest offen).
+    """
     env = env if env is not None else os.environ
     schlafen = schlafen or time.sleep
     konf = studio.konfiguration(root, streng=False)
     base, _ = worker_konfig(env)
     schreibschluessel = worker_schreibschluessel(env)
     if not base:
-        print("ℹ️ Nachgang: Worker-Konfiguration fehlt – nichts zu tun.")
-        return 0
+        # Ohne Worker gibt es keine Tokens und keine Adressliste – ein
+        # stiller Exit 0 würde eine unkonfigurierte Installation als „alles
+        # erledigt" melden. Ein Freundlicher-Hinweis + Exit 1 macht es in
+        # der Actions-Zusammenfassung sichtbar, ohne zu scheitern.
+        print("⚠ Nachgang: NEWSLETTER_WORKER_BASE fehlt – es gibt keine offenen "
+              "Bestätigungen zu holen. Bitte die Variable setzen "
+              "(docs/ANLEITUNG-NEWSLETTER-EIGENBETRIEB.md, Schritt 4).")
+        return 1
     if not schreibschluessel:
         print("❌ Nachgang: Getrennter NEWSLETTER_WORKER_WRITE_KEY fehlt oder "
               "ist identisch mit dem Leseschlüssel. Token bleiben gesperrt.")
@@ -786,59 +967,68 @@ def sende_nachgang(root: str = BLOG_DIR, env: dict | None = None, schlafen=None)
                              base=base, key=schreibschluessel)
     offen = antwort.get("offen") or []
     min_minuten = int(env.get("NEWSLETTER_NACHGANG_MIN_MINUTEN") or NACHGANG_MIN_MINUTEN_DEFAULT)
+    sperre_minuten = int(env.get("NEWSLETTER_NACHGANG_SPERRE_MINUTEN")
+                         or NACHGANG_SPERRE_MINUTEN)
     nun = datetime.datetime.now(datetime.timezone.utc)
     zugestellt = 0
+    fehlgeschlagen = 0
+    gewartet = 0
     for person in offen:
         token = person.get("token") or ""
         seit = person.get("seit") or ""
         letzter_versuch = person.get("bestaetigung_gesendet") or ""
         versuche = int(person.get("versuche") or 0)
         if versuche >= NACHGANG_MAX_VERSUCHE:
-            worker_melden(base, schreibschluessel, token, "abgelaufen")
-            print(f"🚫 Nachgang: {hash16(person.get('email', ''))} abgelaufen "
-                  f"(≥{NACHGANG_MAX_VERSUCHE} Versuche ohne Klick) – nicht wiederholt.")
+            # NICHT „abgelaufen“ melden: die letzte Mail ist gerade erst raus,
+            # ihr Link muss bis zum Ablauf der Bestätigungsfrist gültig
+            # bleiben (Befund P1, 13.12.2026). Der Worker hält die Adresse
+            # offen; die Frist bzw. die Datenschutz-Pflege schließt sie.
+            print(f"🚫 Nachgang: {hash16(person.get('email', ''))} hat bereits "
+                  f"{versuche} Bestätigungsmail(s) – keine weitere. Der zuletzt "
+                  "gesendete Link bleibt bis zum Ablauf gültig.")
             continue
         try:
             seit_dt = datetime.datetime.fromisoformat(seit.replace("Z", "+00:00"))
-            min_ersfuellt = (nun - seit_dt) >= datetime.timedelta(minutes=min_minuten)
+            min_erfuellt = (nun - seit_dt) >= datetime.timedelta(minutes=min_minuten)
         except ValueError:
-            min_ersfuellt = True
-        pause_abbgelaufen = True
+            min_erfuellt = True
+        if not min_erfuellt:
+            gewartet += 1
+            continue
+        # Sperre UNABHÄNGIG vom Anmeldealter prüfen (Befund P1): vorher galt
+        # `nicht min_erfuellt UND nicht pause_abgelaufen` – 15 Minuten nach der
+        # Anmeldung war die Pause wirkungslos.
         if letzter_versuch:
             try:
                 letzter = datetime.datetime.fromisoformat(letzter_versuch.replace("Z", "+00:00"))
-                pause_abbgelaufen = (nun - letzter) >= datetime.timedelta(minutes=60)
+                if (nun - letzter) < datetime.timedelta(minutes=sperre_minuten):
+                    gewartet += 1
+                    continue
             except ValueError:
-                pause_abbgelaufen = True
-        if not min_ersfuellt and not pause_abbgelaufen:
-            continue
-        html_seite, text_alt, betreff = bestaetigung_html(token, konf, env)
-        datei = os.path.join(tempfile.gettempdir(), "ff-nachgang.json")
-        with open(datei, "w", encoding="utf-8") as fh:
-            json.dump({
-                "ausgabe": f"bestaetigung-nachgang-{token[:8]}",
-                "betreff": betreff,
-                "empfaenger": [{"email": person["email"], "token": token,
-                                "html": html_seite, "text": text_alt,
-                                "transaktional": True}],
-            }, fh, ensure_ascii=False)
-        try:
-            rc = sende_datei(datei, root=root, env=env, konf=konf, schlafen=schlafen)
-        finally:
-            try:
-                os.remove(datei)
-            except OSError:
                 pass
-        if rc == 0:
-            worker_melden(base, schreibschluessel, token, "gesendet")
+        ergebnis = bestaetigung_zustellen(person, base=base,
+                                          schreibschluessel=schreibschluessel,
+                                          konf=konf, env=env, root=root,
+                                          schlafen=schlafen)
+        if ergebnis == "zugestellt":
             zugestellt += 1
-            print(f"✅ Nachgang: Bestätigung an {hash16(person['email'])} (Versuch {versuche + 1}).")
+            print(f"✅ Nachgang: Bestätigung an {hash16(person['email'])} "
+                  f"(Zustellung {versuche + 1}).")
+        elif ergebnis == "fehler":
+            fehlgeschlagen += 1
+            print(f"❌ Nachgang: Bestätigung an {hash16(person['email'])} wurde NICHT "
+                  "angenommen – nicht als gesendet gebucht, nächster Durchgang "
+                  "wiederholt (Ursache im Journal).")
         else:
-            worker_melden(base, schreibschluessel, token, "gesendet")
-            print(f"⚠ Nachgang: Bestätigung an {hash16(person['email'])} unvollständig "
-                  f"(Versuch {versuche + 1}) – nächster Durchgang wiederholt.")
+            gewartet += 1
         schlafen(5)
-    print(f"📬 Nachgang: {zugestellt} Bestätigung(en) nachgesendet, {len(offen)} offen geprüft.")
+    print(f"📬 Nachgang: {zugestellt} Bestätigung(en) zugestellt · "
+          f"{fehlgeschlagen} fehlgeschlagen · {gewartet} warten · "
+          f"{len(offen)} offen geprüft.")
+    if fehlgeschlagen:
+        print("⚠ Nachgang unvollständig: mindestens eine Adresse hat keine Mail "
+              "bekommen. Der nächste stündliche Lauf versucht es erneut.")
+        return 1
     return 0
 
 
@@ -1260,9 +1450,236 @@ def _selftest() -> int:
            "letzter_fehler: fehlendes Journal muss leer melden, nicht werfen")
     _shutil.rmtree(tmp_j, ignore_errors=True)
 
+    # 12) Hash-Schlüssel (Befund P2, 13.12.2026): Ein ECHTER Versand ohne
+    #     stabilen Schlüssel ist gesperrt – sonst stünden ungesalzene,
+    #     nachrechenbare Adress-Hashes im öffentlichen Journal. Ein
+    #     Trockenlauf/Testlauf bleibt erlaubt.
+    pruefe(_hash_schluessel() == b"", "Hash-Schlüssel: Testumgebung liefert unerwartet einen Schlüssel")
+    pruefe_hash_schluessel({"FF_NEWSLETTER_TESTMODUS": "1"})  # darf nicht werfen
+    try:
+        pruefe_hash_schluessel({})
+        pruefe(False, "Hash-Schlüssel: Live-Versand ohne Schlüssel NICHT gesperrt")
+    except SystemExit as exc:
+        pruefe("NEWSLETTER_HASH_KEY" in str(exc), "Hash-Schlüssel: Sperrmeldung nennt den Schlüssel nicht")
+    pruefe_hash_schluessel({"NEWSLETTER_HASH_KEY": "x" * 32})
+    pruefe_hash_schluessel({"RESEND_API_KEY": "re_test"})
+    # Ein Live-Versand über sende_datei bricht VOR jedem Netzversuch ab.
+    tmp_h = tempfile.mkdtemp(prefix="ff-versand-hash-")
+    tmp_hd = os.path.join(tempfile.gettempdir(), "ff-hashtest.json")
+    with open(tmp_hd, "w", encoding="utf-8") as fh:
+        json.dump({"empfaenger": [{"email": "h@beispiel.de", "html": "<p>hi</p>"}]}, fh)
+    try:
+        try:
+            sende_datei(tmp_hd, root=tmp_h, env={"NEWSLETTER_TRANSPORT": "smtp",
+                                                 "NEWSLETTER_SMTP_HOST": "127.0.0.1"},
+                        konf=konf)
+            pruefe(False, "Hash-Schlüssel: SMTP-Versand ohne Schlüssel lief los")
+        except SystemExit as exc:
+            pruefe("Hash-Schlüssel" in str(exc), "Hash-Schlüssel: SMTP-Sperre ohne klare Meldung")
+    finally:
+        os.remove(tmp_hd)
+        _shutil.rmtree(tmp_h, ignore_errors=True)
+
+    # 13) Bestätigungs-Zustellung (Befunde P1, 13.12.2026): Anspruch VOR dem
+    #     Versand, Fehlschlag wird NICHT als „gesendet“ gebucht, Deckel nach
+    #     drei Zustellungen ohne „abgelaufen“.
+    gesehen.clear()
+    meldungen: list = []
+    anspruch_antwort = {"status": "ok", "abo_status": "pending", "versuche": 1,
+                        "anspruch": True, "naechster_versuch": True}
+
+    def open_versuch(anfrage, timeout=None):
+        # worker_abfrage sendet JSON, worker_melden Formular – beides lesen.
+        roh = anfrage.data or b""
+        roh = roh.decode("utf-8") if isinstance(roh, bytes) else str(roh)
+        if roh.strip().startswith("{"):
+            felder = dict(json.loads(roh))
+        else:
+            felder = dict(urllib.parse.parse_qsl(roh))
+        meldungen.append(felder)
+        gesehen.clear()
+        gesehen.update({"url": anfrage.full_url,
+                        "headers": {k.lower(): v for k, v in anfrage.headers.items()}})
+        return _Antwort(json.dumps(anspruch_antwort).encode("utf-8"))
+
+    klass = globals()["bestaetigung_zustellen"]
+    tmp_z = tempfile.mkdtemp(prefix="ff-versand-zustellung-")
+    env_z = {"NEWSLETTER_TRANSPORT": "dryrun", "NEWSLETTER_WORKER_BASE": "https://abos.beispiel.de"}
+    urllib.request.urlopen = open_versuch
+    try:
+        # a) Trockenlauf: erst Anspruch, dann (dryrun-)Versand, dann „gesendet“.
+        ergebnis = klass({"email": "z@beispiel.de", "token": "tok-z1", "versuche": 1},
+                         base="https://abos.beispiel.de", schreibschluessel="schreib",
+                         konf=konf, env=env_z, root=tmp_z, schlafen=lambda _s: None)
+    finally:
+        urllib.request.urlopen = echt_open
+    pruefe(ergebnis == "zugestellt", f"Zustellung: Trockenlauf lieferte {ergebnis}")
+    pruefe([m.get("ergebnis") for m in meldungen] == ["anspruch", "gesendet"],
+           f"Zustellung: Reihenfolge Anspruch/gesendet falsch ({meldungen})")
+    pruefe(gesehen["headers"].get("x-ff-key") == "schreib",
+           "Zustellung: Schreibschlüssel fehlt am Versuchs-Endpunkt")
+    pruefe(meldungen[0].get("token") == "tok-z1", "Zustellung: Token fehlt im Anspruch")
+
+    # b) Der 3er-Deckel: Anspruch abgelehnt -> KEINE Mail, KEIN „gesendet“.
+    meldungen.clear()
+    anspruch_antwort = {"status": "ok", "abo_status": "pending", "versuche": 3,
+                        "anspruch": False, "naechster_versuch": False}
+    urllib.request.urlopen = open_versuch
+    try:
+        ergebnis = klass({"email": "z@beispiel.de", "token": "tok-z2", "versuche": 3},
+                         base="https://abos.beispiel.de", schreibschluessel="schreib",
+                         konf=konf, env=env_z, root=tmp_z, schlafen=lambda _s: None)
+    finally:
+        urllib.request.urlopen = echt_open
+    pruefe(ergebnis == "bereits-bestellt",
+           f"Zustellung: Deckel nach 3 Zustellungen greift nicht ({ergebnis})")
+    pruefe([m.get("ergebnis") for m in meldungen] == ["anspruch"],
+           f"Zustellung: trotz Deckel gesendet/gemeldet ({meldungen})")
+
+    # c) Nicht mehr offen (abgelaufen/abgemeldet): nichts senden.
+    meldungen.clear()
+    anspruch_antwort = {"status": "ok", "abo_status": "abgelaufen", "versuche": 1,
+                        "anspruch": False, "naechster_versuch": False}
+    urllib.request.urlopen = open_versuch
+    try:
+        ergebnis = klass({"email": "z@beispiel.de", "token": "tok-z3"},
+                         base="https://abos.beispiel.de", schreibschluessel="schreib",
+                         konf=konf, env=env_z, root=tmp_z, schlafen=lambda _s: None)
+    finally:
+        urllib.request.urlopen = echt_open
+    pruefe(ergebnis == "abgelaufen", f"Zustellung: fremder Abo-Zustand ignoriert ({ergebnis})")
+    pruefe([m.get("ergebnis") for m in meldungen] == ["anspruch"],
+           "Zustellung: fremder Abo-Zustand wurde trotzdem gesendet")
+
+    # d) Transportfehler -> “fehler”, KEIN „gesendet“ (der Kernbefund P1).
+    meldungen.clear()
+    anspruch_antwort = {"status": "ok", "abo_status": "pending", "versuche": 1,
+                        "anspruch": True, "naechster_versuch": True}
+    urllib.request.urlopen = open_versuch
+    echter_sende = globals()["sende_datei"]
+    try:
+        globals()["sende_datei"] = lambda *a, **k: 2  # Anbieter lehnt ab
+        ergebnis = klass({"email": "z@beispiel.de", "token": "tok-z4"},
+                         base="https://abos.beispiel.de", schreibschluessel="schreib",
+                         konf=konf, env=env_z, root=tmp_z, schlafen=lambda _s: None)
+    finally:
+        globals()["sende_datei"] = echter_sende
+        urllib.request.urlopen = echt_open
+    pruefe(ergebnis == "fehler", f"Zustellung: Fehlschlag nicht gemeldet ({ergebnis})")
+    pruefe([m.get("ergebnis") for m in meldungen] == ["anspruch"],
+           f"Zustellung: Fehlschlag wurde als „gesendet“ gebucht ({meldungen})")
+
+    # e) Anspruch nicht möglich (Worker 500) -> kein Versand, kein Raten.
+    meldungen.clear()
+    def open_kaputt(anfrage, timeout=None):
+        raise _uerr.HTTPError(anfrage.full_url, 500, "kaputt", {}, _io.BytesIO(b"{}"))
+    urllib.request.urlopen = open_kaputt
+    try:
+        ergebnis = klass({"email": "z@beispiel.de", "token": "tok-z5"},
+                         base="https://abos.beispiel.de", schreibschluessel="schreib",
+                         konf=konf, env=env_z, root=tmp_z, schlafen=lambda _s: None)
+    finally:
+        urllib.request.urlopen = echt_open
+    pruefe(ergebnis == "kein-anspruch",
+           f"Zustellung: ohne Anspruch wurde trotzdem gesendet ({ergebnis})")
+
+    _shutil.rmtree(tmp_z, ignore_errors=True)
+
+    # 14) Nachgang: Sperre gilt UNABHÄNGIG vom Anmeldealter (Befund P1).
+    #     Eine 40 Minuten alte Anmeldung, deren Mail vor 5 Minuten rausging,
+    #     darf NICHT erneut senden; ein Lauf zwei Minuten später ebenso wenig.
+    nun = datetime.datetime.now(datetime.timezone.utc)
+    alt_iso = (nun - datetime.timedelta(minutes=40)).isoformat(timespec="seconds")
+    frisch_iso = (nun - datetime.timedelta(minutes=5)).isoformat(timespec="seconds")
+
+    def open_pending(anfrage, timeout=None):
+        gesehen.clear()
+        gesehen.update({"url": anfrage.full_url})
+        return _Antwort(json.dumps({
+            "ts": nun.isoformat(), "anzahl": 1, "mit_token": True,
+            "offen": [{"email": "n@beispiel.de", "seit": alt_iso,
+                       "bestaetigung_gesendet": frisch_iso, "versuche": 1,
+                       "token": "tok-n1"}],
+        }).encode("utf-8"))
+
+    urllib.request.urlopen = open_pending
+    gesendet_n = []
+    echter_sende = globals()["sende_datei"]
+    globals()["sende_datei"] = lambda *a, **k: gesendet_n.append(a) or 0
+    try:
+        rc = sende_nachgang(root=tmp_z, env={
+            "NEWSLETTER_WORKER_BASE": "https://abos.beispiel.de",
+            "NEWSLETTER_WORKER_EXPORT_KEY": "lesen",
+            "NEWSLETTER_WORKER_WRITE_KEY": "schreiben",
+            "NEWSLETTER_TRANSPORT": "dryrun",
+        }, schlafen=lambda _s: None)
+    finally:
+        globals()["sende_datei"] = echter_sende
+        urllib.request.urlopen = echt_open
+    pruefe(rc == 0, f"Nachgang: Sperrlauf meldet Exit {rc}")
+    pruefe(not gesendet_n, "Nachgang: Mail trotz laufender 60-Minuten-Sperre gesendet")
+
+    # Und die Gegenprobe: nach Ablauf der Sperre wird gesendet.
+    alt_letzter = (nun - datetime.timedelta(minutes=61)).isoformat(timespec="seconds")
+
+    def open_pending_frei(anfrage, timeout=None):
+        return _Antwort(json.dumps({
+            "ts": nun.isoformat(), "anzahl": 1, "mit_token": True,
+            "offen": [{"email": "n@beispiel.de", "seit": alt_iso,
+                       "bestaetigung_gesendet": alt_letzter, "versuche": 1,
+                       "token": "tok-n1"}],
+        }).encode("utf-8"))
+
+    meldungen.clear()
+    anspruch_antwort = {"status": "ok", "abo_status": "pending", "versuche": 2,
+                        "anspruch": True, "naechster_versuch": True}
+
+    def open_beides(anfrage, timeout=None):
+        if "/export/pending" in anfrage.full_url:
+            return open_pending_frei(anfrage, timeout)
+        return open_versuch(anfrage, timeout)
+
+    urllib.request.urlopen = open_beides
+    gesendet_n.clear()
+    globals()["sende_datei"] = lambda *a, **k: gesendet_n.append(a) or 0
+    try:
+        rc = sende_nachgang(root=tmp_z, env={
+            "NEWSLETTER_WORKER_BASE": "https://abos.beispiel.de",
+            "NEWSLETTER_WORKER_EXPORT_KEY": "lesen",
+            "NEWSLETTER_WORKER_WRITE_KEY": "schreiben",
+            "NEWSLETTER_TRANSPORT": "dryrun",
+        }, schlafen=lambda _s: None)
+    finally:
+        globals()["sende_datei"] = echter_sende
+        urllib.request.urlopen = echt_open
+    pruefe(rc == 0 and len(gesendet_n) == 1,
+           f"Nachgang: fällige Mail nach der Sperre nicht gesendet ({len(gesendet_n)})")
+    pruefe([m.get("ergebnis") for m in meldungen] == ["anspruch", "gesendet"],
+           f"Nachgang: Anspruch/gesendet-Reihenfolge falsch ({meldungen})")
+
+    # 15) Nachgang mit Transportfehler: Exit 1 (Rest offen), KEIN „gesendet“.
+    meldungen.clear()
+    urllib.request.urlopen = open_beides
+    globals()["sende_datei"] = lambda *a, **k: 2
+    try:
+        rc = sende_nachgang(root=tmp_z, env={
+            "NEWSLETTER_WORKER_BASE": "https://abos.beispiel.de",
+            "NEWSLETTER_WORKER_EXPORT_KEY": "lesen",
+            "NEWSLETTER_WORKER_WRITE_KEY": "schreiben",
+            "NEWSLETTER_TRANSPORT": "dryrun",
+        }, schlafen=lambda _s: None)
+    finally:
+        globals()["sende_datei"] = echter_sende
+        urllib.request.urlopen = echt_open
+    pruefe(rc == 1, f"Nachgang: Fehlschlag meldet Exit {rc} statt 1")
+    pruefe([m.get("ergebnis") for m in meldungen] == ["anspruch"],
+           f"Nachgang: Fehlschlag wurde als Zustellung gebucht ({meldungen})")
+    _shutil.rmtree(tmp_z, ignore_errors=True)
+
     print(f"✅ newsletter_versand Selftest: {pruefungen} Fälle grün "
           "(Resend-Payload, MIME, SMTP-Sink mit Bounce, Bestätigung, Transports, "
-          "Journal, Kopfzeilen/Kante, Worker-Schlüssel).")
+          "Journal, Kopfzeilen/Kante, Worker-Schlüssel, Hash-Schlüssel-Pflicht, "
+          "Versuchs-Anspruch/Fehlerbuchung/60-Minuten-Sperre).")
     return 0
 
 

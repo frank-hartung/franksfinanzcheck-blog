@@ -687,6 +687,16 @@ GUARDS = [# ReDoS-Rückfallsperre (26.10.2026, Code-Scanning-Alert Nr. 87):
           # Wiedervorlage existierte (test_versicherungs_cluster_verlinkung),
           # aber der Artikel kam über einen Automatik-Commit ohne PR.
           "pillar_wiedervorlage.py",
+          # Rollenpaar-Neubewertung (14.12.2026, Vorgang WF-54C4 / #1542):
+          # Die Wiedervorlage des Paares Kontrollpfad/Jahresplan lief am
+          # 12.12.2026 ab, während der GSC-Import vom 14.11. bis 12.12. auslag.
+          # Der Deploy wurde am 13.12. rot, ohne dass sich an den Seiten etwas
+          # geändert hatte. Diese Stufe rechnet VOR der fail-closed-Wache nach
+          # denselben Regeln nach und schreibt nur mit frischer Messung und nur
+          # im KI-Autopilot eine datierte Entscheidung. Ihr Selbsttest beweist,
+          # dass sie nicht verlängert, was sie nicht belegen kann – und er läuft
+          # nur, wenn er hier im vertraglichen Minimum steht (C6).
+          "rollenpaar_neubewertung.py",
           # MCP-Wache: Projektstandard ohne Server; nur das Bedarfsprofil
           # ff-browserdiagnose startet den gepinnten Browser (M1–M7).
           "mcp_wache.py",

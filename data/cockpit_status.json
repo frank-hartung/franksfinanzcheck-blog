@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T08:28:28Z",
+  "generated": "2026-12-14T08:57:48Z",
   "overall": "rot",
   "buckets": {
     "Content-Pipeline": {
@@ -51,11 +51,11 @@
       ]
     },
     "Social-Automation": {
-      "level": "gruen",
+      "level": "gelb",
       "lines": [
         "1/10 Kanäle live (Mastodon)",
         "9 im Standby ohne Zugangsdaten (Bluesky, LinkedIn, X (Twitter), Threads, Facebook (Seite), Instagram, Pinterest, Telegram (Kanal), Reddit) – docs/RUNBUCH-SOCIAL-SECRETS.md",
-        "letzter erfolgreicher Post vor 1.4 Tag(en)"
+        "letzter erfolgreicher Post vor 2.5 Tag(en)"
       ],
       "sources": [
         "data/social/state.yaml",
@@ -68,7 +68,7 @@
       "level": "rot",
       "lines": [
         "noch kein echter Listenversand protokolliert (nur Tests/Bestätigungen)",
-        "5 Artikel in der Warteschlange, ältester 42 Tag(e) alt"
+        "5 Artikel in der Warteschlange, ältester 43 Tag(e) alt"
       ],
       "sources": [
         "data/newsletter_journal.jsonl",

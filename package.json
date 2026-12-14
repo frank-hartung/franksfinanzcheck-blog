@@ -32,7 +32,7 @@
     "weiterleitungen:check": "python3 scripts/weiterleitungen.py --check && python3 scripts/weiterleitungen.py --verify && python3 scripts/url_wache.py",
     "test:versicherungs-cluster": "python3 -m unittest scripts.tests.test_versicherungs_cluster_verlinkung",
     "test:weiterleitungen": "python3 scripts/publikations_weiterleitung.py --selftest && python3 scripts/weiterleitungen.py --selftest && python3 scripts/konsolidierung.py --selftest && python3 scripts/url_wache.py --selftest && python3 -m unittest scripts.tests.test_weiterleitungen scripts.tests.test_konsolidierung",
-    "test:konsolidierung": "python3 scripts/konsolidierung.py --selftest && python3 -m unittest scripts.tests.test_konsolidierung",
+    "test:konsolidierung": "python3 scripts/konsolidierung.py --selftest && python3 scripts/rollenpaar_neubewertung.py --selftest && python3 -m unittest scripts.tests.test_konsolidierung scripts.tests.test_rollenpaar_neubewertung",
     "gsc:bestand": "python3 scripts/indexierbare_seiten.py",
     "gsc:bestand:live": "python3 scripts/indexierbare_seiten.py --live",
     "gsc:verifikation": "hugo --minify --cleanDestinationDir && python3 scripts/gsc_verifikations_guard.py",
@@ -103,7 +103,7 @@
     "cockpit:check": "python3 scripts/fixkosten_kompass_guard.py --selftest && python3 scripts/fixkosten_kompass_guard.py --source-only && hugo --minify --cleanDestinationDir && python3 scripts/fixkosten_kompass_guard.py --public public",
     "test:cockpit": "python3 -m unittest scripts.tests.test_fixkosten_kompass && node --test tools/fixkosten-cockpit.test.mjs",
     "werkzeuge:check": "python3 scripts/werkzeuge_gate.py --selftest && python3 scripts/werkzeuge_gate.py --source-only && hugo --minify --cleanDestinationDir && python3 scripts/werkzeuge_gate.py --public public",
-    "test:werkzeuge": "python3 -m unittest scripts.tests.test_werkzeuge_gate && node --test tools/werkzeuge.test.mjs",
+    "test:werkzeuge": "python3 -m unittest scripts.tests.test_werkzeuge_gate && node --test tools/werkzeuge.test.mjs && node --test tools/ff-rechner.test.cjs",
     "robustheit": "python3 scripts/robustheits_gate.py --source-only",
     "robustheit:check": "python3 scripts/robustheits_gate.py --selftest && python3 scripts/robustheits_gate.py --source-only && hugo --minify --cleanDestinationDir && python3 scripts/robustheits_gate.py --public public --strict",
     "robustheit:strict": "python3 scripts/robustheits_gate.py --source-only --json --strict",
@@ -385,14 +385,17 @@
     "wache:nachlauf": "python3 scripts/veroeffentlichungs_wache.py --wache",
     "wache:nachlauf:issue": "python3 scripts/veroeffentlichungs_wache.py --wache --issue",
     "test:social:claims": "python3 scripts/social_claims.py --selftest",
-    "test:wache:nachlauf": "python3 scripts/veroeffentlichungs_wache.py --selftest"
+    "test:wache:nachlauf": "python3 scripts/veroeffentlichungs_wache.py --selftest",
+    "test:rechner": "node --test tools/ff-rechner.test.cjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@sparticuz/chromium": "153.0.0",
     "axe-core": "4.14.1",
     "jsdom": "^31.0.0",
     "lighthouse": "13.7.0"
+    "jsdom": "^31.0.1",
+    "lighthouse": "13.6.0"
   },
   "dependencies": {
     "pagefind": "1.6.0"

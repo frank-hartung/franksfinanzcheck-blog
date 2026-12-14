@@ -64,7 +64,7 @@ Die drei Entscheide, die diese Form festlegen:
 | Capture-Worker | `newsletter-worker/` (Deploy nur per CI: `.github/workflows/worker-deploy.yml`, Freigabe im Environment `cloudflare-produktion`) | `GITHUB_PAT`, `EXPORT_KEY` (lesen), `EXPORT_KEY_WRITE` (Pflicht, getrennt vom Leseschlüssel; Token-/Personen-Endpunkte, F-08), `TURNSTILE_SECRET` (Audit F-02) | Wache `--brand` (Themen), C7 (Endpunkt), `scripts/worker_betrieb_wache.py` (Budget/Bot-Schutz/Exporte) |
 | Adressliste + Tokens | Cloudflare KV (`ABO`) | – | B2 (Export, unabhängig vom Resend-Key) |
 | Digest (Bau + Versand) | `scripts/newsletter_digest.py` | `NEWSLETTER_WORKER_EXPORT_KEY` + getrennter `NEWSLETTER_WORKER_WRITE_KEY` (Pflicht für Token-Export) | Selftest 62, Capture-Wache `--check` |
-| Mailer (Resend/SMTP) | `scripts/newsletter_versand.py` | `NEWSLETTER_WORKER_EXPORT_KEY` + getrennter `NEWSLETTER_WORKER_WRITE_KEY` (Pflicht für Bestätigung/Nachgang) | Selftest 64 (inkl. Kopfzeilen/Kante, Worker-Schlüssel, Rollen-Trennung) |
+| Mailer (Resend/SMTP) | `scripts/newsletter_versand.py` | `NEWSLETTER_WORKER_EXPORT_KEY` + getrennter `NEWSLETTER_WORKER_WRITE_KEY` (Pflicht für Bestätigung/Nachgang), `NEWSLETTER_HASH_KEY` (Pflicht für echten Versand) | Selftest 90 (inkl. Kopfzeilen/Kante, Worker-Schlüssel, Rollen-Trennung, Versuchs-Anspruch, Fehlerbuchung, 60-Minuten-Sperre, Hash-Schlüssel-Pflicht) |
 | QA der Ausgabe | `scripts/newsletter_qa.py` | – | Selftest 40 (21 Regeln) |
 | Kadenz (Di/Fr-Vertrag) | `scripts/newsletter_schedule.py`, `scripts/newsletter_cadence.py` | – | Selftests 14 + site-Test |
 | Studio (Marke/Themen) | `scripts/newsletter_studio.py` + `data/newsletter_studio.json` | – | Selftest 48, `--brand` |
@@ -197,14 +197,22 @@ Repository → **Settings → Secrets and variables → Actions**:
 | `NEWSLETTER_WORKER_EXPORT_KEY` | Secret | = Worker-Secret `EXPORT_KEY` (derselbe Schlüssel, beide Seiten) |
 | `NEWSLETTER_WORKER_WRITE_KEY` | Pflicht-Secret | Derselbe separate Wert wie Worker-Secret `EXPORT_KEY_WRITE`; muss sich von `NEWSLETTER_WORKER_EXPORT_KEY` unterscheiden. Erlaubt Token-Export (`?mit_token=1`), `/export/token`, `/export/kontakt` und Statusmeldungen. Fehlt er oder ist er gleich dem Leseschlüssel, bleiben diese Wege gesperrt und der Versand stoppt fail-closed. Kein Rückfall (Audit F-08). |
 | `NEWSLETTER_WORKER_BASE` | Variable | `https://abos.franksfinanzcheck.de` |
-
-**F-08, gehärtet:** `EXPORT_KEY` darf nur tokenfreie Listen lesen. Token- oder E-Mail-Einzel-Lookups laufen ausschließlich als POST mit dem getrennten Schreibschlüssel; Token/E-Mail stehen nicht in der Export-URL. Ein fehlender oder gleicher Schlüssel führt zu 403/fail-closed.
 | `NEWSLETTER_HASH_KEY` | Secret | 32+ Zeichen, zufällig (`openssl rand -hex 32`). Schlüssel der Empfänger-Hashes im Journal (HMAC statt ungesalzenem SHA-256, Audit H-04). Einmal setzen, **nie** wechseln – sonst greift der Duplikatsschutz einen Tag lang nicht. |
 | `KV_NAMESPACE_ID_ABO` | Variable, bedingt optional | Bestehende KV-ID (kein Geheimnis): weiterhin für das verschlüsselte Backup erforderlich; beim CI-Worker-Deploy nur optionaler Bootstrap. Der Regelbetrieb löst die vorhandene `ABO`-Bindung automatisch auf und verwendet eine gesetzte ID bevorzugt, ohne sie still zu ersetzen. |
 | `CF_WORKERS_DEPLOY_TOKEN` | Secret im Environment `cloudflare-produktion` | eigener Cloudflare-Token nur für Worker-Deploys (nicht der Workers-AI-Token); `Workers Scripts: Edit` und `Read`, damit Deploy und bestehende Bindungsauflösung funktionieren |
 | `CLOUDFLARE_ACCOUNT_ID` | Secret (vorhanden) | Konto-ID – das bestehende Repo-Secret wird auch für den Worker-Deploy genutzt |
-| `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` | optional | nur wenn `NEWSLETTER_TRANSPORT=smtp` |
-| `NEWSLETTER_TRANSPORT` | Variable, optional | `smtp` (Default: `resend`) |
+| `NEWSLETTER_SMTP_HOST`, `NEWSLETTER_SMTP_PORT`, `NEWSLETTER_SMTP_USER`, `NEWSLETTER_SMTP_PASS` | optional | nur wenn `NEWSLETTER_TRANSPORT=smtp`. **Genau diese Namen** liest der Workflow (`newsletter-daily.yml`, `newsletter-lifecycle.yml`); Namen **ohne** `NEWSLETTER_`-Präfix werden NICHT gelesen – wer sie einträgt, bekommt keine Fehlermeldung, sondern still keinen SMTP-Versand. |
+| `NEWSLETTER_TRANSPORT` | Variable, optional | `smtp` (Default: `resend`). Bei `smtp` **muss** `NEWSLETTER_HASH_KEY` gesetzt sein (siehe Hinweis unten). |
+
+**F-08, gehärtet:** `EXPORT_KEY` darf nur tokenfreie Listen lesen. Token- oder E-Mail-Einzel-Lookups laufen ausschließlich als POST mit dem getrennten Schreibschlüssel; Token/E-Mail stehen nicht in der Export-URL. Ein fehlender oder gleicher Schlüssel führt zu 403/fail-closed.
+
+**Hash-Schlüssel ist Pflicht für den echten Versand (13.12.2026):** Ein
+Live-Versand (`resend` oder `smtp`) startet nur mit `NEWSLETTER_HASH_KEY`
+oder `RESEND_API_KEY`. Ohne stabilen Schlüssel stünden im öffentlichen
+Journal (`data/newsletter_journal.jsonl`) ungesalzene SHA-256-Kürzel von
+Adressen – die kann jeder gegen geratene Adressen nachrechnen. Der Mailer
+bricht in diesem Fall mit einer klaren Meldung ab, statt zu senden. Die
+Ausnahme (`FF_NEWSLETTER_TESTMODUS=1`) gilt nur für Selbsttest/Trockenlauf.
 
 ### Schritt 5 – Repo freischalten (der eine Schalter)
 
@@ -407,7 +415,7 @@ nachgewiesen werden kann:**
 | Di & Fr 04:30 | **Worker-Taktgeber** (Cron Trigger, minutengenau) → `workflow_dispatch planmaessig=true` | `newsletter-daily.yml` | Wachen (Zustellbarkeit mit Netz, Selftests, Capture) → Digest-Bau → QA → **nur an die Liste**, wenn Versandtag + kein Halt; Status-Commit (State + Journal, nur Hashes) |
 | Di & Fr 05:05 | **Worker-Taktgeber** → `workflow_dispatch` | `newsletter-cadence.yml` | Nachzählen: existiert ein Lauf des Tages? Nein → Nachhol-Dispatch (`planmaessig`); geht das nicht → rot + Fehler-Alerting |
 | Di & Fr 04:30 / 08:11 | GitHub-`schedule` (drittes Netz; kommt an diesem Repo oft Stunden zu spät oder gar nicht) | `newsletter-daily.yml` / `newsletter-cadence.yml` | Wie oben; ein verspäteter Cron findet den Termin belegt („Versandpause“) – kein zweiter Versand |
-| stündlich :17 | Worker-Taktgeber (und GitHub-`schedule`) | `newsletter-lifecycle.yml` | Nachgang: Bestätigungs-Mails, deren Worker-Dispatch fehlgeschlagen ist (idempotent über Token) |
+| stündlich :37 | Worker-Taktgeber (GitHub-`schedule` um :37 als Netz) | `newsletter-lifecycle.yml` | Nachgang: Bestätigungs-Mails, deren Worker-Dispatch fehlgeschlagen ist. Läuft bewusst NICHT zur selben Minute wie der Worker-Dispatch (:17 war die Doppelquelle, Befund P1); je Adresse höchstens 3 Zustellungen und mindestens 60 Minuten Abstand. Nach der dritten Mail bleibt der Link bis zum Ablauf der 14-Tage-Frist gültig |
 | bei Merge, der die Wache selbst ändert | `push` auf main (nur `newsletter-cadence.yml` / `newsletter_cadence.py`) | `newsletter-cadence.yml` | Selbstbeweis: die geänderte Wache läuft sofort; an einem leeren Di/Fr nach 05:00 UTC holt sie den Planlauf nach |
 | manuell | Actions → Run workflow | `newsletter-lifecycle.yml` | `aktion=nachgang` (alle offenen Bestätigungen; `bestaetigung` ist ein Alias). **Kein** Token als Eingabe – Workflow-Eingaben stehen unmaskiert in öffentlichen Logs (Audit H-05). |
 | manuell | Actions → Run workflow | `newsletter-daily.yml` | `test_adresse` für jeden Probelauf |

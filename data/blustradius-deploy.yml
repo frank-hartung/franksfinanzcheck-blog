@@ -279,6 +279,25 @@ schritte:
     klasse: infra
     grund: Eine kaputte Weiterleitungsquelle oder fehlende Zielseiten sind technische Fehler. Ohne sie wäre die Auslieferung der 301-Ersatzseiten nicht konsistent. Der Befund ist kein fachlicher Inhalt.
 
+  - name: Rollenpaare – Selbsttest der Neubewertung (muss lauffähig sein)
+    klasse: gate-selbsttest
+    schuetzt: Rollenpaare – Struktur, Wiedervorlage und Rollenlinks (fail-closed)
+    grund: >-
+      Der Selbsttest beweist, dass die Neubewertung nicht verlängert, was sie
+      nicht mit frischer GSC-Messung belegen kann (WF-54C4 / #1542, 14.12.2026).
+      Scheitert er, kann das Gate darunter nicht auf eine belegte Entscheidung
+      bauen – fail-closed wie bei jedem anderen Gate-Selbsttest.
+  - name: Rollenpaare – fällige Wiedervorlage belegt neu bewerten
+    klasse: inhalt
+    schuetzt: Rollenpaare – Struktur, Wiedervorlage und Rollenlinks (fail-closed)
+    grund: >-
+      Rechnet bei fälliger Wiedervorlage Struktur, Rollenlinks und Regel F am
+      Bestand nach und schreibt nur mit frischer Messung (data/gsc/meta.json,
+      Stand höchstens 14 Tage) und nur im KI-Autopilot eine neue, datierte
+      Entscheidung ins Register. Ohne frische Messung ändert der Schritt nichts,
+      und die Wache darunter bleibt rot. Ein Schreibfehler darf nicht als Erfolg
+      gelten – der Schritt blockiert dann wie das Gate, das er vorbereitet
+      (dieselbe Bauart wie „Cover-Herkunft – Belege nachziehen“).
   - name: Rollenpaare – Struktur, Wiedervorlage und Rollenlinks (fail-closed)
     klasse: inhalt
     grund: >-

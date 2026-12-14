@@ -363,3 +363,66 @@ test("F-10: Limiter greift, wenn er arbeitet (Gegenprobe)", async () => {
   assert.equal(r.status, 429);
   assert.equal(db.aufrufe.length, 0, "geblockt wird nichts geschrieben");
 });
+
+// Befund P2 (13.12.2026): Ohne Content-Length pufferten beide Worker den
+// GANZEN Körper (gemessen: ~1 MiB), bevor die Größenprüfung griff. Jetzt
+// bricht der Stream beim Überschreiten des Limits ab.
+function chunkAnfrage(stuecke, kopf = {}) {
+  const körper = new ReadableStream({
+    start(controller) {
+      for (const s of stuecke) controller.enqueue(s);
+      controller.close();
+    },
+  });
+  return new Request("https://stats.franksfinanzcheck.de/e", {
+    method: "POST",
+    headers: new Headers({ Origin: "https://franksfinanzcheck.de", ...kopf }),
+    body: körper,
+    duplex: "half",
+  });
+}
+
+test("ohne Content-Length: streaming-413 ohne den ganzen Körper zu lesen", async () => {
+  const db = fakeDb();
+  const stueck = new Uint8Array(4096).fill(0x61); // "a"
+  let ausgeliefert = 0;
+  const körper = new ReadableStream({
+    pull(controller) {
+      ausgeliefert += stueck.byteLength;
+      controller.enqueue(stueck); // endlos – nur der Abbruch beendet es
+    },
+  });
+  const r = await erfasse(new Request("https://stats.franksfinanzcheck.de/e", {
+    method: "POST",
+    headers: new Headers({ Origin: "https://franksfinanzcheck.de" }),
+    body: körper,
+    duplex: "half",
+  }), { DB: db }, JETZT);
+  assert.equal(r.status, 413);
+  assert.equal(db.aufrufe.length, 0);
+  assert.ok(ausgeliefert <= 64 * 1024,
+    `es wurden ${ausgeliefert} Bytes gezogen – der Abbruch greift nicht am Limit`);
+});
+
+test("fehlende oder falsche Content-Length: gültiges JSON bleibt gültig", async () => {
+  const db = fakeDb();
+  const roh = new TextEncoder().encode(JSON.stringify({ k: "strom", s: "2026-10-02-gasabschlag-berechnen" }));
+  const r = await erfasse(chunkAnfrage([roh], { "Content-Length": "3" }), { DB: db }, JETZT, bekannteArtikel);
+  assert.equal(r.status, 204, "eine falsche (zu kleine) Content-Length darf nicht abweisen");
+  assert.equal(db.aufrufe.length, 1);
+});
+
+test("mehrbyte-UTF-8 an der Grenze: Zeichen werden nicht zerschnitten", async () => {
+  const db = fakeDb();
+  // Gültiger Körper mit Umlauten, gestückelt mitten im Zeichen.
+  const roh = new TextEncoder().encode(JSON.stringify({ k: "strom", s: "2026-10-02-gasabschlag-berechnen", x: "äöü" }));
+  const stuecke = [];
+  for (let i = 0; i < roh.byteLength; i += 4) stuecke.push(roh.slice(i, i + 4));
+  const r = await erfasse(chunkAnfrage(stuecke), { DB: db }, JETZT, bekannteArtikel);
+  assert.equal(r.status, 204);
+  assert.equal(db.aufrufe.length, 1);
+
+  // Ungültige UTF-8-Folge -> 400, kein 500.
+  const kaputt = await erfasse(chunkAnfrage([new Uint8Array([0x7b, 0xff, 0xfe, 0x7d])]), { DB: fakeDb() }, JETZT);
+  assert.equal(kaputt.status, 400);
+});

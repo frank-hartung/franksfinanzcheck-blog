@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-06T23:19:18.898703+00:00",
-  "head": "b65e73f8a",
+  "signed_at": "2026-12-14T11:41:38.065756+00:00",
+  "head": "2963e46",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
@@ -20,7 +20,7 @@
     "layouts/_partials/pillar_box.html": "a9d2b6ccfa82f5add8c4de77e4d81f7129b47288f4946dcb6643ddb6ccbf0766",
     "layouts/index.sw.js": "5363a44b377a53bb546731de2e9e19e0c5a154171ff09a04e5121b2012419ac1",
     "layouts/pillar/list.html": "eaa48324e16d5b9ca314782881399733e8539010c4fb266c7ecddaf331ae4d91",
-    "layouts/pillar/single.html": "9917ad3506d3445aadc738af2fb4e5e0bc1fdec8d12322f59b6853bbd9473fee",
+    "layouts/pillar/single.html": "d699081689942f1b5da064c92b97968debe4d7886de1ce4d694341d69d59d99b",
     "layouts/robots.txt": "ec7bd0b0c26fab8d70b56fb3d23fcdf3f6f2fafa6523fe29a1a3d9351e29ab0a",
     "layouts/shortcodes/einspartabelle.html": "7c5a4b0b4b8847e4dc2582d107a08fad5fa34ab7313ab6eb155cb687acfd8c6a",
     "layouts/shortcodes/tarifvergleich.html": "df542c585d2746bff87fa1fee6af1ea543560aceaa741c5a5c3ebdef49a856ff",
@@ -59,34 +59,9 @@
     "static/images/brand/logo-light.svg": "fbcf9f4d3c82eb10a4b600ac027ee61afb7dae4a2cef04fe5a7b71fd100fadd4",
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
-  "files_sha256": "03e8faf9a04c79d3a8ae8c4901fd8b146c70e8759a2d593e716cf942173fb879",
-  "audit_start_sha256": "30bcd9f50c739461cf7afe23a6b197f94d9810b3487d9386578e25c45b9ac6e3",
+  "files_sha256": "783c7cc7e7e188f166d8132ac3c845d3da411210863f2fa8dfc22ad4525deca0",
+  "audit_start_sha256": "45cc368db1db43359ebd781ea3c2f5e3d4e269b72d3d23b39972f9e53e83a301",
   "audit": [
-    {
-      "date": "2026-11-13",
-      "art": "heal",
-      "head": "6c8a2d6",
-      "geaendert": [
-        "scripts/generate_covers.py"
-      ],
-      "herkunft": [
-        {
-          "pfad": "scripts/generate_covers.py",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "6c8a2d6",
-              "datum": "2026-11-13",
-              "betreff": "social: Autopilot-Plan aktualisiert + Beiträge versendet"
-            }
-          ],
-          "commits_art": "letzte-commits"
-        }
-      ],
-      "files_sha256": "7e28ca760a4f34867103d962168be51e0b6a9396bd9bfd9f8059ffaa22a63096",
-      "prev_sha256": null
-    },
     {
       "date": "2026-11-14",
       "art": "set-current",
@@ -110,7 +85,7 @@
         }
       ],
       "files_sha256": "513c07e546237c98807ffe8d53e21eed0e1015703623b019101a7def58b461ca",
-      "prev_sha256": "30bcd9f50c739461cf7afe23a6b197f94d9810b3487d9386578e25c45b9ac6e3"
+      "prev_sha256": null
     },
     {
       "date": "2026-11-14",
@@ -382,8 +357,38 @@
           "commits_art": "seit-signatur"
         }
       ],
-      "prev_sha256": "01704d265d687594425840a1c02df800ad1d59c834511286d920b3b491fdb2be",
-      "files_sha256": "03e8faf9a04c79d3a8ae8c4901fd8b146c70e8759a2d593e716cf942173fb879"
+      "files_sha256": "03e8faf9a04c79d3a8ae8c4901fd8b146c70e8759a2d593e716cf942173fb879",
+      "prev_sha256": "01704d265d687594425840a1c02df800ad1d59c834511286d920b3b491fdb2be"
+    },
+    {
+      "date": "2026-12-14",
+      "art": "heal",
+      "head": "2963e46",
+      "geaendert": [
+        "layouts/pillar/single.html"
+      ],
+      "herkunft": [
+        {
+          "pfad": "layouts/pillar/single.html",
+          "klasse": "fest",
+          "urteil": "VERSIEGELBAR",
+          "commits": [
+            {
+              "sha": "2963e46",
+              "datum": "2026-12-14",
+              "betreff": "Layout-Budget: Cover-Huelle der Ratgeber-Karten entfernt (1202 -> 1169)"
+            },
+            {
+              "sha": "2732a1f",
+              "datum": "2026-12-13",
+              "betreff": "Cloudflare-Taktgeber: Weiterleitungen sicher und kompatibel behandeln (#1539)"
+            }
+          ],
+          "commits_art": "letzte-commits"
+        }
+      ],
+      "prev_sha256": "d09484251d0e0ee1d492fca53e12ae855500d117e4c5cb1a8c0d6b643971a990",
+      "files_sha256": "783c7cc7e7e188f166d8132ac3c845d3da411210863f2fa8dfc22ad4525deca0"
     }
   ]
 }

@@ -470,6 +470,30 @@ class TemplateVertragTests(unittest.TestCase):
             encoding="utf-8")
         self.assertIn(r"<h[23] id=", text)
 
+    def test_keine_span_huelle_um_das_karten_cover(self):
+        """13.12.2026: Die Hülle `<span class="ff-pc-card__cover">` um
+        `<picture>` war ein reines DOM-Element ohne Gestaltungswert – die
+        Klasse sitzt jetzt auf `<picture>` selbst. Auf /pillar/strom-sparen/
+        sind das 33 Elemente weniger; mit der Hülle lag der Laufzeit-DOM
+        wieder über der Zielmarke 1200 (1202). Ein Rückbau fällt hier auf,
+        bevor der teure Browser-Lauf ihn meldet."""
+        roh = (ROOT / "layouts/pillar/single.html").read_text(encoding="utf-8")
+        # Begründungskommentare nennen die alte Hülle beim Namen – geprüft
+        # wird das MARKUP, nicht der Kommentar.
+        quelle = re.sub(r"\{\{-?\s*/\*.*?\*/\s*-?\}\}", "", roh, flags=re.S)
+        self.assertNotRegex(
+            quelle, r'<span\s+class="ff-pc-card__cover"',
+            "Die span-Hülle um <picture> ist zurück – sie kostet ein Element je Karte")
+        self.assertIn('<picture class="ff-pc-card__cover">', quelle,
+                      "Die Cover-Klasse muss auf <picture> sitzen")
+        self.assertIn('<span class="ff-pc-card__cover--fallback">', quelle,
+                      "Der Fallback ohne Cover bleibt ein span (er hat kein <picture>)")
+        css = (ROOT / "assets/css/extended/zzz-agency-polish.css").read_text(encoding="utf-8")
+        block = re.search(r"\.ff-pc-card__cover\s*\{([^}]*)\}", css)
+        self.assertIsNotNone(block, "Die Cover-Regel fehlt")
+        self.assertIn("display: block", block[1])
+        self.assertIn("overflow: hidden", block[1])
+
 
 class JsdomParitaetTests(unittest.TestCase):
     """Optionaler Gegenbeweis gegen einen echten HTML-Parser (jsdom).
