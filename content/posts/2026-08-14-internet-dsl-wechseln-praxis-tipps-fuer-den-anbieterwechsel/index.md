@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-11-04
+lastmod: 2026-12-14
 title: "DSL-Anbieterwechsel: Ablauf, Ausfallzeiten und Effektivpreis"
 description: "Beim DSL-Wechsel soll der neue Anschluss rechtzeitig bereitstehen. Kläre den Schalttermin und vergleiche die Gesamtkosten statt nur den Einstiegspreis."
 date: 2026-08-14T08:35:12Z
@@ -20,12 +20,12 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: d19933f723c037941d47eee9056e63d7a0874af0e1687ead9227def392943557
     geprueft_am: 2026-11-13
-kurzantwort: "Ein Anbieterwechsel bei Internet und DSL ist heute meist ein Verwaltungsprozess, kein Technikdrama. Wer Effektivpreis, Bonus, Routerkosten und Laufzeit sauber vergleicht, spart über 24 Monate oft mehrere hundert Euro. Wichtig ist vor allem, den Wechsel möglichst über den neuen Anbieter laufen zu lassen und nicht nur auf die erste Rabattphase zu schauen."
+kurzantwort: "Ein Anbieterwechsel bei Internet und DSL ist heute meist ein Verwaltungsprozess, kein Technikdrama. Wer Effektivpreis, Bonus, Routerkosten und Laufzeit vergleicht, erkennt, ob ein Wechsel über 24 Monate günstiger ist. Wichtig ist, den Wechsel möglichst über den neuen Anbieter abzuwickeln und nicht nur auf die erste Rabattphase zu schauen."
 
 social_posted: true
 keywords: ["DSL wechseln", "Internet Anbieterwechsel", "DSL Tarifvergleich", "Highspeed Internet", "Router mieten oder kaufen", "Internet & DSL wechseln", "DSL-Anbieterwechsel", "DSL Anbieterwechsel"]
-pin_title: "Internet und DSL wechseln: Praxis-Tipps ohne Ausfall"
-pin_description: "*Werbung | DSL-Anbieterwechsel ohne Internet-Loch: Portierung, Kündigung durch den Neuanbieter und der echte Effektivpreis über 24 Monate. Wer diese 4 Phasen kennt, spart 280 bis 380 Euro und behält jederzeit Anschluss. Jetzt die Schritt-für-Schritt-Anleitung lesen."
+pin_title: "DSL-Anbieterwechsel: Ablauf, Ausfallzeiten und Effektivpreis"
+pin_description: "*Werbung | Prüfe vor dem DSL-Anbieterwechsel die Portierung, die Kündigung durch den neuen Anbieter und den Effektivpreis über 24 Monate. Eine Modellrechnung im Beitrag zeigt mögliche Einsparungen; dein Ergebnis hängt von Tarif, Bonus und Routerkosten ab. Hier findest du die Schritte für einen gut geplanten Wechsel."
 pinwand: "Internet & DSL | WLAN-Tipps & Tarife"
 quellen:
   - id: "Q1"
@@ -285,7 +285,7 @@ Diese Minute Aufmerksamkeit spart dir oft die ärgerlichsten Fehlentscheidungen.
 
 ## Fazit: Beim DSL-Wechsel gewinnt, wer sauber rechnet
 
-Ein **[Internet Anbieterwechsel](../../posts/2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet/)** ist heute deutlich einfacher, als viele denken im Rechenfall. Die große Kunst liegt nicht in der Technik, sondern im Rechnen. Wer Bonus, Grundgebühr, Routerkosten und Laufzeit sauber zusammennimmt, spart oft mehrere hundert Euro über zwei Jahre.
+Beim DSL-Anbieterwechsel zählt nicht nur die Technik, sondern auch die Rechnung. Addiere Bonus, Grundgebühr und Routerkosten für dieselbe Vertragsdauer. So vergleichst du den Effektivpreis, statt dich vom Lockpreis der ersten Monate leiten zu lassen.
 
 Wichtig ist vor allem: Nicht vom schönsten Lockpreis blenden lassen. Der starke Tarif ist nicht der lauteste, sondern der mit dem besten Gesamtpaket. Genau so wird aus ein paar Minuten Vergleich ein echter Vorteil für deine Fixkosten.
 

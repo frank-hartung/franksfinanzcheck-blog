@@ -2,7 +2,7 @@
 title: "Lastschrift und Dauerauftrag: Was du prüfen solltest"
 description: "Wer löst die Zahlung aus: du oder der Zahlungsempfänger? So unterscheidest du Dauerauftrag und Lastschrift und weißt, wo du eine Zahlung ändern kannst."
 date: 2026-08-28T06:10:00Z
-lastmod: 2026-10-13
+lastmod: 2026-12-14
 draft: false
 tags: ["Girokonto", "Kreditkarte und Kredit"]
 categories: ["Ratgeber"]
@@ -19,7 +19,7 @@ engine_level: "draft"
 redaktionelle_pruefung:
   risikoklasse: "erhoeht"
   status: "ausstehend"
-  aenderungsgrund: "Erstentwurf zur Nachlieferung des Publikationstags 28.08.2026 – Zahlungswege belegt, keine Fristen behauptet"
+  aenderungsgrund: "H2 an das vorhandene Fokus-Keyword angepasst; Zahlungs- und Fristinhalte unverändert, fachliche Freigabe bleibt ausstehend."
 
 inspiration: "Abbuchungen prüfen: Dauerauftrag, Lastschrift, Kartenzahlung"
 cover:
@@ -58,7 +58,7 @@ Lastschrift prüfen heißt zuerst: der Blick auf das Konto am Monatsende. Er lie
 
 Es gibt drei Wege, auf denen Geld ohne dein tägliches Zutun das Konto verlässt. Sie sehen auf dem Auszug ähnlich aus und funktionieren völlig unterschiedlich. Wer sie unterscheiden kann, spart im Streitfall Wochen.
 
-## Drei Wege, wie Geld dein Konto verlässt
+## Überweisung, Dauerauftrag und Lastschrift unterscheiden
 
 **Überweisung.** Du gibst jeden Vorgang selbst in Auftrag. Ohne deinen Auftrag passiert nichts. Der häufigste Weg für Rechnungen und Einmalzahlungen.
 

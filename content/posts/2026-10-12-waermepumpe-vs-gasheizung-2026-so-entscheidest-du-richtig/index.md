@@ -3,7 +3,7 @@ title: "Wärmepumpe vs. Gasheizung 2026: So entscheidest du richtig"
 description: "Wärmepumpe oder Gasheizung: Vergleiche Investition und Betrieb für dasselbe Gebäude. Rechne mit Preisvarianten, statt nur ein Szenario anzusetzen."
 
 date: 2026-10-23T01:33:21Z
-lastmod: 2026-11-04
+lastmod: 2026-12-14
 draft: false
 reserve_published: 2026-10-23
 reserve_reaktiviert: "2026-10-07 – Rückholung (#614): Befund der Klasse „heilbar“ ist heilbar, Wirkungsnachweis lesbarkeit_heiler.py"
@@ -21,7 +21,7 @@ engine_level: "draft"
 redaktionelle_pruefung:
   risikoklasse: "standard"
   status: "ausstehend"
-  aenderungsgrund: "Erstentwurf – Risikoklasse bei der Redaktion vorgemerkt"
+  aenderungsgrund: "KI-Redaktion 2026-12-14: Kostenmodell auf gleiche Nutzwärme bezogen und rechnerisch korrigiert; unbelegte Förder-, Marktpreis- und Amortisationsversprechen entfernt. Fachliche Prüfung bleibt ausstehend."
 
 inspiration: "Wärmepumpe vs. Gasheizung: Was lohnt sich 2026?"
 cover:
@@ -36,11 +36,11 @@ cover:
     geprueft_am: 2026-11-13
 quellen:
   - id: "Q1"
-    titel: "Bundesnetzagentur - Energie"
-    url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    titel: "Preise und Abschläge"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html"
     herausgeber: "Bundesnetzagentur"
-faktencheck: 2026-12-04
-kurzantwort: "Eine moderne Wärmepumpe senkt die laufenden Heizkosten im Vergleich zu einer neuen Gasheizung oft deutlich, weil sie Umweltwärme nutzt und die steigende CO₂-Abgabe vermeidet. Die Beispielrechnung im Artikel zeigt, ab welchem Wärmebedarf und Förderanteil sich der höhere Kaufpreis für dein Haus rechnet."
+faktencheck: 2026-12-14
+kurzantwort: "Ob Wärmepumpe oder Gasheizung günstiger ist, hängt von Gebäude, Anschaffung, Verbrauch, Tarifen und den konkreten Vertragsbedingungen ab. Die Modellrechnung zeigt ihre Annahmen offen; sie ist weder Marktpreis noch Prognose für dein Haus."
 ---
 
 
@@ -51,240 +51,134 @@ kurzantwort: "Eine moderne Wärmepumpe senkt die laufenden Heizkosten im Verglei
 Ein Heizungsvergleich beginnt beim Gebäude, nicht beim Gerätepreis. Wärmebedarf, Vorlauftemperatur und verfügbare Anschlüsse bestimmen mit, welche Lösung technisch und finanziell infrage kommt.
 
 **Das Wichtigste in Kürze**
-- Eine **Wärmepumpe** senkt den Bezug von Energie stark, verlangt aber höhere Kosten beim Kauf.
-- Die **Gasheizung** startet mit kleinerem Kaufpreis, birgt aber hohe Risiken beim Preis für Gas.
-- Dein gewählter Stromtarif entscheidet stark über die laufenden Kosten.
-- Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 %.
-- Die steigende CO₂-Abgabe verteuert fossile Brennstoffe in den kommenden Jahren [Schritt für Schritt](../../posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/).
+- Vergleiche Anschaffung, Umbauten und laufende Kosten für dieselbe bereitgestellte Wärmemenge.
+- Wärmebedarf, Anlageneffizienz und tatsächliche Tarife bestimmen die Betriebskosten.
+- Förderung kann die Investition verändern; Bedingungen und Förderfähigkeit musst du vor dem Auftrag aktuell prüfen.
+- Eine einzelne Modellrechnung ist keine Preisprognose und ersetzt keine Angebote für dein Gebäude.
 
 ---
 
-💡 **Schnell-Tipp von FranksFinanzcheck:** Die besten Tarife findest du über unseren Partner-Vergleich: [**Jetzt Gastarife vergleichen**](/go/gas/)
-*(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.)*
+**Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
-## Warum lohnt sich eine Wärmepumpe im Jahr 2026?
+💡 **Schnell-Tipp von FranksFinanzcheck:** Vergleiche konkrete Tarife für deinen Wohnort und Verbrauch: [**Gastarife vergleichen**](/go/gas/)
 
-Deine Wärmepumpe nutzt die freie Wärme aus Luft, Erde oder Wasser.
-Ein elektrischer Antrieb hebt diese Wärme auf das nötige Niveau für deine Heizung.
-Eine Leistungszahl (COP) von 3 bis 5 gilt dabei als üblicher Wert für das Rechenbeispiel.
-Das heißt im Rechenbeispiel: Aus einer Kilowattstunde Strom gewinnst du drei bis fünf Kilowattstunden Wärme.
+## Warum kann sich eine Wärmepumpe rechnen?
 
-Der größte Vorteil zeigt sich bei deinen monatlichen Fixkosten.
-Sobald sich der höhere Kaufpreis bezahlt gemacht hat, sparst du jeden Monat Geld.
-Mit einem eigenen Tarif für Wärmepumpen sinken deine Ausgaben oft noch weiter.
-Der Umstieg [schützt dich](../../posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/) außerdem vor steigenden Abgaben auf fossile Brennstoffe.
+Eine Wärmepumpe nutzt Umweltwärme und benötigt dafür Strom. Wie viel Strom sie für die gewünschte Wärme braucht, hängt unter anderem von Gebäude, Auslegung und Heizsystem ab. Ein Kennwert aus einem Prospekt ist deshalb keine Zusage für den Verbrauch im eigenen Haus.
 
-Prüfe vorab den Platz für das Außengerät auf deinem Grundstück.
-Dein Haus braucht zudem einen passenden Anschluss für den Strom.
+Für den Vergleich zählt die Wärme, die im Gebäude ankommt. Stelle dafür den Wärmebedarf, die Effizienz der jeweiligen Anlage, den tatsächlichen Arbeitspreis und die jährlichen Fixkosten gegenüber. Hole Angebote ein, die Installation und nötige Umbauten getrennt ausweisen.
 
-Alte Zählerschränke brauchen oft ein Update vom Fachmann.
-Plane für diesen Umbau in deiner Beispielrechnung rund 1.500 € bis 3.000 € ein.
-
-### Kostenübersicht und Amortisationsrechnung
-
-Die folgende Tabelle zeigt eine Modellrechnung mit klaren Annahmen für den direkten Vergleich:
-
-| Position | Wärmepumpe (Modellrechnung mit Förderung) | Gasheizung (Modellrechnung) |
-|----------|-----------------------------|------------------------------|
-| Kauf und Einbau (Annahme) | 18.000 € (nach 30 % Zuschuss) | 9.500 € |
-| Umbau Zählerschrank (Annahme) | 2.000 € | – |
-| Betrieb pro Jahr (Annahme Strom 30 ¢/kWh) | 1.125 € | 1.500 € (Gas 10 ¢/kWh) |
-| Wartung pro Jahr (Annahme) | 80 € | 150 € |
-| Summe nach 10 Jahren (Beispielrechnung) | 31.300 € | 26.500 € |
-| Summe nach 20 Jahren (Beispielrechnung) | 42.500 € | 41.500 € |
-
-Bei einer Annahme von 30 ¢/kWh Strom holt die Wärmepumpe den Vorsprung [Schritt für Schritt](../../posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/) auf.
-Steigt der Gaspreis stärker als der Strompreis, verkürzt sich die Zeit bis zum Gleichstand.
-Die Rechnung bleibt stabil, weil die Wärme aus der Luft nichts kostet.
-Ein genauer Heizung Vergleich zeigt dir, wie viel du bei deinem Haus sparst.
+Ein eigener Stromtarif kann die Rechnung verändern, ist aber nicht automatisch günstiger. Vergleiche den Gesamtpreis und die Vertragsbedingungen mit deinem bestehenden Tarif. Prüfe mögliche Förderungen und deren Voraussetzungen direkt bei der zuständigen Förderstelle, bevor du einen Auftrag verbindlich erteilst.
 
 ## Was kostet eine Gasheizung im Vergleich?
 
-Der Kauf einer neuen Gasheizung liegt in einer typischen Beispielrechnung zwischen 7.000 € und 12.000 €.
-Der Einbau klappt meist in wenigen Tagen und ohne großen Umbau im Keller.
-Trotzdem hängst du damit direkt an den Preisen der globalen Märkte.
-Für unsere Modellrechnung im Jahr 2026 setzen wir Gaspreise zwischen 8 ¢ und 12 ¢ pro Kilowattstunde an.
+Einen allgemein gültigen Kaufpreis gibt es nicht. Gebäudezustand, Anschluss, Abgasführung, Ausbau der alten Anlage und örtliche Angebote beeinflussen die Investition. Auch die laufenden Ausgaben lassen sich erst mit dem tatsächlichen Verbrauch und dem konkreten Vertrag sinnvoll vergleichen.
 
-Bei einer Annahme von 15.000 kWh Bedarf im Jahr zahlst du in dieser Beispielrechnung 1.200 € bis 1.800 € pro Jahr.
-Ein Preissprung am Markt kann deine Planung sofort kippen.
-Rechne auch den steigenden CO₂-Preis mit ein, der Gas Jahr für Jahr teurer macht.
-Das macht die **Gasheizung** auf lange Sicht zu einem spürbaren Kostenrisiko.
-
-Vergiss auch nicht die laufenden Kosten für Pflege und Prüfung.
-Ein Gasbrenner braucht jedes Jahr eine Wartung und den Besuch vom Schornsteinfeger.
-Bei einer Wärmepumpe fällt keine Verbrennung an, was die Wartung günstig hält.
-Das spart dir über die Laufzeit weiteres Geld.
-
-### Langfristige Preisentwicklung und Szenarioanalyse
-
-Die folgende Tabelle zeigt eine Modellrechnung für steigende Preise über mehrere Jahre:
-
-| Zeitraum (Modellrechnung) | Gaspreis (¢/kWh Annahme) | CO₂-Aufschlag (¢/kWh) | Kosten Gas (€/Jahr im Modell) | Strompreis (¢/kWh Annahme) | Kosten WP (€/Jahr im Modell) |
-|------|------------------|--------------------|----------------------------|--------------------|--------------------------|
-| Startjahr | 10,0 | 5,0 | 1.500 | 30,0 | 1.125 |
-| Stufe 2 | 12,5 | 7,0 | 1.925 | 32,0 | 1.200 |
-| Stufe 3 | 15,0 | 9,0 | 2.350 | 34,0 | 1.280 |
-| Stufe 4 | 18,0 | 12,0 | 2.850 | 36,0 | 1.360 |
-
-Auch wenn der Strompreis leicht steigt, bleibt die Wärmepumpe im Betrieb günstiger.
-Die Umweltwärme aus der Luft bleibt schließlich frei verfügbar.
-Darum muss ein ehrlicher Heizung Vergleich immer den Blick auf viele Jahre richten.
-Nur so triffst du eine sichere Wahl für dein Konto.
+Rechne bei beiden Systemen mit derselben bereitgestellten Wärme und berücksichtige neben dem Arbeitspreis auch Grundpreis, Wartung, notwendige Umbauten und mögliche Folgekosten. Künftige Energiepreise sind unsicher; eine feste Preisentwicklung lässt sich aus einer einzelnen Beispielrechnung nicht ableiten.
 
 ## Welche Faktoren beeinflussen die Heizkosten?
 
-Der Zustand deines Hauses bestimmt deinen Bedarf an Wärme.
-Dichte Wände und gute Fenster halten die Hitze lange im Zimmer.
-Jedes Grad weniger Vorlauf spart dir sofort Strom an der Pumpe.
-Prüfe deshalb vorab, ob deine Heizkörper mit niedrigen Temperaturen auskommen.
+- **Gebäude und Wärmebedarf:** Dämmung, Fenster, beheizte Fläche und Nutzung verändern den Bedarf.
+- **Anlage und Einstellung:** Auslegung, Vorlauftemperatur und Regelung beeinflussen, wie effizient die Wärme bereitgestellt wird.
+- **Tarif:** Arbeitspreis, Grundpreis, Laufzeit und Preisänderungsbedingungen gehören zusammen.
+- **Investition und Folgekosten:** Einbau, Anpassungen am Gebäude oder der Elektrik, Wartung, Finanzierung und spätere Reparaturen sollten in die Rechnung.
+- **Förderung:** Sie kann die Investition beeinflussen, ist aber an aktuelle Bedingungen gebunden und darf nicht als sicherer Betrag vorausgesetzt werden.
 
-Dein Verbrauch entscheidet darüber, wie schnell sich die neue Anlage rechnet.
-Wer ein großes Haus heizt, spart durch den günstigen Betrieb der Wärmepumpe jeden Monat mehr ein.
-So spielst du den höheren Kaufpreis deutlich rascher wieder ein.
-Ein sauberer Abgleich der Heizkörper verstärkt diesen Effekt.
-
-Achte außerdem genau auf deinen Tarif für Strom.
-Ein günstiger Arbeitspreis verbessert die Bilanz deiner Anlage stark.
-Ein kluger Vergleich prüft immer Technik und Tarif zusammen.
-Nutze Zuschüsse vom Staat konsequent für deine Beispielrechnung – ein Förderbonus senkt deinen eigenen Anteil oft um viele tausend Euro.
-
-### Einfluss der Gebäudetechnik
-
-Die folgende Übersicht zeigt als Modellrechnung, wo ein Haus typischerweise Wärme verliert:
-
-| Bauteil | U-Wert (W/m²K in Beispielrechnung) | Anteil am Verlust (Beispielrechnung) |
-|---------|----------------|--------------------------|
-| Außenwand | 0,20–0,30 | 30 % des Wärmeverlusts |
-| Dach | 0,10–0,15 | 15 % |
-| Fenster | 0,80–1,20 | 25 % |
-| Bodenplatte | 0,30–0,40 | 10 % |
-| Lüftung | 0,05–0,10 | 5 % |
-
-Dämmst du die Fassade nach, sinkt der Verlust über die Wand stark.
-In einer Beispielrechnung drückt das den Wärmebedarf im Jahr um rund 15 %.
-Dadurch zahlt sich eine kleinere Wärmepumpe in der Modellrechnung oft bis zu drei Jahre früher aus.
-Ein klarer Plan vor dem Tausch der Heizung schont dein Budget.
+Pauschale Wärmeverlust-Anteile oder Bauteilwerte wären ohne Angaben zum konkreten Haus irreführend. Für die Entscheidung zählt daher eine Prüfung des eigenen Gebäudes statt eines allgemeinen Prozentwerts.
 
 ## Typische Fehler beim Heizung Vergleich
 
-1. **Nur auf den Kaufpreis schauen** – Wer in der Beispielrechnung die laufenden Kosten über 20 Jahre ausblendet, zahlt am Ende oft drauf.
-2. **Laborwerte blind übernehmen** – Bei starkem Frost sinkt die Leistung; rechne immer mit einer realistischen Jahreszahl.
-3. **Konstante Gaspreise ansetzen** – Steigende Abgaben machen fossile Brennstoffe auf Dauer teurer.
-4. **Die Dämmung vergessen** – Ohne dichte Fenster arbeitet jede Heizung unnötig teuer.
-5. **Zuschüsse zu spät prüfen** – Wer den Antrag vergisst, verschenkt in der Beispielrechnung bis zu 70 % mögliche Förderung.
+1. **Nur den Kaufpreis vergleichen** – Betrieb, Umbau und Wartung gehören ebenfalls in die Rechnung.
+2. **Kennwerte mit Jahresverbrauch verwechseln** – Nutze für die Planung den erwarteten Betrieb am eigenen Gebäude.
+3. **Energiepreise als sicher annehmen** – Rechne mehrere Preisvarianten durch, statt eine Prognose als Tatsache zu behandeln.
+4. **Den Gebäudestatus ausblenden** – Heizflächen, Dämmung und Regelung können das Ergebnis verändern.
+5. **Förderung voraussetzen** – Prüfe Voraussetzungen und Antragsreihenfolge aktuell, bevor du sie in die Investitionssumme einrechnest.
 
-### Pro- und Contra-Tabelle
+### Wärmepumpe und Gasheizung fair vergleichen
 
-| Kriterium | Wärmepumpe (Vorteil) | Wärmepumpe (Nachteil) | Gasheizung (Vorteil) | Gasheizung (Nachteil) |
-|-----------|------------------|----------------------|------------------|----------------------|
-| **Kaufpreis** | Hohe Zuschüsse möglich | Hoher Betrag beim Start | Kleinerer Kaufpreis | Keine Zuschüsse mehr |
-| **Betrieb** | Günstig mit Heizstrom | Hängt am Strompreis | Einfach kalkulierbar bei Preisbindung | Steigende CO₂-Kosten |
-| **Umwelt** | Sauber mit Ökostrom | Braucht Platz für Außengerät | Kompakte Bauweise | Hoher Ausstoß an CO₂ |
-| **Wartung** | Geringer Aufwand ohne Kamin | Gute Planung nötig | Bekannte Technik | Jährliche Kosten für Schornsteinfeger |
-| **Zukunft** | Passt perfekt zu Solarstrom | Prüft Zählerschrank vorab | Schneller Tausch im Bestand | Abhängig vom Gasnetz |
+| Prüfpunkt | Wärmepumpe | Gasheizung |
+|---|---|---|
+| Wärmebedarf | Strombedarf mit einer passenden Effizienzannahme berechnen | Gasbedarf für dieselbe Nutzwärme und den Anlagenwirkungsgrad berechnen |
+| Investition | Angebot, Elektroarbeiten und mögliche Förderung getrennt prüfen | Angebot, Anschluss- und Ausbauarbeiten getrennt prüfen |
+| Betrieb | tatsächlichen Stromtarif und mögliche Zusatzkosten einsetzen | tatsächlichen Gastarif, Grundpreis und Vertragsbedingungen einsetzen |
+| Zukunft | Preis- und Reparaturszenarien getrennt ausweisen | Preis- und Reparaturszenarien getrennt ausweisen |
+
+Keine Spalte ist pauschal günstiger: Entscheidend sind die Werte für dein Gebäude und die Vertragsangebote, die du tatsächlich erhältst.
 
 ## Checkliste für den Heizung Vergleich
 
-| Punkt | Was du prüfen musst | Warum wichtig (Beispielrechnung) |
-| :--- | :--- | :--- |
-| Kaufpreis | Drei Angebote einholen | Schützt vor überteuerten Preisen |
-| Betrieb | Strom- und Gaspreise [2026 vergleichen](../../posts/2026-08-26-handytarif-vergleichen-2026-guenstige-tarife/) | Zeigt die echte Last pro Monat |
-| Effizienz | Leistung bei Frost prüfen | Verhindert hohe [Stromkosten](../../posts/2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick/) im Winter |
-| Gaspreis | Steigende CO₂-Abgabe einrechnen | Macht das Preisrisiko bei Gas sichtbar |
-| Dämmung | Zustand der Fenster prüfen | Bestimmt die passende Größe der Anlage |
-| Zuschuss | Förderprogramme vorab klären | Senkt den Kaufpreis im Rechenbeispiel um bis zu 21.000 € |
-| Elektrik | Zählerschrank prüfen lassen | Vermeidet Überraschungen beim Einbau |
+| Punkt | Was du prüfen solltest |
+|---|---|
+| Gebäude | Wärmebedarf, Heizflächen, Vorlauftemperatur und Zustand der Gebäudehülle |
+| Angebote | Anschaffung, Installation und notwendige Umbauten nachvollziehbar trennen |
+| Betrieb | Verbrauch für dieselbe Nutzwärme mit deinen aktuellen Tarifen berechnen |
+| Verträge | Grundpreis, Laufzeit und Preisänderungsregeln mitprüfen |
+| Förderung | Aktuelle Förderfähigkeit, Bedingungen und Antragsreihenfolge bei der zuständigen Stelle prüfen |
+| Folgekosten | Wartung, Finanzierung, mögliche Reparaturen und Ersatzteile berücksichtigen |
 
-## Modellrechnung – Wie viel kannst du sparen?
+## Modellrechnung: gleiche Wärme, offene Annahmen
 
-Für unsere Modellrechnung setzen wir folgende Annahmen für ein Einfamilienhaus an:
-- Annahme Wohnfläche: 150 m².
-- Annahme Wärmebedarf: 15.000 kWh pro Jahr.
-- Annahme Strompreis: 30 ¢/kWh.
-- Annahme Gaspreis: 10 ¢/kWh.
-- Annahme Jahresarbeitszahl der Wärmepumpe: 4,0.
+Das folgende Beispiel ist eine reine Modellrechnung. Die Beträge sind keine Marktpreise oder Angebote. Sie sollen zeigen, wie die Kosten zusammenhängen; für deine Entscheidung müssen die Eingaben durch Werte aus deinem Gebäude und deinen Verträgen ersetzt werden.
 
-**Rechnung im Modell:**
-- Wärmepumpe in der Beispielrechnung: 15.000 kWh / 4,0 = 3.750 kWh Strombedarf.
-- [Stromkosten](../../posts/2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick/) in dieser Beispielrechnung: 3.750 kWh × 0,30 € = 1.125 € pro Jahr.
-- Gasheizung in dieser Beispielrechnung: 15.000 kWh × 0,10 € = 1.500 € pro Jahr.
+**Modellannahmen:**
+- Bereitgestellte Wärme: 15.000 kWh pro Jahr.
+- Wärmepumpe: Jahresarbeitszahl 4,0; Strompreis 0,30 €/kWh.
+- Gasheizung: angenommener saisonaler Wirkungsgrad 90 %; Gaspreis 0,10 €/kWh.
+- Anschaffung und Einbau Wärmepumpe: 18.000 €; zusätzlich 2.000 € für Elektrik.
+- Anschaffung und Einbau Gasheizung: 9.500 €.
+- Wartung: Wärmepumpe 80 € pro Jahr; Gasheizung 150 € pro Jahr.
+- Keine Förderung eingerechnet; Preise bleiben im gesamten Modell unverändert.
 
-**Ergebnis der Modellrechnung:**
-Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr an reinen Heizkosten. Ob ein spezieller Wärmepumpen-Stromtarif für dich günstiger ist, zeigt nur der Vergleich mit deinem Vertrag; Marktpreise und Wechselregeln bündelt die [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html).
-Nimmst du in einer erweiterten Modellrechnung steigende CO₂-Preise hinzu, wächst der Vorteil schnell auf über 500 € im Jahr.
-Mit passender Förderung rechnet sich der Vergleich **Wärmepumpe vs. Gasheizung** in dieser Beispielrechnung für 2026 oft nach 10 bis 12 Jahren.
+Die Wärmepumpe benötigt in diesem Modell 15.000 kWh ÷ 4,0 = 3.750 kWh Strom. Bei 0,30 €/kWh ergeben sich 1.125 € Energiekosten pro Jahr. Für dieselbe Nutzwärme setzt das Modell bei der Gasheizung 15.000 kWh ÷ 0,90 = rund 16.667 kWh Gas an. Bei 0,10 €/kWh sind das rund 1.667 € pro Jahr. Die Wirkungsgrade und Preise sind gesetzte Modellwerte, keine Aussage über typische Anlagen oder aktuelle Tarife.
 
-### Szenario mit steigendem Strompreis
+| Position | Wärmepumpe (Modell) | Gasheizung (Modell) |
+|---|---:|---:|
+| Anschaffung und Einbau | 18.000 € | 9.500 € |
+| Elektrik-Umbau | 2.000 € | – |
+| Energie pro Jahr | 1.125 € | 1.667 € |
+| Wartung pro Jahr | 80 € | 150 € |
+| Gesamtkosten nach 10 Jahren | 32.050 € | 27.670 € |
+| Gesamtkosten nach 20 Jahren | 44.100 € | 45.840 € |
 
-| Strompreis (Annahme) | Bedarf WP (kWh im Modell) | Kosten WP (Beispielrechnung €/Jahr) | Vorteil zu Gas (€/Jahr) |
-|------------|---------------------------|--------------------|---------------------------|
-| 30 ¢ | 3.750 | 1.125 | +375 |
-| 35 ¢ | 3.750 | 1.313 | +187 |
-| 40 ¢ | 3.750 | 1.500 | 0 |
-| 45 ¢ | 3.750 | 1.688 | -188 |
-
-Selbst bei einem Strompreis von 40 ¢/kWh in der Annahme bleibt die Wärmepumpe auf Augenhöhe.
-Der CO₂-Preis treibt den Gaspreis schließlich gleichzeitig nach oben.
-So bleibt der Vorteil der freien Umweltwärme erhalten.
+Die jährlichen Gesamtkosten liegen in diesem Modell bei 1.205 € für die Wärmepumpe und 1.817 € für die Gasheizung. Der Investitionsunterschied beträgt 10.500 €. Teilt man ihn durch die modellierte jährliche Kostendifferenz von 612 €, ergibt sich eine einfache rechnerische Schwelle von rund 17,2 Jahren. Das ist keine Amortisationsprognose: Finanzierung, Preisänderungen, CO₂-Kosten, Grundpreise, Förderung, Reparaturen und Ersatzinvestitionen sind nicht eingerechnet. Die Summen der Tabelle verwenden die auf volle Euro gerundeten Jahreskosten.
 
 ## So gehst du vor: 4K-Prüfpfad im Überblick
 
-1. **Kosten fixieren** – Sammle deine alten Abrechnungen und stelle den Wärmebedarf der letzten Abrechnungsjahre fest.
-2. **Konditionen vergleichen** – Stelle Kaufpreis, Zuschuss, Wartung und Betrieb in einer ehrlichen Tabelle gegenüber.
-3. **Kündigungsfristen nutzen** – Wechsle rechtzeitig deinen Versorger, um zum Start der neuen Anlage den besten Tarif zu sichern.
-4. **Kurs halten** – Unterschreibe den Auftrag erst, wenn die Förderung bestätigt ist und die Rechnung für dein Haus aufgeht.
+1. **Kosten fixieren** – Sammle Abrechnungen und ermittle den Wärmebedarf aus den verfügbaren Verbrauchsdaten.
+2. **Konditionen vergleichen** – Stelle tatsächliche Angebote, Umbauten, Wartung und Betrieb in einer Tabelle gegenüber.
+3. **Tarife und Förderung prüfen** – Verwende die konkreten Vertragswerte und kontrolliere Förderbedingungen bei der zuständigen Stelle.
+4. **Entscheidung absichern** – Lass technische Fragen vom Fachbetrieb klären und dokumentiere, welche Werte Angebot, Modellannahme oder noch offene Größe sind.
 
-## Fazit: Was lohnt sich 2026?
+## Fazit: Was lohnt sich für dein Haus?
 
-Die Wärmepumpe ist für sanierte Häuser und Neubauten meist die wirtschaftlichere Wahl.
-Du machst dich unabhängiger von Gaspreisen und sicherst dir hohe Zuschüsse.
-Eine neue Gasheizung bleibt vor allem eine Übergangslösung, wenn ein Umbau aktuell nicht darstellbar ist.
+Eine allgemeine Antwort gibt es nicht. Im Modell ist die Gasheizung zunächst günstiger; bei den gewählten konstanten Preisen liegt die Wärmepumpe nach zwei Jahrzehnten vorn. Ändern sich Wärmebedarf, Effizienz, Tarif, Investition oder Förderung, verschiebt sich auch der Vergleich.
 
-**Faustregel:** Liegen deine Heizkosten in deiner eigenen Beispielrechnung über 1.300 € im Jahr und ist dein Haus ordentlich gedämmt, kann eine geförderte Wärmepumpe den Mehrpreis innerhalb eines Jahrzehnts wieder einspielen – in dieser Beispielrechnung, nicht als Zusage für dein Haus.
+Lass dein Gebäude prüfen und vergleiche konkrete Angebote für dieselbe Nutzwärme. Halte Modellannahmen, tatsächliche Vertragswerte und mögliche Förderungen getrennt. So wird sichtbar, welche Zahl belegt ist und welche lediglich ein Szenario beschreibt.
 
-Nutze vor der Entscheidung immer mehrere Angebote von Fachbetrieben.
-Wenn du Anlage und Tarif klug abstimmst, senkst du deine Wohnkosten auf Dauer.
-
-**Für deinen nächsten Check:** Teste die Entscheidung mit einem höheren Strompreis und einem höheren Gaspreis getrennt. Eine Heizung sollte nicht nur bei einer einzigen angenommenen Preiskombination passen.
-
-**Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/) · [Mehrwegflaschen Pfand](../../posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/) · [Grundlast messen](../../posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/) **Lesetipp:** [Gasabschlag berechnen: So planst du die Heizsaison richtig](../../posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/)
+**Für deinen nächsten Check:** Berechne zusätzlich ein Szenario mit anderen Strom- und Gaspreisen. Behandle es als Sensitivitätsrechnung, nicht als Vorhersage.
 
 ## Häufige Fragen
 
 ### Wie viel Strom verbraucht eine Wärmepumpe im Jahresmittel?
-Dein Strombedarf ergibt sich aus dem Wärmebedarf deines Hauses geteilt durch die Jahresarbeitszahl der Anlage.
-In unserer Beispielrechnung mit 15.000 kWh Wärme und Arbeitszahl 4 brauchst du 3.750 kWh Strom im Jahr.
-Je besser dein Haus gedämmt ist, desto kleiner fällt dieser Wert aus.
+Für eine grobe Planung teilst du die bereitgestellte Wärme durch die angenommene Jahresarbeitszahl. Im ausdrücklich vereinfachten Modell dieses Artikels ergeben 15.000 kWh ÷ 4,0 einen Strombedarf von 3.750 kWh pro Jahr. Das ist ein Rechenwert, keine Prognose für ein konkretes Gebäude.
 
 ### Kann ich meine bestehende Gasheizung einfach durch eine Wärmepumpe ersetzen?
-Technisch klappt das in den meisten Häusern gut, manchmal helfen größere Heizkörper in einzelnen Zimmern.
-Ein Fachmann prüft vorab, ob deine Vorlauftemperatur im Winter niedrig genug bleibt.
-Oft reicht schon der Tausch weniger Heizflächen aus.
+Das lässt sich nicht pauschal beantworten. Lass Gebäude, Heizflächen, Vorlauftemperatur, Elektrik und geplante Anlage von einem qualifizierten Fachbetrieb prüfen, bevor du einen Auftrag erteilst.
 
 ### Welche Förderungen stehen zur Verfügung?
-Über die Bundesförderung für effiziente Gebäude sind je nach Bonus und Einkommen Zuschüsse von 30 % bis 70 % möglich; Programme und Sätze stehen bei [KfW](https://www.kfw.de/) und [BAFA](https://www.bafa.de/). In der Beispielrechnung unten rechnen wir mit diesen Sätzen als Annahme.
-Stelle den Antrag immer vor dem Start der Arbeiten über einen Fachbetrieb oder Berater.
-So sicherst du dir den Zuschuss rechtzeitig für dein Projekt.
+Förderprogramme, Voraussetzungen und Antragswege können sich ändern. Prüfe die aktuell zuständige Förderstelle und die geltenden Bedingungen, bevor du einen Auftrag verbindlich erteilst. Rechne einen Zuschuss erst ein, wenn Förderfähigkeit und Antragsweg für dein Vorhaben geklärt sind; die Modellrechnung oben enthält keine Förderung.
 
 ### Wie schnell amortisiert sich die Wärmepumpe bei hohen Gaspreisen?
-Klettert der Gaspreis in einer Beispielrechnung auf 15 ¢ pro kWh, sparst du im Betrieb über 1.000 € im Jahr ein.
-Unter diesen Annahmen ist der höhere Kaufpreis oft schon nach 6 bis 8 Jahren ausgeglichen.
-Steigende CO₂-Abgaben verkürzen diese Zeit weiter.
+Eine allgemeingültige Amortisationsdauer lässt sich nicht nennen. Sie hängt von Investition, Wärmebedarf, Anlagenwirkungsgrad und den tatsächlich gezahlten Energiepreisen ab. Im ausdrücklich vereinfachten Modell dieses Artikels liegt die rechnerische Schwelle bei rund 17,2 Jahren; reale Angebote können deutlich andere Ergebnisse liefern.
 
 ### Sollte ich meinen Stromtarif wechseln, bevor ich die Wärmepumpe installiere?
-Ja, suche dir rechtzeitig einen Versorger mit einem günstigen Tarif für Wärmepumpenstrom.
-Ein jährlicher Tarif‑Check hält deine laufenden Kosten dauerhaft niedrig.
-Spezielle Heizstromtarife liegen beim Arbeitspreis meist deutlich unter normalem Haushaltsstrom.
+Vergleiche einen möglichen Wärmepumpentarif mit deinem bestehenden Vertrag anhand des Gesamtpreises, der Bedingungen und der erforderlichen Mess- oder Anschlusslösung. Ein spezieller Tarif ist nicht automatisch günstiger. Informationen zu Energiepreisen und Verträgen bietet die [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html).
 
 ### Was passiert, wenn nach vielen Jahren ein Bauteil getauscht werden muss?
-Moderne Anlagen sind auf eine lange Laufzeit im Haus ausgelegt.
-Muss später ein Bauteil erneuert werden, bleiben Rohre, Heizflächen und Elektrik bereits im Haus bestehen.
-Eine regelmäßige Wartung schützt den Kompressor vor frühem Verschleiß.
+Wie lange einzelne Bauteile halten und was ein Austausch kostet, hängt von Anlage, Nutzung und Wartung ab. Prüfe Garantiebedingungen, Wartungsvorgaben und mögliche Reparaturkosten und berücksichtige sie getrennt in deiner Rechnung.
 
 ### Wie wirkt sich ein Batteriespeicher auf die Wirtschaftlichkeit aus?
-Ein Speicher im Keller kann eigenen Solarstrom vom Dach für die Wärmepumpe bereithalten.
-Ein Rechenbeispiel mit 40 % Eigenstrom zeigt, dass die Jahreskosten dadurch um weitere 5 bis 10 % sinken können.
-Das macht dein Haus noch unabhängiger vom Strompreis am Markt.
+Ein Batteriespeicher kann den zeitlichen Eigenverbrauch von Solarstrom verändern. Ob sich das wirtschaftlich auswirkt, hängt unter anderem von Verbrauchsprofil, Anlagengröße, Speicherpreis und Tarif ab. Ohne diese Eingaben lässt sich keine pauschale Einsparung angeben.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
-lastmod: 2026-11-04
+lastmod: 2026-12-14
 title: "DSL-Tarif für dein Zuhause: Das passende Angebot finden"
-description: "DSL Tarif finden: Welche Internetleitung braucht dein Haushalt? Zähle parallele Streams, Videokonferenzen und Uploads und prüfe die Verfügbarkeit an…"
+description: "DSL-Tarif finden: Welche Bandbreite braucht dein Haushalt? Zähle Streams, Videokonferenzen und Uploads. Prüfe die Verfügbarkeit an deiner Adresse."
 date: 2026-09-18T19:09:52Z
 draft: false
 tags: ["DSL-Vergleich"]
@@ -207,7 +207,7 @@ Wer viel im Homeoffice arbeitet oder Backups nutzt, sollte auf mindestens **20 b
 
 Cashback-Aktionen können die Kosten massiv drücken. Aber: Achte darauf, ob du eine Rechnung einreichen musst. Oder der Bonus automatisch nach einigen Monaten verrechnet wird. Mehr dazu im Guide zum [DSL-Wechselbonus](../../posts/2026-08-10-dsl-wechselbonus-sichern/).
 
-## Welcher Tarif passt zu welchem Profil?
+## Welcher DSL-Tarif passt zu welchem Profil?
 
 ### Profil 1: Single oder Paar
 

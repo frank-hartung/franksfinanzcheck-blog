@@ -2,7 +2,7 @@
 title: "Weihnachten Budget planen: Geschenke und Feiertage"
 description: "Plane Weihnachten vom verfügbaren Betrag aus. Reserviere zuerst Geld für Fahrten und Essen und verteile den Rest auf deine Geschenkeliste."
 date: 2026-10-02T19:45:00Z
-lastmod: 2026-11-04
+lastmod: 2026-12-14
 draft: false
 reserve_published: 2026-10-02
 faktencheck: 2026-12-03
@@ -150,7 +150,7 @@ Zwölf kleine Raten merkst du im Alltag kaum. Im Dezember liegt das Geld dann be
 
 Fachleute nennen das eine rollende Rücklage. Du behandelst das Fest wie jede andere Zahlung im Jahr. Die Kfz-Versicherung planst du ja auch nicht spontan.
 
-Nutze dafür ein Unterkonto deiner Bank oder ein kostenloses [Tagesgeldkonto](../../posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/). Lege den Auftrag auf den Tag nach [dem Gehalt](../../posts/2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt/). So wächst dein Polster ganz von allein.
+Nutze dafür ein Unterkonto deiner Bank oder ein kostenloses [Tagesgeldkonto](../../posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/). Lege den Auftrag auf den Tag nach dem Gehalt. So wächst dein Polster ganz von allein.
 
 ## Welche Kosten übersehen die meisten Haushalte?
 

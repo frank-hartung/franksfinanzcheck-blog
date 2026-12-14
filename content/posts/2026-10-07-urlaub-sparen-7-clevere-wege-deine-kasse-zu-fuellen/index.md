@@ -2,7 +2,7 @@
 title: "Urlaub sparen: Budget, Buchung und Kosten im Blick"
 description: "Setze vor der Urlaubsbuchung ein Gesamtbudget. Ziehe Anreise und Unterkunft ab, damit du weißt, was für Verpflegung und Ausflüge pro Tag bleibt."
 date: 2026-10-16T04:36:29Z
-lastmod: 2026-11-04
+lastmod: 2026-12-14
 draft: false
 reserve_published: 2026-10-16
 reserve_reaktiviert: "2026-10-07 – Rückholung (#614): Inhalt, veraltete Kreditkartenangaben und Metadaten redaktionell neu geprüft"
@@ -80,7 +80,7 @@ Ein Preisvergleich zeigt dir Angebote nebeneinander – ob Fahrzeuggröße, Koff
 
 Richte ein eigenes Sparziel ein. Du kannst Geld regelmäßig beiseitelegen, wenn es nach den nötigen Ausgaben übrig ist. Wähle einen Betrag, der sich auch in einem normalen Monat tragen lässt. Wenn deine Einnahmen schwanken, plane lieber mit einem kleineren festen Auftrag und ergänze ihn später freiwillig.
 
-Mach aus dem Ziel keinen Test deiner Disziplin. Wenn eine Rechnung dazwischenkommt, darfst du den Plan ändern. Prüfe dann, ob du den Reisezeitraum verschieben oder [Kosten senken](../../posts/2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check/) willst. Nimm kein Geld aus einer wichtigen Rücklage, nur damit die Buchung heute klappt.
+Mach aus dem Ziel keinen Test deiner Disziplin. Wenn eine Rechnung dazwischenkommt, darfst du den Plan ändern. Prüfe dann, ob du den Reisezeitraum verschieben oder Kosten senken willst. Nimm kein Geld aus einer wichtigen Rücklage, nur damit die Buchung heute klappt.
 
 Eine separate Reisekasse hilft, das übrige Geld nicht versehentlich auszugeben. Sie muss kein besonderes Konto sein. Wichtig ist, dass du den Zweck erkennst und die Bedingungen verstehst. Prüfe mögliche Kosten und Zugriff, bevor du ein neues Produkt eröffnest.
 

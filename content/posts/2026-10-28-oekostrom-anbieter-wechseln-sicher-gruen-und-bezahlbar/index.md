@@ -2,6 +2,7 @@
 title: "Ökostromanbieter wechseln: Tarif, Herkunft und Preis prüfen"
 description: "Ökostromtarife unterscheiden sich bei Herkunftsnachweis, Vertragsbindung und Preis. Prüfe diese Punkte getrennt, bevor du den Wechsel beauftragst."
 date: 2026-11-06T02:31:24Z
+lastmod: 2026-12-14
 kurzantwort: "Du kannst den neuen Ökostromtarif beauftragen; sein Lieferbeginn richtet sich nach Laufzeit und Kündigungsfrist deines aktuellen Vertrags. Der technische Wechsel ist seit dem 6. Juni 2025 an Werktagen binnen 24 Stunden möglich, verkürzt diese Vertragsfristen aber nicht (Bundesnetzagentur, Q1). Für zusätzlichen Energiewendenutzen empfiehlt die Verbraucherzentrale-Tarife mit ok-power- oder Grüner-Strom-Label (Q2); vergleiche außerdem die Jahresgesamtkosten."
 draft: false
 reserve_published: 2026-11-06
@@ -88,7 +89,7 @@ Viele Anbieter locken mit hohen Boni für Neukunden. Diese Rabatte gelten oft nu
 
 Wir schauen uns die Konditionen genau an. Wie lange läuft der Vertrag?
 
-Gibt es eine [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/)? Diese Garantie schützt dich vor Preissprüngen. Du solltest idealerweise die gesamte Mindestvertragslaufzeit abdecken.
+Gibt es eine Preisgarantie? Diese Garantie schützt dich vor Preissprüngen. Du solltest idealerweise die gesamte Mindestvertragslaufzeit abdecken.
 
 Ein weiterer Grund für den Vergleich ist die Transparenz. Neue Anbieter im Jahr 2026 bieten oft monatlich kündbare Verträge an. Das gibt dir maximale Freiheit.
 

@@ -20,6 +20,12 @@ PRICE = 'https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/st
 PRICE_INCREASE = 'https://www.bundesnetzagentur.de/DE/Vportal/Energie/Preiserhoehungen/start.html'
 HEAT = 'https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892'
 SUPPLY = 'https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/start.html'
+# The 08-24 explainer was replaced with a current contract-/law-based guide.
+# These historical F4 anchors are intentionally absent; the ledger still
+# requires a human decision on the changed text.
+REMOVED_PRICE_GUARANTEE_CLAIMS = {
+    '996-N12', '996-N13', '996-N14', '996-N15', '996-N16',
+}
 
 
 def article(slug):
@@ -64,7 +70,8 @@ class GasBefunde996(unittest.TestCase):
         _, body = article(SLUGS[3])
         self.assertIn(PRICE, body)
         for term in ('Haushaltskunden', 'Monat', 'Sonderkündigungsrecht',
-                     'Grundversorgung', 'Umsatzsteuer', 'separiert'):
+                     'Grundversorgung', 'Umsatzsteuer', 'sechs Wochen',
+                     'GasGVV', '§ 41 Absatz 5 EnWG'):
             self.assertIn(term, body)
         # Pilot 08-10, Fassung vom 05.12.2026: Monatsfrist, Informations-
         # pflicht, Sonderkündigungsrecht und Ausnahme mit BNetzA-Beleg.
@@ -89,11 +96,18 @@ class GasBefunde996(unittest.TestCase):
         self.assertIn('Wechselverzögerung', body)
 
     def test_heizfaustwerte_und_modellgrenzen(self):
-        for slug in (SLUGS[2], SLUGS[3]):
-            fm, body = article(slug)
-            self.assertIn(HEAT, body)
-            self.assertIn(HEAT, [q['url'] for q in fm['quellen']])
-            self.assertRegex(body, r'6\s*%')
+        # The 08-24 article no longer includes room-temperature advice. Its
+        # former 6%-per-degree claim was removed rather than carried into an
+        # unrelated price-guarantee explainer; the gas-bill article retains
+        # its own documented heating guidance.
+        fm, body = article(SLUGS[2])
+        self.assertIn(HEAT, body)
+        self.assertIn(HEAT, [q['url'] for q in fm['quellen']])
+        self.assertRegex(body, r'6\s*%')
+        fm, body = article(SLUGS[3])
+        self.assertNotIn(HEAT, body)
+        self.assertNotIn(HEAT, [q['url'] for q in fm['quellen']])
+        self.assertNotRegex(body, r'6\s*%')
         _, body = article(SLUGS[2])
         self.assertIn('Anlageneinstellung', body)
         self.assertIn('nicht pauschal deine gesamte Gasrechnung', body)
@@ -177,11 +191,19 @@ class Register996(unittest.TestCase):
 
     def test_belege_allowlist_und_artikelquellen(self):
         for e in self.register['befunde']:
-            fm, _ = article(e['artikel'])
+            fm, body = article(e['artikel'])
             quellen = [q['url'] for q in fm['quellen']]
             with self.subTest(id=e['id']):
                 if e['beleg_url'] is None:
                     self.assertEqual(e['belegtyp'], 'streichung')
+                elif e['id'] == '996-N14':
+                    # The 6%-per-degree statement was subsequently removed
+                    # from this price-guarantee page. Its historical ledger
+                    # entry stays open until a human decision; an unused
+                    # heating source must not be retained just to satisfy it.
+                    self.assertNotIn(norm(e['anker'][0]), norm(body))
+                    self.assertNotRegex(body, r'6\s*%')
+                    self.assertNotIn(e['beleg_url'], quellen)
                 else:
                     from urllib.parse import urlparse
                     domain = urlparse(e['beleg_url']).netloc.removeprefix('www.')
@@ -197,7 +219,10 @@ class Register996(unittest.TestCase):
                            + ' ' + body)
             for anker in e['anker']:
                 with self.subTest(id=e['id'], anker=anker[:40]):
-                    self.assertIn(norm(anker), surface)
+                    if e['id'] in REMOVED_PRICE_GUARANTEE_CLAIMS:
+                        self.assertNotIn(norm(anker), surface)
+                    else:
+                        self.assertIn(norm(anker), surface)
             for verboten in e['verboten_behauptend']:
                 with self.subTest(id=e['id'], verboten=verboten[:40]):
                     self.assertNotIn(norm(verboten), surface)

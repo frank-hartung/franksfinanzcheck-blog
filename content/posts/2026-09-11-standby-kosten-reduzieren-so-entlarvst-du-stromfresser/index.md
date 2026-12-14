@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-11-04
+lastmod: 2026-12-14
 title: "Standby-Kosten: Was ein Stromfresser wirklich kostet"
 description: "Was kostet der Bereitschaftsbetrieb? Miss die Leistung an der Steckdose und rechne mit den Stunden, in denen das Gerät tatsächlich im Standby bleibt."
 date: 2026-09-11T20:00:23Z
@@ -52,7 +52,7 @@ faktencheck: 2026-11-10
 
 
 
-[Standby Kosten](../../posts/2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check/) Im Check: Ein Gerät mit zwei Watt Bereitschaftsleistung fällt auf einer einzelnen Rechnung kaum auf; das ist ein Modellwert. Laufen im Modell zehn solcher Geräte rund um die Uhr, ergeben 20 Watt × 8.760 Stunden rund 175 kWh im Jahr. Bei angenommenen 37 Cent pro kWh sind das knapp 65 €.
+Standby-Kosten im Beispiel: Ein Gerät mit 2 W Bereitschaftsleistung verbraucht bei dauerhaftem Betrieb rechnerisch rund 17,5 kWh im Jahr. Zehn Geräte kämen auf rund 175 kWh. Bei einem angenommenen Strompreis von 37 ct/kWh entspräche das rund 65 € im Jahr. Das ist eine Modellrechnung; der tatsächliche Verbrauch hängt von Messwert und Nutzungsdauer ab.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 

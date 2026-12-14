@@ -177,15 +177,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-13",
-  "artikel_geaendert": 7,
-  "erledigt": 13,
-  "geprueft": 338,
-  "korrigiert": 8,
-  "offen": 315,
-  "offen_nachher": 343,
-  "offen_vorher": 357,
-  "unklar": 2
+  "am": "2026-12-14",
+  "artikel_geaendert": 0,
+  "erledigt": 12,
+  "geprueft": 376,
+  "korrigiert": 0,
+  "offen": 364,
+  "offen_nachher": 388,
+  "offen_vorher": 400,
+  "unklar": 0
  },
  "schema": 1
 }

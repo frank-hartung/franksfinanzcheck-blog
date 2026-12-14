@@ -2,6 +2,7 @@
 title: "Flugverspätung: Wann kommt eine Entschädigung infrage?"
 description: "Nach einer Flugverspätung zählen die tatsächliche Ankunft und der Grund der Störung. Sichere Buchungsdaten, Mitteilungen und Belege für Zusatzkosten."
 date: 2026-11-11T06:30:03Z
+lastmod: 2026-12-14
 draft: false
 reserve_published: 2026-11-11
 tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
@@ -122,7 +123,7 @@ Viele Reisende kennen ihre Rechte nicht. Eine sachliche Forderung hilft dir, ein
 
 Zudem ist der Prozess heute einfacher als früher. Du musst keinen Anwalt im Koffer haben. Es gibt klare Wege. Du kannst es selbst versuchen.
 
-Oder du nutzt Helfer im [Internet](../../posts/2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed/). In beiden Fällen ist das Ziel gleich.
+Oder du nutzt Helfer im Internet. In beiden Fällen ist das Ziel gleich.
 
 Du willst eine faire Behandlung. Das stärkt auch die Position aller Reisenden. Wenn Airlines merken, dass Kunden ihre Rechte kennen, investieren sie mehr in Pünktlichkeit. Das verbessert den Service für alle in der Zukunft.
 

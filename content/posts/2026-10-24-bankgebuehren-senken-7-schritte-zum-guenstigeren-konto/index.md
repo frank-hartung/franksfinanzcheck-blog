@@ -2,6 +2,7 @@
 title: "Bankgebühren senken: 7 Schritte zum günstigeren Konto"
 description: "Bankgebühren: Gehe die Kontogebühren anhand echter Buchungen durch. Prüfe, welche Entgelte für Karte, Geldautomat und Überweisung bei deiner…"
 date: 2026-10-26T01:13:39Z
+lastmod: 2026-12-14
 draft: false
 reserve_published: 2026-10-26
 reserve_reaktiviert: "2026-10-24 – Rückholung (#614): Befund der Klasse „heilbar“ ist heilbar, Wirkungsnachweis check_length.py"
@@ -178,7 +179,7 @@ So findest du versteckte Kosten, bevor sie dein Vermögen schmälern. Wer seine 
 Prüfe deine Auszüge mindestens einmal pro Halbjahr sehr genau. Banken ändern ihre Preise oft unauffällig über die allgemeinen Geschäftsbedingungen. Du erhältst dann meist eine Nachricht in dein digitales Postfach. Viele Kunden klicken diese Mitteilungen ungelesen weg und stimmen damit zu. So reagierst du schnell auf Preiserhöhungen und wechselst rechtzeitig das Modell.
 
 ### Kann ich bei meiner bestehenden Bank Gebühren komplett vermeiden?
-Oft reicht ein Wechsel in ein anderes [Kontomodell](../../posts/2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt/) innerhalb der gleichen Bank. Frage gezielt nach Konten mit einem festen Mindestgeldeingang. Viele Filialbanken haben spezielle Online-Modelle mit deutlich [geringeren](../../posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/) Kosten. Verzichte auf physische Kreditkarten, wenn dir eine virtuelle Karte ausreicht. Oft lässt sich so die Grundgebühr am Schalter direkt Wegverhandeln.
+Oft reicht ein Wechsel in ein anderes Kontomodell innerhalb der gleichen Bank. Frage gezielt nach Konten mit einem festen Mindestgeldeingang. Viele Filialbanken haben spezielle Online-Modelle mit deutlich [geringeren](../../posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/) Kosten. Verzichte auf physische Kreditkarten, wenn dir eine virtuelle Karte ausreicht. Oft lässt sich so die Grundgebühr am Schalter direkt wegverhandeln.
 
 ### Was kostet ein Kontowechsel in der Praxis?
 Ein Wechsel ist für dich in der Regel komplett kostenlos als Beispielwert. Der gesetzliche Kontowechselservice hilft dir beim Umzug deiner Daueraufträge. Die neue Bank kontaktiert dabei deine alte Bank und fordert alle Daten an. Das spart dir viel Arbeit beim Informieren deiner Vertragspartner. Nur für spezielle Bestätigungen verlangen einige Banken ca. 10 € bis 20 €.

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-05
+lastmod: 2026-12-14
 title: "Sicher heizen: Welche Kosten sind geschützt"
 description: "Sicher heizen: Was bleibt beim Gasvertrag wirklich fest? Lies in der Preisgarantie nach, welche Preisbestandteile sie erfasst und wann der Schutz endet."
 date: 2026-08-10T09:29:05Z
@@ -46,7 +46,7 @@ quellen:
 faktencheck: 2026-12-02
 ---
 
-Du willst sicher heizen? Eine [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) kann helfen, deine [Gaskosten](../../posts/2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken/) besser zu planen.
+Du willst sicher heizen? Eine Preisgarantie kann helfen, deine Gaskosten besser zu planen.
 
 Sie ist aber keine Flatrate fürs Heizen. Sie hält nur bestimmte Teile des Preises fest. Verbrauchst du mehr oder steigen nicht geschützte Preisbestandteile, kann die Rechnung trotzdem höher werden.
 

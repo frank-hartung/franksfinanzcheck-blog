@@ -1,12 +1,13 @@
 ---
-lastmod: 2026-11-17
+lastmod: 2026-12-14
 title: "Kostenloses Girokonto: Ein Konto ohne Gebühren finden"
-description: "Ein Girokonto ohne Grundpreis kann im Alltag trotzdem kosten. Prüfe Geldeingang, Kartenpreis und Bargeldgebühren mit deinen eigenen Buchungen."
+description: "Kostenloses Girokonto: Prüfe Grundpreis, Geldeingang, Karten- und Bargeldgebühren anhand deiner eigenen Buchungen."
 date: 2026-08-17T08:35:12Z
 draft: false
 tags: ["Girokonto"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
+cornerstone: true
 author: "Frank Hartung"
 
 ai_generated: true
@@ -23,9 +24,10 @@ cover:
 kurzantwort: "Ein echtes kostenloses Girokonto kostet dich keine Gebühr im Monat. Auch Karte und Bargeld sollten nichts kosten; für eine Echtzeit-Überweisung darf deine Bank seit dem 9. Januar 2025 nicht mehr verlangen als für eine normale Überweisung. Wer von einer teuren Filiale zu einer Online-Bank wechselt, kann die früheren Kontogebühren einsparen – der Betrag steht in deinem alten Preisverzeichnis. Wichtig ist nicht nur der Preis von 0 €, sondern auch das Kleingedruckte."
 
 social_posted: true
-keywords: ["Kostenloses Girokonto", "Girokonto ohne Gebühren", "C24 Bank", "Girokonto Vergleich", "Kontoführungsgebühren", "Bank wechseln", "loses Giroko"]
-pin_title: "Kostenloses Girokonto: Nie wieder Kontoführungsgebühren zahlen"
-pin_description: "*Werbung | 5 €, 8 € oder mehr pro Monat fürs Girokonto? Das muss nicht sein: Dauerhaft kostenlose Konten mit Gratiskarte und Echtzeit-Überweisung warten auf dich. Jetzt vergleichen und bis zu 120 € im Jahr sparen – der Kontowechsel-Service macht den Umzug in 10 Minuten."
+keywords: ["Kostenloses Girokonto", "Girokonto ohne Gebühren", "C24 Bank", "Girokonto Vergleich", "Kontoführungsgebühren", "Bank wechseln", "Girokonto kostenlos"]
+keywords_fokus: ["Kostenloses Girokonto"]
+pin_title: "Kostenloses Girokonto: So findest du ein Konto ohne Gebühren"
+pin_description: "*Werbung | Prüfe Grundpreis, Geldeingang, Karten- und Bargeldgebühren anhand deiner eigenen Buchungen. Lies im Preisverzeichnis nach, wann Kosten anfallen. So erkennst du, ob das Konto zu deinen Zahlungsgewohnheiten passt. Beim Wechsel kann ein Kontowechsel-Service helfen; prüfe vorab, welche Zahlungen die Bank übernimmt."
 pinwand: "Budget & Haushaltskasse: clever planen"
 quellen:
   - titel: "Einlagensicherung"
@@ -59,7 +61,7 @@ quellen:
 faktencheck: 2026-11-17
 ---
 
-Ob dein Konto wirklich kostenlos ist, steht nicht allein auf der ersten Seite des Angebots. Die entscheidende Frage lautet: Was kosten die Buchungen, Karten und Abhebungen, die du tatsächlich nutzt?
+Ein kostenloses Girokonto kann im Alltag trotzdem Gebühren verursachen. Entscheidend ist, was Buchungen, Karten und Abhebungen kosten, die du tatsächlich nutzt.
 
 Für ein einfaches Konto zahlen viele 8 € bis 18 € im Monat; das ist ein Modellwert. Das klingt nach wenig. Im Jahr sind es aber 96 € bis 216 €.
 
@@ -172,7 +174,7 @@ Der Unterschied der Karten zählt heute mehr als früher. Viele Banken geben die
 
 ### Debitkarte ist stark bei:
 
-- Zahlungen im [Internet](../../posts/2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed/) und in Apps,
+- Zahlungen im Internet und in Apps,
 - Auslandsaufenthalten und Reisen,
 - Echtzeit-Kontrolle via Push-Benachrichtigung,
 - Kontaktlosem Bezahlen via Apple Pay oder Google Pay.
