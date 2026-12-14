@@ -398,3 +398,5 @@
 {"date": "2026-12-06", "kritisch": 0, "fest": 1, "modus": "set-current", "geaendert": ["scripts/casing_guard.py"]}
 {"date": "2026-12-07", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-09", "kritisch": 0, "fest": 0, "modus": "verify"}
+{"date": "2026-12-14", "kritisch": 0, "fest": 1, "modus": "heal", "geheilt": ["layouts/pillar/single.html"], "head": "2963e46"}
+{"date": "2026-12-14", "kritisch": 0, "fest": 0, "modus": "verify"}
