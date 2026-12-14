@@ -1,15 +1,15 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-13 08:27 UTC  
-**Stufe:** P1  
-**Befund:** Am letzten Publikationstag (Freitag, 2026-12-11) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 17 von Gates gehalten (ältester 27 Tage: faktenfrische: 7e668458569543e65dc1 (luecke): In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und Kunde gesetzlich geschützt; das ist ein Modellwert.; 881c9d419586…)
+**Stand:** 2026-12-14 08:57 UTC  
+**Stufe:** WARTEND  
+**Befund:** Publikationstag, bisher 0 Artikel – Fallback-Slots (14:10 / 17:40 UTC) laufen noch. Kein Alarm. – Bestand: 17 von Gates gehalten (ältester 28 Tage: faktenfrische: 35d43e7146e4b6a23a6e (luecke): Der als Rechenbasis genutzte Zinssatz von 3,5 % für Tagesgeld ist nicht durch aktuelle Marktdaten oder Zinsstatistiken in den Funds…)
 
 | Kennzahl | Wert |
 |---|---|
-| Heute | 2026-12-13 (Sonntag) |
-| Publikationstag heute | nein |
-| Artikel letzter Publikationstag (2026-12-11) | 0 |
-| Letzter Artikel überhaupt | 2026-12-09 (4 Tage her) |
+| Heute | 2026-12-14 (Montag) |
+| Publikationstag heute | ja |
+| Artikel letzter Publikationstag (2026-12-14) | 0 |
+| Letzter Artikel überhaupt | 2026-12-09 (5 Tage her) |
 | Live-Artikel gesamt | 94 |
 | Förderfähig in der Re-Queue | 0 |
 | Von Gates gehalten (braucht Korrektur) | 17 |
