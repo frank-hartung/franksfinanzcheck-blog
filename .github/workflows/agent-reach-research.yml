@@ -117,3 +117,19 @@ jobs:
           else
             echo "Issue existiert bereits – kein Duplikat."
           fi
+
+      # ------------------------------------------------------------
+      # KANALMATRIX-WACHE (14.12.2026, Dauerheilung der Kanalmatrix-
+      # Reparaturen des Übergabe-PR #1471): Die kuratierten Feeds der
+      # Faktenfrische werden einzeln gemessen. Ein umgezogener Feed
+      # (HTTP 404/410) senkt die Recherche-Verbesserung still, weil die
+      # anderen Kanäle den Lauf tragen – am 14.12.2026 waren Destatis
+      # und Bundesbank erledigt, ohne dass es jemand merkte.
+      # `tot` ist rot (Feed ersetzen), `gestört` (Timeout/5xx) ist eine
+      # Warnung, damit ein kurzer Netzfehler nicht als „erledigt" zählt.
+      # ------------------------------------------------------------
+      - name: PyYAML aus dem geprüften CI-Lock installieren
+        run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r requirements-ci.txt
+
+      - name: Kanalmatrix der Faktenfrische auf Lebendigkeit prüfen
+        run: python3 scripts/kanalmatrix_wache.py

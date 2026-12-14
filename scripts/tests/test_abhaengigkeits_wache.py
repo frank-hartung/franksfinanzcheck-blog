@@ -246,6 +246,73 @@ class StrukturRegelnTest(unittest.TestCase):
         self.assertEqual([b.regel for b in befunde], [wache.REGEL_UNTERGRENZE])
 
 
+class JsonVerfassungTest(unittest.TestCase):
+    """Dauerheilung #1545/#1546 (14.12.2026): Ein Merge darf weder ein
+    fehlendes Komma noch doppelte Schlüssel in Manifeste schreiben.
+
+    Der Vorfall: Der Squash-Merge von #1545 (lighthouse 13.7.0) traf auf
+    #1546 (jsdom 31.0.1) und hinterließ beide Schlüssel zweimal in
+    `package.json` und `package-lock.json`. `json.loads` hätte die
+    Duplicate-Variante still den letzten Wert genommen – die ältere
+    Version wäre weiter ausgeliefert, ohne dass ein Reader es merkt.
+    Diese Tests halten den strikten Loader und den
+    „Befund statt Absturz"-Vertrag fest.
+    """
+
+    def setUp(self) -> None:
+        self._tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self._tmp.name)
+
+    def tearDown(self) -> None:
+        self._tmp.cleanup()
+
+    def schreibe(self, pfad: str, inhalt: str) -> None:
+        ziel = self.root / pfad
+        ziel.parent.mkdir(parents=True, exist_ok=True)
+        ziel.write_text(inhalt, encoding="utf-8")
+
+    def test_doppelter_schluessel_im_lock_ist_stoerung(self) -> None:
+        lock = '{"packages": {"node_modules/x": {"version": "1.0.0", "version": "2.0.0"}}}'
+        with self.assertRaises(wache.Stoerung):
+            wache.parse_lockfile(lock, "package-lock.json")
+
+    def test_doppelter_schluessel_im_manifest_ist_stoerung(self) -> None:
+        with self.assertRaises(wache.Stoerung):
+            wache.json_strict('{"dependencies": {"x": "1", "x": "2"}}', "package.json")
+
+    def test_kaputtes_lock_ist_befund_kein_absturz(self) -> None:
+        self.schreibe("package.json", json.dumps({"devDependencies": {"a": "1.0.0"}}))
+        self.schreibe("package-lock.json", "{")
+        befunde = wache.pruefe_struktur(self.root)
+        fehler = [b for b in befunde if b.schwere == wache.SCHWERE_FEHLER]
+        self.assertEqual([b.regel for b in fehler], [wache.REGEL_LOCK])
+        self.assertIn("kein gültiges JSON", fehler[0].text)
+
+    def test_doppelter_schluessel_im_lock_ist_befund(self) -> None:
+        self.schreibe("package.json", json.dumps({"devDependencies": {"a": "1.0.0"}}))
+        self.schreibe(
+            "package-lock.json",
+            '{"packages": {"node_modules/a": {"version": "1.0.0", "version": "2.0.0"}}}',
+        )
+        befunde = wache.pruefe_struktur(self.root)
+        fehler = [b for b in befunde if b.schwere == wache.SCHWERE_FEHLER]
+        self.assertEqual([b.regel for b in fehler], [wache.REGEL_LOCK])
+        self.assertIn("zweimal", fehler[0].text)
+
+    def test_doppelter_schluessel_im_manifest_ist_befund(self) -> None:
+        self.schreibe("package.json", '{"devDependencies": {"a": "1.0.0", "a": "2.0.0"}}')
+        self.schreibe("package-lock.json", json.dumps({"packages": {}}))
+        befunde = wache.pruefe_struktur(self.root)
+        fehler = [b for b in befunde if b.schwere == wache.SCHWERE_FEHLER]
+        self.assertEqual([b.regel for b in fehler], [wache.REGEL_LOCK])
+        self.assertIn("zweimal", fehler[0].text)
+
+    def test_repo_manifeste_sind_strict_lesbar(self) -> None:
+        """DAUERVERTRAG: Kein Merge darf Duplikate in die Manifeste schreiben."""
+        for name in ("package.json", "package-lock.json"):
+            wache.json_strict((ROOT / name).read_text(encoding="utf-8"), name)
+
+
 class AdHocInstallationTest(unittest.TestCase):
     """Regeln A7/A8 (WF-E813 / #972, 01.11.2026).
 

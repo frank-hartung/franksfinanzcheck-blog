@@ -227,7 +227,9 @@ themenwelten:
     schlagworte: ["Girokonto", "Kreditkarte", "Zinsen", "Tagesgeld", "Gebühren", "Bank"]
     rss:
       - name: "Deutsche Bundesbank – Pressenotizen"
-        url: "https://www.bundesbank.de/service/rss/de/633286/feed.xml"
+        # 14.12.2026: `.xml` antwortete seit mindestens 09.12.2026 mit 404;
+        # der live verifizierte Feed der Bundesbank endet auf `.rss`.
+        url: "https://www.bundesbank.de/service/rss/de/633286/feed.rss"
     web:
       - "https://www.bundesbank.de/de/presse/pressenotizen"
   internet-dsl:
@@ -241,7 +243,10 @@ themenwelten:
     schlagworte: ["Inflation", "Verbraucherpreise", "Sparquote", "Haushaltsbudget"]
     rss:
       - name: "Statistisches Bundesamt – Pressemitteilungen"
-        url: "https://www.destatis.de/DE/Service/RSS/rss-pressemitteilungen.xml"
+        # 14.12.2026: Die alte `/DE/Service/RSS/...`-Adresse antwortete mit
+        # 404; verifiziert gegen die RSS-Übersichtsseite des Statistischen
+        # Bundesamtes (Kanal „Aktuell“).
+        url: "https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/Aktuell.xml"
     web:
       - "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
   mietwagen:

@@ -263,6 +263,49 @@ class Stoerung(RuntimeError):
     """Die Prüfung konnte nicht durchgeführt werden (nicht: sie war sauber)."""
 
 
+def json_strict(text: str, quelle: str) -> Dict[str, object]:
+    """JSON lesen – ungültig ODER doppelt beschriftet ist eine Störung.
+
+    WARUM (14.12.2026, Dauerheilung der #1545/#1546-Merge-Korruption):
+    Der Squash-Merge von #1545 (lighthouse 13.7.0) traf auf #1546
+    (jsdom 31.0.1) und hinterließ in `package.json` und
+    `package-lock.json` dieselben Schlüssel zweimal – die eine Zeile ohne
+    Kommaseparator. `json.loads` hätte die Duplicate-Variante still den
+    LETZTEN Wert genommen: Die ältere Version wäre weiter ausgeliefert,
+    während jeder Reader „gültiges JSON" meldet. Ein stiller Rückfall ist
+    genau die Fehlerklasse, die diese Wache schließen soll. Dieser Loader
+    weigert sich bei beiden Varianten.
+    """
+    def objekte(paare: List[Tuple[str, object]]) -> Dict[str, object]:
+        gesehen: Dict[str, object] = {}
+        for schluessel, wert in paare:
+            if schluessel in gesehen:
+                raise Stoerung(
+                    f"{quelle}: Schlüssel `{schluessel}` steht zweimal in demselben Objekt"
+                )
+            gesehen[schluessel] = wert
+        return gesehen
+
+    try:
+        return json.loads(text, object_pairs_hook=objekte)
+    except json.JSONDecodeError as fehler:
+        raise Stoerung(
+            f"{quelle}: kein gültiges JSON ({fehler.msg}, Zeile {fehler.lineno})"
+        ) from fehler
+
+
+def _stoerung_datei(text: str) -> str:
+    """Den Dateinamen aus einer Störungs-Meldung herauslesen."""
+    return text.split(":", 1)[0].strip() or "<unbekannt>"
+
+
+def _befundstext(fehler: Stoerung, rel: str) -> str:
+    """Die Störung ohne doppelten Dateinamen – er steht schon im Befund."""
+    text = str(fehler)
+    praefix = f"{rel}: "
+    return text[len(praefix):] if text.startswith(praefix) else text
+
+
 # --------------------------------------------------------------------------- #
 #  Parser – Requirements
 # --------------------------------------------------------------------------- #
@@ -341,10 +384,7 @@ def parse_requirements(text: str, quelle: str = "<memory>") -> List[Anforderung]
 # --------------------------------------------------------------------------- #
 def parse_lockfile(text: str, quelle: str = "<memory>") -> List[Anforderung]:
     """Liest lockfileVersion 2/3 (Feld `packages`)."""
-    try:
-        daten = json.loads(text)
-    except json.JSONDecodeError as fehler:
-        raise Stoerung(f"{quelle}: kein gültiges JSON ({fehler.msg}, Zeile {fehler.lineno})") from fehler
+    daten = json_strict(text, quelle)
     pakete = daten.get("packages")
     if not isinstance(pakete, dict):
         return []
@@ -487,16 +527,17 @@ def _manifest_paare(root: Path) -> List[Tuple[Path, Optional[Path]]]:
 
 def pruefe_manifest_paar(manifest: Path, lock: Optional[Path], root: Path) -> List[Befund]:
     befunde: List[Befund] = []
+    rel = _rel(manifest, root)
     try:
-        daten = json.loads(manifest.read_text(encoding="utf-8"))
-    except json.JSONDecodeError as fehler:
+        daten = json_strict(manifest.read_text(encoding="utf-8"), rel)
+    except Stoerung as fehler:
         return [
             Befund(
                 REGEL_LOCK,
                 SCHWERE_FEHLER,
-                _rel(manifest, root),
-                fehler.lineno,
-                f"package.json ist kein gültiges JSON: {fehler.msg}",
+                rel,
+                0,
+                f"package.json ist nicht lesbar: {_befundstext(fehler, rel)}",
             )
         ]
     felder = ("dependencies", "devDependencies", "optionalDependencies", "peerDependencies")
@@ -512,6 +553,24 @@ def pruefe_manifest_paar(manifest: Path, lock: Optional[Path], root: Path) -> Li
                 "die aufgelösten Versionen sind nicht nachweisbar.",
             )
         )
+    if lock is not None:
+        # Das Lockfile muss LESBAR sein – unabhängig davon, ob ein
+        # Mindestversions-Vertrag existiert. Ein Merge, der es korrumpiert,
+        # bricht jeden npm-Gate und die Sicherheits-Wache; das darf ein
+        # strukturierter Befund sein, kein Absturz und kein stilles Nichtsnuten.
+        try:
+            parse_lockfile(lock.read_text(encoding="utf-8"), _rel(lock, root))
+        except Stoerung as fehler:
+            rel_lock = _rel(lock, root)
+            befunde.append(
+                Befund(
+                    REGEL_LOCK,
+                    SCHWERE_FEHLER,
+                    rel_lock,
+                    0,
+                    _befundstext(fehler, rel_lock),
+                )
+            )
     return befunde
 
 
@@ -1017,7 +1076,23 @@ def pruefe_untergrenzen(root: Path) -> List[Befund]:
                     mindest_map[(oeko_key, paket_key)] = (ab, hinweis)
 
     if mindest_map:
-        for dep in sammle_abhaengigkeiten(root):
+        try:
+            abhaengigkeiten = sammle_abhaengigkeiten(root)
+        except Stoerung as fehler:
+            # Ein unlesbares Lockfile ist ein Befund, kein Absturz: Der
+            # Struktur-Lauf meldet die Ursache und bleibt bei den übrigen
+            # Regeln prüfbar (Dauerheilung #1545/#1546, 14.12.2026).
+            rel = _stoerung_datei(str(fehler))
+            return [
+                Befund(
+                    REGEL_LOCK,
+                    SCHWERE_FEHLER,
+                    rel,
+                    0,
+                    _befundstext(fehler, rel),
+                )
+            ]
+        for dep in abhaengigkeiten:
             if dep.herkunft == "range" or not dep.version:
                 continue
             vorgabe = mindest_map.get(
@@ -1043,8 +1118,8 @@ def pruefe_untergrenzen(root: Path) -> List[Befund]:
         if lock is None:
             continue
         try:
-            m_daten = json.loads(manifest.read_text(encoding="utf-8"))
-        except json.JSONDecodeError:
+            m_daten = json_strict(manifest.read_text(encoding="utf-8"), _rel(manifest, root))
+        except Stoerung:
             continue  # pruefe_manifest_paar meldet den JSON-Fehler bereits
         overrides = m_daten.get("overrides")
         if not isinstance(overrides, dict) or not overrides:
@@ -1700,7 +1775,13 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     bilanz: Optional[Bilanz] = None
 
     if args.check:
-        befunde = pruefe_struktur(root)
+        try:
+            befunde = pruefe_struktur(root)
+        except Stoerung as fehler:
+            rel = _stoerung_datei(str(fehler))
+            befunde = [
+                Befund(REGEL_LOCK, SCHWERE_FEHLER, rel, 0, _befundstext(fehler, rel))
+            ]
 
     if args.audit:
         token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
