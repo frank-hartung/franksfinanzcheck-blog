@@ -72,7 +72,8 @@
  * Adresse ueber /export/token und versendet ueber scripts/newsletter_versand.py.
  * Schlägt der Dispatch aus (Rate-Limit, GitHub-Wartung), geht nichts
  * verloren: der staendliche Nachgang (schedule) des Workflows versendet
- * offene Bestätigungen nach (max. 3 Versuche, dann abgelaufen).
+ * offene Bestätigungen nach (max. 3 Zustellungen; der letzte Link bleibt
+ * bis zum Ablauf der Bestätigungsfrist gültig – kein vorzeitiges Ablaufen).
  *
  * KEINE Abhaengigkeiten, KEIN Build-Schritt: purer ES-Module-Worker.
  * Tests: `node --test test/` (mockt env, kein Cloudflare-Login benoetigt).
@@ -111,6 +112,9 @@ const MAX_FORM_BODY_BYTES = 64 * 1024;
 const FEEDBACK_MAX_PRO_TAG_DEFAULT = 200;
 const BESTAETIGUNG_TAGE_DEFAULT = 14;
 const MAX_VERSEND_VERSUCHE = 3;
+// Erlaubte Ereignisse am Versuchs-Endpunkt. `anspruch` (13.12.2026) zählt den
+// Versuch VOR dem Versand; `gesendet` bestätigt danach die Annahme.
+const ERGEBNISSE_VERSUCH = ['anspruch', 'gesendet', 'abgelaufen', 'bounce'];
 const TOKEN_LAENGE = 24; // 192 Bit, base64url
 const STAND_ORIGIN = 'https://franksfinanzcheck.de';
 const HTML_KOPF = '<!doctype html><html lang="de"><head><meta charset="utf-8">' +
@@ -414,23 +418,73 @@ async function export_log_lesen(env) {
 
 
 /**
- * Rate-Limit je Schluessel. Bevorzugt das Cloudflare-Rate-Limiting-Binding
- * `RATE_LIMITER` (wrangler.toml [[ratelimits]]) – es kostet KEINE
- * KV-Schreibzugriffe (Audit H-03). Ohne Binding: der bisherige KV-Zaehler
- * (15-Min-Fenster) als Rueckfall.
+ * Welches Binding deckt welche Route? (Befund P2, 13.12.2026)
+ *
+ * Rate-Limits kosten mit Binding KEINE KV-Schreibzugriffe (Audit H-03);
+ * ohne Binding greift der KV-/Instanz-Zähler unten.
+ *
+ * Vorher lag auf JEDER Klasse (`anmeldung`, `abmeldung`, `export`, …) das
+ * EINE Binding `RATE_LIMITER` mit 5 Anfragen je 60 Sekunden. Die
+ * dokumentierten Grenzen (60/30/20 je Minute für Lesen/Feedback/Export)
+ * galten damit nur im KV-Rückfall – also genau dann, wenn der Schutz
+ * schwächer war. Jetzt hat jede Klasse ihr eigenes, getrennt justierbares
+ * Binding; fehlt es, gilt der dokumentierte Rückfall.
  */
+const RATE_BINDINGS = {
+  // Schreib-Routen: 5 Anfragen je 60 Sekunden (wrangler.toml, [[ratelimits]]).
+  anmeldung: ['RATE_BINDING_ANMELDUNG', 'RATE_LIMITER'],
+  abmeldung: ['RATE_BINDING_ABMELDUNG', 'RATE_LIMITER'],
+  abmeldung_token: ['RATE_BINDING_ABMELDUNG', 'RATE_LIMITER'],
+  // Lesende Klassen: KEIN Rückgriff auf das 5/min-Binding! Ihre Grenze
+  // (60/30/20 je Minute) steht in RATE_LIMIT_LESEN/FEEDBACK/EXPORT und gilt
+  // im Zähler unten. Ein eigenes Binding ist optional (Paid-Plan) und
+  // überschreibt dann dieselbe Grenze.
+  lesen: ['RATE_BINDING_LESEN'],
+  feedback: ['RATE_BINDING_FEEDBACK'],
+  export: ['RATE_BINDING_EXPORT'],
+};
+
+function rate_binding(env, bereich) {
+  const namen = RATE_BINDINGS[bereich] || [];
+  for (const name of namen) {
+    const binding = env && env[name];
+    if (binding && typeof binding.limit === 'function') return binding;
+  }
+  return null;
+}
+
+/**
+ * Grenze und Fenster des KV-Rückfalls je Klasse. Die Schreib-Routen bleiben
+ * bei 5 je 15 Minuten; die lesenden Klassen tragen ihre dokumentierte
+ * Minutengrenze (60/30/20, siehe LIMIT_KLASSEN und wrangler.toml) auch im
+ * Rückfall – vorher galt dort ebenfalls der 5er-Deckel (Befund P2,
+ * 13.12.2026), nur eben zufällig statt dokumentiert.
+ */
+function kv_grenze(env, bereich) {
+  if (bereich === 'export') {
+    return { max: Number((env && env.RATE_LIMIT_EXPORT) || 0) || 20, ttl: 60 };
+  }
+  // Schreib-Routen: Default 5 je 15 Minuten, per Variable justierbar.
+  const name = bereich === 'abmeldung' || bereich === 'abmeldung_token'
+    ? 'RATE_LIMIT_ABMELDUNG' : 'RATE_LIMIT_ANMELDUNG';
+  const eigen = Number((env && env[name]) || 0);
+  return { max: eigen || MAX_ANMELDUNGEN_PRO_IP, ttl: TTL_RATE_SEK };
+}
+
 async function rate_erlaubt(env, ip, bereich = 'anmeldung') {
   const roh = `${bereich}|${ip || 'unbekannt'}`;
-  if (env && env.RATE_LIMITER && typeof env.RATE_LIMITER.limit === 'function') {
+  const binding = rate_binding(env, bereich);
+  if (binding) {
     try {
-      const { success } = await env.RATE_LIMITER.limit({ key: await sha256_kurz(roh) });
+      const { success } = await binding.limit({ key: await sha256_kurz(roh) });
       return success !== false;
     } catch (e) { /* Binding gestoert: KV-Rueckfall unten */ }
   }
-  const ip_key = `rat:${await sha256_kurz(ip || 'unbekannt')}`;
+  const { max, ttl } = kv_grenze(env, bereich);
+  const ip_key = `rat:${await sha256_kurz(roh)}`;
   const rate = (await env.ABO.get(ip_key, 'json')) || { z: 0 };
-  if (rate.z >= MAX_ANMELDUNGEN_PRO_IP) return false;
-  await env.ABO.put(ip_key, JSON.stringify({ z: rate.z + 1, ts: Date.now() }), { expirationTtl: TTL_RATE_SEK });
+  if (rate.z >= max) return false;
+  await env.ABO.put(ip_key, JSON.stringify({ z: rate.z + 1, ts: Date.now() }), { expirationTtl: ttl });
   return true;
 }
 
@@ -720,8 +774,9 @@ async function dispatch_bestuerung(env) {
 //      holt nach, wird laut (Fehler-Alerting), wenn Nachholen unmoeglich ist
 //   3. GitHubs eigene Crons bleiben stehen (kommen sie verspaetet, finden
 //      sie einen belegten Termin vor)
-// Dazu stuendlich :17 der Nachgang offener Bestaetigungen (Lifecycle) –
-// derselbe Takt, den der GitHub-Cron verspricht und selten haelt.
+// Dazu stuendlich :37 der Nachgang offener Bestaetigungen (Lifecycle) –
+// bewusst NICHT :17 wie der GitHub-Cron: zwei Laeufe derselben Minute
+// waren eine Doppelquelle (Befund P1, 13.12.2026).
 //
 // Cloudflare-Wochentage sind 1=SO..7=SA (Quartz), NICHT Unix (0/7=SO).
 // „2,5“ waere hier Mo/Do. Deshalb stehen die Tage als Namen: TUE,FRI.
@@ -738,7 +793,7 @@ const TAKT = {
     name: 'kadenz', workflow: 'newsletter-cadence.yml',
     inputs: {},
   },
-  '17 * * * *': {
+  '37 * * * *': {
     name: 'nachgang', workflow: 'newsletter-lifecycle.yml',
     inputs: { aktion: 'nachgang' },
   },
@@ -885,21 +940,73 @@ async function feedback(request, env) {
 }
 
 /** Cron (taeglich): abgeschlossene Tagesschluessel in die Summen je Slug
- *  uebertragen und loeschen. Wiederholbar; der heutige Tag bleibt liegen. */
+ *  uebertragen und loeschen. Wiederholbar; der heutige Tag bleibt liegen.
+ *
+ *  IDEMPOTENT JE TAG UND SLUG (Befund P2, 13.12.2026): Vorher addierte der
+ *  Lauf jeden Slug, BEVOR er den Tagesdatensatz loeschte. Scheiterte er
+ *  zwischen zwei Slugs, zaehlte der Wiederholungslauf den ersten Slug ein
+ *  zweites Mal (doppelte Stimmen im oeffentlichen Zaehler).
+ *
+ *  Warum das Merkmal in DERSELBEN Zeile wie die Summe steht: KV kennt kein
+ *  „nur schreiben, wenn sich nichts geaendert hat". Zwei getrennte Schreib-
+ *  vorgaenge (erst Summe, dann Merkmal) sind deshalb NIE sicher – bricht es
+ *  zwischen beiden ab, sieht der naechste Lauf eine erhoehte Summe ohne
+ *  Merkmal und zaehlt erneut. Merkmal und Summe liegen jetzt zusammen in
+ *  `feedback:<slug>` (`tage[<tag>] = 1`), also setzt EIN Schreibvorgang
+ *  beides. Ein Wiederholungslauf sieht das Merkmal und ueberspringt den Slug.
+ *
+ *  Reihenfolge: Summe schreiben (mit Merkmal) → erst danach den Tages-
+ *  datensatz loeschen. Bricht es vor dem Loeschen ab, bleibt der Tag liegen
+ *  und wird beim naechsten Lauf als gebucht erkannt. Ein Tagesstand von
+ *  gestern ist billiger als eine doppelte Stimme.
+ */
+const FEEDBACK_BUCHUNG_TAGE = 60; // so lange bleibt ein Tag als „gebucht" vermerkt
+
+/** Merkmal-Liste einer Summe, beschnitten – damit sie nicht unbegrenzt waechst. */
+function feedback_tage(summe, zeit) {
+  const alt = (summe && typeof summe.tage === 'object' && summe.tage) || {};
+  const grenze = new Date(zeit - FEEDBACK_BUCHUNG_TAGE * 24 * 60 * 60 * 1000)
+    .toISOString().slice(0, 10);
+  const neu = {};
+  for (const [tag, wert] of Object.entries(alt)) {
+    if (tag >= grenze) neu[tag] = wert;
+  }
+  return neu;
+}
+
 async function feedback_aufrollen(env, zeit = Date.now()) {
   const heute = feedback_tag(zeit);
   for (const key of await liste_mit_prefix(env.ABO, 'fbtag:')) {
-    if (key >= heute) continue;
+    if (key >= heute) continue;             // der heutige Tag bleibt liegen
     const tag = await env.ABO.get(key, 'json');
-    for (const [slug, st] of Object.entries((tag && tag.s) || {})) {
+    if (!tag) { await env.ABO.delete(key); continue; }
+    let alle_gebucht = true;
+    for (const [slug, st] of Object.entries(tag.s || {})) {
       if (!FEEDBACK_SLUG_RE.test(slug)) continue;
       const summe = (await env.ABO.get(`feedback:${slug}`, 'json')) || { ja: 0, nein: 0 };
-      summe.ja = Number(summe.ja || 0) + Number(st.ja || 0);
-      summe.nein = Number(summe.nein || 0) + Number(st.nein || 0);
-      summe.letzte = new Date(zeit).toISOString();
-      await env.ABO.put(`feedback:${slug}`, JSON.stringify(summe));
+      const tage = feedback_tage(summe, zeit);
+      if (tage[key]) continue;              // an diesem Tag schon gebucht
+      tage[key] = 1;
+      // EIN Schreibvorgang fuer Summe UND Merkmal. Genau daran scheiterte
+      // die alte Fassung: zwei getrennte Schreibvorgaenge (Summe, dann
+      // Merkmal) liessen sich nicht atomar machen – ein Abbruch dazwischen
+      // zaehlte beim Wiederholen doppelt. Jetzt ist „gezaehlt" und „gebucht"
+      // derselbe Zustand; ein Wiederholungslauf sieht `tage[key]`.
+      await env.ABO.put(`feedback:${slug}`, JSON.stringify({
+        ja: Number(summe.ja || 0) + Number(st.ja || 0),
+        nein: Number(summe.nein || 0) + Number(st.nein || 0),
+        letzte: new Date(zeit).toISOString(),
+        tage,
+      }));
     }
-    await env.ABO.delete(key);
+    // Erst loeschen, wenn JEDER Slug dieses Tages gebucht ist. Bleibt einer
+    // offen (KV-Stoerung), liegt der Tag weiter und wird nachgeholt.
+    for (const slug of Object.keys(tag.s || {})) {
+      if (!FEEDBACK_SLUG_RE.test(slug)) continue;
+      const summe = (await env.ABO.get(`feedback:${slug}`, 'json')) || {};
+      if (!(summe.tage && summe.tage[key])) alle_gebucht = false;
+    }
+    if (alle_gebucht) await env.ABO.delete(key);
   }
 }
 
@@ -931,6 +1038,24 @@ async function feedback_lesen(request, env, url) {
  */
 function build_stempel(env) {
   return String((env && env.BUILD) || '').trim().slice(0, 64);
+}
+
+/** Effektive Mengenregel je Route-Klasse – für /healthz (nur mit Schlüssel). */
+function mengenregeln_bild(env) {
+  const aus = {};
+  for (const klasse of ['anmeldung', 'abmeldung', 'lesen', 'feedback', 'export']) {
+    if (rate_binding(env, klasse)) { aus[klasse] = 'binding'; continue; }
+    if (klasse === 'lesen' || klasse === 'feedback') {
+      const grenze = Number((env && env[LIMIT_KLASSEN[klasse].env]) || 0)
+        || LIMIT_KLASSEN[klasse].standard;
+      aus[klasse] = `zaehler ${grenze}/min`;
+      continue;
+    }
+    const { max, ttl } = kv_grenze(env, klasse);
+    const minuten = Math.round(ttl / 60);
+    aus[klasse] = `zaehler ${max}/${minuten === 1 ? '' : minuten}min`;
+  }
+  return aus;
 }
 
 async function health(request, env) {
@@ -970,6 +1095,10 @@ async function health(request, env) {
       feedback_max: feedback_max(env),
     },
     turnstile: turnstile_zustand(env),
+    // Betriebsbild der Mengenregeln (Befund P2, 13.12.2026): Hier steht, was
+    // WIRKLICH gilt – Binding oder dokumentierter Rückfall. Damit ist die
+    // Frage „warum 5/min statt 60/min?“ ohne Log-Raten beantwortbar.
+    mengenregeln: mengenregeln_bild(env),
     schluesselrollen: rollenGetrennt ? 'getrennt' : 'gemeinsam',
     exporte: exporte,
   }, kv_ok ? 200 : 503, env, { 'Cache-Control': 'no-store' });
@@ -1008,9 +1137,31 @@ async function anmeldung(request, env, url) {
   if (!await turnstile_ok(env, erstein(daten, 'cf-turnstile-response'), ip)) {
     return antwort_mit('fehler', 'Die Sicherheitsprüfung hat nicht geklappt – bitte Seite neu laden und erneut absenden.', env, request, 400);
   }
-  // Rate-Limit pro IP: mehr als 5 in 15 Min = Botmuster.
+  // Rate-Limit pro IP (Botmuster). Welche Grenze genau gilt, steht in
+  // RATE_BINDINGS/kv_grenze und ist über /healthz (`mengenregeln`) sichtbar –
+  // Binding 5/min, ohne Binding 5 je 15 Minuten (Befund P2).
   if (!await rate_erlaubt(env, ip, 'anmeldung')) {
     return antwort_mit('fehler', 'Zu viele Anmelde-Versuche in kurzer Zeit. Bitte in ein paar Minuten erneut versuchen – oder schreib eine Mail an kontakt@franksfinanzcheck.de.', env, request, 429);
+  }
+
+  // NO-OP-VORPRÜFUNG (Befund P1, 13.12.2026): Ob eine Adresse schon aktiv
+  // oder offen ist, steht VOR dem Tagesbudget. Vorher verbrauchte eine
+  // wiederholte Anmeldung einen Budgetplatz, obwohl sie nichts schreibt –
+  // bei einem Deckel von zwei Anmeldungen vertrieb ein Doppel-Absenden damit
+  // eine echte neue Anmeldung (HTTP 503). Die Antwort bleibt in allen Fällen
+  // identisch (Audit M-01): die Vorprüfung schreibt nichts und verrät nichts
+  // über den Bestand, sie liest nur den eigenen Datensatz.
+  const jetzt = new Date().toISOString();
+  const bestehend = await abo_lesen(env.ABO, email);
+  if (bestehend && (bestehend.status === 'active' || bestehend.status === 'pending')) {
+    return antwort_mit('angemeldet', ANMELDE_ANTWORT, env, request);
+  }
+  if (bestehend && bestehend.status !== 'unsubscribed' && bestehend.status !== 'abgelaufen') {
+    // Unbekannter Status (defekte Daten): fail-closed, laut melden – ohne
+    // Budgetplatz zu verbrauchen. Keine Adresse im Log (F-05).
+    console.warn(`ff-newsletter: unbekannter Abo-Status "${String(bestehend.status).slice(0, 24)}" ` +
+      `für sha256:${await sha256_kurz(`ff-nl|${email}|v1`)}`);
+    return fehler(500, 'Unbekannter Zustand – bitte erneut versuchen oder kontakt@franksfinanzcheck.de schreiben.', env, request);
   }
 
   // TAGESBUDGET (F-03, 15.10.2026): Der Deckel sitzt VOR jedem Schreibzugriff.
@@ -1031,26 +1182,17 @@ async function anmeldung(request, env, url) {
       env, request, 503);
   }
 
-  const jetzt = new Date().toISOString();
-  const bestehend = await abo_lesen(env.ABO, email);
   let eintrag;
-  let status;
-  let text;
-
   // EINE Antwort fuer alle Faelle (Audit M-01): Ob eine Adresse schon
   // angemeldet, offen oder neu ist, darf von aussen nicht erkennbar sein.
-  status = 'angemeldet';
-  text = ANMELDE_ANTWORT;
+  const status = 'angemeldet';
+  const text = ANMELDE_ANTWORT;
   if (!bestehend) {
     eintrag = {
       email, norm: email, status: 'pending', token: token_neu(), themen: themen_r,
       seit: jetzt, seite, bestaetigt: null,
       bestaetigung_gesendet: null, versuche: 0, abbestellt: null, grund: null,
     };
-  } else if (bestehend.status === 'active' || bestehend.status === 'pending') {
-    // Aktiv: nichts tun. Offen: nicht neu triggern (kein Spam) – der
-    // Nachgang deckt ab. Antwort identisch zur Neuanmeldung.
-    return antwort_mit(status, text, env, request);
   } else if (bestehend.status === 'unsubscribed' || bestehend.status === 'abgelaufen') {
     // Neu- oder Wiederanmeldung: neuer Token, frischer Nachweis, frische Themen.
     eintrag = { ...bestehend, status: 'pending', token: token_neu(), themen: themen_r,
@@ -1059,12 +1201,7 @@ async function anmeldung(request, env, url) {
     delete eintrag.ip;
     delete eintrag.user_agent;
   } else {
-    // Unbekannter Status (defekte Daten): fail-closed, laut melden.
-    // F-05 (15.10.2026): KEINE Adresse im Log – die Betriebszusage lautet
-    // „keine Adressen, keine Tokens, keine IPs". Zur Nachvollziehbarkeit
-    // genuegt der Kurz-Hash (derselbe Schluessel wie beim Nachweis).
-    console.warn(`ff-newsletter: unbekannter Abo-Status "${String(bestehend.status).slice(0, 24)}" ` +
-      `für sha256:${await sha256_kurz(`ff-nl|${email}|v1`)}`);
+    // Defense in depth: oben schon fail-closed abgefangen.
     return fehler(500, 'Unbekannter Zustand – bitte erneut versuchen oder kontakt@franksfinanzcheck.de schreiben.', env, request);
   }
 
@@ -1453,7 +1590,7 @@ async function exportiert(request, env, p, url) {
     const daten = await koerper_lesen(request);
     const token = String((daten && daten.token && daten.token[0]) || '').trim();
     const ergebnis = String((daten && daten.ergebnis && daten.ergebnis[0]) || 'gesendet');
-    if (!['gesendet', 'abgelaufen', 'bounce'].includes(ergebnis)) {
+    if (!ERGEBNISSE_VERSUCH.includes(ergebnis)) {
       return new Response(JSON.stringify({ status: 'ungueltiges-ergebnis' }), {
         status: 400, headers: { 'Content-Type': 'application/json; charset=utf-8', ...SICHERHEITS_KOPF },
       });
@@ -1461,10 +1598,45 @@ async function exportiert(request, env, p, url) {
     const eintrag = token ? await token_eintrag(env, token) : null;
     if (!eintrag) return json({ status: 'unbekannt' }, 404, env);
     const jetzt = new Date().toISOString();
-    if (ergebnis === 'gesendet' && eintrag.status === 'pending') {
-      eintrag.versuche = (eintrag.versuche || 0) + 1;
+    if (ergebnis === 'anspruch') {
+      // ANSPRUCH VOR DEM VERSAND (Befund P1, 13.12.2026): Der Versuch wird
+      // gezählt, BEVOR eine Mail entsteht. Sonst könnten zwei Läufe
+      // gleichzeitig senden (:05 und :17), ohne dass einer vom anderen weiß.
+      // Erst wenn die Mail vom Anbieter angenommen ist, meldet der Mailer
+      // „gesendet“. Ein Fehlschlag bleibt damit ein offener Versuch.
+      if (eintrag.status !== 'pending') {
+        // Anspruch abgelehnt: nichts senden. `anspruch: false` ist die
+        // eindeutige Freigabe/Ablehnung für den Mailer.
+        return json({ status: 'ok', abo_status: eintrag.status, anspruch: false,
+          versuche: eintrag.versuche || 0, naechster_versuch: false }, 200, env);
+      }
+      const bisher = eintrag.versuche || 0;
+      if (bisher >= MAX_VERSEND_VERSUCHE) {
+        // KEIN Statuswechsel! Der Link der dritten Mail muss bis zum Ablauf
+        // der Bestätigungsfrist gültig bleiben (Befund P1). Geschlossen wird
+        // die Anmeldung durch die Frist (GET /bestaetigung → 410) bzw. die
+        // Datenschutz-Pflege – nicht durch den Versandzähler.
+        await export_vermerken(env, p, 1, angebot, 200);
+        return json({ status: 'ok', abo_status: eintrag.status, anspruch: false,
+          versuche: bisher, naechster_versuch: false }, 200, env);
+      }
+      eintrag.versuche = bisher + 1;
       eintrag.bestaetigung_gesendet = jetzt;
-      if (eintrag.versuche >= MAX_VERSEND_VERSUCHE) { eintrag.status = 'abgelaufen'; eintrag.abgelaufen_am = jetzt; }
+      await abo_schreiben(env.ABO, eintrag);
+      await export_vermerken(env, p, 1, angebot, 200);
+      return json({ status: 'ok', abo_status: eintrag.status, anspruch: true,
+        versuche: eintrag.versuche,
+        naechster_versuch: eintrag.versuche < MAX_VERSEND_VERSUCHE }, 200, env);
+    }
+    if (ergebnis === 'gesendet' && eintrag.status === 'pending') {
+      // Nur noch Zustellbuchung: der Versuch wurde beim Anspruch gezählt.
+      // `versuche` bleibt unverändert (Rückfall für einen älteren Mailer,
+      // der den Anspruch noch nicht kennt, zählt genau einmal hoch).
+      if (!eintrag.bestaetigung_gesendet ||
+          Date.parse(jetzt) - Date.parse(eintrag.bestaetigung_gesendet) > 60 * 1000) {
+        eintrag.versuche = (eintrag.versuche || 0) + 1;
+      }
+      eintrag.bestaetigung_gesendet = jetzt;
     } else if (ergebnis === 'abgelaufen') {
       eintrag.status = 'abgelaufen';
       eintrag.abgelaufen_am = jetzt;
@@ -1544,9 +1716,10 @@ async function menge_erlaubt(env, klasse, request) {
     || LIMIT_KLASSEN[klasse].standard;
   const ip = String(request.headers.get('cf-connecting-ip')
     || request.headers.get('x-forwarded-for') || 'unbekannt').split(',')[0].trim();
-  if (env && env.RATE_LIMITER && typeof env.RATE_LIMITER.limit === 'function') {
+  const binding = rate_binding(env, klasse);
+  if (binding) {
     try {
-      const { success } = await env.RATE_LIMITER.limit({
+      const { success } = await binding.limit({
         key: await sha256_kurz(`menge|${klasse}|${ip}`),
       });
       return success !== false;
@@ -1615,6 +1788,7 @@ export {
   schluessel_pruefen, schreibschluessel_pruefen, tagesbudget_nehmen, tagesbudget_stand,
   limit_klasse, warnen_einmal, schluessel_fingerabdruck, ANMELDUNG_MAX_PRO_TAG_DEFAULT,
   menge_speicher_pruefen, menge_speicher_zuruecksetzen, export_speicher_zuruecksetzen,
+  rate_erlaubt, rate_binding, menge_erlaubt, MAX_VERSEND_VERSUCHE,
   // Paar-Vertrag Turnstile (WF-E813 / #809): der Zustand ist eine eigene
   // sicherheitsrelevante Entscheidung und wird direkt geprueft.
   turnstile_zustand,

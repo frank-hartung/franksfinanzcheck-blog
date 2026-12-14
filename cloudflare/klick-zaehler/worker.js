@@ -140,6 +140,40 @@ function leer(status) {
 }
 
 /**
+ * Liest höchstens `maxBytes` aus dem Request-Stream. Gibt `null` zurück,
+ * sobald die Grenze überschritten ist – dann wurde der Rest NICHT gelesen
+ * und der Stream abgebrochen (kein 1-MiB-Puffer für 512 Byte Limit).
+ */
+async function koerper_begrenzt(request, maxBytes) {
+  if (!request.body || typeof request.body.getReader !== "function") {
+    const text = await request.text();
+    const bytes = new TextEncoder().encode(text);
+    return bytes.byteLength > maxBytes ? null : bytes;
+  }
+  const reader = request.body.getReader();
+  const teile = [];
+  let bytes = 0;
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      bytes += value.byteLength;
+      if (bytes > maxBytes) {
+        try { await reader.cancel(); } catch { /* Körper wird verworfen */ }
+        return null;
+      }
+      teile.push(value);
+    }
+  } catch {
+    return null;
+  }
+  const aus = new Uint8Array(bytes);
+  let versatz = 0;
+  for (const teil of teile) { aus.set(teil, versatz); versatz += teil.byteLength; }
+  return aus;
+}
+
+/**
  * Hauptlogik. `db` ist ein D1-Binding (prepare/bind/run).
  * Gibt immer 204 zurück, wenn eine gültige Anfrage verarbeitet wurde,
  * damit ein Browser nichts über die Zählung erfährt.
@@ -164,9 +198,20 @@ export async function erfasse(request, env, now = new Date(), artikelQuelle = la
     }
   }
 
+  // Größengrenze VOR dem Lesen (Befund P2, 13.12.2026): `request.text()`
+  // puffert den GANZEN Körper – ohne Content-Length (chunked) waren das
+  // beliebig viele Bytes, bevor die Prüfung griff. Jetzt wird der Stream
+  // byteweise gezählt und beim Überschreiten sofort abgebrochen.
   const laenge = Number(request.headers.get("Content-Length") || 0);
   if (laenge > MAX_BYTES) return leer(413);
-  const text = await request.text();
+  const rohBytes = await koerper_begrenzt(request, MAX_BYTES);
+  if (rohBytes === null) return leer(413);
+  let text;
+  try {
+    text = new TextDecoder("utf-8", { fatal: true }).decode(rohBytes);
+  } catch {
+    return leer(400);
+  }
   if (text.length > MAX_BYTES) return leer(413);
 
   let daten;

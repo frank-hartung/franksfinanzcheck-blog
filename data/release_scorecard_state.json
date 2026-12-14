@@ -1,27 +1,27 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T19:54:04Z",
-  "modus": "live",
-  "commit": "749d0ce7e73e9b6adf0f2bef8b08cafac6dba21d",
+  "generated_at": "2026-12-14T15:25:23Z",
+  "modus": "kandidaten",
+  "commit": "a4b3ddb5ad112d28f7ea8ded5fd49a741e271976",
   "kapazitaet": {
-    "stichtag": "2026-12-13",
-    "basis": "2026-12-13",
+    "stichtag": "2026-12-14",
+    "basis": "2026-12-14",
     "projiziert": false,
     "artikel": 169,
-    "faellig": 7,
+    "faellig": 17,
     "ueberfaellig": 0,
     "ueberfaellig_max_tage": 0,
     "naechste_frist": {
-      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
-      "frist": "2026-12-14",
+      "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
+      "frist": "2026-12-15",
       "restlaufzeit": 1
     },
-    "budget": 12,
+    "budget": 17,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 12.0,
+    "kapazitaet_je_tag": 17.0,
     "bedarf_je_tag": 4.056,
     "bedarf_je_woche": 28.4,
-    "deckung_prozent": 295.9,
+    "deckung_prozent": 419.2,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -36,7 +36,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-12",
+      "bis": "2027-04-13",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -47,10 +47,10 @@
       "rueckstand_verletzungen": 0
     },
     "sockel": 12,
-    "empfohlenes_budget": 12,
+    "empfohlenes_budget": 17,
     "empfehlung_erreicht": true,
     "hartes_limit": 23,
-    "spitze_geprueft": 53
+    "spitze_geprueft": 52
   },
   "ursachen": [
     {
@@ -105,6 +105,22 @@
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten"
       ],
       "anzahl": 43
+    },
+    {
+      "check": "F1-faktenfrische",
+      "dimension": "faktenalter",
+      "wirkung": "blockiert",
+      "entscheidung": "auto",
+      "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
+      "artikel": [
+        "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+        "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+        "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+        "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
+        "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
+        "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten"
+      ],
+      "anzahl": 6
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -177,9 +193,9 @@
     "ueberholt": 219,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 44,
+    "aeltester_tage": 45,
     "frist_tage": 14,
-    "ueber_frist": 164,
+    "ueber_frist": 188,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": 13,
@@ -288,6 +304,12 @@
       "naechste_pruefung": "2026-12-14",
       "siegel_drift": "unverändert",
       "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
@@ -493,6 +515,12 @@
       "siegel_drift": "unverändert",
       "checks": [
         {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
+        {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
@@ -517,6 +545,12 @@
       "naechste_pruefung": "2027-01-05",
       "siegel_drift": "unverändert",
       "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
@@ -752,7 +786,7 @@
       ]
     },
     "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": {
-      "sha256": "7f45e492d523b65aba4f8776ceed2fce45db5bdbd787e1a3994fc973d0bc36ba",
+      "sha256": "e960f33bfe1d3e6246ca251fbce0949892eb5d3da05af0768b8db14691512db6",
       "urteil": "warnung",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -766,13 +800,13 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
           "wirkung": "warnung",
-          "detail": "Zeichenlänge unter-optimum (10719 Zeichen, Optimum 12.000–18.000)"
+          "detail": "Zeichenlänge unter-optimum (10818 Zeichen, Optimum 12.000–18.000)"
         }
       ]
     },
@@ -1184,7 +1218,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "RD1-duplikate",
@@ -1273,6 +1307,12 @@
       "naechste_pruefung": "2026-12-14",
       "siegel_drift": "unverändert",
       "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
@@ -1534,7 +1574,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2027,12 +2067,12 @@
     },
     "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": {
       "sha256": "5503782258900e433a1001a029f3c40c594db4129beceb005f676a8a04665f43",
-      "urteil": "freigabe-reif",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -2041,16 +2081,23 @@
       },
       "naechste_pruefung": "2026-12-14",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        }
+      ]
     },
     "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": {
       "sha256": "9417b0021dc3367f75044f941ff19229863b2450c4ed39858c51d3fb3976bea7",
-      "urteil": "freigabe-reif",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -2059,7 +2106,14 @@
       },
       "naechste_pruefung": "2026-12-14",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        }
+      ]
     },
     "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": {
       "sha256": "c3c714f4d4d584e8790580bd63d6e8c3aa9c2a1f656ea555b5156796f02149d1",

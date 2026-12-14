@@ -1,16 +1,19 @@
 {{- /* ============================================================
     RECHNER – Interaktive Ratgeber-Rechner (H6, 28.09.2026)
     ------------------------------------------------------------
-    Konkurrenz-Parität Finanztip (/rechner/): drei Rechner in
+    Konkurrenz-Parität Finanztip (/rechner/): fünf Rechner in
     Franks Kern-Nischen, eingebettet genau dort, wo Leser sie
     brauchen (nicht als eigener Silo-Bereich):
 
       {{< rechner typ="notgroschen" … >}}     Notgroschen-Ziel + Sparraten
+      {{< rechner typ="budget-503020" … >}}   50-30-20-Aufteilung + Fixkostenquote
       {{< rechner typ="strom-abschlag" … >}}  fairer Monatsabschlag + Ampel
+      {{< rechner typ="gas-abschlag" … >}}    fairer Gasabschlag + Ampel
       {{< rechner typ="dsl-effektiv" … >}}    Effektivpreis inkl. Wechselbonus
 
     Parameter:
-      typ    (Pflicht) notgroschen | strom-abschlag | dsl-effektiv
+      typ    (Pflicht) notgroschen | budget-503020 | strom-abschlag |
+                       gas-abschlag | dsl-effektiv
       titel  (optional) Überschrift
       quelle (optional) Quellenangabe für die Methodik-Zeile – NUR aus
                        dem quellen-Frontmatter des Artikels belegen

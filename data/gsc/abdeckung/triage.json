@@ -1,5 +1,5 @@
 {
- "anzahl": 4,
+ "anzahl": 5,
  "entschieden": [
   {
    "aktion": "kein Inhalt (Asset/Feed) – belassen",
@@ -24,41 +24,82 @@
    "ziel": null
   },
   {
-   "aktion": "entschieden am 2026-10-26 (Wiedervorlage 2026-11-25)",
+   "aktion": "Wirkung belegt – Eintrag schließen",
    "alter_tage": null,
-   "beleg": "Register: Rolle bestätigt: Alltagssystem (K7) – kein Umbau, keine Zusammenführung – Die Seite beantwortet die Methode (App, Excel, Papier), nicht die Budgetregel. Titel-Überschneidung mit dem Jahresplan 0,00 bei Regel F – zwei Rollen, nicht zwei Dubletten. (Eigentümer: redaktion)",
-   "grund": "Gecrawlt – zurzeit nicht indexiert",
+   "beleg": "Entscheidung vom 2026-11-14 (Rolle getrennt: Kontrollpfad (4K) – nicht konsolidieren): Die URL steht nicht mehr in dieser Liste. Ob sie im Index ist, sagt der nächste Export.",
+   "grund": "nicht mehr gemeldet",
    "prioritaet": "P3",
-   "schluessel": "crawled_not_indexed",
-   "url": "/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/",
-   "vorschlag": "",
-   "ziel": null
-  },
-  {
-   "aktion": "entschieden am 2026-10-30 (Wiedervorlage 2026-11-13)",
-   "alter_tage": null,
-   "beleg": "Register: Rolle getrennt: Jahresplan (K3) – nicht konsolidieren – Am 26.10.2026 als Rolle getrennt entschieden (1 Impression, Position 7,0); am 30.10.2026 erneut geprüft, weil die Schwester-Seite auf 14 Impressionen gewachsen ist (Position 40,9, 0 Klicks): Titel-Überschneidung 0,00, 0 gemeinsame Zwischenüberschriften, 0,0 % wörtliche Sätze – weiterhin zwei Rollen, keine Dublette. Rollenlink in beide Richtungen gesetzt. (Eigentümer: redaktion)",
-   "grund": "Gecrawlt – zurzeit nicht indexiert",
-   "prioritaet": "P3",
-   "schluessel": "crawled_not_indexed",
-   "url": "/posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/",
+   "schluessel": "register",
+   "url": "/posts/2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle/",
    "vorschlag": "",
    "ziel": null
   }
  ],
- "eskaliert": [],
+ "eskaliert": [
+  "/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/",
+  "/posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/"
+ ],
  "nach_prioritaet": {
-  "P3": 4
+  "P0": 1,
+  "P1": 1,
+  "P3": 3
  },
- "offen": [],
+ "offen": [
+  {
+   "aktion": "Entscheidung umsetzen (Wiedervorlage 2026-12-12 überschritten) · überfällig seit 48 Tagen (SLA 7)",
+   "alter_tage": 48,
+   "beleg": "Register: Rolle getrennt: Jahresplan (K3) – nicht konsolidieren – Rollen-Neubewertung 14.11.2026 (Agent, lokale Quellenprüfung; keine fachliche Freigabe): Kontrollpfad für die Vertragsprüfung an einem Nachmittag und Jahresplan für Sammlung/Kategorien/Fristen bleiben getrennt. Nachgerechnet: Titel-Überschneidung 0,00, keine gemeinsamen Zwischenüberschriften, 0,0 % identische Sätze (188/137). Beide Rollenlinks im Text vorhanden. Vorhandener GSC-Import (Stand meta.json 12.11.2026): 24 Impressionen/Position 45,92 für Kontrollpfad, 1/7,0 für Jahresplan; keine neue Live-Messung. Daher keine Konsolidierung nach Regel F; Wirkung am 12.12.2026 erneut bewerten. Historie: Am 26.10.2026 als Rolle getrennt entschieden (1 Impression, Position 7,0); am 30.10.2026 erneut geprüft, weil die Schwester-Seite auf 14 Impressionen gewachsen ist (Position 40,9, 0 Klicks): Titel-Überschneidung 0,00, 0 gemeinsame Zwischenüberschriften, 0,0 % wörtliche Sätze – weiterhin zwei Rollen, keine Dublette. Rollenlink in beide Richtungen gesetzt. (Eigentümer: redaktion) · Seite steht seit 2026-10-19 unverändert – die Entscheidung vom 2026-11-14 ist noch nicht umgesetzt.",
+   "grund": "Gecrawlt – zurzeit nicht indexiert",
+   "prioritaet": "P0",
+   "schluessel": "crawled_not_indexed",
+   "url": "/posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/",
+   "vorschlag": "",
+   "ziel": null
+  },
+  {
+   "aktion": "Wirkung prüfen: Änderung vom 2026-11-04 live – Indexierung erneut anfragen · überfällig seit 48 Tagen (SLA 30)",
+   "alter_tage": 48,
+   "beleg": "Register: Rolle bestätigt: Alltagssystem (K7) – kein Umbau, keine Zusammenführung – Die Seite beantwortet die Methode (App, Excel, Papier), nicht die Budgetregel. Titel-Überschneidung mit dem Jahresplan 0,00 bei Regel F – zwei Rollen, nicht zwei Dubletten. (Eigentümer: redaktion) · Seite wurde am 2026-11-04 geändert (Entscheidung 2026-10-26).",
+   "grund": "Gecrawlt – zurzeit nicht indexiert",
+   "prioritaet": "P1",
+   "schluessel": "crawled_not_indexed",
+   "url": "/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/",
+   "vorschlag": "",
+   "ziel": null
+  }
+ ],
  "register_eintraege": 3,
  "sla": {
   "P0": 1,
   "P1": 7,
   "P2": 30
  },
- "wirkung_belegt": [],
+ "wirkung_belegt": [
+  "/posts/2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle/"
+ ],
  "zeilen": [
+  {
+   "aktion": "Entscheidung umsetzen (Wiedervorlage 2026-12-12 überschritten) · überfällig seit 48 Tagen (SLA 7)",
+   "alter_tage": 48,
+   "beleg": "Register: Rolle getrennt: Jahresplan (K3) – nicht konsolidieren – Rollen-Neubewertung 14.11.2026 (Agent, lokale Quellenprüfung; keine fachliche Freigabe): Kontrollpfad für die Vertragsprüfung an einem Nachmittag und Jahresplan für Sammlung/Kategorien/Fristen bleiben getrennt. Nachgerechnet: Titel-Überschneidung 0,00, keine gemeinsamen Zwischenüberschriften, 0,0 % identische Sätze (188/137). Beide Rollenlinks im Text vorhanden. Vorhandener GSC-Import (Stand meta.json 12.11.2026): 24 Impressionen/Position 45,92 für Kontrollpfad, 1/7,0 für Jahresplan; keine neue Live-Messung. Daher keine Konsolidierung nach Regel F; Wirkung am 12.12.2026 erneut bewerten. Historie: Am 26.10.2026 als Rolle getrennt entschieden (1 Impression, Position 7,0); am 30.10.2026 erneut geprüft, weil die Schwester-Seite auf 14 Impressionen gewachsen ist (Position 40,9, 0 Klicks): Titel-Überschneidung 0,00, 0 gemeinsame Zwischenüberschriften, 0,0 % wörtliche Sätze – weiterhin zwei Rollen, keine Dublette. Rollenlink in beide Richtungen gesetzt. (Eigentümer: redaktion) · Seite steht seit 2026-10-19 unverändert – die Entscheidung vom 2026-11-14 ist noch nicht umgesetzt.",
+   "grund": "Gecrawlt – zurzeit nicht indexiert",
+   "prioritaet": "P0",
+   "schluessel": "crawled_not_indexed",
+   "url": "/posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/",
+   "vorschlag": "",
+   "ziel": null
+  },
+  {
+   "aktion": "Wirkung prüfen: Änderung vom 2026-11-04 live – Indexierung erneut anfragen · überfällig seit 48 Tagen (SLA 30)",
+   "alter_tage": 48,
+   "beleg": "Register: Rolle bestätigt: Alltagssystem (K7) – kein Umbau, keine Zusammenführung – Die Seite beantwortet die Methode (App, Excel, Papier), nicht die Budgetregel. Titel-Überschneidung mit dem Jahresplan 0,00 bei Regel F – zwei Rollen, nicht zwei Dubletten. (Eigentümer: redaktion) · Seite wurde am 2026-11-04 geändert (Entscheidung 2026-10-26).",
+   "grund": "Gecrawlt – zurzeit nicht indexiert",
+   "prioritaet": "P1",
+   "schluessel": "crawled_not_indexed",
+   "url": "/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/",
+   "vorschlag": "",
+   "ziel": null
+  },
   {
    "aktion": "kein Inhalt (Asset/Feed) – belassen",
    "alter_tage": null,
@@ -82,24 +123,13 @@
    "ziel": null
   },
   {
-   "aktion": "entschieden am 2026-10-26 (Wiedervorlage 2026-11-25)",
+   "aktion": "Wirkung belegt – Eintrag schließen",
    "alter_tage": null,
-   "beleg": "Register: Rolle bestätigt: Alltagssystem (K7) – kein Umbau, keine Zusammenführung – Die Seite beantwortet die Methode (App, Excel, Papier), nicht die Budgetregel. Titel-Überschneidung mit dem Jahresplan 0,00 bei Regel F – zwei Rollen, nicht zwei Dubletten. (Eigentümer: redaktion)",
-   "grund": "Gecrawlt – zurzeit nicht indexiert",
+   "beleg": "Entscheidung vom 2026-11-14 (Rolle getrennt: Kontrollpfad (4K) – nicht konsolidieren): Die URL steht nicht mehr in dieser Liste. Ob sie im Index ist, sagt der nächste Export.",
+   "grund": "nicht mehr gemeldet",
    "prioritaet": "P3",
-   "schluessel": "crawled_not_indexed",
-   "url": "/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/",
-   "vorschlag": "",
-   "ziel": null
-  },
-  {
-   "aktion": "entschieden am 2026-10-30 (Wiedervorlage 2026-11-13)",
-   "alter_tage": null,
-   "beleg": "Register: Rolle getrennt: Jahresplan (K3) – nicht konsolidieren – Am 26.10.2026 als Rolle getrennt entschieden (1 Impression, Position 7,0); am 30.10.2026 erneut geprüft, weil die Schwester-Seite auf 14 Impressionen gewachsen ist (Position 40,9, 0 Klicks): Titel-Überschneidung 0,00, 0 gemeinsame Zwischenüberschriften, 0,0 % wörtliche Sätze – weiterhin zwei Rollen, keine Dublette. Rollenlink in beide Richtungen gesetzt. (Eigentümer: redaktion)",
-   "grund": "Gecrawlt – zurzeit nicht indexiert",
-   "prioritaet": "P3",
-   "schluessel": "crawled_not_indexed",
-   "url": "/posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/",
+   "schluessel": "register",
+   "url": "/posts/2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle/",
    "vorschlag": "",
    "ziel": null
   }

@@ -136,6 +136,16 @@ test('healthz: Build-Stempel belegt öffentlich und intern, welcher Stand läuft
     'der Stempel öffnet keine Betriebsdetails');
   const intern = await (await worker.fetch(export_request('/healthz', { key: EXPORT_KEY }), env_mit(kv))).json();
   assert.equal(intern.bau, 'ff-newsletter-test');
+  // Betriebsbild der Mengenregeln (Befund P2): es zeigt, was WIRKLICH gilt.
+  assert.deepEqual(Object.keys(intern.mengenregeln).sort(),
+    ['abmeldung', 'anmeldung', 'export', 'feedback', 'lesen']);
+  for (const wert of Object.values(intern.mengenregeln)) {
+    assert.match(wert, /^(binding|zaehler )/, 'je Klasse binding oder dokumentierter Zähler');
+  }
+  assert.equal(intern.mengenregeln.lesen, 'zaehler 60/min');
+  assert.equal(intern.mengenregeln.feedback, 'zaehler 30/min');
+  assert.equal(intern.mengenregeln.export, 'zaehler 20/min');
+  assert.equal(intern.mengenregeln.anmeldung, 'zaehler 5/15min');
   const ohne = await (await worker.fetch(
     new Request('http://abos.test/healthz'), env_mit(kv, { BUILD: undefined }))).json();
   assert.equal(ohne.bau, '', 'ohne BUILD-Variable bleibt das Feld leer, niemals geraten');
@@ -869,10 +879,15 @@ test('export/pending + export/token: Leserechte getrennt, Token nur per POST/Wri
   assert.equal(ddaten.token, eintrag.token);
 });
 
-test('export/versuch: Schreib-Key nötig; 3x gesendet -> abgelaufen; Bounce -> Unterdrueckung', async () => {
+test('export/versuch: Schreib-Key nötig; Anspruch zählt vor dem Versand; Bounce -> Unterdrueckung', async () => {
+  // Eigenes Limit-Fenster: die Export-Klasse zählt je Minute und IP, und
+  // mehrere Tests teilen sich dieselbe Test-IP (Default 1.2.3.4).
+  menge_speicher_zuruecksetzen();
   const kv = kvLeeren();
   const WRITE_KEY = 'schreib-key-32-z------------';
-  const env = env_mit(kv, { EXPORT_KEY_WRITE: WRITE_KEY });
+  // Dieser Test braucht mehr Export-Aufrufe als die Standardklasse (20/min)
+  // hergibt; er prüft den Versuchsvertrag, nicht das Mengenlimit.
+  const env = env_mit(kv, { EXPORT_KEY_WRITE: WRITE_KEY, RATE_LIMIT_EXPORT: '100' });
   await anmelden(kv, { email: 'v@beispiel.de', consent: '1' });
   const eintrag = await kv.get('abo:v@beispiel.de', 'json');
   const lesend = await worker.fetch(export_request('/export/versuch', {
@@ -882,21 +897,43 @@ test('export/versuch: Schreib-Key nötig; 3x gesendet -> abgelaufen; Bounce -> U
   assert.equal(lesend.status, 403, 'Leseschlüssel darf Statusänderungen nicht auslösen');
   assert.equal((await kv.get('abo:v@beispiel.de', 'json')).status, 'pending');
 
-  for (let i = 1; i <= 2; i += 1) {
-    await worker.fetch(export_request('/export/versuch', {
+  const anspruch = async () => {
+    const antwort = await worker.fetch(export_request('/export/versuch', {
       key: WRITE_KEY, methode: 'POST',
-      koerper: new URLSearchParams({ token: eintrag.token, ergebnis: 'gesendet' }).toString(),
+      koerper: new URLSearchParams({ token: eintrag.token, ergebnis: 'anspruch' }).toString(),
     }), env);
-  }
-  let status = (await kv.get('abo:v@beispiel.de', 'json')).status;
-  assert.equal(status, 'pending', 'nach 2 Versuchen noch offen');
+    return antwort.json();
+  };
+  const eins = await anspruch();
+  assert.equal(eins.naechster_versuch, true);
+  assert.equal(eins.versuche, 1);
+  assert.equal((await kv.get('abo:v@beispiel.de', 'json')).versuche, 1, 'Anspruch zählt sofort');
+  const zwei = await anspruch();
+  assert.equal(zwei.versuche, 2);
+  const drei = await anspruch();
+  assert.equal(drei.versuche, 3);
+  assert.equal(drei.naechster_versuch, false, 'nach drei Zustellungen keine vierte Mail');
+  const vier = await anspruch();
+  assert.equal(vier.naechster_versuch, false);
+  assert.equal(vier.versuche, 3, 'kein vierter Versuch');
+  // ZUSTAND BLEIBT OFFEN (Befund P1, 13.12.2026): Der Link der dritten Mail
+  // muss bis zum Ablauf der Bestätigungsfrist gültig bleiben.
+  assert.equal((await kv.get('abo:v@beispiel.de', 'json')).status, 'pending');
+
+  // `gesendet` bucht nur die Zustellung nach – ohne zweiten Versuch.
   await worker.fetch(export_request('/export/versuch', {
     key: WRITE_KEY, methode: 'POST',
     koerper: new URLSearchParams({ token: eintrag.token, ergebnis: 'gesendet' }).toString(),
   }), env);
-  assert.equal((await kv.get('abo:v@beispiel.de', 'json')).status, 'abgelaufen', 'nach 3 Versuchen abgelaufen');
+  const nachher = await kv.get('abo:v@beispiel.de', 'json');
+  assert.equal(nachher.status, 'pending');
+  assert.equal(nachher.versuche, 3, '`gesendet` erhöht den Anspruch nicht doppelt');
 
-  await anmelden(kv, { email: 'b@beispiel.de', consent: '1' });
+  // Bounce-Vorprobe: Adresse im offenen Zustand (pending). `abo_sae` setzt
+  // Token und Abo-Datensatz – eine Neuanmeldung prueft VOR dem Schreiben die
+  // IP-Menge und wuerde hier am Rate-Limit haengen (Befund P1: die No-Op-
+  // Vorpruefung sitzt seit 13.12.2026 vor dem Tagesbudget).
+  abo_sae(kv, 'b@beispiel.de', 'pending', 'tok-b-bounce');
   const zweiter = await kv.get('abo:b@beispiel.de', 'json');
   await worker.fetch(export_request('/export/versuch', {
     key: WRITE_KEY, methode: 'POST',
@@ -905,6 +942,137 @@ test('export/versuch: Schreib-Key nötig; 3x gesendet -> abgelaufen; Bounce -> U
   const abgeprueft = await kv.get('abo:b@beispiel.de', 'json');
   assert.equal(abgeprueft.status, 'unsubscribed');
   assert.equal(abgeprueft.grund, 'bounce');
+});
+
+// ------------------------------------------------------------------ Befunde 13.12.2026
+test('anmeldung: wiederholte Anmeldung verbraucht KEIN Tagesbudget (Befund P1)', async () => {
+  const kv = kvLeeren();
+  menge_speicher_zuruecksetzen();
+  const env = env_mit(kv, { ANMELDUNG_MAX_PRO_TAG: '2' });
+  const freilass = fetch_sperr();
+  try {
+    const eins = await worker.fetch(form_request('/anmeldung',
+      { email: 'eins@beispiel.de', consent: '1' }, { ip: '203.0.113.11' }), env);
+    const nochmal = await worker.fetch(form_request('/anmeldung',
+      { email: 'eins@beispiel.de', consent: '1' }, { ip: '203.0.113.11' }), env);
+    const zwei = await worker.fetch(form_request('/anmeldung',
+      { email: 'zwei@beispiel.de', consent: '1' }, { ip: '203.0.113.12' }), env);
+    assert.equal(eins.status, 200);
+    assert.equal(nochmal.status, 200, 'Doppel-Absenden bleibt freundlich');
+    assert.equal(zwei.status, 200, 'eine echte neue Anmeldung passt noch ins Budget');
+  } finally {
+    freilass();
+  }
+  const tagesbudget = await kv.get('budget:anmeldung:' + new Date().toISOString().slice(0, 10));
+  assert.equal(tagesbudget, '2', 'nur die zwei echten Neuanmeldungen zählen');
+});
+
+test('anmeldung: defekter Bestand verbraucht kein Budget, bleibt fail-closed und loggt ohne Adresse', async () => {
+  const kv = kvLeeren();
+  menge_speicher_zuruecksetzen();
+  await kv.put('abo:defekt2@beispiel.de', JSON.stringify({
+    email: 'defekt2@beispiel.de', norm: 'defekt2@beispiel.de', status: 'kaputt',
+    token: 'x'.repeat(32), seit: new Date().toISOString(), themen: [],
+  }));
+  const meldungen = [];
+  const zuvor = console.warn;
+  console.warn = (...args) => meldungen.push(args.join(' '));
+  let antwort;
+  try {
+    const freilass = fetch_sperr();
+    antwort = await worker.fetch(form_request('/anmeldung',
+      { email: 'defekt2@beispiel.de', consent: '1' }, { ip: '203.0.113.13' }), env_mit(kv));
+    freilass();
+  } finally {
+    console.warn = zuvor;
+  }
+  assert.equal(antwort.status, 500, 'fail-closed');
+  assert.equal(await kv.get('budget:anmeldung:' + new Date().toISOString().slice(0, 10)), null,
+    'kein Budgetplatz für einen Fehlerfall');
+  assert.ok(!meldungen.join('\n').includes('defekt2@beispiel.de'), 'keine Adresse im Log');
+});
+
+test('export/versuch: dritte Zustellung bleibt klickbar – der Link führt NICHT auf 410 (Befund P1)', async () => {
+  const kv = kvLeeren();
+  menge_speicher_zuruecksetzen();
+  const WRITE_KEY = 'schreib-key-32-z------------';
+  const env = env_mit(kv, { EXPORT_KEY_WRITE: WRITE_KEY, RATE_LIMIT_EXPORT: '100' });
+  abo_sae(kv, 'dritte@beispiel.de', 'pending', 'tok-dritte');
+  const anspruch = async () => (await worker.fetch(export_request('/export/versuch', {
+    key: WRITE_KEY, methode: 'POST',
+    koerper: new URLSearchParams({ token: 'tok-dritte', ergebnis: 'anspruch' }).toString(),
+  }), env)).json();
+  for (let i = 1; i <= 3; i += 1) {
+    const a = await anspruch();
+    assert.equal(a.anspruch, true, `Anspruch ${i} freigegeben`);
+    assert.equal(a.versuche, i);
+  }
+  assert.equal((await anspruch()).anspruch, false, 'nach der dritten Mail keine vierte');
+  // Genau das war der Befund: die dritte Mail trug einen bereits ungültigen
+  // Link. Die Seite muss den Bestätigungsweg noch anbieten (200 + Formular).
+  const seite = await worker.fetch(get_request('/bestaetigung?token=tok-dritte'), env);
+  assert.equal(seite.status, 200, 'der dritte Link muss gültig bleiben');
+  const html = await seite.text();
+  assert.match(html, /name="token" value="tok-dritte"/);
+  // Und der Klick funktioniert wirklich.
+  const klick = await worker.fetch(form_request('/bestaetigung', { token: 'tok-dritte' }), env);
+  assert.equal(klick.status, 200);
+  assert.equal((await kv.get('abo:dritte@beispiel.de', 'json')).status, 'active');
+});
+
+test('Feedback-Rollup: Störung zwischen zwei Slugs zählt beim Wiederholen nichts doppelt (Befund P2)', async () => {
+  const kv = kvLeeren();
+  const env = env_mit(kv);
+  // Zwei Slugs in einem abgeschlossenen Tag.
+  await kv.put('fbtag:2026-01-01', JSON.stringify({
+    n: 2, s: { 'pillar-strom-sparen': { ja: 2, nein: 0 }, 'pillar-versicherungen': { ja: 0, nein: 1 } },
+  }));
+  // Störung genau beim ZWEITEN Slug: der erste ist geschrieben und gebucht,
+  // der zweite scheitert. Das ist der Fall aus dem Befund.
+  const echtPut = env.ABO.put;
+  let feedbackSchreibvorgaenge = 0;
+  env.ABO.put = async (schluessel, wert, opts) => {
+    if (String(schluessel).startsWith('feedback:')) {
+      feedbackSchreibvorgaenge += 1;
+      if (feedbackSchreibvorgaenge === 2) throw new Error('KV-Störung (Probe)');
+    }
+    return echtPut.call(env.ABO, schluessel, wert, opts);
+  };
+  await assert.rejects(() => feedback_aufrollen(env, Date.parse('2026-01-02T03:00:00Z')));
+  assert.equal(JSON.parse(kv.map.get('feedback:pillar-strom-sparen') || '{"ja":0}').ja, 2,
+    'erster Slug wurde gebucht');
+  assert.ok(kv.map.has('fbtag:2026-01-01'), 'Tag bleibt liegen, solange ein Slug offen ist');
+  env.ABO.put = echtPut;
+  // Wiederholungslauf: darf den ersten Slug NICHT erneut zählen.
+  await feedback_aufrollen(env, Date.parse('2026-01-02T04:00:00Z'));
+  const strom = JSON.parse(kv.map.get('feedback:pillar-strom-sparen'));
+  const vers = JSON.parse(kv.map.get('feedback:pillar-versicherungen'));
+  assert.equal(strom.ja, 2, 'keine doppelte Stimme');
+  assert.equal(vers.nein, 1, 'der zweite Slug wird nachgeholt');
+  assert.equal([...kv.map.keys()].filter((k) => k.startsWith('fbtag:')).length, 0,
+    'erst nach dem letzten Slug wird der Tag gelöscht');
+});
+
+test('Feedback-Rollup: Abbruch zwischen Summenschreiben und Tageslöschung zählt nicht doppelt (Befund P2)', async () => {
+  // Das war die eigentliche Lücke: Merkmal und Summe lagen in zwei
+  // Schreibvorgängen. Bricht es zwischen beiden ab, sah der nächste Lauf eine
+  // erhöhte Summe ohne Merkmal und zählte erneut. Jetzt setzt EIN Schreib-
+  // vorgang beides; der Tag liegt danach noch, ist aber als gebucht erkannt.
+  const kv = kvLeeren();
+  const env = env_mit(kv);
+  await kv.put('fbtag:2026-01-01', JSON.stringify({
+    n: 2, s: { 'pillar-strom-sparen': { ja: 3, nein: 0 } },
+  }));
+  const echtDelete = env.ABO.delete;
+  env.ABO.delete = async () => { throw new Error('KV-Störung beim Löschen (Probe)'); };
+  await assert.rejects(() => feedback_aufrollen(env, Date.parse('2026-01-02T03:00:00Z')));
+  assert.equal(JSON.parse(kv.map.get('feedback:pillar-strom-sparen')).ja, 3, 'einmal gezählt');
+  assert.ok(kv.map.has('fbtag:2026-01-01'), 'Tag liegt noch');
+  env.ABO.delete = echtDelete;
+  await feedback_aufrollen(env, Date.parse('2026-01-02T04:00:00Z'));
+  assert.equal(JSON.parse(kv.map.get('feedback:pillar-strom-sparen')).ja, 3,
+    'Wiederholung zählt NICHT ein zweites Mal');
+  assert.ok(!kv.map.has('fbtag:2026-01-01'), 'jetzt aufgeräumt');
 });
 
 // ------------------------------------------------------------------ CORS/Rest
@@ -951,6 +1119,38 @@ test('wrangler.toml traegt die Schutzwariablen des Audits 15.10.2026 (F-03)', ()
   assert.match(quelle, /\[\[ratelimits\]\]/);
 });
 
+// Befund P2 (13.12.2026): Die Mengenregeln standen nur im Code; wrangler.toml
+// versprach 60/30/20, das eine Binding deckelte aber alles auf 5/60 s. Jetzt
+// traegt die Konfiguration die Tabelle „Binding (optional) / Grenze ohne
+// Binding“ und die Schreib-Grenzen als justierbare Variablen.
+test('wrangler.toml: Mengenregeln sind als Tabelle dokumentiert und je Klasse justierbar', () => {
+  const quelle = readFileSync(join(HIER, '..', 'wrangler.toml'), 'utf8');
+  const zeilen = quelle.split('\n');
+  for (const name of ['RATE_LIMIT_ANMELDUNG', 'RATE_LIMIT_ABMELDUNG']) {
+    assert.match(quelle, new RegExp('^' + name + ' = "\\d+"', 'm'),
+      name + ' fehlt - die Schreib-Grenze waere nicht justierbar');
+  }
+  const tabelle = [
+    ['anmeldung', 'RATE_BINDING_ANMELDUNG', '5 je 15 Minuten'],
+    ['abmeldung', 'RATE_BINDING_ABMELDUNG', '5 je 15 Minuten'],
+    ['lesen', 'RATE_BINDING_LESEN', 'RATE_LIMIT_LESEN'],
+    ['feedback', 'RATE_BINDING_FEEDBACK', 'RATE_LIMIT_FEEDBACK'],
+    ['export', 'RATE_BINDING_EXPORT', 'RATE_LIMIT_EXPORT'],
+  ];
+  for (const [klasse, binding, grenze] of tabelle) {
+    const zeile = zeilen.find((z) => {
+      const ohneKommentar = z.replace(/^\s*#\s*/, '').trim();
+      return ohneKommentar.startsWith(klasse + ' ') && z.includes(binding);
+    });
+    assert.ok(zeile, 'Tabelle der Mengenregeln nennt ' + klasse + ' / ' + binding + ' nicht');
+    assert.ok(zeile.includes(grenze),
+      'Zeile ' + klasse + ' nennt nicht die Grenze ohne Binding (' + grenze + ')');
+  }
+  // Das eine Binding darf NICHT mehr fuer die lesenden Klassen gelten -
+  // sonst waeren 60/min Lesen faktisch 5/min.
+  assert.match(quelle, /Lesen\/Feedback\/Export greifen bewusst NICHT auf `RATE_LIMITER`/);
+});
+
 test('taktgeber: wrangler.toml und TAKT decken sich (Wochentage als Namen, nicht 2,5)', () => {
   const crons = wrangler_crons();
   assert.deepEqual([...crons].sort(), [...Object.keys(TAKT), PFLEGE_CRON].sort());
@@ -991,7 +1191,7 @@ test('taktgeber: 05:05 -> Kadenz-Wache ohne Inputs; :17 -> Lifecycle nachgang', 
   dispatche = [];
   const freilass = fetch_sperr();
   await worker.scheduled({ cron: '5 5 * * TUE,FRI' }, env_mit(kv), { waitUntil() {} });
-  await worker.scheduled({ cron: '17 * * * *' }, env_mit(kv), { waitUntil() {} });
+  await worker.scheduled({ cron: '37 * * * *' }, env_mit(kv), { waitUntil() {} });
   freilass();
   assert.equal(dispatche.length, 2);
   assert.match(dispatche[0].ziel, /newsletter-cadence\.yml\/dispatches$/);
@@ -1315,15 +1515,56 @@ test('Sicherheitskopf: CSP, nosniff, DENY, Referrer-Policy auf JSON und HTML', a
   }
 });
 
-test('Rate-Limit: Binding RATE_LIMITER entscheidet ohne KV-Schreibzugriff (Audit H-03)', async () => {
+test('Rate-Limit: eigenes Binding RATE_BINDING_ANMELDUNG entscheidet ohne KV-Schreibzugriff (Audit H-03)', async () => {
   const kv = kvLeeren();
   const schluessel = [];
-  const RATE_LIMITER = { async limit({ key }) { schluessel.push(key); return { success: false }; } };
-  const antwort = await anmelden(kv, { email: 'rl@beispiel.de', consent: '1' }, { env: { RATE_LIMITER } });
+  const binding = { async limit({ key }) { schluessel.push(key); return { success: false }; } };
+  const antwort = await anmelden(kv, { email: 'rl@beispiel.de', consent: '1' },
+    { env: { RATE_BINDING_ANMELDUNG: binding } });
   assert.equal(antwort.status, 429);
   assert.equal(schluessel.length, 1);
   assert.ok(!schluessel[0].includes('1.2.3.4'), 'Schluessel gehasht');
   assert.equal(kv.map.size, 0, 'kein KV-Schreibzugriff');
+});
+
+// Befund P2 (13.12.2026): Das EINE Binding `RATE_LIMITER` (5/min) deckte
+// vorher JEDE Klasse – die dokumentierten 60/30/20 je Minute galten nur im
+// schwächeren KV-Rückfall. Jetzt hat jede Klasse ihr eigenes Binding.
+test('Rate-Limit: jede Route-Klasse hat ihr EIGENES Binding (dokumentierte Grenzen gelten)', async () => {
+  const kv = kvLeeren({});
+  const treffer = [];
+  const binding = (name, erfolg) => ({
+    async limit({ key }) { treffer.push(name); return { success: erfolg }; },
+  });
+  const env = env_mit(kv, {
+    RATE_BINDING_LESEN: binding('lesen', false),
+    RATE_BINDING_FEEDBACK: binding('feedback', false),
+    RATE_BINDING_EXPORT: binding('export', false),
+  });
+  const lesen = await worker.fetch(new Request('http://abos.test/status?token=egal', {
+    headers: { accept: 'application/json', 'cf-connecting-ip': '198.51.100.31' },
+  }), env);
+  assert.equal(lesen.status, 429, 'lesende Token-Seite nutzt das Lesen-Binding');
+  const feedback = await worker.fetch(new Request('http://abos.test/feedback?slug=pillar-strom-sparen', {
+    headers: { accept: 'application/json', 'cf-connecting-ip': '198.51.100.32' },
+  }), env);
+  assert.equal(feedback.status, 429, 'Feedback nutzt das Feedback-Binding');
+  const exportiert = await worker.fetch(export_request('/export/abonnenten', {
+    key: EXPORT_KEY, ip: '198.51.100.33',
+  }), env);
+  assert.equal(exportiert.status, 429, 'Export nutzt das Export-Binding');
+  assert.deepEqual([...new Set(treffer)].sort(), ['export', 'feedback', 'lesen']);
+});
+
+test('Rate-Limit: fehlendes Klassen-Binding fällt auf den dokumentierten Zähler zurück', async () => {
+  const kv = kvLeeren();
+  const env = env_mit(kv, { RATE_LIMIT_LESEN: '2' });
+  const hole = () => worker.fetch(new Request('http://abos.test/status?token=egal', {
+    headers: { accept: 'application/json', 'cf-connecting-ip': '198.51.100.44' },
+  }), env);
+  assert.equal((await hole()).status, 404);
+  assert.equal((await hole()).status, 404);
+  assert.equal((await hole()).status, 429, 'dokumentierte Grenze 2 greift im Rückfall');
 });
 
 test('Turnstile: Paar aus Secret UND Site-Key prueft – ohne/mit falschem Token abgelehnt, mit gueltigem angemeldet', async () => {

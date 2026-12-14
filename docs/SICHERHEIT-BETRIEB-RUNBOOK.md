@@ -239,6 +239,16 @@ Zähler 60/min).
 Umgebung) — der Bericht zeigt Budgetstand, Bot-Schutz-Zustand und die letzten
 Exportaufrufe.
 
+**Was im Worker selbst gilt (seit 13.12.2026 nachlesbar):** `GET /healthz` mit
+`x-ff-key` liefert das Feld `mengenregeln` — je Klasse (`anmeldung`,
+`abmeldung`, `lesen`, `feedback`, `export`) steht dort `binding` (Cloudflare-
+Binding aktiv) oder `zaehler <Grenze>` (Rückfall im Worker, z. B.
+`zaehler 60/min`). Damit ist die Frage „welche Grenze greift gerade?“
+beantwortbar, ohne Code oder `wrangler.toml` zu lesen. Die Tabelle mit
+Binding-Name und Rückfall-Grenze steht in `newsletter-worker/wrangler.toml`,
+Abschnitt „MENGENREGELN“. Lesen/Feedback/Export greifen bewusst **nicht** auf
+das 5/min-Schreib-Binding zurück.
+
 ---
 
 ### A3 · Bot-Schutz des Anmeldeformulars (Finding F-02)

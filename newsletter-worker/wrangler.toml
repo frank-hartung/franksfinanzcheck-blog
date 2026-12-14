@@ -106,6 +106,9 @@ ANMELDUNG_MAX_PRO_TAG = "100"
 RATE_LIMIT_LESEN = "60"       # /bestaetigung, /praeferenzen, /status
 RATE_LIMIT_FEEDBACK = "30"    # /feedback (GET und POST)
 RATE_LIMIT_EXPORT = "20"      # /export/... (geschuetzter Weg)
+# Schreib-Routen im Rueckfall (ohne Binding): 5 je 15 Minuten je IP.
+RATE_LIMIT_ANMELDUNG = "5"
+RATE_LIMIT_ABMELDUNG = "5"
 
 # Secrets (NICHT hier eintragen):
 #   GITHUB_PAT        Fine-Grained, nur dieses Repo, "Actions: Read and write"
@@ -125,13 +128,40 @@ RATE_LIMIT_EXPORT = "20"      # /export/... (geschuetzter Weg)
 #                     sichtbar in /healthz (aktiv/wartet/inaktiv, Wache:
 #                     scripts/worker_betrieb_wache.py).
 #
-# Mengenregeln (15.10.2026, F-03): Das Binding RATE_LIMITER deckt die
-# Schreib-Routen ab; die folgenden Variablen deckeln die LESENDEN Routen
-# (Token-Seiten, Feedback, Export). Ohne Binding greift der KV-Notpfad.
+# MENGENREGELN – welche Grenze gilt WO (Stand 13.12.2026, Befund P2)
+# ----------------------------------------------------------------
+# WAS AM ENDE WIRKT (nachlesbar in /healthz unter `mengenregeln`, nur mit
+# x-ff-key). Zwei Stufen, in dieser Reihenfolge:
+#
+#   1. Ein Cloudflare-Rate-Limiting-Binding, falls vorhanden.
+#   2. Sonst der Zaehler im Worker (KV bzw. Instanzspeicher) – mit der
+#      dokumentierten Grenze je Klasse.
+#
+#   Klasse      Binding (optional)      Grenze ohne Binding
+#   anmeldung   RATE_BINDING_ANMELDUNG  5 je 15 Minuten je IP
+#   abmeldung   RATE_BINDING_ABMELDUNG  5 je 15 Minuten je IP
+#   lesen       RATE_BINDING_LESEN      RATE_LIMIT_LESEN    (60/min)
+#   feedback    RATE_BINDING_FEEDBACK   RATE_LIMIT_FEEDBACK (30/min)
+#   export      RATE_BINDING_EXPORT     RATE_LIMIT_EXPORT   (20/min)
+#
+# `RATE_LIMITER` (unten) gilt fuer die Schreib-Routen. ACHTUNG: er zaehlt
+# 5 Anfragen je 60 Sekunden – das ist STRENGER als die 5/15 Minuten des
+# Rueckfalls. Ein Betreiber sieht den tatsaechlichen Stand in /healthz
+# (`mengenregeln`), statt ihn aus zwei Quellen zu erraten.
+#
+# Lesen/Feedback/Export greifen bewusst NICHT auf `RATE_LIMITER` zurueck:
+# mit 5/min waeren Token-Seiten und Export fuer den Normalbetrieb zu eng,
+# und die dokumentierten 60/30/20 galten vorher nur im Rueckfall.
+#
+# Optional (Paid-Plan): eigene Bindings fuer die Klassen anlegen. Dazu je
+# Klasse einen Block wie unten ergaenzen (eigene, kontoweit eindeutige
+# namespace_id, z. B. 1404/1405/1406) – der Worker erkennt sie von selbst
+# und meldet in /healthz „binding“ statt „zaehler“. Free-Plan: nichts
+# aendern, es gilt die Tabelle oben.
 
 # Rate-Limiting ohne KV-Schreibzugriffe (Audit H-03): 5 Anfragen je IP und
-# Minute fuer /anmeldung und /abmeldung. namespace_id ist eine frei
-# gewaehlte, kontoweit eindeutige Zahl (kein Dashboard-Objekt noetig).
+# Minute fuer die Schreib-Routen. namespace_id ist eine frei gewaehlte,
+# kontoweit eindeutige Zahl (kein Dashboard-Objekt noetig).
 # Fehlt das Binding, faellt der Worker auf den KV-Zaehler zurueck.
 [[ratelimits]]
 name = "RATE_LIMITER"
@@ -145,13 +175,16 @@ simple = { limit = 5, period = 60 }
 # Tabelle TAKT) - mit derselben Freigabestufe wie der GitHub-Cron.
 #   30 4 * * TUE,FRI  -> newsletter-daily.yml   (planmaessig=true)  06:30 MESZ / 05:30 MEZ
 #    5 5 * * TUE,FRI  -> newsletter-cadence.yml (zaehlt nach, holt nach, wird laut)
-#   17 * * * *        -> newsletter-lifecycle.yml (aktion=nachgang)
+#   37 * * * *        -> newsletter-lifecycle.yml (aktion=nachgang)
+#                        BEWUSST nicht :17 wie der GitHub-Cron: zwei Laeufe
+#                        derselben Minute (Befund P1) sind eine Doppelquelle.
+#                        Der Mailer sperrt zusaetzlich 60 Minuten je Adresse.
 #   13 2 * * *        -> taegliche Datenschutz-Pflege im Worker (kein Dispatch)
 # ACHTUNG Wochentage: Cloudflare zaehlt 1=SO..7=SA (Quartz). "2,5" waere
 # Mo/Do. Deshalb Namen (TUE,FRI). Crons muessen TAKT + PFLEGE_CRON
 # in src/index.js entsprechen (Test haelt beides deckungsgleich).
 [triggers]
-crons = ["30 4 * * TUE,FRI", "5 5 * * TUE,FRI", "17 * * * *", "13 2 * * *"]
+crons = ["30 4 * * TUE,FRI", "5 5 * * TUE,FRI", "37 * * * *", "13 2 * * *"]
 
 # KV-Speicher: EU-Jurisdiktion muss BEI Erstellung gesetzt sein. Ein
 # placement-Feld belegt KEINEN EU-Speicherort. Bestehende Produktion im
