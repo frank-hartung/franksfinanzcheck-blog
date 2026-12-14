@@ -127,8 +127,16 @@
              `alt=""` trägt und der Artikelzähler zum Ziel passt. */ -}}
       <article class="ff-pc-card">
         {{- if $rCover }}
-        <span class="ff-pc-card__cover">
-          <picture>
+        {{- /* KEINE HÜLLE UM <picture> (13.12.2026): Der frühere
+               <span class="ff-pc-card__cover"> war eine reine Hülle – die
+               Klasse sitzt jetzt direkt auf <picture> (CSS: display:block,
+               overflow:hidden). Das spart EIN DOM-Element je Karte: auf
+               /pillar/strom-sparen/ 33 Stück und damit den Laufzeit-DOM
+               unter die Zielmarke 1200 (1202 → 1169). Der Chunker-Vertrag
+               und die Kartenwache (themenwelten_guard.py) sind unberührt:
+               Kartenart, genau ein Titel-Link, Cover alt="" aria-hidden
+               und der Artikelzähler bleiben unverändert. */ -}}
+        <picture class="ff-pc-card__cover">
             {{- $rSizes := "(min-width: 900px) 300px, (min-width: 600px) 45vw, 100vw" -}}
             {{- $rAvifParts := slice -}}{{- $rWebpParts := slice -}}{{- $rJpgParts := slice -}}
             {{- range $w := slice "360" "480" "620" -}}
@@ -144,8 +152,7 @@
             <img loading="lazy" decoding="async" fetchpriority="low" data-ff-fcp-image="deferred" class="ff-pc-card__img" src="{{ partial "asset_url.html" (printf "%s/360/%s" $rDir $rFile) }}"
                  {{- if gt (len $rJpgParts) 0 }} srcset="{{ delimit $rJpgParts ", " }}" sizes="{{ $rSizes }}"{{ end }}
                  alt="" aria-hidden="true" width="360" height="540">
-          </picture>
-        </span>
+        </picture>
         {{- else }}
         <span class="ff-pc-card__cover--fallback"></span>
         {{- end }}
