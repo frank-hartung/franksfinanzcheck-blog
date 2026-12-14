@@ -232,6 +232,26 @@ def datum_von(text: str) -> dt.date | None:
         return None
 
 
+def _quellenbasis_vorhanden(roh: str) -> bool:
+    """Trägt die Seite einen belegten `quellen:`-Block? (Gate-SSOT, keine Kopie)
+
+    REPARATUR 14.12.2026 (Arena #1536/#1279): Die eigene Erkennung hier war
+    eine zweite Wahrheit und zu grob – sie sah nur den nackten `quellen:`-Schlüssel
+    (`quellen:` ohne Folgetext), ignorierte aber `quellen: []` und Inline-Listen.
+    Damit galt ein Artikel mit leerem `quellen: []` als „belegt“ und wurde
+    nicht erneut geprüft, obwohl das Publish-Gate ihn für unbelegt hält.
+    Die EINE Regel liegt in `publish_gate.quellenbasis_vorhanden` (M4,
+    #1146–#1204); hier wird sie benutzt, nicht nachgebaut (C19).
+    Fällt der Import, ist die Belegwahrheit unbekannt: dann `True` (keine
+    zusätzliche Fälligkeit aus einer unbekannten Lage erfinden).
+    """
+    try:
+        import publish_gate as pg
+        return bool(pg.quellenbasis_vorhanden(roh))
+    except Exception:  # noqa: BLE001 – unbekannt heißt: keine neue Fälligkeit
+        return True
+
+
 def lade_artikel(pfad: str) -> dict | None:
     try:
         with open(pfad, encoding="utf-8") as fh:
@@ -256,7 +276,7 @@ def lade_artikel(pfad: str) -> dict | None:
         "cadence_grund": fm_wert(fm, "cadence_grund"),
         "datum": datum_von(fm_wert(fm, "date")),
         "faktencheck": datum_von(fm_wert(fm, "faktencheck")),
-        "quellen_vorhanden": bool(re.search(r"^quellen:\s*$", fm, re.MULTILINE)),
+        "quellen_vorhanden": _quellenbasis_vorhanden(roh),
         "fm": fm,
         "body": body,
         "roh": roh,
@@ -1386,6 +1406,57 @@ def budget_fuer_lauf(cfg: dict, artikel: list[dict], stichtag: dt.date | None = 
     }
 
 
+def arbeitsvorrat(bestand: list[dict], cfg: dict,
+                  stichtag: dt.date | None = None, *,
+                  vorlauf_tage: int = 7, neu: bool = False,
+                  erzwinge: bool = False) -> tuple[list[dict], list[dict],
+                                                    dict[str, int], list]:
+    """Wählt die Seiten dieses Laufs aus – und sagt, wer sie arbeitbar macht.
+
+    Drei Wege in den Arbeitsvorrat:
+      * fällig (`faellig`) – die Frist ist erreicht;
+      * Vorlauf – die Frist liegt innerhalb `vorlauf_tage` vor (#912);
+      * `erzwinge` – die Reserve-Kette hat genau diese Einzeldatei
+        ausdrücklich beauftragt (`--file <pfad> --erlaube-reserve`).
+
+    DER ERZWUNGENE PFAD (Reparatur 14.12.2026, Arena #1536/#1279):
+    Ohne ihn blieb die Auswahl an `faelligkeit()` hängen – und `--file`
+    setzt `bestand` auf genau diesen EINEN Artikel. Ein Entwurf, der nicht
+    zufällig fällig war, landete in keiner der Listen, `arbeitsvorrat` war
+    leer, und der in der Reserve-Kette verdrahtete Quellen-Heiler
+    (`reserve_finisher.HEALER_CHAIN`) arbeitete an nichts: „0 in diesem Lauf“.
+    Vier Quellen-Kandidaten blieben so ohne Belegkette im Pool, der Vorrat
+    konnte nicht reifen, und die Publikationstage blieben aus.
+
+    Die Erzwingung gilt bewusst NUR im geschützten Einzelpfad: der
+    Körpers-Lauf (C45-Fristen) bleibt unverändert, und `--file` ohne
+    `--erlaube-reserve` bleibt ein reiner Diagnose-Lauf.
+    """
+    kandidaten: list[dict] = []
+    vorlauf_kandidaten: list[dict] = []
+    geo_luecken: dict[str, int] = {}
+    geo_werte = []
+    for art in bestand:
+        geo = geo_reife(art)
+        geo_werte.append(geo["prozent"])
+        for luecke in geo["offen"]:
+            geo_luecken[luecke] = geo_luecken.get(luecke, 0) + 1
+        f = faelligkeit(art, cfg, stichtag)
+        art["_geo"], art["_faellig"] = geo, f
+        if neu and art.get("faktencheck") is not None:
+            continue
+        # Die Erzwingung ist ein Einzelpflaster: Selbst wenn ein Rufender sie
+        # mit einem Korpus koppelt, wird höchstens EINE Datei erzwungen –
+        # niemals der Bestand. Das ist die zweite Sicherheitslinie hinter der
+        # Kettenseite (`--erlaube-reserve` ist ohnehin nur mit `--file` frei).
+        if f["faellig"] or (erzwinge and len(bestand) == 1):
+            kandidaten.append(art)
+        elif (f.get("restlaufzeit") is not None
+              and f["restlaufzeit"] <= vorlauf_tage):
+            vorlauf_kandidaten.append(art)
+    return kandidaten, vorlauf_kandidaten, geo_luecken, geo_werte
+
+
 def _de_zahl(wert, stellen: int = 2) -> str:
     """Deutsche Zahlenschreibweise für den Report (Lesetext, keine Daten)."""
     try:
@@ -2452,28 +2523,9 @@ def main() -> int:
 
     # Reserve-/Entwurfsartikel zählen als „neu“ – sie sollen VOR der
     # Veröffentlichung ihre Erstrecherche bekommen.
-    kandidaten = []
-    vorlauf_kandidaten = []
-    geo_luecken: dict[str, int] = {}
-    geo_werte = []
-    for art in bestand:
-        geo = geo_reife(art)
-        geo_werte.append(geo["prozent"])
-        for luecke in geo["offen"]:
-            geo_luecken[luecke] = geo_luecken.get(luecke, 0) + 1
-        f = faelligkeit(art, cfg, stichtag)
-        art["_geo"], art["_faellig"] = geo, f
-        if args.neu and art.get("faktencheck") is not None:
-            continue
-        if f["faellig"]:
-            kandidaten.append(art)
-        elif (f.get("restlaufzeit") is not None
-              and f["restlaufzeit"] <= vorlauf):
-            # VORLAUF (#912): Eine Seite wird arbeitbar, bevor sie fällig
-            # wird. Wer erst am Stichtag anfängt, arbeitet an einer roten
-            # Scorecard. Der Vorlauf ist kein zweiter Fälligkeitsbegriff –
-            # „fällig“ bleibt `faellig`, hier wird nur früher gearbeitet.
-            vorlauf_kandidaten.append(art)
+    kandidaten, vorlauf_kandidaten, geo_luecken, geo_werte = arbeitsvorrat(
+        bestand, cfg, stichtag, vorlauf_tage=vorlauf, neu=bool(args.neu),
+        erzwinge=bool(args.erlaube_reserve and args.file))
 
     # Reihenfolge: EDF (früheste Frist zuerst) → Erstrecherche vor allem
     # → Ratgeber-Silo vor Einzelartikel (eine Silo-Seite trägt die interne

@@ -777,8 +777,18 @@ def quellenbasis_vorhanden(content):
     `quellen:` mit Listeninhalt (auch eingerückt) zählt; `quellen: []` und
     ein nacktes `quellen:` ohne Folgetext nicht.
     """
+    # REPARATUR 14.12.2026 (Arena #1536): Das Tor erkannte nur EINGERÜCKTE
+    # Listenzeilen. YAML erlaubt eine Sequenz aber auch auf derselben Ebene wie
+    # der Schlüssel (`quellen:` / `- id: Q1`), und genau so schreibt Hugo sie
+    # zulässig. Der Live-Artikel `2026-08-26-kfz-versicherung-…` trug drei
+    # Quellen in dieser Form – das Tor sagte „Quellenbasis fehlt“, obwohl die
+    # Belegkette im Frontmatter stand. Ein falsch-negatives Tor ist genauso
+    # gefährlich wie ein falsch-positives: Es blockiert einen korrekt belegten
+    # Artikel. Jetzt zählt die Sequenz in beiden Formen; `quellen: []`,
+    # `quellen:` ohne Folgetext und `quellen: null` bleiben erfunden-frei.
     treffer = re.search(
-        r"(?m)^quellen:[ \t]*(?P<inline>[^\n#]*)\n(?P<block>(?:[ \t]+[^\n]*\n?)*)",
+        r"(?m)^quellen:[ \t]*(?P<inline>[^\n#]*)\n"
+        r"(?P<block>(?:(?:[ \t]+|-[ \t]+)[^\n]*\n?|\n)*)",
         content,
     )
     wert = (treffer.group("inline").strip() if treffer else "")

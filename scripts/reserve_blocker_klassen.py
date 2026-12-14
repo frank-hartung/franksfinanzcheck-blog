@@ -320,6 +320,38 @@ GATE_BEFUNDE: tuple[dict, ...] = (
                "kein Vorrat, sondern Kannibalismus.")},
     {"muster": "duplikat", "klasse": UNHEILBAR,
      "grund": "Doppelter Inhalt: das Original bleibt, die Kopie geht."},
+    # REPARATUR 14.12.2026 (Arena #1536/#1279, TAGESDEFIZIT): Dieselbe
+    # Fehlerklasse wie #1121, diesmal für die Quellenbasis. Der Fund des
+    # Publish-Gates lautet wörtlich:
+    #   „Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte
+    #    Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter
+    #    (M4, #1146–#1204)“
+    # Er enthält das Wort „Frontmatter“ – und traf deshalb das generische
+    # Muster `frontmatter` darunter, also `unheilbar`. Realität: Der Fund ist
+    # HEILBAR; der Schreiber `faktenfrische.py` (`fm_setze_quellen`) läuft in
+    # `reserve_finisher.HEALER_CHAIN` und schreibt den Block aus dem
+    # Recherche-Dossier. Ein Kandidat, der wegen „Quellen fehlt“ als
+    # unheilbar galt, verlor nach zwei Läufen die `reserve`-Fahne – der
+    # Vorrat schrumpfte, obwohl eine Heilung existierte. Genau so stand der
+    # Bestand am 14.12.2026: 12 Kandidaten, alle in `reserve-quarantine.json`
+    # mit `klasse: unheilbar` (Quellen-Gate), Ziel 6/0.
+    # Deshalb stehen die beiden spezifischen Muster VOR `frontmatter` – die
+    # Reihenfolge ist die Wahrheit: erst die zugewiesene Heilung, dann der
+    # generische Kopf-Defekt.
+    {"muster": "quellen-gate nicht bestanden", "klasse": HEILBAR,
+     "heiler": ("faktenfrische.py",),
+     "grund": ("Fehlende Quellenbasis (M4, #1146–#1204) schreibt "
+               "`faktenfrische.py` aus dem Recherche-Dossier (`fm_setze_quellen`, "
+               "Reserve-Kette, `--erlaube-reserve`). Bleibt die Recherche ohne "
+               "belegfähigen Treffer, bleibt der Kandidat als Hold erhalten – "
+               "nie löschen.")},
+    {"muster": "quellenbasis fehlt", "klasse": HEILBAR,
+     "heiler": ("faktenfrische.py",),
+     "grund": ("Fehlende Quellenbasis (M4, #1146–#1204) schreibt "
+               "`faktenfrische.py` aus dem Recherche-Dossier (`fm_setze_quellen`, "
+               "Reserve-Kette, `--erlaube-reserve`). Bleibt die Recherche ohne "
+               "belegfähigen Treffer, bleibt der Kandidat als Hold erhalten – "
+               "nie löschen.")},
     {"muster": "frontmatter", "klasse": UNHEILBAR,
      "grund": ("Defekter Quelltext-Kopf: Build und Wachen lesen "
                "verschiedene Texte – raten wäre Datenverlust.")},
