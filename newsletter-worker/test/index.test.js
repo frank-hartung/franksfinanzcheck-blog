@@ -1027,24 +1027,21 @@ test('Feedback-Rollup: Störung zwischen zwei Slugs zählt beim Wiederholen nich
   await kv.put('fbtag:2026-01-01', JSON.stringify({
     n: 2, s: { 'pillar-strom-sparen': { ja: 2, nein: 0 }, 'pillar-versicherungen': { ja: 0, nein: 1 } },
   }));
-  // Störung genau beim zweiten Slug: der erste wird geschrieben und gebucht,
-  // der zweite scheitert.
+  // Störung genau beim ZWEITEN Slug: der erste ist geschrieben und gebucht,
+  // der zweite scheitert. Das ist der Fall aus dem Befund.
   const echtPut = env.ABO.put;
-  let schreibvorgaenge = 0;
-  let gestoert = false;
+  let feedbackSchreibvorgaenge = 0;
   env.ABO.put = async (schluessel, wert, opts) => {
-    if (String(schluessel).includes('feedback:') || String(schluessel).startsWith('fbtag:')) {
-      schreibvorgaenge += 1;
-      if (!gestoert && schreibvorgaenge >= 3) {
-        gestoert = true;
-        throw new Error('KV-Störung (Probe)');
-      }
+    if (String(schluessel).startsWith('feedback:')) {
+      feedbackSchreibvorgaenge += 1;
+      if (feedbackSchreibvorgaenge === 2) throw new Error('KV-Störung (Probe)');
     }
     return echtPut.call(env.ABO, schluessel, wert, opts);
   };
   await assert.rejects(() => feedback_aufrollen(env, Date.parse('2026-01-02T03:00:00Z')));
   assert.equal(JSON.parse(kv.map.get('feedback:pillar-strom-sparen') || '{"ja":0}').ja, 2,
     'erster Slug wurde gebucht');
+  assert.ok(kv.map.has('fbtag:2026-01-01'), 'Tag bleibt liegen, solange ein Slug offen ist');
   env.ABO.put = echtPut;
   // Wiederholungslauf: darf den ersten Slug NICHT erneut zählen.
   await feedback_aufrollen(env, Date.parse('2026-01-02T04:00:00Z'));
@@ -1054,6 +1051,28 @@ test('Feedback-Rollup: Störung zwischen zwei Slugs zählt beim Wiederholen nich
   assert.equal(vers.nein, 1, 'der zweite Slug wird nachgeholt');
   assert.equal([...kv.map.keys()].filter((k) => k.startsWith('fbtag:')).length, 0,
     'erst nach dem letzten Slug wird der Tag gelöscht');
+});
+
+test('Feedback-Rollup: Abbruch zwischen Summenschreiben und Tageslöschung zählt nicht doppelt (Befund P2)', async () => {
+  // Das war die eigentliche Lücke: Merkmal und Summe lagen in zwei
+  // Schreibvorgängen. Bricht es zwischen beiden ab, sah der nächste Lauf eine
+  // erhöhte Summe ohne Merkmal und zählte erneut. Jetzt setzt EIN Schreib-
+  // vorgang beides; der Tag liegt danach noch, ist aber als gebucht erkannt.
+  const kv = kvLeeren();
+  const env = env_mit(kv);
+  await kv.put('fbtag:2026-01-01', JSON.stringify({
+    n: 2, s: { 'pillar-strom-sparen': { ja: 3, nein: 0 } },
+  }));
+  const echtDelete = env.ABO.delete;
+  env.ABO.delete = async () => { throw new Error('KV-Störung beim Löschen (Probe)'); };
+  await assert.rejects(() => feedback_aufrollen(env, Date.parse('2026-01-02T03:00:00Z')));
+  assert.equal(JSON.parse(kv.map.get('feedback:pillar-strom-sparen')).ja, 3, 'einmal gezählt');
+  assert.ok(kv.map.has('fbtag:2026-01-01'), 'Tag liegt noch');
+  env.ABO.delete = echtDelete;
+  await feedback_aufrollen(env, Date.parse('2026-01-02T04:00:00Z'));
+  assert.equal(JSON.parse(kv.map.get('feedback:pillar-strom-sparen')).ja, 3,
+    'Wiederholung zählt NICHT ein zweites Mal');
+  assert.ok(!kv.map.has('fbtag:2026-01-01'), 'jetzt aufgeräumt');
 });
 
 // ------------------------------------------------------------------ CORS/Rest

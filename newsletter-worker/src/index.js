@@ -945,38 +945,66 @@ async function feedback(request, env) {
  *  IDEMPOTENT JE TAG UND SLUG (Befund P2, 13.12.2026): Vorher addierte der
  *  Lauf jeden Slug, BEVOR er den Tagesdatensatz loeschte. Scheiterte er
  *  zwischen zwei Slugs, zaehlte der Wiederholungslauf den ersten Slug ein
- *  zweites Mal (doppelte Stimmen im oeffentlichen Zaehler). Jetzt wird jeder
- *  Slug EINZELN als „gebucht“ markiert (`fbtag:<tag>` → `gebucht[slug]`);
- *  ein Wiederholungslauf ueberspringt gebuchte Slugs und loescht den
- *  Tagesdatensatz erst, wenn alle Slugs gebucht sind. Bleibt ein Slug offen,
- *  bleibt der Tagesdatensatz liegen – ein Tagesstand von gestern ist
- *  billiger als eine doppelte Stimme.
+ *  zweites Mal (doppelte Stimmen im oeffentlichen Zaehler).
+ *
+ *  Warum das Merkmal in DERSELBEN Zeile wie die Summe steht: KV kennt kein
+ *  „nur schreiben, wenn sich nichts geaendert hat". Zwei getrennte Schreib-
+ *  vorgaenge (erst Summe, dann Merkmal) sind deshalb NIE sicher – bricht es
+ *  zwischen beiden ab, sieht der naechste Lauf eine erhoehte Summe ohne
+ *  Merkmal und zaehlt erneut. Merkmal und Summe liegen jetzt zusammen in
+ *  `feedback:<slug>` (`tage[<tag>] = 1`), also setzt EIN Schreibvorgang
+ *  beides. Ein Wiederholungslauf sieht das Merkmal und ueberspringt den Slug.
+ *
+ *  Reihenfolge: Summe schreiben (mit Merkmal) → erst danach den Tages-
+ *  datensatz loeschen. Bricht es vor dem Loeschen ab, bleibt der Tag liegen
+ *  und wird beim naechsten Lauf als gebucht erkannt. Ein Tagesstand von
+ *  gestern ist billiger als eine doppelte Stimme.
  */
+const FEEDBACK_BUCHUNG_TAGE = 60; // so lange bleibt ein Tag als „gebucht" vermerkt
+
+/** Merkmal-Liste einer Summe, beschnitten – damit sie nicht unbegrenzt waechst. */
+function feedback_tage(summe, zeit) {
+  const alt = (summe && typeof summe.tage === 'object' && summe.tage) || {};
+  const grenze = new Date(zeit - FEEDBACK_BUCHUNG_TAGE * 24 * 60 * 60 * 1000)
+    .toISOString().slice(0, 10);
+  const neu = {};
+  for (const [tag, wert] of Object.entries(alt)) {
+    if (tag >= grenze) neu[tag] = wert;
+  }
+  return neu;
+}
+
 async function feedback_aufrollen(env, zeit = Date.now()) {
   const heute = feedback_tag(zeit);
   for (const key of await liste_mit_prefix(env.ABO, 'fbtag:')) {
-    if (key >= heute) continue;
+    if (key >= heute) continue;             // der heutige Tag bleibt liegen
     const tag = await env.ABO.get(key, 'json');
     if (!tag) { await env.ABO.delete(key); continue; }
-    const gebucht = (tag.gebucht && typeof tag.gebucht === 'object') ? tag.gebucht : {};
     let alle_gebucht = true;
     for (const [slug, st] of Object.entries(tag.s || {})) {
       if (!FEEDBACK_SLUG_RE.test(slug)) continue;
-      if (gebucht[slug]) continue;
       const summe = (await env.ABO.get(`feedback:${slug}`, 'json')) || { ja: 0, nein: 0 };
-      summe.ja = Number(summe.ja || 0) + Number(st.ja || 0);
-      summe.nein = Number(summe.nein || 0) + Number(st.nein || 0);
-      summe.letzte = new Date(zeit).toISOString();
-      await env.ABO.put(`feedback:${slug}`, JSON.stringify(summe));
-      // Buchung NACH dem Summenschreiben: erst wer gezählt hat, markiert.
-      // Bricht der Schreibvorgang ab, ist das Merkmal nicht gesetzt und der
-      // nächste Lauf zählt diesen Slug genau einmal.
-      gebucht[slug] = 1;
-      tag.gebucht = gebucht;
-      await env.ABO.put(key, JSON.stringify(tag), { expirationTtl: 8 * 24 * 60 * 60 });
+      const tage = feedback_tage(summe, zeit);
+      if (tage[key]) continue;              // an diesem Tag schon gebucht
+      tage[key] = 1;
+      // EIN Schreibvorgang fuer Summe UND Merkmal. Genau daran scheiterte
+      // die alte Fassung: zwei getrennte Schreibvorgaenge (Summe, dann
+      // Merkmal) liessen sich nicht atomar machen – ein Abbruch dazwischen
+      // zaehlte beim Wiederholen doppelt. Jetzt ist „gezaehlt" und „gebucht"
+      // derselbe Zustand; ein Wiederholungslauf sieht `tage[key]`.
+      await env.ABO.put(`feedback:${slug}`, JSON.stringify({
+        ja: Number(summe.ja || 0) + Number(st.ja || 0),
+        nein: Number(summe.nein || 0) + Number(st.nein || 0),
+        letzte: new Date(zeit).toISOString(),
+        tage,
+      }));
     }
+    // Erst loeschen, wenn JEDER Slug dieses Tages gebucht ist. Bleibt einer
+    // offen (KV-Stoerung), liegt der Tag weiter und wird nachgeholt.
     for (const slug of Object.keys(tag.s || {})) {
-      if (FEEDBACK_SLUG_RE.test(slug) && !gebucht[slug]) alle_gebucht = false;
+      if (!FEEDBACK_SLUG_RE.test(slug)) continue;
+      const summe = (await env.ABO.get(`feedback:${slug}`, 'json')) || {};
+      if (!(summe.tage && summe.tage[key])) alle_gebucht = false;
     }
     if (alle_gebucht) await env.ABO.delete(key);
   }
