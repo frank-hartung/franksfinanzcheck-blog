@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 77b905f75ec38833d3f99e4349cee52e405d1a17aa97cba2193ffb52adec000c
+    sha256: 27c33b1fd5493226bdcba9cde963c9f293c93da92b3188a4da9fc254eb77712f
     geprueft_am: 2026-12-14
 faktenfrische_aliases:
   - "2026-11-18-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"

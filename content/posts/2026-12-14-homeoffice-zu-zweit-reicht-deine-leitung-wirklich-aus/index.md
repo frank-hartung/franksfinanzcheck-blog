@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 671f1f4e6b449d32e11f6cc2cb5bf77332c51c8a219719d555354b1ebcffb5c7
+    sha256: 6176230e0720811848b6b7b3fedeed44e946383c010e255e8e90b806bb9d8cc9
     geprueft_am: 2026-12-14
 faktenfrische_aliases:
   - "2026-11-26-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus"
@@ -74,7 +74,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 Zwei Personen am Schreibtisch verdoppeln den Datenstrom nicht einfach nur.
 Die Anforderungen an die Stabilität steigen massiv an.
-Viele private Anschlüsse arbeiten asymmetrisch – du empfängst Daten schnell, sendest sie aber nur langsam.
+Viele private Anschlüsse arbeiten asymmetrisch – du empfängst Daten schnell, sendest sie aber nur langsam.  
 Beim **Leitung teilen** wird genau dieser Sende-Weg (Upload) oft zum Problem.
 Während du Daten für dein Meeting sendest, tut dein Partner das Gleiche.
 
