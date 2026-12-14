@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T15:25:23Z",
+  "generated_at": "2026-12-14T18:35:46Z",
   "modus": "kandidaten",
-  "commit": "a4b3ddb5ad112d28f7ea8ded5fd49a741e271976",
+  "commit": "63a244d083c55a5ea7371801d5c81210908e2030",
   "kapazitaet": {
     "stichtag": "2026-12-14",
     "basis": "2026-12-14",
@@ -800,7 +800,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "T1w-zeichenlaenge-optimum",
