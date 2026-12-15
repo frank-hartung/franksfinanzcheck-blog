@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-15 13:29 UTC  
+**Stand:** 2026-12-15 14:56 UTC  
 **Stufe:** P1  
-**Befund:** Am letzten Publikationstag (Montag, 2026-12-14) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 20 von Gates gehalten (ältester 29 Tage: faktenfrische: 17bcdecab3df3df6d4e6 (luecke): Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen oft im zweis…)
+**Befund:** Am letzten Publikationstag (Montag, 2026-12-14) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 20 von Gates gehalten (ältester 29 Tage: ki-autopilot-rueckhalt (2026-12-15): YMYL-Bestand gesperrt (E09: Prüfung ist älter als 45 Tage, E10: nächster Review-Termin ist überfällig) – automatisch zurückgehalten, Rest des Bestands bleibt live. Zurück live nur mit gültiger Fachprüfung (editorial_review_gate --seal).)
 
 | Kennzahl | Wert |
 |---|---|
