@@ -2,6 +2,7 @@
 title: "Secondhand-Kleidung kaufen: So prüfst du Stoff, Nähte"
 description: "Secondhand Kleidung: Prüfe bei gebrauchter Kleidung Nähte, Stoff und Passform. Rechne mögliche Reparaturen und Versand ein, bevor du den Preis mit…"
 date: 2026-11-16T15:55:45Z
+lastmod: 2026-12-14
 draft: false
 reserve_published: 2026-11-16
 tags: ["Geld sparen im Alltag", "Frugalismus", "Haushaltsbuch führen", "Budget planen"]
@@ -50,7 +51,7 @@ Woran erkennst du hochwertige Materialien bei gebrauchten Stücken? Welche Mäng
 * **Material vor Marke:** Naturfasern wie Wolle, Seide oder Bio-Baumwolle halten oft länger als synthetische Mischgewebe.
 * **Verarbeitung prüfen:** Achte auf doppelte Nähte, fest vernähte Knöpfe und leichtgängige Metallreißverschlüsse.
 * **Fehler vermeiden:** Ignoriere niemals unangenehme Gerüche oder Anzeichen von Mottenfraß.
-* **[Kosten senken](../../posts/2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check/):** Ein hochwertiges gebrauchtes Stück ersetzt oft mehrere Billigkäufe und senkt so langfristig deine Ausgaben.
+* **Kosten senken:** Ein hochwertiges gebrauchtes Stück ersetzt oft mehrere Billigkäufe und senkt so langfristig deine Ausgaben.
 
 
 

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-11-04
+lastmod: 2026-12-14
 title: "DNS-Server wechseln: Datenschutz, Filter und Einrichtung"
 description: "Ein anderer DNS-Server verändert die Namensauflösung, nicht deine gebuchte Bandbreite. Prüfe Filter, Datenschutz und Rückweg zur alten Einstellung."
 date: 2026-08-26T06:00:00Z
@@ -135,7 +135,7 @@ Notiere zuerst die bisherigen Einstellungen. Mache einen Screenshot. So kannst d
 
 ### FRITZ!Box als Beispiel
 
-Bei vielen FRITZ!Box-Modellen findest du die DNS-Einstellungen unter **[Internet](../../posts/2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed/) → Zugangsdaten** oder **Internet → Zugangsart → DNS-Server**. Die Bezeichnungen unterscheiden sich nach Modell und FRITZ!OS. Aktiviere die Verwendung anderer DNSv4- beziehungsweise DNSv6-Server. Trage die Adressen des gewählten Anbieters ein. Die [FRITZ! Knowledge Base](https://fritz.com/en-at/apps/knowledge-base/fritz-box-6591-cable/165_Configuring-different-DNS-servers-in-the-FRITZ-Box) beschreibt die Menüs für ein konkretes Modell.
+Bei vielen FRITZ!Box-Modellen findest du die DNS-Einstellungen unter **Internet → Zugangsdaten** oder **Internet → Zugangsart → DNS-Server**. Die Bezeichnungen unterscheiden sich nach Modell und FRITZ!OS. Aktiviere die Verwendung anderer DNSv4- beziehungsweise DNSv6-Server. Trage die Adressen des gewählten Anbieters ein. Die [FRITZ! Knowledge Base](https://fritz.com/en-at/apps/knowledge-base/fritz-box-6591-cable/165_Configuring-different-DNS-servers-in-the-FRITZ-Box) beschreibt die Menüs für ein konkretes Modell.
 
 Für verschlüsselte Anfragen reicht die Eingabe einer IP-Adresse nicht immer aus. Bei DNS over TLS verlangt die FRITZ!Box zusätzlich den Servernamen. Aktiviere diese Funktion nur, wenn Router und DNS-Server sie unterstützen. Die Box kann für einzelne Dienste weiterhin die DNS-Server des Internetanbieters verwenden.
 

@@ -2,6 +2,7 @@
 title: "Router-Standort: So findest du einen guten Platz"
 description: "Stelle den Router probeweise höher und frei von Hindernissen auf. Vergleiche die Signalqualität vorher und nachher am selben Platz in der Wohnung."
 date: 2026-11-11T06:30:46Z
+lastmod: 2026-12-14
 draft: false
 reserve_published: 2026-11-11
 tags: ["DSL-Vergleich", "Internet und Mobilfunk", "WLAN verbessern", "DNS und Netzsicherheit"]
@@ -79,7 +80,7 @@ Wenn diese Leistung nicht bei deinem Endgerät ankommt, zahlst du zu viel. Wir w
 
 Die Physik lässt sich nicht austricksen. Aber du kannst sie für dich nutzen.
 
-Der richtige Platz sorgt dafür, dass die Wellen frei schwingen können. Das reduziert Fehlerkorrekturen im Datenstrom. Dein [Internet](../../posts/2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed/) fühlt sich sofort schneller an. Es ist die einfachste Methode, um Fixkosten bei der Hardware zu sparen.
+Ein guter Routerstandort kann den Empfang verbessern. Wände, Schränke und große Metallflächen dämpfen das Funksignal. Prüfe die Verbindung an den Stellen, an denen du das WLAN nutzt, bevor du einen Repeater oder neuen Router kaufst.
 
 ## So findest du den perfekten Platz für dein WLAN
 

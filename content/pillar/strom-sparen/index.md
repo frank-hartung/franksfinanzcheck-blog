@@ -1,7 +1,7 @@
 ---
-lastmod: 2026-11-04
-title: "Strom & Gas sparen: Ratgeber für niedrige Energiekosten"
-description: "Strom-, Gas- und Heizkosten senken: Stromfresser enttarnen, Preisgarantien nutzen, Anbieter wechseln und dynamische Tarife einordnen – mit Rechnern."
+lastmod: 2026-12-14
+title: "Strom und Gas sparen: Ratgeber für niedrige Energiekosten"
+description: "Strom und Gas sparen: Vergleiche Verbrauch, Grundpreis und Tarif. Prüfe Preisgarantie, Anbieterwechsel und Heizkosten mit den passenden Rechnern."
 date: 2026-08-08
 draft: false
 author: "Frank Hartung"
@@ -9,6 +9,7 @@ categories: ["Ratgeber"]
 build:
   list: never
 keywords: ["Strom sparen", "Gasanbieter wechseln", "Stromfresser", "Gaspreisgarantie", "Heizkosten senken", "Dynamische Stromtarife", "Wärmepumpenstrom"]
+keywords_fokus: ["Strom und Gas"]
 cover:
   image: "images/covers/pillar-strom-sparen.jpg"
   alt: "Strom & Gas sparen: Der große Ratgeber für niedrige Energiekosten"
@@ -40,7 +41,7 @@ quellen:
 faktencheck: 2026-12-06
 ---
 
-Strom- und Gasrechnungen setzen sich aus Verbrauch, Arbeitspreis, Grundpreis und Vertragsbedingungen zusammen. Ob ein Wechsel Geld spart, lässt sich deshalb nicht pauschal versprechen: Entscheidend sind dein tatsächlicher Jahresverbrauch, dein Wohnort, das konkrete Angebot und mögliche Wechselkosten oder Bonusbedingungen. Dieser Ratgeber führt dich durch den 4K-Prüfpfad, die kostenlosen Rechner und ausdrücklich gekennzeichnete Modellrechnungen. Reale Haushalts-Fallstudien veröffentlichen wir erst, wenn die Belege vollständig dokumentiert und geprüft sind.
+Strom und Gas verursachen Kosten, die sich aus Verbrauch, Arbeitspreis, Grundpreis und Vertragsbedingungen zusammensetzen. Ob ein Wechsel Geld spart, lässt sich deshalb nicht pauschal versprechen: Entscheidend sind dein tatsächlicher Jahresverbrauch, dein Wohnort, das konkrete Angebot und mögliche Wechselkosten oder Bonusbedingungen. Dieser Ratgeber führt dich durch den 4K-Prüfpfad, die kostenlosen Rechner und ausdrücklich gekennzeichnete Modellrechnungen. Reale Haushalts-Fallstudien veröffentlichen wir erst, wenn die Belege vollständig dokumentiert und geprüft sind.
 
 ## Das Wichtigste auf einen Blick
 

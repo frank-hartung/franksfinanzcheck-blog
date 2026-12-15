@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-08-31
+lastmod: 2026-12-14
 title: "Mietwagen & Reisen: Der große Ratgeber zum Geld sparen"
 description: "Mietwagen günstig buchen, versteckte Schalter-Fallen vermeiden, Flugpreise drücken und die Reisekasse optimal aufbessern."
 date: 2026-08-08
@@ -9,6 +9,7 @@ categories: ["Ratgeber"]
 build:
   list: never
 keywords: ["Mietwagen buchen", "Mietwagen günstig", "Mietwagen Fallen", "Flüge sparen", "Urlaubskasse aufbessern"]
+keywords_fokus: ["Mietwagen"]
 cover:
   image: "images/covers/pillar-mietwagen.jpg"
   alt: "Mietwagen & Reisen: Der große Ratgeber zum Geld sparen"

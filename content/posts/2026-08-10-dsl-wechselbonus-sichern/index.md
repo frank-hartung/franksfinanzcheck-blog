@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-11-04
+lastmod: 2026-12-14
 title: "DSL-Wechselbonus sichern: So sparst du beim Internetvertrag"
 description: "DSL-Bonus angeboten? Vergleiche Grundpreis, Anschluss und Router über die Laufzeit und notiere, wann du die Prämie beantragen musst."
 date: 2026-08-10T10:20:09Z
@@ -20,35 +20,24 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: ffb84d17d61893c59fff3b439bf7a6b0620671df15fba9196082fd22992d92aa
     geprueft_am: 2026-11-13
-kurzantwort: "Ein DSL-Wechselbonus ist nur dann wirklich attraktiv, wenn du ihn zusammen mit Grundgebühr, Anschlusskosten und Laufzeit rechnest. Gute Angebote drücken den Effektivpreis über 24 Monate spürbar – oft um 10 € bis 20 € pro Monat. Wer nur auf den Bonus schaut, tappt schnell in die Rabattfalle."
+kurzantwort: "Ein DSL-Wechselbonus ist nur dann attraktiv, wenn du ihn mit Grundgebühr, Anschlusskosten, Hardware und Laufzeit zusammenrechnest. Vergleiche den Gesamtpreis über die gesamte Vertragsdauer und prüfe die Bedingungen für die Auszahlung. Der Bonus allein belegt keine Ersparnis."
 
 social_posted: true
 keywords: ["DSL-Wechselbonus sichern", "DSL-Wechselbonus", "Internetvertrag wechseln", "DSL-Vergleich", "Cashback DSL", "günstiges Internet", "DSL Wechselbonus sichern", "DSL A"]
-pin_title: "DSL-Wechselbonus mitnehmen: Cashback & Rabatte sichern"
-pin_description: "*Werbung | Beim DSL-Wechsel winken aktuell Wechselboni von bis zu 200 € – als Cashback, Gutschrift oder Hardware-Rabatt. Wir zeigen, wie du Bonus UND günstigen Tarif kombinierst, ohne in die Vertragsfalle zu tappen. Jetzt Angebote vergleichen und Bonus kassieren!"
+pin_title: "DSL-Wechselbonus: Gesamtkosten und Fristen prüfen"
+pin_description: "*Werbung | Beim DSL-Wechsel zählen nicht nur Bonus oder Startpreis. Vergleiche Grundgebühr, Anschluss, Hardware und Bedingungen über die gesamte Vertragslaufzeit. Prüfe vor dem Abschluss, wann und unter welchen Voraussetzungen eine Gutschrift ausgezahlt wird.*"
 pinwand: "Internet & DSL | WLAN-Tipps & Tarife"
 quellen:
-  - titel: "Breitbandmessung & Verbraucherschutz Telekommunikation"
-    url: "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+  - titel: "Anbieterwechsel und Umzug"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/start.html"
     herausgeber: "Bundesnetzagentur"
-    datum: "2026-10-13"
   - titel: "Probleme beim Anbieterwechsel: Rechte von Verbrauchern"
     url: "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/probleme-beim-anbieterwechsel-so-wehren-sie-sich-10658"
     herausgeber: "Verbraucherzentrale"
-    datum: "2025-09-18"
-  - titel: "Ratgeber: WLAN-Optimierung und Heimnetzwerk-Praxis"
-    url: "https://www.heise.de/thema/WLAN"
-    herausgeber: "heise online"
-    datum: "2026-08-05"
 faktencheck: 2026-11-19
 ---
 
-
-
-
-
-
-Ein DSL-Tarif mit Bonus kann im ersten Jahr günstiger sein und im zweiten deutlich mehr kosten. Lege die Rechnung deines bisherigen Anbieters neben das neue Angebot und markiere das Ende der Rabattphase.
+Ein Angebot kann durch einen Bonus oder einen zeitlich begrenzten Rabatt zunächst günstig wirken. Lege die Rechnung deines bisherigen Anbieters neben das neue Angebot und markiere, wann ein Rabatt endet und welcher Preis danach gilt.
 
 Ein Problem bleibt aber: Ein hoher Bonus auf dem Werbebanner sieht toll aus. Das macht den Tarif aber noch lange nicht zum Schnäppchen. Erst wenn du Bonus, Grundgebühr, Anschlusskosten und Laufzeit genau zusammenrechnest, siehst du die Wahrheit: Sparst du wirklich – oder zahlst du nur eine hübsch verpackte Startprämie selbst?
 
@@ -61,22 +50,22 @@ Ein Problem bleibt aber: Ein hoher Bonus auf dem Werbebanner sieht toll aus. Das
 ## Das Wichtigste in Kürze
 
 - Ein **DSL-Wechselbonus** ist lediglich ein Puzzleteil der Gesamtrechnung, nicht die alleinige Ersparnis.
-- Der entscheidende Vergleichswert ist immer der **Effektivpreis über 24 Monate** als Beispielwert.
-- Aktuelle Wechselangebote ermöglichen oft Einsparungen von **ca. 10 € bis 25 € pro Monat** im Vergleich zu veralteten Bestandskundentarifen.
-- Vermeide es in der Regel, selbst zu kündigen; überlasse den Wechselprozess dem neuen Anbieter, um Ausfälle zu minimieren.
-- Beachte versteckte Kosten wie Routermiete und Bereitstellungsgebühren in deiner Kalkulation.
-- Ein frühzeitiger Vergleich – etwa drei bis sechs Monate vor Vertragsende – schützt vor Zeitdruck.
+- Der entscheidende Vergleichswert ist der **Gesamtpreis über die tatsächliche Vertragsdauer**; 24 Monate sind nur ein mögliches Modell.
+- Pauschale monatliche Ersparnisse lassen sich ohne Vergleich der konkreten Angebote nicht seriös angeben.
+- Kläre, wer den Altvertrag kündigt, und lass dir den Starttermin des neuen Anschlusses bestätigen.
+- Beziehe Router, Anschluss, Versand und optionale Leistungen in die Rechnung ein.
+- Prüfe Vertragslaufzeit und Kündigungsfrist früh genug; einen für alle Verträge passenden Vorlauf gibt es nicht.
 
 ---
 
-💡 **Schnell-Tipp von FranksFinanzcheck:** Prüfe nicht nur die Höhe des Bonus, sondern konzentriere dich auf den Preis über die gesamte Laufzeit von zwei Jahren; das ist ein Beispielwert. Dort versteckt sich die wahre Kostenfalle oder eben die echte Ersparnis: [**Internet & DSL vergleichen**](/go/dsl/)  
+💡 **Schnell-Tipp von FranksFinanzcheck:** Vergleiche nicht nur die Bonus-Höhe. Rechne alle Kosten und Gutschriften über denselben Zeitraum: [**Internet & DSL vergleichen**](/go/dsl/)
 _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.)_
 
 ## Was ein DSL-Wechselbonus überhaupt ist?
 
 Ein DSL-Wechselbonus ist eine Prämie für Neukunden. Sie gilt, wenn du deinen alten Vertrag beendest und zu einem neuen Anbieter wechselst. Die Anbieter nutzen den Bonus als Lockmittel. Er soll dir den Wechsel leichter machen.
 
-Typische Erscheinungsformen im Jahr 2026 sind:
+Mögliche Formen sind:
 
 - Direktes Startguthaben auf dem Kundenkonto
 - Cashback-Auszahlungen über spezialisierte Vergleichsportale
@@ -88,7 +77,7 @@ Wichtig ist nur: Schau genau hin, **wie** dieser Vorteil verrechnet wird – und
 
 ## Der häufigste Denkfehler: Bonus mit Ersparnis verwechseln
 
-Ein Tarif mit **ca. 200 € bis 300 € Bonus** wirkt auf den ersten Blick unschlagbar; das ist ein Modellwert. Steigt der Preis aber ab dem 13. Monat stark an, oder kommt eine hohe Routermiete dazu, kann die Rechnung nach 24 Monaten am Ende höher sein. Ein Tarif mit kleinerem Bonus, aber fairer Grundgebühr, schneidet dann oft besser ab.
+Ein hoher Bonus kann attraktiv wirken. Steigen die Grundgebühr oder Hardwarekosten, kann das Angebot über die gesamte Vertragsdauer trotzdem teurer sein. Entscheidend ist die Rechnung mit den Konditionen, die im konkreten Angebot stehen.
 
 Es gilt weiterhin die goldene Regel:
 
@@ -96,7 +85,9 @@ Es gilt weiterhin die goldene Regel:
 
 ### Ein einfaches Vergleichsbeispiel
 
-| Posten | Tarif A (Hoher Bonus) | Tarif B (Fairer Grundpreis) |
+**Modellannahmen, keine aktuellen Marktangebote:** Alle folgenden Gebühren, Rabatte und Boni sind frei gewählte Rechenwerte. Prüfe für deine Entscheidung die Beträge und Bedingungen in den konkreten Angeboten.
+
+| Posten | Tarif A (Modell: hoher Bonus) | Tarif B (Modell: niedrigerer Bonus) |
 |---|---:|---:|
 | Grundgebühr Monat 1–12 | ca. 19,99 € | ca. 24,99 € |
 | Grundgebühr Monat 13–24 | ca. 54,99 € | ca. 39,99 € |
@@ -104,7 +95,7 @@ Es gilt weiterhin die goldene Regel:
 | Routermiete 24 Monate | ca. 190,00 € | ca. 0,00 € |
 | Bonus / Cashback | ca. -250,00 € | ca. -80,00 € |
 | **Gesamt 24 Monate** | **ca. 909,75 €** | **ca. 699,76 €** |
-| **Effektiv pro Monat** | **ca. 37,90 €** | **ca. 29,15 €** |
+| **Effektiv pro Monat** | **37,91 €** | **29,16 €** |
 
 Das Beispiel zeigt: Tarif B hat den kleineren Bonus. Trotzdem ist er über die ganze Laufzeit die günstigere Wahl. Lass dich also nicht von großen Zahlen blenden.
 
@@ -112,9 +103,9 @@ Das Beispiel zeigt: Tarif B hat den kleineren Bonus. Trotzdem ist er über die g
 
 Die Rechnung ist kein Hexenwerk. Mach sie vor jedem Abschluss: 
 
-**Alle Monatsgebühren (Laufzeit 24 Monate) + Anschlusskosten + Routerkosten + Versand – Bonus – Cashback = Gesamtkosten** (im Rechenbeispiel)
+**Summe aller Monatsgebühren und gewählten Zusatzoptionen + einmalige Anschluss-, Hardware- und Versandkosten – anrechenbare Gutschriften = Gesamtkosten.**
 
-Teile diese Gesamtkosten durch 24. So bekommst du den Wert für den Vergleich pro Monat.
+Teile die Gesamtkosten durch die Zahl der Monate im Vergleichszeitraum. Die Tabelle oben verwendet dafür ein frei gewähltes 24-Monats-Modell.
 
 ### Welche Punkte in die Rechnung müssen
 
@@ -137,47 +128,37 @@ Nutze für deine Rechnung am besten gleich unseren Rechner. Er bezieht alle Punk
 Die Art der Auszahlung ist von Anbieter zu Anbieter anders. Diese Details solltest du kennen.
 
 ### 1. Rechnungsgutschrift
-Das ist die einfachste Variante. Der Bonus wird direkt mit deinen ersten Rechnungen verrechnet, bis das Guthaben aufgebraucht ist. Das ist sicher und macht keine Arbeit.
+Eine Gutschrift kann direkt auf einer Rechnung erscheinen. Prüfe, wann sie verrechnet wird, ob dies in Teilbeträgen geschieht und welche Bedingungen dafür gelten.
 
 ### 2. Cashback über ein Vergleichsportal
-Dieser Bonus ist oft hoch. Dafür musst du selbst aktiv werden. Meist musst du nach dem Start deines Anschlusses die erste Rechnung im Portal hochladen. Wer die Frist verpasst, verliert bares Geld.
+Prüfe, ob du den Cashback selbst beantragen musst, welche Nachweise verlangt werden und welche Frist gilt. Die Bedingungen und der Ablauf unterscheiden sich je nach Angebot.
 
-### 3. Freimonate oder stark reduzierte Startpreise
- Du zahlst in den ersten Monaten (z. B. 6 bis 12 Monate) nur einen kleinen Betrag von **ca. 10 € bis 20 €**; das ist ein Rechenbeispiel. Danach steigt der Preis auf das normale Niveau.
+### 3. Freimonate oder reduzierte Startpreise
+Ein Einstiegspreis kann nur für einen festgelegten Zeitraum gelten. Notiere den regulären Preis und das Datum, ab dem er gilt, und rechne beide Phasen über die tatsächliche Vertragsdauer.
 
-### 4. Hardware-Zuschuss
-Manche Anbieter locken mit guten Routern oder Spielekonsolen. Prüfe genau: Brauchst du die Hardware wirklich? Oder wäre ein echter Preisnachlass mehr wert für dich?
+### 4. Hardware oder Sachleistung
+Prüfe, ob du das angebotene Gerät oder den Gutschein tatsächlich nutzen kannst und ob Versand, Rückgabe oder zusätzliche Vertragsbedingungen anfallen. Vergleiche den ausgewiesenen Wert nicht mit Geld, das du sonst nicht ausgegeben hättest.
 
 ## Wann sich ein Anbieterwechsel besonders lohnt
 
-Ein Wechsel lohnt sich im Oktober 2026 besonders oft, wenn:
+Ein Vergleich kann sinnvoll sein, wenn dein Vertrag endet, sich die Kosten ändern, dein Anschluss nicht mehr zu deinem Bedarf passt oder du einen Umzug planst. Prüfe zuerst die am Wohnort verfügbaren Leistungen und vergleiche Angebote mit deinem bestehenden Vertrag über denselben Zeitraum.
 
-- Dein aktueller Vertrag die Mindestlaufzeit überschritten hat,
-- du monatlich deutlich mehr als **ca. 40 € bis 50 €** für Standard-DSL (100–250 Mbit/s) zahlst; das ist ein Modellwert. Das ist ein Rechenbeispiel.
-- Du noch einen alten Vertrag ohne moderne Glasfaser-Optionen nutzt,
-- dein aktueller Anbieter keine Treue-Rabatte gewährt,
-- die Verbindungsqualität nicht mehr deinen Anforderungen entspricht.
+- Die vereinbarte Mindestlaufzeit oder Kündigungsfrist nähert sich ihrem Ende.
+- Du möchtest prüfen, ob Preis und Leistung noch zu deinem Haushalt passen.
+- Es gibt neue Anforderungen an Geschwindigkeit, Telefonie oder Hardware.
+- Die Verbindungsqualität genügt deinen Anforderungen nicht mehr.
 
-Ein Wechsel senkt oft nicht nur den Preis. Oft bringt er dir bei gleichen Kosten auch mehr Tempo. Wie du den Tarif findest, der zu deinem Zuhause passt, steht in unserem Ratgeber: [DSL-Tarif für dein Zuhause finden](../../posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/).
+Ein niedrigerer Preis oder höhere Bandbreite ist nicht garantiert. Wie du deinen Bedarf bestimmst, erklärt unser Ratgeber: [DSL-Tarif für dein Zuhause finden](../../posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/).
 
 ## Wann ein hoher Bonus trotzdem die falsche Wahl ist
 
-Ein großer Bonus darf nie über schlechte Leistung oder hohe Folgekosten hinwegtäuschen. Kritisch wird es dann, wenn der Tarif ab Jahr zwei so teuer wird, dass er die ganze Ersparnis wieder auffrisst. Auch versteckte Kosten sind ein Warnsignal: Manche Extras werden nach drei Probemonaten von selbst zum teuren Abo.
-
-Achte zudem auf die Routermiete: Schon **ca. 6 € bis 9 €** im Monat summieren sich über zwei Jahre zu einer stattlichen Summe; das ist eine Modellannahme. Das schmälert den "tollen Bonus" schnell wieder.
+Ein hoher Bonus sagt für sich genommen nichts über die Gesamtkosten aus. Vergleiche Grundgebühren, Anschluss, Hardware und alle Zusatzoptionen, die du tatsächlich buchen möchtest. Prüfe, ob eine Option nach einer Probephase kostenpflichtig wird und wie du sie abwählen kannst. Bei einem Mietrouter zählt der ausgewiesene Mietpreis über die Vertragsdauer; ein pauschaler Preisvorteil lässt sich nicht annehmen.
 
 ## Warum du nicht bis zur letzten Woche warten solltest
 
-Hektik ist beim [Tarifwechsel](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) ein schlechter Ratgeber. Wer erst kurz vor Ende der [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) sucht, übersieht oft das Kleingedruckte.
+Prüfe Laufzeit und Kündigungsfrist deines konkreten Vertrags rechtzeitig. Die [Bundesnetzagentur empfiehlt](https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/start.html), den Wechsel möglichst frühzeitig, am besten drei Monate vor Vertragsende, einzuleiten. Prüfe zusätzlich die technische Verfügbarkeit an deiner Adresse und die Bonusbedingungen.
 
-Ein Vorlauf von **ca. 3 bis 4 Monaten** ist ideal, um; das ist ein Beispielwert. Das ist ein Modellwert.
-
-- In Ruhe Tarife und Boni zu vergleichen,
-- die Hardware-Kompatibilität zu prüfen,
-- die Rufnummernmitnahme (Portierung) ohne Zeitdruck einzuleiten,
-- sicherzustellen, dass es keine Versorgungslücke beim Internetzugang gibt.
-
-Viele der besten Cashback-Aktionen laufen zudem nur kurze Zeit. Wer früh startet, kann gezielt zuschlagen.
+Kündige nicht vorschnell, wenn der neue Anbieter den Wechsel für dich übernehmen soll. Kläre schriftlich, wer die Kündigung veranlasst und zu welchem Termin der neue Anschluss starten soll. Prüfe bei Cashback außerdem, ob und wann du selbst Unterlagen einreichen musst.
 
 ![Gliederung des Beitrags: DSL-Wechselbonus sichern: So sparst du beim Internetvertrag](abbildung-ablauf.svg)
 
@@ -185,125 +166,90 @@ Viele der besten Cashback-Aktionen laufen zudem nur kurze Zeit. Wer früh starte
 
 ## Router mieten oder kaufen?
 
-Das ist oft ein Kostenpunkt, den viele unterschätzen. Er zählt klar mit in deinen Effektivpreis.
-
-### Rechenbeispiel Routermiete
-
-- Monatliche Gebühr: ca. 7,50 €
-- Gesamtkosten auf 24 Monate: **180,00 €**
-
-Nach zwei Jahren hast du viel Geld bezahlt. Das Gerät gehört dir trotzdem nicht. Ein Kaufgerät der Mittelklasse kostet oft ähnlich viel. Du kannst es aber viele Jahre lang nutzen – auch bei einem anderen Anbieter.
-
-### Miete ist okay, wenn …
-
-- Du immer die neueste High-End-Hardware nutzen möchtest,
-- technischer Support und Vor-Ort-Austausch bei Defekt Priorität haben,
-- du dich nicht selbst um Updates und Konfiguration kümmern willst.
-
-### Ein Kauf rechnet sich für dich, wenn …
-
-- Du eine langfristige Ersparnis anstrebst,
-- du bereits einen leistungsstarken Router besitzt,
-- du die volle Kontrolle über deine Heimnetzwerk-Hardware behalten möchtest.
+Vergleiche die gesamten Mietkosten für die Vertragsdauer mit dem einmaligen Kaufpreis. Prüfe außerdem, ob dein vorhandenes Gerät technisch kompatibel ist, welche Support- oder Austauschleistungen die Miete tatsächlich umfasst und ob das Gerät nach Vertragsende zurückgegeben werden muss. Ein allgemeiner Preisvorteil lässt sich daraus nicht ableiten.
 
 ## Die fünf häufigsten Fehler beim Bonus-Wechsel
 
-### Fehler 1: Die "Bonus-Gier"
-Wer nur auf die höchste Einmalzahlung schaut, tappt oft im zweiten Vertragsjahr in eine Kostenfalle.
+### Fehler 1: Nur auf den Bonus schauen
+Ein hoher Bonus kann durch höhere Grundgebühren, Anschlusskosten oder Hardwarekosten aufgezehrt werden. Vergleiche den Gesamtpreis.
 
-### Fehler 2: Versteckte Mietkosten ignorieren
-Die Gebühren für Router oder TV-Box gehören fest in deinen Effektivpreis.
+### Fehler 2: Zusatzkosten auslassen
+Router, Versand und optionale Pakete gehören nur dann in die Rechnung, wenn sie für dich anfallen – dann aber vollständig.
 
-### Fehler 3: Kündigungsfristen verschlafen
-Wer die Frist verpasst, rutscht oft in eine neue Laufzeit zu schlechteren Konditionen.
+### Fehler 3: Kündigungsfrist übersehen
+Prüfe Laufzeit und Kündigungsbedingungen im bestehenden Vertrag. Wer einen Termin verpasst, kann länger an den bisherigen Vertrag gebunden bleiben; eine neue feste Laufzeit folgt daraus nicht automatisch.
 
 ### Fehler 4: Cashback-Bedingungen nicht lesen
-Oft musst du den Bonus selbst und fristgerecht anfordern. Wer das vergisst, geht leer aus.
+Prüfe, ob du den Bonus beantragen musst, welche Nachweise verlangt werden und welche Frist gilt.
 
 ### Fehler 5: Zu viel Bandbreite buchen
-Ein Bonus für 1.000 Mbit nützt wenig, wenn für dein Homeoffice auch 100 Mbit zum halben Preis reichen im Rechenfall.
+Wähle eine Leistung, die zu deinem Bedarf und der technisch verfügbaren Bandbreite passt. Ein Bonus ersetzt diese Prüfung nicht.
 
 ## Wie der Wechsel in der Praxis abläuft
 
-Ein [Anbieterwechsel](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/) läuft 2026 dank klarer Regeln und digitaler Prozesse meist glatt.
+1. Prüfe Laufzeit, Kündigungsfrist und Bedingungen des bisherigen Anschlusses.
+2. Ermittle, welche Anschlüsse an deiner Adresse verfügbar sind.
+3. Vergleiche Gesamtkosten und Leistungsumfang für denselben Zeitraum.
+4. Lies die Bonusbedingungen und notiere, ob du selbst einen Antrag stellen musst.
+5. Kläre mit dem neuen Anbieter, wer den Altvertrag kündigt und ab wann die Belieferung beginnt.
+6. Bewahre Auftragsbestätigung, Kündigungsbestätigung und den vereinbarten Schalttermin auf.
 
-### Typischer Ablauf
-
-1. [Vertragslaufzeit](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/) und [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) des aktuellen Anschlusses prüfen.
-2. Unabhängigen Tarifvergleich durchführen und Effektivpreis berechnen.
-3. Neuen Wunschtarif inklusive Bonus auswählen.
-4. Den Wechselauftrag online beim neuen Anbieter einreichen (dieser kündigt in der Regel für dich).
-5. Bei Bedarf die Mitnahme der Festnetznummer beauftragen.
-6. Erhalt der neuen Hardware und Zugangsdaten abwarten.
-7. Am Tag der Schaltung den neuen Router anschließen.
-
-Meist übernimmt der neue Anbieter die ganze Organisation für dich. So musst du keine doppelte Zahlung oder längere Ausfallzeit fürchten.
+Ob ein Anbieter den Altvertrag für dich kündigt, hängt vom Auftrag und der Vertragslage ab. Verlasse dich nicht auf eine pauschale Zusage, dass Kostenüberschneidungen oder Unterbrechungen ausgeschlossen seien.
 
 ## Bonus plus Tarifstruktur: So erkennst du ein wirklich gutes Angebot
 
-Ein Top-Angebot im Oktober 2026 erkennst du an diesen Merkmalen:
+Achte darauf, dass Grundgebühr, Anschlusskosten, Hardware, Rabattphasen und Auszahlungsvoraussetzungen klar ausgewiesen sind. Eine Preisbindung kann nur bestimmte Preisbestandteile und einen bestimmten Zeitraum umfassen. Lies deshalb die Bedingungen, statt aus dem Wort „Preisgarantie“ auf einen unveränderlichen Gesamtpreis zu schließen.
 
-- Ein moderater Grundpreis, der auch nach der Rabattphase fair bleibt,
-- niedrige oder gar keine Bereitstellungskosten,
-- transparente Bedingungen für die Bonus-Auszahlung,
-- eine Bandbreite, die tatsächlich an deinem Standort ankommt,
-- flexible Optionen für die Hardware (Miete oder eigenes Gerät).
+Vergleiche außerdem die am Wohnort tatsächlich verfügbare Bandbreite mit dem Angebot. Ein beworbener Maximalwert ist keine Zusage für die konkrete Leitung.
 
-Besonders gut sind Tarife mit einer Preisgarantie über die vollen 24 Monate im Rechenbeispiel. Dann [schützt dich](../../posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/) das vor plötzlichen Preissprüngen.
+## Ein Modellbeispiel – keine allgemeine Ersparnis
 
-## Ein realistisches Sparbeispiel für einen normalen Haushalt
+Die Tabelle oben ist ein frei gesetztes Rechenbeispiel: Ihre Eingaben sind keine aktuellen Marktangebote. Sie zeigt nur, wie Anschluss, Router und Bonus den Effektivpreis verändern können. Für deine Entscheidung setzt du die Preise aus deinem Angebot und die Bedingungen deines bisherigen Vertrags ein.
 
-Nehmen wir an, du zahlst für deinen alten DSL-Vertrag **ca. 49 € pro Monat**. Ein aktueller Vergleichstarif bietet dir einen **Effektivpreis von ca. 31 € pro Monat**.
-
-Das ist eine Ersparnis von **18 € im Monat** als Modellannahme. Auf zwei Jahre gerechnet sparst du so **432 €**. Mit Cashback kann die Ersparnis sogar über 500 € liegen.
-
-Diese Summe entlastet dein Budget spürbar – und du brauchst dafür nur wenige Klicks.
+Ein allgemeingültiger Betrag, den Haushalte durch einen Wechsel sparen, lässt sich daraus nicht ableiten. Auch die Ersparnis gegenüber deinem bisherigen Tarif hängt davon ab, welche Kosten dort über denselben Zeitraum angefallen wären.
 
 ## Letzter Check vor deiner Unterschrift
 
-Geh vor dem letzten Klick diese Liste durch:
+Geh vor dem letzten Klick diese Punkte durch:
 
-- Ist die gewählte Geschwindigkeit für Streaming und Homeoffice ausreichend?
-- Wurden alle Einmalkosten (Versand, Aktivierung) im Effektivpreis berücksichtigt?
-- Ist die Hardware-Frage (Kauf vs. Miete) wirtschaftlich gelöst?
-- Sind die Bedingungen für den Erhalt des Cashbacks klar verständlich?
-- Wurden ungewollte Zusatzoptionen (Sicherheitspakete etc.) abgewählt?
+- Ist die gewählte Geschwindigkeit für deinen Bedarf ausreichend und an deiner Adresse verfügbar?
+- Sind alle einmaligen und monatlichen Kosten im Gesamtpreis enthalten?
+- Passt die Routerlösung zu deinem Anschluss und sind Miet- oder Rückgabebedingungen klar?
+- Sind die Voraussetzungen und Fristen für den Bonus verständlich?
+- Wurden nicht benötigte Zusatzoptionen abgewählt?
 
-Diese kurze Prüfung sorgt dafür, dass der Wechselbonus auch wirklich in deinem Geldbeutel ankommt.
+> 💶 **Spar-Tipp zwischendurch:** Ein Bonus ist ein Extra, kein Preisvergleich. Prüfe die aktuellen Konditionen für deinen Standort und berechne den Gesamtpreis über die Vertragsdauer: [**DSL-Tarif prüfen & sparen**](/go/dsl/)
 
-> 💶 **Spar-Tipp zwischendurch:** Ein hoher Wechselbonus ist ein nettes Extra, aber ein dauerhaft niedriger Preis ist die Basis für echtes Sparen. Vergleiche jetzt die aktuellen Konditionen für Oktober 2026 und sichere dir das beste Gesamtpaket: [**DSL-Tarif prüfen & sparen**](/go/dsl/)
+**Faustregel:** Vergleiche Grundgebühr, Einmalkosten, Router, Rabatte und Bonus über denselben Zeitraum – nicht nur den beworbenen Einstiegspreis.
 
-**Faustregel:** Prüfe vor einem Wechsel zuerst den Effektivpreis über 24 Monate inklusive Router, Bereitstellung und laufender Rabatte – nicht nur den Bonus des ersten Jahres.
+## Fazit: Bonus mitnehmen – nach dem Gesamtpreis entscheiden
 
-## Fazit: Bonus mitnehmen ja – aber nur mit Taschenrechner im Kopf
+Ein Wechselbonus kann ein Angebot attraktiver machen, sagt allein aber nichts darüber aus, ob du gegenüber deinem bestehenden Vertrag sparst. Entscheidend sind die vollständigen Kosten, die Bedingungen für die Auszahlung und die Leistung an deiner Adresse.
 
-Ein **DSL-Wechselbonus** ist im Oktober 2026 immer noch eines der besten Mittel, um die Fixkosten im Haushalt zu senken. Er sollte aber nie allein über deine Wahl entscheiden.
+Vergleiche konkrete Angebote über denselben Zeitraum. Halte deine tatsächlichen Vertragswerte getrennt von Modellannahmen und prüfe vor dem Abschluss, wer kündigt und wann der neue Anschluss startet.
 
-Für deinen Geldbeutel zählt die Summe, die am Ende nach 24 Monaten übrig bleibt im Modellfall. Rechnest du Grundgebühren, Hardwarekosten und Boni sauber gegeneinander, erkennst du Marketing-Tricks sofort. So findest du einen Tarif, der wirklich zu dir passt.
-
-**Für deinen nächsten Check:** Lege neben den Tarif mit Bonus eine zweite Rechnung ohne Gutschrift. Würdest du ihn auch dann wählen, wenn du die Antragsfrist verpasst?
-
-**Weiterlesen:** [Ratgeber Internet & DSL](../../pillar/internet-dsl/) · [DSL-Vergleich: So findest du günstigeres Internet](../../posts/2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet/) · [WLAN verbessern](../../posts/2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke/)
+**Für deinen nächsten Check:** Lege neben das Angebot mit Bonus eine Rechnung ohne Bonus. So siehst du, wie stark die Prämie das Ergebnis verändert.
 
 ## Häufige Fragen
 
-### Was ist ein DSL-Wechselbonus genau?
-Das ist ein Geldvorteil für Neukunden. Er kommt als Gutschrift, Cashback oder Hardware-Rabatt. So macht er den Wechsel attraktiver.
+### Was ist ein DSL-Wechselbonus?
+Das ist eine vertraglich oder über ein Vergleichsportal angebotene Prämie. Ob sie als Gutschrift, Cashback oder Sachleistung gewährt wird, steht in den jeweiligen Bedingungen.
 
-### Wie hoch kann die Ersparnis realistisch sein?
-Je nach Tarif sparen Haushalte durch den Wechsel oft **ca. 300 € bis 500 €** über die ganze Laufzeit von zwei Jahren; das ist ein Beispielwert.
+### Wie hoch ist eine realistische Ersparnis?
+Einen allgemeinen Betrag gibt es nicht. Vergleiche die vollständigen Kosten deines bestehenden Vertrags mit dem konkreten Angebot über denselben Zeitraum. Die Modellrechnung im Artikel ist kein Marktvergleich.
 
 ### Ist Cashback besser als eine direkte Gutschrift?
-Das hängt von dir ab. Gutschriften auf der Rechnung sind bequem, denn sie laufen von selbst. Cashback ist oft höher, du musst aber selbst Unterlagen einreichen.
+Das hängt von den Bedingungen ab. Prüfe, ob du selbst einen Antrag stellen musst, welche Nachweise nötig sind und bis wann sie eingereicht werden müssen.
 
 ### Sollte ich meinen Router mieten oder kaufen?
-Rechne die Mietkosten über 24 Monate hoch (oft **ca. 150 € bis 200 €**); das ist ein Modellwert. Oft ist der Kauf nach zwei Jahren günstiger. Dann gehört dir das Gerät auch.
+Vergleiche die tatsächlichen Mietkosten über die Vertragsdauer mit Kaufpreis, Kompatibilität, Support und Rückgabepflichten. Ein pauschaler Vorteil gilt nicht für alle Anschlüsse.
 
-### Wie früh sollte ich mit dem Wechsel anfangen?
-Am besten startest du **ca. 3 bis 6 Monate** vor Ende deiner Laufzeit mit dem Vergleich; das ist ein Rechenbeispiel. So bleibt genug Zeit für die besten Bonus-Aktionen.
+### Wann sollte ich mit dem Wechsel beginnen?
+Prüfe deinen Vertrag so früh, dass du Kündigungsfrist, Verfügbarkeit und Bonusbedingungen berücksichtigen kannst. Ein einheitlicher Vorlauf passt nicht zu allen Verträgen.
 
 ### Reicht der Bonus allein als Entscheidungskriterium?
-Nein. Er ist wichtig, aber nur ein Teil vom Ganzen. Der **24-Monats-Effektivpreis** zeigt die echte Ersparnis.
+Nein. Vergleiche Grundgebühren, Einmalkosten, Hardware, optionale Leistungen und Bonusbedingungen.
+
 
 ---
 

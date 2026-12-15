@@ -2,6 +2,7 @@
 title: "Smart Home: Spart die Automatisierung wirklich Strom?"
 description: "Spart eine smarte Steckdose wirklich Strom? Vergleiche die vermiedene Laufzeit mit Eigenverbrauch und Kaufpreis, bevor du weitere Geräte ausstattest."
 date: 2026-10-14T14:57:12Z
+lastmod: 2026-12-14
 draft: false
 reserve_published: 2026-10-14
 reserve_reaktiviert: "2026-10-07 – Rückholung (#614): redaktionell neu aufgebaut; Fakten- und Quellenprüfung am 07.10.2026"
@@ -135,7 +136,7 @@ Kaufe erst nach dem Test weitere Bausteine.
 
 Lies, wie lange der Hersteller Software und Ersatzteile bereitstellt. Prüfe, ob das Gerät noch mit deiner App und deinem Router arbeitet.  
 
-Ein günstiger Kauf hilft wenig, wenn du bald weitere Teile ersetzen musst. Plane auch, wie du die Technik bedienst, falls dein [Internet](../../posts/2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed/) ausfällt.  
+Ein günstiger Kauf hilft wenig, wenn du bald weitere Teile ersetzen musst. Plane auch, wie du die Technik bedienst, falls dein Internet ausfällt.
 
 Eine einfache Handbedienung kann im Alltag wichtig sein.  
 

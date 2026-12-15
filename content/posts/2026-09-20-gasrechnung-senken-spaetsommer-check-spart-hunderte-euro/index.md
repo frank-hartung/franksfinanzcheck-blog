@@ -2,7 +2,7 @@
 title: "Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung"
 description: "Gasrechnung senken: Nutze eine Stunde für zwei getrennte Fragen: Passt der Gaspreis zu deinem Verbrauch, und welche Einstellungen an der Heizung…"
 date: 2026-09-25T12:15:40Z
-lastmod: 2026-11-04
+lastmod: 2026-12-14
 draft: false
 reserve_published: 2026-09-25
 tags: ["Gasrechnung prüfen", "Heizkosten senken"]
@@ -103,7 +103,7 @@ Notiere außerdem:
 
 - Ende der Mindestlaufzeit,
 - [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/),
-- Ende der [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/),
+- Ende der Preisgarantie,
 - Kosten ohne Bonus,
 - Zahlungsweise.
 

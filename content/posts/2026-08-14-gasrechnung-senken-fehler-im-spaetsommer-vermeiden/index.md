@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-11-04
+lastmod: 2026-12-14
 title: "Gasrechnung senken: Welche Fehler lassen sich vor"
 description: "Gasrechnung senken: Ist dein Gasabschlag gestiegen? Vergleiche die Zählerstände auf der Rechnung mit deinen Notizen, bevor du Verbrauch, Tarif oder…"
 date: 2026-08-14T08:35:12Z
@@ -73,7 +73,7 @@ Nimm dir heute zehn ruhige Minuten. Hol die letzte Rechnung und notiere drei Wer
 
 Mache dann ein Foto vom Gaszähler. Dieser Wert ist dein Startpunkt für jede spätere Rechnung. An der Technik musst du dafür nichts ändern.
 
-Sieh dir danach deinen Vertrag an. Wann endet die [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/)? Wie lang ist die [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/)?
+Sieh dir danach deinen Vertrag an. Wann endet die Preisgarantie? Wie lang ist die [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/)?
 
 Vergleiche deinen Preis ohne Bonus mit dem Markt. Ein kleiner Abschlag spart kein Geld, er schiebt die Zahlung nur auf. Am Ende zählt die Summe für das ganze Jahr.
 

@@ -2,13 +2,14 @@
 title: "Grundversorgung Strom und Gas: Was sie leistet und kostet"
 description: "Grundversorgung oder Sondervertrag? Kläre zuerst, welcher Tarif für deinen Anschluss gilt, und vergleiche dann Grundpreis, Arbeitspreis und Fristen."
 date: 2026-09-21T06:10:00Z
-lastmod: 2026-12-05
+lastmod: 2026-12-14
 draft: false
 tags: ["Stromkosten senken", "Gastarif wechseln"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
 keywords: ["Grundversorgung Strom", "Grundversorgung Gas", "Ersatzversorgung Umzug", "Energievertrag ohne Tarif", "Grundversorgung Strom und Gas", "Grundversorgung", "Gaspreisgarantie", "Gastarif wechseln"]
+keywords_fokus: ["Grundversorgung"]
 pin_title: "Grundversorgung Strom und Gas: Was sie leistet und kostet"
 pin_description: "*Werbung | Grundversorgung oder Sondervertrag? Kläre zuerst, welcher Tarif für deinen Anschluss gilt, und vergleiche dann Grundpreis, Arbeitspreis und Fristen. Lies den Tarifnamen von der Rechnung ab. Nicht jeder Vertrag beim örtlichen Versorger ist ein Grundversorgungsvertrag; der Anbietername allein reicht zur Zuordnung nicht."
 ai_generated: true
@@ -17,7 +18,7 @@ engine_level: "draft"
 redaktionelle_pruefung:
   risikoklasse: "erhoeht"
   status: "ausstehend"
-  aenderungsgrund: "Erstentwurf zur Nachlieferung des Publikationstags 21.09.2026 – Begriffe und Wege über die Bundesnetzagentur belegt"
+  aenderungsgrund: "Sprachliche Überarbeitung, Fokus-Keyword und H2 auf die Suchintention ausgerichtet; fachliche Freigabe bleibt ausstehend."
 
 inspiration: "Grundversorgung: Auffangnetz für Strom und Gas – und meist der teuerste Tarif"
 cover:
@@ -60,32 +61,32 @@ faktencheck: 2026-11-23
 kurzantwort: "Wer beim Einzug ohne eigenen Liefervertrag Strom oder Gas verbraucht, kommt in der Regel in die Grundversorgung. Verzögert sich dagegen ein bereits eingeleiteter Anbieterwechsel um wenige Tage, greift typischerweise die Ersatzversorgung. Beide übernimmt der örtliche Grundversorger, aber Preise und Bedingungen können sich unterscheiden."
 ---
 
-Grundversorgung Strom im Check: Du ziehst ein und nutzt Strom oder Gas, obwohl du noch keinen Liefervertrag abgeschlossen hast. Das ist etwas anderes als ein bereits vereinbarter [Anbieterwechsel](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/), der sich verzögert. In beiden Fällen kann dich dasselbe Unternehmen beliefern, aber nicht unbedingt zu denselben Preisen und Bedingungen.
+Die Grundversorgung greift oft, wenn du beim Einzug Strom oder Gas nutzt, aber noch keinen eigenen Liefervertrag hast. Das ist etwas anderes als ein bereits vereinbarter [Anbieterwechsel](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/), der sich verzögert. In beiden Fällen kann dich dasselbe Unternehmen beliefern. Preise und Bedingungen müssen aber nicht gleich sein.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
-Der [örtliche Grundversorger](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/Grundversorgung/start.html) ist das Unternehmen, das im Netzgebiet die meisten Haushaltskunden mit der jeweiligen Energieart beliefert. Auch er kann Sonderverträge anbieten. Der Name auf der Rechnung verrät dir daher noch nicht, zu welchen Bedingungen du versorgt wirst.
+Der [örtliche Grundversorger](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/Grundversorgung/start.html) beliefert in deinem Netzgebiet die meisten Haushaltskunden mit der jeweiligen Energieart. Er kann auch andere Tarife anbieten. Der Name auf deiner Rechnung zeigt daher nicht, welcher Vertrag für dich gilt.
 
-## Wann du in die Grundversorgung kommst?
+## Wann kommst du in die Grundversorgung?
 
 - **Einzug ohne eigenen Liefervertrag:** Sobald du Strom oder Gas verbrauchst, kommt in der Regel ein Grundversorgungsvertrag zustande.
 - **Vertragsende ohne Anschlussvertrag:** Läuft dein Sondervertrag aus oder wird er wirksam gekündigt und du verbrauchst weiter Energie, greift in der Regel die Grundversorgung. Das gilt auch nach einer Sonderkündigung wegen einer Preiserhöhung.
 
-Ein **Sondervertrag** ist dagegen ein bewusst gewählter Liefervertrag außerhalb der Grundversorgung. Seine Konditionen gelten ab dem vereinbarten Lieferbeginn – auch wenn der Anbieter zugleich der örtliche Grundversorger ist.
+Ein **Sondervertrag** ist ein Tarif, den du bewusst wählst. Er gilt ab dem vereinbarten Lieferbeginn. Das gilt auch dann, wenn derselbe Anbieter dein örtlicher Grundversorger ist.
 
 ### Wann stattdessen die Ersatzversorgung greift
 
-**Ersatzversorgung** kommt zum Beispiel infrage, wenn sich ein bereits eingeleiteter [Anbieterwechsel](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/) um wenige Tage verzögert. Sie kann auch greifen, wenn dein bisheriger Lieferant nach einer Kündigung seines Netznutzungs- oder Bilanzkreisvertrags nicht mehr liefern kann, etwa infolge einer Insolvenz.
+**Ersatzversorgung** kommt zum Beispiel infrage, wenn sich ein bereits eingeleiteter [Anbieterwechsel](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/) um wenige Tage verzögert. Sie kann auch greifen, wenn dein bisheriger Lieferant nicht mehr liefern kann. Das kann nach einer Kündigung seines Netznutzungs- oder Bilanzkreisvertrags passieren. Auch eine Insolvenz kann der Grund sein.
 
-Der Grundversorger kann dafür andere Preise verlangen als in der Grundversorgung. Die Ersatzversorgung endet, sobald die Belieferung auf Grundlage eines neuen Vertrags beginnt, spätestens aber nach drei Monaten ([§ 38 EnWG](https://www.gesetze-im-internet.de/enwg_2005/__38.html)). Die Bundesnetzagentur stellt die [typischen Fälle für Grund- und Ersatzversorgung](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/start.html#doc885782bodyText1) gegenüber. Wenn du dir nicht sicher bist, lass dir vom Grundversorger bestätigen, **welche Versorgungsart ab welchem Datum** für deinen Anschluss gilt.
+In der Ersatzversorgung können andere Preise gelten. Sie endet, sobald ein neuer Liefervertrag beginnt. Spätestens nach drei Monaten endet sie auch ohne neuen Vertrag ([§ 38 EnWG](https://www.gesetze-im-internet.de/enwg_2005/__38.html)). Die Bundesnetzagentur zeigt die [typischen Fälle für Grund- und Ersatzversorgung](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/start.html#doc885782bodyText1). Wenn du unsicher bist, frag deinen Grundversorger. Lass dir sagen, **welche Versorgungsart ab welchem Datum** für deinen Anschluss gilt.
 
-## Was die Grundversorgung im Vergleich kostet?
+## Was kostet die Grundversorgung im Vergleich?
 
-Ob die Grundversorgung für dich teurer ist, zeigt ein Vergleich mit deinem tatsächlichen Jahresverbrauch. Multipliziere ihn mit dem jeweiligen Arbeitspreis und addiere den Jahresgrundpreis. Prüfe bei Sondertarifen auch Laufzeit und Preisgarantie. Die [Verbraucherzentrale zur Tarifsuche](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/so-finden-sie-den-passenden-strom-oder-gastarif-6436) empfiehlt, den Neukundenbonus zunächst nicht einzurechnen.
+Ob die Grundversorgung für dich teurer ist, zeigt ein Vergleich mit deinem Jahresverbrauch. Multipliziere ihn mit dem Arbeitspreis. Addiere danach den Jahresgrundpreis. Prüfe bei Sondertarifen auch Laufzeit und Preisgarantie. Die [Verbraucherzentrale zur Tarifsuche](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/so-finden-sie-den-passenden-strom-oder-gastarif-6436) empfiehlt, den Neukundenbonus zuerst nicht einzurechnen.
 
 ### So wechselst du aus der Grundversorgung
 
-Deinen Grundversorgungsvertrag kannst du mit einer Frist von **zwei Wochen** in Textform kündigen, etwa per E-Mail; das ist ein Modellwert. Such dir am besten zuerst einen neuen Tarif und lass dir den Lieferbeginn in Textform bestätigen. Der neue Anbieter übernimmt bei einem regulären [Lieferantenwechsel](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html) die Kündigung in der Regel für dich, wenn du ihm eine Vollmacht erteilst. Vertragsende und Lieferbeginn sollten lückenlos aufeinanderfolgen.
+Du kannst deinen Grundversorgungsvertrag mit einer Frist von **zwei Wochen** in Textform kündigen, zum Beispiel per E-Mail. Such dir zuerst einen neuen Tarif. Lass dir den Lieferbeginn in Textform bestätigen. Bei einem regulären [Lieferantenwechsel](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html) kann der neue Anbieter die Kündigung in der Regel für dich übernehmen. Dafür musst du ihm eine Vollmacht erteilen. Vertragsende und Lieferbeginn sollten lückenlos aufeinanderfolgen.
 
 ## Modellrechnung: Ein Jahr im Auffangtarif
 
@@ -97,7 +98,7 @@ Rechenweg Grundversorgung: 3.000 × 0,42 € = 1.260 € im Jahr. Rech
 Gegenprobe: Eine Einzelperson verbraucht 1.500 kWh. Rechenweg: 1.500 × 0,42 € = 630 €; 1.500 × 0,32 € = 480 €.
 **Modellrechnung**: Der Unterschied beträgt 150 €.  
 
-Der Hebel wächst mit dem Verbrauch, und der Grundpreis kann den Vergleich verschieben. Rechne deshalb immer Arbeitspreis und Grundpreis zusammen.  
+Je mehr du verbrauchst, desto stärker wirkt der Unterschied. Der Grundpreis kann das Ergebnis aber ändern. Vergleiche deshalb beide Preisanteile.
 
 | Jahresverbrauch | Grundversorgung im Modell | Sondertarif im Modell | Unterschied im Jahr |
 |---|---|---|---|
@@ -107,22 +108,22 @@ Der Hebel wächst mit dem Verbrauch, und der Grundpreis kann den Vergleich versc
 ### Der Ausweg in drei Schritten
 
 1. **Verbrauch notieren.** [Zählerstand ablesen](../../posts/2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden/) und den Jahresverbrauch aus der letzten Abrechnung übernehmen.
-2. **Sondertarife vergleichen.** Achte auf Laufzeit, [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/), [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) und Bonusbedingungen. Ein Neukundenbonus verzerrt den ersten Jahresvergleich.
+2. **Sondertarife vergleichen.** Achte auf Laufzeit, [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/), Preisgarantie und Bonusbedingungen. Ein Neukundenbonus verzerrt den ersten Jahresvergleich.
 3. **Wechsel beauftragen.** Kläre, ob der neue Anbieter mit deiner Vollmacht kündigt. Prüfe anschließend die Bestätigung mit dem Lieferbeginn. Fehlt sie, frage nach.
 
 ## Der Abschlag im Auffangtarif
 
-Die Grundversorgung wird häufig mit einem Abschlag beliefert, der auf Vergleichswerten beruht. Wer neu in eine Wohnung zieht, hat keinen eigenen Verbrauchswert. Der Versorger setzt dann einen Wert an, der auf ähnlichen Haushalten basiert.  
+In der Grundversorgung zahlst du meist monatliche Abschläge. Beim Einzug fehlen dem Versorger deine Verbrauchswerte. Er schätzt den Betrag anhand ähnlicher Haushalte.
 
-Dieser Abschlag ist eine Prognose, keine Messung. Er kann zu hoch oder zu niedrig sein. Nach der ersten Jahresabrechnung wird er vom tatsächlichen Verbrauch korrigiert. Bis dahin zahlst du entweder zu viel oder bildest still eine Nachzahlung.  
+Der Abschlag ist geschätzt, nicht gemessen. Er kann zu hoch oder zu niedrig sein. Nach der Jahresabrechnung passt der Versorger den Betrag an deinen Verbrauch an. Bis dahin zahlst du vielleicht zu viel. Oder es bleibt eine Nachzahlung offen.
 
-Prüfe nach dem ersten Zählerstand, ob dein Verbrauch plausibel ist. Vergleiche die Abrechnung mit dem Verbrauch aus deiner alten Wohnung. Wenn die Werte stark abweichen, fordere eine Anpassung des Abschlags an. Die Bundesnetzagentur erläutert den Zusammenhang von Abschlag, Verbrauch und Abrechnung im [Verbraucherportal zu Preisen und Abschlägen](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/Preise-table.html).  
+Prüfe nach dem ersten Zählerstand, ob dein Verbrauch plausibel ist. Vergleiche ihn mit der Abrechnung aus deiner alten Wohnung. Weichen die Werte stark ab, bitte um eine Anpassung des Abschlags. Die Bundesnetzagentur erklärt den Zusammenhang von Abschlag, Verbrauch und Rechnung im [Verbraucherportal zu Preisen und Abschlägen](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/Preise-table.html).
 
-Ein niedriger Abschlag fühlt sich im Monat gut an, führt im Folgejahr aber zu einer Nachforderung. Ein zu hoher Abschlag ist ein zinsloses Darlehen an den Versorger. Beide Varianten sind unangenehm, aber unterschiedlich schwer zu verkraften.  
+Ein niedriger Abschlag wirkt im Monat günstig. Später kann eine Nachzahlung folgen. Ein hoher Abschlag ist dagegen ein zinsloses Darlehen an den Versorger. Beides ist unangenehm, aber auf unterschiedliche Weise.
 
 ## Was beim Umzug besonders schiefgeht
 
-Zwei Situationen tauchen in Beschwerden immer wieder auf.  
+Bei einem Umzug gibt es oft zwei Probleme.
 
 **Der Vormieter meldet sich nicht ab.** Dann läuft ein Vertrag, den du nicht kennst. Kläre bei Einzug, welcher Versorger das Objekt beliefert und ob ein Vertrag für die Wohnung existiert. Die Zählernummer hilft bei der Zuordnung.  
 
@@ -152,11 +153,11 @@ Stelle zudem ein, ob der Zähler erst abgelesen wird oder ob du den Wechsel sofo
 
 ## Der Blick auf die eigene Rechnung
 
-Die Rechnung ist die einzige Quelle, die deinen Fall vollständig beschreibt. Sie enthält Abrechnungszeitraum, Zählerstand bei Beginn und Ende, Verbrauch und Preise. Vergleiche die beiden Zählerstände mit deinen eigenen Notizen.  
+Nur die Rechnung zeigt deinen genauen Fall. Dort stehen Zeitraum, beide Zählerstände, Verbrauch und Preise. Vergleiche die Stände mit deinen Notizen.
 
-Steht ein Wert, den du nie gemeldet hast, ist das kein Grund zur Aufregung, aber ein Grund zur Nachfrage. Häufig handelt es sich um einen geschätzten Wert, der in der Abrechnung gekennzeichnet ist.  
+Findest du einen Wert, den du nie gemeldet hast, frag nach. Oft ist er geschätzt und auf der Rechnung markiert.
 
-Prüfe, welcher Tarif abgerechnet wurde. Beim Wechsel zwischen Grundversorgung und Sondertarif kann sich der Abrechnungszeitraum in zwei Abschnitte teilen. Beide Abschnitte gehören in dieselbe Rechnung und müssen mit den passenden Preisen ausgewiesen sein.  
+Prüfe auch den Tarif. Ein Wechsel zwischen Grundversorgung und Sondertarif kann die Rechnung in zwei Zeiträume teilen. Jeder Abschnitt muss die passenden Preise ausweisen.
 
 ## Wie du Preisanpassungen erkennst
 
@@ -164,7 +165,7 @@ Ein laufender Vertrag kann sich im Preis ändern. Solche Anpassungen kommen per 
 
 Achte auf Absender und Betreffzeile. Wenn ein Schreiben die Abschlagshöhe, den Arbeitspreis oder den Grundpreis nennt, ist es relevant. Notiere Datum und neuen Wert in deiner Liste.  
 
-Prüfe zusätzlich deinen Kontostand gegen die Abschläge. Eine Änderung fällt dort oft früher auf als im Briefkasten. Bei einer Erhöhung lohnt sich ein erneuter Tarifvergleich. Bei einer Senkung prüfe, wie du den Abschlag anpassen kannst.  
+Vergleiche auch deinen Kontostand mit den Abschlägen. Eine Änderung fällt dort oft früher auf als im Briefkasten. Bei einer Erhöhung lohnt sich ein neuer Tarifvergleich. Bei einer Senkung prüfe, wie du den Abschlag anpassen kannst.
 
 Wer jährlich die Abrechnung prüft und die Werte notiert, erkennt [Änderungen](../../posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/) ohne Mühe. Wer nie notiert, beginnt jede Prüfung bei null.  
 

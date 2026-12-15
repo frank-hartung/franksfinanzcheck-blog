@@ -1,7 +1,7 @@
 ---
-lastmod: 2026-10-14
+lastmod: 2026-12-14
 title: "Konto & Karten: Ratgeber für gebührenfreie Finanzen"
-description: "Banking ohne Gebühren: Kostenlose Girokonten, Kreditkarten ohne Jahresgebühr, Tagesgeld mit Top-Zinsen und Ratenkredite zum Bestzins."
+description: "Konto und Karten im Überblick: Vergleiche Girokonto-Gebühren, Kreditkarten ohne Jahresgebühr, Tagesgeldzinsen und Ratenkredite."
 date: 2026-08-08
 draft: false
 author: "Frank Hartung"
@@ -9,6 +9,7 @@ categories: ["Ratgeber"]
 build:
   list: never
 keywords: ["Kostenloses Girokonto", "Kreditkarte ohne Jahresgebühr", "Tagesgeld", "Ratenkredit", "Banking Gebühren sparen"]
+keywords_fokus: ["Konto"]
 cover:
   image: "images/covers/pillar-konto-karten.jpg"
   alt: "Konto & Karten: Der große Ratgeber für gebührenfreie Finanzen"
@@ -32,7 +33,7 @@ quellen:
     datum: "2026-09-28"
 ---
 
-Viele Filialbanken und Sparkassen erheben Monat für Monat Kontoführungsgebühren, berechnen Buchungszeilen oder verlangen teure Jahresgebühren für Kreditkarten. Im Laufe eines Jahres fließen so schnell 60&nbsp;€ bis 180&nbsp;€ für Standardleistungen vom Konto ab, die moderne Direkt- und Neobanken komplett kostenlos zur Verfügung stellen. Die gute Nachricht: Wer einmal umstellt, spart dauerhaft – das gesamte Banking auf null Euro Gebühren, die passende Kreditkarte für Reisen und die besten Zinsen für den Notgroschen.
+Viele Filialbanken und Sparkassen verlangen für das Konto eine monatliche Gebühr. Manche berechnen außerdem Buchungszeilen oder eine Jahresgebühr für Kreditkarten. Im Laufe eines Jahres fließen so schnell 60&nbsp;€ bis 180&nbsp;€ für Standardleistungen vom Konto ab, die moderne Direkt- und Neobanken komplett kostenlos zur Verfügung stellen. Die gute Nachricht: Wer einmal umstellt, spart dauerhaft – das gesamte Banking auf null Euro Gebühren, die passende Kreditkarte für Reisen und die besten Zinsen für den Notgroschen.
 
 ## Das Wichtigste auf einen Blick
 

@@ -1,8 +1,8 @@
 ---
 title: "Finanzieller Puffer: Der Rechenweg in fünf Minuten"
-description: "Finanzieller Puffer: Rechne deinen Puffer in Monaten statt in runden Zielbeträgen. Addiere unvermeidbare Ausgaben und ziehe Rücklagen für schon…"
+description: "Finanzieller Puffer: Rechne in Monaten statt mit runden Zielbeträgen. Addiere unvermeidbare Ausgaben und ziehe bereits verplante Rücklagen ab."
 date: 2026-09-21T09:29:03Z
-lastmod: 2026-10-13
+lastmod: 2026-12-14
 draft: false
 reserve_published: 2026-09-21
 tags: ["Notgroschen"]
@@ -88,7 +88,7 @@ Ein [Notgroschen](../../posts/2026-09-09-notgroschen-die-wahrheit-ueber-das-fina
 
 ## Wie viel Notgroschen reicht wirklich?
 
-Die Standardantwort „drei Nettogehälter“ ist zu grob. Sinnvoller ist der Blick auf deine festen [Monatskosten](../../posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/). Denn nicht dein Gehalt bestimmt den Bedarf, sondern das Geld, das jeden Monat sicher rausgeht.
+Die Standardantwort „drei Nettogehälter“ ist zu pauschal. Ein finanzieller Puffer sollte sich an deinen unvermeidbaren [Monatskosten](../../posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/) orientieren, nicht allein am Nettoeinkommen.
 
 Dazu zählen zum Beispiel:
 
@@ -145,7 +145,7 @@ Oder direkt hier: Trag deine notwendigen Monatsausgaben ein und der Rechner zeig
 
 ## Wo parkst du den Notgroschen am besten?
 
-Ein [Notgroschen](../../posts/2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen/) muss vor allem eines können: **sofort verfügbar sein**. Hohe Rendite ist hier Nebensache. Wenn du das Geld erst kündigen oder verkaufen musst, ist es für den Notfall zu träge.
+Ein Notgroschen muss vor allem eines können: **sofort verfügbar sein**. Hohe Rendite ist hier Nebensache. Wenn du das Geld erst kündigen oder verkaufen musst, ist es für den Notfall zu träge.
 
 Darum landet der Puffer in den meisten Fällen am besten auf einem separaten Tagesgeldkonto. Das Geld ist nicht direkt im Girokonto sichtbar, aber meist binnen kurzer Zeit verfügbar. Genau das ist der Punkt.
 
@@ -298,7 +298,7 @@ Inflation frisst Kaufkraft. Deshalb solltest du die Zielsumme regelmäßig prüf
 
 ## Weiterrechnen und vertiefen
 
-**Weiterlesen:** [Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?](../../posts/2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt/) · [Ratenkredit vergleichen: Zinsen und Kosten prüfen](../../posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/)
+**Weiterlesen:** [Ratenkredit vergleichen: Zinsen und Kosten prüfen](../../posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/)
 
 - **Rechner:** [Notgroschen-Rechner: Zielbetrag, Dauer und drei Stufen](../../werkzeuge/notgroschen-rechner/)
 

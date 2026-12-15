@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-11-02
+lastmod: 2026-12-14
 title: "Versicherungen: Der große Ratgeber für den richtigen Schutz"
 description: "Versicherungen im Überblick: Privathaftpflicht, Wohngebäude, Hausrat, Kfz, Zahnzusatz und Unfallversicherung – welcher Schutz wirklich unverzichtbar ist."
 date: 2026-08-08
@@ -9,6 +9,7 @@ categories: ["Ratgeber"]
 build:
   list: never
 keywords: ["Versicherungen vergleichen", "Privathaftpflicht", "Hausratversicherung", "Wohngebäudeversicherung", "Kfz-Versicherung"]
+keywords_fokus: ["Versicherungen"]
 cover:
   image: "images/covers/pillar-versicherungen.jpg"
   alt: "Versicherungen: Der große Ratgeber für den richtigen Schutz"
@@ -50,7 +51,7 @@ Beim Thema Versicherungen machen viele Verbraucher einen von zwei kostspieligen 
 
 ---
 
-## Die Versicherungs-Pyramide: Was du wirklich brauchst
+## Versicherungen priorisieren: die Pyramide im Überblick
 
 | Priorität | Versicherungsart | Typische Jahreskosten | Relevanz |
 |---|---|---|---|

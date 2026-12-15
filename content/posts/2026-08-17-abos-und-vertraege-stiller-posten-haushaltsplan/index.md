@@ -2,7 +2,7 @@
 title: "Abos und Verträge: Der stille Posten im Haushaltsplan"
 description: "Gehe deine Abbuchungen durch und markiere Abos, die du kaum nutzt. Prüfe vor der Kündigung, ob du monatlich oder für ein ganzes Jahr zahlst."
 date: 2026-08-17T06:10:00Z
-lastmod: 2026-10-13
+lastmod: 2026-12-14
 draft: false
 tags: ["Geld sparen im Alltag", "Haushaltsbuch führen"]
 categories: ["Ratgeber"]
@@ -54,7 +54,7 @@ Abos kündigen ist selten ein Erfolgserlebnis, und dabei ist es erstaunlich, wie
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
-Der Unterschied zu einer normalen Ausgabe liegt im Mechanismus: Du entscheidest einmal, danach entscheidet der [Dauerauftrag](../../posts/2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen/). Wer seine [Kosten senken](../../posts/2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check/) will, findet hier den größten Hebel mit dem geringsten Aufwand. Die Verbraucherzentrale zählt wiederkehrende Posten deshalb zu den ersten Stellen, an denen ein kleiner Haushalt ansetzt ([Effektiv sparen, auch mit kleinem Budget](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/effektiv-sparen-auch-mit-kleinem-budget-87610)).
+Der Unterschied zu einer normalen Ausgabe liegt im Mechanismus: Du entscheidest einmal, danach entscheidet der [Dauerauftrag](../../posts/2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen/). Wer seine Kosten senken will, findet hier den größten Hebel mit dem geringsten Aufwand. Die Verbraucherzentrale zählt wiederkehrende Posten deshalb zu den ersten Stellen, an denen ein kleiner Haushalt ansetzt ([Effektiv sparen, auch mit kleinem Budget](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/effektiv-sparen-auch-mit-kleinem-budget-87610)).
 
 ## Warum kleine Beträge so schwer zu greifen sind
 
@@ -114,7 +114,7 @@ Diese Staffelung ist der Grund, warum manche Rechnung im zweiten Jahr höher aus
 
 Für die Liste bedeutet das eine zusätzliche Spalte. Trage nicht nur den aktuellen Betrag ein, sondern auch den Betrag, der nach Ablauf einer Aktion gilt. Dann siehst du beim nächsten Blick auf die Abbuchung sofort, ob die Erhöhung vereinbart war oder ob du nachfragen musst.
 
-Dasselbe gilt für Staffeln bei Strom, [Internet](../../posts/2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed/) und Kartenkonten. Dort steht der Startpreis im Vordergrund und der Folgepreis in der Preisliste. Ein Vergleich ohne den Folgepreis ist kein Vergleich.
+Dasselbe gilt für Staffeln bei Strom, Internet und Kartenkonten. Dort steht der Startpreis im Vordergrund und der Folgepreis in der Preisliste. Ein Vergleich ohne den Folgepreis ist kein Vergleich.
 
 ## Preiserhöhung und Umzug als Anlass
 

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-11-04
+lastmod: 2026-12-14
 title: "Heizkosten senken: Raumtemperatur, Lüften, Heizkörper"
 description: "Heizkosten senken: Bevor du in Heiztechnik investierst, prüfe Heizzeiten, Thermostate und freie Heizflächen. Vergleiche den Verbrauch nur unter ähnlichen…"
 date: 2026-09-23T08:59:05Z
@@ -165,7 +165,7 @@ Rechne jedes Angebot mit deiner tatsächlichen Jahresmenge durch. Wichtig sind:
 - Gesamtpreis im ersten Jahr,
 - Preis ohne Bonus,
 - Laufzeit und [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/),
-- Umfang und Dauer einer [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/),
+- Umfang und Dauer einer Preisgarantie,
 - monatliche Zahlung statt Vorkasse.
 
 > 💡 **Schnell-Tipp von FranksFinanzcheck:** Wenn dein Vertrag deutlich teurer wirkt, kannst du hier aktuelle Angebote prüfen: [**Gasanbieter vergleichen & wechseln**](/go/gas/). Der Link ist Werbung; für dich entstehen keine Mehrkosten.

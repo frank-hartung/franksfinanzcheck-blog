@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-10-13
+lastmod: 2026-12-14
 title: "WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich?"
 description: "WLAN-Verstärker vs. Mesh-WLAN: Wann reicht ein günstiger Repeater und wann lohnt sich Mesh? So misst du erst, bevor du neue Technik kaufst."
 date: 2026-09-28T01:05:48Z
@@ -214,7 +214,6 @@ Der Grundsatz, der mir bei jeder Netzwerkfrage am meisten Geld gespart hat: **Mi
 **Für deinen nächsten Check:** Prüfe den vorgesehenen Standort des Repeaters mit dem Handy. Empfängt es dort kaum ein Signal vom Router, kann auch ein neues Gerät diesen Standort nicht beliebig ausgleichen.
 
 **Weiterlesen:** [Ratgeber Internet & DSL](../../pillar/internet-dsl/) · [24-Monats-Effektivpreis-Rechner](../../werkzeuge/effektivpreis-rechner/) · [WLAN verbessern in jede Ecke](../../posts/2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke/) · [DNS‑Server wechseln für schnelleres Internet](../../posts/2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet/) · [Wie viel Streaming‑Bandbreite](../../posts/2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein/)
-Weiterlesen: [Pillar Internet & DSL](../../pillar/internet-dsl/) · [Fixkosten-Scanner](../../werkzeuge/fixkosten-scanner/) · [WLAN verbessern](../../posts/2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke/) in jede Ecke · DNS‑Server wechseln für schnelleres [Internet](../../posts/2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed/) · Wie viel Streaming‑Bandbreite  
 
 ## Häufige Fragen
 
