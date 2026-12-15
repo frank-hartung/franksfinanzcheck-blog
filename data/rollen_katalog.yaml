@@ -185,8 +185,11 @@ cluster:
         rolle: "Kontogebühren an echten Buchungen prüfen"
       - slug: 2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst
         rolle: "Karte: Einlösbarkeit, Frist und Restguthaben"
-      - slug: 2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen
-        rolle: "Ratenkredit: Effektivzins, Gesamtkosten und Vertragsfallen vergleichen"
+      # 15.12.2026 (R3): 2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen
+      # ist Kadenz-zurückgehalten (Entwurf, Fachprüfung offen). Rolle parkiert
+      # – „Ratenkredit: Effektivzins, Gesamtkosten und Vertragsfallen
+      # vergleichen“. Bei der Promotion meldet die Vollständigkeitsregel den
+      # Slug als „nicht im Katalog“ – dann Eintrag + Rolle wieder eintragen.
 
   - id: K15-reise-budget
     pillar: mietwagen
@@ -223,10 +226,13 @@ cluster:
       Vergleichsaufgabe, Kfz als Beitragsoptimierung. Kein Zusammenlegen: Die
       vier Verträge haben unterschiedliche Kündigungsfristen.
     beitraege:
-      - slug: 2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026
-        rolle: "Eigentümer und Mieter: Wohngebäude, Hausrat, Elementarschutz"
-      - slug: 2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet
-        rolle: "Haftpflicht: Deckung, Klauseln und Kosten"
+      # 15.12.2026 (R3): Kadenz-zurückgehalten (Entwurf, Fachprüfung offen):
+      # - 2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026
+      #   Rolle: „Eigentümer und Mieter: Wohngebäude, Hausrat, Elementarschutz“
+      # - 2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet
+      #   Rolle: „Haftpflicht: Deckung, Klauseln und Kosten“
+      # Bei der Promotion meldet die Vollständigkeitsregel beide Slugs als
+      # „nicht im Katalog“ – dann Einträge + Rollen wieder eintragen.
       - slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
         rolle: "Vergleich: Elementarschaden, grobe Fahrlässigkeit, Neuwert"
       - slug: 2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen
