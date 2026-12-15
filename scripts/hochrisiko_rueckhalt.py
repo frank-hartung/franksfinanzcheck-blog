@@ -46,7 +46,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-GRUND_PREFIX = "ki-autopilot-rueckhalt"
+import park_state  # noqa: E402  (SSOT des Park-/Hold-Zustands)
+
+# SSOT: derselbe Marker liest `park_state.ist_ymyl_hold` – und damit jeder
+# Register, der später unterscheiden muss, ob ein Entwurf bewusst gehalten ist.
+GRUND_PREFIX = park_state.YMYL_HOLD_MARKER
 
 
 def _gate():

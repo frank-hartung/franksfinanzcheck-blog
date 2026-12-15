@@ -128,7 +128,8 @@ jobs:
             scripts.tests.test_download_links \
             scripts.tests.test_frontmatter_duplikate \
             scripts.tests.test_fremdmessung_sperre \
-            scripts.tests.test_datenschutz_freigabe
+            scripts.tests.test_datenschutz_freigabe \
+            scripts.tests.test_park_state_hold
 
       # ------------------------------------------------------------
       #  SKILL-VERTRAG K1–K10 + PORTFOLIO P1–P7 (01.11.2026)

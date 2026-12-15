@@ -39,6 +39,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import yaml  # noqa: E402
 
+import park_state  # noqa: E402  (SSOT: ist der Entwurf ein dokumentierter Hold?)
+
 KATALOG = ROOT / "data" / "rollen_katalog.yaml"
 MAP = ROOT / "data" / "kannibalisierung_map.yaml"
 POSTS = ROOT / "content" / "posts"
@@ -63,13 +65,18 @@ def _entwurf(pfad: Path) -> bool:
     return bool(re.search(r"^draft:\s*true", text, re.M))
 
 
+def _gehalten(pfad: Path) -> bool:
+    """Dokumentiert gehaltener Beitrag (YMYL-Rückhalt u. a.) – park_state-SSOT."""
+    return park_state.ist_hold(pfad.read_text(encoding="utf-8"))
+
+
 def bestand() -> dict[str, dict]:
-    """Alle Beiträge: slug -> {titel, pillar, entwurf, pfad}."""
+    """Alle Beiträge: slug -> {titel, pillar, entwurf, gehalten, pfad}."""
     daten = {}
     for pfad in sorted(POSTS.glob("*/index.md")):
         daten[pfad.parent.name] = {
             "titel": _titel(pfad), "pillar": _pillar(pfad),
-            "entwurf": _entwurf(pfad), "pfad": pfad,
+            "entwurf": _entwurf(pfad), "gehalten": _gehalten(pfad), "pfad": pfad,
         }
     return daten
 
@@ -87,10 +94,15 @@ def rollen_in_map(map_pfad: Path = MAP) -> set[str]:
             for b in (c.get("beitraege") or []) if b.get("slug")}
 
 
-def pruefen(katalog: dict, map_pfad: Path = MAP) -> list[str]:
-    """Fachliche Prüfung des Katalogs. Rückgabe: Liste der Befunde (leer = gut)."""
+def pruefen(katalog: dict, map_pfad: Path = MAP,
+            posts: dict[str, dict] | None = None) -> list[str]:
+    """Fachliche Prüfung des Katalogs. Rückgabe: Liste der Befunde (leer = gut).
+
+    `posts` ist die Bestands-Einwöhnung für die Selbsttests; die Regel selbst
+    liegt hier, die Lesart des Bestandes in `bestand()`.
+    """
     befunde: list[str] = []
-    posts = bestand()
+    posts = bestand() if posts is None else posts
     gesehen: dict[str, str] = {}
     rollen: set[str] = set()
     cluster_ids: set[str] = set()
@@ -120,7 +132,17 @@ def pruefen(katalog: dict, map_pfad: Path = MAP) -> list[str]:
             if slug in gesehen:
                 befunde.append(f"{cid}: Slug doppelt (auch in {gesehen[slug]}) – {slug}")
             gesehen[slug] = cid
-            if posts[slug]["entwurf"]:
+            # R3 – DRAFT IM KATALOG, aber nicht, wenn er bewusst gehalten ist.
+            # Ein dokumentierter Hold (`park_state`-Zustand `hold`) ist keine
+            # Eigenschaft, sondern ein benannter Zustand: YMYL-Rückhalt
+            # (`ki-autopilot-rueckhalt …`), Faktenfrische-Sperre,
+            # Redaktions-Standard. Der Beitrag war live, ist kurz nicht
+            # gebaut und kommt über einen benannten Pfad zurück
+            # (`editorial_review_gate --seal`). Würde man ihn hiervon
+            # ausschließen oder einzeln aus dem Katalog streichen, verlöre
+            # die Kuratierung seine Zusage. Eine stiller `manual`-Entwurf
+            # oder ein `lost`-Rest bleibt dagegen ein Befund.
+            if posts[slug]["entwurf"] and not posts[slug]["gehalten"]:
                 befunde.append(f"{cid}: Entwurf im Katalog (R3) – {slug}")
             if posts[slug]["pillar"] != pillar:
                 befunde.append(f"{cid}: Beitrag gehört zu pillar "

@@ -400,3 +400,5 @@
 {"date": "2026-12-09", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-14", "kritisch": 0, "fest": 1, "modus": "heal", "geheilt": ["layouts/pillar/single.html"], "head": "2963e46"}
 {"date": "2026-12-14", "kritisch": 0, "fest": 0, "modus": "verify"}
+{"date": "2026-12-15", "kritisch": 1, "fest": 0, "modus": "verify"}
+{"date": "2026-12-15", "kritisch": 1, "fest": 0, "modus": "set-current", "geaendert": ["layouts/_default/_markup/render-link.html"]}
