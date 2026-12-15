@@ -57,6 +57,17 @@ class WorkflowStrukturTest(unittest.TestCase):
                 return schritt
         raise AssertionError(f"Schritt „{anfang}*“ nicht gefunden")
 
+    def test_yaml_abhaengigkeit_ist_vor_bau_und_audit_installiert(self) -> None:
+        installation = self._schritt("Python-Abhängigkeiten installieren")
+        self.assertIn('--require-hashes', installation['run'])
+        self.assertIn('requirements-ci.txt', installation['run'])
+        self.assertNotIn('if', installation)  # auch Push/PR, nicht nur Heilung
+        self.assertFalse(installation.get('continue-on-error', False))
+        self.assertLess(self.steps.index(installation),
+                        self.steps.index(self._schritt("Website bauen")))
+        self.assertLess(self.steps.index(installation),
+                        self.steps.index(self._schritt("Statisches Layout-Audit")))
+
     def test_bau_hat_id_und_tolerierten_fehlschlag(self) -> None:
         bau = self._schritt("Website bauen")
         self.assertEqual("build", bau.get("id"))

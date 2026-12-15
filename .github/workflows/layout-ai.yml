@@ -152,6 +152,11 @@ jobs:
       - name: Repository auschecken
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
+      # #1514: Der Audit liest echtes YAML statt eines bestimmten Zitatstils.
+      # Den bestehenden Lock VOR Bau/Audit laden, nicht erst zur Auto-Heilung.
+      - name: Python-Abhängigkeiten installieren (hashgesperrt)
+        run: pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+
       - name: Hugo installieren (Extended, verifiziert, mehrquellig)
         uses: ./.github/actions/install-hugo
         with:
@@ -253,7 +258,6 @@ jobs:
         if: ${{ !cancelled() && github.event_name != 'pull_request' && github.event_name != 'push' }}
         continue-on-error: true
         run: |
-          pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
           python3 scripts/check_covers.py --fix || true
           git config user.name "Layout-Bot"
           git config user.email "layout-bot@users.noreply.github.com"
