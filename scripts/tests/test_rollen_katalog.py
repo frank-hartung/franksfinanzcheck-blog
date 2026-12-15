@@ -54,8 +54,52 @@ class KatalogTest(unittest.TestCase):
         self.assertEqual(sorted(im_katalog - in_map), [],
                          "Katalog nennt Beiträge, die die Map nicht kennt")
         posts = rollen_katalog.bestand()
-        self.assertEqual(sorted(s for s in im_katalog if posts[s]["entwurf"]), [],
-                         "Entwürfe im Katalog verletzen R3")
+        # R3: Entwürfe sind Befund – dokumentiert gehaltene aber nicht (s. HoldTest).
+        self.assertEqual(
+            sorted(s for s in im_katalog
+                   if posts[s]["entwurf"] and not posts[s]["gehalten"]), [],
+            "Entwürfe im Katalog verletzen R3")
+
+
+class HoldTest(unittest.TestCase):
+    """R3: Ein dokumentiert gehaltener Beitrag ist kein „Entwurf im Katalog“.
+
+    Vorfall 15.12.2026: Der YMYL-Rückhalt setzte drei kuratierten Artikel auf
+    `draft: true` (`cadence_grund: ki-autopilot-rueckhalt …`). Der Katalog
+    meldete sie als R3, die Pillar-Wiedervorlage als W11 – beide Wachen waren
+    falsch, nicht der Bestand: Die Artikel sind bewusst gesperrt und kommen
+    über `editorial_review_gate --seal` zurück. Ein stiller `manual`-Entwurf
+    bleibt dagegen Befund.
+    """
+
+    @staticmethod
+    def _post(slug: str, *, entwurf: bool, gehalten: bool) -> dict:
+        return {"titel": f"Titel {slug}", "pillar": "versicherungen",
+                "entwurf": entwurf, "gehalten": gehalten, "pfad": slug}
+
+    def _katalog(self, *slugs: str) -> dict:
+        return {"cluster": [{"id": "K16-versicherungen", "pillar": "versicherungen",
+                             "entscheidung": "x",
+                             "beitraege": [{"slug": s, "rolle": "Rolle " + s}
+                                           for s in slugs]}]}
+
+    def test_gehaltener_beitrag_ist_kein_r3_befund(self):
+        posts = {"a-hold": self._post("a-hold", entwurf=True, gehalten=True)}
+        self.assertEqual(
+            [b for b in rollen_katalog.pruefen(self._katalog("a-hold"), posts=posts)
+             if "R3" in b], [],
+            "Ein dokumentierter Hold darf nicht als „Entwurf im Katalog“ gelten")
+
+    def test_stiller_entwurf_ist_ein_r3_befund(self):
+        posts = {"b-manual": self._post("b-manual", entwurf=True, gehalten=False)}
+        befunde = rollen_katalog.pruefen(self._katalog("b-manual"), posts=posts)
+        self.assertTrue(any("R3" in b for b in befunde), befunde)
+
+    def test_live_beitrag_ist_kein_r3_befund(self):
+        posts = {"c-live": self._post("c-live", entwurf=False, gehalten=False)}
+        self.assertEqual(
+            [b for b in rollen_katalog.pruefen(self._katalog("c-live"), posts=posts)
+             if "R3" in b], [])
 
 
 class MapAbdeckungTest(unittest.TestCase):

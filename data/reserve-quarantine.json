@@ -5,7 +5,12 @@
     "first": "2026-12-14T20:19:32Z",
     "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
     "hits": 1,
-    "klasse": "unheilbar",
+    "klasse": "heilbar",
+    "klassen_korrigiert": {
+      "grund": "Die Fund-Klassen-SSOT wurde korrigiert; der Fund galt mit der früheren Fassung als unheilbar.",
+      "seit": "2026-12-14T20:46:04Z",
+      "war": "unheilbar"
+    },
     "laeufe": [
       "run:49376664101"
     ],
@@ -19,7 +24,12 @@
     "first": "2026-12-14T20:19:32Z",
     "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
     "hits": 1,
-    "klasse": "unheilbar",
+    "klasse": "heilbar",
+    "klassen_korrigiert": {
+      "grund": "Die Fund-Klassen-SSOT wurde korrigiert; der Fund galt mit der früheren Fassung als unheilbar.",
+      "seit": "2026-12-14T20:46:04Z",
+      "war": "unheilbar"
+    },
     "laeufe": [
       "run:49376664101"
     ],
@@ -33,7 +43,12 @@
     "first": "2026-12-14T20:19:32Z",
     "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
     "hits": 1,
-    "klasse": "unheilbar",
+    "klasse": "heilbar",
+    "klassen_korrigiert": {
+      "grund": "Die Fund-Klassen-SSOT wurde korrigiert; der Fund galt mit der früheren Fassung als unheilbar.",
+      "seit": "2026-12-14T20:46:04Z",
+      "war": "unheilbar"
+    },
     "laeufe": [
       "run:49376664101"
     ],
@@ -47,7 +62,12 @@
     "first": "2026-12-14T20:19:32Z",
     "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
     "hits": 1,
-    "klasse": "unheilbar",
+    "klasse": "heilbar",
+    "klassen_korrigiert": {
+      "grund": "Die Fund-Klassen-SSOT wurde korrigiert; der Fund galt mit der früheren Fassung als unheilbar.",
+      "seit": "2026-12-14T20:46:04Z",
+      "war": "unheilbar"
+    },
     "laeufe": [
       "run:49376664101"
     ],

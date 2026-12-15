@@ -60,7 +60,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 Ein finanzielles Sicherheitsnetz ist kein Luxusgut für Reiche. Es ist das Fundament für jeden Haushalt in Deutschland. Ohne dieses Polster lebst du ständig am Abgrund.
 
-Jede unerwartete Rechnung zwingt dich dann in die Knie. Oft bleibt dann nur der Griff zum Dispokredit. Die Zinsen für überzogene Konten sind in Deutschland traditionell sehr hoch. Wer sein Konto dauerhaft im Minus führt, zahlt eine hohe Gebühr für diesen zweifelhaften Komfort.
+Jede unerwartete Rechnung zwingt dich dann in die Knie. Oft bleibt dann nur der Griff zum Dispokredit. Die Zinsen für überzogene Konten können in Deutschland hoch sein. Wer sein Konto dauerhaft im Minus führt, zahlt eine hohe Gebühr für diesen zweifelhaften Komfort.
 
 Das Sicherheitsnetz dient als Puffer. Es gibt dir die Freiheit, Entscheidungen ohne Panik zu treffen. Wenn der Kühlschrank kaputtgeht, kaufst du einen neuen.
 
@@ -189,7 +189,7 @@ Bei FranksFinanzcheck nutzen wir den 4K-Prüfpfad, um Ordnung in die Finanzen zu
 
 ## Warum Dispozinsen dein Feind sind
 
-Viele Deutsche nutzen den Dispokredit als ihr vermeintliches Sicherheitsnetz. Das ist ein teurer Trugschluss. Die Zinsen für diese Form der Kreditaufnahme liegen oft im zweistelligen Bereich. Wer sein Konto mit 2.000 € im Minus führt, zahlt bei einem Zinssatz von 12 % jährlich 240 € an die Bank (Modellrechnung).
+Viele Deutsche nutzen den Dispokredit als ihr vermeintliches Sicherheitsnetz. Das ist ein teurer Trugschluss. Die Zinsen für diese Form der Kreditaufnahme liegen oft im zweistelligen Bereich (Hinweis: das ist ein Beispiel). Wer sein Konto mit 2.000 € im Minus führt, zahlt bei einem Zinssatz von 12 % jährlich 240 € an die Bank (Modellrechnung).
 
 Dieses Geld fehlt dir an anderer Stelle. Es ist verlorenes Kapital, das keinen Mehrwert bietet.
 

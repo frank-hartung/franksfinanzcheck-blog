@@ -288,6 +288,14 @@ jobs:
       - name: Pillar-Wiedervorlage – Selbsttest (Wache muss lauffähig sein)
         run: python3 scripts/pillar_wiedervorlage.py --selftest
 
+      # HOLD-ZUSTAND (15.12.2026): Ein dokumentierter YMYL-Rückhalt setzt
+      # `draft: true` – ein bewusster Zustand mit benanntem Grund, kein
+      # „versehentlicher Entwurf". Ohne diesen Test hätte er sich als R3
+      # (Rollenkatalog) und W11 (Pillar-Wiedervorlage) gemeldet und die
+      # Governance-Selbsttests in jedem PR rot gemacht, obwohl der Bestand
+      # korrekt war. Der Selbsttest beweist den Unterschied.
+      - run: python3 -m unittest scripts.tests.test_park_state_hold
+
       - name: Pillar-Wiedervorlage – sind Live-Artikel in ihren Pillars verlinkt?
         id: pillar
         run: |

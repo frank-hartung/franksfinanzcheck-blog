@@ -8,8 +8,8 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**132 offene Live-Befunde auf 42 Artikeln.** Für **29** gibt es frühere Entscheidungen zu diesem Befund;
-die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **103** Befunde haben keine frühere aktive Entscheidung.
+**98 offene Live-Befunde auf 39 Artikeln.** Für **29** gibt es frühere Entscheidungen zu diesem Befund;
+die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **69** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
 `data/faktenfrische_entscheidungen.yaml`, dem Scorecard-Siegel und den heutigen Artikeln.
@@ -18,41 +18,9 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 ## Neu ohne frühere Entscheidung
 
 - `1b7c9b9cac0290f71242` · `2026-08-10-dsl-wechselbonus-sichern` · Aktuelle Wechselangebote ermöglichen oft Einsparungen von ca. 10 € bis 25 € pro Monat im Vergleich zu veralteten Bestandskundentarifen.
-- `01f037fdeadb125619b7` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle.
-- `16bb1371279728518137` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Der relevante Regulierungsrahmen (geplante Weiterentwicklung laut Koalitionsvertrag) wird trotz Relevanz für den Elementarschutz nicht erwähnt.
-- `1956e054a843c83b6701` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Ein moderner Tarif fängt die ganze Summe auf.
-- `1bcb2c33b9d490854f3a` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Die Relevanz des Elementarschutzes lässt sich konkretisieren: Rund acht Millionen Wohngebäude in Deutschland sind aktuell nicht gegen Naturgefahren versichert.
-- `3418a8efcf3ec168398b` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Der relevante Regulierungsrahmen (politische Forderung nach Weiterentwicklung der Elementarversicherung) wird trotz aktueller vzbv-Meldung nicht erwähnt.
-- `48fbfe3b9bdd07aaeda8` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Die genannten Schadenssummen für Rückstau und Einbruch sind Referenzwerte ohne Beleg in den aktuellen Marktdaten der Fundstellen.
-- `4a84f9ca3374daa1bb32` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht.
-- `4abc18b945a7bc79fb33` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Das Ausmaß der Versicherungslücke (8 Mio. Gebäude ohne Schutz) fehlt; die Quelle belegt ein massives Fehlen von Policen, nicht nur Detailmängel.
-- `5ac1b9e16058723c3d96` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Die detaillierte Schadenskalkulation (6.800 € bis 21.000 €) ist eine Zahlen-Positur ohne Fundstelle in den Marktdaten.
-- `83d03dfe7f38f1173172` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeichnung als Modellannahme.
-- `8a6754549dec13a381f1` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Der Beitragsvergleich suggeriert konkrete Marktpreise ohne Beleg; solche Pauschalen sind ohne Fundstelle als Lücke einzustufen (Regel 9a).
-- `8b67d7ca9f74ec1fd5ba` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig.
-- `8f4326b24b18f3b3ecfe` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Der Markt ist in Bewegung. Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.
-- `9d0211513f286631e682` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Die Behauptung eines stabilen oder sinkenden Preistrends bei besseren Leistungen ist eine unbelegte Marktdaten-Annahme.
-- `aeb9264c7161e31cb086` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Der Referenzwert von 650 €/m² wird der Verbraucherzentrale zugeschrieben, findet sich aber nicht in den aktuellen Meldungen der Organisation wieder.
-- `b4d537898b6b0127d8ec` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)
-- `b642592f660eb5724928` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Die genannten Schadenskosten zwischen 6.000 € und 25.000 € sind als Marktfakten positioniert, entbehren aber einer Grundlage in den vorliegenden Quellen (Regel 9b).
-- `dd12a9c8c0795c44a83f` · `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · Der spezifische Richtwert von 650 € pro m² wird in den aktuellen Meldungen der Verbraucherzentrale nicht bestätigt; Referenzwerte benötigen laut Regel 11b eine wörtliche Fundstelle.
 - `15d4cb6e0ced7db9fe34` · `2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden` · Bei angenommenen 18.000 kWh im Jahr ergibt ein Cent Unterschied je kWh rechnerisch 180 € im Jahr.
 - `d1c2882100e34a8e3f00` · `2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden` · Ein sehr kleiner Preis je kWh geht oft mit einem hohen Grundpreis einher.
 - `3a3269aa4a2e95d780ad` · `2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan` · Ein Jahresabo ohne Abbuchung im letzten Monat ist im Haushalt trotzdem eine laufende Verpflichtung
-- `2ce80e59004cbd9e77d3` · `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · Die Erwähnung eines „Testsiegers“ ohne Nennung der zugrunde liegenden Messung oder des konkreten Vergleichszeitraums ist ein Pauschalurteil ohne belegte Datenbasis.
-- `3118535bad1721b5b820` · `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung.
-- `44cd7bf183dddc2186dc` · `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · Schlüsselverlust kann Kosten von ca. 3.000 € bis 15.000 € verursachen.
-- `4596ec48238e7de46a59` · `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · Die genannten Jahresbeiträge für 2026 (z. B. Single 45–75 €) sind Marktdaten ohne Quellenbeleg; die allgemeine Themenübersicht des GDV bietet keine Grundlage für diese spezifischen Werte.
-- `7209e2ad7a97835dcfe9` · `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · „Darum nennen Fachleute sie unverzichtbar.“
-- `75cf7b56a46553b69cc2` · `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr).
-- `a92fb678f4728499b1ab` · `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · Die Empfehlung einer Deckungssumme von 30 bis 50 Mio. Euro ist ein Referenzwert ohne Nennung einer wörtlichen Fundstelle oder eines Absenders (z. B. GDV oder BaFin).
-- `b30ff6bb0e30b34853b6` · `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · Kosten für den Austausch einer Schließanlage können ca. 3.000 € bis 15.000 € betragen.
-- `b5f4828cd89390008133` · `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich.
-- `b9e7704ef805029adb92` · `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · Die Erwähnung eines 'Testsiegers' ohne Nennung der zugrunde liegenden Untersuchung oder Messgröße ist ein unbelegtes Pauschalurteil.
-- `c129511e5ebead988fb4` · `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · Für die konkreten Schadensummen bei Schlüsselverlust fehlt ein Herkunftsnachweis oder die Kennzeichnung als Modellrechnung.
-- `e1ec79471dae31eb7897` · `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · Die Kostenspannen für Alltagsschäden (z. B. Schlüsselverlust bis 12.000 €) sind Marktfakten, die weder als Modellrechnung markiert noch durch eine Fundstelle belegt sind.
-- `e9e29cfe3a0826c5b1c3` · `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · Die Einordnung von 50 Mio. Euro als Marktstandard ist durch die Quellen nicht gedeckt; die Verbraucherzentrale nennt dort keine konkrete Summe.
-- `f66e2859fec38cf18b98` · `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · Der Schutz kostet nur wenige Euro im Monat.
 - `5769c3c4a5d0d1633494` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Elementarschutz ist oft ein extra Baustein.
 - `7890acbc296922e688ac` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Die Deklaration als "wichtigste Vergleichsregel" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.
 - `801e27d72e94324054bb` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterereignissen.
@@ -72,8 +40,6 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `7da9383cbc6a45e1a3ac` · `2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug` · Der Modellwert für Lebensmittel (320 €) wird nicht mit der aktuellen Preissteigerung von +0,4 % abgeglichen, um die Validität der Kalkulationsbasis zu stützen.
 - `da7852bcca291061c39b` · `2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug` · Die Modellrechnung für Fixkosten berücksichtigt nicht die spezifische Teuerung bei Energie (+12,7 %), was bei der Kalkulation von Strom und Gas zu einer Unterdeckung führen kann.
 - `cbc90c8599328f2fab9b` · `2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro` · Keine Quelle für den behaupteten Preis von 1 Cent pro kWh bei 18.000 kWh Jahresverbrauch, obwohl im Text 180 € Jahresersparnis gerechnet werden.
-- `1a8f890aa4b4fd58b4c4` · `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen` · Keine Quelle belegt den durchschnittlichen Effektivzins von 7,60 % für Ratenkredite im Jahr 2026.
-- `d411660ec266386a310f` · `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen` · Keine Quelle belegt den durchschnittlichen Dispozins von 11,30 % im Jahr 2026.
 - `74ebb28f8045ce060b8e` · `2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp` · Keine Quelle für die Angabe, dass Nachlässe von bis zu 50 % nur Einzelfälle sind.
 - `a67440a0785b3016ff83` · `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen` · Ein Wechsel ist heute meist in wenigen Wochen erledigt.
 - `c92de62eaad3f27928c1` · `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen` · Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kannst du mit einem Monat Vorlauf aussteigen.
@@ -137,179 +103,6 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 
 - Heute in Zeile 22: 10 € – **ohne** Kennzeichnung
 - Heute in Zeile 22: 25 € – **ohne** Kennzeichnung
-
-## `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026`
-
-- Offene Live-Befunde: **18**
-
-| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
-|---|---|---|---|---|
-| `01f037fdeadb125619b7` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder… |
-| `16bb1371279728518137` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der relevante Regulierungsrahmen (geplante Weiterentwicklung laut Koalitionsvertrag) wird trotz Relevanz für den Elem… |
-| `1956e054a843c83b6701` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Ein moderner Tarif fängt die ganze Summe auf. |
-| `1bcb2c33b9d490854f3a` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Relevanz des Elementarschutzes lässt sich konkretisieren: Rund acht Millionen Wohngebäude in Deutschland sind akt… |
-| `3418a8efcf3ec168398b` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der relevante Regulierungsrahmen (politische Forderung nach Weiterentwicklung der Elementarversicherung) wird trotz a… |
-| `48fbfe3b9bdd07aaeda8` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Die genannten Schadenssummen für Rückstau und Einbruch sind Referenzwerte ohne Beleg in den aktuellen Marktdaten der… |
-| `4a84f9ca3374daa1bb32` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht. |
-| `4abc18b945a7bc79fb33` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Das Ausmaß der Versicherungslücke (8 Mio. Gebäude ohne Schutz) fehlt; die Quelle belegt ein massives Fehlen von Polic… |
-| `5ac1b9e16058723c3d96` | luecke | **neu** | 6.800 € in Zeile 95 ohne Kennzeichnung · 21.000 € in Zeile 95 ohne Kennzeichnung | Die detaillierte Schadenskalkulation (6.800 € bis 21.000 €) ist eine Zahlen-Positur ohne Fundstelle in den Marktdaten. |
-| `83d03dfe7f38f1173172` | luecke | **neu** | 6.000 € in Zeile 15 ohne Kennzeichnung · 25.000 € in Zeile 15 ohne Kennzeichnung | Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeic… |
-| `8a6754549dec13a381f1` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der Beitragsvergleich suggeriert konkrete Marktpreise ohne Beleg; solche Pauschalen sind ohne Fundstelle als Lücke ei… |
-| `8b67d7ca9f74ec1fd5ba` | luecke | **neu** | 6.000 € in Zeile 15 ohne Kennzeichnung · 25.000 € in Zeile 15 ohne Kennzeichnung | Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschä… |
-| `8f4326b24b18f3b3ecfe` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der Markt ist in Bewegung. Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als de… |
-| `9d0211513f286631e682` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Die Behauptung eines stabilen oder sinkenden Preistrends bei besseren Leistungen ist eine unbelegte Marktdaten-Annahme. |
-| `aeb9264c7161e31cb086` | luecke | **neu** | 650 € in Zeile 112 ohne Kennzeichnung | Der Referenzwert von 650 €/m² wird der Verbraucherzentrale zugeschrieben, findet sich aber nicht in den aktuellen Mel… |
-| `b4d537898b6b0127d8ec` | luecke | **neu** | 650 € in Zeile 112 ohne Kennzeichnung | Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale) |
-| `b642592f660eb5724928` | luecke | **neu** | 6.000 € in Zeile 15 ohne Kennzeichnung · 25.000 € in Zeile 15 ohne Kennzeichnung | Die genannten Schadenskosten zwischen 6.000 € und 25.000 € sind als Marktfakten positioniert, entbehren aber einer Gr… |
-| `dd12a9c8c0795c44a83f` | luecke | **neu** | 650 € in Zeile 112 ohne Kennzeichnung | Der spezifische Richtwert von 650 € pro m² wird in den aktuellen Meldungen der Verbraucherzentrale nicht bestätigt; R… |
-
-### `01f037fdeadb125619b7`
-
-**Befund:** Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `16bb1371279728518137`
-
-**Befund:** Der relevante Regulierungsrahmen (geplante Weiterentwicklung laut Koalitionsvertrag) wird trotz Relevanz für den Elementarschutz nicht erwähnt.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `1956e054a843c83b6701`
-
-**Befund:** Ein moderner Tarif fängt die ganze Summe auf.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `1bcb2c33b9d490854f3a`
-
-**Befund:** Die Relevanz des Elementarschutzes lässt sich konkretisieren: Rund acht Millionen Wohngebäude in Deutschland sind aktuell nicht gegen Naturgefahren versichert.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `3418a8efcf3ec168398b`
-
-**Befund:** Der relevante Regulierungsrahmen (politische Forderung nach Weiterentwicklung der Elementarversicherung) wird trotz aktueller vzbv-Meldung nicht erwähnt.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `48fbfe3b9bdd07aaeda8`
-
-**Befund:** Die genannten Schadenssummen für Rückstau und Einbruch sind Referenzwerte ohne Beleg in den aktuellen Marktdaten der Fundstellen.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `4a84f9ca3374daa1bb32`
-
-**Befund:** Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `4abc18b945a7bc79fb33`
-
-**Befund:** Das Ausmaß der Versicherungslücke (8 Mio. Gebäude ohne Schutz) fehlt; die Quelle belegt ein massives Fehlen von Policen, nicht nur Detailmängel.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `5ac1b9e16058723c3d96`
-
-**Befund:** Die detaillierte Schadenskalkulation (6.800 € bis 21.000 €) ist eine Zahlen-Positur ohne Fundstelle in den Marktdaten.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 95: 6.800 € – **ohne** Kennzeichnung
-- Heute in Zeile 95: 21.000 € – **ohne** Kennzeichnung
-
-### `83d03dfe7f38f1173172`
-
-**Befund:** Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeichnung als Modellannahme.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 15: 6.000 € – **ohne** Kennzeichnung
-- Heute in Zeile 15: 25.000 € – **ohne** Kennzeichnung
-
-### `8a6754549dec13a381f1`
-
-**Befund:** Der Beitragsvergleich suggeriert konkrete Marktpreise ohne Beleg; solche Pauschalen sind ohne Fundstelle als Lücke einzustufen (Regel 9a).
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `8b67d7ca9f74ec1fd5ba`
-
-**Befund:** Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 15: 6.000 € – **ohne** Kennzeichnung
-- Heute in Zeile 15: 25.000 € – **ohne** Kennzeichnung
-
-### `8f4326b24b18f3b3ecfe`
-
-**Befund:** Der Markt ist in Bewegung. Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `9d0211513f286631e682`
-
-**Befund:** Die Behauptung eines stabilen oder sinkenden Preistrends bei besseren Leistungen ist eine unbelegte Marktdaten-Annahme.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `aeb9264c7161e31cb086`
-
-**Befund:** Der Referenzwert von 650 €/m² wird der Verbraucherzentrale zugeschrieben, findet sich aber nicht in den aktuellen Meldungen der Organisation wieder.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 112: 650 € – **ohne** Kennzeichnung
-
-### `b4d537898b6b0127d8ec`
-
-**Befund:** Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 112: 650 € – **ohne** Kennzeichnung
-
-### `b642592f660eb5724928`
-
-**Befund:** Die genannten Schadenskosten zwischen 6.000 € und 25.000 € sind als Marktfakten positioniert, entbehren aber einer Grundlage in den vorliegenden Quellen (Regel 9b).
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 15: 6.000 € – **ohne** Kennzeichnung
-- Heute in Zeile 15: 25.000 € – **ohne** Kennzeichnung
-
-### `dd12a9c8c0795c44a83f`
-
-**Befund:** Der spezifische Richtwert von 650 € pro m² wird in den aktuellen Meldungen der Verbraucherzentrale nicht bestätigt; Referenzwerte benötigen laut Regel 11b eine wörtliche Fundstelle.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 112: 650 € – **ohne** Kennzeichnung
 
 ## `2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden`
 
@@ -406,141 +199,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 ### `3a3269aa4a2e95d780ad`
 
 **Befund:** Ein Jahresabo ohne Abbuchung im letzten Monat ist im Haushalt trotzdem eine laufende Verpflichtung
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-## `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet`
-
-- Offene Live-Befunde: **14**
-
-| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
-|---|---|---|---|---|
-| `2ce80e59004cbd9e77d3` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Erwähnung eines „Testsiegers“ ohne Nennung der zugrunde liegenden Messung oder des konkreten Vergleichszeitraums… |
-| `3118535bad1721b5b820` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung. |
-| `44cd7bf183dddc2186dc` | luecke | **neu** | 3.000 € in Zeile 78 ohne Kennzeichnung · 15.000 € in Zeile 78 ohne Kennzeichnung | Schlüsselverlust kann Kosten von ca. 3.000 € bis 15.000 € verursachen. |
-| `4596ec48238e7de46a59` | luecke | **neu** | 75 € in Zeile 94 ohne Kennzeichnung | Die genannten Jahresbeiträge für 2026 (z. B. Single 45–75 €) sind Marktdaten ohne Quellenbeleg; die allgemeine Themen… |
-| `7209e2ad7a97835dcfe9` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | „Darum nennen Fachleute sie unverzichtbar.“ |
-| `75cf7b56a46553b69cc2` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr). |
-| `a92fb678f4728499b1ab` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Die Empfehlung einer Deckungssumme von 30 bis 50 Mio. Euro ist ein Referenzwert ohne Nennung einer wörtlichen Fundste… |
-| `b30ff6bb0e30b34853b6` | luecke | **neu** | 3.000 € in Zeile 78 ohne Kennzeichnung · 15.000 € in Zeile 78 ohne Kennzeichnung | Kosten für den Austausch einer Schließanlage können ca. 3.000 € bis 15.000 € betragen. |
-| `b5f4828cd89390008133` | luecke | **neu** | 8 € in Zeile 17 ohne Kennzeichnung | Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich. |
-| `b9e7704ef805029adb92` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Erwähnung eines 'Testsiegers' ohne Nennung der zugrunde liegenden Untersuchung oder Messgröße ist ein unbelegtes… |
-| `c129511e5ebead988fb4` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Für die konkreten Schadensummen bei Schlüsselverlust fehlt ein Herkunftsnachweis oder die Kennzeichnung als Modellrec… |
-| `e1ec79471dae31eb7897` | luecke | **neu** | 12.000 € in Zeile 109 ohne Kennzeichnung | Die Kostenspannen für Alltagsschäden (z. B. Schlüsselverlust bis 12.000 €) sind Marktfakten, die weder als Modellrech… |
-| `e9e29cfe3a0826c5b1c3` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Die Einordnung von 50 Mio. Euro als Marktstandard ist durch die Quellen nicht gedeckt; die Verbraucherzentrale nennt… |
-| `f66e2859fec38cf18b98` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der Schutz kostet nur wenige Euro im Monat. |
-
-### `2ce80e59004cbd9e77d3`
-
-**Befund:** Die Erwähnung eines „Testsiegers“ ohne Nennung der zugrunde liegenden Messung oder des konkreten Vergleichszeitraums ist ein Pauschalurteil ohne belegte Datenbasis.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `3118535bad1721b5b820`
-
-**Befund:** Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `44cd7bf183dddc2186dc`
-
-**Befund:** Schlüsselverlust kann Kosten von ca. 3.000 € bis 15.000 € verursachen.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 78: 3.000 € – **ohne** Kennzeichnung
-- Heute in Zeile 78: 15.000 € – **ohne** Kennzeichnung
-
-### `4596ec48238e7de46a59`
-
-**Befund:** Die genannten Jahresbeiträge für 2026 (z. B. Single 45–75 €) sind Marktdaten ohne Quellenbeleg; die allgemeine Themenübersicht des GDV bietet keine Grundlage für diese spezifischen Werte.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 94: 75 € – **ohne** Kennzeichnung
-
-### `7209e2ad7a97835dcfe9`
-
-**Befund:** „Darum nennen Fachleute sie unverzichtbar.“
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `75cf7b56a46553b69cc2`
-
-**Befund:** Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr).
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `a92fb678f4728499b1ab`
-
-**Befund:** Die Empfehlung einer Deckungssumme von 30 bis 50 Mio. Euro ist ein Referenzwert ohne Nennung einer wörtlichen Fundstelle oder eines Absenders (z. B. GDV oder BaFin).
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `b30ff6bb0e30b34853b6`
-
-**Befund:** Kosten für den Austausch einer Schließanlage können ca. 3.000 € bis 15.000 € betragen.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 78: 3.000 € – **ohne** Kennzeichnung
-- Heute in Zeile 78: 15.000 € – **ohne** Kennzeichnung
-
-### `b5f4828cd89390008133`
-
-**Befund:** Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 17: 8 € – **ohne** Kennzeichnung
-
-### `b9e7704ef805029adb92`
-
-**Befund:** Die Erwähnung eines 'Testsiegers' ohne Nennung der zugrunde liegenden Untersuchung oder Messgröße ist ein unbelegtes Pauschalurteil.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `c129511e5ebead988fb4`
-
-**Befund:** Für die konkreten Schadensummen bei Schlüsselverlust fehlt ein Herkunftsnachweis oder die Kennzeichnung als Modellrechnung.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `e1ec79471dae31eb7897`
-
-**Befund:** Die Kostenspannen für Alltagsschäden (z. B. Schlüsselverlust bis 12.000 €) sind Marktfakten, die weder als Modellrechnung markiert noch durch eine Fundstelle belegt sind.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 109: 12.000 € – **ohne** Kennzeichnung
-
-### `e9e29cfe3a0826c5b1c3`
-
-**Befund:** Die Einordnung von 50 Mio. Euro als Marktstandard ist durch die Quellen nicht gedeckt; die Verbraucherzentrale nennt dort keine konkrete Summe.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `f66e2859fec38cf18b98`
-
-**Befund:** Der Schutz kostet nur wenige Euro im Monat.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
@@ -936,31 +594,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 - Heute in Zeile 3: 1 Cent – **ohne** Kennzeichnung
 - Heute in Zeile 7: 18.000 kWh – **ohne** Kennzeichnung
 - Heute in Zeile 7: 180 € – **ohne** Kennzeichnung
-
-## `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen`
-
-- Offene Live-Befunde: **2**
-
-| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
-|---|---|---|---|---|
-| `1a8f890aa4b4fd58b4c4` | luecke | **neu** | 7,60 % in Zeile 3 ohne Kennzeichnung | Keine Quelle belegt den durchschnittlichen Effektivzins von 7,60 % für Ratenkredite im Jahr 2026. |
-| `d411660ec266386a310f` | luecke | **neu** | 11,30 % in Zeile 3 ohne Kennzeichnung | Keine Quelle belegt den durchschnittlichen Dispozins von 11,30 % im Jahr 2026. |
-
-### `1a8f890aa4b4fd58b4c4`
-
-**Befund:** Keine Quelle belegt den durchschnittlichen Effektivzins von 7,60 % für Ratenkredite im Jahr 2026.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 3: 7,60 % – **ohne** Kennzeichnung
-
-### `d411660ec266386a310f`
-
-**Befund:** Keine Quelle belegt den durchschnittlichen Dispozins von 11,30 % im Jahr 2026.
-
-**Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-- Heute in Zeile 3: 11,30 % – **ohne** Kennzeichnung
 
 ## `2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden`
 
@@ -1685,24 +1318,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1b7c9b9cac0290f71242 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 01f037fdeadb125619b7 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 16bb1371279728518137 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1956e054a843c83b6701 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1bcb2c33b9d490854f3a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3418a8efcf3ec168398b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 48fbfe3b9bdd07aaeda8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4a84f9ca3374daa1bb32 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4abc18b945a7bc79fb33 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5ac1b9e16058723c3d96 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 83d03dfe7f38f1173172 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8a6754549dec13a381f1 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8b67d7ca9f74ec1fd5ba --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8f4326b24b18f3b3ecfe --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9d0211513f286631e682 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden aeb9264c7161e31cb086 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b4d537898b6b0127d8ec --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b642592f660eb5724928 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden dd12a9c8c0795c44a83f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1d4095501e717fb30d7b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 30caa57be394afb62947 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 32a3ea879f2cf126b3a7 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -1710,20 +1325,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden c583efe1ce02df3ca2d
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 15d4cb6e0ced7db9fe34 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d1c2882100e34a8e3f00 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3a3269aa4a2e95d780ad --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2ce80e59004cbd9e77d3 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3118535bad1721b5b820 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 44cd7bf183dddc2186dc --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4596ec48238e7de46a59 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7209e2ad7a97835dcfe9 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 75cf7b56a46553b69cc2 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden a92fb678f4728499b1ab --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b30ff6bb0e30b34853b6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b5f4828cd89390008133 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b9e7704ef805029adb92 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden c129511e5ebead988fb4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden e1ec79471dae31eb7897 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden e9e29cfe3a0826c5b1c3 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden f66e2859fec38cf18b98 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5769c3c4a5d0d1633494 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7890acbc296922e688ac --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 801e27d72e94324054bb --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -1755,8 +1356,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden a7f69a854430d62a4a3
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7da9383cbc6a45e1a3ac --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden da7852bcca291061c39b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cbc90c8599328f2fab9b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1a8f890aa4b4fd58b4c4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden d411660ec266386a310f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 780af701a2eaa465d46a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 74ebb28f8045ce060b8e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 04e40219cb4ff593b415 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"

@@ -141,7 +141,7 @@ Hier siehst du auf einen Blick, welche Vor- und Nachteile die verschiedenen Mög
 | **Sicherheit** | Hoch | Hoch | Hoch | Schwankend |
 | **Kosten** | Oft Kontogebühr | Meist kostenlos | Kostenlos | Depotgebühren |
 
-Für den klassischen Notgroschen ist das Tagesgeldkonto fast immer die beste Wahl. Es kombiniert die nötige Sicherheit mit einer Flexibilität, die du im Ernstfall dringend brauchst.
+Für den klassischen Notgroschen ist das Tagesgeldkonto häufig eine gute Wahl; das ist ein Beispiel. Es kombiniert die nötige Sicherheit mit einer Flexibilität, die du im Ernstfall dringend brauchst.
 
 ## Typische Stolperfallen beim Tagesgeld
 

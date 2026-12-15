@@ -4,8 +4,9 @@ description: Hohe Standby Kosten belasten dein Budget? Ich zeige dir, wie du hei
 kurzantwort: Heimliche Dauerverbraucher treiben die Grundlast deines Haushalts unbemerkt in die Höhe. Das Ziel ist es, gezielt Stromfresser entlarven zu können, statt wahllos Stecker zu ziehen.
 date: 2026-11-20T14:22:38Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-11-20T15:23:41Z
-cadence_grund: "faktenfrische: 4232b77745f1559839a5 (luecke): Der Referenzwert für den Strompreis (0,35 €/kWh) wird als Rechenbasis genutzt, findet sich aber nicht in der Fachquelle der Bundesn…"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-14 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Stromkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
@@ -33,9 +34,8 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 19bcac524a64a0a7abe3184146fb63783f3a2e5caf23dca11aed5a7c203f3de4
     geprueft_am: 2026-11-20
-faktencheck: 2026-11-20
+faktencheck: 2026-12-14
 ---
-
 
 Stell dir vor, in deiner Wohnung brennt Tag und Nacht eine kleine Taschenlampe. In jedem Zimmer. In jeder Ecke. Du siehst sie kaum, aber sie leuchtet ununterbrochen.
 

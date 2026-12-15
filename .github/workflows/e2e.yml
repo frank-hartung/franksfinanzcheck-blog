@@ -63,6 +63,12 @@ on:
       # `e2e/**` stehen oben bereits im Filter.
       - "scripts/e2e_textanker_wache.py"
       - "scripts/tests/test_e2e_textanker_wache.py"
+      # Startauswahl-Wache (15.12.2026): Sie hält die vier Startseiten-Karten
+      # auflösbar VOR dem Bau. Ändert sich nur sie, muss der Lauf starten –
+      # sonst baut die Suite wieder auf einem Blog, dessen Startseite eine
+      # Referenz verloren hat.
+      - "scripts/startauswahl_wache.py"
+      - "scripts/tests/test_startauswahl_wache.py"
       # Snippet-Gate (Screaming-Frog-Spiegel, 27.10.2026): Grenzen (SSOT),
       # Messstelle, Quell-Wache und Tests. Eine Änderung nur an der Zahl
       # muss den Lauf auslösen, sonst altert die Grenze unbemerkt.
@@ -153,6 +159,15 @@ jobs:
         run: |
           python3 scripts/e2e_textanker_wache.py --selftest
           python3 scripts/e2e_textanker_wache.py
+
+      # STARTAUSWAHL-WACHE (Vorfall 15.12.2026): Eine Startauswahl-Referenz
+      # auf einen gehaltenen (draft) Artikel brach den Hugo-Build ab – die
+      # Suite wäre acht Minuten Browser-Setup für einen Build, der nie
+      # entsteht. Die Wache ersetzt die Karte vor dem Bau.
+      - name: Startauswahl-Wache (vier Karten, ein Build)
+        run: |
+          python3 scripts/startauswahl_wache.py --selftest
+          python3 scripts/startauswahl_wache.py --fix
 
       - name: Hugo installieren (Extended, verifiziert, mehrquellig)
         uses: ./.github/actions/install-hugo
