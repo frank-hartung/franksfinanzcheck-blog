@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-15 11:24 UTC  
+**Stand:** 2026-12-15 13:29 UTC  
 **Stufe:** P1  
-**Befund:** Am letzten Publikationstag (Montag, 2026-12-14) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 20 von Gates gehalten (ältester 29 Tage: faktenfrische: 5fbc934e00d504cf392c (luecke): In Deutschland fallen für den Wechsel des Gasanbieters normalerweise keine Gebühren an.; eb758627f22255c605e6 (luecke): Eine Preisg…)
+**Befund:** Am letzten Publikationstag (Montag, 2026-12-14) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 20 von Gates gehalten (ältester 29 Tage: faktenfrische: 17bcdecab3df3df6d4e6 (luecke): Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen oft im zweis…)
 
 | Kennzahl | Wert |
 |---|---|
