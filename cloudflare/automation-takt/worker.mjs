@@ -6,7 +6,7 @@ const TARGETS = Object.freeze([
   { file: 'bot-watchdog.yml', staleMs: 2 * 60 * 60_000, inputs: { takt: 'triage' } },
 ]);
 const COOLDOWN_MS = 40 * 60_000;
-const TIMEOUT_MS = 3_000; // 6 HTTP calls max: below Durable Object 30s block limit.
+const TIMEOUT_MS = 3_000; // 7 HTTP calls max (including heartbeat): below Durable Object 30s block limit.
 
 // Only fixed stage labels are logged; never retain or expose a cause or token.
 class RequestDiagnostic extends Error {
@@ -59,7 +59,7 @@ async function request(fetchFn, token, path, options = {}) {
 // Injectable I/O for deterministic tests. Last attempt is persisted BEFORE
 // POST: even a timeout after GitHub accepted a request cannot cause a retry
 // storm. An absent or failed reading never authorizes a dispatch.
-export async function tick({ storage, fetchFn, token, now = Date.now(), log = console }) {
+export async function tick({ storage, fetchFn, token, now = Date.now(), log = console, dispatchEnabled = false }) {
   if (typeof token !== 'string' || !token.trim()) throw new Error('GITHUB_TOKEN fehlt');
   if (!Number.isFinite(now)) throw new Error('Uhrzeit ungültig');
   const results = [];
@@ -75,7 +75,8 @@ export async function tick({ storage, fetchFn, token, now = Date.now(), log = co
         `/actions/workflows/${target.file}/runs?branch=main&per_page=50`);
       phase = 'laufbuch-json';
       const data = await runsResponse.json();
-      if (!Array.isArray(data.workflow_runs)) throw new Error('Laufbuch unlesbar');
+      if (!Array.isArray(data?.workflow_runs) || !Number.isSafeInteger(data.total_count) ||
+          data.total_count < 0 || data.workflow_runs.length !== Math.min(50, data.total_count)) throw new Error('Laufbuch unlesbar');
       const runs = data.workflow_runs;
       for (const run of runs) {
         if (!run || run.head_branch !== 'main' || !run.status ||
@@ -92,6 +93,10 @@ export async function tick({ storage, fetchFn, token, now = Date.now(), log = co
       const latest = Math.max(0, ...runs.map(run => Date.parse(run.created_at)));
       if (latest && now - latest < target.staleMs) {
         results.push({ workflow: target.file, state: 'frisch' });
+        continue;
+      }
+      if (!dispatchEnabled) {
+        results.push({ workflow: target.file, state: 'dispatch-kandidat' });
         continue;
       }
       phase = 'cooldown-lesen';
@@ -120,7 +125,7 @@ export async function tick({ storage, fetchFn, token, now = Date.now(), log = co
       results.push({ workflow: target.file, state: 'fehler', message, phase, type, ...detail });
     }
   }
-  log.log(JSON.stringify({ component: 'blog-automation-takt', results }));
+  log.log(JSON.stringify({ component: 'blog-automation-takt', mode: dispatchEnabled ? 'aktiv' : 'beobachtung', results }));
   if (results.some(result => result.state === 'fehler')) throw new Error('Taktgeber: mindestens ein Workflow nicht geprüft oder ausgelöst');
   return results;
 }
@@ -128,12 +133,12 @@ export async function tick({ storage, fetchFn, token, now = Date.now(), log = co
 // Healthchecks-URL is a bearer credential. Fixed HTTPS host and UUID path
 // prevent sending it to arbitrary hosts or following redirects. The heartbeat
 // means only that the tick completed; it is NOT a GitHub workflow success.
-export async function monitoredTick({ storage, fetchFn, token, heartbeatUrl, now = Date.now(), log = console }) {
+export async function monitoredTick({ storage, fetchFn, token, heartbeatUrl, now = Date.now(), log = console, dispatchEnabled = false }) {
   if (typeof heartbeatUrl !== 'string' ||
       !/^https:\/\/hc-ping\.com\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(heartbeatUrl)) {
     throw new Error('Monitoring fehlt oder ist ungültig');
   }
-  const results = await tick({ storage, fetchFn, token, now, log });
+  const results = await tick({ storage, fetchFn, token, now, log, dispatchEnabled });
   try {
     const response = await fetchFn(heartbeatUrl, {
       method: 'POST', redirect: 'manual', signal: AbortSignal.timeout(TIMEOUT_MS),
@@ -154,6 +159,7 @@ export class Takt {
     await this.state.blockConcurrencyWhile(() => monitoredTick({
       storage: this.state.storage, fetchFn: fetch, token: this.env.GITHUB_TOKEN,
       heartbeatUrl: this.env.HEALTHCHECKS_URL,
+      dispatchEnabled: this.env.DISPATCH_ENABLED === 'true',
     }));
     return new Response(null, { status: 204 });
   }

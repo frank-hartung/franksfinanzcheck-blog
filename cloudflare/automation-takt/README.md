@@ -4,7 +4,9 @@
 separate Cloudflare Worker ergänzt GitHub-Cron, ersetzt ihn nicht. Alle 20
 Minuten prüft er anhand des GitHub-Laufbuchs die Slot-Wache und den stündlichen
 Bot-Watchdog. Er startet nur bei mindestens 60 bzw. 120 Minuten ohne Lauf einen
-`workflow_dispatch` auf `main`. Der Watchdog bekommt `takt=triage`; die
+`workflow_dispatch` auf `main` – und nur mit `DISPATCH_ENABLED = "true"`.
+Standard ist der Beobachtungsmodus: Er protokolliert `dispatch-kandidat`,
+verbraucht keinen Cooldown und löst keinen GitHub-Workflow aus. Der Watchdog bekommt `takt=triage`; die
 Slot-Wache entscheidet selbst anhand ihrer bestehenden Quote, Gnadenfristen und
 Qualitätsgates, ob ein Content-Workflow nachzuholen ist. Es werden keine Artikel
 direkt veröffentlicht und kein historischer Tag rückdatiert.
@@ -19,8 +21,11 @@ direkt veröffentlicht und kein historischer Tag rückdatiert.
   Neben Node-Tests prüft CI die Request-Erzeugung im echten workerd.
 - Aktiver Workflow und lesbares Laufbuch auf `main` sind Voraussetzung; Fehler,
   deaktivierte Workflows oder ungültige Antworten führen nicht zu Dispatches.
-  Laufende/queued/wartende Läufe unterdrücken eine Auslösung, auch wenn sie
-  hängen. Ein abgeschlossener roter Lauf zählt als Lauf, nicht als Erfolg.
+  Der Worker prüft die erste Seite (bis zu 50 Läufe); ein Widerspruch zur
+  gemeldeten Gesamtzahl macht die Seite unbrauchbar. Laufende/queued/wartende
+  Läufe auf dieser Seite unterdrücken eine Auslösung, auch wenn sie hängen.
+  Die interne Slot-Wache prüft das vollständige Laufbuch des UTC-Tags; bei
+  mehr als 100 Runs oder fremden Branches bleibt die betroffene Linie blind. Ein abgeschlossener roter Lauf zählt als Lauf, nicht als Erfolg.
 - Ein einzelnes Durable Object serialisiert Ticks. Ein vor dem POST dauerhaft
   gespeicherter 40-Minuten-Cooldown begrenzt Duplikate selbst bei unklarem
   POST-Ergebnis. GitHub-Cron kann trotzdem gleichzeitig oder verspätet starten;
@@ -40,46 +45,69 @@ direkt veröffentlicht und kein historischer Tag rückdatiert.
 
 ## Freigabe und Inbetriebnahme
 
-1. Änderungen reviewen, Tests und PR prüfen, auf `main` integrieren. GitHub
-   Actions müssen für beide genannten Workflow-Dateien aktiviert und dispatchbar
-   sein. Kein Secret in Git, Chat, Shell-History oder Log schreiben.
-2. Betreiberseitig einen eng begrenzten GitHub-Zugang für **dieses eine Repo**
-   einrichten: Fine-grained Token mit Repository-Berechtigung **Actions: Read
-   and write** (Laufbuch lesen und Workflow dispatchen). Ablauf und Rotation
-   überwachen; ein ungeeigneter Token darf nicht als funktionsfähig gelten.
-3. Betreiberseitig mit autorisiertem Cloudflare-Konto und installiertem
-   Wrangler vorbereiten; Secret ausschließlich interaktiv setzen:
+1. **Vorabprüfung:** Änderungen reviewen und auf `main` integrieren. Beide
+   Wachen müssen aktiv sein und `workflow_dispatch` unterstützen. Bei
+   Healthchecks.io vorab einen dedizierten Check mit 20 Minuten Intervall,
+   z. B. 40 Minuten Toleranz und verifiziertem Alarmempfänger anlegen.
+2. **Beobachtung freigeben:** Im autorisierten Cloudflare-Konto Tarif und
+   Durable-Object-/Cron-Kontingent prüfen. Für diese Phase reicht ein
+   Fine-grained GitHub-Token mit **Actions: Read** für genau dieses Repository.
+   Von der Repository-Wurzel aus mit der gepinnten Wrangler-Version arbeiten:
 
    ```sh
-   cd cloudflare/automation-takt
-   npx wrangler deploy --dry-run
-   npx wrangler secret put GITHUB_TOKEN
-   npx wrangler secret put HEALTHCHECKS_URL
-   npx wrangler deploy
+   python3 scripts/manifest_guard.py
+   npm ci --ignore-scripts --no-audit --no-fund --prefix tools/wrangler
+   WRANGLER_SEND_METRICS=false tools/wrangler/node_modules/.bin/wrangler deploy \
+     --config cloudflare/automation-takt/wrangler.toml --dry-run
    ```
 
-   Die letzten beiden Befehle verändern Cloudflare und aktivieren den Cron;
-   nur mit Betriebsfreigabe ausführen. Wrangler- und Konto-Version/DO-Tarif
-   im eigenen Umfeld prüfen. Kein Tokenwert als Argument übergeben.
-4. Vor dem Deployment bei Healthchecks.io einen Check mit Intervall 20 Minuten
-   und z. B. 40 Minuten Toleranz anlegen und einen überprüften E-Mail-Alarm
-   zuordnen. Die persönliche Ping-URL (Format `https://hc-ping.com/<UUID>`)
-   ist ein Secret: ausschließlich interaktiv mit `secret put HEALTHCHECKS_URL`
-   eingeben, nie im Chat, Git, Kommandoargument oder Log. Eine ausgelöste und
-   zugestellte Testwarnung muss nachgewiesen werden; ein neuer Check meldet
-   gewöhnlich erst nach dem ersten Signal einen späteren Ausfall.
-5. Worker-Logs und GitHub-Laufbücher unabhängig kontrollieren. Zunächst einen
-   manuellen `workflow_dispatch` der beiden Wachen verifizieren; danach einen
-   echten Scheduler-Ausfall unter kontrollierten Bedingungen nachstellen und
-   prüfen: ein Dispatch, `main`, korrekter Input, erfolgreicher Abschluss,
-   kein Doppel-Dispatch und keine Änderungen außerhalb bestehender Gates.
-   Cloudflare-Cron-Änderungen können verzögert wirksam werden. Ohne diese
-   Live-Abnahme bleibt die Lösung nicht nachgewiesen.
-6. Unabhängige Alarmierung für ausbleibende Ticks, GitHub-Runs und Fehler
-   konfigurieren; Zuständigkeit, Grenzwerte und Tokenrotation dokumentieren.
+   Der Dry-Run schreibt nichts ins Cloudflare-Konto. Danach in der
+   freigegebenen Betreiberumgebung das gleiche Kommando ohne `--dry-run`
+   ausführen, **mit `DISPATCH_ENABLED = "false"`**. Bei einem Erstdeploy
+   sind fehlerhafte Ticks bis zum Setzen beider Secrets möglich; in diesem
+   Zustand gibt es keinen GitHub-Dispatch. Secrets interaktiv setzen:
+
+   ```sh
+   tools/wrangler/node_modules/.bin/wrangler secret put GITHUB_TOKEN \
+     --config cloudflare/automation-takt/wrangler.toml
+   tools/wrangler/node_modules/.bin/wrangler secret put HEALTHCHECKS_URL \
+     --config cloudflare/automation-takt/wrangler.toml
+   ```
+
+   Die Ping-URL `https://hc-ping.com/<UUID>` und der Token sind Secrets:
+   nie in Git, Chat, Kommandoargumenten, Shell-History oder Logs erfassen.
+3. **Beobachtung abnehmen:** Mindestens zwei aufeinanderfolgende Cron-Ticks
+   anhand von Worker-Version, UTC-Zeit, Logmodus `beobachtung`, GitHub-Laufbuch
+   und Healthchecks-Pings abgleichen. Bei natürlicher Funkstille muss
+   `dispatch-kandidat` sichtbar sein, ohne Worker-Dispatch. Den Alarm
+   kontrolliert testen: nach dem ersten Ping den dedizierten Check ohne
+   Pings über Intervall plus Toleranz laufen lassen, Zustellung dokumentieren
+   und anschließend die Rückkehr zu erfolgreichen Pings prüfen. Der
+   Healthcheck darf nicht alleiniger Nachweis für erfolgreiche GitHub-Runs
+   sein; fehlende, hängende und rote Läufe separat überwachen.
+4. **Schreibphase gesondert freigeben:** Erst nach der Beobachtungsabnahme den
+   lesenden Token durch einen Token mit **Actions: Read and write** für genau
+   das Repository ersetzen. Einen zeitlich begrenzten Wiederanlauftest mit
+   Rufbereitschaft vereinbaren. `DISPATCH_ENABLED = "true"` nur in dieser
+   Freigabe deployen. Natürliche Funkstille abwarten oder den Ausfall in einer
+   getrennten Testumgebung nachstellen; produktive Wachen nicht eigens
+   deaktivieren. `dispatch-angenommen` mit GitHub-Run-ID, `main`, korrektem
+   Input und erfolgreichem Abschluss abgleichen. Prüfen, dass im
+   Cooldown-Fenster kein weiterer Worker-Dispatch erfolgt und die
+   Publikationsgates unverändert greifen.
+5. **Dauerbetrieb entscheiden:** Worker-Version, Zeitstempel, Alarmzustellung,
+   GitHub-Run-Links, verantwortliche Person und Token-Ablauf dokumentieren.
+   Fehlende Evidenz oder ein Fehler im Test bedeutet zurück in Beobachtung,
+   kein aktiver Dauerbetrieb. Nach einem Rollback auch den Token auf einen
+   lesenden Zugang zurückstufen; Cron- und Konfigurationsänderungen können
+   verzögert wirksam werden.
 
 ## Rückbau / Störung
 
+Zum Stoppen weiterer GitHub-Auslösungen `DISPATCH_ENABLED = "false"`
+deployen (Beobachtung bleibt aktiv). Bei akutem Risiko zusätzlich zuerst
+den Schreibtoken widerrufen; ein Deploy stoppt keinen bereits angenommenen
+GitHub-Run. Zum vollständigen Rückbau den
 Cron in der Worker-Konfiguration entfernen und erneut deployen oder den Worker
 über das Cloudflare-Dashboard deaktivieren; zusätzlich den GitHub-Token
 widerrufen. GitHub-eigene Schedules bleiben bestehen. Bei 401/403 Token/Rechte,

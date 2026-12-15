@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'cloudflare/automation-takt/**'
+      - 'tools/wrangler/**'
       - 'scripts/manifest_guard.py'
       - 'scripts/slot_wache.py'
       - 'scripts/tests/test_slot_wache.py'
@@ -11,6 +12,7 @@ on:
     branches: [main]
     paths:
       - 'cloudflare/automation-takt/**'
+      - 'tools/wrangler/**'
       - 'scripts/manifest_guard.py'
       - 'scripts/slot_wache.py'
       - 'scripts/tests/test_slot_wache.py'
@@ -28,12 +30,12 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Externen Takt offline simulieren
-        run: node --test cloudflare/automation-takt/test/worker.test.mjs
       - name: Node für Cloudflare-Laufzeit einrichten
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '22'
+      - name: Externen Takt offline simulieren
+        run: node --test cloudflare/automation-takt/test/worker.test.mjs
       - name: Manifest-Wache vor npm ci
         run: |
           python3 scripts/manifest_guard.py --selftest
@@ -44,6 +46,11 @@ jobs:
       - name: Worker in workerd simulieren
         working-directory: cloudflare/automation-takt
         run: node --test test/workerd.test.mjs
+      - name: Worker-Bundle ohne Cloudflare-Zugang prüfen
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund --prefix tools/wrangler
+          WRANGLER_SEND_METRICS=false tools/wrangler/node_modules/.bin/wrangler deploy \
+            --config cloudflare/automation-takt/wrangler.toml --dry-run --outdir "$RUNNER_TEMP/automation-takt"
       - name: Slot-Wache und Selbsttest prüfen
         run: |
           python3 -m unittest scripts.tests.test_slot_wache

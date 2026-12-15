@@ -6,6 +6,9 @@ compatibility_date = "2026-12-01"
 workers_dev = false
 preview_urls = false
 
+[vars]
+DISPATCH_ENABLED = "false" # Erst nach Betriebsfreigabe auf "true" setzen.
+
 [triggers]
 crons = ["*/20 * * * *"]
 
