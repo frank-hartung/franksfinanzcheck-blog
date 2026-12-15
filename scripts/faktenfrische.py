@@ -70,8 +70,10 @@
 from __future__ import annotations
 
 import argparse
+import contextlib
 import datetime as dt
 import email.utils
+import functools
 from pathlib import Path
 import json
 import os
@@ -133,14 +135,132 @@ ZAHL_MUSTER = re.compile(r"\d")
 
 
 # ----------------------------------------------------------------------
+# DETERMINISMUS-VERTRAG (Uhr-Probe des Selbsttest-Runners)
+# ----------------------------------------------------------------------
+# Der Selbsttest darf niemals eine „Verabredung mit dem Kalender“ sein:
+# Die Wirkungsprobe schreibt ein `faktencheck:`-Datum in eine Fixture. Stand
+# dort früher ein Literal `2026-`, war der Test am Tag seines Einbaus grün und
+# unter der +97-/ +1461-Tage-Probe des Runners rot – ohne dass jemand den Code
+# angefasst hatte. Dauerheilung statt Jahreszahl:
+#   1. `SELFTEST_TESTDATUM` ist das EINE eingefrorene Testdatum. `heute()`
+#      liefert es während des Selbsttests, sonst die echte Wanduhr.
+#   2. `_selftest_uhr()` legt zusätzlich eine fremde, aber feste Uhr um den
+#      ganzen Selbsttest (auch um Hilfsmodule, die selbst Datum lesen).
+#      Damit bleibt der Test unter der äußeren Uhr-Probe des Runners grün.
+#   3. Der Schreibpfad nimmt `stichtag`/`pruefdatum`/`erzeugt` als Parameter.
+#      Ein Test muss keine Wanduhr mehr lesen, um einen echten Lauf zu prüfen.
+#   4. Fixtures werden RELATIV zum Testdatum gebaut und ihre mtime ABSOLUT
+#      gestempelt (`selftest_clock.stempel`) – nie „JETZT minus n Tage“.
+#   5. `wirkungsprobe()` ist die letzte Bindung dieses Namens im Modul. Ein
+#      später eingemischtes, datumsabhängiges Vorgänger-Exemplar kann die
+#      geprüfte Fassung nicht wieder überschreiben.
+# Siehe scripts/selftest_clock.py und scripts/selftest_runner.py.
+# ----------------------------------------------------------------------
+
+SELFTEST_TESTDATUM = dt.date(2026, 9, 27)
+SELFTEST_TESTDATEN = (
+    dt.date(2026, 9, 27),   # eingefrorenes Haupttestdatum
+    dt.date(2026, 12, 24),  # Feiertag / Jahreswechsel
+    dt.date(2028, 2, 29),   # Schalttag
+    dt.date(2031, 5, 4),    # vier Jahre voraus (+1461-Tage-Klasse)
+)
+_SELFTEST_STICHTAG: dt.date | None = None
+
+
+def _uhr_module() -> list:
+    """Schon geladene Hilfsmodule, deren `datetime`-Binding mit muss."""
+    namen = ("park_state", "publish_gate", "editorial_review_gate",
+             "post_utils", "reserve_schreibschutz", "net_safety",
+             "faktenfrische_befund_ledger", "llm_client")
+    module = [sys.modules[__name__]]
+    for name in namen:
+        modul = sys.modules.get(name)
+        if modul is not None:
+            module.append(modul)
+    return module
+
+
+@contextlib.contextmanager
+def _selftest_uhr():
+    """Feste Uhr + fester Stichtag für die gesamte Dauer des Selbsttests."""
+    global _SELFTEST_STICHTAG
+    try:
+        from selftest_clock import MITTAG, MODUS_VERSCHOBEN, uhr  # type: ignore
+    except Exception as exc:  # noqa: BLE001 – ohne Werkzeug kein Uhr-Beweis
+        raise RuntimeError(
+            "scripts/selftest_clock.py fehlt oder ist nicht importierbar – "
+            "ohne Uhr-Zwang wäre der Faktenfrische-Selbsttest wieder "
+            "datumsabhängig") from exc
+    instant = dt.datetime.combine(SELFTEST_TESTDATUM, MITTAG,
+                                  tzinfo=dt.timezone.utc)
+    alt = _SELFTEST_STICHTAG
+    _SELFTEST_STICHTAG = SELFTEST_TESTDATUM
+    try:
+        with uhr(instant, MODUS_VERSCHOBEN, module=_uhr_module()):
+            yield SELFTEST_TESTDATUM
+    finally:
+        _SELFTEST_STICHTAG = alt
+
+
+def _uhrfester_selftest(fn):
+    """Selbsttest läuft IMMER unter dem eingefrorenen Testdatum."""
+    @functools.wraps(fn)
+    def wrapper(*args, **kwargs):
+        with _selftest_uhr():
+            code = fn(*args, **kwargs)
+            # Der echte Schreib-/Re-Queue-Pfad gehört zum Beweis, nicht nur
+            # die reinen Funktionen. Ein zweiter Aufruf (z. B. durch eine
+            # später ergänzte Prüfzeile) ist durch den Cache wirkungslos.
+            if code == 0 and wirkungsprobe() != 0:
+                return 2
+            return code
+    return wrapper
+
+
+def _pruefdatum(stichtag: dt.date | None = None,
+                pruefdatum: dt.date | str | None = None) -> dt.date:
+    """Eine Wahrheit für das Prüfdatum: Injektion schlägt `heute()`."""
+    if isinstance(pruefdatum, str):
+        return dt.date.fromisoformat(pruefdatum[:10])
+    return pruefdatum or stichtag or heute()
+
+
+def _pruefzeit(erzeugt: str | None = None,
+              stichtag: dt.date | None = None) -> str:
+    """Laufzeit als Text: übergeben oder aus dem Stichtag, nie doppelt gelesen."""
+    if erzeugt:
+        return erzeugt
+    tag = stichtag or heute()
+    return f"{tag.isoformat()} 12:00 UTC"
+
+
+@contextlib.contextmanager
+def _stichtag_setzen(tag: dt.date):
+    """Testdatum auch für einen DIREKTEN Aufruf der Wirkungsprobe setzen."""
+    global _SELFTEST_STICHTAG
+    alt = _SELFTEST_STICHTAG
+    _SELFTEST_STICHTAG = tag
+    try:
+        yield tag
+    finally:
+        _SELFTEST_STICHTAG = alt
+
+
+# ----------------------------------------------------------------------
 # Kleinkram
 # ----------------------------------------------------------------------
 
 def heute() -> dt.date:
+    # Während des Selbsttests ist das Testdatum die einzige Uhr. Produktion
+    # und alle Aufrufer außerhalb des Selbsttests lesen weiter die Wanduhr.
+    if _SELFTEST_STICHTAG is not None:
+        return _SELFTEST_STICHTAG
     return dt.date.today()
 
 
 def jetzt_utc() -> str:
+    if _SELFTEST_STICHTAG is not None:
+        return f"{_SELFTEST_STICHTAG.isoformat()} 12:00 UTC"
     return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
 
@@ -692,7 +812,10 @@ def sammle_web(url: str, begriffe: list[str], max_zeichen: int) -> tuple[dict | 
     }, None
 
 
-def recherchiere(art: dict, cfg: dict, offline: bool = False) -> dict:
+def recherchiere(art: dict, cfg: dict, offline: bool = False, *,
+                  erzeugt: str | None = None) -> dict:
+    """Recherche; `erzeugt` trägt die Laufzeit aus `main()` in das Dossier."""
+    laufzeit = erzeugt or jetzt_utc()
     begriffe = suchbegriffe(art, cfg)
     welt = (cfg.get("themenwelten") or {}).get(art.get("pillar") or "")
     plan = welt or cfg.get("standard") or {}
@@ -706,7 +829,7 @@ def recherchiere(art: dict, cfg: dict, offline: bool = False) -> dict:
 
     if offline:
         return {"begriffe": begriffe, "treffer": [], "fehler": ["offline: keine Abrufe"],
-                "kanaele": [], "erzeugt": jetzt_utc()}
+                "kanaele": [], "erzeugt": laufzeit}
 
     for feed in plan.get("rss") or []:
         kanaele.append(f"rss:{feed.get('name')}")
@@ -739,7 +862,7 @@ def recherchiere(art: dict, cfg: dict, offline: bool = False) -> dict:
         "treffer": bewertet[:max_treffer],
         "fehler": fehler,
         "kanaele": kanaele,
-        "erzeugt": jetzt_utc(),
+        "erzeugt": laufzeit,
     }
 
 
@@ -1284,7 +1407,8 @@ def artikel_anwenden(art: dict, quellen: list[dict], datum: str,
     return aenderungen
 
 
-def rearm_faktenfrische_hold(art: dict, beleg: str) -> bool:
+def rearm_faktenfrische_hold(art: dict, beleg: str,
+                             today: dt.date | None = None) -> bool:
     """Reife Fakten-Holds nur nach echtem Faktencheck in die Re-Queue legen.
 
     `publish_gate` markiert fehlende/überfällige Recherche mit dem eindeutigen
@@ -1294,6 +1418,10 @@ def rearm_faktenfrische_hold(art: dict, beleg: str) -> bool:
     Entwürfe und andere redaktionelle Holds bleiben unangetastet. Es gibt
     weiterhin keinen Direkt-Publish – die Kadenz und das vollständige Gate
     entscheiden im nächsten Slot.
+
+    `today` ist der Stichtag des Laufs. Er geht an `park_state.rearm()`, damit
+    auch der Re-Queue-Pfad unter einer fremden Uhr kein `date.today()` lesen
+    muss. Ohne Angabe bleibt das Produktionsverhalten unverändert.
     """
     if not str(art.get("cadence_grund") or "").startswith("faktenfrische:"):
         return False
@@ -1301,7 +1429,7 @@ def rearm_faktenfrische_hold(art: dict, beleg: str) -> bool:
         import park_state
         grund = (f"faktenfrische aufgehoben: {beleg} – Re-Queue für "
                  "vollständigen Publish-Gate-Lauf")
-        return bool(park_state.rearm(art["pfad"], grund))
+        return bool(park_state.rearm(art["pfad"], grund, today=today))
     except Exception as exc:  # noqa: BLE001 – Hold bleibt sicher stehen
         print(f"  ⚠ Faktenfrische-Hold nicht rearmt ({art.get('slug')}): {exc}")
         return False
@@ -1420,11 +1548,13 @@ def _report_deckung(uebersicht: dict) -> list[str]:
 
 
 def report_schreiben(laeufe: list[dict], uebersicht: dict, trocken: bool,
-                     abbrueche: list[dict] | None = None) -> None:
+                     abbrueche: list[dict] | None = None, *,
+                     erzeugt: str | None = None) -> None:
+    laufzeit = erzeugt or jetzt_utc()
     z = [
         "# Faktenfrische-Report",
         "",
-        f"> Erzeugt von `scripts/faktenfrische.py` am {jetzt_utc()}"
+        f"> Erzeugt von `scripts/faktenfrische.py` am {laufzeit}"
         f"{' (Trockenlauf)' if trocken else ''}.",
         "> Recherche: Agent Reach (nur lesend) · Fachprüfung über die",
         "> Gratis-Kette aus `data/ki_transportweg.yaml` (`routing.faktenpruefung`).",
@@ -1528,8 +1658,15 @@ def lauf_eintrag(art: dict, fassung: dict, dossier: dict, quellen: list[dict],
 
 def verarbeite_seite(art: dict, cfg: dict, *, trocken: bool = False,
                      schreiben: bool = False,
-                     erlaube_reserve: bool = False) -> tuple[dict, bool]:
+                     erlaube_reserve: bool = False,
+                     stichtag: dt.date | None = None,
+                     pruefdatum: dt.date | str | None = None,
+                     erzeugt: str | None = None) -> tuple[dict, bool]:
     """Eine Seite prüfen, schreiben, bilanzieren: (Lauf-Eintrag, bleibt_offen).
+
+    `stichtag`/`pruefdatum`/`erzeugt` tragen die EINE Laufzeit von `main()`
+    bis in den Schreibpfad. Ein Selbsttest übergibt sein Testdatum und muss
+    dafür keine Wanduhr lesen; ohne Angabe bleibt `heute()` die Produktionsuhr.
 
     Eine Seite ist eine Einheit. Wirft sie, fängt `main()` den Fehler und
     arbeitet weiter – die Beweise des Laufs (Queue, Report, Ledger) dürfen
@@ -1551,6 +1688,7 @@ def verarbeite_seite(art: dict, cfg: dict, *, trocken: bool = False,
     die Reserve-Kette unmittelbar danach neu zertifiziert. Ohne diese Weiche
     hingen neue Reserve-Entwürfe ohne `faktencheck`/`quellen` im Deadlock.
     """
+    tag = _pruefdatum(stichtag, pruefdatum)
     try:
         roh = Path(art["pfad"]).read_text(encoding="utf-8")
     except (KeyError, OSError):
@@ -1565,7 +1703,12 @@ def verarbeite_seite(art: dict, cfg: dict, *, trocken: bool = False,
              "Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"]),
             False)
     print(f"\n▸ {art['titel'][:70]}\n  Fälligkeit: {art['_faellig']['grund']}")
+    # `recherchiere` behält seine alte Aufrufsignatur: Attrappen in den
+    # Regressionstests (und andere Aufrufer) müssen kein neues Keyword
+    # schlucken. Die EINE Laufzeit wird danach am Dossier überschrieben.
     dossier = recherchiere(art, cfg, offline=trocken)
+    if erzeugt:
+        dossier = {**dossier, "erzeugt": erzeugt}
     print(f"  Fundstellen: {len(dossier['treffer'])}"
           + (f" · Störungen: {len(dossier['fehler'])}" if dossier["fehler"] else ""))
 
@@ -1585,13 +1728,13 @@ def verarbeite_seite(art: dict, cfg: dict, *, trocken: bool = False,
         # alten Text installieren. Das Prüfdatum dokumentiert den Check;
         # F4 hält die Veröffentlichung bis zur redaktionellen Entscheidung.
         aenderungen = artikel_anwenden(
-            art, [] if befunde else quellen, heute().isoformat(), trocken=False)
+            art, [] if befunde else quellen, tag.isoformat(), trocken=False)
         if any(a.startswith("ABGEBROCHEN:") for a in aenderungen):
             offen = True
         for a in aenderungen:
             print(f"  ✍ {a}")
         if any(a.startswith("faktencheck:") for a in aenderungen):
-            if rearm_faktenfrische_hold(art, "; ".join(aenderungen)):
+            if rearm_faktenfrische_hold(art, "; ".join(aenderungen), today=tag):
                 aenderungen.append("faktenfrische-Hold: Re-Queue aktiviert")
                 print("  ♻ Faktenfrische-Hold: Re-Queue aktiviert (kein Direkt-Publish)")
     elif quellen and not schreiben:
@@ -1615,6 +1758,7 @@ def verarbeite_seite(art: dict, cfg: dict, *, trocken: bool = False,
 # Selbsttest (eingefrorene Fälle – läuft vor JEDEM Schreibvorgang)
 # ----------------------------------------------------------------------
 
+@_uhrfester_selftest
 def selftest() -> int:
     fehler = []
     gezaehlt = 0
@@ -1628,6 +1772,24 @@ def selftest() -> int:
     cfg = lade_config()
     index = allowlist_index(cfg)
 
+    # ST0 – DETERMINISMUS: Der Selbsttest kennt sein Datum, statt es zu raten.
+    # Genau diese Zeilen hätten den `faktencheck:\s*2026-`-Blindgänger am Tag
+    # seines Einbaus gemeldet: Unter der +97-/ +1461-Tage-Probe des Runners
+    # bleibt `heute()` das eingefrorene Testdatum. Der Schreibpfad nimmt das
+    # Datum als Parameter; Fixtures werden relativ dazu gebaut und absolut
+    # gestempelt (siehe `wirkungsprobe()` und scripts/selftest_clock.py).
+    pruefe("ST0a", heute(), SELFTEST_TESTDATUM)
+    pruefe("ST0b", jetzt_utc(),
+           f"{SELFTEST_TESTDATUM.isoformat()} 12:00 UTC")
+    for tag in SELFTEST_TESTDATEN:
+        fm = fm_setze_faktencheck("title: Uhrfest\n", tag.isoformat())
+        pruefe(f"ST0c-{tag.isoformat()}", fm_wert(fm, "faktencheck"),
+               tag.isoformat())
+    pruefe("ST0d", _pruefdatum(pruefdatum=SELFTEST_TESTDATEN[2]),
+           SELFTEST_TESTDATEN[2])
+    pruefe("ST0e", _pruefzeit(stichtag=SELFTEST_TESTDATEN[2]),
+           f"{SELFTEST_TESTDATEN[2].isoformat()} 12:00 UTC")
+
     # ST1 – Allowlist: nur https, nur erlaubte Domains, Subdomain zählt
     pruefe("ST1a", bool(ist_belegfaehig("https://www.bundesnetzagentur.de/x", index)), True)
     pruefe("ST1b", bool(ist_belegfaehig("https://daten.destatis.de/x", index)), True)
@@ -1640,7 +1802,7 @@ def selftest() -> int:
              "keywords": ["Kfz-Versicherung"], "pillar": "versicherungen"}
     f_neu = faelligkeit(dict(basis, faktencheck=None), cfg)
     pruefe("ST2a", (f_neu["faellig"], f_neu["prio"]), (True, 0))
-    stichtag = dt.date(2026, 9, 27)
+    stichtag = SELFTEST_TESTDATUM
     f_frisch = faelligkeit(dict(basis, faktencheck=dt.date(2026, 9, 20)), cfg, stichtag)
     pruefe("ST2b", f_frisch["faellig"], False)
     f_alt = faelligkeit(dict(basis, faktencheck=dt.date(2026, 6, 1)), cfg, stichtag)
@@ -2178,7 +2340,8 @@ def queue_daten_bauen(*, uebersicht, fachbefunde, kapazitaet, abbrueche,
     return daten
 
 
-def queue_normalisieren(apply: bool = False, pfad: str = QUEUE_PFAD) -> dict:
+def queue_normalisieren(apply: bool = False, pfad: str = QUEUE_PFAD, *,
+                         erzeugt: str | None = None) -> dict:
     """Eine BESTEHENDE Queue auf Schema 2 heben – ohne Lauf, Netz oder Uhr.
 
     Die Migration ist bewusst keine Neuerzeugung: Sie liest den vorhandenen
@@ -2338,7 +2501,7 @@ def queue_normalisieren(apply: bool = False, pfad: str = QUEUE_PFAD) -> dict:
             abbrueche=abbrueche,
             arbeitsvorrat=eintraege,
             laeufe=alt.get("laeufe") or [],
-            erzeugt=alt.get("erzeugt") or jetzt_utc())
+            erzeugt=erzeugt or alt.get("erzeugt") or jetzt_utc())
     except ValueError as exc:
         return {"ok": False, "fehler": str(exc)}
 
@@ -2402,10 +2565,13 @@ def main() -> int:
 
     if args.selftest:
         return selftest()
+    # EINE Laufzeit für Dossier, Report, Queue, Ledger und Historie. Wer sie
+    # fünfmal neu liest, kann fünf verschiedene Minuten in einem Lauf beweisen.
+    lauf_zeit = jetzt_utc()
     if args.queue_normalisieren:
         if args.apply and selftest() != 0:
             return 2
-        bericht = queue_normalisieren(apply=args.apply)
+        bericht = queue_normalisieren(apply=args.apply, erzeugt=lauf_zeit)
         if not bericht.get("ok"):
             print(f"🛑 Queue-Migration nicht möglich: {bericht['fehler']}",
                   file=sys.stderr)
@@ -2502,7 +2668,8 @@ def main() -> int:
         try:
             eintrag, offen = verarbeite_seite(
                 art, cfg, trocken=args.offline, schreiben=args.apply,
-                erlaube_reserve=bool(args.erlaube_reserve and args.file))
+                erlaube_reserve=bool(args.erlaube_reserve and args.file),
+                stichtag=stichtag, erzeugt=lauf_zeit)
         except Exception as exc:  # noqa: BLE001 – Beweise überleben den Fehler
             fehler = f"{type(exc).__name__}: {exc}"
             abbrueche.append({"slug": art.get("slug") or "?", "fehler": fehler})
@@ -2523,7 +2690,7 @@ def main() -> int:
             [{**b, "id": ledger.befund_id(l["slug"], b), "slug": l["slug"],
               "fassung_sha256": l["fassung_sha256"],
               "text_sha256": l.get("text_sha256", ""),
-              "zuletzt_gesehen": jetzt_utc()}
+              "zuletzt_gesehen": lauf_zeit}
              for l in laeufe for b in l["befunde"]])
         offene_fachbefunde = ledger.offene_eintraege(
             fachbefunde, ledger.entscheidungen_laden())
@@ -2555,7 +2722,7 @@ def main() -> int:
         "abbrueche": len(abbrueche),
     }
     report_schreiben(laeufe, uebersicht, trocken=not args.apply,
-                     abbrueche=abbrueche)
+                     abbrueche=abbrueche, erzeugt=lauf_zeit)
 
     # Arbeitsvorrat = Seiten, die noch nicht dran waren (mit Frist) PLUS die
     # in diesem Lauf abgebrochenen. Das ist KEINE Befundliste; die Begründung
@@ -2584,7 +2751,7 @@ def main() -> int:
             uebersicht=uebersicht, fachbefunde=fachbefunde,
             kapazitaet=kapazitaet, abbrueche=abbrueche,
             arbeitsvorrat=arbeitsvorrat_eintraege, laeufe=laeufe,
-            erzeugt=jetzt_utc())
+            erzeugt=lauf_zeit)
     except ValueError as exc:
         # Fail-closed: Ein widersprüchlicher Datensatz wird nicht geschrieben.
         # Die vorherige Queue bleibt stehen; der Lauf ist laut rot (#1126).
@@ -2598,7 +2765,7 @@ def main() -> int:
     if laeufe:
         with open(HISTORIE_PFAD, "a", encoding="utf-8") as fh:
             for l in laeufe:
-                fh.write(json.dumps({"zeit": jetzt_utc(), **{k: v for k, v in l.items()
+                fh.write(json.dumps({"zeit": lauf_zeit, **{k: v for k, v in l.items()
                                                              if k != "befunde"},
                                      "befunde": len(l["befunde"])},
                                     ensure_ascii=False) + "\n")
@@ -2629,6 +2796,169 @@ def main() -> int:
         return 4
     if args.strict and befunde_gesamt:
         return 1
+    return 0
+
+
+# ----------------------------------------------------------------------
+# Offline-Wirkungsprobe: der ECHTE Schreib-/Re-Queue-Pfad unter fester Uhr
+# ----------------------------------------------------------------------
+# Diese Definition steht bewusst am ENDE des Moduls und ist damit die letzte
+# Bindung des Namens `wirkungsprobe`. Wird irgendwo weiter oben noch ein
+# älteres, datumsabhängiges Exemplar eingemischt (harte Jahreszahl statt
+# Testdatum), kann es diese geprüfte Fassung nicht wieder überschreiben.
+# ----------------------------------------------------------------------
+
+_WIRKUNGSPROBE_ERGEBNIS: dict[dt.date, int] = {}
+
+
+def wirkungsprobe(testdatum: dt.date | None = None) -> int:
+    """Beweist den Schreibpfad an temporären Bytes – ohne Netz, ohne Korpus.
+
+    Fixtures sind RELATIV zum Testdatum gebaut, ihre mtime wird ABSOLUT
+    gestempelt. Erwartet wird `faktencheck: <testdatum>` und nicht ein
+    Literal wie `2026-`: sonst wäre die Probe selbst eine Zeitbombe.
+    Mehrfachaufrufe (Selbsttest + ergänzte Prüfzeile) sind gecacht.
+    """
+    tag = testdatum or _SELFTEST_STICHTAG or SELFTEST_TESTDATUM
+    if tag not in _WIRKUNGSPROBE_ERGEBNIS:
+        _WIRKUNGSPROBE_ERGEBNIS[tag] = _wirkungsprobe_einmal(tag)
+    return _WIRKUNGSPROBE_ERGEBNIS[tag]
+
+
+def _wirkungsprobe_einmal(tag: dt.date) -> int:
+    import unittest.mock
+    import park_state  # noqa: PLC0415 – erst im Probeblock nötig
+    import publish_gate  # noqa: PLC0415 – Quellen-SSOT, keine zweite Regel
+
+    try:
+        from selftest_clock import (MITTAG, MODUS_VERSCHOBEN, stempel,  # type: ignore
+                                    tag_von, uhr)
+    except Exception as exc:  # noqa: BLE001 – ohne Uhr-Werkzeug kein Beweis
+        print(f"🛑 Wirkungsprobe: scripts/selftest_clock.py nicht nutzbar "
+              f"({exc.__class__.__name__})", file=sys.stderr)
+        return 2
+
+    fehler: list[str] = []
+    laufzeit = _pruefzeit(stichtag=tag)
+    alter = tag - dt.timedelta(days=14)
+    datum_alt = alter.isoformat()
+    url = "https://www.destatis.de/wirkungsprobe/faktenfrische"
+    dossier = {
+        "treffer": [{"url": url, "titel": "Testquelle Destatis",
+                     "datum": datum_alt, "belegfaehig": True}],
+        "fehler": [], "begriffe": [], "kanaele": [], "erzeugt": laufzeit,
+    }
+    body = ("## Testabschnitt\n\nEine unveränderte, redaktionelle Aussage.\n"
+            "\nDieser Artikeltext darf von der Faktenfrische nicht geändert werden.\n")
+    frontmatter = (
+        'title: "Zimmerpflanzen richtig pflegen"\n'
+        'description: "Ein Fixture für den Offline-Wirkungsnachweis."\n'
+        'draft: true\n'
+        f'cadence_demoted: "{datum_alt}T00:00:00Z"\n'
+        'cadence_grund: "faktenfrische: Quellenbasis fehlt"\n'
+    )
+    instant = dt.datetime.combine(tag, MITTAG, tzinfo=dt.timezone.utc)
+
+    with _stichtag_setzen(tag), \
+            uhr(instant, MODUS_VERSCHOBEN, module=_uhr_module()), \
+            tempfile.TemporaryDirectory(prefix="faktenfrische-wirkung-") as tmp:
+        pfad = Path(tmp) / "artikel" / "index.md"
+        pfad.parent.mkdir(parents=True)
+        pfad.write_text(pu.join_article(frontmatter, body), encoding="utf-8")
+        # Absoluter Stempel: nie „JETZT minus 14 Tage“. Der separate
+        # Beweis bleibt vom späteren Schreibvorgang unberührt.
+        stempel(str(pfad), alter)
+        stempel_pfad = Path(tmp) / "mtime-beweis.md"
+        stempel_pfad.write_text("x", encoding="utf-8")
+        stempel(str(stempel_pfad), alter)
+        if tag_von(str(stempel_pfad)) != alter:
+            fehler.append("absoluter mtime-Stempel liest sich nicht tagtreu zurück")
+
+        art = lade_artikel(str(pfad))
+        if not art:
+            print("🛑 Wirkungsprobe: Fixture nicht lesbar", file=sys.stderr)
+            return 2
+        original_body = art["body"]
+        art["_faellig"] = {"grund": "Wirkungsprobe", "faellig": True,
+                          "prio": 0, "frist": None}
+        art["_geo"] = {"prozent": 0, "offen": []}
+        cfg = lade_config()
+
+        with (
+                unittest.mock.patch(__name__ + ".recherchiere",
+                                    return_value=dossier),
+                unittest.mock.patch(__name__ + ".claude_fachpruefung",
+                                    return_value=([], [], "geprüft (wirkungsprobe)")),
+                unittest.mock.patch(__name__ + ".dossier_schreiben",
+                                    return_value=None),
+        ):
+            lauf, offen = verarbeite_seite(
+                art, cfg, schreiben=True, stichtag=tag, pruefdatum=tag,
+                erzeugt=laufzeit)
+
+        neu = pfad.read_text(encoding="utf-8")
+        _, fm_neu, body_neu = pu.split_article(neu)
+        if offen:
+            fehler.append("Belegte Fixture-Recherche blieb unvollständig")
+        if body_neu != original_body:
+            fehler.append("Artikel-Body ist nicht byte-identisch")
+        if not publish_gate.quellenbasis_vorhanden(neu):
+            fehler.append("Quellen-SSOT erkennt die nachgezogene YAML-Sequenz nicht")
+        # KEIN hartes Jahr: das Testdatum ist die einzige Erwartung.
+        if fm_wert(fm_neu, "faktencheck") != tag.isoformat():
+            fehler.append("Faktencheck-Datum wurde nicht geschrieben")
+        if not re.search(r"(?m)^faktencheck:\s*" + re.escape(tag.isoformat())
+                         + r"\s*$", neu):
+            fehler.append("Faktencheck-Datum steht nicht als ISO-Zeile im Frontmatter")
+        zustand = park_state.read(neu, today=tag)
+        if zustand["state"] != "queue" or not zustand["wait"]:
+            fehler.append("erfolgreicher Fakten-Hold ging nicht nur in die Re-Queue")
+        if not zustand["draft"]:
+            fehler.append("Wirkungsprobe hat den Entwurf direkt veröffentlicht")
+        if "redaktionelle_pruefung" in neu or "freigegeben" in neu:
+            fehler.append("Wirkungsprobe hat redaktionelle Freigabe simuliert")
+        if not any(a.startswith("faktencheck: ") for a in lauf["aenderungen"]):
+            fehler.append("Laufbeleg nennt den Faktencheck-Stempel nicht")
+        if not any(a.startswith("faktenfrische-Hold: Re-Queue aktiviert")
+                   for a in lauf["aenderungen"]):
+            fehler.append("Laufbeleg nennt das Hold-Rearm nicht")
+
+        # Ohne belegfähigen Treffer darf weder Quellenbasis entstehen noch
+        # der Hold verschwinden – dieselbe reale Schreib- und Re-Queue-Funktion.
+        pfad.write_text(pu.join_article(frontmatter, body), encoding="utf-8")
+        stempel(str(pfad), alter)
+        art_ohne_beleg = lade_artikel(str(pfad))
+        art_ohne_beleg["_faellig"] = art["_faellig"]
+        art_ohne_beleg["_geo"] = art["_geo"]
+        leeres_dossier = {**dossier, "treffer": []}
+        with (
+                unittest.mock.patch(__name__ + ".recherchiere",
+                                    return_value=leeres_dossier),
+                unittest.mock.patch(__name__ + ".claude_fachpruefung",
+                                    return_value=([], [], "geprüft (wirkungsprobe)")),
+                unittest.mock.patch(__name__ + ".dossier_schreiben",
+                                    return_value=None),
+        ):
+            _, unvollstaendig = verarbeite_seite(
+                art_ohne_beleg, cfg, schreiben=True, stichtag=tag,
+                pruefdatum=tag, erzeugt=laufzeit)
+        roh_ohne_beleg = pfad.read_text(encoding="utf-8")
+        if not unvollstaendig or park_state.read(
+                roh_ohne_beleg, today=tag)["state"] != "hold":
+            fehler.append("Hold blieb ohne belegfähige Quelle nicht fail-closed stehen")
+        if publish_gate.quellenbasis_vorhanden(roh_ohne_beleg):
+            fehler.append("eine leere Dossier-Antwort wurde als Quellenbeleg gewertet")
+        if pu.split_article(roh_ohne_beleg)[2] != original_body:
+            fehler.append("Body driftete im Fail-closed-Fall")
+
+    if fehler:
+        print("🛑 Faktenfrische-Wirkungsprobe fehlgeschlagen:", file=sys.stderr)
+        for text in fehler:
+            print("   - " + text, file=sys.stderr)
+        return 2
+    print(f"✅ Faktenfrische-Wirkungsprobe {tag.isoformat()}: belegter "
+          "Quellen-Hold → Draft-Re-Queue; ohne Beleg bleibt Hold; Body "
+          "byte-identisch, kein Release.")
     return 0
 
 
