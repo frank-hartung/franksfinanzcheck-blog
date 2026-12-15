@@ -177,6 +177,7 @@ nicht, was richtig ist (das prüft die Redaktion, nicht das Modell).
 ## Weitere Einstiege
 
 - Startseite: {BASE_URL}/
+- Einfacher Einstieg (Neu hier, ohne Vorwissen): {BASE_URL}/start/
 - Blog-Übersicht: {BASE_URL}/posts/
 - Ratgeber-Übersicht: {BASE_URL}/pillar/
 - Sitemap (maschinenlesbar): {BASE_URL}/sitemap.xml
