@@ -1,5 +1,5 @@
-generated_at: '2026-12-14T20:00:05Z'
-day: '2026-12-14'
+generated_at: '2026-12-15T23:48:24Z'
+day: '2026-12-15'
 mode: deterministic
 teams:
   trending:
@@ -251,62 +251,61 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: Die besten Mietwagen-Anbieter für junge Fahrer
+  - topic: Finanzielle Unabhängigkeit mit einfachen Schritten
+    pillar: frugalismus
+    signal: niche_hook
+    source: topics:Finanzielle Unabhängigkeit mit einfachen Schritten
+    score: 0.55
+    keywords:
+    - Finanzielle Unabhängigkeit
+    - Schritte
+    - Freiheit
+  - topic: Mietwagen-Verträge vor dem Urlaub checken
     pillar: mietwagen
     signal: niche_hook
-    source: topics:Die besten Mietwagen-Anbieter für junge Fahrer
+    source: topics:Mietwagen-Verträge vor dem Urlaub checken
     score: 0.55
     keywords:
-    - Mietwagen-Anbieter
-    - junge Fahrer
-    - Mietwagen-Tarife
-  - topic: 'Grundlast messen: Wo dein Strom nachts hingeht'
-    pillar: strom-sparen
+    - Mietwagen
+    - Verträge
+    - Urlaub
+  - topic: 'Schufa-Eintrag löschen lassen: So gehst du richtig vor'
+    pillar: konto-karten
     signal: niche_hook
-    source: 'topics:Grundlast messen: Wo dein Strom nachts hingeht'
+    source: 'topics:Schufa-Eintrag löschen lassen: So gehst du richtig vor'
     score: 0.55
     keywords:
-    - Grundlast Strom
-    - Stromverbrauch nachts
-    - Zähler beobachten
-  - topic: Heizperiode vorbereiten im Spätsommer
-    pillar: strom-sparen
-    signal: niche_hook
-    source: topics:Heizperiode vorbereiten im Spätsommer
-    score: 0.55
-    keywords:
-    - Heizperiode vorbereiten im Spätsommer
-    - Gasrechnung senken
-    - Heizkosten sparen
-    - Herbst Vorbereitung
-    - Heizung prüfen
-  - topic: Internet-Speed optimieren mit dem richtigen Router
+    - Schufa Eintrag löschen
+    - Negativeintrag entfernen
+    - Bonität verbessern
+  - topic: 'Streaming-Qualität: Wie viel Bandbreite du wirklich brauchst'
     pillar: internet-dsl
     signal: niche_hook
-    source: topics:Internet-Speed optimieren mit dem richtigen Router
+    source: 'topics:Streaming-Qualität: Wie viel Bandbreite du wirklich brauchst'
     score: 0.55
     keywords:
-    - Internet-Speed
-    - Router
-    - Optimieren
-  - topic: Mietwagen-Fallen im Urlaub vermeiden
-    pillar: mietwagen
-    signal: niche_hook
-    source: topics:Mietwagen-Fallen im Urlaub vermeiden
-    score: 0.55
-    keywords:
-    - Mietwagen Tipps
-    - Urlaub Mietwagen
-    - Reisekosten sparen
-  - topic: 'Stromtarif für Wärmepumpe: So sparst du beim Heizen'
+    - Streaming Bandbreite
+    - Internetgeschwindigkeit
+    - Streaming ruckelt
+  - topic: 'Strom-Nachzahlung vermeiden: So berechnest du die richtigen Abschläge'
     pillar: strom-sparen
     signal: niche_hook
-    source: 'topics:Stromtarif für Wärmepumpe: So sparst du beim Heizen'
+    source: 'topics:Strom-Nachzahlung vermeiden: So berechnest du die richtigen Abschläge'
     score: 0.55
     keywords:
-    - Wärmepumpen-Tarif
-    - Stromtarif Heizen
-    - Heizkosten senken
+    - Strom Nachzahlung vermeiden
+    - Stromabschlag berechnen
+    - Abschlag zu niedrig
+    - Nachzahlung Strom
+  - topic: 'Umzug: Diese Versicherungen und Verträge musst du ummelden'
+    pillar: versicherungen
+    signal: niche_hook
+    source: 'topics:Umzug: Diese Versicherungen und Verträge musst du ummelden'
+    score: 0.55
+    keywords:
+    - Umzug Checkliste
+    - Verträge ummelden
+    - Umzug sparen
 live_web:
   enabled: false
   findings: []
