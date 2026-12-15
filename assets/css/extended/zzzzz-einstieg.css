@@ -183,11 +183,24 @@
   line-height: 1.55;
 }
 .ff-einstieg-hinweis strong { font-weight: 800; }
+/* Textlink in der Leiste: IMMER unterstrichen (nicht nur Farbe, WCAG
+   1.4.1) + Farbe mit Flächen-Kontrast. Dark überschreibt PaperMods
+   unterstrichlosen Grau-Link (Axe `link-in-text-block` am 15.12.2026:
+   1.26:1 zum Umgebungstext – der einzige Rote der E2E-Suite). */
+.ff-einstieg-hinweis a {
+  color: var(--ff-emerald-dark);     /* 9.6:1 auf #EAF4EF */
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 
 :root[data-theme="dark"] .ff-einstieg-hinweis {
   color: #f1f5f2;
   background: color-mix(in srgb, var(--ff-emerald) 16%, var(--theme));
   border-color: rgba(171, 221, 196, .24);
+}
+:root[data-theme="dark"] .ff-einstieg-hinweis a {
+  color: var(--ff-emerald-bright);   /* 8.5:1 auf der dunklen Leisten-Fläche */
 }
 
 @media (max-width: 720px) {
