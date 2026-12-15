@@ -111,3 +111,43 @@ abgelehnt, sondern nie angeboten.
 * `reserve_custody.rueckholbar(Quellen-Fund)` → `True`, Beweis `faktenfrische.py`.
 * `publish_gate.quellenbasis_vorhanden`: kfz-Artikel jetzt `True`; repo-weit 123 Artikel mit `quellen:`-Schlüssel, **0** falsch-negativ.
 * Teststand: `test_publish_gate_quellen` 12 · `test_faktenfrische_reserve_erzwingung` 11 · `test_reserve_quarantine_reklassifizierung` 6 · `test_ki_autopilot` 31 · Residuat 440/440.
+
+---
+
+## 6. Nachtrag 15.12.2026: Der YMYL-Hold als EIGENER Zustand
+
+**Vorfall (eigener Vorgang, nicht Teil von Abschnitt 1–5).** Der
+YMYL-Rückhalt (`hochrisiko_rueckhalt.py`) setzte am 15.12.2026 01:42Z drei
+kuratierte Artikel auf `draft: true` mit
+`cadence_grund: „ki-autopilot-rueckhalt …"`. Das ist ein **bewusster Zustand**
+mit benanntem Pfad zurück (`editorial_review_gate --seal`), kein Entwurf.
+
+Zwei Register lasen ihn dennoch als „Entwurf":
+
+| Register | Befund | Folge |
+|---|---|---|
+| `rollen_katalog.py` | R3 „Entwurf im Katalog" | `--selftest` Exit 2 · `uebernehmen()` verweigerte die Kannibalisierungs-Map |
+| `pillar_wiedervorlage.py` | W11 „Entwurf verlinkt" | tägliches `blog-health-daily` rot · `test_versicherungs_cluster_verlinkung` rot |
+
+**Verortung:** `origin/main` (`5effe01`) identisch rot → **vorbestehend**, keine
+Rückwirkung des Startauswahl-Fixes. 37 Tests → 4 Fail + 1 Error, alle aus
+dieser einen Ursache. Der Bestand war korrekt; die Lesart der Wachen nicht.
+
+**Entscheidung.** Ein dokumentierter Hold ist ein eigener Zustand und wird
+als solcher geführt – nicht als Entwurf, nicht als Fehler. Heilung an der
+Ursache:
+
+1. `park_state` wird SSOT: `YMYL_HOLD_MARKER`, `ist_hold()`, `ist_ymyl_hold()`,
+   `--selftest` (6 Zustände eindeutig). `hochrisiko_rueckhalt.GRUND_PREFIX`
+   ist derselbe Marker (kein zweiter, abstempelnder String mehr).
+2. `rollen_katalog` R3 und `pillar_wiedervorlage` R2/W11 greifen nur für
+   `draft: true` **ohne** Hold; das Urteil zählt `gehalten`.
+3. `render-link.html` behält die Grabschicht: Hold → Klartext, keine tote
+   Adresse; der Link lebt nach Aufhebung der Sperre von selbst.
+4. Beweis: `test_park_state_hold` 13 (inkl. Template-Vertrag), Hold-Fälle in
+   drei Testdateien, `park_state` in `governance_contract.GUARDS` (C6).
+
+**Grenze.** Die dreien Hold-Artikel werden dadurch **nicht** live: Sie bleiben
+`draft: true`, bis die Fachprüfung (`editorial_review_gate --seal`) sie
+freigibt. Die Heilung ändert keinen Fließtext und hebt keine Sperre auf –
+sie räumt nur die Falschmeldung weg, die den Bestand rot machte.
