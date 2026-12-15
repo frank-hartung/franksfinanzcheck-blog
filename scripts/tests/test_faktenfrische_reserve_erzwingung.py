@@ -29,9 +29,16 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import faktenfrische as ff  # noqa: E402
 
+# Uhr-Bombe (15.12.2026): Diese Fixtures hatten ein festes
+# `faktencheck: 2026-12-10` und behaupteten „nicht fällig“. Die Uhr-Probe
+# (selftest_clock) stellte die Uhr um +97 Tage → 103 Tage alt → 6 Tests rot,
+# ohne dass Code oder Bestand sich änderten. Der Stichtag ist jetzt
+# ausdrücklich und wird an jede Fristen-Rechnung durchgereicht.
+PROBETAG = dt.date(2026, 12, 14)
+
 
 def _artikel(slug: str = "2026-12-14-x", *,
-             faktencheck=dt.date(2026, 12, 10)) -> dict:
+             faktencheck=PROBETAG - dt.timedelta(days=4)) -> dict:
     """Ein frischer Entwurf: faktencheck liegt 4 Tage zurück → NICHT fällig."""
     return {
         "slug": slug,
@@ -54,16 +61,16 @@ class ArbeitsvorratErzwingungTests(unittest.TestCase):
 
     def test_nicht_faellig_ohne_erzwingung_nicht_im_lauf(self):
         art = _artikel()
-        f = ff.faelligkeit(art, self.cfg)
+        f = ff.faelligkeit(art, self.cfg, PROBETAG)
         self.assertFalse(f["faellig"], "Fixture muss nicht fällig sein")
         kandidaten, vorlauf, halte, luecken, werte = ff.arbeitsvorrat(
-            [art], self.cfg, vorlauf_tage=7, erzwinge=False)
+            [art], self.cfg, PROBETAG, vorlauf_tage=7, erzwinge=False)
         self.assertEqual([], kandidaten)
 
     def test_erzwingung_nimmt_die_einzeldatei(self):
         art = _artikel()
         kandidaten, vorlauf, halte, luecken, werte = ff.arbeitsvorrat(
-            [art], self.cfg, vorlauf_tage=7, erzwinge=True)
+            [art], self.cfg, PROBETAG, vorlauf_tage=7, erzwinge=True)
         self.assertEqual([art], kandidaten)
         self.assertEqual([], vorlauf)
 
@@ -71,31 +78,31 @@ class ArbeitsvorratErzwingungTests(unittest.TestCase):
         """Die Erzwingung darf den Korpus-Lauf nie ausweiten (C45-Fristen)."""
         frisch = [_artikel(f"2026-12-14-{i}") for i in range(5)]
         kandidaten, _, _, _, _ = ff.arbeitsvorrat(
-            frisch, self.cfg, vorlauf_tage=7, erzwinge=True)
+            frisch, self.cfg, PROBETAG, vorlauf_tage=7, erzwinge=True)
         self.assertEqual([], kandidaten, "Erzwingung mit Korpus wäre ein Takt-Bruch")
 
     def test_faellig_bleibt_faellig_ohne_erzwingung(self):
-        art = _artikel(faktencheck=dt.date(2026, 6, 1))
-        f = ff.faelligkeit(art, self.cfg)
+        art = _artikel(faktencheck=PROBETAG - dt.timedelta(days=200))
+        f = ff.faelligkeit(art, self.cfg, PROBETAG)
         self.assertTrue(f["faellig"], "Fixture muss fällig sein")
         kandidaten, _, _, _, _ = ff.arbeitsvorrat(
-            [art], self.cfg, vorlauf_tage=7, erzwinge=False)
+            [art], self.cfg, PROBETAG, vorlauf_tage=7, erzwinge=False)
         self.assertEqual([art], kandidaten)
 
     def test_neu_spricht_artikel_mit_faktencheck_aus(self):
         art = _artikel()
         kandidaten, _, _, _, _ = ff.arbeitsvorrat(
-            [art], self.cfg, vorlauf_tage=7, neu=True, erzwinge=False)
+            [art], self.cfg, PROBETAG, vorlauf_tage=7, neu=True, erzwinge=False)
         self.assertEqual([], kandidaten)
 
     def test_erzwingung_deckt_vorlauf_nicht_ab(self):
         """Der Vorlauf bleibt eine eigene Liste – die Rechnung liest beide."""
         art = _artikel()
-        f = ff.faelligkeit(art, self.cfg)
+        f = ff.faelligkeit(art, self.cfg, PROBETAG)
         self.assertFalse(f["faellig"])
         # Wenn der Artikel frisch ist, ist er weder fällig noch im Vorlauf.
         _, vorlauf, _, _, _ = ff.arbeitsvorrat(
-            [art], self.cfg, vorlauf_tage=7, erzwinge=False)
+            [art], self.cfg, PROBETAG, vorlauf_tage=7, erzwinge=False)
         self.assertEqual([], vorlauf)
 
     def test_hold_landet_in_eigener_liste(self):
@@ -104,7 +111,7 @@ class ArbeitsvorratErzwingungTests(unittest.TestCase):
         art["cadence_grund"] = ("faktenfrische: 5fbc934e00d504cf392c (luecke): "
                                 "unbelegte Aussage")
         kandidaten, vorlauf, halte, _, _ = ff.arbeitsvorrat(
-            [art], self.cfg, vorlauf_tage=7, halte=True)
+            [art], self.cfg, PROBETAG, vorlauf_tage=7, halte=True)
         self.assertEqual([], kandidaten, "Hold ist nicht fällig")
         self.assertEqual([art], halte)
 
@@ -112,7 +119,7 @@ class ArbeitsvorratErzwingungTests(unittest.TestCase):
         art = _artikel()
         art["cadence_grund"] = "faktenfrische: abc (luecke): x"
         kandidaten, vorlauf, halte, _, _ = ff.arbeitsvorrat(
-            [art], self.cfg, vorlauf_tage=7, halte=False)
+            [art], self.cfg, PROBETAG, vorlauf_tage=7, halte=False)
         self.assertEqual([], halte)
         self.assertEqual([], kandidaten)
 
@@ -120,7 +127,7 @@ class ArbeitsvorratErzwingungTests(unittest.TestCase):
         art = _artikel()
         art["cadence_grund"] = "publish-gate: Textverständnis-Gate nicht bestanden"
         _, _, halte, _, _ = ff.arbeitsvorrat(
-            [art], self.cfg, vorlauf_tage=7, halte=True)
+            [art], self.cfg, PROBETAG, vorlauf_tage=7, halte=True)
         self.assertEqual([], halte)
 
     def test_holdquote_ist_begrenzt(self):
@@ -146,7 +153,7 @@ class ArbeitsvorratErzwingungTests(unittest.TestCase):
         reihenfolge = sorted([alt, jung, ohne], key=ff.halt_alter)
         self.assertEqual([alt, jung, ohne], reihenfolge)
         _, _, halte, _, _ = ff.arbeitsvorrat(
-            [jung, alt], self.cfg, vorlauf_tage=7, halte=True)
+            [jung, alt], self.cfg, PROBETAG, vorlauf_tage=7, halte=True)
         self.assertEqual([alt, jung], sorted(halte, key=ff.halt_alter))
 
     def test_selftest_des_heilers_bleibt_gruen(self):
