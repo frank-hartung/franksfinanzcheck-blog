@@ -126,7 +126,28 @@ class ArbeitsvorratErzwingungTests(unittest.TestCase):
     def test_holdquote_ist_begrenzt(self):
         quelle = (ROOT / "scripts" / "faktenfrische.py").read_text(encoding="utf-8")
         self.assertIn("HALT_QUOTE = 5", quelle)
-        self.assertIn("halt_auswahl = halt_kandidaten[:HALT_QUOTE]", quelle)
+        self.assertIn("halt_auswahl = sorted(halt_kandidaten, key=halt_alter)[:HALT_QUOTE]",
+                      quelle)
+
+    def test_holdquote_nimmt_die_aeltesten_holds(self):
+        """Eine begrenzte Quote muss dort ansetzen, wo der Schaden längst läuft.
+
+        Die Fundstelle `cadence_demoted` ist die Zeit, seit der die Publikation
+        blockiert ist. Der HALT_QUOTE holt zuerst den, der am längsten weg ist.
+        """
+        alt = _artikel("2026-12-14-alt")
+        alt["fm"] = "title: x\ndraft: true\ncadence_demoted: 2026-11-27T14:57:01Z"
+        alt["cadence_grund"] = "faktenfrische: abc (luecke): x"
+        jung = _artikel("2026-12-14-jung")
+        jung["fm"] = "title: y\ndraft: true\ncadence_demoted: 2026-12-11T00:11:42Z"
+        jung["cadence_grund"] = "faktenfrische: def (luecke): y"
+        ohne = _artikel("2026-12-14-ohne")
+        ohne["cadence_grund"] = "faktenfrische: ghi (luecke): z"
+        reihenfolge = sorted([alt, jung, ohne], key=ff.halt_alter)
+        self.assertEqual([alt, jung, ohne], reihenfolge)
+        _, _, halte, _, _ = ff.arbeitsvorrat(
+            [jung, alt], self.cfg, vorlauf_tage=7, halte=True)
+        self.assertEqual([alt, jung], sorted(halte, key=ff.halt_alter))
 
     def test_selftest_des_heilers_bleibt_gruen(self):
         import subprocess

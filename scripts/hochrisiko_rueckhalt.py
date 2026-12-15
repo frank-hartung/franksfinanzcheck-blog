@@ -88,6 +88,7 @@ def lauf(*, fix: bool, autopilot: bool, pfade: list[Path] | None = None,
         zeilen.append("✅ Hochrisiko-Rückhalt: kein Live-Artikel vom YMYL-Gate gesperrt.")
         return 0, zeilen
     offen = 0
+    gehalten: list[str] = []
     for befund in gesperrt:
         slug = befund.get("slug")
         if not lesbar(befund):
@@ -102,10 +103,30 @@ def lauf(*, fix: bool, autopilot: bool, pfade: list[Path] | None = None,
             continue
         if park_state.hold(befund["path"], grund_text(befund)):
             zeilen.append(f"⏸ {slug}: automatisch zurückgehalten (draft: true, Siegel unverändert).")
+            gehalten.append(slug)
         else:
             zeilen.append(f"🛑 {slug}: park_state.hold() hat nicht geschrieben.")
             offen += 1
+    if gehalten:
+        # Die Startseite referenziert vier Ratgeber fest. War einer davon
+        # gerade die Ursache des Rückhalts, würde `draft: true` den gesamten
+        # Hugo-Build abbrechen (Vorfall 15.12.2026: kein Deploy, keine
+        # e2e-/Visual-Data-Prüfung). Der Rückhalt repariert die Referenz
+        # deshalb selbst, statt den nächsten Gate-Lauf abzuwarten.
+        zeilen += startauswahl_reparieren()
     return (1 if offen else 0), zeilen
+
+
+def startauswahl_reparieren() -> list[str]:
+    """Startauswahl-Karten, die auf einen gehaltenen Artikel zeigen, ersetzen."""
+    try:
+        import startauswahl_wache  # noqa: PLC0415
+        proto = startauswahl_wache.heile()
+    except Exception as exc:  # noqa: BLE001 – Rückhalt darf nicht am Ersatz sterben
+        return [f"⚠ Startauswahl nicht prüfbar: {type(exc).__name__}: {exc}"]
+    if not proto:
+        return []
+    return [f"🧭 Startauswahl: {p}" for p in proto]
 
 
 # --------------------------------------------------------------------------- Selbsttest

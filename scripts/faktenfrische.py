@@ -1424,6 +1424,17 @@ def ist_faktenfrische_hold(art: dict) -> bool:
     return str(art.get("cadence_grund") or "").startswith("faktenfrische:")
 
 
+def halt_alter(art: dict) -> str:
+    """ISO-Zeitstempel des Holds – der ÄLteste Hold zuerst.
+
+    Ein Hold blockiert die Publikation, solange sein Befund offen ist. Je länger
+    er liegt, desto länger ist der Artikel unsichtbar. Die Quote (HALT_QUOTE)
+    ist begrenzt, also muss sie denjenigen zuerst nehmen, der am längsten
+    blockiert – nicht den alphabetisch ersten (`#1536`).
+    """
+    return fm_wert(art.get("fm") or "", "cadence_demoted") or "9999"
+
+
 def arbeitsvorrat(bestand: list[dict], cfg: dict,
                   stichtag: dt.date | None = None, *,
                   vorlauf_tage: int = 7, neu: bool = False,
@@ -2591,7 +2602,10 @@ def main() -> int:
     # Publikation, solange seine Befunde offen sind – er ist dringlicher als
     # jede Frist. Deshalb bekommt er eine eigene Quote vorn; die Fristen
     # bleiben daneben und verhungern nicht, weil die Quote begrenzt ist.
-    halt_auswahl = halt_kandidaten[:HALT_QUOTE]
+    # Die Quote nimmt die ÄLTESTEN Holds (halt_alter), nicht die
+    # alphabetisch ersten – ein begrenztes Budget muss dort ansetzen, wo der
+    # Schaden am längsten läuft.
+    halt_auswahl = sorted(halt_kandidaten, key=halt_alter)[:HALT_QUOTE]
     halt_slugs = {a.get("slug") for a in halt_auswahl}
     auswahl = (halt_auswahl
                + [a for a in reihenfolge if a.get("slug") not in halt_slugs])

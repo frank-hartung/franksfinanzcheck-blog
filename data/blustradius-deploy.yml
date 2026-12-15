@@ -510,6 +510,18 @@ schritte:
     klasse: inhalt
     grund: Fachfreigabe für Geld-/Gesundheitsinhalte – härtester Inhaltsvertrag im Haus.
 
+  - name: Startauswahl-Wache (vier Karten, ein Build)
+    klasse: inhalt
+    grund: >-
+      Die Startseite verspricht vier kuratierte Ratgeber. Eine Referenz, die
+      nicht im Build liegt (draft/Zukunft/ablaufen/gelöscht) und für die
+      es in derselben Pillar keinen Live-Ersatz gibt, ist ein Inhaltsbefund:
+      die Karte entfiele still. `--fix` setzt den neuesten Live-Artikel
+      derselben Pillar – im Normalfall heilt der Schritt also selbst und
+      blockiert nicht. Nur ohne jeden Ersatz bleibt er rot, damit niemand
+      entscheidet, dass die Startseite mit drei Karten geht (Vorfall
+      15.12.2026: ein `errorf` hier brach den gesamten Build ab).
+
   - name: LCP-Manifest aus finalem Live-Bestand erzeugen
     klasse: inhalt
     grund: >-
