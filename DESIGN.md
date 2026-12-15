@@ -88,6 +88,7 @@ CTA-Glow (einziger zulässiger Akzent-Schatten):
 |---|---|---|
 | Teaser-Karte | `.post-entry` | Hover-Lift −2…−5px + Ebenen-2-Schatten, reduced-motion → aus |
 | Hero-Section | `.first-entry.home-info`, `.ff-home-ctas`, `.ff-btn-*`, `.ff-trust-row`, `.ff-trust-pill` | Gradient-Mesh, 8.2:1 Kontrast, weiche Schatten |
+| Einsteiger-Einstieg | `.ff-einstieg`, `__eyebrow`, `__header`, `__steps`, `__actions`, `__primary`, `__secondary`, `__privacy` · `.ff-einstieg-hinweis` | Startseiten-Karte „Du brauchst kein Vorwissen" + Leiste am Kopf von /posts/; Light+Dark mit gemessenen Kontrasten (Kommentare in der CSS-Datei), Radius-Skala (16/12/999), CTA-Hover „Takt" 0,18 s inkl. Druck-Feedback, `prefers-reduced-motion` aus. Farblogik: die Seite hat GENAU EINE gelbe Aktionszone (Hero-CTA) – die Orientierungs-CTA bleibt smaragd. CSS `zzzzz-einstieg.css` · Vertrag `scripts/tests/test_startauswahl.py` + `e2e/navigation.spec.mjs` (15.12.2026, Vorgang EINSTIEG-DAUERHEILUNG) |
 | Pinterest-CTA | `.ff-pinterest-cta`, `.ff-pinterest-cta-btn` | Modernes Bento-Card-Layout mit Pinterest-Rot (#E60023) |
 | Pillar-Cluster | `.ff-pc-cluster/-head/-title/-count`, `.ff-pc-grid`, `.ff-pc-card/__body/__title/__desc/__cta` | Light+Dark definiert (zzz-agency-polish.css §10; nachgeliefert 28.09.2026 – Kopf-Meta/Brotkrumen/Badge, Karten-Raster & Chips komplett) |
 | Ratgeber-Zentrale | `.ff-pillar-hero`, `.ff-pillar-grid`, `.ff-pillar-card`, `.ff-spar-matrix-section`, `.ff-faq-list` | Volles Agentur-Layout (/pillar/) mit Dark-Mode-Unterstützung |
