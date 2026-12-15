@@ -80,9 +80,8 @@ nicht, was richtig ist (das prüft die Redaktion, nicht das Modell).
 - [Frugalismus & Budget](https://franksfinanzcheck.de/pillar/frugalismus/): Haushaltsbudget ordnen, 50–30–20-Regel anwenden, Notgroschen krisenfest aufbauen, Geldlecks schließen und finanzielle Unabhängigkeit erreichen.
 - [Mietwagen & Reisen](https://franksfinanzcheck.de/pillar/mietwagen/): Mietwagen günstig buchen, versteckte Schalter-Fallen vermeiden, Flugpreise drücken und die Reisekasse optimal aufbessern.
 
-## Alle Artikel (neueste zuerst, 94 Beiträge)
+## Alle Artikel (neueste zuerst, 91 Beiträge)
 
-- [Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen](https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/): Ratenkredit Vergleich 2026: Welche Zinsen realistisch sind, wann sich Umschuldung und Dispo-Ablösung lohnen und welche 5 Fallen du umgehen musst.
 - [Grundlast messen: Wie viel Strom verbraucht dein Haushalt](https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/): Grundlast Strom: Lies den Stromzähler vor dem Schlafengehen und am Morgen ab. Berücksichtige laufende Geräte, bevor du den Nachtverbrauch auf ein…
 - [Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand?](https://franksfinanzcheck.de/posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/): Mehrwegflaschen Pfand: Pfand ist kein Rabatt, sondern Geld, das du bei der Rückgabe zurückbekommst. Vergleiche Getränke nach Literpreis und halte…
 - [Geschirrspüler voll beladen: Wasser und Strom sparen](https://franksfinanzcheck.de/posts/2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom/): Vergleiche beim Geschirrspüler ganze Spülgänge statt einzelne Teller. Belade die Körbe so, dass Sprüharme frei bleiben und kein zweiter Lauf nötig wird.
@@ -102,8 +101,6 @@ nicht, was richtig ist (das prüft die Redaktion, nicht das Modell).
 - [Energieausweis: Was er für deine Fixkosten bedeutet](https://franksfinanzcheck.de/posts/2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten/): Der Energieausweis beschreibt das Gebäude, nicht deine nächste Rechnung. Unterscheide Bedarfs- und Verbrauchswert und frage nach der Heizungsart.
 - [Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?](https://franksfinanzcheck.de/posts/2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen/): Vergleiche Kfz-Tarife mit gleicher Fahrleistung und Selbstbeteiligung. Prüfe Vertragsende, Kündigungsfrist und bestätigten Versicherungsbeginn.
 - [Wohngebäudeversicherung Vergleich: Worauf du achten musst](https://franksfinanzcheck.de/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/): Wohngebäudeversicherung Vergleich: So vergleichst du richtig – Elementarschaden, grobe Fahrlässigkeit, Neuwert und Selbstbeteiligung.
-- [Privathaftpflicht: Warum so wichtig und was sie kostet](https://franksfinanzcheck.de/posts/2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet/): Privathaftpflicht im Überblick: Welche Schäden sie abdeckt, welche Klauseln wichtig sind und wie sich Kosten und Leistungen vergleichen lassen.
-- [Dein Haus sicher schützen: Das neue Vorsorge-Update 2026](https://franksfinanzcheck.de/posts/2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026/): Haus und Hausrat absichern: Worauf Eigentümer und Mieter bei Wohngebäude, Hausrat, Elementarschutz und Versicherungssumme achten sollten.
 - [Flugvergleich im Winter: So findest du echte Billigflüge](https://franksfinanzcheck.de/posts/2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege/): Flugvergleich: Vergleiche Winterflüge für denselben Reiseplan. Nimm Gepäck, Anfahrt zum Flughafen und ungünstige Abflugzeiten in die Entscheidung mit…
 - [Frugalismus mit Familie: Gemeinsam über Ausgaben entscheiden](https://franksfinanzcheck.de/posts/2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht/): Frugalismus Familie: Beim Sparen in der Familie sind nicht alle Ausgaben gleich wichtig. Legt gemeinsam fest, was bleiben soll und bei welchem Posten ihr…
 - [Strategisch sparen: So kannst du deine Reisekasse füllen](https://franksfinanzcheck.de/posts/2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen/): Plane deine Reisekasse rückwärts: Was ist schon bezahlt, was fehlt noch und wie viele Gehaltseingänge bleiben vor der nächsten fälligen Buchung?
@@ -186,4 +183,4 @@ nicht, was richtig ist (das prüft die Redaktion, nicht das Modell).
 - RSS-Feed (neueste Artikel): https://franksfinanzcheck.de/index.xml
 
 *Diese Datei wird automatisch aus den Live-Inhalten erzeugt
-(scripts/generate_llms_txt.py). Stand: 2026-12-14.*
+(scripts/generate_llms_txt.py). Stand: 2026-12-15.*

@@ -1,7 +1,7 @@
 {
   "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
   "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
-  "erzeugt": "2026-12-14 21:17 UTC",
+  "erzeugt": "2026-12-14 21:30 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
@@ -27,19 +27,6 @@
     }
   },
   "treffer": [
-    {
-      "titel": "Referenzseite gdv.de",
-      "url": "https://www.gdv.de/gdv/medien/medieninformationen",
-      "datum": "",
-      "quelle": "gdv.de",
-      "kanal": "web",
-      "auszug": "*   [Rente & Vorsorge](https://www.gdv.de/gdv/themen/leben \"Rente & Vorsorge\")\n        *   [Naturgefahren](https://www.gdv.de/gdv/themen/klima \"Naturgefahren\")\n        *   [Digitalisierung](https://www.gdv.de/gdv/themen/digitalisierung \"Digitalisierung\")\n        *   [Gesellschaft](https://www.gdv.de/gdv/themen/gesellschaft \"Gesellschaft\")\n        *   [Industrieversicherung](https://www.gdv.de/gdv/themen/industrieversicherung \"Industrieversicherung\")\n        *   [Konjunktur & Märkte](https://www.gdv.de/gdv/themen/wirtschaft \"Konjunktur & Märkte\")\n        *   [Mobilität](https://www.gdv.de/gdv/themen/mobilitaet \"Mobilität\")\n        *   [Nachhaltigkeit](https://www.gdv.de/gdv/themen/nachhaltigkeit \"Nachhaltigkeit\")\n        *   [Regulierung & Recht](https://www.gdv.de/gdv/themen/regulierung-und-recht \"Regulierung & Recht\")\n        *   [Schaden & Unfall](https://www.gdv.de/gdv/themen/schaden-unfall \"Schaden & Unfall\")\n        *   [Versicherungswirtschaft](https://www.gdv.de/gdv/themen/versicherungswirtschaft \"Versicherungswirtschaft\")\n\n*   [Musterbedingungen](https://www.gdv.de/gdv/service/musterbedingungen \"Musterbedingungen\")\n        *   [Verbraucherleitbild](https://www.gdv.de/gdv/service/verbraucherleitbild \"Verbraucherleitbild\")\n        *   [Datenschutzkodex](https://www.gdv.de/gdv/service/datenschutzkodex \"Datenschutzkodex\")\n        *   [Verhaltenskodex für den Vertrieb](https://www.gdv.de/gdv/service/verhaltenskodex-fuer-den-vertrieb \"Verhaltenskodex für den Vertrieb\")\n        *   [Schadenverhütung](https://www.gdv.de/gdv/service/schadenverhuetung \"Schadenverhütung\")\n        *   [Newsletter](https://www.gdv.de/gdv/service/gdv-newsletter \"Newsletter\")\n        *   [Glossar](https://www.gdv.de/gdv/service/glossar \"Glossar\")\n        *   [Wer versichert was](https://www.gd",
-      "score": 2,
-      "belegfaehig": true,
-      "herausgeber": "Gesamtverband der Deutschen Versicherungswirtschaft",
-      "rang": 2,
-      "zitierbar": false
-    },
     {
       "titel": "Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen",
       "url": "https://www.vzbv.de/meldungen/elementarschadenversicherung-wohngebaeude-auch-vor-hochwasser-und-starkregen-schuetzen",
@@ -70,36 +57,38 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Preisangaben zu Schäden (6.000 € bis 25.000 € bzw. sechsstellige Beträge) ohne belegbare Quelle",
+      "text": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig.",
       "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig.",
-      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+      "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Behauptung, neue Tarife seien oft günstiger oder gleich teuer wie alte, ohne Datenbasis",
-      "stelle": "Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.",
-      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+      "text": "Der Markt ist in Bewegung. Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.",
+      "stelle": "Der Markt ist in Bewegung.\n\nNeue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.",
+      "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Aussage zur proportionalen Kürzung bei Unterversicherung ohne rechtliche Referenz",
-      "stelle": "Die Versicherung darf ihre Zahlung im gleichen Verhältnis kürzen.",
-      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
-    },
-    {
-      "typ": "praezision",
-      "text": "Superlativ „der wichtigste Punkt“ für Elementarschutz ohne messbare Grundlage",
-      "stelle": "Das ist heute der wichtigste Punkt.",
+      "text": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)",
+      "stelle": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)",
       "beleg": ""
     },
     {
       "typ": "praezision",
-      "text": "Behauptung, ein moderner Tarif deckt die gesamte Schadenssumme ab, ohne Grenzen zu nennen",
+      "text": "Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht.",
+      "stelle": "Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Ein moderner Tarif fängt die ganze Summe auf.",
       "stelle": "Ein moderner Tarif fängt die ganze Summe auf.",
       "beleg": ""
     }
   ],
-  "fehler": [],
+  "fehler": [
+    "gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+  ],
   "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
   "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
   "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"

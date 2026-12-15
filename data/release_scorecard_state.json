@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T20:39:20Z",
+  "generated_at": "2026-12-14T23:11:49Z",
   "modus": "kandidaten",
-  "commit": "5b7450b0d0a4ee25be42fce11ae7b0d17c613997",
+  "commit": "7341276139a153e47d26d00260fcc435d4e282aa",
   "kapazitaet": {
     "stichtag": "2026-12-14",
     "basis": "2026-12-14",
     "projiziert": false,
-    "artikel": 169,
-    "faellig": 17,
+    "artikel": 170,
+    "faellig": 18,
     "ueberfaellig": 0,
     "ueberfaellig_max_tage": 0,
     "naechste_frist": {
@@ -16,12 +16,12 @@
       "frist": "2026-12-15",
       "restlaufzeit": 1
     },
-    "budget": 17,
+    "budget": 18,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 17.0,
-    "bedarf_je_tag": 4.056,
-    "bedarf_je_woche": 28.4,
-    "deckung_prozent": 419.2,
+    "kapazitaet_je_tag": 18.0,
+    "bedarf_je_tag": 4.078,
+    "bedarf_je_woche": 28.5,
+    "deckung_prozent": 441.4,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -31,7 +31,7 @@
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
     "verletzungen": [],
-    "offen_im_horizont": 169,
+    "offen_im_horizont": 170,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
@@ -47,7 +47,7 @@
       "rueckstand_verletzungen": 0
     },
     "sockel": 12,
-    "empfohlenes_budget": 17,
+    "empfohlenes_budget": 18,
     "empfehlung_erreicht": true,
     "hartes_limit": 23,
     "spitze_geprueft": 52
@@ -68,7 +68,6 @@
         "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
         "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
-        "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
         "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
         "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
@@ -80,7 +79,6 @@
         "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
         "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug",
         "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
-        "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet",
         "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden",
         "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
@@ -96,15 +94,16 @@
         "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
         "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
         "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks",
-        "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
         "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht",
         "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
         "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+        "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
+        "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
         "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
         "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten"
       ],
-      "anzahl": 43
+      "anzahl": 42
     },
     {
       "check": "F1-faktenfrische",
@@ -121,20 +120,6 @@
         "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten"
       ],
       "anzahl": 6
-    },
-    {
-      "check": "T1w-zeichenlaenge-optimum",
-      "dimension": "technik",
-      "wirkung": "warnung",
-      "entscheidung": "auto",
-      "quelle": "scripts/check_length.py (Status unter-/ueber-optimum)",
-      "artikel": [
-        "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
-        "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
-        "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
-        "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen"
-      ],
-      "anzahl": 4
     },
     {
       "check": "T5-lesbarkeit",
@@ -163,6 +148,18 @@
       "anzahl": 2
     },
     {
+      "check": "T1w-zeichenlaenge-optimum",
+      "dimension": "technik",
+      "wirkung": "warnung",
+      "entscheidung": "auto",
+      "quelle": "scripts/check_length.py (Status unter-/ueber-optimum)",
+      "artikel": [
+        "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
+        "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp"
+      ],
+      "anzahl": 2
+    },
+    {
       "check": "T1-zeichenlaenge",
       "dimension": "technik",
       "wirkung": "blockiert",
@@ -186,43 +183,41 @@
     }
   ],
   "befundlage": {
-    "offen": 343,
+    "offen": 356,
     "seiten": 96,
-    "live_befunde": 123,
-    "live_seiten": 43,
-    "ueberholt": 219,
+    "live_befunde": 132,
+    "live_seiten": 42,
+    "ueberholt": 215,
     "ohne_fassung": 5,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 45,
     "frist_tage": 14,
-    "ueber_frist": 188,
+    "ueber_frist": 178,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
-      "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": 13,
-      "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 3,
+      "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": 18,
+      "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
       "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 3,
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 2,
       "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 1,
-      "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet": 11,
-      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 7,
-      "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": 2,
+      "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet": 14,
+      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 9,
       "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 4,
-      "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 2,
+      "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 3,
       "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 2,
-      "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": 2,
+      "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": 1,
       "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": 2,
       "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": 3,
       "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": 1,
       "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": 1,
       "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser": 2,
-      "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug": 3,
+      "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug": 2,
       "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro": 1,
-      "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": 2,
       "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen": 2,
-      "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": 2,
+      "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": 1,
       "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": 1,
-      "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 3,
-      "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": 3,
+      "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 7,
+      "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": 2,
       "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": 2,
       "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": 2,
       "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": 1,
@@ -233,10 +228,11 @@
       "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": 1,
       "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": 3,
       "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": 1,
-      "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": 2,
       "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": 2,
       "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 1,
       "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": 12,
+      "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": 1,
+      "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 5,
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
       "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3,
       "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": 3
@@ -314,12 +310,12 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "01f037fdeadb125619b7 (praezision): Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle.; 16bb1371279728518137 (luecke): Der relevante Regulierungsrahmen (geplante Weiterentwicklung laut Koalitionsvertrag) wird trotz Relevanz für den Elementarschutz nicht erwähnt.; 1bcb2c33b9d490854f3a (praezision): Die Relevanz des Elemen"
+          "detail": "01f037fdeadb125619b7 (praezision): Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle.; 16bb1371279728518137 (luecke): Der relevante Regulierungsrahmen (geplante Weiterentwicklung laut Koalitionsvertrag) wird trotz Relevanz für den Elementarschutz nicht erwähnt.; 1956e054a843c83b6701 (praezision): Ein moderner Tarif fäng"
         }
       ]
     },
     "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": {
-      "sha256": "d1bfad75b4040fbfca697a84c04683a0a63cbe779b549c8ca4cea65b366c9dda",
+      "sha256": "0dbb8516f7df687caac86bd67df0ea1e60d228d696e157e40b6b2c76b61d10e1",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -339,7 +335,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "77520584b5afd8ebd7f7 (luecke): Es wird angegeben, dass der Kurs am Automaten häufig über dem Referenzkurs der Bank liegt, jedoch fehlt ein Beleg dafür.; a3be3d50280d4fe0a1d8 (luecke): Der Artikel behauptet, dass der Betreiber des Automaten ein eigenes Entgelt verlangt, ohne dafür eine Quelle anzugeben.; d6cc7bae16dead3e610b (praezision): Die Empfehlung, nur Automaten von Banken und nicht von Aufst"
+          "detail": "1d4095501e717fb30d7b (luecke): Der Hinweis auf einen „Wochenend‑Effekt“ bei Devisenkursen wird ohne Quellenangabe gemacht."
         }
       ]
     },
@@ -524,7 +520,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "2ce80e59004cbd9e77d3 (praezision): Die Erwähnung eines „Testsiegers“ ohne Nennung der zugrunde liegenden Messung oder des konkreten Vergleichszeitraums ist ein Pauschalurteil ohne belegte Datenbasis.; 4596ec48238e7de46a59 (luecke): Die genannten Jahresbeiträge für 2026 (z. B. Single 45–75 €) sind Marktdaten ohne Quellenbeleg; die allgemeine Themenübersicht des GDV bietet keine Grundlage für diese "
+          "detail": "2ce80e59004cbd9e77d3 (praezision): Die Erwähnung eines „Testsiegers“ ohne Nennung der zugrunde liegenden Messung oder des konkreten Vergleichszeitraums ist ein Pauschalurteil ohne belegte Datenbasis.; 3118535bad1721b5b820 (praezision): Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung.; 44cd7bf183dddc2186dc (luecke): Schlüsselverlust kann Kosten von ca. 3.000 € bis 15.000 € ver"
         }
       ]
     },
@@ -555,7 +551,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "7890acbc296922e688ac (praezision): Die Deklaration als \"wichtigste Vergleichsregel\" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.; 801e27d72e94324054bb (praezision): Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterere"
+          "detail": "5769c3c4a5d0d1633494 (praezision): Elementarschutz ist oft ein extra Baustein.; 7890acbc296922e688ac (praezision): Die Deklaration als \"wichtigste Vergleichsregel\" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.; 801e27d72e94324054bb (praezision): Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert"
         }
       ]
     },
@@ -633,12 +629,12 @@
     },
     "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": {
       "sha256": "898441f97fd6ccf6afe7794effba7b6bdf389bfd74be0c613bd00ee92ebb56ac",
-      "urteil": "blockiert",
+      "urteil": "warnung",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "warnung",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -648,12 +644,6 @@
       "naechste_pruefung": "2026-12-29",
       "siegel_drift": "unverändert",
       "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "d5fb8c9586bba14c7d5c (luecke): Preisangaben für Zusatzfahrer (8 €–15 € pro Tag) fehlen einer fundierten Quelle.; dc6c6317742d5982ffa4 (luecke): Keine Quelle belegt die genannte Kautionshöhe von 900 € bis 2.500 € bei Mietwagen."
-        },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
@@ -724,7 +714,7 @@
       "checks": []
     },
     "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": {
-      "sha256": "689264a4de7744bc0de552a4992e40724bdda659d9312c0afc122134014569e5",
+      "sha256": "32f75d7a183b43120f4a50afe00b3ae3ec21e402334b59b13ac221dc406c81e8",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -744,13 +734,13 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "0b4755213f0c38321710 (luecke): Behauptung 'kein üblicher Wechselgewinn' ohne Daten; b2611d9120121d0ad785 (praezision): Empfehlung, nicht den günstigsten Tarif zu wählen, fehlt Beleg"
+          "detail": "3e0c5fa74179e97866b8 (luecke): Preisangabe 9,99 € monatlich ohne Quelle; ae90ebae2842ff9f97f1 (praezision): Aussage über Downloadwert vs Gesprächsqualität ohne Beleg; fcb8168c18bd423c5180 (praezision): Unterschiedliche Aufgaben von 2‑Jahres‑ vs monatlich kündbarem Vertrag ohne Beleg"
         },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
           "wirkung": "warnung",
-          "detail": "Zeichenlänge unter-optimum (10712 Zeichen, Optimum 12.000–18.000)"
+          "detail": "Zeichenlänge unter-optimum (10725 Zeichen, Optimum 12.000–18.000)"
         }
       ]
     },
@@ -874,7 +864,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "dc1e5d50a58f50e0ade1 (luecke): Die verlinkte Seite der Bundesnetzagentur ist eine reine Navigations-Übersicht und enthält keine der im Text versprochenen Beschreibungen zu Tarifbestandteilen oder Preisregelungen.; def8ad23c34566c795fe (praezision): Die Verknüpfung der HT/NT-Definition mit der Bundesnetzagentur ist unpräzise, da die verlinkte Seite lediglich eine Themenübersicht ohne fachliche Defi"
+          "detail": "dc1e5d50a58f50e0ade1 (luecke): Die verlinkte Seite der Bundesnetzagentur ist eine reine Navigations-Übersicht und enthält keine der im Text versprochenen Beschreibungen zu Tarifbestandteilen oder Preisregelungen."
         }
       ]
     },
@@ -1075,7 +1065,7 @@
       ]
     },
     "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": {
-      "sha256": "fcfd33318e18a1de1638dafe854ee0928d9c577e70e1ec51b6850b4eaa248237",
+      "sha256": "136108b11e77246b2c15cc17808645f5c5f690bca72d5378434b80bc7357d2a1",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1095,7 +1085,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "009906e47bcc8265b36a (luecke): Angestellte reichen oft drei bis sechs Monatsausgaben als Sicherheit"
+          "detail": "e0293a43782c64955b27 (luecke): Selbstständige sollten sechs‑ bis zwölf‑Monats‑Ausgaben als Reserve planen"
         }
       ]
     },
@@ -1199,7 +1189,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "3eab428a91b1b16b7df8 (luecke): Die aktuelle Inflationsrate von +2,8 % wird nicht genannt, obwohl sie für die empfohlene regelmäßige Prüfung der Pufferhöhe die zentrale Rechengröße darstellt.; 7da9383cbc6a45e1a3ac (praezision): Der Modellwert für Lebensmittel (320 €) wird nicht mit der aktuellen Preissteigerung von +0,4 % abgeglichen, um die Validität der Kalkulationsbasis zu stützen.; da7852bcca29"
+          "detail": "7da9383cbc6a45e1a3ac (praezision): Der Modellwert für Lebensmittel (320 €) wird nicht mit der aktuellen Preissteigerung von +0,4 % abgeglichen, um die Validität der Kalkulationsbasis zu stützen.; da7852bcca291061c39b (praezision): Die Modellrechnung für Fixkosten berücksichtigt nicht die spezifische Teuerung bei Energie (+12,7 %), was bei der Kalkulation von Strom und Gas zu einer Unterdeckung füh"
         }
       ]
     },
@@ -1266,7 +1256,7 @@
       "dimensionen": {
         "technik": "blockiert",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1276,12 +1266,6 @@
       "naechste_pruefung": "2027-01-07",
       "siegel_drift": "unverändert",
       "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "68afba3e6a16a364ce45 (praezision): Die Kündigungsfrist in der Grundversorgung ist gesetzlich exakt auf zwei Wochen festgelegt, was für den Leser eine wichtigere Information ist als die vage Bezeichnung 'kurze Fristen'.; dc5ff05c5dda79d01373 (luecke): Es fehlt der Hinweis auf die gesetzliche Befristung der Ersatzversorgung auf maximal drei Monate, nach denen sie automatisch endet."
-        },
         {
           "check": "T5-lesbarkeit",
           "dimension": "technik",
@@ -1376,7 +1360,7 @@
       "checks": []
     },
     "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": {
-      "sha256": "2ef379a9be50b89d3ceab63175370278c855124610f5258893f8b106eed69ed4",
+      "sha256": "6b583180f7a1fc3709004028d6561836bb1107e0ea3dfd80f0d5e8c1c7b8d172",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1396,7 +1380,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "06bc5a6bc11098317697 (luecke): Keine Quelle für Umrechnungsfaktor von Kubikmetern in Kilowattstunden angegeben.; 471944cae24a034c7c00 (luecke): Keine Quelle für Aufbewahrungsfrist von drei Jahren angegeben."
+          "detail": "780af701a2eaa465d46a (luecke): Behauptung, dass die meisten Versorger Selbstablesungen außerhalb des Fensters akzeptieren, fehlt belegt."
         }
       ]
     },
@@ -1450,7 +1434,7 @@
       ]
     },
     "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": {
-      "sha256": "0a303664e750f752d7c8d2e4cb41800c95eec01a4fd04b738d1ed2028464d3b5",
+      "sha256": "b8cad83ed6b6cdbf5b944ec5dc0d9fe42080fc8584697314d762283d16623ad8",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1470,7 +1454,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "2d01dc2629ad9c81f569 (luecke): Die Aussage, dass die Grundversorgung fast immer der teuerste Tarif ist, wird nicht durch eine Quelle belegt.; 2eaf11bd229f7172ddeb (luecke): Behauptung, dass Grundversorgung häufig teurer ist, wird nicht durch die angegebenen Quellen gestützt.; 3fd64026f55df4965cc9 (luecke): Die Angabe, dass ein Grad weniger Raumtemperatur rund 6 % Heizenergie einspart, fehlt eine Q"
+          "detail": "04e40219cb4ff593b415 (praezision): Die Angabe, dass Anbieter den Abschlag auf elf oder zwölf Raten verteilen, ist ohne Beleg ungenau, da die Ratenzahl vertraglich variieren kann.; 1779a7cc061ccc054a53 (praezision): Superlativ, dass Grundversorgung „fast sicher im teuersten Tarif des Marktes“ liegt, ohne Messdaten.; 1b56378df8e0324814ad (luecke): Keine Quelle belegt, dass ein Grad weniger Raumtempe"
         },
         {
           "check": "T5-lesbarkeit",
@@ -1555,7 +1539,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "42ccdfc1be1b43090a40 (luecke): Ein niedriger Startpreis mit teurem Gerät und hoher Folgegebühr ist über 24 Monate nicht günstiger als ein höherer Preis ohne Zusatzkosten; das ist ein Modellwert.; a67440a0785b3016ff83 (praezision): Ein Wechsel ist heute meist in wenigen Wochen erledigt.; c92de62eaad3f27928c1 (luecke): Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kanns"
+          "detail": "a67440a0785b3016ff83 (praezision): Ein Wechsel ist heute meist in wenigen Wochen erledigt.; c92de62eaad3f27928c1 (luecke): Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kannst du mit einem Monat Vorlauf aussteigen."
         }
       ]
     },
@@ -1943,12 +1927,12 @@
     },
     "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": {
       "sha256": "d07a7ae362dbd3a6a8c720c675f5fa55c1e93e7347b63bf2fbe37367009e05ae",
-      "urteil": "blockiert",
+      "urteil": "warnung",
       "risikoklasse": "erhoeht",
       "dimensionen": {
         "technik": "warnung",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1958,12 +1942,6 @@
       "naechste_pruefung": "2027-01-01",
       "siegel_drift": "unverändert",
       "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "3bfeb0118af92a780a47 (luecke): Bei 5 % Rendite im Jahr entstehen rund 30.000 € – keine Quelle für die angenommene Rendite angegeben.; f593fe21275bd9dcefef (luecke): Behauptung, dass einige Broker bereits ab 1 € monatlich starten, ohne Quelle."
-        },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
@@ -2087,6 +2065,12 @@
           "dimension": "faktenalter",
           "wirkung": "blockiert",
           "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "b1a7022065cbd04a0da2 (luecke): Die Grundversorgung ist gesetzlich geregelt. Jeder Haushalt bekommt dort Gas."
         }
       ]
     },
@@ -2112,6 +2096,12 @@
           "dimension": "faktenalter",
           "wirkung": "blockiert",
           "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "44f5c5a9286b731dc6f3 (luecke): Seit 2021 gibt es eine neue Skala von A bis G; alte Bezeichnungen wie A+++ wurden abgeschafft.; 473ba166be861aa018e8 (praezision): Die besten Tarife findest du über unseren Partner‑Vergleich.; 567db5c17f67e9e010a9 (luecke): Der Strompreis liegt bei 0,40 € pro kWh.; cf3382a7c7895a57c72f (luecke): Ein alter Kühlschrank verbraucht 350 kWh pro Jahr, ein neues Gerät der K"
         }
       ]
     },

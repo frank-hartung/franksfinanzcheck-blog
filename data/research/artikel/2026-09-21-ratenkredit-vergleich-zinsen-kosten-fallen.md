@@ -1,6 +1,6 @@
 # Faktenfrische: Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:19 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:31 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/index.md`
@@ -12,33 +12,18 @@
 
 ## Fundstellen
 
-### Referenzseite bundesbank.de
-
-- ✅ belegfähig · Herausgeber: Deutsche Bundesbank
-- Quelle: <https://www.bundesbank.de/de/presse/pressenotizen>
-
-> Title: Suche
-> 
-> URL Source: https://www.bundesbank.de/de/presse/pressenotizen
-> 
-> Final URL: https://www.bundesbank.de/de/presse/pressemitteilungen
-> 
-> Markdown Content:
-> *   [Hauptnavigation](https://www.bundesbank.de/de/presse/pressemitteilungen#main-navigation " Sprung zur Hauptnavigation")
-> *   [Suche](https://www.bundesbank.de/de/presse/pressemitteilungen#header-search "Sprung zur Suche")
-> *   [Inhaltsbereich](https://www.bundesbank.de/de/presse/pressemitteilungen#main-content "Sprung zum Inhaltsbereich")
-> 
-> # Service Navigation
-> 
-> *   [Kontakt](https://www.bundesbank.de/de/startseite/kontakt "Kontakt")
+_Keine thematisch passende Fundstelle in diesem Lauf._
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
+Status: übersprungen (keine Fundstellen)
 
-- **luecke** – Der Ratenkredit kostet im Schnitt 7,60 % – und löst den Dispo mit einer einzigen Überweisung ab.
-- **praezision** – „Die Ablösung spart dreistellig“ – unklare Größenangabe ohne Messgrundlage
+_Keine Befunde gemeldet; Prüfstatus siehe oben._
 
 ## Offene GEO-Punkte
 
 - keine
+
+## Kanal-Störungen
+
+- bundesbank.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

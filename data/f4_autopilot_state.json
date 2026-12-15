@@ -35,38 +35,17 @@
    "versuche": 1,
    "zuletzt": "2026-12-08"
   },
-  "2d01dc2629ad9c81f569": {
-   "fassung": "89d2e9caf3fef1639b751fc4ff2aeb3ab9b505f0d27595fa42da5d1c52453439",
-   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
-   "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
-   "versuche": 1,
-   "zuletzt": "2026-12-07"
-  },
-  "2eaf11bd229f7172ddeb": {
-   "fassung": "89d2e9caf3fef1639b751fc4ff2aeb3ab9b505f0d27595fa42da5d1c52453439",
-   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
-   "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
-   "versuche": 1,
-   "zuletzt": "2026-12-07"
-  },
   "3a3269aa4a2e95d780ad": {
-   "fassung": "ba07f2dd735871fd9ec8895d85a3f89c5a139be0538a082652329d83fac0b034",
+   "fassung": "be4adc7750d02ac6744e22d69c5c9d6bfd12b2ad6434e3a091622b7a463a94c2",
    "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
    "slug": "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
    "versuche": 1,
-   "zuletzt": "2026-12-08"
+   "zuletzt": "2026-12-14"
   },
   "3a607c5a8d1ea38f6b9c": {
    "fassung": "a174c1b9a660d5baedcb3ada5f853d238846d9718a0fc72a7a15c186bf36b4ad",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
    "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
-   "versuche": 1,
-   "zuletzt": "2026-12-07"
-  },
-  "3fd64026f55df4965cc9": {
-   "fassung": "89d2e9caf3fef1639b751fc4ff2aeb3ab9b505f0d27595fa42da5d1c52453439",
-   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
-   "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
    "versuche": 1,
    "zuletzt": "2026-12-07"
   },
@@ -84,19 +63,19 @@
    "versuche": 1,
    "zuletzt": "2026-12-08"
   },
-  "5fbc934e00d504cf392c": {
-   "fassung": "53ea8caff0792f0b293a46b12ed54c84c70331de1f428cfb7ffce0a8a16821ba",
-   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
-   "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
-   "versuche": 1,
-   "zuletzt": "2026-12-14"
-  },
   "74ebb28f8045ce060b8e": {
    "fassung": "4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
    "slug": "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
    "versuche": 1,
    "zuletzt": "2026-12-09"
+  },
+  "7da9383cbc6a45e1a3ac": {
+   "fassung": "ed61e1f53fb6f86b287382d1039d94baa373bc6229ec7c974361cadf2215be94",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug",
+   "versuche": 1,
+   "zuletzt": "2026-12-14"
   },
   "7efbcd7a4275fe1577bb": {
    "fassung": "53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81",
@@ -139,13 +118,6 @@
    "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
    "versuche": 1,
    "zuletzt": "2026-12-10"
-  },
-  "acc219bc2c81a68fda1d": {
-   "fassung": "25ec08429f03b5c471d6b91452b0d58273c072e9df63994b3c173d9bcb441f47",
-   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
-   "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
-   "versuche": 1,
-   "zuletzt": "2026-12-14"
   },
   "b7469099f04c0a8ccca5": {
    "fassung": "0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94",
@@ -192,13 +164,13 @@
  },
  "letzter_lauf": {
   "am": "2026-12-14",
-  "artikel_geaendert": 8,
-  "erledigt": 13,
-  "geprueft": 355,
-  "korrigiert": 13,
-  "offen": 327,
-  "offen_nachher": 348,
-  "offen_vorher": 374,
+  "artikel_geaendert": 5,
+  "erledigt": 14,
+  "geprueft": 344,
+  "korrigiert": 6,
+  "offen": 322,
+  "offen_nachher": 356,
+  "offen_vorher": 363,
   "unklar": 2
  },
  "schema": 1

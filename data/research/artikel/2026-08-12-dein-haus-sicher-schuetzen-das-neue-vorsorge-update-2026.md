@@ -1,6 +1,6 @@
 # Faktenfrische: Dein Haus sicher schützen: Das neue Vorsorge-Update 2026
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:17 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:30 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026/index.md`
@@ -11,19 +11,6 @@
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
 
 ## Fundstellen
-
-### Referenzseite gdv.de
-
-- ✅ belegfähig · Herausgeber: Gesamtverband der Deutschen Versicherungswirtschaft
-- Quelle: <https://www.gdv.de/gdv/medien/medieninformationen>
-
-> *   [Rente & Vorsorge](https://www.gdv.de/gdv/themen/leben "Rente & Vorsorge")
->         *   [Naturgefahren](https://www.gdv.de/gdv/themen/klima "Naturgefahren")
->         *   [Digitalisierung](https://www.gdv.de/gdv/themen/digitalisierung "Digitalisierung")
->         *   [Gesellschaft](https://www.gdv.de/gdv/themen/gesellschaft "Gesellschaft")
->         *   [Industrieversicherung](https://www.gdv.de/gdv/themen/industrieversicherung "Industrieversicherung")
->         *   [Konjunktur & Märkte](https://www.gdv.de/gdv/themen/wirtschaft "Konjunktur & Märkte")
->         *   [Mobilität](https://www.gdv.de/gdv/t
 
 ### Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen
 
@@ -43,12 +30,16 @@
 
 Status: geprüft (groq:openai/gpt-oss-120b)
 
-- **luecke** – Preisangaben zu Schäden (6.000 € bis 25.000 € bzw. sechsstellige Beträge) ohne belegbare Quelle (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **luecke** – Behauptung, neue Tarife seien oft günstiger oder gleich teuer wie alte, ohne Datenbasis (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **luecke** – Aussage zur proportionalen Kürzung bei Unterversicherung ohne rechtliche Referenz (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **praezision** – Superlativ „der wichtigste Punkt“ für Elementarschutz ohne messbare Grundlage
-- **praezision** – Behauptung, ein moderner Tarif deckt die gesamte Schadenssumme ab, ohne Grenzen zu nennen
+- **luecke** – Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig.
+- **luecke** – Der Markt ist in Bewegung. Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.
+- **luecke** – Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)
+- **praezision** – Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht.
+- **praezision** – Ein moderner Tarif fängt die ganze Summe auf.
 
 ## Offene GEO-Punkte
 
 - keine
+
+## Kanal-Störungen
+
+- gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

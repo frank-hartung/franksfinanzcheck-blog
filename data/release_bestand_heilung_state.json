@@ -1,13 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T19:53:24Z",
+  "generated_at": "2026-12-14T22:24:04Z",
   "modus": "apply",
   "status": "zurueckgerollt",
-  "basis_commit": "749d0ce7e73e9b6adf0f2bef8b08cafac6dba21d",
+  "basis_commit": "37fed41f9b828585052272ec236ea02eb4ece3a6",
   "baseline_blocker": [
     [
       "2026-08-10-dsl-wechselbonus-sichern",
       "F4-fachbefund"
+    ],
+    [
+      "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "F1-faktenfrische"
     ],
     [
       "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
@@ -31,14 +35,18 @@
     ],
     [
       "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "F1-faktenfrische"
+    ],
+    [
+      "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
       "F4-fachbefund"
     ],
     [
       "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
-      "F4-fachbefund"
+      "F1-faktenfrische"
     ],
     [
-      "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
       "F4-fachbefund"
     ],
     [
@@ -107,11 +115,11 @@
     ],
     [
       "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet",
-      "F4-fachbefund"
+      "T5-lesbarkeit"
     ],
     [
-      "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet",
-      "T5-lesbarkeit"
+      "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
+      "F1-faktenfrische"
     ],
     [
       "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
@@ -182,10 +190,6 @@
       "F4-fachbefund"
     ],
     [
-      "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
-      "F4-fachbefund"
-    ],
-    [
       "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht",
       "F4-fachbefund"
     ],
@@ -195,6 +199,22 @@
     ],
     [
       "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
+      "F4-fachbefund"
+    ],
+    [
+      "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
+      "F1-faktenfrische"
+    ],
+    [
+      "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
+      "F4-fachbefund"
+    ],
+    [
+      "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
+      "F1-faktenfrische"
+    ],
+    [
+      "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
       "F4-fachbefund"
     ],
     [
@@ -214,7 +234,7 @@
     "2026-08-10-dsl-wechselbonus-sichern": "bc8c8c8c72ef53d6a81bcec13931570528650af28063c7df0a3880694d00d4fa",
     "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas": "86105d9584f0bda69c602327fbc5ce0dd6501c9320f91b75c90774085e499065",
     "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": "c8b50def9e6eb51e8f247db44334d2b8f52ed002075ca20f9af825075127ebd5",
-    "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": "d1bfad75b4040fbfca697a84c04683a0a63cbe779b549c8ca4cea65b366c9dda",
+    "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": "0dbb8516f7df687caac86bd67df0ea1e60d228d696e157e40b6b2c76b61d10e1",
     "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": "86316b3dcb06c74587579e800f5363ae894253ad334298b28ecb2476e3c249e4",
     "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": "ee7d4c0c6f5f6c58e115ab77968bc2be4496533f857b4227a3f879590585429d",
     "2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel": "f21b7e8ea74798a6218da2cc8b9106ad70adc5e351060e6c5dd1d1ee7387d43a",
@@ -232,9 +252,9 @@
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": "b55c1cbf46cac8f0c1af76da8dc351850f11dd636718a5d3a3b192eb991508bf",
     "2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet": "35b4a73d33a20c3a56f796b062ad30198d26040682496af0d62a4ec046a71030",
-    "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": "689264a4de7744bc0de552a4992e40724bdda659d9312c0afc122134014569e5",
+    "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": "32f75d7a183b43120f4a50afe00b3ae3ec21e402334b59b13ac221dc406c81e8",
     "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen": "39908d52f45324e39d3302e7aaf0bba67868c4601750c6d3e8287ace015226e7",
-    "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": "7f45e492d523b65aba4f8776ceed2fce45db5bdbd787e1a3994fc973d0bc36ba",
+    "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": "e960f33bfe1d3e6246ca251fbce0949892eb5d3da05af0768b8db14691512db6",
     "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": "b1daa02618f231237e0b7750fc59e572910f5bc22deb7ca31619929ba9b3ba7e",
     "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen": "7aaabe8d0015d53278464faad71338f0adeb053b461092418d82425e090ec2e6",
     "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": "d761d9dd899dcebf7961bc458d6a6319ba8d32be59e7cb6a1bcc39ef28b114bb",
@@ -247,7 +267,7 @@
     "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": "ad9c5b8dc62c939a4a89edf395ef584b35de482edf56de3aa40044abdfda8c50",
     "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler": "ffd5183854fb1bfe6f57a16a3b7fc10ebd7fb0aa8ab0fcc033b91e84b299ed8e",
     "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": "cf69de2f674a886f2ae9ecc5b962f26db1ef4fb0f78c33da0e8266684b27e1e9",
-    "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": "fcfd33318e18a1de1638dafe854ee0928d9c577e70e1ec51b6850b4eaa248237",
+    "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": "136108b11e77246b2c15cc17808645f5c5f690bca72d5378434b80bc7357d2a1",
     "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag": "c640cfb7277755f2d24ef8058e99f3ce7dc16a49f3163b195f1b78adb96002b6",
     "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026": "7a227da660f8e2be555923bbdf0dbe93e8ed2ce7d01c04be7004048704f8ef79",
     "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer": "58636f1c6bb82bd0d9e7ff626a8b86893c55bad1859b233f890cb81655e321b3",
@@ -260,10 +280,10 @@
     "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": "75c24b61a45cc9b0fc2f3c093941eb125a9a5b8c0a9ca806e0d745c1cf0338f8",
     "2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert": "1a10d28b2299b364768d5e2d0517ff28b970f33fa6c2f56e75d67c4417b66ecf",
     "2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich": "a932ee391ffcfaee8d390067cb8e6354a58b7467bcec76d2a5a637bc3a1c62e9",
-    "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": "2ef379a9be50b89d3ceab63175370278c855124610f5258893f8b106eed69ed4",
+    "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": "6b583180f7a1fc3709004028d6561836bb1107e0ea3dfd80f0d5e8c1c7b8d172",
     "2026-09-30-grosseinkauf-und-vorrat-wann-bevorraten-sich-rechnet": "c9b2293a09189cc0634f8c276a8d6975054d47381f7e35d6dcd49a8f2283abdd",
     "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": "b126f07d0160338b9148bb3b4e8c09b14a363bfb3ad0a63f17623ffe8084f758",
-    "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": "0a303664e750f752d7c8d2e4cb41800c95eec01a4fd04b738d1ed2028464d3b5",
+    "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": "b8cad83ed6b6cdbf5b944ec5dc0d9fe42080fc8584697314d762283d16623ad8",
     "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss": "bdce833376cb51ba9cc26d2f876624e1863cb62d5b52286211536dcaa2f3ed22",
     "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": "af4bd0a269bc4c2d16b72cd20d9da25cf1b09d4b3f5e91668c7a8d9ed9e8b48f",
     "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest": "50867061334c4b577c556300c08d8921154f06a06b43852ba1554a957814e3cc",
@@ -345,6 +365,7 @@
       "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
+        "F1-faktenfrische",
         "F4-fachbefund"
       ]
     },
@@ -380,6 +401,7 @@
       "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
+        "F1-faktenfrische",
         "F4-fachbefund"
       ]
     },
@@ -387,13 +409,7 @@
       "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
-        "F4-fachbefund"
-      ]
-    },
-    {
-      "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
-      "grund": "kein sicherer deterministischer Bestandsheiler",
-      "checks": [
+        "F1-faktenfrische",
         "F4-fachbefund"
       ]
     },
@@ -479,6 +495,7 @@
       "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
+        "F1-faktenfrische",
         "F4-fachbefund"
       ]
     },
@@ -567,13 +584,6 @@
       ]
     },
     {
-      "slug": "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
-      "grund": "kein sicherer deterministischer Bestandsheiler",
-      "checks": [
-        "F4-fachbefund"
-      ]
-    },
-    {
       "slug": "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
@@ -591,6 +601,22 @@
       "slug": "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
+        "F4-fachbefund"
+      ]
+    },
+    {
+      "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
+      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "checks": [
+        "F1-faktenfrische",
+        "F4-fachbefund"
+      ]
+    },
+    {
+      "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
+      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "checks": [
+        "F1-faktenfrische",
         "F4-fachbefund"
       ]
     },

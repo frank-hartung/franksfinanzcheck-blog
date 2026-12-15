@@ -9,6 +9,13 @@
 # ============================================================
 version: 1
 vorschlaege:
+- titel: 'Google Shopping: „Todesurteil“ für unabhängige Preisvergleichsportale?'
+  url: https://www.heise.de/hintergrund/Google-Shopping-Todesurteil-fuer-unabhaengige-Preisvergleichsportale-11560641.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+  quelle: heise online (Internet/Telekommunikation)
+  erfasst: '2026-12-15T07:30:38'
+  brief: 2026-12-15-internet-recherche.json
+  status: offen
+  notiz: Automatisch erfasst aus 2026-12-15-internet-recherche.json – Quellenprüfung erforderlich.
 - titel: Wirkung der Stromsteuersenkung könnte verpuffen
   url: https://www.tagesschau.de/wirtschaft/energie/stromsteuersenkung-teuer-100.html
   quelle: Tagesschau Wirtschaft (RSS)
@@ -541,4 +548,4 @@ vorschlaege:
   brief: 2026-09-28-internet-recherche.json
   status: offen
   notiz: Automatisch erfasst aus 2026-09-28-internet-recherche.json – Quellenprüfung erforderlich.
-zuletzt_ergaenzt: '2026-12-13T05:18:21'
+zuletzt_ergaenzt: '2026-12-15T07:30:38'

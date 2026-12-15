@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: cf1de624ff2618028a5708d59a87d65235f724c30b1e625d1e08f7269b8f1846
+    sha256: 37040909a55e8757e36d6e91db12488edd0d2d6791417237b3c6a62b5206f9d5
     geprueft_am: 2026-12-14
 faktenfrische_aliases:
   - "2026-11-24-wlan-verbessern-verstaerker-oder-mesh-was-passt"

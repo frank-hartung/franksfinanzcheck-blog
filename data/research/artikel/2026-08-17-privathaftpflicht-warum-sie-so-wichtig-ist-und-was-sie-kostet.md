@@ -1,6 +1,6 @@
 # Faktenfrische: Privathaftpflicht: Warum so wichtig und was sie kostet
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:17 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:30 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet/index.md`
@@ -11,19 +11,6 @@
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
 
 ## Fundstellen
-
-### Referenzseite gdv.de
-
-- ✅ belegfähig · Herausgeber: Gesamtverband der Deutschen Versicherungswirtschaft
-- Quelle: <https://www.gdv.de/gdv/medien/medieninformationen>
-
-> *   [Rente & Vorsorge](https://www.gdv.de/gdv/themen/leben "Rente & Vorsorge")
->         *   [Naturgefahren](https://www.gdv.de/gdv/themen/klima "Naturgefahren")
->         *   [Digitalisierung](https://www.gdv.de/gdv/themen/digitalisierung "Digitalisierung")
->         *   [Gesellschaft](https://www.gdv.de/gdv/themen/gesellschaft "Gesellschaft")
->         *   [Industrieversicherung](https://www.gdv.de/gdv/themen/industrieversicherung "Industrieversicherung")
->         *   [Konjunktur & Märkte](https://www.gdv.de/gdv/themen/wirtschaft "Konjunktur & Märkte")
->         *   [Mobilität](https://www.gdv.de/gdv/t
 
 ### Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen
 
@@ -41,14 +28,18 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
+Status: geprüft (groq:openai/gpt-oss-120b)
 
-- **luecke** – Der Schutz kostet nur wenige Euro im Monat. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **luecke** – Typischer Jahresbeitrag (ca.) Single 45 € bis 75 €
+- **luecke** – Der Schutz kostet nur wenige Euro im Monat.
+- **luecke** – Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr).
 - **luecke** – Schlüsselverlust kann Kosten von ca. 3.000 € bis 15.000 € verursachen.
-- **luecke** – Deckungssumme 30 bis 50 Millionen Euro gilt als Standard (Stand: Oktober 2026). (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **luecke** – Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen.
+- **praezision** – Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung.
+- **luecke** – Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich.
 
 ## Offene GEO-Punkte
 
 - keine
+
+## Kanal-Störungen
+
+- gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)
