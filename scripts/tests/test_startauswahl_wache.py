@@ -140,6 +140,34 @@ class HeilungTest(unittest.TestCase):
             sw.heile(self.index, posts_dir=self.posts)
         self.assertEqual(vorher, open(self.index, encoding="utf-8").read())
 
+    def test_ersatz_wird_nicht_zweimal_vergeben(self):
+        """Zwei Funde, eine Pillar: derselbe Ratgeber darf nicht doppelt stehen."""
+        _post(self.verz, "gehalten-a", draft="true", pillar="doppelt")
+        _post(self.verz, "gehalten-b", draft="true", pillar="doppelt")
+        _post(self.verz, "doppelt-x", pillar="doppelt", datum="2026-03-04")
+        _post(self.verz, "doppelt-y", pillar="doppelt", datum="2026-01-05")
+        self._schreibe_index("  - page: /posts/gehalten-a/\n    teaser: \"A\"\n"
+                             "  - page: /posts/gehalten-b/\n    teaser: \"B\"\n")
+        proto = sw.heile(self.index, posts_dir=self.posts)
+        self.assertEqual(len(proto), 2)
+        roh = open(self.index, encoding="utf-8").read()
+        self.assertEqual(roh.count("/posts/doppelt-x/"), 1)
+        self.assertEqual(roh.count("/posts/doppelt-y/"), 1)
+
+    def test_sichtbare_karte_wird_nicht_als_ersatz_wiederverwendet(self):
+        """Ein Ersatz, der schon auf der Startseite steht, wäre eine Dublette.
+
+        Die Wache preferiert fail-closed statt einer doppelten Karte – eine
+        Startseite, die denselben Ratgeber zweimal zeigt, ist ein Inhalts-
+        befund, nicht eine Heilung.
+        """
+        _post(self.verz, "gehalten", draft="true", pillar="gemischt")
+        _post(self.verz, "sicher", pillar="gemischt", datum="2026-02-02")
+        self._schreibe_index("  - page: /posts/gehalten/\n    teaser: \"A\"\n"
+                             "  - page: /posts/sicher/\n    teaser: \"S\"\n")
+        with self.assertRaises(SystemExit):
+            sw.heile(self.index, posts_dir=self.posts)
+
 
 class BestandTest(unittest.TestCase):
     def test_repo_ist_gruen(self):

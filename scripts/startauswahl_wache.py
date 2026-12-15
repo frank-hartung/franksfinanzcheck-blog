@@ -325,6 +325,39 @@ def selftest() -> int:
         if "einsame-pillar" not in open(index, encoding="utf-8").read():
             fehler.append("fail-closed hat doch geschrieben")
 
+        # 6. Doppelter Fund derselben Pillar: Derselbe Ratgeber darf nicht
+        #    zweimal auf der Startseite stehen. Die Quote an Kandidaten muss
+        #    also beim zweiten Fund schon das erste Mal vergebene Ziel
+        #    ausschließen.
+        with open(index, "w", encoding="utf-8") as fh:
+            fh.write("---\ntitle: x\nstartauswahl:\n"
+                     "  - page: /posts/gehalten-a/\n"
+                     "    teaser: \"A\"\n"
+                     "  - page: /posts/gehalten-b/\n"
+                     "    teaser: \"B\"\n---\n\nBody.\n")
+        schreibe(verz, "gehalten-a", draft="true", pillar="doppelt")
+        schreibe(verz, "gehalten-b", draft="true", pillar="doppelt")
+        schreibe(verz, "doppelt-x", datum="2026-03-04", pillar="doppelt")
+        schreibe(verz, "doppelt-y", datum="2026-01-05", pillar="doppelt")
+        proto = heile(index, posts_dir=posts)
+        roh = open(index, encoding="utf-8").read()
+        if len(proto) != 2:
+            fehler.append(f"Zwei Funde → zwei Ersätze erwartet, kam: {proto}")
+        if roh.count("/posts/doppelt-x/") != 1 or roh.count("/posts/doppelt-y/") != 1:
+            fehler.append(f"Ersatz doppelt belegt: {roh}")
+
+        # 7. Redaktions-Kommentare im Block überleben die Heilung. Die
+        #    Datei trägt die Notiz zu den Pagination-Aliasen; eine Neubildung
+        #    der Liste darf sie nicht mit wegwerfen.
+        with open(index, "w", encoding="utf-8") as fh:
+            fh.write("---\ntitle: x\nstartauswahl:\n"
+                     "# Keine Pagination-Aliase – bricht hugo --minify ab.\n"
+                     "  - page: /posts/gehaltener-artikel/\n"
+                     "    teaser: \"x\"\n---\n\nBody.\n")
+        heile(index, posts_dir=posts)
+        if "Pagination-Aliase" not in open(index, encoding="utf-8").read():
+            fehler.append("Redaktions-Kommentar im Block ging verloren")
+
     if fehler:
         print("🛑 Startauswahl-Wache-Selbsttest fehlgeschlagen:")
         for f in fehler:
