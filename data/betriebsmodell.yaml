@@ -51,6 +51,10 @@ f4_autopilot:
   wiederholung_nach_tagen: 7
   # Höchstens so viele Ersetzungen je Befund (Minimal-Eingriff).
   max_korrekturen_je_befund: 3
+  # Faktenfrische-Cadence-Holds vor dem übrigen Backlog bearbeiten, damit
+  # eine Recherche die blockierte Veröffentlichung gezielt wieder in die
+  # normale Kadenz-Re-Queue stellen kann (nie direkt live schalten).
+  holds_zuerst: true
   # Live-Artikel zuerst; Entwürfe erst, wenn kein Live-Befund offen ist.
   live_zuerst: true
 

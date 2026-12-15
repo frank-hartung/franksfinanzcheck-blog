@@ -246,6 +246,17 @@ GATE_BEFUNDE: tuple[dict, ...] = (
     {"muster": "reserve-qualitäts-gate: umfang:", "klasse": HEILBAR,
      "heiler": ("check_length.py",),
      "grund": "Kurzer Vorstufen-Entwurf wird von check_length.py verlängert."},
+    # Quellen-Funde stehen vor dem generischen `frontmatter`-Muster weiter
+    # unten: „Quellen-Gate … Frontmatter“ ist kein Quelldefekt, sondern ein
+    # belegbarer Rechercheauftrag. `faktenfrische.py` darf nur aus dem
+    # verifizierten Recherche-Dossier schreiben (C15); ohne Beleg bleibt der
+    # Hold bestehen und wird nicht als unheilbar aus dem Pool genommen.
+    {"muster": "quellen-gate nicht bestanden", "klasse": HEILBAR,
+     "heiler": ("faktenfrische.py",),
+     "grund": "Die Quellenbasis wird aus dem belegten Recherche-Dossier nachgezogen."},
+    {"muster": "quellenbasis fehlt", "klasse": HEILBAR,
+     "heiler": ("faktenfrische.py",),
+     "grund": "Die Quellenbasis wird aus dem belegten Recherche-Dossier nachgezogen."},
     {"muster": "faktenfrische", "klasse": HEILBAR, "heiler": ("faktenfrische.py",),
      "grund": "Erst-/Folgerecherche zieht der echte Rechercheweg nach."},
     # REPARATUR 07.10.2026 (WACHE-609): Bis hierher stand nur
@@ -570,6 +581,14 @@ def run_selftest() -> int:
         "**Faustregel:**")
     if _rqg["klasse"] != HEILBAR or "redaktions_standard.py" not in _rqg["heiler"]:
         fehler.append("Reserve-Qualitäts-Gate muss als heilbar klassifiziert sein (#710)")
+    quellenfund = gate_befund_klasse(
+        "Quellen-Gate nicht bestanden: Quellenbasis fehlt im Frontmatter")
+    if (quellenfund["klasse"] != HEILBAR
+            or quellenfund["heiler"] != ["faktenfrische.py"]
+            or gate_befund_ausmusterbar(
+                "Quellen-Gate nicht bestanden: Quellenbasis fehlt im Frontmatter")[0]):
+        fehler.append("Quellen-Gate muss vor dem generischen Frontmatter-Muster "
+                      "als heilbar gelten (#1536)")
     if gate_befund_klasse("Gate-Ausnahme: x")["klasse"] != TRANSIENT:
         fehler.append("Werkzeugfehler muss transient sein")
     if gate_befund_klasse("Freigabe fehlt")["klasse"] != MENSCHLICH:

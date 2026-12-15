@@ -769,22 +769,55 @@ def kurzantwort_failures(candidates):
     return fehlend, None
 
 
+def _frontmatter_fuer_quellen_gate(content):
+    """Liefert ausschließlich das begrenzte YAML-Frontmatter, sonst ``None``."""
+    if not isinstance(content, str):
+        return None
+    zeilen = content.splitlines()
+    if not zeilen or zeilen[0].lstrip("\ufeff").strip() != "---":
+        return None
+    for ende in range(1, len(zeilen)):
+        if zeilen[ende].strip() == "---":
+            return "\n".join(zeilen[1:ende])
+    return None
+
+
+def _yaml_wert_hat_inhalt(wert):
+    """Prüft, ob ein geparster YAML-Wert echte, nicht-leere Nutzdaten trägt."""
+    if wert is None:
+        return False
+    if isinstance(wert, str):
+        return bool(wert.strip())
+    if isinstance(wert, (list, tuple)):
+        return any(_yaml_wert_hat_inhalt(eintrag) for eintrag in wert)
+    if isinstance(wert, dict):
+        return any(_yaml_wert_hat_inhalt(eintrag)
+                   for eintrag in wert.values())
+    return bool(wert)
+
+
 def quellenbasis_vorhanden(content):
     """Trägt das Frontmatter einen nicht-leeren `quellen:`-Block?
 
     Die EINE Regel des Quellen-Gates (M4, #1146–#1204) – auch für Vorprüfer
-    wie die Endredaktion, damit niemand eine zweite Fassung nachbaut.
-    `quellen:` mit Listeninhalt (auch eingerückt) zählt; `quellen: []` und
-    ein nacktes `quellen:` ohne Folgetext nicht.
+    wie die Endredaktion und Faktenfrische, damit niemand eine zweite Fassung
+    nachbaut. Das Frontmatter wird als YAML gelesen: eingerückte und auf
+    Schlüssel-Ebene stehende Sequenzen, Inline-Listen sowie Leerzeilen vor dem
+    nächsten Feld haben damit dieselbe Bedeutung. `quellen: []`, `null`, ein
+    nackter Schlüssel und Inhalte NACH der schließenden `---`-Grenze zählen
+    nicht. Ungültiges oder unvollständiges YAML ist kein Quellenbeweis.
     """
-    treffer = re.search(
-        r"(?m)^quellen:[ \t]*(?P<inline>[^\n#]*)\n(?P<block>(?:[ \t]+[^\n]*\n?)*)",
-        content,
-    )
-    wert = (treffer.group("inline").strip() if treffer else "")
-    block = (treffer.group("block").strip() if treffer else "")
-    hat_liste = bool(block) or wert.startswith("-")
-    return hat_liste or wert not in ("", "[]", "null", "~")
+    frontmatter = _frontmatter_fuer_quellen_gate(content)
+    if frontmatter is None:
+        return False
+    try:
+        import yaml
+        daten = yaml.safe_load(frontmatter)
+    except Exception:  # noqa: BLE001 – ein nicht lesbarer Beleg ist kein Beleg
+        return False
+    if not isinstance(daten, dict):
+        return False
+    return _yaml_wert_hat_inhalt(daten.get("quellen"))
 
 
 def quellen_failures(candidates):
@@ -1316,7 +1349,8 @@ def main():
                     try:
                         sys.path.insert(0, os.path.join(BLOG_DIR, "scripts"))
                         import park_state
-                        grund = "faktenfrische: " + "; ".join(facts_fail[slug])
+                        grund = (park_state.FAKTENFRISCHE_HOLD_PREFIX + " "
+                                 + "; ".join(facts_fail[slug]))
                         if len(grund) > 180:
                             grund = grund[:177] + "…"
                         park_state.hold(path, grund)

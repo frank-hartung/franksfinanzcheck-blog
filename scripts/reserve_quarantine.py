@@ -218,6 +218,60 @@ def save_state(state: dict, path: Path = STATE) -> None:
     artifacts.write_object(path, state, sort_keys=True)
 
 
+def reklassifiziere(state: dict | None = None,
+                    path: Path | str | None = None) -> list[str]:
+    """Leitet gespeicherte Klassen bei jeder Verwendung erneut aus der SSOT ab.
+
+    Das Quarantäne-Gedächtnis ist ein Cache, keine zweite Regelquelle:
+    `grund` wird mit `reserve_blocker_klassen.gate_befund_klasse()` neu
+    klassifiziert, bevor `record()` entscheidet oder `status()` berichtet.
+    Damit kann eine frühere Code-Fassung einen Fund nicht dauerhaft als
+    `unheilbar` festschreiben. Ein expliziter Aufruf ohne `state` schreibt die
+    Migration atomar; ein injizierter Zustand wird nur im Speicher geändert,
+    sodass Dry-Runs keine Datei anfassen.
+
+    Rückgabe: Slugs mit geänderter Klasse bzw. veraltetem Heiler-Cache.
+    """
+    state_path = Path(path) if path is not None else STATE
+    persistent = state is None
+    if state is None:
+        state = load_state(state_path)
+    if not isinstance(state, dict):
+        raise ValueError("Quarantäne-Zustand muss ein Objekt sein")
+
+    aenderungen: list[str] = []
+    for slug, eintrag in state.items():
+        if not isinstance(eintrag, dict):
+            raise ValueError(f"Quarantäne-Eintrag {slug!r} ist kein Objekt")
+        grund = eintrag.get("grund")
+        bewertung = bk.gate_befund_klasse(grund if isinstance(grund, str) else "")
+        klasse_neu = bewertung["klasse"]
+        heiler_neu = list(bewertung["heiler"])
+        klasse_alt = eintrag.get("klasse")
+        eintrag_geaendert = False
+        if klasse_alt != klasse_neu:
+            eintrag["klasse"] = klasse_neu
+            eintrag["klassen_korrigiert"] = {
+                "war": klasse_alt,
+                "ist": klasse_neu,
+                "seit": now_iso(),
+                "grund": ("Fund-Klasse und Heiler wurden aus "
+                          "reserve_blocker_klassen neu abgeleitet."),
+            }
+            eintrag_geaendert = True
+        # Die Heilerliste gehört ebenfalls zur abgeleiteten Klassifikation.
+        # Alte Einträge ohne dieses Feld sind veraltet, nicht still „aktuell“.
+        if eintrag.get("heiler") != heiler_neu:
+            eintrag["heiler"] = heiler_neu
+            eintrag_geaendert = True
+        if eintrag_geaendert:
+            aenderungen.append(slug)
+
+    if persistent and aenderungen:
+        save_state(state, state_path)
+    return sorted(aenderungen)
+
+
 def audit(slug: str, grund: str, hits: int) -> None:
     """Eingriff ins Audit-Log – Quarantäne darf nie unsichtbar sein."""
     try:
@@ -285,6 +339,10 @@ def record(rows: list[dict], state_path: Path | None = None,
     posts_dir = Path(posts_dir) if posts_dir else POSTS_DIR
     limit = hits_limit()
     state = load_state(state_path)
+    # Das Gedächtnis ist nur ein Cache: Klassen aus alten Code-Fassungen
+    # werden gegen die aktuelle Fund-Klassen-SSOT neu abgeleitet. Persistiert
+    # wird erst am bestehenden apply-Punkt weiter unten (Dry-Run bleibt read-only).
+    reklassifiziere(state, state_path)
     blocked: list[dict] = []
     geschont: list[dict] = []
     seen = set()
@@ -397,12 +455,14 @@ def geschonte(state_path: Path | None = None) -> list[dict]:
     und warum. Ohne diese Liste wäre ein voller Pool nur eine Zahl.
     """
     state = load_state(Path(state_path) if state_path else STATE)
+    reklassifiziere(state)
     return [{"slug": slug, **eintrag} for slug, eintrag in sorted(state.items())
             if eintrag.get("geschont")]
 
 
 def status(state_path: Path | None = None, as_json: bool = False) -> int:
     state = load_state(Path(state_path) if state_path else STATE)
+    reklassifiziere(state)
     if as_json:
         print(json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True))
         return 0
@@ -660,16 +720,36 @@ def run_selftest() -> int:
     return 0
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(
         description="Reserve-Kandidaten nach wiederholtem Fund ausmustern")
     ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--state", default=str(STATE))
-    args = ap.parse_args()
+    ap.add_argument("--reklassifiziere", action="store_true",
+                    help="gespeicherte Fund-Klassen aus der aktuellen SSOT "
+                         "neu ableiten und nötige Änderungen schreiben")
+    args = ap.parse_args(argv)
     if args.selftest:
         return run_selftest()
+    if args.reklassifiziere:
+        try:
+            geaendert = reklassifiziere(path=Path(args.state))
+        except Exception as exc:  # noqa: BLE001 – kaputtes Gedächtnis bleibt rot
+            print(f"🛑 Reklassifizierung nicht beweisbar: {exc}", file=sys.stderr)
+            return 2
+        if args.json:
+            print(json.dumps({"geaendert": geaendert,
+                              "anzahl": len(geaendert)}, ensure_ascii=False))
+        elif geaendert:
+            print(f"🧭 {len(geaendert)} Quarantäne-Eintrag/Einträge "
+                  "(Klasse/Heiler) gegen die SSOT korrigiert:")
+            for slug in geaendert:
+                print(f"   - {slug}")
+        else:
+            print("✅ Alle Klassen-Felder entsprechen der SSOT – nichts zu heilen.")
+        return 0
     return status(Path(args.state), args.json)
 
 

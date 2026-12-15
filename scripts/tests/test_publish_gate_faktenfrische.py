@@ -100,7 +100,8 @@ class FaktenfrischeCollectorTests(unittest.TestCase):
                 "---\nText.\n",
                 encoding="utf-8",
             )
-            art = {"pfad": str(path), "slug": "hold",
+            roh = path.read_text(encoding="utf-8")
+            art = {"pfad": str(path), "slug": "hold", "roh": roh,
                    "cadence_grund": "faktenfrische: Erstrecherche"}
 
             self.assertTrue(faktenfrische.rearm_faktenfrische_hold(
@@ -108,6 +109,33 @@ class FaktenfrischeCollectorTests(unittest.TestCase):
             text = path.read_text(encoding="utf-8")
             self.assertIn("cadence_wait: true", text)
             self.assertIn("faktenfrische aufgehoben", text)
+
+    def test_rearm_faellt_auf_aktuellen_hold_nicht_auf_alten_snapshot(self):
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "hold" / "index.md"
+            path.parent.mkdir()
+            original = (
+                "---\n"
+                "title: Hold\n"
+                "draft: true\n"
+                "cadence_demoted: 2026-10-05T12:00:00Z\n"
+                'cadence_grund: "faktenfrische: Erstrecherche"\n'
+                "---\nText.\n"
+            )
+            path.write_text(original, encoding="utf-8")
+            art = {"pfad": str(path), "slug": "hold", "roh": original}
+            # Zwischen Einlesen und Re-Queue ist der Artikel manuell gehalten
+            # worden. Der alte Faktenfrische-Snapshot darf diesen Zustand nicht
+            # in die normale Kadenz-Queue umwandeln.
+            current = original.replace(
+                "faktenfrische: Erstrecherche", "redaktioneller Hold")
+            path.write_text(current, encoding="utf-8")
+
+            self.assertFalse(faktenfrische.rearm_faktenfrische_hold(
+                art, "faktencheck: 2026-10-05"))
+            self.assertEqual(path.read_text(encoding="utf-8"), current)
 
 
 if __name__ == "__main__":

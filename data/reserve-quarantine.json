@@ -4,8 +4,17 @@
     "fassung_gewechselt": true,
     "first": "2026-12-14T20:19:32Z",
     "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
+    "heiler": [
+      "faktenfrische.py"
+    ],
     "hits": 1,
-    "klasse": "unheilbar",
+    "klasse": "heilbar",
+    "klassen_korrigiert": {
+      "grund": "Fund-Klasse und Heiler wurden aus reserve_blocker_klassen neu abgeleitet.",
+      "ist": "heilbar",
+      "seit": "2026-12-15T10:08:31Z",
+      "war": "unheilbar"
+    },
     "laeufe": [
       "run:49376664101"
     ],
@@ -18,8 +27,17 @@
     "fassung_gewechselt": true,
     "first": "2026-12-14T20:19:32Z",
     "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
+    "heiler": [
+      "faktenfrische.py"
+    ],
     "hits": 1,
-    "klasse": "unheilbar",
+    "klasse": "heilbar",
+    "klassen_korrigiert": {
+      "grund": "Fund-Klasse und Heiler wurden aus reserve_blocker_klassen neu abgeleitet.",
+      "ist": "heilbar",
+      "seit": "2026-12-15T10:08:31Z",
+      "war": "unheilbar"
+    },
     "laeufe": [
       "run:49376664101"
     ],
@@ -32,8 +50,17 @@
     "fassung_gewechselt": true,
     "first": "2026-12-14T20:19:32Z",
     "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
+    "heiler": [
+      "faktenfrische.py"
+    ],
     "hits": 1,
-    "klasse": "unheilbar",
+    "klasse": "heilbar",
+    "klassen_korrigiert": {
+      "grund": "Fund-Klasse und Heiler wurden aus reserve_blocker_klassen neu abgeleitet.",
+      "ist": "heilbar",
+      "seit": "2026-12-15T10:08:31Z",
+      "war": "unheilbar"
+    },
     "laeufe": [
       "run:49376664101"
     ],
@@ -46,8 +73,17 @@
     "fassung_gewechselt": true,
     "first": "2026-12-14T20:19:32Z",
     "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
+    "heiler": [
+      "faktenfrische.py"
+    ],
     "hits": 1,
-    "klasse": "unheilbar",
+    "klasse": "heilbar",
+    "klassen_korrigiert": {
+      "grund": "Fund-Klasse und Heiler wurden aus reserve_blocker_klassen neu abgeleitet.",
+      "ist": "heilbar",
+      "seit": "2026-12-15T10:08:31Z",
+      "war": "unheilbar"
+    },
     "laeufe": [
       "run:49376664101"
     ],
@@ -60,6 +96,12 @@
     "fassung_gewechselt": true,
     "first": "2026-12-14T20:19:32Z",
     "grund": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine.",
+    "heiler": [
+      "redaktions_standard.py",
+      "check_titles.py",
+      "lesbarkeit_heiler.py",
+      "profi_polish.py"
+    ],
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
@@ -74,6 +116,9 @@
     "fassung_gewechselt": true,
     "first": "2026-12-14T20:19:32Z",
     "grund": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
+    "heiler": [
+      "faktenfrische.py"
+    ],
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
@@ -88,6 +133,9 @@
     "fassung_gewechselt": true,
     "first": "2026-12-14T20:19:32Z",
     "grund": "Reserve-Qualitäts-Gate: Umfang: 1224 Wörter / 9067 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+    "heiler": [
+      "check_length.py"
+    ],
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
@@ -102,6 +150,9 @@
     "fassung_gewechselt": true,
     "first": "2026-12-14T20:19:32Z",
     "grund": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
+    "heiler": [
+      "faktenfrische.py"
+    ],
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
@@ -116,6 +167,12 @@
     "fassung_gewechselt": true,
     "first": "2026-12-14T20:19:32Z",
     "grund": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
+    "heiler": [
+      "redaktions_standard.py",
+      "check_titles.py",
+      "lesbarkeit_heiler.py",
+      "profi_polish.py"
+    ],
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
@@ -130,6 +187,12 @@
     "fassung_gewechselt": true,
     "first": "2026-12-14T20:19:32Z",
     "grund": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild.",
+    "heiler": [
+      "redaktions_standard.py",
+      "check_titles.py",
+      "lesbarkeit_heiler.py",
+      "profi_polish.py"
+    ],
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
@@ -144,6 +207,9 @@
     "fassung_gewechselt": true,
     "first": "2026-12-14T20:19:32Z",
     "grund": "Reserve-Qualitäts-Gate: Umfang: 874 Wörter / 5928 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+    "heiler": [
+      "check_length.py"
+    ],
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
@@ -158,6 +224,9 @@
     "fassung_gewechselt": true,
     "first": "2026-12-14T20:19:32Z",
     "grund": "Reserve-Qualitäts-Gate: Umfang: 940 Wörter / 6815 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+    "heiler": [
+      "check_length.py"
+    ],
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [

@@ -70,6 +70,63 @@ class F4Autopilot(unittest.TestCase):
     def test_selbsttest(self):
         self.assertEqual(ap.selftest(), 0)
 
+    def test_faktenfrische_holds_gehen_nach_ssot_vor_live_und_backlog(self):
+        """#1570: Ein Faktenfrische-Hold blockiert den Publish-Slot und wird
+        vor Live-Befunden bearbeitet, wenn die Betriebsmodell-SSOT es erlaubt."""
+        hold = "2026-12-01-fakten-hold"
+        live = "2026-12-02-live"
+        alt = "2026-01-01-backlog"
+        gruppen = {live: [{"alter_tage": 20}], hold: [{"alter_tage": 1}],
+                   alt: [{"alter_tage": 90}]}
+        self.assertTrue(bm.f4_einstellungen()["holds_zuerst"])
+        hold_classifier = lambda slug: slug == hold
+        enabled = ap.reihenfolge_gruppen(
+            gruppen, lambda slug: slug == live, hold_classifier,
+            holds_zuerst=bm.f4_einstellungen()["holds_zuerst"])
+        self.assertEqual(hold, enabled[0])
+        disabled = ap.reihenfolge_gruppen(
+            gruppen, lambda slug: slug == live, hold_classifier,
+            holds_zuerst=False)
+        self.assertEqual(live, disabled[0])
+
+    def test_hold_klassifikation_nutzt_park_state_ssot(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            posts = Path(tmp)
+            held = posts / "hold" / "index.md"
+            held.parent.mkdir(parents=True)
+            held.write_text(
+                '---\ntitle: "Hold"\ndraft: true\n'
+                'cadence_demoted: "2026-12-01"\n'
+                'cadence_grund: "faktenfrische: Quelle fehlt"\n---\nText.\n',
+                encoding="utf-8")
+            generic = posts / "generic" / "index.md"
+            generic.parent.mkdir(parents=True)
+            generic.write_text(
+                '---\ntitle: "Manual"\ndraft: true\n'
+                'cadence_demoted: "2026-12-01"\n'
+                'cadence_grund: "redaktioneller Hold"\n---\nText.\n',
+                encoding="utf-8")
+            rearmed = posts / "rearmed" / "index.md"
+            rearmed.parent.mkdir(parents=True)
+            rearmed.write_text(
+                '---\ntitle: "Rearmed"\ndraft: true\n'
+                'cadence_wait: true\n'
+                'cadence_grund: "faktenfrische aufgehoben"\n---\nText.\n',
+                encoding="utf-8")
+            self.assertTrue(ap.artikel_ist_faktenfrische_hold("hold", posts))
+            self.assertFalse(ap.artikel_ist_faktenfrische_hold("generic", posts))
+            self.assertFalse(ap.artikel_ist_faktenfrische_hold("rearmed", posts))
+
+    def test_hold_prioritaet_ist_am_betriebsmodell_schaltbar(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "betrieb.yaml"
+            p.write_text("modus: ki-autopilot\nf4_autopilot:\n  holds_zuerst: false\n",
+                         encoding="utf-8")
+            self.assertFalse(bm.f4_einstellungen(p)["holds_zuerst"])
+            p.write_text("modus: ki-autopilot\nf4_autopilot:\n  holds_zuerst: true\n",
+                         encoding="utf-8")
+            self.assertTrue(bm.f4_einstellungen(p)["holds_zuerst"])
+
     def test_fokus_kerne_werden_zuerst_entschieden(self):
         """#763: Neue Befunde auf HEIZ/REISE dürfen nicht hinter dem
         Backlog sortieren – sonst steht die Fokus-Regression tagelang rot,

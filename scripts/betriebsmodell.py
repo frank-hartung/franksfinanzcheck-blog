@@ -93,12 +93,22 @@ def menschliche_tickets(pfad: Path | str = SSOT) -> bool:
 
 def f4_einstellungen(pfad: Path | str = SSOT) -> dict:
     standard = {"max_befunde_pro_lauf": 30, "wiederholung_nach_tagen": 7,
-                "max_korrekturen_je_befund": 3, "live_zuerst": True}
+                "max_korrekturen_je_befund": 3, "live_zuerst": True,
+                "holds_zuerst": False}
     roh = _sicher(pfad).get("f4_autopilot") or {}
     if isinstance(roh, dict):
         for k in standard:
-            if k in roh:
-                standard[k] = roh[k]
+            if k not in roh:
+                continue
+            wert = roh[k]
+            if k in ("live_zuerst", "holds_zuerst"):
+                # Ein YAML-String "false" ist truthy in Python. Ungültige
+                # Schalterwerte dürfen keine verdeckte Prioritätsänderung
+                # bewirken; nur echte YAML-Booleans überschreiben den Default.
+                if type(wert) is bool:
+                    standard[k] = wert
+            else:
+                standard[k] = wert
     return standard
 
 
@@ -127,6 +137,18 @@ def selftest() -> int:
             fehler.append("Tickets trotz Autopilot erlaubt")
         if entscheider(p) != "KI-Autopilot":
             fehler.append("Entscheider falsch")
+        p.write_text("modus: ki-autopilot\nf4_autopilot:\n  holds_zuerst: true\n", encoding="utf-8")
+        if not f4_einstellungen(p)["holds_zuerst"]:
+            fehler.append("holds_zuerst wird nicht aus der Betriebsmodell-SSOT gelesen")
+        p.write_text("modus: ki-autopilot\nf4_autopilot:\n  holds_zuerst: false\n", encoding="utf-8")
+        if f4_einstellungen(p)["holds_zuerst"]:
+            fehler.append("holds_zuerst=false kann die Priorisierung nicht abschalten")
+        p.write_text('''modus: ki-autopilot
+f4_autopilot:
+  holds_zuerst: "false"
+''', encoding="utf-8")
+        if f4_einstellungen(p)["holds_zuerst"]:
+            fehler.append("String-`false` darf den booleschen Schalter nicht aktivieren")
         p.write_text("modus: unsinn\n", encoding="utf-8")
         if autopilot_aktiv(p) or not menschliche_tickets(p):
             fehler.append("Ungültiger Modus fällt nicht auf den strengen Altmodus zurück")

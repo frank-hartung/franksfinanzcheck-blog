@@ -62,6 +62,11 @@ import re
 # Die von diesem Modul verwalteten Frontmatter-Schlüssel.
 FIELDS = ("cadence_wait", "cadence_demoted", "cadence_grund")
 
+# Publish-Gate, Faktenfrische und F4-Autopilot teilen sich diese Hold-Klasse.
+# Ein anderer Grund bleibt ein redaktioneller bzw. manueller Hold und darf
+# nicht von der Faktenrecherche oder dem Autopilot vorgezogen/aufgehoben werden.
+FAKTENFRISCHE_HOLD_PREFIX = "faktenfrische:"
+
 _DRAFT_RE = re.compile(r"(?m)^draft:\s*(true|false)\s*$")
 
 
@@ -164,6 +169,30 @@ def read(content):
         "grund": _field(fm, "cadence_grund"),
         "age_days": age,
     }
+
+
+def ist_faktenfrische_grund(grund):
+    """Gehört ein Parkgrund zur maschinenverwalteten Faktenfrische-Klasse?
+
+    Nur das eindeutige Präfix wird geteilt; ähnlich klingende
+    Redaktions-/Publish-Holds werden nicht aufgenommen.
+    """
+    return (isinstance(grund, str)
+            and grund.strip().casefold().startswith(FAKTENFRISCHE_HOLD_PREFIX))
+
+
+def ist_faktenfrische_hold(content):
+    """Ist `content` tatsächlich ein Faktenfrische-Hold, nicht bloß ein Grund?
+
+    Der Zustands-Check unterscheidet `hold` von `queue` und von einem bereits
+    live geschalteten Artikel mit veralteten Cadence-Feldern. Damit bleiben
+    Recherche und F4-Priorisierung an derselben Park-Zustands-SSOT.
+    """
+    if not isinstance(content, str):
+        return False
+    zustand = read(content)
+    return (zustand["state"] == "hold"
+            and ist_faktenfrische_grund(zustand.get("grund")))
 
 
 def _yaml_str(text):

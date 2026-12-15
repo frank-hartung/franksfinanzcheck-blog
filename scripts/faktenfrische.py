@@ -110,6 +110,10 @@ QUEUE_PFAD = os.path.join(BLOG_DIR, "data", "faktenfrische_queue.json")
 HISTORIE_PFAD = os.path.join(BLOG_DIR, "data", "faktenfrische_history.jsonl")
 REPORT_PFAD = os.path.join(BLOG_DIR, "FAKTENFRISCHE-REPORT.md")
 
+# Höchstens so viele Faktenfrische-Cadence-Holds werden je Korpuslauf vor die
+# Fristenliste gezogen. Die Quote bleibt Teil des Gesamtlaufbudgets.
+HALT_QUOTE = 5
+
 USER_AGENT = "franksfinanzcheck-faktenfrische/1.0 (Agent-Reach-Integration)"
 TIMEOUT_STD = 30
 MAX_ABRUF_BYTES = 2 * 1024 * 1024
@@ -232,6 +236,20 @@ def datum_von(text: str) -> dt.date | None:
         return None
 
 
+def _quellenbasis_vorhanden(roh: str) -> bool:
+    """Nutzt die Publish-Gate-SSOT für die Quellenwahrheit (C19).
+
+    Nicht lesbares Frontmatter oder ein nicht verfügbarer Gate-Parser ist kein
+    Beleg. In diesem Fall wird die GEO-Abdeckung bewusst nicht als vollständig
+    ausgewiesen.
+    """
+    try:
+        import publish_gate as pg
+        return bool(pg.quellenbasis_vorhanden(roh))
+    except Exception:  # noqa: BLE001 – unbekannt heißt: nicht belegt
+        return False
+
+
 def lade_artikel(pfad: str) -> dict | None:
     try:
         with open(pfad, encoding="utf-8") as fh:
@@ -256,7 +274,7 @@ def lade_artikel(pfad: str) -> dict | None:
         "cadence_grund": fm_wert(fm, "cadence_grund"),
         "datum": datum_von(fm_wert(fm, "date")),
         "faktencheck": datum_von(fm_wert(fm, "faktencheck")),
-        "quellen_vorhanden": bool(re.search(r"^quellen:\s*$", fm, re.MULTILINE)),
+        "quellen_vorhanden": _quellenbasis_vorhanden(roh),
         "fm": fm,
         "body": body,
         "roh": roh,
@@ -1295,10 +1313,14 @@ def rearm_faktenfrische_hold(art: dict, beleg: str) -> bool:
     weiterhin keinen Direkt-Publish – die Kadenz und das vollständige Gate
     entscheiden im nächsten Slot.
     """
-    if not str(art.get("cadence_grund") or "").startswith("faktenfrische:"):
-        return False
     try:
         import park_state
+        # Ausschlaggebend ist der aktuelle Zustand auf Platte, nicht der beim
+        # Einlesen gecachte Grund. Ein zwischenzeitlich manuell geänderter
+        # Entwurf darf durch den Recherche-Lauf nicht rearmt werden.
+        aktuell = Path(art["pfad"]).read_text(encoding="utf-8")
+        if not park_state.ist_faktenfrische_hold(aktuell):
+            return False
         grund = (f"faktenfrische aufgehoben: {beleg} – Re-Queue für "
                  "vollständigen Publish-Gate-Lauf")
         return bool(park_state.rearm(art["pfad"], grund))
@@ -1383,6 +1405,110 @@ def budget_fuer_lauf(cfg: dict, artikel: list[dict], stichtag: dt.date | None = 
         "sockel": sockel, "limit": limit,
         "erreicht": bool(empfehlung["erreicht"]),
         "plan": empfehlung["plan"],
+    }
+
+
+def ist_faktenfrische_hold(art: dict) -> bool:
+    """Ist `art` tatsächlich ein Faktenfrische-Park-Hold?
+
+    Die Zustandsmaschine und Präfix-SSOT liegen in `park_state`; ein bloßes
+    `cadence_grund`-Feld an einem Live-Artikel oder ein manueller Hold reicht
+    nicht. Der Hold wird dadurch nur von der Recherche-Kette aufgelöst, die ihn
+    selbst erzeugt hat.
+    """
+    try:
+        import park_state
+        return park_state.ist_faktenfrische_hold(str(art.get("roh") or ""))
+    except Exception:  # noqa: BLE001 – bei unbekanntem Zustand nicht raten
+        return False
+
+
+def arbeitsvorrat(bestand: list[dict], cfg: dict,
+                  stichtag: dt.date | None = None, *,
+                  vorlauf_tage: int = 7, neu: bool = False,
+                  erzwinge: bool = False,
+                  halte: bool = False) -> tuple[list[dict], list[dict],
+                                                list[dict], dict[str, int],
+                                                list[int]]:
+    """Berechnet fällige Arbeit, Vorlauf und Faktenfrische-Holds getrennt.
+
+    ``erzwinge`` gilt nur für einen expliziten Einzeldatei-Aufruf: Selbst bei
+    versehentlicher Übergabe eines Korpus wird genau dann erzwungen, wenn die
+    Auswahl genau ein Dokument enthält. Der Korpus-Lauf bleibt fristgebunden.
+    Holds werden – wenn ``halte`` gesetzt ist – vor jeder Fristbewertung in
+    eine eigene Arbeitsliste aufgenommen und dort dedupliziert. ``--neu``
+    hält diesen Bestandspfad bewusst aus; ein einzelner ``--file``-Auftrag
+    kann dagegen genau diesen einen Hold ausdrücklich bearbeiten.
+
+    Rückgabe: (fällig/erzwungen, Vorlauf, Holds, GEO-Lücken, GEO-Werte).
+    Die Reihenfolge der Lists ist noch nicht die Priorisierung; die Auswahl
+    wendet danach EDF für Fristen und eine gedeckelte Hold-Quote an.
+    """
+    kandidaten: list[dict] = []
+    vorlauf_kandidaten: list[dict] = []
+    halt_kandidaten: list[dict] = []
+    geo_luecken: dict[str, int] = {}
+    geo_werte: list[int] = []
+    einzeldatei_erzwungen = bool(erzwinge and len(bestand) == 1)
+
+    for art in bestand:
+        geo = geo_reife(art)
+        geo_werte.append(geo["prozent"])
+        for luecke in geo["offen"]:
+            geo_luecken[luecke] = geo_luecken.get(luecke, 0) + 1
+        frist = faelligkeit(art, cfg, stichtag)
+        art["_geo"], art["_faellig"] = geo, frist
+
+        fakten_hold = ist_faktenfrische_hold(art)
+        art["_faktenfrische_hold"] = fakten_hold
+        if neu and art.get("faktencheck") is not None and not einzeldatei_erzwungen:
+            continue
+        if fakten_hold and not einzeldatei_erzwungen:
+            if halte and not neu:
+                # Ein Hold ist eine Arbeitsanweisung, keine Fristklasse –
+                # auch dann, wenn seine reguläre Frist zufällig abgelaufen ist.
+                halt_kandidaten.append(art)
+            # Nicht im Erstellungs-/Korpus-Fristpfad doppelt zählen.
+            continue
+        if frist["faellig"] or einzeldatei_erzwungen:
+            art["_erzwinge_faktenfrische"] = bool(
+                einzeldatei_erzwungen and not frist["faellig"])
+            kandidaten.append(art)
+        elif (frist.get("restlaufzeit") is not None
+              and frist["restlaufzeit"] <= vorlauf_tage):
+            vorlauf_kandidaten.append(art)
+
+    return (kandidaten, vorlauf_kandidaten, halt_kandidaten,
+            geo_luecken, geo_werte)
+
+
+def laufauswahl(kandidaten: list[dict], vorlauf_kandidaten: list[dict],
+                halt_kandidaten: list[dict], budget: int, *,
+                halt_quote: int = HALT_QUOTE) -> dict:
+    """Wählt Holds aus ihrer eigenen Queue und wahrt jedes Rest-Queue-Item.
+
+    Die Hold-Quote ist eine Prioritätsobergrenze innerhalb des Gesamtsockels,
+    keine zusätzliche Budgeterhöhung. Ein nicht ausgewählter Hold bleibt in
+    ``holds_rest``; ein nicht ausgewählter Fristenartikel bleibt in
+    ``fristen_rest``. Die Aufrufer können so die serialisierte Queue lückenlos
+    aus genau diesen Partitionen aufbauen.
+    """
+    normal = sorted(kandidaten + vorlauf_kandidaten,
+                    key=lambda a: edf_schluessel(a, a["_faellig"]))
+    holds = sorted(halt_kandidaten,
+                   key=lambda a: edf_schluessel(a, a["_faellig"]))
+    cap = max(0, min(int(budget), int(halt_quote)))
+    holds_auswahl = holds[:cap]
+    fristen_budget = max(0, int(budget) - len(holds_auswahl))
+    fristen_auswahl = normal[:fristen_budget]
+    return {
+        "reihenfolge": normal,
+        "hold_reihenfolge": holds,
+        "hold_auswahl": holds_auswahl,
+        "fristen_auswahl": fristen_auswahl,
+        "auswahl": holds_auswahl + fristen_auswahl,
+        "holds_rest": holds[len(holds_auswahl):],
+        "fristen_rest": normal[len(fristen_auswahl):],
     }
 
 
@@ -1864,12 +1990,126 @@ def selftest() -> int:
     }
     pruefe("ST9m", bool(queue_invariante(kaputt4)), True)
 
+    # Wirkung (Arena #1570): Der echte Artikel-/Writer-/Re-Queue-Pfad muss
+    # belegte Quellen in einer Fixture nachziehen, ohne Body oder Freigabe
+    # anzufassen; ohne Beleg bleibt der Hold stehen.
+    if wirkungsprobe() != 0:
+        fehler.append("Offline-Wirkungsprobe für Quellen-Hold/Re-Queue ist rot")
+
     if fehler:
         print("🛑 Selbsttest FAKTENFRISCHE rot:")
         for f in fehler:
             print("   -", f)
         return 2
     print(f"✅ Selbsttest Faktenfrische: {gezaehlt}/{gezaehlt} Fälle grün.")
+    return 0
+
+
+def wirkungsprobe() -> int:
+    """Offline-Effektbeweis: belegte Recherche heilt genau den Quellen-Hold.
+
+    Die Probe führt den realen `verarbeite_seite`-/Writer-/Re-Queue-Pfad an
+    temporären Bytes aus. Recherche, Provider und Dossierablage sind Fixtures;
+    es gibt keinen Netzabruf, keine Änderung im Korpus und keine simulierte
+    menschliche Freigabe. Sie beweist Quellen-SSOT, Frontmatter-only-Schreiben,
+    Hold-Rearm in die Draft-Queue und den Fail-closed-Fall ohne Beleg.
+    """
+    import unittest.mock
+    import park_state
+    import publish_gate
+
+    fehler: list[str] = []
+    url = "https://www.destatis.de/wirkungsprobe/faktenfrische"
+    dossier = {
+        "treffer": [{"url": url, "titel": "Testquelle Destatis",
+                     "datum": "2026-12-01", "belegfaehig": True}],
+        "fehler": [], "begriffe": [], "kanaele": [], "erzeugt": "fixture",
+    }
+    body = ("## Testabschnitt\n\nEine unveränderte, redaktionelle Aussage.\n"
+            "\nDieser Artikeltext darf von der Faktenfrische nicht geändert werden.\n")
+    frontmatter = (
+        'title: "Zimmerpflanzen richtig pflegen"\n'
+        'description: "Ein Fixture für den Offline-Wirkungsnachweis."\n'
+        'draft: true\n'
+        'cadence_demoted: "2026-12-01T00:00:00Z"\n'
+        'cadence_grund: "faktenfrische: Quellenbasis fehlt"\n'
+    )
+    # Der gleiche, belegte Inhalt wird für die positive und die negative
+    # Probe frisch erstellt; der Temp-Pfad bleibt außerhalb des Content-Korpus.
+    with tempfile.TemporaryDirectory(prefix="faktenfrische-wirkung-") as tmp:
+        pfad = Path(tmp) / "artikel" / "index.md"
+        pfad.parent.mkdir(parents=True)
+        pfad.write_text(pu.join_article(frontmatter, body), encoding="utf-8")
+        art = lade_artikel(str(pfad))
+        if not art:
+            print("🛑 Wirkungsprobe: Fixture nicht lesbar", file=sys.stderr)
+            return 2
+        original_body = art["body"]
+        art["_faellig"] = {"grund": "Wirkungsprobe", "faellig": True,
+                           "prio": 0, "frist": None}
+        art["_geo"] = {"prozent": 0, "offen": []}
+        cfg = lade_config()
+
+        with (
+                unittest.mock.patch(__name__ + ".recherchiere", return_value=dossier),
+                unittest.mock.patch(__name__ + ".claude_fachpruefung",
+                                    return_value=([], [], "geprüft (wirkungsprobe)")),
+                unittest.mock.patch(__name__ + ".dossier_schreiben", return_value=None),
+        ):
+            lauf, offen = verarbeite_seite(art, cfg, schreiben=True)
+
+        neu = pfad.read_text(encoding="utf-8")
+        _, _, body_neu = pu.split_article(neu)
+        if offen:
+            fehler.append("Belegte Fixture-Recherche blieb unvollständig")
+        if body_neu != original_body:
+            fehler.append("Artikel-Body ist nicht byte-identisch")
+        if not publish_gate.quellenbasis_vorhanden(neu):
+            fehler.append("Quellen-SSOT erkennt die nachgezogene YAML-Sequenz nicht")
+        if not re.search(r"(?m)^faktencheck:\s*2026-", neu):
+            fehler.append("Faktencheck-Datum wurde nicht geschrieben")
+        zustand = park_state.read(neu)
+        if zustand["state"] != "queue" or not zustand["wait"]:
+            fehler.append("erfolgreicher Fakten-Hold ging nicht nur in die Re-Queue")
+        if not zustand["draft"]:
+            fehler.append("Wirkungsprobe hat den Entwurf direkt veröffentlicht")
+        if "redaktionelle_pruefung" in neu or "freigegeben" in neu:
+            fehler.append("Wirkungsprobe hat redaktionelle Freigabe simuliert")
+        if not any(a.startswith("faktenfrische-Hold: Re-Queue aktiviert")
+                   for a in lauf["aenderungen"]):
+            fehler.append("Laufbeleg nennt das Hold-Rearm nicht")
+
+        # Ohne belegfähigen Treffer darf weder Quellenbasis entstehen noch
+        # der Hold verschwinden – dieselbe reale Schreib- und Re-Queue-Funktion.
+        pfad.write_text(pu.join_article(frontmatter, body), encoding="utf-8")
+        art_ohne_beleg = lade_artikel(str(pfad))
+        art_ohne_beleg["_faellig"] = art["_faellig"]
+        art_ohne_beleg["_geo"] = art["_geo"]
+        leeres_dossier = {**dossier, "treffer": []}
+        with (
+                unittest.mock.patch(__name__ + ".recherchiere",
+                                    return_value=leeres_dossier),
+                unittest.mock.patch(__name__ + ".claude_fachpruefung",
+                                    return_value=([], [], "geprüft (wirkungsprobe)")),
+                unittest.mock.patch(__name__ + ".dossier_schreiben", return_value=None),
+        ):
+            _, unvollstaendig = verarbeite_seite(
+                art_ohne_beleg, cfg, schreiben=True)
+        roh_ohne_beleg = pfad.read_text(encoding="utf-8")
+        if not unvollstaendig or park_state.read(roh_ohne_beleg)["state"] != "hold":
+            fehler.append("Hold blieb ohne belegfähige Quelle nicht fail-closed stehen")
+        if publish_gate.quellenbasis_vorhanden(roh_ohne_beleg):
+            fehler.append("eine leere Dossier-Antwort wurde als Quellenbeleg gewertet")
+        if pu.split_article(roh_ohne_beleg)[2] != original_body:
+            fehler.append("Body driftete im Fail-closed-Fall")
+
+    if fehler:
+        print("🛑 Faktenfrische-Wirkungsprobe fehlgeschlagen:", file=sys.stderr)
+        for fehlertext in fehler:
+            print("   - " + fehlertext, file=sys.stderr)
+        return 2
+    print("✅ Faktenfrische-Wirkungsprobe: belegter Quellen-Hold → Draft-Re-Queue; "
+          "ohne Beleg bleibt Hold; Body byte-identisch, kein Release.")
     return 0
 
 
@@ -2112,6 +2352,29 @@ def queue_invariante(daten: dict) -> list[str]:
                 fehler.append(f"Arbeitsvorrat-Eintrag ohne boolesches "
                               f"`{feld}`: {slug}")
 
+    for slug, eintrag in vorrat.items():
+        queue_name = eintrag.get("warteschlange")
+        if queue_name not in (None, "faktenfrische_hold"):
+            fehler.append(f"Unbekannte Arbeits-Queue {queue_name!r}: {slug}")
+    if "cadence_holds" not in daten and any(
+            e.get("warteschlange") == "faktenfrische_hold" for e in vorrat.values()):
+        fehler.append("`cadence_holds` fehlt trotz Faktenfrische-Hold im Vorrat")
+    if "cadence_holds" in daten:
+        if not isinstance(daten.get("cadence_holds"), list):
+            fehler.append("`cadence_holds` fehlt als Liste")
+        else:
+            holds = index(daten["cadence_holds"])
+            erwartet_holds = {
+                slug: eintrag for slug, eintrag in vorrat.items()
+                if eintrag.get("warteschlange") == "faktenfrische_hold"
+            }
+            if set(holds) != set(erwartet_holds):
+                fehler.append("`cadence_holds` ist keine vollständige, "
+                              "überschneidungsfreie Projektion aus `arbeitsvorrat`")
+            for slug in sorted(set(holds) & set(erwartet_holds)):
+                if not feldgleich(holds[slug], erwartet_holds[slug]):
+                    fehler.append(f"`cadence_holds` widerspricht `arbeitsvorrat`: {slug}")
+
     if type(daten.get("schema")) is not int or daten["schema"] != QUEUE_SCHEMA:
         fehler.append(f"`schema` ist {daten.get('schema')!r}, "
                       f"erwartet Ganzzahl {QUEUE_SCHEMA}")
@@ -2170,6 +2433,11 @@ def queue_daten_bauen(*, uebersicht, fachbefunde, kapazitaet, abbrueche,
         "arbeitsvorrat": eintraege,
         "offen": [e for e in eintraege if e["status"] in QUEUE_STATUS_ARBEIT],
         "vorlauf": [e for e in eintraege if e["status"] == "vorlauf"],
+        # Eigene Projektion der Factsfreshness-Cadence-Holds. Die Einträge
+        # bleiben gleichzeitig Teil der kanonischen Arbeitsvorrats-Partition;
+        # die Invariante beweist, dass keine Kopie abweicht.
+        "cadence_holds": [e for e in eintraege
+                          if e.get("warteschlange") == "faktenfrische_hold"],
         "laeufe": laeufe,
     }
     probleme = queue_invariante(daten)
@@ -2394,12 +2662,16 @@ def main() -> int:
     p.add_argument("--offline", action="store_true", help="ohne Netzabruf (nur GEO-Reife)")
     p.add_argument("--strict", action="store_true", help="Exit 1 bei offenen Befunden")
     p.add_argument("--selftest", action="store_true")
+    p.add_argument("--wirkungsprobe", action="store_true",
+                   help="offline Reserve-Heiler-Wirkung an isolierten Fixtures beweisen")
     p.add_argument("--queue-normalisieren", action="store_true",
                    help="bestehende Queue auf Schema 2 heben (offen=Arbeit, "
                         "vorlauf=Termine); ohne --apply Trockenlauf, ohne "
                         "Recherche, Netz oder Artikeländerung")
     args = p.parse_args()
 
+    if args.wirkungsprobe:
+        return wirkungsprobe()
     if args.selftest:
         return selftest()
     if args.queue_normalisieren:
@@ -2448,32 +2720,24 @@ def main() -> int:
 
     budget, budget_info = budget_fuer_lauf(cfg, bestand, stichtag, args.max,
                                            auto_erlaubt=not args.neu)
+    if args.file:
+        # `bestand` enthält hier genau die Datei des Aufrufers. Auch bei
+        # --max>1 bleibt die Ausführung eine Ein-Seiten-Transaktion.
+        budget = 1
+        budget_info = {"quelle": "--file (genau eine Datei)", "sockel": 1,
+                       "limit": 1, "erreicht": True}
     vorlauf = int((cfg.get("planung") or {}).get("vorlauf_tage", 7))
 
     # Reserve-/Entwurfsartikel zählen als „neu“ – sie sollen VOR der
-    # Veröffentlichung ihre Erstrecherche bekommen.
-    kandidaten = []
-    vorlauf_kandidaten = []
-    geo_luecken: dict[str, int] = {}
-    geo_werte = []
-    for art in bestand:
-        geo = geo_reife(art)
-        geo_werte.append(geo["prozent"])
-        for luecke in geo["offen"]:
-            geo_luecken[luecke] = geo_luecken.get(luecke, 0) + 1
-        f = faelligkeit(art, cfg, stichtag)
-        art["_geo"], art["_faellig"] = geo, f
-        if args.neu and art.get("faktencheck") is not None:
-            continue
-        if f["faellig"]:
-            kandidaten.append(art)
-        elif (f.get("restlaufzeit") is not None
-              and f["restlaufzeit"] <= vorlauf):
-            # VORLAUF (#912): Eine Seite wird arbeitbar, bevor sie fällig
-            # wird. Wer erst am Stichtag anfängt, arbeitet an einer roten
-            # Scorecard. Der Vorlauf ist kein zweiter Fälligkeitsbegriff –
-            # „fällig“ bleibt `faellig`, hier wird nur früher gearbeitet.
-            vorlauf_kandidaten.append(art)
+    # Veröffentlichung ihre Erstrecherche bekommen. Ein --file-Auftrag ist
+    # dagegen explizit und erzwingt genau diese Datei; die Korpus-Auswahl bleibt
+    # an den Fristen und an der gedeckelten Hold-Quote gebunden.
+    halte_beruecksichtigen = not (args.neu or args.file)
+    (kandidaten, vorlauf_kandidaten, halt_kandidaten,
+     geo_luecken, geo_werte) = arbeitsvorrat(
+        bestand, cfg, stichtag, vorlauf_tage=vorlauf,
+        neu=bool(args.neu), erzwinge=bool(args.file),
+        halte=halte_beruecksichtigen)
 
     # Reihenfolge: EDF (früheste Frist zuerst) → Erstrecherche vor allem
     # → Ratgeber-Silo vor Einzelartikel (eine Silo-Seite trägt die interne
@@ -2485,13 +2749,27 @@ def main() -> int:
     # obwohl sie längst überfällig waren – die Klasse war stärker als die
     # Frist. Earliest-Deadline-First ist die Reihenfolge, die nachweislich
     # die wenigsten Fristen reißt, und sie macht Verhungern unmöglich.
-    arbeitsvorrat = sorted(kandidaten + vorlauf_kandidaten,
-                           key=lambda a: edf_schluessel(a, a["_faellig"]))
-    auswahl = arbeitsvorrat[:budget]
+    # Holds haben eine eigene, nachweisbare Teilqueue. Höchstens HALT_QUOTE
+    # werden aus dem Gesamtlaufbudget vorgezogen; danach geht das unverbrauchte
+    # Budget an EDF-Fristen. Nicht ausgewählte Holds und Fristen bleiben beide
+    # explizit in der Restqueue (kein Abschneiden an `reihenfolge[budget:]`).
+    plan = laufauswahl(kandidaten, vorlauf_kandidaten, halt_kandidaten, budget)
+    reihenfolge = plan["reihenfolge"]
+    halt_reihenfolge = plan["hold_reihenfolge"]
+    halt_auswahl = plan["hold_auswahl"]
+    auswahl = plan["auswahl"]
+    auswahl_slugs = {a.get("slug") for a in auswahl}
 
-    print(f"Faktenfrische: {len(bestand)} Artikel im Blick · {len(kandidaten)} fällig · "
+    echte_faellige = sum(
+        1 for art in bestand
+        if art.get("_faellig", {}).get("faellig")
+        and not art.get("_faktenfrische_hold"))
+    erzwungen = sum(1 for art in auswahl if art.get("_erzwinge_faktenfrische"))
+    print(f"Faktenfrische: {len(bestand)} Artikel im Blick · {echte_faellige} fällig · "
           f"{len(vorlauf_kandidaten)} im Vorlauf ({vorlauf} Tage) · "
-          f"{len(auswahl)} in diesem Lauf (Budget {budget}, {budget_info['quelle']})"
+          f"{len(halt_auswahl)}/{len(halt_reihenfolge)} Holds (Quote {HALT_QUOTE}) · "
+          f"{erzwungen} gezielt erzwungen · {len(auswahl)} in diesem Lauf "
+          f"(Budget {budget}, {budget_info['quelle']})"
           + (" · OFFLINE" if args.offline else ""))
 
     laeufe, befunde_gesamt, unvollstaendig, abbrueche = [], 0, [], []
@@ -2509,6 +2787,7 @@ def main() -> int:
             print(f"  🛑 Seite abgebrochen – der Lauf macht weiter: {fehler}",
                   file=sys.stderr)
             traceback.print_exc()
+            unvollstaendig.append(art)
             continue
         laeufe.append(eintrag)
         befunde_gesamt += len(eintrag["befunde"])
@@ -2538,8 +2817,12 @@ def main() -> int:
     uebersicht = {
         "gesamt": len(bestand),
         "ratgeber": sum(1 for a in bestand if a.get("bereich") == "ratgeber"),
-        "faellig": len(kandidaten),
+        "faellig": echte_faellige,
         "vorlauf": len(vorlauf_kandidaten),
+        "cadence_holds": len(halt_reihenfolge),
+        "cadence_holds_bearbeitet": len(halt_auswahl),
+        "cadence_hold_quote": HALT_QUOTE,
+        "gezielt_erzwungen": erzwungen,
         "bearbeitet": len(auswahl),
         "budget": budget,
         "budget_quelle": budget_info.get("quelle"),
@@ -2564,8 +2847,19 @@ def main() -> int:
     offene_slugs = {b.get("slug") for b in offene_fachbefunde}
     offene_slugs |= {b.get("ursprungs_slug") for b in offene_fachbefunde}
 
+    def hold_aktiv(art: dict) -> bool:
+        """Nach dem Lauf noch echter Hold? Lesefehler heißt: sicher stehen lassen."""
+        if not art.get("_faktenfrische_hold"):
+            return False
+        try:
+            import park_state
+            roh = Path(art["pfad"]).read_text(encoding="utf-8")
+            return park_state.ist_faktenfrische_hold(roh)
+        except Exception:  # noqa: BLE001 – nicht beweisbar heißt nicht gerettet
+            return True
+
     def vorrats_eintrag(art: dict, abgebrochen: bool = False) -> dict:
-        return {
+        eintrag = {
             "slug": art["slug"], "titel": art["titel"],
             "grund": art["_faellig"]["grund"],
             "faellig": bool(art["_faellig"]["faellig"]),
@@ -2575,10 +2869,36 @@ def main() -> int:
             "befund": art["slug"] in offene_slugs,
             "unvollstaendig": abgebrochen,
         }
+        if hold_aktiv(art):
+            eintrag["warteschlange"] = "faktenfrische_hold"
+        return eintrag
 
-    arbeitsvorrat_eintraege = (
-        [vorrats_eintrag(a, abgebrochen=True) for a in unvollstaendig]
-        + [vorrats_eintrag(a) for a in arbeitsvorrat[budget:]])
+    arbeitsvorrat_eintraege: list[dict] = []
+    vorrat_slugs: set[str] = set()
+    for art in unvollstaendig:
+        slug = art.get("slug")
+        if slug and slug not in vorrat_slugs:
+            arbeitsvorrat_eintraege.append(vorrats_eintrag(art, abgebrochen=True))
+            vorrat_slugs.add(slug)
+    # Die eigene Hold-Queue enthält alle Holds, die nach dem Lauf weiterhin
+    # auf Recherche warten – auch nicht ausgewählte Holds oberhalb der Quote
+    # und Holds aus einem Trockenlauf. Erfolgreich rearmte Holds gehen nicht
+    # zurück in diese Queue: sie bleiben Entwürfe in der normalen Re-Queue.
+    alle_holds = sorted(
+        (a for a in bestand if a.get("_faktenfrische_hold")),
+        key=lambda a: edf_schluessel(a, a["_faellig"]))
+    for art in alle_holds:
+        slug = art.get("slug")
+        if slug and slug not in vorrat_slugs and hold_aktiv(art):
+            arbeitsvorrat_eintraege.append(vorrats_eintrag(art))
+            vorrat_slugs.add(slug)
+    # Nicht ausgewählte Fristenartikel bleiben vollständig erhalten. Ausgewählte
+    # Seiten kommen nur bei Abbruch/unvollständiger Prüfung oben zurück.
+    for art in reihenfolge:
+        slug = art.get("slug")
+        if slug and slug not in auswahl_slugs and slug not in vorrat_slugs:
+            arbeitsvorrat_eintraege.append(vorrats_eintrag(art))
+            vorrat_slugs.add(slug)
     try:
         queue_daten = queue_daten_bauen(
             uebersicht=uebersicht, fachbefunde=fachbefunde,
