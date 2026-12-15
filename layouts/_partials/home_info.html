@@ -65,17 +65,7 @@
 
 {{- partial "home_season.html" (dict "modus" "block") }}
 
-<section class="ff-startauswahl" aria-labelledby="startauswahl">
-  <header class="ff-topics-heading"><p class="ff-topics-eyebrow">Redaktionelle Auswahl</p>
-    <h2 id="startauswahl">Vier Ratgeber für deinen Fixkosten-Check</h2></header>
-  <ul class="ff-topics-grid" role="list">
-    {{- range .Params.startauswahl }}
-      {{- $guide := site.GetPage .page }}
-      {{- if not $guide }}{{ errorf "Startauswahl: Ratgeber %s fehlt" .page }}{{ end }}
-      <li><article class="ff-startkarte"><h3><a href="{{ $guide.RelPermalink }}">{{ $guide.Title }}</a></h3><p class="ff-topic-description">{{ .teaser }}</p></article></li>
-    {{- end }}
-  </ul>
-</section>
+{{- partial "home_startauswahl.html" . }}
 {{- partial "home_clusters.html" . }}
 {{- partial "fixkosten_kompass.html" (dict "mode" "home") }}
 <header class="ff-posts-feed-heading"><h2>Weitere Spartipps</h2><p>Neu im Blog: Ideen für dein Haushaltsbudget, von laufenden Rechnungen bis zum nächsten Einkauf.</p></header>
