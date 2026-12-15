@@ -2,18 +2,18 @@
 
 _Stand 2026-12-15 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**356 offene Befunde auf 96 Seiten · davon 42 Live-Seiten mit 132 Befunden · ältester 46 Tage · Frist 14 Tage.**
+**361 offene Befunde auf 96 Seiten · davon 39 Live-Seiten mit 98 Befunden · ältester 46 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 356 |
-| Seiten betroffen | 96 (davon live: 42) |
-| Text seit dem Befund geändert | 218 |
-| Altbestand ohne Fassungs-Hash | 5 |
+| Offene Befunde | 361 |
+| Seiten betroffen | 96 (davon live: 39) |
+| Text seit dem Befund geändert | 219 |
+| Altbestand ohne Fassungs-Hash | 10 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
 | Entfallen (Beitrag entfernt, s. data/faktenfrische_entfernt.yaml) | 3 |
-| Über der Frist (14 Tage) | 187 |
-| In Eskalation (21 Tage) | 137 |
+| Über der Frist (14 Tage) | 192 |
+| In Eskalation (21 Tage) | 142 |
 
 > 🤖 **KI-Autopilot aktiv (seit 06.12.2026) – hier ist nichts für dich zu tun.** `scripts/f4_autopilot.py` arbeitet diese Liste täglich ab (Workflow „Faktenfrische (Bestand)“, Entscheider „KI-Autopilot“). Die Anleitung unten gilt nur, wenn du freiwillig selbst entscheiden willst oder in `data/betriebsmodell.yaml` den Altmodus einschaltest.
 
@@ -35,7 +35,7 @@ _Stand 2026-12-15 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 223 von 356 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 229 von 361 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -565,90 +565,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden c5f8ad70e876aa5dc07
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f93c9b2ca81b485fbc4a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · **LIVE** (blockiert) · Risikoklasse hoch · 18 Befund(e)
-
-Datei: `content/posts/2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026/index.md`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `16bb1371279728518137` | luecke | 4 T | Text unverändert seit dem Befund | Der relevante Regulierungsrahmen (geplante Weiterentwicklung laut Koalitionsvertrag) wird trotz Relevanz für den Elementarschutz nicht erwähnt. | – |
-| `48fbfe3b9bdd07aaeda8` | luecke | 4 T | Text unverändert seit dem Befund | Die genannten Schadenssummen für Rückstau und Einbruch sind Referenzwerte ohne Beleg in den aktuellen Marktdaten der Fundstellen. | – |
-| `4abc18b945a7bc79fb33` | luecke | 4 T | Text unverändert seit dem Befund | Das Ausmaß der Versicherungslücke (8 Mio. Gebäude ohne Schutz) fehlt; die Quelle belegt ein massives Fehlen von Policen, nicht nur Detailmängel. | – |
-| `5ac1b9e16058723c3d96` | luecke | 4 T | Text unverändert seit dem Befund | Die detaillierte Schadenskalkulation (6.800 € bis 21.000 €) ist eine Zahlen-Positur ohne Fundstelle in den Marktdaten. | – |
-| `9d0211513f286631e682` | luecke | 4 T | Text unverändert seit dem Befund | Die Behauptung eines stabilen oder sinkenden Preistrends bei besseren Leistungen ist eine unbelegte Marktdaten-Annahme. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `1bcb2c33b9d490854f3a` | praezision | 3 T | Text unverändert seit dem Befund | Die Relevanz des Elementarschutzes lässt sich konkretisieren: Rund acht Millionen Wohngebäude in Deutschland sind aktuell nicht gegen Naturgefahren versichert. | – |
-| `8a6754549dec13a381f1` | luecke | 3 T | Text unverändert seit dem Befund | Der Beitragsvergleich suggeriert konkrete Marktpreise ohne Beleg; solche Pauschalen sind ohne Fundstelle als Lücke einzustufen (Regel 9a). | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `b642592f660eb5724928` | luecke | 3 T | Text unverändert seit dem Befund | Die genannten Schadenskosten zwischen 6.000 € und 25.000 € sind als Marktfakten positioniert, entbehren aber einer Grundlage in den vorliegenden Quellen (Regel 9b). | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `dd12a9c8c0795c44a83f` | luecke | 3 T | Text unverändert seit dem Befund | Der spezifische Richtwert von 650 € pro m² wird in den aktuellen Meldungen der Verbraucherzentrale nicht bestätigt; Referenzwerte benötigen laut Regel 11b eine wörtliche Fundstelle. | – |
-| `01f037fdeadb125619b7` | praezision | 2 T | Text unverändert seit dem Befund | Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `3418a8efcf3ec168398b` | luecke | 2 T | Text unverändert seit dem Befund | Der relevante Regulierungsrahmen (politische Forderung nach Weiterentwicklung der Elementarversicherung) wird trotz aktueller vzbv-Meldung nicht erwähnt. | – |
-| `83d03dfe7f38f1173172` | luecke | 2 T | Text unverändert seit dem Befund | Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeichnung als Modellannahme. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `aeb9264c7161e31cb086` | luecke | 2 T | Text unverändert seit dem Befund | Der Referenzwert von 650 €/m² wird der Verbraucherzentrale zugeschrieben, findet sich aber nicht in den aktuellen Meldungen der Organisation wieder. | – |
-| `1956e054a843c83b6701` | praezision | 1 T | Text unverändert seit dem Befund | Ein moderner Tarif fängt die ganze Summe auf. | – |
-| `4a84f9ca3374daa1bb32` | praezision | 1 T | Text unverändert seit dem Befund | Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht. | – |
-| `8b67d7ca9f74ec1fd5ba` | luecke | 1 T | Text unverändert seit dem Befund | Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig. | – |
-| `8f4326b24b18f3b3ecfe` | luecke | 1 T | Text unverändert seit dem Befund | Der Markt ist in Bewegung. Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag. | – |
-| `b4d537898b6b0127d8ec` | luecke | 1 T | Text unverändert seit dem Befund | Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale) | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 16bb1371279728518137 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 48fbfe3b9bdd07aaeda8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4abc18b945a7bc79fb33 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5ac1b9e16058723c3d96 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9d0211513f286631e682 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1bcb2c33b9d490854f3a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8a6754549dec13a381f1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b642592f660eb5724928 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden dd12a9c8c0795c44a83f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 01f037fdeadb125619b7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3418a8efcf3ec168398b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 83d03dfe7f38f1173172 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden aeb9264c7161e31cb086 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1956e054a843c83b6701 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4a84f9ca3374daa1bb32 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8b67d7ca9f74ec1fd5ba --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8f4326b24b18f3b3ecfe --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b4d537898b6b0127d8ec --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · **LIVE** (blockiert) · Risikoklasse hoch · 14 Befund(e)
-
-Datei: `content/posts/2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet/index.md`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `7209e2ad7a97835dcfe9` | luecke | 4 T | Text unverändert seit dem Befund | „Darum nennen Fachleute sie unverzichtbar.“ | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `75cf7b56a46553b69cc2` | luecke | 4 T | Text unverändert seit dem Befund | Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr). | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `b30ff6bb0e30b34853b6` | luecke | 4 T | Text unverändert seit dem Befund | Kosten für den Austausch einer Schließanlage können ca. 3.000 € bis 15.000 € betragen. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `f66e2859fec38cf18b98` | luecke | 4 T | Text unverändert seit dem Befund | Der Schutz kostet nur wenige Euro im Monat. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `2ce80e59004cbd9e77d3` | praezision | 3 T | Text unverändert seit dem Befund | Die Erwähnung eines „Testsiegers“ ohne Nennung der zugrunde liegenden Messung oder des konkreten Vergleichszeitraums ist ein Pauschalurteil ohne belegte Datenbasis. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `4596ec48238e7de46a59` | luecke | 3 T | Text unverändert seit dem Befund | Die genannten Jahresbeiträge für 2026 (z. B. Single 45–75 €) sind Marktdaten ohne Quellenbeleg; die allgemeine Themenübersicht des GDV bietet keine Grundlage für diese spezifischen Werte. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `a92fb678f4728499b1ab` | luecke | 3 T | Text unverändert seit dem Befund | Die Empfehlung einer Deckungssumme von 30 bis 50 Mio. Euro ist ein Referenzwert ohne Nennung einer wörtlichen Fundstelle oder eines Absenders (z. B. GDV oder BaFin). | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `e1ec79471dae31eb7897` | luecke | 3 T | Text unverändert seit dem Befund | Die Kostenspannen für Alltagsschäden (z. B. Schlüsselverlust bis 12.000 €) sind Marktfakten, die weder als Modellrechnung markiert noch durch eine Fundstelle belegt sind. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `b9e7704ef805029adb92` | praezision | 2 T | Text unverändert seit dem Befund | Die Erwähnung eines 'Testsiegers' ohne Nennung der zugrunde liegenden Untersuchung oder Messgröße ist ein unbelegtes Pauschalurteil. | – |
-| `c129511e5ebead988fb4` | luecke | 2 T | Text unverändert seit dem Befund | Für die konkreten Schadensummen bei Schlüsselverlust fehlt ein Herkunftsnachweis oder die Kennzeichnung als Modellrechnung. | – |
-| `e9e29cfe3a0826c5b1c3` | luecke | 2 T | Text unverändert seit dem Befund | Die Einordnung von 50 Mio. Euro als Marktstandard ist durch die Quellen nicht gedeckt; die Verbraucherzentrale nennt dort keine konkrete Summe. | – |
-| `3118535bad1721b5b820` | praezision | 1 T | Text unverändert seit dem Befund | Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung. | – |
-| `44cd7bf183dddc2186dc` | luecke | 1 T | Text unverändert seit dem Befund | Schlüsselverlust kann Kosten von ca. 3.000 € bis 15.000 € verursachen. | – |
-| `b5f4828cd89390008133` | luecke | 1 T | Text unverändert seit dem Befund | Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich. | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7209e2ad7a97835dcfe9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 75cf7b56a46553b69cc2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b30ff6bb0e30b34853b6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden f66e2859fec38cf18b98 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2ce80e59004cbd9e77d3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4596ec48238e7de46a59 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden a92fb678f4728499b1ab --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden e1ec79471dae31eb7897 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b9e7704ef805029adb92 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden c129511e5ebead988fb4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden e9e29cfe3a0826c5b1c3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3118535bad1721b5b820 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 44cd7bf183dddc2186dc --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b5f4828cd89390008133 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
 ### `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · **LIVE** (blockiert) · Risikoklasse hoch · 9 Befund(e)
 
 Datei: `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/index.md`
@@ -675,20 +591,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden cbe3541943b9f672a03
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e123244a63264d09c1c0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5769c3c4a5d0d1633494 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a68e23b0ffab97e91916 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen` · **LIVE** (blockiert) · Risikoklasse hoch · 2 Befund(e)
-
-Datei: `content/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/index.md`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `1a8f890aa4b4fd58b4c4` | luecke | 2 T | Text unverändert seit dem Befund | Keine Quelle belegt den durchschnittlichen Effektivzins von 7,60 % für Ratenkredite im Jahr 2026. | – |
-| `d411660ec266386a310f` | luecke | 2 T | Text unverändert seit dem Befund | Keine Quelle belegt den durchschnittlichen Dispozins von 11,30 % im Jahr 2026. | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1a8f890aa4b4fd58b4c4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden d411660ec266386a310f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem` · **LIVE** (blockiert) · Risikoklasse standard · 1 Befund(e)
@@ -721,6 +623,28 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 473ba166be861aa018e
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 567db5c17f67e9e010a9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cf3382a7c7895a57c72f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e7cc7f311e7496ef0a40 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `versicherungen` · nicht im Live-Bestand · 6 Befund(e)
+
+Seite: `versicherungen`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `30d1471b67c834cdaf78` | luecke | 16 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Angabe einer dreimonatigen Kündigungsfrist für die meisten Sachversicherungen (Haftpflicht, Hausrat) fehlt eine belegbare Quelle. | – |
+| `360dbd44c71db04f43e0` | luecke | 46 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Preisangaben für die Privathaftpflicht (35 – 65 € jährlich) werden ohne Quellenangabe genannt. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `a4f736ca6f8f1a70fe60` | praezision | 46 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Der Hinweis, dass ein jährlicher Kfz‑Wechsel‑Check zum Stichtag 30. November „fast immer“ zu Einsparungen führt, ist pauschal und nicht durch konkrete Daten gestützt. | – |
+| `c2de49121dea2b8b7cc6` | luecke | 46 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die Empfehlung einer Mindestdeckungssumme von 50 Millionen Euro für Personen‑, Sach‑ und Vermögensschäden in der Privathaftpflicht wird nicht durch eine Quelle belegt. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `de9bc512fad04e99c1da` | praezision | 46 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die Aussage, dass Elementarschäden bei Wohn‑ und Hausratversicherung „unverzichtbar“ seien, ist ein unqualifiziertes Superlativ ohne messbare Grundlage. | – |
+| `e7ab68c9e3b2f443c904` | luecke | 46 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die Behauptung, dass ein Kfz‑Wechsel zum 30. November jährlich 100 – 300 € spart, fehlt jede belegbare Marktinformation. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 30d1471b67c834cdaf78 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 360dbd44c71db04f43e0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a4f736ca6f8f1a70fe60 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c2de49121dea2b8b7cc6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden de9bc512fad04e99c1da --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e7ab68c9e3b2f443c904 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden` · nicht im Live-Bestand · 5 Befund(e)
@@ -1623,18 +1547,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 65cbd6b49d9411a61ef
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7bd31e392d1d9688e752 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `versicherungen` · nicht im Live-Bestand · 1 Befund(e)
-
-Seite: `versicherungen`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `30d1471b67c834cdaf78` | luecke | 16 T | Text unverändert seit dem Befund | Angabe einer dreimonatigen Kündigungsfrist für die meisten Sachversicherungen (Haftpflicht, Hausrat) fehlt eine belegbare Quelle. | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 30d1471b67c834cdaf78 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
 ### `2026-11-13-heizoel-preise-2026-so-findest-du-den-optimalen-kaufzeitpu` · nicht im Live-Bestand · 2 Befund(e)
 
 Seite: `2026-11-13-heizoel-preise-2026-so-findest-du-den-optimalen-kaufzeitpu`
@@ -1679,6 +1591,104 @@ Seite: `2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern`
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b62fb8e8af2cfc216633 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden fe2033d2d4306ce9e954 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · nicht im Live-Bestand · 18 Befund(e)
+
+Seite: `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `16bb1371279728518137` | luecke | 4 T | Text unverändert seit dem Befund | Der relevante Regulierungsrahmen (geplante Weiterentwicklung laut Koalitionsvertrag) wird trotz Relevanz für den Elementarschutz nicht erwähnt. | – |
+| `48fbfe3b9bdd07aaeda8` | luecke | 4 T | Text unverändert seit dem Befund | Die genannten Schadenssummen für Rückstau und Einbruch sind Referenzwerte ohne Beleg in den aktuellen Marktdaten der Fundstellen. | – |
+| `4abc18b945a7bc79fb33` | luecke | 4 T | Text unverändert seit dem Befund | Das Ausmaß der Versicherungslücke (8 Mio. Gebäude ohne Schutz) fehlt; die Quelle belegt ein massives Fehlen von Policen, nicht nur Detailmängel. | – |
+| `5ac1b9e16058723c3d96` | luecke | 4 T | Text unverändert seit dem Befund | Die detaillierte Schadenskalkulation (6.800 € bis 21.000 €) ist eine Zahlen-Positur ohne Fundstelle in den Marktdaten. | – |
+| `9d0211513f286631e682` | luecke | 4 T | Text unverändert seit dem Befund | Die Behauptung eines stabilen oder sinkenden Preistrends bei besseren Leistungen ist eine unbelegte Marktdaten-Annahme. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `1bcb2c33b9d490854f3a` | praezision | 3 T | Text unverändert seit dem Befund | Die Relevanz des Elementarschutzes lässt sich konkretisieren: Rund acht Millionen Wohngebäude in Deutschland sind aktuell nicht gegen Naturgefahren versichert. | – |
+| `8a6754549dec13a381f1` | luecke | 3 T | Text unverändert seit dem Befund | Der Beitragsvergleich suggeriert konkrete Marktpreise ohne Beleg; solche Pauschalen sind ohne Fundstelle als Lücke einzustufen (Regel 9a). | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `b642592f660eb5724928` | luecke | 3 T | Text unverändert seit dem Befund | Die genannten Schadenskosten zwischen 6.000 € und 25.000 € sind als Marktfakten positioniert, entbehren aber einer Grundlage in den vorliegenden Quellen (Regel 9b). | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `dd12a9c8c0795c44a83f` | luecke | 3 T | Text unverändert seit dem Befund | Der spezifische Richtwert von 650 € pro m² wird in den aktuellen Meldungen der Verbraucherzentrale nicht bestätigt; Referenzwerte benötigen laut Regel 11b eine wörtliche Fundstelle. | – |
+| `01f037fdeadb125619b7` | praezision | 2 T | Text unverändert seit dem Befund | Die Behauptung, neue Tarife seien oft nicht teurer als Altverträge, ist ein Preis-Trend ohne messbare Datenbasis oder Fundstelle. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `3418a8efcf3ec168398b` | luecke | 2 T | Text unverändert seit dem Befund | Der relevante Regulierungsrahmen (politische Forderung nach Weiterentwicklung der Elementarversicherung) wird trotz aktueller vzbv-Meldung nicht erwähnt. | – |
+| `83d03dfe7f38f1173172` | luecke | 2 T | Text unverändert seit dem Befund | Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeichnung als Modellannahme. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `aeb9264c7161e31cb086` | luecke | 2 T | Text unverändert seit dem Befund | Der Referenzwert von 650 €/m² wird der Verbraucherzentrale zugeschrieben, findet sich aber nicht in den aktuellen Meldungen der Organisation wieder. | – |
+| `1956e054a843c83b6701` | praezision | 1 T | Text unverändert seit dem Befund | Ein moderner Tarif fängt die ganze Summe auf. | – |
+| `4a84f9ca3374daa1bb32` | praezision | 1 T | Text unverändert seit dem Befund | Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht. | – |
+| `8b67d7ca9f74ec1fd5ba` | luecke | 1 T | Text unverändert seit dem Befund | Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig. | – |
+| `8f4326b24b18f3b3ecfe` | luecke | 1 T | Text unverändert seit dem Befund | Der Markt ist in Bewegung. Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag. | – |
+| `b4d537898b6b0127d8ec` | luecke | 1 T | Text unverändert seit dem Befund | Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale) | – |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 16bb1371279728518137 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 48fbfe3b9bdd07aaeda8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4abc18b945a7bc79fb33 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5ac1b9e16058723c3d96 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9d0211513f286631e682 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1bcb2c33b9d490854f3a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8a6754549dec13a381f1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b642592f660eb5724928 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden dd12a9c8c0795c44a83f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 01f037fdeadb125619b7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3418a8efcf3ec168398b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 83d03dfe7f38f1173172 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden aeb9264c7161e31cb086 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1956e054a843c83b6701 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4a84f9ca3374daa1bb32 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8b67d7ca9f74ec1fd5ba --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8f4326b24b18f3b3ecfe --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b4d537898b6b0127d8ec --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · nicht im Live-Bestand · 14 Befund(e)
+
+Seite: `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `7209e2ad7a97835dcfe9` | luecke | 4 T | Text unverändert seit dem Befund | „Darum nennen Fachleute sie unverzichtbar.“ | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `75cf7b56a46553b69cc2` | luecke | 4 T | Text unverändert seit dem Befund | Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr). | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `b30ff6bb0e30b34853b6` | luecke | 4 T | Text unverändert seit dem Befund | Kosten für den Austausch einer Schließanlage können ca. 3.000 € bis 15.000 € betragen. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `f66e2859fec38cf18b98` | luecke | 4 T | Text unverändert seit dem Befund | Der Schutz kostet nur wenige Euro im Monat. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `2ce80e59004cbd9e77d3` | praezision | 3 T | Text unverändert seit dem Befund | Die Erwähnung eines „Testsiegers“ ohne Nennung der zugrunde liegenden Messung oder des konkreten Vergleichszeitraums ist ein Pauschalurteil ohne belegte Datenbasis. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `4596ec48238e7de46a59` | luecke | 3 T | Text unverändert seit dem Befund | Die genannten Jahresbeiträge für 2026 (z. B. Single 45–75 €) sind Marktdaten ohne Quellenbeleg; die allgemeine Themenübersicht des GDV bietet keine Grundlage für diese spezifischen Werte. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `a92fb678f4728499b1ab` | luecke | 3 T | Text unverändert seit dem Befund | Die Empfehlung einer Deckungssumme von 30 bis 50 Mio. Euro ist ein Referenzwert ohne Nennung einer wörtlichen Fundstelle oder eines Absenders (z. B. GDV oder BaFin). | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `e1ec79471dae31eb7897` | luecke | 3 T | Text unverändert seit dem Befund | Die Kostenspannen für Alltagsschäden (z. B. Schlüsselverlust bis 12.000 €) sind Marktfakten, die weder als Modellrechnung markiert noch durch eine Fundstelle belegt sind. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `b9e7704ef805029adb92` | praezision | 2 T | Text unverändert seit dem Befund | Die Erwähnung eines 'Testsiegers' ohne Nennung der zugrunde liegenden Untersuchung oder Messgröße ist ein unbelegtes Pauschalurteil. | – |
+| `c129511e5ebead988fb4` | luecke | 2 T | Text unverändert seit dem Befund | Für die konkreten Schadensummen bei Schlüsselverlust fehlt ein Herkunftsnachweis oder die Kennzeichnung als Modellrechnung. | – |
+| `e9e29cfe3a0826c5b1c3` | luecke | 2 T | Text unverändert seit dem Befund | Die Einordnung von 50 Mio. Euro als Marktstandard ist durch die Quellen nicht gedeckt; die Verbraucherzentrale nennt dort keine konkrete Summe. | – |
+| `3118535bad1721b5b820` | praezision | 1 T | Text unverändert seit dem Befund | Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung. | – |
+| `44cd7bf183dddc2186dc` | luecke | 1 T | Text unverändert seit dem Befund | Schlüsselverlust kann Kosten von ca. 3.000 € bis 15.000 € verursachen. | – |
+| `b5f4828cd89390008133` | luecke | 1 T | Text unverändert seit dem Befund | Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich. | – |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7209e2ad7a97835dcfe9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 75cf7b56a46553b69cc2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b30ff6bb0e30b34853b6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f66e2859fec38cf18b98 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2ce80e59004cbd9e77d3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4596ec48238e7de46a59 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a92fb678f4728499b1ab --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e1ec79471dae31eb7897 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b9e7704ef805029adb92 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c129511e5ebead988fb4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e9e29cfe3a0826c5b1c3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3118535bad1721b5b820 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 44cd7bf183dddc2186dc --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b5f4828cd89390008133 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen` · nicht im Live-Bestand · 2 Befund(e)
+
+Seite: `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `1a8f890aa4b4fd58b4c4` | luecke | 2 T | Text unverändert seit dem Befund | Keine Quelle belegt den durchschnittlichen Effektivzins von 7,60 % für Ratenkredite im Jahr 2026. | – |
+| `d411660ec266386a310f` | luecke | 2 T | Text unverändert seit dem Befund | Keine Quelle belegt den durchschnittlichen Dispozins von 11,30 % im Jahr 2026. | – |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1a8f890aa4b4fd58b4c4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d411660ec266386a310f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-09-21-tierkrankenversicherung-hund-katze-kosten` · nicht im Live-Bestand · 3 Befund(e)
