@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: eab3ac112c58b118382412db26f7e467ea8d28081d050d52574986592cac9e2f
+    sha256: 42e6dd9da796f9bc5622aeb1c5eb8a17af1f2505d5bf4712c2caa70ef9f9c9e6
     geprueft_am: 2026-12-14
 faktenfrische_aliases:
   - "2026-11-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026"
@@ -105,29 +105,21 @@ Sobald du darüber liegst, steigt die Gebühr auf 1,5 % des Betrags – das ist
 
 ### 2. Dynamische Währungsumrechnung (DCC)
 
-Die dynamische Währungsumrechnung wirkt auf den ersten Blick bequem.  
-Du zahlst jedoch meist 3 % bis 5 % extra – das ist ein Rechenbeispiel.  
-Du zahlst so deutlich mehr für deinen Einkauf als nötig.
+Die dynamische Währungsumrechnung wirkt auf den ersten Blick bequem. Du zahlst jedoch meist 3 % bis 5 % extra – das ist ein Rechenbeispiel. Du zahlst so deutlich mehr für deinen Einkauf als nötig.
 
 ### 3. Jahresgebühr, die du übersehen hast
 
-Einige Anbieter senken die Gebühr nur im ersten Jahr.  
-Danach steigen die Kosten für die Kontoführung oft stark an.  
-Ohne rechtzeitigen Check zahlst du mehr als erwartet.
+Einige Anbieter senken die Gebühr nur im ersten Jahr. Danach steigen die Kosten für die Kontoführung oft stark an. Ohne rechtzeitigen Check zahlst du mehr als erwartet.
 
 ### 4. Fremdwährungsgebühr im Kleingedruckten
 
-Manche Karten erheben bei speziellen Währungen doch eine Gebühr.  
-Bei der türkischen Lira fallen dann etwa 2 % an – das ist ein Rechenbeispiel.  
-Prüfe das Preisverzeichnis daher vor der Abreise genau.
+Manche Karten erheben bei speziellen Währungen doch eine Gebühr. Bei der türkischen Lira fallen dann etwa 2 % an – das ist ein Rechenbeispiel. Prüfe das Preisverzeichnis daher vor der Abreise genau.
 
 ---
 
 ## Wie prüfst du die Karte im Reisekreditkarte Vergleich 2026?
 
-Ein guter Vergleich schaut hinter das Versprechen von 0 % – das ist eine Modellannahme.  
-Erstelle eine Tabelle mit den wichtigsten Kriterien für deine Auswahl.  
-Fülle diese Liste für jede Karte gewissenhaft aus.
+Ein guter Vergleich schaut hinter das Versprechen von 0 % – das ist eine Modellannahme. Erstelle eine Tabelle mit den wichtigsten Kriterien für deine Auswahl. Fülle diese Liste für jede Karte gewissenhaft aus.
 
 | Kriterium | Warum wichtig | Dein Prüf-Check |
 | :--- | :--- | :--- |
@@ -138,8 +130,7 @@ Fülle diese Liste für jede Karte gewissenhaft aus.
 | DCC-Hinweis im POS | Vermeidet teure Umrechnungen | Ja / Nein |
 | Kündigungsfrist | Wichtig für einen schnellen Wechsel | Ja / Nein |
 
-Setze ein Häkchen, wenn die Karte das Kriterium erfüllt.  
-Nur Karten mit durchgängigem „Ja“ bestehen den Test im **Reisekreditkarte Vergleich 2026**.
+Setze ein Häkchen, wenn die Karte das Kriterium erfüllt. Nur Karten mit durchgängigem „Ja“ bestehen den Test im **Reisekreditkarte Vergleich 2026**.
 
 ---
 
@@ -154,8 +145,7 @@ Nur Karten mit durchgängigem „Ja“ bestehen den Test im **Reisekreditkarte V
 - **DCC-Ausschluss**: Hinweis im Vertrag gegen automatische Umrechnung.
 - **Kündigungsfrist**: maximal 30 Tage zum Monatsende – das ist ein Beispielwert.
 
-Abgehakte Zeilen bedeuten eine starke Basis für deine Entscheidung.  
-Eine **Visa Mastercard ohne Gebühren** sollte diese Punkte erfüllen.
+Abgehakte Zeilen bedeuten eine starke Basis für deine Entscheidung. Eine **Visa Mastercard ohne Gebühren** sollte diese Punkte erfüllen.
 
 ---
 
@@ -175,10 +165,7 @@ Diese Schritte schützen dich vor teuren Überraschungen im Urlaub.
 
 ## Warum lohnt sich eine Kreditkarte ohne Fremdwährungsgebühr?
 
-Du sparst die üblichen 2 % bis 3 % an Gebühren – das ist ein Beispielwert.  
-Dein Reisebudget bleibt dadurch übersichtlich und exakt planbar.  
-Kreditkarten bieten dir zudem deutlich mehr Sicherheit als Bargeld.  
-Bei Diebstahl haftest du oft nur bis zu 50 EUR – das ist ein Modellwert.
+Du sparst die üblichen 2 % bis 3 % an Gebühren – das ist ein Beispielwert. Dein Reisebudget bleibt dadurch übersichtlich und exakt planbar. Kreditkarten bieten dir zudem deutlich mehr Sicherheit als Bargeld. Bei Diebstahl haftest du oft nur bis zu 50 EUR – das ist ein Modellwert.
 
 ---
 
@@ -205,8 +192,7 @@ Drei Anbieter dominieren aktuell den Markt mit 0 % Fremdwährungsgebühr – d
 2. **Card B** – 30 € Jahresgebühr, bietet dafür aber Bonuspunkte – das ist ein Rechenbeispiel.
 3. **Card C** – 20 € Jahresgebühr, aber der DCC-Hinweis fehlt im Vertrag – das ist ein Rechenbeispiel.
 
-Deine Wahl hängt stark von deinem persönlichen Reiseverhalten ab.  
-Für Gelegenheitsurlauber ist Card A meist die beste Wahl.
+Deine Wahl hängt stark von deinem persönlichen Reiseverhalten ab. Für Gelegenheitsurlauber ist Card A meist die beste Wahl.
 
 ---
 
@@ -222,10 +208,7 @@ Diese einfachen Schritte garantieren dir wirklich **Geld abheben im Ausland kost
 
 ## Fazit
 
-Eine **Kreditkarte ohne Fremdwährungsgebühr** erfordert eine genaue Prüfung vorab.  
-Versteckte Aufschläge und die Währungsumrechnung DCC mindern sonst deinen Sparvorteil.  
-Nutze die Checkliste und behalte die Kündigungsfristen immer im Blick.  
-So reist du entspannt und dein Geld bleibt sicher in deiner Tasche.
+Eine **Kreditkarte ohne Fremdwährungsgebühr** erfordert eine genaue Prüfung vorab. Versteckte Aufschläge und die Währungsumrechnung DCC mindern sonst deinen Sparvorteil. Nutze die Checkliste und behalte die Kündigungsfristen immer im Blick. So reist du entspannt und dein Geld bleibt sicher in deiner Tasche.
 
 ---
 

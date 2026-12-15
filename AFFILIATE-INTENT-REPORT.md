@@ -1,6 +1,6 @@
 # 🎯 AFFILIATE-INTENT-REPORT (affiliate_intent_guard.py)
 
-**Stand:** 2026-12-13 18:43:44 UTC · **Modus:** FIX · **Status:** 🟢 Jeder Link liefert das versprochene Angebot
+**Stand:** 2026-12-14 20:17:50 UTC · **Modus:** FIX · **Status:** 🟢 Jeder Link liefert das versprochene Angebot
 
 **Geprüfte Artikel:** 170 · **Gateway-Links:** 391 · **Routen im Register:** 20 · **Nie-Paare:** 17 · **Geheilt:** 0
 
@@ -31,7 +31,7 @@
 - `content/posts/2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern/index.md`:95 [mid] /go/allgemein/ «Fixkosten auf CHECK24 prüfen» – mid-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Gastarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung) (ℹ️ Hinweis)
 - `content/posts/2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern/index.md`:167 [end] /go/allgemein/ «→ Jetzt Fixkosten auf CHECK24 prüfen» – end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Gastarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung) (ℹ️ Hinweis)
 - `content/posts/2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel/index.md`:140 [end] /go/allgemein/ «→ Jetzt Fixkosten auf CHECK24 prüfen» – end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung) (ℹ️ Hinweis)
-- `content/posts/2026-12-13-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus/index.md`:69 [top] /go/reisen/ «Reiseangebote vergleichen» – top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung) (ℹ️ Hinweis)
+- `content/posts/2026-12-14-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus/index.md`:70 [top] /go/reisen/ «Reiseangebote vergleichen» – top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung) (ℹ️ Hinweis)
 
 ### IW4 – Nie-Paare (2)
 

@@ -4002,6 +4002,17 @@
       "zuletzt_gesehen": "2026-12-11 21:23 UTC"
     },
     {
+      "id": "1956e054a843c83b6701",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "typ": "praezision",
+      "text": "Ein moderner Tarif fängt die ganze Summe auf.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:30 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "praezision",
       "text": "Die Relevanz des Elementarschutzes lässt sich konkretisieren: Rund acht Millionen Wohngebäude in Deutschland sind aktuell nicht gegen Naturgefahren versichert.",
       "stelle": "Ein umfassender Elementarschutz ist angesichts der klimatischen Veränderungen heute unverzichtbar.",
@@ -4033,6 +4044,17 @@
       "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
       "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
       "zuletzt_gesehen": "2026-12-11 21:23 UTC"
+    },
+    {
+      "id": "4a84f9ca3374daa1bb32",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "typ": "praezision",
+      "text": "Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:30 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "typ": "luecke",
@@ -4079,6 +4101,28 @@
       "zuletzt_gesehen": "2026-12-12 20:02 UTC"
     },
     {
+      "id": "8b67d7ca9f74ec1fd5ba",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "typ": "luecke",
+      "text": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:30 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "8f4326b24b18f3b3ecfe",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "typ": "luecke",
+      "text": "Der Markt ist in Bewegung. Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:30 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "luecke",
       "text": "Die Behauptung eines stabilen oder sinkenden Preistrends bei besseren Leistungen ist eine unbelegte Marktdaten-Annahme.",
       "stelle": "Ein zeitgemäßer Vertrag mit besseren Leistungen ist oft nicht teurer als ein veralteter Altvertrag.",
@@ -4099,6 +4143,17 @@
       "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
       "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
       "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+    },
+    {
+      "id": "b4d537898b6b0127d8ec",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "typ": "luecke",
+      "text": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:30 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "typ": "luecke",
@@ -4488,6 +4543,28 @@
       "zuletzt_gesehen": "2026-12-12 20:02 UTC"
     },
     {
+      "id": "3118535bad1721b5b820",
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+      "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+      "typ": "praezision",
+      "text": "Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:30 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "44cd7bf183dddc2186dc",
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+      "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+      "typ": "luecke",
+      "text": "Schlüsselverlust kann Kosten von ca. 3.000 € bis 15.000 € verursachen.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:30 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "luecke",
       "text": "Die genannten Jahresbeiträge für 2026 (z. B. Single 45–75 €) sind Marktdaten ohne Quellenbeleg; die allgemeine Themenübersicht des GDV bietet keine Grundlage für diese spezifischen Werte.",
       "stelle": "Single | ca. 45 € bis 75 €",
@@ -4541,6 +4618,17 @@
       "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
       "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
       "zuletzt_gesehen": "2026-12-11 21:23 UTC"
+    },
+    {
+      "id": "b5f4828cd89390008133",
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+      "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+      "typ": "luecke",
+      "text": "Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:30 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "typ": "praezision",
@@ -4598,6 +4686,17 @@
       "zuletzt_gesehen": "2026-12-11 21:23 UTC"
     },
     {
+      "id": "5769c3c4a5d0d1633494",
+      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+      "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+      "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+      "typ": "praezision",
+      "text": "Elementarschutz ist oft ein extra Baustein.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:31 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "praezision",
       "text": "Die Deklaration als \"wichtigste Vergleichsregel\" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.",
       "stelle": "Darum gilt die wichtigste Vergleichsregel: erst Leistung, dann Beitrag.",
@@ -4629,6 +4728,17 @@
       "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
       "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
       "zuletzt_gesehen": "2026-12-11 21:23 UTC"
+    },
+    {
+      "id": "a68e23b0ffab97e91916",
+      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+      "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+      "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+      "typ": "luecke",
+      "text": "Standard sind meist Feuer, Leitungswasser, Sturm und Hagel.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:31 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "typ": "luecke",
@@ -5955,6 +6065,50 @@
       "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
       "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
       "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+    },
+    {
+      "id": "08fc7a260bd073baca94",
+      "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
+      "fassung_sha256": "be8cbc10793cc27787b31ea7ad74a931e06f5655aa5729c94c0a5c46f68caa24",
+      "text_sha256": "741866853b6bd9ca3697ee5415b607ad556a0b456a7e5238d9ff770bf23436d8",
+      "typ": "luecke",
+      "text": "Beitragsspanne 10 € bis 20 € (jung) bis 30 € bis 55 € (50 plus).",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:32 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "70e057d4ede390391955",
+      "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
+      "fassung_sha256": "be8cbc10793cc27787b31ea7ad74a931e06f5655aa5729c94c0a5c46f68caa24",
+      "text_sha256": "741866853b6bd9ca3697ee5415b607ad556a0b456a7e5238d9ff770bf23436d8",
+      "typ": "luecke",
+      "text": "Zahnstaffel im ersten Jahr maximal 1.000 € bis 1.500 € erstattungsfähig.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:32 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "abda107da50f6ba21186",
+      "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
+      "fassung_sha256": "be8cbc10793cc27787b31ea7ad74a931e06f5655aa5729c94c0a5c46f68caa24",
+      "text_sha256": "741866853b6bd9ca3697ee5415b607ad556a0b456a7e5238d9ff770bf23436d8",
+      "typ": "luecke",
+      "text": "Implantat‑Beispiel: 3.200 € Kosten, Festzuschuss 230 €, Eigenanteil 2.970 €.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:32 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "d07bd58582b2fd581028",
+      "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
+      "fassung_sha256": "be8cbc10793cc27787b31ea7ad74a931e06f5655aa5729c94c0a5c46f68caa24",
+      "text_sha256": "741866853b6bd9ca3697ee5415b607ad556a0b456a7e5238d9ff770bf23436d8",
+      "typ": "luecke",
+      "text": "Viele Tarife leisten bis zum 3,5‑fachen GOZ‑Satz.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:32 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "typ": "luecke",
@@ -8015,6 +8169,17 @@
       "zuletzt_gesehen": "2026-12-10 20:08 UTC"
     },
     {
+      "id": "b1a7022065cbd04a0da2",
+      "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
+      "fassung_sha256": "6cdeb9c46e7937d59a9ec3f92c7fcc5d08c8631e5f1e2f764d666ccbed6efb93",
+      "text_sha256": "a5cd1f5ee3ea1a5d87c3f1f1daea80e0f8a2aa0eb2af7d2654eedcec1c3cb5cc",
+      "typ": "luecke",
+      "text": "Die Grundversorgung ist gesetzlich geregelt. Jeder Haushalt bekommt dort Gas.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:32 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "id": "176642ea8acfa44f1152",
       "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
       "fassung_sha256": "84d8b5643fc7bdd1ad750d8d3acc88d309ed6b10586b30c7bde1eb05f2a418ac",
@@ -8062,6 +8227,61 @@
       "text": "Angabe, dass die meisten Banken ein Mindestguthaben von ein paar hundert Euro verlangen, fehlt eine fundierte Quelle.",
       "beleg": "",
       "zuletzt_gesehen": "2026-10-31 10:34 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "44f5c5a9286b731dc6f3",
+      "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
+      "fassung_sha256": "efd4eafa4d1fb4dc49247d5a69655b465d5b9072e09783c3a26d113982b70c7c",
+      "text_sha256": "0a7635fe2b6c9154d3c0824cb91914f36bea88c21436d8631a011cb87a6faefa",
+      "typ": "luecke",
+      "text": "Seit 2021 gibt es eine neue Skala von A bis G; alte Bezeichnungen wie A+++ wurden abgeschafft.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:33 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "473ba166be861aa018e8",
+      "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
+      "fassung_sha256": "efd4eafa4d1fb4dc49247d5a69655b465d5b9072e09783c3a26d113982b70c7c",
+      "text_sha256": "0a7635fe2b6c9154d3c0824cb91914f36bea88c21436d8631a011cb87a6faefa",
+      "typ": "praezision",
+      "text": "Die besten Tarife findest du über unseren Partner‑Vergleich.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:33 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "567db5c17f67e9e010a9",
+      "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
+      "fassung_sha256": "efd4eafa4d1fb4dc49247d5a69655b465d5b9072e09783c3a26d113982b70c7c",
+      "text_sha256": "0a7635fe2b6c9154d3c0824cb91914f36bea88c21436d8631a011cb87a6faefa",
+      "typ": "luecke",
+      "text": "Der Strompreis liegt bei 0,40 € pro kWh.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:33 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "cf3382a7c7895a57c72f",
+      "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
+      "fassung_sha256": "efd4eafa4d1fb4dc49247d5a69655b465d5b9072e09783c3a26d113982b70c7c",
+      "text_sha256": "0a7635fe2b6c9154d3c0824cb91914f36bea88c21436d8631a011cb87a6faefa",
+      "typ": "luecke",
+      "text": "Ein alter Kühlschrank verbraucht 350 kWh pro Jahr, ein neues Gerät der Klasse A 100 kWh pro Jahr.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:33 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "e7cc7f311e7496ef0a40",
+      "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
+      "fassung_sha256": "efd4eafa4d1fb4dc49247d5a69655b465d5b9072e09783c3a26d113982b70c7c",
+      "text_sha256": "0a7635fe2b6c9154d3c0824cb91914f36bea88c21436d8631a011cb87a6faefa",
+      "typ": "praezision",
+      "text": "Ein hocheffizientes Gerät der Klasse A kostet im Laden oft mehr als ein Modell der Kategorie C oder D.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-14 21:33 UTC",
       "herkunft": "dossier-nachlese"
     },
     {
@@ -10249,9 +10469,9 @@
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
@@ -10271,9 +10491,9 @@
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
@@ -10282,9 +10502,9 @@
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 83,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
@@ -10707,12 +10927,45 @@
       "status": "unvollstaendig"
     },
     {
+      "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
+      "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
       "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
       "titel": "Internet-Flats vergleichen: Was kostet der Anschluss",
       "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
+      "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
+      "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2026-12-14",
+      "geo": 83,
       "befund": true,
       "unvollstaendig": true,
       "status": "unvollstaendig"
@@ -10880,39 +11133,6 @@
       "faellig": false,
       "frist": "2026-12-14",
       "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
-      "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
-      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
-      "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
-      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
-      "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
-      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-14",
-      "geo": 83,
       "befund": false,
       "unvollstaendig": false,
       "status": "vorlauf"
@@ -11417,5 +11637,10 @@
         "ABGEBROCHEN: versiegelte YMYL-Freigabe – Faktenfrische schreibt nicht; den Takt gibt der Review-Termin vor (Prüfqueue #826)"
       ]
     }
-  ]
+  ],
+  "nachlese": {
+    "zeit": "2026-12-14 21:34 UTC",
+    "ergaenzt": 20,
+    "quelle": "data/research/artikel"
+  }
 }

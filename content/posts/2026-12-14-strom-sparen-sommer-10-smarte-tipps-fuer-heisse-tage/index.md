@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: afebaadca4ee808afda6445f92efe280daef42a4ea9a8e594baf8bdc436f6cfd
+    sha256: 8f5535dee50731719e65e5e7adcaa4047c6f4597081744551dc23ff9ce13774d
     geprueft_am: 2026-12-14
 faktenfrische_aliases:
   - "2026-11-24-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage"
@@ -80,7 +80,7 @@ Im Stand‑by‑Modus zieht das nächtliche Laden von Smartphones weiter Strom.
 
 ## Wie nutzt du die Klimaanlage effizient?
 Eine gut eingestellte Klimaanlage senkt die Raumtemperatur um 5 °C, ohne den Verbrauch zu explodieren.  
-Stelle die Temperatur auf 24 °C ein – das reicht für Komfort und schont den Geldbeutel.  
+Stelle die Temperatur auf 24 °C ein – das reicht für Komfort und schont den Geldbeutel.
 Aktiviere den Eco‑Modus, damit die Leistung automatisch reduziert wird, sobald das Zimmer kühl genug ist.  
 
 **Faustregel:** Jede Grad‑Erhöhung der Raumtemperatur spart etwa 6 % des Stromverbrauchs der Klimaanlage.
@@ -95,22 +95,21 @@ Aktiviere den Eco‑Modus, damit die Leistung automatisch reduziert wird, sobald
 > 💶 **Spar‑Tipp zwischendurch:** Faire Konditionen gibt es online in Minuten: [**Stromanbieter vergleichen & sparen**](/go/strom/)
 
 ## Typische Fehler beim Strom sparen im Sommer
-Erster Fehler: Du stellst das Thermostat zu niedrig ein – die Klimaanlage läuft im Vollbetrieb.  
-Zweiter Fehler: Du lässt Stand‑by‑Geräte laufen – der kleine Verbrauch summiert sich über Monate.  
+Erster Fehler: Du stellst das Thermostat zu niedrig ein – die Klimaanlage läuft im Vollbetrieb. Zweiter Fehler: Du lässt Stand‑by‑Geräte laufen – der kleine Verbrauch summiert sich über Monate.
 Dritter Fehler: Du wartest die Klimaanlage nicht regelmäßig – ein verstopfter Filter erhöht den Energiebedarf.  
 
 ## Modellrechnung: Was kostet ein kühles Zimmer?
-*Annahmen:*  
+*Annahmen:*
 - Klimaanlage mit 1 kW Kühlleistung (Modellannahme).
 - Laufzeit 8 Stunden pro Tag (Modellannahme).
 - Strompreis 0,30 € pro kWh (Modellannahme).
 
 *Formel:* Kosten = Leistung × Zeit × Preis.  
 
-*Rechenweg:* 1 kW × 8 Stunden = 8 kWh pro Tag.  
+*Rechenweg:* 1 kW × 8 Stunden = 8 kWh pro Tag.
 8 kWh × 0,30 € = 2,40 € pro Tag.  
 
-*Ergebnis (Modellrechnung):* Bei täglichem Betrieb kostet das Zimmer etwa 2,40 € – das entspricht rund 72 € im Monat.  
+*Ergebnis (Modellrechnung):* Bei täglichem Betrieb kostet das Zimmer etwa 2,40 € – das entspricht rund 72 € im Monat.
 Erhöht man die Soll‑Temperatur um 2 °C, sinkt der tägliche Verbrauch auf etwa 6 kWh, also 1,80 € pro Tag.  
 
 ## Checkliste für den Sommer
@@ -126,8 +125,7 @@ Erhöht man die Soll‑Temperatur um 2 °C, sinkt der tägliche Verbrauch auf e
 **Lesetipp:** [Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand?](../../posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/)
 
 ## Fazit: Strom sparen Sommer – 10 smarte Tipps für heiße Tage
-Der Hebel liegt nicht im Verzicht, sondern im genauen Nachrechnen.  
-Vergleiche deine Tarife, wechsle regelmäßig und halte die Ergebnisse schriftlich fest.  
+Der Hebel liegt nicht im Verzicht, sondern im genauen Nachrechnen. Vergleiche deine Tarife, wechsle regelmäßig und halte die Ergebnisse schriftlich fest.
 Ein jährlicher Check reicht, um das Maximum aus deinem Budget herauszuholen.  
 
 ## Häufige Fragen

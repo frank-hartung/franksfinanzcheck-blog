@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 57837bb9d82ecac3de657f0b19f12c86afac63ff25a7755e79d34f72e07fdf90
+    sha256: 94194ee8ac494d474714e534a1084cad01ffd82af521a582d7c28dcdabbe27b6
     geprueft_am: 2026-12-14
 faktenfrische_aliases:
   - "2026-11-23-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen"

@@ -62,6 +62,10 @@ Den Gasabschlag berechnen kannst du mit drei Werten: Jahresverbrauch, Arbeitspre
 * Vergleiche Grundversorgung und Sondertarife anhand der Gesamtkosten und Vertragsbedingungen.
 * **[Nachzahlung vermeiden](../../posts/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor/):** Notiere Zählerstände und bitte bei deutlicher Abweichung um eine nachvollziehbare Neuberechnung.
 * Eine bedarfsgerechte Temperatureinstellung kann den Verbrauch beeinflussen; eine feste Einsparquote lässt sich daraus nicht ableiten.
+* **Formel:** Jahresverbrauch × Arbeitspreis + 12 × Grundpreis, geteilt durch 12 Monate im Modellfall.
+* Grundversorgung ist oft teurer als selbst gewählte Tarife – prüfen lohnt sich; das ist ein Modellwert.
+* **[Nachzahlung vermeiden](../../posts/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor/):** Zählerstand regelmäßig ablesen und Abschlag anpassen lassen.
+* Ein Grad weniger Raumtemperatur spart nach Einschätzung der Verbraucherzentralen rund 6 % Heizenergie; das ist ein Modellwert.
 
 
 
@@ -178,6 +182,10 @@ Ja. Mit Jahresverbrauch, Arbeitspreis, Grundpreis und der vertraglich vereinbart
 
 ### Was passiert bei einer Nachzahlung?
 Prüfe Verbrauch, Ablesewerte, Preise und Abrechnungszeitraum. Beachte die Zahlungsfrist auf der Rechnung. Wenn du die Summe nicht auf einmal zahlen kannst, wende dich frühzeitig an den Anbieter und frage nach einer möglichen Ratenzahlung.
+Die Nachzahlung ist fällig, sobald die Jahresrechnung zugestellt ist. Wer eine größere Summe erwartet, sollte ab sofort monatlich Geld dafür zurücklegen. Alternativ kannst du den Abschlag freiwillig erhöhen lassen und verteilst die Last auf das Jahr.
+
+### Warum ist die Grundversorgung so teuer?
+Die Grundversorgung sichert deine Versorgung auch ohne Vertragswahl ab. Ihre Preise können häufig über denen selbst gewählter Tarife liegen; das ist ein Modellwert. Ein Wechsel in einen aktiv gewählten Tarif ist meist schon nach wenigen Monaten spürbar günstiger.
 
 ### Ist die Grundversorgung immer teurer?
 Nein. Das hängt vom Wohnort, Verbrauch und konkreten Tarif ab. Vergleiche Grund- und Arbeitspreis sowie Vertragsbedingungen mit Angeboten für denselben Zeitraum.

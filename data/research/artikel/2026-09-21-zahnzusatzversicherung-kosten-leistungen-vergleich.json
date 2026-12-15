@@ -1,0 +1,89 @@
+{
+  "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
+  "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
+  "erzeugt": "2026-12-14 21:32 UTC",
+  "faellig": {
+    "faellig": true,
+    "prio": 1,
+    "klasse": "YMYL",
+    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 45,
+    "intervall": 45,
+    "frist": "2026-12-14",
+    "restlaufzeit": 0
+  },
+  "geo": {
+    "punkte": 6,
+    "maximum": 6,
+    "prozent": 100,
+    "offen": [],
+    "treffer": {
+      "kurzantwort": true,
+      "faq": true,
+      "quellen": true,
+      "zahlen": true,
+      "tabelle": true,
+      "faktencheck": true
+    }
+  },
+  "treffer": [
+    {
+      "titel": "Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen",
+      "url": "https://www.vzbv.de/meldungen/elementarschadenversicherung-wohngebaeude-auch-vor-hochwasser-und-starkregen-schuetzen",
+      "datum": "Thu, 03 Dec 2026",
+      "quelle": "Verbraucherzentrale – Versicherungen",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Rund acht Millionen Wohngebäude in Deutschland sind nicht gegen Hochwasser, Starkregen und andere Naturgefahren versichert. Mit der Klimakrise nimmt Extremwetter zu, und damit wächst auch das finanzielle Risiko für Hauseigentümer:innen. Der Verbraucherzentrale Bundesverband fordert die Bundesregierung deshalb auf, die im Koalitionsvertrag angekündigte Weiterentwicklung der",
+      "score": 2,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Versicherungen",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Debeka-Sammelklage: Jetzt Ansprüche sichern",
+      "url": "https://www.vzbv.de/pressemitteilungen/debeka-sammelklage-jetzt-ansprueche-sichern",
+      "datum": "Tue, 17 Nov 2026",
+      "quelle": "Verbraucherzentrale – Versicherungen",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Die Verbraucherzentrale weist darauf hin, dass Menschen, die eine Debeka-Lebens- oder Rentenversicherung vorzeitig gekündigt haben, womöglich mehrere tausend Euro zu viel Stornogebühr bezahlt haben. Wer den in 2023 einbehaltenen kapitalmarktabhängigen Stornoabzug individuell einklagen möchte, kann dies nur noch bis zum 31. Dezember 2026 tun.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Versicherungen",
+      "rang": 9,
+      "zitierbar": true
+    }
+  ],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Viele Tarife leisten bis zum 3,5‑fachen GOZ‑Satz.",
+      "stelle": "Starke Tarife leisten auch bis zum **3,5-fachen Satz**.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Beitragsspanne 10 € bis 20 € (jung) bis 30 € bis 55 € (50 plus).",
+      "stelle": "| jung, einfacher Tarif | 10 € bis 20 € |\n| 30 bis 40, guter Tarif | 20 € bis 40 € |\n| 50 plus, starker Tarif | 30 € bis 55 € |",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Zahnstaffel im ersten Jahr maximal 1.000 € bis 1.500 € erstattungsfähig.",
+      "stelle": "1. Jahr | 1.000 € bis 1.500 €",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Implantat‑Beispiel: 3.200 € Kosten, Festzuschuss 230 €, Eigenanteil 2.970 €.",
+      "stelle": "| Implantat inklusive Versorgung | 3.200 € |\n| Festzuschuss der Kasse | 230 € |\n| **Eigenanteil ohne Zusatzschutz** | **2.970 €** |",
+      "beleg": ""
+    }
+  ],
+  "fehler": [
+    "gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+  ],
+  "fassung_sha256": "be8cbc10793cc27787b31ea7ad74a931e06f5655aa5729c94c0a5c46f68caa24",
+  "text_sha256": "741866853b6bd9ca3697ee5415b607ad556a0b456a7e5238d9ff770bf23436d8",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
+}

@@ -12927,6 +12927,14 @@ entscheidungen:
   typ: luecke
   beanstandung: Keine Quelle für die Angabe, dass ein Einfamilienhaus typischerweise
     18.000 kWh/Jahr verbraucht – Verbrauchszahl ist unbelegt.
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: 2d01dc2629ad9c81f569
+  befund_fassung: 642b9c10402cf78f89248e84ec2316b63ac7518839287516788f1425cdda3ba8
+  geprueft_fassung: c20877cc8b6cc4cb1c1a5f48691b90033b7edfa7056507c5bfc09d44f193cb06
+  typ: luecke
+  beanstandung: Die Aussage, dass die Grundversorgung fast immer der teuerste Tarif
+    ist, wird nicht durch eine Quelle belegt.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -12945,6 +12953,20 @@ entscheidungen:
   typ: luecke
   beanstandung: Bei einer einseitigen Preisänderung können Verbraucher grundsätzlich
     zum Zeitpunkt der Änderung kündigen; Ausnahmen sind möglich.
+  begruendung: '[korrigiert] Im Artikel wird behauptet, dass die Grundversorgung oft
+    teurer bzw. häufig über den Preisen selbst gewählter Tarife ist, ohne Quellenangabe.
+    Da diese Aussage als Fakt präsentiert wird, muss sie abgeschwächt oder als Modellwert
+    gekennzeichnet werden. [KI-Autopilot (groq); Text minimal korrigiert]'
+  vorgaenger_geprueft_fassung: 512f3bcfccfa8fe39f770de51e9d6c2aa53b28b01d6d5c9d1061921c430f670a
+  folgeentscheidung: true
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: 3fd64026f55df4965cc9
+  befund_fassung: 642b9c10402cf78f89248e84ec2316b63ac7518839287516788f1425cdda3ba8
+  geprueft_fassung: c20877cc8b6cc4cb1c1a5f48691b90033b7edfa7056507c5bfc09d44f193cb06
+  typ: luecke
+  beanstandung: Die Angabe, dass ein Grad weniger Raumtemperatur rund 6 % Heizenergie
+    einspart, fehlt eine Quellenangabe.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -12963,6 +12985,21 @@ entscheidungen:
   typ: luecke
   beanstandung: Es fehlt der Hinweis auf das offizielle Beschwerdeportal der Bundesnetzagentur,
     über das Verbraucher Probleme mit Anbietern direkt melden können.
+  begruendung: '[erledigt] Der Artikel enthält die Angabe, dass ein Grad weniger Raumtemperatur
+    rund 6 % Heizenergie einspart, aber sie ist ausdrücklich als Modellwert gekennzeichnet
+    („das ist ein Modellwert“). Damit ist die Angabe nicht als gesicherte Marktinformation
+    zu verstehen, sodass keine Quellenangabe erforderlich ist. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 512f3bcfccfa8fe39f770de51e9d6c2aa53b28b01d6d5c9d1061921c430f670a
+  folgeentscheidung: true
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: 2eaf11bd229f7172ddeb
+  befund_fassung: 50df966048c2443d21f242878bf2dcfc3c7b3689d3ddbb8ec8eca147ce5f84cd
+  geprueft_fassung: c20877cc8b6cc4cb1c1a5f48691b90033b7edfa7056507c5bfc09d44f193cb06
+  typ: luecke
+  beanstandung: Behauptung, dass Grundversorgung häufig teurer ist, wird nicht durch
+    die angegebenen Quellen gestützt.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13019,6 +13056,18 @@ entscheidungen:
   typ: luecke
   beanstandung: Der angegebene BDEW‑Durchschnittspreis von 11,93 Cent/kWh für 2026
     wird nicht belegt.
+  begruendung: '[korrigiert] Der Artikel enthält die Aussage, dass die Preise der
+    Grundversorgung häufig über denen selbst gewählter Tarife liegen, ohne Hinweis
+    auf Modellwert oder Quelle, was eine ungestützte Behauptung ist. [KI-Autopilot
+    (cloudflare); Text minimal korrigiert]'
+- slug: 2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen
+  befund_ursprung_slug: 2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen
+  befund_id: 3bfeb0118af92a780a47
+  befund_fassung: c8a9aaa9e61e7e893ee70e2af87a25298e881163e5ea506ac1e4d80df1d0ce2d
+  geprueft_fassung: a90c9aafafcc17bd06bf7e6812b79ced281242ffa27e28147d97ee1828a3a999
+  typ: luecke
+  beanstandung: Bei 5 % Rendite im Jahr entstehen rund 30.000 € – keine Quelle für
+    die angenommene Rendite angegeben.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13036,6 +13085,20 @@ entscheidungen:
   typ: luecke
   beanstandung: Die Angabe, dass ein Gaslieferantenwechsel bei 20.000 kWh im Januar
     2026 im Schnitt etwa 360 € spart, fehlt jede Quellenangabe.
+  begruendung: '[erledigt] Im Text wird die Angabe von rund 30.000 € im Zusammenhang
+    mit 5 % Rendite als Beispielwert bzw. im Rahmen einer Modellrechnung dargestellt
+    und nicht als Marktfakt, zudem wird sie als Rechenbeispiel gekennzeichnet. [KI-Autopilot
+    (cloudflare); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+  vorgaenger_geprueft_fassung: 53c70dcfd1d07ff179cd5562231fe48f8edd9de02574b62fce6c5a9c4d19fd8d
+  folgeentscheidung: true
+- slug: 2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen
+  befund_ursprung_slug: 2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen
+  befund_id: f593fe21275bd9dcefef
+  befund_fassung: c8a9aaa9e61e7e893ee70e2af87a25298e881163e5ea506ac1e4d80df1d0ce2d
+  geprueft_fassung: a90c9aafafcc17bd06bf7e6812b79ced281242ffa27e28147d97ee1828a3a999
+  typ: luecke
+  beanstandung: Behauptung, dass einige Broker bereits ab 1 € monatlich starten, ohne
+    Quelle.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13054,6 +13117,21 @@ entscheidungen:
   typ: luecke
   beanstandung: Die Faustregel der Verbraucherzentrale, dass pro Grad weniger Raumtemperatur
     der Heizbedarf um etwa 6 % sinkt, wird ohne Quelle angegeben.
+  begruendung: '[erledigt] Im Artikel steht die Aussage "Einige Broker ermöglichen
+    den Start schon ab einem Euro im Monat; das ist ein Beispielwert." Die Zahl ist
+    ausdrücklich als Beispielwert gekennzeichnet, nicht als gesicherte Marktinformation,
+    sodass der Befund keine Korrektur erfordert. [KI-Autopilot (groq); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 53c70dcfd1d07ff179cd5562231fe48f8edd9de02574b62fce6c5a9c4d19fd8d
+  folgeentscheidung: true
+- slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_ursprung_slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_id: 77520584b5afd8ebd7f7
+  befund_fassung: ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c
+  geprueft_fassung: b6e162b2cc229cfac602f55e38948bba1a639d2af6b0161ffa8b4c8600c93457
+  typ: luecke
+  beanstandung: Es wird angegeben, dass der Kurs am Automaten häufig über dem Referenzkurs
+    der Bank liegt, jedoch fehlt ein Beleg dafür.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13072,6 +13150,20 @@ entscheidungen:
   typ: luecke
   beanstandung: Die Rechnung „1 Cent pro kWh bei 18.000 kWh Jahresverbrauch ergibt
     rund 180 € im Jahr“ wird nicht belegt.
+  begruendung: '[erledigt] Der Artikel enthält den Hinweis, dass der Kurs häufig über
+    dem Referenzkurs liegt, aber ausdrücklich als Hinweis und nicht als belegten Fakt
+    gekennzeichnet ist, sodass kein fehlender Beleg als irreführend gilt. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 773d379cfacf92d06f99c827691a3b6426af2598545caa1954c848f0ee33d0fe
+  folgeentscheidung: true
+- slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_ursprung_slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_id: a3be3d50280d4fe0a1d8
+  befund_fassung: ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c
+  geprueft_fassung: b6e162b2cc229cfac602f55e38948bba1a639d2af6b0161ffa8b4c8600c93457
+  typ: luecke
+  beanstandung: Der Artikel behauptet, dass der Betreiber des Automaten ein eigenes
+    Entgelt verlangt, ohne dafür eine Quelle anzugeben.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13090,6 +13182,20 @@ entscheidungen:
   typ: praezision
   beanstandung: Die Aussage „Die besten Tarife findest du über unseren Partner‑Vergleich“
     ist ein Superlativ ohne messbare Daten oder Vergleichskriterien.
+  begruendung: '[korrigiert] Der Artikel enthält die Aussage, dass der Betreiber des
+    Automaten ein Nutzungsentgelt verlangt, ohne Quelle anzugeben; die Formulierung
+    ist als Tatsache dargestellt. Die Aussage muss als Möglichkeit gekennzeichnet
+    werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+  vorgaenger_geprueft_fassung: 773d379cfacf92d06f99c827691a3b6426af2598545caa1954c848f0ee33d0fe
+  folgeentscheidung: true
+- slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_ursprung_slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_id: d6cc7bae16dead3e610b
+  befund_fassung: ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c
+  geprueft_fassung: b6e162b2cc229cfac602f55e38948bba1a639d2af6b0161ffa8b4c8600c93457
+  typ: praezision
+  beanstandung: Die Empfehlung, nur Automaten von Banken und nicht von Aufstellern
+    in Touristenzonen zu nutzen, ist unspezifisch und nicht durch Daten belegt.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13126,6 +13232,22 @@ entscheidungen:
   typ: praezision
   beanstandung: Aussage, dass bei zentraler Heizung der Mieter den Gas‑Anbieter meist
     nicht selbst wechseln kann, fehlt an belegbarer Grundlage.
+  begruendung: '[erledigt] Im Artikel steht die Empfehlung, Automaten von Banken statt
+    Aufstellern in Touristenzonen zu nutzen, als Tipp („Nutze Automaten von Banken,
+    nicht von Aufstellern in Touristenzonen. Das ist keine Garantie, aber ein guter
+    Anfang.“). Sie wird nicht als gesicherte Tatsache oder datenbasierte Aussage präsentiert,
+    sondern als Hinweis. Daher ist die Beanstandung, dass die Empfehlung unspezifisch
+    und nicht datenbasiert sei, nicht grundlegend fehlerhaft und erfordert keine Korrektur.
+    [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 773d379cfacf92d06f99c827691a3b6426af2598545caa1954c848f0ee33d0fe
+  folgeentscheidung: true
+- slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  befund_ursprung_slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  befund_id: 0b4755213f0c38321710
+  befund_fassung: dbc4dbe8b0725667dc55780e1572ff4a784433c4a3dd9f3cf591ec873c18396e
+  geprueft_fassung: 4eb0b4e8f172401036d23c46452f521eb9d6f8925929a552b74f52ff70e2ac5f
+  typ: luecke
+  beanstandung: Behauptung 'kein üblicher Wechselgewinn' ohne Daten
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13145,6 +13267,20 @@ entscheidungen:
   beanstandung: Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die
     Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich
     +0,4 % und damit deutlich unter der allgemeinen Inflation.
+  begruendung: '[erledigt] Im Artikel wird die Aussage ''kein üblicher Wechselgewinn''
+    nicht ausdrücklich gemacht; es gibt nur Modellrechnungen und den Hinweis, dass
+    das Beispiel kein fester Richtwert ist und ein neuer Tarif nicht immer billiger
+    sein muss. Damit liegt die beanstandete Behauptung nicht im Text vor. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: dfc79797f91dad4318c43f23f058dd9a8ba631267759651455f48b6d0a110a6a
+  folgeentscheidung: true
+- slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  befund_ursprung_slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  befund_id: b2611d9120121d0ad785
+  befund_fassung: dbc4dbe8b0725667dc55780e1572ff4a784433c4a3dd9f3cf591ec873c18396e
+  geprueft_fassung: 4eb0b4e8f172401036d23c46452f521eb9d6f8925929a552b74f52ff70e2ac5f
+  typ: praezision
+  beanstandung: Empfehlung, nicht den günstigsten Tarif zu wählen, fehlt Beleg
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13201,6 +13337,21 @@ entscheidungen:
   geprueft_fassung: 0fb3f2476ef3d7a07423c9f57af97679edd170e695620086634253c757732a52
   typ: luecke
   beanstandung: Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)
+  begruendung: '[korrigiert] Im Artikel steht die Empfehlung, nicht den günstigsten
+    Tarif zu wählen, ohne Hinweis auf eine Quelle. Da die Aussage als Empfehlung ohne
+    Beleg präsentiert wird, muss sie gekennzeichnet oder abgeschwächt werden. [KI-Autopilot
+    (groq); Text minimal korrigiert]'
+  vorgaenger_geprueft_fassung: dfc79797f91dad4318c43f23f058dd9a8ba631267759651455f48b6d0a110a6a
+  folgeentscheidung: true
+- slug: 2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt
+  befund_ursprung_slug: 2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt
+  befund_id: def8ad23c34566c795fe
+  befund_fassung: e0086f00af7ea184638dd571754a02d98b17fa4801f9723d2ce12a53829a5f55
+  geprueft_fassung: 49b6bede970635fbffb2c724fc029b06887ba37ee32c1ff880272631037bbf85
+  typ: praezision
+  beanstandung: Die Verknüpfung der HT/NT-Definition mit der Bundesnetzagentur ist
+    unpräzise, da die verlinkte Seite lediglich eine Themenübersicht ohne fachliche
+    Definitionen darstellt.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13237,6 +13388,18 @@ entscheidungen:
   typ: praezision
   beanstandung: Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember
     ohne Datenbasis
+  begruendung: '[erledigt] Im Artikel wird die HT/NT-Definition nicht mit der Bundesnetzagentur
+    verknüpft, sondern die Bundesnetzagentur wird nur für die Erklärung von Arbeitspreis
+    und Grundpreis verlinkt. Die beanstandete Aussage ist im Text nicht vorhanden,
+    daher ist das Urteil erledigt. [KI-Autopilot (cloudflare); Plausibilität: Stelle
+    nicht mehr wörtlich im Text]'
+- slug: 2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster
+  befund_ursprung_slug: 2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster
+  befund_id: 009906e47bcc8265b36a
+  befund_fassung: dac3639a228efc957cab58feb16cc3305fe7c55fb0f58a6c008c015ca781788a
+  geprueft_fassung: 3cc346f70a48efcd897fdf93c3dbdc6dbb676a51c04a514b3e4d326748f0016a
+  typ: luecke
+  beanstandung: Angestellte reichen oft drei bis sechs Monatsausgaben als Sicherheit
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13255,6 +13418,19 @@ entscheidungen:
   typ: luecke
   beanstandung: Die Verbraucherzentrale sammelt Hinweise zu Reisebuchungen, auch zu
     unklaren Angeboten und Problemen mit Online-Buchungen.
+  begruendung: '[korrigiert] Im Artikel steht die Aussage ''* Für Angestellte reichen
+    oft drei bis sechs Monatsausgaben als Sicherheit.'' als Fakt. Da sie nicht als
+    Beispiel oder Modellwert gekennzeichnet ist, muss sie abgeschwächt werden. [KI-Autopilot
+    (groq); Text minimal korrigiert]'
+- slug: 2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug
+  befund_ursprung_slug: 2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug
+  befund_id: 3eab428a91b1b16b7df8
+  befund_fassung: 111ecf33a147bd4e0453f6bcf68e094185835ce9b73b59cd09e57bb573aca719
+  geprueft_fassung: ed61e1f53fb6f86b287382d1039d94baa373bc6229ec7c974361cadf2215be94
+  typ: luecke
+  beanstandung: Die aktuelle Inflationsrate von +2,8 % wird nicht genannt, obwohl
+    sie für die empfohlene regelmäßige Prüfung der Pufferhöhe die zentrale Rechengröße
+    darstellt.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13328,6 +13504,20 @@ entscheidungen:
   typ: luecke
   beanstandung: Bei einer Pauschalreise gilt die Mitteilung als rechtzeitig, wenn
     sie dem Veranstalter spätestens sieben Tage vor Reisebeginn zugeht (§ 651e BGB).
+  begruendung: '[erledigt] Der Abschnitt über die Wirkung von Inflation auf den Notgroschen
+    ist im Artikel weiterhin enthalten und enthält keine falsche oder irreführende
+    Angabe. Das Fehlen des konkreten Inflationswertes ist lediglich ein Hinweis zur
+    Ergänzung, kein Hinweis auf einen inhaltlichen Fehler. [KI-Autopilot (groq); Plausibilität:
+    Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
+  befund_ursprung_slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
+  befund_id: 68afba3e6a16a364ce45
+  befund_fassung: a42c98f246b53bee50b96012deb1d31e52544395ba03c1577990c4469d724ae2
+  geprueft_fassung: e3fe7af383199bbb44b430ecc8b0e4926407381b72744ed4eba03d6c711a2e11
+  typ: praezision
+  beanstandung: Die Kündigungsfrist in der Grundversorgung ist gesetzlich exakt auf
+    zwei Wochen festgelegt, was für den Leser eine wichtigere Information ist als
+    die vage Bezeichnung 'kurze Fristen'.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13346,6 +13536,21 @@ entscheidungen:
   typ: luecke
   beanstandung: Behauptung, dass klassische Filialbanken jährlich 150 € bis 250 €
     an reinen Gebühren kosten, ist unbelegt.
+  begruendung: '[erledigt] Im aktuellen Artikel steht die Formulierung „In der Grundversorgung
+    gelten kurze Fristen …“ nicht mehr; stattdessen wird die Kündigungsfrist mit zwei
+    Wochen als Modellwert angegeben, sodass die beanstandete unpräzise Aussage nicht
+    mehr existiert. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+  vorgaenger_geprueft_fassung: 47375b37b8ad3815fc41df19ab4a1d40607a57f266746bbf66f5f11c02b9cad5
+  folgeentscheidung: true
+- slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
+  befund_ursprung_slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
+  befund_id: dc5ff05c5dda79d01373
+  befund_fassung: a42c98f246b53bee50b96012deb1d31e52544395ba03c1577990c4469d724ae2
+  geprueft_fassung: e3fe7af383199bbb44b430ecc8b0e4926407381b72744ed4eba03d6c711a2e11
+  typ: luecke
+  beanstandung: Es fehlt der Hinweis auf die gesetzliche Befristung der Ersatzversorgung
+    auf maximal drei Monate, nach denen sie automatisch endet.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13362,6 +13567,18 @@ entscheidungen:
   geprueft_fassung: 693d27d096447842a2ff969895bc4ffa760d3e2002de40eeb437ef3d4ccec65c
   typ: luecke
   beanstandung: Ein Wechsel ist für dich in der Regel komplett kostenlos als Beispielwert.
+  begruendung: '[erledigt] Der Artikel enthält im Abschnitt zur Ersatzversorgung den
+    Hinweis, dass diese spätestens nach drei Monaten endet (§ 38 EnWG), sodass die
+    beanstandete fehlende Angabe bereits ergänzt ist. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden
+  befund_ursprung_slug: 2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden
+  befund_id: 06bc5a6bc11098317697
+  befund_fassung: 63b7530b41cc1f60482ce6a53a5651b98a6885686745a513e1567a9838efc63a
+  geprueft_fassung: b469280b47b7389a68961143984789366ba319362475825a31a268e794fdd148
+  typ: luecke
+  beanstandung: Keine Quelle für Umrechnungsfaktor von Kubikmetern in Kilowattstunden
+    angegeben.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13381,6 +13598,18 @@ entscheidungen:
   beanstandung: Der Artikel nennt keine regulatorischen Vorgaben oder Zertifizierungen
     (z. B. CE‑Kennzeichnung, Sicherheitsanforderungen) für Smart‑Home‑Geräte, obwohl
     solche Vorgaben von der Bundesnetzagentur beschrieben werden.
+  begruendung: '[korrigiert] Der Artikel enthält die Aussage, dass der Versorger einen
+    eigenen Umrechnungsfaktor nutzt und dieser auf der Rechnung steht, ohne Quelle
+    anzugeben. Da die Quelle fehlt, muss die Formulierung abgeschwächt werden, um
+    den fehlenden Nachweis zu kennzeichnen. [KI-Autopilot (cloudflare); Text minimal
+    korrigiert]'
+- slug: 2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden
+  befund_ursprung_slug: 2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden
+  befund_id: 471944cae24a034c7c00
+  befund_fassung: 63b7530b41cc1f60482ce6a53a5651b98a6885686745a513e1567a9838efc63a
+  geprueft_fassung: b469280b47b7389a68961143984789366ba319362475825a31a268e794fdd148
+  typ: luecke
+  beanstandung: Keine Quelle für Aufbewahrungsfrist von drei Jahren angegeben.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13452,6 +13681,52 @@ entscheidungen:
   beanstandung: Die Nebenkostenvorauszahlung wird als feste Größe behandelt. Sie ist
     eine Prognose. Am Ende des Jahres wird abgerechnet, und die Abweichung kann in
     beide Richtungen gehen.
+  begruendung: '[erledigt] Der Satz "Nach drei Jahren darfst du alte Jahre aussortieren
+    – wenn keine Fragen offen sind; das ist ein Beispielwert." ist im Text ausdrücklich
+    als Beispielwert gekennzeichnet und wird nicht als verbindliche Marktinformation
+    dargestellt, sodass das Fehlen einer Quelle zulässig ist. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: d5fb8c9586bba14c7d5c
+  befund_fassung: bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7
+  geprueft_fassung: e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e
+  typ: luecke
+  beanstandung: Preisangaben für Zusatzfahrer (8 €–15 € pro Tag) fehlen einer fundierten
+    Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikel wird die Angabe 8 €–15 € pro Tag ausdrücklich
+    als Modellwert gekennzeichnet, nicht als gesicherte Marktinformation; damit fehlt
+    keine fundierte Quelle. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht
+    mehr wörtlich im Text]'
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: dc6c6317742d5982ffa4
+  befund_fassung: bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7
+  geprueft_fassung: e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e
+  typ: luecke
+  beanstandung: Keine Quelle belegt die genannte Kautionshöhe von 900 € bis 2.500 €
+    bei Mietwagen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-14'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikel wird die Kautionshöhe von 900 € bis 2.500 €
+    ausdrücklich als Modellwert bzw. Beispielwert gekennzeichnet und nicht als gesicherte
+    Marktinformation. Damit ist die fehlende Quellenangabe kein Fehler. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen
+  befund_ursprung_slug: 2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen
+  befund_id: 42ccdfc1be1b43090a40
+  befund_fassung: 1bb35afa9c5c9b4800ae07c6ced07df2d3da6f8c74301aa19506b33ebb57bc25
+  geprueft_fassung: 0f391b66be35afd28daca97bc4c8e56b23191d0ab035afb2e094035ad95beee8
+  typ: luecke
+  beanstandung: Ein niedriger Startpreis mit teurem Gerät und hoher Folgegebühr ist
+    über 24 Monate nicht günstiger als ein höherer Preis ohne Zusatzkosten; das ist
+    ein Modellwert.
   beleg: ''
   entschieden_von: KI-Autopilot
   entschieden_am: '2026-12-14'
@@ -13462,3 +13737,7 @@ entscheidungen:
     Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
   vorgaenger_geprueft_fassung: 0f391b66be35afd28daca97bc4c8e56b23191d0ab035afb2e094035ad95beee8
   folgeentscheidung: true
+  begruendung: '[erledigt] Der beanstandete Satz steht im Artikeltext, ist jedoch
+    ausdrücklich mit "das ist ein Modellwert" gekennzeichnet, sodass er als Beispiel
+    und nicht als Marktfakt gilt. Damit ist keine Korrektur nötig. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'

@@ -76,7 +76,7 @@ Wer diese zwei Posten auseinanderhält, kann schon vor der Reise entscheiden, mi
 
 Der Automat gehört selten deiner Bank. Im Ausland betreiben ihn lokale Institute, Wechselstuben oder selbstständige Netzbetreiber.
 
-Sie stellen ihre Infrastruktur bereit. Dafür verlangen sie ein Nutzungsentgelt. Dieses Entgelt taucht nicht in deinem Preisverzeichnis auf. Es wird nicht von deiner Bank erhoben.
+Sie stellen ihre Infrastruktur bereit. Dafür können sie ein Nutzungsentgelt erheben; das ist üblich. Dieses Entgelt taucht nicht in deinem Preisverzeichnis auf. Es wird nicht von deiner Bank erhoben.
 
 Der zweite Posten entsteht zu Hause. Manche Banken berechnen für jede Abhebung außerhalb des Euro-Raums eine feste Gebühr.
 

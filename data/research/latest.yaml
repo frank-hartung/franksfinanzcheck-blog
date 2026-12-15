@@ -1,5 +1,5 @@
-generated_at: '2026-12-13T18:27:26Z'
-day: '2026-12-13'
+generated_at: '2026-12-14T20:00:05Z'
+day: '2026-12-14'
 mode: deterministic
 teams:
   trending:
@@ -251,61 +251,62 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: Dein Online-Banking und Kontomanagement optimieren
-    pillar: konto-karten
+  - topic: Die besten Mietwagen-Anbieter für junge Fahrer
+    pillar: mietwagen
     signal: niche_hook
-    source: topics:Dein Online-Banking und Kontomanagement optimieren
+    source: topics:Die besten Mietwagen-Anbieter für junge Fahrer
     score: 0.55
     keywords:
-    - Online-Banking
-    - Kontomanagement
-    - Optimieren
-  - topic: Günstige Kreditkarten für den Online-Einkauf
-    pillar: konto-karten
-    signal: niche_hook
-    source: topics:Günstige Kreditkarten für den Online-Einkauf
-    score: 0.55
-    keywords:
-    - Kreditkarte
-    - Online-Einkauf
-    - Günstig
-  - topic: Günstigen Ratenkredit mit Bestzins sichern
-    pillar: konto-karten
-    signal: niche_hook
-    source: topics:Günstigen Ratenkredit mit Bestzins sichern
-    score: 0.55
-    keywords:
-    - Kreditvergleich
-    - Ratenkredit günstig
-    - Umschuldung sparen
-  - topic: 'Krankenzusatzversicherung: Welche Bausteine sich lohnen'
-    pillar: versicherungen
-    signal: niche_hook
-    source: 'topics:Krankenzusatzversicherung: Welche Bausteine sich lohnen'
-    score: 0.55
-    keywords:
-    - Krankenzusatz
-    - Versicherung
-    - Zahnzusatz
-  - topic: 'Vorratsplanung im Haushalt: So kaufst du seltener und günstiger ein'
-    pillar: frugalismus
-    signal: niche_hook
-    source: 'topics:Vorratsplanung im Haushalt: So kaufst du seltener und günstiger
-      ein'
-    score: 0.55
-    keywords:
-    - Vorrat planen
-    - Einkauf Rhythmus
-    - Lebensmittel Vorrat
-  - topic: 'Wäschetrockner: Wann die Wäscheleine wirklich günstiger ist'
+    - Mietwagen-Anbieter
+    - junge Fahrer
+    - Mietwagen-Tarife
+  - topic: 'Grundlast messen: Wo dein Strom nachts hingeht'
     pillar: strom-sparen
     signal: niche_hook
-    source: 'topics:Wäschetrockner: Wann die Wäscheleine wirklich günstiger ist'
+    source: 'topics:Grundlast messen: Wo dein Strom nachts hingeht'
     score: 0.55
     keywords:
-    - Wäschetrockner Kosten
-    - Wäsche aufhängen
-    - Trockner Stromverbrauch
+    - Grundlast Strom
+    - Stromverbrauch nachts
+    - Zähler beobachten
+  - topic: Heizperiode vorbereiten im Spätsommer
+    pillar: strom-sparen
+    signal: niche_hook
+    source: topics:Heizperiode vorbereiten im Spätsommer
+    score: 0.55
+    keywords:
+    - Heizperiode vorbereiten im Spätsommer
+    - Gasrechnung senken
+    - Heizkosten sparen
+    - Herbst Vorbereitung
+    - Heizung prüfen
+  - topic: Internet-Speed optimieren mit dem richtigen Router
+    pillar: internet-dsl
+    signal: niche_hook
+    source: topics:Internet-Speed optimieren mit dem richtigen Router
+    score: 0.55
+    keywords:
+    - Internet-Speed
+    - Router
+    - Optimieren
+  - topic: Mietwagen-Fallen im Urlaub vermeiden
+    pillar: mietwagen
+    signal: niche_hook
+    source: topics:Mietwagen-Fallen im Urlaub vermeiden
+    score: 0.55
+    keywords:
+    - Mietwagen Tipps
+    - Urlaub Mietwagen
+    - Reisekosten sparen
+  - topic: 'Stromtarif für Wärmepumpe: So sparst du beim Heizen'
+    pillar: strom-sparen
+    signal: niche_hook
+    source: 'topics:Stromtarif für Wärmepumpe: So sparst du beim Heizen'
+    score: 0.55
+    keywords:
+    - Wärmepumpen-Tarif
+    - Stromtarif Heizen
+    - Heizkosten senken
 live_web:
   enabled: false
   findings: []
