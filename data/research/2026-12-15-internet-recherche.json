@@ -1,0 +1,229 @@
+{
+  "datum": "2026-12-15",
+  "erzeugt_utc": "2026-12-15 01:54 UTC",
+  "agent_reach": "Agent Reach v1.5.0",
+  "kanal_ok": 7,
+  "kanal_fehler": 1,
+  "ergebnisse": {
+    "rss": {
+      "Tagesschau – alle Meldungen": {
+        "treffer": [
+          {
+            "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+            "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+            "datum": "2026-12-15T01:42",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an",
+            "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
+            "datum": "2026-12-15T00:55",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Prozessauftakt zu geplanten Anschlägen auf Synagogen in Köln und Malmö",
+            "url": "https://www.tagesschau.de/ausland/prozessauftakt-geplante-anschlaege-koeln-malmoe-100.html",
+            "datum": "2026-12-14T23:33",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot",
+            "url": "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html",
+            "datum": "2026-12-14T20:17",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Holocaust-Gedenkstätte Yad Vashem errichtet Zentrum in München",
+            "url": "https://www.tagesschau.de/inland/regional/bayern/muenchen-yad-vashem-zentrum-100.html",
+            "datum": "2026-12-14T19:43",
+            "quelle": "Tagesschau – alle Meldungen"
+          }
+        ],
+        "fehler": null
+      },
+      "DER SPIEGEL – Wirtschaft": {
+        "treffer": [
+          {
+            "titel": "Industrie: EU-Abgeordnete stimmen für »Made in Europe«-Vorgaben",
+            "url": "https://www.spiegel.de/wirtschaft/unternehmen/industrie-eu-abgeordnete-stimmen-fuer-made-in-europe-vorgaben-a-cdbf5c3c-52b6-4cff-8d82-22da24f94a8b#ref=rss",
+            "datum": "Mon, 14 Dec 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Warren Buffett hinterlässt engen Mitarbeitern Millionen",
+            "url": "https://www.spiegel.de/wirtschaft/unternehmen/warren-buffett-verstorbener-milliardaer-vermacht-engen-mitarbeitern-millionen-a-93dc4b67-1516-41dd-b80e-f402a3931402#ref=rss",
+            "datum": "Mon, 14 Dec 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Neue Euro-Scheine: EZB stellt Banknoten mit Vogelmotiven vor",
+            "url": "https://www.spiegel.de/wirtschaft/service/neue-euro-scheine-ezb-stellt-banknoten-mit-vogelmotiven-vor-a-32c80f8e-9cae-4f7e-9478-39d27c2a9e9f#ref=rss",
+            "datum": "Mon, 14 Dec 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Nvidia: Interne Kontrollmängel rücken Wirtschaftsprüfer PwC in den Fokus",
+            "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-interne-kontrollmaengel-ruecken-wirtschaftspruefer-pwc-in-den-fokus-a-2b3192d5-14cb-44ea-83da-b9d2ef210d1a#ref=rss",
+            "datum": "Mon, 14 Dec 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Mietrecht: Kommission legt Vorschläge zur Verschärfung vor",
+            "url": "https://www.spiegel.de/wirtschaft/kommission-legt-vorschlaege-zur-verschaerfung-des-mietrechts-vor-a-4e929af1-976c-4c2b-9bb3-384edffa24c7#ref=rss",
+            "datum": "Mon, 14 Dec 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          }
+        ],
+        "fehler": null
+      },
+      "heise online (Internet/Telekommunikation)": {
+        "treffer": [
+          {
+            "titel": "Design für die nächste Serie von Euro-Banknoten steht fest",
+            "url": "https://www.heise.de/news/Design-fuer-die-naechste-Serie-von-Euro-Banknoten-steht-fest-11560691.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-12-14T22:23",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "12V-2x-6-Kabel mit Lastverteilung und Notabschaltung",
+            "url": "https://www.heise.de/news/12V-2x-6-Kabel-mit-Lastverteilung-und-Notabschaltung-11560477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-12-14T21:35",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "Google Shopping: „Todesurteil“ für unabhängige Preisvergleichsportale?",
+            "url": "https://www.heise.de/hintergrund/Google-Shopping-Todesurteil-fuer-unabhaengige-Preisvergleichsportale-11560641.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-12-14T21:32",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "Niederlage für Apple: Oberstes Gericht der USA lehnt Einspruch ab",
+            "url": "https://www.heise.de/news/Niederlage-fuer-Apple-Oberstes-Gericht-der-USA-lehnt-Einspruch-ab-11560645.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-12-14T21:07",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "Die 10 besten In-Ear-Kopfhörer im Test – Technics vor Airpods Pro 3, Sony & JBL",
+            "url": "https://www.heise.de/bestenlisten/testsieger/die-10-besten-in-ear-kopfhoerer-im-test-technics-vor-airpods-pro-3-sony-und-jbl/ef5cmyq?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-12-14T20:00",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          }
+        ],
+        "fehler": null
+      }
+    },
+    "youtube": {
+      "Strompreis senken Anbieter wechseln": {
+        "treffer": [
+          {
+            "titel": "Geld sparen mit Strom/Gas Anbieter Wechsel | Frugalismus Tipps",
+            "url": "https://www.youtube.com/watch?v=TmCaACcZgN8",
+            "kanal": "BusinessWikinger",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Treue kostet Geld-Stromanbieter wechseln: kostenlos, ohne Stromausfall, in 24 Stunden | wissomat",
+            "url": "https://www.youtube.com/watch?v=-jttCj3AalA",
+            "kanal": "wissomat",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Dein Stromtarifwechsel in nur 5 Schritten - SPARE bis zu €850!",
+            "url": "https://www.youtube.com/watch?v=U4K-J6fDdqw",
+            "kanal": "Verträge, Vorsorge & Sparpotenziale",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "TIBBER - Stromkosten senken! Geld Sparen, Stromtarif, Strombörse",
+            "url": "https://www.youtube.com/watch?v=a6flroWreNk",
+            "kanal": "Frührentner",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "STROMKOSTEN SENKEN LEICHT GEMACHT",
+            "url": "https://www.youtube.com/watch?v=AV6klzZwCeo",
+            "kanal": "Energiepreis Reduktion",
+            "quelle": "YouTube"
+          }
+        ],
+        "fehler": null
+      },
+      "ETF Sparplan für Anfänger erklärt": {
+        "treffer": [
+          {
+            "titel": "Alles über ETFs in nur 15 Minuten: Index, Sparplan, Steuern",
+            "url": "https://www.youtube.com/watch?v=r80NOOdFIn8",
+            "kanal": "Finanztip",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Alles über ETFs in nur 20 Minuten: Depot, Sparplan, Steuern",
+            "url": "https://www.youtube.com/watch?v=xwxCmCBUc74",
+            "kanal": "Finanztip",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "ETF kaufen 2024: Anleitung zum Sparen mit ETFs - in 3 Schritten zur Geldanlage mit ETF Sparplan",
+            "url": "https://www.youtube.com/watch?v=JoQ9_KliPWk",
+            "kanal": "Stiftung Warentest",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "So fängst du 2026 mit dem Investieren an (in 10 Min!)",
+            "url": "https://www.youtube.com/watch?v=eTCTGwFO1-Y",
+            "kanal": "Finanzfluss",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "ETF einfach erklärt (explainity® Erklärvideo)",
+            "url": "https://www.youtube.com/watch?v=YVB2TV0ziIE",
+            "kanal": "explainity ® Erklärvideos",
+            "quelle": "YouTube"
+          }
+        ],
+        "fehler": null
+      },
+      "Kreditkarten Vergleich ohne Jahresgebühr": {
+        "treffer": [
+          {
+            "titel": "Kreditkarten-Vergleich 2026: NEUER Testsieger? Die besten kostenlosen Kreditkarten! | Finanzfluss",
+            "url": "https://www.youtube.com/watch?v=jNOYUslvA1I",
+            "kanal": "Finanzfluss",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Kreditkarten ohne Auslandsgebühren (2026) Welche lohnt sich wirklich?",
+            "url": "https://www.youtube.com/watch?v=2HuHTzSNDvE",
+            "kanal": "GeldRat",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "0€ Kreditkarten Vergleich (2026) Welche ist die Beste?",
+            "url": "https://www.youtube.com/watch?v=6onQLIHJ-R0",
+            "kanal": "GeldRat",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Kreditkarte ohne Jahresgebühr: 10 Karten im Vergleich (November 2026)",
+            "url": "https://www.youtube.com/watch?v=WMZ_6m_Ai7k",
+            "kanal": "Rate Offer",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Die besten Premium-Kreditkarten - Konditionen & Leistungen im Vergleich",
+            "url": "https://www.youtube.com/watch?v=Kk0Jldff2e0",
+            "kanal": "Finanzwissen - biallo",
+            "quelle": "YouTube"
+          }
+        ],
+        "fehler": null
+      }
+    },
+    "github": {
+      "haushaltsbuch": {
+        "treffer": [],
+        "fehler": "gh-Fehler: gh: To use GitHub CLI in a GitHub Actions workflow, set the GH_TOKEN environment variable. Example:"
+      }
+    }
+  }
+}
