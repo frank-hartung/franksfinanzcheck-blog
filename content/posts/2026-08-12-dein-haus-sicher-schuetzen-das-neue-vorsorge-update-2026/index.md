@@ -3,7 +3,9 @@ lastmod: 2026-11-02
 title: "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026"
 description: "Haus und Hausrat absichern: Worauf Eigentümer und Mieter bei Wohngebäude, Hausrat, Elementarschutz und Versicherungssumme achten sollten."
 date: 2026-11-02T06:11:38Z
-draft: false
+draft: true
+cadence_demoted: 2026-12-15T01:42:57Z
+cadence_grund: "ki-autopilot-rueckhalt (2026-12-15): YMYL-Bestand gesperrt (E09: Prüfung ist älter als 45 Tage, E10: nächster Review-Termin ist überfällig) – automatisch zurückgehalten, Rest des Bestands bleibt live. Zurück live nur mit gültiger Fachprüfung (editorial_review_gate --seal)."
 endredaktion_status: freigegeben
 tags: ["Wohngebäudeversicherung", "Hausratversicherung"]
 categories: ["Ratgeber"]
