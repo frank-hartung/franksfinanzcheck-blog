@@ -105,6 +105,11 @@ REGEL_HEILER: dict[str, tuple[str, ...]] = {
     # nicht heuristisch simuliert, sondern mit dem echten Rechercheweg
     # nachgezogen. Bleibt die Recherche ohne Beleg, blockiert das Gate.
     "faktenfrische_failures": ("faktenfrische.py",),
+    # Quellen-Gate: derselbe Recherche-Schreiber zieht belegfähige Treffer
+    # ausschließlich aus dem Dossier/der Allowlist nach. Er erfindet keine
+    # Quellen (C15); Frontmatter-only-Schreibgrenze und Body-Identität bleiben
+    # im Writer vertraglich geprüft.
+    "quellen_failures": ("faktenfrische.py",),
     # Länge/Struktur (Floor) – deterministischer Verlängerer, entwurfsfähig.
     "check_length_failures": ("check_length.py",),
     # SEO-Audit: Meta-Längen/Felder, Titel, Alt-Texte.
@@ -261,24 +266,6 @@ AUSNAHMEN: dict[str, str] = {
         "Provider-Ausfälle und Schreibschutz nicht zuverlässig ab. Fehlende "
         "oder ungeprüfte Antworten bleiben im redaktionellen Hold; fachliche "
         "Prüfung und Freigabe sind weiterhin erforderlich (#1110).",
-    # Quellenbasis (14.11.2026): `quellen_failures` schließt die Ticket-Klasse
-    # der Nachlauf-Wache (#1146 … #1204), die elfmal in fünf Tagen
-    # „M4: Keine Quelle im Frontmatter“ an bereits live gegangenen Artikeln
-    # meldete. Bewusst KEIN Reserve-Heiler: der Schreiber ist
-    # `faktenfrische.py` (`fm_setze_quellen`) und arbeitet aus dem
-    # Recherche-Dossier – also aus einem Beleg, den diese Kette nicht hat.
-    # Ein Heiler hier müsste Quellen erfinden oder aus dem Artikeltext
-    # zurückraten; beides ist auf einem YMYL-Finanzblog Haftung, nicht Heilung
-    # (C15). Der Kandidat bleibt als Hold erhalten, die Redaktion ergänzt die
-    # Belege, der Rest der Kette prüft sie danach wie jeden anderen Lauf.
-    "quellen_failures":
-        "Die Quellenbasis ist ein Beleg, kein Formatfeld. Ein Reserve-Heiler "
-        "darf sie nicht erfinden (C15). Geschrieben wird sie von "
-        "`faktenfrische.py` aus dem Recherche-Dossier; fehlt das Dossier, ist "
-        "die Recherche unvollständig und nicht die Darstellung. Fehlende "
-        "Belege bleiben im redaktionellen Hold, bis die Redaktion sie "
-        "nachträgt (#1146–#1204).",
-
 }
 
 # ---------------------------------------------------------------------------
@@ -289,6 +276,9 @@ AUSNAHMEN: dict[str, str] = {
 #  API-Kontingent (Fixture → Stufe A) und Exit 0 heißt: die Schwelle wird
 #  wirklich bewegt, und das Tor T1–T4 hält.
 WIRKUNGS_PROBEN: dict[str, tuple[str, ...]] = {
+    # Artikelgenaue Quellen-/Faktenfrische-Heilung: offline eingefrorene
+    # Selbsttests für Auswahl, Quellen-SSOT, Schreibgrenze und Hold-Rearm.
+    "faktenfrische.py": ("--selftest",),
     "lesbarkeit_heiler.py": ("--wirkungsprobe",),
     # WF-D4E0 (#612, aus main): die Politur-Ruinen-Familie verschwindet
     # nachweislich (Fixture je Klasse, Tor T1–T4, zweiter Lauf = Fixpunkt).

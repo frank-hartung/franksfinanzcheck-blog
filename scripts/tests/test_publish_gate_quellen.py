@@ -86,6 +86,35 @@ class QuellenGateTests(unittest.TestCase):
         fehlend, _ = pg.quellen_failures(["2026-11-13-inline"])
         self.assertEqual({}, fehlend)
 
+    def test_sequenz_auf_schluessel_und_eingerueckt_werden_erkannt(self):
+        eingerueckt = (
+            '---\ntitle: "Test"\nquellen:\n'
+            '  - titel: "Beleg"\n    url: "https://www.destatis.de/a"\n'
+            '---\nText.\n')
+        ohne_einrueckung = (
+            '---\ntitle: "Test"\nquellen:\n'
+            '- titel: "Beleg"\n  url: "https://www.destatis.de/a"\n'
+            '---\nText.\n')
+        self.assertTrue(pg.quellenbasis_vorhanden(eingerueckt))
+        self.assertTrue(pg.quellenbasis_vorhanden(ohne_einrueckung))
+
+    def test_body_zaehlt_nicht_als_quellenbasis(self):
+        content = (
+            '---\ntitle: "Test"\ndraft: false\n---\n'
+            'Text ohne Quellen im Frontmatter.\n\n'
+            'quellen:\n- url: "https://example.org/body-only"\n')
+        self.assertFalse(pg.quellenbasis_vorhanden(content))
+
+    def test_unvollstaendiges_frontmatter_zaehlt_nicht(self):
+        content = '---\ntitle: Test\nquellen:\n- url: https://example.org/x\n'
+        self.assertFalse(pg.quellenbasis_vorhanden(content))
+
+    def test_leerzeile_vor_dem_naechsten_feld_ist_kein_weiterer_beleg(self):
+        content = (
+            '---\ntitle: "Test"\nquellen:\n\n'
+            'keywords:\n  - test\n---\nText.\n')
+        self.assertFalse(pg.quellenbasis_vorhanden(content))
+
     def test_entwurf_ist_nicht_zustaendig(self):
         # Entwürfe filtert bereits `todays_live_candidates()`; die Regel ist
         # trotzdem explizit auf `draft: false` begrenzt (kein Fehlalarm, wenn
@@ -100,18 +129,18 @@ class QuellenGateTests(unittest.TestCase):
         fehlend, _ = pg.quellen_failures(["2026-11-13-gibt-es-nicht"])
         self.assertEqual({}, fehlend)
 
-    def test_kein_heiler_erfindet_quellen(self):
-        # Die Deckungswache muss die Regel als redaktionelle Ausnahme führen –
-        # ein Reserve-Heiler, der Belege ergänzt, wäre eine erfundene Quelle.
+    def test_quellen_heiler_ist_in_der_reserve_kette_gedeckt(self):
+        # Faktenfrische darf ausschließlich aus dem validierten Dossier belegen;
+        # der Body oder ein erfundener URL-Text ist keine Quelle (C15).
         import reserve_healer_coverage as rhc
 
         bericht = rhc.deckung()
         self.assertEqual([], bericht["luecken"], "Gate-Regel ohne Heiler")
         self.assertEqual([], bericht["tote_ausnahmen"], "Eintrag deckt nichts mehr")
-        ausnahmen = {e["regel"]: e["grund"] for e in bericht["ausnahmen"]}
-        self.assertIn("quellen_failures", ausnahmen)
-        self.assertIn("redaktionell", ausnahmen["quellen_failures"])
-        self.assertNotIn("quellen_failures", rhc.REGEL_HEILER)
+        gedeckt = {e["regel"]: e["heiler"] for e in bericht["gedeckt"]}
+        self.assertEqual(gedeckt["quellen_failures"], ["faktenfrische.py"])
+        self.assertIn("faktenfrische.py", rhc.chain_skripte())
+        self.assertEqual(rhc.WIRKUNGS_PROBEN["faktenfrische.py"], ("--selftest",))
 
     def test_regel_ist_im_gate_verdrahtet(self):
         # Ein Detektor ohne Verdrahtung wäre ein Bericht, keine Sperre.

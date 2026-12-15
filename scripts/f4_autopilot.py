@@ -98,13 +98,30 @@ def kern_von(slug: str) -> str:
     return re.sub(r"^\d{4}-\d{2}-\d{2}-", "", slug or "")
 
 
-def reihenfolge_gruppen(gruppen: dict, ist_live) -> list[str]:
+def artikel_ist_faktenfrische_hold(slug: str, posts_dir: Path | str = POSTS) -> bool:
+    """Erkennt ausschließlich einen aktiven Faktenfrische-Cadence-Hold."""
+    try:
+        import park_state  # noqa: PLC0415 – Park-SSOT, kein Präfix-Duplikat
+        roh = (Path(posts_dir) / slug / "index.md").read_text(encoding="utf-8")
+        return park_state.ist_faktenfrische_hold(roh)
+    except Exception:  # noqa: BLE001 – nicht raten
+        return False
+
+
+def reihenfolge_gruppen(gruppen: dict, ist_live,
+                        ist_faktenfrische_hold=None, *,
+                        holds_zuerst: bool = False) -> list[str]:
     """Entscheidungsreihenfolge der Artikelgruppen.
 
-    Fokus-Kerne (#763) zuerst, dann – sofern im Betriebsmodell aktiv –
-    live zuerst, dann älteste Gruppe zuerst, sonst slug.
+    Wenn die Betriebsmodell-SSOT ``holds_zuerst`` einschaltet, stehen aktive
+    Faktenfrische-Holds zuerst: deren fachliche Befunde blockieren die
+    Publikation, und die Faktenfrische kann sie ohne Textänderung nur in die
+    normale Re-Queue zurücklegen. Danach gelten Fokus-Kerne (#763), optional
+    Live-zuerst und schließlich älteste Gruppe/Slug.
     """
+    hold = ist_faktenfrische_hold or artikel_ist_faktenfrische_hold
     return sorted(gruppen, key=lambda s: (
+        0 if holds_zuerst and hold(s) else 1,
         0 if kern_von(s) in FOKUS_KERNE else 1,
         0 if ist_live(s) else 1,
         -max((b.get("alter_tage") or 0) for b in gruppen[s]),
@@ -906,7 +923,8 @@ def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = 
             gruppen.setdefault(b["slug"], []).append(b)
     live_zuerst = bool(einstellungen.get("live_zuerst", True))
     reihenfolge = reihenfolge_gruppen(
-        gruppen, lambda s: ist_live(s) if live_zuerst else False)
+        gruppen, lambda s: ist_live(s) if live_zuerst else False,
+        holds_zuerst=bool(einstellungen.get("holds_zuerst", False)))
     anbieter = [] if nur_deterministisch else ki_anbieter()
     schutz = schutz_slugs()
     register_ids = register_befund_ids()
@@ -1126,12 +1144,20 @@ def selftest() -> int:
         "2026-01-01-alter-backlogartikel",
         "2026-06-01-zweiter-backlogartikel",
     ], f"R7: Fokus-Kerne zuerst, dann älteste zuerst ({folge_r7})")
+    hold_slug = "2026-01-01-alter-backlogartikel"
+    folge_hold = reihenfolge_gruppen(
+        gruppen_r7, lambda _s: True, lambda s: s == hold_slug,
+        holds_zuerst=True)
+    soll(folge_hold[0] == hold_slug,
+         f"R8: Faktenfrische-Hold muss vor Fokus/Live priorisiert werden ({folge_hold})")
+    soll(bool(bm.f4_einstellungen().get("holds_zuerst")),
+         "R8: Holds-zuerst muss aus betriebsmodell.yaml kommen")
     if fehler:
         for f in fehler:
             print(f"✗ {f}")
         return 1
     print("✅ F4-Autopilot-Selbsttest grün (Regeln 1–6, Korrektur-Schranken, "
-          "Attrappen-Lauf, Fokus-Reihenfolge).")
+          "Attrappen-Lauf, Fokus-/Hold-Reihenfolge).")
     return 0
 
 
