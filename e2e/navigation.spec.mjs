@@ -71,6 +71,21 @@ test.describe('Navigation & Seitengerüst', () => {
     expect(pillarRes.status(), `Pillar ${pillarHref} erreichbar`).toBe(200);
   });
 
+  // ============================================================
+  //  EINSTEIGER-BLOG-EINSTIEG (15.12.2026, Vorgang EINSTIEG-
+  //  DAUERHEILUNG): Am Kopf von /posts/ steht VOR der Beitragsflut
+  //  die Leiste auf /start/ – der Anfang ohne Vorwissen. Source-
+  //  Vertrag: scripts/tests/test_startauswahl.py.
+  // ============================================================
+  test('Blog-Übersicht führt Einsteiger zum einfachen Einstieg', async ({ page }) => {
+    await page.goto('/posts/');
+    const hinweis = page.locator('.ff-einstieg-hinweis');
+    await expect(hinweis, 'Einsteiger-Leiste am Kopf von /posts/').toHaveCount(1);
+    await expect(hinweis).toBeVisible();
+    await expect(hinweis.getByRole('link', { name: /einfachen? Einstieg/i }))
+      .toHaveAttribute('href', /\/start\/$/);
+  });
+
   test('404: unbekannte URL liefert Status 404 UND Fehlerseite mit Weg zurück', async ({ page }) => {
     const res = await page.goto('/diese-seite-gibt-es-nicht-e2e/');
     expect(res.status(), 'HTTP-Status 404 für unbekannte Seite').toBe(404);

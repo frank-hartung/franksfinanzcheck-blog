@@ -177,6 +177,7 @@ nicht, was richtig ist (das prüft die Redaktion, nicht das Modell).
 ## Weitere Einstiege
 
 - Startseite: https://franksfinanzcheck.de/
+- Einfacher Einstieg (Neu hier, ohne Vorwissen): https://franksfinanzcheck.de/start/
 - Blog-Übersicht: https://franksfinanzcheck.de/posts/
 - Ratgeber-Übersicht: https://franksfinanzcheck.de/pillar/
 - Sitemap (maschinenlesbar): https://franksfinanzcheck.de/sitemap.xml

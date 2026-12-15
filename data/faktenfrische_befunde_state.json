@@ -1,20 +1,20 @@
 {
-  "erzeugt": "2026-12-15T01:31:58Z",
+  "erzeugt": "2026-12-15T16:09:20Z",
   "stichtag": "2026-12-15",
-  "offen": 356,
+  "offen": 361,
   "seiten": 96,
-  "live_seiten": 42,
-  "live_befunde": 132,
-  "ueberholt": 218,
-  "ohne_fassung": 5,
+  "live_seiten": 39,
+  "live_befunde": 98,
+  "ueberholt": 219,
+  "ohne_fassung": 10,
   "seite_fehlt": 0,
   "entfallen": 3,
   "nicht_entscheidbar": 0,
   "aeltester_tage": 46,
   "frist_tage": 14,
   "eskalation_tage": 21,
-  "ueber_frist": 187,
-  "in_eskalation": 137,
+  "ueber_frist": 192,
+  "in_eskalation": 142,
   "je_seite": {
     "2026-08-10-dsl-wechselbonus-sichern": 1,
     "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": 18,
@@ -111,7 +111,7 @@
     "internet-dsl": 2,
     "konto-karten": 2,
     "strom-sparen": 11,
-    "versicherungen": 1
+    "versicherungen": 6
   },
   "befunde": [
     {
@@ -1827,6 +1827,17 @@
       "nicht_entscheidbar_grund": ""
     },
     {
+      "slug": "versicherungen",
+      "id": "30d1471b67c834cdaf78",
+      "typ": "luecke",
+      "text": "Angabe einer dreimonatigen Kündigungsfrist für die meisten Sachversicherungen (Haftpflicht, Hausrat) fehlt eine belegbare Quelle.",
+      "beleg": "",
+      "alter_tage": 16,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
       "slug": "2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl",
       "id": "0e80dfd1e45d7824d219",
       "typ": "luecke",
@@ -2575,6 +2586,61 @@
       "nicht_entscheidbar_grund": ""
     },
     {
+      "slug": "versicherungen",
+      "id": "360dbd44c71db04f43e0",
+      "typ": "luecke",
+      "text": "Preisangaben für die Privathaftpflicht (35 – 65 € jährlich) werden ohne Quellenangabe genannt.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "alter_tage": 46,
+      "fassung_status": "ohne-fassung",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "versicherungen",
+      "id": "a4f736ca6f8f1a70fe60",
+      "typ": "praezision",
+      "text": "Der Hinweis, dass ein jährlicher Kfz‑Wechsel‑Check zum Stichtag 30. November „fast immer“ zu Einsparungen führt, ist pauschal und nicht durch konkrete Daten gestützt.",
+      "beleg": "",
+      "alter_tage": 46,
+      "fassung_status": "ohne-fassung",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "versicherungen",
+      "id": "c2de49121dea2b8b7cc6",
+      "typ": "luecke",
+      "text": "Die Empfehlung einer Mindestdeckungssumme von 50 Millionen Euro für Personen‑, Sach‑ und Vermögensschäden in der Privathaftpflicht wird nicht durch eine Quelle belegt.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "alter_tage": 46,
+      "fassung_status": "ohne-fassung",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "versicherungen",
+      "id": "de9bc512fad04e99c1da",
+      "typ": "praezision",
+      "text": "Die Aussage, dass Elementarschäden bei Wohn‑ und Hausratversicherung „unverzichtbar“ seien, ist ein unqualifiziertes Superlativ ohne messbare Grundlage.",
+      "beleg": "",
+      "alter_tage": 46,
+      "fassung_status": "ohne-fassung",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "versicherungen",
+      "id": "e7ab68c9e3b2f443c904",
+      "typ": "luecke",
+      "text": "Die Behauptung, dass ein Kfz‑Wechsel zum 30. November jährlich 100 – 300 € spart, fehlt jede belegbare Marktinformation.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "alter_tage": 46,
+      "fassung_status": "ohne-fassung",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
       "slug": "2026-08-10-dsl-wechselbonus-sichern",
       "id": "1b7c9b9cac0290f71242",
       "typ": "luecke",
@@ -2756,17 +2822,6 @@
       "typ": "luecke",
       "text": "Schaumstoffstreifen halten nur 1‑2 Jahre",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 16,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "versicherungen",
-      "id": "30d1471b67c834cdaf78",
-      "typ": "luecke",
-      "text": "Angabe einer dreimonatigen Kündigungsfrist für die meisten Sachversicherungen (Haftpflicht, Hausrat) fehlt eine belegbare Quelle.",
-      "beleg": "",
       "alter_tage": 16,
       "fassung_status": "aktuell",
       "entscheidbar": true,

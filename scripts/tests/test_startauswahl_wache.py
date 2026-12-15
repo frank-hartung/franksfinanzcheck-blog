@@ -178,11 +178,19 @@ class BestandTest(unittest.TestCase):
         self.assertEqual(sw.selftest(), 0)
 
     def test_template_uenbergt_fehlende_karte_ohne_errorf(self):
-        """Der Build darf nie wegen einer Startauswahl-Referenz abbrechen."""
+        """Der Build darf nie wegen einer Startauswahl-Referenz abbrechen.
+
+        Nach dem Merge mit `main` (PR #1581) ersetzt das Template eine fehlende
+        Karte aus dem Live-Bestand (`$karten`) statt sie entfallen zu lassen.
+        Der alte harte `errorf` (Bau-Bruch #1573) darf nicht zurückkommen; der
+        Notnagel „Live-Bestand kann die Karten nicht füllen“ bleibt – er ist
+        die eine echte Fehlerausgabe, die alle Workflows lesen.
+        """
         vorlage = (ROOT / "layouts" / "_partials" / "home_info.html").read_text(
             encoding="utf-8")
         self.assertIn("warnf", vorlage)
-        self.assertNotIn('errorf "Startauswahl', vorlage)
+        self.assertNotIn('errorf "Startauswahl: Ratgeber %s fehlt"', vorlage)
+        self.assertIn('errorf "Startauswahl: nur %d von %d Karten', vorlage)
 
     def test_rueckhalt_repariert_startauswahl(self):
         from scripts import hochrisiko_rueckhalt as hr

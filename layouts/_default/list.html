@@ -22,6 +22,15 @@
   <h1>{{ if eq $paginator.PageNumber 1 }}{{ .Params.heading | default .Title }}{{ else }}Weitere Ratgeber{{ end }}</h1>
   {{- if eq $paginator.PageNumber 1 }}
   <p class="ff-posts-intro">{{ .Params.intro | default .Description }}</p>
+  {{- /* EINSTEIGER-BLOG-EINSTIEG (15.12.2026): Wer neu im
+         Blog landet, braucht VOR der Beitragsflut einen Anfang ohne
+         Vorwissen. Die Leiste verweist auf /start/ (Schritt-für-Schritt-
+         Anleitung) und hält das Versprechen der Startseite sichtbar: keine
+         Anmeldung, kein Wechselzwang. Kompakt, damit die erste Karte
+         sichtbar bleibt. Regression: e2e/navigation.spec.mjs („Blog
+         verlinkt den einfachen Einstieg“) und
+         scripts/tests/test_startauswahl.py. */ -}}
+  <p class="ff-einstieg-hinweis"><strong>Neu hier?</strong> Der <a href="{{ "start/" | relURL }}">einfache Einstieg</a> führt dich ohne Vorwissen in drei Schritten durch deine erste Rechnung – ohne Anmeldung und ohne Wechselzwang.</p>
   <a class="ff-posts-jump" href="#neueste-artikel">Direkt zu den neuesten Artikeln <span aria-hidden="true">↓</span></a>
   {{- else }}
   <p class="ff-posts-intro">Seite {{ $paginator.PageNumber }} von {{ $paginator.TotalPages }} · Alle Beiträge, neueste zuerst.</p>

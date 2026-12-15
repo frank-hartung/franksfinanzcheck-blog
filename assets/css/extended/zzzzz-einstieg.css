@@ -1,20 +1,48 @@
-/* Ein klarer, ruhiger Einstieg für Leser ohne Vorwissen. */
+/* ============================================================
+   EINSTEIGER-EINSTIEG (Startseite + Blog-Übersicht)
+   ------------------------------------------------------------
+   Zwei Bausteine für Leser ohne Vorwissen:
+   1. `.ff-einstieg`      – Startseiten-Karte mit den drei ersten
+                            Schritten (Partial home_einstieg.html)
+   2. `.ff-einstieg-hinweis` – kompakte Leiste am Kopf von /posts/
+                            (list.html, nur Seite 1)
+
+   Highend-Überarbeitung 15.12.2026 (Vorgang EINSTIEG-DAUERHEILUNG):
+   die erste Fassung arbeitete mit harten Hex-Werten, Radien außerhalb
+   der Skala (20/14 px) und eigenen Fokusringen. Jetzt gilt hier, was
+   für das ganze Haus gilt (PRODUCT.md/DESIGN.md):
+   - Radius-Skala: --ff-radius-lg (16px Boxen) / --ff-radius-md
+     (12px Karten) / --ff-radius-pill (CTA) – DESIGN.md §4
+   - Fokus erbt den Haus-Ring (3px Signalgelb, zz-agency-polish §9) –
+     lokale outline-Regeln würden ihn nur überschreiben
+   - Textfarben messen, nicht raten: jede Stufe trägt ihren
+     Kontrast-Kommentar (Soll ≥ 4.5:1, DESIGN.md §1)
+   - CTA-Hover folgt der Bewegungs-Skala (0.18 s = „Takt",
+     DESIGN.md §6.1) inkl. Druck-Feedback (B5 der Bewegungs-Wache)
+   - Farblogik: Gelb bleibt die Farbe der Handlungsaufforderung des
+     Produkts (Hero „Fixkosten-Check starten"). Die Orientierungs-CTA
+     dieses Kastens bleibt smaragd, damit die Startseite GENAU EINE
+     gelbe Aktionszone hat – Hierarchie statt Farbrausch.
+   ============================================================ */
+
 .ff-einstieg {
-  --ff-einstieg-ink: #26352f;
-  --ff-einstieg-muted: #52625b;
+  /* Komponenten-Tokens: von der Fläche abgetönte Töne (DESIGN.md §1,
+     „Sekundärtext nie neutral-grau auf farbigen Flächen"). */
+  --ff-einstieg-ink: #26352f;        /* 11.4:1 auf #EAF4EF (schlechtester Punkt) */
+  --ff-einstieg-muted: #52625b;      /* 5.7:1 auf #EAF4EF (schlechtester Punkt) */
   --ff-einstieg-line: rgba(14, 90, 67, .18);
   margin: clamp(20px, 4vw, 42px) 0 clamp(28px, 5vw, 56px);
   padding: clamp(20px, 4vw, 34px);
   color: var(--ff-einstieg-ink);
-  background: linear-gradient(135deg, #f0f7f3 0%, #fff 78%);
+  background: linear-gradient(135deg, var(--ff-emerald-soft) 0%, var(--entry) 78%);
   border: 1px solid var(--ff-einstieg-line);
-  border-radius: 20px;
+  border-radius: var(--ff-radius-lg);
 }
 
 .ff-einstieg__header { max-width: 720px; }
 .ff-einstieg__eyebrow {
   margin: 0 0 8px;
-  color: #0e5a43;
+  color: var(--ff-emerald);          /* 7.3:1 auf #EAF4EF */
   font-size: .78rem;
   font-weight: 800;
   letter-spacing: .09em;
@@ -25,6 +53,7 @@
   font-size: clamp(1.45rem, 3vw, 2.1rem);
   line-height: 1.18;
   letter-spacing: -.025em;
+  text-wrap: balance;                /* Haus-Stufe für Überschriften */
 }
 .ff-einstieg__header > p:last-child {
   margin: 0;
@@ -32,6 +61,7 @@
   font-size: 1.02rem;
   line-height: 1.65;
 }
+
 .ff-einstieg__steps {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -45,9 +75,9 @@
   position: relative;
   min-height: 112px;
   padding: 18px 16px 16px 52px;
-  background: rgba(255, 255, 255, .82);
+  background: color-mix(in srgb, var(--entry) 82%, transparent);
   border: 1px solid var(--ff-einstieg-line);
-  border-radius: 14px;
+  border-radius: var(--ff-radius-md);
   counter-increment: ff-einstieg;
 }
 .ff-einstieg__steps li::before {
@@ -59,8 +89,8 @@
   width: 25px;
   height: 25px;
   place-items: center;
-  color: #fff;
-  background: #0e5a43;
+  color: #fff;                       /* 8.2:1 auf Smaragd */
+  background: var(--ff-emerald);
   border-radius: 50%;
   font-size: .82rem;
   font-weight: 800;
@@ -69,7 +99,12 @@
 .ff-einstieg__steps span { display: block; }
 .ff-einstieg__steps strong { margin-bottom: 5px; line-height: 1.35; }
 .ff-einstieg__steps span { color: var(--ff-einstieg-muted); font-size: .93rem; line-height: 1.5; }
+
 .ff-einstieg__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+
+/* Orientierungs-CTA: smaragd (siehe Kopf-Kommentar „Farblogik").
+   `!important` schlägt die globale `a`-Farbe – dasselbe Muster wie
+   `.ff-btn-primary` in zzz-agency-polish.css. */
 .ff-einstieg__primary {
   display: inline-flex;
   min-height: 48px;
@@ -77,30 +112,96 @@
   justify-content: center;
   gap: 8px;
   padding: 11px 18px;
-  color: #fff !important;
-  background: #0e5a43;
-  border: 2px solid #0e5a43;
-  border-radius: 999px;
+  color: #fff !important;            /* 8.2:1 auf Smaragd */
+  background: var(--ff-emerald);
+  border: 2px solid var(--ff-emerald);
+  border-radius: var(--ff-radius-pill);
   font-weight: 750;
   line-height: 1.35;
   text-decoration: none;
+  transition: transform .18s cubic-bezier(0.2, 0.7, 0.2, 1),
+              box-shadow .18s ease,
+              background-color .18s ease,
+              border-color .18s ease;
 }
-.ff-einstieg__primary:hover { background: #084632; border-color: #084632; }
-.ff-einstieg__primary:focus-visible,
-.ff-einstieg__secondary:focus-visible { outline: 3px solid #d28a00; outline-offset: 3px; }
+.ff-einstieg__primary:hover {
+  background: var(--ff-emerald-dark);
+  border-color: var(--ff-emerald-dark);
+  transform: translateY(-2px);       /* „Takt"-Lift wie .ff-btn */
+  box-shadow: 0 6px 20px rgba(14, 90, 67, .14);
+}
+/* Druck-Feedback (Bewegungs-Wache B5): Lift ohne :active ist eine
+   halbe Rückmeldung – hier gehört der Klick, wie beim Hero-CTA. */
+.ff-einstieg__primary:active {
+  transform: translateY(0) scale(.97);
+  box-shadow: 0 2px 8px rgba(14, 90, 67, .18);
+}
 .ff-einstieg__secondary { font-weight: 700; text-underline-offset: 3px; }
 .ff-einstieg__privacy { margin: 16px 0 0; color: var(--ff-einstieg-muted); font-size: .88rem; line-height: 1.55; }
 
-:root[data-theme="dark"] .ff-einstieg {
-  --ff-einstieg-ink: #f1f5f2;
-  --ff-einstieg-muted: #c3d0c9;
-  --ff-einstieg-line: rgba(171, 221, 196, .24);
-  background: linear-gradient(135deg, #1a3028 0%, #202522 82%);
+/* Reduzierte Bewegung: kein Lift, kein Druck-Zoom (DESIGN.md §6.3). */
+@media (prefers-reduced-motion: reduce) {
+  .ff-einstieg__primary { transition: none; }
+  .ff-einstieg__primary:hover,
+  .ff-einstieg__primary:active { transform: none; }
 }
-:root[data-theme="dark"] .ff-einstieg__eyebrow { color: #a9e0c5; }
-:root[data-theme="dark"] .ff-einstieg__steps li { background: rgba(255, 255, 255, .035); }
-:root[data-theme="dark"] .ff-einstieg__primary { color: #10251c !important; background: #a9e0c5; border-color: #a9e0c5; }
-:root[data-theme="dark"] .ff-einstieg__primary:hover { background: #c1efd7; border-color: #c1efd7; }
+
+/* ---- Dark Mode (defaultTheme: auto → jede Fläche braucht ihre
+        Dunkel-Variante, Kontrast gemessen, nicht geraten) ---- */
+:root[data-theme="dark"] .ff-einstieg {
+  --ff-einstieg-ink: #f1f5f2;        /* 12.6:1 auf dunklem Verlauf */
+  --ff-einstieg-muted: #c3d0c9;      /* 8.7:1 auf dunklem Verlauf */
+  --ff-einstieg-line: rgba(171, 221, 196, .24);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--ff-emerald) 32%, var(--theme)) 0%, var(--theme) 82%);
+}
+:root[data-theme="dark"] .ff-einstieg__eyebrow { color: var(--ff-emerald-bright); }
+:root[data-theme="dark"] .ff-einstieg__steps li { background: color-mix(in srgb, var(--entry) 6%, transparent); }
+:root[data-theme="dark"] .ff-einstieg__primary {
+  color: #10251c !important;         /* 9.0:1 auf Smaragd-Bright */
+  background: var(--ff-emerald-bright);
+  border-color: var(--ff-emerald-bright);
+}
+:root[data-theme="dark"] .ff-einstieg__primary:hover {
+  background: #c1efd7;
+  border-color: #c1efd7;
+  box-shadow: 0 6px 20px rgba(127, 209, 180, .16);
+}
+
+/* ============================================================
+   BLOG-EINSTIEG-LEISTE (/posts/, Seite 1 – list.html)
+   Kompakte Verweisfläche auf /start/: ein Satz, ein Link, keine
+   zweite H2. Die erste Karte der Beitragsliste bleibt sichtbar.
+   ============================================================ */
+.ff-einstieg-hinweis {
+  margin: 14px 0 6px;
+  padding: 12px 16px;
+  color: var(--ff-einstieg-ink);
+  background: var(--ff-emerald-soft);
+  border: 1px solid rgba(14, 90, 67, .18);
+  border-radius: var(--ff-radius-md);
+  font-size: .95rem;
+  line-height: 1.55;
+}
+.ff-einstieg-hinweis strong { font-weight: 800; }
+/* Textlink in der Leiste: IMMER unterstrichen (nicht nur Farbe, WCAG
+   1.4.1) + Farbe mit Flächen-Kontrast. Dark überschreibt PaperMods
+   unterstrichlosen Grau-Link (Axe `link-in-text-block` am 15.12.2026:
+   1.26:1 zum Umgebungstext – der einzige Rote der E2E-Suite). */
+.ff-einstieg-hinweis a {
+  color: var(--ff-emerald-dark);     /* 9.6:1 auf #EAF4EF */
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+:root[data-theme="dark"] .ff-einstieg-hinweis {
+  color: #f1f5f2;
+  background: color-mix(in srgb, var(--ff-emerald) 16%, var(--theme));
+  border-color: rgba(171, 221, 196, .24);
+}
+:root[data-theme="dark"] .ff-einstieg-hinweis a {
+  color: var(--ff-emerald-bright);   /* 8.5:1 auf der dunklen Leisten-Fläche */
+}
 
 @media (max-width: 720px) {
   .ff-einstieg__steps { grid-template-columns: 1fr; gap: 9px; margin: 20px 0; }
