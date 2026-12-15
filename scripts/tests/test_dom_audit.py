@@ -351,6 +351,38 @@ class LayoutAuditIntegrationTests(unittest.TestCase):
         layout_audit.check_alts()
         self.assertFalse(layout_audit.WARN)
 
+    def test_cover_frontmatter_akzeptiert_quoted_und_unquoted_scalars(self):
+        posts = self.tmp / "content" / "posts"
+        fixtures = {
+            "quoted": ('image: "images/covers/quoted.jpg"',
+                       'alt: "Titelbild mit Sparschwein"'),
+            "unquoted": ("image: images/covers/unquoted.jpg",
+                         "alt: Titelbild mit Sparschwein"),
+        }
+        for slug, (image, alt) in fixtures.items():
+            folder = posts / slug
+            folder.mkdir(parents=True)
+            (folder / "index.md").write_text(
+                f"---\ntitle: Test\ncover:\n  {image}\n  {alt}\n---\n",
+                encoding="utf-8")
+        layout_audit.check_alts()
+        self.assertFalse(
+            layout_audit.WARN,
+            "Frontmatter-Quoting darf den Cover-Nachweis nicht verändern: "
+            + repr(layout_audit.WARN))
+
+    def test_cover_nachweis_muss_im_cover_mapping_stehen(self):
+        folder = self.tmp / "content" / "posts" / "wrong-scope"
+        folder.mkdir(parents=True)
+        (folder / "index.md").write_text(
+            '---\nimage: "images/covers/not-the-cover.jpg"\n'
+            'alt: "Kein Cover-Alt"\ncover:\n  caption: "Nur Bildtext"\n---\n',
+            encoding="utf-8")
+        layout_audit.check_alts()
+        self.assertTrue(
+            any("wrong-scope: kein Cover" in line for line in layout_audit.WARN),
+            "Top-Level image/alt dürfen ein fehlendes cover.image nicht kaschieren")
+
     # ---------- hreflang-Hygiene (Issue #338) ----------
 
     def _page_mit_links(self, rel, links):
