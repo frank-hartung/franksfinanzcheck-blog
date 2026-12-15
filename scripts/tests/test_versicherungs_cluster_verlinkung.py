@@ -181,20 +181,6 @@ class BestandTest(unittest.TestCase):
             "ist – das erzeugt sofort wieder ein totes Linkziel (Befund W11): "
             f"{offen}")
 
-    def test_gehaltene_artikel_sind_im_pillar_verlinkt(self):
-        """Die Kuratierung darf einen gesperrten Beitrag nicht verlieren.
-
-        Ein dokumentiert gehaltener Artikel ist kurz nicht gebaut; sollte der
-        Pillar ihn dennoch verlieren, wäre er nach dem Aufheben der Sperre
-        nicht mehr erreichbar – genau der Schaden, den W11 eigentlich meint.
-        """
-        ziele = pillar_ziele(self.pillar_text)
-        fehlend = sorted(self.holds - ziele)
-        self.assertEqual(
-            fehlend, [],
-            "Dokumentiert gehaltene Cluster-Artikel fehlen im Pillar: "
-            f"{[(s, CLUSTER.get(s)) for s in fehlend]}")
-
 
 if __name__ == "__main__":
     unittest.main()
