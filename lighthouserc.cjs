@@ -70,7 +70,15 @@ module.exports = {
         // Zahl, die ohnehin grün ist. Der Lighthouse-Standard IST mobil –
         // deshalb steht hier bewusst nichts. e2e/variant-metrics.mjs misst
         // dasselbe Profil als maßgeblich und zusätzlich desktop zum Vergleich.
-        skipAudits: ['uses-http2', 'canonical'],
+        // `canonical` bleibt unverändert in der Liste.
+        // `uses-http2` war bis Lighthouse 13.0 ein eigenes Audit und stand
+        // hier nur als Ballast: Seit 13.0 filtert Lighthouse unbekannte IDs
+        // in `skipAudits` still heraus (core/config/filters.js), die Zeile
+        // tat also nichts. Ihr Ersatz ist das Insight `modern-http-insight` –
+        // ein Insight ist kein Audit und lässt sich in `skipAudits` nicht
+        // adressieren. Der Guard in scripts/tests/lighthouse_audit_ids.test.mjs
+        // hält künftige Versionen davon ab, tote IDs zurückzuholen.
+        skipAudits: ['canonical'],
       },
     },
     assert: { assertions },

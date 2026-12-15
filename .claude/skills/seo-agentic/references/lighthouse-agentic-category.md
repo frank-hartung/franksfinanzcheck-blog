@@ -1,4 +1,4 @@
-# Lighthouse Agentic Browsing category (source-verified, Lighthouse 13.5.0)
+# Lighthouse Agentic Browsing category (source-verified, Lighthouse 13.7.0)
 
 Verified 2026-09-23 against the Lighthouse 13.5.0 npm package
 (`core/config/default-config.js`, `core/audits/agentic/*`,
@@ -6,6 +6,11 @@ Verified 2026-09-23 against the Lighthouse 13.5.0 npm package
 `report/renderer/report-utils.js`) and live PSI v5 runs. The category is
 labelled "still under development and subject to change", so re-read the
 source when the Lighthouse version moves.
+
+Re-verified 2026-12-15 against the 13.7.0 package: the category keeps the same
+seven audit refs and the same fraction rule; what changed is the HTTP
+treatment of ``llms-txt`` (429 is now a failure) and the ARD manifest names
+(see the rows below).
 
 ## Where it runs
 
@@ -29,8 +34,8 @@ supported modes navigation and snapshot. Seven audit refs, all weight 1:
 | `webmcp-registered-tools` | webmcp | Always informative; N/A without WebMCP support. Lists imperative and declarative tools. |
 | `webmcp-schema-validity` | webmcp | 0 on errors, 0.5 on warnings (both count as failures), 1 when clean; N/A without WebMCP or when there are no tools and no issues. |
 | `cumulative-layout-shift` | (none, CLS) | Numeric lab CLS; passes at score 0.9 or higher. |
-| `llms-txt` | agent-discoverability | Fetches `/llms.txt`. 4xx: N/A. 5xx or fetch error: 0. Otherwise needs an H1 (`^\s*#\s+.+`), one Markdown link (`[..](..)`) and 50+ characters. |
-| `ard-schema` | agent-discoverability | Validates `ai-catalog.json`. N/A unless a catalog is signalled or `/.well-known/ai-catalog.json` returns 200. Errors: 0; warnings only: 0.9 (still passes). |
+| `llms-txt` | agent-discoverability | Fetches `/llms.txt`. 4xx: N/A **except 429**, which is scored 0 (rate limit, not absence). 5xx or fetch error: 0. Otherwise needs an H1 (`[^\S\r\n]*#[^\S\r\n]+.+`), one Markdown link (`[..](..)`) and 50+ characters, counted in UTF-16 code units. |
+| `ard-schema` | agent-discoverability | Validates the ARD manifest. N/A unless a manifest is signalled (`Agentmap:`, `rel="ard"`, HTTP `Link`) or `/.well-known/ard.json` returns 200. A manifest found only through a legacy `ai-catalog` location is still audited, but reported as a legacy location (warning, score 0.9). Errors: 0; warnings only: 0.9 (still passes). |
 
 `webmcp-schema-validity` errors: missing tool name, missing tool
 description, a required parameter without a name. Warnings: a parameter with
@@ -56,9 +61,15 @@ can fail the Accessibility category and still pass this audit.
 ### ARD catalog discovery order (gatherer `agentic/ard.js`)
 
 1. robots.txt `Agentmap: <url>` (first match, case-insensitive)
-2. `<link rel="ai-catalog" href="...">` in the DOM
-3. HTTP `Link: <...>; rel="ai-catalog"` on the main document
-4. `/.well-known/ai-catalog.json`
+2. `<link rel="ard" href="...">` in the DOM (legacy fallback: `rel="ai-catalog"`)
+3. HTTP `Link: <...>; rel="ard"` on the main document (legacy fallback: `rel="ai-catalog"`)
+4. `/.well-known/ard.json` (legacy fallback: `/.well-known/ai-catalog.json`)
+
+The legacy `ai-catalog` names are still read, so a site that has not migrated
+yet is audited rather than ignored; the audit then adds a "legacy location"
+warning instead of failing. `agentic_check.py` mirrors the legacy paths only
+and does not probe `/.well-known/ard.json` separately – a known, documented
+deviation (Dokumentation: `docs/archiv/WARTUNG-LIGHTHOUSE-13-7-0-HIGHEND-2026-12-15.md`).
 
 The ARD checks (specVersion `1.0`, `entries` array, `urn:air:` identifiers,
 `displayName`, `type`, exactly one of `url`/`data`, 2 to 5

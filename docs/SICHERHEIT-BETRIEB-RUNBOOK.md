@@ -1137,6 +1137,38 @@ Reihenfolge, die eine Behauptung von einem Nachweis trennt:
 - Sie prüft **keine** Container-Inhalte (nur bewegliche Tags).
 - Sie prüft nur, was im Repo liegt — nicht, was ein Dienst zur Laufzeit lädt.
 
+### E6 · Der 14.12.2026-Fall: ein Merge, der JSON korrumpiert
+
+Am 14.12.2026 kollidierten zwei Dependabot-Bumps: `lighthouse 13.6.0 → 13.7.0`
+(PR `#1545`, gemergt 16:11:15 UTC) und `jsdom 31.0.0 → 31.0.1` (PR `#1546`,
+gemergt 16:09:52 UTC). Der Squash-Merge von `#1545` traf auf `#1546` und
+hinterließ in `package.json` **und** `package-lock.json` doppelte Schlüssel
+(`jsdom`, `lighthouse`) und eine Zeile ohne Komma. Beide Dateien waren damit
+kein gültiges JSON: `deps:check` brach mit Traceback ab, die
+Sicherheits-Wache und alle npm-Gates liefen rot. Repariert wurde das in PR
+`#1567` (Commit `20ea9184`, gemergt 17:33:23 UTC); der heutige Stand ist
+dieser Reparaturzustand, nicht der Dependabot-Commit.
+
+Die Lehre ist keine zusätzliche Merge-Disziplin, sondern eine zweite
+Prüfungsebene:
+
+- `json_strict()` in `scripts/abhaengigkeits_wache.py` wirft bei doppelten
+  Schlüsseln eine `Stoerung` und nennt den Schlüssel. `json.loads` hätte
+  still den **letzten** Wert genommen – die ältere Version wäre weiter
+  ausgeliefert worden, ohne dass ein Leser es bemerkt.
+- Ein kaputtes Lockfile wird als `REGEL_LOCK`-Befund gemeldet, nicht als
+  Absturz; der Lauf bleibt für die übrigen Regeln prüfbar.
+- Regressionssperre: `JsonVerfassungTest` (6 Tests) plus ein Vertragstest
+  über die echten Manifeste.
+
+Dieselbe Klasse „still wirkungslos“ betrifft Lighthouse-IDs: Unbekannte
+Einträge in `skipAudits` filtert Lighthouse ohne Fehlermeldung – ein Lauf
+bleibt grün, die Absicht verpufft. Gegenmaßnahme:
+`scripts/tests/lighthouse_audit_ids.test.mjs` (7 Tests) prüft die
+Konfigurationsstellen gegen die installierte Version; verdrahtet läuft er
+nach `npm ci` im Wochenlauf „Web-Vitals-Feldmessung“. Vollständige
+Dokumentation: `docs/archiv/WARTUNG-LIGHTHOUSE-13-7-0-HIGHEND-2026-12-15.md`.
+
 ---
 
 ## F. Signale, die nicht lügen (WF-E813/#815, 27.10.2026)
