@@ -2,12 +2,12 @@
 
 _Stand 2026-12-16 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**386 offene Befunde auf 97 Seiten · davon 39 Live-Seiten mit 100 Befunden · ältester 47 Tage · Frist 14 Tage.**
+**377 offene Befunde auf 94 Seiten · davon 39 Live-Seiten mit 100 Befunden · ältester 47 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 386 |
-| Seiten betroffen | 97 (davon live: 39) |
+| Offene Befunde | 377 |
+| Seiten betroffen | 94 (davon live: 39) |
 | Text seit dem Befund geändert | 203 |
 | Altbestand ohne Fassungs-Hash | 10 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
@@ -35,7 +35,7 @@ _Stand 2026-12-16 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 213 von 386 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 213 von 377 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -1735,54 +1735,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 015bbe85d8a4508d5d2
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0f258d184f1dff2ec4ce --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0f988c89a2a439938f25 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4607f37f73e04589a5da --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-16-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich` · nicht im Live-Bestand · 3 Befund(e)
-
-Seite: `2026-12-16-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `0ce60e522e746992466f` | luecke | 0 T | Text unverändert seit dem Befund | In Deutschland stehen Autos im Schnitt über 23 Stunden am Tag nur herum; das ist ein Modellwert. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `2978a784e2d93e752cdb` | luecke | 0 T | Text unverändert seit dem Befund | Die Angst, "gestrandet" zu sein, ist in Deutschland fast immer unbegründet. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `fb88ccafbd983b19069b` | praezision | 0 T | Text unverändert seit dem Befund | Carsharing ist für lange Strecken oft zu teuer. Die Zeittarife fressen die Ersparnis auf. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0ce60e522e746992466f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2978a784e2d93e752cdb --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden fb88ccafbd983b19069b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-16-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich` · nicht im Live-Bestand · 1 Befund(e)
-
-Seite: `2026-12-16-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `eea3796adf4dba4250ce` | luecke | 0 T | Text unverändert seit dem Befund | Portale zeigen meist den günstigsten Nachtpreis an. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden eea3796adf4dba4250ce --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-16-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen` · nicht im Live-Bestand · 5 Befund(e)
-
-Seite: `2026-12-16-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `52de5db4d52ecf0d1961` | luecke | 0 T | Text unverändert seit dem Befund | Tarife ohne 5G sind oft deutlich preiswerter. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `7eac9f509b510a5bfe8b` | praezision | 0 T | Text unverändert seit dem Befund | Ein Wechsel zu einem monatlich kündbaren Anbieter erhöht deine Flexibilität und senkt oft die Grundgebühr. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `bb4a2d44fc1a261b69e9` | luecke | 0 T | Text unverändert seit dem Befund | Seit der letzten Gesetzesänderung in Deutschland kannst du Verträge nach der Mindestlaufzeit monatlich kündigen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `c6d0329cb5e41371cb4c` | luecke | 0 T | Text unverändert seit dem Befund | In der Mobilfunkbranche sinken die Preise pro Gigabyte tendenziell über die Zeit. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `c98f725ef9a566972a52` | praezision | 0 T | Text unverändert seit dem Befund | Du nimmst sie meist kostenlos oder sehr günstig zum neuen Anbieter mit. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 52de5db4d52ecf0d1961 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7eac9f509b510a5bfe8b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden bb4a2d44fc1a261b69e9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden c6d0329cb5e41371cb4c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden c98f725ef9a566972a52 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-09-wlan-verbessern-mesh-system-oder-repeater-im-check` · nicht im Live-Bestand · 3 Befund(e)
