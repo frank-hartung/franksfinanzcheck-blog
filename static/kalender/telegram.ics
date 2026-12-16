@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-19@fra
  nksfinanzcheck.de
-DTSTAMP:20261216T012137Z
+DTSTAMP:20261216T012329Z
 DTSTART:20261219T060000Z
 DTEND:20261219T061500Z
 SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
  tie-gas:nutzen:2026-12-20@franksfinanzcheck.de
-DTSTAMP:20261216T012137Z
+DTSTAMP:20261216T012329Z
 DTSTART:20261220T060000Z
 DTEND:20261220T061500Z
 SUMMARY:Telegram (Kanal): Sicher heizen: Welche Kosten sind geschützt 
@@ -38,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
  tzen:2026-12-26@franksfinanzcheck.de
-DTSTAMP:20261216T012137Z
+DTSTAMP:20261216T012329Z
 DTSTART:20261226T060000Z
 DTEND:20261226T061500Z
 SUMMARY:Telegram (Kanal): Geld abheben im Ausland: Wo die Gebühren wir
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige
  -tarife-fuer-2026:nutzen:2026-12-27@franksfinanzcheck.de
-DTSTAMP:20261216T012137Z
+DTSTAMP:20261216T012329Z
 DTSTART:20261227T060000Z
 DTEND:20261227T061500Z
 SUMMARY:Telegram (Kanal): Preisgarantie Gas: So sicherst du günstige T
