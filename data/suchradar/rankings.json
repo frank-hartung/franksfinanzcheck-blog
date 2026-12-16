@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T03:44:14.482662+02:00",
+ "stand": "2026-12-16T18:28:59.275299+02:00",
  "rankings": [
   {
    "anfrage": "DSL Anbieter Vergleich",
@@ -158,7 +158,7 @@
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "searxng",
+   "quelle": "wikipedia",
    "sichtbar": false
   },
   {
@@ -168,7 +168,7 @@
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "searxng",
+   "quelle": "wikipedia",
    "sichtbar": false
   },
   {
