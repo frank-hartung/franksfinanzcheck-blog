@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T01:04:27Z",
+  "generated_at": "2026-12-16T15:56:51Z",
   "modus": "apply",
   "status": "zurueckgerollt",
-  "basis_commit": "b4cf3b45fb9344bf4e9c2fda8f61f729852deae4",
+  "basis_commit": "c560681ab286abb1bdafeb81fabba20477414e36",
   "baseline_blocker": [
     [
       "2026-08-10-dsl-wechselbonus-sichern",
