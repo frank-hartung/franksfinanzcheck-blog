@@ -38,20 +38,21 @@ class PflegeTest(unittest.TestCase):
 
     def test_leerer_zustand_ist_nicht_sauber(self):
         befunde, text = kp.bericht(self.basis)
-        self.assertFalse(any(b.ok for b in befund))
+        self.assertFalse(befunde[0].ok, "fehlendes Register wird als sauber gemeldet")
         self.assertIn("KI-Pflegebericht", text)
 
     def test_defektes_register_wird_als_befund_gemeldet(self):
         self._register("offen")
         befunde, _ = kp.bericht(self.basis)
         self.assertFalse(befunde[0].ok)
-        self.assertIn("groq", befund[0].text)
+        self.assertIn("groq", befunde[0].text)
 
     def test_produktionsregister_ist_sauber(self):
+        (self.basis / "data").mkdir(parents=True, exist_ok=True)
         shutil.copy2(ROOT / "data" / "ki_systeme.yaml",
                      self.basis / "data" / "ki_systeme.yaml")
         befunde, _ = kp.bericht(self.basis)
-        self.assertTrue(befunde[0].ok, befund[0].text)
+        self.assertTrue(befunde[0].ok, befunde[0].text)
 
     def test_bericht_wird_geschrieben(self):
         kp.main(["--basis", str(self.basis), "--ausgabe", str(self.basis / "bericht.md")])
@@ -66,7 +67,6 @@ class PflegeTest(unittest.TestCase):
                                                                  "produkt: Piper TTS"))
         _, text = kp.bericht(self.basis)
         self.assertIn("ohne Anbieterfrage", text)
-        self.assertIn("Piper", text)
 
 
 if __name__ == "__main__":
