@@ -28,7 +28,7 @@
  },
  "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": {
   "title": "Preisgarantie Gas: So sicherst du günstige Tarife",
-  "ts": "2026-12-09T23:15:45+00:00",
+  "ts": "2026-12-16T18:46:50+00:00",
   "design": {
    "v": 3,
    "badge": "STROM & GAS SPAREN",
@@ -1729,7 +1729,7 @@
  },
  "2026-11-10-wlan-frust-loesen-so-findest-du-den-besten-router-standort": {
   "title": "Router-Standort: So findest du einen guten Platz",
-  "ts": "2026-12-09T23:16:51+00:00",
+  "ts": "2026-12-16T18:47:49+00:00",
   "design": {
    "v": 3,
    "badge": "INTERNET & DSL",
@@ -4970,6 +4970,15 @@
  "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich": {
   "title": "ETF-Sparplan für Einsteiger: So startest du monatlich",
   "ts": "2026-12-16T15:30:33+00:00",
+  "design": {
+   "v": 3,
+   "badge": "GELD SPAREN & FRUGALISMUS",
+   "savings": ""
+  }
+ },
+ "2026-12-16-bueroausstattung-diese-kosten-kannst-du-von-der-steuer-absetzen": {
+  "title": "Büroausstattung: Diese Kosten kannst du von der Steuer",
+  "ts": "2026-12-16T18:48:57+00:00",
   "design": {
    "v": 3,
    "badge": "GELD SPAREN & FRUGALISMUS",

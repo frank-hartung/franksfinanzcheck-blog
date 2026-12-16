@@ -6,7 +6,7 @@ draft: true
 tags: ["Geld sparen im Alltag", "Frugalismus", "Haushaltsbuch führen", "Budget planen"]
 categories: ["Ratgeber"]
 pillar: "frugalismus"
-keywords: ["Büroausstattung: Diese Kosten kannst du von der Steuer absetzen"]
+keywords: ["Büroausstattung: Diese Kosten kannst du von der Steuer absetzen", "Büroausstattung", "Geld sparen 3"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"
@@ -15,6 +15,19 @@ redaktionelle_pruefung:
   risikoklasse: "erhoeht"
   status: "ausstehend"
   aenderungsgrund: "Erstentwurf – Risikoklasse bei der Redaktion vorgemerkt"
+pin_title: "Büroausstattung: Diese Kosten kannst du von der Steuer"
+pin_description: "*Werbung | Büroausstattung: Diese Kosten kannst du von der Steuer absetzen – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit… Mehr Spartipps auf FranksFinanzcheck! #bueroausstattung #diese #kosten"
+cover:
+  image: "images/covers/2026-12-16-bueroausstattung-diese-kosten-kannst-du-von-der-steuer-absetzen.jpg"
+  alt: "Büroausstattung: Diese Kosten kannst du von der Steuer"
+  caption: "Tipp von FranksFinanzcheck"
+  ki_pruefung:
+    digital_source_type: algorithmicMedia
+    variante: renderer-v3
+    verfahren: "generate_covers.py (Pillow, deterministisch)"
+    sha256: bb0d6a24273a14006074435338c24441e1c79f5f2449dc95851881a52f3c51ee
+    geprueft_am: 2026-12-16
+
 ---
 
 Du hast dir ein Home-Office eingerichtet. Ein neuer Tisch steht im Raum. Du sitzt auf einem guten Stuhl. Dein Laptop arbeitet schnell. Doch welche Kosten mindern deine Steuer? Wo lauern teure Fallen beim Amt? Dieser Ratgeber führt dich sicher durch das Thema. Du erfährst, welche Käufe du absetzen kannst. Wir zeigen dir, wie du Fehler vermeidest. Am Ende hast du einen klaren Plan. Du kennst deine nächsten Schritte für die Steuer.
