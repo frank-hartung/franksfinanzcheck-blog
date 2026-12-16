@@ -1,5 +1,5 @@
-generated_at: '2026-12-15T23:48:24Z'
-day: '2026-12-15'
+generated_at: '2026-12-16T14:51:23Z'
+day: '2026-12-16'
 mode: deterministic
 teams:
   trending:
@@ -251,61 +251,61 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: Finanzielle Unabhängigkeit mit einfachen Schritten
-    pillar: frugalismus
-    signal: niche_hook
-    source: topics:Finanzielle Unabhängigkeit mit einfachen Schritten
-    score: 0.55
-    keywords:
-    - Finanzielle Unabhängigkeit
-    - Schritte
-    - Freiheit
-  - topic: Mietwagen-Verträge vor dem Urlaub checken
-    pillar: mietwagen
-    signal: niche_hook
-    source: topics:Mietwagen-Verträge vor dem Urlaub checken
-    score: 0.55
-    keywords:
-    - Mietwagen
-    - Verträge
-    - Urlaub
-  - topic: 'Schufa-Eintrag löschen lassen: So gehst du richtig vor'
-    pillar: konto-karten
-    signal: niche_hook
-    source: 'topics:Schufa-Eintrag löschen lassen: So gehst du richtig vor'
-    score: 0.55
-    keywords:
-    - Schufa Eintrag löschen
-    - Negativeintrag entfernen
-    - Bonität verbessern
-  - topic: 'Streaming-Qualität: Wie viel Bandbreite du wirklich brauchst'
+  - topic: 'DSL-Tarife im Vergleich: Welcher ist der beste?'
     pillar: internet-dsl
     signal: niche_hook
-    source: 'topics:Streaming-Qualität: Wie viel Bandbreite du wirklich brauchst'
+    source: 'topics:DSL-Tarife im Vergleich: Welcher ist der beste?'
     score: 0.55
     keywords:
-    - Streaming Bandbreite
-    - Internetgeschwindigkeit
-    - Streaming ruckelt
-  - topic: 'Strom-Nachzahlung vermeiden: So berechnest du die richtigen Abschläge'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Strom-Nachzahlung vermeiden: So berechnest du die richtigen Abschläge'
-    score: 0.55
-    keywords:
-    - Strom Nachzahlung vermeiden
-    - Stromabschlag berechnen
-    - Abschlag zu niedrig
-    - Nachzahlung Strom
-  - topic: 'Umzug: Diese Versicherungen und Verträge musst du ummelden'
+    - DSL-Tarife
+    - Internetvergleich
+    - DSL-Anbieter
+  - topic: Die Vorteile einer Kreditkarten-Versicherung
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Umzug: Diese Versicherungen und Verträge musst du ummelden'
+    source: topics:Die Vorteile einer Kreditkarten-Versicherung
     score: 0.55
     keywords:
-    - Umzug Checkliste
-    - Verträge ummelden
-    - Umzug sparen
+    - Kreditkarten-Versicherung
+    - Reiseversicherung
+    - Kreditkarten-Schutz
+  - topic: Energiekosten senken mit intelligenten Heizsystemen
+    pillar: strom-sparen
+    signal: niche_hook
+    source: topics:Energiekosten senken mit intelligenten Heizsystemen
+    score: 0.55
+    keywords:
+    - Energiekosten
+    - Heizsysteme
+    - Energiesparen
+  - topic: 'Jahresrückblick Versicherungen: Diese Policen prüfst du im Dezember'
+    pillar: versicherungen
+    signal: niche_hook
+    source: 'topics:Jahresrückblick Versicherungen: Diese Policen prüfst du im Dezember'
+    score: 0.55
+    keywords:
+    - Versicherungen prüfen Jahresende
+    - Policen kündigen Dezember
+    - überversichert was kündigen
+  - topic: 'Kaffeemaschine: Kapseln, Pulver oder Vollautomat im Vergleich'
+    pillar: strom-sparen
+    signal: niche_hook
+    source: 'topics:Kaffeemaschine: Kapseln, Pulver oder Vollautomat im Vergleich'
+    score: 0.55
+    keywords:
+    - Kaffeemaschine Stromverbrauch
+    - Kapselmaschine Kosten
+    - Kaffee zuhause
+  - topic: 'Strompreis im Herbst 2026: Jetzt wechseln oder warten?'
+    pillar: strom-sparen
+    signal: niche_hook
+    source: 'topics:Strompreis im Herbst 2026: Jetzt wechseln oder warten?'
+    score: 0.55
+    keywords:
+    - Strompreis 2026
+    - Stromanbieter wechseln jetzt
+    - Strompreis Prognose
+    - Stromtarif wechseln Herbst
 live_web:
   enabled: false
   findings: []
