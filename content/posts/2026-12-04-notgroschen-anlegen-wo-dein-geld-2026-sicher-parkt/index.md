@@ -2,11 +2,10 @@
 title: "Notgroschen anlegen: Wo dein Geld 2026 sicher parkt"
 description: Erfahre, wie du sinnvoll deinen Notgroschen anlegen kannst. Nutze den Tagesgeld Vergleich für Zinsen auf dein Notfallgeld und parke Kapital sicher.
 kurzantwort: Ein Notfall-Konto muss täglich Zugriff auf das gesamte Kapital erlauben. Parke dein Reservegeld auf einem separaten Konto, um nicht versehentlich Konsumausgaben daraus zu decken. Schon kleine Zinsunterschiede schützen dein Kapital vor der schleichenden Entwertung durch die Inflation.
-date: 2026-12-04T22:00:38Z
+date: 2026-12-16T20:00:29Z
 draft: true
-cadence_wait: true
-cadence_demoted: 2026-12-04T22:37:06Z
-cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-16 – Re-Queue für vollständigen Publish-Gate-Lauf"
+cadence_demoted: 2026-12-16T20:01:16Z
+cadence_grund: "faktenfrische: b5b8d00c8a1e69b1d9b7 (luecke): Faustregel: Halte mindestens drei bis sechs Netto-Monatsgehälter als Reserve bereit, bevor du über riskantere Anlagen nachdenkst.; …"
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"

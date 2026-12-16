@@ -2,11 +2,10 @@
 title: "Standby Kosten senken: Die fiesesten Stromfresser im Check"
 description: Hohe Standby Kosten belasten dein Budget? Ich zeige dir, wie du heimliche Stromfresser entlarven kannst und welche Dauerverbraucher wirklich Geld kosten.
 kurzantwort: Heimliche Dauerverbraucher treiben die Grundlast deines Haushalts unbemerkt in die Höhe. Das Ziel ist es, gezielt Stromfresser entlarven zu können, statt wahllos Stecker zu ziehen.
-date: 2026-12-16T01:34:28Z
+date: 2026-12-16T20:00:29Z
 draft: true
-cadence_wait: true
-cadence_demoted: 2026-12-16T02:59:23Z
-cadence_grund: "kadenz: über Tages-Max"
+cadence_demoted: 2026-12-16T20:01:16Z
+cadence_grund: "faktenfrische: 35c9dac514505dbcfb2b (praezision): Der Fokus auf Kündigungsfristen ist unzureichend; Verbraucher müssen die Anbieterstabilität prüfen, da selbst 10-jährige Preisg…"
 tags: ["Stromkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
