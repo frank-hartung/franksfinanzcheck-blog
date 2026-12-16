@@ -85,18 +85,16 @@ Du behältst den Überblick über deine Ausgaben und vermeidest unnötige Abfäl
 
 Öffne zuerst deinen Kühlschrank, das Gefrierfach und den Vorratsschrank.  
 Notiere alle Lebensmittel, die du in nächster Zeit verbrauchen musst.  
-Dieser Blick bildet die Basis für deinen Lebensmittel Vorrat.  
-So startest du sortiert in die neue Woche.
+Dieser Blick bildet die Basis für deinen Lebensmittel Vorrat. So startest du sortiert in die neue Woche.
 
 Plane die kommenden Mahlzeiten gezielt um die vorhandenen Dinge herum.  
-Kaufe nur die Zutaten, die dein Rezept wirklich ergänzen.  
+Kaufe nur die Zutaten, die dein Rezept wirklich ergänzen.
 So vermeidest du unnötige Mengen im Laden.  
 Du nutzt deine Ressourcen optimal aus und sparst bares Geld.
 
 Schiebe angebrochene Packungen im Regal konsequent nach vorn.  
 Beschrifte Gefrierbeutel immer mit dem Inhalt und dem aktuellen Datum.  
-Achte beim Einkauf Rhythmus besonders auf das Mindesthaltbarkeitsdatum.  
-So verlierst du nie den Überblick über deine Vorräte.
+Achte beim Einkauf Rhythmus besonders auf das Mindesthaltbarkeitsdatum. So verlierst du nie den Überblick über deine Vorräte.
 
 > 💶 **Spar‑Tipp zwischendurch:** Faire Konditionen gibt es online in Minuten: [**Fixkosten auf CHECK24 prüfen**](/go/allgemein/)
 

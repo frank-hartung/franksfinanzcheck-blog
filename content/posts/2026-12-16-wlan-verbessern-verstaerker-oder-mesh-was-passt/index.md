@@ -90,21 +90,19 @@ Du platzierst das Gerät dort, wo das Signal bereits schwach ist, und gewinnst R
 
 ## Warum kann ein Mesh‑Netz besser sein?
 
-Ein Mesh‑Netz lohnt sich in mehrstöckigen Häusern oder bei vielen Zimmern mit dicken Wänden.  
-Es liefert stabiles Signal in jedem Raum, sodass du nicht umstecken musst.  
-Du kannst das System später um weitere Knoten erweitern.  
+Ein Mesh‑Netz lohnt sich in mehrstöckigen Häusern oder bei vielen Zimmern mit dicken Wänden. Es liefert stabiles Signal in jedem Raum, sodass du nicht umstecken musst. Du kannst das System später um weitere Knoten erweitern.
 Damit bleibt dein WLAN verbessern dauerhaft wirksam.  
 
 ## Kosten‑Vergleich (Modellrechnung)
 
-*Annahmen (Modellrechnung):*  
+*Annahmen (Modellrechnung):*
 - Verstärker‑Preis = 200 € (einmalig, Modellrechnung).
 - Mesh‑Set‑Preis = 400 € (zwei Knoten, Modellrechnung).
 - Lebensdauer beider Lösungen = 5 Jahre (Modellrechnung).
 
 **Formel:** Gesamtkosten = Preis ÷ Lebensdauer.
 
-*Rechnung (Modellrechnung):*  
+*Rechnung (Modellrechnung):*
 - Verstärker = 200 € ÷ 5 Jahre = 40 € pro Jahr.
 - Mesh‑Set = 400 € ÷ 5 Jahre = 80 € pro Jahr.
 
@@ -124,15 +122,13 @@ Damit bleibt dein WLAN verbessern dauerhaft wirksam.
 
 ## Typische Fehler beim WLAN‑Upgrade
 
-Viele kaufen sofort das teuerste Gerät, ohne Schwachstellen zu analysieren.  
-Einen Verstärker in einer Ecke zu stecken, wo das Signal bereits schwach ist, reduziert die Reichweite.  
-Die falsche Router‑Position kostet ebenfalls Reichweite.  
+Viele kaufen sofort das teuerste Gerät, ohne Schwachstellen zu analysieren. Einen Verstärker in einer Ecke zu stecken, wo das Signal bereits schwach ist, reduziert die Reichweite. Die falsche Router‑Position kostet ebenfalls Reichweite.
 Vergiss nicht, die Firmware zu aktualisieren – das kann die Leistung stark verbessern.  
 
 ## Faustregel
 
 **Faustregel:** Hast du mehr als 2 Zimmer (Beispielrechnung) mit schlechtem Empfang, prüfe zuerst ein Mesh‑Netz.
-Ein Mesh‑System deckt größere Flächen ab und reduziert Unterbrechungen.  
+Ein Mesh‑System deckt größere Flächen ab und reduziert Unterbrechungen.
 Wenn nur ein einzelner Raum problematisch ist, reicht ein Verstärker meist aus.  
 
 ## So prüfst du deine Netzabdeckung
@@ -145,22 +141,17 @@ Wenn nur ein einzelner Raum problematisch ist, reicht ein Verstärker meist aus.
 
 ## DSL Hacks für schnelleres Internet zu Hause
 
-Ein starkes Signal hilft nur, wenn die Leitung nicht limitierend ist – prüfe regelmäßig, ob dein DSL‑Tarif noch zu deinem Verbrauch passt.  
-Nutze das Jahresende für einen Anbieterwechsel, um Sonderkonditionen zu sichern.  
-Achte darauf, dass das Modem die aktuelle VDSL‑ oder G. Fast‑Version unterstützt.  
+Ein starkes Signal hilft nur, wenn die Leitung nicht limitierend ist – prüfe regelmäßig, ob dein DSL‑Tarif noch zu deinem Verbrauch passt. Nutze das Jahresende für einen Anbieterwechsel, um Sonderkonditionen zu sichern. Achte darauf, dass das Modem die aktuelle VDSL‑ oder G. Fast‑Version unterstützt.
 Damit erreichst du **Schnelles Internet zu Hause** und nutzt deine Bandbreite optimal.  
 
 ## Mesh‑Netz im Alltag
 
-Ein Mesh‑System sorgt dafür, dass deine Smart‑Home‑Geräte immer stabile Verbindungen haben.  
-Die Geräte wechseln automatisch zum stärksten Knoten – du musst nichts tun.  
+Ein Mesh‑System sorgt dafür, dass deine Smart‑Home‑Geräte immer stabile Verbindungen haben. Die Geräte wechseln automatisch zum stärksten Knoten – du musst nichts tun.
 Das spart Zeit und reduziert Frust bei Video‑Calls.  
 
 ## Fazit
 
-Ein WLAN‑Verstärker ist schnell und günstig, deckt aber nur begrenzte Flächen ab.  
-Ein Mesh‑Netz kostet mehr, liefert jedoch gleichmäßiges, zuverlässiges Signal im ganzen Haus.  
-Entscheide anhand deiner Raumgröße, Wandstärke und Nutzungsgewohnheiten.  
+Ein WLAN‑Verstärker ist schnell und günstig, deckt aber nur begrenzte Flächen ab. Ein Mesh‑Netz kostet mehr, liefert jedoch gleichmäßiges, zuverlässiges Signal im ganzen Haus. Entscheide anhand deiner Raumgröße, Wandstärke und Nutzungsgewohnheiten.
 So findest du die passende Lösung, um dein WLAN zu verbessern.  
 
 **Weiterlesen:** [Ratgeber Internet Dsl](../../pillar/internet-dsl/)

@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 8bdc20ca654718ee8dd9bf6e6288d86f71dbb70223793167dd39ab05ae1a278b
+    sha256: b9ae233bb57e8fc841626bfc847d4f953f386b33d7242e421697481cf651ca32
     geprueft_am: 2026-12-16
 faktenfrische_aliases:
   - "2026-11-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026"
@@ -85,11 +85,8 @@ Die Jahresgebühr liegt oft zwischen 0 € und 100 € – das ist ein Beispie
 Manche Anbieter berechnen Zinsen von 1 % bis 2 % auf offene Beträge – das ist ein Rechenbeispiel.
 Du vermeidest diese Kosten, wenn du den Saldo monatlich komplett ausgleichst.
 
-**Modellrechnung**  
-Annahme: Du gibst im Jahr 6 000 EUR im Ausland aus – das ist ein Modellwert.  
-Du zahlst die Rechnung jeden Monat vollständig.
-Die Karte nutzt 0 % Fremdwährungsgebühr und 1 % Zins bei Restschulden – das ist ein Modellwert.  
-Formel: Kosten = Jahresgebühr + (1 % × Restschuld).
+**Modellrechnung** Annahme: Du gibst im Jahr 6 000 EUR im Ausland aus – das ist ein Modellwert. Du zahlst die Rechnung jeden Monat vollständig.
+Die Karte nutzt 0 % Fremdwährungsgebühr und 1 % Zins bei Restschulden – das ist ein Modellwert. Formel: Kosten = Jahresgebühr + (1 % × Restschuld).
 Rechenprobe: Restschuld = 0 EUR → Kosten = Jahresgebühr.
 Ergebnis: Ohne Restschuld sparst du die Gebühren vollständig.
 
@@ -102,8 +99,7 @@ Nutze die Karte also ohne offene Salden für den maximalen Vorteil.
 ### 1. Versteckte Aufschläge beim Geld abheben
 
 Viele Karten versprechen: **Geld abheben im Ausland kostenlos**.
-Oft gilt das jedoch nur bis zu einem Limit von 200 EUR pro Monat – das ist ein Modellwert.  
-Sobald du darüber liegst, steigt die Gebühr auf 1,5 % des Betrags – das ist ein Rechenbeispiel.
+Oft gilt das jedoch nur bis zu einem Limit von 200 EUR pro Monat – das ist ein Modellwert. Sobald du darüber liegst, steigt die Gebühr auf 1,5 % des Betrags – das ist ein Rechenbeispiel.
 
 ### 2. Dynamische Währungsumrechnung (DCC)
 
