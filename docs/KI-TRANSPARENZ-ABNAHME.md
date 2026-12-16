@@ -586,6 +586,15 @@ Bündelfeld, muss die Freigabe neu geprüft und erteilt werden. Die
 formale Hashprüfung kann die Echtheit der Unterlagen oder die fachliche
 Beurteilung nicht feststellen.
 
+Für die Freigabe selbst gibt es eine Vorlage unter
+`docs/ki-vo-abschluss/FREIGABE-VORLAGE.md`: Sie hält fest, was geprüft werden
+muss, was bewusst nicht behauptet wird und wo die Unterschrift einsetzt
+(Bündel-Hash, Konto, UTC-Zeitpunkt). Vorher zeigt ein Reifegrad-Bericht den
+Stand: `python3 scripts/ki_abschluss_roestung.py` – er meldet jede
+Vorbedingung (`Register`, `schriftliche Auskunft`, `live.md`, Laufprotokoll,
+`abschluss.json`, `freigabe.md`) als erfüllt oder offen und bricht mit Exit 1
+ab, solange die Freigabe nicht möglich ist.
+
 Bevor das Manifest zur Ablage kommt, lohnt ein mechanischer Gegencheck:
 `python3 scripts/ki_manifest_pruefung.py --manifest
 docs/ki-vo-abschluss/abschluss.json`. Er prüft Pflichtfelder, Rollen, die
