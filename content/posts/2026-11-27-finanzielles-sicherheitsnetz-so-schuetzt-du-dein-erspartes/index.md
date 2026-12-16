@@ -2,11 +2,8 @@
 title: "Finanzielles Sicherheitsnetz: So schützt du dein Erspartes"
 description: Ein finanzielles Sicherheitsnetz schützt dich vor teuren Krediten. Erfahre, wie du deinen Notgroschen planst und typische Fehler beim Sparen vermeidest.
 kurzantwort: Ein Notgroschen verhindert teure Dispozinsen und schützt dich vor unvorhergesehenen Ausgaben. Die ideale Höhe liegt oft zwischen drei und sechs Monatsausgaben (Modellannahme für Privathaushalte).
-date: 2026-11-27T14:03:13Z
-draft: true
-cadence_wait: true
-cadence_demoted: 2026-11-27T14:57:01Z
-cadence_grund: "faktenfrische aufgehoben: quellen: 1 Belege; faktencheck: 2026-12-16 – Re-Queue für vollständigen Publish-Gate-Lauf"
+date: 2026-12-16T09:51:49Z
+draft: false
 tags: ["Girokonto", "Kreditkarte und Kredit", "Tagesgeld und Zinsen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
