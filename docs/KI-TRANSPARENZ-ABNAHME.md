@@ -692,3 +692,30 @@ Rebase veränderten Build-Artefakts. Änderungen während der Abnahme vermeiden;
 bei Zweifel Live-Abnahme und Freigabe erneut prüfen. Die Wache bleibt auch nach
 einem Abschluss aktiv. Git-Review und menschliche Aufsicht sind nicht durch
 die Formalkontrollen ersetzbar.
+
+## 6. Dauerbetrieb: ein Befehl, drei menschliche Schritte
+
+Die technische Pflege ist automatisiert: `python3 scripts/ki_pflege.py` prüft
+das Systemregister (Vollständigkeit gegen den Code, Modelldrift gegen den
+Transportweg), das Angebotsprotokoll (Struktur und Anbieter-Zuordnung) und –
+sobald es existiert – das Belegmanifest. Der Lauf schreibt einen datierten
+Bericht nach `docs/ki-vo-abschluss/pflege-<datum>.md`, ändert aber keine
+Registerzeile, keine Freigabe und keine Nachweise. Exit 0 heißt „technisch
+sauber"; Exit 1 nennt die Befunde samt erstem Handgriff. Damit sieht ein
+Betreiber ohne Spezialwissen sofort, ob ein Anbieterwechsel im Code
+(Worker, Stimmen-Client, Transportweg) eine Registerzeile nachzieht.
+
+Empfohlen wird ein Lauf nach jedem Deploy sowie bei Änderungen an
+`llm_client.py`, `ff_voice_backends.py`, `cloudflare/ki-assistent/worker.js` oder
+`data/ki_transportweg.yaml`.
+
+Drei Schritte bleiben menschlich – sie sind Beleg- und Entscheidungsakte, keine
+Wartung, und kein Test kann sie ersetzen:
+
+1. schriftliche Anbieterauskunft einholen und im Register eintragen (§1),
+2. Live-Abnahme auf der ausgelieferten Seite durchführen (§4),
+3. Freigabe in `freigabe.md` unterschreiben (§5.2).
+
+Sie sind auf „einmal pro Freigabefenster" begrenzbar, weil der technische Teil
+dauerhaft läuft; `scripts/ki_abschluss_roestung.py` zeigt vorab, welche der
+drei Schritte noch offen sind.
