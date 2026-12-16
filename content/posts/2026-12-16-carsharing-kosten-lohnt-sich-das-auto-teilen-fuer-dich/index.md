@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 9f7ca8f50dab0f4cbed67aa87c030f145fa5080ab56c5cd9703ac345c6abbe7b
+    sha256: b2be55e3d8d9dc0f78ea8654851c0c59d721e0a143d3dcb112f78d8ac04bbff8
     geprueft_am: 2026-12-16
 faktenfrische_aliases:
   - "2026-11-18-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
@@ -58,7 +58,7 @@ faktenfrische_aliases:
   - "2026-12-13-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
   - "2026-12-14-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
   - "2026-12-15-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
-faktencheck: 2026-12-03
+faktencheck: 2026-12-16
 ---
 
 Beim Carsharing entstehen Kosten auf der Uhr und auf dem Kilometerzähler. Beim eigenen Auto laufen viele Kosten auch dann weiter, wenn es vor der Tür steht. Ein Vergleich braucht deshalb deinen Fahrkalender.

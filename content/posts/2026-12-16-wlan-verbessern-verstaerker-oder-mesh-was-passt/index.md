@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 58425754c68ce64d2dac32b8da070b0e2331edbaa190a4e5dfa8cad039bf9587
+    sha256: 7aaee9a4a641ddb295da78e5e4142c444f923fedf16e65915abf331d384a10d5
     geprueft_am: 2026-12-16
 faktenfrische_aliases:
   - "2026-11-24-wlan-verbessern-verstaerker-oder-mesh-was-passt"
@@ -55,9 +55,9 @@ faktenfrische_aliases:
 ---
 
 Du willst den Film ohne Unterbrechungen sehen, doch das WLAN‑Symbol flackert.  
-Der Router steht im Arbeitszimmer, die Distanz ist groß.  
-Du überlegst, ob ein einzelner Verstärker reicht oder ein Mesh‑System nötig ist.  
-Hier zeige ich dir, wie du dein WLAN verbesserst.  
+Der Router steht im Arbeitszimmer, die Distanz zum Wohnzimmer ist groß.  
+Du fragst dich, ob ein einzelner Verstärker reicht oder ein Mesh‑System nötig ist.  
+Hier erfährst du, wie du dein WLAN verbesserst.  
 
 **Das Wichtigste in Kürze**  
 - Ein Verstärker erweitert das Signal nur in einer Richtung.
@@ -72,14 +72,14 @@ _(Dieser Artikel enthält Affiliate‑Links (Werbung). Beim Abschluss über eine
 
 Ein WLAN‑Verstärker nimmt das vorhandene Signal auf und sendet es weiter.  
 Du steckst das Gerät in eine Steckdose nahe der schwachen Zone.  
-Die gleiche SSID bleibt erhalten – du merkst keinen Netzwerkwechsel.  
-Der Verstärker wirkt wie ein Echo und leitet das Signal in die gewünschte Richtung.  
+Die gleiche SSID bleibt erhalten, sodass du keinen Netzwerkwechsel merkst.  
+Der Verstärker wirkt wie ein Echo und leitet das Signal gezielt in die gewünschte Richtung.  
 
 ## Was ist ein Mesh‑Netz?
 
-Ein Mesh‑Netz, also ein Mesh‑Netzwerk, besteht aus mindestens zwei Knoten, die miteinander reden.  
-Jeder Knoten arbeitet gleichzeitig als Router und Verstärker.  
-Ein Mesh‑Netz wählt automatisch den besten Weg für deine Daten.  
+Ein Mesh‑Netzwerk besteht aus mindestens zwei Knoten, die miteinander reden.  
+Jeder Knoten fungiert gleichzeitig als Router und Verstärker.  
+Das System wählt automatisch den besten Weg für deine Daten.  
 So entstehen nahtlose Übergänge zwischen den Knoten.  
 
 ## Wann lohnt sich ein WLAN‑Verstärker?
@@ -90,19 +90,21 @@ Du platzierst das Gerät dort, wo das Signal bereits schwach ist, und gewinnst R
 
 ## Warum kann ein Mesh‑Netz besser sein?
 
-Ein Mesh‑Netz lohnt sich in mehrstöckigen Häusern oder bei vielen Zimmern mit dicken Wänden. Es liefert stabiles Signal in jedem Raum – du musst nicht umstecken. Du kannst das System später um weitere Knoten erweitern.
+Ein Mesh‑Netz lohnt sich in mehrstöckigen Häusern oder bei vielen Zimmern mit dicken Wänden.  
+Es liefert stabiles Signal in jedem Raum, sodass du nicht umstecken musst.  
+Du kannst das System später um weitere Knoten erweitern.  
 Damit bleibt dein WLAN verbessern dauerhaft wirksam.  
 
 ## Kosten‑Vergleich (Modellrechnung)
 
-*Annahmen (Modellrechnung):*
+*Annahmen (Modellrechnung):*  
 - Verstärker‑Preis = 200 € (einmalig, Modellrechnung).
 - Mesh‑Set‑Preis = 400 € (zwei Knoten, Modellrechnung).
 - Lebensdauer beider Lösungen = 5 Jahre (Modellrechnung).
 
 **Formel:** Gesamtkosten = Preis ÷ Lebensdauer.
 
-*Rechnung (Modellrechnung):*
+*Rechnung (Modellrechnung):*  
 - Verstärker = 200 € ÷ 5 Jahre = 40 € pro Jahr.
 - Mesh‑Set = 400 € ÷ 5 Jahre = 80 € pro Jahr.
 
@@ -112,23 +114,25 @@ Damit bleibt dein WLAN verbessern dauerhaft wirksam.
 
 ## Checkliste für die Auswahl
 
-| Kriterium               | Verstärker                         | Mesh‑Netz                           |
-|------------------------|------------------------------------|------------------------------------|
-| Grundfläche            | bis 100 m² (Beispielrechnung)      | über 100 m² (Beispielrechnung)      |
-| Stockwerke             | 1 Stockwerk                        | 2 + Stockwerke                     |
-| Wandmaterial           | leicht (Gips, Holz)                | schwer (Beton, Ziegel)             |
-| Budget (einmalig)      | niedrig                            | mittel bis hoch                    |
-| Erweiterbarkeit        | kaum                               | einfach (weitere Knoten)           |
+| Kriterium          | Verstärker                              | Mesh‑Netz                              |
+|--------------------|-----------------------------------------|----------------------------------------|
+| Grundfläche        | bis 100 m² (Beispielrechnung)     | über 100 m² (Beispielrechnung)   |
+| Stockwerke         | 1 Stockwerk                             | 2 + Stockwerke                         |
+| Wandmaterial       | leicht (Gips, Holz)                     | schwer (Beton, Ziegel)                 |
+| Budget (einmalig)  | niedrig                                 | mittel bis hoch                        |
+| Erweiterbarkeit    | kaum                                    | einfach (weitere Knoten)               |
 
 ## Typische Fehler beim WLAN‑Upgrade
 
-Viele kaufen sofort das teuerste Gerät, ohne Schwachstellen zu analysieren. Einen Verstärker in einer Ecke zu stecken, wo das Signal bereits schwach ist, reduziert die Reichweite. Die falsche Router‑Position kostet ebenfalls Reichweite.
+Viele kaufen sofort das teuerste Gerät, ohne Schwachstellen zu analysieren.  
+Einen Verstärker in einer Ecke zu stecken, wo das Signal bereits schwach ist, reduziert die Reichweite.  
+Die falsche Router‑Position kostet ebenfalls Reichweite.  
 Vergiss nicht, die Firmware zu aktualisieren – das kann die Leistung stark verbessern.  
 
 ## Faustregel
 
 **Faustregel:** Hast du mehr als 2 Zimmer (Beispielrechnung) mit schlechtem Empfang, prüfe zuerst ein Mesh‑Netz.
-Ein Mesh‑System deckt größere Flächen ab und reduziert Unterbrechungen.
+Ein Mesh‑System deckt größere Flächen ab und reduziert Unterbrechungen.  
 Wenn nur ein einzelner Raum problematisch ist, reicht ein Verstärker meist aus.  
 
 ## So prüfst du deine Netzabdeckung
@@ -141,17 +145,22 @@ Wenn nur ein einzelner Raum problematisch ist, reicht ein Verstärker meist aus.
 
 ## DSL Hacks für schnelleres Internet zu Hause
 
-Ein starkes Signal hilft nur, wenn die Leitung nicht limitierend ist – prüfe regelmäßig, ob dein DSL‑Tarif noch zu deinem Verbrauch passt. Nutze das Jahresende für einen Anbieterwechsel, um Sonderkonditionen zu sichern. Achte darauf, dass das Modem die aktuelle VDSL‑ oder G. Fast‑Version unterstützt.
+Ein starkes Signal hilft nur, wenn die Leitung nicht limitierend ist – prüfe regelmäßig, ob dein DSL‑Tarif noch zu deinem Verbrauch passt.  
+Nutze das Jahresende für einen Anbieterwechsel, um Sonderkonditionen zu sichern.  
+Achte darauf, dass das Modem die aktuelle VDSL‑ oder G. Fast‑Version unterstützt.  
 Damit erreichst du **Schnelles Internet zu Hause** und nutzt deine Bandbreite optimal.  
 
 ## Mesh‑Netz im Alltag
 
-Ein Mesh‑System sorgt dafür, dass deine Smart‑Home‑Geräte immer stabile Verbindungen haben. Die Geräte wechseln automatisch zum stärksten Knoten – du musst nichts tun.
+Ein Mesh‑System sorgt dafür, dass deine Smart‑Home‑Geräte immer stabile Verbindungen haben.  
+Die Geräte wechseln automatisch zum stärksten Knoten – du musst nichts tun.  
 Das spart Zeit und reduziert Frust bei Video‑Calls.  
 
 ## Fazit
 
-Ein WLAN‑Verstärker ist schnell und günstig, deckt aber nur begrenzte Flächen ab. Ein Mesh‑Netz kostet mehr, liefert jedoch gleichmäßiges, zuverlässiges Signal im ganzen Haus. Entscheide anhand deiner Raumgröße, Wandstärke und Nutzungsgewohnheiten.
+Ein WLAN‑Verstärker ist schnell und günstig, deckt aber nur begrenzte Flächen ab.  
+Ein Mesh‑Netz kostet mehr, liefert jedoch gleichmäßiges, zuverlässiges Signal im ganzen Haus.  
+Entscheide anhand deiner Raumgröße, Wandstärke und Nutzungsgewohnheiten.  
 So findest du die passende Lösung, um dein WLAN zu verbessern.  
 
 **Weiterlesen:** [Ratgeber Internet Dsl](../../pillar/internet-dsl/)
@@ -161,8 +170,8 @@ So findest du die passende Lösung, um dein WLAN zu verbessern.
 
 ### Wie viele Mesh‑Knoten brauche ich?
 
-Für ein Haus bis 150 m² (Beispielrechnung) reichen meist zwei Knoten.
-Größere Objekte benötigen einen zusätzlichen Knoten pro weitere 50 m² (Beispielrechnung).
+Für ein Haus bis 150 m² (Beispielrechnung) reichen meist zwei Knoten.
+Größere Objekte benötigen einen zusätzlichen Knoten pro weitere 50 m² (Beispielrechnung).
 Du kannst die Knoten später jederzeit ergänzen, wenn du mehr Fläche abdecken willst.
 
 ### Kann ich einen Verstärker und ein Mesh‑System kombinieren?

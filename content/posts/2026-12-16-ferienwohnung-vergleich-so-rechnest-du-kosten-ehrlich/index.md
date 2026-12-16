@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: a4d456e3a24bdd9f40408ee81df09a675d1554eea68e724d615e75abff8be450
+    sha256: 7fd85fe039b90db5977c39bcb9f421afaa12c0ae726e6ba171f79f0b2c0e2638
     geprueft_am: 2026-12-16
 faktenfrische_aliases:
   - "2026-11-18-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
@@ -58,7 +58,7 @@ faktenfrische_aliases:
   - "2026-12-13-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
   - "2026-12-14-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
   - "2026-12-15-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
-faktencheck: 2026-12-04
+faktencheck: 2026-12-16
 ---
 
 Du scrollst durch endlose Listen von Unterkünften für deinen Sommerurlaub.

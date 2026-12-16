@@ -1,170 +1,170 @@
 {
-  "2026-12-15-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich": {
-    "datei_sha256": "48521852460d3256b695ae36dc577cbf87a501133d880ffe284ab06a712341dd",
+  "2026-12-16-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich": {
+    "datei_sha256": "31d6138a6a3c091a4a5264149d5eca8b9d63dc8708b58154209fe2b6efce8059",
     "fassung_gewechselt": true,
-    "first": "2026-12-16T00:03:46Z",
+    "first": "2026-12-16T04:26:20Z",
     "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:49674723759"
+      "run:49714085458"
     ],
-    "last": "2026-12-16T00:03:46Z",
-    "lauf": "run:49674723759",
+    "last": "2026-12-16T04:26:20Z",
+    "lauf": "run:49714085458",
     "signatur": "quellen-gate nicht bestanden: quellenbasis fehlt – veröffentlichte ratgeber brauchen einen nicht-leeren `quellen:`-block im frontmatter (m<n>, #<n>–#<n>)"
   },
-  "2026-12-15-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich": {
-    "datei_sha256": "ba465137398e9fe5a76c920abb3eea591923eefe3f4fd032278179d50b15a83b",
+  "2026-12-16-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich": {
+    "datei_sha256": "c2b6e581ce98ae6d0d2f612470362c1f3aff1fa551815406da5333be3444c446",
     "fassung_gewechselt": true,
-    "first": "2026-12-16T00:03:46Z",
+    "first": "2026-12-16T04:26:20Z",
     "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:49674723759"
+      "run:49714085458"
     ],
-    "last": "2026-12-16T00:03:46Z",
-    "lauf": "run:49674723759",
+    "last": "2026-12-16T04:26:20Z",
+    "lauf": "run:49714085458",
     "signatur": "quellen-gate nicht bestanden: quellenbasis fehlt – veröffentlichte ratgeber brauchen einen nicht-leeren `quellen:`-block im frontmatter (m<n>, #<n>–#<n>)"
   },
-  "2026-12-15-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen": {
-    "datei_sha256": "11ef03c2682d30880ffa807087a3a11d98eaf185004f133794a69c2bfeaffb27",
+  "2026-12-16-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen": {
+    "datei_sha256": "f59c7b78f1470c27d724cace105c7d23eed5a9a0bfeb7e55f69583f276dfae0e",
     "fassung_gewechselt": true,
-    "first": "2026-12-16T00:03:46Z",
+    "first": "2026-12-16T04:26:20Z",
     "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:49674723759"
+      "run:49714085458"
     ],
-    "last": "2026-12-16T00:03:46Z",
-    "lauf": "run:49674723759",
+    "last": "2026-12-16T04:26:20Z",
+    "lauf": "run:49714085458",
     "signatur": "quellen-gate nicht bestanden: quellenbasis fehlt – veröffentlichte ratgeber brauchen einen nicht-leeren `quellen:`-block im frontmatter (m<n>, #<n>–#<n>)"
   },
-  "2026-12-15-heizperiode-beginn-2026-warum-der-gas-check-im-oktober": {
-    "datei_sha256": "2322120f5f21565e898f9a8589b78e2d64faf46f278c707bcd4ba61c0c45b2ee",
+  "2026-12-16-heizperiode-beginn-2026-warum-der-gas-check-im-oktober": {
+    "datei_sha256": "312a3d4ea31b871ddb7b1a3eea5badf4b21fd14744345f82afbbfb2ee4d8a2fa",
     "fassung_gewechselt": true,
-    "first": "2026-12-16T00:03:46Z",
+    "first": "2026-12-16T04:26:20Z",
     "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:49674723759"
+      "run:49714085458"
     ],
-    "last": "2026-12-16T00:03:46Z",
-    "lauf": "run:49674723759",
+    "last": "2026-12-16T04:26:20Z",
+    "lauf": "run:49714085458",
     "signatur": "quellen-gate nicht bestanden: quellenbasis fehlt – veröffentlichte ratgeber brauchen einen nicht-leeren `quellen:`-block im frontmatter (m<n>, #<n>–#<n>)"
   },
-  "2026-12-15-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus": {
-    "datei_sha256": "98afbd342e73bc8736d367fc95148f4bbec0c2fed03e28765e26f4b3bfe390c0",
+  "2026-12-16-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus": {
+    "datei_sha256": "0fe57a577924a61ad668c2eaa59572b124049c9cb6077031676465df6cf9a5ab",
     "fassung_gewechselt": true,
-    "first": "2026-12-16T00:03:46Z",
+    "first": "2026-12-16T04:26:20Z",
     "grund": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine.",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:49674723759"
+      "run:49714085458"
     ],
-    "last": "2026-12-16T00:03:46Z",
-    "lauf": "run:49674723759",
+    "last": "2026-12-16T04:26:20Z",
+    "lauf": "run:49714085458",
     "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: wiederhole den check jährlich – fünf minuten reichen für diese routine."
   },
-  "2026-12-15-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch": {
-    "datei_sha256": "28f557212f1cb612b8f9420e567ed96a681f29c9038ef5a6a41fabdc79a07d47",
+  "2026-12-16-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch": {
+    "datei_sha256": "002108a5f8dfc2d3a88665856a8bb5be38e2b35ed83cba504b4c279b553cda78",
     "fassung_gewechselt": true,
-    "first": "2026-12-16T00:03:46Z",
+    "first": "2026-12-16T04:26:20Z",
     "grund": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:49674723759"
+      "run:49714085458"
     ],
-    "last": "2026-12-16T00:03:46Z",
-    "lauf": "run:49674723759",
+    "last": "2026-12-16T04:26:20Z",
+    "lauf": "run:49714085458",
     "signatur": "faktenfrische nicht bestanden: erstrecherche – noch nie faktengeprüft – keine veröffentlichung ohne aktuellen beleg"
   },
-  "2026-12-15-kreditkarte-ohne-fremdwaehrungsgebuehr-2026": {
-    "datei_sha256": "c48f1095f250cbfac844f8c7b95a43769a01aca26af6960243b79c3ee9f535b7",
+  "2026-12-16-kreditkarte-ohne-fremdwaehrungsgebuehr-2026": {
+    "datei_sha256": "a933d93a1f90eee5b23d3665bc4fe3a51777cfc4cbd32706e5d5c905a1c34fa4",
     "fassung_gewechselt": true,
-    "first": "2026-12-16T00:03:46Z",
+    "first": "2026-12-16T04:26:20Z",
     "grund": "Reserve-Qualitäts-Gate: Umfang: 1224 Wörter / 9067 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:49674723759"
+      "run:49714085458"
     ],
-    "last": "2026-12-16T00:03:46Z",
-    "lauf": "run:49674723759",
+    "last": "2026-12-16T04:26:20Z",
+    "lauf": "run:49714085458",
     "signatur": "reserve-qualitäts-gate: umfang: <n> wörter / <n> zeichen; premium verlangt mindestens <n>.<n> wörter und <n><score> zeichen"
   },
-  "2026-12-15-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen": {
-    "datei_sha256": "d54ef921405ee157f510e150e4a43c7f36d782beb5f9be08fe77152e3cace6f6",
+  "2026-12-16-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen": {
+    "datei_sha256": "b60c502fda8ada4c52e59668a9b79980d7222649e09e35d40c0178188b361f30",
     "fassung_gewechselt": true,
-    "first": "2026-12-16T00:03:46Z",
+    "first": "2026-12-16T04:26:20Z",
     "grund": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:49674723759"
+      "run:49714085458"
     ],
-    "last": "2026-12-16T00:03:46Z",
-    "lauf": "run:49674723759",
+    "last": "2026-12-16T04:26:20Z",
+    "lauf": "run:49714085458",
     "signatur": "faktenfrische nicht bestanden: erstrecherche – noch nie faktengeprüft – keine veröffentlichung ohne aktuellen beleg"
   },
-  "2026-12-15-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage": {
-    "datei_sha256": "b05f86a9f4166c952f5b3b460a58ff2b12689be684b97aed7e245a5590761115",
+  "2026-12-16-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage": {
+    "datei_sha256": "f42b80f282df373015bac28449a92b34727580cc50ac521bfa7a37fc733d0074",
     "fassung_gewechselt": true,
-    "first": "2026-12-16T00:03:46Z",
+    "first": "2026-12-16T04:26:20Z",
     "grund": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:49674723759"
+      "run:49714085458"
     ],
-    "last": "2026-12-16T00:03:46Z",
-    "lauf": "run:49674723759",
+    "last": "2026-12-16T04:26:20Z",
+    "lauf": "run:49714085458",
     "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: das reduziert den bedarf an klimaanlagenbetrieb um bis zu <n> %."
   },
-  "2026-12-15-stromspar-apps-so-findest-du-stromfresser-im-haushalt": {
-    "datei_sha256": "1faf17ebb42c37e4f67cbffc2afcaf09cf9a47970be87210cdcbe71cde9d413a",
+  "2026-12-16-stromspar-apps-so-findest-du-stromfresser-im-haushalt": {
+    "datei_sha256": "52a39dcea3e49c794188f69a7ed2bac57fd8a53330566b7d462705dd346848cb",
     "fassung_gewechselt": true,
-    "first": "2026-12-16T00:03:46Z",
+    "first": "2026-12-16T04:26:20Z",
     "grund": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild.",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:49674723759"
+      "run:49714085458"
     ],
-    "last": "2026-12-16T00:03:46Z",
-    "lauf": "run:49674723759",
+    "last": "2026-12-16T04:26:20Z",
+    "lauf": "run:49714085458",
     "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: wenn du diese schritte befolgst, hast du nach vier wochen ein klares bild."
   },
-  "2026-12-15-vorrat-planen-leicht-gemacht-so-sparst-du-beim": {
-    "datei_sha256": "792d395c5c5d11fd51df2ab24c77ebd0e75f7b39f677042a4ab88419909545f7",
+  "2026-12-16-vorrat-planen-leicht-gemacht-so-sparst-du-beim": {
+    "datei_sha256": "9a171445c658ea0e3d6fbe9c077fafe77bfa5311eb852bec15a5781d00440c7c",
     "fassung_gewechselt": true,
-    "first": "2026-12-16T00:03:46Z",
+    "first": "2026-12-16T04:26:20Z",
     "grund": "Reserve-Qualitäts-Gate: Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:49674723759"
+      "run:49714085458"
     ],
-    "last": "2026-12-16T00:03:46Z",
-    "lauf": "run:49674723759",
+    "last": "2026-12-16T04:26:20Z",
+    "lauf": "run:49714085458",
     "signatur": "reserve-qualitäts-gate: umfang: <n> wörter / <n> zeichen; premium verlangt mindestens <n>.<n> wörter und <n><score> zeichen"
   },
-  "2026-12-15-wlan-verbessern-verstaerker-oder-mesh-was-passt": {
-    "datei_sha256": "d301934d6314f04dee920a62541db2a9e6a0a0063e3887b5385b39005211ed1c",
+  "2026-12-16-wlan-verbessern-verstaerker-oder-mesh-was-passt": {
+    "datei_sha256": "9907ff2c4452324df319ff65bf2fa3c84e410fbf64bcb99c8fa5851c780830df",
     "fassung_gewechselt": true,
-    "first": "2026-12-16T00:03:46Z",
-    "grund": "Reserve-Qualitäts-Gate: Umfang: 940 Wörter / 6815 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+    "first": "2026-12-16T04:26:20Z",
+    "grund": "Reserve-Qualitäts-Gate: Umfang: 940 Wörter / 6831 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:49674723759"
+      "run:49714085458"
     ],
-    "last": "2026-12-16T00:03:46Z",
-    "lauf": "run:49674723759",
+    "last": "2026-12-16T04:26:20Z",
+    "lauf": "run:49714085458",
     "signatur": "reserve-qualitäts-gate: umfang: <n> wörter / <n> zeichen; premium verlangt mindestens <n>.<n> wörter und <n><score> zeichen"
   }
 }

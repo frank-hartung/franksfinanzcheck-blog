@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: bbb83dcd600d26cd879a1e24789e9224d882bf4bda5f313d4f2b93a39cf26dc7
+    sha256: e57650ed694c567d7715624daed6bc763135befe100e6c2c6dd74074ac120e16
     geprueft_am: 2026-12-16
 faktenfrische_aliases:
   - "2026-11-23-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen"
@@ -53,7 +53,7 @@ faktenfrische_aliases:
   - "2026-12-13-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen"
   - "2026-12-14-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen"
   - "2026-12-15-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen"
-faktencheck: 2026-12-02
+faktencheck: 2026-12-16
 ---
 
 Handy im Check: Zahlst du für dein Smartphone monatlich mehr als nötig?
