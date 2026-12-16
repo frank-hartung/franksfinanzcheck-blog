@@ -57,6 +57,14 @@ class SharedTransportTests(unittest.TestCase):
         })
         self.env.start()
         self.addCleanup(self.env.stop)
+        # Offline-Tests schreiben nie in das echte Belegprotokoll: Der
+        # Protokollpfad folgt derselben Konvention wie KI_KONTINGENT_DATEI.
+        # Ein Testlauf im Baum erzeugte sonst Einträge, die wie ein echter
+        # Anbieterlauf aussehen (und als doppelte Zeile auffielen).
+        protokoll = os.path.join(self.kontingent_tmp, "angebotsprotokoll.jsonl")
+        env = mock.patch.dict(os.environ, {"KI_ANGEBOTSPROTOKOLL": protokoll})
+        env.start()
+        self.addCleanup(env.stop)
 
     def test_groq_chat_uses_the_central_endpoint_and_reasoning_flag(self):
         calls = []
@@ -196,6 +204,10 @@ class KontingentTests(unittest.TestCase):
         })
         self.env.start()
         self.addCleanup(self.env.stop)
+        protokoll = os.path.join(self.tmp, "angebotsprotokoll.jsonl")
+        env = mock.patch.dict(os.environ, {"KI_ANGEBOTSPROTOKOLL": protokoll})
+        env.start()
+        self.addCleanup(env.stop)
         self.kk = lc.ki_kontingent
         self.assertIsNotNone(self.kk, "Kontingent-SSOT muss geladen sein")
 

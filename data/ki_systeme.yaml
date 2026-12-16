@@ -1,0 +1,191 @@
+# ============================================================
+#  KI-SYSTEMREGISTER – die Inventur hinter docs/KI-TRANSPARENZ-ABNAHME.md §1
+#  ------------------------------------------------------------
+#  Ein Ort für: welches System, welcher Anbieter, welche Rolle (Betreiber
+#  oder Anbieter), welche Version, welcher Einsatzstand – und welcher Stand
+#  der schriftlichen Anbieterauskunft.
+#
+#  WARUM DIESE DATEI
+#  §1 verlangt eine Inventur der *tatsächlich eingesetzten* Systeme. Eine
+#  Modellliste in `data/ki_transportweg.yaml` beschreibt mögliche Ketten;
+#  sie beweist keinen Produktionslauf und sagt nichts über Herkunft oder
+#  Rolle. Genau diese Lücke soll das Register schließen – nicht durch
+#  Behauptung, sondern durch eine prüfbare Liste mit explizitem Offenstand.
+#
+#  REGELN
+#  · „unbekannt" ist eine erlaubte, ehrliche Angabe. Sie wird von der Wache
+#    gezählt und als offen gemeldet – sie wird nie geschätzt.
+#  · Ein Eintrag heißt nicht „Anbieter hat die Pflicht erfüllt". Er heißt
+#    nur: dieses System ist im Einsatz, so steht es im Code, und die
+#    Auskunft ist offen/erhalten. Art. 50 Abs. 2 KI-VO bleibt Pflicht des
+#    Anbieters; das Register ersetzt sie nicht.
+#  · Die Prüfung `python3 scripts/ki_systemregister.py --gate` gleicht die
+#    Einträge mit `llm_client.PROVIDERS`, dem Cloudflare-Worker und
+#    `ff_voice_backends.ENGINE_ORDER` ab. Ein im Code laufender Anbieter ohne
+#    Eintrag ist ein Befund. Die Rückrichtung ist bewusst keine harte
+#    Prüfung: Ein Eintrag darf ein geplantes oder noch nicht ausgerolltes
+#    System benennen, solange `einsatz` das offenlegt.
+#  · Nach einer schriftlichen Antwort: anbieterauskunft auf „eingetroffen" oder
+#    „bestaetigt" setzen, mitteilung_am ergänzen und den Nachweis unter
+#    docs/ki-vo-abschluss/ ablegen (SHA-256 in der Zeile).
+# ============================================================
+
+version: 1
+erfasst_am: "2026-12-15"
+erfasst_von: "KI-Provenienz-Arbeitssession (Arena Agent)"
+hinweis: >
+  Stand der Quellprüfung vom 2026-12-15. Produkte, Modelle und Stimmen
+  sind aus Code und Konfiguration gelesen (llm_client.py, worker.js,
+  ff_voice_backends.py, requirements-tts.txt). Versionen der gehosteten
+  APIs und Inverkehrbringungsdaten sind den Anbietern gegenüber offen –
+  deshalb hier „unbekannt" statt geraten.
+
+systeme:
+  # ---- Text- und Faktenwege -------------------------------------
+  - id: groq-gpt-oss-120b
+    provider_key: groq
+    anbieter: Groq Cloud
+    produkt: Groq API (OpenAI-kompatibel)
+    version: unbekannt
+    modell: openai/gpt-oss-120b
+    zweck: text
+    rolle: anbieter
+    in_verkehr_gebracht_am: unbekannt
+    einsatz: ja
+    anbieterauskunft: offen
+    hinweis: >
+      Erster Gliedpunkt der Ketten `lang`, `news`, `politur` und `faktenpruefung`
+      sowie Anbindung des Assistenten. Ab 14.12.2026 Free-Tier begrenzt
+      (10 Anfragen/Min · 100/Tag je Modell) – Kapazität, keine Herkunft.
+
+  - id: nvidia-gpt-oss-120b
+    provider_key: nvidia
+    anbieter: NVIDIA (build.nvidia.com, NIM)
+    produkt: NVIDIA NIM API
+    version: unbekannt
+    modell: openai/gpt-oss-120b
+    zweck: text
+    rolle: anbieter
+    in_verkehr_gebracht_am: unbekannt
+    einsatz: ja
+    anbieterauskunft: offen
+    hinweis: >
+      Zweiter unabhängiger Hoster desselben offenen Modells; Redundanz bei
+      Groq-Ausfall. Kein eigener Anbieterstatus übernommen.
+
+  - id: cloudflare-workers-ai
+    provider_key: cloudflare
+    anbieter: Cloudflare
+    produkt: Workers AI (OpenAI-kompatibler Endpunkt)
+    version: unbekannt
+    modell: "@cf/openai/gpt-oss-120b"
+    zweck: text
+    rolle: anbieter
+    in_verkehr_gebracht_am: unbekannt
+    einsatz: ja
+    anbieterauskunft: offen
+    hinweis: >
+      Dritter Hoster der OpenAI-Bahn; tägliches Neuronen-Kontingent.
+      Cloudflare ist zugleich Hosting-Anbieter des Assistenten-Workers –
+      das ist Infrastruktur, nicht die Modell-Rolle.
+
+  - id: google-gemini
+    provider_key: gemini
+    anbieter: Google
+    produkt: Gemini API (Gratis-Tier)
+    version: unbekannt
+    modell: gemini-3-flash-preview
+    zweck: text
+    rolle: anbieter
+    in_verkehr_gebracht_am: unbekannt
+    einsatz: ja
+    anbieterauskunft: offen
+    hinweis: >
+      Erster Gliedpunkt der Faktenprüfungs-Kette (Gegenprobe mit anderem
+      Modellhaus), sonst Fallback in den Textketten.
+
+  # ---- Sprachausgabe -------------------------------------------
+  - id: elevenlabs-multilingual-v2
+    provider_key: elevenlabs
+    anbieter: ElevenLabs
+    produkt: ElevenLabs Studio (Multilingual v2)
+    version: Modell eleven_multilingual_v2, Stimme „Adam" (pNInz6obpgDQGcFmaJgB)
+    modell: eleven_multilingual_v2
+    zweck: ton
+    rolle: anbieter
+    in_verkehr_gebracht_am: unbekannt
+    einsatz: ja
+    anbieterauskunft: offen
+    hinweis: >
+      Premium-Primärpfad der Studio-Tonspuren. Greift nur bei gesetztem
+      ELEVENLABS_API_KEY; ohne Schlüssel fällt die Kette weiter ab, es entsteht
+      kein Stumm-Schalter.
+
+  - id: microsoft-edge-neuralstimmen
+    provider_key: edge
+    anbieter: Microsoft (Edge Read-Aloud-Endpunkt)
+    produkt: Edge-Neuralstimmen, angebunden über das Open-Source-Paket edge-tts
+    version: edge-tts 7.4.2 (Client), Stimmenprofile je Artikel
+    modell: de-DE-ConradNeural / de-DE-FlorianMultilingual / de-DE-KillianNeural
+    zweck: ton
+    rolle: anbieter
+    in_verkehr_gebracht_am: unbekannt
+    einsatz: ja
+    anbieterauskunft: offen
+    hinweis: >
+      Kostenloser Fallback ohne Key. „Microsoft" ist hier als Anbieter der
+      Stimme benannt, nicht als Betreiber des Repos; edge-tts ist ein
+      Drittpaket und belegt für sich genommen keine Microsoft-Zusage.
+
+  - id: piper-lokal
+    provider_key: piper
+    anbieter: Piper (Open-Source-Projekt, lokale Inferenz)
+    produkt: Piper TTS, lokale ONNX-Stimme
+    version: piper-tts 1.9.0 (Pin in requirements-tts.txt)
+    modell: de_DE-thorsten-high / en_US-lessac-high
+    zweck: ton
+    rolle: betreiber
+    in_verkehr_gebracht_am: unbekannt
+    einsatz: ja
+    anbieterauskunft: offen
+    hinweis: >
+      Offline-Notnagel: Es verlässt das Gerät nicht. Als „Anbieter" ist
+      damit das eigene Deployment gemeint; die Stimme ist ein Drittanbieter-
+      Artefakt ohne API-Aufruf. Eigene Anbieterrolle hier bewusst gesondert
+      geprüft, nicht automatisch dem Modellhersteller zugeschrieben.
+
+  # ---- Bilder ---------------------------------------------------
+  - id: cover-renderer-v3
+    anbieter: eigene Software (kein externer Anbieter)
+    produkt: Deterministischer Cover-Renderer (generate_covers.py)
+    version: renderer-v3 (DESIGN_VERSION = 3)
+    modell: keine – regelbasiertes Rendering mit Pillow
+    zweck: bild
+    ki_generativ: nein
+    rolle: betreiber
+    in_verkehr_gebracht_am: unbekannt
+    einsatz: ja
+    anbieterauskunft: offen
+    hinweis: >
+      Kein generatives Bildmodell. Pixelgleichheit zu einem frischen Render ist
+      am 13.11.2026 für 132 von 132 Covern gemessen; der Nachweis ist
+      `cover.ki_pruefung` im Frontmatter plus die Reproductions-Wache. Ein
+      „algorithmicMedia"-Beleg ist Herkunftsangabe, kein Anbieternachweis.
+
+  # ---- Assistenten-Oberfläche -----------------------------------
+  - id: assistant-worker
+    anbieter: eigene Software (Cloudflare Worker)
+    produkt: KI-Assistent /chat (clientseitiges Widget)
+    version: Cloudflare-Worker im Repository (worker.js)
+    modell: nutzt die vier Text-Provider oben (groq → nvidia → cloudflare → gemini)
+    zweck: assistent
+    rolle: betreiber
+    in_verkehr_gebracht_am: unbekannt
+    einsatz: nein
+    anbieterauskunft: offen
+    hinweis: >
+      Das Widget bleibt aus, solange in hugo.toml kein kiAssistentEndpoint
+      gesetzt ist (Stand 2026-12-15: nicht gesetzt). Damit ist heute kein
+      Chatverkehr aktiv; die Anbieterauskunft für die vier Ketten gilt für
+      den Tag der Aktivierung mit. Die Art.-50-Abs.-1-Offenlegung im Dialogkopf
+      ist bereits eingebaut und wechselt mit dem Endpoint mit.

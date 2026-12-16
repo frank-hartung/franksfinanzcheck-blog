@@ -13,6 +13,46 @@ Auch extern erstellte Assets und Coding-Agenten erfassen. Unbekannt bleibt offen
 Keine Tokens, Prompts mit personenbezogenen Daten oder Vertragsgeheimnisse
 ins Repository schreiben.
 
+### 1.1 Dauerhafte Inventur statt Einmalliste
+
+Zwei Artefakte halten diese Aufzählung dauerhaft gegen den Code, statt sie
+bei jeder Prüfung von Hand neu zu lesen:
+
+**Systemregister** – `data/ki_systeme.yaml`. Eine Zeile je System mit
+`id`, Anbieter, Produkt, Version, Modell, Zweck (`text`/`bild`/`ton`/`assistent`),
+Rolle (`betreiber`/`anbieter`/`beides`/`inverkehr`), Inverkehrbringen, Einsatz
+und Auskunftsstand (`offen`/`angefragt`/`eingetroffen`/`bestaetigt`) samt
+Nachweis (`datei` + `sha256`). Das Gate `python3 scripts/ki_systemregister.py
+--gate` gleicht die Einträge mit `llm_client.PROVIDERS`, dem Worker unter
+`cloudflare/ki-assistent/` und `ff_voice_backends.ENGINE_ORDER` ab. Ein im Code laufender Anbieter ohne
+Zeile ist ein Befund. Die Rückrichtung – ein Eintrag, der sich auf ein System
+bezieht, das es im Code nicht gibt – ist bewusst keine harte Prüfung: Die
+Registerzeile „in_verkehr_gebracht_am" darf offen sein, und ein Eintrag darf
+ein geplanter Einsatz benennen, solange `einsatz` das sagt.
+Das Register belegt **keine** Anbietertreu – es hält fest, was im Einsatz ist und
+welche Frage noch offen ist.
+
+**Angebotsprotokoll** – `data/ki_angebotsprotokoll.jsonl`, eine JSON-Zeile je
+Anbieteraufruf, geschrieben von `scripts/llm_client.py` (Chat und Transkription)
+und `scripts/ff_voice_audio.py` (Tonspur). Erhalten bleiben Zeitstempel (UTC),
+Zweck, Anbieter, Modell sowie SHA-256 und Länge von Prompt und Antwort. Es stehen
+**keine** Inhalte, keine Prompts und keine personenbezogenen Rohdaten darin;
+das ist zugleich Datenschutz- und Wahrheitsregel. Damit wird sichtbar, welcher
+Gliedpunkt der Fallback-Kette im konkreten Lauf tatsächlich geantwortet hat –
+etwas, das ein Modellname in einer Konfiguration nicht leisten kann. Der
+Strukturcheck `python3 scripts/ki_angebotsprotokoll.py --gate` beanstandet
+unbekannte Anbieter, doppelte Einträge, Zeitstempel ohne UTC sowie Felder, die
+Inhalte duplizieren würden.
+
+Beide Prüfungen laufen im Deploy und in der Provenienz-Wache mit; die
+Anbieterauskunft selbst wird weiterhin nur über §1-Artefakte erfasst und nie aus
+Code abgeleitet. Der Antwortbogen der unten stehenden Vorlage wird je System mit
+`python3 scripts/ki_systemregister.py --brief <id>` erzeugt – er füllt Anbieter,
+Produkt, Version und Modell aus der Registerzeile, statt sie von Hand
+abzutippen und dabei zu verändern. Bei einem deterministischen Renderer oder
+einem noch nicht aktiven System nennt `--brief` stattdessen den ehrlichen
+Hinweis, dass keine Anfrage fällig ist.
+
 **Inventur-Start, 01.12.2026 (Quellstand, kein Produktionsnachweis):**
 
 | Bereich | Anhaltspunkt im Repository | Was noch fehlt |
@@ -315,6 +355,16 @@ die vollständige Wirkung auf Fremdplattformen oder die Anbieterpflicht.
 
 ## 4. Live-Abnahme nach Integration
 
+Die HTTP-prüfbaren Teile von Abschnitt 4 lassen sich reproduzierbar messen:
+`python3 scripts/ki_live_abnahme.py --basis https://franksfinanzcheck.de
+--artikel <pfad-der-ki-seite> [--audio <url>]`. Der Lauf schreibt Tabelle und
+Zeitstempel; `--json` liefert dieselbe Fassung für `live.md`. Er meldet
+`erfuellt`, `offen`, `nicht_pruefbar` oder `fehler` pro Prüfung und bricht bei
+einer nicht erreichbaren Basis mit Exit 2 ab. Browser-Ebenen (Screenreader,
+hell/dunkel, Kontrast, Pinterest-Plattform, Assistent-Dialog) bleiben
+Handarbeit und werden als „nicht_pruefbar" ausgewiesen – ein fehlender Status
+ist keine bestandene Prüfung.
+
 1. Integritäts-Lock und dokumentierte Betreiberfreigabe prüfen; bei späteren
    Kernänderungen ist eine erneute bewusste Freigabe erforderlich. Erfolgreiches
    offizielles Pages-Deployment und ausgelieferte Revision prüfen; ein grüner
@@ -467,6 +517,18 @@ fachkundige Prüfung bleibt vorbehalten.
    Der Ordner ist Dokumentation, kein Hugo-Content. Jeder Dateihash bindet nur
    diese Dateien, nicht die Wahrheit einer Behauptung darin.
 
+   Das Laufprotokoll (`data/ki_angebotsprotokoll.jsonl`) kann als zusätzliche
+   Anlage beigefügt werden – es enthält ausschließlich SHA-256-Werte und
+   Längen, also keine Inhalte und keine personenbezogenen Rohdaten. Es belegt
+   für den jeweiligen Zeitraum, welcher Gliedpunkt der Fallback-Kette beantwortet
+   hat. Es ersetzt weder die schriftliche Anbieterauskunft aus §1 noch die
+   Bild- oder Ton-Nachweise; es beantwortet eine andere Frage („wer hat
+   geliefert") und darf im Manifest nicht als Anbieternachweis geführt werden.
+   Erzeugt wird die Anlage mit `python3 scripts/ki_angebotsprotokoll.py --snapshot
+   docs/ki-vo-abschluss/laufprotokoll-<fenster>.jsonl`; der Befehl kopiert nur bei
+   sauberem Gate-Stand und weigert sich, eine bestehende Datei zu überschreiben.
+   Das Vorgehen ist als Betreiber-Entscheidung dokumentiert (docs/ENTSCHEIDUNG-KI-VO-BESTAND-2026-12-15.md).
+
 ### 5.2 Belegmanifest und ausdrückliche Freigabe
 
 Die Datei `docs/ki-vo-abschluss/abschluss.json` **erst nach wirklicher Prüfung**
@@ -523,6 +585,15 @@ Manifest. Deren Datei-SHA danach im Manifest eintragen. Ändert sich ein
 Bündelfeld, muss die Freigabe neu geprüft und erteilt werden. Die
 formale Hashprüfung kann die Echtheit der Unterlagen oder die fachliche
 Beurteilung nicht feststellen.
+
+Bevor das Manifest zur Ablage kommt, lohnt ein mechanischer Gegencheck:
+`python3 scripts/ki_manifest_pruefung.py --manifest
+docs/ki-vo-abschluss/abschluss.json`. Er prüft Pflichtfelder, Rollen, die
+900.000-Byte-Grenze und den SHA-256 jeder referenzierten Datei, die UTC-Form
+der Zeitstempel, die Reihenfolge Live-Abnahme → Freigabe sowie die Bindung von
+`buendel_sha256` und GitHub-Login. Ein grüner Lauf heißt „das Manifest ist
+konsistent", nicht „die Freigabe ist erteilt" – der Prüfumfang endet an der
+Hash-Bindung.
 
 ### 5.3 Review und Workflow
 
