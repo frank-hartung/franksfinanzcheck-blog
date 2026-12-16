@@ -589,7 +589,11 @@ Beurteilung nicht feststellen.
 Für die Freigabe selbst gibt es eine Vorlage unter
 `docs/ki-vo-abschluss/FREIGABE-VORLAGE.md`: Sie hält fest, was geprüft werden
 muss, was bewusst nicht behauptet wird und wo die Unterschrift einsetzt
-(Bündel-Hash, Konto, UTC-Zeitpunkt). Vorher zeigt ein Reifegrad-Bericht den
+(Bündel-Hash, Konto, UTC-Zeitpunkt). Die übrigen Schritte derselben Sequenz —
+Briefe erzeugen, Antworten eintragen, Live-Lauf, Snapshot, Manifest, Gegencheck,
+Kopieren der Vorlage und erneutes Prüfen — sind in
+`docs/ki-vo-abschluss/ANLEITUNG-SCHRITT-FUER-SCHRITT.md` durchgehend
+aufgeschrieben. Vorher zeigt ein Reifegrad-Bericht den
 Stand: `python3 scripts/ki_abschluss_roestung.py` – er meldet jede
 Vorbedingung (`Register`, `schriftliche Auskunft`, `live.md`, Laufprotokoll,
 `abschluss.json`, `freigabe.md`) als erfüllt oder offen und bricht mit Exit 1
@@ -708,6 +712,13 @@ Betreiber ohne Spezialwissen sofort, ob ein Anbieterwechsel im Code
 Empfohlen wird ein Lauf nach jedem Deploy sowie bei Änderungen an
 `llm_client.py`, `ff_voice_backends.py`, `cloudflare/ki-assistent/worker.js` oder
 `data/ki_transportweg.yaml`.
+
+Die Reihenfolge von Bereitschaft, Anbieterauskunft, Live-Abnahme, Manifest,
+Freigabe und Workflow-Start ist als durchgehende Wegbeschreibung für Betreiber
+ohne Spezialwissen dokumentiert: `docs/ki-vo-abschluss/ANLEITUNG-SCHRITT-FUER-SCHRITT.md`.
+Sie führt durch die Befehle, benennt die drei menschlichen Schritte und sagt an
+jeder Stelle, welches Ergebnis ein Werkzeug liefert und was davon ausdrücklich
+**nicht** gilt.
 
 Drei Schritte bleiben menschlich – sie sind Beleg- und Entscheidungsakte, keine
 Wartung, und kein Test kann sie ersetzen:
