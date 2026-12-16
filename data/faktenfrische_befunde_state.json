@@ -1,11 +1,11 @@
 {
-  "erzeugt": "2026-12-16T00:55:52Z",
+  "erzeugt": "2026-12-16T01:36:33Z",
   "stichtag": "2026-12-16",
   "offen": 377,
   "seiten": 94,
   "live_seiten": 39,
   "live_befunde": 100,
-  "ueberholt": 201,
+  "ueberholt": 203,
   "ohne_fassung": 10,
   "seite_fehlt": 0,
   "entfallen": 3,
@@ -2320,6 +2320,28 @@
       "nicht_entscheidbar_grund": ""
     },
     {
+      "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
+      "id": "2d1ad5d25bcd65c8d97e",
+      "typ": "praezision",
+      "text": "Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien oder einer Vergleichsmetrik.",
+      "beleg": "",
+      "alter_tage": 2,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
+      "id": "e7c56c7e5d7324a7324d",
+      "typ": "luecke",
+      "text": "Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustregel ohne Quellenbeleg oder Datengrundlage angeführt.",
+      "beleg": "",
+      "alter_tage": 2,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
       "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
       "id": "2e8b229840c150f5dc0d",
       "typ": "praezision",
@@ -3864,28 +3886,6 @@
       "id": "e7cc7f311e7496ef0a40",
       "typ": "praezision",
       "text": "Ein hocheffizientes Gerät der Klasse A kostet im Laden oft mehr als ein Modell der Kategorie C oder D.",
-      "beleg": "",
-      "alter_tage": 2,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
-      "id": "2d1ad5d25bcd65c8d97e",
-      "typ": "praezision",
-      "text": "Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien oder einer Vergleichsmetrik.",
-      "beleg": "",
-      "alter_tage": 2,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
-      "id": "e7c56c7e5d7324a7324d",
-      "typ": "luecke",
-      "text": "Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustregel ohne Quellenbeleg oder Datengrundlage angeführt.",
       "beleg": "",
       "alter_tage": 2,
       "fassung_status": "aktuell",
