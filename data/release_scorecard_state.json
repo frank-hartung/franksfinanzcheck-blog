@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T21:27:05Z",
-  "modus": "kandidaten",
-  "commit": "2bcbff724583212168e924bb4af52be311521ba7",
+  "generated_at": "2026-12-16T01:04:59Z",
+  "modus": "live",
+  "commit": "b4cf3b45fb9344bf4e9c2fda8f61f729852deae4",
   "kapazitaet": {
-    "stichtag": "2026-12-15",
-    "basis": "2026-12-15",
+    "stichtag": "2026-12-16",
+    "basis": "2026-12-16",
     "projiziert": false,
-    "artikel": 170,
-    "faellig": 19,
-    "ueberfaellig": 10,
-    "ueberfaellig_max_tage": 1,
+    "artikel": 171,
+    "faellig": 20,
+    "ueberfaellig": 11,
+    "ueberfaellig_max_tage": 2,
     "naechste_frist": {
-      "slug": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
-      "frist": "2026-12-16",
+      "slug": "2026-10-21-mietwagen-fallen-im-urlaub-vermeiden",
+      "frist": "2026-12-17",
       "restlaufzeit": 1
     },
-    "budget": 19,
+    "budget": 20,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 19.0,
-    "bedarf_je_tag": 4.078,
-    "bedarf_je_woche": 28.5,
-    "deckung_prozent": 465.9,
+    "kapazitaet_je_tag": 20.0,
+    "bedarf_je_tag": 4.089,
+    "bedarf_je_woche": 28.6,
+    "deckung_prozent": 489.1,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 10,
+    "verletzungen_alt": 11,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -35,8 +35,8 @@
         "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
         "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
         "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-16",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -44,8 +44,8 @@
         "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
         "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-16",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -53,8 +53,8 @@
         "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
         "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-16",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -62,8 +62,8 @@
         "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
         "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-16",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -71,8 +71,8 @@
         "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
         "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
         "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-16",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -80,8 +80,8 @@
         "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
         "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-16",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -89,8 +89,8 @@
         "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
         "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
         "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-16",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -98,8 +98,8 @@
         "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
         "titel": "Internet-Flats vergleichen: Was kostet der Anschluss",
         "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-16",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -107,7 +107,16 @@
         "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
         "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
         "frist": "2026-12-14",
-        "tag": "2026-12-15",
+        "tag": "2026-12-16",
+        "tage_zu_spaet": 2,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
+        "titel": "Kostenloses Girokonto ohne Gebühren finden",
+        "frist": "2026-12-15",
+        "tag": "2026-12-16",
         "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
@@ -116,18 +125,18 @@
         "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
         "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-15",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-16",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       }
     ],
-    "offen_im_horizont": 170,
+    "offen_im_horizont": 171,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-14",
+      "bis": "2027-04-15",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -135,10 +144,10 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 10
+      "rueckstand_verletzungen": 11
     },
     "sockel": 12,
-    "empfohlenes_budget": 19,
+    "empfohlenes_budget": 20,
     "empfehlung_erreicht": true,
     "hartes_limit": 23,
     "spitze_geprueft": 51
@@ -194,6 +203,20 @@
       "anzahl": 39
     },
     {
+      "check": "F1-faktenfrische",
+      "dimension": "faktenalter",
+      "wirkung": "blockiert",
+      "entscheidung": "auto",
+      "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
+      "artikel": [
+        "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+        "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
+        "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
+        "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
+      ],
+      "anzahl": 4
+    },
+    {
       "check": "T5-lesbarkeit",
       "dimension": "technik",
       "wirkung": "blockiert",
@@ -208,15 +231,15 @@
       "anzahl": 4
     },
     {
-      "check": "F1-faktenfrische",
-      "dimension": "faktenalter",
-      "wirkung": "blockiert",
+      "check": "T1w-zeichenlaenge-optimum",
+      "dimension": "technik",
+      "wirkung": "warnung",
       "entscheidung": "auto",
-      "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
+      "quelle": "scripts/check_length.py (Status unter-/ueber-optimum)",
       "artikel": [
-        "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
-        "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
-        "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten"
+        "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
+        "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
+        "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
       ],
       "anzahl": 3
     },
@@ -229,18 +252,6 @@
       "artikel": [
         "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
         "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor"
-      ],
-      "anzahl": 2
-    },
-    {
-      "check": "T1w-zeichenlaenge-optimum",
-      "dimension": "technik",
-      "wirkung": "warnung",
-      "entscheidung": "auto",
-      "quelle": "scripts/check_length.py (Status unter-/ueber-optimum)",
-      "artikel": [
-        "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
-        "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp"
       ],
       "anzahl": 2
     },
@@ -268,23 +279,23 @@
     }
   ],
   "befundlage": {
-    "offen": 361,
-    "seiten": 96,
-    "live_befunde": 98,
+    "offen": 377,
+    "seiten": 94,
+    "live_befunde": 100,
     "live_seiten": 39,
-    "ueberholt": 219,
+    "ueberholt": 201,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 46,
+    "aeltester_tage": 47,
     "frist_tage": 14,
-    "ueber_frist": 192,
+    "ueber_frist": 189,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
       "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 3,
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 2,
       "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 1,
-      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 9,
+      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 11,
       "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 4,
       "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 3,
       "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 2,
@@ -565,13 +576,13 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "5769c3c4a5d0d1633494 (praezision): Elementarschutz ist oft ein extra Baustein.; 7890acbc296922e688ac (praezision): Die Deklaration als \"wichtigste Vergleichsregel\" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.; 801e27d72e94324054bb (praezision): Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert"
+          "detail": "3c00a2866c1ae39221a6 (luecke): Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Schutz gegen Elementarschäden wie Hochwasser oder Starkregen.; 5769c3c4a5d0d1633494 (praezision): Elementarschutz ist oft ein extra Baustein.; 7890acbc296922e688ac (praezision): Die Deklaration als \"wichtigste Vergleichsregel\" ist ein unbelegtes Pauschal"
         }
       ]
     },
@@ -673,7 +684,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "c2b196466b1303201f57342da68377f16a7a049e1aa7584e5d41ace7fd23e481",
+      "sha256": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1228,7 +1239,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "RD1-duplikate",
@@ -1547,7 +1558,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2053,7 +2064,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
@@ -2084,7 +2095,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
@@ -2096,12 +2107,12 @@
     },
     "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": {
       "sha256": "c3c714f4d4d584e8790580bd63d6e8c3aa9c2a1f656ea555b5156796f02149d1",
-      "urteil": "warnung",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "warnung",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -2111,6 +2122,12 @@
       "naechste_pruefung": "2026-12-16",
       "siegel_drift": "unverändert",
       "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
