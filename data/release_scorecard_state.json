@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T15:57:29Z",
-  "modus": "live",
-  "commit": "c560681ab286abb1bdafeb81fabba20477414e36",
+  "generated_at": "2026-12-16T20:29:20Z",
+  "modus": "kandidaten",
+  "commit": "a79bea244175147c7b58760c94d59b96e65cfafe",
   "kapazitaet": {
     "stichtag": "2026-12-16",
     "basis": "2026-12-16",
     "projiziert": false,
     "artikel": 172,
-    "faellig": 21,
+    "faellig": 20,
     "ueberfaellig": 11,
     "ueberfaellig_max_tage": 2,
     "naechste_frist": {
@@ -16,12 +16,12 @@
       "frist": "2026-12-17",
       "restlaufzeit": 1
     },
-    "budget": 21,
+    "budget": 20,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 21.0,
+    "kapazitaet_je_tag": 20.0,
     "bedarf_je_tag": 4.111,
     "bedarf_je_woche": 28.8,
-    "deckung_prozent": 510.8,
+    "deckung_prozent": 486.5,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -147,7 +147,7 @@
       "rueckstand_verletzungen": 11
     },
     "sockel": 12,
-    "empfohlenes_budget": 21,
+    "empfohlenes_budget": 20,
     "empfehlung_erreicht": true,
     "hartes_limit": 23,
     "spitze_geprueft": 52
@@ -279,23 +279,23 @@
     }
   ],
   "befundlage": {
-    "offen": 377,
-    "seiten": 94,
-    "live_befunde": 100,
+    "offen": 398,
+    "seiten": 98,
+    "live_befunde": 108,
     "live_seiten": 39,
     "ueberholt": 203,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 47,
     "frist_tage": 14,
-    "ueber_frist": 189,
+    "ueber_frist": 178,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
-      "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 3,
+      "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 6,
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 2,
       "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 1,
-      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 11,
+      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 16,
       "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 4,
       "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 3,
       "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 2,
@@ -402,7 +402,7 @@
       ]
     },
     "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": {
-      "sha256": "86316b3dcb06c74587579e800f5363ae894253ad334298b28ecb2476e3c249e4",
+      "sha256": "07b6b3098e007aeca14f7556ae084c2f6a9e7edd7f8a353cf20e7db72e2f7b9d",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -416,13 +416,13 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "30caa57be394afb62947 (luecke): Für den angeführten BDEW-Durchschnittspreis von 11,93 Cent/kWh fehlt in den Recherche-Fundstellen ein entsprechender Beleg.; 32a3ea879f2cf126b3a7 (luecke): Der Artikel lässt den in der Quelle explizit genannten Regulierungsrahmen der 'Unternehmenspflichten' unerwähnt, der für den Schutz der Verbraucher beim Anbieterwechsel zentral ist.; c583efe1ce02df3ca2d7 (luecke):"
+          "detail": "30caa57be394afb62947 (luecke): Für den angeführten BDEW-Durchschnittspreis von 11,93 Cent/kWh fehlt in den Recherche-Fundstellen ein entsprechender Beleg.; 32a3ea879f2cf126b3a7 (luecke): Der Artikel lässt den in der Quelle explizit genannten Regulierungsrahmen der 'Unternehmenspflichten' unerwähnt, der für den Schutz der Verbraucher beim Anbieterwechsel zentral ist.; 58c4402b0ff3bc45d5cc (luecke):"
         }
       ]
     },
@@ -582,7 +582,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "3c00a2866c1ae39221a6 (luecke): Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Schutz gegen Elementarschäden wie Hochwasser oder Starkregen.; 5769c3c4a5d0d1633494 (praezision): Elementarschutz ist oft ein extra Baustein.; 7890acbc296922e688ac (praezision): Die Deklaration als \"wichtigste Vergleichsregel\" ist ein unbelegtes Pauschal"
+          "detail": "0b56f83262a9287aa88a (luecke): wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann; 271a1deaa6d916cbdf35 (luecke): alter Standardtarif ... 580 € | günstiger Basistarif ... 285 € | starker Tarif ... 395 € | teurer Filialtarif ... 735 €; 3079351263f58920fe35 (praezision): Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein; 3c00a2866c1ae39221a6 (lu"
         }
       ]
     },
@@ -684,7 +684,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
+      "sha256": "c2b196466b1303201f57342da68377f16a7a049e1aa7584e5d41ace7fd23e481",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -698,7 +698,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": {
@@ -1239,7 +1239,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "RD1-duplikate",
@@ -1558,7 +1558,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2205,7 +2205,7 @@
       "checks": []
     },
     "2026-11-10-wlan-frust-loesen-so-findest-du-den-besten-router-standort": {
-      "sha256": "8fe0c01f8a48678bf4b68ceec1be87a438b71888adf6b2ef959560097c9ee922",
+      "sha256": "04fc3bd106d4f49630f90ac6ba4a470f24fc569f5109ef891397597f9ca89e43",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2219,7 +2219,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein": {
@@ -2363,7 +2363,7 @@
       "checks": []
     },
     "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": {
-      "sha256": "5b96e279b172b48cc75bc38b14c51200912b96a2663cbf3db86de18b3e250ff2",
+      "sha256": "ff41fc54400ff5d22259e0ceaf1eb5a6254ea05308293a1478af8fd3ef92a272",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2377,7 +2377,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     }
   }
