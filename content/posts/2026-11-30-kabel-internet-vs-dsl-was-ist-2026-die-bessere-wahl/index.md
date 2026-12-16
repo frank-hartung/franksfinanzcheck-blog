@@ -64,22 +64,22 @@ Die Rechnung im Monat besteht aus vielen Teilen. Oft lockt nur der kleine Preis 
 | Extras | 10 € pro Monat (optional) | 8 € pro Monat (optional) |
 
 **Rechenbeispiel für Kabel-Internet:**
-Du wählst ein Paket für 30 Euro im Monat. Die Gebühr für den Start liegt bei 100 Euro. Das Gerät kostet 5 Euro Miete im Monat. Die Laufzeit beträgt 24 Monate.
-1. Preis für 24 Monate: 30 Euro x 24 = 720 Euro.
-2. Miete für das Gerät: 5 Euro x 24 = 120 Euro.
-3. Gebühr für den Start: 100 Euro.
-Gesamte Kosten: 720 + 120 + 100 = 940 Euro.
-Preis pro Monat im Schnitt: 940 Euro / 24 Monate = 39,17 Euro.
+Du wählst ein Paket für 30 € im Monat. Die Gebühr für den Start liegt bei 100 €. Das Gerät kostet 5 € Miete im Monat. Die Laufzeit beträgt 24 Monate.
+1. Preis für 24 Monate: 30 € x 24 = 720 €.
+2. Miete für das Gerät: 5 € x 24 = 120 €.
+3. Gebühr für den Start: 100 €.
+Gesamte Kosten: 720 + 120 + 100 = 940 €.
+Preis pro Monat im Schnitt: 940 € / 24 Monate = 39,17 €.
 
 **Rechenbeispiel für DSL:**
-Hier zahlst du 28 Euro im Monat. Die Gebühr für den Start liegt bei 80 Euro. Das Gerät kostet 4 Euro Miete. Die Laufzeit beträgt ebenfalls 24 Monate.
-1. Preis für 24 Monate: 28 Euro x 24 = 672 Euro.
-2. Miete für das Gerät: 4 Euro x 24 = 96 Euro.
-3. Gebühr für den Start: 80 Euro.
-Gesamte Kosten: 672 + 96 + 80 = 848 Euro.
-Preis pro Monat im Schnitt: 848 Euro / 24 Monate = 35,33 Euro.
+Hier zahlst du 28 € im Monat. Die Gebühr für den Start liegt bei 80 €. Das Gerät kostet 4 € Miete. Die Laufzeit beträgt ebenfalls 24 Monate.
+1. Preis für 24 Monate: 28 € x 24 = 672 €.
+2. Miete für das Gerät: 4 € x 24 = 96 €.
+3. Gebühr für den Start: 80 €.
+Gesamte Kosten: 672 + 96 + 80 = 848 €.
+Preis pro Monat im Schnitt: 848 € / 24 Monate = 35,33 €.
 
-Der Unterschied liegt bei fast vier Euro im Monat. Auf zwei Jahre sparst du so 92 Euro. **Faustregel:** Eine kleine Differenz beim Preis pro Monat täuscht oft. Hohe Kosten am Anfang treiben den Preis im Schnitt nach oben. Rechne daher immer die gesamte Summe für zwei Jahre aus.
+Der Unterschied liegt bei fast vier Euro im Monat. Auf zwei Jahre sparst du so 92 €. **Faustregel:** Eine kleine Differenz beim Preis pro Monat täuscht oft. Hohe Kosten am Anfang treiben den Preis im Schnitt nach oben. Rechne daher immer die gesamte Summe für zwei Jahre aus.
 
 ## Vertragsbedingungen und flexibilität
 
