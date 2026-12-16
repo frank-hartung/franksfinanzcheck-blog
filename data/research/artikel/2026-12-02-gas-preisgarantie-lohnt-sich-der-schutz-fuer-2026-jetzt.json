@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
   "titel": "Gas Preisgarantie: Lohnt sich der Schutz für 2026 jetzt?",
-  "erzeugt": "2026-12-16 00:44 UTC",
+  "erzeugt": "2026-12-16 15:36 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -30,19 +30,6 @@
     }
   },
   "treffer": [
-    {
-      "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
-      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html",
-      "datum": "",
-      "quelle": "Bundesnetzagentur – Pressemitteilungen",
-      "kanal": "rss",
-      "auszug": "",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
-      "rang": 9,
-      "zitierbar": true
-    },
     {
       "titel": "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün",
       "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen",
@@ -99,33 +86,33 @@
   "befunde": [
     {
       "typ": "praezision",
-      "text": "Eine Preisgarantie bietet keine verlässliche Sicherheit vor plötzlichen Lieferstopps; Anbieter wie 'grüüün' stellten die Belieferung trotz 10-jähriger Garantie kurzfristig ein.",
-      "stelle": "In einer Welt schwankender Rohstoffpreise bietet dir ein fester Preis pro Kilowattstunde mentale Entlastung.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Die Warnung vor der Grundversorgung ignoriert ein massives Wissensdefizit: Laut Erhebungen kennen 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht.",
-      "stelle": "Die frühzeitige Prüfung der Vertragslaufzeiten verhindert teure Verlängerungen in der Grundversorgung.",
+      "text": "Die suggerierte Sicherheit einer Preisgarantie ist lückenhaft; Anbieter können die Belieferung trotz langjähriger Garantien kurzfristig einstellen (Fall 'grüüün').",
+      "stelle": "In einer Welt schwankender Rohstoffpreise bietet dir ein fester Preis pro Kilowattstunde mentale Entlastung. Du weißt genau, welcher Betrag für deinen Verbrauch fällig wird.",
       "beleg": ""
     },
     {
       "typ": "praezision",
-      "text": "Die pauschale Aussage zur Weitergabe von Kosten ist unpräzise, da Gerichte Preiserhöhungen trotz Preisgarantie (z. B. bei ExtraEnergie) bereits für unzulässig erklärt haben.",
-      "stelle": "Steigen hingegen staatliche Steuern, Abgaben oder die Netzentgelte, darf der Versorger diese Erhöhungen oft an dich weitergeben.",
+      "text": "Die pauschale Aussage, Preiserhöhungen bei Umlagen seien zulässig, ignoriert aktuelle Rechtsprechung; das OLG Hamm erklärte solche Erhöhungen bei ExtraEnergie für unzulässig.",
+      "stelle": "In diesem Fall dürfen Erhöhungen der Mehrwertsteuer, der CO2-Abgabe oder anderer staatlicher Umlagen an dich weitergegeben werden.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Für die Markttransparenz und Datenerhebung hat die Bundesnetzagentur die neue Festlegung HEDWIG erlassen, die bei der Beurteilung der Marktabdeckung von Plattformen relevant ist.",
-      "stelle": "Wichtig ist, dass du neutrale Plattformen nutzt, die eine breite Marktabdeckung bieten.",
+      "text": "Der Artikel vernachlässigt die mangelnde Transparenz für Verbraucher; laut vzbv-Gutachten kennen 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht.",
+      "stelle": "Die Grundversorgung ist gesetzlich verpflichtet, jeden zu beliefern, kann jedoch teurer sein als andere Tarife.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Statt vager 'Expertenbeobachtungen' sollte die neue Festlegung 'HEDWIG' der Bundesnetzagentur zur systematischen Erhebung von Marktdaten als Referenz dienen.",
+      "stelle": "Viele Experten beobachten, dass diese Entgelte tendenziell steigen. Eine Preisgarantie, die nur den Energiekostenanteil fixiert, lässt diese Flanke offen.",
       "beleg": ""
     }
   ],
   "fehler": [
     "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
   ],
-  "fassung_sha256": "505b62a655777b7acaefe0a033312842f9bb9c4766b3d1e74123da911204e0b1",
-  "text_sha256": "53ea8caff0792f0b293a46b12ed54c84c70331de1f428cfb7ffce0a8a16821ba",
+  "fassung_sha256": "0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1",
+  "text_sha256": "1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a",
   "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

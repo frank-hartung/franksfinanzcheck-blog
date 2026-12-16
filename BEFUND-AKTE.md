@@ -2,18 +2,18 @@
 
 _Stand 2026-12-16 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**377 offene Befunde auf 94 Seiten · davon 39 Live-Seiten mit 100 Befunden · ältester 47 Tage · Frist 14 Tage.**
+**395 offene Befunde auf 98 Seiten · davon 39 Live-Seiten mit 105 Befunden · ältester 47 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 377 |
-| Seiten betroffen | 94 (davon live: 39) |
-| Text seit dem Befund geändert | 203 |
+| Offene Befunde | 395 |
+| Seiten betroffen | 98 (davon live: 39) |
+| Text seit dem Befund geändert | 195 |
 | Altbestand ohne Fassungs-Hash | 10 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
 | Entfallen (Beitrag entfernt, s. data/faktenfrische_entfernt.yaml) | 3 |
-| Über der Frist (14 Tage) | 189 |
-| In Eskalation (21 Tage) | 143 |
+| Über der Frist (14 Tage) | 178 |
+| In Eskalation (21 Tage) | 139 |
 
 > 🤖 **KI-Autopilot aktiv (seit 06.12.2026) – hier ist nichts für dich zu tun.** `scripts/f4_autopilot.py` arbeitet diese Liste täglich ab (Workflow „Faktenfrische (Bestand)“, Entscheider „KI-Autopilot“). Die Anleitung unten gilt nur, wenn du freiwillig selbst entscheiden willst oder in `data/betriebsmodell.yaml` den Altmodus einschaltest.
 
@@ -35,7 +35,7 @@ _Stand 2026-12-16 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 213 von 377 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 205 von 395 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -565,7 +565,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden c5f8ad70e876aa5dc07
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f93c9b2ca81b485fbc4a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · **LIVE** (blockiert) · Risikoklasse hoch · 11 Befund(e)
+### `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · **LIVE** (blockiert) · Risikoklasse hoch · 16 Befund(e)
 
 Datei: `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/index.md`
 
@@ -580,7 +580,12 @@ Datei: `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-ac
 | `e123244a63264d09c1c0` | luecke | 3 T | Text unverändert seit dem Befund | Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren versichert. | – |
 | `5769c3c4a5d0d1633494` | praezision | 2 T | Text unverändert seit dem Befund | Elementarschutz ist oft ein extra Baustein. | – |
 | `a68e23b0ffab97e91916` | luecke | 2 T | Text unverändert seit dem Befund | Standard sind meist Feuer, Leitungswasser, Sturm und Hagel. | – |
+| `0b56f83262a9287aa88a` | luecke | 0 T | Text unverändert seit dem Befund | wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann | – |
+| `271a1deaa6d916cbdf35` | luecke | 0 T | Text unverändert seit dem Befund | alter Standardtarif ... 580 € \| günstiger Basistarif ... 285 € \| starker Tarif ... 395 € \| teurer Filialtarif ... 735 € | – |
+| `3079351263f58920fe35` | praezision | 0 T | Text unverändert seit dem Befund | Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein | – |
 | `3c00a2866c1ae39221a6` | luecke | 0 T | Text unverändert seit dem Befund | Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Schutz gegen Elementarschäden wie Hochwasser oder Starkregen. | – |
+| `3f2884379fc837769bc7` | praezision | 0 T | Text unverändert seit dem Befund | Elementarschutz ist oft ein extra Baustein | – |
+| `77f731c5501a6b8f3c6f` | luecke | 0 T | Text unverändert seit dem Befund | ohne Selbstbeteiligung \| 420 € \| 500 € Selbstbeteiligung \| 380 € \| 1.000 € Selbstbeteiligung \| 340 € | – |
 | `80b7cbed15a631a51e6a` | praezision | 0 T | Text unverändert seit dem Befund | Die Begründung für die Wichtigkeit des Schutzes sollte den direkten Zusammenhang mit der Klimakrise und der Zunahme von Extremwetterereignissen laut Verbraucherschutz nennen. | – |
 
 ```bash
@@ -593,7 +598,12 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden cbe3541943b9f672a03
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e123244a63264d09c1c0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5769c3c4a5d0d1633494 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a68e23b0ffab97e91916 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0b56f83262a9287aa88a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 271a1deaa6d916cbdf35 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3079351263f58920fe35 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3c00a2866c1ae39221a6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3f2884379fc837769bc7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 77f731c5501a6b8f3c6f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 80b7cbed15a631a51e6a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
@@ -969,46 +979,34 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden d561837e6b7d7ee02a8
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden fc0e4ba836f5e544d957 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt` · nicht im Live-Bestand · 7 Befund(e)
+### `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt` · nicht im Live-Bestand · 2 Befund(e)
 
 Seite: `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `30d4af7eef58e74bd3b6` | luecke | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | 20 % des Einkommens für Sparen/Vorsorge | – |
 | `676ef4593c35f53c18f1` | luecke | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf | – |
-| `7fe714402ea2428ccea8` | luecke | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | 50 % des Einkommens in lebensnotwendige Ausgaben | – |
-| `9051f78fea0408adbe70` | luecke | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Vertragschecks senken die Fixlast | – |
-| `b11782f36d73e5a16b7a` | luecke | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | 30 % des Einkommens für Wünsche | – |
-| `2d1ad5d25bcd65c8d97e` | praezision | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien oder einer Vergleichsmetrik. | – |
 | `e7c56c7e5d7324a7324d` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustregel ohne Quellenbeleg oder Datengrundlage angeführt. | – |
 
 ```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 30d4af7eef58e74bd3b6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 676ef4593c35f53c18f1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7fe714402ea2428ccea8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9051f78fea0408adbe70 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b11782f36d73e5a16b7a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2d1ad5d25bcd65c8d97e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e7c56c7e5d7324a7324d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich` · nicht im Live-Bestand · 4 Befund(e)
+### `2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich` · nicht im Live-Bestand · 3 Befund(e)
 
 Seite: `2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `c32c41bdd629ae4646c1` | luecke | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Aussage, welche Kosten von einer Preisgarantie tatsächlich abgedeckt werden. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `d557c9fcb4562042612b` | luecke | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Unbelegte Behauptung zur Ersatzversorgung bei Anbieterinsolvenz. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `2a332e023742d72bc9ff` | praezision | 2 T | Text unverändert seit dem Befund | Neben dem Sonderkündigungsrecht sollten Kunden prüfen, ob Erhöhungen rechtmäßig sind; Gerichte erklärten Preisanpassungen trotz Garantie (z. B. bei ExtraEnergie) bereits für unzulässig. | – |
-| `e94b160696114e64b19d` | praezision | 2 T | Text unverändert seit dem Befund | Preisgarantien bieten keinen absoluten Schutz vor Lieferstopps; so stellte etwa der Anbieter 'grüüün' im Oktober 2026 die Belieferung trotz zuvor beworbener 10-Jahres-Garantie kurzfristig ein. | – |
+| `05ae2eeee6a578aac17b` | luecke | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Datenbasis für die Angabe, dass 24‑Monats‑Garantie üblich sei. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `2980f6b227953c5ac8af` | luecke | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Aussage, dass die eingeschränkte Preisgarantie von den meisten Kunden bevorzugt wird. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `614b2c1cd2cdd65f4644` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein wesentlicher Grund für das Verharren in teuren Tarifen ist Unkenntnis: 49 Prozent der Haushalte kennen den Unterschied zwischen Grundversorgung und Sonderverträgen nicht. | – |
 
 ```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden c32c41bdd629ae4646c1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden d557c9fcb4562042612b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2a332e023742d72bc9ff --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden e94b160696114e64b19d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 05ae2eeee6a578aac17b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2980f6b227953c5ac8af --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 614b2c1cd2cdd65f4644 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-10-21-mietwagen-fallen-im-urlaub-vermeiden` · nicht im Live-Bestand · 4 Befund(e)
@@ -1167,54 +1165,18 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 74ec0b50099e3723c1c
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden fa697489f22c6a9b4df7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet` · nicht im Live-Bestand · 7 Befund(e)
+### `2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet` · nicht im Live-Bestand · 2 Befund(e)
 
 Seite: `2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `22e300c6973fedbbd737` | luecke | 21 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Behauptung, dass nach 24 Monaten mit ein‑monatiger Frist gekündigt werden kann. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `44c5160c5216180ebd6a` | luecke | 21 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Unbelegte Angabe, dass eine Unterbrechung gesetzlich auf einen Arbeitstag begrenzt ist. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `74b9c10685d0c142d4a9` | luecke | 21 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Aussage, dass die Versorgungssicherheit beim Anbieterwechsel gesetzlich garantiert ist. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 | `78969434dfaab5679386` | praezision | 21 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Pauschale 15 %‑Ersparnis‑Regel ohne Quellenangabe oder Modellkennzeichnung. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 | `f229e8455cc020e41f6d` | luecke | 21 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Fehlende Belegangabe, dass der neue Anbieter die Kündigung beim alten übernimmt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `9e3504c9874f736f0952` | praezision | 2 T | Text unverändert seit dem Befund | Die gesetzliche Pflicht zur Weiterversorgung durch den alten Anbieter fällt unter die spezifischen Regulierungen der Breitbandversorgung, die im Artikel nicht konkret benannt werden. | – |
-| `d1a6f7432cc252ab54a1` | luecke | 2 T | Text unverändert seit dem Befund | Der Artikel nennt 'gesetzliche Regelungen', versäumt es aber, die Bundesnetzagentur als zuständige Aufsichtsbehörde für die Überwachung der Unternehmenspflichten im Telekommunikationsmarkt zu benennen. | – |
 
 ```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 22e300c6973fedbbd737 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 44c5160c5216180ebd6a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 74b9c10685d0c142d4a9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 78969434dfaab5679386 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f229e8455cc020e41f6d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9e3504c9874f736f0952 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden d1a6f7432cc252ab54a1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed` · nicht im Live-Bestand · 8 Befund(e)
-
-Seite: `2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `1189ae6574e7b39ffd14` | luecke | 21 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Aussage, dass alle genannten DNS‑Dienste dauerhaft kostenlos sind, fehlt eine Quelle. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `4d85c7ed65b4feed178a` | luecke | 21 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Versprechen, dass der Geschwindigkeits‑Effekt bei jedem neuen Tab sofort spürbar ist, ohne Evidenz. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `4e7bace05ab581449621` | luecke | 21 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung, dass ein schnellerer DNS-Server die Wartezeit beim Seitenaufruf spürbar verkürzt, ohne Quellenangabe. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `0b3b7f93ce9ede081d63` | praezision | 2 T | Text unverändert seit dem Befund | Die Einstufung 'Extrem schnell' für Cloudflare ist ein Superlativ ohne messbare Datenbasis; hier ist eine eigene Messung statt eines Pauschalurteils erforderlich. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `2f9e297b28e776f50b71` | luecke | 2 T | Text unverändert seit dem Befund | Der Ratgeber empfiehlt bei Performance-Problemen den Anbieterwechsel, lässt aber den gesetzlichen Anspruch auf Grundversorgung unerwähnt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `4986ed95b105fe6f3bca` | luecke | 2 T | Text unverändert seit dem Befund | Der Artikel thematisiert Performance-Probleme der Anbieter, lässt aber den regulatorischen Rahmen der Unternehmenspflichten gemäß Bundesnetzagentur unerwähnt. | – |
-| `917f46ce4187e44ebf3c` | luecke | 2 T | Text unverändert seit dem Befund | Bei der Erörterung von Sicherheit und Phishing fehlt der Bezug zur staatlich überwachten Technik- und Produktsicherheit oder der Öffentlichen Sicherheit. | – |
-| `bb765d45c8f48615cb96` | praezision | 2 T | Text unverändert seit dem Befund | Das Versprechen einer schnelleren Reaktion differenziert nicht zwischen der Software-Latenz (DNS) und der regulatorisch definierten Breitbandversorgung. | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1189ae6574e7b39ffd14 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4d85c7ed65b4feed178a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4e7bace05ab581449621 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0b3b7f93ce9ede081d63 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2f9e297b28e776f50b71 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4986ed95b105fe6f3bca --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 917f46ce4187e44ebf3c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden bb765d45c8f48615cb96 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-27-festgeld-vs-tagesgeld-wo-gibt-es-die-besten-zinsen` · nicht im Live-Bestand · 4 Befund(e)
@@ -1235,19 +1197,17 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2b893d34db225ebefcd
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3b14c4212263b135196f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes` · nicht im Live-Bestand · 4 Befund(e)
+### `2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes` · nicht im Live-Bestand · 3 Befund(e)
 
 Seite: `2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `7e668458569543e65dc1` | luecke | 19 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und Kunde gesetzlich geschützt; das ist ein Modellwert. | – |
 | `881c9d4195869fc66428` | luecke | 19 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Zinsen für überzogene Konten sind in Deutschland traditionell sehr hoch. | – |
 | `c420d1b8d8baf0d8c1d7` | luecke | 19 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die ideale Höhe liegt oft zwischen drei und sechs Monatsausgaben (Modellannahme für Privathaushalte). | – |
 | `eda7f1ca70fc77112c16` | luecke | 19 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Zinsen für Dispokredit liegen oft im zweistelligen Bereich. | – |
 
 ```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7e668458569543e65dc1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 881c9d4195869fc66428 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c420d1b8d8baf0d8c1d7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden eda7f1ca70fc77112c16 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1313,7 +1273,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 565ddf458a43482a972
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden aec6ddeca46b41f426ad --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt` · nicht im Live-Bestand · 2 Befund(e)
+### `2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt` · nicht im Live-Bestand · 6 Befund(e)
 
 Seite: `2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt`
 
@@ -1321,10 +1281,18 @@ Seite: `2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt`
 |---|---|---|---|---|---|
 | `5fbc934e00d504cf392c` | luecke | 14 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | In Deutschland fallen für den Wechsel des Gasanbieters normalerweise keine Gebühren an. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 | `2e8b229840c150f5dc0d` | praezision | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Eine Preisgarantie bietet keine verlässliche Sicherheit vor plötzlichen Lieferstopps; Anbieter wie 'grüüün' stellten die Belieferung trotz 10-jähriger Garantie kurzfristig ein. | – |
+| `61356effe6ce97272cd4` | luecke | 0 T | Text unverändert seit dem Befund | Statt vager 'Expertenbeobachtungen' sollte die neue Festlegung 'HEDWIG' der Bundesnetzagentur zur systematischen Erhebung von Marktdaten als Referenz dienen. | – |
+| `7193e5e6bc1b18783afd` | praezision | 0 T | Text unverändert seit dem Befund | Die pauschale Aussage, Preiserhöhungen bei Umlagen seien zulässig, ignoriert aktuelle Rechtsprechung; das OLG Hamm erklärte solche Erhöhungen bei ExtraEnergie für unzulässig. | – |
+| `a14711b5963da1b950f5` | praezision | 0 T | Text unverändert seit dem Befund | Die suggerierte Sicherheit einer Preisgarantie ist lückenhaft; Anbieter können die Belieferung trotz langjähriger Garantien kurzfristig einstellen (Fall 'grüüün'). | – |
+| `d85bb0c1edfe97cc4997` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel vernachlässigt die mangelnde Transparenz für Verbraucher; laut vzbv-Gutachten kennen 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5fbc934e00d504cf392c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2e8b229840c150f5dc0d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 61356effe6ce97272cd4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7193e5e6bc1b18783afd --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a14711b5963da1b950f5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d85bb0c1edfe97cc4997 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss` · nicht im Live-Bestand · 5 Befund(e)
@@ -1425,6 +1393,22 @@ Seite: `2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel`
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0cd9f24f18195a9b4004 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9f0b00856f3471d07cd7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d2c7a0afbb2782c2ec37 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed` · nicht im Live-Bestand · 3 Befund(e)
+
+Seite: `2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `2f9e297b28e776f50b71` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Ratgeber empfiehlt bei Performance-Problemen den Anbieterwechsel, lässt aber den gesetzlichen Anspruch auf Grundversorgung unerwähnt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `917f46ce4187e44ebf3c` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Bei der Erörterung von Sicherheit und Phishing fehlt der Bezug zur staatlich überwachten Technik- und Produktsicherheit oder der Öffentlichen Sicherheit. | – |
+| `bb765d45c8f48615cb96` | praezision | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Das Versprechen einer schnelleren Reaktion differenziert nicht zwischen der Software-Latenz (DNS) und der regulatorisch definierten Breitbandversorgung. | – |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2f9e297b28e776f50b71 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 917f46ce4187e44ebf3c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden bb765d45c8f48615cb96 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-10-28-dsl-und-internet-flat-guenstig-sichern` · nicht im Live-Bestand · 5 Befund(e)
@@ -1559,7 +1543,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden b62fb8e8af2cfc21663
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden fe2033d2d4306ce9e954 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · nicht im Live-Bestand · 20 Befund(e)
+### `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · nicht im Live-Bestand · 23 Befund(e)
 
 Seite: `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026`
 
@@ -1585,6 +1569,9 @@ Seite: `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026`
 | `046fd93a6047547a8e50` | luecke | 0 T | Text unverändert seit dem Befund | Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. | – |
 | `1956e054a843c83b6701` | praezision | 0 T | Text unverändert seit dem Befund | Ein moderner Tarif fängt die ganze Summe auf. | – |
 | `208660b8ddabb214d4c5` | luecke | 0 T | Text unverändert seit dem Befund | Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag. | – |
+| `5eef251b7dd79815d4e0` | luecke | 0 T | Text unverändert seit dem Befund | Die pauschale Marktdaten-Aussage zu stabilen Preisen bei Mehrleistung ist unbelegt; die aktuelle Fundstelle betont hingegen das wachsende finanzielle Risiko durch die Klimakrise. | – |
+| `8eec9fd51528ae56628b` | luecke | 0 T | Text unverändert seit dem Befund | Der Ratgeber verschweigt das enorme Ausmaß der Versicherungslücke; laut VZBV verfügen rund acht Millionen Wohngebäude in Deutschland über keinen Schutz gegen Naturgefahren. | – |
+| `a386808cd024d5627030` | luecke | 0 T | Text unverändert seit dem Befund | Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen, konkret die vom VZBV geforderte Weiterentwicklung der Elementarschadenversicherung gemäß Koalitionsvertrag. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 16bb1371279728518137 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1607,9 +1594,12 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden b4d537898b6b0127d8e
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 046fd93a6047547a8e50 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1956e054a843c83b6701 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 208660b8ddabb214d4c5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5eef251b7dd79815d4e0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8eec9fd51528ae56628b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a386808cd024d5627030 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · nicht im Live-Bestand · 18 Befund(e)
+### `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · nicht im Live-Bestand · 23 Befund(e)
 
 Seite: `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet`
 
@@ -1628,9 +1618,14 @@ Seite: `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet
 | `3118535bad1721b5b820` | praezision | 2 T | Text unverändert seit dem Befund | Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung. | – |
 | `44cd7bf183dddc2186dc` | luecke | 2 T | Text unverändert seit dem Befund | Schlüsselverlust kann Kosten von ca. 3.000 € bis 15.000 € verursachen. | – |
 | `b5f4828cd89390008133` | luecke | 2 T | Text unverändert seit dem Befund | Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich. | – |
+| `0c873b3b1ffb6711c81f` | luecke | 0 T | Text unverändert seit dem Befund | Der Schutz kostet nur wenige Euro im Monat – keine Quelle angegeben, Preisangaben fehlen. | – |
+| `0e1d7ce4310440bfc12a` | luecke | 0 T | Text unverändert seit dem Befund | Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen – keine Belegangabe. | – |
+| `1efb6b9c681527bdc3f1` | luecke | 0 T | Text unverändert seit dem Befund | Kosten für Schlüsselverlust von ca. 3.000 € bis 15.000 € werden genannt, jedoch ohne Quelle. | – |
+| `3472b7257b9fe7753f7c` | luecke | 0 T | Text unverändert seit dem Befund | Preis von 4 bis 8 € im Monat für guten Schutz wird angegeben, jedoch nicht belegt. | – |
 | `4b20faa6f7e1fd8c9d47` | luecke | 0 T | Text unverändert seit dem Befund | Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr) | – |
 | `a45ea1281adca2a19fd8` | luecke | 0 T | Text unverändert seit dem Befund | Personenschäden können Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen | – |
 | `c194699a362e8da49f88` | luecke | 0 T | Text unverändert seit dem Befund | Kosten von ca. 3.000 € bis 15.000 € bei Schlüsselverlust | – |
+| `dfc7551a7e97153ec60b` | luecke | 0 T | Text unverändert seit dem Befund | Empfohlen werden heute oft 50 Mio. Euro oder mehr als Deckungssumme – unbelegt. | – |
 | `e6ad464ee44102f0f371` | luecke | 0 T | Text unverändert seit dem Befund | Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich | – |
 | `f66e2859fec38cf18b98` | luecke | 0 T | Text unverändert seit dem Befund | Der Schutz kostet nur wenige Euro im Monat. | – |
 
@@ -1648,9 +1643,14 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden e9e29cfe3a0826c5b1c
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3118535bad1721b5b820 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 44cd7bf183dddc2186dc --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b5f4828cd89390008133 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0c873b3b1ffb6711c81f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0e1d7ce4310440bfc12a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1efb6b9c681527bdc3f1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3472b7257b9fe7753f7c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4b20faa6f7e1fd8c9d47 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a45ea1281adca2a19fd8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c194699a362e8da49f88 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden dfc7551a7e97153ec60b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e6ad464ee44102f0f371 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f66e2859fec38cf18b98 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
@@ -1669,7 +1669,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1a8f890aa4b4fd58b4c
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d411660ec266386a310f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-09-21-tierkrankenversicherung-hund-katze-kosten` · nicht im Live-Bestand · 4 Befund(e)
+### `2026-09-21-tierkrankenversicherung-hund-katze-kosten` · nicht im Live-Bestand · 7 Befund(e)
 
 Seite: `2026-09-21-tierkrankenversicherung-hund-katze-kosten`
 
@@ -1677,14 +1677,20 @@ Seite: `2026-09-21-tierkrankenversicherung-hund-katze-kosten`
 |---|---|---|---|---|---|
 | `691d9f6502c3ab27ab1f` | luecke | 3 T | Text unverändert seit dem Befund | Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten Ordnung. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 | `92791afa8961fe131b43` | luecke | 3 T | Text unverändert seit dem Befund | Beitragsspannen von rund 8 bis über 60 € monatlich zeigen, wie weit der Markt auseinanderliegt. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `f3e72ee66b01870f85af` | luecke | 3 T | Text unverändert seit dem Befund | Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 € | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `62d1a4e3464f2b467c0e` | luecke | 0 T | Text unverändert seit dem Befund | Früher Abschluss ist günstiger, weil junge Tiere meist günstigere Beiträge haben | – |
+| `68da95d4a469007cdbdc` | luecke | 0 T | Text unverändert seit dem Befund | Stiftung Warentest hat in Finanztest 05/2025 insgesamt 121 Hunde‑OP‑Tarife geprüft | – |
+| `cc4adf86e759173f2157` | luecke | 0 T | Text unverändert seit dem Befund | Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Steigerungen von rund 15 % bis 20 % | – |
 | `d83e50a30ac38824f0ae` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die genannte Kostensteigerung von 15‑20 % nach GOT‑Novelle 2022 angegeben. | – |
+| `f3e72ee66b01870f85af` | luecke | 0 T | Text unverändert seit dem Befund | Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 € | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 691d9f6502c3ab27ab1f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 92791afa8961fe131b43 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden f3e72ee66b01870f85af --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 62d1a4e3464f2b467c0e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 68da95d4a469007cdbdc --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden cc4adf86e759173f2157 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d83e50a30ac38824f0ae --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f3e72ee66b01870f85af --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich` · nicht im Live-Bestand · 4 Befund(e)
@@ -1719,6 +1725,56 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden b35c8587f5fcf32eabe
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f8378d325179de30c027 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
+### `2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise` · nicht im Live-Bestand · 3 Befund(e)
+
+Seite: `2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `762612b127b93c107506` | luecke | 0 T | Text unverändert seit dem Befund | Die Checkliste zum Pauschalreiserecht bleibt unkonkret; aktuelle Urteile verbieten unfaire Klauseln, die Reisende bei Ereignissen wie Quarantäne finanziell belasten. | – |
+| `8e5e70b300b1477b0007` | luecke | 0 T | Text unverändert seit dem Befund | Bei der Warnung vor mangelnder Transparenz fehlt der Hinweis auf den Fernverkehr der Bahn; laut VZBV-Untersuchung ist die Preisgestaltung dort für Verbraucher oft schwer nachvollziehbar. | – |
+| `b66d5887450842768f9b` | luecke | 0 T | Text unverändert seit dem Befund | Der Ratgeber warnt vor Stornorisiken, versäumt aber den Hinweis auf aktuelle Rechtsprechung, nach der Reiseveranstalter Mehrkosten für Quarantäne nicht auf Kunden abwälzen dürfen. | – |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 762612b127b93c107506 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8e5e70b300b1477b0007 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b66d5887450842768f9b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug` · nicht im Live-Bestand · 4 Befund(e)
+
+Seite: `2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `7bb63de6d2b500e63a6e` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die genannte Tagesgeldzinsrate von 3,5 % p.a. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130) |
+| `c9b25729b5a4d89fdb78` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € (Stand 2024/2025/2026). | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
+| `dd9245f7160375cc5390` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Aussage, dass das Girokonto wegen fehlender Verzinsung ungeeignet ist. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130) |
+| `efd542055b0a975f6377` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Aussage, dass ein Notgroschen von 1.000 € für die meisten Haushalte zu wenig ist. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7bb63de6d2b500e63a6e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c9b25729b5a4d89fdb78 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden dd9245f7160375cc5390 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden efd542055b0a975f6377 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt` · nicht im Live-Bestand · 3 Befund(e)
+
+Seite: `2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `b5b8d00c8a1e69b1d9b7` | luecke | 0 T | Text unverändert seit dem Befund | Faustregel: Halte mindestens drei bis sechs Netto-Monatsgehälter als Reserve bereit, bevor du über riskantere Anlagen nachdenkst. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130) |
+| `e58a614f4b7e6ab1501e` | praezision | 0 T | Text unverändert seit dem Befund | Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
+| `f6e085603f5b5f9417dd` | luecke | 0 T | Text unverändert seit dem Befund | Inflation bedeutet Kaufkraftverlust; ein Notgroschen auf dem Girokonto schrumpft also real jedes Jahr. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b5b8d00c8a1e69b1d9b7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e58a614f4b7e6ab1501e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f6e085603f5b5f9417dd --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
 ### `2026-12-14-depot-eroeffnen-worauf-anfaenger-2026-achten-sollten` · nicht im Live-Bestand · 4 Befund(e)
 
 Seite: `2026-12-14-depot-eroeffnen-worauf-anfaenger-2026-achten-sollten`
@@ -1735,6 +1791,26 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 015bbe85d8a4508d5d2
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0f258d184f1dff2ec4ce --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0f988c89a2a439938f25 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4607f37f73e04589a5da --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich` · nicht im Live-Bestand · 5 Befund(e)
+
+Seite: `2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `09515783971af73e8484` | luecke | 0 T | Text unverändert seit dem Befund | Ein breit gestreuter Welt‑ETF, der große und mittlere Unternehmen aus vielen Ländern abbildet, bietet die höchste Diversifikation bei moderaten Kosten. | [Quelle](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html) |
+| `0ef53b00d393f52eddaf` | luecke | 0 T | Text unverändert seit dem Befund | Du sparst 100 € monatlich in einen ETF mit einer TER von 0,2 %. | [Quelle](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html) |
+| `10b9e68e6cf45800c1b8` | luecke | 0 T | Text unverändert seit dem Befund | Eine gängige Faustregel ist die 50‑30‑20‑Regel: 20 % deines Nettoeinkommens für langfristiges Sparen und Investieren. | [Quelle](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html) |
+| `7a107ad437625be465e5` | luecke | 0 T | Text unverändert seit dem Befund | Der monatliche Betrag lässt sich flexibel an dein Budget anpassen – du kannst sofort starten, sobald du einen kleinen Notgroschen von drei bis sechs Monatsgehältern aufgebaut hast. | [Quelle](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html) |
+| `a87bd7a8a9183fe6ca00` | luecke | 0 T | Text unverändert seit dem Befund | Viele Anbieter erlauben eine Kündigung zum Monatsende, wenn du die Mindestlaufzeit von drei Monaten überschreitest. | [Quelle](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 09515783971af73e8484 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0ef53b00d393f52eddaf --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 10b9e68e6cf45800c1b8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7a107ad437625be465e5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a87bd7a8a9183fe6ca00 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-09-wlan-verbessern-mesh-system-oder-repeater-im-check` · nicht im Live-Bestand · 3 Befund(e)

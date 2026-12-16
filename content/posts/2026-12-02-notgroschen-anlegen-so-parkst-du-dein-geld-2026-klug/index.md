@@ -4,8 +4,9 @@ description: "Den Notgroschen anlegen: Wo parkst du Geld sicher und profitabel? 
 kurzantwort: Ein Notgroschen sollte drei bis sechs Monatsausgaben abdecken, um finanzielle Schocks abzufedern. Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition.
 date: 2026-12-02T09:24:29Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-12-02T10:00:11Z
-cadence_grund: "faktenfrische: 071b824b95859c387f4b (luecke): Keine Quelle für die Aussage, dass die Zinsen 2026 nicht mehr auf dem Nullpunkt seien, angegeben.; 41162f53d2cd1e08de8a (luecke): K…"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-16 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
@@ -33,7 +34,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 03394e947c9f63c6ce0b6c1f965f41bae9a4304f05b21dda035fda7f5533eb15
     geprueft_am: 2026-12-02
-faktencheck: 2026-12-02
+faktencheck: 2026-12-16
 ---
 
 Die [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt am Samstagabend ihren Geist auf. Am Montagmorgen springt das Auto nicht an. Solche Momente sind Stress pur. Noch schlimmer wird es, wenn das Konto leer ist.

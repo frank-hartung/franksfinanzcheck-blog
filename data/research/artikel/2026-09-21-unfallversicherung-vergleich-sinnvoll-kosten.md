@@ -1,6 +1,6 @@
 # Faktenfrische: Unfallversicherung Vergleich 2026: Sinnvoll? Kosten
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 00:46 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:41 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten/index.md`
@@ -28,10 +28,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
 
-- **luecke** – Keine Quelle für die empfohlene Grundsumme von 100.000 € für Kinder.
-- **luecke** – Keine Quelle für die Kosten‑Nutzen‑Behauptung, dass 100 € im Jahr eine sechsstellige Summe sichern.
+_Keine Befunde gemeldet; Prüfstatus siehe oben._
 
 ## Offene GEO-Punkte
 

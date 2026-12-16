@@ -8,8 +8,8 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**100 offene Live-Befunde auf 39 Artikeln.** Für **29** gibt es frühere Entscheidungen zu diesem Befund;
-die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **71** Befunde haben keine frühere aktive Entscheidung.
+**105 offene Live-Befunde auf 39 Artikeln.** Für **29** gibt es frühere Entscheidungen zu diesem Befund;
+die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **76** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
 `data/faktenfrische_entscheidungen.yaml`, dem Scorecard-Siegel und den heutigen Artikeln.
@@ -21,8 +21,13 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `15d4cb6e0ced7db9fe34` · `2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden` · Bei angenommenen 18.000 kWh im Jahr ergibt ein Cent Unterschied je kWh rechnerisch 180 € im Jahr.
 - `d1c2882100e34a8e3f00` · `2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden` · Ein sehr kleiner Preis je kWh geht oft mit einem hohen Grundpreis einher.
 - `3a3269aa4a2e95d780ad` · `2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan` · Ein Jahresabo ohne Abbuchung im letzten Monat ist im Haushalt trotzdem eine laufende Verpflichtung
+- `0b56f83262a9287aa88a` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann
+- `271a1deaa6d916cbdf35` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · alter Standardtarif ... 580 € | günstiger Basistarif ... 285 € | starker Tarif ... 395 € | teurer Filialtarif ... 735 €
+- `3079351263f58920fe35` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein
 - `3c00a2866c1ae39221a6` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Schutz gegen Elementarschäden wie Hochwasser oder Starkregen.
+- `3f2884379fc837769bc7` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Elementarschutz ist oft ein extra Baustein
 - `5769c3c4a5d0d1633494` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Elementarschutz ist oft ein extra Baustein.
+- `77f731c5501a6b8f3c6f` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · ohne Selbstbeteiligung | 420 € | 500 € Selbstbeteiligung | 380 € | 1.000 € Selbstbeteiligung | 340 €
 - `7890acbc296922e688ac` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Die Deklaration als "wichtigste Vergleichsregel" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.
 - `801e27d72e94324054bb` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterereignissen.
 - `80b7cbed15a631a51e6a` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Die Begründung für die Wichtigkeit des Schutzes sollte den direkten Zusammenhang mit der Klimakrise und der Zunahme von Extremwetterereignissen laut Verbraucherschutz nennen.
@@ -208,12 +213,17 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst`
 
-- Offene Live-Befunde: **11**
+- Offene Live-Befunde: **16**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
+| `0b56f83262a9287aa88a` | luecke | **neu** | 8.000 € in Zeile 63 ohne Kennzeichnung · 15.000 € in Zeile 63 ohne Kennzeichnung | wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann |
+| `271a1deaa6d916cbdf35` | luecke | **neu** | 580 € in Zeile 132 ohne Kennzeichnung · 285 € in Zeile 133 ohne Kennzeichnung · 395 € in Zeile 134 ohne Kennzeichnung · 735 € in Zeile 135 ohne Kennzeichnung | alter Standardtarif ... 580 € \| günstiger Basistarif ... 285 € \| starker Tarif ... 395 € \| teurer Filialtarif ...… |
+| `3079351263f58920fe35` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein |
 | `3c00a2866c1ae39221a6` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Sc… |
+| `3f2884379fc837769bc7` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Elementarschutz ist oft ein extra Baustein |
 | `5769c3c4a5d0d1633494` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Elementarschutz ist oft ein extra Baustein. |
+| `77f731c5501a6b8f3c6f` | luecke | **neu** | 420 € in Zeile 120 ohne Kennzeichnung · 500 € in Zeile 71 ohne Kennzeichnung · 380 € in Zeile 121 ohne Kennzeichnung · 1.000 € in Zeile 122 ohne Kennzeichnung · 340 € in Zeile 122 ohne Kennzeichnung | ohne Selbstbeteiligung \| 420 € \| 500 € Selbstbeteiligung \| 380 € \| 1.000 € Selbstbeteiligung \| 340 € |
 | `7890acbc296922e688ac` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Deklaration als "wichtigste Vergleichsregel" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stat… |
 | `801e27d72e94324054bb` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise u… |
 | `80b7cbed15a631a51e6a` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Begründung für die Wichtigkeit des Schutzes sollte den direkten Zusammenhang mit der Klimakrise und der Zunahme v… |
@@ -224,9 +234,45 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 | `cbe3541943b9f672a035` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der relevante Regulierungsrahmen fehlt: Der vzbv fordert von der Bundesregierung eine Weiterentwicklung der im Koalit… |
 | `e123244a63264d09c1c0` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen… |
 
+### `0b56f83262a9287aa88a`
+
+**Befund:** wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Heute in Zeile 63: 8.000 € – **ohne** Kennzeichnung
+- Heute in Zeile 63: 15.000 € – **ohne** Kennzeichnung
+
+### `271a1deaa6d916cbdf35`
+
+**Befund:** alter Standardtarif ... 580 € | günstiger Basistarif ... 285 € | starker Tarif ... 395 € | teurer Filialtarif ... 735 €
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Heute in Zeile 132: 580 € – **ohne** Kennzeichnung
+- Heute in Zeile 133: 285 € – **ohne** Kennzeichnung
+- Heute in Zeile 134: 395 € – **ohne** Kennzeichnung
+- Heute in Zeile 135: 735 € – **ohne** Kennzeichnung
+
+### `3079351263f58920fe35`
+
+**Befund:** Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
 ### `3c00a2866c1ae39221a6`
 
 **Befund:** Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Schutz gegen Elementarschäden wie Hochwasser oder Starkregen.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `3f2884379fc837769bc7`
+
+**Befund:** Elementarschutz ist oft ein extra Baustein
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
@@ -239,6 +285,18 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `77f731c5501a6b8f3c6f`
+
+**Befund:** ohne Selbstbeteiligung | 420 € | 500 € Selbstbeteiligung | 380 € | 1.000 € Selbstbeteiligung | 340 €
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Heute in Zeile 120: 420 € – **ohne** Kennzeichnung
+- Heute in Zeile 71: 500 € – **ohne** Kennzeichnung
+- Heute in Zeile 121: 380 € – **ohne** Kennzeichnung
+- Heute in Zeile 122: 1.000 € – **ohne** Kennzeichnung
+- Heute in Zeile 122: 340 € – **ohne** Kennzeichnung
 
 ### `7890acbc296922e688ac`
 
@@ -1345,8 +1403,13 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden c583efe1ce02df3ca2d
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 15d4cb6e0ced7db9fe34 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d1c2882100e34a8e3f00 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3a3269aa4a2e95d780ad --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0b56f83262a9287aa88a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 271a1deaa6d916cbdf35 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3079351263f58920fe35 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3c00a2866c1ae39221a6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3f2884379fc837769bc7 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5769c3c4a5d0d1633494 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 77f731c5501a6b8f3c6f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7890acbc296922e688ac --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 801e27d72e94324054bb --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 80b7cbed15a631a51e6a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"

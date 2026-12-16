@@ -1,6 +1,6 @@
 # Faktenfrische: Urlaub trotz kleinem Budget: Clevere Tricks für die Reise
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 00:44 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:36 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise/index.md`
@@ -37,8 +37,9 @@
 
 Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Wichtige Rechtsprechung zu unzulässigen Kostenabwälzungen fehlt; laut OLG Rostock dürfen Veranstalter Mehrkosten (z. B. bei Quarantäne) nicht auf Reisende übertragen, was das finanzielle Risiko mindert.
-- **luecke** – Bei der Kalkulation von Spritkosten fehlt der Hinweis auf die aktuelle Marktdebatte um überhöhte Gewinnmargen der Raffinerien, die laut vzbv die Entlastung der Verbraucher an Tankstellen bremsen.
+- **luecke** – Der Ratgeber warnt vor Stornorisiken, versäumt aber den Hinweis auf aktuelle Rechtsprechung, nach der Reiseveranstalter Mehrkosten für Quarantäne nicht auf Kunden abwälzen dürfen.
+- **luecke** – Bei der Warnung vor mangelnder Transparenz fehlt der Hinweis auf den Fernverkehr der Bahn; laut VZBV-Untersuchung ist die Preisgestaltung dort für Verbraucher oft schwer nachvollziehbar.
+- **luecke** – Die Checkliste zum Pauschalreiserecht bleibt unkonkret; aktuelle Urteile verbieten unfaire Klauseln, die Reisende bei Ereignissen wie Quarantäne finanziell belasten.
 
 ## Offene GEO-Punkte
 

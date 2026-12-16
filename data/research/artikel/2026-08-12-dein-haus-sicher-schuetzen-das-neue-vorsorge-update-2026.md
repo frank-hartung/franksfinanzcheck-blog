@@ -1,6 +1,6 @@
 # Faktenfrische: Dein Haus sicher schützen: Das neue Vorsorge-Update 2026
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 00:45 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:39 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026/index.md`
@@ -28,11 +28,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **luecke** – Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.
-- **luecke** – Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten.
-- **praezision** – Ein moderner Tarif fängt die ganze Summe auf.
+- **luecke** – Der Ratgeber verschweigt das enorme Ausmaß der Versicherungslücke; laut VZBV verfügen rund acht Millionen Wohngebäude in Deutschland über keinen Schutz gegen Naturgefahren.
+- **luecke** – Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen, konkret die vom VZBV geforderte Weiterentwicklung der Elementarschadenversicherung gemäß Koalitionsvertrag.
+- **luecke** – Die pauschale Marktdaten-Aussage zu stabilen Preisen bei Mehrleistung ist unbelegt; die aktuelle Fundstelle betont hingegen das wachsende finanzielle Risiko durch die Klimakrise.
 
 ## Offene GEO-Punkte
 

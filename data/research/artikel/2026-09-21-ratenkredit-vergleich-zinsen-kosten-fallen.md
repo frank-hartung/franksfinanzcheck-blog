@@ -1,6 +1,6 @@
 # Faktenfrische: Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 00:46 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:41 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/index.md`

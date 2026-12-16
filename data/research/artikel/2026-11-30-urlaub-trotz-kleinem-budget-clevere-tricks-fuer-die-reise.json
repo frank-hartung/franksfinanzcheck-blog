@@ -1,7 +1,7 @@
 {
   "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
   "titel": "Urlaub trotz kleinem Budget: Clevere Tricks für die Reise",
-  "erzeugt": "2026-12-16 00:44 UTC",
+  "erzeugt": "2026-12-16 15:36 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -70,14 +70,20 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Wichtige Rechtsprechung zu unzulässigen Kostenabwälzungen fehlt; laut OLG Rostock dürfen Veranstalter Mehrkosten (z. B. bei Quarantäne) nicht auf Reisende übertragen, was das finanzielle Risiko mindert.",
+      "text": "Der Ratgeber warnt vor Stornorisiken, versäumt aber den Hinweis auf aktuelle Rechtsprechung, nach der Reiseveranstalter Mehrkosten für Quarantäne nicht auf Kunden abwälzen dürfen.",
       "stelle": "Ein weiterer Fehler ist das Ignorieren von Stornobedingungen. Ein günstiger Tarif ohne Storno-Option ist riskant.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Bei der Kalkulation von Spritkosten fehlt der Hinweis auf die aktuelle Marktdebatte um überhöhte Gewinnmargen der Raffinerien, die laut vzbv die Entlastung der Verbraucher an Tankstellen bremsen.",
-      "stelle": "So zahlst du nur den Sprit, den du wirklich verbrauchst.",
+      "text": "Bei der Warnung vor mangelnder Transparenz fehlt der Hinweis auf den Fernverkehr der Bahn; laut VZBV-Untersuchung ist die Preisgestaltung dort für Verbraucher oft schwer nachvollziehbar.",
+      "stelle": "Mangelnde Transparenz führt schnell zu einem leeren Konto. Wer seine Kosten nicht vorab sieht, verliert die Kontrolle.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Checkliste zum Pauschalreiserecht bleibt unkonkret; aktuelle Urteile verbieten unfaire Klauseln, die Reisende bei Ereignissen wie Quarantäne finanziell belasten.",
+      "stelle": "Reiserücktritt, Auslandskranken sowie Fahrgastrechte und Pauschalreiserecht geprüft?",
       "beleg": ""
     }
   ],

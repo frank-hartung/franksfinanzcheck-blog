@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-16 00:47 UTC",
+  "erzeugt": "2026-12-16 15:42 UTC",
   "uebersicht": {
-    "gesamt": 170,
+    "gesamt": 171,
     "ratgeber": 6,
     "faellig": 20,
     "vorlauf": 43,
@@ -10,8 +10,8 @@
     "budget": 20,
     "budget_quelle": "Auto-Skalierung (Deckungsrechnung)",
     "geo_schnitt": 90,
-    "befunde": 390,
-    "befunde_im_lauf": 28,
+    "befunde": 416,
+    "befunde_im_lauf": 37,
     "fachbefunde": [
       {
         "id": "1b7c9b9cac0290f71242",
@@ -148,6 +148,17 @@
       },
       {
         "typ": "luecke",
+        "text": "Die pauschale Marktdaten-Aussage zu stabilen Preisen bei Mehrleistung ist unbelegt; die aktuelle Fundstelle betont hingegen das wachsende finanzielle Risiko durch die Klimakrise.",
+        "stelle": "Ein zeitgemäßer Vertrag mit besseren Leistungen ist oft nicht teurer als ein veralteter Altvertrag.",
+        "beleg": "",
+        "id": "5eef251b7dd79815d4e0",
+        "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+        "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+        "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeichnung als Modellannahme.",
         "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten.",
         "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
@@ -180,6 +191,17 @@
         "herkunft": "dossier-nachlese"
       },
       {
+        "typ": "luecke",
+        "text": "Der Ratgeber verschweigt das enorme Ausmaß der Versicherungslücke; laut VZBV verfügen rund acht Millionen Wohngebäude in Deutschland über keinen Schutz gegen Naturgefahren.",
+        "stelle": "Meist fehlt gar nicht die Police. Das Problem steckt im Detail.",
+        "beleg": "",
+        "id": "8eec9fd51528ae56628b",
+        "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+        "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+        "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
         "id": "8f4326b24b18f3b3ecfe",
         "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
         "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
@@ -200,6 +222,17 @@
         "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
         "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
         "zuletzt_gesehen": "2026-12-11 21:23 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen, konkret die vom VZBV geforderte Weiterentwicklung der Elementarschadenversicherung gemäß Koalitionsvertrag.",
+        "stelle": "Ein umfassender Elementarschutz ist angesichts der klimatischen Veränderungen heute unverzichtbar.",
+        "beleg": "",
+        "id": "a386808cd024d5627030",
+        "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+        "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+        "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
       },
       {
         "typ": "luecke",
@@ -317,6 +350,39 @@
         "herkunft": "dossier-nachlese"
       },
       {
+        "typ": "luecke",
+        "text": "Der Schutz kostet nur wenige Euro im Monat – keine Quelle angegeben, Preisangaben fehlen.",
+        "stelle": "Der Schutz kostet nur wenige Euro im Monat.",
+        "beleg": "",
+        "id": "0c873b3b1ffb6711c81f",
+        "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+        "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+        "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen – keine Belegangabe.",
+        "stelle": "Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen.",
+        "beleg": "",
+        "id": "0e1d7ce4310440bfc12a",
+        "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+        "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+        "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Kosten für Schlüsselverlust von ca. 3.000 € bis 15.000 € werden genannt, jedoch ohne Quelle.",
+        "stelle": "Eine elektronische Schließanlage ist teuer. In einem großen Haus kann der Tausch Kosten von ca. 3.000 € bis 15.000 € verursachen.",
+        "beleg": "",
+        "id": "1efb6b9c681527bdc3f1",
+        "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+        "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+        "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
         "typ": "praezision",
         "text": "Die Erwähnung eines „Testsiegers“ ohne Nennung der zugrunde liegenden Messung oder des konkreten Vergleichszeitraums ist ein Pauschalurteil ohne belegte Datenbasis.",
         "stelle": "Zwischen dem Testsieger und dem billigsten Tarif liegen oft nur 10 € bis 25 € pro Jahr.",
@@ -337,6 +403,17 @@
         "beleg": "",
         "zuletzt_gesehen": "2026-12-14 21:30 UTC",
         "herkunft": "dossier-nachlese"
+      },
+      {
+        "typ": "luecke",
+        "text": "Preis von 4 bis 8 € im Monat für guten Schutz wird angegeben, jedoch nicht belegt.",
+        "stelle": "Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich.",
+        "beleg": "",
+        "id": "3472b7257b9fe7753f7c",
+        "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+        "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+        "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
       },
       {
         "id": "44cd7bf183dddc2186dc",
@@ -472,6 +549,17 @@
       },
       {
         "typ": "luecke",
+        "text": "Empfohlen werden heute oft 50 Mio. Euro oder mehr als Deckungssumme – unbelegt.",
+        "stelle": "Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr)",
+        "beleg": "",
+        "id": "dfc7551a7e97153ec60b",
+        "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+        "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+        "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Die Kostenspannen für Alltagsschäden (z. B. Schlüsselverlust bis 12.000 €) sind Marktfakten, die weder als Modellrechnung markiert noch durch eine Fundstelle belegt sind.",
         "stelle": "Verlust einer Schließanlagen-Card/Schlüssel | ca. 2.500 € bis 12.000 €",
         "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
@@ -516,6 +604,39 @@
       },
       {
         "typ": "luecke",
+        "text": "wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann",
+        "stelle": "wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann",
+        "beleg": "",
+        "id": "0b56f83262a9287aa88a",
+        "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+        "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+        "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "alter Standardtarif ... 580 € | günstiger Basistarif ... 285 € | starker Tarif ... 395 € | teurer Filialtarif ... 735 €",
+        "stelle": "| alter Standardtarif | nein | eingeschränkt | 580 € |\n| günstiger Basistarif | nein | ja | 285 € |\n| starker Tarif | ja | ja | 395 € |\n| teurer Filialtarif | ja | ja | 735 € |",
+        "beleg": "",
+        "id": "271a1deaa6d916cbdf35",
+        "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+        "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+        "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein",
+        "stelle": "Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein",
+        "beleg": "",
+        "id": "3079351263f58920fe35",
+        "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+        "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+        "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Schutz gegen Elementarschäden wie Hochwasser oder Starkregen.",
         "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema. In der Praxis reicht aber oft schon ein starker Regen, um Keller, Böden oder Technik teuer zu beschädigen.",
         "beleg": "",
@@ -524,6 +645,17 @@
         "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
         "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
         "zuletzt_gesehen": "2026-12-16 00:47 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Elementarschutz ist oft ein extra Baustein",
+        "stelle": "Elementarschutz ist oft ein extra Baustein",
+        "beleg": "",
+        "id": "3f2884379fc837769bc7",
+        "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+        "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+        "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
       },
       {
         "id": "5769c3c4a5d0d1633494",
@@ -535,6 +667,17 @@
         "beleg": "",
         "zuletzt_gesehen": "2026-12-14 21:31 UTC",
         "herkunft": "dossier-nachlese"
+      },
+      {
+        "typ": "luecke",
+        "text": "ohne Selbstbeteiligung | 420 € | 500 € Selbstbeteiligung | 380 € | 1.000 € Selbstbeteiligung | 340 €",
+        "stelle": "| ohne Selbstbeteiligung | 420 € |\n| 500 € Selbstbeteiligung | 380 € |\n| 1.000 € Selbstbeteiligung | 340 € |",
+        "beleg": "",
+        "id": "77f731c5501a6b8f3c6f",
+        "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+        "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+        "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
       },
       {
         "typ": "praezision",
@@ -937,6 +1080,28 @@
       },
       {
         "typ": "luecke",
+        "text": "Früher Abschluss ist günstiger, weil junge Tiere meist günstigere Beiträge haben",
+        "stelle": "Wer früh abschließt, bekommt bessere Bedingungen: jüngeres Eintrittsalter, weniger Vorerkrankungen, breitere Tarifwahl, oft günstigere Beiträge.",
+        "beleg": "",
+        "id": "62d1a4e3464f2b467c0e",
+        "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+        "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+        "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Stiftung Warentest hat in Finanztest 05/2025 insgesamt 121 Hunde‑OP‑Tarife geprüft",
+        "stelle": "Stiftung Warentest hat in Finanztest 05/2025 insgesamt 121 Hunde-OP-Tarife geprüft und dabei vor allem die Versicherungsbedingungen gewichtet – Beitragsspannen von rund 8 bis über 60 € monatlich zeige",
+        "beleg": "",
+        "id": "68da95d4a469007cdbdc",
+        "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+        "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+        "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten Ordnung.",
         "stelle": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten O",
         "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
@@ -959,6 +1124,17 @@
       },
       {
         "typ": "luecke",
+        "text": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Steigerungen von rund 15 % bis 20 %",
+        "stelle": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten O",
+        "beleg": "",
+        "id": "cc4adf86e759173f2157",
+        "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+        "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+        "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Keine Quelle für die genannte Kostensteigerung von 15‑20 % nach GOT‑Novelle 2022 angegeben.",
         "stelle": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten O",
         "beleg": "",
@@ -971,13 +1147,13 @@
       {
         "typ": "luecke",
         "text": "Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €",
-        "stelle": "Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €",
-        "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+        "stelle": "**Größere OP beim Hund** inklusive Narkose und Nachsorge: **1.800 € bis 3.000 €**",
+        "beleg": "",
         "id": "f3e72ee66b01870f85af",
         "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
         "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
         "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
-        "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
       },
       {
         "typ": "luecke",
@@ -2718,6 +2894,17 @@
         "zuletzt_gesehen": "2026-11-15 12:15 UTC"
       },
       {
+        "id": "2d1ad5d25bcd65c8d97e",
+        "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
+        "fassung_sha256": "a6783fab33f2709e57cb79c9710785720aae8a974c5350fbdb7966ae7366f21a",
+        "text_sha256": "1395f5906328e479771ca32459cd4adb7a83851e60473c88b264a13e272b9d9d",
+        "typ": "praezision",
+        "text": "Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien oder einer Vergleichsmetrik.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-14 21:14 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
         "typ": "luecke",
         "text": "20 % des Einkommens für Sparen/Vorsorge",
         "stelle": "Die dritte Säule ist die Vorsorge. In unserer Beispielrechnung gehen 20 % in den Vermögensaufbau oder die Schuldentilgung.",
@@ -2773,6 +2960,28 @@
         "zuletzt_gesehen": "2026-11-16 15:55 UTC"
       },
       {
+        "id": "e7c56c7e5d7324a7324d",
+        "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
+        "fassung_sha256": "a6783fab33f2709e57cb79c9710785720aae8a974c5350fbdb7966ae7366f21a",
+        "text_sha256": "1395f5906328e479771ca32459cd4adb7a83851e60473c88b264a13e272b9d9d",
+        "typ": "luecke",
+        "text": "Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustregel ohne Quellenbeleg oder Datengrundlage angeführt.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-14 21:14 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "2a332e023742d72bc9ff",
+        "slug": "2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich",
+        "fassung_sha256": "8dc84dced8db784782af2a753b4520879dfb4379fb05e3a16b1a3d60b95ca95a",
+        "text_sha256": "ef71b6527283b48adc2c0501a6806e2a12bde94ea1ef3ca64842b4735b7d1fe5",
+        "typ": "praezision",
+        "text": "Neben dem Sonderkündigungsrecht sollten Kunden prüfen, ob Erhöhungen rechtmäßig sind; Gerichte erklärten Preisanpassungen trotz Garantie (z. B. bei ExtraEnergie) bereits für unzulässig.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-14 21:15 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
         "typ": "luecke",
         "text": "Keine Quelle für die Aussage, welche Kosten von einer Preisgarantie tatsächlich abgedeckt werden.",
         "stelle": "Eine Preisgarantie schützt dich vor steigenden Beschaffungskosten und Netzentgelten, schließt aber Steuern oft aus.",
@@ -2793,6 +3002,17 @@
         "fassung_sha256": "4f90abf2847905458d81c1f340f71a876a1c2143562d62091dbaffa31181b80a",
         "text_sha256": "c0f21dd7afcedffc2d6b69cb57d51f4990aec28eff56b9ec39ce7476be967630",
         "zuletzt_gesehen": "2026-11-16 15:55 UTC"
+      },
+      {
+        "id": "e94b160696114e64b19d",
+        "slug": "2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich",
+        "fassung_sha256": "8dc84dced8db784782af2a753b4520879dfb4379fb05e3a16b1a3d60b95ca95a",
+        "text_sha256": "ef71b6527283b48adc2c0501a6806e2a12bde94ea1ef3ca64842b4735b7d1fe5",
+        "typ": "praezision",
+        "text": "Preisgarantien bieten keinen absoluten Schutz vor Lieferstopps; so stellte etwa der Anbieter 'grüüün' im Oktober 2026 die Belieferung trotz zuvor beworbener 10-Jahres-Garantie kurzfristig ein.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-14 21:15 UTC",
+        "herkunft": "dossier-nachlese"
       },
       {
         "typ": "luecke",
@@ -2897,6 +3117,17 @@
         "herkunft": "dossier-nachlese"
       },
       {
+        "id": "35c9dac514505dbcfb2b",
+        "slug": "2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check",
+        "fassung_sha256": "db1d1bee3efd873502d35504d7ce62d768fc1ecc6a2732cd759b022a02d58341",
+        "text_sha256": "deb751480c512576c186378ccd9deae8723d20d4c0300af8f9f22f88a8b6b8dd",
+        "typ": "praezision",
+        "text": "Der Fokus auf Kündigungsfristen ist unzureichend; Verbraucher müssen die Anbieterstabilität prüfen, da selbst 10-jährige Preisgarantien bei plötzlichem Lieferstopp (Fall 'grüüün') wertlos sind.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-14 21:15 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
         "id": "4232b77745f1559839a5",
         "slug": "2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check",
         "fassung_sha256": "24ee56dc02ab55439493522c6742bdeaf898c471c18157b85a3118d1119e34e5",
@@ -2908,6 +3139,17 @@
         "herkunft": "dossier-nachlese"
       },
       {
+        "id": "71bf4d64394b41b4ebc5",
+        "slug": "2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check",
+        "fassung_sha256": "db1d1bee3efd873502d35504d7ce62d768fc1ecc6a2732cd759b022a02d58341",
+        "text_sha256": "deb751480c512576c186378ccd9deae8723d20d4c0300af8f9f22f88a8b6b8dd",
+        "typ": "luecke",
+        "text": "Es fehlt der Hinweis auf die rechtliche Prüfung von Preiserhöhungen; erfolgreiche Sammelklagen gegen Anbieter wie ExtraEnergie belegen, dass Erhöhungen oft unzulässig sind.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-14 21:15 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
         "id": "9c67474aa62927df4ee4",
         "slug": "2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check",
         "fassung_sha256": "24ee56dc02ab55439493522c6742bdeaf898c471c18157b85a3118d1119e34e5",
@@ -2916,6 +3158,17 @@
         "text": "Die Angabe zum gesetzlichen Grenzwert für den Standby-Verbrauch (0,5 Watt) wird als Fakt dargestellt, ist aber in der Quelle zur Produktsicherheit nicht belegt.",
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
         "zuletzt_gesehen": "2026-11-20 13:31 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "a500dac95a8313ce0908",
+        "slug": "2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check",
+        "fassung_sha256": "db1d1bee3efd873502d35504d7ce62d768fc1ecc6a2732cd759b022a02d58341",
+        "text_sha256": "deb751480c512576c186378ccd9deae8723d20d4c0300af8f9f22f88a8b6b8dd",
+        "typ": "praezision",
+        "text": "Das Versprechen, die 'besten Tarife' zu finden, ist ohne Nennung von Auswahlkriterien und Marktabdeckung unpräzise, da Portale nur eine Selektion und nicht den Gesamtmarkt abbilden.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-14 21:15 UTC",
         "herkunft": "dossier-nachlese"
       },
       {
@@ -3095,6 +3348,28 @@
         "herkunft": "dossier-nachlese"
       },
       {
+        "id": "9e3504c9874f736f0952",
+        "slug": "2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet",
+        "fassung_sha256": "140c2090cc1bdb6115339c5d17c289521486808cc6453ba313ed10725071c016",
+        "text_sha256": "70cad7904844c4641dc2e3bc8acd6c6f0ce700f3e04e109f69773b7bec192f0d",
+        "typ": "praezision",
+        "text": "Die gesetzliche Pflicht zur Weiterversorgung durch den alten Anbieter fällt unter die spezifischen Regulierungen der Breitbandversorgung, die im Artikel nicht konkret benannt werden.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-14 21:15 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "d1a6f7432cc252ab54a1",
+        "slug": "2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet",
+        "fassung_sha256": "140c2090cc1bdb6115339c5d17c289521486808cc6453ba313ed10725071c016",
+        "text_sha256": "70cad7904844c4641dc2e3bc8acd6c6f0ce700f3e04e109f69773b7bec192f0d",
+        "typ": "luecke",
+        "text": "Der Artikel nennt 'gesetzliche Regelungen', versäumt es aber, die Bundesnetzagentur als zuständige Aufsichtsbehörde für die Überwachung der Unternehmenspflichten im Telekommunikationsmarkt zu benennen.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-14 21:15 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
         "id": "f229e8455cc020e41f6d",
         "slug": "2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet",
         "fassung_sha256": "1473f78bc82d4fcd6443549f2308bd8a618b9f6d878e9933ef0f6fb7f8b42656",
@@ -3106,6 +3381,17 @@
         "herkunft": "dossier-nachlese"
       },
       {
+        "id": "0b3b7f93ce9ede081d63",
+        "slug": "2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed",
+        "fassung_sha256": "0d2f09c999e4775dd37b3041056682a6d59e285db6993cb8d5536470185db40d",
+        "text_sha256": "1c0ff9c3a501aeb151a67e7fc7126443738a95cb235ea67f2efcb57d7c695b49",
+        "typ": "praezision",
+        "text": "Die Einstufung 'Extrem schnell' für Cloudflare ist ein Superlativ ohne messbare Datenbasis; hier ist eine eigene Messung statt eines Pauschalurteils erforderlich.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+        "zuletzt_gesehen": "2026-12-14 21:16 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
         "id": "1189ae6574e7b39ffd14",
         "slug": "2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed",
         "fassung_sha256": "6374b2938d40a37b693edd049d1cbb07cbc357c39ae99c154490022a84f824b5",
@@ -3114,6 +3400,28 @@
         "text": "Aussage, dass alle genannten DNS‑Dienste dauerhaft kostenlos sind, fehlt eine Quelle.",
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
         "zuletzt_gesehen": "2026-11-25 14:53 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "2f9e297b28e776f50b71",
+        "slug": "2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed",
+        "fassung_sha256": "0d2f09c999e4775dd37b3041056682a6d59e285db6993cb8d5536470185db40d",
+        "text_sha256": "1c0ff9c3a501aeb151a67e7fc7126443738a95cb235ea67f2efcb57d7c695b49",
+        "typ": "luecke",
+        "text": "Der Ratgeber empfiehlt bei Performance-Problemen den Anbieterwechsel, lässt aber den gesetzlichen Anspruch auf Grundversorgung unerwähnt.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+        "zuletzt_gesehen": "2026-12-14 21:16 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "4986ed95b105fe6f3bca",
+        "slug": "2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed",
+        "fassung_sha256": "0d2f09c999e4775dd37b3041056682a6d59e285db6993cb8d5536470185db40d",
+        "text_sha256": "1c0ff9c3a501aeb151a67e7fc7126443738a95cb235ea67f2efcb57d7c695b49",
+        "typ": "luecke",
+        "text": "Der Artikel thematisiert Performance-Probleme der Anbieter, lässt aber den regulatorischen Rahmen der Unternehmenspflichten gemäß Bundesnetzagentur unerwähnt.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-14 21:16 UTC",
         "herkunft": "dossier-nachlese"
       },
       {
@@ -3136,6 +3444,28 @@
         "text": "Behauptung, dass ein schnellerer DNS-Server die Wartezeit beim Seitenaufruf spürbar verkürzt, ohne Quellenangabe.",
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
         "zuletzt_gesehen": "2026-11-25 14:53 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "917f46ce4187e44ebf3c",
+        "slug": "2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed",
+        "fassung_sha256": "0d2f09c999e4775dd37b3041056682a6d59e285db6993cb8d5536470185db40d",
+        "text_sha256": "1c0ff9c3a501aeb151a67e7fc7126443738a95cb235ea67f2efcb57d7c695b49",
+        "typ": "luecke",
+        "text": "Bei der Erörterung von Sicherheit und Phishing fehlt der Bezug zur staatlich überwachten Technik- und Produktsicherheit oder der Öffentlichen Sicherheit.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-14 21:16 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "bb765d45c8f48615cb96",
+        "slug": "2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed",
+        "fassung_sha256": "0d2f09c999e4775dd37b3041056682a6d59e285db6993cb8d5536470185db40d",
+        "text_sha256": "1c0ff9c3a501aeb151a67e7fc7126443738a95cb235ea67f2efcb57d7c695b49",
+        "typ": "praezision",
+        "text": "Das Versprechen einer schnelleren Reaktion differenziert nicht zwischen der Software-Latenz (DNS) und der regulatorisch definierten Breitbandversorgung.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-14 21:16 UTC",
         "herkunft": "dossier-nachlese"
       },
       {
@@ -3393,69 +3723,36 @@
       },
       {
         "typ": "luecke",
-        "text": "Wichtige Rechtsprechung zu unzulässigen Kostenabwälzungen fehlt; laut OLG Rostock dürfen Veranstalter Mehrkosten (z. B. bei Quarantäne) nicht auf Reisende übertragen, was das finanzielle Risiko mindert.",
+        "text": "Die Checkliste zum Pauschalreiserecht bleibt unkonkret; aktuelle Urteile verbieten unfaire Klauseln, die Reisende bei Ereignissen wie Quarantäne finanziell belasten.",
+        "stelle": "Reiserücktritt, Auslandskranken sowie Fahrgastrechte und Pauschalreiserecht geprüft?",
+        "beleg": "",
+        "id": "762612b127b93c107506",
+        "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+        "fassung_sha256": "9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12",
+        "text_sha256": "200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Bei der Warnung vor mangelnder Transparenz fehlt der Hinweis auf den Fernverkehr der Bahn; laut VZBV-Untersuchung ist die Preisgestaltung dort für Verbraucher oft schwer nachvollziehbar.",
+        "stelle": "Mangelnde Transparenz führt schnell zu einem leeren Konto. Wer seine Kosten nicht vorab sieht, verliert die Kontrolle.",
+        "beleg": "",
+        "id": "8e5e70b300b1477b0007",
+        "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+        "fassung_sha256": "9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12",
+        "text_sha256": "200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Der Ratgeber warnt vor Stornorisiken, versäumt aber den Hinweis auf aktuelle Rechtsprechung, nach der Reiseveranstalter Mehrkosten für Quarantäne nicht auf Kunden abwälzen dürfen.",
         "stelle": "Ein weiterer Fehler ist das Ignorieren von Stornobedingungen. Ein günstiger Tarif ohne Storno-Option ist riskant.",
         "beleg": "",
-        "id": "2f7d4bdd224d6203ddee",
+        "id": "b66d5887450842768f9b",
         "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
         "fassung_sha256": "9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12",
         "text_sha256": "200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a",
-        "zuletzt_gesehen": "2026-12-16 00:47 UTC"
-      },
-      {
-        "id": "5a447ca1fb86e112454d",
-        "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
-        "fassung_sha256": "326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79",
-        "text_sha256": "c96f22f56e4fe8620f14bc2b87349ea13b49e4bc1f7a535f7f3885893fa031d8",
-        "typ": "luecke",
-        "text": "Die Modellrechnung nutzt Referenzwerte für jährliche Ersparnisse (z. B. 120 € bei Strom), ohne eine Primärquelle oder einen Absender (wie BDEW oder VZ) für diese Marktdaten zu nennen.",
-        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-        "zuletzt_gesehen": "2026-11-30 16:04 UTC",
-        "herkunft": "dossier-nachlese"
-      },
-      {
-        "typ": "luecke",
-        "text": "Bei der Kalkulation von Spritkosten fehlt der Hinweis auf die aktuelle Marktdebatte um überhöhte Gewinnmargen der Raffinerien, die laut vzbv die Entlastung der Verbraucher an Tankstellen bremsen.",
-        "stelle": "So zahlst du nur den Sprit, den du wirklich verbrauchst.",
-        "beleg": "",
-        "id": "8f0b2fb9fd6eef82a307",
-        "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
-        "fassung_sha256": "9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12",
-        "text_sha256": "200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a",
-        "zuletzt_gesehen": "2026-12-16 00:47 UTC"
-      },
-      {
-        "id": "d6fd8334ef54109d7cd5",
-        "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
-        "fassung_sha256": "326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79",
-        "text_sha256": "c96f22f56e4fe8620f14bc2b87349ea13b49e4bc1f7a535f7f3885893fa031d8",
-        "typ": "luecke",
-        "text": "Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (z. B. Fahrgastrechte oder Pauschalreiserecht), den die Verbraucherzentrale als zentrales Wissen für diesen Bereich ausweist.",
-        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-        "zuletzt_gesehen": "2026-11-30 16:04 UTC",
-        "herkunft": "dossier-nachlese"
-      },
-      {
-        "id": "e131b8407ab983849272",
-        "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
-        "fassung_sha256": "326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79",
-        "text_sha256": "c96f22f56e4fe8620f14bc2b87349ea13b49e4bc1f7a535f7f3885893fa031d8",
-        "typ": "praezision",
-        "text": "Die Aussage zu günstigeren Flugpreisen an Dienstagen ist ein unbelegter Markttrend; die Quelle führt 'Preise & Tarife' allgemein auf, ohne diesen spezifischen Wochentags-Vorteil zu stützen.",
-        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-        "zuletzt_gesehen": "2026-11-30 16:04 UTC",
-        "herkunft": "dossier-nachlese"
-      },
-      {
-        "typ": "praezision",
-        "text": "Die pauschale Aussage zur Weitergabe von Kosten ist unpräzise, da Gerichte Preiserhöhungen trotz Preisgarantie (z. B. bei ExtraEnergie) bereits für unzulässig erklärt haben.",
-        "stelle": "Steigen hingegen staatliche Steuern, Abgaben oder die Netzentgelte, darf der Versorger diese Erhöhungen oft an dich weitergeben.",
-        "beleg": "",
-        "id": "19bfde0294f4154c6bf7",
-        "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
-        "fassung_sha256": "505b62a655777b7acaefe0a033312842f9bb9c4766b3d1e74123da911204e0b1",
-        "text_sha256": "53ea8caff0792f0b293a46b12ed54c84c70331de1f428cfb7ffce0a8a16821ba",
-        "zuletzt_gesehen": "2026-12-16 00:47 UTC"
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
       },
       {
         "typ": "praezision",
@@ -3463,17 +3760,6 @@
         "stelle": "In einer Welt schwankender Rohstoffpreise bietet dir ein fester Preis pro Kilowattstunde mentale Entlastung.",
         "beleg": "",
         "id": "2e8b229840c150f5dc0d",
-        "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
-        "fassung_sha256": "505b62a655777b7acaefe0a033312842f9bb9c4766b3d1e74123da911204e0b1",
-        "text_sha256": "53ea8caff0792f0b293a46b12ed54c84c70331de1f428cfb7ffce0a8a16821ba",
-        "zuletzt_gesehen": "2026-12-16 00:47 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Für die Markttransparenz und Datenerhebung hat die Bundesnetzagentur die neue Festlegung HEDWIG erlassen, die bei der Beurteilung der Marktabdeckung von Plattformen relevant ist.",
-        "stelle": "Wichtig ist, dass du neutrale Plattformen nutzt, die eine breite Marktabdeckung bieten.",
-        "beleg": "",
-        "id": "40cc2786307979fe4104",
         "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
         "fassung_sha256": "505b62a655777b7acaefe0a033312842f9bb9c4766b3d1e74123da911204e0b1",
         "text_sha256": "53ea8caff0792f0b293a46b12ed54c84c70331de1f428cfb7ffce0a8a16821ba",
@@ -3492,80 +3778,91 @@
       },
       {
         "typ": "luecke",
-        "text": "Die Warnung vor der Grundversorgung ignoriert ein massives Wissensdefizit: Laut Erhebungen kennen 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht.",
-        "stelle": "Die frühzeitige Prüfung der Vertragslaufzeiten verhindert teure Verlängerungen in der Grundversorgung.",
+        "text": "Statt vager 'Expertenbeobachtungen' sollte die neue Festlegung 'HEDWIG' der Bundesnetzagentur zur systematischen Erhebung von Marktdaten als Referenz dienen.",
+        "stelle": "Viele Experten beobachten, dass diese Entgelte tendenziell steigen. Eine Preisgarantie, die nur den Energiekostenanteil fixiert, lässt diese Flanke offen.",
         "beleg": "",
-        "id": "76894960f2a97b457be7",
+        "id": "61356effe6ce97272cd4",
         "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
-        "fassung_sha256": "505b62a655777b7acaefe0a033312842f9bb9c4766b3d1e74123da911204e0b1",
-        "text_sha256": "53ea8caff0792f0b293a46b12ed54c84c70331de1f428cfb7ffce0a8a16821ba",
-        "zuletzt_gesehen": "2026-12-16 00:47 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Eine Preisgarantie schützt oft nur vor Schwankungen beim Energiepreis, nicht vor Steuern oder staatlichen Umlagen.",
-        "stelle": "Eine Preisgarantie schützt oft nur vor Schwankungen beim Energiepreis, nicht vor Steuern oder staatlichen Umlagen.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "eb758627f22255c605e6",
-        "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
-        "fassung_sha256": "dda6a0709e87cad639bb8811a84bfb197c6672a5428fe4fd8998e5e3002c465a",
-        "text_sha256": "7b0a25e652cffbc105291911040ec65dcb149cc2f55c327d56beb73db3413c82",
-        "zuletzt_gesehen": "2026-12-02 09:58 UTC"
+        "fassung_sha256": "0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1",
+        "text_sha256": "1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
       },
       {
         "typ": "praezision",
-        "text": "Eine Preisgarantie ist besonders dann sinnvoll, wenn sie mindestens die gesamte kommende Heizperiode abdeckt und die Laufzeit mit der Garantiedauer identisch ist.",
-        "stelle": "Eine Preisgarantie ist besonders dann sinnvoll, wenn sie mindestens die gesamte kommende Heizperiode abdeckt und die Laufzeit mit der Garantiedauer identisch ist.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "ebfd79520e6bb4b43951",
-        "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
-        "fassung_sha256": "dda6a0709e87cad639bb8811a84bfb197c6672a5428fe4fd8998e5e3002c465a",
-        "text_sha256": "7b0a25e652cffbc105291911040ec65dcb149cc2f55c327d56beb73db3413c82",
-        "zuletzt_gesehen": "2026-12-02 09:58 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Die Grundversorgung ist gesetzlich verpflichtet, jeden zu beliefern, ist aber fast immer der teuerste Tarif am Markt.",
-        "stelle": "Die Grundversorgung ist gesetzlich verpflichtet, jeden zu beliefern, ist aber fast immer der teuerste Tarif am Markt.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "fda1671a1135e68a2daf",
-        "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
-        "fassung_sha256": "dda6a0709e87cad639bb8811a84bfb197c6672a5428fe4fd8998e5e3002c465a",
-        "text_sha256": "7b0a25e652cffbc105291911040ec65dcb149cc2f55c327d56beb73db3413c82",
-        "zuletzt_gesehen": "2026-12-02 09:58 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Keine Quelle für die Aussage, dass die Zinsen 2026 nicht mehr auf dem Nullpunkt seien, angegeben.",
-        "stelle": "Im Jahr 2026 hat sich der Markt stabilisiert. Die Zinsen sind nicht mehr auf dem Nullpunkt.",
+        "text": "Die pauschale Aussage, Preiserhöhungen bei Umlagen seien zulässig, ignoriert aktuelle Rechtsprechung; das OLG Hamm erklärte solche Erhöhungen bei ExtraEnergie für unzulässig.",
+        "stelle": "In diesem Fall dürfen Erhöhungen der Mehrwertsteuer, der CO2-Abgabe oder anderer staatlicher Umlagen an dich weitergegeben werden.",
         "beleg": "",
-        "id": "071b824b95859c387f4b",
-        "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
-        "fassung_sha256": "a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174",
-        "text_sha256": "ac47107d0d4269d1e9b76c71fd81bb4edf9e242ab292b515e85d65cce917e8c9",
-        "zuletzt_gesehen": "2026-12-02 09:58 UTC"
+        "id": "7193e5e6bc1b18783afd",
+        "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
+        "fassung_sha256": "0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1",
+        "text_sha256": "1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Die suggerierte Sicherheit einer Preisgarantie ist lückenhaft; Anbieter können die Belieferung trotz langjähriger Garantien kurzfristig einstellen (Fall 'grüüün').",
+        "stelle": "In einer Welt schwankender Rohstoffpreise bietet dir ein fester Preis pro Kilowattstunde mentale Entlastung. Du weißt genau, welcher Betrag für deinen Verbrauch fällig wird.",
+        "beleg": "",
+        "id": "a14711b5963da1b950f5",
+        "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
+        "fassung_sha256": "0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1",
+        "text_sha256": "1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
       },
       {
         "typ": "luecke",
-        "text": "Keine Quelle für die angenommene Tagesgeldzinsen von 3,5 % pro Jahr angegeben.",
+        "text": "Der Artikel vernachlässigt die mangelnde Transparenz für Verbraucher; laut vzbv-Gutachten kennen 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht.",
+        "stelle": "Die Grundversorgung ist gesetzlich verpflichtet, jeden zu beliefern, kann jedoch teurer sein als andere Tarife.",
+        "beleg": "",
+        "id": "d85bb0c1edfe97cc4997",
+        "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
+        "fassung_sha256": "0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1",
+        "text_sha256": "1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle für die genannte Tagesgeldzinsrate von 3,5 % p.a.",
         "stelle": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
-        "beleg": "",
-        "id": "41162f53d2cd1e08de8a",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130",
+        "id": "7bb63de6d2b500e63a6e",
         "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
-        "fassung_sha256": "a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174",
-        "text_sha256": "ac47107d0d4269d1e9b76c71fd81bb4edf9e242ab292b515e85d65cce917e8c9",
-        "zuletzt_gesehen": "2026-12-02 09:58 UTC"
+        "fassung_sha256": "83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c",
+        "text_sha256": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
       },
       {
         "typ": "luecke",
-        "text": "Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026) angegeben.",
-        "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026);",
-        "beleg": "",
-        "id": "d58eb99049142e9c35bf",
+        "text": "Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € (Stand 2024/2025/2026).",
+        "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026); das ist eine Modellannahme.",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
+        "id": "c9b25729b5a4d89fdb78",
         "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
-        "fassung_sha256": "a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174",
-        "text_sha256": "ac47107d0d4269d1e9b76c71fd81bb4edf9e242ab292b515e85d65cce917e8c9",
-        "zuletzt_gesehen": "2026-12-02 09:58 UTC"
+        "fassung_sha256": "83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c",
+        "text_sha256": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle für die Aussage, dass das Girokonto wegen fehlender Verzinsung ungeeignet ist.",
+        "stelle": "Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition.",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130",
+        "id": "dd9245f7160375cc5390",
+        "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+        "fassung_sha256": "83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c",
+        "text_sha256": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle für die Aussage, dass ein Notgroschen von 1.000 € für die meisten Haushalte zu wenig ist.",
+        "stelle": "Reicht ein Notgroschen von 1.000 € aus? Für den Anfang ist das ein guter erster Schritt.",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
+        "id": "efd542055b0a975f6377",
+        "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+        "fassung_sha256": "83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c",
+        "text_sha256": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
       },
       {
         "typ": "luecke",
@@ -3670,111 +3967,45 @@
         "typ": "luecke",
         "text": "In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert.",
         "stelle": "In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert.",
-        "beleg": "",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130",
         "id": "161ce218a822537af2a0",
         "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
-        "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
-        "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
-        "zuletzt_gesehen": "2026-12-04 22:35 UTC"
+        "fassung_sha256": "2709576d28cfb58c14a9382117dbf5da6a5fdd6d837cfbaeb456c9d2fdbc3189",
+        "text_sha256": "226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Faustregel: Halte mindestens drei bis sechs Netto-Monatsgehälter als Reserve bereit, bevor du über riskantere Anlagen nachdenkst.",
+        "stelle": "Faustregel: Halte mindestens drei bis sechs Netto-Monatsgehälter als Reserve bereit, bevor du über riskantere Anlagen nachdenkst.",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130",
+        "id": "b5b8d00c8a1e69b1d9b7",
+        "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+        "fassung_sha256": "2709576d28cfb58c14a9382117dbf5da6a5fdd6d837cfbaeb456c9d2fdbc3189",
+        "text_sha256": "226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
       },
       {
         "typ": "praezision",
-        "text": "Ein Notgroschen sollte nicht unendlich groß sein. Alles, was über die sechs Monatsgehälter hinausgeht, könnte langfristig rentabler in ETFs angelegt werden.",
-        "stelle": "Ein Notgroschen sollte nicht unendlich groß sein. Alles, was über die sechs Monatsgehälter hinausgeht, könnte langfristig rentabler in ETFs angelegt werden.",
-        "beleg": "",
-        "id": "88d0c77803418e6cf6fb",
-        "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
-        "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
-        "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
-        "zuletzt_gesehen": "2026-12-04 22:35 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Du musst innerhalb von 24 bis 48 Stunden über den Betrag verfügen können; das ist ein Modellwert.",
-        "stelle": "Du musst innerhalb von 24 bis 48 Stunden über den Betrag verfügen können; das ist ein Modellwert.",
-        "beleg": "",
-        "id": "8b5abbb20c53185ebfc4",
-        "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
-        "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
-        "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
-        "zuletzt_gesehen": "2026-12-04 22:35 UTC"
-      },
-      {
-        "typ": "luecke",
         "text": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
         "stelle": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
-        "beleg": "",
-        "id": "d57feba331d66fa5ce1d",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
+        "id": "e58a614f4b7e6ab1501e",
         "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
-        "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
-        "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
-        "zuletzt_gesehen": "2026-12-04 22:35 UTC"
+        "fassung_sha256": "2709576d28cfb58c14a9382117dbf5da6a5fdd6d837cfbaeb456c9d2fdbc3189",
+        "text_sha256": "226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
       },
       {
         "typ": "luecke",
-        "text": "Ein guter Tagesgeld Vergleich hilft dir, Anbieter mit fairen Konditionen zu finden. Achte dabei nicht nur auf den hohen Lockzins für Neukunden. Oft sinkt dieser nach wenigen Monaten drastisch ab.",
-        "stelle": "Achte dabei nicht nur auf den hohen Lockzins für Neukunden. Oft sinkt dieser nach wenigen Monaten drastisch ab.",
-        "beleg": "",
-        "id": "dd8b87f83ba85d06930f",
+        "text": "Inflation bedeutet Kaufkraftverlust; ein Notgroschen auf dem Girokonto schrumpft also real jedes Jahr.",
+        "stelle": "Inflation bedeutet Kaufkraftverlust. Wenn die Preise für Energie und Lebensmittel steigen, sinkt der Wert deines Geldes. Ein Notgroschen auf dem Girokonto schrumpft also real jedes Jahr.",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
+        "id": "f6e085603f5b5f9417dd",
         "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
-        "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
-        "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
-        "zuletzt_gesehen": "2026-12-04 22:35 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "5G ist längst keine Zukunftsmusik mehr. Im Jahr 2026 ist die Abdeckung in Deutschland sehr weit fortgeschritten.",
-        "stelle": "5G ist längst keine Zukunftsmusik mehr. Im Jahr 2026 ist die Abdeckung in Deutschland sehr weit fortgeschritten.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-        "id": "2d2e36a405dcc778427b",
-        "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
-        "fassung_sha256": "fdcd544f01a1c01f493cdc918458c8e75fda936549cb4f8e036435b0970ee46a",
-        "text_sha256": "e23d63308d01c0823f77764cab6b628f59cddeea3d35648916aa89c300874d93",
-        "zuletzt_gesehen": "2026-12-07 11:11 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Regelmäßiges Prüfen der Mobilfunkkosten senkt die monatlichen Fixkosten dauerhaft.",
-        "stelle": "Regelmäßiges Prüfen der Mobilfunkkosten senkt die monatlichen Fixkosten dauerhaft.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-        "id": "338fa44e8f897cb6c530",
-        "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
-        "fassung_sha256": "fdcd544f01a1c01f493cdc918458c8e75fda936549cb4f8e036435b0970ee46a",
-        "text_sha256": "e23d63308d01c0823f77764cab6b628f59cddeea3d35648916aa89c300874d93",
-        "zuletzt_gesehen": "2026-12-07 11:11 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Seit Ende 2021 darf die Mitnahme der Rufnummer zu einem anderen Anbieter für dich nichts mehr kosten.",
-        "stelle": "Seit Ende 2021 darf die Mitnahme der Rufnummer zu einem anderen Anbieter für dich nichts mehr kosten.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-        "id": "90034cbc0f7553090ad3",
-        "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
-        "fassung_sha256": "fdcd544f01a1c01f493cdc918458c8e75fda936549cb4f8e036435b0970ee46a",
-        "text_sha256": "e23d63308d01c0823f77764cab6b628f59cddeea3d35648916aa89c300874d93",
-        "zuletzt_gesehen": "2026-12-07 11:11 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve zu ermitteln.",
-        "stelle": "Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve zu ermitteln.",
-        "beleg": "",
-        "id": "322d9a4f30f54092a766",
-        "slug": "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
-        "fassung_sha256": "7067aeed407f68340d0447eba349501b53db06f8f429c5f39b1465bf1672d25e",
-        "text_sha256": "a158f0af6ab19d8d28f4620acf5820a7eda7fa7bc4f495858b317a4a06acb527",
-        "zuletzt_gesehen": "2026-12-07 11:11 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Die pauschale Empfehlung von drei Monaten (Annahme) dient nur als grobe Orientierung.",
-        "stelle": "Die pauschale Empfehlung von drei Monaten (Annahme) dient nur als grobe Orientierung.",
-        "beleg": "",
-        "id": "acba89193b1cc19309b2",
-        "slug": "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
-        "fassung_sha256": "7067aeed407f68340d0447eba349501b53db06f8f429c5f39b1465bf1672d25e",
-        "text_sha256": "a158f0af6ab19d8d28f4620acf5820a7eda7fa7bc4f495858b317a4a06acb527",
-        "zuletzt_gesehen": "2026-12-07 11:11 UTC"
+        "fassung_sha256": "2709576d28cfb58c14a9382117dbf5da6a5fdd6d837cfbaeb456c9d2fdbc3189",
+        "text_sha256": "226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
       },
       {
         "typ": "luecke",
@@ -3962,6 +4193,61 @@
         "fassung_sha256": "a41304142af0b9e8bbf25072f39de8207b325e50a849521ae32f43db3ac359cb",
         "text_sha256": "aca687c0773a99165d00682989f8d3ddc9f4c1c7f1d643c7fa2585e8b17496c4",
         "zuletzt_gesehen": "2026-12-16 00:47 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Ein breit gestreuter Welt‑ETF, der große und mittlere Unternehmen aus vielen Ländern abbildet, bietet die höchste Diversifikation bei moderaten Kosten.",
+        "stelle": "Ein breit gestreuter Welt‑ETF, der große und mittlere Unternehmen aus vielen Ländern abbildet, bietet die höchste Diversifikation bei moderaten Kosten.",
+        "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html",
+        "id": "09515783971af73e8484",
+        "slug": "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich",
+        "fassung_sha256": "a042724bbeea8b2ffe71f0676bb457f5504f7240702ae30f657574791f2a2242",
+        "text_sha256": "8c95554c44e8daf517e9eea2d16dc5dcc2b52db2f60caa292f1733aab07742fb",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Du sparst 100 € monatlich in einen ETF mit einer TER von 0,2 %.",
+        "stelle": "Du sparst 100 € monatlich in einen ETF mit einer TER von 0,2 %.",
+        "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html",
+        "id": "0ef53b00d393f52eddaf",
+        "slug": "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich",
+        "fassung_sha256": "a042724bbeea8b2ffe71f0676bb457f5504f7240702ae30f657574791f2a2242",
+        "text_sha256": "8c95554c44e8daf517e9eea2d16dc5dcc2b52db2f60caa292f1733aab07742fb",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Eine gängige Faustregel ist die 50‑30‑20‑Regel: 20 % deines Nettoeinkommens für langfristiges Sparen und Investieren.",
+        "stelle": "Eine gängige Faustregel ist die 50‑30‑20‑Regel: 20 % deines Nettoeinkommens für langfristiges Sparen und Investieren.",
+        "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html",
+        "id": "10b9e68e6cf45800c1b8",
+        "slug": "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich",
+        "fassung_sha256": "a042724bbeea8b2ffe71f0676bb457f5504f7240702ae30f657574791f2a2242",
+        "text_sha256": "8c95554c44e8daf517e9eea2d16dc5dcc2b52db2f60caa292f1733aab07742fb",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Der monatliche Betrag lässt sich flexibel an dein Budget anpassen – du kannst sofort starten, sobald du einen kleinen Notgroschen von drei bis sechs Monatsgehältern aufgebaut hast.",
+        "stelle": "Der monatliche Betrag lässt sich flexibel an dein Budget anpassen – du kannst sofort starten, sobald du einen kleinen Notgroschen von drei bis sechs Monatsgehältern aufgebaut hast.",
+        "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html",
+        "id": "7a107ad437625be465e5",
+        "slug": "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich",
+        "fassung_sha256": "a042724bbeea8b2ffe71f0676bb457f5504f7240702ae30f657574791f2a2242",
+        "text_sha256": "8c95554c44e8daf517e9eea2d16dc5dcc2b52db2f60caa292f1733aab07742fb",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Viele Anbieter erlauben eine Kündigung zum Monatsende, wenn du die Mindestlaufzeit von drei Monaten überschreitest.",
+        "stelle": "Viele Anbieter erlauben eine Kündigung zum Monatsende, wenn du die Mindestlaufzeit von drei Monaten überschreitest.",
+        "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html",
+        "id": "a87bd7a8a9183fe6ca00",
+        "slug": "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich",
+        "fassung_sha256": "a042724bbeea8b2ffe71f0676bb457f5504f7240702ae30f657574791f2a2242",
+        "text_sha256": "8c95554c44e8daf517e9eea2d16dc5dcc2b52db2f60caa292f1733aab07742fb",
+        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
       },
       {
         "typ": "luecke",
@@ -4215,13 +4501,13 @@
     "geo_luecken": {
       "Konkrete Zahlen/Euro-Beträge im Text (Zitierbarkeit)": 13,
       "Mindestens eine Tabelle (extrahierbare Struktur)": 22,
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 41,
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 16,
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 40,
+      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 17,
       "Sichtbares Prüfdatum (`faktencheck:`)": 8,
       "FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)": 3
     },
-    "deckung_prozent": 490.5,
-    "bedarf_je_woche": 28.5,
+    "deckung_prozent": 489.1,
+    "bedarf_je_woche": 28.6,
     "abbau_tage": 0,
     "nachhol_frist_tage": 7,
     "abbrueche": 0
@@ -4422,6 +4708,17 @@
     },
     {
       "typ": "luecke",
+      "text": "Die pauschale Marktdaten-Aussage zu stabilen Preisen bei Mehrleistung ist unbelegt; die aktuelle Fundstelle betont hingegen das wachsende finanzielle Risiko durch die Klimakrise.",
+      "stelle": "Ein zeitgemäßer Vertrag mit besseren Leistungen ist oft nicht teurer als ein veralteter Altvertrag.",
+      "beleg": "",
+      "id": "5eef251b7dd79815d4e0",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Die genannten Schadenskosten (6.000 € bis 25.000 €) sind Marktdaten in Fakten-Positur ohne Quellenbeleg oder Kennzeichnung als Modellannahme.",
       "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
@@ -4454,6 +4751,17 @@
       "herkunft": "dossier-nachlese"
     },
     {
+      "typ": "luecke",
+      "text": "Der Ratgeber verschweigt das enorme Ausmaß der Versicherungslücke; laut VZBV verfügen rund acht Millionen Wohngebäude in Deutschland über keinen Schutz gegen Naturgefahren.",
+      "stelle": "Meist fehlt gar nicht die Police. Das Problem steckt im Detail.",
+      "beleg": "",
+      "id": "8eec9fd51528ae56628b",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
       "id": "8f4326b24b18f3b3ecfe",
       "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
       "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
@@ -4474,6 +4782,17 @@
       "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
       "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
       "zuletzt_gesehen": "2026-12-11 21:23 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen, konkret die vom VZBV geforderte Weiterentwicklung der Elementarschadenversicherung gemäß Koalitionsvertrag.",
+      "stelle": "Ein umfassender Elementarschutz ist angesichts der klimatischen Veränderungen heute unverzichtbar.",
+      "beleg": "",
+      "id": "a386808cd024d5627030",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
     },
     {
       "typ": "luecke",
@@ -4874,6 +5193,39 @@
       "zuletzt_gesehen": "2026-11-04 12:30 UTC"
     },
     {
+      "typ": "luecke",
+      "text": "Der Schutz kostet nur wenige Euro im Monat – keine Quelle angegeben, Preisangaben fehlen.",
+      "stelle": "Der Schutz kostet nur wenige Euro im Monat.",
+      "beleg": "",
+      "id": "0c873b3b1ffb6711c81f",
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+      "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen – keine Belegangabe.",
+      "stelle": "Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen.",
+      "beleg": "",
+      "id": "0e1d7ce4310440bfc12a",
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+      "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Kosten für Schlüsselverlust von ca. 3.000 € bis 15.000 € werden genannt, jedoch ohne Quelle.",
+      "stelle": "Eine elektronische Schließanlage ist teuer. In einem großen Haus kann der Tausch Kosten von ca. 3.000 € bis 15.000 € verursachen.",
+      "beleg": "",
+      "id": "1efb6b9c681527bdc3f1",
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+      "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
       "typ": "praezision",
       "text": "Die Erwähnung eines „Testsiegers“ ohne Nennung der zugrunde liegenden Messung oder des konkreten Vergleichszeitraums ist ein Pauschalurteil ohne belegte Datenbasis.",
       "stelle": "Zwischen dem Testsieger und dem billigsten Tarif liegen oft nur 10 € bis 25 € pro Jahr.",
@@ -4894,6 +5246,17 @@
       "beleg": "",
       "zuletzt_gesehen": "2026-12-14 21:30 UTC",
       "herkunft": "dossier-nachlese"
+    },
+    {
+      "typ": "luecke",
+      "text": "Preis von 4 bis 8 € im Monat für guten Schutz wird angegeben, jedoch nicht belegt.",
+      "stelle": "Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich.",
+      "beleg": "",
+      "id": "3472b7257b9fe7753f7c",
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+      "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
     },
     {
       "id": "44cd7bf183dddc2186dc",
@@ -5029,6 +5392,17 @@
     },
     {
       "typ": "luecke",
+      "text": "Empfohlen werden heute oft 50 Mio. Euro oder mehr als Deckungssumme – unbelegt.",
+      "stelle": "Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr)",
+      "beleg": "",
+      "id": "dfc7551a7e97153ec60b",
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+      "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Die Kostenspannen für Alltagsschäden (z. B. Schlüsselverlust bis 12.000 €) sind Marktfakten, die weder als Modellrechnung markiert noch durch eine Fundstelle belegt sind.",
       "stelle": "Verlust einer Schließanlagen-Card/Schlüssel | ca. 2.500 € bis 12.000 €",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
@@ -5073,6 +5447,39 @@
     },
     {
       "typ": "luecke",
+      "text": "wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann",
+      "stelle": "wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann",
+      "beleg": "",
+      "id": "0b56f83262a9287aa88a",
+      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+      "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+      "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "alter Standardtarif ... 580 € | günstiger Basistarif ... 285 € | starker Tarif ... 395 € | teurer Filialtarif ... 735 €",
+      "stelle": "| alter Standardtarif | nein | eingeschränkt | 580 € |\n| günstiger Basistarif | nein | ja | 285 € |\n| starker Tarif | ja | ja | 395 € |\n| teurer Filialtarif | ja | ja | 735 € |",
+      "beleg": "",
+      "id": "271a1deaa6d916cbdf35",
+      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+      "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+      "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein",
+      "stelle": "Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein",
+      "beleg": "",
+      "id": "3079351263f58920fe35",
+      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+      "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+      "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Schutz gegen Elementarschäden wie Hochwasser oder Starkregen.",
       "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema. In der Praxis reicht aber oft schon ein starker Regen, um Keller, Böden oder Technik teuer zu beschädigen.",
       "beleg": "",
@@ -5081,6 +5488,17 @@
       "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
       "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
       "zuletzt_gesehen": "2026-12-16 00:47 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Elementarschutz ist oft ein extra Baustein",
+      "stelle": "Elementarschutz ist oft ein extra Baustein",
+      "beleg": "",
+      "id": "3f2884379fc837769bc7",
+      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+      "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+      "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
     },
     {
       "id": "5769c3c4a5d0d1633494",
@@ -5092,6 +5510,17 @@
       "beleg": "",
       "zuletzt_gesehen": "2026-12-14 21:31 UTC",
       "herkunft": "dossier-nachlese"
+    },
+    {
+      "typ": "luecke",
+      "text": "ohne Selbstbeteiligung | 420 € | 500 € Selbstbeteiligung | 380 € | 1.000 € Selbstbeteiligung | 340 €",
+      "stelle": "| ohne Selbstbeteiligung | 420 € |\n| 500 € Selbstbeteiligung | 380 € |\n| 1.000 € Selbstbeteiligung | 340 € |",
+      "beleg": "",
+      "id": "77f731c5501a6b8f3c6f",
+      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+      "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+      "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
     },
     {
       "typ": "praezision",
@@ -6443,6 +6872,28 @@
     },
     {
       "typ": "luecke",
+      "text": "Früher Abschluss ist günstiger, weil junge Tiere meist günstigere Beiträge haben",
+      "stelle": "Wer früh abschließt, bekommt bessere Bedingungen: jüngeres Eintrittsalter, weniger Vorerkrankungen, breitere Tarifwahl, oft günstigere Beiträge.",
+      "beleg": "",
+      "id": "62d1a4e3464f2b467c0e",
+      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+      "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+      "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Stiftung Warentest hat in Finanztest 05/2025 insgesamt 121 Hunde‑OP‑Tarife geprüft",
+      "stelle": "Stiftung Warentest hat in Finanztest 05/2025 insgesamt 121 Hunde-OP-Tarife geprüft und dabei vor allem die Versicherungsbedingungen gewichtet – Beitragsspannen von rund 8 bis über 60 € monatlich zeige",
+      "beleg": "",
+      "id": "68da95d4a469007cdbdc",
+      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+      "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+      "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten Ordnung.",
       "stelle": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten O",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
@@ -6465,6 +6916,17 @@
     },
     {
       "typ": "luecke",
+      "text": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Steigerungen von rund 15 % bis 20 %",
+      "stelle": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten O",
+      "beleg": "",
+      "id": "cc4adf86e759173f2157",
+      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+      "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+      "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Keine Quelle für die genannte Kostensteigerung von 15‑20 % nach GOT‑Novelle 2022 angegeben.",
       "stelle": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten O",
       "beleg": "",
@@ -6477,13 +6939,13 @@
     {
       "typ": "luecke",
       "text": "Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €",
-      "stelle": "Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €",
-      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "stelle": "**Größere OP beim Hund** inklusive Narkose und Nachsorge: **1.800 € bis 3.000 €**",
+      "beleg": "",
       "id": "f3e72ee66b01870f85af",
       "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
       "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
       "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
-      "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
     },
     {
       "typ": "luecke",
@@ -10335,6 +10797,28 @@
     },
     {
       "typ": "luecke",
+      "text": "Die Checkliste zum Pauschalreiserecht bleibt unkonkret; aktuelle Urteile verbieten unfaire Klauseln, die Reisende bei Ereignissen wie Quarantäne finanziell belasten.",
+      "stelle": "Reiserücktritt, Auslandskranken sowie Fahrgastrechte und Pauschalreiserecht geprüft?",
+      "beleg": "",
+      "id": "762612b127b93c107506",
+      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+      "fassung_sha256": "9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12",
+      "text_sha256": "200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Bei der Warnung vor mangelnder Transparenz fehlt der Hinweis auf den Fernverkehr der Bahn; laut VZBV-Untersuchung ist die Preisgestaltung dort für Verbraucher oft schwer nachvollziehbar.",
+      "stelle": "Mangelnde Transparenz führt schnell zu einem leeren Konto. Wer seine Kosten nicht vorab sieht, verliert die Kontrolle.",
+      "beleg": "",
+      "id": "8e5e70b300b1477b0007",
+      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+      "fassung_sha256": "9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12",
+      "text_sha256": "200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Bei der Kalkulation von Spritkosten fehlt der Hinweis auf die aktuelle Marktdebatte um überhöhte Gewinnmargen der Raffinerien, die laut vzbv die Entlastung der Verbraucher an Tankstellen bremsen.",
       "stelle": "So zahlst du nur den Sprit, den du wirklich verbrauchst.",
       "beleg": "",
@@ -10343,6 +10827,17 @@
       "fassung_sha256": "9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12",
       "text_sha256": "200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a",
       "zuletzt_gesehen": "2026-12-16 00:47 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Ratgeber warnt vor Stornorisiken, versäumt aber den Hinweis auf aktuelle Rechtsprechung, nach der Reiseveranstalter Mehrkosten für Quarantäne nicht auf Kunden abwälzen dürfen.",
+      "stelle": "Ein weiterer Fehler ist das Ignorieren von Stornobedingungen. Ein günstiger Tarif ohne Storno-Option ist riskant.",
+      "beleg": "",
+      "id": "b66d5887450842768f9b",
+      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+      "fassung_sha256": "9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12",
+      "text_sha256": "200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
     },
     {
       "id": "d6fd8334ef54109d7cd5",
@@ -10412,6 +10907,28 @@
     },
     {
       "typ": "luecke",
+      "text": "Statt vager 'Expertenbeobachtungen' sollte die neue Festlegung 'HEDWIG' der Bundesnetzagentur zur systematischen Erhebung von Marktdaten als Referenz dienen.",
+      "stelle": "Viele Experten beobachten, dass diese Entgelte tendenziell steigen. Eine Preisgarantie, die nur den Energiekostenanteil fixiert, lässt diese Flanke offen.",
+      "beleg": "",
+      "id": "61356effe6ce97272cd4",
+      "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
+      "fassung_sha256": "0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1",
+      "text_sha256": "1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Die pauschale Aussage, Preiserhöhungen bei Umlagen seien zulässig, ignoriert aktuelle Rechtsprechung; das OLG Hamm erklärte solche Erhöhungen bei ExtraEnergie für unzulässig.",
+      "stelle": "In diesem Fall dürfen Erhöhungen der Mehrwertsteuer, der CO2-Abgabe oder anderer staatlicher Umlagen an dich weitergegeben werden.",
+      "beleg": "",
+      "id": "7193e5e6bc1b18783afd",
+      "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
+      "fassung_sha256": "0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1",
+      "text_sha256": "1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Die Warnung vor der Grundversorgung ignoriert ein massives Wissensdefizit: Laut Erhebungen kennen 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht.",
       "stelle": "Die frühzeitige Prüfung der Vertragslaufzeiten verhindert teure Verlängerungen in der Grundversorgung.",
       "beleg": "",
@@ -10420,6 +10937,28 @@
       "fassung_sha256": "505b62a655777b7acaefe0a033312842f9bb9c4766b3d1e74123da911204e0b1",
       "text_sha256": "53ea8caff0792f0b293a46b12ed54c84c70331de1f428cfb7ffce0a8a16821ba",
       "zuletzt_gesehen": "2026-12-16 00:47 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Die suggerierte Sicherheit einer Preisgarantie ist lückenhaft; Anbieter können die Belieferung trotz langjähriger Garantien kurzfristig einstellen (Fall 'grüüün').",
+      "stelle": "In einer Welt schwankender Rohstoffpreise bietet dir ein fester Preis pro Kilowattstunde mentale Entlastung. Du weißt genau, welcher Betrag für deinen Verbrauch fällig wird.",
+      "beleg": "",
+      "id": "a14711b5963da1b950f5",
+      "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
+      "fassung_sha256": "0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1",
+      "text_sha256": "1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Artikel vernachlässigt die mangelnde Transparenz für Verbraucher; laut vzbv-Gutachten kennen 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht.",
+      "stelle": "Die Grundversorgung ist gesetzlich verpflichtet, jeden zu beliefern, kann jedoch teurer sein als andere Tarife.",
+      "beleg": "",
+      "id": "d85bb0c1edfe97cc4997",
+      "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
+      "fassung_sha256": "0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1",
+      "text_sha256": "1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
     },
     {
       "typ": "luecke",
@@ -10478,6 +11017,28 @@
     },
     {
       "typ": "luecke",
+      "text": "Keine Quelle für die genannte Tagesgeldzinsrate von 3,5 % p.a.",
+      "stelle": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130",
+      "id": "7bb63de6d2b500e63a6e",
+      "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+      "fassung_sha256": "83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c",
+      "text_sha256": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € (Stand 2024/2025/2026).",
+      "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026); das ist eine Modellannahme.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
+      "id": "c9b25729b5a4d89fdb78",
+      "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+      "fassung_sha256": "83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c",
+      "text_sha256": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026) angegeben.",
       "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026);",
       "beleg": "",
@@ -10486,6 +11047,28 @@
       "fassung_sha256": "a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174",
       "text_sha256": "ac47107d0d4269d1e9b76c71fd81bb4edf9e242ab292b515e85d65cce917e8c9",
       "zuletzt_gesehen": "2026-12-02 09:58 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die Aussage, dass das Girokonto wegen fehlender Verzinsung ungeeignet ist.",
+      "stelle": "Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130",
+      "id": "dd9245f7160375cc5390",
+      "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+      "fassung_sha256": "83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c",
+      "text_sha256": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die Aussage, dass ein Notgroschen von 1.000 € für die meisten Haushalte zu wenig ist.",
+      "stelle": "Reicht ein Notgroschen von 1.000 € aus? Für den Anfang ist das ein guter erster Schritt.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
+      "id": "efd542055b0a975f6377",
+      "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+      "fassung_sha256": "83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c",
+      "text_sha256": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
     },
     {
       "typ": "luecke",
@@ -10590,12 +11173,12 @@
       "typ": "luecke",
       "text": "In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert.",
       "stelle": "In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert.",
-      "beleg": "",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130",
       "id": "161ce218a822537af2a0",
       "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
-      "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
-      "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
-      "zuletzt_gesehen": "2026-12-04 22:35 UTC"
+      "fassung_sha256": "2709576d28cfb58c14a9382117dbf5da6a5fdd6d837cfbaeb456c9d2fdbc3189",
+      "text_sha256": "226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
     },
     {
       "typ": "praezision",
@@ -10621,6 +11204,17 @@
     },
     {
       "typ": "luecke",
+      "text": "Faustregel: Halte mindestens drei bis sechs Netto-Monatsgehälter als Reserve bereit, bevor du über riskantere Anlagen nachdenkst.",
+      "stelle": "Faustregel: Halte mindestens drei bis sechs Netto-Monatsgehälter als Reserve bereit, bevor du über riskantere Anlagen nachdenkst.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130",
+      "id": "b5b8d00c8a1e69b1d9b7",
+      "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+      "fassung_sha256": "2709576d28cfb58c14a9382117dbf5da6a5fdd6d837cfbaeb456c9d2fdbc3189",
+      "text_sha256": "226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
       "stelle": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
       "beleg": "",
@@ -10640,6 +11234,28 @@
       "fassung_sha256": "fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386",
       "text_sha256": "a292c9180efd034cc2540239900da54a1bb0d92fccea665b36a3b2d543a2db00",
       "zuletzt_gesehen": "2026-12-04 22:35 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
+      "stelle": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
+      "id": "e58a614f4b7e6ab1501e",
+      "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+      "fassung_sha256": "2709576d28cfb58c14a9382117dbf5da6a5fdd6d837cfbaeb456c9d2fdbc3189",
+      "text_sha256": "226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Inflation bedeutet Kaufkraftverlust; ein Notgroschen auf dem Girokonto schrumpft also real jedes Jahr.",
+      "stelle": "Inflation bedeutet Kaufkraftverlust. Wenn die Preise für Energie und Lebensmittel steigen, sinkt der Wert deines Geldes. Ein Notgroschen auf dem Girokonto schrumpft also real jedes Jahr.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
+      "id": "f6e085603f5b5f9417dd",
+      "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+      "fassung_sha256": "2709576d28cfb58c14a9382117dbf5da6a5fdd6d837cfbaeb456c9d2fdbc3189",
+      "text_sha256": "226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
     },
     {
       "typ": "luecke",
@@ -10882,6 +11498,61 @@
       "fassung_sha256": "a41304142af0b9e8bbf25072f39de8207b325e50a849521ae32f43db3ac359cb",
       "text_sha256": "aca687c0773a99165d00682989f8d3ddc9f4c1c7f1d643c7fa2585e8b17496c4",
       "zuletzt_gesehen": "2026-12-16 00:47 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Ein breit gestreuter Welt‑ETF, der große und mittlere Unternehmen aus vielen Ländern abbildet, bietet die höchste Diversifikation bei moderaten Kosten.",
+      "stelle": "Ein breit gestreuter Welt‑ETF, der große und mittlere Unternehmen aus vielen Ländern abbildet, bietet die höchste Diversifikation bei moderaten Kosten.",
+      "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html",
+      "id": "09515783971af73e8484",
+      "slug": "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich",
+      "fassung_sha256": "a042724bbeea8b2ffe71f0676bb457f5504f7240702ae30f657574791f2a2242",
+      "text_sha256": "8c95554c44e8daf517e9eea2d16dc5dcc2b52db2f60caa292f1733aab07742fb",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Du sparst 100 € monatlich in einen ETF mit einer TER von 0,2 %.",
+      "stelle": "Du sparst 100 € monatlich in einen ETF mit einer TER von 0,2 %.",
+      "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html",
+      "id": "0ef53b00d393f52eddaf",
+      "slug": "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich",
+      "fassung_sha256": "a042724bbeea8b2ffe71f0676bb457f5504f7240702ae30f657574791f2a2242",
+      "text_sha256": "8c95554c44e8daf517e9eea2d16dc5dcc2b52db2f60caa292f1733aab07742fb",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Eine gängige Faustregel ist die 50‑30‑20‑Regel: 20 % deines Nettoeinkommens für langfristiges Sparen und Investieren.",
+      "stelle": "Eine gängige Faustregel ist die 50‑30‑20‑Regel: 20 % deines Nettoeinkommens für langfristiges Sparen und Investieren.",
+      "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html",
+      "id": "10b9e68e6cf45800c1b8",
+      "slug": "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich",
+      "fassung_sha256": "a042724bbeea8b2ffe71f0676bb457f5504f7240702ae30f657574791f2a2242",
+      "text_sha256": "8c95554c44e8daf517e9eea2d16dc5dcc2b52db2f60caa292f1733aab07742fb",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der monatliche Betrag lässt sich flexibel an dein Budget anpassen – du kannst sofort starten, sobald du einen kleinen Notgroschen von drei bis sechs Monatsgehältern aufgebaut hast.",
+      "stelle": "Der monatliche Betrag lässt sich flexibel an dein Budget anpassen – du kannst sofort starten, sobald du einen kleinen Notgroschen von drei bis sechs Monatsgehältern aufgebaut hast.",
+      "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html",
+      "id": "7a107ad437625be465e5",
+      "slug": "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich",
+      "fassung_sha256": "a042724bbeea8b2ffe71f0676bb457f5504f7240702ae30f657574791f2a2242",
+      "text_sha256": "8c95554c44e8daf517e9eea2d16dc5dcc2b52db2f60caa292f1733aab07742fb",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Viele Anbieter erlauben eine Kündigung zum Monatsende, wenn du die Mindestlaufzeit von drei Monaten überschreitest.",
+      "stelle": "Viele Anbieter erlauben eine Kündigung zum Monatsende, wenn du die Mindestlaufzeit von drei Monaten überschreitest.",
+      "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html",
+      "id": "a87bd7a8a9183fe6ca00",
+      "slug": "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich",
+      "fassung_sha256": "a042724bbeea8b2ffe71f0676bb457f5504f7240702ae30f657574791f2a2242",
+      "text_sha256": "8c95554c44e8daf517e9eea2d16dc5dcc2b52db2f60caa292f1733aab07742fb",
+      "zuletzt_gesehen": "2026-12-16 15:42 UTC"
     },
     {
       "typ": "luecke",
@@ -11136,7 +11807,7 @@
     "stichtag": "2026-12-16",
     "basis": "2026-12-16",
     "projiziert": false,
-    "artikel": 170,
+    "artikel": 171,
     "faellig": 20,
     "ueberfaellig": 11,
     "ueberfaellig_max_tage": 2,
@@ -11148,9 +11819,9 @@
     "budget": 20,
     "laeufe_je_tag": 1.0,
     "kapazitaet_je_tag": 20.0,
-    "bedarf_je_tag": 4.078,
-    "bedarf_je_woche": 28.5,
-    "deckung_prozent": 490.5,
+    "bedarf_je_tag": 4.089,
+    "bedarf_je_woche": 28.6,
+    "deckung_prozent": 489.1,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -11260,7 +11931,7 @@
         "folgeprüfung": false
       }
     ],
-    "offen_im_horizont": 170,
+    "offen_im_horizont": 171,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
@@ -11285,9 +11956,9 @@
       "faellig": false,
       "frist": "2026-12-30",
       "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
@@ -11297,6 +11968,17 @@
       "frist": "2027-01-01",
       "geo": 67,
       "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
+      "titel": "Handytarif vergleichen 2026: So sparst du bei Allnet-Flats",
+      "grund": "frisch geprüft vor 9 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-21",
+      "geo": 83,
+      "befund": false,
       "unvollstaendig": true,
       "status": "unvollstaendig"
     },
@@ -11385,8 +12067,8 @@
       "frist": "2026-12-17",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
@@ -11462,8 +12144,8 @@
       "frist": "2026-12-19",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
@@ -11473,8 +12155,8 @@
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
@@ -11484,8 +12166,8 @@
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
@@ -11495,8 +12177,8 @@
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
@@ -11539,8 +12221,8 @@
       "frist": "2026-12-21",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026",
@@ -11550,8 +12232,8 @@
       "frist": "2026-12-21",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden",
@@ -11605,8 +12287,8 @@
       "frist": "2026-12-25",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert",
@@ -11616,8 +12298,8 @@
       "frist": "2026-12-25",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
@@ -11627,8 +12309,8 @@
       "frist": "2026-12-25",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung",
@@ -11649,8 +12331,8 @@
       "frist": "2026-12-26",
       "geo": 67,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen",
@@ -11671,8 +12353,8 @@
       "frist": "2026-12-26",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
@@ -11704,8 +12386,8 @@
       "frist": "2026-12-27",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
@@ -11726,8 +12408,8 @@
       "frist": "2026-12-28",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
@@ -11737,8 +12419,8 @@
       "frist": "2026-12-28",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst",
@@ -11759,8 +12441,8 @@
       "frist": "2026-12-29",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
@@ -11792,8 +12474,8 @@
       "frist": "2026-12-29",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-26-gastarife-vergleichen-vor-dem-herbst",
@@ -11814,8 +12496,8 @@
       "frist": "2026-12-29",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
@@ -11825,8 +12507,8 @@
       "frist": "2026-12-30",
       "geo": 67,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet",
@@ -11847,11 +12529,22 @@
       "frist": "2026-12-30",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     }
   ],
   "offen": [
+    {
+      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
+      "titel": "Urlaub trotz kleinem Budget: Clevere Tricks für die Reise",
+      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-30",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
     {
       "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
       "titel": "Gas Preisgarantie: Lohnt sich der Schutz für 2026 jetzt?",
@@ -11860,6 +12553,17 @@
       "frist": "2027-01-01",
       "geo": 67,
       "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
+      "titel": "Handytarif vergleichen 2026: So sparst du bei Allnet-Flats",
+      "grund": "frisch geprüft vor 9 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-21",
+      "geo": 83,
+      "befund": false,
       "unvollstaendig": true,
       "status": "unvollstaendig"
     },
@@ -11948,8 +12652,8 @@
       "frist": "2026-12-17",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
@@ -11959,8 +12663,8 @@
       "frist": "2026-12-19",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
@@ -11970,8 +12674,8 @@
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
@@ -11981,8 +12685,8 @@
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
@@ -11992,8 +12696,8 @@
       "frist": "2026-12-20",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag",
@@ -12003,8 +12707,8 @@
       "frist": "2026-12-21",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026",
@@ -12014,8 +12718,8 @@
       "frist": "2026-12-21",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
@@ -12025,8 +12729,8 @@
       "frist": "2026-12-25",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert",
@@ -12036,8 +12740,8 @@
       "frist": "2026-12-25",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
@@ -12047,8 +12751,8 @@
       "frist": "2026-12-25",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "frugalismus",
@@ -12058,8 +12762,8 @@
       "frist": "2026-12-26",
       "geo": 67,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-29-konto-karten-update-was-sich-jetzt-fuer-dich-aendert",
@@ -12069,8 +12773,8 @@
       "frist": "2026-12-26",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-11-kreditkarte-ohne-jahresgebuehr-die-besten-kostenlosen-karten",
@@ -12080,8 +12784,8 @@
       "frist": "2026-12-27",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
@@ -12091,8 +12795,8 @@
       "frist": "2026-12-28",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
@@ -12102,8 +12806,8 @@
       "frist": "2026-12-28",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "versicherungen",
@@ -12113,8 +12817,8 @@
       "frist": "2026-12-29",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-09-17-versicherung-update-was-sich-jetzt-fuer-dich-aendert",
@@ -12124,8 +12828,8 @@
       "frist": "2026-12-29",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
@@ -12135,8 +12839,8 @@
       "frist": "2026-12-29",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
@@ -12146,8 +12850,8 @@
       "frist": "2026-12-30",
       "geo": 67,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     },
     {
       "slug": "2026-11-13-tagesgeld-und-zinsen-so-parkst-du-dein-geld-sicher",
@@ -12157,22 +12861,11 @@
       "frist": "2026-12-30",
       "geo": 83,
       "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "unvollstaendig": false,
+      "status": "befund"
     }
   ],
   "vorlauf": [
-    {
-      "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
-      "titel": "Urlaub trotz kleinem Budget: Clevere Tricks für die Reise",
-      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-30",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
     {
       "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
@@ -12429,99 +13122,6 @@
   ],
   "laeufe": [
     {
-      "slug": "2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes",
-      "titel": "Finanzielles Sicherheitsnetz: So schützt du dein Erspartes",
-      "fassung_sha256": "7c8ced65e504f16287d61489d41e7f0a5cc49d974e200e97e3a42bc5c96455a6",
-      "text_sha256": "8602d295ae0945a1f0c367ea1780d44162b5ad2939de6857952ea0371cbaf74b",
-      "bereich": "artikel",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 45 Tage)",
-      "treffer": 1,
-      "quellen": 1,
-      "befunde": [],
-      "geo": 83,
-      "fehler": [
-        "bundesbank.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
-      ],
-      "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)",
-      "aenderungen": [
-        "quellen: 1 Belege",
-        "faktencheck: 2026-12-16",
-        "faktenfrische-Hold: Re-Queue aktiviert"
-      ]
-    },
-    {
-      "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
-      "titel": "Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen",
-      "fassung_sha256": "3b7b75d9b309e2a684872270a438daca588a56d19ea2d24e2d7a3b3b00863865",
-      "text_sha256": "2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b",
-      "bereich": "artikel",
-      "grund": "frisch geprüft vor 17 Tagen (Intervall 45 Tage)",
-      "treffer": 1,
-      "quellen": 1,
-      "befunde": [],
-      "geo": 83,
-      "fehler": [
-        "bundesbank.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
-      ],
-      "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)",
-      "aenderungen": [
-        "quellen: 1 Belege",
-        "faktencheck: 2026-12-16",
-        "faktenfrische-Hold: Re-Queue aktiviert"
-      ]
-    },
-    {
-      "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
-      "titel": "Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?",
-      "fassung_sha256": "ad23cd07b26fcbc7d5030e2dc02b27080480362d90b6edf643adfca442499d28",
-      "text_sha256": "25ec08429f03b5c471d6b91452b0d58273c072e9df63994b3c173d9bcb441f47",
-      "bereich": "artikel",
-      "grund": "frisch geprüft vor 16 Tagen (Intervall 45 Tage)",
-      "treffer": 1,
-      "quellen": 1,
-      "befunde": [
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle für die Empfehlung, drei bis sechs volle Monatsausgaben als Notgroschen zu halten.",
-          "stelle": "* Ein guter Schutz umfasst drei bis sechs volle [Monatsausgaben](../../posts/2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster/).",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
-        },
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle für die Aussage, ein Tagesgeldkonto sei die beste Wahl für den Notgroschen.",
-          "stelle": "Ein [Tagesgeldkonto](../../posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/) ist hier die beste Wahl.",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
-        },
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle für die Behauptung, ein Dispokredit sei sehr teuer.",
-          "stelle": "Ein Dispo ist eine sehr teure Art der Finanzierung.",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
-        },
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle für die Aussage zu Kapitalertragssteuer und Freibetrag für Sparer.",
-          "stelle": "Zinsen auf deinem Konto unterliegen der Steuer auf Kapitalerträge. Es gibt jedoch einen Freibetrag für Sparer.",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
-        },
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle für die Behauptung, ein Notgroschen kostet nichts.",
-          "stelle": "Ein eigener Notgroschen kostet dich nichts.",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
-        }
-      ],
-      "geo": 83,
-      "fehler": [
-        "bundesbank.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
-      ],
-      "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)",
-      "aenderungen": [
-        "faktencheck: 2026-12-16",
-        "faktenfrische-Hold: Re-Queue aktiviert"
-      ]
-    },
-    {
       "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
       "titel": "Urlaub trotz kleinem Budget: Clevere Tricks für die Reise",
       "fassung_sha256": "9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12",
@@ -12533,14 +13133,20 @@
       "befunde": [
         {
           "typ": "luecke",
-          "text": "Wichtige Rechtsprechung zu unzulässigen Kostenabwälzungen fehlt; laut OLG Rostock dürfen Veranstalter Mehrkosten (z. B. bei Quarantäne) nicht auf Reisende übertragen, was das finanzielle Risiko mindert.",
+          "text": "Der Ratgeber warnt vor Stornorisiken, versäumt aber den Hinweis auf aktuelle Rechtsprechung, nach der Reiseveranstalter Mehrkosten für Quarantäne nicht auf Kunden abwälzen dürfen.",
           "stelle": "Ein weiterer Fehler ist das Ignorieren von Stornobedingungen. Ein günstiger Tarif ohne Storno-Option ist riskant.",
           "beleg": ""
         },
         {
           "typ": "luecke",
-          "text": "Bei der Kalkulation von Spritkosten fehlt der Hinweis auf die aktuelle Marktdebatte um überhöhte Gewinnmargen der Raffinerien, die laut vzbv die Entlastung der Verbraucher an Tankstellen bremsen.",
-          "stelle": "So zahlst du nur den Sprit, den du wirklich verbrauchst.",
+          "text": "Bei der Warnung vor mangelnder Transparenz fehlt der Hinweis auf den Fernverkehr der Bahn; laut VZBV-Untersuchung ist die Preisgestaltung dort für Verbraucher oft schwer nachvollziehbar.",
+          "stelle": "Mangelnde Transparenz führt schnell zu einem leeren Konto. Wer seine Kosten nicht vorab sieht, verliert die Kontrolle.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Die Checkliste zum Pauschalreiserecht bleibt unkonkret; aktuelle Urteile verbieten unfaire Klauseln, die Reisende bei Ereignissen wie Quarantäne finanziell belasten.",
+          "stelle": "Reiserücktritt, Auslandskranken sowie Fahrgastrechte und Pauschalreiserecht geprüft?",
           "beleg": ""
         }
       ],
@@ -12554,35 +13160,35 @@
     {
       "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
       "titel": "Gas Preisgarantie: Lohnt sich der Schutz für 2026 jetzt?",
-      "fassung_sha256": "505b62a655777b7acaefe0a033312842f9bb9c4766b3d1e74123da911204e0b1",
-      "text_sha256": "53ea8caff0792f0b293a46b12ed54c84c70331de1f428cfb7ffce0a8a16821ba",
+      "fassung_sha256": "0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1",
+      "text_sha256": "1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a",
       "bereich": "artikel",
       "grund": "frisch geprüft vor 14 Tagen (Intervall 30 Tage)",
-      "treffer": 5,
+      "treffer": 4,
       "quellen": 0,
       "befunde": [
         {
           "typ": "praezision",
-          "text": "Eine Preisgarantie bietet keine verlässliche Sicherheit vor plötzlichen Lieferstopps; Anbieter wie 'grüüün' stellten die Belieferung trotz 10-jähriger Garantie kurzfristig ein.",
-          "stelle": "In einer Welt schwankender Rohstoffpreise bietet dir ein fester Preis pro Kilowattstunde mentale Entlastung.",
-          "beleg": ""
-        },
-        {
-          "typ": "luecke",
-          "text": "Die Warnung vor der Grundversorgung ignoriert ein massives Wissensdefizit: Laut Erhebungen kennen 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht.",
-          "stelle": "Die frühzeitige Prüfung der Vertragslaufzeiten verhindert teure Verlängerungen in der Grundversorgung.",
+          "text": "Die suggerierte Sicherheit einer Preisgarantie ist lückenhaft; Anbieter können die Belieferung trotz langjähriger Garantien kurzfristig einstellen (Fall 'grüüün').",
+          "stelle": "In einer Welt schwankender Rohstoffpreise bietet dir ein fester Preis pro Kilowattstunde mentale Entlastung. Du weißt genau, welcher Betrag für deinen Verbrauch fällig wird.",
           "beleg": ""
         },
         {
           "typ": "praezision",
-          "text": "Die pauschale Aussage zur Weitergabe von Kosten ist unpräzise, da Gerichte Preiserhöhungen trotz Preisgarantie (z. B. bei ExtraEnergie) bereits für unzulässig erklärt haben.",
-          "stelle": "Steigen hingegen staatliche Steuern, Abgaben oder die Netzentgelte, darf der Versorger diese Erhöhungen oft an dich weitergeben.",
+          "text": "Die pauschale Aussage, Preiserhöhungen bei Umlagen seien zulässig, ignoriert aktuelle Rechtsprechung; das OLG Hamm erklärte solche Erhöhungen bei ExtraEnergie für unzulässig.",
+          "stelle": "In diesem Fall dürfen Erhöhungen der Mehrwertsteuer, der CO2-Abgabe oder anderer staatlicher Umlagen an dich weitergegeben werden.",
           "beleg": ""
         },
         {
           "typ": "luecke",
-          "text": "Für die Markttransparenz und Datenerhebung hat die Bundesnetzagentur die neue Festlegung HEDWIG erlassen, die bei der Beurteilung der Marktabdeckung von Plattformen relevant ist.",
-          "stelle": "Wichtig ist, dass du neutrale Plattformen nutzt, die eine breite Marktabdeckung bieten.",
+          "text": "Der Artikel vernachlässigt die mangelnde Transparenz für Verbraucher; laut vzbv-Gutachten kennen 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht.",
+          "stelle": "Die Grundversorgung ist gesetzlich verpflichtet, jeden zu beliefern, kann jedoch teurer sein als andere Tarife.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Statt vager 'Expertenbeobachtungen' sollte die neue Festlegung 'HEDWIG' der Bundesnetzagentur zur systematischen Erhebung von Marktdaten als Referenz dienen.",
+          "stelle": "Viele Experten beobachten, dass diese Entgelte tendenziell steigen. Eine Preisgarantie, die nur den Energiekostenanteil fixiert, lässt diese Flanke offen.",
           "beleg": ""
         }
       ],
@@ -12594,10 +13200,117 @@
       "aenderungen": []
     },
     {
-      "slug": "2026-12-14-depot-eroeffnen-worauf-anfaenger-2026-achten-sollten",
-      "titel": "Depot eröffnen: Worauf Anfänger 2026 achten sollten",
-      "fassung_sha256": "a41304142af0b9e8bbf25072f39de8207b325e50a849521ae32f43db3ac359cb",
-      "text_sha256": "aca687c0773a99165d00682989f8d3ddc9f4c1c7f1d643c7fa2585e8b17496c4",
+      "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+      "titel": "Notgroschen anlegen: So parkst du dein Geld 2026 klug",
+      "fassung_sha256": "83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c",
+      "text_sha256": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
+      "bereich": "artikel",
+      "grund": "frisch geprüft vor 14 Tagen (Intervall 45 Tage)",
+      "treffer": 2,
+      "quellen": 2,
+      "befunde": [
+        {
+          "typ": "luecke",
+          "text": "Keine Quelle für die Aussage, dass das Girokonto wegen fehlender Verzinsung ungeeignet ist.",
+          "stelle": "Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition.",
+          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130"
+        },
+        {
+          "typ": "luecke",
+          "text": "Keine Quelle für die genannte Tagesgeldzinsrate von 3,5 % p.a.",
+          "stelle": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
+          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130"
+        },
+        {
+          "typ": "luecke",
+          "text": "Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € (Stand 2024/2025/2026).",
+          "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026); das ist eine Modellannahme.",
+          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
+        },
+        {
+          "typ": "luecke",
+          "text": "Keine Quelle für die Aussage, dass ein Notgroschen von 1.000 € für die meisten Haushalte zu wenig ist.",
+          "stelle": "Reicht ein Notgroschen von 1.000 € aus? Für den Anfang ist das ein guter erster Schritt.",
+          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
+        }
+      ],
+      "geo": 67,
+      "fehler": [
+        "bundesbank.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen",
+      "aenderungen": [
+        "faktencheck: 2026-12-16",
+        "faktenfrische-Hold: Re-Queue aktiviert"
+      ]
+    },
+    {
+      "slug": "2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt",
+      "titel": "Notgroschen anlegen: Wo dein Geld 2026 sicher parkt",
+      "fassung_sha256": "2709576d28cfb58c14a9382117dbf5da6a5fdd6d837cfbaeb456c9d2fdbc3189",
+      "text_sha256": "226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5",
+      "bereich": "artikel",
+      "grund": "frisch geprüft vor 12 Tagen (Intervall 45 Tage)",
+      "treffer": 2,
+      "quellen": 2,
+      "befunde": [
+        {
+          "typ": "luecke",
+          "text": "In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert.",
+          "stelle": "In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert.",
+          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130"
+        },
+        {
+          "typ": "luecke",
+          "text": "Faustregel: Halte mindestens drei bis sechs Netto-Monatsgehälter als Reserve bereit, bevor du über riskantere Anlagen nachdenkst.",
+          "stelle": "Faustregel: Halte mindestens drei bis sechs Netto-Monatsgehälter als Reserve bereit, bevor du über riskantere Anlagen nachdenkst.",
+          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130"
+        },
+        {
+          "typ": "praezision",
+          "text": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
+          "stelle": "Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.",
+          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
+        },
+        {
+          "typ": "luecke",
+          "text": "Inflation bedeutet Kaufkraftverlust; ein Notgroschen auf dem Girokonto schrumpft also real jedes Jahr.",
+          "stelle": "Inflation bedeutet Kaufkraftverlust. Wenn die Preise für Energie und Lebensmittel steigen, sinkt der Wert deines Geldes. Ein Notgroschen auf dem Girokonto schrumpft also real jedes Jahr.",
+          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
+        }
+      ],
+      "geo": 67,
+      "fehler": [
+        "bundesbank.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen",
+      "aenderungen": [
+        "faktencheck: 2026-12-16",
+        "faktenfrische-Hold: Re-Queue aktiviert"
+      ]
+    },
+    {
+      "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
+      "titel": "Handytarif vergleichen 2026: So sparst du bei Allnet-Flats",
+      "fassung_sha256": "70eb76798ef9618ea728f4c985184f6175a41df88cf80b7952458b34749d2d81",
+      "text_sha256": "06bf6d4ce23b8470a7501d8133d214e82a9ce467279ff50c15d3040fd41eec39",
+      "bereich": "artikel",
+      "grund": "frisch geprüft vor 9 Tagen (Intervall 45 Tage)",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 83,
+      "fehler": [
+        "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
+      "fachpruefung": "übersprungen (keine Fundstellen)",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich",
+      "titel": "ETF-Sparplan für Einsteiger: So startest du monatlich",
+      "fassung_sha256": "a042724bbeea8b2ffe71f0676bb457f5504f7240702ae30f657574791f2a2242",
+      "text_sha256": "8c95554c44e8daf517e9eea2d16dc5dcc2b52db2f60caa292f1733aab07742fb",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 1,
@@ -12605,34 +13318,40 @@
       "befunde": [
         {
           "typ": "luecke",
-          "text": "Die als Marktfakten präsentierten Gebühren-Pauschalen (0 € bis 30 € Grundgebühr, bis 0,5 % Orderkosten) entbehren einer Fundstelle in der Recherche und sind nicht als reine Modellannahme markiert.",
-          "stelle": "| Grundgebühr | jährlich | 0 €–30 € pro Jahr |",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
+          "text": "Der monatliche Betrag lässt sich flexibel an dein Budget anpassen – du kannst sofort starten, sobald du einen kleinen Notgroschen von drei bis sechs Monatsgehältern aufgebaut hast.",
+          "stelle": "Der monatliche Betrag lässt sich flexibel an dein Budget anpassen – du kannst sofort starten, sobald du einen kleinen Notgroschen von drei bis sechs Monatsgehältern aufgebaut hast.",
+          "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html"
         },
         {
           "typ": "luecke",
-          "text": "Der für das Thema zentrale Regulierungsrahmen der Einlagensicherung ('Bundesanstalt- oder EU-Standard') wird ohne konkreten Beleg für den Stand 2026 angeführt.",
-          "stelle": "Einlagensicherung | 5 (voll) | Bundesanstalt‑ oder EU‑Standard",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
+          "text": "Eine gängige Faustregel ist die 50‑30‑20‑Regel: 20 % deines Nettoeinkommens für langfristiges Sparen und Investieren.",
+          "stelle": "Eine gängige Faustregel ist die 50‑30‑20‑Regel: 20 % deines Nettoeinkommens für langfristiges Sparen und Investieren.",
+          "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html"
         },
         {
           "typ": "luecke",
-          "text": "Die Begriffe 'kostenlose Depots' und 'kostenloser Transfer' werden ohne den erforderlichen Norm- oder Behördenbezug sowie ohne Nennung der Zielgruppe verwendet.",
-          "stelle": "Fallen bei kostenlosen Depots trotzdem versteckte Kosten an?",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
+          "text": "Du sparst 100 € monatlich in einen ETF mit einer TER von 0,2 %.",
+          "stelle": "Du sparst 100 € monatlich in einen ETF mit einer TER von 0,2 %.",
+          "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html"
         },
         {
-          "typ": "praezision",
-          "text": "Die Empfehlung zur Kündigungsfrist nennt keine konkreten gesetzlichen Fristen oder die Abgrenzung zwischen technischem Übertrag und rechtlicher Vertragskündigung.",
-          "stelle": "Kündigungsfrist übersehen | Doppelte Gebühren | Kündigungsfenster im Kalender markieren",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
+          "typ": "luecke",
+          "text": "Viele Anbieter erlauben eine Kündigung zum Monatsende, wenn du die Mindestlaufzeit von drei Monaten überschreitest.",
+          "stelle": "Viele Anbieter erlauben eine Kündigung zum Monatsende, wenn du die Mindestlaufzeit von drei Monaten überschreitest.",
+          "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html"
+        },
+        {
+          "typ": "luecke",
+          "text": "Ein breit gestreuter Welt‑ETF, der große und mittlere Unternehmen aus vielen Ländern abbildet, bietet die höchste Diversifikation bei moderaten Kosten.",
+          "stelle": "Ein breit gestreuter Welt‑ETF, der große und mittlere Unternehmen aus vielen Ländern abbildet, bietet die höchste Diversifikation bei moderaten Kosten.",
+          "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html"
         }
       ],
       "geo": 50,
       "fehler": [
-        "bundesbank.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+        "destatis.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
       ],
-      "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)",
+      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)",
       "aenderungen": [
         "faktencheck: 2026-12-16"
       ]
@@ -12640,8 +13359,8 @@
     {
       "slug": "2026-12-16-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "titel": "Homeoffice zu zweit: Reicht deine Leitung wirklich aus?",
-      "fassung_sha256": "194a83e779c6181f7fe912f0d6dc0a0de8a9510d9e824cc9cb37c300e2ac694e",
-      "text_sha256": "4d915b0cfddedb1baa2969f497c52279b0d435201abdc0c526858af6aa6588fd",
+      "fassung_sha256": "62f2c6e16a22187d73324edd9cb8c7e52a8dbbb4d2a68e631dc6b22d12bf5416",
+      "text_sha256": "5b140187de3131a3dc3e91e7764f85eb88d586e6352d1a025ac7360ef4c47b0d",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 0,
@@ -12742,8 +13461,8 @@
     {
       "slug": "2026-12-16-wlan-verbessern-verstaerker-oder-mesh-was-passt",
       "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
-      "fassung_sha256": "ea8445bfe2a5ead643ca29a4d9d3493244d5a18b57f9c6e97d341e69106a2e53",
-      "text_sha256": "d15d9cd7b5740fc150788c1d26d9ba7f4ff26e7568a762ad1d2eebf50d533ed3",
+      "fassung_sha256": "4091fd8c996b6a8a0638cfc523808a18f4c75ac67b9d251a45624e4fa5faa9b5",
+      "text_sha256": "feb313302177bc596b496b6c339994be43dd4ed82c948088f22fe959ce0455fc",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 0,
@@ -12768,20 +13487,20 @@
       "befunde": [
         {
           "typ": "luecke",
-          "text": "Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.",
-          "stelle": "Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.",
+          "text": "Der Ratgeber verschweigt das enorme Ausmaß der Versicherungslücke; laut VZBV verfügen rund acht Millionen Wohngebäude in Deutschland über keinen Schutz gegen Naturgefahren.",
+          "stelle": "Meist fehlt gar nicht die Police. Das Problem steckt im Detail.",
           "beleg": ""
         },
         {
           "typ": "luecke",
-          "text": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten.",
-          "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten.",
+          "text": "Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen, konkret die vom VZBV geforderte Weiterentwicklung der Elementarschadenversicherung gemäß Koalitionsvertrag.",
+          "stelle": "Ein umfassender Elementarschutz ist angesichts der klimatischen Veränderungen heute unverzichtbar.",
           "beleg": ""
         },
         {
-          "typ": "praezision",
-          "text": "Ein moderner Tarif fängt die ganze Summe auf.",
-          "stelle": "Ein moderner Tarif fängt die ganze Summe auf.",
+          "typ": "luecke",
+          "text": "Die pauschale Marktdaten-Aussage zu stabilen Preisen bei Mehrleistung ist unbelegt; die aktuelle Fundstelle betont hingegen das wachsende finanzielle Risiko durch die Klimakrise.",
+          "stelle": "Ein zeitgemäßer Vertrag mit besseren Leistungen ist oft nicht teurer als ein veralteter Altvertrag.",
           "beleg": ""
         }
       ],
@@ -12789,7 +13508,7 @@
       "fehler": [
         "gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
       ],
-      "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen",
+      "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)",
       "aenderungen": []
     },
     {
@@ -12804,31 +13523,31 @@
       "befunde": [
         {
           "typ": "luecke",
-          "text": "Der Schutz kostet nur wenige Euro im Monat.",
+          "text": "Der Schutz kostet nur wenige Euro im Monat – keine Quelle angegeben, Preisangaben fehlen.",
           "stelle": "Der Schutz kostet nur wenige Euro im Monat.",
           "beleg": ""
         },
         {
           "typ": "luecke",
-          "text": "Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr)",
-          "stelle": "Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr)",
-          "beleg": ""
-        },
-        {
-          "typ": "luecke",
-          "text": "Kosten von ca. 3.000 € bis 15.000 € bei Schlüsselverlust",
-          "stelle": "Eine elektronische Schließanlage ist teuer. In einem großen Haus kann der Tausch Kosten von ca. 3.000 € bis 15.000 € verursachen.",
-          "beleg": ""
-        },
-        {
-          "typ": "luecke",
-          "text": "Personenschäden können Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen",
+          "text": "Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen – keine Belegangabe.",
           "stelle": "Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen.",
           "beleg": ""
         },
         {
           "typ": "luecke",
-          "text": "Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich",
+          "text": "Empfohlen werden heute oft 50 Mio. Euro oder mehr als Deckungssumme – unbelegt.",
+          "stelle": "Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr)",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Kosten für Schlüsselverlust von ca. 3.000 € bis 15.000 € werden genannt, jedoch ohne Quelle.",
+          "stelle": "Eine elektronische Schließanlage ist teuer. In einem großen Haus kann der Tausch Kosten von ca. 3.000 € bis 15.000 € verursachen.",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Preis von 4 bis 8 € im Monat für guten Schutz wird angegeben, jedoch nicht belegt.",
           "stelle": "Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich.",
           "beleg": ""
         }
@@ -12852,14 +13571,32 @@
       "befunde": [
         {
           "typ": "luecke",
-          "text": "Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Schutz gegen Elementarschäden wie Hochwasser oder Starkregen.",
-          "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema. In der Praxis reicht aber oft schon ein starker Regen, um Keller, Böden oder Technik teuer zu beschädigen.",
+          "text": "ohne Selbstbeteiligung | 420 € | 500 € Selbstbeteiligung | 380 € | 1.000 € Selbstbeteiligung | 340 €",
+          "stelle": "| ohne Selbstbeteiligung | 420 € |\n| 500 € Selbstbeteiligung | 380 € |\n| 1.000 € Selbstbeteiligung | 340 € |",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "alter Standardtarif ... 580 € | günstiger Basistarif ... 285 € | starker Tarif ... 395 € | teurer Filialtarif ... 735 €",
+          "stelle": "| alter Standardtarif | nein | eingeschränkt | 580 € |\n| günstiger Basistarif | nein | ja | 285 € |\n| starker Tarif | ja | ja | 395 € |\n| teurer Filialtarif | ja | ja | 735 € |",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann",
+          "stelle": "wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann",
           "beleg": ""
         },
         {
           "typ": "praezision",
-          "text": "Die Begründung für die Wichtigkeit des Schutzes sollte den direkten Zusammenhang mit der Klimakrise und der Zunahme von Extremwetterereignissen laut Verbraucherschutz nennen.",
-          "stelle": "Warum Elementarschutz heute so wichtig ist?",
+          "text": "Elementarschutz ist oft ein extra Baustein",
+          "stelle": "Elementarschutz ist oft ein extra Baustein",
+          "beleg": ""
+        },
+        {
+          "typ": "praezision",
+          "text": "Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein",
+          "stelle": "Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein",
           "beleg": ""
         }
       ],
@@ -12867,7 +13604,7 @@
       "fehler": [
         "gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
       ],
-      "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen",
+      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)",
       "aenderungen": []
     },
     {
@@ -12899,8 +13636,26 @@
       "befunde": [
         {
           "typ": "luecke",
-          "text": "Keine Quelle für die genannte Kostensteigerung von 15‑20 % nach GOT‑Novelle 2022 angegeben.",
-          "stelle": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten O",
+          "text": "Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €",
+          "stelle": "**Größere OP beim Hund** inklusive Narkose und Nachsorge: **1.800 € bis 3.000 €**",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Steigerungen von rund 15 % bis 20 %",
+          "stelle": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten O",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Stiftung Warentest hat in Finanztest 05/2025 insgesamt 121 Hunde‑OP‑Tarife geprüft",
+          "stelle": "Stiftung Warentest hat in Finanztest 05/2025 insgesamt 121 Hunde-OP-Tarife geprüft und dabei vor allem die Versicherungsbedingungen gewichtet – Beitragsspannen von rund 8 bis über 60 € monatlich zeige",
+          "beleg": ""
+        },
+        {
+          "typ": "luecke",
+          "text": "Früher Abschluss ist günstiger, weil junge Tiere meist günstigere Beiträge haben",
+          "stelle": "Wer früh abschließt, bekommt bessere Bedingungen: jüngeres Eintrittsalter, weniger Vorerkrankungen, breitere Tarifwahl, oft günstigere Beiträge.",
           "beleg": ""
         }
       ],
@@ -12908,7 +13663,7 @@
       "fehler": [
         "gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
       ],
-      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen",
+      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen",
       "aenderungen": []
     },
     {
@@ -12920,25 +13675,12 @@
       "grund": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
       "treffer": 2,
       "quellen": 0,
-      "befunde": [
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle für die empfohlene Grundsumme von 100.000 € für Kinder.",
-          "stelle": "Kinder: oft mindestens 100.000 €",
-          "beleg": ""
-        },
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle für die Kosten‑Nutzen‑Behauptung, dass 100 € im Jahr eine sechsstellige Summe sichern.",
-          "stelle": "Wenn du für rund 100 € im Jahr einen Schutz bekommst, der in einem schweren Fall eine sechsstellige Summe leisten kann, ist das vom Hebel her stark.",
-          "beleg": ""
-        }
-      ],
+      "befunde": [],
       "geo": 100,
       "fehler": [
         "gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
       ],
-      "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen",
+      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)",
       "aenderungen": []
     },
     {
@@ -12955,13 +13697,8 @@
       "fehler": [
         "gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
       ],
-      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)",
+      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 5 Befund(e) ohne belegbaren Textanker verworfen",
       "aenderungen": []
     }
-  ],
-  "nachlese": {
-    "zeit": "2026-12-16 00:47 UTC",
-    "ergaenzt": 16,
-    "quelle": "data/research/artikel"
-  }
+  ]
 }

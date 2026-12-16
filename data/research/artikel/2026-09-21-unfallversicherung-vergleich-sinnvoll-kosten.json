@@ -1,7 +1,7 @@
 {
   "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
   "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
-  "erzeugt": "2026-12-16 00:46 UTC",
+  "erzeugt": "2026-12-16 15:41 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
@@ -54,24 +54,11 @@
       "zitierbar": true
     }
   ],
-  "befunde": [
-    {
-      "typ": "luecke",
-      "text": "Keine Quelle für die empfohlene Grundsumme von 100.000 € für Kinder.",
-      "stelle": "Kinder: oft mindestens 100.000 €",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Keine Quelle für die Kosten‑Nutzen‑Behauptung, dass 100 € im Jahr eine sechsstellige Summe sichern.",
-      "stelle": "Wenn du für rund 100 € im Jahr einen Schutz bekommst, der in einem schweren Fall eine sechsstellige Summe leisten kann, ist das vom Hebel her stark.",
-      "beleg": ""
-    }
-  ],
+  "befunde": [],
   "fehler": [
     "gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
   ],
   "fassung_sha256": "be7e887b6f9e2cee0896315cf7353f405722df642ae96aa380df454627240447",
   "text_sha256": "36408af4fd8c5774a09574d5cdccd70af12f58ac03cb029912b588b96ae6568f",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
 }

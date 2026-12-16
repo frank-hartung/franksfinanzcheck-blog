@@ -1,6 +1,6 @@
 # Faktenfrische: Privathaftpflicht: Warum so wichtig und was sie kostet
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 00:45 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:39 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet/index.md`
@@ -30,11 +30,11 @@
 
 Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
 
-- **luecke** – Der Schutz kostet nur wenige Euro im Monat.
-- **luecke** – Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr)
-- **luecke** – Kosten von ca. 3.000 € bis 15.000 € bei Schlüsselverlust
-- **luecke** – Personenschäden können Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen
-- **luecke** – Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich
+- **luecke** – Der Schutz kostet nur wenige Euro im Monat – keine Quelle angegeben, Preisangaben fehlen.
+- **luecke** – Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen – keine Belegangabe.
+- **luecke** – Empfohlen werden heute oft 50 Mio. Euro oder mehr als Deckungssumme – unbelegt.
+- **luecke** – Kosten für Schlüsselverlust von ca. 3.000 € bis 15.000 € werden genannt, jedoch ohne Quelle.
+- **luecke** – Preis von 4 bis 8 € im Monat für guten Schutz wird angegeben, jedoch nicht belegt.
 
 ## Offene GEO-Punkte
 

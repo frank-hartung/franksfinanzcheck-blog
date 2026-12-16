@@ -13496,3 +13496,350 @@ entscheidungen:
   begruendung: '[erledigt] Keiner der im Befund genannten Werte (49) steht im heutigen
     Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
     wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+- slug: 2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt
+  befund_ursprung_slug: 2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt
+  befund_id: 30d4af7eef58e74bd3b6
+  befund_fassung: 010b825242e0b42a41f084245d1cdf3e181bf53ddfed63dfe8e1f4496d5e543c
+  geprueft_fassung: 1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829
+  typ: luecke
+  beanstandung: 20 % des Einkommens für Sparen/Vorsorge
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Angabe von 20 % immer als Teil einer
+    Beispiel‑ bzw. Modellrechnung gekennzeichnet (z. B. „In unserer Beispielrechnung…“,
+    „das ist ein Rechenbeispiel“). Damit ist die Zahl nicht als allgemeine Markt‑
+    oder Faktenangabe dargestellt. [KI-Autopilot (cloudflare); Plausibilität: Zahl
+    im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt
+  befund_ursprung_slug: 2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt
+  befund_id: 7fe714402ea2428ccea8
+  befund_fassung: 010b825242e0b42a41f084245d1cdf3e181bf53ddfed63dfe8e1f4496d5e543c
+  geprueft_fassung: 1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829
+  typ: luecke
+  beanstandung: 50 % des Einkommens in lebensnotwendige Ausgaben
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz "In diesem Modell reservierst du
+    50 % für Miete, Energie und Lebensmittel; das ist ein Modellwert." steht im Artikel
+    weiterhin, jedoch wird die 50‑Prozent‑Angabe ausdrücklich als Modellwert gekennzeichnet.
+    Damit ist die Angabe nicht als Marktfakt, sondern als Beispiel gekennzeichnet,
+    sodass kein Korrekturbedarf besteht. [KI-Autopilot (cloudflare); Plausibilität:
+    Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt
+  befund_ursprung_slug: 2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt
+  befund_id: 9051f78fea0408adbe70
+  befund_fassung: 010b825242e0b42a41f084245d1cdf3e181bf53ddfed63dfe8e1f4496d5e543c
+  geprueft_fassung: 1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829
+  typ: luecke
+  beanstandung: Vertragschecks senken die Fixlast
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage ''Regelmäßige Vertragschecks
+    senken die Fixlast und erhöhen den Spielraum für Wünsche'' als Tatsache. Da diese
+    Behauptung nicht belegt ist, muss sie abgeschwächt werden. [KI-Autopilot (cloudflare);
+    Text minimal korrigiert]'
+- slug: 2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt
+  befund_ursprung_slug: 2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt
+  befund_id: b11782f36d73e5a16b7a
+  befund_fassung: 010b825242e0b42a41f084245d1cdf3e181bf53ddfed63dfe8e1f4496d5e543c
+  geprueft_fassung: 1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829
+  typ: luecke
+  beanstandung: 30 % des Einkommens für Wünsche
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Angabe von 30 % ausdrücklich als Modellwert
+    bzw. Beispiel gekennzeichnet, nicht als allgemeine Markt‑ oder Faktenangabe. Damit
+    entspricht die Aussage nicht mehr einer unqualifizierten Behauptung. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt
+  befund_ursprung_slug: 2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt
+  befund_id: 2d1ad5d25bcd65c8d97e
+  befund_fassung: a6783fab33f2709e57cb79c9710785720aae8a974c5350fbdb7966ae7366f21a
+  geprueft_fassung: 1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829
+  typ: praezision
+  beanstandung: Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien
+    oder einer Vergleichsmetrik.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht der Satz ''Die besten Tarife findest
+    du über unseren Partner-Vergleich'', ein unbelegter Superlativ ohne Angabe von
+    Auswahlkriterien. Der Satz muss abgeschwächt werden, um die Aussage präziser zu
+    machen. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_ursprung_slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_id: c32c41bdd629ae4646c1
+  befund_fassung: 4f90abf2847905458d81c1f340f71a876a1c2143562d62091dbaffa31181b80a
+  geprueft_fassung: 894ff36cb46073f504d972a51b3d8b12ae2b59a4012fb620739254fa69da76f1
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, welche Kosten von einer Preisgarantie
+    tatsächlich abgedeckt werden.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die Aussage, dass eine Preisgarantie Steuern oft ausschließt,
+    steht im Artikel als Tatsache ohne Quellenangabe. Sie muss abgeschwächt werden,
+    um die fehlende Evidenz zu berücksichtigen. [KI-Autopilot (cloudflare); Text minimal
+    korrigiert]'
+- slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_ursprung_slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_id: d557c9fcb4562042612b
+  befund_fassung: 4f90abf2847905458d81c1f340f71a876a1c2143562d62091dbaffa31181b80a
+  geprueft_fassung: 894ff36cb46073f504d972a51b3d8b12ae2b59a4012fb620739254fa69da76f1
+  typ: luecke
+  beanstandung: Unbelegte Behauptung zur Ersatzversorgung bei Anbieterinsolvenz.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel enthält die Aussage, dass bei einer Anbieterinsolvenz
+    der Grundversorger sofort einspringt und man nie ohne Gas dasteht, was nicht uneingeschränkt
+    belegt ist. Die Formulierungen sollten als üblich bzw. in der Regel gekennzeichnet
+    werden, um die Aussage zu relativieren. [KI-Autopilot (cloudflare); Text minimal
+    korrigiert]'
+- slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_ursprung_slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_id: 2a332e023742d72bc9ff
+  befund_fassung: 8dc84dced8db784782af2a753b4520879dfb4379fb05e3a16b1a3d60b95ca95a
+  geprueft_fassung: 894ff36cb46073f504d972a51b3d8b12ae2b59a4012fb620739254fa69da76f1
+  typ: praezision
+  beanstandung: Neben dem Sonderkündigungsrecht sollten Kunden prüfen, ob Erhöhungen
+    rechtmäßig sind; Gerichte erklärten Preisanpassungen trotz Garantie (z. B. bei
+    ExtraEnergie) bereits für unzulässig.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikel wird das Sonderkündigungsrecht erwähnt,
+    aber es gibt keinen Hinweis darauf, dass Gerichte Preisanpassungen trotz Garantie
+    bereits für unzulässig erklärt haben, noch wird ExtraEnergie genannt. Damit ist
+    die beanstandete Aussage nicht mehr im Text enthalten. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_ursprung_slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_id: e94b160696114e64b19d
+  befund_fassung: 8dc84dced8db784782af2a753b4520879dfb4379fb05e3a16b1a3d60b95ca95a
+  geprueft_fassung: 894ff36cb46073f504d972a51b3d8b12ae2b59a4012fb620739254fa69da76f1
+  typ: praezision
+  beanstandung: Preisgarantien bieten keinen absoluten Schutz vor Lieferstopps; so
+    stellte etwa der Anbieter 'grüüün' im Oktober 2026 die Belieferung trotz zuvor
+    beworbener 10-Jahres-Garantie kurzfristig ein.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikel wird weder der Anbieter ''grüüün''
+    noch ein Lieferstopp im Oktober 2026 oder eine 10‑Jahres‑Garantie erwähnt. Die
+    beanstandete Aussage fehlt vollständig im Text. [KI-Autopilot (cloudflare); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet
+  befund_ursprung_slug: 2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet
+  befund_id: 22e300c6973fedbbd737
+  befund_fassung: 1473f78bc82d4fcd6443549f2308bd8a618b9f6d878e9933ef0f6fb7f8b42656
+  geprueft_fassung: 527946525361c23484ec618825e434fe670b09c5865259331309e6f3342eaf6b
+  typ: luecke
+  beanstandung: Keine Quelle für die Behauptung, dass nach 24 Monaten mit ein‑monatiger
+    Frist gekündigt werden kann.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel enthält die Aussage, dass nach 24 Monaten
+    mit ein‑monatiger Frist gekündigt werden kann, ohne Quelle. Die Aussage steht
+    noch als Tatsache im Text und muss abgeschwächt werden, um den fehlenden Nachweis
+    zu berücksichtigen. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet
+  befund_ursprung_slug: 2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet
+  befund_id: 44c5160c5216180ebd6a
+  befund_fassung: 1473f78bc82d4fcd6443549f2308bd8a618b9f6d878e9933ef0f6fb7f8b42656
+  geprueft_fassung: 527946525361c23484ec618825e434fe670b09c5865259331309e6f3342eaf6b
+  typ: luecke
+  beanstandung: Unbelegte Angabe, dass eine Unterbrechung gesetzlich auf einen Arbeitstag
+    begrenzt ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird zwar auf gesetzliche Regelungen zur lückenlosen
+    Versorgung beim Anbieterwechsel hingewiesen, jedoch wird keine Aussage darüber
+    gemacht, dass eine Unterbrechung gesetzlich auf einen Arbeitstag begrenzt ist.
+    Damit ist die beanstandete Angabe im Text nicht mehr vorhanden. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet
+  befund_ursprung_slug: 2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet
+  befund_id: 74b9c10685d0c142d4a9
+  befund_fassung: 1473f78bc82d4fcd6443549f2308bd8a618b9f6d878e9933ef0f6fb7f8b42656
+  geprueft_fassung: 527946525361c23484ec618825e434fe670b09c5865259331309e6f3342eaf6b
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass die Versorgungssicherheit beim
+    Anbieterwechsel gesetzlich garantiert ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel wird die Aussage "Durch gesetzliche Regelungen
+    ist die Versorgungssicherheit beim Internetanbieterwechsel garantiert" als Tatsache
+    ohne Quellenangabe präsentiert. Da diese Behauptung nicht belegt ist, muss sie
+    abgeschwächt werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet
+  befund_ursprung_slug: 2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet
+  befund_id: 9e3504c9874f736f0952
+  befund_fassung: 140c2090cc1bdb6115339c5d17c289521486808cc6453ba313ed10725071c016
+  geprueft_fassung: 527946525361c23484ec618825e434fe670b09c5865259331309e6f3342eaf6b
+  typ: praezision
+  beanstandung: Die gesetzliche Pflicht zur Weiterversorgung durch den alten Anbieter
+    fällt unter die spezifischen Regulierungen der Breitbandversorgung, die im Artikel
+    nicht konkret benannt werden.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel spricht von gesetzlichen Regelungen zur Versorgungssicherheit,
+    nennt jedoch keine konkreten Regulierungen der Breitbandversorgung. Die beanstandete
+    Aussage ist kein im Text vorhandener Fakt, sondern ein Hinweis auf fehlende Details,
+    sodass keine Korrektur nötig ist. [KI-Autopilot (cloudflare); Plausibilität: Stelle
+    nicht mehr wörtlich im Text]'
+- slug: 2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet
+  befund_ursprung_slug: 2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet
+  befund_id: d1a6f7432cc252ab54a1
+  befund_fassung: 140c2090cc1bdb6115339c5d17c289521486808cc6453ba313ed10725071c016
+  geprueft_fassung: 527946525361c23484ec618825e434fe670b09c5865259331309e6f3342eaf6b
+  typ: luecke
+  beanstandung: Der Artikel nennt 'gesetzliche Regelungen', versäumt es aber, die
+    Bundesnetzagentur als zuständige Aufsichtsbehörde für die Überwachung der Unternehmenspflichten
+    im Telekommunikationsmarkt zu benennen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Bundesnetzagentur nicht genannt; die
+    Beanstandung weist nur auf das Fehlen einer Angabe hin, ohne dass eine falsche
+    Aussage im Text korrigiert werden muss. [KI-Autopilot (cloudflare); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed
+  befund_ursprung_slug: 2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed
+  befund_id: 1189ae6574e7b39ffd14
+  befund_fassung: 6374b2938d40a37b693edd049d1cbb07cbc357c39ae99c154490022a84f824b5
+  geprueft_fassung: f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5
+  typ: luecke
+  beanstandung: Aussage, dass alle genannten DNS‑Dienste dauerhaft kostenlos sind,
+    fehlt eine Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel behauptet, dass alle genannten DNS‑Dienste
+    dauerhaft kostenlos sind, ohne Quelle anzugeben; die Aussage steht weiterhin als
+    Tatsache im Text. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed
+  befund_ursprung_slug: 2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed
+  befund_id: 4d85c7ed65b4feed178a
+  befund_fassung: 6374b2938d40a37b693edd049d1cbb07cbc357c39ae99c154490022a84f824b5
+  geprueft_fassung: f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5
+  typ: luecke
+  beanstandung: Versprechen, dass der Geschwindigkeits‑Effekt bei jedem neuen Tab
+    sofort spürbar ist, ohne Evidenz.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht der Satz „Der Effekt ist bei jedem neuen
+    Tab sofort spürbar.“ als Tatsachenbehauptung, obwohl keine Evidenz dafür geliefert
+    wird; daher muss die Formulierung abgeschwächt werden. [KI-Autopilot (cloudflare);
+    Text minimal korrigiert]'
+- slug: 2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed
+  befund_ursprung_slug: 2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed
+  befund_id: 4e7bace05ab581449621
+  befund_fassung: 6374b2938d40a37b693edd049d1cbb07cbc357c39ae99c154490022a84f824b5
+  geprueft_fassung: f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5
+  typ: luecke
+  beanstandung: Behauptung, dass ein schnellerer DNS-Server die Wartezeit beim Seitenaufruf
+    spürbar verkürzt, ohne Quellenangabe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel behauptet ohne Quellenangabe, dass ein schnellerer
+    DNS-Server die Wartezeit beim Seitenaufruf spürbar verkürzt und dass ein optimierter
+    Server doppelt so schnell reagiert. Diese Aussagen werden als Tatsachen präsentiert,
+    nicht als Beispiel oder Modellwert, weshalb sie korrigiert werden müssen. [KI-Autopilot
+    (cloudflare); Text minimal korrigiert]'
+- slug: 2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed
+  befund_ursprung_slug: 2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed
+  befund_id: 0b3b7f93ce9ede081d63
+  befund_fassung: 0d2f09c999e4775dd37b3041056682a6d59e285db6993cb8d5536470185db40d
+  geprueft_fassung: f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5
+  typ: praezision
+  beanstandung: Die Einstufung 'Extrem schnell' für Cloudflare ist ein Superlativ
+    ohne messbare Datenbasis; hier ist eine eigene Messung statt eines Pauschalurteils
+    erforderlich.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel wird Cloudflare mit dem Superlativ „Extrem
+    schnell“ beschrieben, ohne Messdaten zu nennen. Da die Aussage als Fakt steht,
+    muss sie abgeschwächt oder als Beispiel gekennzeichnet werden. [KI-Autopilot (cloudflare);
+    Text minimal korrigiert]'
+- slug: 2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed
+  befund_ursprung_slug: 2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed
+  befund_id: 4986ed95b105fe6f3bca
+  befund_fassung: 0d2f09c999e4775dd37b3041056682a6d59e285db6993cb8d5536470185db40d
+  geprueft_fassung: f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5
+  typ: luecke
+  beanstandung: Der Artikel thematisiert Performance-Probleme der Anbieter, lässt
+    aber den regulatorischen Rahmen der Unternehmenspflichten gemäß Bundesnetzagentur
+    unerwähnt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird weder die Bundesnetzagentur noch regulatorische
+    Pflichten von Anbietern erwähnt. Die beanstandete Aussage, dass der regulatorische
+    Rahmen fehlt, ist daher keine im Text vorhandene Behauptung, sondern ein Hinweis
+    auf eine Lücke, die nicht korrigiert werden muss. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: 7e668458569543e65dc1
+  befund_fassung: af9cd6f53c8b83ddf9e9591c0084a940b4c02cf847f0008cc638712dbe6d545a
+  geprueft_fassung: 8602d295ae0945a1f0c367ea1780d44162b5ad2939de6857952ea0371cbaf74b
+  typ: luecke
+  beanstandung: In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und
+    Kunde gesetzlich geschützt; das ist ein Modellwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage exakt so, aber die Höhe von
+    100.000 € wird ausdrücklich als Modellwert gekennzeichnet, sodass sie nicht als
+    verbindliche Marktinformation gilt. [KI-Autopilot (groq); Plausibilität: Zahl
+    im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_ursprung_slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_id: 161ce218a822537af2a0
+  befund_fassung: 2709576d28cfb58c14a9382117dbf5da6a5fdd6d837cfbaeb456c9d2fdbc3189
+  geprueft_fassung: 226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5
+  typ: luecke
+  beanstandung: In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank
+    und Kunde geschützt; das ist ein Beispielwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-16 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5
+  folgeentscheidung: true

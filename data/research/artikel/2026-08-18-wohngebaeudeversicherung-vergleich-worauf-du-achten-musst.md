@@ -1,6 +1,6 @@
 # Faktenfrische: Wohngebäudeversicherung Vergleich: Worauf du achten musst
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 00:45 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:40 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/index.md`
@@ -28,10 +28,13 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
 
-- **luecke** – Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Schutz gegen Elementarschäden wie Hochwasser oder Starkregen.
-- **praezision** – Die Begründung für die Wichtigkeit des Schutzes sollte den direkten Zusammenhang mit der Klimakrise und der Zunahme von Extremwetterereignissen laut Verbraucherschutz nennen.
+- **luecke** – ohne Selbstbeteiligung | 420 € | 500 € Selbstbeteiligung | 380 € | 1.000 € Selbstbeteiligung | 340 €
+- **luecke** – alter Standardtarif ... 580 € | günstiger Basistarif ... 285 € | starker Tarif ... 395 € | teurer Filialtarif ... 735 €
+- **luecke** – wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann
+- **praezision** – Elementarschutz ist oft ein extra Baustein
+- **praezision** – Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein
 
 ## Offene GEO-Punkte
 

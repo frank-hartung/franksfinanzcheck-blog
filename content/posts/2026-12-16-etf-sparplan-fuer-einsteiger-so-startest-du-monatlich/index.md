@@ -27,6 +27,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: bceb0862eb0e93a481ed3946540e2fcdfcbd356e528658844bc625a111a671c7
     geprueft_am: 2026-12-16
+faktencheck: 2026-12-16
 ---
 
 Du hast gerade deine monatlichen Fixkosten im Blick und überlegst, wie du langfristig Vermögen aufbauen kannst, ohne dein Budget zu sprengen. Ein ETF‑Sparplan passt perfekt zu einem frugalen Lebensstil: er automatisiert das Sparen, reduziert Entscheidungsaufwand und nutzt die Kraft des Zins‑ und Zinseszinseffekts. Im Folgenden zeige ich dir Schritt für Schritt, wie du einen passenden Plan einrichtest, welche Fallen du umgehst und welche Fragen dir am Anfang begegnen können.

@@ -1,7 +1,7 @@
 ---
 title: "Stabile Gaskosten: Lohnt sich eine Preisgarantie für dich?"
 description: "Wie viel Planungssicherheit bietet die Gaspreisgarantie? Lies nach, welche Bestandteile festgeschrieben sind und wie lange du dafür gebunden bist."
-kurzantwort: Eine Preisgarantie schützt dich vor steigenden Beschaffungskosten und Netzentgelten, schließt aber Steuern oft aus. Wer frühzeitig handelt, kann sich aktuelle Konditionen für die kommenden Jahre sichern und Planungssicherheit gewinnen.
+kurzantwort: Eine Preisgarantie schützt dich vor steigenden Beschaffungskosten und Netzentgelten; Steuern können je nach Vertrag ausgeschlossen sein. Wer frühzeitig handelt, kann sich aktuelle Konditionen für die kommenden Jahre sichern und Planungssicherheit gewinnen.
 date: 2026-12-16T01:34:28Z
 draft: true
 cadence_demoted: 2026-12-16T03:00:08Z
@@ -45,7 +45,7 @@ Du versprichst Schutz vor Überraschungen. Doch hält sie immer, was der Name ve
 In diesem Text schauen wir uns an, wie du deine **Gasrechnung sparen** kannst. Wir prüfen, welche Bestandteile des Preises wirklich geschützt sind. So behältst du die Kontrolle über deine Ausgaben.
 
 **Das Wichtigste in Kürze**
-* Eine Preisgarantie schützt dich vor steigenden Beschaffungskosten und Netzentgelten, schließt aber Steuern oft aus.
+* Eine Preisgarantie schützt dich vor steigenden Beschaffungskosten und Netzentgelten; Steuern können je nach Vertrag ausgeschlossen sein.
 * Wer frühzeitig handelt, kann sich aktuelle Konditionen für die kommenden Jahre sichern und Planungssicherheit gewinnen.
 * Ein regelmäßiger Check der Vertragslaufzeiten verhindert, dass du nach Ablauf der Garantie automatisch in teure Basistarife rutschst.
 
@@ -209,7 +209,7 @@ Rechne nach, ob sich ein Wechsel für dich lohnt. Nutze die verfügbaren Werkzeu
 ## Häufige Fragen
 
 ### Was passiert bei einer Insolvenz des Anbieters trotz Preisgarantie?
-Wenn ein Anbieter pleitegeht, erlischt meist auch die Preisgarantie. In Deutschland stehst du aber nie ohne Gas da. Der örtliche Grundversorger springt sofort ein. Das nennt man Ersatzversorgung. Diese ist oft teurer. Daher solltest du bei der Wahl des Anbieters auch auf dessen Größe und Stabilität achten.
+Wenn ein Anbieter pleitegeht, erlischt meist auch die Preisgarantie. In Deutschland stehst du in der Regel nicht ohne Gas da. Der örtliche Grundversorger springt in der Regel ein. Das nennt man Ersatzversorgung. Diese ist oft teurer. Daher solltest du bei der Wahl des Anbieters auch auf dessen Größe und Stabilität achten.
 
 ### Kann ich trotz Preisgarantie kündigen?
 Ja, aber nur unter bestimmten Bedingungen. Wenn der Anbieter den Preis aufgrund von Steuern oder Umlagen erhöht, hast du meist ein Sonderkündigungsrecht. Das gilt auch dann, wenn eine eingeschränkte Garantie besteht. Ansonsten bist du an die vereinbarte Laufzeit gebunden. Ein Umzug ist oft ebenfalls ein Grund für eine vorzeitige Kündigung.

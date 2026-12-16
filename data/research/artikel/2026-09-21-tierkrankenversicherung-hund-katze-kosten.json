@@ -1,7 +1,7 @@
 {
   "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
   "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
-  "erzeugt": "2026-12-16 00:46 UTC",
+  "erzeugt": "2026-12-16 15:41 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
@@ -57,8 +57,26 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die genannte Kostensteigerung von 15‑20 % nach GOT‑Novelle 2022 angegeben.",
-      "stelle": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten O",
+      "text": "Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €",
+      "stelle": "**Größere OP beim Hund** inklusive Narkose und Nachsorge: **1.800 € bis 3.000 €**",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Steigerungen von rund 15 % bis 20 %",
+      "stelle": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten O",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Stiftung Warentest hat in Finanztest 05/2025 insgesamt 121 Hunde‑OP‑Tarife geprüft",
+      "stelle": "Stiftung Warentest hat in Finanztest 05/2025 insgesamt 121 Hunde-OP-Tarife geprüft und dabei vor allem die Versicherungsbedingungen gewichtet – Beitragsspannen von rund 8 bis über 60 € monatlich zeige",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Früher Abschluss ist günstiger, weil junge Tiere meist günstigere Beiträge haben",
+      "stelle": "Wer früh abschließt, bekommt bessere Bedingungen: jüngeres Eintrittsalter, weniger Vorerkrankungen, breitere Tarifwahl, oft günstigere Beiträge.",
       "beleg": ""
     }
   ],
@@ -67,5 +85,5 @@
   ],
   "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
   "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

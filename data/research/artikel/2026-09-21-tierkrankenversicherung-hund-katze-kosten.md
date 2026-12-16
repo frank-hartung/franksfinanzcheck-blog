@@ -1,6 +1,6 @@
 # Faktenfrische: Tierkrankenversicherung für Hund & Katze: Kosten realistisch
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 00:46 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:41 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-tierkrankenversicherung-hund-katze-kosten/index.md`
@@ -28,9 +28,12 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Keine Quelle für die genannte Kostensteigerung von 15‑20 % nach GOT‑Novelle 2022 angegeben.
+- **luecke** – Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 €
+- **luecke** – Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Steigerungen von rund 15 % bis 20 %
+- **luecke** – Stiftung Warentest hat in Finanztest 05/2025 insgesamt 121 Hunde‑OP‑Tarife geprüft
+- **luecke** – Früher Abschluss ist günstiger, weil junge Tiere meist günstigere Beiträge haben
 
 ## Offene GEO-Punkte
 

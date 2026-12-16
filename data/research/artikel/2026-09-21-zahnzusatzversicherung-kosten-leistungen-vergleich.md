@@ -1,6 +1,6 @@
 # Faktenfrische: Zahnzusatzversicherung 2026: Tarife & Erstattung
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 00:47 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:42 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich/index.md`
@@ -28,7 +28,7 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 5 Befund(e) ohne belegbaren Textanker verworfen
 
 _Keine Befunde gemeldet; Prüfstatus siehe oben._
 

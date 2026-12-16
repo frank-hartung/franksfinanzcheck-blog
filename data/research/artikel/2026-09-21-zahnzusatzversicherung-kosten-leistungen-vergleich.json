@@ -1,7 +1,7 @@
 {
   "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
   "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
-  "erzeugt": "2026-12-16 00:47 UTC",
+  "erzeugt": "2026-12-16 15:42 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
@@ -60,5 +60,5 @@
   ],
   "fassung_sha256": "be8cbc10793cc27787b31ea7ad74a931e06f5655aa5729c94c0a5c46f68caa24",
   "text_sha256": "741866853b6bd9ca3697ee5415b607ad556a0b456a7e5238d9ff770bf23436d8",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 5 Befund(e) ohne belegbaren Textanker verworfen"
 }
