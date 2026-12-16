@@ -1,6 +1,6 @@
 # Internet-Recherche 2026-12-16
 
-> Automatisch erzeugt von `scripts/agent_reach_research.py` um 2026-12-16 01:26 UTC.
+> Automatisch erzeugt von `scripts/agent_reach_research.py` um 2026-12-16 16:12 UTC.
 > Agent Reach v1.5.0 – Kanalmatrix laut `agent-reach doctor`.
 > **Status: Signalsammlung.** Kein Treffer ist redaktionell geprüft oder
 > veröffentlicht; Faktenübernahme nur über menschliche Kuratierung
@@ -33,10 +33,10 @@
 - [Altersvorsorgedepot auch in der betrieblichen Altersvorsorge nutzen](https://www.vzbv.de/meldungen/altersvorsorgedepot-auch-der-betrieblichen-altersvorsorge-nutzen) (Tue, 17 Nov 2026)
 
 ### Bundesnetzagentur – Presse
+- [Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG](http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_VSM.html)
+- [Weichenstellung für digitale Datenplattform im Strommarkt](http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_MABIS.html)
+- [Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz](http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_5G.html)
 - [Weiterer Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt ersten Abschnitt der Fulda-Main-Leitung](http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261215_V17_A.html)
-- [Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene](http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261211_Eisenbahn.html)
-- [Bundesnetzagentur bestätigt Netzentwicklungsplan Strom 2025-2037/2045](http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_NEP.html)
-- [Bundesnetzagentur konsultiert Festlegungsentwurf für Wasserstoffnetze](http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_Wonka.html)
 
 ### Bundesnetzagentur – Gasversorgung
 - [Situationsbericht Lage der Gasversorgung in Deutschland (Stand 26. Oktober 2023; 13:00 Uhr)](http://www.bundesnetzagentur.de/DE/Gasversorgung/aktuelle_gasversorgung/_downloads/2023/10_Oktober/231026_gaslage.html)
@@ -51,16 +51,108 @@
 ## Web-Auszüge (Jina Reader)
 
 ### https://www.vzbv.de/themen/energie
-- Fehler: Jina-Reader-Abruf fehlgeschlagen: HTTP Error 401: Unauthorized
+
+```
+Title: Energie & Bauen
+
+URL Source: https://www.vzbv.de/themen/energie
+
+Final URL: https://www.vzbv.de/experten/energie-bauen
+
+Markdown Content:
+[Zum Inhalt wechseln](https://www.vzbv.de/experten/energie-bauen#main-content)
+
+[![Image 1: Verbraucherzentrale Bundesverband Logo](https://www.vzbv.de/themes/custom/vzbv_rebrush2025/images/vzbv-logo.svg)](https://www.vzbv.de/ "Zur Startseite")
+
+*   [Newsletter](https://www.vzbv.de/politik/themen-newsletter "Newsletter")
+*   [Über uns](https://www.vzbv.de/ueber-uns "Hier erfahren Sie mehr über die Arbeit des Verbraucherzentrale Bundesverbands (vzbv).")
+
+Wonach suchen Sie? 
+
+Suche
+
+*   [DE](https://www.vzbv.de/)
+*   [EN](https://www.vzbv.de/en)
+
+[](https://www.vzbv.de/erklaerung-zur-barrierefreiheit)
+
+[![Image 2: Verbraucherzentrale Bundesverband Logo](https://www.vzbv.de/themes/custom/vzbv_rebrush2025/images/vzbv-logo-negativ.svg)](https://www.v
+```
 
 ### https://www.vzbv.de/themen/finanzen
-- Fehler: Jina-Reader-Abruf fehlgeschlagen: HTTP Error 401: Unauthorized
+
+```
+Title: Finanzmarkt
+
+URL Source: https://www.vzbv.de/themen/finanzen
+
+Final URL: https://www.vzbv.de/experten/finanzmarkt-0
+
+Published Time: Wed, 16 Dec 2026 15:39:11 GMT
+
+Markdown Content:
+[Zum Inhalt wechseln](https://www.vzbv.de/experten/finanzmarkt-0#main-content)
+
+[![Image 1: Verbraucherzentrale Bundesverband Logo](https://www.vzbv.de/themes/custom/vzbv_rebrush2025/images/vzbv-logo.svg)](https://www.vzbv.de/ "Zur Startseite")
+
+*   [DE](https://www.vzbv.de/)
+*   [EN](https://www.vzbv.de/en)
+
+[](https://www.vzbv.de/erklaerung-zur-barrierefreiheit)
+
+[![Image 2: Verbraucherzentrale Bundesverband Logo](https://www.vzbv.de/themes/custom/vzbv_rebrush2025/images/vzbv-logo-negativ.svg)](https://www.vzbv.de/ "Zur Startseite")
+
+[](https://www.vzbv.de/experten/finanzmarkt-0)
+
+1.   [Startseite](https://www.vzbv.de/)
+2.   [Expert:innen](https://www.vzbv.de/ueber-uns/teams)
+3.   Finanzmarkt
+
+![Imag
+```
 
 ### https://www.verbraucherzentrale.de/wissen/energie
-- Fehler: Jina-Reader-Abruf fehlgeschlagen: HTTP Error 401: Unauthorized
+
+```
+Title: Energie
+
+URL Source: https://www.verbraucherzentrale.de/wissen/energie
+
+Markdown Content:
+[Direkt zum Inhalt](https://www.verbraucherzentrale.de/wissen/energie#main-content)
+
+[](https://www.verbraucherzentrale.de/)
+
+Suche
+
+## Wählen sie Ihr Bundesland
+
+Wählen Sie Ihr Bundesland, um regionale Angebote und Services zu sehen.
+
+Standort wählen 
+
+Bundesland festlegen 
+
+[Wie wir mit Ihren Daten umgehen](https://www.verbraucherzentrale.de/datenschutz)
+
+ Menü 
+
+*   [Beratung](https://www.verbraucherzentrale.de/beratung)
+*   [Beschwerde einreichen](https://www.verbraucherzentrale.de/beschwerde)
+*   [Bildung](https://www.verbraucherzentrale.de/verbraucherbildung)
+*   [Klagen](https://www.verbraucherzentrale.de/verbandsklagen)
+*   [Politik](https://www.verbraucherzentrale.de/politik)
+*   [Shop](https://shop.verbraucherzentrale.de/)
+
+Suche Suche
+
+ Themen 
+
+*   [Finanzen](https://www.verbrauch
+```
 
 ---
-**Bilanz:** 4 Quelle(n) lieferten Ergebnisse, 3 Fehler.
+**Bilanz:** 7 Quelle(n) lieferten Ergebnisse, 0 Fehler.
 
 _Alle Angaben ohne Gewähr. Quellen sind verlinkt und vor jeder
 redaktionellen Übernahme zu prüfen. Agent Reach wird hier rein

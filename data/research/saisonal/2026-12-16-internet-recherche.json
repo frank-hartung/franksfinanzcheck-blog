@@ -1,9 +1,9 @@
 {
   "datum": "2026-12-16",
-  "erzeugt_utc": "2026-12-16 01:26 UTC",
+  "erzeugt_utc": "2026-12-16 16:12 UTC",
   "agent_reach": "Agent Reach v1.5.0",
-  "kanal_ok": 4,
-  "kanal_fehler": 3,
+  "kanal_ok": 7,
+  "kanal_fehler": 0,
   "ergebnisse": {
     "rss": {
       "vzbv – Energie": {
@@ -67,26 +67,26 @@
       "Bundesnetzagentur – Presse": {
         "treffer": [
           {
+            "titel": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
+            "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_VSM.html",
+            "datum": "",
+            "quelle": "Bundesnetzagentur – Presse"
+          },
+          {
+            "titel": "Weichenstellung für digitale Datenplattform im Strommarkt",
+            "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_MABIS.html",
+            "datum": "",
+            "quelle": "Bundesnetzagentur – Presse"
+          },
+          {
+            "titel": "Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz",
+            "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_5G.html",
+            "datum": "",
+            "quelle": "Bundesnetzagentur – Presse"
+          },
+          {
             "titel": "Weiterer Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt ersten Abschnitt der Fulda-Main-Leitung",
             "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261215_V17_A.html",
-            "datum": "",
-            "quelle": "Bundesnetzagentur – Presse"
-          },
-          {
-            "titel": "Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene",
-            "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261211_Eisenbahn.html",
-            "datum": "",
-            "quelle": "Bundesnetzagentur – Presse"
-          },
-          {
-            "titel": "Bundesnetzagentur bestätigt Netzentwicklungsplan Strom 2025-2037/2045",
-            "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_NEP.html",
-            "datum": "",
-            "quelle": "Bundesnetzagentur – Presse"
-          },
-          {
-            "titel": "Bundesnetzagentur konsultiert Festlegungsentwurf für Wasserstoffnetze",
-            "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_Wonka.html",
             "datum": "",
             "quelle": "Bundesnetzagentur – Presse"
           }
