@@ -6,7 +6,7 @@ draft: true
 tags: ["Geld sparen im Alltag", "Frugalismus", "Haushaltsbuch führen", "Budget planen"]
 categories: ["Ratgeber"]
 pillar: "frugalismus"
-keywords: ["ETF-Sparplan für Einsteiger: So startest du monatlich"]
+keywords: ["ETF-Sparplan für Einsteiger: So startest du monatlich", "ETF-Sparplan für Einsteiger", "ETF Sparplan für Einsteiger", "ETF-Sparplan", "Einsteiger"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"
@@ -15,9 +15,23 @@ redaktionelle_pruefung:
   risikoklasse: "erhoeht"
   status: "ausstehend"
   aenderungsgrund: "Erstentwurf – Risikoklasse bei der Redaktion vorgemerkt"
+pin_title: "ETF-Sparplan für Einsteiger: So startest du monatlich"
+pin_description: "*Werbung | ETF-Sparplan für Einsteiger: So startest du monatlich – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen… Mehr Spartipps auf FranksFinanzcheck! #etfsparplan #fuer #einsteiger"
+cover:
+  image: "images/covers/2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich.jpg"
+  alt: "ETF-Sparplan für Einsteiger: So startest du monatlich"
+  caption: "Tipp von FranksFinanzcheck"
+  ki_pruefung:
+    digital_source_type: algorithmicMedia
+    variante: renderer-v3
+    verfahren: "generate_covers.py (Pillow, deterministisch)"
+    sha256: bceb0862eb0e93a481ed3946540e2fcdfcbd356e528658844bc625a111a671c7
+    geprueft_am: 2026-12-16
 ---
 
 Du hast gerade deine monatlichen Fixkosten im Blick und überlegst, wie du langfristig Vermögen aufbauen kannst, ohne dein Budget zu sprengen. Ein ETF‑Sparplan passt perfekt zu einem frugalen Lebensstil: er automatisiert das Sparen, reduziert Entscheidungsaufwand und nutzt die Kraft des Zins‑ und Zinseszinseffekts. Im Folgenden zeige ich dir Schritt für Schritt, wie du einen passenden Plan einrichtest, welche Fallen du umgehst und welche Fragen dir am Anfang begegnen können.
+
+**Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
 ## Warum ein ETF‑Sparplan zu frugalem Leben passt  
 
