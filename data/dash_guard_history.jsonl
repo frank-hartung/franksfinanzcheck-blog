@@ -165,3 +165,5 @@
 {"date": "2026-12-09", "mode": "FIX", "fixed": 0, "found": 0}
 {"date": "2026-12-09", "mode": "FIX", "fixed": 2, "found": 2}
 {"date": "2026-12-16", "mode": "FIX", "fixed": 7, "found": 2}
+{"date": "2026-12-16", "mode": "FIX+KI", "fixed": 0, "found": 0}
+{"date": "2026-12-16", "mode": "FIX", "fixed": 0, "found": 0}
