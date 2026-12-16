@@ -9,6 +9,13 @@
 # ============================================================
 version: 1
 vorschlaege:
+- titel: Reiche verstärkt Gasvorsorge für den Winter
+  url: https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html
+  quelle: Tagesschau Wirtschaft (RSS)
+  erfasst: '2026-12-16T15:12:38'
+  brief: ''
+  status: offen
+  notiz: RSS-Trigger des Schaltwerks – Quellenprüfung erforderlich.
 - titel: Gas ersetzt Kohlekraft in Frankfurt - warum es deswegen Streit gibt
   url: https://www.tagesschau.de/wirtschaft/energie/gas-statt-kohle-mainova-100.html
   quelle: Tagesschau Wirtschaft (RSS)
@@ -562,4 +569,4 @@ vorschlaege:
   brief: 2026-09-28-internet-recherche.json
   status: offen
   notiz: Automatisch erfasst aus 2026-09-28-internet-recherche.json – Quellenprüfung erforderlich.
-zuletzt_ergaenzt: '2026-12-16T03:36:55'
+zuletzt_ergaenzt: '2026-12-16T15:12:38'
