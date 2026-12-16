@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 23:58:57 UTC",
+ "generated_at": "2026-12-16 15:00:15 UTC",
  "exit_code": 0,
  "modus": "FIX",
- "checked_articles": 171,
- "checked_links": 392,
+ "checked_articles": 172,
+ "checked_links": 393,
  "healed_count": 0,
  "healed": [],
  "findings": [
@@ -295,8 +295,19 @@
   },
   {
    "code": "IW2",
-   "slug": "2026-12-14-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-   "line": 19,
+   "slug": "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich",
+   "line": 100,
+   "route": "allgemein",
+   "slot": "end",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Tagesgeld der C24 Bank“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-16-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "line": 16,
    "route": "reisen",
    "slot": "top",
    "owner": "human",
