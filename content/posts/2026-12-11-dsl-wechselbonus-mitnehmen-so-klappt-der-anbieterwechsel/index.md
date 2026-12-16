@@ -96,7 +96,7 @@ Der Wechsel ist erst der erste Schritt. Damit du dauerhaft sparst, musst du wach
 > **Rechenbeispiel:**
 > Du sparst durch den Wechsel 12 € im Monat. Das sind 144 € in jedem Jahr. Nach drei Jahren hast du 432 € mehr auf dem Konto. Dafür musstest du nur einmal aktiv werden.
 
-Nutze für dein Geld eine feste Regel. Ein gutes Beispiel ist die 50-30-20-Regel. Du nutzt 50 % vom Einkommen für feste Kosten. 30 % fließen in dein Leben und Hobbys. Die restlichen 20 % sparst du für die Zukunft. Das gesparte Geld vom DSL-Wechsel fließt direkt in deine Ersparnis. So wächst dein Vermögen mit jedem kleinen Schritt. Finanzielle Freiheit beginnt bei den kleinen Fixkosten im Alltag.
+Nutze für dein Geld eine feste Regel. Ein gutes Beispiel ist die 50-30-20-Regel. Du nutzt 50 % vom Einkommen für feste Kosten. 30 % fließen in dein Leben und Hobbys. Die restlichen 20 % sparst du für die Zukunft. Das gesparte Geld vom DSL-Wechsel fließt direkt in deine Ersparnis. So wächst dein Vermögen mit jedem kleinen Schritt. Finanzielle Freiheit beginnt bei den kleinen Fixkosten im Alltag.
 
 ## Häufige Fehler beim DSL-Wechsel – und wie du sie vermeidest
 
@@ -114,6 +114,11 @@ Viele Menschen wechseln in großer Eile. Sie prüfen die Details im Vertrag nich
 > Du kündigst nur einen Monat zu spät. Dein Bonus von 100 € wird sofort gestrichen. Dazu zahlst du 30 € für den extra Monat beim alten Anbieter. Dein Schaden liegt also bei insgesamt 130 €.
 
 Der wichtigste Hebel ist dein Wissen über den Vertrag. Lies das Kleingedruckte vor der Unterschrift in Ruhe durch. Nutze Portale wie CHECK24 für einen schnellen Überblick. Dort kannst du viele Angebote direkt nebeneinander stellen. So siehst du sofort, wo versteckte Kosten lauern könnten. Achte besonders auf die Gebühr für den Start des Anschlusses. Diese Kosten mindern oft deinen Gewinn aus dem Bonus.
+
+
+
+**Weiterlesen:** [Ratgeber Internet Dsl](../../pillar/internet-dsl/)
+**Lesetipp:** [Mesh-WLAN nachrüsten: Wann lohnt sich die Investition?](../../posts/2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung/)
 
 ## FAQ – die wichtigsten Fragen kurz beantwortet
 

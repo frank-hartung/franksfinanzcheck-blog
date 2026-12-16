@@ -59,11 +59,11 @@ Im Frühjahr und Sommer sinken die Preise wieder, weil die Nachfrage zurückgeht
 | Herbst (Sep–Nov)   | Aufwärtsbewegung | Preischeck rechtzeitig starten |
 | Winter (Dez–Feb)   | Höchststand | Bestellungen nur bei zwingendem Bedarf |
 
-> **Rechenbeispiel:**  
-> Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr.  
-> Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst, kostet das 1 800 €.  
-> Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 900 €.  
-> Der Unterschied von 100 € entspricht einer Einsparung von rund 5 % – das ist ein typischer Effekt, den du mit rechtzeitigem Timing erzielen kannst.  
+> **Rechenbeispiel:**
+> Angenommen, du verbrauchst 2 000 Liter Heizöl im Jahr.
+> Wenn du im Frühjahr zu einem Preis von 0,90 €/Liter bestellst, kostet das 1 800 €.
+> Kaufst du diesel Menge im Winter zu 0,95 €/Liter, zahlst du 1 900 €.
+> Der Unterschied von 100 € entspricht einer Einsparung von rund 5 % – das ist ein typischer Effekt, den du mit rechtzeitigem Timing erzielen kannst.
 
 Ein weiterer Blick lohnt sich, wenn du den Preis pro Liter über mehrere Wochen vergleichst.  
 Manche Anbieter senken den Preis kurz vor einer größeren Lieferung.  
@@ -180,33 +180,33 @@ Kleine Anpassungen im Verbrauch und regelmäßige Vertragsprüfungen summieren s
 Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – ein kurzer Abgleich reicht.  
 So kaufst du zum optimalen Zeitpunkt und senkst deine Heizkosten nachhaltig.  
 
-**Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/)  
-**Lesetipp:** [Grundlast messen: Wie viel Strom verbraucht dein Haushalt](../../posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/)  
+**Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/)
+**Lesetipp:** [Grundlast messen: Wie viel Strom verbraucht dein Haushalt](../../posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/)
 
 ## FAQ – die wichtigsten Fragen kurz beantwortet
 
-### Wann ist der günstigste Monat, um Heizöl zu bestellen?  
-Im Frühjahr, insbesondere von Februar bis April, liegt die Nachfrage niedrig und die Preise tendieren nach unten.  
+### Wann ist der günstigste Monat, um Heizöl zu bestellen?
+Im Frühjahr, insbesondere von Februar bis April, liegt die Nachfrage niedrig und die Preise tendieren nach unten.
 
-### Wie viel Puffer sollte ich im Tank haben, um Preis‑Spitzen zu überstehen?  
-Ein Puffer von etwa 10 % deines Jahresverbrauchs schützt dich vor Notkäufen zu Höchstpreisen.  
+### Wie viel Puffer sollte ich im Tank haben, um Preis‑Spitzen zu überstehen?
+Ein Puffer von etwa 10 % deines Jahresverbrauchs schützt dich vor Notkäufen zu Höchstpreisen.
 
-### Was kostet die Anlieferung in der Regel?  
-Die Anlieferung wird häufig als Pauschale oder pro Kilometer berechnet. Die genauen Kosten stehen in den Lieferbedingungen.  
+### Was kostet die Anlieferung in der Regel?
+Die Anlieferung wird häufig als Pauschale oder pro Kilometer berechnet. Die genauen Kosten stehen in den Lieferbedingungen.
 
-### Kann ich Preisgarantien bei Heizölverträgen nutzen?  
-Preisgarantien gibt es, aber sie sind meist an Mindestabnahmemengen und längere Laufzeiten gebunden. Prüfe die Bedingungen genau.  
+### Kann ich Preisgarantien bei Heizölverträgen nutzen?
+Preisgarantien gibt es, aber sie sind meist an Mindestabnahmemengen und längere Laufzeiten gebunden. Prüfe die Bedingungen genau.
 
-### Wie oft sollte ich die Heizöl‑Preise prüfen?  
-Ein quartalsweiser Check reicht aus, um Preisbewegungen rechtzeitig zu erkennen und zu reagieren.  
+### Wie oft sollte ich die Heizöl‑Preise prüfen?
+Ein quartalsweiser Check reicht aus, um Preisbewegungen rechtzeitig zu erkennen und zu reagieren.
 
-Der nächste Schritt ist einfach: Nutze CHECK24, um aktuelle Heizöl‑Preise zu vergleichen und lege deine Wunschmenge fest.  
-Dann prüfe mit dem Franks Fixkosten‑Kompass, ob die geplante Ausgabe in dein Budget passt und setze den 4K‑Prüfpfad um. So gehst du sicher, dass du zum besten Zeitpunkt Heizöl bestellst und deine Heizkosten nachhaltig senkst.  
+Der nächste Schritt ist einfach: Nutze CHECK24, um aktuelle Heizöl‑Preise zu vergleichen und lege deine Wunschmenge fest.
+Dann prüfe mit dem Franks Fixkosten‑Kompass, ob die geplante Ausgabe in dein Budget passt und setze den 4K‑Prüfpfad um. So gehst du sicher, dass du zum besten Zeitpunkt Heizöl bestellst und deine Heizkosten nachhaltig senkst.
 
 ---
 
-👉 **Jetzt vergleichen und sparen:** [**→ Jetzt Fixkosten auf CHECK24 prüfen**](/go/allgemein/)  
+👉 **Jetzt vergleichen und sparen:** [**→ Jetzt Fixkosten auf CHECK24 prüfen**](/go/allgemein/)
 
-*Dieser Artikel enthält Affiliate‑Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.*  
+*Dieser Artikel enthält Affiliate‑Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.*
 
 _Wichtiger Hinweis: Dieser Artikel dient ausschließlich der allgemeinen Information und stellt keine Anlage‑, Rechts‑ oder Steuerberatung dar. Prüfe Konditionen und Bedingungen immer beim jeweiligen Anbieter._

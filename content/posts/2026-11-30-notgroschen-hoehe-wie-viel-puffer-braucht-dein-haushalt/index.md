@@ -125,22 +125,22 @@ Dann muss eine Reparatur sofort bezahlbar sein. Wer mit dem Rad fährt, hat hier
 Wir schauen uns drei Beispiele an, um die Theorie zu klären. Diese Rechnungen nutzen Annahmen für Kosten im Monat.
 
 **Modell A: Der Single-Mieter**
-* Annahme: Ausgaben von 1.500 € im Monat.
+* Annahme: Ausgaben von 1.500 € im Monat.
 * Bedarf: 3 Monate (da der Job sicher ist).
-* Rechnung: 1.500 € mal 3.
-* Ergebnis: Die **notgroschen Höhe** liegt hier bei 4.500 €.
+* Rechnung: 1.500 € mal 3.
+* Ergebnis: Die **notgroschen Höhe** liegt hier bei 4.500 €.
 
 **Modell B: Die Familie im Haus**
-* Annahme: Ausgaben von 3.500 € (inklusive Kredit).
+* Annahme: Ausgaben von 3.500 € (inklusive Kredit).
 * Bedarf: 5 Monate (wegen der Kinder und dem Haus).
-* Rechnung: 3.500 € mal 5.
-* Ergebnis: Das **Notfallpolster** beträgt laut Modell 17.500 €.
+* Rechnung: 3.500 € mal 5.
+* Ergebnis: Das **Notfallpolster** beträgt laut Modell 17.500 €.
 
 **Modell C: Der Freiberufler**
-* Annahme: Private Ausgaben von 2.000 €.
+* Annahme: Private Ausgaben von 2.000 €.
 * Bedarf: 6 Monate (um Pausen bei Projekten zu füllen).
-* Rechnung: 2.000 € mal 6.
-* Ergebnis: Die **finanzielle Reserve** sollte bei 12.000 € liegen.
+* Rechnung: 2.000 € mal 6.
+* Ergebnis: Die **finanzielle Reserve** sollte bei 12.000 € liegen.
 
 Diese Beispiele zeigen: Die Antwort "3 Gehälter" reicht oft nicht aus. Es kommt auf die echten Kosten und dein Risiko an.
 
@@ -156,7 +156,7 @@ Ein weiterer Fehler ist der falsche Ort für das Geld. Wer sein Geld auf einem a
 
 Vergleiche regelmäßig die Zinsen. Im Sinne vom 4K-Prüfpfad solltest du "Konditionen rechnen". Ein Wechsel der Bank kann über das Jahr einen Unterschied machen.
 
-Vermeide auch einen zu großen Puffer. Wenn du 50.000 € auf dem Konto hast, aber nur 2.000 € brauchst, verlierst du Rendite. Alles über deinem Ziel gehört in Anlagen wie Indexfonds. So hältst du den "Kurs" bei deinem Plan für das Vermögen.
+Vermeide auch einen zu großen Puffer. Wenn du 50.000 € auf dem Konto hast, aber nur 2.000 € brauchst, verlierst du Rendite. Alles über deinem Ziel gehört in Anlagen wie Indexfonds. So hältst du den "Kurs" bei deinem Plan für das Vermögen.
 
 ## So gehst du vor: Schritt für Schritt zum Puffer
 
@@ -207,7 +207,7 @@ Gold gilt oft als Schutz in der Krise. Für einen Notgroschen ist es aber nicht 
 Ein Dispo ist eine sehr teure Art der Finanzierung. Die Zinsen für das Überziehen vom Konto sind oft sehr hoch. Wer sich nur auf den Dispo verlässt, zahlt am Ende drauf. Ein eigener Notgroschen kostet dich nichts. Er bringt dir sogar Zinsen ein. Er ist die bessere und stressfreie Lösung für dein Geld.
 
 ### Sollte ich erst Schulden abzahlen oder den Notgroschen aufbauen?
-Das ist eine Frage der Abwägung. Es ist sinnvoll, teure Kredite zuerst zu tilgen. Parallel solltest du jedoch einen kleinen Schutz von etwa 1.000 € aufbauen. Das ist eine Modellannahme für den ersten Schutz. So verhinderst du neue Schulden bei der nächsten Panne. Wenn die teuren Kredite weg sind, baust du das volle **Notfallpolster** auf.
+Das ist eine Frage der Abwägung. Es ist sinnvoll, teure Kredite zuerst zu tilgen. Parallel solltest du jedoch einen kleinen Schutz von etwa 1.000 € aufbauen. Das ist eine Modellannahme für den ersten Schutz. So verhinderst du neue Schulden bei der nächsten Panne. Wenn die teuren Kredite weg sind, baust du das volle **Notfallpolster** auf.
 
 ## Fazit: Sicherheit durch Planung
 

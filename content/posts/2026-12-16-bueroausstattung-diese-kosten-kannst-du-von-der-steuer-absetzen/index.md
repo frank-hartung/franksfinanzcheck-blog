@@ -27,7 +27,6 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: bb0d6a24273a14006074435338c24441e1c79f5f2449dc95851881a52f3c51ee
     geprueft_am: 2026-12-16
-
 ---
 
 Du hast dir ein Home-Office eingerichtet. Ein neuer Tisch steht im Raum. Du sitzt auf einem guten Stuhl. Dein Laptop arbeitet schnell. Doch welche Kosten mindern deine Steuer? Wo lauern teure Fallen beim Amt? Dieser Ratgeber führt dich sicher durch das Thema. Du erfährst, welche Käufe du absetzen kannst. Wir zeigen dir, wie du Fehler vermeidest. Am Ende hast du einen klaren Plan. Du kennst deine nächsten Schritte für die Steuer.
@@ -107,6 +106,11 @@ Ein großer Fehler ist die falsche Zeitangabe. Manche Geräte darfst du nicht so
 
 > **Rechenbeispiel:**
 > Du nutzt dein Internet zu 70 Prozent für den Job. Die restlichen 30 Prozent nutzt du privat. Die Rechnung für das Jahr beträgt 480 Euro. Du rechnest nun 480 Euro mal 0,70. Das ergibt eine Summe von 336 Euro. Diesen Betrag darfst du in der Steuer angeben. Ohne diese Rechnung würde das Amt vielleicht nur die Hälfte erlauben. So sicherst du dir den maximalen Vorteil.
+
+
+
+**Weiterlesen:** [Ratgeber Frugalismus](../../pillar/frugalismus/)
+**Lesetipp:** [Secondhand-Kleidung kaufen: So prüfst du Stoff, Nähte](../../posts/2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst/)
 
 ## FAQ – die wichtigsten Fragen kurz beantwortet
 

@@ -101,6 +101,11 @@ Ein Wechsel kann Geld kosten, wenn du typische Stolperfallen übersiehst. Der fo
 
 **Rechenbeispiel:** Du kündigst dein altes Depot erst 30 Tage nach Ablauf der Frist und zahlst dadurch eine doppelte Grundgebühr von 30 € × 2 = 60 €. Zusätzlich entstehen 5 % Orderkosten für die Übertragung von 2.000 € (100 €). Die Gesamtkosten des Fehlers betragen 160 €. Durch rechtzeitige Kündigung und Nutzung eines kostenlosen Transfers sparst du diesen Betrag.
 
+
+
+**Weiterlesen:** [Ratgeber Konto Karten](../../pillar/konto-karten/)
+**Lesetipp:** [Geschenkkarte: Was du beim Kauf und Aufladen wissen musst](../../posts/2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst/)
+
 ## FAQ – die wichtigsten Fragen kurz beantwortet
 
 ### Wie viel Geld sollte ich mindestens anlegen, um ein Depot zu eröffnen?

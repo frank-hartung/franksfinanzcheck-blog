@@ -58,10 +58,10 @@ Die Rechnung im Monat besteht aus vielen Teilen. Oft lockt nur der kleine Preis 
 
 | Kostenart | Kabel (Beispiel) | DSL (Beispiel) |
 | :--- | :--- | :--- |
-| Preis pro Monat | 30 € (angenommen) | 28 € (angenommen) |
-| Gebühr für Start | 100 € (einmalig) | 80 € (einmalig) |
-| Miete für Gerät | 5 € pro Monat | 4 € pro Monat |
-| Extras | 10 € pro Monat (optional) | 8 € pro Monat (optional) |
+| Preis pro Monat | 30 € (angenommen) | 28 € (angenommen) |
+| Gebühr für Start | 100 € (einmalig) | 80 € (einmalig) |
+| Miete für Gerät | 5 € pro Monat | 4 € pro Monat |
+| Extras | 10 € pro Monat (optional) | 8 € pro Monat (optional) |
 
 **Rechenbeispiel für Kabel-Internet:**
 Du wählst ein Paket für 30 Euro im Monat. Die Gebühr für den Start liegt bei 100 Euro. Das Gerät kostet 5 Euro Miete im Monat. Die Laufzeit beträgt 24 Monate.
