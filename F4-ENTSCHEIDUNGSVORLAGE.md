@@ -4,12 +4,12 @@
 Scorecard blockiert, bis der Herausgeber die heutigen Fassungen bestätigt.
 Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
-**Bezugsstand: 2026-12-15** – der Stand der Befundakte (`erzeugt` aus `data/faktenfrische_befunde_state.json`), nicht die Wanduhr. So ist die Vorlage reproduzierbar und `--check` uhrfest.
+**Bezugsstand: 2026-12-16** – der Stand der Befundakte (`erzeugt` aus `data/faktenfrische_befunde_state.json`), nicht die Wanduhr. So ist die Vorlage reproduzierbar und `--check` uhrfest.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**98 offene Live-Befunde auf 39 Artikeln.** Für **29** gibt es frühere Entscheidungen zu diesem Befund;
-die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **69** Befunde haben keine frühere aktive Entscheidung.
+**100 offene Live-Befunde auf 39 Artikeln.** Für **29** gibt es frühere Entscheidungen zu diesem Befund;
+die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **71** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
 `data/faktenfrische_entscheidungen.yaml`, dem Scorecard-Siegel und den heutigen Artikeln.
@@ -21,9 +21,11 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `15d4cb6e0ced7db9fe34` · `2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden` · Bei angenommenen 18.000 kWh im Jahr ergibt ein Cent Unterschied je kWh rechnerisch 180 € im Jahr.
 - `d1c2882100e34a8e3f00` · `2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden` · Ein sehr kleiner Preis je kWh geht oft mit einem hohen Grundpreis einher.
 - `3a3269aa4a2e95d780ad` · `2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan` · Ein Jahresabo ohne Abbuchung im letzten Monat ist im Haushalt trotzdem eine laufende Verpflichtung
+- `3c00a2866c1ae39221a6` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Schutz gegen Elementarschäden wie Hochwasser oder Starkregen.
 - `5769c3c4a5d0d1633494` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Elementarschutz ist oft ein extra Baustein.
 - `7890acbc296922e688ac` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Die Deklaration als "wichtigste Vergleichsregel" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.
 - `801e27d72e94324054bb` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterereignissen.
+- `80b7cbed15a631a51e6a` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Die Begründung für die Wichtigkeit des Schutzes sollte den direkten Zusammenhang mit der Klimakrise und der Zunahme von Extremwetterereignissen laut Verbraucherschutz nennen.
 - `a4bf64b9c8e925f6b4a1` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes; laut vzbv sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Elementarschäden wie Hochwasser und Starkregen versichert.
 - `a68e23b0ffab97e91916` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Standard sind meist Feuer, Leitungswasser, Sturm und Hagel.
 - `b0c9d35baec72cee98cf` · `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · Der relevante Regulierungsrahmen fehlt; der vzbv fordert aktuell eine gesetzliche Weiterentwicklung (Pflichtversicherung), um das wachsende finanzielle Risiko durch die Klimakrise abzufedern.
@@ -206,19 +208,29 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst`
 
-- Offene Live-Befunde: **9**
+- Offene Live-Befunde: **11**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
+| `3c00a2866c1ae39221a6` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Sc… |
 | `5769c3c4a5d0d1633494` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Elementarschutz ist oft ein extra Baustein. |
 | `7890acbc296922e688ac` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Deklaration als "wichtigste Vergleichsregel" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stat… |
 | `801e27d72e94324054bb` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise u… |
+| `80b7cbed15a631a51e6a` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Begründung für die Wichtigkeit des Schutzes sollte den direkten Zusammenhang mit der Klimakrise und der Zunahme v… |
 | `a4bf64b9c8e925f6b4a1` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes; laut vzbv sind rund acht Millionen Wohngebäude in De… |
 | `a68e23b0ffab97e91916` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Standard sind meist Feuer, Leitungswasser, Sturm und Hagel. |
 | `b0c9d35baec72cee98cf` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der relevante Regulierungsrahmen fehlt; der vzbv fordert aktuell eine gesetzliche Weiterentwicklung (Pflichtversicher… |
 | `c05585d8490a00ed6a2d` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der Artikel versäumt es, die Klimakrise als Ursache für das steigende Risiko zu benennen; laut vzbv nimmt Extremwette… |
 | `cbe3541943b9f672a035` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der relevante Regulierungsrahmen fehlt: Der vzbv fordert von der Bundesregierung eine Weiterentwicklung der im Koalit… |
 | `e123244a63264d09c1c0` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen… |
+
+### `3c00a2866c1ae39221a6`
+
+**Befund:** Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Schutz gegen Elementarschäden wie Hochwasser oder Starkregen.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ### `5769c3c4a5d0d1633494`
 
@@ -239,6 +251,14 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 ### `801e27d72e94324054bb`
 
 **Befund:** Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterereignissen.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `80b7cbed15a631a51e6a`
+
+**Befund:** Die Begründung für die Wichtigkeit des Schutzes sollte den direkten Zusammenhang mit der Klimakrise und der Zunahme von Extremwetterereignissen laut Verbraucherschutz nennen.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
@@ -1325,9 +1345,11 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden c583efe1ce02df3ca2d
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 15d4cb6e0ced7db9fe34 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d1c2882100e34a8e3f00 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3a3269aa4a2e95d780ad --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3c00a2866c1ae39221a6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5769c3c4a5d0d1633494 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7890acbc296922e688ac --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 801e27d72e94324054bb --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 80b7cbed15a631a51e6a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a4bf64b9c8e925f6b4a1 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a68e23b0ffab97e91916 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b0c9d35baec72cee98cf --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"

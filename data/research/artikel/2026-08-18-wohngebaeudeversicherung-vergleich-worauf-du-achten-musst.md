@@ -1,11 +1,11 @@
 # Faktenfrische: Wohngebäudeversicherung Vergleich: Worauf du achten musst
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:31 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 00:45 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Wohngebäudeversicherung Vergleich, Gebäudeversicherung Elementarschutz, Haus Versicherung Vergleich, Wohngebäude Tarifcheck, Grobe Fahrlässigkeit Gebäude, Wohngebäudeversicherung, Versicherung, Beitrag, Police, Schaden, Kfz-Versicherung, Haftpflicht
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -28,10 +28,10 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Standard sind meist Feuer, Leitungswasser, Sturm und Hagel.
-- **praezision** – Elementarschutz ist oft ein extra Baustein.
+- **luecke** – Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Schutz gegen Elementarschäden wie Hochwasser oder Starkregen.
+- **praezision** – Die Begründung für die Wichtigkeit des Schutzes sollte den direkten Zusammenhang mit der Klimakrise und der Zunahme von Extremwetterereignissen laut Verbraucherschutz nennen.
 
 ## Offene GEO-Punkte
 

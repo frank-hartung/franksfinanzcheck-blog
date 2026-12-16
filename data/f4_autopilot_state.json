@@ -35,6 +35,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-08"
   },
+  "2e8b229840c150f5dc0d": {
+   "fassung": "1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
+   "versuche": 1,
+   "zuletzt": "2026-12-16"
+  },
   "3a3269aa4a2e95d780ad": {
    "fassung": "be4adc7750d02ac6744e22d69c5c9d6bfd12b2ad6434e3a091622b7a463a94c2",
    "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
@@ -62,6 +69,13 @@
    "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
    "versuche": 1,
    "zuletzt": "2026-12-08"
+  },
+  "5fbc934e00d504cf392c": {
+   "fassung": "1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a",
+   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
+   "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
+   "versuche": 1,
+   "zuletzt": "2026-12-16"
   },
   "74ebb28f8045ce060b8e": {
    "fassung": "4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7",
@@ -158,20 +172,20 @@
    "fassung": "e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
    "slug": "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
-   "versuche": 1,
-   "zuletzt": "2026-12-09"
+   "versuche": 2,
+   "zuletzt": "2026-12-16"
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-14",
-  "artikel_geaendert": 5,
-  "erledigt": 14,
-  "geprueft": 344,
-  "korrigiert": 6,
-  "offen": 322,
-  "offen_nachher": 356,
-  "offen_vorher": 363,
-  "unklar": 2
+  "am": "2026-12-16",
+  "artikel_geaendert": 3,
+  "erledigt": 22,
+  "geprueft": 379,
+  "korrigiert": 4,
+  "offen": 350,
+  "offen_nachher": 377,
+  "offen_vorher": 403,
+  "unklar": 3
  },
  "schema": 1
 }

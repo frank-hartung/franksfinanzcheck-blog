@@ -1,47 +1,49 @@
 # Faktenfrische: Urlaub trotz kleinem Budget: Clevere Tricks für die Reise
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-30 16:04 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 00:44 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise/index.md`
 - **Themenwelt:** mietwagen
-- **Fälligkeit:** Erstrecherche – noch nie faktengeprüft (Klasse: saisonal)
-- **GEO-Reife:** 4/6 (67 %)
+- **Fälligkeit:** frisch geprüft vor 16 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Urlaub kleines Budget, Günstig verreisen, Reiseschnäppchen finden, Sparurlaub Tipps, Urlaub trotz kleinem Budget, Mietwagen, Kaution, Selbstbeteiligung, Reise, Urlaub, trotz, kleinem
 - **Kanäle:** rss:Verbraucherzentrale – Reise, web:verbraucherzentrale.de
 
 ## Fundstellen
 
-### Referenzseite verbraucherzentrale.de
+### Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl
 
-- ✅ belegfähig · Herausgeber: Verbraucherzentrale
-- Quelle: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>
+- · Signal · Herausgeber: Verbraucherzentrale – Reise · Mon, 30 Nov 2026
+- Quelle: <https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel>
 
-> Title: Reise & Mobilität
-> 
-> URL Source: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet
-> 
-> Markdown Content:
-> [Direkt zum Inhalt](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)
-> 
-> *   [Preise, Tarife, Anbieterwechsel](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel) 
->     *   [Strom sparen](https://www.verbraucherzentrale.de/wissen/energie/strom-sparen) 
->     *   [Heizen und Warmwasser](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser) 
->     *   [Energetische Sanierung](https://www.verbraucherzentrale.de/wissen/e
+> &amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband fordert die Bundesregierung auf, einen Margendeckel für Sprit und Heizöl einzuführen. Statt die Preise an der Tankstelle zu deckeln, sollten überhöhte Gewinnmargen von Raffinerien begrenzt werden. Verbraucher:innen würden dadurch wirksamer entlastet als durch den geplanten Spritpreisdeckel. &amp;amp;lt;/p&amp;amp;gt;
+
+### Bahnpreise: Werbung günstig, Realität teurer?
+
+- · Signal · Herausgeber: Verbraucherzentrale – Reise · Tue, 20 Oct 2026
+- Quelle: <https://www.vzbv.de/pressemitteilungen/bahnpreise-werbung-guenstig-realitaet-teurer>
+
+> &amp;amp;lt;p&amp;amp;gt;Eine Langzeituntersuchung des Verbraucherzentrale Bundesverbands (vzbv) zeigt, dass verschiedenste Einflussfaktoren die Ticketpreise im Fernverkehr bestimmen können. Dabei zeigt sich, dass die Preisgestaltung für Verbraucher:innen mitunter intransparent und schwer nachvollziehbar sein kann.&amp;amp;lt;/p&amp;amp;gt;
+
+### Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten
+
+- · Signal · Herausgeber: Verbraucherzentrale – Reise · Mon, 07 Sep 2026
+- Quelle: <https://www.vzbv.de/urteile/unfaire-klauseln-den-reisebedingungen-fuer-aida-kreuzfahrten>
+
+> &amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Rostock hat nach einer Verbraucherzentrale-Klage drei Klauseln des Kreuzfahrtveranstalter AIDA Cruises für unwirksam erklärt. Unter anderem darf der Veranstalter Mehrkosten infolge einer Quarantäne nicht auf die Passagiere abwälzen.&amp;amp;lt;/p&amp;amp;gt;
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview)
+Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Die Modellrechnung nutzt Referenzwerte für jährliche Ersparnisse (z. B. 120 € bei Strom), ohne eine Primärquelle oder einen Absender (wie BDEW oder VZ) für diese Marktdaten zu nennen. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **luecke** – Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (z. B. Fahrgastrechte oder Pauschalreiserecht), den die Verbraucherzentrale als zentrales Wissen für diesen Bereich ausweist. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **praezision** – Die Aussage zu günstigeren Flugpreisen an Dienstagen ist ein unbelegter Markttrend; die Quelle führt 'Preise & Tarife' allgemein auf, ohne diesen spezifischen Wochentags-Vorteil zu stützen. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Wichtige Rechtsprechung zu unzulässigen Kostenabwälzungen fehlt; laut OLG Rostock dürfen Veranstalter Mehrkosten (z. B. bei Quarantäne) nicht auf Reisende übertragen, was das finanzielle Risiko mindert.
+- **luecke** – Bei der Kalkulation von Spritkosten fehlt der Hinweis auf die aktuelle Marktdebatte um überhöhte Gewinnmargen der Raffinerien, die laut vzbv die Entlastung der Verbraucher an Tankstellen bremsen.
 
 ## Offene GEO-Punkte
 
-- Belegkette im Frontmatter (`quellen:` → citation-Schema)
-- Sichtbares Prüfdatum (`faktencheck:`)
+- keine
 
 ## Kanal-Störungen
 
-- Verbraucherzentrale – Reise: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
+- verbraucherzentrale.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

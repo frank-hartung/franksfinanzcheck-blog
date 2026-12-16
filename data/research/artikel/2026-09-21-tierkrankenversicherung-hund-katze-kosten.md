@@ -1,11 +1,11 @@
 # Faktenfrische: Tierkrankenversicherung für Hund & Katze: Kosten realistisch
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:31 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 00:46 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-tierkrankenversicherung-hund-katze-kosten/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Tierkrankenversicherung Hund, Tierkrankenversicherung Katze, Tierarztkosten absichern, Haustier Versicherung, OP Versicherung Tier, Tierkrankenversicherung für Hund & Katze, Tierkrankenversicherung, realistisch, Versicherung, Beitrag, Police, Schaden
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -28,9 +28,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Keine Quelle für die genannte Kostensteigerung von 15‑20 % nach GOT‑Novelle 2022 angegeben.
 
 ## Offene GEO-Punkte
 

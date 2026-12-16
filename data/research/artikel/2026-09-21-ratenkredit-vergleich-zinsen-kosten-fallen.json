@@ -1,16 +1,16 @@
 {
   "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
   "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
-  "erzeugt": "2026-12-14 21:31 UTC",
+  "erzeugt": "2026-12-16 00:46 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 45,
+    "grund": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 47,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": 0
+    "restlaufzeit": -2
   },
   "geo": {
     "punkte": 6,

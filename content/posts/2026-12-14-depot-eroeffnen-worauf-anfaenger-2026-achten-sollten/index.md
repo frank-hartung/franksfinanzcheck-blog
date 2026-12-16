@@ -27,7 +27,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 4ce79d3d97573c993f1906aa0a2f813fc47944a9d9b8e1fed6dc412da17c53e7
     geprueft_am: 2026-12-16
-
+faktencheck: 2026-12-16
 ---
 
 Ein neues Depot klingt verlockend, doch der Einstieg ist leicht zu verkomplizieren. Du willst dein Geld anlegen, ohne versteckte Kosten zu übersehen, und suchst nach einem klaren Fahrplan für 2026. Dieser Ratgeber führt dich Schritt für Schritt durch die wichtigsten Entscheidungen und zeigt, wo du sparen kannst.

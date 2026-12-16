@@ -1,11 +1,11 @@
 # Faktenfrische: Zahnzusatzversicherung 2026: Tarife & Erstattung
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:32 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 00:47 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Zahnzusatzversicherung, Zahnzusatzversicherung Vergleich, Zahnzusatzversicherung Kosten, Zahnersatz Kosten, Implantat Kosten, Zahnstaffel, Zahnzusatzversicherung ohne Wartezeit, Krankenkasse Zahnersatz, Versicherung, Beitrag, Police, Schaden
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -28,12 +28,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
 
-- **luecke** – Viele Tarife leisten bis zum 3,5‑fachen GOZ‑Satz.
-- **luecke** – Beitragsspanne 10 € bis 20 € (jung) bis 30 € bis 55 € (50 plus).
-- **luecke** – Zahnstaffel im ersten Jahr maximal 1.000 € bis 1.500 € erstattungsfähig.
-- **luecke** – Implantat‑Beispiel: 3.200 € Kosten, Festzuschuss 230 €, Eigenanteil 2.970 €.
+_Keine Befunde gemeldet; Prüfstatus siehe oben._
 
 ## Offene GEO-Punkte
 

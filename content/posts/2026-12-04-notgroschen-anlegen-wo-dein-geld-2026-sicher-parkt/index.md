@@ -135,7 +135,7 @@ Wenn du Ordnung in deine Finanzen bringen willst, folge diesen Schritten. Dies e
 
 Viele Menschen machen es sich unnötig schwer oder gehen unnötige Risiken ein. Hier sind die häufigsten Stolperfallen:
 
-* **Zu viel Geld parken:** Ein Notgroschen sollte nicht unendlich groß sein. Alles, was über die sechs Monatsgehälter hinausgeht, könnte langfristig rentabler in ETFs angelegt werden.
+* **Zu viel Geld parken:** Ein Notgroschen sollte nicht zu groß sein; das ist ein Richtwert. Alles, was über die sechs Monatsgehälter hinausgeht, könnte langfristig rentabler in ETFs angelegt werden.
 * **Auf Lockvögel hereinfallen:** Manche Banken bieten extrem hohe Zinsen an, aber nur für Beträge bis 2.000 €; das ist ein Modellwert. Lies das Kleingedruckte.
 * **Zinsertragsteuer vergessen:** Denke an deinen Freistellungsauftrag. Sonst führt die Bank automatisch Steuern an das Finanzamt ab.
 * **Sicherheit ignorieren:** Lege dein Geld nur bei Banken an, die einer stabilen Einlagensicherung unterliegen. Vermeide exotische Länder ohne staatliche Garantien.

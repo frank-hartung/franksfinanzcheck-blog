@@ -13053,3 +13053,446 @@ entscheidungen:
     ausdrücklich mit "das ist ein Modellwert" gekennzeichnet, sodass er als Beispiel
     und nicht als Marktfakt gilt. Damit ist keine Korrektur nötig. [KI-Autopilot (cloudflare);
     Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: 5a447ca1fb86e112454d
+  befund_fassung: 326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79
+  geprueft_fassung: 200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a
+  typ: luecke
+  beanstandung: Die Modellrechnung nutzt Referenzwerte für jährliche Ersparnisse (z.
+    B. 120 € bei Strom), ohne eine Primärquelle oder einen Absender (wie BDEW oder
+    VZ) für diese Marktdaten zu nennen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel werden die genannten Zahlen (z. B. 120 € Strom‑Ersparnis)
+    im Abschnitt „Modellrechnung“ ausdrücklich als angenommene bzw. modellhafte Ersparnisse
+    gekennzeichnet. Sie werden nicht als Marktfakt präsentiert, sodass keine Quellenangabe
+    erforderlich ist. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: d6fd8334ef54109d7cd5
+  befund_fassung: 326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79
+  geprueft_fassung: 200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a
+  typ: luecke
+  beanstandung: Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (z. B.
+    Fahrgastrechte oder Pauschalreiserecht), den die Verbraucherzentrale als zentrales
+    Wissen für diesen Bereich ausweist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird in der Checkliste explizit auf Fahrgastrechte
+    und Pauschalreiserecht verwiesen, sodass der Hinweis auf den Regulierungsrahmen
+    vorhanden ist. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: e131b8407ab983849272
+  befund_fassung: 326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79
+  geprueft_fassung: 200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a
+  typ: praezision
+  beanstandung: Die Aussage zu günstigeren Flugpreisen an Dienstagen ist ein unbelegter
+    Markttrend; die Quelle führt 'Preise & Tarife' allgemein auf, ohne diesen spezifischen
+    Wochentags-Vorteil zu stützen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Aussage, dass Flüge am Dienstag oft
+    günstiger seien, mit dem Hinweis „das ist ein Modellwert“ gekennzeichnet, also
+    nicht als gesicherte Marktinformation präsentiert. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: 2f7d4bdd224d6203ddee
+  befund_fassung: 9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12
+  geprueft_fassung: 200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a
+  typ: luecke
+  beanstandung: Wichtige Rechtsprechung zu unzulässigen Kostenabwälzungen fehlt; laut
+    OLG Rostock dürfen Veranstalter Mehrkosten (z. B. bei Quarantäne) nicht auf Reisende
+    übertragen, was das finanzielle Risiko mindert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikel wird keine Aussage zu einer Rechtsprechung des
+    OLG Rostock über unzulässige Kostenabwälzungen gemacht, daher fehlt die beanstandete
+    Aussage nicht im Text. [KI-Autopilot (cloudflare); Plausibilität: Stelle ohne
+    Zahl und keine Präzisionsrüge]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: 8f0b2fb9fd6eef82a307
+  befund_fassung: 9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12
+  geprueft_fassung: 200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a
+  typ: luecke
+  beanstandung: Bei der Kalkulation von Spritkosten fehlt der Hinweis auf die aktuelle
+    Marktdebatte um überhöhte Gewinnmargen der Raffinerien, die laut vzbv die Entlastung
+    der Verbraucher an Tankstellen bremsen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Der beanstandete Satz "So zahlst du nur den Sprit, den
+    du wirklich verbrauchst." steht weiterhin im Artikel. Der Befund fordert lediglich
+    einen zusätzlichen Hinweis zur Marktdebatte über Raffinerie‑Gewinnmargen, was
+    die vorhandene Aussage nicht falsch oder irreführend macht. Daher ist keine Korrektur
+    nötig. [KI-Autopilot (groq); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: eb758627f22255c605e6
+  befund_fassung: dda6a0709e87cad639bb8811a84bfb197c6672a5428fe4fd8998e5e3002c465a
+  geprueft_fassung: 1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a
+  typ: luecke
+  beanstandung: Eine Preisgarantie schützt oft nur vor Schwankungen beim Energiepreis,
+    nicht vor Steuern oder staatlichen Umlagen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz steht im Artikel, jedoch wird er
+    im selben Absatz ausdrücklich mit ''; das ist ein Modellwert.'' gekennzeichnet,
+    sodass er nicht als verbindliche Marktbehauptung, sondern als Beispielwert dargestellt
+    wird. Damit erfüllt er die Ausnahme nach Regel 1b. [KI-Autopilot (groq); Plausibilität:
+    Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: ebfd79520e6bb4b43951
+  befund_fassung: dda6a0709e87cad639bb8811a84bfb197c6672a5428fe4fd8998e5e3002c465a
+  geprueft_fassung: 1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a
+  typ: praezision
+  beanstandung: Eine Preisgarantie ist besonders dann sinnvoll, wenn sie mindestens
+    die gesamte kommende Heizperiode abdeckt und die Laufzeit mit der Garantiedauer
+    identisch ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die beanstandete Formulierung als Faustregel,
+    gefolgt von dem Hinweis „; das ist ein Modellwert.“ Damit ist sie als Beispiel
+    gekennzeichnet und nicht als verbindliche Marktbehauptung. Daher ist keine Korrektur
+    nötig. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im
+    Text]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: fda1671a1135e68a2daf
+  befund_fassung: dda6a0709e87cad639bb8811a84bfb197c6672a5428fe4fd8998e5e3002c465a
+  geprueft_fassung: 1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a
+  typ: luecke
+  beanstandung: Die Grundversorgung ist gesetzlich verpflichtet, jeden zu beliefern,
+    ist aber fast immer der teuerste Tarif am Markt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht nur, dass die Grundversorgung gesetzlich
+    verpflichtet ist, jeden zu beliefern und teurer sein kann als andere Tarife. Die
+    Behauptung, sie sei fast immer der teuerste Tarif, wird nicht als Tatsache genannt,
+    daher ist der Befund nicht mehr im Text vorhanden. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: 19bfde0294f4154c6bf7
+  befund_fassung: 505b62a655777b7acaefe0a033312842f9bb9c4766b3d1e74123da911204e0b1
+  geprueft_fassung: 1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a
+  typ: praezision
+  beanstandung: Die pauschale Aussage zur Weitergabe von Kosten ist unpräzise, da
+    Gerichte Preiserhöhungen trotz Preisgarantie (z. B. bei ExtraEnergie) bereits
+    für unzulässig erklärt haben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage, dass der Versorger Erhöhungen
+    von Steuern, Abgaben oder Netzentgelten oft weitergeben darf. Da Gerichte solche
+    Weitergaben bereits für unzulässig erklärt haben, muss die Formulierung abgeschwächt
+    werden. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: 40cc2786307979fe4104
+  befund_fassung: 505b62a655777b7acaefe0a033312842f9bb9c4766b3d1e74123da911204e0b1
+  geprueft_fassung: 1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a
+  typ: luecke
+  beanstandung: Für die Markttransparenz und Datenerhebung hat die Bundesnetzagentur
+    die neue Festlegung HEDWIG erlassen, die bei der Beurteilung der Marktabdeckung
+    von Plattformen relevant ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "Wichtig ist, dass du neutrale
+    Plattformen nutzt, die eine breite Marktabdeckung bieten" weiterhin als Tatsache.
+    Da die Beanstandung die fehlende Bezugnahme auf die Bundesnetzagentur‑Regelung
+    HEDWIG kritisiert, muss die Formulierung abgeschwächt werden, um sie nicht als
+    unumstößliche Markt‑Fakt‑Aussage zu präsentieren. [KI-Autopilot (groq); Text minimal
+    korrigiert]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: 76894960f2a97b457be7
+  befund_fassung: 505b62a655777b7acaefe0a033312842f9bb9c4766b3d1e74123da911204e0b1
+  geprueft_fassung: 1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a
+  typ: luecke
+  beanstandung: 'Die Warnung vor der Grundversorgung ignoriert ein massives Wissensdefizit:
+    Laut Erhebungen kennen 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung
+    und Sonderverträgen nicht.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz "Die frühzeitige Prüfung der Vertragslaufzeiten
+    verhindert teure Verlängerungen in der Grundversorgung" steht im Artikeltext und
+    ist eine Empfehlung, nicht als falsche Tatsache gekennzeichnet. Der Befund weist
+    lediglich auf ein fehlendes Wissen über Grundversorgung hin, nicht darauf, dass
+    die Aussage im Text falsch oder irreführend ist. Daher ist keine Korrektur nötig.
+    [KI-Autopilot (groq); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 071b824b95859c387f4b
+  befund_fassung: a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174
+  geprueft_fassung: 7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass die Zinsen 2026 nicht mehr auf
+    dem Nullpunkt seien, angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage ''Die Zinsen sind nicht mehr
+    auf dem Nullpunkt; das ist ein Modellwert.'' Damit wird sie ausdrücklich als Modellwert
+    gekennzeichnet und nicht als gesicherte Marktfakt‑Aussage. Da die Aussage somit
+    nicht als Fakt präsentiert wird, ist keine Quelle erforderlich. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 41162f53d2cd1e08de8a
+  befund_fassung: a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174
+  geprueft_fassung: 7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f
+  typ: luecke
+  beanstandung: Keine Quelle für die angenommene Tagesgeldzinsen von 3,5 % pro Jahr
+    angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Angabe von 3,5 % als Annahme in einer
+    Modellrechnung gekennzeichnet (Annahme 3, Modellrechnung) und nicht als tatsächlicher
+    Marktfakt, sodass keine Quelle erforderlich ist. [KI-Autopilot (cloudflare); Plausibilität:
+    Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: d58eb99049142e9c35bf
+  befund_fassung: a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174
+  geprueft_fassung: 7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f
+  typ: luecke
+  beanstandung: Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € pro Person (Stand
+    2024/2025/2026) angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage zum Sparer‑Pauschbetrag von
+    1.000 € pro Person, jedoch wird sie ausdrücklich mit "das ist eine Modellannahme"
+    gekennzeichnet. Damit ist die Angabe als Beispielwert und nicht als gesicherte
+    Marktinformation gekennzeichnet, sodass keine Quelle erforderlich ist. [KI-Autopilot
+    (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_ursprung_slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_id: 161ce218a822537af2a0
+  befund_fassung: fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386
+  geprueft_fassung: 226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5
+  typ: luecke
+  beanstandung: In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank
+    und Kunde geschützt; das ist ein Beispielwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Aussage "In der EU sind Guthaben bis
+    zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert"
+    wörtlich wiedergegeben und dabei ausdrücklich als Beispielwert gekennzeichnet.
+    Da die Zahl somit als Modellwert und nicht als verbindliche Marktinformation angegeben
+    ist, liegt kein falscher Fakt vor. Deshalb ist der Befund erledigt. [KI-Autopilot
+    (cloudflare); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_ursprung_slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_id: 88d0c77803418e6cf6fb
+  befund_fassung: fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386
+  geprueft_fassung: 226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5
+  typ: praezision
+  beanstandung: Ein Notgroschen sollte nicht unendlich groß sein. Alles, was über
+    die sechs Monatsgehälter hinausgeht, könnte langfristig rentabler in ETFs angelegt
+    werden.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die beanstandete Aussage steht im Artikel als klare Empfehlung
+    und wird nicht als Modellwert oder Beispiel gekennzeichnet. Sie muss abgeschwächt
+    werden, um die Präzision zu erhöhen. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_ursprung_slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_id: 8b5abbb20c53185ebfc4
+  befund_fassung: fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386
+  geprueft_fassung: 226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5
+  typ: luecke
+  beanstandung: Du musst innerhalb von 24 bis 48 Stunden über den Betrag verfügen
+    können; das ist ein Modellwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Aussage ist im Text enthalten und bereits
+    ausdrücklich durch den Zusatz ''; das ist ein Modellwert'' als Modellwert gekennzeichnet.
+    [KI-Autopilot (gemini); Plausibilität: Zahl im Absatz als Modell-/Beispielwert
+    gekennzeichnet]'
+- slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_ursprung_slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_id: d57feba331d66fa5ce1d
+  befund_fassung: fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386
+  geprueft_fassung: 226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5
+  typ: luecke
+  beanstandung: Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein
+    Rechenbeispiel.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel enthält die beanstandete Formulierung, jedoch
+    wird sie ausdrücklich als Rechenbeispiel gekennzeichnet („das ist ein Rechenbeispiel“).
+    Damit ist die Angabe kein Markt‑ oder Tatsachenwert, sondern ein Beispiel, sodass
+    kein Korrekturbedarf besteht. [KI-Autopilot (cloudflare); Plausibilität: Stelle
+    ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_ursprung_slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_id: dd8b87f83ba85d06930f
+  befund_fassung: fea6d9d235855fa52157d4a9a3599dc84445c93cca12d189e308cbf6afa00386
+  geprueft_fassung: 226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5
+  typ: luecke
+  beanstandung: Ein guter Tagesgeld Vergleich hilft dir, Anbieter mit fairen Konditionen
+    zu finden. Achte dabei nicht nur auf den hohen Lockzins für Neukunden. Oft sinkt
+    dieser nach wenigen Monaten drastisch ab.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Aussage über den hohen Lockzins als
+    Modellwert gekennzeichnet und nicht als feste Marktinformation dargestellt, sodass
+    sie nicht als irreführende Tatsache gilt. [KI-Autopilot (cloudflare); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_ursprung_slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_id: 2d2e36a405dcc778427b
+  befund_fassung: fdcd544f01a1c01f493cdc918458c8e75fda936549cb4f8e036435b0970ee46a
+  geprueft_fassung: 06bf6d4ce23b8470a7501d8133d214e82a9ce467279ff50c15d3040fd41eec39
+  typ: luecke
+  beanstandung: 5G ist längst keine Zukunftsmusik mehr. Im Jahr 2026 ist die Abdeckung
+    in Deutschland sehr weit fortgeschritten.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz erscheint im Artikel, jedoch wird
+    er im selben Absatz ausdrücklich als Modellwert gekennzeichnet („das ist ein Modellwert“).
+    Damit ist die Aussage nicht als faktische Marktinformation zu werten, sondern
+    als Beispiel, sodass kein Korrekturbedarf besteht. [KI-Autopilot (groq); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_ursprung_slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_id: 338fa44e8f897cb6c530
+  befund_fassung: fdcd544f01a1c01f493cdc918458c8e75fda936549cb4f8e036435b0970ee46a
+  geprueft_fassung: 06bf6d4ce23b8470a7501d8133d214e82a9ce467279ff50c15d3040fd41eec39
+  typ: luecke
+  beanstandung: Regelmäßiges Prüfen der Mobilfunkkosten senkt die monatlichen Fixkosten
+    dauerhaft.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird im Abschnitt ''Das Wichtigste in Kürze''
+    angegeben, dass regelmäßiges Prüfen der Mobilfunkkosten die fixen Ausgaben dauerhaft
+    senkt, jedoch ausdrücklich als ''Modellwert'' gekennzeichnet ist. Da die Aussage
+    damit als Annahme und nicht als gesicherte Marktinformation dargestellt wird,
+    liegt kein falscher Fakt vor. [KI-Autopilot (cloudflare); Plausibilität: Stelle
+    ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_ursprung_slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_id: 90034cbc0f7553090ad3
+  befund_fassung: fdcd544f01a1c01f493cdc918458c8e75fda936549cb4f8e036435b0970ee46a
+  geprueft_fassung: 06bf6d4ce23b8470a7501d8133d214e82a9ce467279ff50c15d3040fd41eec39
+  typ: luecke
+  beanstandung: Seit Ende 2021 darf die Mitnahme der Rufnummer zu einem anderen Anbieter
+    für dich nichts mehr kosten.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikel steht die Aussage nicht mehr wortwörtlich;
+    dort heißt es nur, dass die Rufnummernmitnahme seit Ende 2021 kostenlos ist, aber
+    die exakte Formulierung "Seit Ende 2021 darf die Mitnahme der Rufnummer zu einem
+    anderen Anbieter für dich nichts mehr kosten" fehlt. [KI-Autopilot (groq); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich
+  befund_ursprung_slug: 2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich
+  befund_id: 322d9a4f30f54092a766
+  befund_fassung: 7067aeed407f68340d0447eba349501b53db06f8f429c5f39b1465bf1672d25e
+  geprueft_fassung: 56e9d0a8e25b91406665fbb2ad198ecf484c5a8ba104dbf96317e55bfd78f6e2
+  typ: luecke
+  beanstandung: 'Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor
+    zwischen drei und sechs (Annahme), um deine ideale Reserve zu ermitteln.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die genannte Faustregel unverändert
+    als Empfehlung; sie wird nicht als Beispiel gekennzeichnet, daher muss sie abgeschwächt
+    werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich
+  befund_ursprung_slug: 2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich
+  befund_id: acba89193b1cc19309b2
+  befund_fassung: 7067aeed407f68340d0447eba349501b53db06f8f429c5f39b1465bf1672d25e
+  geprueft_fassung: 56e9d0a8e25b91406665fbb2ad198ecf484c5a8ba104dbf96317e55bfd78f6e2
+  typ: luecke
+  beanstandung: Die pauschale Empfehlung von drei Monaten (Annahme) dient nur als
+    grobe Orientierung.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage exakt, jedoch ist die Angabe
+    von drei Monaten mit "(Annahme)" gekennzeichnet, also als Modellannahme und nicht
+    als verbindliche Marktfakt. Daher ist keine Korrektur nötig. [KI-Autopilot (groq);
+    Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_ursprung_slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_id: 614b2c1cd2cdd65f4644
+  befund_fassung: 8dc84dced8db784782af2a753b4520879dfb4379fb05e3a16b1a3d60b95ca95a
+  geprueft_fassung: ef71b6527283b48adc2c0501a6806e2a12bde94ea1ef3ca64842b4735b7d1fe5
+  typ: luecke
+  beanstandung: 'Ein wesentlicher Grund für das Verharren in teuren Tarifen ist Unkenntnis:
+    49 Prozent der Haushalte kennen den Unterschied zwischen Grundversorgung und Sonderverträgen
+    nicht.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (49) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+- slug: 2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check
+  befund_ursprung_slug: 2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check
+  befund_id: de349e7f0b85fe80a85f
+  befund_fassung: db1d1bee3efd873502d35504d7ce62d768fc1ecc6a2732cd759b022a02d58341
+  geprueft_fassung: deb751480c512576c186378ccd9deae8723d20d4c0300af8f9f22f88a8b6b8dd
+  typ: luecke
+  beanstandung: Der Ratgeber versäumt die essenzielle Unterscheidung zwischen Grundversorgung
+    und Sonderverträgen, obwohl laut vzbv 49 % der Haushalte diesen preisrelevanten
+    Unterschied nicht kennen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-16'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (49) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'

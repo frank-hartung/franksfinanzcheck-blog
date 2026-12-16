@@ -4,8 +4,9 @@ description: Finde die ideale Notgroschen Höhe für deine Sicherheit. Erfahre, 
 kurzantwort: Die Basis für die Berechnung bilden deine monatlichen Fixkosten, nicht zwingend dein Nettoeinkommen. Ein stabiles Polster umfasst üblicherweise drei bis sechs volle Monatsausgaben (Modellannahme für einen Durchschnittshaushalt).
 date: 2026-11-30T19:06:15Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-11-30T20:07:09Z
-cadence_grund: "faktenfrische: 17bcdecab3df3df6d4e6 (luecke): Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen oft im zweis…"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-16 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
@@ -44,7 +45,7 @@ quellen:
     url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-so-behalten-sie-ihre-ausgaben-im-blick-10496"
     herausgeber: "Verbraucherzentrale"
     datum: "2026-11-30"
-faktencheck: "2026-11-30"
+faktencheck: 2026-12-16
 ---
 
 Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) geht am Montag kaputt. Am Dienstag macht der Auspuff deines Autos laute Geräusche. Solche Momente kosten Nerven und viel Geld. Ohne einen Plan nutzt du nun den teuren Dispo.

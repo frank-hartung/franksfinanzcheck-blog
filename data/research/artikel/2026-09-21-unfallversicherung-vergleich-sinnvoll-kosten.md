@@ -1,11 +1,11 @@
 # Faktenfrische: Unfallversicherung Vergleich 2026: Sinnvoll? Kosten
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:32 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 00:46 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Unfallversicherung, Unfallversicherung Vergleich, Unfallversicherung sinnvoll, Unfallversicherung Kosten, Gliedertaxe, Progression Unfallversicherung, Invaliditätsleistung, Kinder Unfallversicherung, Versicherung, Beitrag, Police, Schaden
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -28,9 +28,10 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b)
+Status: geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Keine Quelle für die empfohlene Grundsumme von 100.000 € für Kinder.
+- **luecke** – Keine Quelle für die Kosten‑Nutzen‑Behauptung, dass 100 € im Jahr eine sechsstellige Summe sichern.
 
 ## Offene GEO-Punkte
 
