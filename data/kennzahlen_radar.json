@@ -1,8 +1,444 @@
 {
-  "generated": "2026-12-08",
-  "count": 3,
+  "generated": "2026-12-16",
+  "count": 4,
   "kopplungs_warnungen": [],
   "queue": [
+    {
+      "id": "bnetza-energie-marktdaten",
+      "name": "Bundesnetzagentur: Markt- und Preisdaten Strom/Gas",
+      "einheit": "Marktdaten",
+      "ist_wert": null,
+      "stand": "2026-10-13",
+      "rhythmus_tage": 60,
+      "alter_tage": 64,
+      "ymyl": true,
+      "quelle": "Bundesnetzagentur – Elektrizität und Gas",
+      "quelle_url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "signale": [
+        {
+          "datei": "data/research/artikel/2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich.md",
+          "datum": "2026-12-14",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check.md",
+          "datum": "2026-12-14",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen.md",
+          "datum": "2026-12-11",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten.md",
+          "datum": "2026-12-10",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken.md",
+          "datum": "2026-12-10",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar.md",
+          "datum": "2026-12-10",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken.md",
+          "datum": "2026-12-10",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern.md",
+          "datum": "2026-12-09",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-07-stromtarif-fuer-waermepumpe-so-sparst-du-beim-heizen.md",
+          "datum": "2026-12-08",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-14-heizperiode-vorbereiten-im-spaetsommer.md",
+          "datum": "2026-12-07",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten.md",
+          "datum": "2026-12-07",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-22-strompreis-2026-herbst-check-fuer-deine-stromkosten.md",
+          "datum": "2026-12-07",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats.md",
+          "datum": "2026-12-07",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn.md",
+          "datum": "2026-12-06",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/strom-sparen.md",
+          "datum": "2026-12-06",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig.md",
+          "datum": "2026-12-04",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt.md",
+          "datum": "2026-12-04",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig.md",
+          "datum": "2026-12-03",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-13-heizoel-preise-2026-so-findest-du-den-optimalen-kaufzeitpu.md",
+          "datum": "2026-12-03",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas.md",
+          "datum": "2026-12-02",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026.md",
+          "datum": "2026-12-02",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden.md",
+          "datum": "2026-12-02",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen.md",
+          "datum": "2026-12-02",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort.md",
+          "datum": "2026-12-02",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer.md",
+          "datum": "2026-12-02",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor.md",
+          "datum": "2026-12-02",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro.md",
+          "datum": "2026-12-02",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt.md",
+          "datum": "2026-12-02",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl.md",
+          "datum": "2026-11-30",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-12-stromfresser-im-haushalt-entlarven.md",
+          "datum": "2026-11-29",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-26-gastarife-vergleichen-vor-dem-herbst.md",
+          "datum": "2026-11-29",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen.md",
+          "datum": "2026-11-29",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-25-balkonkraftwerk-der-einfache-einstieg-in-die-solarenergie.md",
+          "datum": "2026-11-25",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden.md",
+          "datum": "2026-11-24",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet.md",
+          "datum": "2026-11-23",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert.md",
+          "datum": "2026-11-23",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-23-photovoltaik-lohnt-sich-eine-solaranlage-2026.md",
+          "datum": "2026-11-23",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt.md",
+          "datum": "2026-11-21",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte.md",
+          "datum": "2026-11-21",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026.md",
+          "datum": "2026-11-21",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel.md",
+          "datum": "2026-11-20",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke.md",
+          "datum": "2026-11-20",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause.md",
+          "datum": "2026-11-20",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-08-26-handytarif-vergleichen-2026-guenstige-tarife.md",
+          "datum": "2026-11-20",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-08-10-dsl-wechselbonus-sichern.md",
+          "datum": "2026-11-19",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-18-strom-sparen-im-haushalt-20-tipps-fuer-die-naechste-rechnung.md",
+          "datum": "2026-11-19",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck.md",
+          "datum": "2026-11-18",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick.md",
+          "datum": "2026-11-17",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken.md",
+          "datum": "2026-11-16",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks.md",
+          "datum": "2026-11-16",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-16-e-auto-laden-so-senkst-du-deine-stromkosten.md",
+          "datum": "2026-11-16",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet.md",
+          "datum": "2026-11-15",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt.md",
+          "datum": "2026-11-13",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser.md",
+          "datum": "2026-11-10",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert.md",
+          "datum": "2026-11-10",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-09-strompreis-2026-herbst-check-fuer-deine-stromkosten.md",
+          "datum": "2026-11-09",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden.md",
+          "datum": "2026-11-07",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang.md",
+          "datum": "2026-11-05",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-01-heizoel-preise-2026-so-findest-du-den-optimalen-kaufzeitpu.md",
+          "datum": "2026-11-03",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        }
+      ],
+      "artikel": [
+        {
+          "slug": "pillar/strom-sparen",
+          "titel": "Strom & Gas sparen: Ratgeber für niedrige Energiekosten",
+          "lastmod": "2026-11-04"
+        }
+      ],
+      "prioritaet": "P1",
+      "status": "AKTION (fällig + neues Brief-Signal)"
+    },
     {
       "id": "ezb-einlagenzins",
       "name": "EZB-Einlagenzins (Maßstab für Tagesgeld-Bestzinsen)",
@@ -10,11 +446,18 @@
       "ist_wert": null,
       "stand": "2026-10-13",
       "rhythmus_tage": 42,
-      "alter_tage": 56,
+      "alter_tage": 64,
       "ymyl": true,
       "quelle": "Deutsche Bundesbank – Aktuelle Zinssätze",
       "quelle_url": "https://www.bundesbank.de/de/statistiken/geld-und-kapitalmaerkte/aktuelle-zinssaetze",
       "signale": [
+        {
+          "datei": "data/research/2026-12-15-internet-recherche.md",
+          "datum": "2026-12-15",
+          "begriffe": [
+            "EZB"
+          ]
+        },
         {
           "datei": "data/research/2026-12-07-internet-recherche.md",
           "datum": "2026-12-07",
@@ -57,7 +500,7 @@
       "ist_wert": "37,3",
       "stand": "2026-11-04",
       "rhythmus_tage": 30,
-      "alter_tage": 34,
+      "alter_tage": 42,
       "ymyl": true,
       "quelle": "BDEW-Strompreisanalyse (Herbst 2026)",
       "quelle_url": "https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/",
@@ -94,7 +537,7 @@
       "ist_wert": "12,23",
       "stand": "2026-11-04",
       "rhythmus_tage": 30,
-      "alter_tage": 34,
+      "alter_tage": 42,
       "ymyl": true,
       "quelle": "BDEW-Gaspreisanalyse (Herbst 2026)",
       "quelle_url": "https://www.bdew.de/service/daten-und-grafiken/bdew-gaspreisanalyse/",
