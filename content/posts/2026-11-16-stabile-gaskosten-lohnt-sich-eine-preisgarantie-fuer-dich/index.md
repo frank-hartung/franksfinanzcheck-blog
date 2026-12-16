@@ -2,11 +2,8 @@
 title: "Stabile Gaskosten: Lohnt sich eine Preisgarantie für dich?"
 description: "Wie viel Planungssicherheit bietet die Gaspreisgarantie? Lies nach, welche Bestandteile festgeschrieben sind und wie lange du dafür gebunden bist."
 kurzantwort: Eine Preisgarantie schützt dich vor steigenden Beschaffungskosten und Netzentgelten, schließt aber Steuern oft aus. Wer frühzeitig handelt, kann sich aktuelle Konditionen für die kommenden Jahre sichern und Planungssicherheit gewinnen.
-date: 2026-11-16T15:19:31Z
-draft: true
-cadence_wait: true
-cadence_demoted: 2026-11-16T15:55:44Z
-cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-14 – Re-Queue für vollständigen Publish-Gate-Lauf"
+date: 2026-12-16T01:34:28Z
+draft: false
 tags: ["Heizkosten senken", "Gastarif wechseln", "Gasrechnung prüfen", "Stromkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
