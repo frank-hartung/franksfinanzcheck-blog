@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 14.12.2026 23:55 (Europe/Berlin)  
+> Automatisch aktualisiert: 16.12.2026 02:21 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -34,16 +34,22 @@
 ### Fr, 25. Dezember 2026
 - **07:30** ⏳ Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro/
-- **11:30** ⏳ WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich? — _zahl_ · Evergreen  
+- **07:30** ⏳ WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich? — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich/
 ### Mo, 28. Dezember 2026
 - **07:30** ⏳ Last Minute Urlaub: So findest du echte Reiseschnäppchen — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp/
 - **11:30** ⏳ Gasabschlag berechnen: So prüfst du den monatlichen Betrag — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/
+### Mi, 30. Dezember 2026
+- **07:30** ⏳ Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss/
+- **11:30** ⏳ Weihnachten Budget planen: Geschenke und Feiertage — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/
 
 ## Zuletzt veröffentlicht
 
+- ✅ 16.12.2026 02:21 · Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen → https://mastodon.social/@FranksFinanzcheck/117793364133116494
 - ✅ 14.12.2026 23:55 · Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen → https://mastodon.social/@FranksFinanzcheck/117787127193824299
 - ✅ 11.12.2026 23:06 · Grundlast messen: Wie viel Strom verbraucht dein Haushalt → https://mastodon.social/@FranksFinanzcheck/117769947616009226
 - ✅ 10.12.2026 09:21 · Standby-Kosten: Was ein Stromfresser wirklich kostet → https://mastodon.social/@FranksFinanzcheck/117761040613006525
@@ -53,7 +59,6 @@
 - ✅ 04.12.2026 17:04 · Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick → https://mastodon.social/@FranksFinanzcheck/117728886999660565
 - ✅ 04.12.2026 07:58 · Tagesgeld vergleichen: Was bleibt nach dem Aktionszins? → https://mastodon.social/@FranksFinanzcheck/117726742125436525
 - ✅ 03.12.2026 10:10 · Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten → https://mastodon.social/@FranksFinanzcheck/117721597964384260
-- ✅ 02.12.2026 08:02 · Frugalismus für Einsteiger: Mit kleinen Schritten sparen → https://mastodon.social/@FranksFinanzcheck/117715433956474853
 
 ## Zurückgestellt (Autopilot hat blockiert)
 

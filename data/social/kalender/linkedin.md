@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – LinkedIn
 
-> Automatisch aktualisiert: 14.12.2026 23:55 (Europe/Berlin)  
+> Automatisch aktualisiert: 16.12.2026 02:21 (Europe/Berlin)  
 > Profil: https://www.linkedin.com/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `linkedin.ics`
 
@@ -12,9 +12,6 @@
 
 ## Kommende Beiträge
 
-### Di, 15. Dezember 2026
-- **07:45** ⏳ Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/
 ### Mi, 16. Dezember 2026
 - **07:45** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
@@ -42,6 +39,12 @@
 ### Mo, 28. Dezember 2026
 - **07:45** ⏳ DSL-Vergleich: So findest du den günstigsten Internettarif — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet/
+### Di, 29. Dezember 2026
+- **07:45** ⏳ Energiediebe stoppen: So kannst du Stromfresser finden — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden/
+### Mi, 30. Dezember 2026
+- **07:45** ⏳ Haushaltsbuch führen: App, Excel oder Stift im Vergleich — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/
 
 ## Zuletzt veröffentlicht
 

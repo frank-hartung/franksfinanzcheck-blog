@@ -1917,6 +1917,20 @@ history:
     Mitte 2026), Top-Angebote starten bei guter Bonität bei rund 4 Prozent.'
   ref: '117787127193824299'
   ai: false
+- posted_at: '2026-12-16T02:21:25.422474+01:00'
+  channel: mastodon
+  slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  title: 'Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen'
+  angle: thread
+  url: https://mastodon.social/@FranksFinanzcheck/117793364133116494
+  ok: true
+  text: 'Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen
+
+
+    Prüfe vor der Heizperiode fünf Punkte: Abrechnungszeitraum, Anfangs- und Endzählerstand,
+    Verbrauch in kWh, Arbeits- und Grundpreis sowie verbuchte Abschläge.'
+  ref: '117793364133116494'
+  ai: false
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -1942,4 +1956,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-14T23:55:29.598563+01:00'
+updated_at: '2026-12-16T02:21:36.481350+01:00'
