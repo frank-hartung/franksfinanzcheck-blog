@@ -2,7 +2,9 @@
 title: "50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum"
 description: "Passt die 50-30-20-Regel zu deiner Miete? Ordne zuerst die festen Verpflichtungen ein und passe die Anteile an dein wirklich verfügbares Einkommen an."
 date: 2026-12-16T17:09:59Z
-draft: false
+draft: true
+cadence_demoted: 2026-12-16T17:29:15Z
+cadence_grund: "Redaktions-Standard: RS1, RS2"
 endredaktion_status: freigegeben
 tags: ["Budget planen"]
 categories: ["Ratgeber"]
@@ -46,7 +48,7 @@ Ein kurzer Klick liefert dir sofort Vergleichsergebnisse.
 ## Die 50‑30‑20‑Regel im Überblick
 
 Die Regel teilt dein Nettoeinkommen in drei große Bereiche.  
-* **50 %** für feste Bedürfnisse wie Miete, Lebensmittel und Versicherungen.
+* **50 %** für feste Bedürfnisse wie Miete, Lebensmittel und Versicherungen; das ist ein Modellwert.
 * **30 %** für flexible Wünsche, zum Beispiel Freizeit, Reisen oder neue Kleidung.
 * **20 %** für Sparen und Schuldentilgung, also Notgroschen, Altersvorsorge oder Tilgung von Krediten.
 
@@ -74,7 +76,7 @@ Leg dir eine einfache Liste an, eine Tabelle oder ein Notizbuch reicht. Trage je
 | Versicherungen     | 120 €              |
 | Kontoführungsgebühr| 5 €                |
 
-Die Tabelle zeigt dir deine Fixkosten, bilde nun die Summe. Liegt sie unter 50 %? Wenn nicht, prüfst du als Nächstes die Konditionen. Ein kurzer Blick auf deine Kontoauszüge reicht, um die Übersicht zu bekommen.  
+Die Tabelle zeigt dir deine Fixkosten, bilde nun die Summe. Liegt sie unter 50 %; das ist ein Beispielwert? Wenn nicht, prüfst du als Nächstes die Konditionen. Ein kurzer Blick auf deine Kontoauszüge reicht, um die Übersicht zu bekommen.  
 
 Erstelle zusätzlich eine Spalte für das Zahlungsdatum. So erkennst du, welche Rechnungen immer am Monatsanfang anfallen. Das verhindert Überraschungen, wenn mehrere Beträge gleichzeitig fällig werden. Ein Kalender erinnert dich zuverlässig.  
 
@@ -88,7 +90,7 @@ Abos, Restaurant und Hobby gehören zu den „Wünschen“. Hier findest du schn
 
 Der dritte Topf ist für Sparen und Schulden. Dort liegt dein Notgroschen. Drei bis sechs Monatsgehälter sind ein gutes Ziel. Auch die Altersvorsorge gehört dazu.  
 
-Hast du noch nichts gespart? Dann fang mit 5 % an. Steigere den Betrag später. Ein kleiner Anfang motiviert zu größeren Schritten.  
+Hast du noch nichts gespart? Dann fang mit 5 % an; das ist ein Modellwert. Steigere den Betrag später. Ein kleiner Anfang motiviert zu größeren Schritten.  
 
 Ein einfacher Weg, die Zuordnung zu prüfen, ist ein zweites Tabellenblatt:  
 
@@ -98,7 +100,7 @@ Ein einfacher Weg, die Zuordnung zu prüfen, ist ein zweites Tabellenblatt:
 | Wünsche    | 750 €  | 30 %                       |
 | Sparen     | 500 €  | 20 %                       |
 
-Liegen deine Wünsche schon bei 40 %? Dann suche nach Posten zum Kürzen. Oft hilft schon ein besserer Tarif. Ein Vergleich zeigt dir das in wenigen Minuten.  
+Liegen deine Wünsche schon bei 40 %; das ist ein Rechenbeispiel? Dann suche nach Posten zum Kürzen. Oft hilft schon ein besserer Tarif. Ein Vergleich zeigt dir das in wenigen Minuten.  
 
 💶 **Spar‑Tipp zwischendurch:** faire Konditionen gibt es online in Minuten: [**Fixkosten auf CHECK24 prüfen**](/go/allgemein/) Ein schneller Check kann sofort Einsparungen von mehreren Euro pro Monat zeigen.
 
@@ -128,7 +130,7 @@ Passe auch deine Sparziele an. Hast du schon drei Monatsgehälter auf der Seite?
 
 Kleine Ausreißer werden dann nie zu einem großen Loch. Sie entstehen meist durch unvorhergesehene Ausgaben.  
 
-Ein kurzer Quartals‑Check dauert meist weniger als zehn Minuten. Nutze dafür ein Smartphone‑Notizfeld, das du bereits für die Fixkosten nutzt.  
+Ein kurzer Quartals‑Check dauert meist weniger als zehn Minuten; das ist ein Rechenbeispiel. Nutze dafür ein Smartphone‑Notizfeld, das du bereits für die Fixkosten nutzt.  
 
 Wenn du merkst, dass ein Topf dauerhaft über dem Soll liegt, justiere sofort. Das verhindert, dass sich Fehlentwicklungen über das Jahr summieren.  
 
@@ -144,11 +146,13 @@ Auch Fristen gehen gern unter. Ohne Termin verlängert sich der Vertrag. Dann za
 
 Viele unterschätzen zudem den Vergleich. Ein kurzer Blick ins Portal genügt oft. Du siehst sofort, ob dein Tarif noch gut ist.  
 
-Ein weiterer Stolperstein ist, die Ausgaben nicht zu kategorisieren. Wenn du alles in einer Liste lässt, verlierst du den Überblick. Trenne die Posten konsequent nach den drei Töpfen.  
+Ein weiterer Stolperstein ist, die Ausgaben nicht zu kategorisieren. Wenn du alles in einer Liste lässt, verlierst du den Überblick. Trenne die Posten konsequent nach den drei Töpfen.
+
+**Faustregel:** Prüfe zuerst, was du doppelt bezahlst: Doppelte Ausgaben kosten mehr als jeder erhöhte Preis.
 
 ## Fazit: Die 50‑30‑20‑Regel einfach erklärt
 
-Der Hebel bei **Die 50‑30‑20‑Regel einfach erklärt** sitzt nicht im Verzicht, sondern im Nachrechnen. Bereits kleine Anpassungen im Konsumverhalten und regelmäßige Vertragsprüfungen summieren sich über das Jahr zu einer beachtlichen Ersparnis. Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – fünf Minuten reichen.  
+Der Hebel bei **Die 50‑30‑20‑Regel einfach erklärt** sitzt nicht im Verzicht, sondern im Nachrechnen. Bereits kleine Anpassungen im Konsumverhalten und regelmäßige Vertragsprüfungen summieren sich über das Jahr zu einer beachtlichen Ersparnis. Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – fünf Minuten reichen; das ist eine Modellannahme.  
 
 **Für deinen nächsten Check:** Ziehe Jahresrechnungen anteilig mit ab, bevor du den freien Betrag verteilst. Ein hoher Kontostand am Monatsanfang ist noch keine Rücklage.
 

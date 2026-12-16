@@ -412,3 +412,7 @@
 {"zeit": "2026-12-11T23:26:14.753850+00:00", "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich", "regel": "YMYL", "aktion": "ki-heilung-ymyl-skip", "grund": "Hochrisiko-Artikel mit gültigem Siegel – keine KI-Umschreibung"}
 {"zeit": "2026-12-11T23:26:15.040174+00:00", "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten", "regel": "GATE", "aktion": "draft (hold)"}
 {"zeit": "2026-12-11T23:26:15.040174+00:00", "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich", "regel": "GATE", "aktion": "draft (hold)"}
+{"zeit": "2026-12-16T17:30:15.289481+00:00", "slug": "2026-10-05-die-50-30-20-regel-einfach-erklaert", "regel": "RS3", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-16T17:30:15.289481+00:00", "slug": "2026-10-05-die-50-30-20-regel-einfach-erklaert", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-16T17:30:15.289481+00:00", "slug": "2026-10-05-die-50-30-20-regel-einfach-erklaert", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
+{"zeit": "2026-12-16T17:30:15.460888+00:00", "slug": "2026-10-05-die-50-30-20-regel-einfach-erklaert", "regel": "GATE", "aktion": "draft (hold)"}
