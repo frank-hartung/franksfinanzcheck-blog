@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T20:29:20Z",
+  "generated_at": "2026-12-16T21:58:40Z",
   "modus": "kandidaten",
-  "commit": "a79bea244175147c7b58760c94d59b96e65cfafe",
+  "commit": "95c44b6919f827a95cc40760bf1a3279835344fd",
   "kapazitaet": {
     "stichtag": "2026-12-16",
     "basis": "2026-12-16",
@@ -416,7 +416,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -698,7 +698,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": {
@@ -2219,7 +2219,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-07",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein": {
@@ -2377,7 +2377,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     }
   }
