@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 16.12.2026 02:23 (Europe/Berlin)  
+> Automatisch aktualisiert: 16.12.2026 17:05 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -12,11 +12,6 @@
 
 ## Kommende Beiträge
 
-### Mi, 16. Dezember 2026
-- **07:30** ⏳ DNS-Hack testen: Antwortzeit statt gefühltem Tempo — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt/
-- **07:30** ⏳ Sparen im Herbst: Spartipps für die goldene Jahreszeit — _takeaway_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/
 ### Fr, 18. Dezember 2026
 - **07:30** ⏳ Finanzielle Freiheit: Wie du eine Sparroutine aufbaust — _vergleich_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/
@@ -49,6 +44,7 @@
 
 ## Zuletzt veröffentlicht
 
+- ✅ 16.12.2026 17:05 · DNS-Hack testen: Antwortzeit statt gefühltem Tempo → https://mastodon.social/@FranksFinanzcheck/117796840912218405
 - ✅ 16.12.2026 02:21 · Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen → https://mastodon.social/@FranksFinanzcheck/117793364133116494
 - ✅ 14.12.2026 23:55 · Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen → https://mastodon.social/@FranksFinanzcheck/117787127193824299
 - ✅ 11.12.2026 23:06 · Grundlast messen: Wie viel Strom verbraucht dein Haushalt → https://mastodon.social/@FranksFinanzcheck/117769947616009226
@@ -58,7 +54,6 @@
 - ✅ 06.12.2026 21:22 · Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand? → https://mastodon.social/@FranksFinanzcheck/117741226897418404
 - ✅ 04.12.2026 17:04 · Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick → https://mastodon.social/@FranksFinanzcheck/117728886999660565
 - ✅ 04.12.2026 07:58 · Tagesgeld vergleichen: Was bleibt nach dem Aktionszins? → https://mastodon.social/@FranksFinanzcheck/117726742125436525
-- ✅ 03.12.2026 10:10 · Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten → https://mastodon.social/@FranksFinanzcheck/117721597964384260
 
 ## Zurückgestellt (Autopilot hat blockiert)
 

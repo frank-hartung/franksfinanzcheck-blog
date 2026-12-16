@@ -1931,6 +1931,23 @@ history:
     Verbrauch in kWh, Arbeits- und Grundpreis sowie verbuchte Abschläge.'
   ref: '117793364133116494'
   ai: false
+- posted_at: '2026-12-16T17:05:43.652926+01:00'
+  channel: mastodon
+  slug: 2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt
+  title: 'DNS-Hack testen: Antwortzeit statt gefühltem Tempo'
+  angle: zahl
+  url: https://mastodon.social/@FranksFinanzcheck/117796840912218405
+  ok: true
+  text: '📡 Erfahre, ob dein DNS dein Surftempo wirklich beeinflusst
+
+    Ein anderer DNS-Server kann die Dauer einzelner Namensauflösungen verändern, aber
+    weder die Bandbreite erhöhen noch eine schnellere Website garantieren.
+
+    https://franksfinanzcheck.de/posts/2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+    #WLAN #Internet #DNSUndNetzsicherheit #DNSServerTesten'
+  ref: '117796840912218405'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -1956,4 +1973,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-16T02:21:36.481350+01:00'
+updated_at: '2026-12-16T17:05:47.844272+01:00'
