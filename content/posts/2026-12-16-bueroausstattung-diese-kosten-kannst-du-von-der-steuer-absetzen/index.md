@@ -31,6 +31,8 @@ cover:
 
 Du hast dir ein Home-Office eingerichtet. Ein neuer Tisch steht im Raum. Du sitzt auf einem guten Stuhl. Dein Laptop arbeitet schnell. Doch welche Kosten mindern deine Steuer? Wo lauern teure Fallen beim Amt? Dieser Ratgeber führt dich sicher durch das Thema. Du erfährst, welche Käufe du absetzen kannst. Wir zeigen dir, wie du Fehler vermeidest. Am Ende hast du einen klaren Plan. Du kennst deine nächsten Schritte für die Steuer.
 
+**Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+
 ## Grundprinzipien: Werbungskosten und Betriebsausgaben
 
 Angestellte nutzen für ihre Ausgaben die Werbungskosten. Selbstständige setzen die Kosten als Ausgaben für den Betrieb ab. Beide Gruppen können Möbel für das Büro voll ansetzen. Das gilt, wenn du den Raum fast nur für den Job nutzt. Du musst alle Käufe gut belegen können. Eine Rechnung vom Händler ist dafür Pflicht. Auch ein Beleg über die Zahlung hilft dir sehr. Manchmal möchte das Amt wissen, wie oft du die Dinge nutzt.
