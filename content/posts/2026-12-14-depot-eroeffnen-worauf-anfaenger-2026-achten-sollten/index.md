@@ -6,7 +6,7 @@ draft: true
 tags: ["Girokonto", "Kreditkarte und Kredit", "Tagesgeld und Zinsen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
-keywords: ["Depot eröffnen: Worauf Anfänger 2026 achten sollten"]
+keywords: ["Depot eröffnen: Worauf Anfänger 2026 achten sollten", "Depot eröffnen", "Geld sparen"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"
@@ -15,6 +15,19 @@ redaktionelle_pruefung:
   risikoklasse: "erhoeht"
   status: "ausstehend"
   aenderungsgrund: "Erstentwurf – Risikoklasse bei der Redaktion vorgemerkt"
+pin_title: "Depot eröffnen: Worauf Anfänger 2026 achten sollten"
+pin_description: "*Werbung | Depot eröffnen: Worauf Anfänger 2026 achten sollten – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen… Mehr Spartipps auf FranksFinanzcheck! #depot #eroeffnen #worauf"
+cover:
+  image: "images/covers/2026-12-14-depot-eroeffnen-worauf-anfaenger-2026-achten-sollten.jpg"
+  alt: "Depot eröffnen: Worauf Anfänger 2026 achten sollten"
+  caption: "Tipp von FranksFinanzcheck"
+  ki_pruefung:
+    digital_source_type: algorithmicMedia
+    variante: renderer-v3
+    verfahren: "generate_covers.py (Pillow, deterministisch)"
+    sha256: 4ce79d3d97573c993f1906aa0a2f813fc47944a9d9b8e1fed6dc412da17c53e7
+    geprueft_am: 2026-12-16
+
 ---
 
 Ein neues Depot klingt verlockend, doch der Einstieg ist leicht zu verkomplizieren. Du willst dein Geld anlegen, ohne versteckte Kosten zu übersehen, und suchst nach einem klaren Fahrplan für 2026. Dieser Ratgeber führt dich Schritt für Schritt durch die wichtigsten Entscheidungen und zeigt, wo du sparen kannst.
