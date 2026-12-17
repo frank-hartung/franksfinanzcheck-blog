@@ -1,118 +1,3 @@
-{"ts": "2026-11-15T09:32:43Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-15T09:32:43Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-15T10:12:59Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-15T10:12:59Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-15T11:07:17Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-15T11:07:17Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-15T11:44:52Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-15T11:44:52Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-15T12:05:40Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-15T12:05:40Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-16T12:59:16Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-16T12:59:17Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-17T13:41:10Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken", "rules": ["B3", "B5"]}
-{"ts": "2026-11-17T13:41:10Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst", "rules": ["B3", "B5"]}
-{"ts": "2026-11-17T13:41:10Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-17T13:41:10Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-17T17:59:29Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-17T17:59:29Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-17T18:34:16Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-17T18:34:16Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-17T19:07:28Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-17T19:07:28Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-17T20:22:10Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-17T20:22:10Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-17T22:29:32Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-17T22:29:32Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-18T04:29:15Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-18T04:29:15Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-18T12:38:40Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-18T12:38:40Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-18T13:15:18Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-18T13:15:18Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-18T13:19:50Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-18T13:19:50Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-18T14:07:31Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-11-18-strom-sparen-im-haushalt-20-tipps-fuer-die-naechste-rechnung", "rules": ["B2", "B3", "B8"]}
-{"ts": "2026-11-18T14:07:31Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-18T14:07:31Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 11}
-{"ts": "2026-11-18T15:43:33Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-18T15:43:33Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-18T16:46:09Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-18T16:46:09Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
-{"ts": "2026-11-19T13:38:31Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife", "rules": ["B2", "B3"]}
-{"ts": "2026-11-19T13:38:31Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich", "rules": ["B3", "B5"]}
-{"ts": "2026-11-19T13:38:32Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F2"]}
-{"ts": "2026-11-19T13:38:32Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-19T13:38:32Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 13}
-{"ts": "2026-11-21T12:51:38Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen", "rules": ["B3"]}
-{"ts": "2026-11-21T12:51:38Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-10-16-dns-server-aendern-fuer-schnelleres-internet", "rules": ["B3", "B5", "B8"]}
-{"ts": "2026-11-21T12:51:38Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten", "rules": ["B2", "B3", "B5"]}
-{"ts": "2026-11-21T12:51:38Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026", "rules": ["B3"]}
-{"ts": "2026-11-21T12:51:38Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-21T12:51:39Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 16}
-{"ts": "2026-11-21T19:33:19Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-10-16-dns-server-aendern-fuer-schnelleres-internet", "rules": ["B3", "B5"]}
-{"ts": "2026-11-21T19:33:20Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-21T19:33:20Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 13}
-{"ts": "2026-11-21T23:24:36Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-21T23:24:36Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T06:58:01Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T06:58:01Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T10:30:57Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T10:30:57Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T11:04:50Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T11:04:50Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T11:44:21Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T11:44:21Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T12:15:28Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T12:15:28Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T12:44:09Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T12:44:09Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T12:48:11Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T12:48:11Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T13:42:31Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T13:42:31Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T14:29:34Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T14:29:34Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T15:25:24Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T15:25:24Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T16:28:04Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T16:28:04Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T17:21:20Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T17:21:20Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T17:58:58Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-11-22-wlan-verbessern-lohnt-sich-mesh-oder-reicht-ein-repeater", "rules": ["B2", "B3", "B5"]}
-{"ts": "2026-11-22T17:58:59Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T17:58:59Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 13}
-{"ts": "2026-11-22T18:47:51Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T18:47:51Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T19:45:12Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T19:45:12Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T20:58:08Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T20:58:08Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-22T21:52:32Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-22T21:52:32Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-23T02:52:59Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-23T02:52:59Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-23T10:10:59Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom", "rules": ["B2", "B3", "B5"]}
-{"ts": "2026-11-23T10:10:59Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-23T10:10:59Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-23T10:46:58Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-23T10:46:58Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 11}
-{"ts": "2026-11-23T12:05:28Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-23T12:05:28Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 11}
-{"ts": "2026-11-23T12:58:27Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-23T12:58:27Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 11}
-{"ts": "2026-11-23T14:37:18Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-23T14:37:18Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 11}
-{"ts": "2026-11-23T15:04:18Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-23T15:04:18Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 11}
-{"ts": "2026-11-23T16:55:20Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-11-23-photovoltaik-lohnt-sich-eine-solaranlage-2026", "rules": ["B3", "B8"]}
-{"ts": "2026-11-23T16:55:21Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-23T16:55:21Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 12}
-{"ts": "2026-11-23T17:30:54Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-11-23T17:30:54Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 11}
-{"ts": "2026-11-23T19:10:28Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet", "rules": ["B2", "B3", "B5"]}
-{"ts": "2026-11-23T19:10:28Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich", "rules": ["B3"]}
-{"ts": "2026-11-23T19:10:29Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
 {"ts": "2026-11-23T19:10:29Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 13}
 {"ts": "2026-11-23T20:01:55Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
 {"ts": "2026-11-23T20:01:55Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 11}
@@ -493,3 +378,35 @@
 {"ts": "2026-12-15T16:06:12Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
 {"ts": "2026-12-15T16:06:12Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
 {"ts": "2026-12-15T16:06:12Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
+{"ts": "2026-12-15T21:24:05Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
+{"ts": "2026-12-15T21:24:05Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-15T21:24:05Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
+{"ts": "2026-12-16T00:36:31Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
+{"ts": "2026-12-16T00:36:31Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-16T00:36:32Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
+{"ts": "2026-12-16T15:31:43Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich", "rules": ["B2", "B3"]}
+{"ts": "2026-12-16T15:31:43Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
+{"ts": "2026-12-16T15:31:43Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-16T15:31:44Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 9}
+{"ts": "2026-12-16T20:21:01Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-12-16-bueroausstattung-diese-kosten-kannst-du-von-der-steuer-absetzen", "rules": ["B2", "B3", "B5"]}
+{"ts": "2026-12-16T20:21:01Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
+{"ts": "2026-12-16T20:21:01Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-16T20:21:01Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 9}
+{"ts": "2026-12-16T21:50:29Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
+{"ts": "2026-12-16T21:50:29Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-16T21:50:29Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
+{"ts": "2026-12-16T23:06:07Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
+{"ts": "2026-12-16T23:06:07Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-16T23:06:07Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
+{"ts": "2026-12-17T00:53:57Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-17T00:53:57Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
+{"ts": "2026-12-17T01:34:29Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-17T01:34:29Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
+{"ts": "2026-12-17T02:09:58Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-17T02:09:58Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
+{"ts": "2026-12-17T09:59:16Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-17T09:59:16Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
+{"ts": "2026-12-17T10:40:55Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-17T10:40:55Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
+{"ts": "2026-12-17T11:07:29Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-17T11:07:29Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}

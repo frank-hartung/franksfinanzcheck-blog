@@ -154,6 +154,18 @@ REGEL_HEILER: dict[str, tuple[str, ...]] = {
                                   "politur_heiler.py",
                                   "r5_absatz_splitter.py",
                                   "fix_url_hygiene.py"),
+    # REPARATUR 14.12.2026 (Arena #1536/#1279, TAGESDEFIZIT): Die Regel stand
+    # als „Ausnahme ohne Heiler“ in der Tabelle, obwohl ihr Schreiber
+    # `faktenfrische.py` (`fm_setze_quellen`) IN der Reserve-Kette läuft. Die
+    # Ausnahme behauptete „Die Quellenbasis ist ein Beleg, kein Formatfeld.
+    # Ein Reserve-Heiler darf sie nicht erfinden (C15)“ – richtig, aber das
+    # ist keine Abwesenheit eines Heilers: Der Heiler schreibt aus dem
+    # Recherche-Dossier (Allowlist + belegfähiger Treffer), also aus einem
+    # Beleg, den die Kette hat. Dass der Fund in der Zertifizierung stand,
+    # hieß nicht „kein Heiler“, sondern „die Recherche lieferte gerade keinen
+    # belegfähigen Treffer“. Solche Kandidaten werden jetzt geschont statt
+    # ausgemustert – sie bleiben Material.
+    "quellen_failures": ("faktenfrische.py",),
 }
 
 # Ausnahmen brauchen eine Begründung – und altern nicht still. Die Liste ist
@@ -264,20 +276,18 @@ AUSNAHMEN: dict[str, str] = {
     # Quellenbasis (14.11.2026): `quellen_failures` schließt die Ticket-Klasse
     # der Nachlauf-Wache (#1146 … #1204), die elfmal in fünf Tagen
     # „M4: Keine Quelle im Frontmatter“ an bereits live gegangenen Artikeln
-    # meldete. Bewusst KEIN Reserve-Heiler: der Schreiber ist
-    # `faktenfrische.py` (`fm_setze_quellen`) und arbeitet aus dem
-    # Recherche-Dossier – also aus einem Beleg, den diese Kette nicht hat.
-    # Ein Heiler hier müsste Quellen erfinden oder aus dem Artikeltext
-    # zurückraten; beides ist auf einem YMYL-Finanzblog Haftung, nicht Heilung
-    # (C15). Der Kandidat bleibt als Hold erhalten, die Redaktion ergänzt die
-    # Belege, der Rest der Kette prüft sie danach wie jeden anderen Lauf.
-    "quellen_failures":
-        "Die Quellenbasis ist ein Beleg, kein Formatfeld. Ein Reserve-Heiler "
-        "darf sie nicht erfinden (C15). Geschrieben wird sie von "
-        "`faktenfrische.py` aus dem Recherche-Dossier; fehlt das Dossier, ist "
-        "die Recherche unvollständig und nicht die Darstellung. Fehlende "
-        "Belege bleiben im redaktionellen Hold, bis die Redaktion sie "
-        "nachträgt (#1146–#1204).",
+    # meldete.
+    #
+    # REPARATUR 14.12.2026: Dieser Eintrag war eine Ausnahme („bewusst KEIN
+    # Reserve-Heiler“), obwohl `faktenfrische.py` (`fm_setze_quellen`) in
+    # `reserve_finisher.HEALER_CHAIN` läuft. Zwei Wahrheiten über dieselbe
+    # Regel sind genau die Fehlerklasse, die dieser Vertrag existiert, um sie
+    # zu verhindern. Die Regel steht jetzt in `REGEL_HEILER`; hier bewusst
+    # kein Eintrag mehr. C15 ist unberührt: Der Heiler schreibt aus dem
+    # Recherche-Dossier (Allowlist, belegfähiger Treffer) – erfindet nichts.
+    # Bleibt die Recherche ohne belegfähigen Treffer, wird der Kandidat
+    # geschont (siehe `reserve_blocker_klassen.GATE_BEFUNDE`) und bleibt als
+    # Hold Material, statt als „unheilbar“ ausgemustet zu werden (#1536).
 
 }
 
@@ -308,6 +318,16 @@ WIRKUNGS_PROBEN: dict[str, tuple[str, ...]] = {
     # RS-Befunde) per Beweis reaktiviert werden (#614).
     "check_length.py": ("--wirkungsprobe",),
     "redaktions_standard.py": ("--wirkungsprobe",),
+    # REPARATUR 14.12.2026 (Arena #1536, C25): `faktenfrische.py` liegt in der
+    # Reserve-Heiler-Kette (Phase 3) und schreibt als EINZIGER die Quellenbasis
+    # (`fm_setze_quellen`) – aber es hatte keinen Wirkungsnachweis. Damit
+    # verweigerte `reserve_custody.rueckholbar()` einen Quellen-Fund: Klasse
+    # heilbar, kein grüner Beweis in der Kette → kein Vorrat darf zurückholen.
+    # Der Selbsttest ist der Beweis, den die Wache braucht: Er fährt 47 Fälle
+    # (Allowlist, Anti-Halluzination, Fälligkeit, Byte-Schutz) offline, ohne
+    # Netz und ohne KI-Kontingent – die C15-Grenze bleibt unberührt: Der
+    # Nachweis prüft die Regel, erfindet keine Quelle.
+    "faktenfrische.py": ("--selftest",),
 }
 
 #  Regeln mit Zahlen-Versprechen: Mindestens einer ihrer Heiler MUSS eine

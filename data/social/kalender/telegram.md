@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Telegram (Kanal)
 
-> Automatisch aktualisiert: 14.12.2026 23:55 (Europe/Berlin)  
+> Automatisch aktualisiert: 17.12.2026 00:27 (Europe/Berlin)  
 > Profil: https://t.me/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `telegram.ics`
 
@@ -13,8 +13,8 @@
 ## Kommende Beiträge
 
 ### Sa, 19. Dezember 2026
-- **07:00** ⏳ Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/
+- **07:00** ⏳ Geld abheben im Ausland: Wo die Gebühren wirklich entstehen — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden/
 ### So, 20. Dezember 2026
 - **07:00** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
@@ -22,8 +22,8 @@
 - **07:00** ⏳ Sicher heizen: Welche Kosten sind geschützt — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/
 ### So, 27. Dezember 2026
-- **07:00** ⏳ Geld abheben im Ausland: Wo die Gebühren wirklich entstehen — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden/
+- **07:00** ⏳ DSL-Anbieterwechsel: Ablauf, Ausfallzeiten und Effektivpreis — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel/
 
 ## Zuletzt veröffentlicht
 

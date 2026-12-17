@@ -128,6 +128,39 @@ def state_of(content):
     return "manual"             # kein cadence_* → menschlicher Entwurf
 
 
+# Marker des YMYL-Rückhalts. SINGLE SOURCE OF TRUTH: `hochrisiko_rueckhalt.py`
+# schreibt ihn über `park_state.YMYL_HOLD_MARKER`, jeder Leser (Register,
+# Wachen, Templates) fragt hiermit. Ein zweiter, abstempelnder String an einer
+# anderen Stelle hat bereits einmal einen Bestand rot gemacht, den niemand
+# eingeplant hatte.
+YMYL_HOLD_MARKER = "ki-autopilot-rueckhalt"
+
+
+def ist_hold(content):
+    """Dokumentiert gehaltener Post: `draft: true` + `cadence_grund`.
+
+    Das ist ein BEWUSSTER Zustand – YMYL-Rückhalt (`hochrisiko_rueckhalt`),
+    Faktenfrische-Sperre, Redaktions-Standard – mit benanntem Grund und
+    benanntem Pfad zurück (`editorial_review_gate --seal`, Befundheilung).
+    Nicht zu verwechseln mit `manual` (Franks Entwurf) oder `lost` (Bug).
+    Register und Wachen, die zählen, was live ist, müssen ihn unterscheiden:
+    Solange er gilt, ist der Artikel kurz nicht gebaut, aber er ist kein
+    „versehentlicher Entwurf“.
+    """
+    return state_of(content) == "hold"
+
+
+def ist_ymyl_hold(content):
+    """YMYL-Rückhalt im Besonderen (`cadence_grund: ki-autopilot-rueckhalt …`).
+
+    Der Grund wird über `read()` gelesen, nicht über einen zweiten Regex:
+    Er ist YAML-zitiert und darf Anführungszeichen enthalten.
+    """
+    daten = read(content)
+    return (daten["state"] == "hold"
+            and YMYL_HOLD_MARKER in str(daten.get("grund") or ""))
+
+
 def rest_fields(post):
     """Park-Felder, die an einem LIVE-Post noch stehen – Rest einer Promotion
     ohne Bereinigung (cadence_wait allein wäre nur ein Teil des Bildes).
@@ -334,6 +367,65 @@ def rearm(path, grund, when=None, do_fix=True, today=None):
     if not ist["demoted"]:
         wanted["cadence_demoted"] = when or now_utc_iso()
     return _apply(path, wanted)
+
+
+def selftest() -> int:
+    """Beweis, dass der Zustand lesbar und eindeutig ist (C6).
+
+    Ohne ihn wäre `ist_hold`/`ist_ymyl_hold` eine unbelegte Behauptung. Der
+    Vorfall 15.12.2026: zwei Register lasen `draft: true` als „Entwurf" und
+    wurden rot – der Bestand war korrekt, die Lesart nicht.
+    """
+    fälle = [
+        ("live", _probe("false"), False, False),
+        ("manual", _probe("true"), False, False),
+        ("queue", _probe("true", warte="true"), False, False),
+        ("lost", _probe("true", demoted="2026-12-01T10:00:00Z"), False, False),
+        ("hold-faktenfrische", _probe("true", grund="faktenfrische: abc (luecke): x"),
+         True, False),
+        ("hold-ymyl", _probe("true", grund=f"{YMYL_HOLD_MARKER} (2026-12-15): "
+                             "YMYL-Bestand gesperrt (E09) – automatisch."),
+         True, True),
+    ]
+    fehler = []
+    for name, inhalt, soll_hold, soll_ymyl in fälle:
+        if ist_hold(inhalt) != soll_hold or ist_ymyl_hold(inhalt) != soll_ymyl:
+            fehler.append(f"{name}: hold={ist_hold(inhalt)} "
+                          f"ymyl={ist_ymyl_hold(inhalt)} "
+                          f"(erwartet {soll_hold}/{soll_ymyl})")
+    if fehler:
+        print("🛑 park_state-Selbsttest: " + "; ".join(fehler), file=sys.stderr)
+        return 1
+    print(f"✅ park_state-Selbsttest grün: {len(fälle)} Zustände eindeutig "
+          "(live, manual, queue, lost, hold, ymyl-hold).")
+    return 0
+
+
+def _probe(draft: str, *, warte: str = "", grund: str = "", demoted: str = "") -> str:
+    zeilen = ["---", f"draft: {draft}"]
+    if warte:
+        zeilen.append(f"cadence_wait: {warte}")
+    if demoted:
+        zeilen.append(f"cadence_demoted: {demoted}")
+    if grund:
+        zeilen.append(f'cadence_grund: "{grund}"')
+    zeilen += ["---", "", "Text."]
+    return "\n".join(zeilen) + "\n"
+
+
+def main(argv=None) -> int:
+    """`--selftest`: derselbe Fingerabdruck wie jede andere Wache."""
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--selftest", action="store_true")
+    args = parser.parse_args(argv)
+    if args.selftest:
+        return selftest()
+    parser.error("--selftest angeben")
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
 
 
 def clean_stale(path, do_fix=True):

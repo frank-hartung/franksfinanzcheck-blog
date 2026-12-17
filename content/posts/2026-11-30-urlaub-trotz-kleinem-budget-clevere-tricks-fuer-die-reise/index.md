@@ -79,7 +79,7 @@ Die Suche nach dem perfekten Angebot gleicht oft einer Wissenschaft. Viele Porta
 
 Zeit ist Geld – das gilt beim Reisen ganz besonders. Die Hauptsaison ist die teuerste Zeit des Jahres. Wenn du nicht an Schulferien gebunden bist, meide diese Monate unbedingt. In der Nebensaison sinken die Preise massiv. Die Hotels sind leerer und der Service ist oft entspannter.
 
-Auch mit Kindern existieren Spielräume für deine Planung. Schau nach Überschneidungen der Ferientermine verschiedener Bundesländer. Wer **günstig verreisen** will, muss antizyklisch denken. Reise an Tagen, an denen andere Menschen arbeiten. Ein Flug am Dienstag ist oft preiswerter als am Freitagabend. Die Nachfrage steuert den Preis, also nutze dieses Wissen für dich.
+Auch mit Kindern existieren Spielräume für deine Planung. Schau nach Überschneidungen der Ferientermine verschiedener Bundesländer. Wer **günstig verreisen** will, muss antizyklisch denken. Reise an Tagen, an denen andere Menschen arbeiten. Ein Flug am Dienstag ist oft preiswerter als am Freitagabend; das ist ein Modellwert. Die Nachfrage steuert den Preis, also nutze dieses Wissen für dich.
 
 ## Sparurlaub Tipps für die Unterkunft und Verpflegung
 
@@ -155,7 +155,7 @@ Damit du nichts vergisst, habe ich diese Checkliste erstellt. Gehe sie vor der B
 | **Mietwagen** | Tankregelung "Voll/Voll" gewählt? | [ ] |
 | **Finanzen** | Kreditkarte ohne Auslandsgebühr eingepackt? | [ ] |
 | **Verpflegung** | Budget für tägliche Ausgaben festgelegt? | [ ] |
-| **Versicherung** | Reiserücktritt und Auslandskranken geprüft? | [ ] |
+| **Versicherung** | Reiserücktritt, Auslandskranken sowie Fahrgastrechte und Pauschalreiserecht geprüft? | [ ] |
 
 ## Warum Flexibilität der wichtigste Faktor ist
 

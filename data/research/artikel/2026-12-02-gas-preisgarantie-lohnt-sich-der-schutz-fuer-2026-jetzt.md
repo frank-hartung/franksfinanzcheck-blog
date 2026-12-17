@@ -1,48 +1,57 @@
 # Faktenfrische: Gas Preisgarantie: Lohnt sich der Schutz für 2026 jetzt?
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 09:57 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:36 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** Erstrecherche – noch nie faktengeprüft (Klasse: saisonal)
-- **GEO-Reife:** 3/6 (50 %)
+- **Fälligkeit:** frisch geprüft vor 14 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **GEO-Reife:** 4/6 (67 %)
 - **Suchbegriffe:** Gas Preisgarantie, Gaspreise 2026, Gastarif sichern, Gasrechnung sparen, Gaspreisgarantie, Gastarif wechseln, Heizkosten senken, Strompreis, Gaspreis, Energie, Heizkosten, Photovoltaik
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
 
 ## Fundstellen
 
-### Referenzseite bundesnetzagentur.de
+### Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün
 
-- ✅ belegfähig · Herausgeber: Bundesnetzagentur
-- Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>
+- · Signal · Herausgeber: Verbraucherzentrale – Energie · Thu, 29 Oct 2026
+- Quelle: <https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen>
 
-> Title: Bundesnetzagentur - Energie
-> 
-> *   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)
->     *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)
-> 
-> *   [Digitales und Telekommunikation](https://www.bundesnetzagentur.de/DE/Vportal/TK/start.html)
->     *   [Energie](https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html)
->     *   [Post](https://www.bundesnetzagentur.de/DE/Vportal/Post/start.html)
->     *   [Anfragen und Beschwerden](https://www.bundesnetzagentur.de/DE/Vportal/AnfragenBeschwerden/start.ht
+> &amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband prüft eine Sammelklage gegen die Münch Energie GmbH &amp;amp; Co. KG, die hinter der Marke grüüün steht. Das Unternehmen hat kurzfristig angekündigt, die Belieferung von Privatkund:innen zum 31. Oktober 2026 einzustellen. Dabei hatte grüüün zuvor mit einer Preisgarantie von zehn Jahren geworben. &amp;amp;lt;/p&amp;amp;gt;
+
+### Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen
+
+- · Signal · Herausgeber: Verbraucherzentrale – Energie · Tue, 20 Oct 2026
+- Quelle: <https://www.vzbv.de/pressemitteilungen/energie-grundversorgung-verbraucherzentrale-fuer-mehr-schutz-vor-hohen-preisen>
+
+> &amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;
+
+### Sammelklage gegen Extraenergie erfolgreich
+
+- · Signal · Herausgeber: Verbraucherzentrale – Energie · Tue, 06 Oct 2026
+- Quelle: <https://www.vzbv.de/urteile/sammelklage-gegen-extraenergie-erfolgreich>
+
+> &amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Hamm hat der Sammelklage des Verbraucherzentrale Bundesverbands gegen die ExtraEnergie GmbH im Wesentlichen stattgegeben. Das Gericht bestätigt damit, dass mehrere Preiserhöhungen unzulässig waren, die ExtraEnergie 2022 vorgenommen hat.  &amp;amp;lt;/p&amp;amp;gt;
+
+### Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten
+
+- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
+- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html>
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **luecke** – Eine Preisgarantie schützt oft nur vor Schwankungen beim Energiepreis, nicht vor Steuern oder staatlichen Umlagen. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
-- **luecke** – Die Grundversorgung ist gesetzlich verpflichtet, jeden zu beliefern, ist aber fast immer der teuerste Tarif am Markt. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
-- **praezision** – Eine Preisgarantie ist besonders dann sinnvoll, wenn sie mindestens die gesamte kommende Heizperiode abdeckt und die Laufzeit mit der Garantiedauer identisch ist. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
-- **luecke** – In Deutschland fallen für den Wechsel des Gasanbieters normalerweise keine Gebühren an. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **praezision** – Die suggerierte Sicherheit einer Preisgarantie ist lückenhaft; Anbieter können die Belieferung trotz langjähriger Garantien kurzfristig einstellen (Fall 'grüüün').
+- **praezision** – Die pauschale Aussage, Preiserhöhungen bei Umlagen seien zulässig, ignoriert aktuelle Rechtsprechung; das OLG Hamm erklärte solche Erhöhungen bei ExtraEnergie für unzulässig.
+- **luecke** – Der Artikel vernachlässigt die mangelnde Transparenz für Verbraucher; laut vzbv-Gutachten kennen 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht.
+- **luecke** – Statt vager 'Expertenbeobachtungen' sollte die neue Festlegung 'HEDWIG' der Bundesnetzagentur zur systematischen Erhebung von Marktdaten als Referenz dienen.
 
 ## Offene GEO-Punkte
 
 - Belegkette im Frontmatter (`quellen:` → citation-Schema)
 - Mindestens eine Tabelle (extrahierbare Struktur)
-- Sichtbares Prüfdatum (`faktencheck:`)
 
 ## Kanal-Störungen
 
-- Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)
-- Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
+- bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

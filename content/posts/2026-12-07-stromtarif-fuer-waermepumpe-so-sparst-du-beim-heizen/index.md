@@ -77,16 +77,16 @@ Ein weiterer wichtiger Punkt ist der Zähler für zwei Zeiten. Wenn deine Pumpe 
 
 ## Rechenbeispiel: Wie viel du sparen kannst
 
-Schauen wir uns ein Beispiel aus der Praxis an. Wir nehmen an, dein Bedarf im Jahr liegt bei 4.000 kWh. Der normale Tarif kostet dich 30 Cent für jede Kilowattstunde. Ein spezieller Tarif für die Pumpe kostet nur 25 Cent. Die feste Gebühr liegt in beiden Fällen bei 10 Euro pro Monat. Das klingt nach einem kleinen Unterschied, summiert sich aber schnell.
+Schauen wir uns ein Beispiel aus der Praxis an. Wir nehmen an, dein Bedarf im Jahr liegt bei 4.000 kWh. Der normale Tarif kostet dich 30 Cent für jede Kilowattstunde. Ein spezieller Tarif für die Pumpe kostet nur 25 Cent. Die feste Gebühr liegt in beiden Fällen bei 10 € pro Monat. Das klingt nach einem kleinen Unterschied, summiert sich aber schnell.
 
 | Tarif | Preis pro kWh | Bedarf im Jahr | Kosten für den Strom | Feste Gebühr (Jahr) | Kosten gesamt |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Normaler Tarif | 0,30 €/kWh | 4.000 kWh | 1.200 € | 120 € | 1.320 € |
-| Tarif für die Pumpe | 0,25 €/kWh | 4.000 kWh | 1.000 € | 120 € | 1.120 € |
+| Normaler Tarif | 0,30 €/kWh | 4.000 kWh | 1.200 € | 120 € | 1.320 € |
+| Tarif für die Pumpe | 0,25 €/kWh | 4.000 kWh | 1.000 € | 120 € | 1.120 € |
 
-> **Rechenbeispiel:** Die Differenz beträgt in diesem Fall 200 Euro pro Jahr. Wenn du einen Vertrag über fünf Jahre hast, sparst du insgesamt 1.000 Euro. Selbst wenn kleine Gebühren für den Wechsel anfallen, bleibt ein hoher Gewinn für dich übrig. Dieses Geld kannst du für andere Dinge nutzen.
+> **Rechenbeispiel:** Die Differenz beträgt in diesem Fall 200 € pro Jahr. Wenn du einen Vertrag über fünf Jahre hast, sparst du insgesamt 1.000 €. Selbst wenn kleine Gebühren für den Wechsel anfallen, bleibt ein hoher Gewinn für dich übrig. Dieses Geld kannst du für andere Dinge nutzen.
 
-Als Faustregel gilt hier die **50-30-20-Regel**. Diese Regel hilft dir bei der Planung deiner Finanzen. Sie besagt: 50 % deines Geldes fließen in feste Kosten wie Miete oder Strom. 30 % nutzt du für deine Wünsche und Hobbys. Die restlichen 20 % sparst du oder zahlst damit Schulden ab. Wenn du durch den Wechsel 200 Euro sparst, sinken deine festen Kosten. Du hast dann mehr Geld für deine Reserve oder für schöne Dinge im Leben. So verbesserst du deine finanzielle Lage mit nur einem Wechsel.
+Als Faustregel gilt hier die **50–30–20-Regel**. Diese Regel hilft dir bei der Planung deiner Finanzen. Sie besagt: 50 % deines Geldes fließen in feste Kosten wie Miete oder Strom. 30 % nutzt du für deine Wünsche und Hobbys. Die restlichen 20 % sparst du oder zahlst damit Schulden ab. Wenn du durch den Wechsel 200 € sparst, sinken deine festen Kosten. Du hast dann mehr Geld für deine Reserve oder für schöne Dinge im Leben. So verbesserst du deine finanzielle Lage mit nur einem Wechsel.
 
 ## Häufige Fehler beim Tarifwechsel für Wärmepumpen – und wie du sie vermeidest
 

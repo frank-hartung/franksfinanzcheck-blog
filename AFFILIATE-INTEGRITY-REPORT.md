@@ -1,8 +1,8 @@
 # 🔗 AFFILIATE-INTEGRITY-REPORT (affiliate_integrity_gate.py)
 
-**Stand:** 2026-12-14 20:17:48 UTC · **Status:** 🟢 Alle Affiliate-Links intakt, registriert und im gebauten HTML bewiesen
+**Stand:** 2026-12-17 10:43:47 UTC · **Status:** 🟢 Alle Affiliate-Links intakt, registriert und im gebauten HTML bewiesen
 
-**Geprüfte Live-Artikel:** 94 · **Automatisch geheilt:** 0 (–) · **Struktur-Funde:** 0 · **Render-Funde:** 0 · **Registry-Routen:** 20 · **Begründete Ausnahmen:** 5
+**Geprüfte Live-Artikel:** 92 · **Automatisch geheilt:** 0 (–) · **Struktur-Funde:** 0 · **Render-Funde:** 0 · **Registry-Routen:** 20 · **Begründete Ausnahmen:** 5
 
 **Build:** public/ aktuell (kein Rebuild nötig)
 
@@ -14,7 +14,6 @@
 |:---|:---:|:---|
 | 2026-08-10-dsl-wechselbonus-sichern | 3 → 3 ✅ | /go/dsl/ |
 | 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas | 2 → 3 ✅ | /go/gas/ |
-| 2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026 | 3 → 3 ✅ | /go/wohngebaeudeversicherung/ |
 | 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden | 1 → 2 ✅ | /go/girokonto/ |
 | 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026 | 2 → 3 ✅ | /go/gas/ |
 | 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden | 2 → 3 ✅ | /go/gas/ |
@@ -23,7 +22,6 @@
 | 2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke | 3 → 3 ✅ | /go/dsl/ |
 | 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan | 0 → 1 ✅ | /go/allgemein/ |
 | 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren | 2 → 3 ✅ | /go/girokonto/ |
-| 2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet | 3 → 3 ✅ | /go/haftpflicht/ |
 | 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst | 3 → 3 ✅ | /go/wohngebaeudeversicherung/ |
 | 2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet | 3 → 3 ✅ | /go/dsl/ |
 | 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden | 2 → 3 ✅ | /go/strom/ |
@@ -57,7 +55,6 @@
 | 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor | 2 → 3 ✅ | /go/gas/ |
 | 2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro | 2 → 3 ✅ | /go/gas/ |
 | 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet | 0 → 1 ✅ | /go/strom/ |
-| 2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen | 2 → 3 ✅ | /go/kredit/ |
 | 2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist | 0 → 1 ✅ | /go/tagesgeld/ |
 | 2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert | 1 → 2 ✅ | /go/dsl/ |
 | 2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich | 1 → 2 ✅ | /go/dsl/ |
@@ -106,6 +103,7 @@
 | 2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten | 3 → 3 ✅ | /go/gas/ |
 | 2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten | 2 → 3 ✅ | /go/strom/ |
 | 2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo | 3 → 3 ✅ | /go/strom/ |
+| 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife | 3 → 3 ✅ | /go/gas/ |
 
 ## Hinweise (nicht blockierend)
 

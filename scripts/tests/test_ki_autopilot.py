@@ -99,6 +99,36 @@ class F4Autopilot(unittest.TestCase):
             ap.reihenfolge_gruppen(gruppen, lambda s: False)[:2],
             folge[:2])
 
+    def test_cadence_holds_werden_vor_live_sortiert(self):
+        """#1536: Ein Hold blockiert die Publikation – dringlicher als jede
+        Live-Verbesserung. Ohne diesen Rang verhungerten 201 Entwurfs-Befunde
+        hinter 123 Live-Befunden, und die Publikationstage blieben aus
+        (TAGESDEFIZIT). Der Live-Vorrang bleibt daneben bestehen."""
+        gruppen = {
+            "2026-01-01-live-artikel": [{"alter_tage": 5}],
+            "2026-01-02-live-artikel-2": [{"alter_tage": 90}],
+            "2026-01-03-notgroschen-hold": [{"alter_tage": 1}],
+        }
+        folge = ap.reihenfolge_gruppen(
+            gruppen, lambda s: True,
+            ist_hold=lambda s: "notgroschen-hold" in s)
+        self.assertEqual(folge[0], "2026-01-03-notgroschen-hold")
+        # Ohne Hold-Rang gilt die alte Ordnung: Live zuerst, dann älteste.
+        folge_alt = ap.reihenfolge_gruppen(gruppen, lambda s: True)
+        self.assertEqual(folge_alt[0], "2026-01-02-live-artikel-2")
+        self.assertEqual(folge_alt[-1], "2026-01-03-notgroschen-hold")
+
+    def test_hold_erkennung_nutzt_das_gate_praefix(self):
+        self.assertTrue(ap.ist_faktenfrische_hold_text(
+            'cadence_grund: "faktenfrische: 5fbc934e (luecke): x"'))
+        self.assertFalse(ap.ist_faktenfrische_hold_text(
+            'cadence_grund: "publish-gate: Textverständnis-Gate nicht bestanden"'))
+        self.assertFalse(ap.ist_faktenfrische_hold_text(""))
+
+    def test_betriebsmodell_fuehrt_holds_zuerst(self):
+        import betriebsmodell as bm
+        self.assertTrue(bm.f4_einstellungen()["holds_zuerst"])
+
     def test_neue_zahlen_links_und_quellen_sind_verboten(self):
         alt = "Die Ersparnis liegt bei 145 € pro Woche."
         for neu in ("Die Ersparnis liegt bei 160 € pro Woche.",

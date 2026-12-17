@@ -1,25 +1,24 @@
 {
   "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
   "titel": "Notgroschen anlegen: So parkst du dein Geld 2026 klug",
-  "erzeugt": "2026-12-02 09:58 UTC",
+  "erzeugt": "2026-12-16 15:37 UTC",
   "faellig": {
-    "faellig": true,
-    "prio": 0,
+    "faellig": false,
+    "prio": 9,
     "klasse": "YMYL",
-    "grund": "Erstrecherche – noch nie faktengeprüft",
-    "alter_tage": null,
+    "grund": "frisch geprüft vor 14 Tagen (Intervall 45 Tage)",
+    "alter_tage": 14,
     "intervall": 45,
-    "frist": null,
-    "restlaufzeit": null
+    "frist": "2027-01-16",
+    "restlaufzeit": 31
   },
   "geo": {
-    "punkte": 3,
+    "punkte": 4,
     "maximum": 6,
-    "prozent": 50,
+    "prozent": 67,
     "offen": [
       "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
-      "Mindestens eine Tabelle (extrahierbare Struktur)",
-      "Sichtbares Prüfdatum (`faktencheck:`)"
+      "Mindestens eine Tabelle (extrahierbare Struktur)"
     ],
     "treffer": {
       "kurzantwort": true,
@@ -27,48 +26,67 @@
       "quellen": false,
       "zahlen": true,
       "tabelle": false,
-      "faktencheck": false
+      "faktencheck": true
     }
   },
   "treffer": [
     {
-      "titel": "Referenzseite bundesbank.de",
-      "url": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "datum": "",
-      "quelle": "bundesbank.de",
-      "kanal": "web",
-      "auszug": "URL Source: https://www.bundesbank.de/de/presse/pressenotizen\n\nFinal URL: https://www.bundesbank.de/de/presse/pressemitteilungen\n\nMarkdown Content:\n*   [Hauptnavigation](https://www.bundesbank.de/de/presse/pressemitteilungen#main-navigation \" Sprung zur Hauptnavigation\")\n*   [Suche](https://www.bundesbank.de/de/presse/pressemitteilungen#header-search \"Sprung zur Suche\")\n*   [Inhaltsbereich](https://www.bundesbank.de/de/presse/pressemitteilungen#main-content \"Sprung zum Inhaltsbereich\")\n\n*   [Kontakt](https://www.bundesbank.de/de/startseite/kontakt \"Kontakt\")\n*   [Glossar](https://www.bundesbank.de/de/startseite/glossar \"Glossar\")\n*   [Gebärdensprache](https://www.bundesbank.de/de/startseite/gebaerdensprache \"Gebärdensprache\")\n*   [Leichte Sprache](https://publikationen.bundesbank.de/publikationen-de/die-bundes-bank-in-leichter-sprache)\n*   [EN](https://www.bundesbank.de/en)\n\nSuche\n*   Suche\n*   Bankleitzahlen\n\n*   [Anmelden](https://www.bundesbank.de/de/startseite/anmelden \"Anmelden\")\n\n[![Image 1: Deutsche Bundesbank](https://www.bundesbank.de/resource/crblob/722082/6a4e8cec477af9daea8b48e194795928/472B63F073F071307366337C94F8C870/logo-data.svg)](https://www.bundesbank.de/de \"Deutsche Bundesbank\")\n\nNavigation anzeigen  Suche anzeigen \n*   [en](https://www.bundesbank.de/en \"English\")\n\n*   Bundesbank\n\n![Image 2: Schmuckbild für den Webseitenbereich \"Diversity, Equity & Inclusion\"\" ©Personalwerk](blob:http://localhost/a6ead9acc5af34cb22c78a05ed144ef7)© smallredgirl / Fotolia   Green Finance   Der Klimawandel stellt auch den Finanzsektor vor große Herausforderungen.Die Bundesbank unterstützt den Wandel hin zu einer kohlenstoffarmen Wirtschaft.  [Green Finance](https://www.bundesbank.de/de/bundesbank/green-finance)  ![Image 3: Finance Flash](https://www.bundesbank.de/resourc",
+      "titel": "EZB verlängert Übergangsregelung, der zufolge Banken Ratings verwenden dürfen, die Annahmen über implizite staatliche Unterstützung enthalten",
+      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130",
+      "datum": "Mon, 14 Dec 2026",
+      "quelle": "Deutsche Bundesbank – Pressenotizen",
+      "kanal": "rss",
+      "auszug": "Die Europäische Zentralbank hat beschlossen, die Übergangsregelung bis zum 31. Dezember 2027 zu verlängern. Dieser Regelung zufolge dürfen Banken für Risikopositionen gegenüber Instituten Bonitätsbeurteilungen externer Ratingagenturen (external credit assessment institutions – ECAIs) verwenden, die die Annahme einer impliziten staatlichen Unterstützung enthalten.",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Deutsche Bundesbank",
       "rang": 1,
       "zitierbar": true
+    },
+    {
+      "titel": "EZB wählt Design der neuen Euro-Banknoten aus",
+      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
+      "datum": "Mon, 14 Dec 2026",
+      "quelle": "Deutsche Bundesbank – Pressenotizen",
+      "kanal": "rss",
+      "auszug": "Die Europäische Zentralbank gab heute bekannt, dass der Gestaltungsentwurf H auf Basis des Themas „Flüsse und Vögel: Stark durch Vielfalt“ für die nächste Serie von Euro-Banknoten ausgewählt wurde.",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Deutsche Bundesbank",
+      "rang": 1,
+      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die angenommene Tagesgeldzinsen von 3,5 % pro Jahr angegeben.",
+      "text": "Keine Quelle für die Aussage, dass das Girokonto wegen fehlender Verzinsung ungeeignet ist.",
+      "stelle": "Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die genannte Tagesgeldzinsrate von 3,5 % p.a.",
       "stelle": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
-      "beleg": ""
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130"
     },
     {
       "typ": "luecke",
-      "text": "Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026) angegeben.",
-      "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026);",
-      "beleg": ""
+      "text": "Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € (Stand 2024/2025/2026).",
+      "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026); das ist eine Modellannahme.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
     },
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die Aussage, dass die Zinsen 2026 nicht mehr auf dem Nullpunkt seien, angegeben.",
-      "stelle": "Im Jahr 2026 hat sich der Markt stabilisiert. Die Zinsen sind nicht mehr auf dem Nullpunkt.",
-      "beleg": ""
+      "text": "Keine Quelle für die Aussage, dass ein Notgroschen von 1.000 € für die meisten Haushalte zu wenig ist.",
+      "stelle": "Reicht ein Notgroschen von 1.000 € aus? Für den Anfang ist das ein guter erster Schritt.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
     }
   ],
   "fehler": [
-    "Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
+    "bundesbank.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
   ],
-  "fassung_sha256": "a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174",
-  "text_sha256": "ac47107d0d4269d1e9b76c71fd81bb4edf9e242ab292b515e85d65cce917e8c9",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
+  "fassung_sha256": "83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c",
+  "text_sha256": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

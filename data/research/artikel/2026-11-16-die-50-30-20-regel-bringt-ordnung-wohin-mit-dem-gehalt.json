@@ -1,24 +1,23 @@
 {
   "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
   "titel": "Die 50-30-20-Regel bringt Ordnung: Wohin mit dem Gehalt?",
-  "erzeugt": "2026-11-16 15:54 UTC",
+  "erzeugt": "2026-12-14 21:14 UTC",
   "faellig": {
-    "faellig": true,
-    "prio": 0,
+    "faellig": false,
+    "prio": 9,
     "klasse": "YMYL",
-    "grund": "Erstrecherche – noch nie faktengeprüft",
-    "alter_tage": null,
+    "grund": "frisch geprüft vor 28 Tagen (Intervall 45 Tage)",
+    "alter_tage": 28,
     "intervall": 45,
-    "frist": null,
-    "restlaufzeit": null
+    "frist": "2026-12-31",
+    "restlaufzeit": 17
   },
   "geo": {
-    "punkte": 4,
+    "punkte": 5,
     "maximum": 6,
-    "prozent": 67,
+    "prozent": 83,
     "offen": [
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
-      "Sichtbares Prüfdatum (`faktencheck:`)"
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)"
     ],
     "treffer": {
       "kurzantwort": true,
@@ -26,7 +25,7 @@
       "quellen": false,
       "zahlen": true,
       "tabelle": true,
-      "faktencheck": false
+      "faktencheck": true
     }
   },
   "treffer": [
@@ -46,40 +45,20 @@
   ],
   "befunde": [
     {
-      "typ": "luecke",
-      "text": "50 % des Einkommens in lebensnotwendige Ausgaben",
-      "stelle": "In diesem Modell reservierst du 50 % für Miete, Energie und Lebensmittel; das ist ein Modellwert.",
+      "typ": "praezision",
+      "text": "Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien oder einer Vergleichsmetrik.",
+      "stelle": "Die besten Tarife findest du über unseren Partner-Vergleich: Jetzt Fixkosten auf CHECK24 prüfen",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "30 % des Einkommens für Wünsche",
-      "stelle": "Die zweite Säule sind deine persönlichen Wünsche. Hier fließen laut Modell 30 % hinein.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "20 % des Einkommens für Sparen/Vorsorge",
-      "stelle": "Die dritte Säule ist die Vorsorge. In unserer Beispielrechnung gehen 20 % in den Vermögensaufbau oder die Schuldentilgung.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf",
-      "stelle": "Faustregel: Wenn deine Fixkosten dauerhaft mehr als 60 % deines Nettoeinkommens fressen, besteht dringender Handlungsbedarf bei deinen Verträgen.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Vertragschecks senken die Fixlast",
-      "stelle": "Regelmäßige Vertragschecks senken die Fixlast und erhöhen den Spielraum für Wünsche.",
+      "text": "Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustregel ohne Quellenbeleg oder Datengrundlage angeführt.",
+      "stelle": "Faustregel: Wenn deine Fixkosten dauerhaft mehr als 60 % deines Nettoeinkommens fressen, besteht dringender Handlungsbedarf bei deinen Verträgen.",
       "beleg": ""
     }
   ],
-  "fehler": [
-    "Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "010b825242e0b42a41f084245d1cdf3e181bf53ddfed63dfe8e1f4496d5e543c",
-  "text_sha256": "526f88b544969df856ea711831e00c2cb3bc8b207bdf41cb6f8ec4ec431fefec",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
+  "fehler": [],
+  "fassung_sha256": "a6783fab33f2709e57cb79c9710785720aae8a974c5350fbdb7966ae7366f21a",
+  "text_sha256": "1395f5906328e479771ca32459cd4adb7a83851e60473c88b264a13e272b9d9d",
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

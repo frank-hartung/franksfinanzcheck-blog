@@ -390,8 +390,13 @@ class ZusammenspielTests(unittest.TestCase):
         module |= {knoten.module.split(".")[0]
                    for knoten in ast.walk(baum)
                    if isinstance(knoten, ast.ImportFrom) and knoten.module}
+        # `park_state` (15.12.2026): das Park-/Hold-SSOT. Ohne diesen Import
+        # würde die Wache den Zustand `hold` (YMYL-Rückhalt u. a.) selbst
+        # wieder deuten – genau die Lesart, die einen dokumentierten Hold als
+        # „versehentlichen Entwurf" meldete. Es ist ein lokales Modul ohne
+        # Abhängigkeiten, kein Netzwerk-Import.
         erlaubt = {"argparse", "json", "re", "sys", "dataclasses", "pathlib",
-                   "__future__"}
+                   "__future__", "park_state"}
         self.assertTrue(module <= erlaubt,
                         f"unerwartete Importe (Netz/Abhängigkeit?): {sorted(module - erlaubt)}")
 

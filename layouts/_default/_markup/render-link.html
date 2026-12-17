@@ -75,7 +75,18 @@
      kuratierten Listen (Cluster-Reihenfolge in content/pillar/) bleiben
      dauerhaft intakt statt bei jedem Hin-und-Her Schaden zu nehmen.
    Greift NUR fuer einsegmentige /posts/- und /pillar/-Ziele (Paginierung
-   /posts/page/2/ bleibt unberuehrt). */ -}}
+   /posts/page/2/ bleibt unberuehrt).
+
+   DER HOLD-FALL (15.12.2026): Ein dokumentierter YMYL-Rueckhalt
+   (`cadence_grund: "ki-autopilot-rueckhalt …"`, siehe `park_state.ist_hold`)
+   setzt `draft: true`, OHNE dass die Kuratierung den Beitrag verliert.
+   Das macht ihn hier zu einem `not $page`-Fall: Der Ankertext bleibt als
+   Klartext stehen, es wird keine tote Adresse ausgegeben – und wenn die
+   Sperre aufgehoben ist, lebt der Link von selbst wieder. Ein Hold ist
+   ein bewusster Zustand mit benanntem Pfad zurueck
+   (`editorial_review_gate --seal`), KEIN Befund: Die Register
+   (`rollen_katalog` R3, `pillar_wiedervorlage` R2) bewerten
+   `park_state.ist_hold` und stufe ihn nicht als „Entwurf" ab. */ -}}
 {{- $tot := false -}}
 {{- if not $isGo -}}
   {{- $pruefung := $href | replaceRE "^https?://(www\\.)?franksfinanzcheck\\.de" "" -}}

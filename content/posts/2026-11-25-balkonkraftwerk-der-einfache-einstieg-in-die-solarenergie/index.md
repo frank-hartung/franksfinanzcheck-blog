@@ -59,15 +59,15 @@ Das Gesetz schreibt heute eine Anmeldung vor. Du meldest die Anlage bei deinem N
 
 ## Wirtschaftlichkeit prüfen – ein typisches Rechenbeispiel
 
-Lohnt sich der Kauf für dich wirklich? Das findest du mit einem Vergleich heraus. Du stellst die Ersparnis gegen den Preis. Schauen wir uns dazu ein Beispiel an. Ein Haushalt braucht 3.500 Kilowattstunden im Jahr. Der Preis liegt bei etwa 40 Cent pro Einheit. Eine kleine Anlage liefert etwa 300 Kilowattstunden jährlich. Das sind rund 8 Prozent von deinem Verbrauch. Als Faustregel gilt: Solche Anlagen decken 5 bis 10 Prozent.
+Lohnt sich der Kauf für dich wirklich? Das findest du mit einem Vergleich heraus. Du stellst die Ersparnis gegen den Preis. Schauen wir uns dazu ein Beispiel an. Ein Haushalt braucht 3.500 Kilowattstunden im Jahr. Der Preis liegt bei etwa 40 Cent pro Einheit. Eine kleine Anlage liefert etwa 300 Kilowattstunden jährlich. Das sind rund 8 % von deinem Verbrauch. Als Faustregel gilt: Solche Anlagen decken 5 bis 10 %.
 
 > **Rechenbeispiel:**
 > Nehmen wir einen Jahresverbrauch von 3.500 Kilowattstunden an.
-> Der Strompreis beträgt 0,40 Euro pro Kilowattstunde.
+> Der Strompreis beträgt 0,40 € pro Kilowattstunde.
 > Die Anlage liefert einen Ertrag von 300 Kilowattstunden.
-> Deine Einsparung beträgt 300 mal 0,40 Euro. Das sind 120 Euro im Jahr.
-> Die Kosten für den Kauf liegen bei 1.200 Euro inklusive Aufbau.
-> Teile nun 1.200 Euro durch 120 Euro Ersparnis im Jahr.
+> Deine Einsparung beträgt 300 mal 0,40 €. Das sind 120 € im Jahr.
+> Die Kosten für den Kauf liegen bei 1.200 € inklusive Aufbau.
+> Teile nun 1.200 € durch 120 € Ersparnis im Jahr.
 > Die Anlage hat sich nach genau 10 Jahren bezahlt gemacht.
 
 Diese Zeitspanne ist für kleine Anlagen völlig normal. Eine Faustregel besagt: Die Anlage sollte sich schnell rechnen. Meist halten die Module deutlich länger als zehn Jahre. Im 4K-Prüfpfad ist das der Schritt: **Konditionen rechnen**. Prüfe genau, ob die Rechnung für dich aufgeht. Vergleiche den Preis der Anlage mit anderen Modellen. Manchmal gibt es Sets im Angebot viel günstiger.
@@ -113,11 +113,11 @@ Die Montage am Geländer schaffst du oft allein. Du solltest aber handwerklich e
 
 ### Wie viel Strom kann ich realistisch einspeisen?
 
-Ein System erzeugt oft 250 bis 600 Kilowattstunden. Das hängt stark vom Wetter im Jahr ab. Auch der Winkel der Module spielt eine Rolle. Im Sommer ist der Ertrag viel höher. Du deckst damit etwa 5 bis 10 Prozent ab. Das reicht oft für den Kühlschrank im Haus. Auch der Stand-by-Betrieb wird so oft komplett gedeckt.
+Ein System erzeugt oft 250 bis 600 Kilowattstunden. Das hängt stark vom Wetter im Jahr ab. Auch der Winkel der Module spielt eine Rolle. Im Sommer ist der Ertrag viel höher. Du deckst damit etwa 5 bis 10 % ab. Das reicht oft für den Kühlschrank im Haus. Auch der Stand-by-Betrieb wird so oft komplett gedeckt.
 
 ### Gibt es staatliche Förderungen?
 
-Direkte Förderungen vom Bund sind eher selten. Aber viele Städte zahlen heute kleine Zuschüsse. Manche Kommunen geben 100 oder 200 Euro dazu. Informiere dich dazu bei deiner Stadtverwaltung vor Ort. Oft gibt es dort spezielle Töpfe für das Klima. Das verkürzt die Zeit bis zum ersten Gewinn.
+Direkte Förderungen vom Bund sind eher selten. Aber viele Städte zahlen heute kleine Zuschüsse. Manche Kommunen geben 100 oder 200 € dazu. Informiere dich dazu bei deiner Stadtverwaltung vor Ort. Oft gibt es dort spezielle Töpfe für das Klima. Das verkürzt die Zeit bis zum ersten Gewinn.
 
 ### Was passiert, wenn ich umziehe?
 

@@ -66,6 +66,10 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+
+import park_state  # noqa: E402  (SSOT: dokumentierter Hold vs. Entwurf)
+
 INHALT = ROOT / "content"
 PILLAR_DIR = INHALT / "pillar"
 POSTS_DIR = INHALT / "posts"
@@ -126,6 +130,10 @@ class Artikel:
     pillar: str = ""          # das DEKLARIERTE Themenfeld (`pillar:` im Kopf)
     pfad: str = ""
     datum: str = ""
+    # Dokumentiert gehalten (`park_state`-Zustand `hold`): YMYL-Rückhalt o. a.
+    # Ein solcher Beitrag ist kurz nicht gebaut, aber bewusst gesperrt – kein
+    # „versehentlicher Entwurf". Register und Wachen müssen ihn unterscheiden.
+    gehalten: bool = False
 
 
 @dataclass
@@ -135,6 +143,7 @@ class Urteil:
     pillar: int = 0
     live: int = 0
     entwuerfe: int = 0
+    gehalten: int = 0        # davon dokumentiert gehalten (YMYL-Rückhalt u. a.)
     verlinkt: int = 0
 
     @property
@@ -189,6 +198,7 @@ def artikel_lesen(pfad: Path) -> Artikel:
         pillar=fm.get("pillar", ""),
         pfad=str(pfad.relative_to(ROOT)) if pfad.is_relative_to(ROOT) else str(pfad),
         datum=fm.get("date", ""),
+        gehalten=park_state.ist_hold(text),
     )
 
 
@@ -276,7 +286,13 @@ def pruefe(pillar_pfad: Path,
             # Link auf einen nicht existierenden Post: anderes Ressort
             # (`link_guard.py`), hier nur Entwurf vs. live.
             continue
-        if art.entwurf:
+        # R2 – Entwurf verlinkt: todes Linkziel (Befund W11). Ausnahme: ein
+        # dokumentiert gehaltener Beitrag (`park_state`-Zustand `hold`, z. B.
+        # YMYL-Rückhalt). Der ist kurz nicht gebaut, aber bewusst gesperrt –
+        # der Link lebt zurück, sobald die Sperre aufgehoben ist, und das
+        # Entfernen des Links würde die Kuratierung just dann beschädigen,
+        # wenn sie gilt. Ein stiller `manual`-Entwurf bleibt Befund.
+        if art.entwurf and not art.gehalten:
             befund.append(Befund(
                 "P2-ENTWURF-VERLINKT", name,
                 f"Die Seite verlinkt „{art.titel or slug}“, der noch Entwurf "
@@ -459,7 +475,8 @@ def alle_pillars(pillar_dir: Path = PILLAR_DIR,
 
     urteil = Urteil(geprueft=len(artikel),
                     live=sum(1 for a in artikel.values() if not a.entwurf),
-                    entwuerfe=sum(1 for a in artikel.values() if a.entwurf))
+                    entwuerfe=sum(1 for a in artikel.values() if a.entwurf),
+                    gehalten=sum(1 for a in artikel.values() if a.gehalten))
     seiten: list[str] = []
     for pfad in sorted(pillar_dir.glob("*/index.md")):
         seiten.append(pfad.parent.name)
@@ -656,6 +673,7 @@ def main(argv: list[str] | None = None) -> int:
             "geprueft": urteil.geprueft,
             "live": urteil.live,
             "entwuerfe": urteil.entwuerfe,
+            "gehalten": urteil.gehalten,
             "verlinkt": urteil.verlinkt,
             "befunde": [b.als_dict() for b in urteil.befund],
         }, sys.stdout, ensure_ascii=False, indent=2)
@@ -663,7 +681,8 @@ def main(argv: list[str] | None = None) -> int:
         return 0 if urteil.sauber else 1
 
     print(f"Pillar-Wiedervorlage: {urteil.pillar} Seiten · "
-          f"{urteil.geprueft} Artikel ({urteil.live} live, {urteil.entwuerfe} Entwürfe) · "
+          f"{urteil.geprueft} Artikel ({urteil.live} live, {urteil.entwuerfe} Entwürfe, "
+          f"davon {urteil.gehalten} dokumentiert gehalten) · "
           f"{urteil.verlinkt} Artikel-Links")
     if urteil.sauber:
         print("✅ Jeder Live-Artikel, den ein Pillar bespricht, ist dort verlinkt – "
