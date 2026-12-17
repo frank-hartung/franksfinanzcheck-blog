@@ -1,6 +1,6 @@
 # Release-Scorecard – die Produktionswahrheit
 
-**Stand:** 2026-12-15 · **Modus:** kandidaten · **Engine:** `scripts/release_scorecard.py` · **SSOT:** `data/release_scorecard.yaml`
+**Stand:** 2026-12-17 · **Modus:** kandidaten · **Engine:** `scripts/release_scorecard.py` · **SSOT:** `data/release_scorecard.yaml`
 
 > Eine Zeile pro Artikel, acht Dimensionen, ein Wahrheitsort. Was hier rot ist, ist rot – nichts wird weggeklammert.
 
@@ -19,7 +19,7 @@
 
 | Technik | Quellen | Faktenalter | Affiliate-Integrität | Redundanz | YMYL-Risiko | menschliche Freigabe | nächste Überprüfung |
 |---|---|---|---|---|---|---|---|
-| ❌ blockiert | ✅ bestanden | ❌ blockiert | ✅ bestanden | ❌ blockiert | ✅ bestanden | ➖ nicht erforderlich | ❌ blockiert |
+| ❌ blockiert | ⚠️ warnung | ❌ blockiert | ✅ bestanden | ❌ blockiert | ✅ bestanden | ➖ nicht erforderlich | ❌ blockiert |
 
 ## Live-Bestand (Artikel für Artikel)
 
@@ -100,10 +100,10 @@
 | `2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen` | ✅ bestanden | ✅ bestanden | ✅ bestanden | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2027-01-07 | **freigabe-reif** |
 | `2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht` | ✅ bestanden | ✅ bestanden | ❌ blockiert | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2027-01-22 | **blockiert** |
 | `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` | ✅ bestanden | ✅ bestanden | ❌ blockiert | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2026-12-19 | **blockiert** |
-| `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` | ✅ bestanden | ✅ bestanden | ❌ blockiert | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2027-01-24 | **blockiert** |
+| `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` | ✅ bestanden | ✅ bestanden | ❌ blockiert | ✅ bestanden | ❌ blockiert | geprüft (kein Hochrisiko) | nicht erforderlich | 2027-01-24 | **blockiert** |
 | `2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem` | ✅ bestanden | ✅ bestanden | ❌ blockiert | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2026-12-14 (überfällig) | **blockiert** |
 | `2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten` | ✅ bestanden | ✅ bestanden | ❌ blockiert | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2026-12-14 (überfällig) | **blockiert** |
-| `2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck` | ⚠️ warnung | ✅ bestanden | ✅ bestanden | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2026-12-16 | **warnung** |
+| `2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck` | ⚠️ warnung | ✅ bestanden | ❌ blockiert | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2026-12-16 (überfällig) | **blockiert** |
 | `2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang` | ✅ bestanden | ✅ bestanden | ❌ blockiert | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2026-12-20 | **blockiert** |
 | `2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen` | ✅ bestanden | ✅ bestanden | ❌ blockiert | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2026-12-29 | **blockiert** |
 | `2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee` | ✅ bestanden | ✅ bestanden | ✅ bestanden | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2026-12-24 | **freigabe-reif** |
@@ -116,6 +116,7 @@
 | `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` | ✅ bestanden | ✅ bestanden | ❌ blockiert | ✅ bestanden | ✅ bestanden | geprüft (erhöht) | nicht erforderlich | 2027-01-06 | **blockiert** |
 | `2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten` | ✅ bestanden | ✅ bestanden | ✅ bestanden | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2026-12-24 | **freigabe-reif** |
 | `2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo` | ✅ bestanden | ✅ bestanden | ✅ bestanden | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2026-12-27 | **freigabe-reif** |
+| `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife` | ❌ blockiert | ⚠️ warnung | ❌ blockiert | ✅ bestanden | ❌ blockiert | geprüft (kein Hochrisiko) | nicht erforderlich | unbekannt (Erstrecherche ausstehend) (überfällig) | **blockiert** |
 
 ## Was blockiert – nach Prüfung, nicht nach Dimension
 
@@ -124,23 +125,26 @@ _Die Dimension sagt, wo es weh tut; der Check sagt, was zu tun ist. Besitz und E
 | Check | Dimension | Wirkung | Entscheidet | Artikel |
 |---|---|---|---|---|
 | **F4-fachbefund** | faktenalter | blockiert | Maschine (deterministisch/KI-Autopilot) | 39 |
+| **F1-faktenfrische** | faktenalter | blockiert | Maschine (deterministisch/KI-Autopilot) | 5 |
 | **T5-lesbarkeit** | technik | blockiert | Maschine (deterministisch/KI-Autopilot) | 4 |
-| **F1-faktenfrische** | faktenalter | blockiert | Maschine (deterministisch/KI-Autopilot) | 3 |
+| **T1w-zeichenlaenge-optimum** | technik | warnung | Maschine (deterministisch/KI-Autopilot) | 3 |
 | **RD1-duplikate** | redundanz | blockiert | Maschine (deterministisch/KI-Autopilot) | 2 |
-| **T1w-zeichenlaenge-optimum** | technik | warnung | Maschine (deterministisch/KI-Autopilot) | 2 |
+| **RD2-einzigartigkeit** | redundanz | blockiert | KI-Autopilot hält zurück (kein Handlungsbedarf) | 2 |
+| **T6-textverstaendnis** | technik | blockiert | Maschine (deterministisch/KI-Autopilot) | 2 |
+| **Q2-quellen-vorhanden** | quellen | warnung | Maschine (deterministisch/KI-Autopilot) | 1 |
 | **T1-zeichenlaenge** | technik | blockiert | Maschine (deterministisch/KI-Autopilot) | 1 |
-| **T6-textverstaendnis** | technik | blockiert | Maschine (deterministisch/KI-Autopilot) | 1 |
 
+- **RD2-einzigartigkeit** – Schließweg: scripts/check_uniqueness.py U1–U2 (via publish_gate.uniqueness_failures) · betroffen: `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar`, `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife`
 
 ## Offene Fachbefunde (F4) – in Arbeit beim KI-Autopiloten
 
-**361** offene Befunde auf **96** Seiten (live: 98 auf 39 Artikeln) · ältester **46 Tage** · Frist 14 Tage · über der Frist: **192**.
+**401** offene Befunde auf **98** Seiten (live: 111 auf 39 Artikeln) · ältester **48 Tage** · Frist 14 Tage · über der Frist: **193**.
 
 **Ein Prüfdatum schließt keinen Fachbefund.** F1 (Alter) und F4 (Inhalt) sind getrennte Verträge. Kein menschlicher Handlungsbedarf: `scripts/f4_autopilot.py` arbeitet die Befunde täglich ab (Workflow „Faktenfrische (Bestand)“) – Fortgeltung bei reiner Typografie, deterministische Prüfung, KI-Urteil mit Minimal-Korrektur ohne neue Zahlen oder Quellen. Jede Entscheidung steht fassungsgebunden im Ledger (`KI-Autopilot`); der Stand je Befund steht in `BEFUND-AKTE.md`.
 
-⚠️ **219 Befunde** wurden an einem älteren Text erhoben; der Text wurde seither geändert. Entschieden wird der HEUTIGE Text – genau das macht `--entscheiden` fassungsgebunden.
+⚠️ **211 Befunde** wurden an einem älteren Text erhoben; der Text wurde seither geändert. Entschieden wird der HEUTIGE Text – genau das macht `--entscheiden` fassungsgebunden.
 
-🔴 **Eskalation:** 192 Befunde sind älter als 14 Tage. Der KI-Autopilot nimmt Live-Artikel und die ältesten Befunde zuerst.
+🔴 **Eskalation:** 193 Befunde sind älter als 14 Tage. Der KI-Autopilot nimmt Live-Artikel und die ältesten Befunde zuerst.
 
 _Zusätzlich ist F1 (Faktenalter) blockiert – siehe Deckung unten. Beide Ursachen sind getrennt zu behandeln._
 
@@ -150,19 +154,19 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 
 | Kennzahl | Wert |
 |---|---|
-| Seiten im Bestand (Posts + Ratgeber) | 170 |
-| Fällig heute / überfällig | 19 / 10 |
-| Bedarf | 4,08 Prüfungen/Tag (28,5/Woche) |
-| Angebot | 19,00/Tag (Budget 19 × 1,00 Läufe/Tag) |
-| **Deckung** | **466 %** |
+| Seiten im Bestand (Posts + Ratgeber) | 173 |
+| Fällig heute / überfällig | 22 / 12 |
+| Bedarf | 4,14 Prüfungen/Tag (29,0/Woche) |
+| Angebot | 22,00/Tag (Budget 22 × 1,00 Läufe/Tag) |
+| **Deckung** | **531 %** |
 | Rückstand abgebaut | in 0 Tagen (Frist 7 Tage) |
-| Nächste Frist | `2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck` am 2026-12-16 (in 1 Tagen) |
-| Empfohlenes Budget | 19 je Lauf (Limit 23) |
+| Nächste Frist | `2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert` am 2026-12-18 (in 1 Tagen) |
+| Empfohlenes Budget | 22 je Lauf (Limit 23) |
 | Spitzentag (#1039) | ✅ mitgemessen (51 Bündeltage, kein Befund) |
 
 ✅ Deckung ausreichend: Der Takt kann den Bestand halten. Ein roter Faktenstand ist damit ein echter Inhaltsbefund (F4), kein Kadenz-Artefakt.
 
-## Blockierende Funde (42 Artikel)
+## Blockierende Funde (44 Artikel)
 
 ### `2026-08-10-dsl-wechselbonus-sichern` (blockiert, Risikoklasse standard)
 
@@ -174,7 +178,7 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 
 ### `2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026` (blockiert, Risikoklasse standard)
 
-- **F4-fachbefund** [faktenalter]: 30caa57be394afb62947 (luecke): Für den angeführten BDEW-Durchschnittspreis von 11,93 Cent/kWh fehlt in den Recherche-Fundstellen ein entsprechender Beleg.; 32a3ea879f2cf126b3a7 (luecke): Der Artikel lässt den in der Quelle explizit genannten Regulierungsrahmen der 'Unternehmenspflichten' unerwähnt, der für den Schutz der Verbraucher beim Anbieterwechsel zentral ist.; c583efe1ce02df3ca2d7 (luecke): Die im Artikel genannte Ersparnis-Berechnung der Bundesnetzagentur für Januar 2026 (360 €) wird durch die allgemeine Übersichtsseite der Behörde nicht gestützt.
+- **F4-fachbefund** [faktenalter]: 30caa57be394afb62947 (luecke): Für den angeführten BDEW-Durchschnittspreis von 11,93 Cent/kWh fehlt in den Recherche-Fundstellen ein entsprechender Beleg.; 32a3ea879f2cf126b3a7 (luecke): Der Artikel lässt den in der Quelle explizit genannten Regulierungsrahmen der 'Unternehmenspflichten' unerwähnt, der für den Schutz der Verbraucher beim Anbieterwechsel zentral ist.; 58c4402b0ff3bc45d5cc (luecke): Die genannten Sonderkündigungsrechte bei einseitiger Preiserhöhung werden in den bereitgestellten Quellen nicht behandelt.; 5a33a73fefff74aa0a57 (luecke): Keine Quelle aus den bereitgestellten URLs bestätigt die Pflicht zur ein‑monatigen Vorabinformation bei Preisänderungen für Haushaltskunden.; c583efe1ce02df3ca2d7 (luecke): Die im Artikel genannte Ersparnis-Berechnung der Bundesnetzagentur für Januar 2026 (360 €) wird durch die allgemeine Übersichtsseite der Behörde nicht gestützt.; d6ae25dfbe5a1b2f622d (luecke): Keine der angegebenen Quellen erklärt die Funktionsweise von Pakettarifen und die mögliche Verfall‑Risiken bei Unterverbrauch.
 
 ### `2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden` (blockiert, Risikoklasse standard)
 
@@ -186,8 +190,8 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 
 ### `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` (blockiert, Risikoklasse hoch)
 
-- **F1-faktenfrische** [faktenalter]: 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg
-- **F4-fachbefund** [faktenalter]: 5769c3c4a5d0d1633494 (praezision): Elementarschutz ist oft ein extra Baustein.; 7890acbc296922e688ac (praezision): Die Deklaration als "wichtigste Vergleichsregel" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.; 801e27d72e94324054bb (praezision): Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterereignissen.; a4bf64b9c8e925f6b4a1 (luecke): Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes; laut vzbv sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Elementarschäden wie Hochwasser und Starkregen versichert.; a68e23b0ffab97e91916 (luecke): Standard sind meist Feuer, Leitungswasser, Sturm und Hagel.; b0c9d35baec72cee98cf (luecke): Der relevante Regulierungsrahmen fehlt; der vzbv fordert aktuell eine gesetzliche Weiterentwicklung (Pflichtversicherung), um das wachsende finanzielle Risiko durch die Klimakrise abzufedern.; c05585d8490a00ed6a2d (luecke): Der Artikel versäumt es, die Klimakrise als Ursache für das steigende Risiko zu benennen; laut vzbv nimmt Extremwetter zu, was den Elementarschutz zur finanziellen Notwendigkeit macht.; cbe3541943b9f672a035 (luecke): Der relevante Regulierungsrahmen fehlt: Der vzbv fordert von der Bundesregierung eine Weiterentwicklung der im Koalitionsvertrag angekündigten Elementarschadenversicherung.; e123244a63264d09c1c0 (luecke): Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren versichert.
+- **F1-faktenfrische** [faktenalter]: 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg
+- **F4-fachbefund** [faktenalter]: 0b56f83262a9287aa88a (luecke): wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann; 271a1deaa6d916cbdf35 (luecke): alter Standardtarif ... 580 € | günstiger Basistarif ... 285 € | starker Tarif ... 395 € | teurer Filialtarif ... 735 €; 3079351263f58920fe35 (praezision): Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein; 3c00a2866c1ae39221a6 (luecke): Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Schutz gegen Elementarschäden wie Hochwasser oder Starkregen.; 3f2884379fc837769bc7 (praezision): Elementarschutz ist oft ein extra Baustein; 5769c3c4a5d0d1633494 (praezision): Elementarschutz ist oft ein extra Baustein.; 77f731c5501a6b8f3c6f (luecke): ohne Selbstbeteiligung | 420 € | 500 € Selbstbeteiligung | 380 € | 1.000 € Selbstbeteiligung | 340 €; 7890acbc296922e688ac (praezision): Die Deklaration als "wichtigste Vergleichsregel" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung von Naturgefahren.; 801e27d72e94324054bb (praezision): Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterereignissen.; 80b7cbed15a631a51e6a (praezision): Die Begründung für die Wichtigkeit des Schutzes sollte den direkten Zusammenhang mit der Klimakrise und der Zunahme von Extremwetterereignissen laut Verbraucherschutz nennen.; a4bf64b9c8e925f6b4a1 (luecke): Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes; laut vzbv sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Elementarschäden wie Hochwasser und Starkregen versichert.; a68e23b0ffab97e91916 (luecke): Standard sind meist Feuer, Leitungswasser, Sturm und Hagel.; b0c9d35baec72cee98cf (luecke): Der relevante Regulierungsrahmen fehlt; der vzbv fordert aktuell eine gesetzliche Weiterentwicklung (Pflichtversicherung), um das wachsende finanzielle Risiko durch die Klimakrise abzufedern.; c05585d8490a00ed6a2d (luecke): Der Artikel versäumt es, die Klimakrise als Ursache für das steigende Risiko zu benennen; laut vzbv nimmt Extremwetter zu, was den Elementarschutz zur finanziellen Notwendigkeit macht.; cbe3541943b9f672a035 (luecke): Der relevante Regulierungsrahmen fehlt: Der vzbv fordert von der Bundesregierung eine Weiterentwicklung der im Koalitionsvertrag angekündigten Elementarschadenversicherung.; e123244a63264d09c1c0 (luecke): Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren versichert.
 
 ### `2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen` (blockiert, Risikoklasse standard)
 
@@ -312,21 +316,26 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 
 ### `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` (blockiert, Risikoklasse standard)
 
-- **F4-fachbefund** [faktenalter]: cf60024b74a5e86b50c0 (luecke): Die statistische Aussage zur Preisgünstigkeit von Dienstag und Mittwoch ist eine Marktprognose ohne Beleg in der genannten Quelle.
+- **F4-fachbefund** [faktenalter]: 381dd90113dd1ee72f39 (praezision): Das Versprechen, 'alle Gebühren' auf Portalen zu sehen, ist ohne Messgröße unpräzise, da Portale systembedingt nur eine Marktauswahl zeigen.; 4483a81dd1c292034cd0 (praezision): Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ ohne messbare Daten oder konkrete Preisbeispiele.; 6f4b591e9cadb27adf49 (luecke): Bei der Erwähnung von Stornierungen durch Airlines fehlt der Hinweis auf den rechtlichen Rahmen (z. B. EU-Fluggastrechte).; cf60024b74a5e86b50c0 (luecke): Die statistische Aussage zur Preisgünstigkeit von Dienstag und Mittwoch ist eine Marktprognose ohne Beleg in der genannten Quelle.
 
 ### `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` (blockiert, Risikoklasse standard)
 
 - **F4-fachbefund** [faktenalter]: 05a80f9df75d17566a35 (praezision): Preiserhöhungen können trotz vertraglicher Bindung unzulässig sein, wie ein erfolgreiches Urteil gegen ExtraEnergie wegen unberechtigter Erhöhungen zeigt.; 294a7c7c900cfc2ad45e (praezision): Eine Preisgarantie bietet keine absolute Sicherheit; Anbieter wie 'grüüün' stellten trotz 10-jähriger Garantie die Belieferung kurzfristig ein.; 41a98db8e5c79ed64da6 (luecke): Die Markttransparenz wird regulatorisch durch die neue Festlegung HEDWIG der Bundesnetzagentur zur Erhebung von Energiemarktdaten gestützt.; bd24be597976801c89c2 (luecke): Die Unkenntnis über Tarifunterschiede ist ein quantifizierbares Marktrisiko: 49 % der Haushalte kennen den Unterschied zwischen Grundversorgung und Sondervertrag nicht.; c08b944bb13dd55b2193 (praezision): Erklärung, dass Ökostromtarif den Verbrauch Strom aus grünen Quellen zuordnet, aber nicht exakt liefert, ohne Quellenangabe; c5f8ad70e876aa5dc07d (praezision): Eine Preisgarantie schützt nicht vor plötzlicher Einstellung der Belieferung; der Anbieter 'grüüün' kündigte dies trotz 10-jähriger Garantie zum 31.10.2026 an (vzbv prüft Sammelklage).; e794266c45e96d579c02 (luecke): Die Markttransparenz wird Ende 2026 durch die neue HEDWIG-Festlegung der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten regulatorisch verschärft.; e8fda8bf680cbcccf982 (luecke): Aussage, dass im Jahr 2026 viele Zähler digital sind; eba3aa50dc083b67f7ed (praezision): Garantien schützen nicht faktisch vor Preissprüngen, da Anbieter (z. B. ExtraEnergie) unzulässige Erhöhungen vornahmen, die gerichtlich gestoppt werden mussten.; f4d56a75ae2d0043e372 (praezision): Preisgarantie‑Definitionen (Voll‑ vs. Nettopreisgarantie) ohne klare Quellenangabe; f51de60f63472dd2c3dc (luecke): Behauptung, dass Neukunden‑Boni meist nur im ersten Jahr gelten und danach die Preise stark steigen; f93c9b2ca81b485fbc4a (luecke): Die Relevanz der Aufklärung ist hoch, da laut vzbv-Gutachten 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht kennen.
+- **RD2-einzigartigkeit** [redundanz]: U1-PHRASEN: 8 gleiche 7-Wort-Phrasen mit 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife (z. B. „4k pruefpfad von franks fixkosten kompass so“) – ab 5 ist es Dopplung, Passage umschreiben
 
 ### `2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem` (blockiert, Risikoklasse standard)
 
-- **F1-faktenfrische** [faktenalter]: 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg
+- **F1-faktenfrische** [faktenalter]: 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg
 - **F4-fachbefund** [faktenalter]: b1a7022065cbd04a0da2 (luecke): Die Grundversorgung ist gesetzlich geregelt. Jeder Haushalt bekommt dort Gas.
 
 ### `2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten` (blockiert, Risikoklasse standard)
 
-- **F1-faktenfrische** [faktenalter]: 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg
+- **F1-faktenfrische** [faktenalter]: 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg
 - **F4-fachbefund** [faktenalter]: 44f5c5a9286b731dc6f3 (luecke): Seit 2021 gibt es eine neue Skala von A bis G; alte Bezeichnungen wie A+++ wurden abgeschafft.; 473ba166be861aa018e8 (praezision): Die besten Tarife findest du über unseren Partner‑Vergleich.; 567db5c17f67e9e010a9 (luecke): Der Strompreis liegt bei 0,40 € pro kWh.; cf3382a7c7895a57c72f (luecke): Ein alter Kühlschrank verbraucht 350 kWh pro Jahr, ein neues Gerät der Klasse A 100 kWh pro Jahr.; e7cc7f311e7496ef0a40 (praezision): Ein hocheffizientes Gerät der Klasse A kostet im Laden oft mehr als ein Modell der Kategorie C oder D.
+
+### `2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck` (blockiert, Risikoklasse standard)
+
+- **F1-faktenfrische** [faktenalter]: 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg
 
 ### `2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang` (blockiert, Risikoklasse standard)
 
@@ -340,93 +349,100 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 
 - **F4-fachbefund** [faktenalter]: 132f115281c0b3eeec27 (luecke): Der Hinweis, man habe meist nur zwei Wochen Zeit für die Kündigung, fehlt eine Quellenangabe.; 3089c1619ee4735513b4 (luecke): Der Artikel behauptet, ein Wechsel sei technisch sicher und ohne Unterbrechung der Versorgung möglich, liefert aber keinen Nachweis dafür.; bbe384d44dcda4d6e7ee (luecke): Es wird angegeben, dass viele Versorger den Preis nach dem ersten Jahr anheben, ohne dafür eine Quelle zu nennen.
 
-## Warnungen ohne Blockade (7 Artikel)
+### `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife` (blockiert, Risikoklasse standard)
+
+- **F1-faktenfrische** [faktenalter]: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg
+- **RD2-einzigartigkeit** [redundanz]: U1-PHRASEN: 8 gleiche 7-Wort-Phrasen mit 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar (z. B. „4k pruefpfad von franks fixkosten kompass so“) – ab 5 ist es Dopplung, Passage umschreiben
+- **T6-textverstaendnis** [technik]: R5-ABSATZ-HART: Absatz mit 7 Sätzen (Limit 6): Stell dir vor, du öffnest an einem grauen Dienstagnachmittag deinen Briefkasten. Zwischen …; R5-ABSATZ-HART: Absatz mit 8 Sätzen (Limit 6): Wer seine Fixkosten im Griff behalten will, muss die Details kennen. Es geht nicht nur dar…; R5-ABSATZ-HART: Absatz mit 7 Sätzen (Limit 6): Ein vorausschauender Blick hilft dir, böse Überraschungen zu vermeiden. Wenn du heute die …; R5-ABSATZ-HART: Absatz mit 7 Sätzen (Limit 6): Dabei solltest du die CO2-Bepreisung nicht vergessen. Diese steigt in den kommenden Jahren…; R5-ABSATZ-HART: Absatz mit 8 Sätzen (Limit 6): Wenn du dir einen neuen **Gastarif sichern** willst, achte auf die Details. Eine Garantie …
+
+## Warnungen ohne Blockade (6 Artikel)
 
 - `2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit` – T1w-zeichenlaenge-optimum: Zeichenlänge ueber-optimum (18809 Zeichen, Optimum 12.000–18.000)
 - `2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub` – T1w-zeichenlaenge-optimum: Zeichenlänge ueber-optimum (18252 Zeichen, Optimum 12.000–18.000)
 - `2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich` – T1w-zeichenlaenge-optimum: Zeichenlänge unter-optimum (10818 Zeichen, Optimum 12.000–18.000)
 - `2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler` – T1w-zeichenlaenge-optimum: Zeichenlänge ueber-optimum (20367 Zeichen, Optimum 12.000–18.000)
 - `2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen` – T1w-zeichenlaenge-optimum: Zeichenlänge unter-optimum (10477 Zeichen, Optimum 12.000–18.000)
-- `2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck` – T1w-zeichenlaenge-optimum: Zeichenlänge ueber-optimum (18151 Zeichen, Optimum 12.000–18.000)
 - `2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein` – T1w-zeichenlaenge-optimum: Zeichenlänge unter-optimum (11340 Zeichen, Optimum 12.000–18.000)
 
 ## Entwürfe – was vor dem Livegang noch offen ist
 
 | Artikel | Risikoklasse | Freigabe | Faktenstand | Nächste Prüfung |
 |---|---|---|---|---|
-| `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` | hoch | ausstehend | 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | unbekannt ⚠️ überfällig |
-| `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` | hoch | ausstehend | 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | unbekannt ⚠️ überfällig |
-| `2026-09-17-versicherung-update-was-sich-jetzt-fuer-dich-aendert` | hoch | ausstehend | frisch geprüft vor 16 Tagen (Intervall 30 Tage) | unbekannt ⚠️ überfällig |
-| `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen` | hoch | ausstehend | 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | unbekannt ⚠️ überfällig |
-| `2026-09-21-tierkrankenversicherung-hund-katze-kosten` | hoch | ausstehend | 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | unbekannt ⚠️ überfällig |
-| `2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten` | hoch | ausstehend | 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | unbekannt ⚠️ überfällig |
-| `2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich` | hoch | ausstehend | 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | unbekannt ⚠️ überfällig |
-| `2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag` | standard | nicht erforderlich | frisch geprüft vor 39 Tagen (Intervall 45 Tage) | 2026-12-21 |
-| `2026-09-29-konto-karten-update-was-sich-jetzt-fuer-dich-aendert` | standard | nicht erforderlich | frisch geprüft vor 34 Tagen (Intervall 45 Tage) | 2026-12-26 |
-| `2026-10-05-die-50-30-20-regel-einfach-erklaert` | standard | nicht erforderlich | frisch geprüft vor 71 Tagen (Intervall 90 Tage) | 2027-01-03 |
-| `2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert` | standard | nicht erforderlich | frisch geprüft vor 68 Tagen (Intervall 90 Tage) | 2027-01-06 |
-| `2026-10-07-notgroschen-aufbauen-wie-viel-reicht-wirklich` | standard | nicht erforderlich | frisch geprüft vor 27 Tagen (Intervall 45 Tage) | 2027-01-02 |
-| `2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert` | standard | nicht erforderlich | frisch geprüft vor 35 Tagen (Intervall 45 Tage) | 2026-12-25 |
-| `2026-10-09-7-gewohnheiten-fuer-finanzielle-freiheit` | standard | nicht erforderlich | frisch geprüft vor 16 Tagen (Intervall 45 Tage) | 2027-01-13 |
-| `2026-10-12-stromfresser-im-haushalt-entlarven` | standard | nicht erforderlich | frisch geprüft vor 16 Tagen (Intervall 45 Tage) | 2027-01-13 |
-| `2026-10-14-heizperiode-vorbereiten-im-spaetsommer` | standard | nicht erforderlich | frisch geprüft vor 8 Tagen (Intervall 30 Tage) | 2027-01-06 |
-| `2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert` | hoch | ausstehend | frisch geprüft vor 27 Tagen (Intervall 30 Tage) | unbekannt ⚠️ überfällig |
-| `2026-10-16-dns-server-aendern-fuer-schnelleres-internet` | standard | nicht erforderlich | frisch geprüft vor 56 Tagen (Intervall 90 Tage) | 2027-01-18 |
-| `2026-10-19-urlaubskasse-clever-aufbessern` | standard | nicht erforderlich | frisch geprüft vor 7 Tagen (Intervall 30 Tage) | 2027-01-07 |
-| `2026-10-21-mietwagen-fallen-im-urlaub-vermeiden` | standard | nicht erforderlich | frisch geprüft vor 28 Tagen (Intervall 30 Tage) | 2026-12-17 |
-| `2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen` | standard | nicht erforderlich | frisch geprüft vor 4 Tagen (Intervall 45 Tage) | 2027-01-25 |
-| `2026-10-26-gastarife-vergleichen-vor-dem-herbst` | standard | nicht erforderlich | frisch geprüft vor 16 Tagen (Intervall 30 Tage) | 2026-12-29 |
-| `2026-10-28-dsl-und-internet-flat-guenstig-sichern` | standard | nicht erforderlich | 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | 2026-12-14 ⚠️ überfällig |
-| `2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden` | erhoeht | nicht erforderlich | 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | 2026-12-15 |
-| `2026-11-02-last-minute-urlaubsangebote-sichern` | standard | nicht erforderlich | frisch geprüft vor 12 Tagen (Intervall 30 Tage) | 2027-01-02 |
-| `2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen` | standard | nicht erforderlich | frisch geprüft vor 9 Tagen (Intervall 30 Tage) | 2027-01-05 |
-| `2026-11-06-guenstige-fluege-fuer-den-spaetsommer-finden` | standard | nicht erforderlich | frisch geprüft vor 9 Tagen (Intervall 30 Tage) | 2027-01-05 |
-| `2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif` | erhoeht | nicht erforderlich | frisch geprüft vor 35 Tagen (Intervall 45 Tage) | 2026-12-25 |
-| `2026-11-11-kreditkarte-ohne-jahresgebuehr-die-besten-kostenlosen-karten` | erhoeht | nicht erforderlich | frisch geprüft vor 33 Tagen (Intervall 45 Tage) | 2026-12-27 |
-| `2026-11-13-heizoel-preise-2026-so-findest-du-den-optimalen-kaufzeitpu` | erhoeht | nicht erforderlich | frisch geprüft vor 12 Tagen (Intervall 30 Tage) | 2027-01-02 |
-| `2026-11-13-tagesgeld-und-zinsen-so-parkst-du-dein-geld-sicher` | erhoeht | nicht erforderlich | frisch geprüft vor 30 Tagen (Intervall 45 Tage) | 2026-12-30 |
-| `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt` | standard | nicht erforderlich | frisch geprüft vor 29 Tagen (Intervall 45 Tage) | 2026-12-31 |
-| `2026-11-16-e-auto-laden-so-senkst-du-deine-stromkosten` | erhoeht | nicht erforderlich | frisch geprüft vor 29 Tagen (Intervall 45 Tage) | 2026-12-31 |
-| `2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich` | standard | nicht erforderlich | frisch geprüft vor 29 Tagen (Intervall 45 Tage) | 2026-12-31 |
-| `2026-11-18-strom-sparen-im-haushalt-20-tipps-fuer-die-naechste-rechnung` | standard | nicht erforderlich | frisch geprüft vor 26 Tagen (Intervall 45 Tage) | 2027-01-03 |
-| `2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check` | standard | nicht erforderlich | frisch geprüft vor 25 Tagen (Intervall 45 Tage) | 2027-01-04 |
-| `2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026` | standard | nicht erforderlich | frisch geprüft vor 24 Tagen (Intervall 30 Tage) | 2026-12-21 |
-| `2026-11-22-strompreis-2026-herbst-check-fuer-deine-stromkosten` | standard | nicht erforderlich | frisch geprüft vor 8 Tagen (Intervall 30 Tage) | 2027-01-06 |
-| `2026-11-22-wertvolle-gebrauchte-moebel-finden-so-pruefst-du-qualitaet` | standard | nicht erforderlich | frisch geprüft vor 28 Tagen (Intervall 90 Tage) | 2027-02-15 |
-| `2026-11-23-photovoltaik-lohnt-sich-eine-solaranlage-2026` | standard | nicht erforderlich | frisch geprüft vor 22 Tagen (Intervall 45 Tage) | 2027-01-07 |
-| `2026-11-25-balkonkraftwerk-der-einfache-einstieg-in-die-solarenergie` | standard | nicht erforderlich | frisch geprüft vor 20 Tagen (Intervall 45 Tage) | 2027-01-09 |
-| `2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet` | standard | nicht erforderlich | frisch geprüft vor 20 Tagen (Intervall 45 Tage) | 2027-01-09 |
-| `2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed` | standard | nicht erforderlich | frisch geprüft vor 20 Tagen (Intervall 90 Tage) | 2027-02-23 |
-| `2026-11-27-festgeld-vs-tagesgeld-wo-gibt-es-die-besten-zinsen` | erhoeht | nicht erforderlich | frisch geprüft vor 18 Tagen (Intervall 45 Tage) | 2027-01-11 |
-| `2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes` | standard | nicht erforderlich | frisch geprüft vor 18 Tagen (Intervall 45 Tage) | 2027-01-11 |
-| `2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen` | erhoeht | nicht erforderlich | frisch geprüft vor 16 Tagen (Intervall 45 Tage) | 2027-01-13 |
-| `2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl` | standard | nicht erforderlich | frisch geprüft vor 15 Tagen (Intervall 45 Tage) | 2027-01-14 |
-| `2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt` | standard | nicht erforderlich | frisch geprüft vor 15 Tagen (Intervall 45 Tage) | 2027-01-14 |
-| `2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise` | standard | nicht erforderlich | frisch geprüft vor 15 Tagen (Intervall 30 Tage) | 2026-12-30 |
-| `2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt` | standard | nicht erforderlich | frisch geprüft vor 13 Tagen (Intervall 30 Tage) | 2027-01-01 |
-| `2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug` | erhoeht | nicht erforderlich | frisch geprüft vor 13 Tagen (Intervall 45 Tage) | 2027-01-16 |
-| `2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss` | standard | nicht erforderlich | frisch geprüft vor 11 Tagen (Intervall 90 Tage) | 2027-03-04 |
-| `2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt` | standard | nicht erforderlich | frisch geprüft vor 11 Tagen (Intervall 30 Tage) | 2027-01-03 |
-| `2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt` | erhoeht | nicht erforderlich | frisch geprüft vor 11 Tagen (Intervall 45 Tage) | 2027-01-18 |
-| `2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats` | standard | nicht erforderlich | frisch geprüft vor 8 Tagen (Intervall 45 Tage) | 2027-01-21 |
-| `2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich` | standard | nicht erforderlich | frisch geprüft vor 8 Tagen (Intervall 45 Tage) | 2027-01-21 |
-| `2026-12-07-stromtarif-fuer-waermepumpe-so-sparst-du-beim-heizen` | erhoeht | nicht erforderlich | frisch geprüft vor 7 Tagen (Intervall 30 Tage) | 2027-01-07 |
-| `2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken` | standard | nicht erforderlich | frisch geprüft vor 5 Tagen (Intervall 30 Tage) | 2027-01-09 |
-| `2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern` | erhoeht | nicht erforderlich | frisch geprüft vor 6 Tagen (Intervall 30 Tage) | 2027-01-08 |
-| `2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel` | standard | nicht erforderlich | frisch geprüft vor 3 Tagen (Intervall 90 Tage) | 2027-03-12 |
-| `2026-12-14-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich` | standard | nicht erforderlich | frisch geprüft vor 12 Tagen (Intervall 90 Tage) | 2027-03-03 |
-| `2026-12-14-depot-eroeffnen-worauf-anfaenger-2026-achten-sollten` | erhoeht | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
-| `2026-12-14-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich` | standard | nicht erforderlich | frisch geprüft vor 11 Tagen (Intervall 30 Tage) | 2027-01-03 |
-| `2026-12-14-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen` | standard | nicht erforderlich | frisch geprüft vor 13 Tagen (Intervall 45 Tage) | 2027-01-16 |
-| `2026-12-14-heizperiode-beginn-2026-warum-der-gas-check-im-oktober` | standard | nicht erforderlich | frisch geprüft vor 11 Tagen (Intervall 30 Tage) | 2027-01-03 |
-| `2026-12-14-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
-| `2026-12-14-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
-| `2026-12-14-kreditkarte-ohne-fremdwaehrungsgebuehr-2026` | erhoeht | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
-| `2026-12-14-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
-| `2026-12-14-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
-| `2026-12-14-stromspar-apps-so-findest-du-stromfresser-im-haushalt` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
-| `2026-12-14-vorrat-planen-leicht-gemacht-so-sparst-du-beim` | standard | nicht erforderlich | frisch geprüft vor 28 Tagen (Intervall 90 Tage) | 2027-02-15 |
-| `2026-12-14-wlan-verbessern-verstaerker-oder-mesh-was-passt` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
+| `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` | hoch | ausstehend | 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | unbekannt ⚠️ überfällig |
+| `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` | hoch | ausstehend | 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | unbekannt ⚠️ überfällig |
+| `2026-09-17-versicherung-update-was-sich-jetzt-fuer-dich-aendert` | hoch | ausstehend | frisch geprüft vor 18 Tagen (Intervall 30 Tage) | unbekannt ⚠️ überfällig |
+| `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen` | hoch | ausstehend | 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | unbekannt ⚠️ überfällig |
+| `2026-09-21-tierkrankenversicherung-hund-katze-kosten` | hoch | ausstehend | 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | unbekannt ⚠️ überfällig |
+| `2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten` | hoch | ausstehend | 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | unbekannt ⚠️ überfällig |
+| `2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich` | hoch | ausstehend | 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | unbekannt ⚠️ überfällig |
+| `2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag` | standard | nicht erforderlich | frisch geprüft vor 41 Tagen (Intervall 45 Tage) | 2026-12-21 |
+| `2026-09-29-konto-karten-update-was-sich-jetzt-fuer-dich-aendert` | standard | nicht erforderlich | frisch geprüft vor 36 Tagen (Intervall 45 Tage) | 2026-12-26 |
+| `2026-10-05-die-50-30-20-regel-einfach-erklaert` | standard | nicht erforderlich | frisch geprüft vor 73 Tagen (Intervall 90 Tage) | 2027-01-03 |
+| `2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert` | standard | nicht erforderlich | frisch geprüft vor 70 Tagen (Intervall 90 Tage) | 2027-01-06 |
+| `2026-10-07-notgroschen-aufbauen-wie-viel-reicht-wirklich` | standard | nicht erforderlich | frisch geprüft vor 29 Tagen (Intervall 45 Tage) | 2027-01-02 |
+| `2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert` | standard | nicht erforderlich | frisch geprüft vor 37 Tagen (Intervall 45 Tage) | 2026-12-25 |
+| `2026-10-09-7-gewohnheiten-fuer-finanzielle-freiheit` | standard | nicht erforderlich | frisch geprüft vor 18 Tagen (Intervall 45 Tage) | 2027-01-13 |
+| `2026-10-12-stromfresser-im-haushalt-entlarven` | standard | nicht erforderlich | frisch geprüft vor 18 Tagen (Intervall 45 Tage) | 2027-01-13 |
+| `2026-10-14-heizperiode-vorbereiten-im-spaetsommer` | standard | nicht erforderlich | frisch geprüft vor 10 Tagen (Intervall 30 Tage) | 2027-01-06 |
+| `2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert` | hoch | ausstehend | frisch geprüft vor 29 Tagen (Intervall 30 Tage) | unbekannt ⚠️ überfällig |
+| `2026-10-16-dns-server-aendern-fuer-schnelleres-internet` | standard | nicht erforderlich | frisch geprüft vor 58 Tagen (Intervall 90 Tage) | 2027-01-18 |
+| `2026-10-19-urlaubskasse-clever-aufbessern` | standard | nicht erforderlich | frisch geprüft vor 9 Tagen (Intervall 30 Tage) | 2027-01-07 |
+| `2026-10-21-mietwagen-fallen-im-urlaub-vermeiden` | standard | nicht erforderlich | 30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) | 2026-12-17 |
+| `2026-10-23-stromanbieter-wechseln-und-bis-zu-300-euro-sparen` | standard | nicht erforderlich | frisch geprüft vor 6 Tagen (Intervall 45 Tage) | 2027-01-25 |
+| `2026-10-26-gastarife-vergleichen-vor-dem-herbst` | standard | nicht erforderlich | frisch geprüft vor 18 Tagen (Intervall 30 Tage) | 2026-12-29 |
+| `2026-10-28-dsl-und-internet-flat-guenstig-sichern` | standard | nicht erforderlich | 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | 2026-12-14 ⚠️ überfällig |
+| `2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden` | erhoeht | nicht erforderlich | 47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) | 2026-12-15 ⚠️ überfällig |
+| `2026-11-02-last-minute-urlaubsangebote-sichern` | standard | nicht erforderlich | frisch geprüft vor 14 Tagen (Intervall 30 Tage) | 2027-01-02 |
+| `2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen` | standard | nicht erforderlich | frisch geprüft vor 11 Tagen (Intervall 30 Tage) | 2027-01-05 |
+| `2026-11-06-guenstige-fluege-fuer-den-spaetsommer-finden` | standard | nicht erforderlich | frisch geprüft vor 11 Tagen (Intervall 30 Tage) | 2027-01-05 |
+| `2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif` | erhoeht | nicht erforderlich | frisch geprüft vor 37 Tagen (Intervall 45 Tage) | 2026-12-25 |
+| `2026-11-11-kreditkarte-ohne-jahresgebuehr-die-besten-kostenlosen-karten` | erhoeht | nicht erforderlich | frisch geprüft vor 35 Tagen (Intervall 45 Tage) | 2026-12-27 |
+| `2026-11-13-heizoel-preise-2026-so-findest-du-den-optimalen-kaufzeitpu` | erhoeht | nicht erforderlich | frisch geprüft vor 14 Tagen (Intervall 30 Tage) | 2027-01-02 |
+| `2026-11-13-tagesgeld-und-zinsen-so-parkst-du-dein-geld-sicher` | erhoeht | nicht erforderlich | frisch geprüft vor 32 Tagen (Intervall 45 Tage) | 2026-12-30 |
+| `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt` | standard | nicht erforderlich | frisch geprüft vor 3 Tagen (Intervall 45 Tage) | 2027-01-28 |
+| `2026-11-16-e-auto-laden-so-senkst-du-deine-stromkosten` | erhoeht | nicht erforderlich | frisch geprüft vor 31 Tagen (Intervall 45 Tage) | 2026-12-31 |
+| `2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich` | standard | nicht erforderlich | frisch geprüft vor 3 Tagen (Intervall 45 Tage) | 2027-01-28 |
+| `2026-11-18-strom-sparen-im-haushalt-20-tipps-fuer-die-naechste-rechnung` | standard | nicht erforderlich | frisch geprüft vor 28 Tagen (Intervall 45 Tage) | 2027-01-03 |
+| `2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check` | standard | nicht erforderlich | frisch geprüft vor 3 Tagen (Intervall 45 Tage) | 2027-01-28 |
+| `2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026` | standard | nicht erforderlich | frisch geprüft vor 26 Tagen (Intervall 30 Tage) | 2026-12-21 |
+| `2026-11-22-strompreis-2026-herbst-check-fuer-deine-stromkosten` | standard | nicht erforderlich | frisch geprüft vor 10 Tagen (Intervall 30 Tage) | 2027-01-06 |
+| `2026-11-22-wertvolle-gebrauchte-moebel-finden-so-pruefst-du-qualitaet` | standard | nicht erforderlich | frisch geprüft vor 30 Tagen (Intervall 90 Tage) | 2027-02-15 |
+| `2026-11-23-photovoltaik-lohnt-sich-eine-solaranlage-2026` | standard | nicht erforderlich | frisch geprüft vor 24 Tagen (Intervall 45 Tage) | 2027-01-07 |
+| `2026-11-25-balkonkraftwerk-der-einfache-einstieg-in-die-solarenergie` | standard | nicht erforderlich | frisch geprüft vor 22 Tagen (Intervall 45 Tage) | 2027-01-09 |
+| `2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet` | standard | nicht erforderlich | frisch geprüft vor 3 Tagen (Intervall 45 Tage) | 2027-01-28 |
+| `2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed` | standard | nicht erforderlich | frisch geprüft vor 3 Tagen (Intervall 90 Tage) | 2027-03-14 |
+| `2026-11-27-festgeld-vs-tagesgeld-wo-gibt-es-die-besten-zinsen` | erhoeht | nicht erforderlich | frisch geprüft vor 20 Tagen (Intervall 45 Tage) | 2027-01-11 |
+| `2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes` | standard | nicht erforderlich | frisch geprüft vor 1 Tagen (Intervall 45 Tage) | 2027-01-30 |
+| `2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen` | erhoeht | nicht erforderlich | frisch geprüft vor 1 Tagen (Intervall 45 Tage) | 2027-01-30 |
+| `2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl` | standard | nicht erforderlich | frisch geprüft vor 17 Tagen (Intervall 45 Tage) | 2027-01-14 |
+| `2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt` | standard | nicht erforderlich | frisch geprüft vor 1 Tagen (Intervall 45 Tage) | 2027-01-30 |
+| `2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise` | standard | nicht erforderlich | frisch geprüft vor 17 Tagen (Intervall 30 Tage) | 2026-12-30 |
+| `2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt` | standard | nicht erforderlich | frisch geprüft vor 15 Tagen (Intervall 30 Tage) | 2027-01-01 |
+| `2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug` | erhoeht | nicht erforderlich | frisch geprüft vor 1 Tagen (Intervall 45 Tage) | 2027-01-30 |
+| `2026-12-04-glasfaserausbau-wann-lohnt-sich-der-anschluss` | standard | nicht erforderlich | frisch geprüft vor 13 Tagen (Intervall 90 Tage) | 2027-03-04 |
+| `2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt` | standard | nicht erforderlich | frisch geprüft vor 13 Tagen (Intervall 30 Tage) | 2027-01-03 |
+| `2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt` | erhoeht | nicht erforderlich | frisch geprüft vor 1 Tagen (Intervall 45 Tage) | 2027-01-30 |
+| `2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats` | standard | nicht erforderlich | frisch geprüft vor 10 Tagen (Intervall 45 Tage) | 2027-01-21 |
+| `2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich` | standard | nicht erforderlich | frisch geprüft vor 10 Tagen (Intervall 45 Tage) | 2027-01-21 |
+| `2026-12-07-stromtarif-fuer-waermepumpe-so-sparst-du-beim-heizen` | erhoeht | nicht erforderlich | frisch geprüft vor 9 Tagen (Intervall 30 Tage) | 2027-01-07 |
+| `2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken` | standard | nicht erforderlich | frisch geprüft vor 7 Tagen (Intervall 30 Tage) | 2027-01-09 |
+| `2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern` | erhoeht | nicht erforderlich | frisch geprüft vor 8 Tagen (Intervall 30 Tage) | 2027-01-08 |
+| `2026-12-11-dsl-wechselbonus-mitnehmen-so-klappt-der-anbieterwechsel` | standard | nicht erforderlich | frisch geprüft vor 5 Tagen (Intervall 90 Tage) | 2027-03-12 |
+| `2026-12-14-depot-eroeffnen-worauf-anfaenger-2026-achten-sollten` | erhoeht | nicht erforderlich | frisch geprüft vor 1 Tagen (Intervall 45 Tage) | 2027-01-30 |
+| `2026-12-16-bueroausstattung-diese-kosten-kannst-du-von-der-steuer-absetzen` | erhoeht | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
+| `2026-12-16-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich` | standard | nicht erforderlich | frisch geprüft vor 1 Tagen (Intervall 90 Tage) | 2027-03-16 |
+| `2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich` | erhoeht | nicht erforderlich | frisch geprüft vor 1 Tagen (Intervall 90 Tage) | 2027-03-16 |
+| `2026-12-16-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich` | standard | nicht erforderlich | frisch geprüft vor 1 Tagen (Intervall 30 Tage) | 2027-01-15 |
+| `2026-12-16-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen` | standard | nicht erforderlich | frisch geprüft vor 1 Tagen (Intervall 45 Tage) | 2027-01-30 |
+| `2026-12-16-heizperiode-beginn-2026-warum-der-gas-check-im-oktober` | standard | nicht erforderlich | frisch geprüft vor 13 Tagen (Intervall 30 Tage) | 2027-01-03 |
+| `2026-12-16-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
+| `2026-12-16-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
+| `2026-12-16-kreditkarte-ohne-fremdwaehrungsgebuehr-2026` | erhoeht | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
+| `2026-12-16-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
+| `2026-12-16-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
+| `2026-12-16-stromspar-apps-so-findest-du-stromfresser-im-haushalt` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
+| `2026-12-16-vorrat-planen-leicht-gemacht-so-sparst-du-beim` | standard | nicht erforderlich | frisch geprüft vor 30 Tagen (Intervall 90 Tage) | 2027-02-15 |
+| `2026-12-16-wlan-verbessern-verstaerker-oder-mesh-was-passt` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
 
 ## Ausnahmen (Falsch-Alarm-Protokoll)
 

@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
   "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
-  "erzeugt": "2026-12-14 21:30 UTC",
+  "erzeugt": "2026-12-16 15:39 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 45,
+    "grund": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 47,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": 0
+    "restlaufzeit": -2
   },
   "geo": {
     "punkte": 6,
@@ -57,32 +57,20 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig.",
-      "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig.",
+      "text": "Der Ratgeber verschweigt das enorme Ausmaß der Versicherungslücke; laut VZBV verfügen rund acht Millionen Wohngebäude in Deutschland über keinen Schutz gegen Naturgefahren.",
+      "stelle": "Meist fehlt gar nicht die Police. Das Problem steckt im Detail.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Der Markt ist in Bewegung. Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.",
-      "stelle": "Der Markt ist in Bewegung.\n\nNeue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.",
+      "text": "Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen, konkret die vom VZBV geforderte Weiterentwicklung der Elementarschadenversicherung gemäß Koalitionsvertrag.",
+      "stelle": "Ein umfassender Elementarschutz ist angesichts der klimatischen Veränderungen heute unverzichtbar.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)",
-      "stelle": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)",
-      "beleg": ""
-    },
-    {
-      "typ": "praezision",
-      "text": "Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht.",
-      "stelle": "Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht.",
-      "beleg": ""
-    },
-    {
-      "typ": "praezision",
-      "text": "Ein moderner Tarif fängt die ganze Summe auf.",
-      "stelle": "Ein moderner Tarif fängt die ganze Summe auf.",
+      "text": "Die pauschale Marktdaten-Aussage zu stabilen Preisen bei Mehrleistung ist unbelegt; die aktuelle Fundstelle betont hingegen das wachsende finanzielle Risiko durch die Klimakrise.",
+      "stelle": "Ein zeitgemäßer Vertrag mit besseren Leistungen ist oft nicht teurer als ein veralteter Altvertrag.",
       "beleg": ""
     }
   ],
@@ -91,5 +79,5 @@
   ],
   "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
   "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

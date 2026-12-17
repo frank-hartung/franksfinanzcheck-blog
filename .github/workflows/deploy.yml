@@ -1275,6 +1275,22 @@ jobs:
           fi
           python3 scripts/editorial_review_gate.py --published --strict
 
+      # STARTAUSWAHL-WACHE (Vorfall 15.12.2026, P0: Deploy tot)
+      # ------------------------------------------------------------
+      # Die Startseite referenziert vier Ratgeber fest in content/_index.md.
+      # Der YMYL-Rückhalt darüber setzt einen Live-Artikel auf draft: true –
+      # und ein `errorf` im Template brach daraufhin den gesamten Hugo-Build
+      # ab: kein Deploy, keine e2e-, keine Visual-Data-Prüfung. Die Template-
+      # Zeile überspringt die Karte jetzt (warnf), diese Wache ist die
+      # kuratierte Ebene: Sie ersetzt eine unauflösbare Karte durch den
+      # neuesten Live-Artikel derselben Pillar und bleibt ohne Ersatz rot
+      # (fail-closed). Selbsttest hart, damit eine kaputte Wache den Build
+      # nicht erst mordet.
+      - name: Startauswahl-Wache (vier Karten, ein Build)
+        run: |
+          python3 scripts/startauswahl_wache.py --selftest
+          python3 scripts/startauswahl_wache.py --fix
+
       # #1014: Erst NACH Publish-Gate, Auslieferungs-Isolation und YMYL-Bestand
       # steht der endgültige Live-Bestand fest. Das LCP-Manifest wird daraus
       # vor dem finalen Build erzeugt, damit neu veröffentlichte Artikel nicht

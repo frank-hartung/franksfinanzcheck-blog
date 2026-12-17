@@ -100,18 +100,74 @@ class QuellenGateTests(unittest.TestCase):
         fehlend, _ = pg.quellen_failures(["2026-11-13-gibt-es-nicht"])
         self.assertEqual({}, fehlend)
 
-    def test_kein_heiler_erfindet_quellen(self):
-        # Die Deckungswache muss die Regel als redaktionelle Ausnahme führen –
-        # ein Reserve-Heiler, der Belege ergänzt, wäre eine erfundene Quelle.
+    def test_quellenheiler_schreibt_nur_aus_dem_dossier(self):
+        """Die Regel ist gedeckt – aber der Heiler darf nichts erfinden (C15).
+
+        REPARATUR 14.12.2026 (Arena #1536): Die Regel galt bis dahin als
+        redaktionelle Ausnahme, obwohl `faktenfrische.py` (`fm_setze_quellen`)
+        in der Reserve-Kette läuft. Zwei Wahrheiten über dieselbe Regel sind
+        die Fehlerklasse, die der Deckungs-Vertrag verhindern will. Seitdem
+        steht sie in `REGEL_HEILER` – und der C15-Schutz liegt in der Art des
+        Heilers: Er schreibt ausschließlich aus dem Recherche-Dossier
+        (Allowlist, belegfähiger Treffer). Ohne Treffer bleibt der Kandidat
+        unverändert, und die Klasse `reserve_blocker_klassen` führt den Fund
+        als heilbaren Hold – nie als „unheilbar“ ausgemustert.
+        """
+        import reserve_finisher as fin
         import reserve_healer_coverage as rhc
 
         bericht = rhc.deckung()
         self.assertEqual([], bericht["luecken"], "Gate-Regel ohne Heiler")
         self.assertEqual([], bericht["tote_ausnahmen"], "Eintrag deckt nichts mehr")
-        ausnahmen = {e["regel"]: e["grund"] for e in bericht["ausnahmen"]}
-        self.assertIn("quellen_failures", ausnahmen)
-        self.assertIn("redaktionell", ausnahmen["quellen_failures"])
-        self.assertNotIn("quellen_failures", rhc.REGEL_HEILER)
+        self.assertIn("quellen_failures", rhc.REGEL_HEILER)
+        self.assertIn("faktenfrische.py", rhc.REGEL_HEILER["quellen_failures"])
+        # Der Heiler muss in der Kette UND mit grünem Wirkungsnachweis stehen –
+        # sonst verweigert `reserve_custody.rueckholbar()` den Fund (C25).
+        kette = {e[0] for e in fin.HEALER_CHAIN}
+        self.assertIn("faktenfrische.py", kette)
+        self.assertIn("faktenfrische.py", rhc.WIRKUNGS_PROBEN)
+        # C25: Erst mit dem Nachweis greift die Rückholung – ein heilbarer
+        # Fund ohne grünen Beweis darf den Vorrat nicht zurückholen.
+        import reserve_custody as cu
+
+        grund = ("Quellen-Gate nicht bestanden: Quellenbasis fehlt – "
+                 "veröffentlichte Ratgeber brauchen einen nicht-leeren "
+                 "`quellen:`-Block im Frontmatter (M4, #1146–#1204)")
+        zurueck, info = cu.rueckholbar(grund)
+        self.assertTrue(zurueck, info)
+        self.assertIn("faktenfrische.py", info["beweis"])
+
+    def test_unbenannte_sequence_zaehlt_als_beleg(self):
+        """YAML-Sequenz auf Schlüssel-Ebene ist eine Belegkette (#1536).
+
+        Der Live-Artikel `2026-08-26-kfz-versicherung-…` trägt drei Quellen in
+        genau dieser Form. Das Tor sagte „Quellenbasis fehlt“ – ein
+        falsch-negatives Tor blockiert einen korrekt belegten Artikel.
+        """
+        roh = (
+            "---\n"
+            "title: Kfz-Versicherung vergleichen\n"
+            "draft: false\n"
+            "quellen:\n"
+            "- id: Q1\n"
+            "  titel: Kfz-Versicherung überprüfen\n"
+            "  url: https://www.verbraucherzentrale.de/\n"
+            "- id: Q3\n"
+            "  titel: § 40 VVG\n"
+            "  url: https://www.gesetze-im-internet.de/vvg_2008/__40.html\n"
+            "faktencheck: '2026-11-19'\n"
+            "---\n"
+        )
+        self.assertTrue(pg.quellenbasis_vorhanden(roh))
+
+    def test_frontmatter_trennzeichen_ist_kein_listeneintrag(self):
+        """`---` darf nicht als Quellenzeile zählen (elfter Fall derselben Reparatur)."""
+        roh = "---\ntitle: X\nquellen:\n---\n"
+        self.assertFalse(pg.quellenbasis_vorhanden(roh))
+
+    def test_liste_mit_absatz_vor_dem_naechsten_schluessel(self):
+        roh = "---\nquellen:\n  - id: Q1\n\ntitle: X\n---\n"
+        self.assertTrue(pg.quellenbasis_vorhanden(roh))
 
     def test_regel_ist_im_gate_verdrahtet(self):
         # Ein Detektor ohne Verdrahtung wäre ein Bericht, keine Sperre.

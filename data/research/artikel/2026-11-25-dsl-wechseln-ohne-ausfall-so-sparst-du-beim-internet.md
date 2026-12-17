@@ -1,12 +1,12 @@
 # Faktenfrische: DSL wechseln ohne Ausfall: So sparst du beim Internet
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-25 14:52 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:15 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet/index.md`
 - **Themenwelt:** internet-dsl
-- **Fälligkeit:** Erstrecherche – noch nie faktengeprüft (Klasse: YMYL)
-- **GEO-Reife:** 4/6 (67 %)
+- **Fälligkeit:** frisch geprüft vor 19 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** DSL wechseln, Internet Anbieterwechsel, DSL tarifvergleich, Highspeed Internet, Router mieten oder kaufen, DSL wechseln ohne Ausfall, DSL, Glasfaser, Router, Mobilfunk, Breitband, Tarif
 - **Kanäle:** rss:heise online, web:bundesnetzagentur.de
 
@@ -25,15 +25,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b)
+Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Keine Quelle für die Aussage, dass die Versorgungssicherheit beim Anbieterwechsel gesetzlich garantiert ist. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
-- **luecke** – Fehlende Belegangabe, dass der neue Anbieter die Kündigung beim alten übernimmt. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
-- **luecke** – Keine Quelle für die Behauptung, dass nach 24 Monaten mit ein‑monatiger Frist gekündigt werden kann. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
-- **luecke** – Unbelegte Angabe, dass eine Unterbrechung gesetzlich auf einen Arbeitstag begrenzt ist. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
-- **praezision** – Pauschale 15 %‑Ersparnis‑Regel ohne Quellenangabe oder Modellkennzeichnung. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
+- **luecke** – Der Artikel nennt 'gesetzliche Regelungen', versäumt es aber, die Bundesnetzagentur als zuständige Aufsichtsbehörde für die Überwachung der Unternehmenspflichten im Telekommunikationsmarkt zu benennen.
+- **praezision** – Die gesetzliche Pflicht zur Weiterversorgung durch den alten Anbieter fällt unter die spezifischen Regulierungen der Breitbandversorgung, die im Artikel nicht konkret benannt werden.
 
 ## Offene GEO-Punkte
 
 - Belegkette im Frontmatter (`quellen:` → citation-Schema)
-- Sichtbares Prüfdatum (`faktencheck:`)

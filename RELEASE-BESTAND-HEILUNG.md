@@ -1,6 +1,6 @@
 # Release-Bestand – Selbstheilung
 
-**Stand:** 2026-12-14T22:24:04Z · **Status:** zurueckgerollt
+**Stand:** 2026-12-16T15:56:51Z · **Status:** zurueckgerollt
 
 Die Scorecard misst; dieser Lauf heilt nur die sichere, deterministische Teilmenge.
 Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird vollständig zurückgerollt.
@@ -13,12 +13,10 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 ## Übergabe an Redaktion/Fachwache
 
 - `2026-08-10-dsl-wechselbonus-sichern` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
-- `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` (F1-faktenfrische, F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
-- `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` (F1-faktenfrische, F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` (F1-faktenfrische, F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-26-handytarif-vergleichen-2026-guenstige-tarife` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
@@ -31,7 +29,6 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
-- `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen` (F1-faktenfrische, F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
@@ -49,6 +46,7 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem` (F1-faktenfrische, F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten` (F1-faktenfrische, F4-fachbefund): kein sicherer deterministischer Bestandsheiler
+- `2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck` (F1-faktenfrische): kein sicherer deterministischer Bestandsheiler
 - `2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler

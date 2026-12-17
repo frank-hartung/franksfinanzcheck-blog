@@ -26,3 +26,4 @@ startauswahl:
 # /page/2/–/page/4/ als echte Seiten. Ein Alias auf dieselbe URL
 # bricht `hugo --minify` hart ab.
 ---
+

@@ -1,18 +1,8 @@
 {
- "stand": "2026-12-15T01:40:42.702138+02:00",
+ "stand": "2026-12-16T18:28:59.275299+02:00",
  "rankings": [
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Elementarschadenversicherung",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -143,6 +133,16 @@
   },
   {
    "anfrage": "Essensplan Woche",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Existenzgründer Versicherung",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,

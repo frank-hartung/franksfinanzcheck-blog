@@ -1,9 +1,9 @@
-generated_at: '2026-12-14T20:00:06Z'
-start_date: '2026-12-15'
+generated_at: '2026-12-17T10:32:11Z'
+start_date: '2026-12-18'
 cadence: Mo/Mi/Fr · 2–3 Artikel/Tag (DAUERVORGABE)
 slots:
-- date: '2026-12-16'
-  weekday: Wed
+- date: '2026-12-18'
+  weekday: Fri
   slot: 1
   topic: 'Grundversorgung raus: So entkommst du dem teuersten Stromtarif'
   pillar: strom-sparen
@@ -15,15 +15,15 @@ slots:
 
     - [evergreen] Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler noch lohnt
 
-    - [niche_hook] Stromtarif für Wärmepumpe: So sparst du beim Heizen
+    - [niche_hook] Strompreis im Herbst 2026: Jetzt wechseln oder warten?
 
     - [pain_point] Im Herbst flattern die meisten Strom-Nachzahlungen ins Haus – oft
     merken Haushalte erst dann, dass ihr Tarif zu teuer geworden ist.
 
     - [pain_point] Der erste Gas-Abschlag nach einer Preisanpassung fällt oft deutlich
     höher aus als erwartet – der Schock kommt mit der Heizperiode.'
-- date: '2026-12-18'
-  weekday: Fri
+- date: '2026-12-21'
+  weekday: Mon
   slot: 2
   topic: 'Ökostrom wechseln: Günstig und seriös im Vergleich'
   pillar: strom-sparen
@@ -46,104 +46,10 @@ slots:
     - [trending] Zwischen variablen Tarifen und Festpreisverträgen gibt es 2026 wieder
     größere Preisunterschiede – pauschale Empfehlungen greifen hier zu kurz, es kommt
     auf den eigenen Verbrauch an.'
-- date: '2026-12-21'
-  weekday: Mon
-  slot: 3
-  topic: 'Kfz-Versicherung wechseln zum 1. Januar: Diese Fristen gelten'
-  pillar: versicherungen
-  source: campaign:kfz-wechselsaison-2027
-  campaign: kfz-wechselsaison-2027
-  cta: Jetzt Kfz-Versicherung vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
-
-    - [news] Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende
-    – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
-    statt sie automatisch zu verlängern.
-
-    - [trending] Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende
-    – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
-    statt sie automatisch zu verlängern.
-
-    - [pain_point] Policen werden automatisch verlängert und Jahr für Jahr teurer
-    – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.
-
-    - [news] Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das
-    erstbeste Ergebnis nimmt, lässt oft bares Geld liegen.'
 - date: '2026-12-23'
   weekday: Wed
-  slot: 4
-  topic: 'Jahresrückblick Versicherungen: Diese Policen prüfst du im Dezember'
-  pillar: versicherungen
-  source: campaign:kfz-wechselsaison-2027
-  campaign: kfz-wechselsaison-2027
-  cta: Jetzt Kfz-Versicherung vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
-
-    - [pain_point] Policen werden automatisch verlängert und Jahr für Jahr teurer
-    – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.
-
-    - [news] Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende
-    – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
-    statt sie automatisch zu verlängern.
-
-    - [trending] Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende
-    – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
-    statt sie automatisch zu verlängern.
-
-    - [news] Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das
-    erstbeste Ergebnis nimmt, lässt oft bares Geld liegen.'
-- date: '2026-12-25'
-  weekday: Fri
-  slot: 5
-  topic: 'Jahresabschluss-Check: Diese 4 Versicherungen solltest du im Dezember kündigen'
-  pillar: versicherungen
-  source: topics
-  campaign: kfz-wechselsaison-2027
-  cta: Jetzt Kfz-Versicherung vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
-
-    - [news] Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende
-    – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
-    statt sie automatisch zu verlängern.
-
-    - [trending] Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende
-    – ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
-    statt sie automatisch zu verlängern.
-
-    - [pain_point] Policen werden automatisch verlängert und Jahr für Jahr teurer
-    – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.
-
-    - [news] Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das
-    erstbeste Ergebnis nimmt, lässt oft bares Geld liegen.'
-- date: '2026-12-28'
-  weekday: Mon
-  slot: 6
-  topic: Günstige Kreditkarten für den Alltag finden
-  pillar: konto-karten
-  source: topics
-  campaign: null
-  cta: Jetzt bei CHECK24 vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
-
-    - [pain_point] Kontoführungsgebühren steigen oft schleichend – wer nicht jährlich
-    vergleicht, zahlt für Leistungen, die es anderswo gratis gibt.
-
-    - [evergreen] Kostenloses Girokonto ohne Gebühren finden
-
-    - [pain_point] Kreditkarten mit Gebühren und Fremdwährungsentgelt fressen im Urlaub
-    unbemerkt Geld – ein Kostenvergleich lohnt sich vor jeder Reise.
-
-    - [trending] Kontoführungsgebühren und Bedingungen für kostenlose Girokonten ändern
-    sich bei vielen Banken deutlich häufiger als früher – ein Vergleich lohnt sich
-    inzwischen öfter als nur beim Kontowechsel.'
-- date: '2026-12-30'
-  weekday: Wed
-  slot: 7
-  topic: 'Reparatur statt Wegwerfen: Wann sich das noch rechnet'
+  slot: 3
+  topic: Die Vorteile von Frugalismus für dein Finanzbudget
   pillar: frugalismus
   source: topics
   campaign: null
@@ -158,32 +64,11 @@ slots:
     - [pain_point] Frugalismus wird oft als reiner Verzicht missverstanden – dabei
     geht es um bewussten Konsum, nicht um Askese.
 
-    - [evergreen] Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler noch lohnt'
-- date: '2027-01-01'
+    - [niche_hook] Die richtige Absicherung für dein Haus'
+- date: '2026-12-25'
   weekday: Fri
-  slot: 8
-  topic: '5G-Router als DSL-Ersatz: Für wen sich der Wechsel lohnt'
-  pillar: internet-dsl
-  source: topics
-  campaign: null
-  cta: Jetzt bei CHECK24 vergleichen
-  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
-    Fakten erfinden):
-
-    - [trending] Beim Internet-Tarif zahlen viele Haushalte für mehr Bandbreite, als
-    sie im Alltag tatsächlich nutzen – ein realistischer Bedarfscheck spart oft mehr
-    als der reine Anbieterwechsel.
-
-    - [pain_point] Viele zahlen für Internet-Bandbreite, die sie nie nutzen – die
-    Rechnung bleibt hoch, der Speed trotzdem mau.
-
-    - [evergreen] Router-Position optimieren: Mehr Empfang ohne neues Gerät
-
-    - [viral_outlier] Den richtigen DSL-Tarif finden: Geschwindigkeit richtig wählen'
-- date: '2027-01-04'
-  weekday: Mon
-  slot: 9
-  topic: Energiekosten im Haushalt senken mit Smart-Home-Geräten
+  slot: 4
+  topic: Energiekosten senken mit intelligenten Heizsystemen
   pillar: strom-sparen
   source: topics
   campaign: winter-energie-2026-27
@@ -194,36 +79,120 @@ slots:
     - [pain_point] Der erste Gas-Abschlag nach einer Preisanpassung fällt oft deutlich
     höher aus als erwartet – der Schock kommt mit der Heizperiode.
 
-    - [viral_outlier] Stromfresser im Haushalt entlarven: Die 5 größten Energiediebe
+    - [niche_hook] Zweite Welle Gaspreis-Anpassung: Jetzt sichern
 
-    - [niche_hook] Heizperiode vorbereiten im Spätsommer
+    - [pain_point] Im Herbst flattern die meisten Strom-Nachzahlungen ins Haus – oft
+    merken Haushalte erst dann, dass ihr Tarif zu teuer geworden ist.
 
-    - [niche_hook] Stromtarif für Wärmepumpe: So sparst du beim Heizen'
-- date: '2027-01-06'
-  weekday: Wed
-  slot: 10
-  topic: 'Gemeinschaftskonto für Paare: So teilt ihr Kosten fair'
-  pillar: konto-karten
+    - [news] Im Herbst und Winter flattern die meisten Nachzahlungen der Energieversorger
+    ins Haus – der beste Zeitpunkt für einen Tarifcheck ist aber schon vorher.'
+- date: '2026-12-28'
+  weekday: Mon
+  slot: 5
+  topic: Die 50-30-20-Regel einfach erklärt
+  pillar: frugalismus
   source: topics
   campaign: null
   cta: Jetzt bei CHECK24 vergleichen
   research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
     Fakten erfinden):
 
-    - [pain_point] Kontoführungsgebühren steigen oft schleichend – wer nicht jährlich
-    vergleicht, zahlt für Leistungen, die es anderswo gratis gibt.
+    - [evergreen] 5 einfache Frugalismus-Tricks für den Alltag
 
-    - [trending] Kontoführungsgebühren und Bedingungen für kostenlose Girokonten ändern
-    sich bei vielen Banken deutlich häufiger als früher – ein Vergleich lohnt sich
-    inzwischen öfter als nur beim Kontowechsel.
+    - [viral_outlier] Frugalismus-Tipps: Mehr Freiheit durch klugen Verzicht
 
-    - [evergreen] Kostenloses Girokonto ohne Gebühren finden
+    - [pain_point] Frugalismus wird oft als reiner Verzicht missverstanden – dabei
+    geht es um bewussten Konsum, nicht um Askese.
 
-    - [viral_outlier] Haushaltsbuch führen: App, Excel oder Papier?'
+    - [pain_point] Im Herbst flattern die meisten Strom-Nachzahlungen ins Haus – oft
+    merken Haushalte erst dann, dass ihr Tarif zu teuer geworden ist.'
+- date: '2026-12-30'
+  weekday: Wed
+  slot: 6
+  topic: 'Risikolebensversicherung für Familien: Die richtige Summe finden'
+  pillar: versicherungen
+  source: topics
+  campaign: null
+  cta: Jetzt bei CHECK24 vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [niche_hook] Die richtige Absicherung für dein Haus
+
+    - [pain_point] Policen werden automatisch verlängert und Jahr für Jahr teurer
+    – wer nie vergleicht, zahlt für alte Verträge deutlich zu viel.
+
+    - [evergreen] Günstige Reiseversicherungen für den Urlaub vergleichen
+
+    - [pain_point] Viele unterschätzen, was Hausrat im Ernstfall wirklich kostet –
+    oder zahlen umgekehrt für überhöhte Summen ohne Prüfung.'
+- date: '2027-01-01'
+  weekday: Fri
+  slot: 7
+  topic: 'Störung beim Internetanbieter: Diese Rechte hast du'
+  pillar: internet-dsl
+  source: topics
+  campaign: null
+  cta: Jetzt bei CHECK24 vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [pain_point] Funklöcher in Wohnung oder Homeoffice nerven täglich – oft liegt
+    es nicht am Anbieter, sondern an Router und WLAN-Aufbau.
+
+    - [trending] Beim Internet-Tarif zahlen viele Haushalte für mehr Bandbreite, als
+    sie im Alltag tatsächlich nutzen – ein realistischer Bedarfscheck spart oft mehr
+    als der reine Anbieterwechsel.
+
+    - [evergreen] Router-Position optimieren: Mehr Empfang ohne neues Gerät
+
+    - [pain_point] Viele zahlen für Internet-Bandbreite, die sie nie nutzen – die
+    Rechnung bleibt hoch, der Speed trotzdem mau.'
+- date: '2027-01-04'
+  weekday: Mon
+  slot: 8
+  topic: 'Vorratsplanung im Haushalt: So kaufst du seltener und günstiger ein'
+  pillar: frugalismus
+  source: topics
+  campaign: null
+  cta: Jetzt bei CHECK24 vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [evergreen] 5 einfache Frugalismus-Tricks für den Alltag
+
+    - [viral_outlier] Frugalismus-Tipps: Mehr Freiheit durch klugen Verzicht
+
+    - [pain_point] Frugalismus wird oft als reiner Verzicht missverstanden – dabei
+    geht es um bewussten Konsum, nicht um Askese.
+
+    - [trending] Ein jährlicher Vertrags-Check – Strom, Versicherung, Konto, Internet
+    an einem Nachmittag – deckt erfahrungsgemäß mehr Sparpotenzial auf als einzelne
+    spontane Wechsel übers Jahr verteilt.'
+- date: '2027-01-06'
+  weekday: Wed
+  slot: 9
+  topic: 'Router-Sicherheit: So schützt du dein Heimnetzwerk in 15 Minuten'
+  pillar: internet-dsl
+  source: topics
+  campaign: null
+  cta: Jetzt bei CHECK24 vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [evergreen] Router-Position optimieren: Mehr Empfang ohne neues Gerät
+
+    - [pain_point] Funklöcher in Wohnung oder Homeoffice nerven täglich – oft liegt
+    es nicht am Anbieter, sondern an Router und WLAN-Aufbau.
+
+    - [pain_point] Viele zahlen für Internet-Bandbreite, die sie nie nutzen – die
+    Rechnung bleibt hoch, der Speed trotzdem mau.
+
+    - [viral_outlier] Den richtigen DSL-Tarif finden: Geschwindigkeit richtig wählen'
 - date: '2027-01-08'
   weekday: Fri
-  slot: 11
-  topic: 'Interrail und Bahncard: Günstig mit dem Zug durch Europa'
+  slot: 10
+  topic: 'Auslandskrankenversicherung für Familien: Was sie kosten darf'
   pillar: mietwagen
   source: topics
   campaign: null
@@ -231,18 +200,19 @@ slots:
   research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
     Fakten erfinden):
 
+    - [evergreen] Flugverspätung: So bekommst du deine Entschädigung
+
     - [pain_point] Mietwagen-Buchungen mit hoher Kaution und versteckten Zusatzgebühren
     verderben die Urlaubskasse – die Fallen liegen im Kleingedruckten.
 
     - [viral_outlier] Spätsommer-Schnäppchen: Mietwagen jetzt günstig buchen
 
-    - [niche_hook] Mietwagen-Fallen im Urlaub vermeiden
-
-    - [evergreen] Flugverspätung: So bekommst du deine Entschädigung'
+    - [pain_point] Viele zahlen für Internet-Bandbreite, die sie nie nutzen – die
+    Rechnung bleibt hoch, der Speed trotzdem mau.'
 - date: '2027-01-11'
   weekday: Mon
-  slot: 12
-  topic: Günstigen Ratenkredit mit Bestzins sichern
+  slot: 11
+  topic: 'Weihnachtsgeld klug einsetzen: Tilgen, sparen oder genießen?'
   pillar: konto-karten
   source: topics
   campaign: null
@@ -252,12 +222,30 @@ slots:
 
     - [evergreen] Kostenloses Girokonto ohne Gebühren finden
 
-    - [pain_point] Kreditkarten mit Gebühren und Fremdwährungsentgelt fressen im Urlaub
-    unbemerkt Geld – ein Kostenvergleich lohnt sich vor jeder Reise.
-
-    - [trending] Bei Tagesgeld und Zinsangeboten lohnt sich aktuell besonders der
-    genaue Blick auf Lockangebote mit befristeten Neukunden-Zinsen, die nach wenigen
-    Monaten wieder fallen.
+    - [viral_outlier] Haushaltsbuch führen: App, Excel oder Papier?
 
     - [pain_point] Kontoführungsgebühren steigen oft schleichend – wer nicht jährlich
-    vergleicht, zahlt für Leistungen, die es anderswo gratis gibt.'
+    vergleicht, zahlt für Leistungen, die es anderswo gratis gibt.
+
+    - [pain_point] Kreditkarten mit Gebühren und Fremdwährungsentgelt fressen im Urlaub
+    unbemerkt Geld – ein Kostenvergleich lohnt sich vor jeder Reise.'
+- date: '2027-01-13'
+  weekday: Wed
+  slot: 12
+  topic: 'Gäste-WLAN einrichten: So trennst du Besuch vom eigenen Netz'
+  pillar: internet-dsl
+  source: topics
+  campaign: null
+  cta: Jetzt bei CHECK24 vergleichen
+  research_brief: 'TAGES-RECHERCHE (relevante Signale – als ANREGUNG nutzen, keine
+    Fakten erfinden):
+
+    - [evergreen] Router-Position optimieren: Mehr Empfang ohne neues Gerät
+
+    - [pain_point] Funklöcher in Wohnung oder Homeoffice nerven täglich – oft liegt
+    es nicht am Anbieter, sondern an Router und WLAN-Aufbau.
+
+    - [pain_point] Viele zahlen für Internet-Bandbreite, die sie nie nutzen – die
+    Rechnung bleibt hoch, der Speed trotzdem mau.
+
+    - [viral_outlier] Den richtigen DSL-Tarif finden: Geschwindigkeit richtig wählen'

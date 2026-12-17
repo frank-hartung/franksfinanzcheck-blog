@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
   "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
-  "erzeugt": "2026-12-14 21:30 UTC",
+  "erzeugt": "2026-12-16 15:39 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 45,
+    "grund": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 47,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": 0
+    "restlaufzeit": -2
   },
   "geo": {
     "punkte": 6,
@@ -57,31 +57,31 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Schutz kostet nur wenige Euro im Monat.",
+      "text": "Der Schutz kostet nur wenige Euro im Monat – keine Quelle angegeben, Preisangaben fehlen.",
       "stelle": "Der Schutz kostet nur wenige Euro im Monat.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr).",
+      "text": "Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen – keine Belegangabe.",
+      "stelle": "Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Empfohlen werden heute oft 50 Mio. Euro oder mehr als Deckungssumme – unbelegt.",
       "stelle": "Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr)",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Schlüsselverlust kann Kosten von ca. 3.000 € bis 15.000 € verursachen.",
+      "text": "Kosten für Schlüsselverlust von ca. 3.000 € bis 15.000 € werden genannt, jedoch ohne Quelle.",
       "stelle": "Eine elektronische Schließanlage ist teuer. In einem großen Haus kann der Tausch Kosten von ca. 3.000 € bis 15.000 € verursachen.",
       "beleg": ""
     },
     {
-      "typ": "praezision",
-      "text": "Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung.",
-      "stelle": "Die Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung.",
-      "beleg": ""
-    },
-    {
       "typ": "luecke",
-      "text": "Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich.",
+      "text": "Preis von 4 bis 8 € im Monat für guten Schutz wird angegeben, jedoch nicht belegt.",
       "stelle": "Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich.",
       "beleg": ""
     }
@@ -91,5 +91,5 @@
   ],
   "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
   "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
 }

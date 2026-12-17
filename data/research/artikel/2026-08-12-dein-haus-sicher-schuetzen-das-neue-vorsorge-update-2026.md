@@ -1,11 +1,11 @@
 # Faktenfrische: Dein Haus sicher schützen: Das neue Vorsorge-Update 2026
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:30 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:39 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Dein Haus sicher schützen, Hausversicherung, Hausratversicherung, Elementarschadenversicherung, Wohngebäudeversicherung, Unterversicherung vermeiden, Vorsorge-Update, Haus Schutz Kosten, Versicherung, Beitrag, Police, Schaden
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -28,13 +28,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b)
+Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **luecke** – Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig.
-- **luecke** – Der Markt ist in Bewegung. Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.
-- **luecke** – Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)
-- **praezision** – Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht.
-- **praezision** – Ein moderner Tarif fängt die ganze Summe auf.
+- **luecke** – Der Ratgeber verschweigt das enorme Ausmaß der Versicherungslücke; laut VZBV verfügen rund acht Millionen Wohngebäude in Deutschland über keinen Schutz gegen Naturgefahren.
+- **luecke** – Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen, konkret die vom VZBV geforderte Weiterentwicklung der Elementarschadenversicherung gemäß Koalitionsvertrag.
+- **luecke** – Die pauschale Marktdaten-Aussage zu stabilen Preisen bei Mehrleistung ist unbelegt; die aktuelle Fundstelle betont hingegen das wachsende finanzielle Risiko durch die Klimakrise.
 
 ## Offene GEO-Punkte
 

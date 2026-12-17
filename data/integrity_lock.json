@@ -1,14 +1,14 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-14T11:41:38.065756+00:00",
-  "head": "2963e46",
+  "signed_at": "2026-12-15T15:47:01.697886+00:00",
+  "head": "f83e02d",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
     "data/skill_lizenzen.json": "ec409974a58cc6d13f376916f756508de26d3ebe8202b2857d4d00f5558af254",
     "data/skill_portfolio.yaml": "00311eb5596be09dcf96d894d9b08b46c64ca46e2da5bf3385dfe8e5ac6277d8",
     "hugo.toml": "a8070d8aefb588ed9178aa4fa3eb86751a0c9d410070bcd17960e156ee5f4733",
-    "layouts/_default/_markup/render-link.html": "9a86a24714a88557ea49d065f1edbd203688fa0798e70e8bd08a15a1b1a86b3c",
+    "layouts/_default/_markup/render-link.html": "fed007e02c5f3a135f436e5db2253e31a79a870ad234731477092f7eb52619f7",
     "layouts/_partials/affiliate_anchor_attrs.html": "8a39d9c76656f2df3486520f774412ed8cbc5ba7e578af442ecede528ffaa1be",
     "layouts/_partials/affiliate_ziele_data.html": "1cffa1279f9dafbf08e5a128546a83a9a5cc3a6918479b01b7612a08a4ac0822",
     "layouts/_partials/cover.html": "228417ac5c75819aae2bbd42f1e7d8dfca945d76455b979baa44cf9025fa8c6b",
@@ -59,34 +59,9 @@
     "static/images/brand/logo-light.svg": "fbcf9f4d3c82eb10a4b600ac027ee61afb7dae4a2cef04fe5a7b71fd100fadd4",
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
-  "files_sha256": "783c7cc7e7e188f166d8132ac3c845d3da411210863f2fa8dfc22ad4525deca0",
-  "audit_start_sha256": "45cc368db1db43359ebd781ea3c2f5e3d4e269b72d3d23b39972f9e53e83a301",
+  "files_sha256": "e57d93f840bf104adea1097cecca9b9bd685d73f097b0d09ab5c7b5ec2f612ec",
+  "audit_start_sha256": "8a3769d732aeb7ae79af5ef08c7ddfe449de1e62cbb15c90374fe6443afbfc50",
   "audit": [
-    {
-      "date": "2026-11-14",
-      "art": "set-current",
-      "head": "389d4c8",
-      "geaendert": [
-        "scripts/generate_covers.py"
-      ],
-      "herkunft": [
-        {
-          "pfad": "scripts/generate_covers.py",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "389d4c8",
-              "datum": "2026-11-14",
-              "betreff": "governance(spam-schutz): Status aktualisiert"
-            }
-          ],
-          "commits_art": "letzte-commits"
-        }
-      ],
-      "files_sha256": "513c07e546237c98807ffe8d53e21eed0e1015703623b019101a7def58b461ca",
-      "prev_sha256": null
-    },
     {
       "date": "2026-11-14",
       "art": "set-current",
@@ -110,7 +85,7 @@
         }
       ],
       "files_sha256": "f4520b7af0485112176f245b5aa805285b3f8346acef62d2f28cebf4626f4f95",
-      "prev_sha256": "45cc368db1db43359ebd781ea3c2f5e3d4e269b72d3d23b39972f9e53e83a301"
+      "prev_sha256": null
     },
     {
       "date": "2026-11-23",
@@ -387,8 +362,33 @@
           "commits_art": "letzte-commits"
         }
       ],
-      "prev_sha256": "d09484251d0e0ee1d492fca53e12ae855500d117e4c5cb1a8c0d6b643971a990",
-      "files_sha256": "783c7cc7e7e188f166d8132ac3c845d3da411210863f2fa8dfc22ad4525deca0"
+      "files_sha256": "783c7cc7e7e188f166d8132ac3c845d3da411210863f2fa8dfc22ad4525deca0",
+      "prev_sha256": "d09484251d0e0ee1d492fca53e12ae855500d117e4c5cb1a8c0d6b643971a990"
+    },
+    {
+      "date": "2026-12-15",
+      "art": "set-current",
+      "head": "f83e02d",
+      "geaendert": [
+        "layouts/_default/_markup/render-link.html"
+      ],
+      "herkunft": [
+        {
+          "pfad": "layouts/_default/_markup/render-link.html",
+          "klasse": "kritisch",
+          "urteil": "UNERKLÄRT",
+          "commits": [
+            {
+              "sha": "f83e02d",
+              "datum": "2026-12-14",
+              "betreff": "chore(deps): bump lighthouse from 13.6.0 to 13.7.0 (#1545)"
+            }
+          ],
+          "commits_art": "letzte-commits"
+        }
+      ],
+      "prev_sha256": "cdf6718674730e3abe411d1ab471dcf3534e5cde7b319e0199fd4dbeb4abd701",
+      "files_sha256": "e57d93f840bf104adea1097cecca9b9bd685d73f097b0d09ab5c7b5ec2f612ec"
     }
   ]
 }

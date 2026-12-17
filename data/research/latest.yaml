@@ -1,5 +1,5 @@
-generated_at: '2026-12-14T20:00:05Z'
-day: '2026-12-14'
+generated_at: '2026-12-17T10:32:11Z'
+day: '2026-12-17'
 mode: deterministic
 teams:
   trending:
@@ -251,61 +251,57 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: Die besten Mietwagen-Anbieter für junge Fahrer
-    pillar: mietwagen
+  - topic: 'Depot eröffnen: Worauf Anfänger 2026 achten sollten'
+    pillar: konto-karten
     signal: niche_hook
-    source: topics:Die besten Mietwagen-Anbieter für junge Fahrer
+    source: 'topics:Depot eröffnen: Worauf Anfänger 2026 achten sollten'
+    score: 0.55
+    keywords: []
+  - topic: Die Vorteile einer Kreditkarten-Versicherung
+    pillar: versicherungen
+    signal: niche_hook
+    source: topics:Die Vorteile einer Kreditkarten-Versicherung
     score: 0.55
     keywords:
-    - Mietwagen-Anbieter
-    - junge Fahrer
-    - Mietwagen-Tarife
-  - topic: 'Grundlast messen: Wo dein Strom nachts hingeht'
+    - Kreditkarten-Versicherung
+    - Reiseversicherung
+    - Kreditkarten-Schutz
+  - topic: Die richtige Absicherung für dein Haus
+    pillar: versicherungen
+    signal: niche_hook
+    source: topics:Die richtige Absicherung für dein Haus
+    score: 0.55
+    keywords:
+    - Haus
+    - Versicherung
+    - Schutz
+  - topic: Kreditkarten mit guten Rewards-Programmen
+    pillar: konto-karten
+    signal: niche_hook
+    source: topics:Kreditkarten mit guten Rewards-Programmen
+    score: 0.55
+    keywords:
+    - Kreditkarte
+    - Rewards-Programm
+    - Kartenvergleich
+  - topic: 'Strompreis im Herbst 2026: Jetzt wechseln oder warten?'
     pillar: strom-sparen
     signal: niche_hook
-    source: 'topics:Grundlast messen: Wo dein Strom nachts hingeht'
+    source: 'topics:Strompreis im Herbst 2026: Jetzt wechseln oder warten?'
     score: 0.55
     keywords:
-    - Grundlast Strom
-    - Stromverbrauch nachts
-    - Zähler beobachten
-  - topic: Heizperiode vorbereiten im Spätsommer
+    - Strompreis 2026
+    - Stromanbieter wechseln jetzt
+    - Strompreis Prognose
+    - Stromtarif wechseln Herbst
+  - topic: 'Zweite Welle Gaspreis-Anpassung: Jetzt sichern'
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Heizperiode vorbereiten im Spätsommer
+    source: 'topics:Zweite Welle Gaspreis-Anpassung: Jetzt sichern'
     score: 0.55
     keywords:
-    - Heizperiode vorbereiten im Spätsommer
-    - Gasrechnung senken
-    - Heizkosten sparen
-    - Herbst Vorbereitung
-    - Heizung prüfen
-  - topic: Internet-Speed optimieren mit dem richtigen Router
-    pillar: internet-dsl
-    signal: niche_hook
-    source: topics:Internet-Speed optimieren mit dem richtigen Router
-    score: 0.55
-    keywords:
-    - Internet-Speed
-    - Router
-    - Optimieren
-  - topic: Mietwagen-Fallen im Urlaub vermeiden
-    pillar: mietwagen
-    signal: niche_hook
-    source: topics:Mietwagen-Fallen im Urlaub vermeiden
-    score: 0.55
-    keywords:
-    - Mietwagen Tipps
-    - Urlaub Mietwagen
-    - Reisekosten sparen
-  - topic: 'Stromtarif für Wärmepumpe: So sparst du beim Heizen'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Stromtarif für Wärmepumpe: So sparst du beim Heizen'
-    score: 0.55
-    keywords:
-    - Wärmepumpen-Tarif
-    - Stromtarif Heizen
+    - Gaspreis
+    - Gastarif wechseln
     - Heizkosten senken
 live_web:
   enabled: false

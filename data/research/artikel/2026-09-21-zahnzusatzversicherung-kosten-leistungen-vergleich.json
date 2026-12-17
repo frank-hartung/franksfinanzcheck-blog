@@ -1,16 +1,16 @@
 {
   "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
   "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
-  "erzeugt": "2026-12-14 21:32 UTC",
+  "erzeugt": "2026-12-16 15:42 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 45,
+    "grund": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 47,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": 0
+    "restlaufzeit": -2
   },
   "geo": {
     "punkte": 6,
@@ -54,36 +54,11 @@
       "zitierbar": true
     }
   ],
-  "befunde": [
-    {
-      "typ": "luecke",
-      "text": "Viele Tarife leisten bis zum 3,5‑fachen GOZ‑Satz.",
-      "stelle": "Starke Tarife leisten auch bis zum **3,5-fachen Satz**.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Beitragsspanne 10 € bis 20 € (jung) bis 30 € bis 55 € (50 plus).",
-      "stelle": "| jung, einfacher Tarif | 10 € bis 20 € |\n| 30 bis 40, guter Tarif | 20 € bis 40 € |\n| 50 plus, starker Tarif | 30 € bis 55 € |",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Zahnstaffel im ersten Jahr maximal 1.000 € bis 1.500 € erstattungsfähig.",
-      "stelle": "1. Jahr | 1.000 € bis 1.500 €",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Implantat‑Beispiel: 3.200 € Kosten, Festzuschuss 230 €, Eigenanteil 2.970 €.",
-      "stelle": "| Implantat inklusive Versorgung | 3.200 € |\n| Festzuschuss der Kasse | 230 € |\n| **Eigenanteil ohne Zusatzschutz** | **2.970 €** |",
-      "beleg": ""
-    }
-  ],
+  "befunde": [],
   "fehler": [
     "gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
   ],
   "fassung_sha256": "be8cbc10793cc27787b31ea7ad74a931e06f5655aa5729c94c0a5c46f68caa24",
   "text_sha256": "741866853b6bd9ca3697ee5415b607ad556a0b456a7e5238d9ff770bf23436d8",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 5 Befund(e) ohne belegbaren Textanker verworfen"
 }

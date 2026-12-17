@@ -93,7 +93,11 @@ def menschliche_tickets(pfad: Path | str = SSOT) -> bool:
 
 def f4_einstellungen(pfad: Path | str = SSOT) -> dict:
     standard = {"max_befunde_pro_lauf": 30, "wiederholung_nach_tagen": 7,
-                "max_korrekturen_je_befund": 3, "live_zuerst": True}
+                "max_korrekturen_je_befund": 3, "live_zuerst": True,
+                # 14.12.2026 (#1536): Holds blockieren die Publikation; ein
+                # offener Befund auf einem Cadence-Hold ist dringlicher als
+                # jede Verbesserung an einem liveArtikel.
+                "holds_zuerst": True}
     roh = _sicher(pfad).get("f4_autopilot") or {}
     if isinstance(roh, dict):
         for k in standard:

@@ -218,6 +218,49 @@ def save_state(state: dict, path: Path = STATE) -> None:
     artifacts.write_object(path, state, sort_keys=True)
 
 
+def reklassifiziere(state: dict | None = None, path: Path = STATE) -> list[str]:
+    """Ergänzt fehlende Klassen-Felder aus dem aktuellen SSOT der Fund-Klassen.
+
+    WARUM DIESE FUNKTION EXISTIERT (Reparatur 14.12.2026, Arena #1536/#1279):
+    `record()` schreibt bei jedem Fund das Feld `klasse`, aber nur für Funds,
+    die ES IN DIESEM LAUF GAB. Ein Kandidat, dessen Fund in zwei Läufen
+    identisch war, trug also die Klasse, die der Code DAMALS kannte – und
+    stand mit `klasse: unheilbar` im Gedächtnis, obwohl die SSOT ihn seitdem
+    als heilbar führt. Niemand las dieses Feld nach: `reserve_custody` und
+    `reserve_gate` klassifizieren den Grund frisch, die Quarantäne selbst
+    baute seine Entscheidung aber auf dem gespeicherten Feld auf. Der
+    Unterschied war still und kostete vier Kandidaten ihre Pool-Fahne.
+
+    Die Regel: Der FUND entscheidet, nicht der Zeitpunkt seiner Erstmessung.
+    Ein Fund, den die Kette heute heilen kann, darf nie als unheilbar stehen
+    bleiben – sonst ist die Heilung am bestehenden Bestand unwirksam, bis der
+    Zähler irgendwann von allein zurückspringt. Deshalb wird das Feld aus
+    `reserve_blocker_klassen.gate_befund_klasse()` VOR jeder Nutzung neu
+    belegt (s. `record()`); diese Funktion heilt bestehende Gedächtnisse.
+
+    Rückgabe: Slugs, deren Klasse sich geändert hat (für den Bericht).
+    """
+    state = load_state(path) if state is None else state
+    geaendert: list[str] = []
+    for slug, eintrag in state.items():
+        grund = str(eintrag.get("grund") or "")
+        if not grund:
+            continue
+        neu = bk.gate_befund_klasse(grund)
+        alt = eintrag.get("klasse")
+        if alt == neu["klasse"]:
+            continue
+        eintrag["klasse"] = neu["klasse"]
+        eintrag["klassen_korrigiert"] = {
+            "war": alt, "seit": now_iso(),
+            "grund": ("Die Fund-Klassen-SSOT wurde korrigiert; der Fund galt "
+                      "mit der früheren Fassung als unheilbar.")}
+        geaendert.append(slug)
+    if state is not None and geaendert:
+        save_state(state, path)
+    return geaendert
+
+
 def audit(slug: str, grund: str, hits: int) -> None:
     """Eingriff ins Audit-Log – Quarantäne darf nie unsichtbar sein."""
     try:
@@ -285,6 +328,10 @@ def record(rows: list[dict], state_path: Path | None = None,
     posts_dir = Path(posts_dir) if posts_dir else POSTS_DIR
     limit = hits_limit()
     state = load_state(state_path)
+    # Reparatur 14.12.2026 (#1536): Das Gedächtnis trug Klassen aus vergangenen
+    # Code-Fassungen. Bevor mit ihm entschieden wird, wird JEDES Feld gegen die
+    # SSOT geprüft – der Fund entscheidet, nicht der Zeitpunkt seiner Messung.
+    reklassifiziere(state, state_path)
     blocked: list[dict] = []
     geschont: list[dict] = []
     seen = set()
@@ -667,9 +714,27 @@ def main() -> int:
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--state", default=str(STATE))
+    ap.add_argument("--reklassifiziere", action="store_true",
+                    help="Klassen-Felder des Gedächtnisses gegen die aktuelle "
+                         "SSOT prüfen/heilen (Reparatur 14.12.2026, #1536) – "
+                         "schreibt nur, wenn sich eine Klasse ändert.")
     args = ap.parse_args()
     if args.selftest:
         return run_selftest()
+    if args.reklassifiziere:
+        geaendert = reklassifiziere(path=Path(args.state))
+        if args.json:
+            print(json.dumps({"geaendert": geaendert,
+                              "anzahl": len(geaendert)},
+                             ensure_ascii=False))
+        elif geaendert:
+            print(f"🧭 {len(geaendert)} Klassen-Feld(er) gegen die SSOT "
+                  "geheilt:")
+            for slug in geaendert:
+                print(f"   - {slug}")
+        else:
+            print("✅ Alle Klassen-Felder entsprechen der SSOT – nichts zu heilen.")
+        return 0
     return status(Path(args.state), args.json)
 
 

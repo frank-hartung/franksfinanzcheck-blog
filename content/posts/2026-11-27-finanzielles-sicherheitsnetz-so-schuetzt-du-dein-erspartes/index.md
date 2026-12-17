@@ -2,9 +2,9 @@
 title: "Finanzielles Sicherheitsnetz: So schützt du dein Erspartes"
 description: Ein finanzielles Sicherheitsnetz schützt dich vor teuren Krediten. Erfahre, wie du deinen Notgroschen planst und typische Fehler beim Sparen vermeidest.
 kurzantwort: Ein Notgroschen verhindert teure Dispozinsen und schützt dich vor unvorhergesehenen Ausgaben. Die ideale Höhe liegt oft zwischen drei und sechs Monatsausgaben (Modellannahme für Privathaushalte).
-date: 2026-11-27T14:03:13Z
+date: 2026-12-16T09:51:49Z
 draft: true
-cadence_demoted: 2026-11-27T14:57:01Z
+cadence_demoted: 2026-12-16T09:52:44Z
 cadence_grund: "faktenfrische: 7e668458569543e65dc1 (luecke): In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und Kunde gesetzlich geschützt; das ist ein Modellwert.; 881c9d419586…"
 tags: ["Girokonto", "Kreditkarte und Kredit", "Tagesgeld und Zinsen"]
 categories: ["Ratgeber"]
@@ -33,9 +33,13 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 253c5e7749ba3dd1597f5ebc7dcd95a1fe482cefbe505c6462ef4596c820c2b6
     geprueft_am: 2026-11-27
-faktencheck: 2026-11-27
+faktencheck: 2026-12-16
+quellen:
+  - id: "Q1"
+    titel: "EZB wählt Design der neuen Euro-Banknoten aus"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
+    herausgeber: "Deutsche Bundesbank"
 ---
-
 
 Finanzielles sicherheitsnetz im Check: Stell dir vor, es ist Montagmorgen und dein Auto springt nicht an. Die Werkstatt rechnet mit einer hohen Summe für die Reparatur. Oder deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt mitten im Schleudergang den Geist auf. Solche Momente sind Stress pur, wenn das Konto am Limit läuft.
 
@@ -60,7 +64,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 Ein finanzielles Sicherheitsnetz ist kein Luxusgut für Reiche. Es ist das Fundament für jeden Haushalt in Deutschland. Ohne dieses Polster lebst du ständig am Abgrund.
 
-Jede unerwartete Rechnung zwingt dich dann in die Knie. Oft bleibt dann nur der Griff zum Dispokredit. Die Zinsen für überzogene Konten sind in Deutschland traditionell sehr hoch. Wer sein Konto dauerhaft im Minus führt, zahlt eine hohe Gebühr für diesen zweifelhaften Komfort.
+Jede unerwartete Rechnung zwingt dich dann in die Knie. Oft bleibt dann nur der Griff zum Dispokredit. Die Zinsen für überzogene Konten können in Deutschland hoch sein. Wer sein Konto dauerhaft im Minus führt, zahlt eine hohe Gebühr für diesen zweifelhaften Komfort.
 
 Das Sicherheitsnetz dient als Puffer. Es gibt dir die Freiheit, Entscheidungen ohne Panik zu treffen. Wenn der Kühlschrank kaputtgeht, kaufst du einen neuen.
 
@@ -189,7 +193,7 @@ Bei FranksFinanzcheck nutzen wir den 4K-Prüfpfad, um Ordnung in die Finanzen zu
 
 ## Warum Dispozinsen dein Feind sind
 
-Viele Deutsche nutzen den Dispokredit als ihr vermeintliches Sicherheitsnetz. Das ist ein teurer Trugschluss. Die Zinsen für diese Form der Kreditaufnahme liegen oft im zweistelligen Bereich. Wer sein Konto mit 2.000 € im Minus führt, zahlt bei einem Zinssatz von 12 % jährlich 240 € an die Bank (Modellrechnung).
+Viele Deutsche nutzen den Dispokredit als ihr vermeintliches Sicherheitsnetz. Das ist ein teurer Trugschluss. Die Zinsen für diese Form der Kreditaufnahme liegen oft im zweistelligen Bereich (Hinweis: das ist ein Beispiel). Wer sein Konto mit 2.000 € im Minus führt, zahlt bei einem Zinssatz von 12 % jährlich 240 € an die Bank (Modellrechnung).
 
 Dieses Geld fehlt dir an anderer Stelle. Es ist verlorenes Kapital, das keinen Mehrwert bietet.
 

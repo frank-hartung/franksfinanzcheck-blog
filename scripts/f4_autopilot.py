@@ -98,14 +98,26 @@ def kern_von(slug: str) -> str:
     return re.sub(r"^\d{4}-\d{2}-\d{2}-", "", slug or "")
 
 
-def reihenfolge_gruppen(gruppen: dict, ist_live) -> list[str]:
+def ist_faktenfrische_hold_text(roh: str) -> bool:
+    """Trägt der Text einen Cadence-Hold mit eindeutigem Faktenfrische-Grund?
+
+    Dasselbe Präfix, das auch `publish_gate`/`park_state` verwenden – ein
+    zweites, leises Erkennungsmerkmal wäre genau die Doppelwahrheit, die
+    #1536 kostete.
+    """
+    return bool(re.search(r"(?m)^cadence_grund:\s*[\"']?faktenfrische:", roh or ""))
+
+
+def reihenfolge_gruppen(gruppen: dict, ist_live, ist_hold=None) -> list[str]:
     """Entscheidungsreihenfolge der Artikelgruppen.
 
     Fokus-Kerne (#763) zuerst, dann – sofern im Betriebsmodell aktiv –
-    live zuerst, dann älteste Gruppe zuerst, sonst slug.
+    Cadence-Holds (sie blockieren die Publikation), dann live, dann älteste
+    Gruppe zuerst, sonst slug.
     """
     return sorted(gruppen, key=lambda s: (
         0 if kern_von(s) in FOKUS_KERNE else 1,
+        0 if (ist_hold(s) if ist_hold else False) else 1,
         0 if ist_live(s) else 1,
         -max((b.get("alter_tage") or 0) for b in gruppen[s]),
         s))
@@ -905,8 +917,20 @@ def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = 
         if (POSTS / b["slug"] / "index.md").is_file():
             gruppen.setdefault(b["slug"], []).append(b)
     live_zuerst = bool(einstellungen.get("live_zuerst", True))
+    halte_zuerst = bool(einstellungen.get("holds_zuerst", False))
+
+    def ist_hold(slug: str) -> bool:
+        if not halte_zuerst:
+            return False
+        try:
+            return ist_faktenfrische_hold_text(
+                (POSTS / slug / "index.md").read_text(encoding="utf-8"))
+        except OSError:
+            return False
+
     reihenfolge = reihenfolge_gruppen(
-        gruppen, lambda s: ist_live(s) if live_zuerst else False)
+        gruppen, lambda s: ist_live(s) if live_zuerst else False,
+        ist_hold=ist_hold)
     anbieter = [] if nur_deterministisch else ki_anbieter()
     schutz = schutz_slugs()
     register_ids = register_befund_ids()

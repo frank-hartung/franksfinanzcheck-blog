@@ -29,9 +29,9 @@ import pillar_wiedervorlage as pw  # noqa: E402
 
 
 def artikel(slug: str, titel: str, *, entwurf: bool = False,
-            pillar: str = "versicherungen") -> pw.Artikel:
+            pillar: str = "versicherungen", gehalten: bool = False) -> pw.Artikel:
     return pw.Artikel(slug=slug, titel=titel, entwurf=entwurf, pillar=pillar,
-                      pfad=f"content/posts/{slug}/index.md")
+                      pfad=f"content/posts/{slug}/index.md", gehalten=gehalten)
 
 
 ZIEL = Path("content/pillar/versicherungen/index.md")
@@ -88,6 +88,32 @@ class EntwurfslinkTests(unittest.TestCase):
         offen = pw.pruefe(ZIEL, bestand,
                           "## DSL\n\n[DSL](../../posts/dsl-live/)\n", pflicht=[])
         self.assertNotIn("P2-ENTWURF-VERLINKT", [b.klasse for b in offen])
+
+    def test_verlinkter_hold_ist_kein_befund(self):
+        """Dokumentiert gehalten ≠ versehentlicher Entwurf.
+
+        Vorfall 15.12.2026: Der YMYL-Rückhalt setzte drei Artikel auf
+        `draft: true` und die Pillar-Wiedervorlage meldete sie als W11 –
+        rot auf `main`, obwohl die Kuratierung korrekt war. Ein Hold ist
+        bewusst gesperrt und kommt über `editorial_review_gate --seal`
+        zurück; der Link darf bestehen bleiben.
+        """
+        bestand = {"kfz-hold": artikel("kfz-hold", "Kfz-Vergleich",
+                                       entwurf=True, gehalten=True)}
+        offen = pw.pruefe(ZIEL, bestand,
+                          "## Kfz\n\n[Vergleich](../../posts/kfz-hold/)\n",
+                          pflicht=[])
+        self.assertEqual([b.klasse for b in offen], [],
+                         f"ein dokumentierter Hold darf nicht W11 auslösen: {offen}")
+
+    def test_stiller_entwurf_ist_weiterhin_befund(self):
+        """Gegenprobe: Ein `draft: true` ohne Hold bleibt W11."""
+        bestand = {"kfz-manual": artikel("kfz-manual", "Kfz-Vergleich",
+                                         entwurf=True)}
+        offen = pw.pruefe(ZIEL, bestand,
+                          "## Kfz\n\n[Vergleich](../../posts/kfz-manual/)\n",
+                          pflicht=[])
+        self.assertEqual([b.klasse for b in offen], ["P2-ENTWURF-VERLINKT"])
 
 
 class PlatzhalterTests(unittest.TestCase):

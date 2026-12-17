@@ -103,7 +103,7 @@ Wir nutzen hier den ersten Schritt des 4K-Prüfpfads: Kosten sehen.
 Erfasse alle deine wiederkehrenden Beträge.  
 Dazu gehören Miete, Versicherungen, Strom, Lebensmittel und Abos.
 
-**Faustregel:** Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve zu ermitteln.
+**Faustregel:** Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve zu ermitteln; das ist ein Modellwert.
 
 In einer Modellrechnung (Annahme für dieses Beispiel) sieht das so aus:
 1. Monatliche Miete: 800 € (Modellwert).

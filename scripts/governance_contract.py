@@ -697,6 +697,14 @@ GUARDS = [# ReDoS-Rückfallsperre (26.10.2026, Code-Scanning-Alert Nr. 87):
           # dass sie nicht verlängert, was sie nicht belegen kann – und er läuft
           # nur, wenn er hier im vertraglichen Minimum steht (C6).
           "rollenpaar_neubewertung.py",
+          # Park-/Hold-Zustand (15.12.2026, Vorfall YMYL-Rückhalt): `hold`
+          # ist ein bewusster Zustand (YMYL-Rückhalt, Faktenfrische-Sperre,
+          # Redaktions-Standard), kein „versehentlicher Entwurf". Ohne diesen
+          # Test hätte der Rückhalt drei kurierte Artikel als R3/W11 gemeldet
+          # und damit die Governance-Selbsttests in jedem PR rot gemacht. Sein
+          # `--selftest` beweist die Unterscheidung und gehört deshalb ins
+          # vertragliche Minimum (C6).
+          "park_state.py",
           # MCP-Wache: Projektstandard ohne Server; nur das Bedarfsprofil
           # ff-browserdiagnose startet den gepinnten Browser (M1–M7).
           "mcp_wache.py",

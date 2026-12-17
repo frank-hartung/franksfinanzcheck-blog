@@ -5,7 +5,7 @@ description: "Ratenkredit Vergleich 2026: Welche Zinsen realistisch sind, wann s
 date: 2026-12-09T05:51:08Z
 draft: true
 cadence_demoted: 2026-12-15T01:42:57Z
-cadence_grund: "ki-autopilot-rueckhalt (2026-12-15): YMYL-Bestand gesperrt (E09: Prüfung ist älter als 45 Tage, E10: nächster Review-Termin ist überfällig) – automatisch zurückgehalten, Rest des Bestands bleibt live. Zurück live nur mit gültiger Fachprüfung (editorial_review_gate --seal)."
+cadence_grund: "ki-autopilot-rueckhalt (2026-12-15): YMYL-Bestand gesperrt (E09: Prüfung ist älter als 45 Tage, E10: nächster Review-Termin ist überfällig) – automatisch zurückgehalten, Rest des Bestands bleibt live. Zurück live nur mit gültiger Fachprüfung (editorial_review_gate – seal)."
 endredaktion_status: freigegeben
 tags: ["Kreditkarte und Kredit"]
 categories: ["Ratgeber"]
