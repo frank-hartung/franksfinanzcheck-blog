@@ -1,11 +1,11 @@
 # Faktenfrische: Unfallversicherung Vergleich 2026: Sinnvoll? Kosten
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:32 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:41 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Unfallversicherung, Unfallversicherung Vergleich, Unfallversicherung sinnvoll, Unfallversicherung Kosten, Gliedertaxe, Progression Unfallversicherung, Invaliditätsleistung, Kinder Unfallversicherung, Versicherung, Beitrag, Police, Schaden
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -28,7 +28,7 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
 
 _Keine Befunde gemeldet; Prüfstatus siehe oben._
 

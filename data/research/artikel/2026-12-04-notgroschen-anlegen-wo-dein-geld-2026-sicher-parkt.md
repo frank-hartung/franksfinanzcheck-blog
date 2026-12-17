@@ -1,50 +1,45 @@
 # Faktenfrische: Notgroschen anlegen: Wo dein Geld 2026 sicher parkt
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-04 22:34 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:37 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** Erstrecherche – noch nie faktengeprüft (Klasse: YMYL)
-- **GEO-Reife:** 3/6 (50 %)
+- **Fälligkeit:** frisch geprüft vor 12 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **GEO-Reife:** 4/6 (67 %)
 - **Suchbegriffe:** Notgroschen anlegen, Tagesgeld Vergleich, Geld sicher parken, Zinsen notfallgeld, Notgroschen, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren, Bank, anlegen
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
 
 ## Fundstellen
 
-### Referenzseite bundesbank.de
+### EZB verlängert Übergangsregelung, der zufolge Banken Ratings verwenden dürfen, die Annahmen über implizite staatliche Unterstützung enthalten
 
-- ✅ belegfähig · Herausgeber: Deutsche Bundesbank
-- Quelle: <https://www.bundesbank.de/de/presse/pressenotizen>
+- ✅ belegfähig · Herausgeber: Deutsche Bundesbank · Mon, 14 Dec 2026
+- Quelle: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130>
 
-> URL Source: https://www.bundesbank.de/de/presse/pressenotizen
-> 
-> Final URL: https://www.bundesbank.de/de/presse/pressemitteilungen
-> 
-> Markdown Content:
-> *   [Hauptnavigation](https://www.bundesbank.de/de/presse/pressemitteilungen#main-navigation " Sprung zur Hauptnavigation")
-> *   [Suche](https://www.bundesbank.de/de/presse/pressemitteilungen#header-search "Sprung zur Suche")
-> *   [Inhaltsbereich](https://www.bundesbank.de/de/presse/pressemitteilungen#main-content "Sprung zum Inhaltsbereich")
-> 
-> *   [Kontakt](https://www.bundesbank.de/de/startseite/kontakt "Kontakt")
-> *   [Glossar](https://www.bundesban
+> Die Europäische Zentralbank hat beschlossen, die Übergangsregelung bis zum 31. Dezember 2027 zu verlängern. Dieser Regelung zufolge dürfen Banken für Risikopositionen gegenüber Instituten Bonitätsbeurteilungen externer Ratingagenturen (external credit assessment institutions – ECAIs) verwenden, die die Annahme einer impliziten staatlichen Unterstützung enthalten.
+
+### EZB wählt Design der neuen Euro-Banknoten aus
+
+- ✅ belegfähig · Herausgeber: Deutsche Bundesbank · Mon, 14 Dec 2026
+- Quelle: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122>
+
+> Die Europäische Zentralbank gab heute bekannt, dass der Gestaltungsentwurf H auf Basis des Themas „Flüsse und Vögel: Stark durch Vielfalt“ für die nächste Serie von Euro-Banknoten ausgewählt wurde.
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
+Status: geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert.
-- **luecke** – Ein guter Tagesgeld Vergleich hilft dir, Anbieter mit fairen Konditionen zu finden. Achte dabei nicht nur auf den hohen Lockzins für Neukunden. Oft sinkt dieser nach wenigen Monaten drastisch ab.
-- **praezision** – Ein Notgroschen sollte nicht unendlich groß sein. Alles, was über die sechs Monatsgehälter hinausgeht, könnte langfristig rentabler in ETFs angelegt werden.
-- **luecke** – Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel.
-- **luecke** – Du musst innerhalb von 24 bis 48 Stunden über den Betrag verfügen können; das ist ein Modellwert.
+- **luecke** – In der EU sind Guthaben bis zu einer Grenze von 100.000 € pro Bank und Kunde geschützt; das ist ein Beispielwert. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130>)
+- **luecke** – Faustregel: Halte mindestens drei bis sechs Netto-Monatsgehälter als Reserve bereit, bevor du über riskantere Anlagen nachdenkst. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130>)
+- **praezision** – Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein Rechenbeispiel. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122>)
+- **luecke** – Inflation bedeutet Kaufkraftverlust; ein Notgroschen auf dem Girokonto schrumpft also real jedes Jahr. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122>)
 
 ## Offene GEO-Punkte
 
 - Belegkette im Frontmatter (`quellen:` → citation-Schema)
 - Mindestens eine Tabelle (extrahierbare Struktur)
-- Sichtbares Prüfdatum (`faktencheck:`)
 
 ## Kanal-Störungen
 
-- Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
+- bundesbank.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

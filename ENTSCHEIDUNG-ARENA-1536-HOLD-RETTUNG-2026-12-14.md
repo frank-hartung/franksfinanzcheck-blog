@@ -7,6 +7,8 @@ Higend-Level und sämtliche Fehler dauerhaft beheben."
 (TAGESDEFIZIT, Klasse `engine-deficit` #1279/#1536) · Entwürfe
 `2026-12-02-gas-preisgarantie-…` und fünf `notgroschen-…`-Entwürfe
 (`redaktionelle_pruefung.status: ausstehend`).
+**Nachträge:** 15.12.2026 – Abschnitt 6 (YMYL-Hold als eigener Zustand) und
+Abschnitt 7 (Entscheidungsfolgen).
 
 ---
 
@@ -151,3 +153,71 @@ Ursache:
 `draft: true`, bis die Fachprüfung (`editorial_review_gate --seal`) sie
 freigibt. Die Heilung ändert keinen Fließtext und hebt keine Sperre auf –
 sie räumt nur die Falschmeldung weg, die den Bestand rot machte.
+
+---
+
+## 7. Entscheidungsfolgen
+
+### 7.1 TAGESDEFIZIT-Folge (#1279/#1536)
+
+**Was diese Entscheidung nicht heilt.** Das TAGESDEFIZIT ist eine reine
+Zeitlücke, keine Regel: Die Publikationstage 07.12. (Mo) 0 · 09.12. (Mi) 1 ·
+11.12. (Fr) 0 sind laut #1536 **nicht nachholbar**. Ein Artikel, der am
+09.12. nicht erschienen ist, kann nicht nachträglich als 09.12.-Artikel
+ausgegeben werden, ohne das Datum zu fälschen – und gefälschte Tageszahlen
+widersprechen dem Betriebsmodell („Es wird KEINE menschliche Unterschrift
+erfunden") und dem Faktencheck. **Folge: Die Lücke bleibt Lücke.** Sie wird
+nicht durch einen angepassten Kalender oder einen Rückdatierungs-Commit
+geschlossen.
+
+**Was die Entscheidung dadurch verhindert.** Der Engpass war keine Strategie,
+sondern eine Regelwut: Drei Wahrheiten über dieselbe Quellen-Regel hatten die
+Reserve-Kette wirkungslos gemacht (Abschnitt 3, sieben Ursachen). Die Heilung
+greift an der Quelle. **Folge:** Künftige Publikationstage scheitern nicht
+mehr am Vorrat, und die Schedule-Stille (14.12.: drei Slots, kein Lauf) ist
+keine Produktionskrise mehr, weil Holds unabhängig von einem einzelnen Slot
+recherchiert werden.
+
+**Verbleibende, bewusst nicht angetastete Folgen.**
+- Die drei YMYL-Hold-Artikel (`2026-08-12-…`, `2026-08-17-…`,
+  `2026-09-21-…`) bleiben `draft: true`. Zurück nur über
+  `editorial_review_gate --seal` (Fachprüfung), niemals über den Autopiloten.
+- Die drei roten Hochrisiko-Einträge des Redaktions-Gates (`2026-09-17-…`,
+  `2026-09-21-…`, `2026-10-15-…`, E09/E10) tragen ein **menschliches** Siegel –
+  das bleibt Ausnahme und ist nicht Agentur-Aufgabe.
+- Die sechs Gas-/Notgroschen-Entwürfe bleiben
+  `redaktionelle_pruefung.status: ausstehend`. Es wird **kein**
+  `status: freigegeben` erzeugt.
+
+### 7.2 Profi-Agentur-Bericht
+
+**Maßstab.** Der Auftrag verlangte „als Profi-Agentur auf Higend-Level und
+sämtliche Fehler dauerhaft beheben". Gemessen daran gilt:
+
+1. **Ursache statt Symptom.** Jede geheilte Stelle ist an der Regel repariert,
+   nicht am sichtbaren Befund. Die beiden roten Register (Abschnitt 6) sind
+   nicht „grün geschaltet", sondern ihre Lesart ist durch die Zustands-SSOT
+   ersetzt; die Uhrbombe (eigener Vorfall, bestätigt) ist im Test gefixt, nicht
+   im Kalender korrigiert.
+2. **Keine Quelle erfunden (C15).** Die Heilung schreibt keine Quellen, Zahlen,
+   Links oder Überschriften. Die neue Auswahl- und Klassen-Regel ist lokal
+   belegt: `reserve_healer_coverage` 17 Regeln · 11 gedeckt · 6 begründete
+   Ausnahmen · **0 Lücken** · 7 grüne Wirkungsproben.
+3. **Messbar, nicht behauptet.** Vollsuite 6894 Tests · 0 Fail · 41 skip;
+   `selftest_runner` 311 Wachen / 622 Uhr-Proben grün; PR #1570 mit 25 grünen
+   Checks (`gate` 7m18s · `regression` 48m32s · Integritäts-Siegel 4m07s).
+   Die drei YMYL-Hold-Artikel bleiben `draft: true` – die Heilung räumt nur
+   die Falschmeldung, sie hebt keine Sperre auf.
+4. **Grenze benannt.** Was der Sandbox nicht nachweisbar ist, wird als Grenze
+   benannt, nicht als Erfolg verkauft: Die KI-Transportwege
+   (`GROQ_API_KEY`/`GEMINI_API_KEY`) und die Fundstellen der Kanalmatrix
+   existieren nur in CI; die tatsächliche Befund-Auflösung läuft da, nicht hier.
+
+**Anerkannte Grenzen.** Zwei Dinge bleiben bewusst offen und sind **nicht**
+durch diesen Bericht erledigt: die menschliche Redaktionsfreigabe für die
+Hochrisiko- und die Gas-/Notgroschen-Gerüste, und der nicht nachholbare
+Kalenderverlust der drei Publikationstage.
+
+**Stand.** PR #1570 (`cc83790`) ist `MERGEABLE`/`CLEAN`. Die Heilung ist damit
+prüfbar, aber noch nicht auf `main` – die Merge-Entscheidung liegt beim
+Betreiber.

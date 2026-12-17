@@ -1,6 +1,6 @@
 # SUCHRADAR – Status
 
-> Stand: 2026-12-15 01:40:42 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
+> Stand: 2026-12-16 18:28:59 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
 > Schlüssellos · 0 € · Anleitung: `docs/ANLEITUNG-SUCHRADAR.md`
 
 ## Lauf
@@ -32,7 +32,8 @@ _Nur organische Treffer gehen in Rang und Wettbewerb ein. Der Wikipedia-Rückfal
 
 | Anbieter | Abrufe | Limit |
 |---|---|---|
-| wikipedia | 23 | 300 |
+| searxng | 2 | 400 |
+| wikipedia | 44 | 300 |
 
 ## Eigene Sichtbarkeit
 

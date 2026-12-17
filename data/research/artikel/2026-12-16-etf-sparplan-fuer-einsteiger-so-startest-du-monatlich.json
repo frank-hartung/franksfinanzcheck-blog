@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich",
+  "titel": "ETF-Sparplan für Einsteiger: So startest du monatlich",
+  "erzeugt": "2026-12-16 15:38 UTC",
+  "faellig": {
+    "faellig": true,
+    "prio": 0,
+    "klasse": "standard",
+    "grund": "Erstrecherche – noch nie faktengeprüft",
+    "alter_tage": null,
+    "intervall": 90,
+    "frist": null,
+    "restlaufzeit": null
+  },
+  "geo": {
+    "punkte": 3,
+    "maximum": 6,
+    "prozent": 50,
+    "offen": [
+      "Kurzantwort-Box (direkte Antwort für AI Overviews)",
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
+      "Sichtbares Prüfdatum (`faktencheck:`)"
+    ],
+    "treffer": {
+      "kurzantwort": false,
+      "faq": true,
+      "quellen": false,
+      "zahlen": true,
+      "tabelle": true,
+      "faktencheck": false
+    }
+  },
+  "treffer": [
+    {
+      "titel": "25 Jahre Euro-Bargeld: Einführung führte nicht zu deutlichen Preissteigerungen",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html",
+      "datum": "Tue, 15 Dec 2026",
+      "quelle": "Statistisches Bundesamt – Pressemitteilungen",
+      "kanal": "rss",
+      "auszug": "Vor fast 25 Jahren wurden Euro-Münzen und Euro-Scheine als gemeinsame Währung in zwölf Mitgliedstaaten der Europäischen Union (EU) eingeführt, nachdem der Euro als Buchgeld bereits 1999 eingeführt worden war. In der Öffentlichkeit spielte auch die gefühlte Teuerung durch die Euro-Bargeldeinführung eine Rolle. Die Verbraucherpreise waren im Jahr 2002 nach der Einführung um 1,4 % gegenüber 2001 gest",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Statistisches Bundesamt",
+      "rang": 1,
+      "zitierbar": true
+    }
+  ],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Der monatliche Betrag lässt sich flexibel an dein Budget anpassen – du kannst sofort starten, sobald du einen kleinen Notgroschen von drei bis sechs Monatsgehältern aufgebaut hast.",
+      "stelle": "Der monatliche Betrag lässt sich flexibel an dein Budget anpassen – du kannst sofort starten, sobald du einen kleinen Notgroschen von drei bis sechs Monatsgehältern aufgebaut hast.",
+      "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Eine gängige Faustregel ist die 50‑30‑20‑Regel: 20 % deines Nettoeinkommens für langfristiges Sparen und Investieren.",
+      "stelle": "Eine gängige Faustregel ist die 50‑30‑20‑Regel: 20 % deines Nettoeinkommens für langfristiges Sparen und Investieren.",
+      "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Du sparst 100 € monatlich in einen ETF mit einer TER von 0,2 %.",
+      "stelle": "Du sparst 100 € monatlich in einen ETF mit einer TER von 0,2 %.",
+      "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Viele Anbieter erlauben eine Kündigung zum Monatsende, wenn du die Mindestlaufzeit von drei Monaten überschreitest.",
+      "stelle": "Viele Anbieter erlauben eine Kündigung zum Monatsende, wenn du die Mindestlaufzeit von drei Monaten überschreitest.",
+      "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Ein breit gestreuter Welt‑ETF, der große und mittlere Unternehmen aus vielen Ländern abbildet, bietet die höchste Diversifikation bei moderaten Kosten.",
+      "stelle": "Ein breit gestreuter Welt‑ETF, der große und mittlere Unternehmen aus vielen Ländern abbildet, bietet die höchste Diversifikation bei moderaten Kosten.",
+      "beleg": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html"
+    }
+  ],
+  "fehler": [
+    "destatis.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+  ],
+  "fassung_sha256": "a042724bbeea8b2ffe71f0676bb457f5504f7240702ae30f657574791f2a2242",
+  "text_sha256": "8c95554c44e8daf517e9eea2d16dc5dcc2b52db2f60caa292f1733aab07742fb",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
+}

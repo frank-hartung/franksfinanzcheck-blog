@@ -91,13 +91,13 @@ Der **Handyvertrag wechseln** kostet dich oft nur wenige Minuten deiner Zeit. Di
 
 Lohnt sich die Mühe für einen Wechsel wirklich für dich? Schauen wir uns dazu eine einfache Rechnung an. Wir nehmen an, du hast noch einen alten Vertrag bei einem großen Netzbetreiber.
 
-* **Annahme 1 (Alter Vertrag):** Du zahlst jeden Monat 35,00 € laut Modellrechnung.
-* **Annahme 2 (Neuer Tarif):** Du wechselst zu einer Flat für nur 12,00 € laut Modellrechnung.
-* **Schritt 1:** Wir ziehen den neuen Preis vom alten Preis ab. Die Differenz beträgt 23,00 € Ersparnis im Monat laut Modellrechnung.
-* **Schritt 2:** Wir rechnen diesen Wert auf das ganze Jahr hoch. Das ergibt 276,00 € Ersparnis im Jahr laut Modellrechnung.
-* **Probe:** 12,00 € mal 12 Monate plus 276,00 € ergibt wieder die alten Kosten von 420,00 € im Jahr.
+* **Annahme 1 (Alter Vertrag):** Du zahlst jeden Monat 35,00 € laut Modellrechnung.
+* **Annahme 2 (Neuer Tarif):** Du wechselst zu einer Flat für nur 12,00 € laut Modellrechnung.
+* **Schritt 1:** Wir ziehen den neuen Preis vom alten Preis ab. Die Differenz beträgt 23,00 € Ersparnis im Monat laut Modellrechnung.
+* **Schritt 2:** Wir rechnen diesen Wert auf das ganze Jahr hoch. Das ergibt 276,00 € Ersparnis im Jahr laut Modellrechnung.
+* **Probe:** 12,00 € mal 12 Monate plus 276,00 € ergibt wieder die alten Kosten von 420,00 € im Jahr.
 
-In diesem Beispiel sparst du über 270 € in nur einem Jahr. Das ist viel Geld für andere schöne Dinge im Leben. Mit einem kurzen [Handytarif-Vergleich](/go/handytarife/) (*Werbung, sponsored Link) siehst du sofort, wie viel du sparen kannst.
+In diesem Beispiel sparst du über 270 € in nur einem Jahr. Das ist viel Geld für andere schöne Dinge im Leben. Mit einem kurzen [Handytarif-Vergleich](/go/handytarife/) (*Werbung, sponsored Link) siehst du sofort, wie viel du sparen kannst.
 
 > 💶 **Spar-Tipp zwischendurch:** Gute Preise gibt es online in wenigen Minuten: [**DSL-Tarif prüfen & sparen**](/go/dsl/)
 

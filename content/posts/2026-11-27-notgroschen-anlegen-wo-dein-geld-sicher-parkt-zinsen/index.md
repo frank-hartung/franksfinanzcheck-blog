@@ -2,9 +2,9 @@
 title: "Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen"
 description: "Wo solltest du deinen Notgroschen anlegen? Erfahre, wie du beim Tagesgeld Vergleich die besten Zinsen findest und dein Erspartes clever vor Inflation schü."
 kurzantwort: Ein Notgroschen sollte immer getrennt vom Alltagskonto liegen, um Impulskäufe zu vermeiden. Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren, ohne unnötiges Risiko einzugehen.
-date: 2026-11-30T09:23:54Z
+date: 2026-12-16T16:19:41Z
 draft: true
-cadence_demoted: 2026-11-30T10:04:29Z
+cadence_demoted: 2026-12-16T17:09:59Z
 cadence_grund: "faktenfrische: 35d43e7146e4b6a23a6e (luecke): Der als Rechenbasis genutzte Zinssatz von 3,5 % für Tagesgeld ist nicht durch aktuelle Marktdaten oder Zinsstatistiken in den Funds…"
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
@@ -33,10 +33,13 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 0171d96d8e3983692168f9a53e8604eb9f52efae4d987b3eb3543e870ed58650
     geprueft_am: 2026-11-27
-faktencheck: 2026-11-29
+faktencheck: 2026-12-16
+quellen:
+  - id: "Q1"
+    titel: "EZB wählt Design der neuen Euro-Banknoten aus"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
+    herausgeber: "Deutsche Bundesbank"
 ---
-
-
 
 [Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/) anlegen im Check: Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt am Samstagabend den Geist auf. Das Wasser steht in der Küche, und der Techniker verlangt für die Reparatur sofort Geld. Oder dein Auto braucht neue Bremsen, damit du sicher zur Arbeit kommst. Solche Momente sind stressig genug.
 

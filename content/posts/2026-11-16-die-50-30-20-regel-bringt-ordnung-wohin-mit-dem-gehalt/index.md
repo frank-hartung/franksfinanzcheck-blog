@@ -1,12 +1,11 @@
 ---
 title: "Die 50-30-20-Regel bringt Ordnung: Wohin mit dem Gehalt?"
-description: "Teile dein Gehalt erst nach Abzug unvermeidbarer Verpflichtungen ein. Nutze die 50-30-20-Regel, um Engpässe zu sehen, nicht als starres Monatsziel."
+description: "Wohin mit dem gehalt: Teile dein Gehalt erst nach Abzug unvermeidbarer Verpflichtungen ein. Nutze die 50-30-20-Regel, um Engpässe zu sehen, nicht als…"
 kurzantwort: "Die Methode teilt das Geld in drei klare Bereiche auf: Fixkosten, Wünsche und Sparen. Ein automatisiertes System hilft dabei, das geld einteilen lernen dauerhaft umzusetzen. Regelmäßige Vertragschecks senken die Fixlast und erhöhen den Spielraum für Wünsche."
-date: 2026-11-16T15:23:44Z
+date: 2026-12-16T01:34:28Z
 draft: true
-cadence_wait: true
-cadence_demoted: 2026-11-16T15:55:44Z
-cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-14 – Re-Queue für vollständigen Publish-Gate-Lauf"
+cadence_demoted: 2026-12-16T03:00:08Z
+cadence_grund: "faktenfrische: 2d1ad5d25bcd65c8d97e (praezision): Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien oder einer Vergleichsmetrik.; 30d4af7eef58e74bd3b…"
 tags: ["Budget planen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
@@ -45,13 +44,13 @@ Kleine Ausgaben summieren sich unbemerkt. Die Miete, der Strom und diverse Abos 
 - Die Methode teilt das Geld in drei klare Bereiche auf: Fixkosten, Wünsche und Sparen.
 - In einem Rechenbeispiel fließen 50 % des Einkommens in lebensnotwendige Ausgaben.
 - Ein automatisiertes System hilft dabei, das **Geld einteilen lernen** dauerhaft umzusetzen.
-- Regelmäßige Vertragschecks senken die Fixlast und erhöhen den Spielraum für Wünsche.
+- Regelmäßige Vertragschecks können die Fixlast senken und den Spielraum für Wünsche erhöhen.
 
 
 
 ---
 
-💡 **Schnell-Tipp von FranksFinanzcheck:** Die besten Tarife findest du über unseren Partner-Vergleich: [**Jetzt Fixkosten auf CHECK24 prüfen**](/go/allgemein/)
+💡 **Schnell-Tipp von FranksFinanzcheck:** Tarife, die für dich passen könnten, findest du über unseren Partner-Vergleich: [**Jetzt Fixkosten auf CHECK24 prüfen**](/go/allgemein/)
 _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.)_
 
 ## Was ist die 50-30-20-Regel?

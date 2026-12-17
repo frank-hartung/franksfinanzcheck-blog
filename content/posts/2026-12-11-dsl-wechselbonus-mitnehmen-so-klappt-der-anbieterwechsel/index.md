@@ -46,7 +46,7 @@ Zuerst schaust du genau auf deine Ausgaben. Nur wer seine Kosten kennt, kann klu
 | Gesamtkosten | Beispielwert € | Summe aller Posten |
 
 > **Rechenbeispiel:**
-> Deine feste Gebühr liegt bei 30 €. Für den Router zahlst du 5 €. Dazu kommt eine Gebühr für den Service von 3 €. Deine Kosten liegen also bei 38 € im Monat. Im ganzen Jahr sind das 456 €.
+> Deine feste Gebühr liegt bei 30 €. Für den Router zahlst du 5 €. Dazu kommt eine Gebühr für den Service von 3 €. Deine Kosten liegen also bei 38 € im Monat. Im ganzen Jahr sind das 456 €.
 
 Der größte Hebel ist die Prüfung der Extras. Viele Haushalte zahlen jeden Monat Miete für den Router. Über die Jahre kommt so eine große Summe zusammen. Ein eigener Router kostet einmalig Geld. Danach gehört das Gerät dir und kostet nichts mehr. Entferne solche unnötigen Kosten sofort. Das machst du am besten noch vor dem Wechsel. So startest du mit einer sauberen Basis in den Vergleich.
 
@@ -62,7 +62,7 @@ Im nächsten Schritt folgt der Vergleich. Du stellst dein altes Paket gegen das 
 | Kosten 12 Monate | Beispielwert € | Beispielwert € | Bonus einrechnen |
 
 > **Rechenbeispiel:**
-> Du bekommst einen Bonus von 120 €. Dein neuer Vertrag kostet 28 € im Monat. Ohne Bonus zahlst du 336 € im Jahr. Mit dem Bonus sinkt der Preis auf 216 €. Das sind effektiv nur noch 18 € im Monat.
+> Du bekommst einen Bonus von 120 €. Dein neuer Vertrag kostet 28 € im Monat. Ohne Bonus zahlst du 336 € im Jahr. Mit dem Bonus sinkt der Preis auf 216 €. Das sind effektiv nur noch 18 € im Monat.
 
 Ein typisches Beispiel zeigt die Kraft vom Bonus. Er senkt die Last für dein Konto deutlich. Achte aber immer auf die Laufzeit. Sie sollte beim Vergleich gleich sein. Sonst wird das Ergebnis der Rechnung falsch. Viele Tarife werden nach einem Jahr teurer. Rechne deshalb immer die Kosten für volle zwei Jahre aus. Nur dieser Wert zeigt dir die echte Ersparnis.
 
@@ -94,9 +94,9 @@ Der Wechsel ist erst der erste Schritt. Damit du dauerhaft sparst, musst du wach
 | Bonus prüfen | jährlich | Gutschrift kontrollieren |
 
 > **Rechenbeispiel:**
-> Du sparst durch den Wechsel 12 € im Monat. Das sind 144 € in jedem Jahr. Nach drei Jahren hast du 432 € mehr auf dem Konto. Dafür musstest du nur einmal aktiv werden.
+> Du sparst durch den Wechsel 12 € im Monat. Das sind 144 € in jedem Jahr. Nach drei Jahren hast du 432 € mehr auf dem Konto. Dafür musstest du nur einmal aktiv werden.
 
-Nutze für dein Geld eine feste Regel. Ein gutes Beispiel ist die 50-30-20-Regel. Du nutzt 50 % vom Einkommen für feste Kosten. 30 % fließen in dein Leben und Hobbys. Die restlichen 20 % sparst du für die Zukunft. Das gesparte Geld vom DSL-Wechsel fließt direkt in deine Ersparnis. So wächst dein Vermögen mit jedem kleinen Schritt. Finanzielle Freiheit beginnt bei den kleinen Fixkosten im Alltag.
+Nutze für dein Geld eine feste Regel. Ein gutes Beispiel ist die 50–30–20-Regel. Du nutzt 50 % vom Einkommen für feste Kosten. 30 % fließen in dein Leben und Hobbys. Die restlichen 20 % sparst du für die Zukunft. Das gesparte Geld vom DSL-Wechsel fließt direkt in deine Ersparnis. So wächst dein Vermögen mit jedem kleinen Schritt. Finanzielle Freiheit beginnt bei den kleinen Fixkosten im Alltag.
 
 ## Häufige Fehler beim DSL-Wechsel – und wie du sie vermeidest
 
@@ -111,9 +111,14 @@ Viele Menschen wechseln in großer Eile. Sie prüfen die Details im Vertrag nich
 | Preis steigt an | Kosten nach 12 Monaten | Preis für 2 Jahre rechnen |
 
 > **Rechenbeispiel:**
-> Du kündigst nur einen Monat zu spät. Dein Bonus von 100 € wird sofort gestrichen. Dazu zahlst du 30 € für den extra Monat beim alten Anbieter. Dein Schaden liegt also bei insgesamt 130 €.
+> Du kündigst nur einen Monat zu spät. Dein Bonus von 100 € wird sofort gestrichen. Dazu zahlst du 30 € für den extra Monat beim alten Anbieter. Dein Schaden liegt also bei insgesamt 130 €.
 
 Der wichtigste Hebel ist dein Wissen über den Vertrag. Lies das Kleingedruckte vor der Unterschrift in Ruhe durch. Nutze Portale wie CHECK24 für einen schnellen Überblick. Dort kannst du viele Angebote direkt nebeneinander stellen. So siehst du sofort, wo versteckte Kosten lauern könnten. Achte besonders auf die Gebühr für den Start des Anschlusses. Diese Kosten mindern oft deinen Gewinn aus dem Bonus.
+
+
+
+**Weiterlesen:** [Ratgeber Internet Dsl](../../pillar/internet-dsl/)
+**Lesetipp:** [Mesh-WLAN nachrüsten: Wann lohnt sich die Investition?](../../posts/2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung/)
 
 ## FAQ – die wichtigsten Fragen kurz beantwortet
 

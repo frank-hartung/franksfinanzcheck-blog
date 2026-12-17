@@ -1,20 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T22:24:04Z",
+  "generated_at": "2026-12-16T15:56:51Z",
   "modus": "apply",
   "status": "zurueckgerollt",
-  "basis_commit": "37fed41f9b828585052272ec236ea02eb4ece3a6",
+  "basis_commit": "c560681ab286abb1bdafeb81fabba20477414e36",
   "baseline_blocker": [
     [
       "2026-08-10-dsl-wechselbonus-sichern",
-      "F4-fachbefund"
-    ],
-    [
-      "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
-      "F1-faktenfrische"
-    ],
-    [
-      "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
       "F4-fachbefund"
     ],
     [
@@ -31,14 +23,6 @@
     ],
     [
       "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
-      "F4-fachbefund"
-    ],
-    [
-      "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
-      "F1-faktenfrische"
-    ],
-    [
-      "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
       "F4-fachbefund"
     ],
     [
@@ -116,14 +100,6 @@
     [
       "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet",
       "T5-lesbarkeit"
-    ],
-    [
-      "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
-      "F1-faktenfrische"
-    ],
-    [
-      "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
-      "F4-fachbefund"
     ],
     [
       "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden",
@@ -218,6 +194,10 @@
       "F4-fachbefund"
     ],
     [
+      "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
+      "F1-faktenfrische"
+    ],
+    [
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
       "F4-fachbefund"
     ],
@@ -233,7 +213,6 @@
   "baseline_hashes": {
     "2026-08-10-dsl-wechselbonus-sichern": "bc8c8c8c72ef53d6a81bcec13931570528650af28063c7df0a3880694d00d4fa",
     "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas": "86105d9584f0bda69c602327fbc5ce0dd6501c9320f91b75c90774085e499065",
-    "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026": "c8b50def9e6eb51e8f247db44334d2b8f52ed002075ca20f9af825075127ebd5",
     "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": "0dbb8516f7df687caac86bd67df0ea1e60d228d696e157e40b6b2c76b61d10e1",
     "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": "86316b3dcb06c74587579e800f5363ae894253ad334298b28ecb2476e3c249e4",
     "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": "ee7d4c0c6f5f6c58e115ab77968bc2be4496533f857b4227a3f879590585429d",
@@ -242,7 +221,6 @@
     "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke": "3e9584498e22b88662f20838e25bc8d6599460f64ad2c0e9b153ffa859f35c3a",
     "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": "4f13a2210f777221fa4592df50a88f8c179ce963ef6188f8008d53599f46fec8",
     "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren": "b42995eb0dfd6ad543c6517e09f7bd74b44621569aa8411a4be206569d588de3",
-    "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet": "0307520adcfb9497d0b6dd6fde5962f01c9c1e87335aba6e1711d4e13f68ecb0",
     "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": "9078e2412b494d3fb25cc238e1f644c508156cb2674d18f798b3df516e77c6dc",
     "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet": "8b07ae455000410d607fefb5f75c58557ace68a1877ba183aa8162315439a8b7",
     "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden": "8de473b062675d422179aeb1e7619c1cf621a440cc434e2fabb77b37cbbfb254",
@@ -276,7 +254,6 @@
     "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor": "515660e7cccc156eed617a3f05eb21cfeae8efa59728973cf867b670ad691a56",
     "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro": "a78b7bbac3efee4241ea4c7c5fd5c58781bf1f0b510badf29344a4f492b15b32",
     "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": "2ad3a7229871ecd1c0b538dd066ffbdb7a972e6acb42e74d509262aecb80b052",
-    "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen": "31f81238e709b5eb726af71804a467dde22f7c10b68c619489947d9a6839fc55",
     "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": "75c24b61a45cc9b0fc2f3c093941eb125a9a5b8c0a9ca806e0d745c1cf0338f8",
     "2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert": "1a10d28b2299b364768d5e2d0517ff28b970f33fa6c2f56e75d67c4417b66ecf",
     "2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich": "a932ee391ffcfaee8d390067cb8e6354a58b7467bcec76d2a5a637bc3a1c62e9",
@@ -362,14 +339,6 @@
       ]
     },
     {
-      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
-      "grund": "kein sicherer deterministischer Bestandsheiler",
-      "checks": [
-        "F1-faktenfrische",
-        "F4-fachbefund"
-      ]
-    },
-    {
       "slug": "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
@@ -394,14 +363,6 @@
       "slug": "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
-        "F4-fachbefund"
-      ]
-    },
-    {
-      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
-      "grund": "kein sicherer deterministischer Bestandsheiler",
-      "checks": [
-        "F1-faktenfrische",
         "F4-fachbefund"
       ]
     },
@@ -488,14 +449,6 @@
       "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
-        "F4-fachbefund"
-      ]
-    },
-    {
-      "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
-      "grund": "kein sicherer deterministischer Bestandsheiler",
-      "checks": [
-        "F1-faktenfrische",
         "F4-fachbefund"
       ]
     },
@@ -618,6 +571,13 @@
       "checks": [
         "F1-faktenfrische",
         "F4-fachbefund"
+      ]
+    },
+    {
+      "slug": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
+      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "checks": [
+        "F1-faktenfrische"
       ]
     },
     {
