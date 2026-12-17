@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 17.12.2026 00:27 (Europe/Berlin)  
+> Automatisch aktualisiert: 17.12.2026 12:46 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -29,18 +29,18 @@
 ### Fr, 25. Dezember 2026
 - **07:30** ⏳ Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro/
+- **07:30** ⏳ Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife — _vergleich_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/
+### Mo, 28. Dezember 2026
 - **07:30** ⏳ WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich? — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich/
-### Mo, 28. Dezember 2026
-- **07:30** ⏳ Last Minute Urlaub: So findest du echte Reiseschnäppchen — _nutzen_ · Evergreen  
+- **11:30** ⏳ Last Minute Urlaub: So findest du echte Reiseschnäppchen — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp/
-- **11:30** ⏳ Gasabschlag berechnen: So prüfst du den monatlichen Betrag — _nutzen_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/
 ### Mi, 30. Dezember 2026
-- **07:30** ⏳ Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich — _nutzen_ · Evergreen  
+- **07:30** ⏳ Gasabschlag berechnen: So prüfst du den monatlichen Betrag — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/
+- **11:30** ⏳ Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss/
-- **11:30** ⏳ Weihnachten Budget planen: Geschenke und Feiertage — _nutzen_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/
 
 ## Zuletzt veröffentlicht
 
