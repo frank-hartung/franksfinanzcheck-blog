@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T10:45:59Z",
+  "generated_at": "2026-12-17T11:38:37Z",
   "modus": "kandidaten",
-  "commit": "b675759aa12e9106a7fcffcabab15c3e6d311d85",
+  "commit": "2e2cbf5895b9afe286e03215f85e5aea72836740",
   "kapazitaet": {
     "stichtag": "2026-12-17",
     "basis": "2026-12-17",
     "projiziert": false,
     "artikel": 173,
-    "faellig": 22,
-    "ueberfaellig": 12,
+    "faellig": 19,
+    "ueberfaellig": 11,
     "ueberfaellig_max_tage": 3,
     "naechste_frist": {
       "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
       "frist": "2026-12-18",
       "restlaufzeit": 1
     },
-    "budget": 22,
+    "budget": 19,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 22.0,
+    "kapazitaet_je_tag": 19.0,
     "bedarf_je_tag": 4.144,
     "bedarf_je_woche": 29.0,
-    "deckung_prozent": 530.8,
+    "deckung_prozent": 458.4,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 12,
+    "verletzungen_alt": 11,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -95,15 +95,6 @@
         "folgeprüfung": false
       },
       {
-        "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
-        "titel": "Internet-Flats vergleichen: Was kostet der Anschluss",
-        "frist": "2026-12-14",
-        "tag": "2026-12-17",
-        "tage_zu_spaet": 3,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
         "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
         "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
         "frist": "2026-12-14",
@@ -153,13 +144,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 12
+      "rueckstand_verletzungen": 11
     },
     "sockel": 12,
-    "empfohlenes_budget": 22,
+    "empfohlenes_budget": 19,
     "empfehlung_erreicht": true,
     "hartes_limit": 23,
-    "spitze_geprueft": 51
+    "spitze_geprueft": 52
   },
   "ursachen": [
     {
@@ -207,9 +198,10 @@
         "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
         "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
         "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
-        "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten"
+        "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
+        "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
       ],
-      "anzahl": 39
+      "anzahl": 40
     },
     {
       "check": "F1-faktenfrische",
@@ -221,10 +213,9 @@
         "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
         "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
-        "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
-        "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
+        "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
       ],
-      "anzahl": 5
+      "anzahl": 4
     },
     {
       "check": "T5-lesbarkeit",
@@ -313,23 +304,23 @@
     }
   ],
   "befundlage": {
-    "offen": 401,
-    "seiten": 98,
-    "live_befunde": 111,
-    "live_seiten": 39,
-    "ueberholt": 211,
+    "offen": 423,
+    "seiten": 99,
+    "live_befunde": 114,
+    "live_seiten": 40,
+    "ueberholt": 190,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 48,
     "frist_tage": 14,
-    "ueber_frist": 193,
+    "ueber_frist": 177,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
       "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 6,
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 2,
       "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 1,
-      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 16,
+      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 18,
       "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 4,
       "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 3,
       "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 2,
@@ -356,13 +347,14 @@
       "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": 3,
       "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": 1,
       "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": 2,
-      "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 4,
+      "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 1,
       "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": 12,
       "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": 1,
       "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 5,
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
       "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3,
-      "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": 3
+      "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": 3,
+      "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": 4
     }
   },
   "tool_fehler": {},
@@ -616,7 +608,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "0b56f83262a9287aa88a (luecke): wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann; 271a1deaa6d916cbdf35 (luecke): alter Standardtarif ... 580 € | günstiger Basistarif ... 285 € | starker Tarif ... 395 € | teurer Filialtarif ... 735 €; 3079351263f58920fe35 (praezision): Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein; 3c00a2866c1ae39221a6 (lu"
+          "detail": "06c02adb918539c238ae (luecke): Es fehlt der Hinweis auf den Regulierungsrahmen zur im Koalitionsvertrag angekündigten Weiterentwicklung der Elementarschadenversicherung, was für die langfristige Planung relevant ist.; 0b56f83262a9287aa88a (luecke): wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann; 271a1deaa6d916cbdf35 (luecke): alter Standardtarif ... 580 € | günstiger Basistar"
         }
       ]
     },
@@ -2048,7 +2040,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "381dd90113dd1ee72f39 (praezision): Das Versprechen, 'alle Gebühren' auf Portalen zu sehen, ist ohne Messgröße unpräzise, da Portale systembedingt nur eine Marktauswahl zeigen.; 4483a81dd1c292034cd0 (praezision): Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ ohne messbare Daten oder konkrete Preisbeispiele.; 6f4b591e9cadb27adf49 (luecke): Bei der Erwähnung von Stornierun"
+          "detail": "cf60024b74a5e86b50c0 (luecke): Die statistische Aussage zur Preisgünstigkeit von Dienstag und Mittwoch ist eine Marktprognose ohne Beleg in der genannten Quelle."
         }
       ]
     },
@@ -2421,7 +2413,7 @@
       "checks": []
     },
     "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": {
-      "sha256": "1b7a78d1002047257ebf34a8cce58d9a28bf4ca9f8c97a21dea9353842a8db65",
+      "sha256": "28c3a076d6e0c896cb5bc4f404931d063e0cd38e0c1ad0367acf241c0ad66ae7",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2432,16 +2424,16 @@
         "redundanz": "blockiert",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "unbekannt (Erstrecherche ausstehend)",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-01-16",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
-          "check": "F1-faktenfrische",
+          "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "25d501487b22419f2535 (praezision): Eine Preisgarantie schützt nicht zwingend vor plötzlicher Einstellung der Belieferung; ein Anbieter beendete die Versorgung trotz 10-jähriger Garantieankündigung kurzfristig zum 31.10.2026.; 372a30ac7880a7039c1a (praezision): Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 tr"
         },
         {
           "check": "Q2-quellen-vorhanden",
