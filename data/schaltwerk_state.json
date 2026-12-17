@@ -1,7 +1,6 @@
 {
   "ausgeloest": {
     "kanal-konfig-drift::konfig:aa842ff5f9594d2f": "2026-11-06T17:55:19+01:00",
-    "nacht-planung::planung:2026-11-02": "2026-11-02T08:37:08+01:00",
     "nacht-planung::planung:2026-11-03": "2026-11-03T09:31:51+01:00",
     "nacht-planung::planung:2026-11-04": "2026-11-04T10:48:18+01:00",
     "nacht-planung::planung:2026-11-05": "2026-11-05T07:34:10+01:00",
@@ -83,7 +82,6 @@
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/inland/gasreserve-126.html": "2026-11-12T13:34:27+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/inland/innenpolitik/koalitionsausschuss-einigung-stromsteuer-spritpreisdeckel-100.html": "2026-11-18T11:39:37+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/inland/innenpolitik/was-bringt-stromsteuer-senkung-koalitionsausschuss-100.html": "2026-11-18T11:39:37+01:00",
-    "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/arbeitsmarkt/ig-metall-warnstreiks-120.html": "2026-11-02T08:37:08+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/arbeitsmarkt/tarifbindung-ausstieg-100.html": "2026-12-07T12:26:38+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/energie/bundesnetzagentur-gaskraftwerke-100.html": "2026-11-03T17:30:15+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html": "2026-12-11T22:53:27+01:00",
@@ -125,7 +123,6 @@
     "datei:data/social/channels.yaml": "aa842ff5f9594d2f"
   },
   "slots": {
-    "slot:2026-11-02:03:40": "2026-11-02T08:37:08+01:00",
     "slot:2026-11-03:03:40": "2026-11-03T09:31:51+01:00",
     "slot:2026-11-04:03:40": "2026-11-04T10:48:18+01:00",
     "slot:2026-11-05:03:40": "2026-11-05T07:34:10+01:00",
