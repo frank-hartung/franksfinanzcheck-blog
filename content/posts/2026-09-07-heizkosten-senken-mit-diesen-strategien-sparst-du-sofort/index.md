@@ -160,13 +160,13 @@ Notiere Wetter und Abwesenheiten knapp dazu. So erkennst du Trends, ohne einen k
 
 Wenn es mit dem Anbieter ernsthaft klemmt, bist du nicht auf Kulanz angewiesen. Der Verbraucherservice Energie der Bundesnetzagentur nimmt Anfragen und Beschwerden entgegen. Bei Streit mit Versorgern vermittelt die [Schlichtungsstelle Energie](https://www.schlichtungsstelle-energie.de/) kostenfrei für private Verbraucher. Marktpreise bündelt die Bundesnetzagentur in ihren [Preisübersichten für Haushaltskunden](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html) und auf der Plattform [SMARD](https://www.smard.de/).
 
-Rechne jedes Angebot mit deiner tatsächlichen Jahresmenge durch. Wichtig sind:
+Ein Vergleich lohnt sich erst, wenn du ihn mit deiner eigenen Jahresmenge rechnest. Prüfe beim Durchsehen eines Tarifs diese fünf Punkte:
 
-- Gesamtpreis im ersten Jahr,
-- Preis ohne Bonus,
-- Laufzeit und [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/),
-- Umfang und Dauer einer [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/),
-- monatliche Zahlung statt Vorkasse.
+- den Gesamtpreis im ersten Jahr, eingerechnet noch ohne Boni,
+- die Aufteilung zwischen Arbeitspreis und Grundpreis,
+- die Laufzeit samt [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/),
+- den Umfang und die Dauer der [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/),
+- die Zahlungsweise: monatlich statt im Voraus.
 
 > 💡 **Schnell-Tipp von FranksFinanzcheck:** Wenn dein Vertrag deutlich teurer wirkt, kannst du hier aktuelle Angebote prüfen: [**Gasanbieter vergleichen & wechseln**](/go/gas/). Der Link ist Werbung; für dich entstehen keine Mehrkosten.
 

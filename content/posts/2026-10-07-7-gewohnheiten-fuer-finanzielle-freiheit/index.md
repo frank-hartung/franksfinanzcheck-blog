@@ -76,9 +76,6 @@ Dann kannst du entscheiden, was bleiben soll und was sich ändern darf.
 Darum geht es hier konkret: sieben Gewohnheiten für finanzielle Freiheit.
 
 
-Darum geht es hier konkret: sieben Gewohnheiten für finanzielle Freiheit.
-
-
 Finanzielle Freiheit ist kein fester Kontostand. Für manche heißt sie, eine unerwartete Rechnung ohne Kredit zu bezahlen.
 
 Andere wollen eine berufliche Pause planen oder weniger abhängig von einem einzelnen Einkommen sein. Dein Ziel hängt von deiner Lage ab.
@@ -214,11 +211,6 @@ Finanzielle Freiheit entsteht selten plötzlich. Sie wächst, wenn du deine Ents
 **Für deinen nächsten Check:** Mach den Termin klein genug für eine normale Woche: erst Abbuchungen prüfen, beim nächsten Termin die Rücklage. Ein erledigter Schritt bringt mehr als eine lange Wunschliste.
 
 **Weiterlesen:** [Ratgeber Frugalismus](../../pillar/frugalismus/) · [Finanzieller Puffer: Wie viel Notgroschen ist genug?](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/) · [Sparen im Herbst](../../posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/)
-
-
-
-Genau das ist der Hebel: sieben Gewohnheiten für finanzielle Freiheit.
-
 
 Genau das ist der Hebel: sieben Gewohnheiten für finanzielle Freiheit.
 

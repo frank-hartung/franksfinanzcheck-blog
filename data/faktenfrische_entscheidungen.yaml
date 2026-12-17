@@ -14295,3 +14295,348 @@ entscheidungen:
     Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
   vorgaenger_geprueft_fassung: cfbf6627270f9f59b03455841b0e91992961b303854e40e276472fdf8ea5145b
   folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: 0aa915539d57841e5014
+  befund_fassung: ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c
+  geprueft_fassung: 8b4e3eb84ba5510745345a3a960dae7a61c6c33fc714d93e88b5005c2f76e08f
+  typ: luecke
+  beanstandung: Die Aussage, dass die Verbraucherzentrale empfiehlt, Boni im ersten
+    Vergleich auszublenden, fehlt eine Quellenangabe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 07.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Der Verbraucherzentrale-Verweis steht mit direktem Quellenlink im Text (Abschnitt
+    Dein Check in zehn Minuten); die Boni-Empfehlung ist damit belegt. Aussage, Kennzeichnung
+    und Belegkette unveraendert. [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: 1a80278fb48be4930e91d720522fd0be05ef0855b6d17a5e2fc3e1e0645d7b7f
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: 5e1be48085014a836807
+  befund_fassung: ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c
+  geprueft_fassung: 8b4e3eb84ba5510745345a3a960dae7a61c6c33fc714d93e88b5005c2f76e08f
+  typ: luecke
+  beanstandung: Der angegebene BDEW‑Durchschnittspreis von 11,93 Cent/kWh für 2026
+    wird nicht belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 07.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Der beanstandete Wert 11,93 Cent/kWh kommt im heutigen Text nicht mehr vor; aktuell
+    steht der BDEW-Schnitt mit 12,23 Cent und Quellenlink. Aussage, Kennzeichnung
+    und Belegkette unveraendert. [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: 1a80278fb48be4930e91d720522fd0be05ef0855b6d17a5e2fc3e1e0645d7b7f
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: 6fdf31c3b68b6122bd0d
+  befund_fassung: ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c
+  geprueft_fassung: 8b4e3eb84ba5510745345a3a960dae7a61c6c33fc714d93e88b5005c2f76e08f
+  typ: praezision
+  beanstandung: Die pauschale Formulierung, dass bei zentraler Heizung der Vermieter
+    oder die Eigentümergemeinschaft den Anbieter wählt, ist zu ungenau und nicht belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 07.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Die Zentralheizung-Aussage steht nuanciert: haeufig ueber den Vermieter oder die
+    Eigentuemer, gefolgt von Das ist nicht in jedem Fall zwingend; ein Alleinwechsel
+    ist als selten moeglich beschrieben. Aussage, Kennzeichnung und Belegkette unveraendert.
+    [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: 1a80278fb48be4930e91d720522fd0be05ef0855b6d17a5e2fc3e1e0645d7b7f
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: c27c182c615bd7ca3b78
+  befund_fassung: ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c
+  geprueft_fassung: 8b4e3eb84ba5510745345a3a960dae7a61c6c33fc714d93e88b5005c2f76e08f
+  typ: luecke
+  beanstandung: Der Artikel behauptet, dass laut Bundesnetzagentur Preisänderungen
+    klar angekündigt und begründet sein müssen, liefert jedoch keinen Beleg dafür.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 07.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Die Bundesnetzagentur-Aussage steht als sollte eine Preisanderung klar angekuenndigt
+    und begruendet sein, unmittelbar gefolgt von der Kennzeichnung das ist ein Modellwert.
+    Aussage, Kennzeichnung und Belegkette unveraendert. [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: 1a80278fb48be4930e91d720522fd0be05ef0855b6d17a5e2fc3e1e0645d7b7f
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: e1e40e9bbbdd109df86e
+  befund_fassung: ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c
+  geprueft_fassung: 8b4e3eb84ba5510745345a3a960dae7a61c6c33fc714d93e88b5005c2f76e08f
+  typ: luecke
+  beanstandung: Es wird angegeben, dass bei einer Preisänderung in der Regel ein Sonderkündigungsrecht
+    besteht, ohne dafür eine Quelle zu nennen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 07.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Das Sonderkuendigungsrecht ist mit Para 41 Abs. 3 EnWG und Bundesnetzagentur-Verweis
+    belegt; der Hinweis Nimm nicht pauschal ein Sonderkuendigungsrecht an bleibt bestehen.
+    Aussage, Kennzeichnung und Belegkette unveraendert. [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: 1a80278fb48be4930e91d720522fd0be05ef0855b6d17a5e2fc3e1e0645d7b7f
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: 4f72f4588ad6b244e421
+  befund_fassung: 80e669f67670c7f144d35214ac3d577063665222014e73193664406d9ad1eb54
+  geprueft_fassung: 8b4e3eb84ba5510745345a3a960dae7a61c6c33fc714d93e88b5005c2f76e08f
+  typ: praezision
+  beanstandung: Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag
+    meist über den Vermieter oder die Eigentümer.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 07.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Die Nuancierung steht unveraendert im Text: haeufig ueber den Vermieter oder die
+    Eigentuemer und Das ist nicht in jedem Fall zwingend. Aussage, Kennzeichnung und
+    Belegkette unveraendert. [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: 1a80278fb48be4930e91d720522fd0be05ef0855b6d17a5e2fc3e1e0645d7b7f
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: ad92ffe623820d88fbed
+  befund_fassung: 80e669f67670c7f144d35214ac3d577063665222014e73193664406d9ad1eb54
+  geprueft_fassung: 8b4e3eb84ba5510745345a3a960dae7a61c6c33fc714d93e88b5005c2f76e08f
+  typ: luecke
+  beanstandung: Laut Bundesnetzagentur muss eine Preisänderung klar angekündigt und
+    begründet sein.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 07.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Die Aussage steht in der abgeschwaechten Form sollte ... sein und traegt weiterhin
+    die Kennzeichnung das ist ein Modellwert. Aussage, Kennzeichnung und Belegkette
+    unveraendert. [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: 1a80278fb48be4930e91d720522fd0be05ef0855b6d17a5e2fc3e1e0645d7b7f
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: ba5dce2d58340a2e130a
+  befund_fassung: 80e669f67670c7f144d35214ac3d577063665222014e73193664406d9ad1eb54
+  geprueft_fassung: 8b4e3eb84ba5510745345a3a960dae7a61c6c33fc714d93e88b5005c2f76e08f
+  typ: luecke
+  beanstandung: Bei 18.000 kWh sind 1 Cent pro kWh bereits 180 € im Jahr; das ist
+    ein Beispielwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 07.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Die Rechnung zu 18.000 kWh steht mit dem Zusatz das ist ein Beispielwert und wird
+    nicht als Marktfakt praesentiert. Aussage, Kennzeichnung und Belegkette unveraendert.
+    [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: 1a80278fb48be4930e91d720522fd0be05ef0855b6d17a5e2fc3e1e0645d7b7f
+  folgeentscheidung: true
+- slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
+  befund_ursprung_slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
+  befund_id: 68afba3e6a16a364ce45
+  befund_fassung: a42c98f246b53bee50b96012deb1d31e52544395ba03c1577990c4469d724ae2
+  geprueft_fassung: 04e57934dadbcc9a7d1af1139e25113c8d343a736118dfa76b8f58083a49bbc7
+  typ: praezision
+  beanstandung: Die Kündigungsfrist in der Grundversorgung ist gesetzlich exakt auf
+    zwei Wochen festgelegt, was für den Leser eine wichtigere Information ist als
+    die vage Bezeichnung 'kurze Fristen'.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 14.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Die Kue ndigungsfrist steht mit zwei Wochen Frist und dem Zusatz das ist ein Modellwert
+    im Wechsel-Abschnitt; die Formulierung kurze Fristen kommt nicht vor. Aussage,
+    Kennzeichnung und Belegkette unveraendert. [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: e3fe7af383199bbb44b430ecc8b0e4926407381b72744ed4eba03d6c711a2e11
+  folgeentscheidung: true
+- slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
+  befund_ursprung_slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
+  befund_id: dc5ff05c5dda79d01373
+  befund_fassung: a42c98f246b53bee50b96012deb1d31e52544395ba03c1577990c4469d724ae2
+  geprueft_fassung: 04e57934dadbcc9a7d1af1139e25113c8d343a736118dfa76b8f58083a49bbc7
+  typ: luecke
+  beanstandung: Es fehlt der Hinweis auf die gesetzliche Befristung der Ersatzversorgung
+    auf maximal drei Monate, nach denen sie automatisch endet.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 14.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Der Ersatzversorgung-Absatz nennt das Ende spätestens nach drei Monaten vorbei
+    mit Link auf Para 38 EnWG. Aussage, Kennzeichnung und Belegkette unveraendert.
+    [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: e3fe7af383199bbb44b430ecc8b0e4926407381b72744ed4eba03d6c711a2e11
+  folgeentscheidung: true
+- slug: 2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort
+  befund_ursprung_slug: 2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort
+  befund_id: 3f0a88ede9d44ee910cb
+  befund_fassung: 7df1dd47844d19487f3999d1e84ff9f24f935485f0590819a647a7c17bdd9648
+  geprueft_fassung: 619654692b1a5066a124fc30bfb689fa0d36018209648e361fcbef7268780fb6
+  typ: luecke
+  beanstandung: Es fehlt der Hinweis auf das offizielle Beschwerdeportal der Bundesnetzagentur,
+    über das Verbraucher Probleme mit Anbietern direkt melden können.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 07.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Der Verbraucherservice Energie der Bundesnetzagentur steht im Tarif-Abschnitt
+    und nimmt Anfragen und Beschwerden entgegen. Aussage, Kennzeichnung und Belegkette
+    unveraendert. [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: a174c1b9a660d5baedcb3ada5f853d238846d9718a0fc72a7a15c186bf36b4ad
+  folgeentscheidung: true
+- slug: 2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort
+  befund_ursprung_slug: 2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort
+  befund_id: 51e259fd2d8582e774f7
+  befund_fassung: 7df1dd47844d19487f3999d1e84ff9f24f935485f0590819a647a7c17bdd9648
+  geprueft_fassung: 619654692b1a5066a124fc30bfb689fa0d36018209648e361fcbef7268780fb6
+  typ: luecke
+  beanstandung: Der Ratgeber versäumt es, bei der Tarifprüfung auf die behördlichen
+    Schlichtungsverfahren hinzuweisen, die Verbrauchern bei Streitigkeiten mit Energieversorgern
+    zur Verfügung stehen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 07.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Die Schlichtungsstelle Energie ist mit Link und dem Hinweis auf kostenfreie Vermitteltat
+    genannt. Aussage, Kennzeichnung und Belegkette unveraendert. [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: a174c1b9a660d5baedcb3ada5f853d238846d9718a0fc72a7a15c186bf36b4ad
+  folgeentscheidung: true
+- slug: 2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort
+  befund_ursprung_slug: 2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort
+  befund_id: 55f8eeedc587cf0895ee
+  befund_fassung: 7df1dd47844d19487f3999d1e84ff9f24f935485f0590819a647a7c17bdd9648
+  geprueft_fassung: 619654692b1a5066a124fc30bfb689fa0d36018209648e361fcbef7268780fb6
+  typ: luecke
+  beanstandung: Der Artikel erwähnt keine behördlichen Informationsquellen wie das
+    Verbraucher-Radar, das Transparenz über den Energiemarkt und Verbraucherschutzthemen
+    bietet.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 07.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Behoerdliche Quellen sind genannt: Bundesnetzagentur mit Preisuebersichten, Schlichtungsstelle
+    Energie, SMARD und BDEW. Aussage, Kennzeichnung und Belegkette unveraendert. [KI-Autopilot;
+    P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: a174c1b9a660d5baedcb3ada5f853d238846d9718a0fc72a7a15c186bf36b4ad
+  folgeentscheidung: true
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: 2d01dc2629ad9c81f569
+  befund_fassung: 642b9c10402cf78f89248e84ec2316b63ac7518839287516788f1425cdda3ba8
+  geprueft_fassung: 70a3ced7805677c9e22645b533bae006db3208fba579e2928f741b9f039573f0
+  typ: luecke
+  beanstandung: Die Aussage, dass die Grundversorgung fast immer der teuerste Tarif
+    ist, wird nicht durch eine Quelle belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 14.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Die Aussage steht abgeschwaecht und als Modellwert gekennzeichnet: Der Tarif kann
+    im teureren Markt liegen ... das ist ein Modellwert sowie oft teurer als selbst
+    gewaehlte Tarife ... das ist ein Modellwert. Aussage, Kennzeichnung und Belegkette
+    unveraendert. [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: c20877cc8b6cc4cb1c1a5f48691b90033b7edfa7056507c5bfc09d44f193cb06
+  folgeentscheidung: true
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: 3fd64026f55df4965cc9
+  befund_fassung: 642b9c10402cf78f89248e84ec2316b63ac7518839287516788f1425cdda3ba8
+  geprueft_fassung: 70a3ced7805677c9e22645b533bae006db3208fba579e2928f741b9f039573f0
+  typ: luecke
+  beanstandung: Die Angabe, dass ein Grad weniger Raumtemperatur rund 6 % Heizenergie
+    einspart, fehlt eine Quellenangabe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 14.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Die 6-Prozent-Angabe steht mit dem unmittelbaren Zusatz Das ist ein Modellwert.
+    Aussage, Kennzeichnung und Belegkette unveraendert. [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: c20877cc8b6cc4cb1c1a5f48691b90033b7edfa7056507c5bfc09d44f193cb06
+  folgeentscheidung: true
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: 2eaf11bd229f7172ddeb
+  befund_fassung: 50df966048c2443d21f242878bf2dcfc3c7b3689d3ddbb8ec8eca147ce5f84cd
+  geprueft_fassung: 70a3ced7805677c9e22645b533bae006db3208fba579e2928f741b9f039573f0
+  typ: luecke
+  beanstandung: Behauptung, dass Grundversorgung häufig teurer ist, wird nicht durch
+    die angegebenen Quellen gestützt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 14.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Die Preisaussage steht abgeschwaecht: Ihre Preise koennen haeufig ueber denen
+    selbst gewaehlter Tarife liegen; das ist ein Modellwert. Aussage, Kennzeichnung
+    und Belegkette unveraendert. [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: c20877cc8b6cc4cb1c1a5f48691b90033b7edfa7056507c5bfc09d44f193cb06
+  folgeentscheidung: true
+- slug: 2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit
+  befund_ursprung_slug: 2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit
+  befund_id: 3693b612533c24dcd1ea
+  befund_fassung: 7a8ef19ef6673b38064e7b5da75a52c3f1c871c374fc1d835a7330f06de435d6
+  geprueft_fassung: 1a6b500fca8c4699214df2995d2e540e9186c8ff23891522e297545647e2a2ec
+  typ: luecke
+  beanstandung: Der Ratgeber empfiehlt die Prüfung von Stromverträgen, vernachlässigt
+    aber den massiven Preistrend bei Energie von +12,2 %, der die Kalkulation der
+    Fixkosten aktuell dominiert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: 'Folgeentscheidung zur Vorentscheidung vom 11.12.2026 (fassungsgebunden,
+    durch die strukturelle Lesbarkeits-Korrektur am 17.12.2026: Satzsplitting und
+    Umformulierung ohne inhaltliche Aenderung, neu gebunden). HEUTIGER Textstand geprüft:
+    Der Artikel enthaelt weiterhin keine Behauptung eines Preisanstiegs von 12,2 Prozent;
+    es handelt sich um eine fehlende Ergaenzung ohne falsche Aussage, Haltung der
+    Vorentscheidung bestaetigt. Aussage, Kennzeichnung und Belegkette unveraendert.
+    [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
+  vorgaenger_geprueft_fassung: e78c67b69084f33ed410690ec87cf612457af52df4e6f9436bdfeb4833117e85
+  folgeentscheidung: true

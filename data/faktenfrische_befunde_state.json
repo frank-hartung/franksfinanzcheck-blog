@@ -1,11 +1,11 @@
 {
-  "erzeugt": "2026-12-17T12:03:36Z",
+  "erzeugt": "2026-12-17T23:25:10Z",
   "stichtag": "2026-12-17",
   "offen": 429,
   "seiten": 99,
   "live_seiten": 40,
   "live_befunde": 114,
-  "ueberholt": 206,
+  "ueberholt": 211,
   "ohne_fassung": 10,
   "seite_fehlt": 0,
   "entfallen": 3,
@@ -1676,6 +1676,17 @@
       "nicht_entscheidbar_grund": ""
     },
     {
+      "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
+      "id": "3a607c5a8d1ea38f6b9c",
+      "typ": "luecke",
+      "text": "Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad als Faustwert im Modellfall.",
+      "beleg": "",
+      "alter_tage": 15,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
       "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
       "id": "cbc90c8599328f2fab9b",
       "typ": "luecke",
@@ -2391,6 +2402,50 @@
       "nicht_entscheidbar_grund": ""
     },
     {
+      "slug": "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife",
+      "id": "25d501487b22419f2535",
+      "typ": "praezision",
+      "text": "Eine Preisgarantie schützt nicht zwingend vor plötzlicher Einstellung der Belieferung; ein Anbieter beendete die Versorgung trotz 10-jähriger Garantieankündigung kurzfristig zum 31.10.2026.",
+      "beleg": "",
+      "alter_tage": 0,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife",
+      "id": "372a30ac7880a7039c1a",
+      "typ": "praezision",
+      "text": "Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 trotz Garantien für unzulässig erklären.",
+      "beleg": "",
+      "alter_tage": 0,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife",
+      "id": "acb553260430ccc2c9d8",
+      "typ": "luecke",
+      "text": "Für die Marktprüfung ist die neue Festlegung HEDWIG der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten relevant, die im November 2026 erlassen wurde.",
+      "beleg": "",
+      "alter_tage": 0,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife",
+      "id": "db089bda4286a65b7bb9",
+      "typ": "luecke",
+      "text": "Der Ratgeber setzt die Kenntnis der Tarifunterschiede voraus, obwohl 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht kennen.",
+      "beleg": "",
+      "alter_tage": 0,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
       "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
       "id": "05be346e82c80b2a8664",
       "typ": "luecke",
@@ -2748,17 +2803,6 @@
       "typ": "luecke",
       "text": "Keine Quelle belegt, dass beim Lieferantenwechsel der technische Anschluss unverändert bleibt und bei Verzögerung Grund‑ oder Ersatzversorgung greift.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 15,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
-      "id": "3a607c5a8d1ea38f6b9c",
-      "typ": "luecke",
-      "text": "Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad als Faustwert im Modellfall.",
-      "beleg": "",
       "alter_tage": 15,
       "fassung_status": "aktuell",
       "entscheidbar": true,
@@ -4794,50 +4838,6 @@
       "typ": "luecke",
       "text": "Fehlende Quelle für die Abschreibungsdauer von PC, Monitor, Drucker (drei Jahre)",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 0,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife",
-      "id": "25d501487b22419f2535",
-      "typ": "praezision",
-      "text": "Eine Preisgarantie schützt nicht zwingend vor plötzlicher Einstellung der Belieferung; ein Anbieter beendete die Versorgung trotz 10-jähriger Garantieankündigung kurzfristig zum 31.10.2026.",
-      "beleg": "",
-      "alter_tage": 0,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife",
-      "id": "372a30ac7880a7039c1a",
-      "typ": "praezision",
-      "text": "Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 trotz Garantien für unzulässig erklären.",
-      "beleg": "",
-      "alter_tage": 0,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife",
-      "id": "acb553260430ccc2c9d8",
-      "typ": "luecke",
-      "text": "Für die Marktprüfung ist die neue Festlegung HEDWIG der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten relevant, die im November 2026 erlassen wurde.",
-      "beleg": "",
-      "alter_tage": 0,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife",
-      "id": "db089bda4286a65b7bb9",
-      "typ": "luecke",
-      "text": "Der Ratgeber setzt die Kenntnis der Tarifunterschiede voraus, obwohl 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht kennen.",
-      "beleg": "",
       "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
