@@ -1,0 +1,281 @@
+# Freigabeprüfung & Entscheidungsempfehlung – Frank Hartung
+
+**Prüfdatum:** 17.12.2026
+**Prüfgegenstand:** FranksFinanzcheck – Live-Bestand (92 Artikel), offene F4-Fachbefunde, Release-Freigabe
+**Prüfmodus:** lokaler Build-, Gate- und Bestandslauf im Arbeitsbaum (Hugo 0.168.0, `release_scorecard.py --live --streng`, F4-Autopilot-Trockenlauf, Sitecheck, Lesbarkeits-Gate); **keine** Live-Abnahme des deployten Servers
+**Empfehlung:** **GESAMTFREIGABE: NO-GO** – mit klarem Staffelpfad zum GO (Abschnitt 5)
+**Freigabe-Hilfe:** vorbefüllte Entscheidungsvorlage für den Betreiber in Abschnitt 6
+
+> Diese Vorlage ist eine fachliche und technische Entscheidungshilfe, keine Rechtsberatung und keine Betreibererklärung. Sie enthält keine Freigabe im Namen von Frank Hartung. Die Unterschrift am Ende darf nur Frank nach Prüfung der bezeichneten Fassung leisten.
+
+---
+
+## 1. Kurzentscheid – die Empfehlung in fünf Sätzen
+
+1. **Kein Gesamt-GO heute.** Die frische Vollbestandsmessung weist **44 von 92 Live-Artikeln als blockiert** aus (42 freigabe-reif, 6 mit Warnung, 0 Werkzeugfehler). **429 F4-Fachbefunde** sind offen, davon **114 auf 40 Live-Seiten** – alle 114 sitzen auf blockierten Artikeln (40 der 44), kein freigabe-reifer Artikel trägt einen offenen Fachbefund. Rechtliche Restpunkte (KI-VO-Nachweise, Partnerbedingungen) sind nicht abgeschlossen.
+2. **Kein Grund für Panikmaßnahmen.** Build (134 Seiten) und Sitecheck (0 harte Funde, 0 Hinweise) sind grün, die Scorecard misst ohne Werkzeugfehler. Die Scorecard ist eine Release-Entscheidung, **kein Rückschaltbefehl**: blockierte Live-Seiten bleiben online; ein Offline- oder Pauschal-`noindex`-Eingriff wäre angesichts dieser Messung unverhältnismäßig und wurde nicht veranlasst.
+3. **Der Rückbau läuft und ist messbar – nicht eingefroren.** Seit dem 06.12. sind **347 Entscheidungen** im F4-Ledger eingetragen (Ø ~28/Tag, zuletzt 47 am 16.12.). Der releasekritische Live-Rückstand sank **235 (06.12.) → 123 (14.12.) → 114 (heute)**; die Scorecard stieg von 29–31 freigabereif (05.12.) auf **42** (heute).
+4. **Der Engpass ist nicht „die 425/429 Befunde“, sondern eine überschaubare Liste:** 114 Live-Befunde auf 40 Artikeln, 12 Artikel mit Nicht-F4-Blockern (Lesbarkeit, Duplikate, Faktenalter) und die rechtlichen Nachweise. Die übrigen ~315 Befunde liegen auf Entwürfen und Nicht-Live-Seiten und blockieren den Live-Bestand nicht.
+5. **Empfohlene Entscheidung: Staffelpfad A–D** (Abschnitt 5) – Teilbestand bestätigen, Nicht-F4-Paket diese Woche schließen, KI-Autopilot weiterlaufen lassen, Gesamt-GO erst nach grüner Voll-Scorecard und vollständigen Nachweisen. **Harte Betreiberfrist: Partnerbedingungen CHECK24/Tarifcheck bis 29.12.2026.**
+
+---
+
+## 2. Prüfbelege 17.12.2026 (gemessen, nicht behauptet)
+
+| Prüfpunkt | Ergebnis am 17.12.2026 | Einordnung |
+|---|---|---|
+| Hugo-Build | 134 Seiten gebaut (`hugo --destination public`) | ✅ bestanden |
+| Sitecheck | **0 harte Funde, 0 Hinweise** (736 Bilder, 181 Tabellen geprüft) | ✅ bestanden; prüft nicht die fachliche Richtigkeit jedes Artikels |
+| Release-Scorecard-Selbsttest | bestanden (SSOT-Form, Publish-Gate-Deckung, Siegel-Bindung, Exit-Vertrag) | ✅ bestanden |
+| Live-Scorecard (`--live --streng`, nach Build) | **42 freigabe-reif, 44 blockiert, 6 Warnung, 0 Werkzeugfehler**, Exit 1 | **Gesamtbestand nicht freigegeben** |
+| Gesamt-Dimensionen | Technik ❌ · Quellen ⚠️ · Faktenalter ❌ · Affiliate ✅ · Redundanz ❌ · YMYL ✅ · Freigabe ➖ · Revision ❌ | Faktenalter ist die Hauptursache (41 Artikel) |
+| Blockierende Checks (je Artikel) | F4-Fachbefund 40 · F1-Faktenfrische 4 · T5-Lesbarkeit 4 · RD1-Duplikate 2 · T6-Textverständnis 2 · RD2-Einzigartigkeit 2 · T1-Länge 1 | 33 Artikel **nur** Faktenalter, 11 mit kombinierten Blockern |
+| Lesbarkeits-Bestands-Gate | **❌** – 4 Live-Artikel unter Floor 60: KFZ 51,5 · Grundversorgung 56,4 · Gasabschlag 59,5 · Gasrechnung 59,8 | handwerkliche Politur nötig |
+| F4-Bestandsakte | **429 offen** auf 99 Seiten · davon **114 auf 40 Live-Seiten** · ältester 48 Tage · über 14-Tage-Frist: 180 · in Eskalation: 140 | Quelle: `BEFUND-AKTE.md`, Stand 17.12. 12:03 UTC |
+| F4-Trockenlauf (lokal, `f4_autopilot.py`) | **429 offen → 405 geprüft → 0 deterministisch schließbar**, 0 KI-Aufrufe (Sandbox ohne `GROQ_API_KEY`/`GEMINI_API_KEY`); die 24 übrigen sitzen auf 5 Pillar-Seiten außerhalb des Loops (s. 4.2) | Schließung passiert in CI, nicht lokal – siehe 4.2 |
+| F4-Entscheidungen im Ledger | **347 seit dem 06.12.2026** (52 am 07.12., 76 am 08.12., 47 am 16.12., 27 am 17.12. laufend) | der Abfluss arbeitet tatsächlich |
+| Tageslauf „Faktenfrische (Bestand)“ | täglich 04:40 UTC; Autopilot-Schritt ✅, Gesamtlauf **Exit 4** („KI-Fachprüfung unvollständig“) in **9 der letzten 10 planmäßigen Läufe** (13 von 15 Läufen gesamt; letzter Lauf 50039609264) | fail-closed und ehrlich, aber rot – Ursache klären (P1) |
+| F1-Faktenfrische-Kapazität | 173 Seiten · fällig 19 / überfällig 11 · Bedarf 4,1/Tag vs. Angebot 19/Tag · **Deckung 458 %** | Kapazität kein Problem; rote F1 sind echte Inhaltsbefunde |
+| KI-VO-Nachweise | Anbieter-Markierungsauskünfte nicht versendet · Live-Abnahme fehlt · `docs/ki-vo-abschluss/abschluss.json` **existiert nicht** · Betreibererklärung ununterschrieben · Anbieter-PR #1591 offen | ❌ offen (Frist 02.12.2026 für Anbieter-Bestand verstrichen; Betreiberpflicht ohne Übergangsfrist) |
+| Partnerbedingungen | CHECK24-/Tarifcheck-Portalprüfung (Login) offen, Frist **29.12.2026** | ❌ offen, Betreiber-Aufgabe |
+| Pilotartikel `2026-08-10-sicher-heizen-…` | **freigabe-reif** (seit 05.12. überarbeitet und angenommen) | ✅ – ersetzt aber keine Gesamtfreigabe |
+
+**Quellen im Repository:** `RELEASE-SCORECARD.md`, `data/release_scorecard_state.json`, `data/release_scorecard_history.jsonl`, `BEFUND-AKTE.md`, `data/faktenfrische_befunde_state.json`, `data/faktenfrische_entscheidungen.yaml`, `RECHT-UPDATE-REPORT.md` (Nachtrag 01.12.2026), `docs/archiv/FREIGABE-EMPFEHLUNG-2026-12-05.md`.
+
+---
+
+## 3. Was sich seit der Vorlage vom 05.12.2026 geändert hat
+
+| Größe | 05.12.2026 | 17.12.2026 | Richtung |
+|---|---:|---:|---|
+| Live-Artikel freigabe-reif | 29–31 | **42** | ↑ +11 |
+| Live-Artikel blockiert | 59–61 | **44** | ↓ −15 bis −17 |
+| Warnungen / Werkzeugfehler | 3 / 0 | 6 / 0 | – |
+| Offene F4-Befunde gesamt | 393–404 | **429** | ↑ leicht (Zufluss überwiegt kurzfristig) |
+| Offene F4-Befunde **live** | 235 (06.12.) | **114** | ↓ **−51 %** |
+| Über der 14-Tage-Frist | 256–262 | 180 | ↓ |
+| F4-Entscheidungen im Ledger (kumuliert) | – | 347 seit 06.12. | ↑ laufend |
+| Sitecheck / Build | grün / grün | grün / grün | – |
+
+**Einordnung:** Der Bestand wird nicht schneller rot, er wird langsamer grün – und zwar in der richtigen Reihenfolge: **zuerst der Live-Bestand, dann die Entwürfe.** Der Gesamtbestand (429) steigt kurzfristig, weil der tägliche Faktenfrische-Lauf laufend neue Befunde auf neuen/Geänderten Texten erhebt (allein 4 auf dem am 16.12. veröffentlichten `gaspreisgarantie-…`-Artikel); der **releasekritische** Live-Rückstand fällt dagegen konstant (Ø ~11/Tag Netto über 11 Tage, zuletzt ~3/Tag).
+
+---
+
+## 4. Die 429 Fachbefunde – Triaging und was das für die Entscheidung bedeutet
+
+> Zur Zahl: Die Anfrage nennt **425** offene Befunde. Der maschinell gemessene Stand am 17.12.2026 (12:03 UTC) sind **429**. Die Queue bewegt sich täglich (05.12.: 393–404 · 06.12.: 426 · 14.12.: 343 · heute: 429); für die Entscheidung gilt der heutige Wert. 4 davon sind als `veraltet` eingestuft.
+
+### 4.1 Aufteilung – welche Befunde für welche Entscheidung zählen
+
+| Gruppe | Befunde | Seiten | Blockiert den Live-Bestand? | Wer bearbeitet sie? |
+|---|---:|---:|---|---|
+| **Live-Befunde** (auf Live-Seiten) | **114** | **40** | **Ja** – alle 114 sitzen auf 40 der 44 blockierten Artikel; 0 auf freigabe-reifen | KI-Autopilot (CI) + Redaktion bei `unklar` |
+| Entwurfs-/Nicht-Live-Befunde | 315 | 59 | Nein – nur der Livegang dieser Seiten (davon 24 auf 5 Pillar-Seiten, s. 4.2) | KI-Autopilot (CI), kein Release-Blocker |
+| davon: YMYL-Entwürfe `hoch` (z. B. `dein-haus-sicher-schuetzen…` 28, `privathaftpflicht…` 28) | – | – | Nein (noch nicht live) | erst menschliches Siegel, dann Livegang |
+
+**Typen (gesamt):** 316 Lücke (fehlender Beleg) · 109 Präzision · 4 veraltet.
+**Live-Typen:** 74 Lücke · 38 Präzision · 2 veraltet.
+**Fristen (gesamt):** 180 älter als 14 Tage · 140 in Eskalation (21 Tage) · ältester 48 Tage.
+**Fassung:** 206 Befunde wurden an einem älteren Text erhoben (Text seither geändert) – sie werden am **heutigen** Text entschieden, nicht am alten Befund abgehakt; 10 Altbestandsbefunde ohne Fassungs-Hash; 3 entfallen (Beitrag entfernt).
+**Quellen-Cluster (für Sammelprüfungen):** Bundesnetzagentur Energie 75 · Verbraucherzentrale 37 · Destatis 35 · Bundesnetzagentur Telekom 31 · GDV 25 – Befunde mit derselben Quelle lassen sich im Batch prüfen.
+
+### 4.2 Warum die Maschine heute lokal 0 schließt – und was das für Frank bedeutet
+
+Trockenlauf `python3 scripts/f4_autopilot.py` am 17.12. (ohne KI-Schlüssel):
+
+| Urteil der deterministischen Prüfung | Anzahl | Bedeutung |
+|---|---:|---|
+| „Stelle steht noch im Text“ | 227 | die beanstandete Aussage ist noch da → braucht KI-Urteil oder Redaktion |
+| „braucht KI-Urteil“ (ohne Stelle/Menge) | 67 | nur eine KI-/Menschensicht kann entscheiden |
+| „Stelle umformuliert, keine prüfbare Zahl“ | 37 | Übergangsfall → KI |
+| „Werte noch im Text: …“ | 42 | Zahlen vorhanden → KI/Redaktion |
+| „Register-Befund (Rückfallschutz)“ | 32 | automatisch nur Fortgeltung, sonst bleibt er offen |
+| **geschlossen** | **0** | ohne KI-Schlüssel ist lokal nichts sicher schließbar |
+| nicht bewertet (Pillar-Rest) | 24 | auf 5 Pillar-/Ratgeberseiten (`content/pillar/`: frugalismus, internet-dsl, konto-karten, strom-sparen, versicherungen) – der Autopilot-Loop geht nur `content/posts` und erreicht sie strukturell nicht (P1) |
+
+**Konsequenz:** Der Schließort ist der CI-Tageslauf (`faktenfrische.yml`, 04:40 UTC, mit `GROQ_API_KEY`/`GEMINI_API_KEY`) – dort laufen die KI-Urteile mit dem Anti-Halluzinations-Vertrag (keine neuen Zahlen/Quellen, Minimal-Eingriffe, `KI-Autopilot` als Entscheider). **347 Entscheidungen sind dort seit dem 06.12. tatsächlich entstanden.** Die Agentur schließt selbst keine Befunde: Sie würde damit entweder einen Menschennamen simulieren (verboten, `betriebsmodell.yaml`) oder den Autopiloten umbiegen (ebenfalls verboten).
+
+### 4.3 Was Frank selbst entscheiden muss – und was nicht
+
+**Nicht einzeln entscheiden (läuft automatisch):**
+- Die 429 F4-Befunde als Masse – das ist Auftrag des KI-Autopiloten (täglich, Live zuerst, Holds zuerst).
+- F1-Faktenfrische-Takt – Kapazität 458 %, läuft.
+- Kandidaten-Deploys – das Publish-Gate + die Scorecard entscheiden pro Kandidat fail-closed.
+
+**Frank entscheidet als Betreiber (die eigentlichen Freigabe-Punkte):**
+1. **Gesamt-GO / NO-GO** für den Live-Bestand (Abschnitt 6) – heute: NO-GO.
+2. **Teilbestands-Erklärung** (optional): die 42 freigabereifen Artikel als geprüft-und-frei feststellen, ohne den Gesamtbestand freizugeben.
+3. **KI-VO § 4**: sichtbare Footer-Zwangskennzeichnung ja/nein – Empfehlung der Akte vom 01.12.2026: **Status quo beibehalten** (redaktionell geprüfte Texte, Impressum-Hinweis + maschinenlesbare Kennzeichnung). Dokumentation in der Freigabe-Vorlage §4.
+4. **Partnerbedingungen** CHECK24/Tarifcheck im Portal prüfen – Frist **29.12.2026**.
+5. **Anbieter-Markierungsauskünfte** nach Vorlage `docs/KI-TRANSPARENZ-ABNAHME.md` §1 versenden, Live-Abnahme + Belegmanifest abschließen, Betreibererklärung unterschreiben – in dieser Reihenfolge, erst nach grüner Scorecard.
+
+### 4.4 Priorisierte Arbeitsliste
+
+**P0-a – Nicht-F4-Blocker (12 Artikel, diese Woche schließbar):**
+
+| Live-Artikel | Blocker (ohne F4) | Schließweg | Effekt |
+|---|---|---|---|
+| `2026-08-26-kfz-versicherung-vergleich-…` | T1 Länge · T5 Flesch 51,5 | `check_length.py` · handwerkliche Politur ≥ 60 | **wird freigabe-reif** (kein F4, Siegel hoch vorhanden) |
+| `2026-09-21-grundversorgung-strom-und-gas-…` | T5 Flesch 56,4 | handwerkliche Politur | **wird freigabe-reif** |
+| `2026-09-20-gasrechnung-senken-so-bereitest-…` | T5 Flesch 59,8 · RD1 Duplikat (0,87 zu heizkosten-senken) | Politur + Duplikat trennen | **wird freigabe-reif** |
+| `2026-11-01-flugverspaetung-…` | F1 46 Tage (YMYL 45) · revision überfällig | Faktenfrische-Lauf + Termin neu setzen | Kandidat für freigabe-reif |
+| `2026-08-18-wohngebaeudeversicherung-…` · `2026-10-30-gaspreiserhoehung-…` · `2026-11-01-energieeffiziente-…` | F1 48 Tage (+ F4 + revision) | Faktenfrische-Lauf; F4 über Autopilot | F1-Vorlauf, F4 bleibt P0-b |
+| `2026-09-07-heizkosten-senken-…` · `2026-10-02-gasabschlag-…` · `2026-10-07-7-gewohnheiten-…` · `2026-10-28-oekostrom-…` · `2026-12-16-gaspreisgarantie-…` | T5/RD1/T6/RD2 zusätzlich zu F4 | Politur, Duplikat-/Phrasen-Bereinigung (`check_uniqueness.py` U1–U2, R5-Absatz) | Blocker fällt, F4 bleibt über Autopilot |
+
+**P0-b – 114 Live-F4-Befunde auf 40 Artikeln:** Tageslauf des KI-Autopiloten (Live zuerst), Redaktion greift nur bei `unklar`/Zweifel – im Zweifel streichen (Regel 5), nie neue Zahlen erfinden. Reihenfolge nach Anhang A (nach Anzahl und Frist). Prognose bei anhaltendem Nettoabfluss von 3–11 Live-Befunden/Tag: **0 Live-F4 in rund 2–6 Wochen** – sofern der CI-Lauf seine Autopilot-Schritte weiterliefert und neue Live-Funde niedrig bleiben.
+
+**P1 – Technik/Recht:** Exit-4-Ursache der Faktenfrische klären (9 der letzten 10 planmäßigen Läufe rot) · **24 Pillar-Befunde** (5 Ratgeberseiten) brauchen einen eigenen Schließweg – der Autopilot-Loop erreicht `content/pillar/` nicht · KI-VO-Nachweise (Anbieter-Auskünfte → Live-Abnahme → `abschluss.json` → Unterschrift) · Partnerbedingungen bis 29.12. · Anbieter-PR #1591 zu Ende bringen.
+
+**P2 – 315 Entwurfs-/Nicht-Live-Befunde:** laufender Autopilot-Takt, kein Release-Blocker. YMYL-Entwürfe `hoch` (u. a. `dein-haus-sicher-schuetzen…`, `privathaftpflicht…`, `versicherung-update…`) brauchen vor dem Livegang ohnehin das menschliche Siegel (`redaktionelle_pruefung --seal`) – das bleibt Ausnahme und ist nicht Agentur-Aufgabe.
+
+---
+
+## 5. Der Staffelpfad zur Gesamtfreigabe (Empfehlung der Profi-Agentur)
+
+| Stufe | Inhalt | Wer | Wann | Abnahmekriterium |
+|---|---|---|---|---|
+| **A – jetzt** | Keine Gesamtfreigabe erklären; keine Panikmaßnahmen (kein Offline, kein Pauschal-`noindex`); Teilbestand „42 freigabe-reif“ optional feststellen | Frank | sofort | Vorlage Abschnitt 6, Teil 1 |
+| **B – P0 diese Woche** | Nicht-F4-Paket (P0-a): 4× T5-Lesbarkeit, T1, 2× RD1, 2× T6, 2× RD2, 4× F1-Vorlauf | Redaktion/Agentur, Faktenfrische-Lauf | bis 24.12. | Scorecard: blockiert 44 → ~40 (KFZ, Grundversorgung, Gasrechnung 09-20, ggf. Flugverspätung drehen um); `readability_check --gate-bestand` grün |
+| **C – laufend** | 114 Live-F4 über den CI-KI-Autopiloten; Exit-4-Ursache beheben; Redaktion nur bei `unklar` | Autopilot (CI) + Redaktion | 2–6 Wochen | `BEFUND-AKTE.md`: live_befunde = 0 |
+| **D – GO-Entscheidung** | Voll-Scorecard grün (0 blockiert, 0 Werkzeugfehler), KI-VO-Nachweise + Manifest vollständig, Partnerbedingungen bis 29.12. geprüft, Commit/Siegel festgehalten | Frank unterschreibt | nach B+C | Alle Kästchen in Abschnitt 6 abgehakt |
+
+**Zwischenstand-Ergebnis:** Nach Stufe B ist der Bestand bereits „so grün, wie es ohne F4 geht“; Stufe C ist die einzige große Menge und sie ist bereits in Bewegung. **Ein GO vor Ende von C wäre mit der heutigen Messung unvereinbar** – ein Scorecard-Override oder eine stillschweigende Herabstufung ist ausdrücklich nicht empfohlen und hier nicht vorgenommen worden.
+
+---
+
+## 6. Hilfe bei der Freigabe – Entscheidungsvorlage (vorbefüllt, Stand 17.12.2026)
+
+### Teil 1 – Feststellungen, die heute bereits tragen
+
+- [x] Build, Sitecheck und Selbsttests bestanden (134 Seiten · 0 harte Funde · Scorecard-Selbsttest grün).
+- [x] Live-Scorecard frisch und ohne Werkzeugfehler ausgeführt (42/44/6, Exit 1).
+- [x] Pilotartikel `2026-08-10-sicher-heizen-…` freigabe-reif und angenommen.
+- [x] F4-Akte, Ledger und Scorecard sind untereinander konsistent (114 Live-Befunde = 40 blockierte Artikel + 0 auf freigabe-reifen).
+- [x] F1-Kapazität ausreichend (458 % Deckung); Autopilot-Takt dokumentiert und mit 347 Entscheidungen seit 06.12. belegt.
+
+### Teil 2 – Offene Punkte vor einem Gesamt-GO
+
+| # | Punkt | Status 17.12. | Nächster Schritt | Verantwortlich |
+|---|---|---|---|---|
+| 1 | F4-Prüfung aller Live-Artikel | 114 offen auf 40 Artikeln | CI-Autopilot (Stufe C), Redaktion bei `unklar` | Autopilot / Redaktion |
+| 2 | Nicht-F4-Blocker (Lesbarkeit, Länge, Duplikate, Textverständnis, F1) | 12 Artikel betroffen | P0-a diese Woche | Redaktion / Faktenfrische |
+| 3 | Voll-Scorecard ohne blockierende Findings | 44 blockiert | nach 1+2 neu ausführen (`--live --streng`) | Technik |
+| 4 | KI-VO: Anbieter-Auskünfte, Live-Abnahme, `abschluss.json`, Unterschrift | alles offen; PR #1591 offen | Vorlage versenden → Abnahme → Manifest → Unterschriften | Betreiber |
+| 5 | Partnerbedingungen CHECK24/Tarifcheck | offen, Frist **29.12.2026** | Portalprüfung dokumentieren | Betreiber |
+| 6 | Faktenfrische-Exit-4 (unvollständige KI-Fachprüfung) | 9 der letzten 10 planmäßigen Läufe rot | Ursache im Tageslauf klären (Ticket) | Technik |
+| 7 | Geprüfter Commit + Release-Siegel | Siegel lokal ohne Deploy-Commit | vor Abnahme Commit-Siegel festhalten | Technik |
+| 8 | Betreiberentscheidung KI-VO § 4 (Footer) | offen | Empfehlung: Status quo; in dieser Vorlage dokumentieren | Betreiber |
+
+### Teil 3 – Freigabeentscheidung
+
+**Gesamtfreigabe:** ☐ GO ☑ **NO-GO** (bis Punkte 1–8 der Tabelle belegt sind)
+**Teilbestands-Feststellung (optional):** ☐ „Die 42 als freigabe-reif gemessenen Artikel sind fachlich geprüft; der Gesamtbestand bleibt freigegeben-offen“ – Feststellung nur gegen den Siegelstand `data/release_scorecard_state.json` vom 17.12.2026
+**Prüfstand/Commit:** vor Abnahme einzutragen; die Messung vom 17.12. erfolgte im Arbeitsbaum ohne Deploy-Commit.
+**Betreiberentscheidung zur Behandlung blockierter Live-Seiten:** ☐ online belassen, nicht bewerben (Stand der Agentur: empfohlen) ☐ vorübergehend `noindex` ☐ kontrolliert zurückziehen
+**Betreiberentscheidung KI-VO § 4:** ☐ Status quo beibehalten (Empfehlung der Rechtsakte) ☐ sichtbare Footer-Kennzeichnung ergänzen
+
+### Betreiber-Unterschrift – erst nach erneuter Prüfung ausfüllen
+
+Ich, **Frank Hartung**, habe die oben bezeichnete Fassung und die Nachweise geprüft. Die Entscheidung bezieht sich ausschließlich auf den eingetragenen Commit und das zugehörige Release-Siegel.
+
+**Entscheidung:** ☐ GO ☐ NO-GO
+**Commit / Siegel:** ______________________________________________
+**Akzeptierte Warnungen / Restrisiken:** ___________________________
+**Datum:** ____________________ **Unterschrift:** ____________________
+
+---
+
+## 7. Vollzugsvermerk der Profi-Agentur – 17.12.2026
+
+### Entscheidung
+
+**Gesamtfreigabe: NO-GO.** Der Vollbestandslauf endet mit Exit 1: 44 von 92 Live-Artikeln blockiert, 6 Warnungen, 0 Werkzeugfehler. Ein „GO“ oder ein Scorecard-Override wäre mit dem dokumentierten Prüfergebnis unvereinbar. Es erfolgt kein Deploy, keine stillschweigende Umstellung auf `noindex` und keine Unterschrift im Namen des Betreibers. Gleichzeitig liegt kein Grund vor, veröffentlichte Seiten zurückzuziehen – die Scorecard sperrt künftige Auslieferung, sie ist keine Abwertung des Live-Bestands.
+
+### Umgesetzt in dieser Sitzung
+
+- Vollständige Neumessung: Hugo-Build, Sitecheck, Release-Scorecard `--live --streng` (Siegel aktualisiert, 92 Artikel, 0 Werkzeugfehler), Lesbarkeits-Gate, Scorecard-Selbsttest, F4-Trockenlauf.
+- Bestandsaufnahme und Triaging aller 429 offenen Fachbefunde inklusive Live-Split (114/40), Fristen-, Fassungs- und Quellen-Clustern; Abfluss im Ledger nachgerechnet (347 seit 06.12.).
+- Trend- und Kapazitätsanalyse (Scorecard-Historie, F1-Deckung, CI-Laufstatus der letzten 15 Läufe).
+- Diese Entscheidungsvorlage mit vorbefüllter Checkliste und Staffelpfad.
+
+### Verbindliche Restarbeiten vor einem Gesamt-GO
+
+| Gate | Aktueller Stand | Nächster notwendiger Schritt | Verantwortliche Stelle |
+|---|---|---|---|
+| F4-Fachbefunde | 429 offen, davon 114 live (40 Artikel); 180 über Frist; 24 auf Pillar-Seiten außerhalb des Autopilot-Loops | Stufe C: CI-Autopilot weiterlaufen lassen, Exit-4-Ursache klären, Pillar-Schließweg ergänzen, bei `unklar` redaktionell entscheiden; fassungsgebunden im Ledger, keine Sammelschließung | Autopilot / Redaktion |
+| Nicht-F4-Blocker | 12 Artikel (T5×4, T1, RD1×2, T6×2, RD2×2, F1×4) | P0-a: Politur, Duplikat-/Phrasen-Bereinigung, F1-Vorlauf; danach Voll-Scorecard wiederholen | Redaktion / Technik |
+| Release-Scorecard | 44 blockiert, 0 Werkzeugfehler | Nach B+C `--live --streng` ohne blockierende Findings | Technik |
+| KI-VO und Anbieter | Auskünfte, Live-Abnahme, Manifest, Unterschrift offen; PR #1591 offen | Reihenfolge aus `RECHT-UPDATE-REPORT` 01.12. abarbeiten | Betreiber / Fachperson |
+| Partnerbedingungen | offen, Frist 29.12.2026 | Portalprüfung durchführen und datieren | Betreiber |
+| Faktenfrische-Tageslauf | Exit 4 in 9 der letzten 10 planmäßigen Läufe (Autopilot-Schritt grün) | Ursache „KI-Fachprüfung unvollständig“ beheben, damit der Lauf wieder vollständig grün ist | Technik |
+| Produktion | keine Live-Abnahme dieses Stands | Erst nach grüner Voll-Scorecard und Nachweisen den konkreten Deploy-Commit live abnehmen und protokollieren | Betreiber / Technik |
+| Schlussfreigabe | nicht erteilt | Nur Frank kann auf Basis von Commit, Siegel und Nachweisen die Betreibererklärung ausfüllen und unterschreiben | Frank Hartung |
+
+**Freigabesperre:** Bis diese Punkte belegt sind, bleibt die Agenturentscheidung **NO-GO**. Das ist die umgesetzte Empfehlung, keine Freigabe im Namen des Betreibers. Die 42 freigabereifen Artikel und der Pilotartikel dürfen nicht als Beleg für eine Gesamtfreigabe behandelt werden.
+
+---
+
+## Anhang A – Die 40 Live-Artikel mit offenen F4-Befunden (nach Dringlichkeit)
+
+| # | Live-Artikel | F4 offen | ältester | über Frist | Risiko | zusätzlich blockiert durch |
+|---:|---|---:|---:|---:|---|---|
+| 1 | `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` | 18 | 6 T | 0 | hoch | faktenalter (F1) |
+| 2 | `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` | 12 | 9 T | 0 | standard | faktenalter, redundanz |
+| 3 | `2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig` | 7 | 44 T | 3 | standard | technik, faktenalter |
+| 4 | `2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026` | 6 | 46 T | 6 | standard | faktenalter |
+| 5 | `2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang` | 5 | 42 T | 5 | standard | faktenalter |
+| 6 | `2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten` | 5 | 3 T | 0 | standard | faktenalter, revision |
+| 7 | `2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen` | 4 | 15 T | 4 | standard | faktenalter |
+| 8 | `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife` | 4 | 0 T | 0 | standard | technik, faktenalter, redundanz |
+| 9 | `2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum` | 3 | 42 T | 3 | standard | faktenalter |
+| 10 | `2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto` | 3 | 34 T | 3 | standard | faktenalter |
+| 11 | `2026-08-26-handytarif-vergleichen-2026-guenstige-tarife` | 3 | 27 T | 3 | standard | faktenalter |
+| 12 | `2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen` | 3 | 18 T | 3 | standard | faktenalter |
+| 13 | `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` | 3 | 10 T | 0 | erhöht | faktenalter |
+| 14 | `2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich` | 2 | 42 T | 2 | standard | faktenalter |
+| 15 | `2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn` | 2 | 40 T | 1 | erhöht | faktenalter |
+| 16 | `2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser` | 2 | 37 T | 2 | standard | faktenalter |
+| 17 | `2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit` | 2 | 32 T | 2 | standard | technik, faktenalter |
+| 18 | `2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug` | 2 | 24 T | 2 | standard | faktenalter |
+| 19 | `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen` | 2 | 18 T | 2 | standard | faktenalter |
+| 20 | `2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden` | 2 | 15 T | 2 | standard | faktenalter |
+| 21 | `2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen` | 2 | 14 T | 0 | standard | faktenalter |
+| 22 | `2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust` | 2 | 13 T | 0 | standard | faktenalter |
+| 23 | `2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht` | 2 | 9 T | 0 | standard | faktenalter |
+| 24 | `2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken` | 2 | 8 T | 0 | standard | faktenalter |
+| 25 | `2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt` | 1 | 34 T | 1 | standard | faktenalter |
+| 26 | `2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung` | 1 | 31 T | 1 | erhöht | faktenalter |
+| 27 | `2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks` | 1 | 31 T | 1 | standard | faktenalter |
+| 28 | `2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden` | 1 | 28 T | 1 | erhöht | faktenalter |
+| 29 | `2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt` | 1 | 28 T | 1 | standard | faktenalter |
+| 30 | `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` | 1 | 28 T | 1 | standard | faktenalter |
+| 31 | `2026-08-10-dsl-wechselbonus-sichern` | 1 | 28 T | 1 | standard | faktenalter |
+| 32 | `2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan` | 1 | 27 T | 1 | erhöht | faktenalter |
+| 33 | `2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt` | 1 | 26 T | 1 | erhöht | faktenalter |
+| 34 | `2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster` | 1 | 26 T | 1 | standard | faktenalter |
+| 35 | `2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden` | 1 | 23 T | 1 | erhöht | faktenalter |
+| 36 | `2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro` | 1 | 15 T | 1 | standard | faktenalter |
+| 37 | `2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort` | 1 | 15 T | 1 | standard | faktenalter, redundanz |
+| 38 | `2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig` | 1 | 13 T | 0 | standard | faktenalter |
+| 39 | `2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp` | 1 | 10 T | 0 | standard | faktenalter |
+| 40 | `2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem` | 1 | 3 T | 0 | standard | faktenalter, revision |
+
+**Summe: 114 Befunde · 40 Artikel · alle blockiert · 0 auf freigabe-reifen Artikeln.**
+
+Nicht in der Liste (aber blockiert, ohne F4): `2026-08-26-kfz-versicherung-…` (T1+T5), `2026-09-21-grundversorgung-…` (T5), `2026-09-20-gasrechnung-senken-so-bereitest-…` (T5+RD1), `2026-11-01-flugverspaetung-…` (F1+revision) – das ist P0-a.
+
+---
+
+## Anhang B – Reproduktion der Belege (lokal, ohne Netz)
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+hugo --destination public                                     # 134 Seiten
+python3 scripts/sitecheck_wache.py --site public              # 0 harte Funde
+python3 scripts/release_scorecard.py --selftest               # grün
+python3 scripts/release_scorecard.py --live --streng          # 42/92 · 44 blockiert · Exit 1
+python3 scripts/readability_check.py --gate-bestand           # 4 Artikel unter Floor 60
+python3 scripts/f4_autopilot.py                               # Trockenlauf: 429 offen, 0 schließbar ohne KI
+python3 scripts/faktenfrische_befund_akte.py --check          # Akte konsistent
+gh run list --workflow=faktenfrische.yml --limit 15           # Tageslauf-Status (Exit 4 in 9/10 planmäßigen)
+```
