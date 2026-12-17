@@ -104,7 +104,7 @@ Ein ETF‑Sparplan ist langfristig angelegt, aber das bedeutet nicht, dass du di
 
 Durch die klare Dokumentation vermeidest du Überraschungen und behältst die Kontrolle über deine Geldanlage.
 
-## Häufige Fehler beim ETF‑Sparplan – und wie du sie vermeidest
+SATZ: ## Häufige Fehler beim ETF‑Sparplan und wie du sie vermeidest
 
 Viele Einsteiger stolpern über dieselben Stolperfallen. Hier ein Überblick, warum sie teuer werden und wie du sie umgehst.  
 

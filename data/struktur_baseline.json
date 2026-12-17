@@ -771,12 +771,17 @@
       "ueberlang": false
     },
     "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich": {
-      "mikro": 1,
+      "mikro": 0,
       "serien": 0,
       "ueberlang": false
     },
     "2026-12-16-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich": {
       "mikro": 0,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": {
+      "mikro": 1,
       "serien": 0,
       "ueberlang": false
     },

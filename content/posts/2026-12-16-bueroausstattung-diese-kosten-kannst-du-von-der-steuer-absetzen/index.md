@@ -49,7 +49,7 @@ Angestellte nutzen für ihre Ausgaben die Werbungskosten. Selbstständige setzen
 | Angestellte | Werbungskosten bis zur Grenze von 1.200 € (pauschal) oder Einzelnachweis | Nachweis zwingend, sonst Pauschale |
 | Selbstständige | Betriebsausgaben ohne Höchstgrenze | Abschreibung über Nutzungsdauer möglich |
 
-Es gibt eine wichtige Grenze für Angestellte. Das ist die Pauschale für Kosten bei der Arbeit. Sie liegt aktuell bei 1.200 € im Jahr. Das Amt zieht diesen Betrag automatisch ab. Du musst dafür keine Belege sammeln. Liegen deine Kosten aber höher? Dann lohnt sich der Einzelnachweis für dich. In diesem Fall listest du jeden Kauf einzeln auf. So sinkt deine Steuerlast noch weiter.
+Es gibt eine wichtige Grenze für Angestellte. Das ist die Pauschale für Kosten bei der Arbeit. Du hast aktuell 1.200 € im Jahr. Das Amt zieht diesen Betrag automatisch ab. Du musst dafür keine Belege sammeln. Liegen deine Kosten aber höher? Dann lohnt sich der Einzelnachweis für dich. In diesem Fall listest du jeden Kauf einzeln auf. So sinkt deine Steuerlast noch weiter.
 
 > **Rechenbeispiel:**
 > Du arbeitest selbstständig und kaufst einen Stuhl. Der Preis für das gute Stück liegt bei 300 €. Das Amt gibt für Möbel eine Zeit von fünf Jahren vor. Du teilst den Preis also durch diese fünf Jahre. Das ergibt eine Summe von 60 € pro Jahr. Diese 60 € ziehst du jährlich von deinem Gewinn ab. So zahlst du am Ende weniger Steuern an den Staat.
@@ -104,7 +104,7 @@ Wie rechnest du den Strom für das Büro aus? Ein guter Weg ist der Anteil der F
 > 💶 **Spar-Tipp zwischendurch:** faire Konditionen gibt es online in Minuten: [**Fixkosten auf CHECK24 prüfen**](/go/allgemein/)
 
 
-## Häufige Fehler beim Absetzen von Büroausstattung – und wie du sie vermeidest
+SATZ: ## Häufige Fehler beim Absetzen von Büroausstattung und wie du sie vermeidest
 
 Viele Menschen machen Fehler bei der Steuer. Oft vermischen sie private und berufliche Dinge. Das Finanzamt mag solche Unklarheiten gar nicht. Ein weiterer Fehler ist das falsche Tempo beim Absetzen. Wer alles sofort absetzt, riskiert Ärger mit dem Prüfer. Auch fehlende Belege sind ein großes Problem. Ohne Zettel gibt es meist kein Geld zurück. Ordnung ist bei der Steuer also dein bester Freund.
 
