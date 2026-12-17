@@ -1,16 +1,16 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-16 23:00 UTC  
-**Stufe:** P1  
-**Befund:** Heute (Mittwoch, 2026-12-16) ist ein Publikationstag – der Engine-Lauf ist FEHLGESCHLAGEN und es sind 0 Artikel erschienen (Ziel: 2). – Bestand: 21 von Gates gehalten (ältester 16 Tage: Redaktions-Standard: RS1, RS2)
+**Stand:** 2026-12-17 00:09 UTC  
+**Stufe:** P2  
+**Befund:** Am letzten Publikationstag (2026-12-16) nur 1/2 Artikel – unter Mindestziel. – Bestand: 21 von Gates gehalten (ältester 17 Tage: faktenfrische: 5a447ca1fb86e112454d (luecke): Die Modellrechnung nutzt Referenzwerte für jährliche Ersparnisse (z. B. 120 € bei Strom), ohne eine Primärquelle oder einen Absende…)
 
 | Kennzahl | Wert |
 |---|---|
-| Heute | 2026-12-16 (Mittwoch) |
-| Publikationstag heute | ja |
-| Artikel letzter Publikationstag (2026-12-16) | 0 |
-| Letzter Artikel überhaupt | 2026-11-30 (16 Tage her) |
-| Live-Artikel gesamt | 91 |
+| Heute | 2026-12-17 (Donnerstag) |
+| Publikationstag heute | nein |
+| Artikel letzter Publikationstag (2026-12-16) | 1 |
+| Letzter Artikel überhaupt | 2026-12-16 (1 Tage her) |
+| Live-Artikel gesamt | 92 |
 | Förderfähig in der Re-Queue | 0 |
 | Von Gates gehalten (braucht Korrektur) | 21 |
 | Mindestziel/Tag | 2 |
