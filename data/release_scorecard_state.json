@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T11:38:37Z",
+  "generated_at": "2026-12-17T14:34:10Z",
   "modus": "kandidaten",
-  "commit": "2e2cbf5895b9afe286e03215f85e5aea72836740",
+  "commit": "6783af5c43206c7d8fc07942c2c0d6f1add3b992",
   "kapazitaet": {
     "stichtag": "2026-12-17",
     "basis": "2026-12-17",
@@ -304,16 +304,16 @@
     }
   ],
   "befundlage": {
-    "offen": 423,
+    "offen": 429,
     "seiten": 99,
     "live_befunde": 114,
     "live_seiten": 40,
-    "ueberholt": 190,
+    "ueberholt": 206,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 48,
     "frist_tage": 14,
-    "ueber_frist": 177,
+    "ueber_frist": 180,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
@@ -710,7 +710,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
+      "sha256": "c2b196466b1303201f57342da68377f16a7a049e1aa7584e5d41ace7fd23e481",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -724,7 +724,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": {
@@ -2427,7 +2427,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-16",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
