@@ -406,6 +406,16 @@ schritte:
       schreiben; ein doppelter Eintrag oder eine Uhrzeit ohne UTC macht die
       Herkunftsaussage unbrauchbar. Beides ist ein Befund, kein Werkzeugloch.
 
+  - name: KI-Pflegebericht in die Lauf-Zusammenfassung
+    klasse: werkzeug
+    grund: >
+      Reiner Bequemlichkeitsbericht für den Dauerbetrieb (Weg A, Empfehlung
+      vom 17.12.2026): Er ersetzt den optionalen Handgriff `ki_pflege.py`
+      nach jedem Deploy und entscheidet über nichts – kein Nachweis, keine
+      Freigabe, keine Inhaltsentscheidung; die harten Gates darüber stoppen
+      bei Bedarf selbst. Nur wenn der Bericht selbst nicht erzeugbar ist,
+      geht der Werkzeugfehler an das Siegel (C33).
+
   - name: Index-Hygiene-Selbsttest (Wache muss lauffähig sein)
     klasse: gate-selbsttest
     schuetzt: Index-Hygiene-Gate (Crawl-Fläche gegen Budget)

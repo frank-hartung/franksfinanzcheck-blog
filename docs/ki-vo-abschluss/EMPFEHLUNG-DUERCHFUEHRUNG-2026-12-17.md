@@ -103,10 +103,10 @@ gegen dauerhafte Handarbeit. **Nicht empfohlen.**
 2. **Weg B als ein optionaler Termin** — nicht heute, nicht nötig, jederzeit
    möglich. Sie entscheiden, ob und wann der Nachweis geschlossen wird.
 3. **Weg C nicht** — er begräbt das Projekt, nicht die Frage.
-4. Auf Wunsch hängen wir `ki_pflege.py` als automatisierten Bericht in die
-   CI, damit selbst der eine optionale Handgriff entfällt. Das ist
-   Bequemlichkeit, kein Nachweis und keine Freigabe — ersetzt also nichts
-   aus §4/§5.2.
+4. **Umgesetzt am 17.12.2026:** `ki_pflege.py` läuft als automatisierter
+   Bericht nach jedem Deploy in der Lauf-Zusammenfassung — selbst der eine
+   optionale Handgriff entfällt. Bequemlichkeit, kein Nachweis und keine
+   Freigabe; ersetzt nichts aus §4/§5.2.
 
 ## 6. Wer was übernimmt
 

@@ -77,11 +77,15 @@ Der Lauf prüft drei Dinge und ändert nichts außer dem Bericht:
 3. – falls vorhanden – das **Belegmanifest** auf Konsistenz.
 
 Er schreibt `docs/ki-vo-abschluss/pflege-<datum>.md`; Exit 0 heißt
-„technisch sauber", Exit 1 nennt die Befunde samt erstem Handgriff. Empfohlen:
-nach jedem Deploy sowie bei Änderungen an `llm_client.py`,
-`ff_voice_backends.py`, `cloudflare/ki-assistent/worker.js` oder
-`data/ki_transportweg.yaml`. Ein Lauf ersetzt weder Live-Abnahme noch
-Freigabe — er hält nur den technischen Teil auf Stand.
+„technisch sauber", Exit 1 nennt die Befunde samt erstem Handgriff.
+
+**Sie müssen diesen Befehl nicht ausführen:** Seit 17.12.2026 liefert der
+Deploy den Bericht nach jedem Push nach `main` automatisch in die
+Lauf-Zusammenfassung des `deploy`-Jobs — auch bei Änderungen an
+`llm_client.py`, `ff_voice_backends.py`, `cloudflare/ki-assistent/worker.js`
+oder `data/ki_transportweg.yaml`. Der Einzelaufruf bleibt für spontane
+Zwischenstände, etwa vor einem Freigabefenster. Ein Lauf ersetzt weder
+Live-Abnahme noch Freigabe — er hält nur den technischen Teil auf Stand.
 
 ## 2. Schriftliche Anbieterauskunft (§1)
 

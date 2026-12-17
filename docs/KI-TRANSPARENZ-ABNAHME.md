@@ -709,9 +709,17 @@ sauber"; Exit 1 nennt die Befunde samt erstem Handgriff. Damit sieht ein
 Betreiber ohne Spezialwissen sofort, ob ein Anbieterwechsel im Code
 (Worker, Stimmen-Client, Transportweg) eine Registerzeile nachzieht.
 
-Empfohlen wird ein Lauf nach jedem Deploy sowie bei Änderungen an
-`llm_client.py`, `ff_voice_backends.py`, `cloudflare/ki-assistent/worker.js` oder
-`data/ki_transportweg.yaml`.
+Seit 17.12.2026 erledigt der Deploy diesen Lauf nach jedem Push nach `main`
+automatisch: Der Schritt „KI-Pflegebericht in die Lauf-Zusammenfassung"
+(Blustradius-Klasse `werkzeug`) schreibt den Bericht in die
+Lauf-Zusammenfassung des `deploy`-Jobs — sichtbar ohne Log zu wälzen. Er ist
+reine Bequemlichkeit, **kein Nachweis und keine Freigabe**, und kann die
+Auslieferung nicht anhalten; die harten Gates darüber (Systemregister,
+Angebotsprotokoll) stoppen bei Bedarf selbst. Änderungen an `llm_client.py`,
+`ff_voice_backends.py`, `cloudflare/ki-assistent/worker.js` oder
+`data/ki_transportweg.yaml` laufen über denselben Weg. Der Befehl
+`python3 scripts/ki_pflege.py` bleibt für spontane Einzelaufrufe, etwa vor
+einem Freigabefenster.
 
 Die Reihenfolge von Bereitschaft, Anbieterauskunft, Live-Abnahme, Manifest,
 Freigabe und Workflow-Start ist als durchgehende Wegbeschreibung für Betreiber
