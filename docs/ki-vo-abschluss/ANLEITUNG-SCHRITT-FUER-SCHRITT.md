@@ -12,6 +12,16 @@ menschlichen Schritte aus `docs/KI-TRANSPARENZ-ABNAHME.md` §6 bleiben Ihre.
 > „der Anbieter ist konform". Nichts wird hier nachträglich „nachgereicht";
 > was fehlt, bleibt offen.
 
+> **Vorab: Der Blog läuft ohne die Schritte 2 bis 12 weiter.**
+> Veröffentlichen, Deploy und die täglichen Prüfungen hängen an keinem dieser
+> Schritte — sie laufen auch dann, wenn Sie davon nichts ausführen. Schritt 0
+> und 1 gehören zum laufenden Betrieb; alles ab Schritt 2 dient dem
+> **Abschluss-Nachweis** (#1028). Solange der nicht abgeschlossen ist, bleibt
+> die Akte offen — ein dokumentierter Zustand
+> (`docs/ENTSCHEIDUNG-KI-VO-BESTAND-2026-12-15.md`, Entscheidung 5), kein
+> Betriebsstopp. Keiner der Schritte muss heute erledigt werden, und keiner
+> darf übersprungen werden, indem ein Ergebnis behauptet wird.
+
 ## Schnellübersicht
 
 | # | Schritt | Ausführend | Vorbedingung |
@@ -33,6 +43,11 @@ menschlichen Schritte aus `docs/KI-TRANSPARENZ-ABNAHME.md` §6 bleiben Ihre.
 Schritte 2, 4, 6 (Browser-Teil) und 10 sind die menschlichen Teile. Sie sind
 bewusst nicht in eine Pipeline verlagert: Sie erzeugen Belege und Entscheidungen,
 keine Messwerte.
+
+Schritt 0 und 1 sind der **laufende Betrieb** — diese beiden brauchen Sie
+dauerhaft, den Rest nur beim Abschluss. Schritte 2 bis 12 sperren nichts zu:
+solange sie offen bleiben, gilt der Stand aus Entscheidung 5 der
+Betreiber-Entscheidung vom 15.12.2026, und der Blog wird normal betrieben.
 
 ## 0. Den aktuellen Stand sehen
 
@@ -69,6 +84,14 @@ nach jedem Deploy sowie bei Änderungen an `llm_client.py`,
 Freigabe — er hält nur den technischen Teil auf Stand.
 
 ## 2. Schriftliche Anbieterauskunft (§1)
+
+> **Für den laufenden Betrieb des Blogs nicht nötig.** Dieser Schritt wird nur
+> ausgeführt, wenn der Abschluss-Nachweis abgeschlossen werden soll. Ohne ihn
+> bleibt der Register-Eintrag `offen` — erlaubt, ehrlich und vom Gate nicht
+> beanstandet — und der Fristen-Workflow wird nicht gestartet. Der Blog läuft
+> gleichwohl weiter. Die Briefe selbst sind ein Handgriff des Betreibers: Text
+> aus `--brief` kopieren, Absender und Kontakt ergänzen, absenden — in welcher
+> Reihenfolge und wann, entscheiden Sie; nichts daran hängt im Tagesbetrieb.
 
 ### 2.1 Entscheiden, welche Systeme betroffen sind
 
