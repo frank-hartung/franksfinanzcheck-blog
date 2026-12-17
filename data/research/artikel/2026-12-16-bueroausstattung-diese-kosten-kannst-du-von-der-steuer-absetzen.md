@@ -1,6 +1,6 @@
 # Faktenfrische: Büroausstattung: Diese Kosten kannst du von der Steuer
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 22:44 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 00:06 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-16-bueroausstattung-diese-kosten-kannst-du-von-der-steuer-absetzen/index.md`

@@ -1,16 +1,16 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-16 22:44 UTC",
+  "erzeugt": "2026-12-17 00:07 UTC",
   "uebersicht": {
-    "gesamt": 172,
+    "gesamt": 173,
     "ratgeber": 6,
-    "faellig": 8,
+    "faellig": 9,
     "vorlauf": 0,
-    "bearbeitet": 8,
+    "bearbeitet": 9,
     "budget": 12,
     "budget_quelle": "Sockel (Erstellungstakt (--neu))",
     "geo_schnitt": 90,
-    "befunde": 410,
+    "befunde": 404,
     "befunde_im_lauf": 0,
     "fachbefunde": [
       {
@@ -1426,66 +1426,6 @@
         "fassung_sha256": "50df966048c2443d21f242878bf2dcfc3c7b3689d3ddbb8ec8eca147ce5f84cd",
         "text_sha256": "aa7beef6e39daa84728b98fa74e1a35e32116478a3e1d53176a42686f68fbe01",
         "zuletzt_gesehen": "2026-12-03 04:19 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)",
-        "stelle": "Ein Drittel geht in das Fest, ein Drittel auf das Tagesgeld, ein Drittel tilgt teure Schulden.",
-        "beleg": "",
-        "id": "0d3a66e46cf1582223b3",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
-        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
-        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt",
-        "stelle": "Eine Familie mit vier Köpfen zahlt für Geschenke, Essen, Baum und Fahrt schnell mehrere hundert Euro.",
-        "beleg": "",
-        "id": "1b5e7d775f46dd8c289b",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
-        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
-        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich +0,4 % und damit deutlich unter der allgemeinen Inflation.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "58f03a64adaaf8125959",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
-        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis",
-        "stelle": "Wer im November kauft, zahlt den normalen Preis. Wer am 22. Dezember durch die Läden hetzt, zahlt den Preis der Eile.",
-        "beleg": "",
-        "id": "762d9fca4959597198f7",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
-        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
-        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten im Vergleich zum Vorjahr massiv verteuern kann.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "a7f5f01ef15a38839a0d",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
-        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr fehlt.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "bcc2bdf06220d5097133",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
-        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
       },
       {
         "id": "a67440a0785b3016ff83",
@@ -4429,13 +4369,13 @@
     "geo_luecken": {
       "Konkrete Zahlen/Euro-Beträge im Text (Zitierbarkeit)": 13,
       "Mindestens eine Tabelle (extrahierbare Struktur)": 22,
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 41,
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 42,
       "Kurzantwort-Box (direkte Antwort für AI Overviews)": 18,
-      "Sichtbares Prüfdatum (`faktencheck:`)": 8,
+      "Sichtbares Prüfdatum (`faktencheck:`)": 9,
       "FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)": 3
     },
-    "deckung_prozent": 291.9,
-    "bedarf_je_woche": 28.8,
+    "deckung_prozent": 289.5,
+    "bedarf_je_woche": 29.0,
     "abbau_tage": 1,
     "nachhol_frist_tage": 7,
     "abbrueche": 0
@@ -11732,38 +11672,38 @@
     }
   ],
   "kapazitaet": {
-    "stichtag": "2026-12-16",
-    "basis": "2026-12-16",
+    "stichtag": "2026-12-17",
+    "basis": "2026-12-17",
     "projiziert": false,
-    "artikel": 172,
-    "faellig": 20,
-    "ueberfaellig": 11,
-    "ueberfaellig_max_tage": 2,
+    "artikel": 173,
+    "faellig": 22,
+    "ueberfaellig": 12,
+    "ueberfaellig_max_tage": 3,
     "naechste_frist": {
-      "slug": "2026-10-21-mietwagen-fallen-im-urlaub-vermeiden",
-      "frist": "2026-12-17",
+      "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
+      "frist": "2026-12-18",
       "restlaufzeit": 1
     },
     "budget": 12,
     "laeufe_je_tag": 1.0,
     "kapazitaet_je_tag": 12.0,
-    "bedarf_je_tag": 4.111,
-    "bedarf_je_woche": 28.8,
-    "deckung_prozent": 291.9,
+    "bedarf_je_tag": 4.144,
+    "bedarf_je_woche": 29.0,
+    "deckung_prozent": 289.5,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 1,
-    "verletzungen_alt": 11,
+    "verletzungen_alt": 12,
     "verletzungen_neu": 1,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
     "verletzungen": [
       {
-        "slug": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
-        "titel": "Flugverspätung: Wann kommt eine Entschädigung infrage?",
-        "frist": "2026-12-16",
-        "tag": "2026-12-17",
+        "slug": "2026-10-21-mietwagen-fallen-im-urlaub-vermeiden",
+        "titel": "Mietwagen-Fallen im Urlaub vermeiden",
+        "frist": "2026-12-17",
+        "tag": "2026-12-18",
         "tage_zu_spaet": 1,
         "vorher_faellig": false,
         "folgeprüfung": false
@@ -11772,8 +11712,8 @@
         "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
         "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
         "frist": "2026-12-14",
-        "tag": "2026-12-16",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-17",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -11781,8 +11721,8 @@
         "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
         "frist": "2026-12-14",
-        "tag": "2026-12-16",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-17",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -11790,8 +11730,8 @@
         "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
         "frist": "2026-12-14",
-        "tag": "2026-12-16",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-17",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -11799,8 +11739,8 @@
         "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
         "frist": "2026-12-14",
-        "tag": "2026-12-16",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-17",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -11808,8 +11748,8 @@
         "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
         "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
         "frist": "2026-12-14",
-        "tag": "2026-12-16",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-17",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -11817,8 +11757,8 @@
         "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
         "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-16",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-17",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -11826,8 +11766,8 @@
         "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
         "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
         "frist": "2026-12-14",
-        "tag": "2026-12-16",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-17",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -11835,8 +11775,8 @@
         "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
         "titel": "Internet-Flats vergleichen: Was kostet der Anschluss",
         "frist": "2026-12-14",
-        "tag": "2026-12-16",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-17",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -11844,8 +11784,8 @@
         "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
         "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
         "frist": "2026-12-14",
-        "tag": "2026-12-16",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-17",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -11853,8 +11793,8 @@
         "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
         "titel": "Kostenloses Girokonto ohne Gebühren finden",
         "frist": "2026-12-15",
-        "tag": "2026-12-16",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-17",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -11862,26 +11802,35 @@
         "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
         "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-16",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-17",
+        "tage_zu_spaet": 3,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
+        "titel": "Flugverspätung: Wann kommt eine Entschädigung infrage?",
+        "frist": "2026-12-16",
+        "tag": "2026-12-17",
+        "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       }
     ],
-    "offen_im_horizont": 172,
+    "offen_im_horizont": 173,
     "puenktlich": false,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-15",
+      "bis": "2027-04-16",
       "tage": 120,
       "weg_frei": false,
-      "erstverletzung": "2026-12-17",
-      "erstverletzung_seite": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
-      "erstverletzung_frist": "2026-12-16",
+      "erstverletzung": "2026-12-18",
+      "erstverletzung_seite": "2026-10-21-mietwagen-fallen-im-urlaub-vermeiden",
+      "erstverletzung_frist": "2026-12-17",
       "verletzungen": 1,
       "seiten": 1,
-      "rueckstand_verletzungen": 11
+      "rueckstand_verletzungen": 12
     }
   },
   "abbrueche": [],
@@ -11893,6 +11842,17 @@
       "faellig": true,
       "frist": null,
       "geo": 50,
+      "befund": false,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife",
+      "titel": "Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "faellig": true,
+      "frist": null,
+      "geo": 67,
       "befund": false,
       "unvollstaendig": true,
       "status": "unvollstaendig"
@@ -11909,6 +11869,17 @@
       "befund": false,
       "unvollstaendig": true,
       "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife",
+      "titel": "Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "faellig": true,
+      "frist": null,
+      "geo": 67,
+      "befund": false,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     }
   ],
   "vorlauf": [],
@@ -11916,8 +11887,8 @@
     {
       "slug": "2026-12-16-bueroausstattung-diese-kosten-kannst-du-von-der-steuer-absetzen",
       "titel": "Büroausstattung: Diese Kosten kannst du von der Steuer",
-      "fassung_sha256": "46162c4fed81e7f888bf8a48f426674cb91fb600d1cb421249357eae57c8e751",
-      "text_sha256": "849540992fac3a5ca26fd749af6998d36ea1e9cb7b4c0ef3e0c1ab7f4bad0d55",
+      "fassung_sha256": "e475ae5f4595cd93b55814ffbec98b80e57fdf83472a7e4c86c4e95975ce0ee0",
+      "text_sha256": "696354276639b3549d21152e50c829809d448f899f738a27995c2c54729a933a",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 2,
@@ -11926,6 +11897,21 @@
       "geo": 50,
       "fehler": [],
       "fachpruefung": "Fehler: gemini/gemini-3-flash-preview: HTTP 429; groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife",
+      "titel": "Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife",
+      "fassung_sha256": "bb607587b378f5436dda6da5a7236cb5948b53d99038162f0407ef6655a65969",
+      "text_sha256": "90d11577e09521bac3506acb51de8539950e4b084de72078e3b8fdbbe7d90f49",
+      "bereich": "artikel",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "treffer": 5,
+      "quellen": 1,
+      "befunde": [],
+      "geo": 67,
+      "fehler": [],
+      "fachpruefung": "Fehler: gemini/gemini-3-flash-preview: HTTP 429; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
       "aenderungen": []
     },
     {

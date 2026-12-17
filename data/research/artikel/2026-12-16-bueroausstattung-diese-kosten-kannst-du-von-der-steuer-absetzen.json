@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-16-bueroausstattung-diese-kosten-kannst-du-von-der-steuer-absetzen",
   "titel": "Büroausstattung: Diese Kosten kannst du von der Steuer",
-  "erzeugt": "2026-12-16 22:44 UTC",
+  "erzeugt": "2026-12-17 00:06 UTC",
   "faellig": {
     "faellig": true,
     "prio": 0,
@@ -60,7 +60,7 @@
   ],
   "befunde": [],
   "fehler": [],
-  "fassung_sha256": "46162c4fed81e7f888bf8a48f426674cb91fb600d1cb421249357eae57c8e751",
-  "text_sha256": "849540992fac3a5ca26fd749af6998d36ea1e9cb7b4c0ef3e0c1ab7f4bad0d55",
+  "fassung_sha256": "e475ae5f4595cd93b55814ffbec98b80e57fdf83472a7e4c86c4e95975ce0ee0",
+  "text_sha256": "696354276639b3549d21152e50c829809d448f899f738a27995c2c54729a933a",
   "fachpruefung": "Fehler: gemini/gemini-3-flash-preview: HTTP 429; groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
 }
