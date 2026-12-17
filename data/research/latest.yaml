@@ -1,5 +1,5 @@
-generated_at: '2026-12-16T14:51:23Z'
-day: '2026-12-16'
+generated_at: '2026-12-17T10:32:11Z'
+day: '2026-12-17'
 mode: deterministic
 teams:
   trending:
@@ -251,15 +251,12 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'DSL-Tarife im Vergleich: Welcher ist der beste?'
-    pillar: internet-dsl
+  - topic: 'Depot eröffnen: Worauf Anfänger 2026 achten sollten'
+    pillar: konto-karten
     signal: niche_hook
-    source: 'topics:DSL-Tarife im Vergleich: Welcher ist der beste?'
+    source: 'topics:Depot eröffnen: Worauf Anfänger 2026 achten sollten'
     score: 0.55
-    keywords:
-    - DSL-Tarife
-    - Internetvergleich
-    - DSL-Anbieter
+    keywords: []
   - topic: Die Vorteile einer Kreditkarten-Versicherung
     pillar: versicherungen
     signal: niche_hook
@@ -269,33 +266,24 @@ teams:
     - Kreditkarten-Versicherung
     - Reiseversicherung
     - Kreditkarten-Schutz
-  - topic: Energiekosten senken mit intelligenten Heizsystemen
-    pillar: strom-sparen
-    signal: niche_hook
-    source: topics:Energiekosten senken mit intelligenten Heizsystemen
-    score: 0.55
-    keywords:
-    - Energiekosten
-    - Heizsysteme
-    - Energiesparen
-  - topic: 'Jahresrückblick Versicherungen: Diese Policen prüfst du im Dezember'
+  - topic: Die richtige Absicherung für dein Haus
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Jahresrückblick Versicherungen: Diese Policen prüfst du im Dezember'
+    source: topics:Die richtige Absicherung für dein Haus
     score: 0.55
     keywords:
-    - Versicherungen prüfen Jahresende
-    - Policen kündigen Dezember
-    - überversichert was kündigen
-  - topic: 'Kaffeemaschine: Kapseln, Pulver oder Vollautomat im Vergleich'
-    pillar: strom-sparen
+    - Haus
+    - Versicherung
+    - Schutz
+  - topic: Kreditkarten mit guten Rewards-Programmen
+    pillar: konto-karten
     signal: niche_hook
-    source: 'topics:Kaffeemaschine: Kapseln, Pulver oder Vollautomat im Vergleich'
+    source: topics:Kreditkarten mit guten Rewards-Programmen
     score: 0.55
     keywords:
-    - Kaffeemaschine Stromverbrauch
-    - Kapselmaschine Kosten
-    - Kaffee zuhause
+    - Kreditkarte
+    - Rewards-Programm
+    - Kartenvergleich
   - topic: 'Strompreis im Herbst 2026: Jetzt wechseln oder warten?'
     pillar: strom-sparen
     signal: niche_hook
@@ -306,6 +294,15 @@ teams:
     - Stromanbieter wechseln jetzt
     - Strompreis Prognose
     - Stromtarif wechseln Herbst
+  - topic: 'Zweite Welle Gaspreis-Anpassung: Jetzt sichern'
+    pillar: strom-sparen
+    signal: niche_hook
+    source: 'topics:Zweite Welle Gaspreis-Anpassung: Jetzt sichern'
+    score: 0.55
+    keywords:
+    - Gaspreis
+    - Gastarif wechseln
+    - Heizkosten senken
 live_web:
   enabled: false
   findings: []
