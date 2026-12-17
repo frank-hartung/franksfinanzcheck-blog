@@ -34,6 +34,50 @@ RSS- und Web-Abrufe sind zeitlich und auf 2 MiB pro Antwort begrenzt. Ein
 seit dem Einlesen geänderter Artikel wird nicht überschrieben. Vor dem
 Schreiben führt `--apply` den Selbsttest aus.
 
+## Determinismus: Uhr-Probe und Wirkungsprobe
+
+`selftest_runner.py` lässt jeden Selbsttest zusätzlich unter einer um 97 und
+1461 Tage **vorgestellten** Uhr laufen. Am 15.12.2026 wurde dabei die
+Offline-Wirkungsprobe rot: Sie erwartete ein `faktencheck:`-Datum mit dem
+Literal `2026-`, während der echte Schreibpfad `heute()` las. Unter der
+fremden Uhr stand `2027-` bzw. `2030-` im Frontmatter – ein Blindgänger mit
+Verfallsdatum, kein Sachfehler im Artikel.
+
+Dauerheilung (statt Jahreszahl oder Runner-Ausnahme):
+
+1. **Ein Testdatum.** `SELFTEST_TESTDATUM` ist die einzige Uhr des
+   Selbsttests. `_uhrfester_selftest` legt eine feste, fremde Uhr um die
+   ganze Probe; `heute()`/`jetzt_utc()` liefern währenddessen dieses Datum
+   und außerhalb unverändert die echte Wanduhr.
+2. **Injektion statt Wanduhr.** `verarbeite_seite()` nimmt `stichtag`,
+   `pruefdatum` und `erzeugt`; `main()` berechnet Stichtag und Laufzeit
+   **einmal** und trägt sie durch Dossier, Report, Queue, Ledger und
+   Historie. `park_state.read()/rearm()` akzeptieren denselben Stichtag.
+3. **Relative Fixtures, absolute Stempel.** Die Wirkungsprobe baut
+   `cadence_demoted` und Quellendatum relativ zum Testdatum und setzt die
+   mtime mit `selftest_clock.stempel()` absolut – nie „JETZT minus n Tage“.
+   Erwartet wird `faktencheck: <testdatum>.isoformat()`, nicht `2026-`.
+4. **Echter Pfad, letzte Bindung.** `wirkungsprobe()` führt den realen
+   `verarbeite_seite`/Writer/Re-Queue-Pfad an temporären Bytes aus
+   (Netz, KI und Dossierablage sind Attrappen). Sie steht am Ende des Moduls
+   und ist damit die letzte Bindung ihres Namens; ein älteres,
+   datumsabhängiges Exemplar kann sie nicht wieder überschreiben.
+5. **Beweis, nicht Behauptung.** `ST0a–ST0e` prüfen Uhr, Stichtag und
+   ISO-Stempel; `scripts/tests/test_faktenfrische_uhrfest.py` fährt den
+   Selbsttest und die Wirkungsprobe unter +97/+1461 Tagen sowie über
+   Schalttag und die +4-Jahre-Klasse.
+
+```sh
+python3 scripts/faktenfrische.py --selftest
+python3 scripts/selftest_clock.py --trap scripts/faktenfrische.py --offset 97
+python3 scripts/selftest_clock.py --trap scripts/faktenfrische.py --offset 1461
+python3 scripts/selftest_clock.py --trap-modul \
+  scripts.tests.test_faktenfrische_uhrfest --offset 97
+```
+
+Die Probe schreibt ausschließlich in `tempfile.TemporaryDirectory()` und
+berührt weder den Arbeitsbaum noch den Live-Bestand (C15).
+
 ## Offene Fachbefunde (F4): Arbeitsliste statt Handarbeit (#912)
 
 Ein Befund verschwindet nicht durch Zeit. Er wird an genau **einem**

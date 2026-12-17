@@ -172,11 +172,16 @@ def rest_fields(post):
             if post.get(key) not in (None, "", False)]
 
 
-def read(content):
+def read(content, today=None):
     """Vollständiger Park-Zustand eines Post-Inhalts (lesbar, keine Änderung).
 
     Rückgabe: dict(state, draft, wait, demoted, grund, age_days).
-    `age_days` = Tage seit cadence_demoted (None ohne Zeitstempel)."""
+    `age_days` = Tage seit cadence_demoted (None ohne Zeitstempel).
+
+    `today` ist der injizierbare Stichtag: Ein Selbsttest unter Uhr-Zwang
+    übergibt sein Testdatum, statt hier die Wanduhr zu lesen. Ohne Angabe
+    bleibt das Produktionsverhalten unverändert (`datetime.date.today()`).
+    """
     fm = _frontmatter(content)
     m = _DRAFT_RE.search(fm)
     state = state_of(content)
@@ -185,8 +190,8 @@ def read(content):
     if demoted:
         try:
             iso = str(demoted)[:10]
-            age = (datetime.date.today()
-                   - datetime.date.fromisoformat(iso)).days
+            tag = today if today is not None else datetime.date.today()
+            age = (tag - datetime.date.fromisoformat(iso)).days
         except (ValueError, TypeError):
             age = None
     return {
@@ -338,14 +343,19 @@ def release(path, do_fix=True):
     })
 
 
-def rearm(path, grund, when=None, do_fix=True):
+def rearm(path, grund, when=None, do_fix=True, today=None):
     """Reparatur des Bug-Zustands "lost": Re-Queue-Flag wiederherstellen.
 
     Ändert NIE draft und NIE den Inhalt – der Post bleibt Entwurf, bis
     cadence_guard ihn am nächsten Publikationstag bis zum Tageslimit
     promotioniert. Das ursprüngliche `cadence_demoted`-Datum BLEIBT stehen
     (es ist die Wahrheit darüber, wann der Post verschwand – der Report
-    führt sein Wartealter sonst zu schön)."""
+    führt sein Wartealter sonst zu schön).
+
+    `today` reicht den Stichtag an `read()` weiter. Damit bleibt auch der
+    Re-Queue-Pfad unter einer fremden Uhr beweisbar, ohne dass der
+    Selbsttest die echte Wanduhr lesen muss.
+    """
     if not do_fix:
         return True
     wanted = {
@@ -353,7 +363,7 @@ def rearm(path, grund, when=None, do_fix=True):
         "cadence_grund": _yaml_str(grund),
     }
     with open(path, encoding="utf-8") as f:
-        ist = read(f.read())
+        ist = read(f.read(), today=today)
     if not ist["demoted"]:
         wanted["cadence_demoted"] = when or now_utc_iso()
     return _apply(path, wanted)

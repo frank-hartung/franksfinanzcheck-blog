@@ -564,10 +564,19 @@ python3 scripts/faktenfrische.py --scope pillar --apply   # nur Ratgeberseiten
 python3 scripts/faktenfrische.py --scope posts --apply    # nur Blogartikel
 python3 scripts/faktenfrische.py --file content/posts/<slug>/index.md
 python3 scripts/faktenfrische.py --offline       # ohne Netz: nur GEO-Reife
-python3 scripts/faktenfrische.py --selftest      # 29 eingefrorene Fälle
+python3 scripts/faktenfrische.py --selftest      # eingefrorene Fälle + uhrfeste Wirkungsprobe
 npm run test:faktenfrische                       # Selbsttests + Offline-Regressionen
 npm run faktenfrische                            # = Trockenlauf
+python3 scripts/selftest_clock.py --trap scripts/faktenfrische.py --offset 97
+python3 scripts/selftest_clock.py --trap scripts/faktenfrische.py --offset 1461
 ```
+
+Der Selbsttest klebt nicht am Kalender: Er läuft unter einem eingefrorenen
+Testdatum, baut Fixtures relativ dazu und stempelt Dateialter absolut. Der
+Schreibpfad nimmt den Stichtag als Parameter; eine harte Jahreszahl in einer
+`faktencheck:`-Erwartung wäre eine Zeitbombe. Details und der
+Regressionstest stehen in `scripts/FAKTENFRISCHE.md` sowie
+`scripts/tests/test_faktenfrische_uhrfest.py`.
 
 Exit-Codes: `0` gelaufen · `1` offene Befunde (nur `--strict`) ·
 `2` Selbsttest/Konfiguration rot (nichts geschrieben) · `3` keine Quelle
