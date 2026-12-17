@@ -1,16 +1,16 @@
 {
   "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
   "titel": "Handytarif vergleichen 2026: So sparst du bei Allnet-Flats",
-  "erzeugt": "2026-12-16 15:38 UTC",
+  "erzeugt": "2026-12-17 11:14 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 9 Tagen (Intervall 45 Tage)",
-    "alter_tage": 9,
+    "grund": "frisch geprüft vor 10 Tagen (Intervall 45 Tage)",
+    "alter_tage": 10,
     "intervall": 45,
     "frist": "2027-01-21",
-    "restlaufzeit": 36
+    "restlaufzeit": 35
   },
   "geo": {
     "punkte": 5,
@@ -28,12 +28,62 @@
       "faktencheck": true
     }
   },
-  "treffer": [],
-  "befunde": [],
-  "fehler": [
-    "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+  "treffer": [
+    {
+      "titel": "Referenzseite bundesnetzagentur.de",
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "datum": "",
+      "quelle": "bundesnetzagentur.de",
+      "kanal": "web",
+      "auszug": "1.   [Homepage](https://www.bundesnetzagentur.de/DE/Home/home_node.html \"Zur Startseite\")\n2.   [Fachthemen](https://www.bundesnetzagentur.de/DE/Themen/start.html \"Themen\")\n3.   [UntermenuOeffnen](javascript:void(0))[Energie](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html \"Energie\")**Telekom­munikation**[Digitales](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/start.html \"Alle Fachthemen rund um Digitales\")[Post](https://www.bundesnetzagentur.de/DE/Fachthemen/Post/start.html \"Post\")[Eisenbahnen](https://www.bundesnetzagentur.de/DE/Fachthemen/Eisenbahnen/start.html \"Eisenbahnen\")[BNetzA Data Hub](https://www.bundesnetzagentur.de/DE/Fachthemen/DataHub/start.html \"BNetzA Data Hub\")[Beschlusskammern](https://www.bundesnetzagentur.de/DE/Beschlusskammern/BK_Start.html \"Beschlusskammern\") \n4.   **Telekom­munikation**\n5.   [UntermenuOeffnen](javascript:void(0))[Breitbandversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html \"Breitband\")[Kupfer-Glas-Migration](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html \"Kupfer Glas Migration, Glasfaserausbau\")[Funk und Frequenzen](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html \"Frequenzen\")[Nummerierung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/start.html \"Nummerierung\")[Unternehmenspflichten](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/start.html \"Unternehmenspflichten\")[Technik und Produktsicherheit](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/start.html \"Technik\")[Öffentliche Sicherheit](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicher",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Bundesnetzagentur",
+      "rang": 1,
+      "zitierbar": true
+    },
+    {
+      "titel": "heise+ | Wie Mehrfamilienhäuser mit Glasfaser ausgestattet werden sollen",
+      "url": "https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "datum": "2026-12-16T17:30",
+      "quelle": "heise online",
+      "kanal": "rss",
+      "auszug": "Die Glasfaser zieht zunehmend in ganze Wohnblöcke ein. Damit rückt die DSL-Abschaltung immer näher – und die des TV-Kabels gleich mit.",
+      "score": 2,
+      "belegfaehig": true,
+      "herausgeber": "heise online",
+      "rang": 3,
+      "zitierbar": false
+    }
   ],
-  "fassung_sha256": "70eb76798ef9618ea728f4c985184f6175a41df88cf80b7952458b34749d2d81",
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Der für den Mobilfunkmarkt und den Anbieterwechsel relevante Regulierungsrahmen (Bundesnetzagentur) wird nicht explizit als zuständige Instanz benannt.",
+      "stelle": "Der Prozess ist durch Gesetze streng geregelt und sicher.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Spar-Tipp zu DSL-Tarifen ignoriert die technologische Entwicklung; laut Fachmedien rückt die DSL-Abschaltung zugunsten von Glasfaser bereits näher.",
+      "stelle": "Gute Preise gibt es online in wenigen Minuten: DSL-Tarif prüfen & sparen",
+      "beleg": "https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Anzahl der Netzbetreiber ist ein Marktfakt ohne Beleg; die Übersicht der Bundesnetzagentur führt die Marktakteure nicht namentlich auf.",
+      "stelle": "In Deutschland gibt es vier große Netze: Telekom, Vodafone, O2 und 1&1.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Angabe zur kostenlosen Rufnummernmitnahme erfolgt ohne den erforderlichen Behördenbezug zur Bundesnetzagentur oder die Nennung der gesetzlichen Norm.",
+      "stelle": "Seit Ende 2021 ist die Mitnahme der Nummer zu einem neuen Anbieter für dich kostenlos.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    }
+  ],
+  "fehler": [],
+  "fassung_sha256": "dd276063564ee21d2a7519f0371d059731d900cf608e9cefd58e19e7b7b79f09",
   "text_sha256": "06bf6d4ce23b8470a7501d8133d214e82a9ce467279ff50c15d3040fd41eec39",
-  "fachpruefung": "übersprungen (keine Fundstellen)"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

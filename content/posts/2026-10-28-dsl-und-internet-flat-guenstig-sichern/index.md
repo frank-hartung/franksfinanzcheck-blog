@@ -41,7 +41,7 @@ quellen:
     url: "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
     herausgeber: "Bundesnetzagentur"
 lastmod: 2026-11-04
-faktencheck: 2026-10-30
+faktencheck: 2026-12-17
 kurzantwort: "Um eine DSL-Flat günstig zu erhalten, sollten Sie Tarife vergleichen und rechtzeitig vor Ende der meist 24-monatigen Vertragslaufzeit wechseln. Neukunden profitieren oft von Aktionspreisen unter 20 Euro in den ersten Monaten, während der neue Anbieter einen unterbrechungsfreien Wechsel innerhalb eines Werktages gesetzlich garantieren muss."
 ---
 

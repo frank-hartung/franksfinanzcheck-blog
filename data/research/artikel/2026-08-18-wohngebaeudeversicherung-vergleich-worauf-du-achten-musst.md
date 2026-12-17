@@ -1,16 +1,29 @@
 # Faktenfrische: Wohngebäudeversicherung Vergleich: Worauf du achten musst
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:40 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 11:19 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Wohngebäudeversicherung Vergleich, Gebäudeversicherung Elementarschutz, Haus Versicherung Vergleich, Wohngebäude Tarifcheck, Grobe Fahrlässigkeit Gebäude, Wohngebäudeversicherung, Versicherung, Beitrag, Police, Schaden, Kfz-Versicherung, Haftpflicht
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
 
 ## Fundstellen
+
+### Referenzseite gdv.de
+
+- ✅ belegfähig · Herausgeber: Gesamtverband der Deutschen Versicherungswirtschaft
+- Quelle: <https://www.gdv.de/gdv/medien/medieninformationen>
+
+> *   [Rente & Vorsorge](https://www.gdv.de/gdv/themen/leben "Rente & Vorsorge")
+>         *   [Naturgefahren](https://www.gdv.de/gdv/themen/klima "Naturgefahren")
+>         *   [Digitalisierung](https://www.gdv.de/gdv/themen/digitalisierung "Digitalisierung")
+>         *   [Gesellschaft](https://www.gdv.de/gdv/themen/gesellschaft "Gesellschaft")
+>         *   [Industrieversicherung](https://www.gdv.de/gdv/themen/industrieversicherung "Industrieversicherung")
+>         *   [Konjunktur & Märkte](https://www.gdv.de/gdv/themen/wirtschaft "Konjunktur & Märkte")
+>         *   [Mobilität](https://www.gdv.de/gdv/t
 
 ### Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen
 
@@ -28,18 +41,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
+Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **luecke** – ohne Selbstbeteiligung | 420 € | 500 € Selbstbeteiligung | 380 € | 1.000 € Selbstbeteiligung | 340 €
-- **luecke** – alter Standardtarif ... 580 € | günstiger Basistarif ... 285 € | starker Tarif ... 395 € | teurer Filialtarif ... 735 €
-- **luecke** – wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann
-- **praezision** – Elementarschutz ist oft ein extra Baustein
-- **praezision** – Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein
+- **luecke** – Der Artikel nennt keine Marktdaten zur Versicherungslücke; laut VZBV sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren wie Hochwasser und Starkregen versichert.
+- **luecke** – Es fehlt der Hinweis auf den Regulierungsrahmen zur im Koalitionsvertrag angekündigten Weiterentwicklung der Elementarschadenversicherung, was für die langfristige Planung relevant ist.
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

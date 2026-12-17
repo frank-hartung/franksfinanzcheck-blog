@@ -1,16 +1,16 @@
 {
   "slug": "2026-10-28-dsl-und-internet-flat-guenstig-sichern",
   "titel": "Internet-Flats vergleichen: Was kostet der Anschluss",
-  "erzeugt": "2026-12-14 21:32 UTC",
+  "erzeugt": "2026-12-17 11:23 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 45,
+    "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 48,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": 0
+    "restlaufzeit": -3
   },
   "geo": {
     "punkte": 6,
@@ -26,12 +26,50 @@
       "faktencheck": true
     }
   },
-  "treffer": [],
-  "befunde": [],
-  "fehler": [
-    "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+  "treffer": [
+    {
+      "titel": "Referenzseite bundesnetzagentur.de",
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "datum": "",
+      "quelle": "bundesnetzagentur.de",
+      "kanal": "web",
+      "auszug": "1.   [Homepage](https://www.bundesnetzagentur.de/DE/Home/home_node.html \"Zur Startseite\")\n2.   [Fachthemen](https://www.bundesnetzagentur.de/DE/Themen/start.html \"Themen\")\n3.   [UntermenuOeffnen](javascript:void(0))[Energie](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html \"Energie\")**Telekom­munikation**[Digitales](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/start.html \"Alle Fachthemen rund um Digitales\")[Post](https://www.bundesnetzagentur.de/DE/Fachthemen/Post/start.html \"Post\")[Eisenbahnen](https://www.bundesnetzagentur.de/DE/Fachthemen/Eisenbahnen/start.html \"Eisenbahnen\")[BNetzA Data Hub](https://www.bundesnetzagentur.de/DE/Fachthemen/DataHub/start.html \"BNetzA Data Hub\")[Beschlusskammern](https://www.bundesnetzagentur.de/DE/Beschlusskammern/BK_Start.html \"Beschlusskammern\") \n4.   **Telekom­munikation**\n5.   [UntermenuOeffnen](javascript:void(0))[Breitbandversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html \"Breitband\")[Kupfer-Glas-Migration](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html \"Kupfer Glas Migration, Glasfaserausbau\")[Funk und Frequenzen](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html \"Frequenzen\")[Nummerierung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/start.html \"Nummerierung\")[Unternehmenspflichten](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/start.html \"Unternehmenspflichten\")[Technik und Produktsicherheit](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/start.html \"Technik\")[Öffentliche Sicherheit](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicher",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Bundesnetzagentur",
+      "rang": 1,
+      "zitierbar": true
+    },
+    {
+      "titel": "heise+ | Wie Mehrfamilienhäuser mit Glasfaser ausgestattet werden sollen",
+      "url": "https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "datum": "2026-12-16T17:30",
+      "quelle": "heise online",
+      "kanal": "rss",
+      "auszug": "Die Glasfaser zieht zunehmend in ganze Wohnblöcke ein. Damit rückt die DSL-Abschaltung immer näher – und die des TV-Kabels gleich mit.",
+      "score": 2,
+      "belegfaehig": true,
+      "herausgeber": "heise online",
+      "rang": 3,
+      "zitierbar": false
+    }
   ],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Die technischen Richtwerte für HD-Streams (8-12 Mbit/s) sind als Modellannahme ohne Quellenangabe (z. B. BNetzA) aufgeführt, was gegen die Transparenzregeln für Referenzwerte verstößt.",
+      "stelle": "Eine übliche Modellannahme rechnet je gleichzeitigem HD-Stream mit rund 8 bis 12 Mbit/s; zwei parallele Streams landen damit bei etwa 20 bis 25 Mbit/s.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Empfehlung von WLAN 6 als technischem Standard für hohe Geschwindigkeiten ist in den vorliegenden regulatorischen Quellen nicht belegt.",
+      "stelle": "Ein moderner Standard ist zum Beispiel WLAN 6 für hohe Geschwindigkeiten.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    }
+  ],
+  "fehler": [],
   "fassung_sha256": "cb4c7abbf58ddb1525b8c552f94cb10a0d60a7776fc3f6414688e9ed75004db3",
   "text_sha256": "0baf08f55087547b947a274837fbcddab190e810640266d1631b3a2b680456ea",
-  "fachpruefung": "übersprungen (keine Fundstellen)"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 3 Befund(e) ohne belegbaren Textanker verworfen"
 }

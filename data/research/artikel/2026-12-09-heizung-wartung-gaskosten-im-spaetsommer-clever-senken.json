@@ -1,25 +1,24 @@
 {
   "slug": "2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken",
   "titel": "Heizungswartung: Gaskosten im Spätsommer clever senken",
-  "erzeugt": "2026-12-10 20:06 UTC",
+  "erzeugt": "2026-12-17 11:15 UTC",
   "faellig": {
-    "faellig": true,
-    "prio": 0,
+    "faellig": false,
+    "prio": 9,
     "klasse": "saisonal",
-    "grund": "Erstrecherche – noch nie faktengeprüft",
-    "alter_tage": null,
+    "grund": "frisch geprüft vor 7 Tagen (Intervall 30 Tage)",
+    "alter_tage": 7,
     "intervall": 30,
-    "frist": null,
-    "restlaufzeit": null
+    "frist": "2027-01-09",
+    "restlaufzeit": 23
   },
   "geo": {
-    "punkte": 3,
+    "punkte": 4,
     "maximum": 6,
-    "prozent": 50,
+    "prozent": 67,
     "offen": [
       "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
-      "Mindestens eine Tabelle (extrahierbare Struktur)",
-      "Sichtbares Prüfdatum (`faktencheck:`)"
+      "Mindestens eine Tabelle (extrahierbare Struktur)"
     ],
     "treffer": {
       "kurzantwort": true,
@@ -27,7 +26,7 @@
       "quellen": false,
       "zahlen": true,
       "tabelle": false,
-      "faktencheck": false
+      "faktencheck": true
     }
   },
   "treffer": [
@@ -54,19 +53,6 @@
       "score": 2,
       "belegfaehig": false,
       "herausgeber": "Verbraucherzentrale – Energie",
-      "rang": 9,
-      "zitierbar": true
-    },
-    {
-      "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
-      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html",
-      "datum": "",
-      "quelle": "Bundesnetzagentur – Pressemitteilungen",
-      "kanal": "rss",
-      "auszug": "",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
       "rang": 9,
       "zitierbar": true
     },
@@ -113,25 +99,25 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Artikel suggeriert Planungssicherheit durch Kündigungsfristen, lässt aber das Risiko eines plötzlichen Belieferungsstopps durch den Anbieter (trotz Preisgarantie) unerwähnt.",
-      "stelle": "Dank des 4K-Prüfpfads weißt du genau, wann dein Kündigungsfenster offen ist. Du handelst proaktiv statt reaktiv.",
+      "text": "Der Artikel nutzt den Begriff Grundversorgung für eine Ersparnisrechnung, ohne zu klären, dass laut Gutachten 49 % der Haushalte den Unterschied zum Sondervertrag gar nicht kennen.",
+      "stelle": "Ersparnis von 200 € bei einem Wechsel von der Grundversorgung in einen Sondertarif bei 15.000 kWh Verbrauch",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Behauptung saisonaler Preisvorteile im Oktober ist eine unbelegte Marktprognose; die Bundesnetzagentur hat erst im November 2026 Regeln zur Erhebung valider Marktdaten (HEDWIG) festgelegt.",
+      "stelle": "Oft sind sie vor der großen Heizwelle im Oktober noch moderater.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Bei Preiserhöhungen wird nur der Wechsel als Option genannt; dass Erhöhungen rechtlich unzulässig sein können und erfolgreich beklagt wurden, wird nicht erwähnt.",
-      "stelle": "Oder du stellst fest, dass dein Gasversorger die Preise erhöht hat. Dank des 4K-Prüfpfads weißt du genau, wann dein Kündigungsfenster offen ist.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Für den Tarifvergleich fehlt der Hinweis auf die neue regulatorische Festlegung (HEDWIG) zur verbesserten Veröffentlichung von Energiemarktdaten durch die Aufsichtsbehörde.",
-      "stelle": "Vergleiche deinen aktuellen Tarif mit dem Markt. Achte dabei nicht nur auf den Neukundenbonus.",
+      "text": "Bei der Warnung vor Kostenfallen fehlen Hinweise auf unzulässige Preiserhöhungen in Sonderverträgen, gegen die Verbraucherschützer bereits erfolgreich Sammelklagen geführt haben.",
+      "stelle": "Doch genau hier lauert eine Kostenfalle für viele Haushalte.",
       "beleg": ""
     }
   ],
   "fehler": [],
-  "fassung_sha256": "24a318d60a6b311b0c4b14f207279e498c6ae8e3d89cc0cd28671a13c745c747",
-  "text_sha256": "cdf5d18fba7f349f9872008d26e0dda903aadeff948b1901839f0745b5dde341",
+  "fassung_sha256": "b6b8868bfa3be2b44037c2752d7c6ddc0a7efb0653fad80e25bc54cc36036bcf",
+  "text_sha256": "91c8831702daadebe60fc2d94a08442d5a5bfc3def01ed2a966de64e50d7179d",
   "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

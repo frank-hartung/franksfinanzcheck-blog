@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
   "titel": "Urlaub trotz kleinem Budget: Clevere Tricks für die Reise",
-  "erzeugt": "2026-12-16 15:36 UTC",
+  "erzeugt": "2026-12-17 11:13 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
-    "alter_tage": 16,
+    "grund": "frisch geprüft vor 17 Tagen (Intervall 30 Tage)",
+    "alter_tage": 17,
     "intervall": 30,
     "frist": "2026-12-30",
-    "restlaufzeit": 14
+    "restlaufzeit": 13
   },
   "geo": {
     "punkte": 6,
@@ -27,6 +27,19 @@
     }
   },
   "treffer": [
+    {
+      "titel": "Referenzseite verbraucherzentrale.de",
+      "url": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "datum": "",
+      "quelle": "verbraucherzentrale.de",
+      "kanal": "web",
+      "auszug": "Title: Reise & Mobilität\n\nURL Source: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet\n\nMarkdown Content:\n[Direkt zum Inhalt](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)\n\n*   [Preise, Tarife, Anbieterwechsel](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel) \n    *   [Strom sparen](https://www.verbraucherzentrale.de/wissen/energie/strom-sparen) \n    *   [Heizen und Warmwasser](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser) \n    *   [Energetische Sanierung](https://www.verbraucherzentrale.de/wissen/energie/energetische-sanierung) \n    *   [Erneuerbare Energien](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien) \n    *   [Förderprogramme](https://www.verbraucherzentrale.de/wissen/energie/foerderprogramme) \n    *   [E-Mobilität](https://www.verbraucherzentrale.de/wissen/energie/emobilitaet) \n    *   [Probleme mit Verträgen und Rechnungen](https://www.verbraucherzentrale.de/wissen/energie/probleme-mit-vertraegen-und-rechnungen)\n\n*   [Reise](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet)\n\n## [Reise](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet)\n\n*   [Urlaub buchen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen) \n    *   [Hotels und Ferienhäuser](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/hotels-und-ferienhaeuser) \n    *   [Unterwegs sein](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein) \n    *   [E-Mobilität](https://www.verbraucherzentrale.de/wissen/energie/emobilitaet)\n\n### [Reise-Spezial: Urlaub](https://www.verbraucherzentrale.de/reisespezial-tipps-fuer-urlauber)\n\nFlug- oder Reisedaten geändert? Rechte für Urlaub...\n\n### [Musterbriefe](https://www.verbraucherzen",
+      "score": 2,
+      "belegfaehig": true,
+      "herausgeber": "Verbraucherzentrale",
+      "rang": 2,
+      "zitierbar": false
+    },
     {
       "titel": "Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl",
       "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel",
@@ -70,26 +83,24 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Ratgeber warnt vor Stornorisiken, versäumt aber den Hinweis auf aktuelle Rechtsprechung, nach der Reiseveranstalter Mehrkosten für Quarantäne nicht auf Kunden abwälzen dürfen.",
+      "text": "Der Artikel warnt vor Stornobedingungen, lässt aber aktuelle Rechtsprechung zu unwirksamen Klauseln (z. B. Abwälzung von Quarantänekosten) aus, die Reisende vor unberechtigten Forderungen schützen.",
       "stelle": "Ein weiterer Fehler ist das Ignorieren von Stornobedingungen. Ein günstiger Tarif ohne Storno-Option ist riskant.",
       "beleg": ""
     },
     {
-      "typ": "luecke",
-      "text": "Bei der Warnung vor mangelnder Transparenz fehlt der Hinweis auf den Fernverkehr der Bahn; laut VZBV-Untersuchung ist die Preisgestaltung dort für Verbraucher oft schwer nachvollziehbar.",
-      "stelle": "Mangelnde Transparenz führt schnell zu einem leeren Konto. Wer seine Kosten nicht vorab sieht, verliert die Kontrolle.",
+      "typ": "praezision",
+      "text": "Die Empfehlung öffentlicher Verkehrsmittel ignoriert die laut VZBV-Untersuchung oft intransparente und schwer nachvollziehbare Preisgestaltung bei Fernverkehrstickets, was die Budgetplanung erschwert.",
+      "stelle": "Nutze öffentliche Verkehrsmittel statt teurer Taxis.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Die Checkliste zum Pauschalreiserecht bleibt unkonkret; aktuelle Urteile verbieten unfaire Klauseln, die Reisende bei Ereignissen wie Quarantäne finanziell belasten.",
-      "stelle": "Reiserücktritt, Auslandskranken sowie Fahrgastrechte und Pauschalreiserecht geprüft?",
+      "text": "Beim Thema Spritkosten fehlt der Hinweis auf die aktuelle Marktsituation und die politische Debatte um überhöhte Gewinnmargen bei Kraftstoffen, die die Kostenkalkulation beeinflussen können.",
+      "stelle": "So zahlst du nur den Sprit, den du wirklich verbrauchst.",
       "beleg": ""
     }
   ],
-  "fehler": [
-    "verbraucherzentrale.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
-  ],
+  "fehler": [],
   "fassung_sha256": "9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12",
   "text_sha256": "200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a",
   "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"

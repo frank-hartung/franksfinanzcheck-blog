@@ -1,16 +1,33 @@
 # Faktenfrische: Urlaub trotz kleinem Budget: Clevere Tricks für die Reise
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:36 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 11:13 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise/index.md`
 - **Themenwelt:** mietwagen
-- **Fälligkeit:** frisch geprüft vor 16 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **Fälligkeit:** frisch geprüft vor 17 Tagen (Intervall 30 Tage) (Klasse: saisonal)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Urlaub kleines Budget, Günstig verreisen, Reiseschnäppchen finden, Sparurlaub Tipps, Urlaub trotz kleinem Budget, Mietwagen, Kaution, Selbstbeteiligung, Reise, Urlaub, trotz, kleinem
 - **Kanäle:** rss:Verbraucherzentrale – Reise, web:verbraucherzentrale.de
 
 ## Fundstellen
+
+### Referenzseite verbraucherzentrale.de
+
+- ✅ belegfähig · Herausgeber: Verbraucherzentrale
+- Quelle: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>
+
+> Title: Reise & Mobilität
+> 
+> URL Source: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet
+> 
+> Markdown Content:
+> [Direkt zum Inhalt](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)
+> 
+> *   [Preise, Tarife, Anbieterwechsel](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel) 
+>     *   [Strom sparen](https://www.verbraucherzentrale.de/wissen/energie/strom-sparen) 
+>     *   [Heizen und Warmwasser](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser) 
+>     *   [Energetische Sanierung](https://www.verbraucherzentrale.de/wissen/e
 
 ### Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl
 
@@ -37,14 +54,10 @@
 
 Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Der Ratgeber warnt vor Stornorisiken, versäumt aber den Hinweis auf aktuelle Rechtsprechung, nach der Reiseveranstalter Mehrkosten für Quarantäne nicht auf Kunden abwälzen dürfen.
-- **luecke** – Bei der Warnung vor mangelnder Transparenz fehlt der Hinweis auf den Fernverkehr der Bahn; laut VZBV-Untersuchung ist die Preisgestaltung dort für Verbraucher oft schwer nachvollziehbar.
-- **luecke** – Die Checkliste zum Pauschalreiserecht bleibt unkonkret; aktuelle Urteile verbieten unfaire Klauseln, die Reisende bei Ereignissen wie Quarantäne finanziell belasten.
+- **luecke** – Der Artikel warnt vor Stornobedingungen, lässt aber aktuelle Rechtsprechung zu unwirksamen Klauseln (z. B. Abwälzung von Quarantänekosten) aus, die Reisende vor unberechtigten Forderungen schützen.
+- **praezision** – Die Empfehlung öffentlicher Verkehrsmittel ignoriert die laut VZBV-Untersuchung oft intransparente und schwer nachvollziehbare Preisgestaltung bei Fernverkehrstickets, was die Budgetplanung erschwert.
+- **luecke** – Beim Thema Spritkosten fehlt der Hinweis auf die aktuelle Marktsituation und die politische Debatte um überhöhte Gewinnmargen bei Kraftstoffen, die die Kostenkalkulation beeinflussen können.
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- verbraucherzentrale.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

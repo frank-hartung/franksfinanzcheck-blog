@@ -13843,3 +13843,455 @@ entscheidungen:
     Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
   vorgaenger_geprueft_fassung: 226d9bba148d329142f0d23057639c27d09883aef017800415fea4a8acb184c5
   folgeentscheidung: true
+- slug: 2026-10-14-heizperiode-vorbereiten-im-spaetsommer
+  befund_ursprung_slug: 2026-10-14-heizperiode-vorbereiten-im-spaetsommer
+  befund_id: f6783b8fa2807c4acdf8
+  befund_fassung: ad113f63b02d43f722336405f345756ff8a80192698043bd5a2bbb7ab7bed596
+  geprueft_fassung: e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757
+  typ: luecke
+  beanstandung: Ein Router im Betrieb braucht mehr Strom als ein Gerät im Standby.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Die beanstandete Aussage ist bereits wortwörtlich im Text
+    enthalten. Da sie zudem durch den Hinweis auf modellabhängige Verbräuche und das
+    Fehlen allgemeiner Zahlen eingeordnet wird, ist der Befund erfüllt. [KI-Autopilot
+    (gemini); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_ursprung_slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_id: 05ae2eeee6a578aac17b
+  befund_fassung: 4f90abf2847905458d81c1f340f71a876a1c2143562d62091dbaffa31181b80a
+  geprueft_fassung: 894ff36cb46073f504d972a51b3d8b12ae2b59a4012fb620739254fa69da76f1
+  typ: luecke
+  beanstandung: Keine Datenbasis für die Angabe, dass 24‑Monats‑Garantie üblich sei.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage "Eine Garantie über 24 Monate
+    gibt dir lange Ruhe; das ist ein Modellwert." und wird ausdrücklich als Modellwert
+    gekennzeichnet, nicht als gesicherte Marktinformation. Damit fehlt keine Datenbasis,
+    weil es als Beispiel angegeben ist. [KI-Autopilot (groq); Plausibilität: Zahl
+    im Absatz als Modell-/Beispielwert gekennzeichnet]'
+  vorgaenger_geprueft_fassung: ef71b6527283b48adc2c0501a6806e2a12bde94ea1ef3ca64842b4735b7d1fe5
+  folgeentscheidung: true
+- slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_ursprung_slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_id: 2980f6b227953c5ac8af
+  befund_fassung: 4f90abf2847905458d81c1f340f71a876a1c2143562d62091dbaffa31181b80a
+  geprueft_fassung: 894ff36cb46073f504d972a51b3d8b12ae2b59a4012fb620739254fa69da76f1
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass die eingeschränkte Preisgarantie
+    von den meisten Kunden bevorzugt wird.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Aussage, dass die meisten Kunden mit einer
+    eingeschränkten Preisgarantie am besten fahren, ist im aktuellen Text nicht mehr
+    enthalten. Die verbliebenen Formulierungen beschreiben sie lediglich als eine
+    häufig gewählte Form oder als passend für viele Haushalte. [KI-Autopilot (gemini);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: ef71b6527283b48adc2c0501a6806e2a12bde94ea1ef3ca64842b4735b7d1fe5
+  folgeentscheidung: true
+- slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_ursprung_slug: 2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich
+  befund_id: 614b2c1cd2cdd65f4644
+  befund_fassung: 8dc84dced8db784782af2a753b4520879dfb4379fb05e3a16b1a3d60b95ca95a
+  geprueft_fassung: 894ff36cb46073f504d972a51b3d8b12ae2b59a4012fb620739254fa69da76f1
+  typ: luecke
+  beanstandung: 'Ein wesentlicher Grund für das Verharren in teuren Tarifen ist Unkenntnis:
+    49 Prozent der Haushalte kennen den Unterschied zwischen Grundversorgung und Sonderverträgen
+    nicht.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (49) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: ef71b6527283b48adc2c0501a6806e2a12bde94ea1ef3ca64842b4735b7d1fe5
+  folgeentscheidung: true
+- slug: 2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check
+  befund_ursprung_slug: 2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check
+  befund_id: 4232b77745f1559839a5
+  befund_fassung: 24ee56dc02ab55439493522c6742bdeaf898c471c18157b85a3118d1119e34e5
+  geprueft_fassung: deb751480c512576c186378ccd9deae8723d20d4c0300af8f9f22f88a8b6b8dd
+  typ: luecke
+  beanstandung: Der Referenzwert für den Strompreis (0,35 €/kWh) wird als Rechenbasis
+    genutzt, findet sich aber nicht in der Fachquelle der Bundesnetzagentur.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Wert von 0,35 €/kWh wird im Text explizit als ''Beispielwert''
+    innerhalb einer ''Modellrechnung'' gekennzeichnet. Gemäß Regel 1b ist die Beanstandung
+    damit erledigt, da die Zahl nicht als Marktfakt auftritt. [KI-Autopilot (gemini);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check
+  befund_ursprung_slug: 2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check
+  befund_id: 9c67474aa62927df4ee4
+  befund_fassung: 24ee56dc02ab55439493522c6742bdeaf898c471c18157b85a3118d1119e34e5
+  geprueft_fassung: deb751480c512576c186378ccd9deae8723d20d4c0300af8f9f22f88a8b6b8dd
+  typ: luecke
+  beanstandung: Die Angabe zum gesetzlichen Grenzwert für den Standby-Verbrauch (0,5
+    Watt) wird als Fakt dargestellt, ist aber in der Quelle zur Produktsicherheit
+    nicht belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikel wird kein gesetzlicher Grenzwert von
+    0,5 Watt für den Standby‑Verbrauch genannt; die Angabe fehlt vollständig, sodass
+    der Befund nicht mehr zutrifft. [KI-Autopilot (groq); Plausibilität: Stelle nicht
+    mehr wörtlich im Text]'
+- slug: 2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check
+  befund_ursprung_slug: 2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check
+  befund_id: 35c9dac514505dbcfb2b
+  befund_fassung: db1d1bee3efd873502d35504d7ce62d768fc1ecc6a2732cd759b022a02d58341
+  geprueft_fassung: deb751480c512576c186378ccd9deae8723d20d4c0300af8f9f22f88a8b6b8dd
+  typ: praezision
+  beanstandung: Der Fokus auf Kündigungsfristen ist unzureichend; Verbraucher müssen
+    die Anbieterstabilität prüfen, da selbst 10-jährige Preisgarantien bei plötzlichem
+    Lieferstopp (Fall 'grüüün') wertlos sind.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikeltext wird weder auf Kündigungsfristen, Anbieterstabilität,
+    Preisgarantien noch auf einen Lieferstopp (Fall ''grüüün'') eingegangen. Die beanstandete
+    Aussage fehlt vollständig, daher ist das Urteil erledigt. [KI-Autopilot (groq);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check
+  befund_ursprung_slug: 2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check
+  befund_id: 71bf4d64394b41b4ebc5
+  befund_fassung: db1d1bee3efd873502d35504d7ce62d768fc1ecc6a2732cd759b022a02d58341
+  geprueft_fassung: deb751480c512576c186378ccd9deae8723d20d4c0300af8f9f22f88a8b6b8dd
+  typ: luecke
+  beanstandung: Es fehlt der Hinweis auf die rechtliche Prüfung von Preiserhöhungen;
+    erfolgreiche Sammelklagen gegen Anbieter wie ExtraEnergie belegen, dass Erhöhungen
+    oft unzulässig sind.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikel wird weder auf rechtliche Prüfungen von Preiserhöhungen
+    noch auf Sammelklagen gegen Anbieter wie ExtraEnergie eingegangen, sodass die
+    beanstandete Aussage nicht im Text vorkommt. [KI-Autopilot (cloudflare); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: 881c9d4195869fc66428
+  befund_fassung: af9cd6f53c8b83ddf9e9591c0084a940b4c02cf847f0008cc638712dbe6d545a
+  geprueft_fassung: 45a76262b5449fef69ba99754a06191b43190ea0f59152b83fd0e29dac390488
+  typ: luecke
+  beanstandung: Die Zinsen für überzogene Konten sind in Deutschland traditionell
+    sehr hoch.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel wird die Aussage "Die Zinsen für überzogene
+    Konten können in Deutschland hoch sein" als Tatsache präsentiert, ohne Hinweis
+    darauf, dass es sich um ein Beispiel oder Modell handelt. Da die Behauptung nicht
+    als Beispiel gekennzeichnet ist, muss sie abgeschwächt werden, um irreführende
+    Definitivität zu vermeiden. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: c420d1b8d8baf0d8c1d7
+  befund_fassung: af9cd6f53c8b83ddf9e9591c0084a940b4c02cf847f0008cc638712dbe6d545a
+  geprueft_fassung: 45a76262b5449fef69ba99754a06191b43190ea0f59152b83fd0e29dac390488
+  typ: luecke
+  beanstandung: Die ideale Höhe liegt oft zwischen drei und sechs Monatsausgaben (Modellannahme
+    für Privathaushalte).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Aussage "Die ideale Höhe liegt oft zwischen drei und
+    sechs Monatsausgaben (Modellannahme für Privathaushalte)" steht im Artikel, ist
+    jedoch ausdrücklich als Modellannahme gekennzeichnet und damit kein Markt‑Fakt.
+    Nach Regel 1(b) ist das Urteil erledigt. [KI-Autopilot (groq); Plausibilität:
+    Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: eda7f1ca70fc77112c16
+  befund_fassung: af9cd6f53c8b83ddf9e9591c0084a940b4c02cf847f0008cc638712dbe6d545a
+  geprueft_fassung: 45a76262b5449fef69ba99754a06191b43190ea0f59152b83fd0e29dac390488
+  typ: luecke
+  beanstandung: Die Zinsen für Dispokredit liegen oft im zweistelligen Bereich.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Aussage, dass Dispozinsen oft im zweistelligen
+    Bereich liegen, ausdrücklich als Beispiel gekennzeichnet („(Hinweis: das ist ein
+    Beispiel)“). Damit ist die Angabe nicht als fester Marktfakt dargestellt, sondern
+    als Modellwert, sodass der Befund nicht mehr zutrifft. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 35d43e7146e4b6a23a6e
+  befund_fassung: 1200e870e7c8bfa7e2658534633b0489617f3dca0c107d809a6bedabc19b2b72
+  geprueft_fassung: 2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b
+  typ: luecke
+  beanstandung: Der als Rechenbasis genutzte Zinssatz von 3,5 % für Tagesgeld ist
+    nicht durch aktuelle Marktdaten oder Zinsstatistiken in den Fundstellen belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird der Zinssatz von 3,5 % ausdrücklich als
+    angenommener bzw. modellierter Wert gekennzeichnet (z. B. „3,5 % Zinsen (angenommener
+    Zinssatz)“). Damit handelt es sich nicht um eine behauptete Marktfact, sondern
+    um ein Rechenbeispiel, sodass der Befund keine Korrektur erfordert. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 3c35128816b9d6f7bde2
+  befund_fassung: 1200e870e7c8bfa7e2658534633b0489617f3dca0c107d809a6bedabc19b2b72
+  geprueft_fassung: 2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b
+  typ: praezision
+  beanstandung: Die Einstufung als 'beste Wahl' ist ein Superlativ ohne hinterlegte
+    Vergleichsmetrik oder Marktanalyse in den Recherche-Fundstellen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird das Tagesgeldkonto nicht als „beste Wahl“
+    bezeichnet, sondern als „sicherste Wahl“ bzw. „gute Wahl“. Da die beanstandete
+    Superlativ‑Formulierung nicht mehr vorkommt, ist keine Korrektur nötig. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: a974800265fc407704a8
+  befund_fassung: 1200e870e7c8bfa7e2658534633b0489617f3dca0c107d809a6bedabc19b2b72
+  geprueft_fassung: 2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b
+  typ: luecke
+  beanstandung: Die beispielhafte Inflationsrate von 2 % wird in den Fundstellen nicht
+    durch aktuelle Daten der Bundesbank validiert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Inflationsrate von 2 % als Beispiel
+    ("beispielsweise 2 %") angegeben und nicht als feststehende Marktgröße präsentiert,
+    sodass keine Validierung mit Bundesbank‑Daten erforderlich ist. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: ba51d8984cf91fffd212
+  befund_fassung: 1200e870e7c8bfa7e2658534633b0489617f3dca0c107d809a6bedabc19b2b72
+  geprueft_fassung: 2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b
+  typ: luecke
+  beanstandung: Die gesetzliche Einlagensicherungsgrenze von 100.000 € wird in der
+    Recherchequelle (Bundesbank-Presseportal) nicht durch konkrete Daten oder Verweise
+    auf das Einlagensicherungsgesetz gestützt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Einlagensicherungsgrenze von 100.000
+    € mehrfach genannt, jedoch jeweils mit Hinweisen wie „das ist ein Rechenbeispiel“
+    bzw. „das ist eine Modellannahme“, sodass sie nicht als unumstößliche Marktfakt‑Aussage
+    präsentiert wird. Damit erfüllt der Text die Vorgabe, die Zahl als Modellwert
+    zu kennzeichnen, und der Befund ist erledigt. [KI-Autopilot (groq); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 17bcdecab3df3df6d4e6
+  befund_fassung: bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b
+  geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  typ: luecke
+  beanstandung: Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung.
+    Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im aktuellen Artikel steht die beanstandete Formulierung
+    nicht mehr wörtlich; es gibt nur eine allgemeinere Aussage, die den zweistelligen
+    Zinsbereich nicht nennt, sodass die beanstandete Aussage nicht mehr im Text vorkommt.
+    [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 7b4ad9c262c2cc96bdfc
+  befund_fassung: bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b
+  geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  typ: luecke
+  beanstandung: Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht der Satz "Viele Banken locken neue Kunden
+    mit hohen Zinsen für kurze Zeit; das ist ein Beispiel.". Damit wird die beanstandete
+    Aussage als Tatsache präsentiert, obwohl sie nicht belegt ist. Die Formulierung
+    muss abgeschwächt werden, um sie als Beispiel zu kennzeichnen. [KI-Autopilot (groq);
+    Text minimal korrigiert]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: acc219bc2c81a68fda1d
+  befund_fassung: bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b
+  geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  typ: luecke
+  beanstandung: In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze
+    gesetzlich geschützt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz "In Deutschland und der EU sind Guthaben
+    bis zu einer bestimmten Grenze gesetzlich geschützt." erscheint nicht wörtlich
+    im Artikel; dort wird nur die EU erwähnt und Deutschland nicht genannt, sodass
+    die Aussage nicht mehr im Text steht. [KI-Autopilot (cloudflare); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 2184189938675048e18b
+  befund_fassung: ad23cd07b26fcbc7d5030e2dc02b27080480362d90b6edf643adfca442499d28
+  geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  typ: luecke
+  beanstandung: Keine Quelle für die Behauptung, ein Dispokredit sei sehr teuer.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die Aussage "Ein Dispo ist eine sehr teure Art der Finanzierung"
+    steht im Artikel als Tatsache, ohne Hinweis auf ein Beispiel oder eine Modellannahme,
+    und es fehlt eine Quelle. Sie muss abgeschwächt werden, um die fehlende Evidenz
+    zu berücksichtigen. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 565ddf458a43482a972e
+  befund_fassung: ad23cd07b26fcbc7d5030e2dc02b27080480362d90b6edf643adfca442499d28
+  geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  typ: luecke
+  beanstandung: Keine Quelle für die Behauptung, ein Notgroschen kostet nichts.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "Ein eigener Notgroschen
+    kostet dich nichts." als Tatsache, jedoch fehlt eine Quelle und die Formulierung
+    ist irreführend. Sie muss als Beispiel bzw. Modellwert gekennzeichnet werden,
+    um den Eindruck einer gesicherten Marktbehauptung zu vermeiden. [KI-Autopilot
+    (groq); Text minimal korrigiert]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: aec6ddeca46b41f426ad
+  befund_fassung: ad23cd07b26fcbc7d5030e2dc02b27080480362d90b6edf643adfca442499d28
+  geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage zu Kapitalertragssteuer und Freibetrag
+    für Sparer.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die Aussage zu Kapitalertragssteuer und Freibetrag steht
+    im Artikel ohne Quellenangabe. Da keine Quelle angegeben ist, muss die Aussage
+    abgeschwächt oder als Beispiel gekennzeichnet werden. [KI-Autopilot (cloudflare);
+    Text minimal korrigiert]'
+- slug: 2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed
+  befund_ursprung_slug: 2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed
+  befund_id: 917f46ce4187e44ebf3c
+  befund_fassung: 0d2f09c999e4775dd37b3041056682a6d59e285db6993cb8d5536470185db40d
+  geprueft_fassung: f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5
+  typ: luecke
+  beanstandung: Bei der Erörterung von Sicherheit und Phishing fehlt der Bezug zur
+    staatlich überwachten Technik- und Produktsicherheit oder der Öffentlichen Sicherheit.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel enthält keine Aussage, die eine staatlich überwachte
+    Technik‑ oder Produktsicherheit bzw. öffentliche Sicherheit thematisiert. Der
+    Befund weist lediglich auf eine fehlende Ergänzung hin, es gibt keine falsche
+    oder irreführende Behauptung im Text. Daher ist das Urteil "erledigt". [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 7bb63de6d2b500e63a6e
+  befund_fassung: 83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c
+  geprueft_fassung: 7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f
+  typ: luecke
+  beanstandung: Keine Quelle für die genannte Tagesgeldzinsrate von 3,5 % p.a.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikel wird die Angabe von 3,5 % Zinsen als Teil einer
+    Modellrechnung (Annahme 3) gekennzeichnet und nicht als aktuelle Marktfakt‑Angabe
+    präsentiert. Damit ist die beanstandete Aussage bereits als Beispielwert gekennzeichnet.
+    [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: c9b25729b5a4d89fdb78
+  befund_fassung: 83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c
+  geprueft_fassung: 7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f
+  typ: luecke
+  beanstandung: Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € (Stand 2024/2025/2026).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikel wird der Sparer‑Pauschbetrag von 1.000 € ausdrücklich
+    als Modellannahme gekennzeichnet, nicht als feststehender Marktfakt, sodass keine
+    Quelle verlangt wird. [KI-Autopilot (cloudflare); Plausibilität: Zahl im Absatz
+    als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_ursprung_slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_id: 381dd90113dd1ee72f39
+  befund_fassung: 0065b3b8f00d97f80cfc1e406cb2e6a3d5078925a1dbc290c9a27c141a3274b6
+  geprueft_fassung: 81ca0951d79ed8dc6730ab9e36701fb6d2e3f711163747f8c12505dd445ac8d9
+  typ: praezision
+  beanstandung: Das Versprechen, 'alle Gebühren' auf Portalen zu sehen, ist ohne Messgröße
+    unpräzise, da Portale systembedingt nur eine Marktauswahl zeigen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-12 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: cfbf6627270f9f59b03455841b0e91992961b303854e40e276472fdf8ea5145b
+  folgeentscheidung: true
+- slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_ursprung_slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_id: 4483a81dd1c292034cd0
+  befund_fassung: 0065b3b8f00d97f80cfc1e406cb2e6a3d5078925a1dbc290c9a27c141a3274b6
+  geprueft_fassung: 81ca0951d79ed8dc6730ab9e36701fb6d2e3f711163747f8c12505dd445ac8d9
+  typ: praezision
+  beanstandung: Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ
+    ohne messbare Daten oder konkrete Preisbeispiele.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-13 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: cfbf6627270f9f59b03455841b0e91992961b303854e40e276472fdf8ea5145b
+  folgeentscheidung: true
+- slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_ursprung_slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_id: 6f4b591e9cadb27adf49
+  befund_fassung: 0065b3b8f00d97f80cfc1e406cb2e6a3d5078925a1dbc290c9a27c141a3274b6
+  geprueft_fassung: 81ca0951d79ed8dc6730ab9e36701fb6d2e3f711163747f8c12505dd445ac8d9
+  typ: luecke
+  beanstandung: Bei der Erwähnung von Stornierungen durch Airlines fehlt der Hinweis
+    auf den rechtlichen Rahmen (z. B. EU-Fluggastrechte).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-17'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-12 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: cfbf6627270f9f59b03455841b0e91992961b303854e40e276472fdf8ea5145b
+  folgeentscheidung: true

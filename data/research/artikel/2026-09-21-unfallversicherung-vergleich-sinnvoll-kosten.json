@@ -1,16 +1,16 @@
 {
   "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
   "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
-  "erzeugt": "2026-12-16 15:41 UTC",
+  "erzeugt": "2026-12-17 11:21 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 47,
+    "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 48,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": -2
+    "restlaufzeit": -3
   },
   "geo": {
     "punkte": 6,
@@ -27,6 +27,19 @@
     }
   },
   "treffer": [
+    {
+      "titel": "Referenzseite gdv.de",
+      "url": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "datum": "",
+      "quelle": "gdv.de",
+      "kanal": "web",
+      "auszug": "*   [Rente & Vorsorge](https://www.gdv.de/gdv/themen/leben \"Rente & Vorsorge\")\n        *   [Naturgefahren](https://www.gdv.de/gdv/themen/klima \"Naturgefahren\")\n        *   [Digitalisierung](https://www.gdv.de/gdv/themen/digitalisierung \"Digitalisierung\")\n        *   [Gesellschaft](https://www.gdv.de/gdv/themen/gesellschaft \"Gesellschaft\")\n        *   [Industrieversicherung](https://www.gdv.de/gdv/themen/industrieversicherung \"Industrieversicherung\")\n        *   [Konjunktur & Märkte](https://www.gdv.de/gdv/themen/wirtschaft \"Konjunktur & Märkte\")\n        *   [Mobilität](https://www.gdv.de/gdv/themen/mobilitaet \"Mobilität\")\n        *   [Nachhaltigkeit](https://www.gdv.de/gdv/themen/nachhaltigkeit \"Nachhaltigkeit\")\n        *   [Regulierung & Recht](https://www.gdv.de/gdv/themen/regulierung-und-recht \"Regulierung & Recht\")\n        *   [Schaden & Unfall](https://www.gdv.de/gdv/themen/schaden-unfall \"Schaden & Unfall\")\n        *   [Versicherungswirtschaft](https://www.gdv.de/gdv/themen/versicherungswirtschaft \"Versicherungswirtschaft\")\n\n*   [Musterbedingungen](https://www.gdv.de/gdv/service/musterbedingungen \"Musterbedingungen\")\n        *   [Verbraucherleitbild](https://www.gdv.de/gdv/service/verbraucherleitbild \"Verbraucherleitbild\")\n        *   [Datenschutzkodex](https://www.gdv.de/gdv/service/datenschutzkodex \"Datenschutzkodex\")\n        *   [Verhaltenskodex für den Vertrieb](https://www.gdv.de/gdv/service/verhaltenskodex-fuer-den-vertrieb \"Verhaltenskodex für den Vertrieb\")\n        *   [Schadenverhütung](https://www.gdv.de/gdv/service/schadenverhuetung \"Schadenverhütung\")\n        *   [Newsletter](https://www.gdv.de/gdv/service/gdv-newsletter \"Newsletter\")\n        *   [Glossar](https://www.gdv.de/gdv/service/glossar \"Glossar\")\n        *   [Wer versichert was](https://www.gd",
+      "score": 2,
+      "belegfaehig": true,
+      "herausgeber": "Gesamtverband der Deutschen Versicherungswirtschaft",
+      "rang": 2,
+      "zitierbar": false
+    },
     {
       "titel": "Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen",
       "url": "https://www.vzbv.de/meldungen/elementarschadenversicherung-wohngebaeude-auch-vor-hochwasser-und-starkregen-schuetzen",
@@ -54,11 +67,34 @@
       "zitierbar": true
     }
   ],
-  "befunde": [],
-  "fehler": [
-    "gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Die genannten Preisspannen für Kinder und Erwachsene sind Marktdaten ohne konkreten Quellenbeleg; die allgemeine Themen-Übersicht der Verbraucherzentrale belegt diese Werte nicht.",
+      "stelle": "| Kind | 40 € bis 80 € | | Erwachsener, Bürojob | 60 € bis 120 € |",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Angabe der GDV-Empfehlung (z. B. Hand 55 %) ist ein konkreter Marktwert, der in der verlinkten Themen-Übersicht des Verbandes nicht aufgeführt ist.",
+      "stelle": "| Hand | 55 % | 70 % (Beispiel) |",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+    },
+    {
+      "typ": "praezision",
+      "text": "Das Vergleichsversprechen nennt keine Auswahlkriterien oder die Anzahl der berücksichtigten Tarife, was bei Affiliate-Links zur Einordnung der Marktabdeckung nötig wäre.",
+      "stelle": "👉 Jetzt vergleichen und sparen: [→ Unfallversicherung 2026 vergleichen](/go/unfallversicherung/)",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (Aufsicht durch BaFin) und gesetzliche Informationspflichten, die für den Verbraucherschutz zentral sind.",
+      "stelle": "Fazit: Sinnvoll, aber nicht für jeden der erste Schutz",
+      "beleg": ""
+    }
   ],
+  "fehler": [],
   "fassung_sha256": "be7e887b6f9e2cee0896315cf7353f405722df642ae96aa380df454627240447",
   "text_sha256": "36408af4fd8c5774a09574d5cdccd70af12f58ac03cb029912b588b96ae6568f",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

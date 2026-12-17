@@ -1,6 +1,6 @@
 # Faktenfrische: Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 00:06 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 11:17 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/index.md`
@@ -55,9 +55,12 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: gemini/gemini-3-flash-preview: HTTP 429; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: geprüft (gemini:gemini-3-flash-preview)
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **praezision** – Eine Preisgarantie schützt nicht zwingend vor plötzlicher Einstellung der Belieferung; ein Anbieter beendete die Versorgung trotz 10-jähriger Garantieankündigung kurzfristig zum 31.10.2026.
+- **praezision** – Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 trotz Garantien für unzulässig erklären.
+- **luecke** – Der Ratgeber setzt die Kenntnis der Tarifunterschiede voraus, obwohl 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht kennen.
+- **luecke** – Für die Marktprüfung ist die neue Festlegung HEDWIG der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten relevant, die im November 2026 erlassen wurde.
 
 ## Offene GEO-Punkte
 

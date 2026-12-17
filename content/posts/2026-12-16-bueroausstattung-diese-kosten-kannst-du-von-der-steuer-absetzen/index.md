@@ -27,6 +27,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: bb0d6a24273a14006074435338c24441e1c79f5f2449dc95851881a52f3c51ee
     geprueft_am: 2026-12-16
+faktencheck: 2026-12-17
 ---
 
 Du hast dir ein Home-Office eingerichtet. Ein neuer Tisch steht im Raum. Du sitzt auf einem guten Stuhl. Dein Laptop arbeitet schnell. Doch welche Kosten mindern deine Steuer? Wo lauern teure Fallen beim Amt? Dieser Ratgeber führt dich sicher durch das Thema. Du erfährst, welche Käufe du absetzen kannst. Wir zeigen dir, wie du Fehler vermeidest. Am Ende hast du einen klaren Plan. Du kennst deine nächsten Schritte für die Steuer.

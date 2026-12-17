@@ -4,8 +4,9 @@ description: Jetzt Handytarif vergleichen und Fixkosten senken. Erfahre, wie du 
 kurzantwort: Regelmäßiges Prüfen der Mobilfunkkosten senkt die monatlichen Fixkosten dauerhaft. Beim Handyvertrag wechseln bleibt deine Rufnummer durch gesetzliche Regelungen fast immer erhalten.
 date: 2026-12-07T10:30:50Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-12-07T11:12:49Z
-cadence_grund: "faktenfrische: 2d2e36a405dcc778427b (luecke): 5G ist längst keine Zukunftsmusik mehr. Im Jahr 2026 ist die Abdeckung in Deutschland sehr weit fortgeschritten.; 338fa44e8f897cb6c…"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-17 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Internet und Mobilfunk"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
@@ -33,7 +34,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 75eb98920b5600b0fb2c4482dca443cd06032e7f67fd127bd7990e25285f6929
     geprueft_am: 2026-12-07
-faktencheck: 2026-12-07
+faktencheck: 2026-12-17
 ---
 
 Blickst du manchmal auf deine Abrechnungen vom Konto? Jeden Monat bucht ein Anbieter einen festen Betrag für dein Handy ab. Passt diese Summe noch in die heutige Zeit?

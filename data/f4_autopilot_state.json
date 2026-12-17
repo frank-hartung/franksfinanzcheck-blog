@@ -28,12 +28,26 @@
    "versuche": 1,
    "zuletzt": "2026-12-11"
   },
+  "1f37e5677a8457a62c7e": {
+   "fassung": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
+   "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
+   "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+   "versuche": 1,
+   "zuletzt": "2026-12-17"
+  },
   "25d6b9a720f981e8e9df": {
    "fassung": "e78c67b69084f33ed410690ec87cf612457af52df4e6f9436bdfeb4833117e85",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
    "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
    "versuche": 1,
    "zuletzt": "2026-12-08"
+  },
+  "29f865cbb90abfb8e9a1": {
+   "fassung": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
+   "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
+   "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+   "versuche": 1,
+   "zuletzt": "2026-12-17"
   },
   "2e8b229840c150f5dc0d": {
    "fassung": "1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a",
@@ -147,6 +161,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-09"
   },
+  "a500dac95a8313ce0908": {
+   "fassung": "deb751480c512576c186378ccd9deae8723d20d4c0300af8f9f22f88a8b6b8dd",
+   "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
+   "slug": "2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check",
+   "versuche": 1,
+   "zuletzt": "2026-12-17"
+  },
   "a7f69a854430d62a4a3e": {
    "fassung": "c6e1d9fa3d2b05d1278aca6144a3badafff9669c8426d4cdad24de916804ba1f",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
@@ -160,6 +181,13 @@
    "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
    "versuche": 1,
    "zuletzt": "2026-12-11"
+  },
+  "bb765d45c8f48615cb96": {
+   "fassung": "f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5",
+   "grund": "Korrektur verworfen: Frontmatter-Felder verändert: ['Kurzantwort', 'kurzantwort']",
+   "slug": "2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed",
+   "versuche": 1,
+   "zuletzt": "2026-12-17"
   },
   "c877eeff8842942c0071": {
    "fassung": "e78c67b69084f33ed410690ec87cf612457af52df4e6f9436bdfeb4833117e85",
@@ -189,6 +217,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-13"
   },
+  "dd9245f7160375cc5390": {
+   "fassung": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
+   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
+   "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+   "versuche": 1,
+   "zuletzt": "2026-12-17"
+  },
   "e7c56c7e5d7324a7324d": {
    "fassung": "1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
@@ -212,14 +247,14 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-16",
-  "artikel_geaendert": 4,
-  "erledigt": 11,
-  "geprueft": 389,
-  "korrigiert": 10,
-  "offen": 363,
-  "offen_nachher": 395,
-  "offen_vorher": 413,
+  "am": "2026-12-17",
+  "artikel_geaendert": 2,
+  "erledigt": 22,
+  "geprueft": 425,
+  "korrigiert": 5,
+  "offen": 393,
+  "offen_nachher": 423,
+  "offen_vorher": 449,
   "unklar": 5
  },
  "schema": 1

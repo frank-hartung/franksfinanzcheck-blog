@@ -1,6 +1,6 @@
 # Faktenfrische: Büroausstattung: Diese Kosten kannst du von der Steuer
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 00:06 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 11:16 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-16-bueroausstattung-diese-kosten-kannst-du-von-der-steuer-absetzen/index.md`
@@ -19,13 +19,8 @@
 
 > Title: Verbraucherpreisindex und Inflationsrate
 > 
-> *   [Arbeits- und Lohnnebenkosten](https://www.destatis.de/DE/Themen/Arbeit/Arbeitskosten-Lohnnebenkosten/_inhalt.html)
->         *   [Arbeitsmarkt](https://www.destatis.de/DE/Themen/Arbeit/Arbeitsmarkt/_inhalt.html)
->         *   [Verdienste](https://www.destatis.de/DE/Themen/Arbeit/Verdienste/_inhalt.html)
-> 
-> *   [Bürokratiekosten](https://www.destatis.de/DE/Themen/Staat/Buerokratiekosten/_inhalt.html)
->         *   [Justiz und Rechtspflege](https://www.destatis.de/DE/Themen/Staat/Justiz-Rechtspflege/_inhalt.html "Justiz und Rechtspflege")
->         *  
+> *   Diese Website nutzt den Webanalysedienst Matomo, um die Nutzung unserer Website analysieren und optimieren zu können. Die Software läuft dabei ausschließlich auf Webservern unseres Dienstleisters „ITZBund“ im Auftrag des Statistischen Bundesamtes. Rechtsgrundlage für die Verarbeitung durch Matomo ist Ihre ausdrückliche Einwilligung nach Art. 6 Abs.1 a) DS-GVO in Verbindung mit § 25 Abs.1 TTDSG.
+> *   Es wird das Skript 'matomo.js' ausgeführt und ein Cookie 'matomoTracking' gesetzt. Das System erstellt im Hintergrund einen Fingerprint, der aus 
 
 ### 25 Jahre Euro-Bargeld: Einführung führte nicht zu deutlichen Preissteigerungen
 
@@ -36,9 +31,12 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: gemini/gemini-3-flash-preview: HTTP 429; groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Fehlende Quelle für die Pauschale von 1.200 € bei Angestellten (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **luecke** – Fehlende Quelle für die Abschreibungsdauer von Möbeln (fünf Jahre) (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **luecke** – Fehlende Quelle für die Abschreibungsdauer von PC, Monitor, Drucker (drei Jahre) (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **luecke** – Fehlende Quelle für die Sofortabschreibung eines ergonomischen Stuhls unter 800 € netto (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
 
 ## Offene GEO-Punkte
 

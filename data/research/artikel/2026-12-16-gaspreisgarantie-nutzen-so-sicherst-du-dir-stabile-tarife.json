@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife",
   "titel": "Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife",
-  "erzeugt": "2026-12-17 00:06 UTC",
+  "erzeugt": "2026-12-17 11:17 UTC",
   "faellig": {
     "faellig": true,
     "prio": 0,
@@ -96,9 +96,34 @@
       "zitierbar": false
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "praezision",
+      "text": "Eine Preisgarantie schützt nicht zwingend vor plötzlicher Einstellung der Belieferung; ein Anbieter beendete die Versorgung trotz 10-jähriger Garantieankündigung kurzfristig zum 31.10.2026.",
+      "stelle": "Eine gas preisgarantie verspricht genau das: Schutz vor unvorhersehbaren Preissprüngen. Doch hält dieses Versprechen auch bei genauerer Prüfung stand?",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 trotz Garantien für unzulässig erklären.",
+      "stelle": "Der Teil, den der Versorger direkt beeinflussen kann, bleibt für dich stabil.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Ratgeber setzt die Kenntnis der Tarifunterschiede voraus, obwohl 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht kennen.",
+      "stelle": "Ein regelmäßiger Vergleich der Konditionen verhindert, dass du nach Ablauf der Garantiezeit in teure Grundversorgungstarife rutschst.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Für die Marktprüfung ist die neue Festlegung HEDWIG der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten relevant, die im November 2026 erlassen wurde.",
+      "stelle": "Drei Monate vor Ablauf der Preisgarantie prüfst du den Markt erneut; das ist ein Rechenbeispiel.",
+      "beleg": ""
+    }
+  ],
   "fehler": [],
   "fassung_sha256": "bb607587b378f5436dda6da5a7236cb5948b53d99038162f0407ef6655a65969",
   "text_sha256": "90d11577e09521bac3506acb51de8539950e4b084de72078e3b8fdbbe7d90f49",
-  "fachpruefung": "Fehler: gemini/gemini-3-flash-preview: HTTP 429; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

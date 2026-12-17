@@ -1,16 +1,29 @@
 # Faktenfrische: Privathaftpflicht: Warum so wichtig und was sie kostet
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-16 15:39 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 11:18 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Privathaftpflicht, Privathaftpflichtversicherung, Haftpflichtversicherung Kosten, Haftpflicht Vergleich, Deckungssumme Haftpflicht, Privathaftpflicht Vergleich, Privathaftpflicht Kosten, Versicherung, Beitrag, Police, Schaden, Kfz-Versicherung
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
 
 ## Fundstellen
+
+### Referenzseite gdv.de
+
+- ✅ belegfähig · Herausgeber: Gesamtverband der Deutschen Versicherungswirtschaft
+- Quelle: <https://www.gdv.de/gdv/medien/medieninformationen>
+
+> *   [Rente & Vorsorge](https://www.gdv.de/gdv/themen/leben "Rente & Vorsorge")
+>         *   [Naturgefahren](https://www.gdv.de/gdv/themen/klima "Naturgefahren")
+>         *   [Digitalisierung](https://www.gdv.de/gdv/themen/digitalisierung "Digitalisierung")
+>         *   [Gesellschaft](https://www.gdv.de/gdv/themen/gesellschaft "Gesellschaft")
+>         *   [Industrieversicherung](https://www.gdv.de/gdv/themen/industrieversicherung "Industrieversicherung")
+>         *   [Konjunktur & Märkte](https://www.gdv.de/gdv/themen/wirtschaft "Konjunktur & Märkte")
+>         *   [Mobilität](https://www.gdv.de/gdv/t
 
 ### Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen
 
@@ -28,18 +41,14 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
+Status: geprüft (groq:openai/gpt-oss-120b)
 
-- **luecke** – Der Schutz kostet nur wenige Euro im Monat – keine Quelle angegeben, Preisangaben fehlen.
-- **luecke** – Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen – keine Belegangabe.
-- **luecke** – Empfohlen werden heute oft 50 Mio. Euro oder mehr als Deckungssumme – unbelegt.
-- **luecke** – Kosten für Schlüsselverlust von ca. 3.000 € bis 15.000 € werden genannt, jedoch ohne Quelle.
-- **luecke** – Preis von 4 bis 8 € im Monat für guten Schutz wird angegeben, jedoch nicht belegt.
+- **luecke** – Preisangabe: Der Schutz kostet nur wenige Euro im Monat.
+- **luecke** – Empfohlene Deckungssumme von 50 Mio. € oder mehr wird nicht belegt.
+- **luecke** – Kosten für Schlüsselverlust von 3.000 € bis 15.000 € ohne Quelle angegeben.
+- **luecke** – Personenschäden werden mit sechs‑ bis siebenstelligen Forderungen angegeben, ohne Beleg.
+- **praezision** – Superlativ „wichtigste freiwillige Versicherung“ ohne Messgrundlage.
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

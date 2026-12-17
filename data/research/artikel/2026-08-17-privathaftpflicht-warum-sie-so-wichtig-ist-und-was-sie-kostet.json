@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
   "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
-  "erzeugt": "2026-12-16 15:39 UTC",
+  "erzeugt": "2026-12-17 11:18 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 47,
+    "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 48,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": -2
+    "restlaufzeit": -3
   },
   "geo": {
     "punkte": 6,
@@ -27,6 +27,19 @@
     }
   },
   "treffer": [
+    {
+      "titel": "Referenzseite gdv.de",
+      "url": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "datum": "",
+      "quelle": "gdv.de",
+      "kanal": "web",
+      "auszug": "*   [Rente & Vorsorge](https://www.gdv.de/gdv/themen/leben \"Rente & Vorsorge\")\n        *   [Naturgefahren](https://www.gdv.de/gdv/themen/klima \"Naturgefahren\")\n        *   [Digitalisierung](https://www.gdv.de/gdv/themen/digitalisierung \"Digitalisierung\")\n        *   [Gesellschaft](https://www.gdv.de/gdv/themen/gesellschaft \"Gesellschaft\")\n        *   [Industrieversicherung](https://www.gdv.de/gdv/themen/industrieversicherung \"Industrieversicherung\")\n        *   [Konjunktur & Märkte](https://www.gdv.de/gdv/themen/wirtschaft \"Konjunktur & Märkte\")\n        *   [Mobilität](https://www.gdv.de/gdv/themen/mobilitaet \"Mobilität\")\n        *   [Nachhaltigkeit](https://www.gdv.de/gdv/themen/nachhaltigkeit \"Nachhaltigkeit\")\n        *   [Regulierung & Recht](https://www.gdv.de/gdv/themen/regulierung-und-recht \"Regulierung & Recht\")\n        *   [Schaden & Unfall](https://www.gdv.de/gdv/themen/schaden-unfall \"Schaden & Unfall\")\n        *   [Versicherungswirtschaft](https://www.gdv.de/gdv/themen/versicherungswirtschaft \"Versicherungswirtschaft\")\n\n*   [Musterbedingungen](https://www.gdv.de/gdv/service/musterbedingungen \"Musterbedingungen\")\n        *   [Verbraucherleitbild](https://www.gdv.de/gdv/service/verbraucherleitbild \"Verbraucherleitbild\")\n        *   [Datenschutzkodex](https://www.gdv.de/gdv/service/datenschutzkodex \"Datenschutzkodex\")\n        *   [Verhaltenskodex für den Vertrieb](https://www.gdv.de/gdv/service/verhaltenskodex-fuer-den-vertrieb \"Verhaltenskodex für den Vertrieb\")\n        *   [Schadenverhütung](https://www.gdv.de/gdv/service/schadenverhuetung \"Schadenverhütung\")\n        *   [Newsletter](https://www.gdv.de/gdv/service/gdv-newsletter \"Newsletter\")\n        *   [Glossar](https://www.gdv.de/gdv/service/glossar \"Glossar\")\n        *   [Wer versichert was](https://www.gd",
+      "score": 2,
+      "belegfaehig": true,
+      "herausgeber": "Gesamtverband der Deutschen Versicherungswirtschaft",
+      "rang": 2,
+      "zitierbar": false
+    },
     {
       "titel": "Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen",
       "url": "https://www.vzbv.de/meldungen/elementarschadenversicherung-wohngebaeude-auch-vor-hochwasser-und-starkregen-schuetzen",
@@ -57,39 +70,37 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Schutz kostet nur wenige Euro im Monat – keine Quelle angegeben, Preisangaben fehlen.",
+      "text": "Preisangabe: Der Schutz kostet nur wenige Euro im Monat.",
       "stelle": "Der Schutz kostet nur wenige Euro im Monat.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen – keine Belegangabe.",
-      "stelle": "Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Empfohlen werden heute oft 50 Mio. Euro oder mehr als Deckungssumme – unbelegt.",
+      "text": "Empfohlene Deckungssumme von 50 Mio. € oder mehr wird nicht belegt.",
       "stelle": "Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr)",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Kosten für Schlüsselverlust von ca. 3.000 € bis 15.000 € werden genannt, jedoch ohne Quelle.",
+      "text": "Kosten für Schlüsselverlust von 3.000 € bis 15.000 € ohne Quelle angegeben.",
       "stelle": "Eine elektronische Schließanlage ist teuer. In einem großen Haus kann der Tausch Kosten von ca. 3.000 € bis 15.000 € verursachen.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Preis von 4 bis 8 € im Monat für guten Schutz wird angegeben, jedoch nicht belegt.",
-      "stelle": "Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich.",
+      "text": "Personenschäden werden mit sechs‑ bis siebenstelligen Forderungen angegeben, ohne Beleg.",
+      "stelle": "Insbesondere Personenschäden können im Ernstfall schnell Forderungen in sechs- oder siebenstelliger Höhe nach sich ziehen.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Superlativ „wichtigste freiwillige Versicherung“ ohne Messgrundlage.",
+      "stelle": "Die Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung.",
       "beleg": ""
     }
   ],
-  "fehler": [
-    "gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
-  ],
+  "fehler": [],
   "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
   "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
 }

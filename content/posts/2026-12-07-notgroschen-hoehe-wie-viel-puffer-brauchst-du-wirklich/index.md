@@ -4,8 +4,9 @@ description: Wie findest du die ideale Notgroschen Höhe? Wir berechnen dein Not
 kurzantwort: Die pauschale Empfehlung von drei Monatsgehältern dient nur als grobe Orientierung und passt selten exakt auf jede Lebenssituation. Nutze deine monatlichen Fixkosten statt deines Nettoeinkommens als Grundlage für die Kalkulation deines Puffers.
 date: 2026-12-07T10:32:52Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-12-07T11:12:49Z
-cadence_grund: "faktenfrische: 322d9a4f30f54092a766 (luecke): Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve z…"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-17 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
@@ -33,9 +34,8 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 5296eb0851a99befc3f5b2c744e51afa836bc6e84dc3d97e8ace170b851eabd2
     geprueft_am: 2026-12-07
-faktencheck: 2026-12-07
+faktencheck: 2026-12-17
 ---
-
 
 Notgroschen höhe im Check: Stell dir vor, du sitzt abends entspannt auf dem Sofa.  
 Plötzlich hörst du ein lautes Poltern aus dem Keller.  

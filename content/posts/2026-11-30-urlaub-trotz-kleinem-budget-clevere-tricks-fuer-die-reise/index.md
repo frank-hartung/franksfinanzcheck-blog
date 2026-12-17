@@ -4,8 +4,9 @@ description: "Urlaub kleines Budget: Urlaub trotz kleinem Budget? Entdecke 7 Str
 kurzantwort: Wer monatliche Verträge optimiert, schafft Raum für die Reisekasse ohne Verzicht im Alltag. Günstig verreisen klappt am besten außerhalb der starren Ferienzeiten und durch alternative Ziele.
 date: 2026-11-30T17:27:14Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-11-30T20:07:09Z
-cadence_grund: "faktenfrische: 5a447ca1fb86e112454d (luecke): Die Modellrechnung nutzt Referenzwerte für jährliche Ersparnisse (z. B. 120 € bei Strom), ohne eine Primärquelle oder einen Absende…"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-17 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
@@ -44,9 +45,8 @@ quellen:
     url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     herausgeber: "Verbraucherzentrale"
     datum: "2026-11-30"
-faktencheck: 2026-11-30
+faktencheck: 2026-12-17
 ---
-
 
 Der Sommer rückt näher, doch der Blick auf das Bankkonto dämpft die Vorfreude. Nach Abzug aller Fixkosten bleibt oft nur ein kleiner Spielraum für die schönste Zeit des Jahres. Viele Menschen glauben, dass eine erholsame Reise ein Vermögen kosten muss. Ein **Urlaub trotz kleinem Budget** ist jedoch absolut machbar. Es erfordert lediglich eine kluge Planung und den Blick für Details. Mit logischen Strategien statt leerer Versprechen schonst du deine [Reisekasse](../../posts/2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen/) effektiv.
 

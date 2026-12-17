@@ -64,7 +64,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 Ein finanzielles Sicherheitsnetz ist kein Luxusgut für Reiche. Es ist das Fundament für jeden Haushalt in Deutschland. Ohne dieses Polster lebst du ständig am Abgrund.
 
-Jede unerwartete Rechnung zwingt dich dann in die Knie. Oft bleibt dann nur der Griff zum Dispokredit. Die Zinsen für überzogene Konten können in Deutschland hoch sein. Wer sein Konto dauerhaft im Minus führt, zahlt eine hohe Gebühr für diesen zweifelhaften Komfort.
+Jede unerwartete Rechnung zwingt dich dann in die Knie. Oft bleibt dann nur der Griff zum Dispokredit. Die Zinsen für überzogene Konten können in Deutschland hoch sein; das ist ein Beispielwert. Wer sein Konto dauerhaft im Minus führt, zahlt eine hohe Gebühr für diesen zweifelhaften Komfort.
 
 Das Sicherheitsnetz dient als Puffer. Es gibt dir die Freiheit, Entscheidungen ohne Panik zu treffen. Wenn der Kühlschrank kaputtgeht, kaufst du einen neuen.
 

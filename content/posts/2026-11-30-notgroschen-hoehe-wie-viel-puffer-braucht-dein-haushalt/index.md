@@ -184,7 +184,7 @@ Nutze diese Liste für den Status von deinem Polster. Wenn du alles mit "Ja" bea
 
 Bei steigenden Preisen darf dein Geld nicht an Wert verlieren. Die **tagesgeld Zinsen** helfen dir dabei. Sie gleichen den Verlust durch die Inflation zumindest zum Teil aus. Auch wenn die Zinsen oft niedrig sind, mindern sie den realen Schaden.
 
-Vergleiche die Anbieter konsequent. Viele Banken locken neue Kunden mit hohen Zinsen für kurze Zeit; das ist ein Beispiel.
+Vergleiche die Anbieter konsequent. Einige Banken locken neue Kunden mit hohen Zinsen für kurze Zeit; das ist ein Beispiel.
 
 Danach sinkt der Zins oft stark ab. Hier musst du wachsam bleiben. Ein Wechsel vom Konto ist heute in wenigen Minuten erledigt. Sieh das als Routine an, um den Kurs zu halten.
 
@@ -195,7 +195,7 @@ Wähle niemals ein Produkt mit Risiko, nur weil die Rendite dort höher ist. Dei
 ## Häufige Fragen
 
 ### Muss ich den Notgroschen versteuern?
-Zinsen auf deinem Konto unterliegen der Steuer auf Kapitalerträge. Es gibt jedoch einen Freibetrag für Sparer. Bis zu einer festen Summe pro Jahr bleiben Erträge für Singles und Paare steuerfrei. Dies ist eine Annahme nach dem aktuellen Recht für Steuern. Du solltest deiner Bank einen Auftrag zur Freistellung geben. So führt die Bank die Steuer nicht automatisch ab.
+Zinsen auf deinem Konto unterliegen der Steuer auf Kapitalerträge; es gibt jedoch einen Freibetrag für Sparer (dies ist ein Modellwert). Bis zu einer festen Summe pro Jahr bleiben Erträge für Singles und Paare steuerfrei. Dies ist eine Annahme nach dem aktuellen Recht für Steuern. Du solltest deiner Bank einen Auftrag zur Freistellung geben. So führt die Bank die Steuer nicht automatisch ab.
 
 ### Was mache ich, wenn ich den Notgroschen anbrechen muss?
 Keine Panik, genau dafür ist das Geld da. Wenn das Auto in die Werkstatt muss, nutze den Puffer. Wichtig ist nur der Plan für die Zeit danach. Sobald die Krise vorbei ist, musst du das Loch wieder füllen. Setze andere Ziele beim Sparen kurz aus. Die **notgroschen Höhe** sollte schnell wieder den alten Stand erreichen.
@@ -204,7 +204,7 @@ Keine Panik, genau dafür ist das Geld da. Wenn das Auto in die Werkstatt muss, 
 Gold gilt oft als Schutz in der Krise. Für einen Notgroschen ist es aber nicht gut geeignet. Der Preis für Gold schwankt jeden Tag. Zudem musst du Gold erst verkaufen, um Bargeld zu bekommen. Das dauert oft zu lange. Halte deinen Notgroschen lieber als Guthaben auf einem Konto. So bist du immer flüssig.
 
 ### Reicht ein Dispokredit als Notfallreserve?
-Ein Dispo ist eine sehr teure Art der Finanzierung. Die Zinsen für das Überziehen vom Konto sind oft sehr hoch. Wer sich nur auf den Dispo verlässt, zahlt am Ende drauf. Ein eigener Notgroschen kostet dich nichts. Er bringt dir sogar Zinsen ein. Er ist die bessere und stressfreie Lösung für dein Geld.
+Ein Dispo kann eine teure Art der Finanzierung sein; die Zinsen für das Überziehen vom Konto sind oft hoch. Wer sich nur auf den Dispo verlässt, zahlt am Ende drauf. Ein eigener Notgroschen kostet dich nichts; das ist ein Modellwert. Er bringt dir sogar Zinsen ein. Er ist die bessere und stressfreie Lösung für dein Geld.
 
 ### Sollte ich erst Schulden abzahlen oder den Notgroschen aufbauen?
 Das ist eine Frage der Abwägung. Es ist sinnvoll, teure Kredite zuerst zu tilgen. Parallel solltest du jedoch einen kleinen Schutz von etwa 1.000 € aufbauen. Das ist eine Modellannahme für den ersten Schutz. So verhinderst du neue Schulden bei der nächsten Panne. Wenn die teuren Kredite weg sind, baust du das volle **Notfallpolster** auf.

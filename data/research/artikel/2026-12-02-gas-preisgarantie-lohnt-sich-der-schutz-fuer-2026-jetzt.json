@@ -1,16 +1,16 @@
 {
   "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
   "titel": "Gas Preisgarantie: Lohnt sich der Schutz für 2026 jetzt?",
-  "erzeugt": "2026-12-16 15:36 UTC",
+  "erzeugt": "2026-12-17 11:14 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 14 Tagen (Intervall 30 Tage)",
-    "alter_tage": 14,
+    "grund": "frisch geprüft vor 15 Tagen (Intervall 30 Tage)",
+    "alter_tage": 15,
     "intervall": 30,
     "frist": "2027-01-01",
-    "restlaufzeit": 16
+    "restlaufzeit": 15
   },
   "geo": {
     "punkte": 4,
@@ -30,6 +30,19 @@
     }
   },
   "treffer": [
+    {
+      "titel": "Referenzseite bundesnetzagentur.de",
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "datum": "",
+      "quelle": "bundesnetzagentur.de",
+      "kanal": "web",
+      "auszug": "Title: Bundesnetzagentur - Energie\n\n*   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)\n    *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)\n\n*   [Digitales und Telekommunikation](https://www.bundesnetzagentur.de/DE/Vportal/TK/start.html)\n    *   [Energie](https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html)\n    *   [Post](https://www.bundesnetzagentur.de/DE/Vportal/Post/start.html)\n    *   [Anfragen und Beschwerden](https://www.bundesnetzagentur.de/DE/Vportal/AnfragenBeschwerden/start.html)\n    *   [Schlichtung](https://www.bundesnetzagentur.de/DE/Vportal/Schlichtung/start.html)\n    *   [Verbraucherschutz in Zahlen](https://www.bundesnetzagentur.de/DE/Vportal/Verbraucher-Radar/start.html)\n\n*   [Energie (Internationales)](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/start.html)\n\n*   [ACER](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/ACER/start.html)\n            *   [CEER](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/CEER/start.html)\n            *   [PCI](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/PCI/start.html)\n\n1.   [Homepage](https://www.bundesnetzagentur.de/DE/Home/home_node.html \"Zur Startseite\")\n2.   [Fachthemen](https://www.bundesnetzagentur.de/DE/Themen/start.html \"Themen\")\n3.   [UntermenuOeffnen](javascript:void(0))**Energie**[Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html \"Telekommunikation\")[Digitales](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/start.html \"Alle Fachthemen rund um Digitales\")[Post](htt",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Bundesnetzagentur",
+      "rang": 1,
+      "zitierbar": true
+    },
     {
       "titel": "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün",
       "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen",
@@ -85,33 +98,31 @@
   ],
   "befunde": [
     {
-      "typ": "praezision",
-      "text": "Die suggerierte Sicherheit einer Preisgarantie ist lückenhaft; Anbieter können die Belieferung trotz langjähriger Garantien kurzfristig einstellen (Fall 'grüüün').",
-      "stelle": "In einer Welt schwankender Rohstoffpreise bietet dir ein fester Preis pro Kilowattstunde mentale Entlastung. Du weißt genau, welcher Betrag für deinen Verbrauch fällig wird.",
+      "typ": "luecke",
+      "text": "Der Artikel verschweigt das Risiko einer plötzlichen Einstellung der Belieferung trotz Preisgarantie, wie der aktuelle Fall des Anbieters 'grüüün' zeigt.",
+      "stelle": "Die gas preisgarantie ist dabei ein mächtiges Schild gegen unvorhersehbare Marktschwankungen, solange du ihre Grenzen kennst",
       "beleg": ""
     },
     {
       "typ": "praezision",
-      "text": "Die pauschale Aussage, Preiserhöhungen bei Umlagen seien zulässig, ignoriert aktuelle Rechtsprechung; das OLG Hamm erklärte solche Erhöhungen bei ExtraEnergie für unzulässig.",
-      "stelle": "In diesem Fall dürfen Erhöhungen der Mehrwertsteuer, der CO2-Abgabe oder anderer staatlicher Umlagen an dich weitergegeben werden.",
+      "text": "Die Grundversorgung kennt keine 'Verlängerungen' im Sinne von Vertragslaufzeiten; sie ist der gesetzliche Auffangtarif ohne feste Laufzeit. 49 % der Haushalte kennen den Unterschied zum Sondervertrag nicht.",
+      "stelle": "Die frühzeitige Prüfung der Vertragslaufzeiten verhindert teure Verlängerungen in der Grundversorgung.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Der Artikel vernachlässigt die mangelnde Transparenz für Verbraucher; laut vzbv-Gutachten kennen 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht.",
-      "stelle": "Die Grundversorgung ist gesetzlich verpflichtet, jeden zu beliefern, kann jedoch teurer sein als andere Tarife.",
+      "text": "Die 'absolute Sicherheit' einer Garantie wird rechtlich oft angegriffen; das OLG Hamm bestätigte erst kürzlich die Unzulässigkeit von Preiserhöhungen trotz Garantie bei ExtraEnergie.",
+      "stelle": "Hinter dem Begriff verbirgt sich das Versprechen deines Anbieters, den Preis für einen festgelegten Zeitraum stabil zu halten. Das klingt zunächst nach absoluter Sicherheit.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Statt vager 'Expertenbeobachtungen' sollte die neue Festlegung 'HEDWIG' der Bundesnetzagentur zur systematischen Erhebung von Marktdaten als Referenz dienen.",
-      "stelle": "Viele Experten beobachten, dass diese Entgelte tendenziell steigen. Eine Preisgarantie, die nur den Energiekostenanteil fixiert, lässt diese Flanke offen.",
+      "text": "Bei der Suche nach verlässlichen Angeboten fehlt der Hinweis auf die neue Festlegung 'HEDWIG' der Bundesnetzagentur zur verbesserten Veröffentlichung von Energiemarktdaten.",
+      "stelle": "Es gibt viele Wege, Tarife zu vergleichen. Wichtig ist, dass du neutrale Plattformen nutzt, die eine breite Marktabdeckung bieten; das ist ein Beispiel.",
       "beleg": ""
     }
   ],
-  "fehler": [
-    "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
-  ],
+  "fehler": [],
   "fassung_sha256": "0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1",
   "text_sha256": "1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a",
   "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"

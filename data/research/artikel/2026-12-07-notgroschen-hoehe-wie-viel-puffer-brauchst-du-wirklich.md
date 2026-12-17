@@ -1,16 +1,23 @@
 # Faktenfrische: Notgroschen Höhe: Wie viel Puffer brauchst du wirklich?
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-07 11:10 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 11:15 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** Erstrecherche – noch nie faktengeprüft (Klasse: YMYL)
-- **GEO-Reife:** 4/6 (67 %)
+- **Fälligkeit:** frisch geprüft vor 10 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Notgroschen höhe, Notfallpolster, Tagesgeld Zinsen, Finanzielle Reserve, Notgroschen, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren, Bank, Puffer
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
 
 ## Fundstellen
+
+### EZB verlängert Übergangsregelung, der zufolge Banken Ratings verwenden dürfen, die Annahmen über implizite staatliche Unterstützung enthalten
+
+- ✅ belegfähig · Herausgeber: Deutsche Bundesbank · Mon, 14 Dec 2026
+- Quelle: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130>
+
+> Die Europäische Zentralbank hat beschlossen, die Übergangsregelung bis zum 31. Dezember 2027 zu verlängern. Dieser Regelung zufolge dürfen Banken für Risikopositionen gegenüber Instituten Bonitätsbeurteilungen externer Ratingagenturen (external credit assessment institutions – ECAIs) verwenden, die die Annahme einer impliziten staatlichen Unterstützung enthalten.
 
 ### Referenzseite bundesbank.de
 
@@ -29,19 +36,19 @@
 > *   [Kontakt](https://www.bundesbank.de/de/startseite/kontakt "Kontakt")
 > *   [Glossar](https://www.bundesban
 
+### EZB wählt Design der neuen Euro-Banknoten aus
+
+- ✅ belegfähig · Herausgeber: Deutsche Bundesbank · Mon, 14 Dec 2026
+- Quelle: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122>
+
+> Die Europäische Zentralbank gab heute bekannt, dass der Gestaltungsentwurf H auf Basis des Themas „Flüsse und Vögel: Stark durch Vielfalt“ für die nächste Serie von Euro-Banknoten ausgewählt wurde.
+
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **luecke** – Die pauschale Empfehlung von drei Monaten (Annahme) dient nur als grobe Orientierung.
-- **luecke** – Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft durch Inflation.
-- **luecke** – Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve zu ermitteln.
+- **luecke** – Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität der Institute (Ratings) aus. Die EZB hat die Übergangsregelung für Ratings, die staatliche Unterstützung einpreisen, bis zum 31.12.2027 verlängert. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130>)
 
 ## Offene GEO-Punkte
 
 - Belegkette im Frontmatter (`quellen:` → citation-Schema)
-- Sichtbares Prüfdatum (`faktencheck:`)
-
-## Kanal-Störungen
-
-- Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

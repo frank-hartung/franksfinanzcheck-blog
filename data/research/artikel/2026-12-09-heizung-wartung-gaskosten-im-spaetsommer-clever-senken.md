@@ -1,12 +1,12 @@
 # Faktenfrische: Heizungswartung: Gaskosten im Spätsommer clever senken
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-10 20:06 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 11:15 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** Erstrecherche – noch nie faktengeprüft (Klasse: saisonal)
-- **GEO-Reife:** 3/6 (50 %)
+- **Fälligkeit:** frisch geprüft vor 7 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **GEO-Reife:** 4/6 (67 %)
 - **Suchbegriffe:** Heizung Wartung, Winterfest machen Wohnung, Spätsommer Heizung, Gaskosten senken, Heizungswartung, Gaspreisgarantie, Strompreis, Gaspreis, Energie, Heizkosten, Photovoltaik, Grundversorgung
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
 
@@ -34,11 +34,6 @@
 
 > &amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;
 
-### Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels
-
-- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
-- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html>
-
 ### Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün
 
 - · Signal · Herausgeber: Verbraucherzentrale – Energie · Thu, 29 Oct 2026
@@ -62,12 +57,11 @@
 
 Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Der Artikel suggeriert Planungssicherheit durch Kündigungsfristen, lässt aber das Risiko eines plötzlichen Belieferungsstopps durch den Anbieter (trotz Preisgarantie) unerwähnt.
-- **luecke** – Bei Preiserhöhungen wird nur der Wechsel als Option genannt; dass Erhöhungen rechtlich unzulässig sein können und erfolgreich beklagt wurden, wird nicht erwähnt.
-- **luecke** – Für den Tarifvergleich fehlt der Hinweis auf die neue regulatorische Festlegung (HEDWIG) zur verbesserten Veröffentlichung von Energiemarktdaten durch die Aufsichtsbehörde.
+- **luecke** – Der Artikel nutzt den Begriff Grundversorgung für eine Ersparnisrechnung, ohne zu klären, dass laut Gutachten 49 % der Haushalte den Unterschied zum Sondervertrag gar nicht kennen.
+- **praezision** – Die Behauptung saisonaler Preisvorteile im Oktober ist eine unbelegte Marktprognose; die Bundesnetzagentur hat erst im November 2026 Regeln zur Erhebung valider Marktdaten (HEDWIG) festgelegt.
+- **luecke** – Bei der Warnung vor Kostenfallen fehlen Hinweise auf unzulässige Preiserhöhungen in Sonderverträgen, gegen die Verbraucherschützer bereits erfolgreich Sammelklagen geführt haben.
 
 ## Offene GEO-Punkte
 
 - Belegkette im Frontmatter (`quellen:` → citation-Schema)
 - Mindestens eine Tabelle (extrahierbare Struktur)
-- Sichtbares Prüfdatum (`faktencheck:`)

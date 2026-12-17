@@ -31,6 +31,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: ff494b0de7f3a8b901f2e1dfe582eb44017107aaea6daffaf56345e610f53de8
     geprueft_am: 2026-12-16
+faktencheck: 2026-12-17
 ---
 
 Stell dir vor, du öffnest an einem grauen Dienstagnachmittag deinen Briefkasten. Zwischen Werbung und Zeitungen findest du einen Brief deines Energieversorgers. Die Botschaft ist klar: Die Preise steigen ab dem nächsten Quartal. Plötzlich wirkt die gemütlich warme Wohnung wie eine drohende Kostenfalle. In solchen Momenten suchen viele Haushalte nach Sicherheit. Eine **gas preisgarantie** verspricht genau das: Schutz vor unvorhersehbaren Preissprüngen. Doch hält dieses Versprechen auch bei genauerer Prüfung stand?

@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
   "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
-  "erzeugt": "2026-12-16 15:40 UTC",
+  "erzeugt": "2026-12-17 11:19 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 47,
+    "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 48,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": -2
+    "restlaufzeit": -3
   },
   "geo": {
     "punkte": 6,
@@ -27,6 +27,19 @@
     }
   },
   "treffer": [
+    {
+      "titel": "Referenzseite gdv.de",
+      "url": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "datum": "",
+      "quelle": "gdv.de",
+      "kanal": "web",
+      "auszug": "*   [Rente & Vorsorge](https://www.gdv.de/gdv/themen/leben \"Rente & Vorsorge\")\n        *   [Naturgefahren](https://www.gdv.de/gdv/themen/klima \"Naturgefahren\")\n        *   [Digitalisierung](https://www.gdv.de/gdv/themen/digitalisierung \"Digitalisierung\")\n        *   [Gesellschaft](https://www.gdv.de/gdv/themen/gesellschaft \"Gesellschaft\")\n        *   [Industrieversicherung](https://www.gdv.de/gdv/themen/industrieversicherung \"Industrieversicherung\")\n        *   [Konjunktur & Märkte](https://www.gdv.de/gdv/themen/wirtschaft \"Konjunktur & Märkte\")\n        *   [Mobilität](https://www.gdv.de/gdv/themen/mobilitaet \"Mobilität\")\n        *   [Nachhaltigkeit](https://www.gdv.de/gdv/themen/nachhaltigkeit \"Nachhaltigkeit\")\n        *   [Regulierung & Recht](https://www.gdv.de/gdv/themen/regulierung-und-recht \"Regulierung & Recht\")\n        *   [Schaden & Unfall](https://www.gdv.de/gdv/themen/schaden-unfall \"Schaden & Unfall\")\n        *   [Versicherungswirtschaft](https://www.gdv.de/gdv/themen/versicherungswirtschaft \"Versicherungswirtschaft\")\n\n*   [Musterbedingungen](https://www.gdv.de/gdv/service/musterbedingungen \"Musterbedingungen\")\n        *   [Verbraucherleitbild](https://www.gdv.de/gdv/service/verbraucherleitbild \"Verbraucherleitbild\")\n        *   [Datenschutzkodex](https://www.gdv.de/gdv/service/datenschutzkodex \"Datenschutzkodex\")\n        *   [Verhaltenskodex für den Vertrieb](https://www.gdv.de/gdv/service/verhaltenskodex-fuer-den-vertrieb \"Verhaltenskodex für den Vertrieb\")\n        *   [Schadenverhütung](https://www.gdv.de/gdv/service/schadenverhuetung \"Schadenverhütung\")\n        *   [Newsletter](https://www.gdv.de/gdv/service/gdv-newsletter \"Newsletter\")\n        *   [Glossar](https://www.gdv.de/gdv/service/glossar \"Glossar\")\n        *   [Wer versichert was](https://www.gd",
+      "score": 2,
+      "belegfaehig": true,
+      "herausgeber": "Gesamtverband der Deutschen Versicherungswirtschaft",
+      "rang": 2,
+      "zitierbar": false
+    },
     {
       "titel": "Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen",
       "url": "https://www.vzbv.de/meldungen/elementarschadenversicherung-wohngebaeude-auch-vor-hochwasser-und-starkregen-schuetzen",
@@ -57,39 +70,19 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "ohne Selbstbeteiligung | 420 € | 500 € Selbstbeteiligung | 380 € | 1.000 € Selbstbeteiligung | 340 €",
-      "stelle": "| ohne Selbstbeteiligung | 420 € |\n| 500 € Selbstbeteiligung | 380 € |\n| 1.000 € Selbstbeteiligung | 340 € |",
+      "text": "Der Artikel nennt keine Marktdaten zur Versicherungslücke; laut VZBV sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren wie Hochwasser und Starkregen versichert.",
+      "stelle": "Warum Elementarschutz heute so wichtig ist?",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "alter Standardtarif ... 580 € | günstiger Basistarif ... 285 € | starker Tarif ... 395 € | teurer Filialtarif ... 735 €",
-      "stelle": "| alter Standardtarif | nein | eingeschränkt | 580 € |\n| günstiger Basistarif | nein | ja | 285 € |\n| starker Tarif | ja | ja | 395 € |\n| teurer Filialtarif | ja | ja | 735 € |",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann",
-      "stelle": "wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann",
-      "beleg": ""
-    },
-    {
-      "typ": "praezision",
-      "text": "Elementarschutz ist oft ein extra Baustein",
-      "stelle": "Elementarschutz ist oft ein extra Baustein",
-      "beleg": ""
-    },
-    {
-      "typ": "praezision",
-      "text": "Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein",
-      "stelle": "Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein",
+      "text": "Es fehlt der Hinweis auf den Regulierungsrahmen zur im Koalitionsvertrag angekündigten Weiterentwicklung der Elementarschadenversicherung, was für die langfristige Planung relevant ist.",
+      "stelle": "Warum Elementarschutz heute so wichtig ist?",
       "beleg": ""
     }
   ],
-  "fehler": [
-    "gdv.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
-  ],
+  "fehler": [],
   "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
   "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }
