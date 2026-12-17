@@ -19,7 +19,7 @@
 
 | Technik | Quellen | Faktenalter | Affiliate-Integrität | Redundanz | YMYL-Risiko | menschliche Freigabe | nächste Überprüfung |
 |---|---|---|---|---|---|---|---|
-| ❌ blockiert | ⚠️ warnung | ❌ blockiert | ✅ bestanden | ✅ bestanden | ✅ bestanden | ➖ nicht erforderlich | ❌ blockiert |
+| ❌ blockiert | ✅ bestanden | ❌ blockiert | ✅ bestanden | ✅ bestanden | ✅ bestanden | ➖ nicht erforderlich | ❌ blockiert |
 
 ## Live-Bestand (Artikel für Artikel)
 
@@ -116,7 +116,7 @@
 | `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` | ✅ bestanden | ✅ bestanden | ❌ blockiert | ✅ bestanden | ✅ bestanden | geprüft (erhöht) | nicht erforderlich | 2027-01-06 | **blockiert** |
 | `2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten` | ✅ bestanden | ✅ bestanden | ✅ bestanden | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2026-12-24 | **freigabe-reif** |
 | `2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo` | ✅ bestanden | ✅ bestanden | ✅ bestanden | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2026-12-27 | **freigabe-reif** |
-| `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife` | ✅ bestanden | ⚠️ warnung | ❌ blockiert | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2027-01-16 | **blockiert** |
+| `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife` | ✅ bestanden | ✅ bestanden | ❌ blockiert | ✅ bestanden | ✅ bestanden | geprüft (kein Hochrisiko) | nicht erforderlich | 2027-01-16 | **blockiert** |
 
 ## Was blockiert – nach Prüfung, nicht nach Dimension
 
@@ -127,7 +127,6 @@ _Die Dimension sagt, wo es weh tut; der Check sagt, was zu tun ist. Besitz und E
 | **F4-fachbefund** | faktenalter | blockiert | Maschine (deterministisch/KI-Autopilot) | 40 |
 | **F1-faktenfrische** | faktenalter | blockiert | Maschine (deterministisch/KI-Autopilot) | 4 |
 | **T1w-zeichenlaenge-optimum** | technik | warnung | Maschine (deterministisch/KI-Autopilot) | 3 |
-| **Q2-quellen-vorhanden** | quellen | warnung | Maschine (deterministisch/KI-Autopilot) | 1 |
 | **T1-zeichenlaenge** | technik | blockiert | Maschine (deterministisch/KI-Autopilot) | 1 |
 | **T5-lesbarkeit** | technik | blockiert | Maschine (deterministisch/KI-Autopilot) | 1 |
 

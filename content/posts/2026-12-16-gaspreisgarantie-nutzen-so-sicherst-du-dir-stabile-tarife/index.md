@@ -2,6 +2,13 @@
 title: "Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife"
 description: "Gas preisgarantie: Gaspreise im Blick? Mit einer Gas-Preisgarantie schützt du dich vor Preissprüngen. Erfahre, wie du deine Gasrechnung planbar machst…"
 kurzantwort: Eine Gaspreisgarantie schützt dich vor Erhöhungen des Energiepreises, aber oft nicht vor steigenden Steuern oder staatlichen Umlagen. Wer jetzt handelt, kann sich langfristig einen festen Gastarif sichern und macht seine Ausgaben für die kommenden Winter kalkulierbar.
+quellen:
+  - titel: "Informationen zu Strom- und Gaspreisen für Haushaltskunden"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/Preise-table.html"
+    herausgeber: "Bundesnetzagentur"
+  - titel: "So finden Sie den passenden Strom- oder Gastarif"
+    url: "https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/so-finden-sie-den-passenden-strom-oder-gastarif-6436"
+    herausgeber: "Verbraucherzentrale"
 date: 2026-12-16T23:41:01Z
 draft: false
 tags: ["Heizkosten senken", "Gastarif wechseln", "Gasrechnung prüfen", "Stromkosten senken"]

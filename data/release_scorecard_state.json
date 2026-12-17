@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T23:27:19Z",
+  "generated_at": "2026-12-17T23:49:49Z",
   "modus": "live",
   "commit": null,
   "kapazitaet": {
@@ -229,17 +229,6 @@
         "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
       ],
       "anzahl": 3
-    },
-    {
-      "check": "Q2-quellen-vorhanden",
-      "dimension": "quellen",
-      "wirkung": "warnung",
-      "entscheidung": "auto",
-      "quelle": "Frontmatter `quellen` (faktenfrische-Pflege)",
-      "artikel": [
-        "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
-      ],
-      "anzahl": 1
     },
     {
       "check": "T1-zeichenlaenge",
@@ -2330,12 +2319,12 @@
       "checks": []
     },
     "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": {
-      "sha256": "31c24ce3dcb586217bbe0d2067626e5d155442c3a5bae49794b912e607a25cbf",
+      "sha256": "d405ceea25c97956260bf54cf94c317d749420151b3eed8935e80c953ad98f71",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
-        "quellen": "warnung",
+        "quellen": "bestanden",
         "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
@@ -2351,12 +2340,6 @@
           "dimension": "faktenalter",
           "wirkung": "blockiert",
           "detail": "25d501487b22419f2535 (praezision): Eine Preisgarantie schützt nicht zwingend vor plötzlicher Einstellung der Belieferung; ein Anbieter beendete die Versorgung trotz 10-jähriger Garantieankündigung kurzfristig zum 31.10.2026.; 372a30ac7880a7039c1a (praezision): Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 tr"
-        },
-        {
-          "check": "Q2-quellen-vorhanden",
-          "dimension": "quellen",
-          "wirkung": "warnung",
-          "detail": "keine Belegkette im Frontmatter (quellen) – nachpflegen (faktenfrische)"
         }
       ]
     }
