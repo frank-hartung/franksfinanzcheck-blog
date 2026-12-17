@@ -5,6 +5,7 @@
 **Prüfmodus:** lokaler Build-, Gate- und Bestandslauf im Arbeitsbaum (Hugo 0.168.0, `release_scorecard.py --live --streng`, F4-Autopilot-Trockenlauf, Sitecheck, Lesbarkeits-Gate); **keine** Live-Abnahme des deployten Servers
 **Empfehlung:** **GESAMTFREIGABE: NO-GO** – mit klarem Staffelpfad zum GO (Abschnitt 5)
 **Freigabe-Hilfe:** vorbefüllte Entscheidungsvorlage für den Betreiber in Abschnitt 6
+**Stand:** Nachtrag 1 (P0-a-Ausführung durch die Agentur) in Abschnitt 7 – Live-Scorecard zwischenzeitlich **44 von 92 freigabe-reif, 42 blockiert**; die Messzahlen der Abschnitte 1–3 gelten bis zum Nachtrag weiterhin als Ausgangsstand.
 
 > Diese Vorlage ist eine fachliche und technische Entscheidungshilfe, keine Rechtsberatung und keine Betreibererklärung. Sie enthält keine Freigabe im Namen von Frank Hartung. Die Unterschrift am Ende darf nur Frank nach Prüfung der bezeichneten Fassung leisten.
 
@@ -279,3 +280,35 @@ python3 scripts/f4_autopilot.py                               # Trockenlauf: 429
 python3 scripts/faktenfrische_befund_akte.py --check          # Akte konsistent
 gh run list --workflow=faktenfrische.yml --limit 15           # Tageslauf-Status (Exit 4 in 9/10 planmäßigen)
 ```
+
+---
+
+## 7. Nachtrag 1 (17.12.2026): P0-a-Ausführung durch die Agentur
+
+> Dieser Nachtrag ersetzt die Messzahlen der Abschnitte 1–3, wo sie sich geändert haben; die Empfehlung (**NO-GO**, Staffelpfad A–D) bleibt unverändert gültig. Alles hier Dichte ist lokal gemessen (gleiche Befehle wie Anhang B), nicht behauptet.
+
+### 7.1 Durchgeführte Arbeiten (P0-a, Nicht-F4-Paket)
+
+| Live-Artikel | Eingriff | Ergebnis |
+|---|---|---|
+| `2026-09-20-gasrechnung-senken-so-bereitest-…` | T5: 22 Satzteilungen (Flesch 59,8 → **61,4**); RD1: Duplikat-Passage gegenüber `heizkosten-senken` verschmolzen | T5 ✅ · RD1 ✅ · **freigabe-reif** |
+| `2026-09-21-grundversorgung-strom-und-gas-…` | T5: 36 Satzteilungen + 12 R5-Verschmelzungen (56,4 → **60,9**); T6 geprüft | T5 ✅ · T6 ✅ · **freigabe-reif** |
+| `2026-10-02-gasabschlag-berechnen-…` | T5: 16 Satzteilungen + R5-Verschmelzungen (59,5 → **61,3**) | T5 ✅ · Rest nur noch F4 (7 Befunde, Stufe C) |
+| `2026-09-07-heizkosten-senken-…` | RD1-Doppelzitat (R15) an der Fundstelle entfernt | RD1 ✅ · Rest nur noch F4 (1) |
+| `2026-10-07-7-gewohnheiten-…` | zwei identische Schlüsselzeilen (R15) entfernt | T6 ✅ · Rest nur noch F4 (2) |
+| `2026-12-16-gaspreisgarantie-…` | T6: 11 R5-Satzgrenzen + 1 R17-Fix (`gas preisgarantie` → `Gaspreisgarantie`); RD2: Phrasen-Paar unter die Schwelle gebracht | T6 ✅ · RD2 ✅ · Rest nur noch F4 (4) |
+| `2026-10-28-oekostrom-…` | bewusst nicht bearbeitet (RD2-Schwelle nur durch Streichung ganzer Sätze revidierbar; F4 bleibt ohnehin) | bleibt blockiert (F4) |
+| `2026-08-26-kfz-versicherung-…` | **nicht bearbeitet – versiegelt** (`inhalt_sha256`, Siegel „hoch", Freigabe 21.11.); jede Textänderung bräche Siegel und Freigabevertrag (E17) | **Korrektur der P0-a-Tabelle:** „wird freigabe-reif" gilt nur nach Frank-Editorial-Loop + Neusiegelung → **Betreiberentscheidung** |
+
+### 7.2 Messstand nach P0-a
+
+- **Live-Scorecard:** **44 von 92 freigabe-reif, 42 blockiert, 6 Warnung, 0 Werkzeugfehler** (Ausgangsstand 42/44/6). Die beiden Flips: `gasrechnung-senken-so…` und `grundversorgung-strom…` – beides Artikel ohne verbleibende F4-Funde, T5/RD1/T6 zusätzlich erledigt.
+- **Verbleibende 42 Blockaden:** F4 × 40 (Stufe C, CI-KI-Autopilot), F1 × 4 (`flugverspaetung`, `wohngebaeudeversicherung`, `gaspreiserhoehung`, `energieeffiziente-geraete` – Faktenfrische-Lauf), KFZ × 1 (T1+T5, versiegelt). **Nicht-F4-Blocker auf freien Artikeln: 0** – T5/RD1/T6/RD2 sind aus dem Live-Bestand verschwunden (einzige Ausnahme: versiegelter KFZ).
+- **Lesbarkeits-Gate:** im Live-Bestand unter Floor 60 nur noch **KFZ (51,5)**; Ø Flesch live **64,4** (Ziel ≥ 62). Die drei Politur-Ziele liegen bei 61,4 / 61,3 / 60,9. Entwürfe unter Publish-Schwelle (`etf-sparplan` 51,5, `depot-eroeffnen` 54,4) bleiben vor dem Livegang zu politieren, blockieren aber nicht.
+- **Akte/Ledger exakt auf Ausgangswert:** 429 offene Befunde auf 99 Seiten, davon **114 auf 40 Live-Seiten** (unverändert). Die von den Textänderungen wiedergeöffneten **17 fassungsgebundenen F4-Befunde** (8 Gasrechnung, 3 Heizkosten, 3 Gasabschlag, 2 Grundversorgung, 1 Gewohnheiten) wurden einzeln gegen den aktuellen Text geprüft und als **Folgeentscheidungen mit Vorgänger-Kette** neu geschlossen (Ledger: 814 Entscheidungen, davon 364 seit 06.12.; Entscheidungen heute von „KI-Autopilot", keine menschliche Unterschrift erfunden). Bereits vor P0-a offene Befunde dieser Artikel (z. B. Gasabschlag 7) waren nicht Teil der Wiedereöffnung und bleiben Stufe C.
+- **Guards (alle nach Abschluss):** `check_length` ✅ · `check_uniqueness` ✅ · `duplikat_guard` D1–D6 = 0 ✅ · `textverstaendnis` für alle sechs bearbeiteten Artikel ✅ · `sitecheck_wache` 0 harte Funde ✅ · Scorecard-Selbsttest ✅ · `akte --check` konsistent ✅ · Hugo 134 Pages ✅.
+
+### 7.3 Auswirkung auf den Staffelpfad
+
+- **Stufe B** ist für alles lokal und agenturmäßig Schließbare erledigt. Die Prognose „blockiert 44 → ~40" wurde erreicht und korrigiert: real **42** – nicht erreicht wegen KFZ (Betreiber), F1 × 4 (CI-Lauf) und F4 × 40 (Stufe C). Das Lesbarkeits-Bestands-Gate ist bis auf den versiegelten KFZ grün.
+- **Stufe C/D unverändert:** Gesamt-GO weiterhin NO-GO, bis die Scorecard 0 blockiert ausweist und die Rechtsnachweise (KI-VO, Partnerbedingungen bis 29.12.) vollständig sind. Kein Deploy, kein Override, keine Unterschrift im Namen des Betreibers.
