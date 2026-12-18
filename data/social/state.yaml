@@ -1980,6 +1980,26 @@ history:
     #Frugalismus #Geldsparen #GeldMindset #VermoegenAufbauen'
   ref: '117807071497329306'
   ai: false
+- posted_at: '2026-12-18T19:11:36.271340+01:00'
+  channel: mastodon
+  slug: 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause
+  title: 'DSL-Tarif für dein Zuhause: Das passende Angebot finden'
+  angle: mythos
+  url: https://mastodon.social/@FranksFinanzcheck/117808660876487411
+  ok: true
+  text: 'Mythos: „Ein teurerer Tarif ist automatisch der schnellere.“
+
+
+    Fakt: Den passenden DSL-Tarif findest du über deinen echten Bedarf, nicht über
+    die größte Werbezahl.
+
+
+    https://franksfinanzcheck.de/posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+
+    #DSL #Internet'
+  ref: '117808660876487411'
+  ai: false
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -2005,4 +2025,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-18T12:27:35.243885+01:00'
+updated_at: '2026-12-18T19:11:46.579001+01:00'

@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 18.12.2026 12:27 (Europe/Berlin)  
+> Automatisch aktualisiert: 18.12.2026 19:11 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -12,9 +12,6 @@
 
 ## Kommende Beiträge
 
-### Fr, 18. Dezember 2026
-- **07:30** ⏳ DSL-Tarif für dein Zuhause: Das passende Angebot finden — _mythos_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/
 ### Mo, 21. Dezember 2026
 - **07:30** ⏳ Heizkosten senken: Raumtemperatur, Lüften, Heizkörper — _thread_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/
@@ -47,6 +44,7 @@
 
 ## Zuletzt veröffentlicht
 
+- ✅ 18.12.2026 19:11 · DSL-Tarif für dein Zuhause: Das passende Angebot finden → https://mastodon.social/@FranksFinanzcheck/117808660876487411
 - ✅ 18.12.2026 12:27 · Finanzielle Freiheit: Wie du eine Sparroutine aufbaust → https://mastodon.social/@FranksFinanzcheck/117807071497329306
 - ✅ 17.12.2026 00:27 · Sparen im Herbst: Spartipps für die goldene Jahreszeit → https://mastodon.social/@FranksFinanzcheck/117798578686285797
 - ✅ 16.12.2026 17:05 · DNS-Hack testen: Antwortzeit statt gefühltem Tempo → https://mastodon.social/@FranksFinanzcheck/117796840912218405
@@ -56,7 +54,6 @@
 - ✅ 10.12.2026 09:21 · Standby-Kosten: Was ein Stromfresser wirklich kostet → https://mastodon.social/@FranksFinanzcheck/117761040613006525
 - ✅ 09.12.2026 20:05 · Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck → https://mastodon.social/@FranksFinanzcheck/117757912526701610
 - ✅ 07.12.2026 18:13 · Notgroschen: Die Wahrheit über das finanzielle Polster → https://mastodon.social/@FranksFinanzcheck/117746146098164722
-- ✅ 06.12.2026 21:22 · Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand? → https://mastodon.social/@FranksFinanzcheck/117741226897418404
 
 ## Zurückgestellt (Autopilot hat blockiert)
 
