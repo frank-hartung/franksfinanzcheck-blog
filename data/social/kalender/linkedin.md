@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – LinkedIn
 
-> Automatisch aktualisiert: 17.12.2026 23:53 (Europe/Berlin)  
+> Automatisch aktualisiert: 18.12.2026 12:27 (Europe/Berlin)  
 > Profil: https://www.linkedin.com/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `linkedin.ics`
 
@@ -12,34 +12,34 @@
 
 ## Kommende Beiträge
 
-### Fr, 18. Dezember 2026
+### Mo, 21. Dezember 2026
 - **07:45** ⏳ Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/
-### Mo, 21. Dezember 2026
+### Di, 22. Dezember 2026
 - **07:45** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
-### Di, 22. Dezember 2026
+### Mi, 23. Dezember 2026
 - **07:45** ⏳ Sicher heizen: Welche Kosten sind geschützt — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/
-### Mi, 23. Dezember 2026
+### Do, 24. Dezember 2026
 - **07:45** ⏳ Geld abheben im Ausland: Wo die Gebühren wirklich entstehen — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden/
-### Do, 24. Dezember 2026
+### Fr, 25. Dezember 2026
 - **07:45** ⏳ Preisgarantie Gas: So sicherst du günstige Tarife — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/
-### Fr, 25. Dezember 2026
+### Mo, 28. Dezember 2026
 - **07:45** ⏳ DSL-Anbieterwechsel: Ablauf, Ausfallzeiten und Effektivpreis — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel/
-### Mo, 28. Dezember 2026
+### Di, 29. Dezember 2026
 - **07:45** ⏳ Gasrechnung senken: Welche Fehler lassen sich vor — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/
-### Di, 29. Dezember 2026
+### Mi, 30. Dezember 2026
 - **07:45** ⏳ Abos und Verträge: Der stille Posten im Haushaltsplan — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan/
-### Mi, 30. Dezember 2026
+### Do, 31. Dezember 2026
 - **07:45** ⏳ Kostenloses Girokonto: Ein Konto ohne Gebühren finden — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren/
-### Do, 31. Dezember 2026
+### Fr, 01. Januar 2027
 - **07:45** ⏳ DSL-Vergleich: So findest du den günstigsten Internettarif — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet/
 

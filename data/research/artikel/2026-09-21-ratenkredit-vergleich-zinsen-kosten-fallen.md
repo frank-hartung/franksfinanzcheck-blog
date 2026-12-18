@@ -1,11 +1,11 @@
 # Faktenfrische: Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 11:19 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 10:45 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Ratenkredit, Ratenkredit Vergleich, Ratenkredit Zinsen, effektiver Jahreszins, Umschuldung, Dispo ablösen, Restschuldversicherung, Kredit aufnehmen, Girokonto, Kreditkarte, Zinsen, Tagesgeld
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
@@ -34,8 +34,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
 
+- **luecke** – Ein Ratenkredit kostet laut Bundesbank im Schnitt nur 7,60 % – und löst den Dispo mit einer einzigen Überweisung ab.
 - **luecke** – Der Dispo verlangt dafür im Schnitt 11,30 % Zinsen im Jahr.
 
 ## Offene GEO-Punkte

@@ -1,16 +1,16 @@
 {
   "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
   "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
-  "erzeugt": "2026-12-17 11:21 UTC",
+  "erzeugt": "2026-12-18 10:45 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 48,
+    "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 49,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": -3
+    "restlaufzeit": -4
   },
   "geo": {
     "punkte": 6,
@@ -70,31 +70,31 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Die genannten Preisspannen für Kinder und Erwachsene sind Marktdaten ohne konkreten Quellenbeleg; die allgemeine Themen-Übersicht der Verbraucherzentrale belegt diese Werte nicht.",
-      "stelle": "| Kind | 40 € bis 80 € | | Erwachsener, Bürojob | 60 € bis 120 € |",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Die Angabe der GDV-Empfehlung (z. B. Hand 55 %) ist ein konkreter Marktwert, der in der verlinkten Themen-Übersicht des Verbandes nicht aufgeführt ist.",
+      "text": "Die als GDV-Standard deklarierten Werte der Gliedertaxe (z. B. Hand 55 %) sind durch die Branchen-Referenzseite nicht belegt; konkrete Prozentwerte fehlen in der Quelle.",
       "stelle": "| Hand | 55 % | 70 % (Beispiel) |",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     },
     {
+      "typ": "luecke",
+      "text": "Die genannten Jahresbeiträge für 2026 (z. B. 60 € bis 120 € für Büroberufe) sind Markt-Pauschalen ohne Quellenbeleg oder Absenderangabe (z. B. GDV oder VZ).",
+      "stelle": "| Erwachsener, Bürojob | 60 € bis 120 € |",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+    },
+    {
       "typ": "praezision",
-      "text": "Das Vergleichsversprechen nennt keine Auswahlkriterien oder die Anzahl der berücksichtigten Tarife, was bei Affiliate-Links zur Einordnung der Marktabdeckung nötig wäre.",
-      "stelle": "👉 Jetzt vergleichen und sparen: [→ Unfallversicherung 2026 vergleichen](/go/unfallversicherung/)",
+      "text": "Der Artikel nennt keine konkreten Fristen für die Invaliditätsfeststellung (marktüblich 15 Monate), obwohl er diese als zentrales Prüfkriterium anführt.",
+      "stelle": "bis wann ein Dauerschaden festgestellt sein muss",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (Aufsicht durch BaFin) und gesetzliche Informationspflichten, die für den Verbraucherschutz zentral sind.",
-      "stelle": "Fazit: Sinnvoll, aber nicht für jeden der erste Schutz",
+      "text": "Es fehlt ein Hinweis auf den Regulierungsrahmen (BaFin) oder außergerichtliche Schlichtungsstellen, obwohl die Fundstellen die Relevanz rechtlicher Durchsetzung zeigen.",
+      "stelle": "Lies Regeln zu Vorerkrankungen und Fristen.",
       "beleg": ""
     }
   ],
   "fehler": [],
   "fassung_sha256": "be7e887b6f9e2cee0896315cf7353f405722df642ae96aa380df454627240447",
   "text_sha256": "36408af4fd8c5774a09574d5cdccd70af12f58ac03cb029912b588b96ae6568f",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

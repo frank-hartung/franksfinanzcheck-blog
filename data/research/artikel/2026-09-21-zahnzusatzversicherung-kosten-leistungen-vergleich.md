@@ -1,11 +1,11 @@
 # Faktenfrische: Zahnzusatzversicherung 2026: Tarife & Erstattung
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 11:22 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 10:45 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Zahnzusatzversicherung, Zahnzusatzversicherung Vergleich, Zahnzusatzversicherung Kosten, Zahnersatz Kosten, Implantat Kosten, Zahnstaffel, Zahnzusatzversicherung ohne Wartezeit, Krankenkasse Zahnersatz, Versicherung, Beitrag, Police, Schaden
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -43,8 +43,8 @@
 
 Status: geprüft (gemini:gemini-3-flash-preview); 3 Befund(e) ohne belegbaren Textanker verworfen
 
-- **praezision** – Die Nennung eines pauschalen Festzuschusses von 230 € ist irreführend, da die Krankenkasse befundbezogene Festzuschüsse zahlt, die unabhängig von der Therapieform (Implantat) sind.
-- **luecke** – Die Kostenspanne für Kieferorthopädie (3.000 € bis 6.000 €) wird ohne Referenzwert oder Absender als Marktfakt dargestellt.
+- **praezision** – Die Bewertung als 'stärkster Tarif' ist ein Superlativ ohne messbare Datenbasis oder Verweis auf eine eigene Messung. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Der Artikel verschweigt kollektive Rechtsschutzmöglichkeiten (Sammelklagen) gegen Versicherer bei unzulässigen Praktiken.
 
 ## Offene GEO-Punkte
 

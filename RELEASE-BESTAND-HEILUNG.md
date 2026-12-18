@@ -1,6 +1,6 @@
 # Release-Bestand – Selbstheilung
 
-**Stand:** 2026-12-16T15:56:51Z · **Status:** zurueckgerollt
+**Stand:** 2026-12-18T11:12:59Z · **Status:** zurueckgerollt
 
 Die Scorecard misst; dieser Lauf heilt nur die sichere, deterministische Teilmenge.
 Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird vollständig zurückgerollt.
@@ -43,13 +43,14 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
-- `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
-- `2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem` (F1-faktenfrische, F4-fachbefund): kein sicherer deterministischer Bestandsheiler
+- `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` (F4-fachbefund, RD2-einzigartigkeit): menschlicher Prüfstand: RD2-einzigartigkeit
+- `2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten` (F1-faktenfrische, F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck` (F1-faktenfrische): kein sicherer deterministischer Bestandsheiler
 - `2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
+- `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife` (F4-fachbefund, RD2-einzigartigkeit, T6-textverstaendnis): menschlicher Prüfstand: RD2-einzigartigkeit
 - `2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort` (RD1-duplikate): deterministische Stufe reicht nicht
 - `2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet` (T5-lesbarkeit): deterministische Stufe reicht nicht
 - `2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig` (T5-lesbarkeit): deterministische Stufe reicht nicht

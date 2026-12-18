@@ -1,11 +1,11 @@
 # Faktenfrische: Unfallversicherung Vergleich 2026: Sinnvoll? Kosten
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 11:21 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 10:45 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Unfallversicherung, Unfallversicherung Vergleich, Unfallversicherung sinnvoll, Unfallversicherung Kosten, Gliedertaxe, Progression Unfallversicherung, Invaliditätsleistung, Kinder Unfallversicherung, Versicherung, Beitrag, Police, Schaden
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -41,12 +41,12 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **luecke** – Die genannten Preisspannen für Kinder und Erwachsene sind Marktdaten ohne konkreten Quellenbeleg; die allgemeine Themen-Übersicht der Verbraucherzentrale belegt diese Werte nicht.
-- **luecke** – Die Angabe der GDV-Empfehlung (z. B. Hand 55 %) ist ein konkreter Marktwert, der in der verlinkten Themen-Übersicht des Verbandes nicht aufgeführt ist. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **praezision** – Das Vergleichsversprechen nennt keine Auswahlkriterien oder die Anzahl der berücksichtigten Tarife, was bei Affiliate-Links zur Einordnung der Marktabdeckung nötig wäre.
-- **luecke** – Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (Aufsicht durch BaFin) und gesetzliche Informationspflichten, die für den Verbraucherschutz zentral sind.
+- **luecke** – Die als GDV-Standard deklarierten Werte der Gliedertaxe (z. B. Hand 55 %) sind durch die Branchen-Referenzseite nicht belegt; konkrete Prozentwerte fehlen in der Quelle. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Die genannten Jahresbeiträge für 2026 (z. B. 60 € bis 120 € für Büroberufe) sind Markt-Pauschalen ohne Quellenbeleg oder Absenderangabe (z. B. GDV oder VZ). (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **praezision** – Der Artikel nennt keine konkreten Fristen für die Invaliditätsfeststellung (marktüblich 15 Monate), obwohl er diese als zentrales Prüfkriterium anführt.
+- **luecke** – Es fehlt ein Hinweis auf den Regulierungsrahmen (BaFin) oder außergerichtliche Schlichtungsstellen, obwohl die Fundstellen die Relevanz rechtlicher Durchsetzung zeigen.
 
 ## Offene GEO-Punkte
 

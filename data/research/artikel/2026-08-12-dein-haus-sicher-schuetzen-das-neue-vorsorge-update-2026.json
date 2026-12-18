@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
   "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
-  "erzeugt": "2026-12-17 11:17 UTC",
+  "erzeugt": "2026-12-18 10:45 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 48,
+    "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 49,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": -3
+    "restlaufzeit": -4
   },
   "geo": {
     "punkte": 6,
@@ -70,33 +70,33 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Artikel lässt die aktuelle politische Debatte und die Forderung der Verbraucherzentralen nach einer gesetzlichen Pflichtversicherung für Elementarschäden unerwähnt.",
+      "text": "Die für die Risikoeinschätzung relevante Marktzahl von rund acht Millionen nicht gegen Naturgefahren versicherten Wohngebäuden fehlt.",
       "stelle": "Ein umfassender Elementarschutz ist angesichts der klimatischen Veränderungen heute unverzichtbar.",
       "beleg": ""
     },
     {
-      "typ": "praezision",
-      "text": "Zur Risikoeinschätzung fehlt die Information, dass laut vzbv rund acht Millionen Wohngebäude in Deutschland nicht gegen Elementargefahren versichert sind.",
-      "stelle": "Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht.",
+      "typ": "luecke",
+      "text": "Der spezifische Richtwert der Verbraucherzentrale von 650 €/m² für Hausrat ist in den aktuellen Fundstellen nicht belegt.",
+      "stelle": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Die Behauptung, moderne Tarife seien oft nicht teurer als Altverträge, ist eine Markt-Pauschale ohne Beleg durch aktuelle Preis-Indizes in den Quellen.",
-      "stelle": "Ein zeitgemäßer Vertrag mit besseren Leistungen ist oft nicht teurer als ein veralteter Altvertrag.",
-      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
-    },
-    {
-      "typ": "luecke",
-      "text": "Die genannten Schadenskosten (6.000 € bis 25.000 €) werden als Marktfakten präsentiert, ohne durch die aktuellen GDV-Daten belegt zu sein.",
-      "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten.",
+      "text": "Die Behauptung eines Preistrends, nach dem moderne Tarife bei Mehrleistung oft günstiger sind, ist ohne Beleg durch Marktdaten.",
+      "stelle": "Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     },
     {
       "typ": "praezision",
-      "text": "Die Aussage zur Marktdynamik ist ein Pauschalurteil ohne messbare Daten oder Vergleichsgrößen.",
-      "stelle": "Meist nicht. Der Markt ist in Bewegung.",
+      "text": "Die detaillierte Schadenskalkulation (6.800 € bis 21.000 €) wird als Marktfakt ohne Quellenangabe oder Herleitung präsentiert.",
+      "stelle": "Voraussichtliche Gesamtkosten | ca. 6.800 € bis 21.000 €",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der aktuelle Regulierungsrahmen (Forderung des vzbv nach Weiterentwicklung der Elementarversicherung) wird nicht erwähnt.",
+      "stelle": "Ein umfassender Elementarschutz ist angesichts der klimatischen Veränderungen heute unverzichtbar.",
+      "beleg": ""
     }
   ],
   "fehler": [],

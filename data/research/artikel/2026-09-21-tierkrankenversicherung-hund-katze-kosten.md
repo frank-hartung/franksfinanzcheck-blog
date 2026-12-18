@@ -1,11 +1,11 @@
 # Faktenfrische: Tierkrankenversicherung für Hund & Katze: Kosten realistisch
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 11:21 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 10:45 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-21-tierkrankenversicherung-hund-katze-kosten/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Tierkrankenversicherung Hund, Tierkrankenversicherung Katze, Tierarztkosten absichern, Haustier Versicherung, OP Versicherung Tier, Tierkrankenversicherung für Hund & Katze, Tierkrankenversicherung, realistisch, Versicherung, Beitrag, Police, Schaden
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -41,12 +41,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Die Angabe einer pauschalen Kostensteigerung von 15 bis 20 % ist ein Marktdatum ohne Beleg; die zitierte Gebührenordnung (GOT) enthält lediglich Einzelgebührensätze, aber keine prozentualen Gesamttrends.
-- **luecke** – Die genannten Kostenspannen für Operationen (bis 5.000 €) sind als Marktfakten formuliert, aber weder durch die GOT-Einzelposten noch durch die aktuellen Meldungen der Verbraucherverbände gedeckt.
-- **praezision** – Die Einstufung als 'bester Tarif' ist ein Superlativ ohne messbare Daten; die zugrunde liegende Untersuchung von Stiftung Warentest nutzt differenzierte Gewichtungen statt eines Pauschalurteils.
-- **praezision** – Dem Leistungsversprechen der OP-Versicherung fehlt die Nennung von Systemgrenzen; laut Verbraucherzentrale ist die Definition einer 'Operation' (z. B. Schnittführung) entscheidend für die Erstattung.
+- **luecke** – Keine Quelle für die Angabe, dass die GOT‑Novelle 2022 Tierarztkosten um 15‑20 % erhöht hat. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Keine Quelle für die Behauptung, dass Stiftung Warentest 121 Hunde‑OP‑Tarife geprüft hat und Beiträge von 8 bis über 60 € monatlich liegen.
+- **luecke** – Keine Quelle für die „3.000‑Euro‑Test‑Faustregel“ zur Bewertung von Rücklagen.
 
 ## Offene GEO-Punkte
 

@@ -1,11 +1,11 @@
 # Faktenfrische: Wohngebäudeversicherung Vergleich: Worauf du achten musst
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 11:19 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 10:45 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Wohngebäudeversicherung Vergleich, Gebäudeversicherung Elementarschutz, Haus Versicherung Vergleich, Wohngebäude Tarifcheck, Grobe Fahrlässigkeit Gebäude, Wohngebäudeversicherung, Versicherung, Beitrag, Police, Schaden, Kfz-Versicherung, Haftpflicht
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -43,8 +43,9 @@
 
 Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **luecke** – Der Artikel nennt keine Marktdaten zur Versicherungslücke; laut VZBV sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren wie Hochwasser und Starkregen versichert.
-- **luecke** – Es fehlt der Hinweis auf den Regulierungsrahmen zur im Koalitionsvertrag angekündigten Weiterentwicklung der Elementarschadenversicherung, was für die langfristige Planung relevant ist.
+- **luecke** – Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes. Laut VZBV sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren wie Hochwasser und Starkregen versichert.
+- **luecke** – Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen; der VZBV verweist auf die im Koalitionsvertrag angekündigte Weiterentwicklung der Elementarschadenversicherung.
+- **praezision** – Die Begründung für das Risiko bleibt vage. Die Fundstelle präzisiert, dass das finanzielle Risiko für Eigentümer durch die Klimakrise und die Zunahme von Extremwetter konkret wächst.
 
 ## Offene GEO-Punkte
 
