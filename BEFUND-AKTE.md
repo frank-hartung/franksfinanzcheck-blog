@@ -413,10 +413,10 @@ Datei: `content/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stab
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `25d501487b22419f2535` | praezision | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Eine Preisgarantie schützt nicht zwingend vor plötzlicher Einstellung der Belieferung; ein Anbieter beendete die Versorgung trotz 10-jähriger Garantieankündigung kurzfristig zum 31.10.2026. | – |
-| `372a30ac7880a7039c1a` | praezision | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 trotz Garantien für unzulässig erklären. | – |
-| `acb553260430ccc2c9d8` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Für die Marktprüfung ist die neue Festlegung HEDWIG der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten relevant, die im November 2026 erlassen wurde. | – |
-| `db089bda4286a65b7bb9` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Ratgeber setzt die Kenntnis der Tarifunterschiede voraus, obwohl 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht kennen. | – |
+| `25d501487b22419f2535` | praezision | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Eine Preisgarantie schützt nicht zwingend vor plötzlicher Einstellung der Belieferung; ein Anbieter beendete die Versorgung trotz 10-jähriger Garantieankündigung kurzfristig zum 31.10.2026. | – |
+| `372a30ac7880a7039c1a` | praezision | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 trotz Garantien für unzulässig erklären. | – |
+| `acb553260430ccc2c9d8` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Für die Marktprüfung ist die neue Festlegung HEDWIG der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten relevant, die im November 2026 erlassen wurde. | – |
+| `db089bda4286a65b7bb9` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Ratgeber setzt die Kenntnis der Tarifunterschiede voraus, obwohl 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht kennen. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 25d501487b22419f2535 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -611,8 +611,8 @@ Datei: `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-ac
 | `3f2884379fc837769bc7` | praezision | 2 T | Text unverändert seit dem Befund | Elementarschutz ist oft ein extra Baustein | – |
 | `77f731c5501a6b8f3c6f` | luecke | 2 T | Text unverändert seit dem Befund | ohne Selbstbeteiligung \| 420 € \| 500 € Selbstbeteiligung \| 380 € \| 1.000 € Selbstbeteiligung \| 340 € | – |
 | `80b7cbed15a631a51e6a` | praezision | 2 T | Text unverändert seit dem Befund | Die Begründung für die Wichtigkeit des Schutzes sollte den direkten Zusammenhang mit der Klimakrise und der Zunahme von Extremwetterereignissen laut Verbraucherschutz nennen. | – |
-| `06c02adb918539c238ae` | luecke | 1 T | Text unverändert seit dem Befund | Es fehlt der Hinweis auf den Regulierungsrahmen zur im Koalitionsvertrag angekündigten Weiterentwicklung der Elementarschadenversicherung, was für die langfristige Planung relevant ist. | – |
-| `91c4c4469ebbe25123e2` | luecke | 1 T | Text unverändert seit dem Befund | Der Artikel nennt keine Marktdaten zur Versicherungslücke; laut VZBV sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren wie Hochwasser und Starkregen versichert. | – |
+| `06c02adb918539c238ae` | luecke | 0 T | Text unverändert seit dem Befund | Es fehlt der Hinweis auf den Regulierungsrahmen zur im Koalitionsvertrag angekündigten Weiterentwicklung der Elementarschadenversicherung, was für die langfristige Planung relevant ist. | – |
+| `91c4c4469ebbe25123e2` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel nennt keine Marktdaten zur Versicherungslücke; laut VZBV sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren wie Hochwasser und Starkregen versichert. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7890acbc296922e688ac --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1235,10 +1235,10 @@ Seite: `2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt`
 | `76894960f2a97b457be7` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Warnung vor der Grundversorgung ignoriert ein massives Wissensdefizit: Laut Erhebungen kennen 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht. | – |
 | `a14711b5963da1b950f5` | praezision | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die suggerierte Sicherheit einer Preisgarantie ist lückenhaft; Anbieter können die Belieferung trotz langjähriger Garantien kurzfristig einstellen (Fall 'grüüün'). | – |
 | `d85bb0c1edfe97cc4997` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel vernachlässigt die mangelnde Transparenz für Verbraucher; laut vzbv-Gutachten kennen 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht. | – |
-| `0be3f99f1ec296ac6803` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel verschweigt das Risiko einer plötzlichen Einstellung der Belieferung trotz Preisgarantie, wie der aktuelle Fall des Anbieters 'grüüün' zeigt. | – |
-| `4fd54a7977e13f1e13e2` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die 'absolute Sicherheit' einer Garantie wird rechtlich oft angegriffen; das OLG Hamm bestätigte erst kürzlich die Unzulässigkeit von Preiserhöhungen trotz Garantie bei ExtraEnergie. | – |
-| `97dd47b45005efcca309` | praezision | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Grundversorgung kennt keine 'Verlängerungen' im Sinne von Vertragslaufzeiten; sie ist der gesetzliche Auffangtarif ohne feste Laufzeit. 49 % der Haushalte kennen den Unterschied zum Sondervertrag nicht. | – |
-| `c57479ce36ac760cd177` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Bei der Suche nach verlässlichen Angeboten fehlt der Hinweis auf die neue Festlegung 'HEDWIG' der Bundesnetzagentur zur verbesserten Veröffentlichung von Energiemarktdaten. | – |
+| `0be3f99f1ec296ac6803` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel verschweigt das Risiko einer plötzlichen Einstellung der Belieferung trotz Preisgarantie, wie der aktuelle Fall des Anbieters 'grüüün' zeigt. | – |
+| `4fd54a7977e13f1e13e2` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die 'absolute Sicherheit' einer Garantie wird rechtlich oft angegriffen; das OLG Hamm bestätigte erst kürzlich die Unzulässigkeit von Preiserhöhungen trotz Garantie bei ExtraEnergie. | – |
+| `97dd47b45005efcca309` | praezision | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Grundversorgung kennt keine 'Verlängerungen' im Sinne von Vertragslaufzeiten; sie ist der gesetzliche Auffangtarif ohne feste Laufzeit. 49 % der Haushalte kennen den Unterschied zum Sondervertrag nicht. | – |
+| `c57479ce36ac760cd177` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Bei der Suche nach verlässlichen Angeboten fehlt der Hinweis auf die neue Festlegung 'HEDWIG' der Bundesnetzagentur zur verbesserten Veröffentlichung von Energiemarktdaten. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5fbc934e00d504cf392c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1304,7 +1304,7 @@ Seite: `2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich`
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
 | `e89f7062136b15dde8b1` | luecke | 11 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft durch Inflation. | – |
-| `867189db96f7f3f0b59b` | luecke | 1 T | Text unverändert seit dem Befund | Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität der Institute (Ratings) aus. Die EZB hat die Übergangsregelung für Ratings, die staatliche Unterstützung einpreisen, bis zum 31.12.2027 verlängert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130) |
+| `867189db96f7f3f0b59b` | luecke | 0 T | Text unverändert seit dem Befund | Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität der Institute (Ratings) aus. Die EZB hat die Übergangsregelung für Ratings, die staatliche Unterstützung einpreisen, bis zum 31.12.2027 verlängert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e89f7062136b15dde8b1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1352,9 +1352,9 @@ Seite: `2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken`
 | `1c3b312ea78cfd6b7026` | luecke | 8 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Für den Tarifvergleich fehlt der Hinweis auf die neue regulatorische Festlegung (HEDWIG) zur verbesserten Veröffentlichung von Energiemarktdaten durch die Aufsichtsbehörde. | – |
 | `9c5588a2756c7e523d84` | luecke | 8 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel suggeriert Planungssicherheit durch Kündigungsfristen, lässt aber das Risiko eines plötzlichen Belieferungsstopps durch den Anbieter (trotz Preisgarantie) unerwähnt. | – |
 | `a94cc3c5c90095a1e19f` | luecke | 8 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Bei Preiserhöhungen wird nur der Wechsel als Option genannt; dass Erhöhungen rechtlich unzulässig sein können und erfolgreich beklagt wurden, wird nicht erwähnt. | – |
-| `53821fc84577e672d420` | luecke | 1 T | Text unverändert seit dem Befund | Bei der Warnung vor Kostenfallen fehlen Hinweise auf unzulässige Preiserhöhungen in Sonderverträgen, gegen die Verbraucherschützer bereits erfolgreich Sammelklagen geführt haben. | – |
-| `5df44bc6441982728e63` | luecke | 1 T | Text unverändert seit dem Befund | Der Artikel nutzt den Begriff Grundversorgung für eine Ersparnisrechnung, ohne zu klären, dass laut Gutachten 49 % der Haushalte den Unterschied zum Sondervertrag gar nicht kennen. | – |
-| `84a569ed8fd6948f252b` | praezision | 1 T | Text unverändert seit dem Befund | Die Behauptung saisonaler Preisvorteile im Oktober ist eine unbelegte Marktprognose; die Bundesnetzagentur hat erst im November 2026 Regeln zur Erhebung valider Marktdaten (HEDWIG) festgelegt. | – |
+| `53821fc84577e672d420` | luecke | 0 T | Text unverändert seit dem Befund | Bei der Warnung vor Kostenfallen fehlen Hinweise auf unzulässige Preiserhöhungen in Sonderverträgen, gegen die Verbraucherschützer bereits erfolgreich Sammelklagen geführt haben. | – |
+| `5df44bc6441982728e63` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel nutzt den Begriff Grundversorgung für eine Ersparnisrechnung, ohne zu klären, dass laut Gutachten 49 % der Haushalte den Unterschied zum Sondervertrag gar nicht kennen. | – |
+| `84a569ed8fd6948f252b` | praezision | 0 T | Text unverändert seit dem Befund | Die Behauptung saisonaler Preisvorteile im Oktober ist eine unbelegte Marktprognose; die Bundesnetzagentur hat erst im November 2026 Regeln zur Erhebung valider Marktdaten (HEDWIG) festgelegt. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1c3b312ea78cfd6b7026 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1440,8 +1440,8 @@ Seite: `2026-10-28-dsl-und-internet-flat-guenstig-sichern`
 | `ec53e181336df8dc61ac` | luecke | 49 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Der Artikel behauptet, dass DSL‑Verträge häufig eine Laufzeit von 24 Monaten haben und danach eine Kündigungsfrist von einem Monat gilt, ohne dafür eine Quelle anzugeben. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 | `f3f9184bfca9b097f68e` | luecke | 49 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die 50‑30‑20‑Regel wird als allgemein gültige Budget‑Methode dargestellt, ohne Hinweis, dass es sich um ein Modell handelt oder Quelle dafür zu nennen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 | `fb4d2260f4fa291c35ae` | praezision | 49 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die Angabe, dass für zwei HD‑Streams gleichzeitig etwa 30 Mbit/s benötigt werden, ist nicht durch Daten belegt und lässt Spielraum für Fehlinterpretationen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `96d9be26e7a67d92eff3` | luecke | 1 T | Text unverändert seit dem Befund | Die Empfehlung von WLAN 6 als technischem Standard für hohe Geschwindigkeiten ist in den vorliegenden regulatorischen Quellen nicht belegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `d10bc3d46b74e063a249` | luecke | 1 T | Text unverändert seit dem Befund | Die technischen Richtwerte für HD-Streams (8-12 Mbit/s) sind als Modellannahme ohne Quellenangabe (z. B. BNetzA) aufgeführt, was gegen die Transparenzregeln für Referenzwerte verstößt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `96d9be26e7a67d92eff3` | luecke | 0 T | Text unverändert seit dem Befund | Die Empfehlung von WLAN 6 als technischem Standard für hohe Geschwindigkeiten ist in den vorliegenden regulatorischen Quellen nicht belegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `d10bc3d46b74e063a249` | luecke | 0 T | Text unverändert seit dem Befund | Die technischen Richtwerte für HD-Streams (8-12 Mbit/s) sind als Modellannahme ohne Quellenangabe (z. B. BNetzA) aufgeführt, was gegen die Transparenzregeln für Referenzwerte verstößt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 05be346e82c80b2a8664 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1578,11 +1578,11 @@ Seite: `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026`
 | `5eef251b7dd79815d4e0` | luecke | 2 T | Text unverändert seit dem Befund | Die pauschale Marktdaten-Aussage zu stabilen Preisen bei Mehrleistung ist unbelegt; die aktuelle Fundstelle betont hingegen das wachsende finanzielle Risiko durch die Klimakrise. | – |
 | `8eec9fd51528ae56628b` | luecke | 2 T | Text unverändert seit dem Befund | Der Ratgeber verschweigt das enorme Ausmaß der Versicherungslücke; laut VZBV verfügen rund acht Millionen Wohngebäude in Deutschland über keinen Schutz gegen Naturgefahren. | – |
 | `a386808cd024d5627030` | luecke | 2 T | Text unverändert seit dem Befund | Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen, konkret die vom VZBV geforderte Weiterentwicklung der Elementarschadenversicherung gemäß Koalitionsvertrag. | – |
-| `21367fb84f5772ed4a16` | luecke | 1 T | Text unverändert seit dem Befund | Die genannten Schadenskosten (6.000 € bis 25.000 €) werden als Marktfakten präsentiert, ohne durch die aktuellen GDV-Daten belegt zu sein. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `767f3c628238a9caa582` | praezision | 1 T | Text unverändert seit dem Befund | Die Aussage zur Marktdynamik ist ein Pauschalurteil ohne messbare Daten oder Vergleichsgrößen. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `9ee1e43992d9a2df1330` | luecke | 1 T | Text unverändert seit dem Befund | Die Behauptung, moderne Tarife seien oft nicht teurer als Altverträge, ist eine Markt-Pauschale ohne Beleg durch aktuelle Preis-Indizes in den Quellen. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `a5a31b85911e094c7d52` | praezision | 1 T | Text unverändert seit dem Befund | Zur Risikoeinschätzung fehlt die Information, dass laut vzbv rund acht Millionen Wohngebäude in Deutschland nicht gegen Elementargefahren versichert sind. | – |
-| `a753e20454d4c66bb649` | luecke | 1 T | Text unverändert seit dem Befund | Der Artikel lässt die aktuelle politische Debatte und die Forderung der Verbraucherzentralen nach einer gesetzlichen Pflichtversicherung für Elementarschäden unerwähnt. | – |
+| `21367fb84f5772ed4a16` | luecke | 0 T | Text unverändert seit dem Befund | Die genannten Schadenskosten (6.000 € bis 25.000 €) werden als Marktfakten präsentiert, ohne durch die aktuellen GDV-Daten belegt zu sein. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `767f3c628238a9caa582` | praezision | 0 T | Text unverändert seit dem Befund | Die Aussage zur Marktdynamik ist ein Pauschalurteil ohne messbare Daten oder Vergleichsgrößen. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `9ee1e43992d9a2df1330` | luecke | 0 T | Text unverändert seit dem Befund | Die Behauptung, moderne Tarife seien oft nicht teurer als Altverträge, ist eine Markt-Pauschale ohne Beleg durch aktuelle Preis-Indizes in den Quellen. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `a5a31b85911e094c7d52` | praezision | 0 T | Text unverändert seit dem Befund | Zur Risikoeinschätzung fehlt die Information, dass laut vzbv rund acht Millionen Wohngebäude in Deutschland nicht gegen Elementargefahren versichert sind. | – |
+| `a753e20454d4c66bb649` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel lässt die aktuelle politische Debatte und die Forderung der Verbraucherzentralen nach einer gesetzlichen Pflichtversicherung für Elementarschäden unerwähnt. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 16bb1371279728518137 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1644,11 +1644,11 @@ Seite: `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet
 | `dfc7551a7e97153ec60b` | luecke | 2 T | Text unverändert seit dem Befund | Empfohlen werden heute oft 50 Mio. Euro oder mehr als Deckungssumme – unbelegt. | – |
 | `e6ad464ee44102f0f371` | luecke | 2 T | Text unverändert seit dem Befund | Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich | – |
 | `f66e2859fec38cf18b98` | luecke | 2 T | Text unverändert seit dem Befund | Der Schutz kostet nur wenige Euro im Monat. | – |
-| `0374d0dc1f2e6fed2d48` | luecke | 1 T | Text unverändert seit dem Befund | Preisangabe: Der Schutz kostet nur wenige Euro im Monat. | – |
-| `055d80f9edc66a35e13c` | luecke | 1 T | Text unverändert seit dem Befund | Empfohlene Deckungssumme von 50 Mio. € oder mehr wird nicht belegt. | – |
-| `10d515e4b6735437e447` | praezision | 1 T | Text unverändert seit dem Befund | Superlativ „wichtigste freiwillige Versicherung“ ohne Messgrundlage. | – |
-| `4f77b64844ac2a55c8c7` | luecke | 1 T | Text unverändert seit dem Befund | Kosten für Schlüsselverlust von 3.000 € bis 15.000 € ohne Quelle angegeben. | – |
-| `be5daf547ce46aa6d1f0` | luecke | 1 T | Text unverändert seit dem Befund | Personenschäden werden mit sechs‑ bis siebenstelligen Forderungen angegeben, ohne Beleg. | – |
+| `0374d0dc1f2e6fed2d48` | luecke | 0 T | Text unverändert seit dem Befund | Preisangabe: Der Schutz kostet nur wenige Euro im Monat. | – |
+| `055d80f9edc66a35e13c` | luecke | 0 T | Text unverändert seit dem Befund | Empfohlene Deckungssumme von 50 Mio. € oder mehr wird nicht belegt. | – |
+| `10d515e4b6735437e447` | praezision | 0 T | Text unverändert seit dem Befund | Superlativ „wichtigste freiwillige Versicherung“ ohne Messgrundlage. | – |
+| `4f77b64844ac2a55c8c7` | luecke | 0 T | Text unverändert seit dem Befund | Kosten für Schlüsselverlust von 3.000 € bis 15.000 € ohne Quelle angegeben. | – |
+| `be5daf547ce46aa6d1f0` | luecke | 0 T | Text unverändert seit dem Befund | Personenschäden werden mit sechs‑ bis siebenstelligen Forderungen angegeben, ohne Beleg. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7209e2ad7a97835dcfe9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1689,7 +1689,7 @@ Seite: `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen`
 |---|---|---|---|---|---|
 | `1a8f890aa4b4fd58b4c4` | luecke | 5 T | Text unverändert seit dem Befund | Keine Quelle belegt den durchschnittlichen Effektivzins von 7,60 % für Ratenkredite im Jahr 2026. | – |
 | `d411660ec266386a310f` | luecke | 5 T | Text unverändert seit dem Befund | Keine Quelle belegt den durchschnittlichen Dispozins von 11,30 % im Jahr 2026. | – |
-| `87d3f70af6ac04473d0b` | luecke | 1 T | Text unverändert seit dem Befund | Der Dispo verlangt dafür im Schnitt 11,30 % Zinsen im Jahr. | – |
+| `87d3f70af6ac04473d0b` | luecke | 0 T | Text unverändert seit dem Befund | Der Dispo verlangt dafür im Schnitt 11,30 % Zinsen im Jahr. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1a8f890aa4b4fd58b4c4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1710,10 +1710,10 @@ Seite: `2026-09-21-tierkrankenversicherung-hund-katze-kosten`
 | `cc4adf86e759173f2157` | luecke | 2 T | Text unverändert seit dem Befund | Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Steigerungen von rund 15 % bis 20 % | – |
 | `d83e50a30ac38824f0ae` | luecke | 2 T | Text unverändert seit dem Befund | Keine Quelle für die genannte Kostensteigerung von 15‑20 % nach GOT‑Novelle 2022 angegeben. | – |
 | `f3e72ee66b01870f85af` | luecke | 2 T | Text unverändert seit dem Befund | Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 € | – |
-| `3974d7aff7ad0985f591` | luecke | 1 T | Text unverändert seit dem Befund | Die genannten Kostenspannen für Operationen (bis 5.000 €) sind als Marktfakten formuliert, aber weder durch die GOT-Einzelposten noch durch die aktuellen Meldungen der Verbraucherverbände gedeckt. | – |
-| `68607629e581e19b45b9` | luecke | 1 T | Text unverändert seit dem Befund | Die Angabe einer pauschalen Kostensteigerung von 15 bis 20 % ist ein Marktdatum ohne Beleg; die zitierte Gebührenordnung (GOT) enthält lediglich Einzelgebührensätze, aber keine prozentualen Gesamttrends. | – |
-| `d073745f7e942e0b3c9e` | praezision | 1 T | Text unverändert seit dem Befund | Dem Leistungsversprechen der OP-Versicherung fehlt die Nennung von Systemgrenzen; laut Verbraucherzentrale ist die Definition einer 'Operation' (z. B. Schnittführung) entscheidend für die Erstattung. | – |
-| `d2a5e8a8444fe7ab6e03` | praezision | 1 T | Text unverändert seit dem Befund | Die Einstufung als 'bester Tarif' ist ein Superlativ ohne messbare Daten; die zugrunde liegende Untersuchung von Stiftung Warentest nutzt differenzierte Gewichtungen statt eines Pauschalurteils. | – |
+| `3974d7aff7ad0985f591` | luecke | 0 T | Text unverändert seit dem Befund | Die genannten Kostenspannen für Operationen (bis 5.000 €) sind als Marktfakten formuliert, aber weder durch die GOT-Einzelposten noch durch die aktuellen Meldungen der Verbraucherverbände gedeckt. | – |
+| `68607629e581e19b45b9` | luecke | 0 T | Text unverändert seit dem Befund | Die Angabe einer pauschalen Kostensteigerung von 15 bis 20 % ist ein Marktdatum ohne Beleg; die zitierte Gebührenordnung (GOT) enthält lediglich Einzelgebührensätze, aber keine prozentualen Gesamttrends. | – |
+| `d073745f7e942e0b3c9e` | praezision | 0 T | Text unverändert seit dem Befund | Dem Leistungsversprechen der OP-Versicherung fehlt die Nennung von Systemgrenzen; laut Verbraucherzentrale ist die Definition einer 'Operation' (z. B. Schnittführung) entscheidend für die Erstattung. | – |
+| `d2a5e8a8444fe7ab6e03` | praezision | 0 T | Text unverändert seit dem Befund | Die Einstufung als 'bester Tarif' ist ein Superlativ ohne messbare Daten; die zugrunde liegende Untersuchung von Stiftung Warentest nutzt differenzierte Gewichtungen statt eines Pauschalurteils. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 691d9f6502c3ab27ab1f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1739,8 +1739,8 @@ Seite: `2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich`
 | `70e057d4ede390391955` | luecke | 4 T | Text unverändert seit dem Befund | Zahnstaffel im ersten Jahr maximal 1.000 € bis 1.500 € erstattungsfähig. | – |
 | `abda107da50f6ba21186` | luecke | 4 T | Text unverändert seit dem Befund | Implantat‑Beispiel: 3.200 € Kosten, Festzuschuss 230 €, Eigenanteil 2.970 €. | – |
 | `d07bd58582b2fd581028` | luecke | 4 T | Text unverändert seit dem Befund | Viele Tarife leisten bis zum 3,5‑fachen GOZ‑Satz. | – |
-| `37742b4b9dec824f79bf` | praezision | 1 T | Text unverändert seit dem Befund | Die Nennung eines pauschalen Festzuschusses von 230 € ist irreführend, da die Krankenkasse befundbezogene Festzuschüsse zahlt, die unabhängig von der Therapieform (Implantat) sind. | – |
-| `7d051943f0c95f6b8a6e` | luecke | 1 T | Text unverändert seit dem Befund | Die Kostenspanne für Kieferorthopädie (3.000 € bis 6.000 €) wird ohne Referenzwert oder Absender als Marktfakt dargestellt. | – |
+| `37742b4b9dec824f79bf` | praezision | 0 T | Text unverändert seit dem Befund | Die Nennung eines pauschalen Festzuschusses von 230 € ist irreführend, da die Krankenkasse befundbezogene Festzuschüsse zahlt, die unabhängig von der Therapieform (Implantat) sind. | – |
+| `7d051943f0c95f6b8a6e` | luecke | 0 T | Text unverändert seit dem Befund | Die Kostenspanne für Kieferorthopädie (3.000 € bis 6.000 €) wird ohne Referenzwert oder Absender als Marktfakt dargestellt. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 08fc7a260bd073baca94 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1771,10 +1771,10 @@ Seite: `2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten`
 |---|---|---|---|---|---|
 | `b35c8587f5fcf32eabe5` | luecke | 2 T | Text unverändert seit dem Befund | Keine Quelle für die empfohlene Grundsumme von 100.000 € für Kinder. | – |
 | `f8378d325179de30c027` | luecke | 2 T | Text unverändert seit dem Befund | Keine Quelle für die Kosten‑Nutzen‑Behauptung, dass 100 € im Jahr eine sechsstellige Summe sichern. | – |
-| `a3e1c1518aadef8192f9` | praezision | 1 T | Text unverändert seit dem Befund | Das Vergleichsversprechen nennt keine Auswahlkriterien oder die Anzahl der berücksichtigten Tarife, was bei Affiliate-Links zur Einordnung der Marktabdeckung nötig wäre. | – |
-| `b46c12ffb931ad0efab6` | luecke | 1 T | Text unverändert seit dem Befund | Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (Aufsicht durch BaFin) und gesetzliche Informationspflichten, die für den Verbraucherschutz zentral sind. | – |
-| `b8b1e0aad34be6b6e177` | luecke | 1 T | Text unverändert seit dem Befund | Die genannten Preisspannen für Kinder und Erwachsene sind Marktdaten ohne konkreten Quellenbeleg; die allgemeine Themen-Übersicht der Verbraucherzentrale belegt diese Werte nicht. | – |
-| `d99214e796768d95f585` | luecke | 1 T | Text unverändert seit dem Befund | Die Angabe der GDV-Empfehlung (z. B. Hand 55 %) ist ein konkreter Marktwert, der in der verlinkten Themen-Übersicht des Verbandes nicht aufgeführt ist. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `a3e1c1518aadef8192f9` | praezision | 0 T | Text unverändert seit dem Befund | Das Vergleichsversprechen nennt keine Auswahlkriterien oder die Anzahl der berücksichtigten Tarife, was bei Affiliate-Links zur Einordnung der Marktabdeckung nötig wäre. | – |
+| `b46c12ffb931ad0efab6` | luecke | 0 T | Text unverändert seit dem Befund | Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (Aufsicht durch BaFin) und gesetzliche Informationspflichten, die für den Verbraucherschutz zentral sind. | – |
+| `b8b1e0aad34be6b6e177` | luecke | 0 T | Text unverändert seit dem Befund | Die genannten Preisspannen für Kinder und Erwachsene sind Marktdaten ohne konkreten Quellenbeleg; die allgemeine Themen-Übersicht der Verbraucherzentrale belegt diese Werte nicht. | – |
+| `d99214e796768d95f585` | luecke | 0 T | Text unverändert seit dem Befund | Die Angabe der GDV-Empfehlung (z. B. Hand 55 %) ist ein konkreter Marktwert, der in der verlinkten Themen-Übersicht des Verbandes nicht aufgeführt ist. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b35c8587f5fcf32eabe5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1794,9 +1794,9 @@ Seite: `2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise`
 | `762612b127b93c107506` | luecke | 2 T | Text unverändert seit dem Befund | Die Checkliste zum Pauschalreiserecht bleibt unkonkret; aktuelle Urteile verbieten unfaire Klauseln, die Reisende bei Ereignissen wie Quarantäne finanziell belasten. | – |
 | `8e5e70b300b1477b0007` | luecke | 2 T | Text unverändert seit dem Befund | Bei der Warnung vor mangelnder Transparenz fehlt der Hinweis auf den Fernverkehr der Bahn; laut VZBV-Untersuchung ist die Preisgestaltung dort für Verbraucher oft schwer nachvollziehbar. | – |
 | `b66d5887450842768f9b` | luecke | 2 T | Text unverändert seit dem Befund | Der Ratgeber warnt vor Stornorisiken, versäumt aber den Hinweis auf aktuelle Rechtsprechung, nach der Reiseveranstalter Mehrkosten für Quarantäne nicht auf Kunden abwälzen dürfen. | – |
-| `692daa3d7cedb7e41cef` | praezision | 1 T | Text unverändert seit dem Befund | Die Empfehlung öffentlicher Verkehrsmittel ignoriert die laut VZBV-Untersuchung oft intransparente und schwer nachvollziehbare Preisgestaltung bei Fernverkehrstickets, was die Budgetplanung erschwert. | – |
-| `cfaed9d7a4526a8d159c` | luecke | 1 T | Text unverändert seit dem Befund | Der Artikel warnt vor Stornobedingungen, lässt aber aktuelle Rechtsprechung zu unwirksamen Klauseln (z. B. Abwälzung von Quarantänekosten) aus, die Reisende vor unberechtigten Forderungen schützen. | – |
-| `ff7bcfdc123e24195b0a` | luecke | 1 T | Text unverändert seit dem Befund | Beim Thema Spritkosten fehlt der Hinweis auf die aktuelle Marktsituation und die politische Debatte um überhöhte Gewinnmargen bei Kraftstoffen, die die Kostenkalkulation beeinflussen können. | – |
+| `692daa3d7cedb7e41cef` | praezision | 0 T | Text unverändert seit dem Befund | Die Empfehlung öffentlicher Verkehrsmittel ignoriert die laut VZBV-Untersuchung oft intransparente und schwer nachvollziehbare Preisgestaltung bei Fernverkehrstickets, was die Budgetplanung erschwert. | – |
+| `cfaed9d7a4526a8d159c` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel warnt vor Stornobedingungen, lässt aber aktuelle Rechtsprechung zu unwirksamen Klauseln (z. B. Abwälzung von Quarantänekosten) aus, die Reisende vor unberechtigten Forderungen schützen. | – |
+| `ff7bcfdc123e24195b0a` | luecke | 0 T | Text unverändert seit dem Befund | Beim Thema Spritkosten fehlt der Hinweis auf die aktuelle Marktsituation und die politische Debatte um überhöhte Gewinnmargen bei Kraftstoffen, die die Kostenkalkulation beeinflussen können. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 762612b127b93c107506 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1861,10 +1861,10 @@ Seite: `2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `467a3ceea49e0f255695` | praezision | 1 T | Text unverändert seit dem Befund | Die Anzahl der Netzbetreiber ist ein Marktfakt ohne Beleg; die Übersicht der Bundesnetzagentur führt die Marktakteure nicht namentlich auf. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `8439229ed774993191e1` | luecke | 1 T | Text unverändert seit dem Befund | Der für den Mobilfunkmarkt und den Anbieterwechsel relevante Regulierungsrahmen (Bundesnetzagentur) wird nicht explizit als zuständige Instanz benannt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `f7fccc160970ed3e0527` | luecke | 1 T | Text unverändert seit dem Befund | Die Angabe zur kostenlosen Rufnummernmitnahme erfolgt ohne den erforderlichen Behördenbezug zur Bundesnetzagentur oder die Nennung der gesetzlichen Norm. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `f836d65e1fb36b057558` | luecke | 1 T | Text unverändert seit dem Befund | Der Spar-Tipp zu DSL-Tarifen ignoriert die technologische Entwicklung; laut Fachmedien rückt die DSL-Abschaltung zugunsten von Glasfaser bereits näher. | [Quelle](https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus) |
+| `467a3ceea49e0f255695` | praezision | 0 T | Text unverändert seit dem Befund | Die Anzahl der Netzbetreiber ist ein Marktfakt ohne Beleg; die Übersicht der Bundesnetzagentur führt die Marktakteure nicht namentlich auf. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `8439229ed774993191e1` | luecke | 0 T | Text unverändert seit dem Befund | Der für den Mobilfunkmarkt und den Anbieterwechsel relevante Regulierungsrahmen (Bundesnetzagentur) wird nicht explizit als zuständige Instanz benannt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `f7fccc160970ed3e0527` | luecke | 0 T | Text unverändert seit dem Befund | Die Angabe zur kostenlosen Rufnummernmitnahme erfolgt ohne den erforderlichen Behördenbezug zur Bundesnetzagentur oder die Nennung der gesetzlichen Norm. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `f836d65e1fb36b057558` | luecke | 0 T | Text unverändert seit dem Befund | Der Spar-Tipp zu DSL-Tarifen ignoriert die technologische Entwicklung; laut Fachmedien rückt die DSL-Abschaltung zugunsten von Glasfaser bereits näher. | [Quelle](https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 467a3ceea49e0f255695 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1879,10 +1879,10 @@ Seite: `2026-12-16-bueroausstattung-diese-kosten-kannst-du-von-der-steuer-absetz
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `19c3c824035b29926025` | luecke | 1 T | Text unverändert seit dem Befund | Fehlende Quelle für die Pauschale von 1.200 € bei Angestellten | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `1ace15df29a6200af3c1` | luecke | 1 T | Text unverändert seit dem Befund | Fehlende Quelle für die Abschreibungsdauer von Möbeln (fünf Jahre) | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `a8593c58b97ad189fea6` | luecke | 1 T | Text unverändert seit dem Befund | Fehlende Quelle für die Sofortabschreibung eines ergonomischen Stuhls unter 800 € netto | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `e949cf6be78cc65019dc` | luecke | 1 T | Text unverändert seit dem Befund | Fehlende Quelle für die Abschreibungsdauer von PC, Monitor, Drucker (drei Jahre) | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `19c3c824035b29926025` | luecke | 0 T | Text unverändert seit dem Befund | Fehlende Quelle für die Pauschale von 1.200 € bei Angestellten | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `1ace15df29a6200af3c1` | luecke | 0 T | Text unverändert seit dem Befund | Fehlende Quelle für die Abschreibungsdauer von Möbeln (fünf Jahre) | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `a8593c58b97ad189fea6` | luecke | 0 T | Text unverändert seit dem Befund | Fehlende Quelle für die Sofortabschreibung eines ergonomischen Stuhls unter 800 € netto | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `e949cf6be78cc65019dc` | luecke | 0 T | Text unverändert seit dem Befund | Fehlende Quelle für die Abschreibungsdauer von PC, Monitor, Drucker (drei Jahre) | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 19c3c824035b29926025 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
