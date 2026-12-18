@@ -15,6 +15,35 @@ import faktenfrische as ff
 
 URL = 'https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html'
 
+_PROBE_SAEATZE = (
+    'Die Festpreisgarantie sichert den Arbeitspreis über die Vertragslaufzeit hinaus.',
+    'Grundversorgungstarife wechseln zum Jahresbeginn, wenn die Preisgleitklausel greift.',
+    'Ein Anbieterwechsel ist jederzeit möglich; die Kündigungsfrist beträgt zwei Wochen.',
+    'Der Bonus wird in der ersten Rechnung gutgeschrieben und im Jahr darauf verrechnet.',
+    'Netzentgelte, Steuern und Umlagen sind Bestandteil des Arbeitspreises.',
+    'Ein Preisanpassungsvorbehalt muss im Vertrag klar ausgewiesen sein.',
+    'Die Haushaltsrechnung zeigt Abschlag und Verbrauch getrennt ausweisen.',
+    'Wer wechselt, sollte den Zählerstand zum Lieferbeginn fotografisch festhalten.',
+)
+
+
+def _probe_body(ziel: int = 17000) -> str:
+    """Deterministischer Prüfkörper in Median-Größe eines Blog-Artikels.
+
+    Der Körper wandert vollständig in den KI-Prompt („ARTIKELTEXT
+    (vollständig)“); nur so testet die Diagnose TPM, Latenz und
+    Antwortvollständigkeit so wie ein echter Recherche-Lauf.
+    """
+    teile, laenge, i = [], 0, 0
+    while laenge < ziel:
+        block = (f'Absatz {i + 1}. '
+                 f'{_PROBE_SAEATZE[i % len(_PROBE_SAEATZE)]} '
+                 f'{_PROBE_SAEATZE[(i + 3) % len(_PROBE_SAEATZE)]}\n\n')
+        teile.append(block)
+        laenge += len(block)
+        i += 1
+    return ''.join(teile)
+
 
 def diagnose(cfg):
     """Gibt nur feste Statusklassen/HTTP-Codes aus, nie Antwort oder Secrets."""
@@ -32,7 +61,7 @@ def diagnose(cfg):
 
     # Fiktiver Prüftext und ein klar als Test markierter Auszug, KEINE
     # Verwendung als Fundstelle oder Faktencheck im Bestand.
-    art = {'titel': 'Diagnose', 'beschreibung': '', 'body': 'Dies ist ein technischer Test.', 'fm': ''}
+    art = {'titel': 'Diagnose', 'beschreibung': '', 'body': _probe_body(), 'fm': ''}
     dossier = {'treffer': [{'url': URL, 'titel': 'Technischer Test', 'datum': '',
                             'herausgeber': 'Test', 'auszug': 'Dies ist ein technischer Test.',
                             'belegfaehig': True}]}
@@ -42,19 +71,32 @@ def diagnose(cfg):
         return results + [('modell', 'konfiguration-fehler')], 1
     if not providers:
         results.append(('modell', 'kein-anbieter-konfiguriert'))
+    roh = []
     for provider in providers:
         try:
             with patch.object(ff, 'verfuegbare_anbieter', return_value=[provider]), \
                  contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
                 _, _, status = ff.claude_fachpruefung(art, dossier, cfg)
+            # Die Rückgabe ist vertraglich geheimnisfrei (faktenfrische.py
+            # protokolliert nur Anbieter, Modell, HTTP-Code oder Fehlerklasse).
+            roh.append(f'{provider}: {status}')
             if status.startswith('geprüft (') and 'verworfen' not in status:
                 result = 'ok'
             else:
                 match = re.search(r'\bHTTP (\d{3})\b', status)
                 result = 'HTTP ' + match.group(1) if match else 'fehlgeschlagen'
-        except Exception:
+        except Exception as exc:  # nur den Klassennamen nennen, nie str(exc)
+            roh.append(f'{provider}: Ausnahme {type(exc).__name__}')
             result = 'fehlgeschlagen'
         results.append((provider, result))
+    if roh:
+        print('Rohstatus (Anbieter/Modell/HTTP- oder Fehlerklasse; ohne '
+              'Schlüsselmaterial, Antworttexte oder URLs):')
+        for zeile in roh:
+            print(' - ' + zeile)
+            if os.environ.get('GITHUB_ACTIONS') == 'true':
+                sicher = re.sub(r'[^A-Za-z0-9:/ ._()=-]', '', zeile)[:140]
+                print(f'::notice title=Faktenfrische-Rohstatus::{sicher}')
     # Fallback verfügbar und Reader erreichbar; einzelne Anbieterfehler
     # bleiben dennoch sichtbar und führen zum roten Diagnoseergebnis.
     return results, 0 if results and all(value == 'ok' for _, value in results) else 1
