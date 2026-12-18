@@ -183,6 +183,8 @@ Es geht darum, für die gleiche Wärme weniger zu bezahlen. Eine effiziente Heiz
 
 Der Hebel bei **Heizungswartung: Gaskosten im Spätsommer clever senken** sitzt nicht im Verzicht, sondern im Nachrechnen. Durch geschicktes Timing beim Buchen und einen unabhängigen Preisvergleich reist du vollkommen entspannt zum absoluten Schnäppchenpreis. Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – ein kurzer Abgleich reicht.
 
+**Weiterrechnen:** [Ratgeber Strom und Gas sparen](../../pillar/strom-sparen/) · [Fixkosten-Scanner: Deine laufenden Kosten in einer Zahl](../../werkzeuge/fixkosten-scanner/)
+
 ## Häufige Fragen
 
 ### Wann ist der beste Zeitpunkt für die Heizungswartung?

@@ -8,8 +8,8 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**121 offene Live-Befunde auf 40 Artikeln.** Für **32** gibt es frühere Entscheidungen zu diesem Befund;
-die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **89** Befunde haben keine frühere aktive Entscheidung.
+**143 offene Live-Befunde auf 43 Artikeln.** Für **39** gibt es frühere Entscheidungen zu diesem Befund;
+die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **104** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
 `data/faktenfrische_entscheidungen.yaml`, dem Scorecard-Siegel und den heutigen Artikeln.
@@ -99,9 +99,24 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `2e13614d0439afbe45d7` · `2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen` · Ein Haus braucht immer einen gewissen Luftaustausch; hermetisches Verschließen erhöht Luftfeuchtigkeit
 - `33bbada850220b68555f` · `2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen` · Abdichten reduziert Schall von außen
 - `ad78f8828672acd54a15` · `2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen` · Schaumstoffstreifen halten nur 1‑2 Jahre
+- `22bf3cc75ff090026952` · `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt` · Die 50‑30‑20‑Regel ist für fast jedes Einkommen geeignet.
+- `63842a5456fc12f1c90e` · `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt` · Regelmäßige Vertragschecks können die Fixlast senken und den Spielraum für Wünsche erhöhen.
+- `676ef4593c35f53c18f1` · `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt` · Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf
+- `e7c56c7e5d7324a7324d` · `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt` · Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustregel ohne Quellenbeleg oder Datengrundlage angeführt.
+- `f08252247ff51df5074e` · `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt` · Wenn deine Fixkosten dauerhaft mehr als 60 % deines Nettoeinkommens fressen, besteht dringender Handlungsbedarf bei deinen Verträgen.
+- `f23c87ce3ee2be2ed7f4` · `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt` · Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+- `f4ecb817eaa3ce1f2c2f` · `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt` · Ein automatisiertes System hilft dabei, das Geld einteilen lernen dauerhaft umzusetzen.
 - `132f115281c0b3eeec27` · `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` · Der Hinweis, man habe meist nur zwei Wochen Zeit für die Kündigung, fehlt eine Quellenangabe.
 - `3089c1619ee4735513b4` · `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` · Der Artikel behauptet, ein Wechsel sei technisch sicher und ohne Unterbrechung der Versorgung möglich, liefert aber keinen Nachweis dafür.
 - `bbe384d44dcda4d6e7ee` · `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` · Es wird angegeben, dass viele Versorger den Preis nach dem ersten Jahr anheben, ohne dafür eine Quelle zu nennen.
+- `867189db96f7f3f0b59b` · `2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich` · Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität der Institute (Ratings) aus. Die EZB hat die Übergangsregelung für Ratings, die staatliche Unterstützung einpreisen, bis zum 31.12.2027 verlängert.
+- `e89f7062136b15dde8b1` · `2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich` · Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft durch Inflation.
+- `1c3b312ea78cfd6b7026` · `2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken` · Für den Tarifvergleich fehlt der Hinweis auf die neue regulatorische Festlegung (HEDWIG) zur verbesserten Veröffentlichung von Energiemarktdaten durch die Aufsichtsbehörde.
+- `53821fc84577e672d420` · `2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken` · Bei der Warnung vor Kostenfallen fehlen Hinweise auf unzulässige Preiserhöhungen in Sonderverträgen, gegen die Verbraucherschützer bereits erfolgreich Sammelklagen geführt haben.
+- `5df44bc6441982728e63` · `2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken` · Der Artikel nutzt den Begriff Grundversorgung für eine Ersparnisrechnung, ohne zu klären, dass laut Gutachten 49 % der Haushalte den Unterschied zum Sondervertrag gar nicht kennen.
+- `84a569ed8fd6948f252b` · `2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken` · Die Behauptung saisonaler Preisvorteile im Oktober ist eine unbelegte Marktprognose; die Bundesnetzagentur hat erst im November 2026 Regeln zur Erhebung valider Marktdaten (HEDWIG) festgelegt.
+- `9c5588a2756c7e523d84` · `2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken` · Der Artikel suggeriert Planungssicherheit durch Kündigungsfristen, lässt aber das Risiko eines plötzlichen Belieferungsstopps durch den Anbieter (trotz Preisgarantie) unerwähnt.
+- `a94cc3c5c90095a1e19f` · `2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken` · Bei Preiserhöhungen wird nur der Wechsel als Option genannt; dass Erhöhungen rechtlich unzulässig sein können und erfolgreich beklagt wurden, wird nicht erwähnt.
 - `25d501487b22419f2535` · `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife` · Eine Preisgarantie schützt nicht zwingend vor plötzlicher Einstellung der Belieferung; ein Anbieter beendete die Versorgung trotz 10-jähriger Garantieankündigung kurzfristig zum 31.10.2026.
 - `372a30ac7880a7039c1a` · `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife` · Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 trotz Garantien für unzulässig erklären.
 - `acb553260430ccc2c9d8` · `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife` · Für die Marktprüfung ist die neue Festlegung HEDWIG der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten relevant, die im November 2026 erlassen wurde.
@@ -1483,6 +1498,131 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 - Heute in Zeile 62: 2 Jahre – gekennzeichnet („beispielrechnung“)
 
+## `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt`
+
+- Offene Live-Befunde: **12**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `22bf3cc75ff090026952` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die 50‑30‑20‑Regel ist für fast jedes Einkommen geeignet. |
+| `2d1ad5d25bcd65c8d97e` | praezision | 2026-12-16 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien oder einer Vergleichsmetrik. |
+| `30d4af7eef58e74bd3b6` | luecke | 2026-12-16 · 1. Entscheidung | 20 % in Zeile 20 ohne Kennzeichnung | 20 % des Einkommens für Sparen/Vorsorge |
+| `63842a5456fc12f1c90e` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Regelmäßige Vertragschecks können die Fixlast senken und den Spielraum für Wünsche erhöhen. |
+| `676ef4593c35f53c18f1` | luecke | **neu** | 60 % in Zeile 65 ohne Kennzeichnung | Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf |
+| `7fe714402ea2428ccea8` | luecke | 2026-12-16 · 1. Entscheidung | 50 % in Zeile 3 ohne Kennzeichnung | 50 % des Einkommens in lebensnotwendige Ausgaben |
+| `9051f78fea0408adbe70` | luecke | 2026-12-16 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Vertragschecks senken die Fixlast |
+| `b11782f36d73e5a16b7a` | luecke | 2026-12-16 · 1. Entscheidung | 30 % in Zeile 20 ohne Kennzeichnung | 30 % des Einkommens für Wünsche |
+| `e7c56c7e5d7324a7324d` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustregel ohne Quellenbeleg oder Datengrundlage angeführt. |
+| `f08252247ff51df5074e` | praezision | **neu** | 60 % in Zeile 65 ohne Kennzeichnung | Wenn deine Fixkosten dauerhaft mehr als 60 % deines Nettoeinkommens fressen, besteht dringender Handlungsbedarf bei d… |
+| `f23c87ce3ee2be2ed7f4` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten. |
+| `f4ecb817eaa3ce1f2c2f` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Ein automatisiertes System hilft dabei, das Geld einteilen lernen dauerhaft umzusetzen. |
+
+### `22bf3cc75ff090026952`
+
+**Befund:** Die 50‑30‑20‑Regel ist für fast jedes Einkommen geeignet.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `2d1ad5d25bcd65c8d97e`
+
+**Befund:** Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien oder einer Vergleichsmetrik.
+
+**Frühere Entscheidung (2026-12-16):** KI-Autopilot
+
+> [korrigiert] Im Artikel steht der Satz 'Die besten Tarife findest du über unseren Partner-Vergleich', ein unbelegter Superlativ ohne Angabe von Auswahlkriterien. Der Satz muss abgeschwächt werden, um die Aussage präziser zu machen. [KI-Autopilot (cloudflare); Text minimal korrigiert]
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `30d4af7eef58e74bd3b6`
+
+**Befund:** 20 % des Einkommens für Sparen/Vorsorge
+
+**Frühere Entscheidung (2026-12-16):** KI-Autopilot
+
+> [erledigt] Im Artikel wird die Angabe von 20 % immer als Teil einer Beispiel‑ bzw. Modellrechnung gekennzeichnet (z. B. „In unserer Beispielrechnung…“, „das ist ein Rechenbeispiel“). Damit ist die Zahl nicht als allgemeine Markt‑ oder Faktenangabe dargestellt. [KI-Autopilot (cloudflare); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]
+
+- Heute in Zeile 20: 20 % – **ohne** Kennzeichnung
+
+### `63842a5456fc12f1c90e`
+
+**Befund:** Regelmäßige Vertragschecks können die Fixlast senken und den Spielraum für Wünsche erhöhen.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `676ef4593c35f53c18f1`
+
+**Befund:** Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Heute in Zeile 65: 60 % – **ohne** Kennzeichnung
+
+### `7fe714402ea2428ccea8`
+
+**Befund:** 50 % des Einkommens in lebensnotwendige Ausgaben
+
+**Frühere Entscheidung (2026-12-16):** KI-Autopilot
+
+> [erledigt] Der beanstandete Satz "In diesem Modell reservierst du 50 % für Miete, Energie und Lebensmittel; das ist ein Modellwert." steht im Artikel weiterhin, jedoch wird die 50‑Prozent‑Angabe ausdrücklich als Modellwert gekennzeichnet. Damit ist die Angabe nicht als Marktfakt, sondern als Beispiel gekennzeichnet, sodass kein Korrekturbedarf besteht. [KI-Autopilot (cloudflare); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]
+
+- Heute in Zeile 3: 50 % – **ohne** Kennzeichnung
+
+### `9051f78fea0408adbe70`
+
+**Befund:** Vertragschecks senken die Fixlast
+
+**Frühere Entscheidung (2026-12-16):** KI-Autopilot
+
+> [korrigiert] Im Artikel steht die Aussage 'Regelmäßige Vertragschecks senken die Fixlast und erhöhen den Spielraum für Wünsche' als Tatsache. Da diese Behauptung nicht belegt ist, muss sie abgeschwächt werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `b11782f36d73e5a16b7a`
+
+**Befund:** 30 % des Einkommens für Wünsche
+
+**Frühere Entscheidung (2026-12-16):** KI-Autopilot
+
+> [erledigt] Im Artikel wird die Angabe von 30 % ausdrücklich als Modellwert bzw. Beispiel gekennzeichnet, nicht als allgemeine Markt‑ oder Faktenangabe. Damit entspricht die Aussage nicht mehr einer unqualifizierten Behauptung. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]
+
+- Heute in Zeile 20: 30 % – **ohne** Kennzeichnung
+
+### `e7c56c7e5d7324a7324d`
+
+**Befund:** Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustregel ohne Quellenbeleg oder Datengrundlage angeführt.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `f08252247ff51df5074e`
+
+**Befund:** Wenn deine Fixkosten dauerhaft mehr als 60 % deines Nettoeinkommens fressen, besteht dringender Handlungsbedarf bei deinen Verträgen.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Heute in Zeile 65: 60 % – **ohne** Kennzeichnung
+
+### `f23c87ce3ee2be2ed7f4`
+
+**Befund:** Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `f4ecb817eaa3ce1f2c2f`
+
+**Befund:** Ein automatisiertes System hilft dabei, das Geld einteilen lernen dauerhaft umzusetzen.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
 ## `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten`
 
 - Offene Live-Befunde: **3**
@@ -1512,6 +1652,114 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 ### `bbe384d44dcda4d6e7ee`
 
 **Befund:** Es wird angegeben, dass viele Versorger den Preis nach dem ersten Jahr anheben, ohne dafür eine Quelle zu nennen.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+## `2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich`
+
+- Offene Live-Befunde: **4**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `322d9a4f30f54092a766` | luecke | 2026-12-16 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine id… |
+| `867189db96f7f3f0b59b` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität… |
+| `acba89193b1cc19309b2` | luecke | 2026-12-16 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die pauschale Empfehlung von drei Monaten (Annahme) dient nur als grobe Orientierung. |
+| `e89f7062136b15dde8b1` | luecke | **neu** | 50.000 € in Zeile 186 gekennzeichnet | Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft durch Inflation. |
+
+### `322d9a4f30f54092a766`
+
+**Befund:** Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve zu ermitteln.
+
+**Frühere Entscheidung (2026-12-16):** KI-Autopilot
+
+> [korrigiert] Im Artikel steht die genannte Faustregel unverändert als Empfehlung; sie wird nicht als Beispiel gekennzeichnet, daher muss sie abgeschwächt werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `867189db96f7f3f0b59b`
+
+**Befund:** Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität der Institute (Ratings) aus. Die EZB hat die Übergangsregelung für Ratings, die staatliche Unterstützung einpreisen, bis zum 31.12.2027 verlängert.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `acba89193b1cc19309b2`
+
+**Befund:** Die pauschale Empfehlung von drei Monaten (Annahme) dient nur als grobe Orientierung.
+
+**Frühere Entscheidung (2026-12-16):** KI-Autopilot
+
+> [erledigt] Im Artikel steht die Aussage exakt, jedoch ist die Angabe von drei Monaten mit "(Annahme)" gekennzeichnet, also als Modellannahme und nicht als verbindliche Marktfakt. Daher ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `e89f7062136b15dde8b1`
+
+**Befund:** Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft durch Inflation.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Heute in Zeile 186: 50.000 € – gekennzeichnet („modellwert“)
+
+## `2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken`
+
+- Offene Live-Befunde: **6**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `1c3b312ea78cfd6b7026` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Für den Tarifvergleich fehlt der Hinweis auf die neue regulatorische Festlegung (HEDWIG) zur verbesserten Veröffentli… |
+| `53821fc84577e672d420` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Bei der Warnung vor Kostenfallen fehlen Hinweise auf unzulässige Preiserhöhungen in Sonderverträgen, gegen die Verbra… |
+| `5df44bc6441982728e63` | luecke | **neu** | nicht mehr im Text: 49 % | Der Artikel nutzt den Begriff Grundversorgung für eine Ersparnisrechnung, ohne zu klären, dass laut Gutachten 49 % de… |
+| `84a569ed8fd6948f252b` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Behauptung saisonaler Preisvorteile im Oktober ist eine unbelegte Marktprognose; die Bundesnetzagentur hat erst i… |
+| `9c5588a2756c7e523d84` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der Artikel suggeriert Planungssicherheit durch Kündigungsfristen, lässt aber das Risiko eines plötzlichen Belieferun… |
+| `a94cc3c5c90095a1e19f` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Bei Preiserhöhungen wird nur der Wechsel als Option genannt; dass Erhöhungen rechtlich unzulässig sein können und erf… |
+
+### `1c3b312ea78cfd6b7026`
+
+**Befund:** Für den Tarifvergleich fehlt der Hinweis auf die neue regulatorische Festlegung (HEDWIG) zur verbesserten Veröffentlichung von Energiemarktdaten durch die Aufsichtsbehörde.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `53821fc84577e672d420`
+
+**Befund:** Bei der Warnung vor Kostenfallen fehlen Hinweise auf unzulässige Preiserhöhungen in Sonderverträgen, gegen die Verbraucherschützer bereits erfolgreich Sammelklagen geführt haben.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `5df44bc6441982728e63`
+
+**Befund:** Der Artikel nutzt den Begriff Grundversorgung für eine Ersparnisrechnung, ohne zu klären, dass laut Gutachten 49 % der Haushalte den Unterschied zum Sondervertrag gar nicht kennen.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Im heutigen Text nicht mehr vorhanden: 49 %
+
+### `84a569ed8fd6948f252b`
+
+**Befund:** Die Behauptung saisonaler Preisvorteile im Oktober ist eine unbelegte Marktprognose; die Bundesnetzagentur hat erst im November 2026 Regeln zur Erhebung valider Marktdaten (HEDWIG) festgelegt.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `9c5588a2756c7e523d84`
+
+**Befund:** Der Artikel suggeriert Planungssicherheit durch Kündigungsfristen, lässt aber das Risiko eines plötzlichen Belieferungsstopps durch den Anbieter (trotz Preisgarantie) unerwähnt.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `a94cc3c5c90095a1e19f`
+
+**Befund:** Bei Preiserhöhungen wird nur der Wechsel als Option genannt; dass Erhöhungen rechtlich unzulässig sein können und erfolgreich beklagt wurden, wird nicht erwähnt.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
@@ -1679,9 +1927,31 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden e6729081522126e972c
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2e13614d0439afbe45d7 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 33bbada850220b68555f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ad78f8828672acd54a15 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 22bf3cc75ff090026952 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2d1ad5d25bcd65c8d97e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 30d4af7eef58e74bd3b6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 63842a5456fc12f1c90e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 676ef4593c35f53c18f1 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7fe714402ea2428ccea8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9051f78fea0408adbe70 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b11782f36d73e5a16b7a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e7c56c7e5d7324a7324d --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f08252247ff51df5074e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f23c87ce3ee2be2ed7f4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f4ecb817eaa3ce1f2c2f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 132f115281c0b3eeec27 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3089c1619ee4735513b4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden bbe384d44dcda4d6e7ee --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 322d9a4f30f54092a766 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 867189db96f7f3f0b59b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden acba89193b1cc19309b2 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e89f7062136b15dde8b1 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1c3b312ea78cfd6b7026 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 53821fc84577e672d420 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5df44bc6441982728e63 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 84a569ed8fd6948f252b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9c5588a2756c7e523d84 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a94cc3c5c90095a1e19f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 25d501487b22419f2535 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 372a30ac7880a7039c1a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden acb553260430ccc2c9d8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"

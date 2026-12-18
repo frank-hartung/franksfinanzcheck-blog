@@ -197,6 +197,8 @@ In unserer Modellrechnung suchen wir nach den großen Hebeln. Strom, Gas und Ver
 
 **Für deinen nächsten Check:** Ordne den Betrag für eine Jahresrechnung gleich beim Gehaltseingang zu. Er sieht sonst im Monatsbudget wie frei verfügbares Geld für Wünsche aus.
 
+**Weiterrechnen:** [Ratgeber Konto & Karten](../../pillar/konto-karten/) · [Haushaltsbudget: Verteilung sehen, lokal gespeichert](../../werkzeuge/haushaltsbudget/)
+
 ## Häufige Fragen
 
 ### Was mache ich, wenn meine Fixkosten über 50 % liegen?

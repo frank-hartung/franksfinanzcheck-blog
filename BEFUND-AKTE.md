@@ -2,18 +2,18 @@
 
 _Stand 2026-12-18 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**462 offene Befunde auf 101 Seiten · davon 43 Live-Seiten mit 136 Befunden · ältester 49 Tage · Frist 14 Tage.**
+**469 offene Befunde auf 101 Seiten · davon 43 Live-Seiten mit 143 Befunden · ältester 49 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 462 |
+| Offene Befunde | 469 |
 | Seiten betroffen | 101 (davon live: 43) |
-| Text seit dem Befund geändert | 220 |
+| Text seit dem Befund geändert | 236 |
 | Altbestand ohne Fassungs-Hash | 10 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
 | Entfallen (Beitrag entfernt, s. data/faktenfrische_entfernt.yaml) | 3 |
-| Über der Frist (14 Tage) | 192 |
-| In Eskalation (21 Tage) | 140 |
+| Über der Frist (14 Tage) | 196 |
+| In Eskalation (21 Tage) | 144 |
 
 > 🤖 **KI-Autopilot aktiv (seit 06.12.2026) – hier ist nichts für dich zu tun.** `scripts/f4_autopilot.py` arbeitet diese Liste täglich ab (Workflow „Faktenfrische (Bestand)“, Entscheider „KI-Autopilot“). Die Anleitung unten gilt nur, wenn du freiwillig selbst entscheiden willst oder in `data/betriebsmodell.yaml` den Altmodus einschaltest.
 
@@ -35,7 +35,7 @@ _Stand 2026-12-18 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 230 von 462 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 246 von 469 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -229,22 +229,32 @@ Datei: `content/posts/2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartri
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0d1977a0b6a7b59136f2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt` · **LIVE** (blockiert) · Risikoklasse standard · 7 Befund(e)
+### `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt` · **LIVE** (blockiert) · Risikoklasse standard · 12 Befund(e)
 
 Datei: `content/posts/2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt/index.md`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
+| `30d4af7eef58e74bd3b6` | luecke | 32 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | 20 % des Einkommens für Sparen/Vorsorge | – |
 | `676ef4593c35f53c18f1` | luecke | 32 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf | – |
+| `7fe714402ea2428ccea8` | luecke | 32 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | 50 % des Einkommens in lebensnotwendige Ausgaben | – |
+| `9051f78fea0408adbe70` | luecke | 32 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Vertragschecks senken die Fixlast | – |
+| `b11782f36d73e5a16b7a` | luecke | 32 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | 30 % des Einkommens für Wünsche | – |
+| `2d1ad5d25bcd65c8d97e` | praezision | 4 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien oder einer Vergleichsmetrik. | – |
 | `e7c56c7e5d7324a7324d` | luecke | 4 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustregel ohne Quellenbeleg oder Datengrundlage angeführt. | – |
-| `22bf3cc75ff090026952` | praezision | 0 T | Text unverändert seit dem Befund | Die 50‑30‑20‑Regel ist für fast jedes Einkommen geeignet. | – |
-| `63842a5456fc12f1c90e` | luecke | 0 T | Text unverändert seit dem Befund | Regelmäßige Vertragschecks können die Fixlast senken und den Spielraum für Wünsche erhöhen. | – |
-| `f08252247ff51df5074e` | praezision | 0 T | Text unverändert seit dem Befund | Wenn deine Fixkosten dauerhaft mehr als 60 % deines Nettoeinkommens fressen, besteht dringender Handlungsbedarf bei deinen Verträgen. | – |
-| `f23c87ce3ee2be2ed7f4` | luecke | 0 T | Text unverändert seit dem Befund | Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten. | – |
-| `f4ecb817eaa3ce1f2c2f` | luecke | 0 T | Text unverändert seit dem Befund | Ein automatisiertes System hilft dabei, das Geld einteilen lernen dauerhaft umzusetzen. | – |
+| `22bf3cc75ff090026952` | praezision | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die 50‑30‑20‑Regel ist für fast jedes Einkommen geeignet. | – |
+| `63842a5456fc12f1c90e` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Regelmäßige Vertragschecks können die Fixlast senken und den Spielraum für Wünsche erhöhen. | – |
+| `f08252247ff51df5074e` | praezision | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Wenn deine Fixkosten dauerhaft mehr als 60 % deines Nettoeinkommens fressen, besteht dringender Handlungsbedarf bei deinen Verträgen. | – |
+| `f23c87ce3ee2be2ed7f4` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten. | – |
+| `f4ecb817eaa3ce1f2c2f` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein automatisiertes System hilft dabei, das Geld einteilen lernen dauerhaft umzusetzen. | – |
 
 ```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 30d4af7eef58e74bd3b6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 676ef4593c35f53c18f1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7fe714402ea2428ccea8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9051f78fea0408adbe70 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b11782f36d73e5a16b7a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2d1ad5d25bcd65c8d97e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e7c56c7e5d7324a7324d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 22bf3cc75ff090026952 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 63842a5456fc12f1c90e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -417,16 +427,20 @@ Datei: `content/posts/2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-somm
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 74ebb28f8045ce060b8e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich` · **LIVE** (blockiert) · Risikoklasse standard · 2 Befund(e)
+### `2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich` · **LIVE** (blockiert) · Risikoklasse standard · 4 Befund(e)
 
 Datei: `content/posts/2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich/index.md`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
+| `322d9a4f30f54092a766` | luecke | 11 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve zu ermitteln. | – |
+| `acba89193b1cc19309b2` | luecke | 11 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die pauschale Empfehlung von drei Monaten (Annahme) dient nur als grobe Orientierung. | – |
 | `e89f7062136b15dde8b1` | luecke | 11 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft durch Inflation. | – |
-| `867189db96f7f3f0b59b` | luecke | 0 T | Text unverändert seit dem Befund | Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität der Institute (Ratings) aus. Die EZB hat die Übergangsregelung für Ratings, die staatliche Unterstützung einpreisen, bis zum 31.12.2027 verlängert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130) |
+| `867189db96f7f3f0b59b` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität der Institute (Ratings) aus. Die EZB hat die Übergangsregelung für Ratings, die staatliche Unterstützung einpreisen, bis zum 31.12.2027 verlängert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130) |
 
 ```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 322d9a4f30f54092a766 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden acba89193b1cc19309b2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e89f7062136b15dde8b1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 867189db96f7f3f0b59b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
@@ -454,9 +468,9 @@ Datei: `content/posts/2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever
 | `1c3b312ea78cfd6b7026` | luecke | 8 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Für den Tarifvergleich fehlt der Hinweis auf die neue regulatorische Festlegung (HEDWIG) zur verbesserten Veröffentlichung von Energiemarktdaten durch die Aufsichtsbehörde. | – |
 | `9c5588a2756c7e523d84` | luecke | 8 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel suggeriert Planungssicherheit durch Kündigungsfristen, lässt aber das Risiko eines plötzlichen Belieferungsstopps durch den Anbieter (trotz Preisgarantie) unerwähnt. | – |
 | `a94cc3c5c90095a1e19f` | luecke | 8 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Bei Preiserhöhungen wird nur der Wechsel als Option genannt; dass Erhöhungen rechtlich unzulässig sein können und erfolgreich beklagt wurden, wird nicht erwähnt. | – |
-| `53821fc84577e672d420` | luecke | 0 T | Text unverändert seit dem Befund | Bei der Warnung vor Kostenfallen fehlen Hinweise auf unzulässige Preiserhöhungen in Sonderverträgen, gegen die Verbraucherschützer bereits erfolgreich Sammelklagen geführt haben. | – |
-| `5df44bc6441982728e63` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel nutzt den Begriff Grundversorgung für eine Ersparnisrechnung, ohne zu klären, dass laut Gutachten 49 % der Haushalte den Unterschied zum Sondervertrag gar nicht kennen. | – |
-| `84a569ed8fd6948f252b` | praezision | 0 T | Text unverändert seit dem Befund | Die Behauptung saisonaler Preisvorteile im Oktober ist eine unbelegte Marktprognose; die Bundesnetzagentur hat erst im November 2026 Regeln zur Erhebung valider Marktdaten (HEDWIG) festgelegt. | – |
+| `53821fc84577e672d420` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Bei der Warnung vor Kostenfallen fehlen Hinweise auf unzulässige Preiserhöhungen in Sonderverträgen, gegen die Verbraucherschützer bereits erfolgreich Sammelklagen geführt haben. | – |
+| `5df44bc6441982728e63` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel nutzt den Begriff Grundversorgung für eine Ersparnisrechnung, ohne zu klären, dass laut Gutachten 49 % der Haushalte den Unterschied zum Sondervertrag gar nicht kennen. | – |
+| `84a569ed8fd6948f252b` | praezision | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Behauptung saisonaler Preisvorteile im Oktober ist eine unbelegte Marktprognose; die Bundesnetzagentur hat erst im November 2026 Regeln zur Erhebung valider Marktdaten (HEDWIG) festgelegt. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1c3b312ea78cfd6b7026 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"

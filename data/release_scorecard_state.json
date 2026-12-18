@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T11:54:22Z",
+  "generated_at": "2026-12-18T13:15:22Z",
   "modus": "live",
   "commit": null,
   "kapazitaet": {
@@ -267,16 +267,16 @@
     }
   ],
   "befundlage": {
-    "offen": 462,
+    "offen": 469,
     "seiten": 101,
-    "live_befunde": 136,
+    "live_befunde": 143,
     "live_seiten": 43,
-    "ueberholt": 220,
+    "ueberholt": 236,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 49,
     "frist_tage": 14,
-    "ueber_frist": 192,
+    "ueber_frist": 196,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
@@ -316,9 +316,9 @@
       "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 5,
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
       "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3,
-      "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt": 7,
+      "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt": 12,
       "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": 3,
-      "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich": 2,
+      "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich": 4,
       "2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken": 6,
       "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": 4
     }
@@ -799,7 +799,7 @@
       ]
     },
     "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": {
-      "sha256": "d06c85d0f8933c180e41af1e4fb0e6a68e5fd159b2c9b10d961ee3f37b27ed83",
+      "sha256": "2475b0c34a18dc73833b544f17796261d056bbeb6f758e6710ee39e259f79749",
       "urteil": "warnung",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -813,13 +813,13 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
           "wirkung": "warnung",
-          "detail": "Zeichenlänge unter-optimum (10818 Zeichen, Optimum 12.000–18.000)"
+          "detail": "Zeichenlänge unter-optimum (10919 Zeichen, Optimum 12.000–18.000)"
         }
       ]
     },
@@ -1272,7 +1272,7 @@
       "checks": []
     },
     "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": {
-      "sha256": "312e42a2d947b6a76d31b172916292fa70d10dff01343c56ad28be684dbd177b",
+      "sha256": "be19474743191a7d641632f82a12fba60dfe7cfff23e849d6c363b782b2eec2f",
       "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1286,7 +1286,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert": {
@@ -2268,7 +2268,7 @@
       "checks": []
     },
     "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt": {
-      "sha256": "605d93efbdde691ef04fd8330d173918eb8de5d0fa5a9db92789dbe0487ca477",
+      "sha256": "fbf808a8f782de58deeab349bae05c36e9eda691a2040378c9a419f9829a84a8",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2288,7 +2288,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "22bf3cc75ff090026952 (praezision): Die 50‑30‑20‑Regel ist für fast jedes Einkommen geeignet.; 63842a5456fc12f1c90e (luecke): Regelmäßige Vertragschecks können die Fixlast senken und den Spielraum für Wünsche erhöhen.; 676ef4593c35f53c18f1 (luecke): Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf; e7c56c7e5d7324a7324d (luecke): Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustre"
+          "detail": "22bf3cc75ff090026952 (praezision): Die 50‑30‑20‑Regel ist für fast jedes Einkommen geeignet.; 2d1ad5d25bcd65c8d97e (praezision): Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien oder einer Vergleichsmetrik.; 30d4af7eef58e74bd3b6 (luecke): 20 % des Einkommens für Sparen/Vorsorge; 63842a5456fc12f1c90e (luecke): Regelmäßige Vertragschecks können die Fixlast senken und den"
         },
         {
           "check": "T6-textverstaendnis",
@@ -2324,7 +2324,7 @@
       ]
     },
     "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": {
-      "sha256": "226e32d8b23c60fcc4cdba762d76f808648cd46faf4991575918040989fce28e",
+      "sha256": "a2b3542e3028334f337a8098d24ba2a74b56236df68da55ec5e2b4a9328b51cc",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2338,11 +2338,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-24",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": {
-      "sha256": "00928dc259877eccc04490ac54da128b322835326db3c287e3f2ed7330809308",
+      "sha256": "aa81c807e7b58e084acae8dabb2124727f7b9dc655ec1755015a5acf80907a6b",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2356,11 +2356,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich": {
-      "sha256": "6b985bd78939baadd010940dc5e65dbbd112ddfa271e40d5bc5bd389349130b8",
+      "sha256": "28562ed0380a4fcb423e0a75a96186fa52e3d81d98a0e806c0823c9b3b089262",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2380,12 +2380,12 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "867189db96f7f3f0b59b (luecke): Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität der Institute (Ratings) aus. Die EZB hat die Übergangsregelung für Ratings, die staatliche Unterstützung einpreisen, bis zum 31.12.2027 verlängert.; e89f7062136b15dde8b1 (luecke): Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft d"
+          "detail": "322d9a4f30f54092a766 (luecke): Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve zu ermitteln.; 867189db96f7f3f0b59b (luecke): Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität der Institute (Ratings) aus. Die EZB hat die Übergangsregelung für Ratings,"
         }
       ]
     },
     "2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken": {
-      "sha256": "75f1eb6602046fa32aa5ac8ca2b457b68c8fd0c0b4e5b8588a6e941454150fb4",
+      "sha256": "afe91ebf95ede9e5abd0bd0e3dc41038d4cf197cc267cb0dd1696ca5fc293e78",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {

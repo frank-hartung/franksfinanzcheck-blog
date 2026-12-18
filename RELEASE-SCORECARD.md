@@ -145,13 +145,13 @@ _Die Dimension sagt, wo es weh tut; der Check sagt, was zu tun ist. Besitz und E
 
 ## Offene Fachbefunde (F4) – in Arbeit beim KI-Autopiloten
 
-**462** offene Befunde auf **101** Seiten (live: 136 auf 43 Artikeln) · ältester **49 Tage** · Frist 14 Tage · über der Frist: **192**.
+**469** offene Befunde auf **101** Seiten (live: 143 auf 43 Artikeln) · ältester **49 Tage** · Frist 14 Tage · über der Frist: **196**.
 
 **Ein Prüfdatum schließt keinen Fachbefund.** F1 (Alter) und F4 (Inhalt) sind getrennte Verträge. Kein menschlicher Handlungsbedarf: `scripts/f4_autopilot.py` arbeitet die Befunde täglich ab (Workflow „Faktenfrische (Bestand)“) – Fortgeltung bei reiner Typografie, deterministische Prüfung, KI-Urteil mit Minimal-Korrektur ohne neue Zahlen oder Quellen. Jede Entscheidung steht fassungsgebunden im Ledger (`KI-Autopilot`); der Stand je Befund steht in `BEFUND-AKTE.md`.
 
-⚠️ **220 Befunde** wurden an einem älteren Text erhoben; der Text wurde seither geändert. Entschieden wird der HEUTIGE Text – genau das macht `--entscheiden` fassungsgebunden.
+⚠️ **236 Befunde** wurden an einem älteren Text erhoben; der Text wurde seither geändert. Entschieden wird der HEUTIGE Text – genau das macht `--entscheiden` fassungsgebunden.
 
-🔴 **Eskalation:** 192 Befunde sind älter als 14 Tage. Der KI-Autopilot nimmt Live-Artikel und die ältesten Befunde zuerst.
+🔴 **Eskalation:** 196 Befunde sind älter als 14 Tage. Der KI-Autopilot nimmt Live-Artikel und die ältesten Befunde zuerst.
 
 _Zusätzlich ist F1 (Faktenalter) blockiert – siehe Deckung unten. Beide Ursachen sind getrennt zu behandeln._
 
@@ -340,7 +340,7 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 
 ### `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt` (blockiert, Risikoklasse standard)
 
-- **F4-fachbefund** [faktenalter]: 22bf3cc75ff090026952 (praezision): Die 50‑30‑20‑Regel ist für fast jedes Einkommen geeignet.; 63842a5456fc12f1c90e (luecke): Regelmäßige Vertragschecks können die Fixlast senken und den Spielraum für Wünsche erhöhen.; 676ef4593c35f53c18f1 (luecke): Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf; e7c56c7e5d7324a7324d (luecke): Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustregel ohne Quellenbeleg oder Datengrundlage angeführt.; f08252247ff51df5074e (praezision): Wenn deine Fixkosten dauerhaft mehr als 60 % deines Nettoeinkommens fressen, besteht dringender Handlungsbedarf bei deinen Verträgen.; f23c87ce3ee2be2ed7f4 (luecke): Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.; f4ecb817eaa3ce1f2c2f (luecke): Ein automatisiertes System hilft dabei, das Geld einteilen lernen dauerhaft umzusetzen.
+- **F4-fachbefund** [faktenalter]: 22bf3cc75ff090026952 (praezision): Die 50‑30‑20‑Regel ist für fast jedes Einkommen geeignet.; 2d1ad5d25bcd65c8d97e (praezision): Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien oder einer Vergleichsmetrik.; 30d4af7eef58e74bd3b6 (luecke): 20 % des Einkommens für Sparen/Vorsorge; 63842a5456fc12f1c90e (luecke): Regelmäßige Vertragschecks können die Fixlast senken und den Spielraum für Wünsche erhöhen.; 676ef4593c35f53c18f1 (luecke): Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf; 7fe714402ea2428ccea8 (luecke): 50 % des Einkommens in lebensnotwendige Ausgaben; 9051f78fea0408adbe70 (luecke): Vertragschecks senken die Fixlast; b11782f36d73e5a16b7a (luecke): 30 % des Einkommens für Wünsche; e7c56c7e5d7324a7324d (luecke): Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustregel ohne Quellenbeleg oder Datengrundlage angeführt.; f08252247ff51df5074e (praezision): Wenn deine Fixkosten dauerhaft mehr als 60 % deines Nettoeinkommens fressen, besteht dringender Handlungsbedarf bei deinen Verträgen.; f23c87ce3ee2be2ed7f4 (luecke): Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.; f4ecb817eaa3ce1f2c2f (luecke): Ein automatisiertes System hilft dabei, das Geld einteilen lernen dauerhaft umzusetzen.
 - **T6-textverstaendnis** [technik]: R17-KEYWORD-KASUS: Keyword klein geschrieben: „wohin mit dem Gehalt“ statt „Wohin mit dem gehalt“ (maschinell eingesetztes Keyword, bitte korrigieren)
 
 ### `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` (blockiert, Risikoklasse erhoeht)
@@ -349,7 +349,7 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 
 ### `2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich` (blockiert, Risikoklasse standard)
 
-- **F4-fachbefund** [faktenalter]: 867189db96f7f3f0b59b (luecke): Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität der Institute (Ratings) aus. Die EZB hat die Übergangsregelung für Ratings, die staatliche Unterstützung einpreisen, bis zum 31.12.2027 verlängert.; e89f7062136b15dde8b1 (luecke): Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft durch Inflation.
+- **F4-fachbefund** [faktenalter]: 322d9a4f30f54092a766 (luecke): Faustregel: Multipliziere deine monatlichen Fixkosten mit einem Faktor zwischen drei und sechs (Annahme), um deine ideale Reserve zu ermitteln.; 867189db96f7f3f0b59b (luecke): Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität der Institute (Ratings) aus. Die EZB hat die Übergangsregelung für Ratings, die staatliche Unterstützung einpreisen, bis zum 31.12.2027 verlängert.; acba89193b1cc19309b2 (luecke): Die pauschale Empfehlung von drei Monaten (Annahme) dient nur als grobe Orientierung.; e89f7062136b15dde8b1 (luecke): Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft durch Inflation.
 
 ### `2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken` (blockiert, Risikoklasse standard)
 
@@ -363,7 +363,7 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 
 - `2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit` – T1w-zeichenlaenge-optimum: Zeichenlänge ueber-optimum (18809 Zeichen, Optimum 12.000–18.000)
 - `2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub` – T1w-zeichenlaenge-optimum: Zeichenlänge ueber-optimum (18252 Zeichen, Optimum 12.000–18.000)
-- `2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich` – T1w-zeichenlaenge-optimum: Zeichenlänge unter-optimum (10818 Zeichen, Optimum 12.000–18.000)
+- `2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich` – T1w-zeichenlaenge-optimum: Zeichenlänge unter-optimum (10919 Zeichen, Optimum 12.000–18.000)
 - `2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler` – T1w-zeichenlaenge-optimum: Zeichenlänge ueber-optimum (20367 Zeichen, Optimum 12.000–18.000)
 - `2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen` – T1w-zeichenlaenge-optimum: Zeichenlänge unter-optimum (10477 Zeichen, Optimum 12.000–18.000)
 - `2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein` – T1w-zeichenlaenge-optimum: Zeichenlänge unter-optimum (11340 Zeichen, Optimum 12.000–18.000)

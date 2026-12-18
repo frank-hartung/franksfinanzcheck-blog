@@ -274,6 +274,8 @@ Wenn Lebensmittel und Energie teurer werden, reicht dein alter Puffer nicht mehr
 Hier ist Ehrlichkeit zu sich selbst gefragt.  
 Rechne lieber mit etwas Puffer als zu knapp.
 
+**Weiterrechnen:** [Ratgeber Konto & Karten](../../pillar/konto-karten/) · [Notgroschen-Rechner: Zielbetrag, Dauer und drei Stufen](../../werkzeuge/notgroschen-rechner/)
+
 ## Häufige Fragen
 
 ### Wie viel Notgroschen braucht man als Single?
