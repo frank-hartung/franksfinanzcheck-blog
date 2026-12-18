@@ -1,18 +1,8 @@
 {
- "stand": "2026-12-17T14:04:37.808953+02:00",
+ "stand": "2026-12-18T13:46:20.768305+02:00",
  "rankings": [
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Energie sparen",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -152,13 +142,23 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Fahrraddiebstahl Schutz",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "searxng",
+   "quelle": "wikipedia",
    "sichtbar": false
   },
   {
@@ -173,16 +173,6 @@
   },
   {
    "anfrage": "Haushaltsbudget Rechner",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Kontogebühren vermeiden",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
