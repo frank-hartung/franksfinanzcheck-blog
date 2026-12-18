@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T11:37:07Z",
+  "generated_at": "2026-12-18T11:54:22Z",
   "modus": "live",
   "commit": null,
   "kapazitaet": {
@@ -198,10 +198,13 @@
         "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
         "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
         "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
+        "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
+        "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
+        "2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken",
         "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
       ],
-      "anzahl": 40
+      "anzahl": 43
     },
     {
       "check": "F1-faktenfrische",
@@ -250,14 +253,25 @@
         "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen"
       ],
       "anzahl": 1
+    },
+    {
+      "check": "T6-textverstaendnis",
+      "dimension": "technik",
+      "wirkung": "blockiert",
+      "entscheidung": "auto",
+      "quelle": "scripts/textverstaendnis_guard.py (via publish_gate.textverstaendnis_failures)",
+      "artikel": [
+        "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt"
+      ],
+      "anzahl": 1
     }
   ],
   "befundlage": {
     "offen": 462,
     "seiten": 101,
-    "live_befunde": 121,
-    "live_seiten": 40,
-    "ueberholt": 217,
+    "live_befunde": 136,
+    "live_seiten": 43,
+    "ueberholt": 220,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 49,
@@ -302,7 +316,10 @@
       "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 5,
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
       "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3,
+      "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt": 7,
       "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": 3,
+      "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich": 2,
+      "2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken": 6,
       "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": 4
     }
   },
@@ -659,7 +676,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
+      "sha256": "c2b196466b1303201f57342da68377f16a7a049e1aa7584e5d41ace7fd23e481",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2250,6 +2267,37 @@
       "siegel_drift": "unverändert",
       "checks": []
     },
+    "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt": {
+      "sha256": "605d93efbdde691ef04fd8330d173918eb8de5d0fa5a9db92789dbe0487ca477",
+      "urteil": "blockiert",
+      "risikoklasse": "standard",
+      "dimensionen": {
+        "technik": "blockiert",
+        "quellen": "bestanden",
+        "faktenalter": "blockiert",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "nicht erforderlich",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2027-02-01",
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": [
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "22bf3cc75ff090026952 (praezision): Die 50‑30‑20‑Regel ist für fast jedes Einkommen geeignet.; 63842a5456fc12f1c90e (luecke): Regelmäßige Vertragschecks können die Fixlast senken und den Spielraum für Wünsche erhöhen.; 676ef4593c35f53c18f1 (luecke): Faustregel: Fixkosten > 60 % erfordern Handlungsbedarf; e7c56c7e5d7324a7324d (luecke): Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustre"
+        },
+        {
+          "check": "T6-textverstaendnis",
+          "dimension": "technik",
+          "wirkung": "blockiert",
+          "detail": "R17-KEYWORD-KASUS: Keyword klein geschrieben: „wohin mit dem Gehalt“ statt „Wohin mit dem gehalt“ (maschinell eingesetztes Keyword, bitte korrigieren)"
+        }
+      ]
+    },
     "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": {
       "sha256": "d32188b7c3e7c9696b0f59ff275b5b04857dce0fc43cd2f0bbf1e36595e71e7e",
       "urteil": "blockiert",
@@ -2310,6 +2358,56 @@
       "naechste_pruefung": "2026-12-27",
       "siegel_drift": "unverändert",
       "checks": []
+    },
+    "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich": {
+      "sha256": "6b985bd78939baadd010940dc5e65dbbd112ddfa271e40d5bc5bd389349130b8",
+      "urteil": "blockiert",
+      "risikoklasse": "standard",
+      "dimensionen": {
+        "technik": "bestanden",
+        "quellen": "bestanden",
+        "faktenalter": "blockiert",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "nicht erforderlich",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2027-01-31",
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": [
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "867189db96f7f3f0b59b (luecke): Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität der Institute (Ratings) aus. Die EZB hat die Übergangsregelung für Ratings, die staatliche Unterstützung einpreisen, bis zum 31.12.2027 verlängert.; e89f7062136b15dde8b1 (luecke): Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft d"
+        }
+      ]
+    },
+    "2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken": {
+      "sha256": "75f1eb6602046fa32aa5ac8ca2b457b68c8fd0c0b4e5b8588a6e941454150fb4",
+      "urteil": "blockiert",
+      "risikoklasse": "standard",
+      "dimensionen": {
+        "technik": "bestanden",
+        "quellen": "bestanden",
+        "faktenalter": "blockiert",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "nicht erforderlich",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2027-01-16",
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": [
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "1c3b312ea78cfd6b7026 (luecke): Für den Tarifvergleich fehlt der Hinweis auf die neue regulatorische Festlegung (HEDWIG) zur verbesserten Veröffentlichung von Energiemarktdaten durch die Aufsichtsbehörde.; 53821fc84577e672d420 (luecke): Bei der Warnung vor Kostenfallen fehlen Hinweise auf unzulässige Preiserhöhungen in Sonderverträgen, gegen die Verbraucherschützer bereits erfolgreich Sammelklagen "
+        }
+      ]
     },
     "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": {
       "sha256": "a3d1b64b35357374db2371c7e2d07ea44c5d1cdf62921f9611a7b631daaeca0d",

@@ -32,6 +32,11 @@ cover:
     sha256: dfc496f42fdbf21a8b4ab765b1903f0d005377b75997361a02e326d8bb91d5b1
     geprueft_am: 2026-11-17
 faktencheck: 2026-12-18
+quellen:
+  - id: "Q1"
+    titel: "Referenzseite bundesbank.de"
+    url: "https://www.bundesbank.de/de/presse/pressenotizen"
+    herausgeber: "Deutsche Bundesbank"
 ---
 
 Stell dir einen beispielhaften Haushalt vor. Das monatliche Nettoeinkommen liegt in diesem Modellfall bei 2.500 €. Jeden Monat stellt sich nach dem Geldeingang die gleiche Frage: **Wohin mit dem Gehalt?** Trotz eines soliden Einkommens ist das Konto am Ende des Monats oft leer.
