@@ -149,14 +149,14 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 
 | Kennzahl | Wert |
 |---|---|
-| Seiten im Bestand (Posts + Ratgeber) | 173 |
-| Fällig heute / überfällig | 20 / 12 |
-| Bedarf | 4,14 Prüfungen/Tag (29,0/Woche) |
-| Angebot | 20,00/Tag (Budget 20 × 1,00 Läufe/Tag) |
-| **Deckung** | **483 %** |
+| Seiten im Bestand (Posts + Ratgeber) | 174 |
+| Fällig heute / überfällig | 21 / 12 |
+| Bedarf | 4,18 Prüfungen/Tag (29,2/Woche) |
+| Angebot | 21,00/Tag (Budget 21 × 1,00 Läufe/Tag) |
+| **Deckung** | **503 %** |
 | Rückstand abgebaut | in 0 Tagen (Frist 7 Tage) |
 | Nächste Frist | `2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier` am 2026-12-19 (in 1 Tagen) |
-| Empfohlenes Budget | 20 je Lauf (Limit 23) |
+| Empfohlenes Budget | 21 je Lauf (Limit 23) |
 | Spitzentag (#1039) | ✅ mitgemessen (51 Bündeltage, kein Befund) |
 
 ✅ Deckung ausreichend: Der Takt kann den Bestand halten. Ein roter Faktenstand ist damit ein echter Inhaltsbefund (F4), kein Kadenz-Artefakt.
@@ -423,6 +423,7 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 | `2026-12-16-stromspar-apps-so-findest-du-stromfresser-im-haushalt` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
 | `2026-12-16-vorrat-planen-leicht-gemacht-so-sparst-du-beim` | standard | nicht erforderlich | frisch geprüft vor 31 Tagen (Intervall 90 Tage) | 2027-02-15 |
 | `2026-12-16-wlan-verbessern-verstaerker-oder-mesh-was-passt` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
+| `2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
 
 ## Ausnahmen (Falsch-Alarm-Protokoll)
 
