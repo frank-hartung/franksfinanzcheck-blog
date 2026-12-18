@@ -92,6 +92,7 @@ affiliate_exempt_reason: "Die passende Waschmaschinenbeladung hängt vom Program
 
 
 
+
 Zwei halbvolle Waschgänge lassen sich manchmal zusammenlegen. Ob das sinnvoll ist, hängt vom Programm, der Textilart und der dafür zulässigen Beladung ab.
 
 Viele Haushalte verschenken hier bares Geld durch falsches Befüllen.
@@ -304,7 +305,7 @@ Wenn du das nächste Mal vor deiner Waschmaschine stehst, denk an die Handbreit 
 Dein Konto wird es dir am Ende des Jahres danken.
 Wer seine Kosten sieht, seine Konditionen rechnet und das Kündigungsfenster nutzt, hält seinen finanziellen Kurs stabil.
 
-**Für deinen nächsten Check:** Vergleiche die Beladungsgrenze für Baumwolle mit der für empfindliche Wäsche. Dieselbe Trommel darf je nach Programm unterschiedlich gefüllt werden.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Vergleiche die Beladungsgrenze für Baumwolle mit der für empfindliche Wäsche. Dieselbe Trommel darf je nach Programm unterschiedlich gefüllt werden.
 
 **Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/) · [Kaffeemaschine Stromverbrauch](../../posts/2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee/) · [Gas-Anbieter wechseln](../../posts/2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten/)
 **Lesetipp:** [Energieeffizienz im Haushalt: 5 schnelle Spartricks](../../posts/2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks/)

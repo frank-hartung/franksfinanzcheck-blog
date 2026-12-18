@@ -4993,5 +4993,32 @@
    "badge": "STROM & GAS SPAREN",
    "savings": ""
   }
+ },
+ "2026-12-18-finanzielle-freiheit": {
+  "title": "Notgroschen aufbauen schritt für schritt",
+  "ts": "2026-12-18T19:07:33+00:00",
+  "design": {
+   "v": 3,
+   "badge": "KONTO & FINANZEN",
+   "savings": ""
+  }
+ },
+ "2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub": {
+  "title": "Mietwagen mit Elektroauto: So klappt die Fahrt in den Urlaub",
+  "ts": "2026-12-18T19:07:34+00:00",
+  "design": {
+   "v": 3,
+   "badge": "GÜNSTIG REISEN",
+   "savings": ""
+  }
+ },
+ "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub": {
+  "title": "Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub",
+  "ts": "2026-12-18T19:07:35+00:00",
+  "design": {
+   "v": 3,
+   "badge": "GÜNSTIG REISEN",
+   "savings": ""
+  }
  }
 }

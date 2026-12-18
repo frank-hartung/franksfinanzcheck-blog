@@ -113,15 +113,15 @@ Ein Beispiel zeigt die Wirkung einer Garantie sehr gut. Wir nutzen dafür Werte 
 * Zeit für den Vergleich: 12 Monate.
 
 **Rechnung ohne festen Preis:**
-* Kosten für das erste Halbjahr: 900 € (7.500 kWh mal 12 Cent).
-* Kosten für das zweite Halbjahr: 1.050 € (7.500 kWh mal 14 Cent).
-* Kosten im ganzen Jahr: 1.950 €.
+* Kosten für das erste Halbjahr: 900 € (7.500 kWh mal 12 Cent).
+* Kosten für das zweite Halbjahr: 1.050 € (7.500 kWh mal 14 Cent).
+* Kosten im ganzen Jahr: 1.950 €.
 
 **Rechnung mit Gas Preisgarantie (fester Preis 12 Cent):**
-* Kosten im ganzen Jahr: 1.800 € (15.000 kWh mal 12 Cent).
+* Kosten im ganzen Jahr: 1.800 € (15.000 kWh mal 12 Cent).
 
 **Ergebnis vom Rechenbeispiel:**
-In diesem Fall spart die Familie 150 € im Jahr. Die Garantie wirkt hier wie eine gute Versicherung. Du zahlst vielleicht einen kleinen Aufschlag beim Start. Aber du bist vor teuren Sprüngen sicher. Wichtig: Diese Zahlen dienen nur der Erklärung. Deine echten Kosten hängen von deinem eigenen Verbrauch ab.
+In diesem Fall spart die Familie 150 € im Jahr. Die Garantie wirkt hier wie eine gute Versicherung. Du zahlst vielleicht einen kleinen Aufschlag beim Start. Aber du bist vor teuren Sprüngen sicher. Wichtig: Diese Zahlen dienen nur der Erklärung. Deine echten Kosten hängen von deinem eigenen Verbrauch ab.
 
 ## Checklist: Den passenden Gastarif sichern
 

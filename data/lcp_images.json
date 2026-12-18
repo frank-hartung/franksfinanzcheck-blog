@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedBy": "scripts/lcp_image_optimizer.py",
-  "generatedAt": "2026-12-18T14:56:43+00:00",
+  "generatedAt": "2026-12-18T19:07:35+00:00",
   "strategy": {
     "preloadFormat": "avif",
     "widths": [
@@ -1472,6 +1472,38 @@
     },
     "/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/": {
       "image": "images/covers/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife.jpg",
+      "type": "single",
+      "reason": "Artikel-Cover oberhalb des Falzes",
+      "sizes": "(min-width: 768px) 720px, 100vw",
+      "widths": [
+        360,
+        480,
+        620,
+        720
+      ],
+      "format": "avif",
+      "loading": "eager",
+      "fetchpriority": "high",
+      "decoding": "async"
+    },
+    "/posts/2026-12-18-finanzielle-freiheit/": {
+      "image": "images/covers/2026-12-18-finanzielle-freiheit.jpg",
+      "type": "single",
+      "reason": "Artikel-Cover oberhalb des Falzes",
+      "sizes": "(min-width: 768px) 720px, 100vw",
+      "widths": [
+        360,
+        480,
+        620,
+        720
+      ],
+      "format": "avif",
+      "loading": "eager",
+      "fetchpriority": "high",
+      "decoding": "async"
+    },
+    "/posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/": {
+      "image": "images/covers/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub.jpg",
       "type": "single",
       "reason": "Artikel-Cover oberhalb des Falzes",
       "sizes": "(min-width: 768px) 720px, 100vw",

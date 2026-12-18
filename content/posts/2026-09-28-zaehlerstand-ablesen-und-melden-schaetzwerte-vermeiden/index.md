@@ -197,7 +197,7 @@ Ein Ordner genügt. Pro Abrechnungsjahr ein Blatt mit: Datum, Zählerstand, Zäh
 
 **Faustregel:** Lies den Zähler vor jeder Abrechnung selbst ab und dokumentiere den Stand mit Datum – Schätzwerte weichen systematisch von deinem echten Verbrauch ab.
 
-**Für deinen nächsten Check:** Schau auf die Zahl vor und hinter dem Komma. Übernimm nur die Stellen, die das Meldeformular für deinen Zählertyp verlangt, und kontrolliere die Bestätigung.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Schau auf die Zahl vor und hinter dem Komma. Übernimm nur die Stellen, die das Meldeformular für deinen Zählertyp verlangt, und kontrolliere die Bestätigung.
 
 ## Häufige Fragen
 

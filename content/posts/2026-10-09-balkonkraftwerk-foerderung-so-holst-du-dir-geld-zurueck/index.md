@@ -166,7 +166,7 @@ Im 4K-Prüfpfad gehört das Balkonkraftwerk in den Schritt **Konditionen rechnen
 
 💶 **Spar-Tipp zwischendurch:** Wer seinen Stromverbrauch kennt, plant die Anlage präziser. [**Stromtarif prüfen**](/go/strom/)
 
-**Für deinen nächsten Check:** Kläre, ob die Bewilligung vor dem Kauf vorliegen muss. Ein nur erwarteter Zuschuss gehört nicht als sichere Einnahme in deine Rechnung.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Kläre, ob die Bewilligung vor dem Kauf vorliegen muss. Ein nur erwarteter Zuschuss gehört nicht als sichere Einnahme in deine Rechnung.
 
 ## Häufige Fragen
 

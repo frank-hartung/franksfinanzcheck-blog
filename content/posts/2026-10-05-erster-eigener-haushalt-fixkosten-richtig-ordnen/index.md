@@ -196,7 +196,7 @@ Für gemeinsame Kosten ist ein separates Konto mit festen Beiträgen die klarste
 
 **Faustregel:** Melde Verträge für Miete, Strom und Internet in den ersten vier Wochen nach dem Einzug in deinem Namen an – was nicht auf dich läuft, kann dich später teuer zu stehen kommen.
 
-**Für deinen nächsten Check:** Notiere bei der Wohnungsübergabe, welche Verträge du selbst abschließen musst. Was im Elternhaus in einer Rechnung steckte, kann im eigenen Haushalt getrennt fällig werden.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Notiere bei der Wohnungsübergabe, welche Verträge du selbst abschließen musst. Was im Elternhaus in einer Rechnung steckte, kann im eigenen Haushalt getrennt fällig werden.
 
 
 Genau das ist der Hebel: erster eigener Haushalt.

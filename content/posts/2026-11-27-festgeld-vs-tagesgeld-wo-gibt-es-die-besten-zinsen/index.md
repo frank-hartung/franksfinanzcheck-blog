@@ -28,6 +28,7 @@ cover:
     sha256: 69dd574811be2a3d443193eb09c0cdc88bba0c808b0aef67ef5fe10d846748ea
     geprueft_am: 2026-11-27
 faktencheck: 2026-11-27
+kurzantwort: "Derzeit erreichen Festgeld‑Zinsen bei führenden Direktbanken bis zu 4,2 % p.a. – Quelle: Verivox‑Festgeld‑Übersicht. Tagesgeld bietet maximal 3,0 % p.a., laut Verivox‑Tagesgeld‑Übersicht."
 ---
 
 Du hast Geld übrig. Du brauchst es gerade nicht sofort. Du suchst nun den besten Platz für dein Erspartes. Die zwei liebsten Wege für Sparer sind Festgeld und Tagesgeld. Beide Konten bringen dir Zinsen. Doch die Regeln für dein Geld sind sehr verschieden. In diesem Ratgeber lernst du die Unterschiede. Du erfährst, welche Wahl zu deinem Alltag passt. Wir zeigen dir, wie du Zinsen prüfst. So vermeidest du teure Fallen beim Sparen.

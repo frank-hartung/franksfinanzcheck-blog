@@ -198,7 +198,7 @@ Wenn die Antwort nicht kommt, wiederhole sie einmal mit Verweis auf dein Schreib
 
 **Faustregel:** Sieh dir vor der Freigabe einer Lastschrift zuerst Vertragsbedingung und Mandatsreferenz an – unberechtigte Abbuchungen kannst du innerhalb von acht Wochen zurückgeben.
 
-**Für deinen nächsten Check:** Prüfe nach einem Preiswechsel, ob du selbst den Dauerauftrag ändern musst. Bei einer Lastschrift kontrollierst du dagegen den Betrag, den der Empfänger eingezogen hat.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Prüfe nach einem Preiswechsel, ob du selbst den Dauerauftrag ändern musst. Bei einer Lastschrift kontrollierst du dagegen den Betrag, den der Empfänger eingezogen hat.
 
 ## Häufige Fragen
 

@@ -50,6 +50,7 @@ kurzantwort: "Eine moderne Wärmepumpe senkt die laufenden Heizkosten im Verglei
 
 
 
+
 Ein Heizungsvergleich beginnt beim Gebäude, nicht beim Gerätepreis. Wärmebedarf, Vorlauftemperatur und verfügbare Anschlüsse bestimmen mit, welche Lösung technisch und finanziell infrage kommt.
 
 **Das Wichtigste in Kürze**
@@ -95,7 +96,7 @@ Die folgende Tabelle zeigt eine Modellrechnung mit klaren Annahmen für den dire
 | Summe nach 10 Jahren (Beispielrechnung) | 31.300 € | 26.500 € |
 | Summe nach 20 Jahren (Beispielrechnung) | 42.500 € | 41.500 € |
 
-Bei einer Annahme von 30 ¢/kWh Strom holt die Wärmepumpe den Vorsprung [Schritt für Schritt](../../posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/) auf.
+Bei einer Annahme von 30 ¢/kWh Strom holt die Wärmepumpe den Vorsprung [Schritt für Schritt](../../posts/2026-12-18-finanzielle-freiheit/) auf.
 Steigt der Gaspreis stärker als der Strompreis, verkürzt sich die Zeit bis zum Gleichstand.
 Die Rechnung bleibt stabil, weil die Wärme aus der Luft nichts kostet.
 Ein genauer Heizung Vergleich zeigt dir, wie viel du bei deinem Haus sparst.

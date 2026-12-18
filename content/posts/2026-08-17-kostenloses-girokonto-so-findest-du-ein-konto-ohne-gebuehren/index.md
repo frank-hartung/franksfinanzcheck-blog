@@ -203,7 +203,7 @@ Lass dein altes Konto noch zwei bis drei Monate offen; das ist eine Modellannahm
 
 ![Gliederung des Beitrags: Kostenloses Girokonto: Ein Konto ohne Gebühren finden](abbildung-ablauf.svg)
 
-*Abbildung: Gliederung zu „Kostenloses Girokonto: Ein Konto ohne Gebühren finden“ – 5 Stationen von „Was ein Girokonto wirklich teuer macht“ bis „Girocard oder Debitkarte – was brauchst du wirklich?“ (eigene Darstellung).*
+*Abbildung: Gliederung zu „Kostenloses Girokonto: Ein Konto ohne Gebühren finden“ – 5 Stationen von „Was ein Girokonto wirklich teuer macht“ bis „Girocard oder Debitkarte – was [brauchst du wirklich](../../posts/2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein/)?“ (eigene Darstellung).*
 
 
 ## Welche Extras ein gutes Konto 2026 haben darf
@@ -262,7 +262,7 @@ Du musst nur deinen Alltag kennen. Brauchst du oft Bargeld? Kommst du ohne Giroc
 
 Zahlst du heute mehr als 10 € im Monat, lohnt sich der Wechsel; das ist ein Rechenbeispiel. Er ist schnell erledigt und bringt dir jedes Jahr Geld für wichtigere Dinge.
 
-**Für deinen nächsten Check:** Rechne einen Monat ohne den geforderten Geldeingang durch. Besonders bei schwankendem Einkommen zeigt dieser zweite Fall mehr als die Werbung mit null Euro Grundgebühr.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Rechne einen Monat ohne den geforderten Geldeingang durch. Besonders bei schwankendem Einkommen zeigt dieser zweite Fall mehr als die Werbung mit null Euro Grundgebühr.
 
 **Weiterlesen:** [Ratgeber Konto & Karten](../../pillar/konto-karten/) · [Kreditkarte vergleichen](../../posts/2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen/) · [Ratgeber Versicherungen](../../pillar/versicherungen/)
 

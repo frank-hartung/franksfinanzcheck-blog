@@ -258,7 +258,7 @@ Doch diese Flexibilität endet abrupt bei einer Zahlungsunfähigkeit des Unterne
 
 
 
-**Für deinen nächsten Check:** Bewahre den Nachweis über die Aufladung getrennt vom Guthabencode auf. Wer nur den Kassenbon hat, sollte den noch einlösbaren Code nicht öffentlich teilen.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Bewahre den Nachweis über die Aufladung getrennt vom Guthabencode auf. Wer nur den Kassenbon hat, sollte den noch einlösbaren Code nicht öffentlich teilen.
 
 **Weiterlesen:** [Ratgeber Konto Karten](../../pillar/konto-karten/)
 **Lesetipp:** [Bankgebühren senken: 7 Schritte zum günstigeren Konto](../../posts/2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto/)

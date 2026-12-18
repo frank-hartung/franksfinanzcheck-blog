@@ -167,7 +167,7 @@ Schreibe die Annahmen auf. So erkennst du später, ob sich Nutzung oder Preis ge
 
 Ein hoher Strompreis und ein hoher Geräteverbrauch sind zwei verschiedene Fragen. Ein Smart‑Home‑System ändert nicht automatisch den Tarif. Wenn du auch Stromverträge prüfen willst, vergleiche die Bedingungen selbst. Der folgende Partnerlink führt zu Stromtarifen, nicht zu Smart‑Home‑Geräten.  
 
-**Für deinen nächsten Check:** Rechne den Eigenverbrauch des Steuergeräts auch in Zeiten ohne geschaltete Last mit. Eine Steckdose, die ganzjährig läuft, spart nicht automatisch bei einem selten genutzten Gerät.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Rechne den Eigenverbrauch des Steuergeräts auch in Zeiten ohne geschaltete Last mit. Eine Steckdose, die ganzjährig läuft, spart nicht automatisch bei einem selten genutzten Gerät.
 
 **Weiterlesen:** [Ratgeber Strom sparen](../../pillar/strom-sparen/) · [Stand‑by‑Kosten prüfen](../../posts/2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser/) · [Stromfresser im Haushalt finden](../../posts/2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden/) · [Gaspreiserhöhung Sonderkündigungsrecht](../../posts/2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem/) · [Kaffeemaschine Stromverbrauch](../../posts/2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee/) · [Energieeffiziente Geräte](../../posts/2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten/)
 

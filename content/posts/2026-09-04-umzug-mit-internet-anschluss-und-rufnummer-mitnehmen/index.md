@@ -190,7 +190,7 @@ Zahle nichts doppelt, ohne es zu prüfen. Melde die Überschneidung schriftlich 
 
 **Faustregel:** Plane vor dem Umzug alle laufenden Verträge mindestens drei Monate im Voraus – Nachsendeauftrag, Versicherungen und Energieanbieter laufen sonst in die alte Wohnung weiter.
 
-**Für deinen nächsten Check:** Fordere den Umzugstermin schriftlich an und kläre den Zugang zur Anschlussdose. Ohne Zutritt zur Wohnung hilft dir auch ein bestätigter Technikertermin wenig.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Fordere den Umzugstermin schriftlich an und kläre den Zugang zur Anschlussdose. Ohne Zutritt zur Wohnung hilft dir auch ein bestätigter Technikertermin wenig.
 
 ## Häufige Fragen
 

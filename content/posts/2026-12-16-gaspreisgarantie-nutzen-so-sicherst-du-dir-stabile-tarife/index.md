@@ -34,6 +34,7 @@ cover:
 faktencheck: 2026-12-17
 ---
 
+
 Stell dir vor, du öffnest an einem grauen Dienstagnachmittag deinen Briefkasten. Zwischen Werbung und Zeitungen findest du einen Brief deines Energieversorgers. Die Botschaft ist klar: Die Preise steigen ab dem nächsten Quartal. Plötzlich wirkt die gemütlich warme Wohnung wie eine drohende Kostenfalle. In solchen Momenten suchen viele Haushalte nach Sicherheit. Eine **gas preisgarantie** verspricht genau das: Schutz vor unvorhersehbaren Preissprüngen. Doch hält dieses Versprechen auch bei genauerer Prüfung stand?
 
 Wer seine Fixkosten im Griff behalten will, muss die Details kennen. Es geht nicht nur darum, irgendeinen Vertrag zu unterschreiben. Es geht darum, das Kleingedruckte zu verstehen. Eine Garantie ist kein Allheilmittel, aber ein mächtiges Werkzeug. Wenn du weißt, welche Preisbestandteile fix sind, schläfst du ruhiger. Wir schauen uns heute an, wie du deine Heizkosten planbar machst. Dabei nutzen wir den 4K-Prüfpfad von Franks Fixkosten-Kompass. So behältst du die volle Kontrolle über dein Budget.
@@ -90,7 +91,7 @@ Ein weiterer Fehler ist die falsche Einschätzung des Verbrauchs. Gibst du einen
 Hier sind die typischen Stolperfallen:
 1. **Nur auf den Bonus schauen:** Der Grundpreis nach dem ersten Jahr wird ignoriert.
 2. **Laufzeiten missachten:** Zu lange Bindung bei sinkenden Marktpreisen.
-3. **Kündigungsfrist verpassen:** Der Vertrag verlängert sich automatisch zu schlechteren Konditionen.
+3. **[Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) verpassen:** Der Vertrag verlängert sich automatisch zu schlechteren Konditionen.
 4. **Kleingedrucktes ignorieren:** Die **gas preisgarantie** gilt nicht für alle Bestandteile.
 5. **Zählerstand vergessen:** Beim Wechsel wird der Stand nicht zeitnah übermittelt.
 
@@ -141,7 +142,7 @@ Wenn wir über die **Gaspreise 2026** sprechen, denken wir an langfristige Stabi
 
 Vielleicht planst du in den nächsten Jahren auch energetische Sanierungen? Eine neue [Wärmepumpe](../../posts/2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig/) oder eine bessere Dämmung? Dann ändert sich dein Gasverbrauch radikal. In einer solchen Phase ist Flexibilität wichtiger als eine zweijährige Preisgarantie. Wenn du aber weißt, dass du noch lange mit Gas heizen wirst, ist die Absicherung Gold wert.
 
-Betrachte deinen Gastarif als Teil deines gesamten Fixkosten-Cockpits. Es ist ein Rädchen in einer großen Maschine. Wenn du an diesem Rädchen drehst, hast du mehr Geld für andere Dinge übrig. Vielleicht für den Urlaub oder die Altersvorsorge. Die gesparten Beträge summieren sich über die Jahre zu beachtlichen Summen.
+Betrachte deinen Gastarif als Teil deines gesamten Fixkosten-Cockpits. Es ist ein Rädchen in einer großen Maschine. Wenn du an diesem Rädchen drehst, hast du [mehr Geld](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) für andere Dinge übrig. Vielleicht für den Urlaub oder die Altersvorsorge. Die gesparten Beträge summieren sich über die Jahre zu beachtlichen Summen.
 
 ## Wie erkennst du einen seriösen Anbieter?
 

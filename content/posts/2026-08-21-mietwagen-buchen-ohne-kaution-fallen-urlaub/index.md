@@ -268,7 +268,7 @@ Ein Mietwagen ohne Kaution ist im Ausland selten als Beispielwert. Doch eine gut
 
 Drei Regeln zählen: **Vergleiche online. Buche Vollkasko ohne Selbstbeteiligung. Sage am Schalter Nein zu Extras.**
 
-**Für deinen nächsten Check:** Prüfe den Kartenrahmen nach der Hotelbuchung noch einmal. Bereits reservierte Beträge können dazu führen, dass die Kaution am Schalter nicht mehr vollständig blockiert werden kann.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Prüfe den Kartenrahmen nach der Hotelbuchung noch einmal. Bereits reservierte Beträge können dazu führen, dass die Kaution am Schalter nicht mehr vollständig blockiert werden kann.
 
 **Weiterlesen:** Geld sparen im Alltag · [Mehr Freiheit durch Verzicht](../../posts/2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps/) · [Pillar: Mietwagen & Reisen](../../pillar/mietwagen/) · [Reisekranken­versicherung: Was wirklich schützt](/go/reisekrankenversicherung/)
 

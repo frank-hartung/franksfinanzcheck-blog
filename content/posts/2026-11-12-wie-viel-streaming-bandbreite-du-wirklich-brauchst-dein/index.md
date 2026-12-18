@@ -149,7 +149,7 @@ Gehe [Schritt für Schritt](../../posts/2026-10-12-dein-weg-zu-geringeren-monats
 
 **Faustregel:** Vergleiche nie den Preis allein, sondern den Preis für die Leistung, die du tatsächlich nutzt.
 
-**Für deinen nächsten Check:** Teste einen einzelnen Stream und anschließend die typische gleichzeitige Nutzung im Haushalt. So erkennst du, ob erst die Summe der Anwendungen zum Engpass wird.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Teste einen einzelnen Stream und anschließend die typische gleichzeitige Nutzung im Haushalt. So erkennst du, ob erst die Summe der Anwendungen zum Engpass wird.
 
 ## Häufige Fragen
 
