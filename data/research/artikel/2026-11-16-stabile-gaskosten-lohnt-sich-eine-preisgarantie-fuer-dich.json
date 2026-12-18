@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich",
   "titel": "Stabile Gaskosten: Lohnt sich eine Preisgarantie für dich?",
-  "erzeugt": "2026-12-14 21:15 UTC",
+  "erzeugt": "2026-12-18 10:45 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 28 Tagen (Intervall 45 Tage)",
-    "alter_tage": 28,
+    "grund": "frisch geprüft vor 4 Tagen (Intervall 45 Tage)",
+    "alter_tage": 4,
     "intervall": 45,
-    "frist": "2026-12-31",
-    "restlaufzeit": 17
+    "frist": "2027-01-28",
+    "restlaufzeit": 41
   },
   "geo": {
     "punkte": 5,
@@ -56,19 +56,6 @@
       "zitierbar": true
     },
     {
-      "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
-      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html",
-      "datum": "",
-      "quelle": "Bundesnetzagentur – Pressemitteilungen",
-      "kanal": "rss",
-      "auszug": "",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
-      "rang": 9,
-      "zitierbar": true
-    },
-    {
       "titel": "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün",
       "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen",
       "datum": "Thu, 29 Oct 2026",
@@ -80,56 +67,30 @@
       "herausgeber": "Verbraucherzentrale – Energie",
       "rang": 9,
       "zitierbar": true
-    },
-    {
-      "titel": "Sammelklage gegen Extraenergie erfolgreich",
-      "url": "https://www.vzbv.de/urteile/sammelklage-gegen-extraenergie-erfolgreich",
-      "datum": "Tue, 06 Oct 2026",
-      "quelle": "Verbraucherzentrale – Energie",
-      "kanal": "rss",
-      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Hamm hat der Sammelklage des Verbraucherzentrale Bundesverbands gegen die ExtraEnergie GmbH im Wesentlichen stattgegeben. Das Gericht bestätigt damit, dass mehrere Preiserhöhungen unzulässig waren, die ExtraEnergie 2022 vorgenommen hat.  &amp;amp;lt;/p&amp;amp;gt;",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Verbraucherzentrale – Energie",
-      "rang": 9,
-      "zitierbar": true
-    },
-    {
-      "titel": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
-      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
-      "datum": "",
-      "quelle": "Bundesnetzagentur – Pressemitteilungen",
-      "kanal": "rss",
-      "auszug": "",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
-      "rang": 9,
-      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Ein wesentlicher Grund für das Verharren in teuren Tarifen ist Unkenntnis: 49 Prozent der Haushalte kennen den Unterschied zwischen Grundversorgung und Sonderverträgen nicht.",
+      "text": "Fast jeder zweite Haushalt (49 Prozent) kennt den Unterschied zwischen der Grundversorgung und Sonderverträgen nicht, was ein wesentlicher Grund für das Verharren in teuren Tarifen ist.",
       "stelle": "Der Grundversorgungstarif ist oft die teuerste Option. Viele Menschen stecken dort fest, weil sie den Wechsel scheuen.",
       "beleg": ""
     },
     {
       "typ": "praezision",
-      "text": "Preisgarantien bieten keinen absoluten Schutz vor Lieferstopps; so stellte etwa der Anbieter 'grüüün' im Oktober 2026 die Belieferung trotz zuvor beworbener 10-Jahres-Garantie kurzfristig ein.",
-      "stelle": "Du versprichst Schutz vor Überraschungen. Doch hält sie immer, was der Name verspricht?",
+      "text": "Eine Preisgarantie bietet keine absolute Sicherheit vor Lieferstopps; Anbieter können die Belieferung trotz langfristiger Garantien kurzfristig einstellen, wie aktuelle Klageprüfungen zeigen.",
+      "stelle": "Einmal entschieden, bleibt der Preis für die Laufzeit fix.",
       "beleg": ""
     },
     {
-      "typ": "praezision",
-      "text": "Neben dem Sonderkündigungsrecht sollten Kunden prüfen, ob Erhöhungen rechtmäßig sind; Gerichte erklärten Preisanpassungen trotz Garantie (z. B. bei ExtraEnergie) bereits für unzulässig.",
-      "stelle": "Wenn dein Anbieter den Preis anhebt, hast du ein Sonderkündigungsrecht.",
-      "beleg": ""
+      "typ": "luecke",
+      "text": "Es fehlt der Hinweis auf die Bundesnetzagentur als zuständige Aufsichtsbehörde für den Energiemarkt und deren Rolle bei Unternehmenspflichten.",
+      "stelle": "In diesem Text schauen wir uns an, wie du deine Gasrechnung sparen kannst. Wir prüfen, welche Bestandteile des Preises wirklich geschützt sind.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     }
   ],
   "fehler": [],
-  "fassung_sha256": "8dc84dced8db784782af2a753b4520879dfb4379fb05e3a16b1a3d60b95ca95a",
-  "text_sha256": "ef71b6527283b48adc2c0501a6806e2a12bde94ea1ef3ca64842b4735b7d1fe5",
+  "fassung_sha256": "52fe5f4cc573e0d1c73bc370cb6c9943f055d2084e17edccfbe8c76dbbd5583f",
+  "text_sha256": "894ff36cb46073f504d972a51b3d8b12ae2b59a4012fb620739254fa69da76f1",
   "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

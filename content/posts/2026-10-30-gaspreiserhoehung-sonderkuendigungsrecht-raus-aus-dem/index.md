@@ -35,24 +35,9 @@ quellen:
     titel: "Referenzseite bundesnetzagentur.de"
     url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     herausgeber: "Bundesnetzagentur"
-faktencheck: 2026-10-30
+faktencheck: 2026-12-18
 kurzantwort: "Bei einer Gaspreiserhöhung besteht ein gesetzliches Sonderkündigungsrecht, mit dem der Vertrag meist bis zum Tag vor der Preisänderung beendet werden kann. In der Grundversorgung gilt zudem eine generelle Kündigungsfrist von nur zwei Wochen, wobei ein Anbieterwechsel oft eine jährliche Ersparnis von mehreren hundert Euro ermöglicht."
 ---
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Eine Gaspreiserhöhung ist kein guter Anlass für eine übereilte Kündigung. Kläre zuerst die Vertragsart: Für die Grundversorgung gelten andere Bedingungen als für einen Sondervertrag.
 

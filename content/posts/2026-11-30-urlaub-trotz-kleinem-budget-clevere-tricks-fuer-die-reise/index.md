@@ -60,7 +60,7 @@ Der Sommer rückt näher, doch der Blick auf das Bankkonto dämpft die Vorfreude
 
 Oft liegt das Problem nicht am Reisepreis selbst. Versteckte Kosten treiben die Ausgaben in die Höhe. Ein billiger Flug wird durch hohe Gepäckgebühren teuer. Ein günstiges Hotel liegt so weit außerhalb, dass die Fahrtkosten dein Budget sprengen. Kalkuliere niemals nur den reinen Buchungspreis. Verpflegung vor Ort und Kosten für den Transfer gehören in jede Rechnung.
 
-Mangelnde Transparenz führt schnell zu einem leeren Konto. Wer seine Kosten nicht vorab sieht, verliert die Kontrolle. Nutze meinen 4K-Prüfpfad und erfasse zuerst alle Posten. So [vermeidest](../../posts/2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest/) du böse Überraschungen nach deiner Rückkehr. Ein Budgetlimit funktioniert nur, wenn es alle Ausgaben einschließt. Plane auch das Eis am Strand oder das Trinkgeld im Restaurant fest ein.
+Mangelnde Transparenz kann schnell zu einem leeren Konto führen. Wer seine Kosten nicht vorab sieht, verliert leicht die Kontrolle. Nutze meinen 4K-Prüfpfad und erfasse zuerst alle Posten. So [vermeidest](../../posts/2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest/) du böse Überraschungen nach deiner Rückkehr. Ein Budgetlimit funktioniert nur, wenn es alle Ausgaben einschließt. Plane auch das Eis am Strand oder das Trinkgeld im Restaurant fest ein.
 
 ## Der Hebel der Fixkosten: Urlaub trotz kleinem Budget planen
 
@@ -87,7 +87,7 @@ Das Hotel stellt meist den größten Ausgabenposten dar. Überlege dir Alternati
 Hier sind konkrete **Sparurlaub Tipps** für deinen Alltag vor Ort:
 * Nutze lokale Supermärkte statt kleiner Kioske in Strandnähe.
 * Kaufe eine lokale SIM-Karte für dein mobiles Internet.
-* Nutze öffentliche Verkehrsmittel statt teurer Taxis.
+* Nutze öffentliche Verkehrsmittel statt teurer Taxis, sofern die Ticketpreise transparent und günstig sind.
 * Suche nach kostenlosen Aktivitäten wie Museen mit Gratis-Tagen.
 
 **Faustregel:** Plane pro Tag eine feste Summe für Verpflegung ein und nimm diesen Betrag bar mit. Wenn das Geld für den Tag aufgebraucht ist, bleibt die Geldbörse zu. Das verhindert unkontrolliertes Ausgeben.

@@ -142,7 +142,7 @@ Viele Menschen machen es sich unnötig schwer oder gehen unnötige Risiken ein. 
 
 ## Welche Rolle spielt die Inflation im Jahr 2026?
 
-Inflation bedeutet Kaufkraftverlust. Wenn die Preise für Energie und Lebensmittel steigen, sinkt der Wert deines Geldes. Ein Notgroschen auf dem Girokonto schrumpft also real jedes Jahr. 
+Inflation bedeutet Kaufkraftverlust. Wenn die Preise für Energie und Lebensmittel steigen, kann der Wert deines Geldes sinken. Ein Notgroschen auf dem Girokonto kann dadurch real jedes Jahr an Kaufkraft verlieren.
 
  Wer sein **Notfall-Polster clever nutzt**, sorgt dafür, dass die Reserve auch in zwei Jahren noch die gleiche Reparatur bezahlen kann wie heute; das ist ein Rechenbeispiel.
 

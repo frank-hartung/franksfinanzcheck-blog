@@ -1,16 +1,16 @@
 {
   "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
   "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
-  "erzeugt": "2026-12-17 11:22 UTC",
+  "erzeugt": "2026-12-18 10:45 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 48,
+    "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 49,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": -3
+    "restlaufzeit": -4
   },
   "geo": {
     "punkte": 6,
@@ -70,14 +70,14 @@
   "befunde": [
     {
       "typ": "praezision",
-      "text": "Die Nennung eines pauschalen Festzuschusses von 230 € ist irreführend, da die Krankenkasse befundbezogene Festzuschüsse zahlt, die unabhängig von der Therapieform (Implantat) sind.",
-      "stelle": "Festzuschuss der Kasse | 230 €",
-      "beleg": ""
+      "text": "Die Bewertung als 'stärkster Tarif' ist ein Superlativ ohne messbare Datenbasis oder Verweis auf eine eigene Messung.",
+      "stelle": "Der billigste Tarif ist oft nicht der stärkste Tarif.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     },
     {
       "typ": "luecke",
-      "text": "Die Kostenspanne für Kieferorthopädie (3.000 € bis 6.000 €) wird ohne Referenzwert oder Absender als Marktfakt dargestellt.",
-      "stelle": "Eine Zahnspange kann – je nach Situation – schnell 3.000 € bis 6.000 € kosten.",
+      "text": "Der Artikel verschweigt kollektive Rechtsschutzmöglichkeiten (Sammelklagen) gegen Versicherer bei unzulässigen Praktiken.",
+      "stelle": "Fehler 4: Gesundheitsfragen zu locker behandeln",
       "beleg": ""
     }
   ],

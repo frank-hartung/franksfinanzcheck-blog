@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
   "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
-  "erzeugt": "2026-12-17 11:19 UTC",
+  "erzeugt": "2026-12-18 10:45 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 48,
+    "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 49,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": -3
+    "restlaufzeit": -4
   },
   "geo": {
     "punkte": 6,
@@ -70,14 +70,20 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Artikel nennt keine Marktdaten zur Versicherungslücke; laut VZBV sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren wie Hochwasser und Starkregen versichert.",
-      "stelle": "Warum Elementarschutz heute so wichtig ist?",
+      "text": "Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes. Laut VZBV sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren wie Hochwasser und Starkregen versichert.",
+      "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Es fehlt der Hinweis auf den Regulierungsrahmen zur im Koalitionsvertrag angekündigten Weiterentwicklung der Elementarschadenversicherung, was für die langfristige Planung relevant ist.",
-      "stelle": "Warum Elementarschutz heute so wichtig ist?",
+      "text": "Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen; der VZBV verweist auf die im Koalitionsvertrag angekündigte Weiterentwicklung der Elementarschadenversicherung.",
+      "stelle": "Elementarschutz ist oft ein extra Baustein.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Begründung für das Risiko bleibt vage. Die Fundstelle präzisiert, dass das finanzielle Risiko für Eigentümer durch die Klimakrise und die Zunahme von Extremwetter konkret wächst.",
+      "stelle": "Genau deshalb sollte Elementarschutz nicht als Luxus wirken, sondern als nüchterne Risiko-Frage.",
       "beleg": ""
     }
   ],

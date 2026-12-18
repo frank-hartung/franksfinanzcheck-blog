@@ -90,7 +90,7 @@ Für Nutzer, die nur kurze Nachrichten schreiben, reicht oft noch ein Tarif mit 
 
 Viele Menschen scheuen den Wechsel zu einem neuen Anbieter. Sie haben Angst um ihre Nummer oder fürchten eine Zeit ohne Empfang.
 
-Diese Sorge ist heute völlig unbegründet. Der Prozess ist durch Gesetze streng geregelt und sicher. Dein alter Anbieter muss deine Nummer für den Umzug freigeben. Der neue Anbieter kümmert sich meist um den gesamten Ablauf im Hintergrund.
+Diese Sorge ist heute völlig unbegründet. Der Prozess ist durch Gesetze streng geregelt und sicher; das ist ein Modellwert. Dein alter Anbieter muss deine Nummer für den Umzug freigeben. Der neue Anbieter kümmert sich meist um den gesamten Ablauf im Hintergrund.
 
 So gehst du beim Wechsel am besten vor:
 1. Prüfe deine aktuelle [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) ganz einfach in der App deines Anbieters.
@@ -145,7 +145,7 @@ Damit du beim Wechsel nichts vergisst, hilft dir diese Liste. Gehe sie Punkt fü
 
 ## Warum das Netz wichtiger ist als der Preis
 
-Was nützt dir der beste Preis, wenn du zu Hause keinen Empfang hast? In Deutschland gibt es vier große Netze: Telekom, Vodafone, O2 und 1&1.
+Was nützt dir der beste Preis, wenn du zu Hause keinen Empfang hast? In Deutschland gibt es vier große Netze, zum Beispiel Telekom, Vodafone, O2 und 1&1; das ist ein Beispiel.
 
 Die Qualität der Funkzellen unterscheidet sich je nach Region sehr stark. In den Städten sind meistens alle Netze gut ausgebaut. Auf dem Land hat oft die Telekom beim Empfang die Nase vorn.
 

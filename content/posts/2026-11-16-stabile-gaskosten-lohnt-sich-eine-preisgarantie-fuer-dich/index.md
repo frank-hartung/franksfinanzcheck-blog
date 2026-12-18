@@ -4,8 +4,9 @@ description: "Wie viel Planungssicherheit bietet die Gaspreisgarantie? Lies nach
 kurzantwort: Eine Preisgarantie schützt dich vor steigenden Beschaffungskosten und Netzentgelten; Steuern können je nach Vertrag ausgeschlossen sein. Wer frühzeitig handelt, kann sich aktuelle Konditionen für die kommenden Jahre sichern und Planungssicherheit gewinnen.
 date: 2026-12-16T01:34:28Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-12-16T03:00:08Z
-cadence_grund: "faktenfrische: 2a332e023742d72bc9ff (praezision): Neben dem Sonderkündigungsrecht sollten Kunden prüfen, ob Erhöhungen rechtmäßig sind; Gerichte erklärten Preisanpassungen trotz…"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-18 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Heizkosten senken", "Gastarif wechseln", "Gasrechnung prüfen", "Stromkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
@@ -33,7 +34,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 780243fb2a89978a199d954f83acdcd59ee0217a10fb8237671212862b4af068
     geprueft_am: 2026-11-17
-faktencheck: 2026-12-14
+faktencheck: 2026-12-18
 ---
 
 Der Briefkasten klappert. Du ziehst einen Umschlag heraus. Absender: Dein Energieversorger. Oft bedeutet das nichts Gutes für dein Konto.

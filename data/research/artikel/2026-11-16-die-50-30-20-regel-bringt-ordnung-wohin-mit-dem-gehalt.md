@@ -1,11 +1,11 @@
 # Faktenfrische: Die 50-30-20-Regel bringt Ordnung: Wohin mit dem Gehalt?
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-14 21:14 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 10:45 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** frisch geprüft vor 28 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 4 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Wohin mit dem gehalt, 50 30 20 Regel Budget, Kontomodell, Geld einteilen lernen, Die 50-30-20-Regel bringt Ordnung, Die 50 30 20 Regel bringt Ordnung, 50-30-20-Regel, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
@@ -34,10 +34,13 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (groq:openai/gpt-oss-120b)
 
-- **praezision** – Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien oder einer Vergleichsmetrik.
-- **luecke** – Die 60-Prozent-Schwelle für Fixkosten wird als pauschale Faustregel ohne Quellenbeleg oder Datengrundlage angeführt.
+- **luecke** – In einem Rechenbeispiel fließen 50 % des Einkommens in lebensnotwendige Ausgaben.
+- **luecke** – Die Methode teilt das Geld in drei klare Bereiche auf: Fixkosten, Wünsche und Sparen.
+- **luecke** – Faustregel: Wenn deine Fixkosten dauerhaft mehr als 60 % deines Nettoeinkommens fressen, besteht dringender Handlungsbedarf bei deinen Verträgen.
+- **praezision** – Ein automatisiertes System hilft dabei, das Geld einteilen lernen dauerhaft umzusetzen.
+- **luecke** – Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
 ## Offene GEO-Punkte
 
