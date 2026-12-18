@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T11:03:13Z",
+  "generated_at": "2026-12-18T11:29:15Z",
   "modus": "live",
   "commit": null,
   "kapazitaet": {
@@ -8,25 +8,25 @@
     "basis": "2026-12-18",
     "projiziert": false,
     "artikel": 174,
-    "faellig": 21,
-    "ueberfaellig": 12,
+    "faellig": 19,
+    "ueberfaellig": 11,
     "ueberfaellig_max_tage": 4,
     "naechste_frist": {
       "slug": "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
       "frist": "2026-12-19",
       "restlaufzeit": 1
     },
-    "budget": 21,
+    "budget": 19,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 21.0,
+    "kapazitaet_je_tag": 19.0,
     "bedarf_je_tag": 4.178,
     "bedarf_je_woche": 29.2,
-    "deckung_prozent": 502.7,
+    "deckung_prozent": 454.8,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 12,
+    "verletzungen_alt": 11,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -104,15 +104,6 @@
         "folgeprüfung": false
       },
       {
-        "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
-        "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
-        "frist": "2026-12-14",
-        "tag": "2026-12-18",
-        "tage_zu_spaet": 4,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
         "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
         "titel": "Kostenloses Girokonto ohne Gebühren finden",
         "frist": "2026-12-15",
@@ -153,13 +144,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 12
+      "rueckstand_verletzungen": 11
     },
     "sockel": 12,
-    "empfohlenes_budget": 21,
+    "empfohlenes_budget": 19,
     "empfehlung_erreicht": true,
     "hartes_limit": 23,
-    "spitze_geprueft": 51
+    "spitze_geprueft": 50
   },
   "ursachen": [
     {
@@ -220,11 +211,10 @@
       "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
       "artikel": [
         "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
-        "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
         "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
         "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
       ],
-      "anzahl": 4
+      "anzahl": 3
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -263,16 +253,16 @@
     }
   ],
   "befundlage": {
-    "offen": 429,
-    "seiten": 99,
-    "live_befunde": 114,
+    "offen": 442,
+    "seiten": 101,
+    "live_befunde": 118,
     "live_seiten": 40,
-    "ueberholt": 211,
+    "ueberholt": 217,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 49,
     "frist_tage": 14,
-    "ueber_frist": 191,
+    "ueber_frist": 192,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
@@ -308,7 +298,7 @@
       "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": 2,
       "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 1,
       "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": 12,
-      "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": 1,
+      "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": 5,
       "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 5,
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
       "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3,
@@ -683,7 +673,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": {
@@ -1991,7 +1981,7 @@
       ]
     },
     "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": {
-      "sha256": "29f62a1e72fb599cbd643093f6f85c41bed9d816b6f13f3ada093212852dcd8e",
+      "sha256": "40038abbe3b3fe85b0a9fe7f526a61689520e34c8806891f4dcf0ee758b34f9b",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2002,22 +1992,16 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-14",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-02-01",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
-        {
-          "check": "F1-faktenfrische",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
-        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "b1a7022065cbd04a0da2 (luecke): Die Grundversorgung ist gesetzlich geregelt. Jeder Haushalt bekommt dort Gas."
+          "detail": "3d7a8571394455828972 (praezision): Die Aufforderung zur Klärung der Vertragsart ist für viele Leser eine Hürde, da laut Gutachten 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht kennen.; 66b86a915dfbf0cbd0b4 (luecke): Die als Beleg genannte Seite der Bundesnetzagentur ist eine allgemeine Themenübersicht und belegt keine konkreten Preis-Trends oder die Paus"
         }
       ]
     },
