@@ -171,7 +171,7 @@ Auch das Ziel selbst bietet Sparpotenzial. Muss es die bekannte Kanaren‑Insel 
 
 Oder ist ein Ziel auf dem Festland im Winter genauso reizvoll? Oft sind weniger bekannte Orte deutlich günstiger. Dort sind auch die Lebenshaltungskosten vor Ort niedriger. Das schont dein gesamtes Budget und nicht nur den Posten für den Flug.
 
-**Für deinen nächsten Check:** Vergleiche Abflug und Rückkehr als Paar. Ein günstiger Hinflug nützt wenig, wenn der passende Rückflug nur mit einem teuren zusätzlichen Urlaubstag zu haben ist.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Vergleiche Abflug und Rückkehr als Paar. Ein günstiger Hinflug nützt wenig, wenn der passende Rückflug nur mit einem teuren zusätzlichen Urlaubstag zu haben ist.
 
 **Weiterlesen:** [Ratgeber Mietwagen](../../pillar/mietwagen/) · [Flugverspätung Entschädigung](../../posts/2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck/) **Lesetipp:** [Urlaub sparen](../../posts/2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen/): Budget, Buchung und Kosten im Blick · [Strategisch sparen](../../posts/2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen/)
 

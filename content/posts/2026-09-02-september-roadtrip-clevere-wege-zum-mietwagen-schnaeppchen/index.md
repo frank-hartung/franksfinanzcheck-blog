@@ -173,7 +173,7 @@ Eine Grundreinigung musst du meist nicht bezahlen. Bei starkem Schmutz, etwa vie
 **Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Vergleiche zwei Abholstationen für dieselbe Route. Ein günstigerer Tagespreis kann durch längere Anfahrt oder einen Aufschlag für die Rückgabe an einem anderen Ort verloren gehen.
 
 **Weiterlesen:** [Ratgeber Mietwagen](../../pillar/mietwagen/) · [Campingurlaub planen](../../posts/2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust/)
-**Lesetipp:** Mietwagen ohne Kautionsfallen: So sparst du im Urlaub
+**Lesetipp:** [Mietwagen ohne Kautionsfallen](../../posts/2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub/): So sparst du im Urlaub
 
 ## Fazit: September-Roadtrip – Clevere Wege zum Mietwagen-Schnäppchen
 
@@ -196,7 +196,7 @@ Es gibt Anbieter, die eine Buchung via Lastschrift oder PayPal ermöglichen. Die
 ### Sind Kindersitze im Mietpreis enthalten?
 Nein, Kindersitze oder Sitzerhöhungen buchst du fast immer als Extra dazu und zahlst dafür eine tägliche Gebühr. Bei längeren Reisen kann es sich lohnen, einen eigenen Sitz mitzubringen oder vor Ort günstig zu erwerben. Manche Fluggesellschaften transportieren Kindersitze zudem kostenlos als Sperrgepäck.
 
-Gute Vorbereitung macht die Fahrt durch malerische Landschaften zum reinen Vergnügen, und das Budget bleibt entspannt. Genieße die Freiheit auf vier Rädern und mach deinen nächsten Trip zu einem unvergesslichen Erlebnis.
+Gute Vorbereitung macht die Fahrt durch malerische Landschaften zum reinen Vergnügen, und das Budget bleibt entspannt. Genieße die Freiheit auf vier Rädern und mach [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Trip zu einem unvergesslichen Erlebnis.
 
 ---
 

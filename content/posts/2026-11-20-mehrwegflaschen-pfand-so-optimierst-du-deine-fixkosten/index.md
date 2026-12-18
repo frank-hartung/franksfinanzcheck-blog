@@ -191,7 +191,7 @@ Ein funktionierendes System braucht Struktur. Nutze diese Liste, um deinen Umgan
 
 Wenn du mehr als zwei Fragen mit "Nein" beantwortest, gibt es Verbesserungspotenzial. Schon kleine [Änderungen](../../posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/) in deinem Verhalten können die Haushaltskasse entlasten.
 
-Es geht nicht um Verzicht. Es geht um Effizienz. Wer clever einkauft und konsequent zurückgibt, hat mehr Geld für die schönen Dinge im Leben.
+Es geht nicht um Verzicht. Es geht um Effizienz. Wer clever einkauft und konsequent zurückgibt, hat [mehr Geld](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) für die schönen Dinge im Leben.
 
 ## Warum ist Mehrweg besser als Einweg?
 

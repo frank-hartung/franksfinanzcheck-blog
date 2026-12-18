@@ -102,7 +102,7 @@ Damit du beim Wechsel alles richtig machst, hilft eine strukturierte Vorgehenswe
 **So gehst du vor:**
 
 1. **Ist-Zustand prüfen:** Schau in deine letzte Abrechnung. Wie hoch war dein Jahresverbrauch in Kilowattstunden (kWh)?
-2. **Laufzeit checken:** Wann endet dein aktueller Vertrag? Notiere dir die Kündigungsfrist.
+2. **Laufzeit checken:** Wann endet dein aktueller Vertrag? Notiere dir die [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/).
 3. **Vergleich starten:** Nutze Vergleichsportale und achte auf Tarife mit einer Preisgarantie von mindestens 12 Monaten; das ist ein Modellwert.
 4. **Konditionen rechnen:** Vergleiche den Arbeitspreis (pro kWh) und den Grundpreis (pro Monat). Ignoriere Einmalboni für einen Moment, um den echten Preis zu sehen.
 5. **Wechsel beauftragen:** Wenn die Rechnung stimmt, schließe den neuen Vertrag ab. Der neue Anbieter kündigt meist für dich beim alten Versorger.

@@ -267,3 +267,4 @@
 {"ts": "2026-12-18T19:00:49Z", "module": "fix_linebreaks", "action": "apply", "input": {"files": 176}, "output": {"changes": 40}, "status": "ok", "critical": false, "commit": null}
 {"ts": "2026-12-18T19:02:38Z", "module": "fix_spaces", "action": "apply", "input": {"files": 176}, "output": {"fixes": 23}, "status": "ok", "critical": false, "commit": null}
 {"ts": "2026-12-18T19:04:34Z", "module": "pinterest_pin_text_sync", "action": "apply", "input": {"posts": 170}, "output": {"changed": 2}, "status": "ok", "critical": false, "commit": null}
+{"ts": "2026-12-18T19:22:28Z", "module": "affiliate_profi_check", "action": "fix", "input": {}, "output": {"problems": 0, "fixed": 2}, "status": "ok", "critical": false, "commit": null}
