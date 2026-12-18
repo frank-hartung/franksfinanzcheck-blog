@@ -8,7 +8,7 @@ _Stand 2026-12-18 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 |---|---|
 | Offene Befunde | 526 |
 | Seiten betroffen | 109 (davon live: 47) |
-| Text seit dem Befund geändert | 268 |
+| Text seit dem Befund geändert | 271 |
 | Altbestand ohne Fassungs-Hash | 15 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
 | Entfallen (Beitrag entfernt, s. data/faktenfrische_entfernt.yaml) | 3 |
@@ -35,7 +35,7 @@ _Stand 2026-12-18 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 283 von 526 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 286 von 526 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -1679,6 +1679,22 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7a107ad437625be465e
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a87bd7a8a9183fe6ca00 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
+### `2026-12-18-finanzielle-freiheit` · nicht im Live-Bestand · 3 Befund(e)
+
+Seite: `2026-12-18-finanzielle-freiheit`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `9243b41c48d1048ff7ad` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Aussage, dass 2026 Banken wieder attraktive Konditionen für Parkgeld bieten. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468) |
+| `cbd93fd6504f85007c4d` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Aussage, dass Automatisierung der wichtigste Hebel ist. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132) |
+| `ed934c3319467b6b5055` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Empfehlung, ein Tagesgeldkonto sei die ideale Wahl. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9243b41c48d1048ff7ad --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden cbd93fd6504f85007c4d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ed934c3319467b6b5055 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
 ### `2026-10-28-dsl-und-internet-flat-guenstig-sichern` · nicht im Live-Bestand · 7 Befund(e)
 
 Seite: `2026-10-28-dsl-und-internet-flat-guenstig-sichern`
@@ -2133,22 +2149,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 19c3c824035b2992602
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1ace15df29a6200af3c1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a8593c58b97ad189fea6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e949cf6be78cc65019dc --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-18-finanzielle-freiheit` · nicht im Live-Bestand · 3 Befund(e)
-
-Seite: `2026-12-18-finanzielle-freiheit`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `9243b41c48d1048ff7ad` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Aussage, dass 2026 Banken wieder attraktive Konditionen für Parkgeld bieten. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468) |
-| `cbd93fd6504f85007c4d` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Aussage, dass Automatisierung der wichtigste Hebel ist. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132) |
-| `ed934c3319467b6b5055` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Empfehlung, ein Tagesgeldkonto sei die ideale Wahl. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9243b41c48d1048ff7ad --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden cbd93fd6504f85007c4d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ed934c3319467b6b5055 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub` · nicht im Live-Bestand · 3 Befund(e)
