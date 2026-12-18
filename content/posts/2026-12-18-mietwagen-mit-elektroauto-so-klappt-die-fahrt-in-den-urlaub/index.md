@@ -22,6 +22,8 @@ Ein E‑Auto kann die Kosten senken, die Umwelt schonen und das Fahrgefühl ver�
 Doch nur ein genauer Blick auf Vertrag, Ladeinfrastruktur und versteckte Gebühren verhindert unangenehme Überraschungen.  
 Lass uns Schritt für Schritt durchgehen, wie du die Fahrt mit einem Elektro‑Mietwagen sicher planst.
 
+**Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+
 ## E‑Auto Mietwagen – Vorteile im Überblick
 
 Ein Elektro‑Mietwagen bietet mehr als nur ein leises Fahrgeräusch.  
