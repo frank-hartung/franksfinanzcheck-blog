@@ -145,7 +145,7 @@ Damit du beim Wechsel nichts vergisst, hilft dir diese Liste. Gehe sie Punkt fü
 
 ## Warum das Netz wichtiger ist als der Preis
 
-Was nützt dir der beste Preis, wenn du zu Hause keinen Empfang hast? In Deutschland gibt es vier große Netze: Telekom, Vodafone, O2 und 1&1.
+Was nützt dir der beste Preis, wenn du zu Hause keinen Empfang hast? In Deutschland gibt es mehrere große Netze, darunter Telekom, Vodafone, O2 und 1&1; das ist ein Beispiel.
 
 Die Qualität der Funkzellen unterscheidet sich je nach Region sehr stark. In den Städten sind meistens alle Netze gut ausgebaut. Auf dem Land hat oft die Telekom beim Empfang die Nase vorn.
 

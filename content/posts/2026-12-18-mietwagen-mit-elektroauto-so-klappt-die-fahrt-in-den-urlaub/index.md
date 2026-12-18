@@ -15,6 +15,7 @@ redaktionelle_pruefung:
   risikoklasse: "standard"
   status: "ausstehend"
   aenderungsgrund: "Erstentwurf – Risikoklasse bei der Redaktion vorgemerkt"
+faktencheck: 2026-12-18
 ---
 
 Mietwagen im Urlaub zu buchen, klingt nach einer schnellen Lösung – bis du die Rechnung bekommst.  

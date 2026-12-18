@@ -87,7 +87,7 @@ Das Hotel stellt meist den größten Ausgabenposten dar. Überlege dir Alternati
 Hier sind konkrete **Sparurlaub Tipps** für deinen Alltag vor Ort:
 * Nutze lokale Supermärkte statt kleiner Kioske in Strandnähe.
 * Kaufe eine lokale SIM-Karte für dein mobiles Internet.
-* Nutze öffentliche Verkehrsmittel statt teurer Taxis.
+* Nutze öffentliche Verkehrsmittel statt teurer Taxis, wenn die Preise transparent sind.
 * Suche nach kostenlosen Aktivitäten wie Museen mit Gratis-Tagen.
 
 **Faustregel:** Plane pro Tag eine feste Summe für Verpflegung ein und nimm diesen Betrag bar mit. Wenn das Geld für den Tag aufgebraucht ist, bleibt die Geldbörse zu. Das verhindert unkontrolliertes Ausgeben.

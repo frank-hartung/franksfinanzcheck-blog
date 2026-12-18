@@ -8,8 +8,8 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**114 offene Live-Befunde auf 40 Artikeln.** Für **32** gibt es frühere Entscheidungen zu diesem Befund;
-die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **82** Befunde haben keine frühere aktive Entscheidung.
+**118 offene Live-Befunde auf 40 Artikeln.** Für **32** gibt es frühere Entscheidungen zu diesem Befund;
+die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **86** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
 `data/faktenfrische_entscheidungen.yaml`, dem Scorecard-Siegel und den heutigen Artikeln.
@@ -83,7 +83,11 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `f4d56a75ae2d0043e372` · `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` · Preisgarantie‑Definitionen (Voll‑ vs. Nettopreisgarantie) ohne klare Quellenangabe
 - `f51de60f63472dd2c3dc` · `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` · Behauptung, dass Neukunden‑Boni meist nur im ersten Jahr gelten und danach die Preise stark steigen
 - `f93c9b2ca81b485fbc4a` · `2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar` · Die Relevanz der Aufklärung ist hoch, da laut vzbv-Gutachten 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sonderverträgen nicht kennen.
+- `3d7a8571394455828972` · `2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem` · Die Aufforderung zur Klärung der Vertragsart ist für viele Leser eine Hürde, da laut Gutachten 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht kennen.
+- `66b86a915dfbf0cbd0b4` · `2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem` · Die als Beleg genannte Seite der Bundesnetzagentur ist eine allgemeine Themenübersicht und belegt keine konkreten Preis-Trends oder die Pauschale, dass Grundversorgungstarife teurer sind.
 - `b1a7022065cbd04a0da2` · `2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem` · Die Grundversorgung ist gesetzlich geregelt. Jeder Haushalt bekommt dort Gas.
+- `b773c4f38a8bff927592` · `2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem` · Eine Preisgarantie bietet keinen absoluten Schutz vor einseitiger Beendigung der Belieferung, wie aktuelle Verfahren gegen Anbieter zeigen, die trotz Garantie die Lieferung einstellen.
+- `c633e5a55e66db2a6b8c` · `2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem` · Es fehlt der Hinweis auf den Regulierungsrahmen für Beschwerden und Schlichtungsverfahren (Schlichtungsstelle Energie), falls der Versorger das Sonderkündigungsrecht verweigert.
 - `44f5c5a9286b731dc6f3` · `2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten` · Seit 2021 gibt es eine neue Skala von A bis G; alte Bezeichnungen wie A+++ wurden abgeschafft.
 - `473ba166be861aa018e8` · `2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten` · Die besten Tarife findest du über unseren Partner‑Vergleich.
 - `567db5c17f67e9e010a9` · `2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten` · Der Strompreis liegt bei 0,40 € pro kWh.
@@ -1246,15 +1250,51 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem`
 
-- Offene Live-Befunde: **1**
+- Offene Live-Befunde: **5**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
+| `3d7a8571394455828972` | praezision | **neu** | nicht mehr im Text: 49 Prozent | Die Aufforderung zur Klärung der Vertragsart ist für viele Leser eine Hürde, da laut Gutachten 49 Prozent der Haushal… |
+| `66b86a915dfbf0cbd0b4` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Die als Beleg genannte Seite der Bundesnetzagentur ist eine allgemeine Themenübersicht und belegt keine konkreten Pre… |
 | `b1a7022065cbd04a0da2` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Die Grundversorgung ist gesetzlich geregelt. Jeder Haushalt bekommt dort Gas. |
+| `b773c4f38a8bff927592` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Eine Preisgarantie bietet keinen absoluten Schutz vor einseitiger Beendigung der Belieferung, wie aktuelle Verfahren… |
+| `c633e5a55e66db2a6b8c` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Es fehlt der Hinweis auf den Regulierungsrahmen für Beschwerden und Schlichtungsverfahren (Schlichtungsstelle Energie… |
+
+### `3d7a8571394455828972`
+
+**Befund:** Die Aufforderung zur Klärung der Vertragsart ist für viele Leser eine Hürde, da laut Gutachten 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht kennen.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Im heutigen Text nicht mehr vorhanden: 49 Prozent
+
+### `66b86a915dfbf0cbd0b4`
+
+**Befund:** Die als Beleg genannte Seite der Bundesnetzagentur ist eine allgemeine Themenübersicht und belegt keine konkreten Preis-Trends oder die Pauschale, dass Grundversorgungstarife teurer sind.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ### `b1a7022065cbd04a0da2`
 
 **Befund:** Die Grundversorgung ist gesetzlich geregelt. Jeder Haushalt bekommt dort Gas.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `b773c4f38a8bff927592`
+
+**Befund:** Eine Preisgarantie bietet keinen absoluten Schutz vor einseitiger Beendigung der Belieferung, wie aktuelle Verfahren gegen Anbieter zeigen, die trotz Garantie die Lieferung einstellen.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `c633e5a55e66db2a6b8c`
+
+**Befund:** Es fehlt der Hinweis auf den Regulierungsrahmen für Beschwerden und Schlichtungsverfahren (Schlichtungsstelle Energie), falls der Versorger das Sonderkündigungsrecht verweigert.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
@@ -1588,7 +1628,11 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden eba3aa50dc083b67f7e
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f4d56a75ae2d0043e372 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f51de60f63472dd2c3dc --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f93c9b2ca81b485fbc4a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3d7a8571394455828972 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 66b86a915dfbf0cbd0b4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b1a7022065cbd04a0da2 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b773c4f38a8bff927592 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c633e5a55e66db2a6b8c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 44f5c5a9286b731dc6f3 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 473ba166be861aa018e8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 567db5c17f67e9e010a9 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"

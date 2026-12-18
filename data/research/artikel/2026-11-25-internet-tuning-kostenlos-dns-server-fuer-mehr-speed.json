@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed",
   "titel": "Internet tuning kostenlos: DNS-Server für mehr Speed",
-  "erzeugt": "2026-12-14 21:16 UTC",
+  "erzeugt": "2026-12-18 11:08 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "standard",
-    "grund": "frisch geprüft vor 19 Tagen (Intervall 90 Tage)",
-    "alter_tage": 19,
+    "grund": "frisch geprüft vor 4 Tagen (Intervall 90 Tage)",
+    "alter_tage": 4,
     "intervall": 90,
-    "frist": "2027-02-23",
-    "restlaufzeit": 71
+    "frist": "2027-03-14",
+    "restlaufzeit": 86
   },
   "geo": {
     "punkte": 4,
@@ -42,42 +42,82 @@
       "herausgeber": "Bundesnetzagentur",
       "rang": 1,
       "zitierbar": true
+    },
+    {
+      "titel": "heise+ | E-Auto als Stromspeicher: Ein Blick auf Wallboxen für V2G und V2H",
+      "url": "https://www.heise.de/ratgeber/E-Auto-als-Stromspeicher-Ein-Blick-auf-Wallboxen-fuer-V2G-und-V2H-11488335.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "datum": "2026-12-18T10:30",
+      "quelle": "heise online",
+      "kanal": "rss",
+      "auszug": "Neue Vorgaben ab 2027, AC oder DC und erste V2G-Tarife: Wir erklären, welche Wallbox zu welchem E-Auto passt und welche Einschränkungen weiterhin bestehen.",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "heise online",
+      "rang": 3,
+      "zitierbar": true
+    },
+    {
+      "titel": "Mobilfunk: Bundesnetzagentur will 5G-Auktion nicht wiederholen",
+      "url": "https://www.heise.de/news/5G-Auktion-Bundesnetzagentur-legt-Entwurf-fuer-rechtskonforme-Vergabe-vor-11565078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "datum": "2026-12-17T18:16",
+      "quelle": "heise online",
+      "kanal": "rss",
+      "auszug": "Wegen Mauscheleien waren die Vergaberegeln der 5G-Auktion von 2019 rechtswidrig. Nun legt die Bundesnetzagentur einen Entwurf vor, wie sie das heilen will.",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "heise online",
+      "rang": 3,
+      "zitierbar": true
+    },
+    {
+      "titel": "Vollausbaurecht kommt: Was die TKG-Änderung für Mieter und Netzbetreiber bringt",
+      "url": "https://www.heise.de/meinung/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11565853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "datum": "2026-12-17T15:58",
+      "quelle": "heise online",
+      "kanal": "rss",
+      "auszug": "Der Bundestag hat die TKG-Novelle beschlossen, der Glasfaserausbau könnte nun schneller werden. Richtig so, meint Falk Steiner – doch die Gretchenfrage bleibt.",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "heise online",
+      "rang": 3,
+      "zitierbar": false
+    },
+    {
+      "titel": "Bundestag beschließt TKG-Novelle: Vorrang für Funkmasten, Bahn und Glasfaser",
+      "url": "https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "datum": "2026-12-17T14:33",
+      "quelle": "heise online",
+      "kanal": "rss",
+      "auszug": "Das Parlament schärft den TKG-Entwurf nach: Es pocht auf die Kupfer-Glas-Migration, vorrangigen Strom für Funkmasten, Bahn-Pflichten und ein Ausbau-Dashboard.",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "heise online",
+      "rang": 3,
+      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Artikel thematisiert Performance-Probleme der Anbieter, lässt aber den regulatorischen Rahmen der Unternehmenspflichten gemäß Bundesnetzagentur unerwähnt.",
-      "stelle": "Oft liegt das Problem nicht an deiner Leitung selbst. Dein Anbieter nutzt meist einen trägen Standard-Server für die Adresssuche.",
-      "beleg": ""
+      "text": "Alle genannten Dienste sind (nach aktuellem Stand) kostenlos; das ist ein Hinweis, keine Garantie.",
+      "stelle": "Alle genannten Dienste sind (nach aktuellem Stand) kostenlos; das ist ein Hinweis, keine Garantie.",
+      "beleg": "https://www.heise.de/ratgeber/E-Auto-als-Stromspeicher-Ein-Blick-auf-Wallboxen-fuer-V2G-und-V2H-11488335.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
     },
     {
       "typ": "praezision",
-      "text": "Das Versprechen einer schnelleren Reaktion differenziert nicht zwischen der Software-Latenz (DNS) und der regulatorisch definierten Breitbandversorgung.",
-      "stelle": "In wenigen Minuten reagiert dein Internet spürbar flinker.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Bei der Erörterung von Sicherheit und Phishing fehlt der Bezug zur staatlich überwachten Technik- und Produktsicherheit oder der Öffentlichen Sicherheit.",
-      "stelle": "Sicherheit im Netz betrifft jeden privaten Nutzer. Kriminelle locken dich oft auf gefälschte Webseiten.",
-      "beleg": ""
+      "text": "Wähle Cloudflare, wenn du maximal schneller surfen willst.",
+      "stelle": "Wähle Cloudflare, wenn du maximal **schneller surfen** willst.",
+      "beleg": "https://www.heise.de/meinung/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11565853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
       "typ": "praezision",
-      "text": "Die Einstufung 'Extrem schnell' für Cloudflare ist ein Superlativ ohne messbare Datenbasis; hier ist eine eigene Messung statt eines Pauschalurteils erforderlich.",
-      "stelle": "| Cloudflare | 1.1.1.1 | Speed | Extrem schnell, Fokus auf Privatsphäre |",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
-    },
-    {
-      "typ": "luecke",
-      "text": "Der Ratgeber empfiehlt bei Performance-Problemen den Anbieterwechsel, lässt aber den gesetzlichen Anspruch auf Grundversorgung unerwähnt.",
-      "stelle": "Falls dein Anschluss trotz Tuning langsam bleibt, liegt es oft am Basistarif. Vergleiche dann deine Fixkosten für den Anschluss.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+      "text": "Die besten kostenlosen DNS-Anbieter im Vergleich",
+      "stelle": "## Die besten kostenlosen DNS-Anbieter im Vergleich",
+      "beleg": "https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
   ],
   "fehler": [],
-  "fassung_sha256": "0d2f09c999e4775dd37b3041056682a6d59e285db6993cb8d5536470185db40d",
-  "text_sha256": "1c0ff9c3a501aeb151a67e7fc7126443738a95cb235ea67f2efcb57d7c695b49",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
+  "fassung_sha256": "73a3bc600190f8bd1c5eead5d8889463ed4b989e6e167963607066d82cffc789",
+  "text_sha256": "f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5",
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
 }

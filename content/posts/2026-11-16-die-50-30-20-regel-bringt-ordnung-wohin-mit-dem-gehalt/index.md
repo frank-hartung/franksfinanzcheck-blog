@@ -4,8 +4,9 @@ description: "Wohin mit dem gehalt: Teile dein Gehalt erst nach Abzug unvermeidb
 kurzantwort: "Die Methode teilt das Geld in drei klare Bereiche auf: Fixkosten, Wünsche und Sparen. Ein automatisiertes System hilft dabei, das geld einteilen lernen dauerhaft umzusetzen. Regelmäßige Vertragschecks senken die Fixlast und erhöhen den Spielraum für Wünsche."
 date: 2026-12-16T01:34:28Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-12-16T03:00:08Z
-cadence_grund: "faktenfrische: 2d1ad5d25bcd65c8d97e (praezision): Unbelegter Superlativ ('Die besten Tarife') ohne Nennung von Auswahlkriterien oder einer Vergleichsmetrik.; 30d4af7eef58e74bd3b…"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-18 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Budget planen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
@@ -33,7 +34,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: dfc496f42fdbf21a8b4ab765b1903f0d005377b75997361a02e326d8bb91d5b1
     geprueft_am: 2026-11-17
-faktencheck: 2026-12-14
+faktencheck: 2026-12-18
 ---
 
 Stell dir einen beispielhaften Haushalt vor. Das monatliche Nettoeinkommen liegt in diesem Modellfall bei 2.500 €. Jeden Monat stellt sich nach dem Geldeingang die gleiche Frage: **Wohin mit dem Gehalt?** Trotz eines soliden Einkommens ist das Konto am Ende des Monats oft leer.

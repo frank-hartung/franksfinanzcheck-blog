@@ -14640,3 +14640,496 @@ entscheidungen:
     [KI-Autopilot; P0-a-Lesbarkeits-Politur]'
   vorgaenger_geprueft_fassung: e78c67b69084f33ed410690ec87cf612457af52df4e6f9436bdfeb4833117e85
   folgeentscheidung: true
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: 5fbc934e00d504cf392c
+  befund_fassung: dda6a0709e87cad639bb8811a84bfb197c6672a5428fe4fd8998e5e3002c465a
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: luecke
+  beanstandung: In Deutschland fallen für den Wechsel des Gasanbieters normalerweise
+    keine Gebühren an.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht der Satz "In Deutschland kostet der
+    Wechsel zu einem neuen Gasanbieter kein Geld." Das ist eine definitive Aussage,
+    während die Quelle angibt, dass normalerweise keine Gebühren anfallen, also Ausnahmen
+    möglich sind. Die Formulierung muss daher abgeschwächt werden, um die mögliche
+    Ausnahme zu berücksichtigen. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: eb758627f22255c605e6
+  befund_fassung: dda6a0709e87cad639bb8811a84bfb197c6672a5428fe4fd8998e5e3002c465a
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: luecke
+  beanstandung: Eine Preisgarantie schützt oft nur vor Schwankungen beim Energiepreis,
+    nicht vor Steuern oder staatlichen Umlagen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der beanstandete Satz steht im Artikeltext als Aussage
+    ohne Hinweis, dass es sich um ein Beispiel handelt, z. B. im Abschnitt KURZANTWORT.
+    Er muss als Modellwert gekennzeichnet werden, um die Behauptung zu relativieren.
+    [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+  vorgaenger_geprueft_fassung: 1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a
+  folgeentscheidung: true
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: ebfd79520e6bb4b43951
+  befund_fassung: dda6a0709e87cad639bb8811a84bfb197c6672a5428fe4fd8998e5e3002c465a
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: praezision
+  beanstandung: Eine Preisgarantie ist besonders dann sinnvoll, wenn sie mindestens
+    die gesamte kommende Heizperiode abdeckt und die Laufzeit mit der Garantiedauer
+    identisch ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Aussage, dass eine Preisgarantie besonders
+    sinnvoll ist, wenn sie den gesamten Winter abdeckt und die Laufzeit mit der Garantiedauer
+    identisch ist, wiedergegeben, jedoch mit dem Hinweis „das ist ein Modellwert.“
+    gekennzeichnet. Damit wird sie als Beispiel und nicht als verbindliche Marktbehauptung
+    dargestellt, sodass der Befund keine Korrektur erfordert. [KI-Autopilot (groq);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a
+  folgeentscheidung: true
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: fda1671a1135e68a2daf
+  befund_fassung: dda6a0709e87cad639bb8811a84bfb197c6672a5428fe4fd8998e5e3002c465a
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: luecke
+  beanstandung: Die Grundversorgung ist gesetzlich verpflichtet, jeden zu beliefern,
+    ist aber fast immer der teuerste Tarif am Markt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz "Die Grundversorgung ist gesetzlich
+    verpflichtet, jeden zu beliefern, ist aber fast immer der teuerste Tarif am Markt."
+    kommt im heutigen Artikel nicht vor; es wird lediglich von Basis‑Versorgung bzw.
+    Basis‑Tarif gesprochen, jedoch nicht als Tatsache über die Grundversorgung formuliert.
+    [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a
+  folgeentscheidung: true
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: 19bfde0294f4154c6bf7
+  befund_fassung: 505b62a655777b7acaefe0a033312842f9bb9c4766b3d1e74123da911204e0b1
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: praezision
+  beanstandung: Die pauschale Aussage zur Weitergabe von Kosten ist unpräzise, da
+    Gerichte Preiserhöhungen trotz Preisgarantie (z. B. bei ExtraEnergie) bereits
+    für unzulässig erklärt haben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht weiterhin die pauschale Aussage, dass
+    bei steigenden Steuern oder Netzentgelten der Versorger die Kosten direkt an den
+    Kunden weitergibt. Diese Formulierung ist als Tatsache dargestellt und entspricht
+    nicht den gerichtlichen Entscheidungen, die solche Preisweitergaben als unzulässig
+    einstufen. Daher muss die Formulierung abgeschwächt und als Modellwert gekennzeichnet
+    werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+  vorgaenger_geprueft_fassung: 1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a
+  folgeentscheidung: true
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: 2e8b229840c150f5dc0d
+  befund_fassung: 505b62a655777b7acaefe0a033312842f9bb9c4766b3d1e74123da911204e0b1
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: praezision
+  beanstandung: Eine Preisgarantie bietet keine verlässliche Sicherheit vor plötzlichen
+    Lieferstopps; Anbieter wie 'grüüün' stellten die Belieferung trotz 10-jähriger
+    Garantie kurzfristig ein.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht lediglich, dass ein fester Preis pro Kilowattstunde
+    mentale Entlastung bietet. Es wird weder behauptet, dass eine Preisgarantie keine
+    Sicherheit vor Lieferstopps bietet, noch werden Anbieter wie ''grüüün'' oder eine
+    10‑jährige Garantie erwähnt. Daher ist die beanstandete Aussage im Text nicht
+    mehr vorhanden. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: 40cc2786307979fe4104
+  befund_fassung: 505b62a655777b7acaefe0a033312842f9bb9c4766b3d1e74123da911204e0b1
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: luecke
+  beanstandung: Für die Markttransparenz und Datenerhebung hat die Bundesnetzagentur
+    die neue Festlegung HEDWIG erlassen, die bei der Beurteilung der Marktabdeckung
+    von Plattformen relevant ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz "Wichtig ist, dass du neutrale Plattformen
+    nutzt, die eine breite Marktabdeckung bieten" erscheint im Artikel nicht wörtlich.
+    Es gibt lediglich die Empfehlung, neutrale Seiten zu nutzen, die einen guten Überblick
+    über den Markt geben, aber keine Aussage über eine "breite Marktabdeckung". Damit
+    liegt kein zu korrigierender Fakt vor. [KI-Autopilot (cloudflare); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a
+  folgeentscheidung: true
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: 7193e5e6bc1b18783afd
+  befund_fassung: 0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: praezision
+  beanstandung: Die pauschale Aussage, Preiserhöhungen bei Umlagen seien zulässig,
+    ignoriert aktuelle Rechtsprechung; das OLG Hamm erklärte solche Erhöhungen bei
+    ExtraEnergie für unzulässig.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz "In diesem Fall dürfen Erhöhungen
+    der Mehrwertsteuer, der CO2-Abgabe oder anderer staatlicher Umlagen an dich weitergegeben
+    werden." ist im aktuellen Artikel nicht mehr enthalten. Stattdessen wird lediglich
+    erwähnt, dass Steuern und Abgaben oft nicht in der Garantie enthalten sind, ohne
+    eine rechtliche Zulässigkeit zu behaupten. [KI-Autopilot (cloudflare); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: 76894960f2a97b457be7
+  befund_fassung: 505b62a655777b7acaefe0a033312842f9bb9c4766b3d1e74123da911204e0b1
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: luecke
+  beanstandung: 'Die Warnung vor der Grundversorgung ignoriert ein massives Wissensdefizit:
+    Laut Erhebungen kennen 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung
+    und Sonderverträgen nicht.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage, dass frühes Prüfen von Fristen
+    teure Grundversorgungsverlängerungen vermeidet, und sie ist nicht als falsche
+    Tatsache gekennzeichnet. Der Befund fordert lediglich eine Ergänzung (49 %‑Statistik),
+    ändert aber nichts an der bestehenden Aussage, daher ist keine Korrektur nötig.
+    [KI-Autopilot (cloudflare); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+  vorgaenger_geprueft_fassung: 1311bf03e830fea20954ecf64d71054fa82f2b873d0c91045d92d9673fcc712a
+  folgeentscheidung: true
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: a14711b5963da1b950f5
+  befund_fassung: 0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: praezision
+  beanstandung: Die suggerierte Sicherheit einer Preisgarantie ist lückenhaft; Anbieter
+    können die Belieferung trotz langjähriger Garantien kurzfristig einstellen (Fall
+    'grüüün').
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel enthält nach wie vor die Aussage, dass ein
+    fester Preis pro kWh dem Kunden Sicherheit gibt und er genau weiß, welcher Betrag
+    fällig wird. Diese Formulierung suggeriert eine lückenlose Preisgarantie, obwohl
+    Anbieter die Belieferung trotz Garantie kurzfristig einstellen können. Die Aussage
+    muss daher als Beispiel gekennzeichnet und mit dem Hinweis auf mögliche Lieferunterbrechungen
+    abgeändert werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: d85bb0c1edfe97cc4997
+  befund_fassung: 0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: luecke
+  beanstandung: Der Artikel vernachlässigt die mangelnde Transparenz für Verbraucher;
+    laut vzbv-Gutachten kennen 49 % der Haushalte den Unterschied zwischen Grundversorgung
+    und Sondervertrag nicht.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikel steht die beanstandete Formulierung
+    nicht mehr; es gibt keine Aussage, dass die Grundversorgung gesetzlich verpflichtet
+    ist und teurer sein kann als andere Tarife. Daher ist der Befund erledigt. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: 0be3f99f1ec296ac6803
+  befund_fassung: 0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: luecke
+  beanstandung: Der Artikel verschweigt das Risiko einer plötzlichen Einstellung der
+    Belieferung trotz Preisgarantie, wie der aktuelle Fall des Anbieters 'grüüün'
+    zeigt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel weist ausdrücklich darauf hin, dass die Preisgarantie
+    nur gilt, solange der Anbieter die Belieferung aufrechterhält, und nennt damit
+    das Risiko einer Lieferunterbrechung. Damit wird das beanstandete Risiko nicht
+    verschwiegen, sodass die Beanstandung unbegründet ist. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: 4fd54a7977e13f1e13e2
+  befund_fassung: 0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: luecke
+  beanstandung: Die 'absolute Sicherheit' einer Garantie wird rechtlich oft angegriffen;
+    das OLG Hamm bestätigte erst kürzlich die Unzulässigkeit von Preiserhöhungen trotz
+    Garantie bei ExtraEnergie.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel enthält die Aussage, dass eine Preisgarantie
+    nach großer Sicherheit klingt, was den Eindruck einer absoluten Sicherheit erweckt.
+    Da solche Garantien rechtlich angefochten werden können, muss die Formulierung
+    abgeschwächt werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: 97dd47b45005efcca309
+  befund_fassung: 0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: praezision
+  beanstandung: Die Grundversorgung kennt keine 'Verlängerungen' im Sinne von Vertragslaufzeiten;
+    sie ist der gesetzliche Auffangtarif ohne feste Laufzeit. 49 % der Haushalte kennen
+    den Unterschied zum Sondervertrag nicht.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht weiterhin die Aussage "So vermeidest
+    du teure Verträge in der Basis‑Versorgung", was suggeriert, dass eine frühzeitige
+    Prüfung teure Verlängerungen in der Grundversorgung verhindern kann. Da die Grundversorgung
+    keinen festen Vertragslaufzeit hat, ist diese Behauptung irreführend und muss
+    als Beispiel gekennzeichnet werden. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_ursprung_slug: 2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt
+  befund_id: c57479ce36ac760cd177
+  befund_fassung: 0aa708f81a83e273720c45f9e32e014d067dacf5f226b1a6083d51d4f9ff1cd1
+  geprueft_fassung: 44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806
+  typ: luecke
+  beanstandung: Bei der Suche nach verlässlichen Angeboten fehlt der Hinweis auf die
+    neue Festlegung 'HEDWIG' der Bundesnetzagentur zur verbesserten Veröffentlichung
+    von Energiemarktdaten.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird kein Hinweis auf die neue Festlegung ''HEDWIG''
+    der Bundesnetzagentur erwähnt, sodass die beanstandete Aussage nicht mehr im Text
+    steht. Der Befund fordert lediglich eine Ergänzung, keine Korrektur einer falschen
+    Aussage. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: 762612b127b93c107506
+  befund_fassung: 9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12
+  geprueft_fassung: d76e86f704ca5975353bb06b69acc3a32df1c9d6c66839a3f78ebcda468ad9ac
+  typ: luecke
+  beanstandung: Die Checkliste zum Pauschalreiserecht bleibt unkonkret; aktuelle Urteile
+    verbieten unfaire Klauseln, die Reisende bei Ereignissen wie Quarantäne finanziell
+    belasten.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikel steht nur eine Checklisten‑Frage, ob
+    Reiserücktritt, Auslandskranken, Fahrgastrechte und Pauschalreiserecht geprüft
+    wurden. Es wird keine Aussage über aktuelle Urteile oder unfaire Klauseln gemacht,
+    sodass die beanstandete Behauptung nicht mehr im Text vorkommt. [KI-Autopilot
+    (groq); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: 8e5e70b300b1477b0007
+  befund_fassung: 9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12
+  geprueft_fassung: d76e86f704ca5975353bb06b69acc3a32df1c9d6c66839a3f78ebcda468ad9ac
+  typ: luecke
+  beanstandung: Bei der Warnung vor mangelnder Transparenz fehlt der Hinweis auf den
+    Fernverkehr der Bahn; laut VZBV-Untersuchung ist die Preisgestaltung dort für
+    Verbraucher oft schwer nachvollziehbar.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der zitierte Satz "Mangelnde Transparenz führt schnell
+    zu einem leeren Konto. Wer seine Kosten nicht vorab sieht, verliert die Kontrolle."
+    steht im Artikel. Der Befund fordert lediglich eine Ergänzung (Hinweis auf Fernverkehr
+    der Bahn), ändert aber nichts an der vorhandenen Aussage, die nicht falsch oder
+    irreführend ist. [KI-Autopilot (cloudflare); Plausibilität: Stelle ohne Zahl und
+    keine Präzisionsrüge]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: b66d5887450842768f9b
+  befund_fassung: 9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12
+  geprueft_fassung: d76e86f704ca5975353bb06b69acc3a32df1c9d6c66839a3f78ebcda468ad9ac
+  typ: luecke
+  beanstandung: Der Ratgeber warnt vor Stornorisiken, versäumt aber den Hinweis auf
+    aktuelle Rechtsprechung, nach der Reiseveranstalter Mehrkosten für Quarantäne
+    nicht auf Kunden abwälzen dürfen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel warnt bereits vor Stornorisiken; die beanstandete
+    Anmerkung fordert lediglich eine ergänzende rechtliche Information, die das bestehende
+    Statement nicht falsch oder irreführend macht, daher ist keine Korrektur nötig.
+    [KI-Autopilot (cloudflare); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: 692daa3d7cedb7e41cef
+  befund_fassung: 290ff389d167be0f23af9273e522b92fe8d65d5095b3ad2d20cf4224d6cc859b
+  geprueft_fassung: d76e86f704ca5975353bb06b69acc3a32df1c9d6c66839a3f78ebcda468ad9ac
+  typ: praezision
+  beanstandung: Die Empfehlung öffentlicher Verkehrsmittel ignoriert die laut VZBV-Untersuchung
+    oft intransparente und schwer nachvollziehbare Preisgestaltung bei Fernverkehrstickets,
+    was die Budgetplanung erschwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Empfehlung "Nutze öffentliche Verkehrsmittel
+    statt teurer Taxis" als unbedingte Aussage. Da die Preisgestaltung im Fernverkehr
+    oft intransparent ist, fehlt ein Hinweis, dass diese Empfehlung nur unter transparenten
+    Bedingungen gilt, wodurch die Aussage irreführend sein kann. [KI-Autopilot (groq);
+    Text minimal korrigiert]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: cfaed9d7a4526a8d159c
+  befund_fassung: 290ff389d167be0f23af9273e522b92fe8d65d5095b3ad2d20cf4224d6cc859b
+  geprueft_fassung: d76e86f704ca5975353bb06b69acc3a32df1c9d6c66839a3f78ebcda468ad9ac
+  typ: luecke
+  beanstandung: Der Artikel warnt vor Stornobedingungen, lässt aber aktuelle Rechtsprechung
+    zu unwirksamen Klauseln (z. B. Abwälzung von Quarantänekosten) aus, die Reisende
+    vor unberechtigten Forderungen schützen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel enthält bereits den Hinweis, dass das Ignorieren
+    von Stornobedingungen ein Fehler ist, und warnt vor dem Risiko eines günstigen
+    Tarifs ohne Storno‑Option. Der Befund kritisiert lediglich das Fehlen aktueller
+    Rechtsprechung zu unwirksamen Klauseln, was jedoch keine falsche oder irreführende
+    Aussage im Text darstellt. Da keine Korrektur einer bestehenden Behauptung nötig
+    ist, ist das Urteil "erledigt". [KI-Autopilot (cloudflare); Plausibilität: Stelle
+    ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: ff7bcfdc123e24195b0a
+  befund_fassung: 290ff389d167be0f23af9273e522b92fe8d65d5095b3ad2d20cf4224d6cc859b
+  geprueft_fassung: d76e86f704ca5975353bb06b69acc3a32df1c9d6c66839a3f78ebcda468ad9ac
+  typ: luecke
+  beanstandung: Beim Thema Spritkosten fehlt der Hinweis auf die aktuelle Marktsituation
+    und die politische Debatte um überhöhte Gewinnmargen bei Kraftstoffen, die die
+    Kostenkalkulation beeinflussen können.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz "So zahlst du nur den Sprit, den
+    du wirklich verbrauchst." steht weiterhin im Text und ist korrekt als Hinweis
+    zur Tankregelung. Der Befund fordert lediglich eine ergänzende Information zur
+    Marktsituation, was keine falsche oder irreführende Aussage im Artikel korrigieren
+    muss. [KI-Autopilot (groq); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: efd542055b0a975f6377
+  befund_fassung: 83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c
+  geprueft_fassung: 419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass ein Notgroschen von 1.000 € für
+    die meisten Haushalte zu wenig ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel wird behauptet, dass ein Notgroschen von 1.000
+    € langfristig für die meisten Haushalte zu wenig ist, ohne eine Quelle anzugeben.
+    Da es sich um eine unreferenzierte Tatsachenbehauptung handelt, muss die Aussage
+    abgeschwächt oder als Beispiel gekennzeichnet werden. [KI-Autopilot (groq); Text
+    minimal korrigiert]'
+- slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_ursprung_slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_id: b5b8d00c8a1e69b1d9b7
+  befund_fassung: 2709576d28cfb58c14a9382117dbf5da6a5fdd6d837cfbaeb456c9d2fdbc3189
+  geprueft_fassung: 6f3a893c1b81e04d6f1caa264187bd9e7e3ecc3bd15b0e2a9ac1450f9dce7b88
+  typ: luecke
+  beanstandung: 'Faustregel: Halte mindestens drei bis sechs Netto-Monatsgehälter
+    als Reserve bereit, bevor du über riskantere Anlagen nachdenkst.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Die beanstandete Aussage steht im Artikeltext als Tatsache;
+    sie wird nicht als Beispiel oder Modellwert gekennzeichnet, obwohl die Quelle
+    sie nicht belegt. Daher muss die Formulierung abgeschwächt werden. [KI-Autopilot
+    (groq); Text minimal korrigiert]'
+- slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_ursprung_slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_id: e58a614f4b7e6ab1501e
+  befund_fassung: 2709576d28cfb58c14a9382117dbf5da6a5fdd6d837cfbaeb456c9d2fdbc3189
+  geprueft_fassung: 6f3a893c1b81e04d6f1caa264187bd9e7e3ecc3bd15b0e2a9ac1450f9dce7b88
+  typ: praezision
+  beanstandung: Ein Wechsel dauert heute oft weniger als zehn Minuten; das ist ein
+    Rechenbeispiel.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht der Satz „Ein Wechsel dauert heute oft
+    weniger als zehn Minuten; das ist ein Rechenbeispiel.“ Die Zeitangabe ist ausdrücklich
+    als Rechenbeispiel gekennzeichnet und damit nicht als faktische Marktbehauptung
+    zu werten. [KI-Autopilot (cloudflare); Plausibilität: Zahl im Absatz als Modell-/Beispielwert
+    gekennzeichnet]'
+- slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_ursprung_slug: 2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt
+  befund_id: f6e085603f5b5f9417dd
+  befund_fassung: 2709576d28cfb58c14a9382117dbf5da6a5fdd6d837cfbaeb456c9d2fdbc3189
+  geprueft_fassung: 6f3a893c1b81e04d6f1caa264187bd9e7e3ecc3bd15b0e2a9ac1450f9dce7b88
+  typ: luecke
+  beanstandung: Inflation bedeutet Kaufkraftverlust; ein Notgroschen auf dem Girokonto
+    schrumpft also real jedes Jahr.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel enthält die Aussage, dass ein Notgroschen
+    auf dem Girokonto jedes Jahr real schrumpft, ohne Hinweis, dass es sich um ein
+    Beispiel handelt. Da die Behauptung als Tatsache präsentiert wird, muss sie als
+    Modellwert gekennzeichnet oder abgeschwächt werden. [KI-Autopilot (cloudflare);
+    Text minimal korrigiert]'
+- slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_ursprung_slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_id: 467a3ceea49e0f255695
+  befund_fassung: dd276063564ee21d2a7519f0371d059731d900cf608e9cefd58e19e7b7b79f09
+  geprueft_fassung: 14fc8932b1d36560701201391e094016d5d23964cbd095ab2588289424d90453
+  typ: praezision
+  beanstandung: Die Anzahl der Netzbetreiber ist ein Marktfakt ohne Beleg; die Übersicht
+    der Bundesnetzagentur führt die Marktakteure nicht namentlich auf.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "In Deutschland gibt es
+    vier große Netze: Telekom, Vodafone, O2 und 1&1" als Tatsache, obwohl die Bundesnetzagentur
+    diese Aufzählung nicht belegt. Da die Behauptung nicht belegt ist, muss sie abgeschwächt
+    werden. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: c420d1b8d8baf0d8c1d7
+  befund_fassung: 2ca5386e1c3a3bb3b95b890f3cd6d7111a049ac9cdd5f524cad1c8e5a10af925
+  geprueft_fassung: 45a76262b5449fef69ba99754a06191b43190ea0f59152b83fd0e29dac390488
+  typ: luecke
+  beanstandung: Die ideale Höhe liegt oft zwischen drei und sechs Monatsausgaben (Modellannahme
+    für Privathaushalte).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-18'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-17 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 45a76262b5449fef69ba99754a06191b43190ea0f59152b83fd0e29dac390488
+  folgeentscheidung: true

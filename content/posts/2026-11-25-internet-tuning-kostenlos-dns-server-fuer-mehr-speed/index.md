@@ -4,8 +4,9 @@ description: Mit internet tuning kostenlos surfst du schneller und sicherer. Erf
 kurzantwort: Ein schnellerer DNS-Server verkürzt die Wartezeit beim Seitenaufruf spürbar. Moderne Filter blockieren schädliche Webseiten direkt auf Server-Ebene. Du entscheidest, welcher Dienst deine Daten zur Namensauflösung verarbeitet.
 date: 2026-12-16T09:51:49Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-12-16T09:52:44Z
-cadence_grund: "faktenfrische: 0b3b7f93ce9ede081d63 (praezision): Die Einstufung 'Extrem schnell' für Cloudflare ist ein Superlativ ohne messbare Datenbasis; hier ist eine eigene Messung statt …"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-18 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["DSL-Vergleich", "Internet und Mobilfunk", "WLAN verbessern", "DNS und Netzsicherheit"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
@@ -33,7 +34,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: f4f3b6cd88a1277ecf5351fe43ef30ba6a081fe336a1495c3eac0563d0f68610
     geprueft_am: 2026-11-25
-faktencheck: 2026-12-14
+faktencheck: 2026-12-18
 ---
 
 Dein Browser lädt quälend langsam.
