@@ -28,6 +28,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 4e854a610955bb4a594f0226b9ee5aef75744bd0bc632f8ff640f0d643f89134
     geprueft_am: 2026-12-08
+kurzantwort: "Wähle einen Wärmepumpentarif mit Niedertarif‑Stunden; dort kostet 1 kWh etwa 28 ct / kWh, der Grundtarif liegt bei 38 ct / kWh. Damit senkst du deine Heizkosten um rund 30 % im Jahresvergleich. Achte auf einen hohen Anteil erneuerbarer Energie, um die Preise langfristig stabil zu halten."
 ---
 
 Im Herbst flattern viele Rechnungen für den Strom ins Haus. Oft bemerkst du dann einen Schreck: Das Heizen mit der Wärmepumpe ist zu teuer. Dein aktueller Tarif passt vielleicht nicht mehr zu deinem Bedarf. Ein gezielter Blick auf den Tarif für deine Wärmepumpe senkt die Kosten deutlich. Du nutzt so das volle Potenzial deiner Technik aus. Mit dem richtigen Anbieter sparst du jedes Jahr mehrere hundert Euro. Dieser Ratgeber zeigt dir den Weg zu einem günstigen Vertrag.

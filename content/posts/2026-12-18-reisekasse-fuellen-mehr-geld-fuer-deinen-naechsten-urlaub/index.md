@@ -36,6 +36,7 @@ cover:
 faktencheck: 2026-12-18
 ---
 
+
 Stell dir vor, du sitzt am Küchentisch und planst deine nächste Reise. Du siehst Bilder von weißen Stränden oder Bergen. Doch dann wanderst du mit dem Blick zu deinem Kontostand. Die Vorfreude sinkt.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
@@ -54,7 +55,7 @@ Es versteckt sich nur in teuren Verträgen und kleinen Ausgaben im Alltag. Wenn 
 
 Der größte Fehler ist oft der fehlende Überblick. Viele Menschen wissen nicht genau, wohin ihr Geld jeden Monat fließt. Du siehst nur die Abbuchungen auf dem Kontoauszug.
 
-Doch hinter jeder Zahl steckt ein Vertrag oder eine Gewohnheit. Wer seine **[Reisekasse füllen](../../posts/2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen/)** will, muss zuerst zum Detektiv werden. Oft laufen Abos für Fitnessstudios oder Streaming-Dienste weiter, die gar nicht mehr genutzt werden. Das ist Geld, das direkt in den Urlaub fließen könnte.
+Doch hinter jeder Zahl steckt ein Vertrag oder eine Gewohnheit. Wer seine **Reisekasse füllen** will, muss zuerst zum Detektiv werden. Oft laufen Abos für Fitnessstudios oder Streaming-Dienste weiter, die gar nicht mehr genutzt werden. Das ist Geld, das direkt in den Urlaub fließen könnte.
 
 Ein weiterer Fehler ist das Warten auf den Monatsende. Wer nur das spart, was am Ende übrig bleibt, spart meistens nichts.
 
@@ -68,7 +69,7 @@ Doch auf das Jahr gerechnet ergibt das eine Summe von über 900 € bei 230 Arb
 
 Bei FranksFinanzcheck nutzen wir den 4K-Prüfpfad. Dieser Weg hilft dir, deine Fixkosten objektiv zu bewerten.
 
-Er ist das perfekte Werkzeug, wenn du effektiv **Geld für [Urlaub sparen](../../posts/2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen/)** möchtest. Er teilt den Prozess in vier klare Schritte auf. So behältst du immer die Kontrolle und handelst nur, wenn es sich wirklich lohnt.
+Er ist das perfekte Werkzeug, wenn du effektiv **Geld für Urlaub sparen** möchtest. Er teilt den Prozess in vier klare Schritte auf. So behältst du immer die Kontrolle und handelst nur, wenn es sich wirklich lohnt.
 
 1. **Kosten sehen:** Erfasse zuerst alle Beträge, die regelmäßig von deinem Konto abgehen. In der Modellrechnung mit einer Annahme von zwölf Monaten nutzt du dafür deine Kontoauszüge. So vergisst du auch jährliche Zahlungen wie Versicherungen nicht.
 2. **Konditionen rechnen:** Prüfe, was du für dein Geld bekommst. Ist dein Stromtarif noch zeitgemäß? Passt dein [Handyvertrag](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) zu deinem Datenverbrauch? Rechne die Gesamtkosten inklusive aller Boni aus.

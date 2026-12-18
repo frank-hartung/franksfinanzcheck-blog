@@ -35,6 +35,7 @@ faktencheck: 2026-12-17
 ---
 
 
+
 Stell dir vor, du öffnest an einem grauen Dienstagnachmittag deinen Briefkasten. Zwischen Werbung und Zeitungen findest du einen Brief deines Energieversorgers. Die Botschaft ist klar: Die Preise steigen ab dem nächsten Quartal. Plötzlich wirkt die gemütlich warme Wohnung wie eine drohende Kostenfalle. In solchen Momenten suchen viele Haushalte nach Sicherheit. Eine **gas preisgarantie** verspricht genau das: Schutz vor unvorhersehbaren Preissprüngen. Doch hält dieses Versprechen auch bei genauerer Prüfung stand?
 
 Wer seine Fixkosten im Griff behalten will, muss die Details kennen. Es geht nicht nur darum, irgendeinen Vertrag zu unterschreiben. Es geht darum, das Kleingedruckte zu verstehen. Eine Garantie ist kein Allheilmittel, aber ein mächtiges Werkzeug. Wenn du weißt, welche Preisbestandteile fix sind, schläfst du ruhiger. Wir schauen uns heute an, wie du deine Heizkosten planbar machst. Dabei nutzen wir den 4K-Prüfpfad von Franks Fixkosten-Kompass. So behältst du die volle Kontrolle über dein Budget.
@@ -102,7 +103,7 @@ Damit du beim Wechsel alles richtig machst, hilft eine strukturierte Vorgehenswe
 **So gehst du vor:**
 
 1. **Ist-Zustand prüfen:** Schau in deine letzte Abrechnung. Wie hoch war dein Jahresverbrauch in Kilowattstunden (kWh)?
-2. **Laufzeit checken:** Wann endet dein aktueller Vertrag? Notiere dir die [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/).
+2. **Laufzeit checken:** Wann endet dein aktueller Vertrag? Notiere dir die Kündigungsfrist.
 3. **Vergleich starten:** Nutze Vergleichsportale und achte auf Tarife mit einer Preisgarantie von mindestens 12 Monaten; das ist ein Modellwert.
 4. **Konditionen rechnen:** Vergleiche den Arbeitspreis (pro kWh) und den Grundpreis (pro Monat). Ignoriere Einmalboni für einen Moment, um den echten Preis zu sehen.
 5. **Wechsel beauftragen:** Wenn die Rechnung stimmt, schließe den neuen Vertrag ab. Der neue Anbieter kündigt meist für dich beim alten Versorger.

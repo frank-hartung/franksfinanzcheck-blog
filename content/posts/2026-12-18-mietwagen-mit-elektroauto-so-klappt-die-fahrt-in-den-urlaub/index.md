@@ -153,7 +153,7 @@ Die nachfolgende Tabelle gibt dir konkrete Handlungsanweisungen.
 > Bei 0,30 €/kWh sparst du 0,30 € × (120 kWh − 114 kWh) = 1,80 €.
 > (Annahmen dienen nur zur Illustration.)
 
-## Häufige Fehler beim E‑Auto Mietwagen – und wie du sie vermeidest
+SATZ: ## Häufige Fehler beim E‑Auto Mietwagen und wie du sie vermeidest
 
 Wer nicht genau hinschaut, verliert schnell Geld.  
 Die häufigsten Stolperfallen lassen sich mit ein paar einfachen Schritten umgehen.
