@@ -1,7 +1,7 @@
 # Fachprüfungs-Register (automatisch erzeugt: scripts/fachpruefung_register.py)
 # Stand: 19.10.2026. Keine Freigabe. Jeder Eintrag braucht einen benannten Menschen als Prüfer.
 # Quellen je Aussage: docs/ANLEITUNG-REDAKTIONELLE-YMYL-PRUEFUNG.md (Schritte 1–5).
-anzahl: 23
+anzahl: 21
 pruefer_status: "offen – kein benannter fachpruefer und keine Redaktionsprüfung mit Belegkette"
 beitraege:
   - slug: "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden"
@@ -327,25 +327,6 @@ beitraege:
       - "Ergebnis der Modellrechnung: In diesem fiktiven Szenario sinkt der Wert nach 18 Monaten auf 33,05 €."
       - "Der effektive Verlust beträgt somit 16,95 € (Modellrechnung) in diesem Beispiel."
       - "Wenn du für ein Guthaben von 50 € (Modellrechnung) samt Gebühren insgesamt 55 € (Beispielrechnung) zahlst, ist das ein schlechtes Geschäft."
-  - slug: "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt"
-    titel: "Die 50-30-20-Regel bringt Ordnung: Wohin mit dem Gehalt?"
-    pillar: "konto-karten"
-    risikoklasse: "standard"
-    status: "ausstehend"
-    pruefer: null  # hier eintragen: Name, Rolle, Typ, Datum
-    zahlen_fundstellen:
-      - "Das monatliche Nettoeinkommen liegt in diesem Modellfall bei 2.500 €."
-      - "- In einem Rechenbeispiel fließen 50 % des Einkommens in lebensnotwendige Ausgaben."
-      - "In diesem Modell reservierst du 50 % für Miete, Energie und Lebensmittel; das ist ein Modellwert."
-      - "Hier fließen laut Modell 30 % hinein; das ist ein Modellwert."
-      - "In unserer Beispielrechnung gehen 20 % in den Vermögensaufbau oder die Schuldentilgung."
-      - "Liegen deine Fixkosten in der Modellrechnung über 50 %, musst du handeln."
-      - "In diesem Modell darfst du 30 % deines Geldes ohne schlechtes Gewissen ausgeben; das ist ein Modellwert."
-      - "In unserer Beispielrechnung baust du mit 20 % deines Einkommens ein Polster auf."
-      - "Faustregel: Wenn deine Fixkosten dauerhaft mehr als 60 % deines Nettoeinkommens fressen, besteht dringender Handlungsbedarf bei deinen Verträgen."
-      - "In unserem Modellfall sind das die 50 %."
-      - "Hierhin überweist du am Monatsanfang die 30 % für deine Wünsche; das ist ein Rechenbeispiel."
-      - "Hier landen die restlichen 20 %; das ist ein Rechenbeispiel."
   - slug: "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten"
     titel: "Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten"
     pillar: "strom-sparen"
@@ -361,22 +342,3 @@ beitraege:
       - "Zusammen mit dem Grundpreis von 120 € ergeben sich Gesamtkosten von 2.640 € pro Jahr."
       - "Schritt 3: Ersparnis ermitteln Die Differenz zwischen beiden Tarifen beträgt in dieser Modellrechnung genau 680 € pro Jahr (Rechnung: 3.320 € minus 2.640 €)."
       - "Multipliziert mit dem Verbrauch von 20.000 kWh ergibt das 680 € (Rechnung: 20.000 mal 0,034 €)."
-  - slug: "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich"
-    titel: "Notgroschen Höhe: Wie viel Puffer brauchst du wirklich?"
-    pillar: "konto-karten"
-    risikoklasse: "standard"
-    status: "ausstehend"
-    pruefer: null  # hier eintragen: Name, Rolle, Typ, Datum
-    zahlen_fundstellen:
-      - "Monatliche Miete: 800 € (Modellwert)."
-      - "Versicherungen und Abos: 150 € (Modellwert)."
-      - "Lebensmittel und Haushalt: 400 € (Modellwert)."
-      - "Mobilität und Auto: 200 € (Modellwert)."
-      - "Summe der Fixkosten: 1.550 € pro Monat (Modellwert)."
-      - "Wenn du dich für einen Puffer von vier Monaten (Annahme) entscheidest, ergibt sich folgende Rechnung: 1.550 € mal 4 ergibt eine Notgroschen Höhe von 6.200 € (Ergebnis der Modellrechnung)."
-      - "In Deutschland sind Beträge bis 100.000 € (Modellwert) pro Bank und Kunde gesetzlich geschützt."
-      - "Betrachten wir zwei unterschiedliche Haushaltstypen in einer Modellrechnung (Annahmen für diese Beispiele): | Merkmal | Typ A (Single, Miete) | Typ B (Paar, Haus, 1 Kind) | | :--- | :--- | :--- | | Monatliche Fixkosten |"
-      - "Typische Fehler beim Notfallpolster: Zu hohe Summen: Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft durch Inflation."
-      - "In einer Modellrechnung (Annahme für dieses Beispiel): Summe: 10.000 € (Modellwert)."
-      - "Zinssatz A: 0,1 % (Modellwert der Hausbank)."
-      - "Zinssatz B: 3,0 % (Modellwert für Top-Tagesgeld)."
