@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T00:39:05Z",
+  "generated_at": "2026-12-18T03:24:41Z",
   "modus": "live",
   "commit": null,
   "kapazitaet": {
@@ -2342,7 +2342,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-16",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
