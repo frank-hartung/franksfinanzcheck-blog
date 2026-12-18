@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T11:13:32Z",
-  "modus": "live",
-  "commit": "36c868faf3537b15a1515b2ff8225da06c51ba00",
+  "generated_at": "2026-12-18T16:59:55Z",
+  "modus": "kandidaten",
+  "commit": "f87d0aab7a72514454e31a402f91a0ef04b1caeb",
   "kapazitaet": {
     "stichtag": "2026-12-18",
     "basis": "2026-12-18",
@@ -709,7 +709,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
+      "sha256": "c2b196466b1303201f57342da68377f16a7a049e1aa7584e5d41ace7fd23e481",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -723,7 +723,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": {
@@ -1264,7 +1264,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "RD1-duplikate",
@@ -1583,7 +1583,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
