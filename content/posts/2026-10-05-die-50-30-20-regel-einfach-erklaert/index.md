@@ -1,11 +1,8 @@
 ---
 title: "50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum"
 description: "Passt die 50-30-20-Regel zu deiner Miete? Ordne zuerst die festen Verpflichtungen ein und passe die Anteile an dein wirklich verfügbares Einkommen an."
-date: 2026-12-16T17:09:59Z
-draft: true
-cadence_wait: true
-cadence_demoted: 2026-12-16T17:29:15Z
-cadence_grund: "Endredaktion: alle Gates grün – automatisch freigegeben (2026-12-18)"
+date: 2026-12-18T12:41:26Z
+draft: false
 endredaktion_status: freigegeben
 tags: ["Budget planen"]
 categories: ["Ratgeber"]
