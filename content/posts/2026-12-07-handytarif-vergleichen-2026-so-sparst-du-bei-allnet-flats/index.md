@@ -2,11 +2,8 @@
 title: "Handytarif vergleichen 2026: So sparst du bei Allnet-Flats"
 description: Jetzt Handytarif vergleichen und Fixkosten senken. Erfahre, wie du 2026 die beste Allnet Flat mit 5G findest und beim Handyvertrag wechseln sparst.
 kurzantwort: Regelmäßiges Prüfen der Mobilfunkkosten senkt die monatlichen Fixkosten dauerhaft. Beim Handyvertrag wechseln bleibt deine Rufnummer durch gesetzliche Regelungen fast immer erhalten.
-date: 2026-12-07T10:30:50Z
-draft: true
-cadence_wait: true
-cadence_demoted: 2026-12-07T11:12:49Z
-cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-17 – Re-Queue für vollständigen Publish-Gate-Lauf"
+date: 2026-12-18T07:41:58Z
+draft: false
 tags: ["Internet und Mobilfunk"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
