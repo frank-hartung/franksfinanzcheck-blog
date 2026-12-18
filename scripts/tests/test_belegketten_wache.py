@@ -571,6 +571,35 @@ class FaktenfrischeSchreibgrenzeTests(unittest.TestCase):
         self.assertTrue(any(z.startswith("ABGEBROCHEN") for z in ergebnis), ergebnis)
         self.assertEqual(versiegelt, self.pfad.read_text(encoding="utf-8"))
 
+    def test_versiegelter_artikel_wird_vor_der_recherche_uebersprungen(self):
+        """#826/Exit4: Ein versiegelter YMYL-Artikel zählt nicht als offen.
+
+        Der Review-Termin der Prüfqueue gibt den Takt vor; der Lauf darf
+        VOR der teuren Recherche überspringen, ohne täglich mit Exit4 zu
+        scheitern. Recherche und Siegel bleiben unberührt.
+        """
+        from editorial_review_gate import content_fingerprint, split_article
+
+        text = artikel_text(extra="redaktionelle_pruefung:\n  risikoklasse: \"hoch\"\n"
+                                  "  status: \"freigegeben\"\n")
+        fm_text, body = split_article(text)
+        fm = yaml.safe_load(fm_text)
+        fm["redaktionelle_pruefung"]["inhalt_sha256"] = content_fingerprint(fm, body)
+        versiegelt = "---\n" + yaml.safe_dump(fm, allow_unicode=True, sort_keys=False) + "---\n" + body
+        art = self._schreibe(versiegelt)
+        art["_faellig"] = {"faellig": True, "grund": "Intervall", "frist": None}
+        art["_geo"] = {"prozent": 100, "offen": []}
+        vorher = self.pfad.read_text(encoding="utf-8")
+        with patch.object(faktenfrische, "recherchiere") as r_mock, \
+                redirect_stdout(io.StringIO()):
+            eintrag, offen = faktenfrische.verarbeite_seite(
+                art, {}, trocken=False, schreiben=True)
+        r_mock.assert_not_called()
+        self.assertFalse(offen)
+        self.assertIn("übersprungen (versiegelte YMYL-Freigabe",
+                      eintrag["fachpruefung"])
+        self.assertEqual(vorher, self.pfad.read_text(encoding="utf-8"))
+
     def test_auto_bahn_bekommt_quellen(self):
         art = self._schreibe(artikel_text(titel="DSL-Anschluss finden"))
         ergebnis = faktenfrische.artikel_anwenden(art, self._quellen(), "2026-10-24", trocken=False)

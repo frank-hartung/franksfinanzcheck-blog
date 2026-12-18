@@ -1363,6 +1363,26 @@ def _ymyl_gate():
         return None
 
 
+def _versiegeltes_ymyl(art: dict) -> bool:
+    """Positiver Siegelnachweis für den Übersprung in ``verarbeite_seite``.
+
+    Nur ein bewiesenes Siegel führt zum Überspringen: hohes Risiko UND
+    ``automatic_write_protected`` – dieselbe Zwei-Fragment-Entscheidung wie
+    in ``artikel_anwenden``. Ohne Gate, ohne lesbare Datei oder ohne Siegel
+    wird NICHT übersprungen; der Schreibpfad läuft weiter und scheitert
+    später fail-closed mit ``ABGEBROCHEN`` (Prüfqueue #826).
+    """
+    gate = _ymyl_gate()
+    if gate is None:
+        return False
+    try:
+        fm_dict, _, _ = gate.load_article(art["pfad"])
+        return (gate.inferred_risk(fm_dict) == gate.RISK_HIGH
+                and gate.automatic_write_protected(art["pfad"]))
+    except Exception:  # noqa: BLE001 – unlesbar/fehlend: nicht überspringen
+        return False
+
+
 def artikel_anwenden(art: dict, quellen: list[dict], datum: str,
                      trocken: bool) -> list[str]:
     """Schreibt NUR Frontmatter. Body bleibt byte-identisch (Vertrag).
@@ -1806,6 +1826,15 @@ def verarbeite_seite(art: dict, cfg: dict, *, trocken: bool = False,
     `--file <pfad> --erlaube-reserve` auf, ist die Erstrecherche erlaubt, weil
     die Reserve-Kette unmittelbar danach neu zertifiziert. Ohne diese Weiche
     hingen neue Reserve-Entwürfe ohne `faktencheck`/`quellen` im Deadlock.
+
+    VERSIEGELTE YMYL-FREIGABEN (#826) ZÄHLEN NICHT ALS OFFEN
+    --------------------------------------------------------
+    Seit die Prüfqueue #826 YMYL-Artikel versiegelt, endete jeder
+    Schreiblauf an `ABGEBROCHEN: versiegelte YMYL-Freigabe` und damit
+    täglich mit Exit4 – obwohl nichts zu heilen ist: Der Review-Termin
+    gibt den Takt vor. Der Lauf überspringt solche Artikel deshalb VOR
+    der teuren Recherche und zählt sie nicht als offen; das Siegel selbst
+    bricht ausschließlich `artikel_anwenden` (fail-closed, byte-identisch).
     """
     tag = _pruefdatum(stichtag, pruefdatum)
     try:
@@ -1820,6 +1849,16 @@ def verarbeite_seite(art: dict, cfg: dict, *, trocken: bool = False,
             "übersprungen (bytegebundener Reserve-Entwurf)",
             ["unangetastet: bytegebundener Reserve-Entwurf (#900) – "
              "Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"]),
+            False)
+    if schreiben and not trocken and _versiegeltes_ymyl(art):
+        print(f"\n▸ {art['titel'][:70]}\n  Fälligkeit: {art['_faellig']['grund']}")
+        print("  ⏸ Versiegelte YMYL-Freigabe (Prüfqueue #826) – "
+              "Review-Termin gibt den Takt vor")
+        return (lauf_eintrag(
+            art, art, {"treffer": [], "fehler": []}, [], [],
+            "übersprungen (versiegelte YMYL-Freigabe – Prüfqueue #826)",
+            ["unangetastet: versiegelte YMYL-Freigabe (#826) – "
+             "Review-Termin gibt den Takt vor, Faktenfrische schreibt nicht"]),
             False)
     print(f"\n▸ {art['titel'][:70]}\n  Fälligkeit: {art['_faellig']['grund']}")
     # `recherchiere` behält seine alte Aufrufsignatur: Attrappen in den
