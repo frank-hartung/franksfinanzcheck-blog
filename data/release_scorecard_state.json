@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T11:29:15Z",
+  "generated_at": "2026-12-18T11:37:07Z",
   "modus": "live",
   "commit": null,
   "kapazitaet": {
@@ -253,9 +253,9 @@
     }
   ],
   "befundlage": {
-    "offen": 442,
+    "offen": 462,
     "seiten": 101,
-    "live_befunde": 118,
+    "live_befunde": 121,
     "live_seiten": 40,
     "ueberholt": 217,
     "ohne_fassung": 10,
@@ -269,7 +269,7 @@
       "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 6,
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 2,
       "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 1,
-      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 18,
+      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 21,
       "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 4,
       "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 3,
       "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 2,
@@ -557,7 +557,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "06c02adb918539c238ae (luecke): Es fehlt der Hinweis auf den Regulierungsrahmen zur im Koalitionsvertrag angekündigten Weiterentwicklung der Elementarschadenversicherung, was für die langfristige Planung relevant ist.; 0b56f83262a9287aa88a (luecke): wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann; 271a1deaa6d916cbdf35 (luecke): alter Standardtarif ... 580 € | günstiger Basistar"
+          "detail": "06c02adb918539c238ae (luecke): Es fehlt der Hinweis auf den Regulierungsrahmen zur im Koalitionsvertrag angekündigten Weiterentwicklung der Elementarschadenversicherung, was für die langfristige Planung relevant ist.; 0b56f83262a9287aa88a (luecke): wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann; 1250f1754d0a4bb1bf2b (praezision): Die Begründung für das Risiko bleibt vage. Die"
         }
       ]
     },
@@ -1995,7 +1995,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-01",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",

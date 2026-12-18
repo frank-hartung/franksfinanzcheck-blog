@@ -2,11 +2,11 @@
 
 _Stand 2026-12-18 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**442 offene Befunde auf 101 Seiten · davon 40 Live-Seiten mit 118 Befunden · ältester 49 Tage · Frist 14 Tage.**
+**462 offene Befunde auf 101 Seiten · davon 40 Live-Seiten mit 121 Befunden · ältester 49 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 442 |
+| Offene Befunde | 462 |
 | Seiten betroffen | 101 (davon live: 40) |
 | Text seit dem Befund geändert | 217 |
 | Altbestand ohne Fassungs-Hash | 10 |
@@ -35,7 +35,7 @@ _Stand 2026-12-18 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 227 von 442 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 227 von 462 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -589,7 +589,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden c5f8ad70e876aa5dc07
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f93c9b2ca81b485fbc4a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · **LIVE** (blockiert) · Risikoklasse hoch · 18 Befund(e)
+### `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` · **LIVE** (blockiert) · Risikoklasse hoch · 21 Befund(e)
 
 Datei: `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/index.md`
 
@@ -612,7 +612,10 @@ Datei: `content/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-ac
 | `77f731c5501a6b8f3c6f` | luecke | 2 T | Text unverändert seit dem Befund | ohne Selbstbeteiligung \| 420 € \| 500 € Selbstbeteiligung \| 380 € \| 1.000 € Selbstbeteiligung \| 340 € | – |
 | `80b7cbed15a631a51e6a` | praezision | 2 T | Text unverändert seit dem Befund | Die Begründung für die Wichtigkeit des Schutzes sollte den direkten Zusammenhang mit der Klimakrise und der Zunahme von Extremwetterereignissen laut Verbraucherschutz nennen. | – |
 | `06c02adb918539c238ae` | luecke | 0 T | Text unverändert seit dem Befund | Es fehlt der Hinweis auf den Regulierungsrahmen zur im Koalitionsvertrag angekündigten Weiterentwicklung der Elementarschadenversicherung, was für die langfristige Planung relevant ist. | – |
+| `1250f1754d0a4bb1bf2b` | praezision | 0 T | Text unverändert seit dem Befund | Die Begründung für das Risiko bleibt vage. Die Fundstelle präzisiert, dass das finanzielle Risiko für Eigentümer durch die Klimakrise und die Zunahme von Extremwetter konkret wächst. | – |
+| `57081ee4e7dd07aeb8ad` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes. Laut VZBV sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren wie Hochwasser und Starkregen versichert. | – |
 | `91c4c4469ebbe25123e2` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel nennt keine Marktdaten zur Versicherungslücke; laut VZBV sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren wie Hochwasser und Starkregen versichert. | – |
+| `de2155e8bea3393a4885` | luecke | 0 T | Text unverändert seit dem Befund | Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen; der VZBV verweist auf die im Koalitionsvertrag angekündigte Weiterentwicklung der Elementarschadenversicherung. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7890acbc296922e688ac --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -632,7 +635,10 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3f2884379fc837769bc
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 77f731c5501a6b8f3c6f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 80b7cbed15a631a51e6a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 06c02adb918539c238ae --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1250f1754d0a4bb1bf2b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 57081ee4e7dd07aeb8ad --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 91c4c4469ebbe25123e2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden de2155e8bea3393a4885 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem` · **LIVE** (blockiert) · Risikoklasse standard · 5 Befund(e)
@@ -1615,7 +1621,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 90e4f8c69808695989b
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden fb21e86bf29ede217351 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · nicht im Live-Bestand · 28 Befund(e)
+### `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026` · nicht im Live-Bestand · 33 Befund(e)
 
 Seite: `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026`
 
@@ -1645,10 +1651,15 @@ Seite: `2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026`
 | `8eec9fd51528ae56628b` | luecke | 2 T | Text unverändert seit dem Befund | Der Ratgeber verschweigt das enorme Ausmaß der Versicherungslücke; laut VZBV verfügen rund acht Millionen Wohngebäude in Deutschland über keinen Schutz gegen Naturgefahren. | – |
 | `a386808cd024d5627030` | luecke | 2 T | Text unverändert seit dem Befund | Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen, konkret die vom VZBV geforderte Weiterentwicklung der Elementarschadenversicherung gemäß Koalitionsvertrag. | – |
 | `21367fb84f5772ed4a16` | luecke | 0 T | Text unverändert seit dem Befund | Die genannten Schadenskosten (6.000 € bis 25.000 €) werden als Marktfakten präsentiert, ohne durch die aktuellen GDV-Daten belegt zu sein. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `3ae6499793f60f73310d` | luecke | 0 T | Text unverändert seit dem Befund | Die für die Risikoeinschätzung relevante Marktzahl von rund acht Millionen nicht gegen Naturgefahren versicherten Wohngebäuden fehlt. | – |
+| `490591c8589daf864290` | luecke | 0 T | Text unverändert seit dem Befund | Der spezifische Richtwert der Verbraucherzentrale von 650 €/m² für Hausrat ist in den aktuellen Fundstellen nicht belegt. | – |
 | `767f3c628238a9caa582` | praezision | 0 T | Text unverändert seit dem Befund | Die Aussage zur Marktdynamik ist ein Pauschalurteil ohne messbare Daten oder Vergleichsgrößen. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `8cc45e22c4e7dd35daeb` | praezision | 0 T | Text unverändert seit dem Befund | Die detaillierte Schadenskalkulation (6.800 € bis 21.000 €) wird als Marktfakt ohne Quellenangabe oder Herleitung präsentiert. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 | `9ee1e43992d9a2df1330` | luecke | 0 T | Text unverändert seit dem Befund | Die Behauptung, moderne Tarife seien oft nicht teurer als Altverträge, ist eine Markt-Pauschale ohne Beleg durch aktuelle Preis-Indizes in den Quellen. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 | `a5a31b85911e094c7d52` | praezision | 0 T | Text unverändert seit dem Befund | Zur Risikoeinschätzung fehlt die Information, dass laut vzbv rund acht Millionen Wohngebäude in Deutschland nicht gegen Elementargefahren versichert sind. | – |
 | `a753e20454d4c66bb649` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel lässt die aktuelle politische Debatte und die Forderung der Verbraucherzentralen nach einer gesetzlichen Pflichtversicherung für Elementarschäden unerwähnt. | – |
+| `abe0e8a226c19f2bc5f3` | luecke | 0 T | Text unverändert seit dem Befund | Der aktuelle Regulierungsrahmen (Forderung des vzbv nach Weiterentwicklung der Elementarversicherung) wird nicht erwähnt. | – |
+| `f6d5329312d167082ee1` | luecke | 0 T | Text unverändert seit dem Befund | Die Behauptung eines Preistrends, nach dem moderne Tarife bei Mehrleistung oft günstiger sind, ist ohne Beleg durch Marktdaten. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 16bb1371279728518137 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1675,13 +1686,18 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5eef251b7dd79815d4e
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8eec9fd51528ae56628b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a386808cd024d5627030 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 21367fb84f5772ed4a16 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3ae6499793f60f73310d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 490591c8589daf864290 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 767f3c628238a9caa582 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8cc45e22c4e7dd35daeb --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9ee1e43992d9a2df1330 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a5a31b85911e094c7d52 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a753e20454d4c66bb649 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden abe0e8a226c19f2bc5f3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f6d5329312d167082ee1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · nicht im Live-Bestand · 28 Befund(e)
+### `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet` · nicht im Live-Bestand · 30 Befund(e)
 
 Seite: `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet`
 
@@ -1714,7 +1730,9 @@ Seite: `2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet
 | `055d80f9edc66a35e13c` | luecke | 0 T | Text unverändert seit dem Befund | Empfohlene Deckungssumme von 50 Mio. € oder mehr wird nicht belegt. | – |
 | `10d515e4b6735437e447` | praezision | 0 T | Text unverändert seit dem Befund | Superlativ „wichtigste freiwillige Versicherung“ ohne Messgrundlage. | – |
 | `4f77b64844ac2a55c8c7` | luecke | 0 T | Text unverändert seit dem Befund | Kosten für Schlüsselverlust von 3.000 € bis 15.000 € ohne Quelle angegeben. | – |
+| `b6d1d3aaa8939d507c5c` | luecke | 0 T | Text unverändert seit dem Befund | Die pauschale Empfehlung einer Deckungssumme von 50 Mio. Euro findet in den genannten Quellen der BaFin und Verbraucherzentrale keine wörtliche Entsprechung. | – |
 | `be5daf547ce46aa6d1f0` | luecke | 0 T | Text unverändert seit dem Befund | Personenschäden werden mit sechs‑ bis siebenstelligen Forderungen angegeben, ohne Beleg. | – |
+| `d37bf3d2e7a83613a0a0` | praezision | 0 T | Text unverändert seit dem Befund | Die Einstufung als 'wichtigste' Versicherung ist ein Superlativ ohne messbare Datenbasis; die Quelle nennt sie lediglich ein 'absolutes Muss'. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7209e2ad7a97835dcfe9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1744,10 +1762,12 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0374d0dc1f2e6fed2d4
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 055d80f9edc66a35e13c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 10d515e4b6735437e447 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4f77b64844ac2a55c8c7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b6d1d3aaa8939d507c5c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden be5daf547ce46aa6d1f0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d37bf3d2e7a83613a0a0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen` · nicht im Live-Bestand · 3 Befund(e)
+### `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen` · nicht im Live-Bestand · 4 Befund(e)
 
 Seite: `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen`
 
@@ -1755,15 +1775,17 @@ Seite: `2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen`
 |---|---|---|---|---|---|
 | `1a8f890aa4b4fd58b4c4` | luecke | 5 T | Text unverändert seit dem Befund | Keine Quelle belegt den durchschnittlichen Effektivzins von 7,60 % für Ratenkredite im Jahr 2026. | – |
 | `d411660ec266386a310f` | luecke | 5 T | Text unverändert seit dem Befund | Keine Quelle belegt den durchschnittlichen Dispozins von 11,30 % im Jahr 2026. | – |
+| `818616e120e6e290b61a` | luecke | 0 T | Text unverändert seit dem Befund | Ein Ratenkredit kostet laut Bundesbank im Schnitt nur 7,60 % – und löst den Dispo mit einer einzigen Überweisung ab. | – |
 | `87d3f70af6ac04473d0b` | luecke | 0 T | Text unverändert seit dem Befund | Der Dispo verlangt dafür im Schnitt 11,30 % Zinsen im Jahr. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1a8f890aa4b4fd58b4c4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d411660ec266386a310f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 818616e120e6e290b61a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 87d3f70af6ac04473d0b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-09-21-tierkrankenversicherung-hund-katze-kosten` · nicht im Live-Bestand · 11 Befund(e)
+### `2026-09-21-tierkrankenversicherung-hund-katze-kosten` · nicht im Live-Bestand · 14 Befund(e)
 
 Seite: `2026-09-21-tierkrankenversicherung-hund-katze-kosten`
 
@@ -1776,8 +1798,11 @@ Seite: `2026-09-21-tierkrankenversicherung-hund-katze-kosten`
 | `cc4adf86e759173f2157` | luecke | 2 T | Text unverändert seit dem Befund | Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Steigerungen von rund 15 % bis 20 % | – |
 | `d83e50a30ac38824f0ae` | luecke | 2 T | Text unverändert seit dem Befund | Keine Quelle für die genannte Kostensteigerung von 15‑20 % nach GOT‑Novelle 2022 angegeben. | – |
 | `f3e72ee66b01870f85af` | luecke | 2 T | Text unverändert seit dem Befund | Größere OP beim Hund inklusive Narkose und Nachsorge: 1.800 € bis 3.000 € | – |
+| `1c3aa96470048753c59a` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Behauptung, dass Stiftung Warentest 121 Hunde‑OP‑Tarife geprüft hat und Beiträge von 8 bis über 60 € monatlich liegen. | – |
+| `37e934006b0d7610e184` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Angabe, dass die GOT‑Novelle 2022 Tierarztkosten um 15‑20 % erhöht hat. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 | `3974d7aff7ad0985f591` | luecke | 0 T | Text unverändert seit dem Befund | Die genannten Kostenspannen für Operationen (bis 5.000 €) sind als Marktfakten formuliert, aber weder durch die GOT-Einzelposten noch durch die aktuellen Meldungen der Verbraucherverbände gedeckt. | – |
 | `68607629e581e19b45b9` | luecke | 0 T | Text unverändert seit dem Befund | Die Angabe einer pauschalen Kostensteigerung von 15 bis 20 % ist ein Marktdatum ohne Beleg; die zitierte Gebührenordnung (GOT) enthält lediglich Einzelgebührensätze, aber keine prozentualen Gesamttrends. | – |
+| `aab12311fb4419ef69f5` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die „3.000‑Euro‑Test‑Faustregel“ zur Bewertung von Rücklagen. | – |
 | `d073745f7e942e0b3c9e` | praezision | 0 T | Text unverändert seit dem Befund | Dem Leistungsversprechen der OP-Versicherung fehlt die Nennung von Systemgrenzen; laut Verbraucherzentrale ist die Definition einer 'Operation' (z. B. Schnittführung) entscheidend für die Erstattung. | – |
 | `d2a5e8a8444fe7ab6e03` | praezision | 0 T | Text unverändert seit dem Befund | Die Einstufung als 'bester Tarif' ist ein Superlativ ohne messbare Daten; die zugrunde liegende Untersuchung von Stiftung Warentest nutzt differenzierte Gewichtungen statt eines Pauschalurteils. | – |
 
@@ -1789,13 +1814,16 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 68da95d4a469007cdbd
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cc4adf86e759173f2157 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d83e50a30ac38824f0ae --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f3e72ee66b01870f85af --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1c3aa96470048753c59a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 37e934006b0d7610e184 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3974d7aff7ad0985f591 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 68607629e581e19b45b9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden aab12311fb4419ef69f5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d073745f7e942e0b3c9e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d2a5e8a8444fe7ab6e03 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich` · nicht im Live-Bestand · 6 Befund(e)
+### `2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich` · nicht im Live-Bestand · 8 Befund(e)
 
 Seite: `2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich`
 
@@ -1806,7 +1834,9 @@ Seite: `2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich`
 | `abda107da50f6ba21186` | luecke | 4 T | Text unverändert seit dem Befund | Implantat‑Beispiel: 3.200 € Kosten, Festzuschuss 230 €, Eigenanteil 2.970 €. | – |
 | `d07bd58582b2fd581028` | luecke | 4 T | Text unverändert seit dem Befund | Viele Tarife leisten bis zum 3,5‑fachen GOZ‑Satz. | – |
 | `37742b4b9dec824f79bf` | praezision | 0 T | Text unverändert seit dem Befund | Die Nennung eines pauschalen Festzuschusses von 230 € ist irreführend, da die Krankenkasse befundbezogene Festzuschüsse zahlt, die unabhängig von der Therapieform (Implantat) sind. | – |
+| `4468d2a5b7b57bc856b9` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel verschweigt kollektive Rechtsschutzmöglichkeiten (Sammelklagen) gegen Versicherer bei unzulässigen Praktiken. | – |
 | `7d051943f0c95f6b8a6e` | luecke | 0 T | Text unverändert seit dem Befund | Die Kostenspanne für Kieferorthopädie (3.000 € bis 6.000 €) wird ohne Referenzwert oder Absender als Marktfakt dargestellt. | – |
+| `fe562d520c37bb807683` | praezision | 0 T | Text unverändert seit dem Befund | Die Bewertung als 'stärkster Tarif' ist ein Superlativ ohne messbare Datenbasis oder Verweis auf eine eigene Messung. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 08fc7a260bd073baca94 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1814,7 +1844,9 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 70e057d4ede39039195
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden abda107da50f6ba21186 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d07bd58582b2fd581028 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 37742b4b9dec824f79bf --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4468d2a5b7b57bc856b9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7d051943f0c95f6b8a6e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden fe562d520c37bb807683 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check` · nicht im Live-Bestand · 1 Befund(e)
@@ -1829,7 +1861,7 @@ Seite: `2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check`
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a500dac95a8313ce0908 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten` · nicht im Live-Bestand · 6 Befund(e)
+### `2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten` · nicht im Live-Bestand · 10 Befund(e)
 
 Seite: `2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten`
 
@@ -1837,18 +1869,26 @@ Seite: `2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten`
 |---|---|---|---|---|---|
 | `b35c8587f5fcf32eabe5` | luecke | 2 T | Text unverändert seit dem Befund | Keine Quelle für die empfohlene Grundsumme von 100.000 € für Kinder. | – |
 | `f8378d325179de30c027` | luecke | 2 T | Text unverändert seit dem Befund | Keine Quelle für die Kosten‑Nutzen‑Behauptung, dass 100 € im Jahr eine sechsstellige Summe sichern. | – |
+| `58e3ef65f211c3e8fac4` | luecke | 0 T | Text unverändert seit dem Befund | Es fehlt ein Hinweis auf den Regulierungsrahmen (BaFin) oder außergerichtliche Schlichtungsstellen, obwohl die Fundstellen die Relevanz rechtlicher Durchsetzung zeigen. | – |
 | `a3e1c1518aadef8192f9` | praezision | 0 T | Text unverändert seit dem Befund | Das Vergleichsversprechen nennt keine Auswahlkriterien oder die Anzahl der berücksichtigten Tarife, was bei Affiliate-Links zur Einordnung der Marktabdeckung nötig wäre. | – |
 | `b46c12ffb931ad0efab6` | luecke | 0 T | Text unverändert seit dem Befund | Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (Aufsicht durch BaFin) und gesetzliche Informationspflichten, die für den Verbraucherschutz zentral sind. | – |
+| `b842a5cc37b9c3276039` | praezision | 0 T | Text unverändert seit dem Befund | Der Artikel nennt keine konkreten Fristen für die Invaliditätsfeststellung (marktüblich 15 Monate), obwohl er diese als zentrales Prüfkriterium anführt. | – |
 | `b8b1e0aad34be6b6e177` | luecke | 0 T | Text unverändert seit dem Befund | Die genannten Preisspannen für Kinder und Erwachsene sind Marktdaten ohne konkreten Quellenbeleg; die allgemeine Themen-Übersicht der Verbraucherzentrale belegt diese Werte nicht. | – |
+| `cd122e06d6763deea614` | luecke | 0 T | Text unverändert seit dem Befund | Die genannten Jahresbeiträge für 2026 (z. B. 60 € bis 120 € für Büroberufe) sind Markt-Pauschalen ohne Quellenbeleg oder Absenderangabe (z. B. GDV oder VZ). | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 | `d99214e796768d95f585` | luecke | 0 T | Text unverändert seit dem Befund | Die Angabe der GDV-Empfehlung (z. B. Hand 55 %) ist ein konkreter Marktwert, der in der verlinkten Themen-Übersicht des Verbandes nicht aufgeführt ist. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `e09c4c5bb477cb5c3265` | luecke | 0 T | Text unverändert seit dem Befund | Die als GDV-Standard deklarierten Werte der Gliedertaxe (z. B. Hand 55 %) sind durch die Branchen-Referenzseite nicht belegt; konkrete Prozentwerte fehlen in der Quelle. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b35c8587f5fcf32eabe5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f8378d325179de30c027 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 58e3ef65f211c3e8fac4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a3e1c1518aadef8192f9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b46c12ffb931ad0efab6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b842a5cc37b9c3276039 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b8b1e0aad34be6b6e177 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden cd122e06d6763deea614 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d99214e796768d95f585 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e09c4c5bb477cb5c3265 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-12-14-depot-eroeffnen-worauf-anfaenger-2026-achten-sollten` · nicht im Live-Bestand · 4 Befund(e)

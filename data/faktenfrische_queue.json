@@ -5092,6 +5092,17 @@
       "zuletzt_gesehen": "2026-12-13 19:31 UTC"
     },
     {
+      "id": "3ae6499793f60f73310d",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "typ": "luecke",
+      "text": "Die für die Risikoeinschätzung relevante Marktzahl von rund acht Millionen nicht gegen Naturgefahren versicherten Wohngebäuden fehlt.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "luecke",
       "text": "Die genannten Schadenssummen für Rückstau und Einbruch sind Referenzwerte ohne Beleg in den aktuellen Marktdaten der Fundstellen.",
       "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten.",
@@ -5101,6 +5112,17 @@
       "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
       "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
       "zuletzt_gesehen": "2026-12-11 21:23 UTC"
+    },
+    {
+      "id": "490591c8589daf864290",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "typ": "luecke",
+      "text": "Der spezifische Richtwert der Verbraucherzentrale von 650 €/m² für Hausrat ist in den aktuellen Fundstellen nicht belegt.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "id": "4a84f9ca3374daa1bb32",
@@ -5191,6 +5213,17 @@
       "herkunft": "dossier-nachlese"
     },
     {
+      "id": "8cc45e22c4e7dd35daeb",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "typ": "praezision",
+      "text": "Die detaillierte Schadenskalkulation (6.800 € bis 21.000 €) wird als Marktfakt ohne Quellenangabe oder Herleitung präsentiert.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "luecke",
       "text": "Der Ratgeber verschweigt das enorme Ausmaß der Versicherungslücke; laut VZBV verfügen rund acht Millionen Wohngebäude in Deutschland über keinen Schutz gegen Naturgefahren.",
       "stelle": "Meist fehlt gar nicht die Police. Das Problem steckt im Detail.",
@@ -5268,6 +5301,17 @@
       "zuletzt_gesehen": "2026-12-18 05:57 UTC"
     },
     {
+      "id": "abe0e8a226c19f2bc5f3",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "typ": "luecke",
+      "text": "Der aktuelle Regulierungsrahmen (Forderung des vzbv nach Weiterentwicklung der Elementarversicherung) wird nicht erwähnt.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "luecke",
       "text": "Der Referenzwert von 650 €/m² wird der Verbraucherzentrale zugeschrieben, findet sich aber nicht in den aktuellen Meldungen der Organisation wieder.",
       "stelle": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)",
@@ -5310,6 +5354,17 @@
       "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
       "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
       "zuletzt_gesehen": "2026-12-12 20:02 UTC"
+    },
+    {
+      "id": "f6d5329312d167082ee1",
+      "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
+      "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
+      "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
+      "typ": "luecke",
+      "text": "Die Behauptung eines Preistrends, nach dem moderne Tarife bei Mehrleistung oft günstiger sind, ist ohne Beleg durch Marktdaten.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "id": "1d4095501e717fb30d7b",
@@ -5875,6 +5930,17 @@
       "herkunft": "dossier-nachlese"
     },
     {
+      "id": "b6d1d3aaa8939d507c5c",
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+      "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+      "typ": "luecke",
+      "text": "Die pauschale Empfehlung einer Deckungssumme von 50 Mio. Euro findet in den genannten Quellen der BaFin und Verbraucherzentrale keine wörtliche Entsprechung.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "praezision",
       "text": "Die Erwähnung eines 'Testsiegers' ohne Nennung der zugrunde liegenden Untersuchung oder Messgröße ist ein unbelegtes Pauschalurteil.",
       "stelle": "Zwischen dem Testsieger und dem billigsten Tarif liegen oft nur 10 € bis 25 € pro Jahr.",
@@ -5917,6 +5983,17 @@
       "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
       "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
       "zuletzt_gesehen": "2026-12-16 00:47 UTC"
+    },
+    {
+      "id": "d37bf3d2e7a83613a0a0",
+      "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
+      "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
+      "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
+      "typ": "praezision",
+      "text": "Die Einstufung als 'wichtigste' Versicherung ist ein Superlativ ohne messbare Datenbasis; die Quelle nennt sie lediglich ein 'absolutes Muss'.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "typ": "luecke",
@@ -5996,6 +6073,17 @@
       "zuletzt_gesehen": "2026-12-16 15:42 UTC"
     },
     {
+      "id": "1250f1754d0a4bb1bf2b",
+      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+      "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+      "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+      "typ": "praezision",
+      "text": "Die Begründung für das Risiko bleibt vage. Die Fundstelle präzisiert, dass das finanzielle Risiko für Eigentümer durch die Klimakrise und die Zunahme von Extremwetter konkret wächst.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "luecke",
       "text": "alter Standardtarif ... 580 € | günstiger Basistarif ... 285 € | starker Tarif ... 395 € | teurer Filialtarif ... 735 €",
       "stelle": "| alter Standardtarif | nein | eingeschränkt | 580 € |\n| günstiger Basistarif | nein | ja | 285 € |\n| starker Tarif | ja | ja | 395 € |\n| teurer Filialtarif | ja | ja | 735 € |",
@@ -6038,6 +6126,17 @@
       "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
       "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
       "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "id": "57081ee4e7dd07aeb8ad",
+      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+      "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+      "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+      "typ": "luecke",
+      "text": "Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes. Laut VZBV sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren wie Hochwasser und Starkregen versichert.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "id": "5769c3c4a5d0d1633494",
@@ -6159,6 +6258,17 @@
       "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
       "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
       "zuletzt_gesehen": "2026-12-12 20:02 UTC"
+    },
+    {
+      "id": "de2155e8bea3393a4885",
+      "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+      "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
+      "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
+      "typ": "luecke",
+      "text": "Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen; der VZBV verweist auf die im Koalitionsvertrag angekündigte Weiterentwicklung der Elementarschadenversicherung.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "typ": "luecke",
@@ -7410,6 +7520,17 @@
       "zuletzt_gesehen": "2026-12-13 19:31 UTC"
     },
     {
+      "id": "818616e120e6e290b61a",
+      "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
+      "fassung_sha256": "435d12e3a9c96887820f6104b31709de99a619ac5f957392a1287ce8fa4d83a0",
+      "text_sha256": "09eac2e7ea43392ff83c3d2b1f192f3fe15e89bcb1e57cea4b2c1b34c375c0ab",
+      "typ": "luecke",
+      "text": "Ein Ratenkredit kostet laut Bundesbank im Schnitt nur 7,60 % – und löst den Dispo mit einer einzigen Überweisung ab.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "luecke",
       "text": "Der Dispo verlangt dafür im Schnitt 11,30 % Zinsen im Jahr.",
       "stelle": "Der Dispo verlangt dafür im Schnitt 11,30 % Zinsen im Jahr.",
@@ -7430,6 +7551,28 @@
       "fassung_sha256": "435d12e3a9c96887820f6104b31709de99a619ac5f957392a1287ce8fa4d83a0",
       "text_sha256": "09eac2e7ea43392ff83c3d2b1f192f3fe15e89bcb1e57cea4b2c1b34c375c0ab",
       "zuletzt_gesehen": "2026-12-13 19:31 UTC"
+    },
+    {
+      "id": "1c3aa96470048753c59a",
+      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+      "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+      "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+      "typ": "luecke",
+      "text": "Keine Quelle für die Behauptung, dass Stiftung Warentest 121 Hunde‑OP‑Tarife geprüft hat und Beiträge von 8 bis über 60 € monatlich liegen.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "37e934006b0d7610e184",
+      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+      "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+      "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+      "typ": "luecke",
+      "text": "Keine Quelle für die Angabe, dass die GOT‑Novelle 2022 Tierarztkosten um 15‑20 % erhöht hat.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "typ": "luecke",
@@ -7498,6 +7641,17 @@
       "zuletzt_gesehen": "2026-12-13 19:31 UTC"
     },
     {
+      "id": "aab12311fb4419ef69f5",
+      "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
+      "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
+      "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
+      "typ": "luecke",
+      "text": "Keine Quelle für die „3.000‑Euro‑Test‑Faustregel“ zur Bewertung von Rücklagen.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "luecke",
       "text": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Steigerungen von rund 15 % bis 20 %",
       "stelle": "Seit der Novelle der Gebührenordnung für Tierärzte (GOT) im November 2022 sind tierärztliche Leistungen spürbar teurer geworden; Berichte nennen Steigerungen von rund 15 bis 20 % gegenüber der alten O",
@@ -7553,6 +7707,17 @@
       "zuletzt_gesehen": "2026-12-16 15:42 UTC"
     },
     {
+      "id": "58e3ef65f211c3e8fac4",
+      "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
+      "fassung_sha256": "be7e887b6f9e2cee0896315cf7353f405722df642ae96aa380df454627240447",
+      "text_sha256": "36408af4fd8c5774a09574d5cdccd70af12f58ac03cb029912b588b96ae6568f",
+      "typ": "luecke",
+      "text": "Es fehlt ein Hinweis auf den Regulierungsrahmen (BaFin) oder außergerichtliche Schlichtungsstellen, obwohl die Fundstellen die Relevanz rechtlicher Durchsetzung zeigen.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "praezision",
       "text": "Das Vergleichsversprechen nennt keine Auswahlkriterien oder die Anzahl der berücksichtigten Tarife, was bei Affiliate-Links zur Einordnung der Marktabdeckung nötig wäre.",
       "stelle": "👉 Jetzt vergleichen und sparen: [→ Unfallversicherung 2026 vergleichen](/go/unfallversicherung/)",
@@ -7586,6 +7751,17 @@
       "zuletzt_gesehen": "2026-12-18 05:57 UTC"
     },
     {
+      "id": "b842a5cc37b9c3276039",
+      "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
+      "fassung_sha256": "be7e887b6f9e2cee0896315cf7353f405722df642ae96aa380df454627240447",
+      "text_sha256": "36408af4fd8c5774a09574d5cdccd70af12f58ac03cb029912b588b96ae6568f",
+      "typ": "praezision",
+      "text": "Der Artikel nennt keine konkreten Fristen für die Invaliditätsfeststellung (marktüblich 15 Monate), obwohl er diese als zentrales Prüfkriterium anführt.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "luecke",
       "text": "Die genannten Preisspannen für Kinder und Erwachsene sind Marktdaten ohne konkreten Quellenbeleg; die allgemeine Themen-Übersicht der Verbraucherzentrale belegt diese Werte nicht.",
       "stelle": "| Kind | 40 € bis 80 € | | Erwachsener, Bürojob | 60 € bis 120 € |",
@@ -7597,6 +7773,17 @@
       "zuletzt_gesehen": "2026-12-18 05:57 UTC"
     },
     {
+      "id": "cd122e06d6763deea614",
+      "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
+      "fassung_sha256": "be7e887b6f9e2cee0896315cf7353f405722df642ae96aa380df454627240447",
+      "text_sha256": "36408af4fd8c5774a09574d5cdccd70af12f58ac03cb029912b588b96ae6568f",
+      "typ": "luecke",
+      "text": "Die genannten Jahresbeiträge für 2026 (z. B. 60 € bis 120 € für Büroberufe) sind Markt-Pauschalen ohne Quellenbeleg oder Absenderangabe (z. B. GDV oder VZ).",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
       "typ": "luecke",
       "text": "Die Angabe der GDV-Empfehlung (z. B. Hand 55 %) ist ein konkreter Marktwert, der in der verlinkten Themen-Übersicht des Verbandes nicht aufgeführt ist.",
       "stelle": "| Hand | 55 % | 70 % (Beispiel) |",
@@ -7606,6 +7793,17 @@
       "fassung_sha256": "be7e887b6f9e2cee0896315cf7353f405722df642ae96aa380df454627240447",
       "text_sha256": "36408af4fd8c5774a09574d5cdccd70af12f58ac03cb029912b588b96ae6568f",
       "zuletzt_gesehen": "2026-12-18 05:57 UTC"
+    },
+    {
+      "id": "e09c4c5bb477cb5c3265",
+      "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
+      "fassung_sha256": "be7e887b6f9e2cee0896315cf7353f405722df642ae96aa380df454627240447",
+      "text_sha256": "36408af4fd8c5774a09574d5cdccd70af12f58ac03cb029912b588b96ae6568f",
+      "typ": "luecke",
+      "text": "Die als GDV-Standard deklarierten Werte der Gliedertaxe (z. B. Hand 55 %) sind durch die Branchen-Referenzseite nicht belegt; konkrete Prozentwerte fehlen in der Quelle.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "typ": "luecke",
@@ -7639,6 +7837,17 @@
       "fassung_sha256": "be8cbc10793cc27787b31ea7ad74a931e06f5655aa5729c94c0a5c46f68caa24",
       "text_sha256": "741866853b6bd9ca3697ee5415b607ad556a0b456a7e5238d9ff770bf23436d8",
       "zuletzt_gesehen": "2026-12-18 05:57 UTC"
+    },
+    {
+      "id": "4468d2a5b7b57bc856b9",
+      "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
+      "fassung_sha256": "be8cbc10793cc27787b31ea7ad74a931e06f5655aa5729c94c0a5c46f68caa24",
+      "text_sha256": "741866853b6bd9ca3697ee5415b607ad556a0b456a7e5238d9ff770bf23436d8",
+      "typ": "luecke",
+      "text": "Der Artikel verschweigt kollektive Rechtsschutzmöglichkeiten (Sammelklagen) gegen Versicherer bei unzulässigen Praktiken.",
+      "beleg": "",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
+      "herkunft": "dossier-nachlese"
     },
     {
       "id": "70e057d4ede390391955",
@@ -7682,6 +7891,17 @@
       "text": "Viele Tarife leisten bis zum 3,5‑fachen GOZ‑Satz.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-14 21:32 UTC",
+      "herkunft": "dossier-nachlese"
+    },
+    {
+      "id": "fe562d520c37bb807683",
+      "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
+      "fassung_sha256": "be8cbc10793cc27787b31ea7ad74a931e06f5655aa5729c94c0a5c46f68caa24",
+      "text_sha256": "741866853b6bd9ca3697ee5415b607ad556a0b456a7e5238d9ff770bf23436d8",
+      "typ": "praezision",
+      "text": "Die Bewertung als 'stärkster Tarif' ist ein Superlativ ohne messbare Datenbasis oder Verweis auf eine eigene Messung.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
+      "zuletzt_gesehen": "2026-12-18 10:45 UTC",
       "herkunft": "dossier-nachlese"
     },
     {
@@ -14920,5 +15140,10 @@
         "faktencheck: 2026-12-18"
       ]
     }
-  ]
+  ],
+  "nachlese": {
+    "zeit": "2026-12-18 11:35 UTC",
+    "ergaenzt": 20,
+    "quelle": "data/research/artikel"
+  }
 }
