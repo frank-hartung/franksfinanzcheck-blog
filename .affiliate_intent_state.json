@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 10:43:51 UTC",
+ "generated_at": "2026-12-18 10:14:20 UTC",
  "exit_code": 0,
  "modus": "FIX",
  "checked_articles": 174,
@@ -219,7 +219,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
-   "line": 65,
+   "line": 80,
    "route": "dsl",
    "slot": "mid",
    "owner": "human",
@@ -241,7 +241,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern",
-   "line": 10,
+   "line": 8,
    "route": "allgemein",
    "slot": "top",
    "owner": "human",
@@ -252,7 +252,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern",
-   "line": 64,
+   "line": 55,
    "route": "allgemein",
    "slot": "mid",
    "owner": "human",
@@ -263,7 +263,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern",
-   "line": 136,
+   "line": 122,
    "route": "allgemein",
    "slot": "end",
    "owner": "human",

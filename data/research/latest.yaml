@@ -1,5 +1,5 @@
-generated_at: '2026-12-17T10:32:11Z'
-day: '2026-12-17'
+generated_at: '2026-12-18T10:02:23Z'
+day: '2026-12-18'
 mode: deterministic
 teams:
   trending:
@@ -251,58 +251,64 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'Depot eröffnen: Worauf Anfänger 2026 achten sollten'
+  - topic: 'DSL-Wechselbonus mitnehmen: So klappt der Anbieterwechsel'
+    pillar: internet-dsl
+    signal: niche_hook
+    source: 'topics:DSL-Wechselbonus mitnehmen: So klappt der Anbieterwechsel'
+    score: 0.55
+    keywords:
+    - DSL Wechsel
+    - Wechselbonus
+    - Internet sparen
+  - topic: Internet-Speed optimieren mit dem richtigen Router
+    pillar: internet-dsl
+    signal: niche_hook
+    source: topics:Internet-Speed optimieren mit dem richtigen Router
+    score: 0.55
+    keywords:
+    - Internet-Speed
+    - Router
+    - Optimieren
+  - topic: 'Kreditkarten mit Bonusprogramm: Welche sind die besten?'
     pillar: konto-karten
     signal: niche_hook
-    source: 'topics:Depot eröffnen: Worauf Anfänger 2026 achten sollten'
+    source: 'topics:Kreditkarten mit Bonusprogramm: Welche sind die besten?'
     score: 0.55
-    keywords: []
-  - topic: Die Vorteile einer Kreditkarten-Versicherung
+    keywords:
+    - Kreditkarten
+    - Bonusprogramm
+    - Kreditkartenvergleich
+  - topic: Mietwagen-Verträge vor dem Urlaub checken
+    pillar: mietwagen
+    signal: niche_hook
+    source: topics:Mietwagen-Verträge vor dem Urlaub checken
+    score: 0.55
+    keywords:
+    - Mietwagen
+    - Verträge
+    - Urlaub
+  - topic: 'Weihnachtsbudget planen: Ohne Schulden durch die Feiertage'
+    pillar: frugalismus
+    signal: niche_hook
+    source: 'topics:Weihnachtsbudget planen: Ohne Schulden durch die Feiertage'
+    score: 0.55
+    keywords:
+    - Weihnachten Budget planen
+    - Weihnachten sparen
+    - Geschenkebudget
+    - Weihnachten ohne Schulden
+  - topic: 'Zahnzusatzversicherung ohne Wartezeit: Welche Tarife sofort leisten (und
+      wo der Haken liegt)'
     pillar: versicherungen
     signal: niche_hook
-    source: topics:Die Vorteile einer Kreditkarten-Versicherung
+    source: 'topics:Zahnzusatzversicherung ohne Wartezeit: Welche Tarife sofort leisten
+      (und wo der Haken liegt)'
     score: 0.55
     keywords:
-    - Kreditkarten-Versicherung
-    - Reiseversicherung
-    - Kreditkarten-Schutz
-  - topic: Die richtige Absicherung für dein Haus
-    pillar: versicherungen
-    signal: niche_hook
-    source: topics:Die richtige Absicherung für dein Haus
-    score: 0.55
-    keywords:
-    - Haus
-    - Versicherung
-    - Schutz
-  - topic: Kreditkarten mit guten Rewards-Programmen
-    pillar: konto-karten
-    signal: niche_hook
-    source: topics:Kreditkarten mit guten Rewards-Programmen
-    score: 0.55
-    keywords:
-    - Kreditkarte
-    - Rewards-Programm
-    - Kartenvergleich
-  - topic: 'Strompreis im Herbst 2026: Jetzt wechseln oder warten?'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Strompreis im Herbst 2026: Jetzt wechseln oder warten?'
-    score: 0.55
-    keywords:
-    - Strompreis 2026
-    - Stromanbieter wechseln jetzt
-    - Strompreis Prognose
-    - Stromtarif wechseln Herbst
-  - topic: 'Zweite Welle Gaspreis-Anpassung: Jetzt sichern'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Zweite Welle Gaspreis-Anpassung: Jetzt sichern'
-    score: 0.55
-    keywords:
-    - Gaspreis
-    - Gastarif wechseln
-    - Heizkosten senken
+    - Zahnzusatzversicherung ohne Wartezeit
+    - Zahnersatz Kosten übernehmen
+    - Tarife Sofortleistung Haken
+    - Zahnarztkosten Versicherung
 live_web:
   enabled: false
   findings: []
