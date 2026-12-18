@@ -1961,6 +1961,25 @@ history:
     #Gasrechnung #Heizkosten #Frugalismus #Geldsparen'
   ref: '117798578686285797'
   ai: true
+- posted_at: '2026-12-18T12:27:24.155980+01:00'
+  channel: mastodon
+  slug: 2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich
+  title: 'Finanzielle Freiheit: Wie du eine Sparroutine aufbaust'
+  angle: vergleich
+  url: https://mastodon.social/@FranksFinanzcheck/117807071497329306
+  ok: true
+  text: 'Finanzielle Freiheit oder Wie du eine Sparroutine aufbaust?
+
+
+    Schon 300 € monatlich können bei 7 % Rendite in 20 Jahren auf rund 156.000 € anwachsen.
+
+
+    https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+
+    #Frugalismus #Geldsparen #GeldMindset #VermoegenAufbauen'
+  ref: '117807071497329306'
+  ai: false
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -1986,4 +2005,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-17T23:53:27.636891+01:00'
+updated_at: '2026-12-18T12:27:35.243885+01:00'
