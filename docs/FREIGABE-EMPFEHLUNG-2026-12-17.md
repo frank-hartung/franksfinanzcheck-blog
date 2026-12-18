@@ -331,3 +331,24 @@ gh run list --workflow=faktenfrische.yml --limit 15           # Tageslauf-Status
 **Produktionsvalidierung (18.12.2026,11:08–11:23Z, Lauf `50282670745` auf PR-Branch):** Der Fix bewährte sich im echten Lauf: **7× `übersprungen (versiegelte YMYL-Freigabe – Prüfqueue #826)`**,0× `ABGEBROCHEN` – die sieben Artikel verursachen kein Exit4 mehr und kosten keine Recherche-Queries.14 weitere Sprünge (bytegebundene Reserve),6 von7 echten Prüfungen überstanden die Provider-Kette (gemini→groq→cloudflare), der Autopilot schrieb493 Zeilen F4-Entscheidungen, sieben Belegketten wurden aufgefrischt und der neue `mietwagen`-Artikel erhielt seine Erstrecherche. Ein einziger Artikel (`dsl-wechseln-ohne-ausfall`) erschöpfte an diesem Tag alle drei Wege (gemini HTTP429 nach dem Doppellauf mit dem verspäteten Hauptlauf um10:45Z, groq „keine verwertbare Antwort“, cloudflare „ungültiges Antwortformat“) und blieb fail-closed in der Queue – beim nächsten Einzellauf mit frischer Quote zieht die Kette wieder. Der Hauptlauf von10:45Z scheiterte auf `main` (alte Basis) mit exakt dem diagnostizierten Exit4 und bestätigt die Ursache; die Behebung liegt in PR #1603.
 
 **Messstand nach dem3. Merge (`1750c7d46`, Batterie nach dem Validierungslauf):** Scorecard **44/92/42/0**, Akte429/99/40 (191 über Frist), alle Guards grün (Metadaten, Einzigartigkeit, Duplikat, Textanker, Sitecheck, Linktext, Ledger-Wache), Faktenfrische-Selbsttest und Wirkungsprobe exit0, Rollen-/Inhalts-Batch118 Tests OK, Kapazitätstest weiterhin der dokumentierte Basis-Schulden (`13 !=0`, siehe7.3).
+
+### 7.6 Nachtrag 3 (18.12.2026, Nachmittag): Die drei roten Checks sind behoben – der Merge ist der kritische Pfad zur Betriebsbereitschaft
+
+**Stand des PR (`9f571fc83`, vierter Merge mit `main` inzwischen eingespielt):** `MERGEABLE`; die Prüfungen zeigen grün, bis auf den dokumentierten Kapazitätstest (unten). Scorecard **44/92/42/0**, Akte **469/101/40 live** (196 über Frist), Rollenkatalog **57 Rollen in 9 Clustern, sauber**, Inhalts-Wache FF1–FF6 **0 Befunde**, `selftest_runner` **311 Wachen + 622 Uhr-Proben grün**, Ledger-Wache grün, alle sechs Guards (Metadaten, Einzigartigkeit, Duplikat, Textanker, Sitecheck, Linktext) grün, gezielte Batches171–234 Tests OK.
+
+**Die drei roten Checks des Vorgängerstands (`cc98e3d`) – Ursache und Behebung:**
+
+| Check | Ursache (lokal reproduziert) | Behebung | CI-Beweis |
+|---|---|---|---|
+| `gate` | Die drei neu-live Artikel (`50-30-20-Regel`, `Notgroschen-Höhe`, `Heizung-Wartung`) fehlten im Rollen-Katalog | Einträge in K14 (konto-karten) und K10 (strom-sparen) plus Hand-Mirror in `kannibalisierung_map.yaml`; Narrative auf die neuen Zahlen gezogen | `--pruefen`/`--selftest` grün → **gate pass** |
+| `ReDoS-Wache` | `notgroschen-hoehe` ohne redaktionellen Inlink (GSC-Insel) | `gsc_abdeckung --verlinkung --heilen`:4 Inlinks, „ohne Inlink: 0" | `test_gsc_abdeckung`104 OK → **pass** |
+| `regression` | (a) Mietwagen-Keyword-Drift, (b) FF3 des Trios, (c) F4-Vorlage nicht uhrfest nach Build-Differenz | (a) „Mietwagen mit Elektroauto" in Artikel + `topics.yaml`; (b) `**Weiterrechnen:**`-Zeile je Artikel (Pillar + passender Rechner) – Inhalts-Wache0; (c) Vorlage nach sauberem Build neu erzeugt (121/40) | Keyword7 OK, `test_1098`24 OK; verbleibend nur `test_sieben_tage_ausfall` (`16 !=0`, s. u.) |
+
+**Warum jetzt zu mergen ist (Betriebszustand `main`, gemessen am18.12.):**
+1. **Täglicher Exit4 auf `main`:** Der Scheduled-Lauf von heute (`50278962354`, `schedule`, gestartet10:45Z) scheiterte mit Exit4 auf der alten Basis – der Seal-Skip (`ce860a201`) liegt nur in PR #1603. Jeder Tag ohne Merge wiederholt den Fehlschlag und verbrennt Recherche-/KI-Budget.
+2. **Wachen auf `main` rot:** Der Content-Reserve-Lauf von heute scheiterte mit „Wachen-Selbsttest rot; Schreibstufen gesperrt" – dieselbe Rollen-Lücke (der Runner schlägt auf main fehl-closed). Auf main+PR-Baum derselbe Runner grün (311/622).
+3. **Deploy gesperrt:** „Deploy auf GitHub Pages" scheitert seit17.12.14:25Z durchgehend am KI-Provenienz-Gate (3 URLs, u. a. `heizung-wartung`); auf dem PR-Stand frisch grün: `ki_cover_provenienz --gate` → **175 Referenzen,0 Fehler**. Die Registerstände ziehen mit dem Merge nach.
+
+**Erwartung nach dem Merge:** Der nächste Scheduled-Lauf (Takt `40 4 * * *` UTC) läuft mit Seal-Skip und grünen Wachen → **Exit0** erwartet; einziges verbleibendes Störungsrisiko ist die Provider-Quote (gemini429-Klasse) – Beobachtung, kein Codepfad. `regression` bleibt dauerhaft nur an `test_sieben_tage_ausfall` rot (`16 !=0`): struktureller Fristen-Rückstand (196 über Frist), der sich nur über die F1/F4-CI-Läufe mit Provider-Schlüsseln räumen lässt – kein Required Check, kein Merge-Blocker.
+
+**Restliste Operator (unverändert):** `JINA_API_KEY`, GROQ-Remediation (falls Providerseite), PINTEREST Token Re-Auth, F4×40 + F1×4 (CI), KFZ Editorial-Loop, Partnerbedingungen **29.12.2026**, PR #1591 (Owner-Rebase).
