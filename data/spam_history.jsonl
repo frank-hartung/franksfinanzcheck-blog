@@ -420,3 +420,6 @@
 {"ts": "2026-12-17T21:19:58Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
 {"ts": "2026-12-18T10:41:12Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
 {"ts": "2026-12-18T10:41:12Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
+{"ts": "2026-12-18T16:52:26Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub", "rules": ["B3", "B8"]}
+{"ts": "2026-12-18T16:52:26Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-18T16:52:26Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 9}

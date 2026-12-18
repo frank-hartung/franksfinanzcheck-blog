@@ -2,11 +2,10 @@
 title: "Internet tuning kostenlos: DNS-Server für mehr Speed"
 description: Mit internet tuning kostenlos surfst du schneller und sicherer. Erfahre im Guide, wie du den DNS-Server wechselst und deine Verbindung optimierst.
 kurzantwort: Ein schnellerer DNS-Server verkürzt die Wartezeit beim Seitenaufruf spürbar. Moderne Filter blockieren schädliche Webseiten direkt auf Server-Ebene. Du entscheidest, welcher Dienst deine Daten zur Namensauflösung verarbeitet.
-date: 2026-12-16T09:51:49Z
+date: 2026-12-18T16:27:48Z
 draft: true
-cadence_wait: true
-cadence_demoted: 2026-12-16T09:52:44Z
-cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-18 – Re-Queue für vollständigen Publish-Gate-Lauf"
+cadence_demoted: 2026-12-18T16:28:47Z
+cadence_grund: "faktenfrische: 020187471424326221ae (luecke): Bei der Erwähnung von Provider-Protokollierung fehlt der relevante Regulierungsrahmen der Bundesnetzagentur (Unternehmenspflichten)…"
 tags: ["DSL-Vergleich", "Internet und Mobilfunk", "WLAN verbessern", "DNS und Netzsicherheit"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
