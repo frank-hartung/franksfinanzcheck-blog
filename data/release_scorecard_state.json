@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T23:49:49Z",
+  "generated_at": "2026-12-18T00:10:14Z",
   "modus": "live",
   "commit": null,
   "kapazitaet": {
-    "stichtag": "2026-12-17",
-    "basis": "2026-12-17",
+    "stichtag": "2026-12-18",
+    "basis": "2026-12-18",
     "projiziert": false,
     "artikel": 173,
-    "faellig": 19,
-    "ueberfaellig": 11,
-    "ueberfaellig_max_tage": 3,
+    "faellig": 20,
+    "ueberfaellig": 12,
+    "ueberfaellig_max_tage": 4,
     "naechste_frist": {
-      "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
-      "frist": "2026-12-18",
+      "slug": "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
+      "frist": "2026-12-19",
       "restlaufzeit": 1
     },
-    "budget": 19,
+    "budget": 20,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 19.0,
+    "kapazitaet_je_tag": 20.0,
     "bedarf_je_tag": 4.144,
     "bedarf_je_woche": 29.0,
-    "deckung_prozent": 458.4,
+    "deckung_prozent": 482.6,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 11,
+    "verletzungen_alt": 12,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -35,8 +35,8 @@
         "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
         "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
         "frist": "2026-12-14",
-        "tag": "2026-12-17",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-18",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -44,8 +44,8 @@
         "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
         "frist": "2026-12-14",
-        "tag": "2026-12-17",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-18",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -53,8 +53,8 @@
         "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
         "frist": "2026-12-14",
-        "tag": "2026-12-17",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-18",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -62,8 +62,8 @@
         "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
         "frist": "2026-12-14",
-        "tag": "2026-12-17",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-18",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -71,8 +71,8 @@
         "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
         "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
         "frist": "2026-12-14",
-        "tag": "2026-12-17",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-18",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -80,8 +80,8 @@
         "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
         "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-17",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-18",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -89,8 +89,17 @@
         "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
         "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
         "frist": "2026-12-14",
-        "tag": "2026-12-17",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-18",
+        "tage_zu_spaet": 4,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-10-21-mietwagen-fallen-im-urlaub-vermeiden",
+        "titel": "Mietwagen-Fallen im Urlaub vermeiden",
+        "frist": "2026-12-17",
+        "tag": "2026-12-18",
+        "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -98,8 +107,8 @@
         "slug": "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
         "titel": "Gaspreiserhöhung in der Grundversorgung: Wann kannst",
         "frist": "2026-12-14",
-        "tag": "2026-12-17",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-18",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -107,8 +116,8 @@
         "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
         "titel": "Kostenloses Girokonto ohne Gebühren finden",
         "frist": "2026-12-15",
-        "tag": "2026-12-17",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-18",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -116,8 +125,8 @@
         "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
         "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-17",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-18",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -125,8 +134,8 @@
         "slug": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
         "titel": "Flugverspätung: Wann kommt eine Entschädigung infrage?",
         "frist": "2026-12-16",
-        "tag": "2026-12-17",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-18",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       }
@@ -136,7 +145,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-16",
+      "bis": "2027-04-17",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -144,13 +153,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 11
+      "rueckstand_verletzungen": 12
     },
     "sockel": 12,
-    "empfohlenes_budget": 19,
+    "empfohlenes_budget": 20,
     "empfehlung_erreicht": true,
     "hartes_limit": 23,
-    "spitze_geprueft": 52
+    "spitze_geprueft": 51
   },
   "ursachen": [
     {
@@ -261,9 +270,9 @@
     "ueberholt": 211,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 48,
+    "aeltester_tage": 49,
     "frist_tage": 14,
-    "ueber_frist": 180,
+    "ueber_frist": 191,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
@@ -552,7 +561,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
@@ -1624,7 +1633,7 @@
       "checks": []
     },
     "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck": {
-      "sha256": "cbcd1d165f12f3f72618b9df890f0f841d0dbe88bbf7600f84e197fb9155e71b",
+      "sha256": "fbf374c7ecc8f755e38581cc66be02f1a929732dcd0d1fca522f75d458ae6a56",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2002,7 +2011,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
@@ -2033,7 +2042,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
@@ -2064,7 +2073,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "T1w-zeichenlaenge-optimum",
