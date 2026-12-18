@@ -64,10 +64,10 @@ cluster:
     pillar: strom-sparen
     primaerkeyword: "Stromtarif wechseln"
     entscheidung: >-
-      Sechs Rollen entlang des Vertragslebens: Tarifstatus klären, Tarifwahl
+      Sieben Rollen entlang des Vertragslebens: Tarifstatus klären, Tarifwahl
       rechnen, Herkunft prüfen, auf Erhöhung reagieren, Wechsel vorbereiten,
-      Zählerstand als Nachweis. Wer diese sechs trennt, kann später jede
-      Werbefläche genau einer Absicht zuordnen.
+      Zählerstand als Nachweis, Preisgarantie prüfen. Wer diese sieben trennt,
+      kann später jede Werbefläche genau einer Absicht zuordnen.
     beitraege:
       - slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
         rolle: "Tarifstatus: Grundversorgung oder Sondervertrag klären"
