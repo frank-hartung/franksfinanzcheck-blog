@@ -1,21 +1,32 @@
 {
- "auftrag": 1,
+ "auftrag": 2,
  "eingefuegt": [
   {
    "grund": "gleicher Pillar",
-   "inlinks_jetzt": 1,
+   "inlinks_jetzt": 0,
    "meldung": "eingefügt",
-   "quelle": "/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/",
-   "ziel": "/posts/2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen/"
+   "quelle": "/posts/2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck/",
+   "ziel": "/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/"
+  },
+  {
+   "grund": "gleicher Pillar",
+   "inlinks_jetzt": 0,
+   "meldung": "eingefügt",
+   "quelle": "/posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/",
+   "ziel": "/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/"
   }
  ],
- "geheilt": [],
+ "geheilt": [
+  "/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/"
+ ],
  "geschrieben": true,
  "max": 10,
  "nachher_ohne_inlink": [],
  "offen": [],
- "stand": "2026-12-13T19:53:50Z",
- "status": "sauber",
+ "stand": "2026-12-17T11:39:08Z",
+ "status": "geheilt",
  "verweigert": [],
- "vorher_ohne_inlink": []
+ "vorher_ohne_inlink": [
+  "/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/"
+ ]
 }
