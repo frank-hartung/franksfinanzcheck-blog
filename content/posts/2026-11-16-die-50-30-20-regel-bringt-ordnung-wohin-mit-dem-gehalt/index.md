@@ -2,11 +2,8 @@
 title: "Die 50-30-20-Regel bringt Ordnung: Wohin mit dem Gehalt?"
 description: "Wohin mit dem gehalt: Teile dein Gehalt erst nach Abzug unvermeidbarer Verpflichtungen ein. Nutze die 50-30-20-Regel, um Engpässe zu sehen, nicht als…"
 kurzantwort: "Die Methode teilt das Geld in drei klare Bereiche auf: Fixkosten, Wünsche und Sparen. Ein automatisiertes System hilft dabei, das geld einteilen lernen dauerhaft umzusetzen. Regelmäßige Vertragschecks senken die Fixlast und erhöhen den Spielraum für Wünsche."
-date: 2026-12-16T01:34:28Z
-draft: true
-cadence_wait: true
-cadence_demoted: 2026-12-16T03:00:08Z
-cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-18 – Re-Queue für vollständigen Publish-Gate-Lauf"
+date: 2026-12-18T11:38:04Z
+draft: false
 tags: ["Budget planen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"

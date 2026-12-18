@@ -2,11 +2,8 @@
 title: "Notgroschen Höhe: Wie viel Puffer brauchst du wirklich?"
 description: Wie findest du die ideale Notgroschen Höhe? Wir berechnen dein Notfallpolster für verschiedene Haushalte und zeigen, wie du Tagesgeld Zinsen sinnvoll…
 kurzantwort: Die pauschale Empfehlung von drei Monatsgehältern dient nur als grobe Orientierung und passt selten exakt auf jede Lebenssituation. Nutze deine monatlichen Fixkosten statt deines Nettoeinkommens als Grundlage für die Kalkulation deines Puffers.
-date: 2026-12-07T10:32:52Z
-draft: true
-cadence_wait: true
-cadence_demoted: 2026-12-07T11:12:49Z
-cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-17 – Re-Queue für vollständigen Publish-Gate-Lauf"
+date: 2026-12-18T11:38:04Z
+draft: false
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
