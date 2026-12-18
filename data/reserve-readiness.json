@@ -2,14 +2,14 @@
   "target": 6,
   "ready": 0,
   "pool_size": 12,
-  "generated_at": "2026-12-18T10:03:43Z",
+  "generated_at": "2026-12-18T15:26:59Z",
   "candidates": [
     {
       "slug": "2026-12-16-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
       "ready": false,
       "sha256": "778014b7fac0eaba0c44674c2ccd787f0f557995e6f8632b41f1bbfa4938a2df",
       "flesch": 69.8,
-      "measured_at": "2026-12-18T10:01:19Z",
+      "measured_at": "2026-12-18T15:23:08Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
         "🛑 2026-12-16-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
@@ -32,7 +32,7 @@
       "ready": false,
       "sha256": "766cf925e5c1edbce4065122ecd3932a264811fa282be1bf8b88aa739356746f",
       "flesch": 63.8,
-      "measured_at": "2026-12-18T10:01:45Z",
+      "measured_at": "2026-12-18T15:23:50Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
         "🛑 2026-12-16-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
@@ -55,7 +55,7 @@
       "ready": false,
       "sha256": "0225dd1819960a166d6a802322c8edfdda47d335c58f3b638858b256b803034f",
       "flesch": 63.1,
-      "measured_at": "2026-12-18T10:02:11Z",
+      "measured_at": "2026-12-18T15:24:32Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
         "🛑 2026-12-16-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
@@ -78,7 +78,7 @@
       "ready": false,
       "sha256": "5c4f6bb3cb1d6327cc2f3cad9fc120dcc93508376002c18659ed4ab4bf828536",
       "flesch": 62.4,
-      "measured_at": "2026-12-18T10:02:37Z",
+      "measured_at": "2026-12-18T15:25:13Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
         "🛑 2026-12-16-heizperiode-beginn-2026-warum-der-gas-check-im-oktober: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
@@ -101,7 +101,7 @@
       "ready": false,
       "sha256": "fb400c1d9cd1b3fb80aafa8294f7bb73855eed05c01b31f57712200f9643aad3",
       "flesch": 61.3,
-      "measured_at": "2026-12-18T10:02:38Z",
+      "measured_at": "2026-12-18T15:25:16Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine.",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine."
@@ -122,7 +122,7 @@
       "ready": false,
       "sha256": "d5e46db0af22d5e4a787bb568216f55a66f8f47788e8e62b0c98de43e6f7d8fd",
       "flesch": 60.2,
-      "measured_at": "2026-12-18T10:03:07Z",
+      "measured_at": "2026-12-18T15:26:02Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-16-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -146,7 +146,7 @@
       "ready": false,
       "sha256": "6e674ea73d6f061b10b7a4e630f21d602847da08ebd051ebce883eb8544fcf31",
       "flesch": 60.9,
-      "measured_at": "2026-12-18T10:03:09Z",
+      "measured_at": "2026-12-18T15:26:05Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1224 Wörter / 9067 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1224 Wörter / 9067 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -167,7 +167,7 @@
       "ready": false,
       "sha256": "1625c8a2d98c395138a043d70818f7619ed3247d1e2f4f53bd07e6650e46b7c2",
       "flesch": 66.5,
-      "measured_at": "2026-12-18T10:03:36Z",
+      "measured_at": "2026-12-18T15:26:49Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-16-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -191,7 +191,7 @@
       "ready": false,
       "sha256": "f29ce4d9b8cfc65f4f6d212b553f371fafd68a995c4a22644ef52a43072f6a74",
       "flesch": 60.9,
-      "measured_at": "2026-12-18T10:03:38Z",
+      "measured_at": "2026-12-18T15:26:53Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
       "details": [
         "RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
@@ -213,7 +213,7 @@
       "ready": false,
       "sha256": "a723d2fe87099e0b087fa69efe5ec4903394e5a45dbf8a5592eaea9bbdc10815",
       "flesch": 64.9,
-      "measured_at": "2026-12-18T10:03:40Z",
+      "measured_at": "2026-12-18T15:26:55Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild."
@@ -234,7 +234,7 @@
       "ready": false,
       "sha256": "8d745109e7968144589f2556d276bf36a82b2c33e4692b484344be9110e9991a",
       "flesch": 62.9,
-      "measured_at": "2026-12-18T10:03:41Z",
+      "measured_at": "2026-12-18T15:26:57Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
@@ -256,7 +256,7 @@
       "ready": false,
       "sha256": "8e51a18dc0318ed83133ab6c2fea8154b0f8247bfddd9fbb65c663d59e00459a",
       "flesch": 61.8,
-      "measured_at": "2026-12-18T10:03:43Z",
+      "measured_at": "2026-12-18T15:26:59Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 940 Wörter / 6831 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 940 Wörter / 6831 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -275,7 +275,7 @@
   ],
   "measurement": {
     "kind": "full",
-    "run_id": "50270653332",
+    "run_id": "50323882531",
     "run_attempt": "1"
   }
 }

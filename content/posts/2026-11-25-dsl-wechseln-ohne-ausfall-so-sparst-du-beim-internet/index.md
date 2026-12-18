@@ -2,11 +2,10 @@
 title: "DSL wechseln ohne Ausfall: So sparst du beim Internet"
 description: Willst du DSL wechseln und dabei bares Geld sparen? Mit diesen Tipps gelingt der Internet Anbieterwechsel ohne Ausfallzeit und Technik-Frust.
 kurzantwort: Durch gesetzliche Regelungen ist die Versorgungssicherheit beim internet anbieterwechsel garantiert. Neukunden-Boni und Wechselprämien machen den Umstieg finanziell attraktiv. Ob du deinen Router mieten oder kaufen solltest, hängt von der geplanten Nutzungsdauer ab.
-date: 2026-12-16T09:51:49Z
+date: 2026-12-18T14:38:19Z
 draft: true
-cadence_wait: true
-cadence_demoted: 2026-12-16T09:52:44Z
-cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-18 – Re-Queue für vollständigen Publish-Gate-Lauf"
+cadence_demoted: 2026-12-18T14:39:05Z
+cadence_grund: "faktenfrische: 78969434dfaab5679386 (praezision): Pauschale 15 %‑Ersparnis‑Regel ohne Quellenangabe oder Modellkennzeichnung.; 9d58e6c24ba4e9f56d26 (praezision): Der Artikel nen…"
 tags: ["DSL-Vergleich"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
