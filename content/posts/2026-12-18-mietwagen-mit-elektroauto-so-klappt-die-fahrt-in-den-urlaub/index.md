@@ -69,7 +69,7 @@ Ein genauer Vergleich hilft, das Budget realistisch zu planen.
 ## Ladeplanung – Reichweite und Ladestationen
 
 Eine realistische Reichweite ist entscheidend, sonst musst du unterwegs nach einer Ladestation suchen.  
-Die meisten öffentlichen Ladestationen bieten unterschiedliche Ladeleistungen, die die Ladezeit stark beeinflussen.  
+Die meisten öffentlichen Ladestationen bieten unterschiedliche Ladeleistungen, die Ladezeit stark beeinflussen.  
 Eine gute Planung vermeidet Stress und zusätzliche Kosten für Schnellladen.
 
 | Ladestationstyp | Ladezeit (für 80 % Akku) | Kosten (angenommen) |

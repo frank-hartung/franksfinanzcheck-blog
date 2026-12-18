@@ -2,11 +2,8 @@
 title: "Heizungswartung: Gaskosten im Spätsommer clever senken"
 description: Mit der richtigen Heizungswartung sparst du bares Geld. Erfahre, wie du deine Wohnung winterfest machen kannst und Tarife rechtzeitig prüfst.
 kurzantwort: Eine Wartung im Spätsommer verhindert lange Wartezeiten und sichert die volle Effizienz der Anlage vor der Heizperiode. Das Entlüften der Heizkörper und die Dämmung von Rohren senken den Verbrauch ohne teure Investitionen.
-date: 2026-12-11T00:10:54Z
-draft: true
-cadence_wait: true
-cadence_demoted: 2026-12-11T00:11:42Z
-cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-17 – Re-Queue für vollständigen Publish-Gate-Lauf"
+date: 2026-12-18T11:38:04Z
+draft: false
 tags: ["Heizkosten senken", "Gastarif wechseln", "Gasrechnung prüfen", "Stromkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
