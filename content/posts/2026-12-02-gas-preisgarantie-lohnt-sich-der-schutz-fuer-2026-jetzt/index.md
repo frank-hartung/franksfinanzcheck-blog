@@ -3,7 +3,9 @@ title: "Gas Preisgarantie: Lohnt sich der Schutz für 2026 jetzt?"
 description: Steigende Energiekosten belasten das Budget. Erfahre, wie eine Gas Preisgarantie funktioniert, was 2026 wichtig wird und wie du deine Gasrechnung…
 kurzantwort: Eine Preisgarantie schützt oft nur vor Schwankungen beim Energiepreis, nicht vor Steuern oder staatlichen Umlagen. Die frühzeitige Prüfung der Vertragslaufzeiten verhindert teure Verlängerungen in der Grundversorgung.
 date: 2026-12-18T07:41:58Z
-draft: false
+draft: true
+cadence_demoted: 2026-12-18T07:42:53Z
+cadence_grund: "faktenfrische: 0be3f99f1ec296ac6803 (luecke): Der Artikel verschweigt das Risiko einer plötzlichen Einstellung der Belieferung trotz Preisgarantie, wie der aktuelle Fall des Anb…"
 tags: ["Heizkosten senken", "Gastarif wechseln", "Gasrechnung prüfen", "Stromkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"

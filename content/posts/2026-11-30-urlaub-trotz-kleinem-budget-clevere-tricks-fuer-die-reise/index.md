@@ -3,7 +3,9 @@ title: "Urlaub trotz kleinem Budget: Clevere Tricks für die Reise"
 description: "Urlaub kleines Budget: Urlaub trotz kleinem Budget? Entdecke 7 Strategien, wie du günstig verreisen kannst. Frank zeigt dir, wie du Reiseschnäppchen…"
 kurzantwort: Wer monatliche Verträge optimiert, schafft Raum für die Reisekasse ohne Verzicht im Alltag. Günstig verreisen klappt am besten außerhalb der starren Ferienzeiten und durch alternative Ziele.
 date: 2026-12-18T07:41:58Z
-draft: false
+draft: true
+cadence_demoted: 2026-12-18T07:42:53Z
+cadence_grund: "faktenfrische: 692daa3d7cedb7e41cef (praezision): Die Empfehlung öffentlicher Verkehrsmittel ignoriert die laut VZBV-Untersuchung oft intransparente und schwer nachvollziehbare …"
 tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
