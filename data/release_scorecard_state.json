@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T00:10:14Z",
+  "generated_at": "2026-12-18T00:39:05Z",
   "modus": "live",
   "commit": null,
   "kapazitaet": {
@@ -2328,7 +2328,7 @@
       "checks": []
     },
     "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": {
-      "sha256": "d405ceea25c97956260bf54cf94c317d749420151b3eed8935e80c953ad98f71",
+      "sha256": "a3d1b64b35357374db2371c7e2d07ea44c5d1cdf62921f9611a7b631daaeca0d",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2342,7 +2342,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-16",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",

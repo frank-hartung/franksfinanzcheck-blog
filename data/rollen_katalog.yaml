@@ -81,6 +81,8 @@ cluster:
         rolle: "Wechsel: Verbrauch, Vertragsende und Zählerdaten vorbereiten"
       - slug: 2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden
         rolle: "Nachweis: Zählerstand ablesen, melden, Schätzwerte vermeiden"
+      - slug: 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife
+        rolle: "Preisgarantie: Laufzeit und eingeschlossene Bestandteile prüfen"
 
   - id: K10-gebaeude-und-geraete
     pillar: strom-sparen

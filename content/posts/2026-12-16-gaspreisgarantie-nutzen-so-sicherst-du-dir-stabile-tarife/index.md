@@ -183,6 +183,10 @@ Ideal ist eine Dauer von 12 Monaten; das ist ein Modellwert. Das deckt genau ein
 ### Was passiert, wenn mein Anbieter während der Garantiezeit insolvent geht?
 In Deutschland ist die Energieversorgung gesetzlich gesichert. Sollte ein Anbieter ausfallen, springt sofort der örtliche Grundversorger ein. Du sitzt also nie im Kalten. Allerdings landest du dann meist in einem teureren Tarif. In einem solchen Fall hast du jedoch ein sofortiges Sonderkündigungsrecht und kannst dir schnell einen neuen, günstigen Anbieter suchen.
 
+**Weiterlesen:** [Ratgeber Strom und Gas sparen](../../pillar/strom-sparen/) · [Gasanbieter wechseln: Strategien gegen hohe Heizkosten](../../posts/2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten/)
+
+**Rechner:** [Tarifwechsel-Entscheidungsbaum: wechseln, nachverhandeln oder abwarten](../../werkzeuge/tarifwechsel-entscheidungsbaum/)
+
 ---
 
 👉 **Jetzt vergleichen und sparen:** [**→ Jetzt Gastarife vergleichen**](/go/gas/)
