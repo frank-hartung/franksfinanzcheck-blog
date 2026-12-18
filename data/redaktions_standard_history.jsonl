@@ -398,3 +398,5 @@
 {"zeit": "2026-12-16T19:36:14.644648+00:00", "slug": "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
 {"zeit": "2026-12-16T19:36:14.644648+00:00", "slug": "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
 {"zeit": "2026-12-16T23:52:45.812491+00:00", "slug": "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-18T13:07:53.513058+00:00", "slug": "2026-10-05-die-50-30-20-regel-einfach-erklaert", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
+{"zeit": "2026-12-18T13:07:53.647496+00:00", "slug": "2026-10-05-die-50-30-20-regel-einfach-erklaert", "regel": "GATE", "aktion": "draft (hold)"}
