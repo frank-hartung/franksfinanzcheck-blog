@@ -17,7 +17,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 8a7b7ce777236e5c9d0df47bf317ebe8467913a28694a5ee89112bd57b5ccfe4
+    sha256: 9f43fef330938ca797c9ed2338b2fa8aebb2345ca3f057cdcab6f1b47f68af18
     geprueft_am: 2026-12-18
 kurzantwort: "Für einen belastbaren Gasvergleich brauchst du Postleitzahl und echten Jahresverbrauch. Blende Boni zunächst aus, sortiere nach Gesamtpreis und prüfe anschließend Arbeitspreis, Grundpreis, Vertragslaufzeit, Kündigungsfrist und Garantieumfang auf der Anbieterseite. Rechne Jahr eins und das Folgejahr getrennt; meide Vorkasse und unpassende Paketmengen."
 social_posted: true
@@ -42,7 +42,6 @@ quellen:
     herausgeber: "Bundesnetzagentur"
 faktencheck: 2026-12-02
 ---
-
 
 Ein Tarifportal findet in Sekunden hunderte Gastarife. Danach kommt die echte Arbeit: Filter zurücksetzen, Bonus ausblenden und schauen, ob [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) und Laufzeit zueinander passen.
 

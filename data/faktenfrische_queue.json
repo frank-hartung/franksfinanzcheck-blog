@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-18 19:22 UTC",
+  "erzeugt": "2026-12-18 21:51 UTC",
   "uebersicht": {
     "gesamt": 176,
     "ratgeber": 6,
-    "faellig": 10,
+    "faellig": 7,
     "vorlauf": 0,
-    "bearbeitet": 10,
+    "bearbeitet": 7,
     "budget": 12,
     "budget_quelle": "Sockel (Erstellungstakt (--neu))",
     "geo_schnitt": 90,
-    "befunde": 529,
-    "befunde_im_lauf": 10,
+    "befunde": 523,
+    "befunde_im_lauf": 0,
     "fachbefunde": [
       {
         "id": "1b7c9b9cac0290f71242",
@@ -2284,66 +2284,6 @@
         "fassung_sha256": "50df966048c2443d21f242878bf2dcfc3c7b3689d3ddbb8ec8eca147ce5f84cd",
         "text_sha256": "aa7beef6e39daa84728b98fa74e1a35e32116478a3e1d53176a42686f68fbe01",
         "zuletzt_gesehen": "2026-12-03 04:19 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)",
-        "stelle": "Ein Drittel geht in das Fest, ein Drittel auf das Tagesgeld, ein Drittel tilgt teure Schulden.",
-        "beleg": "",
-        "id": "0d3a66e46cf1582223b3",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
-        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
-        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt",
-        "stelle": "Eine Familie mit vier Köpfen zahlt für Geschenke, Essen, Baum und Fahrt schnell mehrere hundert Euro.",
-        "beleg": "",
-        "id": "1b5e7d775f46dd8c289b",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
-        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
-        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich +0,4 % und damit deutlich unter der allgemeinen Inflation.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "58f03a64adaaf8125959",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
-        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis",
-        "stelle": "Wer im November kauft, zahlt den normalen Preis. Wer am 22. Dezember durch die Läden hetzt, zahlt den Preis der Eile.",
-        "beleg": "",
-        "id": "762d9fca4959597198f7",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
-        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
-        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten im Vergleich zum Vorjahr massiv verteuern kann.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "a7f5f01ef15a38839a0d",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
-        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr fehlt.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "bcc2bdf06220d5097133",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
-        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
       },
       {
         "id": "02441382ad867abc6391",
@@ -5712,8 +5652,8 @@
       "Konkrete Zahlen/Euro-Beträge im Text (Zitierbarkeit)": 13,
       "Mindestens eine Tabelle (extrahierbare Struktur)": 22,
       "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 45,
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 16,
-      "Sichtbares Prüfdatum (`faktencheck:`)": 10,
+      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 15,
+      "Sichtbares Prüfdatum (`faktencheck:`)": 7,
       "FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)": 3
     },
     "deckung_prozent": 283.5,
@@ -14107,7 +14047,7 @@
     "basis": "2026-12-18",
     "projiziert": false,
     "artikel": 176,
-    "faellig": 22,
+    "faellig": 19,
     "ueberfaellig": 11,
     "ueberfaellig_max_tage": 4,
     "naechste_frist": {
@@ -14126,7 +14066,7 @@
     "nachhol_frist_tage": 7,
     "abbau_tage": 1,
     "verletzungen_alt": 11,
-    "verletzungen_neu": 5,
+    "verletzungen_neu": 2,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
     "verletzungen": [
@@ -14135,33 +14075,6 @@
         "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
         "frist": "2026-12-18",
         "tag": "2026-12-19",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
-        "titel": "Frugalismus-Tipps: Mehr Freiheit durch klugen Verzicht",
-        "frist": "2026-12-19",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
-        "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
-        "frist": "2026-12-19",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
-        "titel": "Kreditkarte vergleichen: Kostenlos und sicher zahlen",
-        "frist": "2026-12-19",
-        "tag": "2026-12-20",
         "tage_zu_spaet": 1,
         "vorher_faellig": false,
         "folgeprüfung": false
@@ -14286,8 +14199,8 @@
       "erstverletzung": "2026-12-19",
       "erstverletzung_seite": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
       "erstverletzung_frist": "2026-12-18",
-      "verletzungen": 5,
-      "seiten": 5,
+      "verletzungen": 2,
+      "seiten": 2,
       "rueckstand_verletzungen": 11
     }
   },
@@ -14413,120 +14326,6 @@
       "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
       "aenderungen": [
         "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
-      ]
-    },
-    {
-      "slug": "2026-12-18-finanzielle-freiheit",
-      "titel": "Notgroschen aufbauen schritt für schritt: Sparplan",
-      "fassung_sha256": "38e491ea83c95e3cec00581ca98e38593d365d41d75b2e641fcde9bbe57d9c8e",
-      "text_sha256": "10b91d64a7bc093752ba6d29f1235855cf9740cc5ad2bd91c65bb98303f390cd",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 6,
-      "quellen": 4,
-      "befunde": [
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle für die Aussage, dass Automatisierung der wichtigste Hebel ist.",
-          "stelle": "Automatisierung ist der wichtigste Hebel für deinen langfristigen Erfolg.",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132"
-        },
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle für die Empfehlung, ein Tagesgeldkonto sei die ideale Wahl.",
-          "stelle": "Ein Tagesgeldkonto ist die ideale Wahl.",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468"
-        },
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle für die Aussage, dass 2026 Banken wieder attraktive Konditionen für Parkgeld bieten.",
-          "stelle": "Im Jahr 2026 bieten viele Banken wieder attraktive Konditionen für Parkgeld an.",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468"
-        }
-      ],
-      "geo": 67,
-      "fehler": [],
-      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen",
-      "aenderungen": [
-        "faktencheck: 2026-12-18"
-      ]
-    },
-    {
-      "slug": "2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub",
-      "titel": "Mietwagen mit Elektroauto: So klappt die Fahrt in den Urlaub",
-      "fassung_sha256": "b0e12c215d9ac921e03cc70340b3008b1cf802dc439837550b48e153d90d8c05",
-      "text_sha256": "9989eecc6640846d3076b26e882bbfea5294fa9d59be7ac644660ae5c0cdb412",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 4,
-      "quellen": 1,
-      "befunde": [
-        {
-          "typ": "luecke",
-          "text": "Behauptung, dass Strom an Normalladern generell günstiger als Benzin sei, fehlt jede belegbare Preisgrundlage.",
-          "stelle": "Strom ist in der Regel günstiger als Benzin, besonders an Normalladern.",
-          "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-        },
-        {
-          "typ": "luecke",
-          "text": "Der angenommene Strompreis von 0,30 €/kWh ist veraltet bzw. nicht belegt; aktuelle Preise liegen höher.",
-          "stelle": "Ein E‑Auto verbraucht 15 kWh/100 km bei 0,30 €/kWh → 13,50 € für Strom.",
-          "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-        },
-        {
-          "typ": "luecke",
-          "text": "Keine Quelle, die belegt, dass Nachladen üblicherweise zum höheren Schnellladen‑Tarif abgerechnet wird.",
-          "stelle": "Der Anbieter berechnet das Nachladen meist zum höheren Schnellladen‑Tarif.",
-          "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-        }
-      ],
-      "geo": 67,
-      "fehler": [],
-      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen",
-      "aenderungen": [
-        "faktencheck: 2026-12-18"
-      ]
-    },
-    {
-      "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
-      "titel": "Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub",
-      "fassung_sha256": "199259c8ea42e92da9d0ab9fe55264d05d6e3717ee7269ff0cdd4cba37d78822",
-      "text_sha256": "a2a958fd8b6a71a163101027e8133cd11324557031e5ab4ef8e233a4af1c7d16",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 4,
-      "quellen": 1,
-      "befunde": [
-        {
-          "typ": "luecke",
-          "text": "Der Ratgeber vernachlässigt rechtliche Risiken bei der Reiseplanung; laut OLG Rostock sind Klauseln zur Abwälzung von Quarantänekosten (z. B. bei Kreuzfahrten) unwirksam.",
-          "stelle": "Wenn die Reisekasse erst einmal gefüllt ist, geht es an die Planung. Auch hier kannst du viel falsch machen.",
-          "beleg": ""
-        },
-        {
-          "typ": "praezision",
-          "text": "Die Empfehlung zum Preisvergleich greift zu kurz, da insbesondere bei Bahnpreisen die Gestaltung laut vzbv-Untersuchung intransparent ist und Werbepreise oft nicht der Realität entsprechen.",
-          "stelle": "Wer blind das erstbeste Angebot bucht, verliert oft Geld, das er vorher mühsam gespart hat.",
-          "beleg": ""
-        },
-        {
-          "typ": "luecke",
-          "text": "Bei der Kalkulation der Reisekosten fehlen Hinweise auf die aktuelle Volatilität der Spritpreise, für die Verbraucherschützer derzeit einen Margendeckel fordern.",
-          "stelle": "Achte beim Mietwagen nicht nur auf den reinen Mietpreis. Oft verstecken sich Kosten in den Versicherungen oder Tankregelungen.",
-          "beleg": ""
-        },
-        {
-          "typ": "luecke",
-          "text": "Die genannten Ersparnisse beim Stromwechsel (100-200 €) sind Marktdaten ohne konkrete Quellenbasis; die verlinkte Übersichtsseite der Verbraucherzentrale enthält diese Werte nicht.",
-          "stelle": "Dabei lassen sich so oft 100 bis 200 € pro Jahr einsparen (Modellrechnung).",
-          "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-        }
-      ],
-      "geo": 67,
-      "fehler": [],
-      "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)",
-      "aenderungen": [
-        "faktencheck: 2026-12-18"
       ]
     }
   ]
