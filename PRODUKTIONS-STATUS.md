@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-18 22:05 UTC  
+**Stand:** 2026-12-18 23:30 UTC  
 **Stufe:** P1  
-**Befund:** Heute (Freitag, 2026-12-18) ist ein Publikationstag – der Engine-Lauf ist FEHLGESCHLAGEN und es sind 0 Artikel erschienen (Ziel: 2). – Bestand: 23 von Gates gehalten (ältester 7 Tage: faktenfrische: 3c7f7738d2fc811fe849 (luecke): Die Angabe, dass Einlagen bis 100.000 € gesetzlich geschützt sind, fehlt einer fundierten Quelle.; 4934ff2f7aa836154015 (luecke): K…)
+**Befund:** Heute (Freitag, 2026-12-18) ist ein Publikationstag – alle Slots vorbei, **0 Artikel** erschienen (Ziel: 2). – Bestand: 23 von Gates gehalten (ältester 7 Tage: ki-autopilot-rueckhalt (2026-12-15): YMYL-Bestand gesperrt (E09: Prüfung ist älter als 45 Tage, E10: nächster Review-Termin ist überfällig) – automatisch zurückgehalten, Rest des Bestands bleibt live. Zurück live nur mit gültiger Fachprüfung (editorial_review_gate – seal).)
 
 | Kennzahl | Wert |
 |---|---|
