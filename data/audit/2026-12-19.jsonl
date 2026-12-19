@@ -1,0 +1,1 @@
+{"ts": "2026-12-19T00:02:28Z", "module": "release_isolation", "action": "lauf", "input": {"commit": "95929f0c8284c1417e5a9ca3bf8ef0b5a4b7715d"}, "output": {"runden": null, "isoliert": null, "nachgefuellt": 0, "exit": 0}, "status": "ok", "critical": false, "commit": null}
