@@ -93,7 +93,7 @@ sys.path.insert(0, os.path.join(BLOG_DIR, "scripts"))
 import post_utils as pu  # noqa: E402
 import faktenfrische_befund_ledger as ledger  # noqa: E402
 import reserve_schreibschutz as schutz  # noqa: E402
-from net_safety import pruefe_url_ziel, sicherer_abruf  # noqa: E402
+from net_safety import jina_kopf, pruefe_url_ziel, sicherer_abruf  # noqa: E402
 
 try:  # gemeinsamer Multi-Provider-Zugang (nur Standardbibliothek)
     import llm_client  # noqa: E402
@@ -811,7 +811,7 @@ def sammle_web(url: str, begriffe: list[str], max_zeichen: int) -> tuple[dict | 
         return None, f"{domain_von(url)}: Ziel abgelehnt ({ziel_grund})"
     ziel = f"https://r.jina.ai/{url}"
     try:
-        daten = _abruf_mit_kurzretry(ziel, {"User-Agent": USER_AGENT})
+        daten = _abruf_mit_kurzretry(ziel, jina_kopf(USER_AGENT))
         text = daten.decode("utf-8", errors="replace")
     except ValueError as exc:
         if "Groessenlimit" in str(exc):

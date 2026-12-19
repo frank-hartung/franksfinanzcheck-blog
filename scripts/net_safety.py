@@ -32,6 +32,7 @@ AUFRUF
 from __future__ import annotations
 
 import ipaddress
+import os
 import socket
 import sys
 import urllib.error
@@ -312,8 +313,43 @@ def sicherer_abruf_status(
         return int(getattr(antwort, "status", 200)), str(antwort.geturl())
 
 
+def jina_kopf(user_agent: str) -> dict:
+    """Kopfzeilen für den Jina Reader (r.jina.ai).
+
+    Ohne ``JINA_API_KEY`` gilt das bisherige anonyme Verhalten – die
+    Gratisstufe antwortet gelegentlich mit HTTP401 (Anti-Abuse). Mit
+    gesetztem Operator-Schlüssel meldet sich der Reader an
+    (``Authorization: Bearer …``) und diese Fehlerklasse entfällt im
+    Dauerbetrieb. Der Schlüssel wird ausschließlich in die Kopfzeile
+    übernommen: nie in Logs, Fehlertexte, Reports oder selftest-Ausgaben.
+    """
+    kopf = {"User-Agent": user_agent}
+    key = os.environ.get("JINA_API_KEY", "").strip()
+    if key:
+        kopf["Authorization"] = f"Bearer {key}"
+    return kopf
+
+
 def selftest() -> int:
     fehler: list[str] = []
+
+    # JINA_API_KEY: an-/abwesend steuert die Authorization-Kopfzeile; ein
+    # leerer Wert ist dasselbe wie kein Schlüssel (Secret vor Einrichtung).
+    _key_alt = os.environ.pop("JINA_API_KEY", None)
+    try:
+        if "Authorization" in jina_kopf("ua"):
+            fehler.append("Ohne JINA_API_KEY darf keine Authorization-Kopfzeile entstehen")
+        os.environ["JINA_API_KEY"] = "   "
+        if "Authorization" in jina_kopf("ua"):
+            fehler.append("Leeres JINA_API_KEY muss wie kein Schlüssel behandelt werden")
+        os.environ["JINA_API_KEY"] = "selftest-token"
+        if jina_kopf("ua").get("Authorization") != "Bearer selftest-token":
+            fehler.append("JINA_API_KEY wird nicht als Bearer-Kopfzeile weitergegeben")
+    finally:
+        if _key_alt is None:
+            os.environ.pop("JINA_API_KEY", None)
+        else:
+            os.environ["JINA_API_KEY"] = _key_alt
 
     sperr_ziele = [
         ("file:///etc/passwd", False),

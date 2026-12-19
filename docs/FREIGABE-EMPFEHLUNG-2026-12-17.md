@@ -352,3 +352,18 @@ gh run list --workflow=faktenfrische.yml --limit 15           # Tageslauf-Status
 **Erwartung nach dem Merge:** Der nächste Scheduled-Lauf (Takt `40 4 * * *` UTC) läuft mit Seal-Skip und grünen Wachen → **Exit0** erwartet; einziges verbleibendes Störungsrisiko ist die Provider-Quote (gemini429-Klasse) – Beobachtung, kein Codepfad. `regression` bleibt dauerhaft nur an `test_sieben_tage_ausfall` rot (`16 !=0`): struktureller Fristen-Rückstand (196 über Frist), der sich nur über die F1/F4-CI-Läufe mit Provider-Schlüsseln räumen lässt – kein Required Check, kein Merge-Blocker.
 
 **Restliste Operator (unverändert):** `JINA_API_KEY`, GROQ-Remediation (falls Providerseite), PINTEREST Token Re-Auth, F4×40 + F1×4 (CI), KFZ Editorial-Loop, Partnerbedingungen **29.12.2026**, PR #1591 (Owner-Rebase).
+
+### 7.7 Einrichtung des JINA_API_KEY (18.12.2026) – ein Handgriff des Betreibers
+
+**Sachverhalt.** Der Jina Reader (`r.jina.ai`) liefert die Web-Dossiers der Faktenfrische und der Werkbank. Ohne Anmeldung antwortet die Gratisstufe der Reader-Kette gelegentlich mit HTTP401 (Anti-Abuse) – das ist die einzige noch offene Ausfallklasse der Recherche (Beleg: Diagnose-Läufe vom17.12., Dossier-Läufe selbst liefen). Mit angemeldetem Schlüssel entfällt diese Fehlerklasse dauerhaft.
+
+**Stand im PR (Code und Workflows sind vorbereitet, Merge davon nicht abhängig):**
+- `scripts/net_safety.py` liefert `jina_kopf()`: bei gesetztem `JINA_API_KEY` kommt `Authorization: Bearer …` dazu, ohne Schlüssel (oder mit leerem Secret) gilt unverändert das anonyme Verhalten – fail-safe. Der Schlüssel steht nie in Logs, Fehlertexten oder Reports; der Selftest pinnt beide Zweige (`python3 scripts/net_safety.py --selftest`,27 Fälle grün).
+- Verdrahtet in den Läufen, die Jina primär nutzen: **faktenfrische.yml** (alle3 Schritte), **agent-reach-research.yml**, **werkbank.yml** (Gate + Antwortwerk), **poppy-werkbank.yml**.
+
+**Einrichtung (etwa2 Minuten, nur Betreiber-Zugang nötig):**
+1. **Schlüssel erzeugen:** https://jina.ai → Anmelden → Dashboard → „API Keys" → *Create API Key* (Reader-Anbindung; das kostenlose Kontingent reicht für den Dauerbetrieb).
+2. **Secret hinterlegen:** GitHub → `frank-hartung/franksfinanzcheck-blog` → *Settings* → *Secrets and variables* → *Actions* → **New repository secret** → Name exakt `JINA_API_KEY`, Value = der erzeugte Schlüssel.
+3. **Fertig** – kein weiteres Code-Update: die genannten Workflows lesen `${{ secrets.JINA_API_KEY }}` bereits. Solange das Secret fehlt, läuft alles wie bisher (anonym); gesetzt, schaltet es die401-Klasse ab.
+
+**Verifikation nach dem Secret:** Der nächste Faktenfrische-Lauf (Takt04:40Z UTC) meldet im Diagnoseschritt `jina: ok` ohne `HTTP401`; `python3 scripts/net_safety.py --selftest` bleibt grün (27 Fälle, auch unter vorgestellter Uhr).
