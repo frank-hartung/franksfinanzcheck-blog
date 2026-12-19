@@ -107,7 +107,7 @@ budget:
   #  Die Heilung ist nicht „weniger messen“: Die Intervalle oben
   #  bleiben unangetastet. Es wird mehr geliefert.
   auto_skalierung: true         # Budget folgt dem Bedarf (unten)
-  hartes_limit_pro_lauf: 23     # 21 nötige + 2 Reserveplätze im Vollrückstands-Stresstest (05.12.2026)
+  hartes_limit_pro_lauf: 27     # Auto-Bedarf 25 + 2 Reserve (NACHMESSUNG 18.12.2026, C45)
   #  05.12.2026: 21 → 23. Die frische Regression über den aktuellen Bestand
   #  ergab im Vollrückstand (Stichtag 11.03.2027) einen Bedarf von 21
   #  Prüfungen je Lauf. Das bisherige Limit 21 ließ keine Reserve und brach
@@ -118,6 +118,17 @@ budget:
   #  (scripts/faktenfrische_kapazitaet.py, Governance C45): Es muss
   #  den Bedarf auch an einem Spitzentag decken. Reicht es nicht
   #  mehr, wird der Bau rot, BEVOR der Bestand rot wird.
+  #  NACHMESSUNG 18.12.2026 (C45, Bestand 176 Seiten nach dem Faktenfrische-
+  #  Lauf von main): Bei Limit 23 deckt das Auto-Budget (25) nicht – der
+  #  simulierte Weg des Bots reißt zwei künftige Fristen (u. a.
+  #  `2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen`,
+  #  Frist 19.12.), die C45-Wache meldet „strukturell unterdeckt“.
+  #  GEMESSEN: Takt 2×/Tag (cron-Zusatz) reicht NICHT (Bot-Selektion, nicht
+  #  Rohkapazität); Intervalle bleiben unangetastet (Frische-Vertrag).
+  #  Auto-Skalierung wünscht 25, daher 25 + 2 Reserve = 27 nach der Regel
+  #  „gemessener Bedarf plus zwei Plätze“. Betreiberfreigabe Arena-Dialog
+  #  18.12.2026. Kapazitätstest unverändert (nur der dokumentierte
+  #  7-Tage-Ausfall bleibt rot).
 
 # --- Deckungsrechnung: Vorlauf, Nachholfrist, Horizont ---------------
 #  Warum ein Vorlauf? Ein Artikel wird nicht an dem Tag fällig, an

@@ -152,14 +152,14 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 | Seiten im Bestand (Posts + Ratgeber) | 176 |
 | Fällig heute / überfällig | 25 / 12 |
 | Bedarf | 4,23 Prüfungen/Tag (29,6/Woche) |
-| Angebot | 23,00/Tag (Budget 23 × 1,00 Läufe/Tag) |
-| **Deckung** | **543 %** |
-| Rückstand abgebaut | in 1 Tagen (Frist 7 Tage) |
+| Angebot | 25,00/Tag (Budget 25 × 1,00 Läufe/Tag) |
+| **Deckung** | **591 %** |
+| Rückstand abgebaut | in 0 Tagen (Frist 7 Tage) |
 | Nächste Frist | `2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich` am 2026-12-20 (in 1 Tagen) |
-| Empfohlenes Budget | 23 je Lauf (Limit 23) |
+| Empfohlenes Budget | 25 je Lauf (Limit 27) |
 | Spitzentag (#1039) | ✅ mitgemessen (49 Bündeltage, kein Befund) |
 
-❌ **Strukturell unterdeckt:** Auch das harte Limit baut den Rückstand nicht fristgerecht ab. Zu entscheiden sind Takt oder Intervall – in `data/agent_reach/faktenfrische.yaml`, menschlich (die Maschine entscheidet das nie).
+✅ Deckung ausreichend: Der Takt kann den Bestand halten. Ein roter Faktenstand ist damit ein echter Inhaltsbefund (F4), kein Kadenz-Artefakt.
 
 ## Blockierende Funde (51 Artikel)
 
