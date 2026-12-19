@@ -70,13 +70,46 @@ def _gehalten(pfad: Path) -> bool:
     return park_state.ist_hold(pfad.read_text(encoding="utf-8"))
 
 
+def _cadence_halt(pfad: Path) -> bool:
+    """Dokumentierter Kadenz-Halt (`cadence_wait` + `cadence_grund`) – R3-Ausnahme.
+
+    Die Kadenz-Mechanik (content-engine, Zurückstufung am Slot) setzt statt
+    eines park_state-Holds `cadence_wait: true` mit `cadence_grund` – ein
+    benannter Zustand mit Grund, genau wie R3 ihn für Holds verlangt
+    („Der Beitrag war live, ist kurz nicht gebaut und kommt über einen
+    benannten Pfad zurück"). Ohne ausfüllbaren Grund zählt nichts
+    (fail-closed): ein stiller Entwurf bleibt Befund.
+    """
+    text = pfad.read_text(encoding="utf-8")
+    if not re.search(r"^cadence_wait:\s*true\b", text, re.M):
+        return False
+    treffer = re.search(r"^cadence_grund:\s*(.+)$", text, re.M)
+    if not treffer:
+        return False
+    return bool(treffer.group(1).strip().strip("\"'"))
+
+
+def r3_verstoss(eintrag: dict) -> bool:
+    """R3-Entscheidung an EINER Quelle (V7): stiller Entwurf ist Befund,
+    dokumentierte Haltformen (park_state-Hold, Kadenz-Halt) sind es nicht.
+
+    Prüfung UND Wachen rufen nur diese Funktion auf. Eine zweite Inline-
+    Fassung der Bedingung im Test hat am 19.12.2026 diesen Drift wieder
+    eingebaut (test_katalog_und_map_stimmen_ueberein meldete die beiden
+    kadenz-gestuften Entwürfe erneut als R3, obwohl pruefen() sie
+    korrekt erkannte)."""
+    return bool(eintrag["entwurf"] and not eintrag["gehalten"]
+                and not eintrag.get("cadence_halt"))
+
+
 def bestand() -> dict[str, dict]:
     """Alle Beiträge: slug -> {titel, pillar, entwurf, gehalten, pfad}."""
     daten = {}
     for pfad in sorted(POSTS.glob("*/index.md")):
         daten[pfad.parent.name] = {
             "titel": _titel(pfad), "pillar": _pillar(pfad),
-            "entwurf": _entwurf(pfad), "gehalten": _gehalten(pfad), "pfad": pfad,
+            "entwurf": _entwurf(pfad), "gehalten": _gehalten(pfad),
+            "cadence_halt": _cadence_halt(pfad), "pfad": pfad,
         }
     return daten
 
@@ -142,7 +175,11 @@ def pruefen(katalog: dict, map_pfad: Path = MAP,
             # ausschließen oder einzeln aus dem Katalog streichen, verlöre
             # die Kuratierung seine Zusage. Eine stiller `manual`-Entwurf
             # oder ein `lost`-Rest bleibt dagegen ein Befund.
-            if posts[slug]["entwurf"] and not posts[slug]["gehalten"]:
+            # Kadenz-Halt (19.12.2026): `cadence_wait` + `cadence_grund` ist
+            # derselbe benannte Zustand wie ein park_state-Hold – die Kadenz-
+            # Mechanik setzt park_state nicht. Ohne Grund zählt nichts
+            # (fail-closed), ein stiller Entwurf bleibt Befund.
+            if r3_verstoss(posts[slug]):
                 befunde.append(f"{cid}: Entwurf im Katalog (R3) – {slug}")
             if posts[slug]["pillar"] != pillar:
                 befunde.append(f"{cid}: Beitrag gehört zu pillar "
@@ -339,6 +376,17 @@ def selftest() -> int:
     c3["pillar"] = "versicherungen"
     if not any("Beitrag gehört zu pillar" in f for f in pruefen(sabotiert3)):
         fehler.append("Pillar-Konflikt wird nicht gemeldet")
+
+    # 5. R3-Kadenz: cadence_wait MIT Grund ist kein Befund, ohne Grund schon.
+    posts5 = bestand()
+    slug5 = katalog["cluster"][0]["beitraege"][0]["slug"]
+    posts5[slug5] = dict(posts5[slug5], entwurf=True, gehalten=False,
+                         cadence_halt=True)
+    if any("Entwurf im Katalog" in f for f in pruefen(katalog, posts=posts5)):
+        fehler.append("R3: cadence_wait mit Grund wird als Befund gemeldet")
+    posts5[slug5] = dict(posts5[slug5], cadence_halt=False)
+    if not any("Entwurf im Katalog" in f for f in pruefen(katalog, posts=posts5)):
+        fehler.append("R3: stiller Entwurf ohne cadence_halt wird nicht gemeldet")
 
     if fehler:
         print("🛑 ROLLENKATALOG-SELBSTTEST FEHLGESCHLAGEN:")
