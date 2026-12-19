@@ -8,18 +8,18 @@ function storage() {
   const values = new Map();
   return { get: async key => values.get(key), put: async (key, value) => values.set(key, value), values };
 }
-function harness({ runs = [], meta = 'active', failGet = false, failPost = false } = {}) {
+function harness({ runs = [], meta = 'active', failGet = false, failPost = false, totalCount = runs.length } = {}) {
   const calls = [];
   const fetchFn = async (url, options) => {
     calls.push({ url, options });
     if (options.method === 'POST') return new Response(null, { status: failPost ? 503 : 204 });
     if (failGet) return new Response(null, { status: 503 });
-    return Response.json(url.includes('/runs?') ? { workflow_runs: runs } : { state: meta });
+    return Response.json(url.includes('/runs?') ? { total_count: totalCount, workflow_runs: runs } : { state: meta });
   };
   return { calls, fetchFn };
 }
 async function run(h, store = storage(), now = NOW, token = 'test-secret') {
-  return tick({ storage: store, fetchFn: h.fetchFn, token, now, log: silent });
+  return tick({ storage: store, fetchFn: h.fetchFn, token, now, log: silent, dispatchEnabled: true });
 }
 function entry(age, status = 'completed', branch = 'main') {
   return { head_branch: branch, status, created_at: new Date(NOW - age).toISOString() };
@@ -58,7 +58,7 @@ test('fehlgeschlagener oder zeitlich unklarer POST wird nicht sofort wiederholt'
   assert.equal(h.calls.filter(c => c.options.method === 'POST').length, 2);
 });
 test('kein blindes Dispatch bei unlesbarem Laufbuch, falschem Branch oder deaktiviertem Workflow', async () => {
-  for (const opts of [ { failGet: true }, { meta: 'disabled_manually' }, { runs: [entry(1000, 'completed', 'arena/test')] },
+  for (const opts of [ { failGet: true }, { totalCount: 9 }, { meta: 'disabled_manually' }, { runs: [entry(1000, 'completed', 'arena/test')] },
     { runs: [{ head_branch: 'main', status: 'completed', created_at: 'invalid' }] } ]) {
     const h = harness(opts);
     await assert.rejects(run(h));
@@ -188,12 +188,12 @@ test('Dispatch-Weiterleitung bleibt Fehler und der Cooldown bleibt bestehen', as
   const fetchFn = async (url, options) => {
     calls.push({url, options});
     if (options.method === 'POST') return new Response(null, {status: 307, headers: {Location: 'https://evil.test/'}});
-    return Response.json(url.includes('/runs?') ? {workflow_runs: []} : {state: 'active'});
+    return Response.json(url.includes('/runs?') ? {total_count: 0, workflow_runs: []} : {state: 'active'});
   };
-  await assert.rejects(tick({storage: store, fetchFn, token: 'test-secret', now: NOW, log: silent}));
+  await assert.rejects(tick({storage: store, fetchFn, token: 'test-secret', now: NOW, log: silent, dispatchEnabled: true}));
   assert.equal(calls.filter(c => c.options.method === 'POST').length, 2);
   assert.ok(calls.every(c => c.options.redirect === 'manual' && c.url.startsWith('https://api.github.com/')));
-  const second = await tick({storage: store, fetchFn, token: 'test-secret', now: NOW+60_000, log: silent});
+  const second = await tick({storage: store, fetchFn, token: 'test-secret', now: NOW+60_000, log: silent, dispatchEnabled: true});
   assert.deepEqual(second.map(x => x.state), ['wartezeit', 'wartezeit']);
   assert.equal(calls.filter(c => c.options.method === 'POST').length, 2);
 });
@@ -208,4 +208,14 @@ test('Weiterleitung beim Monitoring ist ein Fehler und wird nicht verfolgt', asy
   assert.equal(calls.filter(c => c.url === HEARTBEAT).length, 1);
   assert.ok(calls.every(c => c.options.redirect === 'manual'));
   assert.ok(calls.every(c => c.url !== 'https://evil.test/'));
+});
+
+
+test('Beobachtung ist Standard: keine GitHub-POSTs, kein Cooldown-Verbrauch', async () => {
+  const h = harness();
+  const store = storage();
+  const results = await tick({ storage: store, fetchFn: h.fetchFn, token: 'test', now: NOW, log: silent });
+  assert.deepEqual(results.map(x => x.state), ['dispatch-kandidat', 'dispatch-kandidat']);
+  assert.ok(h.calls.every(c => !c.options.method));
+  assert.equal(store.values.size, 0);
 });

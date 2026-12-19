@@ -12,23 +12,28 @@ export class Probe {
   async fetch(request) {
     const mode = new URL(request.url).pathname;
     const calls = []; const logs = []; let success = false;
+    const active = mode.startsWith('/active');
+    const stale = active || mode === '/observe';
     await this.state.blockConcurrencyWhile(async () => {
       try {
-        await monitoredTick({ storage: this.state.storage, token: 'test-token',
+        await monitoredTick({ storage: this.state.storage, token: 'test-token', dispatchEnabled: active,
           heartbeatUrl: 'https://hc-ping.com/00000000-0000-4000-8000-000000000001',
           now: Date.parse('2026-12-09T12:00:00Z'), log: {log: v => logs.push(v)},
           fetchFn: async (url, options) => {
             // Construct the request in workerd as real fetch would, so an
             // unsupported redirect mode fails, even with mocked transport.
             const actual = new Request(url, options);
-            calls.push({ host: new URL(actual.url).hostname, redirect: actual.redirect });
+            calls.push({ host: new URL(actual.url).hostname, redirect: actual.redirect, method: actual.method,
+              ...(actual.url.endsWith('/dispatches') ? { body: await actual.json() } : {}) });
             if (mode === '/github-redirect' && actual.url.includes('api.github.com'))
               return new Response(null, { status: 302, headers: { Location: 'https://evil.test/' } });
             if (actual.url.includes('hc-ping.com'))
               return new Response(null, { status: mode === '/heartbeat-redirect' ? 302 : 200,
                 headers: { Location: 'https://evil.test/' } });
-            return Response.json(actual.url.includes('/runs?') ? {workflow_runs:[{
-              head_branch:'main',status:'completed',created_at:'2026-12-09T11:59:59Z'
+            if (actual.url.endsWith('/dispatches'))
+              return new Response(null, { status: mode === '/active-error' ? 503 : 204 });
+            return Response.json(actual.url.includes('/runs?') ? {total_count:1,workflow_runs:[{
+              head_branch:'main',status:'completed',created_at: stale ? '2026-12-09T08:00:00Z' : '2026-12-09T11:59:59Z'
             }]} : {state:'active'});
           },
         });
@@ -66,5 +71,37 @@ test('workerd: echter Request im Durable Object und keine Redirects folgen', asy
       if (mode === '/github-redirect') assert.ok(data.calls.every(c => c.host !== 'hc-ping.com'));
       assert.ok(!JSON.stringify(data.logs).includes('test-token'));
     }
+  } finally { await mf.dispose(); }
+});
+
+
+test('workerd: Beobachtung, Freigabe, persistenter Cooldown und negativer Signalpfad', async () => {
+  const worker = await readFile(new URL('../worker.mjs', import.meta.url), 'utf8');
+  const mf = new Miniflare(convertV4MiniflareOptions({
+    modules: [
+      {type:'ESModule', path:'probe.mjs', contents:probe},
+      {type:'ESModule', path:'worker.mjs', contents:worker},
+    ],
+    compatibilityDate: '2026-12-01', durableObjects: {PROBE:'Probe'},
+  }));
+  try {
+    const run = async mode => (await mf.dispatchFetch(`https://probe.test/${mode}`)).json();
+    const states = result => JSON.parse(result.logs[0]).results.map(x => x.state);
+    const posts = result => result.calls.filter(x => x.host === 'api.github.com' && x.method === 'POST');
+    const heartbeat = result => result.calls.some(x => x.host === 'hc-ping.com');
+    const observe = await run('observe');
+    assert.equal(observe.success, true);
+    assert.deepEqual(states(observe), ['dispatch-kandidat', 'dispatch-kandidat']);
+    assert.equal(posts(observe).length, 0);
+    assert.equal(heartbeat(observe), true);
+    const failed = await run('active-error');
+    assert.equal(failed.success, false);
+    assert.equal(heartbeat(failed), false);
+    assert.deepEqual(posts(failed).map(x => x.body), [
+      {ref: 'main', inputs: {}}, {ref: 'main', inputs: {takt: 'triage'}},
+    ]);
+    const retry = await run('active');
+    assert.deepEqual(states(retry), ['wartezeit', 'wartezeit']);
+    assert.equal(posts(retry).length, 0);
   } finally { await mf.dispose(); }
 });
