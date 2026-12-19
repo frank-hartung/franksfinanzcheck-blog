@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T11:25:17Z",
-  "modus": "live",
-  "commit": null,
+  "generated_at": "2026-12-19T13:26:17Z",
+  "modus": "kandidaten",
+  "commit": "15a33d2494771af2bd5d12799337343088f675d0",
   "kapazitaet": {
     "stichtag": "2026-12-19",
     "basis": "2026-12-19",
@@ -659,7 +659,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F1-faktenfrische",
@@ -1046,7 +1046,7 @@
       ]
     },
     "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": {
-      "sha256": "5d515f6d8768207fbf9318df88182126b47abd63cc901aff37cc3bbf3d5df955",
+      "sha256": "acdeee648743b49bb86ff443222a5f1ce357bc3ee1a2d57e684a10369bf355e4",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1060,7 +1060,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1507,7 +1507,7 @@
       ]
     },
     "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": {
-      "sha256": "a74ebc17f774d859b69ab8f53c20f086cb137d32e23d77f10eead4396d68c920",
+      "sha256": "f6df0b9c2f02eba2bb6e5999e21ff71eb0015afac91025209f3413b40f064493",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1521,7 +1521,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
