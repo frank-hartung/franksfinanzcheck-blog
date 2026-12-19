@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T15:07:29Z",
+  "generated_at": "2026-12-19T15:47:49Z",
   "modus": "kandidaten",
-  "commit": "2dbafc8039a60d6c73c9ab6bc559264eabc87a88",
+  "commit": "ca15837d4f8969889720fd7b269eebc6252c5a0d",
   "kapazitaet": {
     "stichtag": "2026-12-19",
     "basis": "2026-12-19",
     "projiziert": false,
     "artikel": 176,
-    "faellig": 21,
+    "faellig": 20,
     "ueberfaellig": 8,
     "ueberfaellig_max_tage": 5,
     "naechste_frist": {
@@ -16,12 +16,12 @@
       "frist": "2026-12-20",
       "restlaufzeit": 1
     },
-    "budget": 21,
+    "budget": 20,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 21.0,
+    "kapazitaet_je_tag": 20.0,
     "bedarf_je_tag": 4.233,
     "bedarf_je_woche": 29.6,
-    "deckung_prozent": 496.1,
+    "deckung_prozent": 472.4,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -120,7 +120,7 @@
       "rueckstand_verletzungen": 8
     },
     "sockel": 12,
-    "empfohlenes_budget": 21,
+    "empfohlenes_budget": 20,
     "empfehlung_erreicht": true,
     "hartes_limit": 27,
     "spitze_geprueft": 51
@@ -171,12 +171,13 @@
         "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
         "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
         "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
+        "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
         "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
         "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
         "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
       ],
-      "anzahl": 42
+      "anzahl": 43
     },
     {
       "check": "F1-faktenfrische",
@@ -202,9 +203,10 @@
       "quelle": "scripts/check_length.py (Status unter-/ueber-optimum)",
       "artikel": [
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
-        "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp"
+        "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
+        "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
       ],
-      "anzahl": 2
+      "anzahl": 3
     },
     {
       "check": "T1-zeichenlaenge",
@@ -230,23 +232,23 @@
     }
   ],
   "befundlage": {
-    "offen": 519,
-    "seiten": 103,
-    "live_befunde": 138,
-    "live_seiten": 42,
-    "ueberholt": 293,
+    "offen": 578,
+    "seiten": 107,
+    "live_befunde": 146,
+    "live_seiten": 43,
+    "ueberholt": 292,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 50,
     "frist_tage": 14,
-    "ueber_frist": 238,
+    "ueber_frist": 231,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
       "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 6,
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 2,
       "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 1,
-      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 21,
+      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 25,
       "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 4,
       "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 3,
       "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 2,
@@ -257,7 +259,7 @@
       "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": 1,
       "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser": 2,
       "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug": 2,
-      "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor": 8,
+      "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor": 7,
       "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro": 1,
       "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": 2,
       "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": 1,
@@ -278,7 +280,8 @@
       "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 1,
       "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": 12,
       "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": 5,
-      "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 5,
+      "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 7,
+      "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": 3,
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
       "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3,
       "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": 3,
@@ -1220,7 +1223,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "0aa915539d57841e5014 (luecke): Die Aussage, dass die Verbraucherzentrale empfiehlt, Boni im ersten Vergleich auszublenden, fehlt eine Quellenangabe.; 4f72f4588ad6b244e421 (praezision): Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag meist über den Vermieter oder die Eigentümer.; 5e1be48085014a836807 (luecke): Der angegebene BDEW‑Durchschnittspreis von 11,93 Cent/kWh für 2026 wird"
+          "detail": "0aa915539d57841e5014 (luecke): Die Aussage, dass die Verbraucherzentrale empfiehlt, Boni im ersten Vergleich auszublenden, fehlt eine Quellenangabe.; 4f72f4588ad6b244e421 (praezision): Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag meist über den Vermieter oder die Eigentümer.; 6fdf31c3b68b6122bd0d (praezision): Die pauschale Formulierung, dass bei zentraler Heizung der Vermiete"
         }
       ]
     },
@@ -2052,18 +2055,18 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "44f5c5a9286b731dc6f3 (luecke): Seit 2021 gibt es eine neue Skala von A bis G; alte Bezeichnungen wie A+++ wurden abgeschafft.; 473ba166be861aa018e8 (praezision): Die besten Tarife findest du über unseren Partner‑Vergleich.; 567db5c17f67e9e010a9 (luecke): Der Strompreis liegt bei 0,40 € pro kWh.; cf3382a7c7895a57c72f (luecke): Ein alter Kühlschrank verbraucht 350 kWh pro Jahr, ein neues Gerät der K"
+          "detail": "1c16fbf05dbe78d0d01d (luecke): Die Modellrechnung nutzt 0,40 €/kWh als Basis; die als Beleg angeführte Seite der Bundesnetzagentur ist eine reine Themenübersicht ohne die erforderlichen Marktdaten oder Referenzpreise.; 44f5c5a9286b731dc6f3 (luecke): Seit 2021 gibt es eine neue Skala von A bis G; alte Bezeichnungen wie A+++ wurden abgeschafft.; 473ba166be861aa018e8 (praezision): Die besten Tarife f"
         }
       ]
     },
     "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": {
       "sha256": "6aac424a739b40d591d5e98a953fbd7d17ef3cc445f7181e0fbf5695e6c60afd",
-      "urteil": "warnung",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "warnung",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -2073,6 +2076,12 @@
       "naechste_pruefung": "2027-02-02",
       "siegel_drift": "unverändert",
       "checks": [
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "13324b72be7ab565816f (luecke): Ab drei Stunden Verspannung am Endziel kann ein Anspruch auf Ausgleich bestehen; das ist ein Modellwert.; b447cbb719ea82e21b45 (luecke): Schlichtungsstelle Reise & Verkehr bzw. Schlichtungsstelle Luftverkehr beim Bundesamt für Justiz sind zuständig.; c46e3ad3642e88b45deb (luecke): Du hast in Deutschland drei Jahre Zeit für die Forderung."
+        },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
