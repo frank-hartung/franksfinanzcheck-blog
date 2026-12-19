@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18 10:14:20 UTC",
- "exit_code": 0,
+ "generated_at": "2026-12-19 09:47:53 UTC",
+ "exit_code": 1,
  "modus": "FIX",
- "checked_articles": 174,
- "checked_links": 401,
+ "checked_articles": 177,
+ "checked_links": 410,
  "healed_count": 0,
  "healed": [],
  "findings": [
@@ -32,7 +32,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 34,
+   "line": 36,
    "route": "strom",
    "slot": "top",
    "owner": "human",
@@ -43,7 +43,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 209,
+   "line": 211,
    "route": "strom",
    "slot": "end",
    "owner": "human",
@@ -336,6 +336,50 @@
    "severity": "P3",
    "blocking": false,
    "problem": "top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW3",
+   "slug": "2026-12-18-finanzielle-freiheit",
+   "line": 75,
+   "route": "tagesgeld",
+   "slot": "intext",
+   "owner": "human",
+   "severity": "P1",
+   "blocking": true,
+   "problem": "Angebot wird falsch benannt: Ziel ist ein Angebot der C24 Bank (CHECK24-Tochter), kein Marktvergleich – der Anker muss das nennen (C24)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub",
+   "line": 13,
+   "route": "allgemein",
+   "slot": "top",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "top-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Mietwagen“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub",
+   "line": 101,
+   "route": "allgemein",
+   "slot": "mid",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "mid-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Mietwagen“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub",
+   "line": 181,
+   "route": "allgemein",
+   "slot": "end",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Mietwagen“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
   }
  ],
  "errors": []
