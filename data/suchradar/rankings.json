@@ -1,18 +1,18 @@
 {
- "stand": "2026-12-18T13:46:20.768305+02:00",
+ "stand": "2026-12-19T13:10:05.838538+02:00",
  "rankings": [
   {
-   "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
+   "anfrage": "FranksFinanzcheck",
+   "eigener_rang": 1,
    "vorher": 0,
    "delta": 0,
    "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
+   "url": "https://franksfinanzcheck.de/ueber/",
+   "quelle": "searxng",
+   "sichtbar": true
   },
   {
-   "anfrage": "Energieausweis",
+   "anfrage": "DSL Anbieter Vergleich",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -152,17 +152,27 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Fahrradversicherung",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "wikipedia",
+   "quelle": "searxng",
    "sichtbar": false
   },
   {
-   "anfrage": "FranksFinanzcheck",
+   "anfrage": "Haushaltsbudget Rechner",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -172,7 +182,7 @@
    "sichtbar": false
   },
   {
-   "anfrage": "Haushaltsbudget Rechner",
+   "anfrage": "Kontogebühren vermeiden",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
