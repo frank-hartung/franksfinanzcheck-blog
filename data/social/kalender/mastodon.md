@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 18.12.2026 23:52 (Europe/Berlin)  
+> Automatisch aktualisiert: 19.12.2026 11:52 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -57,7 +57,6 @@
 
 ## Zurückgestellt (Autopilot hat blockiert)
 
-- 🚫 19.11. 07:30 · Kreditkarte vergleichen: Kostenlos und sicher zahlen · Mo/Mi/Fr-Kadenz: Sendetermin Do 19.11.2026 fiel auf keinen Publikationstag; seit Umstellung vom 06.11.2026 (nur Mo/Mi/Fr) stellt der Plan-Roll die Artikel automatisch auf den nächsten Publikationstag ein.
 - 🚫 07.12. 17:30 · Handytarif vergleichen 2026 so sparst du bei allnet flats · Artikel nicht mehr im Bestand
 - 🚫 11.12. 07:30 · Finanzielles sicherheitsnetz so schuetzt du dein erspartes · Artikel nicht mehr im Bestand
 - 🚫 14.12. 07:30 · Notgroschen hoehe wie viel puffer brauchst du wirklich · Artikel nicht mehr im Bestand
