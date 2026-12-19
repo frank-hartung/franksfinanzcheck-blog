@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:telegram:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verme
  iden:nutzen:2026-12-19@franksfinanzcheck.de
-DTSTAMP:20261219T105202Z
+DTSTAMP:20261219T105346Z
 DTSTART:20261219T170000Z
 DTEND:20261219T171500Z
 SUMMARY:Telegram (Kanal): Gasrechnung senken: Welche Fehler lassen sic
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-17-abos-und-vertraege-stiller-posten-haushaltspla
  n:nutzen:2026-12-20@franksfinanzcheck.de
-DTSTAMP:20261219T105202Z
+DTSTAMP:20261219T105346Z
 DTSTART:20261220T060000Z
 DTEND:20261220T061500Z
 SUMMARY:Telegram (Kanal): Abos und Verträge: Der stille Posten im Haus
@@ -38,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-sta
  bile-tarife:nutzen:2026-12-26@franksfinanzcheck.de
-DTSTAMP:20261219T105202Z
+DTSTAMP:20261219T105346Z
 DTSTART:20261226T060000Z
 DTEND:20261226T061500Z
 SUMMARY:Telegram (Kanal): Gaspreisgarantie nutzen: So sicherst du dir 
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-27@fra
  nksfinanzcheck.de
-DTSTAMP:20261219T105202Z
+DTSTAMP:20261219T105346Z
 DTSTART:20261227T060000Z
 DTEND:20261227T061500Z
 SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
@@ -68,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
  tie-gas:nutzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261219T105202Z
+DTSTAMP:20261219T105346Z
 DTSTART:20270102T060000Z
 DTEND:20270102T061500Z
 SUMMARY:Telegram (Kanal): Sicher heizen: Welche Kosten sind geschützt 
