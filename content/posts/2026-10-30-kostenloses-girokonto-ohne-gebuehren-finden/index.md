@@ -27,7 +27,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 75520a75ee560e4b5c5a02633bc5f7f46bccb556ee89e993840fbf54d9317ba3
     geprueft_am: 2026-11-13
-faktencheck: 2026-10-31
+faktencheck: 2026-12-19
 quellen:
   - id: "Q1"
     titel: "Girokonten und Kontoführung – Verbraucherinformationen"

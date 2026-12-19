@@ -1,36 +1,58 @@
 {
   "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
   "titel": "Kostenloses Girokonto ohne Gebühren finden",
-  "erzeugt": "2026-10-31 10:34 UTC",
+  "erzeugt": "2026-12-19 10:16 UTC",
   "faellig": {
     "faellig": true,
-    "prio": 0,
+    "prio": 1,
     "klasse": "YMYL",
-    "grund": "Erstrecherche – noch nie faktengeprüft",
-    "alter_tage": null,
+    "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 49,
     "intervall": 45,
-    "frist": null,
-    "restlaufzeit": null
+    "frist": "2026-12-15",
+    "restlaufzeit": -4
   },
   "geo": {
-    "punkte": 3,
+    "punkte": 6,
     "maximum": 6,
-    "prozent": 50,
-    "offen": [
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)",
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
-      "Sichtbares Prüfdatum (`faktencheck:`)"
-    ],
+    "prozent": 100,
+    "offen": [],
     "treffer": {
-      "kurzantwort": false,
+      "kurzantwort": true,
       "faq": true,
-      "quellen": false,
+      "quellen": true,
       "zahlen": true,
       "tabelle": true,
-      "faktencheck": false
+      "faktencheck": true
     }
   },
   "treffer": [
+    {
+      "titel": "Wage Tracker der EZB bei 2,7 % im Jahr 2027",
+      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468",
+      "datum": "Fri, 18 Dec 2026",
+      "quelle": "Deutsche Bundesbank – Pressenotizen",
+      "kanal": "rss",
+      "auszug": "Laut dem Hauptindikator für die Lohnentwicklung der Europäischen Zentralbank (EZB), der laufende\nTarifverträge mit über zwölf Monate geglätteten Einmalzahlungen erfasst, beläuft sich das Wachstum\nder Tarifverdienste 2027 auf 2,7 % (auf Basis einer Abdeckung von 30,6 % der Beschäftigten in den\nteilnehmenden Ländern).",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Deutsche Bundesbank",
+      "rang": 1,
+      "zitierbar": true
+    },
+    {
+      "titel": "EZB veröffentlicht Statistik der Bankenaufsicht über bedeutende Institute für das dritte Quartal 2026",
+      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132",
+      "datum": "Wed, 16 Dec 2026",
+      "quelle": "Deutsche Bundesbank – Pressenotizen",
+      "kanal": "rss",
+      "auszug": "Harte Kernkapitalquote im dritten Quartal 2026 bei 15,74 % (nach 16,01 % im Vorquartal und 16,07 % ein Jahr zuvor). Annualisierte Eigenkapitalrendite im dritten Quartal 2026 bei 10,64 % (nach 10,72 % im Vorquartal und 9,88 % ein Jahr zuvor). Aufwand/Ertrag-Relation bei 52,45 % (nach 52,97 % im Vorquartal und 54,05 % ein Jahr zuvor); damit setzte sie ihren seit Anfang 2026 beobachteten Abwärtstrend",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Deutsche Bundesbank",
+      "rang": 1,
+      "zitierbar": true
+    },
     {
       "titel": "Referenzseite bundesbank.de",
       "url": "https://www.bundesbank.de/de/presse/pressenotizen",
@@ -43,38 +65,63 @@
       "herausgeber": "Deutsche Bundesbank",
       "rang": 1,
       "zitierbar": true
+    },
+    {
+      "titel": "Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung | Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht",
+      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
+      "datum": "Fri, 18 Dec 2026",
+      "quelle": "Deutsche Bundesbank – Pressenotizen",
+      "kanal": "rss",
+      "auszug": "Die Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung. Die Konjunktur zeigte sich stärker als in der Juni-Prognose erwartet, erklärte Bundesbankpräsident Joachim Nagel. Der Aufschwung wird in den kommenden Jahren von drei Triebkräften getragen: Höhere Staatsausgaben, steigende Exporte sowie eine sich nach und nach erholende private Binnennachfrage. E",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Deutsche Bundesbank",
+      "rang": 1,
+      "zitierbar": false
+    },
+    {
+      "titel": "The Bundesbank’s Forecast for Germany: German economy in an upswing | Government spending is supporting economic activity – inflation remains elevated",
+      "url": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410",
+      "datum": "Fri, 18 Dec 2026",
+      "quelle": "Deutsche Bundesbank – Pressenotizen",
+      "kanal": "rss",
+      "auszug": "In its current Forecast for Germany, the Deutsche Bundesbank is expecting a sustained upswing. Economic activity was stronger than expected in the June forecast,” Bundesbank President Joachim Nagel explained. In the coming years, the upswing will be driven by higher government spending, rising exports and a gradual recovery in private domestic demand. Inflation remains elevated.",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Deutsche Bundesbank",
+      "rang": 1,
+      "zitierbar": false
+    },
+    {
+      "titel": "EZB wählt Design der neuen Euro-Banknoten aus",
+      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
+      "datum": "Mon, 14 Dec 2026",
+      "quelle": "Deutsche Bundesbank – Pressenotizen",
+      "kanal": "rss",
+      "auszug": "Die Europäische Zentralbank gab heute bekannt, dass der Gestaltungsentwurf H auf Basis des Themas „Flüsse und Vögel: Stark durch Vielfalt“ für die nächste Serie von Euro-Banknoten ausgewählt wurde.",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Deutsche Bundesbank",
+      "rang": 1,
+      "zitierbar": false
     }
   ],
   "befunde": [
     {
-      "typ": "luecke",
-      "text": "Behauptung, dass ein kostenloses Girokonto keine reguläre Kontoführungsgebühr erhebt, wird nicht durch die bereitgestellten Quellen belegt.",
+      "typ": "praezision",
+      "text": "Die Empfehlung eines Portals als 'unabhängig' ohne Angabe von Auswahlkriterien oder Marktabdeckung ist unpräzise; Portale zeigen systembedingt nur eine Auswahl.",
+      "stelle": "Für deinen persönlichen Vergleich empfehle ich CHECK24 als unabhängiges Vergleichsportal.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Angabe, dass die meisten Banken ein Mindestguthaben von ein paar hundert Euro verlangen, fehlt eine fundierte Quelle.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Quantitative Aussage, dass ein kostenloses Girokonto mindestens ein Drittel der bisherigen Kontokosten einsparen kann, ist unbelegt.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Zeitangabe, dass die Kontoeröffnung meist innerhalb weniger Werktage abgeschlossen ist, wird nicht durch die genannten Quellen gestützt.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Behauptung, dass Inlands‑Überweisungen in der Regel kostenlos sind, fehlt eine entsprechende Quelle.",
-      "beleg": ""
+      "text": "Die Aussage zum Bankenverdienst ignoriert die aktuelle Profitabilitätslage (Aufwand/Ertrag-Relation 52,45 %, Eigenkapitalrendite 10,64 %), die Gebührenmodelle beeinflusst.",
+      "stelle": "Die Banken verdienen ihr Geld eher mit Krediten oder Dispozinsen.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132"
     }
   ],
-  "fehler": [
-    "Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "84d8b5643fc7bdd1ad750d8d3acc88d309ed6b10586b30c7bde1eb05f2a418ac",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
+  "fehler": [],
+  "fassung_sha256": "d02a26c4721199c1ae2810a20f97fc64753f5a08a6341147e59fe4fdeef29d14",
+  "text_sha256": "d2d5f381af56fa2c0fb797b72c23446baa6aea22df4847c6f8d4b111267fb4d7",
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 3 Befund(e) ohne belegbaren Textanker verworfen"
 }

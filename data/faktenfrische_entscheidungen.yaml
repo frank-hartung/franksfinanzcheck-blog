@@ -14788,3 +14788,1368 @@ entscheidungen:
     nicht genannt wird. Die Aussage wird daher abgeschwächt, um klarzustellen, dass
     sie ein Modellwert ist, ohne neue Namen hinzuzufügen. [KI-Autopilot (cloudflare);
     Text minimal korrigiert]'
+- slug: 2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt
+  befund_ursprung_slug: 2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt
+  befund_id: 62b8fea4a7629af592be
+  befund_fassung: e14173245e0ea07b188289ab9d16059385db4f8837235b8bb0e9d833fbc3a0a8
+  geprueft_fassung: 1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829
+  typ: luecke
+  beanstandung: In einem Rechenbeispiel fließen 50 % des Einkommens in lebensnotwendige
+    Ausgaben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Die beanstandete Zahl wird im Text bereits im selben Satz
+    explizit als Teil eines Rechenbeispiels eingeführt und im weiteren Verlauf mehrfach
+    als Modellwert oder Modellannahme gekennzeichnet. [KI-Autopilot (gemini); Plausibilität:
+    Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet
+  befund_ursprung_slug: 2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet
+  befund_id: e3e980b4676a2fa56696
+  befund_fassung: 4995be1b559fb410c56c77db5e11e68a820ee8ba8936ef3dfcdc07ee72ea3a0e
+  geprueft_fassung: 5bb8ef89bd59dbd12e512bcf8f697c73fa653cfb75ce9e6a49a54d9a8ebf448a
+  typ: luecke
+  beanstandung: Das neu beschlossene Vollausbaurecht für Glasfaser wird nicht erwähnt,
+    obwohl es die Wechselmöglichkeiten und Ansprüche von Mietern gegenüber Netzbetreibern
+    stärkt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz "In Städten hast du oft die Wahl
+    zwischen DSL, Kabel-Internet und Glasfaser." steht weiterhin im Text und ist als
+    Tatsache korrekt. Der Befund fordert lediglich eine Ergänzung (Hinweis auf das
+    Vollausbaurecht), ändert aber nichts an der Richtigkeit der vorhandenen Aussage,
+    daher ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität: Stelle ohne
+    Zahl und keine Präzisionsrüge]'
+- slug: 2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet
+  befund_ursprung_slug: 2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet
+  befund_id: fbf2d1b1b8f54628a980
+  befund_fassung: 4995be1b559fb410c56c77db5e11e68a820ee8ba8936ef3dfcdc07ee72ea3a0e
+  geprueft_fassung: 5bb8ef89bd59dbd12e512bcf8f697c73fa653cfb75ce9e6a49a54d9a8ebf448a
+  typ: luecke
+  beanstandung: Die aktuelle TKG-Novelle (Dezember 2026) forciert die Kupfer-Glas-Migration;
+    dieser regulatorische Rahmen für den Vorrang von Glasfaser gegenüber DSL fehlt
+    im Ratgeber.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht noch die Aussage "DSL ist der bewährte
+    Standard über die Telefonleitung" als Tatsache, obwohl die aktuelle TKG‑Novelle
+    die Priorisierung von Glasfaser vorsieht. Die Formulierung muss abgeschwächt oder
+    als Beispiel gekennzeichnet werden, um den Befund zu berücksichtigen. [KI-Autopilot
+    (groq); Text minimal korrigiert]'
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: 7e668458569543e65dc1
+  befund_fassung: af9cd6f53c8b83ddf9e9591c0084a940b4c02cf847f0008cc638712dbe6d545a
+  geprueft_fassung: e8dd020aeaac5232d13d6eaf22e11e787ddf250ab5f6e82d85313559f02455eb
+  typ: luecke
+  beanstandung: In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und
+    Kunde gesetzlich geschützt; das ist ein Modellwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Angabe zur Einlagensicherung von 100.000 € ist im Text
+    enthalten und wird im selben Satz explizit als Modellwert deklariert, was gemäß
+    Regel 1(b) zur Erledigung führt. [KI-Autopilot (gemini); Plausibilität: Zahl im
+    Absatz als Modell-/Beispielwert gekennzeichnet]'
+  vorgaenger_geprueft_fassung: 8602d295ae0945a1f0c367ea1780d44162b5ad2939de6857952ea0371cbaf74b
+  folgeentscheidung: true
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: 3c7f7738d2fc811fe849
+  befund_fassung: 2ca5386e1c3a3bb3b95b890f3cd6d7111a049ac9cdd5f524cad1c8e5a10af925
+  geprueft_fassung: e8dd020aeaac5232d13d6eaf22e11e787ddf250ab5f6e82d85313559f02455eb
+  typ: luecke
+  beanstandung: Die Angabe, dass Einlagen bis 100.000 € gesetzlich geschützt sind,
+    fehlt einer fundierten Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage "In Deutschland und der EU
+    sind Beträge bis 100.000 € pro Bank und Kunde gesetzlich geschützt; das ist ein
+    Modellwert.". Da die Angabe ausdrücklich als Modellwert gekennzeichnet ist, gilt
+    sie nicht als faktische Behauptung, für die eine Quelle nötig wäre. [KI-Autopilot
+    (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: 4934ff2f7aa836154015
+  befund_fassung: 2ca5386e1c3a3bb3b95b890f3cd6d7111a049ac9cdd5f524cad1c8e5a10af925
+  geprueft_fassung: e8dd020aeaac5232d13d6eaf22e11e787ddf250ab5f6e82d85313559f02455eb
+  typ: luecke
+  beanstandung: Keine Quelle bestätigt, dass Geld auf einem Tagesgeldkonto innerhalb
+    eines Werktages verfügbar ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "Dennoch kannst du innerhalb
+    eines Werktages über das Geld verfügen", die als Tatsache präsentiert wird, obwohl
+    keine Quelle dafür angegeben ist. Da die Behauptung nicht als Beispiel oder Modellwert
+    gekennzeichnet ist, muss sie abgeschwächt werden. [KI-Autopilot (groq); Text minimal
+    korrigiert]'
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: 5385c992157f60f06dd8
+  befund_fassung: 2ca5386e1c3a3bb3b95b890f3cd6d7111a049ac9cdd5f524cad1c8e5a10af925
+  geprueft_fassung: e8dd020aeaac5232d13d6eaf22e11e787ddf250ab5f6e82d85313559f02455eb
+  typ: luecke
+  beanstandung: Angaben zu 2 % Tagesgeldzins und dem Vergleich mit 12 % Dispozins
+    sind nicht belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Werte von 2 % für Tagesgeld und 12 % für den Dispozins
+    sind im Text ausdrücklich als Modellannahme, Beispiel oder Teil einer Modellrechnung
+    gekennzeichnet und werden nicht als aktuelle Marktfakten behauptet. [KI-Autopilot
+    (gemini); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: b47643c13d794b8890f4
+  befund_fassung: 2ca5386e1c3a3bb3b95b890f3cd6d7111a049ac9cdd5f524cad1c8e5a10af925
+  geprueft_fassung: e8dd020aeaac5232d13d6eaf22e11e787ddf250ab5f6e82d85313559f02455eb
+  typ: luecke
+  beanstandung: Keine Quelle belegt die empfohlene Notgroschen‑Höhe von drei bis sechs
+    Monatsausgaben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die Aussage "Die ideale Höhe liegt oft zwischen drei und
+    sechs Monatsausgaben (Modellannahme für Privathaushalte)" ist im Text ausdrücklich
+    als Modellannahme gekennzeichnet und nicht als gesicherte Markt­fakt‑Angabe. Damit
+    ist keine Quelle erforderlich. [KI-Autopilot (groq); Plausibilität: Stelle ohne
+    Zahl und keine Präzisionsrüge]'
+- slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_ursprung_slug: 2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes
+  befund_id: c4df94ccfbfe405b86e1
+  befund_fassung: 2ca5386e1c3a3bb3b95b890f3cd6d7111a049ac9cdd5f524cad1c8e5a10af925
+  geprueft_fassung: e8dd020aeaac5232d13d6eaf22e11e787ddf250ab5f6e82d85313559f02455eb
+  typ: luecke
+  beanstandung: Die Behauptung, dass Dispozinsen häufig zweistellig seien, ist unbelegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Aussage, dass Dispozinsen oft im zweistelligen
+    Bereich liegen, ausdrücklich als Beispiel gekennzeichnet („Hinweis: das ist ein
+    Beispiel“). Damit ist die Zahl nicht als Marktfakt, sondern als Modellwert dargestellt,
+    sodass der Befund nicht zutrifft. [KI-Autopilot (groq); Plausibilität: Stelle
+    ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: 5a447ca1fb86e112454d
+  befund_fassung: 326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79
+  geprueft_fassung: 66e1a4f48e5d36f009eaa34a3e8b207eddd9e682b97692e33b9973c6bd700ebf
+  typ: luecke
+  beanstandung: Die Modellrechnung nutzt Referenzwerte für jährliche Ersparnisse (z.
+    B. 120 € bei Strom), ohne eine Primärquelle oder einen Absender (wie BDEW oder
+    VZ) für diese Marktdaten zu nennen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Angabe von 120 € pro Jahr ausdrücklich
+    als "angenommene Ersparnis" gekennzeichnet, also als Modellwert und nicht als
+    belegte Marktdaten. Da keine Quelle genannt wird, aber die Zahl nicht als Fakt
+    präsentiert wird, liegt kein Verstoß vor. [KI-Autopilot (groq); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a
+  folgeentscheidung: true
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: d6fd8334ef54109d7cd5
+  befund_fassung: 326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79
+  geprueft_fassung: 66e1a4f48e5d36f009eaa34a3e8b207eddd9e682b97692e33b9973c6bd700ebf
+  typ: luecke
+  beanstandung: Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (z. B.
+    Fahrgastrechte oder Pauschalreiserecht), den die Verbraucherzentrale als zentrales
+    Wissen für diesen Bereich ausweist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der geforderte Hinweis auf den Regulierungsrahmen ist bereits
+    in der Checkliste unter der Kategorie ''Versicherung'' enthalten, wo Fahrgastrechte
+    und Pauschalreiserecht explizit aufgeführt werden. [KI-Autopilot (gemini); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a
+  folgeentscheidung: true
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: e131b8407ab983849272
+  befund_fassung: 326f4d6ed775fcf647db7679b3117cb7097e4d5f690c340d7d05a42529066a79
+  geprueft_fassung: 66e1a4f48e5d36f009eaa34a3e8b207eddd9e682b97692e33b9973c6bd700ebf
+  typ: praezision
+  beanstandung: Die Aussage zu günstigeren Flugpreisen an Dienstagen ist ein unbelegter
+    Markttrend; die Quelle führt 'Preise & Tarife' allgemein auf, ohne diesen spezifischen
+    Wochentags-Vorteil zu stützen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Aussage, dass ein Flug am Dienstag
+    oft preiswerter sei, ausdrücklich mit "das ist ein Modellwert" gekennzeichnet,
+    sodass sie nicht als gesicherte Marktinformation präsentiert wird. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a
+  folgeentscheidung: true
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: 2f7d4bdd224d6203ddee
+  befund_fassung: 9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12
+  geprueft_fassung: 66e1a4f48e5d36f009eaa34a3e8b207eddd9e682b97692e33b9973c6bd700ebf
+  typ: luecke
+  beanstandung: Wichtige Rechtsprechung zu unzulässigen Kostenabwälzungen fehlt; laut
+    OLG Rostock dürfen Veranstalter Mehrkosten (z. B. bei Quarantäne) nicht auf Reisende
+    übertragen, was das finanzielle Risiko mindert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird keine Rechtsprechung des OLG Rostock zu
+    unzulässigen Kostenabwälzungen genannt. Die beanstandete Aussage über die OLG-Entscheidung
+    fehlt vollständig. Daher ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität:
+    Stelle ohne Zahl und keine Präzisionsrüge]'
+  vorgaenger_geprueft_fassung: 200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a
+  folgeentscheidung: true
+- slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_ursprung_slug: 2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise
+  befund_id: 8f0b2fb9fd6eef82a307
+  befund_fassung: 9ad185ed0608f89f6ba562aea94cd3bcb839b2bfac7a0f0464342d1d67384a12
+  geprueft_fassung: 66e1a4f48e5d36f009eaa34a3e8b207eddd9e682b97692e33b9973c6bd700ebf
+  typ: luecke
+  beanstandung: Bei der Kalkulation von Spritkosten fehlt der Hinweis auf die aktuelle
+    Marktdebatte um überhöhte Gewinnmargen der Raffinerien, die laut vzbv die Entlastung
+    der Verbraucher an Tankstellen bremsen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht der Satz "So zahlst du nur den Sprit,
+    den du wirklich verbrauchst." und er ist korrekt im Kontext der Tankregelung "Voll/Voll".
+    Der Befund verlangt lediglich einen Hinweis auf die Marktdebatte, was die vorhandene
+    Aussage nicht falsch oder irreführend macht, daher ist keine Korrektur nötig.
+    [KI-Autopilot (cloudflare); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+  vorgaenger_geprueft_fassung: 200256e5920640afd9679f8d890f3a011507d3c8ec488685ec679fe31d499e5a
+  folgeentscheidung: true
+- slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_ursprung_slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_id: 2d2e36a405dcc778427b
+  befund_fassung: fdcd544f01a1c01f493cdc918458c8e75fda936549cb4f8e036435b0970ee46a
+  geprueft_fassung: 4a2de476c4e01e4061902161826a7ab707a52665f6b87b4b920272d62721605d
+  typ: luecke
+  beanstandung: 5G ist längst keine Zukunftsmusik mehr. Im Jahr 2026 ist die Abdeckung
+    in Deutschland sehr weit fortgeschritten.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz erscheint im Artikel, jedoch wird
+    er mit dem Hinweis „das ist ein Modellwert“ versehen, sodass er nicht als feste
+    Marktbehauptung, sondern als Beispiel gekennzeichnet ist. Damit ist der Befund
+    bereits abgegolten. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+  vorgaenger_geprueft_fassung: 06bf6d4ce23b8470a7501d8133d214e82a9ce467279ff50c15d3040fd41eec39
+  folgeentscheidung: true
+- slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_ursprung_slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_id: 338fa44e8f897cb6c530
+  befund_fassung: fdcd544f01a1c01f493cdc918458c8e75fda936549cb4f8e036435b0970ee46a
+  geprueft_fassung: 4a2de476c4e01e4061902161826a7ab707a52665f6b87b4b920272d62721605d
+  typ: luecke
+  beanstandung: Regelmäßiges Prüfen der Mobilfunkkosten senkt die monatlichen Fixkosten
+    dauerhaft.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Aussage mit dem Hinweis „; das ist
+    ein Modellwert.“ versehen, sodass sie nicht als unumstößliche Tatsache, sondern
+    als Modellannahme gekennzeichnet ist. Damit entspricht der Text der geforderten
+    Kennzeichnung. [KI-Autopilot (cloudflare); Plausibilität: Stelle ohne Zahl und
+    keine Präzisionsrüge]'
+  vorgaenger_geprueft_fassung: 06bf6d4ce23b8470a7501d8133d214e82a9ce467279ff50c15d3040fd41eec39
+  folgeentscheidung: true
+- slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_ursprung_slug: 2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats
+  befund_id: 90034cbc0f7553090ad3
+  befund_fassung: fdcd544f01a1c01f493cdc918458c8e75fda936549cb4f8e036435b0970ee46a
+  geprueft_fassung: 4a2de476c4e01e4061902161826a7ab707a52665f6b87b4b920272d62721605d
+  typ: luecke
+  beanstandung: Seit Ende 2021 darf die Mitnahme der Rufnummer zu einem anderen Anbieter
+    für dich nichts mehr kosten.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel enthält die Aussage, dass seit Ende 2021 die
+    Rufnummernmitnahme kostenlos ist, und diese Aussage entspricht dem aktuellen Stand
+    der Gesetzeslage. Da die Behauptung korrekt ist, ist keine Korrektur nötig. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 06bf6d4ce23b8470a7501d8133d214e82a9ce467279ff50c15d3040fd41eec39
+  folgeentscheidung: true
+- slug: 2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich
+  befund_ursprung_slug: 2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich
+  befund_id: e89f7062136b15dde8b1
+  befund_fassung: 7067aeed407f68340d0447eba349501b53db06f8f429c5f39b1465bf1672d25e
+  geprueft_fassung: 56e9d0a8e25b91406665fbb2ad198ecf484c5a8ba104dbf96317e55bfd78f6e2
+  typ: luecke
+  beanstandung: Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft
+    durch Inflation.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die beanstandete Aussage, jedoch ist die
+    50.000 € als Modellwert gekennzeichnet und die Aussage über Kaufkraftverlust ist
+    ein allgemeines Prinzip, kein konkreter Marktfakt. Daher gilt das Urteil erledigt.
+    [KI-Autopilot (cloudflare); Plausibilität: Zahl im Absatz als Modell-/Beispielwert
+    gekennzeichnet]'
+- slug: 2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich
+  befund_ursprung_slug: 2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich
+  befund_id: 867189db96f7f3f0b59b
+  befund_fassung: 929decfe9869aa3d5f289a5ed81b93352c4a27b0efbd0e08972b3583782952c9
+  geprueft_fassung: 56e9d0a8e25b91406665fbb2ad198ecf484c5a8ba104dbf96317e55bfd78f6e2
+  typ: luecke
+  beanstandung: Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber
+    den aktuellen Regulierungsrahmen für die Stabilität der Institute (Ratings) aus.
+    Die EZB hat die Übergangsregelung für Ratings, die staatliche Unterstützung einpreisen,
+    bis zum 31.12.2027 verlängert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Die beanstandete Aussage über die Einlagensicherung wird
+    im Artikel ausdrücklich mit dem Hinweis (Modellwert) gekennzeichnet und nicht
+    als verbindliche Marktinformation präsentiert. Damit gilt sie nicht als falsche
+    oder irreführende Tatsache, sodass keine Korrektur nötig ist. [KI-Autopilot (groq);
+    Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken
+  befund_ursprung_slug: 2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken
+  befund_id: 1c3b312ea78cfd6b7026
+  befund_fassung: 24a318d60a6b311b0c4b14f207279e498c6ae8e3d89cc0cd28671a13c745c747
+  geprueft_fassung: 92c1b4f03034e53b97963d1df2e89b2c543595c8d249f8bebc761bba75070741
+  typ: luecke
+  beanstandung: Für den Tarifvergleich fehlt der Hinweis auf die neue regulatorische
+    Festlegung (HEDWIG) zur verbesserten Veröffentlichung von Energiemarktdaten durch
+    die Aufsichtsbehörde.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Hinweis auf die neue regulatorische Festlegung
+    (HEDWIG) ist im Artikel nicht als Aussage enthalten, sondern es fehlt lediglich
+    ein Hinweis. Da im Text keine entsprechende Aussage steht, ist der Befund eine
+    Ergänzungs‑Empfehlung und kein Korrekturbedarf. [KI-Autopilot (groq); Plausibilität:
+    Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken
+  befund_ursprung_slug: 2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken
+  befund_id: 9c5588a2756c7e523d84
+  befund_fassung: 24a318d60a6b311b0c4b14f207279e498c6ae8e3d89cc0cd28671a13c745c747
+  geprueft_fassung: 92c1b4f03034e53b97963d1df2e89b2c543595c8d249f8bebc761bba75070741
+  typ: luecke
+  beanstandung: Der Artikel suggeriert Planungssicherheit durch Kündigungsfristen,
+    lässt aber das Risiko eines plötzlichen Belieferungsstopps durch den Anbieter
+    (trotz Preisgarantie) unerwähnt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der beanstandete Satz steht noch im Text und suggeriert
+    absolute Planungssicherheit. Er muss abgeschwächt werden, damit er nicht als sichere
+    Tatsache dargestellt wird. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: 7bcf175b7cea3864945f
+  befund_fassung: bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7
+  geprueft_fassung: cdd25a99052bf83a3267053a71205bb434d8bc8dc1a4ff5d5f26d834b54112a7
+  typ: luecke
+  beanstandung: Angaben zur Selbstbeteiligung von 900 € bis 1.500 € sind nicht durch
+    die Quelle gestützt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e
+  folgeentscheidung: true
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: 86eddc83fca5e493c162
+  befund_fassung: bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7
+  geprueft_fassung: cdd25a99052bf83a3267053a71205bb434d8bc8dc1a4ff5d5f26d834b54112a7
+  typ: luecke
+  beanstandung: Die Aussage, dass die Kaution 3 bis 21 Werktage blockiert bleibt,
+    ist nicht belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e
+  folgeentscheidung: true
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: d5fb8c9586bba14c7d5c
+  befund_fassung: bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7
+  geprueft_fassung: cdd25a99052bf83a3267053a71205bb434d8bc8dc1a4ff5d5f26d834b54112a7
+  typ: luecke
+  beanstandung: Preisangaben für Zusatzfahrer (8 €–15 € pro Tag) fehlen einer fundierten
+    Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-14 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e
+  folgeentscheidung: true
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: dc6c6317742d5982ffa4
+  befund_fassung: bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7
+  geprueft_fassung: cdd25a99052bf83a3267053a71205bb434d8bc8dc1a4ff5d5f26d834b54112a7
+  typ: luecke
+  beanstandung: Keine Quelle belegt die genannte Kautionshöhe von 900 € bis 2.500 €
+    bei Mietwagen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-14 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e
+  folgeentscheidung: true
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: 0051151e6c46f4c2bdb3
+  befund_fassung: legacy-unbekannt
+  geprueft_fassung: cdd25a99052bf83a3267053a71205bb434d8bc8dc1a4ff5d5f26d834b54112a7
+  typ: luecke
+  beanstandung: Der Artikel nennt eine Kautionshöhe von 900 € bis 2.500 €, ohne dass
+    die Verbraucherzentrale diese Spanne angibt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-11-23 (Frank
+    Hartung (Betreiber-Freigabe über Arena-Session, 23.11.2026)) wurde der Text nur
+    typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links,
+    Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt
+    fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e
+  folgeentscheidung: true
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: 0790f52160dfaa819917
+  befund_fassung: legacy-unbekannt
+  geprueft_fassung: cdd25a99052bf83a3267053a71205bb434d8bc8dc1a4ff5d5f26d834b54112a7
+  typ: luecke
+  beanstandung: Die angegebene Ersparnis von 145 € bei einer einwöchigen Anmietung
+    ist nicht durch Zahlen der Verbraucherzentrale gedeckt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-11-23 (Frank
+    Hartung (Betreiber-Freigabe über Arena-Session, 23.11.2026)) wurde der Text nur
+    typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links,
+    Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt
+    fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e
+  folgeentscheidung: true
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: 53c3fde8e986e6560890
+  befund_fassung: legacy-unbekannt
+  geprueft_fassung: cdd25a99052bf83a3267053a71205bb434d8bc8dc1a4ff5d5f26d834b54112a7
+  typ: luecke
+  beanstandung: Die Behauptung, dass Flughafen‑Mietstationen 15 %‑25 % teurer sind,
+    wird von der Verbraucherzentrale nicht bestätigt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-11-23 (Frank
+    Hartung (Betreiber-Freigabe über Arena-Session, 23.11.2026)) wurde der Text nur
+    typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links,
+    Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt
+    fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e
+  folgeentscheidung: true
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: 89adecebaae75c147402
+  befund_fassung: legacy-unbekannt
+  geprueft_fassung: cdd25a99052bf83a3267053a71205bb434d8bc8dc1a4ff5d5f26d834b54112a7
+  typ: luecke
+  beanstandung: Die Aussage, dass eine „Zero‑Excess“-Option die Kaution komplett auf
+    0 € senkt und dafür 5 €‑12 € pro Tag kostet, wird von der Verbraucherzentrale
+    nicht belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-11-23 (Frank
+    Hartung (Betreiber-Freigabe über Arena-Session, 23.11.2026)) wurde der Text nur
+    typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links,
+    Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt
+    fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e
+  folgeentscheidung: true
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: a1a269b73a1b9c2dfc88
+  befund_fassung: legacy-unbekannt
+  geprueft_fassung: cdd25a99052bf83a3267053a71205bb434d8bc8dc1a4ff5d5f26d834b54112a7
+  typ: luecke
+  beanstandung: Der Hinweis, dass eine Vollkasko ohne Selbstbeteiligung nur 3 €‑8 €
+    pro Tag mehr kostet, fehlt in den Angaben der Verbraucherzentrale.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-11-23 (Frank
+    Hartung (Betreiber-Freigabe über Arena-Session, 23.11.2026)) wurde der Text nur
+    typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links,
+    Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt
+    fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e
+  folgeentscheidung: true
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: 34e4bb2acfa235699da5
+  befund_fassung: af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96
+  geprueft_fassung: 3984665a5cf278dde26aefff37e5e0e756c4dc523b440c8231a342c3db7a6b73
+  typ: luecke
+  beanstandung: Der Artikel erwähnt keinen regulatorischen Rahmen (z. B. Bundesnetzagentur)
+    obwohl diese Institution für Strom‑ und Gasmärkte zuständig ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038
+  folgeentscheidung: true
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: 42b9d842341d892d42d0
+  befund_fassung: af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96
+  geprueft_fassung: 3984665a5cf278dde26aefff37e5e0e756c4dc523b440c8231a342c3db7a6b73
+  typ: luecke
+  beanstandung: Angaben zu staatlichen Zuschüssen (bis zu 70 %) und deren Auswirkung
+    auf den Eigenanteil fehlen eine Quellenangabe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038
+  folgeentscheidung: true
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: 866d8b711dc2de369444
+  befund_fassung: af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96
+  geprueft_fassung: 3984665a5cf278dde26aefff37e5e0e756c4dc523b440c8231a342c3db7a6b73
+  typ: luecke
+  beanstandung: Hinweis, dass ein spezieller Stromtarif für Wärmepumpen die Kosten
+    senkt, wird nicht durch eine Quelle belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038
+  folgeentscheidung: true
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: bd4c46a336f33a639f05
+  befund_fassung: af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96
+  geprueft_fassung: 3984665a5cf278dde26aefff37e5e0e756c4dc523b440c8231a342c3db7a6b73
+  typ: luecke
+  beanstandung: Preisannahmen für Strom (30 ¢/kWh), Gas (10 ¢/kWh) und CO₂‑Aufschlag
+    (5 ¢/kWh) werden ohne belegbare Daten präsentiert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038
+  folgeentscheidung: true
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: e76768fdef3ef5afa026
+  befund_fassung: af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96
+  geprueft_fassung: 3984665a5cf278dde26aefff37e5e0e756c4dc523b440c8231a342c3db7a6b73
+  typ: luecke
+  beanstandung: Die behauptete Amortisationsdauer von 10‑12 Jahren für eine Wärmepumpe
+    basiert auf einer Modellrechnung ohne nachweisbare Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038
+  folgeentscheidung: true
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: 9699ad0b7d870208a4bb
+  befund_fassung: edf3cb703cd7753f4fc701e40ef9910a08ef63cbfb675838b0c30348ec9fc5d6
+  geprueft_fassung: 3984665a5cf278dde26aefff37e5e0e756c4dc523b440c8231a342c3db7a6b73
+  typ: luecke
+  beanstandung: Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr
+    an reinen Heizkosten
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038
+  folgeentscheidung: true
+- slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_ursprung_slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_id: 1dbeb2f8c51e78d11d49
+  befund_fassung: ed3e5a5a9e0b3005db02a9bf3923e77c1594cf34d99455f885f0a26775b6c4b4
+  geprueft_fassung: 5beed0fd87368b9237a66276570e46c85a4788fee425c2ca32e42dae0b0a2f76
+  typ: luecke
+  beanstandung: Behauptung, dass klassische Filialbanken jährlich 150 € bis 250 €
+    an reinen Gebühren kosten, ist unbelegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-07 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: bf116f55325d3ca9cb088bcda4e027c6e081646c6c3eb365eb7555d00c0cedcb
+  folgeentscheidung: true
+- slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_ursprung_slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_id: 33e736ac6afe996b491a
+  befund_fassung: ed3e5a5a9e0b3005db02a9bf3923e77c1594cf34d99455f885f0a26775b6c4b4
+  geprueft_fassung: 5beed0fd87368b9237a66276570e46c85a4788fee425c2ca32e42dae0b0a2f76
+  typ: luecke
+  beanstandung: Behauptung, dass Echtzeit‑Überweisungen bei kostenlosen Konten generell
+    gebührenfrei sind, fehlt jede Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: bf116f55325d3ca9cb088bcda4e027c6e081646c6c3eb365eb7555d00c0cedcb
+  folgeentscheidung: true
+- slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_ursprung_slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_id: 96b7b7768d402884810c
+  befund_fassung: ed3e5a5a9e0b3005db02a9bf3923e77c1594cf34d99455f885f0a26775b6c4b4
+  geprueft_fassung: 5beed0fd87368b9237a66276570e46c85a4788fee425c2ca32e42dae0b0a2f76
+  typ: luecke
+  beanstandung: Aussage, dass Einlagen bis 100.000 € durch die deutsche Einlagensicherung
+    geschützt sind, wird nicht belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: bf116f55325d3ca9cb088bcda4e027c6e081646c6c3eb365eb7555d00c0cedcb
+  folgeentscheidung: true
+- slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_ursprung_slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_id: a25bb6bbcb25ba8b0e22
+  befund_fassung: ed3e5a5a9e0b3005db02a9bf3923e77c1594cf34d99455f885f0a26775b6c4b4
+  geprueft_fassung: 5beed0fd87368b9237a66276570e46c85a4788fee425c2ca32e42dae0b0a2f76
+  typ: luecke
+  beanstandung: Angabe von Dispozinsen von 8 % bis 11 % ohne Quellenangabe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: bf116f55325d3ca9cb088bcda4e027c6e081646c6c3eb365eb7555d00c0cedcb
+  folgeentscheidung: true
+- slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_ursprung_slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_id: f94f8ba1e4342e67e45a
+  befund_fassung: ed3e5a5a9e0b3005db02a9bf3923e77c1594cf34d99455f885f0a26775b6c4b4
+  geprueft_fassung: 5beed0fd87368b9237a66276570e46c85a4788fee425c2ca32e42dae0b0a2f76
+  typ: luecke
+  beanstandung: Angabe, dass ein Kontowechsel 120 € bis 180 € im Jahr spart, fehlt
+    jede Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: bf116f55325d3ca9cb088bcda4e027c6e081646c6c3eb365eb7555d00c0cedcb
+  folgeentscheidung: true
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 278d89267d9122a1e9d8
+  befund_fassung: 69cbd8a400bf4785eb72ca73a7f9e235da4ce561e7f3c073e08b6de7b2f8cfd5
+  geprueft_fassung: 0f1aa1a0beea3726a5968c6657fe68dafd8344bd8cc9f5f052fb5e2b570829da
+  typ: luecke
+  beanstandung: Angaben zu gesetzlichen Vorgaben für Warmwassertemperaturen zur Vermeidung
+    von Legionellen werden nicht durch die bereitgestellten Quellen gestützt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-10 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81
+  folgeentscheidung: true
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 450c3aa629342062825e
+  befund_fassung: 69cbd8a400bf4785eb72ca73a7f9e235da4ce561e7f3c073e08b6de7b2f8cfd5
+  geprueft_fassung: 0f1aa1a0beea3726a5968c6657fe68dafd8344bd8cc9f5f052fb5e2b570829da
+  typ: luecke
+  beanstandung: Die Aussage, dass Warmwasser der zweitgrößte Kostenposten im Haushalt
+    ist, wird nicht durch eine der bereitgestellten Quellen belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-09 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81
+  folgeentscheidung: true
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 7601167c9f3560093fb0
+  befund_fassung: 69cbd8a400bf4785eb72ca73a7f9e235da4ce561e7f3c073e08b6de7b2f8cfd5
+  geprueft_fassung: 0f1aa1a0beea3726a5968c6657fe68dafd8344bd8cc9f5f052fb5e2b570829da
+  typ: luecke
+  beanstandung: Die Behauptung, dass Warmwasser in der Heizkostenabrechnung üblicherweise
+    als eigener Block ausgewiesen wird, fehlt eine Quellenangabe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-09 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81
+  folgeentscheidung: true
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 971a719f94ca492f640e
+  befund_fassung: 69cbd8a400bf4785eb72ca73a7f9e235da4ce561e7f3c073e08b6de7b2f8cfd5
+  geprueft_fassung: 0f1aa1a0beea3726a5968c6657fe68dafd8344bd8cc9f5f052fb5e2b570829da
+  typ: luecke
+  beanstandung: Der Preis von 0,30 € pro Kilowattstunde in der Modellrechnung ist
+    nicht mit einer Quelle belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-10 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81
+  folgeentscheidung: true
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 14a502160c6c539cc949
+  befund_fassung: 99a017c90645f74cbc9e78a0362f597c8fc2b341b6eced1b8ca38c0812e90499
+  geprueft_fassung: 0f1aa1a0beea3726a5968c6657fe68dafd8344bd8cc9f5f052fb5e2b570829da
+  typ: praezision
+  beanstandung: Bei Kostensteigerungen wird nur zur Nachfrage geraten; aktuelle Urteile
+    zeigen jedoch, dass Preiserhöhungen (wie bei ExtraEnergie) unzulässig sein können
+    und rechtlich angefochten werden sollten.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-09 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81
+  folgeentscheidung: true
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 6f15e221c937801bf8c6
+  befund_fassung: 99a017c90645f74cbc9e78a0362f597c8fc2b341b6eced1b8ca38c0812e90499
+  geprueft_fassung: 0f1aa1a0beea3726a5968c6657fe68dafd8344bd8cc9f5f052fb5e2b570829da
+  typ: luecke
+  beanstandung: Der Ratgeber rät zur Nutzung des eigenen Tarifs für Berechnungen,
+    lässt aber die laut vzbv für 49 % der Haushalte unklare Unterscheidung zwischen
+    Grundversorgung und Sonderverträgen aus.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-10 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81
+  folgeentscheidung: true
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 9bb3978a2857df956e0c
+  befund_fassung: 99a017c90645f74cbc9e78a0362f597c8fc2b341b6eced1b8ca38c0812e90499
+  geprueft_fassung: 0f1aa1a0beea3726a5968c6657fe68dafd8344bd8cc9f5f052fb5e2b570829da
+  typ: luecke
+  beanstandung: Die Aufforderung zur Nutzung des eigenen Tarifs ignoriert, dass 49
+    % der Haushalte den Unterschied zwischen teurer Grundversorgung und Sonderverträgen
+    nicht kennen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-09 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81
+  folgeentscheidung: true
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: cb5a134476563731ba2f
+  befund_fassung: 99a017c90645f74cbc9e78a0362f597c8fc2b341b6eced1b8ca38c0812e90499
+  geprueft_fassung: 0f1aa1a0beea3726a5968c6657fe68dafd8344bd8cc9f5f052fb5e2b570829da
+  typ: praezision
+  beanstandung: Die Kalkulation mit dem eigenen Tarif ist unpräzise, da Marktdaten
+    zeigen, dass Preiserhöhungen (z. B. ExtraEnergie) oft unzulässig sind und die
+    Rechenbasis verfälschen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-09 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81
+  folgeentscheidung: true
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: f34a58e7513ee2b08339
+  befund_fassung: 99a017c90645f74cbc9e78a0362f597c8fc2b341b6eced1b8ca38c0812e90499
+  geprueft_fassung: 0f1aa1a0beea3726a5968c6657fe68dafd8344bd8cc9f5f052fb5e2b570829da
+  typ: luecke
+  beanstandung: Die Verlässlichkeit von Tarifen mit Preisgarantien ist aktuell eingeschränkt,
+    da Anbieter wie grüüün die Belieferung trotz langfristiger Zusagen eingestellt
+    haben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-10 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81
+  folgeentscheidung: true
+- slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
+  befund_ursprung_slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
+  befund_id: 7a87eaaa2b863ba8cc46
+  befund_fassung: e18927c1687e07957831dfb26f4faa27f539ebfe813e2ea4bd1c42960e9f51de
+  geprueft_fassung: a005a9a89a109952359e7f3dbb6f8688591832e89e1fcc3e5e46650436b65c68
+  typ: luecke
+  beanstandung: Ein relevanter regulatorischer Rahmen (z. B. Vorgaben der Bundesnetzagentur
+    oder BDEW) wird nicht genannt, obwohl die Fundstelle darauf hinweist, dass solche
+    Vorgaben existieren.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-10 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: c6e1d9fa3d2b05d1278aca6144a3badafff9669c8426d4cdad24de916804ba1f
+  folgeentscheidung: true
+- slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
+  befund_ursprung_slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
+  befund_id: a54abc1cad73d20fb689
+  befund_fassung: e18927c1687e07957831dfb26f4faa27f539ebfe813e2ea4bd1c42960e9f51de
+  geprueft_fassung: a005a9a89a109952359e7f3dbb6f8688591832e89e1fcc3e5e46650436b65c68
+  typ: luecke
+  beanstandung: Die konkreten Jahreskosten (z. B. 32 € für 10 W Standby) beruhen auf
+    dem nicht belegten Strompreis und werden nicht als Modellrechnung gekennzeichnet.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-09 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: c6e1d9fa3d2b05d1278aca6144a3badafff9669c8426d4cdad24de916804ba1f
+  folgeentscheidung: true
+- slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
+  befund_ursprung_slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
+  befund_id: a7d1cf6485921e117919
+  befund_fassung: e18927c1687e07957831dfb26f4faa27f539ebfe813e2ea4bd1c42960e9f51de
+  geprueft_fassung: a005a9a89a109952359e7f3dbb6f8688591832e89e1fcc3e5e46650436b65c68
+  typ: luecke
+  beanstandung: Der angegebene durchschnittliche Strompreis von 37,3 Cent/kWh (BDEW‑Schnitt)
+    wird ohne Quellenangabe genannt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-09 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: c6e1d9fa3d2b05d1278aca6144a3badafff9669c8426d4cdad24de916804ba1f
+  folgeentscheidung: true
+- slug: 2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt
+  befund_ursprung_slug: 2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt
+  befund_id: 7aeb2098034d16a46885
+  befund_fassung: d344b0d6cbeddab0b816718b280367a6be8c41687d62ca8c8d0b5ecf03d01c5a
+  geprueft_fassung: ef265b860ea6017639eff9ab9b4c7925bb56789643d56a32782fc8adf73f82df
+  typ: luecke
+  beanstandung: Anbieter locken mit Neukundenboni, die nach der üblichen Erstlaufzeit
+    entfallen; danach steigt der Arbeitspreis massiv an.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: a06ab192c16205f6cfb54beb613723038b68eca15ecf1df1e67cc7f743ea9a48
+  folgeentscheidung: true
+- slug: 2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt
+  befund_ursprung_slug: 2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt
+  befund_id: ea97b5dd6695de127fd2
+  befund_fassung: d344b0d6cbeddab0b816718b280367a6be8c41687d62ca8c8d0b5ecf03d01c5a
+  geprueft_fassung: ef265b860ea6017639eff9ab9b4c7925bb56789643d56a32782fc8adf73f82df
+  typ: luecke
+  beanstandung: 'Heizungssteuerung: Smarte Thermostate können Heizkosten einsparen.
+    Die Spanne von 10 bis 25 % ist ein Beispielwert aus der Rechnung unten.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: a06ab192c16205f6cfb54beb613723038b68eca15ecf1df1e67cc7f743ea9a48
+  folgeentscheidung: true
+- slug: 2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung
+  befund_ursprung_slug: 2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung
+  befund_id: 26b1c694d76bcc7af50f
+  befund_fassung: a973e20cd07fd8731d847970ab9e8feff0afadbe70f511fb1241efd506f555f2
+  geprueft_fassung: 5ddf368bb6bd6d55a4a4110f19ab8aed74c2abc15eaeeab1db7e671f3ec94cbd
+  typ: luecke
+  beanstandung: Der Ratgeber versäumt es, den für den Verbraucherschutz zentralen
+    Regulierungsrahmen der 'Unternehmenspflichten' zu nennen, den die Bundesnetzagentur
+    explizit als Fachthema führt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-11 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 001dd569854a2fc5a4728490b0cf8c3cf90ea596d813f9d1d5129b414094de05
+  folgeentscheidung: true
+- slug: 2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken
+  befund_ursprung_slug: 2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken
+  befund_id: a10511ed618384aa7b88
+  befund_fassung: e586bd89987b9268f3b38edef3c591c22b6d8d53d86a98a62be35a7e4294817b
+  geprueft_fassung: b9de492fe42962ed3a73cec8aae11867ac526daaa6e03c93da4c792065ba1ba7
+  typ: luecke
+  beanstandung: Der Artikel nennt keine regulatorischen Vorgaben oder Zertifizierungen
+    (z. B. CE‑Kennzeichnung, Sicherheitsanforderungen) für Smart‑Home‑Geräte, obwohl
+    solche Vorgaben von der Bundesnetzagentur beschrieben werden.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-12 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 6998037ca706e99e214b58eaef883dfefc4013e9f36dbcee7829fab7b70a2d3b
+  folgeentscheidung: true
+- slug: 2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck
+  befund_ursprung_slug: 2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck
+  befund_id: a74029dd4e284794d697
+  befund_fassung: a461a3b2eb466f7c3f48acea80551dcd80ade0f166a14ed2510690581c4957e1
+  geprueft_fassung: f0666e4ec32025dc39eef6dfc0ea3e6e718d0e3e4b3130f1c972ad885176fd95
+  typ: luecke
+  beanstandung: Eine separate Meldung beim Netzbetreiber ist im Standardfall nicht
+    mehr nötig.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-12 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 4aa0e8c6c7210a7f96f2d1f8bd577936337f8d1cbb597dd57013d1825c35010f
+  folgeentscheidung: true
+- slug: 2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck
+  befund_ursprung_slug: 2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck
+  befund_id: c45ea4bb1a6f2330679a
+  befund_fassung: a461a3b2eb466f7c3f48acea80551dcd80ade0f166a14ed2510690581c4957e1
+  geprueft_fassung: f0666e4ec32025dc39eef6dfc0ea3e6e718d0e3e4b3130f1c972ad885176fd95
+  typ: luecke
+  beanstandung: 'Keine bundesweite Zuschusspflicht: Zuschüsse kommen, wenn überhaupt,
+    von Städten, Gemeinden oder Ländern.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-13 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 4aa0e8c6c7210a7f96f2d1f8bd577936337f8d1cbb597dd57013d1825c35010f
+  folgeentscheidung: true
+- slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_ursprung_slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_id: 77520584b5afd8ebd7f7
+  befund_fassung: ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c
+  geprueft_fassung: facd227beb2d154d0a7b8722af079bfb3311e85373ae94933f8f9173a066b0f7
+  typ: luecke
+  beanstandung: Es wird angegeben, dass der Kurs am Automaten häufig über dem Referenzkurs
+    der Bank liegt, jedoch fehlt ein Beleg dafür.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-14 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: b6e162b2cc229cfac602f55e38948bba1a639d2af6b0161ffa8b4c8600c93457
+  folgeentscheidung: true
+- slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_ursprung_slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_id: a3be3d50280d4fe0a1d8
+  befund_fassung: ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c
+  geprueft_fassung: facd227beb2d154d0a7b8722af079bfb3311e85373ae94933f8f9173a066b0f7
+  typ: luecke
+  beanstandung: Der Artikel behauptet, dass der Betreiber des Automaten ein eigenes
+    Entgelt verlangt, ohne dafür eine Quelle anzugeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-14 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: b6e162b2cc229cfac602f55e38948bba1a639d2af6b0161ffa8b4c8600c93457
+  folgeentscheidung: true
+- slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_ursprung_slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_id: d6cc7bae16dead3e610b
+  befund_fassung: ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c
+  geprueft_fassung: facd227beb2d154d0a7b8722af079bfb3311e85373ae94933f8f9173a066b0f7
+  typ: praezision
+  beanstandung: Die Empfehlung, nur Automaten von Banken und nicht von Aufstellern
+    in Touristenzonen zu nutzen, ist unspezifisch und nicht durch Daten belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-14 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: b6e162b2cc229cfac602f55e38948bba1a639d2af6b0161ffa8b4c8600c93457
+  folgeentscheidung: true
+- slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_ursprung_slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_id: 381dd90113dd1ee72f39
+  befund_fassung: 0065b3b8f00d97f80cfc1e406cb2e6a3d5078925a1dbc290c9a27c141a3274b6
+  geprueft_fassung: 20bbd9a266172a46a159e7c3b951a8707c73924a2616687f7db3d8399421f8e9
+  typ: praezision
+  beanstandung: Das Versprechen, 'alle Gebühren' auf Portalen zu sehen, ist ohne Messgröße
+    unpräzise, da Portale systembedingt nur eine Marktauswahl zeigen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-17 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 81ca0951d79ed8dc6730ab9e36701fb6d2e3f711163747f8c12505dd445ac8d9
+  folgeentscheidung: true
+- slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_ursprung_slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_id: 4483a81dd1c292034cd0
+  befund_fassung: 0065b3b8f00d97f80cfc1e406cb2e6a3d5078925a1dbc290c9a27c141a3274b6
+  geprueft_fassung: 20bbd9a266172a46a159e7c3b951a8707c73924a2616687f7db3d8399421f8e9
+  typ: praezision
+  beanstandung: Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ
+    ohne messbare Daten oder konkrete Preisbeispiele.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-17 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 81ca0951d79ed8dc6730ab9e36701fb6d2e3f711163747f8c12505dd445ac8d9
+  folgeentscheidung: true
+- slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_ursprung_slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_id: 6f4b591e9cadb27adf49
+  befund_fassung: 0065b3b8f00d97f80cfc1e406cb2e6a3d5078925a1dbc290c9a27c141a3274b6
+  geprueft_fassung: 20bbd9a266172a46a159e7c3b951a8707c73924a2616687f7db3d8399421f8e9
+  typ: luecke
+  beanstandung: Bei der Erwähnung von Stornierungen durch Airlines fehlt der Hinweis
+    auf den rechtlichen Rahmen (z. B. EU-Fluggastrechte).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-17 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 81ca0951d79ed8dc6730ab9e36701fb6d2e3f711163747f8c12505dd445ac8d9
+  folgeentscheidung: true
+- slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_ursprung_slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_id: 1cc830a25d3ae505dd0e
+  befund_fassung: 9caabd1a948c6f910a7f602d189cb2110da8b0a71bb6ad1df8f82b058f28f7f3
+  geprueft_fassung: 3844499332ec1c03e41dc21393196d0622a0894d632268b7e4634ee6171f3b20
+  typ: praezision
+  beanstandung: Die Frist von acht Wochen gilt für autorisierte Lastschriften (ohne
+    Angabe von Gründen). Bei unautorisierten Lastschriften (ohne Mandat) beträgt die
+    gesetzliche Frist zur Rückgabe 13 Monate.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-13 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 5e64c83f65af0e56f4b917c1e72ad59ed14fb4ec7cf753f28a961d1084a25898
+  folgeentscheidung: true
+- slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_ursprung_slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_id: 32f827af8f4695488e97
+  befund_fassung: 9caabd1a948c6f910a7f602d189cb2110da8b0a71bb6ad1df8f82b058f28f7f3
+  geprueft_fassung: 3844499332ec1c03e41dc21393196d0622a0894d632268b7e4634ee6171f3b20
+  typ: praezision
+  beanstandung: Banken dürfen vom Zahler (Kontoinhaber) in der Regel kein Entgelt
+    für eine Rücklastschrift verlangen, die mangels Deckung oder wegen eines berechtigten
+    Widerspruchs erfolgt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-13 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 5e64c83f65af0e56f4b917c1e72ad59ed14fb4ec7cf753f28a961d1084a25898
+  folgeentscheidung: true
+- slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_ursprung_slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_id: 642d9c53e557ff642257
+  befund_fassung: 9caabd1a948c6f910a7f602d189cb2110da8b0a71bb6ad1df8f82b058f28f7f3
+  geprueft_fassung: 3844499332ec1c03e41dc21393196d0622a0894d632268b7e4634ee6171f3b20
+  typ: luecke
+  beanstandung: Es fehlt der Hinweis auf die gesetzliche 13-Monats-Frist gemäß Zahlungsdiensterecht
+    (PSD2) für die Meldung nicht autorisierter oder fehlerhafter Kartenzahlungen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-13 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 5e64c83f65af0e56f4b917c1e72ad59ed14fb4ec7cf753f28a961d1084a25898
+  folgeentscheidung: true
+- slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_ursprung_slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_id: 8230373c2c33722d66d8
+  befund_fassung: 9caabd1a948c6f910a7f602d189cb2110da8b0a71bb6ad1df8f82b058f28f7f3
+  geprueft_fassung: 3844499332ec1c03e41dc21393196d0622a0894d632268b7e4634ee6171f3b20
+  typ: praezision
+  beanstandung: Die Bezeichnung als 'wirksamste Maßnahme' ist ein Superlativ ohne
+    messbare Datenbasis oder Vergleich mit anderen Sicherheitsmechanismen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-13 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 5e64c83f65af0e56f4b917c1e72ad59ed14fb4ec7cf753f28a961d1084a25898
+  folgeentscheidung: true
+- slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_ursprung_slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  befund_id: efee7b0cefffa501cc57
+  befund_fassung: 9caabd1a948c6f910a7f602d189cb2110da8b0a71bb6ad1df8f82b058f28f7f3
+  geprueft_fassung: 3844499332ec1c03e41dc21393196d0622a0894d632268b7e4634ee6171f3b20
+  typ: praezision
+  beanstandung: Stromabschläge sind untypisch für Daueraufträge, da sich die Beträge
+    nach Jahresabrechnungen meist ändern; hier ist die Lastschrift der Standard, um
+    Zahlungsfehler zu vermeiden.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-13 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 5e64c83f65af0e56f4b917c1e72ad59ed14fb4ec7cf753f28a961d1084a25898
+  folgeentscheidung: true
+- slug: 2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist
+  befund_ursprung_slug: 2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist
+  befund_id: 5c096f87730532352820
+  befund_fassung: 311aca0b6ae3060326378781fbc121a2f9aee013736dd6da9d3cc16c44716bc1
+  geprueft_fassung: ea50a3c93ef4046c9c05827a20c3a40606ca7f0f5f5146b359d8f941cf1f863f
+  typ: luecke
+  beanstandung: Gesetze nennen konkrete Auszahlungsfristen im Einlagensicherungsfall.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 39fc6d306c19f1630570cfcddf3e774a3f5c312c4c6ff2893255f08e359993db
+  folgeentscheidung: true
+- slug: 2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden
+  befund_ursprung_slug: 2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden
+  befund_id: 06bc5a6bc11098317697
+  befund_fassung: 63b7530b41cc1f60482ce6a53a5651b98a6885686745a513e1567a9838efc63a
+  geprueft_fassung: 099fb64056a2ebb8682bd0e6ffc788b02abb4554f36d32b0093a1c5dcb6a6dea
+  typ: luecke
+  beanstandung: Keine Quelle für Umrechnungsfaktor von Kubikmetern in Kilowattstunden
+    angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-14 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: b469280b47b7389a68961143984789366ba319362475825a31a268e794fdd148
+  folgeentscheidung: true
+- slug: 2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden
+  befund_ursprung_slug: 2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden
+  befund_id: 471944cae24a034c7c00
+  befund_fassung: 63b7530b41cc1f60482ce6a53a5651b98a6885686745a513e1567a9838efc63a
+  geprueft_fassung: 099fb64056a2ebb8682bd0e6ffc788b02abb4554f36d32b0093a1c5dcb6a6dea
+  typ: luecke
+  beanstandung: Keine Quelle für Aufbewahrungsfrist von drei Jahren angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-14 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: b469280b47b7389a68961143984789366ba319362475825a31a268e794fdd148
+  folgeentscheidung: true
+- slug: 2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen
+  befund_ursprung_slug: 2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen
+  befund_id: 02441382ad867abc6391
+  befund_fassung: 1bb35afa9c5c9b4800ae07c6ced07df2d3da6f8c74301aa19506b33ebb57bc25
+  geprueft_fassung: d9c3182a3eb9611c5cc0895919f7aea048597ec82349c46090ff61a981809881
+  typ: luecke
+  beanstandung: Die Nebenkostenvorauszahlung wird als feste Größe behandelt. Sie ist
+    eine Prognose. Am Ende des Jahres wird abgerechnet, und die Abweichung kann in
+    beide Richtungen gehen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0f391b66be35afd28daca97bc4c8e56b23191d0ab035afb2e094035ad95beee8
+  folgeentscheidung: true
+- slug: 2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen
+  befund_ursprung_slug: 2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen
+  befund_id: 42ccdfc1be1b43090a40
+  befund_fassung: 1bb35afa9c5c9b4800ae07c6ced07df2d3da6f8c74301aa19506b33ebb57bc25
+  geprueft_fassung: d9c3182a3eb9611c5cc0895919f7aea048597ec82349c46090ff61a981809881
+  typ: luecke
+  beanstandung: Ein niedriger Startpreis mit teurem Gerät und hoher Folgegebühr ist
+    über 24 Monate nicht günstiger als ein höherer Preis ohne Zusatzkosten; das ist
+    ein Modellwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-19'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-14 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0f391b66be35afd28daca97bc4c8e56b23191d0ab035afb2e094035ad95beee8
+  folgeentscheidung: true

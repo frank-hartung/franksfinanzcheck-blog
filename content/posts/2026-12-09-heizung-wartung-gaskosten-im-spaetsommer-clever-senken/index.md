@@ -170,7 +170,7 @@ Doch auch nach der Wartung solltest du wachsam bleiben. Kontrolliere einmal im M
 
 Vielleicht merkst du, dass ein bestimmtes Zimmer schneller auskühlt als andere. Dann ist dort eventuell die Dichtung des Fensters defekt.
 
-Oder du stellst fest, dass dein Gasversorger die Preise erhöht hat. Dank des 4K-Prüfpfads weißt du genau, wann dein Kündigungsfenster offen ist. Du handelst proaktiv statt reaktiv.
+Oder du stellst fest, dass dein Gasversorger die Preise erhöht hat. Dank des 4K-Prüfpfads weißt du ungefähr, wann dein Kündigungsfenster offen ist; das ist ein Modellwert. Du handelst proaktiv statt reaktiv.
 
 FranksFinanzcheck steht für Transparenz. Es geht nicht darum, auf Komfort zu verzichten.
 

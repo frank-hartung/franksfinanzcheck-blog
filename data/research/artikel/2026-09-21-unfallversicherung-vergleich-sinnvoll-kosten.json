@@ -1,16 +1,16 @@
 {
   "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
   "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
-  "erzeugt": "2026-12-18 10:45 UTC",
+  "erzeugt": "2026-12-19 10:16 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 49,
+    "grund": "50 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 50,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": -4
+    "restlaufzeit": -5
   },
   "geo": {
     "punkte": 6,
@@ -70,26 +70,26 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Die als GDV-Standard deklarierten Werte der Gliedertaxe (z. B. Hand 55 %) sind durch die Branchen-Referenzseite nicht belegt; konkrete Prozentwerte fehlen in der Quelle.",
-      "stelle": "| Hand | 55 % | 70 % (Beispiel) |",
-      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
-    },
-    {
-      "typ": "luecke",
-      "text": "Die genannten Jahresbeiträge für 2026 (z. B. 60 € bis 120 € für Büroberufe) sind Markt-Pauschalen ohne Quellenbeleg oder Absenderangabe (z. B. GDV oder VZ).",
-      "stelle": "| Erwachsener, Bürojob | 60 € bis 120 € |",
+      "text": "Die als GDV-Standard deklarierten Prozentsätze der Gliedertaxe werden durch die GDV-Fundstelle nicht gestützt; diese enthält lediglich eine Themenübersicht ohne konkrete Tabellenwerte.",
+      "stelle": "Hand | 55 % | 70 % (Beispiel)",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     },
     {
       "typ": "praezision",
-      "text": "Der Artikel nennt keine konkreten Fristen für die Invaliditätsfeststellung (marktüblich 15 Monate), obwohl er diese als zentrales Prüfkriterium anführt.",
+      "text": "Der Ratgeber nennt keine konkreten Fristen für die Feststellung der Invalidität (üblich sind 12 oder 15 Monate), was für den Leser ein hohes Risiko für den Verlust von Leistungsansprüchen bedeutet.",
       "stelle": "bis wann ein Dauerschaden festgestellt sein muss",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Es fehlt ein Hinweis auf den Regulierungsrahmen (BaFin) oder außergerichtliche Schlichtungsstellen, obwohl die Fundstellen die Relevanz rechtlicher Durchsetzung zeigen.",
-      "stelle": "Lies Regeln zu Vorerkrankungen und Fristen.",
+      "text": "Es fehlt die Erwähnung der zuständigen Aufsichtsbehörde (BaFin) als Teil des notwendigen Regulierungsrahmens für private Versicherungsunternehmen.",
+      "stelle": "Was eine gute Grundsumme ausmacht",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Referenzwerte für die Grundsumme werden ohne Nennung eines Absenders (z. B. laut Verbraucherzentrale) aufgeführt, was die Nachvollziehbarkeit der Empfehlung schwächt.",
+      "stelle": "Kinder: oft mindestens 100.000 €",
       "beleg": ""
     }
   ],

@@ -1,11 +1,11 @@
 # Faktenfrische: Privathaftpflicht: Warum so wichtig und was sie kostet
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 10:45 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-19 10:16 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 50 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Privathaftpflicht, Privathaftpflichtversicherung, Haftpflichtversicherung Kosten, Haftpflicht Vergleich, Deckungssumme Haftpflicht, Privathaftpflicht Vergleich, Privathaftpflicht Kosten, Versicherung, Beitrag, Police, Schaden, Kfz-Versicherung
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -41,10 +41,12 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview); 3 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Die pauschale Empfehlung einer Deckungssumme von 50 Mio. Euro findet in den genannten Quellen der BaFin und Verbraucherzentrale keine wörtliche Entsprechung.
-- **praezision** – Die Einstufung als 'wichtigste' Versicherung ist ein Superlativ ohne messbare Datenbasis; die Quelle nennt sie lediglich ein 'absolutes Muss'.
+- **luecke** – Die genannten Jahresbeiträge für Single-, Paar- und Familientarife sind Marktdaten in Fakten-Positur, für die in der Branchenübersicht des GDV keine Belege vorliegen. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Die Angabe von 30 bis 50 Mio. Euro als Marktstandard für Deckungssummen ist ein Referenzwert, der in der vorliegenden GDV-Themenübersicht nicht validiert wird. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **luecke** – Die konkreten Kostenspannen für den Austausch von Schließanlagen (3.000 bis 15.000 Euro) werden als Marktfakten ohne Quellenbeleg angeführt. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
+- **praezision** – Die Einstufung als 'wichtigste' Versicherung ist ein Superlativ ohne messbare Datenbasis; die Branchenübersicht führt den Bereich lediglich als eines von vielen Themen. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
 
 ## Offene GEO-Punkte
 

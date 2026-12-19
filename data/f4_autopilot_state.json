@@ -7,6 +7,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-12"
   },
+  "12ff62c054eda9f6fab8": {
+   "fassung": "1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
+   "versuche": 1,
+   "zuletzt": "2026-12-19"
+  },
   "13f8cc92fccd1df81bd0": {
    "fassung": "9cadba86a845cd5cd8b0c1443bbad5b04a72a98c288d228f424aa344f1791775",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
@@ -119,6 +126,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-09"
   },
+  "8848908e0c690ab315d1": {
+   "fassung": "1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829",
+   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
+   "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
+   "versuche": 1,
+   "zuletzt": "2026-12-19"
+  },
   "90e4f8c69808695989b8": {
    "fassung": "e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
@@ -139,6 +153,13 @@
    "slug": "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung",
    "versuche": 1,
    "zuletzt": "2026-12-12"
+  },
+  "9d58e6c24ba4e9f56d26": {
+   "fassung": "5bb8ef89bd59dbd12e512bcf8f697c73fa653cfb75ce9e6a49a54d9a8ebf448a",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet",
+   "versuche": 1,
+   "zuletzt": "2026-12-19"
   },
   "9d67a5e6bd11212c7c1e": {
    "fassung": "c6e1d9fa3d2b05d1278aca6144a3badafff9669c8426d4cdad24de916804ba1f",
@@ -174,6 +195,13 @@
    "slug": "2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed",
    "versuche": 1,
    "zuletzt": "2026-12-17"
+  },
+  "c13d84d8ea2ff2e2ae21": {
+   "fassung": "1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
+   "versuche": 1,
+   "zuletzt": "2026-12-19"
   },
   "c877eeff8842942c0071": {
    "fassung": "e78c67b69084f33ed410690ec87cf612457af52df4e6f9436bdfeb4833117e85",
@@ -231,6 +259,27 @@
    "versuche": 1,
    "zuletzt": "2026-12-16"
   },
+  "f23c87ce3ee2be2ed7f4": {
+   "fassung": "1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829",
+   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
+   "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
+   "versuche": 1,
+   "zuletzt": "2026-12-19"
+  },
+  "f7fccc160970ed3e0527": {
+   "fassung": "4a2de476c4e01e4061902161826a7ab707a52665f6b87b4b920272d62721605d",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
+   "versuche": 1,
+   "zuletzt": "2026-12-19"
+  },
+  "f836d65e1fb36b057558": {
+   "fassung": "4a2de476c4e01e4061902161826a7ab707a52665f6b87b4b920272d62721605d",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
+   "versuche": 1,
+   "zuletzt": "2026-12-19"
+  },
   "fb21e86bf29ede217351": {
    "fassung": "e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
@@ -240,15 +289,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-18",
-  "artikel_geaendert": 4,
-  "erledigt": 15,
-  "geprueft": 446,
-  "korrigiert": 12,
-  "offen": 418,
-  "offen_nachher": 456,
-  "offen_vorher": 470,
-  "unklar": 1
+  "am": "2026-12-19",
+  "artikel_geaendert": 3,
+  "erledigt": 72,
+  "geprueft": 548,
+  "korrigiert": 3,
+  "offen": 466,
+  "offen_nachher": 505,
+  "offen_vorher": 572,
+  "unklar": 7
  },
  "schema": 1
 }

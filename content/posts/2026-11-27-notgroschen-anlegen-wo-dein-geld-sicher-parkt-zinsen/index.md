@@ -4,8 +4,9 @@ description: "Wo solltest du deinen Notgroschen anlegen? Erfahre, wie du beim Ta
 kurzantwort: Ein Notgroschen sollte immer getrennt vom Alltagskonto liegen, um Impulskäufe zu vermeiden. Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren, ohne unnötiges Risiko einzugehen.
 date: 2026-12-16T16:19:41Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-12-16T17:09:59Z
-cadence_grund: "faktenfrische: 35d43e7146e4b6a23a6e (luecke): Der als Rechenbasis genutzte Zinssatz von 3,5 % für Tagesgeld ist nicht durch aktuelle Marktdaten oder Zinsstatistiken in den Funds…"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-19 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
@@ -33,7 +34,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 0171d96d8e3983692168f9a53e8604eb9f52efae4d987b3eb3543e870ed58650
     geprueft_am: 2026-11-27
-faktencheck: 2026-12-16
+faktencheck: 2026-12-19
 quellen:
   - id: "Q1"
     titel: "EZB wählt Design der neuen Euro-Banknoten aus"

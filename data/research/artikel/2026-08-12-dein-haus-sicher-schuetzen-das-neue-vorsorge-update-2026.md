@@ -1,11 +1,11 @@
 # Faktenfrische: Dein Haus sicher schützen: Das neue Vorsorge-Update 2026
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 10:45 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-19 10:16 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026/index.md`
 - **Themenwelt:** versicherungen
-- **Fälligkeit:** 49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 50 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Dein Haus sicher schützen, Hausversicherung, Hausratversicherung, Elementarschadenversicherung, Wohngebäudeversicherung, Unterversicherung vermeiden, Vorsorge-Update, Haus Schutz Kosten, Versicherung, Beitrag, Police, Schaden
 - **Kanäle:** rss:Verbraucherzentrale – Versicherungen, web:gdv.de
@@ -43,11 +43,11 @@
 
 Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **luecke** – Die für die Risikoeinschätzung relevante Marktzahl von rund acht Millionen nicht gegen Naturgefahren versicherten Wohngebäuden fehlt.
-- **luecke** – Der spezifische Richtwert der Verbraucherzentrale von 650 €/m² für Hausrat ist in den aktuellen Fundstellen nicht belegt.
-- **luecke** – Die Behauptung eines Preistrends, nach dem moderne Tarife bei Mehrleistung oft günstiger sind, ist ohne Beleg durch Marktdaten. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **praezision** – Die detaillierte Schadenskalkulation (6.800 € bis 21.000 €) wird als Marktfakt ohne Quellenangabe oder Herleitung präsentiert. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
-- **luecke** – Der aktuelle Regulierungsrahmen (Forderung des vzbv nach Weiterentwicklung der Elementarversicherung) wird nicht erwähnt.
+- **luecke** – Die Fundstelle belegt eine massive Deckungslücke im Markt: Rund acht Millionen Wohngebäude in Deutschland sind aktuell überhaupt nicht gegen Elementargefahren versichert.
+- **luecke** – Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen; die Verbraucherzentralen fordern von der Bundesregierung die im Koalitionsvertrag versprochene Weiterentwicklung des Schutzes.
+- **luecke** – Für diese konkreten Schadensummen in Marktfakten-Positur fehlt in den Fundstellen ein Beleg; sie sind weder als Modellrechnung markiert noch durch die Quellen gedeckt.
+- **luecke** – Dieser spezifische Referenzwert für 2026 wird in den aktuellen Meldungen der Verbraucherzentrale nicht bestätigt und ist somit als Beleglücke einzustufen.
+- **praezision** – Diese Pauschalaussage zu Preis-Trends vernachlässigt die in den GDV-Themen gelisteten Faktoren wie Inflation und Baukosten, die den Preisdruck erhöhen. (Beleg: <https://www.gdv.de/gdv/medien/medieninformationen>)
 
 ## Offene GEO-Punkte
 

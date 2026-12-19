@@ -1,26 +1,24 @@
 {
   "slug": "2026-10-21-mietwagen-fallen-im-urlaub-vermeiden",
   "titel": "Mietwagen-Fallen im Urlaub vermeiden",
-  "erzeugt": "2026-11-17 13:48 UTC",
+  "erzeugt": "2026-12-19 10:16 UTC",
   "faellig": {
-    "faellig": false,
-    "prio": 9,
+    "faellig": true,
+    "prio": 1,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 26 Tagen (Intervall 30 Tage)",
-    "alter_tage": 26,
+    "grund": "32 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 32,
     "intervall": 30,
-    "frist": "2026-11-21",
-    "restlaufzeit": 4
+    "frist": "2026-12-17",
+    "restlaufzeit": -2
   },
   "geo": {
-    "punkte": 5,
+    "punkte": 6,
     "maximum": 6,
-    "prozent": 83,
-    "offen": [
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)"
-    ],
+    "prozent": 100,
+    "offen": [],
     "treffer": {
-      "kurzantwort": false,
+      "kurzantwort": true,
       "faq": true,
       "quellen": true,
       "zahlen": true,
@@ -41,38 +39,75 @@
       "herausgeber": "Verbraucherzentrale",
       "rang": 2,
       "zitierbar": false
+    },
+    {
+      "titel": "Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel",
+      "datum": "Mon, 30 Nov 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband fordert die Bundesregierung auf, einen Margendeckel für Sprit und Heizöl einzuführen. Statt die Preise an der Tankstelle zu deckeln, sollten überhöhte Gewinnmargen von Raffinerien begrenzt werden. Verbraucher:innen würden dadurch wirksamer entlastet als durch den geplanten Spritpreisdeckel. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Bahnpreise: Werbung günstig, Realität teurer?",
+      "url": "https://www.vzbv.de/pressemitteilungen/bahnpreise-werbung-guenstig-realitaet-teurer",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Eine Langzeituntersuchung des Verbraucherzentrale Bundesverbands (vzbv) zeigt, dass verschiedenste Einflussfaktoren die Ticketpreise im Fernverkehr bestimmen können. Dabei zeigt sich, dass die Preisgestaltung für Verbraucher:innen mitunter intransparent und schwer nachvollziehbar sein kann.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten",
+      "url": "https://www.vzbv.de/urteile/unfaire-klauseln-den-reisebedingungen-fuer-aida-kreuzfahrten",
+      "datum": "Mon, 07 Sep 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Rostock hat nach einer Verbraucherzentrale-Klage drei Klauseln des Kreuzfahrtveranstalter AIDA Cruises für unwirksam erklärt. Unter anderem darf der Veranstalter Mehrkosten infolge einer Quarantäne nicht auf die Passagiere abwälzen.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
     }
   ],
   "befunde": [
     {
-      "typ": "praezision",
-      "text": "Die Faustregel lautet: Jede Zusatzoption sollte höchstens ein Drittel der Miete kosten.",
-      "stelle": "Die Faustregel lautet: Jede Zusatzoption sollte höchstens ein Drittel der Miete kosten.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-    },
-    {
-      "typ": "praezision",
-      "text": "Ein Navi kostet oft zehn Euro oder mehr pro Tag.",
-      "stelle": "Ein Navi kostet oft zehn Euro oder mehr pro Tag.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-    },
-    {
-      "typ": "praezision",
-      "text": "Ein Schutz ohne Eigenanteil ist meist teurer pro Tag.",
-      "stelle": "Schutz ohne Eigenanteil | Höherer Tagessatz",
+      "typ": "luecke",
+      "text": "Die Kautionsspanne von 500 bis 2.000 € ist ein unbelegter Marktwert; die angegebene Quelle [1] ist eine allgemeine Übersichtsseite ohne diese Daten.",
+      "stelle": "Oft liegt sie zwischen 500 € und 2.000 €.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
       "typ": "luecke",
-      "text": "Frühbucherrabatte gelten meist nur bis zu einer bestimmten Anzahl Tage vor Mietbeginn.",
-      "stelle": "Ein Rabatt für Frühbucher lohnt sich oft sehr. Er gilt meist nur bis zu einer bestimmten Zahl an Tagen vor dem Start.",
+      "text": "Die 'Faustregel' zur Preisobergrenze von Zusatzoptionen (ein Drittel der Miete) ist ein unbelegter Marktwert ohne Fundstelle.",
+      "stelle": "Die Faustregel lautet: Jede Zusatzoption sollte höchstens ein Drittel der Miete kosten.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der für Tankkosten relevante Regulierungsrahmen (geplanter Spritpreisdeckel zur Entlastung) wird trotz Bezug zu hohen Spritgebühren nicht erwähnt.",
+      "stelle": "Die Firmen verlangen viel Geld für das Tanken vor Ort.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Das Vergleichsversprechen des Portals ist ohne Auswahlkriterien unpräzise; Preisgestaltungen im Reisebereich können laut vzbv intransparent sein.",
+      "stelle": "Das Portal zeigt dir viele Angebote von verschiedenen Firmen. Du kannst Preise und Regeln direkt nebeneinander sehen.",
+      "beleg": ""
     }
   ],
-  "fehler": [
-    "Verbraucherzentrale – Reise: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "0f027cd79211fc676ca65a91d1c6abe2cf17c4781726c095c237a004336622d2",
-  "text_sha256": "8d7241723f528fe89fbca9cca77abd35ad556a0020989735c562ad28926a77e9",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fehler": [],
+  "fassung_sha256": "21de33037c8d227a1d0bd4222afbaf6adaf2f2d6bd69954b47719f029e3d3291",
+  "text_sha256": "64c94a083bcb42359e25848d1313f1047068de1c48ac8e823b61e62eb6085c29",
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

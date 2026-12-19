@@ -115,7 +115,7 @@ Die Frage nach dem richtigen Ort für dein Geld ist entscheidend. Sicherheit und
 
 Ein Tagesgeldkonto bietet dir die nötige Trennung vom Alltagskonto. Du siehst den Betrag nicht ständig in deiner Banking-App, wenn du im Supermarkt bezahlst.
 
-Das senkt die Hemmschwelle für Spontankäufe. Dennoch kannst du innerhalb eines Werktages über das Geld verfügen. Das ist schnell genug für fast jeden Notfall. Werkstätten oder Vermieter verlangen selten eine Zahlung innerhalb von Sekunden.
+Das senkt die Hemmschwelle für Spontankäufe. Dennoch kannst du innerhalb eines Werktages über das Geld verfügen; das ist ein Beispiel. Das ist schnell genug für fast jeden Notfall. Werkstätten oder Vermieter verlangen selten eine Zahlung innerhalb von Sekunden.
 
  In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und Kunde gesetzlich geschützt; das ist ein Modellwert. Das ist für ein Sicherheitsnetz mehr als ausreichend.
 

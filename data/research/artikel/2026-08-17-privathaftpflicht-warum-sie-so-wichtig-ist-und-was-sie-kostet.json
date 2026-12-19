@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
   "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
-  "erzeugt": "2026-12-18 10:45 UTC",
+  "erzeugt": "2026-12-19 10:16 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 49,
+    "grund": "50 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 50,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": -4
+    "restlaufzeit": -5
   },
   "geo": {
     "punkte": 6,
@@ -70,19 +70,31 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Die pauschale Empfehlung einer Deckungssumme von 50 Mio. Euro findet in den genannten Quellen der BaFin und Verbraucherzentrale keine wörtliche Entsprechung.",
-      "stelle": "Sehr hohe Deckungssumme (empfohlen werden heute oft 50 Mio. Euro oder mehr)",
-      "beleg": ""
+      "text": "Die genannten Jahresbeiträge für Single-, Paar- und Familientarife sind Marktdaten in Fakten-Positur, für die in der Branchenübersicht des GDV keine Belege vorliegen.",
+      "stelle": "| Single | ca. 45 € bis 75 € | | Paar | ca. 55 € bis 95 € | | Familie | ca. 65 € bis 125 € |",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Angabe von 30 bis 50 Mio. Euro als Marktstandard für Deckungssummen ist ein Referenzwert, der in der vorliegenden GDV-Themenübersicht nicht validiert wird.",
+      "stelle": "Heute gelten 30 bis 50 Millionen Euro als Standard (Stand: Oktober 2026).",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+    },
+    {
+      "typ": "luecke",
+      "text": "Die konkreten Kostenspannen für den Austausch von Schließanlagen (3.000 bis 15.000 Euro) werden als Marktfakten ohne Quellenbeleg angeführt.",
+      "stelle": "In einem großen Haus kann der Tausch Kosten von ca. 3.000 € bis 15.000 € verursachen.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     },
     {
       "typ": "praezision",
-      "text": "Die Einstufung als 'wichtigste' Versicherung ist ein Superlativ ohne messbare Datenbasis; die Quelle nennt sie lediglich ein 'absolutes Muss'.",
+      "text": "Die Einstufung als 'wichtigste' Versicherung ist ein Superlativ ohne messbare Datenbasis; die Branchenübersicht führt den Bereich lediglich als eines von vielen Themen.",
       "stelle": "Die Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung.",
-      "beleg": ""
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     }
   ],
   "fehler": [],
   "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
   "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 3 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

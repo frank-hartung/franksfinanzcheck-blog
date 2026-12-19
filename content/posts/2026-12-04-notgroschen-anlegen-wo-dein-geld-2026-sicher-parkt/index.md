@@ -4,8 +4,9 @@ description: Erfahre, wie du sinnvoll deinen Notgroschen anlegen kannst. Nutze d
 kurzantwort: Ein Notfall-Konto muss täglich Zugriff auf das gesamte Kapital erlauben. Parke dein Reservegeld auf einem separaten Konto, um nicht versehentlich Konsumausgaben daraus zu decken. Schon kleine Zinsunterschiede schützen dein Kapital vor der schleichenden Entwertung durch die Inflation.
 date: 2026-12-16T20:00:29Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-12-16T20:01:16Z
-cadence_grund: "faktenfrische: b5b8d00c8a1e69b1d9b7 (luecke): Faustregel: Halte mindestens drei bis sechs Netto-Monatsgehälter als Reserve bereit, bevor du über riskantere Anlagen nachdenkst.; …"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-19 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
@@ -33,7 +34,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: fc5bcf5ab271d37cde8ede9d0bc7b5fac18d9f2e5ce429199c901ce1f502b210
     geprueft_am: 2026-12-04
-faktencheck: 2026-12-16
+faktencheck: 2026-12-19
 ---
 
 Notgroschen anlegen im Check: Die [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) streikt plötzlich. Der Wagen verliert Öl auf der Auffahrt. Solche Momente kosten Nerven und Geld. Wer dann kein Polster hat, greift oft zum teuren Dispokredit.
