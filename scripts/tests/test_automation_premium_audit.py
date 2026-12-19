@@ -85,14 +85,12 @@ class AutomationPremiumAuditTests(TestCase):
         self.assertTrue(audit.valid_concurrency({"group": "test", "cancel-in-progress": "${{ github.ref == 'refs/heads/main' }}"}))
 
     def test_continue_on_error_zaehlt_yaml_keys_statt_kommentare(self):
+        # Läuft in beiden Modi: der Parser ignoriert Kommentare, die
+        # zeilenweise Fallback-Zählung ebenso – die Zusage gilt immer.
         text = MINIMAL.replace(
             "      - run: true",
             "      # continue-on-error: false (Kommentar)\n"
             "      - run: true\n        continue-on-error: false")
-        parsed = audit.load if audit.yaml is not None else None
-        if parsed is None:
-            self.skipTest("PyYAML nicht installiert")
-        from tempfile import TemporaryDirectory
         with TemporaryDirectory(dir=audit.ROOT) as folder:
             path = Path(folder) / "workflow.yml"
             path.write_text(text, encoding="utf-8")
@@ -117,6 +115,96 @@ class AutomationPremiumAuditTests(TestCase):
         self.assertEqual(1, row["continue_on_error_count"])
         self.assertEqual("unclassified",
                          row["continue_on_error_fallback_evidence"][0]["signal"])
+
+    def test_fallback_klassifiziert_in_step_diagnose_ohne_pyyaml(self):
+        """Ohne Parser muss dieselbe Taxonomie greifen wie mit ihm."""
+        text = MINIMAL.replace(
+            "      - run: true",
+            '      - name: Wache\n'
+            '        run: echo Fehler >> "$GITHUB_STEP_SUMMARY"\n'
+            '        continue-on-error: true')
+        row = self.audit_fallback(text)
+        evidence = row["continue_on_error_fallback_evidence"]
+        self.assertEqual(1, row["continue_on_error_count"])
+        self.assertEqual(1, len(evidence))
+        self.assertEqual("Wache", evidence[0]["step"])
+        self.assertEqual("in-step-diagnostic", evidence[0]["signal"])
+
+    def test_fallback_erkennt_ergebnis_konsumenten_ohne_pyyaml(self):
+        text = MINIMAL.replace(
+            "      - run: true",
+            '      - id: wache\n'
+            '        continue-on-error: true\n'
+            '      - name: Konsument\n'
+            '        run: echo "${{ steps.wache.outcome }}"')
+        row = self.audit_fallback(text)
+        evidence = row["continue_on_error_fallback_evidence"]
+        self.assertEqual(1, len(evidence))
+        self.assertEqual("wache", evidence[0]["step"])
+        self.assertEqual("step-result-consumer", evidence[0]["signal"])
+
+    def test_fallback_erkennt_downstream_marker_ohne_pyyaml(self):
+        text = MINIMAL.replace(
+            "      - run: true",
+            '      - name: Wache\n'
+            '        continue-on-error: true\n'
+            '      - name: Reporter\n'
+            '        run: echo x >> "$GITHUB_STEP_SUMMARY"')
+        row = self.audit_fallback(text)
+        evidence = row["continue_on_error_fallback_evidence"]
+        self.assertEqual(1, len(evidence))
+        self.assertEqual("downstream-report-marker", evidence[0]["signal"])
+
+    def test_fallback_ohne_jobs_block_bleibt_blind(self):
+        """Struktur nicht beweisbar: zählen, unklassifiziert lassen, rot."""
+        text = ("name: Test\n"
+                "on:\n  workflow_dispatch: {}\n"
+                "permissions:\n  contents: read\n"
+                "run: |\n  continue-on-error: true\n")
+        row = self.audit_fallback(text)
+        evidence = row["continue_on_error_fallback_evidence"]
+        self.assertEqual(1, row["continue_on_error_count"])
+        self.assertEqual(1, len(evidence))
+        self.assertEqual("unclassified", evidence[0]["signal"])
+
+    def test_job_level_continue_on_error_bleibt_sichtbar(self):
+        """Ein Job-Level-continue-on-error zählt und wird in beiden Pfaden
+        als eigener Eintrag klassifiziert – der stillste Ausfall überhaupt
+        darf nicht durch die Evidenzliste rutschen."""
+        text = MINIMAL.replace(
+            "    runs-on:",
+            "    continue-on-error: true\n    runs-on:")
+        fallback_row = self.audit_fallback(text)
+        evidence = fallback_row["continue_on_error_fallback_evidence"]
+        self.assertEqual(1, fallback_row["continue_on_error_count"])
+        self.assertEqual(1, len(evidence))
+        self.assertEqual("test (job-level)", evidence[0]["step"])
+        self.assertEqual("unclassified", evidence[0]["signal"])
+        if audit.yaml is None:
+            return
+        with TemporaryDirectory(dir=audit.ROOT) as folder:
+            path = Path(folder) / "workflow.yml"
+            path.write_text(text, encoding="utf-8")
+            parsed_row = audit.audit_file(path)
+        self.assertEqual(evidence,
+                         parsed_row["continue_on_error_fallback_evidence"])
+
+    def test_fallback_und_parser_deckung_decken_sich(self):
+        """Zeilenweiser Fallback und PyYAML dürfen über alle Repository-
+        Workflows nie voneinander abweichen – sonst hängt die Wache an der
+        Installationssituation statt am Vertrag."""
+        if audit.yaml is None:
+            self.skipTest("PyYAML nicht installiert")
+        for path in sorted(audit.WORKFLOWS.glob("*.yml")):
+            parsed_row = audit.audit_file(path)
+            with patch.object(audit, "yaml", None):
+                fallback_row = audit.audit_file(path)
+            with self.subTest(file=path.name):
+                self.assertEqual(parsed_row["continue_on_error_count"],
+                                 fallback_row["continue_on_error_count"])
+                self.assertEqual(
+                    parsed_row["continue_on_error_fallback_evidence"],
+                    fallback_row["continue_on_error_fallback_evidence"])
 
     def test_continue_on_error_ohne_signal_wird_als_restpunkt_gemeldet(self):
         data = {"jobs": {"test": {"steps": [
