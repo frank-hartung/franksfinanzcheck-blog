@@ -804,21 +804,48 @@ def sammle_rss(feed: dict, begriffe: list[str], limit: int) -> tuple[list[dict],
     return treffer[:limit], None
 
 
+def _sammle_web_crawl4ai(url: str, max_zeichen: int, timeout: int) -> str | None:
+    """Stufe 1: Crawl4AI (Apache-2.0, eigener Browser) – nur wenn installiert.
+
+    Der gewerblich unbeschränkt nutzbare Leseweg; Jina Reader bleibt die
+    Rückfallebene (Vertrag B2/B3, wie in der Werkbank). Jeder Ausfall dieser
+    Stufe führt zu None – die Aufruferin fährt mit Jina Reader fort.
+    """
+    try:
+        import werkbank_adapters as wa
+    except Exception:  # noqa: BLE001 – Werkbank ist optional
+        return None
+    if not wa._modul_da("crawl4ai"):
+        return None
+    try:
+        ergebnis = wa._lies_crawl4ai([url], max_zeichen, timeout)
+    except Exception as exc:  # noqa: BLE001
+        print(f"⚠ Crawl4AI für {url} gescheitert ({type(exc).__name__}) – Jina übernimmt.")
+        return None
+    # Umleitungen ändern die Antwort-URL; dann greift der erste Treffer.
+    eintrag = ergebnis.get(url) or (next(iter(ergebnis.values())) if ergebnis else None) or {}
+    return (eintrag.get("text") or "").strip() or None
+
+
 def sammle_web(url: str, begriffe: list[str], max_zeichen: int) -> tuple[dict | None, str | None]:
-    """Klartext-Lektüre über den Agent-Reach-Kanal „web" (Jina Reader)."""
+    """Klartext-Lektüre über den Agent-Reach-Kanal „web" (Crawl4AI → Jina Reader)."""
     ok_ziel, ziel_grund = pruefe_url_ziel(url, erlaube_loopback=False, aufloesen=False)
     if not ok_ziel:
         return None, f"{domain_von(url)}: Ziel abgelehnt ({ziel_grund})"
-    ziel = f"https://r.jina.ai/{url}"
-    try:
-        daten = _abruf_mit_kurzretry(ziel, jina_kopf(USER_AGENT))
+
+    # Stufe 1: Crawl4AI (Apache-2.0, gewerblich frei) – Stufe 2: Jina Reader.
+    text = _sammle_web_crawl4ai(url, max_zeichen, TIMEOUT_STD)
+    if text is None:
+        ziel = f"https://r.jina.ai/{url}"
+        try:
+            daten = _abruf_mit_kurzretry(ziel, jina_kopf(USER_AGENT))
+        except ValueError as exc:
+            if "Groessenlimit" in str(exc):
+                return None, f"{domain_von(url)}: Antwort überschreitet das Größenlimit"
+            return None, f"{domain_von(url)}: Jina-Reader-Abruf fehlgeschlagen ({exc})"
+        except Exception as exc:  # noqa: BLE001
+            return None, f"{domain_von(url)}: Jina-Reader-Abruf fehlgeschlagen ({exc})"
         text = daten.decode("utf-8", errors="replace")
-    except ValueError as exc:
-        if "Groessenlimit" in str(exc):
-            return None, f"{domain_von(url)}: Antwort überschreitet das Größenlimit"
-        return None, f"{domain_von(url)}: Jina-Reader-Abruf fehlgeschlagen ({exc})"
-    except Exception as exc:  # noqa: BLE001
-        return None, f"{domain_von(url)}: Jina-Reader-Abruf fehlgeschlagen ({exc})"
     text = re.sub(r"\n{3,}", "\n\n", text).strip()
     # Ein HTTP-200 ohne Text ist kein Rechercheergebnis: sonst wird die URL
     # als Fundstelle gezählt und kann ohne lesbaren Beleg in der Fachprüfung

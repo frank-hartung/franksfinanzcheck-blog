@@ -144,6 +144,13 @@ jobs:
           # Kein Node/npm: Die Fachprüfung läuft über scripts/llm_client.py
           # (reine Standardbibliothek) mit den Schlüsseln der KI-Redaktion.
           python3 -m pip install -q --disable-pip-version-check --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+          # Crawl4AI ist optional (Vertrag B2): Scheitert die Installation,
+          # läuft der Leseweg über Jina Reader weiter. Kein Abbruch.
+          python3 -m pip install -q --disable-pip-version-check \
+            -r requirements-werkbank.txt || \
+            echo "::warning::Crawl4AI nicht installiert – Jina-Rückfall aktiv."
+          python3 -m playwright install --with-deps chromium || \
+            echo "::warning::Chromium fehlt – Crawl4AI fällt auf Jina zurück."
 
       - name: Selbsttest (Sabotage-Schutz – kein Schreiben ohne grünen Lauf)
         run: python3 scripts/faktenfrische.py --selftest

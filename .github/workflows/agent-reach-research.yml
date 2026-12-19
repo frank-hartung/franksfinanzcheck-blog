@@ -55,6 +55,16 @@ jobs:
           python3 -m pip install -q --disable-pip-version-check \
             -r requirements-agent-reach.txt
 
+      - name: Crawl4AI-Leseweg optional installieren (Vertrag B2)
+        run: |
+          # Crawl4AI (Apache-2.0) ist der gewerblich freie Primärleseweg;
+          # ohne Installation läuft die Recherche über Jina Reader weiter.
+          python3 -m pip install -q --disable-pip-version-check \
+            -r requirements-werkbank.txt || \
+            echo "::warning::Crawl4AI nicht installiert – Jina-Rückfall aktiv."
+          python3 -m playwright install --with-deps chromium || \
+            echo "::warning::Chromium fehlt – Crawl4AI fällt auf Jina zurück."
+
       - name: Gate – Installation & Kanalmatrix prüfen
         run: python3 scripts/agent_reach_gate.py
 
