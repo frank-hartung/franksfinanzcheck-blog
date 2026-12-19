@@ -54,10 +54,11 @@ class KatalogTest(unittest.TestCase):
         self.assertEqual(sorted(im_katalog - in_map), [],
                          "Katalog nennt Beiträge, die die Map nicht kennt")
         posts = rollen_katalog.bestand()
-        # R3: Entwürfe sind Befund – dokumentiert gehaltene aber nicht (s. HoldTest).
+        # R3: Ein dokumentierter Halt ist kein „Entwurf im Katalog“ (HoldTest,
+        # Kadenz-Halt 19.12.2026). DIE Regel steht in r3_verstoss() – hier nur
+        # ihr Aufruf, keine eigene Fassung (V7).
         self.assertEqual(
-            sorted(s for s in im_katalog
-                   if posts[s]["entwurf"] and not posts[s]["gehalten"]), [],
+            sorted(s for s in im_katalog if rollen_katalog.r3_verstoss(posts[s])), [],
             "Entwürfe im Katalog verletzen R3")
 
 

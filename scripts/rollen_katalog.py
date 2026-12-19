@@ -89,6 +89,19 @@ def _cadence_halt(pfad: Path) -> bool:
     return bool(treffer.group(1).strip().strip("\"'"))
 
 
+def r3_verstoss(eintrag: dict) -> bool:
+    """R3-Entscheidung an EINER Quelle (V7): stiller Entwurf ist Befund,
+    dokumentierte Haltformen (park_state-Hold, Kadenz-Halt) sind es nicht.
+
+    Prüfung UND Wachen rufen nur diese Funktion auf. Eine zweite Inline-
+    Fassung der Bedingung im Test hat am 19.12.2026 diesen Drift wieder
+    eingebaut (test_katalog_und_map_stimmen_ueberein meldete die beiden
+    kadenz-gestuften Entwürfe erneut als R3, obwohl pruefen() sie
+    korrekt erkannte)."""
+    return bool(eintrag["entwurf"] and not eintrag["gehalten"]
+                and not eintrag.get("cadence_halt"))
+
+
 def bestand() -> dict[str, dict]:
     """Alle Beiträge: slug -> {titel, pillar, entwurf, gehalten, pfad}."""
     daten = {}
@@ -166,8 +179,7 @@ def pruefen(katalog: dict, map_pfad: Path = MAP,
             # derselbe benannte Zustand wie ein park_state-Hold – die Kadenz-
             # Mechanik setzt park_state nicht. Ohne Grund zählt nichts
             # (fail-closed), ein stiller Entwurf bleibt Befund.
-            if (posts[slug]["entwurf"] and not posts[slug]["gehalten"]
-                    and not posts[slug].get("cadence_halt")):
+            if r3_verstoss(posts[slug]):
                 befunde.append(f"{cid}: Entwurf im Katalog (R3) – {slug}")
             if posts[slug]["pillar"] != pillar:
                 befunde.append(f"{cid}: Beitrag gehört zu pillar "
