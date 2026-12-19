@@ -57,6 +57,9 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 ## Das Wichtigste in Kürze
 
 
+Darum geht es hier konkret: Heizkosten senken.
+
+
 Darum geht es hier konkret: [Heizkosten senken](../../posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/).
 
 - Die Verbraucherzentrale nennt **rund 6 % weniger Heizenergie pro Grad** als Faustwert im Modellfall.
@@ -233,6 +236,9 @@ Miss, statt zu raten.
 Temperatur, Lüften und freie Heizkörper sind dein Hebel. So senkst du deine Heizkosten, ganz ohne Frieren. Für weitere Alltagstipps lies auch: [Frugalismus-Tipps für mehr Freiheit](../../posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/).
 
 **Faustregel:** Prüfe vor dem Winter zuerst Thermostat, Entlüftung und Rohrdämmung. Die richtige Technik spart oft mehr als ein schneller [Tarifwechsel](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/).
+
+
+Genau das ist der Hebel: Heizkosten senken.
 
 ## Fazit: Heute anfangen, nächsten Monat prüfen
 
