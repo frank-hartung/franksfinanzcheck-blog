@@ -235,7 +235,7 @@ Schau ins Impressum der Webseite. Dort steht die Firma mit Rechtsform. Vergleich
 Der Ernstfall ist selten. Die zuständige Sicherung zahlt dein Guthaben bis zur Grenze zurück. Du brauchst dafür deine Kontoauszüge. Mehr ist nicht zu tun.
 
 
-**Weiterlesen:** [Ratgeber Konto & Karten](../../pillar/konto-karten/)
+**Weiterlesen:** [Ratgeber Konto & Karten](../../pillar/konto-karten/) · [Notgroschen Höhe](../../posts/2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich/)
 **Lesetipp:** Tagesgeld-Zinsen 2026: Die besten Zinssätze im Vergleich
 
 ---

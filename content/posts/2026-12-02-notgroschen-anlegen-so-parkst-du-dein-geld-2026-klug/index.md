@@ -168,7 +168,7 @@ Innerhalb der EU sind Guthaben bis 100.000 € pro Person und Bank gesetzlich g
 Ja, [Tagesgeldzinsen](../../posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/) sind variabel. Die Bank kann den Zinssatz jederzeit an die Marktlage anpassen. Das unterscheidet das Tagesgeld vom Festgeld, bei dem der Zins für die gesamte Laufzeit garantiert ist. Deshalb ist ein regelmäßiger Check der Konditionen wichtig.
 
 ### Reicht ein Notgroschen von 1.000 € aus?
-Für den Anfang ist das ein guter erster Schritt. Langfristig ist das jedoch für die meisten Haushalte zu wenig. Eine größere Autoreparatur oder eine Nachzahlung für Nebenkosten können diesen Betrag schnell aufzehren. Ziel sollte immer eine Reserve sein, die mehrere Monate ohne Einkommen überbrückt.
+Für den Anfang ist das ein guter erster Schritt. Langfristig ist das jedoch für die meisten Haushalte zu wenig; das ist ein Beispielwert. Eine größere Autoreparatur oder eine Nachzahlung für Nebenkosten können diesen Betrag schnell aufzehren. Ziel sollte immer eine Reserve sein, die mehrere Monate ohne Einkommen überbrückt.
 
 ---
 

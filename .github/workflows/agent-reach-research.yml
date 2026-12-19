@@ -62,6 +62,8 @@ jobs:
         id: recherche
         # Exit-Code 3 = keine Quelle erreichbar → melden, aber nicht abbrechen
         continue-on-error: true
+        env:
+          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
         run: python3 scripts/agent_reach_research.py
 
       - name: Brief committen (falls neue Signale vorliegen)

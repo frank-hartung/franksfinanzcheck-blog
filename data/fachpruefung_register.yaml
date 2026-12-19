@@ -191,7 +191,8 @@ beitraege:
     status: "ausstehend"
     pruefer: null  # hier eintragen: Name, Rolle, Typ, Datum
     zahlen_fundstellen:
-      - "Der Grundversorgungstarif kostet 0,42 € pro kWh, ein Sondertarif 0,32 €."
+      - "Der Grundversorgungstarif kostet 0,42 € pro kWh."
+      - "Ein Sondertarif kostet 0,32 €."
       - "Rechenweg Grundversorgung: 3.000 × 0,42 € = 1.260 € im Jahr."
       - "Rechenweg Sondertarif: 3.000 × 0,32 € = 960 € im Jahr."
       - "Modellrechnung: Der Unterschied beträgt 300 € im Jahr."

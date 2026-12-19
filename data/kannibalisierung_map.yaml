@@ -368,7 +368,11 @@ cluster:
         status: live
         rolle: "Nachweis: Zählerstand ablesen, melden, Schätzwerte vermeiden"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-    entscheidung: "Sechs Rollen entlang des Vertragslebens: Tarifstatus klären, Tarifwahl rechnen, Herkunft prüfen, auf Erhöhung reagieren, Wechsel vorbereiten, Zählerstand als Nachweis. Wer diese sechs trennt, kann später jede Werbefläche genau einer Absicht zuordnen."
+      - slug: "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
+        status: live
+        rolle: "Preisgarantie: Laufzeit und eingeschlossene Bestandteile prüfen"
+        status_massnahme: "neu 18.12.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
+    entscheidung: "Sieben Rollen entlang des Vertragslebens: Tarifstatus klären, Tarifwahl rechnen, Herkunft prüfen, auf Erhöhung reagieren, Wechsel vorbereiten, Zählerstand als Nachweis, Preisgarantie prüfen. Wer diese sieben trennt, kann später jede Werbefläche genau einer Absicht zuordnen."
 
   # --- K10-gebaeude-und-geraete (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K10-gebaeude-und-geraete
@@ -411,7 +415,11 @@ cluster:
         status: live
         rolle: "Fixkosten: Pfand als Rückgabe, nicht als Rabatt"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-    entscheidung: "Neun Rollen mit Investitions- oder Gebäudebezug: Gerätetausch, Label-Auswahl, zwei Alltags-Listen (bewusst getrennt: die eine prüft fünf Anwendungen, die andere rät zu genau einer Änderung), Heizungstausch, Energieausweis, Gebäudehülle, Förderung, Pfand als Fixkostenposten."
+      - slug: "2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken"
+        status: live
+        rolle: "Wartung: Heizungswartung vor der Heizsaison terminieren und Kosten prüfen"
+        status_massnahme: "neu 18.12.2026: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
+    entscheidung: "Zehn Rollen mit Investitions- oder Gebäudebezug: Gerätetausch, Label-Auswahl, zwei Alltags-Listen (bewusst getrennt: die eine prüft fünf Anwendungen, die andere rät zu genau einer Änderung), Heizungstausch, Heizungswartung, Energieausweis, Gebäudehülle, Förderung, Pfand als Fixkostenposten."
 
   # --- K11-haushalt-ordnen (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K11-haushalt-ordnen
@@ -524,7 +532,15 @@ cluster:
         rolle: "Parkposition Notfallgeld: verfügbar und verzinsend statt Girokonto"
         titel: "Notgroschen anlegen: So parkst du dein Geld 2026 klug"
         status_massnahme: "neu 02.12.2026: Rolle aus Titel/Description/H2 abgeleitet (Katalog-Methode); Abnahme/Anpassung durch Betreiber möglich"
-    entscheidung: "Acht Rollen entlang der Kontofläche: Werkzeugwahl fürs Haushaltsbuch, Zins nach der Aktion, Zahlungsart, Schutzgrenze, Kontogebühren, Geschenkkarte, Parkposition Notfallgeld und Ratenkredit-Vergleich. Der Unterschied zwischen „Konto\" und „Karte\" bleibt sichtbar, weil die Gebühren an unterschiedlichen Stellen entstehen."
+      - slug: "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt"
+        status: live
+        rolle: "Gehaltseingang:50-30-20 als Aufteilungsplan statt Kontrolle"
+        status_massnahme: "neu 18.12.2026: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
+      - slug: "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich"
+        status: live
+        rolle: "Pufferhöhe: Wie viel Notgroschen je Lebenslage nötig ist"
+        status_massnahme: "neu 18.12.2026: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
+    entscheidung: "Zehn Rollen entlang der Kontofläche: Werkzeugwahl fürs Haushaltsbuch, Zins nach der Aktion, Zahlungsart, Schutzgrenze, Kontogebühren, Geschenkkarte, Parkposition Notfallgeld, Ratenkredit-Vergleich, Budgetregel und Notgroschen-Puffer. Der Unterschied zwischen „Konto\" und „Karte\" bleibt sichtbar, weil die Gebühren an unterschiedlichen Stellen entstehen."
 
   # --- K15-reise-budget (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K15-reise-budget

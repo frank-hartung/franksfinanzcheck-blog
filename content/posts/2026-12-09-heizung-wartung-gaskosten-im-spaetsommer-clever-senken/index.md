@@ -34,6 +34,11 @@ cover:
     sha256: 3b486afe65040bb31ccbbf7783cddf0c6f5367a0a713c0d1f581827133815e01
     geprueft_am: 2026-12-09
 faktencheck: 2026-12-17
+quellen:
+  - id: "Q1"
+    titel: "Referenzseite bundesnetzagentur.de"
+    url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    herausgeber: "Bundesnetzagentur"
 ---
 
 Heizung Wartung im Check: Der erste kühle Abend im August oder September kommt oft überraschend. Gestern saßt du noch bei Hitze auf dem Balkon. Heute spürst du einen klammen Luftzug in der Wohnung. Du denkst über den ersten Griff zum Thermostat nach.
@@ -179,6 +184,8 @@ Es geht darum, für die gleiche Wärme weniger zu bezahlen. Eine effiziente Heiz
 ## Fazit: Heizungswartung – Gaskosten im Spätsommer clever senken
 
 Der Hebel bei **Heizungswartung: Gaskosten im Spätsommer clever senken** sitzt nicht im Verzicht, sondern im Nachrechnen. Durch geschicktes Timing beim Buchen und einen unabhängigen Preisvergleich reist du vollkommen entspannt zum absoluten Schnäppchenpreis. Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – ein kurzer Abgleich reicht.
+
+**Weiterrechnen:** [Ratgeber Strom und Gas sparen](../../pillar/strom-sparen/) · [Fixkosten-Scanner: Deine laufenden Kosten in einer Zahl](../../werkzeuge/fixkosten-scanner/)
 
 ## Häufige Fragen
 

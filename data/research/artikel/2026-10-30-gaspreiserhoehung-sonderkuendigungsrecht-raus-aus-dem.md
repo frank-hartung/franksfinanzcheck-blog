@@ -1,6 +1,6 @@
 # Faktenfrische: Gaspreiserhöhung in der Grundversorgung: Wann kannst
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 10:45 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 11:08 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem/index.md`
@@ -43,9 +43,12 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (gemini:gemini-3-flash-preview)
 
-- **luecke** – Die Energiepreise an den Börsen haben sich nach den extremen Spitzen stabilisiert.
+- **praezision** – Eine Preisgarantie bietet keinen absoluten Schutz vor einseitiger Beendigung der Belieferung, wie aktuelle Verfahren gegen Anbieter zeigen, die trotz Garantie die Lieferung einstellen.
+- **luecke** – Die als Beleg genannte Seite der Bundesnetzagentur ist eine allgemeine Themenübersicht und belegt keine konkreten Preis-Trends oder die Pauschale, dass Grundversorgungstarife teurer sind. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **luecke** – Es fehlt der Hinweis auf den Regulierungsrahmen für Beschwerden und Schlichtungsverfahren (Schlichtungsstelle Energie), falls der Versorger das Sonderkündigungsrecht verweigert. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **praezision** – Die Aufforderung zur Klärung der Vertragsart ist für viele Leser eine Hürde, da laut Gutachten 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht kennen.
 
 ## Offene GEO-Punkte
 

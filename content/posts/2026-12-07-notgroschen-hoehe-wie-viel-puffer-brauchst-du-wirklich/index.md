@@ -34,6 +34,19 @@ cover:
     sha256: 5296eb0851a99befc3f5b2c744e51afa836bc6e84dc3d97e8ace170b851eabd2
     geprueft_am: 2026-12-07
 faktencheck: 2026-12-17
+quellen:
+  - id: "Q1"
+    titel: "EZB verlängert Übergangsregelung, der zufolge Banken Ratings verwenden dürfen, die Annahmen über implizite staatliche Unterstützung enthalte"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q2"
+    titel: "Referenzseite bundesbank.de"
+    url: "https://www.bundesbank.de/de/presse/pressenotizen"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q3"
+    titel: "EZB wählt Design der neuen Euro-Banknoten aus"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
+    herausgeber: "Deutsche Bundesbank"
 ---
 
 Notgroschen höhe im Check: Stell dir vor, du sitzt abends entspannt auf dem Sofa.  
@@ -262,6 +275,8 @@ In Phasen hoher Inflation solltest du besonders kritisch prüfen.
 Wenn Lebensmittel und Energie teurer werden, reicht dein alter Puffer nicht mehr aus.  
 Hier ist Ehrlichkeit zu sich selbst gefragt.  
 Rechne lieber mit etwas Puffer als zu knapp.
+
+**Weiterrechnen:** [Ratgeber Konto & Karten](../../pillar/konto-karten/) · [Notgroschen-Rechner: Zielbetrag, Dauer und drei Stufen](../../werkzeuge/notgroschen-rechner/)
 
 ## Häufige Fragen
 

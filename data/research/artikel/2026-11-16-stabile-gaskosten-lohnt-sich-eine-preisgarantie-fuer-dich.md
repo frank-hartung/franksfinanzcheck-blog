@@ -1,6 +1,6 @@
 # Faktenfrische: Stabile Gaskosten: Lohnt sich eine Preisgarantie für dich?
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 10:45 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 11:08 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich/index.md`
@@ -43,11 +43,12 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Fast jeder zweite Haushalt (49 Prozent) kennt den Unterschied zwischen der Grundversorgung und Sonderverträgen nicht, was ein wesentlicher Grund für das Verharren in teuren Tarifen ist.
-- **praezision** – Eine Preisgarantie bietet keine absolute Sicherheit vor Lieferstopps; Anbieter können die Belieferung trotz langfristiger Garantien kurzfristig einstellen, wie aktuelle Klageprüfungen zeigen.
-- **luecke** – Es fehlt der Hinweis auf die Bundesnetzagentur als zuständige Aufsichtsbehörde für den Energiemarkt und deren Rolle bei Unternehmenspflichten. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **luecke** – Keine Quelle für die Aussage, dass eine Preisgarantie vor steigenden Beschaffungskosten und Netzentgelten schützt und Steuern ggf. ausgeschlossen sind. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **luecke** – Fehlende Belegangabe für die Behauptung, dass Steuern und staatliche Umlagen oft von der Garantie ausgenommen sind. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **praezision** – Superlatives ohne Messgrundlage – „Die besten Tarife findest du über unseren Partner‑Vergleich“ ist nicht belegt.
+- **luecke** – Keine Quelle für die Aussage, dass bei Insolvenz des Anbieters die Preisgarantie erlischt und der Grundversorger die Versorgung übernimmt.
 
 ## Offene GEO-Punkte
 

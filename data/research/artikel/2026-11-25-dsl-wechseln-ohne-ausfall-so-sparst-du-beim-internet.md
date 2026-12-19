@@ -1,6 +1,6 @@
 # Faktenfrische: DSL wechseln ohne Ausfall: So sparst du beim Internet
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 10:45 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 11:08 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet/index.md`
@@ -53,11 +53,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: Fehler: gemini/gemini-3-flash-preview: HTTP 429; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: ungültiges Antwortformat
 
-- **luecke** – Die aktuelle TKG-Novelle (Dezember 2026) forciert die Kupfer-Glas-Migration; dieser regulatorische Rahmen für den Vorrang von Glasfaser gegenüber DSL fehlt im Ratgeber.
-- **luecke** – Das neu beschlossene Vollausbaurecht für Glasfaser wird nicht erwähnt, obwohl es die Wechselmöglichkeiten und Ansprüche von Mietern gegenüber Netzbetreibern stärkt.
-- **praezision** – Der Artikel nennt keine konkrete Aufsichtsbehörde; die Bundesnetzagentur definiert hierfür die spezifischen Unternehmenspflichten im Bereich Telekommunikation. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
+_Keine Befunde gemeldet; Prüfstatus siehe oben._
 
 ## Offene GEO-Punkte
 

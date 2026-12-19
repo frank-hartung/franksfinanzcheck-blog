@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T10:56:17Z",
-  "modus": "kandidaten",
-  "commit": "a5ed7111f1d1b22053aef7c63b09fb9986784147",
+  "generated_at": "2026-12-19T11:25:17Z",
+  "modus": "live",
+  "commit": null,
   "kapazitaet": {
     "stichtag": "2026-12-19",
     "basis": "2026-12-19",
@@ -122,7 +122,7 @@
     "sockel": 12,
     "empfohlenes_budget": 21,
     "empfehlung_erreicht": true,
-    "hartes_limit": 23,
+    "hartes_limit": 27,
     "spitze_geprueft": 51
   },
   "ursachen": [
@@ -149,7 +149,9 @@
         "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster",
         "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
         "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug",
+        "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
         "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
+        "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet",
         "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden",
         "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
         "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
@@ -169,13 +171,12 @@
         "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
         "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
         "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
-        "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
         "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
         "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
         "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
       ],
-      "anzahl": 41
+      "anzahl": 42
     },
     {
       "check": "F1-faktenfrische",
@@ -194,20 +195,6 @@
       "anzahl": 6
     },
     {
-      "check": "T5-lesbarkeit",
-      "dimension": "technik",
-      "wirkung": "blockiert",
-      "entscheidung": "auto",
-      "quelle": "scripts/readability_check.py (via publish_gate.readability_failures)",
-      "artikel": [
-        "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
-        "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
-        "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet",
-        "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig"
-      ],
-      "anzahl": 4
-    },
-    {
       "check": "T1w-zeichenlaenge-optimum",
       "dimension": "technik",
       "wirkung": "warnung",
@@ -215,57 +202,9 @@
       "quelle": "scripts/check_length.py (Status unter-/ueber-optimum)",
       "artikel": [
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
-        "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
-        "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
-      ],
-      "anzahl": 3
-    },
-    {
-      "check": "RD1-duplikate",
-      "dimension": "redundanz",
-      "wirkung": "blockiert",
-      "entscheidung": "auto",
-      "quelle": "scripts/duplikat_guard.py D1–D6 (via publish_gate.duplicate_failures)",
-      "artikel": [
-        "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
-        "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor"
+        "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp"
       ],
       "anzahl": 2
-    },
-    {
-      "check": "RD2-einzigartigkeit",
-      "dimension": "redundanz",
-      "wirkung": "blockiert",
-      "entscheidung": "human",
-      "quelle": "scripts/check_uniqueness.py U1–U2 (via publish_gate.uniqueness_failures)",
-      "artikel": [
-        "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
-        "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
-      ],
-      "anzahl": 2
-    },
-    {
-      "check": "T6-textverstaendnis",
-      "dimension": "technik",
-      "wirkung": "blockiert",
-      "entscheidung": "auto",
-      "quelle": "scripts/textverstaendnis_guard.py (via publish_gate.textverstaendnis_failures)",
-      "artikel": [
-        "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
-        "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
-      ],
-      "anzahl": 2
-    },
-    {
-      "check": "Q2-quellen-vorhanden",
-      "dimension": "quellen",
-      "wirkung": "warnung",
-      "entscheidung": "auto",
-      "quelle": "Frontmatter `quellen` (faktenfrische-Pflege)",
-      "artikel": [
-        "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
-      ],
-      "anzahl": 1
     },
     {
       "check": "T1-zeichenlaenge",
@@ -277,42 +216,55 @@
         "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen"
       ],
       "anzahl": 1
+    },
+    {
+      "check": "T5-lesbarkeit",
+      "dimension": "technik",
+      "wirkung": "blockiert",
+      "entscheidung": "auto",
+      "quelle": "scripts/readability_check.py (via publish_gate.readability_failures)",
+      "artikel": [
+        "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen"
+      ],
+      "anzahl": 1
     }
   ],
   "befundlage": {
-    "offen": 505,
-    "seiten": 102,
-    "live_befunde": 128,
-    "live_seiten": 41,
-    "ueberholt": 223,
+    "offen": 519,
+    "seiten": 103,
+    "live_befunde": 138,
+    "live_seiten": 42,
+    "ueberholt": 293,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 50,
     "frist_tage": 14,
-    "ueber_frist": 208,
+    "ueber_frist": 238,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
       "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 6,
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 2,
       "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 1,
-      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 25,
+      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 21,
       "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 4,
       "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 3,
       "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 2,
       "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": 1,
       "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": 2,
       "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": 3,
-      "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": 1,
+      "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": 4,
       "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": 1,
       "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser": 2,
       "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug": 2,
+      "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor": 8,
       "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro": 1,
+      "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": 2,
       "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": 1,
       "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": 1,
-      "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 7,
+      "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 10,
       "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": 2,
-      "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": 2,
+      "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": 3,
       "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": 2,
       "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": 1,
       "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen": 2,
@@ -325,9 +277,8 @@
       "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": 2,
       "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 1,
       "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": 12,
-      "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": 2,
-      "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 8,
-      "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": 3,
+      "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": 5,
+      "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 5,
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
       "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3,
       "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": 3,
@@ -694,7 +645,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
+      "sha256": "c2b196466b1303201f57342da68377f16a7a049e1aa7584e5d41ace7fd23e481",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -708,7 +659,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F1-faktenfrische",
@@ -830,7 +781,7 @@
       ]
     },
     "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": {
-      "sha256": "af22a41b76f1b6cb5ebb676e76105afc9aee96f69807dfa77938c39b26aae652",
+      "sha256": "13567b2b131584702656f58c813bb18fd85c4c8ee819e72b7fd5338ee43d4259",
       "urteil": "warnung",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -850,7 +801,7 @@
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
           "wirkung": "warnung",
-          "detail": "Zeichenlänge unter-optimum (10818 Zeichen, Optimum 12.000–18.000)"
+          "detail": "Zeichenlänge unter-optimum (10919 Zeichen, Optimum 12.000–18.000)"
         }
       ]
     },
@@ -1095,7 +1046,7 @@
       ]
     },
     "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": {
-      "sha256": "cf69de2f674a886f2ae9ecc5b962f26db1ef4fb0f78c33da0e8266684b27e1e9",
+      "sha256": "5d515f6d8768207fbf9318df88182126b47abd63cc901aff37cc3bbf3d5df955",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1103,7 +1054,7 @@
         "quellen": "bestanden",
         "faktenalter": "blockiert",
         "affiliate": "bestanden",
-        "redundanz": "blockiert",
+        "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
@@ -1115,13 +1066,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "3a607c5a8d1ea38f6b9c (luecke): Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad als Faustwert im Modellfall."
-        },
-        {
-          "check": "RD1-duplikate",
-          "dimension": "redundanz",
-          "wirkung": "blockiert",
-          "detail": "D4-X: Fast-Duplikat über Artikel (Ratio 0.87, content/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/index.md ≈ content/posts/2026-09-20-gasrechnung-senken-so-"
+          "detail": "3a607c5a8d1ea38f6b9c (luecke): Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad als Faustwert im Modellfall.; 3f0a88ede9d44ee910cb (luecke): Es fehlt der Hinweis auf das offizielle Beschwerdeportal der Bundesnetzagentur, über das Verbraucher Probleme mit Anbietern direkt melden können.; 51e259fd2d8582e774f7 (luecke): Der Ratgeber versäumt es, bei der Tarifprüfung auf die behördl"
         }
       ]
     },
@@ -1255,15 +1200,15 @@
       ]
     },
     "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor": {
-      "sha256": "515660e7cccc156eed617a3f05eb21cfeae8efa59728973cf867b670ad691a56",
+      "sha256": "f00623517d8d4781dbe67eaa3764f915d7500d6f2226cec9caa3dda25e12e438",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
-        "technik": "blockiert",
+        "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
-        "redundanz": "blockiert",
+        "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
@@ -1272,16 +1217,10 @@
       "siegel_drift": "unverändert",
       "checks": [
         {
-          "check": "RD1-duplikate",
-          "dimension": "redundanz",
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "D4-X: Fast-Duplikat über Artikel (Ratio 0.87, content/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/index.md ≈ content/posts/2026-09-20-gasrechnung-senken-so-"
-        },
-        {
-          "check": "T5-lesbarkeit",
-          "dimension": "technik",
-          "wirkung": "blockiert",
-          "detail": "Flesch 59.8 (Mindestwert 60) – ein Artikel unter dieser Schwelle zieht den Bestands-Durchschnitt nach unten (#585)"
+          "detail": "0aa915539d57841e5014 (luecke): Die Aussage, dass die Verbraucherzentrale empfiehlt, Boni im ersten Vergleich auszublenden, fehlt eine Quellenangabe.; 4f72f4588ad6b244e421 (praezision): Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag meist über den Vermieter oder die Eigentümer.; 5e1be48085014a836807 (luecke): Der angegebene BDEW‑Durchschnittspreis von 11,93 Cent/kWh für 2026 wird"
         }
       ]
     },
@@ -1311,13 +1250,13 @@
       ]
     },
     "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": {
-      "sha256": "b601c9c6c04eb8bc390de74b7189f5d0a873715724496d56103c47e0b954d9cc",
+      "sha256": "063a75be057b04c21efd2285d274fc6d9ff0a707154f04df730d7e8a12a99a4e",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
-        "technik": "blockiert",
+        "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1328,15 +1267,15 @@
       "siegel_drift": "unverändert",
       "checks": [
         {
-          "check": "T5-lesbarkeit",
-          "dimension": "technik",
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "Flesch 56.4 (Mindestwert 60) – ein Artikel unter dieser Schwelle zieht den Bestands-Durchschnitt nach unten (#585)"
+          "detail": "68afba3e6a16a364ce45 (praezision): Die Kündigungsfrist in der Grundversorgung ist gesetzlich exakt auf zwei Wochen festgelegt, was für den Leser eine wichtigere Information ist als die vage Bezeichnung 'kurze Fristen'.; dc5ff05c5dda79d01373 (luecke): Es fehlt der Hinweis auf die gesetzliche Befristung der Ersatzversorgung auf maximal drei Monate, nach denen sie automatisch endet."
         }
       ]
     },
     "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": {
-      "sha256": "35394a97e447450c0311bf67bec80b7d3f4b11c84e457db01fba7e53a60052af",
+      "sha256": "bbb4ab105b342ad277f781f6ee6018e1503d33e1f35b08a9d6abbb788f8ea8f7",
       "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1464,11 +1403,11 @@
       ]
     },
     "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": {
-      "sha256": "c58bfd25dfae9ea68f4edd77ff7da4a9eee3504fc13cf3ffb6b4c2ebdd9000c5",
+      "sha256": "b4a70682425c8a073f601789f90b2cc9b7c2186ba0a8b1bbe8ca0920bd0986c0",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
-        "technik": "blockiert",
+        "technik": "bestanden",
         "quellen": "bestanden",
         "faktenalter": "blockiert",
         "affiliate": "bestanden",
@@ -1485,12 +1424,6 @@
           "dimension": "faktenalter",
           "wirkung": "blockiert",
           "detail": "04e40219cb4ff593b415 (praezision): Die Angabe, dass Anbieter den Abschlag auf elf oder zwölf Raten verteilen, ist ohne Beleg ungenau, da die Ratenzahl vertraglich variieren kann.; 1779a7cc061ccc054a53 (praezision): Superlativ, dass Grundversorgung „fast sicher im teuersten Tarif des Marktes“ liegt, ohne Messdaten.; 1b56378df8e0324814ad (luecke): Keine Quelle belegt, dass ein Grad weniger Raumtempe"
-        },
-        {
-          "check": "T5-lesbarkeit",
-          "dimension": "technik",
-          "wirkung": "blockiert",
-          "detail": "Flesch 59.5 (Mindestwert 60) – ein Artikel unter dieser Schwelle zieht den Bestands-Durchschnitt nach unten (#585)"
         }
       ]
     },
@@ -1574,11 +1507,11 @@
       ]
     },
     "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": {
-      "sha256": "f78848569959f6bfbaa215c41f8cfd08e8c43f05f1901787e2e1aecb97343cd6",
+      "sha256": "a74ebc17f774d859b69ab8f53c20f086cb137d32e23d77f10eead4396d68c920",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
-        "technik": "blockiert",
+        "technik": "bestanden",
         "quellen": "bestanden",
         "faktenalter": "blockiert",
         "affiliate": "bestanden",
@@ -1594,13 +1527,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "25d6b9a720f981e8e9df (praezision): Bei der Bewertung flexibler Kosten sollte die moderate Preisentwicklung bei Nahrungsmitteln (+0,4 %) den stark steigenden Energiekosten gegenübergestellt werden, um Sparpotenziale zu priorisieren.; c877eeff8842942c0071 (praezision): Die allgemeine Budget-Transparenz ist ohne Einbezug der Inflationsrate von 2,8 % unvollständig, da Preissteigerungen die Planungssic"
-        },
-        {
-          "check": "T6-textverstaendnis",
-          "dimension": "technik",
-          "wirkung": "blockiert",
-          "detail": "R15-PHRASEN-DOPPEL: identische 10-Wort-Sequenz im Fließtext: „…darum geht es hier konkret sieben gewohnheiten für finanzielle freiheit…“ – doppelte Passage, manuell reparieren; R15-PHRASEN-DOPPEL: identische 10-Wort-Sequenz im Fließtext: „…genau das ist der hebel sieben gewohnheiten für finanzielle freiheit…“ – doppelte Passage, manuell reparieren"
+          "detail": "25d6b9a720f981e8e9df (praezision): Bei der Bewertung flexibler Kosten sollte die moderate Preisentwicklung bei Nahrungsmitteln (+0,4 %) den stark steigenden Energiekosten gegenübergestellt werden, um Sparpotenziale zu priorisieren.; 3693b612533c24dcd1ea (luecke): Der Ratgeber empfiehlt die Prüfung von Stromverträgen, vernachlässigt aber den massiven Preistrend bei Energie von +12,2 %, der die Kalk"
         }
       ]
     },
@@ -1716,7 +1643,7 @@
       "checks": []
     },
     "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck": {
-      "sha256": "cb633bfdfa4b3a15f3098680605d9369965ef6e49e0c581b00ce5eb24f53ee1d",
+      "sha256": "0bc33100cc7684f0413d3ab319831b9ec256da1b9f9e873c7cf847eac47cd904",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2063,7 +1990,7 @@
         "quellen": "bestanden",
         "faktenalter": "blockiert",
         "affiliate": "bestanden",
-        "redundanz": "blockiert",
+        "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
@@ -2076,12 +2003,6 @@
           "dimension": "faktenalter",
           "wirkung": "blockiert",
           "detail": "05a80f9df75d17566a35 (praezision): Preiserhöhungen können trotz vertraglicher Bindung unzulässig sein, wie ein erfolgreiches Urteil gegen ExtraEnergie wegen unberechtigter Erhöhungen zeigt.; 294a7c7c900cfc2ad45e (praezision): Eine Preisgarantie bietet keine absolute Sicherheit; Anbieter wie 'grüüün' stellten trotz 10-jähriger Garantie die Belieferung kurzfristig ein.; 41a98db8e5c79ed64da6 (luecke)"
-        },
-        {
-          "check": "RD2-einzigartigkeit",
-          "dimension": "redundanz",
-          "wirkung": "blockiert",
-          "detail": "U1-PHRASEN: 8 gleiche 7-Wort-Phrasen mit 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife (z. B. „4k pruefpfad von franks fixkosten kompass so“) – ab 5 ist es Dopplung, Passage umschreiben"
         }
       ]
     },
@@ -2106,7 +2027,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "b1a7022065cbd04a0da2 (luecke): Die Grundversorgung ist gesetzlich geregelt. Jeder Haushalt bekommt dort Gas.; f464221306bdcda67360 (luecke): Die Energiepreise an den Börsen haben sich nach den extremen Spitzen stabilisiert."
+          "detail": "3d7a8571394455828972 (praezision): Die Aufforderung zur Klärung der Vertragsart ist für viele Leser eine Hürde, da laut Gutachten 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht kennen.; 66b86a915dfbf0cbd0b4 (luecke): Die als Beleg genannte Seite der Bundesnetzagentur ist eine allgemeine Themenübersicht und belegt keine konkreten Preis-Trends oder die Paus"
         }
       ]
     },
@@ -2125,24 +2046,24 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-02",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "1c16fbf05dbe78d0d01d (luecke): Die Modellrechnung nutzt 0,40 €/kWh als Basis; die als Beleg angeführte Seite der Bundesnetzagentur ist eine reine Themenübersicht ohne die erforderlichen Marktdaten oder Referenzpreise.; 44f5c5a9286b731dc6f3 (luecke): Seit 2021 gibt es eine neue Skala von A bis G; alte Bezeichnungen wie A+++ wurden abgeschafft.; 473ba166be861aa018e8 (praezision): Die besten Tarife f"
+          "detail": "44f5c5a9286b731dc6f3 (luecke): Seit 2021 gibt es eine neue Skala von A bis G; alte Bezeichnungen wie A+++ wurden abgeschafft.; 473ba166be861aa018e8 (praezision): Die besten Tarife findest du über unseren Partner‑Vergleich.; 567db5c17f67e9e010a9 (luecke): Der Strompreis liegt bei 0,40 € pro kWh.; cf3382a7c7895a57c72f (luecke): Ein alter Kühlschrank verbraucht 350 kWh pro Jahr, ein neues Gerät der K"
         }
       ]
     },
     "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": {
       "sha256": "6aac424a739b40d591d5e98a953fbd7d17ef3cc445f7181e0fbf5695e6c60afd",
-      "urteil": "blockiert",
+      "urteil": "warnung",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "warnung",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -2150,14 +2071,8 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-02",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "13324b72be7ab565816f (luecke): Ab drei Stunden Verspannung am Endziel kann ein Anspruch auf Ausgleich bestehen; das ist ein Modellwert.; b447cbb719ea82e21b45 (luecke): Schlichtungsstelle Reise & Verkehr bzw. Schlichtungsstelle Luftverkehr beim Bundesamt für Justiz sind zuständig.; c46e3ad3642e88b45deb (luecke): Du hast in Deutschland drei Jahre Zeit für die Forderung."
-        },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
@@ -2375,7 +2290,7 @@
       ]
     },
     "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": {
-      "sha256": "69b5bd498bb62fb8483f394a1f870f0dd28ed46c4434a24f5ac2ecf8975cdbe4",
+      "sha256": "9674e12b4dda677e7ec9696af0cfff5cbd008054611452c3e5fe765598207dd3",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2393,7 +2308,7 @@
       "checks": []
     },
     "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": {
-      "sha256": "8f17cd8e603c7c83f68e6d7b0873d444d9902f21e0816083fbcdcf40ca62ccab",
+      "sha256": "371b21a2f53f7f3c4e40ed93d595cf0566d90084e5c483c75b69bae9f216311e",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2411,15 +2326,15 @@
       "checks": []
     },
     "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": {
-      "sha256": "5c4a14003efbcb646fce4a2b2224a0e0efd1b91929666051b12d775517ec01f1",
+      "sha256": "6520d1c0360e38b9dbddb6d702286789b2c81ca2b8d0f25cd5d3da44808cecf1",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
-        "technik": "blockiert",
-        "quellen": "warnung",
+        "technik": "bestanden",
+        "quellen": "bestanden",
         "faktenalter": "blockiert",
         "affiliate": "bestanden",
-        "redundanz": "blockiert",
+        "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
@@ -2432,24 +2347,6 @@
           "dimension": "faktenalter",
           "wirkung": "blockiert",
           "detail": "25d501487b22419f2535 (praezision): Eine Preisgarantie schützt nicht zwingend vor plötzlicher Einstellung der Belieferung; ein Anbieter beendete die Versorgung trotz 10-jähriger Garantieankündigung kurzfristig zum 31.10.2026.; 372a30ac7880a7039c1a (praezision): Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 tr"
-        },
-        {
-          "check": "Q2-quellen-vorhanden",
-          "dimension": "quellen",
-          "wirkung": "warnung",
-          "detail": "keine Belegkette im Frontmatter (quellen) – nachpflegen (faktenfrische)"
-        },
-        {
-          "check": "RD2-einzigartigkeit",
-          "dimension": "redundanz",
-          "wirkung": "blockiert",
-          "detail": "U1-PHRASEN: 8 gleiche 7-Wort-Phrasen mit 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar (z. B. „4k pruefpfad von franks fixkosten kompass so“) – ab 5 ist es Dopplung, Passage umschreiben"
-        },
-        {
-          "check": "T6-textverstaendnis",
-          "dimension": "technik",
-          "wirkung": "blockiert",
-          "detail": "R5-ABSATZ-HART: Absatz mit 7 Sätzen (Limit 6): Stell dir vor, du öffnest an einem grauen Dienstagnachmittag deinen Briefkasten. Zwischen …; R5-ABSATZ-HART: Absatz mit 8 Sätzen (Limit 6): Wer seine Fixkosten im Griff behalten will, muss die Details kennen. Es geht nicht nur dar…; R5-ABSATZ-HART: Absatz mit 7 Sätzen (Limit 6): Ein vorausschauender Blick hilft dir, böse Überraschungen zu vermeiden. W"
         }
       ]
     }

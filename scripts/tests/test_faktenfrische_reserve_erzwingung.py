@@ -163,7 +163,7 @@ class ArbeitsvorratErzwingungTests(unittest.TestCase):
                             "--selftest"], capture_output=True, text=True,
                            cwd=str(ROOT), timeout=300)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
-        self.assertIn("47/47", r.stdout)
+        self.assertIn("55/55", r.stdout)
 
 
 if __name__ == "__main__":

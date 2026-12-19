@@ -162,6 +162,7 @@ jobs:
       - name: Gate B1–B9 prüfen und Cockpit schreiben
         env:
           SEARXNG_URL: ${{ steps.searxng.outputs.bereit == 'ja' && 'http://localhost:8080' || '' }}
+          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
         run: python3 scripts/werkbank_gate.py
 
       - name: Antwortwerk-Lauf
@@ -173,6 +174,7 @@ jobs:
           # Gratis-Kontingente. Fehlen sie, läuft die extraktive Synthese.
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
           # Konnektor bleibt lesend; schreibende Aktionen brauchen zusätzlich
           # eine Freigabe in data/werkbank.yaml (Vertrag B4).
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}

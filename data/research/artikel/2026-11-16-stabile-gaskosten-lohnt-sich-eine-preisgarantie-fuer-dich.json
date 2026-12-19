@@ -1,7 +1,7 @@
 {
   "slug": "2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich",
   "titel": "Stabile Gaskosten: Lohnt sich eine Preisgarantie für dich?",
-  "erzeugt": "2026-12-18 10:45 UTC",
+  "erzeugt": "2026-12-18 11:08 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -72,25 +72,31 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Fast jeder zweite Haushalt (49 Prozent) kennt den Unterschied zwischen der Grundversorgung und Sonderverträgen nicht, was ein wesentlicher Grund für das Verharren in teuren Tarifen ist.",
-      "stelle": "Der Grundversorgungstarif ist oft die teuerste Option. Viele Menschen stecken dort fest, weil sie den Wechsel scheuen.",
-      "beleg": ""
+      "text": "Keine Quelle für die Aussage, dass eine Preisgarantie vor steigenden Beschaffungskosten und Netzentgelten schützt und Steuern ggf. ausgeschlossen sind.",
+      "stelle": "Eine Preisgarantie schützt dich vor steigenden Beschaffungskosten und Netzentgelten; Steuern können je nach Vertrag ausgeschlossen sein.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Fehlende Belegangabe für die Behauptung, dass Steuern und staatliche Umlagen oft von der Garantie ausgenommen sind.",
+      "stelle": "Steuern und staatliche Umlagen sind hier oft ausgenommen.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     },
     {
       "typ": "praezision",
-      "text": "Eine Preisgarantie bietet keine absolute Sicherheit vor Lieferstopps; Anbieter können die Belieferung trotz langfristiger Garantien kurzfristig einstellen, wie aktuelle Klageprüfungen zeigen.",
-      "stelle": "Einmal entschieden, bleibt der Preis für die Laufzeit fix.",
+      "text": "Superlatives ohne Messgrundlage – „Die besten Tarife findest du über unseren Partner‑Vergleich“ ist nicht belegt.",
+      "stelle": "Die besten Tarife findest du über unseren Partner-Vergleich",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Es fehlt der Hinweis auf die Bundesnetzagentur als zuständige Aufsichtsbehörde für den Energiemarkt und deren Rolle bei Unternehmenspflichten.",
-      "stelle": "In diesem Text schauen wir uns an, wie du deine Gasrechnung sparen kannst. Wir prüfen, welche Bestandteile des Preises wirklich geschützt sind.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+      "text": "Keine Quelle für die Aussage, dass bei Insolvenz des Anbieters die Preisgarantie erlischt und der Grundversorger die Versorgung übernimmt.",
+      "stelle": "Wenn ein Anbieter pleitegeht, erlischt meist auch die Preisgarantie. In Deutschland stehst du in der Regel nicht ohne Gas da. Der örtliche Grundversorger springt in der Regel ein.",
+      "beleg": ""
     }
   ],
   "fehler": [],
   "fassung_sha256": "52fe5f4cc573e0d1c73bc370cb6c9943f055d2084e17edccfbe8c76dbbd5583f",
   "text_sha256": "894ff36cb46073f504d972a51b3d8b12ae2b59a4012fb620739254fa69da76f1",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

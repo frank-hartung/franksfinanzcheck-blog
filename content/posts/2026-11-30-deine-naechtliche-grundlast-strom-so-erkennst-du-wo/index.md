@@ -171,7 +171,7 @@ Damit dein Check keine einmalige Aktion bleibt, hilft dir unser klarer Pfad in v
 
 **Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Wiederhole die Messung in einer zweiten typischen Nacht. Läuft beim ersten Mal die Spülmaschine, misst du mehr als den dauerhaften Grundbedarf.
 
-**Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/)
+**Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/) · [Heizungswartung](../../posts/2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken/)
 **Lesetipp:** [Stromkosten senken: Clevere Haushaltsgeräte im Überblick](../../posts/2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick/)
 
 ## Fazit: Grundlast messen – Wie viel Strom verbraucht dein Haushalt

@@ -55,7 +55,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT / "scripts") not in sys.path:
     sys.path.insert(0, str(ROOT / "scripts"))
-from net_safety import pruefe_url_ziel, sicherer_abruf  # noqa: E402
+from net_safety import jina_kopf, pruefe_url_ziel, sicherer_abruf  # noqa: E402
 DEFAULT_PLAN = ROOT / "data" / "agent_reach" / "themenplan.yaml"
 DEFAULT_OUT = ROOT / "data" / "research"
 
@@ -257,7 +257,7 @@ def sammle_web(url: str, max_zeichen: int, timeout: int) -> tuple[dict | None, s
     try:
         _status, _kopf, roh = sicherer_abruf(
             ziel,
-            headers={"User-Agent": USER_AGENT},
+            headers=jina_kopf(USER_AGENT),
             timeout=timeout,
             max_bytes=2 * 1024 * 1024,
             erlaube_loopback=False,

@@ -36,7 +36,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT / "scripts") not in sys.path:
     sys.path.insert(0, str(ROOT / "scripts"))
-from net_safety import ist_loopback_ziel, pruefe_url_ziel, sicherer_abruf  # noqa: E402
+from net_safety import ist_loopback_ziel, jina_kopf, pruefe_url_ziel, sicherer_abruf  # noqa: E402
 SSOT = ROOT / "data" / "werkbank.yaml"
 
 USER_AGENT = "franksfinanzcheck-werkbank/1.0 (+https://franksfinanzcheck.de)"
@@ -412,8 +412,9 @@ def _lies_crawl4ai(urls: list[str], max_zeichen: int, timeout: int) -> dict[str,
 
 
 def _lies_jina(url: str, max_zeichen: int, timeout: int) -> dict:
-    """Jina Reader – schlüsselfrei, liefert Klartext. Bestehender Hausweg."""
-    text, fehler = _hole(f"https://r.jina.ai/{url}", timeout=timeout)
+    """Jina Reader – Hausweg; mit `JINA_API_KEY` angemeldet, sonst anonym."""
+    text, fehler = _hole(f"https://r.jina.ai/{url}", timeout=timeout,
+                         headers=jina_kopf(USER_AGENT))
     if fehler:
         return {"fehler": f"Jina Reader: {fehler}"}
     return {"text": re.sub(r"\n{3,}", "\n\n", text).strip()[:max_zeichen], "weg": "jina"}

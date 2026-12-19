@@ -1,6 +1,6 @@
 # Faktenfrische: Internet tuning kostenlos: DNS-Server für mehr Speed
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 10:45 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 11:08 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed/index.md`
@@ -53,12 +53,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview)
+Status: geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Der Ratgeber ignoriert die im Dezember 2026 beschlossene TKG-Novelle, die wesentliche Änderungen für die Kupfer-Glas-Migration und das Vollausbaurecht bei langsamen Anschlüssen festlegt.
-- **praezision** – Die Einstufung von Cloudflare als 'Favorit' für Gamer ist ein Superlativ ohne messbare Daten; hier sind eigene Messungen statt Pauschalurteilen erforderlich. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
-- **luecke** – Bei der Erwähnung von Provider-Protokollierung fehlt der relevante Regulierungsrahmen der Bundesnetzagentur (Unternehmenspflichten), die den Bereich Telekommunikation überwacht. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
-- **praezision** – Das Leistungsversprechen nennt keine Systemgrenzen; DNS-Tuning optimiert nur die Namensauflösung, setzt aber die Hardware-Obergrenzen der Leitung nicht außer Kraft. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
+- **luecke** – Alle genannten Dienste sind (nach aktuellem Stand) kostenlos; das ist ein Hinweis, keine Garantie. (Beleg: <https://www.heise.de/ratgeber/E-Auto-als-Stromspeicher-Ein-Blick-auf-Wallboxen-fuer-V2G-und-V2H-11488335.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus>)
+- **praezision** – Wähle Cloudflare, wenn du maximal schneller surfen willst. (Beleg: <https://www.heise.de/meinung/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11565853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag>)
+- **praezision** – Die besten kostenlosen DNS-Anbieter im Vergleich (Beleg: <https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag>)
 
 ## Offene GEO-Punkte
 

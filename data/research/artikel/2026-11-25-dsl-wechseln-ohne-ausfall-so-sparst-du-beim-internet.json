@@ -1,7 +1,7 @@
 {
   "slug": "2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet",
   "titel": "DSL wechseln ohne Ausfall: So sparst du beim Internet",
-  "erzeugt": "2026-12-18 10:45 UTC",
+  "erzeugt": "2026-12-18 11:08 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -95,28 +95,9 @@
       "zitierbar": false
     }
   ],
-  "befunde": [
-    {
-      "typ": "luecke",
-      "text": "Die aktuelle TKG-Novelle (Dezember 2026) forciert die Kupfer-Glas-Migration; dieser regulatorische Rahmen für den Vorrang von Glasfaser gegenüber DSL fehlt im Ratgeber.",
-      "stelle": "DSL ist der bewährte Standard über die Telefonleitung.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Das neu beschlossene Vollausbaurecht für Glasfaser wird nicht erwähnt, obwohl es die Wechselmöglichkeiten und Ansprüche von Mietern gegenüber Netzbetreibern stärkt.",
-      "stelle": "In Städten hast du oft die Wahl zwischen DSL, Kabel-Internet und Glasfaser.",
-      "beleg": ""
-    },
-    {
-      "typ": "praezision",
-      "text": "Der Artikel nennt keine konkrete Aufsichtsbehörde; die Bundesnetzagentur definiert hierfür die spezifischen Unternehmenspflichten im Bereich Telekommunikation.",
-      "stelle": "In Deutschland ist der Ablauf gesetzlich streng geregelt. Wenn du deinen DSL wechseln willst, arbeiten alter und neuer Anbieter zusammen.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
-    }
-  ],
+  "befunde": [],
   "fehler": [],
   "fassung_sha256": "4995be1b559fb410c56c77db5e11e68a820ee8ba8936ef3dfcdc07ee72ea3a0e",
   "text_sha256": "527946525361c23484ec618825e434fe670b09c5865259331309e6f3342eaf6b",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "Fehler: gemini/gemini-3-flash-preview: HTTP 429; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: ungültiges Antwortformat"
 }

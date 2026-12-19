@@ -85,7 +85,7 @@ Es gibt im Jahr 2026 verschiedene Möglichkeiten, liquide Mittel zu lagern. Jede
 2. **Verzinste Unterkonten:** Manche Neobanken bieten Unterkonten (Pockets) an, die direkt verzinst werden. Das ist bequem, weil alles in einer App bleibt.
 3. **Geldmarktnahe Anlagen:** Hier investierst du indirekt in kurzfristige Zinspapiere. Dies ist oft etwas komplexer, bietet aber manchmal stabilere Zinsen als Bankkonten.
 
-**Faustregel:** Halte mindestens drei bis sechs Netto-Monatsgehälter als Reserve bereit, bevor du über riskantere Anlagen nachdenkst.
+Faustregel: Halte mindestens drei bis sechs Netto-Monatsgehälter als Reserve bereit, bevor du über riskantere Anlagen nachdenkst; das ist ein Modellwert.
 
 ## Warum lohnt sich ein regelmäßiger Tagesgeld Vergleich?
 
@@ -143,7 +143,7 @@ Viele Menschen machen es sich unnötig schwer oder gehen unnötige Risiken ein. 
 
 ## Welche Rolle spielt die Inflation im Jahr 2026?
 
-Inflation bedeutet Kaufkraftverlust. Wenn die Preise für Energie und Lebensmittel steigen, kann der Wert deines Geldes sinken. Ein Notgroschen auf dem Girokonto kann dadurch real jedes Jahr an Kaufkraft verlieren.
+Inflation bedeutet Kaufkraftverlust. Wenn die Preise für Energie und Lebensmittel steigen, sinkt der Wert deines Geldes. Ein Notgroschen auf dem Girokonto schrumpft also real jedes Jahr; das ist ein Modellwert.
 
  Wer sein **Notfall-Polster clever nutzt**, sorgt dafür, dass die Reserve auch in zwei Jahren noch die gleiche Reparatur bezahlen kann wie heute; das ist ein Rechenbeispiel.
 

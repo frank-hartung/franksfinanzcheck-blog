@@ -1,6 +1,6 @@
 # Faktenfrische: Finanzielles Sicherheitsnetz: So schützt du dein Erspartes
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 10:45 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 11:08 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes/index.md`
@@ -66,13 +66,12 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Keine Quelle belegt die empfohlene Notgroschen‑Höhe von drei bis sechs Monatsausgaben. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132>)
-- **luecke** – Die Angabe, dass Einlagen bis 100.000 € gesetzlich geschützt sind, fehlt einer fundierten Quelle. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130>)
-- **luecke** – Die Behauptung, dass Dispozinsen häufig zweistellig seien, ist unbelegt. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294>)
-- **luecke** – Keine Quelle bestätigt, dass Geld auf einem Tagesgeldkonto innerhalb eines Werktages verfügbar ist. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122>)
-- **luecke** – Angaben zu 2 % Tagesgeldzins und dem Vergleich mit 12 % Dispozins sind nicht belegt. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132>)
+- **luecke** – Die ideale Höhe liegt oft zwischen drei und sechs Monatsausgaben (Modellannahme für Privathaushalte). (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122>)
+- **luecke** – In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und Kunde gesetzlich geschützt; das ist ein Modellwert. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132>)
+- **luecke** – Die Zinsen für diese Form der Kreditaufnahme liegen oft im zweistelligen Bereich (Hinweis: das ist ein Beispiel). (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130>)
+- **luecke** – Stell dir vor, du hast 5.000 € auf dem Tagesgeldkonto; das ist eine Modellannahme. Du erhältst vielleicht 2 % Zinsen. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294>)
 
 ## Offene GEO-Punkte
 

@@ -1,7 +1,7 @@
 {
   "slug": "2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed",
   "titel": "Internet tuning kostenlos: DNS-Server für mehr Speed",
-  "erzeugt": "2026-12-18 10:45 UTC",
+  "erzeugt": "2026-12-18 11:08 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -99,31 +99,25 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Ratgeber ignoriert die im Dezember 2026 beschlossene TKG-Novelle, die wesentliche Änderungen für die Kupfer-Glas-Migration und das Vollausbaurecht bei langsamen Anschlüssen festlegt.",
-      "stelle": "Falls dein Anschluss trotz Tuning langsam bleibt, liegt es oft am Basistarif. Vergleiche dann deine Fixkosten für den Anschluss.",
-      "beleg": ""
+      "text": "Alle genannten Dienste sind (nach aktuellem Stand) kostenlos; das ist ein Hinweis, keine Garantie.",
+      "stelle": "Alle genannten Dienste sind (nach aktuellem Stand) kostenlos; das ist ein Hinweis, keine Garantie.",
+      "beleg": "https://www.heise.de/ratgeber/E-Auto-als-Stromspeicher-Ein-Blick-auf-Wallboxen-fuer-V2G-und-V2H-11488335.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
     },
     {
       "typ": "praezision",
-      "text": "Die Einstufung von Cloudflare als 'Favorit' für Gamer ist ein Superlativ ohne messbare Daten; hier sind eigene Messungen statt Pauschalurteilen erforderlich.",
-      "stelle": "Cloudflare (1.1.1.1) gilt oft als Favorit für Online-Spiele. Der Dienst weist eine sehr geringe Latenz auf.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
-    },
-    {
-      "typ": "luecke",
-      "text": "Bei der Erwähnung von Provider-Protokollierung fehlt der relevante Regulierungsrahmen der Bundesnetzagentur (Unternehmenspflichten), die den Bereich Telekommunikation überwacht.",
-      "stelle": "Du entziehst dich damit der Protokollierung durch deinen Provider. Das ist ein großer Vorteil für deine Anonymität im Netz.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+      "text": "Wähle Cloudflare, wenn du maximal schneller surfen willst.",
+      "stelle": "Wähle Cloudflare, wenn du maximal **schneller surfen** willst.",
+      "beleg": "https://www.heise.de/meinung/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11565853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
       "typ": "praezision",
-      "text": "Das Leistungsversprechen nennt keine Systemgrenzen; DNS-Tuning optimiert nur die Namensauflösung, setzt aber die Hardware-Obergrenzen der Leitung nicht außer Kraft.",
-      "stelle": "In wenigen Minuten reagiert dein Internet spürbar flinker.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+      "text": "Die besten kostenlosen DNS-Anbieter im Vergleich",
+      "stelle": "## Die besten kostenlosen DNS-Anbieter im Vergleich",
+      "beleg": "https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
   ],
   "fehler": [],
   "fassung_sha256": "73a3bc600190f8bd1c5eead5d8889463ed4b989e6e167963607066d82cffc789",
   "text_sha256": "f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
 }

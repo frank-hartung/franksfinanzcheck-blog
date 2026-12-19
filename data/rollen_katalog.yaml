@@ -64,10 +64,10 @@ cluster:
     pillar: strom-sparen
     primaerkeyword: "Stromtarif wechseln"
     entscheidung: >-
-      Sechs Rollen entlang des Vertragslebens: Tarifstatus klären, Tarifwahl
+      Sieben Rollen entlang des Vertragslebens: Tarifstatus klären, Tarifwahl
       rechnen, Herkunft prüfen, auf Erhöhung reagieren, Wechsel vorbereiten,
-      Zählerstand als Nachweis. Wer diese sechs trennt, kann später jede
-      Werbefläche genau einer Absicht zuordnen.
+      Zählerstand als Nachweis, Preisgarantie prüfen. Wer diese sieben trennt,
+      kann später jede Werbefläche genau einer Absicht zuordnen.
     beitraege:
       - slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
         rolle: "Tarifstatus: Grundversorgung oder Sondervertrag klären"
@@ -81,15 +81,18 @@ cluster:
         rolle: "Wechsel: Verbrauch, Vertragsende und Zählerdaten vorbereiten"
       - slug: 2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden
         rolle: "Nachweis: Zählerstand ablesen, melden, Schätzwerte vermeiden"
+      - slug: 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife
+        rolle: "Preisgarantie: Laufzeit und eingeschlossene Bestandteile prüfen"
 
   - id: K10-gebaeude-und-geraete
     pillar: strom-sparen
     primaerkeyword: "Energieeffizienz Haushalt"
     entscheidung: >-
-      Neun Rollen mit Investitions- oder Gebäudebezug: Gerätetausch,
+      Zehn Rollen mit Investitions- oder Gebäudebezug: Gerätetausch,
       Label-Auswahl, zwei Alltags-Listen (bewusst getrennt: die eine prüft fünf
       Anwendungen, die andere rät zu genau einer Änderung), Heizungstausch,
-      Energieausweis, Gebäudehülle, Förderung, Pfand als Fixkostenposten.
+      Heizungswartung, Energieausweis, Gebäudehülle, Förderung, Pfand als
+      Fixkostenposten.
     beitraege:
       - slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
         rolle: "Investition: Gerätetausch gegen gemessenen Verbrauch rechnen"
@@ -109,6 +112,8 @@ cluster:
         rolle: "Förderung: örtliche Bedingungen und Antragszeit prüfen"
       - slug: 2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten
         rolle: "Fixkosten: Pfand als Rückgabe, nicht als Rabatt"
+      - slug: 2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken
+        rolle: "Wartung: Heizungswartung vor der Heizsaison terminieren und Kosten prüfen"
 
   - id: K11-haushalt-ordnen
     pillar: frugalismus
@@ -168,9 +173,10 @@ cluster:
     pillar: konto-karten
     primaerkeyword: "Konto und Karte"
     entscheidung: >-
-      Sieben Rollen entlang der Kontofläche: Werkzeugwahl fürs Haushaltsbuch,
+      Neun Rollen entlang der Kontofläche: Werkzeugwahl fürs Haushaltsbuch,
       Zins nach der Aktion, Zahlungsart, Schutzgrenze, Kontogebühren,
-      Geschenkkarte und Ratenkredit-Vergleich. Der Unterschied zwischen „Konto" und „Karte" bleibt
+      Geschenkkarte, Budgetregel, Notgroschen-Puffer und Ratenkredit-Vergleich.
+      Der Unterschied zwischen „Konto" und „Karte" bleibt
       sichtbar, weil die Gebühren an unterschiedlichen Stellen entstehen.
     beitraege:
       - slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
@@ -185,6 +191,10 @@ cluster:
         rolle: "Kontogebühren an echten Buchungen prüfen"
       - slug: 2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst
         rolle: "Karte: Einlösbarkeit, Frist und Restguthaben"
+      - slug: 2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt
+        rolle: "Gehaltseingang:50-30-20 als Aufteilungsplan statt Kontrolle"
+      - slug: 2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich
+        rolle: "Pufferhöhe: Wie viel Notgroschen je Lebenslage nötig ist"
       # 15.12.2026 (R3): 2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen
       # ist Kadenz-zurückgehalten (Entwurf, Fachprüfung offen). Rolle parkiert
       # – „Ratenkredit: Effektivzins, Gesamtkosten und Vertragsfallen
