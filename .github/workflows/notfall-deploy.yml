@@ -93,8 +93,30 @@ jobs:
         with:
           python-version: "3.12"
 
+      # #1028: Der Ausnahmepfad baut ohne die redaktionellen Gates. Er darf
+      # deshalb nicht auch die KI-System- und Protokollprüfung überspringen:
+      # Diese beiden prüfen keine Redaktion, sondern ob die Inventur zum Code
+      # passt und ob das Protokoll lesbar ist. M1/M4/M5 brauchen ein Bauprodukt
+      # und laufen hier bewusst nicht; der Vorlagenvertrag (M2/M3/M6/M7) läuft
+      # source-only und braucht keinen Build.
+      - name: Py-Abhängigkeiten für die KI-Prüfungen
+        run: |
+          python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || python3 -m pip install -q --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+
       - name: Roh-HTML-Gate (Sicherheit, fail-closed)
         run: python3 scripts/roh_html_gate.py --gate
+
+      - name: KI-Systemregister – Anbieter und Systeme
+        run: python3 scripts/ki_systemregister.py --gate
+
+      - name: KI-Angebotsprotokoll – Strukturprüfung
+        run: python3 scripts/ki_angebotsprotokoll.py --gate
+
+      - name: KI-Provenienz – Selbsttest
+        run: python3 scripts/ki_provenienz_gate.py --selftest
+
+      - name: KI-Provenienz – Vorlagenvertrag (ohne Bauprodukt)
+        run: python3 scripts/ki_provenienz_gate.py --source-only
 
       - name: Hugo installieren (Extended, Prüfsumme verifiziert)
         uses: ./.github/actions/install-hugo

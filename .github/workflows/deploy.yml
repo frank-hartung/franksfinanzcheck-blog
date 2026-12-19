@@ -890,6 +890,68 @@ jobs:
       - name: KI-Bild-Markierung – IPTC-Feld in deklarierten KI-Covern
         run: python3 scripts/ki_bild_markierung.py --gate
 
+      # ===== SYSTEMINVENTAR UND ANBIETERSEITE (#1028, Frist 02.12.2026) =====
+      # Die Kennzeichnung im Build beweist, WIE die Seite deklariert. Dieses
+      # Register beantwortet die andere Hälfte: WELCHE Systeme sind überhaupt
+      # im Spiel, in welcher Rolle der Betreiber auftritt und welcher Stand der
+      # schriftlichen Anbieterauskunft ist. Ohne diese Liste ist Art. 50 Abs. 2
+      # nicht systembezogen beantwortbar – eine Liste im Fließtext reicht nicht.
+      # Das Gate gleicht die Einträge mit llm_client.PROVIDERS, dem
+      # Cloudflare-Worker und der Stimmenkette (ENGINE_ORDER). Es beweist
+      # keinen Anbieternachweis; es verhindert, dass ein System verschwindet
+      # oder eine Frage nie gestellt wird.
+      - name: KI-Systemregister – Anbieter und Systeme
+        run: python3 scripts/ki_systemregister.py --gate
+
+      # ===== KI-ANGEBOTSPROTOKOLL (#1028) =====
+      # Ein Modellname in einer Config ist kein Nachweis, wer geliefert hat.
+      # Das Protokoll hält pro Lauf nur Hashes und Längen fest (keine Inhalte,
+      # keine personenbezogenen Daten) und macht die Fallback-Kette
+      # nachvollziehbar. Strukturfehler (unbekannter Anbieter, doppelte Zeile,
+      # Zeitstempel ohne UTC) sind Befunde; fehlende Datei ist noch keiner.
+      - name: KI-Angebotsprotokoll – Selbsttest
+        run: python3 scripts/ki_angebotsprotokoll.py --selftest
+
+      - name: KI-Angebotsprotokoll – Strukturprüfung
+        run: python3 scripts/ki_angebotsprotokoll.py --gate
+
+      # #1028 / Weg A (Empfehlung vom 17.12.2026): Der eine optionale
+      # Handgriff des Betreibers – `python3 scripts/ki_pflege.py` nach
+      # jedem Deploy – entfällt. Der Bericht landet stattdessen hier in
+      # der Lauf-Zusammenfassung, lesbar ohne Log zu wälzen.
+      # Rein berichtend (Blustradius `werkzeug`): KEIN Nachweis (§5.2),
+      # KEINE Freigabe (§5.2), keine Inhaltsentscheidung – die harten
+      # Gates darüber (Systemregister, Angebotsprotokoll) stoppen bei
+      # Bedarf ohnehin selbst, und deren Funde brauchen keinen zweiten
+      # Meldeweg ans Siegel. Nur wenn der Bericht selbst nicht erzeugbar
+      # ist (defektes Werkzeug, kein Inhaltsbefund), geht das an
+      # `release-seal` – Ausgefallene Messung ist kein Grün (C33).
+      - name: KI-Pflegebericht in die Lauf-Zusammenfassung
+        continue-on-error: true
+        run: |
+          bericht="${RUNNER_TEMP:-/tmp}/ki-pflege.md"
+          pflege_status=0
+          python3 scripts/ki_pflege.py --ausgabe "$bericht" || pflege_status=$?
+          {
+            echo "## 🩺 KI-Pflegebericht (Dauerbetrieb #1028)"
+            echo ""
+            if [ -f "$bericht" ]; then
+              echo '```'
+              sed -n '1,160p' "$bericht"
+              echo '```'
+            else
+              echo "_Bericht nicht erzeugbar (Exit ${pflege_status}) – Werkzeug defekt, kein Inhaltsbefund._"
+            fi
+            echo ""
+            echo "_Bequemlichkeitsbericht – kein Nachweis, keine Freigabe. Nachweise entstehen erst mit_"
+            echo "_Live-Abnahme (§4) und Betreiberfreigabe (§5.2)._"
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ ! -f "$bericht" ]; then
+            python3 scripts/werkzeugbefund.py --melden "ki_pflege" \
+              "KI-Pflegebericht nicht erzeugbar (Exit ${pflege_status}) – Werkzeug defekt, kein Inhaltsbefund."
+          fi
+          exit 0
+
       # ================= INDEX-HYGIENE (Crawl-Fläche, 29.09.2026) =================
       # Die bestehenden Wachen prüfen jede Seite EINZELN und korrekt
       # (schema_seo_gate S6: „Archive tragen noindex" war die ganze Zeit grün).

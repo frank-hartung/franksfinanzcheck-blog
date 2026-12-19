@@ -386,6 +386,36 @@ schritte:
       der ausgelieferten Datei ist ein Kennzeichnungsbefund; dasselbe gilt für
       eine fehlende oder unbelegte Erzeugungsart.
 
+  - name: KI-Systemregister – Anbieter und Systeme
+    klasse: inhalt
+    grund: >
+      Ein im Code implementierter Anbieter ohne Registerzeile – oder eine
+      Registerzeile ohne belegten Einsatz – lässt die Inventur nach §1
+      unvollständig. Das ist ein Kennzeichnungsbefund, kein Werkzeugloch.
+
+  - name: KI-Angebotsprotokoll – Selbsttest
+    klasse: gate-selbsttest
+    schuetzt: KI-Angebotsprotokoll – Strukturprüfung
+    grund: Ein Protokoll, dessen Regeln nicht geprüft sind, kann Inhalte
+      versehentlich duplizieren oder doppelte Zeilen übersehen.
+
+  - name: KI-Angebotsprotokoll – Strukturprüfung
+    klasse: inhalt
+    grund: >
+      Eine Zeile mit Rohtext statt Hash würde Inhalte in den öffentlichen Baum
+      schreiben; ein doppelter Eintrag oder eine Uhrzeit ohne UTC macht die
+      Herkunftsaussage unbrauchbar. Beides ist ein Befund, kein Werkzeugloch.
+
+  - name: KI-Pflegebericht in die Lauf-Zusammenfassung
+    klasse: werkzeug
+    grund: >
+      Reiner Bequemlichkeitsbericht für den Dauerbetrieb (Weg A, Empfehlung
+      vom 17.12.2026): Er ersetzt den optionalen Handgriff `ki_pflege.py`
+      nach jedem Deploy und entscheidet über nichts – kein Nachweis, keine
+      Freigabe, keine Inhaltsentscheidung; die harten Gates darüber stoppen
+      bei Bedarf selbst. Nur wenn der Bericht selbst nicht erzeugbar ist,
+      geht der Werkzeugfehler an das Siegel (C33).
+
   - name: Index-Hygiene-Selbsttest (Wache muss lauffähig sein)
     klasse: gate-selbsttest
     schuetzt: Index-Hygiene-Gate (Crawl-Fläche gegen Budget)

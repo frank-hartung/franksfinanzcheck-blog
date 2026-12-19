@@ -496,6 +496,12 @@ async function handle(request, env, holen = fetch) {
     );
   }
 
+  // provider/model gehören zur Antwort: Ohne sie wüsste der Aufrufer nicht,
+  // ob Groq, NVIDIA, Cloudflare oder Gemini geliefert hat – genau die Frage,
+  // die ein Modellname in der Config nicht beantworten kann. Der lokale
+  // Aufrufer (scripts/ki_angebotsprotokoll.py) protokolliert daraus nur
+  // Hashes und Längen. Ein Worker kann keine lokale JSONL-Datei anhängen;
+  // seine Laufspur sind die Cloudflare-Logs (console.log), nicht dieses Feld.
   return json(
     {
       answer: result.answer,

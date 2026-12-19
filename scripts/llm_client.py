@@ -215,6 +215,12 @@ def _post_json(url: str, headers: dict, payload: dict, timeout: int) -> dict:
     return ergebnis
 
 
+#: Referenz auf den echten Transport. Der Protokollweg überspringt Aufrufe,
+#: bei denen diese Referenz ersetzt ist (Test-Attrappen): Ein Mock ist kein
+#: Anbieter, und ein Protokoll voller Mock-Zeilen wäre ein falscher Nachweis.
+_POST_JSON_ECHT = _post_json
+
+
 def _bild_teile(bilder) -> list:
     """{mime, data(bytes)} → [(mime, base64-ascii)].
 
@@ -489,6 +495,7 @@ def transcribe_audio(data: bytes, *, model: str = "whisper-large-v3-turbo",
             _kontingent_hinweis(f"llm_client[groq-audio/{model}]: {grund} – "
                                 "Transkription übersprungen.")
             return None
+    _gestartet = time.monotonic()
     safe_name = re.sub(r"[^A-Za-z0-9._-]", "_",
                        os.path.basename(filename or "audio.mp3")) or "audio.mp3"
     boundary = "ff-audio-" + uuid.uuid4().hex
@@ -519,6 +526,9 @@ def transcribe_audio(data: bytes, *, model: str = "whisper-large-v3-turbo",
             if text and ki_kontingent is not None:
                 ki_kontingent.chat_verbraucht(model)
                 ki_kontingent.audio_verbraucht(dauer)
+            _protokoll("groq", model, data, text,
+                       (time.monotonic() - _gestartet) * 1000, "transkription",
+                       "llm_client.transcribe_audio")
             return text or None
         except urllib.error.HTTPError as exc:
             last_err = exc
@@ -551,6 +561,49 @@ def transcribe_audio(data: bytes, *, model: str = "whisper-large-v3-turbo",
 _kontingent_gemeldet: set = set()
 
 
+def _aufrufer_kontext() -> str:
+    """Name der aufrufenden Pipeline für den Protokolleintrag.
+
+    Nicht der Modellname entscheidet hier, sondern die Pipeline: Ein Eintrag
+    soll beantworten, aus welchem Arbeitsgang er kam. Testläufe werden als
+    „test" gekennzeichnet, damit sie nicht wie Produktionsläufe aussehen.
+    """
+    try:
+        rahmen = sys._getframe(2)
+        name = str(rahmen.f_globals.get("__name__") or "")
+    except Exception:  # noqa: BLE001
+        return "unbekannt"
+    if "unittest" in name or ".tests" in name or name.endswith("test"):
+        return "test"
+    return name.rsplit(".", 1)[-1] or "unbekannt"
+
+
+def _protokoll(provider: str, modell: str, prompt, antwort, dauer_ms: float,
+               zweck: str, aufrufer: str | None) -> None:
+    """Schreibt einen KI-Angebotsprotokoll-Eintrag – ohne den Lauf zu gefährden.
+
+    Der Eintrag beantwortet die Frage, die ein Modellname in einer Config nicht
+    beantworten kann: welcher Anbieter hat bei diesem konkreten Lauf geliefert.
+    Er enthält ausschließlich Hashes und Längen (siehe Modul `ki_angebotsprotokoll`).
+    Ein Protokollfehler wird gemeldet und schluckt: Er darf keine Ausgabe
+    verhindern, aber er darf auch nicht still sein.
+    """
+    try:
+        import ki_angebotsprotokoll as proto  # noqa: PLC0415
+    except Exception:  # noqa: BLE001 – ohne Modul kein Eintrag, kein Absturz
+        return
+    if _post_json is not _POST_JSON_ECHT:
+        # Test-Attrappe: kein realer Anbieterruf, also kein Eintrag.
+        return
+    try:
+        proto.protokolliere(zweck=zweck, provider=provider, modell=modell,
+                            prompt=prompt, antwort=antwort, dauer_ms=dauer_ms,
+                            aufrufer=aufrufer)
+    except Exception as exc:  # noqa: BLE001
+        print(f"  ⚠ llm_client: Protokolleintrag fehlgeschlagen "
+              f"({type(exc).__name__})", file=sys.stderr)
+
+
 def _kontingent_hinweis(text: str) -> None:
     if text in _kontingent_gemeldet:
         return
@@ -571,7 +624,8 @@ def chat(provider: str,
          bilder: list | None = None,
          raise_on_error: bool = False,
          require_complete: bool = False,
-         log_errors: bool = True) -> str | None:
+         log_errors: bool = True,
+         zweck: str = "text") -> str | None:
     """Einheitlicher Chat-Call. Liefert Antworttext oder None.
 
     None bedeutet: Provider nicht verfügbar (kein Key) oder endgültiger
@@ -586,6 +640,8 @@ def chat(provider: str,
     `bilder` nimmt optional [{'mime': 'image/jpeg', 'data': <bytes>}]
     entgegen und trägt die Bildteile über denselben Weg aus. Ungültige
     Bildangaben werfen einen ValueError (Aufruferfehler, laut und früh).
+    `zweck` benennt die Verwendung (Text, Assistent, Transkription,
+    Bildbeschreibung) und landet als Filter im KI-Angebotsprotokoll.
     """
     if provider in ENTFERNT:
         # Lauter Fehlschlag statt stillem None: Ein alter Aufruf soll
@@ -620,18 +676,24 @@ def chat(provider: str,
             return None
 
     last_err: Exception | None = None
+    _gestartet = time.monotonic()
     for i in range(max(1, attempts)):
         try:
             complete_kw = {"require_complete": True} if require_complete else {}
             if provider in ("groq", "nvidia", "cloudflare"):
-                return _call_openai_compatible_provider(
+                text = _call_openai_compatible_provider(
                     provider, messages, system, model,
                     temperature, max_tokens, timeout, bild_teile, **complete_kw)
-            if provider == "gemini":
-                return _call_gemini(messages, system, model,
+            elif provider == "gemini":
+                text = _call_gemini(messages, system, model,
                                     temperature, max_tokens, timeout,
                                     bild_teile, **complete_kw)
-            return None
+            else:
+                return None
+            _protokoll(provider, model, prompt, text,
+                       (time.monotonic() - _gestartet) * 1000, zweck,
+                       _aufrufer_kontext())
+            return text
         except urllib.error.HTTPError as e:
             last_err = e
             if provider == "groq" and ki_kontingent is not None:

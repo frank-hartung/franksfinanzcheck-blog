@@ -103,17 +103,42 @@ except ImportError:  # pragma: no cover
     import ki_audio_markierung as _tonmarkierung  # type: ignore
 
 
-def setze_tonmarkierung(audio_path: str, engine: str) -> str:
+def setze_tonmarkierung(audio_path: str, engine: str, text: str | None = None,
+                        modell: str | None = None) -> str:
     """Herkunft in die Tonspur schreiben; Rückgabe ist das Ergebniswort.
 
     Bewusst eine eigene Funktion: Der Selbsttest kann sie einzeln prüfen,
     ohne eine ganze Vertonung zu brauchen (D6 – ein `--selftest` prüft das
     Modul, dessen Namen er trägt, und reicht nicht bloß eine Flagge weiter).
+
+    Mit ``text`` wird zusätzlich ein Eintrag im KI-Angebotsprotokoll
+    geschrieben (nur Hashes/Längen): welcher Motor welche Textstelle gesprochen
+    hat. Ohne ``text`` bleibt es bei der Markierung – die Funktion bleibt also
+    für Aufrufer ohne Text nutzbar.
     """
     if not audio_path or not os.path.exists(audio_path):
         return "keine-datei"
-    return _tonmarkierung.schreiben(Path(audio_path), _tonmarkierung.ERLAUBTE_TYPEN[0],
-                                    system=(engine or None))
+    ergebnis = _tonmarkierung.schreiben(Path(audio_path),
+                                       _tonmarkierung.ERLAUBTE_TYPEN[0],
+                                       system=(engine or None))
+    if text and engine:
+        _protokoll_ton(audio_path, engine, text, modell or engine)
+    return ergebnis
+
+
+def _protokoll_ton(audio_path: str, engine: str, text: str, modell: str) -> None:
+    """Tonspur-Eintrag: Motor, Text und Audiodaten (gehasht)."""
+    try:
+        import ki_angebotsprotokoll as proto  # noqa: PLC0415
+    except Exception:  # noqa: BLE001 – ohne Modul kein Eintrag, kein Absturz
+        return
+    try:
+        with open(audio_path, "rb") as fh:
+            daten = fh.read()
+        proto.protokolliere(zweck="ton", provider=engine, modell=modell,
+                            prompt=text, antwort=daten, aufrufer="ff_voice_audio.vertonen")
+    except Exception as exc:  # noqa: BLE001
+        print("  ⚠ Tonspur-Protokoll fehlgeschlagen (%s)" % type(exc).__name__)
 
 # Alias der Aussprache-Regie (Selbsttest/Parität sprechen denselben
 # Namen wie der Reader: speechNormalize ↔ normalize_speech).
@@ -2148,7 +2173,8 @@ def main(argv=None) -> int:
         # Veröffentlichungsgrund) – das Gate `ki_provenienz_gate.py` (M3)
         # meldet sie danach am ausgelieferten Bestand.
         try:
-            setze_tonmarkierung(final_audio, engine)
+            setze_tonmarkierung(final_audio, engine,
+                                text="".join(b.get("text", "") for b in blocks))
         except Exception as exc:  # nie die Vertonung an einer Markierung töten
             print("  ⚠ %s: Tonspur-Markierung nicht geschrieben (%s: %s)"
                   % (slug, type(exc).__name__, exc))

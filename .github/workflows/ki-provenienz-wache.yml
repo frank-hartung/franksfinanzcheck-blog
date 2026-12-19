@@ -75,6 +75,15 @@ on:
       - "scripts/ki_abzeichnung_wache.py"
       - "scripts/ki_bild_markierung.py"
       - "scripts/ki_cover_provenienz.py"
+      # Systeminventar und Anbieterseite: ein Anbieterwechsel im Code muss
+      # sichtbar als Registeränderung durchlaufen.
+      - "scripts/ki_systemregister.py"
+      - "data/ki_systeme.yaml"
+      # Wer tatsächlich geliefert hat: der Transportweg und seine Aufzeichnung.
+      - "scripts/llm_client.py"
+      - "scripts/ki_angebotsprotokoll.py"
+      - "scripts/ff_voice_backends.py"
+      - "cloudflare/ki-assistent/worker.js"
       - "scripts/ki_frist_freigabe.py"
       - "scripts/fristen_check.py"
       - "scripts/deploy_drift_guard.py"
@@ -90,6 +99,8 @@ on:
       - "scripts/tests/test_ki_provenienz_auslieferung.py"
       - "scripts/tests/test_pinterest_ki_provenienz.py"
       - "scripts/tests/test_ki_frist_freigabe.py"
+      - "scripts/tests/test_ki_angebotsprotokoll.py"
+      - "scripts/tests/test_ki_systemregister.py"
       - ".github/workflows/fristen-check.yml"
       # Wird aufgerufen (git_sync.sh) – W1 der Trigger-Wache.
       - "scripts/git_sync.sh"
@@ -197,6 +208,33 @@ jobs:
           cat /tmp/ki_abzeichnung.txt >> "$GITHUB_STEP_SUMMARY"
           echo "code=$code" >> "$GITHUB_OUTPUT"
 
+      # #1028: Die Inventur ist nur belastbar, wenn sie mit dem Code
+      # übereinstimmt. Ein Anbieterwechsel im Worker oder im Stimmen-Client
+      # verändert sonst die Systemliste, ohne dass ein Registereintrag folgt.
+      # Read-only: Die Wache heilt keine Registerzeile und erfindet keine
+      # Anbieterauskunft – beides wäre ein Befund, kein Reparaturauftrag.
+      - name: Systemregister (Code ↔ Register)
+        id: register
+        run: |
+          set +e
+          python3 scripts/ki_systemregister.py --gate > /tmp/ki_register.txt 2>&1
+          code=$?
+          set -e
+          cat /tmp/ki_register.txt
+          cat /tmp/ki_register.txt >> "$GITHUB_STEP_SUMMARY"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+
+      - name: Angebotsprotokoll – Struktur
+        id: protokoll
+        run: |
+          set +e
+          python3 scripts/ki_angebotsprotokoll.py --gate > /tmp/ki_protokoll.txt 2>&1
+          code=$?
+          set -e
+          cat /tmp/ki_protokoll.txt
+          cat /tmp/ki_protokoll.txt >> "$GITHUB_STEP_SUMMARY"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+
       # Ausgefallene Messung ist kein Grün (C33): Ein Werkzeugbefund gehört
       # in die Zusammenfassung, auch wenn der Lauf selbst grün wäre.
       - name: Werkzeugbefunde sichtbar machen
@@ -219,10 +257,14 @@ jobs:
           # (Wache `test_keine_github_expression_in_run_bloecken`, #1133).
           WACHE_CODE: ${{ steps.wache.outputs.code }}
           ABZEICHNUNG_CODE: ${{ steps.abzeichnung.outputs.code }}
+          REGISTER_CODE: ${{ steps.register.outputs.code }}
+          PROTOKOLL_CODE: ${{ steps.protokoll.outputs.code }}
         run: |
           # Leer heißt: die jeweilige Wache ist gar nicht gelaufen. Auch das
           # ist rot. Werkzeugfehler (Exit 2) und Inhaltsbefund (Exit 1)
           # bleiben rot; die Provenienz-Wache hat in der Meldung Vorrang.
           [ "${WACHE_CODE:-1}" = "0" ] || exit "${WACHE_CODE:-1}"
           [ "${ABZEICHNUNG_CODE:-1}" = "0" ] || exit "${ABZEICHNUNG_CODE:-1}"
+          [ "${REGISTER_CODE:-1}" = "0" ] || exit "${REGISTER_CODE:-1}"
+          [ "${PROTOKOLL_CODE:-1}" = "0" ] || exit "${PROTOKOLL_CODE:-1}"
           exit 0
