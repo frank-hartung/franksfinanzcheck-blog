@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub",
   "titel": "Mietwagen mit Elektroauto: So klappt die Fahrt in den Urlaub",
-  "erzeugt": "2026-12-18 11:08 UTC",
+  "erzeugt": "2026-12-18 19:22 UTC",
   "faellig": {
     "faellig": true,
     "prio": 0,
@@ -13,16 +13,15 @@
     "restlaufzeit": null
   },
   "geo": {
-    "punkte": 3,
+    "punkte": 4,
     "maximum": 6,
-    "prozent": 50,
+    "prozent": 67,
     "offen": [
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)",
       "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
       "Sichtbares Prüfdatum (`faktencheck:`)"
     ],
     "treffer": {
-      "kurzantwort": false,
+      "kurzantwort": true,
       "faq": true,
       "quellen": false,
       "zahlen": true,
@@ -38,23 +37,10 @@
       "quelle": "verbraucherzentrale.de",
       "kanal": "web",
       "auszug": "Title: Reise & Mobilität\n\nURL Source: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet\n\nMarkdown Content:\n[Direkt zum Inhalt](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)\n\n*   [Preise, Tarife, Anbieterwechsel](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel) \n    *   [Strom sparen](https://www.verbraucherzentrale.de/wissen/energie/strom-sparen) \n    *   [Heizen und Warmwasser](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser) \n    *   [Energetische Sanierung](https://www.verbraucherzentrale.de/wissen/energie/energetische-sanierung) \n    *   [Erneuerbare Energien](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien) \n    *   [Förderprogramme](https://www.verbraucherzentrale.de/wissen/energie/foerderprogramme) \n    *   [E-Mobilität](https://www.verbraucherzentrale.de/wissen/energie/emobilitaet) \n    *   [Probleme mit Verträgen und Rechnungen](https://www.verbraucherzentrale.de/wissen/energie/probleme-mit-vertraegen-und-rechnungen)\n\n*   [Reise](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet)\n\n## [Reise](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet)\n\n*   [Urlaub buchen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen) \n    *   [Hotels und Ferienhäuser](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/hotels-und-ferienhaeuser) \n    *   [Unterwegs sein](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein) \n    *   [E-Mobilität](https://www.verbraucherzentrale.de/wissen/energie/emobilitaet)\n\n### [Reise-Spezial: Urlaub](https://www.verbraucherzentrale.de/reisespezial-tipps-fuer-urlauber)\n\nFlug- oder Reisedaten geändert? Rechte für Urlaub...\n\n### [Musterbriefe](https://www.verbraucherzen",
-      "score": 2,
+      "score": 1,
       "belegfaehig": true,
       "herausgeber": "Verbraucherzentrale",
       "rang": 2,
-      "zitierbar": false
-    },
-    {
-      "titel": "Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten",
-      "url": "https://www.vzbv.de/urteile/unfaire-klauseln-den-reisebedingungen-fuer-aida-kreuzfahrten",
-      "datum": "Mon, 07 Sep 2026",
-      "quelle": "Verbraucherzentrale – Reise",
-      "kanal": "rss",
-      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Rostock hat nach einer Verbraucherzentrale-Klage drei Klauseln des Kreuzfahrtveranstalter AIDA Cruises für unwirksam erklärt. Unter anderem darf der Veranstalter Mehrkosten infolge einer Quarantäne nicht auf die Passagiere abwälzen.&amp;amp;lt;/p&amp;amp;gt;",
-      "score": 2,
-      "belegfaehig": false,
-      "herausgeber": "Verbraucherzentrale – Reise",
-      "rang": 9,
       "zitierbar": false
     },
     {
@@ -82,30 +68,43 @@
       "herausgeber": "Verbraucherzentrale – Reise",
       "rang": 9,
       "zitierbar": false
+    },
+    {
+      "titel": "Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten",
+      "url": "https://www.vzbv.de/urteile/unfaire-klauseln-den-reisebedingungen-fuer-aida-kreuzfahrten",
+      "datum": "Mon, 07 Sep 2026",
+      "quelle": "Verbraucherzentrale – Reise",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Rostock hat nach einer Verbraucherzentrale-Klage drei Klauseln des Kreuzfahrtveranstalter AIDA Cruises für unwirksam erklärt. Unter anderem darf der Veranstalter Mehrkosten infolge einer Quarantäne nicht auf die Passagiere abwälzen.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Reise",
+      "rang": 9,
+      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Strom ist in der Regel günstiger als Benzin, besonders an Normalladern.",
+      "text": "Behauptung, dass Strom an Normalladern generell günstiger als Benzin sei, fehlt jede belegbare Preisgrundlage.",
       "stelle": "Strom ist in der Regel günstiger als Benzin, besonders an Normalladern.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
-      "typ": "praezision",
-      "text": "Vorausschauendes Fahren reduziert Energieverbrauch um bis zu 10 %.",
-      "stelle": "Reduziert Energieverbrauch um bis zu 10 %",
+      "typ": "luecke",
+      "text": "Der angenommene Strompreis von 0,30 €/kWh ist veraltet bzw. nicht belegt; aktuelle Preise liegen höher.",
+      "stelle": "Ein E‑Auto verbraucht 15 kWh/100 km bei 0,30 €/kWh → 13,50 € für Strom.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
       "typ": "luecke",
-      "text": "Verbrauchs‑ und Preisannahmen (15 kWh/100 km, 0,30 €/kWh) sind nicht als Modellrechnung gekennzeichnet.",
-      "stelle": "Ein E‑Auto verbraucht 15 kWh/100 km bei 0,30 €/kWh → 13,50 € für Strom.",
+      "text": "Keine Quelle, die belegt, dass Nachladen üblicherweise zum höheren Schnellladen‑Tarif abgerechnet wird.",
+      "stelle": "Der Anbieter berechnet das Nachladen meist zum höheren Schnellladen‑Tarif.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     }
   ],
   "fehler": [],
-  "fassung_sha256": "7a433944fa04a318ea165f20819b67dc143bdf95527e7e362517f44a89dfedb2",
-  "text_sha256": "2d26d57007da5e3f7038225e61bcbe98ce49922547300c81c1a373ae84893946",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
+  "fassung_sha256": "b0e12c215d9ac921e03cc70340b3008b1cf802dc439837550b48e153d90d8c05",
+  "text_sha256": "9989eecc6640846d3076b26e882bbfea5294fa9d59be7ac644660ae5c0cdb412",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
 }

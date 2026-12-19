@@ -69,6 +69,8 @@ kurzantwort: "Prüfe zuerst die Laufzeit und das vereinbarte Enddatum. Nach eine
 
 
 
+
+
 Handyvertrag kündigen klingt einfach. In der Praxis zählen das Ende der festen Laufzeit, der Kündigungsweg und ein mögliches Gerät.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
@@ -231,7 +233,7 @@ Wenn ein Betrag nicht passt, bitte den Anbieter um eine Aufstellung. So lässt s
 
 Du erkennst, ob ein Posten einmalig anfällt oder wiederkehrt.
 
-**Für deinen nächsten Check:** Speichere die Bestätigung unabhängig vom Kundenportal. Wenn der Zugang nach Vertragsende wegfällt, hast du Enddatum und Vorgangsnummer trotzdem zur Hand.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Speichere die Bestätigung unabhängig vom Kundenportal. Wenn der Zugang nach Vertragsende wegfällt, hast du Enddatum und Vorgangsnummer trotzdem zur Hand.
 
 **Weiterlesen:** [Ratgeber Internet und DSL](../../pillar/internet-dsl/) · [Handytarif vergleichen: Worauf es ankommt](../../posts/2026-08-26-handytarif-vergleichen-2026-guenstige-tarife/) · [Preiswert surfen: DSL-Anschluss prüfen](../../posts/2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss/) · [Mesh WLAN nachrüsten](../../posts/2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung/)
 

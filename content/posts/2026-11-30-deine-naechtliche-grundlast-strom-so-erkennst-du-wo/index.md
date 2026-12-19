@@ -59,6 +59,8 @@ faktenfrische_aliases:
 
 
 
+
+
 Abends gehen in deiner Wohnung alle Lichter aus. Im Keller läuft der Zähler trotzdem weiter.
 
 Kühlschrank, Router, Pumpen und alte Netzteile ziehen rund um die Uhr Strom. Genau dieser stille Bedarf heißt **Grundlast Strom**. Oft entscheidet er darüber, ob deine nächste Rechnung mit einem Plus oder einer Nachzahlung endet.
@@ -167,7 +169,7 @@ Damit dein Check keine einmalige Aktion bleibt, hilft dir unser klarer Pfad in v
 3. **Kündigungsfenster sichern:** Nimm deine letzte Rechnung zur Hand und prüfe Laufzeit sowie Preis, damit du für deinen restlichen Bedarf nicht zu viel zahlst.
 4. **Kurs halten:** Wiederhole den kurzen Blick auf den Zähler zweimal im Jahr – zum Beispiel immer dann, wenn die Uhren im Frühling und im Herbst umgestellt werden.
 
-**Für deinen nächsten Check:** Wiederhole die Messung in einer zweiten typischen Nacht. Läuft beim ersten Mal die Spülmaschine, misst du mehr als den dauerhaften Grundbedarf.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Wiederhole die Messung in einer zweiten typischen Nacht. Läuft beim ersten Mal die Spülmaschine, misst du mehr als den dauerhaften Grundbedarf.
 
 **Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/) · [Heizungswartung](../../posts/2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken/)
 **Lesetipp:** [Stromkosten senken: Clevere Haushaltsgeräte im Überblick](../../posts/2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick/)

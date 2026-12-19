@@ -197,7 +197,7 @@ Prüfe außerdem, ob die Karte im Ausland für Abhebungen freigegeben war. Fehlt
 
 **Faustregel:** Vergleiche vor einer Auslandsreise die Gebühren für Abhebung und Kartenzahlung deiner bestehenden Karten – der günstigste Reisekurs gewinnt nichts, wenn jede Abhebung fünf Euro kostet.
 
-**Für deinen nächsten Check:** Fotografiere im Zweifel die Gebührenanzeige vor der Bestätigung. So kannst du den am Automaten angezeigten Betrag später vom Entgelt deiner eigenen Bank unterscheiden.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Fotografiere im Zweifel die Gebührenanzeige vor der Bestätigung. So kannst du den am Automaten angezeigten Betrag später vom Entgelt deiner eigenen Bank unterscheiden.
 
 ## Häufige Fragen
 

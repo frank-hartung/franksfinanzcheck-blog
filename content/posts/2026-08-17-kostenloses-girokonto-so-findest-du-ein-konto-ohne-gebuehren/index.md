@@ -262,7 +262,7 @@ Du musst nur deinen Alltag kennen. Brauchst du oft Bargeld? Kommst du ohne Giroc
 
 Zahlst du heute mehr als 10 € im Monat, lohnt sich der Wechsel; das ist ein Rechenbeispiel. Er ist schnell erledigt und bringt dir jedes Jahr Geld für wichtigere Dinge.
 
-**Für deinen nächsten Check:** Rechne einen Monat ohne den geforderten Geldeingang durch. Besonders bei schwankendem Einkommen zeigt dieser zweite Fall mehr als die Werbung mit null Euro Grundgebühr.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Rechne einen Monat ohne den geforderten Geldeingang durch. Besonders bei schwankendem Einkommen zeigt dieser zweite Fall mehr als die Werbung mit null Euro Grundgebühr.
 
 **Weiterlesen:** [Ratgeber Konto & Karten](../../pillar/konto-karten/) · [Kreditkarte vergleichen](../../posts/2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen/) · [Ratgeber Versicherungen](../../pillar/versicherungen/)
 

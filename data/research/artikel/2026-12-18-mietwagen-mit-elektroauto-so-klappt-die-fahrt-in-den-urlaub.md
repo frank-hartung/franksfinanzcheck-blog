@@ -1,13 +1,13 @@
 # Faktenfrische: Mietwagen mit Elektroauto: So klappt die Fahrt in den Urlaub
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 11:08 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 19:22 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub/index.md`
 - **Themenwelt:** mietwagen
 - **Fälligkeit:** Erstrecherche – noch nie faktengeprüft (Klasse: saisonal)
-- **GEO-Reife:** 3/6 (50 %)
-- **Suchbegriffe:** E-Auto Mietwagen, Elektromobilität, Urlaub, Mietwagen, Kaution, Selbstbeteiligung, Reise, Elektroauto, klappt, Fahrt
+- **GEO-Reife:** 4/6 (67 %)
+- **Suchbegriffe:** E-Auto Mietwagen, Elektromobilität, Mietwagen mit Elektroauto, Elektroauto, Mietwagen buchen, Mietwagen Kaution, Autovermietung Tipps, Mietwagen, Kaution, Selbstbeteiligung, Reise, klappt
 - **Kanäle:** rss:Verbraucherzentrale – Reise, web:verbraucherzentrale.de
 
 ## Fundstellen
@@ -29,13 +29,6 @@
 >     *   [Heizen und Warmwasser](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser) 
 >     *   [Energetische Sanierung](https://www.verbraucherzentrale.de/wissen/e
 
-### Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten
-
-- · Signal · Herausgeber: Verbraucherzentrale – Reise · Mon, 07 Sep 2026
-- Quelle: <https://www.vzbv.de/urteile/unfaire-klauseln-den-reisebedingungen-fuer-aida-kreuzfahrten>
-
-> &amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Rostock hat nach einer Verbraucherzentrale-Klage drei Klauseln des Kreuzfahrtveranstalter AIDA Cruises für unwirksam erklärt. Unter anderem darf der Veranstalter Mehrkosten infolge einer Quarantäne nicht auf die Passagiere abwälzen.&amp;amp;lt;/p&amp;amp;gt;
-
 ### Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl
 
 - · Signal · Herausgeber: Verbraucherzentrale – Reise · Mon, 30 Nov 2026
@@ -50,16 +43,22 @@
 
 > &amp;amp;lt;p&amp;amp;gt;Eine Langzeituntersuchung des Verbraucherzentrale Bundesverbands (vzbv) zeigt, dass verschiedenste Einflussfaktoren die Ticketpreise im Fernverkehr bestimmen können. Dabei zeigt sich, dass die Preisgestaltung für Verbraucher:innen mitunter intransparent und schwer nachvollziehbar sein kann.&amp;amp;lt;/p&amp;amp;gt;
 
+### Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten
+
+- · Signal · Herausgeber: Verbraucherzentrale – Reise · Mon, 07 Sep 2026
+- Quelle: <https://www.vzbv.de/urteile/unfaire-klauseln-den-reisebedingungen-fuer-aida-kreuzfahrten>
+
+> &amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Rostock hat nach einer Verbraucherzentrale-Klage drei Klauseln des Kreuzfahrtveranstalter AIDA Cruises für unwirksam erklärt. Unter anderem darf der Veranstalter Mehrkosten infolge einer Quarantäne nicht auf die Passagiere abwälzen.&amp;amp;lt;/p&amp;amp;gt;
+
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Strom ist in der Regel günstiger als Benzin, besonders an Normalladern. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **praezision** – Vorausschauendes Fahren reduziert Energieverbrauch um bis zu 10 %. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **luecke** – Verbrauchs‑ und Preisannahmen (15 kWh/100 km, 0,30 €/kWh) sind nicht als Modellrechnung gekennzeichnet. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Behauptung, dass Strom an Normalladern generell günstiger als Benzin sei, fehlt jede belegbare Preisgrundlage. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Der angenommene Strompreis von 0,30 €/kWh ist veraltet bzw. nicht belegt; aktuelle Preise liegen höher. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Keine Quelle, die belegt, dass Nachladen üblicherweise zum höheren Schnellladen‑Tarif abgerechnet wird. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
 
 ## Offene GEO-Punkte
 
-- Kurzantwort-Box (direkte Antwort für AI Overviews)
 - Belegkette im Frontmatter (`quellen:` → citation-Schema)
 - Sichtbares Prüfdatum (`faktencheck:`)

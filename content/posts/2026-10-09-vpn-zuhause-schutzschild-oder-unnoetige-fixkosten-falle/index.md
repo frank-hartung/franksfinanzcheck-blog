@@ -162,7 +162,7 @@ Im 4K-Prüfpfad gehört ein VPN zum Schritt **Konditionen rechnen**. Du klärst,
 
 💶 **Spar-Tipp zwischendurch:** Ein gut gewählter Internettarif spart oft mehr als jede Zusatzfunktion. [**DSL-Tarif prüfen**](/go/dsl/)
 
-**Für deinen nächsten Check:** Notiere, vor wem die Verbindung geschützt werden soll. Ein VPN-Anbieter wird selbst zum Beteiligten am Datenverkehr; der Dienst ersetzt keine sicheren Passwörter oder Updates.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Notiere, vor wem die Verbindung geschützt werden soll. Ein VPN-Anbieter wird selbst zum Beteiligten am Datenverkehr; der Dienst ersetzt keine sicheren Passwörter oder Updates.
 
 ## Häufige Fragen
 

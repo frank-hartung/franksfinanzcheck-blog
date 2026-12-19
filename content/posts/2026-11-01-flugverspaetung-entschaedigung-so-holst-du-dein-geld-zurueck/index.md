@@ -259,7 +259,7 @@ Wichtig ist, dass du deine Unterlagen sicherst und einen möglichen Anspruch pr�
 
 
 
-**Für deinen nächsten Check:** Notiere die Ankunftszeit am endgültigen Ziel und sichere Mitteilungen zur Ursache. Ein Foto der Abflugtafel allein beantwortet nicht alle Fragen zum Anspruch.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Notiere die Ankunftszeit am endgültigen Ziel und sichere Mitteilungen zur Ursache. Ein Foto der Abflugtafel allein beantwortet nicht alle Fragen zum Anspruch.
 
 **Weiterlesen:** [Ratgeber Mietwagen](../../pillar/mietwagen/)
 **Lesetipp:** [Flugvergleich im Winter: So findest du echte Billigflüge](../../posts/2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege/)

@@ -57,6 +57,8 @@ faktenfrische_aliases:
 
 
 
+
+
 Mehrwegflaschen Pfand im Check: Auf dem Kassenbon stehen Getränkepreis und Pfand getrennt. Für deinen Haushalt heißt das: Geld ist bis zur Rückgabe gebunden, aber nicht endgültig ausgegeben.
 
 Es ist eine Art zinsloses Darlehen an den Handel – du leihst dem Supermarkt dein Geld ohne Gegenleistung. Wer seine leeren Gefäße konsequent zurückbringt, handelt wirtschaftlich klug. In meinem Fixkosten-Cockpit bei FranksFinanzcheck betrachten wir genau solche kleinen Posten. Kleinvieh macht auch Mist.
@@ -94,7 +96,7 @@ Es gibt unterschiedliche Sätze für Glas, PET und Kästen. Wer hier den Durchbl
 
 Ein gut organisiertes System reduziert den Stress im Alltag. Du musst nicht mehr kurz vor der nächsten Party panisch Platz schaffen.
 
-Du hast immer genau so viel Leergut, wie in dein Auto oder deine Tasche passt. Das spart zusätzliche Wege zum Supermarkt. **Weniger Fahrten bedeuten geringere Spritkosten.** So greifen kleine Ersparnisse ineinander. Am Ende des Monats bleibt mehr Geld für die Dinge, die dir wichtig sind.
+Du hast immer genau so viel Leergut, wie in dein Auto oder deine Tasche passt. Das spart zusätzliche Wege zum Supermarkt. **Weniger Fahrten bedeuten geringere Spritkosten.** So greifen kleine Ersparnisse ineinander. Am Ende des Monats bleibt [mehr Geld](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) für die Dinge, die dir wichtig sind.
 
 ## Wie kannst du beim Einkauf effektiv Getränke sparen?
 

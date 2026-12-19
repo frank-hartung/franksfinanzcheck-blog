@@ -194,7 +194,7 @@ Führe ihn getrennt von deinem Kochvorrat. Sonst wandert er in den Alltag ab und
 
 **Faustregel:** Kauf nur so viel auf Vorrat, wie du innerhalb der Haltbarkeit sicher verbrauchst – ein Rabatt auf die Großpackung verliert seinen Wert im Mülleimer.
 
-**Für deinen nächsten Check:** Rechne die große Packung einmal mit vollständigem Verbrauch und einmal mit einem Rest im Müll. Der zweite Fall zeigt, wie viel Spielraum der Mengenrabatt tatsächlich lässt.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Rechne die große Packung einmal mit vollständigem Verbrauch und einmal mit einem Rest im Müll. Der zweite Fall zeigt, wie viel Spielraum der Mengenrabatt tatsächlich lässt.
 
 ## Häufige Fragen
 

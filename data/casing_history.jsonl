@@ -289,3 +289,11 @@
 {"tag": "2026-12-16", "zeit": "23:52", "modus": "fix", "dateien": 0, "gepruefte_dateien": 15, "gepruefte_woerter": 24196, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
 {"tag": "2026-12-17", "zeit": "11:55", "modus": "fix", "dateien": 0, "gepruefte_dateien": 178, "gepruefte_woerter": 330543, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
 {"tag": "2026-12-18", "zeit": "11:37", "modus": "fix", "dateien": 0, "gepruefte_dateien": 179, "gepruefte_woerter": 332020, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
+{"tag": "2026-12-18", "zeit": "19:04", "modus": "fix", "dateien": 1, "gepruefte_dateien": 3, "gepruefte_woerter": 4800, "erkannte_befunde": 5, "befunde": 5, "hart": 0, "gefixt": 0, "geparkt": 0}
+{"tag": "2026-12-18", "zeit": "19:04", "modus": "fix", "dateien": 1, "gepruefte_dateien": 3, "gepruefte_woerter": 4800, "erkannte_befunde": 5, "befunde": 5, "hart": 0, "gefixt": 0, "geparkt": 0}
+{"tag": "2026-12-18", "zeit": "19:04", "modus": "gate", "dateien": 0, "gepruefte_dateien": 3, "gepruefte_woerter": 4800, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
+{"tag": "2026-12-18", "zeit": "19:09", "modus": "fix", "dateien": 0, "gepruefte_dateien": 3, "gepruefte_woerter": 4824, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
+{"tag": "2026-12-18", "zeit": "21:36", "modus": "fix", "dateien": 0, "gepruefte_dateien": 3, "gepruefte_woerter": 5205, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
+{"tag": "2026-12-18", "zeit": "21:36", "modus": "fix", "dateien": 0, "gepruefte_dateien": 3, "gepruefte_woerter": 5205, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
+{"tag": "2026-12-18", "zeit": "21:36", "modus": "gate", "dateien": 0, "gepruefte_dateien": 3, "gepruefte_woerter": 5205, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
+{"tag": "2026-12-18", "zeit": "21:41", "modus": "fix", "dateien": 0, "gepruefte_dateien": 3, "gepruefte_woerter": 5206, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}

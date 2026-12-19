@@ -200,7 +200,7 @@ Diese Gegenüberstellung dauert [fünf Minuten](../../posts/2026-09-20-finanziel
 
 **Faustregel:** Prüfe vor der Anschaffung von Spararmaturen erst den tatsächlichen Warmwasserverbrauch pro Person im Haushalt – die Armatur amortisiert sich nur bei regelmäßigem Verbrauch.
 
-**Für deinen nächsten Check:** Miss, wie lange es dauert, einen Eimer mit bekanntem Volumen zu füllen. Damit lässt sich der Durchfluss berechnen, ohne dass du eine Schätzung aus der Werbung übernehmen musst.
+**Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Miss, wie lange es dauert, einen Eimer mit bekanntem Volumen zu füllen. Damit lässt sich der Durchfluss berechnen, ohne dass du eine Schätzung aus der Werbung übernehmen musst.
 
 ## Häufige Fragen
 
