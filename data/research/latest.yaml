@@ -1,5 +1,5 @@
-generated_at: '2026-12-18T10:02:23Z'
-day: '2026-12-18'
+generated_at: '2026-12-19T09:38:16Z'
+day: '2026-12-19'
 mode: deterministic
 teams:
   trending:
@@ -251,64 +251,57 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'DSL-Wechselbonus mitnehmen: So klappt der Anbieterwechsel'
-    pillar: internet-dsl
-    signal: niche_hook
-    source: 'topics:DSL-Wechselbonus mitnehmen: So klappt der Anbieterwechsel'
-    score: 0.55
-    keywords:
-    - DSL Wechsel
-    - Wechselbonus
-    - Internet sparen
-  - topic: Internet-Speed optimieren mit dem richtigen Router
-    pillar: internet-dsl
-    signal: niche_hook
-    source: topics:Internet-Speed optimieren mit dem richtigen Router
-    score: 0.55
-    keywords:
-    - Internet-Speed
-    - Router
-    - Optimieren
-  - topic: 'Kreditkarten mit Bonusprogramm: Welche sind die besten?'
-    pillar: konto-karten
-    signal: niche_hook
-    source: 'topics:Kreditkarten mit Bonusprogramm: Welche sind die besten?'
-    score: 0.55
-    keywords:
-    - Kreditkarten
-    - Bonusprogramm
-    - Kreditkartenvergleich
-  - topic: Mietwagen-Verträge vor dem Urlaub checken
-    pillar: mietwagen
-    signal: niche_hook
-    source: topics:Mietwagen-Verträge vor dem Urlaub checken
-    score: 0.55
-    keywords:
-    - Mietwagen
-    - Verträge
-    - Urlaub
-  - topic: 'Weihnachtsbudget planen: Ohne Schulden durch die Feiertage'
+  - topic: 5 einfache Frugalismus-Tricks für den Alltag
     pillar: frugalismus
     signal: niche_hook
-    source: 'topics:Weihnachtsbudget planen: Ohne Schulden durch die Feiertage'
+    source: topics:5 einfache Frugalismus-Tricks für den Alltag
     score: 0.55
-    keywords:
-    - Weihnachten Budget planen
-    - Weihnachten sparen
-    - Geschenkebudget
-    - Weihnachten ohne Schulden
-  - topic: 'Zahnzusatzversicherung ohne Wartezeit: Welche Tarife sofort leisten (und
-      wo der Haken liegt)'
+    keywords: []
+  - topic: Checkliste für den Kauf einer Hausratversicherung
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Zahnzusatzversicherung ohne Wartezeit: Welche Tarife sofort leisten
-      (und wo der Haken liegt)'
+    source: topics:Checkliste für den Kauf einer Hausratversicherung
     score: 0.55
     keywords:
-    - Zahnzusatzversicherung ohne Wartezeit
-    - Zahnersatz Kosten übernehmen
-    - Tarife Sofortleistung Haken
-    - Zahnarztkosten Versicherung
+    - Hausrat
+    - Versicherung
+    - Checkliste
+  - topic: 'Essensplan für die Woche: Weniger Spontankäufe, weniger Reste'
+    pillar: frugalismus
+    signal: niche_hook
+    source: 'topics:Essensplan für die Woche: Weniger Spontankäufe, weniger Reste'
+    score: 0.55
+    keywords:
+    - Essensplan Woche
+    - Einkauf planen
+    - Lebensmittel sparen
+  - topic: 'Lebensmittel retten: So wirfst du weniger weg'
+    pillar: frugalismus
+    signal: niche_hook
+    source: 'topics:Lebensmittel retten: So wirfst du weniger weg'
+    score: 0.55
+    keywords:
+    - Lebensmittel retten
+    - Reste verwerten
+    - Haltbarkeit prüfen
+  - topic: Strompreis-Anpassung im Sommer ausnutzen
+    pillar: strom-sparen
+    signal: niche_hook
+    source: topics:Strompreis-Anpassung im Sommer ausnutzen
+    score: 0.55
+    keywords:
+    - Strompreis
+    - Energiekosten
+    - Stromsparen
+  - topic: 'Zahnzusatzversicherung: Lohnt sich der Abschluss?'
+    pillar: versicherungen
+    signal: niche_hook
+    source: 'topics:Zahnzusatzversicherung: Lohnt sich der Abschluss?'
+    score: 0.55
+    keywords:
+    - Zahnzusatzversicherung
+    - Zahnarztkosten sparen
+    - Zahnersatz versichern
 live_web:
   enabled: false
   findings: []
