@@ -273,6 +273,46 @@ def tag_attributes(tag: str) -> dict:
     return attrs
 
 
+def frontmatter_scalar(frontmatter, key, section=None):
+    """Read a simple YAML frontmatter scalar with or without quotes.
+
+    Hugo accepts both forms. The layout audit must not treat quoting style as
+    proof that a cover is missing (WF-9FD5 / #1511). When ``section`` is
+    supplied, only inspect direct fields of that mapping, not similarly named
+    fields elsewhere in the document or in a nested child mapping.
+    """
+    indent = None
+    if section:
+        header = re.search(
+            rf"^{re.escape(section)}:\s*(?:#.*)?(?:\n|$)", frontmatter, re.M)
+        if not header:
+            return None
+        lines = []
+        for line in frontmatter[header.end():].splitlines():
+            if line.strip() and not line[0].isspace() and not line.lstrip().startswith("#"):
+                break
+            lines.append(line)
+        frontmatter = "\n".join(lines)
+        first_child = next((line for line in lines if line.strip() and
+                            not line.lstrip().startswith("#")), None)
+        if first_child is None:
+            return None
+        indent = re.match(r"^[ \t]+", first_child).group(0)
+    prefix = re.escape(indent) if indent is not None else r"\s*"
+    match = re.search(
+        rf"^{prefix}{re.escape(key)}:\s*(.*?)\s*$", frontmatter, re.M)
+    if not match:
+        return None
+    value = match.group(1).strip()
+    if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '\"'):
+        value = value[1:-1]
+        if match.group(1).strip().startswith("'"):
+            value = value.replace("''", "'")
+    else:
+        value = re.split(r"\s+#", value, maxsplit=1)[0].rstrip()
+    return value
+
+
 def check_alts():
     """Alt-Texte – am GEBAUTEN Stand gemessen, nicht am Frontmatter.
 
@@ -340,14 +380,15 @@ def check_alts():
         fm = text.split("---")[1] if text.startswith("---") else ""
         slug = os.path.basename(os.path.dirname(f))
         draft = bool(re.search(r"^draft:\s*true", fm, re.M))
-        has_cover = bool(re.search(r'image:\s*"images/covers/[^"]+"', fm))
-        alt = re.search(r'alt:\s*"([^"]*)"', fm)
+        cover_image = frontmatter_scalar(fm, "image", section="cover")
+        cover_alt = frontmatter_scalar(fm, "alt", section="cover")
+        has_cover = bool(cover_image and cover_image.startswith("images/covers/"))
         if not has_cover:
             if draft:
                 drafts_without_cover.append(slug)
             else:
                 problems.append((slug, "kein Cover (og:image/Share-Bild fehlt)"))
-        elif not alt or not alt.group(1).strip():
+        elif not cover_alt or not cover_alt.strip():
             problems.append((slug, "Cover ohne cover.alt"))
     if problems:
         WARN.append(f"Cover-Alt-Texte (Frontmatter): {len(problems)} Beitrag/"
