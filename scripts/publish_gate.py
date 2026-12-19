@@ -277,6 +277,53 @@ def fakten_befund_failures(candidates=None, *, queue_path=None, decisions_path=N
         return {}, f"Fachbefund-Ledger nicht beweisbar: {exc}", True
 
 
+def _versiegelter_review_takt(art, stichtag):
+    """Prüfqueue #826: F1-Takt eines versiegelten YMYL-Artikels.
+
+    Ein versiegelter Hochrisiko-Artikel bekommt von der Faktenfrische keinen
+    neuen `faktencheck`-Stempel mehr („Faktenfrische schreibt nicht – Review-
+    Termin gibt den Takt vor“, faktenfrische.py/#826). Das faktencheck-
+    Intervall würde dadurch dauerrot bleiben, obwohl die Fachfreigabe durch
+    die Wiedervorlage des Freigabeblocks gedeckt ist. Diese Funktion stellt
+    den einen fehlenden Fall her: bei Versiegelung ist der Takt die
+    `wiedervorlage` des `redaktionelle_pruefung`-Blocks.
+
+    Rückgabe: ``None``  – kein Versiegelten-Fall (rohe Intervall-Regel gilt),
+              ``"frisch"``  – Wiedervorlage noch nicht erreicht (F1 grün),
+              ``"faellig"`` – Wiedervorlage erreicht/überschritten (F1 rot).
+
+    Fail-closed: ohne lesbarer Datei, ohne echtes Siegel/status-Feld, ohne
+    Hochrisiko-Einstufung, ohne Wiedervorlage oder bei jedem Fehler gilt
+    weiterhin die rote faktencheck-Regel – im Zweifel blockiert, nie grün.
+    """
+    pfad = art.get("pfad") if isinstance(art, dict) else None
+    if not pfad:
+        return None
+    try:
+        skripte = os.path.join(BLOG_DIR, "scripts")
+        if skripte not in sys.path:
+            sys.path.insert(0, skripte)
+        import editorial_review_gate as erg
+        geschuetzt, grund = erg.automatic_write_protected_grund(pfad)
+        if not geschuetzt:
+            return None
+        if not (grund == "siegel" or str(grund).startswith("status:")):
+            return None  # datei_fehlt/unlesbar → rohe Regel (fail-closed)
+        fm, _, _ = erg.load_article(pfad)
+        if erg.inferred_risk(fm) != erg.RISK_HIGH:
+            return None
+        review = fm.get("redaktionelle_pruefung") or {}
+        # Review-Termin: SSOT-Feld `naechste_pruefung` (Freigabe-Block);
+        # `wiedervorlage` nur als Fallback für abweichende Schreibweisen.
+        wv = str(review.get("naechste_pruefung")
+                 or review.get("wiedervorlage") or "").strip()[:10]
+        if not wv:
+            return None  # ohne Review-Termin gilt fail-closed das Intervall
+        return "frisch" if datetime.date.fromisoformat(wv) > stichtag else "faellig"
+    except Exception:  # noqa: BLE001 – im Zweifel die rote Intervall-Regel
+        return None
+
+
 def faktenfrische_failures(candidates=None, stichtag=None):
     """Faktenstand der Veröffentlichungskandidaten fail-closed prüfen.
 
@@ -298,6 +345,13 @@ def faktenfrische_failures(candidates=None, stichtag=None):
     ein Werkzeugfehler – niemals ein grünes „keine Funde“. Kandidaten mit
     fehlendem oder überfälligem `faktencheck` bleiben als dokumentierter
     Review-Hold erhalten; der Inhalt wird nicht gelöscht.
+
+    PRÜFQUEUE #826 (versiegelte YMYL-Freigaben): Für Artikel mit gültigem
+    Siegel/status-Feld und Hochrisiko-Einstufung ist der `faktencheck`-Stempel
+    per Design unbewegbar (die Faktenfrische schreibt sie nicht). Hier gibt
+    deshalb der Review-Termin den Takt vor – die `wiedervorlage` des
+    Freigabeblocks. Ohne Wiedervorlage oder bei jedem Lesefehler gilt weiter
+    fail-closed die rohe Intervall-Regel (siehe ``_versiegelter_review_takt``).
     """
     try:
         sys.path.insert(0, os.path.join(BLOG_DIR, "scripts"))
@@ -319,6 +373,15 @@ def faktenfrische_failures(candidates=None, stichtag=None):
             gesehen.add(slug)
             status = faktenfrische.faelligkeit(art, cfg, stichtag)
             if status.get("faellig"):
+                takt = _versiegelter_review_takt(art, stichtag)
+                if takt == "frisch":
+                    continue
+                if takt == "faellig":
+                    failed[slug] = [
+                        "Versiegelte YMYL-Freigabe: Wiedervorlage überschritten "
+                        "– keine Veröffentlichung ohne aktuelle Fachprüfung"
+                    ]
+                    continue
                 failed[slug] = [
                     f"{status.get('grund', 'Faktencheck fällig')} "
                     "– keine Veröffentlichung ohne aktuellen Beleg"

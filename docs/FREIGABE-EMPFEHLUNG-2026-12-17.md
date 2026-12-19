@@ -5,7 +5,7 @@
 **Prüfmodus:** lokaler Build-, Gate- und Bestandslauf im Arbeitsbaum (Hugo 0.168.0, `release_scorecard.py --live --streng`, F4-Autopilot-Trockenlauf, Sitecheck, Lesbarkeits-Gate); **keine** Live-Abnahme des deployten Servers
 **Empfehlung:** **GESAMTFREIGABE: NO-GO** – mit klarem Staffelpfad zum GO (Abschnitt 5)
 **Freigabe-Hilfe:** vorbefüllte Entscheidungsvorlage für den Betreiber in Abschnitt 6
-**Stand:** Nachtrag 1 (P0-a-Ausführung durch die Agentur) in Abschnitt 7 – Live-Scorecard zwischenzeitlich **44 von 92 freigabe-reif, 42 blockiert**; die Messzahlen der Abschnitte 1–3 gelten bis zum Nachtrag weiterhin als Ausgangsstand.
+**Stand:** Nachtrag 1 (P0-a-Ausführung durch die Agentur) in Abschnitt 7 – Live-Scorecard zwischenzeitlich **44 von 92 freigabe-reif, 42 blockiert**; die Messzahlen der Abschnitte 1–3 gelten bis zum Nachtrag weiterhin als Ausgangsstand. **Nachtrag 2 (19.12.2026): KFZ-Editorial-Loop ausgeführt** – P0-a-Zeile für `2026-08-26-kfz-versicherung-…` auf **erledigt** gesetzt (Flesch 62,0 · Score 100 · 12.408 Zeichen · Neuversiegelung `e12915b6` · Scorecard **freigabe-reif**); Details in Abschnitt 7.
 
 > Diese Vorlage ist eine fachliche und technische Entscheidungshilfe, keine Rechtsberatung und keine Betreibererklärung. Sie enthält keine Freigabe im Namen von Frank Hartung. Die Unterschrift am Ende darf nur Frank nach Prüfung der bezeichneten Fassung leisten.
 
@@ -116,7 +116,7 @@ Trockenlauf `python3 scripts/f4_autopilot.py` am 17.12. (ohne KI-Schlüssel):
 
 | Live-Artikel | Blocker (ohne F4) | Schließweg | Effekt |
 |---|---|---|---|
-| `2026-08-26-kfz-versicherung-vergleich-…` | T1 Länge · T5 Flesch 51,5 | `check_length.py` · handwerkliche Politur ≥ 60 | **wird freigabe-reif** (kein F4, Siegel hoch vorhanden) |
+| `2026-08-26-kfz-versicherung-vergleich-…` | ~~T1 Länge · T5 Flesch 51,5~~ **erledigt** (Editorial-Loop 19.12.2026) | Loop ausgeführt + neu versiegelt: Länge 12.408 Zeichen · Flesch 62,0 · Score 100 · Siegel `e12915b6` · Gate `1 freigegeben · 0 blockiert` | **erledigt – KFZ ist freigabe-reif** (Scorecard-Live-Lauf 19.12.2026: alle 5 Checks ✅; Neuversiegelung wie angekündigt nach Loop) |
 | `2026-09-21-grundversorgung-strom-und-gas-…` | T5 Flesch 56,4 | handwerkliche Politur | **wird freigabe-reif** |
 | `2026-09-20-gasrechnung-senken-so-bereitest-…` | T5 Flesch 59,8 · RD1 Duplikat (0,87 zu heizkosten-senken) | Politur + Duplikat trennen | **wird freigabe-reif** |
 | `2026-11-01-flugverspaetung-…` | F1 46 Tage (YMYL 45) · revision überfällig | Faktenfrische-Lauf + Termin neu setzen | Kandidat für freigabe-reif |
@@ -298,7 +298,7 @@ gh run list --workflow=faktenfrische.yml --limit 15           # Tageslauf-Status
 | `2026-10-07-7-gewohnheiten-…` | zwei identische Schlüsselzeilen (R15) entfernt | T6 ✅ · Rest nur noch F4 (2) |
 | `2026-12-16-gaspreisgarantie-…` | T6: 11 R5-Satzgrenzen + 1 R17-Fix (`gas preisgarantie` → `Gaspreisgarantie`); RD2: Phrasen-Paar unter die Schwelle gebracht | T6 ✅ · RD2 ✅ · Rest nur noch F4 (4) |
 | `2026-10-28-oekostrom-…` | bewusst nicht bearbeitet (RD2-Schwelle nur durch Streichung ganzer Sätze revidierbar; F4 bleibt ohnehin) | bleibt blockiert (F4) |
-| `2026-08-26-kfz-versicherung-…` | **nicht bearbeitet – versiegelt** (`inhalt_sha256`, Siegel „hoch", Freigabe 21.11.); jede Textänderung bräche Siegel und Freigabevertrag (E17) | **Korrektur der P0-a-Tabelle:** „wird freigabe-reif" gilt nur nach Frank-Editorial-Loop + Neusiegelung → **Betreiberentscheidung** |
+| `2026-08-26-kfz-versicherung-…` | **nicht bearbeitet – versiegelt** (`inhalt_sha256`, Siegel „hoch", Freigabe 21.11.); jede Textänderung bräche Siegel und Freigabevertrag (E17) | **Korrektur der P0-a-Tabelle:** „wird freigabe-reif" gilt nur nach Frank-Editorial-Loop + Neusiegelung → **Betreiberentscheidung** → **ERLEDIGT 19.12.2026:** Betreiber-Loop freigegeben und ausgeführt (Schritt 2 Textarbeit: Flesch 51,5 → **62,0**, Score 75 → **100**, 6.850 → **12.408** Zeichen; Schritt 3 Neuversiegelung `e12915b6` + Audit; Schritt 4 Scorecard **freigabe-reif**, Akte/Ledger-Wache grün). Zahlenprotokoll, Quellen und Fachfreigabe vom 19.11./21.11. unangetastet. |
 
 ### 7.2 Messstand nach P0-a
 

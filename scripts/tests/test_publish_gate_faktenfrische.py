@@ -85,6 +85,81 @@ class FaktenfrischeCollectorTests(unittest.TestCase):
         self.assertIsNone(warning)
         self.assertFalse(tool_error)
 
+    def test_versiegelte_ymyl_folgt_review_termin(self):
+        """Prüfqueue #826: Bei Versiegelung ist die Wiedervorlage der Takt.
+
+        Der `faktencheck`-Stempel kann sich bei versiegelter YMYL-Freigabe
+        nicht mehr bewegen (die Faktenfrische schreibt sie nicht). Das
+        Intervall dürfte deshalb nie wieder grün werden – hier entscheidet
+        die `wiedervorlage` des Freigabeblocks: in der Zukunft grün, danach
+        rot mit Review-Grund.
+        """
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            pfad = Path(tmp) / "kfz" / "index.md"
+            pfad.parent.mkdir()
+            pfad.write_text(
+                "---\n"
+                "title: Kfz-Versicherung Vergleich\n"
+                "description: Tarife vergleichen\n"
+                "draft: false\n"
+                "redaktionelle_pruefung:\n"
+                "  status: freigegeben\n"
+                f"  inhalt_sha256: {'a1' * 32}\n"
+                "  wiedervorlage: '2027-01-05'\n"
+                "---\nText.\n",
+                encoding="utf-8",
+            )
+            # Im Fake-Module ist faktencheck 01.06.2026 stets fällig.
+            fake = self.fake_module([{
+                "slug": "kfz", "pfad": str(pfad),
+                "faktencheck": dt.date(2026, 6, 1),
+            }])
+
+            with patch.dict(sys.modules, {"faktenfrische": fake}):
+                failures, warning, tool_error = publish_gate.faktenfrische_failures(
+                    ["kfz"], stichtag=dt.date(2026, 12, 19))
+            self.assertFalse(tool_error)
+            self.assertIsNone(warning)
+            self.assertEqual(failures, {},
+                             "Wiedervorlage 2027-01-05 ist noch nicht erreicht")
+
+            with patch.dict(sys.modules, {"faktenfrische": fake}):
+                failures, warning, tool_error = publish_gate.faktenfrische_failures(
+                    ["kfz"], stichtag=dt.date(2027, 1, 6))
+            self.assertFalse(tool_error)
+            self.assertIn("kfz", failures)
+            self.assertIn("Wiedervorlage", failures["kfz"][0])
+
+    def test_versiegelt_ohne_wiedervorlage_bleibt_intervall_fail_closed(self):
+        """Ohne Review-Termin gilt fail-closed weiter das rohe Intervall."""
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            pfad = Path(tmp) / "kfz" / "index.md"
+            pfad.parent.mkdir()
+            pfad.write_text(
+                "---\n"
+                "title: Kfz-Versicherung Vergleich\n"
+                "description: Tarife vergleichen\n"
+                "draft: false\n"
+                "redaktionelle_pruefung:\n"
+                "  status: freigegeben\n"
+                f"  inhalt_sha256: {'b2' * 32}\n"
+                "---\nText.\n",
+                encoding="utf-8",
+            )
+            fake = self.fake_module([{
+                "slug": "kfz", "pfad": str(pfad),
+                "faktencheck": dt.date(2026, 6, 1),
+            }])
+            with patch.dict(sys.modules, {"faktenfrische": fake}):
+                failures, warning, tool_error = publish_gate.faktenfrische_failures(
+                    ["kfz"], stichtag=dt.date(2026, 12, 19))
+            self.assertFalse(tool_error)
+            self.assertIn("kfz", failures)
+
     def test_erfolgreiche_recherche_rearmt_nur_fakten_hold(self):
         import tempfile
 
