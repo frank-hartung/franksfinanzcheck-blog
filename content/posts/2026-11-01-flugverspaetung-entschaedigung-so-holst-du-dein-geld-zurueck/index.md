@@ -41,7 +41,7 @@ quellen:
     url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein/faq-zu-fluggastrechten-alles-wichtige-rund-ums-thema-39125"
     herausgeber: "Verbraucherzentrale"
     recherchiert_am: 2026-11-13
-faktencheck: 2026-11-01
+faktencheck: 2026-12-19
 kurzantwort: "Bei mindestens drei Stunden Verspätung am Endziel kann ein Anspruch auf Ausgleich bestehen. Je nach Strecke sind grundsätzlich 250, 400 oder 600 Euro pro Person vorgesehen; Kürzungen sind möglich. Voraussetzung ist, dass die EU-Fluggastrechte anwendbar sind und keine nachgewiesene Ausnahme greift. Die Forderung kannst du zunächst direkt bei der Airline stellen."
 ---
 

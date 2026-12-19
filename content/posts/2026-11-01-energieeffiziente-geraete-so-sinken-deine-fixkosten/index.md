@@ -37,7 +37,7 @@ quellen:
     titel: "Referenzseite bundesnetzagentur.de"
     url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     herausgeber: "Bundesnetzagentur"
-faktencheck: 2026-10-30
+faktencheck: 2026-12-19
 kurzantwort: "Energieeffiziente Geräte senken die laufenden Stromkosten deutlich gegenüber veralteten Dauerläufern im Haushalt. Durch den gezielten Austausch alter Stromfresser wie Kühl-Gefrier-Kombinationen lassen sich die monatlichen Fixkosten spürbar reduzieren."
 ---
 

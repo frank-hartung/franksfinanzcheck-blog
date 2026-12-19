@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check",
   "titel": "Standby Kosten senken: Die fiesesten Stromfresser im Check",
-  "erzeugt": "2026-12-14 21:15 UTC",
+  "erzeugt": "2026-12-19 10:16 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 24 Tagen (Intervall 45 Tage)",
-    "alter_tage": 24,
+    "grund": "frisch geprüft vor 5 Tagen (Intervall 45 Tage)",
+    "alter_tage": 5,
     "intervall": 45,
-    "frist": "2027-01-04",
-    "restlaufzeit": 21
+    "frist": "2027-01-28",
+    "restlaufzeit": 40
   },
   "geo": {
     "punkte": 5,
@@ -56,19 +56,6 @@
       "zitierbar": true
     },
     {
-      "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
-      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html",
-      "datum": "",
-      "quelle": "Bundesnetzagentur – Pressemitteilungen",
-      "kanal": "rss",
-      "auszug": "",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
-      "rang": 9,
-      "zitierbar": true
-    },
-    {
       "titel": "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün",
       "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen",
       "datum": "Thu, 29 Oct 2026",
@@ -80,62 +67,30 @@
       "herausgeber": "Verbraucherzentrale – Energie",
       "rang": 9,
       "zitierbar": true
-    },
-    {
-      "titel": "Sammelklage gegen Extraenergie erfolgreich",
-      "url": "https://www.vzbv.de/urteile/sammelklage-gegen-extraenergie-erfolgreich",
-      "datum": "Tue, 06 Oct 2026",
-      "quelle": "Verbraucherzentrale – Energie",
-      "kanal": "rss",
-      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Hamm hat der Sammelklage des Verbraucherzentrale Bundesverbands gegen die ExtraEnergie GmbH im Wesentlichen stattgegeben. Das Gericht bestätigt damit, dass mehrere Preiserhöhungen unzulässig waren, die ExtraEnergie 2022 vorgenommen hat.  &amp;amp;lt;/p&amp;amp;gt;",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Verbraucherzentrale – Energie",
-      "rang": 9,
-      "zitierbar": true
-    },
-    {
-      "titel": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
-      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
-      "datum": "",
-      "quelle": "Bundesnetzagentur – Pressemitteilungen",
-      "kanal": "rss",
-      "auszug": "",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
-      "rang": 9,
-      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Ratgeber versäumt die essenzielle Unterscheidung zwischen Grundversorgung und Sonderverträgen, obwohl laut vzbv 49 % der Haushalte diesen preisrelevanten Unterschied nicht kennen.",
-      "stelle": "Prüfe, ob dein Anbieter noch zu deinem optimierten Verbrauch passt.",
-      "beleg": ""
-    },
-    {
-      "typ": "praezision",
-      "text": "Der Fokus auf Kündigungsfristen ist unzureichend; Verbraucher müssen die Anbieterstabilität prüfen, da selbst 10-jährige Preisgarantien bei plötzlichem Lieferstopp (Fall 'grüüün') wertlos sind.",
-      "stelle": "Kündigungsfenster sichern: Stromverträge haben oft lange Laufzeiten oder kurze Kündigungsfristen.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Es fehlt der Hinweis auf die rechtliche Prüfung von Preiserhöhungen; erfolgreiche Sammelklagen gegen Anbieter wie ExtraEnergie belegen, dass Erhöhungen oft unzulässig sind.",
+      "text": "Der Ratgeber lässt die für den Preisvergleich essenzielle Unterscheidung zwischen Grundversorgung und Sonderverträgen aus, die laut Gutachten 49 % der Haushalte nicht bekannt ist.",
       "stelle": "Ein systematischer Check der Energieverträge ergänzt die technische Ersparnis ideal.",
       "beleg": ""
     },
     {
       "typ": "praezision",
-      "text": "Das Versprechen, die 'besten Tarife' zu finden, ist ohne Nennung von Auswahlkriterien und Marktabdeckung unpräzise, da Portale nur eine Selektion und nicht den Gesamtmarkt abbilden.",
-      "stelle": "Die besten Tarife findest du über unseren Partner-Vergleich: Jetzt Stromtarife vergleichen",
+      "text": "Die Empfehlung zum Anbieterwechsel ignoriert das Risiko kurzfristiger Lieferstopps trotz Preisgarantien, was aktuell Gegenstand von Sammelklage-Prüfungen gegen Anbieter wie grüüün ist.",
+      "stelle": "Verpasse nicht den Moment, in dem du zu einem günstigeren Anbieter wechseln kannst. Das ist oft der größte Hebel bei den Fixkosten.",
       "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Es fehlt der Hinweis auf die Bundesnetzagentur als zuständige Aufsichtsbehörde für den Energiemarkt, die den regulatorischen Rahmen für Unternehmen und Technik setzt.",
+      "stelle": "Es gibt EU-Verordnungen für den Standby-Verbrauch neuer Geräte.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     }
   ],
   "fehler": [],
-  "fassung_sha256": "db1d1bee3efd873502d35504d7ce62d768fc1ecc6a2732cd759b022a02d58341",
+  "fassung_sha256": "25926702f7730cdeb917d4f9ff99e313a738409b093cae7b746189e908d19abe",
   "text_sha256": "deb751480c512576c186378ccd9deae8723d20d4c0300af8f9f22f88a8b6b8dd",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

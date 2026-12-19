@@ -32,7 +32,7 @@ quellen:
     titel: "Reise & Mobilität"
     url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     herausgeber: "Verbraucherzentrale"
-faktencheck: 2026-11-17
+faktencheck: 2026-12-19
 kurzantwort: "Am Mietwagenschalter musst du sofort die vereinbarte Kaution (z. B. 200 €), die Tankregel (voll‑zu‑voll oder Voll‑zurück) und den Schadenstatus prüfen. Dokumentiere alle bestehenden Kratzer oder Dellen schriftlich und fotografisch, bevor du das Fahrzeug übergibst. Nimm den Rückgabe‑Beleg mit, er dient als Nachweis für die einwandfreie Rückgabe."
 ---
 

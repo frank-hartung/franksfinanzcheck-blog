@@ -164,7 +164,7 @@ Nicht überall ist jede Technik verfügbar. In Städten hast du oft die Wahl zwi
 
 Kabel-Internet bietet oft sehr hohe Geschwindigkeiten im Download. Aber der Upload ist im Verhältnis dazu oft schwächer.
 
-Glasfaser ist die Zukunftstechnik. Du erhältst die stabilsten Leitungen und symmetrische Geschwindigkeiten. DSL ist der bewährte Standard über die Telefonleitung.
+Glasfaser ist die Zukunftstechnik. Du erhältst die stabilsten Leitungen und symmetrische Geschwindigkeiten. DSL ist ein bewährter Standard über die Telefonleitung; das ist ein Beispiel.
 
  Ein 1.000 Mbit/s Anschluss klingt toll; das ist ein Modellwert. Er kostet aber auch viel Geld. Wenn du nur surfst und ab und zu einen Film schaust, reicht eine 50er oder 100er Leitung völlig aus. Spare dir das Geld für Bandbreite, die du nie ausnutzt.
 

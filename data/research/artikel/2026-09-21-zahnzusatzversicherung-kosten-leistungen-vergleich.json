@@ -1,16 +1,16 @@
 {
   "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
   "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
-  "erzeugt": "2026-12-18 10:45 UTC",
+  "erzeugt": "2026-12-19 10:16 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 49,
+    "grund": "50 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 50,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": -4
+    "restlaufzeit": -5
   },
   "geo": {
     "punkte": 6,
@@ -69,20 +69,26 @@
   ],
   "befunde": [
     {
+      "typ": "luecke",
+      "text": "Der konkrete Festzuschuss von 230 € wird als Marktfakt ohne Nennung des zugrunde liegenden Befundes oder einer behördlichen Quelle angeführt.",
+      "stelle": "Festzuschuss der Kasse | 230 €",
+      "beleg": ""
+    },
+    {
       "typ": "praezision",
-      "text": "Die Bewertung als 'stärkster Tarif' ist ein Superlativ ohne messbare Datenbasis oder Verweis auf eine eigene Messung.",
-      "stelle": "Der billigste Tarif ist oft nicht der stärkste Tarif.",
-      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+      "text": "Die Einstufung als 'gute Tarife' erfolgt ohne messbare Datenbasis oder Verweis auf eine spezifische Untersuchungsmethodik.",
+      "stelle": "Gute Zahnzusatz-Tarife leisten oft 80 % bis 100 % – aber nur unter passenden Bedingungen.",
+      "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Der Artikel verschweigt kollektive Rechtsschutzmöglichkeiten (Sammelklagen) gegen Versicherer bei unzulässigen Praktiken.",
-      "stelle": "Fehler 4: Gesundheitsfragen zu locker behandeln",
+      "text": "Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (BaFin) für private Zusatzversicherungen, der für die Einordnung der Leistungsversprechen wesentlich ist.",
+      "stelle": "Genau deshalb ist die Zahnzusatzversicherung für viele gesetzlich Versicherte kein Nischenthema, sondern ein echter Kostenpuffer.",
       "beleg": ""
     }
   ],
   "fehler": [],
   "fassung_sha256": "be8cbc10793cc27787b31ea7ad74a931e06f5655aa5729c94c0a5c46f68caa24",
   "text_sha256": "741866853b6bd9ca3697ee5415b607ad556a0b456a7e5238d9ff770bf23436d8",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 3 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 2 Befund(e) ohne belegbaren Textanker verworfen"
 }

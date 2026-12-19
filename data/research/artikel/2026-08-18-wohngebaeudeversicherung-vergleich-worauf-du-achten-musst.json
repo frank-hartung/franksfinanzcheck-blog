@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
   "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
-  "erzeugt": "2026-12-18 10:45 UTC",
+  "erzeugt": "2026-12-19 10:16 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 49,
+    "grund": "50 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 50,
     "intervall": 45,
     "frist": "2026-12-14",
-    "restlaufzeit": -4
+    "restlaufzeit": -5
   },
   "geo": {
     "punkte": 6,
@@ -70,25 +70,31 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes. Laut VZBV sind rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren wie Hochwasser und Starkregen versichert.",
+      "text": "Es fehlt die Einordnung der Marktsituation: Rund acht Millionen Wohngebäude in Deutschland sind aktuell nicht gegen Hochwasser oder Starkregen versichert.",
       "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen; der VZBV verweist auf die im Koalitionsvertrag angekündigte Weiterentwicklung der Elementarschadenversicherung.",
-      "stelle": "Elementarschutz ist oft ein extra Baustein.",
+      "text": "Der Artikel nennt die Klimakrise nicht als zentralen Treiber für das wachsende finanzielle Risiko durch zunehmendes Extremwetter.",
+      "stelle": "Warum Elementarschutz heute so wichtig ist?",
       "beleg": ""
     },
     {
       "typ": "praezision",
-      "text": "Die Begründung für das Risiko bleibt vage. Die Fundstelle präzisiert, dass das finanzielle Risiko für Eigentümer durch die Klimakrise und die Zunahme von Extremwetter konkret wächst.",
-      "stelle": "Genau deshalb sollte Elementarschutz nicht als Luxus wirken, sondern als nüchterne Risiko-Frage.",
-      "beleg": ""
+      "text": "Die Bewertung 'fair' ist ein Superlativ ohne messbare Daten; der Schutzmechanismus (Verzicht auf Leistungskürzung) muss konkret benannt werden.",
+      "stelle": "Gute Tarife regeln grobe Fahrlässigkeit fair.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Empfehlung des 'soliden Mitteltarifs' ist ein Pauschalurteil ohne Datengrundlage oder eigene Messung.",
+      "stelle": "Häufig ist es der solide Mitteltarif mit guten Klauseln.",
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     }
   ],
   "fehler": [],
   "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
   "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }
