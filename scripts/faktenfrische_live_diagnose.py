@@ -48,6 +48,20 @@ def _probe_body(ziel: int = 17000) -> str:
 def diagnose(cfg):
     """Gibt nur feste Statusklassen/HTTP-Codes aus, nie Antwort oder Secrets."""
     results = []
+    # Leseweg: Crawl4AI (Apache-2.0) ist Stufe 1, Jina Reader die
+    # Rückfallebene (PR #1609). Beide Zustände sind „ok“ – der Kettenabruf
+    # unten liefert das eigentliche Ergebnis. Der aktive Weg geht als
+    # reine Informationszeile in Log/Annotation, ohne die RC-Logik zu
+    # berühren („ok“ bleibt „ok“, gleich welcher Weg installiert ist).
+    try:
+        import werkbank_adapters as _wa
+        weg = 'crawl4ai' if _wa._modul_da('crawl4ai') else 'jina-rueckfall'
+    except Exception:
+        weg = 'jina-rueckfall'
+    results.append(('leser', 'ok'))
+    print(f'Leseweg: {weg}')
+    if os.environ.get('GITHUB_ACTIONS') == 'true':
+        print(f'::notice title=Faktenfrische-Leseweg::{weg}')
     try:
         with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
             hit, error = ff.sammle_web(URL, ['strom'], 1800)
@@ -114,7 +128,7 @@ def main():
         # Blob-Hosts für Logs nicht erreichbar sind. Nur feste Statuswerte;
         # keine Antworttexte, Auszüge, URLs oder Schlüssel.
         if os.environ.get('GITHUB_ACTIONS') == 'true':
-            safe_name = name if name in ('jina', 'modell', 'gemini', 'groq', 'nvidia', 'cloudflare') else 'anbieter'
+            safe_name = name if name in ('jina', 'leser', 'modell', 'gemini', 'groq', 'nvidia', 'cloudflare') else 'anbieter'
             safe_result = result if re.fullmatch(r'ok|fehlgeschlagen|kein-anbieter-konfiguriert|konfiguration-fehler|HTTP [1-5][0-9]{2}', result) else 'fehlgeschlagen'
             print(f'::notice title=Faktenfrische-Livediagnose::{safe_name}: {safe_result}')
     print('Nur Transportdiagnose; keine redaktionelle Prüfung und keine Veröffentlichung.')
