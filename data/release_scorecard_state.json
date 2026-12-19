@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T20:11:21Z",
+  "generated_at": "2026-12-19T22:18:56Z",
   "modus": "kandidaten",
-  "commit": "6f05f0a0f644ffec8850b368590b5b8e228c6606",
+  "commit": "85b0cc49f2fce91936e5ebac3ae139bdc00266b1",
   "kapazitaet": {
     "stichtag": "2026-12-19",
     "basis": "2026-12-19",
@@ -731,7 +731,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": {
