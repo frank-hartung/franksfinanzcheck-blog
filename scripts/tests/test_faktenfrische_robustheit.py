@@ -60,6 +60,28 @@ class FaktenfrischeRobustheit(unittest.TestCase):
         self.assertIsNone(treffer)
         self.assertIn('401', fehler)
 
+    def test_crawl4ai_stufe_geht_vor_jina(self):
+        """Crawl4AI (Apache-2.0) ist Stufe 1; ohne Ausfall wird Jina nicht gerufen."""
+        import werkbank_adapters as wa
+        with patch.object(wa, '_modul_da', return_value=True), \
+                patch.object(wa, '_lies_crawl4ai',
+                            return_value={self.url: {'text': 'Crawl4AI-Stromtext', 'weg': 'crawl4ai'}}), \
+                patch.object(ff, '_abruf_mit_kurzretry',
+                            side_effect=AssertionError('Jina darf nicht gerufen werden')):
+            treffer, fehler = ff.sammle_web(self.url, ['strom'], 1800)
+        self.assertIsNone(fehler)
+        self.assertIn('Crawl4AI-Stromtext', treffer['auszug'])
+
+    def test_crawl4ai_ausfall_faellt_auf_jina_zurueck(self):
+        """Fällt Crawl4AI aus (Vertrag B3), übernimmt Jina Reader – ohne Fehler."""
+        import werkbank_adapters as wa
+        with patch.object(wa, '_modul_da', return_value=True), \
+                patch.object(wa, '_lies_crawl4ai', side_effect=RuntimeError('Browser weg')), \
+                patch.object(ff, '_abruf_mit_kurzretry', return_value='Jina-Text Strom.'.encode()):
+            treffer, fehler = ff.sammle_web(self.url, ['strom'], 1800)
+        self.assertIsNone(fehler)
+        self.assertIn('Jina-Text', treffer['auszug'])
+
     def test_source_limit_and_allowlist(self):
         cfg = dict(self.cfg, budget={'max_quellen_frontmatter': 0})
         self.assertEqual(ff.quellen_aus_dossier(self.dossier, cfg), [])

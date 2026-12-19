@@ -237,7 +237,9 @@ def _sammle_web_crawl4ai(url: str, max_zeichen: int, timeout: int) -> dict | Non
     except Exception as exc:  # noqa: BLE001
         print(f"⚠ Crawl4AI für {url} gescheitert ({type(exc).__name__}) – Jina übernimmt.")
         return None
-    text = (ergebnis.get(url) or {}).get("text", "")
+    # Umleitungen ändern die Antwort-URL; dann greift der erste Treffer.
+    eintrag = ergebnis.get(url) or (next(iter(ergebnis.values())) if ergebnis else None) or {}
+    text = eintrag.get("text", "")
     if not text.strip():
         return None
     return {"url": url, "auszug": text[:max_zeichen], "quelle": "Web (Crawl4AI)"}
