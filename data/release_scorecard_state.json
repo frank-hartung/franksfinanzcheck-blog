@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T17:58:45Z",
+  "generated_at": "2026-12-19T20:11:21Z",
   "modus": "kandidaten",
-  "commit": "ebdf628c9bef09cd119aac46095984f53056a871",
+  "commit": "6f05f0a0f644ffec8850b368590b5b8e228c6606",
   "kapazitaet": {
     "stichtag": "2026-12-19",
     "basis": "2026-12-19",
@@ -186,14 +186,12 @@
       "entscheidung": "auto",
       "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
       "artikel": [
-        "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
         "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
-        "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
         "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
         "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege"
       ],
-      "anzahl": 6
+      "anzahl": 4
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -207,28 +205,6 @@
         "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
       ],
       "anzahl": 3
-    },
-    {
-      "check": "T1-zeichenlaenge",
-      "dimension": "technik",
-      "wirkung": "blockiert",
-      "entscheidung": "auto",
-      "quelle": "scripts/check_length.py (via publish_gate.check_length_failures)",
-      "artikel": [
-        "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen"
-      ],
-      "anzahl": 1
-    },
-    {
-      "check": "T5-lesbarkeit",
-      "dimension": "technik",
-      "wirkung": "blockiert",
-      "entscheidung": "auto",
-      "quelle": "scripts/readability_check.py (via publish_gate.readability_failures)",
-      "artikel": [
-        "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen"
-      ],
-      "anzahl": 1
     }
   ],
   "befundlage": {
@@ -530,12 +506,6 @@
       "siegel_drift": "unverändert",
       "checks": [
         {
-          "check": "F1-faktenfrische",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "50 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
-        },
-        {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
@@ -747,13 +717,13 @@
       ]
     },
     "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen": {
-      "sha256": "39908d52f45324e39d3302e7aaf0bba67868c4601750c6d3e8287ace015226e7",
-      "urteil": "blockiert",
+      "sha256": "70c3179042442ba66668aa7f5430b9c9af9aabf0037f0d504b4f82b1595d9271",
+      "urteil": "freigabe-reif",
       "risikoklasse": "hoch",
       "dimensionen": {
-        "technik": "blockiert",
+        "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -761,27 +731,8 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F1-faktenfrische",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
-        },
-        {
-          "check": "T1-zeichenlaenge",
-          "dimension": "technik",
-          "wirkung": "blockiert",
-          "detail": "Zeichenlänge zu-kurz/zu-lang (check_length.py)"
-        },
-        {
-          "check": "T5-lesbarkeit",
-          "dimension": "technik",
-          "wirkung": "blockiert",
-          "detail": "Flesch 51.5 (Mindestwert 60) – ein Artikel unter dieser Schwelle zieht den Bestands-Durchschnitt nach unten (#585)"
-        }
-      ]
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": []
     },
     "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": {
       "sha256": "13567b2b131584702656f58c813bb18fd85c4c8ee819e72b7fd5338ee43d4259",
