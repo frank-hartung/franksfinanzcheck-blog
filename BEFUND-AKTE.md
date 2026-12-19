@@ -745,7 +745,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1c16fbf05dbe78d0d01
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 542cf25eca2a7b674283 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck` · **LIVE** · Risikoklasse standard · 3 Befund(e)
+### `2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck` · **LIVE** (blockiert) · Risikoklasse standard · 3 Befund(e)
 
 Datei: `content/posts/2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck/index.md`
 
