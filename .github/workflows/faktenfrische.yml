@@ -103,6 +103,15 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r requirements-ci.txt
+      - name: Crawl4AI-Leseweg optional installieren (Vertrag B2)
+        run: |
+          # Damit die Diagnose denselben Leseweg sieht wie der Recherche-Job:
+          # Crawl4AI (Apache-2.0) primär, Jina Reader Rückfallebene.
+          python3 -m pip install -q --disable-pip-version-check \
+            -r requirements-werkbank.txt || \
+            echo "::warning::Crawl4AI nicht installiert – Jina-Rückfall aktiv."
+          python3 -m playwright install --with-deps chromium || \
+            echo "::warning::Chromium fehlt – Crawl4AI fällt auf Jina zurück."
       - name: Leser und konfigurierte Modellanbieter prüfen (ohne Schreiben)
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}

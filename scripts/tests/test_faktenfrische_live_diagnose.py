@@ -16,7 +16,7 @@ class DiagnoseTest(unittest.TestCase):
              patch.object(diag.ff, 'verfuegbare_anbieter', return_value=['gemini', 'groq']), \
              patch.object(diag.ff, 'claude_fachpruefung', side_effect=[([], [], 'geprüft (gemini:m)'), ([], [], 'Fehler: groq/m: HTTP 401')]):
             result, rc = diag.diagnose({})
-        self.assertEqual(result, [('jina', 'ok'), ('gemini', 'ok'), ('groq', 'HTTP 401')])
+        self.assertEqual(result, [('leser', 'ok'), ('jina', 'ok'), ('gemini', 'ok'), ('groq', 'HTTP 401')])
         self.assertEqual(rc, 1)
 
     def test_fehler_und_inhalt_werden_nicht_ausgegeben(self):
@@ -24,7 +24,7 @@ class DiagnoseTest(unittest.TestCase):
              patch.object(diag.ff, 'verfuegbare_anbieter', return_value=['gemini']), \
              patch.object(diag.ff, 'claude_fachpruefung', side_effect=RuntimeError('secret')):
             result, rc = diag.diagnose({})
-        self.assertEqual(result, [('jina', 'fehlgeschlagen'), ('gemini', 'fehlgeschlagen')])
+        self.assertEqual(result, [('leser', 'ok'), ('jina', 'fehlgeschlagen'), ('gemini', 'fehlgeschlagen')])
         self.assertEqual(rc, 1)
         self.assertNotIn('secret', str(result))
 
@@ -32,7 +32,7 @@ class DiagnoseTest(unittest.TestCase):
         with patch.object(diag.ff, 'sammle_web', return_value=(None, 'Jina HTTP Error 401: Unauthorized')), \
              patch.object(diag.ff, 'verfuegbare_anbieter', return_value=[]):
             result, rc = diag.diagnose({})
-        self.assertEqual(result, [('jina', 'HTTP 401'), ('modell', 'kein-anbieter-konfiguriert')])
+        self.assertEqual(result, [('leser', 'ok'), ('jina', 'HTTP 401'), ('modell', 'kein-anbieter-konfiguriert')])
         self.assertEqual(rc, 1)
 
     def test_ungueltige_oder_verworfene_antwort_ist_nicht_erfolg(self):
