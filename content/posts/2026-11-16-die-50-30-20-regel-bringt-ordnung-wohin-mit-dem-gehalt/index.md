@@ -4,8 +4,9 @@ description: "Wohin mit dem gehalt: Teile dein Gehalt erst nach Abzug unvermeidb
 kurzantwort: "Die Methode teilt das Geld in drei klare Bereiche auf: Fixkosten, Wünsche und Sparen. Ein automatisiertes System hilft dabei, das geld einteilen lernen dauerhaft umzusetzen. Regelmäßige Vertragschecks senken die Fixlast und erhöhen den Spielraum für Wünsche."
 date: 2026-12-18T11:38:04Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-12-18T12:38:44Z
-cadence_grund: "faktenfrische: 12ff62c054eda9f6fab8 (luecke): Faustregel: Wenn deine Fixkosten dauerhaft mehr als 60 % deines Nettoeinkommens fressen, besteht dringender Handlungsbedarf bei dei…"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-19 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Budget planen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
@@ -33,7 +34,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: dfc496f42fdbf21a8b4ab765b1903f0d005377b75997361a02e326d8bb91d5b1
     geprueft_am: 2026-11-17
-faktencheck: 2026-12-18
+faktencheck: 2026-12-19
 quellen:
   - id: "Q1"
     titel: "Referenzseite bundesbank.de"

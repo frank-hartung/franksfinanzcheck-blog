@@ -4,8 +4,9 @@ description: Steigende Energiekosten belasten das Budget. Erfahre, wie eine Gas 
 kurzantwort: Eine Preisgarantie schützt oft nur vor Schwankungen beim Energiepreis, nicht vor Steuern oder staatlichen Umlagen; das ist ein Modellwert. Die frühzeitige Prüfung der Vertragslaufzeiten verhindert teure Verlängerungen in der Grundversorgung.
 date: 2026-12-18T07:41:58Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-12-18T07:42:53Z
-cadence_grund: "faktenfrische: 0be3f99f1ec296ac6803 (luecke): Der Artikel verschweigt das Risiko einer plötzlichen Einstellung der Belieferung trotz Preisgarantie, wie der aktuelle Fall des Anb…"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-19 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Heizkosten senken", "Gastarif wechseln", "Gasrechnung prüfen", "Stromkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
@@ -33,7 +34,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 8b0f8dbfbf8513e7bfa4741bb22f28e9df6dec7b7d055689935b5c1abadc3d09
     geprueft_am: 2026-12-02
-faktencheck: 2026-12-17
+faktencheck: 2026-12-19
 ---
 
 Der Brief vom Anbieter liegt auf dem Tisch. Meist verheißt die Post im Herbst nichts Gutes. Viele Haushalte erleben nun das gleiche Bild. Die monatlichen Raten steigen oder eine hohe Nachzahlung steht an.

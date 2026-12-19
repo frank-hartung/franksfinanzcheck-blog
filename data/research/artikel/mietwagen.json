@@ -1,16 +1,16 @@
 {
   "slug": "mietwagen",
   "titel": "Mietwagen & Reisen: Der große Ratgeber zum Geld sparen",
-  "erzeugt": "2026-11-19 13:51 UTC",
+  "erzeugt": "2026-12-19 15:25 UTC",
   "faellig": {
-    "faellig": false,
-    "prio": 9,
+    "faellig": true,
+    "prio": 1,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
-    "alter_tage": 23,
+    "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 30,
     "intervall": 30,
-    "frist": "2026-11-26",
-    "restlaufzeit": 7
+    "frist": "2026-12-19",
+    "restlaufzeit": 0
   },
   "geo": {
     "punkte": 5,
@@ -35,19 +35,32 @@
       "datum": "",
       "quelle": "verbraucherzentrale.de",
       "kanal": "web",
-      "auszug": "Title: Reise & Mobilität\n\nURL Source: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet\n\nMarkdown Content:\n[Direkt zum Inhalt](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)\n\n*   [Preise, Tarife, Anbieterwechsel](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel) \n    *   [Strom sparen](https://www.verbraucherzentrale.de/wissen/energie/strom-sparen) \n    *   [Heizen und Warmwasser](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser) \n    *   [Energetische Sanierung](https://www.verbraucherzentrale.de/wissen/energie/energetische-sanierung) \n    *   [Erneuerbare Energien](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien) \n    *   [Förderprogramme](https://www.verbraucherzentrale.de/wissen/energie/foerderprogramme) \n    *   [E-Mobilität](https://www.verbraucherzentrale.de/wissen/energie/emobilitaet) \n    *   [Probleme mit Verträgen und Rechnungen](https://www.verbraucherzentrale.de/wissen/energie/probleme-mit-vertraegen-und-rechnungen)\n\n*   [Reise](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet)\n\n## [Reise](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet)\n\n*   [Urlaub buchen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen) \n    *   [Hotels und Ferienhäuser](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/hotels-und-ferienhaeuser) \n    *   [Unterwegs sein](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein) \n    *   [E-Mobilität](https://www.verbraucherzentrale.de/wissen/energie/emobilitaet)\n\n### [Reise-Spezial: Urlaub](https://www.verbraucherzentrale.de/reisespezial-tipps-fuer-urlauber)\n\nFlug- oder Reisedaten geändert? Rechte für Urlaub...\n\n### [Musterbriefe](https://www.verbraucherzen",
-      "score": 1,
+      "auszug": "[ Direkt zum Inhalt ](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)\n#  Reise & Mobilität \nStreik am Flughafen, Kakerlaken in der Unterkunft, im Ausland zum Arzt, Kreditkarte gestohlen: Die Verbraucherzentralen informieren über Rechte und Pflichten bei Widrigkeiten im Urlaub.\n### [Urlaub buchen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen)\nUrlaub sicher buchen und Kostenfallen vermeiden: Die Verbraucherzentrale informiert über Pauschalreisen, Stornierungen, Reiseportale und Ihre Rechte bei Problemen. Erfahren Sie, worauf Sie bei der Urlaubsbuchung achten sollten und wie Sie Ärger und Zusatzkosten vermeiden können.\n### [Hotels und Ferienhäuser](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/hotels-und-ferienhaeuser)\nHotels und Ferienwohnungen sicher buchen: Die Verbraucherzentrale informiert über Buchungsportale, Stornierungen, versteckte Kosten und Mängel bei Unterkünften. Erfahren Sie, welche Rechte Sie haben und wie Sie Probleme bei Hotels und Ferienhäusern vermeiden können.\n### [Unterwegs sein](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein)\nSicher und informiert unterwegs: Die Verbraucherzentrale informiert über Bahnreisen, Flugrechte, Auto, Bus und Mobilität im Alltag. Erfahren Sie, welche Rechte Sie bei Verspätungen und Problemen haben und wie Sie stressfrei und kostengünstig unterwegs sind.\n### [E-Mobilität](https://www.verbraucherzentrale.de/wissen/energie/emobilitaet)\nE-Mobilität verständlich erklärt: Die Verbraucherzentrale informiert über Elektroautos, Ladeinfrastruktur, Reichweite, Kosten und Fördermöglichkeiten. Erfahren Sie, wie Sie den Umstieg auf Elektromobilität planen, worauf Sie beim Laden achten sollten und wie Sie im Alltag effizient und klimafreundlich unt",
+      "score": 2,
       "belegfaehig": true,
       "herausgeber": "Verbraucherzentrale",
       "rang": 2,
       "zitierbar": false
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Echte Kreditkarte ... mit mindestens 1.000 € bis 1.500 € freiem Limit wird verlangt.",
+      "stelle": "* **Kreditkarte mit ausreichendem Verfügungsrahmen:** Für die Mietwagenkaution wird vor Ort fast immer eine echte Kreditkarte auf den Namen des Hauptfahrers verlangt.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Mietwagen ist der Teil der Reise, an dem aus 29 €/Tag 79 €/Tag werden, wenn du unvorbereitet ankommst.",
+      "stelle": "Der Mietwagen ist der Teil der Reise, an dem aus 29 €/Tag 79 € werden, wenn du unvorbereitet ankommst.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+    }
+  ],
   "fehler": [
-    "Verbraucherzentrale – Reise: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
+    "Verbraucherzentrale – Reise: Abruf fehlgeschlagen (<urlopen error DNS-Aufloesung fehlgeschlagen fuer www.vzbv.de: [Errno -2] Name or service not known>)"
   ],
   "fassung_sha256": "e1af3a523f9a86400f7284a81ed15c4947051702b636cae0e1b9a24524e064f8",
   "text_sha256": "43cfd1496eadc8fdd8cefd3404f694dc4355161faa2ae79fe08f32bf856da253",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 5 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
 }

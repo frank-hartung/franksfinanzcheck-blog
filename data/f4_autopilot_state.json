@@ -106,11 +106,11 @@
    "zuletzt": "2026-12-09"
   },
   "78969434dfaab5679386": {
-   "fassung": "527946525361c23484ec618825e434fe670b09c5865259331309e6f3342eaf6b",
+   "fassung": "542486853e1da96533534d91ce9293193afed03872dce7a1f636c0b971f7200f",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
    "slug": "2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet",
    "versuche": 1,
-   "zuletzt": "2026-12-16"
+   "zuletzt": "2026-12-19"
   },
   "7da9383cbc6a45e1a3ac": {
    "fassung": "ed61e1f53fb6f86b287382d1039d94baa373bc6229ec7c974361cadf2215be94",
@@ -224,13 +224,6 @@
    "versuche": 1,
    "zuletzt": "2026-12-16"
   },
-  "f229e8455cc020e41f6d": {
-   "fassung": "527946525361c23484ec618825e434fe670b09c5865259331309e6f3342eaf6b",
-   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
-   "slug": "2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet",
-   "versuche": 1,
-   "zuletzt": "2026-12-16"
-  },
   "fb21e86bf29ede217351": {
    "fassung": "e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
@@ -240,14 +233,14 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-18",
-  "artikel_geaendert": 5,
-  "erledigt": 16,
-  "geprueft": 427,
-  "korrigiert": 11,
-  "offen": 399,
-  "offen_nachher": 442,
-  "offen_vorher": 451,
+  "am": "2026-12-19",
+  "artikel_geaendert": 1,
+  "erledigt": 20,
+  "geprueft": 575,
+  "korrigiert": 3,
+  "offen": 551,
+  "offen_nachher": 578,
+  "offen_vorher": 601,
   "unklar": 1
  },
  "schema": 1

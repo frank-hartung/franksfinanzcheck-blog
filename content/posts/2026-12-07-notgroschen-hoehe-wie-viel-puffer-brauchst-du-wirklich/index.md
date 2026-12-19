@@ -4,8 +4,9 @@ description: Wie findest du die ideale Notgroschen Höhe? Wir berechnen dein Not
 kurzantwort: Die pauschale Empfehlung von drei Monatsgehältern dient nur als grobe Orientierung und passt selten exakt auf jede Lebenssituation. Nutze deine monatlichen Fixkosten statt deines Nettoeinkommens als Grundlage für die Kalkulation deines Puffers.
 date: 2026-12-18T11:38:04Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-12-18T12:38:44Z
-cadence_grund: "faktenfrische: 867189db96f7f3f0b59b (luecke): Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität der Institute…"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-19 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
@@ -33,7 +34,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 5296eb0851a99befc3f5b2c744e51afa836bc6e84dc3d97e8ace170b851eabd2
     geprueft_am: 2026-12-07
-faktencheck: 2026-12-17
+faktencheck: 2026-12-19
 quellen:
   - id: "Q1"
     titel: "EZB verlängert Übergangsregelung, der zufolge Banken Ratings verwenden dürfen, die Annahmen über implizite staatliche Unterstützung enthalte"

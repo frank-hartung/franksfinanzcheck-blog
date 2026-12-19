@@ -1,11 +1,11 @@
 # Faktenfrische: Handytarif vergleichen 2026: So sparst du bei Allnet-Flats
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-17 11:14 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-19 15:25 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats/index.md`
 - **Themenwelt:** internet-dsl
-- **Fälligkeit:** frisch geprüft vor 10 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 2 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Handytarif vergleichen, Allnet Flat, 5G Tarif, Günstiger Handytarif, Handyvertrag wechseln, Handytarif vergleichen 2026, Handytarif, vergleichen, DSL, Glasfaser, Router, Mobilfunk
 - **Kanäle:** rss:heise online, web:bundesnetzagentur.de
@@ -17,25 +17,22 @@
 - ✅ belegfähig · Herausgeber: Bundesnetzagentur
 - Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>
 
-> 1.   [Homepage](https://www.bundesnetzagentur.de/DE/Home/home_node.html "Zur Startseite")
-> 2.   [Fachthemen](https://www.bundesnetzagentur.de/DE/Themen/start.html "Themen")
-> 3.   [UntermenuOeffnen](javascript:void(0))[Energie](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html "Energie")**Telekom­munikation**[Digitales](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/start.html "Alle Fachthemen rund um Digitales")[Post](https://www.bundesnetzagentur.de/DE/Fachthemen/Post/start.html "Post")[Eisenbahnen](https://www.bundesnetzagentur.de/DE/Fachthemen/Eisenbahnen
-
-### heise+ | Wie Mehrfamilienhäuser mit Glasfaser ausgestattet werden sollen
-
-- ✅ belegfähig · Herausgeber: heise online · 2026-12-16T17:30
-- Quelle: <https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus>
-
-> Die Glasfaser zieht zunehmend in ganze Wohnblöcke ein. Damit rückt die DSL-Abschaltung immer näher – und die des TV-Kabels gleich mit.
+> Navigation und Service
+> _Springe direkt zu:_
+> 
+> ## Aktuelles
+> [Stellungnahmen und Interessensbekundungen zur Anhörung](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Vorhaben/start.html "Anhörung Vergleichsinstrumente") hinsichtlich unabhängiger Vergleichsinstrumente im Telekommunikations- und Energiesektor
+> [ Breitbandversorgung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)
+> [ Kupfer-Glas-Migration ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)
+> [ Funk und Frequenzen ](https://www.bundesnetzage
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Der für den Mobilfunkmarkt und den Anbieterwechsel relevante Regulierungsrahmen (Bundesnetzagentur) wird nicht explizit als zuständige Instanz benannt. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
-- **luecke** – Der Spar-Tipp zu DSL-Tarifen ignoriert die technologische Entwicklung; laut Fachmedien rückt die DSL-Abschaltung zugunsten von Glasfaser bereits näher. (Beleg: <https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus>)
-- **praezision** – Die Anzahl der Netzbetreiber ist ein Marktfakt ohne Beleg; die Übersicht der Bundesnetzagentur führt die Marktakteure nicht namentlich auf. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
-- **luecke** – Die Angabe zur kostenlosen Rufnummernmitnahme erfolgt ohne den erforderlichen Behördenbezug zur Bundesnetzagentur oder die Nennung der gesetzlichen Norm. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
+- **luecke** – Seit Ende 2021 ist die Mitnahme der Nummer zu einem neuen Anbieter für dich kostenlos. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
+- **luecke** – Die Preise für den Funk sinken stetig. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
+- **luecke** – Im Jahr 2026 ist das Netz in ganz Deutschland sehr weit ausgebaut; das ist ein Modellwert. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
 
 ## Offene GEO-Punkte
 

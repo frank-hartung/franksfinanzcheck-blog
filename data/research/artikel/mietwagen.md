@@ -1,11 +1,11 @@
 # Faktenfrische: Mietwagen & Reisen: Der große Ratgeber zum Geld sparen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-19 13:51 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-19 15:25 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/pillar/mietwagen/index.md`
 - **Themenwelt:** mietwagen
-- **Fälligkeit:** frisch geprüft vor 23 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **Fälligkeit:** 30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Mietwagen buchen, Mietwagen günstig, Mietwagen Fallen, Flüge sparen, Urlaubskasse aufbessern, Mietwagen, Kaution, Selbstbeteiligung, Reise, Reisen, große, Ratgeber
 - **Kanäle:** rss:Verbraucherzentrale – Reise, web:verbraucherzentrale.de
@@ -17,23 +17,18 @@
 - ✅ belegfähig · Herausgeber: Verbraucherzentrale
 - Quelle: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>
 
-> Title: Reise & Mobilität
-> 
-> URL Source: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet
-> 
-> Markdown Content:
-> [Direkt zum Inhalt](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)
-> 
-> *   [Preise, Tarife, Anbieterwechsel](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel) 
->     *   [Strom sparen](https://www.verbraucherzentrale.de/wissen/energie/strom-sparen) 
->     *   [Heizen und Warmwasser](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser) 
->     *   [Energetische Sanierung](https://www.verbraucherzentrale.de/wissen/e
+> [ Direkt zum Inhalt ](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)
+> #  Reise & Mobilität 
+> Streik am Flughafen, Kakerlaken in der Unterkunft, im Ausland zum Arzt, Kreditkarte gestohlen: Die Verbraucherzentralen informieren über Rechte und Pflichten bei Widrigkeiten im Urlaub.
+> ### [Urlaub buchen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen)
+> Urlaub sicher buchen und Kostenfallen vermeiden: Die Verbraucherzentrale informiert über Pauschalreisen, Stornierungen, Reiseportale und Ihre Rechte bei Problemen. Erfahren Sie, worauf Sie bei der Urlaub
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 5 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Echte Kreditkarte ... mit mindestens 1.000 € bis 1.500 € freiem Limit wird verlangt. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Der Mietwagen ist der Teil der Reise, an dem aus 29 €/Tag 79 €/Tag werden, wenn du unvorbereitet ankommst. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
 
 ## Offene GEO-Punkte
 
@@ -41,4 +36,4 @@ _Keine Befunde gemeldet; Prüfstatus siehe oben._
 
 ## Kanal-Störungen
 
-- Verbraucherzentrale – Reise: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
+- Verbraucherzentrale – Reise: Abruf fehlgeschlagen (<urlopen error DNS-Aufloesung fehlgeschlagen fuer www.vzbv.de: [Errno -2] Name or service not known>)
