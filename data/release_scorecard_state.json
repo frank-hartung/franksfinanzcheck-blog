@@ -1,54 +1,36 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T10:43:29Z",
-  "modus": "live",
-  "commit": "eacf0439d54995815af04ed2ca8eb3519c57daf6",
+  "generated_at": "2026-12-19T10:56:17Z",
+  "modus": "kandidaten",
+  "commit": "a5ed7111f1d1b22053aef7c63b09fb9986784147",
   "kapazitaet": {
     "stichtag": "2026-12-19",
     "basis": "2026-12-19",
     "projiziert": false,
     "artikel": 176,
-    "faellig": 25,
-    "ueberfaellig": 12,
+    "faellig": 21,
+    "ueberfaellig": 8,
     "ueberfaellig_max_tage": 5,
     "naechste_frist": {
       "slug": "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
       "frist": "2026-12-20",
       "restlaufzeit": 1
     },
-    "budget": 23,
+    "budget": 21,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 23.0,
+    "kapazitaet_je_tag": 21.0,
     "bedarf_je_tag": 4.233,
     "bedarf_je_woche": 29.6,
-    "deckung_prozent": 543.3,
+    "deckung_prozent": 496.1,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
-    "abbau_tage": 1,
-    "verletzungen_alt": 12,
-    "verletzungen_neu": 2,
+    "abbau_tage": 0,
+    "verletzungen_alt": 8,
+    "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
     "verletzungen": [
-      {
-        "slug": "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
-        "titel": "Kreditkarte vergleichen: Kostenlos und sicher zahlen",
-        "frist": "2026-12-19",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
-        "titel": "Flugvergleich im Winter: So findest du echte Billigflüge",
-        "frist": "2026-12-19",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": false,
-        "folgeprüfung": false
-      },
       {
         "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
         "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
@@ -120,64 +102,28 @@
         "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-21-mietwagen-fallen-im-urlaub-vermeiden",
-        "titel": "Mietwagen-Fallen im Urlaub vermeiden",
-        "frist": "2026-12-17",
-        "tag": "2026-12-19",
-        "tage_zu_spaet": 2,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden",
-        "titel": "Kostenloses Girokonto ohne Gebühren finden",
-        "frist": "2026-12-15",
-        "tag": "2026-12-19",
-        "tage_zu_spaet": 4,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
-        "titel": "Energieeffiziente Geräte: So sinken deine Fixkosten",
-        "frist": "2026-12-14",
-        "tag": "2026-12-19",
-        "tage_zu_spaet": 5,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
-        "titel": "Flugverspätung: Wann kommt eine Entschädigung infrage?",
-        "frist": "2026-12-16",
-        "tag": "2026-12-19",
-        "tage_zu_spaet": 3,
-        "vorher_faellig": true,
-        "folgeprüfung": false
       }
     ],
     "offen_im_horizont": 176,
-    "puenktlich": false,
+    "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
       "bis": "2027-04-18",
       "tage": 120,
-      "weg_frei": false,
-      "erstverletzung": "2026-12-20",
-      "erstverletzung_seite": "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
-      "erstverletzung_frist": "2026-12-19",
-      "verletzungen": 2,
-      "seiten": 2,
-      "rueckstand_verletzungen": 12
+      "weg_frei": true,
+      "erstverletzung": null,
+      "erstverletzung_seite": null,
+      "erstverletzung_frist": null,
+      "verletzungen": 0,
+      "seiten": 0,
+      "rueckstand_verletzungen": 8
     },
     "sockel": 12,
-    "empfohlenes_budget": 23,
-    "empfehlung_erreicht": false,
+    "empfohlenes_budget": 21,
+    "empfehlung_erreicht": true,
     "hartes_limit": 23,
-    "spitze_geprueft": 49
+    "spitze_geprueft": 51
   },
   "ursachen": [
     {
@@ -192,13 +138,10 @@
         "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
         "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
         "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
-        "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren",
         "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
-        "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
         "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
         "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
-        "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen",
         "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt",
         "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
         "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
@@ -207,7 +150,6 @@
         "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
         "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug",
         "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
-        "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist",
         "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden",
         "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
         "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
@@ -216,8 +158,6 @@
         "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
         "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung",
         "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen",
-        "2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken",
-        "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck",
         "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
         "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt",
         "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
@@ -229,12 +169,13 @@
         "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar",
         "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem",
         "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
+        "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
         "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
         "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
         "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
       ],
-      "anzahl": 46
+      "anzahl": 41
     },
     {
       "check": "F1-faktenfrische",
@@ -248,25 +189,9 @@
         "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
         "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
         "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
-        "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
-        "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
-        "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
+        "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege"
       ],
-      "anzahl": 8
-    },
-    {
-      "check": "T1w-zeichenlaenge-optimum",
-      "dimension": "technik",
-      "wirkung": "warnung",
-      "entscheidung": "auto",
-      "quelle": "scripts/check_length.py (Status unter-/ueber-optimum)",
-      "artikel": [
-        "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
-        "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
-        "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
-        "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
-      ],
-      "anzahl": 4
+      "anzahl": 6
     },
     {
       "check": "T5-lesbarkeit",
@@ -281,6 +206,19 @@
         "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig"
       ],
       "anzahl": 4
+    },
+    {
+      "check": "T1w-zeichenlaenge-optimum",
+      "dimension": "technik",
+      "wirkung": "warnung",
+      "entscheidung": "auto",
+      "quelle": "scripts/check_length.py (Status unter-/ueber-optimum)",
+      "artikel": [
+        "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
+        "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
+        "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
+      ],
+      "anzahl": 3
     },
     {
       "check": "RD1-duplikate",
@@ -342,59 +280,54 @@
     }
   ],
   "befundlage": {
-    "offen": 520,
-    "seiten": 108,
-    "live_befunde": 172,
-    "live_seiten": 46,
-    "ueberholt": 272,
-    "ohne_fassung": 15,
+    "offen": 505,
+    "seiten": 102,
+    "live_befunde": 128,
+    "live_seiten": 41,
+    "ueberholt": 223,
+    "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 50,
     "frist_tage": 14,
-    "ueber_frist": 255,
+    "ueber_frist": 208,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
-      "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 4,
+      "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
       "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 6,
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 2,
       "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 1,
-      "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren": 5,
-      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 21,
-      "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": 9,
+      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 25,
       "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 4,
       "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 3,
-      "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 11,
-      "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen": 5,
+      "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 2,
       "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": 1,
       "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": 2,
       "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": 3,
       "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": 1,
       "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": 1,
-      "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser": 5,
+      "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser": 2,
       "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug": 2,
       "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro": 1,
-      "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": 1,
-      "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": 3,
+      "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": 1,
       "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": 1,
       "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 7,
-      "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": 4,
+      "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": 2,
       "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": 2,
       "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": 2,
-      "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": 2,
+      "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": 1,
       "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen": 2,
-      "2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken": 1,
-      "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck": 2,
-      "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt": 3,
+      "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt": 1,
       "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt": 1,
       "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": 2,
-      "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": 7,
+      "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": 1,
       "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": 3,
       "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": 1,
       "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": 2,
-      "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 4,
+      "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 1,
       "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": 12,
       "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": 2,
-      "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 5,
+      "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 8,
+      "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": 3,
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 5,
       "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3,
       "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": 3,
@@ -467,7 +400,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "1d4095501e717fb30d7b (luecke): Der Hinweis auf einen „Wochenend‑Effekt“ bei Devisenkursen wird ohne Quellenangabe gemacht.; 77520584b5afd8ebd7f7 (luecke): Es wird angegeben, dass der Kurs am Automaten häufig über dem Referenzkurs der Bank liegt, jedoch fehlt ein Beleg dafür.; a3be3d50280d4fe0a1d8 (luecke): Der Artikel behauptet, dass der Betreiber des Automaten ein eigenes Entgelt verlangt, ohne d"
+          "detail": "1d4095501e717fb30d7b (luecke): Der Hinweis auf einen „Wochenend‑Effekt“ bei Devisenkursen wird ohne Quellenangabe gemacht."
         }
       ]
     },
@@ -609,12 +542,12 @@
     },
     "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren": {
       "sha256": "8f3daf47a3fb269aed79b26fba2f8156eb66103aa664f52e567ea774b979a34d",
-      "urteil": "blockiert",
+      "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -623,14 +556,7 @@
       },
       "naechste_pruefung": "2027-01-01",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "1dbeb2f8c51e78d11d49 (luecke): Behauptung, dass klassische Filialbanken jährlich 150 € bis 250 € an reinen Gebühren kosten, ist unbelegt.; 33e736ac6afe996b491a (luecke): Behauptung, dass Echtzeit‑Überweisungen bei kostenlosen Konten generell gebührenfrei sind, fehlt jede Quelle.; 96b7b7768d402884810c (luecke): Aussage, dass Einlagen bis 100.000 € durch die deutsche Einlagensicherung geschützt sind"
-        }
-      ]
+      "checks": []
     },
     "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": {
       "sha256": "9078e2412b494d3fb25cc238e1f644c508156cb2674d18f798b3df516e77c6dc",
@@ -744,12 +670,12 @@
     },
     "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": {
       "sha256": "8efeac7446dfe392b98c2c9cc4b462f6ee563ca36e40dd4cffc4843a16d7a7a2",
-      "urteil": "blockiert",
+      "urteil": "warnung",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "warnung",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -759,12 +685,6 @@
       "naechste_pruefung": "2026-12-29",
       "siegel_drift": "unverändert",
       "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "0051151e6c46f4c2bdb3 (luecke): Der Artikel nennt eine Kautionshöhe von 900 € bis 2.500 €, ohne dass die Verbraucherzentrale diese Spanne angibt.; 0790f52160dfaa819917 (luecke): Die angegebene Ersparnis von 145 € bei einer einwöchigen Anmietung ist nicht durch Zahlen der Verbraucherzentrale gedeckt.; 53c3fde8e986e6560890 (luecke): Die Behauptung, dass Flughafen‑Mietstationen 15 %‑25 % teurer sind, "
-        },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
@@ -955,18 +875,18 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "14a502160c6c539cc949 (praezision): Bei Kostensteigerungen wird nur zur Nachfrage geraten; aktuelle Urteile zeigen jedoch, dass Preiserhöhungen (wie bei ExtraEnergie) unzulässig sein können und rechtlich angefochten werden sollten.; 278d89267d9122a1e9d8 (luecke): Angaben zu gesetzlichen Vorgaben für Warmwassertemperaturen zur Vermeidung von Legionellen werden nicht durch die bereitgestellten Quelle"
+          "detail": "7efbcd7a4275fe1577bb (luecke): Verweise auf die Verbraucherzentrale (Tipps zum Heizkosten sparen, Heizung optimieren) können nicht mit den angegebenen Fundstellen belegt werden.; 955e7ce750cd60cbfb4c (praezision): Die Annahme einer stabilen Tarifbasis ist riskant, da Anbieter trotz langjähriger Preisgarantien die Belieferung kurzfristig einstellen können, was Sammelklagen der VZBV nach sich zieht."
         }
       ]
     },
     "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen": {
       "sha256": "3a40030cafd103ad8ff0bacfd796b73381762e2f280d78e54585f10b4ef2f673",
-      "urteil": "blockiert",
+      "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -975,14 +895,7 @@
       },
       "naechste_pruefung": "2027-01-05",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "1cc830a25d3ae505dd0e (praezision): Die Frist von acht Wochen gilt für autorisierte Lastschriften (ohne Angabe von Gründen). Bei unautorisierten Lastschriften (ohne Mandat) beträgt die gesetzliche Frist zur Rückgabe 13 Monate.; 32f827af8f4695488e97 (praezision): Banken dürfen vom Zahler (Kontoinhaber) in der Regel kein Entgelt für eine Rücklastschrift verlangen, die mangels Deckung oder wegen eines"
-        }
-      ]
+      "checks": []
     },
     "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": {
       "sha256": "5b07db18d71740a0ccb4a61e0729d00e244531b02f8a5d94a605cdae25dd6e25",
@@ -1312,7 +1225,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "7a87eaaa2b863ba8cc46 (luecke): Ein relevanter regulatorischer Rahmen (z. B. Vorgaben der Bundesnetzagentur oder BDEW) wird nicht genannt, obwohl die Fundstelle darauf hinweist, dass solche Vorgaben existieren.; 9d67a5e6bd11212c7c1e (praezision): Die Aussage, dass bestimmte Gerätegruppen (TV‑Ecke, Homeoffice, alte Audio‑Technik) zuerst zu senken „lohnt“, wird ohne messbare Daten oder Vergleichskrit"
+          "detail": "9d67a5e6bd11212c7c1e (praezision): Die Aussage, dass bestimmte Gerätegruppen (TV‑Ecke, Homeoffice, alte Audio‑Technik) zuerst zu senken „lohnt“, wird ohne messbare Daten oder Vergleichskriterien gemacht.; a7f69a854430d62a4a3e (luecke): Die Empfehlung, dass ein günstigerer Arbeitspreis der zweite wichtigste Hebel sei, fehlt jede Quelle oder regulatorische Einordnung."
         }
       ]
     },
@@ -1356,7 +1269,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "RD1-duplikate",
@@ -1424,12 +1337,12 @@
     },
     "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": {
       "sha256": "35394a97e447450c0311bf67bec80b7d3f4b11c84e457db01fba7e53a60052af",
-      "urteil": "blockiert",
+      "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1438,14 +1351,7 @@
       },
       "naechste_pruefung": "2027-01-07",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "5c096f87730532352820 (luecke): Gesetze nennen konkrete Auszahlungsfristen im Einlagensicherungsfall."
-        }
-      ]
+      "checks": []
     },
     "2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert": {
       "sha256": "1a10d28b2299b364768d5e2d0517ff28b970f33fa6c2f56e75d67c4417b66ecf",
@@ -1504,7 +1410,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "06bc5a6bc11098317697 (luecke): Keine Quelle für Umrechnungsfaktor von Kubikmetern in Kilowattstunden angegeben.; 471944cae24a034c7c00 (luecke): Keine Quelle für Aufbewahrungsfrist von drei Jahren angegeben.; 780af701a2eaa465d46a (luecke): Behauptung, dass die meisten Versorger Selbstablesungen außerhalb des Fensters akzeptieren, fehlt belegt."
+          "detail": "780af701a2eaa465d46a (luecke): Behauptung, dass die meisten Versorger Selbstablesungen außerhalb des Fensters akzeptieren, fehlt belegt."
         }
       ]
     },
@@ -1663,7 +1569,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "02441382ad867abc6391 (luecke): Die Nebenkostenvorauszahlung wird als feste Größe behandelt. Sie ist eine Prognose. Am Ende des Jahres wird abgerechnet, und die Abweichung kann in beide Richtungen gehen.; 42ccdfc1be1b43090a40 (luecke): Ein niedriger Startpreis mit teurem Gerät und hoher Folgegebühr ist über 24 Monate nicht günstiger als ein höherer Preis ohne Zusatzkosten; das ist ein Modellwert.; "
+          "detail": "a67440a0785b3016ff83 (praezision): Ein Wechsel ist heute meist in wenigen Wochen erledigt.; c92de62eaad3f27928c1 (luecke): Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kannst du mit einem Monat Vorlauf aussteigen."
         }
       ]
     },
@@ -1682,7 +1588,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1762,7 +1668,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "26b1c694d76bcc7af50f (luecke): Der Ratgeber versäumt es, den für den Verbraucherschutz zentralen Regulierungsrahmen der 'Unternehmenspflichten' zu nennen, den die Bundesnetzagentur explizit als Fachthema führt.; 9593e535bce55f4283e6 (praezision): Die Empfehlung zum Preisvergleich lässt den aktuellen Marktdruck (sinkende Umsätze bei O2) außer Acht, der für die Verhandlung von Rückholangeboten bei K"
+          "detail": "9593e535bce55f4283e6 (praezision): Die Empfehlung zum Preisvergleich lässt den aktuellen Marktdruck (sinkende Umsätze bei O2) außer Acht, der für die Verhandlung von Rückholangeboten bei Kündigung entscheidend sein kann."
         }
       ]
     },
@@ -1793,12 +1699,12 @@
     },
     "2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken": {
       "sha256": "b76cfc38bbb54957ba0fdffd4f2e26e147b60394b53d27017040399b58041cda",
-      "urteil": "blockiert",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1807,23 +1713,16 @@
       },
       "naechste_pruefung": "2026-12-31",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "a10511ed618384aa7b88 (luecke): Der Artikel nennt keine regulatorischen Vorgaben oder Zertifizierungen (z. B. CE‑Kennzeichnung, Sicherheitsanforderungen) für Smart‑Home‑Geräte, obwohl solche Vorgaben von der Bundesnetzagentur beschrieben werden."
-        }
-      ]
+      "checks": []
     },
     "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck": {
       "sha256": "cb633bfdfa4b3a15f3098680605d9369965ef6e49e0c581b00ce5eb24f53ee1d",
-      "urteil": "blockiert",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1832,14 +1731,7 @@
       },
       "naechste_pruefung": "2027-01-02",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "a74029dd4e284794d697 (luecke): Eine separate Meldung beim Netzbetreiber ist im Standardfall nicht mehr nötig.; c45ea4bb1a6f2330679a (luecke): Keine bundesweite Zuschusspflicht: Zuschüsse kommen, wenn überhaupt, von Städten, Gemeinden oder Ländern."
-        }
-      ]
+      "checks": []
     },
     "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt": {
       "sha256": "b04d73f056485171eb59d2710336c548d869aa898b99e3afd429fb54b536a6a6",
@@ -1862,7 +1754,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "4d0125136c5b940946e4 (luecke): Lichtsteuerung: Bedarfssteuerung – 2 bis 5 % des Stromverbrauchs.; 7aeb2098034d16a46885 (luecke): Anbieter locken mit Neukundenboni, die nach der üblichen Erstlaufzeit entfallen; danach steigt der Arbeitspreis massiv an.; ea97b5dd6695de127fd2 (luecke): Heizungssteuerung: Smarte Thermostate können Heizkosten einsparen. Die Spanne von 10 bis 25 % ist ein Beispielwert a"
+          "detail": "4d0125136c5b940946e4 (luecke): Lichtsteuerung: Bedarfssteuerung – 2 bis 5 % des Stromverbrauchs."
         }
       ]
     },
@@ -1991,7 +1883,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "34e4bb2acfa235699da5 (luecke): Der Artikel erwähnt keinen regulatorischen Rahmen (z. B. Bundesnetzagentur) obwohl diese Institution für Strom‑ und Gasmärkte zuständig ist.; 42b9d842341d892d42d0 (luecke): Angaben zu staatlichen Zuschüssen (bis zu 70 %) und deren Auswirkung auf den Eigenanteil fehlen eine Quellenangabe.; 5c63bac8285f4680dae4 (luecke): Staatliche Zuschüsse senken deinen Eigenanteil i"
+          "detail": "5c63bac8285f4680dae4 (luecke): Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 %"
         }
       ]
     },
@@ -2158,7 +2050,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "381dd90113dd1ee72f39 (praezision): Das Versprechen, 'alle Gebühren' auf Portalen zu sehen, ist ohne Messgröße unpräzise, da Portale systembedingt nur eine Marktauswahl zeigen.; 4483a81dd1c292034cd0 (praezision): Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ ohne messbare Daten oder konkrete Preisbeispiele.; 6f4b591e9cadb27adf49 (luecke): Bei der Erwähnung von Stornierun"
+          "detail": "cf60024b74a5e86b50c0 (luecke): Die statistische Aussage zur Preisgünstigkeit von Dienstag und Mittwoch ist eine Marktprognose ohne Beleg in der genannten Quelle."
         }
       ]
     },
@@ -2219,7 +2111,7 @@
       ]
     },
     "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": {
-      "sha256": "9417b0021dc3367f75044f941ff19229863b2450c4ed39858c51d3fb3976bea7",
+      "sha256": "835ef6ba0c109f1185e6b3957435187d64a0728081ecf379f960c7f9cfb522bc",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2230,27 +2122,21 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-14",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-02-02",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
-        {
-          "check": "F1-faktenfrische",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "50 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
-        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "44f5c5a9286b731dc6f3 (luecke): Seit 2021 gibt es eine neue Skala von A bis G; alte Bezeichnungen wie A+++ wurden abgeschafft.; 473ba166be861aa018e8 (praezision): Die besten Tarife findest du über unseren Partner‑Vergleich.; 567db5c17f67e9e010a9 (luecke): Der Strompreis liegt bei 0,40 € pro kWh.; cf3382a7c7895a57c72f (luecke): Ein alter Kühlschrank verbraucht 350 kWh pro Jahr, ein neues Gerät der K"
+          "detail": "1c16fbf05dbe78d0d01d (luecke): Die Modellrechnung nutzt 0,40 €/kWh als Basis; die als Beleg angeführte Seite der Bundesnetzagentur ist eine reine Themenübersicht ohne die erforderlichen Marktdaten oder Referenzpreise.; 44f5c5a9286b731dc6f3 (luecke): Seit 2021 gibt es eine neue Skala von A bis G; alte Bezeichnungen wie A+++ wurden abgeschafft.; 473ba166be861aa018e8 (praezision): Die besten Tarife f"
         }
       ]
     },
     "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": {
-      "sha256": "3fc6fdbf58e951cd43c0140da495220c267b0f2201be589dea75acfaf8a7c71d",
+      "sha256": "6aac424a739b40d591d5e98a953fbd7d17ef3cc445f7181e0fbf5695e6c60afd",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2261,16 +2147,16 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-16",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-02-02",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
-          "check": "F1-faktenfrische",
+          "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "13324b72be7ab565816f (luecke): Ab drei Stunden Verspannung am Endziel kann ein Anspruch auf Ausgleich bestehen; das ist ein Modellwert.; b447cbb719ea82e21b45 (luecke): Schlichtungsstelle Reise & Verkehr bzw. Schlichtungsstelle Luftverkehr beim Bundesamt für Justiz sind zuständig.; c46e3ad3642e88b45deb (luecke): Du hast in Deutschland drei Jahre Zeit für die Forderung."
         },
         {
           "check": "T1w-zeichenlaenge-optimum",
