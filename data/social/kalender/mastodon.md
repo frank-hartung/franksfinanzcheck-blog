@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 19.12.2026 11:53 (Europe/Berlin)  
+> Automatisch aktualisiert: 19.12.2026 16:56 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -34,7 +34,7 @@
 ### Mi, 30. Dezember 2026
 - **07:30** ⏳ Gasabschlag berechnen: So prüfst du den monatlichen Betrag — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/
-- **11:30** ⏳ Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich — _nutzen_ · Evergreen  
+- **07:30** ⏳ Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss/
 ### Fr, 01. Januar 2027
 - **07:30** ⏳ Weihnachten Budget planen: Geschenke und Feiertage — _nutzen_ · Evergreen  
