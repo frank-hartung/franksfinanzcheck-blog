@@ -215,6 +215,19 @@ exec "{real_git}" "$@"
 
 
 class WorkflowTests(unittest.TestCase):
+    def test_faktenlauf_und_aktennachlauf_teilen_schreibsperre(self):
+        import yaml
+        loader = yaml.BaseLoader
+        akten_workflow = yaml.load(
+            (ROOT / '.github/workflows/befund-akte-nachziehen.yml')
+            .read_text(encoding='utf-8'), Loader=loader)
+        fakten_workflow = yaml.load(
+            (ROOT / '.github/workflows/faktenfrische.yml')
+            .read_text(encoding='utf-8'), Loader=loader)
+        self.assertEqual(akten_workflow['concurrency']['group'],
+                         fakten_workflow['concurrency']['group'],
+                         'Beide Workflows schreiben dieselben Befunddateien')
+
     def test_zeitlauf_und_sicherer_sync_sind_verdrahtet(self):
         import yaml
         workflow = yaml.load((ROOT / '.github/workflows/befund-akte-nachziehen.yml')
