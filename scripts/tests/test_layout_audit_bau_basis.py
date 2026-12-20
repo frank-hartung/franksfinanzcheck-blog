@@ -257,5 +257,149 @@ class BrowserVorpruefungTests(_Basis):
         self.assertIn('"selftest":"ok"', lauf.stdout)
 
 
+
+
+class CoverFrontmatterTests(_Basis):
+    """#1514: Semantik prüfen, nicht die zufällige YAML-Schreibweise."""
+
+    def post(self, fm: str, body: str = "") -> None:
+        path = self.tmp / "content/posts/beispiel/index.md"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(f"---\n{fm}\n---\n{body}", encoding="utf-8")
+
+    def covers(self, original: bool = True, variants: bool = True) -> None:
+        root = self.tmp / "static/images/covers"
+        paths = ["beispiel.jpg"] if original else []
+        if variants:
+            paths += [f"{fmt}/{size}beispiel.{fmt}"
+                      for fmt in ("webp", "avif")
+                      for size in ("", "360/", "480/", "620/", "720/")]
+        for rel in paths:
+            path = root / rel
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.touch()
+
+    def reset(self):
+        for bucket in (la.CRITICAL, la.WARN, la.OK):
+            bucket.clear()
+
+    def test_zitatstile_und_flow_mapping_sind_gleichwertig(self):
+        self.covers()
+        covers = [
+            f"cover:\n  image: {q}images/covers/beispiel.jpg{q}\n"
+            f"  alt: {q}Ein Auto auf der Straße{q}"
+            for q in ('"', "'", "")
+        ] + [
+            "cover: {image: images/covers/beispiel.jpg, alt: Ein Auto auf der Straße}",
+            "cover:\n  image: images/covers/beispiel.jpg # Kommentar\n"
+            "  alt: >-\n    Ein Auto auf\n    der Straße",
+            'cover:\n  image: "images/covers/beispiel.jpg"\n'
+            r'  alt: "Ein Auto mit \"Kfz\"-Police"',
+        ]
+        for fm in covers:
+            with self.subTest(fm=fm):
+                self.reset()
+                self.post("draft: false\n" + fm)
+                la.check_covers()
+                la.check_alts()
+                self.assertEqual(la.CRITICAL, [])
+                self.assertEqual(la.WARN, [])
+
+    def test_fehlendes_original_wird_in_jedem_zitatstil_erkannt(self):
+        for q in ('"', "'", ""):
+            with self.subTest(quote=q):
+                self.reset()
+                self.post(f"cover:\n  image: {q}images/covers/beispiel.jpg{q}")
+                la.check_covers()
+                self.assertIn("Original fehlt", "\n".join(la.CRITICAL))
+
+    def test_fehlende_varianten_auch_beim_externen_buildpfad(self):
+        self.covers(variants=False)
+        self.post("cover:\n  image: images/covers/beispiel.jpg")
+        # LAYOUT_BASE_DIR darf außerhalb des Source-Repos liegen.
+        la.BASE = str(self.tmp / "separater-build/public")
+        la.check_covers()
+        self.assertNotIn("Original fehlt", "\n".join(la.CRITICAL))
+        details = [line for line in la.CRITICAL if "fehlt" in line]
+        self.assertEqual(len(details), 10)  # WebP/AVIF, je Original + 4 Größen
+
+    def test_body_und_fremde_felder_sind_keine_cover_metadaten(self):
+        self.post('quellen:\n  image: "images/covers/falsch.jpg"\n  alt: "Falsch"',
+                  'cover:\n  image: "images/covers/body.jpg"\n  alt: "Body"')
+        la.check_covers()
+        la.check_alts()
+        self.assertEqual(la.CRITICAL, [])
+        self.assertIn("kein cover.image im Frontmatter", "\n".join(la.WARN))
+        self.assertNotIn("og:image/Share-Bild fehlt", "\n".join(la.WARN))
+
+    def test_alt_muss_unter_cover_stehen_und_nichtleer_sein(self):
+        for alt in ('', '  alt: ""', "  alt: '   '", "  alt:"):
+            with self.subTest(alt=alt):
+                self.reset()
+                self.post('alt: "Falsche Ebene"\ncover:\n'
+                          '  image: images/covers/beispiel.jpg\n' + alt)
+                la.check_alts()
+                self.assertIn("Cover ohne cover.alt", "\n".join(la.WARN))
+
+    def test_entwurf_ohne_cover_ist_weiterhin_kein_befund(self):
+        self.post("draft: true")
+        la.check_alts()
+        self.assertEqual(la.WARN, [])
+        self.assertIn("1 Entwurf/Entwürfe", "\n".join(la.OK))
+
+    def test_trenner_im_wert_crlf_und_bom(self):
+        self.covers()
+        self.post('title: "Vorher---Nachher"\ncover:\n'
+                  '  image: images/covers/beispiel.jpg\n  alt: Ein Auto')
+        path = self.tmp / "content/posts/beispiel/index.md"
+        text = path.read_text(encoding="utf-8")
+        path.write_bytes(("\ufeff" + text.replace("\n", "\r\n")).encode("utf-8"))
+        la.check_covers()
+        la.check_alts()
+        self.assertEqual(la.CRITICAL, [])
+        self.assertEqual(la.WARN, [])
+
+    def test_defektes_frontmatter_bleibt_kritisch_ohne_falsche_ok_zeile(self):
+        for fm in ('cover: [', 'cover: []', 'cover:\n  image: 42',
+                   'cover:\n  alt: false', '[]',
+                   'cover:\n  image: a\n  image: b'):
+            with self.subTest(fm=fm):
+                self.reset()
+                self.post(fm)
+                la.check_covers()
+                la.check_alts()
+                self.assertEqual(len(la.CRITICAL), 1)
+                self.assertIn("Frontmatter nicht prüfbar (beispiel)", la.CRITICAL[0])
+                self.assertFalse(any(p.startswith(("Covers:", "Cover-Alt-Texte:"))
+                                     for p in la.OK))
+
+    def test_fehlendes_oder_offenes_frontmatter_ist_kritisch(self):
+        self.post("draft: false")
+        path = self.tmp / "content/posts/beispiel/index.md"
+        for text in ('Nur Body', '---\ncover:\n  image: images/covers/beispiel.jpg'):
+            with self.subTest(text=text):
+                self.reset()
+                path.write_text(text, encoding="utf-8")
+                la.check_covers()
+                self.assertEqual(len(la.CRITICAL), 1)
+
+    def test_toml_und_json_frontmatter(self):
+        self.covers()
+        self.post("")
+        path = self.tmp / "content/posts/beispiel/index.md"
+        for text in (
+            '+++\ndraft = false\n[cover]\nimage = "images/covers/beispiel.jpg"\n'
+            'alt = "Ein Auto"\n+++\nBody',
+            '{"cover": {"image": "images/covers/beispiel.jpg", "alt": "Ein Auto"}}\nBody',
+        ):
+            with self.subTest(text=text):
+                self.reset()
+                path.write_text(text, encoding="utf-8")
+                la.check_covers()
+                la.check_alts()
+                self.assertEqual(la.CRITICAL, [])
+                self.assertEqual(la.WARN, [])
+
+
 if __name__ == "__main__":
     unittest.main()
