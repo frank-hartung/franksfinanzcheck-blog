@@ -357,34 +357,38 @@ def _gh(args: list[str]) -> subprocess.CompletedProcess:
     return subprocess.run(["gh", *args], capture_output=True, text=True, timeout=120)
 
 
-def lade_laeufe(repo: str, workflow_datei: str) -> list[dict]:
-    """Die letzten Runs eines Workflows (jede Statuslage)."""
+def lade_laeufe(repo: str, workflow_datei: str, *, jetzt: dt.datetime | None = None) -> list[dict]:
+    """Vollständiges Laufbuch für den UTC-Tag oder expliziter Messfehler."""
+    jetzt = jetzt or dt.datetime.now(dt.timezone.utc)
+    tag = jetzt.date()
     pfad = (f"repos/{repo}/actions/workflows/{workflow_datei}/runs"
-            f"?per_page=50&branch=main")
-    r = _gh(["api", pfad, "--jq",
-             '.workflow_runs[] | {id: (.id|tostring), status: .status, '
-             'conclusion: .conclusion, created_at: .created_at, '
-             'url: .html_url, event: .event}'])
+            f"?per_page=100&branch=main&created={tag.isoformat()}")
+    r = _gh(["api", pfad])
     if r.returncode != 0:
-        raise RuntimeError(f"gh api {pfad}: "
-                           f"{(r.stderr or r.stdout or '').strip()[:300]}")
-    laeufe = []
-    for zeile in (r.stdout or "").splitlines():
-        zeile = zeile.strip()
-        if not zeile:
-            continue
-        try:
-            laeufe.append(json.loads(zeile))
-        except json.JSONDecodeError as exc:
-            raise RuntimeError("Laufbuch enthält ungültiges JSON") from exc
-        eintrag = laeufe[-1]
-        if not isinstance(eintrag, dict) or not eintrag.get("id") or not eintrag.get("status"):
-            raise RuntimeError("Laufbuch enthält einen unvollständigen Lauf")
-        try:
-            parse_ts(eintrag["created_at"])
-        except (KeyError, ValueError, TypeError) as exc:
-            raise RuntimeError("Laufbuch enthält einen ungültigen Zeitstempel") from exc
-    return laeufe
+        raise RuntimeError(f"GitHub-Laufbuch nicht abrufbar (gh Exit {r.returncode})")
+    try:
+        daten = json.loads(r.stdout)
+        anzahl = daten["total_count"]
+        laeufe = daten["workflow_runs"]
+        if (type(anzahl) is not int or not isinstance(laeufe, list)
+                or anzahl != len(laeufe) or anzahl > 100):
+            raise ValueError("Laufbuch nicht vollständig")
+        ids = set()
+        for lauf in laeufe:
+            lauf_id = lauf["id"]
+            if (type(lauf_id) is not int or lauf_id <= 0 or lauf_id in ids
+                    or lauf["head_branch"] != "main"
+                    or not isinstance(lauf["status"], str) or not lauf["status"]):
+                raise ValueError("Laufbuch enthält ungültige oder fremde Läufe")
+            erstellt = parse_ts(lauf["created_at"])
+            if erstellt.date() != tag or erstellt > jetzt + dt.timedelta(minutes=1):
+                raise ValueError("Zeitstempel außerhalb des Messfensters")
+            ids.add(lauf_id)
+        return [{"id": str(l["id"]), "status": l["status"],
+                 "created_at": l["created_at"], "conclusion": l.get("conclusion"),
+                 "url": l.get("html_url"), "event": l.get("event")} for l in laeufe]
+    except (KeyError, TypeError, ValueError) as exc:
+        raise RuntimeError("Laufbuch ungültig oder unvollständig – keine belastbare Messung") from exc
 
 
 def _offenes_defizit_issue() -> str:
@@ -466,6 +470,13 @@ def pruefen(repo: str, *, jetzt: dt.datetime | None = None, ref: str = "main",
             slots: list[dict] | None = None,
             lade_laeufe_fn=None) -> dict:
     jetzt = jetzt or dt.datetime.now(dt.timezone.utc)
+    if ref != "main":
+        erg = entscheide(jetzt, [], {}, 0, 2)
+        erg.update({"repo": repo, "ref": ref, "warnungen": [], "dispatches": [],
+                    "live_heute": "unbekannt", "minimum": "unbekannt",
+                    "handlung": "blind", "befund": "Slot-Wache ist ausschließlich für main freigegeben.",
+                    "defizit_meldung": "", "rc": 1})
+        return erg
     tag = jetzt.date()
 
     # Ruhetag früh entscheiden: An Di/Do/Sa/So gibt es keine Slot-Forderung –
@@ -501,7 +512,7 @@ def pruefen(repo: str, *, jetzt: dt.datetime | None = None, ref: str = "main",
     if laeufe_je_workflow is None:
         laeufe_je_workflow = {}
         if messbar:
-            lader = lade_laeufe_fn or lade_laeufe
+            lader = lade_laeufe_fn or (lambda repo, datei: lade_laeufe(repo, datei, jetzt=jetzt))
             for datei, _name in WORKFLOWS:
                 try:
                     laeufe_je_workflow[datei] = lader(repo, datei)
@@ -645,7 +656,7 @@ def diagnose_zeilen(repo: str = "", *, jetzt: dt.datetime | None = None) -> str:
         # der Alarm darf die Ursache nicht erfinden).
         if repo:
             for datei, _name in WORKFLOWS:
-                laeufe[datei] = lade_laeufe(repo, datei)
+                laeufe[datei] = lade_laeufe(repo, datei, jetzt=jetzt)
         erg = entscheide(jetzt, slots, laeufe, live_heute, minimum)
         out = ["\n### Slot-Protokoll des Tages\n",
                f"**Soll-Slots heute:** {len(slots)} · "
@@ -896,7 +907,7 @@ def main(argv=None) -> int:
                     help="nur zählen und melden – nichts nachholen (Trockenlauf)")
     ap.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", ""))
     ap.add_argument("--ref", default=os.environ.get("GITHUB_REF_NAME", "main"),
-                    help="Branch, auf dem der Nachhol-Lauf startet (default: main)")
+                    help="Branch der Prüfung (ausschließlich main zulässig)")
     ap.add_argument("--md", action="store_true", help="Report als Markdown")
     ap.add_argument("--selftest", action="store_true")
     args = ap.parse_args(argv)

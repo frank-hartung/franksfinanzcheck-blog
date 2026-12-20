@@ -56,8 +56,10 @@ permissions:
   contents: write
 
 concurrency:
-  # Nie zwei Selbstheilungs-Läufe gleichzeitig; kein laufender Push wird abgebrochen.
-  group: befund-akte-nachziehen
+  # Teilt die Sperre mit Faktenfrische (Bestand): Beide Workflows schreiben
+  # Queue, BEFUND-AKTE, F4-Vorlage und Befundzustand. Getrennte Gruppen ließen
+  # den Aktenlauf während eines Faktenlaufs dazwischenpushen (Issue #1619).
+  group: faktenfrische
   cancel-in-progress: false
 
 jobs:

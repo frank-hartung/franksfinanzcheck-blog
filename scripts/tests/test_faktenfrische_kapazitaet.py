@@ -1297,10 +1297,12 @@ class WacheAusgabeTest(unittest.TestCase):
 class AusfallToleranzTest(unittest.TestCase):
     """Die Ausfalltoleranz von 7 Tagen trägt der Vorlauf (#1107, 06.11.2026).
 
-    Ausfalltoleranz 7 Tage. Bei 169 Artikeln und letztem Faktencheck am
-    12.12.2026 zeigte Sockel 11 zwei Fristüberschreitungen ab Tag 3; Sockel 12
-    ist die kleinste getestete Anpassung ohne Verletzung an den Starttagen 3,
-    10 und 20. Die reale Providerverfügbarkeit ist damit nicht nachgewiesen.
+    Ausfalltoleranz 7 Tage. Die Messung startet am letzten Faktencheck im
+    Bestand. Bereits vorher entstandene Fristlücken zählen nicht als Folge
+    eines späteren Ausfalls. Bei 176 Artikeln und letztem Faktencheck am
+    19.12.2026 ist Sockel 13 die kleinste getestete Untergrenze ohne Verletzung
+    an den Starttagen 3, 10 und 20. Die reale Providerverfügbarkeit ist damit
+    nicht nachgewiesen.
     Fachintervalle bleiben unverändert. Gemessen wird mit der ECHTEN Automatik
     (`empfohlenes_budget` an jedem Lauftag), nicht mit einem festen Budget.
 
@@ -1348,7 +1350,12 @@ class AusfallToleranzTest(unittest.TestCase):
             i = intervall[slug]
             reihe = [x for x in reihe if x is not None]
             for a, b in zip(reihe, reihe[1:]):
-                if (b - a).days > i and a + dt.timedelta(days=i) < fenster_ende:
+                # Nur Fristüberschreitungen zählen, die während der
+                # simulierten Ausfallperiode oder danach eintreten. Eine
+                # verspätete Prüfung, die bereits am Ausgangsstand vorliegt,
+                # kann der spätere Ausfall weder verursachen noch verhindern.
+                if (b > heute and (b - a).days > i
+                        and a + dt.timedelta(days=i) < fenster_ende):
                     verletzt += 1
         return verletzt
 

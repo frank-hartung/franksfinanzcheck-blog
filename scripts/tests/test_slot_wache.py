@@ -320,22 +320,46 @@ class MessungSicherheitTests(unittest.TestCase):
         melden.assert_not_called()
         self.assertIn('unvollständig', erg['defizit_meldung'])
 
+    def test_fremder_branch_verhindert_auch_lese_und_issue_zugriffe(self):
+        with (mock.patch.object(sw, '_gh') as gh,
+              mock.patch.object(sw, '_lese_quote') as quote,
+              mock.patch.object(sw, 'melde_defizit') as melden):
+            erg = sw.pruefen('org/repo', ref='feature')
+        self.assertEqual(erg['rc'], 1)
+        self.assertIn('ausschließlich für main', erg['befund'])
+        gh.assert_not_called()
+        quote.assert_not_called()
+        melden.assert_not_called()
+
     def test_laufbuch_nur_main_und_ungueltige_antwort_nicht_als_leer_werten(self):
-        for antwort in ('nicht-json', '{}', '{"id":"1","status":"completed","created_at":"defekt"}'):
+        import json
+        lauf_api = {"id": 1, "status": "completed", "head_branch": "main",
+                    "created_at": "2026-10-05T06:12:00Z"}
+        jetzt = dt.datetime(2026, 10, 5, 7, tzinfo=dt.timezone.utc)
+        for antwort in ('', 'nicht-json', '{}',
+                        json.dumps({"total_count": 1, "workflow_runs": []}),
+                        json.dumps({"total_count": 2, "workflow_runs": [lauf_api, lauf_api]}),
+                        *(json.dumps({"total_count": 1, "workflow_runs": [lauf_api | fehler]})
+                          for fehler in ({"head_branch": "feature"}, {"created_at": "defekt"},
+                                         {"created_at": "2026-10-05T09:00:00Z"},
+                                         {"created_at": "2026-10-04T06:12:00Z"}))):
             with self.subTest(antwort=antwort), mock.patch.object(sw, '_gh') as gh:
                 gh.return_value = subprocess.CompletedProcess([], 0, antwort, '')
                 with self.assertRaises(RuntimeError):
-                    sw.lade_laeufe('org/repo', 'content-engine-v2.yml')
-                self.assertIn('branch=main', gh.call_args.args[0][1])
+                    sw.lade_laeufe('org/repo', 'content-engine-v2.yml', jetzt=jetzt)
+                self.assertIn('branch=main&created=2026-10-05', gh.call_args.args[0][1])
 
     def test_leeres_valide_laufbuch_und_guter_lauf(self):
         import json
-        with mock.patch.object(sw, '_gh') as gh:
-            gh.return_value = subprocess.CompletedProcess([], 0, '', '')
-            self.assertEqual(sw.lade_laeufe('org/repo', 'content-engine-v2.yml'), [])
-            eintrag = lauf('1', '2026-10-05T06:12:00Z')
-            gh.return_value = subprocess.CompletedProcess([], 0, json.dumps(eintrag), '')
-            self.assertEqual(sw.lade_laeufe('org/repo', 'content-engine-v2.yml'), [eintrag])
+        jetzt = dt.datetime(2026, 10, 5, 7, tzinfo=dt.timezone.utc)
+        eintrag = lauf('1', '2026-10-05T06:12:00Z')
+        api_lauf = eintrag | {"head_branch": "main", "id": 1, "html_url": eintrag["url"]}
+        for runs, erwartet in [([], []), ([api_lauf], [eintrag])]:
+            with self.subTest(runs=runs), mock.patch.object(sw, '_gh') as gh:
+                gh.return_value = subprocess.CompletedProcess([], 0, json.dumps({
+                    "total_count": len(runs), "workflow_runs": runs,
+                }), '')
+                self.assertEqual(sw.lade_laeufe('org/repo', 'content-engine-v2.yml', jetzt=jetzt), erwartet)
 
 
 class WorkflowVertragTests(unittest.TestCase):
@@ -399,6 +423,20 @@ class SelbsttestVertrag(unittest.TestCase):
         quelle = (REPO / "scripts" / "slot_wache.py").read_text(
             encoding="utf-8")
         self.assertIn("GNADENFRIST = dt.timedelta(minutes=45)", quelle)
+
+
+class ExternerTaktFreigabeTests(unittest.TestCase):
+    def test_versionierte_konfiguration_startet_nur_im_beobachtungsmodus(self):
+        import tomllib
+
+        pfad = REPO / 'cloudflare' / 'automation-takt' / 'wrangler.toml'
+        config = tomllib.loads(pfad.read_text(encoding='utf-8'))
+        self.assertEqual(config['vars']['DISPATCH_ENABLED'], 'false')
+        self.assertIs(config['workers_dev'], False)
+        self.assertIs(config['preview_urls'], False)
+        self.assertFalse(config.get('routes'))
+        self.assertFalse(config.get('route'))
+        self.assertFalse(config.get('env'))
 
 
 if __name__ == "__main__":

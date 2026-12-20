@@ -40,6 +40,9 @@ import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import dom_audit  # noqa: E402  (Browser-treue DOM-Vermessung, gleiche Wahrheit)
+from frontmatter_wache import (  # noqa: E402
+    DoppelterSchluessel, frontmatter_bereich, strenger_loader,
+)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = os.environ.get("LAYOUT_BASE_DIR", os.path.join(ROOT, "public"))
@@ -189,19 +192,61 @@ def check_internal_links():
         OK.append(f"Interne Links: {checked} geprüft, 0 kaputt.")
 
 
-def check_covers():
-    posts = glob.glob(os.path.join(os.path.dirname(BASE), "content", "posts", "*", "index.md"))
-    missing = []
-    for f in posts:
-        with open(f, encoding="utf-8") as fh:
-            text = fh.read()
-        m = re.search(r'image:\s*"(images/covers/[^"]+)"', text)
-        if not m:
+def post_frontmatter():
+    """Liest nur das echte Frontmatter, unabhängig vom YAML-Zitatstil (#1514).
+
+    Dieselben Grenzen und derselbe strenge SafeLoader wie vor dem Hugo-Bau:
+    Ein `image` im Body oder unter `quellen` ist KEIN `cover.image`.
+    Defekte Metadaten bleiben kritisch, statt als fehlendes Cover zu gelten.
+    PyYAML ist bereits im hashgesperrten CI-Lock enthalten; fehlt es, darf
+    der Audit nicht auf eine unzuverlässige Regex-Prüfung zurückfallen.
+    """
+    import yaml
+    import tomllib
+
+    for path in sorted(glob.glob(os.path.join(ROOT, "content", "posts", "*", "index.md"))):
+        slug = os.path.basename(os.path.dirname(path))
+        with open(path, encoding="utf-8") as fh:
+            art, fm, start, fehler, _ = frontmatter_bereich(fh.read())
+        try:
+            if fehler or not art:
+                raise ValueError(fehler or "Frontmatter fehlt")
+            if art == "yaml":
+                data = yaml.load(fm, Loader=strenger_loader(yaml, start))
+            elif art == "toml":
+                data = tomllib.loads(fm)
+            else:
+                data = json.loads(fm)
+            if not isinstance(data, dict):
+                raise ValueError("Frontmatter muss ein Objekt sein")
+            cover = data.get("cover")
+            if cover is None:
+                cover = {}
+            if not isinstance(cover, dict):
+                raise ValueError("cover muss ein Objekt sein")
+            for key in ("image", "alt"):
+                if cover.get(key) is not None and not isinstance(cover[key], str):
+                    raise ValueError(f"cover.{key} muss Text sein")
+        except (ValueError, yaml.YAMLError, DoppelterSchluessel) as exc:
+            # Beide Cover-Prüfungen verwenden diese Quelle; Fehler nur einmal.
+            reason = (f"doppelter Schlüssel {exc.key!r}, Zeile {exc.zeile}"
+                      if isinstance(exc, DoppelterSchluessel) else str(exc))
+            problem = f"Frontmatter nicht prüfbar ({slug}): {reason}"
+            if problem not in CRITICAL:
+                CRITICAL.append(problem)
             continue
-        rel = m.group(1)
-        full = os.path.join(os.path.dirname(BASE), "static", rel)
+        yield slug, data, cover
+
+
+def check_covers():
+    missing = []
+    for slug, _fm, cover in post_frontmatter():
+        rel = (cover.get("image") or "").strip()
+        if not rel.startswith("images/covers/"):
+            continue
+        full = os.path.join(ROOT, "static", rel)
         if not os.path.exists(full):
-            missing.append((os.path.basename(os.path.dirname(f)), rel + " (Original fehlt)"))
+            missing.append((slug, rel + " (Original fehlt)"))
             continue
         base = rel.rsplit(".", 1)[0]
         stem = os.path.basename(base)
@@ -209,13 +254,13 @@ def check_covers():
         for w in ("360", "480", "620", "720"):
             variants.extend([f"webp/{w}/{stem}.webp", f"avif/{w}/{stem}.avif"])
         for variant in variants:
-            if not os.path.exists(os.path.join(os.path.dirname(BASE), "static", "images", "covers", variant)):
-                missing.append((os.path.basename(os.path.dirname(f)), f"images/covers/{variant} fehlt"))
+            if not os.path.exists(os.path.join(ROOT, "static", "images", "covers", variant)):
+                missing.append((slug, f"images/covers/{variant} fehlt"))
     if missing:
         CRITICAL.append(f"**{len(missing)} Cover-Probleme:**")
         for slug, what in missing[:15]:
             CRITICAL.append(f"  - {slug}: {what}")
-    else:
+    elif not any(p.startswith("Frontmatter nicht prüfbar") for p in CRITICAL):
         OK.append("Covers: alle Originale + WebP/AVIF-Varianten vorhanden.")
 
 
@@ -383,19 +428,25 @@ def check_alts():
         cover_image = frontmatter_scalar(fm, "image", section="cover")
         cover_alt = frontmatter_scalar(fm, "alt", section="cover")
         has_cover = bool(cover_image and cover_image.startswith("images/covers/"))
+    for slug, fm, cover in post_frontmatter():
+        draft = fm.get("draft") is True
+        has_cover = (cover.get("image") or "").strip().startswith("images/covers/")
+        alt = (cover.get("alt") or "").strip()
         if not has_cover:
             if draft:
                 drafts_without_cover.append(slug)
             else:
                 problems.append((slug, "kein Cover (og:image/Share-Bild fehlt)"))
         elif not cover_alt or not cover_alt.strip():
+                problems.append((slug, "kein cover.image im Frontmatter (og:image separat im Build geprüft)"))
+        elif not alt:
             problems.append((slug, "Cover ohne cover.alt"))
     if problems:
-        WARN.append(f"Cover-Alt-Texte (Frontmatter): {len(problems)} Beitrag/"
-                    "Beiträge ohne Alt-Text:")
+        WARN.append(f"Cover-Metadaten (Frontmatter): {len(problems)} Beitrag/"
+                    "Beiträge mit fehlendem Cover oder Alt-Text:")
         for slug, what in problems[:10]:
             WARN.append(f"  - {slug}: {what}")
-    elif drafts_without_cover:
+    elif not any(p.startswith("Frontmatter nicht prüfbar") for p in CRITICAL):
         OK.append(f"Cover-Alt-Texte: alle veröffentlichten Beiträge mit "
                   f"`cover.alt`; {len(drafts_without_cover)} Entwurf/Entwürfe "
                   "noch ohne Cover (Cover entsteht beim Publizieren).")
