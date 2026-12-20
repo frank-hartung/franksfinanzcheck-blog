@@ -182,3 +182,8 @@ scripts/wachen_vertrag.py merge=binary
 # im PR als Text sichtbar und fachlich reviewbar bleiben (#1028).
 /RECHT-UPDATE-REPORT.md diff linguist-generated=false
 data/code_schutz_belege.jsonl merge=binary
+
+# Die Betreiber-Abzeichnung bindet den Textinhalt der Akte per SHA-256.
+# LF hält denselben Hash auf Windows und Linux stabil; CRLF-Checkout erzeugte
+# sonst einen anderen Byte-Hash als der Git-Blob und ließ CI rot werden.
+/ENTSCHEIDUNG-BETREIBER-KI-REGISTER-2026-11-23.md text eol=lf
