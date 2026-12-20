@@ -290,13 +290,34 @@ def archive(name: str, root: str) -> bool:
     Warum Verschieben statt `git rm --cached`: siehe Docstring oben (Klasse 3).
     Der alte Pfad wird in allen lebenden Markdown-Dateien mitgezogen, damit
     kein `](BERICHT.md)` als toter Link zurückbleibt.
+
+    Zielpfad schon belegt (Dauerheilung, 20.12.2026): Früher brach die
+    Funktion kommentarlos ab – `--apply` meldete „0 archiviert", der Befund
+    kam beim nächsten Lauf zurück und heilte nie. Jetzt:
+      · Inhalt identisch → die Root-Kopie ist reine Doppelkopie (Klassiker:
+        `git add -A`-Bot holt eine verschobene Datei zurück) → entfernen.
+      · Inhalt abweichend → nichts automatisch löschen, aber DEUTLICH
+        melden; die Entscheidung gehört einem Menschen.
     """
     ziel_rel = os.path.join(ARCHIV_DIR, name)
-    if os.path.exists(os.path.join(root, ziel_rel)):
-        return False
-    os.makedirs(os.path.join(root, ARCHIV_DIR), exist_ok=True)
-    if not move_via_git(name, ziel_rel, root):
-        return False
+    ziel = os.path.join(root, ziel_rel)
+    if os.path.exists(ziel):
+        try:
+            with open(os.path.join(root, name), encoding="utf-8") as q:
+                with open(ziel, encoding="utf-8") as z:
+                    identisch = q.read() == z.read()
+        except OSError:
+            return False
+        if not identisch:
+            print(f"  ⚠ {name}: {ziel_rel} existiert bereits mit ANDEREM "
+                  "Inhalt – manuell entscheiden, Quelle bleibt liegen")
+            return False
+        if not remove_via_git(name, root):
+            return False
+    else:
+        os.makedirs(os.path.join(root, ARCHIV_DIR), exist_ok=True)
+        if not move_via_git(name, ziel_rel, root):
+            return False
     for path in markdown_files(root):
         try:
             text = open(path, encoding="utf-8").read()
@@ -319,6 +340,19 @@ def move_via_git(name: str, ziel_rel: str, root: str) -> bool:
     quelle, ziel = os.path.join(root, name), os.path.join(root, ziel_rel)
     try:
         os.replace(quelle, ziel)
+        return True
+    except OSError:
+        return False
+
+
+def remove_via_git(name: str, root: str) -> bool:
+    """`git rm` für eine überflüssige Doppelkopie, Fallback: Datei löschen."""
+    r = subprocess.run(["git", "-C", root, "rm", "-q", "--", name],
+                       capture_output=True, text=True, timeout=120)
+    if r.returncode == 0:
+        return True
+    try:
+        os.remove(os.path.join(root, name))
         return True
     except OSError:
         return False
@@ -440,6 +474,29 @@ def _selftest() -> int:
         ref = open(os.path.join(tmp, "docs", "REFERENZ.md"), encoding="utf-8").read()
         if "docs/archiv/VORLESEN-HIGHEND-REPORT.md" not in ref:
             errs.append("Referenz nicht mitgezogen")
+
+        # 5) Zielpfad-Duplikate (Dauerheilung 20.12.2026): identische
+        #    Doppelkopie wird bereinigt, abweichende Kopie bleibt liegen.
+        for pfad, inhalt in (
+                ("docs/archiv/DUP-REPORT.md", "**Datum:** Gleichstand\n"),
+                ("DUP-REPORT.md", "**Datum:** Gleichstand\n"),
+                ("docs/archiv/DIFF-2026-12-20.md", "**Datum:** alt\n"),
+                ("DIFF-2026-12-20.md", "**Datum:** neu\n")):
+            with open(os.path.join(tmp, *pfad.split("/")), "w",
+                      encoding="utf-8") as f:
+                f.write(inhalt)
+        subprocess.run(["git", "-C", tmp, "add", "-A"],
+                       capture_output=True, timeout=120)
+        moved3, _ = apply_fixes(classify(tmp), tmp, move_doku=False, dry=False)
+        if moved3 != 1:
+            errs.append(f"Duplikat-Heilung bereinigte {moved3} (erwartet 1: nur DUP)")
+        if os.path.exists(os.path.join(tmp, "DUP-REPORT.md")):
+            errs.append("identische Doppelkopie DUP-REPORT.md nicht entfernt")
+        if not os.path.exists(os.path.join(tmp, "docs", "archiv", "DUP-REPORT.md")):
+            errs.append("Archivkopie von DUP-REPORT.md fehlt – Inhalt wäre weg")
+        if not os.path.exists(os.path.join(tmp, "DIFF-2026-12-20.md")):
+            errs.append("abweichende Kopie DIFF-2026-12-20.md wurde gelöscht – "
+                        "Inhalt wäre weg, Entscheidung gehört Menschen")
     except Exception as exc:  # noqa: BLE001
         errs.append(f"Ausführung: {exc.__class__.__name__}: {exc}")
     finally:
@@ -449,8 +506,8 @@ def _selftest() -> int:
         for e in errs:
             print("  -", e)
         return 2
-    print("✅ Report-Hygiene-Selbsttest: 4 Fälle grün (Klassifikation, Sperre, "
-          "Archivierung mit Link-Nachzug, Idempotenz).")
+    print("✅ Report-Hygiene-Selbsttest: 5 Fälle grün (Klassifikation, Sperre, "
+          "Archivierung mit Link-Nachzug, Idempotenz, Zielpfad-Duplikate).")
     return 0
 
 
