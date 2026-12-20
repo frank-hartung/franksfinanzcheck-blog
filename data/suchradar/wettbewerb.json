@@ -1,12 +1,22 @@
 {
- "stand": "2026-12-19T13:10:05.838538+02:00",
+ "stand": "2026-12-20T13:21:03.221368+02:00",
  "domaenen": [
   {
    "domaene": "franksfinanzcheck.de",
-   "treffer": 5,
-   "top3": 3,
+   "treffer": 2,
+   "top3": 2,
    "bester_rang": 1,
-   "durchschnitts_rang": 3.8,
+   "durchschnitts_rang": 1.5,
+   "anfragen": [
+    "FranksFinanzcheck"
+   ]
+  },
+  {
+   "domaene": "mastodon.social",
+   "treffer": 2,
+   "top3": 1,
+   "bester_rang": 3,
+   "durchschnitts_rang": 5.5,
    "anfragen": [
     "FranksFinanzcheck"
    ]
@@ -22,7 +32,7 @@
    ]
   },
   {
-   "domaene": "lexware.de",
+   "domaene": "bank99.at",
    "treffer": 1,
    "top3": 1,
    "bester_rang": 2,
@@ -32,7 +42,7 @@
    ]
   },
   {
-   "domaene": "bank99.at",
+   "domaene": "lexware.de",
    "treffer": 1,
    "top3": 1,
    "bester_rang": 3,
@@ -42,7 +52,17 @@
    ]
   },
   {
-   "domaene": "ndr.de",
+   "domaene": "github.com",
+   "treffer": 1,
+   "top3": 0,
+   "bester_rang": 4,
+   "durchschnitts_rang": 4.0,
+   "anfragen": [
+    "FranksFinanzcheck"
+   ]
+  },
+  {
+   "domaene": "peaks.com",
    "treffer": 1,
    "top3": 0,
    "bester_rang": 4,
@@ -52,17 +72,7 @@
    ]
   },
   {
-   "domaene": "lswf.de",
-   "treffer": 1,
-   "top3": 0,
-   "bester_rang": 5,
-   "durchschnitts_rang": 5.0,
-   "anfragen": [
-    "FranksFinanzcheck"
-   ]
-  },
-  {
-   "domaene": "peaks.com",
+   "domaene": "ndr.de",
    "treffer": 1,
    "top3": 0,
    "bester_rang": 5,
@@ -72,7 +82,17 @@
    ]
   },
   {
-   "domaene": "kfw.de",
+   "domaene": "opnxng.com",
+   "treffer": 1,
+   "top3": 0,
+   "bester_rang": 5,
+   "durchschnitts_rang": 5.0,
+   "anfragen": [
+    "FranksFinanzcheck"
+   ]
+  },
+  {
+   "domaene": "finanzcheck.com",
    "treffer": 1,
    "top3": 0,
    "bester_rang": 6,
@@ -92,7 +112,7 @@
    ]
   },
   {
-   "domaene": "linkedin.com",
+   "domaene": "finanzchecks.de",
    "treffer": 1,
    "top3": 0,
    "bester_rang": 7,
@@ -122,36 +142,16 @@
    ]
   },
   {
-   "domaene": "xing.com",
-   "treffer": 1,
-   "top3": 0,
-   "bester_rang": 8,
-   "durchschnitts_rang": 8.0,
-   "anfragen": [
-    "FranksFinanzcheck"
-   ]
-  },
-  {
-   "domaene": "schuldner-hilfe.at",
+   "domaene": "finanzcheck.de",
    "treffer": 1,
    "top3": 0,
    "bester_rang": 9,
    "durchschnitts_rang": 9.0,
    "anfragen": [
-    "Fixkosten senken"
-   ]
-  },
-  {
-   "domaene": "fvb.de",
-   "treffer": 1,
-   "top3": 0,
-   "bester_rang": 10,
-   "durchschnitts_rang": 10.0,
-   "anfragen": [
     "FranksFinanzcheck"
    ]
   }
  ],
- "domaenen_gesamt": 16,
+ "domaenen_gesamt": 18,
  "merkmale": {}
 }
