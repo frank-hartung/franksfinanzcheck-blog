@@ -2000,6 +2000,20 @@ history:
     #DSL #Internet'
   ref: '117808660876487411'
   ai: false
+- posted_at: '2026-12-20T20:59:43.334413+01:00'
+  channel: mastodon
+  slug: 2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort
+  title: 'Heizkosten senken: Raumtemperatur, Lüften, Heizkörper'
+  angle: thread
+  url: https://mastodon.social/@FranksFinanzcheck/117820410949295649
+  ok: true
+  text: 'Heizkosten senken: Raumtemperatur, Lüften, Heizkörper
+
+
+    Heizkosten senkst du zuerst über passende Raumtemperaturen, kurzes Stoßlüften
+    und freie Heizkörper.'
+  ref: '117820410949295649'
+  ai: false
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -2025,4 +2039,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-20T17:13:16.915382+01:00'
+updated_at: '2026-12-20T20:59:58.237274+01:00'
