@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T10:00:46Z",
-  "modus": "kandidaten",
-  "commit": "a618e3478a8b33a187074524ef41f412f02502de",
+  "generated_at": "2026-12-20T10:45:59Z",
+  "modus": "live",
+  "commit": "811a4d5a75362dd6fd3934e84d190fb380b60ec6",
   "kapazitaet": {
     "stichtag": "2026-12-20",
     "basis": "2026-12-20",
@@ -188,6 +188,7 @@
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
         "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
         "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt",
+        "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
         "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
         "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
         "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
@@ -222,7 +223,7 @@
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
         "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
       ],
-      "anzahl": 43
+      "anzahl": 44
     },
     {
       "check": "F1-faktenfrische",
@@ -256,16 +257,16 @@
     }
   ],
   "befundlage": {
-    "offen": 578,
-    "seiten": 107,
-    "live_befunde": 146,
-    "live_seiten": 43,
-    "ueberholt": 292,
+    "offen": 583,
+    "seiten": 108,
+    "live_befunde": 151,
+    "live_seiten": 44,
+    "ueberholt": 297,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 51,
     "frist_tage": 14,
-    "ueber_frist": 241,
+    "ueber_frist": 246,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
@@ -277,6 +278,7 @@
       "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 3,
       "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 2,
       "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": 1,
+      "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": 5,
       "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": 2,
       "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": 3,
       "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": 4,
@@ -666,7 +668,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "c2b196466b1303201f57342da68377f16a7a049e1aa7584e5d41ace7fd23e481",
+      "sha256": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -680,7 +682,7 @@
         "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F1-faktenfrische",
@@ -912,7 +914,7 @@
       "checks": []
     },
     "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": {
-      "sha256": "ea205d8a31c4aa28ed9587a74f933661d9f8de93f85849e43010968c179b2017",
+      "sha256": "0283c8093db26f3dbb76b4e5f48cae824553da847979efc9fae335392c34a7f2",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -926,13 +928,19 @@
         "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
           "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "16b3b8584ff802803aa9 (luecke): Angaben zum Fremdwährungsentgelt von „fast zwei Prozent“ bei Zahlungen in fremder Währung fehlen jede belegbare Referenz.; 7ff042b6fe804cdf101b (praezision): Formulierungen wie „einige Anbieter ohne Auslandsgebühr gehören zu den besten Karten für Reisen“ sind pauschal und ohne messbare Daten unpräzise.; bec83c4b814183fa1086 (luecke): Die Aussage, dass die kostenlose "
         }
       ]
     },
