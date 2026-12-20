@@ -85,6 +85,7 @@
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/energie/gas-statt-kohle-mainova-100.html": "2026-12-16T03:36:55+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html": "2026-12-16T03:36:55+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html": "2026-12-16T15:12:38+01:00",
+    "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html": "2026-12-20T17:04:21+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html": "2026-12-04T15:41:08+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html": "2026-12-04T06:52:05+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/energie/stromsteuersenkung-teuer-100.html": "2026-12-13T05:18:21+01:00",
@@ -114,7 +115,7 @@
     "reach-signale-kuratieren": "2026-12-18T01:27:04+01:00",
     "standby-erinnerung": "2026-11-19T19:38:11+01:00",
     "stiller-kanal": "2026-12-14T09:43:55+01:00",
-    "verbraucher-nachrichten": "2026-12-17T17:28:50+01:00",
+    "verbraucher-nachrichten": "2026-12-20T17:04:21+01:00",
     "wochenbericht": "2026-11-08T19:28:44+01:00"
   },
   "marker": {
@@ -260,7 +261,8 @@
       "2026-12-11": 1,
       "2026-12-13": 1,
       "2026-12-16": 3,
-      "2026-12-17": 2
+      "2026-12-17": 2,
+      "2026-12-20": 1
     },
     "wochenbericht": {
       "2026-11-08": 1
