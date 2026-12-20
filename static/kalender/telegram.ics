@@ -6,56 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Telegram (Kanal)
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:telegram:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verme
- iden:nutzen:2026-12-20@franksfinanzcheck.de
-DTSTAMP:20261220T105531Z
+UID:telegram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
+ tzen:2026-12-20@franksfinanzcheck.de
+DTSTAMP:20261220T161317Z
 DTSTART:20261220T170000Z
 DTEND:20261220T171500Z
-SUMMARY:Telegram (Kanal): Gasrechnung senken: Welche Fehler lassen sic
- h vor (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-se
- nken-fehler-im-spaetsommer-vermeiden/
-URL:https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-f
- ehler-im-spaetsommer-vermeiden/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-26@fra
- nksfinanzcheck.de
-DTSTAMP:20261220T105531Z
-DTSTART:20261226T060000Z
-DTEND:20261226T061500Z
-SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
- Internetvertrag (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbon
- us-sichern/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
- hern/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:telegram:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-sta
- bile-tarife:nutzen:2026-12-27@franksfinanzcheck.de
-DTSTAMP:20261220T105531Z
-DTSTART:20261227T060000Z
-DTEND:20261227T061500Z
-SUMMARY:Telegram (Kanal): Gaspreisgarantie nutzen: So sicherst du dir 
- stabile Tarife (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarant
- ie-nutzen-so-sicherst-du-dir-stabile-tarife/
-URL:https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nut
- zen-so-sicherst-du-dir-stabile-tarife/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:telegram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
- tzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261220T105531Z
-DTSTART:20270102T060000Z
-DTEND:20270102T061500Z
 SUMMARY:Telegram (Kanal): Geld abheben im Ausland: Wo die Gebühren wir
  klich entstehen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
@@ -66,11 +21,41 @@ URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:telegram:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-sta
+ bile-tarife:nutzen:2026-12-26@franksfinanzcheck.de
+DTSTAMP:20261220T161317Z
+DTSTART:20261226T060000Z
+DTEND:20261226T061500Z
+SUMMARY:Telegram (Kanal): Gaspreisgarantie nutzen: So sicherst du dir 
+ stabile Tarife (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarant
+ ie-nutzen-so-sicherst-du-dir-stabile-tarife/
+URL:https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nut
+ zen-so-sicherst-du-dir-stabile-tarife/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-27@fra
+ nksfinanzcheck.de
+DTSTAMP:20261220T161317Z
+DTSTART:20261227T060000Z
+DTEND:20261227T061500Z
+SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
+ Internetvertrag (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbon
+ us-sichern/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
+ hern/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:telegram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
- tie-gas:nutzen:2027-01-03@franksfinanzcheck.de
-DTSTAMP:20261220T105531Z
-DTSTART:20270103T060000Z
-DTEND:20270103T061500Z
+ tie-gas:nutzen:2027-01-02@franksfinanzcheck.de
+DTSTAMP:20261220T161317Z
+DTSTART:20270102T060000Z
+DTEND:20270102T061500Z
 SUMMARY:Telegram (Kanal): Sicher heizen: Welche Kosten sind geschützt 
  (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
@@ -78,6 +63,21 @@ DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
  so-schuetzt-dich-eine-preisgarantie-gas/
 URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
  uetzt-dich-eine-preisgarantie-gas/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-an
+ bieterwechsel:nutzen:2027-01-03@franksfinanzcheck.de
+DTSTAMP:20261220T161317Z
+DTSTART:20270103T060000Z
+DTEND:20270103T061500Z
+SUMMARY:Telegram (Kanal): DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten 
+ und Effektivpreis (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-w
+ echseln-praxis-tipps-fuer-den-anbieterwechsel/
+URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
+ n-praxis-tipps-fuer-den-anbieterwechsel/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR
