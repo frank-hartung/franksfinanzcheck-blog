@@ -34,7 +34,7 @@ Codex setzt bei jedem lokalen Modell **zwei** Dinge voraus: **Tool-Calling**
 
 | Arbeitsspeicher | Empfehlung | Anmerkung |
 |---|---|---|
-| 16 GB | `gpt-oss:20b` (Standard) | offizieller Einstieg, braucht ~16 GB |
+| 16 GB | `gpt-oss:20b` (Standard) | Modell ~13 GB: 64k-Kontext **nur** mit KV-Cache `q8_0` + Flash Attention (RAM-Hinweis §3.2), sonst 32k-Notnagel |
 | 32 GB und mehr | `gpt-oss:20b` flotter, größere Varianten, `qwen3-coder:30b` | mehr Qualität, spürbar mehr Tempo |
 | 8 GB | **keine Empfehlung** | 7–14B-Modelle scheitern an Agentenaufgaben; dann besser das Free-Fenster der Desktop-App nutzen |
 
@@ -82,6 +82,19 @@ ollama pull gpt-oss:20b
 >
 > Ohne diesen Schritt scheitert Codex mit „request exceeds the available
 > context size (4096 tokens)" – meist schon beim ersten Auftrag.
+>
+> **RAM-Hinweis (16-GB-Rechner!):** Der Kontext-Speicher (KV-Cache) wird beim
+> Laden des Modells **sofort komplett** reserviert – 64k kosten bei Standard-
+> Präzision (`f16`) ~4 GB zusätzlich zu den ~13 GB Modell und sprengen damit
+> 16 GB RAM (Fehlerbild: „failed to allocate buffer of size …"). Abhilfe:
+> **beide** Varien gemeinsam setzen – Cache-Quantisierung wirkt nur mit
+> Flash Attention:
+> `setx OLLAMA_KV_CACHE_TYPE q8_0` + `setx OLLAMA_FLASH_ATTENTION 1`
+> (halbiert den Cache auf ~2 GB, kaum merklicher Qualitätsverlust).
+> Reicht das noch immer: Notnagel `setx OLLAMA_CONTEXT_LENGTH 32768` –
+> kleine Aufträge laufen dann, große scheitern; das Gate meldet es als
+> Hinweis. Nach jedem `setx`: Ollama komplett beenden (Tray → Quit) und neu
+> starten, sonst wirkt die Variable nicht.
 
 **Variante B – LM Studio:** App installieren, Modell laden (z. B.
 `openai/gpt-oss-20b`), **lokalen Server auf Port 1234** starten. Auch hier

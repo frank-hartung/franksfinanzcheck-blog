@@ -92,7 +92,8 @@ def provider_auswertung(proben: dict) -> tuple[str | None, list[str]]:
 # Sonden gegen die lokalen Server
 # ------------------------------------------------------------------
 
-MIN_KONTEXT = 65536   # Codex braucht ≥64k Token Kontextfenster (ANLEITUNG-CODEX-OSS)
+MIN_KONTEXT = 65536     # Codex-Empfehlung: ≥64k Token (ANLEITUNG-CODEX-OSS)
+MIN_KONTEXT_MIN = 8192  # darunter für Codex praktisch unbenutzbar
 
 
 def _http_json(url: str, data: dict | None = None) -> dict | None:
@@ -141,12 +142,18 @@ def kontext_befunde(proben: dict) -> tuple[list[str], list[str]]:
                 hinweise.append(
                     f"{pname}/{modell}: Kontextfenster unbekannt – bei "
                     "„exceeds the available context size“ zuerst OLLAMA_CONTEXT_LENGTH prüfen")
-            elif ctx < MIN_KONTEXT:
+            elif ctx < MIN_KONTEXT_MIN:
                 fehler.append(
-                    f"{pname}/{modell}: Kontextfenster {ctx} Token < {MIN_KONTEXT} – "
+                    f"{pname}/{modell}: Kontextfenster {ctx} Token < {MIN_KONTEXT_MIN} – "
                     "Codex scheitert („request exceeds the available context size“). "
                     f"Behebung: OLLAMA_CONTEXT_LENGTH={MIN_KONTEXT} setzen und Ollama "
                     "komplett neu starten (siehe docs/ANLEITUNG-CODEX-OSS.md)")
+            elif ctx < MIN_KONTEXT:
+                hinweise.append(
+                    f"{pname}/{modell}: Kontextfenster {ctx} Token < {MIN_KONTEXT} – "
+                    "kleine Aufträge laufen, große scheitern. Bei RAM-Knappheit "
+                    f"akzeptabler Notnagel; besser OLLAMA_KV_CACHE_TYPE=q8_0 + "
+                    f"OLLAMA_FLASH_ATTENTION=1 und OLLAMA_CONTEXT_LENGTH={MIN_KONTEXT}")
     return fehler, hinweise
 
 
@@ -242,11 +249,12 @@ def selftest() -> int:
         probleme.append("kontext_aus_show darf ohne Daten nichts erfinden")
 
     f, h = kontext_befunde({"ollama": {"erreichbar": True, "kontext": {
-        "klein": 4096, "gut": 65536, "unbekannt": None}}})
-    if not any("klein" in x for x in f) or any("gut" in x for x in f):
-        probleme.append("kontext_befunde: nur bestätigt zu kleine Fenster melden")
-    if not any("unbekannt" in x for x in h):
-        probleme.append("kontext_befunde: unbekanntes Fenster muss Hinweis sein")
+        "klein": 4096, "mittel": 32768, "gut": 65536, "unbekannt": None}}})
+    if not any("klein" in x for x in f) or any("gut" in x for x in f) \
+            or any("mittel" in x for x in f):
+        probleme.append("kontext_befunde: Fehler nur unter 8192, nie ab 32768")
+    if not any("unbekannt" in x for x in h) or not any("mittel" in x for x in h):
+        probleme.append("kontext_befunde: unbekanntes/mittleres Fenster muss Hinweis sein")
 
     if probleme:
         for p in probleme:

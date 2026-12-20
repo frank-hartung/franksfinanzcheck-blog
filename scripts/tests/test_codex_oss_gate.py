@@ -82,11 +82,14 @@ class TestKontextAusShow(unittest.TestCase):
 
 
 class TestKontextBefunde(unittest.TestCase):
-    def test_nur_bestaetigt_zu_klein_ist_fehler(self):
+    def test_drei_stufen(self):
         fehler, hinweise = kontext_befunde({"ollama": {"erreichbar": True,
-            "kontext": {"klein": 4096, "gut": 65536, "unbekannt": None}}})
+            "kontext": {"klein": 4096, "mittel": 32768, "gut": 65536,
+                        "unbekannt": None}}})
         self.assertTrue(any("klein" in f for f in fehler))
+        self.assertFalse(any("mittel" in f for f in fehler))
         self.assertFalse(any("gut" in f for f in fehler))
+        self.assertTrue(any("mittel" in h for h in hinweise))
         self.assertTrue(any("unbekannt" in h for h in hinweise))
         self.assertFalse(any("unbekannt" in f for f in fehler))
 
