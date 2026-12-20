@@ -5,6 +5,8 @@ from __future__ import annotations
 import unittest
 
 from scripts.codex_oss_gate import (
+    kontext_aus_show,
+    kontext_befunde,
     oss_provider_aus_config,
     parse_version,
     provider_auswertung,
@@ -60,6 +62,38 @@ class TestProviderAuswertung(unittest.TestCase):
     def test_nichts_erreichbar(self):
         name, _ = provider_auswertung({"ollama": {"erreichbar": False}})
         self.assertIsNone(name)
+
+
+class TestKontextAusShow(unittest.TestCase):
+    def test_model_info_context_length(self):
+        self.assertEqual(
+            kontext_aus_show({"model_info": {"qwen3.context_length": 4096}}), 4096)
+
+    def test_num_ctx_fallback(self):
+        self.assertEqual(kontext_aus_show({"parameters": "num_ctx 65536"}), 65536)
+
+    def test_keine_daten_kein_wert(self):
+        self.assertIsNone(kontext_aus_show({}))
+        self.assertIsNone(kontext_aus_show(None))
+
+    def test_groesstes_feld_gewinnt(self):
+        self.assertEqual(kontext_aus_show({"model_info": {
+            "a.context_length": 2048, "b.context_length": 65536}}), 65536)
+
+
+class TestKontextBefunde(unittest.TestCase):
+    def test_nur_bestaetigt_zu_klein_ist_fehler(self):
+        fehler, hinweise = kontext_befunde({"ollama": {"erreichbar": True,
+            "kontext": {"klein": 4096, "gut": 65536, "unbekannt": None}}})
+        self.assertTrue(any("klein" in f for f in fehler))
+        self.assertFalse(any("gut" in f for f in fehler))
+        self.assertTrue(any("unbekannt" in h for h in hinweise))
+        self.assertFalse(any("unbekannt" in f for f in fehler))
+
+    def test_unerreichbarer_server_keine_befunde(self):
+        fehler, hinweise = kontext_befunde(
+            {"ollama": {"erreichbar": False, "kontext": {"x": 4096}}})
+        self.assertEqual((fehler, hinweise), ([], []))
 
 
 if __name__ == "__main__":

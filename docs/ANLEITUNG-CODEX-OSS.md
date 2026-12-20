@@ -67,10 +67,21 @@ ollama --version                  # zur Kontrolle
 ollama pull gpt-oss:20b
 ```
 
-> **Kontext-Falle:** Ollama startet Modelle je nach Modell mit kleinem
-> Kontext. Für Codex **müssen ≥ 64k Token** freigegeben sein – entweder im
-> Modelfile (`num_ctx = 65536`, dann `ollama create`) oder beim Start des
-> Servers: `OLLAMA_CONTEXT_LENGTH=65536 ollama serve`.
+> **Kontext-Falle (häufigster Fehler!):** Ollama startet Modelle je nach
+> VRAM mit nur **4096 Token** Kontext. Für Codex **müssen ≥ 64k Token**
+> freigegeben sein – Codex kann das über das OpenAI-Protokoll nicht selbst
+> anheben. Entweder im Modelfile (`num_ctx = 65536`, dann `ollama create`)
+> oder serverweit:
+>
+> - **Linux/macOS (Terminal):** `OLLAMA_CONTEXT_LENGTH=65536 ollama serve`
+> - **Windows:** Ollama komplett beenden (Tray-Symbol → Quit) →
+>   `setx OLLAMA_CONTEXT_LENGTH 65536` → Ollama neu starten.
+>   Alternativ: Slider „Context“ in den Ollama-App-Einstellungen.
+> - **Kontrolle:** `ollama run gpt-oss:20b "hi"` und dann `ollama ps` –
+>   Spalte CONTEXT muss 65536 zeigen. Auch das Gate meldet zu kleine Fenster.
+>
+> Ohne diesen Schritt scheitert Codex mit „request exceeds the available
+> context size (4096 tokens)" – meist schon beim ersten Auftrag.
 
 **Variante B – LM Studio:** App installieren, Modell laden (z. B.
 `openai/gpt-oss-20b`), **lokalen Server auf Port 1234** starten. Auch hier

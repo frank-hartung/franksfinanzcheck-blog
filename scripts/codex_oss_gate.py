@@ -11,7 +11,10 @@ Prüfschritte
 2. Ein lokaler Modell-Server antwortet: Ollama (Port 11434) oder
    LM Studio (Port 1234)?
 3. Bei diesem Server ist mindestens ein Modell geladen/gelistet?
-4. Optional (Hinweis, kein Abbruch): `oss_provider` in ~/.codex/config.toml
+4. Jedes Modell serviert ein Kontextfenster ≥ 65536 Token? (Zu klein = der
+   klassische Codex-Fehler „request exceeds the available context size";
+   Standard ist Ollamas VRAM-basierter Wert 4096.)
+5. Optional (Hinweis, kein Abbruch): `oss_provider` in ~/.codex/config.toml
    gesetzt? AGENTS.md im Repo-Root vorhanden?
 
 Exit-Codes: 0 = einsatzbereit, 1 = Mindestanforderung nicht erfüllt
@@ -89,16 +92,66 @@ def provider_auswertung(proben: dict) -> tuple[str | None, list[str]]:
 # Sonden gegen die lokalen Server
 # ------------------------------------------------------------------
 
-def _http_json(url: str) -> dict | None:
+MIN_KONTEXT = 65536   # Codex braucht ≥64k Token Kontextfenster (ANLEITUNG-CODEX-OSS)
+
+
+def _http_json(url: str, data: dict | None = None) -> dict | None:
     try:
-        with urllib.request.urlopen(url, timeout=PROBE_TIMEOUT_S) as resp:
+        if data is None:
+            req = urllib.request.Request(url)
+        else:
+            req = urllib.request.Request(
+                url, data=json.dumps(data).encode("utf-8"),
+                headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=PROBE_TIMEOUT_S) as resp:
             return json.loads(resp.read().decode("utf-8"))
     except Exception:
         return None
 
 
+def kontext_aus_show(daten: dict | None) -> int | None:
+    """Kontextfenster aus `ollama show`-JSON lesen (best effort).
+
+    Quellen in absteigender Verlässlichkeit: model_info-Felder mit Suffix
+    `.context_length`, danach `num_ctx` im Modelfile-Parameter-Text.
+    """
+    if not isinstance(daten, dict):
+        return None
+    werte = [int(v) for k, v in (daten.get("model_info") or {}).items()
+             if k.endswith(".context_length") and isinstance(v, (int, float))]
+    if werte:
+        return max(werte)
+    m = re.search(r"num_ctx\s*[=:]?\s*(\d+)", daten.get("parameters") or "")
+    return int(m.group(1)) if m else None
+
+
+def kontext_befunde(proben: dict) -> tuple[list[str], list[str]]:
+    """(fehler, hinweise) für die Kontextfenster aller gelisteten Modelle.
+
+    Nur BESTÄTIGT zu kleine Fenster werden zum Fehler (das Gate soll nie
+    falsch blockieren); unbekannte Fenster bleiben ein Hinweis.
+    """
+    fehler: list[str] = []
+    hinweise: list[str] = []
+    for pname, pe in proben.items():
+        if not isinstance(pe, dict) or not pe.get("erreichbar"):
+            continue
+        for modell, ctx in (pe.get("kontext") or {}).items():
+            if ctx is None:
+                hinweise.append(
+                    f"{pname}/{modell}: Kontextfenster unbekannt – bei "
+                    "„exceeds the available context size“ zuerst OLLAMA_CONTEXT_LENGTH prüfen")
+            elif ctx < MIN_KONTEXT:
+                fehler.append(
+                    f"{pname}/{modell}: Kontextfenster {ctx} Token < {MIN_KONTEXT} – "
+                    "Codex scheitert („request exceeds the available context size“). "
+                    f"Behebung: OLLAMA_CONTEXT_LENGTH={MIN_KONTEXT} setzen und Ollama "
+                    "komplett neu starten (siehe docs/ANLEITUNG-CODEX-OSS.md)")
+    return fehler, hinweise
+
+
 def probe_ollama() -> dict:
-    daten = {"erreichbar": False, "version": None, "modelle": []}
+    daten = {"erreichbar": False, "version": None, "modelle": [], "kontext": {}}
     version = _http_json(f"{OLLAMA_BASE}/api/version")
     if version is None:
         return daten
@@ -107,6 +160,9 @@ def probe_ollama() -> dict:
     tags = _http_json(f"{OLLAMA_BASE}/api/tags") or {}
     daten["modelle"] = [
         m.get("name", "?") for m in tags.get("models", []) if isinstance(m, dict)]
+    for name in daten["modelle"]:
+        show = _http_json(f"{OLLAMA_BASE}/api/show", {"model": name, "name": name})
+        daten["kontext"][name] = kontext_aus_show(show)
     return daten
 
 
@@ -178,6 +234,20 @@ def selftest() -> int:
     if tot is not None:
         probleme.append("provider_auswertung: unerreichbarer Server ist nicht bereit")
 
+    if kontext_aus_show({"model_info": {"qwen3.context_length": 4096}}) != 4096:
+        probleme.append("kontext_aus_show liest model_info nicht")
+    if kontext_aus_show({"parameters": "num_ctx 65536"}) != 65536:
+        probleme.append("kontext_aus_show liest num_ctx-Fallback nicht")
+    if kontext_aus_show({}) is not None:
+        probleme.append("kontext_aus_show darf ohne Daten nichts erfinden")
+
+    f, h = kontext_befunde({"ollama": {"erreichbar": True, "kontext": {
+        "klein": 4096, "gut": 65536, "unbekannt": None}}})
+    if not any("klein" in x for x in f) or any("gut" in x for x in f):
+        probleme.append("kontext_befunde: nur bestätigt zu kleine Fenster melden")
+    if not any("unbekannt" in x for x in h):
+        probleme.append("kontext_befunde: unbekanntes Fenster muss Hinweis sein")
+
     if probleme:
         for p in probleme:
             print(f"SELBSTTEST FEHLER: {p}")
@@ -227,6 +297,10 @@ def main() -> int:
             "kein lokaler Modell-Server erreichbar – Ollama (`ollama serve`) "
             "oder LM Studio starten (Ports 11434 bzw. 1234)")
     bericht["nutzbarer_provider"] = provider
+
+    ctx_fehler, ctx_hinweise = kontext_befunde(proben)
+    bericht["fehler"].extend(ctx_fehler)
+    bericht["hinweise"].extend(ctx_hinweise)
 
     config_pfad, oss_provider = lies_config()
     bericht["config"] = {"pfad": str(config_pfad), "oss_provider": oss_provider}
