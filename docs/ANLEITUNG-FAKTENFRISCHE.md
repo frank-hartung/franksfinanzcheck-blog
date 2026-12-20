@@ -299,8 +299,16 @@ Tag 0 ist mit jedem Limit inhärent (5 Verletzungen auch bei Limit 16). Der Vorl
 allein reicht nicht für Tag 1 und 2 (4 bzw. 1 Verletzung): Dort hilft nur der Sockel
 (Sockel 8 mit Vorlauf 14 hält Tag 1–3 ohne Verletzung). Das ist eine offene
 Stellschraube für den Herausgeber, kein Fehler der Messung. Der Test
-`AusfallToleranzTest` hält die Zusage fest (Starttage 3, 10, 20 ohne Verletzung)
-und die Gegenprobe (Vorlauf 7 reißt ab Tag 10).
+`AusfallToleranzTest` vergleicht seit der Nachmessung unten dieselbe
+Bestandslage mit und ohne Ausfall. Die Gegenprobe mit Vorlauf 7 bleibt bestehen.
+
+**Nachmessung 20.12.2026 (176 Artikel):** Im aktuellen Bestand zählt die
+Simulation acht bereits vorhandene Intervalllücken auch ohne Ausfall. Mit
+Sockel 12 steigt dieser Wert bei einem 7-Tage-Ausfall ab Tag 3 auf zehn;
+Sockel 13 hält die Ausfall-Simulation für Starttage 3, 10 und 20 jeweils auf
+dem No-Ausfall-Stand. Die Zusage lautet damit „keine zusätzlichen Lücken durch
+den simulierten Ausfall“, nicht „der laufende Bestandsrückstand ist null“.
+Fachintervalle und Nachholfristen bleiben unverändert.
 
 ### Nachzug 30.10.2026: Kalender statt Wochenmittel (#912)
 
