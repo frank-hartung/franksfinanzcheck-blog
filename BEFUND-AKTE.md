@@ -1121,11 +1121,11 @@ Seite: `2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt`
 | `f08252247ff51df5074e` | praezision | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Wenn deine Fixkosten dauerhaft mehr als 60 % deines Nettoeinkommens fressen, besteht dringender Handlungsbedarf bei deinen Verträgen. | – |
 | `f23c87ce3ee2be2ed7f4` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten. | – |
 | `f4ecb817eaa3ce1f2c2f` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein automatisiertes System hilft dabei, das Geld einteilen lernen dauerhaft umzusetzen. | – |
-| `2e3a193a6db870584106` | luecke | 1 T | Text unverändert seit dem Befund | Behauptung, dass Vertragschecks die Fixlast senken, ohne Nachweis | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `38bcd1b1cfe8683ce5c7` | luecke | 1 T | Text unverändert seit dem Befund | Spezifische Schwelle von 60 % Fixkosten ohne belegbare Grundlage | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `a6fc20ba4ccf72743f2d` | luecke | 1 T | Text unverändert seit dem Befund | Angabe der 30 %‑Quote für persönliche Wünsche ohne Quelle | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `ae472b4b0bf5e8f18613` | luecke | 1 T | Text unverändert seit dem Befund | Angabe der 20 %‑Quote für Vorsorge ohne Quelle | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `c91fe6397da412c8423c` | luecke | 1 T | Text unverändert seit dem Befund | Angabe der 50 %‑Quote für Miete, Energie und Lebensmittel ohne Quelle | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `2e3a193a6db870584106` | luecke | 0 T | Text unverändert seit dem Befund | Behauptung, dass Vertragschecks die Fixlast senken, ohne Nachweis | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `38bcd1b1cfe8683ce5c7` | luecke | 0 T | Text unverändert seit dem Befund | Spezifische Schwelle von 60 % Fixkosten ohne belegbare Grundlage | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `a6fc20ba4ccf72743f2d` | luecke | 0 T | Text unverändert seit dem Befund | Angabe der 30 %‑Quote für persönliche Wünsche ohne Quelle | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `ae472b4b0bf5e8f18613` | luecke | 0 T | Text unverändert seit dem Befund | Angabe der 20 %‑Quote für Vorsorge ohne Quelle | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `c91fe6397da412c8423c` | luecke | 0 T | Text unverändert seit dem Befund | Angabe der 50 %‑Quote für Miete, Energie und Lebensmittel ohne Quelle | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 30d4af7eef58e74bd3b6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1354,9 +1354,9 @@ Seite: `2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise`
 | `692daa3d7cedb7e41cef` | praezision | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Empfehlung öffentlicher Verkehrsmittel ignoriert die laut VZBV-Untersuchung oft intransparente und schwer nachvollziehbare Preisgestaltung bei Fernverkehrstickets, was die Budgetplanung erschwert. | – |
 | `cfaed9d7a4526a8d159c` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel warnt vor Stornobedingungen, lässt aber aktuelle Rechtsprechung zu unwirksamen Klauseln (z. B. Abwälzung von Quarantänekosten) aus, die Reisende vor unberechtigten Forderungen schützen. | – |
 | `ff7bcfdc123e24195b0a` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Beim Thema Spritkosten fehlt der Hinweis auf die aktuelle Marktsituation und die politische Debatte um überhöhte Gewinnmargen bei Kraftstoffen, die die Kostenkalkulation beeinflussen können. | – |
-| `2bb08fa979513757bbe7` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die Behauptung, dass Flüge am Dienstag preiswerter sind als am Freitagabend. | – |
-| `568663689aef71d8bb4f` | praezision | 1 T | Text unverändert seit dem Befund | Pauschale Aussage ohne messbare Daten, dass All‑Inclusive nicht immer günstiger ist und Ferienwohnungen günstiger seien. | – |
-| `fd020c1290a0c82f8081` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die Aussage, dass günstig verreisen am besten außerhalb der starren Ferienzeiten funktioniert. | – |
+| `2bb08fa979513757bbe7` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Behauptung, dass Flüge am Dienstag preiswerter sind als am Freitagabend. | – |
+| `568663689aef71d8bb4f` | praezision | 0 T | Text unverändert seit dem Befund | Pauschale Aussage ohne messbare Daten, dass All‑Inclusive nicht immer günstiger ist und Ferienwohnungen günstiger seien. | – |
+| `fd020c1290a0c82f8081` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Aussage, dass günstig verreisen am besten außerhalb der starren Ferienzeiten funktioniert. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5a447ca1fb86e112454d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1397,10 +1397,10 @@ Seite: `2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt`
 | `4fd54a7977e13f1e13e2` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die 'absolute Sicherheit' einer Garantie wird rechtlich oft angegriffen; das OLG Hamm bestätigte erst kürzlich die Unzulässigkeit von Preiserhöhungen trotz Garantie bei ExtraEnergie. | – |
 | `97dd47b45005efcca309` | praezision | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Grundversorgung kennt keine 'Verlängerungen' im Sinne von Vertragslaufzeiten; sie ist der gesetzliche Auffangtarif ohne feste Laufzeit. 49 % der Haushalte kennen den Unterschied zum Sondervertrag nicht. | – |
 | `c57479ce36ac760cd177` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Bei der Suche nach verlässlichen Angeboten fehlt der Hinweis auf die neue Festlegung 'HEDWIG' der Bundesnetzagentur zur verbesserten Veröffentlichung von Energiemarktdaten. | – |
-| `48e087c4995b65392c06` | luecke | 1 T | Text unverändert seit dem Befund | Eine Garantie schützt oft nur vor Schwankungen beim Preis für die Energie. Steuern oder Abgaben vom Staat sind oft nicht enthalten; das ist ein Modellwert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `7045ee3c1aeb02490185` | luecke | 1 T | Text unverändert seit dem Befund | Eine volle Garantie für den gesamten Preis ist am Markt selten. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `abdab2215ebe2c289a36` | luecke | 1 T | Text unverändert seit dem Befund | Die Preise für Gas werden auf lange Sicht eher steigen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `c0854628cd40463fc4d3` | luecke | 1 T | Text unverändert seit dem Befund | In Deutschland kostet der Wechsel zu einem neuen Gasanbieter in der Regel kein Geld; Ausnahmen können jedoch vorkommen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `48e087c4995b65392c06` | luecke | 0 T | Text unverändert seit dem Befund | Eine Garantie schützt oft nur vor Schwankungen beim Preis für die Energie. Steuern oder Abgaben vom Staat sind oft nicht enthalten; das ist ein Modellwert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `7045ee3c1aeb02490185` | luecke | 0 T | Text unverändert seit dem Befund | Eine volle Garantie für den gesamten Preis ist am Markt selten. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `abdab2215ebe2c289a36` | luecke | 0 T | Text unverändert seit dem Befund | Die Preise für Gas werden auf lange Sicht eher steigen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `c0854628cd40463fc4d3` | luecke | 0 T | Text unverändert seit dem Befund | In Deutschland kostet der Wechsel zu einem neuen Gasanbieter in der Regel kein Geld; Ausnahmen können jedoch vorkommen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5fbc934e00d504cf392c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1536,9 +1536,9 @@ Seite: `2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats`
 | `8439229ed774993191e1` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der für den Mobilfunkmarkt und den Anbieterwechsel relevante Regulierungsrahmen (Bundesnetzagentur) wird nicht explizit als zuständige Instanz benannt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 | `f7fccc160970ed3e0527` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Angabe zur kostenlosen Rufnummernmitnahme erfolgt ohne den erforderlichen Behördenbezug zur Bundesnetzagentur oder die Nennung der gesetzlichen Norm. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 | `f836d65e1fb36b057558` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Spar-Tipp zu DSL-Tarifen ignoriert die technologische Entwicklung; laut Fachmedien rückt die DSL-Abschaltung zugunsten von Glasfaser bereits näher. | [Quelle](https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus) |
-| `6f2ad3eb836cd230a56c` | luecke | 1 T | Text unverändert seit dem Befund | Seit Ende 2021 ist die Mitnahme der Nummer zu einem neuen Anbieter für dich kostenlos. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `793d8df56ae7a3b8650b` | luecke | 1 T | Text unverändert seit dem Befund | Die Preise für den Funk sinken stetig. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `ff66dd019f6217404ac7` | luecke | 1 T | Text unverändert seit dem Befund | Im Jahr 2026 ist das Netz in ganz Deutschland sehr weit ausgebaut; das ist ein Modellwert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `6f2ad3eb836cd230a56c` | luecke | 0 T | Text unverändert seit dem Befund | Seit Ende 2021 ist die Mitnahme der Nummer zu einem neuen Anbieter für dich kostenlos. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `793d8df56ae7a3b8650b` | luecke | 0 T | Text unverändert seit dem Befund | Die Preise für den Funk sinken stetig. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `ff66dd019f6217404ac7` | luecke | 0 T | Text unverändert seit dem Befund | Im Jahr 2026 ist das Netz in ganz Deutschland sehr weit ausgebaut; das ist ein Modellwert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2d2e36a405dcc778427b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1563,9 +1563,9 @@ Seite: `2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich`
 | `acba89193b1cc19309b2` | luecke | 13 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die pauschale Empfehlung von drei Monaten (Annahme) dient nur als grobe Orientierung. | – |
 | `e89f7062136b15dde8b1` | luecke | 13 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Wer 50.000 € (Modellwert) unverzinst liegen lässt, verliert Kaufkraft durch Inflation. | – |
 | `867189db96f7f3f0b59b` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Ratgeber thematisiert die Sicherheit der Einlagen, lässt aber den aktuellen Regulierungsrahmen für die Stabilität der Institute (Ratings) aus. Die EZB hat die Übergangsregelung für Ratings, die staatliche Unterstützung einpreisen, bis zum 31.12.2027 verlängert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130) |
-| `1d2e9d29767d3253091f` | luecke | 1 T | Text unverändert seit dem Befund | Empfohlen wird ein Notgroschen von drei bis sechs Monats-Fixkosten. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294) |
-| `bd65d5a7d54a8315daa2` | luecke | 1 T | Text unverändert seit dem Befund | Die pauschale Empfehlung von drei Monaten dient nur als grobe Orientierung. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `fe0fbf4f2c0ac378f7c0` | luecke | 1 T | Text unverändert seit dem Befund | Ein ETF ist nicht empfehlenswert für das Notfallpolster. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468) |
+| `1d2e9d29767d3253091f` | luecke | 0 T | Text unverändert seit dem Befund | Empfohlen wird ein Notgroschen von drei bis sechs Monats-Fixkosten. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294) |
+| `bd65d5a7d54a8315daa2` | luecke | 0 T | Text unverändert seit dem Befund | Die pauschale Empfehlung von drei Monaten dient nur als grobe Orientierung. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `fe0fbf4f2c0ac378f7c0` | luecke | 0 T | Text unverändert seit dem Befund | Ein ETF ist nicht empfehlenswert für das Notfallpolster. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 322d9a4f30f54092a766 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2261,8 +2261,8 @@ Seite: `mietwagen`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `7e17946c5bc8d95449ba` | luecke | 1 T | Text unverändert seit dem Befund | Der Mietwagen ist der Teil der Reise, an dem aus 29 €/Tag 79 €/Tag werden, wenn du unvorbereitet ankommst. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `94830fb3a5d7de06e8d1` | luecke | 1 T | Text unverändert seit dem Befund | Echte Kreditkarte ... mit mindestens 1.000 € bis 1.500 € freiem Limit wird verlangt. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `7e17946c5bc8d95449ba` | luecke | 0 T | Text unverändert seit dem Befund | Der Mietwagen ist der Teil der Reise, an dem aus 29 €/Tag 79 €/Tag werden, wenn du unvorbereitet ankommst. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `94830fb3a5d7de06e8d1` | luecke | 0 T | Text unverändert seit dem Befund | Echte Kreditkarte ... mit mindestens 1.000 € bis 1.500 € freiem Limit wird verlangt. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7e17946c5bc8d95449ba --von "<Name>" --begruendung "<was geprüft/geändert wurde>"

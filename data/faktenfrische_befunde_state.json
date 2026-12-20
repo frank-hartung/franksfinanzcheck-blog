@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-20T00:05:14Z",
+  "erzeugt": "2026-12-20T01:08:04Z",
   "stichtag": "2026-12-20",
   "offen": 578,
   "seiten": 107,
@@ -6117,61 +6117,6 @@
       "nicht_entscheidbar_grund": ""
     },
     {
-      "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
-      "id": "2e3a193a6db870584106",
-      "typ": "luecke",
-      "text": "Behauptung, dass Vertragschecks die Fixlast senken, ohne Nachweis",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
-      "id": "38bcd1b1cfe8683ce5c7",
-      "typ": "luecke",
-      "text": "Spezifische Schwelle von 60 % Fixkosten ohne belegbare Grundlage",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
-      "id": "a6fc20ba4ccf72743f2d",
-      "typ": "luecke",
-      "text": "Angabe der 30 %‑Quote für persönliche Wünsche ohne Quelle",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
-      "id": "ae472b4b0bf5e8f18613",
-      "typ": "luecke",
-      "text": "Angabe der 20 %‑Quote für Vorsorge ohne Quelle",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
-      "id": "c91fe6397da412c8423c",
-      "typ": "luecke",
-      "text": "Angabe der 50 %‑Quote für Miete, Energie und Lebensmittel ohne Quelle",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
       "slug": "2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich",
       "id": "5a62c972f0d233911499",
       "typ": "praezision",
@@ -6326,12 +6271,67 @@
       "nicht_entscheidbar_grund": ""
     },
     {
+      "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
+      "id": "2e3a193a6db870584106",
+      "typ": "luecke",
+      "text": "Behauptung, dass Vertragschecks die Fixlast senken, ohne Nachweis",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
+      "alter_tage": 0,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
+      "id": "38bcd1b1cfe8683ce5c7",
+      "typ": "luecke",
+      "text": "Spezifische Schwelle von 60 % Fixkosten ohne belegbare Grundlage",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
+      "alter_tage": 0,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
+      "id": "a6fc20ba4ccf72743f2d",
+      "typ": "luecke",
+      "text": "Angabe der 30 %‑Quote für persönliche Wünsche ohne Quelle",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
+      "alter_tage": 0,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
+      "id": "ae472b4b0bf5e8f18613",
+      "typ": "luecke",
+      "text": "Angabe der 20 %‑Quote für Vorsorge ohne Quelle",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
+      "alter_tage": 0,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
+      "id": "c91fe6397da412c8423c",
+      "typ": "luecke",
+      "text": "Angabe der 50 %‑Quote für Miete, Energie und Lebensmittel ohne Quelle",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
+      "alter_tage": 0,
+      "fassung_status": "aktuell",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
       "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
       "id": "2bb08fa979513757bbe7",
       "typ": "luecke",
       "text": "Keine Quelle für die Behauptung, dass Flüge am Dienstag preiswerter sind als am Freitagabend.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6342,7 +6342,7 @@
       "typ": "praezision",
       "text": "Pauschale Aussage ohne messbare Daten, dass All‑Inclusive nicht immer günstiger ist und Ferienwohnungen günstiger seien.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6353,7 +6353,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die Aussage, dass günstig verreisen am besten außerhalb der starren Ferienzeiten funktioniert.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6364,7 +6364,7 @@
       "typ": "luecke",
       "text": "Eine Garantie schützt oft nur vor Schwankungen beim Preis für die Energie. Steuern oder Abgaben vom Staat sind oft nicht enthalten; das ist ein Modellwert.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6375,7 +6375,7 @@
       "typ": "luecke",
       "text": "Eine volle Garantie für den gesamten Preis ist am Markt selten.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6386,7 +6386,7 @@
       "typ": "luecke",
       "text": "Die Preise für Gas werden auf lange Sicht eher steigen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6397,7 +6397,7 @@
       "typ": "luecke",
       "text": "In Deutschland kostet der Wechsel zu einem neuen Gasanbieter in der Regel kein Geld; Ausnahmen können jedoch vorkommen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6408,7 +6408,7 @@
       "typ": "luecke",
       "text": "Seit Ende 2021 ist die Mitnahme der Nummer zu einem neuen Anbieter für dich kostenlos.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6419,7 +6419,7 @@
       "typ": "luecke",
       "text": "Die Preise für den Funk sinken stetig.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6430,7 +6430,7 @@
       "typ": "luecke",
       "text": "Im Jahr 2026 ist das Netz in ganz Deutschland sehr weit ausgebaut; das ist ein Modellwert.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6441,7 +6441,7 @@
       "typ": "luecke",
       "text": "Empfohlen wird ein Notgroschen von drei bis sechs Monats-Fixkosten.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6452,7 +6452,7 @@
       "typ": "luecke",
       "text": "Die pauschale Empfehlung von drei Monaten dient nur als grobe Orientierung.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6463,7 +6463,7 @@
       "typ": "luecke",
       "text": "Ein ETF ist nicht empfehlenswert für das Notfallpolster.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6474,7 +6474,7 @@
       "typ": "luecke",
       "text": "Der Mietwagen ist der Teil der Reise, an dem aus 29 €/Tag 79 €/Tag werden, wenn du unvorbereitet ankommst.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6485,7 +6485,7 @@
       "typ": "luecke",
       "text": "Echte Kreditkarte ... mit mindestens 1.000 € bis 1.500 € freiem Limit wird verlangt.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
