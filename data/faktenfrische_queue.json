@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-20 00:05 UTC",
+  "erzeugt": "2026-12-20 05:42 UTC",
   "uebersicht": {
     "gesamt": 176,
     "ratgeber": 6,
@@ -12214,7 +12214,7 @@
       "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
       "fassung_sha256": "ad52ac16c1e7edd2d3fbfcd76757f7714636e04a9af1779d4556db34e5db1347",
       "text_sha256": "28b64d46cbe5fac07f7d8f8890b9a78dd1983bbd2aa7f3579acc71d9b56c02d7",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -12236,7 +12236,7 @@
       "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
       "fassung_sha256": "ad52ac16c1e7edd2d3fbfcd76757f7714636e04a9af1779d4556db34e5db1347",
       "text_sha256": "28b64d46cbe5fac07f7d8f8890b9a78dd1983bbd2aa7f3579acc71d9b56c02d7",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -12291,7 +12291,7 @@
       "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
       "fassung_sha256": "ad52ac16c1e7edd2d3fbfcd76757f7714636e04a9af1779d4556db34e5db1347",
       "text_sha256": "28b64d46cbe5fac07f7d8f8890b9a78dd1983bbd2aa7f3579acc71d9b56c02d7",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -12302,7 +12302,7 @@
       "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
       "fassung_sha256": "ad52ac16c1e7edd2d3fbfcd76757f7714636e04a9af1779d4556db34e5db1347",
       "text_sha256": "28b64d46cbe5fac07f7d8f8890b9a78dd1983bbd2aa7f3579acc71d9b56c02d7",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -12324,7 +12324,7 @@
       "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
       "fassung_sha256": "ad52ac16c1e7edd2d3fbfcd76757f7714636e04a9af1779d4556db34e5db1347",
       "text_sha256": "28b64d46cbe5fac07f7d8f8890b9a78dd1983bbd2aa7f3579acc71d9b56c02d7",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "id": "e7c56c7e5d7324a7324d",
@@ -13391,7 +13391,7 @@
       "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
       "fassung_sha256": "ef614cadb2263b24cca87b47b3d0bbf638e1ceced9775b41ff8427884473d9d4",
       "text_sha256": "d76e86f704ca5975353bb06b69acc3a32df1c9d6c66839a3f78ebcda468ad9ac",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -13413,7 +13413,7 @@
       "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
       "fassung_sha256": "ef614cadb2263b24cca87b47b3d0bbf638e1ceced9775b41ff8427884473d9d4",
       "text_sha256": "d76e86f704ca5975353bb06b69acc3a32df1c9d6c66839a3f78ebcda468ad9ac",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "id": "5a447ca1fb86e112454d",
@@ -13523,7 +13523,7 @@
       "slug": "2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise",
       "fassung_sha256": "ef614cadb2263b24cca87b47b3d0bbf638e1ceced9775b41ff8427884473d9d4",
       "text_sha256": "d76e86f704ca5975353bb06b69acc3a32df1c9d6c66839a3f78ebcda468ad9ac",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -13589,7 +13589,7 @@
       "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
       "fassung_sha256": "bc154953171a7adfec57462a72c907fdb7b6ffd39232983ecfa624921c9d8b78",
       "text_sha256": "44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -13633,7 +13633,7 @@
       "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
       "fassung_sha256": "bc154953171a7adfec57462a72c907fdb7b6ffd39232983ecfa624921c9d8b78",
       "text_sha256": "44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "praezision",
@@ -13688,7 +13688,7 @@
       "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
       "fassung_sha256": "bc154953171a7adfec57462a72c907fdb7b6ffd39232983ecfa624921c9d8b78",
       "text_sha256": "44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -13699,7 +13699,7 @@
       "slug": "2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt",
       "fassung_sha256": "bc154953171a7adfec57462a72c907fdb7b6ffd39232983ecfa624921c9d8b78",
       "text_sha256": "44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -14139,7 +14139,7 @@
       "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
       "fassung_sha256": "93a468922f89b2940bfd0940fdb2f2ff1db43da5f2d6baad625fd83a4378e2f8",
       "text_sha256": "14fc8932b1d36560701201391e094016d5d23964cbd095ab2588289424d90453",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -14150,7 +14150,7 @@
       "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
       "fassung_sha256": "93a468922f89b2940bfd0940fdb2f2ff1db43da5f2d6baad625fd83a4378e2f8",
       "text_sha256": "14fc8932b1d36560701201391e094016d5d23964cbd095ab2588289424d90453",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -14205,7 +14205,7 @@
       "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats",
       "fassung_sha256": "93a468922f89b2940bfd0940fdb2f2ff1db43da5f2d6baad625fd83a4378e2f8",
       "text_sha256": "14fc8932b1d36560701201391e094016d5d23964cbd095ab2588289424d90453",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -14216,7 +14216,7 @@
       "slug": "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
       "fassung_sha256": "1ead3dbbb7beede6319a94284fc96728c5fb306f0b22437df36c3ad16a044cd0",
       "text_sha256": "c8b7f6fc52df99d08b8cac09fa25702e268a0bfdcfba1a869c7dc36280b70453",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -14260,7 +14260,7 @@
       "slug": "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
       "fassung_sha256": "1ead3dbbb7beede6319a94284fc96728c5fb306f0b22437df36c3ad16a044cd0",
       "text_sha256": "c8b7f6fc52df99d08b8cac09fa25702e268a0bfdcfba1a869c7dc36280b70453",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -14282,7 +14282,7 @@
       "slug": "2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich",
       "fassung_sha256": "1ead3dbbb7beede6319a94284fc96728c5fb306f0b22437df36c3ad16a044cd0",
       "text_sha256": "c8b7f6fc52df99d08b8cac09fa25702e268a0bfdcfba1a869c7dc36280b70453",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "praezision",
@@ -14862,7 +14862,7 @@
       "slug": "mietwagen",
       "fassung_sha256": "e1af3a523f9a86400f7284a81ed15c4947051702b636cae0e1b9a24524e064f8",
       "text_sha256": "43cfd1496eadc8fdd8cefd3404f694dc4355161faa2ae79fe08f32bf856da253",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
@@ -14873,7 +14873,7 @@
       "slug": "mietwagen",
       "fassung_sha256": "e1af3a523f9a86400f7284a81ed15c4947051702b636cae0e1b9a24524e064f8",
       "text_sha256": "43cfd1496eadc8fdd8cefd3404f694dc4355161faa2ae79fe08f32bf856da253",
-      "zuletzt_gesehen": "2026-12-19 20:05 UTC"
+      "zuletzt_gesehen": "2026-12-20 00:05 UTC"
     },
     {
       "typ": "luecke",
