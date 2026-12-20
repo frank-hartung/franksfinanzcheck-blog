@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T11:22:48Z",
+  "generated_at": "2026-12-20T12:20:15Z",
   "modus": "kandidaten",
-  "commit": "2ec2a17b74bba179a82b8c2f65840e0f4b13316a",
+  "commit": "e9c6793aeabfe01aa620f189786769cf0730086f",
   "kapazitaet": {
     "stichtag": "2026-12-20",
     "basis": "2026-12-20",
@@ -164,7 +164,7 @@
       "seiten": 0,
       "rueckstand_verletzungen": 13
     },
-    "sockel": 12,
+    "sockel": 13,
     "empfohlenes_budget": 23,
     "empfehlung_erreicht": true,
     "hartes_limit": 27,
@@ -682,7 +682,7 @@
         "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-19",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F1-faktenfrische",
