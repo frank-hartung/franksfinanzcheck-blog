@@ -1,38 +1,18 @@
 {
- "stand": "2026-12-19T13:10:05.838538+02:00",
+ "stand": "2026-12-20T13:21:03.221368+02:00",
  "rankings": [
   {
    "anfrage": "FranksFinanzcheck",
    "eigener_rang": 1,
-   "vorher": 0,
+   "vorher": 1,
    "delta": 0,
-   "titel": "",
-   "url": "https://franksfinanzcheck.de/ueber/",
+   "titel": "https://franksfinanzcheck.de",
+   "url": "https://franksfinanzcheck.de/",
    "quelle": "searxng",
    "sichtbar": true
   },
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Energieausweis Kosten",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Energieeffiziente",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -162,6 +142,26 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Fahrzeug",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Familie absichern",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
@@ -169,16 +169,6 @@
    "titel": "",
    "url": "",
    "quelle": "searxng",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Haushaltsbudget Rechner",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
    "sichtbar": false
   },
   {

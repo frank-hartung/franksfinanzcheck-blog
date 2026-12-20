@@ -46,17 +46,19 @@ budget:
   # Heil-Laufs, #1021). PyYAML nimmt still den letzten Wert – der
   # Artefakt-Wächter hat den Doppel-Schlüssel gefunden.
   max_artikel_pro_lauf: 13      # Sockel = Untergrenze; Automatik hebt bis zum Limit
+  # NACHMESSUNG 20.12.2026 (176 Artikel): Sockel 12 erzeugt beim
+  # 7-Tage-Ausfall ab Tag 3 zwei zusätzliche Intervalllücken (10 statt 8
+  # ohne Ausfall). Sockel 13 hält die Ausfall-Simulation für Tag 3/10/20
+  # auf dem jeweiligen No-Ausfall-Bestand (8); keine zusätzlichen Lücken.
+  # Der Test vergleicht deshalb dieselbe Bestandslage mit und ohne Ausfall.
+  # Die vorhandenen 8 Lücken sind Bestandsrückstand, kein Ausfall-Schaden;
+  # sie bleiben Gegenstand der Faktenfrische-Wache. Fachintervalle bleiben
+  # unverändert. Messung: test_faktenfrische_kapazitaet.py.
   # NACHMESSUNG am Bestand mit letztem Faktencheck 12.12.2026 (169 Artikel):
   # 7-Tage-Ausfall ab Tag 3 erzeugt bei Sockel 11 zwei Fristverletzungen
   # um je einen Tag. Sockel 12 ergibt für die gemessenen Starttage 3, 10,
   # 20 jeweils null; Limit 23 und Fachintervalle unverändert. Die Simulation
   # belegt keine reale Providerverfügbarkeit. Betreiberfreigabe im Arena-Dialog.
-  # NACHMESSUNG 20.12.2026 (176 Artikel, letzter Faktencheck 19.12.): Die
-  # Messung zählt nur Fristlücken, deren nächste Prüfung nach dem Ausgangsstand
-  # liegt. Acht schon vorher entstandene Verspätungen zählen nicht als Folge
-  # des Ausfalls. Mit Sockel 12 reißen im Ausfall ab Tag 3 zwei 45-Tage-Fristen
-  # um einen Tag; Sockel 13 ist die kleinste getestete Untergrenze ohne Riss
-  # an den Starttagen 3, 10 und 20. Limit 23 bleibt bestehen.
   # NACHMESSUNG 26.11.2026 (#1376, 150 Artikel im Bestand): Bei Sockel 10
   # reißt der 7-Tage-Ausfall ab Tag 3 drei Saison-Fristen (30-Tage-Intervall
   # ab 03.11. → 05.12.); Sockel 11 ist die kleinste gemessene Untergrenze mit
