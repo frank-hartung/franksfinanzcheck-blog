@@ -24,7 +24,7 @@ import os
 import sys
 import tempfile
 import unittest
-from datetime import timedelta
+from datetime import datetime, timedelta
 from unittest.mock import patch
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -489,6 +489,74 @@ class TestStilleDiagnose716(unittest.TestCase):
         self.assertIn("L9 Zahl ohne Beleg", text)
         self.assertIn("--dry-run --channel mastodon", text)
         self.assertNotIn("{", text, "Platzhalter blieb stehen")
+
+
+class TestStilleKadenz1554(unittest.TestCase):
+    """Der Stille-Wachhund zählt Sendefenster, nicht Wochenendstunden.
+
+    Mastodon sendet nur Mo/Mi/Fr (channels.yaml `days: [0, 2, 4]`).
+    Zwischen Freitagabend und Montagmorgen liegen ~60 Stunden – die reine
+    48-h-Schwelle meldete deshalb JEDES Wochenende fälschlich „Kanal
+    still“ (#1554) und ließ die Sofortheilung planwidrig am Sonntag
+    posten (schaltwerk_log, Heilungen am 15.11. und 06.12.).
+    """
+
+    KADENZ = {"mastodon": {"id": "mastodon", "enabled": True,
+                           "cadence": {"days": [0, 2, 4],
+                                       "times": ["07:30", "11:30"]}}}
+
+    @staticmethod
+    def _state(posted_at: str) -> dict:
+        return {"version": 1,
+                "history": [{"channel": "mastodon", "slug": "vorher",
+                             "ok": True, "posted_at": posted_at}],
+                "failures": []}
+
+    def _feuert(self, state: dict, jetzt: datetime, karte: dict) -> list:
+        import social_planner as planner
+
+        with patch.object(trg, "_cadence_karte", return_value=karte), \
+             patch.object(act, "kanal_zustand", return_value=[{
+                 "id": "mastodon", "label": "Mastodon", "bereit": True,
+                 "enabled": True, "grund": "", "pflicht_env": []}]), \
+             patch.object(planner, "load_state", return_value=state), \
+             patch.object(planner, "load_schedule", return_value={"items": []}):
+            return trg.trigger_kanal_stille({"stunden": 48},
+                                            {"jetzt": jetzt})
+
+    def test_wochenendstille_ohne_sendefenster_feuert_nicht(self):
+        # Freitag 19:11 → Sonntag 20:05 sind >48 h, aber KEIN Sendefenster
+        # (Mo/Mi/Fr) lag dazwischen und heute ist kein Sendetag.
+        events = self._feuert(self._state("2026-12-18T19:11:00+01:00"),
+                              datetime(2026, 12, 20, 20, 5), self.KADENZ)
+        self.assertEqual(events, [], "Wochenendstille eskalierte trotz Cadence")
+
+    def test_versaumtes_sendefenster_am_sendetag_feuert(self):
+        # Montag 08:05: der 07:30-Slot ist verstrichen, der Kanal seit
+        # Freitag still → das ist ein echter Befund (wie #1554 ihn wollte).
+        events = self._feuert(self._state("2026-12-18T19:11:00+01:00"),
+                              datetime(2026, 12, 21, 8, 5), self.KADENZ)
+        self.assertEqual(len(events), 1)
+        self.assertEqual(events[0]["key"],
+                         "stille:mastodon:2026-12-21")
+
+    def test_sendetag_ohne_versaumten_slot_feuert_nicht(self):
+        # Mittwoch 20:00 → Samstag 12:00: Schwelle und Slot (Do 07:30)
+        # sind erfüllt, aber Samstag ist kein Sendetag – kein Alarm.
+        karte = {"mastodon": {"id": "mastodon", "enabled": True,
+                              "cadence": {"days": [0, 1, 2, 3, 4],
+                                          "times": ["07:30"]}}}
+        events = self._feuert(self._state("2026-12-16T20:00:00+01:00"),
+                              datetime(2026, 12, 19, 12, 0), karte)
+        self.assertEqual(events, [])
+
+    def test_kanal_ohne_raster_behaelt_alte_schwelle(self):
+        # Fehlt das Cadence-Raster, greift weiterhin die reine
+        # Stunden-Schwelle (Ausfall-Sicherheit ohne Ratespiel).
+        karte = {"mastodon": {"id": "mastodon", "enabled": True}}
+        events = self._feuert(self._state("2026-12-18T19:11:00+01:00"),
+                              datetime(2026, 12, 20, 20, 5), karte)
+        self.assertEqual(len(events), 1)
 
 
 if __name__ == "__main__":
