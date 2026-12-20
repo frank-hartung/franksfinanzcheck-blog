@@ -65,67 +65,7 @@
 
 {{- partial "home_season.html" (dict "modus" "block") }}
 
-{{- /* ============================================================
-       STARTAUSWAHL — kuratierte Karten, robust gegen Bestands-Rückhalt
-       (Dauerheilung 15.12.2026, Vorgang EINSTIEG-DAUERHEILUNG,
-       Wahrheitsort: docs/EINSTIEG-DAUERHEILUNG-2026-12-15.md).
-       ------------------------------------------------------------
-       Vorfall (Layout-AI #1573, 15.12.2026): Die Kadenz-Automation
-       (ki-autopilot-rueckhalt) hielt den Privathaftpflicht-Artikel
-       auf `draft: true` zurück. `site.GetPage` fand die Seite nicht
-       mehr, das alte `errorf` riss den GESAMTEN Hugo-Bau um – kein
-       einziges Update konnte deployen, der Einsteiger-Einstieg war
-       tot. Ein redaktionlicher Verweis darf die Auslieferung nie
-       sperren (Bestands-Rückhalt ist Routine, kein Notfall).
-
-       Zwei Ebenen, nach dem Muster des Draft-Link-Heilers (#129):
-       1) RENDERING (hier, verlustfrei): fehlt ein Ziel im Build,
-          wird die Karte aus dem Live-Bestand ersetzt (neuester
-          öffentlicher Ratgeber außerhalb der Auswahl, Teaser aus
-          der Description) und `warnf` nennt den Vorfall im Bau-Log.
-          Der kuratierte Eintrag bleibt in content/_index.md
-          vorgemerkt – die Karte kehrt automatisch zurück, sobald
-          der Artikel wieder öffentlich ist.
-       2) MELDUNG: scripts/tests/test_startauswahl.py prüft den
-          Quellstand (jeder Eintrag zeigt auf eine öffentliche
-          Seite) und läuft in der Suite „publication-reliability-
-          tests" (unittest discover) – die Wache schreit, der Bau
-          bleibt grün.
-       `errorf` bleibt für den echten Notfall: der Live-Bestand
-       selbst kann die versprochenen Karten nicht füllen.
-       ============================================================ */ -}}
-{{- $auswahl := .Params.startauswahl -}}
-{{- $karten := slice -}}
-{{- $genutzt := slice -}}
-{{- range $auswahl -}}
-  {{- $guide := site.GetPage .page -}}
-  {{- if and $guide (not $guide.Draft) $guide.RelPermalink -}}
-    {{- $karten = $karten | append (dict "seite" $guide "teaser" .teaser) -}}
-    {{- $genutzt = $genutzt | append $guide.RelPermalink -}}
-  {{- else -}}
-    {{- warnf "Startauswahl: Ratgeber %s ist nicht öffentlich im Build (Entwurf/zurückgehalten) – Karte wird aus dem Live-Bestand ersetzt, Eintrag in content/_index.md bleibt vorgemerkt" .page -}}
-  {{- end -}}
-{{- end -}}
-{{- if lt (len $karten) (len $auswahl) -}}
-  {{- range site.RegularPages.ByDate.Reverse -}}
-    {{- if and (lt (len $karten) (len $auswahl)) (eq .Section "posts") (not .Draft) .RelPermalink (not (in $genutzt .RelPermalink)) -}}
-      {{- $karten = $karten | append (dict "seite" . "teaser" .Description) -}}
-      {{- $genutzt = $genutzt | append .RelPermalink -}}
-    {{- end -}}
-  {{- end -}}
-{{- end -}}
-{{- if lt (len $karten) (len $auswahl) -}}
-  {{- errorf "Startauswahl: nur %d von %d Karten aus dem Live-Bestand befüllbar – content/_index.md (startauswahl) prüfen" (len $karten) (len $auswahl) -}}
-{{- end -}}
-<section class="ff-startauswahl" aria-labelledby="startauswahl">
-  <header class="ff-topics-heading"><p class="ff-topics-eyebrow">Redaktionelle Auswahl</p>
-    <h2 id="startauswahl">Vier Ratgeber für deinen Fixkosten-Check</h2></header>
-  <ul class="ff-topics-grid" role="list">
-    {{- range $karten }}
-      <li><article class="ff-startkarte"><h3><a href="{{ .seite.RelPermalink }}">{{ .seite.Title }}</a></h3><p class="ff-topic-description">{{ .teaser }}</p></article></li>
-    {{- end }}
-  </ul>
-</section>
+{{- partial "home_startauswahl.html" . }}
 {{- partial "home_clusters.html" . }}
 {{- partial "fixkosten_kompass.html" (dict "mode" "home") }}
 <header class="ff-posts-feed-heading"><h2>Weitere Spartipps</h2><p>Neu im Blog: Ideen für dein Haushaltsbudget, von laufenden Rechnungen bis zum nächsten Einkauf.</p></header>
