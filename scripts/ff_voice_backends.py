@@ -1401,8 +1401,19 @@ def edge_module_present() -> bool:
         return False
 
 
+def _piper_executable() -> str | None:
+    """Return the installed Piper CLI, preferring its canonical entry point.
+
+    piper-tts 1.9 introduced ``piper-tts`` as the canonical command while
+    retaining ``piper`` for compatibility. Prefer the canonical name, but
+    keep the old one working for existing environments and older supported
+    package versions.
+    """
+    return shutil.which("piper-tts") or shutil.which("piper")
+
+
 def piper_available() -> bool:
-    return shutil.which("piper") is not None
+    return _piper_executable() is not None
 
 def elevenlabs_available() -> bool:
     """ElevenLabs-Premium verfügbar?  Key + Dekoder nötig (MP3→WAV)."""
@@ -1677,7 +1688,10 @@ def synth_piper(text: str, voice: str, out_wav: str, timeout: float = PIPER_TIME
     if not piper_available():
         return False
     os.makedirs(os.path.dirname(out_wav) or ".", exist_ok=True)
-    cmd = ["piper", "--model", voice, "--output_file", out_wav]
+    # The fallback to the legacy name also keeps the backend self-test's
+    # mocked availability contract intact when no executable is installed.
+    executable = _piper_executable() or "piper"
+    cmd = [executable, "--model", voice, "--output_file", out_wav]
     run_kwargs = {}
     if timeout is not None and timeout > 0:
         run_kwargs["timeout"] = float(timeout)
