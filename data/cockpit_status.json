@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T22:56:03Z",
+  "generated": "2026-12-20T23:21:49Z",
   "overall": "rot",
   "buckets": {
     "Content-Pipeline": {
@@ -19,7 +19,7 @@
       "level": "gruen",
       "lines": [
         "in Ordnung",
-        "Search Console (2026-10-19): 117 von 437 bekannten URLs im Index (26.8 %), 320 nicht indexiert, 189 davon ohne Erklärung im Bestand"
+        "Search Console (2026-10-19): 117 von 437 bekannten URLs im Index (26.8 %), 320 nicht indexiert, 191 davon ohne Erklärung im Bestand"
       ],
       "sources": [
         "data/governance_status.json",
@@ -55,7 +55,7 @@
       "lines": [
         "1/10 Kanäle live (Mastodon)",
         "9 im Standby ohne Zugangsdaten (Bluesky, LinkedIn, X (Twitter), Threads, Facebook (Seite), Instagram, Pinterest, Telegram (Kanal), Reddit) – docs/RUNBUCH-SOCIAL-SECRETS.md",
-        "letzter erfolgreicher Post vor 1.2 Tag(en)"
+        "letzter erfolgreicher Post vor 0.1 Tag(en)"
       ],
       "sources": [
         "data/social/state.yaml",
@@ -68,7 +68,7 @@
       "level": "rot",
       "lines": [
         "noch kein echter Listenversand protokolliert (nur Tests/Bestätigungen)",
-        "5 Artikel in der Warteschlange, ältester 48 Tag(e) alt"
+        "5 Artikel in der Warteschlange, ältester 49 Tag(e) alt"
       ],
       "sources": [
         "data/newsletter_journal.jsonl",
