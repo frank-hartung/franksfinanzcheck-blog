@@ -1,5 +1,5 @@
-generated_at: '2026-12-19T09:38:16Z'
-day: '2026-12-19'
+generated_at: '2026-12-20T09:44:09Z'
+day: '2026-12-20'
 mode: deterministic
 teams:
   trending:
@@ -251,57 +251,61 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 5 einfache Frugalismus-Tricks für den Alltag
-    pillar: frugalismus
+  - topic: Dein Mietwagen im Ausland am besten buchen
+    pillar: mietwagen
     signal: niche_hook
-    source: topics:5 einfache Frugalismus-Tricks für den Alltag
-    score: 0.55
-    keywords: []
-  - topic: Checkliste für den Kauf einer Hausratversicherung
-    pillar: versicherungen
-    signal: niche_hook
-    source: topics:Checkliste für den Kauf einer Hausratversicherung
+    source: topics:Dein Mietwagen im Ausland am besten buchen
     score: 0.55
     keywords:
-    - Hausrat
-    - Versicherung
-    - Checkliste
-  - topic: 'Essensplan für die Woche: Weniger Spontankäufe, weniger Reste'
-    pillar: frugalismus
-    signal: niche_hook
-    source: 'topics:Essensplan für die Woche: Weniger Spontankäufe, weniger Reste'
-    score: 0.55
-    keywords:
-    - Essensplan Woche
-    - Einkauf planen
-    - Lebensmittel sparen
-  - topic: 'Lebensmittel retten: So wirfst du weniger weg'
-    pillar: frugalismus
-    signal: niche_hook
-    source: 'topics:Lebensmittel retten: So wirfst du weniger weg'
-    score: 0.55
-    keywords:
-    - Lebensmittel retten
-    - Reste verwerten
-    - Haltbarkeit prüfen
-  - topic: Strompreis-Anpassung im Sommer ausnutzen
+    - Mietwagen
+    - Ausland
+    - Buchen
+  - topic: 'E-Auto laden: So senkst du deine Stromkosten'
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Strompreis-Anpassung im Sommer ausnutzen
+    source: 'topics:E-Auto laden: So senkst du deine Stromkosten'
     score: 0.55
     keywords:
-    - Strompreis
-    - Energiekosten
-    - Stromsparen
-  - topic: 'Zahnzusatzversicherung: Lohnt sich der Abschluss?'
+    - E-Auto Ladekosten
+    - Stromtarif E-Auto
+    - Wallbox sparen
+  - topic: 'Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
+    pillar: frugalismus
+    signal: niche_hook
+    source: 'topics:Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
+    score: 0.55
+    keywords:
+    - Fitnessstudio kündigen
+    - Mitgliedschaft beenden
+    - Vertragsstrafe vermeiden
+  - topic: 'Gastarife vergleichen: Kosten, Fristen und Verbrauch prüfen'
+    pillar: strom-sparen
+    signal: niche_hook
+    source: 'topics:Gastarife vergleichen: Kosten, Fristen und Verbrauch prüfen'
+    score: 0.55
+    keywords:
+    - Gastarife vergleichen
+    - Gasvergleich
+    - Gaskosten sparen
+    - Heizkosten senken
+  - topic: Günstige Reiseversicherungen für den Winterurlaub
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Zahnzusatzversicherung: Lohnt sich der Abschluss?'
+    source: topics:Günstige Reiseversicherungen für den Winterurlaub
     score: 0.55
     keywords:
-    - Zahnzusatzversicherung
-    - Zahnarztkosten sparen
-    - Zahnersatz versichern
+    - Reiseversicherungen
+    - Winterurlaub
+    - Versicherungsvergleich
+  - topic: 'Risikolebensversicherung für Familien: Die richtige Summe finden'
+    pillar: versicherungen
+    signal: niche_hook
+    source: 'topics:Risikolebensversicherung für Familien: Die richtige Summe finden'
+    score: 0.55
+    keywords:
+    - Risikolebensversicherung
+    - Versicherungssumme berechnen
+    - Familie absichern
 live_web:
   enabled: false
   findings: []
