@@ -287,6 +287,12 @@ def accelerate_recovery_slot(schedule: dict, state: dict, cfg: dict, channel: st
         return False, "Kanal deaktiviert"
 
     cadence = ch.get("cadence") or {}
+    # KADENZ (#1554): Die Sofortheilung zieht Slots nur an SENDETAGEN vor –
+    # am Wochenausgang (Mastodon nur Mo/Mi/Fr) würde sie sonst planwidrig
+    # am Sonntag posten und den Stille-Wachhund zuvor weiter beschwichtigen.
+    sendetage = set(cadence.get("days") or range(7))
+    if now.weekday() not in sendetage:
+        return False, "heute ist kein Sendetag des Kanals (Cadence)"
     max_day = int(cadence.get("max_per_day") or 1)
     if planner.posts_on_day(state, channel, now.date()) >= max_day:
         return False, f"Tageslimit {max_day} bereits erreicht"

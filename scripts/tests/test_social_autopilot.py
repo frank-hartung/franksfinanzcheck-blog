@@ -446,7 +446,9 @@ class TestStudioRollingPlan(unittest.TestCase):
         bauen.assert_called_once()
 
     def test_48h_recovery_zieht_genau_einen_slot_sicher_vor(self):
-        now = planner.localize(datetime(2026, 10, 4, 10, 45))
+        # Mo, 05.10.2026 – ein Sendetag des Mastodon-Rasters (Mo/Mi/Fr);
+        # die Sofortheilung darf nur an Sendetagen vorziehen (#1554).
+        now = planner.localize(datetime(2026, 10, 5, 10, 45))
         schedule = {"items": [
             {"id": "m:1", "channel": "mastodon", "slug": "eins",
              "scheduled_at": planner.iso(now + timedelta(hours=4)), "status": "planned"},
@@ -468,7 +470,7 @@ class TestStudioRollingPlan(unittest.TestCase):
         self.assertGreater(planner.parse_dt(schedule["items"][1]["scheduled_at"]), now)
 
     def test_48h_recovery_respektiert_mindestabstand(self):
-        now = planner.localize(datetime(2026, 10, 4, 10, 45))
+        now = planner.localize(datetime(2026, 10, 5, 10, 45))
         schedule = {"items": [{
             "id": "m:1", "channel": "mastodon", "slug": "eins",
             "scheduled_at": planner.iso(now + timedelta(hours=4)), "status": "planned",
@@ -481,6 +483,23 @@ class TestStudioRollingPlan(unittest.TestCase):
             schedule, state, CFG, "mastodon", now, {"mastodon"})
         self.assertFalse(healed)
         self.assertIn("Mindestabstand", reason)
+
+    def test_48h_recovery_feuert_nicht_auf_nicht_sendetag(self):
+        # Sonntag, 04.10.2026: Mastodon-Raster ist Mo/Mi/Fr – die
+        # Sofortheilung darf am Wochenausgang nichts vorziehen (#1554);
+        # der Stille-Wachhund meldet den Kanal sonst planwidrig als
+        # „geheilt“ und postet gegen die Sendetage-Regel.
+        now = planner.localize(datetime(2026, 10, 4, 10, 45))
+        schedule = {"items": [{
+            "id": "m:1", "channel": "mastodon", "slug": "eins",
+            "scheduled_at": planner.iso(now + timedelta(days=1, hours=4)),
+            "status": "planned",
+        }]}
+        state = {"history": [], "failures": []}
+        healed, reason = studio.accelerate_recovery_slot(
+            schedule, state, CFG, "mastodon", now, {"mastodon"})
+        self.assertFalse(healed)
+        self.assertIn("Sendetag", reason)
 
     def test_workflow_bietet_recovery_modus_an(self):
         path = os.path.join(BLOG_DIR, ".github", "workflows", "social-autopilot.yml")

@@ -26,6 +26,10 @@ Diese Tests beweisen die gehärteten Verträge gegen synthetische Repos
      ist Klasse `schutz`: sofortiger Abbruch OHNE Backoff-Runden, Meldung mit
      Reparatur-Anleitung – während Netzwerk-Transient und Non-Fast-Forward
      retrybar bleiben. Eine Regel wartet sich nicht weg.
+ 10. Faktenfrische-QUELLEN (Queue, Entscheidungen) werden strukturell
+     vereinigt – keine Seite wird verworfen (#1625); ihre PROJEKTIONEN
+     (Befundzustand, Akte, F4-Vorlage) folgen der gemergten Quelle. Die
+     redaktionellen Content-Konflikte darüber bleiben ein harter Stopp.
 
 Ausführung wie Bestands-Tests:  python3 -m unittest discover -s scripts/tests -v
 """
@@ -609,20 +613,174 @@ class RaceUndKonfliktTests(GitSyncTestBase):
         self.assertEqual(subprocess.check_output(
             ["git", "-C", str(self.bot_b), "status", "--porcelain"], text=True), "")
 
+    def _faktenfrische_struktur_merge(self, pfad, basis, a, b, pruefe):
+        """Faktenfrische-QUELLEN werden strukturell vereinigt (#1625).
+
+        Die echte Attributdatei erzwingt `merge=binary` – der Konflikt
+        bleibt also sichtbar. Früher stoppte git_sync hier mit `safe=0` und
+        der Faktenfrische-Lauf wurde dauerhaft rot (Run 156172822026), weil
+        beide Bots diese Dateien bei jedem Lauf schreiben. Jetzt vereinigt
+        ein 3-Wege-Struktur-Merge beide Stände belegbar; `pruefe` behauptet,
+        was vom Ergebnis erhalten sein muss – keine Seite wird verworfen.
+        """
+        attrs = (REPO_ROOT / ".gitattributes").read_text(encoding="utf-8")
+        self._commit(self.bot_a, ".gitattributes", attrs, "Schutz")
+        self._commit(self.bot_a, pfad, basis, "Basis")
+        self.assertEqual(self.run_sync(["--push-only"], repo=self.bot_a).returncode, 0)
+        subprocess.run(["git", "-C", str(self.bot_b), "pull", "-q", "--ff-only"], check=True)
+        self._commit(self.bot_a, pfad, a, "A: Fakten")
+        self.assertEqual(self.run_sync(["--push-only"], repo=self.bot_a).returncode, 0)
+        self._commit(self.bot_b, pfad, b, "B: Fakten")
+        res = self.run_sync(["--push-only"])
+        self.assertEqual(res.returncode, 0, res.stdout + res.stderr)
+        self.assertIn("Bot-Artefakt-Konflikte automatisch gelöst", res.stdout)
+        self.assertIn("Struktur-Merge", res.stdout)
+        inhalt = self.origin_read(pfad)
+        self.assertNotIn("<<<<<<<", inhalt, "Konfliktmarkern im Ergebnis")
+        pruefe(inhalt)
+        # Beide Commits sind Teil der Historie – kein Stand wurde verworfen.
+        log = self.origin_log()
+        self.assertIn("A: Fakten", log)
+        self.assertIn("B: Fakten", log)
+
+    @staticmethod
+    def _queue_fixture(fachbefunde, erzeugt):
+        import json as _json
+        return _json.dumps({
+            "schema": 2, "erzeugt": erzeugt,
+            "uebersicht": {"gesamt": 3},
+            "fachbefunde": fachbefunde,
+            "kapazitaet": {"stichtag": "2026-12-01"},
+            "abbrueche": [],
+            "arbeitsvorrat": [], "offen": [], "vorlauf": [],
+            "laeufe": [],
+        }, ensure_ascii=False, indent=2) + "\n"
+
     def test_faktenfrische_queue_konflikt_verwirft_keine_seite(self):
-        self._faktenfrische_konflikt_bleibt_unangetastet(
-            "data/faktenfrische_queue.json", '{"a": 1, "b": 1}\n',
-            '{"a": 2, "b": 1}\n', '{"a": 1, "b": 2}\n')
+        import json as _json
+        basis = self._queue_fixture(
+            [{"id": "stamm", "slug": "a-seite",
+              "zuletzt_gesehen": "2026-12-01"}], "2026-12-01 00:00 UTC")
+        a = self._queue_fixture(
+            [{"id": "stamm", "slug": "a-seite",
+              "zuletzt_gesehen": "2026-12-01"},
+             {"id": "neu-a", "slug": "a-seite",
+              "zuletzt_gesehen": "2026-12-02"}], "2026-12-02 00:00 UTC")
+        b = self._queue_fixture(
+            [{"id": "stamm", "slug": "a-seite",
+              "zuletzt_gesehen": "2026-12-01"},
+             {"id": "neu-b", "slug": "b-seite",
+              "zuletzt_gesehen": "2026-12-03"}], "2026-12-03 00:00 UTC")
+
+        def pruefe(inhalt):
+            daten = _json.loads(inhalt)
+            ids = {e["id"] for e in daten["fachbefunde"]}
+            self.assertEqual(ids, {"stamm", "neu-a", "neu-b"},
+                            "eine Seite hat Befunde verloren")
+            self.assertEqual(daten["erzeugt"], "2026-12-03 00:00 UTC",
+                             "der frische Lauf gewinnt den Zeitstempel")
+            self.assertEqual(daten["arbeitsvorrat"], [])
+            self.assertEqual(daten["offen"], [])
+            self.assertEqual(daten["vorlauf"], [])
+
+        self._faktenfrische_struktur_merge(
+            "data/faktenfrische_queue.json", basis, a, b, pruefe)
+
+    def test_faktenfrische_queue_konflikt_bewaehrt_die_partition(self):
+        # Schema 2 (#1126): offen/vorlauf sind eine feldgleiche Ableitung aus
+        # arbeitsvorrat. A schiebt einen Eintrag nach vorlauf, B hängt einen
+        # neuen fälligen Eintrag an – der Merge darf die Zerlegung nicht
+        # zerreißen und nicht feldgleich werden lassen.
+        import json as _json
+        # Reale Schema-2-Felder: `faellig` ist ein Bool-Flag, `frist` das
+        # Datum, `status` eine Ableitung aus den Flags (queue_status_von).
+        alt = {"slug": "alt-seite", "titel": "Alt", "status": "faellig",
+               "faellig": True, "befund": False, "unvollstaendig": False,
+               "frist": "2026-12-05", "grund": "Frist"}
+        alt_vorlauf = {"slug": "alt-seite", "titel": "Alt", "status": "vorlauf",
+                       "faellig": False, "befund": False,
+                       "unvollstaendig": False, "frist": "2026-12-21",
+                       "grund": "Frist"}
+        neu = {"slug": "neu-seite", "titel": "Neu", "status": "faellig",
+               "faellig": True, "befund": False, "unvollstaendig": False,
+               "frist": "2026-12-08", "grund": "Neu fällig"}
+
+        def queue(vorrat, offen, vorlauf, erzeugt):
+            return _json.dumps({
+                "schema": 2, "erzeugt": erzeugt,
+                "uebersicht": {"gesamt": 2}, "fachbefunde": [],
+                "kapazitaet": {"stichtag": "2026-12-01"}, "abbrueche": [],
+                "arbeitsvorrat": vorrat, "offen": offen, "vorlauf": vorlauf,
+                "laeufe": [],
+            }, ensure_ascii=False, indent=2) + "\n"
+
+        basis = queue([alt], [alt], [], "2026-12-01 00:00 UTC")
+        a = queue([alt_vorlauf], [], [alt_vorlauf], "2026-12-02 00:00 UTC")
+        b = queue([alt, neu], [alt, neu], [], "2026-12-03 00:00 UTC")
+
+        def pruefe(inhalt):
+            daten = _json.loads(inhalt)
+            slugs = {e["slug"] for e in daten["arbeitsvorrat"]}
+            self.assertEqual(slugs, {"alt-seite", "neu-seite"})
+            self.assertEqual({e["slug"] for e in daten["offen"]}
+                             | {e["slug"] for e in daten["vorlauf"]},
+                             slugs, "Partition deckt den Vorrat nicht ab")
+            self.assertEqual({e["slug"] for e in daten["offen"]}
+                             & {e["slug"] for e in daten["vorlauf"]}, set(),
+                             "Partition überschneidet sich")
+            vorrat = {e["slug"]: e for e in daten["arbeitsvorrat"]}
+            for teil in daten["offen"] + daten["vorlauf"]:
+                self.assertEqual(vorrat[teil["slug"]], teil,
+                                 "Teil ist nicht feldgleich zum Vorrat")
+            self.assertEqual([e["slug"] for e in daten["vorlauf"]],
+                             ["alt-seite"], "A's Verschiebung gilt")
+            self.assertEqual([e["slug"] for e in daten["offen"]],
+                             ["neu-seite"], "B's neuer Eintrag bleibt")
+
+        self._faktenfrische_struktur_merge(
+            "data/faktenfrische_queue.json", basis, a, b, pruefe)
 
     def test_faktenfrische_entscheidungen_konflikt_verwirft_keine_seite(self):
-        self._faktenfrische_konflikt_bleibt_unangetastet(
-            "data/faktenfrische_entscheidungen.yaml", "a: 1\nb: 1\n",
-            "a: 2\nb: 1\n", "a: 1\nb: 2\n")
+        basis = ("entscheidungen:\n"
+                 "- slug: artikel-eins\n  befund_id: f1\n"
+                 "  entschieden_am: '2026-11-01'\n")
+        a = basis + ("- slug: artikel-zwei\n  befund_id: f2\n"
+                     "  entschieden_am: '2026-11-02'\n")
+        b = basis + ("- slug: artikel-drei\n  befund_id: f3\n"
+                     "  entschieden_am: '2026-11-03'\n")
 
-    def test_f4_vorlage_konflikt_verwirft_keine_seite(self):
-        self._faktenfrische_konflikt_bleibt_unangetastet(
-            "F4-ENTSCHEIDUNGSVORLAGE.md", "Akte\nMitte\nEnde\n",
-            "Akte neu\nMitte\nEnde\n", "Akte\nMitte\nEnde neu\n")
+        def pruefe(inhalt):
+            for befund in ("f1", "f2", "f3"):
+                self.assertIn(befund, inhalt,
+                              f"Entscheidung {befund} wurde verworfen")
+
+        self._faktenfrische_struktur_merge(
+            "data/faktenfrische_entscheidungen.yaml", basis, a, b, pruefe)
+
+    def test_f4_vorlage_konflikt_friscge_fassung_gewinnt_und_wird_abgeleitet(self):
+        # F4 ist eine PROJEKTION (erzeugt aus Befundzustand + Entscheidungen):
+        # Sie trägt keine eigene Information. Die frische Fassung gewinnt
+        # (--theirs); der Nachzugs-Haken in git_sync erzeugt sie in echten
+        # Repos aus den in derselben Welle gemergten Quellen neu. Im
+        # synthetischen Repo fehlt der Generator – dann bleibt die frische
+        # Fassung stehen, nie die alte.
+        basis = "Akte\nMitte\nEnde\n"
+        a = "Akte neu\nMitte\nEnde\n"
+        b = "Akte\nMitte\nEnde neu\n"
+        attrs = (REPO_ROOT / ".gitattributes").read_text(encoding="utf-8")
+        self._commit(self.bot_a, ".gitattributes", attrs, "Schutz")
+        self._commit(self.bot_a, "F4-ENTSCHEIDUNGSVORLAGE.md", basis, "Basis")
+        self.assertEqual(self.run_sync(["--push-only"], repo=self.bot_a).returncode, 0)
+        subprocess.run(["git", "-C", str(self.bot_b), "pull", "-q", "--ff-only"], check=True)
+        self._commit(self.bot_a, "F4-ENTSCHEIDUNGSVORLAGE.md", a, "A: Fakten")
+        self.assertEqual(self.run_sync(["--push-only"], repo=self.bot_a).returncode, 0)
+        self._commit(self.bot_b, "F4-ENTSCHEIDUNGSVORLAGE.md", b, "B: Fakten")
+        res = self.run_sync(["--push-only"])
+        self.assertEqual(res.returncode, 0, res.stdout + res.stderr)
+        self.assertIn("automatisch gelöst", res.stdout)
+        self.assertIn("Projektion", res.stdout)
+        self.assertEqual(self.origin_read("F4-ENTSCHEIDUNGSVORLAGE.md"), b,
+                         "die frische Fassung des laufenden Bots muss gewinnen")
 
     def test_gepruefter_heizoel_reserve_entwurf_bleibt_auch_mit_pool_politik_erhalten(self):
         pfad = ("content/posts/2026-11-13-heizoel-preise-2026-"

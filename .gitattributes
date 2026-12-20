@@ -97,11 +97,18 @@ data/reserve-janitor-state.json merge=binary
 # Änderungen müssen deshalb sichtbar konflikten; insbesondere darf git_sync
 # bei der Queue nicht einfach eine Seite verwerfen. Den Zustand/Akte nach
 # belegter Auflösung aus den Quellen neu ableiten (siehe Incident-Dokument).
+# 20.12.2026 (#1625): `merge=binary` erzwingt weiterhin den sichtbaren
+# Konflikt – git_sync.sh löst ihn jetzt belegbar strukturell auf (3-Wege-
+# Union nach Eintrags-Identität, Queue-Partition aus dem Vorrat neu gebaut,
+# Projektionen aus den gemergten Quellen neu erzeugt). Ohne sichtbaren
+# Konflikt gäbe es diese Prüfung nicht mehr; ohne Struktur-Merge bliebe der
+# Reserve-Lauf dauerhaft rot (Run 156172822026).
 data/faktenfrische_queue.json merge=binary
 data/faktenfrische_entscheidungen.yaml merge=binary
 data/faktenfrische_befunde_1072.yaml merge=binary
 data/faktenfrische_befunde_state.json merge=binary
 data/faktenfrische_merge_quarantaene_*.json merge=binary
+data/f4_autopilot_state.json merge=binary
 /BEFUND-AKTE.md merge=binary
 /F4-ENTSCHEIDUNGSVORLAGE.md merge=binary
 

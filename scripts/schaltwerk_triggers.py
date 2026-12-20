@@ -303,6 +303,54 @@ def trigger_kanal_standby(params: dict, ctx: dict) -> list[dict]:
     return events
 
 
+def _cadence_karte() -> dict:
+    """Kanal-Cadence (days/times) aus channels.yaml – leer bei Lesefehler."""
+    try:
+        import social_channels as sch
+
+        return sch.channel_map(sch.load_config())
+    except Exception:  # noqa: BLE001 – ohne Raster gilt die alte Schwelle
+        return {}
+
+
+def _sendefenster_verstrichen(kanal_id: str, karte: dict, seit,
+                              jetzt) -> bool:
+    """True, wenn seit `seit` (naiv, Berlin) ein Sendefenster des Kanals lag.
+
+    KADENZ-STILLE (Dauerheilung #1554, 20.12.2026): Kanäle mit Raster
+    (z. B. Mastodon nur Mo/Mi/Fr) überschreiten jede reine
+    Stunden-Schwelle OHNE Ausfall – Freitagabend → Montagmorgen sind
+    >48 h, obwohl der Kanal exakt planmäßig schweigt. Der Wachhund zählt
+    deshalb nur Sendefenster: erst wenn (a) heute ein Sendetag ist und
+    (b) seit dem letzten Post mindestens ein cadence-Slot
+    (Wochentag + Uhrzeit) verstrichen ist, ist Stille ein Befund.
+    Ohne hinterlegtes Raster gilt das alte Verhalten (Schwelle allein);
+    ein Kanal, der nie gepostet hat, meldet sich weiterhin sofort
+    (der Aufrufer prüft das vorab).
+    """
+    ch = karte.get(kanal_id) or {}
+    cadence = ch.get("cadence") or {}
+    tage = set(cadence.get("days") or [])
+    uhrzeiten = [str(u) for u in (cadence.get("times") or [])]
+    if not tage or not uhrzeiten:
+        return True
+    if jetzt.weekday() not in tage:
+        return False
+    tag = seit.date()
+    while tag <= jetzt.date():
+        if tag.weekday() in tage:
+            for uhr in uhrzeiten:
+                try:
+                    stunde, minute = (int(x) for x in uhr.split(":")[:2])
+                except (TypeError, ValueError):
+                    continue
+                slot = datetime(tag.year, tag.month, tag.day, stunde, minute)
+                if seit < slot <= jetzt:
+                    return True
+        tag += timedelta(days=1)
+    return False
+
+
 def trigger_kanal_stille(params: dict, ctx: dict) -> list[dict]:
     """Ein sendebereiter Kanal hat seit X Stunden nichts veröffentlicht.
 
@@ -313,6 +361,10 @@ def trigger_kanal_stille(params: dict, ctx: dict) -> list[dict]:
     wahrscheinliche Ursache mit – häufigste Gate-Blockade, Anzahl blockierter
     Slots, Quarantäne-Stand und Planbestand. Die Meldung sagt damit sofort,
     WER oder WAS den Kanal hält, statt nur „sendet nicht" zu melden.
+
+    KADENZ (#1554): Die Stunden-Schwelle allein meldet jedes Wochenende
+    falsch – eskaliert wird nur noch über ein tatsächlich versäumtes
+    Sendefenster (siehe `_sendefenster_verstrichen`).
     """
     import schaltwerk
     import schaltwerk_actions as act
@@ -327,6 +379,7 @@ def trigger_kanal_stille(params: dict, ctx: dict) -> list[dict]:
     except Exception:  # noqa: BLE001
         return []
 
+    karte = _cadence_karte()
     events = []
     for kanal in act.kanal_zustand():
         if not kanal["bereit"]:
@@ -335,6 +388,9 @@ def trigger_kanal_stille(params: dict, ctx: dict) -> list[dict]:
                    if e.get("channel") == kanal["id"] and e.get("ok")]
         letzter = _naiv(schaltwerk.parse_dt((verlauf[-1].get("posted_at") if verlauf else "") or ""))
         if letzter and _naiv(jetzt) - letzter < timedelta(hours=stunden):
+            continue
+        if letzter and not _sendefenster_verstrichen(
+                kanal["id"], karte, letzter, _naiv(jetzt)):
             continue
 
         cid = kanal["id"]

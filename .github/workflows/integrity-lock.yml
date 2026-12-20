@@ -105,6 +105,21 @@ jobs:
         with:
           python-version: "3.12"
 
+      # REIHENFOLGE IST PFLICHT – MESCHWERZEUG ZUERST (20.12.2026):
+      # `actions/setup-python` bringt PyYAML NICHT mit (anders als die
+      # System-Pythons der Läufer) – das war die #661-Lehre: eine
+      # YAML-lesende Wache, die ohne Werkzeug „heil“ meldet. Bisher stand
+      # die Installation erst NACH den Siegel-Verträgen; die laufen aber
+      # mit `test_git_sync`, dessen Faktenfrische-Struktur-Merge (#1625)
+      # die Entscheidungs-YAML parst. In CI (Run 50666736958, 20.12.2026)
+      # scheiterte der Merge dadurch sichtbar, lokal (venv) war er grün.
+      # Jetzt geht das Messwerkzeug vor ALLEN Prüfschritten – die
+      # Workflow-Vertrags-Wache und der Artefakt-Wächter stehen weiter
+      # hinten und bleiben damit ohnehin dahinter (test_wache_laeuft_nach_
+      # der_pyyaml_installation hält die Reihenfolge fest).
+      - name: Messwerkzeug vervollständigen (PyYAML)
+        run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+
       - name: Integritäts-Siegel prüfen (HARD STOP – Sabotage-Schutz)
         run: python3 scripts/integrity_guard.py --gate
 
@@ -149,17 +164,6 @@ jobs:
       #   A4 Git-Konfliktmarker · A5 YAML · A6 Frontmatter (Hugo-Build-Killer)
       # Bewusst OHNE `--heal`: Ein Pull-Request wird nicht still verändert,
       # er wird gemeldet. Die Selbstheilung gehört in den Reserve-Lauf.
-      # Dauerhafte Antwort auf #661 (08.10.2026): Der Wächter liest YAML und
-      # Frontmatter – `actions/setup-python` bringt PyYAML NICHT mit (anders
-      # als die System-Pythons der Läufer). Ohne das Werkzeug meldete die
-      # Wache „heil“, ohne YAML je gelesen zu haben: ein Hart-Gate, das bei
-      # fehlendem Messwerkzeug grün wird. Die Wache selbst ist seit #661
-      # fail-closed („nicht geprüft“ statt Stille) – dieser Schritt sorgt
-      # dafür, dass sie hier gar nicht erst blind läuft. Jeder andere
-      # Python-Job dieses Repos installiert PyYAML genauso.
-      - name: Messwerkzeug vervollständigen (PyYAML)
-        run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
-
       # REIHENFOLGE IST PFLICHT: Diese Wache liest YAML, und
       # `actions/setup-python` bringt PyYAML NICHT mit. Am 31.10.2026 stand
       # sie beim ersten Versuch VOR diesem Schritt und wurde im Selbsttest
