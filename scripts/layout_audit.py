@@ -418,16 +418,16 @@ def check_alts():
                   f"geprüft ({len(pages)} Seiten), 0 ohne Alt-Text.")
 
     # Frontmatter-Seite: nur VERÖFFENTLICHTE Beiträge mit Cover, aber ohne alt
+    #
+    # EINE QUELLE (Reparatur 20.12.2026, #1630): Hier liefen ZWEI Schleifen
+    # übereinander – eine tote Rechenschleife (Regex-Parser) und darunter die
+    # eigentliche Auswertung über `post_frontmatter()`. Deren `elif` las dabei
+    # `cover_alt` aus der toten Schleiche: der letzte Post des Glob-Reihenfolge
+    # entschied für ALLE Beiträge, ob „Cover ohne cover.alt" oder die falsche
+    # Meldung „kein cover.image im Frontmatter" kam – neun SubTests der
+    # Regressionssuite fielen dadurch an jedem Kalendertag (Uhr-Probe #1630).
+    # Jetzt zählt nur noch, was dieselbe Schleife auch gelesen hat.
     problems, drafts_without_cover = [], []
-    for f in glob.glob(os.path.join(ROOT, "content", "posts", "*", "index.md")):
-        with open(f, encoding="utf-8") as fh:
-            text = fh.read()
-        fm = text.split("---")[1] if text.startswith("---") else ""
-        slug = os.path.basename(os.path.dirname(f))
-        draft = bool(re.search(r"^draft:\s*true", fm, re.M))
-        cover_image = frontmatter_scalar(fm, "image", section="cover")
-        cover_alt = frontmatter_scalar(fm, "alt", section="cover")
-        has_cover = bool(cover_image and cover_image.startswith("images/covers/"))
     for slug, fm, cover in post_frontmatter():
         draft = fm.get("draft") is True
         has_cover = (cover.get("image") or "").strip().startswith("images/covers/")
@@ -435,10 +435,15 @@ def check_alts():
         if not has_cover:
             if draft:
                 drafts_without_cover.append(slug)
+            elif "cover" not in fm:
+                # Kein cover-Block im Frontmatter: og:image entsteht erst im
+                # Build – das ist der Normalfall ohne Share-Bild (Test #1514).
+                problems.append((slug, "kein cover.image im Frontmatter "
+                                       "(og:image separat im Build geprüft)"))
             else:
+                # cover-Block da, aber ohne brauchbares image: das Share-Bild
+                # fehlt tatsächlich (Top-Level-Bildfelder kaschieren das nicht).
                 problems.append((slug, "kein Cover (og:image/Share-Bild fehlt)"))
-        elif not cover_alt or not cover_alt.strip():
-                problems.append((slug, "kein cover.image im Frontmatter (og:image separat im Build geprüft)"))
         elif not alt:
             problems.append((slug, "Cover ohne cover.alt"))
     if problems:
