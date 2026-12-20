@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T22:18:56Z",
+  "generated_at": "2026-12-20T01:09:39Z",
   "modus": "kandidaten",
-  "commit": "85b0cc49f2fce91936e5ebac3ae139bdc00266b1",
+  "commit": "f2abd9afb84cb872782c68e5e360a55490c67aa5",
   "kapazitaet": {
-    "stichtag": "2026-12-19",
-    "basis": "2026-12-19",
+    "stichtag": "2026-12-20",
+    "basis": "2026-12-20",
     "projiziert": false,
     "artikel": 176,
-    "faellig": 20,
-    "ueberfaellig": 8,
-    "ueberfaellig_max_tage": 5,
+    "faellig": 23,
+    "ueberfaellig": 13,
+    "ueberfaellig_max_tage": 6,
     "naechste_frist": {
-      "slug": "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
-      "frist": "2026-12-20",
+      "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
+      "frist": "2026-12-21",
       "restlaufzeit": 1
     },
-    "budget": 20,
+    "budget": 23,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 20.0,
+    "kapazitaet_je_tag": 23.0,
     "bedarf_je_tag": 4.233,
     "bedarf_je_woche": 29.6,
-    "deckung_prozent": 472.4,
+    "deckung_prozent": 543.3,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 8,
+    "verletzungen_alt": 13,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -35,8 +35,8 @@
         "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
         "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
         "frist": "2026-12-14",
-        "tag": "2026-12-19",
-        "tage_zu_spaet": 5,
+        "tag": "2026-12-20",
+        "tage_zu_spaet": 6,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -44,8 +44,8 @@
         "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
         "frist": "2026-12-14",
-        "tag": "2026-12-19",
-        "tage_zu_spaet": 5,
+        "tag": "2026-12-20",
+        "tage_zu_spaet": 6,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -53,8 +53,44 @@
         "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
         "frist": "2026-12-14",
-        "tag": "2026-12-19",
-        "tage_zu_spaet": 5,
+        "tag": "2026-12-20",
+        "tage_zu_spaet": 6,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
+        "titel": "Haushaltsbuch führen: App, Excel oder Stift im Vergleich",
+        "frist": "2026-12-19",
+        "tag": "2026-12-20",
+        "tage_zu_spaet": 1,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
+        "titel": "Frugalismus-Tipps: Mehr Freiheit durch klugen Verzicht",
+        "frist": "2026-12-19",
+        "tag": "2026-12-20",
+        "tage_zu_spaet": 1,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
+        "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
+        "frist": "2026-12-19",
+        "tag": "2026-12-20",
+        "tage_zu_spaet": 1,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
+        "titel": "Kreditkarte vergleichen: Kostenlos und sicher zahlen",
+        "frist": "2026-12-19",
+        "tag": "2026-12-20",
+        "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -62,8 +98,8 @@
         "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
         "frist": "2026-12-14",
-        "tag": "2026-12-19",
-        "tage_zu_spaet": 5,
+        "tag": "2026-12-20",
+        "tage_zu_spaet": 6,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -71,8 +107,8 @@
         "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
         "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
         "frist": "2026-12-14",
-        "tag": "2026-12-19",
-        "tage_zu_spaet": 5,
+        "tag": "2026-12-20",
+        "tage_zu_spaet": 6,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -80,8 +116,8 @@
         "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
         "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-19",
-        "tage_zu_spaet": 5,
+        "tag": "2026-12-20",
+        "tage_zu_spaet": 6,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -89,8 +125,8 @@
         "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
         "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
         "frist": "2026-12-14",
-        "tag": "2026-12-19",
-        "tage_zu_spaet": 5,
+        "tag": "2026-12-20",
+        "tage_zu_spaet": 6,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -98,7 +134,16 @@
         "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
         "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
         "frist": "2026-12-18",
-        "tag": "2026-12-19",
+        "tag": "2026-12-20",
+        "tage_zu_spaet": 2,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
+        "titel": "Flugvergleich im Winter: So findest du echte Billigflüge",
+        "frist": "2026-12-19",
+        "tag": "2026-12-20",
         "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
@@ -109,7 +154,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-18",
+      "bis": "2027-04-19",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -117,13 +162,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 8
+      "rueckstand_verletzungen": 13
     },
     "sockel": 12,
-    "empfohlenes_budget": 20,
+    "empfohlenes_budget": 23,
     "empfehlung_erreicht": true,
     "hartes_limit": 27,
-    "spitze_geprueft": 51
+    "spitze_geprueft": 50
   },
   "ursachen": [
     {
@@ -189,9 +234,12 @@
         "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
         "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
         "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
-        "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege"
+        "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
+        "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
+        "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
+        "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang"
       ],
-      "anzahl": 4
+      "anzahl": 7
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -215,9 +263,9 @@
     "ueberholt": 292,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 50,
+    "aeltester_tage": 51,
     "frist_tage": 14,
-    "ueber_frist": 231,
+    "ueber_frist": 241,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
@@ -579,7 +627,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-19",
       "siegel_drift": "unverändert",
@@ -588,7 +636,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
@@ -629,7 +677,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-19",
       "siegel_drift": "unverändert",
@@ -638,7 +686,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
@@ -875,7 +923,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-19",
       "siegel_drift": "unverändert",
@@ -884,7 +932,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
@@ -923,6 +971,12 @@
       "naechste_pruefung": "2026-12-20",
       "siegel_drift": "unverändert",
       "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
@@ -966,6 +1020,12 @@
       "naechste_pruefung": "2026-12-20",
       "siegel_drift": "unverändert",
       "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
@@ -1916,7 +1976,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-19",
       "siegel_drift": "unverändert",
@@ -1925,7 +1985,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
@@ -2058,6 +2118,12 @@
       "naechste_pruefung": "2026-12-20",
       "siegel_drift": "unverändert",
       "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
