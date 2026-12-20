@@ -355,10 +355,14 @@ jobs:
       # (eine Quelle), legt jeden Selbsttest zusätzlich unter eine um 97 und
       # 1461 Tage vorgestellte Uhr (Datumsbomben kippen am Tag des Einbaus)
       # und meldet es als Befund, wenn ein Selbsttest den Arbeitsbaum
-      # schreibt (C15). Kosten: ~1 Minute in einem 120-Minuten-Lauf.
+      # schreibt (C15). Kosten: ~7 Minuten (626 Uhr-Proben; lokaler Maß
+      # 20.12.2026) – die ursprünglichen 10 Minuten schnitten den Lauf
+      # mitten durch die Uhr-Proben ab, alle Stufen 0–5 wurden übersprungen
+      # und der Pool blieb ohne Quellen (#1230). 30 Minuten lassen
+      # Reserve-Puffer für langsamere Runner.
       - name: Selbsttests aller Wachen (entdeckt, uhrfest, schreibfrei)
         id: wachen
-        timeout-minutes: 10
+        timeout-minutes: 30
         run: |
           set -o pipefail
           python3 scripts/selftest_runner.py | tee selbsttests.log
