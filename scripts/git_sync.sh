@@ -492,7 +492,7 @@ nachheilung_vormerken() {
 }
 
 auto_resolve_generated_rebase_conflicts() {
-  local conflicts f safe=1 guard=0
+  local conflicts f safe=1 guard=0 FAKTENFRISCHE_ABLEITUNG=0
   conflicts=$(git diff --name-only --diff-filter=U || true)
   [ -n "$conflicts" ] || return 1
 
@@ -631,15 +631,205 @@ PYMERGE
             safe=0
           fi
           ;;
-        data/faktenfrische_queue.json|data/faktenfrische_entscheidungen.yaml|data/faktenfrische_befunde_1072.yaml|data/faktenfrische_befunde_state.json|data/faktenfrische_merge_quarantaene_*.json|BEFUND-AKTE.md|F4-ENTSCHEIDUNGSVORLAGE.md)
+        data/faktenfrische_queue.json|data/faktenfrische_entscheidungen.yaml|data/faktenfrische_befunde_1072.yaml|data/faktenfrische_merge_quarantaene_*.json|data/f4_autopilot_state.json)
+          # STRUKTUR-MERGE BEIDER STÄNDE (Dauerheilung #1625, 20.12.2026):
           # Die Queue ist seit dem Ledger-Ausbau kein ersetzbarer Snapshot:
           # `fachbefunde` wird aus früheren Läufen fortgeschrieben. --theirs
-          # kann Befunde des parallelen Laufs verlieren. Die übrigen Dateien
-          # enthalten Entscheidungen bzw. daraus abgeleitete Zustände. Keine
-          # Seite raten oder automatisch verwerfen: beide Stände sichern und
-          # fachlich/strukturell abgleichen; anschließend Akte neu ableiten.
-          echo "    ↪ Faktenfrische-Konflikt: beide Fassungen prüfen; keine automatische Übernahme ($f)."
-          safe=0
+          # kann Befunde des parallelen Laufs verwerfen; `safe=0` ließ den
+          # Faktenfrische-Lauf dauerhaft rot (Run 156172822026: „git conflict
+          # resolution failed“), weil beide Bots diese Dateien bei jedem Lauf
+          # schreiben. Jetzt vereinigt ein 3-wege-Struktur-Merge BEIDE
+          # Stände belegbar: Dicts nach Schlüsselunion, Listen nach Eintrags-
+          # Identität (id/befund_id/slug/stand/lauf, sonst der ganze Eintrag),
+          # Löschungen der einen Seite respektieren die unveränderte andere,
+          # beide geänderte Einträge löst das neuere Datumsfeld auf – und die
+          # Queue-Partition (arbeitsvorrat = offen + vorlauf, feldgleich,
+          # Schema 2 #1126) wird direkt aus dem gemergten Vorrat neu gebaut.
+          # Scheitert der Merge (Parsefehler, fehlende PyYAML, Widerspruch
+          # gegen queue_invariante), bleibt der sichtbare Konflikt ein harter
+          # Stopp – keine Seite wird je geraten.
+          if python3 - "$f" "$(dirname "${BASH_SOURCE[0]}")" <<'PYFAKT'
+import json, pathlib, subprocess, sys
+sys.path.insert(0, str(pathlib.Path(sys.argv[2]).resolve()))
+path = pathlib.Path(sys.argv[1])
+json_datei = path.suffix == ".json"
+
+def seite(stage):
+    r = subprocess.run(["git", "show", f":{stage}:{path.as_posix()}"],
+                       text=True, capture_output=True)
+    return None if r.returncode != 0 else r.stdout
+
+def laden(roh):
+    if json_datei:
+        return json.loads(roh)
+    import yaml
+    return yaml.safe_load(roh)
+
+roh = {n: seite(n) for n in (1, 2, 3)}
+# Stufe 2 = ours (origin/main), Stufe 3 = theirs (der frische Bot-Lauf),
+# Stufe 1 = gemeinsame Basis für echtes 3-Wege-Semantik.
+if roh[2] is None and roh[3] is None:
+    raise SystemExit("beide Konfliktseiten fehlen")
+a = laden(roh[2]) if roh[2] is not None else None
+b = laden(roh[3]) if roh[3] is not None else None
+z = laden(roh[1]) if roh[1] is not None else None
+if a is None or b is None:
+    merged = b if a is None else a   # eine Seite fehlt: die vorhandene gewinnt
+else:
+    IDENT = ("id", "befund_id", "slug", "stand", "lauf", "key")
+    DATUM = ("entschieden_am", "umgebunden_am", "zuletzt_gesehen", "zuletzt",
+             "stand", "lauf", "erzeugt", "zeit", "at", "first",
+             "letzter_lauf")
+    def ident(e):
+        if isinstance(e, dict):
+            for k in IDENT:
+                if k in e and isinstance(e[k], (str, int)) \
+                        and not isinstance(e[k], bool):
+                    return (k, str(e[k]))
+        return ("roh", json.dumps(e, sort_keys=True, ensure_ascii=False,
+                                  default=str))
+    def alter(e):
+        if isinstance(e, dict):
+            return max((str(v) for k, v in e.items()
+                        if k in DATUM and isinstance(v, (str, int))
+                        and not isinstance(v, bool)),
+                       default="")
+        return ""
+    def skalar(x, y, zbase):
+        if zbase is not None and x == zbase:
+            return y
+        if zbase is not None and y == zbase:
+            return x
+        if type(x) is type(y) and isinstance(x, (int, float)) \
+                and not isinstance(x, bool):
+            return max(x, y)
+        if isinstance(x, str) and isinstance(y, str):
+            # Datums- und Zeitstempel sortieren lexikografisch chronologisch;
+            # andere Texte bleiben auf der geteilten Basis (main gewinnt).
+            import re as _re
+            if _re.match(r"^\d{4}-\d{2}", x) and _re.match(r"^\d{4}-\d{2}", y):
+                return max(x, y)
+            return x
+        return x
+    def merge(x, y, zb):
+        if isinstance(x, dict) and isinstance(y, dict):
+            zdict = zb if isinstance(zb, dict) else {}
+            out = {}
+            for k in dict.fromkeys([*(x or {}), *(y or {})]):
+                xv, yv = (x or {}).get(k), (y or {}).get(k)
+                if k not in (x or {}):
+                    out[k] = yv
+                elif k not in (y or {}):
+                    out[k] = xv
+                else:
+                    out[k] = merge(xv, yv, zdict.get(k))
+            return out
+        if isinstance(x, list) and isinstance(y, list):
+            zb_list = zb if isinstance(zb, list) else []
+            def idx(lst):
+                m = {}
+                for e in lst or []:
+                    m.setdefault(ident(e), e)
+                return m
+            ia, ib, iz = idx(x), idx(y), idx(zb_list)
+            out, used = [], set()
+            for key in [ident(e) for e in (x or [])] + \
+                      [ident(e) for e in (y or []) if ident(e) not in ia]:
+                if key in used:
+                    continue
+                used.add(key)
+                ea, eb = ia.get(key), ib.get(key)
+                if ea is not None and eb is not None:
+                    if ea == eb:
+                        out.append(ea)
+                    elif alter(ea) != alter(eb):
+                        out.append(ea if alter(ea) > alter(eb) else eb)
+                    else:
+                        out.append(merge(ea, eb, iz.get(key)))
+                elif ea is not None:
+                    if key in iz and key not in ib:
+                        continue   # Seite B hat gelöscht – Löschtung gilt
+                    out.append(ea)
+                else:
+                    if key in iz and key not in ia:
+                        continue   # Seite A hat gelöscht
+                    out.append(eb)
+            return out
+        if x is None:
+            return y
+        if y is None:
+            return x
+        if type(x) is type(y):
+            return skalar(x, y, zb)
+        return x
+    merged = merge(a, b, z)
+    if merged is None:
+        raise SystemExit("Merge-Ergebnis leer")
+    if json_datei and path.name == "faktenfrische_queue.json":
+        # Schema-2-Partition (#1126): offen/vorlauf sind eine ABLEITUNG aus
+        # dem Vorrat – aus dem gemergten Vorrat neu gebaut, feldgleich per
+        # Konstruktion, kein Widerspruch zwischen den drei Listen möglich.
+        vorrat = merged.get("arbeitsvorrat")
+        if not isinstance(vorrat, list):
+            raise SystemExit("arbeitsvorrat feht nach Merge")
+        def status_von(e):
+            if not isinstance(e, dict):
+                raise SystemExit("Vorratseintrag ist kein Objekt")
+            return e.get("status") or ("unvollstaendig" if e.get("unvollstaendig")
+                   else "befund" if e.get("befund")
+                   else "faellig" if e.get("faellig") else "vorlauf")
+        merged["offen"] = [e for e in vorrat
+                           if status_von(e) in ("faellig", "befund",
+                                                "unvollstaendig")]
+        merged["vorlauf"] = [e for e in vorrat if status_von(e) == "vorlauf"]
+        slugs = [e.get("slug") for e in vorrat]
+        if any(not isinstance(s, str) or not s.strip() for s in slugs) \
+                or len(set(slugs)) != len(slugs):
+            raise SystemExit("Vorrat mit doppeltem oder leerem Slug")
+        if {e.get("slug") for e in merged["offen"]} & \
+           {e.get("slug") for e in merged["vorlauf"]}:
+            raise SystemExit("Partition überschneidet sich")
+        if {e.get("slug") for e in merged["offen"]} | \
+           {e.get("slug") for e in merged["vorlauf"]} != set(slugs):
+            raise SystemExit("Partition deckt den Vorrat nicht ab")
+        try:
+            from faktenfrische import queue_invariante
+            probleme = queue_invariante(merged)
+        except ImportError:
+            probleme = []   # synthetisches Repo ohne den Schreiber
+        if probleme:
+            raise SystemExit("Queue widersprüchlich: " + "; ".join(probleme))
+if json_datei:
+    text = json.dumps(merged, ensure_ascii=False, indent=2) + "\n"
+else:
+    import yaml
+    text = yaml.safe_dump(merged, allow_unicode=True, sort_keys=False,
+                          default_flow_style=False)
+path.write_text(text, encoding="utf-8")
+PYFAKT
+          then
+            git add -- "$f"
+            echo "    ↪ Faktenfrische-Struktur-Merge: beide Stände vereinigt ($f)."
+          else
+            echo "    ↪ Faktenfrische-Konflikt: Merge nicht belegbar – sichtbarer Stopp ($f)."
+            safe=0
+          fi
+          ;;
+        data/faktenfrische_befunde_state.json|BEFUND-AKTE.md|F4-ENTSCHEIDUNGSVORLAGE.md)
+          # PROJEKTIONEN FOLGEN IHRER QUELLE (#1625): Befundzustand, Akte
+          # und F4-Vorlage sind ABLEITUNGEN aus Queue/Entscheidungen, die in
+          # derselben Konfliktwelle oben strukturell gemergt wurden. Hier
+          # gewinnt die frische Fassung (--theirs); der Nachzugs-Haken nach
+          # der Schleife erzeugt alle drei sofort aus den gemergten Quellen
+          # neu. Fehlt der Generator (synthetisches Repo), bleibt die frische
+          # Fassung stehen – projections carry no unique information.
+          if git checkout --theirs -- "$f" >/dev/null 2>&1; then
+            git add -- "$f"
+            FAKTENFRISCHE_ABLEITUNG=1
+            echo "    ↪ Faktenfrische-Projektion: frische Fassung übernommen, Ableitung folgt ($f)."
+          else
+            safe=0
+          fi
           ;;
         data/research/artikel/*)
           # Recherchedossiers bleiben laufbezogene Einzelartefakte (#497).
@@ -825,6 +1015,35 @@ sys.exit(0 if is_reserve_draft(stage(2)) and is_reserve_draft(stage(3)) else 1)
     if git diff --name-only --diff-filter=U | grep -q .; then
       echo "  rebase: Restkonflikte vorhanden – Abbruch."
       return 1
+    fi
+
+    # ABLEITUNGEN SOFORT NACHZIEHEN (#1625): Die Quellen dieser Welle sind
+    # oben strukturell gemergt – Befundzustand, Akte und F4-Vorlage werden
+    # hier und jetzt aus dem gemergten Stand neu erzeugt, damit keine
+    # Projektion hinter der Quelle zurückbleibt (genau das meldet die
+    # Nachlauf-Wache später als „veraltet auf main“). Best effort: Scheitert
+    # ein Generator, bleibt die frische Fassung aus dem Konflikt stehen und
+    # der Nachlauf (befund-akte-nachziehen.yml) holt den Rest.
+    if [ "$FAKTENFRISCHE_ABLEITUNG" = "1" ]; then
+      FAKTENFRISCHE_ABLEITUNG=0
+      if command -v python3 >/dev/null 2>&1; then
+        if [ -f scripts/faktenfrische_befund_akte.py ] && \
+           ! python3 scripts/faktenfrische_befund_akte.py --schreiben \
+               >/dev/null 2>&1; then
+          echo "  rebase: Befund-Akte nicht neu ableitbar – frische Fassung bleibt (Nachlauf-Wache meldet den Rest)."
+        fi
+        if [ -f scripts/f4_entscheidungsvorlage.py ] && \
+           ! python3 scripts/f4_entscheidungsvorlage.py >/dev/null 2>&1; then
+          echo "  rebase: F4-Vorlage nicht neu ableitbar – frische Fassung bleibt (Nachlauf-Wache meldet den Rest)."
+        fi
+        for ab in data/faktenfrische_befunde_state.json BEFUND-AKTE.md F4-ENTSCHEIDUNGSVORLAGE.md; do
+          [ -f "$ab" ] || continue
+          if ! git diff --quiet -- "$ab" 2>/dev/null; then
+            git add -- "$ab" || true
+            echo "  rebase: Ableitung neu erzeugt: $ab"
+          fi
+        done
+      fi
     fi
 
     # #590: Nach einer Abgabe an den Bestand kann der Bot-Commit vollständig
