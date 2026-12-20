@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 09:47:53 UTC",
+ "generated_at": "2026-12-20 09:51:51 UTC",
  "exit_code": 1,
  "modus": "FIX",
  "checked_articles": 177,
@@ -327,17 +327,6 @@
    "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Tagesgeld der C24 Bank“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
   },
   {
-   "code": "IW2",
-   "slug": "2026-12-16-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-   "line": 16,
-   "route": "reisen",
-   "slot": "top",
-   "owner": "human",
-   "severity": "P3",
-   "blocking": false,
-   "problem": "top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
-  },
-  {
    "code": "IW3",
    "slug": "2026-12-18-finanzielle-freiheit",
    "line": 75,
@@ -380,6 +369,17 @@
    "severity": "P3",
    "blocking": false,
    "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Mietwagen“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-19-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "line": 16,
+   "route": "reisen",
+   "slot": "top",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
   }
  ],
  "errors": []
