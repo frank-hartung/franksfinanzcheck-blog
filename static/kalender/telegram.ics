@@ -8,9 +8,9 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:telegram:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verme
  iden:nutzen:2026-12-20@franksfinanzcheck.de
-DTSTAMP:20261219T202019Z
-DTSTART:20261220T060000Z
-DTEND:20261220T061500Z
+DTSTAMP:20261220T105531Z
+DTSTART:20261220T170000Z
+DTEND:20261220T171500Z
 SUMMARY:Telegram (Kanal): Gasrechnung senken: Welche Fehler lassen sic
  h vor (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-26@fra
  nksfinanzcheck.de
-DTSTAMP:20261219T202019Z
+DTSTAMP:20261220T105531Z
 DTSTART:20261226T060000Z
 DTEND:20261226T061500Z
 SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
@@ -38,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-sta
  bile-tarife:nutzen:2026-12-27@franksfinanzcheck.de
-DTSTAMP:20261219T202019Z
+DTSTAMP:20261220T105531Z
 DTSTART:20261227T060000Z
 DTEND:20261227T061500Z
 SUMMARY:Telegram (Kanal): Gaspreisgarantie nutzen: So sicherst du dir 
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
  tzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261219T202019Z
+DTSTAMP:20261220T105531Z
 DTSTART:20270102T060000Z
 DTEND:20270102T061500Z
 SUMMARY:Telegram (Kanal): Geld abheben im Ausland: Wo die Gebühren wir
@@ -63,6 +63,21 @@ DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
  m-ausland-gebuehren-vermeiden/
 URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
  and-gebuehren-vermeiden/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
+ tie-gas:nutzen:2027-01-03@franksfinanzcheck.de
+DTSTAMP:20261220T105531Z
+DTSTART:20270103T060000Z
+DTEND:20270103T061500Z
+SUMMARY:Telegram (Kanal): Sicher heizen: Welche Kosten sind geschützt 
+ (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-
+ so-schuetzt-dich-eine-preisgarantie-gas/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
+ uetzt-dich-eine-preisgarantie-gas/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR

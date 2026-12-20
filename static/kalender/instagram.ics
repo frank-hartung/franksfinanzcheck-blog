@@ -8,14 +8,14 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:instagram:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstig
  e-tarife-fuer-2026:nutzen:2026-12-20@franksfinanzcheck.de
-DTSTAMP:20261219T202019Z
+DTSTAMP:20261220T105531Z
 DTSTART:20261220T104500Z
 DTEND:20261220T110000Z
 SUMMARY:Instagram: Preisgarantie Gas: So sicherst du günstige Tarife (
  nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so-
- sicherst-du-dir-guenstige-tarife-fuer-2026/
+DESCRIPTION:Status: Standby (Zugang fehlt)\nWinkel: nutzen\nKanal: Ins
+ tagram\nArtikel: https://franksfinanzcheck.de/posts/2026-08-12-preisg
+ arantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/
 URL:https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so
  -sicherst-du-dir-guenstige-tarife-fuer-2026/
 STATUS:TENTATIVE
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-22@fr
  anksfinanzcheck.de
-DTSTAMP:20261219T202019Z
+DTSTAMP:20261220T105531Z
 DTSTART:20261222T104500Z
 DTEND:20261222T110000Z
 SUMMARY:Instagram: DSL-Wechselbonus sichern: So sparst du beim Interne
@@ -38,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-st
  abile-tarife:nutzen:2026-12-24@franksfinanzcheck.de
-DTSTAMP:20261219T202019Z
+DTSTAMP:20261220T105531Z
 DTSTART:20261224T104500Z
 DTEND:20261224T110000Z
 SUMMARY:Instagram: Gaspreisgarantie nutzen: So sicherst du dir stabile
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:n
  utzen:2026-12-26@franksfinanzcheck.de
-DTSTAMP:20261219T202019Z
+DTSTAMP:20261220T105531Z
 DTSTART:20261226T104500Z
 DTEND:20261226T110000Z
 SUMMARY:Instagram: Geld abheben im Ausland: Wo die Gebühren wirklich e
@@ -68,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgara
  ntie-gas:nutzen:2026-12-27@franksfinanzcheck.de
-DTSTAMP:20261219T202019Z
+DTSTAMP:20261220T105531Z
 DTSTART:20261227T104500Z
 DTEND:20261227T110000Z
 SUMMARY:Instagram: Sicher heizen: Welche Kosten sind geschützt (nutzen)
@@ -82,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-a
  nbieterwechsel:nutzen:2026-12-29@franksfinanzcheck.de
-DTSTAMP:20261219T202019Z
+DTSTAMP:20261220T105531Z
 DTSTART:20261229T104500Z
 DTEND:20261229T110000Z
 SUMMARY:Instagram: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Eff
@@ -97,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verm
  eiden:nutzen:2026-12-31@franksfinanzcheck.de
-DTSTAMP:20261219T202019Z
+DTSTAMP:20261220T105531Z
 DTSTART:20261231T104500Z
 DTEND:20261231T110000Z
 SUMMARY:Instagram: Gasrechnung senken: Welche Fehler lassen sich vor (
@@ -112,7 +112,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-17-abos-und-vertraege-stiller-posten-haushaltspl
  an:nutzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261219T202019Z
+DTSTAMP:20261220T105531Z
 DTSTART:20270102T104500Z
 DTEND:20270102T110000Z
 SUMMARY:Instagram: Abos und Verträge: Der stille Posten im Haushaltspl
@@ -122,6 +122,21 @@ DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
  iller-posten-haushaltsplan/
 URL:https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-s
  tiller-posten-haushaltsplan/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:instagram:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto
+ -ohne-gebuehren:nutzen:2027-01-03@franksfinanzcheck.de
+DTSTAMP:20261220T105531Z
+DTSTART:20270103T104500Z
+DTEND:20270103T110000Z
+SUMMARY:Instagram: Kostenloses Girokonto: Ein Konto ohne Gebühren find
+ en (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-08-17-kostenloses-girokonto
+ -so-findest-du-ein-konto-ohne-gebuehren/
+URL:https://franksfinanzcheck.de/posts/2026-08-17-kostenloses-girokont
+ o-so-findest-du-ein-konto-ohne-gebuehren/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR
