@@ -37,15 +37,16 @@ faktenfrische_aliases:
   - "2026-12-15-stromspar-apps-so-findest-du-stromfresser-im-haushalt"
   - "2026-12-16-stromspar-apps-so-findest-du-stromfresser-im-haushalt"
 cover:
-  image: "images/covers/2026-12-16-stromspar-apps-so-findest-du-stromfresser-im-haushalt.jpg"
+  image: "images/covers/2026-12-19-stromspar-apps-so-findest-du-stromfresser-im-haushalt.jpg"
   alt: "Stromspar-Apps: So findest du Stromfresser im Haushalt"
   caption: "Tipp von FranksFinanzcheck"
   ki_pruefung:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: a2b07bdc318cebb963bbd13abc562a0dd22b809b81a4bddd03392d634ac0b611
-    geprueft_am: 2026-12-16
+    sha256: 283fd7bfa73cf32ba62be4412a43d31bc20483e232f9c58885f16198a19925ab
+    geprueft_am: 2026-12-20
+
 ---
 
 Du öffnest den Briefkasten und ziehst einen weißen Umschlag heraus.
