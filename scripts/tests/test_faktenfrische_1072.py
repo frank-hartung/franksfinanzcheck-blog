@@ -503,5 +503,32 @@ class Faktenfrische1072RegisterTests(unittest.TestCase):
                                      f'Artikel {b["artikel"]} ohne faktencheck-Datum')
 
 
+class MietwagenAnkerNormalisierungTests(unittest.TestCase):
+    """#1514: Typografie ist kein Rückfall, andere Zahlen bleiben andere Zahlen.
+
+    Die Wiederherstellung steht bereits im Artikel; die Bestandsprüfung oben
+    bindet sie ans Register. Diese Gegenproben sichern deren Textvergleich ab,
+    ohne historische Entscheidungen oder Freigaben umzuschreiben.
+    """
+
+    def test_rechenannahmen_ueberstehen_die_automatische_textpolitur(self):
+        anker = ['annahme: 7 tage mietdauer', 'kilometerpauschale 0,20 € pro km']
+        for space in (' ', '\u00a0', '\u202f', '&nbsp;'):
+            with self.subTest(space=repr(space)):
+                text = ('Annahme: 7 Tage Mietdauer. Annahme: '
+                        f'Kilometerpauschale 0,20{space}€ pro km.')
+                for a in anker:
+                    self.assertIn(norm(a), norm(text))
+
+    def test_geaenderte_rechenwerte_werden_nicht_wegnormalisiert(self):
+        for anker, text in (
+            ('annahme: 7 tage mietdauer', 'Annahme: 8 Tage Mietdauer.'),
+            ('kilometerpauschale 0,20 € pro km',
+             'Annahme: Kilometerpauschale 0,30 € pro km.'),
+        ):
+            with self.subTest(text=text):
+                self.assertNotIn(norm(anker), norm(text))
+
+
 if __name__ == '__main__':
     unittest.main()
