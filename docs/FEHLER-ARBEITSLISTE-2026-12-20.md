@@ -85,7 +85,54 @@ Log des rot markierten Schritts öffnen → Ursache → heilen. Zuordnung über
   (PR „Deploy bei zurückgehaltenen Ratgebern ermöglichen").
 - „Vorgangs-Abschluss" (startup_failure) auf `arena/17c85e42…`.
 
-## 3. Werkzeugkasten
+## 3. Start mit Codex (Kickoff)
+
+Voraussetzung einmalig: [`ANLEITUNG-CODEX-OSS.md`](ANLEITUNG-CODEX-OSS.md)
+(Codex-CLI + Ollama + `gpt-oss:20b`), dann prüfen:
+
+```bash
+python3 scripts/codex_oss_gate.py     # muss „EINSATZBEREIT“ zeigen
+```
+
+**Session starten** (im Repo-Root):
+
+```bash
+ollama serve &          # falls nicht schon als Dienst aktiv
+codex --oss -s workspace-write -a on-request
+```
+
+**Kickoff-Prompt** (in die Session einfügen – eine Aufgabe pro Session,
+das lokale Modell arbeitet bei kleinen, klar geschnittenen Aufgaben am besten):
+
+```text
+Lies AGENTS.md und CLAUDE.md und halte dich an alle Regeln (Sicherheit,
+Konventionen, Redaktions-Statut, keine Faktenänderungen an Artikeln ohne
+meine ausdrückliche Freigabe).
+
+Arbeite anschließend GENAU EINEN Vorgang aus
+docs/FEHLER-ARBEITSLISTE-2026-12-20.md ab – als Beispiel: P3, Issue #1519
+(WF-E813, Sicherheits-Wache). Nutze `gh run view --log-failed` und
+`gh api` für die Lauf-Logs, analysiere die Ursache im Repository und führe
+die kleinste heilende Änderung aus.
+
+Danach: `npm run build`, `npm run index:hygiene`, `npm run hygiene:check`
+ausführen und Ergebnis + `git diff --stat` zusammenfassen.
+```
+
+Ersetze die Beispielzeile durch den Vorgang, den du als Nächstes willst.
+Für einzelne Aufgaben ohne interaktive Session geht es auch einmalig:
+
+```bash
+codex exec --oss --local-provider ollama "<derselbe Auftrag>"
+```
+
+**Aufgabenverteilung:** P3 (Workflow-Vorgänge) und reine Repo-Arbeit passen
+ins Gratis-Modell. P1-Korrektur der gehaltenen Artikel ist YMYL-Inhalt
+(Fakten, Quellen, Kennzeichnung) – entweder im Free-Fenster der
+Desktop-App mit größerem Modell oder mit deiner eigenen redaktionellen
+Prüfung. Secrets (GROQ/GEMINI) sind Betreiberarbeit.
+
+## 4. Werkzeugkasten
 
 - **Codex kostenlos lokal (ohne Limit):** [`ANLEITUNG-CODEX-OSS.md`](ANLEITUNG-CODEX-OSS.md) ·
   Bereitschaft: `python3 scripts/codex_oss_gate.py`
