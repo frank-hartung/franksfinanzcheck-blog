@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 20.12.2026 17:13 (Europe/Berlin)  
+> Automatisch aktualisiert: 20.12.2026 21:36 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -13,8 +13,6 @@
 ## Kommende Beiträge
 
 ### Mo, 21. Dezember 2026
-- **07:30** ⏳ Heizkosten senken: Raumtemperatur, Lüften, Heizkörper — _thread_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/
 - **11:30** ⏳ Tierkrankenversicherung hund katze kosten — _nutzen_ · Evergreen
 ### Mi, 23. Dezember 2026
 - **07:30** ⏳ Finanzieller Puffer: Der Rechenweg in fünf Minuten — _zahl_ · Evergreen  
@@ -39,11 +37,12 @@
 ### Fr, 01. Januar 2027
 - **07:30** ⏳ Weihnachten Budget planen: Geschenke und Feiertage — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/
-- **11:30** ⏳ DSL-Tarif prüfen: Effektivpreis statt Lockpreis — _zahl_ · Evergreen  
+- **07:30** ⏳ DSL-Tarif prüfen: Effektivpreis statt Lockpreis — _zahl_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert/
 
 ## Zuletzt veröffentlicht
 
+- ✅ 20.12.2026 20:59 · Heizkosten senken: Raumtemperatur, Lüften, Heizkörper → https://mastodon.social/@FranksFinanzcheck/117820410949295649
 - ✅ 18.12.2026 19:11 · DSL-Tarif für dein Zuhause: Das passende Angebot finden → https://mastodon.social/@FranksFinanzcheck/117808660876487411
 - ✅ 18.12.2026 12:27 · Finanzielle Freiheit: Wie du eine Sparroutine aufbaust → https://mastodon.social/@FranksFinanzcheck/117807071497329306
 - ✅ 17.12.2026 00:27 · Sparen im Herbst: Spartipps für die goldene Jahreszeit → https://mastodon.social/@FranksFinanzcheck/117798578686285797
@@ -53,7 +52,6 @@
 - ✅ 11.12.2026 23:06 · Grundlast messen: Wie viel Strom verbraucht dein Haushalt → https://mastodon.social/@FranksFinanzcheck/117769947616009226
 - ✅ 10.12.2026 09:21 · Standby-Kosten: Was ein Stromfresser wirklich kostet → https://mastodon.social/@FranksFinanzcheck/117761040613006525
 - ✅ 09.12.2026 20:05 · Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck → https://mastodon.social/@FranksFinanzcheck/117757912526701610
-- ✅ 07.12.2026 18:13 · Notgroschen: Die Wahrheit über das finanzielle Polster → https://mastodon.social/@FranksFinanzcheck/117746146098164722
 
 ## Zurückgestellt (Autopilot hat blockiert)
 
