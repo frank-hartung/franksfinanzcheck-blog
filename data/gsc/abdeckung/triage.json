@@ -1,5 +1,5 @@
 {
- "anzahl": 5,
+ "anzahl": 4,
  "entschieden": [
   {
    "aktion": "kein Inhalt (Asset/Feed) – belassen",
@@ -24,41 +24,28 @@
    "ziel": null
   },
   {
-   "aktion": "Wirkung belegt – Eintrag schließen",
+   "aktion": "entschieden am 2026-12-14 (Wiedervorlage 2027-01-13)",
    "alter_tage": null,
-   "beleg": "Entscheidung vom 2026-11-14 (Rolle getrennt: Kontrollpfad (4K) – nicht konsolidieren): Die URL steht nicht mehr in dieser Liste. Ob sie im Index ist, sagt der nächste Export.",
-   "grund": "nicht mehr gemeldet",
+   "beleg": "Register: Rolle getrennt: Jahresplan (K3) – nicht konsolidieren – Rollen-Neubewertung 14.12.2026 (KI-Autopilot, Regelprüfung am Bestand): Jahresplan (K3, Sammlung/Kategorien/Fristen) und Kontrollpfad (4K, Vertragsprüfung an einem Nachmittag) bleiben getrennt. Lokal nachgerechnet: Titel-Überschneidung 0,00, keine gemeinsamen Zwischenüberschriften, 0,0 % wörtliche Sätze (188/142), Rollenlinks in beide Richtungen im Text. Regel F bleibt unzulässig: Suchabsicht nicht identisch (0,00 < 0,50), zudem redaktionelle Inlinks auf beide Seiten. Frischer GSC-Import vom 13.12.2026 (PR #1543, Stand 2026-12-13T19:53:48Z, Zeitraum 2026-09-12 bis 2026-12-10): Jahresplan 0 Impressionen (nicht in top_seiten_28t; Gecrawlt – zurzeit nicht indexiert, inlinks 13), Kontrollpfad 1 Impression/Position 7,0. Keine Kannibalisierung belegt. Einordnung: Der Import lag vom 14.11. bis 12.12. aus (letzter Stand davor: 12.11.2026, Jahresplan 1 Impression/Position 7,0) – die Frist vom 12.12. fiel in dieses dunkle Fenster; Entscheidungsgrundlage ist deshalb der Import vom 13.12.2026. Neue Wiedervorlage 2027-01-13 (SLA P2, 30 Tage). Vorgänger: 14.11.2026 (Wiedervorlage 12.12.2026), davor 30.10./26.10.2026. Beleg: data/gsc/meta.json und data/gsc/top_seiten_28t.json; Verlauf: data/gsc/abdeckung/rollenpaar_neubewertung.jsonl. (Eigentümer: KI-Autopilot)",
+   "grund": "Gecrawlt – zurzeit nicht indexiert",
    "prioritaet": "P3",
-   "schluessel": "register",
-   "url": "/posts/2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle/",
+   "schluessel": "crawled_not_indexed",
+   "url": "/posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/",
    "vorschlag": "",
    "ziel": null
   }
  ],
  "eskaliert": [
-  "/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/",
-  "/posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/"
+  "/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/"
  ],
  "nach_prioritaet": {
-  "P0": 1,
   "P1": 1,
   "P3": 3
  },
  "offen": [
   {
-   "aktion": "Entscheidung umsetzen (Wiedervorlage 2026-12-12 überschritten) · überfällig seit 48 Tagen (SLA 7)",
-   "alter_tage": 48,
-   "beleg": "Register: Rolle getrennt: Jahresplan (K3) – nicht konsolidieren – Rollen-Neubewertung 14.11.2026 (Agent, lokale Quellenprüfung; keine fachliche Freigabe): Kontrollpfad für die Vertragsprüfung an einem Nachmittag und Jahresplan für Sammlung/Kategorien/Fristen bleiben getrennt. Nachgerechnet: Titel-Überschneidung 0,00, keine gemeinsamen Zwischenüberschriften, 0,0 % identische Sätze (188/137). Beide Rollenlinks im Text vorhanden. Vorhandener GSC-Import (Stand meta.json 12.11.2026): 24 Impressionen/Position 45,92 für Kontrollpfad, 1/7,0 für Jahresplan; keine neue Live-Messung. Daher keine Konsolidierung nach Regel F; Wirkung am 12.12.2026 erneut bewerten. Historie: Am 26.10.2026 als Rolle getrennt entschieden (1 Impression, Position 7,0); am 30.10.2026 erneut geprüft, weil die Schwester-Seite auf 14 Impressionen gewachsen ist (Position 40,9, 0 Klicks): Titel-Überschneidung 0,00, 0 gemeinsame Zwischenüberschriften, 0,0 % wörtliche Sätze – weiterhin zwei Rollen, keine Dublette. Rollenlink in beide Richtungen gesetzt. (Eigentümer: redaktion) · Seite steht seit 2026-10-19 unverändert – die Entscheidung vom 2026-11-14 ist noch nicht umgesetzt.",
-   "grund": "Gecrawlt – zurzeit nicht indexiert",
-   "prioritaet": "P0",
-   "schluessel": "crawled_not_indexed",
-   "url": "/posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/",
-   "vorschlag": "",
-   "ziel": null
-  },
-  {
-   "aktion": "Wirkung prüfen: Änderung vom 2026-11-04 live – Indexierung erneut anfragen · überfällig seit 48 Tagen (SLA 30)",
-   "alter_tage": 48,
+   "aktion": "Wirkung prüfen: Änderung vom 2026-11-04 live – Indexierung erneut anfragen · überfällig seit 55 Tagen (SLA 30)",
+   "alter_tage": 55,
    "beleg": "Register: Rolle bestätigt: Alltagssystem (K7) – kein Umbau, keine Zusammenführung – Die Seite beantwortet die Methode (App, Excel, Papier), nicht die Budgetregel. Titel-Überschneidung mit dem Jahresplan 0,00 bei Regel F – zwei Rollen, nicht zwei Dubletten. (Eigentümer: redaktion) · Seite wurde am 2026-11-04 geändert (Entscheidung 2026-10-26).",
    "grund": "Gecrawlt – zurzeit nicht indexiert",
    "prioritaet": "P1",
@@ -74,24 +61,11 @@
   "P1": 7,
   "P2": 30
  },
- "wirkung_belegt": [
-  "/posts/2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle/"
- ],
+ "wirkung_belegt": [],
  "zeilen": [
   {
-   "aktion": "Entscheidung umsetzen (Wiedervorlage 2026-12-12 überschritten) · überfällig seit 48 Tagen (SLA 7)",
-   "alter_tage": 48,
-   "beleg": "Register: Rolle getrennt: Jahresplan (K3) – nicht konsolidieren – Rollen-Neubewertung 14.11.2026 (Agent, lokale Quellenprüfung; keine fachliche Freigabe): Kontrollpfad für die Vertragsprüfung an einem Nachmittag und Jahresplan für Sammlung/Kategorien/Fristen bleiben getrennt. Nachgerechnet: Titel-Überschneidung 0,00, keine gemeinsamen Zwischenüberschriften, 0,0 % identische Sätze (188/137). Beide Rollenlinks im Text vorhanden. Vorhandener GSC-Import (Stand meta.json 12.11.2026): 24 Impressionen/Position 45,92 für Kontrollpfad, 1/7,0 für Jahresplan; keine neue Live-Messung. Daher keine Konsolidierung nach Regel F; Wirkung am 12.12.2026 erneut bewerten. Historie: Am 26.10.2026 als Rolle getrennt entschieden (1 Impression, Position 7,0); am 30.10.2026 erneut geprüft, weil die Schwester-Seite auf 14 Impressionen gewachsen ist (Position 40,9, 0 Klicks): Titel-Überschneidung 0,00, 0 gemeinsame Zwischenüberschriften, 0,0 % wörtliche Sätze – weiterhin zwei Rollen, keine Dublette. Rollenlink in beide Richtungen gesetzt. (Eigentümer: redaktion) · Seite steht seit 2026-10-19 unverändert – die Entscheidung vom 2026-11-14 ist noch nicht umgesetzt.",
-   "grund": "Gecrawlt – zurzeit nicht indexiert",
-   "prioritaet": "P0",
-   "schluessel": "crawled_not_indexed",
-   "url": "/posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/",
-   "vorschlag": "",
-   "ziel": null
-  },
-  {
-   "aktion": "Wirkung prüfen: Änderung vom 2026-11-04 live – Indexierung erneut anfragen · überfällig seit 48 Tagen (SLA 30)",
-   "alter_tage": 48,
+   "aktion": "Wirkung prüfen: Änderung vom 2026-11-04 live – Indexierung erneut anfragen · überfällig seit 55 Tagen (SLA 30)",
+   "alter_tage": 55,
    "beleg": "Register: Rolle bestätigt: Alltagssystem (K7) – kein Umbau, keine Zusammenführung – Die Seite beantwortet die Methode (App, Excel, Papier), nicht die Budgetregel. Titel-Überschneidung mit dem Jahresplan 0,00 bei Regel F – zwei Rollen, nicht zwei Dubletten. (Eigentümer: redaktion) · Seite wurde am 2026-11-04 geändert (Entscheidung 2026-10-26).",
    "grund": "Gecrawlt – zurzeit nicht indexiert",
    "prioritaet": "P1",
@@ -123,13 +97,13 @@
    "ziel": null
   },
   {
-   "aktion": "Wirkung belegt – Eintrag schließen",
+   "aktion": "entschieden am 2026-12-14 (Wiedervorlage 2027-01-13)",
    "alter_tage": null,
-   "beleg": "Entscheidung vom 2026-11-14 (Rolle getrennt: Kontrollpfad (4K) – nicht konsolidieren): Die URL steht nicht mehr in dieser Liste. Ob sie im Index ist, sagt der nächste Export.",
-   "grund": "nicht mehr gemeldet",
+   "beleg": "Register: Rolle getrennt: Jahresplan (K3) – nicht konsolidieren – Rollen-Neubewertung 14.12.2026 (KI-Autopilot, Regelprüfung am Bestand): Jahresplan (K3, Sammlung/Kategorien/Fristen) und Kontrollpfad (4K, Vertragsprüfung an einem Nachmittag) bleiben getrennt. Lokal nachgerechnet: Titel-Überschneidung 0,00, keine gemeinsamen Zwischenüberschriften, 0,0 % wörtliche Sätze (188/142), Rollenlinks in beide Richtungen im Text. Regel F bleibt unzulässig: Suchabsicht nicht identisch (0,00 < 0,50), zudem redaktionelle Inlinks auf beide Seiten. Frischer GSC-Import vom 13.12.2026 (PR #1543, Stand 2026-12-13T19:53:48Z, Zeitraum 2026-09-12 bis 2026-12-10): Jahresplan 0 Impressionen (nicht in top_seiten_28t; Gecrawlt – zurzeit nicht indexiert, inlinks 13), Kontrollpfad 1 Impression/Position 7,0. Keine Kannibalisierung belegt. Einordnung: Der Import lag vom 14.11. bis 12.12. aus (letzter Stand davor: 12.11.2026, Jahresplan 1 Impression/Position 7,0) – die Frist vom 12.12. fiel in dieses dunkle Fenster; Entscheidungsgrundlage ist deshalb der Import vom 13.12.2026. Neue Wiedervorlage 2027-01-13 (SLA P2, 30 Tage). Vorgänger: 14.11.2026 (Wiedervorlage 12.12.2026), davor 30.10./26.10.2026. Beleg: data/gsc/meta.json und data/gsc/top_seiten_28t.json; Verlauf: data/gsc/abdeckung/rollenpaar_neubewertung.jsonl. (Eigentümer: KI-Autopilot)",
+   "grund": "Gecrawlt – zurzeit nicht indexiert",
    "prioritaet": "P3",
-   "schluessel": "register",
-   "url": "/posts/2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle/",
+   "schluessel": "crawled_not_indexed",
+   "url": "/posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/",
    "vorschlag": "",
    "ziel": null
   }
