@@ -161,6 +161,17 @@ jobs:
       - name: Abhängigkeiten installieren
         run: npm ci --ignore-scripts
 
+      # Konfiguration gegen den echten Katalog: Lighthouse filtert unbekannte
+      # Audit-IDs in `skipAudits` still heraus. Eine tote ID macht einen Lauf
+      # nicht rot – sie tut nur nichts, und niemand sieht es (so stand
+      # `uses-http2` jahrelang in lighthouserc.cjs, nachdem 13.0 es entfernt
+      # hatte). Der Test hält alle vier Stellen, an denen der Repo
+      # Lighthouse-IDs nennt, gegen die installierte Version. Vor `npm ci`
+      # läuft er nicht: ohne node_modules überspringt er die Prüfung mit
+      # Begründung, statt die Offline-Selbsttests rot zu machen.
+      - name: Audit-IDs der Lighthouse-Konfiguration gegen den installierten Katalog
+        run: node --test scripts/tests/lighthouse_audit_ids.test.mjs
+
       - name: Chromium vorbereiten (gepinnt, verifiziert)
         run: npm run browser:setup
 

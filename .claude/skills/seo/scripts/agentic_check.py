@@ -401,20 +401,33 @@ def audit_robots(root: str) -> tuple[list, dict]:
 
 
 def evaluate_llms_txt(status: Optional[int], content: Optional[str]) -> dict:
-    """Mirror Lighthouse 13.5.0 ``llms-txt`` and add llmstxt.org structure notes."""
+    """Mirror Lighthouse 13.7.0 ``llms-txt`` and add llmstxt.org structure notes.
+
+    Die HTTP-Grenzen sind nicht symmetrisch: 4xx heißt „Datei fehlt“ und damit
+    not-applicable, 429 heißt „Rate Limit“ und wird von Lighthouse als
+    Punktabzug 0 gewertet – nicht als Ausnahme. Ein Spiegel, der beides in
+    „not-applicable“ auflöst, meldet eine Seite unter Last als sauber.
+    """
     if status is None:
         return {"lighthouse": "fail", "errors": ["fetch failed"], "notes": []}
     if status >= 500:
         return {"lighthouse": "fail", "errors": [f"HTTP {status}"], "notes": []}
+    if status == 429:
+        return {"lighthouse": "fail", "errors": ["HTTP 429"],
+                "notes": ["rate limited – Lighthouse scores 429 as a failure, not N/A"]}
     if status >= 400:
         return {"lighthouse": "not-applicable", "errors": [], "notes": [f"HTTP {status}"]}
     content = (content or "").lstrip("\ufeff")  # JavaScript's \s matches a BOM
     errors = []
-    if not re.search(r"^\s*#\s+.+", content, re.M):
+    # Lighthouse nutzt [^\S\r\n]: \s würde auch einen Zeilenumbruch vor dem
+    # Rautenzeichen schlucken, \r\n dagegen sind keine Whitespace-Umbrüche.
+    if not re.search(r"^[^\S\r\n]*#[^\S\r\n]+.+", content, re.M):
         errors.append('missing an H1 header ("# Title")')
-    if not re.search(r"\[.+\]\(.+\)", content):
+    if not re.search(r"\[[^[\]\r\n]+\]\([^)\r\n]+\)", content):
         errors.append("contains no Markdown links")
-    if len(content) < 50:
+    # JavaScript zählt UTF-16-Codepunkte: Ein Emoji wiegt dort zwei. Bei 50
+    # Zeichen genau kippt das Urteil sonst – Python len() zählt Codepoints.
+    if len(content.encode("utf-16-le")) // 2 < 50:
         errors.append("shorter than 50 characters")
     notes = []
     lines = [ln for ln in content.splitlines() if ln.strip()]
@@ -647,7 +660,7 @@ def audit_markdown(url: str, page: dict) -> tuple[list, dict]:
 
 
 def validate_ai_catalog(raw: str) -> dict:
-    """Port of the ARD semantic checks Lighthouse 13.5.0 runs (third-party/ard).
+    """Port of the ARD semantic checks Lighthouse 13.7.0 runs (third-party/ard).
 
     The JSON Schema pass is not reproduced; ``lighthouse_agentic.py`` reports it.
     """
@@ -728,7 +741,7 @@ def audit_ard(root: str, agentmap: list, page: dict) -> tuple[list, dict]:
     rec = fetch(url)
     data = {"catalog_url": url, "signalled": signalled, "status": rec["status"],
             "content_type": _ctype(rec)}
-    standard = (f"Agentic Resource Discovery (ARD) spec 1.0; checked by Lighthouse 13.5 "
+    standard = (f"Agentic Resource Discovery (ARD) spec 1.0; checked by Lighthouse 13.7 "
                 f"ard-schema (checked {CHECKED_ON})")
     if not signalled and rec["status"] == 200 and _ctype(rec).startswith("text/html"):
         data["soft_404"] = True
