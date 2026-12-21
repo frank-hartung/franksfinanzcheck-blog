@@ -170,3 +170,23 @@ lesbar sind:
   (`faktenfrische.arbeitsvorrat`, `faelligkeit`, `budget_fuer_lauf`,
   `edf_schluessel`) gegen den Bestand vom 21.12.2026.
 
+
+## Verifikation im echten Lauf (21.12.2026, Run 50889001998)
+
+Der Branch-Stand wurde über `workflow_dispatch` auf
+`arena/50fee566-franksfinanzcheck-blog` gefahren (Run
+[50889001998](https://github.com/frank-hartung/franksfinanzcheck-blog/actions/runs/50889001998)):
+
+| Prüfung | vorher (Run 50798499224) | nachher (50889001998) |
+|---|---|---|
+| Schritt „Belege & Dossiers committen" | `failure` (Autostash, „Kein Push") | **`success`** – Commit `e37b5c5` liegt auf dem Branch |
+| Budgetplätze an nicht schreibbaren Seiten | 15 von 22 | **0** |
+| Seiten mit frischem `faktencheck` im Lauf | 6 | **20** |
+| Seiten „unangetastet" (Siegel/Reserve) | 14 | **0** |
+| F1-Blocker der Scorecard | 4 | **2** (`5 einfache Frugalismus-Tricks` und `50-30-20-Regel` sind auf 21.12. aufgefrischt) |
+
+Die zwei verbliebenen F1-Seiten (`Waschmaschine beladen`,
+`Frugalismus-Alltagsfehler`) liefen im 20:14-Lauf mit **ohne jede Änderung** –
+genau der Fall hinter `Exit 4 „KI-Fachprüfung unvollständig"` (offener Punkt,
+Anbieterkette). Sie sind damit nicht mehr ausgehungert, sondern warten auf eine
+vollständige Fachprüfung; der nächste Lauf nimmt sie erneut in die Auswahl.
