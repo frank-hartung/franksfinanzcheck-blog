@@ -399,7 +399,7 @@ def call_llm(provider: str, api_key: str, model: str, prompt: str,
         headers = {"Content-Type": "application/json", "x-goog-api-key": api_key}
         payload = {
             "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"},
+            "generationConfig": {"responseMimeType": "application/json"},
         }
         raw = transport(url, headers, json.dumps(payload).encode("utf-8"), timeout)
         data = json.loads(raw.decode("utf-8"))
@@ -429,7 +429,7 @@ def resolve_api_config(args) -> tuple[str, str, str] | None:
     if provider == "gemini":
         key = (args.api_key or os.environ.get("GEMINI_API_KEY")
                or os.environ.get("GOOGLE_API_KEY") or "")
-        model = args.model or os.environ.get("CODEX_FREE_MODEL") or "gemini-2.5-flash"
+        model = args.model or os.environ.get("CODEX_FREE_MODEL") or "gemini-3.5-flash-lite"
     elif provider == "groq":
         key = args.api_key or os.environ.get("GROQ_API_KEY") or ""
         model = args.model or os.environ.get("CODEX_FREE_MODEL") or "llama-3.3-70b-versatile"

@@ -142,6 +142,7 @@ jobs:
         with:
           name: codex-free-${{ github.run_id }}
           path: .codex-free/
+          include-hidden-files: true
           if-no-files-found: ignore
           retention-days: 14
 
@@ -169,3 +170,9 @@ jobs:
           gh pr create --base main --head "$BRANCH" \
             --title "fix(codex-free): Fehler aus Lauf ${RUN_ID} beheben (Vorschlag – bitte prüfen)" \
             --body-file .codex-free/summary.md
+
+      - name: Agent-Ergebnis auswerten (Rot bei Fehlschlag)
+        if: steps.agent.outcome == 'failure'
+        run: |
+          echo "::error::Codex-Free-Fix-Agent fehlgeschlagen ? Details in Schritt 5 und im Artefakt."
+          exit 1
