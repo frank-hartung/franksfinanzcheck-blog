@@ -499,6 +499,54 @@ class ProdScopingAlarm(unittest.TestCase):
         self.assertIn("kein generisches auto-report-Duplikat", self.code)
         self.assertIn("fail-open", self.code)
 
+    def test_wf_7c1f_klassen_routing_und_uebergabe(self):
+        """WF-7C1F (21.12.2026): Jede Klasse der Auslieferungs-SLO hat ihren Rat.
+
+        Befund (Lauf 49705649609, 16.12.2026): Der rote Schritt hieß
+        „AUSLIEFERUNGS-DEFIZIT“ und deckte in seiner Bedingung auch
+        `unbekannt` ab. Das Alerting konnte daraus keinen Besitzer ableiten und
+        gab den allgemeinen Rat („API-Key abgelaufen?“), obwohl der Workflow
+        Deploy/CDN bzw. den Beleg selbst als Ursache benannt hatte. Dieselbe
+        Meldung stand vom 19.11. bis 21.12. offen, weil ein stummgeschalteter
+        Kanal keinen Schließpfad hatte.
+
+        Geprüft wird beides: die Klassenkette im Rat UND die Übergabe an den
+        Fachkanal (offene Meldung wird geschlossen, statt Dauerläufer zu sein).
+        """
+        for klasse in ("beleg-fehlt", "auslieferung-defizit",
+                       "kadenz-ueberschuss", "tagesdefizit"):
+            self.assertIn("'" + klasse + "'", self.code,
+                          f"Rat „{klasse}“ fehlt im Alerting")
+            self.assertIn("runbookKlasse === '" + klasse + "'", self.code,
+                          f"Rat „{klasse}“ hat keinen eigenen Ratschlag")
+        # Der Schrittname ist der Zuordnungsvertrag – alle vier werden gelesen.
+        for schritt in ("BELEG FEHLT", "AUSLIEFERUNGS-DEFIZIT",
+                        "KADENZ-ÜBERSCHUSS", "TAGESDEFIZIT"):
+            self.assertIn("'" + schritt + "'", self.code,
+                          f"Schritt „{schritt}“ wird nicht klassifiziert")
+        # Die Klasse hängt am Kanal: nur der Auslieferungs-Workflow routet.
+        self.assertIn("Publication Delivery (öffentlicher Nachweis)", self.code)
+        self.assertIn("istAuslieferungsSlo", self.code)
+        # Übergabe statt Doppelbuchführung: offen + frisch belegter Fachkanal
+        # schließt die generische Meldung mit Quittung.
+        self.assertIn("uebergabeAnFachkanal", self.code)
+        self.assertIn("publication-delivery-slo", self.code)
+        self.assertIn("An den Fachkanal übergeben", self.code)
+        self.assertIn("state: 'closed'", self.code)
+        # Die Quittung darf die Identität nicht verlieren (Dedupe/Aufräumen).
+        self.assertIn("String(ziel.body || '')", self.code)
+        # Gegenprobe: Der allgemeine Rat ist für diesen Workflow unerreichbar –
+        # die Auslieferungsklassen stehen VOR dem Fallback.
+        self.assertLess(self.code.index("belegFehltFailed ? 'beleg-fehlt'"),
+                        self.code.index(": 'allgemein';"))
+        # Und keiner der vier Ratschläge bietet einen Schlüssel an: Diese
+        # Schritte benutzen weder ein Modell noch eine Registry (C34).
+        räte = self.code[self.code.index("runbookKlasse === 'auslieferung-defizit'"):
+                         self.code.index("runbookKlasse === 'selbsttest'")]
+        self.assertTrue(räte.strip(), "Auslieferungs-Ratschläge fehlen")
+        self.assertNotIn("API-Key abgelaufen", räte)
+        self.assertNotIn("Häufigste Ursachen", räte)
+
     def test_web_vitals_annotation_parser_unit_tests(self):
         node = shutil.which("node")
         if not node:
@@ -733,6 +781,12 @@ class VerhaltensSimulation(unittest.TestCase):
                                          # ist eine eigene Aussage – eigener Rat
                                          # `backup-restore` statt „neu starten“.
                                          "Backup-Frischwache (operative RPO-Wache)",
+                                         # WF-7C1F (21.12.2026): Die
+                                         # Auslieferungs-SLO trägt ihre Klasse im
+                                         # Schrittnamen; die Simulation prüft die
+                                         # vier Ratschläge und die Übergabe an
+                                         # die Fachkanäle am echten Kanal.
+                                         "Publication Delivery (öffentlicher Nachweis)",
                                          boeser_name)}
             json.dump(identitaeten, idf, ensure_ascii=False)
             ident_pfad = idf.name
