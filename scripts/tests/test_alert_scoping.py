@@ -508,6 +508,52 @@ class ProdScopingAlarm(unittest.TestCase):
                               capture_output=True, text=True, timeout=30)
         self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
 
+    def test_wf_6bcb_1399_live_crawl_hat_vier_belegte_klassen(self):
+        # WF-6BCB / #1399 (21.12.2026): Fünf rote Wochenläufe (29.11.–20.12.),
+        # und jede Meldung riet „API-Key abgelaufen", „GitHub-Ausfall", „neu
+        # starten". Kein davon ist möglich: Der Live-Crawl hat keinen Schlüssel,
+        # kein Modell und ruft nur die eigene Website auf. Die Ursache stand die
+        # ganze Zeit in der Annotation des roten Jobs (404 auf Cloudfares
+        # E-Mail-Schutz-Route /cdn-cgi/l/email-protection). Seitdem gilt – wie bei
+        # WF-0032 / #1152 – die Klasse nur bei Beleg, und vier Klassen statt
+        # eines Rats für alles: Befund, Blockade, Werkzeugfehler, unbelegt.
+        code = _kommentarfrei(_text())
+        m = re.search(r"const runbookKlasse = (.*?);", code, re.S)
+        self.assertIsNotNone(m)
+        klassen = re.findall(r"'([a-z-]+)'", m.group(1))
+        for eigene in ("live-crawl-befund", "live-crawl-blockiert",
+                       "live-crawl-werkzeug", "live-crawl-unbelegt"):
+            self.assertIn(eigene, klassen, f"Klasse {eigene} fehlt in der Kette")
+            self.assertLess(klassen.index(eigene), klassen.index("allgemein"),
+                            f"{eigene} darf nicht hinter dem Rückfall stehen")
+            self.assertIn(f"runbookKlasse === '{eigene}'", code, f"Rat für {eigene} fehlt")
+        self.assertIn("const istSeoCrawl = wfName === 'Wöchentlicher Live-SEO-Crawl';", code)
+        self.assertIn("scripts/alert_seo_crawl_diagnose.cjs", code)
+        self.assertIn("### Diagnose des Live-Crawls", code)
+        self.assertIn("Live-Crawl-Annotation nicht lesbar", code)
+        self.assertIn("Diagnoseannotation nicht verfügbar", code)
+        # Parser, Selbsttest und Simulation müssen existieren und laufen.
+        parser = REPO / "scripts" / "alert_seo_crawl_diagnose.cjs"
+        parser_test = REPO / "scripts" / "tests" / "alert_seo_crawl_diagnose.test.cjs"
+        self.assertTrue(parser.is_file(), "Der Live-Crawl-Parser fehlt")
+        self.assertTrue(parser_test.is_file(), "Der Selbsttest des Live-Crawl-Parsers fehlt")
+        node = shutil.which("node")
+        if node:
+            proc = subprocess.run([node, "--test", str(parser_test)], cwd=REPO,
+                                  capture_output=True, text=True, timeout=120)
+            self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+        sim = (REPO / "scripts" / "tests" / "sim" / "alert_scoping_sim.mjs").read_text(encoding="utf-8")
+        self.assertIn("#1399", sim, "Simulation ohne Live-Crawl-Szenario")
+        # Ohne die Annotation im Wochenlauf bleibt jede Klasse unbelegt: Der Melder
+        # muss sie schreiben.
+        wochenlauf = (REPO / ".github" / "workflows" / "seo-spider-weekly.yml").read_text(encoding="utf-8")
+        spider = (REPO / "scripts" / "seo_spider.py").read_text(encoding="utf-8")
+        self.assertIn("--github-summary", wochenlauf)
+        self.assertIn("Live-Crawl ", spider)
+        self.assertIn("Bot-Prüfung erkannt", spider)
+        self.assertIn("Crawl blockiert", spider)
+        self.assertIn("Spider-Werkzeugfehler", spider)
+
     def test_timeout_ist_echter_produktionsfehler(self):
         # GitHub unterscheidet `timed_out` von `failure`. Ohne diese explizite
         # Conclusion würde ein festgefahrener Produktionslauf trotz rotem
@@ -733,6 +779,11 @@ class VerhaltensSimulation(unittest.TestCase):
                                          # ist eine eigene Aussage – eigener Rat
                                          # `backup-restore` statt „neu starten“.
                                          "Backup-Frischwache (operative RPO-Wache)",
+                                         # WF-6BCB / #1399 (21.12.2026): Der
+                                         # Live-SEO-Crawl bekam fünf Wochen lang
+                                         # den Schlüssel-Rat. Die Szenarien unten
+                                         # brauchen seine echte Identität.
+                                         "Wöchentlicher Live-SEO-Crawl",
                                          boeser_name)}
             json.dump(identitaeten, idf, ensure_ascii=False)
             ident_pfad = idf.name

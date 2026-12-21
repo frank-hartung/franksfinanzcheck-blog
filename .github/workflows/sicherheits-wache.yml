@@ -96,6 +96,14 @@ on:
       - "scripts/tests/test_worker_betrieb_wache.py"
       - "scripts/tests/test_alert_scoping.py"
       - "scripts/tests/sim/alert_scoping_sim.mjs"
+      # WF-6BCB / #1399 (21.12.2026): Der Live-Crawl-Alarm entscheidet über
+      # vier Klassen aus den Annotationen des roten Jobs. Ändern sich Melder,
+      # Klassifizierer, Wochenlauf oder Vertragstest, muss diese Wache laufen.
+      - "scripts/alert_seo_crawl_diagnose.cjs"
+      - "scripts/tests/alert_seo_crawl_diagnose.test.cjs"
+      - "scripts/tests/test_seo_spider_alarmvertrag.py"
+      - "scripts/seo_spider.py"
+      - ".github/workflows/seo-spider-weekly.yml"
       - ".github/workflows/alert-on-failure.yml"
       - ".github/workflows/worker-deploy.yml"
       - "scripts/content_html_wache.py"
@@ -194,6 +202,14 @@ on:
       - "scripts/tests/test_worker_betrieb_wache.py"
       - "scripts/tests/test_alert_scoping.py"
       - "scripts/tests/sim/alert_scoping_sim.mjs"
+      # WF-6BCB / #1399 (21.12.2026): Der Live-Crawl-Alarm entscheidet über
+      # vier Klassen aus den Annotationen des roten Jobs. Ändern sich Melder,
+      # Klassifizierer, Wochenlauf oder Vertragstest, muss diese Wache laufen.
+      - "scripts/alert_seo_crawl_diagnose.cjs"
+      - "scripts/tests/alert_seo_crawl_diagnose.test.cjs"
+      - "scripts/tests/test_seo_spider_alarmvertrag.py"
+      - "scripts/seo_spider.py"
+      - ".github/workflows/seo-spider-weekly.yml"
       - ".github/workflows/alert-on-failure.yml"
       - ".github/workflows/worker-deploy.yml"
       - "scripts/content_html_wache.py"
@@ -272,7 +288,7 @@ jobs:
       - name: Header-Wache – Vorlage und Meta-CSP (F-01, offline)
         run: |
           set -euo pipefail
-          python3 -m unittest scripts.tests.test_blog_header_gate scripts.tests.test_sicherheits_nachweis scripts.tests.test_alert_scoping scripts.tests.test_alert_resolve_gate scripts.tests.test_cloudflare_edge_freigabe scripts.tests.test_live_selbstheilung
+          python3 -m unittest scripts.tests.test_blog_header_gate scripts.tests.test_sicherheits_nachweis scripts.tests.test_alert_scoping scripts.tests.test_seo_spider_alarmvertrag scripts.tests.test_alert_resolve_gate scripts.tests.test_cloudflare_edge_freigabe scripts.tests.test_live_selbstheilung
           python3 scripts/sicherheits_nachweis.py --selftest
           python3 scripts/alert_resolve_gate.py --selftest
           python3 scripts/cloudflare_edge_freigabe.py --selftest
