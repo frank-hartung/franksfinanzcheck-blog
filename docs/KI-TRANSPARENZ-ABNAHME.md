@@ -169,6 +169,36 @@ menschliche Herkunft. Einzelne Markdown-Bilder sind hiervon nicht erfasst.
 `deepfake: false` darf nur nach echter Prüfung gesetzt werden; bei Deepfake
 blockiert das Gate absichtlich.
 
+## 2b. `ai_disclosure` – autorenseitige Deklaration im Frontmatter
+
+Neben den klassischen Flags (`ai_generated`, `cover.ai_generated`) kann ein
+Artikel die Herkunft autorenseitig in einem Block erklären:
+
+```yaml
+ai_disclosure:
+  cover_ai: true                  # true bei KI-generiertem/fotorealistischem Cover-Bild
+  cover_label: "Symbolbild (KI-generiert)"
+  text_ai_assisted: false         # true, falls zusätzlicher Transparenzhinweis im Artikel gewünscht
+  editorial_review: true          # Dokumentiert menschliche Prüfung & redaktionelle Verantwortung
+```
+
+Beide Deklarationspfade sind **dieselbe Wahrheit**, keine zweite: Hugo
+(`_funcs/ki_modalitaeten.html`), die Prüfzeile/Cover-Vorlagen und die Wachen
+(`ki_provenienz.py`, `ki_cover_provenienz.py`, `ki_kennzeichnung_gate.py`)
+lesen klassisch und autorenseitig auf dieselben Modalitäten (`text`/`image`).
+
+| Feld | Wirkung | Wache |
+|---|---|---|
+| `cover_ai: true` | Cover wird wie ein deklariertes KI-Original behandelt: sichtbares Label (`cover_label`, sonst Standardsatz), `data-ai-generated`, Auslieferung ohne Varianten. Nachweis (`cover.ki_pruefung` mit Hash/Quelle/Datum/Deepfake) bleibt Pflicht. | `ki_cover_provenienz.py`; Widerspruch zu `cover.ai_generated: false` ist Befund K4 |
+| `cover_label` | Sichtbarer Text in der Bildunterschrift. Nur mit deklariertem KI-Cover sinnvoll; ein beliebiges Label ersetzt den klaren KI-Hinweis nicht (M4-Wortlautprüfung). | K6; `ki_provenienz.py` (_ANZEIGETEXTE) |
+| `text_ai_assisted: true` | Zusätzlicher Transparenzhinweis „Mit KI-Unterstützung erstellt oder bearbeitet“ und Modalität `text` – auch wenn `ai_generated: false` gesetzt ist. | K2 gilt als erfüllt, sobald der Hinweis steht |
+| `editorial_review: true` | Dokumentiert im Frontmatter, dass menschliche Prüfung und redaktionelle Verantwortung übernommen wurden. **Rendert nichts und ist kein Prüfsiegel:** Ohne freigegebene `redaktionelle_pruefung` ist das ein Befund (K5) – ein Bool belegt keine Prüfung. | K5; `editorial_review_gate.py` bleibt maßgeblich |
+
+Die Archetypen (`archetypes/posts.md`, `archetypes/default.md`) bringen den
+Block mit `false`-Defaults mit: Ein neuer Entwurf behauptet damit weder eine
+KI-Herkunft noch eine Prüfung, die noch nicht belegt sind. Render- und
+Gate-Vertrag: `scripts/tests/test_ki_disclosure.py`.
+
 ## 3. Artikel und Freigabe
 
 Die `menschlich`-Einträge in `data/ki_kennzeichnung.yaml` sind laut Register
