@@ -132,7 +132,7 @@ aus #761, #780, #925, #1244 und #1152.
 
 | Prüfung | Ergebnis |
 |---|---|
-| `python3 -m unittest discover -s tools/seo-spider -p 'test_*.py'` | **27 Tests, OK** (9 neue) |
+| `python3 -m unittest discover -s tools/seo-spider -p 'test_*.py'` | **28 Tests, OK** (10 neue) |
 | `python3 scripts/seo_spider.py --selftest` | OK (Bilanz, Fehlerherkunft, Exit-Entscheidung, Zusammenfassung) |
 | `node --test scripts/tests/alert_seo_crawl_diagnose.test.cjs` | **7 Tests, pass** |
 | `python3 -m unittest scripts.tests.test_alert_scoping` | **36 Tests, OK** (inkl. `alert_scoping_sim.mjs`, 4 neue #1399-Szenarien) |
