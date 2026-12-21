@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-21 22:06 UTC  
+**Stand:** 2026-12-21 23:51 UTC  
 **Stufe:** OK  
-**Befund:** Letzter Publikationstag (2026-12-21): 2 Artikel – Ziel erfüllt. – Bestand: 12 förderfähig in der Re-Queue, 12 von Gates gehalten (ältester 10 Tage: Redaktions-Standard: RS2, RS3)
+**Befund:** Letzter Publikationstag (2026-12-21): 2 Artikel – Ziel erfüllt. – Bestand: 12 förderfähig in der Re-Queue, 12 von Gates gehalten (ältester 10 Tage: faktenfrische: 69eb6f82485cdc186d65 (praezision): Die Bundesbank prognostiziert im Dezember 2026, dass die Inflation weiterhin „erhöht“ bleibt. Das statische Beispiel von 2 % im…)
 
 | Kennzahl | Wert |
 |---|---|
