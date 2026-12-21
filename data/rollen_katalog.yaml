@@ -119,9 +119,9 @@ cluster:
     pillar: frugalismus
     primaerkeyword: "Haushaltskosten senken"
     entscheidung: >-
-      Sechs Rollen am Kontoauszug: ungenutzte Abos, erster Haushalt,
+      Sieben Rollen am Kontoauszug: ungenutzte Abos, erster Haushalt,
       Jahresbetrag-Sortierung, feste vs. veränderliche Posten, eine Gewohnheit
-      mit Termin, Einkommensteilung. 50-30-20 bleibt eine Vergleichsfolie, kein
+      mit Termin, Einkommensteilung, 50-30-20 bei knapper Miete. 50-30-20 bleibt eine Vergleichsfolie, kein
       Rezept – deshalb eigene Rolle.
     beitraege:
       - slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
@@ -136,6 +136,8 @@ cluster:
         rolle: "Gewohnheit: eine der sieben mit festem Termin versehen"
       - slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
         rolle: "Budget: Einkommen in Bedarf, Wünsche und Rücklagen teilen"
+      - slug: 2026-10-05-die-50-30-20-regel-einfach-erklaert
+        rolle: "Budget: 50-30-20-Regel bei knapper Miete anpassen"
 
   - id: K12-vorrat-und-saison
     pillar: frugalismus

@@ -59,7 +59,18 @@ faktenfrische_aliases:
   - "2026-12-14-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
   - "2026-12-15-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
   - "2026-12-16-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
-faktencheck: 2026-12-16
+quellen:
+  - id: "Q1"
+    titel: "Online-Reisebüros: So vermeiden Sie Probleme bei der Urlaubsbuchung"
+    url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen/onlinereisebueros-so-vermeiden-sie-probleme-bei-der-urlaubsbuchung-11306"
+    herausgeber: "Verbraucherzentrale"
+    datum: "2026-07-23"
+  - id: "Q2"
+    titel: "Abzocke mit falschen Tickets und Unterkünften: So erkennen Sie Fakes"
+    url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen/abzocke-mit-falschen-tickets-und-unterkuenften-so-erkennen-sie-fakes-28594"
+    herausgeber: "Verbraucherzentrale"
+    datum: "2026-11-06"
+faktencheck: 2026-12-21
 ---
 
 Du scrollst durch endlose Listen von Unterkünften für deinen Sommerurlaub.

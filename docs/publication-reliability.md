@@ -601,3 +601,42 @@ drei Heiler, Strukturvertrag), `WithdrawalTests.test_missing_parser_never_withdr
 in `scripts/tests/test_reserve_artifacts.py`,
 `ReserveNachweisWahrheitTests` in `scripts/tests/test_git_sync.py` (Vollmodus,
 `--push-only`, Werkzeugausfall).
+
+## 21.12.2026 – #1279: Die Defizit-Kette (blinde Förderung, stale Build, leere Reserve)
+
+**Befund:** Jeder Publikationstag seit 27.11.2026 unter dem Minimum von 2.
+Am 21.12.2026 stellte die Kadenz drei gate-blockierte Re-Queue-Posts live –
+und stufte sie am selben Tag wieder zurück. Der Deploy starb einen Schritt
+später am KI-Transparenz-Test, bevor die Quote-Nachfüllung laufen konnte.
+
+**Drei verkettete Ursachen, drei Reparaturen:**
+
+1. **Blinde Kadenz-Förderung bis zur Tages-Max** (`cadence_guard.py`).
+   `requeue_to_capacity()` füllte den Tag ohne jede Gate-Prüfung bis MAX (3)
+   und ignorierte die Neuproduktions-Reserve, die die Engine selbst schützt.
+   Jetzt: Im Defizit (live < Minimum) fördert die blinde Re-Queue nur bis
+   `max(Minimum, MAX − MIN_NEUE_PRO_TAG)`; Kandidaten mit offenen
+   Fachbefunden (F4, Ledger-SSOT) werden übersprungen. Validierte Förderung
+   bleibt `publication_release.promote_requeue_to_min`.
+2. **Rearm auf Zuruf** (`faktenfrische.py:rearm_faktenfrische_hold`).
+   Ein frischer `faktencheck`-Stempel legte Holds wieder in die Re-Queue –
+   auch mit offenen Befunden und ohne `quellen:`-Basis. Jetzt ist der Rearm
+   an beide Bedingungen geknüpft (keine offenen Befunde, belegte
+   Quellenbasis); sonst bleibt der Hold stehen.
+3. **Stale Build im Deploy** (`deploy.yml`). Build #1 lief *vor* dem
+   Publish-Gate; demotete das Gate Kandidaten, verglich der
+   KI-Transparenz-Test den alten Build mit dem mutierten Source und meldete
+   M5-Funde für Pages, die gar nicht mehr existierten. Der Schritt steht jetzt
+   nach allen Heilungen und dem letzten Rebuild und misst exakt das
+   auszuliefernde Artefakt.
+
+**Dazu:** Faktenfrische-Limit 27 → 30 (`data/agent_reach/faktenfrische.yaml`,
+gemessener Bedarf 28 + 2 Reserve; Budget 27 riss eine Frist, C45 war rot).
+Die Kadenz-Endkontrolle aktiviert per Env den *gezielten* Reserve-Finish
+(nur Defizit-Anzahl Kandidaten, danach unverändert die harten Gates –
+kein Marathon, kein Gate-Verzicht; Default bleibt aus, #258).
+
+**Betrieb:** Ein Tagesdefizit ist jetzt ehrlich sichtbar statt durch
+Promote/Demote-Churn verdeckt: Engine erzeugt neu (Reserve-Slot bleibt frei),
+die Endkontrolle füllt validiert nach (Re-Queue → gezielter Finish → Reserve),
+und jeder Schritt misst den Stand, der am Ende ausgeliefert wird.

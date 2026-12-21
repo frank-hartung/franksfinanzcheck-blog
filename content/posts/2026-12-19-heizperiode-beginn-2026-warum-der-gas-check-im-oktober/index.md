@@ -57,7 +57,13 @@ faktenfrische_aliases:
   - "2026-12-14-heizperiode-beginn-2026-warum-der-gas-check-im-oktober"
   - "2026-12-15-heizperiode-beginn-2026-warum-der-gas-check-im-oktober"
   - "2026-12-16-heizperiode-beginn-2026-warum-der-gas-check-im-oktober"
-faktencheck: 2026-12-04
+quellen:
+  - id: "Q1"
+    titel: "Bundesnetzagentur veröffentlicht neue Daten zu Lieferantenwechseln"
+    url: "https://bundesnetzagentur.de/1097294"
+    herausgeber: "Bundesnetzagentur"
+    datum: "2026-03-11"
+faktencheck: 2026-12-21
 ---
 
 Draußen sinken die Temperaturen. Der erste Frost kündigt sich an. Du gehst zum Heizkörper in deinem Wohnzimmer und drehst den Thermostatkopf auf Stufe 3.

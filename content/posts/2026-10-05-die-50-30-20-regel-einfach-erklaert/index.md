@@ -156,6 +156,8 @@ Der Hebel bei **Die 50‑30‑20‑Regel einfach erklärt** sitzt nicht im Verzi
 
 **Weiterlesen:** [Ratgeber Frugalismus](../../pillar/frugalismus/) **Lesetipp:** [Weihnachten Budget planen: Ohne Schulden durch die Feiertage](../../posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/)
 
+- **Rechner:** [Haushaltsbudget: Verteilung sehen, lokal gespeichert](../../werkzeuge/haushaltsbudget/)
+
 ## FAQ – die wichtigsten Fragen kurz beantwortet
 
 ### Wie flexibel ist die 50‑30‑20‑Regel für unterschiedliche Einkommenshöhen?
