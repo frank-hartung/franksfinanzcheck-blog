@@ -8,7 +8,7 @@ _Stand 2026-12-21 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 |---|---|
 | Offene Befunde | 591 |
 | Seiten betroffen | 111 (davon live: 47) |
-| Text seit dem Befund geändert | 273 |
+| Text seit dem Befund geändert | 277 |
 | Altbestand ohne Fassungs-Hash | 10 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
 | Entfallen (Beitrag entfernt, s. data/faktenfrische_entfernt.yaml) | 3 |
@@ -35,7 +35,7 @@ _Stand 2026-12-21 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 283 von 591 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 287 von 591 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -173,6 +173,20 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 84e247f17354e224c97
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a2a7dc69f10393af6531 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cb794331f1cc0c715a55 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e6729081522126e972c2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026` · **LIVE** (blockiert) · Risikoklasse standard · 2 Befund(e)
+
+Datei: `content/posts/2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026/index.md`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `6cb2229c5eb83b02da23` | veraltet | 45 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Kalkulation der Fixkosten (Energie 140 €) und die Empfehlung zur Senkung der Kosten ignorieren den aktuellen Markttrend massiv steigender Energiepreise (+14,9 %), was die 50-Prozent-Quote für notwendige Ausgaben gefährdet. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `f00055a1cb65ee22165f` | luecke | 45 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Ratgeber verspricht eine 'planbare' Budgetierung, lässt aber die aktuelle Inflationsrate von 2,8 % unerwähnt, die insbesondere den Block der notwendigen Ausgaben (Nahrungsmittel +0,4 %) dynamisch belastet. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6cb2229c5eb83b02da23 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f00055a1cb65ee22165f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn` · **LIVE** (blockiert) · Risikoklasse erhoeht · 2 Befund(e)
@@ -815,20 +829,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0443661e8d7a5606c3f
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1eb52ad82f673c85eda9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9f45bc10131be5762a97 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e6e0be7fa694284c30a3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026` · **LIVE** · Risikoklasse standard · 2 Befund(e)
-
-Datei: `content/posts/2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026/index.md`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `6cb2229c5eb83b02da23` | veraltet | 45 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Kalkulation der Fixkosten (Energie 140 €) und die Empfehlung zur Senkung der Kosten ignorieren den aktuellen Markttrend massiv steigender Energiepreise (+14,9 %), was die 50-Prozent-Quote für notwendige Ausgaben gefährdet. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `f00055a1cb65ee22165f` | luecke | 45 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Ratgeber verspricht eine 'planbare' Budgetierung, lässt aber die aktuelle Inflationsrate von 2,8 % unerwähnt, die insbesondere den Block der notwendigen Ausgaben (Nahrungsmittel +0,4 %) dynamisch belastet. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6cb2229c5eb83b02da23 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden f00055a1cb65ee22165f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `versicherungen` · nicht im Live-Bestand · 6 Befund(e)
@@ -1721,6 +1721,24 @@ Seite: `2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug`
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden dd9245f7160375cc5390 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
+### `2026-12-14-depot-eroeffnen-worauf-anfaenger-2026-achten-sollten` · nicht im Live-Bestand · 4 Befund(e)
+
+Seite: `2026-12-14-depot-eroeffnen-worauf-anfaenger-2026-achten-sollten`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `015bbe85d8a4508d5d23` | luecke | 5 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die als Marktfakten präsentierten Gebühren-Pauschalen (0 € bis 30 € Grundgebühr, bis 0,5 % Orderkosten) entbehren einer Fundstelle in der Recherche und sind nicht als reine Modellannahme markiert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
+| `0f258d184f1dff2ec4ce` | luecke | 5 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Begriffe 'kostenlose Depots' und 'kostenloser Transfer' werden ohne den erforderlichen Norm- oder Behördenbezug sowie ohne Nennung der Zielgruppe verwendet. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
+| `0f988c89a2a439938f25` | praezision | 5 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Empfehlung zur Kündigungsfrist nennt keine konkreten gesetzlichen Fristen oder die Abgrenzung zwischen technischem Übertrag und rechtlicher Vertragskündigung. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
+| `4607f37f73e04589a5da` | luecke | 5 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der für das Thema zentrale Regulierungsrahmen der Einlagensicherung ('Bundesanstalt- oder EU-Standard') wird ohne konkreten Beleg für den Stand 2026 angeführt. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 015bbe85d8a4508d5d23 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0f258d184f1dff2ec4ce --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0f988c89a2a439938f25 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4607f37f73e04589a5da --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
 ### `2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich` · nicht im Live-Bestand · 5 Befund(e)
 
 Seite: `2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich`
@@ -2223,24 +2241,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 071ac4d25cbe297dc57
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 246a9785c898ac3bbac6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d871c63b2c226e8c3a36 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e61a9aab041e37376b44 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-14-depot-eroeffnen-worauf-anfaenger-2026-achten-sollten` · nicht im Live-Bestand · 4 Befund(e)
-
-Seite: `2026-12-14-depot-eroeffnen-worauf-anfaenger-2026-achten-sollten`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `015bbe85d8a4508d5d23` | luecke | 5 T | Text unverändert seit dem Befund | Die als Marktfakten präsentierten Gebühren-Pauschalen (0 € bis 30 € Grundgebühr, bis 0,5 % Orderkosten) entbehren einer Fundstelle in der Recherche und sind nicht als reine Modellannahme markiert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
-| `0f258d184f1dff2ec4ce` | luecke | 5 T | Text unverändert seit dem Befund | Die Begriffe 'kostenlose Depots' und 'kostenloser Transfer' werden ohne den erforderlichen Norm- oder Behördenbezug sowie ohne Nennung der Zielgruppe verwendet. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
-| `0f988c89a2a439938f25` | praezision | 5 T | Text unverändert seit dem Befund | Die Empfehlung zur Kündigungsfrist nennt keine konkreten gesetzlichen Fristen oder die Abgrenzung zwischen technischem Übertrag und rechtlicher Vertragskündigung. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
-| `4607f37f73e04589a5da` | luecke | 5 T | Text unverändert seit dem Befund | Der für das Thema zentrale Regulierungsrahmen der Einlagensicherung ('Bundesanstalt- oder EU-Standard') wird ohne konkreten Beleg für den Stand 2026 angeführt. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 015bbe85d8a4508d5d23 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0f258d184f1dff2ec4ce --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0f988c89a2a439938f25 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4607f37f73e04589a5da --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-12-16-bueroausstattung-diese-kosten-kannst-du-von-der-steuer-absetzen` · nicht im Live-Bestand · 4 Befund(e)

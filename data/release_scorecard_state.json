@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T22:35:40Z",
+  "generated_at": "2026-12-21T14:48:49Z",
   "modus": "kandidaten",
-  "commit": "64a15879db7b839bbb01cb3bcd4ee1ca2d1e2b28",
+  "commit": "9bc95e44b2b3bea41bd8578bb349825e961f50f4",
   "kapazitaet": {
-    "stichtag": "2026-12-20",
-    "basis": "2026-12-20",
+    "stichtag": "2026-12-21",
+    "basis": "2026-12-21",
     "projiziert": false,
-    "artikel": 176,
-    "faellig": 23,
-    "ueberfaellig": 13,
-    "ueberfaellig_max_tage": 6,
+    "artikel": 177,
+    "faellig": 22,
+    "ueberfaellig": 10,
+    "ueberfaellig_max_tage": 7,
     "naechste_frist": {
-      "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
-      "frist": "2026-12-21",
+      "slug": "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden",
+      "frist": "2026-12-22",
       "restlaufzeit": 1
     },
-    "budget": 23,
+    "budget": 22,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 23.0,
-    "bedarf_je_tag": 4.233,
-    "bedarf_je_woche": 29.6,
-    "deckung_prozent": 543.3,
+    "kapazitaet_je_tag": 22.0,
+    "bedarf_je_tag": 4.267,
+    "bedarf_je_woche": 29.9,
+    "deckung_prozent": 515.6,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 13,
+    "verletzungen_alt": 10,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -35,8 +35,8 @@
         "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
         "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
         "frist": "2026-12-14",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 6,
+        "tag": "2026-12-21",
+        "tage_zu_spaet": 7,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -44,8 +44,8 @@
         "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
         "frist": "2026-12-14",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 6,
+        "tag": "2026-12-21",
+        "tage_zu_spaet": 7,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -53,26 +53,8 @@
         "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
         "frist": "2026-12-14",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 6,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
-        "titel": "Haushaltsbuch führen: App, Excel oder Stift im Vergleich",
-        "frist": "2026-12-19",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
-        "titel": "Frugalismus-Tipps: Mehr Freiheit durch klugen Verzicht",
-        "frist": "2026-12-19",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-21",
+        "tage_zu_spaet": 7,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -80,17 +62,8 @@
         "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
         "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
         "frist": "2026-12-19",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
-        "titel": "Kreditkarte vergleichen: Kostenlos und sicher zahlen",
-        "frist": "2026-12-19",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-21",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -98,8 +71,8 @@
         "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
         "frist": "2026-12-14",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 6,
+        "tag": "2026-12-21",
+        "tage_zu_spaet": 7,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -107,8 +80,8 @@
         "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
         "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
         "frist": "2026-12-14",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 6,
+        "tag": "2026-12-21",
+        "tage_zu_spaet": 7,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -116,8 +89,8 @@
         "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
         "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 6,
+        "tag": "2026-12-21",
+        "tage_zu_spaet": 7,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -125,8 +98,8 @@
         "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
         "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
         "frist": "2026-12-14",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 6,
+        "tag": "2026-12-21",
+        "tage_zu_spaet": 7,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -134,27 +107,27 @@
         "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
         "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
         "frist": "2026-12-18",
-        "tag": "2026-12-20",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-21",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
       {
-        "slug": "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
-        "titel": "Flugvergleich im Winter: So findest du echte Billigflüge",
-        "frist": "2026-12-19",
-        "tag": "2026-12-20",
+        "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
+        "titel": "Waschmaschine beladen: Weniger Kosten bei jedem Waschgang",
+        "frist": "2026-12-20",
+        "tag": "2026-12-21",
         "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       }
     ],
-    "offen_im_horizont": 176,
+    "offen_im_horizont": 177,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-19",
+      "bis": "2027-04-20",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -162,13 +135,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 13
+      "rueckstand_verletzungen": 10
     },
     "sockel": 13,
-    "empfohlenes_budget": 23,
+    "empfohlenes_budget": 22,
     "empfehlung_erreicht": true,
-    "hartes_limit": 27,
-    "spitze_geprueft": 50
+    "hartes_limit": 30,
+    "spitze_geprueft": 52
   },
   "ursachen": [
     {
@@ -184,6 +157,8 @@
         "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
         "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
         "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
+        "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
+        "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
         "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
         "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
@@ -223,7 +198,7 @@
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
         "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
       ],
-      "anzahl": 44
+      "anzahl": 46
     },
     {
       "check": "F1-faktenfrische",
@@ -232,15 +207,12 @@
       "entscheidung": "auto",
       "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
       "artikel": [
-        "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
-        "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
-        "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
-        "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
-        "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
-        "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
+        "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
+        "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
+        "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
         "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang"
       ],
-      "anzahl": 7
+      "anzahl": 4
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -250,38 +222,41 @@
       "quelle": "scripts/check_length.py (Status unter-/ueber-optimum)",
       "artikel": [
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
+        "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
         "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
         "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
       ],
-      "anzahl": 3
+      "anzahl": 4
     }
   ],
   "befundlage": {
-    "offen": 583,
-    "seiten": 108,
-    "live_befunde": 151,
-    "live_seiten": 44,
-    "ueberholt": 297,
+    "offen": 589,
+    "seiten": 110,
+    "live_befunde": 159,
+    "live_seiten": 46,
+    "ueberholt": 275,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 51,
+    "aeltester_tage": 52,
     "frist_tage": 14,
-    "ueber_frist": 246,
+    "ueber_frist": 245,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
-      "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 6,
+      "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 3,
       "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 2,
       "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 1,
       "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 25,
+      "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": 3,
+      "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": 1,
       "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 4,
       "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 3,
       "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 2,
       "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": 1,
-      "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": 5,
-      "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": 2,
-      "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": 3,
-      "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": 4,
+      "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": 4,
+      "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": 6,
+      "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": 7,
+      "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": 1,
       "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": 1,
       "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser": 2,
       "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug": 2,
@@ -303,7 +278,7 @@
       "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": 3,
       "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": 1,
       "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": 2,
-      "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 1,
+      "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 4,
       "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": 12,
       "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": 5,
       "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 7,
@@ -405,7 +380,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "30caa57be394afb62947 (luecke): Für den angeführten BDEW-Durchschnittspreis von 11,93 Cent/kWh fehlt in den Recherche-Fundstellen ein entsprechender Beleg.; 32a3ea879f2cf126b3a7 (luecke): Der Artikel lässt den in der Quelle explizit genannten Regulierungsrahmen der 'Unternehmenspflichten' unerwähnt, der für den Schutz der Verbraucher beim Anbieterwechsel zentral ist.; 58c4402b0ff3bc45d5cc (luecke):"
+          "detail": "30caa57be394afb62947 (luecke): Für den angeführten BDEW-Durchschnittspreis von 11,93 Cent/kWh fehlt in den Recherche-Fundstellen ein entsprechender Beleg.; 32a3ea879f2cf126b3a7 (luecke): Der Artikel lässt den in der Quelle explizit genannten Regulierungsrahmen der 'Unternehmenspflichten' unerwähnt, der für den Schutz der Verbraucher beim Anbieterwechsel zentral ist.; c583efe1ce02df3ca2d7 (luecke):"
         }
       ]
     },
@@ -618,7 +593,7 @@
       "checks": []
     },
     "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": {
-      "sha256": "1c7d4cc0740c766d5aa947e659cdd819ded4fee3121edae61cd8d28d3d94f568",
+      "sha256": "5d94b68d248459a2c809df2c74f72a51c715f3e73f2c9786c82a2bb97892b146",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -629,16 +604,16 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-19",
+      "naechste_pruefung": "2027-02-04",
       "siegel_drift": "unverändert",
       "checks": [
         {
-          "check": "F1-faktenfrische",
+          "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "3fb91ad1e24531f1b5d1 (luecke): Der für App-Anbieter relevante Regulierungsrahmen (Zulassungspflicht für Kontoinformationsdienste) wird erwähnt, aber nicht durch die BaFin-Quelle belegt.; cd40b4a0eea8a19acc9d (luecke): Die Angabe, dass Lebenshaltungskosten oft über 50 % des Nettoeinkommens liegen, ist ein unbelegtes Marktdatum.; d8da7955aa1fbea751c7 (luecke): Spezifische Marktdaten zu Strompreisen "
         }
       ]
     },
@@ -668,7 +643,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "c2b196466b1303201f57342da68377f16a7a049e1aa7584e5d41ace7fd23e481",
+      "sha256": "e895cfb5fe02f3f6a78504bb10c73cd7e576f2bf31b6c37b519fdad70f3e42c2",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -679,16 +654,16 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-19",
+      "naechste_pruefung": "2027-02-04",
       "siegel_drift": "unverändert",
       "checks": [
         {
-          "check": "F1-faktenfrische",
+          "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "efa222efbc6799636a7f (praezision): Die Einsparungen werden als Fakten ('Typische Ersparnis') statt als Modellannahmen deklariert; die zugrunde liegenden Referenzwerte fehlen in der genannten Quelle."
         }
       ]
     },
@@ -914,7 +889,7 @@
       "checks": []
     },
     "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": {
-      "sha256": "0283c8093db26f3dbb76b4e5f48cae824553da847979efc9fae335392c34a7f2",
+      "sha256": "ef90a5a63692990bd95445f6fa203835bcd136bb648e7dbb970b0b8ab03f0149",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -925,22 +900,16 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-19",
+      "naechste_pruefung": "2027-02-04",
       "siegel_drift": "unverändert",
       "checks": [
-        {
-          "check": "F1-faktenfrische",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
-        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "16b3b8584ff802803aa9 (luecke): Angaben zum Fremdwährungsentgelt von „fast zwei Prozent“ bei Zahlungen in fremder Währung fehlen jede belegbare Referenz.; 7ff042b6fe804cdf101b (praezision): Formulierungen wie „einige Anbieter ohne Auslandsgebühr gehören zu den besten Karten für Reisen“ sind pauschal und ohne messbare Daten unpräzise.; bec83c4b814183fa1086 (luecke): Die Aussage, dass die kostenlose "
+          "detail": "0443661e8d7a5606c3fb (praezision): Die Haftungsgrenze von 50 Euro ist kein frei gewählter Modellwert, sondern die gesetzliche Obergrenze für Verbraucher bei nicht autorisierten Zahlungen vor der Sperranzeige gemäß Zahlungsdiensterecht.; 1eb52ad82f673c85eda9 (luecke): Für die Angabe des üblichen Kreditrahmens (500 bis 5.000 €) fehlt ein Beleg durch Marktdaten oder eine Referenz auf Verbraucherschut"
         }
       ]
     },
@@ -963,7 +932,7 @@
       "checks": []
     },
     "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": {
-      "sha256": "6745cad7b490f4bccf2378802253b7acfdf2be536e66325b8a060ebfd2ae0d08",
+      "sha256": "65b6f77359abc0cead504d708ba73c0055f671b929bccbabfeb12c6c8400e9fc",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -976,20 +945,14 @@
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-20",
+      "naechste_pruefung": "2027-02-04",
       "siegel_drift": "unverändert",
       "checks": [
-        {
-          "check": "F1-faktenfrische",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
-        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "20c08cb650ef6e24af64 (luecke): Der Ratgeber vernachlässigt bei der Kalkulation der Sparfähigkeit die massive Preissteigerung bei Energie (+14,9 %), die das Budget für monatliche Sparraten erheblich belastet.; 6aafb23c0c6dbb06ce3b (veraltet): Die im Rechenbeispiel zur Realrendite genutzte Inflationsrate von 2 % ist veraltet; die vorläufige Rate für Oktober 2026 beträgt laut Statistischem Bundesamt "
+          "detail": "20c08cb650ef6e24af64 (luecke): Der Ratgeber vernachlässigt bei der Kalkulation der Sparfähigkeit die massive Preissteigerung bei Energie (+14,9 %), die das Budget für monatliche Sparraten erheblich belastet.; 37e0b592433e2bbbd9c7 (praezision): Die Angabe einer TER von 0,15 % für einen MSCI ACWI ist ein konkreter Marktwert, der weder durch die Fundstellen belegt noch als rein fiktive Modellannahme "
         }
       ]
     },
@@ -1012,7 +975,7 @@
       "checks": []
     },
     "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": {
-      "sha256": "ad9c5b8dc62c939a4a89edf395ef584b35de482edf56de3aa40044abdfda8c50",
+      "sha256": "bfde4a44786ea762085d29cb77805e7ad1e2700fcd03c8a592269667f87ebf10",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1025,31 +988,25 @@
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-20",
+      "naechste_pruefung": "2027-02-04",
       "siegel_drift": "unverändert",
       "checks": [
-        {
-          "check": "F1-faktenfrische",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
-        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "24f05ddc03ffdd50118f (praezision): Die Kalkulation der Fixkostenersparnis bei Energie (Strom/Gas) ist unpräzise, da sie den aktuellen Preisanstieg von +14,9 % bei Energieprodukten nicht einbezieht.; 4816322f061dfdc03bcd (luecke): Bei den Einsparpotenzialen für Lebensmittel fehlt der Bezug zur aktuellen Preissteigerung von +0,4 % bei Nahrungsmitteln.; 7017065ee7c74c7ae452 (veraltet): Der Artikel nu"
+          "detail": "0d14fa0214de37516ed3 (luecke): Die Angabe einer Inflationsrate von 2,8 % für Oktober 2026 wird durch die Quelle nicht belegt, da diese auf den 14.08.2026 datiert ist und somit keine Daten für diesen Zeitraum enthalten kann.; 24f05ddc03ffdd50118f (praezision): Die Kalkulation der Fixkostenersparnis bei Energie (Strom/Gas) ist unpräzise, da sie den aktuellen Preisanstieg von +14,9 % bei Energieprodu"
         }
       ]
     },
     "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler": {
       "sha256": "23f432c51f2faf71fb6811c886b370e5751ba04259d2082e726805d06555f3b9",
-      "urteil": "warnung",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "warnung",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1059,6 +1016,12 @@
       "naechste_pruefung": "2026-12-21",
       "siegel_drift": "unverändert",
       "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
@@ -1088,7 +1051,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "3a607c5a8d1ea38f6b9c (luecke): Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad als Faustwert im Modellfall.; 3f0a88ede9d44ee910cb (luecke): Es fehlt der Hinweis auf das offizielle Beschwerdeportal der Bundesnetzagentur, über das Verbraucher Probleme mit Anbietern direkt melden können.; 51e259fd2d8582e774f7 (luecke): Der Ratgeber versäumt es, bei der Tarifprüfung auf die behördl"
+          "detail": "3a607c5a8d1ea38f6b9c (luecke): Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad als Faustwert im Modellfall."
         }
       ]
     },
@@ -1119,12 +1082,12 @@
     },
     "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag": {
       "sha256": "c640cfb7277755f2d24ef8058e99f3ce7dc16a49f3163b195f1b78adb96002b6",
-      "urteil": "freigabe-reif",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1133,16 +1096,23 @@
       },
       "naechste_pruefung": "2026-12-21",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        }
+      ]
     },
     "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026": {
       "sha256": "7a227da660f8e2be555923bbdf0dbe93e8ed2ce7d01c04be7004048704f8ef79",
-      "urteil": "freigabe-reif",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1151,7 +1121,14 @@
       },
       "naechste_pruefung": "2026-12-21",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        }
+      ]
     },
     "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer": {
       "sha256": "d5063af00e36c2257a1e8f95ca44716345e9965a02225fbfba612056499cd993",
@@ -1376,7 +1353,7 @@
       ]
     },
     "2026-09-30-grosseinkauf-und-vorrat-wann-bevorraten-sich-rechnet": {
-      "sha256": "4856cd8eed058c2f47f35ae72b5b0e005c99d5c124cc3ea9e48c1ebad27b5ae8",
+      "sha256": "145665da3a8c16026b18e679c7275c61b6462d4914f7326b48a335f9c23d2c41",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1503,6 +1480,31 @@
       "siegel_drift": "unverändert",
       "checks": []
     },
+    "2026-10-05-die-50-30-20-regel-einfach-erklaert": {
+      "sha256": "dacf539743e82d60fbd52a143599d3c704a75a20da7ea660151eafab716de7c9",
+      "urteil": "warnung",
+      "risikoklasse": "standard",
+      "dimensionen": {
+        "technik": "warnung",
+        "quellen": "bestanden",
+        "faktenalter": "bestanden",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "nicht erforderlich",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2027-01-03",
+      "siegel_drift": "unverändert",
+      "checks": [
+        {
+          "check": "T1w-zeichenlaenge-optimum",
+          "dimension": "technik",
+          "wirkung": "warnung",
+          "detail": "Zeichenlänge unter-optimum (10955 Zeichen, Optimum 12.000–18.000)"
+        }
+      ]
+    },
     "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": {
       "sha256": "fe8a66792a3da3ec7fe4dbf8809ab90aa582a07f716b189e78638704ded96be1",
       "urteil": "blockiert",
@@ -1527,6 +1529,24 @@
           "detail": "a67440a0785b3016ff83 (praezision): Ein Wechsel ist heute meist in wenigen Wochen erledigt.; c92de62eaad3f27928c1 (luecke): Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kannst du mit einem Monat Vorlauf aussteigen."
         }
       ]
+    },
+    "2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert": {
+      "sha256": "e577d1a2a5ebd6b10646edaf4f37c59d9567c8db7063f355f41c7b5af1cb72e3",
+      "urteil": "freigabe-reif",
+      "risikoklasse": "standard",
+      "dimensionen": {
+        "technik": "bestanden",
+        "quellen": "bestanden",
+        "faktenalter": "bestanden",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "nicht erforderlich",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2027-01-06",
+      "siegel_drift": "neu versiegelt",
+      "checks": []
     },
     "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": {
       "sha256": "f6df0b9c2f02eba2bb6e5999e21ff71eb0015afac91025209f3413b40f064493",
@@ -1973,7 +1993,7 @@
       ]
     },
     "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": {
-      "sha256": "21b2569c2b719b8a887cd2e948d27c8e54d4bc30ec4629112a54ab45debdabd8",
+      "sha256": "5aaf7a65e9f8725a1ca96be537d0e4a96f09b576b4014ab219c6aeafcf01ddfe",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1984,22 +2004,16 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-19",
+      "naechste_pruefung": "2027-01-20",
       "siegel_drift": "unverändert",
       "checks": [
-        {
-          "check": "F1-faktenfrische",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) – keine Veröffentlichung ohne aktuellen Beleg"
-        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "cf60024b74a5e86b50c0 (luecke): Die statistische Aussage zur Preisgünstigkeit von Dienstag und Mittwoch ist eine Marktprognose ohne Beleg in der genannten Quelle."
+          "detail": "174459248fb22d3c1a58 (praezision): Die Warnung vor Preissteigerungen durch Cookies (Incognito-Modus) wird in der Quelle nicht als belegte Kostenfalle oder Mechanismus genannt.; 8c132945f1733bd3136a (luecke): Die statistische Aussage zu günstigeren Preisen an Dienstagen und Mittwochen ist ein Marktdatum ohne Fundstelle in der Quelle.; cf60024b74a5e86b50c0 (luecke): Die statistische Aussage zur Prei"
         }
       ]
     },
@@ -2121,7 +2135,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-20",
       "siegel_drift": "unverändert",
@@ -2130,7 +2144,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
@@ -2281,7 +2295,7 @@
       "checks": []
     },
     "2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst": {
-      "sha256": "dd47a305ffdfa9c89b3520b8c8508ed7a55314ed6b6fb2cee31fd9f75e6cae7d",
+      "sha256": "3ea1e20d3f037c5e79f47bd262d915385d540b91e5c255e220ee2860f359ab7c",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2383,6 +2397,24 @@
           "detail": "25d501487b22419f2535 (praezision): Eine Preisgarantie schützt nicht zwingend vor plötzlicher Einstellung der Belieferung; ein Anbieter beendete die Versorgung trotz 10-jähriger Garantieankündigung kurzfristig zum 31.10.2026.; 372a30ac7880a7039c1a (praezision): Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 tr"
         }
       ]
+    },
+    "2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich": {
+      "sha256": "f66d5d5122dee4322faf0b795a091c680bc68cd1b4618885a6d1057580fd7bfd",
+      "urteil": "freigabe-reif",
+      "risikoklasse": "standard",
+      "dimensionen": {
+        "technik": "bestanden",
+        "quellen": "bestanden",
+        "faktenalter": "bestanden",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "nicht erforderlich",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2027-03-21",
+      "siegel_drift": "unverändert",
+      "checks": []
     }
   }
 }

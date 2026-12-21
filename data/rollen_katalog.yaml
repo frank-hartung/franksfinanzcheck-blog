@@ -207,15 +207,18 @@ cluster:
     pillar: mietwagen
     primaerkeyword: "Reisekosten planen"
     entscheidung: >-
-      Acht Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis,
-      Pauschalreise-Endpreis, Camping-Nacht, Urlaubsbudget, Reisekasse,
-      Flug-Endpreis, Flugstörung. Mietwagen bleibt der Kern (zwei Rollen), alles
-      andere sind Randrollen derselben Reisekasse.
+      Neun Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis,
+      Auto teilen, Pauschalreise-Endpreis, Camping-Nacht, Urlaubsbudget,
+      Reisekasse, Flug-Endpreis und Flugstörung. Die Reisekasse ordnet
+      unterschiedliche Mobilitäts- und Buchungskosten, ohne die Absichten
+      zusammenzulegen.
     beitraege:
       - slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
         rolle: "Mietwagen: Kaution und Kartenrahmen vor der Buchung"
       - slug: 2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen
         rolle: "Mietwagen: Preis für die ganze Strecke inklusive Kilometer"
+      - slug: 2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich
+        rolle: "Auto teilen: laufende Fixkosten gegen flexible Nutzung rechnen"
       - slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
         rolle: "Pauschalreise: Endpreis inklusive Gepäck, Transfer, Verpflegung"
       - slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust

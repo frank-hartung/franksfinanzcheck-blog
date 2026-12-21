@@ -1,66 +1,41 @@
 {
- "zeitstempel": "2026-12-20T13:21:03.221368+02:00",
+ "zeitstempel": "2026-12-21T15:44:02.735120+02:00",
  "eigene_domaene": "franksfinanzcheck.de",
  "anfragen_geplant": 25,
  "zaehlung": {
-  "ok": 22,
+  "ok": 23,
   "cache": 0,
-  "fehler": 3,
+  "fehler": 2,
   "uebersprungen": 0
  },
- "treffer_gesamt": 188,
- "treffer_organisch": 20,
+ "treffer_gesamt": 185,
+ "treffer_organisch": 0,
  "datenqualitaet": {
-  "anfragen_erfolgreich": 22,
-  "anfragen_organisch": 2,
-  "anfragen_rueckfall": 20,
-  "treffer_gesamt": 188,
-  "treffer_organisch": 20,
-  "treffer_rueckfall": 168,
-  "rueckfall_anteil": 0.894,
+  "anfragen_erfolgreich": 23,
+  "anfragen_organisch": 0,
+  "anfragen_rueckfall": 23,
+  "treffer_gesamt": 185,
+  "treffer_organisch": 0,
+  "treffer_rueckfall": 185,
+  "rueckfall_anteil": 1.0,
   "anbieter": {
-   "wikipedia": 20,
-   "searxng": 2
+   "wikipedia": 23
   },
-  "aussagekraft": "eingeschraenkt"
+  "aussagekraft": "keine"
  },
  "fehler": [
   {
    "anfrage": "franksfinanzcheck.de",
-   "fehler": "Kein Anbieter lieferte Treffer für 'franksfinanzcheck.de': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: keine Treffer | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Treffer (Blockade oder  Markup-Änderung?) | mojeek: Mojeek: robots.txt verbietet /search | wikipedia: keine Treffer"
+   "fehler": "Kein Anbieter lieferte Treffer für 'franksfinanzcheck.de': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: https://opnxng.com/search?q=franksfinanzcheck.de&language=de&categories=general&pageno=1&safesearch=0: Remote end closed connection without response | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: kei"
   },
   {
    "anfrage": "Gaskosten senken",
-   "fehler": "Kein Anbieter lieferte Treffer für 'Gaskosten senken': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: keine Treffer | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Treffer (Blockade oder  Markup-Änderung?) | mojeek: Mojeek: robots.txt verbietet /search | wikipedia: keine Treffer"
-  },
-  {
-   "anfrage": "Haushaltsbudget Rechner",
-   "fehler": "Kein Anbieter lieferte Treffer für 'Haushaltsbudget Rechner': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: keine Treffer | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Treffer (Blockade oder  Markup-Änderung?) | mojeek: Mojeek: robots.txt verbietet /search | wikipedia: keine Treffer"
+   "fehler": "Kein Anbieter lieferte Treffer für 'Gaskosten senken': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: https://opnxng.com/search?q=Gaskosten+senken&language=de&categories=general&pageno=1&safesearch=0: Remote end closed connection without response | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Treff"
   }
  ],
  "rang": [
   {
-   "anfrage": "FranksFinanzcheck",
-   "eigener_rang": 1,
-   "vorher": 1,
-   "delta": 0,
-   "titel": "https://franksfinanzcheck.de",
-   "url": "https://franksfinanzcheck.de/",
-   "quelle": "searxng",
-   "sichtbar": true
-  },
-  {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Energieeffizienz",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -200,13 +175,43 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Familienbudget",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "searxng",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "FranksFinanzcheck",
+   "eigener_rang": 0,
+   "vorher": 1,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Haushaltsbudget Rechner",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
    "sichtbar": false
   },
   {
@@ -261,163 +266,11 @@
   }
  ],
  "wettbewerb": {
-  "domaenen": [
-   {
-    "domaene": "franksfinanzcheck.de",
-    "treffer": 2,
-    "top3": 2,
-    "bester_rang": 1,
-    "durchschnitts_rang": 1.5,
-    "anfragen": [
-     "FranksFinanzcheck"
-    ]
-   },
-   {
-    "domaene": "mastodon.social",
-    "treffer": 2,
-    "top3": 1,
-    "bester_rang": 3,
-    "durchschnitts_rang": 5.5,
-    "anfragen": [
-     "FranksFinanzcheck"
-    ]
-   },
-   {
-    "domaene": "ing.de",
-    "treffer": 1,
-    "top3": 1,
-    "bester_rang": 1,
-    "durchschnitts_rang": 1.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "bank99.at",
-    "treffer": 1,
-    "top3": 1,
-    "bester_rang": 2,
-    "durchschnitts_rang": 2.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "lexware.de",
-    "treffer": 1,
-    "top3": 1,
-    "bester_rang": 3,
-    "durchschnitts_rang": 3.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "github.com",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 4,
-    "durchschnitts_rang": 4.0,
-    "anfragen": [
-     "FranksFinanzcheck"
-    ]
-   },
-   {
-    "domaene": "peaks.com",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 4,
-    "durchschnitts_rang": 4.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "ndr.de",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 5,
-    "durchschnitts_rang": 5.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "opnxng.com",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 5,
-    "durchschnitts_rang": 5.0,
-    "anfragen": [
-     "FranksFinanzcheck"
-    ]
-   },
-   {
-    "domaene": "finanzcheck.com",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 6,
-    "durchschnitts_rang": 6.0,
-    "anfragen": [
-     "FranksFinanzcheck"
-    ]
-   },
-   {
-    "domaene": "meetadam.io",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 6,
-    "durchschnitts_rang": 6.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "finanzchecks.de",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 7,
-    "durchschnitts_rang": 7.0,
-    "anfragen": [
-     "FranksFinanzcheck"
-    ]
-   },
-   {
-    "domaene": "sparkasse.de",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 7,
-    "durchschnitts_rang": 7.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "durchblicker.at",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 8,
-    "durchschnitts_rang": 8.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "finanzcheck.de",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 9,
-    "durchschnitts_rang": 9.0,
-    "anfragen": [
-     "FranksFinanzcheck"
-    ]
-   }
-  ],
-  "domaenen_gesamt": 18,
+  "domaenen": [],
+  "domaenen_gesamt": 0,
   "merkmale": {}
  },
  "quota": {
-  "searxng": 2,
-  "wikipedia": 20
+  "wikipedia": 23
  }
 }

@@ -1,6 +1,6 @@
 # SUCHRADAR – Status
 
-> Stand: 2026-12-20 13:21:03 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
+> Stand: 2026-12-21 15:44:02 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
 > Schlüssellos · 0 € · Anleitung: `docs/ANLEITUNG-SUCHRADAR.md`
 
 ## Lauf
@@ -8,23 +8,23 @@
 | Kennzahl | Wert |
 |---|---|
 | Anfragen geplant | 25 |
-| Erfolgreich | 22 |
+| Erfolgreich | 23 |
 | Aus dem Zwischenspeicher | 0 |
-| Fehlgeschlagen | 3 |
+| Fehlgeschlagen | 2 |
 | Übersprungen (Budget) | 0 |
-| Treffer gesamt | 188 |
-| Davon organisch | 20 |
-| Eigene Treffer | 1 von 22 Anfragen |
+| Treffer gesamt | 185 |
+| Davon organisch | 0 |
+| Eigene Treffer | 0 von 23 Anfragen |
 
 ## Datenqualität
 
 | Kennzahl | Wert |
 |---|---|
-| Anfragen mit echtem Suchindex | 2 von 22 |
-| Anfragen nur mit Wissens-Rückfall | 20 |
-| Organische Treffer | 20 von 188 |
-| Rückfall-Anteil | 89 % |
-| Aussagekraft | eingeschraenkt |
+| Anfragen mit echtem Suchindex | 0 von 23 |
+| Anfragen nur mit Wissens-Rückfall | 23 |
+| Organische Treffer | 0 von 185 |
+| Rückfall-Anteil | 100 % |
+| Aussagekraft | keine |
 
 _Nur organische Treffer gehen in Rang und Wettbewerb ein. Der Wikipedia-Rückfall verhindert leere Läufe, ist aber kein Ranking._
 
@@ -32,31 +32,15 @@ _Nur organische Treffer gehen in Rang und Wettbewerb ein. Der Wikipedia-Rückfal
 
 | Anbieter | Abrufe | Limit |
 |---|---|---|
-| searxng | 2 | 400 |
-| wikipedia | 20 | 300 |
+| wikipedia | 23 | 300 |
 
 ## Eigene Sichtbarkeit
 
-| Suchbegriff | Rang | Vorher | Δ | Quelle |
-|---|---|---|---|---|
-| FranksFinanzcheck | 1 | 1 | · 0 | searxng |
+_Kein eigener Treffer in den gemessenen Anfragen._
 
 ## Wettbewerb
 
-| Domäne | Treffer | Top 3 | Ø Rang | Bester Rang |
-|---|---|---|---|---|
-| franksfinanzcheck.de | 2 | 2 | 1.5 | 1 |
-| mastodon.social | 2 | 1 | 5.5 | 3 |
-| ing.de | 1 | 1 | 1.0 | 1 |
-| bank99.at | 1 | 1 | 2.0 | 2 |
-| lexware.de | 1 | 1 | 3.0 | 3 |
-| github.com | 1 | 0 | 4.0 | 4 |
-| peaks.com | 1 | 0 | 4.0 | 4 |
-| ndr.de | 1 | 0 | 5.0 | 5 |
-| opnxng.com | 1 | 0 | 5.0 | 5 |
-| finanzcheck.com | 1 | 0 | 6.0 | 6 |
-| meetadam.io | 1 | 0 | 6.0 | 6 |
-| finanzchecks.de | 1 | 0 | 7.0 | 7 |
+_Keine Treffer ausgewertet._
 
 ## Störungen
 
@@ -64,7 +48,6 @@ _Nur organische Treffer gehen in Rang und Wettbewerb ein. Der Wikipedia-Rückfal
 |---|---|
 | franksfinanzcheck.de | Kein Anbieter lieferte Treffer für 'franksfinanzcheck.de': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / ht |
 | Gaskosten senken | Kein Anbieter lieferte Treffer für 'Gaskosten senken': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / https: |
-| Haushaltsbudget Rechner | Kein Anbieter lieferte Treffer für 'Haushaltsbudget Rechner': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / |
 
 ## Einordnung
 

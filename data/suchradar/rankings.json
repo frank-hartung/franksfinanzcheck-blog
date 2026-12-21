@@ -1,28 +1,8 @@
 {
- "stand": "2026-12-20T13:21:03.221368+02:00",
+ "stand": "2026-12-21T15:44:02.735120+02:00",
  "rankings": [
   {
-   "anfrage": "FranksFinanzcheck",
-   "eigener_rang": 1,
-   "vorher": 1,
-   "delta": 0,
-   "titel": "https://franksfinanzcheck.de",
-   "url": "https://franksfinanzcheck.de/",
-   "quelle": "searxng",
-   "sichtbar": true
-  },
-  {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Energieeffizienz",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -162,13 +142,43 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Familienbudget",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "searxng",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "FranksFinanzcheck",
+   "eigener_rang": 0,
+   "vorher": 1,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Haushaltsbudget Rechner",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
    "sichtbar": false
   },
   {

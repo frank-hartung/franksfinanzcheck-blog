@@ -559,6 +559,10 @@ cluster:
         status: live
         rolle: "Mietwagen: Preis für die ganze Strecke inklusive Kilometer"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
+      - slug: "2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
+        status: live
+        rolle: "Auto teilen: laufende Fixkosten gegen flexible Nutzung rechnen"
+        status_massnahme: "21.12.2026: Rolle aus data/rollen_katalog.yaml für den Live-Beitrag ergänzt"
       - slug: "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp"
         status: live
         rolle: "Pauschalreise: Endpreis inklusive Gepäck, Transfer, Verpflegung"
@@ -583,7 +587,7 @@ cluster:
         status: live
         rolle: "Störung: Ankunftszeit und Grund sichern, Anspruch prüfen"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-    entscheidung: "Acht Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis, Pauschalreise-Endpreis, Camping-Nacht, Urlaubsbudget, Reisekasse, Flug-Endpreis, Flugstörung. Mietwagen bleibt der Kern (zwei Rollen), alles andere sind Randrollen derselben Reisekasse."
+    entscheidung: "Neun Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis, Auto teilen, Pauschalreise-Endpreis, Camping-Nacht, Urlaubsbudget, Reisekasse, Flug-Endpreis und Flugstörung. Die Reisekasse ordnet unterschiedliche Mobilitäts- und Buchungskosten, ohne die Absichten zusammenzulegen."
 
   # --- K16-versicherungen (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K16-versicherungen

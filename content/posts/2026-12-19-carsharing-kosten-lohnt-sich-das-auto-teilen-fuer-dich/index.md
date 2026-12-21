@@ -1,15 +1,15 @@
 ---
-title: "Carsharing oder eigenes Auto: Welche Kosten fallen an?"
+title: "Carsharing oder eigenes Auto: Welche Kosten fallen"
 description: "Carsharing oder eigenes Auto: Rechne mit deinen typischen Wegen. Addiere Zeit- und Kilometerpreis und prüfe, welche Kosten auch ohne Fahrt anfallen."
 kurzantwort: Ein eigenes Auto verursacht in dieser Beispielrechnung bereits hunderte Euro Kosten pro Monat, ohne dass es einen Meter fährt. Wer den Zweitwagen vermeiden will, kombiniert meist Carsharing für Kurzstrecken mit Mietwagen für den Urlaub.
-date: 2026-12-19T14:36:47Z
-draft: true
-reserve: true
+date: 2026-12-21T11:12:22Z
+draft: false
+reserve_published: 2026-12-21
 tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
 author: "Frank Hartung"
-keywords: ["Carsharing Kosten", "Auto teilen", "Zweitwagen vermeiden", "Carsharing"]
+keywords: ["Carsharing Kosten", "Auto teilen", "Zweitwagen vermeiden", "Carsharing", "Carsharing oder eigenes Auto"]
 pin_title: "Carsharing oder eigenes Auto: Welche Kosten fallen an?"
 pin_description: "*Werbung | Carsharing oder eigenes Auto: Rechne mit deinen typischen Wegen. Addiere Zeit- und Kilometerpreis und prüfe, welche Kosten auch ohne Fahrt anfallen. Vergleiche nicht nur einen einzelnen Ausflug. Eine kurze Fahrt und ein ganzer Tag mit Standzeit werden je nach Tarif sehr unterschiedlich abgerechnet."
 ai_generated: true
@@ -29,8 +29,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 3e86c44fbe1c3adb4c3086c675b981183263fae8ce4afda15b81f94d974922bb
-    geprueft_am: 2026-12-19
+    sha256: 63f3224c0030e7126c1d39d692119813a0d6057c2db0fa4b1d996b943c471b51
+    geprueft_am: 2026-12-21
 faktenfrische_aliases:
   - "2026-11-18-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
   - "2026-11-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
