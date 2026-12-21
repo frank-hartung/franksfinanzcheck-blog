@@ -169,6 +169,73 @@ menschliche Herkunft. Einzelne Markdown-Bilder sind hiervon nicht erfasst.
 `deepfake: false` darf nur nach echter Prüfung gesetzt werden; bei Deepfake
 blockiert das Gate absichtlich.
 
+### Bestandsprüfung der Cover seit 02.08.2026 (21.12.2026)
+
+Anlass: Betreiberentscheidung vom 21.12.2026 (siehe RECHT-UPDATE-REPORT,
+Eintrag 2026-12-21) – fotorealistische KI-generierte Cover sind zu
+kennzeichnen.
+
+- **Verfahren:** Alle Cover-Referenzen mit Veröffentlichungsdatum ab
+  02.08.2026 (`draft` nicht gesetzt) aus dem Frontmatter inventarisiert
+  und je Datei die belegte Herkunftsart (`cover.ki_pruefung`) gelesen.
+  Zusätzlich `scripts/ki_cover_herkunft.py --pruefen` (Neurender und
+  Pixelvergleich) am selben Tag ausgeführt.
+- **Ergebnis:** 100 veröffentlichte Cover-Referenzen seit 02.08.2026 –
+  **alle** mit `digital_source_type: algorithmicMedia` und
+  `variante: renderer-v3` (deterministischer Pillow-Renderer, kein
+  Bildmodell). Die Herkunftsprobe reproduzierte **176 Cover
+  pixelidentisch** (100 veröffentlichte + 76 Entwürfe); 2 Referenzen
+  liegen außerhalb des Renderbereichs (Marken-/Newsletter-Seiten mit
+  `brand-franksfinanzcheck.jpg`, undatiert, keine Artikelcover);
+  **0 Befunde**. Kein Cover trägt `cover.ai_generated` oder
+  `ai_disclosure.cover_ai`.
+- **Folge:** Es gibt **kein fotorealistisches KI-Cover im Bestand** –
+  nichts wurde mit `cover_ai: true` markiert. Eine Markierung ohne
+  Beleg wäre eine falsche Herkunftsbehauptung. Künftige fotorealistische
+  KI-Cover werden mit `ai_disclosure.cover_ai: true` **und**
+  `cover.ki_pruefung`-Nachweis (Hash/Quelle/Datum/Deepfake-Prüfung)
+  deklariert; stilisierte Renderer-Cover bleiben ohne Bildhinweis.
+- **Grenze:** Die Prüfung gilt für Cover. Inline-Bilder, OG-/Social-
+  Ausgaben und externe Assets sind separat zu inventarisieren (§1, §5).
+
+## 2b. `ai_disclosure` – autorenseitige Deklaration im Frontmatter
+
+Neben den klassischen Flags (`ai_generated`, `cover.ai_generated`) kann ein
+Artikel die Herkunft autorenseitig in einem Block erklären:
+
+```yaml
+ai_disclosure:
+  cover_ai: true                  # true bei KI-generiertem/fotorealistischem Cover-Bild
+  cover_label: "Symbolbild (KI-generiert)"
+  text_ai_assisted: false         # true, falls zusätzlicher Transparenzhinweis im Artikel gewünscht
+  editorial_review: true          # Dokumentiert menschliche Prüfung & redaktionelle Verantwortung
+```
+
+Beide Deklarationspfade sind **dieselbe Wahrheit**, keine zweite: Hugo
+(`_funcs/ki_modalitaeten.html`), die Prüfzeile/Cover-Vorlagen und die Wachen
+(`ki_provenienz.py`, `ki_cover_provenienz.py`, `ki_kennzeichnung_gate.py`)
+lesen klassisch und autorenseitig auf dieselben Modalitäten (`text`/`image`).
+
+| Feld | Wirkung | Wache |
+|---|---|---|
+| `cover_ai: true` | Cover wird wie ein deklariertes KI-Original behandelt: eigene Bildunterschrift mit Badge und sichtbarem Label (`cover_label`, sonst Standardsatz, Baustein `ai-disclosure.html` Scope `cover`), `data-ai-generated`, Auslieferung ohne Varianten. Nachweis (`cover.ki_pruefung` mit Hash/Quelle/Datum/Deepfake) bleibt Pflicht. | `ki_cover_provenienz.py`; Widerspruch zu `cover.ai_generated: false` ist Befund K4 |
+| `cover_label` | Sichtbarer Text in der Bildunterschrift. Nur mit deklariertem KI-Cover sinnvoll; ein beliebiges Label ersetzt den klaren KI-Hinweis nicht (M4-Wortlautprüfung). | K6; `ki_provenienz.py` (_ANZEIGETEXTE) |
+| `text_ai_assisted: true` | Zusätzlicher Transparenzhinweis als eigener Baustein (`ai-disclosure.html` Scope `article`, direkt nach der Prüfzeile) und Modalität `text` – auch wenn `ai_generated: false` gesetzt ist. Bei `ai_generated: true` steht stattdessen der stärkere Prüfzeilen-Hinweis (kein Doppel). | K2 gilt als erfüllt, sobald der Hinweis steht |
+| `editorial_review: true` | Dokumentiert im Frontmatter, dass menschliche Prüfung und redaktionelle Verantwortung übernommen wurden. **Ist kein Prüfsiegel:** Der Hinweissatz „vollständig menschlich geprüft und redaktionell verantwortet“ wird nur ausgegeben, wenn zusätzlich eine freigegebene `redaktionelle_pruefung` (echtes Siegel) vorliegt – sonst steht der generische KI-Hinweis, und das Gate meldet K5. Ein Bool allein belegt keine Prüfung. | K5; `editorial_review_gate.py` bleibt maßgeblich |
+
+Für eine Platzierung mitten im Fließtext (z. B. direkt unter einem
+Symbolbild) gibt es denselben Hinweis als Shortcode:
+`{{< ki-hinweis >}}` (Standardtext „Symbolbild (KI-generiert)“), mit
+eigenem Text: `{{< ki-hinweis text="…" >}}`. Der Shortcode ersetzt
+keine Frontmatter-Deklaration — für KI-Cover bleibt `cover_ai` bzw.
+`cover.ai_generated` maßgeblich, für KI-Text `ai_generated` /
+`text_ai_assisted`. Inline-Bilder werden separat inventarisiert (§2).
+
+Die Archetypen (`archetypes/posts.md`, `archetypes/default.md`) bringen den
+Block mit `false`-Defaults mit: Ein neuer Entwurf behauptet damit weder eine
+KI-Herkunft noch eine Prüfung, die noch nicht belegt sind. Render- und
+Gate-Vertrag: `scripts/tests/test_ki_disclosure.py`.
+
 ## 3. Artikel und Freigabe
 
 Die `menschlich`-Einträge in `data/ki_kennzeichnung.yaml` sind laut Register
@@ -474,6 +541,25 @@ Tag dem Stand auf `main`. Ein regulärer Fristenlauf mit erfolgreichen
 Gegenproben ist [Lauf 46479044221](https://github.com/frank-hartung/franksfinanzcheck-blog/actions/runs/46479044221);
 der separate Freigabejob wurde dort nicht ausgeführt. Das ist **kein**
 Nachweis eines durchgeführten Fristabschlusses oder der Rechtskonformität.
+
+**Stand 21.12.2026 (Betreiberentscheidung, RECHT-UPDATE-REPORT Eintrag
+2026-12-21):** Der alleinige Impressumshinweis wird für fotorealistische
+KI-generierte Cover als nicht ausreichend bewertet. Die
+Frontmatter-Kennzeichnung `ai_disclosure` (§2b: Partial
+`layouts/_partials/ai-disclosure.html`, Inline-Shortcode
+`layouts/shortcodes/ki-hinweis.html`) ist in Umsetzung (PR #1657), aber
+noch **nicht auf `main` integriert** – folglich ist auch keine
+Live-Abnahme möglich. Die Schutzänderung für den Fristen-Workflow ist
+demgegenüber nach dem Nachtrag vom 01.12.2026 bereits seit 13.11.2026
+enthalten (PR #1201). Die Cover-Bestandsprüfung vom 21.12.2026 ist
+abgeschlossen (§2): keine fotorealistischen KI-Cover zu markieren.
+Offen bleiben: Systeminventar inkl. KI-Interaktionen/Chatbots
+vervollständigen (schriftliche Anbieterauskünfte für 6 Systeme
+ausstehend), Laufprotokoll-Snapshot, regulären Deploy und
+Live-Darstellung auf allen Kanälen abnehmen, Belegmanifest und
+ausdrückliche Betreiberfreigabe (§5.1–5.3; Röstung am 21.12.2026:
+5 von 6 Voraussetzungen offen). Es wurde **kein** Punkt vorgezogen
+abgehakt, der einen Live- oder Betreibernachweis vortäuschen würde.
 
 Die ältere Beschreibung in Issue #1028 empfahl einen unbedingten
 `erledigt`-Aufruf. Nicht starten, solange Anbieter-, Bild-, Register- oder

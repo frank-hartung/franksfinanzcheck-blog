@@ -69,6 +69,11 @@
            fassungsgebundener YMYL-Freigabe – Prüfer, Datum und Prüfumfang.
            Details/Vertrag: layouts/_partials/ff_pruefzeile.html */ -}}
     {{- partial "ff_pruefzeile.html" . }}
+    {{- /* Autorenseitiger Transparenzhinweis (ai_disclosure.text_ai_assisted):
+           eigener Baustein mit Badge, nur ohne ai_generated – sonst steht
+           der stärkere Hinweis bereits in der Prüfzeile. Vertrag:
+           layouts/_partials/ai-disclosure.html */ -}}
+    {{- partial "ai-disclosure.html" (dict "context" . "scope" "article") }}
     {{- /* ARTIKELGENAUE WERBE-OFFENLEGUNG (28.09.2026, ZEIT-Vergleich
            „Unabhängigkeit/Kommerz“): gezählte Partnerlinks, Partnernamen
            und Vergütungsmodell VOR dem ersten Werbelink – bei null

@@ -1,0 +1,58 @@
+{{/* ============================================================
+     ai-disclosure.html – sichtbare KI-Herkunft aus `ai_disclosure`
+     ------------------------------------------------------------
+     Aufruf für Cover-Bild: {{ partial "ai-disclosure.html" (dict "context" . "scope" "cover" "single" true) }}
+     Aufruf für Artikel:    {{ partial "ai-disclosure.html" (dict "context" . "scope" "article") }}
+
+     Einbauorte (genau einer je Scope):
+       · "cover"   – layouts/_partials/cover.html, NUR bei
+                     `ai_disclosure.cover_ai` (klassisch deklarierte
+                     KI-Cover behalten ihre Bildunterschrift dort).
+                     Die Partial liefert die <figcaption> selbst;
+                     "single" steuert, ob die Cover-Bildunterschrift
+                     (cover.caption) mit ausgegeben wird (Listen nicht).
+       · "article" – layouts/_partials/artikel_einzeln.html, direkt
+                     nach der Prüfzeile. Nur bei `text_ai_assisted`
+                     UND ohne `ai_generated` – sonst steht der stärkere
+                     Hinweis bereits in ff_pruefzeile.html (kein Doppel).
+
+     WACHEN-VERTRAG (sonst wird die Seite rot, M4 Kanaltreue):
+       · cover trägt `data-ff-ki-image-label`, article trägt
+         `data-ff-ki-label` – dieselben Anker wie bisher, damit Leser
+         und Maschine dieselbe Wahrheit sehen
+         (scripts/ki_provenienz_gate.py, _ANZEIGETEXTE).
+       · `ai_disclosure.editorial_review` allein rendert NIE die
+         Aussage „vollständig menschlich geprüft“. Diese Aussage
+         braucht zusätzlich die freigegebene redaktionelle_pruefung
+         (status: freigegeben) – ein Bool belegt keine Prüfung,
+         ersetzt kein Siegel (K5 in ki_kennzeichnung_gate.py).
+     ============================================================ */}}
+
+{{- $page := .context -}}
+{{- $scope := .scope | default "cover" -}}
+{{- $single := true -}}
+{{- if eq .single false -}}{{- $single = false -}}{{- end -}}
+{{- $ai := $page.Params.ai_disclosure -}}
+
+{{- if $ai -}}
+  {{- if and (eq $scope "cover") $ai.cover_ai -}}
+    <figcaption class="ai-disclosure ai-disclosure--cover" data-ff-ki-image-label role="note" aria-label="Hinweis zu KI-generiertem Bild">
+      {{- if and $single $page.Params.cover.caption }}<span class="ai-disclosure__caption">{{ $page.Params.cover.caption | markdownify }}</span>{{ end -}}
+      <span class="ai-disclosure__badge" aria-hidden="true">KI</span>
+      <span class="ai-disclosure__text">{{- $ai.cover_label | default "Symbolbild (KI-generiert)" -}}</span>
+    </figcaption>
+  {{- else if and (eq $scope "article") $ai.text_ai_assisted (not $page.Params.ai_generated) -}}
+    {{- $approved := false -}}
+    {{- with $page.Params.redaktionelle_pruefung }}{{ $approved = or (eq (.status | default "" | lower) "freigegeben") (eq (.status | default "" | lower) "approved") }}{{ end -}}
+    <aside class="ai-disclosure ai-disclosure--article" data-ff-ki-label role="note" aria-label="Transparenzhinweis zur Inhaltserstellung">
+      <span class="ai-disclosure__badge" aria-hidden="true">KI-Hinweis</span>
+      <span class="ai-disclosure__text">
+        {{- if and $ai.editorial_review $approved -}}
+          Dieser Ratgeber wurde KI-gestützt vorbereitet, vollständig menschlich geprüft und redaktionell verantwortet.
+        {{- else -}}
+          Dieser Text enthält KI-generierte oder KI-bearbeitete Inhalte (Art. 50 Abs. 4 KI-VO).
+        {{- end -}}
+      </span>
+    </aside>
+  {{- end -}}
+{{- end -}}

@@ -20,8 +20,10 @@
      RÜCKGABE
        slice in fester Reihenfolge (text → image → audio), Menge aus
        einem festen Vokabular:
-         "text"   – .Params.ai_generated ist ausdrücklich true
-         "image"  – .Params.cover.ai_generated ist ausdrücklich true
+         "text"   – .Params.ai_generated ist ausdrücklich true ODER
+                    .Params.ai_disclosure.text_ai_assisted ist true
+         "image"  – .Params.cover.ai_generated ist ausdrücklich true ODER
+                    .Params.ai_disclosure.cover_ai ist true
          "audio"  – die Seite spielt die Lesehilfe aus (Vorlesen)
        Leer = es wird KEIN Signal gesetzt. `ai_generated: false` erzeugt
        bewusst keine Behauptung „rein menschlich" (siehe Vertrag in
@@ -36,11 +38,17 @@
      ============================================================ */ -}}
 {{- $seite := . -}}
 {{- $bereiche := slice -}}
+{{- $textAssistiert := false -}}
+{{- $coverAi := false -}}
+{{- with $seite.Params.ai_disclosure -}}
+  {{- $textAssistiert = eq (.text_ai_assisted | default false) true -}}
+  {{- $coverAi = eq (.cover_ai | default false) true -}}
+{{- end -}}
 {{- if $seite.IsPage -}}
-  {{- if eq $seite.Params.ai_generated true -}}
+  {{- if or (eq $seite.Params.ai_generated true) $textAssistiert -}}
     {{- $bereiche = $bereiche | append "text" -}}
   {{- end -}}
-  {{- if eq $seite.Params.cover.ai_generated true -}}
+  {{- if or (eq $seite.Params.cover.ai_generated true) $coverAi -}}
     {{- $bereiche = $bereiche | append "image" -}}
   {{- end -}}
   {{- $lesehilfe := and

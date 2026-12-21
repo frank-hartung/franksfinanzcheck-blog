@@ -28,6 +28,13 @@
 {{- $approved := or (eq $status "freigegeben") (eq $status "approved") -}}
 {{- $author := .Params.author | default "Frank Hartung" -}}
 {{- $ai := .Params.ai_generated | default false -}}
+{{- /* `ai_disclosure.text_ai_assisted` rendert hier bewusst NICHTS: Der
+       schwächere Unterstützungshinweis steht als eigener Baustein
+       (ai-disclosure.html, Scope "article") in artikel_einzeln.html –
+       sonst stünden zwei Text-Hinweise übereinander. Ebenso wenig löst
+       `ai_disclosure.editorial_review` hier etwas aus – ein Bool ist kein
+       Prüfsiegel; das grüne Siegel entsteht nur aus einer freigegebenen
+       `redaktionelle_pruefung` (Wache: ki_kennzeichnung_gate.py, K5). */ -}}
 
 {{- if and $review $approved -}}
 {{- $reviewer := $review.pruefer -}}

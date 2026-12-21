@@ -295,8 +295,14 @@ def seiten(root: Path = ROOT, *, nur_abschnitte: tuple[str, ...] | None = None) 
             abschnitt=abschnitt,
             slug=pfad.parent.name if pfad.name == "index.md" else pfad.stem,
             basis=_basis_von(rel, pfad, kopf),
-            ki_text=wahr(pfad_wert(kopf, ("ai_generated",))),
-            ki_bild=wahr(pfad_wert(kopf, ("cover", "ai_generated"))),
+            # Zwei Deklarationspfade, eine Wahrheit: klassisch
+            # `ai_generated` / `cover.ai_generated` oder autorenseitig
+            # `ai_disclosure.text_ai_assisted` / `ai_disclosure.cover_ai`.
+            # Hugo (_funcs/ki_modalitaeten.html) liest exakt dieselben Pfade.
+            ki_text=wahr(pfad_wert(kopf, ("ai_generated",)))
+            or wahr(pfad_wert(kopf, ("ai_disclosure", "text_ai_assisted"))),
+            ki_bild=wahr(pfad_wert(kopf, ("cover", "ai_generated")))
+            or wahr(pfad_wert(kopf, ("ai_disclosure", "cover_ai"))),
             quellentyp=(pfad_wert(kopf, ("cover", "ki_pruefung", "digital_source_type")) or ""),
             entwurf=wahr(pfad_wert(kopf, ("draft",))),
             lesehilfe_aus=wahr(pfad_wert(kopf, ("hideReaderToolbar",))),
@@ -312,8 +318,15 @@ def seiten(root: Path = ROOT, *, nur_abschnitte: tuple[str, ...] | None = None) 
 _VOID_TAGS = frozenset({"area", "base", "br", "col", "embed", "hr", "img", "input",
                         "link", "meta", "param", "source", "track", "wbr"})
 _ANZEIGETEXTE = {
-    "text": ("mit ki erstellt oder bearbeitet",),
-    "image": ("bild mit ki erstellt oder bearbeitet",),
+    "text": ("mit ki erstellt oder bearbeitet",
+             # Wortlaute aus ai-disclosure.html (Scope "article"):
+             "dieser text enthält ki-generierte oder ki-bearbeitete inhalte",
+             "dieser ratgeber wurde ki-gestützt vorbereitet"),
+    # „Symbolbild (ki-generiert)“ ist das Standard-Label aus
+    # `ai_disclosure.cover_label` (layouts/_partials/cover.html) – ein
+    # beliebiges eigenes Label muss weiterhin am Wortlaut scheitern.
+    "image": ("bild mit ki erstellt oder bearbeitet",
+              "symbolbild (ki-generiert)"),
     "audio": ("ki-stimme", "ai voice"),
 }
 
@@ -511,13 +524,30 @@ def _social_fakten(kopf: str, root: Path | None = None) -> tuple[bool, bool, Pat
         return None
 
     text = boolean(feld(baum, "ai_generated"), "ai_generated")
+    # Autorenseitige Zusatz-Deklaration (`ai_disclosure`) zählt wie die
+    # klassischen Flags – sonst ginge die Herkunft ausgerechnet auf dem
+    # Social-Kanal verloren, der die Seite weiterverbreitet.
+    disclosure = feld(baum, "ai_disclosure")
+    text_assistiert = False
+    cover_ai = False
+    if isinstance(disclosure, MappingNode):
+        text_assistiert = boolean(feld(disclosure, "text_ai_assisted"),
+                                  "ai_disclosure.text_ai_assisted")
+        cover_ai = boolean(feld(disclosure, "cover_ai"), "ai_disclosure.cover_ai")
+    elif disclosure is not None and not (
+            isinstance(disclosure, ScalarNode)
+            and disclosure.tag == "tag:yaml.org,2002:null"):
+        raise WerkzeugFehler("Frontmatter für Pinterest: ai_disclosure ist kein Objekt")
+    text = text or text_assistiert
     cover = feld(baum, "cover")
     original = None
     if cover is None or (isinstance(cover, ScalarNode) and
                          cover.tag == "tag:yaml.org,2002:null"):
-        bild = False
+        bild = cover_ai
+        if bild:
+            raise WerkzeugFehler("Social: KI-Cover ohne Cover-Nachweis; nicht senden")
     elif isinstance(cover, MappingNode):
-        bild = boolean(feld(cover, "ai_generated"), "cover.ai_generated")
+        bild = boolean(feld(cover, "ai_generated"), "cover.ai_generated") or cover_ai
         if bild:
             pruefung = feld(cover, "ki_pruefung")
             if not isinstance(pruefung, MappingNode):
@@ -822,6 +852,21 @@ def kanal_vertrag(root: Path = ROOT) -> list[Vertrag]:
                 "schema_article.html emittiert kein creditText mehr"),
         Vertrag("M2", "layouts/_partials/cover.html", "data-digital-source-type",
                 "cover.html emittiert kein data-digital-source-type mehr"),
+        # Sichtbare Ebene der autorenseitigen Deklaration (ai_disclosure):
+        # Ohne diese Verdrahtung wäre die Modalität deklariert, aber unsichtbar.
+        Vertrag("M2", "layouts/_partials/cover.html", 'partial "ai-disclosure.html"',
+                "cover.html bindet die Bildunterschrift aus ai_disclosure "
+                "nicht mehr ein"),
+        Vertrag("M2", "layouts/_partials/artikel_einzeln.html",
+                'partial "ai-disclosure.html"',
+                "artikel_einzeln.html bindet den Artikel-Hinweis aus "
+                "ai_disclosure nicht mehr ein"),
+        Vertrag("M2", "layouts/_partials/ai-disclosure.html", ANKER["text"],
+                "ai-disclosure.html trägt den Text-Anker nicht mehr – "
+                "text_ai_assisted wäre deklariert, aber unsichtbar"),
+        Vertrag("M2", "layouts/_partials/ai-disclosure.html", ANKER["image"],
+                "ai-disclosure.html trägt den Bild-Anker nicht mehr – "
+                "cover_ai wäre deklariert, aber unsichtbar"),
         # K1 (07.11.2026): sichtbare Ebene der Tonspur
         Vertrag("M2", "layouts/_partials/ff_voice_toolbar.html", ANKER["audio"],
                 "die Lesehilfe trägt kein sichtbares KI-Siegel mehr – die "
