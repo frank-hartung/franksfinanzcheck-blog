@@ -1,25 +1,15 @@
 {
   "target": 6,
-  "ready": 3,
+  "ready": 2,
   "pool_size": 11,
   "generated_at": "2026-12-21T15:10:48Z",
   "candidates": [
     {
       "slug": "2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
-      "ready": true,
+      "ready": false,
       "sha256": "8bc746f45b0d2d51397e49e603402e7c59212cb97ba13e322690db516d28d1c0",
-      "flesch": 63.8,
       "measured_at": "2026-12-21T11:34:54Z",
-      "score": 0.972,
-      "parts": {
-        "spelling": 0.88,
-        "meta": 1.0,
-        "structure": 1.0,
-        "typography": 0.96,
-        "uniqueness": 1.0,
-        "affiliate": 1.0,
-        "readability": 1.0
-      }
+      "reason": "Zertifikat zurückgezogen: SHA-256 passt nicht mehr zum Entwurf; Nachzertifizierung nötig; vollständige Nachmessung nötig (reserve_recert.py --fix)"
     },
     {
       "slug": "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",

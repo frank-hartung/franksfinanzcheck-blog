@@ -2,9 +2,9 @@
 title: "Ferienwohnungen vergleichen: Was kostet eine Nacht mit"
 description: "Vergleiche Ferienwohnungen nach dem Endpreis je Nacht. Addiere Reinigung, Wäsche und Pflichtgebühren für dieselbe Belegung und Aufenthaltsdauer."
 kurzantwort: Der Mietpreis ist oft nur die Basis, während Gebühren für Putzen oder Wäsche den Preis treiben. Wer jede Mahlzeit auswärts isst, zahlt in der Wohnung am Ende oft mehr als im Hotel mit Halbpension.
-date: 2026-12-19T14:36:47Z
-draft: true
-reserve: true
+date: 2026-12-21T16:57:54Z
+draft: false
+reserve_published: 2026-12-21
 tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"

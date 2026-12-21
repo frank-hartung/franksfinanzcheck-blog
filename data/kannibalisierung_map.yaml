@@ -35,7 +35,7 @@ abdeckung:
   # sofort rot (test_inhalts_register).
   vollstaendige_pillars:
     - pillar: "frugalismus"
-      cluster: ["K11-haushalt-ordnen", "K12-vorrat-und-saison", "K13-sparen-und-anlegen", "K3-frugalismus", "K4-notgroschen"]
+      cluster: ["K11-haushalt-ordnen", "K12-vorrat-und-saison", "K13-sparen-und-anlegen", "K17-qualitaet-und-quellen", "K3-frugalismus", "K4-notgroschen"]
     - pillar: "internet-dsl"
       cluster: ["K5-dsl-internet", "K6-dns"]
     - pillar: "konto-karten"
@@ -563,6 +563,10 @@ cluster:
         status: live
         rolle: "Auto teilen: laufende Fixkosten gegen flexible Nutzung rechnen"
         status_massnahme: "21.12.2026: Rolle aus data/rollen_katalog.yaml für den Live-Beitrag ergänzt"
+      - slug: "2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
+        status: live
+        rolle: "Ferienwohnung: Endpreis je Nacht inklusive Reinigung, Wäsche und Pflichtgebühren"
+        status_massnahme: "21.12.2026: Rolle aus data/rollen_katalog.yaml für den Live-Beitrag ergänzt"
       - slug: "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp"
         status: live
         rolle: "Pauschalreise: Endpreis inklusive Gepäck, Transfer, Verpflegung"
@@ -587,7 +591,7 @@ cluster:
         status: live
         rolle: "Störung: Ankunftszeit und Grund sichern, Anspruch prüfen"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-    entscheidung: "Neun Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis, Auto teilen, Pauschalreise-Endpreis, Camping-Nacht, Urlaubsbudget, Reisekasse, Flug-Endpreis und Flugstörung. Die Reisekasse ordnet unterschiedliche Mobilitäts- und Buchungskosten, ohne die Absichten zusammenzulegen."
+    entscheidung: "Zehn Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis, Auto teilen, Ferienwohnung-Endpreis, Pauschalreise-Endpreis, Camping-Nacht, Urlaubsbudget, Reisekasse, Flug-Endpreis und Flugstörung. Die Reisekasse ordnet unterschiedliche Mobilitäts- und Buchungskosten, ohne die Absichten zusammenzulegen."
 
   # --- K16-versicherungen (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K16-versicherungen
@@ -611,3 +615,14 @@ cluster:
         rolle: "Kfz: gleiche Fahrleistung und Selbstbeteiligung vergleichen"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
     entscheidung: "Vier Rollen, jede an einer anderen Police: Haus und Hausrat als Gesamtbild, Privathaftpflicht als Pflichtprodukt, Wohngebäude als Vergleichsaufgabe, Kfz als Beitragsoptimierung. Kein Zusammenlegen: Die vier Verträge haben unterschiedliche Kündigungsfristen."
+
+  # --- K17-qualitaet-und-quellen (24.11.2026: Rollenkatalog eingespielt) ---
+  - id: K17-qualitaet-und-quellen
+    pillar: "frugalismus"
+    primaerkeyword: "Erfahrung und Quellen"
+    beitraege:
+      - slug: "2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert"
+        status: live
+        rolle: "Qualität: Erfahrung und Quellen als Erkennungsmaßstab"
+        status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
+    entscheidung: "Eine Meta-Rolle: Googles Regeln für Ratgeber – Erfahrung zeigen und Aussagen mit Quellen belegen – als Erkennungsmaßstab für belastbare Finanzratgeber. Steht allein, weil sie nicht über Haushalten oder Anlegen handelt, sondern über die Qualität der Ratgeber selbst."

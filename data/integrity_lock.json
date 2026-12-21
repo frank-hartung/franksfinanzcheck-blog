@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-21T15:54:36.111280+00:00",
-  "head": "ddb4306",
+  "signed_at": "2026-12-21T16:07:50.456966+00:00",
+  "head": "90b4d37",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
     "data/skill_lizenzen.json": "f770b2637a356947e72058dfb35137ea0a4dff52f36edee71e035d20ffea11f4",
-    "data/skill_portfolio.yaml": "825fd3b0cfca639e21026f018864dc17393e1563042164720bf1ec1924b78553",
+    "data/skill_portfolio.yaml": "1a521881e49ee08d16665d80c7cdb977f8ef61d63835a8dc7b480458f65f9b93",
     "hugo.toml": "a8070d8aefb588ed9178aa4fa3eb86751a0c9d410070bcd17960e156ee5f4733",
     "layouts/_default/_markup/render-link.html": "fed007e02c5f3a135f436e5db2253e31a79a870ad234731477092f7eb52619f7",
     "layouts/_partials/affiliate_anchor_attrs.html": "8a39d9c76656f2df3486520f774412ed8cbc5ba7e578af442ecede528ffaa1be",
@@ -59,7 +59,7 @@
     "static/images/brand/logo-light.svg": "fbcf9f4d3c82eb10a4b600ac027ee61afb7dae4a2cef04fe5a7b71fd100fadd4",
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
-  "files_sha256": "c09ff8ab39b00c07780f47d8dc50eb223385eba604996ce47bec4ddd57185180",
+  "files_sha256": "ce59f83df9a7f03fe4341ca71e9e9628ce6ebcaea6dac50633c8b97fbacfd53b",
   "audit_start_sha256": "0f5f60d2b2bdb8e7cbbf429ab821d1334738181c22146f9f8b5e499cdd24c537",
   "audit": [
     {
@@ -363,7 +363,7 @@
     {
       "date": "2026-12-21",
       "art": "heal",
-      "head": "ddb4306",
+      "head": "90b4d37",
       "geaendert": [
         "data/skill_portfolio.yaml"
       ],
@@ -374,16 +374,16 @@
           "urteil": "VERSIEGELBAR",
           "commits": [
             {
-              "sha": "ddb4306",
+              "sha": "90b4d37",
               "datum": "2026-12-21",
-              "betreff": "fix(governance): assign ponytail skill to website tooling"
+              "betreff": "fix(skills): ponytail-Skill im Portfolio ausgeschlossen (Arbeitsstil ohne Blog-Kanal)"
             }
           ],
           "commits_art": "seit-signatur"
         }
       ],
       "prev_sha256": "54c089fef510adbdf491243b567819654e42d4a60876b7d273388e4e92e50517",
-      "files_sha256": "c09ff8ab39b00c07780f47d8dc50eb223385eba604996ce47bec4ddd57185180"
+      "files_sha256": "ce59f83df9a7f03fe4341ca71e9e9628ce6ebcaea6dac50633c8b97fbacfd53b"
     }
   ]
 }
