@@ -2014,6 +2014,23 @@ history:
     und freie Heizkörper.'
   ref: '117820410949295649'
   ai: false
+- posted_at: '2026-12-21T14:13:21.492213+01:00'
+  channel: mastodon
+  slug: 2026-10-05-die-50-30-20-regel-einfach-erklaert
+  title: '50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum'
+  angle: zitat
+  url: https://mastodon.social/@FranksFinanzcheck/117824474849347306
+  ok: true
+  text: '„Nutze die 50‑30‑20‑Regel, um deine Ausgaben zu steuern.“ 📊
+
+    50 % des Nettoeinkommens für Grundbedürfnisse, 30 % für Wünsche, 20 % für Sparen
+    oder Schuldenabbau.
+
+    https://franksfinanzcheck.de/posts/2026-10-05-die-50-30-20-regel-einfach-erklaert/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+    #Frugalismus #Geldsparen #BudgetPlanen #503020Regel'
+  ref: '117824474849347306'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -2039,4 +2056,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-20T21:36:13.307010+01:00'
+updated_at: '2026-12-21T14:13:29.118295+01:00'
