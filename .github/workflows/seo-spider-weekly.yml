@@ -64,22 +64,36 @@ jobs:
           # Ein Vergleich mit der Vorwoche unterscheidet einen NEUEN Defekt von
           # einem bekannten. Kein Pflichtteil: fehlt der alte Bericht (Retention,
           # erster Lauf), crawlen wir einfach ohne Differenz.
-          lauf=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs?event=schedule&branch=main&per_page=20" \
-            --jq '[.workflow_runs[] | select(.name == "Wöchentlicher Live-SEO-Crawl" and .id != '"${GITHUB_RUN_ID}"' and .status == "completed")] | .[0].id // empty' 2>/dev/null || echo "")
-          if [ -z "$lauf" ]; then
+          #
+          # Gekennzeichnet nach Workflow-DATEI, nicht über die Lauf-Liste: dort
+          # standen zuletzt 20 schedule-Läufe ALLER Workflows – der Wochen-Crawl
+          # war in diesem Fenster nie dabei und der Vergleich lief still leer.
+          wf=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/seo-spider-weekly.yml" \
+                 --jq .id 2>/dev/null || echo "")
+          if [ -z "$wf" ]; then
             echo "vorbericht=nein" >> "$GITHUB_OUTPUT"
-            echo "::notice::Kein Vorbericht gefunden – läuft ohne Wochenvergleich."
+            echo "::notice::Workflow-Kennung nicht gefunden – läuft ohne Wochenvergleich."
             exit 0
           fi
-          if gh run download "$lauf" -n seo-spider-report -D "$RUNNER_TEMP/vorbericht" >/dev/null 2>&1 \
-             && [ -s "$RUNNER_TEMP/vorbericht/seo-spider.json" ]; then
-            echo "vorbericht=ja" >> "$GITHUB_OUTPUT"
-            echo "vorbericht_lauf=$lauf" >> "$GITHUB_OUTPUT"
-            echo "::notice::Wochenvergleich gegen Lauf $lauf."
-          else
+          laeufe=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/${wf}/runs?status=completed&branch=main&per_page=10" \
+            --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID}) | .id] | .[:5] | .[]" 2>/dev/null || echo "")
+          if [ -z "$laeufe" ]; then
             echo "vorbericht=nein" >> "$GITHUB_OUTPUT"
-            echo "::notice::Vorbericht aus Lauf $lauf nicht verfügbar (abgelaufen?) – ohne Wochenvergleich."
+            echo "::notice::Kein früherer Lauf auf main gefunden – läuft ohne Wochenvergleich."
+            exit 0
           fi
+          for lauf in $laeufe; do
+            if gh run download "$lauf" -n seo-spider-report -D "$RUNNER_TEMP/vorbericht" >/dev/null 2>&1 \
+               && [ -s "$RUNNER_TEMP/vorbericht/seo-spider.json" ]; then
+              echo "vorbericht=ja" >> "$GITHUB_OUTPUT"
+              echo "vorbericht_lauf=$lauf" >> "$GITHUB_OUTPUT"
+              echo "::notice::Wochenvergleich gegen Lauf $lauf."
+              exit 0
+            fi
+          done
+          echo "vorbericht=nein" >> "$GITHUB_OUTPUT"
+          echo "::notice::Vorbericht nicht verfügbar (abgelaufen oder leer) – ohne Wochenvergleich."
+
 
       - name: Öffentliche Blog-Site crawlen
         id: crawl
