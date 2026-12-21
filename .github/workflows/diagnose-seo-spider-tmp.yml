@@ -1,6 +1,12 @@
 name: TEMP Diagnose WF-6BCB (SEO-Crawl)
 
 on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - "scripts/_wf6bcb_diagnose_tmp.py"
+      - "scripts/_wf6bcb_publish_tmp.py"
+      - ".github/workflows/diagnose-seo-spider-tmp.yml"
   workflow_dispatch:
     inputs:
       max_pages:
@@ -31,7 +37,7 @@ jobs:
       - name: Ursache ermitteln
         shell: bash
         env:
-          MAX_PAGES: ${{ inputs.max_pages }}
+          MAX_PAGES: ${{ inputs.max_pages || '500' }}
         run: python3 scripts/_wf6bcb_diagnose_tmp.py "$RUNNER_TEMP/diagnose.md"
 
       - name: Bericht als Issue-Kommentar ablegen
@@ -39,7 +45,7 @@ jobs:
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
-          ISSUE: ${{ inputs.issue_number }}
+          ISSUE: ${{ inputs.issue_number || '1399' }}
           REPORT: ${{ runner.temp }}/diagnose.md
         run: |
           python3 scripts/_wf6bcb_publish_tmp.py "$REPORT" "$ISSUE"
