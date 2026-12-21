@@ -2,9 +2,9 @@
 title: "Carsharing oder eigenes Auto: Welche Kosten fallen an?"
 description: "Carsharing oder eigenes Auto: Rechne mit deinen typischen Wegen. Addiere Zeit- und Kilometerpreis und prüfe, welche Kosten auch ohne Fahrt anfallen."
 kurzantwort: Ein eigenes Auto verursacht in dieser Beispielrechnung bereits hunderte Euro Kosten pro Monat, ohne dass es einen Meter fährt. Wer den Zweitwagen vermeiden will, kombiniert meist Carsharing für Kurzstrecken mit Mietwagen für den Urlaub.
-date: 2026-12-19T14:36:47Z
-draft: true
-reserve: true
+date: 2026-12-21T11:12:22Z
+draft: false
+reserve_published: 2026-12-21
 tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
