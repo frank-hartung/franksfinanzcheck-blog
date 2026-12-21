@@ -2,14 +2,14 @@
   "target": 6,
   "ready": 2,
   "pool_size": 10,
-  "generated_at": "2026-12-21T15:10:48Z",
+  "generated_at": "2026-12-21T18:20:34Z",
   "candidates": [
     {
       "slug": "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
       "ready": true,
       "sha256": "f74552be0427a8f4e70449cc06f9885a72de139c33e62cde3c932881620aff88",
       "flesch": 63.1,
-      "measured_at": "2026-12-21T11:35:33Z",
+      "measured_at": "2026-12-21T18:18:27Z",
       "score": 0.968,
       "parts": {
         "spelling": 0.86,
@@ -26,7 +26,7 @@
       "ready": true,
       "sha256": "d1129d349e0ac1737c0d2882610c31bf5153e12cf95701a96d60701178e01b64",
       "flesch": 62.4,
-      "measured_at": "2026-12-21T11:36:11Z",
+      "measured_at": "2026-12-21T18:19:02Z",
       "score": 0.984,
       "parts": {
         "spelling": 0.92,
@@ -43,7 +43,7 @@
       "ready": false,
       "sha256": "0709e7d5587769a52d98f57e90a27f096aa074da9014a84736f9df3a4940f50f",
       "flesch": 61.5,
-      "measured_at": "2026-12-21T15:09:39Z",
+      "measured_at": "2026-12-21T18:19:04Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine.",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine."
@@ -64,7 +64,7 @@
       "ready": false,
       "sha256": "7382e5590f2a2c151db1c6cb3b818b1c4ca62b0bcc6f2bf4e27c7172813bdfb0",
       "flesch": 60.2,
-      "measured_at": "2026-12-21T15:10:10Z",
+      "measured_at": "2026-12-21T18:19:45Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-21-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -88,7 +88,7 @@
       "ready": false,
       "sha256": "aad0848965077d30b35464bf11e3b93afe02030f04a38e69b3bbe54de27b12eb",
       "flesch": 61.5,
-      "measured_at": "2026-12-21T15:10:12Z",
+      "measured_at": "2026-12-21T18:19:47Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1175 Wörter / 8697 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1175 Wörter / 8697 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -109,7 +109,7 @@
       "ready": false,
       "sha256": "fb054252e5f778c682aadc462f1092613645f61a4e9964d1dbb6514ef439d02f",
       "flesch": 66.5,
-      "measured_at": "2026-12-21T15:10:41Z",
+      "measured_at": "2026-12-21T18:20:25Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-21-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -133,7 +133,7 @@
       "ready": false,
       "sha256": "c6cbcff758befc26783ffe07fa4dbcc7c6dc5bdd15876151855bebbd79df5973",
       "flesch": 60.9,
-      "measured_at": "2026-12-21T15:10:44Z",
+      "measured_at": "2026-12-21T18:20:28Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
       "details": [
         "RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
@@ -155,7 +155,7 @@
       "ready": false,
       "sha256": "b541c8113b3b6b4c22947d371b9f9c7ca04c74cec14e564d4f7b2af4ad3eadde",
       "flesch": 61.1,
-      "measured_at": "2026-12-21T15:10:45Z",
+      "measured_at": "2026-12-21T18:20:30Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild."
@@ -176,7 +176,7 @@
       "ready": false,
       "sha256": "adb7526d6b7b33981252fe8e6a35dd4ec9abaecd2d1961d21ace986f4cfe8d53",
       "flesch": 62.9,
-      "measured_at": "2026-12-21T15:10:47Z",
+      "measured_at": "2026-12-21T18:20:32Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
@@ -198,7 +198,7 @@
       "ready": false,
       "sha256": "1a6d25ef91a9f4bdd220d8522e472d563264813df1161fbd73167cb27a456e59",
       "flesch": 61.7,
-      "measured_at": "2026-12-21T15:10:48Z",
+      "measured_at": "2026-12-21T18:20:34Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 948 Wörter / 6885 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 948 Wörter / 6885 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -216,29 +216,8 @@
     }
   ],
   "measurement": {
-    "kind": "partial",
-    "run_id": "50829866728",
+    "kind": "full",
+    "run_id": "50865351784",
     "run_attempt": "1"
-  },
-  "ausgebucht": {
-    "at": "2026-12-21T18:05:29Z",
-    "slugs": [
-      "2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
-    ],
-    "tool": "scripts/reserve_recert.py"
-  },
-  "recert": {
-    "at": "2026-12-21T15:10:48Z",
-    "renewed": [
-      "2026-12-21-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-      "2026-12-21-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
-      "2026-12-21-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
-      "2026-12-21-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
-      "2026-12-21-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
-      "2026-12-21-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
-      "2026-12-21-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
-      "2026-12-21-wlan-verbessern-verstaerker-oder-mesh-was-passt"
-    ],
-    "tool": "scripts/reserve_recert.py"
   }
 }
