@@ -14,11 +14,11 @@ LOCK = threading.Lock()
 STOP = threading.Event()
 
 
-def run_crawl(url, limit, delay, depth, sitemap, seed_urls, follow_nofollow, check_external):
+def run_crawl(url, limit, delay, depth, sitemap, seed_urls, follow_nofollow, check_external, exclude_patterns=()):
     def progress(count, maximum, current):
         with LOCK: STATE.update(progress=count, limit=maximum, current=current)
     try:
-        result = crawl(url, limit, delay, stop_event=STOP, progress=progress, max_depth=depth, sitemap_url=sitemap or None, seed_urls=seed_urls, follow_nofollow=follow_nofollow, check_external=check_external)
+        result = crawl(url, limit, delay, stop_event=STOP, progress=progress, max_depth=depth, sitemap_url=sitemap or None, seed_urls=seed_urls, follow_nofollow=follow_nofollow, check_external=check_external, exclude_patterns=list(exclude_patterns))
         pages = result["pages"]
         result["generated_at"] = datetime.now(timezone.utc).isoformat()
         counts = {
@@ -37,9 +37,20 @@ def run_crawl(url, limit, delay, depth, sitemap, seed_urls, follow_nofollow, che
             "broken_external_links": sum(p.get("broken_external_links", 0) for p in pages),
             "internal_links": sum(p.get("outlinks", 0) for p in pages),
             "indexable": sum(p.get("indexability") == "indexable" for p in pages),
+            # WF-6BCB / #1399: CDN-Routen und Bot-Prüfungen sind zwei eigene
+            # Aussagen – sie dürfen weder unter "HTTP-Fehler" noch unter
+            # "kaputte interne Links" verschwinden.
+            "infrastructure_links": sum(p.get("infrastructure_links", 0) for p in pages),
+            "excluded_links": sum(p.get("excluded_links", 0) for p in pages),
+            "bot_challenges": result["bot_challenges"],
+            "obfuscated_emails": len(result["emails_obfuscated"]),
         }
         page_payload = [{key: value for key, value in page.items() if key in PAGE_FIELDS} for page in pages]
-        with LOCK: STATE.update(pages=page_payload, links=result["links"], summary=counts, generated_at=result["generated_at"] if "generated_at" in result else None, start_url=result["start_url"], robots_checked=result["robots_checked"], sitemaps_found=result["sitemaps_found"], sitemap_urls=len(result["sitemap_urls"]), sitemap_unseen=result["sitemap_unseen_urls"], sitemap_errors=result["sitemap_errors"], timed_out=result["timed_out"], stopped=result["stopped"], scope=result["scope"], max_depth=result["max_depth"], robots_delay=result["robots_delay"], external_checked=result["external_checked"], external_unchecked=result["external_unchecked"], check_external=check_external, limit_reached=result["limit_reached"], depth_skipped=result["depth_skipped"])
+        with LOCK: STATE.update(pages=page_payload, links=result["links"], summary=counts, generated_at=result["generated_at"] if "generated_at" in result else None, start_url=result["start_url"], robots_checked=result["robots_checked"], sitemaps_found=result["sitemaps_found"], sitemap_urls=len(result["sitemap_urls"]), sitemap_unseen=result["sitemap_unseen_urls"], sitemap_errors=result["sitemap_errors"], timed_out=result["timed_out"], stopped=result["stopped"], scope=result["scope"], max_depth=result["max_depth"], robots_delay=result["robots_delay"], external_checked=result["external_checked"], external_unchecked=result["external_unchecked"], check_external=check_external, limit_reached=result["limit_reached"], depth_skipped=result["depth_skipped"],
+                                       infrastructure_urls=result["infrastructure_urls"], excluded_urls=result["excluded_urls"],
+                                       exclude_patterns=result["exclude_patterns"], bot_challenges=result["bot_challenges"],
+                                       blocked=result["blocked"], block_reason=result["block_reason"],
+                                       emails_obfuscated=result["emails_obfuscated"])
     except Exception as exc:
         with LOCK: STATE["error"] = str(exc)
     finally:
@@ -106,6 +117,9 @@ class Handler(BaseHTTPRequestHandler):
                 raise ValueError("Seed-Liste ungültig oder größer als 5.000 URLs.")
             follow_nofollow = bool(data.get("follow_nofollow", False))
             check_external = bool(data.get("check_external", False))
+            exclude_patterns = data.get("exclude", [])
+            if not isinstance(exclude_patterns, list) or len(exclude_patterns) > 20 or any(not isinstance(item, str) or len(item) > 300 for item in exclude_patterns):
+                raise ValueError("Ausschlussliste ungültig (max. 20 Muster à 300 Zeichen).")
             if not 1 <= limit <= 5000 or not 0.2 <= delay <= 10 or not 0 <= depth <= 100:
                 raise ValueError("Seitenlimit (1–5000), Tiefe (0–100) oder Abstand (0,2–10 s) ungültig.")
             with LOCK:
@@ -113,7 +127,7 @@ class Handler(BaseHTTPRequestHandler):
                     return self.send_bytes(json.dumps({"error": "Ein Crawl läuft bereits."}, ensure_ascii=False).encode(), "application/json; charset=utf-8", 409)
                 STATE.update(running=True, done=False, pages=[], links=[], progress=0, limit=limit, current="", error="", summary={}, start_url=url)
             STOP.clear()
-            threading.Thread(target=run_crawl, args=(url, limit, delay, depth, sitemap, seed_urls, follow_nofollow, check_external), daemon=True).start()
+            threading.Thread(target=run_crawl, args=(url, limit, delay, depth, sitemap, seed_urls, follow_nofollow, check_external, exclude_patterns), daemon=True).start()
             return self.send_bytes(b'{"ok":true}', "application/json", 202)
         except (ValueError, TypeError, json.JSONDecodeError) as exc:
             return self.send_bytes(json.dumps({"error": str(exc)}, ensure_ascii=False).encode(), "application/json", 400)

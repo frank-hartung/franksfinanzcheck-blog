@@ -4,7 +4,8 @@ from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).parent))
-from crawler import PageParser, crawl, csv_text, normalize_url, parse_sitemap, public_host
+from crawler import (PageParser, bot_challenge_reason, cloudflare_email, crawl, csv_text,
+                     fetch, infrastructure_path, normalize_url, parse_sitemap, public_host)
 from compare import compare_pages
 
 
@@ -70,7 +71,7 @@ class CrawlerTests(unittest.TestCase):
     @patch('crawler.time.sleep')
     def test_crawl_discovers_pages_respects_nofollow_and_marks_broken_links(self, _sleep, _public):
         html = '<!doctype html><html lang="de"><head><title>Start</title><meta name="description" content="' + ('guter Text ' * 12) + '"><meta name="viewport" content="width=device-width"><link rel="canonical" href="/"><meta property="og:title" content="Start"><meta property="og:description" content="Beschreibung"><meta name="twitter:card" content="summary"></head><body><h1>Start</h1><a href="/missing">Missing</a><a href="/ok" rel="nofollow">No follow</a></body></html>'
-        def fake_fetch(_opener, url, _timeout=12):
+        def fake_fetch(_opener, url, _timeout=12, **_kwargs):
             if url.endswith('/robots.txt'): return response(url, 'User-agent: *\nAllow: /', content_type='text/plain')
             if url.endswith('/missing'): return response(url, '<title>Missing</title>', 404)
             return response(url, html)
@@ -90,7 +91,7 @@ class CrawlerTests(unittest.TestCase):
     @patch('crawler.public_host', return_value=True)
     @patch('crawler.time.sleep')
     def test_internal_link_status_keeps_robots_and_success_separate(self, _sleep, _public):
-        def fake_fetch(_opener, url, _timeout=12):
+        def fake_fetch(_opener, url, _timeout=12, **_kwargs):
             if url.endswith('/robots.txt'):
                 return response(url, 'User-agent: *\nDisallow: /blocked', content_type='text/plain')
             if url.endswith('/good'):
@@ -107,7 +108,7 @@ class CrawlerTests(unittest.TestCase):
     @patch('crawler.public_host', return_value=True)
     @patch('crawler.time.sleep')
     def test_sitemap_index_crawl_and_orphan_detection(self, _sleep, _public):
-        def fake_fetch(_opener, url, _timeout=12):
+        def fake_fetch(_opener, url, _timeout=12, **_kwargs):
             if url.endswith('/robots.txt'):
                 return response(url, 'User-agent: *\nAllow: /\nSitemap: https://example.com/sitemap-index.xml', 200, 'text/plain')
             if url.endswith('/sitemap-index.xml'):
@@ -135,7 +136,7 @@ class CrawlerTests(unittest.TestCase):
                 '<a href="/missing#abschnitt">Fehler</a>'
                 '<a href="/ok#fehlt">Fehlender Anker</a>'
                 '<a href="/truncated#unsichtbar">Abgeschnitten</a></body></html>')
-        def fake_fetch(_opener, url, _timeout=12):
+        def fake_fetch(_opener, url, _timeout=12, **_kwargs):
             if url.endswith('/robots.txt'):
                 return response(url, 'User-agent: *\nAllow: /', content_type='text/plain')
             if url.endswith('/missing'):
@@ -168,7 +169,7 @@ class CrawlerTests(unittest.TestCase):
                     '<meta name="description" content="Gleiche Beschreibung">'
                     f'<meta name="robots" content="{robots}"><link rel="canonical" href="{url}">'
                     '</head><body><h1>Hallo</h1>' + links + '</body></html>')
-        def fake_fetch(_opener, url, _timeout=12):
+        def fake_fetch(_opener, url, _timeout=12, **_kwargs):
             if url.endswith('/robots.txt'):
                 return response(url, 'User-agent: *\nAllow: /\nSitemap: https://example.com/sitemap.xml', content_type='text/plain')
             if url.endswith('/sitemap.xml'):
@@ -191,7 +192,7 @@ class CrawlerTests(unittest.TestCase):
     @patch('crawler.public_host', return_value=True)
     @patch('crawler.time.sleep')
     def test_duplicate_indexable_pages_remain_reported(self, _sleep, _public):
-        def fake_fetch(_opener, url, _timeout=12):
+        def fake_fetch(_opener, url, _timeout=12, **_kwargs):
             if url.endswith('/robots.txt'):
                 return response(url, 'User-agent: *\nAllow: /', content_type='text/plain')
             links = '<a href="/other/">Andere</a>' if url == 'https://example.com/' else ''
@@ -206,7 +207,7 @@ class CrawlerTests(unittest.TestCase):
     @patch('crawler.time.sleep')
     def test_optional_external_head_check_is_reported(self, _sleep, _public):
         html = '<!doctype html><html lang="de"><head><title>Start</title><meta name="description" content="' + ('guter Text ' * 12) + '"><meta name="viewport" content="width=device-width"><link rel="canonical" href="/"><meta property="og:title" content="Start"><meta property="og:description" content="Beschreibung"><meta name="twitter:card" content="summary"></head><body><h1>Start</h1><a href="https://other.example/out">Externer Link</a></body></html>'
-        def fake_fetch(_opener, url, _timeout=12): return response(url, 'User-agent: *\nAllow: /', content_type='text/plain') if url.endswith('/robots.txt') else response(url, html)
+        def fake_fetch(_opener, url, _timeout=12, **_kwargs): return response(url, 'User-agent: *\nAllow: /', content_type='text/plain') if url.endswith('/robots.txt') else response(url, html)
         with patch('crawler.fetch', side_effect=fake_fetch), patch('crawler._head_check', return_value={'status':404,'final_url':'https://other.example/out','elapsed_ms':7}) as checker:
             result = crawl('https://example.com/', max_pages=2, delay=0.2, check_external=True)
         self.assertEqual(checker.call_count, 1)
@@ -229,6 +230,215 @@ class CrawlerTests(unittest.TestCase):
         self.assertTrue(text.startswith('url,status,title'))
         protected = csv_text([{'url':'https://example.com/','title':'=HYPERLINK("https://bad")','status':200}])
         self.assertIn("'=HYPERLINK", protected)
+
+
+def cf_email(adresse, key=0x3a):
+    """Cloudfares dokumentierte Codierung nachbauen (Schlüssel-Byte, dann XOR)."""
+    return f"{key:02x}" + "".join(f"{ord(zeichen) ^ key:02x}" for zeichen in adresse)
+
+
+class InfrastrukturUndBotschutzTests(unittest.TestCase):
+    """WF-6BCB / Issue #1399: CDN-Routen sind keine Seiten, Bot-Schutz ist kein Befund.
+
+    Fünf Wochen war der Live-Crawl auf main rot. Grund war nicht die Website,
+    sondern der Spider selbst: Cloudflares Email Obfuscation schreibt im
+    ausgelieferten HTML jedes mailto: auf /cdn-cgi/l/email-protection#<hex> um,
+    ein direkter GET darauf antwortet mit 404. Der Spider wertete das als HTTP-Fehler
+    und meldete zusätzlich auf jeder Seite mit Kontaktadresse „Broken internal
+    link“. Die Kontaktadressen bleiben laut Betreiberentscheidung verschleiert –
+    geheilt werden musste also die Messung.
+    """
+
+    @patch('crawler.public_host', return_value=True)
+    @patch('crawler.time.sleep')
+    def test_cloudflare_email_route_wird_nicht_als_seite_gecrawlt(self, _sleep, _public):
+        html = ('<!doctype html><html lang="de"><head><title>Impressum</title>'
+                '<meta name="description" content="' + ('guter Text ' * 12) + '">'
+                '<meta name="viewport" content="width=device-width">'
+                '<link rel="canonical" href="/impressum/">'
+                '<meta property="og:title" content="Impressum">'
+                '<meta property="og:description" content="Impressum">'
+                '<meta name="twitter:card" content="summary"></head>'
+                '<body><h1>Impressum</h1>'
+                f'<a href="/cdn-cgi/l/email-protection#{cf_email("kontakt@example.com")}">'
+                '[email&#160;protected]</a>'
+                '<a href="/datenschutz/">Datenschutz</a></body></html>')
+        aufgerufene_urls = []
+
+        def fake_fetch(_opener, url, _timeout=12, **_kwargs):
+            aufgerufene_urls.append(url)
+            if url.endswith('/robots.txt'):
+                return response(url, 'User-agent: *\nAllow: /', content_type='text/plain')
+            if url.endswith('/cdn-cgi/l/email-protection'):
+                return response(url, '<html><title>Not Found</title></html>', 404)
+            return response(url, html)
+
+        with patch('crawler.fetch', side_effect=fake_fetch):
+            result = crawl('https://example.com/', max_pages=10, delay=0.2)
+        self.assertNotIn('https://example.com/cdn-cgi/l/email-protection', aufgerufene_urls,
+                         "der CDN-Endpunkt wurde als Seite angefragt")
+        urls = {row['url'] for row in result['pages']}
+        self.assertNotIn('https://example.com/cdn-cgi/l/email-protection', urls)
+        self.assertEqual([row['url'] for row in result['pages']
+                          if row['status'] == 'ERROR' or (isinstance(row['status'], int) and row['status'] >= 400)], [],
+                         "der Spider erfindet einen HTTP-Fehler, wo die Site keinen hat")
+        for row in result['pages']:
+            self.assertNotIn('Broken internal link', row['issues'])
+        self.assertEqual(result['infrastructure_urls'], ['https://example.com/cdn-cgi/l/email-protection'])
+        self.assertEqual(result['infrastructure_links'], 2, "beide Seiten tragen denselben Schutz-Link")
+        self.assertEqual(result['pages'][0]['infrastructure_links'], 1)
+        self.assertEqual(result['pages'][0]['obfuscated_emails'], ['kontakt@example.com'])
+        self.assertEqual(result['emails_obfuscated'], ['kontakt@example.com'])
+        self.assertEqual(result['blocked'], False)
+        kante = next(edge for edge in result['links']
+                     if edge['target'] == 'https://example.com/cdn-cgi/l/email-protection')
+        self.assertEqual((kante['status'], kante['kind']), ('INFRASTRUCTURE', 'infrastructure'))
+        self.assertIn('CDN-Route', kante['reason'])
+
+    @patch('crawler.public_host', return_value=True)
+    @patch('crawler.time.sleep')
+    def test_unlesbare_email_codierung_bleibt_befund(self, _sleep, _public):
+        html = ('<!doctype html><html lang="de"><head><title>Ohne Payload</title>'
+                '<meta name="description" content="' + ('guter Text ' * 12) + '">'
+                '<meta name="viewport" content="width=device-width">'
+                '<link rel="canonical" href="/x/"><meta property="og:title" content="X">'
+                '<meta property="og:description" content="X"><meta name="twitter:card" content="summary">'
+                '</head><body><h1>X</h1><a href="/cdn-cgi/l/email-protection">[email&#160;protected]</a>'
+                '</body></html>')
+
+        def fake_fetch(_opener, url, _timeout=12, **_kwargs):
+            if url.endswith('/robots.txt'):
+                return response(url, 'User-agent: *\nAllow: /', content_type='text/plain')
+            return response(url, html)
+
+        with patch('crawler.fetch', side_effect=fake_fetch):
+            result = crawl('https://example.com/', max_pages=5, delay=0.2)
+        self.assertIn('Email obfuscated without decodable address (1)', result['pages'][0]['issues'],
+                      "ohne entschlüsselbare Adresse ist die Verschleierung ein Befund, kein Freifahrtschein")
+        self.assertEqual(result['emails_obfuscated'], [])
+
+    @patch('crawler.public_host', return_value=True)
+    @patch('crawler.time.sleep')
+    def test_ausschlussmuster_crawlt_nicht_underklaert_die_kante(self, _sleep, _public):
+        html = ('<!doctype html><html lang="de"><head><title>Start</title>'
+                '<meta name="description" content="' + ('guter Text ' * 12) + '">'
+                '<meta name="viewport" content="width=device-width">'
+                '<link rel="canonical" href="/"><meta property="og:title" content="Start">'
+                '<meta property="og:description" content="Start"><meta name="twitter:card" content="summary">'
+                '</head><body><h1>Start</h1><a href="/suche/">Suche</a>'
+                '<a href="/archiv/2019/">Archiv</a></body></html>')
+        aufgerufene_urls = []
+
+        def fake_fetch(_opener, url, _timeout=12, **_kwargs):
+            aufgerufene_urls.append(url)
+            if url.endswith('/robots.txt'):
+                return response(url, 'User-agent: *\nAllow: /', content_type='text/plain')
+            return response(url, html)
+
+        with patch('crawler.fetch', side_effect=fake_fetch):
+            result = crawl('https://example.com/', max_pages=10, delay=0.2, exclude_patterns=[r'/archiv/'])
+        self.assertNotIn('https://example.com/archiv/2019/', aufgerufene_urls)
+        self.assertIn('https://example.com/suche/', aufgerufene_urls)
+        self.assertEqual(result['excluded_urls'], ['https://example.com/archiv/2019/'])
+        self.assertEqual(result['exclude_patterns'], ['/archiv/'])
+        kante = next(edge for edge in result['links'] if edge['target'] == 'https://example.com/archiv/2019/')
+        self.assertEqual((kante['status'], kante['exclusion']), ('EXCLUDED', '/archiv/'))
+        self.assertIn('Ausschluss-Regel', kante['reason'])
+
+    def test_ungueltiges_ausschlussmuster_ist_bedienerfehler(self):
+        from crawler import compile_exclusions
+        with self.assertRaises(ValueError):
+            compile_exclusions(['(/archiv/'])
+
+    @patch('crawler.public_host', return_value=True)
+    @patch('crawler.time.sleep')
+    def test_bot_herausforderung_ist_stoerung_des_messwegs(self, _sleep, _public):
+        def fake_fetch(_opener, url, _timeout=12, **_kwargs):
+            if url.endswith('/robots.txt'):
+                return response(url, 'User-agent: *\nAllow: /', content_type='text/plain')
+            return response(url, '<html><head><title>Just a moment...</title></head></html>', 403,
+                            headers={'cf-mitigated': 'challenge', 'server': 'cloudflare'})
+        with patch('crawler.fetch', side_effect=fake_fetch):
+            result = crawl('https://example.com/', max_pages=5, delay=0.2)
+        self.assertIn('Bot-Challenge (Cloudflare)', result['pages'][0]['issues'])
+        self.assertEqual(result['pages'][0]['bot_challenge'], 'cloudflare-challenge')
+        self.assertEqual(result['bot_challenges'], 1)
+        self.assertTrue(result['blocked'], "ohne einzige Inhaltseite ist der Lauf nicht bestanden")
+        self.assertEqual(result['block_reason'], 'cloudflare-challenge')
+
+    @patch('crawler.public_host', return_value=True)
+    @patch('crawler.time.sleep')
+    def test_ohne_einzige_antwort_ist_der_lauf_blockiert(self, _sleep, _public):
+        """Ein Lauf ohne Messung darf nicht grün aussehen (sonst schließt er seinen Alarm selbst)."""
+        def fake_fetch(_opener, url, _timeout=12, **_kwargs):
+            if url.endswith('/robots.txt'):
+                return response(url, 'User-agent: *\nDisallow: /', content_type='text/plain')
+            return response(url, 'User-agent: *\nDisallow: /', content_type='text/plain')
+        with patch('crawler.fetch', side_effect=fake_fetch):
+            result = crawl('https://example.com/', max_pages=5, delay=0.2)
+        self.assertEqual([row['status'] for row in result['pages']], ['ROBOTS'])
+        self.assertTrue(result['blocked'])
+        self.assertEqual(result['block_reason'], 'kein Messergebnis')
+        self.assertEqual(result['bot_challenges'], 0)
+
+    def test_cloudflare_challenge_und_adresse_erkannt(self):
+        self.assertEqual(bot_challenge_reason(403, {'cf-mitigated': 'challenge'}, ''), 'cloudflare-challenge')
+        self.assertEqual(bot_challenge_reason(403, {'server': 'cloudflare'}, '<h1>Just a moment...</h1>'),
+                         'cloudflare-challenge')
+        self.assertEqual(bot_challenge_reason(200, {'cf-mitigated': 'challenge'}, ''), '')
+        self.assertEqual(bot_challenge_reason(500, {}, 'server error'), '')
+        self.assertEqual(cloudflare_email(cf_email('kontakt@example.com')), 'kontakt@example.com')
+        self.assertEqual(cloudflare_email(''), '')
+        self.assertEqual(cloudflare_email('zz'), '')
+        self.assertTrue(infrastructure_path('https://example.com/cdn-cgi/l/email-protection'))
+        self.assertTrue(infrastructure_path('https://example.com/cdn-cgi/beacon/minimum'))
+        self.assertFalse(infrastructure_path('https://example.com/cdn-cgi-xy/'))
+        self.assertFalse(infrastructure_path('https://example.com/impressum/'))
+
+    def test_fetch_wiederholt_fluechtige_stoerung_und_laesst_challenge_ruhen(self):
+        class FakeHeaders(dict):
+            def get_content_type(self):
+                return 'text/html'
+            def get_content_charset(self):
+                return 'utf-8'
+
+        class FakeHttpResponse:
+            def __init__(self, status):
+                self.status, self.headers = status, FakeHeaders()
+            def read(self, *_a):
+                return b'<html><body>OK</body></html>'
+            def geturl(self):
+                return 'https://example.com/'
+            def __enter__(self):
+                return self
+            def __exit__(self, *_a):
+                return False
+
+        class FakeOpener:
+            def __init__(self, folgen):
+                self.folgen, self.aufrufe = list(folgen), 0
+            def open(self, request, timeout=None):
+                antwort = self.folgen[min(self.aufrufe, len(self.folgen) - 1)]
+                self.aufrufe += 1
+                if isinstance(antwort, Exception):
+                    raise antwort
+                return FakeHttpResponse(antwort)
+
+        with patch('crawler.public_host', return_value=True):
+            opener = FakeOpener([503, 200])
+            selbst = fetch(opener, 'https://example.com/', timeout=1, retries=1, sleeper=lambda _s: None)
+            self.assertEqual((selbst['status'], selbst['attempts'], opener.aufrufe), (200, 2, 2))
+            ausgereizt = FakeOpener([503, 503])
+            self.assertEqual(fetch(ausgereizt, 'https://example.com/', 1, retries=1,
+                                   sleeper=lambda _s: None)['status'], 503)
+            herausforderung = FakeOpener([403, 200])
+            blockiert = fetch(herausforderung, 'https://example.com/', 1, retries=1,
+                              sleeper=lambda _s: None)
+            self.assertEqual((blockiert['status'], herausforderung.aufrufe), (403, 1),
+                             "eine Bot-Prüfung wird nicht erneut abgeholt")
+            abbruch = FakeOpener([ConnectionResetError('peer closed'), 200])
+            self.assertEqual(fetch(abbruch, 'https://example.com/', 1, retries=1,
+                                   sleeper=lambda _s: None)['status'], 200)
 
 
 if __name__ == '__main__':
