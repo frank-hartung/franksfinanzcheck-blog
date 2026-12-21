@@ -8,7 +8,7 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**159 offene Live-Befunde auf 46 Artikeln.** Für **42** gibt es frühere Entscheidungen zu diesem Befund;
+**161 offene Live-Befunde auf 47 Artikeln.** Für **44** gibt es frühere Entscheidungen zu diesem Befund;
 die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **117** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
@@ -888,6 +888,37 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 > [erledigt] Im Artikel steht bereits die Empfehlung, dass Selbstständige besser mit sechs bis zwölf Monatsausgaben planen, sowohl im Überblick als auch im Abschnitt zu Selbstständigen. Da die beanstandete Aussage bereits enthalten ist, ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+## `2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026`
+
+- Offene Live-Befunde: **2**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `6cb2229c5eb83b02da23` | veraltet | 2026-12-10 · 6. Entscheidung | 140 € in Zeile 104 gekennzeichnet · 14,9 % in Zeile 96 gekennzeichnet | Die Kalkulation der Fixkosten (Energie 140 €) und die Empfehlung zur Senkung der Kosten ignorieren den aktuellen Mark… |
+| `f00055a1cb65ee22165f` | luecke | 2026-12-10 · 6. Entscheidung | 2,8 % in Zeile 82 ohne Kennzeichnung · 0,4 % in Zeile 98 ohne Kennzeichnung | Der Ratgeber verspricht eine 'planbare' Budgetierung, lässt aber die aktuelle Inflationsrate von 2,8 % unerwähnt, die… |
+
+### `6cb2229c5eb83b02da23`
+
+**Befund:** Die Kalkulation der Fixkosten (Energie 140 €) und die Empfehlung zur Senkung der Kosten ignorieren den aktuellen Markttrend massiv steigender Energiepreise (+14,9 %), was die 50-Prozent-Quote für notwendige Ausgaben gefährdet.
+
+**Frühere Entscheidung (2026-12-10):** KI-Autopilot
+
+> [erledigt] Die 140 € für Energie sind im Text ausdrücklich als Modellwert und Beispielannahme gekennzeichnet. Zudem wird die Preissteigerung von 14,9 % und deren Auswirkung auf die Budgetquote bereits im Text erläutert. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]
+
+- Heute in Zeile 104: 140 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 96: 14,9 % – gekennzeichnet („modellwert“)
+
+### `f00055a1cb65ee22165f`
+
+**Befund:** Der Ratgeber verspricht eine 'planbare' Budgetierung, lässt aber die aktuelle Inflationsrate von 2,8 % unerwähnt, die insbesondere den Block der notwendigen Ausgaben (Nahrungsmittel +0,4 %) dynamisch belastet.
+
+**Frühere Entscheidung (2026-12-10):** KI-Autopilot
+
+> [erledigt] Im Artikel wird lediglich ein Rechenbeispiel mit 2.800 € netto und den prozentualen Budgetblöcken dargestellt. Es gibt keinen Hinweis auf die aktuelle Inflationsrate von 2,8 % oder deren Einfluss auf notwendige Ausgaben. Da die beanstandete Aussage im Text nicht vorkommt, ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]
+
+- Heute in Zeile 82: 2,8 % – **ohne** Kennzeichnung
+- Heute in Zeile 98: 0,4 % – **ohne** Kennzeichnung
 
 ## `2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser`
 
@@ -2067,6 +2098,8 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden de65803a98a29f6d85b
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e0b9b5930f1189f4bd09 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3a607c5a8d1ea38f6b9c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e0293a43782c64955b27 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6cb2229c5eb83b02da23 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f00055a1cb65ee22165f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9d67a5e6bd11212c7c1e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a7f69a854430d62a4a3e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7da9383cbc6a45e1a3ac --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"

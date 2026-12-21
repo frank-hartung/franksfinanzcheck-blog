@@ -45,15 +45,16 @@ budget:
   # `max_artikel_pro_lauf`-Zeile doppelt in der Datei (Rest eines
   # Heil-Laufs, #1021). PyYAML nimmt still den letzten Wert – der
   # Artefakt-Wächter hat den Doppel-Schlüssel gefunden.
-  max_artikel_pro_lauf: 13      # Sockel = Untergrenze; Automatik hebt bis zum Limit
-  # NACHMESSUNG 20.12.2026 (176 Artikel): Sockel 12 erzeugt beim
-  # 7-Tage-Ausfall ab Tag 3 zwei zusätzliche Intervalllücken (10 statt 8
-  # ohne Ausfall). Sockel 13 hält die Ausfall-Simulation für Tag 3/10/20
-  # auf dem jeweiligen No-Ausfall-Bestand (8); keine zusätzlichen Lücken.
-  # Der Test vergleicht deshalb dieselbe Bestandslage mit und ohne Ausfall.
-  # Die vorhandenen 8 Lücken sind Bestandsrückstand, kein Ausfall-Schaden;
-  # sie bleiben Gegenstand der Faktenfrische-Wache. Fachintervalle bleiben
-  # unverändert. Messung: test_faktenfrische_kapazitaet.py.
+  max_artikel_pro_lauf: 14      # Sockel = Untergrenze; Automatik hebt bis zum Limit
+  # NACHMESSUNG 21.12.2026 (176 Artikel): Sockel 13 erzeugte beim
+  # 7-Tage-Ausfall ab Tag 3 eine zusätzliche YMYL-Fristlücke (1 statt 0
+  # ohne Ausfall); Sockel 14 hält die Simulation für Starttage 3/10/20
+  # auf dem jeweiligen No-Ausfall-Bestand. Der Test vergleicht dieselbe
+  # Bestandslage mit und ohne Ausfall. Frühere Messungen unten bleiben als
+  # historische Momentaufnahmen dokumentiert. Fachintervalle unverändert.
+  # In der Messung vom 20.12. waren acht Lücken Bestandsrückstand, kein
+  # Ausfall-Schaden; sie blieben Gegenstand der Faktenfrische-Wache.
+  # Messung: test_faktenfrische_kapazitaet.py.
   # NACHMESSUNG am Bestand mit letztem Faktencheck 12.12.2026 (169 Artikel):
   # 7-Tage-Ausfall ab Tag 3 erzeugt bei Sockel 11 zwei Fristverletzungen
   # um je einen Tag. Sockel 12 ergibt für die gemessenen Starttage 3, 10,
