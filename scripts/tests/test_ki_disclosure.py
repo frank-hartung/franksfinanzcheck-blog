@@ -113,9 +113,15 @@ class ProvenienzLeserTest(unittest.TestCase):
             '</span></body></html>')
         self.assertTrue(bild["anker"]["image"])
         text = kp.signale(
-            '<html><body><strong data-ff-ki-label>Mit KI-Unterstützung erstellt '
-            'oder bearbeitet</strong></body></html>')
+            '<html><body><aside data-ff-ki-label>Dieser Text enthält '
+            'KI-generierte oder KI-bearbeitete Inhalte (Art. 50 Abs. 4 KI-VO).'
+            '</aside></body></html>')
         self.assertTrue(text["anker"]["text"])
+        geprueft = kp.signale(
+            '<html><body><aside data-ff-ki-label>Dieser Ratgeber wurde '
+            'KI-gestützt vorbereitet, vollständig menschlich geprüft und '
+            'redaktionell verantwortet.</aside></body></html>')
+        self.assertTrue(geprueft["anker"]["text"])
 
     def test_signale_beliebige_label_bleiben_unerkannt(self):
         # Fail-closed: Ein beliebiges Cover-Label ersetzt den klaren
@@ -194,7 +200,8 @@ class DisclosureRenderTest(unittest.TestCase):
 
         write("hugo.toml", 'baseURL = "https://example.org/"\ntitle = "Test"\n')
         for vorlage in ("cover.html", "ff_pruefzeile.html", "article_dates.html",
-                        "ki_provenienz.html", "_funcs/ki_modalitaeten.html"):
+                        "ki_provenienz.html", "ai-disclosure.html",
+                        "_funcs/ki_modalitaeten.html"):
             write("layouts/_partials/" + vorlage,
                   (ROOT / "layouts/_partials" / vorlage).read_text(encoding="utf-8"))
         write("layouts/_partials/asset_url.html", "{{ return . }}")
@@ -204,6 +211,7 @@ class DisclosureRenderTest(unittest.TestCase):
         write("layouts/_default/single.html",
               '{{ define "kopf" }}{{ partial "ki_provenienz.html" . }}{{ end }}'
               '{{ define "main" }}{{ partial "ff_pruefzeile.html" . }}'
+              '{{ partial "ai-disclosure.html" (dict "context" . "scope" "article") }}'
               '{{ partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" false) }}'
               '{{ end }}')
         write("content/posts/_index.md", "---\ntitle: Posts\n---\n")
@@ -225,6 +233,22 @@ class DisclosureRenderTest(unittest.TestCase):
             "assistiert": (
                 "ai_generated: false\nhideReaderToolbar: true\n"
                 "ai_disclosure:\n  text_ai_assisted: true\n"),
+            # Text-Unterstützung + editorial_review + echtes Siegel:
+            # nur dann darf der Hinweis „vollständig geprüft" erscheinen.
+            "assistiert-geprueft": (
+                "ai_generated: false\nhideReaderToolbar: true\n"
+                "redaktionelle_pruefung:\n  status: freigegeben\n"
+                "  pruefer:\n    name: Frank Hartung\n    rolle: Redaktion\n"
+                "  pruefdatum: 2026-01-01\n  naechste_pruefung: 2027-01-01\n"
+                "  aenderungsgrund: Test\n"
+                "ai_disclosure:\n  text_ai_assisted: true\n"
+                "  editorial_review: true\n"),
+            # editorial_review ohne Siegel: generischer Hinweis, KEINE
+            # Prüfungsbehauptung (Bool allein belegt keine Prüfung).
+            "assistiert-ohne-siegel": (
+                "ai_generated: false\nhideReaderToolbar: true\n"
+                "ai_disclosure:\n  text_ai_assisted: true\n"
+                "  editorial_review: true\n"),
             "plain": "ai_generated: false\nhideReaderToolbar: true\n",
         }
         for slug, feld in proben.items():
@@ -251,6 +275,8 @@ class DisclosureRenderTest(unittest.TestCase):
     def test_snippet_cover_label_und_modalitaet_image(self):
         html = self.html("snippet")
         self.assertIn("Symbolbild (KI-generiert)", html)
+        self.assertIn("ai-disclosure ai-disclosure--cover", html)
+        self.assertIn("ai-disclosure__badge", html)
         self.assertEqual(html.count("data-ff-ki-image-label"), 1)
         self.assertEqual(html.count("data-ff-ki-label"), 0,
                          "editorial_review allein darf keinen Text-Hinweis faken")
@@ -263,9 +289,22 @@ class DisclosureRenderTest(unittest.TestCase):
     def test_text_assistiert_zeigt_hinweis_und_modalitaet_text(self):
         html = self.html("assistiert")
         self.assertEqual(html.count("data-ff-ki-label"), 1)
-        self.assertIn("Mit KI-Unterstützung erstellt oder bearbeitet", html)
+        self.assertIn("ai-disclosure ai-disclosure--article", html)
+        self.assertIn("Dieser Text enthält KI-generierte oder "
+                      "KI-bearbeitete Inhalte (Art. 50 Abs. 4 KI-VO).", html)
         self.assertIn('<meta name="ai-generated" content="true">', html)
         self.assertEqual(self.scope("assistiert"), "text")
+
+    def test_editorial_satz_nur_mit_siegel(self):
+        geprueft = self.html("assistiert-geprueft")
+        self.assertIn("Dieser Ratgeber wurde KI-gestützt vorbereitet, "
+                      "vollständig menschlich geprüft und redaktionell "
+                      "verantwortet.", geprueft)
+        self.assertEqual(geprueft.count("data-ff-ki-label"), 1)
+        ohne = self.html("assistiert-ohne-siegel")
+        self.assertNotIn("vollständig menschlich geprüft", ohne)
+        self.assertIn("Dieser Text enthält KI-generierte oder "
+                      "KI-bearbeitete Inhalte (Art. 50 Abs. 4 KI-VO).", ohne)
 
     def test_plain_ohne_signale(self):
         html = self.html("plain")

@@ -1965,6 +1965,42 @@ details.toc .inner a:focus-visible {
   font-weight: 700;
 }
 
+/* ai_disclosure – sichtbarer Herkunftshinweis mit Badge
+   (layouts/_partials/ai-disclosure.html, Cover + Artikel). */
+.ai-disclosure {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ai-disclosure--cover {
+  margin-top: 8px;
+  color: var(--primary);
+}
+
+.ai-disclosure--article {
+  margin: 10px 0 8px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--ff-accent);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ff-accent) 6%, var(--entry));
+  color: var(--primary);
+}
+
+.ai-disclosure__badge {
+  flex: none;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--ff-accent-2);
+  color: #13251f;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
 :root[data-theme="dark"] .ff-review-card {
   border-color: color-mix(in srgb, var(--ff-accent) 30%, var(--border));
   border-left-color: var(--ff-accent-2);

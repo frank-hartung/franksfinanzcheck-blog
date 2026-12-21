@@ -28,7 +28,7 @@ HUGO = os.environ.get("HUGO_BIN", "hugo")
 # rote Deploy vom 08.11.2026 (#1129): `partial "_funcs/ki_modalitaeten.html"
 # not found`, und der Lauf stand VOR der Veröffentlichung.
 TEILVORLAGEN = ("ki_provenienz.html", "schema_article.html", "article_dates.html",
-                "cover.html", "_funcs/ki_modalitaeten.html")
+                "cover.html", "ai-disclosure.html", "_funcs/ki_modalitaeten.html")
 
 
 def jsonld(html: str) -> dict:

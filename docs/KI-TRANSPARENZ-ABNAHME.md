@@ -189,10 +189,10 @@ lesen klassisch und autorenseitig auf dieselben Modalitäten (`text`/`image`).
 
 | Feld | Wirkung | Wache |
 |---|---|---|
-| `cover_ai: true` | Cover wird wie ein deklariertes KI-Original behandelt: sichtbares Label (`cover_label`, sonst Standardsatz), `data-ai-generated`, Auslieferung ohne Varianten. Nachweis (`cover.ki_pruefung` mit Hash/Quelle/Datum/Deepfake) bleibt Pflicht. | `ki_cover_provenienz.py`; Widerspruch zu `cover.ai_generated: false` ist Befund K4 |
+| `cover_ai: true` | Cover wird wie ein deklariertes KI-Original behandelt: eigene Bildunterschrift mit Badge und sichtbarem Label (`cover_label`, sonst Standardsatz, Baustein `ai-disclosure.html` Scope `cover`), `data-ai-generated`, Auslieferung ohne Varianten. Nachweis (`cover.ki_pruefung` mit Hash/Quelle/Datum/Deepfake) bleibt Pflicht. | `ki_cover_provenienz.py`; Widerspruch zu `cover.ai_generated: false` ist Befund K4 |
 | `cover_label` | Sichtbarer Text in der Bildunterschrift. Nur mit deklariertem KI-Cover sinnvoll; ein beliebiges Label ersetzt den klaren KI-Hinweis nicht (M4-Wortlautprüfung). | K6; `ki_provenienz.py` (_ANZEIGETEXTE) |
-| `text_ai_assisted: true` | Zusätzlicher Transparenzhinweis „Mit KI-Unterstützung erstellt oder bearbeitet“ und Modalität `text` – auch wenn `ai_generated: false` gesetzt ist. | K2 gilt als erfüllt, sobald der Hinweis steht |
-| `editorial_review: true` | Dokumentiert im Frontmatter, dass menschliche Prüfung und redaktionelle Verantwortung übernommen wurden. **Rendert nichts und ist kein Prüfsiegel:** Ohne freigegebene `redaktionelle_pruefung` ist das ein Befund (K5) – ein Bool belegt keine Prüfung. | K5; `editorial_review_gate.py` bleibt maßgeblich |
+| `text_ai_assisted: true` | Zusätzlicher Transparenzhinweis als eigener Baustein (`ai-disclosure.html` Scope `article`, direkt nach der Prüfzeile) und Modalität `text` – auch wenn `ai_generated: false` gesetzt ist. Bei `ai_generated: true` steht stattdessen der stärkere Prüfzeilen-Hinweis (kein Doppel). | K2 gilt als erfüllt, sobald der Hinweis steht |
+| `editorial_review: true` | Dokumentiert im Frontmatter, dass menschliche Prüfung und redaktionelle Verantwortung übernommen wurden. **Ist kein Prüfsiegel:** Der Hinweissatz „vollständig menschlich geprüft und redaktionell verantwortet“ wird nur ausgegeben, wenn zusätzlich eine freigegebene `redaktionelle_pruefung` (echtes Siegel) vorliegt – sonst steht der generische KI-Hinweis, und das Gate meldet K5. Ein Bool allein belegt keine Prüfung. | K5; `editorial_review_gate.py` bleibt maßgeblich |
 
 Die Archetypen (`archetypes/posts.md`, `archetypes/default.md`) bringen den
 Block mit `false`-Defaults mit: Ein neuer Entwurf behauptet damit weder eine

@@ -21,7 +21,7 @@ class KiTransparenzRenderTest(unittest.TestCase):
                 f.write_text(content, encoding="utf-8")
 
             write("hugo.toml", 'baseURL = "https://example.org/"\ntitle = "Test"\n')
-            for partial in ("cover.html", "ff_pruefzeile.html", "article_dates.html"):
+            for partial in ("cover.html", "ff_pruefzeile.html", "article_dates.html", "ai-disclosure.html"):
                 write("layouts/_partials/" + partial, (ROOT / "layouts/_partials" / partial).read_text(encoding="utf-8"))
             write("layouts/_partials/asset_url.html", '{{ return . }}')
             write("layouts/_default/baseof.html", '<!doctype html><html><body>{{ block "main" . }}{{ end }}</body></html>')

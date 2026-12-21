@@ -319,7 +319,9 @@ _VOID_TAGS = frozenset({"area", "base", "br", "col", "embed", "hr", "img", "inpu
                         "link", "meta", "param", "source", "track", "wbr"})
 _ANZEIGETEXTE = {
     "text": ("mit ki erstellt oder bearbeitet",
-             "mit ki-unterstützung erstellt oder bearbeitet"),
+             # Wortlaute aus ai-disclosure.html (Scope "article"):
+             "dieser text enthält ki-generierte oder ki-bearbeitete inhalte",
+             "dieser ratgeber wurde ki-gestützt vorbereitet"),
     # „Symbolbild (ki-generiert)“ ist das Standard-Label aus
     # `ai_disclosure.cover_label` (layouts/_partials/cover.html) – ein
     # beliebiges eigenes Label muss weiterhin am Wortlaut scheitern.
@@ -850,6 +852,21 @@ def kanal_vertrag(root: Path = ROOT) -> list[Vertrag]:
                 "schema_article.html emittiert kein creditText mehr"),
         Vertrag("M2", "layouts/_partials/cover.html", "data-digital-source-type",
                 "cover.html emittiert kein data-digital-source-type mehr"),
+        # Sichtbare Ebene der autorenseitigen Deklaration (ai_disclosure):
+        # Ohne diese Verdrahtung wäre die Modalität deklariert, aber unsichtbar.
+        Vertrag("M2", "layouts/_partials/cover.html", 'partial "ai-disclosure.html"',
+                "cover.html bindet die Bildunterschrift aus ai_disclosure "
+                "nicht mehr ein"),
+        Vertrag("M2", "layouts/_partials/artikel_einzeln.html",
+                'partial "ai-disclosure.html"',
+                "artikel_einzeln.html bindet den Artikel-Hinweis aus "
+                "ai_disclosure nicht mehr ein"),
+        Vertrag("M2", "layouts/_partials/ai-disclosure.html", ANKER["text"],
+                "ai-disclosure.html trägt den Text-Anker nicht mehr – "
+                "text_ai_assisted wäre deklariert, aber unsichtbar"),
+        Vertrag("M2", "layouts/_partials/ai-disclosure.html", ANKER["image"],
+                "ai-disclosure.html trägt den Bild-Anker nicht mehr – "
+                "cover_ai wäre deklariert, aber unsichtbar"),
         # K1 (07.11.2026): sichtbare Ebene der Tonspur
         Vertrag("M2", "layouts/_partials/ff_voice_toolbar.html", ANKER["audio"],
                 "die Lesehilfe trägt kein sichtbares KI-Siegel mehr – die "
