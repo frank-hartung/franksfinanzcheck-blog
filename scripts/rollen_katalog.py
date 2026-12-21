@@ -275,7 +275,12 @@ def _abdeckung_block(zuordnung: dict[str, list[str]]) -> str:
 
 
 def uebernehmen(katalog: dict, map_pfad: Path = MAP) -> dict:
-    """Cluster anhängen, Ausnahmen abschaffen. Idempotent."""
+    """Cluster hinzufügen und bestehende Cluster ergänzen. Ausnahmen abschaffen.
+
+    Bestehende Cluster werden nicht neu gedumpt: Neue Einträge werden genau
+    vor der entscheidung-Zeile ergänzt. Kommentare und handgeführte Felder
+    in der Map bleiben erhalten. Ein zweiter Lauf ändert nichts.
+    """
     if pruefen(katalog, map_pfad):
         raise SystemExit("Katalog ist nicht sauber – erst `--pruefen` lesen.")
 
@@ -298,6 +303,56 @@ def uebernehmen(katalog: dict, map_pfad: Path = MAP) -> dict:
 
     if neu:
         text = text.rstrip("\n") + "\n" + "".join(neu)
+
+    # Bestehende Cluster synchronisieren. Das verhindert, dass neue Katalog-
+    # Einträge zwar geprüft werden, aber still ohne Map-Rolle bleiben.
+    katalog_nach_kreis = {c["id"]: c for c in katalog["cluster"]}
+    for cid, cluster in katalog_nach_kreis.items():
+        muster = re.compile(
+            r"(?ms)^  - id:\s*" + re.escape(cid) + r"\s*$"
+            r"(.*?)(?=^  - id:\s|\Z)"
+        )
+        treffer = muster.search(text)
+        if not treffer:
+            continue
+        block = treffer.group(0)
+        vorhanden_slugs = set(re.findall(r'(?m)^\s*- slug:\s*"?([^"\n]+)"?\s*$',
+                                         block))
+        fehlend = [b for b in (cluster.get("beitraege") or [])
+                   if b["slug"] not in vorhanden_slugs]
+        if not fehlend:
+            continue
+        zeilen = []
+        for b in fehlend:
+            zeilen.extend([
+                f"      - slug: {_q(b['slug'])}",
+                "        status: live",
+                f"        rolle: {_q(b['rolle'])}",
+                "        status_massnahme: "
+                + _q("neu 21.12.2026: Rolle aus dem Katalog übernommen "
+                     "(data/rollen_katalog.yaml)"),
+            ])
+        einfuegung = "\n".join(zeilen) + "\n"
+        entscheidung = re.search(r"(?m)^    entscheidung:", block)
+        if entscheidung:
+            pos = treffer.start() + entscheidung.start()
+            text = text[:pos] + einfuegung + text[pos:]
+        else:
+            text = text[:treffer.end()] + "\n" + einfuegung + text[treffer.end():]
+
+        # Handgeführte Map-Entscheidungen dürfen bei einer Katalogergänzung
+        # nicht veraltet stehen bleiben.
+        treffer = muster.search(text)
+        if treffer and cluster.get("entscheidung"):
+            block = treffer.group(0)
+            synchronisiert = re.sub(
+                r"(?m)^    entscheidung:\s*.*$",
+                "    entscheidung: " + _q(
+                    " ".join(str(cluster["entscheidung"]).split())),
+                block,
+                count=1,
+            )
+            text = text[:treffer.start()] + synchronisiert + text[treffer.end():]
 
     # Zuordnung Pillar → Cluster aus der (neuen) Map ableiten.
     zwischen = yaml.safe_load(text) or {}
