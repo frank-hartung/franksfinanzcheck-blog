@@ -97,6 +97,11 @@ jobs:
 
       - name: Öffentliche Blog-Site crawlen
         id: crawl
+        env:
+          # Kontextwerte laufen über env, nie direkt in `run:` – die
+          # Tiefencheck-Wache verbietet `${{ }}` in Run-Blöcken
+          # (Template-Injection). test_keine_github_expression_in_run_bloecken.
+          VORBERICHT: ${{ steps.vorgang.outputs.vorbericht }}
         shell: bash
         run: |
           set -uo pipefail
@@ -106,7 +111,7 @@ jobs:
                     --json "$RUNNER_TEMP/seo-spider.json"
                     --csv "$RUNNER_TEMP/seo-spider.csv"
                     --links-csv "$RUNNER_TEMP/seo-spider-links.csv")
-          if [ "${{ steps.vorgang.outputs.vorbericht }}" = "ja" ]; then
+          if [ "$VORBERICHT" = "ja" ]; then
             optionen+=(--compare "$RUNNER_TEMP/vorbericht/seo-spider.json"
                        --diff-json "$RUNNER_TEMP/seo-spider-diff.json")
           fi
