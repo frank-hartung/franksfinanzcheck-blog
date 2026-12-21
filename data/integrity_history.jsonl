@@ -399,3 +399,7 @@
 {"date": "2026-12-18", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-18", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-21", "kritisch": 0, "fest": 1, "modus": "heal", "geheilt": ["data/skill_lizenzen.json"], "head": "e1649c6"}
+{"date": "2026-12-21", "kritisch": 0, "fest": 1, "modus": "verify"}
+{"date": "2026-12-21", "kritisch": 0, "fest": 1, "modus": "verify"}
+{"date": "2026-12-21", "kritisch": 0, "fest": 0, "modus": "verify"}
+{"date": "2026-12-21", "kritisch": 0, "fest": 1, "modus": "heal", "geheilt": ["data/skill_portfolio.yaml"], "head": "90b4d37"}

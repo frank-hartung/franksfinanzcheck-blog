@@ -640,3 +640,45 @@ kein Marathon, kein Gate-Verzicht; Default bleibt aus, #258).
 Promote/Demote-Churn verdeckt: Engine erzeugt neu (Reserve-Slot bleibt frei),
 die Endkontrolle füllt validiert nach (Re-Queue → gezielter Finish → Reserve),
 und jeder Schritt misst den Stand, der am Ende ausgeliefert wird.
+
+## 21.12.2026 – #1279-Nachlauf: Sitemap-Fallback + WAF-Operator-Auftrag
+
+**Befund:** Der öffentliche Nachweis (`publication_check.py --online`) verlangte
+beide Belege: URL in `/sitemap.xml` **und** Artikel per Direktabruf. Ließ die
+Cloudflare-WAF die Sitemap mit 403 abweisen (Allow-Regel für die Watcher-
+Kennung `FFC-Publication-Watch/1.0` existierte nur als Operator-Vormerkung),
+maß die SLO „Auslieferung fehlt“ – auch bei vorbildlich live stehenden
+Artikeln. Ein Messfehler der Infrastruktur wurde so zum falschen P1-Alarm.
+
+**Reparatur (`publication_check.py`):** Die Sitemap bleibt der Primärweg und,
+wenn erreichbar, Pflicht (Entdeckbarkeit ist Teil des Beweises). Ist sie
+*nicht* erreichbar, trägt die Direktprüfung der Artikel-URLs (HTTP 200,
+echter Artikelinhalt, kein Soft-404) den Nachweis allein – fail-closed bleibt:
+Fehlt ein Artikel auch direkt, bleibt der Tag rot. Der Beleg nennt den Weg
+(`nachweis: sitemap+direkt | direkt`, plus `sitemap_fehler`), der Lauf warnt
+laut per Annotation. Gemessen wird die *Auslieferung*; die blockierte Sitemap
+ist ein Infrastruktur-Hinweis, kein Auslieferungsdefizit mehr.
+
+**Operator-Auftrag (einmalig, Cloudflare-Dashboard, Zone
+`franksfinanzcheck.de`):** Sicherheits-Wache → WAF → Custom rules → Regel
+*ganz oben* anlegen:
+
+- **Name:** `FFC Publication Watch Sitemap erlauben`
+- **Bedingung (Expression):**
+  `(http.request.uri.path eq "/sitemap.xml" and http.user_agent contains "FFC-Publication-Watch/1.0")`
+  (Builder: Feld *URI Path* = `/sitemap.xml` **und** Feld *User Agent*
+  enthält `FFC-Publication-Watch/1.0`)
+- **Aktion:** **Skip** – für diese Regel alle angebotenen Komponenten
+  überspringen (übrige Custom Rules, Managed Rules, Rate Limiting,
+  Bot-/Super-Bot-Fight-Mode-Regeln).
+- **Verifikation:** Der nächste Publication-Delivery-Lauf protokolliert im
+  Beleg `sitemap: ok` und `nachweis: sitemap+direkt` ohne Warnung. Bis dahin
+  misst der Fallback direkt und warnt – gewollt, damit der Auftrag sichtbar
+  bleibt. Die Regel ist bewusst schmal (nur Watcher-Kennung, nur Sitemap-
+  Pfad); sie lockert keinen Bot-Schutz für die übrige Fläche.
+
+**Verifikation (21.12.2026, #1653):** `publication_check.py --selftest` grün
+(inkl. Fallback-Fälle); komplette Governance-Kette lokal reproduziert
+(`selftest_runner.py`: 313 Wachen + 626 Uhr-Proben grün) – der im PR-Gate
+rot gemeldete Rollen-Katalog war Bestandsdrift des Tages (zwei neue
+Live-Seiten), kein Defekt der Änderung.

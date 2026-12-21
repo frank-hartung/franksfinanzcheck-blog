@@ -62,7 +62,24 @@ def expected_day(today):
 # Eigene Kennung fuer alle Live-Abfragen: Die WAF kennt diese Kennung
 # (Allow-Regel fuer /sitemap.xml), und die Sitemap-Abfrage muss sie
 # mitfuehren – sonst faengt die Regel anonyme Python-Urllib-Abrufe ab (#1279).
+# Die Allow-Regel im Cloudflare-Dashboard ist Operator-Auftrag und bleibt
+# der Normalweg; sollte sie (noch) fehlen und die WAF die Sitemap mit 403
+# abweisen, faellt der Nachweis auf die Direktpruefung der Artikel-URLs
+# zurueck (s. check()) – die Auslieferung wird dann nicht faelschlich als
+# fehlend gemessen, der Rueckfall wird aber laut im Beleg vermerkt.
 UA_KENNUNG = 'FFC-Publication-Watch/1.0'
+
+
+def _sitemap_urls(opener=urllib.request.urlopen):
+    """Alle <loc>-URLs aus der oeffentlichen Sitemap (ein Abruf, ein Parser).
+
+    Wirft bei jedem Transport-/HTTP-Fehler (z. B. WAF-403) – der Aufrufer
+    entscheidet, ob der Rueckfall auf die Direktpruefung greift."""
+    req = urllib.request.Request(BASE + '/sitemap.xml', headers={'User-Agent': UA_KENNUNG, 'Cache-Control': 'no-cache'})
+    with opener(req, timeout=30) as response:
+        roh_sitemap = response.read(ET.MAX_XML_BYTES + 1)
+    root = ET.fromstring(roh_sitemap)
+    return {node.text for node in root.iter() if node.tag.endswith('}loc') or node.tag == 'loc'}
 
 
 def public_article(slug, opener=urllib.request.urlopen):
@@ -195,32 +212,50 @@ def beleg_schreiben(result, report='tmp/publication-receipt.json'):
     return pfad, tagespfad
 
 
-def check(day, online=False, posts_dir=None):
+def check(day, online=False, posts_dir=None, opener=urllib.request.urlopen):
     minimum, maximum = cg.effective_limits()
     posts = cg.published_on(cg.load_posts(posts_dir), day)
     slugs = sorted(p['slug'] for p in posts)
     delivered, errors = [], []
+    sitemap_fehler = None
+    urls = None
     if online:
         try:
-            req = urllib.request.Request(BASE + '/sitemap.xml', headers={'User-Agent': UA_KENNUNG, 'Cache-Control': 'no-cache'})
-            with urllib.request.urlopen(req, timeout=30) as response:
-                roh_sitemap = response.read(ET.MAX_XML_BYTES + 1)
-            root = ET.fromstring(roh_sitemap)
-            urls = {node.text for node in root.iter() if node.tag.endswith('}loc') or node.tag == 'loc'}
-            for slug in slugs:
-                try:
-                    if f'{BASE}/posts/{slug}/' in urls and public_article(slug):
-                        delivered.append(slug)
-                except Exception as exc:
-                    errors.append(f'{slug}: {exc}')
-        except Exception as exc:
-            errors.append(f'sitemap: {exc}')
+            urls = _sitemap_urls(opener)
+        except Exception as exc:  # WAF-403, Netz, XML – Rueckfall unten
+            sitemap_fehler = str(exc)
+        for slug in slugs:
+            try:
+                direkt_ok = public_article(slug, opener=opener)
+            except Exception as exc:
+                errors.append(f'{slug}: {exc}')
+                continue
+            # Sitemap erreichbar: sie ist zusaetzlicher Entdeckbarkeits-Beweis
+            # und bleibt Pflicht. Sitemap nicht erreichbar (WAF): die
+            # Direktpruefung traegt den Nachweis allein – eine blockierte
+            # Sitemap darf eine vorhandene Auslieferung nicht als fehlend
+            # messen (#1279-Nachlauf). Der Rueckfall wird im Beleg laut.
+            if direkt_ok and (urls is None
+                              or f'{BASE}/posts/{slug}/' in urls):
+                delivered.append(slug)
+        if sitemap_fehler:
+            print(f"::warning title=Publication-Delivery::Sitemap nicht "
+                  f"erreichbar ({sitemap_fehler}) – Nachweis über "
+                  f"Direktprüfung der Artikel-URLs. WAF-Allow-Regel für "
+                  f"{UA_KENNUNG} auf /sitemap.xml fehlt weiterhin "
+                  f"(Operator-Auftrag, s. docs/publication-reliability.md).")
     else:
         delivered = slugs
     result = {'day': str(day), 'mode': 'public' if online else 'source',
               'minimum': minimum, 'maximum': maximum, 'source': slugs,
               'delivered': delivered, 'errors': errors,
-              'ok': minimum <= len(delivered) <= maximum and not errors}
+              'ok': minimum <= len(delivered) <= maximum and not errors,
+              'nachweis': ('sitemap+direkt' if urls is not None else 'direkt')
+                          if online else 'source',
+              'sitemap': 'ok' if urls is not None else
+                         ('nicht-erreichbar' if online else '-')}
+    if sitemap_fehler:
+        result['sitemap_fehler'] = sitemap_fehler
     result['klasse'] = klasse(result)
     return result
 
@@ -306,6 +341,76 @@ def _selftest():
     pruefe('besitzer-ueber', 'Kadenz' in besitzer(KLASSE_QUELLE_UEBER), True)
     pruefe('besitzer-auslieferung',
            'P1' in besitzer(KLASSE_AUSLIEFERUNG), True)
+
+    # 5) Sitemap-Rueckfall (#1279-Nachlauf): Ein WAF-403 auf /sitemap.xml
+    #    darf eine vorhandene Auslieferung nicht als fehlend messen.
+    #    Erreichbare Sitemap bleibt Pflicht; ist sie blockiert, traegt die
+    #    Direktpruefung der Artikel-URLs den Nachweis – und der Beleg nennt
+    #    den Weg (`nachweis`), damit der Rueckfall sichtbar bleibt.
+    class _FakeResponse:
+        def __init__(self, body, url, status=200):
+            self._body, self.url, self.status = body, url, status
+
+        def read(self, *args):
+            return self._body
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args):
+            return False
+
+    def _fake_opener(sitemap_locs, artikel_fehler=()):
+        def opener(req, timeout=30):
+            url = req.full_url
+            if url.endswith('/sitemap.xml'):
+                if sitemap_locs is None:
+                    raise OSError('HTTP Error 403: Forbidden')
+                locs = ''.join(f'<url><loc>{u}</loc></url>'
+                               for u in sitemap_locs)
+                body = ('<?xml version="1.0" encoding="UTF-8"?>'
+                        '<urlset xmlns="http://www.sitemaps.org/schemas/'
+                        'sitemap/0.9">' + locs + '</urlset>').encode()
+                return _FakeResponse(body, url)
+            if any(url.rstrip('/').endswith('/' + slug_ok)
+                   for slug_ok in artikel_fehler):
+                raise OSError('HTTP Error 404: Not Found')
+            return _FakeResponse(
+                b'<html><body><div class="post-content">Text</div></body></html>',
+                url)
+        return opener
+
+    with tempfile.TemporaryDirectory() as tmp:
+        posts_root = Path(tmp) / 'content' / 'posts'
+        for slug in ('2026-10-05-test-a', '2026-10-05-test-b'):
+            d = posts_root / slug
+            d.mkdir(parents=True)
+            (d / 'index.md').write_text(
+                '---\ntitle: "Test"\ndate: 2026-10-05T08:00:00Z\n'
+                'draft: false\n---\nText.\n', encoding='utf-8')
+        tag = dt.date(2026, 10, 5)
+        # A) Sitemap per WAF-403 blockiert, Artikel direkt da -> Nachweis direkt
+        r = check(tag, online=True, posts_dir=str(posts_root),
+                  opener=_fake_opener(None))
+        pruefe('fallback-ok', r['ok'], True)
+        pruefe('fallback-delivered', r['delivered'],
+               ['2026-10-05-test-a', '2026-10-05-test-b'])
+        pruefe('fallback-nachweis', r['nachweis'], 'direkt')
+        pruefe('fallback-sitemap', r['sitemap'], 'nicht-erreichbar')
+        pruefe('fallback-fehlerfeld', bool(r.get('sitemap_fehler')), True)
+        pruefe('fallback-klasse', r['klasse'], KLASSE_OK)
+        # B) Sitemap erreichbar, aber ohne die Artikel -> bleibt Pflicht
+        r = check(tag, online=True, posts_dir=str(posts_root),
+                  opener=_fake_opener([]))
+        pruefe('sitemap-pflicht-ok', r['ok'], False)
+        pruefe('sitemap-pflicht-nachweis', r['nachweis'], 'sitemap+direkt')
+        # C) Sitemap blockiert UND ein Artikel fehlt -> fail-closed, nicht ok
+        r = check(tag, online=True, posts_dir=str(posts_root),
+                  opener=_fake_opener(
+                      None, artikel_fehler=('2026-10-05-test-b',)))
+        pruefe('fallback-teil-ok', r['ok'], False)
+        pruefe('fallback-teil-delivered', r['delivered'],
+               ['2026-10-05-test-a'])
 
     if fehler:
         for f in fehler:

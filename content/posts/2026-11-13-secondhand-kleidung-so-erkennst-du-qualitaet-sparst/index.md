@@ -210,7 +210,7 @@ Egal wo du kaufst: Bleibe kritisch. Frage dich immer: Würde ich dieses Teil auc
 
 **Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Prüfe eine kleine Schadstelle bei gutem Licht. Eine lose Naht lässt sich anders kalkulieren als abgeriebener Stoff, bei dem auch eine Reparatur kaum Halt findet.
 
-**Weiterlesen:** [Ratgeber Frugalismus](../../pillar/frugalismus/) · [50-30-20-Regel](../../posts/2026-10-05-die-50-30-20-regel-einfach-erklaert/)
+**Weiterlesen:** [Ratgeber Frugalismus](../../pillar/frugalismus/) · [50-30-20-Regel](../../posts/2026-10-05-die-50-30-20-regel-einfach-erklaert/) · [Google-Regeln für Ratgeber](../../posts/2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert/)
 **Lesetipp:** [Frugalismus Familie: Clever sparen ohne Verzicht](../../posts/2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht/)
 
 ## Häufige Fragen
