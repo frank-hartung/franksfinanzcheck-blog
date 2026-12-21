@@ -1,16 +1,9 @@
 {
   "target": 6,
   "ready": 3,
-  "pool_size": 12,
-  "generated_at": "2026-12-21T11:37:48Z",
+  "pool_size": 11,
+  "generated_at": "2026-12-21T15:10:48Z",
   "candidates": [
-    {
-      "slug": "2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
-      "ready": false,
-      "sha256": "d64eaddd4d625ba7cf882ac5947673d0be767310c9b83987d42669044e6447b3",
-      "measured_at": "2026-12-21T11:34:16Z",
-      "reason": "Zertifikat zurückgezogen: SHA-256 passt nicht mehr zum Entwurf; Nachzertifizierung nötig; vollständige Nachmessung nötig (reserve_recert.py --fix)"
-    },
     {
       "slug": "2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
       "ready": true,
@@ -65,9 +58,9 @@
     {
       "slug": "2026-12-21-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "ready": false,
-      "sha256": "d3e3af006aa9e7ec5cdb5b066e78fd2ad01e4ef0072531b81d1e2395572e99f3",
+      "sha256": "0709e7d5587769a52d98f57e90a27f096aa074da9014a84736f9df3a4940f50f",
       "flesch": 61.5,
-      "measured_at": "2026-12-21T11:36:13Z",
+      "measured_at": "2026-12-21T15:09:39Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine.",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine."
@@ -86,9 +79,9 @@
     {
       "slug": "2026-12-21-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "ready": false,
-      "sha256": "2f3c7c565b9c21994f53e28ba45d536f30e8848017d67855e95d7a0c7b0b680b",
+      "sha256": "7382e5590f2a2c151db1c6cb3b818b1c4ca62b0bcc6f2bf4e27c7172813bdfb0",
       "flesch": 60.2,
-      "measured_at": "2026-12-21T11:36:55Z",
+      "measured_at": "2026-12-21T15:10:10Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-21-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -110,9 +103,9 @@
     {
       "slug": "2026-12-21-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
       "ready": false,
-      "sha256": "e664f1db40ec1b1368627a861d2e4b38ae8d5c23e9ae64a57f076de209600919",
+      "sha256": "aad0848965077d30b35464bf11e3b93afe02030f04a38e69b3bbe54de27b12eb",
       "flesch": 61.5,
-      "measured_at": "2026-12-21T11:36:58Z",
+      "measured_at": "2026-12-21T15:10:12Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1175 Wörter / 8697 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1175 Wörter / 8697 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -131,9 +124,9 @@
     {
       "slug": "2026-12-21-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
       "ready": false,
-      "sha256": "c84ceb37850ee34e8dc899460886d782d090faaec9045803af0349cf4bb4b11f",
+      "sha256": "fb054252e5f778c682aadc462f1092613645f61a4e9964d1dbb6514ef439d02f",
       "flesch": 66.5,
-      "measured_at": "2026-12-21T11:37:39Z",
+      "measured_at": "2026-12-21T15:10:41Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-21-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -155,9 +148,9 @@
     {
       "slug": "2026-12-21-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "ready": false,
-      "sha256": "fbe34c07e2df6d71596e72a43ee427c376837e652a64a2ac1ac1344d6605a198",
+      "sha256": "c6cbcff758befc26783ffe07fa4dbcc7c6dc5bdd15876151855bebbd79df5973",
       "flesch": 60.9,
-      "measured_at": "2026-12-21T11:37:42Z",
+      "measured_at": "2026-12-21T15:10:44Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
       "details": [
         "RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
@@ -177,9 +170,9 @@
     {
       "slug": "2026-12-21-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
       "ready": false,
-      "sha256": "5c7f863225613f4a0391da2efe06427c8ce1725e443dd88e24b562b00cb96eab",
-      "flesch": 61.3,
-      "measured_at": "2026-12-21T11:37:44Z",
+      "sha256": "b541c8113b3b6b4c22947d371b9f9c7ca04c74cec14e564d4f7b2af4ad3eadde",
+      "flesch": 61.1,
+      "measured_at": "2026-12-21T15:10:45Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild."
@@ -198,9 +191,9 @@
     {
       "slug": "2026-12-21-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
       "ready": false,
-      "sha256": "2a046909fd49981649d91092f1824dcffd22bb84a1e50bf28d94203994228233",
+      "sha256": "adb7526d6b7b33981252fe8e6a35dd4ec9abaecd2d1961d21ace986f4cfe8d53",
       "flesch": 62.9,
-      "measured_at": "2026-12-21T11:37:46Z",
+      "measured_at": "2026-12-21T15:10:47Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
@@ -220,9 +213,9 @@
     {
       "slug": "2026-12-21-wlan-verbessern-verstaerker-oder-mesh-was-passt",
       "ready": false,
-      "sha256": "68a7c639c4c93d9384dd096e018bcb7e87fe81a1a3df6e6104c107864198d858",
+      "sha256": "1a6d25ef91a9f4bdd220d8522e472d563264813df1161fbd73167cb27a456e59",
       "flesch": 61.7,
-      "measured_at": "2026-12-21T11:37:48Z",
+      "measured_at": "2026-12-21T15:10:48Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 948 Wörter / 6885 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 948 Wörter / 6885 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -240,8 +233,29 @@
     }
   ],
   "measurement": {
-    "kind": "full",
-    "run_id": "50785347818",
+    "kind": "partial",
+    "run_id": "50829866728",
     "run_attempt": "1"
+  },
+  "ausgebucht": {
+    "at": "2026-12-21T15:09:37Z",
+    "slugs": [
+      "2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
+    ],
+    "tool": "scripts/reserve_recert.py"
+  },
+  "recert": {
+    "at": "2026-12-21T15:10:48Z",
+    "renewed": [
+      "2026-12-21-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+      "2026-12-21-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "2026-12-21-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
+      "2026-12-21-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
+      "2026-12-21-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "2026-12-21-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
+      "2026-12-21-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
+      "2026-12-21-wlan-verbessern-verstaerker-oder-mesh-was-passt"
+    ],
+    "tool": "scripts/reserve_recert.py"
   }
 }
