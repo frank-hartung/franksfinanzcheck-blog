@@ -2,12 +2,12 @@
 
 _Stand 2026-12-21 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**592 offene Befunde auf 111 Seiten · davon 46 Live-Seiten mit 159 Befunden · ältester 52 Tage · Frist 14 Tage.**
+**589 offene Befunde auf 110 Seiten · davon 46 Live-Seiten mit 159 Befunden · ältester 52 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 592 |
-| Seiten betroffen | 111 (davon live: 46) |
+| Offene Befunde | 589 |
+| Seiten betroffen | 110 (davon live: 46) |
 | Text seit dem Befund geändert | 271 |
 | Altbestand ohne Fassungs-Hash | 10 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
@@ -35,7 +35,7 @@ _Stand 2026-12-21 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 281 von 592 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 281 von 589 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -2305,22 +2305,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5b7597138d43e69aae6
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8b50b47fb447ffe3736a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a0926871a05d6d9d0bda --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ce76dc5e2978be4c1d79 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-21-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus` · nicht im Live-Bestand · 3 Befund(e)
-
-Seite: `2026-12-21-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `30717ce0fe85976070d2` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die empfohlene Upload‑Mindestbandbreite von 15‑20 Mbit/s. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `568f6cac7b3809be1655` | luecke | 0 T | Text unverändert seit dem Befund | Preis‑Trend‑Behauptung ohne Nachweis. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `d0496ec376f453168435` | luecke | 0 T | Text unverändert seit dem Befund | Keine Belegangabe für die genannte Download‑Bandbreite von 10 Mbit/s für HD‑Calls. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 30717ce0fe85976070d2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 568f6cac7b3809be1655 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden d0496ec376f453168435 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `mietwagen` · nicht im Live-Bestand · 2 Befund(e)
