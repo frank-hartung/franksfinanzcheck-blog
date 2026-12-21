@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedBy": "scripts/lcp_image_optimizer.py",
-  "generatedAt": "2026-12-21T14:47:07+00:00",
+  "generatedAt": "2026-12-21T17:20:01+00:00",
   "strategy": {
     "preloadFormat": "avif",
     "widths": [
@@ -862,40 +862,8 @@
       "fetchpriority": "high",
       "decoding": "async"
     },
-    "/posts/2026-10-05-die-50-30-20-regel-einfach-erklaert/": {
-      "image": "images/covers/2026-10-05-die-50-30-20-regel-einfach-erklaert.jpg",
-      "type": "single",
-      "reason": "Artikel-Cover oberhalb des Falzes",
-      "sizes": "(min-width: 768px) 720px, 100vw",
-      "widths": [
-        360,
-        480,
-        620,
-        720
-      ],
-      "format": "avif",
-      "loading": "eager",
-      "fetchpriority": "high",
-      "decoding": "async"
-    },
     "/posts/2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen/": {
       "image": "images/covers/2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen.jpg",
-      "type": "single",
-      "reason": "Artikel-Cover oberhalb des Falzes",
-      "sizes": "(min-width: 768px) 720px, 100vw",
-      "widths": [
-        360,
-        480,
-        620,
-        720
-      ],
-      "format": "avif",
-      "loading": "eager",
-      "fetchpriority": "high",
-      "decoding": "async"
-    },
-    "/posts/2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert/": {
-      "image": "images/covers/2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert.jpg",
       "type": "single",
       "reason": "Artikel-Cover oberhalb des Falzes",
       "sizes": "(min-width: 768px) 720px, 100vw",
