@@ -25,7 +25,7 @@
 # den ersten 40 Zeichen des Titels unterscheiden – sonst ist es dieselbe Rolle.
 # `--pruefen` meldet Verstöße, statt sie zu erfinden.
 
-stand: "2026-11-24"
+stand: "2026-12-21"
 quelle: "abgeleitet aus Titel, Description und H2 der Beiträge (Stand 24.11.2026)"
 abnahme: "offen – Frank Hartung"
 
@@ -207,9 +207,9 @@ cluster:
     pillar: mietwagen
     primaerkeyword: "Reisekosten planen"
     entscheidung: >-
-      Acht Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis,
+      Neun Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis,
       Pauschalreise-Endpreis, Camping-Nacht, Urlaubsbudget, Reisekasse,
-      Flug-Endpreis, Flugstörung. Mietwagen bleibt der Kern (zwei Rollen), alles
+      Flug-Endpreis, Flugstörung, Carsharing-Kostenvergleich. Mietwagen bleibt der Kern (zwei Rollen), alles
       andere sind Randrollen derselben Reisekasse.
     beitraege:
       - slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
@@ -228,6 +228,8 @@ cluster:
         rolle: "Flug: Endpreis inklusive Gepäck und Anfahrt zum Flughafen"
       - slug: 2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck
         rolle: "Störung: Ankunftszeit und Grund sichern, Anspruch prüfen"
+      - slug: 2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich
+        rolle: "Carsharing: Kosten gegen eigenes Auto im Vergleich rechnen"
 
   - id: K16-versicherungen
     pillar: versicherungen
@@ -249,3 +251,16 @@ cluster:
         rolle: "Vergleich: Elementarschaden, grobe Fahrlässigkeit, Neuwert"
       - slug: 2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen
         rolle: "Kfz: gleiche Fahrleistung und Selbstbeteiligung vergleichen"
+
+  - id: K17-qualitaet-und-quellen
+    pillar: frugalismus
+    primaerkeyword: "Erfahrung und Quellen"
+    entscheidung: >-
+      Eine Meta-Rolle: Googles Regeln für Ratgeber – Erfahrung zeigen
+      und Aussagen mit Quellen belegen – als Erkennungsmaßstab für
+      belastbare Finanzratgeber. Steht allein, weil sie nicht über
+      Haushalten oder Anlegen handelt, sondern über die Qualität der
+      Ratgeber selbst.
+    beitraege:
+      - slug: 2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert
+        rolle: "Qualität: Erfahrung und Quellen als Erkennungsmaßstab"
