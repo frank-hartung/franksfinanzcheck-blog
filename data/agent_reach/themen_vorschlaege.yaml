@@ -9,6 +9,13 @@
 # ============================================================
 version: 1
 vorschlaege:
+- titel: 'Lindt und Sprüngli: Hat sich der Schokoladenhersteller bei Preisen verzockt?'
+  url: https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss
+  quelle: DER SPIEGEL – Wirtschaft
+  erfasst: '2026-12-21T20:55:53'
+  brief: 2026-12-21-internet-recherche.json
+  status: offen
+  notiz: Automatisch erfasst aus 2026-12-21-internet-recherche.json – Quellenprüfung erforderlich.
 - titel: Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?
   url: https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html
   quelle: Tagesschau Wirtschaft (RSS)
@@ -590,4 +597,4 @@ vorschlaege:
   brief: 2026-09-28-internet-recherche.json
   status: offen
   notiz: Automatisch erfasst aus 2026-09-28-internet-recherche.json – Quellenprüfung erforderlich.
-zuletzt_ergaenzt: '2026-12-20T17:04:21'
+zuletzt_ergaenzt: '2026-12-21T20:55:53'
