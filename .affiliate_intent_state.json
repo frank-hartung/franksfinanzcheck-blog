@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20 09:51:51 UTC",
- "exit_code": 1,
+ "generated_at": "2026-12-21 11:26:39 UTC",
+ "exit_code": 0,
  "modus": "FIX",
  "checked_articles": 177,
  "checked_links": 410,
@@ -325,17 +325,6 @@
    "severity": "P3",
    "blocking": false,
    "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Tagesgeld der C24 Bank“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
-  },
-  {
-   "code": "IW3",
-   "slug": "2026-12-18-finanzielle-freiheit",
-   "line": 75,
-   "route": "tagesgeld",
-   "slot": "intext",
-   "owner": "human",
-   "severity": "P1",
-   "blocking": true,
-   "problem": "Angebot wird falsch benannt: Ziel ist ein Angebot der C24 Bank (CHECK24-Tochter), kein Marktvergleich – der Anker muss das nennen (C24)"
   },
   {
    "code": "IW2",

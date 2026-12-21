@@ -1,15 +1,8 @@
 # 🎯 AFFILIATE-INTENT-REPORT (affiliate_intent_guard.py)
 
-**Stand:** 2026-12-20 09:51:51 UTC · **Modus:** FIX · **Status:** 🔴 1 harte Intent-Funde offen
+**Stand:** 2026-12-21 11:26:39 UTC · **Modus:** FIX · **Status:** 🟢 Jeder Link liefert das versprochene Angebot
 
 **Geprüfte Artikel:** 177 · **Gateway-Links:** 410 · **Routen im Register:** 20 · **Nie-Paare:** 17 · **Geheilt:** 0
-
-## 🔴 Harte Funde (1) – Veröffentlichung gestoppt
-
-### IW3 – Ehrlicher Zielname (1)
-
-- `content/posts/2026-12-18-finanzielle-freiheit/index.md`:112 [intext] /go/tagesgeld/ «Hier findest du passende Konten für deinen Notgroschen» – Angebot wird falsch benannt: Ziel ist ein Angebot der C24 Bank (CHECK24-Tochter), kein Marktvergleich – der Anker muss das nennen (C24) (🧑 Mensch)
-  - Heilung: Satz/Anker redaktionell umbauen, Vorschlag: „Tagesgeld der C24 Bank“ (Angebot der C24 Bank (CHECK24-Tochter) – kein Vergleich mehrerer Banken.)
 
 ## 🟡 Hinweise – nicht blockierend (ehrliches Cross-Selling, redaktioneller Prüfpunkt)
 
