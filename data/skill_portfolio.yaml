@@ -202,6 +202,9 @@ produktion:
   - skill: webapp-testing
     rolle: "Playwright-Prüfung der Werkzeuge – Bedienung, nicht nur Rendering"
     kanaele: [website]
+  - skill: ponytail
+    rolle: "Kleine, vollständige Wartungsänderungen an Website-Code mit passenden Prüfungen"
+    kanaele: [website]
   - skill: image
     rolle: "Cover und Artikelbilder (CLS-Gate, Alt-Text-Standard)"
     kanaele: [website, blog]
