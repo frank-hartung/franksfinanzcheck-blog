@@ -261,7 +261,7 @@ Wichtig ist, dass du deine Unterlagen sicherst und einen möglichen Anspruch pr�
 
 **Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Notiere die Ankunftszeit am endgültigen Ziel und sichere Mitteilungen zur Ursache. Ein Foto der Abflugtafel allein beantwortet nicht alle Fragen zum Anspruch.
 
-**Weiterlesen:** [Ratgeber Mietwagen](../../pillar/mietwagen/) · [Carsharing oder eigenes Auto](../../posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/)
+**Weiterlesen:** [Ratgeber Mietwagen](../../pillar/mietwagen/) · [Carsharing oder eigenes Auto](../../posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/) · [Ferienwohnungen vergleichen](../../posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/)
 **Lesetipp:** [Flugvergleich im Winter: So findest du echte Billigflüge](../../posts/2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege/)
 
 ## Häufige Fragen

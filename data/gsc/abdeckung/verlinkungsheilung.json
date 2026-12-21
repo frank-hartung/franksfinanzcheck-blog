@@ -1,48 +1,32 @@
 {
- "auftrag": 4,
+ "auftrag": 2,
  "eingefuegt": [
   {
    "grund": "gleicher Pillar",
    "inlinks_jetzt": 0,
    "meldung": "eingefügt",
-   "quelle": "/posts/2026-10-05-die-50-30-20-regel-einfach-erklaert/",
-   "ziel": "/posts/2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert/"
-  },
-  {
-   "grund": "gleicher Pillar",
-   "inlinks_jetzt": 0,
-   "meldung": "eingefügt",
-   "quelle": "/posts/2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst/",
-   "ziel": "/posts/2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert/"
-  },
-  {
-   "grund": "gleicher Pillar",
-   "inlinks_jetzt": 0,
-   "meldung": "eingefügt",
-   "quelle": "/posts/2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub/",
-   "ziel": "/posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/"
-  },
-  {
-   "grund": "gleicher Pillar",
-   "inlinks_jetzt": 0,
-   "meldung": "eingefügt",
    "quelle": "/posts/2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck/",
-   "ziel": "/posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/"
+   "ziel": "/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/"
+  },
+  {
+   "grund": "gleicher Pillar",
+   "inlinks_jetzt": 0,
+   "meldung": "eingefügt",
+   "quelle": "/posts/2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen/",
+   "ziel": "/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/"
   }
  ],
  "geheilt": [
-  "/posts/2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert/",
-  "/posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/"
+  "/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/"
  ],
  "geschrieben": true,
- "max": 10,
+ "max": 2,
  "nachher_ohne_inlink": [],
  "offen": [],
- "stand": "2026-12-21T14:56:48Z",
+ "stand": "2026-12-21T17:46:29Z",
  "status": "geheilt",
  "verweigert": [],
  "vorher_ohne_inlink": [
-  "/posts/2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert/",
-  "/posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/"
+  "/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/"
  ]
 }
