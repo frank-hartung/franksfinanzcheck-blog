@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T18:45:33Z",
+  "generated_at": "2026-12-21T19:26:03Z",
   "modus": "kandidaten",
-  "commit": "f48e4ef283bddfd82f3874000b04ca5cfa04496e",
+  "commit": "bfe36c3b347609b6880ade954b7bdbb464918d63",
   "kapazitaet": {
     "stichtag": "2026-12-21",
     "basis": "2026-12-21",
@@ -137,7 +137,7 @@
       "seiten": 0,
       "rueckstand_verletzungen": 10
     },
-    "sockel": 13,
+    "sockel": 14,
     "empfohlenes_budget": 22,
     "empfehlung_erreicht": true,
     "hartes_limit": 30,
@@ -168,6 +168,7 @@
         "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
         "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
         "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster",
+        "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
         "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
         "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug",
         "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
@@ -198,7 +199,7 @@
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
         "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
       ],
-      "anzahl": 46
+      "anzahl": 47
     },
     {
       "check": "F1-faktenfrische",
@@ -230,16 +231,16 @@
     }
   ],
   "befundlage": {
-    "offen": 589,
-    "seiten": 110,
-    "live_befunde": 159,
-    "live_seiten": 46,
-    "ueberholt": 275,
+    "offen": 591,
+    "seiten": 111,
+    "live_befunde": 161,
+    "live_seiten": 47,
+    "ueberholt": 277,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 52,
     "frist_tage": 14,
-    "ueber_frist": 245,
+    "ueber_frist": 247,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
@@ -258,6 +259,7 @@
       "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": 7,
       "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": 1,
       "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": 1,
+      "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026": 2,
       "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser": 2,
       "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug": 2,
       "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor": 7,
@@ -871,7 +873,7 @@
       "checks": []
     },
     "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen": {
-      "sha256": "d39b4ff7abde6548ec6358ac3766fc7c862d020a4d8f74ebdba2f12d418940ab",
+      "sha256": "6ceb11e766e0cbc29b0b5e63584ad0bf98733034d0a1676e8c177b991bd50cd3",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -885,7 +887,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-26",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": {
@@ -1106,7 +1108,7 @@
       ]
     },
     "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026": {
-      "sha256": "7a227da660f8e2be555923bbdf0dbe93e8ed2ce7d01c04be7004048704f8ef79",
+      "sha256": "44e8f9c87f394c7f3556f32cff52c27de4896ccedf2d1da9231afd8cb9c02a4f",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1120,13 +1122,19 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-21",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
           "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "6cb2229c5eb83b02da23 (veraltet): Die Kalkulation der Fixkosten (Energie 140 €) und die Empfehlung zur Senkung der Kosten ignorieren den aktuellen Markttrend massiv steigender Energiepreise (+14,9 %), was die 50-Prozent-Quote für notwendige Ausgaben gefährdet.; f00055a1cb65ee22165f (luecke): Der Ratgeber verspricht eine 'planbare' Budgetierung, lässt aber die aktuelle Inflationsrate von 2,8 % unerw"
         }
       ]
     },
@@ -2050,7 +2058,7 @@
       ]
     },
     "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": {
-      "sha256": "7188c15d12d99e988b8716005628f52b3998897af6abafb1fcc563f6049750e0",
+      "sha256": "9e095264b726829138558218220e866ab98b17d7f2a46950a4065a944648c87a",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2064,7 +2072,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-02",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2076,7 +2084,7 @@
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
           "wirkung": "warnung",
-          "detail": "Zeichenlänge ueber-optimum (18349 Zeichen, Optimum 12.000–18.000)"
+          "detail": "Zeichenlänge ueber-optimum (18460 Zeichen, Optimum 12.000–18.000)"
         }
       ]
     },
