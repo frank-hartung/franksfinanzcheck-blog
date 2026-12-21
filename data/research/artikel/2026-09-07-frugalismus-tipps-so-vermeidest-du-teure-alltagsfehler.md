@@ -1,11 +1,11 @@
 # Faktenfrische: Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-06 12:25 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-21 20:14 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler/index.md`
 - **Themenwelt:** frugalismus
-- **Fälligkeit:** frisch geprüft vor 40 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Frugalismus-Tipps, geld sparen im alltag, sparmethoden, haushaltsbuch führen, Frugalismus, vermeidest, Alltagsfehler, Geld sparen, Inflation, Verbraucherpreise, Sparquote, Haushaltsbudget
 - **Kanäle:** rss:Statistisches Bundesamt – Pressemitteilungen, web:destatis.de
@@ -17,30 +17,20 @@
 - ✅ belegfähig · Herausgeber: Statistisches Bundesamt
 - Quelle: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>
 
-> Title: Verbraucherpreisindex und Inflationsrate
-> 
-> 1.   [Startseite](https://www.destatis.de/DE/Home/_inhalt.html "Startseite")
-> 2.   [Themen](https://www.destatis.de/DE/Themen/_inhalt.html)
-> 3.   [Wirtschaft](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_3)
-> 4.   [Preise](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/_inhalt.html)
-> 5.   **Verbraucherpreisindex und Inflationsrate**
-> 
-> # Verbraucherpreisindex und Inflationsrate
-> 
-> [**+2,8%**Inflations­rate (vorläufig)](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_382_611.html "Inflationsrate im Oktober 20
+> * [Themen](https://www.destatis.de/DE/Themen/_inhalt.html)
+>     * Statistik
+>     * [ Themen im Fokus](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_1)
+>       * [35 Jahre Deutsche Einheit](https://www.destatis.de/DE/Themen/Querschnitt/35-Jahre-Deutsche-Einheit/_inhalt.html)
+>       * [Der Durchschnittsmensch in Deutschland](https://www.destatis.de/DE/Im-Fokus/Durchschnittsmensch/_inhalt.html)
+>     * [ Gesellschaft und Umwelt](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_2)
+>       * [Bildung, Forschung und Kultur](https://www.destatis.de/DE/Themen/Gesellsc
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview)
+Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: ungültiges Antwortformat
 
-- **veraltet** – Die Budget-Tipps berücksichtigen nicht die aktuelle Inflationsrate von 2,8 % (Stand Oktober 2026), was die Kaufkraft-Annahmen im Haushaltsbuch beeinflusst. (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
-- **luecke** – Der Ratgeber empfiehlt die Revision von Fixkosten, lässt aber die drastische Preissteigerung bei Energie von +14,9 % unerwähnt, die ein wesentlicher Treiber der Haushaltsausgaben ist. (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
-- **praezision** – Während Meal Prep als großer Sparhebel betont wird, zeigt die Marktlage für Nahrungsmittel eine moderate Teuerung von nur 0,4 %, was die Priorisierung der Sparbemühungen relativiert. (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+_Keine Befunde gemeldet; Prüfstatus siehe oben._
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- Statistisches Bundesamt – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

@@ -33,7 +33,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 03394e947c9f63c6ce0b6c1f965f41bae9a4304f05b21dda035fda7f5533eb15
     geprueft_am: 2026-12-02
-faktencheck: 2026-12-19
+faktencheck: 2026-12-21
 ---
 
 Die [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt am Samstagabend ihren Geist auf. Am Montagmorgen springt das Auto nicht an. Solche Momente sind Stress pur. Noch schlimmer wird es, wenn das Konto leer ist.

@@ -1,12 +1,12 @@
 # Faktenfrische: Notgroschen aufbauen schritt für schritt: Sparplan
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 19:22 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-21 20:14 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-18-finanzielle-freiheit/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** Erstrecherche – noch nie faktengeprüft (Klasse: YMYL)
-- **GEO-Reife:** 4/6 (67 %)
+- **Fälligkeit:** frisch geprüft vor 3 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Notgroschen aufbauen schritt für schritt, Notfallfonds, Geld beiseite legen, Finanzielle Freiheit, Notgroschen, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren, Bank, aufbauen
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
 
@@ -34,17 +34,11 @@
 - ✅ belegfähig · Herausgeber: Deutsche Bundesbank
 - Quelle: <https://www.bundesbank.de/de/presse/pressenotizen>
 
-> URL Source: https://www.bundesbank.de/de/presse/pressenotizen
-> 
-> Final URL: https://www.bundesbank.de/de/presse/pressemitteilungen
-> 
-> Markdown Content:
-> *   [Hauptnavigation](https://www.bundesbank.de/de/presse/pressemitteilungen#main-navigation " Sprung zur Hauptnavigation")
-> *   [Suche](https://www.bundesbank.de/de/presse/pressemitteilungen#header-search "Sprung zur Suche")
-> *   [Inhaltsbereich](https://www.bundesbank.de/de/presse/pressemitteilungen#main-content "Sprung zum Inhaltsbereich")
-> 
-> *   [Kontakt](https://www.bundesbank.de/de/startseite/kontakt "Kontakt")
-> *   [Glossar](https://www.bundesban
+> #  Pressemitteilungen 
+> Suche nach Pressemitteilungen der Deutschen Bundesbank
+>   * Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht
+> 18.12.2026 Pressemitteilung  Deutsche Bundesbank 
+> Die Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung. "Die Konjunktur zeigte sich stärker als in der Juni-Prognose erwartet", erklärte Bundesbankpräsident Joachim Nagel. "Der Aufschwung wird in den kommenden Jahren von drei Triebkräften getragen: Höhere Staatsausgaben, steigende Exporte 
 
 ### The Bundesbank’s Forecast for Germany: German economy in an upswing | Government spending is supporting economic activity – inflation remains elevated
 
@@ -69,13 +63,13 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Keine Quelle für die Aussage, dass Automatisierung der wichtigste Hebel ist. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132>)
-- **luecke** – Keine Quelle für die Empfehlung, ein Tagesgeldkonto sei die ideale Wahl. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468>)
-- **luecke** – Keine Quelle für die Aussage, dass 2026 Banken wieder attraktive Konditionen für Parkgeld bieten. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468>)
+- **luecke** – Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468>)
+- **luecke** – Im Jahr 2026 ist die Inflation weiterhin ein Thema. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132>)
+- **luecke** – Die wirtschaftliche Lage hat sich verändert. Die Preise für Dienstleistungen sind gestiegen. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
+- **praezision** – Automatisierung ist der wichtigste Hebel für deinen langfristigen Erfolg. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468>)
 
 ## Offene GEO-Punkte
 
 - Belegkette im Frontmatter (`quellen:` → citation-Schema)
-- Sichtbares Prüfdatum (`faktencheck:`)

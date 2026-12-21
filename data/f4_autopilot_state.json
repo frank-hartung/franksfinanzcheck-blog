@@ -248,14 +248,14 @@
  },
  "letzter_lauf": {
   "am": "2026-12-21",
-  "artikel_geaendert": 1,
-  "erledigt": 28,
-  "geprueft": 593,
-  "korrigiert": 2,
-  "offen": 559,
-  "offen_nachher": 589,
-  "offen_vorher": 619,
-  "unklar": 4
+  "artikel_geaendert": 0,
+  "erledigt": 1,
+  "geprueft": 613,
+  "korrigiert": 0,
+  "offen": 612,
+  "offen_nachher": 638,
+  "offen_vorher": 639,
+  "unklar": 0
  },
  "schema": 1
 }

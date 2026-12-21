@@ -17104,3 +17104,20 @@ entscheidungen:
     Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
   vorgaenger_geprueft_fassung: 0f7714cee5e80d617130fe3ffbe1e0d19fa52081268bca9b66d17869dbf1060d
   folgeentscheidung: true
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: c9b25729b5a4d89fdb78
+  befund_fassung: f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c
+  geprueft_fassung: 419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb
+  typ: luecke
+  beanstandung: Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € (Stand 2024/2025/2026).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-21'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-21 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb
+  folgeentscheidung: true

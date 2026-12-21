@@ -1,33 +1,31 @@
 {
   "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026",
   "titel": "Wärmepumpe vs. Gasheizung: Was lohnt sich 2026?",
-  "erzeugt": "2026-11-21 12:58 UTC",
+  "erzeugt": "2026-12-21 20:14 UTC",
   "faellig": {
     "faellig": true,
-    "prio": 0,
+    "prio": 1,
     "klasse": "saisonal",
-    "grund": "Erstrecherche – noch nie faktengeprüft",
-    "alter_tage": null,
+    "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 30,
     "intervall": 30,
-    "frist": null,
-    "restlaufzeit": null
+    "frist": "2026-12-21",
+    "restlaufzeit": 0
   },
   "geo": {
-    "punkte": 3,
+    "punkte": 5,
     "maximum": 6,
-    "prozent": 50,
+    "prozent": 83,
     "offen": [
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)",
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
-      "Sichtbares Prüfdatum (`faktencheck:`)"
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)"
     ],
     "treffer": {
-      "kurzantwort": false,
+      "kurzantwort": true,
       "faq": true,
       "quellen": false,
       "zahlen": true,
       "tabelle": true,
-      "faktencheck": false
+      "faktencheck": true
     }
   },
   "treffer": [
@@ -37,39 +35,56 @@
       "datum": "",
       "quelle": "bundesnetzagentur.de",
       "kanal": "web",
-      "auszug": "Title: Bundesnetzagentur - Energie\n\n*   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)\n    *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)\n\n*   [Digitales und Telekommunikation](https://www.bundesnetzagentur.de/DE/Vportal/TK/start.html)\n    *   [Energie](https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html)\n    *   [Post](https://www.bundesnetzagentur.de/DE/Vportal/Post/start.html)\n    *   [Anfragen und Beschwerden](https://www.bundesnetzagentur.de/DE/Vportal/AnfragenBeschwerden/start.html)\n    *   [Schlichtung](https://www.bundesnetzagentur.de/DE/Vportal/Schlichtung/start.html)\n    *   [Verbraucherschutz in Zahlen](https://www.bundesnetzagentur.de/DE/Vportal/Verbraucher-Radar/start.html)\n\n*   [Energie (Internationales)](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/start.html)\n\n*   [ACER](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/ACER/start.html)\n            *   [CEER](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/CEER/start.html)\n            *   [PCI](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/PCI/start.html)\n\n1.   [Homepage](https://www.bundesnetzagentur.de/DE/Home/home_node.html \"Zur Startseite\")\n2.   [Fachthemen](https://www.bundesnetzagentur.de/DE/Themen/start.html \"Themen\")\n3.   [UntermenuOeffnen](javascript:void(0))**Energie**[Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html \"Telekommunikation\")[Digitales](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/start.html \"Alle Fachthemen rund um Digitales\")[Post](htt",
+      "auszug": "## Aktuelles\n[2. Ausschreibung für Langzeitkapazitäten nach StromVKG - Gebotstermin 29. Dezember 2026](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Dez26/start.html \"2. Gebotstermin \\(29.12.2026\\)\") [FAQ zum Netzanschluss von Batteriegroßspeichern](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Speicher/start.html \"Stromspeicher\") [Verfahren zur Festlegung der Allgemeinen Netzentgeltsystematik Strom (AgNes)](https://www.bundesnetzagentur.de/DE/Beschlusskammern/GBK/Ebene1_Rahmen/AgNes/start.html \"Festlegungsverfahren AgNes\")\n## Statistik und Prognose\n[Statistik zur Stromerzeugungsleistung ausgewählter erneuerbarer Energieträger - November 2026 (pdf / 181 KB) ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.pdf?__blob=publicationFile&v=60 \"zum Download: Statistik zur Stromerzeugungsleistung ausgewählter erneuerbarer Energieträger - November 2026 \\(pdf\\) \\(öffnet neues Fenster\\)\")\n[ Ausschreibungen ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/start.html)\n[ E-Mobilität: Öffentliche Ladeinfrastruktur ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/start.html)\n[ Wasserstoff ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Wasserstoff/start.html)\n[ Erneuerbare Energien/ Kraft-Wärme-Kopplung ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/start.html)\n[ Handel / Vertrieb ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/HandelundVertrieb/start.html)\n[ Kapazitätsmarkt ](https://www.bundesnetzagentur.de/DE/Fachthemen/Elektrizita",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Bundesnetzagentur",
       "rang": 1,
+      "zitierbar": true
+    },
+    {
+      "titel": "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen",
+      "datum": "Thu, 29 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband prüft eine Sammelklage gegen die Münch Energie GmbH &amp;amp; Co. KG, die hinter der Marke grüüün steht. Das Unternehmen hat kurzfristig angekündigt, die Belieferung von Privatkund:innen zum 31. Oktober 2026 einzustellen. Dabei hatte grüüün zuvor mit einer Preisgarantie von zehn Jahren geworben. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen",
+      "url": "https://www.vzbv.de/pressemitteilungen/energie-grundversorgung-verbraucherzentrale-fuer-mehr-schutz-vor-hohen-preisen",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
       "zitierbar": true
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Der Artikel führt Marktdaten und Preis-Szenarien für 2026 an, ohne die Bundesnetzagentur als zuständige Aufsichtsbehörde für die Marktbeobachtung zu nennen.",
-      "stelle": "2026 erwarten Experten wieder größere Preisunterschiede zwischen variablen Tarifen und Festpreisen.",
+      "text": "Angabe des 95 %‑Brennwerts der Gasheizung ohne Quellenangabe.",
+      "stelle": "Eine Gasheizung mit 95 % Brennwert braucht dagegen 15 000 ÷ 0,95 ≈ 15 789 kWh Gas.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     },
     {
-      "typ": "luecke",
-      "text": "Bei der Empfehlung zum Prüfen von Kündigungsfristen und Verträgen fehlt der Hinweis auf die gesetzlichen Schlichtungs- und Beschwerdestellen der Bundesnetzagentur.",
-      "stelle": "3. Kündigungsfenster sichern – Achte auf Vertragslaufzeiten und Fristen.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Die Prognose zu Preisunterschieden zwischen variablen und Festpreisen ist ein Marktdatum, das ohne Bezug auf offizielle Monitoring-Daten der Aufsichtsbehörde bleibt.",
-      "stelle": "2026 erwarten Experten wieder größere Preisunterschiede zwischen variablen Tarifen und Festpreisen.",
+      "typ": "praezision",
+      "text": "Unpräzise Formulierung, dass die Umwelt „den Rest der Energie völlig gratis“ liefert – ohne quantitative Angabe oder Quelle.",
+      "stelle": "Die Wärmepumpe punktet vor allem mit dem Einsatz von günstigem Strom. Die Umwelt liefert den Rest der Energie völlig gratis dazu.",
       "beleg": ""
     }
   ],
-  "fehler": [
-    "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)",
-    "Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "df5be52269ed55cf4bbca067201b50fd635b4328c002f416b9bd75ec6f79c995",
-  "text_sha256": "7dd7d2d518431b1349af53ee74f10dff5aac60bf7cb8ff18ee0ecf31999349cc",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
+  "fehler": [],
+  "fassung_sha256": "215aad57baf5eb4ecff4db096aeba5dd9afc4e0b67786b928f50ec4fdb4213da",
+  "text_sha256": "13abdb1526610a68211fd1663ea54f43d532dce013b2aeb83d9ecb173a94b31d",
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
 }

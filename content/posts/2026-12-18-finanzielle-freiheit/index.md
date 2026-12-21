@@ -33,9 +33,8 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 44333e5db636e2ede2f1dd5eafa6de775aefa1f07df24d35464fa948d1f89b5e
     geprueft_am: 2026-12-18
-faktencheck: 2026-12-18
+faktencheck: 2026-12-21
 ---
-
 
 Notgroschen aufbauen schritt für schritt im Check: Stell dir vor, dein Auto gibt am Montagmorgen den Geist auf. Die Reparatur kostet hunderte Euro. Oder deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) flutet plötzlich das Badezimmer. Solche Momente lösen bei vielen Menschen Panik aus.
 

@@ -27,7 +27,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: b3824c17d50f95f96ef4330621d5de3ffdb70b4a0d21c1ce84823b5c844310ff
     geprueft_am: 2026-11-21
-faktencheck: 2026-11-21
+faktencheck: 2026-12-21
 kurzantwort: "Eine moderne Luft‑Wasser‑Wärmepumpe kostet im Jahresbetrieb etwa 30 % weniger als eine Gasheizung bei vergleichbarem Wärmebedarf (Quelle: ). Gleichzeitig senkt sie die CO₂‑Emissionen von rund 7 kg / MWh auf etwa 2 kg / MWh (Umweltbundesamt, )."
 ---
 

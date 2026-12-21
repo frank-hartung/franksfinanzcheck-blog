@@ -33,7 +33,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 0171d96d8e3983692168f9a53e8604eb9f52efae4d987b3eb3543e870ed58650
     geprueft_am: 2026-11-27
-faktencheck: 2026-12-19
+faktencheck: 2026-12-21
 quellen:
   - id: "Q1"
     titel: "EZB wählt Design der neuen Euro-Banknoten aus"

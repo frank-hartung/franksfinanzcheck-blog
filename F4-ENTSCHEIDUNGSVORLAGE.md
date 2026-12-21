@@ -8,8 +8,8 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**161 offene Live-Befunde auf 47 Artikeln.** Für **44** gibt es frühere Entscheidungen zu diesem Befund;
-die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **117** Befunde haben keine frühere aktive Entscheidung.
+**177 offene Live-Befunde auf 53 Artikeln.** Für **44** gibt es frühere Entscheidungen zu diesem Befund;
+die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **133** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
 `data/faktenfrische_entscheidungen.yaml`, dem Scorecard-Siegel und den heutigen Artikeln.
@@ -56,6 +56,10 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `ae5c1cc959922995cf1b` · `2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen` · Keine Quelle belegt, dass beim Lieferantenwechsel der technische Anschluss unverändert bleibt und bei Verzögerung Grund‑ oder Ersatzversorgung greift.
 - `955e7ce750cd60cbfb4c` · `2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn` · Die Annahme einer stabilen Tarifbasis ist riskant, da Anbieter trotz langjähriger Preisgarantien die Belieferung kurzfristig einstellen können, was Sammelklagen der VZBV nach sich zieht.
 - `dc1e5d50a58f50e0ade1` · `2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt` · Die verlinkte Seite der Bundesnetzagentur ist eine reine Navigations-Übersicht und enthält keine der im Text versprochenen Beschreibungen zu Tarifbestandteilen oder Preisregelungen.
+- `15543b0b9f463d4aa500` · `2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen` · Faustregel: Wer drei bis vier Monate im Voraus bucht und auf „Voll/Voll“ achtet, zahlt meist nur die Hälfte im Vergleich zur Spontanbuchung am Schalter.
+- `335ca1e8dce26f435ecf` · `2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen` · Die „One-Way-Fee“ schwankt stark und verdoppelt im schlimmsten Fall den Preis.
+- `7bd031596a990be799c6` · `2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen` · Preisvorteil: Im September fallen die Mietpreise gegenüber August oft um 40 bis 50 %; das ist ein Modellwert.
+- `8fa9430eee0e0b1a3157` · `2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen` · Der zweite Punkt ist der Zweitfahrer als Modellwert. Er ist selten im Preis enthalten und kostet meist 10 bis 15 € pro Tag.
 - `0443661e8d7a5606c3fb` · `2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen` · Die Haftungsgrenze von 50 Euro ist kein frei gewählter Modellwert, sondern die gesetzliche Obergrenze für Verbraucher bei nicht autorisierten Zahlungen vor der Sperranzeige gemäß Zahlungsdiensterecht.
 - `1eb52ad82f673c85eda9` · `2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen` · Für die Angabe des üblichen Kreditrahmens (500 bis 5.000 €) fehlt ein Beleg durch Marktdaten oder eine Referenz auf Verbraucherschutz-Standards, da dies als Marktfaktum positioniert wird.
 - `9f45bc10131be5762a97` · `2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen` · Angesichts der laut Bundesbank-Prognose vom Dezember 2026 anhaltend erhöhten Inflation ist der Hinweis auf potenziell weiter steigende Sollzinsen für die Kostenplanung des Lesers relevant.
@@ -69,6 +73,7 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `de65803a98a29f6d85bc` · `2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum` · Der Anstieg der Energiepreise um 14,9 % für Oktober 2026 ist in der verlinkten Übersicht nicht enthalten; zudem liegt das Abrufdatum der Quelle (August 2026) vor dem behaupteten Datenstand.
 - `e0b9b5930f1189f4bd09` · `2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum` · Die Angabe eines kostenlosen Girokontos (0 €) erfolgt ohne Nennung von Bedingungen oder der Zielgruppe (z. B. Gehaltseingang), was gemäß Regel 10c für Haushaltskunden zwingend erforderlich ist.
 - `3a607c5a8d1ea38f6b9c` · `2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort` · Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad als Faustwert im Modellfall.
+- `2852f9877a79617fa02a` · `2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag` · Angabe, dass ein Grad weniger Raumtemperatur 6 % Heizenergie einspart, fehlt im Fundmaterial.
 - `7da9383cbc6a45e1a3ac` · `2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug` · Der Modellwert für Lebensmittel (320 €) wird nicht mit der aktuellen Preissteigerung von +0,4 % abgeglichen, um die Validität der Kalkulationsbasis zu stützen.
 - `da7852bcca291061c39b` · `2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug` · Die Modellrechnung für Fixkosten berücksichtigt nicht die spezifische Teuerung bei Energie (+12,7 %), was bei der Kalkulation von Strom und Gas zu einer Unterdeckung führen kann.
 - `cbc90c8599328f2fab9b` · `2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro` · Keine Quelle für den behaupteten Preis von 1 Cent pro kWh bei 18.000 kWh Jahresverbrauch, obwohl im Text 180 € Jahresersparnis gerechnet werden.
@@ -127,9 +132,20 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `2e13614d0439afbe45d7` · `2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen` · Ein Haus braucht immer einen gewissen Luftaustausch; hermetisches Verschließen erhöht Luftfeuchtigkeit
 - `33bbada850220b68555f` · `2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen` · Abdichten reduziert Schall von außen
 - `ad78f8828672acd54a15` · `2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen` · Schaumstoffstreifen halten nur 1‑2 Jahre
+- `22f63f44d1ead8f9ad38` · `2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee` · Keine Quelle für die angenommene Standby‑Leistung von 5 Watt über 24 h.
+- `6ed48c229784b70c2599` · `2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee` · Keine Quelle für den Preis von 15 € pro Kilogramm Kaffeebohnen.
+- `8331175b1e1a0e4c1e48` · `2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee` · Keine Quelle für die Aussage, dass ein Vollautomat mehrere hundert Euro in der Anschaffung kostet.
+- `ce2b7e5e7c37196c1f95` · `2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee` · Keine Quelle für die Behauptung, dass der Kaffeemaschine‑Stromverbrauch oft unterschätzt wird.
+- `b19a95947bfffc0552a2` · `2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom` · Die Behauptung, dass beim Handabwasch warmes Wasser häufig ungenutzt in den Abfluss fließt, ist unbelegt.
+- `d2ad6428e9192f81aa53` · `2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom` · Die Aussage, dass eine Kalkschicht auf dem Heizstab zusätzlichen Stromverbrauch verursacht, wird nicht durch eine Quelle gestützt.
+- `0638c007733af18c3728` · `2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung` · Ein Mesh-System ersetzt einzelne Funklöcher durch ein intelligentes Netz aus mehreren Knotenpunkten.
+- `41adc399d3c2918e4e0f` · `2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung` · Die Investition lohnt sich besonders bei verwinkelten Grundrissen oder Stahlbetonwänden.
+- `ec64c9bb87cbd81d304d` · `2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung` · Powerline nutzt die Stromleitungen zur Datenübertragung. Das kann in alten Häusern sehr unzuverlässig sein.
 - `132f115281c0b3eeec27` · `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` · Der Hinweis, man habe meist nur zwei Wochen Zeit für die Kündigung, fehlt eine Quellenangabe.
 - `3089c1619ee4735513b4` · `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` · Der Artikel behauptet, ein Wechsel sei technisch sicher und ohne Unterbrechung der Versorgung möglich, liefert aber keinen Nachweis dafür.
 - `bbe384d44dcda4d6e7ee` · `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` · Es wird angegeben, dass viele Versorger den Preis nach dem ersten Jahr anheben, ohne dafür eine Quelle zu nennen.
+- `b05c05ef076924b39b47` · `2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten` · Pfandbon Gültigkeit beträgt drei Jahre zum Jahresende.
+- `ea4d44ca8e60b18f5a36` · `2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten` · Pfandsatz Kasten mit 12 Flaschen: 3,30 € (0,15 € pro Flasche + 1,50 € Kasten).
 - `25d501487b22419f2535` · `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife` · Eine Preisgarantie schützt nicht zwingend vor plötzlicher Einstellung der Belieferung; ein Anbieter beendete die Versorgung trotz 10-jähriger Garantieankündigung kurzfristig zum 31.10.2026.
 - `372a30ac7880a7039c1a` · `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife` · Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 trotz Garantien für unzulässig erklären.
 - `acb553260430ccc2c9d8` · `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife` · Für die Marktprüfung ist die neue Festlegung HEDWIG der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten relevant, die im November 2026 erlassen wurde.
@@ -669,6 +685,49 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
+## `2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen`
+
+- Offene Live-Befunde: **4**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `15543b0b9f463d4aa500` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Faustregel: Wer drei bis vier Monate im Voraus bucht und auf „Voll/Voll“ achtet, zahlt meist nur die Hälfte im Vergle… |
+| `335ca1e8dce26f435ecf` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Die „One-Way-Fee“ schwankt stark und verdoppelt im schlimmsten Fall den Preis. |
+| `7bd031596a990be799c6` | luecke | **neu** | 50 % in Zeile 13 gekennzeichnet | Preisvorteil: Im September fallen die Mietpreise gegenüber August oft um 40 bis 50 %; das ist ein Modellwert. |
+| `8fa9430eee0e0b1a3157` | luecke | **neu** | 15 € in Zeile 47 ohne Kennzeichnung | Der zweite Punkt ist der Zweitfahrer als Modellwert. Er ist selten im Preis enthalten und kostet meist 10 bis 15 € pr… |
+
+### `15543b0b9f463d4aa500`
+
+**Befund:** Faustregel: Wer drei bis vier Monate im Voraus bucht und auf „Voll/Voll“ achtet, zahlt meist nur die Hälfte im Vergleich zur Spontanbuchung am Schalter.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `335ca1e8dce26f435ecf`
+
+**Befund:** Die „One-Way-Fee“ schwankt stark und verdoppelt im schlimmsten Fall den Preis.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `7bd031596a990be799c6`
+
+**Befund:** Preisvorteil: Im September fallen die Mietpreise gegenüber August oft um 40 bis 50 %; das ist ein Modellwert.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Heute in Zeile 13: 50 % – gekennzeichnet („modellwert“)
+
+### `8fa9430eee0e0b1a3157`
+
+**Befund:** Der zweite Punkt ist der Zweitfahrer als Modellwert. Er ist selten im Preis enthalten und kostet meist 10 bis 15 € pro Tag.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Heute in Zeile 47: 15 € – **ohne** Kennzeichnung
+
 ## `2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen`
 
 - Offene Live-Befunde: **4**
@@ -888,6 +947,22 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 > [erledigt] Im Artikel steht bereits die Empfehlung, dass Selbstständige besser mit sechs bis zwölf Monatsausgaben planen, sowohl im Überblick als auch im Abschnitt zu Selbstständigen. Da die beanstandete Aussage bereits enthalten ist, ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+## `2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag`
+
+- Offene Live-Befunde: **1**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `2852f9877a79617fa02a` | luecke | **neu** | 6 % in Zeile 3 ohne Kennzeichnung | Angabe, dass ein Grad weniger Raumtemperatur 6 % Heizenergie einspart, fehlt im Fundmaterial. |
+
+### `2852f9877a79617fa02a`
+
+**Befund:** Angabe, dass ein Grad weniger Raumtemperatur 6 % Heizenergie einspart, fehlt im Fundmaterial.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Heute in Zeile 3: 6 % – **ohne** Kennzeichnung
 
 ## `2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026`
 
@@ -1950,6 +2025,108 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 - Heute in Zeile 64: 2 Jahre – gekennzeichnet („beispielrechnung“)
 
+## `2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee`
+
+- Offene Live-Befunde: **4**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `22f63f44d1ead8f9ad38` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Keine Quelle für die angenommene Standby‑Leistung von 5 Watt über 24 h. |
+| `6ed48c229784b70c2599` | luecke | **neu** | 15 € in Zeile 49 gekennzeichnet | Keine Quelle für den Preis von 15 € pro Kilogramm Kaffeebohnen. |
+| `8331175b1e1a0e4c1e48` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Keine Quelle für die Aussage, dass ein Vollautomat mehrere hundert Euro in der Anschaffung kostet. |
+| `ce2b7e5e7c37196c1f95` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Keine Quelle für die Behauptung, dass der Kaffeemaschine‑Stromverbrauch oft unterschätzt wird. |
+
+### `22f63f44d1ead8f9ad38`
+
+**Befund:** Keine Quelle für die angenommene Standby‑Leistung von 5 Watt über 24 h.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `6ed48c229784b70c2599`
+
+**Befund:** Keine Quelle für den Preis von 15 € pro Kilogramm Kaffeebohnen.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Heute in Zeile 49: 15 € – gekennzeichnet („modellrechnung“)
+
+### `8331175b1e1a0e4c1e48`
+
+**Befund:** Keine Quelle für die Aussage, dass ein Vollautomat mehrere hundert Euro in der Anschaffung kostet.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `ce2b7e5e7c37196c1f95`
+
+**Befund:** Keine Quelle für die Behauptung, dass der Kaffeemaschine‑Stromverbrauch oft unterschätzt wird.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+## `2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom`
+
+- Offene Live-Befunde: **2**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `b19a95947bfffc0552a2` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Die Behauptung, dass beim Handabwasch warmes Wasser häufig ungenutzt in den Abfluss fließt, ist unbelegt. |
+| `d2ad6428e9192f81aa53` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Die Aussage, dass eine Kalkschicht auf dem Heizstab zusätzlichen Stromverbrauch verursacht, wird nicht durch eine Que… |
+
+### `b19a95947bfffc0552a2`
+
+**Befund:** Die Behauptung, dass beim Handabwasch warmes Wasser häufig ungenutzt in den Abfluss fließt, ist unbelegt.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `d2ad6428e9192f81aa53`
+
+**Befund:** Die Aussage, dass eine Kalkschicht auf dem Heizstab zusätzlichen Stromverbrauch verursacht, wird nicht durch eine Quelle gestützt.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+## `2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung`
+
+- Offene Live-Befunde: **3**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `0638c007733af18c3728` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Ein Mesh-System ersetzt einzelne Funklöcher durch ein intelligentes Netz aus mehreren Knotenpunkten. |
+| `41adc399d3c2918e4e0f` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Die Investition lohnt sich besonders bei verwinkelten Grundrissen oder Stahlbetonwänden. |
+| `ec64c9bb87cbd81d304d` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Powerline nutzt die Stromleitungen zur Datenübertragung. Das kann in alten Häusern sehr unzuverlässig sein. |
+
+### `0638c007733af18c3728`
+
+**Befund:** Ein Mesh-System ersetzt einzelne Funklöcher durch ein intelligentes Netz aus mehreren Knotenpunkten.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `41adc399d3c2918e4e0f`
+
+**Befund:** Die Investition lohnt sich besonders bei verwinkelten Grundrissen oder Stahlbetonwänden.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `ec64c9bb87cbd81d304d`
+
+**Befund:** Powerline nutzt die Stromleitungen zur Datenübertragung. Das kann in alten Häusern sehr unzuverlässig sein.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
 ## `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten`
 
 - Offene Live-Befunde: **3**
@@ -1983,6 +2160,33 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+## `2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten`
+
+- Offene Live-Befunde: **2**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `b05c05ef076924b39b47` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Pfandbon Gültigkeit beträgt drei Jahre zum Jahresende. |
+| `ea4d44ca8e60b18f5a36` | luecke | **neu** | 3,30 € in Zeile 96 gekennzeichnet · 0,15 € in Zeile 96 gekennzeichnet · 1,50 € in Zeile 96 gekennzeichnet | Pfandsatz Kasten mit 12 Flaschen: 3,30 € (0,15 € pro Flasche + 1,50 € Kasten). |
+
+### `b05c05ef076924b39b47`
+
+**Befund:** Pfandbon Gültigkeit beträgt drei Jahre zum Jahresende.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `ea4d44ca8e60b18f5a36`
+
+**Befund:** Pfandsatz Kasten mit 12 Flaschen: 3,30 € (0,15 € pro Flasche + 1,50 € Kasten).
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+- Heute in Zeile 96: 3,30 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 96: 0,15 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 96: 1,50 € – gekennzeichnet („modellrechnung“)
 
 ## `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife`
 
@@ -2079,6 +2283,10 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden fcb8168c18bd423c518
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7efbcd7a4275fe1577bb --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 955e7ce750cd60cbfb4c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden dc1e5d50a58f50e0ade1 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 15543b0b9f463d4aa500 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 335ca1e8dce26f435ecf --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7bd031596a990be799c6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8fa9430eee0e0b1a3157 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0443661e8d7a5606c3fb --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1eb52ad82f673c85eda9 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9f45bc10131be5762a97 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -2098,6 +2306,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden de65803a98a29f6d85b
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e0b9b5930f1189f4bd09 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3a607c5a8d1ea38f6b9c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e0293a43782c64955b27 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2852f9877a79617fa02a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6cb2229c5eb83b02da23 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f00055a1cb65ee22165f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9d67a5e6bd11212c7c1e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -2186,9 +2395,20 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden e6729081522126e972c
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2e13614d0439afbe45d7 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 33bbada850220b68555f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ad78f8828672acd54a15 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 22f63f44d1ead8f9ad38 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6ed48c229784b70c2599 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8331175b1e1a0e4c1e48 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ce2b7e5e7c37196c1f95 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b19a95947bfffc0552a2 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d2ad6428e9192f81aa53 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0638c007733af18c3728 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 41adc399d3c2918e4e0f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ec64c9bb87cbd81d304d --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 132f115281c0b3eeec27 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3089c1619ee4735513b4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden bbe384d44dcda4d6e7ee --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b05c05ef076924b39b47 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ea4d44ca8e60b18f5a36 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 25d501487b22419f2535 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 372a30ac7880a7039c1a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden acb553260430ccc2c9d8 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
