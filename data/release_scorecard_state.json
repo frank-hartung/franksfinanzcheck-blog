@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T11:20:05Z",
+  "generated_at": "2026-12-21T12:03:14Z",
   "modus": "kandidaten",
-  "commit": "8251122663afe80abba0efdb99382d36b1058513",
+  "commit": "992c4bdda0ef2580c1a92c82c47e546a36f3894c",
   "kapazitaet": {
     "stichtag": "2026-12-21",
     "basis": "2026-12-21",
     "projiziert": false,
     "artikel": 176,
-    "faellig": 22,
+    "faellig": 21,
     "ueberfaellig": 10,
     "ueberfaellig_max_tage": 7,
     "naechste_frist": {
@@ -16,12 +16,12 @@
       "frist": "2026-12-22",
       "restlaufzeit": 1
     },
-    "budget": 22,
+    "budget": 21,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 22.0,
+    "kapazitaet_je_tag": 21.0,
     "bedarf_je_tag": 4.233,
     "bedarf_je_woche": 29.6,
-    "deckung_prozent": 519.7,
+    "deckung_prozent": 496.1,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -138,7 +138,7 @@
       "rueckstand_verletzungen": 10
     },
     "sockel": 13,
-    "empfohlenes_budget": 22,
+    "empfohlenes_budget": 21,
     "empfehlung_erreicht": true,
     "hartes_limit": 30,
     "spitze_geprueft": 52
@@ -607,7 +607,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -657,7 +657,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -903,7 +903,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -946,7 +946,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -989,7 +989,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1367,7 +1367,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-11",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": {
@@ -1495,7 +1495,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "neu versiegelt",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -1989,7 +1989,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-20",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2291,7 +2291,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-11",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": {
@@ -2395,7 +2395,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-03-21",
-      "siegel_drift": "neu versiegelt",
+      "siegel_drift": "unverändert",
       "checks": []
     }
   }
