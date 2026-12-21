@@ -1,0 +1,1 @@
+{"antwort_sha256": "88637cccdcf9b827a0b48c741ef79005de8a642cd1407a11243693c6fdaff211", "antwort_zeichen": 7896, "aufrufer": "__main__", "dauer_ms": 55741, "modell": "@cf/openai/gpt-oss-120b", "prompt_sha256": "7eef05b251cac5e39ef879c59750ec28f44bd397580398726ab05f4936a376a7", "prompt_zeichen": 2995, "provider": "cloudflare", "ts_utc": "2026-12-21T12:25:19Z", "zweck": "text"}
