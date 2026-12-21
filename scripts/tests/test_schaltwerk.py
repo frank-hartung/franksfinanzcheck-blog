@@ -559,5 +559,117 @@ class TestStilleKadenz1554(unittest.TestCase):
         self.assertEqual(len(events), 1)
 
 
+class TestGithubIssueAbschlussD2(unittest.TestCase):
+    """D2: Die Automatik schließt ihre eigene Meldung mit Vermerk – nie von Hand."""
+
+    def test_regel_traegt_abschluss_schritt(self):
+        regel = next(r for r in sw.load_regeln().get("regeln") or []
+                     if r.get("id") == "stiller-kanal")
+        abschluss = [a for a in regel.get("aktionen") or []
+                     if a.get("typ") == "github_issue"
+                     and (a.get("params") or {}).get("modus") == "schliessen"]
+        self.assertEqual(len(abschluss), 1,
+                         "stiller-kanal braucht einen D2-Abschlusspfad")
+        self.assertEqual(abschluss[0].get("wenn"),
+                         [{"feld": "schritte.1.geheilt", "operator": "ist_wahr"}])
+        text = (abschluss[0].get("params") or {}).get("text") or ""
+        self.assertIn("Abschlussvermerk", text)
+        offen = next(a for a in regel.get("aktionen") or []
+                     if a.get("typ") == "github_issue"
+                     and (a.get("params") or {}).get("modus") != "schliessen")
+        self.assertEqual((offen.get("params") or {}).get("titel"),
+                         (abschluss[0].get("params") or {}).get("titel"),
+                         "Öffnen und Schließen müssen denselben Titel treffen")
+
+    @patch.dict(os.environ, {"GH_TOKEN": "test-token"})
+    @patch("schaltwerk_actions.subprocess.run")
+    def test_schliessen_vermerkt_und_schliesst(self, m_run):
+        titel = "Schaltwerk: Kanal Mastodon sendet seit 48 h nicht"
+        aufrufe = []
+
+        def fake_run(argv, **kw):
+            aufrufe.append(list(argv))
+
+            class P:
+                returncode, stdout, stderr = 0, "", ""
+            if "list" in argv:
+                P.stdout = f"1554\t{titel}\n"
+            return P()
+        m_run.side_effect = fake_run
+
+        res = act.aktion_github_issue(
+            {"modus": "schliessen", "titel": titel,
+             "text": "**Abschlussvermerk** – vom Schaltwerk geschlossen."},
+            {}, {"dry_run": False})
+        self.assertEqual(res["status"], "ok", res)
+        self.assertIn("geschlossen", res["meldung"])
+        close = next(a for a in aufrufe if "close" in a)
+        self.assertEqual(close[:3], ["gh", "issue", "close"])
+        self.assertIn("1554", close)
+        self.assertIn("--comment", close)
+        self.assertTrue(any("Abschlussvermerk" in str(x) for x in close))
+        self.assertFalse(any("create" in a for a in aufrufe),
+                         "der Abschlusspfad legt kein zweites Issue an")
+
+    @patch.dict(os.environ, {"GH_TOKEN": "test-token"})
+    @patch("schaltwerk_actions.subprocess.run")
+    def test_schliessen_ohne_offenes_issue_ist_idempotent(self, m_run):
+        def fake_run(argv, **kw):
+            class P:
+                returncode, stdout, stderr = 0, "", ""
+            if "list" in argv:
+                P.stdout = ""
+            return P()
+        m_run.side_effect = fake_run
+        res = act.aktion_github_issue(
+            {"modus": "schliessen",
+             "titel": "Schaltwerk: Kanal X sendet seit48 h nicht",
+             "text": "vermerk"}, {}, {"dry_run": False})
+        self.assertEqual(res["status"], "uebersprungen", res)
+
+    @patch.dict(os.environ, {"GH_TOKEN": "test-token"})
+    @patch("schaltwerk_actions.subprocess.run")
+    def test_schliessen_ohne_vermerk_fehlschlaegt(self, m_run):
+        titel = "Schaltwerk: Kanal Mastodon sendet seit 48 h nicht"
+
+        def fake_run(argv, **kw):
+            class P:
+                returncode, stdout, stderr = 0, "", ""
+            if "list" in argv:
+                P.stdout = f"1554\t{titel}\n"
+            return P()
+        m_run.side_effect = fake_run
+        res = act.aktion_github_issue(
+            {"modus": "schliessen", "titel": titel, "text": "  "},
+            {}, {"dry_run": False})
+        self.assertEqual(res["status"], "fehler", res)
+
+    @patch.dict(os.environ, {"GH_TOKEN": "test-token"})
+    @patch("schaltwerk_actions.subprocess.run")
+    def test_betriebssprache_wird_zurueckgenommen(self, m_run):
+        """Marken-Wache: Betriebssprache erscheint nicht auf der Meldung."""
+        titel = "Schaltwerk: Kanal Mastodon sendet seit 48 h nicht"
+        kommentare = []
+
+        def fake_run(argv, **kw):
+            class P:
+                returncode, stdout, stderr = 0, "", ""
+            if "list" in argv:
+                P.stdout = f"1554\t{titel}\n"
+            if "close" in argv:
+                kommentare.append(argv[argv.index("--comment") + 1])
+            return P()
+        m_run.side_effect = fake_run
+        res = act.aktion_github_issue(
+            {"modus": "schliessen", "titel": titel,
+             "text": "Von der Automatik geschlossen – Workflow grün."},
+            {}, {"dry_run": False})
+        self.assertEqual(res["status"], "ok", res)
+        self.assertEqual(len(kommentare), 1)
+        self.assertIn("Abschlussvermerk", kommentare[0])
+        self.assertNotIn("Automatik", kommentare[0])
+        self.assertNotIn("Workflow", kommentare[0])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
