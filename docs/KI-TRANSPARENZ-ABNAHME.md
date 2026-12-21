@@ -196,8 +196,8 @@ lesen klassisch und autorenseitig auf dieselben Modalitäten (`text`/`image`).
 
 Für eine Platzierung mitten im Fließtext (z. B. direkt unter einem
 Symbolbild) gibt es denselben Hinweis als Shortcode:
-`{{< ai-disclosure >}}` (Standardtext „Symbolbild (KI-generiert)“), mit
-eigenem Text: `{{< ai-disclosure text="…" >}}`. Der Shortcode ersetzt
+`{{< ki-hinweis >}}` (Standardtext „Symbolbild (KI-generiert)“), mit
+eigenem Text: `{{< ki-hinweis text="…" >}}`. Der Shortcode ersetzt
 keine Frontmatter-Deklaration — für KI-Cover bleibt `cover_ai` bzw.
 `cover.ai_generated` maßgeblich, für KI-Text `ai_generated` /
 `text_ai_assisted`. Inline-Bilder werden separat inventarisiert (§2).
@@ -512,6 +512,22 @@ Tag dem Stand auf `main`. Ein regulärer Fristenlauf mit erfolgreichen
 Gegenproben ist [Lauf 46479044221](https://github.com/frank-hartung/franksfinanzcheck-blog/actions/runs/46479044221);
 der separate Freigabejob wurde dort nicht ausgeführt. Das ist **kein**
 Nachweis eines durchgeführten Fristabschlusses oder der Rechtskonformität.
+
+**Stand 21.12.2026 (Betreiberentscheidung, RECHT-UPDATE-REPORT Eintrag
+2026-12-21):** Der alleinige Impressumshinweis wird für fotorealistische
+KI-generierte Cover als nicht ausreichend bewertet. Die
+Frontmatter-Kennzeichnung `ai_disclosure` (§2b: Partial
+`layouts/_partials/ai-disclosure.html`, Inline-Shortcode
+`layouts/shortcodes/ki-hinweis.html`) ist in Umsetzung (PR #1657), aber
+noch **nicht auf `main` integriert** – folglich ist auch keine
+Live-Abnahme möglich. Die Schutzänderung für den Fristen-Workflow ist
+demgegenüber nach dem Nachtrag vom 01.12.2026 bereits seit 13.11.2026
+enthalten (PR #1201). Offen bleiben: Systeminventar inkl.
+KI-Interaktionen/Chatbots und Bildbelege vervollständigen, regulären
+Deploy und Live-Darstellung auf allen Kanälen abnehmen, ausdrückliche
+Betreiberfreigabe dokumentieren (§5.1–5.3). Es wurde **kein** Punkt
+vorgezogen abgehakt, der einen Live- oder Betreibernachweis vortäuschen
+würde.
 
 Die ältere Beschreibung in Issue #1028 empfahl einen unbedingten
 `erledigt`-Aufruf. Nicht starten, solange Anbieter-, Bild-, Register- oder

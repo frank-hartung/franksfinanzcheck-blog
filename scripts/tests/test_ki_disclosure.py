@@ -186,7 +186,7 @@ class CoverGateDisclosureTest(unittest.TestCase):
 
 class InlineShortcodeTest(unittest.TestCase):
     def test_shortcode_datei_traegt_standard_und_badge(self):
-        quelle = (ROOT / "layouts/shortcodes/ai-disclosure.html").read_text(
+        quelle = (ROOT / "layouts/shortcodes/ki-hinweis.html").read_text(
             encoding="utf-8")
         self.assertIn('.Get "text"', quelle)
         self.assertIn('Symbolbild (KI-generiert)', quelle)
@@ -224,8 +224,8 @@ class DisclosureRenderTest(unittest.TestCase):
                         "_funcs/ki_modalitaeten.html"):
             write("layouts/_partials/" + vorlage,
                   (ROOT / "layouts/_partials" / vorlage).read_text(encoding="utf-8"))
-        write("layouts/shortcodes/ai-disclosure.html",
-              (ROOT / "layouts/shortcodes/ai-disclosure.html").read_text(encoding="utf-8"))
+        write("layouts/shortcodes/ki-hinweis.html",
+              (ROOT / "layouts/shortcodes/ki-hinweis.html").read_text(encoding="utf-8"))
         write("layouts/_partials/asset_url.html", "{{ return . }}")
         write("layouts/_default/baseof.html",
               '<!doctype html><html><head>{{ block "kopf" . }}{{ end }}</head>'
@@ -277,8 +277,8 @@ class DisclosureRenderTest(unittest.TestCase):
             "inline": "ai_generated: false\nhideReaderToolbar: true\n",
         }
         for slug, feld in proben.items():
-            koerper = ("{{< ai-disclosure >}}\n\n"
-                       "{{< ai-disclosure text=\"KI-Symbolbild (Beispiel)\" >}}\n"
+            koerper = ("{{< ki-hinweis >}}\n\n"
+                       "{{< ki-hinweis text=\"KI-Symbolbild (Beispiel)\" >}}\n"
                        if slug == "inline" else "Text\n")
             write(f"content/posts/{slug}/index.md",
                   f"---\ntitle: {slug}\ndate: 2026-01-01\n{feld}---\n{koerper}")

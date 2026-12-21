@@ -11,6 +11,36 @@ fachanwaltliche Prüfung empfohlen (siehe Abschnitt „Nächste Schritte“).
 
 ---
 
+## Eintrag 2026-12-21 · KI-VO-Kennzeichnungspflicht – Betreiberentscheidung zu fotorealistischen KI-Covern (#1028)
+
+**Frist-ID:** `ki-vo-kennzeichnung-bestand` · **Status: in Umsetzung – Issue #1028 bleibt offen, kein vorzeitiger Abschluss.** Dokumentierte Selbsteinschätzung des Betreibers auf Grundlage der genannten Sekundärquellen (eRecht24, IT-Recht-Kanzlei, Stand 12/2026), keine Rechtsberatung.
+
+### Geprüfte Rechtslage
+
+- **Art. 50 Abs. 2 i. V. m. Art. 111 Abs. 4 KI-VO (Stichtag 02.12.2026):** Betrifft ausschließlich **Anbieter** generativer KI-Systeme (maschinenlesbare Kennzeichnung von Bestandssystemen). Keine neue eigene Betreiberpflicht ab 02.12.2026.
+- **Art. 50 Abs. 4 KI-VO (Betreiberpflichten seit 02.08.2026):**
+  - **Ratgeber-Texte:** Von der Offenlegung ausgenommen, sofern menschliche Prüfung/redaktionelle Kontrolle erfolgt und die redaktionelle Verantwortung beim Betreiber liegt.
+  - **Bilder/Cover:** Kennzeichnungspflichtig, wenn als Deepfake einzustufen (fotorealistische Personen/Objekte mit Authentizitätswirkung). Stilisierte Grafiken/Illustrationen sind ausgenommen.
+  - **Form:** Klar, unterscheidbar, barrierefrei, spätestens bei erster Exposition – ein reiner Impressums-Hinweis genügt bei pflichtigen Inhalten nicht.
+
+### Entscheidung und Umsetzung
+
+- Der Status quo (alleiniger Impressumshinweis) wird für **fotorealistische KI-generierte Cover** als **nicht ausreichend** bewertet. Die Empfehlung „Status quo beibehalten“ aus dem Nachtrag vom 01.12.2026 wird insoweit – nur für Cover – ersetzt. Für redaktionell geprüfte Ratgeber-Texte bleibt die dortige Einordnung bestehen.
+- **Umsetzung:** Frontmatter-gesteuerte Kennzeichnung (`ai_disclosure`) über `layouts/_partials/ai-disclosure.html` (Scope `cover` und `article`) sowie den Inline-Shortcode `layouts/shortcodes/ki-hinweis.html`. Die Kennzeichnung erscheint am Inhalt selbst (Bildunterschrift bzw. Artikelhinweis bei erster Exposition), visuell unterscheidbar mit Badge und barrierefrei als Text (`role="note"`, `aria-label`).
+- **Redaktionelle Texte:** Weiterhin menschliche Endkontrolle. `ai_disclosure.editorial_review: true` dokumentiert sie; der Hinweissatz „vollständig menschlich geprüft und redaktionell verantwortet“ und die Berufung auf die Ausnahme nach Art. 50 Abs. 4 setzen zusätzlich die freigegebene `redaktionelle_pruefung` voraus (Gate-Regel K5) – ein Bool allein belegt der Wache keine Prüfung.
+- **Stilisierte Cover** (deterministischer Renderer, `cover.ki_pruefung` mit `algorithmicMedia`) bleiben ohne KI-Bildhinweis; `cover_ai: true` ist nur für KI-generierte/fotorealistische Cover zu setzen.
+
+### Offen vor Betreiberfreigabe (vgl. `docs/KI-TRANSPARENZ-ABNAHME.md` §5)
+
+- [x] Schutzänderung für den Fristen-Workflow: nach dem Nachtrag vom 01.12.2026 bereits seit 13.11.2026 integriert (PR #1201) – kein offener Review mehr. Offen ist allein die Integration **dieser** Kennzeichnungsänderung nach `main` (PR #1657).
+- [ ] Systeminventar (inkl. Prüfung auf direkte KI-Interaktionen/Chatbots) und Bildbelege vervollständigen.
+- [ ] Regulären Deploy und Live-Darstellung auf allen Kanälen abnehmen (erst nach Integration auf `main` möglich).
+- [ ] Ausdrückliche Betreiberfreigabe dokumentieren (Manifest-Sequenz in §5.2).
+
+**Fristenstatus:** `ki-vo-kennzeichnung-bestand` bleibt offen; kein `erledigt`-Aufruf vor Abschluss der offenen Punkte.
+
+---
+
 ## Nachtrag 2026-12-01 · Quartals-Screening, DPF-Nachweis und KI-VO-Stand (#1232, #1234, #1233, #1028)
 
 **Frist-IDs:** `dpf-zertifizierung-pruefen`, `rechtslage-screening`, `affiliate-partnerbedingungen`, `ki-vo-kennzeichnung-bestand` · **Stand: dokumentierte Selbsteinschätzung, keine Rechtsberatung.**
