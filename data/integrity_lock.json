@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-15T15:47:01.697886+00:00",
-  "head": "f83e02d",
+  "signed_at": "2026-12-21T15:07:03.548887+00:00",
+  "head": "e1649c6",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
-    "data/skill_lizenzen.json": "ec409974a58cc6d13f376916f756508de26d3ebe8202b2857d4d00f5558af254",
+    "data/skill_lizenzen.json": "f770b2637a356947e72058dfb35137ea0a4dff52f36edee71e035d20ffea11f4",
     "data/skill_portfolio.yaml": "00311eb5596be09dcf96d894d9b08b46c64ca46e2da5bf3385dfe8e5ac6277d8",
     "hugo.toml": "a8070d8aefb588ed9178aa4fa3eb86751a0c9d410070bcd17960e156ee5f4733",
     "layouts/_default/_markup/render-link.html": "fed007e02c5f3a135f436e5db2253e31a79a870ad234731477092f7eb52619f7",
@@ -59,34 +59,9 @@
     "static/images/brand/logo-light.svg": "fbcf9f4d3c82eb10a4b600ac027ee61afb7dae4a2cef04fe5a7b71fd100fadd4",
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
-  "files_sha256": "e57d93f840bf104adea1097cecca9b9bd685d73f097b0d09ab5c7b5ec2f612ec",
-  "audit_start_sha256": "8a3769d732aeb7ae79af5ef08c7ddfe449de1e62cbb15c90374fe6443afbfc50",
+  "files_sha256": "b40063388b59010fc8751694f72d041465937b20242ddba164be261913ba4628",
+  "audit_start_sha256": "fa72c2b21eb99b5d432edde0cae977df84b6d2c680a4512de76866eefc7f26fb",
   "audit": [
-    {
-      "date": "2026-11-14",
-      "art": "set-current",
-      "head": "8254522",
-      "geaendert": [
-        "scripts/generate_covers.py"
-      ],
-      "herkunft": [
-        {
-          "pfad": "scripts/generate_covers.py",
-          "klasse": "fest",
-          "urteil": "UNERKLÄRT",
-          "commits": [
-            {
-              "sha": "8254522",
-              "datum": "2026-11-14",
-              "betreff": "chore(integrity): generate_covers.py neu signiert (Herkunft im Lock) (#1221)"
-            }
-          ],
-          "commits_art": "letzte-commits"
-        }
-      ],
-      "files_sha256": "f4520b7af0485112176f245b5aa805285b3f8346acef62d2f28cebf4626f4f95",
-      "prev_sha256": null
-    },
     {
       "date": "2026-11-23",
       "art": "heal",
@@ -115,7 +90,7 @@
         }
       ],
       "files_sha256": "b10d54e4e2abacd30bdbe7d47e3ac72a77ebcb5d80349a18b9196bf19783e2a6",
-      "prev_sha256": "8a3769d732aeb7ae79af5ef08c7ddfe449de1e62cbb15c90374fe6443afbfc50"
+      "prev_sha256": null
     },
     {
       "date": "2026-11-23",
@@ -387,8 +362,33 @@
           "commits_art": "letzte-commits"
         }
       ],
-      "prev_sha256": "cdf6718674730e3abe411d1ab471dcf3534e5cde7b319e0199fd4dbeb4abd701",
-      "files_sha256": "e57d93f840bf104adea1097cecca9b9bd685d73f097b0d09ab5c7b5ec2f612ec"
+      "files_sha256": "e57d93f840bf104adea1097cecca9b9bd685d73f097b0d09ab5c7b5ec2f612ec",
+      "prev_sha256": "cdf6718674730e3abe411d1ab471dcf3534e5cde7b319e0199fd4dbeb4abd701"
+    },
+    {
+      "date": "2026-12-21",
+      "art": "heal",
+      "head": "e1649c6",
+      "geaendert": [
+        "data/skill_lizenzen.json"
+      ],
+      "herkunft": [
+        {
+          "pfad": "data/skill_lizenzen.json",
+          "klasse": "fest",
+          "urteil": "VERSIEGELBAR",
+          "commits": [
+            {
+              "sha": "e1649c6",
+              "datum": "2026-12-21",
+              "betreff": "chore(scorecard): Release-Scorecard aktualisiert + Live-Bestand versiegelt [skip ci]"
+            }
+          ],
+          "commits_art": "letzte-commits"
+        }
+      ],
+      "prev_sha256": "4ea1a254602eb164c9aba9bb32449051d58b9add7e3b0245087b6823949c76e8",
+      "files_sha256": "b40063388b59010fc8751694f72d041465937b20242ddba164be261913ba4628"
     }
   ]
 }
