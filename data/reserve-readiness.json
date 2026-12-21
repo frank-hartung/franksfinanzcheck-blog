@@ -1,25 +1,15 @@
 {
   "target": 6,
-  "ready": 4,
+  "ready": 3,
   "pool_size": 12,
   "generated_at": "2026-12-21T11:37:48Z",
   "candidates": [
     {
       "slug": "2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich",
-      "ready": true,
+      "ready": false,
       "sha256": "d64eaddd4d625ba7cf882ac5947673d0be767310c9b83987d42669044e6447b3",
-      "flesch": 69.8,
       "measured_at": "2026-12-21T11:34:16Z",
-      "score": 0.966,
-      "parts": {
-        "spelling": 0.86,
-        "meta": 1.0,
-        "structure": 1.0,
-        "typography": 0.94,
-        "uniqueness": 1.0,
-        "affiliate": 1.0,
-        "readability": 1.0
-      }
+      "reason": "Zertifikat zurückgezogen: SHA-256 passt nicht mehr zum Entwurf; Nachzertifizierung nötig; vollständige Nachmessung nötig (reserve_recert.py --fix)"
     },
     {
       "slug": "2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
