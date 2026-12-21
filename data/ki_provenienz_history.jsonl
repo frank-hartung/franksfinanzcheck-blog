@@ -9,3 +9,5 @@
 {"art": "llms", "datei": "static/llms.txt", "revision": "a2970730a", "schritt": "heilen", "text": "aus scripts/generate_llms_txt.py nachgezogen (Bestands-Drift)", "zeit": "2026-12-12T00:45:48Z"}
 {"art": "llms", "datei": "static/llms.txt", "revision": "fa01d6656", "schritt": "heilen", "text": "aus scripts/generate_llms_txt.py nachgezogen (Bestands-Drift)", "zeit": "2026-12-21T12:37:16Z"}
 {"art": "llms", "datei": "static/llms.txt", "revision": "9bc95e44b", "schritt": "heilen", "text": "aus scripts/generate_llms_txt.py nachgezogen (Bestands-Drift)", "zeit": "2026-12-21T14:43:03Z"}
+{"art": "llms", "datei": "static/llms.txt", "revision": "d306636", "schritt": "heilen", "text": "aus scripts/generate_llms_txt.py nachgezogen (Bestands-Drift)", "zeit": "2026-12-21T16:45:53Z"}
+{"eingriffe": 1, "eskalationen": 0, "funde": 0, "revision": "48da9e8", "schritt": "wache", "ungeklaert": 0, "zeit": "2026-12-21T16:45:56Z"}
