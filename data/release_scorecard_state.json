@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T13:59:33Z",
+  "generated_at": "2026-12-21T14:48:49Z",
   "modus": "kandidaten",
-  "commit": "68e4a27722770f7d34a37dd0cbbf3f2a2bbe51d6",
+  "commit": "9bc95e44b2b3bea41bd8578bb349825e961f50f4",
   "kapazitaet": {
     "stichtag": "2026-12-21",
     "basis": "2026-12-21",
@@ -657,7 +657,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1529,6 +1529,24 @@
           "detail": "a67440a0785b3016ff83 (praezision): Ein Wechsel ist heute meist in wenigen Wochen erledigt.; c92de62eaad3f27928c1 (luecke): Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kannst du mit einem Monat Vorlauf aussteigen."
         }
       ]
+    },
+    "2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert": {
+      "sha256": "e577d1a2a5ebd6b10646edaf4f37c59d9567c8db7063f355f41c7b5af1cb72e3",
+      "urteil": "freigabe-reif",
+      "risikoklasse": "standard",
+      "dimensionen": {
+        "technik": "bestanden",
+        "quellen": "bestanden",
+        "faktenalter": "bestanden",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "nicht erforderlich",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2027-01-06",
+      "siegel_drift": "neu versiegelt",
+      "checks": []
     },
     "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": {
       "sha256": "f6df0b9c2f02eba2bb6e5999e21ff71eb0015afac91025209f3413b40f064493",
