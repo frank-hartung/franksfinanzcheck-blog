@@ -1,0 +1,229 @@
+{
+  "datum": "2026-12-21",
+  "erzeugt_utc": "2026-12-21 15:31 UTC",
+  "agent_reach": "Agent Reach v1.5.0",
+  "kanal_ok": 7,
+  "kanal_fehler": 1,
+  "ergebnisse": {
+    "rss": {
+      "Tagesschau – alle Meldungen": {
+        "treffer": [
+          {
+            "titel": "IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen",
+            "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html",
+            "datum": "2026-12-21T15:29",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Mord an Journalist Hrant Dink: Neue Ermittlungen in der Türkei",
+            "url": "https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html",
+            "datum": "2026-12-21T15:01",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
+            "datum": "2026-12-21T14:53",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
+            "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
+            "datum": "2026-12-21T13:45",
+            "quelle": "Tagesschau – alle Meldungen"
+          },
+          {
+            "titel": "Telekom plant riesiges KI-Rechenzentrum",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
+            "datum": "2026-12-21T13:45",
+            "quelle": "Tagesschau – alle Meldungen"
+          }
+        ],
+        "fehler": null
+      },
+      "DER SPIEGEL – Wirtschaft": {
+        "treffer": [
+          {
+            "titel": "Volkswagen: IG Metall ruft zu Warnstreiks auf",
+            "url": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-ig-metall-ruft-zu-warnstreiks-auf-a-c7fe6303-2a1d-4444-90e4-5a2c635a01fe#ref=rss",
+            "datum": "Mon, 21 Dec 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Nike: Der Sportartikelriese steckt in der Krise – nun soll der DFB-Millionendeal helfen",
+            "url": "https://www.spiegel.de/wirtschaft/nike-der-sportartikelriese-steckt-in-der-krise-nun-soll-der-dfb-millionendeal-helfen-a-a76dd230-171b-47a7-ab3b-498e7ff4799c#ref=rss",
+            "datum": "Mon, 21 Dec 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Bayern: Telekom plant KI-Rechenzentrum bei Schweinfurt",
+            "url": "https://www.spiegel.de/wirtschaft/unternehmen/bayern-telekom-plant-ki-rechenzentrum-bei-schweinfurt-a-456dcbee-a0a7-4ce7-a515-ae8dde31d715#ref=rss",
+            "datum": "Mon, 21 Dec 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Northvolt-Reste bei Heide in Schleswig-Holstein: Lyten unterzeichnet Kaufvertrag",
+            "url": "https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag-a-f1adba21-3e60-481b-a43c-0c1588c4cdb2#ref=rss",
+            "datum": "Mon, 21 Dec 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          },
+          {
+            "titel": "Lindt und Sprüngli: Hat sich der Schokoladenhersteller bei Preisen verzockt?",
+            "url": "https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss",
+            "datum": "Mon, 21 Dec 2026",
+            "quelle": "DER SPIEGEL – Wirtschaft"
+          }
+        ],
+        "fehler": null
+      },
+      "heise online (Internet/Telekommunikation)": {
+        "treffer": [
+          {
+            "titel": "Ultrahuman Ring Pro im Test: Smart Ring mit zwei Wochen Akkulaufzeit",
+            "url": "https://www.heise.de/bestenlisten/testbericht/ultrahuman-ring-pro-im-test-smart-ring-mit-zwei-wochen-akkulaufzeit/r9hb1yg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-12-21T16:15",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "Jolla kündigt Google-freies Sailfish-OS-Tablet mit optionalem E-Ink-Cover an",
+            "url": "https://www.heise.de/news/Jolla-kuendigt-Google-freies-Sailfish-OS-Tablet-mit-optionalem-E-Ink-Cover-an-11568388.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-12-21T15:48",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "Zweifel an OpenAIs Bonität: Kreditgeber fordern schnellere Rückzahlung",
+            "url": "https://www.heise.de/news/OpenAI-unter-Druck-Kreditgeber-fordern-schnellere-Rueckzahlung-11568398.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-12-21T15:43",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "CarPlay Ultra: Immer noch nicht angekommen",
+            "url": "https://www.heise.de/news/CarPlay-Ultra-Immer-noch-nicht-angekommen-11568194.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+            "datum": "2026-12-21T15:40",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          },
+          {
+            "titel": "heise+ | Vergleichstest Wasserkühler: Noctua-Purist gegen Asus-Showman",
+            "url": "https://www.heise.de/tests/Vergleichstest-Wasserkuehler-Noctua-Purist-gegen-Asus-Showman-11408700.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+            "datum": "2026-12-21T15:00",
+            "quelle": "heise online (Internet/Telekommunikation)"
+          }
+        ],
+        "fehler": null
+      }
+    },
+    "youtube": {
+      "Strompreis senken Anbieter wechseln": {
+        "treffer": [
+          {
+            "titel": "Geld sparen mit Strom/Gas Anbieter Wechsel | Frugalismus Tipps",
+            "url": "https://www.youtube.com/watch?v=TmCaACcZgN8",
+            "kanal": "BusinessWikinger",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Treue kostet Geld-Stromanbieter wechseln: kostenlos, ohne Stromausfall, in 24 Stunden | wissomat",
+            "url": "https://www.youtube.com/watch?v=-jttCj3AalA",
+            "kanal": "wissomat",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Dein Stromtarifwechsel in nur 5 Schritten - SPARE bis zu €850!",
+            "url": "https://www.youtube.com/watch?v=U4K-J6fDdqw",
+            "kanal": "Verträge, Vorsorge & Sparpotenziale",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Vergleichsportale VS Energievermittler24.de (Sparen durch Stromanbieter wechseln)",
+            "url": "https://www.youtube.com/watch?v=1ujV_wftSdA",
+            "kanal": "Strom & Gas Energievermittler24",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "STROMKOSTEN SENKEN LEICHT GEMACHT",
+            "url": "https://www.youtube.com/watch?v=AV6klzZwCeo",
+            "kanal": "Energiepreis Reduktion",
+            "quelle": "YouTube"
+          }
+        ],
+        "fehler": null
+      },
+      "ETF Sparplan für Anfänger erklärt": {
+        "treffer": [
+          {
+            "titel": "Alles über ETFs in nur 15 Minuten: Index, Sparplan, Steuern",
+            "url": "https://www.youtube.com/watch?v=r80NOOdFIn8",
+            "kanal": "Finanztip",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "So fängst du 2026 mit dem Investieren an (in 10 Min!)",
+            "url": "https://www.youtube.com/watch?v=eTCTGwFO1-Y",
+            "kanal": "Finanzfluss",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Alles über ETFs in nur 20 Minuten: Depot, Sparplan, Steuern",
+            "url": "https://www.youtube.com/watch?v=xwxCmCBUc74",
+            "kanal": "Finanztip",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Why you should invest your money + ETFs explained | Finance for beginners",
+            "url": "https://www.youtube.com/watch?v=KnI-psdrchg",
+            "kanal": "EINFACH LEICHTER",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "ETF Sparplan: Schritt-für-Schritt zum ETF Portfolio",
+            "url": "https://www.youtube.com/watch?v=LCLpqN99_iU",
+            "kanal": "Finanzfluss",
+            "quelle": "YouTube"
+          }
+        ],
+        "fehler": null
+      },
+      "Kreditkarten Vergleich ohne Jahresgebühr": {
+        "treffer": [
+          {
+            "titel": "0€ Kreditkarten Vergleich (2026) Welche ist die Beste?",
+            "url": "https://www.youtube.com/watch?v=6onQLIHJ-R0",
+            "kanal": "GeldRat",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Kreditkarten ohne Auslandsgebühren (2026) Welche lohnt sich wirklich?",
+            "url": "https://www.youtube.com/watch?v=2HuHTzSNDvE",
+            "kanal": "GeldRat",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Kreditkarten-Vergleich 2026: NEUER Testsieger? Die besten kostenlosen Kreditkarten! | Finanzfluss",
+            "url": "https://www.youtube.com/watch?v=jNOYUslvA1I",
+            "kanal": "Finanzfluss",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "Kreditkarte ohne Jahresgebühr: 10 Karten im Vergleich (November 2026)",
+            "url": "https://www.youtube.com/watch?v=WMZ_6m_Ai7k",
+            "kanal": "Rate Offer",
+            "quelle": "YouTube"
+          },
+          {
+            "titel": "The BEST €0 travel credit cards of 2026! (No checking account required)",
+            "url": "https://www.youtube.com/watch?v=Ep5bP3a08hM",
+            "kanal": "Max Schön",
+            "quelle": "YouTube"
+          }
+        ],
+        "fehler": null
+      }
+    },
+    "github": {
+      "haushaltsbuch": {
+        "treffer": [],
+        "fehler": "gh-Fehler: gh: To use GitHub CLI in a GitHub Actions workflow, set the GH_TOKEN environment variable. Example:"
+      }
+    }
+  }
+}
