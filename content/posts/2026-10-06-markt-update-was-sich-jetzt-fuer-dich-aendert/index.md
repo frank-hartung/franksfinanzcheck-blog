@@ -3,6 +3,10 @@ title: "Google-Regeln für Ratgeber: Erfahrung und Quellen"
 description: "Woran erkennst du einen belastbaren Finanzratgeber? Suche nach einer nachvollziehbaren Rechnung, benannten Quellen und der Person hinter dem Text."
 date: 2026-10-06T11:33:15Z
 draft: true
+endredaktion_status: freigegeben
+cadence_wait: true
+cadence_demoted: 2026-12-21T13:32:58Z
+cadence_grund: "Endredaktion: alle Gates grün – automatisch freigegeben (2026-12-21)"
 tags: ["Geld sparen im Alltag", "Frugalismus", "Haushaltsbuch führen", "Budget planen"]
 categories: ["News"]
 pillar: "frugalismus"
