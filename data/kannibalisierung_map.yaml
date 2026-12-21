@@ -452,7 +452,7 @@ cluster:
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
       - slug: "2026-10-05-die-50-30-20-regel-einfach-erklaert"
         status: live
-        rolle: "Budget: 50-30-20 bei hoher Miete flexibel einordnen"
+        rolle: "Budget: 50-30-20-Regel bei knapper Miete anpassen"
         status_massnahme: "21.12.2026: Rolle für den veröffentlichten Beitrag aus data/rollen_katalog.yaml ergänzt"
     entscheidung: "Sieben Rollen am Kontoauszug: ungenutzte Abos, erster Haushalt, Jahresbetrag-Sortierung, feste vs. veränderliche Posten, eine Gewohnheit mit Termin, Einkommensteilung und die Anpassung der 50-30-20-Faustregel bei hoher Miete. Die Quote bleibt eine Vergleichsfolie, kein Rezept."
 

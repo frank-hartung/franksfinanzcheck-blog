@@ -99,9 +99,9 @@ Ohne Struktur versickert das Geld im Alltag. Ein **Sparplan** hilft dir dabei. E
 
 ## Wo solltest du dein Geld beiseite legen?
 
-Das Girokonto ist der falsche Ort für dein Erspartes. Dort vermischt es sich mit dem Geld für Miete und Lebensmittel. Du verlierst den Überblick. Ein Tagesgeldkonto ist die ideale Wahl.
+Das Girokonto ist der falsche Ort für dein Erspartes. Dort vermischt es sich mit dem Geld für Miete und Lebensmittel. Du verlierst den Überblick. Ein Tagesgeldkonto ist eine mögliche Wahl; das ist ein Modellwert.
 
-Du kommst jederzeit an dein Geld. Trotzdem liegt es weit genug weg, um spontane Käufe zu verhindern. Im Jahr 2026 bieten viele Banken wieder attraktive Konditionen für Parkgeld an. Es lohnt sich, die Angebote zu prüfen.
+Du kommst jederzeit an dein Geld. Trotzdem liegt es weit genug weg, um spontane Käufe zu verhindern. Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert. Es lohnt sich, die Angebote zu prüfen.
 
 Achte bei der Wahl des Kontos auf die Einlagensicherung. Dein Geld muss geschützt sein. Vermeide riskante Anlagen für deinen Notgroschen. Aktien oder Kryptowährungen sind hier fehl am Platz.
 

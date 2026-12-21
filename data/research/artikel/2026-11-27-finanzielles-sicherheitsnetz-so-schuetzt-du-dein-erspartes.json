@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes",
   "titel": "Finanzielles Sicherheitsnetz: So schützt du dein Erspartes",
-  "erzeugt": "2026-12-18 11:08 UTC",
+  "erzeugt": "2026-12-21 10:22 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 2 Tagen (Intervall 45 Tage)",
-    "alter_tage": 2,
+    "grund": "frisch geprüft vor 3 Tagen (Intervall 45 Tage)",
+    "alter_tage": 3,
     "intervall": 45,
-    "frist": "2027-01-30",
-    "restlaufzeit": 43
+    "frist": "2027-02-01",
+    "restlaufzeit": 42
   },
   "geo": {
     "punkte": 6,
@@ -28,6 +28,19 @@
   },
   "treffer": [
     {
+      "titel": "Wage Tracker der EZB bei 2,7 % im Jahr 2027",
+      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468",
+      "datum": "Fri, 18 Dec 2026",
+      "quelle": "Deutsche Bundesbank – Pressenotizen",
+      "kanal": "rss",
+      "auszug": "Laut dem Hauptindikator für die Lohnentwicklung der Europäischen Zentralbank (EZB), der laufende\nTarifverträge mit über zwölf Monate geglätteten Einmalzahlungen erfasst, beläuft sich das Wachstum\nder Tarifverdienste 2027 auf 2,7 % (auf Basis einer Abdeckung von 30,6 % der Beschäftigten in den\nteilnehmenden Ländern).",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Deutsche Bundesbank",
+      "rang": 1,
+      "zitierbar": true
+    },
+    {
       "titel": "EZB veröffentlicht Statistik der Bankenaufsicht über bedeutende Institute für das dritte Quartal 2026",
       "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132",
       "datum": "Wed, 16 Dec 2026",
@@ -41,25 +54,12 @@
       "zitierbar": true
     },
     {
-      "titel": "EZB verlängert Übergangsregelung, der zufolge Banken Ratings verwenden dürfen, die Annahmen über implizite staatliche Unterstützung enthalten",
-      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130",
-      "datum": "Mon, 14 Dec 2026",
-      "quelle": "Deutsche Bundesbank – Pressenotizen",
-      "kanal": "rss",
-      "auszug": "Die Europäische Zentralbank hat beschlossen, die Übergangsregelung bis zum 31. Dezember 2027 zu verlängern. Dieser Regelung zufolge dürfen Banken für Risikopositionen gegenüber Instituten Bonitätsbeurteilungen externer Ratingagenturen (external credit assessment institutions – ECAIs) verwenden, die die Annahme einer impliziten staatlichen Unterstützung enthalten.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "Deutsche Bundesbank",
-      "rang": 1,
-      "zitierbar": true
-    },
-    {
       "titel": "Referenzseite bundesbank.de",
       "url": "https://www.bundesbank.de/de/presse/pressenotizen",
       "datum": "",
       "quelle": "bundesbank.de",
       "kanal": "web",
-      "auszug": "URL Source: https://www.bundesbank.de/de/presse/pressenotizen\n\nFinal URL: https://www.bundesbank.de/de/presse/pressemitteilungen\n\nMarkdown Content:\n*   [Hauptnavigation](https://www.bundesbank.de/de/presse/pressemitteilungen#main-navigation \" Sprung zur Hauptnavigation\")\n*   [Suche](https://www.bundesbank.de/de/presse/pressemitteilungen#header-search \"Sprung zur Suche\")\n*   [Inhaltsbereich](https://www.bundesbank.de/de/presse/pressemitteilungen#main-content \"Sprung zum Inhaltsbereich\")\n\n*   [Kontakt](https://www.bundesbank.de/de/startseite/kontakt \"Kontakt\")\n*   [Glossar](https://www.bundesbank.de/de/startseite/glossar \"Glossar\")\n*   [Gebärdensprache](https://www.bundesbank.de/de/startseite/gebaerdensprache \"Gebärdensprache\")\n*   [Leichte Sprache](https://publikationen.bundesbank.de/publikationen-de/die-bundes-bank-in-leichter-sprache)\n*   [EN](https://www.bundesbank.de/en)\n\nSuche\n*   Suche\n*   Bankleitzahlen\n\n*   [Anmelden](https://www.bundesbank.de/de/startseite/anmelden \"Anmelden\")\n\n[![Image 1: Deutsche Bundesbank](https://www.bundesbank.de/resource/crblob/722082/6a4e8cec477af9daea8b48e194795928/472B63F073F071307366337C94F8C870/logo-data.svg)](https://www.bundesbank.de/de \"Deutsche Bundesbank\")\n\nNavigation anzeigen  Suche anzeigen \n*   [en](https://www.bundesbank.de/en \"English\")\n\n*   Bundesbank\n\n![Image 2: Ein Wald mit Birkenbäumen von unten fotografiert ©smallredgirl / Fotolia](https://www.bundesbank.de/resource/image/805446/ratio16x9/200/112/3fccbccc44a034100aa1efb86d9cb250/596993BD12C7EECAB46FFEC124C39005/AD5D49A215827A28B0A618B149FFEC04/baum-gruen.jpg)© smallredgirl / Fotolia   Green Finance   Der Klimawandel stellt auch den Finanzsektor vor große Herausforderungen.Die Bundesbank unterstützt den Wandel hin zu einer kohlenstoffarmen Wirtschaft.  [Green Finance](h",
+      "auszug": "#  Pressemitteilungen \nSuche nach Pressemitteilungen der Deutschen Bundesbank\n  * Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht\n18.12.2026 Pressemitteilung  Deutsche Bundesbank \nDie Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung. \"Die Konjunktur zeigte sich stärker als in der Juni-Prognose erwartet\", erklärte Bundesbankpräsident Joachim Nagel. \"Der Aufschwung wird in den kommenden Jahren von drei Triebkräften getragen: Höhere Staatsausgaben, steigende Exporte sowie eine sich nach und nach erholende private Binnennachfrage.\" Entgegen den Erwartungen aus dem Juni bleibe die Inflation aber vor allem wegen der gestiegenen Energiepreise und deren Wirkungen auf andere Güterpreise noch längere Zeit erhöht, so Nagel.\n[Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung](https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294)\n  * Moderater Nettoabsatz deutscher Rentenpapiere im Oktober 2026 \n11.12.2026 Pressemitteilung  Deutsche Bundesbank \nIm Oktober 2026 lag das Emissionsvolumen am deutschen Rentenmarkt mit einem Brutto-Absatz von 152,4 Mrd € deutlich über dem Vormonat (137,4 Mrd €). Nach Abzug der im Vergleich zum Vormonat höheren Tilgungen und unter Berücksichtigung der Eigenbestandsveränderungen der Emittenten wurden inländische Schuldverschreibungen für netto 17,6 Mrd € begeben. Der Umlauf ausländischer Schuldverschreibungen in Deutschland sank im Berichtsmonat um 17,1 Mrd €, sodass der Gesamtumlauf von Schuldtiteln am deutschen Markt um 0,5 Mrd € zunahm.\n[Moderater Nettoabs",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Deutsche Bundesbank",
@@ -109,31 +109,37 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Die ideale Höhe liegt oft zwischen drei und sechs Monatsausgaben (Modellannahme für Privathaushalte).",
-      "stelle": "Die ideale Höhe liegt oft zwischen drei und sechs Monatsausgaben (Modellannahme für Privathaushalte).",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
+      "text": "Die Behauptung hoher Dispozinsen ist eine Marktdatenaussage ohne Beleg; konkrete Neukundenpreise oder Referenzwerte fehlen gemäß Regel 9(a).",
+      "stelle": "Die Zinsen für überzogene Konten können in Deutschland hoch sein; das ist ein Beispielwert.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Inflation bleibt laut Prognose vor allem wegen gestiegener Energiepreise und deren Folgewirkungen noch längere Zeit erhöht.",
+      "stelle": "Zwar verliert Geld auf dem Tagesgeldkonto bei hoher Inflation an Kaufkraft.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294"
+    },
+    {
+      "typ": "praezision",
+      "text": "Das Risiko eines Jobverlusts wird durch den prognostizierten anhaltenden wirtschaftlichen Aufschwung und eine sich erholende Binnennachfrage relativiert.",
+      "stelle": "Das größte Risiko ist hier ein plötzlicher Jobverlust oder eine Mieterhöhung.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294"
     },
     {
       "typ": "luecke",
-      "text": "In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und Kunde gesetzlich geschützt; das ist ein Modellwert.",
-      "stelle": "In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und Kunde gesetzlich geschützt; das ist ein Modellwert.",
+      "text": "Die Einlagensicherung ist ein relevanter Regulierungsrahmen, der im Artikel ohne Beleg bleibt und fälschlich als Modellwert deklariert wird (Regel 9c, 11b).",
+      "stelle": "In Deutschland und der EU sind Beträge bis 100.000 € pro Bank und Kunde gesetzlich geschützt; das ist ein Modellwert.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132"
     },
     {
-      "typ": "luecke",
-      "text": "Die Zinsen für diese Form der Kreditaufnahme liegen oft im zweistelligen Bereich (Hinweis: das ist ein Beispiel).",
-      "stelle": "Die Zinsen für diese Form der Kreditaufnahme liegen oft im zweistelligen Bereich (Hinweis: das ist ein Beispiel).",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130"
-    },
-    {
-      "typ": "luecke",
-      "text": "Stell dir vor, du hast 5.000 € auf dem Tagesgeldkonto; das ist eine Modellannahme. Du erhältst vielleicht 2 % Zinsen.",
-      "stelle": "Stell dir vor, du hast 5.000 € auf dem Tagesgeldkonto; das ist eine Modellannahme. Du erhältst vielleicht 2 % Zinsen.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294"
+      "typ": "praezision",
+      "text": "Für die Planung der Sparrate ist das prognostizierte Wachstum der Tarifverdienste von 2,7 % im Jahr 2027 eine relevante Rechenbasis.",
+      "stelle": "Die Sparrate ist der Motor für deinen Vermögensaufbau.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468"
     }
   ],
   "fehler": [],
-  "fassung_sha256": "2ca5386e1c3a3bb3b95b890f3cd6d7111a049ac9cdd5f524cad1c8e5a10af925",
-  "text_sha256": "45a76262b5449fef69ba99754a06191b43190ea0f59152b83fd0e29dac390488",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fassung_sha256": "b83e8fc6ac2d2c6da896096bd34ad69dc971ecdfd2f59a659d5101c620725a1f",
+  "text_sha256": "e8dd020aeaac5232d13d6eaf22e11e787ddf250ab5f6e82d85313559f02455eb",
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
 }

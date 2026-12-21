@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed",
   "titel": "Internet tuning kostenlos: DNS-Server für mehr Speed",
-  "erzeugt": "2026-12-18 11:08 UTC",
+  "erzeugt": "2026-12-21 10:22 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "standard",
-    "grund": "frisch geprüft vor 4 Tagen (Intervall 90 Tage)",
-    "alter_tage": 4,
+    "grund": "frisch geprüft vor 3 Tagen (Intervall 90 Tage)",
+    "alter_tage": 3,
     "intervall": 90,
-    "frist": "2027-03-14",
-    "restlaufzeit": 86
+    "frist": "2027-03-18",
+    "restlaufzeit": 87
   },
   "geo": {
     "punkte": 4,
@@ -36,88 +36,30 @@
       "datum": "",
       "quelle": "bundesnetzagentur.de",
       "kanal": "web",
-      "auszug": "*   [Breitbandversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)\n        *   [Kupfer-Glas-Migration](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)\n        *   [Funk und Frequenzen](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)\n        *   [Nummerierung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/start.html)\n        *   [Unternehmenspflichten](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/start.html)\n        *   [Technik und Produktsicherheit](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/start.html)\n        *   [Öffentliche Sicherheit](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/start.html)\n        *   [Grundversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Grundversorgung/start.html)\n\n1.   [Homepage](https://www.bundesnetzagentur.de/DE/Home/home_node.html \"Zur Startseite\")\n2.   [Fachthemen](https://www.bundesnetzagentur.de/DE/Themen/start.html \"Themen\")\n3.   [UntermenuOeffnen](javascript:void(0))[Energie](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html \"Energie\")**Telekom­munikation**[Digitales](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/start.html \"Alle Fachthemen rund um Digitales\")[Post](https://www.bundesnetzagentur.de/DE/Fachthemen/Post/start.html \"Post\")[Eisenbahnen](https://www.bundesnetzagentur.de/DE/Fachthemen/Eisenbahnen/start.html \"Eisenbahnen\")[BNetzA Data Hub](https://www.bundesnetzagentur.de/DE/Fachthemen/DataHub/start.html \"BNetzA Data Hub\")[Beschlusskammern](https://www.bundesnetzagentur.de/DE/Beschlusskammer",
+      "auszug": "## Aktuelles\n[Stellungnahmen und Interessensbekundungen zur Anhörung](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Vorhaben/start.html \"Anhörung Vergleichsinstrumente\") hinsichtlich unabhängiger Vergleichsinstrumente im Telekommunikations- und Energiesektor\n[ Breitbandversorgung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)\n[ Kupfer-Glas-Migration ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)\n[ Funk und Frequenzen ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)\n[ Nummerierung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/start.html)\n[ Unternehmenspflichten ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/start.html)\n[ Technik und Produktsicherheit ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/start.html)\n[ Öffentliche Sicherheit ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/start.html)\n[ Grundversorgung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Grundversorgung/start.html)\n[ Resilienz der Netze ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Resilienz/start.html)\n[ Beschlusskammern  ](https://www.bundesnetzagentur.de/DE/Beschlusskammern/0_Main/Beschlusskammern%20Telekommunikation.html)\n[ Marktdaten ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Marktdaten/start.html)\n[ Marktregulierung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Marktregulierung/start.html)\n### Aktuelle Veröffentlichungen\n[Jahresbericht Telekommunikation 2025 (PDF / 3 MB) ](https:",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Bundesnetzagentur",
       "rang": 1,
       "zitierbar": true
-    },
-    {
-      "titel": "heise+ | E-Auto als Stromspeicher: Ein Blick auf Wallboxen für V2G und V2H",
-      "url": "https://www.heise.de/ratgeber/E-Auto-als-Stromspeicher-Ein-Blick-auf-Wallboxen-fuer-V2G-und-V2H-11488335.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "datum": "2026-12-18T10:30",
-      "quelle": "heise online",
-      "kanal": "rss",
-      "auszug": "Neue Vorgaben ab 2027, AC oder DC und erste V2G-Tarife: Wir erklären, welche Wallbox zu welchem E-Auto passt und welche Einschränkungen weiterhin bestehen.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "heise online",
-      "rang": 3,
-      "zitierbar": true
-    },
-    {
-      "titel": "Mobilfunk: Bundesnetzagentur will 5G-Auktion nicht wiederholen",
-      "url": "https://www.heise.de/news/5G-Auktion-Bundesnetzagentur-legt-Entwurf-fuer-rechtskonforme-Vergabe-vor-11565078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "datum": "2026-12-17T18:16",
-      "quelle": "heise online",
-      "kanal": "rss",
-      "auszug": "Wegen Mauscheleien waren die Vergaberegeln der 5G-Auktion von 2019 rechtswidrig. Nun legt die Bundesnetzagentur einen Entwurf vor, wie sie das heilen will.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "heise online",
-      "rang": 3,
-      "zitierbar": true
-    },
-    {
-      "titel": "Vollausbaurecht kommt: Was die TKG-Änderung für Mieter und Netzbetreiber bringt",
-      "url": "https://www.heise.de/meinung/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11565853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "datum": "2026-12-17T15:58",
-      "quelle": "heise online",
-      "kanal": "rss",
-      "auszug": "Der Bundestag hat die TKG-Novelle beschlossen, der Glasfaserausbau könnte nun schneller werden. Richtig so, meint Falk Steiner – doch die Gretchenfrage bleibt.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "heise online",
-      "rang": 3,
-      "zitierbar": false
-    },
-    {
-      "titel": "Bundestag beschließt TKG-Novelle: Vorrang für Funkmasten, Bahn und Glasfaser",
-      "url": "https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "datum": "2026-12-17T14:33",
-      "quelle": "heise online",
-      "kanal": "rss",
-      "auszug": "Das Parlament schärft den TKG-Entwurf nach: Es pocht auf die Kupfer-Glas-Migration, vorrangigen Strom für Funkmasten, Bahn-Pflichten und ein Ausbau-Dashboard.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "heise online",
-      "rang": 3,
-      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Alle genannten Dienste sind (nach aktuellem Stand) kostenlos; das ist ein Hinweis, keine Garantie.",
-      "stelle": "Alle genannten Dienste sind (nach aktuellem Stand) kostenlos; das ist ein Hinweis, keine Garantie.",
-      "beleg": "https://www.heise.de/ratgeber/E-Auto-als-Stromspeicher-Ein-Blick-auf-Wallboxen-fuer-V2G-und-V2H-11488335.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+      "text": "Der Artikel empfiehlt einen Partner-Vergleich für DSL-Tarife, lässt aber den Hinweis auf die von der Bundesnetzagentur regulierten unabhängigen Vergleichsinstrumente im Sektor vermissen.",
+      "stelle": "Die besten Tarife findest du über unseren Partner-Vergleich: Jetzt DSL-Tarife vergleichen",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
     },
     {
-      "typ": "praezision",
-      "text": "Wähle Cloudflare, wenn du maximal schneller surfen willst.",
-      "stelle": "Wähle Cloudflare, wenn du maximal **schneller surfen** willst.",
-      "beleg": "https://www.heise.de/meinung/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11565853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "typ": "praezision",
-      "text": "Die besten kostenlosen DNS-Anbieter im Vergleich",
-      "stelle": "## Die besten kostenlosen DNS-Anbieter im Vergleich",
-      "beleg": "https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "typ": "luecke",
+      "text": "Bei der Kritik an trägen Provider-Servern fehlt der relevante Regulierungsrahmen der Unternehmenspflichten, die von der Aufsichtsbehörde für den Telekommunikationssektor definiert werden.",
+      "stelle": "Dein Anbieter nutzt meist einen trägen Standard-Server für die Adresssuche.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
     }
   ],
   "fehler": [],
   "fassung_sha256": "73a3bc600190f8bd1c5eead5d8889463ed4b989e6e167963607066d82cffc789",
   "text_sha256": "f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

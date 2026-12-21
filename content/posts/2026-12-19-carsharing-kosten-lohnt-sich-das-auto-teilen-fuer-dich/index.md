@@ -59,7 +59,13 @@ faktenfrische_aliases:
   - "2026-12-14-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
   - "2026-12-15-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
   - "2026-12-16-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
-faktencheck: 2026-12-16
+quellen:
+  - id: "Q1"
+    titel: "Carsharing: Antworten zur gemeinsamen Nutzung von Autos"
+    url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein/carsharing-antworten-zur-gemeinsamen-nutzung-von-autos-54001"
+    herausgeber: "Verbraucherzentrale"
+    datum: "2026-10-28"
+faktencheck: 2026-12-21
 ---
 
 Beim Carsharing entstehen Kosten auf der Uhr und auf dem Kilometerzähler. Beim eigenen Auto laufen viele Kosten auch dann weiter, wenn es vor der Tür steht. Ein Vergleich braucht deshalb deinen Fahrkalender.

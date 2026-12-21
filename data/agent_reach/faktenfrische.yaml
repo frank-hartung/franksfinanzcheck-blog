@@ -115,7 +115,7 @@ budget:
   #  Die Heilung ist nicht „weniger messen“: Die Intervalle oben
   #  bleiben unangetastet. Es wird mehr geliefert.
   auto_skalierung: true         # Budget folgt dem Bedarf (unten)
-  hartes_limit_pro_lauf: 27     # Auto-Bedarf 25 + 2 Reserve (NACHMESSUNG 18.12.2026, C45)
+  hartes_limit_pro_lauf: 30     # Auto-Bedarf 28 + 2 Reserve (NACHMESSUNG 21.12.2026, C45/#1279: Budget 28 ist pünktlich, 27 reißt eine Frist)
   #  05.12.2026: 21 → 23. Die frische Regression über den aktuellen Bestand
   #  ergab im Vollrückstand (Stichtag 11.03.2027) einen Bedarf von 21
   #  Prüfungen je Lauf. Das bisherige Limit 21 ließ keine Reserve und brach
