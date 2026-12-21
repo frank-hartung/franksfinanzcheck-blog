@@ -2,11 +2,8 @@
 title: "Notgroschen anlegen: So parkst du dein Geld 2026 klug"
 description: "Den Notgroschen anlegen: Wo parkst du Geld sicher und profitabel? Wir zeigen im Tagesgeld Vergleich, wie du 2026 Zinsen für dein Notfallgeld sicherst."
 kurzantwort: Ein Notgroschen sollte drei bis sechs Monatsausgaben abdecken, um finanzielle Schocks abzufedern. Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition.
-date: 2026-12-16T16:19:41Z
-draft: true
-cadence_wait: true
-cadence_demoted: 2026-12-16T17:09:59Z
-cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-19 – Re-Queue für vollständigen Publish-Gate-Lauf"
+date: 2026-12-21T08:21:12Z
+draft: false
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"

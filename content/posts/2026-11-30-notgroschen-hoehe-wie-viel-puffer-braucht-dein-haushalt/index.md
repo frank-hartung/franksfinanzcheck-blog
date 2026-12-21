@@ -2,11 +2,8 @@
 title: "Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?"
 description: Finde die ideale Notgroschen Höhe für deine Sicherheit. Erfahre, wie groß dein Notfallpolster sein muss und wo du attraktive Tagesgeld zinsen sicherst.
 kurzantwort: Die Basis für die Berechnung bilden deine monatlichen Fixkosten, nicht zwingend dein Nettoeinkommen. Ein stabiles Polster umfasst üblicherweise drei bis sechs volle Monatsausgaben (Modellannahme für einen Durchschnittshaushalt).
-date: 2026-12-16T16:19:41Z
-draft: true
-cadence_wait: true
-cadence_demoted: 2026-12-16T17:09:59Z
-cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-19 – Re-Queue für vollständigen Publish-Gate-Lauf"
+date: 2026-12-21T08:21:12Z
+draft: false
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
