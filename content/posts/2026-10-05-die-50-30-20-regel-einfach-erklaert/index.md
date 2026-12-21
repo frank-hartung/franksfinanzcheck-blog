@@ -156,7 +156,7 @@ Der Hebel bei **Die 50‑30‑20‑Regel einfach erklärt** sitzt nicht im Verzi
 
 **Für deinen nächsten Check:** Ziehe Jahresrechnungen anteilig mit ab, bevor du den freien Betrag verteilst. Ein hoher Kontostand am Monatsanfang ist noch keine Rücklage.
 
-**Weiterlesen:** [Ratgeber Frugalismus](../../pillar/frugalismus/) **Lesetipp:** [Weihnachten Budget planen: Ohne Schulden durch die Feiertage](../../posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/)
+**Weiterlesen:** [Ratgeber Frugalismus](../../pillar/frugalismus/) · [Google-Regeln für Ratgeber](../../posts/2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert/) **Lesetipp:** [Weihnachten Budget planen: Ohne Schulden durch die Feiertage](../../posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/)
 
 - **Rechner:** [Haushaltsbudget: Verteilung sehen, lokal gespeichert](../../werkzeuge/haushaltsbudget/)
 
