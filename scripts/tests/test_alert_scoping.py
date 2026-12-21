@@ -64,6 +64,8 @@ dass die Regeln nicht still zurückgebaut werden:
 Ausführung wie Bestands-Tests:  python3 -m unittest discover -s scripts/tests -v
 """
 import re
+import shutil
+import subprocess
 import sys
 import unittest
 from pathlib import Path
@@ -191,36 +193,50 @@ class ProdScopingAlarm(unittest.TestCase):
         self.assertTrue((REPO / "scripts" / "selftest_runner.py").is_file(),
                         "der im Rat genannte Runner muss existieren")
 
-    def test_wf_0032_1152_web_vitals_messung_hat_eigenes_runbook(self):
-        # WF-0032 / #1152 (22.11.2026): Drei Wochen hintereinander
-        # (02./09./16.11.) riet die Meldung „API-Key abgelaufen, GitHub-
-        # Ausfall, neu starten“. Die Annotationen desselben Laufs sagten:
-        # „Feldmessung nicht durchführbar (Exit 2)“ UND „Laborlauf ohne
-        # verwertbares Ergebnis (Exit 2)“. Zwei voneinander unabhängige
-        # Messungen (Python/urllib und Chromium) fielen im selben Lauf aus –
-        # das kann keine abgelaufene Kennung erklären, und ein
-        # Qualitätsbefund ist es auch nicht: Exit 2 heißt „kein Urteil“.
-        # Der Rat muss daher (a) Exit 1 von Exit 2 unterscheiden, (b) den
-        # gleichzeitigen Laborausfall als Netz-/TLS-Hinweis lesen und
-        # (c) das Secret nur bei HTTP 429 nennen.
+    def test_wf_0032_1152_uebernimmt_die_konkrete_check_annotation(self):
+        # WF-0032 / #1152 (21.12.2026): Der Run annotierte KEINE_FELDDATEN,
+        # doch das offene Issue behauptete weiter einen generischen Messweg-
+        # Ausfall. Der Alert muss die Annotation genau des fehlgeschlagenen
+        # Job-Check-Runs lesen; bei Datenmangel weder API-Key noch Netz raten.
         self.assertIn("const istWebVitals = wfName === 'Web-Vitals-Feldmessung (wöchentlich)';",
                       self.code)
-        m = re.search(r"const runbookKlasse = (.*?);", self.code, re.S)
-        self.assertIsNotNone(m)
-        klassen = re.findall(r"'([a-z-]+)'", m.group(1))
-        self.assertIn("web-vitals-messung", klassen)
-        self.assertEqual(klassen[-1], "allgemein",
-                         "Der Rückfall „allgemein“ muss die letzte Klasse sein")
-        self.assertLess(klassen.index("web-vitals-messung"), klassen.index("allgemein"))
-        # Der Rat nennt die echte Unterscheidung und den echten Nachfahrweg.
-        self.assertIn("Exit 2 ist eine Störung des Messwegs", self.code)
-        self.assertIn("Zwei unabhängige Werkzeuge scheitern nicht gleichzeitig", self.code)
-        self.assertIn("python3 scripts/cwv_feld_wache.py --schreiben", self.code)
-        self.assertIn("keinen KI-Schlüssel", self.code)
-        self.assertIn("KEINE_FELDDATEN", self.code)
-        self.assertIn("Kein Performance-Tuning auf Verdacht", self.code)
-        # Und die im Rat genannten Werkzeuge existieren wirklich.
-        self.assertTrue((REPO / "scripts" / "cwv_feld_wache.py").is_file())
+        self.assertIn("github.rest.checks.listAnnotations", self.code)
+        self.assertIn("check_run_url", self.code)
+        self.assertIn("checks: read", self.raw)
+        self.assertIn("parseWebVitalsAnnotation", self.code)
+        self.assertIn("webVitalsDiagnose.klasse", self.code)
+        self.assertIn("web-vitals-" + "' + webVitalsDiagnose.klasse", self.code)
+        self.assertIn("Diagnose des Feldmesslaufs", self.code)
+        self.assertIn("keine Ursache wird geraten", self.code)
+        # Parser und Verhaltenssimulation sind ausführbare Tests, keine bloßen
+        # Wortlaut-Assertions. Der im Annotationstext enthaltene Klassenname
+        # wird in den Issue-Runbookmarker übernommen.
+        parser = REPO / "scripts" / "alert_web_vitals_diagnose.cjs"
+        parser_test = REPO / "scripts" / "tests" / "alert_web_vitals_diagnose.test.cjs"
+        sim = REPO / "scripts" / "tests" / "sim" / "alert_scoping_sim.mjs"
+        self.assertTrue(parser.is_file())
+        self.assertTrue(parser_test.is_file())
+        sim_text = sim.read_text(encoding="utf-8")
+        self.assertIn("web-vitals-keine-felddaten", sim_text)
+        self.assertIn("KEINE_FELDDATEN", sim_text)
+        # Exit 3 keeps technical monitoring healthy while preserving the
+        # explicit UNGEPRUEFT field state; the resolution comment must not
+        # certify performance when it closes the technical incident.
+        vitals_workflow = (REPO / ".github" / "workflows" /
+                           "web-vitals-woche.yml").read_text(encoding="utf-8")
+        self.assertIn("3)", vitals_workflow)
+        self.assertIn("KEIN grünes CWV-Urteil", vitals_workflow)
+        self.assertIn("bleibt UNGEPRUEFT", vitals_workflow)
+        self.assertIn("kein technischer Incident", vitals_workflow)
+        resolver = (REPO / ".github" / "workflows" /
+                    "alert-on-failure.yml").read_text(encoding="utf-8")
+        self.assertIn("technische Web-Vitals-Messlauf ist wieder ausführbar", resolver)
+        self.assertIn("nicht die Performancequalität", resolver)
+        self.assertIn('if [ "$WF_NAME" = "Web-Vitals-Feldmessung (wöchentlich)" ]', resolver)
+        self.assertIn("check_run_url", resolver)
+        self.assertIn("/check-runs/${CHECK_ID}/annotations", resolver)
+        self.assertIn("KEINE_FELDDATEN|TEILWEISE_FELDDATEN", resolver)
+        self.assertIn("bleibt offen: technischer Lauf erfolgreich", resolver)
 
     def test_wf_d0c9_1248_design_budget_hat_eigenes_runbook(self):
         # WF-D0C9 / #1248 (22.11.2026): Die Meldung riet zu API-Schlüsseln,
@@ -483,6 +499,15 @@ class ProdScopingAlarm(unittest.TestCase):
         self.assertIn("kein generisches auto-report-Duplikat", self.code)
         self.assertIn("fail-open", self.code)
 
+    def test_web_vitals_annotation_parser_unit_tests(self):
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("Node fehlt lokal; der GitHub-Runner führt die Verhaltenssimulation aus")
+        testdatei = REPO / "scripts" / "tests" / "alert_web_vitals_diagnose.test.cjs"
+        proc = subprocess.run([node, "--test", str(testdatei)], cwd=REPO,
+                              capture_output=True, text=True, timeout=30)
+        self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+
     def test_timeout_ist_echter_produktionsfehler(self):
         # GitHub unterscheidet `timed_out` von `failure`. Ohne diese explizite
         # Conclusion würde ein festgefahrener Produktionslauf trotz rotem
@@ -674,6 +699,7 @@ class VerhaltensSimulation(unittest.TestCase):
             # an genau diesen zwei echten Kanälen.
             identitaeten = {name: ident_modul.identitaet(name)
                             for name in ("Layout-AI", "Content-Engine v2",
+                                         "Web-Vitals-Feldmessung (wöchentlich)",
                                          "Kadenz-Endkontrolle (Mo/Mi/Fr – 2–3 LIVE erzwingen)",
                                          "E2E-Tests (Playwright)", "Deploy auf GitHub Pages",
                                          "Blog-Gesundheits-Check (täglich)",
@@ -710,7 +736,8 @@ class VerhaltensSimulation(unittest.TestCase):
                                          boeser_name)}
             json.dump(identitaeten, idf, ensure_ascii=False)
             ident_pfad = idf.name
-        umgebung = dict(os.environ, ALARM_IDENTITAET=ident_pfad)
+        umgebung = dict(os.environ, ALARM_IDENTITAET=ident_pfad,
+                        GITHUB_WORKSPACE=str(REPO))
         try:
             proc = subprocess.run([node, str(harness), tmp_path],
                                   capture_output=True, text=True, timeout=120,

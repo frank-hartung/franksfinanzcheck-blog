@@ -47,7 +47,7 @@ if (!scriptPath) {
 }
 const raw = fs.readFileSync(scriptPath, 'utf8');
 
-function makeCtx({ branch, event, conclusion, workflowName = 'Layout-AI', runId = 42, attempt = 1, jobs = null, jobsFail = false, updateFail = false, openIssues = [], freshRun = null, freshFail = false }) {
+function makeCtx({ branch, event, conclusion, workflowName = 'Layout-AI', runId = 42, attempt = 1, jobs = null, jobsFail = false, annotations = [], annotationsFail = false, updateFail = false, openIssues = [], freshRun = null, freshFail = false }) {
   const created = [];
   const updated = [];
   const github = {
@@ -57,9 +57,16 @@ function makeCtx({ branch, event, conclusion, workflowName = 'Layout-AI', runId 
         return jobs || [];
       }
       if (method === 'LIST_ISSUES') return openIssues;
+      if (method === 'LIST_ANNOTATIONS') {
+        if (annotationsFail) throw new Error('API down (listAnnotations)');
+        return annotations;
+      }
       throw new Error('unexpected paginate ' + method);
     },
     rest: {
+      checks: {
+        listAnnotations: 'LIST_ANNOTATIONS',
+      },
       actions: {
         listJobsForWorkflowRun: 'LIST_JOBS',
         // Das Produktionsskript lädt den Abschlusszustand LIVE nach (Phantom-
@@ -1314,6 +1321,31 @@ await run('#1389: bestehender allgemeiner Rat wird nachgeführt',
       created_at: '2026-09-20T00:00:00Z', labels: [{ name: 'auto-report' }] }] },
   false, [], { anzahl: 1, nummer: 1389, imBody: ['<!-- alert-runbook: health-kadenz -->'],
                nichtImBody: ['API-Key abgelaufen'] });
+
+// WF-0032 / #1152: Die Issue-Meldung muss die echte Check-Annotation lesen.
+// Im Produktionslauf vom 21.12. CrUX antwortete für alle Ziele, aber hatte
+// keine Felddaten. Der alte statische Rat behauptete pauschal „Messweg kaputt“.
+const webVitalsName = 'Web-Vitals-Feldmessung (wöchentlich)';
+const webVitalsIdentity = IDENTITIES[webVitalsName];
+await run('#1152: KEINE_FELDDATEN wird belegt statt als Messweg-Ausfall fehlgedeutet',
+  { workflowName: webVitalsName, branch: 'main', event: 'workflow_dispatch', conclusion: 'failure',
+    jobs: [{ id: 1152, name: 'Felddaten (CrUX) + Labor (Lighthouse)', conclusion: 'failure',
+      check_run_url: 'https://api.github.com/repos/frank-hartung/franksfinanzcheck-blog/check-runs/9001152',
+      html_url: 'https://x/jobs/1152',
+      steps: [{ name: 'Urteil (Felddaten entscheiden, Labor warnt)', conclusion: 'failure' }] }],
+    annotations: [{ annotation_level: 'failure', message:
+      'Feldmessung: KEINE_FELDDATEN – Alle Ziele antworteten, aber CrUX liefert für keines Felddaten (zu wenig Traffic im 28-Tage-Fenster). Nächster Schritt: Kein Performance-Problem der Seite. Handlung: Reichweite/Zielliste prüfen oder die Datenlage als offen führen – ein grünes Urteil gibt es ohne Felddaten nicht.' }],
+    openIssues: [{ number: 1152, title: 'Wartung',
+      body: webVitalsIdentity.marker + '\\n<!-- alert-runbook: web-vitals-messung -->',
+      created_at: '2026-09-20T00:00:00Z', updated_at: '2026-09-21T17:17:23Z',
+      labels: [{ name: 'auto-report' }] }] },
+  false, [], { anzahl: 1, nummer: 1152,
+    imBody: ['<!-- alert-runbook: web-vitals-keine-felddaten -->',
+      '### Diagnose des Feldmesslaufs', '**Klasse:** `KEINE_FELDDATEN`',
+      'Alle Ziele antworteten', 'Kein Performance-Problem der Seite',
+      'ohne Felddaten bleibt das Urteil bewusst offen'],
+    nichtImBody: ['Feldmessung nicht durchführbar', 'Messweg ist kaputt',
+      'API-Key abgelaufen', 'DROSSELUNG'] });
 
 console.log(failed === 0
   ? `\n✅ SIMULATION: alle ${count} Szenarien korrekt`

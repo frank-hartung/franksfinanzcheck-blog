@@ -302,13 +302,18 @@ Stellschraube für den Herausgeber, kein Fehler der Messung. Der Test
 `AusfallToleranzTest` vergleicht seit der Nachmessung unten dieselbe
 Bestandslage mit und ohne Ausfall. Die Gegenprobe mit Vorlauf 7 bleibt bestehen.
 
-**Nachmessung 20.12.2026 (176 Artikel):** Im aktuellen Bestand zählt die
-Simulation acht bereits vorhandene Intervalllücken auch ohne Ausfall. Mit
-Sockel 12 steigt dieser Wert bei einem 7-Tage-Ausfall ab Tag 3 auf zehn;
-Sockel 13 hält die Ausfall-Simulation für Starttage 3, 10 und 20 jeweils auf
-dem No-Ausfall-Stand. Die Zusage lautet damit „keine zusätzlichen Lücken durch
-den simulierten Ausfall“, nicht „der laufende Bestandsrückstand ist null“.
-Fachintervalle und Nachholfristen bleiben unverändert.
+**Nachmessung 21.12.2026 (176 Artikel):** Im Bestand ohne Ausfall gibt es
+keine durch das Simulationsfenster zusätzlich erzeugte Fristverletzung. Mit
+Sockel 13 erzeugt ein 7-Tage-Ausfall ab Tag 3 eine zusätzliche YMYL-Fristlücke;
+Sockel 14 hält die Starts 3, 10 und 20 auf dem jeweiligen No-Ausfall-Stand.
+Die Zusage lautet „keine zusätzlichen Lücken durch den simulierten Ausfall“;
+die reale Providerverfügbarkeit ist damit nicht bewiesen. Fachintervalle und
+Nachholfristen bleiben unverändert.
+
+Die Messung vom 20.12.2026 dokumentiert den Vorzustand: Dort gab es acht
+bereits bestehende Lücken; Sockel 13 hielt damals die simulierten Ausfälle auf
+dem No-Ausfall-Stand. Die geänderte Bestandslage vom Folgetag erfordert Sockel
+14 für dieselbe Zusage.
 
 ### Nachzug 30.10.2026: Kalender statt Wochenmittel (#912)
 
