@@ -368,6 +368,21 @@ class InfrastrukturUndBotschutzTests(unittest.TestCase):
 
     @patch('crawler.public_host', return_value=True)
     @patch('crawler.time.sleep')
+    def test_start_nur_404_ist_blockiert_und_kein_gruener_lauf(self, _sleep, _public):
+        """Semantik-Festschreibung (21.12.2026): eine nur mit 404 antwortende
+        Start-URL ist ein blockierter Messweg, kein Befund-Gruen. Die Meldung
+        sagt deshalb bewusst nur: „keine einzige Antwort unter HTTP 400“ – ob
+        CDN-Schutz oder tote Domain, zeigt die Statusliste im Artefakt."""
+        def fake_fetch(_opener, url, _timeout=12, **_kwargs):
+            return response(url, 'Not Found', status=404)
+        with patch('crawler.fetch', side_effect=fake_fetch):
+            result = crawl('https://example.com/', max_pages=5, delay=0.2, retries=0)
+        self.assertTrue(result['blocked'])
+        self.assertEqual(result['block_reason'], 'kein Messergebnis')
+        self.assertEqual(result['bot_challenges'], 0)
+
+    @patch('crawler.public_host', return_value=True)
+    @patch('crawler.time.sleep')
     def test_ohne_einzige_antwort_ist_der_lauf_blockiert(self, _sleep, _public):
         """Ein Lauf ohne Messung darf nicht grün aussehen (sonst schließt er seinen Alarm selbst)."""
         def fake_fetch(_opener, url, _timeout=12, **_kwargs):

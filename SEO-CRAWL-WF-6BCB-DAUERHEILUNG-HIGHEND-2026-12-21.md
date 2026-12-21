@@ -132,7 +132,7 @@ aus #761, #780, #925, #1244 und #1152.
 
 | Prüfung | Ergebnis |
 |---|---|
-| `python3 -m unittest discover -s tools/seo-spider -p 'test_*.py'` | **26 Tests, OK** (8 neue) |
+| `python3 -m unittest discover -s tools/seo-spider -p 'test_*.py'` | **27 Tests, OK** (9 neue) |
 | `python3 scripts/seo_spider.py --selftest` | OK (Bilanz, Fehlerherkunft, Exit-Entscheidung, Zusammenfassung) |
 | `node --test scripts/tests/alert_seo_crawl_diagnose.test.cjs` | **7 Tests, pass** |
 | `python3 -m unittest scripts.tests.test_alert_scoping` | **36 Tests, OK** (inkl. `alert_scoping_sim.mjs`, 4 neue #1399-Szenarien) |
@@ -140,7 +140,7 @@ aus #761, #780, #925, #1244 und #1152.
 | `python3 scripts/skript_syntax_wache.py` | grün (804 Dateien) |
 | `python3 scripts/wachen_vertrag.py` | 436 Skripte, 0 Funde |
 | `python3 scripts/skills_vertrag.py` | 91 Skills, 0 Befunde |
-| Live-Lauf auf dem Zweig (`workflow_dispatch`, Run 50891438043) | siehe Abschnitt 6 |
+| Live-Läufe auf dem Zweig (`workflow_dispatch`) | Runs `50891438043` und `50892011295` **grün** – 0 HTTP-Fehler, 21 CDN-Verweise belegt, Wochenvergleich gegen `50635393730` geladen |
 
 Die Verträge sind nicht nur Wortlaut-Assertions: `test_seo_spider_alarmvertrag.py`
 erzeugt die Annotationen **aus der echten Ausgabe** des Spiders und schiebt sie
@@ -163,6 +163,10 @@ durch den **echten** Parser. Driftet einer der beiden Texte, fällt der Test.
    „Long title“ auf den Paginierungsseiten `/page/N/`, „Wide meta description“
    auf `/suche/` und `/newsletter/präferenzen/`, „Noindex/Nofollow“ auf
    Funktionsseiten. Diese gehören in die Redaktion, nicht in den Crawl-Alarm.
-5. **Temporäre Diagnose-Hilfsmittel** (`diagnose-seo-spider-tmp.yml`,
-   `scripts/_wf6bcb_*_tmp.py`) werden vor dem Merge entfernt; der Dauerweg ist
-   jetzt der Wochenlauf selbst.
+5. **Temporäre Diagnose-Hilfsmittel sind entfernt** (`diagnose-seo-spider-tmp.yml`,
+   `scripts/_wf6bcb_*_tmp.py`); der Dauerweg ist jetzt der Wochenlauf selbst.
+6. **Verdrahtung der Tests:** `npm run test:seo:spider` prüft jetzt zusätzlich den
+   Parser-Selbsttest (`node --test scripts/tests/alert_seo_crawl_diagnose.test.cjs`)
+   und `python3 scripts/seo_spider.py --selftest`; `npm run test:sicherheit` und die
+   Pfadfilter der Sicherheits-Wache enthalten `test_seo_spider_alarmvertrag.py`,
+   `scripts/alert_seo_crawl_diagnose.cjs`, `scripts/seo_spider.py` und den Wochenlauf.
