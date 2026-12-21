@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T10:45:23Z",
+  "generated_at": "2026-12-21T12:53:39Z",
   "modus": "apply",
   "status": "nichts-zu-heilen",
-  "basis_commit": "811a4d5a75362dd6fd3934e84d190fb380b60ec6",
+  "basis_commit": "161bd44acb042fdb501dbac50aa0c515b39167a2",
   "baseline_blocker": [
     [
       "2026-08-10-dsl-wechselbonus-sichern",
@@ -31,11 +31,11 @@
     ],
     [
       "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
-      "F1-faktenfrische"
+      "F4-fachbefund"
     ],
     [
       "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
-      "F1-faktenfrische"
+      "F4-fachbefund"
     ],
     [
       "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
@@ -55,15 +55,7 @@
     ],
     [
       "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
-      "F1-faktenfrische"
-    ],
-    [
-      "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
       "F4-fachbefund"
-    ],
-    [
-      "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
-      "F1-faktenfrische"
     ],
     [
       "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
@@ -71,11 +63,11 @@
     ],
     [
       "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
-      "F1-faktenfrische"
+      "F4-fachbefund"
     ],
     [
-      "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
-      "F4-fachbefund"
+      "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
+      "F1-faktenfrische"
     ],
     [
       "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
@@ -84,6 +76,14 @@
     [
       "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster",
       "F4-fachbefund"
+    ],
+    [
+      "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
+      "F1-faktenfrische"
+    ],
+    [
+      "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
+      "F1-faktenfrische"
     ],
     [
       "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
@@ -167,10 +167,6 @@
     ],
     [
       "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
-      "F1-faktenfrische"
-    ],
-    [
-      "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
       "F4-fachbefund"
     ],
     [
@@ -225,9 +221,9 @@
     "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet": "0f3eede152dd3e89d90fa112a6a4dd0f59ab0cd76af48da5911fa1d09d65a665",
     "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden": "8de473b062675d422179aeb1e7619c1cf621a440cc434e2fabb77b37cbbfb254",
     "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause": "c88314fe9a44ce2b5abdc912a5c8acdbc620983f369a8352f72b3167802a471b",
-    "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": "1c7d4cc0740c766d5aa947e659cdd819ded4fee3121edae61cd8d28d3d94f568",
+    "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": "5d94b68d248459a2c809df2c74f72a51c715f3e73f2c9786c82a2bb97892b146",
     "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": "8efeac7446dfe392b98c2c9cc4b462f6ee563ca36e40dd4cffc4843a16d7a7a2",
-    "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": "c1d2f25e505b20fa7da7e82307f1bca43a1f576f856308fc400ef695e66245d4",
+    "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": "ef43e6d6743b64626df88f6e0234689063f9954533b4040f5d3a9095eace4acb",
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": "b55c1cbf46cac8f0c1af76da8dc351850f11dd636718a5d3a3b192eb991508bf",
     "2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet": "7290c7fcc8189c121ac6cb0f367b555688b71717304bc020f6292c1df217be8c",
     "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": "32f75d7a183b43120f4a50afe00b3ae3ec21e402334b59b13ac221dc406c81e8",
@@ -238,11 +234,11 @@
     "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": "5b07db18d71740a0ccb4a61e0729d00e244531b02f8a5d94a605cdae25dd6e25",
     "2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte": "8e1ded769f1f26ddc9bd942721b443c497cdb78c4987c5d2cb60a74029228b5e",
     "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen": "d39b4ff7abde6548ec6358ac3766fc7c862d020a4d8f74ebdba2f12d418940ab",
-    "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": "0283c8093db26f3dbb76b4e5f48cae824553da847979efc9fae335392c34a7f2",
+    "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": "ef90a5a63692990bd95445f6fa203835bcd136bb648e7dbb970b0b8ab03f0149",
     "2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt": "8cc90b94b915d17bb61af36c36a7cf82ab3bdecb938b4a797ba1e9aa8aee22cd",
-    "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": "6745cad7b490f4bccf2378802253b7acfdf2be536e66325b8a060ebfd2ae0d08",
+    "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": "65b6f77359abc0cead504d708ba73c0055f671b929bccbabfeb12c6c8400e9fc",
     "2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen": "f673ae7cdbca857f7cc24c6ac317fb0e2c4336d896c8c50180f9ca63df33fd42",
-    "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": "ad9c5b8dc62c939a4a89edf395ef584b35de482edf56de3aa40044abdfda8c50",
+    "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": "bfde4a44786ea762085d29cb77805e7ad1e2700fcd03c8a592269667f87ebf10",
     "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler": "23f432c51f2faf71fb6811c886b370e5751ba04259d2082e726805d06555f3b9",
     "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": "acdeee648743b49bb86ff443222a5f1ce357bc3ee1a2d57e684a10369bf355e4",
     "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": "c0e06a8d9a0a55b8af73f7805aa44ae2b64abf536a134a2cb6e0a63f3f412bae",
@@ -258,12 +254,13 @@
     "2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert": "1a10d28b2299b364768d5e2d0517ff28b970f33fa6c2f56e75d67c4417b66ecf",
     "2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich": "be5d0463270f6d982f9850fd4597b50cfa45cce9cd067fc49873e49240ed1c76",
     "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": "97b2551d367235718b24b47325fb9098a4fd788760c6f162b8ffcb254f76938e",
-    "2026-09-30-grosseinkauf-und-vorrat-wann-bevorraten-sich-rechnet": "4856cd8eed058c2f47f35ae72b5b0e005c99d5c124cc3ea9e48c1ebad27b5ae8",
+    "2026-09-30-grosseinkauf-und-vorrat-wann-bevorraten-sich-rechnet": "145665da3a8c16026b18e679c7275c61b6462d4914f7326b48a335f9c23d2c41",
     "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": "a664eae59bfa7837a2a8162feb7b21a804ead1311cdde16e82a4c90184e66fd3",
     "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": "b4a70682425c8a073f601789f90b2cc9b7c2186ba0a8b1bbe8ca0920bd0986c0",
     "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss": "37402e23217c2595922ea32ebd717a437eab74945ab5e44cb2ddd89ea8150d19",
     "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": "e629420026674a5c492cbeb99b591e2902c817763cfa4f4c113de6b4ffcd5e24",
     "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest": "8f63ea12aa2fcb91e466dbd1923f30d893492bfd2ceb6c92a9df3d4aa6295b1a",
+    "2026-10-05-die-50-30-20-regel-einfach-erklaert": "dacf539743e82d60fbd52a143599d3c704a75a20da7ea660151eafab716de7c9",
     "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": "fe8a66792a3da3ec7fe4dbf8809ab90aa582a07f716b189e78638704ded96be1",
     "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": "f6df0b9c2f02eba2bb6e5999e21ff71eb0015afac91025209f3413b40f064493",
     "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": "2609251a29db5c2aa01215765f3ccaa0bec54374b32bd8f0adcbedce35f2bc5b",
@@ -285,7 +282,7 @@
     "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": "d07a7ae362dbd3a6a8c720c675f5fa55c1e93e7347b63bf2fbe37367009e05ae",
     "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen": "1b3cc5bca0062de5d9787d6842eb769170e3fd8a4777da901509db1c39321ea4",
     "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": "cfd4a4664c77661b363a9e564397ff8b10e6549b8fba6c80d364c7fcaa1b3be9",
-    "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": "21b2569c2b719b8a887cd2e948d27c8e54d4bc30ec4629112a54ab45debdabd8",
+    "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": "5aaf7a65e9f8725a1ca96be537d0e4a96f09b576b4014ab219c6aeafcf01ddfe",
     "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": "7110b0ee5395d815cd40df4dbee5343b9f3e56910693ccc12869a02123c44202",
     "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": "393655a922862d1cd937a243023ee3084bfbeda55f57ce8d2d086321f5dcd2fd",
     "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": "835ef6ba0c109f1185e6b3957435187d64a0728081ecf379f960c7f9cfb522bc",
@@ -298,11 +295,12 @@
     "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst": "9857490dda317b6186fd0ffedddf8b5277cd4d3ef87479d4dc85928b3d0e482b",
     "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom": "b28b7699a1264a5c7b88b7c9b824e3b9939104db1ee6f22d9fcdd99f8c675f4c",
     "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung": "3c64841aee1c607f1367be27038829f7482b4830dfaf1401888cc52b4d96092a",
-    "2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst": "dd47a305ffdfa9c89b3520b8c8508ed7a55314ed6b6fb2cee31fd9f75e6cae7d",
+    "2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst": "3ea1e20d3f037c5e79f47bd262d915385d540b91e5c255e220ee2860f359ab7c",
     "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": "d32188b7c3e7c9696b0f59ff275b5b04857dce0fc43cd2f0bbf1e36595e71e7e",
     "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": "9674e12b4dda677e7ec9696af0cfff5cbd008054611452c3e5fe765598207dd3",
     "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": "371b21a2f53f7f3c4e40ed93d595cf0566d90084e5c483c75b69bae9f216311e",
-    "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": "6520d1c0360e38b9dbddb6d702286789b2c81ca2b8d0f25cd5d3da44808cecf1"
+    "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": "6520d1c0360e38b9dbddb6d702286789b2c81ca2b8d0f25cd5d3da44808cecf1",
+    "2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich": "f66d5d5122dee4322faf0b795a091c680bc68cd1b4618885a6d1057580fd7bfd"
   },
   "artikel": [],
   "uebergaben": [
@@ -352,14 +350,14 @@
       "slug": "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
-        "F1-faktenfrische"
+        "F4-fachbefund"
       ]
     },
     {
       "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
-        "F1-faktenfrische"
+        "F4-fachbefund"
       ]
     },
     {
@@ -394,7 +392,6 @@
       "slug": "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
-        "F1-faktenfrische",
         "F4-fachbefund"
       ]
     },
@@ -402,7 +399,6 @@
       "slug": "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
-        "F1-faktenfrische",
         "F4-fachbefund"
       ]
     },
@@ -410,8 +406,14 @@
       "slug": "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
-        "F1-faktenfrische",
         "F4-fachbefund"
+      ]
+    },
+    {
+      "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
+      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "checks": [
+        "F1-faktenfrische"
       ]
     },
     {
@@ -426,6 +428,20 @@
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
         "F4-fachbefund"
+      ]
+    },
+    {
+      "slug": "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
+      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "checks": [
+        "F1-faktenfrische"
+      ]
+    },
+    {
+      "slug": "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
+      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "checks": [
+        "F1-faktenfrische"
       ]
     },
     {
@@ -572,7 +588,6 @@
       "slug": "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
-        "F1-faktenfrische",
         "F4-fachbefund"
       ]
     },
