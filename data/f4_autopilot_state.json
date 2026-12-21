@@ -130,8 +130,8 @@
    "fassung": "e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
    "slug": "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
-   "versuche": 1,
-   "zuletzt": "2026-12-09"
+   "versuche": 2,
+   "zuletzt": "2026-12-21"
   },
   "955e7ce750cd60cbfb4c": {
    "fassung": "53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81",
@@ -160,6 +160,13 @@
    "slug": "2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check",
    "versuche": 1,
    "zuletzt": "2026-12-17"
+  },
+  "a7f176cd717ab6a050fb": {
+   "fassung": "2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+   "versuche": 1,
+   "zuletzt": "2026-12-21"
   },
   "a7f69a854430d62a4a3e": {
    "fassung": "c6e1d9fa3d2b05d1278aca6144a3badafff9669c8426d4cdad24de916804ba1f",
@@ -196,6 +203,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-07"
   },
+  "cbd93fd6504f85007c4d": {
+   "fassung": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
+   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
+   "slug": "2026-12-18-finanzielle-freiheit",
+   "versuche": 1,
+   "zuletzt": "2026-12-21"
+  },
   "cf60024b74a5e86b50c0": {
    "fassung": "cfbf6627270f9f59b03455841b0e91992961b303854e40e276472fdf8ea5145b",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
@@ -211,11 +225,11 @@
    "zuletzt": "2026-12-13"
   },
   "dd9245f7160375cc5390": {
-   "fassung": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
+   "fassung": "419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb",
    "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
    "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
    "versuche": 1,
-   "zuletzt": "2026-12-17"
+   "zuletzt": "2026-12-21"
   },
   "e7c56c7e5d7324a7324d": {
    "fassung": "1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829",
@@ -233,15 +247,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-19",
+  "am": "2026-12-21",
   "artikel_geaendert": 1,
-  "erledigt": 20,
-  "geprueft": 575,
-  "korrigiert": 3,
-  "offen": 551,
-  "offen_nachher": 578,
-  "offen_vorher": 601,
-  "unklar": 1
+  "erledigt": 28,
+  "geprueft": 593,
+  "korrigiert": 2,
+  "offen": 559,
+  "offen_nachher": 589,
+  "offen_vorher": 619,
+  "unklar": 4
  },
  "schema": 1
 }

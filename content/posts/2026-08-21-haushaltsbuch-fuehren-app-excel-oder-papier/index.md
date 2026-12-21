@@ -40,7 +40,7 @@ quellen:
     url: "https://www.bafin.de/DE/Verbraucher/Bank/Girokonto/girokonto_node.html"
     herausgeber: "BaFin"
     datum: "2025-11-08"
-faktencheck: 2026-11-04
+faktencheck: 2026-12-21
 ---
 
 Auf dem Kontoauszug siehst du, was schon abgebucht wurde. Ein Haushaltsbuch zeigt dir zusätzlich, was noch kommt: die jährliche Versicherung, den Wocheneinkauf und die nächste Stromrechnung.
