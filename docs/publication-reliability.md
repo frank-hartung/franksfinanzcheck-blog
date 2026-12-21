@@ -676,3 +676,9 @@ ist ein Infrastruktur-Hinweis, kein Auslieferungsdefizit mehr.
   misst der Fallback direkt und warnt – gewollt, damit der Auftrag sichtbar
   bleibt. Die Regel ist bewusst schmal (nur Watcher-Kennung, nur Sitemap-
   Pfad); sie lockert keinen Bot-Schutz für die übrige Fläche.
+
+**Verifikation (21.12.2026, #1653):** `publication_check.py --selftest` grün
+(inkl. Fallback-Fälle); komplette Governance-Kette lokal reproduziert
+(`selftest_runner.py`: 313 Wachen + 626 Uhr-Proben grün) – der im PR-Gate
+rot gemeldete Rollen-Katalog war Bestandsdrift des Tages (zwei neue
+Live-Seiten), kein Defekt der Änderung.
