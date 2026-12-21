@@ -15,6 +15,13 @@
    passt: `.claude/skills/ff-*/SKILL.md`, plus dessen `references/` nach
    Bedarf. Nicht alle Skills lesen.
 
+> **Minimalismus (`ponytail`):** Bei Umsetzungen zuerst
+> `.claude/skills/ponytail/SKILL.md` lesen und dessen Leiter anwenden
+> (vorhanden → Standardbibliothek/nativ → installiert → erst dann minimal
+> neu; kleiner Test, wenn Logik entsteht). Die harten Regeln in §3 und
+> `CLAUDE.md` gehen immer vor – gekürzt wird nie Validierung, Sicherheit
+> oder Barrierefreiheit.
+
 ## 2. Gezielt suchen, nicht das ganze Repo laden
 
 Beginne im Pfad oder Ordner der Aufgabe (z. B. `content/`, `layouts/`,

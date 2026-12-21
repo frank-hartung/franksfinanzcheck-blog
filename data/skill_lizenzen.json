@@ -8,12 +8,14 @@
     "Leonxlnx/taste-skill": "https://github.com/Leonxlnx/taste-skill/blob/main/LICENSE",
     "Panniantong/Agent-Reach": "https://github.com/Panniantong/Agent-Reach/blob/main/LICENSE",
     "emilkowalski/skills": "https://github.com/emilkowalski/skills/blob/main/LICENSE",
-    "charlie947/social-media-skills": "https://github.com/charlie947/social-media-skills/blob/main/LICENSE"
+    "charlie947/social-media-skills": "https://github.com/charlie947/social-media-skills/blob/main/LICENSE",
+    "DietrichGebert/ponytail": "https://github.com/DietrichGebert/ponytail/blob/main/LICENSE"
   },
   "notiz": {
     "anthropics/skills": "Das Upstream-Repo trägt zusätzlich THIRD_PARTY_NOTICES.md in der Root; die drei hier genutzten Skills (frontend-design, skill-creator, webapp-testing) bringen je eine eigene LICENSE.txt (Apache-2.0) mit, die unverändert kopiert ist.",
     "pbakaus/impeccable": "Apache-2.0 verlangt die Weitergabe eines vorhandenen NOTICE (§4(d)) – deshalb liegt NOTICE.md neben LICENSE.txt.",
-    "charlie947/social-media-skills": "17 Skills, alle MIT (Copyright (c) 2026 Charlie Hills), Lizenztext je Ordner kopiert. Inhaltlich LinkedIn-Handwerk (Post, Hook, Score, Karussell, Profil) – die Anlage ist Text- und Ideenhandwerk: keine Apify-, Gemini- oder Notion-Aufrufe, keine neuen Secrets (D20/T1, ff-ki-automation), keine Messung (Fremdmessung-Sperre)."
+    "charlie947/social-media-skills": "17 Skills, alle MIT (Copyright (c) 2026 Charlie Hills), Lizenztext je Ordner kopiert. Inhaltlich LinkedIn-Handwerk (Post, Hook, Score, Karussell, Profil) – die Anlage ist Text- und Ideenhandwerk: keine Apify-, Gemini- oder Notion-Aufrufe, keine neuen Secrets (D20/T1, ff-ki-automation), keine Messung (Fremdmessung-Sperre).",
+    "DietrichGebert/ponytail": "Nur skills/ponytail/SKILL.md vendored (Minimalismus-Leiter: Bestand, Stdlib/nativ, installierte Abhaengigkeit, erst dann minimal neu); Plugin-Hooks/Commands des Upstreams werden nicht mituebernommen. Lizenztext liegt als LICENSE.txt neben dem SKILL.md; kein NOTICE noetig (MIT). Harte Repo-Regeln (CLAUDE.md/Gates) gehen vor."
   },
   "skills": {
     "ab-testing": {
@@ -175,6 +177,10 @@
     },
     "onboarding": {
       "quelle": "coreyhaines31/marketingskills",
+      "lizenz": "MIT"
+    },
+    "ponytail": {
+      "quelle": "DietrichGebert/ponytail",
       "lizenz": "MIT"
     },
     "popups": {
