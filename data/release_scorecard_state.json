@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T14:48:49Z",
+  "generated_at": "2026-12-21T17:51:36Z",
   "modus": "kandidaten",
-  "commit": "9bc95e44b2b3bea41bd8578bb349825e961f50f4",
+  "commit": "2ec9c00f82434bac54fe4b26127f66b6839217ff",
   "kapazitaet": {
     "stichtag": "2026-12-21",
     "basis": "2026-12-21",
@@ -618,7 +618,7 @@
       ]
     },
     "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": {
-      "sha256": "8efeac7446dfe392b98c2c9cc4b462f6ee563ca36e40dd4cffc4843a16d7a7a2",
+      "sha256": "eb1d5886e5facac9296a08a217ef302df0b4620bf1b144135a45dfacd7fe696f",
       "urteil": "warnung",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -632,13 +632,13 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-29",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
           "wirkung": "warnung",
-          "detail": "Zeichenlänge ueber-optimum (18337 Zeichen, Optimum 12.000–18.000)"
+          "detail": "Zeichenlänge ueber-optimum (18450 Zeichen, Optimum 12.000–18.000)"
         }
       ]
     },
@@ -1480,31 +1480,6 @@
       "siegel_drift": "unverändert",
       "checks": []
     },
-    "2026-10-05-die-50-30-20-regel-einfach-erklaert": {
-      "sha256": "dacf539743e82d60fbd52a143599d3c704a75a20da7ea660151eafab716de7c9",
-      "urteil": "warnung",
-      "risikoklasse": "standard",
-      "dimensionen": {
-        "technik": "warnung",
-        "quellen": "bestanden",
-        "faktenalter": "bestanden",
-        "affiliate": "bestanden",
-        "redundanz": "bestanden",
-        "ymyl": "bestanden",
-        "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
-      },
-      "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "T1w-zeichenlaenge-optimum",
-          "dimension": "technik",
-          "wirkung": "warnung",
-          "detail": "Zeichenlänge unter-optimum (10955 Zeichen, Optimum 12.000–18.000)"
-        }
-      ]
-    },
     "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": {
       "sha256": "fe8a66792a3da3ec7fe4dbf8809ab90aa582a07f716b189e78638704ded96be1",
       "urteil": "blockiert",
@@ -1529,24 +1504,6 @@
           "detail": "a67440a0785b3016ff83 (praezision): Ein Wechsel ist heute meist in wenigen Wochen erledigt.; c92de62eaad3f27928c1 (luecke): Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kannst du mit einem Monat Vorlauf aussteigen."
         }
       ]
-    },
-    "2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert": {
-      "sha256": "e577d1a2a5ebd6b10646edaf4f37c59d9567c8db7063f355f41c7b5af1cb72e3",
-      "urteil": "freigabe-reif",
-      "risikoklasse": "standard",
-      "dimensionen": {
-        "technik": "bestanden",
-        "quellen": "bestanden",
-        "faktenalter": "bestanden",
-        "affiliate": "bestanden",
-        "redundanz": "bestanden",
-        "ymyl": "bestanden",
-        "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
-      },
-      "naechste_pruefung": "2027-01-06",
-      "siegel_drift": "neu versiegelt",
-      "checks": []
     },
     "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": {
       "sha256": "f6df0b9c2f02eba2bb6e5999e21ff71eb0015afac91025209f3413b40f064493",
@@ -2093,7 +2050,7 @@
       ]
     },
     "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": {
-      "sha256": "6aac424a739b40d591d5e98a953fbd7d17ef3cc445f7181e0fbf5695e6c60afd",
+      "sha256": "7188c15d12d99e988b8716005628f52b3998897af6abafb1fcc563f6049750e0",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2107,7 +2064,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-02",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2119,7 +2076,7 @@
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
           "wirkung": "warnung",
-          "detail": "Zeichenlänge ueber-optimum (18236 Zeichen, Optimum 12.000–18.000)"
+          "detail": "Zeichenlänge ueber-optimum (18349 Zeichen, Optimum 12.000–18.000)"
         }
       ]
     },
@@ -2295,7 +2252,7 @@
       "checks": []
     },
     "2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst": {
-      "sha256": "3ea1e20d3f037c5e79f47bd262d915385d540b91e5c255e220ee2860f359ab7c",
+      "sha256": "78bd839081899f21cddee0f40c076e7a35c568db7db2f7051a5039db7ebb6cce",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2309,7 +2266,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-11",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": {
@@ -2414,6 +2371,24 @@
       },
       "naechste_pruefung": "2027-03-21",
       "siegel_drift": "unverändert",
+      "checks": []
+    },
+    "2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich": {
+      "sha256": "3ad0f79cf52f8255cb407a77b5a7bcfedec248866855cf7149f142ff3055a419",
+      "urteil": "freigabe-reif",
+      "risikoklasse": "standard",
+      "dimensionen": {
+        "technik": "bestanden",
+        "quellen": "bestanden",
+        "faktenalter": "bestanden",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "nicht erforderlich",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2027-01-20",
+      "siegel_drift": "neu versiegelt",
       "checks": []
     }
   }
