@@ -26,7 +26,14 @@ concurrency:
 jobs:
   wochenbericht:
     name: Wochenbericht der Abdeckung
-    runs-on: ubuntu-latest
+    # Runner-Pin (21.12.2026): Der letzte Workflow im Repo auf `ubuntu-latest`.
+    # Das Label wandert mit jeder Ubuntu-Generation (Migration auf Ubuntu 26
+    # ab 19.10.2026, actions/runner-images#14748) – eine stille Bildänderung,
+    # die niemand getestet hat, trifft als Erstes den Bericht, der nur misst
+    # und niemandem auffällt, bis er es tut. Pin wie alle anderen Workflows:
+    # ubuntu-24.04, solange er grün läuft; beim nächsten geplanten Bildwechsel
+    # bewusst und mit Lauf wechseln, nicht durch ein Label.
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
