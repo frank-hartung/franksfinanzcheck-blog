@@ -214,6 +214,9 @@ produktion:
   - skill: emil-design-eng
     rolle: "Detailhandwerk an Interaktion und Motion: Easing, Timing, Hover-/Druck-Feedback, prefers-reduced-motion – Grundlage des Bewegungs-Audits und der Wache B1–B6"
     kanaele: [website]
+  - skill: ponytail
+    rolle: "Minimalismus-Disziplin im Code: kleinstmögliche Änderung, YAGNI – Bestands- und Werkzeugpflege ohne Überbau"
+    kanaele: [website]
   verbreitung:
   - skill: social
     rolle: "Mastodon- und Instagram-Texte, Repurposing der Artikel"
@@ -294,13 +297,6 @@ ausgeschlossen:
     grund: "Zahlwand in einer App – der Blog ist offen und bleibt es"
     entscheidung: "am 01.11.2026 entfernt"
     faellig: "2027-06-30"
-  # Arbeitsstil-Skills: keine Blog-Themen/Kanäle, sondern Disziplin für
-  # Code-Aufgaben an der Automationsbasis. Installiert, aber bewusst
-  # keinem Thema zugeordnet – die Dauerlast ist die Entscheidung.
-  ponytail:
-    grund: "Arbeitsstil für Code-Aufgaben (kleinste vollständige Änderung, YAGNI) – dient keinem Blog-Kanal, sondern der Entwicklungsbasis (scripts/) über alle Themen hinweg"
-    entscheidung: "21.12.2026 installiert (Skill-Sync), bewusst ohne Blog-Thema"
-    faellig: "2027-03-31"
   sales-enablement:
     grund: "Vertriebsmaterial für ein Verkaufsteam – es gibt kein Verkaufsteam"
     entscheidung: "nicht installiert"
