@@ -1,16 +1,9 @@
 {
   "target": 6,
   "ready": 2,
-  "pool_size": 11,
+  "pool_size": 10,
   "generated_at": "2026-12-21T15:10:48Z",
   "candidates": [
-    {
-      "slug": "2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich",
-      "ready": false,
-      "sha256": "8bc746f45b0d2d51397e49e603402e7c59212cb97ba13e322690db516d28d1c0",
-      "measured_at": "2026-12-21T11:34:54Z",
-      "reason": "Zertifikat zurückgezogen: SHA-256 passt nicht mehr zum Entwurf; Nachzertifizierung nötig; vollständige Nachmessung nötig (reserve_recert.py --fix)"
-    },
     {
       "slug": "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
       "ready": true,
@@ -228,9 +221,9 @@
     "run_attempt": "1"
   },
   "ausgebucht": {
-    "at": "2026-12-21T15:09:37Z",
+    "at": "2026-12-21T18:05:29Z",
     "slugs": [
-      "2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
+      "2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
     ],
     "tool": "scripts/reserve_recert.py"
   },
