@@ -1492,7 +1492,7 @@ jobs:
           if [ "$WF_NAME" = "Web-Vitals-Feldmessung (wöchentlich)" ]; then
             SCHLIESSKOMMENTAR="✅ Der technische Web-Vitals-Messlauf ist wieder ausführbar ([Run](${RUN_URL})). Das bestätigt die Funktionsfähigkeit des Messwegs, nicht die Performancequalität: Ohne vollständige CrUX-Abdeckung bleibt das Feldurteil UNGEPRUEFT."
           else
-            SCHLIESSKOMMENTAR="✅ Behoben: Der Vorgang läuft wieder fehlerfrei auf Branch ${RUN_BRANCH_SAUBER} ([Run](${RUN_URL})). Diese Meldung wird nach der Aufräum-Frist dauerhaft gelöscht."
+            SCHLIESSKOMMENTAR="✅ Behoben: Der Vorgang läuft wieder fehlerfrei auf Branch \`${RUN_BRANCH_SAUBER}\` ([Run](${RUN_URL})). Diese Meldung wird nach der Aufräum-Frist dauerhaft gelöscht."
           fi
           echo "Schlüssel: ${MARKER} · Übergangsform: ${ALT_TITEL}"
 
