@@ -273,6 +273,7 @@ jobs:
       contents: read  # Checkout der Identitäts-Quelle (scripts/alert_issue_identity.py)
       issues: write
       actions: read   # Issue #218: Jobs/Schritte eines Runs lesen, um verdrängte Läufe zu erkennen
+      checks: read    # WF-0032/#1152: fachliche Diagnose aus Check-Run-Annotationen lesen
     if: >-
       ${{ github.event.workflow_run.conclusion == 'failure' ||
           github.event.workflow_run.conclusion == 'timed_out' ||
@@ -774,20 +775,15 @@ jobs:
             //  Linktext-Wache, H1-Wache – lauter Messschritte am Bestand.
             // ================================================================
             // ================================================================
-            //  WF-0032 / #1152 (22.11.2026): Web-Vitals-Feldmessung.
-            //  Drei Wochen hintereinander (02./09./16.11.) stand in der
-            //  Meldung der allgemeine Rat: „API-Key abgelaufen", „GitHub-
-            //  Ausfall", „neu starten". Die Annotationen desselben Laufs
-            //  sagten etwas anderes: „Feldmessung nicht durchführbar (Exit 2)"
-            //  UND „Laborlauf ohne verwertbares Ergebnis (Exit 2)" – zwei
-            //  voneinander unabhängige Messungen (Python/urllib bzw. Chromium)
-            //  fielen im selben Lauf gleichzeitig aus. Eine abgelaufene
-            //  Kennung kann das nicht erklären, ein Qualitätsbefund auch
-            //  nicht: Exit 2 heißt „kein Urteil", nicht „schlechte Werte".
-            //  Der Rat muss deshalb die Transport-Ebene nennen – und die
-            //  Unterscheidung, die die Meldung bisher verschwieg: Werte
-            //  reißen Schwellen (Exit 1) oder es wurde gar nicht gemessen
-            //  (Exit 2). Nur Letzteres ist ein Betriebsausfall.
+            //  WF-0032 / #1152 (21.12.2026): Diagnose aus Check-Annotation.
+            //  Die statische Runbook-Fassung behauptete weiterhin pauschal
+            //  „Feldmessung nicht durchführbar / Messweg gestört“, obwohl der
+            //  aktuelle Lauf die konkrete Klasse `KEINE_FELDDATEN` annotierte:
+            //  alle PSI-Antworten kamen an, CrUX hatte aber keine Daten.
+            //  Der Alert liest deshalb die Annotation des exakt fehlenden
+            //  Jobs über `check_run_url` (checks:read), übernimmt nur eine
+            //  geschlossene Klassenliste und ersetzt ein offenes Issue auch
+            //  bei einem Klassenwechsel. Kein Beleg = keine Ursachenbehauptung.
             // ================================================================
             // ================================================================
             //  WF-D0C9 / #1248 (22.11.2026): Design-Varianten. Die Meldung
@@ -805,6 +801,36 @@ jobs:
             const istWebVitals = wfName === 'Web-Vitals-Feldmessung (wöchentlich)';
             const webVitalsNichtGemessen = istWebVitals && failedStepNames.some(
               s => /Urteil \(Felddaten entscheiden/.test(String(s)));
+            let webVitalsDiagnose = null;
+            if (webVitalsNichtGemessen && jobsKnown) {
+              const feldJob = jobs.find(j => j.conclusion === 'failure' &&
+                (j.steps || []).some(s => /Urteil \(Felddaten entscheiden/.test(String(s.name || ''))));
+              const checkRunId = String(feldJob && feldJob.check_run_url || '')
+                .match(/\/check-runs\/(\d+)(?:$|[?#])/);
+              if (checkRunId) {
+                try {
+                  const { parseWebVitalsAnnotation } = require(
+                    require('path').join(process.env.GITHUB_WORKSPACE || process.cwd(),
+                      'scripts/alert_web_vitals_diagnose.cjs'));
+                  const annotations = await github.paginate(github.rest.checks.listAnnotations, {
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    check_run_id: Number(checkRunId[1]),
+                    per_page: 100,
+                  });
+                  webVitalsDiagnose = parseWebVitalsAnnotation(annotations);
+                } catch (e) {
+                  // Diagnose darf nicht verhindern, dass der eigentliche Alarm
+                  // geschrieben wird. Im Body wird der fehlende Beleg offengelegt.
+                  console.log('Web-Vitals-Annotation nicht lesbar (' + e.message + ') – keine Ursache wird geraten.');
+                }
+              } else {
+                console.log('Web-Vitals-Job ohne check_run_url – Diagnoseannotation nicht verfügbar.');
+              }
+            }
+            const webVitalsRunbookKlasse = webVitalsDiagnose
+              ? 'web-vitals-' + webVitalsDiagnose.klasse.toLowerCase().replace(/_/g, '-')
+              : 'web-vitals-messung';
             const istE2E = wfName === 'E2E-Tests (Playwright)';
             const messGateFailed = istE2E && failedStepNames.some(s =>
               /Snippet-Gate|Metadaten-Wache|Linktext-Wache|H1-Wache/i.test(String(s)));
@@ -898,7 +924,7 @@ jobs:
               // #1152: Eine Messung, die kein Urteil abgab, ist ein anderer
               // Vorgang als eine, deren Werte zu schlecht waren. Eigener
               // Name, damit der Rat in offenen Meldungen neu geschrieben wird.
-              : webVitalsNichtGemessen ? 'web-vitals-messung'
+              : webVitalsNichtGemessen ? webVitalsRunbookKlasse
               // #1248: Ein Budget, das reißt, ist eine Messaussage über das
               // gebaute HTML – kein Betriebsausfall.
               : designBudgetGerissen ? 'design-budget'
@@ -1038,6 +1064,17 @@ jobs:
               }
               lines.push('');
             }
+            if (webVitalsNichtGemessen) {
+              lines.push('### Diagnose des Feldmesslaufs');
+              if (webVitalsDiagnose) {
+                lines.push('- **Klasse:** `' + webVitalsDiagnose.klasse + '`');
+                lines.push('- **Befund:** ' + webVitalsDiagnose.text);
+                lines.push('- **Nächster Schritt:** ' + webVitalsDiagnose.naechsterSchritt);
+              } else {
+                lines.push('- Die Check-Annotation war für das Alerting nicht lesbar; Ursache und Handlung werden nicht geraten.');
+              }
+              lines.push('');
+            }
             // Links statt bloßer Pfade: Meldungen werden oft am Telefon gelesen.
             // Workflow-Datei und Anleitung sichert test_alert_scoping.py ab.
             const repoUrl = (context.serverUrl || 'https://github.com') + '/' +
@@ -1057,6 +1094,21 @@ jobs:
             // unten nennt deshalb zuerst den Befehl, der die Klasse BELEGT,
             // und gibt je Klasse genau einen nächsten Schritt – keinen
             // Neustart als Allheilmittel.
+            const webVitalsHandlung = webVitalsDiagnose
+              ? [
+                  '1. **Belegte Diagnose aus der Check-Annotation:** `' + webVitalsDiagnose.klasse + '` — ' + webVitalsDiagnose.text,
+                  '2. **Nächster Schritt:** ' + webVitalsDiagnose.naechsterSchritt,
+                  webVitalsDiagnose.klasse === 'KEINE_FELDDATEN'
+                    ? '3. **Einordnung:** Die PSI-Antworten kamen an, aber CrUX hat im 28-Tage-Fenster keine Felddaten. Das ist weder ein Seiten-Performancebefund noch ein Messweg-Ausfall. Kein Performance-Tuning und kein wiederholter Lauf auf Verdacht; ohne Felddaten bleibt das Urteil bewusst offen (C2).'
+                    : webVitalsDiagnose.klasse === 'FELDBEFUND'
+                      ? '3. **Einordnung:** Das ist ein echter CrUX-Befund über reale Besucher, kein API-/Runner-Ausfall. Betroffene URL und Metrik im Artefakt `web-vitals-woche` öffnen und dort die Ursache beheben.'
+                      : '3. **Einordnung:** Das ist kein grünes Urteil. Die Check-Annotation belegt die konkrete Ursache; sie ersetzt weder Felddaten noch die fail-closed-Regel (C2).'
+                ]
+              : [
+                  '1. **Diagnosebeleg fehlt:** Der Urteilsschritt ist rot, aber seine Check-Annotation war für das Alerting nicht lesbar. Deshalb wird weder ein Schlüssel- noch ein Netzfehler behauptet.',
+                  '2. Öffne die fehlgeschlagene Job-Annotation und das Artefakt `web-vitals-woche`; die Wache muss den Feldbericht samt Diagnoseklasse liefern.',
+                  '3. **Fail-closed bleibt aktiv:** Ohne verwertbare Felddaten gibt es kein grünes Urteil. Erst den belegten Messweg-/Datenbefund beheben; nicht auf Verdacht optimieren oder den Gate-Status lockern.'
+                ];
             const handlung = runbookKlasse === 'commit-push'
               ? [
                   '1. **Beleg holen, nicht raten:** `python3 scripts/push_diagnose.py --tage 14` liest die Annotationen der roten Läufe und nennt die Klasse (`schutz` | `auth` | `konflikt` | `push_rennen` | `rate_limit` | `netzwerk` | `unbekannt`) samt Quelle. Die Run-Logs sind nach 90 Tagen weg – die Check-Run-Annotation bleibt. `--json` gibt denselben Befund maschinenlesbar aus.',
@@ -1273,14 +1325,8 @@ jobs:
                             '4. **Zwei richtige Reaktionen:** (a) das HTML/CSS reparieren, das den Wert verursacht – der Befund nennt die Variante; (b) wenn die Grenze wirklich zu eng ist, sie EINE Quelle (`scripts/design_variant_gate.py`, `BUDGETS_*`) mit Messung anpassen, nie die Messung selbst.',
                             '5. **Wichtig bei LCP:** Playwright misst auf localhost ungedrosselt, Lighthouse mit Drosselung. Deshalb prüft das Gate den Playwright-LCP absichtlich NICHT gegen die Google-Schwelle (2500 ms) – der Wert steht nur als Delta im Report. Ein „LCP zu gut“ ist daher kein Fehler.'
                           ]
-                      : runbookKlasse === 'web-vitals-messung'
-                        ? [
-                            '1. **Einordnung: Es wurde NICHT gemessen – das ist keine Aussage über die Seite.** Der Lauf endete mit „Feldmessung nicht durchführbar“ (Exit 2). Exit 1 („Werte reißen die Google-Schwelle“) wäre ein Befund über die Seite; Exit 2 ist eine Störung des Messwegs. Ein Neustart hilft nur, wenn die Störung vorüber war.',
-                            '2. **Die Klasse steht seit 22.11.2026 in der Meldung selbst** (Feld-Wache, #1152): `DROSSELUNG`, `NETZ`, `API`, `TEILWEISE` oder `KEINE_FELDDATEN`. Die ersten drei sind Messweg, `KEINE_FELDDATEN` heißt zu wenig Traffic im 28-Tage-Fenster. Nur `DROSSELUNG` hat mit `PSI_API_KEY` zu tun – ein allgemeines „API-Key abgelaufen“ trifft hier NICHT zu, die Feldmessung nutzt keinen KI-Schlüssel.',
-                            '3. **Der stärkste Zusatzhinweis:** Fällt der Laborlauf (Chromium/Lighthouse) im selben Lauf ebenfalls mit Exit 2 aus, teilen sich beide Messungen denselben Grund – Netz, DNS oder TLS des Runners. Zwei unabhängige Werkzeuge scheitern nicht gleichzeitig an derselben Seite.',
-                            '4. **Nachfahren (kein Schlüssel nötig):** `python3 scripts/cwv_feld_wache.py --schreiben` zeigt je Zielseite den konkreten Fehler (z. B. `URLError – TLS/SSL connection has been closed`) und die Diagnose-Klasse. Ist die Live-Seite aus dem Runner nicht erreichbar, prüfen: Deploy-Lauf jener Woche, `hugo.toml` → `baseURL`, DNS des Domain-Providers, Zertifikat der Pages-Domain.',
-                            '5. **Kein Performance-Tuning auf Verdacht:** Bei Exit 2 gibt es keinen Grund, Ladezeiten zu optimieren – es liegt keine Messung vor, die das begründen könnte. C2 bleibt: Die Wache gibt ohne Felddaten bewusst kein Grün, und diese Meldung schließt sich erst mit einem Lauf, in dem Felddaten wirklich vorliegen.'
-                          ]
+                      : runbookKlasse.startsWith('web-vitals-')
+                        ? webVitalsHandlung
                       : runbookKlasse === 'health-kadenz'
                         ? [
                             '1. **Kadenz-Gate rot, Ursache noch nicht klassifiziert.** `cadence_guard.py --check` prüft unter anderem Fehltage im Fenster, Veröffentlichungen an Ruhetagen, Überschreitungen und verlorene Queue-Flags. Auch ein Werkzeugfehler ist möglich. Die konkrete Ausgabe des Schritts entscheidet; ein roter Schritt allein beweist weder einen Fehltag noch einen API-Key-Ausfall.',
@@ -1396,6 +1442,7 @@ jobs:
       contents: read
       issues: write
       actions: read
+      checks: read   # WF-0032/#1152: echte CrUX-Abdeckung vor dem Auto-Close prüfen
     if: >-
       ${{ github.event.workflow_run.conclusion == 'success' &&
           github.event.workflow_run.head_branch == (github.event.repository.default_branch || 'main') &&
@@ -1442,6 +1489,11 @@ jobs:
           # bestehenden Issue), in der AUSGABE wird er entschärft.
           RUN_BRANCH_SAUBER="$(python3 scripts/alert_issue_identity.py --saeubern "$RUN_BRANCH")"
           WF_NAME_SAUBER="$(python3 scripts/alert_issue_identity.py --saeubern "$WF_NAME")"
+          if [ "$WF_NAME" = "Web-Vitals-Feldmessung (wöchentlich)" ]; then
+            SCHLIESSKOMMENTAR="✅ Der technische Web-Vitals-Messlauf ist wieder ausführbar ([Run](${RUN_URL})). Das bestätigt die Funktionsfähigkeit des Messwegs, nicht die Performancequalität: Ohne vollständige CrUX-Abdeckung bleibt das Feldurteil UNGEPRUEFT."
+          else
+            SCHLIESSKOMMENTAR="✅ Behoben: Der Vorgang läuft wieder fehlerfrei auf Branch ${RUN_BRANCH_SAUBER} ([Run](${RUN_URL})). Diese Meldung wird nach der Aufräum-Frist dauerhaft gelöscht."
+          fi
           echo "Schlüssel: ${MARKER} · Übergangsform: ${ALT_TITEL}"
 
           # Body UND Titel prüfen: Marker (neu) oder Alt-Titel (Übergang).
@@ -1482,13 +1534,13 @@ jobs:
                 continue
               fi
               gh issue close "$n" --repo "$GITHUB_REPOSITORY" \
-                --comment "✅ Behoben: Der Vorgang läuft wieder fehlerfrei auf \`${RUN_BRANCH_SAUBER}\` ([Run](${RUN_URL})). Diese Meldung wird nach der Aufräum-Frist dauerhaft gelöscht."
+                --comment "$SCHLIESSKOMMENTAR"
               echo "→ Issue #$n geschlossen (Übergangsform ohne Job-Nennung)."
               continue
             fi
             if [ -z "$LAUF_JOBS" ]; then
               if gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${RUN_ID}/jobs?filter=latest&per_page=100" \
-                   --paginate --jq '.jobs[] | {name, conclusion, steps: [(.steps // [])[] | {name, conclusion}]}' \
+                   --paginate --jq '.jobs[] | {name, conclusion, check_run_url, steps: [(.steps // [])[] | {name, conclusion}]}' \
                    | jq -s '{jobs: .}' > /tmp/lauf-jobs.json; then
                 LAUF_JOBS="/tmp/lauf-jobs.json"
               else
@@ -1497,13 +1549,34 @@ jobs:
                 echo "::notice::Job-Liste des Laufs nicht abrufbar – ohne Beweis bleibt jede Meldung offen."
               fi
             fi
+            # WF-0032 / #1152 schließt erst bei einem echten CrUX-Urteil.
+            # Exit 3 ist operativ kein Ausfall und lässt den Lauf grün mit
+            # Warnung enden, aber fachlich bleibt die Abdeckung UNGEPRUEFT.
+            # Daher darf ein solcher Lauf den offenen Alert NICHT auflösen.
+            if [ "$WF_NAME" = "Web-Vitals-Feldmessung (wöchentlich)" ]; then
+              CHECK_URL="$(jq -r '.jobs[] | select(.name == "Felddaten (CrUX) + Labor (Lighthouse)") | .check_run_url // empty' /tmp/lauf-jobs.json | head -n1)"
+              CHECK_ID="$(grep -oE '/check-runs/[0-9]+' <<<"$CHECK_URL" | grep -oE '[0-9]+' | head -n1 || true)"
+              if [ -z "$CHECK_ID" ]; then
+                echo "::warning::Issue #${n} bleibt offen: CrUX-Abdeckung des erfolgreichen Laufs nicht verifizierbar."
+                continue
+              fi
+              if ! gh api "repos/${GITHUB_REPOSITORY}/check-runs/${CHECK_ID}/annotations" \
+                   --paginate --jq '.[].message' > /tmp/web-vitals-annotations.txt; then
+                echo "::warning::Issue #${n} bleibt offen: Check-Annotationen des Web-Vitals-Laufs nicht lesbar."
+                continue
+              fi
+              if grep -Eq 'KEINE_FELDDATEN|TEILWEISE_FELDDATEN' /tmp/web-vitals-annotations.txt; then
+                echo "::notice::Issue #${n} bleibt offen: technischer Lauf erfolgreich, aber CrUX-Feldurteil weiterhin UNGEPRUEFT."
+                continue
+              fi
+            fi
             ENTSCHEID="$(python3 scripts/alert_resolve_gate.py \
               --body "/tmp/meldung-${n}.md" --jobs /tmp/lauf-jobs.json \
               --workflow "$WF_NAME" --ereignis "$RUN_EVENT" --json \
               || echo '{"schliessen": false, "grund": "Entscheidung nicht möglich (Werkzeugfehler) – ohne Beweis kein Behoben."}')"
             if [ "$(jq -r '.schliessen' <<<"$ENTSCHEID")" = "true" ]; then
               gh issue close "$n" --repo "$GITHUB_REPOSITORY" \
-                --comment "✅ Behoben: Der Vorgang läuft wieder fehlerfrei auf \`${RUN_BRANCH_SAUBER}\` ([Run](${RUN_URL})). Diese Meldung wird nach der Aufräum-Frist dauerhaft gelöscht."
+                --comment "$SCHLIESSKOMMENTAR"
               echo "→ Issue #$n geschlossen: $(jq -r '.grund' <<<"$ENTSCHEID")"
             else
               GRUND="$(jq -r '.grund' <<<"$ENTSCHEID")"
