@@ -188,6 +188,9 @@ def finish_reserve_if_needed() -> bool:
     vorhandene Kandidaten, die die echten Publish-Gates sofort bestehen.
     Wer den alten Notfall-Finish gezielt testen will, kann ihn explizit mit
     `ENABLE_ON_DEMAND_RESERVE_FINISH=1` aktivieren. Default: aus.
+    Die Kadenz-Endkontrolle aktiviert ihn per Env (#1279) – dann gezielt
+    nur für die Defizit-Anzahl Kandidaten, danach gelten unverändert die
+    harten Gates (kein Marathon, kein Gate-Verzicht).
     """
     if os.environ.get("ENABLE_ON_DEMAND_RESERVE_FINISH") != "1":
         print("Reserve-Finish on demand: übersprungen (deterministische Endkontrolle; "
@@ -207,9 +210,14 @@ def finish_reserve_if_needed() -> bool:
         return False
     try:
         import reserve_finisher
+        # #1279: Gezielt statt Marathon – nur so viele Kandidaten veredeln,
+        # wie das Tagesdefizit braucht (die Endkontrolle bleibt zeitlich
+        # begrenzt; der volle Ziel-Finish läuft separat in content-reserve).
+        ziel_offen = max(1, minimum - live)
         print(f"Reserve-Finish on demand: LIVE {live}/{minimum}, "
-              f"Pool {len(pool)} – explizit aktiviert.")
-        rc = reserve_finisher.finish()
+              f"Pool {len(pool)} – explizit aktiviert, gezielt auf "
+              f"{ziel_offen} Kandidat(en).")
+        rc = reserve_finisher.finish(max_candidates=ziel_offen)
         if rc != 0:
             print(f"⚠ Reserve-Finish on demand unvollständig (rc={rc}) – "
                   "trotzdem weiter mit harter Reserve-Prüfung.")

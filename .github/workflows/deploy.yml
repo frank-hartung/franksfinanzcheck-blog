@@ -1091,23 +1091,6 @@ jobs:
       - name: KI-Kennzeichnung – Register durchsetzen (selbstheilend)
         run: python3 scripts/ki_kennzeichnung_gate.py --fix
 
-      - name: KI-Transparenz – Text, Bild und Provenienz testen
-        run: |
-          command -v hugo
-          # DER SCHRITT, DER DIE AUSLIEFERUNG ANHIELT (#1137, 08.11.2026).
-          # Er war rot und sagte nur „exit code 1" – die Ursache (ein
-          # Render-Prüfstand ohne den Modalitäten-Helfer, #1129) stand allein
-          # im flüchtigen Log. Jetzt nennt jeder rote Test seinen Namen als
-          # Annotation, unabhängig davon, ob jemand an das Log kommt.
-          # `test_ki_audio_markierung` gehört hierher, nicht in den
-          # Tonspur-Schritt weiter unten: Die Tests brauchen keinen
-          # Encoder (die Encoder-Proben überspringen sich selbst, wenn
-          # ffmpeg fehlt), und ein Vertragsbruch im Tonkanal ist ein
-          # Inhaltsbefund am Kennzeichnungsvertrag – nicht ein Werkzeug,
-          # das gerade nicht messen kann.
-          python3 scripts/ci_tests.py --titel "KI-Transparenz" -- \
-            python3 -m unittest scripts.tests.test_ki_transparenz_render scripts.tests.test_ki_cover_provenienz scripts.tests.test_ki_cover_generator_schutz scripts.tests.test_ki_cover_render_audit scripts.tests.test_ki_provenienz_render scripts.tests.test_ki_bild_markierung scripts.tests.test_ki_audio_markierung scripts.tests.test_ki_provenienz_gate scripts.tests.test_ki_provenienz_auslieferung scripts.tests.test_pinterest_ki_provenienz scripts.tests.test_ki_frist_freigabe -v
-
       - name: KI-Cover – Herkunft und Originaldatei prüfen
         run: python3 scripts/ki_cover_provenienz.py --gate
 
@@ -1397,6 +1380,31 @@ jobs:
       # nachträglich geänderte Cover oder Dateien nicht erfassen.
       - name: KI-Cover – finale Provenienzprüfung
         run: python3 scripts/ki_cover_provenienz.py --gate
+
+      # #1279 (21.12.2026): DIESER SCHRITT STEHT BEWUSST AM ENDE – nach
+      # allen Content-Heilungen und dem letzten Rebuild. Er vergleicht den
+      # gebauten Stand (public/) mit der Source; lief er an alter Stelle
+      # (vor Publish-Gate/Refill/Isolation), maß er einen stale Build gegen
+      # mutierten Source und meldete M5-Funde für Kandidaten, die das
+      # Publish-Gate gerade erst demotet hatte – der Deploy starb einen
+      # Schritt vor der Quote-Nachfüllung, die das Defizit hätte heilen
+      # können. Gemessen wird jetzt exakt das auszuliefernde Artefakt.
+      - name: KI-Transparenz – Text, Bild und Provenienz testen
+        run: |
+          command -v hugo
+          # DER SCHRITT, DER DIE AUSLIEFERUNG ANHIELT (#1137, 08.11.2026).
+          # Er war rot und sagte nur „exit code 1" – die Ursache (ein
+          # Render-Prüfstand ohne den Modalitäten-Helfer, #1129) stand allein
+          # im flüchtigen Log. Jetzt nennt jeder rote Test seinen Namen als
+          # Annotation, unabhängig davon, ob jemand an das Log kommt.
+          # `test_ki_audio_markierung` gehört hierher, nicht in den
+          # Tonspur-Schritt weiter unten: Die Tests brauchen keinen
+          # Encoder (die Encoder-Proben überspringen sich selbst, wenn
+          # ffmpeg fehlt), und ein Vertragsbruch im Tonkanal ist ein
+          # Inhaltsbefund am Kennzeichnungsvertrag – nicht ein Werkzeug,
+          # das gerade nicht messen kann.
+          python3 scripts/ci_tests.py --titel "KI-Transparenz" -- \
+            python3 -m unittest scripts.tests.test_ki_transparenz_render scripts.tests.test_ki_cover_provenienz scripts.tests.test_ki_cover_generator_schutz scripts.tests.test_ki_cover_render_audit scripts.tests.test_ki_provenienz_render scripts.tests.test_ki_bild_markierung scripts.tests.test_ki_audio_markierung scripts.tests.test_ki_provenienz_gate scripts.tests.test_ki_provenienz_auslieferung scripts.tests.test_pinterest_ki_provenienz scripts.tests.test_ki_frist_freigabe -v
 
       # NACH ALLEN Content-Heilungen und dem letzten Rebuild: prüft genau
       # das auszuliefernde HTML, auch /posts/page/2/, Links und Live-Zähler.

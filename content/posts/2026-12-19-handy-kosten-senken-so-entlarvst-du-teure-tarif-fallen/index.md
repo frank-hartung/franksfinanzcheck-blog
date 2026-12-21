@@ -54,7 +54,12 @@ faktenfrische_aliases:
   - "2026-12-14-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen"
   - "2026-12-15-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen"
   - "2026-12-16-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen"
-faktencheck: 2026-12-16
+quellen:
+  - id: "Q1"
+    titel: "Anbieterwechsel und Umzug"
+    url: "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/start.html"
+    herausgeber: "Bundesnetzagentur"
+faktencheck: 2026-12-21
 ---
 
 Handy im Check: Zahlst du für dein Smartphone monatlich mehr als nötig?

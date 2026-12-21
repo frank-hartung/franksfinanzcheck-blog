@@ -444,9 +444,43 @@ def queue_integrity(posts, do_fix=False, verbose=None):
     return out
 
 
-def requeue_to_capacity(posts, max_d, do_fix=True, now_fn=None):
+def _neue_reserve() -> int:
+    """Freizuhaltende Slots für echte Neuproduktion (SSOT-Spiegel zu
+    engine_generate.MIN_NEUE_PRO_TAG – gleicher Env-Name, Default 1)."""
+    try:
+        return max(0, int(os.environ.get("MIN_NEUE_PRO_TAG") or "1"))
+    except (TypeError, ValueError):
+        return 1
+
+
+def _offene_befund_slugs():
+    """Slugs mit offenen Fachbefunden (F4-SSOT) – None, wenn unbekannt.
+
+    Die blinde Kadenz-Förderung darf einen Kandidaten mit offenen Befunden
+    nicht live stellen: Das Publish-Gate stuft ihn am selben Tag zurück,
+    der Slot ist verbrannt und das Tagesdefizit bleibt (#1279, 21.12.2026).
+    Ledger nicht ladbar → None (kein neuer Blocker erfunden; die validierte
+    harte Instanz bleibt das Publish-Gate im Release-/Deploy-Pfad)."""
+    try:
+        import faktenfrische_befund_ledger as ledger
+        return {str(b.get("slug")) for b in ledger.offene_befunde()}
+    except Exception:  # noqa: BLE001 – unbekannt heißt: nicht zusätzlich filtern
+        return None
+
+
+def requeue_to_capacity(posts, max_d, do_fix=True, now_fn=None, min_d=None):
     """Promotiert die ältesten wartenden Posts (cadence_wait) bis das
     Tageslimit (max_d) erreicht ist – mit Re-Dating auf heute.
+
+    Ausnahmen von der Vollförderung (#1279, 21.12.2026):
+    - Defizit-Kappe: Ist der Tag unter dem Minimum (min_d gegeben und
+      live < min_d), fördert die blinde Re-Queue nur bis
+      ``max(min_d, max_d - MIN_NEUE_PRO_TAG)`` statt bis zur Tages-Max.
+      Die volle Max-Förderung ohne Gate-Prüfung fraß der Engine sämtliche
+      Slots weg (Deadlock) und stellte zugleich gate-blockierte Kandidaten
+      live, die noch am selben Tag zurückgestuft wurden.
+    - F4-Skip: Kandidaten mit offenen Fachbefunden werden übersprungen
+      (s. _offene_befund_slugs).
 
     now_fn: Zeitstempel-Lieferant (Default: now_utc_iso) – injizierbar
     für den deterministischen Selbsttest.
@@ -455,7 +489,11 @@ def requeue_to_capacity(posts, max_d, do_fix=True, now_fn=None):
     today = datetime.date.today()
     if not is_publication_day(today):
         return []
-    capacity = max_d - len(published_on(posts, today))
+    published = len(published_on(posts, today))
+    ziel = max_d
+    if min_d is not None and published < min_d:
+        ziel = min(max_d, max(min_d, max_d - _neue_reserve()))
+    capacity = ziel - published
     if capacity <= 0:
         return []
     # Eine Weiterleitungsquelle ist bewusst geparkt. Ohne diesen zweiten
@@ -485,15 +523,20 @@ def requeue_to_capacity(posts, max_d, do_fix=True, now_fn=None):
                    if p["draft"] and p["wait"] and p.get("reserve_hold")})
     if held:
         print("  ⛔ Re-Queue zurückgestellt (Reserve-Sperre): " + ", ".join(held))
+    offene_befunde = _offene_befund_slugs()
     waiting.sort(key=lambda p: (p["date_raw"], p["slug"]))
     promoted = []
-    for p in waiting[:capacity]:
-        if not do_fix:
+    for p in waiting:
+        if not do_fix or len(promoted) >= capacity:
             break
         # Vor dem ersten Schreibgriff noch einmal prüfen, falls die Sperre
         # nach dem Laden der Kandidatenliste hinzugefügt wurde.
         if park_state.reserve_hold(Path(p["path"]).read_text(encoding="utf-8")):
             print(f"  ⛔ Re-Queue zurückgestellt (Reserve-Sperre): {p['slug']}")
+            continue
+        if offene_befunde is not None and p["slug"] in offene_befunde:
+            print(f"  ⛔ Re-Queue zurückgestellt (offene Fachbefunde): "
+                  f"{p['slug']}")
             continue
         iso = now_fn()
         _set_date(p["path"], iso)
@@ -652,7 +695,7 @@ def run_audit(posts_dir=None, do_fix=False):
 
     promoted = []
     if do_fix:
-        promoted = requeue_to_capacity(posts, max_d, do_fix=True)
+        promoted = requeue_to_capacity(posts, max_d, do_fix=True, min_d=min_d)
         posts = load_posts(posts_dir)
 
     # Report-Sicht auf die Park-Zustände (nach allen Heilungen, ohne
@@ -736,7 +779,13 @@ def run_selftest():
         mk(tmp, "2026-08-19-mi-post-a", "2026-08-19T06:00:00Z", False)
         mk(tmp, "2026-08-19-mi-post-b", "2026-08-19T06:10:00Z", False)
         mk(tmp, "2026-08-19-wartend-a", "2026-08-10T06:00:00Z", True, wait=True)
-        mk(tmp, "2026-08-19-wartend-b", "2026-08-11T06:00:00Z", True, wait=True)
+        mk(tmp, "2026-08-19-wartend-b", "2026-08-17T06:00:00Z", True, wait=True)
+        # Defizit-Tag (#1279): Fr 2026-08-21 hat 1 live (< Minimum 2) und
+        # zwei Wartende – die blinde Re-Queue darf nur bis zum Minimum
+        # fördern und einen Slot für Neuproduktion freihalten.
+        mk(tmp, "2026-08-21-fr-post-a", "2026-08-21T06:00:00Z", False)
+        mk(tmp, "2026-08-21-wartend-c", "2026-08-14T06:00:00Z", True, wait=True)
+        mk(tmp, "2026-08-21-wartend-d", "2026-08-15T06:00:00Z", True, wait=True)
         mk(tmp, "2026-08-19-draft-frei", "2026-08-19T00:00:00Z", True)  # NICHT warten
         # Park-Zustände (31.08.2026 – Issue #129-Nachlese): verlorenes Flag,
         # bewusste Gate-Hemmung, Re-Queue-Rest an einem Live-Post.
@@ -822,8 +871,9 @@ def run_selftest():
             errors.append("live-Post durch Rest-Bereinigung beschädigt "
                           f"(state: {rest['state']})")
 
-        # Re-Queue-Kapazität: Mi 2026-08-19 hat 2 live; requeue-to-max-3
-        # dürfte genau 1 der 2 Wartenden fördern (den ältesten). Für
+        # Re-Queue-Kapazität: Mi 2026-08-19 hat 2 live (= Minimum);
+        # requeue-to-max-3 dürfte genau 1 der Wartenden fördern (den
+        # ältesten) – der Neuproduktions-Slot bleibt frei. Für
         # Determinismus werden "heute" (FakeDate) und der neue
         # Zeitstempel (now_fn) injiziert.
         real_today = datetime.date
@@ -850,6 +900,35 @@ def run_selftest():
         if len(mi_live) != 3:
             errors.append(f"Re-Queue-Resultat falsch: {len(mi_live)} live am Mi "
                           f"(erwartet 3 = Cap)")
+        # Defizit-Kappe (#1279): Fr 2026-08-21 hat 1 live (< Minimum 2).
+        # Die blinde Re-Queue fördert nur bis zum Minimum – genau den
+        # ältesten Wartenden; der zweite bleibt Draft, damit ein Slot für
+        # echte Neuproduktion frei bleibt (statt Tages-Max mit ungeprüften
+        # Kandidaten zu füllen).
+        real_today = datetime.date
+        fake_friday = datetime.date(2026, 8, 21)
+
+        class FakeFriday(datetime.date):
+            @classmethod
+            def today(cls):
+                return fake_friday
+        try:
+            datetime.date = FakeFriday  # type: ignore
+            posts = load_posts(posts_root)
+            promoted_fr = requeue_to_capacity(
+                posts, max_d, do_fix=True, min_d=min_d,
+                now_fn=lambda: "2026-08-21T06:30:00Z")
+        finally:
+            datetime.date = real_today  # type: ignore
+        if [p["slug"] for p in promoted_fr] != ["2026-08-21-wartend-c"]:
+            errors.append(f"Defizit-Kappe falsch: "
+                          f"{[p['slug'] for p in promoted_fr]} statt "
+                          f"['2026-08-21-wartend-c']")
+        fr_posts = {p["slug"]: p for p in load_posts(posts_root)}
+        if (not fr_posts["2026-08-21-wartend-d"]["draft"]
+                or not fr_posts["2026-08-21-wartend-d"]["wait"]):
+            errors.append("Defizit-Kappe verletzt: zweiter Wartender wurde "
+                          "trotz Reserve-Slot gefördert")
         # Promotion räumt ALLE Park-Felder ab – sonst wäre der nächste
         # Hin-und-Her wieder ein "lost"-Fall (Ursache von Issue #129).
         if not promoted:
@@ -964,14 +1043,13 @@ def main():
               f"{len(integ['aging'])} davon über Frist.")
         sys.exit(0)
     if "--requeue" in args:
-        _, max_d = effective_limits()
+        min_d, max_d = effective_limits()
         posts = load_posts()
         # Vor der Förderung die Park-Zustände klären: ein "lost"-Post wäre
         # sonst unsichtbar, obwohl er fertig und förderfähig ist.
         queue_integrity(posts, do_fix=True)
         posts = load_posts()
-        promoted = requeue_to_capacity(posts, max_d, do_fix=True)
-        min_d, _ = effective_limits()
+        promoted = requeue_to_capacity(posts, max_d, do_fix=True, min_d=min_d)
         off_day, over_cap, under_days = find_violations(load_posts(), min_d, max_d)
         write_report(off_day, over_cap, under_days, [], promoted, min_d, max_d,
                      count_by_day=_count_by_day(load_posts()),

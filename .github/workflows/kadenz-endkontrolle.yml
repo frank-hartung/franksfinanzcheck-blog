@@ -24,7 +24,10 @@ jobs:
   endkontrolle:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    # 75 statt 45 (#1279): Der gezielte Reserve-Finish im Defizitfall
+    # (s. Schritt unten) darf die Endabnahme zeitlich nicht killen –
+    # sonst geht auch der bereits erreichte Stand verloren.
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
