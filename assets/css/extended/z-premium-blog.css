@@ -1989,6 +1989,13 @@ details.toc .inner a:focus-visible {
   color: var(--primary);
 }
 
+/* Inline-Variante des Shortcodes ai-disclosure (im Fließtext). */
+.ai-disclosure--inline {
+  display: inline-flex;
+  margin: 4px 0;
+  font-size: 0.9em;
+}
+
 .ai-disclosure__badge {
   flex: none;
   padding: 2px 8px;

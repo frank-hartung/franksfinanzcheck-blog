@@ -194,6 +194,14 @@ lesen klassisch und autorenseitig auf dieselben Modalitäten (`text`/`image`).
 | `text_ai_assisted: true` | Zusätzlicher Transparenzhinweis als eigener Baustein (`ai-disclosure.html` Scope `article`, direkt nach der Prüfzeile) und Modalität `text` – auch wenn `ai_generated: false` gesetzt ist. Bei `ai_generated: true` steht stattdessen der stärkere Prüfzeilen-Hinweis (kein Doppel). | K2 gilt als erfüllt, sobald der Hinweis steht |
 | `editorial_review: true` | Dokumentiert im Frontmatter, dass menschliche Prüfung und redaktionelle Verantwortung übernommen wurden. **Ist kein Prüfsiegel:** Der Hinweissatz „vollständig menschlich geprüft und redaktionell verantwortet“ wird nur ausgegeben, wenn zusätzlich eine freigegebene `redaktionelle_pruefung` (echtes Siegel) vorliegt – sonst steht der generische KI-Hinweis, und das Gate meldet K5. Ein Bool allein belegt keine Prüfung. | K5; `editorial_review_gate.py` bleibt maßgeblich |
 
+Für eine Platzierung mitten im Fließtext (z. B. direkt unter einem
+Symbolbild) gibt es denselben Hinweis als Shortcode:
+`{{< ai-disclosure >}}` (Standardtext „Symbolbild (KI-generiert)“), mit
+eigenem Text: `{{< ai-disclosure text="…" >}}`. Der Shortcode ersetzt
+keine Frontmatter-Deklaration — für KI-Cover bleibt `cover_ai` bzw.
+`cover.ai_generated` maßgeblich, für KI-Text `ai_generated` /
+`text_ai_assisted`. Inline-Bilder werden separat inventarisiert (§2).
+
 Die Archetypen (`archetypes/posts.md`, `archetypes/default.md`) bringen den
 Block mit `false`-Defaults mit: Ein neuer Entwurf behauptet damit weder eine
 KI-Herkunft noch eine Prüfung, die noch nicht belegt sind. Render- und

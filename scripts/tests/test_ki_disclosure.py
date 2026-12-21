@@ -184,6 +184,16 @@ class CoverGateDisclosureTest(unittest.TestCase):
         self.assertIn(self.image.resolve(), cover_gate.protected_paths(self.root))
 
 
+class InlineShortcodeTest(unittest.TestCase):
+    def test_shortcode_datei_traegt_standard_und_badge(self):
+        quelle = (ROOT / "layouts/shortcodes/ai-disclosure.html").read_text(
+            encoding="utf-8")
+        self.assertIn('.Get "text"', quelle)
+        self.assertIn('Symbolbild (KI-generiert)', quelle)
+        self.assertIn("ai-disclosure--inline", quelle)
+        self.assertIn("ai-disclosure__badge", quelle)
+
+
 @unittest.skipUnless(shutil.which(HUGO), "Hugo nicht installiert")
 class DisclosureRenderTest(unittest.TestCase):
     """Render-Vertrag mit den echten Vorlagen (läuft mit Hugo in CI)."""
@@ -204,6 +214,8 @@ class DisclosureRenderTest(unittest.TestCase):
                         "_funcs/ki_modalitaeten.html"):
             write("layouts/_partials/" + vorlage,
                   (ROOT / "layouts/_partials" / vorlage).read_text(encoding="utf-8"))
+        write("layouts/shortcodes/ai-disclosure.html",
+              (ROOT / "layouts/shortcodes/ai-disclosure.html").read_text(encoding="utf-8"))
         write("layouts/_partials/asset_url.html", "{{ return . }}")
         write("layouts/_default/baseof.html",
               '<!doctype html><html><head>{{ block "kopf" . }}{{ end }}</head>'
@@ -213,6 +225,7 @@ class DisclosureRenderTest(unittest.TestCase):
               '{{ define "main" }}{{ partial "ff_pruefzeile.html" . }}'
               '{{ partial "ai-disclosure.html" (dict "context" . "scope" "article") }}'
               '{{ partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" false) }}'
+              '{{ .Content }}'
               '{{ end }}')
         write("content/posts/_index.md", "---\ntitle: Posts\n---\n")
 
@@ -250,10 +263,15 @@ class DisclosureRenderTest(unittest.TestCase):
                 "ai_disclosure:\n  text_ai_assisted: true\n"
                 "  editorial_review: true\n"),
             "plain": "ai_generated: false\nhideReaderToolbar: true\n",
+            # Inline-Shortcode im Fließtext (Standard- + Eigen-Text).
+            "inline": "ai_generated: false\nhideReaderToolbar: true\n",
         }
         for slug, feld in proben.items():
+            koerper = ("{{< ai-disclosure >}}\n\n"
+                       "{{< ai-disclosure text=\"KI-Symbolbild (Beispiel)\" >}}\n"
+                       if slug == "inline" else "Text\n")
             write(f"content/posts/{slug}/index.md",
-                  f"---\ntitle: {slug}\ndate: 2026-01-01\n{feld}---\nText\n")
+                  f"---\ntitle: {slug}\ndate: 2026-01-01\n{feld}---\n{koerper}")
         subprocess.run([HUGO, "--quiet"], cwd=root, check=True,
                        capture_output=True, text=True)
         cls.root = root
@@ -305,6 +323,16 @@ class DisclosureRenderTest(unittest.TestCase):
         self.assertNotIn("vollständig menschlich geprüft", ohne)
         self.assertIn("Dieser Text enthält KI-generierte oder "
                       "KI-bearbeitete Inhalte (Art. 50 Abs. 4 KI-VO).", ohne)
+
+    def test_inline_shortcode_rendert_hinweis(self):
+        html = self.html("inline")
+        self.assertIn("ai-disclosure ai-disclosure--inline", html)
+        self.assertIn('aria-label="KI-Kennzeichnung"', html)
+        self.assertIn("Symbolbild (KI-generiert)", html)
+        self.assertIn("KI-Symbolbild (Beispiel)", html)
+        # Der Shortcode ist eine redaktionelle Inline-Notiz, keine
+        # Deklaration: Ohne Frontmatter bleibt diese Seite ohne Signal.
+        self.assertIsNone(self.scope("inline"))
 
     def test_plain_ohne_signale(self):
         html = self.html("plain")

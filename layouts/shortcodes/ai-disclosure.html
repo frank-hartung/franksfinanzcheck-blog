@@ -1,0 +1,21 @@
+{{- /* ============================================================
+    ai-disclosure – Inline-KI-Hinweis im Fließtext (Shortcode)
+    ------------------------------------------------------------
+    Aufruf:
+      {{< ai-disclosure >}}                                  Symbolbild (KI-generiert)
+      {{< ai-disclosure text="Symbolbild (KI-generiert)" >}} Eigener Text
+
+    Sichtbare Ebene wie die Partial ai-disclosure.html, aber für
+    die Platzierung mitten im Artikel (z. B. direkt unter einem
+    Symbolbild). Der Shortcode ersetzt KEINE Frontmatter-Deklaration:
+    Für ein KI-Cover bleibt `ai_disclosure.cover_ai` (bzw.
+    `cover.ai_generated`) maßgeblich, für KI-Text `ai_generated` /
+    `ai_disclosure.text_ai_assisted`. Inline-Bilder werden separat
+    inventarisiert (docs/KI-TRANSPARENZ-ABNAHME.md §2).
+    ============================================================ */ -}}
+
+{{- $text := .Get "text" | default "Symbolbild (KI-generiert)" -}}
+<p class="ai-disclosure ai-disclosure--inline" role="note" aria-label="KI-Kennzeichnung">
+  <span class="ai-disclosure__badge" aria-hidden="true">KI</span>
+  <span class="ai-disclosure__text">{{ $text }}</span>
+</p>
