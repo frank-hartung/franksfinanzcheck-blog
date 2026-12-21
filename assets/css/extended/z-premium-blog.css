@@ -1966,46 +1966,47 @@ details.toc .inner a:focus-visible {
 }
 
 /* ai_disclosure – sichtbarer Herkunftshinweis mit Badge
-   (layouts/_partials/ai-disclosure.html, Cover + Artikel). */
+   (ai-disclosure.html Scope cover/article + Inline-Shortcode).
+   Layout-Werte vom Betreiber-Design; die Grüntöne laufen über
+   --ff-green-2 (Site-Palette, weißer Badge-Text darauf mit starkem
+   Kontrast) und Hintergrund/Text über Theme-Variablen, damit der
+   Hinweis auch im Dark-Mode lesbar bleibt. */
 .ai-disclosure {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 8px;
-}
-
-.ai-disclosure--cover {
-  margin-top: 8px;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  line-height: 1.4;
   color: var(--primary);
+  background-color: color-mix(in srgb, var(--ff-green-2) 7%, var(--entry));
+  border-left: 3px solid var(--ff-green-2);
+  padding: 0.35rem 0.65rem;
+  border-radius: 0 4px 4px 0;
+  margin-top: 0.5rem;
 }
 
 .ai-disclosure--article {
-  margin: 10px 0 8px;
-  padding: 10px 14px;
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--ff-accent);
-  border-radius: 10px;
-  background: color-mix(in srgb, var(--ff-accent) 6%, var(--entry));
-  color: var(--primary);
+  display: flex;
+  margin: 1rem 0 1.5rem;
+  padding: 0.65rem 0.85rem;
 }
 
 /* Inline-Variante des Shortcodes ai-disclosure (im Fließtext). */
 .ai-disclosure--inline {
-  display: inline-flex;
   margin: 4px 0;
-  font-size: 0.9em;
 }
 
 .ai-disclosure__badge {
-  flex: none;
-  padding: 2px 8px;
-  border-radius: 999px;
-  background: var(--ff-accent-2);
-  color: #13251f;
+  font-weight: 700;
   font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
+  color: #ffffff;
+  background-color: var(--ff-green-2);
+  padding: 0.15rem 0.45rem;
+  border-radius: 3px;
+  white-space: nowrap;
 }
 
 :root[data-theme="dark"] .ff-review-card {

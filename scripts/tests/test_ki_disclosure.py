@@ -193,6 +193,16 @@ class InlineShortcodeTest(unittest.TestCase):
         self.assertIn("ai-disclosure--inline", quelle)
         self.assertIn("ai-disclosure__badge", quelle)
 
+    def test_css_traegt_betreiber_design(self):
+        css = (ROOT / "assets/css/extended/z-premium-blog.css").read_text(
+            encoding="utf-8")
+        self.assertIn(".ai-disclosure {", css)
+        self.assertIn("border-left: 3px solid var(--ff-green-2)", css)
+        self.assertIn(".ai-disclosure--article", css)
+        self.assertIn("margin: 1rem 0 1.5rem", css)
+        self.assertIn(".ai-disclosure__badge", css)
+        self.assertIn("white-space: nowrap", css)
+
 
 @unittest.skipUnless(shutil.which(HUGO), "Hugo nicht installiert")
 class DisclosureRenderTest(unittest.TestCase):
