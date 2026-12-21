@@ -339,7 +339,7 @@ Nicht zwingend dauerhaft. Für den Einstieg sind ein paar Monate Überblick aber
 Ja. Wer teure Konsumschulden tilgt, stärkt seine Finanzen oft genauso sinnvoll wie mit klassischem Sparen.
 
 ### Was ist, wenn meine Fixkosten über 50 % liegen?
-Dann nutzt du die Regel als Zielbild. Starte mit deiner echten Verteilung und arbeite dich Schritt für Schritt in eine bessere Richtung.
+Dann nutzt du die Regel als Zielbild. Starte mit deiner echten Verteilung und arbeite dich Schritt für Schritt in eine bessere Richtung. Wenn vor allem die Miete wenig Spielraum lässt, zeigt der [Ratgeber zur 50-30-20-Regel bei hoher Miete](../../posts/2026-10-05-die-50-30-20-regel-einfach-erklaert/), wie du die Verteilung flexibel einordnest.
 
 ### Soll ich zuerst den Notgroschen oder ETFs besparen?
 Oft ist zuerst ein solider Notgroschen sinnvoll. Danach kannst du den Vermögensaufbau stärker gewichten.
