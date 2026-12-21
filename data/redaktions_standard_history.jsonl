@@ -398,3 +398,6 @@
 {"zeit": "2026-12-16T23:52:45.812491+00:00", "slug": "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife", "regel": "RS5", "aktion": "fix-deterministisch"}
 {"zeit": "2026-12-18T13:07:53.513058+00:00", "slug": "2026-10-05-die-50-30-20-regel-einfach-erklaert", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
 {"zeit": "2026-12-18T13:07:53.647496+00:00", "slug": "2026-10-05-die-50-30-20-regel-einfach-erklaert", "regel": "GATE", "aktion": "draft (hold)"}
+{"zeit": "2026-12-21T15:11:26.593586+00:00", "slug": "2026-10-05-die-50-30-20-regel-einfach-erklaert", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "V4 Einzigartigkeit: die Änderung erzeugt/verstärkt eine Überlappung mit 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026 (0 → 5 gleiche 7-Wort-Phr…"}
+{"zeit": "2026-12-21T15:11:26.721321+00:00", "slug": "2026-10-05-die-50-30-20-regel-einfach-erklaert", "regel": "GATE", "aktion": "draft (hold)"}
+{"zeit": "2026-12-21T15:11:26.721321+00:00", "slug": "2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert", "regel": "GATE", "aktion": "draft (hold)"}

@@ -2,7 +2,9 @@
 title: "Google-Regeln für Ratgeber: Erfahrung und Quellen"
 description: "Google-Regeln für Finanzratgeber: Was Erfahrung und Quellen zählen: Woran erkennst du einen belastbaren Finanzratgeber? Suche nach einer…"
 date: 2026-12-21T14:41:53Z
-draft: false
+draft: true
+cadence_demoted: 2026-12-21T15:10:26Z
+cadence_grund: "Redaktions-Standard: RS1"
 endredaktion_status: freigegeben
 tags: ["Geld sparen im Alltag", "Frugalismus", "Haushaltsbuch führen", "Budget planen"]
 categories: ["News"]
