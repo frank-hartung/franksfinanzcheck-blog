@@ -1,0 +1,88 @@
+{
+  "slug": "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom",
+  "titel": "Geschirrspüler voll beladen: Wasser und Strom sparen",
+  "erzeugt": "2026-12-21 20:14 UTC",
+  "faellig": {
+    "faellig": false,
+    "prio": 9,
+    "klasse": "YMYL",
+    "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
+    "alter_tage": 42,
+    "intervall": 45,
+    "frist": "2026-12-24",
+    "restlaufzeit": 3
+  },
+  "geo": {
+    "punkte": 6,
+    "maximum": 6,
+    "prozent": 100,
+    "offen": [],
+    "treffer": {
+      "kurzantwort": true,
+      "faq": true,
+      "quellen": true,
+      "zahlen": true,
+      "tabelle": true,
+      "faktencheck": true
+    }
+  },
+  "treffer": [
+    {
+      "titel": "Referenzseite bundesnetzagentur.de",
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "datum": "",
+      "quelle": "bundesnetzagentur.de",
+      "kanal": "web",
+      "auszug": "## Aktuelles\n[2. Ausschreibung für Langzeitkapazitäten nach StromVKG - Gebotstermin 29. Dezember 2026](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Dez26/start.html \"2. Gebotstermin \\(29.12.2026\\)\") [FAQ zum Netzanschluss von Batteriegroßspeichern](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Speicher/start.html \"Stromspeicher\") [Verfahren zur Festlegung der Allgemeinen Netzentgeltsystematik Strom (AgNes)](https://www.bundesnetzagentur.de/DE/Beschlusskammern/GBK/Ebene1_Rahmen/AgNes/start.html \"Festlegungsverfahren AgNes\")\n## Statistik und Prognose\n[Statistik zur Stromerzeugungsleistung ausgewählter erneuerbarer Energieträger - November 2026 (pdf / 181 KB) ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.pdf?__blob=publicationFile&v=60 \"zum Download: Statistik zur Stromerzeugungsleistung ausgewählter erneuerbarer Energieträger - November 2026 \\(pdf\\) \\(öffnet neues Fenster\\)\")\n[ Ausschreibungen ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/start.html)\n[ E-Mobilität: Öffentliche Ladeinfrastruktur ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/start.html)\n[ Wasserstoff ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Wasserstoff/start.html)\n[ Erneuerbare Energien/ Kraft-Wärme-Kopplung ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/start.html)\n[ Handel / Vertrieb ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/HandelundVertrieb/start.html)\n[ Kapazitätsmarkt ](https://www.bundesnetzagentur.de/DE/Fachthemen/Elektrizita",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Bundesnetzagentur",
+      "rang": 1,
+      "zitierbar": true
+    },
+    {
+      "titel": "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen",
+      "datum": "Thu, 29 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband prüft eine Sammelklage gegen die Münch Energie GmbH &amp;amp; Co. KG, die hinter der Marke grüüün steht. Das Unternehmen hat kurzfristig angekündigt, die Belieferung von Privatkund:innen zum 31. Oktober 2026 einzustellen. Dabei hatte grüüün zuvor mit einer Preisgarantie von zehn Jahren geworben. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen",
+      "url": "https://www.vzbv.de/pressemitteilungen/energie-grundversorgung-verbraucherzentrale-fuer-mehr-schutz-vor-hohen-preisen",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    }
+  ],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Die Behauptung, dass beim Handabwasch warmes Wasser häufig ungenutzt in den Abfluss fließt, ist unbelegt.",
+      "stelle": "Beim Handabwasch fließt oft warmes Wasser ungenutzt in den Abfluss.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Aussage, dass eine Kalkschicht auf dem Heizstab zusätzlichen Stromverbrauch verursacht, wird nicht durch eine Quelle gestützt.",
+      "stelle": "Eine Kalkschicht auf dem Heizstab frisst zusätzlichen Strom beim Aufheizen der Spüllauge.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    }
+  ],
+  "fehler": [],
+  "fassung_sha256": "9eb3be84bad18244f485d977433f9f7e15a544e87aac7a041c1a12c6362fc8f5",
+  "text_sha256": "07e2e23d000952e6f42ccc2813c2a605102d55309160f68a24d3edc32cfba5e1",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
+}

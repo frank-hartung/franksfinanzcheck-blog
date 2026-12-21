@@ -504,6 +504,33 @@ Ebenfalls tabu: `lastmod`. Ein Faktencheck ist keine inhaltliche
 Überarbeitung; ihn als Frische auszuweisen wäre genau die Frische-Inflation,
 die am 21.09.2026 abgeschaltet wurde.
 
+### Nur arbeitsbare Seiten belegen Budget (21.12.2026, WF-AFEB / #1350)
+
+Die Auswahl arbeitet nach Frist (Earliest Deadline First,
+`edf_schluessel`). Sie darf aber **kein Budget an Seiten vergeben, die dieser
+Lauf beweisbar nicht schreiben wird**:
+
+| Klasse | Warum tabu | Wirkung im Lauf |
+|---|---|---|
+| bytegebundener Reserve-Entwurf (#900/#1230) | die Bytes zertifiziert erst die Reserve-Kette neu | `unangetastet`, kein Schreibvorgang |
+| versiegelte YMYL-Freigabe (#826) | den Takt gibt der Review-Termin vor | `unangetastet`, kein Schreibvorgang |
+
+Beide Klassen bleiben in `kandidaten` (Report und Deckungsrechnung sehen sie
+weiter), sind aber aus der Fristenordnung für das Budget heraus
+(`nicht_arbeitsbar()`, sichtbar als `⏸ kein Budget: <slug> – <grund>` und in
+der Kopfzeile als „n nicht arbeitsbar (Siegel/Reserve, kein Budget)").
+
+**Warum das nötig war:** Am 21.12.2026 waren von 22 Budgetplätzen 15 an genau
+diese Seiten vergeben (6 Reserve-Entwürfe, 9 versiegelte Freigaben). Die vier
+Seiten, die die Release-Scorecard als `F1-faktenfrische` blockierten, standen
+am Ende der Fristenordnung und kamen nie dran – die Scorecard konnte deshalb
+nie grün werden. Ein Bestand, der nach Frist arbeitet, verhungert am Ende,
+wenn der Kopf der Schlange aus Seiten besteht, die niemand arbeiten darf.
+Nicht die Intervalle sind dann zu lang, sondern der Vorrat zu klein.
+
+Hintergrund und Beweisführung:
+`docs/INCIDENT-2026-12-21-WF-AFEB-RELEASE-SCORECARD-DAUERROT.md`.
+
 ## Anti-Halluzination: der doppelte Deckel
 
 Claude bekommt den Artikel und das Dossier und antwortet in JSON. Bevor

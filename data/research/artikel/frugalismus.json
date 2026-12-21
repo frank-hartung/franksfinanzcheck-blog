@@ -1,7 +1,7 @@
 {
   "slug": "frugalismus",
   "titel": "Haushaltsbudget & Frugalismus: Ratgeber für Notgroschen",
-  "erzeugt": "2026-11-11 12:07 UTC",
+  "erzeugt": "2026-12-21 20:14 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -9,7 +9,7 @@
     "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
     "alter_tage": 40,
     "intervall": 45,
-    "frist": "2026-11-16",
+    "frist": "2026-12-26",
     "restlaufzeit": 5
   },
   "geo": {
@@ -36,35 +36,17 @@
       "datum": "",
       "quelle": "destatis.de",
       "kanal": "web",
-      "auszug": "Title: Verbraucherpreisindex und Inflationsrate\n\n1.   [Startseite](https://www.destatis.de/DE/Home/_inhalt.html \"Startseite\")\n2.   [Themen](https://www.destatis.de/DE/Themen/_inhalt.html)\n3.   [Wirtschaft](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_3)\n4.   [Preise](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/_inhalt.html)\n5.   **Verbraucherpreisindex und Inflationsrate**\n\n# Verbraucherpreisindex und Inflationsrate\n\n[**+2,8%**Inflations­rate](https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Basisdaten/vpi001j.html \"Verbraucherpreisindex für Deutschland\")\n\n[**+12,2%** Verbraucherpreise Energie](https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Basisdaten/vpi042j.html \"Verbraucherpreisindex für Deutschland\")\n\n[**+0,4%** Verbraucherpreise Nahrungsmittel](https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Basisdaten/vpi041j.html \"Verbraucherpreisindex für Deutschland\")\n\nDer Verbraucherpreisindex misst monatlich die **durchschnittliche Preisentwicklung** aller Waren und Dienstleistungen, die private Haushalte in Deutschland für Konsumzwecke kaufen. Die Veränderung des Verbraucherpreisindex zum Vorjahresmonat bzw. zum Vorjahr wird als Teuerungsrate oder als **Inflationsrate** bezeichnet.   \n Beim Berechnen des Verbraucherpreisindex bzw. der **Inflationsrate** verwenden wir einen \"**Warenkorb**\", der rund 700 Güterarten umfasst und sämtliche von privaten Haushalten in Deutschland gekauften Waren und Dienstleistungen repräsentiert. Mit welchen Gewichten diese Güterarten in den Gesamtindex einfließen, ist im [Wägungsschema](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/Methoden/Downloads/waegungsschema-2020.html \"Verbraucherpreisindex für Deutschland / Consumer price i",
-      "score": 2,
+      "auszug": "* [Themen](https://www.destatis.de/DE/Themen/_inhalt.html)\n    * Statistik\n    * [ Themen im Fokus](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_1)\n      * [35 Jahre Deutsche Einheit](https://www.destatis.de/DE/Themen/Querschnitt/35-Jahre-Deutsche-Einheit/_inhalt.html)\n      * [Der Durchschnittsmensch in Deutschland](https://www.destatis.de/DE/Im-Fokus/Durchschnittsmensch/_inhalt.html)\n    * [ Gesellschaft und Umwelt](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_2)\n      * [Bildung, Forschung und Kultur](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/_inhalt.html)\n      * [Einkommen, Konsum und Lebensbedingungen](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/_inhalt.html)\n      * [Gleichstellungsindikatoren](https://www.destatis.de/DE/Themen/Querschnitt/Gleichstellungsindikatoren/_inhalt.html)\n      * [Nachhaltigkeitsindikatoren](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Nachhaltigkeitsindikatoren/_inhalt.html)\n      * [Umwelt, Umweltökonomische Gesamtrechnungen](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/_inhalt.html)\n    * [ Wirtschaft](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_3)\n      * [Groß- und Einzelhandel](https://www.destatis.de/DE/Themen/Wirtschaft/Grosshandel-Einzelhandel/_inhalt.html)\n      * [Globalisierungsindikatoren](https://www.destatis.de/DE/Themen/Wirtschaft/Globalisierungsindikatoren/_inhalt.html)\n      * [Konjunkturindikatoren](https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/_inhalt.html)\n      * [Volkswirtschaftliche Gesamtrechnungen, Inlandsprodukt](https://www.destatis.de/DE/Themen/Wirtschaft/Volkswirtschaftliche-Gesamtrechnungen-Inlandsprodukt/_in",
+      "score": 0,
       "belegfaehig": true,
       "herausgeber": "Statistisches Bundesamt",
       "rang": 1,
       "zitierbar": true
     }
   ],
-  "befunde": [
-    {
-      "typ": "luecke",
-      "text": "Die im 'Zins-Marktradar Q4 2026' genannten Benchmark-Daten für Tagesgeld (3,10–3,45 %) und Dispozinsen (11,5–13,8 %) werden der Bundesbank und BaFin zugeschrieben, sind jedoch in den Recherche-Fundstellen nicht belegt.",
-      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
-    },
-    {
-      "typ": "luecke",
-      "text": "Die 50–30–20-Budgetformel wird als Destatis-Standardmodell ausgewiesen; die angegebene Quelle des Statistischen Bundesamtes enthält jedoch nur Daten zum Verbraucherpreisindex, keine Budget-Verteilungsschlüssel.",
-      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
-    },
-    {
-      "typ": "praezision",
-      "text": "Der Ratgeber thematisiert Fixkosten-Senkungen allgemein, lässt aber die laut Destatis signifikante Preissteigerung bei Energie (+12,2 %) unerwähnt, die den Spielraum für die angestrebte 50-Prozent-Quote prägt.",
-      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
-    }
-  ],
-  "fehler": [
-    "Statistisches Bundesamt – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "adf20e5c45365e82154c2a4dad019c9d19f11e25a4c3c3516d33a80b1cb9dc55",
-  "text_sha256": "e54a9d241a31dcdd0638d1161dc5f7f38a47f161e40e62638caf4d19e00fc881",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
+  "befunde": [],
+  "fehler": [],
+  "fassung_sha256": "6cf992d3482578a94a852a85dfe96f5f42485b1e624205d34e9a2cf7d69cc83d",
+  "text_sha256": "1bb767d66cef9d748720a76cbf67fd3f6e1f7b3208388c15590fbe98e2e19ee7",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 5 Befund(e) ohne belegbaren Textanker verworfen"
 }

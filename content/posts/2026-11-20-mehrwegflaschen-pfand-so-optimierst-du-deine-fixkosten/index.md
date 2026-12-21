@@ -36,28 +36,12 @@ quellen:
     titel: "Referenzseite destatis.de"
     url: "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
     herausgeber: "Statistisches Bundesamt"
-faktencheck: 2026-11-09
+faktencheck: 2026-12-21
 faktenfrische_aliases:
   - "2026-11-09-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten"
   - "2026-11-12-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten"
   - "2026-11-13-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten"
 ---
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Mehrwegflaschen Pfand im Check: Auf dem Kassenbon stehen Getränkepreis und Pfand getrennt. Für deinen Haushalt heißt das: Geld ist bis zur Rückgabe gebunden, aber nicht endgültig ausgegeben.
 

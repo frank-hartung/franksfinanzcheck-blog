@@ -26,36 +26,12 @@ pin_title: "Stromfresser im Haushalt entlarven: Die 5 größten Energiediebe"
 pin_description: "*Werbung | Welche Geräte treiben deine Stromrechnung wirklich in die Höhe? Wir zeigen die 5 größten Stromfresser – inklusive Euro-Beträgen pro Jahr und Sofort-Tipps gegen Standby-Kosten. Jetzt checken und bis zu 300 € im Jahr sparen."
 pinwand: "Strom & Gas sparen | Tarife clever wechseln"
 quellen:
-  - titel: "BDEW-Strompreisanalyse Herbst 2026: 37,3 ct/kWh für Haushalte"
-    url: "https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/"
-    herausgeber: "BDEW Bundesverband der Energie- und Wasserwirtschaft"
-    datum: "2026-10-28"
-  - titel: "Strom sparen im Haushalt: Einfache Tipps"
-    url: "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/strom-sparen-im-haushalt-einfache-tipps-10734"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-08-20"
-  - titel: "Kühlschrank: Mit kleinen Tipps unnötigen Stromverbrauch vermeiden"
-    url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/kuehlschrank"
-    herausgeber: "Umweltbundesamt"
-    datum: "2025-05-28"
-  - titel: "So finden Sie den passenden Kühlschrank"
-    url: "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/so-finden-sie-den-passenden-kuehlschrank-10573"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-09-21"
-  - titel: "Messstellenbetrieb: Rechte der Anschlussnehmer und Anschlussnutzer"
-    url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Metering/artikel.html"
+  - id: "Q1"
+    titel: "Referenzseite bundesnetzagentur.de"
+    url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     herausgeber: "Bundesnetzagentur"
-    datum: "2026-11-07"
-faktencheck: 2026-11-07
+faktencheck: 2026-12-21
 ---
-
-
-
-
-
-
-
-
 
 Du willst Energiediebe stoppen? Die Stromrechnung steigt. Muss da gleich der alte Kühlschrank raus? Nicht so schnell. Alte Geräte sind nicht immer die größten Stromfresser. Oft steckt der teure Kandidat ganz woanders: im Keller, beim [Warmwasser](../../posts/2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn/) oder in der Spielekonsole, die rund um die Uhr im Standby läuft.
 

@@ -15,6 +15,7 @@ redaktionelle_pruefung:
   risikoklasse: "standard"
   status: "ausstehend"
   aenderungsgrund: "Erstentwurf – Risikoklasse bei der Redaktion vorgemerkt"
+faktencheck: 2026-12-21
 ---
 
 Du hast dir den Sommerurlaub schon im Kopf: ein Campingplatz am See, das Zelt aufbauen, die Freiheit, überall zu stehen. Doch sobald du die ersten Zahlen siehst – Mietwagen, Stellplatz, Verpflegung – kann die Vorfreude schnell von der Angst vor zu hohen Kosten verdrängt werden. Dieser Ratgeber zeigt dir, wie du beim Campingurlaub 2026 die Ausgaben im Griff behältst, ohne auf Komfort zu verzichten. Der Fokus liegt dabei auf dem Mietwagen, weil er häufig die größte Überraschung im Kleingedruckten birgt.

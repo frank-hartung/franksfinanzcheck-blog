@@ -21,23 +21,11 @@ cover:
     sha256: 93603129e7c5a1f7e163d86de217fc1d6f9a511ae35e4d972c44676d4431ec75
     geprueft_am: 2026-11-13
 quellen:
-  - titel: "Wirtschaftsrechnungen: Konsumausgaben privater Haushalte"
-    url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/_inhalt.html"
+  - id: "Q1"
+    titel: "Referenzseite destatis.de"
+    url: "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
     herausgeber: "Statistisches Bundesamt"
-    datum: "2026-06-15"
-  - titel: "Haushaltsbuch führen: So behalten Sie Ihre Ausgaben im Blick"
-    url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-so-behalten-sie-ihre-ausgaben-im-blick-10496"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-08-10"
-  - titel: "Zinsstatistik der Deutschen Bundesbank: Einlagen privater Haushalte"
-    url: "https://www.bundesbank.de/de/statistiken/geld-und-kapitalmaerkte/zinssaetze-und-renditen"
-    herausgeber: "Deutsche Bundesbank"
-    datum: "2026-09-01"
-  - titel: "Einlagensicherung in Deutschland: Gesetzlicher Schutz bis 100.000 Euro"
-    url: "https://www.bafin.de/DE/Verbraucher/GeldanlageFinanzierung/Einlagensicherung/einlagensicherung_node.html"
-    herausgeber: "Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin)"
-    datum: "2026-07-15"
-faktencheck: 2026-11-11
+faktencheck: 2026-12-21
 ---
 
 Frugalismus bedeutet nicht knauseriger Verzicht oder extremes Einschränken an Lebensqualität – sondern die bewusste Entscheidung, Geld nicht für Dinge zu verschwenden, die dir keinen echten Gegenwert liefern. Wenn du deine Fixkosten systematisch senkst und unbewusste Konsumlecks schließt, entsteht jeden Monat ein planbarer finanzieller Überschuss. Dieses Geld arbeitet für dich, beseitigt finanziellen Stress und schafft echte Handlungsfreiheit. Konkret bedeutet das: Fixkosten auf maximal 50 % des Nettoeinkommens Deckeln, die 50–30–20-Methode etablieren und einen 3-stufigen Notgroschen aufbauen – gestützt auf den 4K-Prüfpfad, fundierte Rechner, Praxis-Fallstudien und aktuelle Zinsdaten für 2026.

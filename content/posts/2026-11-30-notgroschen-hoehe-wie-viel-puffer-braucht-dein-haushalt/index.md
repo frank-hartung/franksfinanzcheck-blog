@@ -35,16 +35,22 @@ cover:
     geprueft_am: 2026-11-30
 quellen:
   - id: "Q1"
-    titel: "Wirtschaftsrechnungen: Konsumausgaben privater Haushalte"
-    url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/_inhalt.html"
-    herausgeber: "Statistisches Bundesamt"
-    datum: "2026-11-30"
+    titel: "Wage Tracker der EZB bei 2,7 % im Jahr 2027"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468"
+    herausgeber: "Deutsche Bundesbank"
   - id: "Q2"
-    titel: "Haushaltsbuch führen: So behalten Sie Ihre Ausgaben im Blick"
-    url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-so-behalten-sie-ihre-ausgaben-im-blick-10496"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-11-30"
-faktencheck: 2026-12-19
+    titel: "EZB veröffentlicht Statistik der Bankenaufsicht über bedeutende Institute für das dritte Quartal 2026"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q3"
+    titel: "Referenzseite bundesbank.de"
+    url: "https://www.bundesbank.de/de/presse/pressenotizen"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q4"
+    titel: "The Bundesbank’s Forecast for Germany: German economy in an upswing | Government spending is supporting economic activity – inflation remain"
+    url: "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410"
+    herausgeber: "Deutsche Bundesbank"
+faktencheck: 2026-12-21
 ---
 
 Notgroschen höhe im Check: Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) geht am Montag kaputt. Am Dienstag macht der Auspuff deines Autos laute Geräusche. Solche Momente kosten Nerven und viel Geld. Ohne einen Plan nutzt du nun den teuren Dispo.

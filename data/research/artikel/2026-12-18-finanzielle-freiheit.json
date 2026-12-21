@@ -1,24 +1,23 @@
 {
   "slug": "2026-12-18-finanzielle-freiheit",
   "titel": "Notgroschen aufbauen schritt für schritt: Sparplan",
-  "erzeugt": "2026-12-18 19:22 UTC",
+  "erzeugt": "2026-12-21 20:14 UTC",
   "faellig": {
-    "faellig": true,
-    "prio": 0,
+    "faellig": false,
+    "prio": 9,
     "klasse": "YMYL",
-    "grund": "Erstrecherche – noch nie faktengeprüft",
-    "alter_tage": null,
+    "grund": "frisch geprüft vor 3 Tagen (Intervall 45 Tage)",
+    "alter_tage": 3,
     "intervall": 45,
-    "frist": null,
-    "restlaufzeit": null
+    "frist": "2027-02-01",
+    "restlaufzeit": 42
   },
   "geo": {
-    "punkte": 4,
+    "punkte": 5,
     "maximum": 6,
-    "prozent": 67,
+    "prozent": 83,
     "offen": [
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
-      "Sichtbares Prüfdatum (`faktencheck:`)"
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)"
     ],
     "treffer": {
       "kurzantwort": true,
@@ -26,7 +25,7 @@
       "quellen": false,
       "zahlen": true,
       "tabelle": true,
-      "faktencheck": false
+      "faktencheck": true
     }
   },
   "treffer": [
@@ -62,7 +61,7 @@
       "datum": "",
       "quelle": "bundesbank.de",
       "kanal": "web",
-      "auszug": "URL Source: https://www.bundesbank.de/de/presse/pressenotizen\n\nFinal URL: https://www.bundesbank.de/de/presse/pressemitteilungen\n\nMarkdown Content:\n*   [Hauptnavigation](https://www.bundesbank.de/de/presse/pressemitteilungen#main-navigation \" Sprung zur Hauptnavigation\")\n*   [Suche](https://www.bundesbank.de/de/presse/pressemitteilungen#header-search \"Sprung zur Suche\")\n*   [Inhaltsbereich](https://www.bundesbank.de/de/presse/pressemitteilungen#main-content \"Sprung zum Inhaltsbereich\")\n\n*   [Kontakt](https://www.bundesbank.de/de/startseite/kontakt \"Kontakt\")\n*   [Glossar](https://www.bundesbank.de/de/startseite/glossar \"Glossar\")\n*   [Gebärdensprache](https://www.bundesbank.de/de/startseite/gebaerdensprache \"Gebärdensprache\")\n*   [Leichte Sprache](https://publikationen.bundesbank.de/publikationen-de/die-bundes-bank-in-leichter-sprache)\n*   [EN](https://www.bundesbank.de/en)\n\nSuche\n*   Suche\n*   Bankleitzahlen\n\n*   [Anmelden](https://www.bundesbank.de/de/startseite/anmelden \"Anmelden\")\n\n[![Image 1: Deutsche Bundesbank](https://www.bundesbank.de/resource/crblob/722082/6a4e8cec477af9daea8b48e194795928/472B63F073F071307366337C94F8C870/logo-data.svg)](https://www.bundesbank.de/de \"Deutsche Bundesbank\")\n\nNavigation anzeigen  Suche anzeigen \n*   [en](https://www.bundesbank.de/en \"English\")\n\n*   Bundesbank\n\n![Image 2: Ein Wald mit Birkenbäumen von unten fotografiert ©smallredgirl / Fotolia](https://www.bundesbank.de/resource/image/805446/ratio16x9/200/112/3fccbccc44a034100aa1efb86d9cb250/596993BD12C7EECAB46FFEC124C39005/AD5D49A215827A28B0A618B149FFEC04/baum-gruen.jpg)© smallredgirl / Fotolia   Green Finance   Der Klimawandel stellt auch den Finanzsektor vor große Herausforderungen.Die Bundesbank unterstützt den Wandel hin zu einer kohlenstoffarmen Wirtschaft.  [Green Finance](h",
+      "auszug": "#  Pressemitteilungen \nSuche nach Pressemitteilungen der Deutschen Bundesbank\n  * Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht\n18.12.2026 Pressemitteilung  Deutsche Bundesbank \nDie Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung. \"Die Konjunktur zeigte sich stärker als in der Juni-Prognose erwartet\", erklärte Bundesbankpräsident Joachim Nagel. \"Der Aufschwung wird in den kommenden Jahren von drei Triebkräften getragen: Höhere Staatsausgaben, steigende Exporte sowie eine sich nach und nach erholende private Binnennachfrage.\" Entgegen den Erwartungen aus dem Juni bleibe die Inflation aber vor allem wegen der gestiegenen Energiepreise und deren Wirkungen auf andere Güterpreise noch längere Zeit erhöht, so Nagel.\n[Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung](https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294)\n  * Moderater Nettoabsatz deutscher Rentenpapiere im Oktober 2026 \n11.12.2026 Pressemitteilung  Deutsche Bundesbank \nIm Oktober 2026 lag das Emissionsvolumen am deutschen Rentenmarkt mit einem Brutto-Absatz von 152,4 Mrd € deutlich über dem Vormonat (137,4 Mrd €). Nach Abzug der im Vergleich zum Vormonat höheren Tilgungen und unter Berücksichtigung der Eigenbestandsveränderungen der Emittenten wurden inländische Schuldverschreibungen für netto 17,6 Mrd € begeben. Der Umlauf ausländischer Schuldverschreibungen in Deutschland sank im Berichtsmonat um 17,1 Mrd €, sodass der Gesamtumlauf von Schuldtiteln am deutschen Markt um 0,5 Mrd € zunahm.\n[Moderater Nettoabs",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Deutsche Bundesbank",
@@ -112,25 +111,31 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die Aussage, dass Automatisierung der wichtigste Hebel ist.",
-      "stelle": "Automatisierung ist der wichtigste Hebel für deinen langfristigen Erfolg.",
+      "text": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert.",
+      "stelle": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468"
+    },
+    {
+      "typ": "luecke",
+      "text": "Im Jahr 2026 ist die Inflation weiterhin ein Thema.",
+      "stelle": "Im Jahr 2026 ist die Inflation weiterhin ein Thema.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132"
     },
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die Empfehlung, ein Tagesgeldkonto sei die ideale Wahl.",
-      "stelle": "Ein Tagesgeldkonto ist die ideale Wahl.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468"
+      "text": "Die wirtschaftliche Lage hat sich verändert. Die Preise für Dienstleistungen sind gestiegen.",
+      "stelle": "Die wirtschaftliche Lage hat sich verändert. Die Preise für Dienstleistungen sind gestiegen.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
     },
     {
-      "typ": "luecke",
-      "text": "Keine Quelle für die Aussage, dass 2026 Banken wieder attraktive Konditionen für Parkgeld bieten.",
-      "stelle": "Im Jahr 2026 bieten viele Banken wieder attraktive Konditionen für Parkgeld an.",
+      "typ": "praezision",
+      "text": "Automatisierung ist der wichtigste Hebel für deinen langfristigen Erfolg.",
+      "stelle": "Automatisierung ist der wichtigste Hebel für deinen langfristigen Erfolg.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468"
     }
   ],
   "fehler": [],
-  "fassung_sha256": "38e491ea83c95e3cec00581ca98e38593d365d41d75b2e641fcde9bbe57d9c8e",
-  "text_sha256": "10b91d64a7bc093752ba6d29f1235855cf9740cc5ad2bd91c65bb98303f390cd",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
+  "fassung_sha256": "ea93a21fc5eb325bf8fc3dbc7e0ca2302210203e0043407b45ff899e3fc95458",
+  "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

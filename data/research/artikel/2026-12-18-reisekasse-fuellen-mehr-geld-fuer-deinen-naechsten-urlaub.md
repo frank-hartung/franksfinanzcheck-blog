@@ -1,12 +1,12 @@
 # Faktenfrische: Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 19:22 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-21 20:14 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/index.md`
 - **Themenwelt:** mietwagen
-- **Fälligkeit:** Erstrecherche – noch nie faktengeprüft (Klasse: saisonal)
-- **GEO-Reife:** 4/6 (67 %)
+- **Fälligkeit:** frisch geprüft vor 3 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Reisekasse füllen, Urlaubsbudget, Geld für Urlaub sparen, Cashback Tipps, Reisekasse, Mietwagen, Kaution, Selbstbeteiligung, Reise, füllen, deinen, nächsten
 - **Kanäle:** rss:Verbraucherzentrale – Reise, web:verbraucherzentrale.de
 
@@ -17,17 +17,11 @@
 - ✅ belegfähig · Herausgeber: Verbraucherzentrale
 - Quelle: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>
 
-> Title: Reise & Mobilität
-> 
-> URL Source: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet
-> 
-> Markdown Content:
-> [Direkt zum Inhalt](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)
-> 
-> *   [Preise, Tarife, Anbieterwechsel](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel) 
->     *   [Strom sparen](https://www.verbraucherzentrale.de/wissen/energie/strom-sparen) 
->     *   [Heizen und Warmwasser](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser) 
->     *   [Energetische Sanierung](https://www.verbraucherzentrale.de/wissen/e
+> [ Direkt zum Inhalt ](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)
+> #  Reise & Mobilität 
+> Streik am Flughafen, Kakerlaken in der Unterkunft, im Ausland zum Arzt, Kreditkarte gestohlen: Die Verbraucherzentralen informieren über Rechte und Pflichten bei Widrigkeiten im Urlaub.
+> ### [Urlaub buchen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen)
+> Urlaub sicher buchen und Kostenfallen vermeiden: Die Verbraucherzentrale informiert über Pauschalreisen, Stornierungen, Reiseportale und Ihre Rechte bei Problemen. Erfahren Sie, worauf Sie bei der Urlaub
 
 ### Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl
 
@@ -52,14 +46,13 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Der Ratgeber vernachlässigt rechtliche Risiken bei der Reiseplanung; laut OLG Rostock sind Klauseln zur Abwälzung von Quarantänekosten (z. B. bei Kreuzfahrten) unwirksam.
-- **praezision** – Die Empfehlung zum Preisvergleich greift zu kurz, da insbesondere bei Bahnpreisen die Gestaltung laut vzbv-Untersuchung intransparent ist und Werbepreise oft nicht der Realität entsprechen.
-- **luecke** – Bei der Kalkulation der Reisekosten fehlen Hinweise auf die aktuelle Volatilität der Spritpreise, für die Verbraucherschützer derzeit einen Margendeckel fordern.
-- **luecke** – Die genannten Ersparnisse beim Stromwechsel (100-200 €) sind Marktdaten ohne konkrete Quellenbasis; die verlinkte Übersichtsseite der Verbraucherzentrale enthält diese Werte nicht. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Durch den Check von Strom-, Gas- und Internetverträgen lässt sich oft eine Summe von 300 € im Jahr für die Reisekasse gewinnen (Modellrechnung). (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Kleine Beträge summieren sich über das Jahr auf beachtliche Beträge (Modellrechnung). (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt.
+- **luecke** – Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
 
 ## Offene GEO-Punkte
 
 - Belegkette im Frontmatter (`quellen:` → citation-Schema)
-- Sichtbares Prüfdatum (`faktencheck:`)

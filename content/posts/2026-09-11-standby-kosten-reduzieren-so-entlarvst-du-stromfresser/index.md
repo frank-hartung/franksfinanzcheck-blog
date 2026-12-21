@@ -27,34 +27,12 @@ cover:
 kurzantwort: "Standby-Kosten berechnest du mit Leistung mal Zeit: 10 Watt Dauerlast ergeben 87,6 kWh im Jahr und bei 37 Cent pro kWh rund 32 Euro; das ist ein Rechenbeispiel. Miss zuerst TV-Ecke, Homeoffice und alte Audiotechnik. Schalte nur ab, wenn keine Telefonie, Updates, Aufnahmen, Wartungszyklen oder Smart-Home-Funktionen davon abhängen."
 social_posted: true
 quellen:
-  - titel: "BDEW-Strompreisanalyse Herbst 2026: 37,3 ct/kWh im Durchschnitt"
-    url: "https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/"
-    herausgeber: "BDEW Bundesverband der Energie- und Wasserwirtschaft"
-    datum: "2026-08-21"
-  - titel: "Strom sparen im Haushalt: Einfache Tipps"
-    url: "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/strom-sparen-im-haushalt-einfache-tipps-10734"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-08-20"
-  - titel: "Leerlaufverluste"
-    url: "https://www.umweltbundesamt.de/themen/klima-energie/energiesparen/leerlaufverluste"
-    herausgeber: "Umweltbundesamt"
-    datum: "2015-09-30"
-faktencheck: 2026-11-10
+  - id: "Q1"
+    titel: "Referenzseite bundesnetzagentur.de"
+    url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    herausgeber: "Bundesnetzagentur"
+faktencheck: 2026-12-21
 ---
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 [Standby Kosten](../../posts/2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check/) Im Check: Ein Gerät mit zwei Watt Bereitschaftsleistung fällt auf einer einzelnen Rechnung kaum auf; das ist ein Modellwert. Laufen im Modell zehn solcher Geräte rund um die Uhr, ergeben 20 Watt × 8.760 Stunden rund 175 kWh im Jahr. Bei angenommenen 37 Cent pro kWh sind das knapp 65 €.
 
