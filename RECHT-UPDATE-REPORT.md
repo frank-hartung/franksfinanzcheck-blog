@@ -33,7 +33,7 @@ fachanwaltliche Prüfung empfohlen (siehe Abschnitt „Nächste Schritte“).
 ### Offen vor Betreiberfreigabe (vgl. `docs/KI-TRANSPARENZ-ABNAHME.md` §5)
 
 - [x] Schutzänderung für den Fristen-Workflow: nach dem Nachtrag vom 01.12.2026 bereits seit 13.11.2026 integriert (PR #1201) – kein offener Review mehr. Offen ist allein die Integration **dieser** Kennzeichnungsänderung nach `main` (PR #1657).
-- [ ] Systeminventar (inkl. Prüfung auf direkte KI-Interaktionen/Chatbots) und Bildbelege vervollständigen.
+- [ ] Systeminventar (inkl. Prüfung auf direkte KI-Interaktionen/Chatbots) vervollständigen. Bildbelege (Cover): Bestandsprüfung am 21.12.2026 abgeschlossen – 100 veröffentlichte Cover seit 02.08.2026, alle deterministisch gerendert (`algorithmicMedia`/`renderer-v3`), 0 fotorealistische KI-Cover zu markieren (Nachweise in `docs/KI-TRANSPARENZ-ABNAHME.md` §2).
 - [ ] Regulären Deploy und Live-Darstellung auf allen Kanälen abnehmen (erst nach Integration auf `main` möglich).
 - [ ] Ausdrückliche Betreiberfreigabe dokumentieren (Manifest-Sequenz in §5.2).
 

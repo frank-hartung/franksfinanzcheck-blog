@@ -169,6 +169,35 @@ menschliche Herkunft. Einzelne Markdown-Bilder sind hiervon nicht erfasst.
 `deepfake: false` darf nur nach echter Prüfung gesetzt werden; bei Deepfake
 blockiert das Gate absichtlich.
 
+### Bestandsprüfung der Cover seit 02.08.2026 (21.12.2026)
+
+Anlass: Betreiberentscheidung vom 21.12.2026 (siehe RECHT-UPDATE-REPORT,
+Eintrag 2026-12-21) – fotorealistische KI-generierte Cover sind zu
+kennzeichnen.
+
+- **Verfahren:** Alle Cover-Referenzen mit Veröffentlichungsdatum ab
+  02.08.2026 (`draft` nicht gesetzt) aus dem Frontmatter inventarisiert
+  und je Datei die belegte Herkunftsart (`cover.ki_pruefung`) gelesen.
+  Zusätzlich `scripts/ki_cover_herkunft.py --pruefen` (Neurender und
+  Pixelvergleich) am selben Tag ausgeführt.
+- **Ergebnis:** 100 veröffentlichte Cover-Referenzen seit 02.08.2026 –
+  **alle** mit `digital_source_type: algorithmicMedia` und
+  `variante: renderer-v3` (deterministischer Pillow-Renderer, kein
+  Bildmodell). Die Herkunftsprobe reproduzierte **176 Cover
+  pixelidentisch** (100 veröffentlichte + 76 Entwürfe); 2 Referenzen
+  liegen außerhalb des Renderbereichs (Marken-/Newsletter-Seiten mit
+  `brand-franksfinanzcheck.jpg`, undatiert, keine Artikelcover);
+  **0 Befunde**. Kein Cover trägt `cover.ai_generated` oder
+  `ai_disclosure.cover_ai`.
+- **Folge:** Es gibt **kein fotorealistisches KI-Cover im Bestand** –
+  nichts wurde mit `cover_ai: true` markiert. Eine Markierung ohne
+  Beleg wäre eine falsche Herkunftsbehauptung. Künftige fotorealistische
+  KI-Cover werden mit `ai_disclosure.cover_ai: true` **und**
+  `cover.ki_pruefung`-Nachweis (Hash/Quelle/Datum/Deepfake-Prüfung)
+  deklariert; stilisierte Renderer-Cover bleiben ohne Bildhinweis.
+- **Grenze:** Die Prüfung gilt für Cover. Inline-Bilder, OG-/Social-
+  Ausgaben und externe Assets sind separat zu inventarisieren (§1, §5).
+
 ## 2b. `ai_disclosure` – autorenseitige Deklaration im Frontmatter
 
 Neben den klassischen Flags (`ai_generated`, `cover.ai_generated`) kann ein
@@ -522,12 +551,15 @@ Frontmatter-Kennzeichnung `ai_disclosure` (§2b: Partial
 noch **nicht auf `main` integriert** – folglich ist auch keine
 Live-Abnahme möglich. Die Schutzänderung für den Fristen-Workflow ist
 demgegenüber nach dem Nachtrag vom 01.12.2026 bereits seit 13.11.2026
-enthalten (PR #1201). Offen bleiben: Systeminventar inkl.
-KI-Interaktionen/Chatbots und Bildbelege vervollständigen, regulären
-Deploy und Live-Darstellung auf allen Kanälen abnehmen, ausdrückliche
-Betreiberfreigabe dokumentieren (§5.1–5.3). Es wurde **kein** Punkt
-vorgezogen abgehakt, der einen Live- oder Betreibernachweis vortäuschen
-würde.
+enthalten (PR #1201). Die Cover-Bestandsprüfung vom 21.12.2026 ist
+abgeschlossen (§2): keine fotorealistischen KI-Cover zu markieren.
+Offen bleiben: Systeminventar inkl. KI-Interaktionen/Chatbots
+vervollständigen (schriftliche Anbieterauskünfte für 6 Systeme
+ausstehend), Laufprotokoll-Snapshot, regulären Deploy und
+Live-Darstellung auf allen Kanälen abnehmen, Belegmanifest und
+ausdrückliche Betreiberfreigabe (§5.1–5.3; Röstung am 21.12.2026:
+5 von 6 Voraussetzungen offen). Es wurde **kein** Punkt vorgezogen
+abgehakt, der einen Live- oder Betreibernachweis vortäuschen würde.
 
 Die ältere Beschreibung in Issue #1028 empfahl einen unbedingten
 `erledigt`-Aufruf. Nicht starten, solange Anbieter-, Bild-, Register- oder
