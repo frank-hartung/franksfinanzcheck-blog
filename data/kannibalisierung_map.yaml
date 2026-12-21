@@ -450,7 +450,11 @@ cluster:
         status: live
         rolle: "Budget: Einkommen in Bedarf, Wünsche und Rücklagen teilen"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-    entscheidung: "Sechs Rollen am Kontoauszug: ungenutzte Abos, erster Haushalt, Jahresbetrag-Sortierung, feste vs. veränderliche Posten, eine Gewohnheit mit Termin, Einkommensteilung. 50-30-20 bleibt eine Vergleichsfolie, kein Rezept – deshalb eigene Rolle."
+      - slug: "2026-10-05-die-50-30-20-regel-einfach-erklaert"
+        status: live
+        rolle: "Budget: 50-30-20-Regel bei knapper Miete anpassen"
+        status_massnahme: "neu 21.12.2026: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
+    entscheidung: "Sieben Rollen am Kontoauszug: ungenutzte Abos, erster Haushalt, Jahresbetrag-Sortierung, feste vs. veränderliche Posten, eine Gewohnheit mit Termin, Einkommensteilung und 50-30-20 bei knapper Miete. 50-30-20 bleibt eine Vergleichsfolie, kein Rezept – deshalb eigene Rolle."
 
   # --- K12-vorrat-und-saison (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K12-vorrat-und-saison
@@ -579,7 +583,11 @@ cluster:
         status: live
         rolle: "Störung: Ankunftszeit und Grund sichern, Anspruch prüfen"
         status_massnahme: "neu 24.11.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-    entscheidung: "Acht Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis, Pauschalreise-Endpreis, Camping-Nacht, Urlaubsbudget, Reisekasse, Flug-Endpreis, Flugstörung. Mietwagen bleibt der Kern (zwei Rollen), alles andere sind Randrollen derselben Reisekasse."
+      - slug: "2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
+        status: live
+        rolle: "Nutzungsprofil: Fixkosten, Zeit und Kilometer bei Carsharing"
+        status_massnahme: "neu 21.12.2026: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
+    entscheidung: "Neun Rollen mit Reisebezug: Mietwagen-Kaution, Mietwagen-Streckenpreis, Pauschalreise-Endpreis, Camping-Nacht, Urlaubsbudget, Reisekasse, Flug-Endpreis, Flugstörung und Carsharing-Fixkosten. Mietwagen bleibt der Kern (drei Rollen), alles andere sind Randrollen derselben Reisekasse."
 
   # --- K16-versicherungen (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K16-versicherungen
