@@ -1,5 +1,5 @@
-generated_at: '2026-12-20T09:44:09Z'
-day: '2026-12-20'
+generated_at: '2026-12-21T11:11:57Z'
+day: '2026-12-21'
 mode: deterministic
 teams:
   trending:
@@ -251,61 +251,60 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: Dein Mietwagen im Ausland am besten buchen
-    pillar: mietwagen
+  - topic: Die Vorteile einer Kreditkarten-Versicherung
+    pillar: versicherungen
     signal: niche_hook
-    source: topics:Dein Mietwagen im Ausland am besten buchen
+    source: topics:Die Vorteile einer Kreditkarten-Versicherung
     score: 0.55
     keywords:
-    - Mietwagen
-    - Ausland
-    - Buchen
-  - topic: 'E-Auto laden: So senkst du deine Stromkosten'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:E-Auto laden: So senkst du deine Stromkosten'
-    score: 0.55
-    keywords:
-    - E-Auto Ladekosten
-    - Stromtarif E-Auto
-    - Wallbox sparen
-  - topic: 'Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
+    - Kreditkarten-Versicherung
+    - Reiseversicherung
+    - Kreditkarten-Schutz
+  - topic: Die besten Apps für das Sparen von Geld
     pillar: frugalismus
     signal: niche_hook
-    source: 'topics:Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
+    source: topics:Die besten Apps für das Sparen von Geld
     score: 0.55
     keywords:
-    - Fitnessstudio kündigen
-    - Mitgliedschaft beenden
-    - Vertragsstrafe vermeiden
-  - topic: 'Gastarife vergleichen: Kosten, Fristen und Verbrauch prüfen'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Gastarife vergleichen: Kosten, Fristen und Verbrauch prüfen'
-    score: 0.55
-    keywords:
-    - Gastarife vergleichen
-    - Gasvergleich
-    - Gaskosten sparen
-    - Heizkosten senken
-  - topic: Günstige Reiseversicherungen für den Winterurlaub
+    - Apps
+    - sparen
+    - Geld
+  - topic: 'Fahrradversicherung fürs E-Bike: Lohnt sich der Schutz?'
     pillar: versicherungen
     signal: niche_hook
-    source: topics:Günstige Reiseversicherungen für den Winterurlaub
+    source: 'topics:Fahrradversicherung fürs E-Bike: Lohnt sich der Schutz?'
     score: 0.55
     keywords:
-    - Reiseversicherungen
-    - Winterurlaub
-    - Versicherungsvergleich
-  - topic: 'Risikolebensversicherung für Familien: Die richtige Summe finden'
-    pillar: versicherungen
+    - Fahrradversicherung
+    - E-Bike versichern
+    - Fahrraddiebstahl Schutz
+  - topic: Internet-Speed optimieren mit dem richtigen Router
+    pillar: internet-dsl
     signal: niche_hook
-    source: 'topics:Risikolebensversicherung für Familien: Die richtige Summe finden'
+    source: topics:Internet-Speed optimieren mit dem richtigen Router
     score: 0.55
     keywords:
-    - Risikolebensversicherung
-    - Versicherungssumme berechnen
-    - Familie absichern
+    - Internet-Speed
+    - Router
+    - Optimieren
+  - topic: Jahreskosten fürs Auto minimieren
+    pillar: frugalismus
+    signal: niche_hook
+    source: topics:Jahreskosten fürs Auto minimieren
+    score: 0.55
+    keywords:
+    - Autokosten
+    - Versicherungen
+    - Kraftstoff
+  - topic: 'Seniorenkonto: Worauf es bei Kontoführung und Zugang ankommt'
+    pillar: konto-karten
+    signal: niche_hook
+    source: 'topics:Seniorenkonto: Worauf es bei Kontoführung und Zugang ankommt'
+    score: 0.55
+    keywords:
+    - Seniorenkonto
+    - Kontoführung Alter
+    - Bankzugang einfach
 live_web:
   enabled: false
   findings: []
