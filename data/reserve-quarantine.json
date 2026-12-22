@@ -1,126 +1,139 @@
 {
   "2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus": {
-    "datei_sha256": "ba6b4eed67cfa535608e4526a1da93fba2399ceb6ade3cd1e486cd01b19fc0ad",
-    "first": "2026-12-22T11:08:00Z",
-    "grund": "Faktenfrische nicht bestanden: 002b752aaa33838203d9 (luecke): Für zwei Personen im Homeoffice immer mindestens 15‑20 Mbit/s im Upload einplanen (Modellannahme).; b4774c36f18f4fc9b060 (luecke): Die Preise für Bandbreite sinken tendenziell, w",
+    "datei_sha256": "a77e2567b4bcf2139601e09b6c17e44fa9fe8c4f86317abc7b161505a1ea24a9",
+    "first": "2026-12-22T16:42:31Z",
+    "grund": "Textverständnis-Gate nicht bestanden: R17-KEYWORD-DOPPEL: Verb „vergleichen“ steht zweimal im selben Satz: „Wer jetzt seine Kosten prüfen möchte, kann hier direkt vergleichen: Reiseangebote vergleichen.“ – Keyword in eine fertige Satzschabl",
     "hits": 1,
-    "klasse": "menschlich",
+    "klasse": "heilbar",
     "laeufe": [
-      "run:51035362901"
+      "run:51104290084"
     ],
-    "last": "2026-12-22T11:08:00Z",
-    "lauf": "run:51035362901",
-    "signatur": "faktenfrische nicht bestanden: <n>b<n>aaa<n>d<n> (luecke): für zwei personen im homeoffice immer mindestens <n>‑<n> mbit/s im upload einplanen (modellannahme).; b<n>c<n>f<n>f<n>fc<n>b<n> (luecke): die"
+    "last": "2026-12-22T16:42:31Z",
+    "lauf": "run:51104290084",
+    "signatur": "textverständnis-gate nicht bestanden: r<n>-keyword-doppel: verb „vergleichen“ steht zweimal im selben satz: „wer jetzt seine kosten prüfen möchte, kann hier direkt vergleichen: reiseangebote vergleich"
   },
   "2026-12-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch": {
-    "datei_sha256": "a66dd9bf2ddb323c7662ab91ed4bdf4cb89ccbfa667a73b1394b0128d4ba4323",
+    "datei_sha256": "ad49692b19f99e687521b441615b379017f50bd02b4742938d413f284a5d8df6",
     "fassung_gewechselt": true,
-    "first": "2026-12-22T11:08:00Z",
+    "first": "2026-12-22T16:42:31Z",
     "grund": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:51035362901"
+      "run:51104290084"
     ],
-    "last": "2026-12-22T11:08:00Z",
-    "lauf": "run:51035362901",
+    "last": "2026-12-22T16:42:31Z",
+    "lauf": "run:51104290084",
     "signatur": "faktenfrische nicht bestanden: erstrecherche – noch nie faktengeprüft – keine veröffentlichung ohne aktuellen beleg"
   },
   "2026-12-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026": {
-    "datei_sha256": "a2757082297143dd25b4b5af46b478a18b7fc16dea0f1dc5d81817b00b9a04b6",
+    "datei_sha256": "689e74bbf0a4c4efa55280def2a7e9f5a8887861a93266104e2435c93e2a734c",
     "fassung_gewechselt": true,
-    "first": "2026-12-22T11:08:00Z",
+    "first": "2026-12-22T16:42:31Z",
     "grund": "Reserve-Qualitäts-Gate: Umfang: 1175 Wörter / 8697 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:51035362901"
+      "run:51104290084"
     ],
-    "last": "2026-12-22T11:08:00Z",
-    "lauf": "run:51035362901",
+    "last": "2026-12-22T16:42:31Z",
+    "lauf": "run:51104290084",
     "signatur": "reserve-qualitäts-gate: umfang: <n> wörter / <n> zeichen; premium verlangt mindestens <n>.<n> wörter und <n><score> zeichen"
   },
   "2026-12-22-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen": {
-    "datei_sha256": "c4ebbc6aee484fbe554308b809c26755d67a09b8c180d8b2849750ca733c97c4",
-    "fassung_gewechselt": true,
-    "first": "2026-12-22T11:08:00Z",
-    "grund": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
+    "datei_sha256": "ef691705e47fd6db3af868e3b70b145ba9a9764e8e30599db54260f14827844e",
+    "first": "2026-12-22T16:42:31Z",
+    "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:51035362901"
+      "run:51104290084"
     ],
-    "last": "2026-12-22T11:08:00Z",
-    "lauf": "run:51035362901",
-    "signatur": "faktenfrische nicht bestanden: erstrecherche – noch nie faktengeprüft – keine veröffentlichung ohne aktuellen beleg"
+    "last": "2026-12-22T16:42:31Z",
+    "lauf": "run:51104290084",
+    "signatur": "quellen-gate nicht bestanden: quellenbasis fehlt – veröffentlichte ratgeber brauchen einen nicht-leeren `quellen:`-block im frontmatter (m<n>, #<n>–#<n>)"
   },
   "2026-12-22-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage": {
-    "datei_sha256": "35c55dec00534b430029c9c81b192e41e4c864f578a2179cbab1095dd9c5712c",
+    "datei_sha256": "a3eaecc19fc7a0eae6070edaba250f8697a039f11eb29cce940e32268cc99f80",
     "fassung_gewechselt": true,
-    "first": "2026-12-22T11:08:00Z",
+    "first": "2026-12-22T16:42:31Z",
     "grund": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:51035362901"
+      "run:51104290084"
     ],
-    "last": "2026-12-22T11:08:00Z",
-    "lauf": "run:51035362901",
+    "last": "2026-12-22T16:42:31Z",
+    "lauf": "run:51104290084",
     "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: das reduziert den bedarf an klimaanlagenbetrieb um bis zu <n> %."
   },
   "2026-12-22-stromspar-apps-so-findest-du-stromfresser-im-haushalt": {
-    "datei_sha256": "6afa1d45f513e1807db52db16575e70d22f32d239cc67ae090924fc3924af4da",
+    "datei_sha256": "39a242ae7b1d30b368e8079d12294e93bd2a4063c0903e4df42e995bdcf86825",
     "fassung_gewechselt": true,
-    "first": "2026-12-22T11:08:00Z",
+    "first": "2026-12-22T16:42:31Z",
     "grund": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild.",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:51035362901"
+      "run:51104290084"
     ],
-    "last": "2026-12-22T11:08:00Z",
-    "lauf": "run:51035362901",
+    "last": "2026-12-22T16:42:31Z",
+    "lauf": "run:51104290084",
     "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: wenn du diese schritte befolgst, hast du nach vier wochen ein klares bild."
   },
   "2026-12-22-vorrat-planen-leicht-gemacht-so-sparst-du-beim": {
-    "datei_sha256": "daafad2a1c4b805fc777981309c187e6bd229cad293ef956f4e927e0235ede1d",
+    "datei_sha256": "455bc6abe858e94d2a8542c9867f70b927416cc61621ae05ce8c7cada0c390ce",
     "fassung_gewechselt": true,
-    "first": "2026-12-22T11:08:00Z",
+    "first": "2026-12-22T16:42:31Z",
     "grund": "Reserve-Qualitäts-Gate: Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:51035362901"
+      "run:51104290084"
     ],
-    "last": "2026-12-22T11:08:00Z",
-    "lauf": "run:51035362901",
+    "last": "2026-12-22T16:42:31Z",
+    "lauf": "run:51104290084",
     "signatur": "reserve-qualitäts-gate: umfang: <n> wörter / <n> zeichen; premium verlangt mindestens <n>.<n> wörter und <n><score> zeichen"
   },
+  "2026-12-22-waeschetrockner-kosten-im-vergleich": {
+    "datei_sha256": "c0287861be53e0410c26b6eaa328e2731c0a32f20b3cdd278ba1b35e1abb8c10",
+    "first": "2026-12-22T16:42:31Z",
+    "grund": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
+    "hits": 1,
+    "klasse": "heilbar",
+    "laeufe": [
+      "run:51104290084"
+    ],
+    "last": "2026-12-22T16:42:31Z",
+    "lauf": "run:51104290084",
+    "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: programmlänge – ein baumwoll‑standardprogramm dauert <n> minuten."
+  },
   "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden": {
-    "datei_sha256": "740e21a95703dac24752021ec406dfa775b266de94440c6d4ba0ab3a980bfb4c",
-    "first": "2026-12-22T11:08:00Z",
+    "datei_sha256": "058f71aa300bd4b9984cf4e541bd9a0470f3446bf79eaeb65065595296004966",
+    "fassung_gewechselt": true,
+    "first": "2026-12-22T16:42:31Z",
     "grund": "Reserve-Qualitäts-Gate: RS5: 6 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Ein durchschnittlicher Einpersonenhaushalt nutzt rund 120 Liter pro Tag – das entspricht etwa 44 m³ im Jahr.",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:51035362901"
+      "run:51104290084"
     ],
-    "last": "2026-12-22T11:08:00Z",
-    "lauf": "run:51035362901",
+    "last": "2026-12-22T16:42:31Z",
+    "lauf": "run:51104290084",
     "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: ein durchschnittlicher einpersonenhaushalt nutzt rund <n> liter pro tag – das entspricht etwa <n> m³ im"
   },
   "2026-12-22-wlan-verbessern-verstaerker-oder-mesh-was-passt": {
-    "datei_sha256": "133427b3c541cf0d2abc7d9ba1d93f24b8491d00fb9cb0f082a28afa751cffc1",
+    "datei_sha256": "9bcb23cf29b8ab0bcdae66ac599f15c108e874ffd8e6f83efb248faec64517f3",
     "fassung_gewechselt": true,
-    "first": "2026-12-22T11:08:00Z",
-    "grund": "Reserve-Qualitäts-Gate: Umfang: 948 Wörter / 6885 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+    "first": "2026-12-22T16:42:31Z",
+    "grund": "Reserve-Qualitäts-Gate: Umfang: 956 Wörter / 6977 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:51035362901"
+      "run:51104290084"
     ],
-    "last": "2026-12-22T11:08:00Z",
-    "lauf": "run:51035362901",
+    "last": "2026-12-22T16:42:31Z",
+    "lauf": "run:51104290084",
     "signatur": "reserve-qualitäts-gate: umfang: <n> wörter / <n> zeichen; premium verlangt mindestens <n>.<n> wörter und <n><score> zeichen"
   }
 }

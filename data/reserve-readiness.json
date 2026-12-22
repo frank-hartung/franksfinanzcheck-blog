@@ -2,14 +2,14 @@
   "target": 6,
   "ready": 2,
   "pool_size": 12,
-  "generated_at": "2026-12-22T16:03:55Z",
+  "generated_at": "2026-12-22T16:42:31Z",
   "candidates": [
     {
       "slug": "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
       "ready": true,
       "sha256": "f74552be0427a8f4e70449cc06f9885a72de139c33e62cde3c932881620aff88",
       "flesch": 63.1,
-      "measured_at": "2026-12-22T11:05:42Z",
+      "measured_at": "2026-12-22T16:39:26Z",
       "score": 0.968,
       "parts": {
         "spelling": 0.86,
@@ -26,7 +26,7 @@
       "ready": true,
       "sha256": "d1129d349e0ac1737c0d2882610c31bf5153e12cf95701a96d60701178e01b64",
       "flesch": 62.4,
-      "measured_at": "2026-12-22T11:06:12Z",
+      "measured_at": "2026-12-22T16:40:06Z",
       "score": 0.984,
       "parts": {
         "spelling": 0.92,
@@ -41,9 +41,9 @@
     {
       "slug": "2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "ready": false,
-      "sha256": "e842a4ca2d4c3790cf237f0f043da44b21ec421fe9a3b6ab7d013e19b2412538",
+      "sha256": "7a5d5a01d39f610e5f8c84bb66a0894b38fd37a47a668697e972afd35785fae9",
       "flesch": 61.5,
-      "measured_at": "2026-12-22T16:02:48Z",
+      "measured_at": "2026-12-22T16:40:46Z",
       "reason": "Textverständnis-Gate nicht bestanden: R17-KEYWORD-DOPPEL: Verb „vergleichen“ steht zweimal im selben Satz: „Wer jetzt seine Kosten prüfen möchte, kann hier direkt vergleichen: Reiseangebote vergleichen.“ – Keyword in eine fertige Satzschabl",
       "details": [
         "🛑 2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
@@ -65,9 +65,9 @@
     {
       "slug": "2026-12-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "ready": false,
-      "sha256": "7fd14caa9d83ff4277e64e9428e0a273bf89a3cd781944729867b885bdcafb7d",
+      "sha256": "f61bbe12a110e9283de3430a6ca39e6d9eb73fd1107dc75411488818218d72d8",
       "flesch": 60.2,
-      "measured_at": "2026-12-22T16:03:17Z",
+      "measured_at": "2026-12-22T16:41:32Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -89,9 +89,9 @@
     {
       "slug": "2026-12-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
       "ready": false,
-      "sha256": "926a4de1572780a2b9f284371d54b751db79c069618e2e672d292804fe275b55",
+      "sha256": "8e20f93ce2bed8819132aa8da1f3528615fed8ad652e694610cb1c3850f85b25",
       "flesch": 61.5,
-      "measured_at": "2026-12-22T16:03:19Z",
+      "measured_at": "2026-12-22T16:41:34Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1175 Wörter / 8697 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1175 Wörter / 8697 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -110,9 +110,9 @@
     {
       "slug": "2026-12-22-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
       "ready": false,
-      "sha256": "d41581e0e212982a046ad6d52fe97832f2007a07e3f220179589b6823fd8dcd3",
+      "sha256": "52cd87fd9eacd16eaa998d1c7f80ae787857c5f5d82cfbfca710e8b0cdd1e081",
       "flesch": 66.5,
-      "measured_at": "2026-12-22T16:03:46Z",
+      "measured_at": "2026-12-22T16:42:17Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
         "🛑 2026-12-22-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
@@ -133,13 +133,13 @@
     {
       "slug": "2026-12-22-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "ready": false,
-      "sha256": "7a5a22288acd3c47fd332dd5832fd94f24290811890968de3adab630b0693f71",
-      "flesch": 60.9,
-      "measured_at": "2026-12-22T16:03:48Z",
+      "sha256": "4e53a675219ed8b3ef1b51bab46422eac02d4920cc02cfa04e4fad513720b31f",
+      "flesch": 60.6,
+      "measured_at": "2026-12-22T16:42:21Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
       "details": [
         "RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
-        "Umfang: 820 Wörter / 5950 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
+        "Umfang: 827 Wörter / 5998 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
       ],
       "score": 0.921,
       "parts": {
@@ -155,9 +155,9 @@
     {
       "slug": "2026-12-22-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
       "ready": false,
-      "sha256": "baad69a262ed18498e540d2b6d960d9c257c5b8c1770d9f91a1477b1ffc1cb20",
+      "sha256": "bb0201cc2a44e1db6800bfce78f325a07c27627f9be7026220e81b0111794d67",
       "flesch": 61.1,
-      "measured_at": "2026-12-22T16:03:49Z",
+      "measured_at": "2026-12-22T16:42:23Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild."
@@ -178,7 +178,7 @@
       "ready": false,
       "sha256": "c2a3fbecc04f9e560271f8bd778d9528743adaf84b763959be97744fa19a310d",
       "flesch": 62.9,
-      "measured_at": "2026-12-22T16:03:51Z",
+      "measured_at": "2026-12-22T16:42:25Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
@@ -196,11 +196,33 @@
       }
     },
     {
+      "slug": "2026-12-22-waeschetrockner-kosten-im-vergleich",
+      "ready": false,
+      "sha256": "f9db24466f27fc58373c72ceaa9da1d1a22bc101588dd69fc198a5ba0d10572a",
+      "flesch": 63.3,
+      "measured_at": "2026-12-22T16:42:27Z",
+      "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
+      "details": [
+        "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
+        "Umfang: 753 Wörter / 5884 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
+      ],
+      "score": 0.929,
+      "parts": {
+        "spelling": 0.92,
+        "meta": 1.0,
+        "structure": 0.7,
+        "typography": 1.0,
+        "uniqueness": 1.0,
+        "affiliate": 1.0,
+        "readability": 0.95
+      }
+    },
+    {
       "slug": "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
       "ready": false,
       "sha256": "4ce92a4c14424fa9e330d1aa56923171ce7ac00b923e3377abbf63add1fc79f6",
       "flesch": 65.3,
-      "measured_at": "2026-12-22T16:03:52Z",
+      "measured_at": "2026-12-22T16:42:29Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 6 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Ein durchschnittlicher Einpersonenhaushalt nutzt rund 120 Liter pro Tag – das entspricht etwa 44 m³ im Jahr.",
       "details": [
         "RS5: 6 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Ein durchschnittlicher Einpersonenhaushalt nutzt rund 120 Liter pro Tag – das entspricht etwa 44 m³ im Jahr.",
@@ -220,12 +242,12 @@
     {
       "slug": "2026-12-22-wlan-verbessern-verstaerker-oder-mesh-was-passt",
       "ready": false,
-      "sha256": "4c15c65e117a68e1d47c75734a5fdc43005a438cd613cdcab1ca52094820df0c",
-      "flesch": 61.7,
-      "measured_at": "2026-12-22T16:03:54Z",
-      "reason": "Reserve-Qualitäts-Gate: Umfang: 948 Wörter / 6885 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+      "sha256": "52305ebc77664c83262195c3980d715209c9e86e8c7b46bc895b289f891c5cda",
+      "flesch": 62.5,
+      "measured_at": "2026-12-22T16:42:31Z",
+      "reason": "Reserve-Qualitäts-Gate: Umfang: 956 Wörter / 6977 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
-        "Umfang: 948 Wörter / 6885 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
+        "Umfang: 956 Wörter / 6977 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
       ],
       "score": 0.917,
       "parts": {
@@ -237,49 +259,11 @@
         "affiliate": 1.0,
         "readability": 0.95
       }
-    },
-    {
-      "slug": "2026-12-22-waeschetrockner-kosten-im-vergleich",
-      "ready": false,
-      "sha256": "84efe541c82055ffa2b071e39e59fff76127904058aad791daaf04f5cc1b6e32",
-      "flesch": 65.8,
-      "measured_at": "2026-12-22T16:03:55Z",
-      "reason": "Reserve-Qualitäts-Gate: RS5: 5 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Ein moderner Kondensationstrockner verbraucht zwischen 1,5 kWh und 3,5 kWh pro Durchlauf.",
-      "details": [
-        "RS5: 5 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Ein moderner Kondensationstrockner verbraucht zwischen 1,5 kWh und 3,5 kWh pro Durchlauf.",
-        "Umfang: 744 Wörter / 5728 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
-      ],
-      "score": 0.899,
-      "parts": {
-        "spelling": 0.92,
-        "meta": 1.0,
-        "structure": 0.7,
-        "typography": 0.7,
-        "uniqueness": 1.0,
-        "affiliate": 1.0,
-        "readability": 0.95
-      }
     }
   ],
   "measurement": {
-    "kind": "partial",
-    "run_id": "51103467069",
+    "kind": "full",
+    "run_id": "51104290084",
     "run_attempt": "1"
-  },
-  "recert": {
-    "at": "2026-12-22T16:03:55Z",
-    "renewed": [
-      "2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-      "2026-12-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
-      "2026-12-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
-      "2026-12-22-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
-      "2026-12-22-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
-      "2026-12-22-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
-      "2026-12-22-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
-      "2026-12-22-waeschetrockner-kosten-im-vergleich",
-      "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
-      "2026-12-22-wlan-verbessern-verstaerker-oder-mesh-was-passt"
-    ],
-    "tool": "scripts/reserve_recert.py"
   }
 }
