@@ -1,0 +1,177 @@
+# ============================================================
+#  AUTOMATION-TAKT DEPLOYEN – Befund „Blogautomatik dauerhaft
+#  beheben" (PR #1514), eigener Deploy-Weg nach M-14.
+#
+#  WARUM EIN EIGENES WORKFLOW:
+#    · Der Takt ist secret-tragend (GITHUB_TOKEN mit actions:write,
+#      HEALTHCHECKS_URL) und phasenweise freizugeben (Runbook
+#      cloudflare/automation-takt/README.md): Jeder Deploy ist ein
+#      WILLENSakt mit Environment-Freigabe.
+#    · worker-deploy.yml und seine Zugangskette (worker_zugang.py)
+#      sind auf KV/D1-Worker auditiert (M-14, WF-829B/#922) und
+#      werden bewusst NICHT erweitert. Hier greifen dieselben
+#      Bausteine: gepinntes Wrangler aus tools/wrangler, Manifest-
+#      Wache, worker_deploy_vorbereiten.py, worker_environment_guard.
+#    · `nur_manuell: True` in der Worker-Registry: automation-takt
+#      wird niemals automatisch aus Pfadänderungen gewählt.
+#
+#  TRIGGER-VERTRAG:
+#    · ausschließlich workflow_dispatch (bewusster Freigabe-Akt).
+#    · Push/PR-Tests der Worker-Dateien laufen in
+#      automation-takt-tests.yml (geheimnisfrei, inkl. workerd).
+#    · Kein stilles Skip-Grün: Eine nicht-main-Ref macht den Lauf rot,
+#      bevor ein Produktions-Environment angefordert wird (im Tests-Job
+#      und erneut im Deploy-Job nach der Freigabe).
+#
+#  SECRETS (Environment `cloudflare-produktion`, dieselbe Freigabe wie
+#  der klassische Worker-Deploy):
+#    CF_WORKERS_DEPLOY_TOKEN  – eigener API-Token NUR für Worker-Deploys
+#    CLOUDFLARE_ACCOUNT_ID    – Konto-ID
+#  Optional, damit auch die Worker-eigenen Secrets repo-gouverniert
+#  gesetzt werden können (Werte werden nie geloggt oder gelistet):
+#    AUTOMATION_TAKT_GITHUB_TOKEN    – Fine-grained PAT, Actions: write
+#    AUTOMATION_TAKT_HEALTHCHECKS_URL – https://hc-ping.com/<UUID>
+#  Ohne diese beiden bleibt ein bestehendes Worker-Secret unverändert;
+#  ein Erstdeploy ohne Secrets ist fail-closed (kein GitHub-Dispatch).
+# ============================================================
+name: Automation-Takt deployen
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: automation-takt-deploy
+  cancel-in-progress: false
+
+jobs:
+  # Geheimnisfreie Tests IMMER vor dem Freigabe-Job; ohne Environment.
+  tests:
+    name: Takt-Tests (ohne Deployment)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Ref-Guard (Deploys nur von main, vor jeder Freigabe)
+        env:
+          REF: ${{ github.ref }}
+        run: |
+          set -euo pipefail
+          if [ "$REF" != "refs/heads/main" ]; then
+            echo "::error::Der Automation-Takt wird nur von refs/heads/main deployt (Ref: $REF)."
+            exit 1
+          fi
+
+      - name: Node bereitstellen
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+
+      - name: Manifest-Wache (package.json & Lockfile vor npm ci)
+        run: |
+          set -euo pipefail
+          python3 scripts/manifest_guard.py --selftest
+          python3 scripts/manifest_guard.py
+
+      - name: Takt-Tests (Node offline + workerd, geheimnisfrei)
+        run: python3 scripts/ci_tests.py --titel "Automation-Takt-Tests" -- bash -c 'set -euo pipefail; cd cloudflare/automation-takt && npm ci --ignore-scripts --no-audit --no-fund && node --test test/worker.test.mjs test/workerd.test.mjs'
+
+      - name: Deploy-Vorbereitung selbsttesten (offline, ohne Schreiben)
+        run: python3 scripts/worker_deploy_vorbereiten.py --selftest
+
+  deploy:
+    name: Takt deployen
+    needs: tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment:
+      name: cloudflare-produktion
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Ref-Guard (nach Freigabe erneut, fail-closed)
+        env:
+          REF: ${{ github.ref }}
+        run: |
+          set -euo pipefail
+          if [ "$REF" != "refs/heads/main" ]; then
+            echo "::error::Der Automation-Takt wird nur von refs/heads/main deployt (Ref: $REF)."
+            exit 1
+          fi
+
+      # Das Gate kann älter sein als die Freigabe. Vor dem ersten Schritt
+      # mit Cloudflare-Zugang erneut prüfen (fail-closed, read-only).
+      - name: Produktions-Environment absichern (nach Freigabe)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 scripts/worker_environment_guard.py --check
+
+      - name: Node bereitstellen
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+
+      - name: Manifest-Wache (vor npm ci)
+        run: |
+          set -euo pipefail
+          python3 scripts/manifest_guard.py --selftest
+          python3 scripts/manifest_guard.py
+
+      - name: Takt-Tests (abgesichert, vor Cloudflare-Zugang)
+        run: python3 scripts/ci_tests.py --titel "Automation-Takt-Tests (Deploy-Job)" -- bash -c 'set -euo pipefail; cd cloudflare/automation-takt && npm ci --ignore-scripts --no-audit --no-fund && node --test test/worker.test.mjs test/workerd.test.mjs'
+
+      - name: Konfiguration vorbereiten (Struktur, workers_dev = false)
+        run: python3 scripts/worker_deploy_vorbereiten.py --vorbereiten automation-takt
+
+      - name: Wrangler installieren (gepinnt, ohne Install-Skripte)
+        run: npm ci --ignore-scripts --no-audit --no-fund --prefix tools/wrangler
+
+      - name: Deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_WORKERS_DEPLOY_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::CF_WORKERS_DEPLOY_TOKEN oder CLOUDFLARE_ACCOUNT_ID fehlt im Environment cloudflare-produktion."
+            exit 1
+          fi
+          WRANGLER_SEND_METRICS=false tools/wrangler/node_modules/.bin/wrangler deploy --config cloudflare/automation-takt/wrangler.toml
+
+      # Optional: Worker-eigene Secrets repo-gouverniert setzen. Werte
+      # laufen ausschließlich über eine printf-Pipe in wrangler – nie als
+      # Argument, nie in Logs oder Step Summaries. Fehlt ein Environment-
+      # Secret, bleibt das bestehende Worker-Secret unangetastet.
+      - name: Worker-Secrets setzen (nur wenn im Environment hinterlegt)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_WORKERS_DEPLOY_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          TAKT_GITHUB_TOKEN: ${{ secrets.AUTOMATION_TAKT_GITHUB_TOKEN }}
+          TAKT_HEALTHCHECKS_URL: ${{ secrets.AUTOMATION_TAKT_HEALTHCHECKS_URL }}
+        run: |
+          set -euo pipefail
+          if [ -n "$TAKT_GITHUB_TOKEN" ]; then
+            printf '%s' "$TAKT_GITHUB_TOKEN" | WRANGLER_SEND_METRICS=false tools/wrangler/node_modules/.bin/wrangler secret put GITHUB_TOKEN --config cloudflare/automation-takt/wrangler.toml
+            echo "Worker-Secret GITHUB_TOKEN gesetzt (Wert wird nie ausgegeben)."
+          else
+            echo "AUTOMATION_TAKT_GITHUB_TOKEN nicht hinterlegt – bestehendes Worker-Secret bleibt unverändert."
+          fi
+          if [ -n "$TAKT_HEALTHCHECKS_URL" ]; then
+            printf '%s' "$TAKT_HEALTHCHECKS_URL" | WRANGLER_SEND_METRICS=false tools/wrangler/node_modules/.bin/wrangler secret put HEALTHCHECKS_URL --config cloudflare/automation-takt/wrangler.toml
+            echo "Worker-Secret HEALTHCHECKS_URL gesetzt (Wert wird nie ausgegeben)."
+          else
+            echo "AUTOMATION_TAKT_HEALTHCHECKS_URL nicht hinterlegt – bestehendes Worker-Secret bleibt unverändert."
+          fi
+
+      - name: Deploy-Nachweis (eigener Schritt, Step Summary)
+        run: python3 scripts/worker_deploy_vorbereiten.py --nachweis automation-takt

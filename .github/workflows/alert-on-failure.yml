@@ -151,6 +151,11 @@ on:
       - "Premium-Governance"
       - "Sicherheits-Wache"   # AUDIT 15.10.2026 (F-01..F-10): Header, Inhalts-HTML, Worker-Betrieb (Budget/Bot-Schutz/Exporte) und die n8n-Kette – ein still roter Lauf wäre der Rückfall in genau die Befunde, die das Audit belegt hat
       - "Cloudflare-Worker deployen"   # WF-E813 (26.10.2026): Der Deploy ist der Heilungsschritt der Sicherheits-Wache (Runbook D2) und stand dennoch seit 25.10. still rot – fail-closed wegen fehlendem Produktions-Zugang, ohne eine einzige Meldung
+      # Befund PR #1514 (Blogautomatik): Der Deploy-Weg des externen Taktgebers.
+      # Ein still roter Lauf hieße: Der Wiederanlauf der Blog-Wachen ist nicht
+      # ausgerollt oder nicht aktuell – und niemand erfährt es. Genau die
+      # Stille, die dieser Takt behebt, darf hier nicht neu entstehen.
+      - "Automation-Takt deployen"
       # WF-829B/#922 (29.10.2026): Der Prüfknopf zum Deploy-Zugang. Er liest
       # nur (Token-Gültigkeit + bestehende Bindungen) und ändert nichts. Ein
       # Rot hier ist dieselbe Ursache wie ein roter Deploy – und genau deshalb

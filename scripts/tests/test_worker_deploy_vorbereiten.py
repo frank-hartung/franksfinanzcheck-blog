@@ -48,6 +48,17 @@ class Selbsttest(unittest.TestCase):
         self.assertEqual(wdv.plan({"EREIGNIS": "workflow_dispatch", "AUSWAHL": "ki-assistent",
                                    "REF": "refs/heads/arena/feature"}), [])
 
+    def test_automation_takt_nie_automatisch(self):
+        # Befund PR #1514: secret-tragend, phasenweise freizugeben – Deploy
+        # nur über den eigenen Workflow mit Environment-Freigabe.
+        self.assertNotIn("automation-takt", wdv.plan({"EREIGNIS": "push", "GEAENDERT": "*"}))
+        self.assertEqual(wdv.plan({"EREIGNIS": "workflow_dispatch", "AUSWAHL": "automation-takt",
+                                   "REF": "refs/heads/main"}), ["automation-takt"])
+        self.assertEqual(wdv.plan({"EREIGNIS": "workflow_dispatch", "AUSWAHL": "automation-takt",
+                                   "REF": "refs/heads/arena/feature"}), [])
+        ok, gruende, _ = wdv.pruefe("automation-takt", {})
+        self.assertTrue(ok, f"automation-takt: {gruende}")
+
 
 class WorkflowVertrag(unittest.TestCase):
     @classmethod
@@ -98,6 +109,73 @@ class WorkflowVertrag(unittest.TestCase):
         self.assertIn('python3 scripts/worker_deploy_vorbereiten.py --nachweis "$WORKER"', schritt)
         self.assertIn("set -euo pipefail", schritt)
         self.assertNotRegex(schritt, r"(?m)^\s+(if|continue-on-error):")
+
+
+class AutomationTaktDeployVertrag(unittest.TestCase):
+    """Befund PR #1514: eigener freigabepflichtiger Deploy-Weg ohne
+    Erweiterung der auditierten worker-deploy.yml und ihrer Zugangskette."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.pfad = ROOT / ".github" / "workflows" / "automation-takt-deploy.yml"
+        cls.text = cls.pfad.read_text(encoding="utf-8")
+        cls.wf = yaml.safe_load(cls.text) if yaml is not None else None
+
+    def test_nur_workflow_dispatch(self):
+        if self.wf is not None:
+            # YAML 1.1 liest das nackte `on:` als booleschen Schlüssel True.
+            on_block = self.wf.get("on", self.wf.get(True))
+            self.assertEqual(set(on_block), {"workflow_dispatch"})
+        else:
+            self.assertNotIn("pull_request:", self.text)
+            self.assertNotIn("\npush:", self.text)
+
+    def test_ref_guard_vor_jeder_freigabe(self):
+        # Kein stilles Skip-Grün: Nicht-main-Ref macht den Lauf rot, bevor
+        # ein Produktions-Environment angefordert wird – der erste Ref-Guard
+        # liegt im tests-Job OHNE Environment, der zweite im Deploy-Job.
+        self.assertGreaterEqual(self.text.count("nur von refs/heads/main deployt"), 2)
+        self.assertLess(self.text.find("nur von refs/heads/main deployt"),
+                        self.text.find("name: cloudflare-produktion"))
+
+    def test_environment_freigabe_und_minimalrechte(self):
+        if self.wf is not None:
+            self.assertEqual(self.wf["jobs"]["deploy"]["needs"], "tests")
+            self.assertEqual(self.wf["jobs"]["deploy"]["environment"]["name"],
+                             "cloudflare-produktion")
+            self.assertEqual(self.wf["permissions"], {"contents": "read"})
+            for job in self.wf["jobs"].values():
+                for schritt in job["steps"]:
+                    if str(schritt.get("uses", "")).startswith("actions/checkout@"):
+                        self.assertIs(schritt["with"]["persist-credentials"], False)
+        else:
+            self.assertRegex(self.text, r"environment:\s*\n\s+name:\s+cloudflare-produktion")
+
+    def test_gepinnter_wrangler_und_kein_workers_ai_token(self):
+        self.assertIn("npm ci --ignore-scripts", self.text)
+        self.assertIn("wrangler deploy --config cloudflare/automation-takt/wrangler.toml", self.text)
+        self.assertNotIn("npx wrangler", self.text)
+        self.assertIn("secrets.CF_WORKERS_DEPLOY_TOKEN", self.text)
+        self.assertNotIn("secrets.CLOUDFLARE_API_TOKEN", self.text)
+
+    def test_reihenfolge_tests_vorbereiten_deploy_nachweis(self):
+        pos_tests = self.text.find("node --test test/worker.test.mjs test/workerd.test.mjs")
+        pos_vorbereiten = self.text.find(
+            "worker_deploy_vorbereiten.py --vorbereiten automation-takt")
+        pos_deploy = self.text.find("wrangler deploy --config")
+        pos_nachweis = self.text.find(
+            "worker_deploy_vorbereiten.py --nachweis automation-takt")
+        self.assertGreater(pos_tests, -1)
+        self.assertGreater(pos_vorbereiten, pos_tests)
+        self.assertGreater(pos_deploy, pos_vorbereiten)
+        self.assertGreater(pos_nachweis, pos_deploy,
+                           "Nach wrangler deploy muss der Deploy-Nachweis folgen")
+
+    def test_secret_werte_nur_ueber_printf_pipe(self):
+        self.assertIn("printf '%s'", self.text)
+        self.assertNotIn('wrangler secret put "$', self.text)
+        self.assertNotIn("echo \"$TAKT_GITHUB_TOKEN\"", self.text)
+        self.assertNotIn("echo \"$TAKT_HEALTHCHECKS_URL\"", self.text)
 
 
 class KeinScheinGruen815(unittest.TestCase):
