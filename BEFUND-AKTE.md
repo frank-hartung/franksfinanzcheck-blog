@@ -117,10 +117,10 @@ Datei: `content/posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich
 |---|---|---|---|---|---|
 | `20c08cb650ef6e24af64` | luecke | 47 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Ratgeber vernachlässigt bei der Kalkulation der Sparfähigkeit die massive Preissteigerung bei Energie (+14,9 %), die das Budget für monatliche Sparraten erheblich belastet. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
 | `6aafb23c0c6dbb06ce3b` | veraltet | 47 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die im Rechenbeispiel zur Realrendite genutzte Inflationsrate von 2 % ist veraltet; die vorläufige Rate für Oktober 2026 beträgt laut Statistischem Bundesamt 2,8 %. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `37e0b592433e2bbbd9c7` | praezision | 1 T | Text unverändert seit dem Befund | Die Angabe einer TER von 0,15 % für einen MSCI ACWI ist ein konkreter Marktwert, der weder durch die Fundstellen belegt noch als rein fiktive Modellannahme ausreichend isoliert ist. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `472802b5f3447744f883` | praezision | 1 T | Text unverändert seit dem Befund | Die pauschale Behauptung über 'beste Tage' beim Market Timing ist ein Superlativ ohne messbare Datenbasis oder Verweis auf eine entsprechende Untersuchung. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `8b7142bcd60f15b3e6ce` | luecke | 1 T | Text unverändert seit dem Befund | Die genannten Inflationsdaten für Oktober 2026 (2,8 % Gesamt, 14,9 % Energie) werden durch die allgemeine Übersichtsseite nicht gestützt; zudem liegt das im Beleg genannte Abrufdatum (August 2026) vor dem Berichtszeitraum (Oktober 2026). | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `a755f8339b5f0d339cba` | luecke | 1 T | Text unverändert seit dem Befund | Für den Referenzwert zur Risikoreduktion nach 15 Jahren fehlt die Nennung eines Absenders oder einer statistischen Basis (z. B. historisches Renditedreieck). | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `37e0b592433e2bbbd9c7` | praezision | 0 T | Text unverändert seit dem Befund | Die Angabe einer TER von 0,15 % für einen MSCI ACWI ist ein konkreter Marktwert, der weder durch die Fundstellen belegt noch als rein fiktive Modellannahme ausreichend isoliert ist. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `472802b5f3447744f883` | praezision | 0 T | Text unverändert seit dem Befund | Die pauschale Behauptung über 'beste Tage' beim Market Timing ist ein Superlativ ohne messbare Datenbasis oder Verweis auf eine entsprechende Untersuchung. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `8b7142bcd60f15b3e6ce` | luecke | 0 T | Text unverändert seit dem Befund | Die genannten Inflationsdaten für Oktober 2026 (2,8 % Gesamt, 14,9 % Energie) werden durch die allgemeine Übersichtsseite nicht gestützt; zudem liegt das im Beleg genannte Abrufdatum (August 2026) vor dem Berichtszeitraum (Oktober 2026). | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `a755f8339b5f0d339cba` | luecke | 0 T | Text unverändert seit dem Befund | Für den Referenzwert zur Risikoreduktion nach 15 Jahren fehlt die Nennung eines Absenders oder einer statistischen Basis (z. B. historisches Renditedreieck). | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 20c08cb650ef6e24af64 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -140,10 +140,10 @@ Datei: `content/posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten
 | `24f05ddc03ffdd50118f` | praezision | 47 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Kalkulation der Fixkostenersparnis bei Energie (Strom/Gas) ist unpräzise, da sie den aktuellen Preisanstieg von +14,9 % bei Energieprodukten nicht einbezieht. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
 | `4816322f061dfdc03bcd` | luecke | 47 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Bei den Einsparpotenzialen für Lebensmittel fehlt der Bezug zur aktuellen Preissteigerung von +0,4 % bei Nahrungsmitteln. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
 | `7017065ee7c74c7ae452` | veraltet | 47 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel nutzt Kostenszenarien für 2024/2025, während aktuelle Daten für Oktober 2026 eine Inflationsrate von +2,8 % ausweisen. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `0d14fa0214de37516ed3` | luecke | 1 T | Text unverändert seit dem Befund | Die Angabe einer Inflationsrate von 2,8 % für Oktober 2026 wird durch die Quelle nicht belegt, da diese auf den 14.08.2026 datiert ist und somit keine Daten für diesen Zeitraum enthalten kann. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `27ba1df3c2fc5e700d86` | luecke | 1 T | Text unverändert seit dem Befund | Die Preissteigerung bei Nahrungsmitteln (+0,4 %) für Oktober 2026 wird von der verlinkten Übersichtsseite nicht ausgewiesen; eine allgemeine Themen-Übersicht belegt keine konkreten Prozentwerte. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `de65803a98a29f6d85bc` | luecke | 1 T | Text unverändert seit dem Befund | Der Anstieg der Energiepreise um 14,9 % für Oktober 2026 ist in der verlinkten Übersicht nicht enthalten; zudem liegt das Abrufdatum der Quelle (August 2026) vor dem behaupteten Datenstand. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `e0b9b5930f1189f4bd09` | luecke | 1 T | Text unverändert seit dem Befund | Die Angabe eines kostenlosen Girokontos (0 €) erfolgt ohne Nennung von Bedingungen oder der Zielgruppe (z. B. Gehaltseingang), was gemäß Regel 10c für Haushaltskunden zwingend erforderlich ist. | – |
+| `0d14fa0214de37516ed3` | luecke | 0 T | Text unverändert seit dem Befund | Die Angabe einer Inflationsrate von 2,8 % für Oktober 2026 wird durch die Quelle nicht belegt, da diese auf den 14.08.2026 datiert ist und somit keine Daten für diesen Zeitraum enthalten kann. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `27ba1df3c2fc5e700d86` | luecke | 0 T | Text unverändert seit dem Befund | Die Preissteigerung bei Nahrungsmitteln (+0,4 %) für Oktober 2026 wird von der verlinkten Übersichtsseite nicht ausgewiesen; eine allgemeine Themen-Übersicht belegt keine konkreten Prozentwerte. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `de65803a98a29f6d85bc` | luecke | 0 T | Text unverändert seit dem Befund | Der Anstieg der Energiepreise um 14,9 % für Oktober 2026 ist in der verlinkten Übersicht nicht enthalten; zudem liegt das Abrufdatum der Quelle (August 2026) vor dem behaupteten Datenstand. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `e0b9b5930f1189f4bd09` | luecke | 0 T | Text unverändert seit dem Befund | Die Angabe eines kostenlosen Girokontos (0 €) erfolgt ohne Nennung von Bedingungen oder der Zielgruppe (z. B. Gehaltseingang), was gemäß Regel 10c für Haushaltskunden zwingend erforderlich ist. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 24f05ddc03ffdd50118f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -316,9 +316,9 @@ Datei: `content/posts/2026-10-28-flugvergleich-im-winter-so-findest-du-echte-bil
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
 | `cf60024b74a5e86b50c0` | luecke | 33 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die statistische Aussage zur Preisgünstigkeit von Dienstag und Mittwoch ist eine Marktprognose ohne Beleg in der genannten Quelle. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `174459248fb22d3c1a58` | praezision | 1 T | Text unverändert seit dem Befund | Die Warnung vor Preissteigerungen durch Cookies (Incognito-Modus) wird in der Quelle nicht als belegte Kostenfalle oder Mechanismus genannt. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `8c132945f1733bd3136a` | luecke | 1 T | Text unverändert seit dem Befund | Die statistische Aussage zu günstigeren Preisen an Dienstagen und Mittwochen ist ein Marktdatum ohne Fundstelle in der Quelle. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `d0b8e1b9ced182d80acd` | luecke | 1 T | Text unverändert seit dem Befund | Die Modellrechnung (Faktor 2,64) basiert auf Pauschalwerten für Gepäck und Sitze, die nicht durch Marktdaten der Quelle gedeckt sind. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `174459248fb22d3c1a58` | praezision | 0 T | Text unverändert seit dem Befund | Die Warnung vor Preissteigerungen durch Cookies (Incognito-Modus) wird in der Quelle nicht als belegte Kostenfalle oder Mechanismus genannt. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `8c132945f1733bd3136a` | luecke | 0 T | Text unverändert seit dem Befund | Die statistische Aussage zu günstigeren Preisen an Dienstagen und Mittwochen ist ein Marktdatum ohne Fundstelle in der Quelle. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `d0b8e1b9ced182d80acd` | luecke | 0 T | Text unverändert seit dem Befund | Die Modellrechnung (Faktor 2,64) basiert auf Pauschalwerten für Gepäck und Sitze, die nicht durch Marktdaten der Quelle gedeckt sind. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cf60024b74a5e86b50c0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -791,9 +791,9 @@ Datei: `content/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/ind
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `3fb91ad1e24531f1b5d1` | luecke | 1 T | Text unverändert seit dem Befund | Der für App-Anbieter relevante Regulierungsrahmen (Zulassungspflicht für Kontoinformationsdienste) wird erwähnt, aber nicht durch die BaFin-Quelle belegt. | – |
-| `cd40b4a0eea8a19acc9d` | luecke | 1 T | Text unverändert seit dem Befund | Die Angabe, dass Lebenshaltungskosten oft über 50 % des Nettoeinkommens liegen, ist ein unbelegtes Marktdatum. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `d8da7955aa1fbea751c7` | luecke | 1 T | Text unverändert seit dem Befund | Spezifische Marktdaten zu Strompreisen (42 ct/kWh) und DSL-Tarifen sowie der Referenzverbrauch (3.500 kWh) fehlen in den Quellen. | – |
+| `3fb91ad1e24531f1b5d1` | luecke | 0 T | Text unverändert seit dem Befund | Der für App-Anbieter relevante Regulierungsrahmen (Zulassungspflicht für Kontoinformationsdienste) wird erwähnt, aber nicht durch die BaFin-Quelle belegt. | – |
+| `cd40b4a0eea8a19acc9d` | luecke | 0 T | Text unverändert seit dem Befund | Die Angabe, dass Lebenshaltungskosten oft über 50 % des Nettoeinkommens liegen, ist ein unbelegtes Marktdatum. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `d8da7955aa1fbea751c7` | luecke | 0 T | Text unverändert seit dem Befund | Spezifische Marktdaten zu Strompreisen (42 ct/kWh) und DSL-Tarifen sowie der Referenzverbrauch (3.500 kWh) fehlen in den Quellen. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3fb91ad1e24531f1b5d1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -807,7 +807,7 @@ Datei: `content/posts/2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismu
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `efa222efbc6799636a7f` | praezision | 1 T | Text unverändert seit dem Befund | Die Einsparungen werden als Fakten ('Typische Ersparnis') statt als Modellannahmen deklariert; die zugrunde liegenden Referenzwerte fehlen in der genannten Quelle. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `efa222efbc6799636a7f` | praezision | 0 T | Text unverändert seit dem Befund | Die Einsparungen werden als Fakten ('Typische Ersparnis') statt als Modellannahmen deklariert; die zugrunde liegenden Referenzwerte fehlen in der genannten Quelle. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden efa222efbc6799636a7f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -819,10 +819,10 @@ Datei: `content/posts/2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahl
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `0443661e8d7a5606c3fb` | praezision | 1 T | Text unverändert seit dem Befund | Die Haftungsgrenze von 50 Euro ist kein frei gewählter Modellwert, sondern die gesetzliche Obergrenze für Verbraucher bei nicht autorisierten Zahlungen vor der Sperranzeige gemäß Zahlungsdiensterecht. | – |
-| `1eb52ad82f673c85eda9` | luecke | 1 T | Text unverändert seit dem Befund | Für die Angabe des üblichen Kreditrahmens (500 bis 5.000 €) fehlt ein Beleg durch Marktdaten oder eine Referenz auf Verbraucherschutz-Standards, da dies als Marktfaktum positioniert wird. | – |
-| `9f45bc10131be5762a97` | luecke | 1 T | Text unverändert seit dem Befund | Angesichts der laut Bundesbank-Prognose vom Dezember 2026 anhaltend erhöhten Inflation ist der Hinweis auf potenziell weiter steigende Sollzinsen für die Kostenplanung des Lesers relevant. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `e6e0be7fa694284c30a3` | praezision | 1 T | Text unverändert seit dem Befund | Das Versprechen, die 'besten Tarife' zu finden, ist ohne Nennung der Auswahlkriterien und der Marktabdeckung unpräzise; Portale zeigen systembedingt nur eine Auswahl des Gesamtmarktes. | – |
+| `0443661e8d7a5606c3fb` | praezision | 0 T | Text unverändert seit dem Befund | Die Haftungsgrenze von 50 Euro ist kein frei gewählter Modellwert, sondern die gesetzliche Obergrenze für Verbraucher bei nicht autorisierten Zahlungen vor der Sperranzeige gemäß Zahlungsdiensterecht. | – |
+| `1eb52ad82f673c85eda9` | luecke | 0 T | Text unverändert seit dem Befund | Für die Angabe des üblichen Kreditrahmens (500 bis 5.000 €) fehlt ein Beleg durch Marktdaten oder eine Referenz auf Verbraucherschutz-Standards, da dies als Marktfaktum positioniert wird. | – |
+| `9f45bc10131be5762a97` | luecke | 0 T | Text unverändert seit dem Befund | Angesichts der laut Bundesbank-Prognose vom Dezember 2026 anhaltend erhöhten Inflation ist der Hinweis auf potenziell weiter steigende Sollzinsen für die Kostenplanung des Lesers relevant. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `e6e0be7fa694284c30a3` | praezision | 0 T | Text unverändert seit dem Befund | Das Versprechen, die 'besten Tarife' zu finden, ist ohne Nennung der Auswahlkriterien und der Marktabdeckung unpräzise; Portale zeigen systembedingt nur eine Auswahl des Gesamtmarktes. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0443661e8d7a5606c3fb --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1368,9 +1368,9 @@ Seite: `2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet`
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
 | `78969434dfaab5679386` | praezision | 27 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Pauschale 15 %‑Ersparnis‑Regel ohne Quellenangabe oder Modellkennzeichnung. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `30718ee7138fca757816` | luecke | 1 T | Text unverändert seit dem Befund | Der Artikel nennt allgemeine gesetzliche Regelungen, lässt aber die spezifischen 'Unternehmenspflichten' unerwähnt, die laut Bundesnetzagentur den verbindlichen Rahmen für Anbieter bilden. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `4b98b7beed6e2f4b8e69` | luecke | 1 T | Text unverändert seit dem Befund | Der technologische Wechsel von DSL zu Glasfaser unterliegt dem spezifischen regulatorischen Prozess der 'Kupfer-Glas-Migration', der im Ratgeber für Wechsler nicht adressiert wird. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `e9643da498d49bc6f1e3` | praezision | 1 T | Text unverändert seit dem Befund | Die Rufnummernmitnahme ist regulatorisch im Fachbereich 'Nummerierung' verankert, was für die Durchsetzung von Verbraucherrechten gegenüber den Anbietern relevant ist. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `30718ee7138fca757816` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel nennt allgemeine gesetzliche Regelungen, lässt aber die spezifischen 'Unternehmenspflichten' unerwähnt, die laut Bundesnetzagentur den verbindlichen Rahmen für Anbieter bilden. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `4b98b7beed6e2f4b8e69` | luecke | 0 T | Text unverändert seit dem Befund | Der technologische Wechsel von DSL zu Glasfaser unterliegt dem spezifischen regulatorischen Prozess der 'Kupfer-Glas-Migration', der im Ratgeber für Wechsler nicht adressiert wird. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `e9643da498d49bc6f1e3` | praezision | 0 T | Text unverändert seit dem Befund | Die Rufnummernmitnahme ist regulatorisch im Fachbereich 'Nummerierung' verankert, was für die Durchsetzung von Verbraucherrechten gegenüber den Anbietern relevant ist. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 78969434dfaab5679386 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1682,8 +1682,8 @@ Seite: `2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed`
 | `2a5c87b95aa46131f576` | luecke | 3 T | Text unverändert seit dem Befund | Alle genannten Dienste sind (nach aktuellem Stand) kostenlos; das ist ein Hinweis, keine Garantie. | [Quelle](https://www.heise.de/ratgeber/E-Auto-als-Stromspeicher-Ein-Blick-auf-Wallboxen-fuer-V2G-und-V2H-11488335.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus) |
 | `40f818cafad1fcfdd871` | praezision | 3 T | Text unverändert seit dem Befund | Die besten kostenlosen DNS-Anbieter im Vergleich | [Quelle](https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag) |
 | `987625ed779e8495170d` | praezision | 3 T | Text unverändert seit dem Befund | Wähle Cloudflare, wenn du maximal schneller surfen willst. | [Quelle](https://www.heise.de/meinung/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11565853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag) |
-| `6cfbc8d88f6630e83472` | luecke | 1 T | Text unverändert seit dem Befund | Der Artikel empfiehlt einen Partner-Vergleich für DSL-Tarife, lässt aber den Hinweis auf die von der Bundesnetzagentur regulierten unabhängigen Vergleichsinstrumente im Sektor vermissen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `e19e946171561c319676` | luecke | 1 T | Text unverändert seit dem Befund | Bei der Kritik an trägen Provider-Servern fehlt der relevante Regulierungsrahmen der Unternehmenspflichten, die von der Aufsichtsbehörde für den Telekommunikationssektor definiert werden. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `6cfbc8d88f6630e83472` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel empfiehlt einen Partner-Vergleich für DSL-Tarife, lässt aber den Hinweis auf die von der Bundesnetzagentur regulierten unabhängigen Vergleichsinstrumente im Sektor vermissen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `e19e946171561c319676` | luecke | 0 T | Text unverändert seit dem Befund | Bei der Kritik an trägen Provider-Servern fehlt der relevante Regulierungsrahmen der Unternehmenspflichten, die von der Aufsichtsbehörde für den Telekommunikationssektor definiert werden. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2f9e297b28e776f50b71 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1767,8 +1767,8 @@ Seite: `2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken`
 |---|---|---|---|---|---|
 | `5df44bc6441982728e63` | luecke | 4 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel nutzt den Begriff Grundversorgung für eine Ersparnisrechnung, ohne zu klären, dass laut Gutachten 49 % der Haushalte den Unterschied zum Sondervertrag gar nicht kennen. | – |
 | `84a569ed8fd6948f252b` | praezision | 4 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Behauptung saisonaler Preisvorteile im Oktober ist eine unbelegte Marktprognose; die Bundesnetzagentur hat erst im November 2026 Regeln zur Erhebung valider Marktdaten (HEDWIG) festgelegt. | – |
-| `5110c277b918d7084817` | luecke | 1 T | Text unverändert seit dem Befund | Die Behauptung, Energiepreise würden saisonal anziehen ('wenn alle gleichzeitig suchen'), ist eine Prognose ohne Datenbeleg oder Quellenverweis auf der Referenzseite. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `d1f4f171a5d300409ae4` | luecke | 1 T | Text unverändert seit dem Befund | Der Referenzwert von 15.000 kWh für den Gasverbrauch wird ohne konkrete Quelle als Marktfakt verwendet; die verlinkte BNetzA-Übersichtsseite enthält diesen Wert nicht. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `5110c277b918d7084817` | luecke | 0 T | Text unverändert seit dem Befund | Die Behauptung, Energiepreise würden saisonal anziehen ('wenn alle gleichzeitig suchen'), ist eine Prognose ohne Datenbeleg oder Quellenverweis auf der Referenzseite. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `d1f4f171a5d300409ae4` | luecke | 0 T | Text unverändert seit dem Befund | Der Referenzwert von 15.000 kWh für den Gasverbrauch wird ohne konkrete Quelle als Marktfakt verwendet; die verlinkte BNetzA-Übersichtsseite enthält diesen Wert nicht. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5df44bc6441982728e63 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2271,11 +2271,11 @@ Seite: `2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich`
 | `6b4c2a24bb8e75decd34` | luecke | 3 T | Text unverändert seit dem Befund | Keine Quelle für die Aussage, dass eine Preisgarantie vor steigenden Beschaffungskosten und Netzentgelten schützt und Steuern ggf. ausgeschlossen sind. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 | `95f4f279372b73e1a247` | luecke | 3 T | Text unverändert seit dem Befund | Fehlende Belegangabe für die Behauptung, dass Steuern und staatliche Umlagen oft von der Garantie ausgenommen sind. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 | `fe60edbc0cbabfa38fcd` | luecke | 3 T | Text unverändert seit dem Befund | Keine Quelle für die Aussage, dass bei Insolvenz des Anbieters die Preisgarantie erlischt und der Grundversorger die Versorgung übernimmt. | – |
-| `0b75fd46990b9ebd217b` | luecke | 1 T | Text unverändert seit dem Befund | Für den als Rechenbasis genutzten Referenzwert von 15.000 kWh fehlt die Angabe einer offiziellen Quelle (z. B. BDEW oder Bundesnetzagentur). | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `3ebcffb03060521f3ffd` | luecke | 1 T | Text unverändert seit dem Befund | Die Prognose steigender Kosten für 2026 und die Behauptung sinkender Neukundenpreise sind Marktdaten, für die im Text keine konkrete Fundstelle genannt wird. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `6516fd94cf1770038124` | luecke | 1 T | Text unverändert seit dem Befund | Eine Preisgarantie schützt nicht zwingend vor einseitiger Belieferungseinstellung; der vzbv prüft aktuell eine Sammelklage gegen einen Anbieter, der trotz Garantie die Lieferung einstellte. | – |
-| `6ddaee93f9fd16091780` | praezision | 1 T | Text unverändert seit dem Befund | Das Risiko bei Anbieterproblemen umfasst nicht nur die Insolvenz, sondern auch die kurzfristige, unangekündigte Einstellung der Belieferung von Privatkunden. | – |
-| `7c1694e3f3cc7825caf2` | praezision | 1 T | Text unverändert seit dem Befund | Die Ursache für das Verbleiben in der Grundversorgung ist oft mangelndes Wissen: Laut vzbv kennen 49 Prozent der Haushalte den Unterschied zum Sondervertrag nicht. | – |
+| `0b75fd46990b9ebd217b` | luecke | 0 T | Text unverändert seit dem Befund | Für den als Rechenbasis genutzten Referenzwert von 15.000 kWh fehlt die Angabe einer offiziellen Quelle (z. B. BDEW oder Bundesnetzagentur). | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `3ebcffb03060521f3ffd` | luecke | 0 T | Text unverändert seit dem Befund | Die Prognose steigender Kosten für 2026 und die Behauptung sinkender Neukundenpreise sind Marktdaten, für die im Text keine konkrete Fundstelle genannt wird. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `6516fd94cf1770038124` | luecke | 0 T | Text unverändert seit dem Befund | Eine Preisgarantie schützt nicht zwingend vor einseitiger Belieferungseinstellung; der vzbv prüft aktuell eine Sammelklage gegen einen Anbieter, der trotz Garantie die Lieferung einstellte. | – |
+| `6ddaee93f9fd16091780` | praezision | 0 T | Text unverändert seit dem Befund | Das Risiko bei Anbieterproblemen umfasst nicht nur die Insolvenz, sondern auch die kurzfristige, unangekündigte Einstellung der Belieferung von Privatkunden. | – |
+| `7c1694e3f3cc7825caf2` | praezision | 0 T | Text unverändert seit dem Befund | Die Ursache für das Verbleiben in der Grundversorgung ist oft mangelndes Wissen: Laut vzbv kennen 49 Prozent der Haushalte den Unterschied zum Sondervertrag nicht. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5a62c972f0d233911499 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2301,26 +2301,6 @@ Seite: `2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen`
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a7f176cd717ab6a050fb --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes` · nicht im Live-Bestand · 5 Befund(e)
-
-Seite: `2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `4d4213b1f3c1cd21f12a` | praezision | 1 T | Text unverändert seit dem Befund | Die Inflation bleibt laut Prognose vor allem wegen gestiegener Energiepreise und deren Folgewirkungen noch längere Zeit erhöht. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294) |
-| `5b7597138d43e69aae6a` | praezision | 1 T | Text unverändert seit dem Befund | Für die Planung der Sparrate ist das prognostizierte Wachstum der Tarifverdienste von 2,7 % im Jahr 2027 eine relevante Rechenbasis. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468) |
-| `8b50b47fb447ffe3736a` | luecke | 1 T | Text unverändert seit dem Befund | Die Einlagensicherung ist ein relevanter Regulierungsrahmen, der im Artikel ohne Beleg bleibt und fälschlich als Modellwert deklariert wird (Regel 9c, 11b). | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132) |
-| `a0926871a05d6d9d0bda` | praezision | 1 T | Text unverändert seit dem Befund | Das Risiko eines Jobverlusts wird durch den prognostizierten anhaltenden wirtschaftlichen Aufschwung und eine sich erholende Binnennachfrage relativiert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294) |
-| `ce76dc5e2978be4c1d79` | luecke | 1 T | Text unverändert seit dem Befund | Die Behauptung hoher Dispozinsen ist eine Marktdatenaussage ohne Beleg; konkrete Neukundenpreise oder Referenzwerte fehlen gemäß Regel 9(a). | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4d4213b1f3c1cd21f12a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5b7597138d43e69aae6a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8b50b47fb447ffe3736a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden a0926871a05d6d9d0bda --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ce76dc5e2978be4c1d79 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
 ### `mietwagen` · nicht im Live-Bestand · 2 Befund(e)
 
 Seite: `mietwagen`
@@ -2333,6 +2313,26 @@ Seite: `mietwagen`
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7e17946c5bc8d95449ba --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 94830fb3a5d7de06e8d1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes` · nicht im Live-Bestand · 5 Befund(e)
+
+Seite: `2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `4d4213b1f3c1cd21f12a` | praezision | 0 T | Text unverändert seit dem Befund | Die Inflation bleibt laut Prognose vor allem wegen gestiegener Energiepreise und deren Folgewirkungen noch längere Zeit erhöht. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294) |
+| `5b7597138d43e69aae6a` | praezision | 0 T | Text unverändert seit dem Befund | Für die Planung der Sparrate ist das prognostizierte Wachstum der Tarifverdienste von 2,7 % im Jahr 2027 eine relevante Rechenbasis. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468) |
+| `8b50b47fb447ffe3736a` | luecke | 0 T | Text unverändert seit dem Befund | Die Einlagensicherung ist ein relevanter Regulierungsrahmen, der im Artikel ohne Beleg bleibt und fälschlich als Modellwert deklariert wird (Regel 9c, 11b). | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132) |
+| `a0926871a05d6d9d0bda` | praezision | 0 T | Text unverändert seit dem Befund | Das Risiko eines Jobverlusts wird durch den prognostizierten anhaltenden wirtschaftlichen Aufschwung und eine sich erholende Binnennachfrage relativiert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294) |
+| `ce76dc5e2978be4c1d79` | luecke | 0 T | Text unverändert seit dem Befund | Die Behauptung hoher Dispozinsen ist eine Marktdatenaussage ohne Beleg; konkrete Neukundenpreise oder Referenzwerte fehlen gemäß Regel 9(a). | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4d4213b1f3c1cd21f12a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5b7597138d43e69aae6a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8b50b47fb447ffe3736a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a0926871a05d6d9d0bda --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ce76dc5e2978be4c1d79 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-09-wlan-verbessern-mesh-system-oder-repeater-im-check` · nicht im Live-Bestand · 3 Befund(e)
