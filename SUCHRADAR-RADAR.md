@@ -1,6 +1,6 @@
 # SUCHRADAR – Status
 
-> Stand: 2026-12-21 15:44:02 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
+> Stand: 2026-12-22 15:07:29 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
 > Schlüssellos · 0 € · Anleitung: `docs/ANLEITUNG-SUCHRADAR.md`
 
 ## Lauf
@@ -8,21 +8,21 @@
 | Kennzahl | Wert |
 |---|---|
 | Anfragen geplant | 25 |
-| Erfolgreich | 23 |
+| Erfolgreich | 19 |
 | Aus dem Zwischenspeicher | 0 |
-| Fehlgeschlagen | 2 |
+| Fehlgeschlagen | 6 |
 | Übersprungen (Budget) | 0 |
-| Treffer gesamt | 185 |
+| Treffer gesamt | 151 |
 | Davon organisch | 0 |
-| Eigene Treffer | 0 von 23 Anfragen |
+| Eigene Treffer | 0 von 19 Anfragen |
 
 ## Datenqualität
 
 | Kennzahl | Wert |
 |---|---|
-| Anfragen mit echtem Suchindex | 0 von 23 |
-| Anfragen nur mit Wissens-Rückfall | 23 |
-| Organische Treffer | 0 von 185 |
+| Anfragen mit echtem Suchindex | 0 von 19 |
+| Anfragen nur mit Wissens-Rückfall | 19 |
+| Organische Treffer | 0 von 151 |
 | Rückfall-Anteil | 100 % |
 | Aussagekraft | keine |
 
@@ -32,7 +32,7 @@ _Nur organische Treffer gehen in Rang und Wettbewerb ein. Der Wikipedia-Rückfal
 
 | Anbieter | Abrufe | Limit |
 |---|---|---|
-| wikipedia | 23 | 300 |
+| wikipedia | 19 | 300 |
 
 ## Eigene Sichtbarkeit
 
@@ -46,8 +46,12 @@ _Keine Treffer ausgewertet._
 
 | Suchbegriff | Meldung |
 |---|---|
+| FranksFinanzcheck | Kein Anbieter lieferte Treffer für 'FranksFinanzcheck': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / https |
 | franksfinanzcheck.de | Kein Anbieter lieferte Treffer für 'franksfinanzcheck.de': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / ht |
 | Gaskosten senken | Kein Anbieter lieferte Treffer für 'Gaskosten senken': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / https: |
+| Existenzgründer Versicherung | Kein Anbieter lieferte Treffer für 'Existenzgründer Versicherung': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Tref |
+| Familie absichern | Kein Anbieter lieferte Treffer für 'Familie absichern': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / https |
+| Familienreiseschutz | Kein Anbieter lieferte Treffer für 'Familienreiseschutz': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / htt |
 
 ## Einordnung
 

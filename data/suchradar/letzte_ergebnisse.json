@@ -1,29 +1,33 @@
 {
- "zeitstempel": "2026-12-21T15:44:02.735120+02:00",
+ "zeitstempel": "2026-12-22T15:07:29.588942+02:00",
  "eigene_domaene": "franksfinanzcheck.de",
  "anfragen_geplant": 25,
  "zaehlung": {
-  "ok": 23,
+  "ok": 19,
   "cache": 0,
-  "fehler": 2,
+  "fehler": 6,
   "uebersprungen": 0
  },
- "treffer_gesamt": 185,
+ "treffer_gesamt": 151,
  "treffer_organisch": 0,
  "datenqualitaet": {
-  "anfragen_erfolgreich": 23,
+  "anfragen_erfolgreich": 19,
   "anfragen_organisch": 0,
-  "anfragen_rueckfall": 23,
-  "treffer_gesamt": 185,
+  "anfragen_rueckfall": 19,
+  "treffer_gesamt": 151,
   "treffer_organisch": 0,
-  "treffer_rueckfall": 185,
+  "treffer_rueckfall": 151,
   "rueckfall_anteil": 1.0,
   "anbieter": {
-   "wikipedia": 23
+   "wikipedia": 19
   },
   "aussagekraft": "keine"
  },
  "fehler": [
+  {
+   "anfrage": "FranksFinanzcheck",
+   "fehler": "Kein Anbieter lieferte Treffer für 'FranksFinanzcheck': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: https://opnxng.com/search?q=FranksFinanzcheck&language=de&categories=general&pageno=1&safesearch=0: Remote end closed connection without response | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Tre"
+  },
   {
    "anfrage": "franksfinanzcheck.de",
    "fehler": "Kein Anbieter lieferte Treffer für 'franksfinanzcheck.de': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: https://opnxng.com/search?q=franksfinanzcheck.de&language=de&categories=general&pageno=1&safesearch=0: Remote end closed connection without response | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: kei"
@@ -31,21 +35,23 @@
   {
    "anfrage": "Gaskosten senken",
    "fehler": "Kein Anbieter lieferte Treffer für 'Gaskosten senken': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: https://opnxng.com/search?q=Gaskosten+senken&language=de&categories=general&pageno=1&safesearch=0: Remote end closed connection without response | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Treff"
+  },
+  {
+   "anfrage": "Existenzgründer Versicherung",
+   "fehler": "Kein Anbieter lieferte Treffer für 'Existenzgründer Versicherung': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: https://opnxng.com/search?q=Existenzgr%C3%BCnder+Versicherung&language=de&categories=general&pageno=1&safesearch=0: Remote end closed connection without response | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite:"
+  },
+  {
+   "anfrage": "Familie absichern",
+   "fehler": "Kein Anbieter lieferte Treffer für 'Familie absichern': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: https://opnxng.com/search?q=Familie+absichern&language=de&categories=general&pageno=1&safesearch=0: Remote end closed connection without response | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Tre"
+  },
+  {
+   "anfrage": "Familienreiseschutz",
+   "fehler": "Kein Anbieter lieferte Treffer für 'Familienreiseschutz': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: https://opnxng.com/search?q=Familienreiseschutz&language=de&categories=general&pageno=1&safesearch=0: Remote end closed connection without response | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine"
   }
  ],
  "rang": [
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Energieeffizienzklasse Haus",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -115,16 +121,6 @@
    "sichtbar": false
   },
   {
-   "anfrage": "Existenzgründer Versicherung",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
    "anfrage": "Fahranfänger",
    "eigener_rang": 0,
    "vorher": 0,
@@ -165,16 +161,6 @@
    "sichtbar": false
   },
   {
-   "anfrage": "Familie absichern",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
    "anfrage": "Familienbudget",
    "eigener_rang": 0,
    "vorher": 0,
@@ -188,16 +174,6 @@
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "FranksFinanzcheck",
-   "eigener_rang": 0,
-   "vorher": 1,
    "delta": 0,
    "titel": "",
    "url": "",
@@ -271,6 +247,6 @@
   "merkmale": {}
  },
  "quota": {
-  "wikipedia": 23
+  "wikipedia": 19
  }
 }
