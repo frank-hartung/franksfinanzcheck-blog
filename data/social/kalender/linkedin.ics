@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:linkedin:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-sta
  bile-tarife:nutzen:2026-12-23@franksfinanzcheck.de
-DTSTAMP:20261222T125048Z
+DTSTAMP:20261222T195703Z
 DTSTART:20261223T064500Z
 DTEND:20261223T070000Z
 SUMMARY:LinkedIn: Gaspreisgarantie nutzen: So sicherst du dir stabile 
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-f
  uer-dich:nutzen:2026-12-24@franksfinanzcheck.de
-DTSTAMP:20261222T125048Z
+DTSTAMP:20261222T195703Z
 DTSTART:20261224T064500Z
 DTEND:20261224T070000Z
 SUMMARY:LinkedIn: Carsharing oder eigenes Auto: Welche Kosten fallen (
@@ -38,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-25@fra
  nksfinanzcheck.de
-DTSTAMP:20261222T125048Z
+DTSTAMP:20261222T195703Z
 DTSTART:20261225T064500Z
 DTEND:20261225T070000Z
 SUMMARY:LinkedIn: DSL-Wechselbonus sichern: So sparst du beim Internet
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-
  ehrlich:nutzen:2026-12-28@franksfinanzcheck.de
-DTSTAMP:20261222T125048Z
+DTSTAMP:20261222T195703Z
 DTSTART:20261228T064500Z
 DTEND:20261228T070000Z
 SUMMARY:LinkedIn: Ferienwohnungen vergleichen: Was kostet eine Nacht (
@@ -67,7 +67,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
  tie-gas:nutzen:2026-12-29@franksfinanzcheck.de
-DTSTAMP:20261222T125048Z
+DTSTAMP:20261222T195703Z
 DTSTART:20261229T064500Z
 DTEND:20261229T070000Z
 SUMMARY:LinkedIn: Sicher heizen: Welche Kosten sind geschützt (nutzen)
@@ -81,7 +81,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
  tzen:2026-12-30@franksfinanzcheck.de
-DTSTAMP:20261222T125048Z
+DTSTAMP:20261222T195703Z
 DTSTART:20261230T064500Z
 DTEND:20261230T070000Z
 SUMMARY:LinkedIn: Geld abheben im Ausland: Wo die Gebühren wirklich en
@@ -96,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige
  -tarife-fuer-2026:nutzen:2026-12-31@franksfinanzcheck.de
-DTSTAMP:20261222T125048Z
+DTSTAMP:20261222T195703Z
 DTSTART:20261231T064500Z
 DTEND:20261231T070000Z
 SUMMARY:LinkedIn: Preisgarantie Gas: So sicherst du günstige Tarife (n
@@ -111,7 +111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-an
  bieterwechsel:nutzen:2027-01-01@franksfinanzcheck.de
-DTSTAMP:20261222T125048Z
+DTSTAMP:20261222T195703Z
 DTSTART:20270101T064500Z
 DTEND:20270101T070000Z
 SUMMARY:LinkedIn: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Effe
@@ -126,7 +126,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verme
  iden:nutzen:2027-01-04@franksfinanzcheck.de
-DTSTAMP:20261222T125048Z
+DTSTAMP:20261222T195703Z
 DTSTART:20270104T064500Z
 DTEND:20270104T070000Z
 SUMMARY:LinkedIn: Gasrechnung senken: Welche Fehler lassen sich vor (n
@@ -141,7 +141,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-17-abos-und-vertraege-stiller-posten-haushaltspla
  n:nutzen:2027-01-05@franksfinanzcheck.de
-DTSTAMP:20261222T125048Z
+DTSTAMP:20261222T195703Z
 DTSTART:20270105T064500Z
 DTEND:20270105T070000Z
 SUMMARY:LinkedIn: Abos und Verträge: Der stille Posten im Haushaltspla
