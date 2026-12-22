@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:x:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-ta
  rife:nutzen:2026-12-22@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261222T181500Z
 DTEND:20261222T183000Z
 SUMMARY:X (Twitter): Gaspreisgarantie nutzen: So sicherst du dir stabi
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dic
  h:nutzen:2026-12-23@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261223T074500Z
 DTEND:20261223T080000Z
 SUMMARY:X (Twitter): Carsharing oder eigenes Auto: Welche Kosten falle
@@ -38,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-23@franksfina
  nzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261223T121500Z
 DTEND:20261223T123000Z
 SUMMARY:X (Twitter): DSL-Wechselbonus sichern: So sparst du beim Inter
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich
  :nutzen:2026-12-23@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261223T181500Z
 DTEND:20261223T183000Z
 SUMMARY:X (Twitter): Ferienwohnungen vergleichen: Was kostet eine Nach
@@ -68,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
  :nutzen:2026-12-24@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261224T074500Z
 DTEND:20261224T080000Z
 SUMMARY:X (Twitter): Sicher heizen: Welche Kosten sind geschützt (nutz
@@ -83,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nutzen:20
  26-12-24@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261224T121500Z
 DTEND:20261224T123000Z
 SUMMARY:X (Twitter): Geld abheben im Ausland: Wo die Gebühren wirklich
@@ -98,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife
  -fuer-2026:nutzen:2026-12-24@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261224T181500Z
 DTEND:20261224T183000Z
 SUMMARY:X (Twitter): Preisgarantie Gas: So sicherst du günstige Tarife
@@ -113,7 +113,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterw
  echsel:nutzen:2026-12-25@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261225T074500Z
 DTEND:20261225T080000Z
 SUMMARY:X (Twitter): DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und E
@@ -128,7 +128,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden:nu
  tzen:2026-12-25@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261225T121500Z
 DTEND:20261225T123000Z
 SUMMARY:X (Twitter): Gasrechnung senken: Welche Fehler lassen sich vor
@@ -143,7 +143,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:nutze
  n:2026-12-25@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261225T181500Z
 DTEND:20261225T183000Z
 SUMMARY:X (Twitter): Abos und Verträge: Der stille Posten im Haushalts
@@ -158,7 +158,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-ge
  buehren:nutzen:2026-12-26@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261226T074500Z
 DTEND:20261226T080000Z
 SUMMARY:X (Twitter): Kostenloses Girokonto: Ein Konto ohne Gebühren fi
@@ -173,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet:nut
  zen:2026-12-26@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261226T121500Z
 DTEND:20261226T123000Z
 SUMMARY:X (Twitter): DSL-Vergleich: So findest du den günstigsten Inte
@@ -188,7 +188,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
  :nutzen:2026-12-26@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261226T181500Z
 DTEND:20261226T183000Z
 SUMMARY:X (Twitter): Energiediebe stoppen: So kannst du Stromfresser f
@@ -203,7 +203,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier:nutzen:20
  26-12-27@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261227T074500Z
 DTEND:20261227T080000Z
 SUMMARY:X (Twitter): Haushaltsbuch führen: App\, Excel oder Stift im V
@@ -218,7 +218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub:nutzen:20
  26-12-27@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261227T121500Z
 DTEND:20261227T123000Z
 SUMMARY:X (Twitter): Mietwagen ohne Kautionsfallen: So sparst du im Ur
@@ -233,7 +233,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipp
  s:nutzen:2026-12-27@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261227T181500Z
 DTEND:20261227T183000Z
 SUMMARY:X (Twitter): Frugalismus-Tipps: Mehr Freiheit durch klugen Ver
@@ -248,7 +248,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruen
  gen:nutzen:2026-12-28@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261228T074500Z
 DTEND:20261228T080000Z
 SUMMARY:X (Twitter): Preisgarantie Gas: So prüfst du das Schreiben (nu
@@ -263,7 +263,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet:t
  akeaway:2026-12-28@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261228T121500Z
 DTEND:20261228T123000Z
 SUMMARY:X (Twitter): DNS-Server wechseln: Datenschutz\, Filter und Ein
@@ -278,7 +278,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn:nutzen:202
  6-12-28@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261228T181500Z
 DTEND:20261228T183000Z
 SUMMARY:X (Twitter): Warmwasser sparen: Was kostet dich eine Dusche? (
@@ -293,7 +293,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke:nutz
  en:2026-12-29@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261229T074500Z
 DTEND:20261229T080000Z
 SUMMARY:X (Twitter): WLAN verbessern: So bringst du stabilen Speed in 
@@ -308,7 +308,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen:nutz
  en:2026-12-29@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261229T121500Z
 DTEND:20261229T123000Z
 SUMMARY:X (Twitter): Lastschrift und Dauerauftrag: Was du prüfen sollt
@@ -323,7 +323,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-no
  ch-lohnt:nutzen:2026-12-29@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261229T181500Z
 DTEND:20261229T183000Z
 SUMMARY:X (Twitter): Nachtstrom-Tarife: Wann sich ein Doppeltarifzähle
@@ -338,7 +338,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-r
  echte:nutzen:2026-12-30@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261230T074500Z
 DTEND:20261230T080000Z
 SUMMARY:X (Twitter): Störung beim Internetanbieter: So sicherst du dei
@@ -353,7 +353,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaep
  pchen:nutzen:2026-12-30@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261230T121500Z
 DTEND:20261230T123000Z
 SUMMARY:X (Twitter): September-Roadtrip: Clevere Wege zum Mietwagen-Sc
@@ -368,7 +368,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-26-handytarif-vergleichen-2026-guenstige-tarife:nutzen:2
  026-12-30@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261230T181500Z
 DTEND:20261230T183000Z
 SUMMARY:X (Twitter): Handytarife vergleichen: Welches Angebot passt zu
@@ -383,7 +383,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen:nut
  zen:2026-12-31@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261231T074500Z
 DTEND:20261231T080000Z
 SUMMARY:X (Twitter): Kreditkarte vergleichen: Kostenlos und sicher zah
@@ -398,7 +398,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen:
  nutzen:2026-12-31@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261231T121500Z
 DTEND:20261231T123000Z
 SUMMARY:X (Twitter): Umzug mit Internet: Anschluss und Rufnummer mitne
@@ -413,7 +413,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsu
  m:nutzen:2026-12-31@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20261231T181500Z
 DTEND:20261231T183000Z
 SUMMARY:X (Twitter): Frugalismus für Einsteiger: Mit kleinen Schritten
@@ -428,7 +428,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergle
  ich:nutzen:2027-01-01@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270101T074500Z
 DTEND:20270101T080000Z
 SUMMARY:X (Twitter): Tagesgeld vergleichen: Was bleibt nach dem Aktion
@@ -443,7 +443,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehle
  r:zahl:2027-01-01@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270101T121500Z
 DTEND:20270101T123000Z
 SUMMARY:X (Twitter): Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Ü
@@ -458,7 +458,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsomm
  er:takeaway:2027-01-01@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270101T181500Z
 DTEND:20270101T183000Z
 SUMMARY:X (Twitter): Heizungs-Check vor dem Frost: Probelauf\, Thermos
@@ -473,7 +473,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polste
  r:nutzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270102T074500Z
 DTEND:20270102T080000Z
 SUMMARY:X (Twitter): Notgroschen: Die Wahrheit über das finanzielle Po
@@ -488,7 +488,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresse
  r:nutzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270102T121500Z
 DTEND:20270102T123000Z
 SUMMARY:X (Twitter): Standby-Kosten: Was ein Stromfresser wirklich kos
@@ -503,7 +503,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag:nutzen:
  2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270102T181500Z
 DTEND:20270102T183000Z
 SUMMARY:X (Twitter): 5 einfache Frugalismus-Tricks für den Alltag: Gel
@@ -518,7 +518,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleu
  nigt:nutzen:2027-01-03@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270103T074500Z
 DTEND:20270103T080000Z
 SUMMARY:X (Twitter): DNS-Hack testen: Antwortzeit statt gefühltem Temp
@@ -533,7 +533,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026:nu
  tzen:2027-01-03@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270103T121500Z
 DTEND:20270103T123000Z
 SUMMARY:X (Twitter): 50-30-20-Regel: Beherrsche dein Budget – Fixkoste
@@ -548,7 +548,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhau
  se:nutzen:2027-01-03@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270103T181500Z
 DTEND:20270103T183000Z
 SUMMARY:X (Twitter): DSL-Tarif für dein Zuhause: Das passende Angebot 
@@ -563,7 +563,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich:nutze
  n:2027-01-04@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270104T074500Z
 DTEND:20270104T080000Z
 SUMMARY:X (Twitter): Finanzielle Freiheit: Wie du eine Sparroutine auf
@@ -578,7 +578,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet:nutzen:
  2027-01-04@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270104T121500Z
 DTEND:20270104T123000Z
 SUMMARY:X (Twitter): Grundversorgung Strom und Gas: Was sie leistet un
@@ -593,7 +593,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-golden
  e-jahreszeit:nutzen:2027-01-04@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270104T181500Z
 DTEND:20270104T183000Z
 SUMMARY:X (Twitter): Sparen im Herbst: Spartipps für die goldene Jahre
@@ -608,7 +608,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sof
  ort:nutzen:2027-01-05@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270105T074500Z
 DTEND:20270105T080000Z
 SUMMARY:X (Twitter): Heizkosten senken: Raumtemperatur\, Lüften\, Heiz
@@ -623,7 +623,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug:nu
  tzen:2027-01-05@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270105T121500Z
 DTEND:20270105T123000Z
 SUMMARY:X (Twitter): Finanzieller Puffer: Der Rechenweg in fünf Minute
@@ -638,7 +638,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x:2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist:nu
  tzen:2027-01-05@franksfinanzcheck.de
-DTSTAMP:20261222T124904Z
+DTSTAMP:20261222T125048Z
 DTSTART:20270105T181500Z
 DTEND:20270105T183000Z
 SUMMARY:X (Twitter): Einlagensicherung: Wie viel Guthaben geschützt is
