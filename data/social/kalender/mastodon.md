@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 21.12.2026 22:43 (Europe/Berlin)  
+> Automatisch aktualisiert: 22.12.2026 13:49 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -38,9 +38,9 @@
 - **07:30** ⏳ Carsharing oder eigenes Auto: Welche Kosten fallen — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/
 ### Mo, 04. Januar 2027
-- **07:30** ⏳ Ferienwohnungen vergleichen: Was kostet eine Nacht mit — _nutzen_ · Launch  
+- **07:30** ⏳ Ferienwohnungen vergleichen: Was kostet eine Nacht — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/
-- **11:30** ⏳ DSL-Tarif prüfen: Effektivpreis statt Lockpreis — _zahl_ · Evergreen  
+- **07:30** ⏳ DSL-Tarif prüfen: Effektivpreis statt Lockpreis — _zitat_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert/
 
 ## Zuletzt veröffentlicht
