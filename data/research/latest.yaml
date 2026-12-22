@@ -1,5 +1,5 @@
-generated_at: '2026-12-21T11:11:57Z'
-day: '2026-12-21'
+generated_at: '2026-12-22T10:46:12Z'
+day: '2026-12-22'
 mode: deterministic
 teams:
   trending:
@@ -251,24 +251,24 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: Die Vorteile einer Kreditkarten-Versicherung
-    pillar: versicherungen
+  - topic: 'Bargeldlos bezahlen im Ausland: Die besten Karten ohne Gebühren'
+    pillar: konto-karten
     signal: niche_hook
-    source: topics:Die Vorteile einer Kreditkarten-Versicherung
+    source: 'topics:Bargeldlos bezahlen im Ausland: Die besten Karten ohne Gebühren'
     score: 0.55
     keywords:
-    - Kreditkarten-Versicherung
-    - Reiseversicherung
-    - Kreditkarten-Schutz
-  - topic: Die besten Apps für das Sparen von Geld
-    pillar: frugalismus
+    - Kreditkarte Ausland
+    - Auslandsgebühren vermeiden
+    - Reisekreditkarte
+  - topic: Energiekosten senken mit intelligenten Heizsystemen
+    pillar: strom-sparen
     signal: niche_hook
-    source: topics:Die besten Apps für das Sparen von Geld
+    source: topics:Energiekosten senken mit intelligenten Heizsystemen
     score: 0.55
     keywords:
-    - Apps
-    - sparen
-    - Geld
+    - Energiekosten
+    - Heizsysteme
+    - Energiesparen
   - topic: 'Fahrradversicherung fürs E-Bike: Lohnt sich der Schutz?'
     pillar: versicherungen
     signal: niche_hook
@@ -278,33 +278,36 @@ teams:
     - Fahrradversicherung
     - E-Bike versichern
     - Fahrraddiebstahl Schutz
-  - topic: Internet-Speed optimieren mit dem richtigen Router
-    pillar: internet-dsl
+  - topic: 'Smart Home: Diese Geräte sparen wirklich Strom'
+    pillar: strom-sparen
     signal: niche_hook
-    source: topics:Internet-Speed optimieren mit dem richtigen Router
+    source: 'topics:Smart Home: Diese Geräte sparen wirklich Strom'
     score: 0.55
     keywords:
-    - Internet-Speed
-    - Router
-    - Optimieren
-  - topic: Jahreskosten fürs Auto minimieren
-    pillar: frugalismus
-    signal: niche_hook
-    source: topics:Jahreskosten fürs Auto minimieren
-    score: 0.55
-    keywords:
-    - Autokosten
-    - Versicherungen
-    - Kraftstoff
-  - topic: 'Seniorenkonto: Worauf es bei Kontoführung und Zugang ankommt'
+    - Smart Home
+    - Energie sparen
+    - Smarte Steckdosen
+  - topic: Wie du deine monatlichen Bankgebühren reduzieren kannst
     pillar: konto-karten
     signal: niche_hook
-    source: 'topics:Seniorenkonto: Worauf es bei Kontoführung und Zugang ankommt'
+    source: topics:Wie du deine monatlichen Bankgebühren reduzieren kannst
     score: 0.55
     keywords:
-    - Seniorenkonto
-    - Kontoführung Alter
-    - Bankzugang einfach
+    - Bankgebühren
+    - reduzieren
+    - Konto
+  - topic: 'Zahnzusatzversicherung ohne Wartezeit: Welche Tarife sofort leisten (und
+      wo der Haken liegt)'
+    pillar: versicherungen
+    signal: niche_hook
+    source: 'topics:Zahnzusatzversicherung ohne Wartezeit: Welche Tarife sofort leisten
+      (und wo der Haken liegt)'
+    score: 0.55
+    keywords:
+    - Zahnzusatzversicherung ohne Wartezeit
+    - Zahnersatz Kosten übernehmen
+    - Tarife Sofortleistung Haken
+    - Zahnarztkosten Versicherung
 live_web:
   enabled: false
   findings: []

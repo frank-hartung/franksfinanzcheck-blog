@@ -1,15 +1,15 @@
 {
   "target": 6,
   "ready": 2,
-  "pool_size": 10,
-  "generated_at": "2026-12-21T18:20:34Z",
+  "pool_size": 11,
+  "generated_at": "2026-12-22T11:08:00Z",
   "candidates": [
     {
       "slug": "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
       "ready": true,
       "sha256": "f74552be0427a8f4e70449cc06f9885a72de139c33e62cde3c932881620aff88",
       "flesch": 63.1,
-      "measured_at": "2026-12-21T18:18:27Z",
+      "measured_at": "2026-12-22T11:05:42Z",
       "score": 0.968,
       "parts": {
         "spelling": 0.86,
@@ -26,7 +26,7 @@
       "ready": true,
       "sha256": "d1129d349e0ac1737c0d2882610c31bf5153e12cf95701a96d60701178e01b64",
       "flesch": 62.4,
-      "measured_at": "2026-12-21T18:19:02Z",
+      "measured_at": "2026-12-22T11:06:12Z",
       "score": 0.984,
       "parts": {
         "spelling": 0.92,
@@ -39,16 +39,20 @@
       }
     },
     {
-      "slug": "2026-12-21-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+      "slug": "2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "ready": false,
-      "sha256": "0709e7d5587769a52d98f57e90a27f096aa074da9014a84736f9df3a4940f50f",
+      "sha256": "6058f9545807fca2d292da08efc0151c6064318e68cef300ce4bbdd3957627ed",
       "flesch": 61.5,
-      "measured_at": "2026-12-21T18:19:04Z",
-      "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine.",
+      "measured_at": "2026-12-22T11:06:42Z",
+      "reason": "Faktenfrische nicht bestanden: 002b752aaa33838203d9 (luecke): Für zwei Personen im Homeoffice immer mindestens 15‑20 Mbit/s im Upload einplanen (Modellannahme).; b4774c36f18f4fc9b060 (luecke): Die Preise für Bandbreite sinken tendenziell, w",
       "details": [
-        "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine."
+        "🛑 2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
+        "Faktenfrische nicht bestanden: 002b752aaa33838203d9 (luecke): Für zwei Personen im Homeoffice immer mindestens 15‑20 Mbit/s im Upload einplanen (Modellannahme).; b4774c36f18f4fc9b060 (luecke): Die Preise für Bandbreite sinken tendenziell, während die Leistung steigt.",
+        "Textverständnis-Gate nicht bestanden: R17-KEYWORD-DOPPEL: Verb „vergleichen“ steht zweimal im selben Satz: „Wer jetzt seine Kosten prüfen möchte, kann hier direkt vergleichen: Reiseangebote vergleichen.“ – Keyword in eine fertige Satzschablone gestanzt, bitte neu formulieren",
+        "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
+        "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
       ],
-      "score": 0.966,
+      "score": 0.976,
       "parts": {
         "spelling": 0.88,
         "meta": 1.0,
@@ -56,18 +60,18 @@
         "typography": 1.0,
         "uniqueness": 1.0,
         "affiliate": 1.0,
-        "readability": 0.95
+        "readability": 1.0
       }
     },
     {
-      "slug": "2026-12-21-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "slug": "2026-12-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "ready": false,
-      "sha256": "7382e5590f2a2c151db1c6cb3b818b1c4ca62b0bcc6f2bf4e27c7172813bdfb0",
+      "sha256": "d76b53fea6d9f2a83f82e7d534bef7f1070eb30d10bdb6b07b18913df1136e20",
       "flesch": 60.2,
-      "measured_at": "2026-12-21T18:19:45Z",
+      "measured_at": "2026-12-22T11:07:17Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
-        "🛑 2026-12-21-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
+        "🛑 2026-12-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
         "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
@@ -84,11 +88,11 @@
       }
     },
     {
-      "slug": "2026-12-21-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
+      "slug": "2026-12-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
       "ready": false,
-      "sha256": "aad0848965077d30b35464bf11e3b93afe02030f04a38e69b3bbe54de27b12eb",
+      "sha256": "0f4f975d34ff36e8007852128ade05f8d2bf6604a9b7ddf1932c8c2317a2d336",
       "flesch": 61.5,
-      "measured_at": "2026-12-21T18:19:47Z",
+      "measured_at": "2026-12-22T11:07:19Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1175 Wörter / 8697 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1175 Wörter / 8697 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -105,19 +109,19 @@
       }
     },
     {
-      "slug": "2026-12-21-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
+      "slug": "2026-12-22-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
       "ready": false,
-      "sha256": "fb054252e5f778c682aadc462f1092613645f61a4e9964d1dbb6514ef439d02f",
+      "sha256": "10b14b84b750357c8bb361910b9896d6e0bbe7de955895db05033beea51d7517",
       "flesch": 66.5,
-      "measured_at": "2026-12-21T18:20:25Z",
+      "measured_at": "2026-12-22T11:07:51Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
-        "🛑 2026-12-21-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
+        "🛑 2026-12-22-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
         "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
       ],
-      "score": 0.942,
+      "score": 0.952,
       "parts": {
         "spelling": 0.8,
         "meta": 1.0,
@@ -125,15 +129,15 @@
         "typography": 0.92,
         "uniqueness": 1.0,
         "affiliate": 1.0,
-        "readability": 0.95
+        "readability": 1.0
       }
     },
     {
-      "slug": "2026-12-21-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "slug": "2026-12-22-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "ready": false,
-      "sha256": "c6cbcff758befc26783ffe07fa4dbcc7c6dc5bdd15876151855bebbd79df5973",
+      "sha256": "3edbe30089fefac680cb9e673760742eea9d60b8d7ed78e74be7712d070b890c",
       "flesch": 60.9,
-      "measured_at": "2026-12-21T18:20:28Z",
+      "measured_at": "2026-12-22T11:07:53Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
       "details": [
         "RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
@@ -151,11 +155,11 @@
       }
     },
     {
-      "slug": "2026-12-21-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
+      "slug": "2026-12-22-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
       "ready": false,
-      "sha256": "b541c8113b3b6b4c22947d371b9f9c7ca04c74cec14e564d4f7b2af4ad3eadde",
+      "sha256": "9914e8d0417f0053cca3efc74c5da7245ec3fd8c2f85bc2bfc1803a6ee1883bc",
       "flesch": 61.1,
-      "measured_at": "2026-12-21T18:20:30Z",
+      "measured_at": "2026-12-22T11:07:55Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild."
@@ -172,11 +176,11 @@
       }
     },
     {
-      "slug": "2026-12-21-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
+      "slug": "2026-12-22-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
       "ready": false,
-      "sha256": "adb7526d6b7b33981252fe8e6a35dd4ec9abaecd2d1961d21ace986f4cfe8d53",
+      "sha256": "bc406f0d4747486dbfb8b22c988e2ae565968c818c10eaff5720390765be8ec2",
       "flesch": 62.9,
-      "measured_at": "2026-12-21T18:20:32Z",
+      "measured_at": "2026-12-22T11:07:57Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
@@ -194,11 +198,33 @@
       }
     },
     {
-      "slug": "2026-12-21-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+      "slug": "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
       "ready": false,
-      "sha256": "1a6d25ef91a9f4bdd220d8522e472d563264813df1161fbd73167cb27a456e59",
+      "sha256": "2884b2b8b84d95ab0fb4aea7758518d87a7501d795d6bdf2767ac40a45cc4dfa",
+      "flesch": 65.6,
+      "measured_at": "2026-12-22T11:07:58Z",
+      "reason": "Reserve-Qualitäts-Gate: RS5: 6 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Ein durchschnittlicher Einpersonenhaushalt nutzt rund 120 Liter pro Tag – das entspricht etwa 44 m³ im Jahr.",
+      "details": [
+        "RS5: 6 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Ein durchschnittlicher Einpersonenhaushalt nutzt rund 120 Liter pro Tag – das entspricht etwa 44 m³ im Jahr.",
+        "Umfang: 907 Wörter / 6716 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
+      ],
+      "score": 0.939,
+      "parts": {
+        "spelling": 0.92,
+        "meta": 1.0,
+        "structure": 0.7,
+        "typography": 1.0,
+        "uniqueness": 1.0,
+        "affiliate": 1.0,
+        "readability": 1.0
+      }
+    },
+    {
+      "slug": "2026-12-22-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+      "ready": false,
+      "sha256": "231f09dadab6e5f4eafb55aa5f58d0fcbaaa09a5ad0b0aaa1b3cc25e96ab1e91",
       "flesch": 61.7,
-      "measured_at": "2026-12-21T18:20:34Z",
+      "measured_at": "2026-12-22T11:08:00Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 948 Wörter / 6885 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 948 Wörter / 6885 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -217,7 +243,7 @@
   ],
   "measurement": {
     "kind": "full",
-    "run_id": "50865351784",
+    "run_id": "51035362901",
     "run_attempt": "1"
   }
 }

@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T19:26:03Z",
+  "generated_at": "2026-12-21T22:03:07Z",
   "modus": "kandidaten",
-  "commit": "bfe36c3b347609b6880ade954b7bdbb464918d63",
+  "commit": "8e443d2648ac0aa159e67d1e8058eff4d104233f",
   "kapazitaet": {
     "stichtag": "2026-12-21",
     "basis": "2026-12-21",
@@ -887,7 +887,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-26",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": {
@@ -1122,7 +1122,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-21",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F1-faktenfrische",
@@ -2072,7 +2072,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-02",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",

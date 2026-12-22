@@ -1,6 +1,6 @@
 # 🔗 AFFILIATE-INTEGRITY-REPORT (affiliate_integrity_gate.py)
 
-**Stand:** 2026-12-21 11:26:36 UTC · **Status:** 🟢 Alle Affiliate-Links intakt, registriert und im gebauten HTML bewiesen
+**Stand:** 2026-12-22 10:56:56 UTC · **Status:** 🟢 Alle Affiliate-Links intakt, registriert und im gebauten HTML bewiesen
 
 **Geprüfte Live-Artikel:** 94 · **Automatisch geheilt:** 0 (–) · **Struktur-Funde:** 0 · **Render-Funde:** 0 · **Registry-Routen:** 20 · **Begründete Ausnahmen:** 5
 
@@ -65,7 +65,6 @@
 | 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss | 3 → 3 ✅ | /go/dsl/ |
 | 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage | 2 → 3 ✅ | /go/tagesgeld/ |
 | 2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest | 2 → 3 ✅ | /go/tagesgeld/ |
-| 2026-10-05-die-50-30-20-regel-einfach-erklaert | 3 → 3 ✅ | /go/allgemein/ |
 | 2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen | 0 → 1 ✅ | /go/allgemein/ |
 | 2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit | 0 → 1 ✅ | /go/tagesgeld/ |
 | 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust | 0 → 1 ✅ | /go/mietwagen/ |
@@ -106,6 +105,7 @@
 | 2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo | 3 → 3 ✅ | /go/strom/ |
 | 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife | 3 → 3 ✅ | /go/gas/ |
 | 2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich | 2 → 3 ✅ | /go/mietwagen/, /go/reisekrankenversicherung/ |
+| 2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich | 2 → 3 ✅ | /go/mietwagen/ |
 
 ## Hinweise (nicht blockierend)
 

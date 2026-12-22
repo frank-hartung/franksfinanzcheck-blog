@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21 11:26:39 UTC",
+ "generated_at": "2026-12-22 10:57:01 UTC",
  "exit_code": 0,
  "modus": "FIX",
- "checked_articles": 177,
- "checked_links": 410,
+ "checked_articles": 178,
+ "checked_links": 411,
  "healed_count": 0,
  "healed": [],
  "findings": [
@@ -285,7 +285,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-14-depot-eroeffnen-worauf-anfaenger-2026-achten-sollten",
-   "line": 105,
+   "line": 107,
    "route": "allgemein",
    "slot": "end",
    "owner": "human",
@@ -329,7 +329,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub",
-   "line": 13,
+   "line": 8,
    "route": "allgemein",
    "slot": "top",
    "owner": "human",
@@ -340,7 +340,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub",
-   "line": 101,
+   "line": 78,
    "route": "allgemein",
    "slot": "mid",
    "owner": "human",
@@ -351,7 +351,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub",
-   "line": 181,
+   "line": 148,
    "route": "allgemein",
    "slot": "end",
    "owner": "human",
@@ -361,8 +361,19 @@
   },
   {
    "code": "IW2",
-   "slug": "2026-12-19-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-   "line": 16,
+   "slug": "2026-12-21-campingurlaub-2026-so-haeltst-du-die-kosten-im-rahmen",
+   "line": 95,
+   "route": "allgemein",
+   "slot": "end",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Pauschalreisen“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-21-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "line": 19,
    "route": "reisen",
    "slot": "top",
    "owner": "human",

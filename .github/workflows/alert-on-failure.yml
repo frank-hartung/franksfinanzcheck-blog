@@ -871,6 +871,51 @@ jobs:
             const webVitalsRunbookKlasse = webVitalsDiagnose
               ? 'web-vitals-' + webVitalsDiagnose.klasse.toLowerCase().replace(/_/g, '-')
               : 'web-vitals-messung';
+            // ================================================================
+            //  WF-6BCB / #1399 (21.12.2026): Wöchentlicher Live-SEO-Crawl.
+            //  Fünf rote Läufe in Folge (29.11.–20.12.), und die Meldung riet
+            //  jedes Mal dieselben drei Ursachen: GROQ/GEMINI-Schlüssel,
+            //  GitHub-Ausfall, Workflow neu starten. Kein einziger davon kann
+            //  diesen Lauf rot machen – er benutzt keinen Schlüssel, kein
+            //  Modell und keine Registry; er ruft die eigene Website auf.
+            //  Die Wahrheit stand seit dem 29.11. in der Annotation des roten
+            //  Jobs („Live-Crawl 404: /cdn-cgi/l/email-protection“ – Cloudflares
+            //  E-Mail-Schutz-Route, keine Seite der Site), aber der allgemeine
+            //  Rat hatte sie nie gelesen. Derselbe Vertrag wie bei WF-0032 /
+            //  #1152: Klasse nur aus der Annotation des exakt fehlgeschlagenen
+            //  Jobs, geschlossene Klassenliste, kein Beleg = keine Behauptung.
+            // ================================================================
+            const istSeoCrawl = wfName === 'Wöchentlicher Live-SEO-Crawl';
+            let seoCrawlDiagnose = null;
+            if (istSeoCrawl && jobsKnown) {
+              const crawlJob = jobs.find(j => j.conclusion === 'failure' &&
+                (j.steps || []).some(s => /Öffentliche Blog-Site crawlen|Crawl-Berichte sichern/.test(String(s.name || ''))));
+              const crawlRunId = String(crawlJob && crawlJob.check_run_url || '')
+                .match(/\/check-runs\/(\d+)(?:$|[?#])/);
+              if (crawlRunId) {
+                try {
+                  const { parseSeoCrawlAnnotation } = require(
+                    require('path').join(process.env.GITHUB_WORKSPACE || process.cwd(),
+                      'scripts/alert_seo_crawl_diagnose.cjs'));
+                  const crawlAnnotationen = await github.paginate(github.rest.checks.listAnnotations, {
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    check_run_id: Number(crawlRunId[1]),
+                    per_page: 100,
+                  });
+                  seoCrawlDiagnose = parseSeoCrawlAnnotation(crawlAnnotationen);
+                } catch (e) {
+                  // Der Melder darf nicht zum zweiten Vorfall werden: ohne
+                  // lesbare Annotation bleibt die Klasse unbelegt.
+                  console.log('Live-Crawl-Annotation nicht lesbar (' + e.message + ') – keine Ursache wird geraten.');
+                }
+              } else {
+                console.log('Live-Crawl-Job ohne check_run_url – Diagnoseannotation nicht verfügbar.');
+              }
+            }
+            const crawlWerkzeug = !!seoCrawlDiagnose && seoCrawlDiagnose.klasse === 'WERKZEUG';
+            const crawlBlockiert = !!seoCrawlDiagnose && seoCrawlDiagnose.klasse === 'BLOCKIERT';
+            const crawlBefund = !!seoCrawlDiagnose && seoCrawlDiagnose.klasse === 'BEFUND';
             const istE2E = wfName === 'E2E-Tests (Playwright)';
             const messGateFailed = istE2E && failedStepNames.some(s =>
               /Snippet-Gate|Metadaten-Wache|Linktext-Wache|H1-Wache/i.test(String(s)));
@@ -965,6 +1010,10 @@ jobs:
               // Vorgang als eine, deren Werte zu schlecht waren. Eigener
               // Name, damit der Rat in offenen Meldungen neu geschrieben wird.
               : webVitalsNichtGemessen ? webVitalsRunbookKlasse
+              : istSeoCrawl && crawlWerkzeug ? 'live-crawl-werkzeug'
+              : istSeoCrawl && crawlBlockiert ? 'live-crawl-blockiert'
+              : istSeoCrawl && crawlBefund ? 'live-crawl-befund'
+              : istSeoCrawl ? 'live-crawl-unbelegt'
               // #1248: Ein Budget, das reißt, ist eine Messaussage über das
               // gebaute HTML – kein Betriebsausfall.
               : designBudgetGerissen ? 'design-budget'
@@ -1235,6 +1284,17 @@ jobs:
               }
               lines.push('');
             }
+            if (istSeoCrawl) {
+              lines.push('### Diagnose des Live-Crawls');
+              if (seoCrawlDiagnose) {
+                lines.push('- **Klasse:** `' + seoCrawlDiagnose.klasse + '`');
+                lines.push('- **Befund:** ' + seoCrawlDiagnose.text);
+                lines.push('- **Nächster Schritt:** ' + seoCrawlDiagnose.naechsterSchritt);
+              } else {
+                lines.push('- Die Check-Annotation war für das Alerting nicht lesbar; Ursache und Handlung werden nicht geraten.');
+              }
+              lines.push('');
+            }
             // Links statt bloßer Pfade: Meldungen werden oft am Telefon gelesen.
             // Workflow-Datei und Anleitung sichert test_alert_scoping.py ab.
             const repoUrl = (context.serverUrl || 'https://github.com') + '/' +
@@ -1484,6 +1544,35 @@ jobs:
                             '3. **Nachfahren:** `python3 scripts/design_variant_lab.py --vergleich` zeigt Basis gegen Varianten. `python3 scripts/design_variant_gate.py` prüft lokal gegen dieselben Budgets – ohne Netz und ohne Schlüssel, deshalb ist das Ergebnis aussagekräftig.',
                             '4. **Zwei richtige Reaktionen:** (a) das HTML/CSS reparieren, das den Wert verursacht – der Befund nennt die Variante; (b) wenn die Grenze wirklich zu eng ist, sie EINE Quelle (`scripts/design_variant_gate.py`, `BUDGETS_*`) mit Messung anpassen, nie die Messung selbst.',
                             '5. **Wichtig bei LCP:** Playwright misst auf localhost ungedrosselt, Lighthouse mit Drosselung. Deshalb prüft das Gate den Playwright-LCP absichtlich NICHT gegen die Google-Schwelle (2500 ms) – der Wert steht nur als Delta im Report. Ein „LCP zu gut“ ist daher kein Fehler.'
+                          ]
+                      : runbookKlasse === 'live-crawl-befund'
+                        ? [
+                            '1. **Einordnung: Befund an der ausgelieferten Website – kein Schlüssel, kein Modell, kein GitHub-Ausfall.** Der Live-Crawl ruft ausschließlich `https://franksfinanzcheck.de/` auf. Die Klasse `BEFUND` stammt aus der Annotation des roten Jobs und nennt Status, URL und die Zahl der verlinkenden Seiten. Ein Neustart crawlt dieselben URLs noch einmal.',
+                            '2. **Nachfahren:** `python3 scripts/seo_spider.py --url https://franksfinanzcheck.de/ --max-pages 500 --fail-on-errors --json /tmp/seo.json --csv /tmp/seo.csv --links-csv /tmp/seo-links.csv`. Im Artefakt `seo-spider-report` zeigt `seo-spider-links.csv` in der Spalte `source`, WELCHE Seite defekt verlinkt – der Statuscode allein ist keine Arbeitsanweisung.',
+                            '3. **Fixen:** 404/410 = Link oder Seite reparieren oder eine Weiterleitung pflegen (`python3 -m unittest scripts.tests.test_weiterleitungen`). Ein 5xx am Origin ist ein Host-/Deploy-Problem, kein Inhaltsbefund.',
+                            '4. **Grenze kennen:** Der Spider liest serverseitiges HTML ohne JavaScript. Cloudflares E-Mail-Schutz-Route `/cdn-cgi/l/email-protection` ist als CDN-Route erkannt und KEIN Befund. Taucht sie dennoch wieder als Fehler auf, hat sich das CDN verändert – dann ist der Spider anzupassen (`tools/seo-spider/README.md`, Abschnitt „Live-Befund: Cloudflare-E-Mail-Schutz“), nicht die Kontaktadresse zu löschen.'
+                          ]
+                      : runbookKlasse === 'live-crawl-blockiert'
+                        ? [
+                            '1. **Einordnung: Messweg gestört, Website NICHT beurteilt.** Der Bot-Schutz des CDN hat statt Inhalt eine Prüfung ausgeliefert (`cf-mitigated: challenge`), oder der Lauf bekam keine einzige Antwort unter HTTP 400. Über die Qualität der Seiten ist damit nichts gesagt – weder gut noch schlecht.',
+                            '2. **Belegen:** `curl -sS -D- -o /dev/null -A "FF-SEO-Spider/2.0 (+https://franksfinanzcheck.de/; local SEO audit)" https://franksfinanzcheck.de/` – ein 200 heißt frei, ein 403 mit `cf-mitigated: challenge` ist genau diese Blockade.',
+                            '3. **Heilen im CDN, nicht im Code:** Cloudflare → Security (Bots / WAF) den User-Agent `FF-SEO-Spider/2.0` GEZIELT freigeben. Nicht den Bot-Schutz global senken und nicht die GitHub-Actions-Netzbereiche pauschal durchlassen – die Site wäre damit genau für die Automatisierung offen, die der Schutz abhalten soll.',
+                            '4. **Wiederholen hilft begrenzt:** der Lauf probiert es nach 90 s erneut, weil die Entscheidung vom Runner-Standort abhängen kann. Bleibt es bei der Blockade, ist das eine Daueraufgabe im CDN, kein transienter Fehler und kein Grund, das Gate zu deaktivieren.',
+                            '5. **Abschlussbeweis:** diese Meldung schließt erst mit einem grünen Lauf auf main, der tatsächlich Seiten gemessen hat (Exit 3 = blockiert, nie grün).'
+                          ]
+                      : runbookKlasse === 'live-crawl-werkzeug'
+                        ? [
+                            '1. **Einordnung: Der Crawler ist gebrochen, nicht die Website.** Die Annotation nennt Exception-Klasse und Meldung (`Spider-Werkzeugfehler (KeyError): …`). Über die Site ist nichts ausgesagt; ein Artefakt fehlt in diesem Fall meist ganz.',
+                            '2. **Nachfahren ohne Netz:** `python3 scripts/seo_spider.py --selftest` und `python3 -m unittest discover -s tools/seo-spider -p "test_*.py" -v`.',
+                            '3. **Heilen:** die Ausnahme reproduzieren und mit einem Dauertest fixen, der genau diese Eingabe behält. Exit-Codes und `--fail-on-errors` sind der Vertrag des Wochenlaufs (0 = sauber · 1 = Befund · 2 = Bedienerfehler · 3 = blockiert · 4 = Werkzeugfehler) – sie wegzulassen macht den Lauf blind, nicht grün.',
+                            '4. **Nie:** den Schritt auf `continue-on-error` stellen oder das Artefakt-Upload entfernen. Beides versteckt den nächsten Ausfall.'
+                          ]
+                      : runbookKlasse === 'live-crawl-unbelegt'
+                        ? [
+                            '1. **Einordnung: rot, aber ohne verwertbaren Beleg.** Der Crawl-Job ist fehlgeschlagen, und seine Check-Annotation war für das Alerting nicht lesbar. Deshalb wird KEINE Ursache behauptet – die drei üblichen Rats (API-Key, GitHub-Ausfall, neu starten) treffen diesen Workflow strukturell nicht: Er hat keinen Schlüssel, kein Modell und ruft nur die eigene Website auf.',
+                            '2. **Beleg holen:** Job-Zusammenfassung des Laufs (Abschnitt „Wöchentlicher Live-SEO-Crawl“ mit Ergebniskasten) und Artefakt `seo-spider-report` (`seo-spider.log`, `seo-spider-summary.md`). Fehlt der Ergebniskasten, ist der Schritt vor der Berichterstattung abgestürzt.',
+                            '3. **Exit-Code lesen:** 1 = Befund an der Website · 2 = Bedienerfehler im Lauf · 3 = Messweg blockiert · 4 = Werkzeugfehler des Spiders.',
+                            '4. **Erst danach handeln:** ein blinder Neustart wiederholt bei 2 und 4 exakt dasselbe Rot.'
                           ]
                       : runbookKlasse.startsWith('web-vitals-')
                         ? webVitalsHandlung

@@ -1485,6 +1485,64 @@ await run('WF-7C1F: gleichnamiger Schritt in fremdem Workflow bleibt unverwechse
     jobs: [{ name: 'health', conclusion: 'failure', html_url: 'https://x/jobs/other',
       steps: [{ name: 'AUSLIEFERUNGS-DEFIZIT – öffentlicher Nachweis fehlt', conclusion: 'failure' }] }] },
   true, [], null, ['alert-runbook: auslieferung-defizit']);
+// ================================================================
+//  WF-6BCB / #1399 (21.12.2026): Wöchentlicher Live-SEO-Crawl.
+//  Fünf rote Wochenläufe, und die offene Meldung riet jedes Mal „API-Key
+//  abgelaufen", „GitHub-Ausfall prüfen", „Workflow neu starten" – drei
+//  Ursachen, die dieser Workflow gar nicht haben KANN (kein Schlüssel, kein
+//  Modell, nur die eigene Website). Die Szenarien beweisen: Die Klasse kommt
+//  aus der Annotation, die Meldung nennt die URL, und eine offene
+//  „allgemein"-Meldung wird auf den belegten Rat umgeschrieben.
+// ================================================================
+const liveCrawlName = 'Wöchentlicher Live-SEO-Crawl';
+const liveCrawlIdentity = IDENTITIES[liveCrawlName];
+const liveCrawlJob = (message) => ({
+  id: 156243363891, name: 'crawl', conclusion: 'failure',
+  check_run_url: 'https://api.github.com/repos/frank-hartung/franksfinanzcheck-blog/check-runs/90061399',
+  html_url: 'https://x/jobs/156243363891',
+  steps: [{ name: 'Öffentliche Blog-Site crawlen', conclusion: 'failure' }],
+});
+
+await run('#1399: offene „allgemein"-Meldung wird auf den belegten Befund umgeschrieben',
+  { workflowName: liveCrawlName, branch: 'main', event: 'schedule', conclusion: 'failure', runId: 50635393730,
+    jobs: [liveCrawlJob()],
+    annotations: [{ annotation_level: 'failure',
+      message: 'Live-Crawl 404: https://franksfinanzcheck.de/cdn-cgi/l/email-protection (verlinkt von 108 Seiten im Crawl)' },
+      { annotation_level: 'notice',
+        message: '108 CDN-Routen-Verweise (z. B. Cloudflare /cdn-cgi/) bewusst nicht gecrawlt – kein Befund' }],
+    openIssues: [{ number: 1399, title: 'Wartung',
+      body: liveCrawlIdentity.marker + '\n<!-- alert-runbook: allgemein -->',
+      created_at: '2026-11-29T17:50:05Z', updated_at: '2026-12-13T23:35:30Z',
+      labels: [{ name: 'auto-report' }] }] },
+  false, [], { anzahl: 1, nummer: 1399,
+    imBody: ['<!-- alert-runbook: live-crawl-befund -->', '### Diagnose des Live-Crawls',
+      '**Klasse:** `BEFUND`', 'cdn-cgi/l/email-protection', '108 Fundstellen',
+      'Befund an der ausgelieferten Website', 'seo-spider-links.csv'],
+    nichtImBody: ['API-Key abgelaufen', 'githubstatus.com', 'Run workflow'] });
+
+await run('#1399: Bot-Prüfung heißt Messweg gestört, kein Urteil über die Seiten',
+  { workflowName: liveCrawlName, branch: 'main', event: 'schedule', conclusion: 'failure', runId: 50635393731,
+    jobs: [liveCrawlJob()],
+    annotations: [{ annotation_level: 'failure',
+      message: 'Bot-Prüfung erkannt (cloudflare-challenge) auf 154 Antworten – kein Inhalt gemessen; Freigabe des Spider-User-Agents im CDN prüfen' }] },
+  true, ['<!-- alert-runbook: live-crawl-blockiert -->', '### Diagnose des Live-Crawls',
+    '**Klasse:** `BLOCKIERT`', 'cf-mitigated: challenge', 'FF-SEO-Spider/2.0',
+    'GEZIELT freigeben'], null, ['API-Key abgelaufen', 'GROQ/GEMINI']);
+
+await run('#1399: Werkzeugfehler des Spiders wird nicht als Website-Befund gemeldet',
+  { workflowName: liveCrawlName, branch: 'main', event: 'workflow_dispatch', conclusion: 'failure', runId: 50635393732,
+    jobs: [liveCrawlJob()],
+    annotations: [{ annotation_level: 'failure', message: 'Spider-Werkzeugfehler (KeyError): \'issues\'' }] },
+  true, ['<!-- alert-runbook: live-crawl-werkzeug -->', '**Klasse:** `WERKZEUG`',
+    'Der Crawler ist gebrochen', '--selftest'], null, ['API-Key abgelaufen'] );
+
+await run('#1399: ohne lesbare Annotation wird keine Ursache behauptet',
+  { workflowName: liveCrawlName, branch: 'main', event: 'schedule', conclusion: 'failure', runId: 50635393733,
+    jobs: [liveCrawlJob()],
+    annotations: [{ annotation_level: 'failure', message: 'Process completed with exit code 1.' }] },
+  true, ['<!-- alert-runbook: live-crawl-unbelegt -->', '### Diagnose des Live-Crawls',
+    'nicht lesbar', 'KEINE Ursache behauptet'], null,
+    ['API-Key abgelaufen', '**Klasse:**']);
 
 console.log(failed === 0
   ? `\n✅ SIMULATION: alle ${count} Szenarien korrekt`

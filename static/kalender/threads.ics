@@ -6,54 +6,24 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Threads
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:threads:2026-10-05-die-50-30-20-regel-einfach-erklaert:nutzen:2026
- -12-21@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261221T151500Z
-DTEND:20261221T153000Z
-SUMMARY:Threads: 50-30-20-Regel: Was tun\, wenn die Miete kaum Spielra
- um (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
- https://franksfinanzcheck.de/posts/2026-10-05-die-50-30-20-regel-einf
- ach-erklaert/
-URL:https://franksfinanzcheck.de/posts/2026-10-05-die-50-30-20-regel-e
- infach-erklaert/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:threads:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fu
- er-dich:nutzen:2026-12-21@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261221T193000Z
-DTEND:20261221T194500Z
-SUMMARY:Threads: Carsharing oder eigenes Auto: Welche Kosten fallen (n
- utzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
- https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lohnt
- -sich-das-auto-teilen-fuer-dich/
-URL:https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lo
- hnt-sich-das-auto-teilen-fuer-dich/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:threads:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stab
- ile-tarife:nutzen:2026-12-22@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
+UID:threads:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-e
+ hrlich:nutzen:2026-12-22@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
 DTSTART:20261222T081500Z
 DTEND:20261222T083000Z
-SUMMARY:Threads: Gaspreisgarantie nutzen: So sicherst du dir stabile T
- arife (nutzen)
+SUMMARY:Threads: Ferienwohnungen vergleichen: Was kostet eine Nacht mi
+ t (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
- https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nutzen
- -so-sicherst-du-dir-stabile-tarife/
-URL:https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nut
- zen-so-sicherst-du-dir-stabile-tarife/
+ https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergleich
+ -so-rechnest-du-kosten-ehrlich/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergle
+ ich-so-rechnest-du-kosten-ehrlich/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-22@fran
  ksfinanzcheck.de
-DTSTAMP:20261221T131329Z
+DTSTAMP:20261221T214327Z
 DTSTART:20261222T151500Z
 DTEND:20261222T153000Z
 SUMMARY:Threads: DSL-Wechselbonus sichern: So sparst du beim Internetv
@@ -65,11 +35,55 @@ URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:threads:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nut
- zen:2026-12-23@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
+UID:threads:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stab
+ ile-tarife:nutzen:2026-12-23@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
 DTSTART:20261223T081500Z
 DTEND:20261223T083000Z
+SUMMARY:Threads: Gaspreisgarantie nutzen: So sicherst du dir stabile T
+ arife (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
+ https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nutzen
+ -so-sicherst-du-dir-stabile-tarife/
+URL:https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nut
+ zen-so-sicherst-du-dir-stabile-tarife/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:threads:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fu
+ er-dich:nutzen:2026-12-23@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261223T151500Z
+DTEND:20261223T153000Z
+SUMMARY:Threads: Carsharing oder eigenes Auto: Welche Kosten fallen (n
+ utzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
+ https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lohnt
+ -sich-das-auto-teilen-fuer-dich/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lo
+ hnt-sich-das-auto-teilen-fuer-dich/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:threads:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarant
+ ie-gas:nutzen:2026-12-24@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261224T081500Z
+DTEND:20261224T083000Z
+SUMMARY:Threads: Sicher heizen: Welche Kosten sind geschützt (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
+ https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuet
+ zt-dich-eine-preisgarantie-gas/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
+ uetzt-dich-eine-preisgarantie-gas/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:threads:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nut
+ zen:2026-12-24@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261224T151500Z
+DTEND:20261224T153000Z
 SUMMARY:Threads: Geld abheben im Ausland: Wo die Gebühren wirklich ent
  stehen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -81,10 +95,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-
- tarife-fuer-2026:nutzen:2026-12-23@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261223T151500Z
-DTEND:20261223T153000Z
+ tarife-fuer-2026:nutzen:2026-12-25@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261225T081500Z
+DTEND:20261225T083000Z
 SUMMARY:Threads: Preisgarantie Gas: So sicherst du günstige Tarife (nu
  tzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -96,10 +110,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anb
- ieterwechsel:nutzen:2026-12-24@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261224T081500Z
-DTEND:20261224T083000Z
+ ieterwechsel:nutzen:2026-12-25@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261225T151500Z
+DTEND:20261225T153000Z
 SUMMARY:Threads: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Effek
  tivpreis (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -110,40 +124,11 @@ URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:threads:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarant
- ie-gas:nutzen:2026-12-24@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261224T151500Z
-DTEND:20261224T153000Z
-SUMMARY:Threads: Sicher heizen: Welche Kosten sind geschützt (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
- https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuet
- zt-dich-eine-preisgarantie-gas/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
- uetzt-dich-eine-preisgarantie-gas/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:threads:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
- :nutzen:2026-12-25@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261225T081500Z
-DTEND:20261225T083000Z
-SUMMARY:Threads: Abos und Verträge: Der stille Posten im Haushaltsplan
-  (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
- https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-stil
- ler-posten-haushaltsplan/
-URL:https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-s
- tiller-posten-haushaltsplan/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:threads:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermei
- den:nutzen:2026-12-25@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261225T151500Z
-DTEND:20261225T153000Z
+ den:nutzen:2026-12-26@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261226T081500Z
+DTEND:20261226T083000Z
 SUMMARY:Threads: Gasrechnung senken: Welche Fehler lassen sich vor (nu
  tzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -154,11 +139,26 @@ URL:https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-f
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:threads:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+ :nutzen:2026-12-26@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261226T151500Z
+DTEND:20261226T153000Z
+SUMMARY:Threads: Abos und Verträge: Der stille Posten im Haushaltsplan
+  (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
+ https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-stil
+ ler-posten-haushaltsplan/
+URL:https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-s
+ tiller-posten-haushaltsplan/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:threads:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-o
- hne-gebuehren:nutzen:2026-12-26@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261226T081500Z
-DTEND:20261226T083000Z
+ hne-gebuehren:nutzen:2026-12-27@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261227T081500Z
+DTEND:20261227T083000Z
 SUMMARY:Threads: Kostenloses Girokonto: Ein Konto ohne Gebühren finden
   (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -170,10 +170,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-intern
- et:nutzen:2026-12-26@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261226T151500Z
-DTEND:20261226T153000Z
+ et:nutzen:2026-12-27@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261227T151500Z
+DTEND:20261227T153000Z
 SUMMARY:Threads: DSL-Vergleich: So findest du den günstigsten Internet
  tarif (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -185,10 +185,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-
- finden:nutzen:2026-12-27@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261227T081500Z
-DTEND:20261227T083000Z
+ finden:nutzen:2026-12-28@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261228T081500Z
+DTEND:20261228T083000Z
 SUMMARY:Threads: Energiediebe stoppen: So kannst du Stromfresser finde
  n (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -200,10 +200,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier:nut
- zen:2026-12-27@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261227T151500Z
-DTEND:20261227T153000Z
+ zen:2026-12-28@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261228T151500Z
+DTEND:20261228T153000Z
 SUMMARY:Threads: Haushaltsbuch führen: App\, Excel oder Stift im Vergl
  eich (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -215,10 +215,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub:nut
- zen:2026-12-28@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261228T081500Z
-DTEND:20261228T083000Z
+ zen:2026-12-29@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261229T081500Z
+DTEND:20261229T083000Z
 SUMMARY:Threads: Mietwagen ohne Kautionsfallen: So sparst du im Urlaub
   (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -230,10 +230,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismu
- s-tipps:nutzen:2026-12-28@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261228T151500Z
-DTEND:20261228T153000Z
+ s-tipps:nutzen:2026-12-29@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261229T151500Z
+DTEND:20261229T153000Z
 SUMMARY:Threads: Frugalismus-Tipps: Mehr Freiheit durch klugen Verzich
  t (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -245,10 +245,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preis
- spruengen:nutzen:2026-12-29@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261229T081500Z
-DTEND:20261229T083000Z
+ spruengen:nutzen:2026-12-30@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261230T081500Z
+DTEND:20261230T083000Z
 SUMMARY:Threads: Preisgarantie Gas: So prüfst du das Schreiben (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
  https://franksfinanzcheck.de/posts/2026-08-24-preisgarantie-gas-so-sc
@@ -259,10 +259,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-26-dns-server-wechseln-schnelleres-sichereres-inte
- rnet:nutzen:2026-12-29@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261229T151500Z
-DTEND:20261229T153000Z
+ rnet:nutzen:2026-12-30@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261230T151500Z
+DTEND:20261230T153000Z
 SUMMARY:Threads: DNS-Server wechseln: Datenschutz\, Filter und Einrich
  tung (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -274,10 +274,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn:nutz
- en:2026-12-30@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261230T081500Z
-DTEND:20261230T083000Z
+ en:2026-12-31@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261231T081500Z
+DTEND:20261231T083000Z
 SUMMARY:Threads: Warmwasser sparen: Was kostet dich eine Dusche? (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
  https://franksfinanzcheck.de/posts/2026-08-26-warmwasser-sparen-rechn
@@ -288,10 +288,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-eck
- e:nutzen:2026-12-30@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261230T151500Z
-DTEND:20261230T153000Z
+ e:nutzen:2026-12-31@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20261231T151500Z
+DTEND:20261231T153000Z
 SUMMARY:Threads: WLAN verbessern: So bringst du stabilen Speed in jede
   Ecke (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -303,10 +303,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefe
- n:nutzen:2026-12-31@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261231T081500Z
-DTEND:20261231T083000Z
+ n:nutzen:2027-01-01@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20270101T081500Z
+DTEND:20270101T083000Z
 SUMMARY:Threads: Lastschrift und Dauerauftrag: Was du prüfen solltest 
  (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -318,10 +318,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaeh
- ler-noch-lohnt:nutzen:2026-12-31@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20261231T151500Z
-DTEND:20261231T153000Z
+ ler-noch-lohnt:nutzen:2027-01-01@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20270101T151500Z
+DTEND:20270101T153000Z
 SUMMARY:Threads: Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler lo
  hnt (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -333,10 +333,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-d
- eine-rechte:nutzen:2027-01-01@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20270101T081500Z
-DTEND:20270101T083000Z
+ eine-rechte:nutzen:2027-01-02@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20270102T081500Z
+DTEND:20270102T083000Z
 SUMMARY:Threads: Störung beim Internetanbieter: So sicherst du deine R
  echte (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -348,10 +348,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-s
- chnaeppchen:nutzen:2027-01-01@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20270101T151500Z
-DTEND:20270101T153000Z
+ chnaeppchen:nutzen:2027-01-02@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20270102T151500Z
+DTEND:20270102T153000Z
 SUMMARY:Threads: September-Roadtrip: Clevere Wege zum Mietwagen-Schnäp
  pchen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -363,10 +363,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-08-26-handytarif-vergleichen-2026-guenstige-tarife:nu
- tzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20270102T081500Z
-DTEND:20270102T083000Z
+ tzen:2027-01-03@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20270103T081500Z
+DTEND:20270103T083000Z
 SUMMARY:Threads: Handytarife vergleichen: Welches Angebot passt zu dir
  ? (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -378,10 +378,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahl
- en:nutzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20270102T151500Z
-DTEND:20270102T153000Z
+ en:nutzen:2027-01-03@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20270103T151500Z
+DTEND:20270103T153000Z
 SUMMARY:Threads: Kreditkarte vergleichen: Kostenlos und sicher zahlen 
  (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -393,10 +393,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitn
- ehmen:nutzen:2027-01-03@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20270103T081500Z
-DTEND:20270103T083000Z
+ ehmen:nutzen:2027-01-04@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20270104T081500Z
+DTEND:20270104T083000Z
 SUMMARY:Threads: Umzug mit Internet: Anschluss und Rufnummer mitnehmen
   (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -408,10 +408,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:threads:2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten
- -konsum:nutzen:2027-01-03@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20270103T151500Z
-DTEND:20270103T153000Z
+ -konsum:nutzen:2027-01-04@franksfinanzcheck.de
+DTSTAMP:20261221T214327Z
+DTSTART:20270104T151500Z
+DTEND:20270104T153000Z
 SUMMARY:Threads: Frugalismus für Einsteiger: Mit kleinen Schritten spa
  ren (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
@@ -419,36 +419,6 @@ DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel:
  freiheit-durch-bewussten-konsum/
 URL:https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-me
  hr-freiheit-durch-bewussten-konsum/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:threads:2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-
- vergleich:nutzen:2027-01-04@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20270104T081500Z
-DTEND:20270104T083000Z
-SUMMARY:Threads: Tagesgeld vergleichen: Was bleibt nach dem Aktionszin
- s? (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
- https://franksfinanzcheck.de/posts/2026-08-26-tagesgeld-zinsen-2026-d
- ie-besten-zinssaetze-im-vergleich/
-URL:https://franksfinanzcheck.de/posts/2026-08-26-tagesgeld-zinsen-202
- 6-die-besten-zinssaetze-im-vergleich/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:threads:2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltag
- sfehler:nutzen:2027-01-04@franksfinanzcheck.de
-DTSTAMP:20261221T131329Z
-DTSTART:20270104T151500Z
-DTEND:20270104T153000Z
-SUMMARY:Threads: Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überb
- lick (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Threads\nArtikel: 
- https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-so-ve
- rmeidest-du-teure-alltagsfehler/
-URL:https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-so
- -vermeidest-du-teure-alltagsfehler/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR

@@ -1,114 +1,126 @@
 {
-  "2026-12-21-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus": {
-    "datei_sha256": "6a73a388da948c2bdfaaa40e4781ccb53a0c84f60522afdce56bfd4427334fc7",
-    "fassung_gewechselt": true,
-    "first": "2026-12-21T11:37:48Z",
-    "grund": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine.",
+  "2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus": {
+    "datei_sha256": "ba6b4eed67cfa535608e4526a1da93fba2399ceb6ade3cd1e486cd01b19fc0ad",
+    "first": "2026-12-22T11:08:00Z",
+    "grund": "Faktenfrische nicht bestanden: 002b752aaa33838203d9 (luecke): Für zwei Personen im Homeoffice immer mindestens 15‑20 Mbit/s im Upload einplanen (Modellannahme).; b4774c36f18f4fc9b060 (luecke): Die Preise für Bandbreite sinken tendenziell, w",
     "hits": 1,
-    "klasse": "heilbar",
+    "klasse": "menschlich",
     "laeufe": [
-      "run:50785347818"
+      "run:51035362901"
     ],
-    "last": "2026-12-21T11:37:48Z",
-    "lauf": "run:50785347818",
-    "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: wiederhole den check jährlich – fünf minuten reichen für diese routine."
+    "last": "2026-12-22T11:08:00Z",
+    "lauf": "run:51035362901",
+    "signatur": "faktenfrische nicht bestanden: <n>b<n>aaa<n>d<n> (luecke): für zwei personen im homeoffice immer mindestens <n>‑<n> mbit/s im upload einplanen (modellannahme).; b<n>c<n>f<n>f<n>fc<n>b<n> (luecke): die"
   },
-  "2026-12-21-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch": {
-    "datei_sha256": "339ebbc669bc1ac04acb53ac877d2cb268e4c0e6322f8a89c0005a68e9a0442f",
+  "2026-12-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch": {
+    "datei_sha256": "a66dd9bf2ddb323c7662ab91ed4bdf4cb89ccbfa667a73b1394b0128d4ba4323",
     "fassung_gewechselt": true,
-    "first": "2026-12-21T11:37:48Z",
+    "first": "2026-12-22T11:08:00Z",
     "grund": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:50785347818"
+      "run:51035362901"
     ],
-    "last": "2026-12-21T11:37:48Z",
-    "lauf": "run:50785347818",
+    "last": "2026-12-22T11:08:00Z",
+    "lauf": "run:51035362901",
     "signatur": "faktenfrische nicht bestanden: erstrecherche – noch nie faktengeprüft – keine veröffentlichung ohne aktuellen beleg"
   },
-  "2026-12-21-kreditkarte-ohne-fremdwaehrungsgebuehr-2026": {
-    "datei_sha256": "8cf26eb228177b7a39edf43ad6b5e736773aa8a0a8d3d905082461d1159ccc85",
+  "2026-12-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026": {
+    "datei_sha256": "a2757082297143dd25b4b5af46b478a18b7fc16dea0f1dc5d81817b00b9a04b6",
     "fassung_gewechselt": true,
-    "first": "2026-12-21T11:37:48Z",
+    "first": "2026-12-22T11:08:00Z",
     "grund": "Reserve-Qualitäts-Gate: Umfang: 1175 Wörter / 8697 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:50785347818"
+      "run:51035362901"
     ],
-    "last": "2026-12-21T11:37:48Z",
-    "lauf": "run:50785347818",
+    "last": "2026-12-22T11:08:00Z",
+    "lauf": "run:51035362901",
     "signatur": "reserve-qualitäts-gate: umfang: <n> wörter / <n> zeichen; premium verlangt mindestens <n>.<n> wörter und <n><score> zeichen"
   },
-  "2026-12-21-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen": {
-    "datei_sha256": "3f50b92c15fcc7619d94c46e4d174b9aec1f263957e8d14ba54e4105d67fdca9",
+  "2026-12-22-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen": {
+    "datei_sha256": "c4ebbc6aee484fbe554308b809c26755d67a09b8c180d8b2849750ca733c97c4",
     "fassung_gewechselt": true,
-    "first": "2026-12-21T11:37:48Z",
+    "first": "2026-12-22T11:08:00Z",
     "grund": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:50785347818"
+      "run:51035362901"
     ],
-    "last": "2026-12-21T11:37:48Z",
-    "lauf": "run:50785347818",
+    "last": "2026-12-22T11:08:00Z",
+    "lauf": "run:51035362901",
     "signatur": "faktenfrische nicht bestanden: erstrecherche – noch nie faktengeprüft – keine veröffentlichung ohne aktuellen beleg"
   },
-  "2026-12-21-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage": {
-    "datei_sha256": "f3cba94db1bc57efa5cf986d918cd067e0546be417eb14125901fea2cefc434f",
+  "2026-12-22-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage": {
+    "datei_sha256": "35c55dec00534b430029c9c81b192e41e4c864f578a2179cbab1095dd9c5712c",
     "fassung_gewechselt": true,
-    "first": "2026-12-21T11:37:48Z",
+    "first": "2026-12-22T11:08:00Z",
     "grund": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:50785347818"
+      "run:51035362901"
     ],
-    "last": "2026-12-21T11:37:48Z",
-    "lauf": "run:50785347818",
+    "last": "2026-12-22T11:08:00Z",
+    "lauf": "run:51035362901",
     "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: das reduziert den bedarf an klimaanlagenbetrieb um bis zu <n> %."
   },
-  "2026-12-21-stromspar-apps-so-findest-du-stromfresser-im-haushalt": {
-    "datei_sha256": "f3f3560247f3a8b9dca84bc3e27c5d3282b47ac88a4cfaa467e43e907ad31212",
+  "2026-12-22-stromspar-apps-so-findest-du-stromfresser-im-haushalt": {
+    "datei_sha256": "6afa1d45f513e1807db52db16575e70d22f32d239cc67ae090924fc3924af4da",
     "fassung_gewechselt": true,
-    "first": "2026-12-21T11:37:48Z",
+    "first": "2026-12-22T11:08:00Z",
     "grund": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild.",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:50785347818"
+      "run:51035362901"
     ],
-    "last": "2026-12-21T11:37:48Z",
-    "lauf": "run:50785347818",
+    "last": "2026-12-22T11:08:00Z",
+    "lauf": "run:51035362901",
     "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: wenn du diese schritte befolgst, hast du nach vier wochen ein klares bild."
   },
-  "2026-12-21-vorrat-planen-leicht-gemacht-so-sparst-du-beim": {
-    "datei_sha256": "52d439378e3821866bc7d8aa01e981b370d849a11049a81d192a8b693a17d4a2",
+  "2026-12-22-vorrat-planen-leicht-gemacht-so-sparst-du-beim": {
+    "datei_sha256": "daafad2a1c4b805fc777981309c187e6bd229cad293ef956f4e927e0235ede1d",
     "fassung_gewechselt": true,
-    "first": "2026-12-21T11:37:48Z",
+    "first": "2026-12-22T11:08:00Z",
     "grund": "Reserve-Qualitäts-Gate: Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:50785347818"
+      "run:51035362901"
     ],
-    "last": "2026-12-21T11:37:48Z",
-    "lauf": "run:50785347818",
+    "last": "2026-12-22T11:08:00Z",
+    "lauf": "run:51035362901",
     "signatur": "reserve-qualitäts-gate: umfang: <n> wörter / <n> zeichen; premium verlangt mindestens <n>.<n> wörter und <n><score> zeichen"
   },
-  "2026-12-21-wlan-verbessern-verstaerker-oder-mesh-was-passt": {
-    "datei_sha256": "0a191dce7f823d8fe1aae9298850c6d89a56bc2133806e730fb9cdca8df11cd1",
+  "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden": {
+    "datei_sha256": "740e21a95703dac24752021ec406dfa775b266de94440c6d4ba0ab3a980bfb4c",
+    "first": "2026-12-22T11:08:00Z",
+    "grund": "Reserve-Qualitäts-Gate: RS5: 6 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Ein durchschnittlicher Einpersonenhaushalt nutzt rund 120 Liter pro Tag – das entspricht etwa 44 m³ im Jahr.",
+    "hits": 1,
+    "klasse": "heilbar",
+    "laeufe": [
+      "run:51035362901"
+    ],
+    "last": "2026-12-22T11:08:00Z",
+    "lauf": "run:51035362901",
+    "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: ein durchschnittlicher einpersonenhaushalt nutzt rund <n> liter pro tag – das entspricht etwa <n> m³ im"
+  },
+  "2026-12-22-wlan-verbessern-verstaerker-oder-mesh-was-passt": {
+    "datei_sha256": "133427b3c541cf0d2abc7d9ba1d93f24b8491d00fb9cb0f082a28afa751cffc1",
     "fassung_gewechselt": true,
-    "first": "2026-12-21T11:37:48Z",
+    "first": "2026-12-22T11:08:00Z",
     "grund": "Reserve-Qualitäts-Gate: Umfang: 948 Wörter / 6885 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:50785347818"
+      "run:51035362901"
     ],
-    "last": "2026-12-21T11:37:48Z",
-    "lauf": "run:50785347818",
+    "last": "2026-12-22T11:08:00Z",
+    "lauf": "run:51035362901",
     "signatur": "reserve-qualitäts-gate: umfang: <n> wörter / <n> zeichen; premium verlangt mindestens <n>.<n> wörter und <n><score> zeichen"
   }
 }

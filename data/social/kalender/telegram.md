@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Telegram (Kanal)
 
-> Automatisch aktualisiert: 21.12.2026 14:13 (Europe/Berlin)  
+> Automatisch aktualisiert: 21.12.2026 22:43 (Europe/Berlin)  
 > Profil: https://t.me/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `telegram.ics`
 
@@ -12,21 +12,18 @@
 
 ## Kommende Beiträge
 
-### Mo, 21. Dezember 2026
-- **18:00** ⏳ Carsharing oder eigenes Auto: Welche Kosten fallen — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/
 ### Sa, 26. Dezember 2026
 - **07:00** ⏳ Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/
 ### So, 27. Dezember 2026
-- **07:00** ⏳ 50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-10-05-die-50-30-20-regel-einfach-erklaert/
+- **07:00** ⏳ Carsharing oder eigenes Auto: Welche Kosten fallen — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/
 ### Sa, 02. Januar 2027
 - **07:00** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
 ### So, 03. Januar 2027
-- **07:00** ⏳ Sicher heizen: Welche Kosten sind geschützt — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/
+- **07:00** ⏳ Ferienwohnungen vergleichen: Was kostet eine Nacht mit — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/
 
 ## Zuletzt veröffentlicht
 

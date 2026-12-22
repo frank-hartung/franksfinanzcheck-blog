@@ -26,7 +26,7 @@ function render(state) {
   $('results').hidden = pages.length === 0;
   if (!pages.length) return;
   const c = state.summary || {};
-  $('crawl-meta').textContent = `Host: ${state.scope || state.start_url} · ${state.robots_checked ? 'robots.txt beachtet' : 'robots.txt nicht verfügbar'} · Crawl-delay: ${state.robots_delay ?? 'nicht angegeben'} s · ${state.sitemaps_found || 0} Sitemaps / ${state.sitemap_urls || 0} Sitemap-URLs${state.check_external ? ` · externe Links geprüft: ${state.external_checked || 0}, offen: ${state.external_unchecked || 0}` : ''}${state.sitemap_unseen ? ` · ${state.sitemap_unseen} Sitemap-URLs noch nicht geprüft` : ''}${state.limit_reached ? ' · URL-Limit erreicht, Ergebnis ist gekürzt' : ''}${state.depth_skipped ? ` · ${state.depth_skipped} URLs jenseits der Tiefe ausgelassen` : ''}${state.timed_out ? ' · ZEITLIMIT: Teilbericht' : ''}${state.stopped ? ' · manuell gestoppt: Teilbericht' : ''}`;
+  $('crawl-meta').textContent = `Host: ${state.scope || state.start_url} · ${state.robots_checked ? 'robots.txt beachtet' : 'robots.txt nicht verfügbar'} · Crawl-delay: ${state.robots_delay ?? 'nicht angegeben'} s · ${state.sitemaps_found || 0} Sitemaps / ${state.sitemap_urls || 0} Sitemap-URLs${state.check_external ? ` · externe Links geprüft: ${state.external_checked || 0}, offen: ${state.external_unchecked || 0}` : ''}${state.sitemap_unseen ? ` · ${state.sitemap_unseen} Sitemap-URLs noch nicht geprüft` : ''}${state.limit_reached ? ' · URL-Limit erreicht, Ergebnis ist gekürzt' : ''}${state.depth_skipped ? ` · ${state.depth_skipped} URLs jenseits der Tiefe ausgelassen` : ''}${state.timed_out ? ' · ZEITLIMIT: Teilbericht' : ''}${state.stopped ? ' · manuell gestoppt: Teilbericht' : ''}${state.blocked ? ` · BLOCKIERT: ${state.block_reason} – der Crawl hat keinen Inhalt gemessen` : ''}${(state.exclude_patterns || []).length ? ` · Ausschluss-Regeln: ${state.exclude_patterns.join(', ')}` : ''}`;
   if (state.timed_out || state.stopped) $('message').textContent = 'Der Crawl-Bericht ist unvollständig; bitte Limit, Tiefe oder Laufzeit anpassen und erneut starten.';
   $('metrics').innerHTML = metric('Geprüfte URLs', c.pages || pages.length, `${c.indexable || 0} als indexierbar erkannt`) +
     metric('HTTP-Fehler', c.errors || 0, 'Status ≥ 400 / Verbindungsfehler', c.errors ? 'red' : '') +
@@ -35,7 +35,9 @@ function render(state) {
     metric('Sitemap-Waisen', c.orphans || 0, 'ohne interne eingehende Links', c.orphans ? 'amber' : '') +
     metric('Noindex', c.noindex || 0, 'Noindex oder Nofollow', c.noindex ? 'amber' : '') +
     metric('Bilder ohne Alt', c.missing_alt || 0, 'leere / fehlende Alt-Texte', c.missing_alt ? 'amber' : '') +
-    metric('Interne / externe Links', `${c.internal_links || 0} / ${c.external_links || 0}`, `${c.broken_external_links || 0} externe HTTP-Fehler · optionaler HEAD-Check`);
+    metric('Interne / externe Links', `${c.internal_links || 0} / ${c.external_links || 0}`, `${c.broken_external_links || 0} externe HTTP-Fehler · optionaler HEAD-Check`) +
+    metric('CDN-Routen (nicht gecrawlt)', c.infrastructure_links || 0, `${(state.infrastructure_urls || []).length} Endpunkte · ${c.obfuscated_emails || 0} verschleierte Adressen`, c.infrastructure_links ? 'amber' : '') +
+    metric('Bot-Prüfungen', c.bot_challenges || 0, 'Crawl blockiert statt Inhalt', c.bot_challenges ? 'red' : '');
   $('link-count').textContent = `(${links.length.toLocaleString('de-DE')} Links)`;
   pageNumber = 1;
   drawRows();
@@ -107,7 +109,8 @@ $('crawl-form').addEventListener('submit', async event => {
   try {
     await api('/api/start', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({
       url:$('url').value, limit:Number($('limit').value), depth:Number($('depth').value), delay:Number($('delay').value),
-      sitemap:$('sitemap-url').value, seed_urls:seeds, follow_nofollow:$('follow-nofollow').checked, check_external:$('check-external').checked
+      sitemap:$('sitemap-url').value, seed_urls:seeds, follow_nofollow:$('follow-nofollow').checked, check_external:$('check-external').checked,
+      exclude:$('exclude-patterns').value.split(/[\n,]/).map(item => item.trim()).filter(Boolean)
     })});
     $('activity').hidden = false;
     if (timer) clearInterval(timer);
