@@ -6,7 +6,7 @@ draft: true
 tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
-keywords: ["Camping", "Urlaub sparen", "Campingplatz"]
+keywords: ["Urlaub sparen", "Campingplatz", "Campingurlaub 2026", "Campingurlaub"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"
@@ -15,6 +15,19 @@ redaktionelle_pruefung:
   risikoklasse: "standard"
   status: "ausstehend"
   aenderungsgrund: "Erstentwurf – Risikoklasse bei der Redaktion vorgemerkt"
+pin_title: "Campingurlaub 2026: So hältst du die Kosten im Rahmen"
+pin_description: "*Werbung | Campingurlaub 2026: So hältst du die Kosten im Rahmen – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen… Mehr Spartipps auf FranksFinanzcheck! #urlaub #sparen #campingplatz"
+cover:
+  image: "images/covers/2026-12-21-campingurlaub-2026-so-haeltst-du-die-kosten-im-rahmen.jpg"
+  alt: "Campingurlaub 2026: So hältst du die Kosten im Rahmen"
+  caption: "Tipp von FranksFinanzcheck"
+  ki_pruefung:
+    digital_source_type: algorithmicMedia
+    variante: renderer-v3
+    verfahren: "generate_covers.py (Pillow, deterministisch)"
+    sha256: a0820faed73b07fafa5436ea1b5d3204f02a8865983f30dff18d399411095006
+    geprueft_am: 2026-12-22
+
 ---
 
 Du hast dir den Sommerurlaub schon im Kopf: ein Campingplatz am See, das Zelt aufbauen, die Freiheit, überall zu stehen. Doch sobald du die ersten Zahlen siehst – Mietwagen, Stellplatz, Verpflegung – kann die Vorfreude schnell von der Angst vor zu hohen Kosten verdrängt werden. Dieser Ratgeber zeigt dir, wie du beim Campingurlaub 2026 die Ausgaben im Griff behältst, ohne auf Komfort zu verzichten. Der Fokus liegt dabei auf dem Mietwagen, weil er häufig die größte Überraschung im Kleingedruckten birgt.

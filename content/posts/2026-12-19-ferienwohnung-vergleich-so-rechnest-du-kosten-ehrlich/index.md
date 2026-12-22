@@ -1,5 +1,5 @@
 ---
-title: "Ferienwohnungen vergleichen: Was kostet eine Nacht mit"
+title: "Ferienwohnungen vergleichen: Was kostet eine Nacht"
 description: "Vergleiche Ferienwohnungen nach dem Endpreis je Nacht. Addiere Reinigung, Wäsche und Pflichtgebühren für dieselbe Belegung und Aufenthaltsdauer."
 kurzantwort: Der Mietpreis ist oft nur die Basis, während Gebühren für Putzen oder Wäsche den Preis treiben. Wer jede Mahlzeit auswärts isst, zahlt in der Wohnung am Ende oft mehr als im Hotel mit Halbpension.
 date: 2026-12-21T16:57:54Z
@@ -9,7 +9,7 @@ tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
 author: "Frank Hartung"
-keywords: ["Ferienwohnung Vergleich", "Nebenkosten Ferienwohnung", "Urlaubskosten planen", "Ferienwohnung", "Vergleich"]
+keywords: ["Ferienwohnung Vergleich", "Nebenkosten Ferienwohnung", "Urlaubskosten planen", "Ferienwohnung", "Ferienwohnungen vergleichen", "Ferienwohnungen", "vergleichen"]
 pin_title: "Ferienwohnungen vergleichen: Was kostet eine Nacht mit Nebenkosten?"
 pin_description: "*Werbung | Vergleiche Ferienwohnungen nach dem Endpreis je Nacht. Addiere Reinigung, Wäsche und Pflichtgebühren für dieselbe Belegung und Aufenthaltsdauer. Verteile eine einmalige Reinigung auf die tatsächliche Zahl der Nächte. Dieselbe Pauschale fällt bei einem Wochenende viel stärker ins Gewicht als bei zwei Wochen Urlaub."
 ai_generated: true
@@ -29,8 +29,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: bc12ad5e6893f89541464587cdc8aaeb98b4bfe1b365d7e25b5f27f2c7d02d41
-    geprueft_am: 2026-12-19
+    sha256: 98d7fd28d76df18eb498b50d6192d0fd39bcdd0803124311f96053e13ae8bf25
+    geprueft_am: 2026-12-22
 faktenfrische_aliases:
   - "2026-11-18-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
   - "2026-11-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
