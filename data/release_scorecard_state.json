@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T22:03:07Z",
-  "modus": "kandidaten",
-  "commit": "8e443d2648ac0aa159e67d1e8058eff4d104233f",
+  "generated_at": "2026-12-22T12:37:20Z",
+  "modus": "live",
+  "commit": "b7d096e24c9d3f5bd42444e7660511c0726ff28c",
   "kapazitaet": {
-    "stichtag": "2026-12-21",
-    "basis": "2026-12-21",
+    "stichtag": "2026-12-22",
+    "basis": "2026-12-22",
     "projiziert": false,
-    "artikel": 177,
-    "faellig": 22,
-    "ueberfaellig": 10,
-    "ueberfaellig_max_tage": 7,
+    "artikel": 179,
+    "faellig": 21,
+    "ueberfaellig": 15,
+    "ueberfaellig_max_tage": 8,
     "naechste_frist": {
-      "slug": "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden",
-      "frist": "2026-12-22",
-      "restlaufzeit": 1
+      "slug": "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee",
+      "frist": "2026-12-24",
+      "restlaufzeit": 2
     },
-    "budget": 22,
+    "budget": 21,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 22.0,
-    "bedarf_je_tag": 4.267,
-    "bedarf_je_woche": 29.9,
-    "deckung_prozent": 515.6,
+    "kapazitaet_je_tag": 21.0,
+    "bedarf_je_tag": 4.311,
+    "bedarf_je_woche": 30.2,
+    "deckung_prozent": 487.1,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 10,
+    "verletzungen_alt": 15,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -35,8 +35,8 @@
         "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
         "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
         "frist": "2026-12-14",
-        "tag": "2026-12-21",
-        "tage_zu_spaet": 7,
+        "tag": "2026-12-22",
+        "tage_zu_spaet": 8,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -44,8 +44,8 @@
         "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
         "frist": "2026-12-14",
-        "tag": "2026-12-21",
-        "tage_zu_spaet": 7,
+        "tag": "2026-12-22",
+        "tage_zu_spaet": 8,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -53,8 +53,8 @@
         "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
         "frist": "2026-12-14",
-        "tag": "2026-12-21",
-        "tage_zu_spaet": 7,
+        "tag": "2026-12-22",
+        "tage_zu_spaet": 8,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -62,8 +62,35 @@
         "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
         "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
         "frist": "2026-12-19",
-        "tag": "2026-12-21",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-22",
+        "tage_zu_spaet": 3,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
+        "titel": "Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick",
+        "frist": "2026-12-21",
+        "tag": "2026-12-22",
+        "tage_zu_spaet": 1,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
+        "titel": "5 einfache Frugalismus-Tricks für den Alltag: Geld sparen",
+        "frist": "2026-12-21",
+        "tag": "2026-12-22",
+        "tage_zu_spaet": 1,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
+        "titel": "50-30-20-Regel: Beherrsche dein Budget – Fixkosten senken",
+        "frist": "2026-12-21",
+        "tag": "2026-12-22",
+        "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -71,8 +98,8 @@
         "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
         "frist": "2026-12-14",
-        "tag": "2026-12-21",
-        "tage_zu_spaet": 7,
+        "tag": "2026-12-22",
+        "tage_zu_spaet": 8,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -80,8 +107,8 @@
         "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
         "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
         "frist": "2026-12-14",
-        "tag": "2026-12-21",
-        "tage_zu_spaet": 7,
+        "tag": "2026-12-22",
+        "tage_zu_spaet": 8,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -89,8 +116,8 @@
         "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
         "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-21",
-        "tage_zu_spaet": 7,
+        "tag": "2026-12-22",
+        "tage_zu_spaet": 8,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -98,8 +125,17 @@
         "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
         "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
         "frist": "2026-12-14",
-        "tag": "2026-12-21",
-        "tage_zu_spaet": 7,
+        "tag": "2026-12-22",
+        "tage_zu_spaet": 8,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag",
+        "titel": "5 einfache Frugalismus-Tricks für den Alltag",
+        "frist": "2026-12-21",
+        "tag": "2026-12-22",
+        "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -107,8 +143,8 @@
         "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
         "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
         "frist": "2026-12-18",
-        "tag": "2026-12-21",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-22",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -116,18 +152,27 @@
         "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
         "titel": "Waschmaschine beladen: Weniger Kosten bei jedem Waschgang",
         "frist": "2026-12-20",
-        "tag": "2026-12-21",
+        "tag": "2026-12-22",
+        "tage_zu_spaet": 2,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026",
+        "titel": "Wärmepumpe vs. Gasheizung: Was lohnt sich 2026?",
+        "frist": "2026-12-21",
+        "tag": "2026-12-22",
         "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       }
     ],
-    "offen_im_horizont": 177,
+    "offen_im_horizont": 179,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-20",
+      "bis": "2027-04-21",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -135,13 +180,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 10
+      "rueckstand_verletzungen": 15
     },
     "sockel": 14,
-    "empfohlenes_budget": 22,
+    "empfohlenes_budget": 21,
     "empfehlung_erreicht": true,
     "hartes_limit": 30,
-    "spitze_geprueft": 52
+    "spitze_geprueft": 54
   },
   "ursachen": [
     {
@@ -208,12 +253,13 @@
       "entscheidung": "auto",
       "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
       "artikel": [
+        "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden",
         "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
         "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
         "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
         "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang"
       ],
-      "anzahl": 4
+      "anzahl": 5
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -231,16 +277,16 @@
     }
   ],
   "befundlage": {
-    "offen": 591,
+    "offen": 595,
     "seiten": 111,
     "live_befunde": 161,
     "live_seiten": 47,
     "ueberholt": 277,
     "ohne_fassung": 10,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 52,
+    "aeltester_tage": 53,
     "frist_tage": 14,
-    "ueber_frist": 247,
+    "ueber_frist": 262,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
@@ -560,12 +606,12 @@
     },
     "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden": {
       "sha256": "8de473b062675d422179aeb1e7619c1cf621a440cc434e2fabb77b37cbbfb254",
-      "urteil": "freigabe-reif",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -574,7 +620,14 @@
       },
       "naechste_pruefung": "2026-12-22",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        }
+      ]
     },
     "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause": {
       "sha256": "c88314fe9a44ce2b5abdc912a5c8acdbc620983f369a8352f72b3167802a471b",
@@ -645,7 +698,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "e895cfb5fe02f3f6a78504bb10c73cd7e576f2bf31b6c37b519fdad70f3e42c2",
+      "sha256": "ef43e6d6743b64626df88f6e0234689063f9954533b4040f5d3a9095eace4acb",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -659,7 +712,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1013,7 +1066,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-21",
       "siegel_drift": "unverändert",
@@ -1022,7 +1075,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -1094,7 +1147,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-21",
       "siegel_drift": "unverändert",
@@ -1103,7 +1156,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
@@ -1119,7 +1172,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-21",
       "siegel_drift": "unverändert",
@@ -1128,7 +1181,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
@@ -1207,7 +1260,7 @@
       ]
     },
     "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor": {
-      "sha256": "f00623517d8d4781dbe67eaa3764f915d7500d6f2226cec9caa3dda25e12e438",
+      "sha256": "5300c82baa9dea8b4a5f843c9b44667f3c2820c01f01dd4809a78112e0c559a6",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1221,13 +1274,13 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "0aa915539d57841e5014 (luecke): Die Aussage, dass die Verbraucherzentrale empfiehlt, Boni im ersten Vergleich auszublenden, fehlt eine Quellenangabe.; 4f72f4588ad6b244e421 (praezision): Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag meist über den Vermieter oder die Eigentümer.; 6fdf31c3b68b6122bd0d (praezision): Die pauschale Formulierung, dass bei zentraler Heizung der Vermiete"
+          "detail": "4f72f4588ad6b244e421 (praezision): Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag meist über den Vermieter oder die Eigentümer.; 5e1be48085014a836807 (luecke): Der angegebene BDEW‑Durchschnittspreis von 11,93 Cent/kWh für 2026 wird nicht belegt.; 6fdf31c3b68b6122bd0d (praezision): Die pauschale Formulierung, dass bei zentraler Heizung der Vermieter oder die Eigentümergemeinschaf"
         }
       ]
     },
@@ -2109,7 +2162,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
@@ -2382,7 +2435,7 @@
       "checks": []
     },
     "2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich": {
-      "sha256": "3ad0f79cf52f8255cb407a77b5a7bcfedec248866855cf7149f142ff3055a419",
+      "sha256": "d459329da485682d64c7ad70e732d993c2e1da9dceeabce5feb16de124c1e6dd",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2396,7 +2449,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-20",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     }
   }
