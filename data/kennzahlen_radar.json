@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-22",
   "count": 4,
   "kopplungs_warnungen": [],
   "queue": [
@@ -10,21 +10,84 @@
       "ist_wert": null,
       "stand": "2026-10-13",
       "rhythmus_tage": 60,
-      "alter_tage": 64,
+      "alter_tage": 70,
       "ymyl": true,
       "quelle": "Bundesnetzagentur – Elektrizität und Gas",
       "quelle_url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "signale": [
         {
           "datei": "data/research/artikel/2026-11-16-stabile-gaskosten-lohnt-sich-eine-preisgarantie-fuer-dich.md",
-          "datum": "2026-12-14",
+          "datum": "2026-12-21",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet.md",
+          "datum": "2026-12-21",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed.md",
+          "datum": "2026-12-21",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken.md",
+          "datum": "2026-12-21",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten.md",
+          "datum": "2026-12-19",
           "begriffe": [
             "ElektrizitaetundGas"
           ]
         },
         {
           "datei": "data/research/artikel/2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check.md",
-          "datum": "2026-12-14",
+          "datum": "2026-12-19",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt.md",
+          "datum": "2026-12-19",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats.md",
+          "datum": "2026-12-19",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem.md",
+          "datum": "2026-12-18",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-28-dsl-und-internet-flat-guenstig-sichern.md",
+          "datum": "2026-12-17",
+          "begriffe": [
+            "ElektrizitaetundGas"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife.md",
+          "datum": "2026-12-17",
           "begriffe": [
             "ElektrizitaetundGas"
           ]
@@ -52,13 +115,6 @@
         },
         {
           "datei": "data/research/artikel/2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar.md",
-          "datum": "2026-12-10",
-          "begriffe": [
-            "ElektrizitaetundGas"
-          ]
-        },
-        {
-          "datei": "data/research/artikel/2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken.md",
           "datum": "2026-12-10",
           "begriffe": [
             "ElektrizitaetundGas"
@@ -94,13 +150,6 @@
         },
         {
           "datei": "data/research/artikel/2026-11-22-strompreis-2026-herbst-check-fuer-deine-stromkosten.md",
-          "datum": "2026-12-07",
-          "begriffe": [
-            "ElektrizitaetundGas"
-          ]
-        },
-        {
-          "datei": "data/research/artikel/2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats.md",
           "datum": "2026-12-07",
           "begriffe": [
             "ElektrizitaetundGas"
@@ -199,13 +248,6 @@
         },
         {
           "datei": "data/research/artikel/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro.md",
-          "datum": "2026-12-02",
-          "begriffe": [
-            "ElektrizitaetundGas"
-          ]
-        },
-        {
-          "datei": "data/research/artikel/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt.md",
           "datum": "2026-12-02",
           "begriffe": [
             "ElektrizitaetundGas"
@@ -446,11 +488,91 @@
       "ist_wert": null,
       "stand": "2026-10-13",
       "rhythmus_tage": 42,
-      "alter_tage": 64,
+      "alter_tage": 70,
       "ymyl": true,
       "quelle": "Deutsche Bundesbank – Aktuelle Zinssätze",
       "quelle_url": "https://www.bundesbank.de/de/statistiken/geld-und-kapitalmaerkte/aktuelle-zinssaetze",
       "signale": [
+        {
+          "datei": "data/research/2026-12-21-internet-recherche.md",
+          "datum": "2026-12-21",
+          "begriffe": [
+            "EZB",
+            "Zentralbank"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes.md",
+          "datum": "2026-12-21",
+          "begriffe": [
+            "EZB",
+            "Zentralbank"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden.md",
+          "datum": "2026-12-19",
+          "begriffe": [
+            "EZB",
+            "Zentralbank"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen.md",
+          "datum": "2026-12-19",
+          "begriffe": [
+            "EZB",
+            "Zentralbank"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt.md",
+          "datum": "2026-12-19",
+          "begriffe": [
+            "EZB",
+            "Zentralbank"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug.md",
+          "datum": "2026-12-19",
+          "begriffe": [
+            "EZB",
+            "Zentralbank"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt.md",
+          "datum": "2026-12-19",
+          "begriffe": [
+            "EZB",
+            "Zentralbank"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich.md",
+          "datum": "2026-12-19",
+          "begriffe": [
+            "EZB",
+            "Zentralbank"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-18-finanzielle-freiheit.md",
+          "datum": "2026-12-18",
+          "begriffe": [
+            "EZB",
+            "Zentralbank"
+          ]
+        },
+        {
+          "datei": "data/research/artikel/2026-12-14-depot-eroeffnen-worauf-anfaenger-2026-achten-sollten.md",
+          "datum": "2026-12-16",
+          "begriffe": [
+            "EZB",
+            "Zentralbank"
+          ]
+        },
         {
           "datei": "data/research/2026-12-15-internet-recherche.md",
           "datum": "2026-12-15",
@@ -500,7 +622,7 @@
       "ist_wert": "37,3",
       "stand": "2026-11-04",
       "rhythmus_tage": 30,
-      "alter_tage": 42,
+      "alter_tage": 48,
       "ymyl": true,
       "quelle": "BDEW-Strompreisanalyse (Herbst 2026)",
       "quelle_url": "https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/",
@@ -537,7 +659,7 @@
       "ist_wert": "12,23",
       "stand": "2026-11-04",
       "rhythmus_tage": 30,
-      "alter_tage": 42,
+      "alter_tage": 48,
       "ymyl": true,
       "quelle": "BDEW-Gaspreisanalyse (Herbst 2026)",
       "quelle_url": "https://www.bdew.de/service/daten-und-grafiken/bdew-gaspreisanalyse/",
