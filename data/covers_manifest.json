@@ -5200,5 +5200,95 @@
    "badge": "INTERNET & DSL",
    "savings": ""
   }
+ },
+ "2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus": {
+  "title": "Homeoffice zu zweit: Reicht deine Leitung wirklich aus?",
+  "ts": "2026-12-22T11:10:14+00:00",
+  "design": {
+   "v": 3,
+   "badge": "INTERNET & DSL",
+   "savings": ""
+  }
+ },
+ "2026-12-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch": {
+  "title": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
+  "ts": "2026-12-22T11:11:49+00:00",
+  "design": {
+   "v": 3,
+   "badge": "GELD SPAREN & FRUGALISMUS",
+   "savings": ""
+  }
+ },
+ "2026-12-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026": {
+  "title": "Kreditkarte: Ohne Fremdwährungsgebühr 2026",
+  "ts": "2026-12-22T11:13:23+00:00",
+  "design": {
+   "v": 3,
+   "badge": "KONTO & FINANZEN",
+   "savings": ""
+  }
+ },
+ "2026-12-22-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen": {
+  "title": "Lebensmittel retten: Clever planen statt teuer wegwerfen",
+  "ts": "2026-12-22T11:14:57+00:00",
+  "design": {
+   "v": 3,
+   "badge": "GELD SPAREN & FRUGALISMUS",
+   "savings": ""
+  }
+ },
+ "2026-12-22-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage": {
+  "title": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
+  "ts": "2026-12-22T11:16:31+00:00",
+  "design": {
+   "v": 3,
+   "badge": "STROM & GAS SPAREN",
+   "savings": ""
+  }
+ },
+ "2026-12-22-stromspar-apps-so-findest-du-stromfresser-im-haushalt": {
+  "title": "Stromspar-Apps: So findest du Stromfresser im Haushalt",
+  "ts": "2026-12-22T11:18:05+00:00",
+  "design": {
+   "v": 3,
+   "badge": "STROM & GAS SPAREN",
+   "savings": ""
+  }
+ },
+ "2026-12-22-vorrat-planen-leicht-gemacht-so-sparst-du-beim": {
+  "title": "Vorrat planen: Wann lohnt sich ein größerer Einkauf?",
+  "ts": "2026-12-22T11:19:39+00:00",
+  "design": {
+   "v": 3,
+   "badge": "GELD SPAREN & FRUGALISMUS",
+   "savings": ""
+  }
+ },
+ "2026-12-22-wlan-verbessern-verstaerker-oder-mesh-was-passt": {
+  "title": "WLAN verbessern: Verstärker oder Mesh – was passt?",
+  "ts": "2026-12-22T11:24:23+00:00",
+  "design": {
+   "v": 3,
+   "badge": "INTERNET & DSL",
+   "savings": ""
+  }
+ },
+ "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden": {
+  "title": "Wasserkosten senken: Die größten Lecks im Alltag finden",
+  "ts": "2026-12-22T11:22:48+00:00",
+  "design": {
+   "v": 3,
+   "badge": "STROM & GAS SPAREN",
+   "savings": ""
+  }
+ },
+ "2026-12-22-waeschetrockner-kosten-im-vergleich": {
+  "title": "Wäschetrockner Kosten: Im Vergleich",
+  "ts": "2026-12-22T11:21:13+00:00",
+  "design": {
+   "v": 3,
+   "badge": "STROM & GAS SPAREN",
+   "savings": ""
+  }
  }
 }
