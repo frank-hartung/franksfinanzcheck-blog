@@ -1,16 +1,30 @@
 # Faktenfrische: Notgroschen aufbauen schritt für schritt: Sparplan
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-18 19:22 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-22 12:01 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-18-finanzielle-freiheit/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** Erstrecherche – noch nie faktengeprüft (Klasse: YMYL)
-- **GEO-Reife:** 4/6 (67 %)
+- **Fälligkeit:** frisch geprüft vor 4 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Notgroschen aufbauen schritt für schritt, Notfallfonds, Geld beiseite legen, Finanzielle Freiheit, Notgroschen, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren, Bank, aufbauen
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
 
 ## Fundstellen
+
+### Announcement of the basic rate of interest as of 1 January 2027: adjustment to 2.02 %
+
+- ✅ belegfähig · Herausgeber: Deutsche Bundesbank · Tue, 22 Dec 2026
+- Quelle: <https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712>
+
+> The Deutsche Bundesbank calculates the basic rate of interest pursuant to Section 247(1) of the German Civil Code (Bürgerliches Gesetzbuch) and publishes its current level in the Federal Gazette (Bundesanzeiger) pursuant to Section 247(2) of the German Civil Code.
+
+### Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %
+
+- ✅ belegfähig · Herausgeber: Deutsche Bundesbank · Tue, 22 Dec 2026
+- Quelle: <https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710>
+
+> Die Deutsche Bundesbank berechnet nach den gesetzlichen Vorgaben den Basiszinssatz und veröffentlicht seinen aktuellen Stand im Bundesanzeiger.
 
 ### Wage Tracker der EZB bei 2,7 % im Jahr 2027
 
@@ -34,24 +48,13 @@
 - ✅ belegfähig · Herausgeber: Deutsche Bundesbank
 - Quelle: <https://www.bundesbank.de/de/presse/pressenotizen>
 
-> URL Source: https://www.bundesbank.de/de/presse/pressenotizen
-> 
-> Final URL: https://www.bundesbank.de/de/presse/pressemitteilungen
-> 
-> Markdown Content:
-> *   [Hauptnavigation](https://www.bundesbank.de/de/presse/pressemitteilungen#main-navigation " Sprung zur Hauptnavigation")
-> *   [Suche](https://www.bundesbank.de/de/presse/pressemitteilungen#header-search "Sprung zur Suche")
-> *   [Inhaltsbereich](https://www.bundesbank.de/de/presse/pressemitteilungen#main-content "Sprung zum Inhaltsbereich")
-> 
-> *   [Kontakt](https://www.bundesbank.de/de/startseite/kontakt "Kontakt")
-> *   [Glossar](https://www.bundesban
-
-### The Bundesbank’s Forecast for Germany: German economy in an upswing | Government spending is supporting economic activity – inflation remains elevated
-
-- ✅ belegfähig · Herausgeber: Deutsche Bundesbank · Fri, 18 Dec 2026
-- Quelle: <https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410>
-
-> In its current Forecast for Germany, the Deutsche Bundesbank is expecting a sustained upswing. Economic activity was stronger than expected in the June forecast,” Bundesbank President Joachim Nagel explained. In the coming years, the upswing will be driven by higher government spending, rising exports and a gradual recovery in private domestic demand. Inflation remains elevated.
+> #  Pressemitteilungen 
+> Suche nach Pressemitteilungen der Deutschen Bundesbank
+>   * Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 % 
+> 22.12.2026 Pressemitteilung  Deutsche Bundesbank 
+> Die Deutsche Bundesbank berechnet nach den gesetzlichen Vorgaben den Basiszinssatz und veröffentlicht seinen aktuellen Stand im Bundesanzeiger.
+> [Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710)
+>   * Deutschland-Prognose der Bundesbank: 
 
 ### Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung | Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht
 
@@ -60,22 +63,15 @@
 
 > Die Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung. Die Konjunktur zeigte sich stärker als in der Juni-Prognose erwartet, erklärte Bundesbankpräsident Joachim Nagel. Der Aufschwung wird in den kommenden Jahren von drei Triebkräften getragen: Höhere Staatsausgaben, steigende Exporte sowie eine sich nach und nach erholende private Binnennachfrage. E
 
-### EZB wählt Design der neuen Euro-Banknoten aus
-
-- ✅ belegfähig · Herausgeber: Deutsche Bundesbank · Mon, 14 Dec 2026
-- Quelle: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122>
-
-> Die Europäische Zentralbank gab heute bekannt, dass der Gestaltungsentwurf H auf Basis des Themas „Flüsse und Vögel: Stark durch Vielfalt“ für die nächste Serie von Euro-Banknoten ausgewählt wurde.
-
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Keine Quelle für die Aussage, dass Automatisierung der wichtigste Hebel ist. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132>)
-- **luecke** – Keine Quelle für die Empfehlung, ein Tagesgeldkonto sei die ideale Wahl. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468>)
-- **luecke** – Keine Quelle für die Aussage, dass 2026 Banken wieder attraktive Konditionen für Parkgeld bieten. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468>)
+- **luecke** – Keine Angabe aktueller Tagesgeldzinsen, obwohl Basiszinssatz 2,02 % bekannt ist (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710>)
+- **praezision** – Superlative ohne Messgrundlage – „Ein Tagesgeldkonto ist der beste Ort.“ (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132>)
+- **luecke** – Behauptung zur Inflation 2026 ohne konkrete Daten (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294>)
+- **praezision** – Behauptung, dass Automatisierung der wichtigste Hebel sei, ohne Nachweis (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132>)
 
 ## Offene GEO-Punkte
 
 - Belegkette im Frontmatter (`quellen:` → citation-Schema)
-- Sichtbares Prüfdatum (`faktencheck:`)

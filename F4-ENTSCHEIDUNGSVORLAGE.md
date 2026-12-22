@@ -981,23 +981,13 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `0aa915539d57841e5014` | luecke | 2026-12-07 · 4. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Aussage, dass die Verbraucherzentrale empfiehlt, Boni im ersten Vergleich auszublenden, fehlt eine Quellenangabe. |
 | `4f72f4588ad6b244e421` | praezision | 2026-12-07 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag meist über den Vermieter oder die Eigentümer. |
+| `5e1be48085014a836807` | luecke | 2026-12-19 · 5. Entscheidung | nicht mehr im Text: 11,93 Cent | Der angegebene BDEW‑Durchschnittspreis von 11,93 Cent/kWh für 2026 wird nicht belegt. |
 | `6fdf31c3b68b6122bd0d` | praezision | 2026-12-07 · 4. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die pauschale Formulierung, dass bei zentraler Heizung der Vermieter oder die Eigentümergemeinschaft den Anbieter wäh… |
 | `ad92ffe623820d88fbed` | luecke | 2026-12-07 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Laut Bundesnetzagentur muss eine Preisänderung klar angekündigt und begründet sein. |
 | `ba5dce2d58340a2e130a` | luecke | 2026-12-07 · 1. Entscheidung | 18.000 kWh in Zeile 33 gekennzeichnet · 1 Cent in Zeile 33 gekennzeichnet · 180 € in Zeile 33 gekennzeichnet | Bei 18.000 kWh sind 1 Cent pro kWh bereits 180 € im Jahr; das ist ein Beispielwert. |
 | `c27c182c615bd7ca3b78` | luecke | 2026-12-07 · 4. Entscheidung | kein Wert genannt (Aussage/Präzision) | Der Artikel behauptet, dass laut Bundesnetzagentur Preisänderungen klar angekündigt und begründet sein müssen, liefer… |
 | `e1e40e9bbbdd109df86e` | luecke | 2026-12-07 · 5. Entscheidung | kein Wert genannt (Aussage/Präzision) | Es wird angegeben, dass bei einer Preisänderung in der Regel ein Sonderkündigungsrecht besteht, ohne dafür eine Quell… |
-
-### `0aa915539d57841e5014`
-
-**Befund:** Die Aussage, dass die Verbraucherzentrale empfiehlt, Boni im ersten Vergleich auszublenden, fehlt eine Quellenangabe.
-
-**Frühere Entscheidung (2026-12-07):** KI-Autopilot
-
-> [korrigiert] Im Artikel steht die Aussage "Die Verbraucherzentrale empfiehlt, Boni im ersten Vergleich zunächst auszublenden" ohne Quellenangabe. Da die Behauptung ohne Nachweis bleibt, muss sie korrigiert werden, z. B. indem der Verweis auf die Verbraucherzentrale entfernt wird. [KI-Autopilot (cloudflare); Text minimal korrigiert]
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ### `4f72f4588ad6b244e421`
 
@@ -1008,6 +998,16 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 > [erledigt] Der Artikel enthält die Aussage, dass der Gasvertrag bei einer Zentralheizung häufig über den Vermieter oder die Eigentümer läuft, und weist ausdrücklich darauf hin, dass dies nicht in jedem Fall zwingend ist. Damit ist die beanstandete Aussage bereits korrekt nuanciert und muss nicht korrigiert werden. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `5e1be48085014a836807`
+
+**Befund:** Der angegebene BDEW‑Durchschnittspreis von 11,93 Cent/kWh für 2026 wird nicht belegt.
+
+**Frühere Entscheidung (2026-12-19):** KI-Autopilot
+
+> [erledigt] Keiner der im Befund genannten Werte (11.93) steht im heutigen Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.
+
+- Im heutigen Text nicht mehr vorhanden: 11,93 Cent
 
 ### `6fdf31c3b68b6122bd0d`
 
@@ -2104,8 +2104,8 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9d67a5e6bd11212c7c1
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a7f69a854430d62a4a3e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7da9383cbc6a45e1a3ac --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden da7852bcca291061c39b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0aa915539d57841e5014 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4f72f4588ad6b244e421 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5e1be48085014a836807 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6fdf31c3b68b6122bd0d --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ad92ffe623820d88fbed --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ba5dce2d58340a2e130a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"

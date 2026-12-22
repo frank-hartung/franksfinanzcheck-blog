@@ -1,24 +1,23 @@
 {
   "slug": "2026-12-18-finanzielle-freiheit",
   "titel": "Notgroschen aufbauen schritt für schritt: Sparplan",
-  "erzeugt": "2026-12-18 19:22 UTC",
+  "erzeugt": "2026-12-22 12:01 UTC",
   "faellig": {
-    "faellig": true,
-    "prio": 0,
+    "faellig": false,
+    "prio": 9,
     "klasse": "YMYL",
-    "grund": "Erstrecherche – noch nie faktengeprüft",
-    "alter_tage": null,
+    "grund": "frisch geprüft vor 4 Tagen (Intervall 45 Tage)",
+    "alter_tage": 4,
     "intervall": 45,
-    "frist": null,
-    "restlaufzeit": null
+    "frist": "2027-02-01",
+    "restlaufzeit": 41
   },
   "geo": {
-    "punkte": 4,
+    "punkte": 5,
     "maximum": 6,
-    "prozent": 67,
+    "prozent": 83,
     "offen": [
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
-      "Sichtbares Prüfdatum (`faktencheck:`)"
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)"
     ],
     "treffer": {
       "kurzantwort": true,
@@ -26,10 +25,36 @@
       "quellen": false,
       "zahlen": true,
       "tabelle": true,
-      "faktencheck": false
+      "faktencheck": true
     }
   },
   "treffer": [
+    {
+      "titel": "Announcement of the basic rate of interest as of 1 January 2027: adjustment to 2.02 %",
+      "url": "https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712",
+      "datum": "Tue, 22 Dec 2026",
+      "quelle": "Deutsche Bundesbank – Pressenotizen",
+      "kanal": "rss",
+      "auszug": "The Deutsche Bundesbank calculates the basic rate of interest pursuant to Section 247(1) of the German Civil Code (Bürgerliches Gesetzbuch) and publishes its current level in the Federal Gazette (Bundesanzeiger) pursuant to Section 247(2) of the German Civil Code.",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Deutsche Bundesbank",
+      "rang": 1,
+      "zitierbar": true
+    },
+    {
+      "titel": "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %",
+      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+      "datum": "Tue, 22 Dec 2026",
+      "quelle": "Deutsche Bundesbank – Pressenotizen",
+      "kanal": "rss",
+      "auszug": "Die Deutsche Bundesbank berechnet nach den gesetzlichen Vorgaben den Basiszinssatz und veröffentlicht seinen aktuellen Stand im Bundesanzeiger.",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Deutsche Bundesbank",
+      "rang": 1,
+      "zitierbar": true
+    },
     {
       "titel": "Wage Tracker der EZB bei 2,7 % im Jahr 2027",
       "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468",
@@ -62,25 +87,12 @@
       "datum": "",
       "quelle": "bundesbank.de",
       "kanal": "web",
-      "auszug": "URL Source: https://www.bundesbank.de/de/presse/pressenotizen\n\nFinal URL: https://www.bundesbank.de/de/presse/pressemitteilungen\n\nMarkdown Content:\n*   [Hauptnavigation](https://www.bundesbank.de/de/presse/pressemitteilungen#main-navigation \" Sprung zur Hauptnavigation\")\n*   [Suche](https://www.bundesbank.de/de/presse/pressemitteilungen#header-search \"Sprung zur Suche\")\n*   [Inhaltsbereich](https://www.bundesbank.de/de/presse/pressemitteilungen#main-content \"Sprung zum Inhaltsbereich\")\n\n*   [Kontakt](https://www.bundesbank.de/de/startseite/kontakt \"Kontakt\")\n*   [Glossar](https://www.bundesbank.de/de/startseite/glossar \"Glossar\")\n*   [Gebärdensprache](https://www.bundesbank.de/de/startseite/gebaerdensprache \"Gebärdensprache\")\n*   [Leichte Sprache](https://publikationen.bundesbank.de/publikationen-de/die-bundes-bank-in-leichter-sprache)\n*   [EN](https://www.bundesbank.de/en)\n\nSuche\n*   Suche\n*   Bankleitzahlen\n\n*   [Anmelden](https://www.bundesbank.de/de/startseite/anmelden \"Anmelden\")\n\n[![Image 1: Deutsche Bundesbank](https://www.bundesbank.de/resource/crblob/722082/6a4e8cec477af9daea8b48e194795928/472B63F073F071307366337C94F8C870/logo-data.svg)](https://www.bundesbank.de/de \"Deutsche Bundesbank\")\n\nNavigation anzeigen  Suche anzeigen \n*   [en](https://www.bundesbank.de/en \"English\")\n\n*   Bundesbank\n\n![Image 2: Ein Wald mit Birkenbäumen von unten fotografiert ©smallredgirl / Fotolia](https://www.bundesbank.de/resource/image/805446/ratio16x9/200/112/3fccbccc44a034100aa1efb86d9cb250/596993BD12C7EECAB46FFEC124C39005/AD5D49A215827A28B0A618B149FFEC04/baum-gruen.jpg)© smallredgirl / Fotolia   Green Finance   Der Klimawandel stellt auch den Finanzsektor vor große Herausforderungen.Die Bundesbank unterstützt den Wandel hin zu einer kohlenstoffarmen Wirtschaft.  [Green Finance](h",
+      "auszug": "#  Pressemitteilungen \nSuche nach Pressemitteilungen der Deutschen Bundesbank\n  * Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 % \n22.12.2026 Pressemitteilung  Deutsche Bundesbank \nDie Deutsche Bundesbank berechnet nach den gesetzlichen Vorgaben den Basiszinssatz und veröffentlicht seinen aktuellen Stand im Bundesanzeiger.\n[Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710)\n  * Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht\n18.12.2026 Pressemitteilung  Deutsche Bundesbank \nDie Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung. \"Die Konjunktur zeigte sich stärker als in der Juni-Prognose erwartet\", erklärte Bundesbankpräsident Joachim Nagel. \"Der Aufschwung wird in den kommenden Jahren von drei Triebkräften getragen: Höhere Staatsausgaben, steigende Exporte sowie eine sich nach und nach erholende private Binnennachfrage.\" Entgegen den Erwartungen aus dem Juni bleibe die Inflation aber vor allem wegen der gestiegenen Energiepreise und deren Wirkungen auf andere Güterpreise noch längere Zeit erhöht, so Nagel.\n[Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung](https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294)\n  * Moderater Nettoabsatz deutscher Rentenpapiere im Oktober 2026 \n11.12.2026 Pressemitteilung  Deutsche Bundesbank \nIm Oktober 2026 lag das Emissionsvolumen am deutschen Rentenmarkt mit",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Deutsche Bundesbank",
       "rang": 1,
       "zitierbar": true
-    },
-    {
-      "titel": "The Bundesbank’s Forecast for Germany: German economy in an upswing | Government spending is supporting economic activity – inflation remains elevated",
-      "url": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410",
-      "datum": "Fri, 18 Dec 2026",
-      "quelle": "Deutsche Bundesbank – Pressenotizen",
-      "kanal": "rss",
-      "auszug": "In its current Forecast for Germany, the Deutsche Bundesbank is expecting a sustained upswing. Economic activity was stronger than expected in the June forecast,” Bundesbank President Joachim Nagel explained. In the coming years, the upswing will be driven by higher government spending, rising exports and a gradual recovery in private domestic demand. Inflation remains elevated.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "Deutsche Bundesbank",
-      "rang": 1,
-      "zitierbar": false
     },
     {
       "titel": "Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung | Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht",
@@ -94,43 +106,36 @@
       "herausgeber": "Deutsche Bundesbank",
       "rang": 1,
       "zitierbar": false
-    },
-    {
-      "titel": "EZB wählt Design der neuen Euro-Banknoten aus",
-      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
-      "datum": "Mon, 14 Dec 2026",
-      "quelle": "Deutsche Bundesbank – Pressenotizen",
-      "kanal": "rss",
-      "auszug": "Die Europäische Zentralbank gab heute bekannt, dass der Gestaltungsentwurf H auf Basis des Themas „Flüsse und Vögel: Stark durch Vielfalt“ für die nächste Serie von Euro-Banknoten ausgewählt wurde.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "Deutsche Bundesbank",
-      "rang": 1,
-      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die Aussage, dass Automatisierung der wichtigste Hebel ist.",
-      "stelle": "Automatisierung ist der wichtigste Hebel für deinen langfristigen Erfolg.",
+      "text": "Keine Angabe aktueller Tagesgeldzinsen, obwohl Basiszinssatz 2,02 % bekannt ist",
+      "stelle": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
+    },
+    {
+      "typ": "praezision",
+      "text": "Superlative ohne Messgrundlage – „Ein Tagesgeldkonto ist der beste Ort.“",
+      "stelle": "Ein Tagesgeldkonto ist der beste Ort. Es bietet Sicherheit und tägliche Verfügbarkeit.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132"
     },
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die Empfehlung, ein Tagesgeldkonto sei die ideale Wahl.",
-      "stelle": "Ein Tagesgeldkonto ist die ideale Wahl.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468"
+      "text": "Behauptung zur Inflation 2026 ohne konkrete Daten",
+      "stelle": "Im Jahr 2026 ist die Inflation weiterhin ein Thema.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294"
     },
     {
-      "typ": "luecke",
-      "text": "Keine Quelle für die Aussage, dass 2026 Banken wieder attraktive Konditionen für Parkgeld bieten.",
-      "stelle": "Im Jahr 2026 bieten viele Banken wieder attraktive Konditionen für Parkgeld an.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468"
+      "typ": "praezision",
+      "text": "Behauptung, dass Automatisierung der wichtigste Hebel sei, ohne Nachweis",
+      "stelle": "Automatisierung ist der wichtigste Hebel für deinen langfristigen Erfolg.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132"
     }
   ],
   "fehler": [],
-  "fassung_sha256": "38e491ea83c95e3cec00581ca98e38593d365d41d75b2e641fcde9bbe57d9c8e",
-  "text_sha256": "10b91d64a7bc093752ba6d29f1235855cf9740cc5ad2bd91c65bb98303f390cd",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
+  "fassung_sha256": "ea93a21fc5eb325bf8fc3dbc7e0ca2302210203e0043407b45ff899e3fc95458",
+  "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

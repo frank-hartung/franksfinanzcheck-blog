@@ -1,24 +1,23 @@
 {
   "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
   "titel": "Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub",
-  "erzeugt": "2026-12-18 19:22 UTC",
+  "erzeugt": "2026-12-22 12:01 UTC",
   "faellig": {
-    "faellig": true,
-    "prio": 0,
+    "faellig": false,
+    "prio": 9,
     "klasse": "saisonal",
-    "grund": "Erstrecherche – noch nie faktengeprüft",
-    "alter_tage": null,
+    "grund": "frisch geprüft vor 4 Tagen (Intervall 30 Tage)",
+    "alter_tage": 4,
     "intervall": 30,
-    "frist": null,
-    "restlaufzeit": null
+    "frist": "2027-01-17",
+    "restlaufzeit": 26
   },
   "geo": {
-    "punkte": 4,
+    "punkte": 5,
     "maximum": 6,
-    "prozent": 67,
+    "prozent": 83,
     "offen": [
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
-      "Sichtbares Prüfdatum (`faktencheck:`)"
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)"
     ],
     "treffer": {
       "kurzantwort": true,
@@ -26,7 +25,7 @@
       "quellen": false,
       "zahlen": true,
       "tabelle": true,
-      "faktencheck": false
+      "faktencheck": true
     }
   },
   "treffer": [
@@ -36,7 +35,7 @@
       "datum": "",
       "quelle": "verbraucherzentrale.de",
       "kanal": "web",
-      "auszug": "Title: Reise & Mobilität\n\nURL Source: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet\n\nMarkdown Content:\n[Direkt zum Inhalt](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)\n\n*   [Preise, Tarife, Anbieterwechsel](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel) \n    *   [Strom sparen](https://www.verbraucherzentrale.de/wissen/energie/strom-sparen) \n    *   [Heizen und Warmwasser](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser) \n    *   [Energetische Sanierung](https://www.verbraucherzentrale.de/wissen/energie/energetische-sanierung) \n    *   [Erneuerbare Energien](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien) \n    *   [Förderprogramme](https://www.verbraucherzentrale.de/wissen/energie/foerderprogramme) \n    *   [E-Mobilität](https://www.verbraucherzentrale.de/wissen/energie/emobilitaet) \n    *   [Probleme mit Verträgen und Rechnungen](https://www.verbraucherzentrale.de/wissen/energie/probleme-mit-vertraegen-und-rechnungen)\n\n*   [Reise](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet)\n\n## [Reise](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet)\n\n*   [Urlaub buchen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen) \n    *   [Hotels und Ferienhäuser](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/hotels-und-ferienhaeuser) \n    *   [Unterwegs sein](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein) \n    *   [E-Mobilität](https://www.verbraucherzentrale.de/wissen/energie/emobilitaet)\n\n### [Reise-Spezial: Urlaub](https://www.verbraucherzentrale.de/reisespezial-tipps-fuer-urlauber)\n\nFlug- oder Reisedaten geändert? Rechte für Urlaub...\n\n### [Musterbriefe](https://www.verbraucherzen",
+      "auszug": "[ Direkt zum Inhalt ](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)\n#  Reise & Mobilität \nStreik am Flughafen, Kakerlaken in der Unterkunft, im Ausland zum Arzt, Kreditkarte gestohlen: Die Verbraucherzentralen informieren über Rechte und Pflichten bei Widrigkeiten im Urlaub.\n### [Urlaub buchen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen)\nUrlaub sicher buchen und Kostenfallen vermeiden: Die Verbraucherzentrale informiert über Pauschalreisen, Stornierungen, Reiseportale und Ihre Rechte bei Problemen. Erfahren Sie, worauf Sie bei der Urlaubsbuchung achten sollten und wie Sie Ärger und Zusatzkosten vermeiden können.\n### [Hotels und Ferienhäuser](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/hotels-und-ferienhaeuser)\nHotels und Ferienwohnungen sicher buchen: Die Verbraucherzentrale informiert über Buchungsportale, Stornierungen, versteckte Kosten und Mängel bei Unterkünften. Erfahren Sie, welche Rechte Sie haben und wie Sie Probleme bei Hotels und Ferienhäusern vermeiden können.\n### [Unterwegs sein](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein)\nSicher und informiert unterwegs: Die Verbraucherzentrale informiert über Bahnreisen, Flugrechte, Auto, Bus und Mobilität im Alltag. Erfahren Sie, welche Rechte Sie bei Verspätungen und Problemen haben und wie Sie stressfrei und kostengünstig unterwegs sind.\n### [E-Mobilität](https://www.verbraucherzentrale.de/wissen/energie/emobilitaet)\nE-Mobilität verständlich erklärt: Die Verbraucherzentrale informiert über Elektroautos, Ladeinfrastruktur, Reichweite, Kosten und Fördermöglichkeiten. Erfahren Sie, wie Sie den Umstieg auf Elektromobilität planen, worauf Sie beim Laden achten sollten und wie Sie im Alltag effizient und klimafreundlich unt",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Verbraucherzentrale",
@@ -83,34 +82,9 @@
       "zitierbar": false
     }
   ],
-  "befunde": [
-    {
-      "typ": "luecke",
-      "text": "Der Ratgeber vernachlässigt rechtliche Risiken bei der Reiseplanung; laut OLG Rostock sind Klauseln zur Abwälzung von Quarantänekosten (z. B. bei Kreuzfahrten) unwirksam.",
-      "stelle": "Wenn die Reisekasse erst einmal gefüllt ist, geht es an die Planung. Auch hier kannst du viel falsch machen.",
-      "beleg": ""
-    },
-    {
-      "typ": "praezision",
-      "text": "Die Empfehlung zum Preisvergleich greift zu kurz, da insbesondere bei Bahnpreisen die Gestaltung laut vzbv-Untersuchung intransparent ist und Werbepreise oft nicht der Realität entsprechen.",
-      "stelle": "Wer blind das erstbeste Angebot bucht, verliert oft Geld, das er vorher mühsam gespart hat.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Bei der Kalkulation der Reisekosten fehlen Hinweise auf die aktuelle Volatilität der Spritpreise, für die Verbraucherschützer derzeit einen Margendeckel fordern.",
-      "stelle": "Achte beim Mietwagen nicht nur auf den reinen Mietpreis. Oft verstecken sich Kosten in den Versicherungen oder Tankregelungen.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Die genannten Ersparnisse beim Stromwechsel (100-200 €) sind Marktdaten ohne konkrete Quellenbasis; die verlinkte Übersichtsseite der Verbraucherzentrale enthält diese Werte nicht.",
-      "stelle": "Dabei lassen sich so oft 100 bis 200 € pro Jahr einsparen (Modellrechnung).",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
-    }
-  ],
+  "befunde": [],
   "fehler": [],
-  "fassung_sha256": "199259c8ea42e92da9d0ab9fe55264d05d6e3717ee7269ff0cdd4cba37d78822",
-  "text_sha256": "a2a958fd8b6a71a163101027e8133cd11324557031e5ab4ef8e233a4af1c7d16",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview)"
+  "fassung_sha256": "b5514a2b5a95991db1fd2134a79c1b0f22d5a18561c489240db2e72c9f2591d9",
+  "text_sha256": "07be8750839c51097ffc4072b8de949c710a2a6184acd8027d63e4faff96b3f5",
+  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
 }

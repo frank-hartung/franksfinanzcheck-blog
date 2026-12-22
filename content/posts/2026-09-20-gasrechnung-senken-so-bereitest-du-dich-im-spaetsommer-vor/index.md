@@ -204,7 +204,7 @@ Vergleiche mit deinem echten Jahresverbrauch. Achte auf:
 - Umfang der [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/),
 - monatliche Zahlung statt Vorkasse.
 
-Es wird empfohlen, Boni im ersten Vergleich zunächst auszublenden. Prüfe Portalangaben immer auch beim Anbieter.
+Es wird empfohlen, Boni im ersten Vergleich zunächst auszublenden; das ist ein Hinweis ohne Quellenangabe. Prüfe Portalangaben immer auch beim Anbieter.
 
 ## Was tun bei einer angekündigten Preiserhöhung?
 
