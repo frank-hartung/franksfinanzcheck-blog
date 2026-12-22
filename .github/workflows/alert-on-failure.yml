@@ -483,6 +483,46 @@ jobs:
             const installFailed = failedStepNames.some(s =>
               /Abhängigkeiten|npm ci|npm install|Manifest/i.test(String(s)));
             // ================================================================
+            //  WF-7C1F (21.12.2026) – JEDE KLASSE DER AUSLIEFERUNGS-SLO HAT
+            //  IHREN EIGENEN RAT
+            //  --------------------------------------------------------------
+            //  BEFUND: Der Lauf 49705649609 (16.12.2026) wurde rot, weil im
+            //  Zielband etwas öffentlich fehlte. Der Schritt hieß
+            //  „AUSLIEFERUNGS-DEFIZIT“ und deckte in seiner Bedingung auch
+            //  `unbekannt` (kein lesbarer Beleg) ab. Das Alerting sah damit
+            //  nur einen Sammelschritt und gab den allgemeinen Rat („API-Key
+            //  abgelaufen?“, „GitHub-Ausfall?“, „neu starten?“) – obwohl der
+            //  Workflow die Ursache längst benannt hatte und seine eigene
+            //  Wiederherstellung (Kadenz-Backstop + Deploy) schon gelaufen
+            //  war. Genau diese Klasse hat #611 (WF-7C1F) schon einmal
+            //  gekostet: ein Rat, der nie zutreffen kann, kostet die Zeit,
+            //  die der eine wirkliche Schritt braucht (C28, C34).
+            //
+            //  Seitdem trägt JEDE Klasse der SLO einen eigenen Namen im
+            //  Schritt und einen eigenen Rat im Body. Der Schrittname ist der
+            //  Zuordnungsvertrag – hier wird er gelesen:
+            //    „BELEG FEHLT“          → beleg-fehlt        (Nachweis defekt)
+            //    „AUSLIEFERUNGS-DEFIZIT“→ auslieferung-defizit (Deploy/CDN)
+            //    „KADENZ-ÜBERSCHUSS“    → kadenz-ueberschuss (Kadenz-Gate)
+            //    „TAGESDEFIZIT“         → tagesdefizit       (Defizit-Kanal)
+            //  Bewusst nur für diesen Workflow: Ein gleichnamiger Schritt in
+            //  einem fremden Kanal behält seinen eigenen Rat.
+            // ================================================================
+            const istAuslieferungsSlo =
+              wfName === 'Publication Delivery (öffentlicher Nachweis)';
+            const belegFehltFailed = istAuslieferungsSlo &&
+              failedStepNames.some(s => String(s).includes('BELEG FEHLT'));
+            const auslieferungDefizitFailed = istAuslieferungsSlo &&
+              failedStepNames.some(s => String(s).includes('AUSLIEFERUNGS-DEFIZIT'));
+            const kadenzUeberschussFailed = istAuslieferungsSlo &&
+              failedStepNames.some(s => String(s).includes('KADENZ-ÜBERSCHUSS'));
+            // Das Tagesdefizit trägt seine Zuordnung selbst im Schrittnamen
+            // („TAGESDEFIZIT“ + „engine-deficit“, #602-Regel). Hier wird nur
+            // GELESEN – die Stummschaltung des generischen Issues bleibt an
+            // der strengeren Prüfung unten (offener UND frischer Fachkanal).
+            const tagesdefizitStepFailed = failedStepNames.some(s =>
+              String(s).includes('TAGESDEFIZIT') && String(s).includes('engine-deficit'));
+            // ================================================================
             //  WF-E813 (15.10.2026): EIN RAT, DER NIE ZUTREFFEN KANN, IST
             //  KEINE DIAGNOSE
             //  --------------------------------------------------------------
@@ -977,6 +1017,15 @@ jobs:
               // #1248: Ein Budget, das reißt, ist eine Messaussage über das
               // gebaute HTML – kein Betriebsausfall.
               : designBudgetGerissen ? 'design-budget'
+              // WF-7C1F (21.12.2026): Die Klasse der Auslieferungs-SLO geht
+              // dem Sammel-Rat vor. `beleg-fehlt` steht zuerst: Ohne Beleg
+              // ist nichts gemessen – das ist nie eine Auslieferungsaussage.
+              // `tagesdefizit` steht zuletzt, weil der Fachkanal oben bereits
+              // geprüft wurde (er belegt den Rat selbst, fail-open bleibt).
+              : belegFehltFailed ? 'beleg-fehlt'
+              : auslieferungDefizitFailed ? 'auslieferung-defizit'
+              : kadenzUeberschussFailed ? 'kadenz-ueberschuss'
+              : tagesdefizitStepFailed ? 'tagesdefizit'
               : 'allgemein';
             const runbookMarker = '<!-- alert-runbook: ' + runbookKlasse + ' -->';
             const labelsOf = issue => (issue.labels || [])
@@ -997,13 +1046,124 @@ jobs:
               String(i.body || '').includes('<!-- engine-deficit-id: tagesdefizit -->') &&
               freshForThisRun(i)
             );
+            // ================================================================
+            //  ÜBERGABE STATT DOPPELBUCHFÜHRUNG (WF-7C1F, 21.12.2026)
+            //  --------------------------------------------------------------
+            //  BEFUND: Die Meldung WF-7C1F stand vom 19.11. bis 21.12.2026
+            //  offen, obwohl die Fachkanäle längst arbeiteten (`engine-deficit`
+            //  für das Tagesdefizit, „P1: Öffentliche Artikel-Auslieferung“
+            //  für die Auslieferung). Der generische Kanal schwieg bei jedem
+            //  roten Lauf (Stummschaltung #602) – und blieb darum FÜR IMMER
+            //  offen: Ein Kanal, der nicht mehr spricht, hat keinen
+            //  Schließpfad. Genau die Sackgasse, gegen die der Alarm-Router
+            //  gebaut wurde („Ein Melder ohne Schließpfad ist ein
+            //  Dauerläufer“). Zusätzlich trug der Body den falschen Rat
+            //  („API-Key abgelaufen?“) aus dem letzten Lauf, der ihn noch
+            //  selbst geschrieben hatte.
+            //
+            //  REGEL: Gehört der Zustand nachweisbar einem Fachkanal (offen
+            //  UND für diesen Lauf frisch belegt), wird die generische
+            //  Meldung AN IHN ÜBERGEBEN und geschlossen – mit Quittung im
+            //  Body (Kanal, Nummer, Grund, Lauf). Bleibt der Fachkanal
+            //  unbeweisbar, gilt weiter fail-open: dann entsteht die
+            //  generische Meldung mit dem Rat ihrer Klasse.
+            // ================================================================
+            const uebergabeAnFachkanal = async (fach, nummer, grund) => {
+              let marker = null;
+              try {
+                const pfad = process.env.ALARM_IDENTITAET || '/tmp/alarm-identitaet.json';
+                marker = JSON.parse(require('fs').readFileSync(pfad, 'utf8')).marker;
+              } catch (e) {
+                console.log('Identitätsquelle nicht lesbar (' + e.message +
+                  ') – die Übergabe erkennt die Meldung nur am Alt-Titel.');
+              }
+              const altTitel = 'Workflow fehlgeschlagen: ' + wfName;
+              const offen = existing.filter(i => !i.pull_request && (
+                (marker && i.body && String(i.body).indexOf(marker) !== -1) ||
+                (i.title && String(i.title).indexOf(altTitel) !== -1)
+              ));
+              if (offen.length === 0) {
+                console.log('Kein offenes generisches Issue für „' + wfName +
+                  '“ – der Fachkanal ' + fach + ' (#' + nummer + ') führt den Zustand allein.');
+                return;
+              }
+              const ziel = offen[0];
+              // Der bisherige Body bleibt vollständig erhalten (Marker,
+              // alert-jobs, Titel-Identität) – die Quittung steht oben. Ein
+              // Body ohne Marker wäre für Dedupe und Aufräumlauf unsichtbar.
+              const body = [
+                // Die Klasse DIESES Laufs steht vorn (der alte Rat bleibt im
+                // aufbewahrten Body darunter lesbar) – `indexOf` findet damit
+                // den aktuellen Rat, nicht den überholten.
+                runbookMarker,
+                '### An den Fachkanal übergeben',
+                '',
+                grund,
+                '',
+                '- **Fachkanal:** ' + fach + ' (#' + nummer + ')',
+                '- **Lauf:** [Details ansehen](' + runUrl + ')',
+                '- **Rat dieser Meldung:** `' + runbookKlasse + '` – sie schweigt' +
+                  ' bewusst, weil der Zustand einem Fachkanal gehört (#602).',
+                '',
+                '---',
+                '',
+                String(ziel.body || '')
+              ].join('\n');
+              try {
+                await github.rest.issues.update({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: ziel.number,
+                  body: body,
+                  state: 'closed',
+                  state_reason: 'completed'
+                });
+                console.log('↪ Meldung #' + ziel.number + ' an den Fachkanal ' + fach +
+                  ' (#' + nummer + ') übergeben und geschlossen – kein Dauerläufer.');
+              } catch (e) {
+                // Fail-open: Die Meldung bleibt offen und auffindbar; ein
+                // Melder darf nicht zum Vorfall werden.
+                console.log('Übergabe von #' + ziel.number + ' fehlgeschlagen (' +
+                  e.message + ') – Meldung bleibt offen.');
+              }
+            };
             if (routedToEngineDeficit && engineDeficitIssue) {
               console.log('Tagesdefizit ist bereits im Fachkanal engine-deficit (#' +
                 engineDeficitIssue.number + ') gemeldet – kein generisches auto-report-Duplikat.');
+              await uebergabeAnFachkanal(
+                'engine-deficit', engineDeficitIssue.number,
+                'Die Quelle trägt den gemessenen Publikationstag nicht (unter dem ' +
+                'Mindestziel). Das ist kein Auslieferungs-, Key- oder CDN-Befund: ' +
+                'Der Zustand gehört der Defizit-Wache (Label `engine-deficit`), die ' +
+                'ihn in diesem Lauf frisch belegt hat. Der generische Kanal hat hier ' +
+                'keine Arbeit – er übergibt und schließt.');
               return;
             }
             if (routedToEngineDeficit && !engineDeficitIssue) {
-              console.log('Tagesdefizit-Schritt gefunden, aber kein offenes engine-deficit-Issue – fail-open: generische Meldung wird erstellt.');
+              console.log('Tagesdefizit-Schritt gefunden, aber kein offenes engine-deficit-Issue – fail-open: generische Meldung wird erstellt (Rat „tagesdefizit“).');
+            }
+            // Auslieferungsdefizit: Der P1-Kanal (`publication_incident.py`)
+            // führt den Tag. Er trägt den Marker im Body und wird bei jedem
+            // roten Lauf neu geschrieben – offen + frisch ist damit beweisbar.
+            const deliverySloIssue = existing.find(i =>
+              !i.pull_request &&
+              String(i.body || '').includes('<!-- publication-delivery-slo -->') &&
+              freshForThisRun(i)
+            );
+            if (auslieferungDefizitFailed && deliverySloIssue) {
+              console.log('Auslieferungsdefizit ist bereits im P1-Kanal (#' +
+                deliverySloIssue.number + ') gemeldet – kein generisches auto-report-Duplikat.');
+              await uebergabeAnFachkanal(
+                'P1: Öffentliche Artikel-Auslieferung unter Mindestziel',
+                deliverySloIssue.number,
+                'Der Bestand liegt im Zielband, aber öffentlich fehlt mindestens ein ' +
+                'LIVE-Artikel (Sitemap/Artikel-HTML). Das ist die Auslieferung selbst ' +
+                '(Deploy/CDN) – der P1-Kanal führt den Tag mit Beleg, Quittung und ' +
+                'Nachmessung. Kein API-Key, kein Redaktionsauftrag.');
+              return;
+            }
+            if (auslieferungDefizitFailed && !deliverySloIssue) {
+              console.log('Auslieferungsdefizit ohne offenen P1-Kanal – fail-open: generische Meldung mit Rat „auslieferung-defizit“.');
             }
 
             // ================================================================
@@ -1428,6 +1588,38 @@ jobs:
                             '2. **Kette prüfen:** Log und Nachweise der Stufen Produktion, Finisher, Readiness, Konvergenz und Push ansehen. Frühere Fehler zuerst beheben; bei fehlender Messung keine Vorratszahl erfinden. `data/reserve-readiness.json` enthält den Zertifizierungsstand, nicht automatisch den aktuellen öffentlichen Bestand.',
                             '3. **Bei bestätigtem Engpass:** die konkreten Qualitäts- und Quellenblocker der Kandidaten beheben und Reserve erneut zertifizieren lassen. Keine Sicherheits- oder Qualitätsgates umgehen und keine Artikel ohne fachliche Freigabe veröffentlichen.'
                           ]
+                      // WF-7C1F (21.12.2026): Die vier Klassen der
+                      // Auslieferungs-SLO. Jeder Rat nennt den BESITZER und
+                      // den Beleg – keiner bietet einen Schlüssel an, weil
+                      // keiner dieser Schritte einen benutzt.
+                      : runbookKlasse === 'auslieferung-defizit'
+                        ? [
+                            '1. **Einordnung:** Der Bestand liegt im Zielband (Mindestziel erreicht), aber öffentlich fehlt mindestens ein LIVE-Artikel – in der Sitemap oder im Artikel-HTML. Ursache ist die AUSLIEFERUNG (Deploy/CDN/Build), nicht die Redaktion, nicht die Kadenz und kein API-Key.',
+                            '2. **Beleg lesen:** Artefakt `publication-receipt` (bzw. `publication-receipt-<tag>.json`) im Lauf öffnen. `source` (was live ist), `delivered` (was öffentlich bestätigt wurde), `errors` und `nachweis` nennen den fehlenden Artikel. `"nachweis": "direkt"` heißt: die Sitemap war nicht erreichbar (WAF), der Nachweis lief über die Artikel-URLs – der Rückfall ist im Beleg laut vermerkt.',
+                            '3. **Prüfen:** `gh run list --workflow=deploy.yml -L 5` – ist der Deploy zu diesem Commit grün? `python3 scripts/publication_check.py --online` (lokal) und `curl -sI https://franksfinanzcheck.de/posts/<slug>/` zeigen, ob Seite und Sitemap-Eintrag existieren. Die begrenzte Wiederherstellung (Kadenz-Backstop + Deploy) hat dieser Lauf bereits gefahren – ein zweiter Neustart auf Verdacht wiederholt nur denselben Pfad.',
+                            '4. **Besitzer:** das P1-Issue „P1: Öffentliche Artikel-Auslieferung unter Mindestziel“ (Marker `<!-- publication-delivery-slo -->`). Es führt Tag, Beleg und Quittung; dieser generische Kanal übergibt dorthin und schweigt.'
+                          ]
+                      : runbookKlasse === 'beleg-fehlt'
+                        ? [
+                            '1. **Einordnung:** Es gibt KEINEN lesbaren Beleg (`tmp/publication-receipt.json` fehlt oder ist unlesbar), die Klasse ist deshalb fail-closed `unbekannt`. Das ist keine Aussage über die Website: Nicht gemessen ist nicht „nicht ausgeliefert“.',
+                            '2. **Ursache im Nachweis suchen:** Schritt „Verify sitemap AND article HTML; retry CDN propagation“ (Traceback?) und „Auslieferungsklasse des gültigen Belegs“ (stderr) im Lauf ansehen; der Beleg wird von `publication_check.py` geschrieben.',
+                            '3. **Nachfahren:** `python3 scripts/publication_check.py --selftest` (Logik, offline) und `python3 scripts/publication_check.py --online` (echter Nachweis). Bricht schon der Selbsttest, ist das Werkzeug defekt – dann nicht die Website „heilen“.',
+                            '4. **Schließen:** erst wenn wieder ein Beleg geschrieben wird. Kein API-Key, kein CDN-Ticket: Der Besitzer ist der Nachweis selbst.'
+                          ]
+                      : runbookKlasse === 'kadenz-ueberschuss'
+                        ? [
+                            '1. **Einordnung:** Der Bestand überfüllt den gemessenen Publikationstag (mehr LIVE als das Tagesmaximum 3). Das ist ein Kadenz-Befund – kein Auslieferungs-, kein Key-Problem.',
+                            '2. **Beleg:** `python3 scripts/cadence_guard.py --check` nennt Tag und Überhang; der Beleg im Artefakt `publication-receipt` zeigt `source` > `maximum`.',
+                            '3. **Heilung ist eingebaut:** Das Kadenz-Gate stuft im nächsten Deploy zurück (draft + Re-Queue, nichts wird gelöscht). Kein manuelles Löschen, kein Nachdatieren.',
+                            '4. **Ursache abstellen:** Meist lief ein Publish-Pfad an der Kadenz vorbei (manueller Commit, Batch-Neupflege). Dort ansetzen, nicht am Symptom.'
+                          ]
+                      : runbookKlasse === 'tagesdefizit'
+                        ? [
+                            '1. **Einordnung:** Die QUELLE trägt den gemessenen Publikationstag nicht (unter dem Mindestziel). Das ist kein API-Key-, Netz- oder CDN-Fehler – der rote Schritt heißt genau so und belegt den Fachkanal selbst.',
+                            '2. **Besitzer:** Fachkanal `engine-deficit` (Label `engine-deficit`, Marker `<!-- engine-deficit-id: tagesdefizit -->`). Diese generische Meldung entsteht nur, wenn er nicht offen und frisch belegbar war (fail-open) – zuerst prüfen, ob `python3 scripts/engine_issue.py --deficit` im roten Schritt durchlief.',
+                            '3. **Lage:** `python3 scripts/engine_issue.py --lage`, `python3 scripts/engine_capacity.py` und `python3 scripts/slot_wache.py --pruefen --ohne-dispatch` nennen Slots, Themen und Blockaden; `python3 scripts/cadence_guard.py --check` die Fehltage.',
+                            '4. **Heilen:** Nachfüllen ist erlaubt, Nachtragen nicht – ein vergangener Tag bleibt Defizit. Ursache für heute/den nächsten Slot beheben; keine fachliche Freigabe (YMYL/Fachbefunde) durch die Maschine ersetzen.'
+                          ]
                       : runbookKlasse === 'selbsttest'
                         ? [
                             '1. **Einordnung: Code-Regression, kein Betriebsausfall.** Rot ist ein Selbsttest – die Wache hat ihr eigenes Prüfwerkzeug geprüft und für defekt befunden. Selbsttests laufen offline und mit Attrappen-Schlüsseln (KI-Probe, #138): Ein abgelaufener GROQ-/GEMINI-Schlüssel oder ein GitHub-Ausfall löst diesen Schritt nicht aus, und ein Neustart liefert dasselbe Rot.',
@@ -1453,6 +1645,12 @@ jobs:
                 ? '*Automatisch erstellt. Der Vorgang bleibt bis zum vollständigen erfolgreichen Live-Nachweis offen.*'
                 : (kadenzReleaseCrash || kadenzGateCrash || rollenpaarWache || weiterleitungenKomposit)
                   ? '*Automatisch erstellt. Die Ursache muss anhand des genannten Schritts geprüft werden; die Meldung bleibt bis zu einem erfolgreichen Lauf offen.*'
+                  // WF-7C1F (21.12.2026): Der Rat nennt die Klasse, der
+                  // Schließweg ist die Fachkanal-Übergabe oder ein belegter
+                  // grüner Lauf – nie das stille Verschwinden.
+                  : (belegFehltFailed || auslieferungDefizitFailed ||
+                     kadenzUeberschussFailed || tagesdefizitStepFailed)
+                    ? '*Automatisch erstellt. Der rote Lauf nennt seine Klasse; die Meldung bleibt bis zu einem belegten erfolgreichen Lauf offen (Fachkanal-Übergabe schließt sie vorher).*'
                   : '*Automatisch erstellt vom Fehler-Alerting-Workflow – du musst nichts manuell prüfen.*'
             );
             const body = lines.join('\n');

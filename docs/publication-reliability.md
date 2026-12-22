@@ -682,3 +682,69 @@ ist ein Infrastruktur-Hinweis, kein Auslieferungsdefizit mehr.
 (`selftest_runner.py`: 313 Wachen + 626 Uhr-Proben grün) – der im PR-Gate
 rot gemeldete Rollen-Katalog war Bestandsdrift des Tages (zwei neue
 Live-Seiten), kein Defekt der Änderung.
+
+## 21.12.2026 – WF-7C1F: Die Klasse bestimmt den Rat (und den Schließpfad)
+
+**Befund (Lauf 49705649609, 16.12.2026, `schedule`):** Der öffentliche
+Nachweis war ehrlich rot – im Zielband fehlte öffentlich etwas. Der rote
+Schritt hieß „AUSLIEFERUNGS-DEFIZIT – öffentlicher Nachweis fehlt“ und deckte
+in seiner Bedingung **auch** `unbekannt` (kein lesbarer Beleg) ab. Das
+zentrale Fehler-Alerting liest nur den fehlgeschlagenen Schrittnamen; aus
+einem Sammelschritt kann es keinen Besitzer ableiten. Ergebnis: Meldung
+**#1280** (WF-7C1F) mit dem allgemeinen Rat – *„API-Key abgelaufen (GROQ/
+GEMINI)“*, *„GitHub-Ausfall prüfen“*, *„Workflow neu starten“*. Keine dieser
+drei Ursachen kann diesen Schritt auslösen: Er benutzt weder ein Modell noch
+eine Registry, und der Lauf hatte seine eigene Wiederherstellung (Kadenz-
+Backstop + Deploy) bereits gefahren.
+
+**Zweiter Befund (dieselbe Meldung):** #1280 stand vom **19.11. bis
+21.12.2026** offen. Sie schwieg bei jedem roten Lauf, weil die Fachkanäle
+`engine-deficit` (Tagesdefizit) und „P1: Öffentliche Artikel-Auslieferung
+unter Mindestziel“ den Zustand führten (#602-Stummschaltung) – und ein
+Kanal, der nicht mehr schreibt, hatte keinen Schließpfad. Genau die
+Sackgasse, gegen die der Alarm-Router gebaut wurde („Ein Melder ohne
+Schließpfad ist ein Dauerläufer“).
+
+**Reparatur 1 – getrennte Schritte (`publication-delivery.yml`):**
+
+| Klasse | Schritt | Besitzer |
+|---|---|---|
+| `quelle_unter` | „TAGESDEFIZIT – Fachmeldung engine-deficit ist zuständig“ | Defizit-Wache (`engine-deficit`) |
+| `quelle_ueber` | „KADENZ-ÜBERSCHUSS – Bestand über dem Tagesmaximum“ | Kadenz-Gate (stuft im Deploy zurück) |
+| `auslieferung` | „AUSLIEFERUNGS-DEFIZIT – öffentlicher Nachweis fehlt“ | Auslieferung selbst (Deploy/CDN, P1-Kanal) |
+| `unbekannt` | „BELEG FEHLT – kein lesbarer öffentlicher Nachweis (fail-closed)“ | der Nachweis selbst (Werkzeug/Artefakt) |
+
+Beide bleiben ehrlich rot (`exit 1`). Neu ist nur, dass der fehlende Beleg
+nicht mehr als Auslieferungsdefizit ausgegeben wird – *nicht gemessen* ist
+keine Aussage über die Website.
+
+**Reparatur 2 – ein Rat je Klasse (`alert-on-failure.yml`):** Die
+Schrittnamen werden gelesen und auf vier Runbook-Klassen abgebildet:
+`auslieferung-defizit`, `beleg-fehlt`, `kadenz-ueberschuss`, `tagesdefizit`.
+Jeder Rat nennt Besitzer, Beleg (Artefakt `publication-receipt`, `--klasse`,
+`cadence_guard.py --check`, `engine_issue.py --lage`) und den nächsten
+Schritt. Der allgemeine Rat ist für diesen Workflow nicht mehr erreichbar.
+
+**Reparatur 3 – Schließpfad (`uebergabeAnFachkanal`):** Gehört der Zustand
+nachweisbar einem Fachkanal (offen **und** für diesen Lauf frisch belegt:
+`engine-deficit`-Marker bzw. `<!-- publication-delivery-slo -->`), wird eine
+offene generische Meldung **an ihn übergeben und geschlossen** – mit
+Quittung im Body (Kanal, Nummer, Lauf, Rat dieser Meldung). Der bisherige
+Body bleibt darunter erhalten, damit Marker, `alert-jobs` und Alt-Titel-
+Erkennung (Dedupe, Aufräumlauf) unverändert funktionieren. Ist der Fachkanal
+nicht beweisbar, bleibt es fail-open: Dann entsteht die Meldung mit dem Rat
+ihrer Klasse.
+
+**Eingefroren:** Governance-Regel **C28** prüft beides am echten Baum
+(getrennte Schritte, ein Rat je Klasse, Übergabe statt Dauerläufer) und
+weist die Rückkehr jeder Hälfte mit einer eigenen Sabotageprobe nach
+(`governance_contract.py --selftest`, Fälle g–j). Verhalten:
+`scripts/tests/sim/alert_scoping_sim.mjs` (Szenarien „WF-7C1F: …“), Struktur:
+`scripts/tests/test_alert_scoping.py`,
+`scripts/tests/test_publication_delivery_workflow.py`.
+
+**Was diese Heilung NICHT tut:** Sie repariert keine Quote. Der Lauf vom
+16.12. war zusätzlich ein echter Auslieferungsbefund am gemessenen Tag; die
+Tageslage gehört weiter dem P1-Kanal (Beleg, Quittung, Nachmessung). Und ein
+fehlender LIVE-Artikel ist nie durch einen Schlüssel zu beheben – genau
+deshalb ist der Rat jetzt klassen-scharf.
