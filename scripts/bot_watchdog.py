@@ -69,6 +69,16 @@ ZWEI TAKTE – MELDETAKT AN DEN AUSFALL GEBUNDEN (#676, 10.10.2026)
   an den Kalender: akute Befunde melden nach 0/1/6/24 h und danach alle 24 h,
   chronische Befunde behalten ihre 72-h-Kadenz (scripts/alert_router.py).
 
+DRITTER AUSLÖSER FÜR DEN SCHLIESSPFAD (#1503, Option B): Nach einem
+grünen Release-Siegel stößt deploy.yml die Triage-Nachmessung sofort am
+Ende des Deploy-Laufs an (Job `watchdog-auto-close`,
+scripts/watchdog_deploy_close.py) statt auf die nächste volle Stunde zu
+warten. Gemessen wird mit derselben Triage-SSOT hier; der stündliche
+Ausfall-Takt bleibt das Sicherheitsnetz (Ausfall ohne Deploy, Voll-Lauf
+unverändert). Die Historien-Korrektur für `deploy-blockade` – der
+heilende Lauf ist bei der Messung noch nicht abgeschlossen – steht
+begründet im Kopf von scripts/watchdog_deploy_close.py.
+
 Exit-Codes:
   0 = Lauf ok (Befunde stehen in Env/Report; Meldung macht der Router)
   2 = Selbsttest defekt

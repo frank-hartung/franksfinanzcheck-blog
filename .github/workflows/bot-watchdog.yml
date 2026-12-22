@@ -74,6 +74,15 @@
 #    gültig – ein offenes Ticket ist kein tägliches Rauschen).
 #    Vertrag: Governance C35 „Meldetakt an den Ausfall".
 #
+#  DRITTER AUSLÖSER (#1503, Option B): Nach einem grünen Release-Siegel
+#    stößt deploy.yml das Schließen desselben Tickets sofort am Ende des
+#    Deploy-Laufs an (Job `watchdog-auto-close`,
+#    scripts/watchdog_deploy_close.py) – die Triage-Nachmessung ist
+#    dieselbe SSOT-Messung wie hier, nur ohne Warten auf die nächste
+#    volle Stunde. Dieser stündliche Takt bleibt unverändert das
+#    Sicherheitsnetz (Ausfall ohne Deploy, Voll-Checks, Notfall-Schluss):
+#    Option B ergänzt Option A, sie ersetzt sie nicht.
+#
 #  Bei Problemen: automatisch GitHub-Issue (Besitz, Kadenz, Auto-Close).
 #  Manuell: Actions → Bot-Watchdog → Run workflow (Takt wählbar)
 # ============================================================
@@ -201,7 +210,8 @@ jobs:
               "scripts/cadence_guard.py --selftest" \
               "scripts/pr_bestand_wache.py --selftest" \
               "scripts/skript_syntax_wache.py --selftest" \
-              "scripts/skript_syntax_heiler.py --selftest"; do
+              "scripts/skript_syntax_heiler.py --selftest" \
+              "scripts/watchdog_deploy_close.py --selftest"; do
             # shellcheck disable=SC2086
             if ! python3 $pruefung; then
               echo "::error::Selbsttest fehlgeschlagen: python3 $pruefung"

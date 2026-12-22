@@ -83,6 +83,7 @@ on:
 #   deploy            contents: write (Heil-Commits, gh-pages), pages: write
 #   pages-deployment  pages: write, id-token: write (Issue #537)
 #   release-seal      contents: read
+#   watchdog-auto-close contents: read, issues: write, actions: read (#1503)
 permissions:
   contents: read
 
@@ -2129,3 +2130,76 @@ jobs:
             exit 1
           fi
           echo "✅ Auslieferungs-Siegel grün."
+
+  # ============================================================
+  #  WATCHDOG-SOFORTSCHLIESSEN NACH GRÜNEM DEPLOY (#1503, Option B)
+  #  ------------------------------------------------------------
+  #  Befund #1503: Der Deploy war längst wieder grün – das Bot-Watchdog-
+  #  Ticket schloss sich trotzdem erst beim nächsten stündlichen
+  #  Ausfall-Takt (:05 UTC). Ein geheilter Ausfall stand damit bis zu
+  #  einer Stunde als offener Alarm im Briefkasten.
+  #
+  #  Dieser Job stößt das Schließen direkt am Ende des Deploy-Laufs an,
+  #  statt auf die nächste volle Stunde zu warten. Bewusst als Job im
+  #  selben Lauf und NICHT als `workflow_run`-Trigger: workflow_run-
+  #  Ereignisse gehen repo-weit nachweislich zu einem nennenswerten
+  #  Teil verloren (alerting-heartbeat.yml, vorgangs-abschluss.yml) –
+  #  ein Job im Deploy-Lauf selbst kann nicht verloren gehen.
+  #
+  #  OPTION A BLEIBT: Der stündliche Ausfall-Takt und der Voll-Lauf
+  #  (`bot-watchdog.yml`) sind unverändert das Sicherheitsnetz – sie
+  #  erkennen Ausfälle ohne Deploy, messen alle Voll-Checks und
+  #  schließen das Ticket notfalls selbst. Dieser Job schließt nur;
+  #  eröffnet/kommentiert wird nichts (Routing bleibt beim Watchdog).
+  #
+  #  BEWEIS (fail-closed, Lehre aus #809): Der Job läuft nur bei
+  #  grünem `release-seal` UND erfolgreichem `pages-deployment` –
+  #  nie mit `always()`. Das Skript prüft die drei Belege (Siegel /
+  #  Artefakt / Pages) noch einmal selbst, misst die Triage frisch
+  #  nach und schließt nur ohne jeden maschinellen Befund. Die
+  #  Historien-Korrektur für `deploy-blockade` (der heilende Lauf ist
+  #  bei der Messung noch nicht abgeschlossen) steht begründet in
+  #  `scripts/watchdog_deploy_close.py`. Regression:
+  #  `scripts/tests/test_watchdog_deploy_close.py`.
+  #
+  #  Serialisierung gegen den stündlichen Watchdog: gleiche
+  #  Concurrency-Gruppe `bot-watchdog` – zwei Router schreiben nie
+  #  gleichzeitig am selben Ticket.
+  # ============================================================
+  watchdog-auto-close:
+    name: Bot-Watchdog nach grünem Deploy sofort schließen (#1503)
+    needs: [deploy-gate, deploy, pages-deployment, release-seal]
+    if: needs.release-seal.result == 'success' && needs.pages-deployment.result == 'success' && needs.deploy-gate.outputs.deploy == 'true'
+    permissions:
+      contents: read
+      issues: write        # der eigentliche Zweck: Ticket schließen
+      actions: read        # Run-Historie für die Triage-Nachmessung
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    concurrency:
+      group: bot-watchdog
+      cancel-in-progress: false
+    steps:
+      - name: Stand auschecken
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # Kein Schließen mit blindem Werkzeug: Selbsttest rot ⇒ Job rot,
+      # Ticket bleibt offen und der stündliche Watchdog schließt es
+      # notfalls selbst (Werkzeugfehler sichtbar, nie still, C2/C38).
+      - name: Selbsttest (kein Schließen mit blindem Werkzeug)
+        run: |
+          set -euo pipefail
+          python3 -m py_compile scripts/bot_watchdog.py scripts/alert_router.py scripts/watchdog_deploy_close.py
+          python3 scripts/watchdog_deploy_close.py --selftest
+          python3 scripts/alert_router.py --selftest
+          python3 scripts/bot_watchdog.py --selftest
+          python3 -m unittest scripts.tests.test_watchdog_deploy_close
+
+      - name: Bot-Watchdog-Ticket nach Triage-Nachmessung schließen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_SEAL_RESULT: ${{ needs.release-seal.result }}
+          ARTEFAKT_OK: ${{ needs.deploy.outputs.artefakt_ok }}
+          PAGES_RESULT: ${{ needs.pages-deployment.result }}
+          DEPLOY_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python3 scripts/watchdog_deploy_close.py --close
