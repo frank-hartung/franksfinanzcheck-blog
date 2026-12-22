@@ -2,13 +2,13 @@
 
 _Stand 2026-12-22 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**591 offene Befunde auf 111 Seiten · davon 47 Live-Seiten mit 161 Befunden · ältester 53 Tage · Frist 14 Tage.**
+**619 offene Befunde auf 116 Seiten · davon 47 Live-Seiten mit 161 Befunden · ältester 53 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 591 |
-| Seiten betroffen | 111 (davon live: 47) |
-| Text seit dem Befund geändert | 277 |
+| Offene Befunde | 619 |
+| Seiten betroffen | 116 (davon live: 47) |
+| Text seit dem Befund geändert | 278 |
 | Altbestand ohne Fassungs-Hash | 10 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
 | Entfallen (Beitrag entfernt, s. data/faktenfrische_entfernt.yaml) | 3 |
@@ -35,7 +35,7 @@ _Stand 2026-12-22 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 287 von 591 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 288 von 619 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -1811,6 +1811,24 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6b76ba7103bd7b7069c
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ca37bdbc927219490d08 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
+### `2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus` · nicht im Live-Bestand · 4 Befund(e)
+
+Seite: `2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `002b752aaa33838203d9` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Für zwei Personen im Homeoffice immer mindestens 15‑20 Mbit/s im Upload einplanen (Modellannahme). | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `b4774c36f18f4fc9b060` | luecke | 0 T | Text unverändert seit dem Befund | Die Preise für Bandbreite sinken tendenziell, während die Leistung steigt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `bd17987bbf59ba2accd8` | luecke | 0 T | Text unverändert seit dem Befund | Die meisten privaten Anschlüsse arbeiten asymmetrisch – du empfängst Daten schnell, sendest sie aber nur langsam. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `c2a900a22cdaff1596c6` | luecke | 0 T | Text unverändert seit dem Befund | Ein Glasfaseranschluss kostet monatlich 10 € mehr als ein DSL-Anschluss (Annahme: regionale Durchschnittspreise). | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 002b752aaa33838203d9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b4774c36f18f4fc9b060 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden bd17987bbf59ba2accd8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c2a900a22cdaff1596c6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
 ### `2026-10-28-dsl-und-internet-flat-guenstig-sichern` · nicht im Live-Bestand · 7 Befund(e)
 
 Seite: `2026-10-28-dsl-und-internet-flat-guenstig-sichern`
@@ -2333,6 +2351,94 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5b7597138d43e69aae6
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8b50b47fb447ffe3736a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a0926871a05d6d9d0bda --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ce76dc5e2978be4c1d79 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-12-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026` · nicht im Live-Bestand · 10 Befund(e)
+
+Seite: `2026-12-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `2bb1f2c0c8ff6a9e5d76` | praezision | 0 T | Text unverändert seit dem Befund | Geld abheben im Ausland kostenlos – das musst du tun | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `2fc809715c13cbb357b9` | luecke | 0 T | Text unverändert seit dem Befund | Behauptung, dass man 2 % bis 3 % an Gebühren spart, ohne Quelle | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468) |
+| `3f2aab7de96d7812eb87` | luecke | 0 T | Text unverändert seit dem Befund | Angabe, dass bei türkischer Lira 2 % Gebühr anfallen, ohne Quelle | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294) |
+| `6ddb55d6331d00084763` | luecke | 0 T | Text unverändert seit dem Befund | Card A – Keine Jahresgebühr und unbegrenztes Abheben – das ist ein Rechenbeispiel. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `8c9736f471f2d3d5bb0a` | luecke | 0 T | Text unverändert seit dem Befund | Angabe, dass Geldabheben kostenlos nur bis 200 € Limit gilt, ohne Quelle | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468) |
+| `9272f816d717ed298605` | luecke | 0 T | Text unverändert seit dem Befund | DCC wirkt ... Du zahlst jedoch meist 3 % bis 5 % extra – das ist ein Rechenbeispiel. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `b9c9a4db7abf46db7640` | luecke | 0 T | Text unverändert seit dem Befund | Du sparst die üblichen 2 % bis 3 % an Gebühren – das ist ein Beispielwert. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `df73bcfcb72f7402958e` | luecke | 0 T | Text unverändert seit dem Befund | Drei Anbieter dominieren aktuell den Markt mit 0 % Fremdwährungsgebühr – das ist ein Rechenbeispiel. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `e7f82d488a53e12d344c` | luecke | 0 T | Text unverändert seit dem Befund | Angabe, dass DCC 3 % bis 5 % extra kostet, ohne Quelle | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
+| `f9c71f39ccb57ec17ab2` | praezision | 0 T | Text unverändert seit dem Befund | Superlative Aussage, dass drei Anbieter den Markt dominieren, ohne Messgröße | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2bb1f2c0c8ff6a9e5d76 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2fc809715c13cbb357b9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3f2aab7de96d7812eb87 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6ddb55d6331d00084763 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8c9736f471f2d3d5bb0a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9272f816d717ed298605 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden b9c9a4db7abf46db7640 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden df73bcfcb72f7402958e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e7f82d488a53e12d344c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f9c71f39ccb57ec17ab2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-12-22-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen` · nicht im Live-Bestand · 4 Befund(e)
+
+Seite: `2026-12-22-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `9a474eae76fc72ecee7f` | luecke | 0 T | Text unverändert seit dem Befund | Keine belegbare Grundlage für die Behauptung, dass richtiges Lagern die Frische deutlich verlängert. | – |
+| `a0593322f6ae0f000bc4` | praezision | 0 T | Text unverändert seit dem Befund | Superlativ „Die besten Tarife“ ohne messbare Kriterien oder Vergleichsdaten. | – |
+| `c1beb22c9c81b93be14a` | luecke | 0 T | Text unverändert seit dem Befund | Keine Daten, die belegen, dass Lebensmittel zu den größten variablen Kosten eines Haushalts gehören. | – |
+| `d708d0865d5e16e95684` | luecke | 0 T | Text unverändert seit dem Befund | Fehlende Quelle für die Aussage, dass das Mindesthaltbarkeitsdatum oft kein zwingendes Wegwerfdatum ist. | – |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9a474eae76fc72ecee7f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a0593322f6ae0f000bc4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c1beb22c9c81b93be14a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d708d0865d5e16e95684 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-12-22-stromspar-apps-so-findest-du-stromfresser-im-haushalt` · nicht im Live-Bestand · 5 Befund(e)
+
+Seite: `2026-12-22-stromspar-apps-so-findest-du-stromfresser-im-haushalt`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `13067e0499e9a2d6c8da` | luecke | 0 T | Text unverändert seit dem Befund | Im zweiten Schritt „Konditionen rechnen“ prüfst du deinen Vertrag… vergleichen wir einen Grundversorgungstarif mit einem günstigen Online‑Tarif. | – |
+| `671b856aa3a985967a12` | luecke | 0 T | Text unverändert seit dem Befund | Prognosegenauigkeit um 20 % ohne Quelle | – |
+| `c1fec7cfd822ebc477fb` | luecke | 0 T | Text unverändert seit dem Befund | Grundlastanteil 10‑15 % ohne Quelle | – |
+| `e7e370f3ca8ded165b93` | luecke | 0 T | Text unverändert seit dem Befund | Preisangabe ohne Quelle | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `ef895ee9ccc3aa6aff21` | luecke | 0 T | Text unverändert seit dem Befund | Sparpotenzial 5 % ohne Quelle | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 13067e0499e9a2d6c8da --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 671b856aa3a985967a12 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c1fec7cfd822ebc477fb --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e7e370f3ca8ded165b93 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ef895ee9ccc3aa6aff21 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-12-22-wlan-verbessern-verstaerker-oder-mesh-was-passt` · nicht im Live-Bestand · 5 Befund(e)
+
+Seite: `2026-12-22-wlan-verbessern-verstaerker-oder-mesh-was-passt`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `20df2e16d14ea85d0960` | luecke | 0 T | Text unverändert seit dem Befund | Einmal im Quartal reicht, bei größeren Änderungen im Haus prüfe sofort. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `2d65be72744de43cabac` | praezision | 0 T | Text unverändert seit dem Befund | Ein Mesh‑Netz verteilt das Signal gleichmäßig über mehrere Knoten. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `7caf06d04b1128ce9be9` | praezision | 0 T | Text unverändert seit dem Befund | Grundfläche bis 100 m² (Beispielrechnung) – über 100 m² (Beispielrechnung). | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `a0f17cf0774438ae2e2f` | luecke | 0 T | Text unverändert seit dem Befund | Die Firmware‑Aktualisierung ist kostenlos, sie wird vom Hersteller bereitgestellt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `babd0f70c70d779c130c` | praezision | 0 T | Text unverändert seit dem Befund | Ein Verstärker erweitert das Signal nur in einer Richtung. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 20df2e16d14ea85d0960 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2d65be72744de43cabac --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7caf06d04b1128ce9be9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a0f17cf0774438ae2e2f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden babd0f70c70d779c130c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-09-wlan-verbessern-mesh-system-oder-repeater-im-check` · nicht im Live-Bestand · 3 Befund(e)
