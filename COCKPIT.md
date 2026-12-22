@@ -1,6 +1,6 @@
 # 🚦 COCKPIT – franksfinanzcheck.de
 
-**Stand:** 2026-12-24 00:10 UTC · generiert von `scripts/cockpit.py`
+**Stand:** 2026-12-24 00:46 UTC · generiert von `scripts/cockpit.py`
 
 > Eine Seite statt 70+ Status-Dateien. Jeder Bereich bekommt eine Ampel und einen Satz Begründung. Wer tiefer graben will, findet die Quelle unter jedem Bereich – diese Datei archiviert nichts, sie verweist nur.
 
@@ -14,6 +14,7 @@
 | Secrets & Zugänge | 🔴 | 1 Zugang/Zugänge abgelehnt: PINTEREST_ACCESS_TOKEN – Re-Auth nötig |
 | Social-Automation | 🟢 | 1/10 Kanäle live (Mastodon) |
 | Newsletter | 🔴 | noch kein echter Listenversand protokolliert (nur Tests/Bestätigungen) |
+| Sitzungen & Key Results | 🟢 | letzte Sitzung 2026-12-21 (vor 3 Tag(e)) · 1 Sitzung(en) in 30 Tagen: 2 PRs geprüft, 4 Meldungen geschlossen, 2 Heilungen, 1 offene Restpunkt(e) |
 
 ---
 
@@ -56,6 +57,14 @@ Quellen: `data/social/state.yaml`, `data/social/channels.yaml`, `SOCIAL-PERF-REP
 - 5 Artikel in der Warteschlange, ältester 53 Tag(e) alt
 
 Quellen: `data/newsletter_journal.jsonl`, `data/newsletter_state.json`, `data/newsletter_kadenz.json`
+
+### Sitzungen & Key Results — 🟢 GRÜN
+- letzte Sitzung 2026-12-21 (vor 3 Tag(e)) · 1 Sitzung(en) in 30 Tagen: 2 PRs geprüft, 4 Meldungen geschlossen, 2 Heilungen, 1 offene Restpunkt(e)
+- letzter Eintrag: CI-Reparatur, Ponytail-Zuordnung und Restpunkt-Schluss
+- Laufzeiten: #1645 (gate 14.9 min); #1660 (gate 9.4 min, regression 41.8 min)
+- 1 offene Restpunkt(e): pull_request_target-Policy für Public-Repos erlauben (Operator, Web-UI unter Settings → Actions) – bis dahin liefert der tägliche Nachlauf (04:40 UTC)
+
+Quellen: `data/sitzungs_kennzahlen.yaml`
 
 ---
 

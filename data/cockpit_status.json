@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T00:10:25Z",
+  "generated": "2026-12-24T00:46:25Z",
   "overall": "rot",
   "buckets": {
     "Content-Pipeline": {
@@ -74,6 +74,18 @@
         "data/newsletter_journal.jsonl",
         "data/newsletter_state.json",
         "data/newsletter_kadenz.json"
+      ]
+    },
+    "Sitzungen & Key Results": {
+      "level": "gruen",
+      "lines": [
+        "letzte Sitzung 2026-12-21 (vor 3 Tag(e)) · 1 Sitzung(en) in 30 Tagen: 2 PRs geprüft, 4 Meldungen geschlossen, 2 Heilungen, 1 offene Restpunkt(e)",
+        "letzter Eintrag: CI-Reparatur, Ponytail-Zuordnung und Restpunkt-Schluss",
+        "Laufzeiten: #1645 (gate 14.9 min); #1660 (gate 9.4 min, regression 41.8 min)",
+        "1 offene Restpunkt(e): pull_request_target-Policy für Public-Repos erlauben (Operator, Web-UI unter Settings → Actions) – bis dahin liefert der tägliche Nachlauf (04:40 UTC)"
+      ],
+      "sources": [
+        "data/sitzungs_kennzahlen.yaml"
       ]
     }
   }
