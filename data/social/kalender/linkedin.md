@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – LinkedIn
 
-> Automatisch aktualisiert: 23.12.2026 13:27 (Europe/Berlin)  
+> Automatisch aktualisiert: 23.12.2026 20:38 (Europe/Berlin)  
 > Profil: https://www.linkedin.com/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `linkedin.ics`
 
@@ -19,8 +19,8 @@
 - **07:45** ⏳ Carsharing oder eigenes Auto: Welche Kosten fallen — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/
 ### Mo, 28. Dezember 2026
-- **07:45** ⏳ 50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-10-05-die-50-30-20-regel-einfach-erklaert/
+- **07:45** ⏳ Handy-Kosten senken: So entlarvst du teure Tarif-Fallen — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/
 ### Di, 29. Dezember 2026
 - **07:45** ⏳ Ferienwohnungen vergleichen: Was kostet eine Nacht — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/
