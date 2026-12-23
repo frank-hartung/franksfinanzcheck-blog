@@ -75,9 +75,9 @@ Im Rahmen meines 4K-Prüfpfads schauen wir uns zuerst die Konditionen an. Du bez
 
 Wenn diese Leistung nicht bei deinem Endgerät ankommt, zahlst du zu viel. Wir wollen, dass du die volle [Bandbreite](../../posts/2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein/) nutzt. Das Ziel ist es, den **[WLAN-Empfang](../../posts/2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke/) verbessern** zu können, ohne einen Cent extra auszugeben.
 
-Die Physik lässt sich nicht austricksen. Aber du kannst sie für dich nutzen. Der richtige Platz sorgt dafür, dass die Wellen frei schwingen können.
+Die Physik lässt sich nicht austricksen. Aber du kannst sie für dich nutzen. Ein guter Platz sorgt dafür, dass das Signal auf möglichst wenige Hindernisse trifft.
 
-Das reduziert Fehlerkorrekturen im Datenstrom. Dein [Internet](../../posts/2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed/) fühlt sich sofort schneller an. Es ist die einfachste Methode, um Fixkosten bei der Hardware zu sparen.
+Wände, Schränke und große Metallflächen dämpfen den Funk. Prüfe die Verbindung dort, wo du das WLAN nutzt, bevor du einen Repeater oder einen neuen Router kaufst.
 
 ## So findest du den perfekten Platz für dein WLAN
 

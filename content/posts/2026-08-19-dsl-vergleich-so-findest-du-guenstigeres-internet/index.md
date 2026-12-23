@@ -157,7 +157,7 @@ Ein Bestandskunden-Tarif ohne Rabatt kostet oft ca. 45 € plus Hardware; das i
 
 ![Gliederung des Beitrags: DSL-Vergleich: So findest du den günstigsten Internettarif](abbildung-ablauf.svg)
 
-*Abbildung: Gliederung zu „DSL-Vergleich: So findest du den günstigsten Internettarif“ – 5 Stationen von „Beispiel: 100 Mbit/s mit oder ohne lange Bindung?“ bis „DSL, Kabel oder Glasfaser: Die Übertragungswege im Vergleich“ (eigene Darstellung).*; das ist ein Beispielwert. Das ist ein Modellwert.
+*Abbildung: Gliederung zu „DSL-Vergleich: So findest du den günstigsten Internettarif“ – 5 Stationen von „Beispiel: 100 Mbit/s mit oder ohne lange Bindung?“ bis „DSL, Kabel oder Glasfaser: Die Übertragungswege im Vergleich“ (eigene Darstellung).*
 
 ## So vergleichst du in 20 Minuten sauber
 

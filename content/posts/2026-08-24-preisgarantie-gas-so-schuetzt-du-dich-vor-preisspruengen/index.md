@@ -1,7 +1,7 @@
 ---
-lastmod: 2026-11-07
+lastmod: 2026-12-23
 title: "Preisgarantie Gas: So prüfst du das Schreiben"
-description: "Preisgarantie Gas: Eine Gaspreiserhöhung trotz Garantie? Vergleiche die geänderte Preisposition mit den Bedingungen und prüfe Datum und Begründung…"
+description: "Gaspreisgarantie: Prüfe, welche Preisbestandteile dein Vertrag schützt. So ordnest du Preisänderungen, Fristen und Wechseloptionen je nach Tarif ein."
 date: 2026-08-24T08:35:12Z
 draft: false
 tags: ["Gastarif wechseln", "Heizkosten senken"]
@@ -19,281 +19,219 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 5846d5b5d0f6b4a8661610002c58df4f5c95961a1db3777b050dacfab831fb4d
     geprueft_am: 2026-11-21
-kurzantwort: "Eine Gaspreisgarantie dämpft Preissprünge nur bei den vertraglich geschützten Bestandteilen. Erhöht der Anbieter trotzdem den Preis, vergleichst du Änderungsgrund und Klausel, notierst das Wirksamkeitsdatum und prüfst dein Sonderkündigungsrecht. Reagiere auf dein konkretes Schreiben – nicht auf kurzfristige Börsenmeldungen."
+kurzantwort: "Eine Gaspreisgarantie schützt nur die Preisteile, die dein Vertrag nennt. Vergleiche den Grund der Erhöhung mit dieser Klausel und notiere das Datum. Widerspricht die Erhöhung deiner Garantie, widersprichst du. Ist sie zulässig, prüfst du dein Sonderkündigungsrecht."
 social_posted: true
 keywords: ["Preisgarantie Gas", "Gaspreissprünge", "Gastarif wechseln", "Heizkosten senken", "Gasvergleich", "Gaspreisgarantie", "Preiserhöhung", "Gaspreis trotz Garantie erhöht"]
-pin_title: "Gaspreis trotz Garantie erhöht: So prüfst du das Schreiben"
-pin_description: "*Werbung | Eine Gaspreiserhöhung trotz Garantie? Vergleiche die geänderte Preisposition mit den Bedingungen und prüfe Datum und Begründung im Schreiben. Lies im Preisschreiben, welche Bestandteile sich ändern. Ein steigender Abschlag allein beweist noch keinen Verstoß gegen die vereinbarte Preisgarantie."
+pin_title: "Gaspreisgarantie: Preisänderung und Vertrag richtig prüfen"
+pin_description: "*Werbung | Gaspreis gestiegen, obwohl du eine Preisgarantie hast? Prüfe im Schreiben den Grund, die betroffenen Preisteile und das Datum. Danach weißt du, ob du widersprichst, bleibst oder kündigst. Ein höherer Abschlag allein ist keine Preiserhöhung."
 pin_text_sync: false
 pinwand: "Strom & Gas sparen | Tarife clever wechseln"
 quellen:
-  - titel: "Preise und Abschläge"
+  - id: "Q1"
+    titel: "Preise und Abschläge"
     url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html"
     herausgeber: "Bundesnetzagentur"
-  - titel: "Informationen zu Strom- und Gaspreisen für Haushaltskunden"
-    url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/Preise-table.html"
-    herausgeber: "Bundesnetzagentur"
-  - titel: "Kündigung und Widerruf bei Energieverträgen"
-    url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Kuendigung/start.html"
-    herausgeber: "Bundesnetzagentur"
-  - titel: "So finden Sie den passenden Strom- oder Gastarif"
+  - id: "Q2"
+    titel: "§ 41 EnWG – Energielieferverträge mit Letztverbrauchern"
+    url: "https://www.gesetze-im-internet.de/enwg_2005/__41.html"
+    herausgeber: "Bundesministerium der Justiz (gesetze-im-internet.de)"
+  - id: "Q3"
+    titel: "§ 5 GasGVV – Änderungen der Allgemeinen Preise und ergänzenden Bedingungen"
+    url: "https://www.gesetze-im-internet.de/gasgvv/__5.html"
+    herausgeber: "Bundesministerium der Justiz (gesetze-im-internet.de)"
+  - id: "Q4"
+    titel: "§ 5 StromGVV – Änderungen der Allgemeinen Preise und ergänzenden Bedingungen"
+    url: "https://www.gesetze-im-internet.de/stromgvv/__5.html"
+    herausgeber: "Bundesministerium der Justiz (gesetze-im-internet.de)"
+  - id: "Q5"
+    titel: "So finden Sie den passenden Strom- oder Gastarif"
     url: "https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/so-finden-sie-den-passenden-strom-oder-gastarif-6436"
     herausgeber: "Verbraucherzentrale"
     datum: "2026-07-29"
-  - titel: "Heizung: 10 einfache Tipps zum Heizkosten sparen"
+  - id: "Q6"
+    titel: "Heizung: 10 einfache Tipps zum Heizkosten sparen"
     url: "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"
     herausgeber: "Verbraucherzentrale"
+    datum: "2026-09-24"
 faktencheck: 2026-12-02
 ---
 
-Eine [Preisgarantie beim Gas](../../posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/) klingt beruhigend. Springt der Börsenpreis, warnt schnell eine Schlagzeile.
+„Wir passen Ihren Preis an.“ Dabei hast du doch eine Preisgarantie. Bevor du dich ärgerst oder kündigst, lohnt ein zweiter Blick, denn viele Garantien decken nur einen Teil des Gaspreises ab.
 
-Sollst du jetzt sofort einen Vertrag für zwei Jahre unterschreiben; das ist ein Modellwert? Bleib ruhig. Der Preis an der Börse wirkt nicht eins zu eins und nicht sofort auf deinen Tarif als Kunde.
+Ob die Erhöhung in Ordnung ist, klärst du mit zwei Unterlagen: dem Schreiben und deinem Vertrag. Dieser Artikel führt dich durch beide, Schritt für Schritt.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
-Wichtig wird es erst, wenn dein Anbieter den Preis wirklich ändert oder deine Garantie endet. Dann zählen Klausel, Frist und deine Kosten im Jahr.
-
----
-
-💡 **Schnell-Tipp von FranksFinanzcheck:** Tarife kannst du über unseren Partner-Vergleich prüfen: [**Gas-Anbieter vergleichen & wechseln**](/go/gas/)
-_(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.)_
+💡 **Schnell-Tipp von FranksFinanzcheck:** Rechne den neuen Jahrespreis mit deinem echten Verbrauch und halte aktuelle Angebote dagegen: [**Gas-Anbieter vergleichen**](/go/gas/)
 
 ![Merkkarte: Kernaussagen zu Preisgarantie Gas: So prüfst du das Schreiben](abbildung-merkkarte.svg)
 
 *Abbildung: Merkkarte zu „Preisgarantie Gas: So prüfst du das Schreiben“ (eigene Darstellung aus diesem Beitrag).*
 
-
-## Wenn ein neuer Preis im Brief steht
-
-Leg das Schreiben neben deinen Vertrag. Markiere den alten und den neuen Preis je kWh.
-
-Markiere auch den Tag, an dem der neue Preis gelten soll. Suche danach die Stelle zum Preis-Schutz. So erkennst du, ob der Grund im Brief zu dem Schutz im Vertrag passt.
-
-Rechne dann den Preis für ein Jahr mit deinem Verbrauch. Lass dabei den Bonus weg.
-
-Vergleiche den Wert mit zwei neuen Angeboten. Ein Wechsel kann gut sein, muss aber nicht die beste Wahl sein. Dein alter Vertrag kann auch mit neuem Preis noch fair sein.
-
-Mach ein Foto vom Zähler, bevor ein neuer Preis gilt. Speichere Brief, Vertrag und Foto an einem Ort. Das hilft, wenn du später nachfragen oder kündigen willst. Bei Streit holst du dir Rat, statt Zahlungen ohne Plan zu stoppen.
-
 ## Das Wichtigste in Kürze
 
-- Börsenpreis und Haushaltsgaspreis sind nicht dasselbe.
-- Eine Garantie schützt nur die ausdrücklich erfassten Preisbestandteile.
-- Lies bei einer Erhöhung Änderungsgrund, neuen Preis und Wirksamkeitsdatum.
-- Bei einer einseitigen Preisänderung kannst du grundsätzlich zum Zeitpunkt der Änderung Sonderkündigen; Ausnahmen sind möglich.
-- Bestimmte hoheitliche Anpassungen oder Umsatzsteueränderungen können anders behandelt werden.
-- Kündige bei knapper Sonderfrist selbst und nachweisbar.
-- Schließe keinen teuren Tarif nur aus Angst vor einer Schlagzeile ab.
+- Eine Garantie schützt nur die Preisteile, die im Vertrag stehen.
+- Ein höherer **Abschlag** ist noch keine Preiserhöhung.
+- Außerhalb der Grundversorgung muss dich dein Anbieter mindestens einen Monat vorher informieren.
+- Bei einer einseitigen Preisänderung hast du grundsätzlich ein Sonderkündigungsrecht. Es gibt Ausnahmen.
+- Verstößt die Erhöhung gegen deine Garantie, widersprich schriftlich.
+- Willst du wechseln, kündige selbst und mit Nachweis.
 
-## Warum ein Börsensprung nicht morgen auf deiner Rechnung steht?
+## Ist der Preis gestiegen oder nur der Abschlag?
 
-Versorger kaufen Gas zu verschiedenen Zeiten und über getrennte Verträge ein. Dazu kommen Netz-Kosten, Vertrieb, Steuern, Abgaben und Umlagen. Dein Gaspreis ist also kein Live-Ticker vom Großhandel.
+Diese Frage kommt zuerst, denn beides sieht auf dem Kontoauszug gleich aus. Der Abschlag ist eine Vorauszahlung. Er steigt auch dann, wenn dein Anbieter nur mit mehr Verbrauch rechnet.
 
-Auch ein fallender Börsenpreis kommt nicht immer sofort bei dir an. Genau deshalb vergleichst du deinen Tarif mit Angeboten von heute. Eine einzelne Tagesbewegung sagt nichts über das ganze Jahr.
+Leg das Schreiben neben deinen Vertrag und suche den **Arbeitspreis** (Cent pro Kilowattstunde) und den **Grundpreis** (fester Betrag). Sind beide unverändert, geht es nur um den Abschlag. Dann brauchst du keine Kündigung, sondern eine nachvollziehbare Berechnung. Wie du sie selbst prüfst, steht im Ratgeber [Gasabschlag berechnen](../../posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/).
 
-Für deine Entscheidung vergleiche aktuelle Angebote für Wohnort und Verbrauch mit dem Gesamtpreis deines Vertrags.
+Hat sich einer der beiden Preise geändert, lies weiter.
 
-## Wie eine Preisgarantie den Schock begrenzt
+## Was schützt eine Preisgarantie wirklich?
 
-Eine Garantie begrenzt dein Risiko steigender Preise bei den vertraglich geschützten Bestandteilen. Ob ein vergleichbarer Tarif dafür mehr kostet, zeigt erst der konkrete Vergleich. Ein Aufpreis ist nicht zwingend.
+Der Gaspreis besteht aus mehreren Teilen. Dazu gehören Einkauf und Vertrieb, die Netzentgelte sowie Steuern, Abgaben und Umlagen. Eine Garantie kann alle davon festschreiben oder nur einige.
 
-Typische Ausnahmen betreffen:
+Viele Garantien klammern Netzentgelte, Steuern, Abgaben und Umlagen aus. Diese Teile können laut [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/so-finden-sie-den-passenden-strom-oder-gastarif-6436) bis zu 70 % des Preises ausmachen. Geschützt sind in der Regel Einkauf und Vertrieb.
 
-- Steuern,
-- Abgaben und Umlagen,
-- Netzentgelte,
-- gesetzlich veranlasste neue Preisteile.
-
-Die Einkaufskosten sind laut Verbraucherzentrale meist geschützt. Ob auch Grundpreis und Netz-Kosten geschützt sind, musst du im Vertrag nachlesen.
-
-## Drei Szenarien statt einer Prognose
-
-Angenommen, dein Verbrauch liegt bei 20.000 kWh. Tarif A kostet 10,8 Cent pro kWh und hat eine enge Garantie. Tarif B kostet 11,3 Cent und schützt mehr Bestandteile. Beide haben vereinfacht 180 € Grundpreis.
-
-| Szenario | Tarif A | Tarif B |
+| Preisteil | Eingeschränkte Garantie | Garantie mit Netzentgelten |
 |---|---|---|
-| keine Änderung | 2.340 € | 2.440 € |
-| A steigt nach 6 Monaten für 60 % des Verbrauchs um 1,5 ct | 2.520 € | 2.440 € |
-| A sinkt nicht, Marktangebote werden 1 ct günstiger | 2.340 € bis Wechsel | 2.440 € gebunden |
+| Einkauf und Vertrieb | geschützt | geschützt |
+| Netzentgelte | meist offen | geschützt |
+| Steuern, Abgaben, Umlagen | meist offen | oft offen |
 
-Die zweite Zeile rechnet mit 12.000 kWh × 1,5 Cent = 180 € Mehrkosten; das ist ein Beispielwert. Das ist ein Modellwert. Tarif B kostet anfangs 100 € mehr. In diesem Fall wäre er aber 80 € günstiger.
+Die Tabelle ist eine Lesehilfe. Verbindlich ist nur der Wortlaut in deinem Vertrag. Such dort nach „Preisgarantie“, „eingeschränkte Preisgarantie“ oder „Preisbindung“ und nach dem Enddatum. Beim Neuabschluss rät die Verbraucherzentrale zu einer Garantie, die auch die Netzentgelte einschließt.
 
-Das ist keine Vorhersage. Es zeigt nur den Preis für die Sicherheit. Eine Garantie kauft dir Planung – keine sichere Ersparnis.
+## Preisschreiben prüfen: Diese fünf Punkte markieren
 
-## Preisänderung erhalten: diese fünf Punkte markieren
+1. Alter und neuer Arbeitspreis
+2. Alter und neuer Grundpreis
+3. Grund der Änderung
+4. Datum, ab dem der neue Preis gilt
+5. Hinweis auf dein Kündigungsrecht
 
-1. Bisherigen und neuen Arbeitspreis,
-2. bisherigen und neuen Grundpreis,
-3. Grund der Änderung,
-4. Datum, ab dem sie gilt,
-5. Hinweis auf das Sonderkündigungsrecht.
+Vergleiche dann Punkt 3 mit deiner Garantie. Begründet der Anbieter die Erhöhung mit teurerem Einkauf, während deine Garantie noch läuft, passt das nicht zusammen. Nennt er höhere Netzentgelte und dein Vertrag klammert sie aus, kann die Erhöhung zulässig sein.
 
-Vergleiche dann die Änderung mit deiner Garantie. Steigt ein geschützter Teil während der Garantiezeit, ist die Erhöhung vielleicht nicht erlaubt. Ist der Teil klar ausgenommen, kann es anders aussehen.
+Achte auch auf das Datum. Manche Schreiben kündigen Erhöhungen an, die erst weit in der Zukunft gelten. Wer dann sofort kündigt, gibt einen günstigen Preis zu früh auf.
 
-## Was die Bundesnetzagentur zu Preisänderungen sagt
+### So tarnt sich eine Preiserhöhung
 
-Die [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html) nennt klare Pflichten. Außerhalb der Grundversorgung muss der Anbieter Haushaltskunden mindestens einen Monat vorher informieren. Er muss Anlass, Voraussetzungen und Umfang der Änderung nennen. Auch dein Sonderkündigungsrecht muss im Schreiben stehen.
+Nicht jedes Schreiben nennt die Sache beim Namen. Die [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html) beschreibt typische Warnzeichen:
 
-Für die Grundversorgung gelten strengere Regeln nach § 5 StromGVV/GasGVV. Prüfe zuerst deine Vertragsart.
+- Der Brief sieht aus wie Werbung.
+- Der Betreff bleibt allgemein.
+- Die Erhöhung steht erst auf der letzten Seite.
+- Von „Schutz“ und „Garantie“ ist die Rede, während der Preis steigt.
+- Der Hinweis auf dein Kündigungsrecht fehlt.
 
-Kündigst du zum Zeitpunkt der Änderung, endet dein Vertrag am Vortag – eine Frist musst du nicht abwarten. Ausnahmen gelten unter anderem bei einer vereinbarten separierten Preisanpassungsklausel für bestimmte hoheitliche Änderungen. Ausgenommen ist auch die reine Weitergabe einer Umsatzsteueränderung. Beides prüfst du am Schreiben und an deiner Klausel.
+Entdeckst du die Erhöhung erst in der Jahresabrechnung, geh deine alten Schreiben und Mails durch. Findest du nichts, beschwer dich schriftlich und nenne den Betrag, auf den du selbst kommst.
 
-Darum lautet die sichere Regel: **Nicht nur die Überschrift lesen. Änderungsgrund und Vertragsklausel entscheiden.**
+## Welche Regeln gelten für Preisänderungen?
 
-## Widersprechen oder wechseln?
+Die Regeln hängen von deiner Vertragsart ab. Ein Blick auf die letzte Rechnung genügt: Dort steht, ob du in der Grundversorgung bist oder einen Sondervertrag hast.
 
-### Wenn die Erhöhung der Garantie widerspricht
+**Sondervertrag:** Nach [§ 41 Abs. 5 EnWG](https://www.gesetze-im-internet.de/enwg_2005/__41.html) muss der Anbieter Haushaltskunden mindestens einen Monat vorher informieren. Er muss Anlass, Voraussetzungen und Umfang der Änderung nennen, und zwar einfach und verständlich.
 
-Schreib dem Anbieter, auf welche Klausel du dich beziehst. Widersprich nachweisbar. Zahle Rechnungen nicht einfach falsch oder gar nicht. Hol dir bei Streit Hilfe von der Verbraucherzentrale oder einem Anwalt.
+**Grundversorgung:** Für die Grundversorgung gelten strengere Regeln nach [§ 5 StromGVV/GasGVV](https://www.gesetze-im-internet.de/gasgvv/__5.html): Der Versorger muss eine Änderung mindestens sechs Wochen vorher öffentlich bekannt geben. Sie gilt immer erst ab einem Monatsbeginn, und du bekommst zusätzlich einen Brief. Was dann gilt, erklärt der Beitrag zur [Gaspreiserhöhung in der Grundversorgung](../../posts/2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem/).
 
-### Wenn die Erhöhung zulässig erscheint
+## Wann hast du ein Sonderkündigungsrecht?
 
-Rechne den neuen Jahrespreis aus und vergleiche ihn. Wenn ein Sonderkündigungsrecht besteht, kannst du es nutzen, musst es aber nicht. Trotz Erhöhung kann dein alter Vertrag günstiger sein als ein neues Angebot.
+Ändert der Anbieter den Preis einseitig, darfst du zum Zeitpunkt der Änderung kündigen. Eine Kündigungsfrist musst du nicht abwarten, und der Vertrag endet am Vortag. Die Kündigung muss aber beim Anbieter sein, bevor der neue Preis gilt.
 
-### Wenn die Frist knapp ist
+Ausnahmen gelten unter anderem bei einer vereinbarten separierten Preisanpassungsklausel. „Separiert“ heißt: Der Anbieter muss Änderungen bei staatlichen Preisteilen an dich weitergeben, nach oben wie nach unten. Beruht die Erhöhung nur darauf, hast du laut [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html) kein Sonderkündigungsrecht.
 
-Kündige selbst, schriftlich, und verlange eine Bestätigung. Beim normalen Wechsel kann der neue Anbieter die Kündigung für dich übernehmen. Bei einer Sonderkündigung wegen der Erhöhung rät die Bundesnetzagentur: Handle selbst.
+Auch bei der Umsatzsteuer ist das so. Gibt der Anbieter nur eine geänderte Umsatzsteuer unverändert weiter, muss er dich nach [§ 41 Abs. 6 EnWG](https://www.gesetze-im-internet.de/enwg_2005/__41.html) nicht einmal vorher anschreiben.
 
 ![Gliederung des Beitrags: Preisgarantie Gas: So prüfst du das Schreiben](abbildung-ablauf.svg)
 
-*Abbildung: Gliederung zu „Preisgarantie Gas: So prüfst du das Schreiben“ – 5 Stationen von „Wenn ein neuer Preis im Brief steht“ bis „Preisänderung erhalten: diese fünf Punkte markieren“ (eigene Darstellung).*
+*Abbildung: Gliederung zu „Preisgarantie Gas: So prüfst du das Schreiben“ – 5 Stationen von „Ist der Preis gestiegen oder nur der Abschlag?“ bis „Wann hast du ein Sonderkündigungsrecht?“ (eigene Darstellung).*
 
-## Jahrespreis nach einer Erhöhung rechnen
+## Widersprechen, bleiben oder wechseln?
 
-Der Arbeitspreis steigt von 10,5 auf 12,0 Cent; das ist ein Modellwert. Der Unterschied beträgt 1,5 Cent pro kWh im Rechenfall.
+### Die Erhöhung widerspricht deiner Garantie
+Schreib dem Anbieter, auf welche Klausel du dich berufst, und widersprich der Erhöhung. Verlang eine Bestätigung. Reagiert er nicht, kannst du dich an die Verbraucherzentrale und danach an die Schlichtungsstelle Energie wenden.
 
-Bei 18.000 kWh wären das für ein volles Jahr **270 €**; das ist ein Rechenbeispiel. Das ist ein Rechenbeispiel.
+Stell Zahlungen nicht auf eigene Faust ein. Sonst wird aus einem berechtigten Einwand ein Zahlungsverzug.
 
-Gilt der neue Preis nur für einen Teil des Abrechnungsjahres, musst du den Verbrauch zeitanteilig aufteilen. Gasverbrauch fällt nicht gleichmäßig an. Der Winter wiegt stärker.
+### Die Erhöhung ist zulässig
+Rechne den neuen Jahrespreis aus. Vielleicht ist dein Tarif auch danach noch fair. Ein Sonderkündigungsrecht ist eine Möglichkeit und keine Pflicht.
 
-Notiere deshalb zum Datum der Änderung den Zählerstand und übermittle ihn nach Vorgabe. So wird die Abgrenzung nachvollziehbarer.
+### Du willst wechseln
+Kündige in diesem Fall selbst. Die Bundesnetzagentur empfiehlt das ausdrücklich, weil der Termin zählt. Mit einem Einwurf-Einschreiben hast du einen Nachweis. Nenne darin das Datum, zu dem der Vertrag enden soll.
 
-## Wechsel ohne Versorgungslücke
+## So rechnest du die Erhöhung auf ein Jahr um
 
-Beim Wechsel bleibt der technische Anschluss unverändert. Verzögert sich der Start, greift die Grund- oder Ersatzversorgung. Strom oder Gas werden nicht wegen eines normalen Lieferantenwechsels abgestellt.
+Eine Modellrechnung: Der Arbeitspreis steigt von 10,5 auf 12,0 Cent, du verbrauchst 18.000 kWh im Jahr. Das sind 18.000 × 0,015 € = **270 €** mehr, wenn der neue Preis zwölf Monate gilt.
 
-Trotzdem sollte der neue Vertrag rechtzeitig stehen. Bis dahin kann es teurer werden.
+Beginnt die Erhöhung mitten im Jahr, zählt der Verbrauch danach. Und der liegt bei Gas zum größten Teil in den Wintermonaten. Eine Änderung zum 1. Oktober trifft dich deshalb härter als eine zum 1. April.
 
-Halte bereit:
+Lies am Tag vor der Änderung den Zähler ab und schick den Stand an deinen Anbieter. So wird der Verbrauch sauber auf alten und neuen Preis verteilt. Tipps dazu gibt der Beitrag [Zählerstand ablesen und melden](../../posts/2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden/).
 
-- Jahresverbrauch,
-- Zählernummer oder Marktlokations-ID,
-- Kundennummer,
-- Kündigungsnachweis,
-- Zählerstand zum Wechseltermin.
+## Was darf eine bessere Garantie kosten?
 
-## So wählst du den neuen Schutz
+Mehr Schutz kann teurer sein. Ein Aufpreis ist nicht zwingend, deshalb hilft nur der Vergleich konkreter Angebote. Diese Modellrechnung zeigt den Weg. Sie nimmt 20.000 kWh Verbrauch und 180 € Grundpreis im Jahr an:
 
-Prüfe beim neuen Tarif:
+| Fall im Modell | Tarif A: enge Garantie, 10,8 Cent | Tarif B: weite Garantie, 11,3 Cent |
+|---|---:|---:|
+| Preis bleibt gleich | 2.340 € | 2.440 € |
+| A steigt um 1,5 Cent, 60 % des Verbrauchs betroffen | 2.520 € | 2.440 € |
 
-- Gesamtpreis ohne Bonus,
-- genauer Garantieumfang,
-- Garantiebeginn und -ende,
-- Laufzeit,
-- [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/),
-- Zahlungsweise,
-- Preis im Folgejahr.
+Tarif B kostet in dieser Modellrechnung zunächst 100 € mehr. Steigt Tarif A wie angenommen, zahlst du dort 180 € drauf, und B ist um 80 € günstiger. Der Punkt, an dem sich beide treffen, liegt bei gut 0,8 Cent Erhöhung.
 
- Wenn du dafür schon am Start 2 Cent pro kWh mehr zahlst, kostet die Absicherung bei 20.000 kWh 400 € jährlich; das ist ein Rechenbeispiel.
+Anders sieht es aus, wenn B schon am Start 2 Cent teurer ist (auch das ist ein Modellwert). Dann kostet die Absicherung bei 20.000 kWh 400 € jährlich. So viel müsste Tarif A erst einmal teurer werden.
 
-## Verbrauch ist dein zweites Sicherheitsnetz
+Eine Garantie kauft dir Planung und keine sichere Ersparnis. Für viele Haushalte ist das trotzdem ein fairer Tausch.
 
-Garantierte Preise schützen nicht vor einem kalten Winter oder höherer Raumtemperatur. Senkst du den Verbrauch, sinkt auch dein Risiko bei jeder künftigen Änderung.
+> 💡 **Zwischendurch nachrechnen:** Notiere Jahresverbrauch und neuen Arbeitspreis, dann vergleiche Angebote mit und ohne weite Garantie: [**Gastarife prüfen**](/go/gas/) (Werbung)
 
-Prüfe deshalb Raumtemperaturen, Lüftung, freie Heizkörper und Anlagenzustand. Beachte dabei die Schimmelgrenze. Die Verbraucherzentrale empfiehlt, nicht unter 16 °C zu heizen.
+## Was passiert, wenn die Garantie einfach ausläuft?
 
-Die [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892) nennt etwa 6 % weniger Heizenergie pro Grad niedrigere Raumtemperatur als Faustwert. Wie viel du sparst, hängt von Gebäude und Ausgangswert ab.
+Oft passiert zunächst nichts. Der Vertrag läuft weiter, und der Preis bleibt vorerst gleich. Nur dein Schutz ist weg. Die nächste Erhöhung kann dann alle Preisteile treffen.
 
-> 💡 **Schnell-Tipp von FranksFinanzcheck:** Rechne den neuen Jahrespreis mit deinem echten Verbrauch und vergleiche erst dann: [**Gastarife prüfen**](/go/gas/). Der Link ist Werbung; für dich entstehen keine Mehrkosten.
+Trag dir deshalb das Enddatum ein und erinnere dich etwa zwei Monate vorher daran, das ist unsere Faustregel. Dann hast du Zeit für drei Fragen:
 
-## Eine einfache Entscheidungsampel
+- Ist mein Preis im Vergleich noch gut?
+- Bietet mein Anbieter einen neuen Tarif mit Garantie an?
+- Wann komme ich aus dem Vertrag heraus?
 
-**Grün: bleiben**
-Preis bleibt konkurrenzfähig, Garantie greift, Vertrag ist verständlich.
+Garantie, Laufzeit und Bonus enden oft an verschiedenen Tagen. Notiere alle drei. Mehr zur Auswahl steht in [Gaspreisgarantie nutzen](../../posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/).
 
-**Gelb: nachrechnen**
-Erhöhung betrifft einen ausgenommenen Teil oder die Garantie läuft bald aus. Marktvergleich und Frist notieren.
+## Weniger Verbrauch schützt mit
 
-**Rot: handeln**
-Erhöhung widerspricht der Garantie, Schreiben ist intransparent oder neuer Jahrespreis liegt klar über vergleichbaren Angeboten. Widerspruch, Beratung oder Kündigung prüfen.
+Gegen einen kalten Winter hilft keine Garantie. Gegen jede künftige Erhöhung hilft aber ein kleinerer Verbrauch, denn du zahlst den neuen Preis auf weniger Kilowattstunden.
 
-## Wenn die Garantie ausläuft, ohne dass der Preis steigt
+Die [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892) nennt etwa 6 % weniger Heizenergie pro Grad niedrigere Raumtemperatur als Faustwert. Wie viel es bei dir ist, hängt von Haus und Ausgangswert ab. Kühle Räume dabei nicht zu stark aus, sonst droht Schimmel.
 
-Auch Schweigen ist ein Anlass zum Prüfen. Läuft die Garantie aus, kann der Vertrag zunächst zum bisherigen Preis weitergehen. Dein Schutz gegen spätere Änderungen ist dann aber weg.
+**Faustregel:** Lies erst den Grund im Schreiben, dann die Garantie im Vertrag. Passt beides nicht zusammen, widersprich. Passt es zusammen, rechne.
 
-Rechne vier bis acht Wochen vorher den aktuellen Jahrespreis und vergleiche ihn mit neuen Angeboten; das ist eine Modellannahme. Kündige nicht vorschnell, wenn dein Vertrag weiter günstig ist. Notiere stattdessen, wie flexibel du nach der Laufzeit wechseln kannst.
+## Fazit: Auf das Schreiben reagieren, nicht auf die Schlagzeile
 
-Es gibt drei mögliche Entscheidungen:
+Eine Preisgarantie ist so gut wie ihr Kleingedrucktes. Sie kann dich vor teurem Einkauf schützen und trotzdem höhere Netzentgelte durchlassen.
 
-- **Bleiben:** Preis ist fair, Vertrag monatlich oder kurzfristig kündbar.
-- **Tarif beim selben Anbieter wechseln:** neue Bedingungen und Laufzeit wie einen Neuvertrag prüfen.
-- **Anbieter wechseln:** wenn Gesamtpreis oder Schutz klar besser sind.
+Prüfe Grund, Datum und Klausel in dieser Reihenfolge. Danach weißt du, ob du widersprichst, bleibst oder gehst.
 
-Rückholangebote sind nicht von selbst günstig. Rechne Arbeitspreis, Grundpreis und Bonus erneut. Achte darauf, ob mit dem [Tarifwechsel](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) eine neue Laufzeit beginnt.
-
-Sende eine Kündigung erst, wenn du die Folgen kennst. Endet der Vertrag ohne neuen Lieferanten, fällst du in Grund- oder Ersatzversorgung. Die Versorgung bleibt zwar gesichert, der Preis kann aber höher sein.
-
-Bewahre ein abgelehntes Angebot nicht als ewigen Vergleich auf. Notiere das Datum. Ein Marktpreis von heute ist in einigen Wochen nur noch ein historischer Wert.
-
-Setze nach jeder Entscheidung einen neuen Termin. Garantie, Laufzeit und Bonus haben oft unterschiedliche Enddaten. Drei Erinnerungen sind hier sinnvoller als die Hoffnung, dass der Anbieter rechtzeitig an deinen Geldbeutel denkt.
-
-## Deine Unterlagen für Widerspruch oder Wechsel
-
-Lege einen kleinen digitalen Ordner an. Er sollte Vertrag, AGB, Garantie, Änderungsschreiben, letzte Rechnung und Zählerfoto enthalten. Speichere außerdem versandte Kündigungen oder Widersprüche mit Datum und Nachweis.
-
-Diese Ordnung hilft aus zwei Gründen. Erstens erkennst du, welche AGB-Fassung tatsächlich zu deinem Abschluss gehört. Zweitens kannst du den Verbrauch zum Preiswechsel sauber abgrenzen.
-
-### Kurzer Text für die eigene Prüfung
-
-Notiere in vier Zeilen:
-
-- „Garantie gilt bis: …"
-- „geschützt sind: …"
-- „Anbieter erhöht wegen: …"
-- „neuer Preis gilt ab: …"
-
-Passen Schutz und Grund nicht zusammen, hol dir fachliche Hilfe. Passen sie zusammen, rechnest du Marktangebote gegen den neuen Jahrespreis.
-
-Setze eine realistische Antwortfrist und bleib sachlich. Ein Widerspruch ersetzt keine Kündigung. Eine Kündigung löst nicht den Streit über bereits berechnete Preise.
-
-Behandle beides getrennt. So verlierst du weder die Wechselfrist noch den Überblick über deine Forderung.
-
-Prüfe nach dem Wechsel auch die Schlussrechnung. Ein sauberer neuer Vertrag heilt keinen falschen Endstand beim alten Anbieter.
-
-**Faustregel:** Eine Garantie ist nur so viel wert wie ihre Laufzeit; prüfe, was nach dem Ende der Zusage gilt.
-
-## Fazit: Auf Schreiben reagieren, nicht auf Schlagzeilen
-
-Preissprünge am Markt verdienen Aufmerksamkeit, aber keine Panik. Entscheidend ist dein Vertrag. Prüfe Garantie, neue Preise und Frist; rechne danach den Jahresbetrag.
-
-Wenn heute ein Preisschreiben im Postfach liegt, fotografiere zuerst den Zählerstand. Markiere dann die fünf Pflichtpunkte. So wird aus Marktangst eine konkrete Entscheidung.
-
-**Für deinen nächsten Check:** Lies im Preisschreiben, welche Bestandteile sich ändern. Ein steigender Abschlag allein beweist noch keinen Verstoß gegen die vereinbarte Preisgarantie.
-
-**Weiterlesen:** [Preisgarantie verständlich erklärt](../../posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/) · [Gastarif Schritt für Schritt vergleichen](../../posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/) · [Ratgeber Strom und Gas sparen](../../pillar/strom-sparen/) · [Balkonkraftwerk Förderung](../../posts/2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck/) · [Grundversorgung Strom und Gas](../../posts/2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet/) · [Energieausweis](../../posts/2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten/)
+**Für deinen nächsten Check:** Such heute deinen Vertrag heraus und schreib zwei Dinge in den Kalender: bis wann die Garantie gilt und welche Preisteile sie ausklammert.
 
 ## Häufige Fragen
 
-**Gilt das Sonderkündigungsrecht bei jeder Preiserhöhung?**
-Grundsätzlich ja: Kündige zum Zeitpunkt der Änderung. Der Vertrag endet am Vortag. Ausnahmen gelten etwa bei einer vereinbarten separierten Klausel für bestimmte hoheitliche Anpassungen. Auch die reine Steuerweitergabe kann ausgenommen sein. Prüfe das konkrete Schreiben.
+### Gilt das Sonderkündigungsrecht bei jeder Preiserhöhung?
+Grundsätzlich ja, wenn der Anbieter den Preis einseitig ändert. Ausnahmen gelten bei einer separierten Klausel für staatliche Preisteile und wenn nur die Umsatzsteuer weitergegeben wird.
 
-**Wie schnell muss der Anbieter informieren?**
-Haushaltskunden müssen grundsätzlich mindestens einen Monat vor der Änderung informiert werden. In der Grundversorgung gelten zusätzliche Pflichten. Bei reiner Steuerweitergabe gibt es Ausnahmen.
+### Wie früh muss mein Gasanbieter mich informieren?
+Haushaltskunden mit Sondervertrag erfahren es [mindestens einen Monat vorher](https://www.gesetze-im-internet.de/enwg_2005/__41.html). In der Grundversorgung gilt eine längere Frist von [sechs Wochen](https://www.gesetze-im-internet.de/gasgvv/__5.html).
 
-**Bleibt mein Abschlag trotz Garantie gleich?**
-Nicht zwingend. Verbrauchsprognose oder ausgenommene Preisbestandteile können den Abschlag verändern. Verlange eine nachvollziehbare Berechnung.
+### Bleibt mein Abschlag trotz Garantie gleich?
+Nicht unbedingt. Ein höherer erwarteter Verbrauch oder ein Preisteil außerhalb der Garantie kann ihn verändern. Lass dir die Berechnung zeigen.
 
-**Sollte ich wegen steigender Börsenpreise sofort 24 Monate abschließen?**; das ist ein Modellwert. Das ist ein Modellwert.
-Nein. Vergleiche zuerst aktuellen Gesamtpreis, Garantieumfang und Aufpreis für die längere Bindung.
+### Soll ich wegen steigender Börsenpreise sofort wechseln?
+Nein. Der Börsenpreis kommt nicht sofort und nicht eins zu eins auf deiner Rechnung an. Entscheidend sind dein Vertrag und die Angebote, die du heute bekommst.
 
-**Was mache ich bei einer unklaren oder möglicherweise unzulässigen Erhöhung?**
-Widersprich nachweisbar, prüfe dein Sonderkündigungsrecht und hol Hilfe bei der Verbraucherzentrale oder Schlichtungsstelle Energie.
+### Sitze ich beim Wechsel plötzlich ohne Gas da?
+Nein. Klappt der Übergang nicht rechtzeitig, springt der örtliche Grundversorger ein. Das kann teurer sein. Mehr dazu steht im Ratgeber zur [Grundversorgung](../../posts/2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet/).
 
 ---
 
 👉 **Neuen Jahrespreis vergleichen:** [**→ Gastarife prüfen**](/go/gas/)
 
 **Rechner:** [Strom- und Gas-Abschlagsrechner: Nachzahlung vorher erkennen](../../werkzeuge/abschlag-nachzahlung-rechner/)
+
+**Weiterlesen:** [Welche Kosten eine Garantie schützt](../../posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/) · [Gastarif Schritt für Schritt vergleichen](../../posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/) · [Ratgeber Strom und Gas sparen](../../pillar/strom-sparen/)
 
 *Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.*

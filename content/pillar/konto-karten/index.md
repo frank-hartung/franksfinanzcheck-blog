@@ -1,7 +1,7 @@
 ---
 lastmod: 2026-10-14
 title: "Konto & Karten: Ratgeber für gebührenfreie Finanzen"
-description: "Banking ohne Gebühren: Kostenlose Girokonten, Kreditkarten ohne Jahresgebühr, Tagesgeld mit Top-Zinsen und Ratenkredite zum Bestzins."
+description: "Konto und Karten im Überblick: Vergleiche Girokonto-Gebühren, Kreditkarten ohne Jahresgebühr, Tagesgeldzinsen und Ratenkredite."
 date: 2026-08-08
 draft: false
 author: "Frank Hartung"
