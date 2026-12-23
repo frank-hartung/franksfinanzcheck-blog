@@ -72,7 +72,7 @@ Beginne mit einer einfachen Aufstellung deiner monatlichen Abschläge. Notiere, 
 10. **Tarifwechsel rechtzeitig prüfen** – Nutze das Frühjahr, um über CHECK24 den besten Tarif zu finden.
 
 > **Rechenbeispiel:**
-> Angenommen, du hast im Wohnzimmer eine 60 W Glühbirne und ersetzt sie durch eine 10 W LED. Bei einer täglichen Nutzungsdauer von 5 Stunden spart du pro Tag 250 Wh. Das entspricht 0,25 kWh × 365 Tage ≈ 91 kWh im Jahr. Bei einem durchschnittlichen Strompreis von 30 Cent pro kWh (allgemeine Faustregel) sparst du rund 27 Euro jährlich. Der Anschaffungspreis der LED wird in wenigen Monaten amortisiert.
+> Angenommen, du hast im Wohnzimmer eine 60 W Glühbirne und ersetzt sie durch eine 10 W LED. Bei einer täglichen Nutzungsdauer von 5 Stunden spart du pro Tag 250 Wh. Das entspricht 0,25 kWh × 365 Tage ≈ 91 kWh im Jahr. Bei einem durchschnittlichen Strompreis von 30 Cent pro kWh (allgemeine Faustregel) sparst du rund 27 € jährlich. Der Anschaffungspreis der LED wird in wenigen Monaten amortisiert.
 
 ## Häufige Fehler beim Stromsparen im Sommer – und wie du sie vermeidest
 
@@ -93,15 +93,25 @@ Der häufigste Denkfehler ist, dass ein niedriger Grundpreis automatisch günsti
 
 ## FAQ – die wichtigsten Fragen kurz beantwortet
 
-### Wie viel kann ich im Sommer realistisch einsparen? Eine grobe Faustregel besagt, dass durch einfache Maßnahmen wie LED‑Beleuchtung, richtige Temperatureinstellung und Verzicht auf Standby‑Strom bis zu 15 % des Jahresverbrauchs eingespart werden können.
+### Wie viel kann ich im Sommer realistisch einsparen?
 
-### Wann ist der beste Zeitpunkt für einen Tarifwechsel? Der ideale Zeitpunkt liegt im Frühjahr, bevor die Sommerlast einsetzt. So kannst du den neuen Tarif sofort nutzen und die hohen Abschläge im Sommer vermeiden.
+Eine grobe Faustregel besagt, dass durch einfache Maßnahmen wie LED‑Beleuchtung, richtige Temperatureinstellung und Verzicht auf Standby‑Strom bis zu 15 % des Jahresverbrauchs eingespart werden können.
 
-### Lohnt sich die Anschaffung eines Smart‑Plugs? Ein Smart‑Plug kostet einmalig und liefert genaue Verbrauchsdaten. Wenn du damit ein Gerät mit hohem Verbrauch identifizierst, kann die Einsparung die Anschaffung schnell ausgleichen.
+### Wann ist der beste Zeitpunkt für einen Tarifwechsel?
 
-### Was ist die optimale Temperatureinstellung für die Klimaanlage? Die empfohlene Einstellung liegt bei 26 °C. Viele Geräte besitzen einen Eco‑Modus, der den Kompressor automatisch reguliert und den Stromverbrauch senkt.
+Der ideale Zeitpunkt liegt im Frühjahr, bevor die Sommerlast einsetzt. So kannst du den neuen Tarif sofort nutzen und die hohen Abschläge im Sommer vermeiden.
 
-### Wie kann ich meine Kühlgeräte effizient betreiben? Stelle den Kühlschrank nicht zu kalt ein (4–5 °C) und vermeide häufiges Öffnen. Ein gut gefüllter Kühlschrank arbeitet energieeffizienter als ein leerer.
+### Lohnt sich die Anschaffung eines Smart‑Plugs?
+
+Ein Smart‑Plug kostet einmalig und liefert genaue Verbrauchsdaten. Wenn du damit ein Gerät mit hohem Verbrauch identifizierst, kann die Einsparung die Anschaffung schnell ausgleichen.
+
+### Was ist die optimale Temperatureinstellung für die Klimaanlage?
+
+Die empfohlene Einstellung liegt bei 26 °C. Viele Geräte besitzen einen Eco‑Modus, der den Kompressor automatisch reguliert und den Stromverbrauch senkt.
+
+### Wie kann ich meine Kühlgeräte effizient betreiben?
+
+Stelle den Kühlschrank nicht zu kalt ein (4–5 °C) und vermeide häufiges Öffnen. Ein gut gefüllter Kühlschrank arbeitet energieeffizienter als ein leerer.
 
 ## Dein nächster Schritt
 

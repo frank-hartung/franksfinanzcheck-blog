@@ -1,13 +1,20 @@
 {
- "stand": "2026-12-23T12:42:03Z",
+ "stand": "2026-12-23T15:52:47Z",
  "modus": "fix · Bestand · +Pinterest-Plan",
- "dateien": 0,
+ "dateien": 1,
  "gepruefte_dateien": 185,
- "woerter": 342214,
- "erkannte_befunde": 0,
- "befunde": 0,
+ "woerter": 342368,
+ "erkannte_befunde": 5,
+ "befunde": 5,
  "hart": 0,
  "gefixt": 0,
  "geparkt": [],
- "dateien_liste": []
+ "dateien_liste": [
+  {
+   "pfad": "content/posts/2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate/index.md",
+   "erkannte_befunde": 5,
+   "befunde": 5,
+   "woerter": 874
+  }
+ ]
 }

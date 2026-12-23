@@ -50,7 +50,7 @@ Die zweite Welle folgt meist auf hohe Preise beim Einkauf der Versorger. Das wir
 | Abschlag | Deine Zahlung im Voraus | Die Kasse passt den Wert nach oben an |
 
 > **Rechenbeispiel:**
-> Gehen wir von einem festen Wert aus. Dein Haus braucht 12.000 kWh im Jahr. Der Preis liegt aktuell bei 10 Cent pro kWh. Dazu kommt ein Grundpreis von 8 Euro im Monat. Das sind 96 Euro im Jahr. Die Rechnung sieht so aus: 1.200 Euro für das Gas plus 96 Euro Grundpreis. Das macht 1.296 Euro im Jahr. Nun steigt der Preis um 15 Prozent. Der neue Preis ist 11,5 Cent pro kWh. Die neuen Kosten für das Gas sind 1.380 Euro. Mit dem Grundpreis zahlst du nun 1.476 Euro. Du zahlst also 180 Euro mehr als vorher. Das Geld musst du nun zusätzlich einplanen. Pro Monat sind das 15 Euro mehr.
+> Gehen wir von einem festen Wert aus. Dein Haus braucht 12.000 kWh im Jahr. Der Preis liegt aktuell bei 10 Cent pro kWh. Dazu kommt ein Grundpreis von 8 € im Monat. Das sind 96 € im Jahr. Die Rechnung sieht so aus: 1.200 € für das Gas plus 96 € Grundpreis. Das macht 1.296 € im Jahr. Nun steigt der Preis um 15 %. Der neue Preis ist 11,5 Cent pro kWh. Die neuen Kosten für das Gas sind 1.380 €. Mit dem Grundpreis zahlst du nun 1.476 €. Du zahlst also 180 € mehr als vorher. Das Geld musst du nun zusätzlich einplanen. Pro Monat sind das 15 € mehr.
 
 ## Wie du deinen aktuellen Gastarif systematisch analysierst
 
@@ -64,7 +64,7 @@ Der 4K‑Prüfpfad hilft dir bei der Suche nach Fehlern. Er macht alle Kosten f�
 | Kurs halten | Prüfe die Rechnung alle drei Monate | Notiere jede Änderung sofort in einer Liste |
 
 > **Rechenbeispiel:**
-> Dein Vertrag läuft noch neun Monate. Der Grundpreis liegt bei 8 Euro. Der Preis für das Gas liegt bei 10 Cent pro kWh. Du brauchst 1.000 kWh in drei Monaten. Die Kosten für drei Monate sind: 100 Euro für das Gas plus 24 Euro Grundpreis. Das macht 124 Euro. Nun nutzt du die Frist zwei Monate früher. Du wechselst zu einem Preis von 9 Cent pro kWh. Die Kosten für drei Monate sinken auf 112 Euro. Du sparst also 12 Euro in jedem Quartal. Auf das Jahr gesehen sind das fast 50 Euro.
+> Dein Vertrag läuft noch neun Monate. Der Grundpreis liegt bei 8 €. Der Preis für das Gas liegt bei 10 Cent pro kWh. Du brauchst 1.000 kWh in drei Monaten. Die Kosten für drei Monate sind: 100 € für das Gas plus 24 € Grundpreis. Das macht 124 €. Nun nutzt du die Frist zwei Monate früher. Du wechselst zu einem Preis von 9 Cent pro kWh. Die Kosten für drei Monate sinken auf 112 €. Du sparst also 12 € in jedem Quartal. Auf das Jahr gesehen sind das fast 50 €.
 
 ## Optionen beim Gastarif wechseln – CHECK24 im Überblick
 
@@ -79,7 +79,7 @@ Ein Wechsel ist nicht schwer. Du musst nur die Arten der Anbieter kennen.
 CHECK24 hilft dir beim schnellen Vergleich. Du musst dich nicht sofort binden. Du kannst die Liste speichern und später in Ruhe prüfen.
 
 > **Rechenbeispiel:**
-> Du wechselst von einem lokalen Anbieter zu einem günstigen Anbieter. Der Preis sinkt von 10 Cent auf 8,5 Cent pro kWh. Dein Verbrauch liegt bei 12.000 kWh im Jahr. Die alten Kosten waren 1.200 Euro für das Gas plus 96 Euro Grundpreis. Das macht 1.296 Euro. Die neuen Kosten sind 1.020 Euro für das Gas plus 96 Euro Grundpreis. Das macht 1.116 Euro. Du sparst also 180 Euro im Jahr. Das sind etwa 15 Prozent deiner Kosten für das Heizen. Mit diesem Geld kannst du andere Rechnungen zahlen.
+> Du wechselst von einem lokalen Anbieter zu einem günstigen Anbieter. Der Preis sinkt von 10 Cent auf 8,5 Cent pro kWh. Dein Verbrauch liegt bei 12.000 kWh im Jahr. Die alten Kosten waren 1.200 € für das Gas plus 96 € Grundpreis. Das macht 1.296 €. Die neuen Kosten sind 1.020 € für das Gas plus 96 € Grundpreis. Das macht 1.116 €. Du sparst also 180 € im Jahr. Das sind etwa 15 % deiner Kosten für das Heizen. Mit diesem Geld kannst du andere Rechnungen zahlen.
 
 
 
@@ -92,13 +92,13 @@ Ein Wechsel ist nur ein Teil der Lösung. Du kannst auch weniger verbrauchen. Da
 
 | Maßnahme | Ersparnis (Faustregel) | Aufwand |
 |----------|-------------------------------|---------|
-| Heizung entlüften | 1 bis 2 Prozent weniger Kosten | 5 Minuten für jedes Gerät |
-| Neue Regler nutzen | 5 bis 10 Prozent weniger Kosten | 30 Minuten für jeden Raum |
-| Wärme um 1 °C senken | 6 Prozent weniger Kosten | Das kostet gar kein Geld |
-| Fenster abdichten | 3 bis 5 Prozent weniger Kosten | Der Aufwand hängt vom Fenster ab |
+| Heizung entlüften | 1 bis 2 % weniger Kosten | 5 Minuten für jedes Gerät |
+| Neue Regler nutzen | 5 bis 10 % weniger Kosten | 30 Minuten für jeden Raum |
+| Wärme um 1 °C senken | 6 % weniger Kosten | Das kostet gar kein Geld |
+| Fenster abdichten | 3 bis 5 % weniger Kosten | Der Aufwand hängt vom Fenster ab |
 
 > **Rechenbeispiel:**
-> Dein Verbrauch liegt bei 12.000 kWh im Jahr. Du senkst die Wärme im Raum um ein Grad. Zudem nutzt du neue Regler an der Heizung. Das spart zusammen 8 Prozent ein. Dein neuer Verbrauch liegt bei 11.040 kWh. Bei einem Preis von 10 Cent pro kWh sinken die Kosten. Du zahlst statt 1.200 Euro nur noch 1.104 Euro. Das sind 96 Euro weniger im Jahr. Diese Ersparnis kommt jedes Jahr wieder. Du musst dafür nur einmal aktiv werden.
+> Dein Verbrauch liegt bei 12.000 kWh im Jahr. Du senkst die Wärme im Raum um ein Grad. Zudem nutzt du neue Regler an der Heizung. Das spart zusammen 8 % ein. Dein neuer Verbrauch liegt bei 11.040 kWh. Bei einem Preis von 10 Cent pro kWh sinken die Kosten. Du zahlst statt 1.200 € nur noch 1.104 €. Das sind 96 € weniger im Jahr. Diese Ersparnis kommt jedes Jahr wieder. Du musst dafür nur einmal aktiv werden.
 
 ## Häufige Fehler beim Tarifwechsel – und wie du sie vermeidest
 
@@ -112,7 +112,7 @@ Viele Menschen verlieren Geld durch kleine Fehler. Diese Fallen kannst du leicht
 | Laufzeit ignorieren | Eine Kündigung vor der Zeit kostet Geld | Wähle eine Zeit, die zu deinem Leben passt |
 
 > **Rechenbeispiel:**
-> Du wählst einen Preis von 7 Cent pro kWh. Aber die feste Gebühr liegt bei 12 Euro im Monat. Dein alter Preis war 10 Cent und 8 Euro Gebühr. Dein Verbrauch liegt bei 12.000 kWh. Der neue Preis im Jahr: 840 Euro für Gas plus 144 Euro Gebühr. Das macht 984 Euro. Der alte Preis im Jahr: 1.200 Euro plus 96 Euro Gebühr. Das macht 1.296 Euro. Du sparst zuerst 312 Euro. Aber nach einem Jahr steigt der Preis auf 10 Cent an. Die Gebühr bleibt hoch. Dann zahlst du 1.344 Euro. Du zahlst also am Ende mehr als vorher. Achte daher immer auf die Zeit nach dem ersten Jahr.
+> Du wählst einen Preis von 7 Cent pro kWh. Aber die feste Gebühr liegt bei 12 € im Monat. Dein alter Preis war 10 Cent und 8 € Gebühr. Dein Verbrauch liegt bei 12.000 kWh. Der neue Preis im Jahr: 840 € für Gas plus 144 € Gebühr. Das macht 984 €. Der alte Preis im Jahr: 1.200 € plus 96 € Gebühr. Das macht 1.296 €. Du sparst zuerst 312 €. Aber nach einem Jahr steigt der Preis auf 10 Cent an. Die Gebühr bleibt hoch. Dann zahlst du 1.344 €. Du zahlst also am Ende mehr als vorher. Achte daher immer auf die Zeit nach dem ersten Jahr.
 
 ## Fazit: Zweite Welle Gaspreis-Anpassung – Jetzt sichern
 

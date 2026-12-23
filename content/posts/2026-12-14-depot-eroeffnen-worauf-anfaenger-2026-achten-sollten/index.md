@@ -46,7 +46,7 @@ Ein Depot ist wie ein Lager für dein Geld. Dort liegen deine Aktien oder Fonds 
 | Filialbank | hoch | gering | Person |
 
 **Rechenbeispiel:**
-Stell dir vor, du kaufst Aktien für 10.000 Euro. Du nutzt dafür einen Online-Broker. Dieser verlangt 0,2 Prozent Gebühr pro Kauf. Du handelst fünfmal im Jahr. Die Rechnung sieht so aus: 10.000 Euro mal 0,002 ergibt 20 Euro pro Trade. Bei fünf Trades zahlst du also 100 Euro an Kosten. Eine Direktbank verlangt vielleicht 0,3 Prozent pro Trade. Dort zahlst du dann 150 Euro für die gleichen Käufe. Du sparst also 50 Euro im Jahr durch die Wahl des Brokers. Das klingt erst nach wenig Geld. Über zehn Jahre sind das aber schon 500 Euro. Dieses Geld arbeitet lieber in deinem Depot weiter. So wächst dein Vermögen deutlich schneller.
+Stell dir vor, du kaufst Aktien für 10.000 €. Du nutzt dafür einen Online-Broker. Dieser verlangt 0,2 % Gebühr pro Kauf. Du handelst fünfmal im Jahr. Die Rechnung sieht so aus: 10.000 € mal 0,002 ergibt 20 € pro Trade. Bei fünf Trades zahlst du also 100 € an Kosten. Eine Direktbank verlangt vielleicht 0,3 % pro Trade. Dort zahlst du dann 150 € für die gleichen Käufe. Du sparst also 50 € im Jahr durch die Wahl des Brokers. Das klingt erst nach wenig Geld. Über zehn Jahre sind das aber schon 500 €. Dieses Geld arbeitet lieber in deinem Depot weiter. So wächst dein Vermögen deutlich schneller.
 
 ## 4K‑Prüfpfad für den Depotstart
 
@@ -60,7 +60,7 @@ Der 4K-Pfad ist dein Werkzeug für den Erfolg. Er schützt dich vor hohen Kosten
 | Kurs halten | Rechnung prüfen | Du sparst dauerhaft Geld |
 
 **Rechenbeispiel:**
-Dein Depot kostet 30 Euro Grundgebühr im Jahr. Dazu kommen Gebühren für jeden Kauf. Diese liegen bei 0,25 Prozent. Du hast 5.000 Euro angelegt. Du handelst zehnmal im Jahr. Die Kosten für den Handel sind: 5.000 Euro mal 0,0025 mal 10. Das sind 125 Euro. Zusammen mit der Grundgebühr zahlst du 155 Euro. Nun nutzt du den 4K-Pfad zur Optimierung. Du merkst: Acht Käufe im Jahr reichen auch aus. Die Kosten sinken auf 100 Euro für den Handel. Plus die Gebühr von 30 Euro zahlst du nur noch 130 Euro. Du hast 25 Euro gespart. Das reicht für ein nettes Abendessen. Der Pfad macht solche Summen für dich sichtbar.
+Dein Depot kostet 30 € Grundgebühr im Jahr. Dazu kommen Gebühren für jeden Kauf. Diese liegen bei 0,25 %. Du hast 5.000 € angelegt. Du handelst zehnmal im Jahr. Die Kosten für den Handel sind: 5.000 € mal 0,0025 mal 10. Das sind 125 €. Zusammen mit der Grundgebühr zahlst du 155 €. Nun nutzt du den 4K-Pfad zur Optimierung. Du merkst: Acht Käufe im Jahr reichen auch aus. Die Kosten sinken auf 100 € für den Handel. Plus die Gebühr von 30 € zahlst du nur noch 130 €. Du hast 25 € gespart. Das reicht für ein nettes Abendessen. Der Pfad macht solche Summen für dich sichtbar.
 
 ## Gebühren und versteckte Kosten im Blick
 
@@ -68,13 +68,13 @@ Gebühren fressen deine Rendite langsam auf. Sie kommen aus vielen verschiedenen
 
 | Gebühr | Wann fällig | Höhe (Faustregel) |
 | :--- | :--- | :--- |
-| Grundgebühr | jedes Jahr | 0 bis 30 Euro |
-| Ordergebühr | pro Kauf | 0 bis 0,5 Prozent |
-| Verwahrung | jedes Jahr | 0 bis 0,2 Prozent |
+| Grundgebühr | jedes Jahr | 0 bis 30 € |
+| Ordergebühr | pro Kauf | 0 bis 0,5 % |
+| Verwahrung | jedes Jahr | 0 bis 0,2 % |
 | Auszahlung | bei Ende | fest oder Prozent |
 
 **Rechenbeispiel:**
-Du hast 8.000 Euro in deinem Depot liegen. Du kaufst oder verkaufst zwölfmal im Jahr. Wir nutzen die Faustregel von 0,5 Prozent Gebühr für den Handel. Die Rechnung lautet: 8.000 Euro mal 0,005 mal 12. Das sind 480 Euro für den Handel. Dazu kommt eine feste Grundgebühr von 20 Euro. Die Bank nimmt noch 0,1 Prozent für die Verwahrung. Das sind 8 Euro auf den Bestand. Am Ende des Jahres zahlst du 508 Euro. Das ist viel Geld für ein Depot dieser Größe. Ohne diese Rechnung merkst du das kaum. Die kleinen Beträge summieren sich sehr schnell zu einer großen Last.
+Du hast 8.000 € in deinem Depot liegen. Du kaufst oder verkaufst zwölfmal im Jahr. Wir nutzen die Faustregel von 0,5 % Gebühr für den Handel. Die Rechnung lautet: 8.000 € mal 0,005 mal 12. Das sind 480 € für den Handel. Dazu kommt eine feste Grundgebühr von 20 €. Die Bank nimmt noch 0,1 % für die Verwahrung. Das sind 8 € auf den Bestand. Am Ende des Jahres zahlst du 508 €. Das ist viel Geld für ein Depot dieser Größe. Ohne diese Rechnung merkst du das kaum. Die kleinen Beträge summieren sich sehr schnell zu einer großen Last.
 
 ## Auswahlkriterien: Sicherheit, Handel, Service
 
@@ -104,7 +104,7 @@ Ein Wechsel des Depots spart oft viel Geld. Doch dabei lauern einige Fallen auf 
 | Kein Puffer | Geldnot bei Verlust | Faustregel für Notgeld nutzen |
 
 **Rechenbeispiel:**
-Du kündigst dein altes Depot zu spät. Die Frist ist seit 30 Tagen abgelaufen. Nun zahlst du die Grundgebühr doppelt. Das sind 30 Euro mal 2, also 60 Euro. Die Bank nimmt zudem Geld für den Umzug der Werte. Bei 2.000 Euro sind das 5 Prozent Gebühr. Das kostet dich 100 Euro extra. Dein Fehler kostet dich also insgesamt 160 Euro. Mit einem einfachen Kalender hättest du das gespart. Ein kostenloser Umzug wäre bei vielen Banken möglich gewesen. Dieses Geld hättest du besser in neue Anteile angelegt.
+Du kündigst dein altes Depot zu spät. Die Frist ist seit 30 Tagen abgelaufen. Nun zahlst du die Grundgebühr doppelt. Das sind 30 € mal 2, also 60 €. Die Bank nimmt zudem Geld für den Umzug der Werte. Bei 2.000 € sind das 5 % Gebühr. Das kostet dich 100 € extra. Dein Fehler kostet dich also insgesamt 160 €. Mit einem einfachen Kalender hättest du das gespart. Ein kostenloser Umzug wäre bei vielen Banken möglich gewesen. Dieses Geld hättest du besser in neue Anteile angelegt.
 
 **Weiterlesen:** [Ratgeber Konto Karten](../../pillar/konto-karten/)
 **Lesetipp:** [Geschenkkarte: Was du beim Kauf und Aufladen wissen musst](../../posts/2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst/)
@@ -113,7 +113,7 @@ Du kündigst dein altes Depot zu spät. Die Frist ist seit 30 Tagen abgelaufen. 
 
 ### Wie viel Geld sollte ich mindestens anlegen, um ein Depot zu eröffnen?
 
-Es gibt eine klare Faustregel für den Start an der Börse. Behalte zuerst genug Geld für deinen Alltag zurück. Du solltest mindestens zwei Monatsgehälter als Puffer auf dem Konto haben. Viele Experten raten sogar zu drei bis sechs Gehältern als Reserve. Wenn du 2.000 Euro im Monat ausgibst, brauchst du 4.000 bis 6.000 Euro Reserve. Dieses Geld liegt sicher auf einem Tagesgeldkonto. Erst danach zahlst du Geld in dein Depot ein. So musst du bei Kursverlusten nicht sofort Anteile verkaufen. Du schützt dich so vor Schulden und Stress.
+Es gibt eine klare Faustregel für den Start an der Börse. Behalte zuerst genug Geld für deinen Alltag zurück. Du solltest mindestens zwei Monatsgehälter als Puffer auf dem Konto haben. Viele Experten raten sogar zu drei bis sechs Gehältern als Reserve. Wenn du 2.000 € im Monat ausgibst, brauchst du 4.000 bis 6.000 € Reserve. Dieses Geld liegt sicher auf einem Tagesgeldkonto. Erst danach zahlst du Geld in dein Depot ein. So musst du bei Kursverlusten nicht sofort Anteile verkaufen. Du schützt dich so vor Schulden und Stress.
 
 ### Fallen bei kostenlosen Depots trotzdem versteckte Kosten an?
 

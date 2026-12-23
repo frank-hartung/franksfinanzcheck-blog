@@ -52,7 +52,7 @@ Ein E-Auto ist leise und fährt ohne Abgase. Du sparst viel Geld beim Sprit. Vie
 | Hilfe für E-Autos          | Oft gratis Parken oder kleine Preise             |
 
 > **Rechenbeispiel:**
-> Hier ist ein Beispiel für deine Ersparnis. Du fährst im Urlaub genau 300 Kilometer. Ein normaler Wagen braucht 7 Liter auf 100 Kilometer. Der Sprit kostet 1,80 Euro pro Liter. Das macht am Ende 37,80 Euro. Ein E-Auto braucht 15 Einheiten Strom auf 100 Kilometer. Der Strom kostet 0,30 Euro pro Einheit. Du zahlst also nur 13,50 Euro. Damit sparst du 24,30 Euro bei der Fahrt. (Dies ist eine Beispielrechnung mit fiktiven Werten.)
+> Hier ist ein Beispiel für deine Ersparnis. Du fährst im Urlaub genau 300 Kilometer. Ein normaler Wagen braucht 7 Liter auf 100 Kilometer. Der Sprit kostet 1,80 € pro Liter. Das macht am Ende 37,80 €. Ein E-Auto braucht 15 Einheiten Strom auf 100 Kilometer. Der Strom kostet 0,30 € pro Einheit. Du zahlst also nur 13,50 €. Damit sparst du 24,30 € bei der Fahrt. (Dies ist eine Beispielrechnung mit fiktiven Werten.)
 
 > **Faustregel:**
 > Strom kostet oft nur ein Drittel von Benzin oder Diesel.
@@ -69,10 +69,10 @@ Der Preis für die Miete kann täuschen. Oft kommen am Ende noch Kosten dazu. Da
 | Extras                     | Navi, Kindersitz oder Schutz ohne Anteil          |
 
 > **Rechenbeispiel:**
-> Du mietest ein E-Auto für genau 7 Tage. Die Miete pro Tag liegt bei 50 Euro. Das macht 350 Euro für die ganze Woche. Dazu kommt ein Pfand von 300 Euro. Dieses Geld bekommst du nach der Reise zurück. Du fährst insgesamt 800 Kilometer weit. Der Wagen braucht 15 Einheiten Strom auf 100 Kilometer. Das sind 120 Einheiten für die ganze Strecke. Bei einem Preis von 0,30 Euro zahlst du 36 Euro. Ein Navi kostet dich 5 Euro am Tag. Das sind noch mal 35 Euro. Ohne das Pfand zahlst du also 421 Euro. (Alle Werte sind nur Annahmen für dieses Beispiel.)
+> Du mietest ein E-Auto für genau 7 Tage. Die Miete pro Tag liegt bei 50 €. Das macht 350 € für die ganze Woche. Dazu kommt ein Pfand von 300 €. Dieses Geld bekommst du nach der Reise zurück. Du fährst insgesamt 800 Kilometer weit. Der Wagen braucht 15 Einheiten Strom auf 100 Kilometer. Das sind 120 Einheiten für die ganze Strecke. Bei einem Preis von 0,30 € zahlst du 36 €. Ein Navi kostet dich 5 € am Tag. Das sind noch mal 35 €. Ohne das Pfand zahlst du also 421 €. (Alle Werte sind nur Annahmen für dieses Beispiel.)
 
 > **Faustregel:**
-> Plane immer 10 Prozent Puffer für Strom und Parken ein.
+> Plane immer 10 % Puffer für Strom und Parken ein.
 
 ## Ladeplanung – Reichweite und Ladestationen
 
@@ -85,10 +85,10 @@ Die Reichweite muss zu deiner Fahrt passen. Sonst suchst du lange nach einer Sä
 | Turbo (150 kW)  | 10 Minuten               | 0,45 € pro Einheit  |
 
 > **Rechenbeispiel:**
-> Dein E-Auto hat einen Akku mit 60 Einheiten. Damit kommst du etwa 400 Kilometer weit. Du willst aber 800 Kilometer fahren. Also musst du zweimal voll laden. Du nutzt eine normale Säule mit 22 Kilowatt. Das Laden dauert dort etwa 45 Minuten. Der Strom kostet 0,25 Euro pro Einheit. Pro Ladung brauchst du 48 Einheiten. Das kostet dich 12 Euro pro Stopp. Insgesamt zahlst du also 24 Euro für den Strom auf deiner Reise. (Die Rechnung nutzt fiktive Preise und Werte.)
+> Dein E-Auto hat einen Akku mit 60 Einheiten. Damit kommst du etwa 400 Kilometer weit. Du willst aber 800 Kilometer fahren. Also musst du zweimal voll laden. Du nutzt eine normale Säule mit 22 Kilowatt. Das Laden dauert dort etwa 45 Minuten. Der Strom kostet 0,25 € pro Einheit. Pro Ladung brauchst du 48 Einheiten. Das kostet dich 12 € pro Stopp. Insgesamt zahlst du also 24 € für den Strom auf deiner Reise. (Die Rechnung nutzt fiktive Preise und Werte.)
 
 > **Faustregel:**
-> Lade den Akku nie ganz voll oder ganz leer. 20 bis 80 Prozent sind ideal.
+> Lade den Akku nie ganz voll oder ganz leer. 20 bis 80 % sind ideal.
 
 ## Vertragsbedingungen prüfen – Fallen im Kleingedruckten
 
@@ -102,7 +102,7 @@ Viele Verträge haben Fallen. Diese merkst du erst bei der Abgabe. Vor allem das
 | Extra Pfand                 | Geld wird lange blockiert                       | Frag nach der Höhe und der Dauer             |
 
 > **Rechenbeispiel:**
-> Dein Vertrag erlaubt dir 300 Kilometer ohne Aufpreis. Du fährst aber 380 Kilometer weit. Die Firma verlangt 0,20 Euro für jeden extra Kilometer. Du hast also 80 Kilometer zu viel auf dem Tacho. Das kostet dich am Ende 16 Euro zusätzlich. (Diese Werte dienen nur zur Veranschaulichung.)
+> Dein Vertrag erlaubt dir 300 Kilometer ohne Aufpreis. Du fährst aber 380 Kilometer weit. Die Firma verlangt 0,20 € für jeden extra Kilometer. Du hast also 80 Kilometer zu viel auf dem Tacho. Das kostet dich am Ende 16 € zusätzlich. (Diese Werte dienen nur zur Veranschaulichung.)
 
 > **Faustregel:**
 > Ein Schutz ohne eigenen Anteil ist im Ausland oft sicherer.
@@ -121,7 +121,7 @@ Fahr sparsam und schone den Akku. Das senkt die Kosten für den Strom. So hält 
 | Voll laden vor dem Start          | Du musst seltener teuer schnell laden           |
 
 > **Rechenbeispiel:**
-> Du fährst 800 Kilometer weit. Normal braucht der Wagen 15 Einheiten auf 100 Kilometer. Durch sanftes Fahren sinkt der Wert um 5 Prozent. Du brauchst dann nur noch 14,25 Einheiten. Dein Bedarf sinkt von 120 auf 114 Einheiten. Bei einem Preis von 0,30 Euro sparst du 1,80 Euro. Das klingt wenig, summiert sich aber bei langen Reisen. (Die Zahlen sind nur Beispiele.)
+> Du fährst 800 Kilometer weit. Normal braucht der Wagen 15 Einheiten auf 100 Kilometer. Durch sanftes Fahren sinkt der Wert um 5 %. Du brauchst dann nur noch 14,25 Einheiten. Dein Bedarf sinkt von 120 auf 114 Einheiten. Bei einem Preis von 0,30 € sparst du 1,80 €. Das klingt wenig, summiert sich aber bei langen Reisen. (Die Zahlen sind nur Beispiele.)
 
 > **Faustregel:**
 > Wer langsamer fährt, kommt mit dem E-Auto oft schneller an. Du musst seltener laden.
@@ -139,7 +139,7 @@ Kleine Fehler kosten oft viel Geld. Wer nicht aufpasst, zahlt am Ende drauf. Du 
 | Doppelter Schutz                 | Du zahlst für Schutz, den du schon hast         | Prüfe deine private Haftpflicht vorher       |
 
 > **Rechenbeispiel:**
-> Du planst eine Fahrt von 800 Kilometern. Dein Vertrag erlaubt aber nur 300 Kilometer ohne Aufpreis. Du fährst also 500 Kilometer zu viel. Der Vermieter verlangt 0,20 Euro für jeden extra Kilometer. Das kostet dich am Ende 100 Euro zusätzlich. Dazu kommen Kosten für schnelles Laden an der Autobahn. Zwei Ladungen mit je 30 Kilowattstunden kosten 0,45 Euro pro Einheit. Das macht 27 Euro für den Strom. Deine Fehler kosten dich also insgesamt 127 Euro. (Die Rechnung nutzt angenommene Preise.)
+> Du planst eine Fahrt von 800 Kilometern. Dein Vertrag erlaubt aber nur 300 Kilometer ohne Aufpreis. Du fährst also 500 Kilometer zu viel. Der Vermieter verlangt 0,20 € für jeden extra Kilometer. Das kostet dich am Ende 100 € zusätzlich. Dazu kommen Kosten für schnelles Laden an der Autobahn. Zwei Ladungen mit je 30 Kilowattstunden kosten 0,45 € pro Einheit. Das macht 27 € für den Strom. Deine Fehler kosten dich also insgesamt 127 €. (Die Rechnung nutzt angenommene Preise.)
 
 > **Faustregel:**
 > Gib den Wagen immer so voll ab, wie du ihn bekommen hast.
