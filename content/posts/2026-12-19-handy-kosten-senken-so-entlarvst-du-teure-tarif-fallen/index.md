@@ -2,9 +2,9 @@
 title: "Handy-Kosten senken: So entlarvst du teure Tarif-Fallen"
 description: Suchst du neue Tarife für dein Handy? Ich zeige dir, wie du echte Schnäppchen von Lockangeboten unterscheidest und dauerhaft Fixkosten sparst.
 kurzantwort: Prüfe deinen realen Datenverbrauch der letzten Abrechnungszeiträume in den Einstellungen deines Geräts. Trenne den Kauf von Hardware strikt von deinem Mobilfunkvertrag, um die volle Kostenkontrolle zu behalten.
-date: 2026-12-19T14:36:47Z
-draft: true
-reserve: true
+date: 2026-12-23T14:52:54Z
+draft: false
+reserve_published: 2026-12-23
 tags: ["DSL-Vergleich", "Internet und Mobilfunk", "WLAN verbessern", "DNS und Netzsicherheit"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"

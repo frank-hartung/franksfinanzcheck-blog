@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedBy": "scripts/lcp_image_optimizer.py",
-  "generatedAt": "2026-12-23T07:17:05+00:00",
+  "generatedAt": "2026-12-23T14:55:01+00:00",
   "strategy": {
     "preloadFormat": "avif",
     "widths": [
@@ -862,22 +862,6 @@
       "fetchpriority": "high",
       "decoding": "async"
     },
-    "/posts/2026-10-05-die-50-30-20-regel-einfach-erklaert/": {
-      "image": "images/covers/2026-10-05-die-50-30-20-regel-einfach-erklaert.jpg",
-      "type": "single",
-      "reason": "Artikel-Cover oberhalb des Falzes",
-      "sizes": "(min-width: 768px) 720px, 100vw",
-      "widths": [
-        360,
-        480,
-        620,
-        720
-      ],
-      "format": "avif",
-      "loading": "eager",
-      "fetchpriority": "high",
-      "decoding": "async"
-    },
     "/posts/2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen/": {
       "image": "images/covers/2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen.jpg",
       "type": "single",
@@ -1520,6 +1504,22 @@
     },
     "/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/": {
       "image": "images/covers/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich.jpg",
+      "type": "single",
+      "reason": "Artikel-Cover oberhalb des Falzes",
+      "sizes": "(min-width: 768px) 720px, 100vw",
+      "widths": [
+        360,
+        480,
+        620,
+        720
+      ],
+      "format": "avif",
+      "loading": "eager",
+      "fetchpriority": "high",
+      "decoding": "async"
+    },
+    "/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/": {
+      "image": "images/covers/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen.jpg",
       "type": "single",
       "reason": "Artikel-Cover oberhalb des Falzes",
       "sizes": "(min-width: 768px) 720px, 100vw",
