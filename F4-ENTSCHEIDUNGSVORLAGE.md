@@ -8,7 +8,7 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**173 offene Live-Befunde auf 48 Artikeln.** Für **56** gibt es frühere Entscheidungen zu diesem Befund;
+**154 offene Live-Befunde auf 47 Artikeln.** Für **37** gibt es frühere Entscheidungen zu diesem Befund;
 die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **117** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
@@ -977,37 +977,11 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor`
 
-- Offene Live-Befunde: **7**
+- Offene Live-Befunde: **1**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `4f72f4588ad6b244e421` | praezision | 2026-12-07 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag meist über den Vermieter oder die Eigentümer. |
-| `5e1be48085014a836807` | luecke | 2026-12-19 · 5. Entscheidung | nicht mehr im Text: 11,93 Cent | Der angegebene BDEW‑Durchschnittspreis von 11,93 Cent/kWh für 2026 wird nicht belegt. |
 | `6fdf31c3b68b6122bd0d` | praezision | 2026-12-07 · 4. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die pauschale Formulierung, dass bei zentraler Heizung der Vermieter oder die Eigentümergemeinschaft den Anbieter wäh… |
-| `ad92ffe623820d88fbed` | luecke | 2026-12-07 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Laut Bundesnetzagentur muss eine Preisänderung klar angekündigt und begründet sein. |
-| `ba5dce2d58340a2e130a` | luecke | 2026-12-07 · 1. Entscheidung | 18.000 kWh in Zeile 33 gekennzeichnet · 1 Cent in Zeile 33 gekennzeichnet · 180 € in Zeile 33 gekennzeichnet | Bei 18.000 kWh sind 1 Cent pro kWh bereits 180 € im Jahr; das ist ein Beispielwert. |
-| `c27c182c615bd7ca3b78` | luecke | 2026-12-07 · 4. Entscheidung | kein Wert genannt (Aussage/Präzision) | Der Artikel behauptet, dass laut Bundesnetzagentur Preisänderungen klar angekündigt und begründet sein müssen, liefer… |
-| `e1e40e9bbbdd109df86e` | luecke | 2026-12-07 · 5. Entscheidung | kein Wert genannt (Aussage/Präzision) | Es wird angegeben, dass bei einer Preisänderung in der Regel ein Sonderkündigungsrecht besteht, ohne dafür eine Quell… |
-
-### `4f72f4588ad6b244e421`
-
-**Befund:** Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag meist über den Vermieter oder die Eigentümer.
-
-**Frühere Entscheidung (2026-12-07):** KI-Autopilot
-
-> [erledigt] Der Artikel enthält die Aussage, dass der Gasvertrag bei einer Zentralheizung häufig über den Vermieter oder die Eigentümer läuft, und weist ausdrücklich darauf hin, dass dies nicht in jedem Fall zwingend ist. Damit ist die beanstandete Aussage bereits korrekt nuanciert und muss nicht korrigiert werden. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `5e1be48085014a836807`
-
-**Befund:** Der angegebene BDEW‑Durchschnittspreis von 11,93 Cent/kWh für 2026 wird nicht belegt.
-
-**Frühere Entscheidung (2026-12-19):** KI-Autopilot
-
-> [erledigt] Keiner der im Befund genannten Werte (11.93) steht im heutigen Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.
-
-- Im heutigen Text nicht mehr vorhanden: 11,93 Cent
 
 ### `6fdf31c3b68b6122bd0d`
 
@@ -1016,48 +990,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Frühere Entscheidung (2026-12-07):** KI-Autopilot
 
 > [korrigiert] Im Artikel wird mehrfach behauptet, dass bei einer Zentralheizung der Vermieter oder die Eigentümergemeinschaft den Gasanbieter wählt und ein Alleinwechsel nicht möglich sei. Diese Formulierungen stehen als Tatsachen im Text, sind jedoch pauschal und nicht belegt, weshalb sie abgeschwächt werden müssen. [KI-Autopilot (cloudflare); Text minimal korrigiert]
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `ad92ffe623820d88fbed`
-
-**Befund:** Laut Bundesnetzagentur muss eine Preisänderung klar angekündigt und begründet sein.
-
-**Frühere Entscheidung (2026-12-07):** KI-Autopilot
-
-> [erledigt] Der Artikel enthält die Aussage, dass laut Bundesnetzagentur eine Preisänderung klar angekündigt und begründet sein sollte, und kennzeichnet sie ausdrücklich als Modellwert; damit wird die beanstandete Behauptung nicht als faktische Vorgabe präsentiert. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `ba5dce2d58340a2e130a`
-
-**Befund:** Bei 18.000 kWh sind 1 Cent pro kWh bereits 180 € im Jahr; das ist ein Beispielwert.
-
-**Frühere Entscheidung (2026-12-07):** KI-Autopilot
-
-> [erledigt] Im Artikel steht die Aussage mit dem Hinweis „das ist ein Beispielwert“, sodass die Zahl als Beispiel gekennzeichnet ist und nicht als Marktfakt präsentiert wird. [KI-Autopilot (cloudflare); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]
-
-- Heute in Zeile 33: 18.000 kWh – gekennzeichnet („beispielwert“)
-- Heute in Zeile 33: 1 Cent – gekennzeichnet („beispielwert“)
-- Heute in Zeile 33: 180 € – gekennzeichnet („beispielwert“)
-
-### `c27c182c615bd7ca3b78`
-
-**Befund:** Der Artikel behauptet, dass laut Bundesnetzagentur Preisänderungen klar angekündigt und begründet sein müssen, liefert jedoch keinen Beleg dafür.
-
-**Frühere Entscheidung (2026-12-07):** KI-Autopilot
-
-> [korrigiert] Im Artikel steht die Aussage „Laut Bundesnetzagentur muss eine Preisänderung klar angekündigt und begründet sein“ als Tatsache, ohne einen Beleg zu nennen. Da die Behauptung nicht belegt ist, muss sie abgeschwächt oder als Beispiel gekennzeichnet werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `e1e40e9bbbdd109df86e`
-
-**Befund:** Es wird angegeben, dass bei einer Preisänderung in der Regel ein Sonderkündigungsrecht besteht, ohne dafür eine Quelle zu nennen.
-
-**Frühere Entscheidung (2026-12-07):** KI-Autopilot
-
-> [erledigt] Im Artikel wird das Sonderkündigungsrecht bei Preisänderungen genannt und dabei ausdrücklich auf die Bundesnetzagentur sowie § 41 Abs. 3 EnWG verwiesen, sodass eine Quelle angegeben ist. Die beanstandete Aussage ohne Quelle ist im Text nicht mehr vorhanden. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
@@ -1128,37 +1060,11 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp`
 
-- Offene Live-Befunde: **7**
+- Offene Live-Befunde: **1**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `33278b9e7942ebfdbbac` | luecke | 2026-12-10 · 3. Entscheidung | 14 Tage in Zeile 20 gekennzeichnet | Definition des Begriffs „Last Minute“ (maximal 14 Tage zwischen Buchung und Abreise) wird mit dem Deutschen Reiseverb… |
-| `6ad7358a9afcfef3babb` | praezision | 2026-12-09 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Angabe, dass Preisalarme keinen Tiefstpreis garantieren, wird nicht durch konkrete Zahlen oder Vergleichsstudien belegt. |
 | `74ebb28f8045ce060b8e` | luecke | **neu** | 50 % in Zeile 16 ohne Kennzeichnung | Keine Quelle für die Angabe, dass Nachlässe von bis zu 50 % nur Einzelfälle sind. |
-| `7c375a3e1a9bfab1468c` | luecke | 2026-12-09 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Hinweis auf § 651r BGB (Insolvenzsicherung bei Pauschalreisen) enthält keinen Verweis auf eine Rechtsquelle oder Verb… |
-| `b214cb80ab95948456fe` | luecke | 2026-12-10 · 2. Entscheidung | 14 Tage in Zeile 20 gekennzeichnet | Keine Quelle für die Definition von „Last Minute“ als maximal 14 Tage zwischen Buchung und Abreise. |
-| `ea11d36614fa115503b4` | luecke | 2026-12-09 · 2. Entscheidung | 50 % in Zeile 16 ohne Kennzeichnung | Behauptung, dass Nachlässe von bis zu 50 % nur Einzelfälle sind, wird ohne Quellenangabe präsentiert. |
-| `f7b1c869dd8e442eaf16` | praezision | 2026-12-10 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Aussage, dass der „beste Zeitpunkt zum Buchen“ ein Modellwert sei, bleibt vage und ohne messbare Daten oder Studien u… |
-
-### `33278b9e7942ebfdbbac`
-
-**Befund:** Definition des Begriffs „Last Minute“ (maximal 14 Tage zwischen Buchung und Abreise) wird mit dem Deutschen Reiseverband angegeben, jedoch fehlt ein Nachweis.
-
-**Frühere Entscheidung (2026-12-10):** KI-Autopilot
-
-> [erledigt] Im Artikel wird die Definition des Deutschen Reiseverbands als "höchstens 14 Tage zwischen Buchung und Abreise; das ist ein Modellwert" angegeben und als Beispielwert gekennzeichnet. Damit erfüllt der Text die Vorgabe, dass solche Zahlen als Modellwert gekennzeichnet sein müssen, sodass kein Nachweis als zwingend erforderlich gilt. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]
-
-- Heute in Zeile 20: 14 Tage – gekennzeichnet („modellwert“)
-
-### `6ad7358a9afcfef3babb`
-
-**Befund:** Angabe, dass Preisalarme keinen Tiefstpreis garantieren, wird nicht durch konkrete Zahlen oder Vergleichsstudien belegt.
-
-**Frühere Entscheidung (2026-12-09):** KI-Autopilot
-
-> [korrigiert] Der Artikel behauptet, dass Preisalarme keinen Tiefstpreis garantieren, ohne Zahlen oder Studien zu nennen. Die Aussage steht als Fakt im Text und muss abgeschwächt werden, um den fehlenden Nachweis zu berücksichtigen. [KI-Autopilot (cloudflare); Text minimal korrigiert]
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ### `74ebb28f8045ce060b8e`
 
@@ -1168,53 +1074,12 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 - Heute in Zeile 16: 50 % – **ohne** Kennzeichnung
 
-### `7c375a3e1a9bfab1468c`
-
-**Befund:** Hinweis auf § 651r BGB (Insolvenzsicherung bei Pauschalreisen) enthält keinen Verweis auf eine Rechtsquelle oder Verbraucherzentrale‑Information.
-
-**Frühere Entscheidung (2026-12-09):** KI-Autopilot
-
-> [erledigt] Im Artikel wird § 651r BGB mit einem Link zum Gesetzestext angegeben, sodass bereits ein Verweis auf die Rechtsquelle vorhanden ist. Der Befund, dass kein Verweis existiert, trifft nicht zu. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `b214cb80ab95948456fe`
-
-**Befund:** Keine Quelle für die Definition von „Last Minute“ als maximal 14 Tage zwischen Buchung und Abreise.
-
-**Frühere Entscheidung (2026-12-10):** KI-Autopilot
-
-> [erledigt] Im Artikel wird die Definition von „Last Minute“ mit dem Hinweis "Der Deutsche Reiseverband definiert ... höchstens 14 Tage ... das ist ein Modellwert. Das ZDF gibt diese Definition wieder." angegeben und ein ZDF‑Link als Quelle genannt. Damit liegt bereits eine Quellenangabe vor, sodass der Befund keine Korrektur erfordert. [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]
-
-- Heute in Zeile 20: 14 Tage – gekennzeichnet („modellwert“)
-
-### `ea11d36614fa115503b4`
-
-**Befund:** Behauptung, dass Nachlässe von bis zu 50 % nur Einzelfälle sind, wird ohne Quellenangabe präsentiert.
-
-**Frühere Entscheidung (2026-12-09):** KI-Autopilot
-
-> [erledigt] Im Artikel steht der Satz „Nachlässe von bis zu 50 % sind Einzelfälle, keine verlässliche Erwartung“ und direkt danach wird ein Link zu einer Quelle angegeben. Damit ist die Aussage belegt, sodass der Befund nicht zutrifft. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]
-
-- Heute in Zeile 16: 50 % – **ohne** Kennzeichnung
-
-### `f7b1c869dd8e442eaf16`
-
-**Befund:** Aussage, dass der „beste Zeitpunkt zum Buchen“ ein Modellwert sei, bleibt vage und ohne messbare Daten oder Studien untermauert.
-
-**Frühere Entscheidung (2026-12-10):** KI-Autopilot
-
-> [erledigt] Im Artikel wird der "beste Zeitpunkt zum Buchen" ausdrücklich als Modellwert bzw. Beispielwert gekennzeichnet (z. B. "zwei Wochen vor Abreise; das ist ein Modellwert"). Damit ist die Aussage bereits als nicht‑faktische Schätzung gekennzeichnet, sodass keine Korrektur nötig ist. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
 ## `2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig`
 
-- Offene Live-Befunde: **10**
+- Offene Live-Befunde: **9**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `04e40219cb4ff593b415` | praezision | 2026-12-07 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Angabe, dass Anbieter den Abschlag auf elf oder zwölf Raten verteilen, ist ohne Beleg ungenau, da die Ratenzahl v… |
 | `1779a7cc061ccc054a53` | praezision | 2026-12-07 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Superlativ, dass Grundversorgung „fast sicher im teuersten Tarif des Marktes“ liegt, ohne Messdaten. |
 | `1b56378df8e0324814ad` | luecke | 2026-12-07 · 1. Entscheidung | 6 % in Zeile 13 ohne Kennzeichnung | Keine Quelle belegt, dass ein Grad weniger Raumtemperatur rund 6 % Heizenergie spart. |
 | `2d01dc2629ad9c81f569` | luecke | 2026-12-14 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Aussage, dass die Grundversorgung fast immer der teuerste Tarif ist, wird nicht durch eine Quelle belegt. |
@@ -1224,16 +1089,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 | `799c93c89a10fc3cf267` | luecke | 2026-12-07 · 4. Entscheidung | kein Wert genannt (Aussage/Präzision) | Das Sonderkündigungsrecht bei Preiserhöhungen im Winter wird genannt, ohne regulatorische Grundlage zu nennen. |
 | `cd81b3d9001b04c0a4e1` | luecke | 2026-12-07 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Behauptung, der Grundtarif der Stadtwerke sei ausschließlich eine Notversorgung und nie ein Bestpreis, ist unbelegt. |
 | `cd9dc1437a57dc410aa6` | luecke | 2026-12-07 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Keine Quelle belegt, dass ein monatliches Zählerstand‑Ablesen ausreichend ist. |
-
-### `04e40219cb4ff593b415`
-
-**Befund:** Die Angabe, dass Anbieter den Abschlag auf elf oder zwölf Raten verteilen, ist ohne Beleg ungenau, da die Ratenzahl vertraglich variieren kann.
-
-**Frühere Entscheidung (2026-12-07):** KI-Autopilot
-
-> [korrigiert] Im Artikel steht, dass der Anbieter die Summe auf die im Vertrag vereinbarte Zahl von Raten (häufig elf oder zwölf) verteilt, ohne Quellenangabe. Diese Angabe bleibt als Tatsache erhalten und muss als Beispiel gekennzeichnet werden, um die Ungenauigkeit zu beheben. [KI-Autopilot (cloudflare); Text minimal korrigiert]
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ### `1779a7cc061ccc054a53`
 
@@ -1324,81 +1179,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 > [korrigiert] Im Artikel steht weiterhin die Aussage "Einmal im Monat reicht völlig aus..." als feste Empfehlung, ohne Hinweis, dass es sich um ein Beispiel oder Modellwert handelt. Deshalb muss die Formulierung abgeschwächt werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-## `2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage`
-
-- Offene Live-Befunde: **6**
-
-| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
-|---|---|---|---|---|
-| `0d3a66e46cf1582223b3` | luecke | 2026-12-10 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden) |
-| `1b5e7d775f46dd8c289b` | luecke | 2026-12-10 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt |
-| `58f03a64adaaf8125959` | praezision | 2026-12-10 · 5. Entscheidung | 0,4 % in Zeile 69 gekennzeichnet | Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis… |
-| `762d9fca4959597198f7` | praezision | 2026-12-10 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis |
-| `a7f5f01ef15a38839a0d` | praezision | 2026-12-10 · 5. Entscheidung | 10 % in Zeile 36 ohne Kennzeichnung · 14,9 % in Zeile 69 gekennzeichnet | Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preisstei… |
-| `bcc2bdf06220d5097133` | luecke | 2026-12-10 · 5. Entscheidung | 600 € in Zeile 69 gekennzeichnet · 2,8 % in Zeile 69 gekennzeichnet | Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle Teuerungsrate unberücksichtigt. Laut Statistis… |
-
-### `0d3a66e46cf1582223b3`
-
-**Befund:** Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)
-
-**Frühere Entscheidung (2026-12-10):** KI-Autopilot
-
-> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `1b5e7d775f46dd8c289b`
-
-**Befund:** Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt
-
-**Frühere Entscheidung (2026-12-10):** KI-Autopilot
-
-> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `58f03a64adaaf8125959`
-
-**Befund:** Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich +0,4 % und damit deutlich unter der allgemeinen Inflation.
-
-**Frühere Entscheidung (2026-12-10):** KI-Autopilot
-
-> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
-
-- Heute in Zeile 69: 0,4 % – gekennzeichnet („modellrechnung“)
-
-### `762d9fca4959597198f7`
-
-**Befund:** Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis
-
-**Frühere Entscheidung (2026-12-10):** KI-Autopilot
-
-> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `a7f5f01ef15a38839a0d`
-
-**Befund:** Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten im Vergleich zum Vorjahr massiv verteuern kann.
-
-**Frühere Entscheidung (2026-12-10):** KI-Autopilot
-
-> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
-
-- Heute in Zeile 36: 10 % – **ohne** Kennzeichnung
-- Heute in Zeile 69: 14,9 % – gekennzeichnet („modellrechnung“)
-
-### `bcc2bdf06220d5097133`
-
-**Befund:** Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr fehlt.
-
-**Frühere Entscheidung (2026-12-10):** KI-Autopilot
-
-> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
-
-- Heute in Zeile 69: 600 € – gekennzeichnet („modellrechnung“)
-- Heute in Zeile 69: 2,8 % – gekennzeichnet („modellrechnung“)
 
 ## `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen`
 
@@ -2245,25 +2025,12 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9d67a5e6bd11212c7c1
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a7f69a854430d62a4a3e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7da9383cbc6a45e1a3ac --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden da7852bcca291061c39b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4f72f4588ad6b244e421 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5e1be48085014a836807 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6fdf31c3b68b6122bd0d --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ad92ffe623820d88fbed --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ba5dce2d58340a2e130a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden c27c182c615bd7ca3b78 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden e1e40e9bbbdd109df86e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cbc90c8599328f2fab9b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 68afba3e6a16a364ce45 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden dc5ff05c5dda79d01373 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 780af701a2eaa465d46a --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 33278b9e7942ebfdbbac --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6ad7358a9afcfef3babb --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 74ebb28f8045ce060b8e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7c375a3e1a9bfab1468c --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b214cb80ab95948456fe --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ea11d36614fa115503b4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden f7b1c869dd8e442eaf16 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 04e40219cb4ff593b415 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1779a7cc061ccc054a53 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1b56378df8e0324814ad --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2d01dc2629ad9c81f569 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -2273,12 +2040,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 753d85e326de7fc00df
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 799c93c89a10fc3cf267 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cd81b3d9001b04c0a4e1 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cd9dc1437a57dc410aa6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0d3a66e46cf1582223b3 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1b5e7d775f46dd8c289b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 58f03a64adaaf8125959 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 762d9fca4959597198f7 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden a7f5f01ef15a38839a0d --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden bcc2bdf06220d5097133 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a67440a0785b3016ff83 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c92de62eaad3f27928c1 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 25d6b9a720f981e8e9df --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"

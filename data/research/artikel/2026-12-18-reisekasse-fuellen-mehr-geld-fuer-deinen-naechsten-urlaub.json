@@ -1,16 +1,16 @@
 {
   "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
   "titel": "Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub",
-  "erzeugt": "2026-12-22 12:01 UTC",
+  "erzeugt": "2026-12-23 11:48 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 4 Tagen (Intervall 30 Tage)",
-    "alter_tage": 4,
+    "grund": "frisch geprüft vor 5 Tagen (Intervall 30 Tage)",
+    "alter_tage": 5,
     "intervall": 30,
     "frist": "2027-01-17",
-    "restlaufzeit": 26
+    "restlaufzeit": 25
   },
   "geo": {
     "punkte": 5,
@@ -82,9 +82,28 @@
       "zitierbar": false
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt.",
+      "stelle": "Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird.",
+      "stelle": "Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+    },
+    {
+      "typ": "luecke",
+      "text": "Ein Vergleich lohnt sich hier fast immer.",
+      "stelle": "Ein Vergleich lohnt sich hier fast immer.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+    }
+  ],
   "fehler": [],
   "fassung_sha256": "b5514a2b5a95991db1fd2134a79c1b0f22d5a18561c489240db2e72c9f2591d9",
   "text_sha256": "07be8750839c51097ffc4072b8de949c710a2a6184acd8027d63e4faff96b3f5",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
 }

@@ -44,7 +44,7 @@ quellen:
     url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-so-behalten-sie-ihre-ausgaben-im-blick-10496"
     herausgeber: "Verbraucherzentrale"
     datum: "2026-11-30"
-faktencheck: 2026-12-19
+faktencheck: 2026-12-23
 ---
 
 Notgroschen höhe im Check: Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) geht am Montag kaputt. Am Dienstag macht der Auspuff deines Autos laute Geräusche. Solche Momente kosten Nerven und viel Geld. Ohne einen Plan nutzt du nun den teuren Dispo.
@@ -104,7 +104,7 @@ Es trennt den Notgroschen klar vom täglichen Konsum. Du kommst innerhalb von ei
 
 Gleichzeitig nutzt du die aktuellen **tagesgeld Zinsen**. Auch wenn die Zinsen sich ändern, ist jeder Euro Ertrag gut. Auf dem Gehaltskonto bekommst du meist gar nichts.
 
-**Falls du ein Angebot prüfen möchtest:** Beim [Tagesgeldangebot der C24 Bank (Affiliate-Link)](/go/tagesgeld/) gelten die Konditionen direkt vor dem Abschluss. Achte bei der Auswahl deines Kontos immer auf den Schutz der Einlagen. In der EU ist dein Guthaben bis zu einer festen Grenze gesetzlich sicher.
+**Falls du ein Angebot prüfen möchtest:** Beim [Tagesgeldangebot der C24 Bank (Affiliate-Link)](/go/tagesgeld/) gelten die Konditionen direkt vor dem Abschluss. Achte bei der Auswahl deines Kontos immer auf den Schutz der Einlagen. In der EU ist dein Guthaben bis zu einer gewissen Grenze gesetzlich gesichert; das ist ein Modellwert.
 
 Das ist für einen Baustein der Sicherheit sehr wichtig. Stecke dieses Geld nicht in Aktien oder Fonds. Diese Anlagen sind für den Aufbau von Vermögen über viele Jahre gedacht. Bei einem Notfall willst du keine Anteile mit Verlust verkaufen müssen.
 
@@ -195,7 +195,7 @@ Wähle niemals ein Produkt mit Risiko, nur weil die Rendite dort höher ist. Dei
 ## Häufige Fragen
 
 ### Muss ich den Notgroschen versteuern?
-Zinsen auf deinem Konto unterliegen der Steuer auf Kapitalerträge; es gibt jedoch einen Freibetrag für Sparer (dies ist ein Modellwert). Bis zu einer festen Summe pro Jahr bleiben Erträge für Singles und Paare steuerfrei. Dies ist eine Annahme nach dem aktuellen Recht für Steuern. Du solltest deiner Bank einen Auftrag zur Freistellung geben. So führt die Bank die Steuer nicht automatisch ab.
+Zinsen auf deinem Konto unterliegen der Steuer auf Kapitalerträge; ein möglicher Freibetrag für Sparer wird häufig genannt (dies ist ein Modellwert). Die konkrete Höhe kann variieren. Dies ist eine Annahme nach dem aktuellen Recht für Steuern. Du solltest deiner Bank einen Auftrag zur Freistellung geben. So führt die Bank die Steuer nicht automatisch ab.
 
 ### Was mache ich, wenn ich den Notgroschen anbrechen muss?
 Keine Panik, genau dafür ist das Geld da. Wenn das Auto in die Werkstatt muss, nutze den Puffer. Wichtig ist nur der Plan für die Zeit danach. Sobald die Krise vorbei ist, musst du das Loch wieder füllen. Setze andere Ziele beim Sparen kurz aus. Die **notgroschen Höhe** sollte schnell wieder den alten Stand erreichen.

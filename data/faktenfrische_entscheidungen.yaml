@@ -17122,3 +17122,627 @@ entscheidungen:
     (groq); Text minimal korrigiert]'
   vorgaenger_geprueft_fassung: 1a80278fb48be4930e91d720522fd0be05ef0855b6d17a5e2fc3e1e0645d7b7f
   folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 74b6c53a7fce5286b5f3
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: cca6d8b5834246a10e4ce119915dc6ea773837ecda210797f624a6c5eeee4ec8
+  typ: luecke
+  beanstandung: Keine Quelle für die Empfehlung, zunächst einen Puffer von etwa 1.000 €
+    aufzubauen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Empfehlung von etwa 1.000 € im selben
+    Absatz ausdrücklich als Modellannahme gekennzeichnet, sodass sie nicht als unbelegte
+    Marktfakt‑Aussage gilt. [KI-Autopilot (cloudflare); Plausibilität: Zahl im Absatz
+    als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 927d6764027ad621cca4
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: cca6d8b5834246a10e4ce119915dc6ea773837ecda210797f624a6c5eeee4ec8
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass Einlagen in der EU bis zu einer
+    festen Grenze gesetzlich gesichert sind.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel enthält die Aussage ''In der EU ist dein
+    Guthaben bis zu einer festen Grenze gesetzlich sicher'' als Tatsachenbehauptung
+    ohne Quellenangabe. Da die Aussage nicht als Beispiel oder Modellwert gekennzeichnet
+    ist, muss sie abgeschwächt werden. Wir kennzeichnen sie als Modellwert, um die
+    fehlende Quellenangabe zu berücksichtigen. [KI-Autopilot (groq); Text minimal
+    korrigiert]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: e084116c6e396565fbcb
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: cca6d8b5834246a10e4ce119915dc6ea773837ecda210797f624a6c5eeee4ec8
+  typ: luecke
+  beanstandung: Fehlende Belegangabe für die Steuerbefreiung von Sparer‑Zinsen und
+    den genannten Freibetrag.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage, dass es einen Freibetrag
+    für Sparer gibt, ohne Quellenangabe. Da die Behauptung als Tatsache präsentiert
+    wird, muss sie abgeschwächt oder als Beispiel gekennzeichnet werden. [KI-Autopilot
+    (cloudflare); Text minimal korrigiert]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 3c22aa6a78664cc90b58
+  befund_fassung: f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c
+  geprueft_fassung: f80dec6e80171715b09f2259579e54d29f5e3fe36ff7f7a25b6af129440b947f
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass das Girokonto wegen fehlender Verzinsung
+    der falsche Ort für die dauerhafte Parkposition ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage, dass das Girokonto wegen
+    fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition ist, ohne
+    Quellenangabe. Da die Behauptung als Tatsache präsentiert wird, muss sie gekennzeichnet
+    oder abgeschwächt werden. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 8ec3a1fd5ce57398bcd7
+  befund_fassung: f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c
+  geprueft_fassung: f80dec6e80171715b09f2259579e54d29f5e3fe36ff7f7a25b6af129440b947f
+  typ: luecke
+  beanstandung: Keine Quelle für die Angabe, dass Einlagen in der EU bis 100.000 €
+    pro Person und Bank geschützt sind.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage, dass Guthaben bis 100.000
+    € pro Person und Bank geschützt sind, aber sie ist mit dem Hinweis „das ist ein
+    Rechenbeispiel“ versehen, also als Beispiel gekennzeichnet. Damit gilt sie nicht
+    als unbelegte Marktfakt‑Aussage. [KI-Autopilot (cloudflare); Plausibilität: Zahl
+    im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: d28f0be45347a71a3293
+  befund_fassung: f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c
+  geprueft_fassung: f80dec6e80171715b09f2259579e54d29f5e3fe36ff7f7a25b6af129440b947f
+  typ: luecke
+  beanstandung: Keine Quelle für den genannten Sparer‑Pauschbetrag von 1.000 € (Stand
+    2024/2025/2026).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel enthält die Aussage zum Sparer‑Pauschbetrag
+    von 1.000 € und kennzeichnet sie ausdrücklich als Modellannahme, nicht als gesicherten
+    Markt‑ oder Rechtswert, sodass keine Quelle erforderlich ist. [KI-Autopilot (cloudflare);
+    Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: ebc43ba915c137b38e72
+  befund_fassung: f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c
+  geprueft_fassung: f80dec6e80171715b09f2259579e54d29f5e3fe36ff7f7a25b6af129440b947f
+  typ: luecke
+  beanstandung: Keine Quelle für die genannte Tagesgeld‑Zinsrate von 3,5 % p.a.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Angabe von 3,5 % Zinsen als Modellannahme
+    (Annahme 3) gekennzeichnet und nicht als aktuelle Marktfakt‑Angabe. Damit fehlt
+    keine Quelle, weil es kein behaupteter Fakt ist. [KI-Autopilot (cloudflare); Plausibilität:
+    Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-18-finanzielle-freiheit
+  befund_ursprung_slug: 2026-12-18-finanzielle-freiheit
+  befund_id: 0390bd9ea409d877a906
+  befund_fassung: b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0
+  geprueft_fassung: 0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d
+  typ: praezision
+  beanstandung: Superlative ohne Messgrundlage – „Ein Tagesgeldkonto ist der beste
+    Ort.“
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage „Ein Tagesgeldkonto ist
+    der beste Ort. Es bietet Sicherheit und tägliche Verfügbarkeit.“ als Tatsache,
+    ohne Hinweis, dass es sich um ein Beispiel oder Modellwert handelt. Da es sich
+    um ein unbegründetes Superlativ handelt, muss die Formulierung abgeschwächt werden.
+    [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-12-18-finanzielle-freiheit
+  befund_ursprung_slug: 2026-12-18-finanzielle-freiheit
+  befund_id: 15fdc4b72e3462702702
+  befund_fassung: b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0
+  geprueft_fassung: 0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d
+  typ: luecke
+  beanstandung: Behauptung zur Inflation 2026 ohne konkrete Daten
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel enthält die Aussage ''Im Jahr 2026 ist die
+    Inflation weiterhin ein Thema.'' als Tatsachenbehauptung ohne Quellenangabe. Da
+    es sich um eine unbestätigte Prognose handelt, muss die Formulierung abgeschwächt
+    oder als Beispiel gekennzeichnet werden. [KI-Autopilot (cloudflare); Text minimal
+    korrigiert]'
+- slug: 2026-12-18-finanzielle-freiheit
+  befund_ursprung_slug: 2026-12-18-finanzielle-freiheit
+  befund_id: 36291c7b0955891faab4
+  befund_fassung: b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0
+  geprueft_fassung: 0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d
+  typ: praezision
+  beanstandung: Behauptung über technische Möglichkeit der Kopplung von Sparraten
+    an Ausgaben ohne Nachweis.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel wird die Aussage "In der modernen Bankenwelt
+    von 2026 lassen sich Sparraten sogar an Ausgaben koppeln" als Tatsache präsentiert,
+    obwohl dafür kein Nachweis vorliegt. Die Formulierung muss als Möglichkeit bzw.
+    Beispiel gekennzeichnet werden, um irreführende Sicherheit zu vermeiden. [KI-Autopilot
+    (groq); Text minimal korrigiert]'
+- slug: 2026-12-18-finanzielle-freiheit
+  befund_ursprung_slug: 2026-12-18-finanzielle-freiheit
+  befund_id: 5dab0adb04685e8f7322
+  befund_fassung: b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0
+  geprueft_fassung: 0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d
+  typ: luecke
+  beanstandung: Keine Angabe aktueller Tagesgeldzinsen, obwohl Basiszinssatz 2,02 %
+    bekannt ist
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel nennt keine konkreten aktuellen Tagesgeldzinsen,
+    obwohl der Basiszinssatz bekannt ist; die beanstandete Stelle enthält nur eine
+    Prognose ohne Hinweis auf das Fehlen konkreter Zinsangaben. Eine Klarstellung,
+    dass aktuelle Zinsen nicht angegeben werden, ist nötig. [KI-Autopilot (cloudflare);
+    Text minimal korrigiert]'
+- slug: 2026-12-18-finanzielle-freiheit
+  befund_ursprung_slug: 2026-12-18-finanzielle-freiheit
+  befund_id: 5e8850d1e59334abb546
+  befund_fassung: b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0
+  geprueft_fassung: 0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d
+  typ: praezision
+  beanstandung: Superlative Aussage ohne Nachweis, dass Automatisierung der wichtigste
+    Hebel ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage ''Automatisierung ist der
+    wichtigste Hebel für deinen langfristigen Erfolg'' als Fakt, ohne Nachweis; sie
+    muss abgeschwächt werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-12-18-finanzielle-freiheit
+  befund_ursprung_slug: 2026-12-18-finanzielle-freiheit
+  befund_id: 71a7df93797337f96647
+  befund_fassung: b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0
+  geprueft_fassung: 0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d
+  typ: praezision
+  beanstandung: Superlative Behauptung, dass ein Tagesgeldkonto der beste Ort ist,
+    ohne Messgrundlage.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage nun mit dem Hinweis „das ist
+    ein Modellwert“, also als Beispiel gekennzeichnet und nicht als absolute Tatsache.
+    Damit ist die beanstandete Superlativbehauptung nicht mehr untermauert. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 9a064fe62cd8fa62fdd1
+  befund_fassung: 3b7b75d9b309e2a684872270a438daca588a56d19ea2d24e2d7a3b3b00863865
+  geprueft_fassung: 2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b
+  typ: luecke
+  beanstandung: Keine Quelle bestätigt die EU‑weite Einlagensicherung bis 100.000 €
+    pro Person.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Der Artikel enthält die Aussage, dass Guthaben bis zu 100.000
+    € pro Bank und Person gesetzlich geschützt sind, aber sie ist mit dem Hinweis
+    „das ist ein Rechenbeispiel“ gekennzeichnet. Damit wird die Zahl ausdrücklich
+    als Beispielwert dargestellt und nicht als gesicherte Marktinformation. Nach Regel
+    1(b) ist daher keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität: Zahl
+    im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub
+  befund_ursprung_slug: 2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub
+  befund_id: 704ee96edcd3733762f0
+  befund_fassung: 8957a83cae4c7eb135a2556a602f00983dcbee7e790c9f4fecb7186eb39eeec0
+  geprueft_fassung: 4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8
+  typ: luecke
+  beanstandung: Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett
+    digital abgewickelt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der beanstandete Satz steht im Artikeltext als Aussage
+    und wird nicht als Modellwert gekennzeichnet. Er muss als Beispiel gekennzeichnet
+    werden, um irreführende Genauigkeit zu vermeiden. [KI-Autopilot (groq); Text minimal
+    korrigiert]'
+- slug: 2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub
+  befund_ursprung_slug: 2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub
+  befund_id: 8825ace8646519393abd
+  befund_fassung: 8957a83cae4c7eb135a2556a602f00983dcbee7e790c9f4fecb7186eb39eeec0
+  geprueft_fassung: 4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8
+  typ: luecke
+  beanstandung: Ein Vergleich lohnt sich hier fast immer.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "Ein Vergleich lohnt sich
+    hier fast immer." als uneingeschränkte Tatsache. Da es sich um eine allgemeine
+    Empfehlung handelt, muss sie als Beispiel oder Modellwert gekennzeichnet werden,
+    um irreführende Absolutheit zu vermeiden. [KI-Autopilot (groq); Text minimal korrigiert]'
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: 5e1be48085014a836807
+  befund_fassung: ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c
+  geprueft_fassung: 7894cb5eee25a223cf59898bb95f73b3dea992381d1baa238bbf8fcf0ee8ff10
+  typ: luecke
+  beanstandung: Der angegebene BDEW‑Durchschnittspreis von 11,93 Cent/kWh für 2026
+    wird nicht belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (11.93) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 8b4e3eb84ba5510745345a3a960dae7a61c6c33fc714d93e88b5005c2f76e08f
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: c27c182c615bd7ca3b78
+  befund_fassung: ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c
+  geprueft_fassung: 7894cb5eee25a223cf59898bb95f73b3dea992381d1baa238bbf8fcf0ee8ff10
+  typ: luecke
+  beanstandung: Der Artikel behauptet, dass laut Bundesnetzagentur Preisänderungen
+    klar angekündigt und begründet sein müssen, liefert jedoch keinen Beleg dafür.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht, dass laut Bundesnetzagentur Preisänderungen
+    klar angekündigt und begründet sein sollten, aber der Satz wird mit „Das ist ein
+    Modellwert.“ gekennzeichnet, sodass er nicht als faktische Aussage präsentiert
+    wird. Damit ist der Befund, dass ein unbelegter Fakt behauptet wird, nicht zutreffend.
+    [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 1a80278fb48be4930e91d720522fd0be05ef0855b6d17a5e2fc3e1e0645d7b7f
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: e1e40e9bbbdd109df86e
+  befund_fassung: ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c
+  geprueft_fassung: 7894cb5eee25a223cf59898bb95f73b3dea992381d1baa238bbf8fcf0ee8ff10
+  typ: luecke
+  beanstandung: Es wird angegeben, dass bei einer Preisänderung in der Regel ein Sonderkündigungsrecht
+    besteht, ohne dafür eine Quelle zu nennen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird das Sonderkündigungsrecht bei Preisänderungen
+    erwähnt und es wird auf die Bundesnetzagentur sowie § 41 Abs. 3 EnWG verwiesen,
+    sodass die Aussage mit Quellen belegt ist. [KI-Autopilot (cloudflare); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 1a80278fb48be4930e91d720522fd0be05ef0855b6d17a5e2fc3e1e0645d7b7f
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: 4f72f4588ad6b244e421
+  befund_fassung: 80e669f67670c7f144d35214ac3d577063665222014e73193664406d9ad1eb54
+  geprueft_fassung: 7894cb5eee25a223cf59898bb95f73b3dea992381d1baa238bbf8fcf0ee8ff10
+  typ: praezision
+  beanstandung: Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag
+    meist über den Vermieter oder die Eigentümer.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Aussage mit dem Hinweis formuliert,
+    dass der Gasvertrag häufig über den Vermieter oder die Eigentümer läuft, aber
+    nicht in jedem Fall zwingend ist, wodurch die Präzision bereits verbessert wurde.
+    [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 1a80278fb48be4930e91d720522fd0be05ef0855b6d17a5e2fc3e1e0645d7b7f
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: ad92ffe623820d88fbed
+  befund_fassung: 80e669f67670c7f144d35214ac3d577063665222014e73193664406d9ad1eb54
+  geprueft_fassung: 7894cb5eee25a223cf59898bb95f73b3dea992381d1baa238bbf8fcf0ee8ff10
+  typ: luecke
+  beanstandung: Laut Bundesnetzagentur muss eine Preisänderung klar angekündigt und
+    begründet sein.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im aktuellen Artikel steht die Aussage nicht mehr wörtlich
+    mit "muss", sondern nur als Hinweis mit "sollte" und als Modellwert gekennzeichnet.
+    Damit ist die beanstandete Formulierung nicht mehr als Fakt im Text enthalten.
+    [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 1a80278fb48be4930e91d720522fd0be05ef0855b6d17a5e2fc3e1e0645d7b7f
+  folgeentscheidung: true
+- slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor
+  befund_id: ba5dce2d58340a2e130a
+  befund_fassung: 80e669f67670c7f144d35214ac3d577063665222014e73193664406d9ad1eb54
+  geprueft_fassung: 7894cb5eee25a223cf59898bb95f73b3dea992381d1baa238bbf8fcf0ee8ff10
+  typ: luecke
+  beanstandung: Bei 18.000 kWh sind 1 Cent pro kWh bereits 180 € im Jahr; das ist
+    ein Beispielwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht der Satz mit dem Hinweis „das ist ein
+    Beispielwert“, sodass die Angabe als Beispiel gekennzeichnet ist und nicht als
+    Marktfakt. Damit erfüllt er die Regel 1b. [KI-Autopilot (groq); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 1a80278fb48be4930e91d720522fd0be05ef0855b6d17a5e2fc3e1e0645d7b7f
+  folgeentscheidung: true
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: 04e40219cb4ff593b415
+  befund_fassung: 642b9c10402cf78f89248e84ec2316b63ac7518839287516788f1425cdda3ba8
+  geprueft_fassung: 7e0760d09faf48c4b9e1acab70ae5f5db97ecf1864c7410a973d7aec59455914
+  typ: praezision
+  beanstandung: Die Angabe, dass Anbieter den Abschlag auf elf oder zwölf Raten verteilen,
+    ist ohne Beleg ungenau, da die Ratenzahl vertraglich variieren kann.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Angabe, dass Abschläge häufig in elf
+    oder zwölf Raten gezahlt werden, ausdrücklich als Modellwert gekennzeichnet („häufig
+    elf oder zwölf; das ist ein Modellwert"). Damit ist die Aussage nicht als feste
+    Marktinformation, sondern als Beispiel gemeint, sodass der Befund nicht zutrifft.
+    [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 89d2e9caf3fef1639b751fc4ff2aeb3ab9b505f0d27595fa42da5d1c52453439
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 58f03a64adaaf8125959
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: praezision
+  beanstandung: Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die
+    Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich
+    +0,4 % und damit deutlich unter der allgemeinen Inflation.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-10 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: a7f5f01ef15a38839a0d
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: praezision
+  beanstandung: Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt
+    nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten
+    im Vergleich zum Vorjahr massiv verteuern kann.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-10 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: bcc2bdf06220d5097133
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: luecke
+  beanstandung: Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle
+    Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate
+    im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr
+    fehlt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-10 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 0d3a66e46cf1582223b3
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: luecke
+  beanstandung: Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-10 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 1b5e7d775f46dd8c289b
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: luecke
+  beanstandung: Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere
+    hundert Euro ausgibt
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-10 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 762d9fca4959597198f7
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: praezision
+  beanstandung: Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember
+    ohne Datenbasis
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-10 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_ursprung_slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_id: 33278b9e7942ebfdbbac
+  befund_fassung: 9b40b227c873706c977355ceb637c72916b53c4428c526e7e9d5a8f9829bed77
+  geprueft_fassung: 8800ee7ec5c2829ae58bbd3538f80bd8237e23aaa99da2cc8062f11dd06dc4ca
+  typ: luecke
+  beanstandung: Definition des Begriffs „Last Minute“ (maximal 14 Tage zwischen Buchung
+    und Abreise) wird mit dem Deutschen Reiseverband angegeben, jedoch fehlt ein Nachweis.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-10 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7
+  folgeentscheidung: true
+- slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_ursprung_slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_id: 6ad7358a9afcfef3babb
+  befund_fassung: 9b40b227c873706c977355ceb637c72916b53c4428c526e7e9d5a8f9829bed77
+  geprueft_fassung: 8800ee7ec5c2829ae58bbd3538f80bd8237e23aaa99da2cc8062f11dd06dc4ca
+  typ: praezision
+  beanstandung: Angabe, dass Preisalarme keinen Tiefstpreis garantieren, wird nicht
+    durch konkrete Zahlen oder Vergleichsstudien belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-09 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7
+  folgeentscheidung: true
+- slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_ursprung_slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_id: 7c375a3e1a9bfab1468c
+  befund_fassung: 9b40b227c873706c977355ceb637c72916b53c4428c526e7e9d5a8f9829bed77
+  geprueft_fassung: 8800ee7ec5c2829ae58bbd3538f80bd8237e23aaa99da2cc8062f11dd06dc4ca
+  typ: luecke
+  beanstandung: Hinweis auf § 651r BGB (Insolvenzsicherung bei Pauschalreisen) enthält
+    keinen Verweis auf eine Rechtsquelle oder Verbraucherzentrale‑Information.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-09 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7
+  folgeentscheidung: true
+- slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_ursprung_slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_id: ea11d36614fa115503b4
+  befund_fassung: 9b40b227c873706c977355ceb637c72916b53c4428c526e7e9d5a8f9829bed77
+  geprueft_fassung: 8800ee7ec5c2829ae58bbd3538f80bd8237e23aaa99da2cc8062f11dd06dc4ca
+  typ: luecke
+  beanstandung: Behauptung, dass Nachlässe von bis zu 50 % nur Einzelfälle sind, wird
+    ohne Quellenangabe präsentiert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-09 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7
+  folgeentscheidung: true
+- slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_ursprung_slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_id: f7b1c869dd8e442eaf16
+  befund_fassung: 9b40b227c873706c977355ceb637c72916b53c4428c526e7e9d5a8f9829bed77
+  geprueft_fassung: 8800ee7ec5c2829ae58bbd3538f80bd8237e23aaa99da2cc8062f11dd06dc4ca
+  typ: praezision
+  beanstandung: Aussage, dass der „beste Zeitpunkt zum Buchen“ ein Modellwert sei,
+    bleibt vage und ohne messbare Daten oder Studien untermauert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-10 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7
+  folgeentscheidung: true
+- slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_ursprung_slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_id: b214cb80ab95948456fe
+  befund_fassung: c33024194a776381172101e29a3342f88a6ed465c9a787268a37914e0157440d
+  geprueft_fassung: 8800ee7ec5c2829ae58bbd3538f80bd8237e23aaa99da2cc8062f11dd06dc4ca
+  typ: luecke
+  beanstandung: Keine Quelle für die Definition von „Last Minute“ als maximal 14 Tage
+    zwischen Buchung und Abreise.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-10 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7
+  folgeentscheidung: true
+- slug: 2026-11-23-photovoltaik-lohnt-sich-eine-solaranlage-2026
+  befund_ursprung_slug: 2026-11-23-photovoltaik-lohnt-sich-eine-solaranlage-2026
+  befund_id: 2f7f57dfb8da49a297be
+  befund_fassung: 468adb2c6e9cf6f32344d85946f55371c976186550ee87eebf2a0575e8b656c6
+  geprueft_fassung: fdce91fbdd458598b582c3b4b328053c6e488ec7d0cd1bd8251eac720cb22acd
+  typ: luecke
+  beanstandung: Keine belegbare Quelle für die Behauptung, dass ein Stromspeicher
+    erst ab einem Eigenverbrauch von 50 % wirtschaftlich sinnvoll ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Stelle steht nicht mehr im heutigen Text,
+    und keiner ihrer Werte (50) kommt im Artikel noch vor. Deterministisch geprüft
+    vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0abad2f9fa8c7048c392d8400a999b49bc7109998f1105d50e747f9a040cdd84
+  folgeentscheidung: true

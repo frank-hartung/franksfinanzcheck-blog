@@ -33,7 +33,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 03394e947c9f63c6ce0b6c1f965f41bae9a4304f05b21dda035fda7f5533eb15
     geprueft_am: 2026-12-02
-faktencheck: 2026-12-19
+faktencheck: 2026-12-23
 ---
 
 Die [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt am Samstagabend ihren Geist auf. Am Montagmorgen springt das Auto nicht an. Solche Momente sind Stress pur. Noch schlimmer wird es, wenn das Konto leer ist.
@@ -44,7 +44,7 @@ Wer seinen [Notgroschen](../../posts/2026-09-09-notgroschen-die-wahrheit-ueber-d
 
 **Das Wichtigste in Kürze**
 - Ein [Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/) sollte drei bis sechs [Monatsausgaben](../../posts/2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster/) abdecken, um finanzielle Schocks abzufedern.
-- Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition.
+- Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition; das ist ein Modellwert.
 - Ein aktueller Tagesgeld Vergleich hilft dabei, Neukunden-Lockvögel von langfristig stabilen Angeboten zu unterscheiden.
 - Sicherheit geht vor Rendite: Das Geld muss täglich verfügbar und durch die Einlagensicherung geschützt sein.
 

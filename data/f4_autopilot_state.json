@@ -28,6 +28,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-11"
   },
+  "1a911dc39982341fd624": {
+   "fassung": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-12-18-finanzielle-freiheit",
+   "versuche": 1,
+   "zuletzt": "2026-12-23"
+  },
   "1f37e5677a8457a62c7e": {
    "fassung": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
@@ -77,6 +84,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-08"
   },
+  "5a80aa736af64379ecc4": {
+   "fassung": "2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b",
+   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
+   "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+   "versuche": 1,
+   "zuletzt": "2026-12-23"
+  },
   "5c63bac8285f4680dae4": {
    "fassung": "a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
@@ -97,6 +111,20 @@
    "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
    "versuche": 1,
    "zuletzt": "2026-12-16"
+  },
+  "6ac0d7bd2b16ea6de598": {
+   "fassung": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
+   "grund": "Korrektur verworfen: Frontmatter-Felder verändert: ['Kurzantwort', 'kurzantwort']",
+   "slug": "2026-12-18-finanzielle-freiheit",
+   "versuche": 1,
+   "zuletzt": "2026-12-23"
+  },
+  "6fdf31c3b68b6122bd0d": {
+   "fassung": "7894cb5eee25a223cf59898bb95f73b3dea992381d1baa238bbf8fcf0ee8ff10",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
+   "versuche": 1,
+   "zuletzt": "2026-12-23"
   },
   "74ebb28f8045ce060b8e": {
    "fassung": "4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7",
@@ -231,6 +259,20 @@
    "versuche": 1,
    "zuletzt": "2026-12-21"
   },
+  "e2803b338e7fe105f250": {
+   "fassung": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
+   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
+   "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+   "versuche": 1,
+   "zuletzt": "2026-12-23"
+  },
+  "e5178dca2dfc0cc6a9ee": {
+   "fassung": "cca6d8b5834246a10e4ce119915dc6ea773837ecda210797f624a6c5eeee4ec8",
+   "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
+   "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+   "versuche": 1,
+   "zuletzt": "2026-12-23"
+  },
   "e7c56c7e5d7324a7324d": {
    "fassung": "1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
@@ -247,15 +289,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-22",
-  "artikel_geaendert": 1,
-  "erledigt": 0,
-  "geprueft": 569,
-  "korrigiert": 1,
-  "offen": 568,
-  "offen_nachher": 595,
-  "offen_vorher": 595,
-  "unklar": 0
+  "am": "2026-12-23",
+  "artikel_geaendert": 4,
+  "erledigt": 26,
+  "geprueft": 599,
+  "korrigiert": 10,
+  "offen": 557,
+  "offen_nachher": 615,
+  "offen_vorher": 625,
+  "unklar": 6
  },
  "schema": 1
 }
