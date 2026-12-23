@@ -203,7 +203,7 @@ Lass dein altes Konto noch zwei bis drei Monate offen; das ist eine Modellannahm
 
 ![Gliederung des Beitrags: Kostenloses Girokonto: Ein Konto ohne Gebühren finden](abbildung-ablauf.svg)
 
-*Abbildung: Gliederung zu „Kostenloses Girokonto: Ein Konto ohne Gebühren finden“ – 5 Stationen von „Was ein Girokonto wirklich teuer macht“ bis „Girocard oder Debitkarte – was brauchst du wirklich?“ (eigene Darstellung).*
+*Abbildung: Gliederung zu „Kostenloses Girokonto: Ein Konto ohne Gebühren finden“ – 5 Stationen von „Was ein Girokonto wirklich teuer macht“ bis „Girocard oder Debitkarte – was [brauchst du wirklich](../../posts/2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein/)?“ (eigene Darstellung).*
 
 
 ## Welche Extras ein gutes Konto 2026 haben darf
@@ -252,7 +252,7 @@ Ein Gratis-Konto ist kein Paket für alles. Schutz auf Reisen oder ein Platz in 
 
 Wichtig ist nur eines: Überweisen, Bezahlen und Abheben müssen ohne Zusatzkosten laufen. Alles Weitere bekommst du anderswo oft billiger.
 
-**Faustregel:** Vergleiche vor der Kontoeröffnung die Jahreskosten inklusive Abhebe-, Karten- und Überweisungsgebühren – ein kostenloses Konto ist nicht günstig, wenn jede Leistung extra kostet.
+**Faustregel:** Vergleiche vor der Kontoeröffnung die Jahreskosten inklusive Abhebe-, Karten- und Überweisungsgebühren – ein kostenloses Konto ist nicht [günstig](../../posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/), wenn jede Leistung extra kostet.
 
 ## Fazit: Kostenlos ist gut – wenn das Konto auch im Alltag kostenlos bleibt
 

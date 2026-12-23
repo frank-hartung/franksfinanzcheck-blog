@@ -88,7 +88,7 @@ Diese Lücken verbrauchen unnötig viel Energie.
 Das Abdichten ist eine effektive Sofortmaßnahme. –  
 Du brauchst dafür nur wenig Zeit und Material.  
 
-Das Thema gehört zum ersten Schritt des 4K‑Prüfpfads: **Kosten sehen**. Stoppe den unnötigen Verbrauch, bevor du über neue Tarife nachdenkst. Du bezahlst sonst für Wärme, die du gar nicht nutzt. Wer die **Zugluft stoppen** kann, steigert sofort seinen Wohnkomfort.
+Das Thema gehört zum ersten Schritt des 4K‑Prüfpfads: **Kosten sehen**. Stoppe den unnötigen Verbrauch, bevor du über neue [Tarife](../../posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/) nachdenkst. Du bezahlst sonst für Wärme, die du gar nicht nutzt. Wer die **Zugluft stoppen** kann, steigert sofort seinen Wohnkomfort.
 
 Die Raumtemperatur bleibt stabil. Das schont dein Portemonnaie und die Bausubstanz. In feuchten Ritzen bildet sich sonst schnell Schimmel. Trockene Rahmen halten deutlich länger.
 

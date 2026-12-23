@@ -203,7 +203,7 @@ Hier kannst du direkt mit dem Vergleich starten: [Gasanbieter wechseln](/go/gas/
 
 ## Warum ist das Fixkosten‑Cockpit so wichtig?
 
-Fixkosten sind wie kleine Lecks in einem Boot. Ein einzelnes Leck ist kaum ein Problem, doch viele kleine Lecks lassen das Boot sinken. Deine Energiekosten gehören häufig zu den größten Lecks.
+Fixkosten sind wie kleine Lecks in einem Boot. Ein einzelnes Leck ist kaum ein Problem, doch viele kleine Lecks lassen das Boot sinken. Deine [Energiekosten](../../posts/2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt/) gehören häufig zu den größten Lecks.
 
 Hast du sie im Griff, bleibt dir mehr Spielraum für andere Dinge. Das Fixkosten‑Cockpit bedeutet, dass du die Kontrolle übernimmst und nicht mehr passiver Zahler bist, sondern aktiver Manager deiner Finanzen.
 
@@ -215,7 +215,7 @@ Ein strukturierter Check deiner Verträge gibt dir ein gutes Gefühl. Du weißt,
 
 ## Heizkosten senken Winter: Zusätzliche Tipps für die Praxis
 
-Ein günstiger Tarif ist die halbe Miete. Die andere Hälfte ist dein Verhalten. Du kannst deine Heizkosten senken im Winter, indem du kleine [Änderungen](../../posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/) vornimmst.
+Ein günstiger Tarif ist die halbe Miete. Die andere Hälfte ist dein Verhalten. Du kannst deine [Heizkosten senken](../../posts/2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig/) im Winter, indem du kleine [Änderungen](../../posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/) vornimmst.
 
 In einer Beispielrechnung spart jede Grad weniger Raumtemperatur etwa 6 % Energie. Du musst nicht frieren; oft reicht es, selten genutzte Räume weniger stark zu beheizen.
 

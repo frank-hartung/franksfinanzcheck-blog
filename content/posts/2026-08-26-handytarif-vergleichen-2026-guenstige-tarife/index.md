@@ -107,7 +107,7 @@ Fällt dieser Vorteil weg, ist ein neuer Tarif nicht immer billiger. Umgekehrt l
 
 ### Zwei Karten, ein Haushalt: eine andere Rechnung
 
-Nehmen wir zwei einzelne Tarife zu je 12 € im Monat; das ist ein Rechenbeispiel. Im Vergleich steht ein Hauptvertrag für 18 € mit einer Zweitkarte für 8 €. Ohne Extras kosten zwei Einzelverträge 24 €, das Paket aber 26 € pro Monat.
+Nehmen wir zwei einzelne [Tarife](../../posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/) zu je 12 € im Monat; das ist ein Rechenbeispiel. Im Vergleich steht ein Hauptvertrag für 18 € mit einer Zweitkarte für 8 €. Ohne Extras kosten zwei Einzelverträge 24 €, das Paket aber 26 € pro Monat.
 
 Auf zwölf Monate sind das 288 € gegen 312 €; das ist ein Rechenbeispiel. Das Wort „Partnerkarte“ allein spart noch kein Geld.
 

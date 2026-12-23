@@ -228,7 +228,7 @@ Das ist schwierig. Wenn die Wollfasern einmal verfilzt sind, lassen sie sich kau
 Pilling ist eine natürliche Eigenschaft von Wollfasern. Du kannst die Knötchen vorsichtig mit einem speziellen Fusselrasierer entfernen. Danach sieht das Kleidungsstück oft wieder wie neu aus. Bei hochwertigen Stoffen kommen die Knötchen nach der ersten Entfernung oft gar nicht oder nur sehr schwach wieder.
 
 ### Lohnt sich der Gang zum Schneider für Secondhand-Funde?
-Ja, absolut. Wenn du einen Mantel aus reinem Kaschmir günstig findest, ist eine Änderung sinnvoll. 30 bis 50 € (Beispielrechnung) für das Kürzen der Ärmel sind gut investiertes Geld. Du erhältst ein maßgeschneidertes Kleidungsstück in Premium-Qualität. Das ist kluges **Kleidung sparen** mit Stil.
+Ja, absolut. Wenn du einen Mantel aus reinem Kaschmir [günstig](../../posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/) findest, ist eine Änderung sinnvoll. 30 bis 50 € (Beispielrechnung) für das Kürzen der Ärmel sind gut investiertes Geld. Du erhältst ein maßgeschneidertes Kleidungsstück in Premium-Qualität. Das ist kluges **Kleidung sparen** mit Stil.
 
 ---
 
