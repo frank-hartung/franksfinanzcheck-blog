@@ -6,7 +6,7 @@
 
 | Prio | Alter | URL | Grund | Aktion |
 |---|---|---|---|---|
-| P1 | 55 T. | `/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/` | Gecrawlt – zurzeit nicht indexiert | Wirkung prüfen: Änderung vom 2026-11-04 live – Indexierung erneut anfragen · überfällig seit 55 Tagen (SLA 30) |
+| P1 | 58 T. | `/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/` | Gecrawlt – zurzeit nicht indexiert | Wirkung prüfen: Änderung vom 2026-11-04 live – Indexierung erneut anfragen · überfällig seit 58 Tagen (SLA 30) |
 
 ### Beleg und Vorschlag je offener Zeile
 
