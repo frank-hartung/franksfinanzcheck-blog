@@ -1,6 +1,6 @@
 # Release-Bestand – Selbstheilung
 
-**Stand:** 2026-12-22T12:36:43Z · **Status:** nichts-zu-heilen
+**Stand:** 2026-12-23T12:13:08Z · **Status:** nichts-zu-heilen
 
 Die Scorecard misst; dieser Lauf heilt nur die sichere, deterministische Teilmenge.
 Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird vollständig zurückgerollt.
