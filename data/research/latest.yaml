@@ -1,5 +1,5 @@
-generated_at: '2026-12-22T10:46:12Z'
-day: '2026-12-22'
+generated_at: '2026-12-23T10:53:50Z'
+day: '2026-12-23'
 mode: deterministic
 teams:
   trending:
@@ -251,63 +251,60 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'Bargeldlos bezahlen im Ausland: Die besten Karten ohne Gebühren'
-    pillar: konto-karten
+  - topic: Die besten DSL-Tarife für Zuhause und unterwegs
+    pillar: internet-dsl
     signal: niche_hook
-    source: 'topics:Bargeldlos bezahlen im Ausland: Die besten Karten ohne Gebühren'
+    source: topics:Die besten DSL-Tarife für Zuhause und unterwegs
     score: 0.55
     keywords:
-    - Kreditkarte Ausland
-    - Auslandsgebühren vermeiden
-    - Reisekreditkarte
-  - topic: Energiekosten senken mit intelligenten Heizsystemen
-    pillar: strom-sparen
+    - DSL-Tarife
+    - Zuhause
+    - unterwegs
+  - topic: Finanzielle Unabhängigkeit mit einfachen Schritten
+    pillar: frugalismus
     signal: niche_hook
-    source: topics:Energiekosten senken mit intelligenten Heizsystemen
+    source: topics:Finanzielle Unabhängigkeit mit einfachen Schritten
     score: 0.55
     keywords:
-    - Energiekosten
-    - Heizsysteme
-    - Energiesparen
-  - topic: 'Fahrradversicherung fürs E-Bike: Lohnt sich der Schutz?'
+    - Finanzielle Unabhängigkeit
+    - Schritte
+    - Freiheit
+  - topic: 'Haustier im Alltag: Diese laufenden Ausgaben kommen dazu'
+    pillar: frugalismus
+    signal: niche_hook
+    source: 'topics:Haustier im Alltag: Diese laufenden Ausgaben kommen dazu'
+    score: 0.55
+    keywords:
+    - Haustier Kosten
+    - Tierarzt Rücklage
+    - Haustier Budget
+  - topic: 'Mietwagen für die Stadt: Kleine Autos im Vergleich'
+    pillar: mietwagen
+    signal: niche_hook
+    source: 'topics:Mietwagen für die Stadt: Kleine Autos im Vergleich'
+    score: 0.55
+    keywords:
+    - Mietwagen
+    - Stadtverkehr
+    - Kleine Autos
+  - topic: 'Reisekrankenversicherung: Wann sie sich wirklich lohnt'
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Fahrradversicherung fürs E-Bike: Lohnt sich der Schutz?'
+    source: 'topics:Reisekrankenversicherung: Wann sie sich wirklich lohnt'
     score: 0.55
     keywords:
-    - Fahrradversicherung
-    - E-Bike versichern
-    - Fahrraddiebstahl Schutz
-  - topic: 'Smart Home: Diese Geräte sparen wirklich Strom'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Smart Home: Diese Geräte sparen wirklich Strom'
-    score: 0.55
-    keywords:
-    - Smart Home
-    - Energie sparen
-    - Smarte Steckdosen
-  - topic: Wie du deine monatlichen Bankgebühren reduzieren kannst
-    pillar: konto-karten
-    signal: niche_hook
-    source: topics:Wie du deine monatlichen Bankgebühren reduzieren kannst
-    score: 0.55
-    keywords:
-    - Bankgebühren
-    - reduzieren
-    - Konto
-  - topic: 'Zahnzusatzversicherung ohne Wartezeit: Welche Tarife sofort leisten (und
-      wo der Haken liegt)'
+    - Reisekrankenversicherung
+    - Auslandskrankenversicherung
+    - Reiseschutz
+  - topic: 'Versicherungen im Vergleich: Was du wissen musst'
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Zahnzusatzversicherung ohne Wartezeit: Welche Tarife sofort leisten
-      (und wo der Haken liegt)'
+    source: 'topics:Versicherungen im Vergleich: Was du wissen musst'
     score: 0.55
     keywords:
-    - Zahnzusatzversicherung ohne Wartezeit
-    - Zahnersatz Kosten übernehmen
-    - Tarife Sofortleistung Haken
-    - Zahnarztkosten Versicherung
+    - Versicherungen
+    - Vergleich
+    - Wissenswertes
 live_web:
   enabled: false
   findings: []
