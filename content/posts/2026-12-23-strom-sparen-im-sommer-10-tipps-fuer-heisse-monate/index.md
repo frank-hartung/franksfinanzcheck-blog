@@ -6,7 +6,7 @@ draft: true
 tags: ["Heizkosten senken", "Gastarif wechseln", "Gasrechnung prüfen", "Stromkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
-keywords: ["Strom sparen Sommer", "Energiekosten", "Klimaanlage"]
+keywords: ["Strom sparen Sommer", "Energiekosten", "Klimaanlage", "Strom sparen im Sommer", "Frugalismus", "Geld sparen", "minimalistisch leben"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"
@@ -15,6 +15,19 @@ redaktionelle_pruefung:
   risikoklasse: "standard"
   status: "ausstehend"
   aenderungsgrund: "Erstentwurf – Risikoklasse bei der Redaktion vorgemerkt"
+pin_title: "Strom sparen im Sommer: 10 Tipps für heiße Monate"
+pin_description: "*Werbung | Strom sparen im Sommer: 10 Tipps für heiße Monate – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen… Mehr Spartipps auf FranksFinanzcheck! #strom #sparen #sommer"
+cover:
+  image: "images/covers/2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate.jpg"
+  alt: "Strom sparen im Sommer: 10 Tipps für heiße Monate"
+  caption: "Tipp von FranksFinanzcheck"
+  ki_pruefung:
+    digital_source_type: algorithmicMedia
+    variante: renderer-v3
+    verfahren: "generate_covers.py (Pillow, deterministisch)"
+    sha256: ecede0a6f37b0e00588b310f940535fd29de8008d852f475dc2934da026f89d0
+    geprueft_am: 2026-12-23
+
 ---
 
 Der Sommer ist da, die Sonne brennt und die Klimaanlage läuft auf Hochtouren. Viele Haushalte merken erst, wenn die Stromrechnung im Herbst eintrifft, wie hoch die Kosten im heißen Quartal waren. Du willst jetzt wissen, welche Maßnahmen sofort wirken und wie du die Energiekosten nachhaltig senken kannst – ohne teure Geräte zu kaufen oder auf Komfort zu verzichten.

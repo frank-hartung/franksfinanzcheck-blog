@@ -9,9 +9,9 @@ tags: ["DSL-Vergleich", "Internet und Mobilfunk", "WLAN verbessern", "DNS und Ne
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
 author: "Frank Hartung"
-keywords: ["Handy", "Tarife", "Günstig", "Handy-Kosten senken", "Handy-Kosten"]
+keywords: ["Handy-Kosten senken", "Handy-Kosten", "Handy Kosten senken", "Tarif-Fallen"]
 pin_title: "Handy-Kosten senken: So entlarvst du teure Tarif-Fallen"
-pin_description: "*Werbung | Suchst du neue Tarife für dein Handy? Ich zeige dir, wie du echte Schnäppchen von Lockangeboten unterscheidest und dauerhaft Fixkosten sparst. Mehr Spartipps auf FranksFinanzcheck! #handy #tarife #guenstig"
+pin_description: "*Werbung | Suchst du neue Tarife für dein Handy? Ich zeige dir, wie du echte Schnäppchen von Lockangeboten unterscheidest und dauerhaft Fixkosten sparst. Mehr Spartipps auf FranksFinanzcheck! #handykosten #senken #handy"
 ai_generated: true
 ai_provider: "Content-Engine v2"
 engine_level: "draft"

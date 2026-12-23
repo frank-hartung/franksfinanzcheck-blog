@@ -28,7 +28,7 @@
  },
  "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": {
   "title": "Preisgarantie Gas: So sicherst du günstige Tarife",
-  "ts": "2026-12-23T07:06:46+00:00",
+  "ts": "2026-12-23T15:41:01+00:00",
   "design": {
    "v": 3,
    "badge": "STROM & GAS SPAREN",
@@ -1729,7 +1729,7 @@
  },
  "2026-11-10-wlan-frust-loesen-so-findest-du-den-besten-router-standort": {
   "title": "Router-Standort: So findest du einen guten Platz",
-  "ts": "2026-12-16T18:47:49+00:00",
+  "ts": "2026-12-23T15:43:02+00:00",
   "design": {
    "v": 3,
    "badge": "INTERNET & DSL",
@@ -5297,6 +5297,15 @@
   "design": {
    "v": 3,
    "badge": "GÜNSTIG REISEN",
+   "savings": ""
+  }
+ },
+ "2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate": {
+  "title": "Strom sparen im Sommer: 10 Tipps für heiße Monate",
+  "ts": "2026-12-23T15:45:22+00:00",
+  "design": {
+   "v": 3,
+   "badge": "STROM & GAS SPAREN",
    "savings": ""
   }
  }

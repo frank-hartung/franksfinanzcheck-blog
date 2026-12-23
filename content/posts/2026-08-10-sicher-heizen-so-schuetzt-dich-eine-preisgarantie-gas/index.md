@@ -21,7 +21,7 @@ cover:
     geprueft_am: 2026-11-21
 kurzantwort: "Eine Preisgarantie gilt für die Preisbestandteile und den Zeitraum, die im Vertrag genannt sind. Die Verbraucherzentrale weist darauf hin, dass viele Garantien Netzentgelte, Steuern, Abgaben oder Umlagen ausnehmen; die Beschaffungskosten sind nach ihrer Einordnung immer erfasst. Entscheidend ist die konkrete Vertragsklausel. Vergleiche deshalb den Jahresgesamtpreis, die Laufzeit und den garantierten Umfang, statt dich allein auf den Namen des Tarifs zu verlassen."
 social_posted: true
-keywords: ["Sicher heizen", "Gaspreisgarantie", "Gastarif wechseln", "Heizkosten senken", "Gasvergleich", "Heizkosten", "Heizkosten sparen", "Brandschutz beim", "Energieeffizienz beim Heizen", "Förderprogramme für Heizungen"]
+keywords: ["Sicher heizen", "Gaspreisgarantie", "Gastarif wechseln", "Heizkosten senken", "Gasvergleich", "Heizkosten", "Heizkosten sparen", "Brandschutz beim"]
 pin_title: "Gaspreisgarantie: Welche Kosten sind geschützt und wie lange?"
 pin_description: "*Werbung | Was bleibt beim Gasvertrag wirklich fest? Lies in der Preisgarantie nach, welche Preisbestandteile sie erfasst und wann der Schutz endet. Markiere auf der letzten Gasrechnung Grundpreis und Arbeitspreis. Vergleiche beide mit dem Angebot: Was dort nicht von der Garantie erfasst ist, kann sich weiter ändern."
 pin_text_sync: false
