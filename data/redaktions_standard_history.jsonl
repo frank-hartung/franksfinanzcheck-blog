@@ -404,3 +404,4 @@
 {"zeit": "2026-12-23T16:50:47.294623+00:00", "slug": "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife", "regel": "RS1-RS6", "aktion": "fix-ki"}
 {"zeit": "2026-12-23T16:50:47.294623+00:00", "slug": "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
 {"zeit": "2026-12-23T16:50:47.294623+00:00", "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
+{"zeit": "2026-12-23T19:59:07.061296+00:00", "slug": "2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
