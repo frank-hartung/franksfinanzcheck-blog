@@ -453,14 +453,20 @@ def _neue_reserve() -> int:
         return 1
 
 
-def _offene_befund_slugs():
+def offene_befund_slugs():
     """Slugs mit offenen Fachbefunden (F4-SSOT) – None, wenn unbekannt.
 
     Die blinde Kadenz-Förderung darf einen Kandidaten mit offenen Befunden
     nicht live stellen: Das Publish-Gate stuft ihn am selben Tag zurück,
     der Slot ist verbrannt und das Tagesdefizit bleibt (#1279, 21.12.2026).
     Ledger nicht ladbar → None (kein neuer Blocker erfunden; die validierte
-    harte Instanz bleibt das Publish-Gate im Release-/Deploy-Pfad)."""
+    harte Instanz bleibt das Publish-Gate im Release-/Deploy-Pfad).
+
+    Öffentliche Helferin (WF-3CAD, 21.12.2026): Auch die Endabnahme
+    (`publication_release.promote_requeue_to_min`) nutzt dieselbe Lesart,
+    statt F4-blockierte Re-Queue-Kandidaten einzeln mit Hugo-Build und
+    STRICT-Gate zu verbrennen, die das Gate ohnehin zurückstuft."""
+
     try:
         import faktenfrische_befund_ledger as ledger
         return {str(b.get("slug")) for b in ledger.offene_befunde()}
@@ -480,7 +486,7 @@ def requeue_to_capacity(posts, max_d, do_fix=True, now_fn=None, min_d=None):
       Slots weg (Deadlock) und stellte zugleich gate-blockierte Kandidaten
       live, die noch am selben Tag zurückgestuft wurden.
     - F4-Skip: Kandidaten mit offenen Fachbefunden werden übersprungen
-      (s. _offene_befund_slugs).
+      (s. offene_befund_slugs).
 
     now_fn: Zeitstempel-Lieferant (Default: now_utc_iso) – injizierbar
     für den deterministischen Selbsttest.
@@ -523,7 +529,7 @@ def requeue_to_capacity(posts, max_d, do_fix=True, now_fn=None, min_d=None):
                    if p["draft"] and p["wait"] and p.get("reserve_hold")})
     if held:
         print("  ⛔ Re-Queue zurückgestellt (Reserve-Sperre): " + ", ".join(held))
-    offene_befunde = _offene_befund_slugs()
+    offene_befunde = offene_befund_slugs()
     waiting.sort(key=lambda p: (p["date_raw"], p["slug"]))
     promoted = []
     for p in waiting:

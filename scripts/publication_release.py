@@ -324,6 +324,19 @@ def promote_requeue_to_min(posts_dir=None, validator=None) -> list[str]:
     waren. Diese Funktion ist der deterministische zweite Griff: Kandidat
     temporär freigeben, echte Gates ausführen, bei Ablehnung bytegenau
     zurückstellen und den nächsten Kandidaten versuchen.
+
+    F4-Skip (WF-3CAD, 21.12.2026 – Nachlauf zu #1279): Kandidaten mit
+    offenen Fachbefunden überspringt auch dieser zweite Griff namentlich,
+    statt jeden einzeln mit Vorheilung, Qualitätsmessung, Hugo-Build und
+    STRICT-Gate zu verbrennen. Am 21.12.2026 traf das alle 12 wartenden
+    Re-Queue-Posts (594 offene Befunde blogweit) – die blinde Kadenz-
+    Förderung (`cadence_guard.requeue_to_capacity`) übersprang sie seit
+    #1279 bereits, die Endabnahme versuchte sie trotzdem. Überspringen
+    heißt nicht freigeben: Das Publish-Gate bleibt die harte Instanz für
+    jeden Kandidaten, der hier nicht übersprungen wird; ein übersprungener
+    Post bleibt bytegenau wartend, bis Recherche UND Befundbearbeitung
+    ihn reif machen. Ledger nicht ladbar → None = kein Skip (wie in
+    `cadence_guard.offene_befund_slugs`).
     """
     import cadence_guard as cg
     import park_state
@@ -337,6 +350,8 @@ def promote_requeue_to_min(posts_dir=None, validator=None) -> list[str]:
         return []
     minimum, _ = cg.effective_limits()
     validator = validator or accept_candidate
+    # F4-SSOT einmal je Griff lesen (None = unbekannt → kein Skip, s. o.).
+    offene_befunde = cg.offene_befund_slugs()
     published: list[str] = []
 
     def _load():
@@ -353,8 +368,17 @@ def promote_requeue_to_min(posts_dir=None, validator=None) -> list[str]:
         if held:
             print("  ⛔ Re-Queue-Fallback zurückgestellt "
                   "(Reserve-Sperre): " + ", ".join(held))
+        befund_blocked = sorted(
+            {p['slug'] for p in all_waiting
+             if offene_befunde is not None and p['slug'] in offene_befunde})
+        if befund_blocked:
+            print("  ⛔ Re-Queue-Fallback zurückgestellt "
+                  "(offene Fachbefunde): " + ", ".join(befund_blocked))
         waiting = [p for p in all_waiting
-                   if p['slug'] not in redirect_sources and not p.get('reserve_hold')]
+                   if p['slug'] not in redirect_sources
+                   and not p.get('reserve_hold')
+                   and (offene_befunde is None
+                        or p['slug'] not in offene_befunde)]
         waiting.sort(key=lambda p: (p['date_raw'], p['slug']))
         if not waiting:
             break
