@@ -144,7 +144,7 @@ Der Tagespreis im Banner ist nur der Anfang. Diese Modellrechnung für sieben Ta
 | Tankservice | 35 € | voll/voll |
 | **Gesamt** | **343 €** | **245 €** |
 
-Angebot A wirbt in dieser Modellrechnung mit 22 € am Tag und kostet am Ende 98 € mehr. Mach diese kleine Tabelle für deine zwei besten Treffer. Sie passt auf einen Notizzettel.
+Angebot A wirbt in dieser Modellrechnung mit 22 € am Tag und kostet am Ende 98 € mehr. Mach diese kleine Tabelle für deine zwei besten Treffer. Sie passt auf einen Notizzettel. Ob die Summe neben Miete, Einkauf und Verträgen noch in deinen Monat passt, siehst du im Werkzeug [Haushaltsbudget](../../werkzeuge/haushaltsbudget/).
 
 Lohnt sich ein Auto überhaupt für jeden Urlaubstag? Für einzelne Fahrten kann auch [Carsharing](../../posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/) reichen.
 
