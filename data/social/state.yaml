@@ -2051,6 +2051,19 @@ history:
     #Frugalismus #Geldsparen #Notgroschen #FinanziellerPuffer'
   ref: '117835620355071926'
   ai: false
+- posted_at: '2026-12-23T20:38:09.739857+01:00'
+  channel: mastodon
+  slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  title: '5 einfache Frugalismus-Tricks für den Alltag: Geld sparen'
+  angle: vergleich
+  url: https://mastodon.social/@FranksFinanzcheck/117837312550475833
+  ok: true
+  text: 'Mehr finanziellen Spielraum: 50 €–200 € extra im Monat mit nur wenigen Anpassungen
+    💡. Modellrechnungen zeigen, wie zwei oder drei Änderungen 50 € bis 200 € mehr
+    Spielraum schaffen können. https://franksfinanzcheck.de/posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+    #Frugalismus #Geldsparen #MinimalistischLeben'
+  ref: '117837312550475833'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -2076,4 +2089,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-23T13:27:55.999136+01:00'
+updated_at: '2026-12-23T20:38:16.163210+01:00'

@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:mastodon:2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wi
  ssen-musst:nutzen:2026-11-25@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261125T063000Z
 DTEND:20261125T064500Z
 SUMMARY:Mastodon: Geschenkkarte: Was du beim Kauf und Aufladen wissen 
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-s
  parst:nutzen:2026-11-25@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261125T103000Z
 DTEND:20261125T104500Z
 SUMMARY:Mastodon: Secondhand-Kleidung kaufen: So prüfst du Stoff\, Näh
@@ -38,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-t
  asse-kaffee:zahl:2026-11-27@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261127T063000Z
 DTEND:20261127T064500Z
 SUMMARY:Mastodon: Kaffeemaschine: Was kostet eine Tasse wirklich? (zahl)
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern
  -in-der-wohnung:mythos:2026-11-27@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261127T103000Z
 DTEND:20261127T104500Z
 SUMMARY:Mastodon: Mesh-WLAN nachrüsten: Wann lohnt sich die Investitio
@@ -67,7 +67,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezah
  len:zahl:2026-11-30@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261130T040801Z
 DTEND:20261130T042301Z
 SUMMARY:Mastodon: Kreditkarte vergleichen: Kostenlos und sicher zahlen
@@ -82,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixk
  osten:nutzen:2026-11-30@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261130T063000Z
 DTEND:20261130T064500Z
 SUMMARY:Mastodon: Energieeffiziente Geräte: So sinken deine Fixkosten 
@@ -97,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewusste
  n-konsum:zahl:2026-12-02@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261202T063000Z
 DTEND:20261202T064500Z
 SUMMARY:Mastodon: Frugalismus für Einsteiger: Mit kleinen Schritten sp
@@ -112,7 +112,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-he
  izkosten:nutzen:2026-12-02@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261202T103000Z
 DTEND:20261202T104500Z
 SUMMARY:Mastodon: Gas-Anbieter wechseln: Strategien gegen hohe Heizkos
@@ -127,7 +127,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im
  -vergleich:zahl:2026-12-04@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261204T063000Z
 DTEND:20261204T064500Z
 SUMMARY:Mastodon: Tagesgeld vergleichen: Was bleibt nach dem Aktionszi
@@ -142,7 +142,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-allta
  gsfehler:zahl:2026-12-04@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261204T103000Z
 DTEND:20261204T104500Z
 SUMMARY:Mastodon: Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Über
@@ -157,7 +157,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-f
  ixkosten:zahl:2026-12-07@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261206T202220Z
 DTEND:20261206T203720Z
 SUMMARY:Mastodon: Mehrwegflaschen Pfand: Was kostet das Getränk ohne P
@@ -172,7 +172,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle
  -polster:mythos:2026-12-07@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261207T103000Z
 DTEND:20261207T104500Z
 SUMMARY:Mastodon: Notgroschen: Die Wahrheit über das finanzielle Polst
@@ -187,7 +187,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-11-guenstig-durch-den-winter-heizungs-check-im-sp
  aetsommer:zahl:2026-12-09@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261209T063000Z
 DTEND:20261209T064500Z
 SUMMARY:Mastodon: Heizungs-Check vor dem Frost: Probelauf\, Thermostat
@@ -202,7 +202,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stro
  mfresser:zahl:2026-12-09@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261209T103000Z
 DTEND:20261209T104500Z
 SUMMARY:Mastodon: Standby-Kosten: Was ein Stromfresser wirklich kostet
@@ -217,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-
  du-wo:zahl:2026-12-11@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261211T063000Z
 DTEND:20261211T064500Z
 SUMMARY:Mastodon: Grundlast messen: Wie viel Strom verbraucht dein Hau
@@ -232,7 +232,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen:thr
  ead:2026-12-14@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261214T063000Z
 DTEND:20261214T064500Z
 SUMMARY:Mastodon: Ratenkredit vergleich zinsen kosten fallen (thread)
@@ -242,7 +242,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spa
  etsommer-vor:thread:2026-12-14@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261214T163000Z
 DTEND:20261214T164500Z
 SUMMARY:Mastodon: Gasrechnung lesen: Zählerstand\, kWh und Abschlag ei
@@ -257,7 +257,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-b
  eschleunigt:zahl:2026-12-16@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261216T063000Z
 DTEND:20261216T064500Z
 SUMMARY:Mastodon: DNS-Hack testen: Antwortzeit statt gefühltem Tempo (
@@ -272,7 +272,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die
  -goldene-jahreszeit:takeaway:2026-12-16@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261216T063000Z
 DTEND:20261216T064500Z
 SUMMARY:Mastodon: Sparen im Herbst: Spartipps für die goldene Jahresze
@@ -287,7 +287,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reic
  h:vergleich:2026-12-18@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261218T063000Z
 DTEND:20261218T064500Z
 SUMMARY:Mastodon: Finanzielle Freiheit: Wie du eine Sparroutine aufbau
@@ -302,7 +302,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dei
  n-zuhause:mythos:2026-12-18@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261218T063000Z
 DTEND:20261218T064500Z
 SUMMARY:Mastodon: DSL-Tarif für dein Zuhause: Das passende Angebot fin
@@ -317,7 +317,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst
  -du-sofort:thread:2026-12-21@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261220T195943Z
 DTEND:20261220T201443Z
 SUMMARY:Mastodon: Heizkosten senken: Raumtemperatur\, Lüften\, Heizkör
@@ -332,22 +332,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-10-05-die-50-30-20-regel-einfach-erklaert:zitat:2026
  -12-21@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261221T103000Z
 DTEND:20261221T104500Z
-SUMMARY:Mastodon: 50-30-20-Regel: Was tun\, wenn die Miete kaum Spielr
- aum (zitat)
-DESCRIPTION:Status: veröffentlicht\nWinkel: zitat\nKanal: Mastodon\nAr
- tikel: https://franksfinanzcheck.de/posts/2026-10-05-die-50-30-20-reg
- el-einfach-erklaert/
-URL:https://franksfinanzcheck.de/posts/2026-10-05-die-50-30-20-regel-e
- infach-erklaert/
+SUMMARY:Mastodon: Die 50 30 20 regel einfach erklaert (zitat)
+DESCRIPTION:Status: veröffentlicht\nWinkel: zitat\nKanal: Mastodon
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-g
  enug:zahl:2026-12-23@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261223T063000Z
 DTEND:20261223T064500Z
 SUMMARY:Mastodon: Finanzieller Puffer: Der Rechenweg in fünf Minuten (
@@ -362,22 +357,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag:
  vergleich:2026-12-23@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261223T063000Z
 DTEND:20261223T064500Z
 SUMMARY:Mastodon: 5 einfache Frugalismus-Tricks für den Alltag: Geld s
  paren (vergleich)
-DESCRIPTION:Status: geplant\nWinkel: vergleich\nKanal: Mastodon\nArtik
- el: https://franksfinanzcheck.de/posts/2026-09-11-5-einfache-frugalis
- mus-tricks-fuer-den-alltag/
+DESCRIPTION:Status: veröffentlicht\nWinkel: vergleich\nKanal: Mastodon
+ \nArtikel: https://franksfinanzcheck.de/posts/2026-09-11-5-einfache-f
+ rugalismus-tricks-fuer-den-alltag/
 URL:https://franksfinanzcheck.de/posts/2026-09-11-5-einfache-frugalism
  us-tricks-fuer-den-alltag/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hun
  derte-euro:zahl:2026-12-25@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261225T063000Z
 DTEND:20261225T064500Z
 SUMMARY:Mastodon: Gasrechnung in 60 Minuten: Ablauf für Tarif und Heiz
@@ -392,7 +387,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-sta
  bile-tarife:vergleich:2026-12-25@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261225T063000Z
 DTEND:20261225T064500Z
 SUMMARY:Mastodon: Gaspreisgarantie nutzen: So sicherst du dir stabile 
@@ -407,7 +402,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-
  wirklich:zitat:2026-12-28@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261228T063000Z
 DTEND:20261228T064500Z
 SUMMARY:Mastodon: WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirkl
@@ -422,7 +417,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-som
  mer-schnaepp:nutzen:2026-12-28@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261228T063000Z
 DTEND:20261228T064500Z
 SUMMARY:Mastodon: Last Minute Urlaub: So findest du echte Reiseschnäpp
@@ -437,7 +432,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsai
  son-richtig:nutzen:2026-12-30@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261230T063000Z
 DTEND:20261230T064500Z
 SUMMARY:Mastodon: Gasabschlag berechnen: So prüfst du den monatlichen 
@@ -452,7 +447,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-d
  sl-anschluss:nutzen:2026-12-30@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20261230T063000Z
 DTEND:20261230T064500Z
 SUMMARY:Mastodon: Preiswert surfen: DSL\, Kabel oder Glasfaser im Verg
@@ -467,7 +462,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-
  die-feiertage:nutzen:2027-01-01@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20270101T063000Z
 DTEND:20270101T064500Z
 SUMMARY:Mastodon: Weihnachten Budget planen: Geschenke und Feiertage (
@@ -482,7 +477,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-f
  uer-dich:nutzen:2027-01-01@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20270101T063000Z
 DTEND:20270101T064500Z
 SUMMARY:Mastodon: Carsharing oder eigenes Auto: Welche Kosten fallen (
@@ -497,7 +492,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-
  ehrlich:nutzen:2027-01-04@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20270104T063000Z
 DTEND:20270104T064500Z
 SUMMARY:Mastodon: Ferienwohnungen vergleichen: Was kostet eine Nacht (
@@ -512,7 +507,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-a
  endert:zitat:2027-01-04@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20270104T063000Z
 DTEND:20270104T064500Z
 SUMMARY:Mastodon: DSL-Tarif prüfen: Effektivpreis statt Lockpreis (zit
@@ -527,7 +522,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im
  -oktober:frage:2027-01-06@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20270106T063000Z
 DTEND:20270106T064500Z
 SUMMARY:Mastodon: Heizperiode Beginn 2026: Warum der Gas-Check im Okto
@@ -542,7 +537,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mastodon:2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so
  -vermeidest:thread:2027-01-06@franksfinanzcheck.de
-DTSTAMP:20261223T122756Z
+DTSTAMP:20261223T193817Z
 DTSTART:20270106T103000Z
 DTEND:20270106T104500Z
 SUMMARY:Mastodon: Büroausstattung steuerlich clever absetzen: So geht'
