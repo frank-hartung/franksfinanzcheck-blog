@@ -105,11 +105,9 @@
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/verbraucher/bgh-urteil-rechtsschutzversicherung-100.html": "2026-11-11T23:40:24+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/verbraucher/heizkosten-anstieg-100.html": "2026-11-19T19:38:11+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html": "2026-11-30T17:05:51+01:00",
-    "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/verbraucher/klimaschaeden-versicherungen-100.html": "2026-11-08T19:28:44+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/verbraucher/stromspar-checks-kostenlose-energieberatung-bundesumweltministerium-100.html": "2026-11-24T01:18:04+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html": "2026-12-05T22:28:08+01:00",
-    "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html": "2026-12-10T00:22:35+01:00",
-    "wochenbericht::wochenbericht:2026-11-08": "2026-11-08T19:28:44+01:00"
+    "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html": "2026-12-10T00:22:35+01:00"
   },
   "letzter_lauf": {
     "kanal-konfig-drift": "2026-11-06T17:55:19+01:00",
@@ -124,7 +122,6 @@
     "datei:data/social/channels.yaml": "aa842ff5f9594d2f"
   },
   "slots": {
-    "slot:2026-11-08:19:00": "2026-11-08T19:28:44+01:00",
     "slot:2026-11-09:03:40": "2026-11-09T10:39:33+01:00",
     "slot:2026-11-10:03:40": "2026-11-10T04:28:17+01:00",
     "slot:2026-11-11:03:40": "2026-11-11T08:42:21+01:00",
