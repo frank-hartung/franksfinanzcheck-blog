@@ -70,7 +70,7 @@ Leg dir eine einfache Liste an, eine Tabelle oder ein Notizbuch reicht. Trage je
 | Miete + Nebenkosten| 800 €              |
 | Strom              | 80 €               |
 | Internet/DSL       | 35 €               |
-| Handyvertrag       | 25 €               |
+| [Handyvertrag](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/)       | 25 €               |
 | Versicherungen     | 120 €              |
 | Kontoführungsgebühr| 5 €                |
 
@@ -86,7 +86,7 @@ Im zweiten Schritt sortierst du die Kosten. Jeder Posten kommt in einen der drei
 
 Abos, Restaurant und Hobby gehören zu den „Wünschen“. Hier findest du schnell Spielraum. Das hilft, wenn die Fixkosten zu hoch sind. Reduziere sie gezielt, um mehr Spielraum zu schaffen.  
 
-Der dritte Topf ist für Sparen und Schulden. Dort liegt dein Notgroschen. Drei bis sechs Monatsgehälter sind ein gutes Ziel. Auch die Altersvorsorge gehört dazu.  
+Der dritte Topf ist für Sparen und Schulden. Dort liegt dein [Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/). Drei bis sechs Monatsgehälter sind ein gutes Ziel. Auch die Altersvorsorge gehört dazu.  
 
 Hast du noch nichts gespart? Dann Fang mit 5 % an; das ist ein Modellwert. Steigere den Betrag später. Ein kleiner Anfang motiviert zu größeren Schritten.  
 

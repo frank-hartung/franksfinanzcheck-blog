@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-21-campingurlaub-2026-so-haeltst-du-die-kosten-im-rahmen",
   "titel": "Campingurlaub 2026: So hältst du die Kosten im Rahmen",
-  "erzeugt": "2026-12-22 12:01 UTC",
+  "erzeugt": "2026-12-23 07:08 UTC",
   "faellig": {
     "faellig": true,
     "prio": 0,
@@ -37,12 +37,12 @@
       "datum": "",
       "quelle": "verbraucherzentrale.de",
       "kanal": "web",
-      "auszug": "[ Direkt zum Inhalt ](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)\n#  Reise & Mobilität \nStreik am Flughafen, Kakerlaken in der Unterkunft, im Ausland zum Arzt, Kreditkarte gestohlen: Die Verbraucherzentralen informieren über Rechte und Pflichten bei Widrigkeiten im Urlaub.\n### [Urlaub buchen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen)\nUrlaub sicher buchen und Kostenfallen vermeiden: Die Verbraucherzentrale informiert über Pauschalreisen, Stornierungen, Reiseportale und Ihre Rechte bei Problemen. Erfahren Sie, worauf Sie bei der Urlaubsbuchung achten sollten und wie Sie Ärger und Zusatzkosten vermeiden können.\n### [Hotels und Ferienhäuser](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/hotels-und-ferienhaeuser)\nHotels und Ferienwohnungen sicher buchen: Die Verbraucherzentrale informiert über Buchungsportale, Stornierungen, versteckte Kosten und Mängel bei Unterkünften. Erfahren Sie, welche Rechte Sie haben und wie Sie Probleme bei Hotels und Ferienhäusern vermeiden können.\n### [Unterwegs sein](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein)\nSicher und informiert unterwegs: Die Verbraucherzentrale informiert über Bahnreisen, Flugrechte, Auto, Bus und Mobilität im Alltag. Erfahren Sie, welche Rechte Sie bei Verspätungen und Problemen haben und wie Sie stressfrei und kostengünstig unterwegs sind.\n### [E-Mobilität](https://www.verbraucherzentrale.de/wissen/energie/emobilitaet)\nE-Mobilität verständlich erklärt: Die Verbraucherzentrale informiert über Elektroautos, Ladeinfrastruktur, Reichweite, Kosten und Fördermöglichkeiten. Erfahren Sie, wie Sie den Umstieg auf Elektromobilität planen, worauf Sie beim Laden achten sollten und wie Sie im Alltag effizient und klimafreundlich unt",
+      "auszug": "Title: Reise & Mobilität\n\nURL Source: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet\n\nMarkdown Content:\n[Direkt zum Inhalt](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)\n\n### [Die wahren Kosten unseres Konsums](https://www.verbraucherzentrale.de/die-wahren-kosten-unseres-konsums-80205)\n\nKonsum verstehen: Klima, Umwelt und echte Kosten ...\n\n*   [Preise, Tarife, Anbieterwechsel](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel) \n    *   [Strom sparen](https://www.verbraucherzentrale.de/wissen/energie/strom-sparen) \n    *   [Heizen und Warmwasser](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser) \n    *   [Energetische Sanierung](https://www.verbraucherzentrale.de/wissen/energie/energetische-sanierung) \n    *   [Erneuerbare Energien](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien) \n    *   [Förderprogramme](https://www.verbraucherzentrale.de/wissen/energie/foerderprogramme) \n    *   [E-Mobilität](https://www.verbraucherzentrale.de/wissen/energie/emobilitaet) \n    *   [Probleme mit Verträgen und Rechnungen](https://www.verbraucherzentrale.de/wissen/energie/probleme-mit-vertraegen-und-rechnungen)\n\n### [Energiekosten im Griff](https://www.verbraucherzentrale.de/energiekosten-im-griff-alles-rund-um-strom-und-heizung-79061)\n\nEnergiekosten senken – Strom und Heizung sparen ...\n\n*   [Reise](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet)\n\n## [Reise](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet)\n\n*   [Urlaub buchen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen) \n    *   [Hotels und Ferienhäuser](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/hotels-und-ferienhaeuser) \n    *   [Unterwegs sein](https://",
       "score": 2,
       "belegfaehig": true,
       "herausgeber": "Verbraucherzentrale",
       "rang": 2,
-      "zitierbar": false
+      "zitierbar": true
     },
     {
       "titel": "Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten",
@@ -112,7 +112,7 @@
   ],
   "befunde": [],
   "fehler": [],
-  "fassung_sha256": "632372a839170315ec797ec190e96b5f57fb59813dbce8c99ace34d8736cace3",
+  "fassung_sha256": "f1b3b761bb08ac4a52a961f1fc5d812a835a77e2e4b300974eb2feb4bb9072c3",
   "text_sha256": "1f612675a0317c1146eb748d90a7ffecfb99eaa04eaff68fa4ede02e420d7767",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
 }

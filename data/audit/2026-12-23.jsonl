@@ -1,3 +1,4 @@
 {"ts": "2026-12-23T07:01:42Z", "module": "fix_linebreaks", "action": "apply", "input": {"files": 179}, "output": {"changes": 8}, "status": "ok", "critical": false, "commit": null}
 {"ts": "2026-12-23T07:01:43Z", "module": "fix_spaces", "action": "apply", "input": {"files": 179}, "output": {"fixes": 9}, "status": "ok", "critical": false, "commit": null}
 {"ts": "2026-12-23T07:03:57Z", "module": "pinterest_pin_text_sync", "action": "apply", "input": {"posts": 173}, "output": {"changed": 0}, "status": "ok", "critical": false, "commit": null}
+{"ts": "2026-12-23T07:08:43Z", "module": "affiliate_profi_check", "action": "fix", "input": {}, "output": {"problems": 0, "fixed": 6}, "status": "ok", "critical": false, "commit": null}

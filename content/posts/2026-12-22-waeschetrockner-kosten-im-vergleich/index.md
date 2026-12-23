@@ -140,6 +140,11 @@ Im Winter muss die Wohnung oft geheizt werden, wenn feuchte Wäsche im Raum troc
 Der Fehler liegt darin, die Heizenergie nicht in die Rechnung einzubeziehen.  
 Ein genauer Vergleich berücksichtigt sowohl Strom‑ als auch Heizkosten.  
 
+
+
+**Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/)
+**Lesetipp:** [Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife](../../posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/)
+
 ## Häufige Fragen
 
 ### Wie viel Strom verbraucht ein durchschnittlicher Trockner pro Jahr?

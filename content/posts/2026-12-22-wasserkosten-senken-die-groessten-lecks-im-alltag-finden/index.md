@@ -31,7 +31,6 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 53baff8a0a310f0005e249807dc3d239920f47c8358b013f3f2403fb5ee7d98b
     geprueft_am: 2026-12-23
-
 ---
 
 Wasser fließt leise, aber die Rechnung macht laut.  
@@ -153,6 +152,11 @@ So behältst du den Überblick.
 - [ ] Zählerstand notieren und monatlich vergleichen
 
 **Faustregel:** Jeder tropfende Hahn, der länger als 30 Sekunden läuft, kostet mindestens 5 € pro Monat.
+
+
+
+**Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/)
+**Lesetipp:** [Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife](../../posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/)
 
 ## Häufige Fragen
 
