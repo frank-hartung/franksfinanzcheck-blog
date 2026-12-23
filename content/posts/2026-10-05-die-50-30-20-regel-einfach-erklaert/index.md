@@ -48,7 +48,7 @@ Ein kurzer Klick liefert dir sofort Vergleichsergebnisse.
 Die Regel teilt dein Nettoeinkommen in drei große Bereiche.  
 * **50 %** für feste Bedürfnisse wie Miete, Lebensmittel und Versicherungen; das ist ein Modellwert.
 * **30 %** für flexible Wünsche, zum Beispiel Freizeit, Reisen oder neue Kleidung.
-* **20 %** für Sparen und Schuldentilgung, also Notgroschen, Altersvorsorge oder Tilgung von Krediten.
+* **20 %** für Sparen und Schuldentilgung, also [Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/), Altersvorsorge oder Tilgung von Krediten.
 
 > **Rechenbeispiel:**
 > Du hast ein monatliches Nettoeinkommen von 2 500 €.
@@ -78,7 +78,7 @@ Die Tabelle zeigt dir deine Fixkosten, bilde nun die Summe. Liegt sie unter 50�
 
 Erstelle zusätzlich eine Spalte für das Zahlungsdatum. So erkennst du, welche Rechnungen immer am Monatsanfang anfallen. Das verhindert Überraschungen, wenn mehrere Beträge gleichzeitig fällig werden. Ein Kalender erinnert dich zuverlässig.  
 
-Ein weiterer Tipp: Nutze dein Online‑Banking, um wiederkehrende Buchungen automatisch zu exportieren. Importiere die Daten in deine Liste und spare Zeit. So sparst du nicht nur Zeit, sondern vermeidest manuelle Fehler.  
+Ein weiterer Tipp: Nutze dein Online‑Banking, um wiederkehrende Buchungen automatisch zu exportieren. Importiere die Daten in deine Liste und spare Zeit. So sparst du nicht nur Zeit, sondern [vermeidest](../../posts/2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest/) manuelle Fehler.  
 
 ## Schritt 2: Konditionen rechnen – Ausgaben nach Kategorien aufteilen
 
@@ -88,7 +88,7 @@ Abos, Restaurant und Hobby gehören zu den „Wünschen“. Hier findest du schn
 
 Der dritte Topf ist für Sparen und Schulden. Dort liegt dein Notgroschen. Drei bis sechs Monatsgehälter sind ein gutes Ziel. Auch die Altersvorsorge gehört dazu.  
 
-Hast du noch nichts gespart? Dann fang mit 5 % an; das ist ein Modellwert. Steigere den Betrag später. Ein kleiner Anfang motiviert zu größeren Schritten.  
+Hast du noch nichts gespart? Dann Fang mit 5 % an; das ist ein Modellwert. Steigere den Betrag später. Ein kleiner Anfang motiviert zu größeren Schritten.  
 
 Ein einfacher Weg, die Zuordnung zu prüfen, ist ein zweites Tabellenblatt:  
 
@@ -170,7 +170,7 @@ Prüfe zuerst jeden Posten. Was ist fest? Was kannst du verhandeln oder kündige
 
 ### Wie schnell sollte ich einen Notgroschen aufbauen?
 
-Der Richtwert sind drei bis sechs Monatsgehälter. Spare jeden Monat einen festen Betrag. So erreichst du das Ziel Schritt für Schritt.
+Der Richtwert sind drei bis sechs Monatsgehälter. Spare jeden Monat einen festen Betrag. So erreichst du das Ziel [Schritt für Schritt](../../posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/).
 
 ### Kann ich die Regel auch für ein Paar oder eine Familie anwenden?
 

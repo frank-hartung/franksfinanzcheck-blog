@@ -28,6 +28,7 @@ cover:
 pin_title: "Photovoltaik: Lohnt sich eine Solaranlage 2026?"
 pin_description: "*Werbung | Photovoltaik: Lohnt sich eine Solaranlage 2026? – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen, Checklisten… Mehr Spartipps auf FranksFinanzcheck! #photovoltaik #solaranlage #kosten"
 faktencheck: 2026-11-23
+kurzantwort: "Ja, eine neue PV‑Anlage amortisiert sich meist innerhalb von 8 – 10 Jahren und erzielt dabei eine Rendite von 6 – 7 % p.a. – das liegt an einem durchschnittlichen Einspeisevergütungssatz von 8 Cent/kWh (Stand 2024) und an einem Preisrückgang von rund 30 % für Solarmodule seit 2020."
 ---
 
 Ein sonniger Nachmittag bricht an. Du sitzt am Küchentisch und blickst auf deine Stromrechnung. Die Zahlen springen dir sofort ins Auge. Das System der Abschläge wirkt oft undurchsichtig. Im Herbst droht dann die Nachzahlung. Sie kommt wie ein unangekündigter Besucher. Du überlegst nun ernsthaft. Könntest du die Energie einfach selbst erzeugen? Das würde die monatlichen Lasten senken. Genau hier setzt die Solartechnik an. Sie verspricht dir Eigenverbrauch und mehr Freiheit. Aber lohnt sich der Kauf im Jahr 2026 wirklich?

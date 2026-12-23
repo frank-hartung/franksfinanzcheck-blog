@@ -60,6 +60,7 @@ kurzantwort: "Multipliziere den erwarteten Jahresverbrauch mit dem Arbeitspreis 
 
 
 
+
 Ein Gasabschlag ist eine Vorauszahlung. Ob er zu hoch oder zu niedrig ist, hängt vom erwarteten Verbrauch und dem Tarif ab. Auch die Anzahl der Abschläge im Abrechnungszeitraum spielt eine Rolle.
 
 **Das Wichtigste in Kürze**
@@ -114,7 +115,7 @@ Der Heizbeginn verschiebt den Zähler in den Schnellgang. Wer seine Zahlen jetzt
 
  Drittens sitzt du in der Grundversorgung. Der Tarif kann im teureren Markt liegen – diese Falle lässt sich innerhalb von zwei Wochen verlassen; das ist ein Modellwert.
 
-**Faustregel:** Wer seit über einem Jahr keinen Gastarif verglichen hat, zahlt mit hoher Wahrscheinlichkeit zu viel. Kein Vergleich seit langem kostet dich Geld.
+**Faustregel:** Wer seit über einem Jahr keinen Gastarif verglichen hat, zahlt mit hoher Wahrscheinlichkeit zu viel. Kein Vergleich seit langem [kostet dich](../../posts/2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn/) Geld.
 
 ## Was tun bei einer Preiserhöhung mitten im Winter?
 
@@ -134,7 +135,7 @@ Bei FranksFinanzcheck prüfen wir Verträge mit dem 4K-Prüfpfad. Er funktionier
 
 1. **Kosten sehen:** Hole die letzte Jahresrechnung hervor. Notiere Jahresverbrauch, Arbeitspreis, Grundpreis und den aktuellen Abschlag.
 2. **Konditionen rechnen:** Setze deine echten kWh in einen Vergleichsrechner ein. Achte auf [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/), Laufzeit und Boni statt auf den schönsten Monatspreis.
-3. **Kündigungsfenster sichern:** Notiere die [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) des Altvertrags und trage dir den spätesten Wechselzeitpunkt in den Kalender ein.
+3. **Kündigungsfenster sichern:** Notiere die Kündigungsfrist des Altvertrags und trage dir den spätesten Wechselzeitpunkt in den Kalender ein.
  **Kurs halten:** Lies monatlich den Zählerstand ab und vergleiche nach drei Monaten, ob der neue Abschlag zum Verbrauch passt; das ist ein Beispielwert.
 
 Mit dieser Routine wird die Heizsaison planbar. Du weißt vor der ersten kalten Woche, was das Jahr kostet. Im Frühjahr überrascht dich der Abrechnungsbrief dann nicht mehr.

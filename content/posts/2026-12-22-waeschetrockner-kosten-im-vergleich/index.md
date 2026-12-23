@@ -31,7 +31,6 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 78d132d959998dd27455c9667501893ba6ec19abea3f06c732ad0b961d8d07af
     geprueft_am: 2026-12-22
-
 ---
 
 Deine Stromrechnung klettert, weil du den Trockner häufig laufen lässt?  
@@ -41,7 +40,7 @@ Im Folgenden zeige ich dir, wann das Aufhängen deiner Wäsche günstiger ist.
 **Das Wichtigste in Kürze**  
 - **Stromverbrauch** macht den größten Teil der Wäschetrockner Kosten aus.
 - **Luftzirkulation** und Raumtemperatur bestimmen, wie schnell Leinen trocknet.
-- **Faustregel:** Wenn du mehr als 1 kWh pro Trockenvorgang verbrauchst – Beispielrechnung – , lohnt sich Aufhängen meist.
+- **Faustregel:** Wenn du mehr als 1 kWh pro Trockenvorgang verbrauchst – Beispielrechnung –, lohnt sich Aufhängen meist.
 - **Typische Fehler:** Unterschätzen des Energiepreises und Überschätzen der Trockenzeit.
 
 ---

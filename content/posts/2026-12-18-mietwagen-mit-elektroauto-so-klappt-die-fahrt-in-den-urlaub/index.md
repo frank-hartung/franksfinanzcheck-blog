@@ -78,11 +78,11 @@ Der Preis für die Miete kann täuschen. Oft kommen am Ende noch Kosten dazu. Da
 
 Die Reichweite muss zu deiner Fahrt passen. Sonst suchst du lange nach einer Säule. Es gibt langsame und schnelle Säulen. Das Laden dauert dort unterschiedlich lang. Eine gute Planung spart Zeit und Geld. Nutze schnelle Säulen nur, wenn es eilig ist.
 
-| Typ der Säule   | Zeit für 80 % Akku       | Kosten (geschätzt)  |
+| Typ der Säule   | Zeit für 80 % Akku       | Kosten (geschätzt)  |
 |-----------------|--------------------------|---------------------|
-| Normal (22 kW)  | 45 Minuten               | 0,25 € pro Einheit  |
-| Schnell (50 kW) | 25 Minuten               | 0,35 € pro Einheit  |
-| Turbo (150 kW)  | 10 Minuten               | 0,45 € pro Einheit  |
+| Normal (22 kW)  | 45 Minuten               | 0,25 € pro Einheit  |
+| Schnell (50 kW) | 25 Minuten               | 0,35 € pro Einheit  |
+| Turbo (150 kW)  | 10 Minuten               | 0,45 € pro Einheit  |
 
 > **Rechenbeispiel:**
 > Dein E-Auto hat einen Akku mit 60 Einheiten. Damit kommst du etwa 400 Kilometer weit. Du willst aber 800 Kilometer fahren. Also musst du zweimal voll laden. Du nutzt eine normale Säule mit 22 Kilowatt. Das Laden dauert dort etwa 45 Minuten. Der Strom kostet 0,25 Euro pro Einheit. Pro Ladung brauchst du 48 Einheiten. Das kostet dich 12 Euro pro Stopp. Insgesamt zahlst du also 24 Euro für den Strom auf deiner Reise. (Die Rechnung nutzt fiktive Preise und Werte.)
@@ -115,7 +115,7 @@ Fahr sparsam und schone den Akku. Das senkt die Kosten für den Strom. So hält 
 
 | Tipp                              | Nutzen für dich                                 |
 |-----------------------------------|-------------------------------------------------|
-| Geh früh vom Gas                  | Spart bis zu 10 % Strom beim Fahren             |
+| Geh früh vom Gas                  | Spart bis zu 10 % Strom beim Fahren             |
 | Fahr gleichmäßig                  | Erhöht die Reichweite vom Akku                  |
 | Wenig Klima nutzen                | Spart viel Strom an heißen Tagen                |
 | Voll laden vor dem Start          | Du musst seltener teuer schnell laden           |
