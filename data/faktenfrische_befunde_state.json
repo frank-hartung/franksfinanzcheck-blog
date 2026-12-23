@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-23T01:48:11Z",
+  "erzeugt": "2026-12-23T06:59:36Z",
   "stichtag": "2026-12-23",
   "offen": 595,
   "seiten": 111,
@@ -6643,7 +6643,7 @@
       "typ": "praezision",
       "text": "Superlative ohne Messgrundlage – „Ein Tagesgeldkonto ist der beste Ort.“",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6654,7 +6654,7 @@
       "typ": "luecke",
       "text": "Behauptung zur Inflation 2026 ohne konkrete Daten",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6665,7 +6665,7 @@
       "typ": "luecke",
       "text": "Keine Angabe aktueller Tagesgeldzinsen, obwohl Basiszinssatz 2,02 % bekannt ist",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6676,7 +6676,7 @@
       "typ": "praezision",
       "text": "Behauptung, dass Automatisierung der wichtigste Hebel sei, ohne Nachweis",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
