@@ -7,10 +7,10 @@ X-WR-CALNAME:FranksFinanzcheck – LinkedIn
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:linkedin:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-sta
- bile-tarife:nutzen:2026-12-23@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
-DTSTART:20261223T064500Z
-DTEND:20261223T070000Z
+ bile-tarife:nutzen:2026-12-24@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20261224T064500Z
+DTEND:20261224T070000Z
 SUMMARY:LinkedIn: Gaspreisgarantie nutzen: So sicherst du dir stabile 
  Tarife (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
@@ -22,10 +22,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-f
- uer-dich:nutzen:2026-12-24@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
-DTSTART:20261224T064500Z
-DTEND:20261224T070000Z
+ uer-dich:nutzen:2026-12-25@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20261225T064500Z
+DTEND:20261225T070000Z
 SUMMARY:LinkedIn: Carsharing oder eigenes Auto: Welche Kosten fallen (
  nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
@@ -36,25 +36,26 @@ URL:https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lo
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:linkedin:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-25@fra
- nksfinanzcheck.de
-DTSTAMP:20261222T195703Z
-DTSTART:20261225T064500Z
-DTEND:20261225T070000Z
-SUMMARY:LinkedIn: DSL-Wechselbonus sichern: So sparst du beim Internet
- vertrag (nutzen)
+UID:linkedin:2026-10-05-die-50-30-20-regel-einfach-erklaert:nutzen:202
+ 6-12-28@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20261228T064500Z
+DTEND:20261228T070000Z
+SUMMARY:LinkedIn: 50-30-20-Regel: Was tun\, wenn die Miete kaum Spielr
+ aum (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
-  https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
- hern/
+  https://franksfinanzcheck.de/posts/2026-10-05-die-50-30-20-regel-ein
+ fach-erklaert/
+URL:https://franksfinanzcheck.de/posts/2026-10-05-die-50-30-20-regel-e
+ infach-erklaert/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-
- ehrlich:nutzen:2026-12-28@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
-DTSTART:20261228T064500Z
-DTEND:20261228T070000Z
+ ehrlich:nutzen:2026-12-29@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20261229T064500Z
+DTEND:20261229T070000Z
 SUMMARY:LinkedIn: Ferienwohnungen vergleichen: Was kostet eine Nacht (
  nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
@@ -65,11 +66,40 @@ URL:https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergle
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:linkedin:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im
+ -oktober:nutzen:2026-12-30@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20261230T064500Z
+DTEND:20261230T070000Z
+SUMMARY:LinkedIn: Heizperiode Beginn 2026: Warum der Gas-Check im Okto
+ ber (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-202
+ 6-warum-der-gas-check-im-oktober/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2
+ 026-warum-der-gas-check-im-oktober/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-31@fra
+ nksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20261231T064500Z
+DTEND:20261231T070000Z
+SUMMARY:LinkedIn: DSL-Wechselbonus sichern: So sparst du beim Internet
+ vertrag (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
+ hern/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:linkedin:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
- tie-gas:nutzen:2026-12-29@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
-DTSTART:20261229T064500Z
-DTEND:20261229T070000Z
+ tie-gas:nutzen:2027-01-01@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20270101T064500Z
+DTEND:20270101T070000Z
 SUMMARY:LinkedIn: Sicher heizen: Welche Kosten sind geschützt (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
   https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schue
@@ -80,10 +110,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
- tzen:2026-12-30@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
-DTSTART:20261230T064500Z
-DTEND:20261230T070000Z
+ tzen:2027-01-04@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20270104T064500Z
+DTEND:20270104T070000Z
 SUMMARY:LinkedIn: Geld abheben im Ausland: Wo die Gebühren wirklich en
  tstehen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
@@ -95,10 +125,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige
- -tarife-fuer-2026:nutzen:2026-12-31@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
-DTSTART:20261231T064500Z
-DTEND:20261231T070000Z
+ -tarife-fuer-2026:nutzen:2027-01-05@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20270105T064500Z
+DTEND:20270105T070000Z
 SUMMARY:LinkedIn: Preisgarantie Gas: So sicherst du günstige Tarife (n
  utzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
@@ -110,10 +140,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:linkedin:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-an
- bieterwechsel:nutzen:2027-01-01@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
-DTSTART:20270101T064500Z
-DTEND:20270101T070000Z
+ bieterwechsel:nutzen:2027-01-06@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20270106T064500Z
+DTEND:20270106T070000Z
 SUMMARY:LinkedIn: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Effe
  ktivpreis (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
@@ -121,36 +151,6 @@ DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
  praxis-tipps-fuer-den-anbieterwechsel/
 URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
  n-praxis-tipps-fuer-den-anbieterwechsel/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:linkedin:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verme
- iden:nutzen:2027-01-04@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
-DTSTART:20270104T064500Z
-DTEND:20270104T070000Z
-SUMMARY:LinkedIn: Gasrechnung senken: Welche Fehler lassen sich vor (n
- utzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
-  https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-feh
- ler-im-spaetsommer-vermeiden/
-URL:https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-f
- ehler-im-spaetsommer-vermeiden/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:linkedin:2026-08-17-abos-und-vertraege-stiller-posten-haushaltspla
- n:nutzen:2027-01-05@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
-DTSTART:20270105T064500Z
-DTEND:20270105T070000Z
-SUMMARY:LinkedIn: Abos und Verträge: Der stille Posten im Haushaltspla
- n (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
-  https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-sti
- ller-posten-haushaltsplan/
-URL:https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-s
- tiller-posten-haushaltsplan/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR

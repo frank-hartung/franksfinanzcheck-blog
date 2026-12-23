@@ -6,9 +6,24 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Instagram
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
+UID:instagram:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten
+ -ehrlich:nutzen:2026-12-23@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20261223T174500Z
+DTEND:20261223T180000Z
+SUMMARY:Instagram: Ferienwohnungen vergleichen: Was kostet eine Nacht 
+ (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-verglei
+ ch-so-rechnest-du-kosten-ehrlich/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergle
+ ich-so-rechnest-du-kosten-ehrlich/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:instagram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-24@fr
  anksfinanzcheck.de
-DTSTAMP:20261222T195703Z
+DTSTAMP:20261223T122756Z
 DTSTART:20261224T104500Z
 DTEND:20261224T110000Z
 SUMMARY:Instagram: DSL-Wechselbonus sichern: So sparst du beim Interne
@@ -23,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-st
  abile-tarife:nutzen:2026-12-26@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
+DTSTAMP:20261223T122756Z
 DTSTART:20261226T104500Z
 DTEND:20261226T110000Z
 SUMMARY:Instagram: Gaspreisgarantie nutzen: So sicherst du dir stabile
@@ -38,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-
  fuer-dich:nutzen:2026-12-27@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
+DTSTAMP:20261223T122756Z
 DTSTART:20261227T104500Z
 DTEND:20261227T110000Z
 SUMMARY:Instagram: Carsharing oder eigenes Auto: Welche Kosten fallen 
@@ -51,38 +66,39 @@ URL:https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lo
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:instagram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgara
- ntie-gas:nutzen:2026-12-29@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
+UID:instagram:2026-10-05-die-50-30-20-regel-einfach-erklaert:nutzen:20
+ 26-12-29@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
 DTSTART:20261229T104500Z
 DTEND:20261229T110000Z
-SUMMARY:Instagram: Sicher heizen: Welche Kosten sind geschützt (nutzen)
+SUMMARY:Instagram: 50-30-20-Regel: Was tun\, wenn die Miete kaum Spiel
+ raum (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schu
- etzt-dich-eine-preisgarantie-gas/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
- uetzt-dich-eine-preisgarantie-gas/
+ : https://franksfinanzcheck.de/posts/2026-10-05-die-50-30-20-regel-ei
+ nfach-erklaert/
+URL:https://franksfinanzcheck.de/posts/2026-10-05-die-50-30-20-regel-e
+ infach-erklaert/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:instagram:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten
- -ehrlich:nutzen:2026-12-31@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
+UID:instagram:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-i
+ m-oktober:nutzen:2026-12-31@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
 DTSTART:20261231T104500Z
 DTEND:20261231T110000Z
-SUMMARY:Instagram: Ferienwohnungen vergleichen: Was kostet eine Nacht 
- (nutzen)
+SUMMARY:Instagram: Heizperiode Beginn 2026: Warum der Gas-Check im Okt
+ ober (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-verglei
- ch-so-rechnest-du-kosten-ehrlich/
-URL:https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergle
- ich-so-rechnest-du-kosten-ehrlich/
+ : https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-20
+ 26-warum-der-gas-check-im-oktober/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2
+ 026-warum-der-gas-check-im-oktober/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:n
  utzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
+DTSTAMP:20261223T122756Z
 DTSTART:20270102T104500Z
 DTEND:20270102T110000Z
 SUMMARY:Instagram: Geld abheben im Ausland: Wo die Gebühren wirklich e
@@ -95,24 +111,23 @@ URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:instagram:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstig
- e-tarife-fuer-2026:nutzen:2027-01-03@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
+UID:instagram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgara
+ ntie-gas:nutzen:2027-01-03@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
 DTSTART:20270103T104500Z
 DTEND:20270103T110000Z
-SUMMARY:Instagram: Preisgarantie Gas: So sicherst du günstige Tarife (
- nutzen)
+SUMMARY:Instagram: Sicher heizen: Welche Kosten sind geschützt (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Instagram\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so-
- sicherst-du-dir-guenstige-tarife-fuer-2026/
-URL:https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so
- -sicherst-du-dir-guenstige-tarife-fuer-2026/
+ : https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schu
+ etzt-dich-eine-preisgarantie-gas/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
+ uetzt-dich-eine-preisgarantie-gas/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:instagram:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-a
  nbieterwechsel:nutzen:2027-01-05@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
+DTSTAMP:20261223T122756Z
 DTSTART:20270105T104500Z
 DTEND:20270105T110000Z
 SUMMARY:Instagram: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Eff

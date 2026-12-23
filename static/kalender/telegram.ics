@@ -6,26 +6,26 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Telegram (Kanal)
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:telegram:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-sta
- bile-tarife:nutzen:2026-12-26@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
-DTSTART:20261226T060000Z
-DTEND:20261226T061500Z
-SUMMARY:Telegram (Kanal): Gaspreisgarantie nutzen: So sicherst du dir 
- stabile Tarife (nutzen)
+UID:telegram:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im
+ -oktober:nutzen:2026-12-23@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20261223T170000Z
+DTEND:20261223T171500Z
+SUMMARY:Telegram (Kanal): Heizperiode Beginn 2026: Warum der Gas-Check
+  im Oktober (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarant
- ie-nutzen-so-sicherst-du-dir-stabile-tarife/
-URL:https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nut
- zen-so-sicherst-du-dir-stabile-tarife/
+ Artikel: https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-be
+ ginn-2026-warum-der-gas-check-im-oktober/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2
+ 026-warum-der-gas-check-im-oktober/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-f
- uer-dich:nutzen:2026-12-27@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
-DTSTART:20261227T060000Z
-DTEND:20261227T061500Z
+ uer-dich:nutzen:2026-12-26@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20261226T060000Z
+DTEND:20261226T061500Z
 SUMMARY:Telegram (Kanal): Carsharing oder eigenes Auto: Welche Kosten 
  fallen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
@@ -36,26 +36,26 @@ URL:https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lo
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2027-01-02@fra
- nksfinanzcheck.de
-DTSTAMP:20261222T195703Z
-DTSTART:20270102T060000Z
-DTEND:20270102T061500Z
-SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
- Internetvertrag (nutzen)
+UID:telegram:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-sta
+ bile-tarife:nutzen:2026-12-27@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20261227T060000Z
+DTEND:20261227T061500Z
+SUMMARY:Telegram (Kanal): Gaspreisgarantie nutzen: So sicherst du dir 
+ stabile Tarife (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbon
- us-sichern/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
- hern/
+ Artikel: https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarant
+ ie-nutzen-so-sicherst-du-dir-stabile-tarife/
+URL:https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nut
+ zen-so-sicherst-du-dir-stabile-tarife/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-
- ehrlich:nutzen:2027-01-03@franksfinanzcheck.de
-DTSTAMP:20261222T195703Z
-DTSTART:20270103T060000Z
-DTEND:20270103T061500Z
+ ehrlich:nutzen:2027-01-02@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20270102T060000Z
+DTEND:20270102T061500Z
 SUMMARY:Telegram (Kanal): Ferienwohnungen vergleichen: Was kostet eine
   Nacht (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
@@ -63,6 +63,21 @@ DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
  vergleich-so-rechnest-du-kosten-ehrlich/
 URL:https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergle
  ich-so-rechnest-du-kosten-ehrlich/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-10-05-die-50-30-20-regel-einfach-erklaert:nutzen:202
+ 7-01-03@franksfinanzcheck.de
+DTSTAMP:20261223T122756Z
+DTSTART:20270103T060000Z
+DTEND:20270103T061500Z
+SUMMARY:Telegram (Kanal): 50-30-20-Regel: Was tun\, wenn die Miete kau
+ m Spielraum (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-10-05-die-50-30-20-r
+ egel-einfach-erklaert/
+URL:https://franksfinanzcheck.de/posts/2026-10-05-die-50-30-20-regel-e
+ infach-erklaert/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR
