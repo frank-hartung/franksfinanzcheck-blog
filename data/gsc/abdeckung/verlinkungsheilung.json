@@ -5,28 +5,21 @@
    "grund": "gleicher Pillar",
    "inlinks_jetzt": 0,
    "meldung": "eingefügt",
-   "quelle": "/posts/2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck/",
-   "ziel": "/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/"
-  },
-  {
-   "grund": "gleicher Pillar",
-   "inlinks_jetzt": 0,
-   "meldung": "eingefügt",
-   "quelle": "/posts/2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen/",
-   "ziel": "/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/"
+   "quelle": "/posts/2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden/",
+   "ziel": "/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/"
   }
  ],
  "geheilt": [
-  "/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/"
+  "/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/"
  ],
  "geschrieben": true,
- "max": 2,
+ "max": 1,
  "nachher_ohne_inlink": [],
  "offen": [],
- "stand": "2026-12-21T17:46:29Z",
+ "stand": "2026-12-23T19:14:43Z",
  "status": "geheilt",
  "verweigert": [],
  "vorher_ohne_inlink": [
-  "/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/"
+  "/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/"
  ]
 }

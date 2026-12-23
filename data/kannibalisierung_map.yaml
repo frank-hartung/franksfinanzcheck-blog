@@ -259,7 +259,12 @@ cluster:
         rolle: "Mobilfunk: Leistungsumfang statt Preis (Abgrenzung nötig)"
         titel: "Handytarife vergleichen: Welche Leistungen nutzt"
         status_massnahme: "nicht veröffentlichen (R3): Kopf-Keyword „Handytarife vergleichen“ gehört 2026-08-26; ohne 301 keine Zusammenführung (R1)"
-    entscheidung: "K5 ist seit 23.11.2026 vollständig kuratiert: 19 Live-Beiträge, jeder mit eigener Rolle. WLAN ist eine eigene Rollenfolge (Empfang 2026-08-14, Router-Standort 2026-11-10, Gerätewahl 2026-09-27, Mesh nachrüsten 2026-11-13); Mobilfunk, Umzug, Störung, VPN und Bandbreite sind Randrollen desselben Clusters. Zwei Entwürfe bleiben ohne Rolle für die Veröffentlichung (R3)."
+      - slug: "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen"
+        status: "live"
+        rolle: "Kostencheck: Handy-Tarif auf versteckte Tarif-Fallen durchleuchten"
+        titel: "Handy-Kosten senken: So entlarvst du teure Tarif-Fallen"
+        status_massnahme: "primär, keine Änderung"
+    entscheidung: "K5 ist seit 23.11.2026 vollständig kuratiert: 18 Live-Beiträge, jeder mit eigener Rolle. WLAN ist eine eigene Rollenfolge (Empfang 2026-08-14, Router-Standort 2026-11-10, Gerätewahl 2026-09-27, Mesh nachrüsten 2026-11-13); Mobilfunk, Umzug, Störung, VPN und Bandbreite sind Randrollen desselben Clusters. Zwei Entwürfe bleiben ohne Rolle für die Veröffentlichung (R3)."
 
   - id: K6-dns
     primaerkeyword: "DNS-Server wechseln"
