@@ -102,7 +102,7 @@ Kabel schlägt Neukauf. So einfach lässt sich WLAN-Frust lösen.
 
 ## Welche Hindernisse fressen dein Signal?
 
-Nicht alle Gegenstände sind gleich schlimm für dein WLAN. Manche Materialien wirken wie ein [Schutzschild](../../posts/2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle/). Sie lassen kaum Wellen durch.
+Nicht alle Gegenstände sind gleich schlimm für dein WLAN. Manche Materialien wirken wie ein [Schutzschild](../../posts/2026-10-09-vpn-zu Hause-schutzschild-oder-unnoetige-fixkosten-falle/). Sie lassen kaum Wellen durch.
 
 Wenn du diese Störer kennst, kannst du sie umgehen. Das hilft dir massiv dabei, den **WLAN-Empfang verbessern** zu können. Metall ist dabei der größte Feind.
 
@@ -198,7 +198,7 @@ Es gibt viele kostenlose Programme für dein Smartphone. Sie zeigen dir genau, w
 
 **Für deinen nächsten Check:** Markiere dir den alten Standort, bevor du den Router verschiebst. Wenn ein Raum besser und ein anderer schlechter versorgt wird, kannst du beide Varianten direkt vergleichen.
 
-**Weiterlesen:** [Ratgeber Internet Dsl](../../pillar/internet-dsl/) **Lesetipp:** [VPN Zuhause: Schutzschild oder unnötige Fixkosten-Falle?](../../posts/2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle/)
+**Weiterlesen:** [Ratgeber Internet Dsl](../../pillar/internet-dsl/) **Lesetipp:** [VPN Zuhause: Schutzschild oder unnötige Fixkosten-Falle?](../../posts/2026-10-09-vpn-zu Hause-schutzschild-oder-unnoetige-fixkosten-falle/)
 
 ## Häufige Fragen
 

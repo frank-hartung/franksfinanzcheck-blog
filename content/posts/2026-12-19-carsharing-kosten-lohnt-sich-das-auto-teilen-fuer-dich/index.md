@@ -78,7 +78,7 @@ Hier schauen wir uns die **Carsharing Kosten** ganz genau an. Wir rechnen nach, 
 
 **Das Wichtigste in Kürze**
 * **Kostenkontrolle:** In unserer Modellrechnung bei 5.000 Kilometern Fahrleistung pro Jahr ist Carsharing oft günstiger als ein eigener Wagen.
-* **[Fixkosten-Falle](../../posts/2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle/):** Ein eigenes Auto verursacht in dieser Beispielrechnung bereits hunderte Euro Kosten pro Monat, ohne dass es einen Meter fährt.
+* **[Fixkosten-Falle](../../posts/2026-10-09-vpn-zu Hause-schutzschild-oder-unnoetige-fixkosten-falle/):** Ein eigenes Auto verursacht in dieser Beispielrechnung bereits hunderte Euro Kosten pro Monat, ohne dass es einen Meter fährt.
 * **Flexibilität:** Wer den **Zweitwagen vermeiden** will, kombiniert meist Carsharing für Kurzstrecken mit Mietwagen für den Urlaub.
 * **Prüfpflicht:** Die **Carsharing Kosten** lohnen sich laut unserer Beispielrechnung vor allem für Stadtbewohner mit geringer Fahrleistung.
 
