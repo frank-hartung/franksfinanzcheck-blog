@@ -2,9 +2,9 @@
 title: "Heizperiode Beginn 2026: Warum der Gas-Check im Oktober"
 description: Pünktlich zum Heizperiode Beginn im Oktober steigen die Kosten. Erfahre, wie du durch Gastarife vergleichen Oktober effektiv Heizkosten senken kannst.
 kurzantwort: Der Oktober ist der strategisch beste Monat für einen Wechsel. Du nutzt die volle Sparwirkung genau dann, wenn dein Verbrauch am höchsten ist. Ein Neukundenbonus Gas kann die Gesamtkosten im ersten Jahr deutlich senken. Er wirkt oft wie ein Rabatt auf den Arbeitspreis.
-date: 2026-12-19T14:36:47Z
-draft: true
-reserve: true
+date: 2026-12-23T07:15:06Z
+draft: false
+reserve_published: 2026-12-23
 tags: ["Gastarif wechseln"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
