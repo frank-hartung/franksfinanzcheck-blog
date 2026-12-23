@@ -1,16 +1,9 @@
 {
   "target": 6,
   "ready": 0,
-  "pool_size": 11,
-  "generated_at": "2026-12-23T10:47:01Z",
+  "pool_size": 10,
+  "generated_at": "2026-12-23T15:56:38Z",
   "candidates": [
-    {
-      "slug": "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
-      "ready": false,
-      "sha256": "f74552be0427a8f4e70449cc06f9885a72de139c33e62cde3c932881620aff88",
-      "measured_at": "2026-12-23T10:45:14Z",
-      "reason": "Zertifikat zurückgezogen: SHA-256 passt nicht mehr zum Entwurf; Nachzertifizierung nötig; vollständige Nachmessung nötig (reserve_recert.py --fix)"
-    },
     {
       "slug": "2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "ready": false,
@@ -171,13 +164,13 @@
     {
       "slug": "2026-12-22-waeschetrockner-kosten-im-vergleich",
       "ready": false,
-      "sha256": "ac30c4a2f274e8bf7c130ae3d6511f3cfb20b7f8c416e3702cf34bb881c9729c",
+      "sha256": "6b3bd1daaf6b49767116fff89670b0e8cb945618c0db92f79c36419d97a79861",
       "flesch": 62.0,
-      "measured_at": "2026-12-23T10:46:58Z",
+      "measured_at": "2026-12-23T15:56:38Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
-        "Umfang: 781 Wörter / 6110 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
+        "Umfang: 781 Wörter / 6111 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
       ],
       "score": 0.929,
       "parts": {
@@ -235,8 +228,22 @@
     }
   ],
   "measurement": {
-    "kind": "full",
-    "run_id": "51310870582",
+    "kind": "partial",
+    "run_id": "51374717764",
     "run_attempt": "1"
+  },
+  "ausgebucht": {
+    "at": "2026-12-23T15:56:35Z",
+    "slugs": [
+      "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen"
+    ],
+    "tool": "scripts/reserve_recert.py"
+  },
+  "recert": {
+    "at": "2026-12-23T15:56:38Z",
+    "renewed": [
+      "2026-12-22-waeschetrockner-kosten-im-vergleich"
+    ],
+    "tool": "scripts/reserve_recert.py"
   }
 }
