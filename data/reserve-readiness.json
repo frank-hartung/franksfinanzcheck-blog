@@ -2,14 +2,14 @@
   "target": 6,
   "ready": 1,
   "pool_size": 11,
-  "generated_at": "2026-12-23T07:19:15Z",
+  "generated_at": "2026-12-23T10:47:01Z",
   "candidates": [
     {
       "slug": "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
       "ready": true,
       "sha256": "f74552be0427a8f4e70449cc06f9885a72de139c33e62cde3c932881620aff88",
       "flesch": 63.1,
-      "measured_at": "2026-12-22T16:39:26Z",
+      "measured_at": "2026-12-23T10:45:14Z",
       "score": 0.968,
       "parts": {
         "spelling": 0.86,
@@ -26,7 +26,7 @@
       "ready": false,
       "sha256": "cdf7317d8565f65e3dde68128756cef52618b83571f1f988e6f841fee44a01d5",
       "flesch": 61.5,
-      "measured_at": "2026-12-23T07:18:05Z",
+      "measured_at": "2026-12-23T10:45:44Z",
       "reason": "Textverständnis-Gate nicht bestanden: R17-KEYWORD-DOPPEL: Verb „vergleichen“ steht zweimal im selben Satz: „Wer jetzt seine Kosten prüfen möchte, kann hier direkt vergleichen: Reiseangebote vergleichen.“ – Keyword in eine fertige Satzschabl",
       "details": [
         "🛑 2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
@@ -50,7 +50,7 @@
       "ready": false,
       "sha256": "28e83835f12908be229041c63223087729959b30631524d61262493f6f9efff2",
       "flesch": 60.2,
-      "measured_at": "2026-12-23T07:18:35Z",
+      "measured_at": "2026-12-23T10:46:17Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -74,7 +74,7 @@
       "ready": false,
       "sha256": "91b97ad03ea00855f9fe2c112b39a6ba1c568afea808d586a2940bb3b317d006",
       "flesch": 61.5,
-      "measured_at": "2026-12-23T07:18:37Z",
+      "measured_at": "2026-12-23T10:46:19Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1175 Wörter / 8697 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1175 Wörter / 8697 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -95,7 +95,7 @@
       "ready": false,
       "sha256": "b6c1018e88857fc3b3a1fd56f36a247ad31caf36e3b234b8150d2418dc415f8e",
       "flesch": 66.5,
-      "measured_at": "2026-12-23T07:19:06Z",
+      "measured_at": "2026-12-23T10:46:50Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
         "🛑 2026-12-22-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
@@ -118,7 +118,7 @@
       "ready": false,
       "sha256": "ccbb1fc65a3e3051d77227bff2fc3bd44c4f16318038b892319e6b62c0f87659",
       "flesch": 60.6,
-      "measured_at": "2026-12-23T07:19:08Z",
+      "measured_at": "2026-12-23T10:46:53Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
       "details": [
         "RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
@@ -140,7 +140,7 @@
       "ready": false,
       "sha256": "1ec7806fe6c32c2007f4d7d102dcbc3027b3b41eecc9bc89080f75aced80c50f",
       "flesch": 61.1,
-      "measured_at": "2026-12-23T07:19:10Z",
+      "measured_at": "2026-12-23T10:46:55Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild."
@@ -161,7 +161,7 @@
       "ready": false,
       "sha256": "b4898ee39bc2ed4829294957d8d5546768a3af2b380a828cfdb6564f7c406ab7",
       "flesch": 62.9,
-      "measured_at": "2026-12-23T07:19:11Z",
+      "measured_at": "2026-12-23T10:46:56Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
@@ -183,7 +183,7 @@
       "ready": false,
       "sha256": "ac30c4a2f274e8bf7c130ae3d6511f3cfb20b7f8c416e3702cf34bb881c9729c",
       "flesch": 62.0,
-      "measured_at": "2026-12-23T07:19:13Z",
+      "measured_at": "2026-12-23T10:46:58Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
@@ -205,7 +205,7 @@
       "ready": false,
       "sha256": "cafec2c54d680ca7276faab5bb607a45b97f40533dda6b12347346830c6b46ae",
       "flesch": 64.4,
-      "measured_at": "2026-12-23T07:19:15Z",
+      "measured_at": "2026-12-23T10:46:59Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 6 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Ein durchschnittlicher Einpersonenhaushalt nutzt rund 120 Liter pro Tag – das entspricht etwa 44 m³ im Jahr.",
       "details": [
         "RS5: 6 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Ein durchschnittlicher Einpersonenhaushalt nutzt rund 120 Liter pro Tag – das entspricht etwa 44 m³ im Jahr.",
@@ -227,7 +227,7 @@
       "ready": false,
       "sha256": "52305ebc77664c83262195c3980d715209c9e86e8c7b46bc895b289f891c5cda",
       "flesch": 62.5,
-      "measured_at": "2026-12-22T16:42:31Z",
+      "measured_at": "2026-12-23T10:47:01Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 956 Wörter / 6977 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 956 Wörter / 6977 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -245,30 +245,8 @@
     }
   ],
   "measurement": {
-    "kind": "partial",
-    "run_id": "51271073766",
+    "kind": "full",
+    "run_id": "51310870582",
     "run_attempt": "1"
-  },
-  "ausgebucht": {
-    "at": "2026-12-23T07:17:38Z",
-    "slugs": [
-      "2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober"
-    ],
-    "tool": "scripts/reserve_recert.py"
-  },
-  "recert": {
-    "at": "2026-12-23T07:19:15Z",
-    "renewed": [
-      "2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-      "2026-12-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
-      "2026-12-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
-      "2026-12-22-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
-      "2026-12-22-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
-      "2026-12-22-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
-      "2026-12-22-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
-      "2026-12-22-waeschetrockner-kosten-im-vergleich",
-      "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden"
-    ],
-    "tool": "scripts/reserve_recert.py"
   }
 }
