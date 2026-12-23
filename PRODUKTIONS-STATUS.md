@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-23 19:58 UTC  
+**Stand:** 2026-12-23 22:12 UTC  
 **Stufe:** OK  
-**Befund:** Letzter Publikationstag (2026-12-23): 2 Artikel – Ziel erfüllt. – Bestand: 12 förderfähig in der Re-Queue, 12 von Gates gehalten (ältester 12 Tage: Redaktions-Standard: RS1, RS2)
+**Befund:** Letzter Publikationstag (2026-12-23): 2 Artikel – Ziel erfüllt. – Bestand: 12 förderfähig in der Re-Queue, 12 von Gates gehalten (ältester 12 Tage: ki-autopilot-rueckhalt (2026-12-15): YMYL-Bestand gesperrt (E09: Prüfung ist älter als 45 Tage, E10: nächster Review-Termin ist überfällig) – automatisch zurückgehalten, Rest des Bestands bleibt live. Zurück live nur mit gültiger Fachprüfung (editorial_review_gate – seal).)
 
 | Kennzahl | Wert |
 |---|---|
