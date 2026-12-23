@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
   "titel": "Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?",
-  "erzeugt": "2026-12-23 11:48 UTC",
+  "erzeugt": "2026-12-23 17:41 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 4 Tagen (Intervall 45 Tage)",
-    "alter_tage": 4,
+    "grund": "frisch geprüft vor 0 Tagen (Intervall 45 Tage)",
+    "alter_tage": 0,
     "intervall": 45,
-    "frist": "2027-02-02",
-    "restlaufzeit": 41
+    "frist": "2027-02-06",
+    "restlaufzeit": 45
   },
   "geo": {
     "punkte": 5,
@@ -111,31 +111,19 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die Angabe, dass ein guter Schutz drei bis sechs volle Monatsausgaben umfassen soll.",
-      "stelle": "Ein guter Schutz umfasst drei bis sechs volle Monatsausgaben",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140"
-    },
-    {
-      "typ": "luecke",
-      "text": "Keine Quelle für die Aussage, dass Einlagen in der EU bis zu einer festen Grenze gesetzlich gesichert sind.",
-      "stelle": "In der EU ist dein Guthaben bis zu einer festen Grenze gesetzlich sicher",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100"
-    },
-    {
-      "typ": "luecke",
-      "text": "Fehlende Belegangabe für die Steuerbefreiung von Sparer‑Zinsen und den genannten Freibetrag.",
-      "stelle": "Zinsen auf deinem Konto unterliegen der Steuer auf Kapitalerträge; es gibt jedoch einen Freibetrag für Sparer (dies ist ein Modellwert)",
-      "beleg": "https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712"
-    },
-    {
-      "typ": "luecke",
-      "text": "Keine Quelle für die Empfehlung, zunächst einen Puffer von etwa 1.000 € aufzubauen.",
-      "stelle": "Parallel solltest du jedoch einen kleinen Schutz von etwa 1.000 € aufbauen",
+      "text": "In der EU ist dein Guthaben bis zu einer gewissen Grenze gesetzlich gesichert; das ist ein Modellwert.",
+      "stelle": "In der EU ist dein Guthaben bis zu einer gewissen Grenze gesetzlich gesichert; das ist ein Modellwert.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
+    },
+    {
+      "typ": "luecke",
+      "text": "Wir prüfen die bekannte Drei-Monats-Regel.",
+      "stelle": "In diesem Artikel prüfen wir die bekannte Drei-Monats-Regel.",
+      "beleg": ""
     }
   ],
   "fehler": [],
-  "fassung_sha256": "674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599",
-  "text_sha256": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fassung_sha256": "d0fa00aef87c8023e1b08cf690c9c061b7141fb32075c2cebb0246354dec0048",
+  "text_sha256": "cca6d8b5834246a10e4ce119915dc6ea773837ecda210797f624a6c5eeee4ec8",
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
 }

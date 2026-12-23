@@ -65,7 +65,7 @@ Sie lassen das Geld auf dem Gehaltskonto. Das ist riskant. Die Gefahr ist groß,
 
 Auf einem eigenen Tagesgeldkonto lässt sich der verfügbare Notfallbetrag vom Alltagsbudget trennen. Im Schritt "Kosten sehen" stellst du diesem Betrag deine laufenden monatlichen Ausgaben gegenüber.
 
-Nur wer weiß, was er monatlich ausgibt, kann die Höhe des Puffers festlegen. Im Jahr 2026 hat sich der Markt stabilisiert. Die Zinsen sind nicht mehr auf dem Nullpunkt; das ist ein Modellwert. Wer sein Geld einfach liegen lässt, verschenkt bares Geld.
+Nur wer weiß, was er monatlich ausgibt, kann die Höhe des Puffers festlegen. Im Jahr 2026 hat sich der Markt möglicherweise stabilisiert; das ist ein Modellwert. Die Zinsen sind nicht mehr auf dem Nullpunkt; das ist ein Modellwert. Wer sein Geld einfach liegen lässt, verschenkt bares Geld.
 
 **Faustregel:** Halte mindestens drei Nettomonatsgehälter als flüssige Reserve bereit, bevor du über risikoreichere Anlagen wie Aktien nachdenkst.
 

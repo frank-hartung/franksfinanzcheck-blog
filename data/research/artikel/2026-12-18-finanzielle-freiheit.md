@@ -1,11 +1,11 @@
 # Faktenfrische: Notgroschen aufbauen schritt für schritt: Sparplan
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-23 11:48 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-23 17:41 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-18-finanzielle-freiheit/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** frisch geprüft vor 1 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 0 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Notgroschen aufbauen schritt für schritt, Notfallfonds, Geld beiseite legen, Finanzielle Freiheit, Notgroschen, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren, Bank, aufbauen
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
@@ -62,12 +62,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (groq:openai/gpt-oss-120b)
 
-- **praezision** – Superlative Aussage ohne Nachweis, dass Automatisierung der wichtigste Hebel ist. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140>)
-- **luecke** – Prognose zu attraktiven Bankkonditionen 2026 ohne belegbare Quelle. (Beleg: <https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410>)
-- **praezision** – Superlative Behauptung, dass ein Tagesgeldkonto der beste Ort ist, ohne Messgrundlage. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
-- **praezision** – Behauptung über technische Möglichkeit der Kopplung von Sparraten an Ausgaben ohne Nachweis. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100>)
+- **luecke** – Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710>)
+- **luecke** – Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel. (Beleg: <https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410>)
+- **luecke** – Achte bei der Wahl des Kontos auf die Einlagensicherung. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100>)
 
 ## Offene GEO-Punkte
 

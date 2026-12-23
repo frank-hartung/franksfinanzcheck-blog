@@ -53,7 +53,7 @@ Ein kluger Haushalt sorgt rechtzeitig vor. Die wichtige Frage lautet: Welche **[
 
 Du sicherst dir damit deine Freiheit in der Krise. Ein voller **Puffer** schützt dich vor neuen Schulden.
 
-In diesem Artikel prüfen wir die bekannte Drei-Monats-Regel. Wir zeigen dir, wie du deine **[finanzielle](../../posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/) Reserve** berechnest. Zudem erfährst du, wo du heute gute **tagesgeld Zinsen** für dein Geld findest.
+In diesem Artikel betrachten wir die bekannte Drei-Monats-Regel. Wir zeigen dir, wie du deine **[finanzielle](../../posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/) Reserve** berechnest. Zudem erfährst du, wo du heute gute **tagesgeld Zinsen** für dein Geld findest.
 
 **Das Wichtigste in Kürze**
 * Deine festen Kosten bilden die Basis für die Summe. Dein Gehalt ist weniger wichtig.
@@ -182,7 +182,7 @@ Nutze diese Liste für den Status von deinem Polster. Wenn du alles mit "Ja" bea
 
 ## Warum die Zinsen auf dem Tagesgeld wichtig sind
 
-Bei steigenden Preisen darf dein Geld nicht an Wert verlieren. Die **tagesgeld Zinsen** helfen dir dabei. Sie gleichen den Verlust durch die Inflation zumindest zum Teil aus. Auch wenn die Zinsen oft niedrig sind, mindern sie den realen Schaden.
+Bei steigenden Preisen darf dein Geld nicht an Wert verlieren. Die **tagesgeld Zinsen** helfen dir dabei. Sie gleichen den Verlust durch die Inflation zumindest zum Teil aus; das ist ein Modellwert. Auch wenn die Zinsen oft niedrig sind, mindern sie den realen Schaden.
 
 Vergleiche die Anbieter konsequent. Einige Banken locken neue Kunden mit hohen Zinsen für kurze Zeit; das ist ein Beispiel.
 
@@ -195,7 +195,7 @@ Wähle niemals ein Produkt mit Risiko, nur weil die Rendite dort höher ist. Dei
 ## Häufige Fragen
 
 ### Muss ich den Notgroschen versteuern?
-Zinsen auf deinem Konto unterliegen der Steuer auf Kapitalerträge; ein möglicher Freibetrag für Sparer wird häufig genannt (dies ist ein Modellwert). Die konkrete Höhe kann variieren. Dies ist eine Annahme nach dem aktuellen Recht für Steuern. Du solltest deiner Bank einen Auftrag zur Freistellung geben. So führt die Bank die Steuer nicht automatisch ab.
+Zinsen auf deinem Konto können der Steuer auf Kapitalerträge unterliegen; ein möglicher Freibetrag für Sparer wird häufig genannt (dies ist ein Modellwert). Die konkrete Höhe kann variieren. Dies ist eine Annahme nach dem aktuellen Recht für Steuern. Du solltest deiner Bank einen Auftrag zur Freistellung geben. So führt die Bank die Steuer nicht automatisch ab.
 
 ### Was mache ich, wenn ich den Notgroschen anbrechen muss?
 Keine Panik, genau dafür ist das Geld da. Wenn das Auto in die Werkstatt muss, nutze den Puffer. Wichtig ist nur der Plan für die Zeit danach. Sobald die Krise vorbei ist, musst du das Loch wieder füllen. Setze andere Ziele beim Sparen kurz aus. Die **notgroschen Höhe** sollte schnell wieder den alten Stand erreichen.

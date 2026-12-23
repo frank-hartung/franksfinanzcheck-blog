@@ -1,11 +1,11 @@
 # Faktenfrische: Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-23 11:48 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-23 17:41 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/index.md`
 - **Themenwelt:** mietwagen
-- **Fälligkeit:** frisch geprüft vor 5 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **Fälligkeit:** frisch geprüft vor 0 Tagen (Intervall 30 Tage) (Klasse: saisonal)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Reisekasse füllen, Urlaubsbudget, Geld für Urlaub sparen, Cashback Tipps, Reisekasse, Mietwagen, Kaution, Selbstbeteiligung, Reise, füllen, deinen, nächsten
 - **Kanäle:** rss:Verbraucherzentrale – Reise, web:verbraucherzentrale.de
@@ -46,11 +46,12 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt.
+- **luecke** – Durch den Check von Strom-, Gas- und Internetverträgen lässt sich oft eine Summe von 300 € im Jahr für die Reisekasse gewinnen (Modellrechnung). (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Kleine Beträge summieren sich über das Jahr auf beachtliche Beträge (Modellrechnung). (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Bei einem Einkaufswert von 200 € und einer Rate von 5 % erhältst du 10 € zurück (Modellrechnung). (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
 - **praezision** – Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **luecke** – Ein Vergleich lohnt sich hier fast immer. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
 
 ## Offene GEO-Punkte
 

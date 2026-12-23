@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
   "titel": "Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen",
-  "erzeugt": "2026-12-23 11:48 UTC",
+  "erzeugt": "2026-12-23 17:41 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 4 Tagen (Intervall 45 Tage)",
-    "alter_tage": 4,
+    "grund": "frisch geprüft vor 0 Tagen (Intervall 45 Tage)",
+    "alter_tage": 0,
     "intervall": 45,
-    "frist": "2027-02-02",
-    "restlaufzeit": 41
+    "frist": "2027-02-06",
+    "restlaufzeit": 45
   },
   "geo": {
     "punkte": 6,
@@ -106,22 +106,9 @@
       "zitierbar": false
     }
   ],
-  "befunde": [
-    {
-      "typ": "luecke",
-      "text": "Keine Quelle bestätigt die EU‑weite Einlagensicherung bis 100.000 € pro Person.",
-      "stelle": "Innerhalb der Europäischen Union sind Guthaben bis zu 100.000 € pro Bank und Person gesetzlich geschützt",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
-    },
-    {
-      "typ": "luecke",
-      "text": "Keine Quelle belegt, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft zu attraktiven Zinsen führt.",
-      "stelle": "Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
-    }
-  ],
+  "befunde": [],
   "fehler": [],
   "fassung_sha256": "3b7b75d9b309e2a684872270a438daca588a56d19ea2d24e2d7a3b3b00863865",
   "text_sha256": "2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
 }

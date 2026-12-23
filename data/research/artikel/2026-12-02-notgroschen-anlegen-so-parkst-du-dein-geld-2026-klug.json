@@ -1,16 +1,16 @@
 {
   "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
   "titel": "Notgroschen anlegen: So parkst du dein Geld 2026 klug",
-  "erzeugt": "2026-12-23 11:48 UTC",
+  "erzeugt": "2026-12-23 17:41 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 4 Tagen (Intervall 45 Tage)",
-    "alter_tage": 4,
+    "grund": "frisch geprüft vor 0 Tagen (Intervall 45 Tage)",
+    "alter_tage": 0,
     "intervall": 45,
-    "frist": "2027-02-02",
-    "restlaufzeit": 41
+    "frist": "2027-02-06",
+    "restlaufzeit": 45
   },
   "geo": {
     "punkte": 4,
@@ -112,31 +112,19 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die Aussage, dass das Girokonto wegen fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition ist.",
-      "stelle": "Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition.",
+      "text": "Keine Quelle für die Aussage, dass sich der Markt 2026 stabilisiert hat und die Zinsen nicht mehr bei Null liegen.",
+      "stelle": "Im Jahr 2026 hat sich der Markt stabilisiert. Die Zinsen sind nicht mehr auf dem Nullpunkt; das ist ein Modellwert.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
     },
     {
-      "typ": "luecke",
-      "text": "Keine Quelle für die genannte Tagesgeld‑Zinsrate von 3,5 % p.a.",
+      "typ": "praezision",
+      "text": "Die genannte Zinsrate von 3,5 % für Tagesgeldkonten wird ohne Quelle angegeben; die aktuelle Basiszinssatz‑Information der Bundesbank liegt bei 2,02 % (ab 01.01.2027).",
       "stelle": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
-    },
-    {
-      "typ": "luecke",
-      "text": "Keine Quelle für die Angabe, dass Einlagen in der EU bis 100.000 € pro Person und Bank geschützt sind.",
-      "stelle": "Innerhalb der EU sind Guthaben bis 100.000 € pro Person und Bank gesetzlich geschützt; das ist ein Rechenbeispiel.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Keine Quelle für den genannten Sparer‑Pauschbetrag von 1.000 € (Stand 2024/2025/2026).",
-      "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026); das ist eine Modellannahme.",
-      "beleg": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410"
     }
   ],
   "fehler": [],
-  "fassung_sha256": "f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c",
-  "text_sha256": "419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fassung_sha256": "8b449d6e0629a763a54dbd4051f6da617d1b3fad2911d6df5f41f2b71eb71e8c",
+  "text_sha256": "f80dec6e80171715b09f2259579e54d29f5e3fe36ff7f7a25b6af129440b947f",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
 }

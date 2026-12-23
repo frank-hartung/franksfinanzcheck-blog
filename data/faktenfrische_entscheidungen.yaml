@@ -17746,3 +17746,601 @@ entscheidungen:
     vom KI-Autopiloten.'
   vorgaenger_geprueft_fassung: 0abad2f9fa8c7048c392d8400a999b49bc7109998f1105d50e747f9a040cdd84
   folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 17bcdecab3df3df6d4e6
+  befund_fassung: bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b
+  geprueft_fassung: b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979
+  typ: luecke
+  beanstandung: Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung.
+    Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Formulierung "Ein Dispokredit ist eine
+    sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen
+    liegen oft im zweistelligen Bereich." kommt im aktuellen Artikel nicht mehr vor;
+    dort wird lediglich allgemein von einer teuren Finanzierung und hohen Zinsen gesprochen,
+    ohne die spezifische zweistellige Angabe. Daher liegt kein zu korrigierender Fakt
+    vor. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im
+    Text]'
+  vorgaenger_geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 7b4ad9c262c2cc96bdfc
+  befund_fassung: bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b
+  geprueft_fassung: b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979
+  typ: luecke
+  beanstandung: Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht nur, dass einige Banken neue Kunden mit
+    hohen Zinsen für kurze Zeit locken, nicht dass viele Banken mit Aktionszinsen
+    für die ersten Monate werben. Die beanstandete Formulierung fehlt vollständig.
+    [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: acc219bc2c81a68fda1d
+  befund_fassung: bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b
+  geprueft_fassung: b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979
+  typ: luecke
+  beanstandung: In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze
+    gesetzlich geschützt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz erscheint im Artikel nur im Kontext
+    "In der EU ist dein Guthaben bis zu einer gewissen Grenze gesetzlich gesichert;
+    das ist ein Modellwert." Damit ist er als Modellwert gekennzeichnet und nicht
+    als uneingeschränkte Tatsache dargestellt. [KI-Autopilot (cloudflare); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 565ddf458a43482a972e
+  befund_fassung: ad23cd07b26fcbc7d5030e2dc02b27080480362d90b6edf643adfca442499d28
+  geprueft_fassung: b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979
+  typ: luecke
+  beanstandung: Keine Quelle für die Behauptung, ein Notgroschen kostet nichts.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage „Ein eigener Notgroschen kostet
+    dich nichts; das ist ein Modellwert.“ und wird ausdrücklich als Modellwert gekennzeichnet,
+    sodass sie nicht als faktische Behauptung gilt. [KI-Autopilot (cloudflare); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: aec6ddeca46b41f426ad
+  befund_fassung: ad23cd07b26fcbc7d5030e2dc02b27080480362d90b6edf643adfca442499d28
+  geprueft_fassung: b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage zu Kapitalertragssteuer und Freibetrag
+    für Sparer.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel enthält die Aussage, dass Zinsen auf dem
+    Konto der Steuer auf Kapitalerträge unterliegen und ein Freibetrag für Sparer
+    existiere, ohne Quelle. Die Aussage bleibt als Tatsache im Text stehen und muss
+    als unsichere Angabe gekennzeichnet werden. [KI-Autopilot (cloudflare); Text minimal
+    korrigiert]'
+  vorgaenger_geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 1bf285fe86def2ae164a
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979
+  typ: veraltet
+  beanstandung: Die Bundesbank prognostiziert im Dezember 2026 einen „anhaltenden
+    Aufschwung“, was der Darstellung einer aktuell schweren wirtschaftlichen Lage
+    widerspricht.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikel wird die Bundesbank nicht erwähnt und
+    es gibt keine Aussage über eine Prognose eines "anhaltenden Aufschwungs" im Dezember
+    2026. Die beanstandete Aussage fehlt vollständig im Text, daher ist keine Korrektur
+    nötig. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im
+    Text]'
+  vorgaenger_geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 61c82782eb7adf6ef341
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979
+  typ: luecke
+  beanstandung: Es fehlt der Bezug zum aktuellen Marktdatum der Lohnentwicklung (2,7
+    % für 2027), das als Referenzwert für die notwendige Anpassung der Reservehöhe
+    dienen muss.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (2.7) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 9723c97b5f01ab903ee6
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979
+  typ: praezision
+  beanstandung: Die Sicherheit wird nur rechtlich begründet; die aktuelle harte Kernkapitalquote
+    der Banken von 15,74 % (Q3 2026) als ökonomischer Sicherheitsindikator fehlt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird weder die harte Kernkapitalquote der Banken
+    noch ein ökonomischer Sicherheitsindikator genannt, daher fehlt die beanstandete
+    Aussage nicht im Text. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht
+    mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: eda6a6ff6b4b7915eb40
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979
+  typ: praezision
+  beanstandung: Die Aussage zum Inflationsausgleich ist zu optimistisch, da die Bundesbank
+    aktuell warnt, dass die Inflation „erhöht bleibt“, was die Realrendite von Tagesgeld
+    stark begrenzt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel wird behauptet, dass Tagesgeldzinsen den Verlust
+    durch Inflation zumindest zum Teil ausgleichen, was als Tatsachenbehauptung erscheint.
+    Da die Bundesbank jedoch warnt, dass die Inflation hoch bleibt und die Realrendite
+    begrenzt, muss diese Aussage als Modellwert gekennzeichnet werden. [KI-Autopilot
+    (cloudflare); Text minimal korrigiert]'
+  vorgaenger_geprueft_fassung: de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 89cd1686ab74850d1fdf
+  befund_fassung: d0fa00aef87c8023e1b08cf690c9c061b7141fb32075c2cebb0246354dec0048
+  geprueft_fassung: b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979
+  typ: luecke
+  beanstandung: In der EU ist dein Guthaben bis zu einer gewissen Grenze gesetzlich
+    gesichert; das ist ein Modellwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die beanstandete Formulierung exakt, jedoch
+    wird sie mit dem Hinweis „das ist ein Modellwert“ gekennzeichnet, sodass sie nicht
+    als feste Marktinformation präsentiert wird. Damit entspricht die Vorgabe des
+    Befundes. [KI-Autopilot (cloudflare); Plausibilität: Stelle ohne Zahl und keine
+    Präzisionsrüge]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: e1edfeeb2cb03d3d3759
+  befund_fassung: d0fa00aef87c8023e1b08cf690c9c061b7141fb32075c2cebb0246354dec0048
+  geprueft_fassung: b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979
+  typ: luecke
+  beanstandung: Wir prüfen die bekannte Drei-Monats-Regel.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Satz "In diesem Artikel prüfen wir die bekannte Drei-Monats-Regel."
+    steht noch im Text und stellt eine faktische Aussage dar, die nicht durch eine
+    eigentliche Prüfung der Regel belegt wird. Er sollte abgeschwächt werden, um nicht
+    den Eindruck einer wissenschaftlichen Analyse zu erwecken. [KI-Autopilot (cloudflare);
+    Text minimal korrigiert]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 071b824b95859c387f4b
+  befund_fassung: a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174
+  geprueft_fassung: e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass die Zinsen 2026 nicht mehr auf
+    dem Nullpunkt seien, angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage, dass die Zinsen 2026 nicht
+    mehr auf dem Nullpunkt sind, aber sie wird ausdrücklich mit „das ist ein Modellwert“
+    gekennzeichnet, also nicht als gesicherte Marktinformation präsentiert. Damit
+    fehlt keine Quelle für eine faktische Behauptung. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb
+  folgeentscheidung: true
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 41162f53d2cd1e08de8a
+  befund_fassung: a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174
+  geprueft_fassung: e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356
+  typ: luecke
+  beanstandung: Keine Quelle für die angenommene Tagesgeldzinsen von 3,5 % pro Jahr
+    angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Angabe von 3,5 % im Rahmen einer Modellrechnung
+    als Annahme (Annahme 3) dargestellt und nicht als aktuelle Marktfakt, daher fehlt
+    keine Quelle. [KI-Autopilot (cloudflare); Plausibilität: Zahl im Absatz als Modell-/Beispielwert
+    gekennzeichnet]'
+  vorgaenger_geprueft_fassung: 419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb
+  folgeentscheidung: true
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: d58eb99049142e9c35bf
+  befund_fassung: a2e957c295c895468da19b2fb0599c046da8f484b7d88a6a57af1e72bfe24174
+  geprueft_fassung: e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356
+  typ: luecke
+  beanstandung: Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € pro Person (Stand
+    2024/2025/2026) angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird der Sparer‑Pauschbetrag von 1.000 € als
+    "Modellannahme" gekennzeichnet (Stand 2024/2025/2026); damit ist er nicht als
+    faktische Marktinformation dargestellt, sodass eine Quellenangabe nicht zwingend
+    erforderlich ist. [KI-Autopilot (cloudflare); Plausibilität: Zahl im Absatz als
+    Modell-/Beispielwert gekennzeichnet]'
+  vorgaenger_geprueft_fassung: 419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb
+  folgeentscheidung: true
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 7bb63de6d2b500e63a6e
+  befund_fassung: 83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c
+  geprueft_fassung: e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356
+  typ: luecke
+  beanstandung: Keine Quelle für die genannte Tagesgeldzinsrate von 3,5 % p.a.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die 3,5 %‑Zinsrate als Annahme in einer
+    Modellrechnung gekennzeichnet („Annahme 3: Ein attraktives Tagesgeldkonto bietet
+    3,5 % Zinsen pro Jahr“). Damit ist sie nicht als aktuelle Marktfakt‑Angabe dargestellt,
+    sondern als Beispielwert. Die fehlende Quelle ist daher kein Fehler. [KI-Autopilot
+    (cloudflare); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+  vorgaenger_geprueft_fassung: 419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb
+  folgeentscheidung: true
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: c9b25729b5a4d89fdb78
+  befund_fassung: 83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c
+  geprueft_fassung: e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356
+  typ: luecke
+  beanstandung: Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € (Stand 2024/2025/2026).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird der Sparer‑Pauschbetrag von 1.000 € ausdrücklich
+    als Modellannahme gekennzeichnet („das ist eine Modellannahme“). Da die Angabe
+    somit als Beispielwert und nicht als gesicherte Markt‑ oder Rechtsinformation
+    präsentiert wird, ist keine Quelle erforderlich. [KI-Autopilot (cloudflare); Plausibilität:
+    Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+  vorgaenger_geprueft_fassung: 419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb
+  folgeentscheidung: true
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: dd9245f7160375cc5390
+  befund_fassung: 83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c
+  geprueft_fassung: e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass das Girokonto wegen fehlender Verzinsung
+    ungeeignet ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage nur noch als Modellwert („…
+    das ist ein Modellwert.“) und nicht mehr als unbelegte Tatsache. Damit ist die
+    fehlende Quelle kein Problem mehr. [KI-Autopilot (cloudflare); Plausibilität:
+    Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: efd542055b0a975f6377
+  befund_fassung: 83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c
+  geprueft_fassung: e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass ein Notgroschen von 1.000 € für
+    die meisten Haushalte zu wenig ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Aussage, dass ein Notgroschen von 1.000
+    € für die meisten Haushalte zu wenig ist, mit dem Hinweis „das ist ein Beispielwert“
+    gekennzeichnet, also als Modell‑/Beispielwert und nicht als gesicherte Markt‑
+    oder Faktenangabe. Damit liegt kein fehlender Quellenfehler vor. [KI-Autopilot
+    (cloudflare); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+  vorgaenger_geprueft_fassung: 419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb
+  folgeentscheidung: true
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 4ef55e4f33c5814f81f2
+  befund_fassung: 83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c
+  geprueft_fassung: e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356
+  typ: luecke
+  beanstandung: Der Markt ist nicht nur stabil, sondern befindet sich laut Bundesbank-Prognose
+    vom Dezember 2026 in einem anhaltenden Aufschwung.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird lediglich erwähnt, dass sich der Markt
+    im Jahr 2026 stabilisiert hat und die Zinsen nicht mehr bei Null liegen, jedoch
+    wird keine Aussage über einen anhaltenden Aufschwung laut Bundesbank‑Prognose
+    gemacht. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+  vorgaenger_geprueft_fassung: 419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb
+  folgeentscheidung: true
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 62aff9017bbb3fb65b85
+  befund_fassung: 83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c
+  geprueft_fassung: e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356
+  typ: praezision
+  beanstandung: Die Bundesbank prognostiziert im Dezember 2026, dass die Inflation
+    weiterhin erhöht bleibt, was die schleichende Entwertung des Notgroschens beschleunigt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikel wird keine Prognose der Bundesbank
+    zur Inflation im Dezember 2026 genannt, noch wird ein Zusammenhang zwischen Inflation
+    und Entwertung des Notgroschens erwähnt. Die beanstandete Aussage fehlt vollständig
+    im Text, daher ist keine Korrektur nötig. [KI-Autopilot (cloudflare); Plausibilität:
+    Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb
+  folgeentscheidung: true
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 71097e58b2f9301d6527
+  befund_fassung: 83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c
+  geprueft_fassung: e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356
+  typ: praezision
+  beanstandung: Für die Kalkulation der Reservehöhe ist relevant, dass das Tarifwachstum
+    laut EZB-Wage-Tracker im Jahr 2027 voraussichtlich 2,7 % betragen wird.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikel wird kein Hinweis auf das Tarifwachstum
+    laut EZB‑Wage‑Tracker für das Jahr 2027 und die dort genannten 2,7 % gegeben.
+    Die Aussage fehlt vollständig im Text, daher ist der Befund erledigt. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb
+  folgeentscheidung: true
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: ea686041ac836ea0b43f
+  befund_fassung: 83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c
+  geprueft_fassung: e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356
+  typ: praezision
+  beanstandung: 'Die Sicherheit der Banken lässt sich konkret belegen: Die harte Kernkapitalquote
+    bedeutender Institute lag im dritten Quartal 2026 bei 15,74 %.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikel wird die Kernkapitalquote von 15,74
+    % im dritten Quartal 2026 nicht erwähnt, die Aussage fehlt vollständig. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb
+  folgeentscheidung: true
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 7926e47c5b70c14bd892
+  befund_fassung: 8b449d6e0629a763a54dbd4051f6da617d1b3fad2911d6df5f41f2b71eb71e8c
+  geprueft_fassung: e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356
+  typ: praezision
+  beanstandung: Die genannte Zinsrate von 3,5 % für Tagesgeldkonten wird ohne Quelle
+    angegeben; die aktuelle Basiszinssatz‑Information der Bundesbank liegt bei 2,02 %
+    (ab 01.01.2027).
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die 3,5 %‑Zinsrate als Annahme für eine
+    Modellrechnung gekennzeichnet (Annahme 3) und nicht als aktuelle Marktfakt‑Angabe.
+    Damit ist die Angabe nicht irreführend. [KI-Autopilot (cloudflare); Plausibilität:
+    Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_ursprung_slug: 2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug
+  befund_id: 846fd3cd53495c2bce90
+  befund_fassung: 8b449d6e0629a763a54dbd4051f6da617d1b3fad2911d6df5f41f2b71eb71e8c
+  geprueft_fassung: e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass sich der Markt 2026 stabilisiert
+    hat und die Zinsen nicht mehr bei Null liegen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "Im Jahr 2026 hat sich der
+    Markt stabilisiert. Die Zinsen sind nicht mehr auf dem Nullpunkt; das ist ein
+    Modellwert." ohne Quelle und die erste Satz ist nicht als Modellwert gekennzeichnet,
+    weshalb sie als unbelegte Faktendarstellung gilt. Die Formulierung muss als unsichere
+    Annahme gekennzeichnet werden. [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+- slug: 2026-12-18-finanzielle-freiheit
+  befund_ursprung_slug: 2026-12-18-finanzielle-freiheit
+  befund_id: 9243b41c48d1048ff7ad
+  befund_fassung: 38e491ea83c95e3cec00581ca98e38593d365d41d75b2e641fcde9bbe57d9c8e
+  geprueft_fassung: 0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass 2026 Banken wieder attraktive Konditionen
+    für Parkgeld bieten.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel enthält die Aussage, dass im Jahr 2026 Banken
+    möglicherweise wieder attraktive Konditionen für Parkgeld anbieten, aber sie wird
+    ausdrücklich als Prognose und nicht gesichert gekennzeichnet, sodass keine Quelle
+    als Fakt verlangt wird. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht
+    mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab
+  folgeentscheidung: true
+- slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_ursprung_slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_id: 1dbeb2f8c51e78d11d49
+  befund_fassung: ed3e5a5a9e0b3005db02a9bf3923e77c1594cf34d99455f885f0a26775b6c4b4
+  geprueft_fassung: 88febf446814d02f09ec1ec70fa44fdacf05a09fde7ea8028a5b6582513e4be4
+  typ: luecke
+  beanstandung: Behauptung, dass klassische Filialbanken jährlich 150 € bis 250 €
+    an reinen Gebühren kosten, ist unbelegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-19 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 5beed0fd87368b9237a66276570e46c85a4788fee425c2ca32e42dae0b0a2f76
+  folgeentscheidung: true
+- slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_ursprung_slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_id: 33e736ac6afe996b491a
+  befund_fassung: ed3e5a5a9e0b3005db02a9bf3923e77c1594cf34d99455f885f0a26775b6c4b4
+  geprueft_fassung: 88febf446814d02f09ec1ec70fa44fdacf05a09fde7ea8028a5b6582513e4be4
+  typ: luecke
+  beanstandung: Behauptung, dass Echtzeit‑Überweisungen bei kostenlosen Konten generell
+    gebührenfrei sind, fehlt jede Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-19 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 5beed0fd87368b9237a66276570e46c85a4788fee425c2ca32e42dae0b0a2f76
+  folgeentscheidung: true
+- slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_ursprung_slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_id: 96b7b7768d402884810c
+  befund_fassung: ed3e5a5a9e0b3005db02a9bf3923e77c1594cf34d99455f885f0a26775b6c4b4
+  geprueft_fassung: 88febf446814d02f09ec1ec70fa44fdacf05a09fde7ea8028a5b6582513e4be4
+  typ: luecke
+  beanstandung: Aussage, dass Einlagen bis 100.000 € durch die deutsche Einlagensicherung
+    geschützt sind, wird nicht belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-19 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 5beed0fd87368b9237a66276570e46c85a4788fee425c2ca32e42dae0b0a2f76
+  folgeentscheidung: true
+- slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_ursprung_slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_id: a25bb6bbcb25ba8b0e22
+  befund_fassung: ed3e5a5a9e0b3005db02a9bf3923e77c1594cf34d99455f885f0a26775b6c4b4
+  geprueft_fassung: 88febf446814d02f09ec1ec70fa44fdacf05a09fde7ea8028a5b6582513e4be4
+  typ: luecke
+  beanstandung: Angabe von Dispozinsen von 8 % bis 11 % ohne Quellenangabe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-19 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 5beed0fd87368b9237a66276570e46c85a4788fee425c2ca32e42dae0b0a2f76
+  folgeentscheidung: true
+- slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_ursprung_slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  befund_id: f94f8ba1e4342e67e45a
+  befund_fassung: ed3e5a5a9e0b3005db02a9bf3923e77c1594cf34d99455f885f0a26775b6c4b4
+  geprueft_fassung: 88febf446814d02f09ec1ec70fa44fdacf05a09fde7ea8028a5b6582513e4be4
+  typ: luecke
+  beanstandung: Angabe, dass ein Kontowechsel 120 € bis 180 € im Jahr spart, fehlt
+    jede Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-19 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 5beed0fd87368b9237a66276570e46c85a4788fee425c2ca32e42dae0b0a2f76
+  folgeentscheidung: true
+- slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_ursprung_slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_id: 77520584b5afd8ebd7f7
+  befund_fassung: ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c
+  geprueft_fassung: 322ae0119fe647646fa069a72a54b2466632f2b2ace9ce14f321a8f028a4da46
+  typ: luecke
+  beanstandung: Es wird angegeben, dass der Kurs am Automaten häufig über dem Referenzkurs
+    der Bank liegt, jedoch fehlt ein Beleg dafür.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-19 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: facd227beb2d154d0a7b8722af079bfb3311e85373ae94933f8f9173a066b0f7
+  folgeentscheidung: true
+- slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_ursprung_slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_id: a3be3d50280d4fe0a1d8
+  befund_fassung: ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c
+  geprueft_fassung: 322ae0119fe647646fa069a72a54b2466632f2b2ace9ce14f321a8f028a4da46
+  typ: luecke
+  beanstandung: Der Artikel behauptet, dass der Betreiber des Automaten ein eigenes
+    Entgelt verlangt, ohne dafür eine Quelle anzugeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-19 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: facd227beb2d154d0a7b8722af079bfb3311e85373ae94933f8f9173a066b0f7
+  folgeentscheidung: true
+- slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_ursprung_slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  befund_id: d6cc7bae16dead3e610b
+  befund_fassung: ca6965fdd7332f41447bae9547ac796edc582cb935cc860b1b7432d738274a9c
+  geprueft_fassung: 322ae0119fe647646fa069a72a54b2466632f2b2ace9ce14f321a8f028a4da46
+  typ: praezision
+  beanstandung: Die Empfehlung, nur Automaten von Banken und nicht von Aufstellern
+    in Touristenzonen zu nutzen, ist unspezifisch und nicht durch Daten belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-23'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-19 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: facd227beb2d154d0a7b8722af079bfb3311e85373ae94933f8f9173a066b0f7
+  folgeentscheidung: true

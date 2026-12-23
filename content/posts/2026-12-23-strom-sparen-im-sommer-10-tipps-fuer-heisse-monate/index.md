@@ -27,6 +27,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: ecede0a6f37b0e00588b310f940535fd29de8008d852f475dc2934da026f89d0
     geprueft_am: 2026-12-23
+faktencheck: 2026-12-23
 ---
 
 Der Sommer ist da, die Sonne brennt und die Klimaanlage läuft auf Hochtouren. Viele Haushalte merken erst, wenn die Stromrechnung im Herbst eintrifft, wie hoch die Kosten im heißen Quartal waren. Du willst jetzt wissen, welche Maßnahmen sofort wirken und wie du die Energiekosten nachhaltig senken kannst – ohne teure Geräte zu kaufen oder auf Komfort zu verzichten.

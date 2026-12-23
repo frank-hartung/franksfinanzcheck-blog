@@ -36,8 +36,16 @@ cover:
 faktencheck: 2026-12-23
 quellen:
   - id: "Q1"
-    titel: "EZB wählt Design der neuen Euro-Banknoten aus"
-    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
+    titel: "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q2"
+    titel: "Eurosystem veröffentlicht Positionspapier mit konkreten Vorschlägen zur bevorstehenden Reform des EU-Aufsichtsrahmens"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q3"
+    titel: "The Bundesbank’s Forecast for Germany: German economy in an upswing | Government spending is supporting economic activity – inflation remain"
+    url: "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410"
     herausgeber: "Deutsche Bundesbank"
 ---
 
