@@ -310,6 +310,15 @@ Die Zusage lautet „keine zusätzlichen Lücken durch den simulierten Ausfall�
 die reale Providerverfügbarkeit ist damit nicht bewiesen. Fachintervalle und
 Nachholfristen bleiben unverändert.
 
+**Nachmessung 23.12.2026 (180 Artikel, Freigabe-21):** Die Reserve-Füllung
+(176 → 180 Artikel) verdichtete die Fristen; Sockel 14 erzeugte beim
+7-Tage-Ausfall ab Tag 3 sechsundzwanzig zusätzliche Lücken (sechs ohne
+Ausfall), Sockel 16/18/20 reichten nicht (18 bzw. 10 bzw. 2). Sockel 21 ist
+die kleinste gemessene Untergrenze mit null Zusatzverletzungen auf allen
+Starttagen (3, 10, 20). Der Realbetrieb war zeitgleich grün: Deckung 322 %,
+„kein Prüftermin reißt bis 2027-04-22“. Freigabe des Betriebers im
+Arena-Dialog; Fachintervalle und Nachholfristen bleiben unverändert.
+
 Die Messung vom 20.12.2026 dokumentiert den Vorzustand: Dort gab es acht
 bereits bestehende Lücken; Sockel 13 hielt damals die simulierten Ausfälle auf
 dem No-Ausfall-Stand. Die geänderte Bestandslage vom Folgetag erfordert Sockel
