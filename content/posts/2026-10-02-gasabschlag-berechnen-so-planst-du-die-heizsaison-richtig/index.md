@@ -57,10 +57,6 @@ quellen:
 kurzantwort: "Multipliziere den erwarteten Jahresverbrauch mit dem Arbeitspreis und addiere den Jahresgrundpreis. Teile die geschätzten Jahreskosten durch die Zahl der vereinbarten Abschläge. Ein niedrigerer Abschlag ist keine Ersparnis: Entscheidend ist die spätere Abrechnung."
 ---
 
-
-
-
-
 Ein Gasabschlag ist eine Vorauszahlung. Ob er zu hoch oder zu niedrig ist, hängt vom erwarteten Verbrauch und dem Tarif ab. Auch die Anzahl der Abschläge im Abrechnungszeitraum spielt eine Rolle.
 
 **Das Wichtigste in Kürze**
@@ -159,7 +155,7 @@ Der Tarif ist nur ein Stellrad. Diese fünf Hebel wirken schon in der laufenden 
 | Zählerstand nie ablesen | Abschlag bleibt Fantasiewert | Erinnerung am Monatsersten setzen |
 | Preiserhöhung ungeprüft hinnehmen | Höhere Jahreskosten bleiben unbemerkt | Sonderkündigungsrecht prüfen und Jahreskosten vergleichen |
 
- Ein Tarif mit 200 € Sofortbonus, der danach 15 % teurer ist, verliert gegen den ehrlichen Durchschnittstarif fast immer. Das ist ein Rechenbeispiel.
+ Ein Tarif mit 200 € Sofortbonus, der danach 15 % teurer ist, verliert gegen den ehrlichen Durchschnittstarif fast immer; das ist ein Modellwert. Das ist ein Rechenbeispiel.
 
 ## Schritt-für-Schritt: Dein Abschlags-Check in 30 Minuten
 
