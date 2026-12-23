@@ -1,25 +1,15 @@
 {
   "target": 6,
-  "ready": 1,
+  "ready": 0,
   "pool_size": 11,
   "generated_at": "2026-12-23T10:47:01Z",
   "candidates": [
     {
       "slug": "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen",
-      "ready": true,
+      "ready": false,
       "sha256": "f74552be0427a8f4e70449cc06f9885a72de139c33e62cde3c932881620aff88",
-      "flesch": 63.1,
       "measured_at": "2026-12-23T10:45:14Z",
-      "score": 0.968,
-      "parts": {
-        "spelling": 0.86,
-        "meta": 1.0,
-        "structure": 1.0,
-        "typography": 0.96,
-        "uniqueness": 1.0,
-        "affiliate": 1.0,
-        "readability": 1.0
-      }
+      "reason": "Zertifikat zurückgezogen: SHA-256 passt nicht mehr zum Entwurf; Nachzertifizierung nötig; vollständige Nachmessung nötig (reserve_recert.py --fix)"
     },
     {
       "slug": "2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
