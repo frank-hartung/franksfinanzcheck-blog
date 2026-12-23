@@ -746,7 +746,7 @@
       "ueberlang": false
     },
     "2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern": {
-      "mikro": 2,
+      "mikro": 0,
       "serien": 0,
       "ueberlang": false
     },
@@ -756,7 +756,7 @@
       "ueberlang": false
     },
     "2026-12-14-depot-eroeffnen-worauf-anfaenger-2026-achten-sollten": {
-      "mikro": 4,
+      "mikro": 0,
       "serien": 0,
       "ueberlang": false
     },
@@ -765,17 +765,7 @@
       "serien": 0,
       "ueberlang": false
     },
-    "2026-12-16-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich": {
-      "mikro": 1,
-      "serien": 0,
-      "ueberlang": false
-    },
     "2026-12-16-etf-sparplan-fuer-einsteiger-so-startest-du-monatlich": {
-      "mikro": 0,
-      "serien": 0,
-      "ueberlang": false
-    },
-    "2026-12-16-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich": {
       "mikro": 0,
       "serien": 0,
       "ueberlang": false
@@ -785,68 +775,98 @@
       "serien": 0,
       "ueberlang": false
     },
-    "2026-12-16-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen": {
-      "mikro": 0,
-      "serien": 0,
-      "ueberlang": false
-    },
-    "2026-12-16-heizperiode-beginn-2026-warum-der-gas-check-im-oktober": {
-      "mikro": 0,
-      "serien": 0,
-      "ueberlang": false
-    },
-    "2026-12-16-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus": {
-      "mikro": 3,
-      "serien": 0,
-      "ueberlang": false
-    },
-    "2026-12-16-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch": {
-      "mikro": 6,
-      "serien": 0,
-      "ueberlang": false
-    },
-    "2026-12-16-kreditkarte-ohne-fremdwaehrungsgebuehr-2026": {
-      "mikro": 7,
-      "serien": 0,
-      "ueberlang": false
-    },
-    "2026-12-16-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen": {
-      "mikro": 0,
-      "serien": 0,
-      "ueberlang": false
-    },
-    "2026-12-16-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage": {
-      "mikro": 7,
-      "serien": 0,
-      "ueberlang": false
-    },
-    "2026-12-16-stromspar-apps-so-findest-du-stromfresser-im-haushalt": {
-      "mikro": 0,
-      "serien": 0,
-      "ueberlang": false
-    },
-    "2026-12-16-vorrat-planen-leicht-gemacht-so-sparst-du-beim": {
-      "mikro": 1,
-      "serien": 0,
-      "ueberlang": false
-    },
-    "2026-12-16-wlan-verbessern-verstaerker-oder-mesh-was-passt": {
-      "mikro": 11,
-      "serien": 0,
-      "ueberlang": false
-    },
     "2026-12-18-finanzielle-freiheit": {
       "mikro": 1,
       "serien": 0,
       "ueberlang": false
     },
     "2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub": {
-      "mikro": 4,
+      "mikro": 0,
       "serien": 0,
       "ueberlang": false
     },
     "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub": {
       "mikro": 1,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich": {
+      "mikro": 1,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich": {
+      "mikro": 0,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen": {
+      "mikro": 0,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober": {
+      "mikro": 0,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-21-campingurlaub-2026-so-haeltst-du-die-kosten-im-rahmen": {
+      "mikro": 2,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus": {
+      "mikro": 4,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch": {
+      "mikro": 6,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026": {
+      "mikro": 7,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-22-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen": {
+      "mikro": 0,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-22-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage": {
+      "mikro": 7,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-22-stromspar-apps-so-findest-du-stromfresser-im-haushalt": {
+      "mikro": 0,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-22-vorrat-planen-leicht-gemacht-so-sparst-du-beim": {
+      "mikro": 1,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-22-waeschetrockner-kosten-im-vergleich": {
+      "mikro": 9,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden": {
+      "mikro": 4,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-22-wlan-verbessern-verstaerker-oder-mesh-was-passt": {
+      "mikro": 11,
+      "serien": 0,
+      "ueberlang": false
+    },
+    "2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate": {
+      "mikro": 3,
       "serien": 0,
       "ueberlang": false
     }
@@ -857,5 +877,5 @@
     "neu_toleranz": 2,
     "serie_min": 3
   },
-  "stand": "2026-12-18"
+  "stand": "2026-12-23"
 }
