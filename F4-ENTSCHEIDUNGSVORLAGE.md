@@ -8,7 +8,7 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**187 offene Live-Befunde auf 50 Artikeln.** Für **70** gibt es frühere Entscheidungen zu diesem Befund;
+**185 offene Live-Befunde auf 49 Artikeln.** Für **68** gibt es frühere Entscheidungen zu diesem Befund;
 die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **117** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
@@ -533,35 +533,6 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Befund:** Der Artikel nennt keine Marktdaten zur Verbreitung des Elementarschutzes; laut VZBV sind aktuell rund acht Millionen Wohngebäude in Deutschland nicht gegen Naturgefahren versichert.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-## `2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet`
-
-- Offene Live-Befunde: **2**
-
-| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
-|---|---|---|---|---|
-| `991bda7b2298b751f4e6` | praezision | 2026-12-13 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Behauptung einer garantierten Versorgung ist rechtlich zu weitgehend; die Bundesnetzagentur führt lediglich Unter… |
-| `ae71596724d7a243217b` | luecke | 2026-12-13 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Der Artikel ignoriert die regulatorisch und technisch relevante Kupfer-Glas-Migration, welche die langfristige Verfüg… |
-
-### `991bda7b2298b751f4e6`
-
-**Befund:** Die Behauptung einer garantierten Versorgung ist rechtlich zu weitgehend; die Bundesnetzagentur führt lediglich Unternehmenspflichten und die Grundversorgung als Aufsichtsthemen auf.
-
-**Frühere Entscheidung (2026-12-13):** KI-Autopilot
-
-> [korrigiert] Im Artikel steht der Satz „Dank der Regelungen im TKG ist eine unterbrechungsfreie Versorgung garantiert.“ Das ist eine definitive Aussage, die laut Beanstandung zu weitgehend ist, weil die Bundesnetzagentur nur Aufsichtspflichten und Grundversorgung nennt. Deshalb muss die Formulierung abgeschwächt werden. [KI-Autopilot (groq); Text minimal korrigiert]
-
-Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
-
-### `ae71596724d7a243217b`
-
-**Befund:** Der Artikel ignoriert die regulatorisch und technisch relevante Kupfer-Glas-Migration, welche die langfristige Verfügbarkeit und den Wechselzwang von DSL-Anschlüssen maßgeblich beeinflusst.
-
-**Frühere Entscheidung (2026-12-13):** KI-Autopilot
-
-> [erledigt] Der Befund schlägt die Ergänzung der Kupfer-Glas-Migration vor. Da die vorhandenen Aussagen zur Verfügbarkeit von DSL und zur Zukunftssicherheit von Glasfaser dadurch nicht falsch oder irreführend werden, ist dies nach Regel 1(c) als erledigt zu betrachten. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
@@ -2380,8 +2351,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden cbe3541943b9f672a03
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d3e73d6da59eea181c88 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden de2155e8bea3393a4885 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e123244a63264d09c1c0 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 991bda7b2298b751f4e6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ae71596724d7a243217b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3fb91ad1e24531f1b5d1 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cd40b4a0eea8a19acc9d --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d8da7955aa1fbea751c7 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
