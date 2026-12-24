@@ -94,17 +94,17 @@
   },
   "DSL-Anbieter wechseln: Wie du den besten Tarif findest": {
     "fehler": 2,
-    "grund": "3 Versuche ohne Erfolg [inhalt] (Profi-Gate: nur 784 Wörter / 5981 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 53.2 < 60 (hartes Publish-Kriterium R6/#585) – kürzere Sätze",
-    "infra_fehler": 0,
-    "letzter_versuch": "2026-11-22",
-    "sperre_bis": "2026-11-25"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 1,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "DSL-Tarife im Vergleich: Die günstigsten Anbieter": {
     "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ); leere Antwort (GEMINI))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-11-22",
-    "sperre_bis": "2026-11-23"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "DSL-Tarife im Vergleich: Welcher ist der beste?": {
     "fehler": 2,
@@ -115,26 +115,26 @@
   },
   "DSL-Tarife mit hoher Geschwindigkeit vergleichen": {
     "fehler": 2,
-    "grund": "3 Versuche ohne Erfolg [inhalt] (leere Antwort (GEMINI); Profi-Gate: nur 596 Wörter / 4763 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 51.8 < 60 (hartes Publish-Kriterium ",
-    "infra_fehler": 0,
-    "letzter_versuch": "2026-11-22",
-    "sperre_bis": "2026-11-25"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 1,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "Dein Online-Banking und Kontomanagement optimieren": {
     "abgleich_fehler": 2,
     "fehler": 2,
-    "grund": "3 Versuche ohne Erfolg [inhalt] (leere Antwort (GEMINI); Profi-Gate: nur 716 Wörter / 5495 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 54.1 < 60 (hartes Publish-Kriterium ",
-    "infra_fehler": 0,
-    "letzter_versuch": "2026-11-22",
-    "sperre_bis": "2026-11-25"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 1,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "Die Vorteile von Online-Konten und wie du sie nutzt": {
     "abgleich_fehler": 2,
     "fehler": 2,
-    "grund": "3 Versuche ohne Erfolg [inhalt] (leere Antwort (GROQ); leere Antwort (GEMINI); Profi-Gate: nur 870 Wörter / 6615 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 53.1 < 60 (har",
-    "infra_fehler": 0,
-    "letzter_versuch": "2026-11-22",
-    "sperre_bis": "2026-11-25"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 1,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "Die besten Apps für das Sparen von Geld": {
     "abgleich_fehler": 2,
@@ -411,11 +411,11 @@
     "letzter_versuch": "2026-10-01"
   },
   "Haustier im Alltag: Diese laufenden Ausgaben kommen dazu": {
-    "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [inhalt] (leere Antwort (GEMINI); Profi-Gate: nur 770 Wörter / 6025 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 53.5 < 60 (hartes Publish-Kriterium ",
+    "fehler": 2,
+    "grund": "3 Versuche ohne Erfolg [inhalt] (Profi-Gate: nur 647 Wörter / 5148 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); keine Faustregel markiert (RS3); leere Antwort (GROQ))",
     "infra_fehler": 0,
-    "letzter_versuch": "2026-11-22",
-    "sperre_bis": "2026-11-25"
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-27"
   },
   "Heizsaison 2026/27: Warum der Gasanbieter-Wechsel im Oktober am lukrativsten ist": {
     "fehler": 0,
