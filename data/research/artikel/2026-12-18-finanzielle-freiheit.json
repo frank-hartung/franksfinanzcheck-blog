@@ -1,16 +1,16 @@
 {
   "slug": "2026-12-18-finanzielle-freiheit",
   "titel": "Notgroschen aufbauen schritt für schritt: Sparplan",
-  "erzeugt": "2026-12-23 17:41 UTC",
+  "erzeugt": "2026-12-24 11:55 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 0 Tagen (Intervall 45 Tage)",
-    "alter_tage": 0,
+    "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
+    "alter_tage": 1,
     "intervall": 45,
     "frist": "2027-02-06",
-    "restlaufzeit": 45
+    "restlaufzeit": 44
   },
   "geo": {
     "punkte": 5,
@@ -108,28 +108,9 @@
       "zitierbar": false
     }
   ],
-  "befunde": [
-    {
-      "typ": "luecke",
-      "text": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben.",
-      "stelle": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
-    },
-    {
-      "typ": "luecke",
-      "text": "Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel.",
-      "stelle": "Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel.",
-      "beleg": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410"
-    },
-    {
-      "typ": "luecke",
-      "text": "Achte bei der Wahl des Kontos auf die Einlagensicherung.",
-      "stelle": "Achte bei der Wahl des Kontos auf die Einlagensicherung.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100"
-    }
-  ],
+  "befunde": [],
   "fehler": [],
   "fassung_sha256": "9447b48003c32e0690defa150289ff3cec0371e610b83f28847a93d1c8b0bd91",
   "text_sha256": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
+  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
 }

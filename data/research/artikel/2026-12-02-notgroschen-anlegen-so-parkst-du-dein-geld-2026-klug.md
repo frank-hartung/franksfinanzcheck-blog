@@ -1,11 +1,11 @@
 # Faktenfrische: Notgroschen anlegen: So parkst du dein Geld 2026 klug
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-23 17:41 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-24 11:55 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** frisch geprüft vor 0 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 1 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 4/6 (67 %)
 - **Suchbegriffe:** Notgroschen anlegen, Tagesgeld Vergleich, Geld sicher parken, Zinsen notfallgeld, Notgroschen, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren, Bank, anlegen
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
@@ -62,10 +62,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
+Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
 
-- **luecke** – Keine Quelle für die Aussage, dass sich der Markt 2026 stabilisiert hat und die Zinsen nicht mehr bei Null liegen. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710>)
-- **praezision** – Die genannte Zinsrate von 3,5 % für Tagesgeldkonten wird ohne Quelle angegeben; die aktuelle Basiszinssatz‑Information der Bundesbank liegt bei 2,02 % (ab 01.01.2027). (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710>)
+_Keine Befunde gemeldet; Prüfstatus siehe oben._
 
 ## Offene GEO-Punkte
 

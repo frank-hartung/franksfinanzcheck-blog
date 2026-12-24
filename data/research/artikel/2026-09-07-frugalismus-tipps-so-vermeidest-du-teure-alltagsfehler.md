@@ -1,11 +1,11 @@
 # Faktenfrische: Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-22 12:01 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-24 11:55 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler/index.md`
 - **Themenwelt:** frugalismus
-- **Fälligkeit:** 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Frugalismus-Tipps, geld sparen im alltag, sparmethoden, haushaltsbuch führen, Frugalismus, vermeidest, Alltagsfehler, Geld sparen, Inflation, Verbraucherpreise, Sparquote, Haushaltsbudget
 - **Kanäle:** rss:Statistisches Bundesamt – Pressemitteilungen, web:destatis.de
@@ -27,7 +27,7 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: HTTP 413; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
 
 _Keine Befunde gemeldet; Prüfstatus siehe oben._
 

@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
   "titel": "Waschmaschine beladen: Weniger Kosten bei jedem Waschgang",
-  "erzeugt": "2026-12-22 12:01 UTC",
+  "erzeugt": "2026-12-24 11:55 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 47,
+    "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 49,
     "intervall": 45,
     "frist": "2026-12-20",
-    "restlaufzeit": -2
+    "restlaufzeit": -4
   },
   "geo": {
     "punkte": 6,
@@ -69,7 +69,7 @@
   ],
   "befunde": [],
   "fehler": [],
-  "fassung_sha256": "0a2bb5610ba13319f1e09fd03894cd47cfe43b8b79ca03f65bea248e51ddeff7",
+  "fassung_sha256": "ac4dc433fe4f9eb632d7b1c3b1795878d4b0943b7b4aadbcf278515308751406",
   "text_sha256": "9ebadbccb5701703cf9ba9776ddc85c0951e9104b86b4ebdadfa418bf436a6ae",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 413; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
 }

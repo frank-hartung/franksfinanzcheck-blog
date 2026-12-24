@@ -1,11 +1,11 @@
 # Faktenfrische: Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-23 17:41 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-24 11:55 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** frisch geprüft vor 0 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 1 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Notgroschen höhe, Notfallpolster, Tagesgeld Zinsen, Finanzielle Reserve, Notgroschen, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren, Bank, Puffer
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
@@ -62,10 +62,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
+Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
 
-- **luecke** – In der EU ist dein Guthaben bis zu einer gewissen Grenze gesetzlich gesichert; das ist ein Modellwert. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
-- **luecke** – Wir prüfen die bekannte Drei-Monats-Regel.
+_Keine Befunde gemeldet; Prüfstatus siehe oben._
 
 ## Offene GEO-Punkte
 

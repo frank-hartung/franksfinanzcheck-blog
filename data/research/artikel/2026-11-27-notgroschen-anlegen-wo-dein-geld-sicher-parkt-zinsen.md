@@ -1,11 +1,11 @@
 # Faktenfrische: Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-23 17:41 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-24 11:55 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** frisch geprüft vor 0 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 1 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Notgroschen anlegen, Tagesgeld Vergleich, Geld sicher parken, Zinsen notfallgeld, Notgroschen, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren, Bank, anlegen
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
@@ -62,7 +62,7 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
+Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
 
 _Keine Befunde gemeldet; Prüfstatus siehe oben._
 

@@ -18344,3 +18344,176 @@ entscheidungen:
     Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
   vorgaenger_geprueft_fassung: facd227beb2d154d0a7b8722af079bfb3311e85373ae94933f8f9173a066b0f7
   folgeentscheidung: true
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: 7bcf175b7cea3864945f
+  befund_fassung: bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7
+  geprueft_fassung: c2048374b5f9962af40ec33ac1d393c28c255502dfbcc6340b29ea1d1c35468e
+  typ: luecke
+  beanstandung: Angaben zur Selbstbeteiligung von 900 € bis 1.500 € sind nicht durch
+    die Quelle gestützt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-24'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (1500, 900) steht
+    im heutigen Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine
+    vorgeschlagene wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch
+    geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: cdd25a99052bf83a3267053a71205bb434d8bc8dc1a4ff5d5f26d834b54112a7
+  folgeentscheidung: true
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: d5fb8c9586bba14c7d5c
+  befund_fassung: bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7
+  geprueft_fassung: c2048374b5f9962af40ec33ac1d393c28c255502dfbcc6340b29ea1d1c35468e
+  typ: luecke
+  beanstandung: Preisangaben für Zusatzfahrer (8 €–15 € pro Tag) fehlen einer fundierten
+    Quelle.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-24'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (15, 8) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: cdd25a99052bf83a3267053a71205bb434d8bc8dc1a4ff5d5f26d834b54112a7
+  folgeentscheidung: true
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: dc6c6317742d5982ffa4
+  befund_fassung: bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7
+  geprueft_fassung: c2048374b5f9962af40ec33ac1d393c28c255502dfbcc6340b29ea1d1c35468e
+  typ: luecke
+  beanstandung: Keine Quelle belegt die genannte Kautionshöhe von 900 € bis 2.500 €
+    bei Mietwagen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-24'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (2500, 900) steht
+    im heutigen Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine
+    vorgeschlagene wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch
+    geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: cdd25a99052bf83a3267053a71205bb434d8bc8dc1a4ff5d5f26d834b54112a7
+  folgeentscheidung: true
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: 0051151e6c46f4c2bdb3
+  befund_fassung: legacy-unbekannt
+  geprueft_fassung: c2048374b5f9962af40ec33ac1d393c28c255502dfbcc6340b29ea1d1c35468e
+  typ: luecke
+  beanstandung: Der Artikel nennt eine Kautionshöhe von 900 € bis 2.500 €, ohne dass
+    die Verbraucherzentrale diese Spanne angibt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-24'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (2500, 900) steht
+    im heutigen Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine
+    vorgeschlagene wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch
+    geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: cdd25a99052bf83a3267053a71205bb434d8bc8dc1a4ff5d5f26d834b54112a7
+  folgeentscheidung: true
+- slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_ursprung_slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  befund_id: 0790f52160dfaa819917
+  befund_fassung: legacy-unbekannt
+  geprueft_fassung: c2048374b5f9962af40ec33ac1d393c28c255502dfbcc6340b29ea1d1c35468e
+  typ: luecke
+  beanstandung: Die angegebene Ersparnis von 145 € bei einer einwöchigen Anmietung
+    ist nicht durch Zahlen der Verbraucherzentrale gedeckt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-24'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (145) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: cdd25a99052bf83a3267053a71205bb434d8bc8dc1a4ff5d5f26d834b54112a7
+  folgeentscheidung: true
+- slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  befund_ursprung_slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  befund_id: ab4d084fd367c8e4d518
+  befund_fassung: d672bc8e4ec87074bdad74b3013c4a007b5d097501cbe52d3b362956e2edea51
+  geprueft_fassung: afc55dd48f85d99ae54b0e1e3f93fb119e6f4118f91d8fce9ead532323dace45
+  typ: luecke
+  beanstandung: Der angegebene durchschnittliche Gaspreis von 11,93 Cent/kWh für 2026
+    (laut BDEW) wird nicht durch eine Quelle belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-24'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (11.93) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: e9878de04359da89189478285d4cbf49a5fadbfe4ebdf9cf6aff603be9c8d825
+  folgeentscheidung: true
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: 3fd64026f55df4965cc9
+  befund_fassung: 642b9c10402cf78f89248e84ec2316b63ac7518839287516788f1425cdda3ba8
+  geprueft_fassung: 5b376b2b43331e9d247e0e59a83ac491f67499dfca3e9d9629e95959facb826d
+  typ: luecke
+  beanstandung: Die Angabe, dass ein Grad weniger Raumtemperatur rund 6 % Heizenergie
+    einspart, fehlt eine Quellenangabe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-24'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (6) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: c20877cc8b6cc4cb1c1a5f48691b90033b7edfa7056507c5bfc09d44f193cb06
+  folgeentscheidung: true
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: 1b56378df8e0324814ad
+  befund_fassung: 50df966048c2443d21f242878bf2dcfc3c7b3689d3ddbb8ec8eca147ce5f84cd
+  geprueft_fassung: 5b376b2b43331e9d247e0e59a83ac491f67499dfca3e9d9629e95959facb826d
+  typ: luecke
+  beanstandung: Keine Quelle belegt, dass ein Grad weniger Raumtemperatur rund 6 %
+    Heizenergie spart.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-24'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Stelle steht nicht mehr im heutigen Text,
+    und keiner ihrer Werte (6) kommt im Artikel noch vor. Deterministisch geprüft
+    vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 89d2e9caf3fef1639b751fc4ff2aeb3ab9b505f0d27595fa42da5d1c52453439
+  folgeentscheidung: true
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: 9699ad0b7d870208a4bb
+  befund_fassung: edf3cb703cd7753f4fc701e40ef9910a08ef63cbfb675838b0c30348ec9fc5d6
+  geprueft_fassung: 91f101d69e5fd9fd055656246f5962e978454a77198f54e55f760957d09aee2f
+  typ: luecke
+  beanstandung: Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr
+    an reinen Heizkosten
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-24'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Stelle steht nicht mehr im heutigen Text,
+    und keiner ihrer Werte (375) kommt im Artikel noch vor. Deterministisch geprüft
+    vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 3984665a5cf278dde26aefff37e5e0e756c4dc523b440c8231a342c3db7a6b73
+  folgeentscheidung: true
+- slug: 2026-08-10-dsl-wechselbonus-sichern
+  befund_ursprung_slug: 2026-08-10-dsl-wechselbonus-sichern
+  befund_id: ee260c27a6bfdd60fa04
+  befund_fassung: 48bfccbc14a6fa49a7ac6c5a077a23bfd723973fee892880ecca7f84b132fa6b
+  geprueft_fassung: 5fa277ad7f00ace406067fac8899500841086dd674061cb544c1cbf0d84f089e
+  typ: luecke
+  beanstandung: Ein Tarif mit ca. 200 € bis 300 € Bonus wirkt auf den ersten Blick
+    unschlagbar; das ist ein Modellwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-24'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (200, 300) steht im
+    heutigen Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: af037ea121477d0853771b4407f1b204786c99c9c600b99cd094677e10402ae1
+  folgeentscheidung: true
