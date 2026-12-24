@@ -91,7 +91,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 ## Warum lohnt sich das Auto teilen für dich?
 
-Die Entscheidung gegen ein eigenes Auto ist häufig ein Gewinn für mehr Geld im Geldbeutel. Viele unterschätzen, was ein Wagen wirklich kostet. Wir sehen oft nur den Sprit.
+Die Entscheidung gegen ein eigenes Auto ist häufig ein Gewinn für mehr Geld im Geldbeutel. Viele unterschätzen, was ein Wagen [wirklich kostet](../../posts/2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser/). Wir sehen oft nur den Sprit.
 
 Aber das ist nur die Spitze des Eisbergs. Ein Auto ist ein Wertvernichter. Sobald es zugelassen ist, verliert es an Wert. Das passiert auch, wenn es nur steht.
 
@@ -129,7 +129,7 @@ Die Fixkosten ohne Sprit liegen in dieser Modellrechnung also bei 2.700 € pro
 
 In dieser Beispielrechnung kostet das Auto also schon 225 €, wenn es nur vor der Tür steht. Jetzt kommen die variablen Kosten dazu. Bei 5.000 Kilometern und einem Verbrauch von sechs Litern rechnen wir mit Spritkosten. Bei einem Preis von 1,80 € pro Liter sind das in dieser Modellrechnung 540 € pro Jahr.
 
-Die Gesamtkosten für das eigene Auto liegen in dieser Beispielrechnung bei 3.240 € pro Jahr. Das entspricht monatlichen Kosten von 270 €. Ein Kilometer kostet dich in dieser Modellrechnung somit rund 65 Cent.
+Die Gesamtkosten für das eigene Auto liegen in dieser Beispielrechnung bei 3.240 € pro Jahr. Das entspricht monatlichen Kosten von 270 €. Ein Kilometer [kostet dich](../../posts/2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn/) in dieser Modellrechnung somit rund 65 Cent.
 
 Beim Carsharing sieht die Rechnung anders aus. Es gibt oft eine Grundgebühr.
 

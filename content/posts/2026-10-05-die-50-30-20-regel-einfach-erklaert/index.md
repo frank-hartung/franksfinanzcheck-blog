@@ -1,11 +1,10 @@
 ---
 title: "50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum"
 description: "Passt die 50-30-20-Regel zu deiner Miete? Ordne zuerst die festen Verpflichtungen ein und passe die Anteile an dein wirklich verfügbares Einkommen an."
-date: 2026-12-21T08:25:40Z
+date: 2026-12-23T06:58:26Z
 draft: true
-cadence_wait: true
-cadence_demoted: 2026-12-21T15:10:26Z
-cadence_grund: "Endredaktion: alle Gates grün – automatisch freigegeben (2026-12-22)"
+cadence_demoted: 2026-12-23T13:44:25Z
+cadence_grund: "Redaktions-Standard: RS1, RS2"
 endredaktion_status: freigegeben
 tags: ["Budget planen"]
 categories: ["Ratgeber"]
@@ -51,7 +50,7 @@ Ein kurzer Klick liefert dir sofort Vergleichsergebnisse.
 Die Regel teilt dein Nettoeinkommen in drei große Bereiche.  
 * **50 %** für feste Bedürfnisse wie Miete, Lebensmittel und Versicherungen; das ist ein Modellwert.
 * **30 %** für flexible Wünsche, zum Beispiel Freizeit, Reisen oder neue Kleidung.
-* **20 %** für Sparen und Schuldentilgung, also Notgroschen, Altersvorsorge oder Tilgung von Krediten.
+* **20 %** für Sparen und Schuldentilgung, also [Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/), Altersvorsorge oder Tilgung von Krediten.
 
 > **Rechenbeispiel:**
 > Du hast ein monatliches Nettoeinkommen von 2 500 €.
@@ -73,7 +72,7 @@ Leg dir eine einfache Liste an, eine Tabelle oder ein Notizbuch reicht. Trage je
 | Miete + Nebenkosten| 800 €              |
 | Strom              | 80 €               |
 | Internet/DSL       | 35 €               |
-| Handyvertrag       | 25 €               |
+| [Handyvertrag](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/)       | 25 €               |
 | Versicherungen     | 120 €              |
 | Kontoführungsgebühr| 5 €                |
 
@@ -81,7 +80,7 @@ Die Tabelle zeigt dir deine Fixkosten, bilde nun die Summe. Liegt sie unter 50�
 
 Erstelle zusätzlich eine Spalte für das Zahlungsdatum. So erkennst du, welche Rechnungen immer am Monatsanfang anfallen. Das verhindert Überraschungen, wenn mehrere Beträge gleichzeitig fällig werden. Ein Kalender erinnert dich zuverlässig.  
 
-Ein weiterer Tipp: Nutze dein Online‑Banking, um wiederkehrende Buchungen automatisch zu exportieren. Importiere die Daten in deine Liste und spare Zeit. So sparst du nicht nur Zeit, sondern vermeidest manuelle Fehler.  
+Ein weiterer Tipp: Nutze dein Online‑Banking, um wiederkehrende Buchungen automatisch zu exportieren. Importiere die Daten in deine Liste und spare Zeit. So sparst du nicht nur Zeit, sondern [vermeidest](../../posts/2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest/) manuelle Fehler.  
 
 ## Schritt 2: Konditionen rechnen – Ausgaben nach Kategorien aufteilen
 
@@ -89,9 +88,9 @@ Im zweiten Schritt sortierst du die Kosten. Jeder Posten kommt in einen der drei
 
 Abos, Restaurant und Hobby gehören zu den „Wünschen“. Hier findest du schnell Spielraum. Das hilft, wenn die Fixkosten zu hoch sind. Reduziere sie gezielt, um mehr Spielraum zu schaffen.  
 
-Der dritte Topf ist für Sparen und Schulden. Dort liegt dein Notgroschen. Drei bis sechs Monatsgehälter sind ein gutes Ziel. Auch die Altersvorsorge gehört dazu.  
+Der dritte Topf ist für Sparen und Schulden. Dort liegt dein [Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/). Drei bis sechs Monatsgehälter sind ein gutes Ziel. Auch die Altersvorsorge gehört dazu.  
 
-Hast du noch nichts gespart? Dann fang mit 5 % an; das ist ein Modellwert. Steigere den Betrag später. Ein kleiner Anfang motiviert zu größeren Schritten.  
+Hast du noch nichts gespart? Dann Fang mit 5 % an; das ist ein Modellwert. Steigere den Betrag später. Ein kleiner Anfang motiviert zu größeren Schritten.  
 
 Ein einfacher Weg, die Zuordnung zu prüfen, ist ein zweites Tabellenblatt:  
 
@@ -173,7 +172,7 @@ Prüfe zuerst jeden Posten. Was ist fest? Was kannst du verhandeln oder kündige
 
 ### Wie schnell sollte ich einen Notgroschen aufbauen?
 
-Der Richtwert sind drei bis sechs Monatsgehälter. Spare jeden Monat einen festen Betrag. So erreichst du das Ziel Schritt für Schritt.
+Der Richtwert sind drei bis sechs Monatsgehälter. Spare jeden Monat einen festen Betrag. So erreichst du das Ziel [Schritt für Schritt](../../posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/).
 
 ### Kann ich die Regel auch für ein Paar oder eine Familie anwenden?
 

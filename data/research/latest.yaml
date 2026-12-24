@@ -1,5 +1,5 @@
-generated_at: '2026-12-22T10:46:12Z'
-day: '2026-12-22'
+generated_at: '2026-12-24T10:54:56Z'
+day: '2026-12-24'
 mode: deterministic
 teams:
   trending:
@@ -225,7 +225,7 @@ teams:
     signal: viral_outlier
     source: pinterest_plan
     score: 0.82
-  - topic: 'Internet und DSL wechseln: Praxis-Tipps ohne Ausfall'
+  - topic: 'DSL-Anbieterwechsel: Ablauf, Ausfallzeiten und Effektivpreis'
     pillar: internet-dsl
     signal: viral_outlier
     source: pinterest_plan
@@ -251,63 +251,62 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'Bargeldlos bezahlen im Ausland: Die besten Karten ohne Gebühren'
-    pillar: konto-karten
+  - topic: Die besten Tarife für ein günstiges Handy-Abonnement
+    pillar: internet-dsl
     signal: niche_hook
-    source: 'topics:Bargeldlos bezahlen im Ausland: Die besten Karten ohne Gebühren'
+    source: topics:Die besten Tarife für ein günstiges Handy-Abonnement
     score: 0.55
     keywords:
-    - Kreditkarte Ausland
-    - Auslandsgebühren vermeiden
-    - Reisekreditkarte
-  - topic: Energiekosten senken mit intelligenten Heizsystemen
+    - günstiges Handy-Abonnement
+    - Tarifvergleich
+    - Mobilfunk
+  - topic: Günstige Gasanbieter für den Haushalt finden
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Energiekosten senken mit intelligenten Heizsystemen
+    source: topics:Günstige Gasanbieter für den Haushalt finden
     score: 0.55
     keywords:
-    - Energiekosten
-    - Heizsysteme
-    - Energiesparen
-  - topic: 'Fahrradversicherung fürs E-Bike: Lohnt sich der Schutz?'
+    - Gasanbieter
+    - Günstige Anbieter
+    - Haushalt
+  - topic: 'Kfz-Versicherung für Fahranfänger: So sparst du beim Einstieg'
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Fahrradversicherung fürs E-Bike: Lohnt sich der Schutz?'
+    source: 'topics:Kfz-Versicherung für Fahranfänger: So sparst du beim Einstieg'
     score: 0.55
     keywords:
-    - Fahrradversicherung
-    - E-Bike versichern
-    - Fahrraddiebstahl Schutz
-  - topic: 'Smart Home: Diese Geräte sparen wirklich Strom'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Smart Home: Diese Geräte sparen wirklich Strom'
-    score: 0.55
-    keywords:
-    - Smart Home
-    - Energie sparen
-    - Smarte Steckdosen
-  - topic: Wie du deine monatlichen Bankgebühren reduzieren kannst
+    - Kfz Versicherung
+    - Fahranfänger
+    - Auto Versicherung
+  - topic: Kontoeröffnung mit günstigen Gebühren
     pillar: konto-karten
     signal: niche_hook
-    source: topics:Wie du deine monatlichen Bankgebühren reduzieren kannst
+    source: topics:Kontoeröffnung mit günstigen Gebühren
     score: 0.55
     keywords:
-    - Bankgebühren
-    - reduzieren
-    - Konto
-  - topic: 'Zahnzusatzversicherung ohne Wartezeit: Welche Tarife sofort leisten (und
-      wo der Haken liegt)'
-    pillar: versicherungen
+    - Kontoeröffnung
+    - Günstige Gebühren
+    - Kontenvergleich
+  - topic: Kostenloses Girokonto ohne Gebühren finden
+    pillar: konto-karten
     signal: niche_hook
-    source: 'topics:Zahnzusatzversicherung ohne Wartezeit: Welche Tarife sofort leisten
-      (und wo der Haken liegt)'
+    source: topics:Kostenloses Girokonto ohne Gebühren finden
     score: 0.55
     keywords:
-    - Zahnzusatzversicherung ohne Wartezeit
-    - Zahnersatz Kosten übernehmen
-    - Tarife Sofortleistung Haken
-    - Zahnarztkosten Versicherung
+    - Kostenloses Girokonto
+    - Girokonto Vergleich
+    - Kontoführungsgebühren sparen
+  - topic: 'Tagesgeld-Hopping 2026: Lohnt sich der Zins-Wechsel für Neukunden noch?'
+    pillar: konto-karten
+    signal: niche_hook
+    source: 'topics:Tagesgeld-Hopping 2026: Lohnt sich der Zins-Wechsel für Neukunden
+      noch?'
+    score: 0.55
+    keywords:
+    - Tagesgeld Neukundenzins
+    - Zinshopping Zinseszins
+    - Geld sicher anlegen 2026
+    - Tagesgeldkonto Zinsgarantie
 live_web:
   enabled: false
   findings: []

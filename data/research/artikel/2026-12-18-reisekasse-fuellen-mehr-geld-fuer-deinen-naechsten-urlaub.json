@@ -1,16 +1,16 @@
 {
   "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
   "titel": "Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub",
-  "erzeugt": "2026-12-22 12:01 UTC",
+  "erzeugt": "2026-12-24 11:55 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 4 Tagen (Intervall 30 Tage)",
-    "alter_tage": 4,
+    "grund": "frisch geprüft vor 1 Tagen (Intervall 30 Tage)",
+    "alter_tage": 1,
     "intervall": 30,
-    "frist": "2027-01-17",
-    "restlaufzeit": 26
+    "frist": "2027-01-22",
+    "restlaufzeit": 29
   },
   "geo": {
     "punkte": 5,
@@ -84,7 +84,7 @@
   ],
   "befunde": [],
   "fehler": [],
-  "fassung_sha256": "b5514a2b5a95991db1fd2134a79c1b0f22d5a18561c489240db2e72c9f2591d9",
-  "text_sha256": "07be8750839c51097ffc4072b8de949c710a2a6184acd8027d63e4faff96b3f5",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
+  "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
+  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
 }

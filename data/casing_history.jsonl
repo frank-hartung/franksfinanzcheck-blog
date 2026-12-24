@@ -301,3 +301,9 @@
 {"tag": "2026-12-20", "zeit": "11:11", "modus": "fix", "dateien": 0, "gepruefte_dateien": 181, "gepruefte_woerter": 337497, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
 {"tag": "2026-12-21", "zeit": "13:33", "modus": "fix", "dateien": 0, "gepruefte_dateien": 182, "gepruefte_woerter": 338253, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
 {"tag": "2026-12-22", "zeit": "12:58", "modus": "fix", "dateien": 1, "gepruefte_dateien": 184, "gepruefte_woerter": 341246, "erkannte_befunde": 1, "befunde": 1, "hart": 0, "gefixt": 0, "geparkt": 0}
+{"tag": "2026-12-23", "zeit": "07:03", "modus": "fix", "dateien": 0, "gepruefte_dateien": 0, "gepruefte_woerter": 0, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
+{"tag": "2026-12-23", "zeit": "07:03", "modus": "fix", "dateien": 0, "gepruefte_dateien": 0, "gepruefte_woerter": 0, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
+{"tag": "2026-12-23", "zeit": "07:03", "modus": "gate", "dateien": 0, "gepruefte_dateien": 0, "gepruefte_woerter": 0, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
+{"tag": "2026-12-23", "zeit": "07:05", "modus": "fix", "dateien": 0, "gepruefte_dateien": 0, "gepruefte_woerter": 0, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
+{"tag": "2026-12-23", "zeit": "12:42", "modus": "fix", "dateien": 0, "gepruefte_dateien": 185, "gepruefte_woerter": 342214, "erkannte_befunde": 0, "befunde": 0, "hart": 0, "gefixt": 0, "geparkt": 0}
+{"tag": "2026-12-23", "zeit": "15:52", "modus": "fix", "dateien": 1, "gepruefte_dateien": 185, "gepruefte_woerter": 342368, "erkannte_befunde": 5, "befunde": 5, "hart": 0, "gefixt": 0, "geparkt": 0}

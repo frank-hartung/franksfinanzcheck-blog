@@ -1,13 +1,3 @@
-{"date": "2026-08-19", "kritisch": 6, "fest": 0}
-{"date": "2026-08-19", "kritisch": 6, "fest": 0}
-{"date": "2026-08-19", "kritisch": 6, "fest": 0}
-{"date": "2026-08-19", "kritisch": 6, "fest": 0}
-{"date": "2026-08-19", "kritisch": 0, "fest": 0}
-{"date": "2026-08-19", "kritisch": 0, "fest": 3}
-{"date": "2026-08-19", "kritisch": 0, "fest": 0}
-{"date": "2026-08-19", "kritisch": 0, "fest": 0}
-{"date": "2026-08-19", "kritisch": 0, "fest": 1}
-{"date": "2026-08-19", "kritisch": 0, "fest": 0}
 {"date": "2026-08-19", "kritisch": 0, "fest": 1}
 {"date": "2026-08-19", "kritisch": 0, "fest": 0}
 {"date": "2026-08-19", "kritisch": 0, "fest": 0}
@@ -407,3 +397,4 @@
 {"date": "2026-12-21", "kritisch": 0, "fest": 1, "modus": "set-current", "geaendert": ["layouts/_partials/cover.html"]}
 {"date": "2026-12-21", "kritisch": 0, "fest": 1, "modus": "heal", "geheilt": ["data/skill_portfolio.yaml"], "head": "97c308bdd"}
 {"date": "2026-12-22", "kritisch": 0, "fest": 0, "modus": "verify"}
+{"date": "2026-12-23", "kritisch": 0, "fest": 0, "modus": "verify"}

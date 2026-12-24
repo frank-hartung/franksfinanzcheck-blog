@@ -162,7 +162,7 @@ Setze deshalb eine Grenze in Euro, nicht in Packungen. Ein Betrag, den du aus de
 
 Ein Angebot ist nur dann ein Vorteil, wenn der Preis niedriger ist als dein üblicher. Dafür brauchst du deinen üblichen Preis.
 
- Nach drei Monaten kennst du deinen Durchschnitt und erkennst, ob ein Angebot wirklich günstig ist; das ist ein Rechenbeispiel.
+ Nach drei Monaten kennst du deinen Durchschnitt und erkennst, ob ein Angebot wirklich [günstig](../../posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/) ist; das ist ein Rechenbeispiel.
 
 Diese Liste hat einen zweiten Effekt: Sie zeigt dir, welche Preise sich stärker bewegen als andere. Für die Bewegung gibt es den Verbraucherpreisindex als gesamtwirtschaftliche Orientierung, den das Statistische Bundesamt monatlich veröffentlicht ([Verbraucherpreisindex](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html)). Für die einzelne Packung entscheidet aber immer dein eigener Durchschnitt.
 

@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-22 12:01 UTC",
+  "erzeugt": "2026-12-24 11:55 UTC",
   "uebersicht": {
-    "gesamt": 179,
+    "gesamt": 180,
     "ratgeber": 6,
-    "faellig": 21,
-    "vorlauf": 74,
+    "faellig": 20,
+    "vorlauf": 85,
     "bearbeitet": 21,
     "budget": 21,
     "budget_quelle": "Auto-Skalierung (Deckungsrechnung)",
     "geo_schnitt": 91,
-    "befunde": 598,
-    "befunde_im_lauf": 4,
+    "befunde": 645,
+    "befunde_im_lauf": 0,
     "fachbefunde": [
       {
         "id": "1b7c9b9cac0290f71242",
@@ -20,6 +20,17 @@
         "text_sha256": "af037ea121477d0853771b4407f1b204786c99c9c600b99cd094677e10402ae1",
         "typ": "luecke",
         "text": "Aktuelle Wechselangebote ermöglichen oft Einsparungen von ca. 10 € bis 25 € pro Monat im Vergleich zu veralteten Bestandskundentarifen.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+        "zuletzt_gesehen": "2026-11-19 13:54 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "ee260c27a6bfdd60fa04",
+        "slug": "2026-08-10-dsl-wechselbonus-sichern",
+        "fassung_sha256": "48bfccbc14a6fa49a7ac6c5a077a23bfd723973fee892880ecca7f84b132fa6b",
+        "text_sha256": "af037ea121477d0853771b4407f1b204786c99c9c600b99cd094677e10402ae1",
+        "typ": "luecke",
+        "text": "Ein Tarif mit ca. 200 € bis 300 € Bonus wirkt auf den ersten Blick unschlagbar; das ist ein Modellwert.",
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
         "zuletzt_gesehen": "2026-11-19 13:54 UTC",
         "herkunft": "dossier-nachlese"
@@ -474,12 +485,45 @@
       },
       {
         "typ": "luecke",
+        "text": "Die genannten Sonderkündigungsrechte bei einseitiger Preiserhöhung werden in den bereitgestellten Quellen nicht behandelt.",
+        "stelle": "Steigt der Preis einseitig, hast du ein Sonderkündigungsrecht: Du kannst zum Zeitpunkt der Änderung kündigen.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "58c4402b0ff3bc45d5cc",
+        "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+        "fassung_sha256": "390a96ae5c3815d55e3fd4c39eed250ec59174bc40a9b51fff211d7b8b43a6dc",
+        "text_sha256": "d60f76438eb03b47b7335662fad20b1cddc7dc1fcd06305221f3a11af7f8ddfa",
+        "zuletzt_gesehen": "2026-12-02 11:56 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle aus den bereitgestellten URLs bestätigt die Pflicht zur ein‑monatigen Vorabinformation bei Preisänderungen für Haushaltskunden.",
+        "stelle": "Bei einer Preisänderung müssen Lieferanten Haushaltskunden grundsätzlich mindestens einen Monat vorher verständlich informieren; in der Grundversorgung gelten weitere Pflichten.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "5a33a73fefff74aa0a57",
+        "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+        "fassung_sha256": "390a96ae5c3815d55e3fd4c39eed250ec59174bc40a9b51fff211d7b8b43a6dc",
+        "text_sha256": "d60f76438eb03b47b7335662fad20b1cddc7dc1fcd06305221f3a11af7f8ddfa",
+        "zuletzt_gesehen": "2026-12-02 11:56 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Die im Artikel genannte Ersparnis-Berechnung der Bundesnetzagentur für Januar 2026 (360 €) wird durch die allgemeine Übersichtsseite der Behörde nicht gestützt.",
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
         "id": "c583efe1ce02df3ca2d7",
         "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
         "fassung_sha256": "17a0305ffcc14a51833aa7d16cfcef85c7d0b8ecdf1f03dd67df176eede114af",
         "zuletzt_gesehen": "2026-11-01 11:29 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine der angegebenen Quellen erklärt die Funktionsweise von Pakettarifen und die mögliche Verfall‑Risiken bei Unterverbrauch.",
+        "stelle": "Bei Pakettarifen kaufst du eine feste Energiemenge. Verbrauchst du weniger, verfällt womöglich ein Teil.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "d6ae25dfbe5a1b2f622d",
+        "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+        "fassung_sha256": "390a96ae5c3815d55e3fd4c39eed250ec59174bc40a9b51fff211d7b8b43a6dc",
+        "text_sha256": "d60f76438eb03b47b7335662fad20b1cddc7dc1fcd06305221f3a11af7f8ddfa",
+        "zuletzt_gesehen": "2026-12-02 11:56 UTC"
       },
       {
         "typ": "luecke",
@@ -1197,6 +1241,95 @@
         "zuletzt_gesehen": "2026-12-22 10:50 UTC"
       },
       {
+        "id": "0051151e6c46f4c2bdb3",
+        "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+        "fassung_sha256": "legacy-unbekannt",
+        "typ": "luecke",
+        "text": "Der Artikel nennt eine Kautionshöhe von 900 € bis 2.500 €, ohne dass die Verbraucherzentrale diese Spanne angibt.",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "zuletzt_gesehen": "2026-10-30 11:01 UTC"
+      },
+      {
+        "id": "0790f52160dfaa819917",
+        "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+        "fassung_sha256": "legacy-unbekannt",
+        "typ": "luecke",
+        "text": "Die angegebene Ersparnis von 145 € bei einer einwöchigen Anmietung ist nicht durch Zahlen der Verbraucherzentrale gedeckt.",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "zuletzt_gesehen": "2026-10-30 11:01 UTC"
+      },
+      {
+        "id": "53c3fde8e986e6560890",
+        "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+        "fassung_sha256": "legacy-unbekannt",
+        "typ": "luecke",
+        "text": "Die Behauptung, dass Flughafen‑Mietstationen 15 %‑25 % teurer sind, wird von der Verbraucherzentrale nicht bestätigt.",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "zuletzt_gesehen": "2026-10-30 11:01 UTC"
+      },
+      {
+        "id": "7bcf175b7cea3864945f",
+        "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+        "fassung_sha256": "bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7",
+        "text_sha256": "e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e",
+        "typ": "luecke",
+        "text": "Angaben zur Selbstbeteiligung von 900 € bis 1.500 € sind nicht durch die Quelle gestützt.",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "zuletzt_gesehen": "2026-11-29 13:51 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "86eddc83fca5e493c162",
+        "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+        "fassung_sha256": "bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7",
+        "text_sha256": "e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e",
+        "typ": "luecke",
+        "text": "Die Aussage, dass die Kaution 3 bis 21 Werktage blockiert bleibt, ist nicht belegt.",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "zuletzt_gesehen": "2026-11-29 13:51 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "89adecebaae75c147402",
+        "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+        "fassung_sha256": "legacy-unbekannt",
+        "typ": "luecke",
+        "text": "Die Aussage, dass eine „Zero‑Excess“-Option die Kaution komplett auf 0 € senkt und dafür 5 €‑12 € pro Tag kostet, wird von der Verbraucherzentrale nicht belegt.",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "zuletzt_gesehen": "2026-10-30 11:01 UTC"
+      },
+      {
+        "id": "a1a269b73a1b9c2dfc88",
+        "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+        "fassung_sha256": "legacy-unbekannt",
+        "typ": "luecke",
+        "text": "Der Hinweis, dass eine Vollkasko ohne Selbstbeteiligung nur 3 €‑8 € pro Tag mehr kostet, fehlt in den Angaben der Verbraucherzentrale.",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "zuletzt_gesehen": "2026-10-30 11:01 UTC"
+      },
+      {
+        "id": "d5fb8c9586bba14c7d5c",
+        "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+        "fassung_sha256": "bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7",
+        "text_sha256": "e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e",
+        "typ": "luecke",
+        "text": "Preisangaben für Zusatzfahrer (8 €–15 € pro Tag) fehlen einer fundierten Quelle.",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "zuletzt_gesehen": "2026-11-29 13:51 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "dc6c6317742d5982ffa4",
+        "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+        "fassung_sha256": "bca02242503841738986294c18d5003f0637427a2cc5977eca4b90c9c63127b7",
+        "text_sha256": "e50b3a1b4a15dd408657a29aa70bbc3a6fff7baf41735788df6c17f52ef0411e",
+        "typ": "luecke",
+        "text": "Keine Quelle belegt die genannte Kautionshöhe von 900 € bis 2.500 € bei Mietwagen.",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "zuletzt_gesehen": "2026-11-29 13:51 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
         "typ": "praezision",
         "text": "Die Einsparungen werden als Fakten ('Typische Ersparnis') statt als Modellannahmen deklariert; die zugrunde liegenden Referenzwerte fehlen in der genannten Quelle.",
         "stelle": "Summe Ersparnis | – | 380,00 € / Monat | 4.560,00 € / Jahr",
@@ -1208,6 +1341,24 @@
         "zuletzt_gesehen": "2026-12-22 10:50 UTC"
       },
       {
+        "typ": "luecke",
+        "text": "Der Artikel behauptet, dass eine Preisänderung meist einen Monat vorher angekündigt werden muss, ohne dafür eine Quelle anzugeben.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "252413dcc16cea146beb",
+        "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
+        "fassung_sha256": "d672bc8e4ec87074bdad74b3013c4a007b5d097501cbe52d3b362956e2edea51",
+        "zuletzt_gesehen": "2026-11-01 11:29 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Die Behauptung, dass eine Preisgarantie einen Teil des Risikos auf den Anbieter überträgt und dafür ein höherer Startpreis üblich ist, fehlt eine konkrete Quelle und bleibt vage.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "48a0a962046c8315270e",
+        "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
+        "fassung_sha256": "d672bc8e4ec87074bdad74b3013c4a007b5d097501cbe52d3b362956e2edea51",
+        "zuletzt_gesehen": "2026-11-01 11:29 UTC"
+      },
+      {
         "typ": "praezision",
         "text": "Unklar, welche Preisbestandteile exakt von einer Preisgarantie erfasst werden; die Aussage fehlt an einer konkreten Definition.",
         "stelle": "Eine Garantie schützt nur die ausdrücklich erfassten Preisbestandteile.",
@@ -1217,6 +1368,15 @@
         "fassung_sha256": "48302397b882ebe34f384d91f71c55242c6ec3c8f35f8aef0f2b2cb232cc2777",
         "text_sha256": "e9878de04359da89189478285d4cbf49a5fadbfe4ebdf9cf6aff603be9c8d825",
         "zuletzt_gesehen": "2026-12-02 11:56 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Die Aussage, dass man „in der Regel“ zum Zeitpunkt der Preisänderung Sonderkündigungsrecht hat, ist unpräzise und wird nicht durch eine konkrete Regelung belegt.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "9326152f4d788cff56bd",
+        "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
+        "fassung_sha256": "d672bc8e4ec87074bdad74b3013c4a007b5d097501cbe52d3b362956e2edea51",
+        "zuletzt_gesehen": "2026-11-01 11:29 UTC"
       },
       {
         "typ": "luecke",
@@ -1242,6 +1402,15 @@
       },
       {
         "typ": "luecke",
+        "text": "Der angegebene durchschnittliche Gaspreis von 11,93 Cent/kWh für 2026 (laut BDEW) wird nicht durch eine Quelle belegt.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "ab4d084fd367c8e4d518",
+        "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
+        "fassung_sha256": "d672bc8e4ec87074bdad74b3013c4a007b5d097501cbe52d3b362956e2edea51",
+        "zuletzt_gesehen": "2026-11-01 11:29 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Keine Quelle belegt, dass beim Lieferantenwechsel der technische Anschluss unverändert bleibt und bei Verzögerung Grund‑ oder Ersatzversorgung greift.",
         "stelle": "Beim Wechsel bleibt der technische Anschluss unverändert. Verzögert sich der Start, greift die Grund- oder Ersatzversorgung.",
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
@@ -1250,6 +1419,26 @@
         "fassung_sha256": "48302397b882ebe34f384d91f71c55242c6ec3c8f35f8aef0f2b2cb232cc2777",
         "text_sha256": "e9878de04359da89189478285d4cbf49a5fadbfe4ebdf9cf6aff603be9c8d825",
         "zuletzt_gesehen": "2026-12-02 11:56 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Die Angabe, dass die Verbraucherzentrale etwa 6 % weniger Heizenergie pro Grad niedrigerer Raumtemperatur nennt, fehlt eine Quellenangabe.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "d215addd22dea72c44df",
+        "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
+        "fassung_sha256": "d672bc8e4ec87074bdad74b3013c4a007b5d097501cbe52d3b362956e2edea51",
+        "zuletzt_gesehen": "2026-11-01 11:29 UTC"
+      },
+      {
+        "id": "0b4755213f0c38321710",
+        "slug": "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
+        "fassung_sha256": "dbc4dbe8b0725667dc55780e1572ff4a784433c4a3dd9f3cf591ec873c18396e",
+        "text_sha256": "6aa70b93119e8dd258132d8f2683ca0efb71d7e2dfa19d9c283ae40dc1032e9a",
+        "typ": "luecke",
+        "text": "Behauptung 'kein üblicher Wechselgewinn' ohne Daten",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+        "zuletzt_gesehen": "2026-11-20 13:37 UTC",
+        "herkunft": "dossier-nachlese"
       },
       {
         "id": "3e0c5fa74179e97866b8",
@@ -1270,6 +1459,17 @@
         "typ": "praezision",
         "text": "Aussage über Downloadwert vs Gesprächsqualität ohne Beleg",
         "beleg": "https://www.heise.de/ratgeber/Router-Vertragslaufzeit-Tempo-So-finden-Sie-den-richtigen-Glasfasertarif-11526708.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+        "zuletzt_gesehen": "2026-11-20 13:37 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "b2611d9120121d0ad785",
+        "slug": "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
+        "fassung_sha256": "dbc4dbe8b0725667dc55780e1572ff4a784433c4a3dd9f3cf591ec873c18396e",
+        "text_sha256": "6aa70b93119e8dd258132d8f2683ca0efb71d7e2dfa19d9c283ae40dc1032e9a",
+        "typ": "praezision",
+        "text": "Empfehlung, nicht den günstigsten Tarif zu wählen, fehlt Beleg",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
         "zuletzt_gesehen": "2026-11-20 13:37 UTC",
         "herkunft": "dossier-nachlese"
       },
@@ -1627,70 +1827,10 @@
         "zuletzt_gesehen": "2026-11-23 15:18 UTC"
       },
       {
-        "typ": "luecke",
-        "text": "Die Aussage, dass die Verbraucherzentrale empfiehlt, Boni im ersten Vergleich auszublenden, fehlt eine Quellenangabe.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "0aa915539d57841e5014",
-        "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
-        "fassung_sha256": "ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c",
-        "zuletzt_gesehen": "2026-11-02 12:50 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag meist über den Vermieter oder die Eigentümer.",
-        "stelle": "Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag meist über den Vermieter oder die Eigentümer.",
-        "beleg": "",
-        "id": "4f72f4588ad6b244e421",
-        "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
-        "fassung_sha256": "80e669f67670c7f144d35214ac3d577063665222014e73193664406d9ad1eb54",
-        "text_sha256": "6b82d7b0b492b64376fa85d313b6f7acba0e9797f37d29d6a7bab916793d71f7",
-        "zuletzt_gesehen": "2026-12-02 11:56 UTC"
-      },
-      {
         "typ": "praezision",
         "text": "Die pauschale Formulierung, dass bei zentraler Heizung der Vermieter oder die Eigentümergemeinschaft den Anbieter wählt, ist zu ungenau und nicht belegt.",
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
         "id": "6fdf31c3b68b6122bd0d",
-        "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
-        "fassung_sha256": "ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c",
-        "zuletzt_gesehen": "2026-11-02 12:50 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Laut Bundesnetzagentur muss eine Preisänderung klar angekündigt und begründet sein.",
-        "stelle": "Lies das Schreiben ganz durch. Laut Bundesnetzagentur muss eine Preisänderung klar angekündigt und begründet sein.",
-        "beleg": "",
-        "id": "ad92ffe623820d88fbed",
-        "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
-        "fassung_sha256": "80e669f67670c7f144d35214ac3d577063665222014e73193664406d9ad1eb54",
-        "text_sha256": "6b82d7b0b492b64376fa85d313b6f7acba0e9797f37d29d6a7bab916793d71f7",
-        "zuletzt_gesehen": "2026-12-02 11:56 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Bei 18.000 kWh sind 1 Cent pro kWh bereits 180 € im Jahr; das ist ein Beispielwert.",
-        "stelle": "Ein Check vor der Heizperiode lohnt sich, weil kleine Preisunterschiede bei hohem Verbrauch wirken: Bei 18.000 kWh sind 1 Cent pro kWh bereits 180 € im Jahr; das ist ein Beispielwert.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "ba5dce2d58340a2e130a",
-        "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
-        "fassung_sha256": "80e669f67670c7f144d35214ac3d577063665222014e73193664406d9ad1eb54",
-        "text_sha256": "6b82d7b0b492b64376fa85d313b6f7acba0e9797f37d29d6a7bab916793d71f7",
-        "zuletzt_gesehen": "2026-12-02 11:56 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Der Artikel behauptet, dass laut Bundesnetzagentur Preisänderungen klar angekündigt und begründet sein müssen, liefert jedoch keinen Beleg dafür.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "c27c182c615bd7ca3b78",
-        "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
-        "fassung_sha256": "ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c",
-        "zuletzt_gesehen": "2026-11-02 12:50 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Es wird angegeben, dass bei einer Preisänderung in der Regel ein Sonderkündigungsrecht besteht, ohne dafür eine Quelle zu nennen.",
-        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-        "id": "e1e40e9bbbdd109df86e",
         "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
         "fassung_sha256": "ff0d6079540a84edd7a563e165f3ce3f032d4c5b64cecdbd6e76b5a9950b784c",
         "zuletzt_gesehen": "2026-11-02 12:50 UTC"
@@ -2470,17 +2610,6 @@
         "zuletzt_gesehen": "2026-11-15 12:15 UTC"
       },
       {
-        "typ": "luecke",
-        "text": "Der Ratgeber empfiehlt die Prüfung von Stromverträgen, vernachlässigt aber den massiven Preistrend bei Energie von +12,2 %, der die Kalkulation der Fixkosten aktuell dominiert.",
-        "stelle": "Bei Strom, Telefon, Versicherungen und Konten gelten unterschiedliche Bedingungen.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "3693b612533c24dcd1ea",
-        "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
-        "fassung_sha256": "7a8ef19ef6673b38064e7b5da75a52c3f1c871c374fc1d835a7330f06de435d6",
-        "text_sha256": "94414f51b91f933634cdfdb3a9bd9c53eeb87eb450ff35c6b59deff8ba580788",
-        "zuletzt_gesehen": "2026-11-15 12:15 UTC"
-      },
-      {
         "typ": "praezision",
         "text": "Die allgemeine Budget-Transparenz ist ohne Einbezug der Inflationsrate von 2,8 % unvollständig, da Preissteigerungen die Planungssicherheit der 'festen Kosten' kontinuierlich untergraben.",
         "stelle": "Ein ehrlicher Überblick ist nützlicher als ein strenger Sparplan.",
@@ -2774,6 +2903,26 @@
       },
       {
         "typ": "luecke",
+        "text": "Der Artikel erwähnt keinen regulatorischen Rahmen (z. B. Bundesnetzagentur) obwohl diese Institution für Strom‑ und Gasmärkte zuständig ist.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "34e4bb2acfa235699da5",
+        "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
+        "fassung_sha256": "af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96",
+        "text_sha256": null,
+        "zuletzt_gesehen": "2026-11-03 12:18 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Angaben zu staatlichen Zuschüssen (bis zu 70 %) und deren Auswirkung auf den Eigenanteil fehlen eine Quellenangabe.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "42b9d842341d892d42d0",
+        "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
+        "fassung_sha256": "af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96",
+        "text_sha256": null,
+        "zuletzt_gesehen": "2026-11-03 12:18 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 %",
         "stelle": "Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 %.",
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
@@ -2782,6 +2931,47 @@
         "fassung_sha256": "edf3cb703cd7753f4fc701e40ef9910a08ef63cbfb675838b0c30348ec9fc5d6",
         "text_sha256": "a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038",
         "zuletzt_gesehen": "2026-12-04 05:33 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Hinweis, dass ein spezieller Stromtarif für Wärmepumpen die Kosten senkt, wird nicht durch eine Quelle belegt.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "866d8b711dc2de369444",
+        "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
+        "fassung_sha256": "af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96",
+        "text_sha256": null,
+        "zuletzt_gesehen": "2026-11-03 12:18 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr an reinen Heizkosten",
+        "stelle": "Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr an reinen Heizkosten.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "9699ad0b7d870208a4bb",
+        "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
+        "fassung_sha256": "edf3cb703cd7753f4fc701e40ef9910a08ef63cbfb675838b0c30348ec9fc5d6",
+        "text_sha256": "a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038",
+        "zuletzt_gesehen": "2026-12-04 05:33 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Preisannahmen für Strom (30 ¢/kWh), Gas (10 ¢/kWh) und CO₂‑Aufschlag (5 ¢/kWh) werden ohne belegbare Daten präsentiert.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "bd4c46a336f33a639f05",
+        "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
+        "fassung_sha256": "af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96",
+        "text_sha256": null,
+        "zuletzt_gesehen": "2026-11-03 12:18 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Die behauptete Amortisationsdauer von 10‑12 Jahren für eine Wärmepumpe basiert auf einer Modellrechnung ohne nachweisbare Quelle.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "e76768fdef3ef5afa026",
+        "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
+        "fassung_sha256": "af00202f561292004861d80328de482ecf932eed02e7957e3d5db851bfea0f96",
+        "text_sha256": null,
+        "zuletzt_gesehen": "2026-11-03 12:18 UTC"
       },
       {
         "typ": "luecke",
@@ -2969,6 +3159,61 @@
         "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
         "zuletzt_gesehen": "2026-12-19 10:16 UTC",
         "herkunft": "dossier-nachlese"
+      },
+      {
+        "typ": "luecke",
+        "text": "Tabelle mit konkreten kWh‑Werten und Euro‑Ersparnissen für neue vs. alte Geräte.",
+        "stelle": "| Gerät | Verbrauch Neu (kWh in Beispielrechnung) | Verbrauch Alt (kWh in Beispielrechnung) | Ersparnis (Beispielrechnung bei 40 ct/kWh) |",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "1eae5c7e2bbd95a3362c",
+        "slug": "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick",
+        "fassung_sha256": "33b89168b728a969b1738acf7de616f35b691af2f78be0488bb7df9a9d9b064e",
+        "text_sha256": "b432f5d4eedd55e28c2be782e0713f02c71717c8ad34672f3514fa263610f6dc",
+        "zuletzt_gesehen": "2026-11-17 13:49 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Annahme von 40 ct/kWh und daraus resultierende Jahres‑Ersparnis von 52 € für einen Kühlschrank‑Tausch.",
+        "stelle": "Bei einer Annahme von 40 ct pro kWh sparst du in dieser Beispielrechnung jedes Jahr 52 €.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "8547ce3daa75aabb30d4",
+        "slug": "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick",
+        "fassung_sha256": "33b89168b728a969b1738acf7de616f35b691af2f78be0488bb7df9a9d9b064e",
+        "text_sha256": "b432f5d4eedd55e28c2be782e0713f02c71717c8ad34672f3514fa263610f6dc",
+        "zuletzt_gesehen": "2026-11-17 13:49 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Behauptung, dass ein neuer Wärmepumpentrockner „sogar noch schneller“ die Anschaffungskosten amortisiert.",
+        "stelle": "Ein neuer Trockner mit Wärmepumpe spart sogar noch schneller.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "c8b197692bd0023c87bf",
+        "slug": "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick",
+        "fassung_sha256": "33b89168b728a969b1738acf7de616f35b691af2f78be0488bb7df9a9d9b064e",
+        "text_sha256": "b432f5d4eedd55e28c2be782e0713f02c71717c8ad34672f3514fa263610f6dc",
+        "zuletzt_gesehen": "2026-11-17 13:49 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Sparsame Geräte senken deinen Verbrauch in der Beispielrechnung unten um bis zu 40 %.",
+        "stelle": "Sparsame Geräte senken deinen Verbrauch in der Beispielrechnung unten um bis zu 40 %.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "e40a2ee5c7baa5f8567b",
+        "slug": "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick",
+        "fassung_sha256": "33b89168b728a969b1738acf7de616f35b691af2f78be0488bb7df9a9d9b064e",
+        "text_sha256": "b432f5d4eedd55e28c2be782e0713f02c71717c8ad34672f3514fa263610f6dc",
+        "zuletzt_gesehen": "2026-11-17 13:49 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Der Stromverbrauch von Kühlschrank und Waschmaschine macht in der Modellrechnung rund 30 % der Kosten im Haushalt aus.",
+        "stelle": "Der Stromverbrauch von Kühlschrank und Waschmaschine macht in der Modellrechnung rund 30 % der Kosten im Haushalt aus.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "feb71513c6fb7064dc92",
+        "slug": "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick",
+        "fassung_sha256": "33b89168b728a969b1738acf7de616f35b691af2f78be0488bb7df9a9d9b064e",
+        "text_sha256": "b432f5d4eedd55e28c2be782e0713f02c71717c8ad34672f3514fa263610f6dc",
+        "zuletzt_gesehen": "2026-11-17 13:49 UTC"
       },
       {
         "typ": "luecke",
@@ -4918,6 +5163,17 @@
         "zuletzt_gesehen": "2026-12-22 10:50 UTC"
       },
       {
+        "typ": "luecke",
+        "text": "Keine Quelle belegt, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft zu attraktiven Zinsen führt.",
+        "stelle": "Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+        "id": "5a80aa736af64379ecc4",
+        "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+        "fassung_sha256": "3b7b75d9b309e2a684872270a438daca588a56d19ea2d24e2d7a3b3b00863865",
+        "text_sha256": "2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b",
+        "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+      },
+      {
         "id": "a7f176cd717ab6a050fb",
         "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
         "fassung_sha256": "3b7b75d9b309e2a684872270a438daca588a56d19ea2d24e2d7a3b3b00863865",
@@ -4974,6 +5230,17 @@
       },
       {
         "typ": "luecke",
+        "text": "Keine Quelle für die Behauptung, ein Dispokredit sei sehr teuer.",
+        "stelle": "Ein Dispo ist eine sehr teure Art der Finanzierung.",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
+        "id": "2184189938675048e18b",
+        "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+        "fassung_sha256": "ad23cd07b26fcbc7d5030e2dc02b27080480362d90b6edf643adfca442499d28",
+        "text_sha256": "25ec08429f03b5c471d6b91452b0d58273c072e9df63994b3c173d9bcb441f47",
+        "zuletzt_gesehen": "2026-12-16 00:47 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Keine Quelle für die Aussage, ein Tagesgeldkonto sei die beste Wahl für den Notgroschen.",
         "stelle": "Ein [Tagesgeldkonto](../../posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/) ist hier die beste Wahl.",
         "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
@@ -4982,6 +5249,50 @@
         "fassung_sha256": "ad23cd07b26fcbc7d5030e2dc02b27080480362d90b6edf643adfca442499d28",
         "text_sha256": "25ec08429f03b5c471d6b91452b0d58273c072e9df63994b3c173d9bcb441f47",
         "zuletzt_gesehen": "2026-12-16 00:47 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle für die Empfehlung, zunächst einen Puffer von etwa 1.000 € aufzubauen.",
+        "stelle": "Parallel solltest du jedoch einen kleinen Schutz von etwa 1.000 € aufbauen",
+        "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
+        "id": "74b6c53a7fce5286b5f3",
+        "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+        "fassung_sha256": "674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599",
+        "text_sha256": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
+        "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle für die Aussage, dass Einlagen in der EU bis zu einer festen Grenze gesetzlich gesichert sind.",
+        "stelle": "In der EU ist dein Guthaben bis zu einer festen Grenze gesetzlich sicher",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100",
+        "id": "927d6764027ad621cca4",
+        "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+        "fassung_sha256": "674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599",
+        "text_sha256": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
+        "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Fehlende Belegangabe für die Steuerbefreiung von Sparer‑Zinsen und den genannten Freibetrag.",
+        "stelle": "Zinsen auf deinem Konto unterliegen der Steuer auf Kapitalerträge; es gibt jedoch einen Freibetrag für Sparer (dies ist ein Modellwert)",
+        "beleg": "https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712",
+        "id": "e084116c6e396565fbcb",
+        "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+        "fassung_sha256": "674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599",
+        "text_sha256": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
+        "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle für die Angabe, dass ein guter Schutz drei bis sechs volle Monatsausgaben umfassen soll.",
+        "stelle": "Ein guter Schutz umfasst drei bis sechs volle Monatsausgaben",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140",
+        "id": "e5178dca2dfc0cc6a9ee",
+        "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+        "fassung_sha256": "674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599",
+        "text_sha256": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
+        "zuletzt_gesehen": "2026-12-23 11:48 UTC"
       },
       {
         "typ": "luecke",
@@ -5359,14 +5670,47 @@
       },
       {
         "typ": "luecke",
-        "text": "Keine Quelle für die Aussage, dass das Girokonto wegen fehlender Verzinsung ungeeignet ist.",
+        "text": "Keine Quelle für die Aussage, dass das Girokonto wegen fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition ist.",
         "stelle": "Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition.",
-        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-verlaengert-uebergangsregelung-der-zufolge-banken-ratings-verwenden-duerfen-die-annahmen-ueber-implizite-staatliche-unterstuetzung-enthalten-945130",
-        "id": "dd9245f7160375cc5390",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+        "id": "3c22aa6a78664cc90b58",
         "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
-        "fassung_sha256": "83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c",
-        "text_sha256": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
-        "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+        "fassung_sha256": "f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c",
+        "text_sha256": "419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb",
+        "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle für die Angabe, dass Einlagen in der EU bis 100.000 € pro Person und Bank geschützt sind.",
+        "stelle": "Innerhalb der EU sind Guthaben bis 100.000 € pro Person und Bank gesetzlich geschützt; das ist ein Rechenbeispiel.",
+        "beleg": "",
+        "id": "8ec3a1fd5ce57398bcd7",
+        "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+        "fassung_sha256": "f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c",
+        "text_sha256": "419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb",
+        "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle für den genannten Sparer‑Pauschbetrag von 1.000 € (Stand 2024/2025/2026).",
+        "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026); das ist eine Modellannahme.",
+        "beleg": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410",
+        "id": "d28f0be45347a71a3293",
+        "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+        "fassung_sha256": "f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c",
+        "text_sha256": "419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb",
+        "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle für die genannte Tagesgeld‑Zinsrate von 3,5 % p.a.",
+        "stelle": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+        "id": "ebc43ba915c137b38e72",
+        "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+        "fassung_sha256": "f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c",
+        "text_sha256": "419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb",
+        "zuletzt_gesehen": "2026-12-23 11:48 UTC"
       },
       {
         "typ": "luecke",
@@ -6095,37 +6439,37 @@
         "zuletzt_gesehen": "2026-12-18 05:57 UTC"
       },
       {
-        "typ": "praezision",
-        "text": "Superlative ohne Messgrundlage – „Ein Tagesgeldkonto ist der beste Ort.“",
-        "stelle": "Ein Tagesgeldkonto ist der beste Ort. Es bietet Sicherheit und tägliche Verfügbarkeit.",
-        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132",
-        "id": "0390bd9ea409d877a906",
+        "typ": "luecke",
+        "text": "Achte bei der Wahl des Kontos auf die Einlagensicherung.",
+        "stelle": "Achte bei der Wahl des Kontos auf die Einlagensicherung.",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100",
+        "id": "13d78daa1618320921dc",
         "slug": "2026-12-18-finanzielle-freiheit",
-        "fassung_sha256": "b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0",
-        "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
-        "zuletzt_gesehen": "2026-12-22 12:01 UTC"
+        "fassung_sha256": "9447b48003c32e0690defa150289ff3cec0371e610b83f28847a93d1c8b0bd91",
+        "text_sha256": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
+        "zuletzt_gesehen": "2026-12-24 10:57 UTC"
       },
       {
         "typ": "luecke",
-        "text": "Behauptung zur Inflation 2026 ohne konkrete Daten",
-        "stelle": "Im Jahr 2026 ist die Inflation weiterhin ein Thema.",
-        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
-        "id": "15fdc4b72e3462702702",
-        "slug": "2026-12-18-finanzielle-freiheit",
-        "fassung_sha256": "b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0",
-        "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
-        "zuletzt_gesehen": "2026-12-22 12:01 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Keine Angabe aktueller Tagesgeldzinsen, obwohl Basiszinssatz 2,02 % bekannt ist",
+        "text": "Prognose zu attraktiven Bankkonditionen 2026 ohne belegbare Quelle.",
         "stelle": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert.",
-        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
-        "id": "5dab0adb04685e8f7322",
+        "beleg": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410",
+        "id": "1a911dc39982341fd624",
         "slug": "2026-12-18-finanzielle-freiheit",
         "fassung_sha256": "b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0",
         "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
-        "zuletzt_gesehen": "2026-12-22 12:01 UTC"
+        "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben.",
+        "stelle": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben.",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+        "id": "5a122882f5ccfc4178c7",
+        "slug": "2026-12-18-finanzielle-freiheit",
+        "fassung_sha256": "9447b48003c32e0690defa150289ff3cec0371e610b83f28847a93d1c8b0bd91",
+        "text_sha256": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
+        "zuletzt_gesehen": "2026-12-24 10:57 UTC"
       },
       {
         "typ": "praezision",
@@ -6136,7 +6480,18 @@
         "slug": "2026-12-18-finanzielle-freiheit",
         "fassung_sha256": "b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0",
         "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
-        "zuletzt_gesehen": "2026-12-22 12:01 UTC"
+        "zuletzt_gesehen": "2026-12-23 01:48 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel.",
+        "stelle": "Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel.",
+        "beleg": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410",
+        "id": "8856161b7cfa1ccdc727",
+        "slug": "2026-12-18-finanzielle-freiheit",
+        "fassung_sha256": "9447b48003c32e0690defa150289ff3cec0371e610b83f28847a93d1c8b0bd91",
+        "text_sha256": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
+        "zuletzt_gesehen": "2026-12-24 10:57 UTC"
       },
       {
         "id": "cbd93fd6504f85007c4d",
@@ -6146,6 +6501,17 @@
         "typ": "luecke",
         "text": "Keine Quelle für die Aussage, dass Automatisierung der wichtigste Hebel ist.",
         "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132",
+        "zuletzt_gesehen": "2026-12-18 19:22 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "ed934c3319467b6b5055",
+        "slug": "2026-12-18-finanzielle-freiheit",
+        "fassung_sha256": "38e491ea83c95e3cec00581ca98e38593d365d41d75b2e641fcde9bbe57d9c8e",
+        "text_sha256": "10b91d64a7bc093752ba6d29f1235855cf9740cc5ad2bd91c65bb98303f390cd",
+        "typ": "luecke",
+        "text": "Keine Quelle für die Empfehlung, ein Tagesgeldkonto sei die ideale Wahl.",
+        "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468",
         "zuletzt_gesehen": "2026-12-18 19:22 UTC",
         "herkunft": "dossier-nachlese"
       },
@@ -6214,6 +6580,138 @@
         "fassung_sha256": "7a433944fa04a318ea165f20819b67dc143bdf95527e7e362517f44a89dfedb2",
         "text_sha256": "2d26d57007da5e3f7038225e61bcbe98ce49922547300c81c1a373ae84893946",
         "zuletzt_gesehen": "2026-12-19 15:13 UTC"
+      },
+      {
+        "id": "3798de422cd9e22924d0",
+        "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+        "fassung_sha256": "199259c8ea42e92da9d0ab9fe55264d05d6e3717ee7269ff0cdd4cba37d78822",
+        "text_sha256": "a2a958fd8b6a71a163101027e8133cd11324557031e5ab4ef8e233a4af1c7d16",
+        "typ": "luecke",
+        "text": "Bei der Kalkulation der Reisekosten fehlen Hinweise auf die aktuelle Volatilität der Spritpreise, für die Verbraucherschützer derzeit einen Margendeckel fordern.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-18 19:22 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "typ": "luecke",
+        "text": "Kleine Beträge summieren sich über das Jahr auf beachtliche Beträge (Modellrechnung).",
+        "stelle": "Kleine Beträge summieren sich über das Jahr auf beachtliche Beträge (Modellrechnung).",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "id": "468e4a2c9e03138e6e8b",
+        "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+        "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
+        "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
+        "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Bei einem Einkaufswert von 200 € und einer Rate von 5 % erhältst du 10 € zurück (Modellrechnung).",
+        "stelle": "Bei einem Einkaufswert von 200 € und einer Rate von 5 % erhältst du 10 € zurück (Modellrechnung).",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "id": "7125e291283b29da3d8f",
+        "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+        "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
+        "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
+        "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+      },
+      {
+        "id": "8037077888526a1d84dd",
+        "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+        "fassung_sha256": "199259c8ea42e92da9d0ab9fe55264d05d6e3717ee7269ff0cdd4cba37d78822",
+        "text_sha256": "a2a958fd8b6a71a163101027e8133cd11324557031e5ab4ef8e233a4af1c7d16",
+        "typ": "luecke",
+        "text": "Die genannten Ersparnisse beim Stromwechsel (100-200 €) sind Marktdaten ohne konkrete Quellenbasis; die verlinkte Übersichtsseite der Verbraucherzentrale enthält diese Werte nicht.",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "zuletzt_gesehen": "2026-12-18 19:22 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "typ": "luecke",
+        "text": "Durch den Check von Strom-, Gas- und Internetverträgen lässt sich oft eine Summe von 300 € im Jahr für die Reisekasse gewinnen (Modellrechnung).",
+        "stelle": "Durch den Check von Strom-, Gas- und Internetverträgen lässt sich oft eine Summe von 300 € im Jahr für die Reisekasse gewinnen (Modellrechnung).",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "id": "833a6ee405e04519c4cc",
+        "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+        "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
+        "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
+        "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+      },
+      {
+        "id": "b37234f9a6fba0361e3f",
+        "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+        "fassung_sha256": "199259c8ea42e92da9d0ab9fe55264d05d6e3717ee7269ff0cdd4cba37d78822",
+        "text_sha256": "a2a958fd8b6a71a163101027e8133cd11324557031e5ab4ef8e233a4af1c7d16",
+        "typ": "praezision",
+        "text": "Die Empfehlung zum Preisvergleich greift zu kurz, da insbesondere bei Bahnpreisen die Gestaltung laut vzbv-Untersuchung intransparent ist und Werbepreise oft nicht der Realität entsprechen.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-18 19:22 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "id": "d391d5c68adb16ca27e2",
+        "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+        "fassung_sha256": "199259c8ea42e92da9d0ab9fe55264d05d6e3717ee7269ff0cdd4cba37d78822",
+        "text_sha256": "a2a958fd8b6a71a163101027e8133cd11324557031e5ab4ef8e233a4af1c7d16",
+        "typ": "luecke",
+        "text": "Der Ratgeber vernachlässigt rechtliche Risiken bei der Reiseplanung; laut OLG Rostock sind Klauseln zur Abwälzung von Quarantänekosten (z. B. bei Kreuzfahrten) unwirksam.",
+        "beleg": "",
+        "zuletzt_gesehen": "2026-12-18 19:22 UTC",
+        "herkunft": "dossier-nachlese"
+      },
+      {
+        "typ": "praezision",
+        "text": "Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird.",
+        "stelle": "Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird.",
+        "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+        "id": "e2803b338e7fe105f250",
+        "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+        "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
+        "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
+        "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Kosten‑Nutzen‑Behauptung zum Smart‑Plug fehlt jede Quelle.",
+        "stelle": "Ein Smart‑Plug kostet einmalig und liefert genaue Verbrauchsdaten. Wenn du damit ein Gerät mit hohem Verbrauch identifizierst, kann die Einsparung die Anschaffung schnell ausgleichen.",
+        "beleg": "",
+        "id": "42aee0060300fc8df128",
+        "slug": "2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate",
+        "fassung_sha256": "744e003bf2463e7ba65302e10b91a5cf103955032b18afc3accf7ba334b1a5f4",
+        "text_sha256": "8d2cd58ffc9c21b540a0d1a7ff808be80eedc224be51963d2c6411dc36a5be7b",
+        "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Behauptung, dass die Klimaanlage der größte Hebel ist, wird nicht durch Daten gestützt.",
+        "stelle": "Der größte Hebel ist die Klimaanlage, weil sie gleichzeitig kühlt und oft entfeuchtet.",
+        "beleg": "",
+        "id": "4cd90a3943a70a6c0d8f",
+        "slug": "2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate",
+        "fassung_sha256": "744e003bf2463e7ba65302e10b91a5cf103955032b18afc3accf7ba334b1a5f4",
+        "text_sha256": "8d2cd58ffc9c21b540a0d1a7ff808be80eedc224be51963d2c6411dc36a5be7b",
+        "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle für die Angabe, dass bis zu 15 % des Jahresverbrauchs eingespart werden können.",
+        "stelle": "Eine grobe Faustregel besagt, dass durch einfache Maßnahmen wie LED‑Beleuchtung, richtige Temperatureinstellung und Verzicht auf Standby‑Strom bis zu 15 % des Jahresverbrauchs eingespart werden können",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "6da45c23f2e71506a543",
+        "slug": "2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate",
+        "fassung_sha256": "744e003bf2463e7ba65302e10b91a5cf103955032b18afc3accf7ba334b1a5f4",
+        "text_sha256": "8d2cd58ffc9c21b540a0d1a7ff808be80eedc224be51963d2c6411dc36a5be7b",
+        "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Preis pro kWh mit 30 Cent wird nicht belegt.",
+        "stelle": "Bei einem durchschnittlichen Strompreis von 30 Cent pro kWh (allgemeine Faustregel) sparst du rund 27 € jährlich.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "b191d9b91f3c743dd53a",
+        "slug": "2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate",
+        "fassung_sha256": "744e003bf2463e7ba65302e10b91a5cf103955032b18afc3accf7ba334b1a5f4",
+        "text_sha256": "8d2cd58ffc9c21b540a0d1a7ff808be80eedc224be51963d2c6411dc36a5be7b",
+        "zuletzt_gesehen": "2026-12-24 10:57 UTC"
       },
       {
         "typ": "luecke",
@@ -6487,15 +6985,15 @@
       }
     ],
     "geo_luecken": {
-      "Konkrete Zahlen/Euro-Beträge im Text (Zitierbarkeit)": 13,
+      "Konkrete Zahlen/Euro-Beträge im Text (Zitierbarkeit)": 14,
       "Mindestens eine Tabelle (extrahierbare Struktur)": 22,
       "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 40,
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 16,
-      "Sichtbares Prüfdatum (`faktencheck:`)": 5,
+      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 14,
+      "Sichtbares Prüfdatum (`faktencheck:`)": 1,
       "FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)": 3
     },
-    "deckung_prozent": 487.1,
-    "bedarf_je_woche": 30.2,
+    "deckung_prozent": 483.4,
+    "bedarf_je_woche": 30.4,
     "abbau_tage": 0,
     "nachhol_frist_tage": 7,
     "abbrueche": 0
@@ -14170,6 +14668,17 @@
       "herkunft": "dossier-nachlese"
     },
     {
+      "typ": "luecke",
+      "text": "Keine Quelle belegt, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft zu attraktiven Zinsen führt.",
+      "stelle": "Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+      "id": "5a80aa736af64379ecc4",
+      "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+      "fassung_sha256": "3b7b75d9b309e2a684872270a438daca588a56d19ea2d24e2d7a3b3b00863865",
+      "text_sha256": "2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+    },
+    {
       "id": "69eb6f82485cdc186d65",
       "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
       "fassung_sha256": "3b7b75d9b309e2a684872270a438daca588a56d19ea2d24e2d7a3b3b00863865",
@@ -14179,6 +14688,17 @@
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
       "herkunft": "dossier-nachlese"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle bestätigt die EU‑weite Einlagensicherung bis 100.000 € pro Person.",
+      "stelle": "Innerhalb der Europäischen Union sind Guthaben bis zu 100.000 € pro Bank und Person gesetzlich geschützt",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+      "id": "9a064fe62cd8fa62fdd1",
+      "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+      "fassung_sha256": "3b7b75d9b309e2a684872270a438daca588a56d19ea2d24e2d7a3b3b00863865",
+      "text_sha256": "2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
     },
     {
       "id": "a7f176cd717ab6a050fb",
@@ -14325,6 +14845,17 @@
     },
     {
       "typ": "luecke",
+      "text": "Keine Quelle für die Empfehlung, zunächst einen Puffer von etwa 1.000 € aufzubauen.",
+      "stelle": "Parallel solltest du jedoch einen kleinen Schutz von etwa 1.000 € aufbauen",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
+      "id": "74b6c53a7fce5286b5f3",
+      "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+      "fassung_sha256": "674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599",
+      "text_sha256": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate.",
       "stelle": "Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate.",
       "beleg": "",
@@ -14333,6 +14864,28 @@
       "fassung_sha256": "bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b",
       "text_sha256": "c67f67ed746ef831039f5cbff3997bf501462f238e2cf8bc304f817cbfb02423",
       "zuletzt_gesehen": "2026-11-30 20:04 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "In der EU ist dein Guthaben bis zu einer gewissen Grenze gesetzlich gesichert; das ist ein Modellwert.",
+      "stelle": "In der EU ist dein Guthaben bis zu einer gewissen Grenze gesetzlich gesichert; das ist ein Modellwert.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
+      "id": "89cd1686ab74850d1fdf",
+      "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+      "fassung_sha256": "d0fa00aef87c8023e1b08cf690c9c061b7141fb32075c2cebb0246354dec0048",
+      "text_sha256": "cca6d8b5834246a10e4ce119915dc6ea773837ecda210797f624a6c5eeee4ec8",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die Aussage, dass Einlagen in der EU bis zu einer festen Grenze gesetzlich gesichert sind.",
+      "stelle": "In der EU ist dein Guthaben bis zu einer festen Grenze gesetzlich sicher",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100",
+      "id": "927d6764027ad621cca4",
+      "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+      "fassung_sha256": "674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599",
+      "text_sha256": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
     },
     {
       "id": "9723c97b5f01ab903ee6",
@@ -14366,6 +14919,39 @@
       "fassung_sha256": "ad23cd07b26fcbc7d5030e2dc02b27080480362d90b6edf643adfca442499d28",
       "text_sha256": "25ec08429f03b5c471d6b91452b0d58273c072e9df63994b3c173d9bcb441f47",
       "zuletzt_gesehen": "2026-12-16 00:47 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Fehlende Belegangabe für die Steuerbefreiung von Sparer‑Zinsen und den genannten Freibetrag.",
+      "stelle": "Zinsen auf deinem Konto unterliegen der Steuer auf Kapitalerträge; es gibt jedoch einen Freibetrag für Sparer (dies ist ein Modellwert)",
+      "beleg": "https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712",
+      "id": "e084116c6e396565fbcb",
+      "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+      "fassung_sha256": "674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599",
+      "text_sha256": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Wir prüfen die bekannte Drei-Monats-Regel.",
+      "stelle": "In diesem Artikel prüfen wir die bekannte Drei-Monats-Regel.",
+      "beleg": "",
+      "id": "e1edfeeb2cb03d3d3759",
+      "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+      "fassung_sha256": "d0fa00aef87c8023e1b08cf690c9c061b7141fb32075c2cebb0246354dec0048",
+      "text_sha256": "cca6d8b5834246a10e4ce119915dc6ea773837ecda210797f624a6c5eeee4ec8",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die Angabe, dass ein guter Schutz drei bis sechs volle Monatsausgaben umfassen soll.",
+      "stelle": "Ein guter Schutz umfasst drei bis sechs volle Monatsausgaben",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140",
+      "id": "e5178dca2dfc0cc6a9ee",
+      "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+      "fassung_sha256": "674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599",
+      "text_sha256": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
     },
     {
       "id": "eda6a6ff6b4b7915eb40",
@@ -14765,6 +15351,17 @@
     },
     {
       "typ": "luecke",
+      "text": "Keine Quelle für die Aussage, dass das Girokonto wegen fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition ist.",
+      "stelle": "Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+      "id": "3c22aa6a78664cc90b58",
+      "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+      "fassung_sha256": "f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c",
+      "text_sha256": "419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Keine Quelle für die angenommene Tagesgeldzinsen von 3,5 % pro Jahr angegeben.",
       "stelle": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
       "beleg": "",
@@ -14808,6 +15405,17 @@
       "herkunft": "dossier-nachlese"
     },
     {
+      "typ": "praezision",
+      "text": "Die genannte Zinsrate von 3,5 % für Tagesgeldkonten wird ohne Quelle angegeben; die aktuelle Basiszinssatz‑Information der Bundesbank liegt bei 2,02 % (ab 01.01.2027).",
+      "stelle": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+      "id": "7926e47c5b70c14bd892",
+      "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+      "fassung_sha256": "8b449d6e0629a763a54dbd4051f6da617d1b3fad2911d6df5f41f2b71eb71e8c",
+      "text_sha256": "f80dec6e80171715b09f2259579e54d29f5e3fe36ff7f7a25b6af129440b947f",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+    },
+    {
       "typ": "luecke",
       "text": "Keine Quelle für die genannte Tagesgeldzinsrate von 3,5 % p.a.",
       "stelle": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
@@ -14820,6 +15428,28 @@
     },
     {
       "typ": "luecke",
+      "text": "Keine Quelle für die Aussage, dass sich der Markt 2026 stabilisiert hat und die Zinsen nicht mehr bei Null liegen.",
+      "stelle": "Im Jahr 2026 hat sich der Markt stabilisiert. Die Zinsen sind nicht mehr auf dem Nullpunkt; das ist ein Modellwert.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+      "id": "846fd3cd53495c2bce90",
+      "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+      "fassung_sha256": "8b449d6e0629a763a54dbd4051f6da617d1b3fad2911d6df5f41f2b71eb71e8c",
+      "text_sha256": "f80dec6e80171715b09f2259579e54d29f5e3fe36ff7f7a25b6af129440b947f",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die Angabe, dass Einlagen in der EU bis 100.000 € pro Person und Bank geschützt sind.",
+      "stelle": "Innerhalb der EU sind Guthaben bis 100.000 € pro Person und Bank gesetzlich geschützt; das ist ein Rechenbeispiel.",
+      "beleg": "",
+      "id": "8ec3a1fd5ce57398bcd7",
+      "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+      "fassung_sha256": "f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c",
+      "text_sha256": "419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+    },
+    {
+      "typ": "luecke",
       "text": "Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € (Stand 2024/2025/2026).",
       "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026); das ist eine Modellannahme.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
@@ -14828,6 +15458,17 @@
       "fassung_sha256": "83cff78858ed8137decb74ca37f05882da905c3ecd0ac6bcd76b5981b532359c",
       "text_sha256": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
       "zuletzt_gesehen": "2026-12-16 15:42 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für den genannten Sparer‑Pauschbetrag von 1.000 € (Stand 2024/2025/2026).",
+      "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026); das ist eine Modellannahme.",
+      "beleg": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410",
+      "id": "d28f0be45347a71a3293",
+      "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+      "fassung_sha256": "f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c",
+      "text_sha256": "419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
     },
     {
       "typ": "luecke",
@@ -14861,6 +15502,17 @@
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
       "herkunft": "dossier-nachlese"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die genannte Tagesgeld‑Zinsrate von 3,5 % p.a.",
+      "stelle": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+      "id": "ebc43ba915c137b38e72",
+      "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+      "fassung_sha256": "f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c",
+      "text_sha256": "419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
     },
     {
       "typ": "luecke",
@@ -15663,7 +16315,18 @@
       "slug": "2026-12-18-finanzielle-freiheit",
       "fassung_sha256": "b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0",
       "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
-      "zuletzt_gesehen": "2026-12-22 12:01 UTC"
+      "zuletzt_gesehen": "2026-12-23 01:48 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Achte bei der Wahl des Kontos auf die Einlagensicherung.",
+      "stelle": "Achte bei der Wahl des Kontos auf die Einlagensicherung.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100",
+      "id": "13d78daa1618320921dc",
+      "slug": "2026-12-18-finanzielle-freiheit",
+      "fassung_sha256": "9447b48003c32e0690defa150289ff3cec0371e610b83f28847a93d1c8b0bd91",
+      "text_sha256": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
     },
     {
       "typ": "luecke",
@@ -15674,7 +16337,40 @@
       "slug": "2026-12-18-finanzielle-freiheit",
       "fassung_sha256": "b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0",
       "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
-      "zuletzt_gesehen": "2026-12-22 12:01 UTC"
+      "zuletzt_gesehen": "2026-12-23 01:48 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Prognose zu attraktiven Bankkonditionen 2026 ohne belegbare Quelle.",
+      "stelle": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert.",
+      "beleg": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410",
+      "id": "1a911dc39982341fd624",
+      "slug": "2026-12-18-finanzielle-freiheit",
+      "fassung_sha256": "b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0",
+      "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Behauptung über technische Möglichkeit der Kopplung von Sparraten an Ausgaben ohne Nachweis.",
+      "stelle": "In der modernen Bankenwelt von 2026 lassen sich Sparraten sogar an Ausgaben koppeln.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100",
+      "id": "36291c7b0955891faab4",
+      "slug": "2026-12-18-finanzielle-freiheit",
+      "fassung_sha256": "b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0",
+      "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben.",
+      "stelle": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+      "id": "5a122882f5ccfc4178c7",
+      "slug": "2026-12-18-finanzielle-freiheit",
+      "fassung_sha256": "9447b48003c32e0690defa150289ff3cec0371e610b83f28847a93d1c8b0bd91",
+      "text_sha256": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
     },
     {
       "typ": "luecke",
@@ -15685,7 +16381,18 @@
       "slug": "2026-12-18-finanzielle-freiheit",
       "fassung_sha256": "b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0",
       "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
-      "zuletzt_gesehen": "2026-12-22 12:01 UTC"
+      "zuletzt_gesehen": "2026-12-23 01:48 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Superlative Aussage ohne Nachweis, dass Automatisierung der wichtigste Hebel ist.",
+      "stelle": "Automatisierung ist der wichtigste Hebel für deinen langfristigen Erfolg.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140",
+      "id": "5e8850d1e59334abb546",
+      "slug": "2026-12-18-finanzielle-freiheit",
+      "fassung_sha256": "b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0",
+      "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
     },
     {
       "typ": "praezision",
@@ -15696,7 +16403,29 @@
       "slug": "2026-12-18-finanzielle-freiheit",
       "fassung_sha256": "b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0",
       "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
-      "zuletzt_gesehen": "2026-12-22 12:01 UTC"
+      "zuletzt_gesehen": "2026-12-23 01:48 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Superlative Behauptung, dass ein Tagesgeldkonto der beste Ort ist, ohne Messgrundlage.",
+      "stelle": "Ein Tagesgeldkonto ist der beste Ort.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
+      "id": "71a7df93797337f96647",
+      "slug": "2026-12-18-finanzielle-freiheit",
+      "fassung_sha256": "b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0",
+      "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel.",
+      "stelle": "Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel.",
+      "beleg": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410",
+      "id": "8856161b7cfa1ccdc727",
+      "slug": "2026-12-18-finanzielle-freiheit",
+      "fassung_sha256": "9447b48003c32e0690defa150289ff3cec0371e610b83f28847a93d1c8b0bd91",
+      "text_sha256": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
     },
     {
       "id": "9243b41c48d1048ff7ad",
@@ -15809,6 +16538,39 @@
       "herkunft": "dossier-nachlese"
     },
     {
+      "typ": "luecke",
+      "text": "Kleine Beträge summieren sich über das Jahr auf beachtliche Beträge (Modellrechnung).",
+      "stelle": "Kleine Beträge summieren sich über das Jahr auf beachtliche Beträge (Modellrechnung).",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "id": "468e4a2c9e03138e6e8b",
+      "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+      "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
+      "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt.",
+      "stelle": "Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt.",
+      "beleg": "",
+      "id": "704ee96edcd3733762f0",
+      "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+      "fassung_sha256": "8957a83cae4c7eb135a2556a602f00983dcbee7e790c9f4fecb7186eb39eeec0",
+      "text_sha256": "07be8750839c51097ffc4072b8de949c710a2a6184acd8027d63e4faff96b3f5",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Bei einem Einkaufswert von 200 € und einer Rate von 5 % erhältst du 10 € zurück (Modellrechnung).",
+      "stelle": "Bei einem Einkaufswert von 200 € und einer Rate von 5 % erhältst du 10 € zurück (Modellrechnung).",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "id": "7125e291283b29da3d8f",
+      "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+      "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
+      "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+    },
+    {
       "id": "8037077888526a1d84dd",
       "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
       "fassung_sha256": "199259c8ea42e92da9d0ab9fe55264d05d6e3717ee7269ff0cdd4cba37d78822",
@@ -15818,6 +16580,28 @@
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
       "zuletzt_gesehen": "2026-12-18 19:22 UTC",
       "herkunft": "dossier-nachlese"
+    },
+    {
+      "typ": "luecke",
+      "text": "Durch den Check von Strom-, Gas- und Internetverträgen lässt sich oft eine Summe von 300 € im Jahr für die Reisekasse gewinnen (Modellrechnung).",
+      "stelle": "Durch den Check von Strom-, Gas- und Internetverträgen lässt sich oft eine Summe von 300 € im Jahr für die Reisekasse gewinnen (Modellrechnung).",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "id": "833a6ee405e04519c4cc",
+      "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+      "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
+      "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Ein Vergleich lohnt sich hier fast immer.",
+      "stelle": "Ein Vergleich lohnt sich hier fast immer.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "id": "8825ace8646519393abd",
+      "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+      "fassung_sha256": "8957a83cae4c7eb135a2556a602f00983dcbee7e790c9f4fecb7186eb39eeec0",
+      "text_sha256": "07be8750839c51097ffc4072b8de949c710a2a6184acd8027d63e4faff96b3f5",
+      "zuletzt_gesehen": "2026-12-23 11:48 UTC"
     },
     {
       "id": "b37234f9a6fba0361e3f",
@@ -15840,6 +16624,61 @@
       "beleg": "",
       "zuletzt_gesehen": "2026-12-18 19:22 UTC",
       "herkunft": "dossier-nachlese"
+    },
+    {
+      "typ": "praezision",
+      "text": "Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird.",
+      "stelle": "Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird.",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
+      "id": "e2803b338e7fe105f250",
+      "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+      "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
+      "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Kosten‑Nutzen‑Behauptung zum Smart‑Plug fehlt jede Quelle.",
+      "stelle": "Ein Smart‑Plug kostet einmalig und liefert genaue Verbrauchsdaten. Wenn du damit ein Gerät mit hohem Verbrauch identifizierst, kann die Einsparung die Anschaffung schnell ausgleichen.",
+      "beleg": "",
+      "id": "42aee0060300fc8df128",
+      "slug": "2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate",
+      "fassung_sha256": "744e003bf2463e7ba65302e10b91a5cf103955032b18afc3accf7ba334b1a5f4",
+      "text_sha256": "8d2cd58ffc9c21b540a0d1a7ff808be80eedc224be51963d2c6411dc36a5be7b",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+    },
+    {
+      "typ": "praezision",
+      "text": "Behauptung, dass die Klimaanlage der größte Hebel ist, wird nicht durch Daten gestützt.",
+      "stelle": "Der größte Hebel ist die Klimaanlage, weil sie gleichzeitig kühlt und oft entfeuchtet.",
+      "beleg": "",
+      "id": "4cd90a3943a70a6c0d8f",
+      "slug": "2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate",
+      "fassung_sha256": "744e003bf2463e7ba65302e10b91a5cf103955032b18afc3accf7ba334b1a5f4",
+      "text_sha256": "8d2cd58ffc9c21b540a0d1a7ff808be80eedc224be51963d2c6411dc36a5be7b",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die Angabe, dass bis zu 15 % des Jahresverbrauchs eingespart werden können.",
+      "stelle": "Eine grobe Faustregel besagt, dass durch einfache Maßnahmen wie LED‑Beleuchtung, richtige Temperatureinstellung und Verzicht auf Standby‑Strom bis zu 15 % des Jahresverbrauchs eingespart werden können",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "id": "6da45c23f2e71506a543",
+      "slug": "2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate",
+      "fassung_sha256": "744e003bf2463e7ba65302e10b91a5cf103955032b18afc3accf7ba334b1a5f4",
+      "text_sha256": "8d2cd58ffc9c21b540a0d1a7ff808be80eedc224be51963d2c6411dc36a5be7b",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
+    },
+    {
+      "typ": "luecke",
+      "text": "Preis pro kWh mit 30 Cent wird nicht belegt.",
+      "stelle": "Bei einem durchschnittlichen Strompreis von 30 Cent pro kWh (allgemeine Faustregel) sparst du rund 27 € jährlich.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "id": "b191d9b91f3c743dd53a",
+      "slug": "2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate",
+      "fassung_sha256": "744e003bf2463e7ba65302e10b91a5cf103955032b18afc3accf7ba334b1a5f4",
+      "text_sha256": "8d2cd58ffc9c21b540a0d1a7ff808be80eedc224be51963d2c6411dc36a5be7b",
+      "zuletzt_gesehen": "2026-12-24 10:57 UTC"
     },
     {
       "typ": "luecke",
@@ -16113,29 +16952,29 @@
     }
   ],
   "kapazitaet": {
-    "stichtag": "2026-12-22",
-    "basis": "2026-12-22",
+    "stichtag": "2026-12-24",
+    "basis": "2026-12-24",
     "projiziert": false,
-    "artikel": 179,
-    "faellig": 21,
-    "ueberfaellig": 15,
-    "ueberfaellig_max_tage": 8,
+    "artikel": 180,
+    "faellig": 20,
+    "ueberfaellig": 16,
+    "ueberfaellig_max_tage": 10,
     "naechste_frist": {
-      "slug": "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee",
-      "frist": "2026-12-24",
-      "restlaufzeit": 2
+      "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
+      "frist": "2026-12-25",
+      "restlaufzeit": 1
     },
     "budget": 21,
     "laeufe_je_tag": 1.0,
     "kapazitaet_je_tag": 21.0,
-    "bedarf_je_tag": 4.311,
-    "bedarf_je_woche": 30.2,
-    "deckung_prozent": 487.1,
+    "bedarf_je_tag": 4.344,
+    "bedarf_je_woche": 30.4,
+    "deckung_prozent": 483.4,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 15,
+    "verletzungen_alt": 16,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -16144,8 +16983,8 @@
         "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
         "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
         "frist": "2026-12-14",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 8,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 10,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -16153,8 +16992,8 @@
         "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
         "frist": "2026-12-14",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 8,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 10,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -16162,8 +17001,17 @@
         "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
         "frist": "2026-12-14",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 8,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 10,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden",
+        "titel": "Energiediebe stoppen: So kannst du Stromfresser finden",
+        "frist": "2026-12-22",
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -16171,8 +17019,8 @@
         "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
         "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
         "frist": "2026-12-19",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 5,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -16180,8 +17028,8 @@
         "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
         "titel": "Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick",
         "frist": "2026-12-21",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -16189,8 +17037,8 @@
         "slug": "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
         "titel": "5 einfache Frugalismus-Tricks für den Alltag: Geld sparen",
         "frist": "2026-12-21",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -16198,8 +17046,8 @@
         "slug": "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
         "titel": "50-30-20-Regel: Beherrsche dein Budget – Fixkosten senken",
         "frist": "2026-12-21",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -16207,8 +17055,8 @@
         "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
         "frist": "2026-12-14",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 8,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 10,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -16216,8 +17064,8 @@
         "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
         "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
         "frist": "2026-12-14",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 8,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 10,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -16225,8 +17073,8 @@
         "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
         "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 8,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 10,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -16234,8 +17082,8 @@
         "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
         "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
         "frist": "2026-12-14",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 8,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 10,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -16243,8 +17091,8 @@
         "slug": "2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag",
         "titel": "5 einfache Frugalismus-Tricks für den Alltag",
         "frist": "2026-12-21",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -16252,8 +17100,8 @@
         "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
         "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
         "frist": "2026-12-18",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 4,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 6,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -16261,8 +17109,8 @@
         "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
         "titel": "Waschmaschine beladen: Weniger Kosten bei jedem Waschgang",
         "frist": "2026-12-20",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -16270,18 +17118,18 @@
         "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026",
         "titel": "Wärmepumpe vs. Gasheizung: Was lohnt sich 2026?",
         "frist": "2026-12-21",
-        "tag": "2026-12-22",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-24",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       }
     ],
-    "offen_im_horizont": 179,
+    "offen_im_horizont": 180,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-21",
+      "bis": "2027-04-23",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -16289,28 +17137,39 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 15
+      "rueckstand_verletzungen": 16
     }
   },
   "abbrueche": [],
   "arbeitsvorrat": [
     {
+      "slug": "2026-12-18-finanzielle-freiheit",
+      "titel": "Notgroschen aufbauen schritt für schritt: Sparplan",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-02-06",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
       "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
       "titel": "Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub",
-      "grund": "frisch geprüft vor 4 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 30 Tage)",
       "faellig": false,
-      "frist": "2027-01-17",
+      "frist": "2027-01-22",
       "geo": 83,
-      "befund": false,
+      "befund": true,
       "unvollstaendig": true,
       "status": "unvollstaendig"
     },
     {
       "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
       "titel": "Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen",
-      "grund": "frisch geprüft vor 3 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
       "faellig": false,
-      "frist": "2027-02-02",
+      "frist": "2027-02-06",
       "geo": 100,
       "befund": true,
       "unvollstaendig": true,
@@ -16319,9 +17178,9 @@
     {
       "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
       "titel": "Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?",
-      "grund": "frisch geprüft vor 3 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
       "faellig": false,
-      "frist": "2027-02-02",
+      "frist": "2027-02-06",
       "geo": 83,
       "befund": true,
       "unvollstaendig": true,
@@ -16330,29 +17189,18 @@
     {
       "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
       "titel": "Notgroschen anlegen: So parkst du dein Geld 2026 klug",
-      "grund": "frisch geprüft vor 3 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
       "faellig": false,
-      "frist": "2027-02-02",
+      "frist": "2027-02-06",
       "geo": 67,
       "befund": true,
       "unvollstaendig": true,
       "status": "unvollstaendig"
     },
     {
-      "slug": "2026-12-21-campingurlaub-2026-so-haeltst-du-die-kosten-im-rahmen",
-      "titel": "Campingurlaub 2026: So hältst du die Kosten im Rahmen",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "faellig": true,
-      "frist": null,
-      "geo": 50,
-      "befund": false,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
-    },
-    {
       "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
       "titel": "Waschmaschine beladen: Weniger Kosten bei jedem Waschgang",
-      "grund": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
       "faellig": true,
       "frist": "2026-12-20",
       "geo": 100,
@@ -16363,7 +17211,7 @@
     {
       "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
       "titel": "Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick",
-      "grund": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
       "faellig": true,
       "frist": "2026-12-21",
       "geo": 100,
@@ -16372,53 +17220,53 @@
       "status": "unvollstaendig"
     },
     {
-      "slug": "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee",
-      "titel": "Kaffeemaschine: Was kostet eine Tasse wirklich?",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-24",
+      "slug": "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
+      "titel": "5 einfache Frugalismus-Tricks für den Alltag: Geld sparen",
+      "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "faellig": true,
+      "frist": "2026-12-21",
       "geo": 100,
       "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
-      "slug": "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom",
-      "titel": "Geschirrspüler voll beladen: Wasser und Strom sparen",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-24",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-      "titel": "Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand?",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-24",
-      "geo": 83,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
-      "titel": "Standby-Kosten: Was ein Stromfresser wirklich kostet",
-      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-25",
+      "slug": "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
+      "titel": "50-30-20-Regel: Beherrsche dein Budget – Fixkosten senken",
+      "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "faellig": true,
+      "frist": "2026-12-21",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag",
+      "titel": "5 einfache Frugalismus-Tricks für den Alltag",
+      "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "faellig": true,
+      "frist": "2026-12-21",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026",
+      "titel": "Wärmepumpe vs. Gasheizung: Was lohnt sich 2026?",
+      "grund": "33 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-21",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Energiepreise 2026: Strom- und Gasvertrag prüfen",
-      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-25",
       "geo": 100,
@@ -16429,7 +17277,7 @@
     {
       "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
       "titel": "Handytarife vergleichen: Welche Leistungen nutzt",
-      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-25",
       "geo": 83,
@@ -16440,7 +17288,7 @@
     {
       "slug": "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung",
       "titel": "Mesh-WLAN nachrüsten: Wann lohnt sich die Investition?",
-      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-25",
       "geo": 100,
@@ -16451,7 +17299,7 @@
     {
       "slug": "frugalismus",
       "titel": "Haushaltsbudget & Frugalismus: Ratgeber für Notgroschen",
-      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-26",
       "geo": 67,
@@ -16462,7 +17310,7 @@
     {
       "slug": "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen",
       "titel": "September-Roadtrip: Clevere Wege zum Mietwagen-Schnäppchen",
-      "grund": "frisch geprüft vor 86 Tagen (Intervall 90 Tage)",
+      "grund": "frisch geprüft vor 88 Tagen (Intervall 90 Tage)",
       "faellig": false,
       "frist": "2026-12-26",
       "geo": 100,
@@ -16473,7 +17321,7 @@
     {
       "slug": "2026-09-29-konto-karten-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Girocard, Debitkarte oder Maestro: Welche Karte passt?",
-      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-26",
       "geo": 83,
@@ -16484,7 +17332,7 @@
     {
       "slug": "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
       "titel": "Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich",
-      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-27",
       "geo": 100,
@@ -16495,7 +17343,7 @@
     {
       "slug": "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest",
       "titel": "Büroausstattung steuerlich clever absetzen: So geht's",
-      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-27",
       "geo": 100,
@@ -16506,7 +17354,7 @@
     {
       "slug": "2026-11-11-kreditkarte-ohne-jahresgebuehr-die-besten-kostenlosen-karten",
       "titel": "Kreditkarte ohne Jahresgebühr: Kosten richtig vergleichen",
-      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-27",
       "geo": 100,
@@ -16517,7 +17365,7 @@
     {
       "slug": "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
       "titel": "Grundlast messen: Wie viel Strom verbraucht dein Haushalt",
-      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-27",
       "geo": 100,
@@ -16528,7 +17376,7 @@
     {
       "slug": "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
       "titel": "Energiekosten senken: Smarte Helfer für den Haushalt",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-28",
       "geo": 100,
@@ -16539,7 +17387,7 @@
     {
       "slug": "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
       "titel": "Bankgebühren senken: 7 Schritte zum günstigeren Konto",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-28",
       "geo": 100,
@@ -16550,7 +17398,7 @@
     {
       "slug": "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst",
       "titel": "Geschenkkarte: Was du beim Kauf und Aufladen wissen musst",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-28",
       "geo": 83,
@@ -16561,7 +17409,7 @@
     {
       "slug": "versicherungen",
       "titel": "Versicherungen: Der große Ratgeber für den richtigen Schutz",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-29",
       "geo": 83,
@@ -16572,7 +17420,7 @@
     {
       "slug": "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
       "titel": "Sparen im Herbst: Spartipps für die goldene Jahreszeit",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-29",
       "geo": 100,
@@ -16583,18 +17431,18 @@
     {
       "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
       "titel": "Mietwagen ohne Kautionsfallen: So sparst du im Urlaub",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-29",
       "geo": 100,
-      "befund": false,
+      "befund": true,
       "unvollstaendig": false,
-      "status": "vorlauf"
+      "status": "befund"
     },
     {
       "slug": "2026-09-17-versicherung-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Versicherungsbeiträge steigen: Sonderkündigung prüfen",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-29",
       "geo": 100,
@@ -16605,7 +17453,7 @@
     {
       "slug": "2026-10-26-gastarife-vergleichen-vor-dem-herbst",
       "titel": "Gastarife vergleichen: Kosten, Fristen und Verbrauch prüfen",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-29",
       "geo": 100,
@@ -16616,7 +17464,7 @@
     {
       "slug": "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
       "titel": "Fenster abdichten: So stoppst du Zugluft an alten Rahmen",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-29",
       "geo": 83,
@@ -16627,7 +17475,7 @@
     {
       "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
       "titel": "Sieben Gewohnheiten: Für den Umgang mit deinem Geld",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-30",
       "geo": 67,
@@ -16638,7 +17486,7 @@
     {
       "slug": "2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet",
       "titel": "Treue-Falle beim DSL-Vertrag: Wann sich der Wechsel rechnet",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-30",
       "geo": 83,
@@ -16649,7 +17497,7 @@
     {
       "slug": "2026-11-13-tagesgeld-und-zinsen-so-parkst-du-dein-geld-sicher",
       "titel": "Tagesgeld und Zinsen: So parkst du dein Geld sicher",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-30",
       "geo": 83,
@@ -16660,7 +17508,7 @@
     {
       "slug": "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung",
       "titel": "Handyvertrag kündigen: Enddatum, Nachweis und Rufnummer",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-31",
       "geo": 83,
@@ -16671,7 +17519,7 @@
     {
       "slug": "2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken",
       "titel": "Smart Home: Spart die Automatisierung wirklich Strom?",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-31",
       "geo": 67,
@@ -16682,7 +17530,7 @@
     {
       "slug": "2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle",
       "titel": "Haushaltskosten reduzieren: So gewinnst du die Kontrolle",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-31",
       "geo": 100,
@@ -16693,7 +17541,7 @@
     {
       "slug": "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks",
       "titel": "Energieeffizienz im Haushalt: 5 schnelle Spartricks",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-31",
       "geo": 100,
@@ -16704,7 +17552,7 @@
     {
       "slug": "2026-11-16-e-auto-laden-so-senkst-du-deine-stromkosten",
       "titel": "E-Auto laden: So senkst du deine Stromkosten",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-31",
       "geo": 100,
@@ -16715,7 +17563,7 @@
     {
       "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
       "titel": "Sicher heizen: Welche Kosten sind geschützt",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -16726,7 +17574,7 @@
     {
       "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
       "titel": "Preisgarantie Gas: So sicherst du günstige Tarife",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -16737,7 +17585,7 @@
     {
       "slug": "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
       "titel": "Gasrechnung senken: Welche Fehler lassen sich vor",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -16748,7 +17596,7 @@
     {
       "slug": "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren",
       "titel": "Kostenloses Girokonto: Ein Konto ohne Gebühren finden",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -16759,7 +17607,7 @@
     {
       "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
       "titel": "Preisgarantie Gas: So prüfst du das Schreiben",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -16770,7 +17618,7 @@
     {
       "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
       "titel": "Heizkosten senken: Raumtemperatur, Lüften, Heizkörper",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -16781,7 +17629,7 @@
     {
       "slug": "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer",
       "titel": "Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 83,
@@ -16792,7 +17640,7 @@
     {
       "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
       "titel": "Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -16803,7 +17651,7 @@
     {
       "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
       "titel": "Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -16814,18 +17662,18 @@
     {
       "slug": "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick",
       "titel": "Stromkosten senken: Clevere Haushaltsgeräte im Überblick",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
-      "befund": false,
+      "befund": true,
       "unvollstaendig": false,
-      "status": "vorlauf"
+      "status": "befund"
     },
     {
       "slug": "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
       "titel": "ETF-Sparplan starten: Deine Schritt-für-Schritt-Anleitung",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -16836,7 +17684,7 @@
     {
       "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
       "titel": "Gasabschlag berechnen: So prüfst du den monatlichen Betrag",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-02",
       "geo": 100,
@@ -16847,7 +17695,7 @@
     {
       "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
       "titel": "Weihnachten Budget planen: Geschenke und Feiertage",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-02",
       "geo": 100,
@@ -16858,7 +17706,7 @@
     {
       "slug": "2026-10-07-notgroschen-aufbauen-wie-viel-reicht-wirklich",
       "titel": "Notgroschen aufbauen: Wie viel reicht wirklich?",
-      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-02",
       "geo": 100,
@@ -16869,7 +17717,7 @@
     {
       "slug": "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen",
       "titel": "Urlaub sparen: Budget, Buchung und Kosten im Blick",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-02",
       "geo": 83,
@@ -16880,7 +17728,7 @@
     {
       "slug": "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck",
       "titel": "Balkonkraftwerk Förderung: So holst du dir Geld zurück",
-      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-02",
       "geo": 83,
@@ -16891,7 +17739,7 @@
     {
       "slug": "2026-11-02-last-minute-urlaubsangebote-sichern",
       "titel": "Last-Minute Urlaubsangebote sichern",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-02",
       "geo": 100,
@@ -16902,7 +17750,7 @@
     {
       "slug": "2026-11-13-heizoel-preise-2026-so-findest-du-den-optimalen-kaufzeitpu",
       "titel": "Heizölpreise vergleichen: So planst du deine Bestellung",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-02",
       "geo": 83,
@@ -16913,7 +17761,7 @@
     {
       "slug": "internet-dsl",
       "titel": "Internet, DSL & Mobilfunk: Ratgeber für schnelles Netz",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 67,
@@ -16924,7 +17772,7 @@
     {
       "slug": "konto-karten",
       "titel": "Konto & Karten: Ratgeber für gebührenfreie Finanzen",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 83,
@@ -16935,7 +17783,7 @@
     {
       "slug": "2026-08-10-dsl-wechselbonus-sichern",
       "titel": "DSL-Wechselbonus sichern: So sparst du beim Internetvertrag",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 100,
@@ -16946,7 +17794,7 @@
     {
       "slug": "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden",
       "titel": "Geld abheben im Ausland: Wo die Gebühren wirklich entstehen",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 100,
@@ -16957,7 +17805,7 @@
     {
       "slug": "2026-10-05-die-50-30-20-regel-einfach-erklaert",
       "titel": "50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum",
-      "grund": "frisch geprüft vor 78 Tagen (Intervall 90 Tage)",
+      "grund": "frisch geprüft vor 80 Tagen (Intervall 90 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 100,
@@ -16968,7 +17816,7 @@
     {
       "slug": "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
       "titel": "Campingurlaub planen: Budget für Platz und Fahrt",
-      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 83,
@@ -16979,7 +17827,7 @@
     {
       "slug": "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt",
       "titel": "Dein Weg zu geringeren Monatskosten: Schritt für Schritt",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 100,
@@ -16990,7 +17838,7 @@
     {
       "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
       "titel": "Wärmepumpe vs. Gasheizung 2026: So entscheidest du richtig",
-      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 100,
@@ -17001,7 +17849,7 @@
     {
       "slug": "2026-11-18-strom-sparen-im-haushalt-20-tipps-fuer-die-naechste-rechnung",
       "titel": "Strom sparen im Haushalt: 20 Tipps für die nächste Rechnung",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 83,
@@ -17012,10 +17860,10 @@
     {
       "slug": "2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt",
       "titel": "Heizöl kaufen: Wann ist der beste Zeitpunkt?",
-      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
-      "geo": 67,
+      "geo": 83,
       "befund": true,
       "unvollstaendig": false,
       "status": "befund"
@@ -17023,7 +17871,7 @@
     {
       "slug": "2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel",
       "titel": "DSL-Anbieterwechsel: Ablauf, Ausfallzeiten und Effektivpreis",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-04",
       "geo": 100,
@@ -17034,7 +17882,7 @@
     {
       "slug": "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke",
       "titel": "WLAN verbessern: So bringst du stabilen Speed in jede Ecke",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-04",
       "geo": 100,
@@ -17045,7 +17893,7 @@
     {
       "slug": "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
       "titel": "Abos und Verträge: Der stille Posten im Haushaltsplan",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-04",
       "geo": 100,
@@ -17056,7 +17904,7 @@
     {
       "slug": "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet",
       "titel": "DSL-Vergleich: So findest du den günstigsten Internettarif",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-04",
       "geo": 100,
@@ -17067,7 +17915,7 @@
     {
       "slug": "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause",
       "titel": "DSL-Tarif für dein Zuhause: Das passende Angebot finden",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-04",
       "geo": 100,
@@ -17078,7 +17926,7 @@
     {
       "slug": "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
       "titel": "Handytarife vergleichen: Welches Angebot passt zu dir?",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-04",
       "geo": 100,
@@ -17089,7 +17937,7 @@
     {
       "slug": "strom-sparen",
       "titel": "Strom & Gas sparen: Ratgeber für niedrige Energiekosten",
-      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 50,
@@ -17100,7 +17948,7 @@
     {
       "slug": "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich",
       "titel": "Tagesgeld vergleichen: Was bleibt nach dem Aktionszins?",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
@@ -17111,7 +17959,7 @@
     {
       "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
       "titel": "Warmwasser sparen: Was kostet dich eine Dusche?",
-      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
@@ -17122,7 +17970,7 @@
     {
       "slug": "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen",
       "titel": "Lastschrift und Dauerauftrag: Was du prüfen solltest",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
@@ -17133,7 +17981,7 @@
     {
       "slug": "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt",
       "titel": "Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler lohnt",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
@@ -17144,7 +17992,7 @@
     {
       "slug": "2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte",
       "titel": "Störung beim Internetanbieter: So sicherst du deine Rechte",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
@@ -17155,7 +18003,7 @@
     {
       "slug": "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster",
       "titel": "Notgroschen: Die Wahrheit über das finanzielle Polster",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
@@ -17166,7 +18014,7 @@
     {
       "slug": "2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen",
       "titel": "Günstigen Mietwagen für den Urlaub buchen",
-      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
@@ -17177,9 +18025,163 @@
     {
       "slug": "2026-11-06-guenstige-fluege-fuer-den-spaetsommer-finden",
       "titel": "Günstige Flüge für den Spätsommer finden",
-      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
+      "titel": "Last Minute Urlaub: So findest du echte Reiseschnäppchen",
+      "grund": "frisch geprüft vor 17 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-06",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert",
+      "titel": "Google-Regeln für Ratgeber: Erfahrung und Quellen",
+      "grund": "frisch geprüft vor 77 Tagen (Intervall 90 Tage)",
+      "faellig": false,
+      "frist": "2027-01-06",
+      "geo": 67,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
+      "titel": "Heizperiode vorbereiten im Spätsommer",
+      "grund": "frisch geprüft vor 17 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-06",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
+      "titel": "Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten",
+      "grund": "frisch geprüft vor 17 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-06",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-22-strompreis-2026-herbst-check-fuer-deine-stromkosten",
+      "titel": "Strompreis 2026: Herbst-Check für deine Stromkosten",
+      "grund": "frisch geprüft vor 17 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-06",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug",
+      "titel": "Finanzieller Puffer: Der Rechenweg in fünf Minuten",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet",
+      "titel": "Grundversorgung Strom und Gas: Was sie leistet und kostet",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist",
+      "titel": "Einlagensicherung: Wie viel Guthaben geschützt ist",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert",
+      "titel": "DSL-Tarif prüfen: Effektivpreis statt Lockpreis",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle",
+      "titel": "VPN Zuhause: Schutzschild oder unnötige Fixkosten-Falle?",
+      "grund": "frisch geprüft vor 76 Tagen (Intervall 90 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 67,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-19-urlaubskasse-clever-aufbessern",
+      "titel": "Urlaubskasse clever aufbessern",
+      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
+      "titel": "Strategisch sparen: So kannst du deine Reisekasse füllen",
+      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-11-23-photovoltaik-lohnt-sich-eine-solaranlage-2026",
+      "titel": "Photovoltaik: Lohnt sich eine Solaranlage 2026?",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-12-07-stromtarif-fuer-waermepumpe-so-sparst-du-beim-heizen",
+      "titel": "Stromtarif für Wärmepumpe: So sparst du beim Heizen",
+      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
       "geo": 83,
       "befund": true,
       "unvollstaendig": false,
@@ -17188,22 +18190,33 @@
   ],
   "offen": [
     {
+      "slug": "2026-12-18-finanzielle-freiheit",
+      "titel": "Notgroschen aufbauen schritt für schritt: Sparplan",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-02-06",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
       "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
       "titel": "Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub",
-      "grund": "frisch geprüft vor 4 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 30 Tage)",
       "faellig": false,
-      "frist": "2027-01-17",
+      "frist": "2027-01-22",
       "geo": 83,
-      "befund": false,
+      "befund": true,
       "unvollstaendig": true,
       "status": "unvollstaendig"
     },
     {
       "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
       "titel": "Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen",
-      "grund": "frisch geprüft vor 3 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
       "faellig": false,
-      "frist": "2027-02-02",
+      "frist": "2027-02-06",
       "geo": 100,
       "befund": true,
       "unvollstaendig": true,
@@ -17212,9 +18225,9 @@
     {
       "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
       "titel": "Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?",
-      "grund": "frisch geprüft vor 3 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
       "faellig": false,
-      "frist": "2027-02-02",
+      "frist": "2027-02-06",
       "geo": 83,
       "befund": true,
       "unvollstaendig": true,
@@ -17223,29 +18236,18 @@
     {
       "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
       "titel": "Notgroschen anlegen: So parkst du dein Geld 2026 klug",
-      "grund": "frisch geprüft vor 3 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
       "faellig": false,
-      "frist": "2027-02-02",
+      "frist": "2027-02-06",
       "geo": 67,
       "befund": true,
       "unvollstaendig": true,
       "status": "unvollstaendig"
     },
     {
-      "slug": "2026-12-21-campingurlaub-2026-so-haeltst-du-die-kosten-im-rahmen",
-      "titel": "Campingurlaub 2026: So hältst du die Kosten im Rahmen",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "faellig": true,
-      "frist": null,
-      "geo": 50,
-      "befund": false,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
-    },
-    {
       "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
       "titel": "Waschmaschine beladen: Weniger Kosten bei jedem Waschgang",
-      "grund": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
       "faellig": true,
       "frist": "2026-12-20",
       "geo": 100,
@@ -17256,7 +18258,7 @@
     {
       "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
       "titel": "Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick",
-      "grund": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
       "faellig": true,
       "frist": "2026-12-21",
       "geo": 100,
@@ -17265,20 +18267,53 @@
       "status": "unvollstaendig"
     },
     {
-      "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
-      "titel": "Standby-Kosten: Was ein Stromfresser wirklich kostet",
-      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-25",
+      "slug": "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
+      "titel": "5 einfache Frugalismus-Tricks für den Alltag: Geld sparen",
+      "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "faellig": true,
+      "frist": "2026-12-21",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
+      "titel": "50-30-20-Regel: Beherrsche dein Budget – Fixkosten senken",
+      "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "faellig": true,
+      "frist": "2026-12-21",
       "geo": 100,
       "befund": true,
-      "unvollstaendig": false,
-      "status": "befund"
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag",
+      "titel": "5 einfache Frugalismus-Tricks für den Alltag",
+      "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "faellig": true,
+      "frist": "2026-12-21",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
+    },
+    {
+      "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026",
+      "titel": "Wärmepumpe vs. Gasheizung: Was lohnt sich 2026?",
+      "grund": "33 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "faellig": true,
+      "frist": "2026-12-21",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": true,
+      "status": "unvollstaendig"
     },
     {
       "slug": "2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Energiepreise 2026: Strom- und Gasvertrag prüfen",
-      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-25",
       "geo": 100,
@@ -17289,7 +18324,7 @@
     {
       "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
       "titel": "Handytarife vergleichen: Welche Leistungen nutzt",
-      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-25",
       "geo": 83,
@@ -17300,7 +18335,7 @@
     {
       "slug": "frugalismus",
       "titel": "Haushaltsbudget & Frugalismus: Ratgeber für Notgroschen",
-      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-26",
       "geo": 67,
@@ -17311,7 +18346,7 @@
     {
       "slug": "2026-09-29-konto-karten-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Girocard, Debitkarte oder Maestro: Welche Karte passt?",
-      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-26",
       "geo": 83,
@@ -17322,7 +18357,7 @@
     {
       "slug": "2026-11-11-kreditkarte-ohne-jahresgebuehr-die-besten-kostenlosen-karten",
       "titel": "Kreditkarte ohne Jahresgebühr: Kosten richtig vergleichen",
-      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-27",
       "geo": 100,
@@ -17333,7 +18368,7 @@
     {
       "slug": "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
       "titel": "Energiekosten senken: Smarte Helfer für den Haushalt",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-28",
       "geo": 100,
@@ -17344,7 +18379,7 @@
     {
       "slug": "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
       "titel": "Bankgebühren senken: 7 Schritte zum günstigeren Konto",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-28",
       "geo": 100,
@@ -17355,7 +18390,7 @@
     {
       "slug": "versicherungen",
       "titel": "Versicherungen: Der große Ratgeber für den richtigen Schutz",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-29",
       "geo": 83,
@@ -17364,9 +18399,20 @@
       "status": "befund"
     },
     {
+      "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
+      "titel": "Mietwagen ohne Kautionsfallen: So sparst du im Urlaub",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-29",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
       "slug": "2026-09-17-versicherung-update-was-sich-jetzt-fuer-dich-aendert",
       "titel": "Versicherungsbeiträge steigen: Sonderkündigung prüfen",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-29",
       "geo": 100,
@@ -17377,7 +18423,7 @@
     {
       "slug": "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
       "titel": "Fenster abdichten: So stoppst du Zugluft an alten Rahmen",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-29",
       "geo": 83,
@@ -17388,7 +18434,7 @@
     {
       "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
       "titel": "Sieben Gewohnheiten: Für den Umgang mit deinem Geld",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-30",
       "geo": 67,
@@ -17399,7 +18445,7 @@
     {
       "slug": "2026-11-13-tagesgeld-und-zinsen-so-parkst-du-dein-geld-sicher",
       "titel": "Tagesgeld und Zinsen: So parkst du dein Geld sicher",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-30",
       "geo": 83,
@@ -17410,7 +18456,7 @@
     {
       "slug": "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung",
       "titel": "Handyvertrag kündigen: Enddatum, Nachweis und Rufnummer",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-31",
       "geo": 83,
@@ -17421,7 +18467,7 @@
     {
       "slug": "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks",
       "titel": "Energieeffizienz im Haushalt: 5 schnelle Spartricks",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-31",
       "geo": 100,
@@ -17432,7 +18478,7 @@
     {
       "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
       "titel": "Preisgarantie Gas: So sicherst du günstige Tarife",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -17443,7 +18489,7 @@
     {
       "slug": "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
       "titel": "Gasrechnung senken: Welche Fehler lassen sich vor",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -17454,7 +18500,7 @@
     {
       "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
       "titel": "Preisgarantie Gas: So prüfst du das Schreiben",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -17465,7 +18511,7 @@
     {
       "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
       "titel": "Heizkosten senken: Raumtemperatur, Lüften, Heizkörper",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -17476,7 +18522,7 @@
     {
       "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
       "titel": "Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -17487,7 +18533,18 @@
     {
       "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
       "titel": "Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-01",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick",
+      "titel": "Stromkosten senken: Clevere Haushaltsgeräte im Überblick",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -17498,7 +18555,7 @@
     {
       "slug": "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
       "titel": "Gasabschlag berechnen: So prüfst du den monatlichen Betrag",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-02",
       "geo": 100,
@@ -17509,7 +18566,7 @@
     {
       "slug": "2026-10-07-notgroschen-aufbauen-wie-viel-reicht-wirklich",
       "titel": "Notgroschen aufbauen: Wie viel reicht wirklich?",
-      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-02",
       "geo": 100,
@@ -17520,7 +18577,7 @@
     {
       "slug": "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen",
       "titel": "Urlaub sparen: Budget, Buchung und Kosten im Blick",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-02",
       "geo": 83,
@@ -17531,7 +18588,7 @@
     {
       "slug": "2026-11-02-last-minute-urlaubsangebote-sichern",
       "titel": "Last-Minute Urlaubsangebote sichern",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-02",
       "geo": 100,
@@ -17542,7 +18599,7 @@
     {
       "slug": "2026-11-13-heizoel-preise-2026-so-findest-du-den-optimalen-kaufzeitpu",
       "titel": "Heizölpreise vergleichen: So planst du deine Bestellung",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-02",
       "geo": 83,
@@ -17553,7 +18610,7 @@
     {
       "slug": "internet-dsl",
       "titel": "Internet, DSL & Mobilfunk: Ratgeber für schnelles Netz",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 67,
@@ -17564,7 +18621,7 @@
     {
       "slug": "konto-karten",
       "titel": "Konto & Karten: Ratgeber für gebührenfreie Finanzen",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 83,
@@ -17575,7 +18632,7 @@
     {
       "slug": "2026-08-10-dsl-wechselbonus-sichern",
       "titel": "DSL-Wechselbonus sichern: So sparst du beim Internetvertrag",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 100,
@@ -17586,7 +18643,7 @@
     {
       "slug": "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden",
       "titel": "Geld abheben im Ausland: Wo die Gebühren wirklich entstehen",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 100,
@@ -17597,7 +18654,7 @@
     {
       "slug": "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
       "titel": "Campingurlaub planen: Budget für Platz und Fahrt",
-      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 83,
@@ -17608,7 +18665,7 @@
     {
       "slug": "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt",
       "titel": "Dein Weg zu geringeren Monatskosten: Schritt für Schritt",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 100,
@@ -17619,7 +18676,7 @@
     {
       "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
       "titel": "Wärmepumpe vs. Gasheizung 2026: So entscheidest du richtig",
-      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 100,
@@ -17630,7 +18687,7 @@
     {
       "slug": "2026-11-18-strom-sparen-im-haushalt-20-tipps-fuer-die-naechste-rechnung",
       "titel": "Strom sparen im Haushalt: 20 Tipps für die nächste Rechnung",
-      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 83,
@@ -17641,10 +18698,10 @@
     {
       "slug": "2026-12-04-heizoel-kaufen-wann-ist-der-beste-zeitpunkt",
       "titel": "Heizöl kaufen: Wann ist der beste Zeitpunkt?",
-      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
-      "geo": 67,
+      "geo": 83,
       "befund": true,
       "unvollstaendig": false,
       "status": "befund"
@@ -17652,7 +18709,7 @@
     {
       "slug": "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
       "titel": "Abos und Verträge: Der stille Posten im Haushaltsplan",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-04",
       "geo": 100,
@@ -17663,7 +18720,7 @@
     {
       "slug": "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
       "titel": "Handytarife vergleichen: Welches Angebot passt zu dir?",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-04",
       "geo": 100,
@@ -17674,7 +18731,7 @@
     {
       "slug": "strom-sparen",
       "titel": "Strom & Gas sparen: Ratgeber für niedrige Energiekosten",
-      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 50,
@@ -17685,7 +18742,7 @@
     {
       "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
       "titel": "Warmwasser sparen: Was kostet dich eine Dusche?",
-      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
@@ -17696,7 +18753,7 @@
     {
       "slug": "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt",
       "titel": "Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler lohnt",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
@@ -17707,7 +18764,7 @@
     {
       "slug": "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster",
       "titel": "Notgroschen: Die Wahrheit über das finanzielle Polster",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
@@ -17718,7 +18775,7 @@
     {
       "slug": "2026-11-04-guenstigen-mietwagen-fuer-den-urlaub-buchen",
       "titel": "Günstigen Mietwagen für den Urlaub buchen",
-      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
@@ -17729,9 +18786,108 @@
     {
       "slug": "2026-11-06-guenstige-fluege-fuer-den-spaetsommer-finden",
       "titel": "Günstige Flüge für den Spätsommer finden",
-      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 18 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
+      "titel": "Last Minute Urlaub: So findest du echte Reiseschnäppchen",
+      "grund": "frisch geprüft vor 17 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-06",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
+      "titel": "Heizperiode vorbereiten im Spätsommer",
+      "grund": "frisch geprüft vor 17 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-06",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
+      "titel": "Gas-Anbieter wechseln: Strategien gegen hohe Heizkosten",
+      "grund": "frisch geprüft vor 17 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-06",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-22-strompreis-2026-herbst-check-fuer-deine-stromkosten",
+      "titel": "Strompreis 2026: Herbst-Check für deine Stromkosten",
+      "grund": "frisch geprüft vor 17 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-06",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug",
+      "titel": "Finanzieller Puffer: Der Rechenweg in fünf Minuten",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet",
+      "titel": "Grundversorgung Strom und Gas: Was sie leistet und kostet",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-10-19-urlaubskasse-clever-aufbessern",
+      "titel": "Urlaubskasse clever aufbessern",
+      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 100,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-11-23-photovoltaik-lohnt-sich-eine-solaranlage-2026",
+      "titel": "Photovoltaik: Lohnt sich eine Solaranlage 2026?",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 83,
+      "befund": true,
+      "unvollstaendig": false,
+      "status": "befund"
+    },
+    {
+      "slug": "2026-12-07-stromtarif-fuer-waermepumpe-so-sparst-du-beim-heizen",
+      "titel": "Stromtarif für Wärmepumpe: So sparst du beim Heizen",
+      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
       "geo": 83,
       "befund": true,
       "unvollstaendig": false,
@@ -17740,42 +18896,9 @@
   ],
   "vorlauf": [
     {
-      "slug": "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee",
-      "titel": "Kaffeemaschine: Was kostet eine Tasse wirklich?",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-24",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom",
-      "titel": "Geschirrspüler voll beladen: Wasser und Strom sparen",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-24",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-      "titel": "Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand?",
-      "grund": "frisch geprüft vor 43 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2026-12-24",
-      "geo": 83,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
       "slug": "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung",
       "titel": "Mesh-WLAN nachrüsten: Wann lohnt sich die Investition?",
-      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-25",
       "geo": 100,
@@ -17786,7 +18909,7 @@
     {
       "slug": "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen",
       "titel": "September-Roadtrip: Clevere Wege zum Mietwagen-Schnäppchen",
-      "grund": "frisch geprüft vor 86 Tagen (Intervall 90 Tage)",
+      "grund": "frisch geprüft vor 88 Tagen (Intervall 90 Tage)",
       "faellig": false,
       "frist": "2026-12-26",
       "geo": 100,
@@ -17797,7 +18920,7 @@
     {
       "slug": "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
       "titel": "Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich",
-      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-27",
       "geo": 100,
@@ -17808,7 +18931,7 @@
     {
       "slug": "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest",
       "titel": "Büroausstattung steuerlich clever absetzen: So geht's",
-      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-27",
       "geo": 100,
@@ -17819,7 +18942,7 @@
     {
       "slug": "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
       "titel": "Grundlast messen: Wie viel Strom verbraucht dein Haushalt",
-      "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-27",
       "geo": 100,
@@ -17830,7 +18953,7 @@
     {
       "slug": "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst",
       "titel": "Geschenkkarte: Was du beim Kauf und Aufladen wissen musst",
-      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 41 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-28",
       "geo": 83,
@@ -17841,18 +18964,7 @@
     {
       "slug": "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
       "titel": "Sparen im Herbst: Spartipps für die goldene Jahreszeit",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-29",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
-      "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
-      "titel": "Mietwagen ohne Kautionsfallen: So sparst du im Urlaub",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-29",
       "geo": 100,
@@ -17863,7 +18975,7 @@
     {
       "slug": "2026-10-26-gastarife-vergleichen-vor-dem-herbst",
       "titel": "Gastarife vergleichen: Kosten, Fristen und Verbrauch prüfen",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2026-12-29",
       "geo": 100,
@@ -17874,7 +18986,7 @@
     {
       "slug": "2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet",
       "titel": "Treue-Falle beim DSL-Vertrag: Wann sich der Wechsel rechnet",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-30",
       "geo": 83,
@@ -17885,7 +18997,7 @@
     {
       "slug": "2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken",
       "titel": "Smart Home: Spart die Automatisierung wirklich Strom?",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-31",
       "geo": 67,
@@ -17896,7 +19008,7 @@
     {
       "slug": "2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle",
       "titel": "Haushaltskosten reduzieren: So gewinnst du die Kontrolle",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-31",
       "geo": 100,
@@ -17907,7 +19019,7 @@
     {
       "slug": "2026-11-16-e-auto-laden-so-senkst-du-deine-stromkosten",
       "titel": "E-Auto laden: So senkst du deine Stromkosten",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2026-12-31",
       "geo": 100,
@@ -17918,7 +19030,7 @@
     {
       "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
       "titel": "Sicher heizen: Welche Kosten sind geschützt",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -17929,7 +19041,7 @@
     {
       "slug": "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren",
       "titel": "Kostenloses Girokonto: Ein Konto ohne Gebühren finden",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -17940,7 +19052,7 @@
     {
       "slug": "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer",
       "titel": "Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 22 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 83,
@@ -17949,20 +19061,9 @@
       "status": "vorlauf"
     },
     {
-      "slug": "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick",
-      "titel": "Stromkosten senken: Clevere Haushaltsgeräte im Überblick",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2027-01-01",
-      "geo": 100,
-      "befund": false,
-      "unvollstaendig": false,
-      "status": "vorlauf"
-    },
-    {
       "slug": "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen",
       "titel": "ETF-Sparplan starten: Deine Schritt-für-Schritt-Anleitung",
-      "grund": "frisch geprüft vor 35 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
@@ -17973,7 +19074,7 @@
     {
       "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
       "titel": "Weihnachten Budget planen: Geschenke und Feiertage",
-      "grund": "frisch geprüft vor 19 Tagen (Intervall 30 Tage)",
+      "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-02",
       "geo": 100,
@@ -17984,7 +19085,7 @@
     {
       "slug": "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck",
       "titel": "Balkonkraftwerk Förderung: So holst du dir Geld zurück",
-      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-02",
       "geo": 83,
@@ -17995,7 +19096,7 @@
     {
       "slug": "2026-10-05-die-50-30-20-regel-einfach-erklaert",
       "titel": "50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum",
-      "grund": "frisch geprüft vor 78 Tagen (Intervall 90 Tage)",
+      "grund": "frisch geprüft vor 80 Tagen (Intervall 90 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 100,
@@ -18006,7 +19107,7 @@
     {
       "slug": "2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel",
       "titel": "DSL-Anbieterwechsel: Ablauf, Ausfallzeiten und Effektivpreis",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-04",
       "geo": 100,
@@ -18017,7 +19118,7 @@
     {
       "slug": "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke",
       "titel": "WLAN verbessern: So bringst du stabilen Speed in jede Ecke",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-04",
       "geo": 100,
@@ -18028,7 +19129,7 @@
     {
       "slug": "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet",
       "titel": "DSL-Vergleich: So findest du den günstigsten Internettarif",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-04",
       "geo": 100,
@@ -18039,7 +19140,7 @@
     {
       "slug": "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause",
       "titel": "DSL-Tarif für dein Zuhause: Das passende Angebot finden",
-      "grund": "frisch geprüft vor 32 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 34 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-04",
       "geo": 100,
@@ -18050,7 +19151,7 @@
     {
       "slug": "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich",
       "titel": "Tagesgeld vergleichen: Was bleibt nach dem Aktionszins?",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
@@ -18061,7 +19162,7 @@
     {
       "slug": "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen",
       "titel": "Lastschrift und Dauerauftrag: Was du prüfen solltest",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
@@ -18072,9 +19173,64 @@
     {
       "slug": "2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte",
       "titel": "Störung beim Internetanbieter: So sicherst du deine Rechte",
-      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 33 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert",
+      "titel": "Google-Regeln für Ratgeber: Erfahrung und Quellen",
+      "grund": "frisch geprüft vor 77 Tagen (Intervall 90 Tage)",
+      "faellig": false,
+      "frist": "2027-01-06",
+      "geo": 67,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist",
+      "titel": "Einlagensicherung: Wie viel Guthaben geschützt ist",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert",
+      "titel": "DSL-Tarif prüfen: Effektivpreis statt Lockpreis",
+      "grund": "frisch geprüft vor 31 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle",
+      "titel": "VPN Zuhause: Schutzschild oder unnötige Fixkosten-Falle?",
+      "grund": "frisch geprüft vor 76 Tagen (Intervall 90 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
+      "geo": 67,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen",
+      "titel": "Strategisch sparen: So kannst du deine Reisekasse füllen",
+      "grund": "frisch geprüft vor 16 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-07",
       "geo": 100,
       "befund": false,
       "unvollstaendig": false,
@@ -18085,54 +19241,12 @@
     {
       "slug": "2026-12-18-finanzielle-freiheit",
       "titel": "Notgroschen aufbauen schritt für schritt: Sparplan",
-      "fassung_sha256": "b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0",
-      "text_sha256": "b89956489a75a43e4fedfdb7c8ddaa9a16fa5b5efa3ebe54b869a0a9a470f8ab",
+      "fassung_sha256": "9447b48003c32e0690defa150289ff3cec0371e610b83f28847a93d1c8b0bd91",
+      "text_sha256": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
       "bereich": "artikel",
-      "grund": "frisch geprüft vor 4 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
       "treffer": 6,
       "quellen": 4,
-      "befunde": [
-        {
-          "typ": "luecke",
-          "text": "Keine Angabe aktueller Tagesgeldzinsen, obwohl Basiszinssatz 2,02 % bekannt ist",
-          "stelle": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert.",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
-        },
-        {
-          "typ": "praezision",
-          "text": "Superlative ohne Messgrundlage – „Ein Tagesgeldkonto ist der beste Ort.“",
-          "stelle": "Ein Tagesgeldkonto ist der beste Ort. Es bietet Sicherheit und tägliche Verfügbarkeit.",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132"
-        },
-        {
-          "typ": "luecke",
-          "text": "Behauptung zur Inflation 2026 ohne konkrete Daten",
-          "stelle": "Im Jahr 2026 ist die Inflation weiterhin ein Thema.",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294"
-        },
-        {
-          "typ": "praezision",
-          "text": "Behauptung, dass Automatisierung der wichtigste Hebel sei, ohne Nachweis",
-          "stelle": "Automatisierung ist der wichtigste Hebel für deinen langfristigen Erfolg.",
-          "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132"
-        }
-      ],
-      "geo": 83,
-      "fehler": [],
-      "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen",
-      "aenderungen": [
-        "faktencheck: 2026-12-22"
-      ]
-    },
-    {
-      "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
-      "titel": "Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub",
-      "fassung_sha256": "b5514a2b5a95991db1fd2134a79c1b0f22d5a18561c489240db2e72c9f2591d9",
-      "text_sha256": "07be8750839c51097ffc4072b8de949c710a2a6184acd8027d63e4faff96b3f5",
-      "bereich": "artikel",
-      "grund": "frisch geprüft vor 4 Tagen (Intervall 30 Tage)",
-      "treffer": 4,
-      "quellen": 1,
       "befunde": [],
       "geo": 83,
       "fehler": [],
@@ -18140,12 +19254,27 @@
       "aenderungen": []
     },
     {
+      "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
+      "titel": "Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub",
+      "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
+      "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
+      "bereich": "artikel",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 30 Tage)",
+      "treffer": 4,
+      "quellen": 1,
+      "befunde": [],
+      "geo": 83,
+      "fehler": [],
+      "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
+      "aenderungen": []
+    },
+    {
       "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
       "titel": "Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen",
-      "fassung_sha256": "3b7b75d9b309e2a684872270a438daca588a56d19ea2d24e2d7a3b3b00863865",
+      "fassung_sha256": "8a21147531bdb940fd41c43118a3f30f54268e718bfba103911b9f707d08933f",
       "text_sha256": "2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b",
       "bereich": "artikel",
-      "grund": "frisch geprüft vor 3 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
       "treffer": 6,
       "quellen": 4,
       "befunde": [],
@@ -18157,10 +19286,10 @@
     {
       "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
       "titel": "Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?",
-      "fassung_sha256": "674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599",
-      "text_sha256": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
+      "fassung_sha256": "f89f3b75dad992bddf1846c1165fe3de7288b5469c758a704f9f697a66d97e46",
+      "text_sha256": "b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979",
       "bereich": "artikel",
-      "grund": "frisch geprüft vor 3 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
       "treffer": 6,
       "quellen": 4,
       "befunde": [],
@@ -18172,10 +19301,10 @@
     {
       "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
       "titel": "Notgroschen anlegen: So parkst du dein Geld 2026 klug",
-      "fassung_sha256": "f3fbc3ea0f501b0bc271b988709dfa28a005b13e553ccfffeb5292f8ea0f131c",
-      "text_sha256": "419e6ca463952d0a5a3d1e726396692890bd9f131e2b0d3dee20daa52b19b3fb",
+      "fassung_sha256": "aa9c5a4b8a2ab7100517bd1a298fd9addf149bf3b20a057b0477193c61954eda",
+      "text_sha256": "e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356",
       "bereich": "artikel",
-      "grund": "frisch geprüft vor 3 Tagen (Intervall 45 Tage)",
+      "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
       "treffer": 6,
       "quellen": 4,
       "befunde": [],
@@ -18185,76 +19314,10 @@
       "aenderungen": []
     },
     {
-      "slug": "2026-12-21-campingurlaub-2026-so-haeltst-du-die-kosten-im-rahmen",
-      "titel": "Campingurlaub 2026: So hältst du die Kosten im Rahmen",
-      "fassung_sha256": "632372a839170315ec797ec190e96b5f57fb59813dbce8c99ace34d8736cace3",
-      "text_sha256": "1f612675a0317c1146eb748d90a7ffecfb99eaa04eaff68fa4ede02e420d7767",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 6,
-      "quellen": 1,
-      "befunde": [],
-      "geo": 50,
-      "fehler": [],
-      "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
-      "aenderungen": []
-    },
-    {
-      "slug": "2026-12-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "slug": "2026-12-24-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "titel": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
-      "fassung_sha256": "5aadd4f40178a411462b47b4fc10db7214d0e3b527276f7975ec772e0d24c30c",
+      "fassung_sha256": "686801342aa68924408d4c28d7a4bbc625641d03bd69a897b996e99a914f5120",
       "text_sha256": "0b669f40c77ba0dafb5f607a6112da6c1af178a7d1289fec4650b53d08c40408",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 0,
-      "quellen": 0,
-      "befunde": [],
-      "geo": 67,
-      "fehler": [],
-      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
-      "aenderungen": [
-        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
-      ]
-    },
-    {
-      "slug": "2026-12-22-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
-      "titel": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
-      "fassung_sha256": "3ccefdeb84019ce91a6812a792c35dbfc153fb9fce3dec6391fbaca401a05e23",
-      "text_sha256": "b80a33a6698e42ad809e42007a172381e8d67237edb8d1c13ca49c53c222165e",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 0,
-      "quellen": 0,
-      "befunde": [],
-      "geo": 67,
-      "fehler": [],
-      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
-      "aenderungen": [
-        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
-      ]
-    },
-    {
-      "slug": "2026-12-22-waeschetrockner-kosten-im-vergleich",
-      "titel": "Wäschetrockner Kosten: Im Vergleich",
-      "fassung_sha256": "4c1087bdcc125928b8252286e401d1ae6d73dd65a87fc8098010c033b4fd28f9",
-      "text_sha256": "4bf2c89f5a7274174ef5b94f4de7c6da2b922e0ff828e38a73fda7a96a3144eb",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 0,
-      "quellen": 0,
-      "befunde": [],
-      "geo": 67,
-      "fehler": [],
-      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
-      "aenderungen": [
-        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
-      ]
-    },
-    {
-      "slug": "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
-      "titel": "Wasserkosten senken: Die größten Lecks im Alltag finden",
-      "fassung_sha256": "aa10359fc44e0f46e9f3df62e64bb6dbb6550d3f03b12bad6b36dadaeb8d7bb8",
-      "text_sha256": "6058149ad21868e590ff783d3211c5c26760a11a1f42788ec3af6680f88c2b1b",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 0,
@@ -18273,7 +19336,7 @@
       "fassung_sha256": "45356cc10653480f9f60352d0fb59a5d6ccc9b9ab4dddac2dcdb4f0872c1bcb0",
       "text_sha256": "deb3abe5d27baa35b34fd2234a1f5579bb192c4ff1720138569ce4c8af2216d2",
       "bereich": "artikel",
-      "grund": "53 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "grund": "55 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
       "treffer": 0,
       "quellen": 0,
       "befunde": [],
@@ -18290,7 +19353,7 @@
       "fassung_sha256": "ca3d30d0d29cb03a5178f2528d0f99f32993a4be04d1c8dd0f7aa4daa2ca8d5a",
       "text_sha256": "2e84c8fb7c92a898ff4f43755f021bcc284433dab7debfaa9bbd51e93cc70132",
       "bereich": "artikel",
-      "grund": "53 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "grund": "55 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
       "treffer": 0,
       "quellen": 0,
       "befunde": [],
@@ -18307,7 +19370,7 @@
       "fassung_sha256": "d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f",
       "text_sha256": "2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109",
       "bereich": "artikel",
-      "grund": "53 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "grund": "55 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
       "treffer": 0,
       "quellen": 0,
       "befunde": [],
@@ -18324,7 +19387,7 @@
       "fassung_sha256": "435d12e3a9c96887820f6104b31709de99a619ac5f957392a1287ce8fa4d83a0",
       "text_sha256": "09eac2e7ea43392ff83c3d2b1f192f3fe15e89bcb1e57cea4b2c1b34c375c0ab",
       "bereich": "artikel",
-      "grund": "53 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "grund": "55 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
       "treffer": 0,
       "quellen": 0,
       "befunde": [],
@@ -18341,7 +19404,7 @@
       "fassung_sha256": "630ee2f4fc0d5d7ff9970b4bc9f2025cb85aa96e440dae12b01c23d1190153e2",
       "text_sha256": "1f6663a1c5b1de577fc0f2d6827d86dbe4c67af6917990af7d79d6271299c547",
       "bereich": "artikel",
-      "grund": "53 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "grund": "55 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
       "treffer": 0,
       "quellen": 0,
       "befunde": [],
@@ -18358,7 +19421,7 @@
       "fassung_sha256": "be7e887b6f9e2cee0896315cf7353f405722df642ae96aa380df454627240447",
       "text_sha256": "36408af4fd8c5774a09574d5cdccd70af12f58ac03cb029912b588b96ae6568f",
       "bereich": "artikel",
-      "grund": "53 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "grund": "55 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
       "treffer": 0,
       "quellen": 0,
       "befunde": [],
@@ -18375,7 +19438,7 @@
       "fassung_sha256": "be8cbc10793cc27787b31ea7ad74a931e06f5655aa5729c94c0a5c46f68caa24",
       "text_sha256": "741866853b6bd9ca3697ee5415b607ad556a0b456a7e5238d9ff770bf23436d8",
       "bereich": "artikel",
-      "grund": "53 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "grund": "55 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
       "treffer": 0,
       "quellen": 0,
       "befunde": [],
@@ -18392,7 +19455,7 @@
       "fassung_sha256": "758781a98705f01d60d10717a8221af47894baa4409ce97150d07cb046a17c8f",
       "text_sha256": "e7f61cd03d8e4e1fb74d417646da77f95a5bb7c9fbc776f1ef0e6279e894532b",
       "bereich": "artikel",
-      "grund": "34 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "grund": "36 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
       "treffer": 0,
       "quellen": 0,
       "befunde": [],
@@ -18406,10 +19469,10 @@
     {
       "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
       "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
-      "fassung_sha256": "0a97e2e948e218e0c3d0634135a159cc675a81f430dbed4f7a9a489285aaf96e",
+      "fassung_sha256": "7ea49156c1b773bc2c858a39ff712ee45c24ee6a5bb761c4e604b277585fc2e7",
       "text_sha256": "64789aa15c1fdebddba42bc2f3653ef0c187e02cddd5abfe19b04cbbb32c7a14",
       "bereich": "artikel",
-      "grund": "33 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "grund": "35 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
       "treffer": 0,
       "quellen": 0,
       "befunde": [],
@@ -18423,31 +19486,91 @@
     {
       "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
       "titel": "Waschmaschine beladen: Weniger Kosten bei jedem Waschgang",
-      "fassung_sha256": "0a2bb5610ba13319f1e09fd03894cd47cfe43b8b79ca03f65bea248e51ddeff7",
+      "fassung_sha256": "ac4dc433fe4f9eb632d7b1c3b1795878d4b0943b7b4aadbcf278515308751406",
       "text_sha256": "9ebadbccb5701703cf9ba9776ddc85c0951e9104b86b4ebdadfa418bf436a6ae",
       "bereich": "artikel",
-      "grund": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
       "treffer": 3,
       "quellen": 1,
       "befunde": [],
       "geo": 100,
       "fehler": [],
-      "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 413; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
+      "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
       "aenderungen": []
     },
     {
       "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
       "titel": "Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick",
-      "fassung_sha256": "2591d138327c34380910880a7a5ab496d00b889048d78aa6a2ce062188080327",
+      "fassung_sha256": "ed04aa9312f9d8c11c8056334ab12671c2b5331e9c99257dfade3928884dc539",
       "text_sha256": "532abfbc238c38a16fee41210bd0f8949492cce3be181af2e2002cc25a100f67",
       "bereich": "artikel",
-      "grund": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
       "treffer": 1,
       "quellen": 1,
       "befunde": [],
       "geo": 100,
       "fehler": [],
-      "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 413; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
+      "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
+      "titel": "5 einfache Frugalismus-Tricks für den Alltag: Geld sparen",
+      "fassung_sha256": "320a2d941470de4bba99e70ae04864badb52b94e999c200185727a24d15befe7",
+      "text_sha256": "76a4c26fd050609a53d14ee02f1c8ffdc45c27b275bbd06265c098a4c0de3797",
+      "bereich": "artikel",
+      "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "treffer": 1,
+      "quellen": 1,
+      "befunde": [],
+      "geo": 100,
+      "fehler": [],
+      "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
+      "titel": "50-30-20-Regel: Beherrsche dein Budget – Fixkosten senken",
+      "fassung_sha256": "ff24f291daf309800fdea92f7113dfe6881547d9efe5a3484b3fa68d75dc7fa5",
+      "text_sha256": "34ab1d55104fee3424d0f4e33d1fe338c6054d373ae242f5c2f0824870d4e117",
+      "bereich": "artikel",
+      "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "treffer": 1,
+      "quellen": 1,
+      "befunde": [],
+      "geo": 100,
+      "fehler": [],
+      "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag",
+      "titel": "5 einfache Frugalismus-Tricks für den Alltag",
+      "fassung_sha256": "0ce910a91c8c86a94dc515ec64a0767f38e73eea04221fdeb7b1c2f8186fd358",
+      "text_sha256": "45942fa17461518cbcfe4d5d4cda0f63283d41bb926160206d0d76ab524bb0c6",
+      "bereich": "artikel",
+      "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+      "treffer": 1,
+      "quellen": 1,
+      "befunde": [],
+      "geo": 100,
+      "fehler": [],
+      "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
+      "aenderungen": []
+    },
+    {
+      "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026",
+      "titel": "Wärmepumpe vs. Gasheizung: Was lohnt sich 2026?",
+      "fassung_sha256": "215aad57baf5eb4ecff4db096aeba5dd9afc4e0b67786b928f50ec4fdb4213da",
+      "text_sha256": "13abdb1526610a68211fd1663ea54f43d532dce013b2aeb83d9ecb173a94b31d",
+      "bereich": "artikel",
+      "grund": "33 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+      "treffer": 3,
+      "quellen": 1,
+      "befunde": [],
+      "geo": 83,
+      "fehler": [],
+      "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
       "aenderungen": []
     }
   ]

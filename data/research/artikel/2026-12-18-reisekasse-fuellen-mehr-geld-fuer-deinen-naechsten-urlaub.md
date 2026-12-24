@@ -1,11 +1,11 @@
 # Faktenfrische: Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-22 12:01 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-24 11:55 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/index.md`
 - **Themenwelt:** mietwagen
-- **Fälligkeit:** frisch geprüft vor 4 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **Fälligkeit:** frisch geprüft vor 1 Tagen (Intervall 30 Tage) (Klasse: saisonal)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Reisekasse füllen, Urlaubsbudget, Geld für Urlaub sparen, Cashback Tipps, Reisekasse, Mietwagen, Kaution, Selbstbeteiligung, Reise, füllen, deinen, nächsten
 - **Kanäle:** rss:Verbraucherzentrale – Reise, web:verbraucherzentrale.de
@@ -46,7 +46,7 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
 
 _Keine Befunde gemeldet; Prüfstatus siehe oben._
 

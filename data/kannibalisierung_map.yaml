@@ -259,7 +259,12 @@ cluster:
         rolle: "Mobilfunk: Leistungsumfang statt Preis (Abgrenzung nötig)"
         titel: "Handytarife vergleichen: Welche Leistungen nutzt"
         status_massnahme: "nicht veröffentlichen (R3): Kopf-Keyword „Handytarife vergleichen“ gehört 2026-08-26; ohne 301 keine Zusammenführung (R1)"
-    entscheidung: "K5 ist seit 23.11.2026 vollständig kuratiert: 19 Live-Beiträge, jeder mit eigener Rolle. WLAN ist eine eigene Rollenfolge (Empfang 2026-08-14, Router-Standort 2026-11-10, Gerätewahl 2026-09-27, Mesh nachrüsten 2026-11-13); Mobilfunk, Umzug, Störung, VPN und Bandbreite sind Randrollen desselben Clusters. Zwei Entwürfe bleiben ohne Rolle für die Veröffentlichung (R3)."
+      - slug: "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen"
+        status: "live"
+        rolle: "Kostencheck: Handy-Tarif auf versteckte Tarif-Fallen durchleuchten"
+        titel: "Handy-Kosten senken: So entlarvst du teure Tarif-Fallen"
+        status_massnahme: "primär, keine Änderung"
+    entscheidung: "K5 ist seit 23.11.2026 vollständig kuratiert: 18 Live-Beiträge, jeder mit eigener Rolle. WLAN ist eine eigene Rollenfolge (Empfang 2026-08-14, Router-Standort 2026-11-10, Gerätewahl 2026-09-27, Mesh nachrüsten 2026-11-13); Mobilfunk, Umzug, Störung, VPN und Bandbreite sind Randrollen desselben Clusters. Zwei Entwürfe bleiben ohne Rolle für die Veröffentlichung (R3)."
 
   - id: K6-dns
     primaerkeyword: "DNS-Server wechseln"
@@ -372,7 +377,11 @@ cluster:
         status: live
         rolle: "Preisgarantie: Laufzeit und eingeschlossene Bestandteile prüfen"
         status_massnahme: "neu 18.12.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
-    entscheidung: "Sieben Rollen entlang des Vertragslebens: Tarifstatus klären, Tarifwahl rechnen, Herkunft prüfen, auf Erhöhung reagieren, Wechsel vorbereiten, Zählerstand als Nachweis, Preisgarantie prüfen. Wer diese sieben trennt, kann später jede Werbefläche genau einer Absicht zuordnen."
+      - slug: "2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober"
+        status: live
+        rolle: "Wechselzeitpunkt: Gastarif-Check vor Beginn der Heizperiode"
+        status_massnahme: "neu 20.12.: Rolle aus dem Katalog übernommen (data/rollen_katalog.yaml)"
+    entscheidung: "Sieben Rollen entlang des Vertragslebens: Tarifstatus klären, Tarifwahl rechnen, Herkunft prüfen, auf Erhöhung reagieren, Wechsel vorbereiten, Zählerstand als Nachweis, Preisgarantie prüfen – und als achte der Wechselzeitpunkt vor der Heizperiode. Wer diese acht trennt, kann später jede Werbefläche genau einer Absicht zuordnen."
 
   # --- K10-gebaeude-und-geraete (24.11.2026: Rollenkatalog eingespielt) ---
   - id: K10-gebaeude-und-geraete

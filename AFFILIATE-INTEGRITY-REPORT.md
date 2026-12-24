@@ -1,8 +1,8 @@
 # 🔗 AFFILIATE-INTEGRITY-REPORT (affiliate_integrity_gate.py)
 
-**Stand:** 2026-12-22 10:56:56 UTC · **Status:** 🟢 Alle Affiliate-Links intakt, registriert und im gebauten HTML bewiesen
+**Stand:** 2026-12-24 11:06:46 UTC · **Status:** 🟢 Alle Affiliate-Links intakt, registriert und im gebauten HTML bewiesen
 
-**Geprüfte Live-Artikel:** 94 · **Automatisch geheilt:** 0 (–) · **Struktur-Funde:** 0 · **Render-Funde:** 0 · **Registry-Routen:** 20 · **Begründete Ausnahmen:** 5
+**Geprüfte Live-Artikel:** 96 · **Automatisch geheilt:** 0 (–) · **Struktur-Funde:** 0 · **Render-Funde:** 0 · **Registry-Routen:** 20 · **Begründete Ausnahmen:** 5
 
 **Build:** public/ aktuell (kein Rebuild nötig)
 
@@ -12,7 +12,7 @@
 
 | Artikel | Affiliate-Links (Markdown → HTML) | Gateway-Ziele |
 |:---|:---:|:---|
-| 2026-08-10-dsl-wechselbonus-sichern | 3 → 3 ✅ | /go/dsl/ |
+| 2026-08-10-dsl-wechselbonus-sichern | 2 → 3 ✅ | /go/dsl/ |
 | 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas | 2 → 3 ✅ | /go/gas/ |
 | 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden | 1 → 2 ✅ | /go/girokonto/ |
 | 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026 | 2 → 3 ✅ | /go/gas/ |
@@ -27,11 +27,11 @@
 | 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden | 2 → 3 ✅ | /go/strom/ |
 | 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause | 3 → 3 ✅ | /go/dsl/ |
 | 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier | 3 → 5 ✅ | /go/girokonto/, /go/tagesgeld/ |
-| 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub | 2 → 5 ✅ | /go/kreditkarte/, /go/mietwagen/, /go/reisekrankenversicherung/ |
+| 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub | 1 → 3 ✅ | /go/mietwagen/, /go/reisekrankenversicherung/ |
 | 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps | 3 → 3 ✅ | /go/girokonto/, /go/tagesgeld/ |
-| 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen | 2 → 3 ✅ | /go/gas/ |
+| 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen | 1 → 3 ✅ | /go/gas/ |
 | 2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet | 0 → 1 ✅ | /go/dsl/ |
-| 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife | 0 → 2 ✅ | /go/handytarife/ |
+| 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife | 0 → 1 ✅ | /go/handytarife/ |
 | 2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen | 0 → 1 ✅ | /go/kfz-versicherung/ |
 | 2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich | 0 → 1 ✅ | /go/tagesgeld/ |
 | 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn | 0 → 1 ✅ | /go/gas/ |
@@ -61,7 +61,7 @@
 | 2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden | 0 → 1 ✅ | /go/gas/ |
 | 2026-09-30-grosseinkauf-und-vorrat-wann-bevorraten-sich-rechnet | 0 → 1 ✅ | /go/allgemein/ |
 | 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp | 0 → 1 ✅ | /go/mietwagen/ |
-| 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig | 3 → 3 ✅ | /go/gas/ |
+| 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig | 2 → 3 ✅ | /go/gas/ |
 | 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss | 3 → 3 ✅ | /go/dsl/ |
 | 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage | 2 → 3 ✅ | /go/tagesgeld/ |
 | 2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest | 2 → 3 ✅ | /go/tagesgeld/ |
@@ -79,7 +79,7 @@
 | 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten | 0 → 0 redaktionelle Ausnahme | – |
 | 2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle | 3 → 3 ✅ | /go/unfallversicherung/ |
 | 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken | 3 → 3 ✅ | /go/strom/ |
-| 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig | 2 → 2 ✅ | /go/gas/ |
+| 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig | 1 → 2 ✅ | /go/gas/ |
 | 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick | 3 → 3 ✅ | /go/strom/ |
 | 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto | 3 → 3 ✅ | /go/kreditkarte/ |
 | 2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks | 3 → 3 ✅ | /go/strom/ |
@@ -100,17 +100,18 @@
 | 2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom | 2 → 3 ✅ | /go/strom/ |
 | 2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung | 2 → 3 ✅ | /go/dsl/ |
 | 2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst | 3 → 3 ✅ | /go/allgemein/ |
-| 2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten | 3 → 3 ✅ | /go/gas/ |
+| 2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten | 1 → 2 ✅ | /go/gas/ |
 | 2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten | 2 → 3 ✅ | /go/strom/ |
 | 2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo | 3 → 3 ✅ | /go/strom/ |
 | 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife | 3 → 3 ✅ | /go/gas/ |
 | 2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich | 2 → 3 ✅ | /go/mietwagen/, /go/reisekrankenversicherung/ |
 | 2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich | 2 → 3 ✅ | /go/mietwagen/ |
+| 2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen | 3 → 3 ✅ | /go/handytarife/ |
+| 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober | 2 → 3 ✅ | /go/gas/ |
 
 ## Hinweise (nicht blockierend)
 
 - 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier: 5 Affiliate-Links im Artikel – Anti-Stuffing prüfen (affiliate_profi_check.py A5)
-- 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub: 5 Affiliate-Links im Artikel – Anti-Stuffing prüfen (affiliate_profi_check.py A5)
 - 2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt: Redaktionell ausgenommen von der Mindestpflicht für Affiliate-Links: Reiner DNS-Messtest ohne passendes Tarifangebot – ein Tarif-CTA wäre sachfremd.
 - 2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster: 4 Affiliate-Links im Artikel – Anti-Stuffing prüfen (affiliate_profi_check.py A5)
 - 2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten: Redaktionell ausgenommen von der Mindestpflicht für Affiliate-Links: Zum Lesen eines Energieausweises ist weder ein Stromvertrag noch eine Gebäudeversicherung erforderlich.

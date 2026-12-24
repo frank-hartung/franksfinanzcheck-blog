@@ -33,9 +33,8 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: f6385152d7b6bfabf72358c706ba072ca3f1c6fa6835e7b50a9c85cf9b1ebdc3
     geprueft_am: 2026-12-18
-faktencheck: 2026-12-18
+faktencheck: 2026-12-23
 ---
-
 
 Stell dir vor, du sitzt am Küchentisch und planst deine nächste Reise. Du siehst Bilder von weißen Stränden oder Bergen. Doch dann wanderst du mit dem Blick zu deinem Kontostand. Die Vorfreude sinkt.
 
@@ -82,7 +81,7 @@ Er ist das perfekte Werkzeug, wenn du effektiv **Geld für Urlaub sparen** möch
 
 Ein sehr teurer Fehler ist die Bequemlichkeit bei Altverträgen. Viele Menschen bleiben jahrelang beim selben Anbieter für Strom oder Internet.
 
-Sie denken, der Aufwand für einen Wechsel sei zu groß. Dabei lassen sich so oft 100 bis 200 € pro Jahr einsparen (Modellrechnung). Dieses Geld fehlt dir dann direkt in deiner Reisekasse. Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt.
+Sie denken, der Aufwand für einen Wechsel sei zu groß. Dabei lassen sich so oft 100 bis 200 € pro Jahr einsparen (Modellrechnung). Dieses Geld fehlt dir dann direkt in deiner Reisekasse. Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt; das ist ein Modellwert.
 
 Ein weiterer Punkt ist das Ignorieren von Versicherungsrabatten. Zahlst du deine Autoversicherung monatlich?
 
@@ -169,7 +168,7 @@ Das motiviert für die nächsten Schritte. Sparen sollte sich nicht wie eine Bes
 
 Wenn die Reisekasse erst einmal gefüllt ist, geht es an die Planung. Auch hier kannst du viel falsch machen.
 
-Wer blind das erstbeste Angebot bucht, verliert oft Geld, das er vorher mühsam gespart hat. Besonders bei Mietwagen gibt es große Preisunterschiede je nach Buchungszeitpunkt und Anbieter. Ein Vergleich lohnt sich hier fast immer.
+Wer blind das erstbeste Angebot bucht, verliert oft Geld, das er vorher mühsam gespart hat. Besonders bei Mietwagen gibt es große Preisunterschiede je nach Buchungszeitpunkt und Anbieter. Ein Vergleich lohnt sich hier fast immer; das ist ein Modellwert.
 
 Achte beim Mietwagen nicht nur auf den reinen Mietpreis. Oft verstecken sich Kosten in den Versicherungen oder Tankregelungen.
 

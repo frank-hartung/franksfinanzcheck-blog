@@ -334,11 +334,5 @@ beitraege:
     status: "ausstehend"
     pruefer: null  # hier eintragen: Name, Rolle, Typ, Datum
     zahlen_fundstellen:
-      - "In einer Modellrechnung für ein Einfamilienhaus (20.000 kWh) beträgt die Ersparnis bei einem Wechsel aus der Grundversorgung 680 € (Annahme: Preisdifferenz von 3,4 Cent pro kWh)."
-      - "In einer Modellrechnung für eine Wohnung mit 10.000 kWh Verbrauch spart ein Cent Preisunterschied bereits 100 € pro Jahr (Rechnung: 10.000 mal 0,01 €)."
-      - "Annahmen für die Modellrechnung: Jahresverbrauch: 20.000 kWh Tarif A (Grundversorgung): 16 Cent/kWh Arbeitspreis, 120 € Grundpreis/Jahr Tarif B (Wettbewerber): 12,6 Cent/kWh Arbeitspreis, 120 € Grundpreis/Jahr Schritt 1:"
-      - "Addiert man den Grundpreis von 120 €, belaufen sich die Gesamtkosten auf 3.320 € pro Jahr."
-      - "Schritt 2: Kosten für Tarif B berechnen In dieser Modellrechnung liegen die Arbeitskosten bei 2.520 € (Rechnung: 20.000 kWh mal 0,126 €/kWh)."
-      - "Zusammen mit dem Grundpreis von 120 € ergeben sich Gesamtkosten von 2.640 € pro Jahr."
-      - "Schritt 3: Ersparnis ermitteln Die Differenz zwischen beiden Tarifen beträgt in dieser Modellrechnung genau 680 € pro Jahr (Rechnung: 3.320 € minus 2.640 €)."
-      - "Multipliziert mit dem Verbrauch von 20.000 kWh ergibt das 680 € (Rechnung: 20.000 mal 0,034 €)."
+      - "| Modell mit 20.000 kWh | Alter Vertrag | Tarif A mit Bonus | Tarif B ohne Bonus | |---|---:|---:|---:| | Arbeitspreis, Jahr 1 | 12,0 ct | 10,5 ct | 10,2 ct | | Grundpreis im Jahr | 156 € | 144 € | 168 € | | Bonus | 0 € "
+      - "Über beide Jahre liegt Tarif B in dieser Modellrechnung 322 € vorn."

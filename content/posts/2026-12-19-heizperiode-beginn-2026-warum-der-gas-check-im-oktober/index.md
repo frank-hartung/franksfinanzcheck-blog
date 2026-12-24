@@ -2,9 +2,9 @@
 title: "Heizperiode Beginn 2026: Warum der Gas-Check im Oktober"
 description: Pünktlich zum Heizperiode Beginn im Oktober steigen die Kosten. Erfahre, wie du durch Gastarife vergleichen Oktober effektiv Heizkosten senken kannst.
 kurzantwort: Der Oktober ist der strategisch beste Monat für einen Wechsel. Du nutzt die volle Sparwirkung genau dann, wenn dein Verbrauch am höchsten ist. Ein Neukundenbonus Gas kann die Gesamtkosten im ersten Jahr deutlich senken. Er wirkt oft wie ein Rabatt auf den Arbeitspreis.
-date: 2026-12-19T14:36:47Z
-draft: true
-reserve: true
+date: 2026-12-23T07:15:06Z
+draft: false
+reserve_published: 2026-12-23
 tags: ["Gastarif wechseln"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
@@ -203,7 +203,7 @@ Hier kannst du direkt mit dem Vergleich starten: [Gasanbieter wechseln](/go/gas/
 
 ## Warum ist das Fixkosten‑Cockpit so wichtig?
 
-Fixkosten sind wie kleine Lecks in einem Boot. Ein einzelnes Leck ist kaum ein Problem, doch viele kleine Lecks lassen das Boot sinken. Deine Energiekosten gehören häufig zu den größten Lecks.
+Fixkosten sind wie kleine Lecks in einem Boot. Ein einzelnes Leck ist kaum ein Problem, doch viele kleine Lecks lassen das Boot sinken. Deine [Energiekosten](../../posts/2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt/) gehören häufig zu den größten Lecks.
 
 Hast du sie im Griff, bleibt dir mehr Spielraum für andere Dinge. Das Fixkosten‑Cockpit bedeutet, dass du die Kontrolle übernimmst und nicht mehr passiver Zahler bist, sondern aktiver Manager deiner Finanzen.
 
@@ -215,7 +215,7 @@ Ein strukturierter Check deiner Verträge gibt dir ein gutes Gefühl. Du weißt,
 
 ## Heizkosten senken Winter: Zusätzliche Tipps für die Praxis
 
-Ein günstiger Tarif ist die halbe Miete. Die andere Hälfte ist dein Verhalten. Du kannst deine Heizkosten senken im Winter, indem du kleine [Änderungen](../../posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/) vornimmst.
+Ein günstiger Tarif ist die halbe Miete. Die andere Hälfte ist dein Verhalten. Du kannst deine [Heizkosten senken](../../posts/2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig/) im Winter, indem du kleine [Änderungen](../../posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/) vornimmst.
 
 In einer Beispielrechnung spart jede Grad weniger Raumtemperatur etwa 6 % Energie. Du musst nicht frieren; oft reicht es, selten genutzte Räume weniger stark zu beheizen.
 

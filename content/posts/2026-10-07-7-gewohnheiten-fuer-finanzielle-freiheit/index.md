@@ -61,9 +61,6 @@ Dann kannst du entscheiden, was bleiben soll und was sich ändern darf.
 ## Was bedeutet finanzielle Freiheit im Alltag?
 
 
-Darum geht es hier konkret: 7 Gewohnheiten für finanzielle Freiheit.
-
-
 Darum geht es hier konkret: sieben Gewohnheiten für finanzielle Freiheit.
 
 
@@ -204,9 +201,6 @@ Finanzielle Freiheit entsteht selten plötzlich. Sie wächst, wenn du deine Ents
 **Weiterlesen:** [Ratgeber Frugalismus](../../pillar/frugalismus/) · [Finanzieller Puffer: Wie viel Notgroschen ist genug?](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/) · [Sparen im Herbst](../../posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/)
 
 Genau das ist der Hebel: sieben Gewohnheiten für finanzielle Freiheit.
-
-
-Genau das ist der Hebel: 7 Gewohnheiten für finanzielle Freiheit.
 
 ## Häufige Fragen
 

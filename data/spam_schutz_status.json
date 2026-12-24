@@ -1,22 +1,25 @@
 {
-  "stand": "2026-12-22T12:56:36Z",
-  "urteil": "gelb",
+  "stand": "2026-12-23T12:38:54Z",
+  "urteil": "rot",
   "probleme": [
-    "KI-Anteil live: 100.0 % (Hinweis ab 50 %; beobachten, nicht allein blockierend)"
+    "KI-Anteil live: 100.0 % (Hinweis ab 50 %; beobachten, nicht allein blockierend)",
+    "KI-Artikel ohne Werbe-Offenlegung: 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober"
   ],
   "kpis": {
-    "live_artikel": 94,
-    "ki_artikel": 94,
+    "live_artikel": 96,
+    "ki_artikel": 96,
     "ki_anteil_prozent": 100.0,
     "tempo_max_pro_tag": 2,
-    "tempo_letzte7_tage": 3,
-    "auto_freigaben_letzte7_tage": 0,
+    "tempo_letzte7_tage": 4,
+    "auto_freigaben_letzte7_tage": 1,
     "near_dup_paare": 0,
     "near_dup_beispiele": [],
     "thin_live": [],
     "thin_live_mit_siegel": [],
     "titel_duplikate": [],
-    "offenlegung_fehlt": [],
+    "offenlegung_fehlt": [
+      "2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober"
+    ],
     "werbefrei_ohne_hinweis": [
       "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten",
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",

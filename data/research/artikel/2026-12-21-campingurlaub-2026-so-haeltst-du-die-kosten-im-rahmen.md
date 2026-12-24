@@ -1,6 +1,6 @@
 # Faktenfrische: Campingurlaub 2026: So hältst du die Kosten im Rahmen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-22 12:01 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-23 07:08 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-21-campingurlaub-2026-so-haeltst-du-die-kosten-im-rahmen/index.md`
@@ -17,11 +17,20 @@
 - ✅ belegfähig · Herausgeber: Verbraucherzentrale
 - Quelle: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>
 
-> [ Direkt zum Inhalt ](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)
-> #  Reise & Mobilität 
-> Streik am Flughafen, Kakerlaken in der Unterkunft, im Ausland zum Arzt, Kreditkarte gestohlen: Die Verbraucherzentralen informieren über Rechte und Pflichten bei Widrigkeiten im Urlaub.
-> ### [Urlaub buchen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen)
-> Urlaub sicher buchen und Kostenfallen vermeiden: Die Verbraucherzentrale informiert über Pauschalreisen, Stornierungen, Reiseportale und Ihre Rechte bei Problemen. Erfahren Sie, worauf Sie bei der Urlaub
+> Title: Reise & Mobilität
+> 
+> URL Source: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet
+> 
+> Markdown Content:
+> [Direkt zum Inhalt](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)
+> 
+> ### [Die wahren Kosten unseres Konsums](https://www.verbraucherzentrale.de/die-wahren-kosten-unseres-konsums-80205)
+> 
+> Konsum verstehen: Klima, Umwelt und echte Kosten ...
+> 
+> *   [Preise, Tarife, Anbieterwechsel](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel) 
+>     *   [Strom sparen](https://www.verbraucherzentrale.de/wissen/energie/strom-sparen) 
+>     *   [He
 
 ### Unfaire Klauseln in den Reisebedingungen für AIDA-Kreuzfahrten
 
@@ -60,7 +69,7 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
 
 _Keine Befunde gemeldet; Prüfstatus siehe oben._
 

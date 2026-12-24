@@ -152,11 +152,11 @@
     "sperre_bis": "2026-11-26"
   },
   "Die besten Tarife für ein günstiges Handy-Abonnement": {
-    "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GEMINI); leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-11-22",
-    "sperre_bis": "2026-11-23"
+    "fehler": 2,
+    "grund": "3 Versuche ohne Erfolg [inhalt] (leere Antwort (GROQ); Profi-Gate: nur 840 Wörter / 6413 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 51.6 < 60 (hartes Publish-Kriterium R6",
+    "infra_fehler": 0,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-27"
   },
   "Die verschiedenen Arten von Reiseversicherungen im Vergleich": {
     "abgleich_fehler": 1,
@@ -167,10 +167,10 @@
   },
   "Dispozinsen legal vermeiden: Die 3 besten Girokonten für den Kontowechsel": {
     "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [inhalt] (Profi-Gate: nur 750 Wörter / 5557 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 58.3 < 60 (hartes Publish-Kriterium R6/#585) – kürzere Sätze",
-    "infra_fehler": 0,
-    "letzter_versuch": "2026-10-28",
-    "sperre_bis": "2026-10-31"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 1,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "E-Auto laden: So senkst du deine Stromkosten": {
     "abgleich_fehler": 2,
@@ -238,9 +238,10 @@
   "Essensplan für die Woche: Weniger Spontankäufe, weniger Reste": {
     "abgleich_fehler": 1,
     "fehler": 0,
-    "grund": "Artefakt fehlt (weniger-spontankaeufe-dein-essensplan-woche-ohne-reste) – Erfolgsmeldung zurückgenommen, Thema wieder frei (Dubletten-Schutz bleibt aktiv)",
-    "infra_fehler": 0,
-    "letzter_versuch": "2026-11-13"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 1,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "Fahrradversicherung fürs E-Bike: Lohnt sich der Schutz?": {
     "abgleich_fehler": 1,
@@ -258,10 +259,10 @@
     "sperre_bis": "2027-05-17"
   },
   "Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress": {
-    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GEMINI); leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-11-20",
-    "sperre_bis": "2026-11-21"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "Flugverspätung: So bekommst du deine Entschädigung": {
     "fehler": 0,
@@ -319,10 +320,10 @@
   },
   "Gemeinschaftskonto für Paare: So teilt ihr Kosten fair": {
     "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [inhalt] (leere Antwort (GEMINI); Profi-Gate: nur 908 Wörter / 6766 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 53.2 < 60 (hartes Publish-Kriterium ",
-    "infra_fehler": 0,
-    "letzter_versuch": "2026-11-12",
-    "sperre_bis": "2026-11-15"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 1,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "Geschenkkarten: Worauf du beim Aufladen achtest": {
     "fehler": 0,
@@ -357,10 +358,10 @@
   },
   "Gäste-WLAN einrichten: So trennst du Besuch vom eigenen Netz": {
     "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [inhalt] (leere Antwort (GEMINI); Profi-Gate: nur 694 Wörter / 5085 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 59.6 < 60 (hartes Publish-Kriterium ",
-    "infra_fehler": 0,
-    "letzter_versuch": "2026-11-12",
-    "sperre_bis": "2026-11-15"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 1,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "Günstige Flüge für den Spätsommer finden": {
     "fehler": 1,
@@ -450,10 +451,10 @@
   },
   "Interrail und Bahncard: Günstig mit dem Zug durch Europa": {
     "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [inhalt] (Profi-Gate: nur 617 Wörter / 4457 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 59.6 < 60 (hartes Publish-Kriterium R6/#585) – kürzere Sätze",
-    "infra_fehler": 0,
-    "letzter_versuch": "2026-10-28",
-    "sperre_bis": "2026-10-31"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 1,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "Jahreskosten fürs Auto minimieren": {
     "abgleich_fehler": 1,
@@ -503,10 +504,10 @@
   "Konto kündigen und wechseln: Schritt-für-Schritt-Anleitung": {
     "abgleich_fehler": 2,
     "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [inhalt] (leere Antwort (GEMINI); Profi-Gate: nur 625 Wörter / 4750 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 52.7 < 60 (hartes Publish-Kriterium ",
-    "infra_fehler": 0,
-    "letzter_versuch": "2026-11-22",
-    "sperre_bis": "2026-11-25"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 1,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "Kontowechselservice nutzen: So zieht dein Gehalt automatisch um": {
     "fehler": 1,
@@ -635,10 +636,10 @@
   },
   "Seniorenkonto: Worauf es bei Kontoführung und Zugang ankommt": {
     "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [inhalt] (leere Antwort (GEMINI); Profi-Gate: nur 709 Wörter / 5528 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 45.1 < 60 (hartes Publish-Kriterium ",
-    "infra_fehler": 0,
-    "letzter_versuch": "2026-11-12",
-    "sperre_bis": "2026-11-15"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 1,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "Smart Home: Diese Geräte sparen wirklich Strom": {
     "abgleich_fehler": 2,
@@ -657,10 +658,10 @@
     "sperre_bis": "2026-11-24"
   },
   "Sparziel sichtbar machen: So bleiben deine Vorsätze im Alltag": {
-    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GEMINI); leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-11-20",
-    "sperre_bis": "2026-11-21"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "Spülmaschine: So wird sie wirklich voll und sparsam": {
     "fehler": 0,
@@ -671,11 +672,11 @@
     "sperre_bis": "2027-05-08"
   },
   "Steckdosenleiste mit Schalter: Der unterschätzte Hebel am Arbeitsplatz": {
-    "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [inhalt] (leere Antwort (GEMINI); Profi-Gate: nur 818 Wörter / 6062 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 56.8 < 60 (hartes Publish-Kriterium ",
+    "fehler": 2,
+    "grund": "3 Versuche ohne Erfolg [inhalt] (Profi-Gate: nur 633 Wörter / 4764 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 58.7 < 60 (hartes Publish-Kriterium R6/#585) – kürzere Sätze",
     "infra_fehler": 0,
-    "letzter_versuch": "2026-11-09",
-    "sperre_bis": "2026-11-12"
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-27"
   },
   "Streaming-Qualität: Wie viel Bandbreite du wirklich brauchst": {
     "fehler": 0,
@@ -771,10 +772,10 @@
   },
   "Städtetrip im Winter: So planst du die Tageskasse": {
     "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [inhalt] (leere Antwort (GEMINI); Profi-Gate: nur 588 Wörter / 4351 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 55.8 < 60 (hartes Publish-Kriterium ",
-    "infra_fehler": 0,
-    "letzter_versuch": "2026-11-12",
-    "sperre_bis": "2026-11-15"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 1,
+    "letzter_versuch": "2026-12-24",
+    "sperre_bis": "2026-12-25"
   },
   "Undichte Fenster abdichten: Was bei alten Rahmen zuerst hilft": {
     "fehler": 0,
