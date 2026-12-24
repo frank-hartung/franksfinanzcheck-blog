@@ -1,25 +1,35 @@
 {
- "auftrag": 2,
+ "auftrag": 3,
  "eingefuegt": [
   {
    "grund": "gleicher Pillar",
-   "inlinks_jetzt": 0,
+   "inlinks_jetzt": 1,
    "meldung": "eingefügt",
-   "quelle": "/posts/2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden/",
+   "quelle": "/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/",
+   "ziel": "/posts/2026-08-26-handytarif-vergleichen-2026-guenstige-tarife/"
+  },
+  {
+   "grund": "gleicher Pillar",
+   "inlinks_jetzt": 1,
+   "meldung": "eingefügt",
+   "quelle": "/posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/",
+   "ziel": "/posts/2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten/"
+  },
+  {
+   "grund": "gleicher Pillar",
+   "inlinks_jetzt": 1,
+   "meldung": "eingefügt",
+   "quelle": "/posts/2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig/",
    "ziel": "/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/"
   }
  ],
- "geheilt": [
-  "/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/"
- ],
+ "geheilt": [],
  "geschrieben": true,
- "max": 1,
+ "max": 10,
  "nachher_ohne_inlink": [],
  "offen": [],
- "stand": "2026-12-23T19:14:43Z",
- "status": "geheilt",
+ "stand": "2026-12-24T12:24:10Z",
+ "status": "sauber",
  "verweigert": [],
- "vorher_ohne_inlink": [
-  "/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/"
- ]
+ "vorher_ohne_inlink": []
 }

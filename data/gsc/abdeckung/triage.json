@@ -44,8 +44,8 @@
  },
  "offen": [
   {
-   "aktion": "Wirkung prüfen: Änderung vom 2026-11-04 live – Indexierung erneut anfragen · überfällig seit 55 Tagen (SLA 30)",
-   "alter_tage": 55,
+   "aktion": "Wirkung prüfen: Änderung vom 2026-11-04 live – Indexierung erneut anfragen · überfällig seit 59 Tagen (SLA 30)",
+   "alter_tage": 59,
    "beleg": "Register: Rolle bestätigt: Alltagssystem (K7) – kein Umbau, keine Zusammenführung – Die Seite beantwortet die Methode (App, Excel, Papier), nicht die Budgetregel. Titel-Überschneidung mit dem Jahresplan 0,00 bei Regel F – zwei Rollen, nicht zwei Dubletten. (Eigentümer: redaktion) · Seite wurde am 2026-11-04 geändert (Entscheidung 2026-10-26).",
    "grund": "Gecrawlt – zurzeit nicht indexiert",
    "prioritaet": "P1",
@@ -64,8 +64,8 @@
  "wirkung_belegt": [],
  "zeilen": [
   {
-   "aktion": "Wirkung prüfen: Änderung vom 2026-11-04 live – Indexierung erneut anfragen · überfällig seit 55 Tagen (SLA 30)",
-   "alter_tage": 55,
+   "aktion": "Wirkung prüfen: Änderung vom 2026-11-04 live – Indexierung erneut anfragen · überfällig seit 59 Tagen (SLA 30)",
+   "alter_tage": 59,
    "beleg": "Register: Rolle bestätigt: Alltagssystem (K7) – kein Umbau, keine Zusammenführung – Die Seite beantwortet die Methode (App, Excel, Papier), nicht die Budgetregel. Titel-Überschneidung mit dem Jahresplan 0,00 bei Regel F – zwei Rollen, nicht zwei Dubletten. (Eigentümer: redaktion) · Seite wurde am 2026-11-04 geändert (Entscheidung 2026-10-26).",
    "grund": "Gecrawlt – zurzeit nicht indexiert",
    "prioritaet": "P1",

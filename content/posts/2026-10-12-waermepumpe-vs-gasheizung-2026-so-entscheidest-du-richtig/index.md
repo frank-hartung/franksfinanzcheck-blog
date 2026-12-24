@@ -239,6 +239,6 @@ Sie verbindet Wärmepumpe und Gaskessel. Das kann helfen, wenn dein Haus noch ni
 
 👉 **Bis zur neuen Heizung sparen:** [**→ Gastarife vergleichen**](/go/gas/)
 
-**Weiterlesen:** [Heizkosten senken: Raumtemperatur, Lüften, Heizkörper](../../posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/) · [Gasabschlag berechnen](../../posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/) · [Ratgeber Strom und Gas sparen](../../pillar/strom-sparen/)
+**Weiterlesen:** [Heizkosten senken: Raumtemperatur, Lüften, Heizkörper](../../posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/) · [Gasabschlag berechnen](../../posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/) · [Ratgeber Strom und Gas sparen](../../pillar/strom-sparen/) · [Heizperiode Beginn 2026](../../posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/)
 
 *Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.*
