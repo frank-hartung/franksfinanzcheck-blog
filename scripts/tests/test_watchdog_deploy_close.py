@@ -245,12 +245,19 @@ class HistorienKorrekturTest(unittest.TestCase):
     """
 
     @staticmethod
-    def _runs():
+    def _iso(stunden_zurueck: float = 0) -> str:
+        """Uhrfester Zeitstempel – die Uhr-Probe stellt die Uhr um 97 Tage vor."""
+        return (datetime.datetime.now(datetime.timezone.utc)
+                - datetime.timedelta(hours=stunden_zurueck)).strftime(
+                    "%Y-%m-%dT%H:%M:%SZ")
+
+    @classmethod
+    def _runs(cls):
         return json.dumps([
             {"databaseId": 201, "status": "in_progress", "conclusion": None,
-             "createdAt": "2026-12-24T12:00:00Z"},
+             "createdAt": cls._iso()},
             {"databaseId": 200, "status": "completed", "conclusion": "failure",
-             "createdAt": "2026-12-24T11:00:00Z"},
+             "createdAt": cls._iso(1)},
         ])
 
     @staticmethod
@@ -289,9 +296,9 @@ class HistorienKorrekturTest(unittest.TestCase):
     def test_juengerer_fehlschlag_wird_trotz_grenze_gemeldet(self):
         runs = json.dumps([
             {"databaseId": 202, "status": "completed", "conclusion": "failure",
-             "createdAt": "2026-12-24T12:10:00Z"},
+             "createdAt": self._iso(0.1)},
             {"databaseId": 201, "status": "completed", "conclusion": "success",
-             "createdAt": "2026-12-24T12:00:00Z"},
+             "createdAt": self._iso(1)},
         ])
         patch, _ = self._patch_runs(runs, self._jobs())
         with patch:
@@ -303,7 +310,7 @@ class HistorienKorrekturTest(unittest.TestCase):
     def test_ausfall_spur_ignoriert_vorgaenger(self):
         runs = json.dumps([
             {"databaseId": 200, "status": "completed", "conclusion": "failure",
-             "createdAt": "2026-12-24T11:00:00Z"},
+             "createdAt": self._iso(1)},
         ])
         jobs = json.dumps({"jobs": [
             {"name": "deploy", "conclusion": "failure", "steps": [
