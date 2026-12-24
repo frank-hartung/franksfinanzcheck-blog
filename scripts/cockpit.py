@@ -24,6 +24,10 @@ GRUNDPRINZIP – NUR SPIEGELN, NIE NEU MESSEN:
     data/social/state.yaml        – Post-Historie + Fehlversuche (Social)
     data/newsletter_journal.jsonl – echte Versand-Ereignisse (Newsletter)
     data/newsletter_state.json    – Warteschlange unversendeter Artikel
+    data/sitzungs_kennzahlen.yaml – Key-Results je Operator-Sitzung
+                                     (Pflege durch die Sitzung selbst:
+                                      geprüfte PRs, geschlossene Meldungen,
+                                      Heilungen, Laufzeiten, Restpunkte)
 
   Fehlt eine Quelle oder ist sie nicht lesbar, zeigt der betroffene
   Bereich ⚪ „keine Daten" statt abzustürzen oder einen Fehlalarm zu
@@ -79,6 +83,9 @@ SOCIAL_CHANNELS_PATH = os.path.join(BLOG_DIR, "data", "social", "channels.yaml")
 SOCIAL_STATE_PATH = os.path.join(BLOG_DIR, "data", "social", "state.yaml")
 NEWSLETTER_JOURNAL_PATH = os.path.join(BLOG_DIR, "data", "newsletter_journal.jsonl")
 NEWSLETTER_STATE_PATH = os.path.join(BLOG_DIR, "data", "newsletter_state.json")
+# Key-Results je Operator-Sitzung (Pflege: die Sitzung selbst; Prüfpfad:
+# scripts/tests/test_cockpit.py, Klasse TestSitzungsKennzahlen).
+SITZUNGEN_PATH = os.path.join(BLOG_DIR, "data", "sitzungs_kennzahlen.yaml")
 
 OUT_MD_PATH = os.path.join(BLOG_DIR, "COCKPIT.md")
 OUT_JSON_PATH = os.path.join(BLOG_DIR, "data", "cockpit_status.json")
@@ -477,17 +484,96 @@ def bucket_newsletter(journal_rows: list, state: dict, now: datetime.datetime):
     return lvl, lines, ["data/newsletter_journal.jsonl", "data/newsletter_state.json", "data/newsletter_kadenz.json"]
 
 
+def bucket_sitzungen(sitzungen_cfg: dict, now):
+    """Sitzungen & Key Results – was wurde je Operator-Sitzung nachweisbar
+    erreicht (geprüfte PRs, geschlossene Meldungen, Heilungen, Laufzeiten)
+    und was liegt offen?
+
+    Reiner Spiegel von data/sitzungs_kennzahlen.yaml (Pflege: die Sitzung
+    selbst am Ende; Prüfpfad: scripts/tests/test_cockpit.py). Ohne lesbare
+    Einträge ⚪ „keine Daten“ – nie ein Fehlalarm, nie ein Crash. Ein
+    Eintrag älter als 30 Tage ist gelber Pflege-Rückstand, nicht Rot:
+    Sitzungen dürfen ausgesetzt werden, das Cockpit soll es nur zeigen.
+    """
+    src = "data/sitzungs_kennzahlen.yaml"
+    sitzungen = (sitzungen_cfg or {}).get("sitzungen") or []
+    daten = []
+    for s in sitzungen:
+        if not isinstance(s, dict):
+            continue
+        try:
+            d = datetime.date.fromisoformat(str(s.get("datum") or ""))
+        except ValueError:
+            continue
+        daten.append((d, s))
+    if not daten:
+        return "grau", ["noch kein Sitzungseintrag – Pflege: " + src], [src]
+
+    daten.sort(key=lambda t: t[0], reverse=True)
+    neueste_datum, neueste = daten[0]
+    alter = (now.date() - neueste_datum).days
+    fenster = [s for d, s in daten if (now.date() - d).days <= 30]
+
+    def summe(feld):
+        total = 0
+        for s in fenster:
+            try:
+                total += int((s.get("kennzahlen") or {}).get(feld) or 0)
+            except (TypeError, ValueError):
+                continue
+        return total
+
+    offen_fenster = [o for s in fenster for o in (s.get("offen") or [])
+                     if isinstance(o, str) and o.strip()]
+    bilanz = (f"{len(fenster)} Sitzung(en) in 30 Tagen: "
+              f"{summe('gepruefte_prs')} PRs geprüft, "
+              f"{summe('geschlossene_meldungen')} Meldungen geschlossen, "
+              f"{summe('heilungen')} Heilungen, "
+              f"{len(offen_fenster)} offene Restpunkt(e)")
+
+    if alter > 30:
+        lvl = "gelb"
+        zeilen = [f"kein Sitzungseintrag seit {alter} Tagen – Pflege-Rückstand "
+                  f"(letzte: {neueste_datum.isoformat()})", bilanz]
+    else:
+        lvl = "gruen"
+        zeilen = [f"letzte Sitzung {neueste_datum.isoformat()} "
+                  f"(vor {alter} Tag(e)) · {bilanz}"]
+
+    titel = str(neueste.get("titel") or "").strip()
+    if titel:
+        zeilen.append(f"letzter Eintrag: {titel}")
+    laufzeiten = (neueste.get("kennzahlen") or {}).get("laufzeiten_min") or []
+    if isinstance(laufzeiten, list) and laufzeiten:
+        teile = []
+        for l in laufzeiten:
+            if not isinstance(l, dict):
+                continue
+            pr = l.get("pr")
+            minuten = [f"{k} {v} min" for k, v in l.items() if k != "pr"]
+            if pr is not None and minuten:
+                teile.append(f"#{pr} ({', '.join(minuten)})")
+        if teile:
+            zeilen.append("Laufzeiten: " + "; ".join(teile))
+    if offen_fenster:
+        kopf = offen_fenster[0][:150]
+        zeilen.append(f"{len(offen_fenster)} offene Restpunkt(e): {kopf}")
+    return lvl, zeilen, [src]
+
+
 # ------------------------------------------------------------ Zusammenbau
 
 
 BUCKET_ORDER = [
     "Content-Pipeline", "SEO & Technik", "Affiliate & Umsatz",
     "Secrets & Zugänge", "Social-Automation", "Newsletter",
+    "Sitzungen & Key Results",
 ]
 
 
 def build_cockpit(now, governance, reserve, zugang_state, channels_cfg, social_state,
-                   journal_rows, newsletter_state, abdeckung: dict | None = None):
+                   journal_rows, newsletter_state, abdeckung: dict | None = None,
+                   sitzungen_cfg: dict | None = None):
     buckets = {}
     buckets["Content-Pipeline"] = bucket_content(governance, reserve)
     buckets["SEO & Technik"] = bucket_seo(governance, abdeckung)
@@ -495,6 +581,7 @@ def build_cockpit(now, governance, reserve, zugang_state, channels_cfg, social_s
     buckets["Secrets & Zugänge"] = bucket_zugaenge(governance, zugang_state)
     buckets["Social-Automation"] = bucket_social(zugang_state, channels_cfg, social_state, now)
     buckets["Newsletter"] = bucket_newsletter(journal_rows, newsletter_state, now)
+    buckets["Sitzungen & Key Results"] = bucket_sitzungen(sitzungen_cfg, now)
 
     overall = worst(lvl for lvl, _, _ in buckets.values())
     return overall, buckets
@@ -664,10 +751,34 @@ def selftest() -> bool:
     lvl9, bl9, _ = bucket_newsletter(journal_recent, {"pending": []}, now)
     check("bucket_newsletter: echter Versand vor 1 Tag -> grün", lvl9 == "gruen")
 
+    # -- bucket_sitzungen -------------------------------------------------
+    sitzungen_frisch = {"sitzungen": [{
+        "id": "2026-10-01-test", "datum": "2026-10-01", "titel": "Testsitzung",
+        "kennzahlen": {"gepruefte_prs": 2, "geschlossene_meldungen": 3,
+                       "heilungen": 1},
+        "offen": ["Restpunkt X"], "quellen": ["PR #1"],
+    }]}
+    lvl10, bl10, _ = bucket_sitzungen(sitzungen_frisch, now)
+    check("bucket_sitzungen: frische Sitzung -> grün mit 30-Tage-Bilanz",
+          lvl10 == "gruen" and any("2 PRs geprüft" in x for x in bl10)
+          and any("3 Meldungen geschlossen" in x for x in bl10))
+    check("bucket_sitzungen: offener Restpunkt wird mit Text genannt",
+          any("Restpunkt X" in x for x in bl10))
+    lvl11, bl11, _ = bucket_sitzungen({"sitzungen": [
+        {"id": "alt", "datum": "2026-08-01"}]}, now)
+    check("bucket_sitzungen: Eintrag älter als 30 Tage -> gelb (Pflege-Rückstand)",
+          lvl11 == "gelb" and any("Rückstand" in x for x in bl11))
+    lvl12, _, _ = bucket_sitzungen({}, now)
+    check("bucket_sitzungen: ohne Daten -> grau, kein Fehlalarm", lvl12 == "grau")
+    lvl13, _, _ = bucket_sitzungen(
+        {"sitzungen": [{"id": "kaputt", "datum": "unklar"}]}, now)
+    check("bucket_sitzungen: ungültiges Datum fällt still auf grau",
+          lvl13 == "grau")
+
     # -- build_cockpit + render_markdown ----------------------------------------------------
     overall, buckets = build_cockpit(
         now, gov_red, {"ready": 6, "target": 6}, zugang_mixed, channels_cfg,
-        state_fresh, journal_recent, {"pending": []},
+        state_fresh, journal_recent, {"pending": []}, None, sitzungen_frisch,
     )
     check("build_cockpit: Gesamtbild ist die schlechteste Einzelampel (hier rot wg. Content)",
           overall == "rot")
@@ -699,10 +810,11 @@ def main():
     newsletter_state = _load_json(NEWSLETTER_STATE_PATH, {})
 
     abdeckung = _load_json(ABDECKUNG_BEFUND_PATH, {}) or None
+    sitzungen_cfg = _load_yaml(SITZUNGEN_PATH, {})
 
     overall, buckets = build_cockpit(
         now, governance, reserve, zugang_state, channels_cfg, social_state,
-        journal_rows, newsletter_state, abdeckung,
+        journal_rows, newsletter_state, abdeckung, sitzungen_cfg,
     )
 
     md = render_markdown(now, overall, buckets)

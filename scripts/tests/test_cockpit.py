@@ -295,6 +295,77 @@ class BuildAndRenderTest(unittest.TestCase):
         self.assertIn("Content-Pipeline", rehydrated["buckets"])
 
 
+class TestSitzungsKennzahlen(unittest.TestCase):
+    """Pflege-/Prüfpfad für data/sitzungs_kennzahlen.yaml (Key Results).
+
+    Die Sitzung selbst pflegt die Datei – dieser Test hält das Schema fest,
+    damit der Spiegel im Cockpit nie auf einem kaputten Eintrag steht.
+    """
+
+    @classmethod
+    def setUpClass(cls):
+        import yaml
+        pfad = os.path.join(os.path.dirname(os.path.dirname(
+            os.path.dirname(os.path.abspath(__file__)))),
+            "data", "sitzungs_kennzahlen.yaml")
+        with open(pfad, "r", encoding="utf-8") as f:
+            cls.cfg = yaml.safe_load(f)
+
+    def test_version_und_mindestens_ein_eintrag(self):
+        self.assertEqual(self.cfg.get("version"), 1)
+        sitzungen = self.cfg.get("sitzungen") or []
+        self.assertTrue(sitzungen, "leere Sitzungsliste – Cockpit zeigt nur grau")
+        ids = [s.get("id") for s in sitzungen]
+        self.assertEqual(len(ids), len(set(ids)), "Sitzungs-ids müssen eindeutig sein")
+
+    def test_pflichtfelder_je_eintrag(self):
+        for s in self.cfg.get("sitzungen") or []:
+            with self.subTest(sitzung=s.get("id")):
+                self.assertRegex(str(s.get("datum") or ""), r"^\d{4}-\d{2}-\d{2}$")
+                datetime.date.fromisoformat(str(s.get("datum")))
+                self.assertTrue(str(s.get("titel") or "").strip())
+                kz = s.get("kennzahlen") or {}
+                for feld in ("gepruefte_prs", "geschlossene_meldungen",
+                             "heilungen", "checks_gruen"):
+                    self.assertIsInstance(kz.get(feld), int, feld)
+                    self.assertGreaterEqual(kz.get(feld), 0, feld)
+                self.assertTrue(s.get("ergebnisse"), "ergebnisse nie leer")
+                self.assertTrue(s.get("quellen"), "quellen nie leer (Belegpflicht)")
+                for q in s.get("quellen"):
+                    self.assertTrue(str(q).strip())
+                for o in s.get("offen") or []:
+                    self.assertTrue(str(o).strip(), "leerer Restpunkt")
+
+    def test_bucket_spiegelt_die_bestandsdatei(self):
+        lvl, lines, sources = cockpit.bucket_sitzungen(self.cfg, cockpit.datetime.datetime.now(
+            cockpit.datetime.timezone.utc))
+        self.assertIn(lvl, ("gruen", "gelb", "grau"))
+        self.assertTrue(lines)
+        self.assertEqual(sources, ["data/sitzungs_kennzahlen.yaml"])
+        self.assertTrue(any("Sitzung" in x for x in lines))
+
+    def test_bucket_ohne_daten_ist_grau_nicht_rot(self):
+        lvl, _, _ = cockpit.bucket_sitzungen({}, NOW)
+        self.assertEqual(lvl, "grau")
+
+    def test_bucket_frisch_ist_gruen_und_zahlt_bilanz(self):
+        cfg = {"sitzungen": [{
+            "id": "2026-10-02-kurz", "datum": "2026-10-02", "titel": "Kurz",
+            "kennzahlen": {"gepruefte_prs": 1, "geschlossene_meldungen": 2,
+                           "heilungen": 3},
+            "quellen": ["PR #1"]}]}
+        lvl, lines, _ = cockpit.bucket_sitzungen(cfg, NOW)
+        self.assertEqual(lvl, "gruen")
+        self.assertTrue(any("1 PRs geprüft" in x for x in lines))
+        self.assertTrue(any("3 Heilungen" in x for x in lines))
+
+    def test_bucket_rueckstand_ist_gelb(self):
+        cfg = {"sitzungen": [{"id": "alt", "datum": "2026-07-01"}]}
+        lvl, lines, _ = cockpit.bucket_sitzungen(cfg, NOW)
+        self.assertEqual(lvl, "gelb")
+        self.assertTrue(any("Rückstand" in x for x in lines))
+
+
 class SelftestTest(unittest.TestCase):
     def test_eingebautes_selftest_ist_gruen(self):
         self.assertTrue(cockpit.selftest())

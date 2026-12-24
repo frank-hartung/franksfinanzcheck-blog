@@ -6,7 +6,7 @@ draft: true
 tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
-keywords: ["Urlaub sparen", "Campingplatz", "Campingurlaub 2026", "Campingurlaub"]
+keywords: ["Campingurlaub 2026", "Urlaub sparen", "Campingplatz", "Campingurlaub"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"
