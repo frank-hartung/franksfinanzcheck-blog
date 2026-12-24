@@ -64,7 +64,7 @@ faktenfrische_aliases:
   - "2026-11-17-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten"
 ---
 
-Gas Anbieter wechseln im Check: Die Jahresabrechnung liegt auf dem Küchentisch, daneben wird der Kaffee kalt. Auf dem Handy leuchtet ein Tarif mit dickem Bonus. Klingt gut. Aber bist du damit auch im zweiten Jahr noch günstig dran?
+Die Jahresabrechnung liegt auf dem Küchentisch, daneben wird der Kaffee kalt. Auf dem Handy leuchtet ein Gastarif mit dickem Bonus. Klingt gut. Aber bist du damit auch im zweiten Jahr noch günstig dran?
 
 Genau diese Frage entscheidet, ob sich der Wechsel lohnt. Der Preis im ersten Jahr kann glänzen und der im zweiten höher liegen als dein alter. Mit der letzten Rechnung und einer kleinen Tabelle erkennst du solche Angebote, bevor du unterschreibst.
 

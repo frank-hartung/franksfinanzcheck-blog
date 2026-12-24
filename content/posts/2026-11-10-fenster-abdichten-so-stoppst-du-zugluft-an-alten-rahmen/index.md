@@ -162,7 +162,7 @@ Achte darauf, wo das Wasser sitzt:
 
 Dieser Punkt ist wichtiger als jede Heizkostenrechnung. Manche Gasthermen, Kamine und Öfen holen sich die Luft zum Verbrennen aus dem Zimmer. Wird die Wohnung zu dicht, fehlt ihnen diese Luft. Dann können giftige Abgase in den Raum gelangen.
 
-Das [Umweltbundesamt](https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiges-heizen-schuetzt-das-klima-den-geldbeutel) rät deshalb, bei einer Gasetagenheizung vorher den Schornsteinfeger oder Heizungsbetrieb zu Fragen. Er kennt dein Gerät und sagt dir, wie viel du abdichten darfst.
+Das [Umweltbundesamt](https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiges-heizen-schuetzt-das-klima-den-geldbeutel) rät deshalb, bei einer Gasetagenheizung vorher den Schornsteinfeger oder Heizungsbetrieb zu fragen. Er kennt dein Gerät und sagt dir, wie viel du abdichten darfst.
 
 Bis dahin lässt du die Fenster in diesem Raum, wie sie sind. Ein Melder für Kohlenmonoxid ist in Wohnungen mit solchen Geräten ohnehin eine gute Idee.
 

@@ -292,6 +292,12 @@ C15_RE = re.compile(r"(?<![A-Za-zÀ-ÿ])(" + C15_PREPS + r") ([a-zäöüß]{3,})
 C15_STOP = {"du", "man", "wir", "ihr", "mir", "dir", "uns", "euch", "ihnen",
             "mehr", "wieder", "immer", "nur", "auch", "noch", "schon", "fast",
             "hinweg", "zusammen", "allein", "etwa", "so", "wie", "als"}
+# Nomen, die zugleich Infinitiv sind. Nach „zu“ ist das Verb der Normalfall
+# („den Schornsteinfeger zu fragen“), das Nomen nicht sicher erkennbar – C15
+# laesst sie dort stehen. Vorfall 24.12.2026: Aus „zu fragen“ wurde „zu Fragen“,
+# weil „fragen“ im Nomen-Kanon steht, aber nicht in VERBAL_NOUNS.
+C15_ZU_INFINITIV = {"antworten", "fallen", "fragen", "kosten", "regeln",
+                    "reisen", "schaden"}
 
 BRAND_RE = re.compile(r"(?<![A-Za-zÀ-ÿ0-9])("
                       + "|".join(map(re.escape, sorted(tc.BRANDS, key=len, reverse=True)))
@@ -770,7 +776,10 @@ C12_NOMINAL = {"zahlen", "nutzen", "sparen", "rechnen", "vergleichen", "teilen",
                # Nomen der -en-Klasse gehören hier hinein, nicht als Sonderfall
                # in den Aufrufer: die Liste wirkt für jede Ueberschrift und
                # jeden Titel, der diese Regeln durchlaeuft.
-               "posten"}
+               "posten",
+               # 24.12.2026 (Live-Befund): „Elf oder zwölf Raten“ wurde zu
+               # „zwölf raten“. In einem Finanzblog ist die Rate gemeint.
+               "raten"}
 
 
 def r_c12(text: str, hits: Sink, line: int, glue=None) -> str:
@@ -939,7 +948,7 @@ def r_c15(text: str, hits: Sink, line: int) -> str:
         ctx, word = m.group(1), m.group(2)
         if word in C15_STOP or protect(word):
             return m.group(0)
-        if ctx == "zu" and word in tc.VERBAL_NOUNS:
+        if ctx == "zu" and (word in tc.VERBAL_NOUNS or word in C15_ZU_INFINITIV):
             return m.group(0)
         if word not in tc.NOUNS:
             return m.group(0)
@@ -1657,6 +1666,10 @@ FIX_CASES = [
     ("Zahlungs-ZUSATZ-Risiko prüfen.", "Zahlungs-Zusatz-Risiko prüfen.", BODY_RULES, True, False),
     ("## 7. Den Stichtag Kennen und nutzen", "## 7. Den Stichtag kennen und nutzen", BODY_RULES, True, True),
     ("und evtl. sinkt dein bonus.", "Und evtl. sinkt dein Bonus.", BODY_RULES, False, False),
+    # Gegenprobe zu C15_ZU_INFINITIV: Nur „zu“ ist ausgenommen, und nur bei
+    # Woertern, die auch Verb sind.
+    ("Antworten auf fragen zum Tarif.", "Antworten auf Fragen zum Tarif.", BODY_RULES, True, False),
+    ("Alles zu zinsen und mehr.", "Alles zu Zinsen und mehr.", BODY_RULES, True, False),
     # SEO-Zone: nur Tippfehler, kein Umbauen
     ("DSL Vergleich: So sparst du 360 €", "DSL Vergleich: So sparst du 360 €", SEO_RULES, True, False),
     ("Fritzbox Rabatt für Neukunden", "FRITZ!Box Rabatt für Neukunden", SEO_RULES, True, False),
@@ -1690,6 +1703,10 @@ KEEP_CASES = [
     ("Wichtig: du zahlst nur 12 €.", BODY_RULES),
     ("**Eröffnung:** Du eröffnest dein neues Konto online.", BODY_RULES),
     ("Immer schön: Du bekommst 100 € zurück.", BODY_RULES),
+    # 24.12.2026 (Live-Befund): Nach „zu“ steht hier das Verb, nicht das Nomen.
+    ("Das Amt rät, vorher den Schornsteinfeger zu fragen.", BODY_RULES),
+    ("Wir speichern den Hash, um nicht doppelt zu antworten.", BODY_RULES),
+    ("Kleiner zu reisen ist planbarer.", BODY_RULES),
 ]
 
 
@@ -1770,6 +1787,8 @@ HEAD_KEEP = [
     # Der Fall bleibt ab jetzt im Schutz-Selbsttest – wer C12_NOMINAL oder die
     # Wortschatz-Lesarten anfasst, sieht die Regression sofort hier.
     ("Abos und Verträge: Der stille Posten im Haushaltsplan", SEO_RULES),
+    # 24.12.2026 (Live-Befund): „Raten“ ist hier die Rate, nicht das Verb.
+    ("### Elf oder zwölf Raten: Warum der Betrag täuscht", BODY_RULES),
     # Laenge und Unterstitel sind kein Strukturfehler – die alte Laengen-Heuristik
     # meldete genau diese sauberen Ueberschriften.
     ("## Die Psychologie des Wartens: Warum du nicht bis zum letzten Tag warten "

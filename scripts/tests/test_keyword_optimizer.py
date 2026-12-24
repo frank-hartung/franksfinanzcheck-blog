@@ -12,11 +12,18 @@ später. Diese Tests halten fest, was seitdem gilt:
   · die Heilung ist idempotent,
   · was nicht ins Fenster passt, wird nicht geschrieben.
 
+24.12.2026: Der Heiler setzte „{Keyword} im Check: " vor vier frisch redigierte
+Einstiege. Seitdem gilt zusätzlich: Der erste Absatz wird geprüft und gemeldet,
+aber nie umgeschrieben. Und das Kernwort zählt auch am Ende eines Kompositums
+(„Gaspreisgarantie" trägt „Preisgarantie").
+
 Aufruf: python3 -m unittest scripts.tests.test_keyword_optimizer
 """
 import os
 import sys
+import tempfile
 import unittest
+from pathlib import Path
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 
@@ -87,6 +94,101 @@ class Vorfall925(unittest.TestCase):
         geheilt = ko.heal_description(ohne_punkt, "Mesh-WLAN")
         self.assertTrue(geheilt.endswith("."))
         self.assertEqual(sl.befunde(geheilt), [])
+
+
+def _heile(inhalt, slug="2026-01-01-probe", laeufe=1):
+    """Heilung über den echten Dateiweg, in einer Kopie außerhalb des Repos."""
+    with tempfile.TemporaryDirectory() as tmp:
+        datei = Path(tmp) / slug / "index.md"
+        datei.parent.mkdir()
+        datei.write_text(inhalt, encoding="utf-8")
+        for _ in range(laeufe):
+            ko.heal_article_file(str(datei), include_drafts=True)
+        return datei.read_text(encoding="utf-8")
+
+
+def _erster_absatz(inhalt):
+    absaetze = ko.split_fm(inhalt)[1].lstrip("\n").split("\n\n")
+    index = ko.erster_para_index(absaetze)
+    return absaetze[index].strip() if index >= 0 else ""
+
+
+class EinstiegGehoertDerRedaktion(unittest.TestCase):
+    """24.12.2026: „Mietwagen buchen im Check: Der Flug ist gelandet …"."""
+
+    EINSTIEG = ("Der Flug ist gelandet, der Wagen bezahlt, und am Schalter heißt "
+                "es: „Ihre Karte geht leider nicht.“")
+    # Reale Kopfstruktur eines Reserve-Entwurfs (#614): Der erste Fließabsatz
+    # beginnt hinter dem 350-Zeichen-Fenster der Prüfung.
+    KOPF_614 = ("---\n\n"
+                "💡 **Schnell-Tipp von FranksFinanzcheck:** Die besten Tarife "
+                "findest du über unseren Partner-Vergleich: [**Jetzt Stromtarife vergleichen**]"
+                "(/go/strom/)\n_(Dieser Artikel enthält Affiliate-Links (Werbung). "
+                "Beim Abschluss über einen Link erhalten wir eine Provision – für "
+                "dich entstehen keine Mehrkosten.)_\n\n"
+                "## Einleitung – der Moment, der alles ändert\n\n")
+
+    def _artikel(self, kopf=""):
+        return ('---\ntitle: "Kaution am Schalter: Was wirklich zählt"\n'
+                'description: "So bereitest du die Abholung am Flughafen vor."\n'
+                'keywords: ["Mietwagen buchen"]\ndraft: false\n---\n\n'
+                f"{kopf}{self.EINSTIEG}\n\n## Fazit\n\nEnde.\n")
+
+    def test_einstieg_bleibt_woertlich_stehen(self):
+        for name, kopf in (("direkt", ""), ("hinter dem Fenster", self.KOPF_614)):
+            with self.subTest(lage=name):
+                geheilt = _heile(self._artikel(kopf), laeufe=3)
+                self.assertNotEqual(geheilt, self._artikel(kopf), "Probe wirkungslos")
+                self.assertEqual(_erster_absatz(geheilt), self.EINSTIEG)
+                self.assertNotIn("im Check:", geheilt)
+
+    def test_fehlendes_keyword_wird_weiter_gemeldet(self):
+        self.assertGreater(len(self.KOPF_614), 350)
+        artikel = {"file": "x.md", "path": None, "slug": "mietwagen-buchen",
+                   "title": "Mietwagen buchen", "description": "Mietwagen buchen",
+                   "keywords": ["Mietwagen buchen"]}
+        meldung = "Keyword nicht in: Erster Absatz"
+        ohne = dict(artikel, body=self.KOPF_614 + self.EINSTIEG)
+        self.assertIn(meldung, ko.check_article(ohne)["issues"])
+        # Gegenprobe #614: Steht es im ersten Fließabsatz, sieht die Prüfung es
+        # auch hinter dem Zeichenfenster.
+        mit = dict(artikel, body=self.KOPF_614
+                   + self.EINSTIEG.replace("Wagen", "Mietwagen"))
+        self.assertNotIn(meldung, ko.check_article(mit)["issues"])
+
+    def test_bestand_behaelt_seine_einstiege(self):
+        """Klassen-Wächter: gilt für jeden Artikel, nicht nur für die Probe."""
+        geprueft = 0
+        for artikel in ko.load_articles(include_drafts=True):
+            if not artikel["keywords"]:
+                continue
+            geprueft += 1
+            vorher = Path(artikel["path"]).read_text(encoding="utf-8")
+            nachher = _heile(vorher, slug=artikel["slug"])
+            self.assertEqual(_erster_absatz(nachher), _erster_absatz(vorher),
+                             f"Einstieg umgeschrieben: {artikel['file']}")
+        self.assertGreater(geprueft, 0, "kein Artikel gefunden – Test blind?")
+
+
+class KernwortImKompositum(unittest.TestCase):
+    DESCRIPTION = ("Gaspreisgarantie: Prüfe, welche Preisbestandteile dein Vertrag "
+                   "schützt. So ordnest du Preisänderungen, Fristen und "
+                   "Wechseloptionen je nach Tarif ein.")
+
+    def test_gaspreisgarantie_traegt_preisgarantie(self):
+        self.assertTrue(ko.hat_keyword(self.DESCRIPTION, "Preisgarantie Gas"))
+
+    def test_description_wird_nicht_verdoppelt(self):
+        inhalt = ('---\ntitle: "Preisgarantie Gas: So prüfst du das Schreiben"\n'
+                  f'description: "{self.DESCRIPTION}"\n'
+                  'keywords: ["Preisgarantie Gas"]\ndraft: false\n---\n\n'
+                  "Deine Preisgarantie für Gas läuft bald aus.\n\n"
+                  "## Preisgarantie prüfen\n\nLies den Vertrag.\n")
+        self.assertIn(f'description: "{self.DESCRIPTION}"', _heile(inhalt))
+
+    def test_kurzes_kernwort_trifft_nicht_zufaellig(self):
+        self.assertFalse(ko.hat_keyword("Weite Kreise im Garten.", "Reise buchen"))
+        self.assertFalse(ko.hat_keyword("Biogas kommt aus der Anlage nebenan.", "Gas wechseln"))
 
 
 class SelftTest(unittest.TestCase):

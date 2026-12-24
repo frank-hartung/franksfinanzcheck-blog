@@ -116,7 +116,7 @@ Was heißt das für zu hohe und zu niedrige Raten? Im selben Modell sieht es so 
 
 Das Guthaben ist dein Geld, es liegt nur beim Anbieter. Geht er pleite, bekommst du es womöglich nicht zurück. Ein zu hoher Abschlag ist deshalb kein gutes Sparschwein.
 
-### Elf oder zwölf raten: Warum der Betrag täuscht
+### Elf oder zwölf Raten: Warum der Betrag täuscht
 
 Zwei Angebote mit gleichen Jahreskosten können verschieden teuer aussehen. Bei elf Raten wären es in dieser Modellrechnung 1.464 € ÷ 11 = 133,09 € statt 122 €. Teurer ist der Tarif dadurch nicht, nur anders verteilt.
 

@@ -131,6 +131,19 @@ class ProtokollStrukturTest(unittest.TestCase):
         self.assertEqual(eintrag["antwort_sha256"], proto._sha("eine antwort"))
         self.assertNotIn("ein prompt", self.pfad.read_text(encoding="utf-8"))
 
+    def test_umleitung_wirkt_auch_nach_dem_import(self):
+        # 24.12.2026: Der Pfad wurde nur beim Import gelesen. Lud ein anderes
+        # Testmodul `proto` zuerst, schrieben alle folgenden in den echten Beleg.
+        umgelenkt = Path(self.tmp.name) / "umgelenkt.jsonl"
+        vorher = proto.PROTOKOLL.read_bytes()
+        with mock.patch.dict(os.environ, {"KI_ANGEBOTSPROTOKOLL": str(umgelenkt)}):
+            proto.protokolliere(zweck="text", provider="groq", modell="m",
+                                prompt="p", antwort="a")
+            self.assertEqual(len(proto.eintraege()), 1)
+            self.assertEqual(proto.pruefe()[0], [])
+        self.assertEqual(len(proto.eintraege(umgelenkt)), 1)
+        self.assertEqual(proto.PROTOKOLL.read_bytes(), vorher)
+
     def test_bytes_eingabe_wird_gehasht(self):
         # Transkription: die Eingabe sind Audiodaten, kein Text.
         ok = proto.protokolliere("transkription", "groq", "whisper-large-v3-turbo",
