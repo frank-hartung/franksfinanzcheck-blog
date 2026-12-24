@@ -2,21 +2,20 @@
   "target": 6,
   "ready": 0,
   "pool_size": 10,
-  "generated_at": "2026-12-24T11:17:07Z",
+  "generated_at": "2026-12-24T15:54:05Z",
   "candidates": [
     {
       "slug": "2026-12-24-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "ready": false,
-      "sha256": "17eacac09de22ded3e55b54586a28ebe23e1015e200f9c1d48901a59abfa07bd",
+      "sha256": "8d5f68b54c115bd6e79cce4afae3df4e2a69117844acb85671cb65422a9e5bd7",
       "flesch": 61.5,
-      "measured_at": "2026-12-24T11:15:56Z",
-      "reason": "Faktenfrische nicht bestanden: 7319cccb400692623b60 (luecke): Preis‑Trend‑Behauptung ohne belegbare Quelle",
+      "measured_at": "2026-12-24T15:51:19Z",
+      "reason": "Textverständnis-Gate nicht bestanden: R17-KEYWORD-DOPPEL: Verb „vergleichen“ steht zweimal im selben Satz: „Wer jetzt seine Kosten prüfen möchte, kann hier direkt vergleichen: Reiseangebote vergleichen.“ – Keyword in eine fertige Satzschabl",
       "details": [
-        "🛑 2026-12-24-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
-        "Faktenfrische nicht bestanden: 7319cccb400692623b60 (luecke): Preis‑Trend‑Behauptung ohne belegbare Quelle",
+        "🛑 2026-12-24-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
         "Textverständnis-Gate nicht bestanden: R17-KEYWORD-DOPPEL: Verb „vergleichen“ steht zweimal im selben Satz: „Wer jetzt seine Kosten prüfen möchte, kann hier direkt vergleichen: Reiseangebote vergleichen.“ – Keyword in eine fertige Satzschablone gestanzt, bitte neu formulieren",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
-        "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
+        "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
       ],
       "score": 0.976,
       "parts": {
@@ -32,9 +31,9 @@
     {
       "slug": "2026-12-24-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "ready": false,
-      "sha256": "8bd06e9c3841eb616bc95848c28604fae706bdad2a37c2f03617f6109c33fb48",
+      "sha256": "995b2eb8b1d254987b8c439b5a8e48f8063a0d635634bd43fb0f1af4ee31e964",
       "flesch": 60.2,
-      "measured_at": "2026-12-24T11:16:27Z",
+      "measured_at": "2026-12-24T15:52:12Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-24-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -56,9 +55,9 @@
     {
       "slug": "2026-12-24-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
       "ready": false,
-      "sha256": "2851f78dea3c2938ae7d3d29b427f0b4b1c23d2aa1b47efb1003d42b1076ed12",
+      "sha256": "c2839b2945288e903d5cfd9649aa29e0cb6a145728b9a32b3a9708914b233e8d",
       "flesch": 61.5,
-      "measured_at": "2026-12-24T11:16:29Z",
+      "measured_at": "2026-12-24T15:52:15Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1175 Wörter / 8697 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1175 Wörter / 8697 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -77,9 +76,9 @@
     {
       "slug": "2026-12-24-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
       "ready": false,
-      "sha256": "7ed6c1fd5c663e1938b54f4ff18c2f78fd6b3aa702c686747583faefebabc10f",
+      "sha256": "24383d9b64238e7f5c950d74da28c6eae33c0baf580c2dd5f8dcecd107ed2670",
       "flesch": 66.5,
-      "measured_at": "2026-12-24T11:16:57Z",
+      "measured_at": "2026-12-24T15:53:04Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
         "🛑 2026-12-24-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
@@ -100,9 +99,9 @@
     {
       "slug": "2026-12-24-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "ready": false,
-      "sha256": "4e57e0cd3d271d8eb14906d71f6432cc6f0115245e1bf145dff7ce90707c05b5",
+      "sha256": "ef79b51eefa9d818274580f9f981302de6f733eeeddc2958fd6646b346b3299e",
       "flesch": 60.7,
-      "measured_at": "2026-12-24T11:16:59Z",
+      "measured_at": "2026-12-24T15:53:08Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 835 Wörter / 6048 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 835 Wörter / 6048 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -121,12 +120,14 @@
     {
       "slug": "2026-12-24-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
       "ready": false,
-      "sha256": "c6337158890acbe3677c38fb6bd4e840092a727b0554842e16f33bf5ea24291f",
+      "sha256": "a085ff823d8b62fb7ca6c3add63e6ccff2b2d6ffb7444f66a79899b1fdbd067b",
       "flesch": 61.1,
-      "measured_at": "2026-12-24T11:17:01Z",
-      "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild.",
+      "measured_at": "2026-12-24T15:53:56Z",
+      "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
-        "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild."
+        "🛑 2026-12-24-stromspar-apps-so-findest-du-stromfresser-im-haushalt: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
+        "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
+        "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
       ],
       "score": 0.952,
       "parts": {
@@ -142,9 +143,9 @@
     {
       "slug": "2026-12-24-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
       "ready": false,
-      "sha256": "b66a3a6d5c5638149b6513af0d4045f0ece1612dab95aad78e2e01845d5ab14e",
+      "sha256": "05fd42f34cabf0a2bdb341200c5dc6c4b89805762b344088ead5711374398434",
       "flesch": 62.9,
-      "measured_at": "2026-12-24T11:17:03Z",
+      "measured_at": "2026-12-24T15:53:58Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
@@ -164,9 +165,9 @@
     {
       "slug": "2026-12-24-waeschetrockner-kosten-im-vergleich",
       "ready": false,
-      "sha256": "f6f8aba4414c5c986cb0fd265510c862aedff17e2ae3f31a03a7cb4465dc9c5c",
+      "sha256": "7b7fcdd67b0ad55e9909456ad74a30cfaf33a3630300b1017946d8e830618c6d",
       "flesch": 62.0,
-      "measured_at": "2026-12-24T11:17:04Z",
+      "measured_at": "2026-12-24T15:54:01Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
@@ -186,9 +187,9 @@
     {
       "slug": "2026-12-24-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
       "ready": false,
-      "sha256": "bc13c3f8b7488aa034a5778303d74c221baeadada42afba2e87b5d40b147f6d8",
+      "sha256": "858f38af680cbac73541b1620171dae052c035a49f2f81ce76eccfd77051f31b",
       "flesch": 64.2,
-      "measured_at": "2026-12-24T11:17:06Z",
+      "measured_at": "2026-12-24T15:54:03Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 6 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Ein durchschnittlicher Einpersonenhaushalt nutzt rund 120 Liter pro Tag – das entspricht etwa 44 m³ im Jahr.",
       "details": [
         "RS5: 6 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Ein durchschnittlicher Einpersonenhaushalt nutzt rund 120 Liter pro Tag – das entspricht etwa 44 m³ im Jahr.",
@@ -208,9 +209,9 @@
     {
       "slug": "2026-12-24-wlan-verbessern-verstaerker-oder-mesh-was-passt",
       "ready": false,
-      "sha256": "f8c56ee8b51eadc4ef8781f56825bba82ad101dfe0a37851f6bb771638c41cc7",
+      "sha256": "0faa2201cf85e1ba138acd22e2ee39ab9dfb5877e070fecc1b856106924d43c7",
       "flesch": 62.5,
-      "measured_at": "2026-12-24T11:17:07Z",
+      "measured_at": "2026-12-24T15:54:05Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 956 Wörter / 6977 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 956 Wörter / 6977 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -228,8 +229,24 @@
     }
   ],
   "measurement": {
-    "kind": "full",
-    "run_id": "51568408245",
+    "kind": "partial",
+    "run_id": "51618344454",
     "run_attempt": "1"
+  },
+  "recert": {
+    "at": "2026-12-24T15:54:05Z",
+    "renewed": [
+      "2026-12-24-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+      "2026-12-24-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "2026-12-24-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
+      "2026-12-24-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
+      "2026-12-24-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "2026-12-24-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
+      "2026-12-24-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
+      "2026-12-24-waeschetrockner-kosten-im-vergleich",
+      "2026-12-24-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+      "2026-12-24-wlan-verbessern-verstaerker-oder-mesh-was-passt"
+    ],
+    "tool": "scripts/reserve_recert.py"
   }
 }
