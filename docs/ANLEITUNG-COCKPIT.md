@@ -4,7 +4,7 @@
 > `*-STATUS.md`/`*-REPORT.md` gegönnt – über 70 Dateien im Projekt-Root.
 > Richtig und wichtig für Nachvollziehbarkeit, aber niemand liest morgens
 > 70 Dateien, um eine Frage zu beantworten: **„Brennt irgendwo was?“**
-> `COCKPIT.md` beantwortet genau diese Frage: sechs Bereiche, je eine Ampel,
+> `COCKPIT.md` beantwortet genau diese Frage: sieben Bereiche, je eine Ampel,
 > ein Satz Begründung, ein Link zur Tiefe, wenn's brennt.
 >
 > **Dein Aufwand: eine Gewohnheit.** Morgens (oder abends) eine Datei öffnen:
@@ -20,7 +20,7 @@
 
 `scripts/cockpit.py` **misst nichts neu** und **ruft kein Netz auf**. Es liest
 ausschließlich Dateien, die andere Wachen im Repo bereits schreiben, und
-fasst sie zu sechs Bereichen zusammen:
+fasst sie zu sieben Bereichen zusammen:
 
 | Bereich | Liest aus | Worum geht's |
 |---|---|---|
@@ -30,6 +30,15 @@ fasst sie zu sechs Bereichen zusammen:
 | **Secrets & Zugänge** | `data/governance_status.json` (Secrets), `data/secrets_state.json` | Welche API-Zugänge sind live geprüft, welche abgelehnt/tot? |
 | **Social-Automation** | `data/social/state.yaml`, `data/social/channels.yaml`, `data/secrets_state.json` | Wie viele der 10 Kanäle sind live vs. Standby vs. tot, wann der letzte erfolgreiche Post? |
 | **Newsletter** | `data/newsletter_journal.jsonl`, `data/newsletter_state.json` | Ist zuletzt echt (nicht nur Test) versendet worden, wie groß ist der Rückstand? |
+| **Sitzungen & Key Results** | `data/sitzungs_kennzahlen.yaml` | Was wurde je Operator-Sitzung nachweisbar erreicht (geprüfte PRs, geschlossene Meldungen, Heilungen, Laufzeiten) – und was liegt offen? |
+
+**Pflege der Sitzungs-Key-Results:** Am Ende einer Operator-Sitzung hängt
+die Sitzung selbst einen Eintrag an `data/sitzungs_kennzahlen.yaml` an
+(Journal-Logik: anhängen, nie umschreiben; `quellen` sind Belegpflicht).
+Pflichtfelder und Bestand prüft `scripts/tests/test_cockpit.py`
+(Klasse `TestSitzungsKennzahlen`), der Spiegel läuft mit dem täglichen
+Cockpit-Lauf. Ohne Eintrag zeigt der Bereich ⚪ „keine Daten“ – kein
+Fehler, sondern fehlende Pflege; älter als 30 Tage wird er gelb.
 
 **Ampel-Bedeutung (überall gleich):**
 
@@ -61,7 +70,7 @@ wichtigsten Tages-Erzeuger schon gelaufen sind), zusätzlich manuell startbar
   unten auf seine Quellen, damit du bei Rot/Gelb direkt weiterklicken kannst,
   statt zu raten.
 - **Keine Fein-Granularität.** Dutzende Einzelprüfungen aus
-  `data/governance_status.json` (z. B. 16 einzelne „steps“) werden zu sechs
+  `data/governance_status.json` (z. B. 16 einzelne „steps“) werden zu sieben
   Bereichen zusammengefasst. Wer die Einzelheit braucht, öffnet die
   Quelldatei – das Cockpit ist der Index, nicht das Archiv.
 

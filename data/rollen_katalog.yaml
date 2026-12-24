@@ -66,7 +66,8 @@ cluster:
     entscheidung: >-
       Sieben Rollen entlang des Vertragslebens: Tarifstatus klären, Tarifwahl
       rechnen, Herkunft prüfen, auf Erhöhung reagieren, Wechsel vorbereiten,
-      Zählerstand als Nachweis, Preisgarantie prüfen. Wer diese sieben trennt,
+      Zählerstand als Nachweis, Preisgarantie prüfen – und als achte der
+      Wechselzeitpunkt vor der Heizperiode. Wer diese acht trennt,
       kann später jede Werbefläche genau einer Absicht zuordnen.
     beitraege:
       - slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
@@ -83,6 +84,8 @@ cluster:
         rolle: "Nachweis: Zählerstand ablesen, melden, Schätzwerte vermeiden"
       - slug: 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife
         rolle: "Preisgarantie: Laufzeit und eingeschlossene Bestandteile prüfen"
+      - slug: 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober
+        rolle: "Wechselzeitpunkt: Gastarif-Check vor Beginn der Heizperiode"
 
   - id: K10-gebaeude-und-geraete
     pillar: strom-sparen

@@ -45,7 +45,15 @@ budget:
   # `max_artikel_pro_lauf`-Zeile doppelt in der Datei (Rest eines
   # Heil-Laufs, #1021). PyYAML nimmt still den letzten Wert – der
   # Artefakt-Wächter hat den Doppel-Schlüssel gefunden.
-  max_artikel_pro_lauf: 14      # Sockel = Untergrenze; Automatik hebt bis zum Limit
+  max_artikel_pro_lauf: 21      # Sockel = Untergrenze; Automatik hebt bis zum Limit
+  # NACHMESSUNG 23.12.2026 (180 Artikel, Freigabe-21): Die Reserve-Füllung
+  # (176 -> 180 seit der Kalibrierung vom 21.12.) verdichtete die Fristen,
+  # sodass Sockel 14 beim 7-Tage-Ausfall ab Tag 3 sechsundzwanzig zusätzliche
+  # Lücken erzeugte (sechs ohne Ausfall); gemessene Untergrenzen: 14 -> 26,
+  # 16 -> 18, 18 -> 10, 20 -> 2, 21 -> 0 Lücken. Sockel 21 hält die Starts
+  # 3/10/20 auf dem jeweiligen No-Ausfall-Bestand. Der Realbetrieb war
+  # zeitgleich grün (Deckung 322 %, kein Prüftermin reißt bis 2027-04-22);
+  # Fachintervalle unverändert. Messung: test_faktenfrische_kapazitaet.py.
   # NACHMESSUNG 21.12.2026 (176 Artikel): Sockel 13 erzeugte beim
   # 7-Tage-Ausfall ab Tag 3 eine zusätzliche YMYL-Fristlücke (1 statt 0
   # ohne Ausfall); Sockel 14 hält die Simulation für Starttage 3/10/20
