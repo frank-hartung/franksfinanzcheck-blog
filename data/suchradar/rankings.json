@@ -1,18 +1,18 @@
 {
- "stand": "2026-12-23T14:51:22.943947+02:00",
+ "stand": "2026-12-24T14:57:14.013355+02:00",
  "rankings": [
   {
-   "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
+   "anfrage": "FranksFinanzcheck",
+   "eigener_rang": 1,
    "vorher": 0,
    "delta": 0,
    "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
+   "url": "https://franksfinanzcheck.de/ueber/",
+   "quelle": "searxng",
+   "sichtbar": true
   },
   {
-   "anfrage": "Energiekosten senken",
+   "anfrage": "DSL Anbieter Vergleich",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -43,6 +43,16 @@
   },
   {
    "anfrage": "Entwicklung",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Essensplan Woche",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -132,6 +142,16 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Fenster abdichten",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
@@ -139,16 +159,6 @@
    "titel": "",
    "url": "",
    "quelle": "searxng",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "FranksFinanzcheck",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
    "sichtbar": false
   },
   {

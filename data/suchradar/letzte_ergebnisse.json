@@ -1,26 +1,26 @@
 {
- "zeitstempel": "2026-12-23T14:51:22.943947+02:00",
+ "zeitstempel": "2026-12-24T14:57:14.013355+02:00",
  "eigene_domaene": "franksfinanzcheck.de",
  "anfragen_geplant": 25,
  "zaehlung": {
-  "ok": 21,
+  "ok": 22,
   "cache": 0,
-  "fehler": 4,
+  "fehler": 3,
   "uebersprungen": 0
  },
- "treffer_gesamt": 172,
- "treffer_organisch": 10,
+ "treffer_gesamt": 181,
+ "treffer_organisch": 20,
  "datenqualitaet": {
-  "anfragen_erfolgreich": 21,
-  "anfragen_organisch": 1,
+  "anfragen_erfolgreich": 22,
+  "anfragen_organisch": 2,
   "anfragen_rueckfall": 20,
-  "treffer_gesamt": 172,
-  "treffer_organisch": 10,
-  "treffer_rueckfall": 162,
-  "rueckfall_anteil": 0.942,
+  "treffer_gesamt": 181,
+  "treffer_organisch": 20,
+  "treffer_rueckfall": 161,
+  "rueckfall_anteil": 0.89,
   "anbieter": {
    "wikipedia": 20,
-   "searxng": 1
+   "searxng": 2
   },
   "aussagekraft": "eingeschraenkt"
  },
@@ -34,27 +34,23 @@
    "fehler": "Kein Anbieter lieferte Treffer für 'Gaskosten senken': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: keine Treffer | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Treffer (Blockade oder  Markup-Änderung?) | mojeek: Mojeek: robots.txt verbietet /search | wikipedia: keine Treffer"
   },
   {
-   "anfrage": "Essensplan Woche",
-   "fehler": "Kein Anbieter lieferte Treffer für 'Essensplan Woche': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: keine Treffer | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Treffer (Blockade oder  Markup-Änderung?) | mojeek: Mojeek: robots.txt verbietet /search | wikipedia: keine Treffer"
-  },
-  {
    "anfrage": "Familienreiseschutz",
    "fehler": "Kein Anbieter lieferte Treffer für 'Familienreiseschutz': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: keine Treffer | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Treffer (Blockade oder  Markup-Änderung?) | mojeek: Mojeek: robots.txt verbietet /search | wikipedia: keine Treffer"
   }
  ],
  "rang": [
   {
-   "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
+   "anfrage": "FranksFinanzcheck",
+   "eigener_rang": 1,
    "vorher": 0,
    "delta": 0,
    "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
+   "url": "https://franksfinanzcheck.de/ueber/",
+   "quelle": "searxng",
+   "sichtbar": true
   },
   {
-   "anfrage": "Energiekosten senken",
+   "anfrage": "DSL Anbieter Vergleich",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -85,6 +81,16 @@
   },
   {
    "anfrage": "Entwicklung",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Essensplan Woche",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -174,6 +180,16 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Fenster abdichten",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
@@ -181,16 +197,6 @@
    "titel": "",
    "url": "",
    "quelle": "searxng",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "FranksFinanzcheck",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
    "sichtbar": false
   },
   {
@@ -257,6 +263,16 @@
  "wettbewerb": {
   "domaenen": [
    {
+    "domaene": "franksfinanzcheck.de",
+    "treffer": 5,
+    "top3": 3,
+    "bester_rang": 1,
+    "durchschnitts_rang": 4.0,
+    "anfragen": [
+     "FranksFinanzcheck"
+    ]
+   },
+   {
     "domaene": "ing.de",
     "treffer": 1,
     "top3": 1,
@@ -297,13 +313,33 @@
     ]
    },
    {
-    "domaene": "sparkasse.de",
+    "domaene": "lswf.de",
+    "treffer": 1,
+    "top3": 0,
+    "bester_rang": 5,
+    "durchschnitts_rang": 5.0,
+    "anfragen": [
+     "FranksFinanzcheck"
+    ]
+   },
+   {
+    "domaene": "meetadam.io",
     "treffer": 1,
     "top3": 0,
     "bester_rang": 5,
     "durchschnitts_rang": 5.0,
     "anfragen": [
      "Fixkosten senken"
+    ]
+   },
+   {
+    "domaene": "kfw.de",
+    "treffer": 1,
+    "top3": 0,
+    "bester_rang": 6,
+    "durchschnitts_rang": 6.0,
+    "anfragen": [
+     "FranksFinanzcheck"
     ]
    },
    {
@@ -317,13 +353,33 @@
     ]
    },
    {
-    "domaene": "fonio.ai",
+    "domaene": "durchblicker.at",
     "treffer": 1,
     "top3": 0,
     "bester_rang": 7,
     "durchschnitts_rang": 7.0,
     "anfragen": [
      "Fixkosten senken"
+    ]
+   },
+   {
+    "domaene": "xing.com",
+    "treffer": 1,
+    "top3": 0,
+    "bester_rang": 7,
+    "durchschnitts_rang": 7.0,
+    "anfragen": [
+     "FranksFinanzcheck"
+    ]
+   },
+   {
+    "domaene": "frankohlsen.de",
+    "treffer": 1,
+    "top3": 0,
+    "bester_rang": 8,
+    "durchschnitts_rang": 8.0,
+    "anfragen": [
+     "FranksFinanzcheck"
     ]
    },
    {
@@ -337,7 +393,7 @@
     ]
    },
    {
-    "domaene": "meetadam.io",
+    "domaene": "check24.at",
     "treffer": 1,
     "top3": 0,
     "bester_rang": 9,
@@ -347,21 +403,21 @@
     ]
    },
    {
-    "domaene": "verivox.de",
+    "domaene": "nadeko.net",
     "treffer": 1,
     "top3": 0,
-    "bester_rang": 10,
-    "durchschnitts_rang": 10.0,
+    "bester_rang": 9,
+    "durchschnitts_rang": 9.0,
     "anfragen": [
-     "Fixkosten senken"
+     "FranksFinanzcheck"
     ]
    }
   ],
-  "domaenen_gesamt": 10,
+  "domaenen_gesamt": 16,
   "merkmale": {}
  },
  "quota": {
-  "searxng": 1,
+  "searxng": 2,
   "wikipedia": 20
  }
 }
