@@ -2,12 +2,12 @@
 
 _Stand 2026-12-24 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**642 offene Befunde auf 117 Seiten · davon 49 Live-Seiten mit 183 Befunden · ältester 55 Tage · Frist 14 Tage.**
+**640 offene Befunde auf 115 Seiten · davon 49 Live-Seiten mit 183 Befunden · ältester 55 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 642 |
-| Seiten betroffen | 117 (davon live: 49) |
+| Offene Befunde | 640 |
+| Seiten betroffen | 115 (davon live: 49) |
 | Text seit dem Befund geändert | 319 |
 | Altbestand ohne Fassungs-Hash | 15 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
@@ -35,7 +35,7 @@ _Stand 2026-12-24 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 334 von 642 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 334 von 640 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -2471,30 +2471,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 42aee0060300fc8df12
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4cd90a3943a70a6c0d8f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6da45c23f2e71506a543 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b191d9b91f3c743dd53a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-24-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus` · nicht im Live-Bestand · 1 Befund(e)
-
-Seite: `2026-12-24-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `4ce0e43ce2d0dba38a01` | praezision | 0 T | Text unverändert seit dem Befund | Der Artikel behauptet, dass Glasfaser das Nonplusultra für das Homeoffice ist, obwohl die Quelle zeigt, dass nur ein Drittel der Haushalte in Baden‑Württemberg Glasfaser bis ins Gebäude nutzen und damit die Aussage über die generelle Überlegenheit übertrieben ist. | [Quelle](https://www.heise.de/news/Glasfaserausbau-Der-Suedwesten-hinkt-hinterher-11570169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4ce0e43ce2d0dba38a01 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-24-kreditkarte-ohne-fremdwaehrungsgebuehr-2026` · nicht im Live-Bestand · 1 Befund(e)
-
-Seite: `2026-12-24-kreditkarte-ohne-fremdwaehrungsgebuehr-2026`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `779e12e6a9dc20a09ce5` | veraltet | 0 T | Text unverändert seit dem Befund | Manche Anbieter berechnen Zinsen von 1 % bis 2 % auf offene Beträge – das ist ein Rechenbeispiel. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 779e12e6a9dc20a09ce5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-09-wlan-verbessern-mesh-system-oder-repeater-im-check` · nicht im Live-Bestand · 3 Befund(e)
