@@ -14,7 +14,7 @@ keywords: ["Gasabschlag berechnen", "Gas Abschlag senken", "Heizsaison vorbereit
 keywords_fokus: ["Gasabschlag berechnen"]
 pinwand: "Strom & Gas sparen | Tarife clever wechseln"
 pin_title: "Gasabschlag berechnen: So prüfst du den monatlichen Betrag"
-pin_description: "*Werbung | Passt dein Gasabschlag? Nimm Jahresverbrauch, Arbeitspreis und Grundpreis und teile durch die Zahl der Abschläge. Mit Beispielrechnung siehst du, ob dir eine Nachzahlung droht oder ob du zu viel vorstreckst."
+pin_description: "*Werbung | Gasabschlag berechnen: Nutze Jahresverbrauch, Arbeitspreis und Grundpreis. Teile die Jahreskosten durch die vereinbarte Zahl der Abschläge. Mehr Spartipps auf FranksFinanzcheck! #gasabschlag #berechnen #gas"
 ai_generated: true
 ai_provider: "Content-Engine v2"
 engine_level: "profi"

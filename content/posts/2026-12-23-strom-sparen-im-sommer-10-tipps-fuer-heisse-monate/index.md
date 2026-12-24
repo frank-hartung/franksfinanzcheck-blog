@@ -32,6 +32,8 @@ faktencheck: 2026-12-23
 
 Der Sommer ist da, die Sonne brennt und die Klimaanlage läuft auf Hochtouren. Viele Haushalte merken erst, wenn die Stromrechnung im Herbst eintrifft, wie hoch die Kosten im heißen Quartal waren. Du willst jetzt wissen, welche Maßnahmen sofort wirken und wie du die Energiekosten nachhaltig senken kannst – ohne teure Geräte zu kaufen oder auf Komfort zu verzichten.
 
+**Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+
 ## Warum im Sommer der Stromverbrauch steigt
 
 Im Sommer steigt der Stromverbrauch vor allem durch Kühlung, Beleuchtung und vermehrte Nutzung von Haushaltsgeräten.  

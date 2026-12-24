@@ -12,7 +12,7 @@ tags: ["Heizkosten senken", "Gastarif wechseln"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Wärmepumpe vs. Gasheizung 2026", "Wärmepumpe", "Gasheizung", "Heizung Vergleich", "Wärmepumpe Förderung", "Heizkosten senken"]
+keywords: ["Wärmepumpe vs. Gasheizung 2026", "Wärmepumpe", "Gasheizung", "Heizung Vergleich", "Wärmepumpe Förderung", "Heizkosten senken", "entscheidest", "Gaspreisgarantie"]
 pin_title: "Wärmepumpe vs. Gasheizung 2026: So entscheidest du richtig"
 pin_description: "*Werbung | Wärmepumpe oder Gasheizung? Drei Punkte entscheiden: Vorlauftemperatur, Förderung und Energiepreise. Mit einfachem Test für zu Hause, Fördertabelle und Modellrechnung über 20 Jahre. So legst du beide Angebote fair nebeneinander."
 ai_generated: true

@@ -23,7 +23,7 @@ cover:
 kurzantwort: "Ein DSL-Wechselbonus lohnt sich nur, wenn der Gesamtpreis stimmt. Zähl Grundgebühr, Anschluss und Router über die ganze Laufzeit zusammen, zieh den Bonus ab und teile durch die Monate. Rechne auch einmal ohne Bonus, damit ein verpasster Antrag keine böse Überraschung wird."
 
 social_posted: true
-keywords: ["DSL-Wechselbonus sichern", "DSL-Wechselbonus", "Internetvertrag wechseln", "DSL-Vergleich", "Cashback DSL", "günstiges Internet"]
+keywords: ["DSL-Wechselbonus sichern", "DSL-Wechselbonus", "Internetvertrag wechseln", "DSL-Vergleich", "Cashback DSL", "günstiges Internet", "DSL Wechselbonus sichern"]
 pin_title: "DSL-Wechselbonus: So erkennst du den besseren Tarif"
 pin_description: "*Werbung | Der höchste DSL-Bonus gehört nicht immer zum besten Tarif. Rechne Grundgebühr, Anschluss und Router über die ganze Laufzeit zusammen und zieh erst dann den Bonus ab. Mit Beispiel, Rechner und Checkliste für den Bonusantrag."
 pinwand: "Internet & DSL | WLAN-Tipps & Tarife"
