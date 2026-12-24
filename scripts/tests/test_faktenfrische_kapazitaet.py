@@ -1299,10 +1299,11 @@ class AusfallToleranzTest(unittest.TestCase):
 
     Ausfalltoleranz 7 Tage. Die Messung startet am letzten Faktencheck im
     Bestand. Bereits vorher entstandene Fristlücken zählen nicht als Folge
-    eines späteren Ausfalls. Bei 180 Artikeln und dem Bestand vom 23.12.2026
-    ist Sockel 21 die kleinste getestete Untergrenze ohne zusätzliche Verletzung
-    an den Starttagen 3, 10 und 20 (Freigabe-21; Kalibrierung vom 21.12. mit
-    Sockel 14 und 176 Artikeln ist von der Reserve-Füllung überholt worden).
+    eines späteren Ausfalls. Bei 180 Artikeln und dem Bestand vom 24.12.2026
+    ist Sockel 22 die kleinste getestete Untergrenze ohne zusätzliche Verletzung
+    an den Starttagen 3, 10 und 20 (Freigabe-22; die Kalibrierungen vom
+    21.12. mit Sockel 14 und vom 23.12. mit Sockel 21 sind von der
+    Re-Queue-Verdichtung vom 24.12. überholt worden).
     Die reale Providerverfügbarkeit ist damit
     nicht nachgewiesen.
     Fachintervalle bleiben unverändert. Gemessen wird mit der ECHTEN Automatik
@@ -1361,10 +1362,10 @@ class AusfallToleranzTest(unittest.TestCase):
                     verletzt += 1
         return verletzt
 
-    def test_sieben_tage_ausfall_erzeugt_mit_sockel_21_keine_zusaetzlichen_luecken(self):
+    def test_sieben_tage_ausfall_erzeugt_mit_sockel_22_keine_zusaetzlichen_luecken(self):
         cfg = ff.lade_config()
-        self.assertEqual(int(cfg["budget"]["max_artikel_pro_lauf"]), 21,
-                         "Gemessene Betriebsuntergrenze: Sockel 21 (180 Artikel)")
+        self.assertEqual(int(cfg["budget"]["max_artikel_pro_lauf"]), 22,
+                         "Gemessene Betriebsuntergrenze: Sockel 22 (180 Artikel)")
         self.assertEqual(int(cfg["planung"]["vorlauf_tage"]), 14,
                          "Der Vorlauf trägt die 7-Tage-Toleranz")
         for start in (3, 10, 20):

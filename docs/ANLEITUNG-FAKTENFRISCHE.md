@@ -310,6 +310,14 @@ Die Zusage lautet „keine zusätzlichen Lücken durch den simulierten Ausfall�
 die reale Providerverfügbarkeit ist damit nicht bewiesen. Fachintervalle und
 Nachholfristen bleiben unverändert.
 
+**Nachmessung 24.12.2026 (180 Artikel, Freigabe-22):** Re-Queue der
+Endredaktion und die neuen Beiträge vom 24.12. verdichteten die Fristen
+erneut; Sockel 21 erzeugte beim 7-Tage-Ausfall ab Tag 3 drei zusätzliche
+Fristlücken (null ohne Ausfall; Starts 10/20 unberührt). Sockel 22 ist die
+kleinste gemessene Untergrenze mit null Zusatzverletzungen auf allen
+Starttagen (3, 10, 20); 23–26 ebenso. Freigabe des Betriebers im
+Arena-Dialog; Fachintervalle und Nachholfristen bleiben unverändert.
+
 **Nachmessung 23.12.2026 (180 Artikel, Freigabe-21):** Die Reserve-Füllung
 (176 → 180 Artikel) verdichtete die Fristen; Sockel 14 erzeugte beim
 7-Tage-Ausfall ab Tag 3 sechsundzwanzig zusätzliche Lücken (sechs ohne
