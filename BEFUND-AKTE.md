@@ -1781,9 +1781,9 @@ Seite: `2026-12-18-finanzielle-freiheit`
 | `ed934c3319467b6b5055` | luecke | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Empfehlung, ein Tagesgeldkonto sei die ideale Wahl. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468) |
 | `1a911dc39982341fd624` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Prognose zu attraktiven Bankkonditionen 2026 ohne belegbare Quelle. | [Quelle](https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410) |
 | `6ac0d7bd2b16ea6de598` | praezision | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung, dass Automatisierung der wichtigste Hebel sei, ohne Nachweis | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132) |
-| `13d78daa1618320921dc` | luecke | 1 T | Text unverändert seit dem Befund | Achte bei der Wahl des Kontos auf die Einlagensicherung. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
-| `5a122882f5ccfc4178c7` | luecke | 1 T | Text unverändert seit dem Befund | Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `8856161b7cfa1ccdc727` | luecke | 1 T | Text unverändert seit dem Befund | Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel. | [Quelle](https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410) |
+| `13d78daa1618320921dc` | luecke | 0 T | Text unverändert seit dem Befund | Achte bei der Wahl des Kontos auf die Einlagensicherung. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
+| `5a122882f5ccfc4178c7` | luecke | 0 T | Text unverändert seit dem Befund | Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
+| `8856161b7cfa1ccdc727` | luecke | 0 T | Text unverändert seit dem Befund | Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel. | [Quelle](https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cbd93fd6504f85007c4d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1827,10 +1827,10 @@ Seite: `2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub`
 | `8037077888526a1d84dd` | luecke | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die genannten Ersparnisse beim Stromwechsel (100-200 €) sind Marktdaten ohne konkrete Quellenbasis; die verlinkte Übersichtsseite der Verbraucherzentrale enthält diese Werte nicht. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `b37234f9a6fba0361e3f` | praezision | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Empfehlung zum Preisvergleich greift zu kurz, da insbesondere bei Bahnpreisen die Gestaltung laut vzbv-Untersuchung intransparent ist und Werbepreise oft nicht der Realität entsprechen. | – |
 | `d391d5c68adb16ca27e2` | luecke | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Ratgeber vernachlässigt rechtliche Risiken bei der Reiseplanung; laut OLG Rostock sind Klauseln zur Abwälzung von Quarantänekosten (z. B. bei Kreuzfahrten) unwirksam. | – |
-| `468e4a2c9e03138e6e8b` | luecke | 1 T | Text unverändert seit dem Befund | Kleine Beträge summieren sich über das Jahr auf beachtliche Beträge (Modellrechnung). | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `7125e291283b29da3d8f` | luecke | 1 T | Text unverändert seit dem Befund | Bei einem Einkaufswert von 200 € und einer Rate von 5 % erhältst du 10 € zurück (Modellrechnung). | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `833a6ee405e04519c4cc` | luecke | 1 T | Text unverändert seit dem Befund | Durch den Check von Strom-, Gas- und Internetverträgen lässt sich oft eine Summe von 300 € im Jahr für die Reisekasse gewinnen (Modellrechnung). | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `e2803b338e7fe105f250` | praezision | 1 T | Text unverändert seit dem Befund | Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `468e4a2c9e03138e6e8b` | luecke | 0 T | Text unverändert seit dem Befund | Kleine Beträge summieren sich über das Jahr auf beachtliche Beträge (Modellrechnung). | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `7125e291283b29da3d8f` | luecke | 0 T | Text unverändert seit dem Befund | Bei einem Einkaufswert von 200 € und einer Rate von 5 % erhältst du 10 € zurück (Modellrechnung). | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `833a6ee405e04519c4cc` | luecke | 0 T | Text unverändert seit dem Befund | Durch den Check von Strom-, Gas- und Internetverträgen lässt sich oft eine Summe von 300 € im Jahr für die Reisekasse gewinnen (Modellrechnung). | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `e2803b338e7fe105f250` | praezision | 0 T | Text unverändert seit dem Befund | Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3798de422cd9e22924d0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2393,10 +2393,10 @@ Seite: `2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `42aee0060300fc8df128` | luecke | 1 T | Text unverändert seit dem Befund | Kosten‑Nutzen‑Behauptung zum Smart‑Plug fehlt jede Quelle. | – |
-| `4cd90a3943a70a6c0d8f` | praezision | 1 T | Text unverändert seit dem Befund | Behauptung, dass die Klimaanlage der größte Hebel ist, wird nicht durch Daten gestützt. | – |
-| `6da45c23f2e71506a543` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die Angabe, dass bis zu 15 % des Jahresverbrauchs eingespart werden können. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `b191d9b91f3c743dd53a` | luecke | 1 T | Text unverändert seit dem Befund | Preis pro kWh mit 30 Cent wird nicht belegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `42aee0060300fc8df128` | luecke | 0 T | Text unverändert seit dem Befund | Kosten‑Nutzen‑Behauptung zum Smart‑Plug fehlt jede Quelle. | – |
+| `4cd90a3943a70a6c0d8f` | praezision | 0 T | Text unverändert seit dem Befund | Behauptung, dass die Klimaanlage der größte Hebel ist, wird nicht durch Daten gestützt. | – |
+| `6da45c23f2e71506a543` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Angabe, dass bis zu 15 % des Jahresverbrauchs eingespart werden können. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `b191d9b91f3c743dd53a` | luecke | 0 T | Text unverändert seit dem Befund | Preis pro kWh mit 30 Cent wird nicht belegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 42aee0060300fc8df128 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"

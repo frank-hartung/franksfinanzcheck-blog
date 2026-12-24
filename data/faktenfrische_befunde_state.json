@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-24T00:23:19Z",
+  "erzeugt": "2026-12-24T02:25:34Z",
   "stichtag": "2026-12-24",
   "offen": 616,
   "seiten": 113,
@@ -6799,7 +6799,7 @@
       "typ": "luecke",
       "text": "Achte bei der Wahl des Kontos auf die Einlagensicherung.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6810,7 +6810,7 @@
       "typ": "luecke",
       "text": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6821,7 +6821,7 @@
       "typ": "luecke",
       "text": "Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel.",
       "beleg": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6832,7 +6832,7 @@
       "typ": "luecke",
       "text": "Kleine Beträge summieren sich über das Jahr auf beachtliche Beträge (Modellrechnung).",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6843,7 +6843,7 @@
       "typ": "luecke",
       "text": "Bei einem Einkaufswert von 200 € und einer Rate von 5 % erhältst du 10 € zurück (Modellrechnung).",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6854,7 +6854,7 @@
       "typ": "luecke",
       "text": "Durch den Check von Strom-, Gas- und Internetverträgen lässt sich oft eine Summe von 300 € im Jahr für die Reisekasse gewinnen (Modellrechnung).",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6865,7 +6865,7 @@
       "typ": "praezision",
       "text": "Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6876,7 +6876,7 @@
       "typ": "luecke",
       "text": "Kosten‑Nutzen‑Behauptung zum Smart‑Plug fehlt jede Quelle.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6887,7 +6887,7 @@
       "typ": "praezision",
       "text": "Behauptung, dass die Klimaanlage der größte Hebel ist, wird nicht durch Daten gestützt.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6898,7 +6898,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die Angabe, dass bis zu 15 % des Jahresverbrauchs eingespart werden können.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6909,7 +6909,7 @@
       "typ": "luecke",
       "text": "Preis pro kWh mit 30 Cent wird nicht belegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
