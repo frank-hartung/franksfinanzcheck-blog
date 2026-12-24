@@ -1,20 +1,26 @@
 {
- "stand": "2026-12-23T15:52:47Z",
+ "stand": "2026-12-24T12:48:23Z",
  "modus": "fix · Bestand · +Pinterest-Plan",
- "dateien": 1,
+ "dateien": 2,
  "gepruefte_dateien": 185,
- "woerter": 342368,
- "erkannte_befunde": 5,
- "befunde": 5,
+ "woerter": 340287,
+ "erkannte_befunde": 2,
+ "befunde": 0,
  "hart": 0,
- "gefixt": 0,
+ "gefixt": 2,
  "geparkt": [],
  "dateien_liste": [
   {
-   "pfad": "content/posts/2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate/index.md",
-   "erkannte_befunde": 5,
-   "befunde": 5,
-   "woerter": 874
+   "pfad": "content/posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/index.md",
+   "erkannte_befunde": 1,
+   "befunde": 0,
+   "woerter": 1445
+  },
+  {
+   "pfad": "content/posts/2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen/index.md",
+   "erkannte_befunde": 1,
+   "befunde": 0,
+   "woerter": 1871
   }
  ]
 }
