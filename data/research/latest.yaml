@@ -1,5 +1,5 @@
-generated_at: '2026-12-23T10:53:50Z'
-day: '2026-12-23'
+generated_at: '2026-12-24T10:54:56Z'
+day: '2026-12-24'
 mode: deterministic
 teams:
   trending:
@@ -225,7 +225,7 @@ teams:
     signal: viral_outlier
     source: pinterest_plan
     score: 0.82
-  - topic: 'Internet und DSL wechseln: Praxis-Tipps ohne Ausfall'
+  - topic: 'DSL-Anbieterwechsel: Ablauf, Ausfallzeiten und Effektivpreis'
     pillar: internet-dsl
     signal: viral_outlier
     source: pinterest_plan
@@ -251,60 +251,62 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: Die besten DSL-Tarife für Zuhause und unterwegs
+  - topic: Die besten Tarife für ein günstiges Handy-Abonnement
     pillar: internet-dsl
     signal: niche_hook
-    source: topics:Die besten DSL-Tarife für Zuhause und unterwegs
+    source: topics:Die besten Tarife für ein günstiges Handy-Abonnement
     score: 0.55
     keywords:
-    - DSL-Tarife
-    - Zuhause
-    - unterwegs
-  - topic: Finanzielle Unabhängigkeit mit einfachen Schritten
-    pillar: frugalismus
+    - günstiges Handy-Abonnement
+    - Tarifvergleich
+    - Mobilfunk
+  - topic: Günstige Gasanbieter für den Haushalt finden
+    pillar: strom-sparen
     signal: niche_hook
-    source: topics:Finanzielle Unabhängigkeit mit einfachen Schritten
+    source: topics:Günstige Gasanbieter für den Haushalt finden
     score: 0.55
     keywords:
-    - Finanzielle Unabhängigkeit
-    - Schritte
-    - Freiheit
-  - topic: 'Haustier im Alltag: Diese laufenden Ausgaben kommen dazu'
-    pillar: frugalismus
-    signal: niche_hook
-    source: 'topics:Haustier im Alltag: Diese laufenden Ausgaben kommen dazu'
-    score: 0.55
-    keywords:
-    - Haustier Kosten
-    - Tierarzt Rücklage
-    - Haustier Budget
-  - topic: 'Mietwagen für die Stadt: Kleine Autos im Vergleich'
-    pillar: mietwagen
-    signal: niche_hook
-    source: 'topics:Mietwagen für die Stadt: Kleine Autos im Vergleich'
-    score: 0.55
-    keywords:
-    - Mietwagen
-    - Stadtverkehr
-    - Kleine Autos
-  - topic: 'Reisekrankenversicherung: Wann sie sich wirklich lohnt'
+    - Gasanbieter
+    - Günstige Anbieter
+    - Haushalt
+  - topic: 'Kfz-Versicherung für Fahranfänger: So sparst du beim Einstieg'
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Reisekrankenversicherung: Wann sie sich wirklich lohnt'
+    source: 'topics:Kfz-Versicherung für Fahranfänger: So sparst du beim Einstieg'
     score: 0.55
     keywords:
-    - Reisekrankenversicherung
-    - Auslandskrankenversicherung
-    - Reiseschutz
-  - topic: 'Versicherungen im Vergleich: Was du wissen musst'
-    pillar: versicherungen
+    - Kfz Versicherung
+    - Fahranfänger
+    - Auto Versicherung
+  - topic: Kontoeröffnung mit günstigen Gebühren
+    pillar: konto-karten
     signal: niche_hook
-    source: 'topics:Versicherungen im Vergleich: Was du wissen musst'
+    source: topics:Kontoeröffnung mit günstigen Gebühren
     score: 0.55
     keywords:
-    - Versicherungen
-    - Vergleich
-    - Wissenswertes
+    - Kontoeröffnung
+    - Günstige Gebühren
+    - Kontenvergleich
+  - topic: Kostenloses Girokonto ohne Gebühren finden
+    pillar: konto-karten
+    signal: niche_hook
+    source: topics:Kostenloses Girokonto ohne Gebühren finden
+    score: 0.55
+    keywords:
+    - Kostenloses Girokonto
+    - Girokonto Vergleich
+    - Kontoführungsgebühren sparen
+  - topic: 'Tagesgeld-Hopping 2026: Lohnt sich der Zins-Wechsel für Neukunden noch?'
+    pillar: konto-karten
+    signal: niche_hook
+    source: 'topics:Tagesgeld-Hopping 2026: Lohnt sich der Zins-Wechsel für Neukunden
+      noch?'
+    score: 0.55
+    keywords:
+    - Tagesgeld Neukundenzins
+    - Zinshopping Zinseszins
+    - Geld sicher anlegen 2026
+    - Tagesgeldkonto Zinsgarantie
 live_web:
   enabled: false
   findings: []
