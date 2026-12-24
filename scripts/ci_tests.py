@@ -56,11 +56,17 @@ from typing import List, Sequence
 
 # unittest schreibt Fehlschläge als Block:
 #   FAIL: test_name (modul.Klasse.test_name)
+#   Beschreibungszeile (erste Docstring-Zeile, sofern vorhanden)
 #   ----------------------------------------------------------------------
 #   Traceback … / AssertionError: …
 # Der Block endet an der nächsten Trennlinie oder an „Ran N tests“.
+# BESCHREIBUNGSZEILE (24.12.2026): Der `-v`-Läufer schiebt bei Tests mit
+# Docstring dessen erste Zeile zwischen Header und Trennlinie. Fehlte diese
+# Zeile im Muster, war jeder rote Test MIT Docstring unsichtbar – die Suite
+# meldete „Exit 1 ohne Testnamen“ und der eigentliche Name lag begraben
+# (ANLASS: b374511, Drift-Test der abgeleiteten Register).
 MUSTER = re.compile(
-    r"^(FAIL|ERROR): (\S+) \((.*?)\)\n-+\n(.*?)"
+    r"^(FAIL|ERROR): (\S+) \((.*?)\)(?:\r?\n[^\r\n]*)?\r?\n-+\n(.*?)"
     r"(?=\n(?:={20,}|-{20,}|\Z|Ran \d+ tests))",
     re.S | re.M,
 )
@@ -151,6 +157,20 @@ def selftest() -> int:
     zeilen = annotationen(probe, "Probe")
     if len(zeilen) != 2:
         fehler.append(f"erwartet 2 Annotationen, erhalten {len(zeilen)}")
+    # Docstring-Block: Beschreibungszeile zwischen Header und Trennlinie.
+    probe_doku = (
+        "FAIL: test_mit_beschreibung (pkg.mod.Klasse.test_mit_beschreibung)\n"
+        "Der Befund selbst: eine Ableitung, die ihrer Quelle hinterherläuft.\n"
+        "----------------------------------------------------------------------\n"
+        "Traceback (most recent call last):\n"
+        "AssertionError: 1 != 0\n"
+        "\n"
+        "----------------------------------------------------------------------\n"
+        "Ran 1 test\n"
+    )
+    doku = annotationen(probe_doku, "Probe")
+    if len(doku) != 1 or "test_mit_beschreibung" not in doku[0]:
+        fehler.append("roter Test mit Docstring-Beschreibung wird nicht genannt")
     if not any("Probe::test_alpha" in z for z in zeilen):
         fehler.append("der rote Test wird nicht namentlich genannt")
     if not any("setUpClass" in z for z in zeilen):
