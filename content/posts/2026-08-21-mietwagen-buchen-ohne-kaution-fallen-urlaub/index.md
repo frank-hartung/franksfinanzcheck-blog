@@ -36,7 +36,7 @@ quellen:
 faktencheck: 2026-11-29
 ---
 
-Der Flug ist gelandet, der Wagen bezahlt, und am Schalter heißt es: „Ihre Karte geht leider nicht.“ Der Mietpreis war nie das Problem. Es fehlt die Kaution, oder besser gesagt: der freie Rahmen auf der richtigen Karte.
+Mietwagen buchen im Check: Der Flug ist gelandet, der Wagen bezahlt, und am Schalter heißt es: „Ihre Karte geht leider nicht.“ Der Mietpreis war nie das Problem. Es fehlt die Kaution, oder besser gesagt: der freie Rahmen auf der richtigen Karte.
 
 Diese Panne lässt sich zu Hause ausschließen. Du brauchst dafür die Mietbedingungen, einen Blick auf deine Karte und ein paar Minuten vor der Buchung.
 

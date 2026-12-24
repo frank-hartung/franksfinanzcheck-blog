@@ -47,7 +47,7 @@ quellen:
 faktencheck: 2026-11-19
 ---
 
-Der Wechselbonus steht groß auf dem Banner, der Preis ab dem 13. Monat klein in der Fußnote. Genau dort entscheidet sich, ob du sparst. Lege deshalb die letzte Rechnung deines bisherigen Anbieters neben das neue Angebot und markiere zwei Stellen: das Ende der Rabattphase und den Preis danach.
+DSL-Wechselbonus sichern im Check: Der Wechselbonus steht groß auf dem Banner, der Preis ab dem 13. Monat klein in der Fußnote. Genau dort entscheidet sich, ob du sparst. Lege deshalb die letzte Rechnung deines bisherigen Anbieters neben das neue Angebot und markiere zwei Stellen: das Ende der Rabattphase und den Preis danach.
 
 Ein Bonus ist Geld, das du einmal bekommst. Die Grundgebühr zahlst du jeden Monat. Erst wenn beides zusammen mit Anschluss und Router in einer Rechnung steht, siehst du, ob die Prämie ein Geschenk ist oder ob du sie selbst bezahlst.
 

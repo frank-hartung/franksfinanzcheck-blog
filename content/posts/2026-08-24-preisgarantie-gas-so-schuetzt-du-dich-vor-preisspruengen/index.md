@@ -1,7 +1,7 @@
 ---
 lastmod: 2026-12-23
 title: "Preisgarantie Gas: So prüfst du das Schreiben"
-description: "Gaspreisgarantie: Prüfe, welche Preisbestandteile dein Vertrag schützt. So ordnest du Preisänderungen, Fristen und Wechseloptionen je nach Tarif ein."
+description: "Preisgarantie Gas: Gaspreisgarantie: Prüfe, welche Preisbestandteile dein Vertrag schützt. So ordnest du Preisänderungen, Fristen und Wechseloptionen je…"
 date: 2026-08-24T08:35:12Z
 draft: false
 tags: ["Gastarif wechseln", "Heizkosten senken"]

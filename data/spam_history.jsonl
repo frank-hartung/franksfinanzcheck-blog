@@ -403,3 +403,5 @@
 {"ts": "2026-12-24T11:46:47Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate", "rules": ["B2", "B3"]}
 {"ts": "2026-12-24T11:46:47Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
 {"ts": "2026-12-24T11:46:48Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 10}
+{"ts": "2026-12-24T12:21:47Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
+{"ts": "2026-12-24T12:21:47Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 9}
