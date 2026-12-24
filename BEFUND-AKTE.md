@@ -2,13 +2,13 @@
 
 _Stand 2026-12-24 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**670 offene Befunde auf 122 Seiten · davon 49 Live-Seiten mit 185 Befunden · ältester 55 Tage · Frist 14 Tage.**
+**642 offene Befunde auf 115 Seiten · davon 49 Live-Seiten mit 185 Befunden · ältester 55 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 670 |
-| Seiten betroffen | 122 (davon live: 49) |
-| Text seit dem Befund geändert | 331 |
+| Offene Befunde | 642 |
+| Seiten betroffen | 115 (davon live: 49) |
+| Text seit dem Befund geändert | 321 |
 | Altbestand ohne Fassungs-Hash | 15 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
 | Entfallen (Beitrag entfernt, s. data/faktenfrische_entfernt.yaml) | 3 |
@@ -35,7 +35,7 @@ _Stand 2026-12-24 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 346 von 670 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 336 von 642 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -1947,46 +1947,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden d28f0be45347a71a329
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ebc43ba915c137b38e72 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-12-24-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage` · nicht im Live-Bestand · 5 Befund(e)
-
-Seite: `2026-12-24-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `235528b82b7ce4877a00` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Eine alte Klimaanlage kann das Dreifache eines modernen Modells verbrauchen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `2b6a6250da67cd21336c` | praezision | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Faustregel: Jede Grad‑Erhöhung der Raumtemperatur spart etwa 6 % des Stromverbrauchs der Klimaanlage. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `5d2c2ac803bbf17f2656` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Viele Anbieter bieten Sommer‑Rabatte oder Bonus‑Programme für niedrigen Verbrauch. | – |
-| `99a0eaeb872d4de90ab4` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Viele verbrauchen mehr als das Doppelte ihres Winterverbrauchs. | – |
-| `d6db6d7d9a8c6d9710ae` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein verschmutzter Filter erhöht den Stromverbrauch um bis zu 15 %. | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 235528b82b7ce4877a00 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2b6a6250da67cd21336c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5d2c2ac803bbf17f2656 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 99a0eaeb872d4de90ab4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden d6db6d7d9a8c6d9710ae --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-24-stromspar-apps-so-findest-du-stromfresser-im-haushalt` · nicht im Live-Bestand · 5 Befund(e)
-
-Seite: `2026-12-24-stromspar-apps-so-findest-du-stromfresser-im-haushalt`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `031c220326744841ed9e` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Aussage, dass ein Wechsel aus der Grundversorgung „oft mehrere hundert Euro im Jahr“ spart. | – |
-| `319c3c22049961840338` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die angegebenen Verbrauchswerte der alten Gefriertruhe (500 kWh) und des neuen Geräts (150 kWh). | – |
-| `6f90e44896ac16b0c2e0` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Angabe, dass wöchentliche Erfassung die Prognosegenauigkeit um 20 % erhöht. | – |
-| `a2493340f35c25e5bbe5` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Hinweis, dass ein Smart Meter nicht nötig sei, lässt die Tatsache außer Acht, dass ein erheblicher Teil der Haushalte ihr Smart‑Meter nicht nutzen kann. | – |
-| `b1a0ea3f51e910e183f8` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Es fehlt ein Hinweis auf die Verbraucherzentrale‑Informationen zu Grundversorgung und Sonderverträgen, obwohl der Artikel Grundversorgungstarife erwähnt. | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 031c220326744841ed9e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 319c3c22049961840338 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6f90e44896ac16b0c2e0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden a2493340f35c25e5bbe5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden b1a0ea3f51e910e183f8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
 ### `2026-10-28-dsl-und-internet-flat-guenstig-sichern` · nicht im Live-Bestand · 7 Befund(e)
 
 Seite: `2026-10-28-dsl-und-internet-flat-guenstig-sichern`
@@ -2515,92 +2475,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 42aee0060300fc8df12
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4cd90a3943a70a6c0d8f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6da45c23f2e71506a543 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b191d9b91f3c743dd53a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-24-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus` · nicht im Live-Bestand · 2 Befund(e)
-
-Seite: `2026-12-24-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `2058ef6f546e227f9072` | luecke | 0 T | Text unverändert seit dem Befund | Die Preise für Bandbreite sinken tendenziell, während die Leistung steigt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `7319cccb400692623b60` | luecke | 0 T | Text unverändert seit dem Befund | Preis‑Trend‑Behauptung ohne belegbare Quelle | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2058ef6f546e227f9072 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7319cccb400692623b60 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-24-kreditkarte-ohne-fremdwaehrungsgebuehr-2026` · nicht im Live-Bestand · 8 Befund(e)
-
-Seite: `2026-12-24-kreditkarte-ohne-fremdwaehrungsgebuehr-2026`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `1c94191035815175330b` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Aussage, dass drei Anbieter den Markt mit 0 % Fremdwährungsgebühr dominieren. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `2788c1d02dcb26596338` | luecke | 0 T | Text unverändert seit dem Befund | Marktdaten zu den Anbietern ohne Quelle angegeben | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
-| `320a5e7a7fc3aeeb63e7` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Angabe, dass bei der türkischen Lira etwa 2 % Gebühr anfällt. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `6cf49ed88a9817a851c5` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Angabe, dass die Jahresgebühr zwischen 0 € und 100 € liegt. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `8c94bf36b7babb876119` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Behauptung, dass man 2 % bis 3 % an Gebühren spart. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `91d3b839dffc8e7a4399` | praezision | 0 T | Text unverändert seit dem Befund | Versprechen „Geld abheben im Ausland kostenlos“ ist unpräzise, da keine Limits oder ATM‑Gebühren genannt werden | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `a627091bf6347343f75f` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Angabe, dass DCC 3 % bis 5 % extra kostet. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `ab075b5bf7d48c7a6806` | luecke | 0 T | Text unverändert seit dem Befund | Fehlender Hinweis auf den zuständigen Aufsichtsrahmen (BaFin) für Kreditkarten | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1c94191035815175330b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2788c1d02dcb26596338 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 320a5e7a7fc3aeeb63e7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6cf49ed88a9817a851c5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8c94bf36b7babb876119 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 91d3b839dffc8e7a4399 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden a627091bf6347343f75f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ab075b5bf7d48c7a6806 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-24-waeschetrockner-kosten-im-vergleich` · nicht im Live-Bestand · 2 Befund(e)
-
-Seite: `2026-12-24-waeschetrockner-kosten-im-vergleich`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `016fae1947686ef0b2bb` | praezision | 0 T | Text unverändert seit dem Befund | Die Faustregel „in den meisten Fällen Geld sparen“ ist nicht quantifiziert und fehlt an Daten. | – |
-| `d0aeb153c887706f22ea` | luecke | 0 T | Text unverändert seit dem Befund | Verbrauchsangabe 1,5–3,5 kWh pro Durchlauf ist unbelegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 016fae1947686ef0b2bb --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden d0aeb153c887706f22ea --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-24-wasserkosten-senken-die-groessten-lecks-im-alltag-finden` · nicht im Live-Bestand · 4 Befund(e)
-
-Seite: `2026-12-24-wasserkosten-senken-die-groessten-lecks-im-alltag-finden`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `244b7cc72175267791ac` | luecke | 0 T | Text unverändert seit dem Befund | Jeder tropfende Hahn, der länger als 30 Sekunden läuft, kostet mindestens 5 € pro Monat. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `5899b144d93271490b8d` | luecke | 0 T | Text unverändert seit dem Befund | Ein defektes Spülventil lässt Wasser nach dem Spülen weiter laufen. Das kann bis zu 3 Liter pro Spülvorgang bedeuten. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `ad397eb9b8fbf7d53005` | luecke | 0 T | Text unverändert seit dem Befund | Ein tropfender Wasserhahn verliert bis zu 15 Liter pro Stunde. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `c8519024dd725f25aca4` | luecke | 0 T | Text unverändert seit dem Befund | Ein durchschnittlicher Einpersonenhaushalt nutzt rund 120 Liter pro Tag – das entspricht etwa 44 m³ im Jahr. | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 244b7cc72175267791ac --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5899b144d93271490b8d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ad397eb9b8fbf7d53005 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden c8519024dd725f25aca4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-24-wlan-verbessern-verstaerker-oder-mesh-was-passt` · nicht im Live-Bestand · 2 Befund(e)
-
-Seite: `2026-12-24-wlan-verbessern-verstaerker-oder-mesh-was-passt`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `98355a94a1b99d5650df` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel nennt keine regulatorischen Vorgaben (z. B. Sendeleistungsgrenzen) für WLAN‑Verstärker oder Mesh‑Systeme, obwohl die Bundesnetzagentur hierfür zuständig ist. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `cd6ba8d8293153bc14fb` | praezision | 0 T | Text unverändert seit dem Befund | Der Satz suggeriert, dass ein Verstärker das Signal ausschließlich in eine Richtung ausbreitet, obwohl die Reichweite stark von Position und Umgebung abhängt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 98355a94a1b99d5650df --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden cd6ba8d8293153bc14fb --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-09-wlan-verbessern-mesh-system-oder-repeater-im-check` · nicht im Live-Bestand · 3 Befund(e)
