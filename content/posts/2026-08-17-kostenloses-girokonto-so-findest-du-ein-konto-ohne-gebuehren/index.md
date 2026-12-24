@@ -23,9 +23,9 @@ cover:
 kurzantwort: "Ein echtes kostenloses Girokonto kostet dich keine Gebühr im Monat. Auch Karte und Bargeld sollten nichts kosten; für eine Echtzeit-Überweisung darf deine Bank seit dem 9. Januar 2025 nicht mehr verlangen als für eine normale Überweisung. Wer von einer teuren Filiale zu einer Online-Bank wechselt, kann die früheren Kontogebühren einsparen – der Betrag steht in deinem alten Preisverzeichnis. Wichtig ist nicht nur der Preis von 0 €, sondern auch das Kleingedruckte."
 
 social_posted: true
-keywords: ["Kostenloses Girokonto", "Girokonto ohne Gebühren", "C24 Bank", "Girokonto Vergleich", "Kontoführungsgebühren", "Bank wechseln", "loses Giroko"]
-pin_title: "Kostenloses Girokonto: Nie wieder Kontoführungsgebühren zahlen"
-pin_description: "*Werbung | 5 €, 8 € oder mehr pro Monat fürs Girokonto? Das muss nicht sein: Dauerhaft kostenlose Konten mit Gratiskarte und Echtzeit-Überweisung warten auf dich. Jetzt vergleichen und bis zu 120 € im Jahr sparen – der Kontowechsel-Service macht den Umzug in 10 Minuten."
+keywords: ["Kostenloses Girokonto", "Girokonto ohne Gebühren", "C24 Bank", "Girokonto Vergleich", "Kontoführungsgebühren", "Bank wechseln", "Girokonto kostenlos"]
+pin_title: "Kostenloses Girokonto: So findest du ein Konto ohne Gebühren"
+pin_description: "*Werbung | Kostenlos heißt beim Girokonto nicht immer gebührenfrei. Prüfe Grundpreis, Geldeingang, Kartenpreis und Bargeldgebühren mit deinen eigenen Buchungen. So erkennst du, ob ein Konto zu deinem Alltag passt und wo später Kosten auftauchen können."
 pinwand: "Budget & Haushaltskasse: clever planen"
 quellen:
   - titel: "Einlagensicherung"
