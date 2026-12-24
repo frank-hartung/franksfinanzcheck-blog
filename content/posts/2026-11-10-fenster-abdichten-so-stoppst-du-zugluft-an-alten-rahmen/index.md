@@ -88,7 +88,9 @@ Setz dich an einem windigen Tag vor das Fenster und fahr langsam mit der Hand am
 | Am Rollladenkasten | Kasten schlecht gedämmt | Deckel prüfen, Dämmung klären |
 | Direkt vor der Scheibe, ohne Spalt | Kalte Glasfläche, Luft sinkt ab | Neue Verglasung prüfen |
 
-Die letzte Zeile überrascht viele. An einer kalten Scheibe kühlt die Raumluft ab und fällt nach unten. Das fühlt sich an wie Zugluft, obwohl alles dicht ist. Hier wäre jedes Dichtband verschenktes Geld. Ein dicker Vorhang oder neues Glas hilft mehr. Notier dir zu jedem Fenster, welche Zeile passt. So kaufst du später nur, was du wirklich brauchst.
+Die letzte Zeile überrascht viele. An einer kalten Scheibe kühlt die Raumluft ab und fällt nach unten. Das fühlt sich an wie Zugluft, obwohl alles dicht ist.
+
+Hier wäre jedes Dichtband verschenktes Geld. Ein dicker Vorhang oder neues Glas hilft mehr. Notier dir zu jedem Fenster, welche Zeile passt. So kaufst du später nur, was du wirklich brauchst.
 
 ## Der Papiertest: So findest du die undichte Stelle
 
@@ -137,7 +139,9 @@ Der Griff geht jetzt nur noch mit Gewalt zu? Dann ist das Band zu dick. Nimm es 
 
 ## Was tun, wenn der Flügel schief sitzt?
 
-Schleift das Fenster unten am Rahmen oder klemmt es beim Schließen, liegt das Problem beim Beschlag. Das sind die Metallteile, an denen der Flügel hängt und verriegelt. Mit den Jahren sackt ein schwerer Flügel gern ein Stück ab. Bei vielen Kunststofffenstern lässt er sich mit einem Schraubendreher oder Inbusschlüssel verstellen. Wo gedreht wird, steht in der Anleitung des Herstellers.
+Schleift das Fenster unten am Rahmen oder klemmt es beim Schließen, liegt das Problem beim Beschlag. Das sind die Metallteile, an denen der Flügel hängt und verriegelt.
+
+Mit den Jahren sackt ein schwerer Flügel gern ein Stück ab. Bei vielen Kunststofffenstern lässt er sich mit einem Schraubendreher oder Inbusschlüssel verstellen. Wo gedreht wird, steht in der Anleitung des Herstellers.
 
 Taste dich langsam heran: eine Vierteldrehung, schließen, prüfen. Mach vorher ein Foto von der Ausgangsstellung. Bei schweren Flügeln oder unklaren Schrauben ist ein Fensterbetrieb die bessere Wahl. Ein ausgehängter Flügel ist schwerer, als er aussieht.
 
@@ -187,7 +191,9 @@ Das Baujahr steht oft auf dem Metallstreifen zwischen den Scheiben. Mit dieser Z
 
 Ein reiner Glastausch ist günstiger als ein ganzes Fenster. Rahmen und Beschläge müssen das neue Glas aber tragen können, denn es ist oft schwerer.
 
-Wie viel Geld eine neue Dichtung spart, lässt sich seriös nicht vorhersagen. Es hängt vom Spalt, vom Wind und vom Haus ab. Sicher ist nur: Du sitzt nicht mehr im Luftzug. Und wem behaglicher ist, der kann das Thermostat eher etwas herunterdrehen. Ein Grad weniger senkt den Verbrauch laut [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892) um 6 %.
+Wie viel Geld eine neue Dichtung spart, lässt sich seriös nicht vorhersagen. Es hängt vom Spalt, vom Wind und vom Haus ab.
+
+Sicher ist nur: Du sitzt nicht mehr im Luftzug. Und wem behaglicher ist, der kann das Thermostat eher etwas herunterdrehen. Ein Grad weniger senkt den Verbrauch laut [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892) um 6 %.
 
 ## Typische Fehler beim Abdichten
 
