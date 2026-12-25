@@ -28,7 +28,7 @@
  },
  "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": {
   "title": "Preisgarantie Gas: So sicherst du günstige Tarife",
-  "ts": "2026-12-23T15:41:01+00:00",
+  "ts": "2026-12-25T07:11:57+00:00",
   "design": {
    "v": 3,
    "badge": "STROM & GAS SPAREN",
@@ -5396,6 +5396,15 @@
   "design": {
    "v": 3,
    "badge": "INTERNET & DSL",
+   "savings": ""
+  }
+ },
+ "2026-12-25-tagesgeld-co-clever-nutzen-wohin-mit-dem-notgroschen": {
+  "title": "Tagesgeld & Co. clever nutzen: Wohin mit dem Notgroschen?",
+  "ts": "2026-12-25T07:05:37+00:00",
+  "design": {
+   "v": 3,
+   "badge": "KONTO & FINANZEN",
    "savings": ""
   }
  }

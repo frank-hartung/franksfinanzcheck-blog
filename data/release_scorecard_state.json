@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T17:30:55Z",
+  "generated_at": "2026-12-25T03:30:23Z",
   "modus": "kandidaten",
-  "commit": "d72bd234456b0dfec0179074ab22a2209acc2ec9",
+  "commit": "8a6ad4b1be27b781984cbcafff7f25ca0d7bc6ac",
   "kapazitaet": {
-    "stichtag": "2026-12-24",
-    "basis": "2026-12-24",
+    "stichtag": "2026-12-25",
+    "basis": "2026-12-25",
     "projiziert": false,
     "artikel": 180,
-    "faellig": 20,
-    "ueberfaellig": 16,
-    "ueberfaellig_max_tage": 10,
+    "faellig": 24,
+    "ueberfaellig": 19,
+    "ueberfaellig_max_tage": 11,
     "naechste_frist": {
-      "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
-      "frist": "2026-12-25",
+      "slug": "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen",
+      "frist": "2026-12-26",
       "restlaufzeit": 1
     },
-    "budget": 22,
+    "budget": 24,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 22.0,
+    "kapazitaet_je_tag": 24.0,
     "bedarf_je_tag": 4.344,
     "bedarf_je_woche": 30.4,
-    "deckung_prozent": 506.4,
+    "deckung_prozent": 552.4,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 16,
+    "verletzungen_alt": 19,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -35,8 +35,8 @@
         "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
         "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
         "frist": "2026-12-14",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 10,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 11,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -44,8 +44,8 @@
         "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
         "frist": "2026-12-14",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 10,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 11,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -53,8 +53,8 @@
         "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
         "frist": "2026-12-14",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 10,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 11,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -62,8 +62,8 @@
         "slug": "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden",
         "titel": "Energiediebe stoppen: So kannst du Stromfresser finden",
         "frist": "2026-12-22",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 2,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 3,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -71,8 +71,8 @@
         "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
         "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
         "frist": "2026-12-19",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 5,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 6,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -80,8 +80,8 @@
         "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
         "titel": "Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick",
         "frist": "2026-12-21",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -89,8 +89,8 @@
         "slug": "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
         "titel": "5 einfache Frugalismus-Tricks für den Alltag: Geld sparen",
         "frist": "2026-12-21",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -98,8 +98,8 @@
         "slug": "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
         "titel": "50-30-20-Regel: Beherrsche dein Budget – Fixkosten senken",
         "frist": "2026-12-21",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -107,8 +107,8 @@
         "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
         "frist": "2026-12-14",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 10,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 11,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -116,8 +116,8 @@
         "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
         "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
         "frist": "2026-12-14",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 10,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 11,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -125,8 +125,8 @@
         "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
         "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 10,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 11,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -134,8 +134,8 @@
         "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
         "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
         "frist": "2026-12-14",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 10,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 11,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -143,8 +143,8 @@
         "slug": "2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag",
         "titel": "5 einfache Frugalismus-Tricks für den Alltag",
         "frist": "2026-12-21",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -152,8 +152,8 @@
         "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
         "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
         "frist": "2026-12-18",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 6,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 7,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -161,8 +161,35 @@
         "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
         "titel": "Waschmaschine beladen: Weniger Kosten bei jedem Waschgang",
         "frist": "2026-12-20",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 4,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 5,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee",
+        "titel": "Kaffeemaschine: Was kostet eine Tasse wirklich?",
+        "frist": "2026-12-24",
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 1,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom",
+        "titel": "Geschirrspüler voll beladen: Wasser und Strom sparen",
+        "frist": "2026-12-24",
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 1,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
+        "titel": "Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand?",
+        "frist": "2026-12-24",
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -170,8 +197,8 @@
         "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026",
         "titel": "Wärmepumpe vs. Gasheizung: Was lohnt sich 2026?",
         "frist": "2026-12-21",
-        "tag": "2026-12-24",
-        "tage_zu_spaet": 3,
+        "tag": "2026-12-25",
+        "tage_zu_spaet": 4,
         "vorher_faellig": true,
         "folgeprüfung": false
       }
@@ -181,7 +208,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-23",
+      "bis": "2027-04-24",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -189,10 +216,10 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 16
+      "rueckstand_verletzungen": 19
     },
     "sockel": 22,
-    "empfohlenes_budget": 22,
+    "empfohlenes_budget": 24,
     "empfehlung_erreicht": true,
     "hartes_limit": 30,
     "spitze_geprueft": 53
@@ -268,12 +295,14 @@
         "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
         "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
         "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
+        "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
         "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
         "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee",
         "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom",
+        "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung",
         "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten"
       ],
-      "anzahl": 8
+      "anzahl": 10
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -300,9 +329,9 @@
     "ueberholt": 319,
     "ohne_fassung": 15,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 55,
+    "aeltester_tage": 56,
     "frist_tage": 14,
-    "ueber_frist": 304,
+    "ueber_frist": 309,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 2,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
@@ -643,7 +672,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
@@ -736,7 +765,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1099,7 +1128,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -1180,7 +1209,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
@@ -1205,7 +1234,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
@@ -1250,6 +1279,12 @@
       "naechste_pruefung": "2026-12-25",
       "siegel_drift": "unverändert",
       "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
@@ -1501,7 +1536,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-02",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1611,7 +1646,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2199,7 +2234,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "50 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
@@ -2224,7 +2259,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-29",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2246,7 +2281,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-24",
       "siegel_drift": "unverändert",
@@ -2255,7 +2290,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
@@ -2332,9 +2367,34 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-24",
+      "siegel_drift": "unverändert",
+      "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        }
+      ]
+    },
+    "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung": {
+      "sha256": "c1dea64a38acf1491c5c9aa59e99acb110339d3c73f683485dd91a04970d731b",
+      "urteil": "blockiert",
+      "risikoklasse": "standard",
+      "dimensionen": {
+        "technik": "bestanden",
+        "quellen": "bestanden",
+        "faktenalter": "blockiert",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "nicht erforderlich",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2026-12-25",
       "siegel_drift": "unverändert",
       "checks": [
         {
@@ -2344,24 +2404,6 @@
           "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
-    },
-    "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung": {
-      "sha256": "c1dea64a38acf1491c5c9aa59e99acb110339d3c73f683485dd91a04970d731b",
-      "urteil": "freigabe-reif",
-      "risikoklasse": "standard",
-      "dimensionen": {
-        "technik": "bestanden",
-        "quellen": "bestanden",
-        "faktenalter": "bestanden",
-        "affiliate": "bestanden",
-        "redundanz": "bestanden",
-        "ymyl": "bestanden",
-        "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
-      },
-      "naechste_pruefung": "2026-12-25",
-      "siegel_drift": "unverändert",
-      "checks": []
     },
     "2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst": {
       "sha256": "85802803938c0d4257ae5b2a7b49406d14b45776faf63eb43a1014da5d4e4721",
@@ -2418,7 +2460,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-24",
       "siegel_drift": "unverändert",
@@ -2427,7 +2469,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },

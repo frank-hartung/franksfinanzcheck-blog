@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:pinterest:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-24@fr
  anksfinanzcheck.de
-DTSTAMP:20261224T123634Z
+DTSTAMP:20261224T193440Z
 DTSTART:20261224T201500Z
 DTEND:20261224T203000Z
 SUMMARY:Pinterest: DSL-Wechselbonus sichern: So sparst du beim Interne
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pinterest:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgara
  ntie-gas:nutzen:2026-12-26@franksfinanzcheck.de
-DTSTAMP:20261224T123634Z
+DTSTAMP:20261224T193440Z
 DTSTART:20261226T091500Z
 DTEND:20261226T093000Z
 SUMMARY:Pinterest: Sicher heizen: Welche Kosten sind geschützt (nutzen)
@@ -35,26 +35,11 @@ URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:pinterest:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-a
- nbieterwechsel:nutzen:2026-12-27@franksfinanzcheck.de
-DTSTAMP:20261224T123634Z
+UID:pinterest:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:n
+ utzen:2026-12-27@franksfinanzcheck.de
+DTSTAMP:20261224T193440Z
 DTSTART:20261227T091500Z
 DTEND:20261227T093000Z
-SUMMARY:Pinterest: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Eff
- ektivpreis (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechseln
- -praxis-tipps-fuer-den-anbieterwechsel/
-URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
- n-praxis-tipps-fuer-den-anbieterwechsel/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:pinterest:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:n
- utzen:2026-12-29@franksfinanzcheck.de
-DTSTAMP:20261224T123634Z
-DTSTART:20261229T091500Z
-DTEND:20261229T093000Z
 SUMMARY:Pinterest: Geld abheben im Ausland: Wo die Gebühren wirklich e
  ntstehen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
@@ -65,11 +50,41 @@ URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:pinterest:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstig
- e-tarife-fuer-2026:nutzen:2026-12-31@franksfinanzcheck.de
-DTSTAMP:20261224T123634Z
+UID:pinterest:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verm
+ eiden:nutzen:2026-12-29@franksfinanzcheck.de
+DTSTAMP:20261224T193440Z
+DTSTART:20261229T091500Z
+DTEND:20261229T093000Z
+SUMMARY:Pinterest: Gasrechnung senken: Welche Fehler lassen sich vor (
+ nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-fe
+ hler-im-spaetsommer-vermeiden/
+URL:https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-f
+ ehler-im-spaetsommer-vermeiden/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:pinterest:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-a
+ nbieterwechsel:nutzen:2026-12-31@franksfinanzcheck.de
+DTSTAMP:20261224T193440Z
 DTSTART:20261231T091500Z
 DTEND:20261231T093000Z
+SUMMARY:Pinterest: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Eff
+ ektivpreis (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechseln
+ -praxis-tipps-fuer-den-anbieterwechsel/
+URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
+ n-praxis-tipps-fuer-den-anbieterwechsel/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:pinterest:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstig
+ e-tarife-fuer-2026:nutzen:2027-01-02@franksfinanzcheck.de
+DTSTAMP:20261224T193440Z
+DTSTART:20270102T091500Z
+DTEND:20270102T093000Z
 SUMMARY:Pinterest: Preisgarantie Gas: So sicherst du günstige Tarife (
  nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
@@ -81,10 +96,10 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:pinterest:2026-08-17-abos-und-vertraege-stiller-posten-haushaltspl
- an:nutzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261224T123634Z
-DTSTART:20270102T091500Z
-DTEND:20270102T093000Z
+ an:nutzen:2027-01-03@franksfinanzcheck.de
+DTSTAMP:20261224T193440Z
+DTSTART:20270103T091500Z
+DTEND:20270103T093000Z
 SUMMARY:Pinterest: Abos und Verträge: Der stille Posten im Haushaltspl
  an (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
@@ -95,24 +110,9 @@ URL:https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-s
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:pinterest:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verm
- eiden:nutzen:2027-01-03@franksfinanzcheck.de
-DTSTAMP:20261224T123634Z
-DTSTART:20270103T091500Z
-DTEND:20270103T093000Z
-SUMMARY:Pinterest: Gasrechnung senken: Welche Fehler lassen sich vor (
- nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-fe
- hler-im-spaetsommer-vermeiden/
-URL:https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-f
- ehler-im-spaetsommer-vermeiden/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:pinterest:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto
  -ohne-gebuehren:nutzen:2027-01-05@franksfinanzcheck.de
-DTSTAMP:20261224T123634Z
+DTSTAMP:20261224T193440Z
 DTSTART:20270105T091500Z
 DTEND:20270105T093000Z
 SUMMARY:Pinterest: Kostenloses Girokonto: Ein Konto ohne Gebühren find
@@ -127,7 +127,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pinterest:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-inte
  rnet:nutzen:2027-01-07@franksfinanzcheck.de
-DTSTAMP:20261224T123634Z
+DTSTAMP:20261224T193440Z
 DTSTART:20270107T091500Z
 DTEND:20270107T093000Z
 SUMMARY:Pinterest: DSL-Vergleich: So findest du den günstigsten Intern

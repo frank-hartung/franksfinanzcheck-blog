@@ -101,7 +101,7 @@ Alles steht auf deiner letzten Jahresabrechnung oder im Vertrag:
 - **Verbrauch** in Kilowattstunden, für ein ganzes Jahr
 - **Arbeitspreis** in Cent pro Kilowattstunde
 - **Grundpreis** pro Monat oder Jahr
-- **Vertragsende** und Kündigungsfrist, damit du den Termin nicht verpasst
+- **Vertragsende** und [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/), damit du den Termin nicht verpasst
 
 Damit rechnest du:
 
@@ -147,7 +147,7 @@ Der 4K-Prüfpfad führt dich vom Papierstapel zur Bestätigung:
 
 1. **Kosten sehen:** Verbrauch, Arbeitspreis und Grundpreis aus der Rechnung abschreiben.
 2. **Konditionen rechnen:** Mehrere Angebote mit und ohne Bonus bis ins zweite Jahr vergleichen.
-3. **Klauseln prüfen:** Laufzeit, Garantie, Bonusbedingungen und Kündigungsfrist lesen.
+3. **Klauseln prüfen:** Laufzeit, Garantie, Bonusbedingungen und [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) lesen.
 4. **Auftrag geben:** Zählernummer, alten Anbieter und Kundennummer angeben. Der neue Anbieter bekommt eine Vollmacht und kündigt für dich.
 5. **Bestätigung abwarten:** Der neue Anbieter muss dir [unverzüglich in Textform](https://www.gesetze-im-internet.de/enwg_2005/__20a.html) mitteilen, ob und wann er liefert.
 6. **Kurs halten:** Zählerstand am Wechseltag fotografieren und das neue Vertragsende in den Kalender eintragen.

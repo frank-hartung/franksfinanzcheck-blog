@@ -163,7 +163,7 @@ Ein Vergleich ist vor allem in diesen Momenten sinnvoll:
 
 ## So läuft der Wechsel Schritt für Schritt
 
-1. Notiere Vertragsende, Kündigungsfrist und Kundennummer.
+1. Notiere Vertragsende, [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) und Kundennummer.
 2. Prüfe, welche Anschlüsse es an deiner Adresse gibt.
 3. Rechne zwei bis drei Angebote über denselben Zeitraum durch.
 4. Lies die Bonusbedingungen und speichere sie als PDF.
@@ -177,7 +177,7 @@ Auch deine Rufnummer kannst du mitnehmen. Das ist laut [Bundesnetzagentur](https
 
 ## Was passiert, wenn die Leitung beim Wechsel tot ist?
 
-Die Sorge vor Wochen ohne Internet hält viele beim alten Tarif. Das Gesetz ist hier auf deiner Seite. Beim Anbieterwechsel darf der Anschluss laut [§ 59 des Telekommunikationsgesetzes](https://www.gesetze-im-internet.de/tkg_2021/__59.html) höchstens einen Arbeitstag lang ausfallen.
+Die Sorge vor Wochen ohne Internet hält viele beim alten Tarif. Das Gesetz ist hier auf deiner Seite. Beim [Anbieterwechsel](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/) darf der Anschluss laut [§ 59 des Telekommunikationsgesetzes](https://www.gesetze-im-internet.de/tkg_2021/__59.html) höchstens einen Arbeitstag lang ausfallen.
 
 Dauert es länger, steht dir Geld zu. Die [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/telefon-oder-internetanbieterwechsel-hoechstens-ein-tag-ohne-leitung-11248) nennt 10 € oder 20 % des Monatspreises für jeden weiteren Arbeitstag. Es gilt der höhere Betrag.
 
@@ -203,7 +203,7 @@ Cashback kommt selten von allein. Ohne Termin im Kalender wird aus dem Bonus ein
 Ein Sicherheitspaket mit Gratis-Phase wird danach oft kostenpflichtig. Bestell es ab, bevor es kostet.
 
 ### Fehler 4: Zu viel Tempo buchen
-Mehr Bandbreite hebt die Grundgebühr jeden Monat. Wie viel du brauchst, zeigt der Ratgeber [DSL-Tarif für dein Zuhause](../../posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/).
+Mehr [Bandbreite](../../posts/2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein/) hebt die Grundgebühr jeden Monat. Wie viel du brauchst, zeigt der Ratgeber [DSL-Tarif für dein Zuhause](../../posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/).
 
 ### Fehler 5: Doppelt kündigen
 Kündigst du selbst und der neue Anbieter gleichzeitig, geraten Termine durcheinander. Kläre vorher, wer es tut.

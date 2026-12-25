@@ -149,7 +149,7 @@ Taste dich langsam heran: eine Vierteldrehung, schließen, prüfen. Mach vorher 
 
 Das kommt häufig vor. Alte, undichte Fenster haben nebenbei gelüftet. Nach dem Abdichten bleibt die Feuchtigkeit vom Kochen, Duschen und Schlafen im Raum.
 
-Dagegen hilft Stoßlüften. Die [Verbraucherzentrale](https://www.verbraucherzentrale.de/energiebildung-fuer-ukrainerinnen/heizen-lueften-schimmel) rät, die Luft drei- bis viermal am Tag komplett auszutauschen, bei Frost reichen dafür drei bis fünf Minuten. Öffne die Fenster also kurz und ganz. Dreh dabei die Heizung unter dem Fenster zu.
+Dagegen hilft Stoßlüften. Die [Verbraucherzentrale](https://www.verbraucherzentrale.de/energiebildung-fuer-ukrainerinnen/heizen-lueften-schimmel) rät, die Luft drei- bis viermal am Tag komplett auszutauschen, bei Frost reichen dafür drei bis [fünf Minuten](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/). Öffne die Fenster also kurz und ganz. Dreh dabei die Heizung unter dem Fenster zu.
 
 Ein Hygrometer für wenige Euro zeigt dir, ob es reicht. Liegt die Luftfeuchte im Winter regelmäßig [über 50 %](https://www.verbraucherzentrale.de/energiebildung-fuer-ukrainerinnen/heizen-lueften-schimmel), steigt die Gefahr für Schimmel.
 

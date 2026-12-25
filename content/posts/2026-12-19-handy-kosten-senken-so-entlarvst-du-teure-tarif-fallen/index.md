@@ -167,7 +167,7 @@ Ziehe mögliche Wechselboni von der Summe ab.
 Teile die Gesamtsumme durch 24 Monate (Rechenbeispiel).
 
 ### 3. Kündigungsfenster sichern
-Setze eine Erinnerung drei Monate (Modellannahme) vor Ende der Kündigungsfrist.
+Setze eine Erinnerung drei Monate (Modellannahme) vor Ende der [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/).
 So verpasst du nie wieder den rechtzeitigen Absprung.
 Wer die Frist verpasst, zahlt oft ein weiteres Jahr (Modellwert) den hohen Preis.
 Das verhinderst du durch eine einfache Kalendernotiz.
@@ -196,7 +196,7 @@ Aber Vorsicht bei der Schweiz oder Großbritannien. Hier entstehen oft horrende 
 
 **Checkliste für deinen Tarif-Check:**
 * Aktuellen Datenverbrauch in den Smartphone-Einstellungen prüfen.
-* Kündigungsfrist des alten Vertrags im Kalender markieren.
+* [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) des alten Vertrags im Kalender markieren.
 * Drittanbietersperre beim neuen Anbieter sofort einrichten.
 * Datenautomatik im Kundenportal deaktivieren.
 * Reale Netzabdeckung am Arbeitsplatz und Wohnort prüfen.

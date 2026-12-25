@@ -66,6 +66,7 @@ quellen:
 faktencheck: 2026-12-21
 ---
 
+
 Draußen sinken die Temperaturen. Der erste Frost kündigt sich an. Du gehst zum Heizkörper in deinem Wohnzimmer und drehst den Thermostatkopf auf Stufe 3.
 
 Ein leises Gluckern verrät, dass das warme Wasser nun durch die Rohre fließt. In diesem Moment beginnt für Millionen Haushalte die teuerste Zeit des Jahres.
@@ -215,7 +216,7 @@ Ein strukturierter Check deiner Verträge gibt dir ein gutes Gefühl. Du weißt,
 
 ## Heizkosten senken Winter: Zusätzliche Tipps für die Praxis
 
-Ein günstiger Tarif ist die halbe Miete. Die andere Hälfte ist dein Verhalten. Du kannst deine [Heizkosten senken](../../posts/2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig/) im Winter, indem du kleine [Änderungen](../../posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/) vornimmst.
+Ein günstiger Tarif ist die halbe Miete. Die andere Hälfte ist dein Verhalten. Du kannst deine [Heizkosten senken](../../posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/) im Winter, indem du kleine [Änderungen](../../posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/) vornimmst.
 
 In einer Beispielrechnung spart jede Grad weniger Raumtemperatur etwa 6 % Energie. Du musst nicht frieren; oft reicht es, selten genutzte Räume weniger stark zu beheizen.
 
