@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-25 13:57 UTC",
+  "erzeugt": "2026-12-25 22:23 UTC",
   "uebersicht": {
     "gesamt": 183,
     "ratgeber": 6,
@@ -17865,8 +17865,8 @@
     {
       "slug": "2026-12-25-wlan-repeater-vs-powerline",
       "titel": "WLAN Repeater: Vs. Powerline",
-      "fassung_sha256": "33d43f92470a338dc4465f521e16295c11b6c6e7bc5bd4453a6d249632296d3f",
-      "text_sha256": "b7fb2b59f3dcc292ccc9197e34c4d946145f59f2e34e21950b2f25c6d593f2ce",
+      "fassung_sha256": "4366fa780484cb56ac4dc23de27ffcda57cb658f125811b93eaa708dd081a040",
+      "text_sha256": "80b664eb8bdcd97bacac0b0ad3ae5f458eafd6a398254defe0ebf85844904c9d",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 0,
