@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T00:46:25Z",
+  "generated": "2026-12-25T00:03:32Z",
   "overall": "rot",
   "buckets": {
     "Content-Pipeline": {
@@ -55,7 +55,7 @@
       "lines": [
         "1/10 Kanäle live (Mastodon)",
         "9 im Standby ohne Zugangsdaten (Bluesky, LinkedIn, X (Twitter), Threads, Facebook (Seite), Instagram, Pinterest, Telegram (Kanal), Reddit) – docs/RUNBUCH-SOCIAL-SECRETS.md",
-        "letzter erfolgreicher Post vor 0.2 Tag(en)"
+        "letzter erfolgreicher Post vor 1.2 Tag(en)"
       ],
       "sources": [
         "data/social/state.yaml",
@@ -68,7 +68,7 @@
       "level": "rot",
       "lines": [
         "noch kein echter Listenversand protokolliert (nur Tests/Bestätigungen)",
-        "5 Artikel in der Warteschlange, ältester 53 Tag(e) alt"
+        "5 Artikel in der Warteschlange, ältester 54 Tag(e) alt"
       ],
       "sources": [
         "data/newsletter_journal.jsonl",
@@ -79,7 +79,7 @@
     "Sitzungen & Key Results": {
       "level": "gruen",
       "lines": [
-        "letzte Sitzung 2026-12-21 (vor 3 Tag(e)) · 1 Sitzung(en) in 30 Tagen: 2 PRs geprüft, 4 Meldungen geschlossen, 2 Heilungen, 1 offene Restpunkt(e)",
+        "letzte Sitzung 2026-12-21 (vor 4 Tag(e)) · 1 Sitzung(en) in 30 Tagen: 2 PRs geprüft, 4 Meldungen geschlossen, 2 Heilungen, 1 offene Restpunkt(e)",
         "letzter Eintrag: CI-Reparatur, Ponytail-Zuordnung und Restpunkt-Schluss",
         "Laufzeiten: #1645 (gate 14.9 min); #1660 (gate 9.4 min, regression 41.8 min)",
         "1 offene Restpunkt(e): pull_request_target-Policy für Public-Repos erlauben (Operator, Web-UI unter Settings → Actions) – bis dahin liefert der tägliche Nachlauf (04:40 UTC)"
