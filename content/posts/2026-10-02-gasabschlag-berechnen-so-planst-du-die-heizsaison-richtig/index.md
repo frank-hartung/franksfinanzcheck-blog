@@ -63,7 +63,6 @@ quellen:
 kurzantwort: "Nimm deinen Jahresverbrauch mal den Arbeitspreis und addiere den Grundpreis für zwölf Monate. Teile die Summe durch die Zahl deiner Abschläge. Ein niedriger Abschlag spart kein Geld: Was fehlt, zahlst du mit der Jahresabrechnung nach."
 ---
 
-
 Deinen Gasabschlag berechnen, das übernimmt normalerweise der Anbieter. Im Grunde wettet er dabei auf deinen Winter: Er schätzt, wie viel du heizt, und verteilt die Kosten auf feste Raten. Liegt er daneben, merkst du es erst mit der Jahresabrechnung.
 
 So lange musst du nicht warten. Mit drei Zahlen von deiner letzten Rechnung kommst du selbst auf den passenden Betrag.
@@ -144,7 +143,7 @@ Dafür gibt es zwei Gründe: mehr erwarteter Verbrauch oder ein höherer Preis. 
 
 Ist der Preis gestiegen, gelten feste Regeln. Bei einem Sondervertrag muss dich der Anbieter nach [§ 41 Abs. 5 EnWG](https://www.gesetze-im-internet.de/enwg_2005/__41.html) mindestens einen Monat vorher informieren. Du darfst dann zum Tag der Änderung kündigen, ohne die normale Frist abzuwarten.
 
-Es gibt Ausnahmen, zum Beispiel wenn nur eine geänderte Umsatzsteuer weitergegeben wird. Für die Grundversorgung gelten eigene Regeln. Beides erklärt Schritt für Schritt der Ratgeber [Preisgarantie Gas: So prüfst du das Schreiben](../../posts/2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen/).
+Es gibt Ausnahmen, zum Beispiel wenn nur eine geänderte Umsatzsteuer weitergegeben wird. Für die Grundversorgung gelten eigene Regeln. Beides erklärt [Schritt für Schritt](../../posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/) der Ratgeber [Preisgarantie Gas: So prüfst du das Schreiben](../../posts/2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen/).
 
 > 💶 **Spar-Tipp zwischendurch:** Steigt dein Arbeitspreis, rechne die Jahreskosten neu und stell sie neben zwei andere Angebote: [**Gastarif prüfen**](/go/gas/)
 
