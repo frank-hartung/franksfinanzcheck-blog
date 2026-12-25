@@ -66,7 +66,7 @@ Ob die Erhöhung in Ordnung ist, klärst du mit zwei Unterlagen: dem Schreiben u
 
 ![Merkkarte: Kernaussagen zu Preisgarantie Gas: So prüfst du das Schreiben](abbildung-merkkarte.svg)
 
-*Abbildung: Merkkarte zu „[Preisgarantie Gas](../../posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/): So prüfst du das Schreiben“ (eigene Darstellung aus diesem Beitrag).*
+*Abbildung: Merkkarte zu „Preisgarantie Gas: So prüfst du das Schreiben“ (eigene Darstellung aus diesem Beitrag).*
 
 ## Das Wichtigste in Kürze
 
