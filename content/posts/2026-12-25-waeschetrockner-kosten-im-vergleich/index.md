@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 5af89804528bc14239bd5d2563053a7c164ef720ddebe5ab77b8fca19193067e
+    sha256: 122055cf812a6c439557c670d280fed2887a19604de44cd46228ddb03f3cf21b
     geprueft_am: 2026-12-25
 faktenfrische_aliases:
   - "2026-12-22-waeschetrockner-kosten-im-vergleich"

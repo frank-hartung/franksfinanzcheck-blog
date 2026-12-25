@@ -31,7 +31,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: a5480cec51b55971399bb4e3b7a458d3c7b5c79066cdf24e2563886de1401bde
+    sha256: 805a663d3b22f9e16abb6fdd50c3103e24280fd772c4f6ee667cd93dd25bf079
     geprueft_am: 2026-12-25
 faktencheck: 2026-11-17
 faktenfrische_aliases:
@@ -69,7 +69,7 @@ faktenfrische_aliases:
   - "2026-12-24-vorrat-planen-leicht-gemacht-so-sparst-du-beim"
 ---
 
-Vorrat planen im Check: Du stehst vor dem Supermarktregal und die XXL‑Packung Nudeln lockt mit einem roten Rabattschild.  
+Vorrat planen im Check: Du stehst vor dem Regal, die XXL‑Packung Nudeln lockt mit rotem Rabatt.  
 Zu Hause stapeln sich bereits angebrochene Tüten in der hintersten Ecke deines Schranks.  
 Dein tatsächlicher Verbrauch entscheidet, ob du am Ende wirklich Geld sparst.  
 Gute Planung ersetzt spontane Käufe und gibt dir die volle Kontrolle über dein Budget zurück.  
