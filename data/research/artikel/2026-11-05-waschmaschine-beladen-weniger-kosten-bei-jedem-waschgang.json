@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
   "titel": "Waschmaschine beladen: Weniger Kosten bei jedem Waschgang",
-  "erzeugt": "2026-12-24 11:55 UTC",
+  "erzeugt": "2026-12-25 11:46 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 49,
+    "grund": "50 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 50,
     "intervall": 45,
     "frist": "2026-12-20",
-    "restlaufzeit": -4
+    "restlaufzeit": -5
   },
   "geo": {
     "punkte": 6,
@@ -67,9 +67,22 @@
       "zitierbar": true
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "In der Modellrechnung kostet eine volle Ladung rund 0,57 €, zwei halbe Ladungen kosten rund 0,85 bis 0,99 €.",
+      "stelle": "In der Modellrechnung kostet eine volle Ladung rund 0,57 €, zwei halbe Ladungen kosten rund 0,85 bis 0,99 €.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Tabelle zeigt deutlich: Die \"Warten-Strategie\" ist finanziell am sinnvollsten.",
+      "stelle": "Die Tabelle zeigt deutlich: Die \"Warten-Strategie\" ist finanziell am sinnvollsten.",
+      "beleg": ""
+    }
+  ],
   "fehler": [],
-  "fassung_sha256": "ac4dc433fe4f9eb632d7b1c3b1795878d4b0943b7b4aadbcf278515308751406",
+  "fassung_sha256": "0b4c64f95d0f32f585d543d4328e1683972c73c7cf2e58f92be60798783666d5",
   "text_sha256": "9ebadbccb5701703cf9ba9776ddc85c0951e9104b86b4ebdadfa418bf436a6ae",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
 }

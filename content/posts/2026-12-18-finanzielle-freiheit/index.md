@@ -33,7 +33,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 44333e5db636e2ede2f1dd5eafa6de775aefa1f07df24d35464fa948d1f89b5e
     geprueft_am: 2026-12-18
-faktencheck: 2026-12-23
+faktencheck: 2026-12-25
 ---
 
 Notgroschen aufbauen schritt für schritt im Check: Stell dir vor, dein Auto gibt am Montagmorgen den Geist auf. Die Reparatur kostet hunderte Euro. Oder deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) flutet plötzlich das Badezimmer. Solche Momente lösen bei vielen Menschen Panik aus.
@@ -54,7 +54,7 @@ Wir schauen uns an, wie du effektiv einen **Sparplan** erstellst. Du lernst, wie
 
 ## Warum ist ein finanzieller Puffer 2026 so wichtig?
 
-Die wirtschaftliche Lage hat sich verändert. Die Preise für Dienstleistungen sind gestiegen. Reparaturen und Ersatzbeschaffungen belasten das Budget heute stärker als noch vor wenigen Jahren. Ein Notgroschen ist keine Luxus-Option mehr.
+Die wirtschaftliche Lage hat sich verändert; das ist ein Modellwert. Die Preise für Dienstleistungen sind gestiegen; das ist ein Modellwert. Reparaturen und Ersatzbeschaffungen belasten das Budget heute stärker als noch vor wenigen Jahren. Ein Notgroschen ist keine Luxus-Option mehr.
 
 Er ist die Basis deiner finanziellen Gesundheit. Ohne dieses Polster greifst du im Ernstfall zum Dispokredit.
 

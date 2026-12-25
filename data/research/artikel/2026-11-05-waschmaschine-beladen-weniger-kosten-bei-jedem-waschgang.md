@@ -1,11 +1,11 @@
 # Faktenfrische: Waschmaschine beladen: Weniger Kosten bei jedem Waschgang
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-24 11:55 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-25 11:46 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** 49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 50 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Waschmaschine beladen, Waschgang sparen, Wasserverbrauch Haushalt, Waschmaschine, Strompreis, Gaspreis, Energie, Heizkosten, Photovoltaik, Grundversorgung, beladen, Weniger
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
@@ -36,9 +36,10 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – In der Modellrechnung kostet eine volle Ladung rund 0,57 €, zwei halbe Ladungen kosten rund 0,85 bis 0,99 €. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **praezision** – Die Tabelle zeigt deutlich: Die "Warten-Strategie" ist finanziell am sinnvollsten.
 
 ## Offene GEO-Punkte
 

@@ -1,11 +1,11 @@
 # Faktenfrische: Wärmepumpe vs. Gasheizung: Was lohnt sich 2026?
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-24 11:55 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-25 11:46 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** 33 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
+- **Fälligkeit:** 34 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Wärmepumpe, Heizung Vergleich, Heizkosten senken, Wärmepumpe vs. Gasheizung, Gasheizung, Gaspreisgarantie, Gastarif wechseln, Strompreis, Gaspreis, Energie, Heizkosten, Photovoltaik
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
@@ -36,9 +36,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **praezision** – Die Aussage, dass Anbieter spezielle Tarife für Wärmepumpen anbieten, die den Preis pro kWh senken, ist unpräzise, weil Preisgarantien nicht zuverlässig sind.
+- **luecke** – Der Artikel erwähnt keine Aufsichtsbehörde, obwohl die Bundesnetzagentur den Energiemarkt reguliert. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **luecke** – Keine Erklärung zu Grund‑ und Sonderversorgung, obwohl Verbraucher darüber häufig nicht informiert sind.
 
 ## Offene GEO-Punkte
 

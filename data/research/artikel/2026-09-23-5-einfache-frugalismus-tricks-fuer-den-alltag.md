@@ -1,11 +1,11 @@
 # Faktenfrische: 5 einfache Frugalismus-Tricks für den Alltag
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-24 11:55 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-25 11:46 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-23-5-einfache-frugalismus-tricks-fuer-den-alltag/index.md`
 - **Themenwelt:** frugalismus
-- **Fälligkeit:** 48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** 5 einfache Frugalismus-Tricks für den Alltag, Frugalismus-Tricks, Frugalismus, Geld sparen, minimalistisch leben, 5 einfache Frugalismus Tricks für den Alltag, Inflation, Verbraucherpreise, Sparquote, Haushaltsbudget, einfache, Tricks
 - **Kanäle:** rss:Statistisches Bundesamt – Pressemitteilungen, web:destatis.de
@@ -27,9 +27,12 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Im Oktober 2026 lag die Teuerung bei +2,8 %, bei Energie bei +14,9 % und bei Nahrungsmitteln bei +0,4 % (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **praezision** – Schon einfache Routinen sparen oft 300 € bis 1.000 € pro Jahr (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **praezision** – Dann sparst du zusammen 44 € pro Monat. Das sind 528 € pro Jahr. (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **praezision** – Ein separates Tagesgeldkonto schützt gute Vorsätze oft besser als reine Disziplin. (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
 
 ## Offene GEO-Punkte
 

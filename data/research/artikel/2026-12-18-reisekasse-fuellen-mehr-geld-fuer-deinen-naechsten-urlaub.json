@@ -1,16 +1,16 @@
 {
   "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
   "titel": "Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub",
-  "erzeugt": "2026-12-24 11:55 UTC",
+  "erzeugt": "2026-12-25 11:46 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 1 Tagen (Intervall 30 Tage)",
-    "alter_tage": 1,
+    "grund": "frisch geprüft vor 2 Tagen (Intervall 30 Tage)",
+    "alter_tage": 2,
     "intervall": 30,
     "frist": "2027-01-22",
-    "restlaufzeit": 29
+    "restlaufzeit": 28
   },
   "geo": {
     "punkte": 5,
@@ -82,9 +82,16 @@
       "zitierbar": false
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Der Artikel gibt keinerlei Hinweise zu Verbraucherrechten und Kostenfallen beim Buchen von Reisen, obwohl die Verbraucherzentrale dazu umfassende Informationen bereitstellt.",
+      "stelle": "Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird.",
+      "beleg": ""
+    }
+  ],
   "fehler": [],
   "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
   "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

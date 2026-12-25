@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
   "titel": "Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen",
-  "erzeugt": "2026-12-24 11:55 UTC",
+  "erzeugt": "2026-12-25 11:46 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
-    "alter_tage": 1,
+    "grund": "frisch geprüft vor 2 Tagen (Intervall 45 Tage)",
+    "alter_tage": 2,
     "intervall": 45,
     "frist": "2027-02-06",
-    "restlaufzeit": 44
+    "restlaufzeit": 43
   },
   "geo": {
     "punkte": 6,
@@ -106,9 +106,28 @@
       "zitierbar": false
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die genannte Faustregel von drei bis sechs Netto‑Monatsgehältern als Notgroschen‑Höhe angegeben.",
+      "stelle": "Faustregel: Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter ein, um unvorhersehbare Krisen ohne Schulden zu überstehen.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
+    },
+    {
+      "typ": "luecke",
+      "text": "Behauptung, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft attraktive Zinsen liefert, fehlt jede Datenbasis.",
+      "stelle": "Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren, ohne unnötiges Risiko einzugehen.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
+    },
+    {
+      "typ": "luecke",
+      "text": "Angabe zu Neukunden‑Angeboten (zeitlich begrenzt, sehr hohe Zinsen) ist unbelegt.",
+      "stelle": "Neukunden-Angebote: Diese sind oft zeitlich begrenzt (z. B. für 3 oder 6 Monate) und bieten sehr hohe Zinsen; das ist ein Beispielwert.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
+    }
+  ],
   "fehler": [],
   "fassung_sha256": "8a21147531bdb940fd41c43118a3f30f54268e718bfba103911b9f707d08933f",
   "text_sha256": "2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
 }

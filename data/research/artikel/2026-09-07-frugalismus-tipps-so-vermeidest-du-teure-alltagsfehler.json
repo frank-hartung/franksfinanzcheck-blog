@@ -1,16 +1,16 @@
 {
   "slug": "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
   "titel": "Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick",
-  "erzeugt": "2026-12-24 11:55 UTC",
+  "erzeugt": "2026-12-25 11:46 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 48,
+    "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 49,
     "intervall": 45,
     "frist": "2026-12-21",
-    "restlaufzeit": -3
+    "restlaufzeit": -4
   },
   "geo": {
     "punkte": 6,
@@ -41,9 +41,22 @@
       "zitierbar": true
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Realistisches Potenzial: Schon kleine Anpassungen sparen oft 1.200 bis 3.700 € pro Jahr als Beispielwert.",
+      "stelle": "Realistisches Potenzial: Schon kleine Anpassungen sparen oft 1.200 bis 3.700 € pro Jahr als Beispielwert.",
+      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Legst du diese Summe jedes Jahr mit rund 7 % Rendite an, stehen nach 20 Jahren etwa 150.000 € auf dem Depot.",
+      "stelle": "Legst du diese Summe jedes Jahr mit rund 7 % Rendite an, stehen nach 20 Jahren etwa 150.000 € auf dem Depot.",
+      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
+    }
+  ],
   "fehler": [],
-  "fassung_sha256": "ed04aa9312f9d8c11c8056334ab12671c2b5331e9c99257dfade3928884dc539",
+  "fassung_sha256": "13aa595b57646bc1ddfcb081f8c411bd9ca1538df2978da1939d70ed4c30f35a",
   "text_sha256": "532abfbc238c38a16fee41210bd0f8949492cce3be181af2e2002cc25a100f67",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
 }

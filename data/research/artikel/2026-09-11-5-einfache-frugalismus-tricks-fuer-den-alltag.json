@@ -1,16 +1,16 @@
 {
   "slug": "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag",
   "titel": "5 einfache Frugalismus-Tricks für den Alltag: Geld sparen",
-  "erzeugt": "2026-12-24 11:55 UTC",
+  "erzeugt": "2026-12-25 11:46 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 48,
+    "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 49,
     "intervall": 45,
     "frist": "2026-12-21",
-    "restlaufzeit": -3
+    "restlaufzeit": -4
   },
   "geo": {
     "punkte": 6,
@@ -41,9 +41,28 @@
       "zitierbar": true
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Preissteigerung bei Nahrungsmitteln von +0,4 % im Oktober 2026 wird angegeben, ohne Nachweis.",
+      "stelle": "Bei Nahrungsmitteln betrug der Zuwachs 0,4 %; das ist ein Beispielwert.",
+      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
+    },
+    {
+      "typ": "praezision",
+      "text": "Angabe, dass ein Grad weniger Raumtemperatur 6 % Heizenergie spart, fehlt an konkreter Quelle und Messgrundlage.",
+      "stelle": "Ein Grad weniger Raumtemperatur kann grob **6 % Heizenergie** sparen; das ist ein Modellwert.",
+      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
+    },
+    {
+      "typ": "praezision",
+      "text": "Behauptung, dass ein Fixkosten‑Check bei CHECK24 „oft mehr als zehn kleine Verbote“ einspart, ist nicht quantifiziert und nicht belegt.",
+      "stelle": "Ein Tarifcheck bei Strom, Internet oder Versicherungen spart oft mehr als zehn kleine Verbote.",
+      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
+    }
+  ],
   "fehler": [],
   "fassung_sha256": "320a2d941470de4bba99e70ae04864badb52b94e999c200185727a24d15befe7",
   "text_sha256": "76a4c26fd050609a53d14ee02f1c8ffdc45c27b275bbd06265c098a4c0de3797",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
 }

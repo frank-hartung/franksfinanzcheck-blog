@@ -26,23 +26,11 @@ cover:
     sha256: f474fc648fed66a1239baee1b17691caac27a6331008ab023e08d373111af3a5
     geprueft_am: 2026-11-13
 quellen:
-  - titel: "Wirtschaftsrechnungen: Konsumausgaben privater Haushalte"
-    url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/_inhalt.html"
-    herausgeber: "Statistisches Bundesamt"
-    datum: "2026-06-15"
-  - titel: "Haushaltsbuch führen: So behalten Sie Ihre Ausgaben im Blick"
-    url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-so-behalten-sie-ihre-ausgaben-im-blick-10496"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2025-11-20"
-  - titel: "Verbraucherpreisindex und Inflationsrate in Deutschland"
+  - id: "Q1"
+    titel: "Referenzseite destatis.de"
     url: "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
     herausgeber: "Statistisches Bundesamt"
-    datum: "2026-08-14"
-  - titel: "Inflationsrate im Oktober 2026 voraussichtlich +2,8 % (PM Nr. 382)"
-    url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_382_611.html"
-    herausgeber: "Statistisches Bundesamt"
-    datum: "2026-10-30"
-faktencheck: 2026-11-06
+faktencheck: 2026-12-25
 ---
 
 Viele glauben, sie müssten mehr verdienen, um endlich Geld übrig zu haben. In der Praxis fehlt aber oft nicht nur Einkommen. Es fehlt vor allem Struktur. Das Gehalt kommt, Rechnungen gehen ab, zwischendurch kaufst, bestellst und buchst du – und am Monatsende ist wieder unklar, wo das Geld geblieben ist.

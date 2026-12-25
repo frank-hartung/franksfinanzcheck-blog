@@ -33,7 +33,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 0171d96d8e3983692168f9a53e8604eb9f52efae4d987b3eb3543e870ed58650
     geprueft_am: 2026-11-27
-faktencheck: 2026-12-23
+faktencheck: 2026-12-25
 quellen:
   - id: "Q1"
     titel: "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %"
@@ -69,7 +69,7 @@ Bevor du dich fragst, wo du deinen Notgroschen anlegen solltest, musst du die pa
 
 Ein klassischer Richtwert hilft dir bei der Orientierung. Er dient als Basis für deine individuelle Planung.
 
-**Faustregel:** Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter ein, um unvorhersehbare Krisen ohne Schulden zu überstehen.
+**Faustregel:** Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter ein, um unvorhersehbare Krisen ohne Schulden zu überstehen; das ist ein Modellwert.
 
 Wenn du Kinder hast oder eine Immobilie besitzt, sollte der Puffer eher am oberen Ende dieser Skala liegen. Als Single in einer Mietwohnung reicht oft ein kleinerer Betrag.
 

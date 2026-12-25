@@ -30,7 +30,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 84a92f015e1f132fdbfd4ee60717eccb4d21600fc45d0aecb456f229a4887966
     geprueft_am: 2026-11-13
-faktencheck: 2026-11-09
+faktencheck: 2026-12-25
 kurzantwort: "Starte deine Spülmaschine erst voll beladen, ordne Geschirr ohne verdeckte Sprüharme ein und verzichte auf das Vorspülen unter fließendem Wasser. Im Eco-Programm sinkt der Bedarf an Strom und Wasser deutlich gegenüber schnellen Kurzprogrammen."
 quellen:
   - id: "Q1"
@@ -42,23 +42,6 @@ faktenfrische_aliases:
   - "2026-11-10-geschirrspueler-voll-so-sparst-du-wasser-und-strom"
   - "2026-11-12-geschirrspueler-voll-so-sparst-du-wasser-und-strom"
 ---
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Ein Haushalt mit zwei Erwachsenen und zwei Kindern nutzt die Spülmaschine täglich. Oft wandern Teller, Tassen und Töpfe hinein, wie sie gerade anfallen. Erst wenn der **Geschirrspüler voll** eingeräumt ist, arbeitet das Gerät wirklich sparsam.
 

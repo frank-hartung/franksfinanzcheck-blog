@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-20-waermepumpe-vs-gasheizung-was-lohnt-sich-2026",
   "titel": "Wärmepumpe vs. Gasheizung: Was lohnt sich 2026?",
-  "erzeugt": "2026-12-24 11:55 UTC",
+  "erzeugt": "2026-12-25 11:46 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "saisonal",
-    "grund": "33 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
-    "alter_tage": 33,
+    "grund": "34 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 34,
     "intervall": 30,
     "frist": "2026-12-21",
-    "restlaufzeit": -3
+    "restlaufzeit": -4
   },
   "geo": {
     "punkte": 5,
@@ -69,9 +69,28 @@
       "zitierbar": true
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "praezision",
+      "text": "Die Aussage, dass Anbieter spezielle Tarife für Wärmepumpen anbieten, die den Preis pro kWh senken, ist unpräzise, weil Preisgarantien nicht zuverlässig sind.",
+      "stelle": "Viele Anbieter bieten spezielle Tarife für Wärmepumpen an, die den Preis pro Kilowattstunde senken.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Artikel erwähnt keine Aufsichtsbehörde, obwohl die Bundesnetzagentur den Energiemarkt reguliert.",
+      "stelle": "Die Preise schwanken zwar von Jahr zu Jahr am Markt. Doch das Prinzip für die Rechnung bleibt immer gleich.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Erklärung zu Grund‑ und Sonderversorgung, obwohl Verbraucher darüber häufig nicht informiert sind.",
+      "stelle": "Im Jahr 2026 gibt es große Lücken zwischen festen Tarifen und offenen Preisen.",
+      "beleg": ""
+    }
+  ],
   "fehler": [],
   "fassung_sha256": "215aad57baf5eb4ecff4db096aeba5dd9afc4e0b67786b928f50ec4fdb4213da",
   "text_sha256": "13abdb1526610a68211fd1663ea54f43d532dce013b2aeb83d9ecb173a94b31d",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
 }

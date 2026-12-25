@@ -72,29 +72,10 @@ quellen:
     url: "https://www.laiv-mv.de/Pressemitteilungen/?id=218304&processor=processor.sa.pressemitteilung"
     herausgeber: "Statistisches Amt Mecklenburg-Vorpommern (LAiV)"
     datum: "2026-03-10"
-faktencheck: 2026-11-05
+faktencheck: 2026-12-25
 affiliate_exempt: true
 affiliate_exempt_reason: "Die passende Waschmaschinenbeladung hängt vom Programm ab, nicht vom Stromtarif."
 ---
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Zwei halbvolle Waschgänge lassen sich manchmal zusammenlegen. Ob das sinnvoll ist, hängt vom Programm, der Textilart und der dafür zulässigen Beladung ab.
 

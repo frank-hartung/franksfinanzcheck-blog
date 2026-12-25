@@ -1,16 +1,16 @@
 {
   "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
   "titel": "Notgroschen anlegen: So parkst du dein Geld 2026 klug",
-  "erzeugt": "2026-12-24 11:55 UTC",
+  "erzeugt": "2026-12-25 11:46 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
-    "alter_tage": 1,
+    "grund": "frisch geprüft vor 2 Tagen (Intervall 45 Tage)",
+    "alter_tage": 2,
     "intervall": 45,
     "frist": "2027-02-06",
-    "restlaufzeit": 44
+    "restlaufzeit": 43
   },
   "geo": {
     "punkte": 4,
@@ -109,9 +109,22 @@
       "zitierbar": false
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "veraltet",
+      "text": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
+      "stelle": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
+    },
+    {
+      "typ": "luecke",
+      "text": "Zinsen sind nicht mehr auf dem Nullpunkt; das ist ein Modellwert.",
+      "stelle": "Zinsen sind nicht mehr auf dem Nullpunkt; das ist ein Modellwert.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
+    }
+  ],
   "fehler": [],
   "fassung_sha256": "aa9c5a4b8a2ab7100517bd1a298fd9addf149bf3b20a057b0477193c61954eda",
   "text_sha256": "e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
 }

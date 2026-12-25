@@ -1,16 +1,16 @@
 {
   "slug": "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026",
   "titel": "50-30-20-Regel: Beherrsche dein Budget – Fixkosten senken",
-  "erzeugt": "2026-12-24 11:55 UTC",
+  "erzeugt": "2026-12-25 11:46 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "48 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 48,
+    "grund": "49 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 49,
     "intervall": 45,
     "frist": "2026-12-21",
-    "restlaufzeit": -3
+    "restlaufzeit": -4
   },
   "geo": {
     "punkte": 6,
@@ -45,5 +45,5 @@
   "fehler": [],
   "fassung_sha256": "ff24f291daf309800fdea92f7113dfe6881547d9efe5a3484b3fa68d75dc7fa5",
   "text_sha256": "34ab1d55104fee3424d0f4e33d1fe338c6054d373ae242f5c2f0824870d4e117",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen"
 }

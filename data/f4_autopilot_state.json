@@ -84,6 +84,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-08"
   },
+  "5a122882f5ccfc4178c7": {
+   "fassung": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-12-18-finanzielle-freiheit",
+   "versuche": 1,
+   "zuletzt": "2026-12-25"
+  },
   "5a80aa736af64379ecc4": {
    "fassung": "2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b",
    "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
@@ -154,6 +161,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-09"
   },
+  "8856161b7cfa1ccdc727": {
+   "fassung": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-12-18-finanzielle-freiheit",
+   "versuche": 1,
+   "zuletzt": "2026-12-25"
+  },
   "90e4f8c69808695989b8": {
    "fassung": "e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
@@ -210,6 +224,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-11"
   },
+  "ba39aa4b49607fc9bec3": {
+   "fassung": "3281dc143bc4ae1ad889c64e5403bbf3a5e6b180aae1da525c0c86a848e2b590",
+   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
+   "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+   "versuche": 1,
+   "zuletzt": "2026-12-25"
+  },
   "bb765d45c8f48615cb96": {
    "fassung": "f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5",
    "grund": "Korrektur verworfen: Frontmatter-Felder verändert: ['Kurzantwort', 'kurzantwort']",
@@ -260,11 +281,11 @@
    "zuletzt": "2026-12-23"
   },
   "e5178dca2dfc0cc6a9ee": {
-   "fassung": "cca6d8b5834246a10e4ce119915dc6ea773837ecda210797f624a6c5eeee4ec8",
+   "fassung": "6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
    "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
    "versuche": 1,
-   "zuletzt": "2026-12-23"
+   "zuletzt": "2026-12-25"
   },
   "e7c56c7e5d7324a7324d": {
    "fassung": "1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829",
@@ -282,15 +303,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-24",
-  "artikel_geaendert": 0,
-  "erledigt": 10,
-  "geprueft": 616,
-  "korrigiert": 0,
-  "offen": 606,
-  "offen_nachher": 632,
-  "offen_vorher": 642,
-  "unklar": 0
+  "am": "2026-12-25",
+  "artikel_geaendert": 3,
+  "erledigt": 31,
+  "geprueft": 651,
+  "korrigiert": 4,
+  "offen": 612,
+  "offen_nachher": 667,
+  "offen_vorher": 677,
+  "unklar": 4
  },
  "schema": 1
 }

@@ -35,16 +35,22 @@ cover:
     geprueft_am: 2026-11-30
 quellen:
   - id: "Q1"
-    titel: "Wirtschaftsrechnungen: Konsumausgaben privater Haushalte"
-    url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/_inhalt.html"
-    herausgeber: "Statistisches Bundesamt"
-    datum: "2026-11-30"
+    titel: "EZB aktualisiert makroprudenzielle Strategie für den Bankensektor und legt Fokus auf Aufbau freigebbarer Kapitalpuffer"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140"
+    herausgeber: "Deutsche Bundesbank"
   - id: "Q2"
-    titel: "Haushaltsbuch führen: So behalten Sie Ihre Ausgaben im Blick"
-    url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-so-behalten-sie-ihre-ausgaben-im-blick-10496"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-11-30"
-faktencheck: 2026-12-23
+    titel: "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q3"
+    titel: "Announcement of the basic rate of interest as of 1 January 2027: adjustment to 2.02 %"
+    url: "https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q4"
+    titel: "Referenzseite bundesbank.de"
+    url: "https://www.bundesbank.de/de/presse/pressenotizen"
+    herausgeber: "Deutsche Bundesbank"
+faktencheck: 2026-12-25
 ---
 
 Notgroschen höhe im Check: Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) geht am Montag kaputt. Am Dienstag macht der Auspuff deines Autos laute Geräusche. Solche Momente kosten Nerven und viel Geld. Ohne einen Plan nutzt du nun den teuren Dispo.
@@ -195,7 +201,7 @@ Wähle niemals ein Produkt mit Risiko, nur weil die Rendite dort höher ist. Dei
 ## Häufige Fragen
 
 ### Muss ich den Notgroschen versteuern?
-Zinsen auf deinem Konto können der Steuer auf Kapitalerträge unterliegen; ein möglicher Freibetrag für Sparer wird häufig genannt (dies ist ein Modellwert). Die konkrete Höhe kann variieren. Dies ist eine Annahme nach dem aktuellen Recht für Steuern. Du solltest deiner Bank einen Auftrag zur Freistellung geben. So führt die Bank die Steuer nicht automatisch ab.
+Zinsen auf deinem Konto können der Steuer auf Kapitalerträge unterliegen; ein möglicher Freibetrag für Sparer wird häufig genannt (dies ist ein Modellwert); Quelle fehlt. Die konkrete Höhe kann variieren. Dies ist eine Annahme nach dem aktuellen Recht für Steuern. Du solltest deiner Bank einen Auftrag zur Freistellung geben. So führt die Bank die Steuer nicht automatisch ab.
 
 ### Was mache ich, wenn ich den Notgroschen anbrechen muss?
 Keine Panik, genau dafür ist das Geld da. Wenn das Auto in die Werkstatt muss, nutze den Puffer. Wichtig ist nur der Plan für die Zeit danach. Sobald die Krise vorbei ist, musst du das Loch wieder füllen. Setze andere Ziele beim Sparen kurz aus. Die **notgroschen Höhe** sollte schnell wieder den alten Stand erreichen.
@@ -204,7 +210,7 @@ Keine Panik, genau dafür ist das Geld da. Wenn das Auto in die Werkstatt muss, 
 Gold gilt oft als Schutz in der Krise. Für einen Notgroschen ist es aber nicht gut geeignet. Der Preis für Gold schwankt jeden Tag. Zudem musst du Gold erst verkaufen, um Bargeld zu bekommen. Das dauert oft zu lange. Halte deinen Notgroschen lieber als Guthaben auf einem Konto. So bist du immer flüssig.
 
 ### Reicht ein Dispokredit als Notfallreserve?
-Ein Dispo kann eine teure Art der Finanzierung sein; die Zinsen für das Überziehen vom Konto sind oft hoch. Wer sich nur auf den Dispo verlässt, zahlt am Ende drauf. Ein eigener Notgroschen kostet dich nichts; das ist ein Modellwert. Er bringt dir sogar Zinsen ein. Er ist die bessere und stressfreie Lösung für dein Geld.
+Ein Dispo kann je nach Bank eine teure Art der Finanzierung sein; die Zinsen für das Überziehen vom Konto sind oft hoch. Wer sich nur auf den Dispo verlässt, zahlt am Ende drauf. Ein eigener Notgroschen kostet dich nichts; das ist ein Modellwert. Er bringt dir sogar Zinsen ein. Er ist die bessere und stressfreie Lösung für dein Geld.
 
 ### Sollte ich erst Schulden abzahlen oder den Notgroschen aufbauen?
 Das ist eine Frage der Abwägung. Es ist sinnvoll, teure Kredite zuerst zu tilgen. Parallel solltest du jedoch einen kleinen Schutz von etwa 1.000 € aufbauen. Das ist eine Modellannahme für den ersten Schutz. So verhinderst du neue Schulden bei der nächsten Panne. Wenn die teuren Kredite weg sind, baust du das volle **Notfallpolster** auf.
