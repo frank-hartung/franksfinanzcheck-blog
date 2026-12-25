@@ -1,6 +1,5 @@
 {"date": "2026-08-19", "kritisch": 0, "fest": 0}
 {"date": "2026-08-19", "kritisch": 0, "fest": 0}
-{"date": "2026-08-19", "kritisch": 0, "fest": 0}
 {"date": "2026-08-21", "kritisch": 0, "fest": 0}
 {"date": "2026-08-24", "kritisch": 1, "fest": 1}
 {"date": "2026-08-26", "kritisch": 0, "fest": 0}
@@ -395,6 +394,7 @@
 {"date": "2026-12-22", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-23", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-24", "kritisch": 0, "fest": 1, "modus": "set-current", "geaendert": ["scripts/casing_guard.py"]}
+{"date": "2026-12-25", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-25", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-25", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-25", "kritisch": 0, "fest": 0, "modus": "verify"}

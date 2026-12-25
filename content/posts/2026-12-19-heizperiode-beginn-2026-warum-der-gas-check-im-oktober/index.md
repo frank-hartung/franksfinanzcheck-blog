@@ -69,6 +69,7 @@ faktencheck: 2026-12-21
 
 
 
+
 Draußen sinken die Temperaturen. Der erste Frost kündigt sich an. Du gehst zum Heizkörper in deinem Wohnzimmer und drehst den Thermostatkopf auf Stufe 3.
 
 Ein leises Gluckern verrät, dass das warme Wasser nun durch die Rohre fließt. In diesem Moment beginnt für Millionen Haushalte die teuerste Zeit des Jahres.

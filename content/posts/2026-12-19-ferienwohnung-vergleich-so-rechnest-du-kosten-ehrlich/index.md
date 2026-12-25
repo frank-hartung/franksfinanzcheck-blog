@@ -76,6 +76,7 @@ faktencheck: 2026-12-21
 
 
 
+
 Du scrollst durch endlose Listen von Unterkünften für deinen Sommerurlaub.
 Links lockt ein Hotelzimmer mit Frühstücksbuffet, rechts eine geräumige Wohnung mit eigenem Balkon.
 Die Wohnung wirkt auf den ersten Blick deutlich günstiger.
