@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Pinterest
 
-> Automatisch aktualisiert: 24.12.2026 20:34 (Europe/Berlin)  
+> Automatisch aktualisiert: 25.12.2026 13:22 (Europe/Berlin)  
 > Profil: https://www.pinterest.de/franksfinanzcheck/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `pinterest.ics`
 
@@ -12,7 +12,7 @@
 
 ## Kommende Beiträge
 
-### Do, 24. Dezember 2026
+### Fr, 25. Dezember 2026
 - **21:15** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
 ### Sa, 26. Dezember 2026

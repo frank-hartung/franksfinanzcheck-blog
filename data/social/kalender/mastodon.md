@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 24.12.2026 20:34 (Europe/Berlin)  
+> Automatisch aktualisiert: 25.12.2026 13:22 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -13,8 +13,6 @@
 ## Kommende Beiträge
 
 ### Fr, 25. Dezember 2026
-- **07:30** ⏳ Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro/
 - **07:30** ⏳ Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife — _vergleich_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/
 ### Mo, 28. Dezember 2026
@@ -42,9 +40,15 @@
   https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/
 - **11:30** ⏳ Büroausstattung steuerlich clever absetzen: So geht's — _thread_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest/
+### Fr, 08. Januar 2027
+- **07:30** ⏳ Handy-Kosten senken: So entlarvst du teure Tarif-Fallen — _thread_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/
+- **11:30** ⏳ Sieben Gewohnheiten: Für den Umgang mit deinem Geld — _vergleich_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit/
 
 ## Zuletzt veröffentlicht
 
+- ✅ 25.12.2026 13:22 · Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung → https://mastodon.social/@FranksFinanzcheck/117846924284039901
 - ✅ 23.12.2026 20:38 · 5 einfache Frugalismus-Tricks für den Alltag: Geld sparen → https://mastodon.social/@FranksFinanzcheck/117837312550475833
 - ✅ 23.12.2026 13:27 · Finanzieller Puffer: Der Rechenweg in fünf Minuten → https://mastodon.social/@FranksFinanzcheck/117835620355071926
 - ✅ 21.12.2026 14:13 · 50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum → https://mastodon.social/@FranksFinanzcheck/117824474849347306
@@ -54,7 +58,6 @@
 - ✅ 17.12.2026 00:27 · Sparen im Herbst: Spartipps für die goldene Jahreszeit → https://mastodon.social/@FranksFinanzcheck/117798578686285797
 - ✅ 16.12.2026 17:05 · DNS-Hack testen: Antwortzeit statt gefühltem Tempo → https://mastodon.social/@FranksFinanzcheck/117796840912218405
 - ✅ 16.12.2026 02:21 · Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen → https://mastodon.social/@FranksFinanzcheck/117793364133116494
-- ✅ 14.12.2026 23:55 · Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen → https://mastodon.social/@FranksFinanzcheck/117787127193824299
 
 ## Zurückgestellt (Autopilot hat blockiert)
 

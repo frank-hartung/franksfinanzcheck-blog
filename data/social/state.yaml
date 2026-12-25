@@ -2064,6 +2064,23 @@ history:
     #Frugalismus #Geldsparen #MinimalistischLeben'
   ref: '117837312550475833'
   ai: true
+- posted_at: '2026-12-25T13:22:35.372376+01:00'
+  channel: mastodon
+  slug: 2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro
+  title: 'Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung'
+  angle: zahl
+  url: https://mastodon.social/@FranksFinanzcheck/117846924284039901
+  ok: true
+  text: 'Spätsommer-Check: In 60 Minuten sparst du Zeit und senkst deine Gasrechnung
+    ⏱️
+
+    15 Minuten Rechnung & Vertrag prüfen, 10 Minuten Zähler dokumentieren, 25 Minuten
+    Heizkörper & Thermostate kontrollieren, 10 Minuten Maßnahmen sortieren.
+
+    https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+    #Gaspreis #Preisgarantie #Gasrechnung #Heizkosten'
+  ref: '117846924284039901'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -2089,4 +2106,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-24T20:34:39.206011+01:00'
+updated_at: '2026-12-25T13:22:39.733865+01:00'

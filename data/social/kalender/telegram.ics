@@ -6,24 +6,39 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Telegram (Kanal)
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:telegram:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im
- -oktober:nutzen:2026-12-26@franksfinanzcheck.de
-DTSTAMP:20261224T193440Z
+UID:telegram:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tari
+ f-fallen:nutzen:2026-12-25@franksfinanzcheck.de
+DTSTAMP:20261225T122240Z
+DTSTART:20261225T170000Z
+DTEND:20261225T171500Z
+SUMMARY:Telegram (Kanal): Handy-Kosten senken: So entlarvst du teure T
+ arif-Fallen (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-s
+ enken-so-entlarvst-du-teure-tarif-fallen/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-
+ so-entlarvst-du-teure-tarif-fallen/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
+ tie-gas:nutzen:2026-12-26@franksfinanzcheck.de
+DTSTAMP:20261225T122240Z
 DTSTART:20261226T060000Z
 DTEND:20261226T061500Z
-SUMMARY:Telegram (Kanal): Heizperiode Beginn 2026: Warum der Gas-Check
-  im Oktober (nutzen)
+SUMMARY:Telegram (Kanal): Sicher heizen: Welche Kosten sind geschützt 
+ (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-be
- ginn-2026-warum-der-gas-check-im-oktober/
-URL:https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2
- 026-warum-der-gas-check-im-oktober/
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-
+ so-schuetzt-dich-eine-preisgarantie-gas/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
+ uetzt-dich-eine-preisgarantie-gas/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-f
  uer-dich:nutzen:2026-12-27@franksfinanzcheck.de
-DTSTAMP:20261224T193440Z
+DTSTAMP:20261225T122240Z
 DTSTART:20261227T060000Z
 DTEND:20261227T061500Z
 SUMMARY:Telegram (Kanal): Carsharing oder eigenes Auto: Welche Kosten 
@@ -38,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-sta
  bile-tarife:nutzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261224T193440Z
+DTSTAMP:20261225T122240Z
 DTSTART:20270102T060000Z
 DTEND:20270102T061500Z
 SUMMARY:Telegram (Kanal): Gaspreisgarantie nutzen: So sicherst du dir 
@@ -53,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-
  ehrlich:nutzen:2027-01-03@franksfinanzcheck.de
-DTSTAMP:20261224T193440Z
+DTSTAMP:20261225T122240Z
 DTSTART:20270103T060000Z
 DTEND:20270103T061500Z
 SUMMARY:Telegram (Kanal): Ferienwohnungen vergleichen: Was kostet eine
