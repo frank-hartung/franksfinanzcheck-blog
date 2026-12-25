@@ -47,20 +47,12 @@ Heizkosten sinken selten durch einen Trick. Meist hilft eine einfache Mischung: 
 
 Du musst dafür nicht frieren. Hör nur auf, nach Gefühl an fünf Thermostaten zu drehen. Und verwechsle am Monatsende nicht den Abschlag mit den echten Kosten.
 
-
-
 ---
 
 💡 **Schnell-Tipp von FranksFinanzcheck:** Die besten Tarife findest du über unseren Partner-Vergleich: [**Gas-Anbieter vergleichen & wechseln**](/go/gas/)
 _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.)_
 
 ## Das Wichtigste in Kürze
-
-
-Darum geht es hier konkret: Heizkosten senken.
-
-
-Darum geht es hier konkret: [Heizkosten senken](../../posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/).
 
 - Die Verbraucherzentrale nennt **rund 6 % weniger Heizenergie pro Grad** als Faustwert im Modellfall.
 - Wohnräume liegen oft bei etwa **20 °C**, Schlafzimmer bei **16 bis 18 °C** sinnvoll.
@@ -236,9 +228,6 @@ Miss, statt zu raten.
 Temperatur, Lüften und freie Heizkörper sind dein Hebel. So senkst du deine Heizkosten, ganz ohne Frieren. Für weitere Alltagstipps lies auch: [Frugalismus-Tipps für mehr Freiheit](../../posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/).
 
 **Faustregel:** Prüfe vor dem Winter zuerst Thermostat, Entlüftung und Rohrdämmung. Die richtige Technik spart oft mehr als ein schneller [Tarifwechsel](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/).
-
-
-Genau das ist der Hebel: Heizkosten senken.
 
 ## Fazit: Heute anfangen, nächsten Monat prüfen
 

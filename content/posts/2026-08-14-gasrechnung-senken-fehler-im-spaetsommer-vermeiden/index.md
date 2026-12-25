@@ -61,11 +61,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 *Abbildung: Merkkarte zu „Gasrechnung senken: Welche Fehler lassen sich vor“ (eigene Darstellung aus diesem Beitrag).*
 
-
 ## Starte mit einem kleinen Check
-
-
-Darum geht es hier konkret: Gasrechnung senken.
 
 Prüfe deine Zahlen, bevor die Heizung richtig läuft. Vergleiche konkrete Angebote für deinen Wohnort und Verbrauch.
 
@@ -189,7 +185,6 @@ Eines noch: Du darfst die Effekte nicht einfach addieren. Lies den Zähler jeden
 ![Gliederung des Beitrags: Gasrechnung senken: Welche Fehler lassen sich vor](abbildung-ablauf.svg)
 
 *Abbildung: Gliederung zu „Gasrechnung senken: Welche Fehler lassen sich vor“ – 5 Stationen von „Starte mit einem kleinen Check“ bis „Fehler 4: Den Heizungs-Check bis zum ersten Frost verschieben“ (eigene Darstellung).*
-
 
 ## Dein Spätsommer-Check in 45 Minuten
 

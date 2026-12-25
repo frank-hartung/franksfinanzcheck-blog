@@ -50,7 +50,7 @@ quellen:
     herausgeber: "Deutsche Bundesbank"
 ---
 
-Notgroschen höhe im Check: Stell dir vor, du sitzt abends entspannt auf dem Sofa.  
+Stell dir vor, du sitzt abends entspannt auf dem Sofa.  
 Plötzlich hörst du ein lautes Poltern aus dem Keller.  
 Deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) hat gerade ihren Dienst quittiert.  
 Am nächsten Morgen springt zudem dein Auto nicht an.

@@ -43,7 +43,7 @@ faktencheck: 2026-12-10
 kurzantwort: "Durch das Absenken der Raumtemperatur um einen Grad sowie den konsequenten Einsatz von LED-Leuchtmitteln und schaltbaren Steckerleisten sinken Heiz- und Strombedarf spürbar. Die Beispielrechnung im Artikel zeigt, wie sich solche kleinen Handgriffe im Alltag über das Jahr auf dreistellige Euro-Beträge summieren."
 ---
 
-Kleine Energiespar‑Tricks im Check: Beim Stromsparen hilft eine überschaubare Frage mehr als eine pauschale Prozentzahl: Welches Gerät läuft länger als nötig, und wie oft kommt das bei dir vor?
+Beim Stromsparen hilft eine überschaubare Frage mehr als eine pauschale Prozentzahl: Welches Gerät läuft länger als nötig, und wie oft kommt das bei dir vor?
 
 Schau kurz auf deine Gewohnheiten. So findest du teure Kostenfresser sofort. Mit gezielten Maßnahmen gewinnst du deine [finanzielle Freiheit](../../posts/2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit/) zurück.
 
