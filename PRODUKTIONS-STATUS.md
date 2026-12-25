@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-25 14:19 UTC  
+**Stand:** 2026-12-25 20:11 UTC  
 **Stufe:** P1  
-**Befund:** Heute (Freitag, 2026-12-25) ist ein Publikationstag – der Engine-Lauf ist FEHLGESCHLAGEN und es sind 0 Artikel erschienen (Ziel: 2). – Bestand: 12 förderfähig in der Re-Queue, 12 von Gates gehalten (ältester 14 Tage: Redaktions-Standard: RS2, RS3)
+**Befund:** Heute (Freitag, 2026-12-25) ist ein Publikationstag – der Engine-Lauf ist FEHLGESCHLAGEN und es sind 0 Artikel erschienen (Ziel: 2). – Bestand: 12 förderfähig in der Re-Queue, 12 von Gates gehalten (ältester 14 Tage: faktenfrische: 071b824b95859c387f4b (luecke): Keine Quelle für die Aussage, dass die Zinsen 2026 nicht mehr auf dem Nullpunkt seien, angegeben.; 41162f53d2cd1e08de8a (luecke): K…)
 
 | Kennzahl | Wert |
 |---|---|
