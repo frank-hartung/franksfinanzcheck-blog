@@ -2144,6 +2144,10 @@ def run_selftest() -> List[str]:
     pruefe("Normalisierung/kein Downgrade", norm_10["fixed"] == "10.2.3", f"bekam: {norm_10}")
 
     # --- 8 · A10: bewusster Befund mit Frist -----------------------------
+    # Der Selbsttest kennt sein eigenes Testdatum – er darf die echte Wanduhr
+    # nicht lesen (Uhr-Probe aus selftest_runner). Alles Feststehende wird mit
+    # einem festen Stichtag geprüft; der Kalender entscheidet nichts.
+    a10_stichtag = datetime.date(2026, 12, 25)
     with tempfile.TemporaryDirectory() as tmp_a10:
         baum_a10 = Path(tmp_a10)
         eintrag = {
@@ -2170,8 +2174,8 @@ def run_selftest() -> List[str]:
         risiken, form_fehler = lese_risiken(baum_a10)
         pruefe("A10/Vertrag lesbar", len(risiken) == 1 and not form_fehler,
                f"{[b.als_dict() for b in form_fehler]}")
-        pruefe("A10/Offline grün", pruefe_risikoliste(baum_a10) == [],
-               f"{[b.als_dict() for b in pruefe_risikoliste(baum_a10)]}")
+        pruefe("A10/Offline grün", pruefe_risikoliste(baum_a10, a10_stichtag) == [],
+               f"{[b.als_dict() for b in pruefe_risikoliste(baum_a10, a10_stichtag)]}")
 
         treffer = [
             Treffer("pip", "pillow", "13.0.0", "GHSA-rr9w-vmjp-9cg9", "medium", "x", None,
@@ -2179,13 +2183,13 @@ def run_selftest() -> List[str]:
             Treffer("pip", "pillow", "13.0.0", "GHSA-fmhg-jj2c-g77v", "medium", "x", None,
                     ("requirements-ci.txt",), "pin"),
         ]
-        rest, bewusst, eskalation = wende_risiken_an(treffer, risiken)
+        rest, bewusst, eskalation = wende_risiken_an(treffer, risiken, a10_stichtag)
         pruefe("A10/Deckung", not rest and len(bewusst) == 1 and not eskalation,
                f"rest={len(rest)} bewusst={len(bewusst)} eskalation={len(eskalation)}")
 
         # Frist abgelaufen -> rot, der Treffer bleibt zusaetzlich blockierend.
         abgelaufen = replace(risiken[0], frist="2020-01-01")
-        rest, bewusst, eskalation = wende_risiken_an(treffer, [abgelaufen])
+        rest, bewusst, eskalation = wende_risiken_an(treffer, [abgelaufen], a10_stichtag)
         pruefe("A10/Frist eskaliert",
                len(rest) == 2 and not bewusst
                and len(eskalation) == 2
@@ -2199,19 +2203,19 @@ def run_selftest() -> List[str]:
             ]}),
         )
         pruefe("A10/Frist offline feuert",
-               [b.regel for b in pruefe_risikoliste(baum_a10)] == [REGEL_RISIKO],
-               f"{[b.als_dict() for b in pruefe_risikoliste(baum_a10)]}")
+               [b.regel for b in pruefe_risikoliste(baum_a10, a10_stichtag)] == [REGEL_RISIKO],
+               f"{[b.als_dict() for b in pruefe_risikoliste(baum_a10, a10_stichtag)]}")
 
         # Heiler erscheint -> Akzeptanz hinfallig, Treffer bleibt blockierend.
         geheilt = replace(treffer[0], fix="13.1.0")
-        rest, bewusst, eskalation = wende_risiken_an([geheilt], risiken)
+        rest, bewusst, eskalation = wende_risiken_an([geheilt], risiken, a10_stichtag)
         pruefe("A10/Heiler eskaliert",
                rest == [geheilt] and not bewusst and len(eskalation) == 1,
                f"rest={len(rest)} bewusst={len(bewusst)} eskalation={len(eskalation)}")
 
         # Falsche Version / fremde GHSA decken nicht: kein Deckungsbetrug.
         falsche_version = replace(risiken[0], version="12.3.0")
-        rest, bewusst, eskalation = wende_risiken_an(treffer, [falsche_version])
+        rest, bewusst, eskalation = wende_risiken_an(treffer, [falsche_version], a10_stichtag)
         pruefe("A10/Falsche Version deckt nicht",
                len(rest) == 2 and not bewusst and not eskalation)
 
@@ -2231,7 +2235,7 @@ def run_selftest() -> List[str]:
             _, form_fehler = lese_risiken(baum_a10)
             pruefe(f"A10/Form/{name}", len(form_fehler) == 1 and form_fehler[0].regel == REGEL_RISIKO,
                    f"{[b.als_dict() for b in form_fehler]}")
-            rest, bewusst, _ = wende_risiken_an(treffer, lese_risiken(baum_a10)[0])
+            rest, bewusst, _ = wende_risiken_an(treffer, lese_risiken(baum_a10)[0], a10_stichtag)
             pruefe(f"A10/Form/{name} deckt nicht", len(rest) == 2 and not bewusst)
 
         # Zombi: deckt nichts im Bestand -> Warnung, kein Fehler.
@@ -2241,7 +2245,7 @@ def run_selftest() -> List[str]:
             SCHUTZ_VERTRAG_PFAD,
             json.dumps({"schema": 1, "mindestversionen": {}, RISIKO_SCHLUESSEL: [eintrag]}),
         )
-        zombi = pruefe_risikoliste(baum_a10)
+        zombi = pruefe_risikoliste(baum_a10, a10_stichtag)
         pruefe("A10/Zombi warnt",
                len(zombi) == 1 and zombi[0].schwere == SCHWERE_WARNUNG,
                f"{[b.als_dict() for b in zombi]}")
