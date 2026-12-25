@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24 11:06:48 UTC",
+ "generated_at": "2026-12-25 11:16:44 UTC",
  "exit_code": 0,
  "modus": "FIX",
- "checked_articles": 181,
- "checked_links": 415,
+ "checked_articles": 182,
+ "checked_links": 417,
  "healed_count": 0,
  "healed": [],
  "findings": [
@@ -32,7 +32,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 37,
+   "line": 38,
    "route": "strom",
    "slot": "top",
    "owner": "human",
@@ -43,7 +43,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 212,
+   "line": 213,
    "route": "strom",
    "slot": "end",
    "owner": "human",
@@ -241,7 +241,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern",
-   "line": 8,
+   "line": 10,
    "route": "allgemein",
    "slot": "top",
    "owner": "human",
@@ -252,7 +252,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern",
-   "line": 55,
+   "line": 73,
    "route": "allgemein",
    "slot": "mid",
    "owner": "human",
@@ -263,7 +263,7 @@
   {
    "code": "IW2",
    "slug": "2026-12-09-zweite-welle-gaspreis-anpassung-jetzt-sichern",
-   "line": 122,
+   "line": 147,
    "route": "allgemein",
    "slot": "end",
    "owner": "human",
@@ -372,7 +372,18 @@
   },
   {
    "code": "IW2",
-   "slug": "2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "slug": "2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate",
+   "line": 97,
+   "route": "allgemein",
+   "slot": "end",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Stromtarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-24-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
    "line": 19,
    "route": "reisen",
    "slot": "top",
@@ -383,7 +394,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-22-waeschetrockner-kosten-im-vergleich",
+   "slug": "2026-12-24-waeschetrockner-kosten-im-vergleich",
    "line": 14,
    "route": "strom",
    "slot": "top",
@@ -394,7 +405,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-22-waeschetrockner-kosten-im-vergleich",
+   "slug": "2026-12-24-waeschetrockner-kosten-im-vergleich",
    "line": 68,
    "route": "strom",
    "slot": "mid",
@@ -405,8 +416,8 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-22-waeschetrockner-kosten-im-vergleich",
-   "line": 133,
+   "slug": "2026-12-24-waeschetrockner-kosten-im-vergleich",
+   "line": 134,
    "route": "strom",
    "slot": "end",
    "owner": "human",
@@ -416,7 +427,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "slug": "2026-12-24-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
    "line": 16,
    "route": "strom",
    "slot": "top",
@@ -427,7 +438,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "slug": "2026-12-24-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
    "line": 74,
    "route": "strom",
    "slot": "mid",
@@ -438,7 +449,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "slug": "2026-12-24-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
    "line": 156,
    "route": "strom",
    "slot": "end",
@@ -446,17 +457,6 @@
    "severity": "P3",
    "blocking": false,
    "problem": "Verbotenes Paar: Artikelthema „Gastarife“ → Route „Stromtarife“. Fund 19.09.2026: Gas-Rechnungsartikel mit Anker „Gasvergleich“ → /go/strom/ – Gas und Strom sind getrennte Rechner; der Haupt-CTA eines Gas-Artikels gehört auf Gas. – Der Anker nennt das Ziel ehrlich, deshalb kein Täuschungs-Fund, aber ein redaktioneller Prüfpunkt: Fehlt dem Artikel das Hauptangebot /go/gas/?"
-  },
-  {
-   "code": "IW2",
-   "slug": "2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate",
-   "line": 95,
-   "route": "allgemein",
-   "slot": "end",
-   "owner": "human",
-   "severity": "P3",
-   "blocking": false,
-   "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Stromtarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
   }
  ],
  "errors": []
