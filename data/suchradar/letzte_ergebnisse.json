@@ -1,5 +1,5 @@
 {
- "zeitstempel": "2026-12-24T14:57:14.013355+02:00",
+ "zeitstempel": "2026-12-25T14:46:52.566446+02:00",
  "eigene_domaene": "franksfinanzcheck.de",
  "anfragen_geplant": 25,
  "zaehlung": {
@@ -8,21 +8,20 @@
   "fehler": 3,
   "uebersprungen": 0
  },
- "treffer_gesamt": 181,
- "treffer_organisch": 20,
+ "treffer_gesamt": 175,
+ "treffer_organisch": 0,
  "datenqualitaet": {
   "anfragen_erfolgreich": 22,
-  "anfragen_organisch": 2,
-  "anfragen_rueckfall": 20,
-  "treffer_gesamt": 181,
-  "treffer_organisch": 20,
-  "treffer_rueckfall": 161,
-  "rueckfall_anteil": 0.89,
+  "anfragen_organisch": 0,
+  "anfragen_rueckfall": 22,
+  "treffer_gesamt": 175,
+  "treffer_organisch": 0,
+  "treffer_rueckfall": 175,
+  "rueckfall_anteil": 1.0,
   "anbieter": {
-   "wikipedia": 20,
-   "searxng": 2
+   "wikipedia": 22
   },
-  "aussagekraft": "eingeschraenkt"
+  "aussagekraft": "keine"
  },
  "fehler": [
   {
@@ -40,27 +39,7 @@
  ],
  "rang": [
   {
-   "anfrage": "FranksFinanzcheck",
-   "eigener_rang": 1,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "https://franksfinanzcheck.de/ueber/",
-   "quelle": "searxng",
-   "sichtbar": true
-  },
-  {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Energiesparen",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -190,13 +169,33 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Ferienwohnung Vergleich",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "searxng",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "FranksFinanzcheck",
+   "eigener_rang": 0,
+   "vorher": 1,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
    "sichtbar": false
   },
   {
@@ -261,163 +260,11 @@
   }
  ],
  "wettbewerb": {
-  "domaenen": [
-   {
-    "domaene": "franksfinanzcheck.de",
-    "treffer": 5,
-    "top3": 3,
-    "bester_rang": 1,
-    "durchschnitts_rang": 4.0,
-    "anfragen": [
-     "FranksFinanzcheck"
-    ]
-   },
-   {
-    "domaene": "ing.de",
-    "treffer": 1,
-    "top3": 1,
-    "bester_rang": 1,
-    "durchschnitts_rang": 1.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "bank99.at",
-    "treffer": 1,
-    "top3": 1,
-    "bester_rang": 2,
-    "durchschnitts_rang": 2.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "ndr.de",
-    "treffer": 1,
-    "top3": 1,
-    "bester_rang": 3,
-    "durchschnitts_rang": 3.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "peaks.com",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 4,
-    "durchschnitts_rang": 4.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "lswf.de",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 5,
-    "durchschnitts_rang": 5.0,
-    "anfragen": [
-     "FranksFinanzcheck"
-    ]
-   },
-   {
-    "domaene": "meetadam.io",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 5,
-    "durchschnitts_rang": 5.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "kfw.de",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 6,
-    "durchschnitts_rang": 6.0,
-    "anfragen": [
-     "FranksFinanzcheck"
-    ]
-   },
-   {
-    "domaene": "lexware.de",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 6,
-    "durchschnitts_rang": 6.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "durchblicker.at",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 7,
-    "durchschnitts_rang": 7.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "xing.com",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 7,
-    "durchschnitts_rang": 7.0,
-    "anfragen": [
-     "FranksFinanzcheck"
-    ]
-   },
-   {
-    "domaene": "frankohlsen.de",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 8,
-    "durchschnitts_rang": 8.0,
-    "anfragen": [
-     "FranksFinanzcheck"
-    ]
-   },
-   {
-    "domaene": "schuldner-hilfe.at",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 8,
-    "durchschnitts_rang": 8.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "check24.at",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 9,
-    "durchschnitts_rang": 9.0,
-    "anfragen": [
-     "Fixkosten senken"
-    ]
-   },
-   {
-    "domaene": "nadeko.net",
-    "treffer": 1,
-    "top3": 0,
-    "bester_rang": 9,
-    "durchschnitts_rang": 9.0,
-    "anfragen": [
-     "FranksFinanzcheck"
-    ]
-   }
-  ],
-  "domaenen_gesamt": 16,
+  "domaenen": [],
+  "domaenen_gesamt": 0,
   "merkmale": {}
  },
  "quota": {
-  "searxng": 2,
-  "wikipedia": 20
+  "wikipedia": 22
  }
 }
