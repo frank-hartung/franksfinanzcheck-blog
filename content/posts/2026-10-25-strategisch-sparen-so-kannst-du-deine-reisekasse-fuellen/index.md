@@ -68,12 +68,6 @@ Du brauchst keinen neuen Vertrag und kein Bonusprogramm zum Start. Prüfe zuerst
 
 ## Wie viel musst du für deine Reise sparen?
 
-
-Darum geht es hier konkret: Reisekasse füllen.
-
-
-Darum geht es hier konkret: Reisekasse füllen.
-
 Lege Ziel und Zeitraum fest. Setze eine Obergrenze. Hole Angebote ein und zähle alles zusammen: Gepäck, Transfer, Parken, Gebühren, Puffer. Wer nur Flug und Hotel rechnet, plant halb.
 
 **Modellrechnung:** Die Reise soll 1.800 € kosten. **Modellrechnung:** Davon sind bereits 600 € gespart.
@@ -189,8 +183,6 @@ Reguliert ist dabei nur, was der Anbieter schuldet, nicht was du sparst: Bei Pau
 - [Sparen im Herbst: Die besten Spartipps](../../posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/)
 - [Mehr Freiheit durch Verzicht: Frugalismus‑Tipps](../../posts/2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps/)
 
-Genau das ist der Hebel: Reisekasse füllen.
-
 **Faustregel:** Ein Dispozins ist der teuerste Kredit im Haushalt – tilge ihn vor jeder Anlagerunde, sonst frisst der Zins die Rendite auf.
 
 **Für deinen nächsten Check:** Notiere, welche Buchungsbeträge noch in einer anderen Währung anfallen. Eine feste Sparrate ersetzt keinen Puffer für wechselnde Kurse oder zusätzliche Gebühren.
@@ -229,7 +221,7 @@ Rechne erst durch, ob du den Verlust selbst tragen kannst. **Hole die Bedingunge
 
 ### Was, wenn die Sparrate nicht reicht?
 
-Ändere Umfang, Termin oder Ziel. Plane weder mit ungewissen Boni noch mit fallenden Preisen. Kleiner zu Reisen ist planbarer, als den Alltag zu überziehen.
+Ändere Umfang, Termin oder Ziel. Plane weder mit ungewissen Boni noch mit fallenden Preisen. Kleiner reisen ist planbarer, als den Alltag zu überziehen.
 
 ## Was dieser Ratgeber nicht kann?
 

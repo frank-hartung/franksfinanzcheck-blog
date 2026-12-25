@@ -10,7 +10,7 @@ tags: ["Gastarif wechseln"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Gas Anbieter wechseln", "Gasanbieter wechseln", "Gastarif wechseln", "Gaspreisvergleich", "Gaskosten senken", "Gas-Anbieter wechseln", "Gas-Anbieter"]
+keywords: ["Gas Anbieter wechseln", "Gasanbieter wechseln", "Gastarif wechseln", "Gaspreisvergleich", "Gaskosten senken", "Gas-Anbieter wechseln"]
 pinwand: Strom & Gas sparen | Tarife clever wechseln
 pin_title: "Gasanbieter wechseln: Kosten und Bedingungen prüfen"
 pin_description: "*Werbung | Gasanbieter wechseln, ohne im zweiten Jahr draufzuzahlen: Vergleiche die Gesamtkosten über zwei Jahre und rechne den Bonus heraus. Mit Modellrechnung, sechs Schritten vom Vergleich bis zur Bestätigung und Tipps zur Kündigung."

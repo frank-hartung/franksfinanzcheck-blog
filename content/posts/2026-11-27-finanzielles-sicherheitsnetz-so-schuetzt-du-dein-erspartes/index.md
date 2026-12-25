@@ -42,7 +42,7 @@ quellen:
     herausgeber: "Deutsche Bundesbank"
 ---
 
-Finanzielles sicherheitsnetz im Check: Stell dir vor, es ist Montagmorgen und dein Auto springt nicht an. Die Werkstatt rechnet mit einer hohen Summe für die Reparatur. Oder deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt mitten im Schleudergang den Geist auf. Solche Momente sind Stress pur, wenn das Konto am Limit läuft.
+Stell dir vor, es ist Montagmorgen und dein Auto springt nicht an. Die Werkstatt rechnet mit einer hohen Summe für die Reparatur. Oder deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt mitten im Schleudergang den Geist auf. Solche Momente sind Stress pur, wenn das Konto am Limit läuft.
 
 Ein **finanzielles Sicherheitsnetz** ist in diesen Situationen dein wichtigster Begleiter. Es sorgt dafür, dass aus einer kleinen Panne keine existenzielle Krise wird.
 

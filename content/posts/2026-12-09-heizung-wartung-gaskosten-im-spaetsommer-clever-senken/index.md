@@ -42,7 +42,7 @@ quellen:
     herausgeber: "Bundesnetzagentur"
 ---
 
-Heizung Wartung im Check: Der erste kühle Abend im August oder September kommt oft überraschend. Gestern saßt du noch bei Hitze auf dem Balkon. Heute spürst du einen klammen Luftzug in der Wohnung. Du denkst über den ersten Griff zum Thermostat nach.
+Der erste kühle Abend im August oder September kommt oft überraschend. Gestern saßt du noch bei Hitze auf dem Balkon. Heute spürst du einen klammen Luftzug in der Wohnung. Du denkst über den ersten Griff zum Thermostat nach.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 

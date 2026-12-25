@@ -62,7 +62,7 @@ faktenfrische_aliases:
 faktencheck: 2026-12-22
 ---
 
-Lebensmittel retten im Check: Du öffnest den Kühlschrank.  
+Du öffnest den Kühlschrank.  
 Ein welker Salatkopf starrt dich an.
 Daneben steht ein abgelaufener Joghurt.  
 Mit einem schlechten Gefühl wandert beides direkt in die Tonne.

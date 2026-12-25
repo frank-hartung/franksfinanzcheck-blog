@@ -37,7 +37,7 @@ cover:
 faktencheck: 2026-12-19
 ---
 
-Notgroschen anlegen im Check: Die [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) streikt plötzlich. Der Wagen verliert Öl auf der Auffahrt. Solche Momente kosten Nerven und Geld. Wer dann kein Polster hat, greift oft zum teuren Dispokredit.
+Die [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) streikt plötzlich. Der Wagen verliert Öl auf der Auffahrt. Solche Momente kosten Nerven und Geld. Wer dann kein Polster hat, greift oft zum teuren Dispokredit.
 
 Doch viele Haushalte lassen ihr Erspartes einfach auf dem Girokonto liegen. Dort bringt es keine Erträge.
 

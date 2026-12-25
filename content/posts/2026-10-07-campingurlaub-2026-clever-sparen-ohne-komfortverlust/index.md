@@ -66,9 +66,6 @@ Camping wirkt oft preiswert, solange du nur den Platz ansiehst. Zur Reise gehör
 
 ## Welche Kosten gehören in ein Campingbudget?
 
-
-Darum geht es hier konkret: Campingurlaub planen.
-
 Beginne mit der Unterkunft. Prüfe, ob der Preis pro Stellplatz, Person oder Fahrzeug gilt.
 
 Lies, welche Leistungen enthalten sind. Strom, Wasser, Duschen, Hund, Kurtaxe oder ein später Check-out können extra kosten.
@@ -143,7 +140,6 @@ So kaufst du unterwegs weniger aus Zeitdruck.
 
 *Abbildung: Gliederung zu „Campingurlaub planen: Budget für Platz und Fahrt“ – 5 Stationen von „Welche Kosten gehören in ein Campingbudget?“ bis „Welche Ausrüstung brauchst du wirklich?“ (eigene Darstellung).*
 
-
 ## Wie planst du Fahrt und Essen ohne Schönrechnen?
 
 Nutze eine Route, die zu deinem Fahrzeug und deiner Zeit passt. Eine schnellere Strecke ist nicht immer die ruhigste oder billigste. Rechne Pausen und mögliche Verkehrslage mit ein. Wenn eine Fähre oder Maut anfällt, prüfe die Kosten direkt beim Anbieter und nicht aus einem alten Reisebericht.
@@ -189,9 +185,6 @@ Mach die Liste vor der Buchung. Ergänze sie, wenn du neue Informationen bekomms
 **Für deinen nächsten Check:** Rechne den Platzpreis mit der tatsächlichen Zahl von Personen. Prüfe zusätzlich, ob Strom, Dusche und Kurtaxe in der angezeigten Summe enthalten sind.
 
 **Weiterlesen:** [Ratgeber Mietwagen](../../pillar/mietwagen/) · [Mietwagen buchen und Bedingungen prüfen](../../posts/2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub/) · [Last-Minute-Urlaub planen](../../posts/2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp/) · [Urlaub sparen](../../posts/2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen/) · [Strategisch sparen](../../posts/2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen/) · [Flugvergleich im Winter](../../posts/2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege/)
-
-
-Genau das ist der Hebel: Campingurlaub planen.
 
 ## Häufige Fragen
 
@@ -241,8 +234,6 @@ Prüfe, ob Duschen im Preis steckt. Viele Plätze rechnen per Münze oder Karte 
 ### Was gehört in die Hausapotheke?
 
 Pflaster, Schmerzmittel und etwas gegen den Sonnenbrand. Prüfe das Verfallsdatum vor dem Start. Ein kleines Buch mit Notizen hilft. Den Rest kaufst du im Zweifel unterwegs.
-
-
 
 ---
 
