@@ -186,7 +186,7 @@ Ein passender Abschlag spart kein Gas, aber er erspart dir die böse Überraschu
 ## Häufige Fragen
 
 ### Kann ich meinen Gasabschlag selbst festlegen?
-Nicht allein. Du kannst aber eine Anpassung verlangen und mit Zählerständen begründen. Der Anbieter muss glaubhafte Angaben zu einem geringeren Verbrauch [berücksichtigen](https://www.gesetze-im-internet.de/enwg_2005/__41b.html).
+Nicht allein. Du kannst aber eine Anpassung verlangen und mit Zählerständen begründen. Der Anbieter muss glaubhafte Angaben zu einem [geringeren](../../posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/) Verbrauch [berücksichtigen](https://www.gesetze-im-internet.de/enwg_2005/__41b.html).
 
 ### Wann muss ich eine Nachzahlung bezahlen?
 Frühestens [zwei Wochen](https://www.gesetze-im-internet.de/enwg_2005/__40c.html), nachdem die Rechnung bei dir angekommen ist. Das genaue Datum steht darauf. Ist die Summe zu hoch, frag vor Ablauf der Frist nach Raten.

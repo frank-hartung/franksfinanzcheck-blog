@@ -196,7 +196,7 @@ Aber Vorsicht bei der Schweiz oder Großbritannien. Hier entstehen oft horrende 
 
 **Checkliste für deinen Tarif-Check:**
 * Aktuellen Datenverbrauch in den Smartphone-Einstellungen prüfen.
-* Kündigungsfrist des alten Vertrags im Kalender markieren.
+* [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) des alten Vertrags im Kalender markieren.
 * Drittanbietersperre beim neuen Anbieter sofort einrichten.
 * Datenautomatik im Kundenportal deaktivieren.
 * Reale Netzabdeckung am Arbeitsplatz und Wohnort prüfen.

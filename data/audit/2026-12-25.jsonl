@@ -12,3 +12,4 @@
 {"ts": "2026-12-25T07:02:13Z", "module": "fix_linebreaks", "action": "apply", "input": {"files": 181}, "output": {"changes": 30}, "status": "ok", "critical": false, "commit": null}
 {"ts": "2026-12-25T07:02:15Z", "module": "fix_spaces", "action": "apply", "input": {"files": 181}, "output": {"fixes": 2}, "status": "ok", "critical": false, "commit": null}
 {"ts": "2026-12-25T07:05:11Z", "module": "pinterest_pin_text_sync", "action": "apply", "input": {"posts": 175}, "output": {"changed": 0}, "status": "ok", "critical": false, "commit": null}
+{"ts": "2026-12-25T07:15:26Z", "module": "affiliate_profi_check", "action": "fix", "input": {}, "output": {"problems": 0, "fixed": 2}, "status": "ok", "critical": false, "commit": null}
