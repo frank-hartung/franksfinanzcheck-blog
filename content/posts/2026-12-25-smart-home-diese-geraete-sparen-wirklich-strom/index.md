@@ -19,6 +19,8 @@ redaktionelle_pruefung:
 
 Im Herbst bekommst du plötzlich die Strom‑Nachzahlung und fragst dich, warum dein Haushalt mehr verbraucht als im Sommer. Oft liegt die Ursache nicht im Heizsystem, sondern in Geräten, die im Stand‑by weiter Strom ziehen. Mit gezielten Smart‑Home‑Lösungen kannst du diesen „unsichtbaren“ Verbrauch sichtbar machen und reduzieren – ohne teure Neuanschaffungen.
 
+**Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+
 ## Smart‑Home‑Grundlagen – was du wirklich brauchst  
 
 Ein Smart‑Home besteht aus einzelnen Bausteinen, die zusammenarbeiten. Nicht jedes Gerät ist ein Muss; die größten Hebel liegen bei Komponenten, die du bereits besitzt.  

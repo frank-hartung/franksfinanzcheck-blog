@@ -25,6 +25,13 @@ cover:
   image: "images/covers/2026-12-25-wlan-repeater-vs-powerline.jpg"
   alt: "WLAN Repeater: Vs. Powerline"
   caption: "Tipp von FranksFinanzcheck"
+  ki_pruefung:
+    digital_source_type: algorithmicMedia
+    variante: renderer-v3
+    verfahren: "generate_covers.py (Pillow, deterministisch)"
+    sha256: 20e8287c81dced3de6f9fb8e66ad9e53e21f3701019fdaed7325b3277d492058
+    geprueft_am: 2026-12-25
+
 ---
 
 Du sitzt im Arbeitszimmer, das Video stockt, weil das WLAN‑Signal kaum die Treppe erreicht. Der Router steht im Wohnzimmer, das Dachgeschoss bleibt ein Funkloch. WLAN Repeater versprechen schnelle Hilfe, doch Powerline‑Adapter schalten das Netz über die Stromleitung ein. Welche Lösung wirklich durch die Wände kommt, zeigen wir dir.
