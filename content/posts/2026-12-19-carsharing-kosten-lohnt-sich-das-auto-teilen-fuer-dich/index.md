@@ -70,6 +70,7 @@ faktencheck: 2026-12-21
 
 
 
+
 Beim Carsharing entstehen Kosten auf der Uhr und auf dem Kilometerzähler. Beim eigenen Auto laufen viele Kosten auch dann weiter, wenn es vor der Tür steht. Ein Vergleich braucht deshalb deinen Fahrkalender.
 
 In Deutschland stehen Autos im Schnitt über 23 Stunden am Tag nur herum; das ist ein Modellwert. Trotzdem zahlst du für jede Minute. Du zahlst Versicherung. Du zahlst Steuern.

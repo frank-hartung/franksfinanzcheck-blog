@@ -65,6 +65,7 @@ faktenfrische_aliases:
 ---
 
 
+
 Die Jahresabrechnung liegt auf dem Küchentisch, daneben wird der Kaffee kalt. Auf dem Handy leuchtet ein Gastarif mit dickem Bonus. Klingt gut. Aber bist du damit auch im zweiten Jahr noch günstig dran?
 
 Genau diese Frage entscheidet, ob sich der Wechsel lohnt. Der Preis im ersten Jahr kann glänzen und der im zweiten höher liegen als dein alter. Mit der letzten Rechnung und einer kleinen Tabelle erkennst du solche Angebote, bevor du unterschreibst.
@@ -208,7 +209,7 @@ Beim normalen Wechsel nicht. Der neue Anbieter kündigt mit deiner Vollmacht. Na
 Entscheidend ist, wann dein alter Vertrag endet. Das Verfahren beim Netzbetreiber darf danach [höchstens drei Wochen](https://www.gesetze-im-internet.de/enwg_2005/__20a.html) dauern. Den Starttermin nennt dir der neue Anbieter schriftlich.
 
 ### Gilt der 24-Stunden-Wechsel auch für Gas?
-Das Gesetz verlangt ihn seit Januar 2026 für den [Wechsel des Energielieferanten](https://www.gesetze-im-internet.de/enwg_2005/__20a.html). Die [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html) beschreibt das schnelle Verfahren bisher nur für Strom. Für dich ist etwas anderes wichtiger: Gemeint ist allein die Technik im Hintergrund. Deine [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/) wird dadurch nicht kürzer.
+Das Gesetz verlangt ihn seit Januar 2026 für den [Wechsel des Energielieferanten](https://www.gesetze-im-internet.de/enwg_2005/__20a.html). Die [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html) beschreibt das schnelle Verfahren bisher nur für Strom. Für dich ist etwas anderes wichtiger: Gemeint ist allein die Technik im Hintergrund. Deine Kündigungsfrist wird dadurch nicht kürzer.
 
 ### Kann ich nach dem Wechsel ohne Gas dastehen?
 Nein, die Versorgung läuft weiter. Klappt etwas nicht rechtzeitig, übernimmt der örtliche Grundversorger. Du merkst das nur am Preis.
