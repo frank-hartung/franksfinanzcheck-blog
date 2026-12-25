@@ -1,5 +1,5 @@
-generated_at: '2026-12-24T10:54:56Z'
-day: '2026-12-24'
+generated_at: '2026-12-25T11:04:37Z'
+day: '2026-12-25'
 mode: deterministic
 teams:
   trending:
@@ -251,62 +251,63 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: Die besten Tarife für ein günstiges Handy-Abonnement
-    pillar: internet-dsl
+  - topic: 'Ferienwohnung statt Hotel: So rechnest du die Endkosten ehrlich'
+    pillar: mietwagen
     signal: niche_hook
-    source: topics:Die besten Tarife für ein günstiges Handy-Abonnement
+    source: 'topics:Ferienwohnung statt Hotel: So rechnest du die Endkosten ehrlich'
     score: 0.55
     keywords:
-    - günstiges Handy-Abonnement
-    - Tarifvergleich
-    - Mobilfunk
-  - topic: Günstige Gasanbieter für den Haushalt finden
+    - Ferienwohnung Vergleich
+    - Nebenkosten Ferienwohnung
+    - Urlaubskosten planen
+  - topic: Haushaltskosten reduzieren mit einfachen Mitteln
+    pillar: frugalismus
+    signal: niche_hook
+    source: topics:Haushaltskosten reduzieren mit einfachen Mitteln
+    score: 0.55
+    keywords:
+    - Haushaltskosten
+    - reduzieren
+    - Mitteln
+  - topic: Heizperiode vorbereiten im Spätsommer
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Günstige Gasanbieter für den Haushalt finden
+    source: topics:Heizperiode vorbereiten im Spätsommer
     score: 0.55
     keywords:
-    - Gasanbieter
-    - Günstige Anbieter
-    - Haushalt
-  - topic: 'Kfz-Versicherung für Fahranfänger: So sparst du beim Einstieg'
-    pillar: versicherungen
-    signal: niche_hook
-    source: 'topics:Kfz-Versicherung für Fahranfänger: So sparst du beim Einstieg'
-    score: 0.55
-    keywords:
-    - Kfz Versicherung
-    - Fahranfänger
-    - Auto Versicherung
-  - topic: Kontoeröffnung mit günstigen Gebühren
+    - Heizperiode vorbereiten im Spätsommer
+    - Gasrechnung senken
+    - Heizkosten sparen
+    - Herbst Vorbereitung
+    - Heizung prüfen
+  - topic: 'Kreditkarten mit Bonusprogramm: Welche sind die besten?'
     pillar: konto-karten
     signal: niche_hook
-    source: topics:Kontoeröffnung mit günstigen Gebühren
+    source: 'topics:Kreditkarten mit Bonusprogramm: Welche sind die besten?'
     score: 0.55
     keywords:
-    - Kontoeröffnung
-    - Günstige Gebühren
-    - Kontenvergleich
-  - topic: Kostenloses Girokonto ohne Gebühren finden
+    - Kreditkarten
+    - Bonusprogramm
+    - Kreditkartenvergleich
+  - topic: 'Tagesgeld und Zinsen: So parkst du dein Geld sicher'
     pillar: konto-karten
     signal: niche_hook
-    source: topics:Kostenloses Girokonto ohne Gebühren finden
+    source: 'topics:Tagesgeld und Zinsen: So parkst du dein Geld sicher'
     score: 0.55
     keywords:
-    - Kostenloses Girokonto
-    - Girokonto Vergleich
-    - Kontoführungsgebühren sparen
-  - topic: 'Tagesgeld-Hopping 2026: Lohnt sich der Zins-Wechsel für Neukunden noch?'
-    pillar: konto-karten
+    - Tagesgeld
+    - Zinsen vergleichen
+    - Geld sicher anlegen
+  - topic: 'Weihnachtsbudget planen: Ohne Schulden durch die Feiertage'
+    pillar: frugalismus
     signal: niche_hook
-    source: 'topics:Tagesgeld-Hopping 2026: Lohnt sich der Zins-Wechsel für Neukunden
-      noch?'
+    source: 'topics:Weihnachtsbudget planen: Ohne Schulden durch die Feiertage'
     score: 0.55
     keywords:
-    - Tagesgeld Neukundenzins
-    - Zinshopping Zinseszins
-    - Geld sicher anlegen 2026
-    - Tagesgeldkonto Zinsgarantie
+    - Weihnachten Budget planen
+    - Weihnachten sparen
+    - Geschenkebudget
+    - Weihnachten ohne Schulden
 live_web:
   enabled: false
   findings: []
