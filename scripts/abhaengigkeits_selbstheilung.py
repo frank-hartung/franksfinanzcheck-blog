@@ -51,8 +51,13 @@ Bedienung:
     python3 scripts/abhaengigkeits_selbstheilung.py --heilen [--json] [--md PFAD]
                                                              [--beleg PFAD]
 
-Exit: 0 = SICHER oder GEHEILT (mit Nachmessung belegt) ·
+Exit: 0 = SICHER, GEHEILT (mit Nachmessung belegt) oder GEMILDERT ·
       1 = OFFEN (kein Upstream-Fix veröffentlicht oder Teilheilung; fail-closed) ·
+          GEMILDERT ist der Sonderfall vom 25.12.2026 (GHSA-rr9w-vmjp-9cg9):
+          kein Fix veröffentlicht, Minderung gemessen, Frist gesetzt –
+          siehe `data/advisory_heilpfad.json` und `scripts/advisory_heilpfad.py`.
+          Die Klasse ist Exit 0, aber sichtbar (Amber-Annotation) und endet von
+          selbst: mit veröffentlichtem Fix oder abgelaufener Frist zurück zu 1. ·
       2 = NICHT_BELEGBAR / VERSCHLECHTERUNG (Netz, Kette, Rollback) ·
       3 = MESSGERAET (Eichprobe gescheitert – kein Urteil, kein Schreibzugriff).
 """
@@ -127,6 +132,12 @@ GENESIS = "0" * 64
 
 KLASSE_SICHER = "SICHER"
 KLASSE_GEHEILT = "GEHEILT"
+# Amber, nicht grün: ein Advisory-Treffer OHNE veröffentlichten Fix, dessen
+# Ausnahme das Heilpfad-Register in diesem Lauf gemessen hat
+# (`advisory_heilpfad.py`, H1–H6). Exit 0, damit die Tagesläufe nicht
+# dauerhaft rot sind (D12: Alarm braucht Schließpfad) – und mit Frist, damit
+# das Amber nicht zu einem Versteck wird.
+KLASSE_GEMILDERT = "GEMILDERT"
 KLASSE_OFFEN = "OFFEN"
 KLASSE_NICHT_BELEGBAR = "NICHT_BELEGBAR"
 KLASSE_VERSCHLECHTERUNG = "VERSCHLECHTERUNG"
@@ -135,6 +146,7 @@ KLASSE_MESSGERAET = "MESSGERAET"
 EXIT_CODES = {
     KLASSE_SICHER: 0,
     KLASSE_GEHEILT: 0,
+    KLASSE_GEMILDERT: 0,
     KLASSE_OFFEN: 1,
     KLASSE_NICHT_BELEGBAR: 2,
     KLASSE_VERSCHLECHTERUNG: 2,
@@ -784,6 +796,40 @@ def _baue_advisory_quelle(advisory_datei: Optional[str]) -> wache.AdvisoryQuelle
     return wache.HttpAdvisoryQuelle(token)
 
 
+def _heilpfad_pruefer(root: Path) -> Optional[object]:
+    """Adapter zum Heilpfad-Register; None, wenn das Register nicht fragbar ist.
+
+    Kein Freifahrtschein: ohne Register bleibt jeder Treffer ohne Fix `OFFEN`
+    (Exit 1) – genau das Verhalten vor dem 25.12.2026.
+    """
+    try:  # direkter Aufruf: scripts/ liegt auf dem Modulpfad
+        import advisory_heilpfad as heilpfad
+    except ImportError:  # Import als Paket (Tests)
+        try:
+            from scripts import advisory_heilpfad as heilpfad
+        except Exception:
+            return None
+    except Exception:
+        return None
+    try:
+        return heilpfad.audit_pruefer(root)
+    except Exception:
+        return None
+
+
+def _klasse_nach_milderung(bild: "Messbild") -> str:
+    """`GEMILDERT` nur, wenn JEDER Treffer gemessen ist und nichts sonst fehlt.
+
+    Ein einziger ungedeckter Treffer, ein Struktur- oder ein Manifest-Fehler
+    lässt das Urteil bei `OFFEN` (Exit 1): Amber deckt den ganzen Bestand ab
+    oder gar nicht.
+    """
+    if bild.treffer and all(t.gemildert for t in bild.treffer) \
+            and not bild.struktur_fehler and not bild.manifest_fehler:
+        return KLASSE_GEMILDERT
+    return KLASSE_OFFEN
+
+
 def messe_bestand(root: Path, quelle: wache.AdvisoryQuelle) -> Messbild:
     """Führt Offline-Strukturprüfung, Manifest-Wache und Online-Audit zusammen."""
     struktur = [
@@ -795,7 +841,8 @@ def messe_bestand(root: Path, quelle: wache.AdvisoryQuelle) -> Messbild:
         if b.schwere == mguard.FEHLER
     ]
     try:
-        bilanz = wache.auditiere(wache.sammle_abhaengigkeiten(root), quelle)
+        bilanz = wache.auditiere(wache.sammle_abhaengigkeiten(root), quelle,
+                                 heilpfad=_heilpfad_pruefer(root))
     except wache.Stoerung as fehler:
         raise NichtBelegbar(str(fehler)) from fehler
     if bilanz.stoerung:
@@ -1328,17 +1375,21 @@ def ausfuehren(
             beleg=None,
         )
 
-    # Reiner Prüfmodus: meldet ehrlich `OFFEN` (Exit 1), schreibt nichts.
+    # Reiner Prüfmodus: meldet ehrlich `OFFEN` (Exit 1) – oder `GEMILDERT`
+    # (Exit 0, amber), wenn das Heilpfad-Register jeden verbleibenden Treffer
+    # in diesem Lauf gemessen hat. Schreibt nichts.
     if not heilen:
         gruende = [
             f"{t.name}@{t.version} ({t.oekosystem}): {t.ghsa} -> Fix {t.fix or 'offen'}"
+            + (f" · {t.heilpfad}" if t.gemildert else "")
             for t in vorher.treffer
         ]
         gruende += [f"Struktur {b.regel}: {b.datei} – {b.text}" for b in vorher.struktur_fehler]
         gruende += [f"Manifest {b.code}: {b.datei} – {b.text}" for b in vorher.manifest_fehler]
+        klasse = _klasse_nach_milderung(vorher)
         return Ergebnis(
-            klasse=KLASSE_OFFEN,
-            code=EXIT_CODES[KLASSE_OFFEN],
+            klasse=klasse,
+            code=EXIT_CODES[klasse],
             befund_id=befund_id,
             vorher=vorher,
             nachher=vorher,
@@ -1375,11 +1426,13 @@ def ausfuehren(
     if not ziele:
         gruende = [
             f"Kein veröffentlichter monotoner Fix für {t.name}@{t.version} ({t.ghsa})."
+            + (f" Milderung gemessen: {t.heilpfad}" if t.gemildert else "")
             for t in offene_treffer
         ]
+        klasse = _klasse_nach_milderung(vorher)
         return Ergebnis(
-            klasse=KLASSE_OFFEN,
-            code=EXIT_CODES[KLASSE_OFFEN],
+            klasse=klasse,
+            code=EXIT_CODES[klasse],
             befund_id=befund_id,
             vorher=vorher,
             nachher=vorher,
@@ -1514,14 +1567,19 @@ def ausfuehren(
         _rel(p, root) for p, alt_bytes in snapshot.items() if p.read_bytes() != alt_bytes
     )
 
-    end_klasse = KLASSE_GEHEILT if not nachher.treffer else KLASSE_OFFEN
+    if nachher.treffer:
+        end_klasse = (KLASSE_GEHEILT if all(t.gemildert for t in nachher.treffer)
+                      else KLASSE_OFFEN)
+    else:
+        end_klasse = KLASSE_GEHEILT
     gruende_ok = [
         f"Nachmessung bestätigt: {len(vorher.treffer)} -> {len(nachher.treffer)} Advisory-Treffer, "
         "0 Struktur-Fehler, 0 Manifest-Fehler."
     ]
     if nachher.treffer:
         gruende_ok.extend(
-            f"Weiterhin offen (kein monotoner Upstream-Fix): {t.name}@{t.version} ({t.ghsa})"
+            f"Weiterhin {'gemildert' if t.gemildert else 'offen'} "
+            f"(kein monotoner Upstream-Fix): {t.name}@{t.version} ({t.ghsa})"
             for t in nachher.treffer
         )
     if install_skript_pakete:
@@ -1693,6 +1751,111 @@ def pruefe_verdrahtung(root: Path = BLOG_DIR) -> List[str]:
     if f'"{WORKFLOW_NAME}"' not in alert_aktiv and f"- {WORKFLOW_NAME}" not in alert_aktiv:
         fehler.append(f"{ALERT_FLUSS}: `{WORKFLOW_NAME}` fehlt auf der Überwachungsliste.")
 
+    # 7. Bildschutz-Kette (Pillow #89 / GHSA-rr9w-vmjp-9cg9, 25.12.2026)
+    #    WARUM HIER: der `Abhängigkeiten`-Job der Sicherheits-Wache ruft genau
+    #    diesen Schritt – und keine Workflow-Datei wird für die Kette angefasst.
+    #    Damit ist die Kette im Tor, ohne dass eine geschützte Datei editiert
+    #    werden muss, und sie fällt heraus, sobald einer der drei Beweise fehlt.
+    fehler += pruefe_bildschutz(root)
+
+    return fehler
+
+
+BILDSCHUTZ_WACHEN: Tuple[Tuple[str, str], ...] = (
+    ("bild_schutz.py", "Schild gegen die Bildarithmetik-Ausnahme"),
+    ("bildmathematik_sperre.py", "Reichweiten-Sperre (B1–B5)"),
+    ("advisory_heilpfad.py", "Register befristeter Ausnahmen (H1–H6)"),
+)
+BILDSCHUTZ_PROBEN: Tuple[Tuple[str, Tuple[str, ...]], ...] = (
+    ("bild_schutz.py", ("--selftest",)),
+    ("bildmathematik_sperre.py", ("--selftest",)),
+    ("advisory_heilpfad.py", ("--selftest",)),
+    # Messungen am echten Baum – die Selbsttest-Proben beweisen nur den Detektor.
+    ("bildmathematik_sperre.py", ()),
+    ("advisory_heilpfad.py", ("--pruefen",)),
+)
+BILDSCHUTZ_TESTS = (
+    "scripts.tests.test_bild_schutz",
+    "scripts.tests.test_bildmathematik_sperre",
+    "scripts.tests.test_advisory_heilpfad",
+)
+
+
+def pruefe_bildschutz(root: Path = BLOG_DIR) -> List[str]:
+    """Läuft die Bildschutz-Kette wirklich? Ein Vertrag ohne Lauf ist Prosa.
+
+    drei Prüfungen, jede gemessen:
+      · die drei Wachen stehen im Governance-Minimum (C6) und in einer npm-Suite,
+      · jede Wache besteht mit Selbsttest, und Sperre wie Heilpfad bestehen gegen
+        den AUSGELIEFERTEN Baum (nicht nur gegen eine Proben-Werft),
+      · die Vertragstests der Kette laufen und sind in der npm-Suite genannt.
+    """
+    fehler: List[str] = []
+    root = Path(root)
+    if root.resolve() != Path(BLOG_DIR).resolve():
+        # Die Kette ist ein Repo-Gate. Werft-Bäume der Selbsttests haben keine
+        # Wachen, keine npm-Suite und keinen ausgelieferten Bestand – dort wäre
+        # jedes Ergebnis eine Lüge, also prüft sie nur der echte Baum.
+        return []
+
+    # 7a. Verdrahtung: GUARDS (C6) und npm-Suite müssen die Kette kennen.
+    try:
+        sys.path.insert(0, str(root / "scripts"))
+        import governance_contract as vertrag  # noqa: PLC0415
+        guards = set(vertrag.GUARDS)
+    except Exception as exc:  # pragma: no cover - Import der Vertragsliste
+        guards = set()
+        fehler.append(f"bildschutz: `governance_contract.GUARDS` nicht lesbar ({exc}).")
+    for wache_datei, bedeutung in BILDSCHUTZ_WACHEN:
+        if wache_datei not in guards:
+            fehler.append(f"bildschutz: scripts/{wache_datei} fehlt im C6-Minimum "
+                          f"– {bedeutung} läuft in keinem Gate.")
+    try:
+        skripte = json.loads((root / "package.json").read_text(encoding="utf-8"))
+        suite = str((skripte.get("scripts") or {}).get("test:bildschutz") or "")
+    except Exception as exc:
+        suite = ""
+        fehler.append(f"bildschutz: `package.json` nicht lesbar ({exc}).")
+    if not suite:
+        fehler.append("bildschutz: npm-Suite `test:bildschutz` fehlt – die Kette "
+                      "hat keine Bedienung.")
+    for modul in BILDSCHUTZ_TESTS:
+        if modul.split(".")[-1] not in suite:
+            fehler.append(f"bildschutz: Vertragstest `{modul}` ist in keiner Suite genannt.")
+
+    # 7b. Lauf: jede Wache besteht – Selbsttest und Messung am ausgelieferten Baum.
+    for datei, argumente in BILDSCHUTZ_PROBEN:
+        pfad = root / "scripts" / datei
+        if not pfad.is_file():
+            fehler.append(f"bildschutz: scripts/{datei} fehlt.")
+            continue
+        befehl = [sys.executable, str(pfad), *argumente]
+        try:
+            lauf = subprocess.run(befehl, cwd=str(root), capture_output=True,
+                                  text=True, timeout=900)
+        except (OSError, subprocess.SubprocessError) as exc:
+            fehler.append(f"bildschutz: {datei} {' '.join(argumente)} nicht ausführbar "
+                          f"({exc.__class__.__name__}).")
+            continue
+        if lauf.returncode != 0:
+            zeile = ((lauf.stdout or "") + (lauf.stderr or "")).strip().splitlines()
+            fehler.append(f"bildschutz: {datei} {' '.join(argumente) or '(Messung)'} "
+                          f"fehlt – Exit {lauf.returncode}: {(zeile[-1] if zeile else '')[:180]}")
+
+    # 7c. Vertragstests der Kette (unittest, ohne Netz, mit Live-Probe falls Pillow da ist)
+    if BILDSCHUTZ_TESTS:
+        befehl = [sys.executable, "-m", "unittest", *BILDSCHUTZ_TESTS]
+        try:
+            lauf = subprocess.run(befehl, cwd=str(root), capture_output=True,
+                                  text=True, timeout=1800)
+        except (OSError, subprocess.SubprocessError) as exc:
+            fehler.append(f"bildschutz: Vertragstests nicht ausführbar "
+                          f"({exc.__class__.__name__}).")
+        else:
+            if lauf.returncode != 0:
+                zeile = (lauf.stderr or lauf.stdout or "").strip().splitlines()
+                fehler.append(f"bildschutz: Vertragstests fehlen – Exit "
+                              f"{lauf.returncode}: {(zeile[-1] if zeile else '')[:180]}")
     return fehler
 
 
@@ -2039,7 +2202,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 annotation("error", f, titel="Abhängigkeits-Selbstheilung Wache")
                 print(f"❌ {f}", file=sys.stderr)
             return 1
-        print("✅ Verdrahtungs-Wache grün: Vertrag (#79 + glob), Belegkette, PR-Audit, Heil-Workflow und Alerting sind intakt.")
+        print("✅ Verdrahtungs-Wache grün: Vertrag (#79 + glob), Belegkette, PR-Audit, "
+              "Heil-Workflow, Alerting und Bildschutz-Kette (#89) sind intakt.")
         return 0
 
     if args.audit_bedarf:
@@ -2068,6 +2232,16 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         ebene = "warning" if ergebnis.code == 1 else "error"
         zusammenfassung = "; ".join(ergebnis.gruende[:3]) or ergebnis.klasse
         annotation(ebene, zusammenfassung, titel=f"Abhängigkeits-Selbstheilung {ergebnis.klasse}")
+    elif ergebnis.klasse == KLASSE_GEMILDERT:
+        # Amber bleibt sichtbar: die Frist steht in der Kontrolle, nicht nur im Log.
+        fristen = "; ".join(
+            str(t.heilpfad) for t in (ergebnis.nachher.treffer if ergebnis.nachher else [])
+            if t.gemildert and t.heilpfad
+        )[:400] or "Heilpfad-Register gemessen"
+        annotation("warning",
+                   f"{ergebnis.klasse}: Treffer ohne veröffentlichten Fix, Minderung gemessen – "
+                   + fristen,
+                   titel="Abhängigkeits-Selbstheilung GEMILDERT")
 
     if args.json:
         print(json.dumps(ergebnis_als_dict(ergebnis), ensure_ascii=False, indent=2))
