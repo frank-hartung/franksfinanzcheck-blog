@@ -63,6 +63,7 @@ quellen:
 kurzantwort: "Nimm deinen Jahresverbrauch mal den Arbeitspreis und addiere den Grundpreis für zwölf Monate. Teile die Summe durch die Zahl deiner Abschläge. Ein niedriger Abschlag spart kein Geld: Was fehlt, zahlst du mit der Jahresabrechnung nach."
 ---
 
+
 Deinen Gasabschlag berechnen, das übernimmt normalerweise der Anbieter. Im Grunde wettet er dabei auf deinen Winter: Er schätzt, wie viel du heizt, und verteilt die Kosten auf feste Raten. Liegt er daneben, merkst du es erst mit der Jahresabrechnung.
 
 So lange musst du nicht warten. Mit drei Zahlen von deiner letzten Rechnung kommst du selbst auf den passenden Betrag.

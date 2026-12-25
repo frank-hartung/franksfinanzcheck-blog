@@ -155,6 +155,10 @@ So behältst du den Überblick.
 **Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/)
 **Lesetipp:** [Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife](../../posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/)
 
+## Fazit: Wasserkosten senken – Die größten Lecks im Alltag finden
+
+Der Hebel bei **Wasserkosten senken: Die größten Lecks im Alltag finden** sitzt nicht im Verzicht, sondern im Nachrechnen. Indem du die Tarife vergleichst und regelmäßig wechselst, holst du ohne Komfortverzicht das Maximum aus deinem Haushaltsbudget heraus. Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – ein kurzer Abgleich reicht.
+
 ## Häufige Fragen
 
 ### Wie schnell erkenne ich ein Leck?

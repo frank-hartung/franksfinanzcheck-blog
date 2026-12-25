@@ -66,7 +66,7 @@ faktencheck: 2026-12-04
 kurzantwort: "Eine Wärmepumpe passt oft auch in ältere Häuser, wenn 55 °C Vorlauftemperatur reichen. Ob sie günstiger ist als eine Gasheizung, hängt stark vom Zuschuss ab: In unserer Modellrechnung gewinnt ohne Förderung das Gas, mit Grundförderung und Klimabonus die Wärmepumpe."
 ---
 
-Der Gaskessel ist in die Jahre gekommen, der Heizungsbauer hat zwei Angebote geschickt, und das für die Wärmepumpe ist mehr als doppelt so teuer wie das andere. Auf den ersten Blick gewinnt das Gas. Auf den zweiten kommt es auf drei Zahlen an, die auf keinem der beiden Angebote stehen: die Förderung, die nötige Temperatur deiner Heizkörper und der Preis, den du für Strom und Gas zahlst.
+Der Gaskessel ist in die Jahre gekommen, der Heizungsbauer hat zwei Angebote geschickt, und das für die Wärmepumpe ist mehr als doppelt so teuer wie das andere. Auf den ersten Blick gewinnt das Gas. Auf den zweiten kommt es auf drei Zahlen an, die auf keinem der beiden Angebote stehen: die Förderung, die nötige Temperatur deiner Heizkörper und der Preis, den du für [Strom und Gas](../../posts/2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet/) zahlst.
 
 Diese drei Zahlen gehen wir hier durch. Danach kannst du beide Angebote fair nebeneinanderlegen.
 

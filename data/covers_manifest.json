@@ -5497,5 +5497,23 @@
    "badge": "INTERNET & DSL",
    "savings": ""
   }
+ },
+ "2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom": {
+  "title": "Smart Home: Diese Geräte sparen wirklich Strom",
+  "ts": "2026-12-25T13:47:21+00:00",
+  "design": {
+   "v": 3,
+   "badge": "STROM & GAS SPAREN",
+   "savings": ""
+  }
+ },
+ "2026-12-25-wlan-verbessern-verstaerker-oder-mesh-was-passt": {
+  "title": "WLAN verbessern: Verstärker oder Mesh – was passt?",
+  "ts": "2026-12-25T13:47:24+00:00",
+  "design": {
+   "v": 3,
+   "badge": "INTERNET & DSL",
+   "savings": ""
+  }
  }
 }
