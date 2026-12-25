@@ -8,7 +8,7 @@ _Stand 2026-12-25 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 |---|---|
 | Offene Befunde | 667 |
 | Seiten betroffen | 121 (davon live: 54) |
-| Text seit dem Befund geändert | 331 |
+| Text seit dem Befund geändert | 334 |
 | Altbestand ohne Fassungs-Hash | 13 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
 | Entfallen (Beitrag entfernt, s. data/faktenfrische_entfernt.yaml) | 3 |
@@ -35,7 +35,7 @@ _Stand 2026-12-25 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 344 von 667 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 347 von 667 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
@@ -2043,6 +2043,22 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2b0d3732070144709aa
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ae9d3f3b1186f3ebef9f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
+### `2026-12-25-tagesgeld-co-clever-nutzen-wohin-mit-dem-notgroschen` · nicht im Live-Bestand · 3 Befund(e)
+
+Seite: `2026-12-25-tagesgeld-co-clever-nutzen-wohin-mit-dem-notgroschen`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `85ab63349e59de3115a6` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | C24 Bank bietet dauerhaft attraktive und faire Konditionen für dein flexibel geparktes Geld | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
+| `a9f4503e53878d1f3a79` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Aktuelle Zinsen auf ein kostenloses Tagesgeldkonto gibt es bei der C24 Bank (CHECK24-Tochter) | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
+| `d71af90c9b7fba42b4d2` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Tagesgeld eignet sich perfekt für deinen flexiblen Notgroschen (3 bis 6 Monatsgehälter) | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 85ab63349e59de3115a6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a9f4503e53878d1f3a79 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d71af90c9b7fba42b4d2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
 ### `2026-10-28-dsl-und-internet-flat-guenstig-sichern` · nicht im Live-Bestand · 7 Befund(e)
 
 Seite: `2026-10-28-dsl-und-internet-flat-guenstig-sichern`
@@ -2569,22 +2585,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 42aee0060300fc8df12
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4cd90a3943a70a6c0d8f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6da45c23f2e71506a543 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b191d9b91f3c743dd53a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-12-25-tagesgeld-co-clever-nutzen-wohin-mit-dem-notgroschen` · nicht im Live-Bestand · 3 Befund(e)
-
-Seite: `2026-12-25-tagesgeld-co-clever-nutzen-wohin-mit-dem-notgroschen`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `85ab63349e59de3115a6` | luecke | 0 T | Text unverändert seit dem Befund | C24 Bank bietet dauerhaft attraktive und faire Konditionen für dein flexibel geparktes Geld | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `a9f4503e53878d1f3a79` | luecke | 0 T | Text unverändert seit dem Befund | Aktuelle Zinsen auf ein kostenloses Tagesgeldkonto gibt es bei der C24 Bank (CHECK24-Tochter) | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `d71af90c9b7fba42b4d2` | luecke | 0 T | Text unverändert seit dem Befund | Tagesgeld eignet sich perfekt für deinen flexiblen Notgroschen (3 bis 6 Monatsgehälter) | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 85ab63349e59de3115a6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden a9f4503e53878d1f3a79 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden d71af90c9b7fba42b4d2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-09-wlan-verbessern-mesh-system-oder-repeater-im-check` · nicht im Live-Bestand · 3 Befund(e)
