@@ -114,6 +114,9 @@ VERTRAG_SCHLUESSEL = {
     "mindestversionen",
     "begruendung",
 }
+# `akzeptierte_risiken` (Regel A10) ist freiwillig: Ein Vertrag ohne bewusste
+# Befunde bleibt gültig, solange die Fristenliste nicht existiert.
+VERTRAG_SCHLUESSEL_ZULAESSIG = VERTRAG_SCHLUESSEL | {"akzeptierte_risiken"}
 MINDEST_EINTRAG_SCHLUESSEL = {"ab", "ghsa", "seit", "grund"}
 
 LEDGER_PFAD_RE = re.compile(r"^data/[A-Za-z0-9_.-]+\.jsonl$")
@@ -259,7 +262,7 @@ def vertrag_fehler(daten: object, *, mindest_pflicht: bool = False) -> List[str]
     fehler: List[str] = []
     if not isinstance(daten, dict):
         return ["Vertrag ist kein JSON-Objekt."]
-    unbekannt = sorted(set(daten) - VERTRAG_SCHLUESSEL)
+    unbekannt = sorted(set(daten) - VERTRAG_SCHLUESSEL_ZULAESSIG)
     fehlend = sorted(VERTRAG_SCHLUESSEL - set(daten))
     if unbekannt:
         fehler.append(f"Unbekannte Schlüssel im Vertrag: {', '.join(unbekannt)}")
@@ -358,6 +361,15 @@ def lade_vertrag(root: Path, *, mindest_pflicht: bool = False) -> Dict[str, obje
     fehler = vertrag_fehler(daten, mindest_pflicht=mindest_pflicht)
     if fehler:
         raise NichtBelegbar(f"{VERTRAG_PFAD} verletzt Vertrag: {'; '.join(fehler)}")
+    # A10: Die Form der Akzeptanzliste prüft die Wache – eine Akzeptanz mit
+    # Tippfehler darf kein Deckungsschutz werden. Die Frist selbst ist Sache
+    # der Wache und des Audit, nicht des Heilers.
+    risiko_befunde = wache.lese_risiken(root)[1]
+    if risiko_befunde:
+        raise NichtBelegbar(
+            f"{VERTRAG_PFAD} verletzt A10: "
+            + "; ".join(f"{b.datei}:{b.zeile}: {b.text}" for b in risiko_befunde)
+        )
     return daten
 
 

@@ -54,5 +54,24 @@
       "grund": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
     }
   },
-  "begruendung": "Dependabot-Alert #79 (GHSA-g3hv-75wg-m249 / CVE-2026-118764, minimatch < 11.0.1) und GHSA-3g3m-2fjr-6pw4 (glob < 14.0.2) kamen am 10.11.2026 über PR #1139 ins Lockfile, weil der Advisory-Audit bei PRs schwieg und kein Offline-Untergrenzen-Vertrag existierte. Jede geheilte Schwachstelle verankert hier ihre first_patched_version dauerhaft für Regel A9."
+  "akzeptierte_risiken": [
+    {
+      "id": "pillow-13.0.0-imagemath",
+      "oekosystem": "pip",
+      "paket": "pillow",
+      "version": "13.0.0",
+      "ghsa": [
+        "GHSA-rr9w-vmjp-9cg9",
+        "GHSA-fmhg-jj2c-g77v"
+      ],
+      "schwere": "medium",
+      "freigabe": "betreiber",
+      "seit": "2026-12-22",
+      "frist": "2027-03-31",
+      "quelle": "Dependabot-Alert #89",
+      "anlass": "Zwei MEDIUM-Advisories (ImageMath: Integer-Division und Modulo lassen in einer Hardware-Ausnahme bzw. SIGFPE enden, auf dem Modus-I-Bildern) betreffen exakt die ausgelieferte Fassung 13.0.0. Beide nennen first_patched_version: null; auf PyPI ist 13.0.0 die neueste Fassung. Upstream hat die Validierung bereits auf Pillow-main (3656153cf7, ab309bc6b0, f1d7ae1750), aber es gab kein Release.",
+      "massnahme": "Der verwundbare Pfad ist im Bestand nicht erreicht: Das Repo ruft ImageMath nirgends auf (Beleg 25.12.2026: Grep ueber scripts/, tools/ und .github/workflows/ ohne Treffer); Pillow dient ausschliesslich dem Dekodieren, Zeichnen und Schreiben von Bildern (generate_covers, image_optimizer, social_images, PWA-Icons). Regel A9 haelt 13.0.0 als Untergrenze, damit kein Downgrade unter eine ebenfalls betroffene Fassung erfolgt. Review-Frist 31.03.2027: Sobald ein Release mit first_patched_version erscheint, eskaliert Regel A10 automatisch und der Heilungs-Prozess uebernimmt; laeuft die Frist ab, wird dieselbe Stelle ebenfalls rot."
+    }
+  ],
+  "begruendung": "Dependabot-Alert #79 (GHSA-g3hv-75wg-m249 / CVE-2026-118764, minimatch < 11.0.1) und GHSA-3g3m-2fjr-6pw4 (glob < 14.0.2) kamen am 10.11.2026 über PR #1139 ins Lockfile, weil der Advisory-Audit bei PRs schwieg und kein Offline-Untergrenzen-Vertrag existierte. Jede geheilte Schwachstelle verankert hier ihre first_patched_version dauerhaft für Regel A9. `akzeptierte_risiken` (Regel A10) traegt Befunde, die keinen veroeffentlichten Heiler haben: Freigabe, belegte Massnahme und eine Frist. Erscheint ein Heiler oder laeuft die Frist ab, wird der Befund automatisch wieder blockierend."
 }

@@ -577,6 +577,110 @@ class HauptprogrammTest(unittest.TestCase):
                         os.environ[k] = v
 
 
+class RisikoTest(unittest.TestCase):
+    """A10: Ein bewusster Befund trägt eine Frist – und verfällt, wenn sie endet.
+
+    DAUERVERTRAG: Ein akzeptiertes Risiko ist eine Entscheidung mit Datum,
+    keine Verschweigung. Deshalb prüft jeder Test sowohl den grünen als
+    auch die zwei roten Abgänge (Heiler erschienen, Frist abgelaufen).
+    """
+
+    EINTRAG = {
+        "id": "pillow-13.0.0-imagemath",
+        "oekosystem": "pip",
+        "paket": "pillow",
+        "version": "13.0.0",
+        "ghsa": ["GHSA-rr9w-vmjp-9cg9", "GHSA-fmhg-jj2c-g77v"],
+        "schwere": "medium",
+        "freigabe": "betreiber",
+        "seit": "2026-12-22",
+        "frist": "2099-03-31",
+        "anlass": "Zwei MEDIUM-Advisories ohne veroeffentlichten Fix.",
+        "massnahme": "Repo ruft ImageMath nirgends auf; Review-Frist.",
+    }
+
+    def _baum(self, tmp: str, *, eintrag: Optional[dict] = None,
+              treffer_fix: Optional[str] = None) -> Path:
+        root = Path(tmp)
+        (root / "data").mkdir(parents=True, exist_ok=True)
+        (root / wache.SCHUTZ_VERTRAG_PFAD).write_text(
+            json.dumps({
+                "schema": 1,
+                "mindestversionen": {},
+                wache.RISIKO_SCHLUESSEL: [eintrag if eintrag is not None else self.EINTRAG],
+            }),
+            encoding="utf-8",
+        )
+        (root / "requirements-ci.txt").write_text("pillow==13.0.0\n", encoding="utf-8")
+        quelle = root / "advisories.json"
+        quelle.write_text(
+            json.dumps({
+                "pip:pillow@13.0.0": [
+                    {
+                        "ghsa": "GHSA-rr9w-vmjp-9cg9",
+                        "severity": "medium",
+                        "summary": "ImageMath",
+                        "fixed": treffer_fix or "",
+                    }
+                ]
+            }),
+            encoding="utf-8",
+        )
+        return root
+
+    def test_akzeptanz_ist_sichtbar_und_nicht_blockierend(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = self._baum(tmp)
+            ergebnis = wache.main(["--audit", "--root", tmp, "--advisory-datei",
+                                   str(root / "advisories.json"), "--json"])
+            self.assertEqual(ergebnis, 0)
+            risiken, befunde = wache.lese_risiken(root)
+            self.assertEqual([b.als_dict() for b in befunde], [])
+            self.assertEqual([r.id for r in risiken], ["pillow-13.0.0-imagemath"])
+
+    def test_heiler_erschienen_eskaliert(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = self._baum(tmp, treffer_fix="13.1.0")
+            ergebnis = wache.main(["--audit", "--root", tmp, "--advisory-datei",
+                                   str(root / "advisories.json")])
+            self.assertEqual(ergebnis, 1)
+            risiken, _ = wache.lese_risiken(root)
+            treffer = wache.Treffer(
+                "pip", "pillow", "13.0.0", "GHSA-rr9w-vmjp-9cg9", "medium",
+                "ImageMath", "13.1.0", ("requirements-ci.txt",), "pin",
+            )
+            _, akzeptiert, befunde = wache.wende_risiken_an([treffer], risiken)
+            self.assertEqual(akzeptiert, [])
+            self.assertEqual([b.regel for b in befunde], [wache.REGEL_RISIKO])
+
+    def test_frist_abgelaufen_eskaliert(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = self._baum(tmp, eintrag=dict(self.EINTRAG, frist="2020-01-01"))
+            self.assertEqual(wache.main(["--check", "--root", tmp]), 1)
+            befunde = wache.pruefe_risikoliste(root)
+            self.assertEqual([b.regel for b in befunde], [wache.REGEL_RISIKO])
+
+    def test_formfehler_gewaehrt_keine_deckung(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = self._baum(tmp, eintrag=dict(self.EINTRAG, bemerkung="Tippfehler"))
+            self.assertEqual(wache.main(["--audit", "--root", tmp, "--advisory-datei",
+                                         str(root / "advisories.json")]), 1)
+            _, befunde = wache.lese_risiken(root)
+            self.assertEqual([b.regel for b in befunde], [wache.REGEL_RISIKO])
+
+    def test_fremde_version_deckt_nicht(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = self._baum(tmp, eintrag=dict(self.EINTRAG, version="12.3.0"))
+            self.assertEqual(wache.main(["--audit", "--root", tmp, "--advisory-datei",
+                                         str(root / "advisories.json")]), 1)
+
+    def test_repo_vertrag_ist_formgerecht_und_belegt(self) -> None:
+        risiken, befunde = wache.lese_risiken(ROOT)
+        self.assertEqual([b.als_dict() for b in befunde], [])
+        self.assertEqual(len({r.id for r in risiken}), len(risiken))
+        self.assertEqual(wache.pruefe_risikoliste(ROOT), [])
+
+
 class WorkflowVertragTest(unittest.TestCase):
     """Die Wache ist nur eine Wache, wenn sie läuft."""
 
