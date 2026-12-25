@@ -4,6 +4,7 @@ on:
     paths:
       - 'cloudflare/automation-takt/**'
       - 'tools/wrangler/**'
+      - 'scripts/automation_takt_wache.py'
       - 'scripts/manifest_guard.py'
       - 'scripts/slot_wache.py'
       - 'scripts/tests/test_slot_wache.py'
@@ -13,6 +14,7 @@ on:
     paths:
       - 'cloudflare/automation-takt/**'
       - 'tools/wrangler/**'
+      - 'scripts/automation_takt_wache.py'
       - 'scripts/manifest_guard.py'
       - 'scripts/slot_wache.py'
       - 'scripts/tests/test_slot_wache.py'
@@ -46,6 +48,10 @@ jobs:
       - name: Worker in workerd simulieren
         working-directory: cloudflare/automation-takt
         run: node --test test/workerd.test.mjs
+      - name: Takt-Verfassung statisch prüfen
+        run: |
+          python3 scripts/automation_takt_wache.py --selftest
+          python3 scripts/automation_takt_wache.py --pruefe
       - name: Worker-Bundle ohne Cloudflare-Zugang prüfen
         run: |
           npm ci --ignore-scripts --no-audit --no-fund --prefix tools/wrangler

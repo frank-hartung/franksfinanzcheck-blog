@@ -2,9 +2,11 @@
 
 **Status: vorbereitet, nicht deployt und nicht produktiv nachgewiesen.** Dieser
 separate Cloudflare Worker ergänzt GitHub-Cron, ersetzt ihn nicht. Alle 20
-Minuten prüft er anhand des GitHub-Laufbuchs die Slot-Wache und den stündlichen
-Bot-Watchdog. Er startet nur bei mindestens 60 bzw. 120 Minuten ohne Lauf einen
-`workflow_dispatch` auf `main` – und nur mit `DISPATCH_ENABLED = "true"`.
+Minuten prüft er anhand des GitHub-Laufbuchs die Slot-Wache
+(`.github/workflows/slot-wache.yml`) und den stündlichen Bot-Watchdog
+(`.github/workflows/bot-watchdog.yml`). Er startet nur bei mindestens 60 bzw.
+120 Minuten ohne Lauf einen `workflow_dispatch` auf `main` – und nur mit
+`DISPATCH_ENABLED = "true"`.
 Standard ist der Beobachtungsmodus: Er protokolliert `dispatch-kandidat`,
 verbraucht keinen Cooldown und löst keinen GitHub-Workflow aus. Der Watchdog bekommt `takt=triage`; die
 Slot-Wache entscheidet selbst anhand ihrer bestehenden Quote, Gnadenfristen und
@@ -49,6 +51,21 @@ direkt veröffentlicht und kein historischer Tag rückdatiert.
    Wachen müssen aktiv sein und `workflow_dispatch` unterstützen. Bei
    Healthchecks.io vorab einen dedizierten Check mit 20 Minuten Intervall,
    z. B. 40 Minuten Toleranz und verifiziertem Alarmempfänger anlegen.
+   Die Verfassung und die Voraussetzungen lassen sich maschinell prüfen;
+   die Belegvorlage für die Abnahme steht im
+   [Freigabe- und Abnahmeprotokoll](FREIGABE-PROTOKOLL.md):
+
+   ```sh
+   python3 scripts/automation_takt_wache.py --selftest
+   python3 scripts/automation_takt_wache.py --pruefe
+   python3 scripts/automation_takt_wache.py --preflight --json
+   ```
+
+   `--pruefe` vergleicht Allowlist, Altersgrenzen, Cooldown,
+   Beobachtungsstandard, DO-Bindung, Cron und `workers_dev = false` mit
+   diesem Runbook. `--preflight` prüft vor dem Deploy nur lesend, ob beide
+   Wachen auf `main` `active` und dispatch-fähig sind und ob der Token das
+   Repo liest; Token und Healthchecks-URL werden dabei nie ausgegeben.
 2. **Beobachtung freigeben:** Im autorisierten Cloudflare-Konto Tarif und
    Durable-Object-/Cron-Kontingent prüfen. Für diese Phase reicht ein
    Fine-grained GitHub-Token mit **Actions: Read** für genau dieses Repository.
