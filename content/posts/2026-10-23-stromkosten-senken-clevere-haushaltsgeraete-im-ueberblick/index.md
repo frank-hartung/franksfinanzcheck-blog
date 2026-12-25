@@ -109,7 +109,7 @@ Schau auf dem Schild immer nach dem Bedarf in kWh pro Jahr. Dieser Wert gibt dir
 
 Prüfe beim Kauf auch den Strom im Standby. In der Beispielrechnung ziehen viele Geräte im Leerlauf zwischen 0,5 W und 5 W. Ein echter Spar-Modus senkt diese Kosten von selbst. Gerade bei Vollautomaten für Kaffee summiert sich dieser stille Verbrauch über das Jahr.
 
-[Kleine Beträge](../../posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/) summieren sich: Bei dauerhaftem Standby und einem angenommenen Strompreis von 40 ct/kWh entsprechen 0,5 bis 5 W rund 2 bis 18 € Stromkosten pro Gerät und Jahr (Modellrechnung). Nutze Steckerleisten mit Schalter nur für Geräte, die du nachts nicht brauchst, etwa Fernseher und Konsole.
+[Kleine Beträge](../../posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/) Summieren sich: Bei dauerhaftem Standby und einem angenommenen Strompreis von 40 ct/kWh entsprechen 0,5 bis 5 W rund 2 bis 18 € Stromkosten pro Gerät und Jahr (Modellrechnung). Nutze Steckerleisten mit Schalter nur für Geräte, die du nachts nicht brauchst, etwa Fernseher und Konsole.
 
 ## Was kostet ein Umstieg auf effiziente Geräte?
 

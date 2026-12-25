@@ -43,7 +43,7 @@ Im Folgenden zeige ich dir, wann das Aufhängen deiner Wäsche günstiger ist.
 **Das Wichtigste in Kürze**  
 - **Stromverbrauch** macht den größten Teil der Wäschetrockner Kosten aus.
 - **Luftzirkulation** und Raumtemperatur bestimmen, wie schnell Leinen trocknet.
-- **Faustregel:** Wenn du mehr als 1 kWh pro Trockenvorgang verbrauchst – Beispielrechnung – , lohnt sich Aufhängen meist.
+- **Faustregel:** Wenn du mehr als 1 kWh pro Trockenvorgang verbrauchst – Beispielrechnung –, lohnt sich Aufhängen meist.
 - **Typische Fehler:** Unterschätzen des Energiepreises und Überschätzen der Trockenzeit.
 
 ---

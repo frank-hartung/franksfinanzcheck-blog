@@ -49,8 +49,8 @@ Du brauchst nicht den günstigsten Handytarif auf einer Liste, sondern einen, de
 
 **Das Wichtigste in Kürze**
 
-- Vergleiche deinen tatsächlichen Datenverbrauch, nicht das gebuchte Volumen, um den passenden Tarif zu finden.  
-- Berücksichtige die Gesamtkosten über die gesamte Vertragslaufzeit, inklusive Anschluss‑ und Versandgebühren, statt nur den Aktionspreis.  
+- Vergleiche deinen tatsächlichen Datenverbrauch, nicht das gebuchte Volumen, um den passenden Tarif zu finden.
+- Berücksichtige die Gesamtkosten über die gesamte [Vertragslaufzeit](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/), inklusive Anschluss‑ und Versandgebühren, statt nur den Aktionspreis.
 - Prüfe die Netzabdeckung an allen relevanten Orten (Zuhause, Arbeit, Pendelstrecke), weil ein günstiger Tarif bei schlechtem Empfang keinen Nutzen bringt.
 
 ## Bedarf aus der Rechnung ablesen – Handytarif 2026 vergleichen
@@ -102,8 +102,8 @@ Ein Paket für vier Wochen fällt öfter an als ein Tarif pro Monat; das ist ein
 
 ## Vor dem Abschluss: drei Fragen ans Kleingedruckte
 
-1. **Was passiert nach dem Datenlimit?** Eine Bremse und eine teure Automatik wirken sehr anders. Prüfe Preis und Stopp‑Option für extra Daten.  
-2. **Was gilt im Ausland?** Anrufe aus Deutschland ins Ausland und Reisen mit der SIM sind zwei Paar Schuhe. Prüfe deine Zielländer und die Roaming‑Regeln.  
+1. **Was passiert nach dem Datenlimit?** Eine Bremse und eine teure Automatik wirken sehr anders. Prüfe Preis und Stopp‑Option für extra Daten.
+2. **Was gilt im Ausland?** Anrufe aus Deutschland ins Ausland und Reisen mit der SIM sind zwei Paar Schuhe. Prüfe deine Zielländer und die Roaming‑Regeln.
 3. **Was kostet das Handy wirklich?** Addiere Startpreis, Raten und Restbetrag. Vergleiche das Paket mit dem freien Kauf plus SIM‑Tarif.
 
 ## Angebote auf dieselbe Leistung bringen

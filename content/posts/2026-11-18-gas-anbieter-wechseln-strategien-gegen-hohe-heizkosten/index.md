@@ -101,7 +101,7 @@ Alles steht auf deiner letzten Jahresabrechnung oder im Vertrag:
 - **Verbrauch** in Kilowattstunden, für ein ganzes Jahr
 - **Arbeitspreis** in Cent pro Kilowattstunde
 - **Grundpreis** pro Monat oder Jahr
-- **Vertragsende** und Kündigungsfrist, damit du den Termin nicht verpasst
+- **Vertragsende** und [Kündigungsfrist](../../posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/), damit du den Termin nicht verpasst
 
 Damit rechnest du:
 

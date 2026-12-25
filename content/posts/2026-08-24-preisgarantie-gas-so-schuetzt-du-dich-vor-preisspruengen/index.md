@@ -66,7 +66,7 @@ Ob die Erhöhung in Ordnung ist, klärst du mit zwei Unterlagen: dem Schreiben u
 
 ![Merkkarte: Kernaussagen zu Preisgarantie Gas: So prüfst du das Schreiben](abbildung-merkkarte.svg)
 
-*Abbildung: Merkkarte zu „Preisgarantie Gas: So prüfst du das Schreiben“ (eigene Darstellung aus diesem Beitrag).*
+*Abbildung: Merkkarte zu „[Preisgarantie Gas](../../posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/): So prüfst du das Schreiben“ (eigene Darstellung aus diesem Beitrag).*
 
 ## Das Wichtigste in Kürze
 
@@ -135,7 +135,7 @@ Die Regeln hängen von deiner Vertragsart ab. Ein Blick auf die letzte Rechnung 
 
 Ändert der Anbieter den Preis einseitig, darfst du zum Zeitpunkt der Änderung kündigen. Eine Kündigungsfrist musst du nicht abwarten, und der Vertrag endet am Vortag. Die Kündigung muss aber beim Anbieter sein, bevor der neue Preis gilt.
 
-Ausnahmen gelten unter anderem bei einer vereinbarten separierten Preisanpassungsklausel. „Separiert“ heißt: Der Anbieter muss Änderungen bei staatlichen Preisteilen an dich weitergeben, nach oben wie nach unten. Beruht die Erhöhung nur darauf, hast du laut [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html) kein Sonderkündigungsrecht.
+Ausnahmen gelten unter anderem bei einer vereinbarten separierten Preisanpassungsklausel. „Separiert“ heißt: Der Anbieter muss [Änderungen](../../posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/) bei staatlichen Preisteilen an dich weitergeben, nach oben wie nach unten. Beruht die Erhöhung nur darauf, hast du laut [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html) kein Sonderkündigungsrecht.
 
 Auch bei der Umsatzsteuer ist das so. Gibt der Anbieter nur eine geänderte Umsatzsteuer unverändert weiter, muss er dich nach [§ 41 Abs. 6 EnWG](https://www.gesetze-im-internet.de/enwg_2005/__41.html) nicht einmal vorher anschreiben.
 

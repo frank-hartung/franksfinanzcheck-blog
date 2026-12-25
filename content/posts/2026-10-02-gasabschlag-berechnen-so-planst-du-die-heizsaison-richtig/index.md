@@ -71,7 +71,7 @@ So lange musst du nicht warten. Mit drei Zahlen von deiner letzten Rechnung komm
 
 - **Formel:** Jahresverbrauch × Arbeitspreis + Grundpreis fürs Jahr, geteilt durch die Zahl der Raten.
 - Der Abschlag ist eine Vorauszahlung. Ein kleiner Abschlag macht dein Gas nicht billiger.
-- Dein Anbieter muss sich am letzten Verbrauch orientieren und Belege für einen geringeren Verbrauch [berücksichtigen](https://www.gesetze-im-internet.de/enwg_2005/__41b.html).
+- Dein Anbieter muss sich am letzten Verbrauch orientieren und Belege für einen [geringeren](../../posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/) Verbrauch [berücksichtigen](https://www.gesetze-im-internet.de/enwg_2005/__41b.html).
 - Eine Nachzahlung ist frühestens [zwei Wochen nach Zugang der Rechnung](https://www.gesetze-im-internet.de/enwg_2005/__40c.html) fällig.
 - Leg Geld für eine Nachzahlung lieber selbst zurück, statt freiwillig mehr zu überweisen.
 
@@ -171,7 +171,7 @@ Unsicher, ob ein neuer Tarif oder nur eine neue Rate hilft? Der Entscheidungsbau
 ## Typische Fehler und wie du sie vermeidest
 
 - **Rate mit Preis verwechseln.** Ein kleiner Abschlag wirkt günstig, bis die Nachzahlung kommt. Vergleiche immer Jahreskosten.
-- **Die Rate aus Vorsicht erhöhen.** Das Guthaben hängt dann am Anbieter. Die Bundesnetzagentur rät, das Geld lieber selbst beiseitezulegen, zum Beispiel auf einem Tagesgeldkonto.
+- **Die Rate aus Vorsicht erhöhen.** Das Guthaben hängt dann am Anbieter. Die Bundesnetzagentur rät, das Geld lieber selbst beiseitezulegen, zum Beispiel auf einem [Tagesgeldkonto](../../posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/).
 - **Nur nach dem Bonus wechseln.** Im zweiten Jahr fällt er weg, und der Tarif kann teurer werden als dein alter.
 - **Schätzwerte hinnehmen.** Meldest du keinen Zählerstand, rechnet der Anbieter mit einer Annahme. Ein Foto vom Zähler schützt dich davor.
 

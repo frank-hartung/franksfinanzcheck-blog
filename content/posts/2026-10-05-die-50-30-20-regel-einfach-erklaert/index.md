@@ -35,6 +35,7 @@ faktencheck: 2026-10-05
 kurzantwort: "Die 50-30-20-Regel teilt das monatliche Nettoeinkommen in drei feste Kategorien auf: 50 Prozent für Grundbedürfnisse, 30 Prozent für persönliche Wünsche und 20 Prozent für das Sparen oder den Schuldenabbau. Diese einfache Budgetierungsmethode hilft dabei, die Ausgaben zu kontrollieren und gleichzeitig kontinuierlich Vermögen aufzubauen."
 ---
 
+
 Am Monatsende ist das Geld weg, und du weißt oft nicht, wohin es floss. Dabei hast du einen festen Job und feste Ausgaben. Ein klarer Plan verhindert, dass du ratlos bist. Mit einfachen Schritten behältst du die Kontrolle.  
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten. Die Links führen zu Partnern, die wir sorgfältig ausgewählt haben.
@@ -88,7 +89,7 @@ Im zweiten Schritt sortierst du die Kosten. Jeder Posten kommt in einen der drei
 
 Abos, Restaurant und Hobby gehören zu den „Wünschen“. Hier findest du schnell Spielraum. Das hilft, wenn die Fixkosten zu hoch sind. Reduziere sie gezielt, um mehr Spielraum zu schaffen.  
 
-Der dritte Topf ist für Sparen und Schulden. Dort liegt dein [Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/). Drei bis sechs Monatsgehälter sind ein gutes Ziel. Auch die Altersvorsorge gehört dazu.  
+Der dritte Topf ist für Sparen und Schulden. Dort liegt dein Notgroschen. Drei bis sechs Monatsgehälter sind ein gutes Ziel. Auch die Altersvorsorge gehört dazu.  
 
 Hast du noch nichts gespart? Dann Fang mit 5 % an; das ist ein Modellwert. Steigere den Betrag später. Ein kleiner Anfang motiviert zu größeren Schritten.  
 

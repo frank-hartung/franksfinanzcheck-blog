@@ -869,6 +869,11 @@
       "mikro": 3,
       "serien": 0,
       "ueberlang": false
+    },
+    "2026-12-25-tagesgeld-co-clever-nutzen-wohin-mit-dem-notgroschen": {
+      "mikro": 3,
+      "serien": 0,
+      "ueberlang": false
     }
   },
   "hinweis": "Sperrklinke des Struktur-Guards: je Artikel der akzeptierte Stand an Mikro-Abschnitten/Serien. Werte dürfen nur kleiner werden – Zuwachs ist ein Fund (scripts/struktur_guard.py).",
@@ -877,5 +882,5 @@
     "neu_toleranz": 2,
     "serie_min": 3
   },
-  "stand": "2026-12-23"
+  "stand": "2026-12-25"
 }

@@ -104,7 +104,7 @@ Kabel schlägt Neukauf. So einfach lässt sich WLAN-Frust lösen.
 
 Nicht alle Gegenstände sind gleich schlimm für dein WLAN. Manche Materialien wirken wie ein [Schutzschild](../../posts/2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle/). Sie lassen kaum Wellen durch.
 
-Wenn du diese Störer kennst, kannst du sie umgehen. Das hilft dir massiv dabei, den **WLAN-Empfang verbessern** zu können. Metall ist dabei der größte Feind.
+Wenn du diese Störer kennst, kannst du sie umgehen. Das hilft dir massiv dabei, den **[WLAN-Empfang](../../posts/2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke/) verbessern** zu können. Metall ist dabei der größte Feind.
 
 Es reflektiert die Wellen oder schluckt sie komplett. Ein Router hinter einem Fernseher ist eine schlechte Idee. Das Gehäuse des Fernsehers besteht oft aus Metall.
 
