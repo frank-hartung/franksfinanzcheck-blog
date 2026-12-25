@@ -228,7 +228,7 @@ Das führt zu unnötigen Wegen, wenn du in verschiedenen Läden einkaufst. Versu
 
 **Für deinen nächsten Check:** Sammle Mehrweg getrennt von Einweg, wenn du unterschiedliche Rückgabeorte nutzt. So wird der nächste Einkauf nicht durch eine unnötige zusätzliche Fahrt teurer.
 
-**Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/) · [Geschirrspüler voll beladen](../../posts/2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom/) · [Grundlast messen](../../posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/) · [Gaspreisgarantie nutzen](../../posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/)
+**Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/) · [Geschirrspüler voll beladen](../../posts/2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom/) · [Grundlast messen](../../posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/) · [Gaspreisgarantie nutzen](../../posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/) · [Energieeffiziente Geräte](../../posts/2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten/)
 **Lesetipp:** [Waschmaschine beladen: Weniger Kosten bei jedem Waschgang](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/)
 
 ## Häufige Fragen
