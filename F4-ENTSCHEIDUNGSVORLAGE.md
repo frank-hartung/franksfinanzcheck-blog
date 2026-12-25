@@ -8,7 +8,7 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**189 offene Live-Befunde auf 54 Artikeln.** Für **59** gibt es frühere Entscheidungen zu diesem Befund;
+**195 offene Live-Befunde auf 55 Artikeln.** Für **65** gibt es frühere Entscheidungen zu diesem Befund;
 die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **130** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
@@ -1011,8 +1011,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `653abcc37c989926d117` | luecke | **neu** | 3.700 € in Zeile 21 gekennzeichnet | Realistisches Potenzial: Schon kleine Anpassungen sparen oft 1.200 bis 3.700 € pro Jahr als Beispielwert. |
-| `cb74cb9f7bbb1ee6169d` | luecke | **neu** | 7 % in Zeile 21 gekennzeichnet · 20 Jahre in Zeile 5 ohne Kennzeichnung · 150.000 € in Zeile 153 ohne Kennzeichnung | Legst du diese Summe jedes Jahr mit rund 7 % Rendite an, stehen nach 20 Jahren etwa 150.000 € auf dem Depot. |
+| `653abcc37c989926d117` | luecke | **neu** | 3.700 € in Zeile 22 gekennzeichnet | Realistisches Potenzial: Schon kleine Anpassungen sparen oft 1.200 bis 3.700 € pro Jahr als Beispielwert. |
+| `cb74cb9f7bbb1ee6169d` | luecke | **neu** | 7 % in Zeile 22 gekennzeichnet · 20 Jahre in Zeile 6 ohne Kennzeichnung · 150.000 € in Zeile 154 ohne Kennzeichnung | Legst du diese Summe jedes Jahr mit rund 7 % Rendite an, stehen nach 20 Jahren etwa 150.000 € auf dem Depot. |
 
 ### `653abcc37c989926d117`
 
@@ -1020,7 +1020,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 21: 3.700 € – gekennzeichnet („beispielwert“)
+- Heute in Zeile 22: 3.700 € – gekennzeichnet („beispielwert“)
 
 ### `cb74cb9f7bbb1ee6169d`
 
@@ -1028,9 +1028,9 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 21: 7 % – gekennzeichnet („beispielwert“)
-- Heute in Zeile 5: 20 Jahre – **ohne** Kennzeichnung
-- Heute in Zeile 153: 150.000 € – **ohne** Kennzeichnung
+- Heute in Zeile 22: 7 % – gekennzeichnet („beispielwert“)
+- Heute in Zeile 6: 20 Jahre – **ohne** Kennzeichnung
+- Heute in Zeile 154: 150.000 € – **ohne** Kennzeichnung
 
 ## `2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort`
 
@@ -1402,6 +1402,81 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
+## `2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage`
+
+- Offene Live-Befunde: **6**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `0d3a66e46cf1582223b3` | luecke | 2026-12-25 · 5. Entscheidung | kein Wert genannt (Aussage/Präzision) | Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden) |
+| `1b5e7d775f46dd8c289b` | luecke | 2026-12-25 · 4. Entscheidung | kein Wert genannt (Aussage/Präzision) | Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt |
+| `58f03a64adaaf8125959` | praezision | 2026-12-25 · 7. Entscheidung | 0,4 % in Zeile 73 gekennzeichnet | Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis… |
+| `762d9fca4959597198f7` | praezision | 2026-12-25 · 4. Entscheidung | kein Wert genannt (Aussage/Präzision) | Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis |
+| `a7f5f01ef15a38839a0d` | praezision | 2026-12-25 · 7. Entscheidung | 10 % in Zeile 40 ohne Kennzeichnung · 14,9 % in Zeile 73 gekennzeichnet | Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preisstei… |
+| `bcc2bdf06220d5097133` | luecke | 2026-12-25 · 7. Entscheidung | 600 € in Zeile 73 gekennzeichnet · 2,8 % in Zeile 73 gekennzeichnet | Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle Teuerungsrate unberücksichtigt. Laut Statistis… |
+
+### `0d3a66e46cf1582223b3`
+
+**Befund:** Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)
+
+**Frühere Entscheidung (2026-12-25):** KI-Autopilot
+
+> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-23 (KI-Autopilot) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `1b5e7d775f46dd8c289b`
+
+**Befund:** Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt
+
+**Frühere Entscheidung (2026-12-25):** KI-Autopilot
+
+> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-23 (KI-Autopilot) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `58f03a64adaaf8125959`
+
+**Befund:** Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich +0,4 % und damit deutlich unter der allgemeinen Inflation.
+
+**Frühere Entscheidung (2026-12-25):** KI-Autopilot
+
+> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-23 (KI-Autopilot) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
+
+- Heute in Zeile 73: 0,4 % – gekennzeichnet („modellrechnung“)
+
+### `762d9fca4959597198f7`
+
+**Befund:** Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis
+
+**Frühere Entscheidung (2026-12-25):** KI-Autopilot
+
+> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-23 (KI-Autopilot) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `a7f5f01ef15a38839a0d`
+
+**Befund:** Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten im Vergleich zum Vorjahr massiv verteuern kann.
+
+**Frühere Entscheidung (2026-12-25):** KI-Autopilot
+
+> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-23 (KI-Autopilot) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
+
+- Heute in Zeile 40: 10 % – **ohne** Kennzeichnung
+- Heute in Zeile 73: 14,9 % – gekennzeichnet („modellrechnung“)
+
+### `bcc2bdf06220d5097133`
+
+**Befund:** Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr fehlt.
+
+**Frühere Entscheidung (2026-12-25):** KI-Autopilot
+
+> [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-23 (KI-Autopilot) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
+
+- Heute in Zeile 73: 600 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 73: 2,8 % – gekennzeichnet („modellrechnung“)
+
 ## `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen`
 
 - Offene Live-Befunde: **2**
@@ -1435,7 +1510,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 |---|---|---|---|---|
 | `25d6b9a720f981e8e9df` | praezision | **neu** | nicht mehr im Text: 0,4 % | Bei der Bewertung flexibler Kosten sollte die moderate Preisentwicklung bei Nahrungsmitteln (+0,4 %) den stark steige… |
 | `3693b612533c24dcd1ea` | luecke | 2026-12-11 · 1. Entscheidung | nicht mehr im Text: 12,2 % | Der Ratgeber empfiehlt die Prüfung von Stromverträgen, vernachlässigt aber den massiven Preistrend bei Energie von +1… |
-| `c877eeff8842942c0071` | praezision | **neu** | 2,8 % in Zeile 113 ohne Kennzeichnung | Die allgemeine Budget-Transparenz ist ohne Einbezug der Inflationsrate von 2,8 % unvollständig, da Preissteigerungen… |
+| `c877eeff8842942c0071` | praezision | **neu** | 2,8 % in Zeile 114 ohne Kennzeichnung | Die allgemeine Budget-Transparenz ist ohne Einbezug der Inflationsrate von 2,8 % unvollständig, da Preissteigerungen… |
 
 ### `25d6b9a720f981e8e9df`
 
@@ -1461,7 +1536,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 113: 2,8 % – **ohne** Kennzeichnung
+- Heute in Zeile 114: 2,8 % – **ohne** Kennzeichnung
 
 ## `2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust`
 
@@ -2128,12 +2203,12 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `1b476b7809e89bce644c` | luecke | **neu** | 0,57 € in Zeile 20 gekennzeichnet · 0,99 € in Zeile 20 gekennzeichnet | In der Modellrechnung kostet eine volle Ladung rund 0,57 €, zwei halbe Ladungen kosten rund 0,85 bis 0,99 €. |
+| `1b476b7809e89bce644c` | luecke | **neu** | 0,57 € in Zeile 21 gekennzeichnet · 0,99 € in Zeile 21 gekennzeichnet | In der Modellrechnung kostet eine volle Ladung rund 0,57 €, zwei halbe Ladungen kosten rund 0,85 bis 0,99 €. |
 | `4284fd2d9c9005e7af8f` | praezision | 2026-11-12 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Behauptung, dass Überladung der Maschine zu schnellerem Verschleiß und teuren Reparaturen führt, wird ohne konkrete D… |
 | `84e247f17354e224c973` | praezision | 2026-11-12 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Aussage, dass das richtige Beladen allein die Fixkosten senkt, ohne weitere Maßnahmen, ist ein pauschales Leistungsve… |
-| `a2a7dc69f10393af6531` | luecke | 2026-11-12 · 3. Entscheidung | nicht mehr im Text: 0,40 €, 0,005 € · 0,9 kWh in Zeile 20 gekennzeichnet · 0,6 kWh in Zeile 121 ohne Kennzeichnung · 22 € in Zeile 118 ohne Kennzeichnung | Die Modellrechnung (0,9 kWh/50 L bei vollem Waschgang, 0,6 kWh/35 L bei halbem Waschgang, Strompreis 0,40 €/kWh, Wass… |
-| `cb794331f1cc0c715a55` | luecke | 2026-11-12 · 3. Entscheidung | 5 € in Zeile 20 gekennzeichnet | Die Aussage, dass bei 4 Waschgängen pro Woche ein durchschnittlicher Haushalt rund 5 € jährlich an Strom‑ und Wasserk… |
-| `e6729081522126e972c2` | luecke | 2026-11-12 · 3. Entscheidung | nicht mehr im Text: 15 % · 80 % in Zeile 131 gekennzeichnet | Angabe, dass ein optimal beladener Trommel (ca. 80 % Kapazität) bis zu 15 % weniger Wasser und Energie verbraucht, wi… |
+| `a2a7dc69f10393af6531` | luecke | 2026-11-12 · 3. Entscheidung | nicht mehr im Text: 0,40 €, 0,005 € · 0,9 kWh in Zeile 21 gekennzeichnet · 0,6 kWh in Zeile 122 ohne Kennzeichnung · 22 € in Zeile 119 ohne Kennzeichnung | Die Modellrechnung (0,9 kWh/50 L bei vollem Waschgang, 0,6 kWh/35 L bei halbem Waschgang, Strompreis 0,40 €/kWh, Wass… |
+| `cb794331f1cc0c715a55` | luecke | 2026-11-12 · 3. Entscheidung | 5 € in Zeile 21 gekennzeichnet | Die Aussage, dass bei 4 Waschgängen pro Woche ein durchschnittlicher Haushalt rund 5 € jährlich an Strom‑ und Wasserk… |
+| `e6729081522126e972c2` | luecke | 2026-11-12 · 3. Entscheidung | nicht mehr im Text: 15 % · 80 % in Zeile 132 gekennzeichnet | Angabe, dass ein optimal beladener Trommel (ca. 80 % Kapazität) bis zu 15 % weniger Wasser und Energie verbraucht, wi… |
 | `efae6197a9bad7c607be` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Tabelle zeigt deutlich: Die "Warten-Strategie" ist finanziell am sinnvollsten. |
 
 ### `1b476b7809e89bce644c`
@@ -2142,8 +2217,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 20: 0,57 € – gekennzeichnet („modellrechnung“)
-- Heute in Zeile 20: 0,99 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 21: 0,57 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 21: 0,99 € – gekennzeichnet („modellrechnung“)
 
 ### `4284fd2d9c9005e7af8f`
 
@@ -2174,9 +2249,9 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 > Paket A, entschieden am 12.11.2026: Die Modellrechnung ist heute vollständig offengelegt (Annahmen, Rechenwege, „Ergebnis der Modellrechnung“). Der frühere Beleg (Bundesnetzagentur-Startseite) trug keinen der Werte; er ist durch die BDEW-Strompreisanalyse ersetzt, die im Artikel als Q3 zitiert ist und den Strompreis von 0,373 €/kWh trägt. Die Wasser- und Verbrauchswerte bleiben als Szenario gekennzeichnet.
 
 - Im heutigen Text nicht mehr vorhanden: 0,40 €, 0,005 €
-- Heute in Zeile 20: 0,9 kWh – gekennzeichnet („modellrechnung“)
-- Heute in Zeile 121: 0,6 kWh – **ohne** Kennzeichnung
-- Heute in Zeile 118: 22 € – **ohne** Kennzeichnung
+- Heute in Zeile 21: 0,9 kWh – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 122: 0,6 kWh – **ohne** Kennzeichnung
+- Heute in Zeile 119: 22 € – **ohne** Kennzeichnung
 
 ### `cb794331f1cc0c715a55`
 
@@ -2186,7 +2261,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > Paket A, entschieden am 12.11.2026: Die alte „rund 5 € im Modelljahr“-Aussage existiert nicht mehr; der Artikel rechnet 100 volle gegen 200 halbe Ladungen und kommt auf 28 bis 42 € pro Jahr – ausgewiesen als Ergebnis der Modellrechnung. Beleg für den Preisanteil ist die BDEW-Strompreisanalyse (Q3 im Artikel).
 
-- Heute in Zeile 20: 5 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 21: 5 € – gekennzeichnet („modellrechnung“)
 
 ### `e6729081522126e972c2`
 
@@ -2197,7 +2272,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 > Paket A, entschieden am 12.11.2026: Die „bis zu 15 %“-Angabe ist entfallen. Der Artikel nennt seine Annahmen und sagt in der Kurzantwort ausdrücklich, dass es eine Rechnung mit Quellenwerten und keine Messung im Haushalt ist. Beleg: BDEW-Strompreisanalyse (Q3); Verbrauchswerte sind als Quelle bzw. Szenario benannt.
 
 - Im heutigen Text nicht mehr vorhanden: 15 %
-- Heute in Zeile 131: 80 % – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 132: 80 % – gekennzeichnet („modellrechnung“)
 
 ### `efae6197a9bad7c607be`
 
@@ -2290,7 +2365,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `b24ebdeb8258bdf8a3b1` | luecke | **neu** | 50 € in Zeile 12 gekennzeichnet | ... spart in der Beispielrechnung bis zu 50 € pro Jahr. |
+| `b24ebdeb8258bdf8a3b1` | luecke | **neu** | 50 € in Zeile 13 gekennzeichnet | ... spart in der Beispielrechnung bis zu 50 € pro Jahr. |
 
 ### `b24ebdeb8258bdf8a3b1`
 
@@ -2298,7 +2373,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 12: 50 € – gekennzeichnet („beispielrechnung“)
+- Heute in Zeile 13: 50 € – gekennzeichnet („beispielrechnung“)
 
 ## `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten`
 
@@ -2486,6 +2561,12 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 753d85e326de7fc00df
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 799c93c89a10fc3cf267 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cd81b3d9001b04c0a4e1 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cd9dc1437a57dc410aa6 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0d3a66e46cf1582223b3 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1b5e7d775f46dd8c289b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 58f03a64adaaf8125959 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 762d9fca4959597198f7 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a7f5f01ef15a38839a0d --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden bcc2bdf06220d5097133 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a67440a0785b3016ff83 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c92de62eaad3f27928c1 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 25d6b9a720f981e8e9df --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
