@@ -577,6 +577,140 @@ class HauptprogrammTest(unittest.TestCase):
                         os.environ[k] = v
 
 
+class AuditAusnahmeTest(unittest.TestCase):
+    """Dokumentierte, befristete, maschinell bewiesene Nicht-Erreichbarkeits-
+    Ausnahmen im Advisory-Audit (SECURITY.md „Kein Dismiss ohne Messung“).
+
+    Diese Tests halten fest, dass die Ausnahme
+      - NUR bei exakter Nennung + gültiger Begründung + laufender Frist +
+        live erbrachtem Nachweis greift,
+      - und in JEDEM anderen Fall fail-closed bleibt (Treffer blockiert).
+    """
+
+    def _treffer(self, ghsa: str = "GHSA-rr9w-vmjp-9cg9") -> "wache.Treffer":
+        return wache.Treffer(
+            oekosystem="pip",
+            name="pillow",
+            version="13.0.0",
+            ghsa=ghsa,
+            schwere="medium",
+            zusammenfassung="SIGFPE in ImageMath",
+            fix=None,
+            quellen=("requirements-ci.txt",),
+            herkunft="pin",
+        )
+
+    def _schreibe_ausnahme(self, wurzel: Path, **felder) -> None:
+        daten = {
+            "schema": 1,
+            "ausnahmen": [
+                {
+                    "id": "pillow-test",
+                    "oekosystem": "pip",
+                    "paket": "pillow",
+                    "ghsa": ["GHSA-rr9w-vmjp-9cg9"],
+                    "seit": "2026-12-25",
+                    "frist": "2999-12-31",
+                    "begruendung": "Diese Begründung ist absichtlich lang genug und trägt den Fall.",
+                    "nachweis": "python3 -c 'import sys; sys.exit(0)'",
+                }
+            ],
+        }
+        daten["ausnahmen"][0].update(felder)
+        ziel = wurzel / "data"
+        ziel.mkdir(parents=True, exist_ok=True)
+        (ziel / "abhaengigkeits_audit_ausnahmen.json").write_text(
+            json.dumps(daten), encoding="utf-8"
+        )
+
+    def test_nachweis_erbracht_macht_ausgenommen(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            wurzel = Path(tmp)
+            self._schreibe_ausnahme(wurzel)  # Nachweis Exit 0
+            blockierend, ausgenommen, fehler = wache.wende_audit_ausnahmen_an(
+                wurzel, [self._treffer()]
+            )
+            self.assertEqual(len(blockierend), 0)
+            self.assertEqual(len(ausgenommen), 1)
+            self.assertEqual(fehler, [])
+
+    def test_nachweis_gescheitert_bleibt_blockierend(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            wurzel = Path(tmp)
+            self._schreibe_ausnahme(wurzel, nachweis="python3 -c 'import sys; sys.exit(1)'")
+            blockierend, ausgenommen, fehler = wache.wende_audit_ausnahmen_an(
+                wurzel, [self._treffer()]
+            )
+            self.assertEqual(len(blockierend), 1)  # fail-closed
+            self.assertEqual(len(ausgenommen), 0)
+            self.assertTrue(any("greift NICHT" in f for f in fehler))
+
+    def test_abgelaufene_frist_ist_fehler_und_greift_nicht(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            wurzel = Path(tmp)
+            self._schreibe_ausnahme(wurzel, frist="2000-01-01")
+            ausnahmen, fehler = wache._lade_audit_ausnahmen(wurzel)
+            self.assertEqual(ausnahmen, [])
+            self.assertTrue(any("ABGELAUFEN" in f for f in fehler))
+            blockierend, ausgenommen, _ = wache.wende_audit_ausnahmen_an(
+                wurzel, [self._treffer()]
+            )
+            self.assertEqual(len(blockierend), 1)
+            self.assertEqual(len(ausgenommen), 0)
+
+    def test_ohne_begruendung_ist_fehler(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            wurzel = Path(tmp)
+            self._schreibe_ausnahme(wurzel, begruendung="zu kurz")
+            ausnahmen, fehler = wache._lade_audit_ausnahmen(wurzel)
+            self.assertEqual(ausnahmen, [])
+            self.assertTrue(any("Begründung" in f for f in fehler))
+
+    def test_ohne_frist_ist_fehler(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            wurzel = Path(tmp)
+            self._schreibe_ausnahme(wurzel, frist="")
+            ausnahmen, fehler = wache._lade_audit_ausnahmen(wurzel)
+            self.assertEqual(ausnahmen, [])
+            self.assertTrue(any("ohne Frist" in f for f in fehler))
+
+    def test_ohne_nachweis_ist_fehler(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            wurzel = Path(tmp)
+            self._schreibe_ausnahme(wurzel, nachweis="")
+            ausnahmen, fehler = wache._lade_audit_ausnahmen(wurzel)
+            self.assertEqual(ausnahmen, [])
+            self.assertTrue(any("ohne Nachweis" in f for f in fehler))
+
+    def test_falsche_ghsa_greift_nicht(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            wurzel = Path(tmp)
+            self._schreibe_ausnahme(wurzel)  # deckt nur GHSA-rr9w-vmjp-9cg9
+            blockierend, ausgenommen, _ = wache.wende_audit_ausnahmen_an(
+                wurzel, [self._treffer(ghsa="GHSA-xxxx-yyyy-zzzz")]
+            )
+            self.assertEqual(len(blockierend), 1)
+            self.assertEqual(len(ausgenommen), 0)
+
+    def test_ohne_ausnahmedatei_bleibt_treffer_blockierend(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            wurzel = Path(tmp)  # keine data/…json
+            blockierend, ausgenommen, fehler = wache.wende_audit_ausnahmen_an(
+                wurzel, [self._treffer()]
+            )
+            self.assertEqual(len(blockierend), 1)
+            self.assertEqual(ausgenommen, [])
+            self.assertEqual(fehler, [])
+
+    def test_repo_ausnahmedatei_ist_gueltig_und_nicht_abgelaufen(self) -> None:
+        # Der echte Bestand: die registrierte Ausnahme muss valide und in der
+        # Zukunft befristet sein, sonst ist dieser Vertrag rot.
+        ausnahmen, fehler = wache._lade_audit_ausnahmen(ROOT)
+        self.assertEqual(fehler, [], f"Ausnahmedatei hat Strukturfehler: {fehler}")
+        ids = {a["id"] for a in ausnahmen}
+        self.assertIn("pillow-imagemath-cve-2026-137940", ids)
+
+
 class WorkflowVertragTest(unittest.TestCase):
     """Die Wache ist nur eine Wache, wenn sie läuft."""
 
