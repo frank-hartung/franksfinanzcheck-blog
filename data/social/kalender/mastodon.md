@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 25.12.2026 13:22 (Europe/Berlin)  
+> Automatisch aktualisiert: 25.12.2026 20:22 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -12,9 +12,6 @@
 
 ## Kommende Beiträge
 
-### Fr, 25. Dezember 2026
-- **07:30** ⏳ Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife — _vergleich_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/
 ### Mo, 28. Dezember 2026
 - **07:30** ⏳ WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich? — _zitat_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich/
@@ -48,6 +45,7 @@
 
 ## Zuletzt veröffentlicht
 
+- ✅ 25.12.2026 20:21 · Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife → https://mastodon.social/@FranksFinanzcheck/117848573407976919
 - ✅ 25.12.2026 13:22 · Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung → https://mastodon.social/@FranksFinanzcheck/117846924284039901
 - ✅ 23.12.2026 20:38 · 5 einfache Frugalismus-Tricks für den Alltag: Geld sparen → https://mastodon.social/@FranksFinanzcheck/117837312550475833
 - ✅ 23.12.2026 13:27 · Finanzieller Puffer: Der Rechenweg in fünf Minuten → https://mastodon.social/@FranksFinanzcheck/117835620355071926
@@ -57,7 +55,6 @@
 - ✅ 18.12.2026 12:27 · Finanzielle Freiheit: Wie du eine Sparroutine aufbaust → https://mastodon.social/@FranksFinanzcheck/117807071497329306
 - ✅ 17.12.2026 00:27 · Sparen im Herbst: Spartipps für die goldene Jahreszeit → https://mastodon.social/@FranksFinanzcheck/117798578686285797
 - ✅ 16.12.2026 17:05 · DNS-Hack testen: Antwortzeit statt gefühltem Tempo → https://mastodon.social/@FranksFinanzcheck/117796840912218405
-- ✅ 16.12.2026 02:21 · Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen → https://mastodon.social/@FranksFinanzcheck/117793364133116494
 
 ## Zurückgestellt (Autopilot hat blockiert)
 
