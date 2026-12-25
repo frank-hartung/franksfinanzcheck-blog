@@ -48,7 +48,7 @@ LED‑Lampen verbrauchen bereits wenig, doch das Licht bleibt oft unnötig an. B
 
 Ein typisches Szenario: Das Flurlicht ist nachts für 10 Minuten pro Durchgang an. Bei einer 10 W‑LED‑Lampe entspricht das 0,1 kWh pro Durchgang. Zehn Durchgänge pro Woche ergeben 1 kWh pro Woche, also rund 52 kWh pro Jahr. Durch einen Bewegungsmelder reduziert sich der Verbrauch auf das notwendige Minimum.  
 
-Achte beim Kauf darauf, dass die Steuerung über ein lokales Netzwerk läuft. Cloud‑basierte Systeme können monatliche Gebühren haben, die die Einsparungen wieder aufzehren.
+Achte beim Kauf darauf, dass die Steuerung über ein lokales Netzwerk läuft. Cloud‑basierte Systeme können monatliche Gebühren haben, die Einsparungen wieder aufzehren.
 
 ## Thermostat und Heizkörperregler – Heizung gezielt steuern  
 

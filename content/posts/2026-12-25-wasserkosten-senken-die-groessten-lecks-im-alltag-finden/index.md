@@ -90,7 +90,9 @@ Die Tabelle zeigt, wie du sie vermeidest.
 | Toiletten nicht spülen lassen | Nachlaufende Ventile verbrauchen ständig | Spülmechanismus prüfen und ggf. Ersetzen |
 | Wärmeverlust im Warmwasser‑Speicher | Strom‑ und Heizkosten steigen | Isolierhülle anbringen |
 
-## Praktische Tipps, um **Wasserkosten zu senken**
+## Praktische Tipps, um
+
+**Wasserkosten zu senken**
 
 Ein paar einfache Maßnahmen reduzieren deine Rechnung sofort.  
 Du brauchst keinen Profi, nur ein paar Werkzeuge.  

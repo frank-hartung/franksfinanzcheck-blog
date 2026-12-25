@@ -1,26 +1,26 @@
 {
- "stand": "2026-12-24T12:48:23Z",
+ "stand": "2026-12-25T12:38:39Z",
  "modus": "fix · Bestand · +Pinterest-Plan",
  "dateien": 2,
- "gepruefte_dateien": 185,
- "woerter": 340287,
+ "gepruefte_dateien": 188,
+ "woerter": 342707,
  "erkannte_befunde": 2,
- "befunde": 0,
+ "befunde": 1,
  "hart": 0,
- "gefixt": 2,
+ "gefixt": 1,
  "geparkt": [],
  "dateien_liste": [
   {
-   "pfad": "content/posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/index.md",
+   "pfad": "content/posts/2026-12-25-tagesgeld-co-clever-nutzen-wohin-mit-dem-notgroschen/index.md",
    "erkannte_befunde": 1,
    "befunde": 0,
-   "woerter": 1445
+   "woerter": 364
   },
   {
-   "pfad": "content/posts/2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen/index.md",
+   "pfad": "content/posts/2026-12-25-wasserkosten-senken-die-groessten-lecks-im-alltag-finden/index.md",
    "erkannte_befunde": 1,
-   "befunde": 0,
-   "woerter": 1871
+   "befunde": 1,
+   "woerter": 888
   }
  ]
 }
