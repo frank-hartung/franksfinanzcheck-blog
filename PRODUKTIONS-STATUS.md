@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-25 20:11 UTC  
+**Stand:** 2026-12-25 22:37 UTC  
 **Stufe:** P1  
-**Befund:** Heute (Freitag, 2026-12-25) ist ein Publikationstag – der Engine-Lauf ist FEHLGESCHLAGEN und es sind 0 Artikel erschienen (Ziel: 2). – Bestand: 12 förderfähig in der Re-Queue, 12 von Gates gehalten (ältester 14 Tage: faktenfrische: 071b824b95859c387f4b (luecke): Keine Quelle für die Aussage, dass die Zinsen 2026 nicht mehr auf dem Nullpunkt seien, angegeben.; 41162f53d2cd1e08de8a (luecke): K…)
+**Befund:** Heute (Freitag, 2026-12-25) ist ein Publikationstag – der Engine-Lauf ist FEHLGESCHLAGEN und es sind 0 Artikel erschienen (Ziel: 2). – Bestand: 12 förderfähig in der Re-Queue, 12 von Gates gehalten (ältester 14 Tage: ki-autopilot-rueckhalt (2026-12-15): YMYL-Bestand gesperrt (E09: Prüfung ist älter als 45 Tage, E10: nächster Review-Termin ist überfällig) – automatisch zurückgehalten, Rest des Bestands bleibt live. Zurück live nur mit gültiger Fachprüfung (editorial_review_gate – seal).)
 
 | Kennzahl | Wert |
 |---|---|
