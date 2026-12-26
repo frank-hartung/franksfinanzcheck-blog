@@ -145,3 +145,17 @@ Cluster A (#1713/#1709/#1704) kann nach einem grünen Re-Run geschlossen werden;
 ---
 
 *Erstellt im Rahmen der Fehleranalyse. Die Entscheidungen sind Empfehlungen; die Übernahme durch den Betreiber steht aus.*
+
+---
+
+## 9 · Betreiber-Entscheidungen (Stand 2026-12-26)
+
+| Vorgang | Entscheidung des Betreibers | Wirkung im Repo / nächster Schritt |
+|---|---|---|
+| Pillow-Risiko (#1519, #1719) | **Ja**: In-Process-Härtung + Monitoring bis Upstream-Fix akzeptiert | Gilt nur als Risikoakzeptanz gemäß `data/pillow_schutz_vertrag.json` (keine Dismissal des Alerts). Schließung erst nach grünem Lauf von `pillow_wache.py --online`. |
+| Cron-Taktgeber (#1515, #1389) | **Ja**: Deployment von `cloudflare/automation-takt` im Beobachtungsmodus (`DISPATCH_ENABLED="false"`) | **Offen:** Deployment in Cloudflare und Secret-Anlage (`GITHUB_TOKEN`, `HEALTHCHECKS_URL`) durch den Betreiber. Die Agentur hat weder Cloudflare-Zugang noch Secret-Zugriff. |
+| Redaktionelle Fachfreigabe (#1350) | **Betreiber prüft selbst** | **Offen:** Fachprüfung der zwei F1-Artikel durch den Betreiber. |
+
+**Neu:** #1722 („Bot-Watchdog: Automatisierung braucht Eingriff") ist seit der Erstaufnahme hinzugekommen und in diesem Bericht noch nicht bewertet.
+
+**Nicht geschlossen:** Keine Issue wurde in dieser Sitzung geschlossen. Schließungen folgen, sobald die jeweilige Bedingung nachweisbar erfüllt ist.
