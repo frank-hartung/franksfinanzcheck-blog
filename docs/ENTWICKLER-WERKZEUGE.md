@@ -430,6 +430,53 @@ und `SECURITY.md`.
 
 ---
 
+## Pillow-Härtung: die ImageMath-Falle im Prozess schließen (Alert Nr. 89, 26.12.2026)
+
+Pillow 13.0.0 – der ausgelieferte Pin – beendet den Prozess mit **SIGFPE**,
+sobald `ImageMath` auf einem Modus-„I“-Bild `INT32_MIN` durch `-1` teilt oder
+modulo `-1` rechnet: In `src/_imagingmath.c` prüft `DIV_I`/`MOD_I` nur den
+Divisor null, nicht den Überlauf von `idiv`. Das kostet den ganzen Lauf (Exit
+136) und hinterlässt ein Speicherabbild. Ein geholter Pin existiert nicht:
+13.0.0 ist die neueste Freigabe, der Upstream-Fix
+([#10641](https://github.com/python-pillow/Pillow/pull/10641)) liegt nur auf
+`main`.
+
+```bash
+npm run pillow:wache        # Härtung, Pin, Vertrag, Eichprobe im Bestand
+npm run pillow:wache:json   # maschinenlesbarer Bericht
+npm run test:pillow         # Selbsttests beider Werkzeuge + 44 Vertragstests
+python3 scripts/pillow_haertung.py --probe   # Eichprobe mit und ohne Härtung
+```
+
+`scripts/pillow_haertung.py` liefert `installiere()`: Die Methode
+`PIL.ImageMath._Operand.apply` wird für Division und Modulo im Modus „I“
+durch eine pixelweise Rechnung mit der Semantik des Upstream-Fixes ersetzt
+(`x/0 = 0`, `INT32_MIN/-1 = INT32_MIN`, `x%-1 = 0`, C-Abschneidung zur Null).
+Zusätzlich werden `RLIMIT_CORE` auf 0 gesenkt (kein Speicherabbild) und
+`faulthandler` aktiviert (C-Stack statt Stille). Weicht eine künftige
+Pillow-Fassung von der erwarteten API-Form ab, scheitert die Härtung **laut**
+(`ImageMathSicherheitsFehler`) – eine stumme Härtung wäre schlimmer als keine.
+
+`scripts/pillow_wache.py` prüft bei jedem Push vier Regeln: **P0** unlesbarer
+Quelltext (fail-closed), **P1** direkter `PIL._imagingmath`-Zugriff, **P2**
+jeder Pillow-Nutzer installiert die Härtung vor dem ersten `PIL`-Import,
+**P3** Pin und `data/pillow_schutz_vertrag.json` passen zusammen (sobald eine
+Freigabe den Fix enthält, ist der Pin-Wechsel Pflicht), **P4** die Eichprobe:
+mit Härtung grün, ohne Härtung SIGFPE – oder, falls die Umgebung schon geheilt
+ist, ein veralteter Vertrag als Befund.
+
+**Bedienung im Fundfall:** P2 → Härtungszeile vor den `PIL`-Import setzen.
+P3 → Pin im Vertrag führen bzw. – sobald `fix_in_freigabe` gesetzt ist –
+`requirements-ci.in` und `requirements-ci.txt` nachziehen. P4 ohne Absturz →
+`upstream.fix_in_freigabe` setzen und den Pin nachziehen, nicht freisprechen.
+Exit 2 (Störung) heißt: Pillow fehlt oder die Eichprobe ist nicht ausführbar –
+ungeprüft ist nicht sauber.
+
+Details: [`PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md`](../PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md)
+und `SECURITY.md`.
+
+---
+
 ## Sitecheck-Wache: vier Prüfbereiche gegen den gebauten Blog
 
 `scripts/sitecheck_wache.py` prüft, was der [Pergamon Website Check](https://www.pergamon-interactive.de/sitecheck-2016.html)

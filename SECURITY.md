@@ -233,3 +233,86 @@ u. a. der Dauervertrag „der Bestand hat keine Struktur-Fehler“). CI:
 `.github/workflows/sicherheits-wache.yml`, Job **Abhängigkeiten (Pins offline ·
 Audit online)** – offline bei jedem Push, online im Tageslauf.
 Beweisführung: `ABHAENGIGKEITS-SICHERHEIT-PREMIUM-2026-10-24.md`.
+
+## ImageMath-Falle: Härtung statt Warten auf eine Freigabe (Code-Scanning-Alert Nr. 89, 26.12.2026)
+
+Gemeldet wurde: *„Pillow: ImageMath integer division and modulo can trigger a
+hardware exception“*. Der Auslöser ist ein Bild, kein Code:
+
+```python
+a = Image.new("I", (1, 1)); a.putpixel((0, 0), -2147483648)   # INT32_MIN
+b = Image.new("I", (1, 1)); b.putpixel((0, 0), -1)
+ImageMath.lambda_eval(lambda args: args["a"] % args["b"], a=a, b=b)
+```
+
+Im gepinnten Bestand (Pillow 13.0.0) endet das mit
+`Floating point exception (core dumped)` – Exit 136, Signal SIGFPE. Die
+Adresse ist `mod_I` in `src/_imagingmath.c`; die Wache prüft dort nur den
+Divisor **null**, nicht den Überlauf von `INT32_MIN / -1`. Ein Core-Dump
+enthält das Speicherabbild des Laufs; in CI stirbt der Runner mitten im
+Bildpfad.
+
+Die Besonderheit dieses Falls: **es gibt keinen Pin, auf den man ausweichen
+kann.** 13.0.0 ist die neueste Freigabe; der Upstream-Fix
+([python-pillow/Pillow#10641](https://github.com/python-pillow/Pillow/pull/10641),
+27.11.2026, plus Härtungsserie vom 23.12.2026) liegt ausschließlich auf
+`main`. Deshalb gilt seit dem 26.12.2026:
+
+1. **Heilung im Prozess statt Vertröstung auf ein Release.**
+   `scripts/pillow_haertung.py` (`installiere()`) ersetzt die gefährliche
+   Operation durch eine pixelweise Rechnung mit exakt der Semantik des
+   Upstream-Fixes: `x / 0 = 0`, `INT32_MIN / -1 = INT32_MIN`, `x % 0 = 0`,
+   `x % -1 = 0`, sonst C-Division (Abschneiden zur Null) und C-Rest
+   (Vorzeichen des Dividenden). Kein Aufrufer ändert etwas, kein Ergebnis
+   weicht ab.
+2. **Jeder Pillow-Nutzer härtet zuerst.** Jedes Modul, das Pillow
+   importiert, ruft `installiere()` vor dem ersten Pillow-Zugriff auf.
+   Erzwungen von `scripts/pillow_wache.py` (Regel **P2**) bei jedem Push.
+3. **Kein direkter C-Zugriff.** `PIL._imagingmath` wird in diesem Repository
+   nirgends importiert (Regel **P1**) – dieser Weg würde jede Python-Ebene
+   und damit auch die Härtung umgehen.
+4. **Der Vertrag erzwingt den Pin-Wechsel.** `data/pillow_schutz_vertrag.json`
+   nennt Paket, betroffene Pins, Upstream-PR, Härtung, Besitzer und
+   Schließpfad. Solange `upstream.fix_in_freigabe` leer ist, muss der
+   ausgelieferte Pin als betroffen geführt sein (Regel **P3**). Sobald eine
+   Freigabe den Fix enthält, verlangt dieselbe Regel einen Pin **mindestens**
+   dieser Fassung. Die Heilung ist damit nicht an ein Datum gebunden.
+5. **Die Eichprobe entscheidet, nicht die Meinung.** Regel **P4** startet die
+   Meldung zweimal in Kindprozessen: mit Härtung (muss durchlaufen und
+   `INT32_MIN % -1 == 0` liefern) und ohne Härtung. Stürzt der zweite Lauf
+   mit SIGFPE ab, ist die Umgebung betroffen und die Härtung trägt. Läuft er
+   durch, ist die Umgebung geheilt – dann müssen Vertrag und Pin das belegen,
+   sonst ist der Vertrag veraltet und die Wache rot. Fehlt Pillow ganz, ist
+   das eine **Störung** (Exit 2): ungeprüft ist nicht sauber.
+6. **Kein Speicherabbild, eine Diagnose.** `installiere()` senkt
+   `RLIMIT_CORE` auf 0 und aktiviert `faulthandler`. Ein künftiger C-Fehler
+   tötet den Prozess danach ohne Core-Dump und mit C-Stack auf stderr.
+
+**Betrieb**
+
+```bash
+npm run pillow:wache       # Bestand: Härtung, Pin, Vertrag, Eichprobe
+npm run pillow:wache:json  # maschinenlesbarer Bericht
+npm run test:pillow        # beides + Selbsttests + Vertragstests
+```
+
+**Wenn P2 anschlägt:** Die Härtungszeile in das betroffene Modul aufnehmen –
+vor den ersten `PIL`-Import, nicht danach. **Wenn P3 anschlägt:** Entweder den
+Pin im Vertrag führen (solange keine Freigabe existiert) oder – sobald
+`fix_in_freigabe` gesetzt ist – `requirements-ci.in` und `requirements-ci.txt`
+auf diese Fassung ziehen. **Wenn P4 ohne Härtung durchläuft:** Nicht
+freisprechen, sondern `upstream.fix_in_freigabe` setzen und den Pin nachziehen.
+
+Grenze, offen benannt: Die Härtung schließt die **Hardware-Ausnahme**
+(Division/Modulo). Andere undefinierte C-Klassen in `ImageMath` (`neg`/`abs`
+von `INT32_MIN`, Überläufe von `add`/`sub`/`mul`, Schiebeweiten ≥ 32) lösen
+auf x86 keine Hardware-Ausnahme aus; sie kommen mit derselben
+Upstream-Härtungsserie und werden über den Pin nachgezogen.
+
+Regressionstests: `scripts/tests/test_pillow_sicherheit.py` (44 Verträge:
+Orakelvergleich der Arithmetik, Eichprobe in Kindprozessen, fail-closed bei
+API-Drift, vergiftete Bäume für P0–P4, Bestandsvertrag, CI-Verdrahtung,
+Dokumentation). CI: `.github/workflows/sicherheits-wache.yml`, Job
+**Pillow-Härtung (ImageMath-FPE, Alert Nr. 89)** – hashgesperrte Installation,
+Selbsttests, Bestandsmessung, Vertragstests. Beweisführung:
+`PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md`.

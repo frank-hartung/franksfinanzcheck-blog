@@ -201,3 +201,31 @@ selbst als `declared_foreign` abwertet, stand damit als Beweis im Buch.
   `python3 scripts/repo_isolation.py --selftest` ·
   `python3 -m unittest scripts.tests.test_audit_ledger_isolation`.
   Vorgangsbericht: `BEWEIS-LEDGER-ISOLATION-C27-DAUERHEILUNG-PREMIUM-2026-10-07.md`.
+
+### Bibliotheksfehler ohne geheilte Freigabe (DAUERVORGABE, seit Alert Nr. 89, 26.12.2026)
+
+Nicht jede Schwachstelle lässt sich mit einem Versionswechsel schließen. Am
+26.12.2026 war Pillow 13.0.0 die neueste Freigabe – und tötete den Prozess mit
+SIGFPE, sobald `ImageMath` auf einem Modus-I-Bild `INT32_MIN` durch `-1` teilte
+oder modulo `-1` rechnete. Der Fix lag nur auf `main`. Drei Schichten haben den
+Fall geschlossen, und alle drei gehören zusammen:
+
+1. **Härtung statt Warten.** `scripts/pillow_haertung.py` ersetzt die
+   gefährliche Operation im laufenden Prozess durch eine Rechnung mit exakt
+   der Semantik des Upstream-Fixes. Sie prüft die API-Form und scheitert
+   **laut**, wenn sie nicht mehr greifen kann – eine stumme Härtung wäre
+   schlimmer als keine.
+2. **Wache statt Zusicherung.** `scripts/pillow_wache.py` prüft bei jedem
+   Push, dass jeder Pillow-Nutzer die Härtung vor dem ersten Import
+   installiert, dass niemand die C-Ebene direkt anspricht, dass Pin und
+   Vertrag zusammenpassen und dass der Pin-Wechsel Pflicht wird, sobald eine
+   Freigabe den Fix enthält.
+3. **Eichprobe statt Meinung.** Dieselbe Wache lässt die Meldung zweimal in
+   Kindprozessen laufen: mit Härtung (muss die Fix-Werte liefern) und ohne
+   (muss weiterhin mit SIGFPE sterben, solange der Pin betroffen ist). Läuft
+   der zweite Lauf durch, ist die Umgebung geheilt – dann ist ein Vertrag
+   ohne Freigabe ein Befund, kein Beweis.
+
+Ein Befund dieser Klasse wird **nie** per Dismiss, Whitelist oder
+„bekannt, beobachten“ geschlossen. Und die Eichprobe läuft nie im Testprozess
+selbst: Ein SIGFPE tötet den Runner, nicht den Testfall.
