@@ -444,7 +444,8 @@ Divisor null, nicht den Überlauf von `idiv`. Das kostet den ganzen Lauf (Exit
 ```bash
 npm run pillow:wache        # Härtung, Pin, Vertrag, Eichprobe im Bestand
 npm run pillow:wache:json   # maschinenlesbarer Bericht
-npm run test:pillow         # Selbsttests beider Werkzeuge + 44 Vertragstests
+npm run pillow:freigabe     # + Freigabe-Radar gegen den Advisory-Feed (Netz)
+npm run test:pillow         # Selbsttests beider Werkzeuge + 61 Vertragstests
 python3 scripts/pillow_haertung.py --probe   # Eichprobe mit und ohne Härtung
 ```
 
@@ -457,20 +458,39 @@ Zusätzlich werden `RLIMIT_CORE` auf 0 gesenkt (kein Speicherabbild) und
 Pillow-Fassung von der erwarteten API-Form ab, scheitert die Härtung **laut**
 (`ImageMathSicherheitsFehler`) – eine stumme Härtung wäre schlimmer als keine.
 
-`scripts/pillow_wache.py` prüft bei jedem Push vier Regeln: **P0** unlesbarer
-Quelltext (fail-closed), **P1** direkter `PIL._imagingmath`-Zugriff, **P2**
-jeder Pillow-Nutzer installiert die Härtung vor dem ersten `PIL`-Import,
-**P3** Pin und `data/pillow_schutz_vertrag.json` passen zusammen (sobald eine
-Freigabe den Fix enthält, ist der Pin-Wechsel Pflicht), **P4** die Eichprobe:
-mit Härtung grün, ohne Härtung SIGFPE – oder, falls die Umgebung schon geheilt
-ist, ein veralteter Vertrag als Befund.
+`scripts/pillow_wache.py` prüft bei jedem Push sechs Regeln: **P0**
+unlesbarer Quelltext (fail-closed), **P1** direkter
+`PIL._imagingmath`-Zugriff, **P2** jeder Pillow-Nutzer installiert die Härtung
+vor dem ersten `PIL`-Import, **P3** Pin und `data/pillow_schutz_vertrag.json`
+passen zusammen (sobald eine Freigabe den Fix enthält, ist der Pin-Wechsel
+Pflicht), **P4** die Eichprobe (mit Härtung grün, ohne Härtung SIGFPE – oder,
+falls die Umgebung schon geheilt ist, ein veralteter Vertrag als Befund),
+**P5** der Freigabe-Radar und **P6** der Rückbau.
+
+**P5 – der Schließpfad ist eine Messung.** Der Vertrag führt die
+GHSA-Kennungen des Falls (`GHSA-rr9w-vmjp-9cg9`, `CVE-2026-137940`, Dublette
+`GHSA-fmhg-jj2c-g77v`) – derselbe Advisory-Feed, aus dem Dependabot den Alert
+führt. `--online` fragt ihn nach `first_patched_version`: `null` heißt „die
+Härtung trägt“ (Hinweis), eine Fassung heißt **rot**, bis Pin,
+`fix_in_freigabe` und Rückbau nachgezogen sind. Ohne Netz sagt die Regel das
+ausdrücklich; ein Netzfehler bei `--online` ist Störung (Exit 2).
+`--advisory-datei DATEI` friert eine Antwort ein (Tests, Luftnotbetrieb).
+
+**P6 – die Brücke hat ein Ende.** `haertung_aktiv` im Vertrag entscheidet die
+Richtung von P2. `true`: jedes Pillow-Modul muss härten, und eine geheilte
+Umgebung verlangt den Rückbau. `false`: kein Modul darf `installiere()` mehr
+aufrufen, und eine Umgebung, die ohne Härtung noch SIGFPE liefert, ist ein
+Befund. Der Rückbau selbst steht als Schrittliste im Vertrag (`rueckbau`).
 
 **Bedienung im Fundfall:** P2 → Härtungszeile vor den `PIL`-Import setzen.
 P3 → Pin im Vertrag führen bzw. – sobald `fix_in_freigabe` gesetzt ist –
 `requirements-ci.in` und `requirements-ci.txt` nachziehen. P4 ohne Absturz →
-`upstream.fix_in_freigabe` setzen und den Pin nachziehen, nicht freisprechen.
-Exit 2 (Störung) heißt: Pillow fehlt oder die Eichprobe ist nicht ausführbar –
-ungeprüft ist nicht sauber.
+`fix_in_freigabe` setzen, Pin nachziehen, Rückbau beginnen. P5 → eine
+gepatchte Fassung ist veröffentlicht: Pin mit Hashes nachziehen. P6 → Rückbau
+abschließen (`haertung_aktiv: false`, `installiere()` entfernen) oder die
+Härtung wiederherstellen, wenn die Umgebung noch betroffen ist.
+Exit 2 (Störung) heißt: Pillow fehlt, die Eichprobe ist nicht ausführbar oder
+der Advisory-Feed nicht erreichbar – ungeprüft ist nicht sauber.
 
 Details: [`PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md`](../PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md)
 und `SECURITY.md`.

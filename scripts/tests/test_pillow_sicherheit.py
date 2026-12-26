@@ -274,7 +274,12 @@ class WacheRegelnTest(unittest.TestCase):
             "schema": 1, "paket": "pillow",
             "haertung": wache.HAERTUNG_REL, "wache": "scripts/pillow_wache.py",
             "upstream": {"pr": 10641, "fix_in_freigabe": None, "quelle": "x"},
-            "betroffene_pins": ["13.0.0"], "besitzer": "frank-hartung",
+            "advisories": [{"id": "GHSA-rr9w-vmjp-9cg9", "titel": "Test",
+                            "betroffen": "<= 13.0.0", "fix_in_freigabe": None}],
+            "betroffene_pins": ["13.0.0"], "haertung_aktiv": True,
+            "rueckbau": {"bedingung": "Pin traegt den Fix",
+                         "schritte": ["Freigabe setzen", "aktiv: false"]},
+            "besitzer": "frank-hartung",
             "schliesspfad": "Pin nachziehen"}, ensure_ascii=False), encoding="utf-8")
 
     def tearDown(self):
@@ -344,22 +349,202 @@ class WacheRegelnTest(unittest.TestCase):
         wache.pruefe_vertrag(self.root, bericht)
         self.assertTrue(any("betroffene_pins" in f.text for f in bericht.funde), bericht.funde)
 
-    def test_freigabe_erzwingt_den_pinwechsel(self):
+    def _setze_freigabe(self, version):
+        """Freigabe gehört an beide Stellen – sonst widerspricht der Vertrag sich."""
         vertrag = json.loads((self.root / wache.VERTRAG_REL).read_text(encoding="utf-8"))
-        vertrag["upstream"]["fix_in_freigabe"] = "13.1.0"
+        vertrag["upstream"]["fix_in_freigabe"] = version
+        for eintrag in vertrag["advisories"]:
+            eintrag["fix_in_freigabe"] = version
         (self.root / wache.VERTRAG_REL).write_text(json.dumps(vertrag), encoding="utf-8")
+
+    def test_freigabe_erzwingt_den_pinwechsel(self):
+        self._setze_freigabe("13.1.0")
         bericht = wache.Bericht()
         wache.pruefe_vertrag(self.root, bericht)
         self.assertTrue(any("nachziehen" in f.text for f in bericht.funde), bericht.funde)
 
     def test_pin_auf_freigabe_ist_gruen(self):
-        (self.root / "requirements-ci.txt").write_text("pillow==13.1.0\n", encoding="utf-8")
-        vertrag = json.loads((self.root / wache.VERTRAG_REL).read_text(encoding="utf-8"))
-        vertrag["upstream"]["fix_in_freigabe"] = "13.1.0"
-        (self.root / wache.VERTRAG_REL).write_text(json.dumps(vertrag), encoding="utf-8")
+        self._setze_freigabe("13.0.0")
         bericht = wache.Bericht()
         wache.pruefe_vertrag(self.root, bericht)
         self.assertEqual(bericht.funde, [])
+
+
+class LebenszyklusTest(unittest.TestCase):
+    """Schließpfad und Rückbau: die Brücke hat ein Ende, und es ist bewacht."""
+
+    def setUp(self):
+        self.temp = tempfile.mkdtemp(prefix="pillow-lebenszyklus-")
+        self.root = Path(self.temp)
+        (self.root / "scripts").mkdir()
+        (self.root / "scripts" / "pillow_haertung.py").write_text(
+            "def installiere():\n    return True\n", encoding="utf-8")
+        (self.root / "scripts" / "pillow_wache.py").write_text("# Wache\n", encoding="utf-8")
+        (self.root / "requirements-ci.txt").write_text(
+            "pillow==13.0.0 \\\n    --hash=sha256:" + "0" * 64 + "\n", encoding="utf-8")
+        (self.root / "data").mkdir()
+        self.schreibe_vertrag()
+
+    def tearDown(self):
+        shutil.rmtree(self.temp, ignore_errors=True)
+
+    def schreibe_vertrag(self, **aenderungen):
+        daten = {
+            "schema": 1, "paket": "pillow", "haertung": wache.HAERTUNG_REL,
+            "wache": "scripts/pillow_wache.py",
+            "upstream": {"pr": 10641, "fix_in_freigabe": None, "quelle": "x"},
+            "advisories": [{"id": "GHSA-rr9w-vmjp-9cg9", "titel": "Test",
+                            "betroffen": "<= 13.0.0", "fix_in_freigabe": None}],
+            "betroffene_pins": ["13.0.0"], "haertung_aktiv": True,
+            "rueckbau": {"bedingung": "Pin traegt den Fix",
+                         "schritte": ["Freigabe setzen", "aktiv: false"]},
+            "besitzer": "frank-hartung", "schliesspfad": "Pin nachziehen",
+        }
+        daten.update(aenderungen)
+        (self.root / wache.VERTRAG_REL).write_text(
+            json.dumps(daten, ensure_ascii=False), encoding="utf-8")
+
+    def schreibe(self, name, inhalt):
+        ziel = self.root / name
+        ziel.parent.mkdir(parents=True, exist_ok=True)
+        ziel.write_text(inhalt, encoding="utf-8")
+
+    MUSTER = ("from pillow_haertung import installiere\ninstalliere()\n")
+
+    # --- P5: Freigabe-Radar ---------------------------------------------
+    def test_radar_ohne_netz_ist_ein_hinweis(self):
+        bericht = wache.Bericht()
+        wache.freigabe_radar(bericht, wache._standard_vertrag(), "13.0.0", quelle=None)
+        self.assertEqual(bericht.funde, [])
+        self.assertTrue(any("offline" in h for h in bericht.hinweise))
+
+    def test_radar_ohne_gepatchte_fassung_bleibt_gruen(self):
+        def quelle(_kennung):
+            return {"vulnerabilities": [{"package": {"name": "pillow"},
+                                         "first_patched_version": None}]}
+
+        bericht = wache.Bericht()
+        wache.freigabe_radar(bericht, wache._standard_vertrag(), "13.0.0", quelle=quelle)
+        self.assertEqual(bericht.funde, [])
+        self.assertTrue(any("keine gepatchte Fassung" in h for h in bericht.hinweise))
+
+    def test_radar_meldet_die_veroeffentlichte_freigabe(self):
+        def quelle(_kennung):
+            return {"vulnerabilities": [{"package": {"name": "pillow"},
+                                         "first_patched_version": "13.1.0"}]}
+
+        bericht = wache.Bericht()
+        wache.freigabe_radar(bericht, wache._standard_vertrag(), "13.0.0", quelle=quelle)
+        self.assertTrue(any(f.regel == wache.REGEL_FREIGABE and "13.1.0" in f.text
+                            for f in bericht.funde), bericht.funde)
+        # Die Anweisung muss vollständig sein: Pin, Vertrag, Rückbau.
+        text = " ".join(f.text for f in bericht.funde)
+        for teil in ("requirements-ci.in", "fix_in_freigabe", "haertung_aktiv"):
+            self.assertIn(teil, text)
+
+    def test_radar_verlangt_rueckbau_wenn_der_pin_den_fix_traegt(self):
+        def quelle(_kennung):
+            return {"vulnerabilities": [{"package": {"name": "pillow"},
+                                         "first_patched_version": "13.1.0"}]}
+
+        bericht = wache.Bericht()
+        wache.freigabe_radar(bericht, wache._standard_vertrag(), "13.1.0", quelle=quelle)
+        self.assertTrue(any(f.regel == wache.REGEL_RUECKBAU for f in bericht.funde),
+                        bericht.funde)
+
+    def test_radar_nennt_nur_das_pillow_paket(self):
+        """`first_patched_version` eines anderen Pakets darf nicht zählen."""
+        def quelle(_kennung):
+            return {"vulnerabilities": [
+                {"package": {"name": "numpy"}, "first_patched_version": "9.9.9"},
+                {"package": {"name": "pillow"}, "first_patched_version": None}]}
+
+        bericht = wache.Bericht()
+        wache.freigabe_radar(bericht, wache._standard_vertrag(), "13.0.0", quelle=quelle)
+        self.assertEqual(bericht.funde, [])
+
+    def test_radar_stoerung_ist_kein_urteil(self):
+        def quelle(_kennung):
+            raise OSError("Netz weg")
+
+        bericht = wache.Bericht()
+        wache.freigabe_radar(bericht, wache._standard_vertrag(), "13.0.0", quelle=quelle)
+        self.assertEqual(bericht.funde, [])
+        self.assertIsNotNone(bericht.stoerung)
+        self.assertFalse(bericht.json()["ok"])
+
+    def test_advisory_datei_ersetzt_das_netz(self):
+        datei = self.root / "advisories.json"
+        datei.write_text(json.dumps({"GHSA-rr9w-vmjp-9cg9": {"vulnerabilities": [
+            {"package": {"name": "pillow"}, "first_patched_version": "13.2.0"}]}}),
+            encoding="utf-8")
+        bericht = wache.Bericht()
+        wache.freigabe_radar(bericht, wache._standard_vertrag(), "13.0.0",
+                             quelle=wache._advisory_datei(datei))
+        self.assertTrue(any("13.2.0" in f.text for f in bericht.funde), bericht.funde)
+
+    # --- P6: Rückbau ----------------------------------------------------
+    def test_zurueckgebaute_haertung_verbietet_installiere(self):
+        self.schreibe_vertrag(haertung_aktiv=False)
+        self.schreibe("scripts/bild.py", self.MUSTER + "from PIL import Image\n")
+        bericht = wache.pruefe_bestand(self.root, poc_lauf=self.geheilt)
+        self.assertTrue(any(f.regel == wache.REGEL_RUECKBAU for f in bericht.funde),
+                        bericht.funde)
+
+    def test_zurueckgebaut_und_sauber_ist_gruen(self):
+        self.schreibe_vertrag(haertung_aktiv=False)
+        self.schreibe("scripts/bild.py", "from PIL import Image\n")
+        bericht = wache.pruefe_bestand(self.root, poc_lauf=self.geheilt)
+        self.assertEqual([f.kurz() for f in bericht.funde], [])
+        self.assertTrue(any("Zielzustand" in h for h in bericht.hinweise))
+
+    def test_rueckbau_bei_betroffener_umgebung_ist_ein_befund(self):
+        self.schreibe_vertrag(haertung_aktiv=False)
+        self.schreibe("scripts/bild.py", "from PIL import Image\n")
+        bericht = wache.pruefe_bestand(self.root, poc_lauf=self.betroffenen)
+        self.assertTrue(any(f.regel == wache.REGEL_RUECKBAU and "betroffen" in f.text
+                            for f in bericht.funde), bericht.funde)
+
+    def test_geheilte_umgebung_ohne_freigabe_verlangt_rueckbau(self):
+        self.schreibe("scripts/bild.py", self.MUSTER + "from PIL import Image\n")
+        bericht = wache.pruefe_bestand(self.root, poc_lauf=self.geheilt)
+        self.assertTrue(any(f.regel == wache.REGEL_RUECKBAU for f in bericht.funde),
+                        bericht.funde)
+
+    # --- Vertrag: Anker zum Advisory-Feed -------------------------------
+    def test_vertrag_ohne_advisory_ist_ein_befund(self):
+        self.schreibe_vertrag(advisories=[])
+        bericht = wache.Bericht()
+        wache.pruefe_vertrag(self.root, bericht)
+        self.assertTrue(any("advisories" in f.text for f in bericht.funde))
+
+    def test_ungueltige_ghsa_kennung_ist_ein_befund(self):
+        self.schreibe_vertrag(advisories=[{"id": "CVE-2026-1", "titel": "x",
+                                           "betroffen": "<= 13.0.0",
+                                           "fix_in_freigabe": None}])
+        bericht = wache.Bericht()
+        wache.pruefe_vertrag(self.root, bericht)
+        self.assertTrue(any("GHSA" in f.text for f in bericht.funde))
+
+    def test_widerspruch_zwischen_advisory_und_upstream_ist_ein_befund(self):
+        self.schreibe_vertrag(upstream={"pr": 10641, "fix_in_freigabe": "13.1.0",
+                                        "quelle": "x"})
+        bericht = wache.Bericht()
+        wache.pruefe_vertrag(self.root, bericht)
+        self.assertTrue(any("widerspricht" in f.text for f in bericht.funde))
+
+    @staticmethod
+    def geheilt(gehaertet: bool) -> dict:
+        return {"gehaertet": gehaertet, "returncode": 0, "signal": None,
+                "stdout": "SICHER", "stderr": ""}
+
+    @staticmethod
+    def betroffenen(gehaertet: bool) -> dict:
+        if gehaertet:
+            return {"gehaertet": True, "returncode": 0, "signal": None,
+                    "stdout": "SICHER", "stderr": ""}
+        return {"gehaertet": False, "returncode": -8, "signal": 8,
+                "stdout": "", "stderr": ""}
 
 
 class BestandTest(unittest.TestCase):
@@ -380,6 +565,29 @@ class BestandTest(unittest.TestCase):
         for schluessel in ("besitzer", "schliesspfad", "nachweis"):
             self.assertTrue(str(vertrag.get(schluessel, "")).strip(), schluessel)
         self.assertTrue((ROOT / vertrag["nachweis"]).is_file())
+
+    def test_vertrag_verankert_die_advisories(self):
+        """Alert Nr. 89 ↔ Advisory-Feed: beide GHSA-Kennungen stehen im Vertrag."""
+        vertrag = wache.vertrag_lesen(ROOT)
+        kennungen = {eintrag["id"] for eintrag in vertrag["advisories"]}
+        self.assertIn("GHSA-rr9w-vmjp-9cg9", kennungen)
+        self.assertIn("GHSA-fmhg-jj2c-g77v", kennungen)
+        for eintrag in vertrag["advisories"]:
+            self.assertIn("betroffen", eintrag)
+            self.assertIn("fix_in_freigabe", eintrag)
+
+    def test_lebenszyklus_ist_verankert(self):
+        vertrag = wache.vertrag_lesen(ROOT)
+        self.assertIs(vertrag["haertung_aktiv"], True)
+        self.assertTrue(vertrag["rueckbau"]["schritte"])
+        self.assertIn("rueckbau", vertrag["schliesspfad"].lower())
+
+    def test_radar_ist_verdrahtet(self):
+        """Freigabe-Radar muss im CI laufen – sonst bleibt der Schließpfad Handarbeit."""
+        workflow = (ROOT / ".github/workflows/sicherheits-wache.yml").read_text(encoding="utf-8")
+        self.assertIn("--online", workflow)
+        paket = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
+        self.assertIn("pillow:freigabe", paket["scripts"])
 
     def test_kein_produktivcode_benutzt_imagemath(self):
         """Niemand importiert oder ruft `ImageMath` – auch nicht im Kommentar.

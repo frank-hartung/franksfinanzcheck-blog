@@ -19,7 +19,7 @@ Regeln prüft Härtung, C-Ebene, Pin, Vertrag und eine **Eichprobe in
 Kindprozessen** bei jedem Push; ein Vertrag in `data/` macht den späteren
 Pin-Wechsel zur Pflicht statt zur Erinnerung. **16 Module** sind gehärtet,
 **0** Produktivdateien benutzen `ImageMath`, **815** Python-Dateien werden
-gemessen, **44** Vertragstests und **43** Selbsttestfälle halten das fest.
+gemessen, **61** Vertragstests und **53** Selbsttestfälle halten das fest.
 
 > Dieser Bericht ist der Wahrheitsort für Alert Nr. 89. Er ergänzt
 > `CODE-SCANNING-ALERT-87-REDAUERHEILUNG-HIGHEND-2026-10-26.md` (Wachen-Klasse),
@@ -182,8 +182,15 @@ Danach verlangt **P3**, dass `requirements-ci.in` **und** `requirements-ci.txt`
 mindestens diese Fassung nennen; bis dahin verlangt dieselbe Regel, dass der
 ausgelieferte Pin als betroffen geführt ist. Wer eine unbekannte Fassung
 einspielt, ohne den Vertrag zu pflegen, bekommt einen Befund – nicht eine
-Warnung. Die Härtung bleibt danach als zweite Ebene stehen: Sie liefert
-dieselbe Semantik wie der Fix und kostet nichts.
+Warnung.
+
+Seit der zweiten Runde (Abschnitt 12) ist der Vertrag mehr als eine Notiz: Er
+führt die **GHSA-Kennungen** des Falls, einen **Freigabe-Radar** (P5) gegen
+denselben Advisory-Feed, aus dem Dependabot den Alert führt, und die
+**Rückbaupflicht** (P6) für den Tag, an dem der Pin den Fix selbst trägt. Die
+Härtung ist eine Brücke, kein Denkmal: Sie liefert dieselbe Semantik wie der
+Fix, aber sie darf nicht unbemerkt zur Dauerlösung werden, die niemand mehr
+prüft.
 
 ---
 
@@ -224,9 +231,12 @@ Härtung ist keine stille Voraussetzung.
 | Meldung ohne Härtung (Pillow 13.0.0) | ❌ **Exit 136 · SIGFPE** – reproduziert, nicht zitiert |
 | Meldung mit Härtung | ✅ Exit 0, `mod = 0`, `div = -2147483648` |
 | `python3 scripts/pillow_haertung.py --selftest` | ✅ **22 Fälle** (Semantik-Tabelle, Operatoren, `unsafe_eval`, L-Modus, Größenbeschnitt, Fließkomma, Idempotenz, Core-Aus, Gegenprobe mit SIGFPE) |
-| `python3 scripts/pillow_wache.py --selftest` | ✅ **21 Fälle** (P0–P4 positiv, Gegenproben, Vertrag, Bestand) · ohne Pillow 20 Fälle, dann fail-closed |
+| `python3 scripts/pillow_wache.py --selftest` | ✅ **31 Fälle** (P0–P6 positiv, Gegenproben, Vertrag, Radar, Rückbau, Bestand) · ohne Pillow 30 Fälle, dann fail-closed |
 | `python3 scripts/pillow_wache.py` | ✅ **815 Python-Dateien, 0 Funde** · Pin 13.0.0 · Eichprobe: mit Härtung rc 0, ohne rc −8 |
-| `python3 -m unittest scripts.tests.test_pillow_sicherheit` | ✅ **44 Tests** |
+| `python3 -m unittest scripts.tests.test_pillow_sicherheit` | ✅ **61 Tests** |
+| `pillow_wache.py --online` (echter Advisory-Feed) | ✅ beide GHSA-Kennungen `first_patched_version: null` → „die Härtung trägt“, Exit 0 |
+| `pillow_wache.py --advisory-datei` (Fix `13.1.0` simuliert) | ❌ **Exit 1** – Fund P5-FREIGABE mit vollständiger Nachzieh-Anweisung (Gegenprobe scharf) |
+| Vertrag mit `haertung_aktiv: false` (Probe, danach zurückgesetzt) | ❌ **Exit 1** – 16× P6-RUECKBAU (Reste) **und** „Umgebung weiter betroffen“ (Polarität scharf) |
 | `python3 -m unittest scripts.tests.test_ki_bild_markierung test_cover_render_determinismus test_schema_seo_gate` | ✅ **35 Tests** (9 + 7 + 19), unverändert grün nach der Härtung |
 | `python3 scripts/skript_syntax_wache.py` | ✅ 808 Dateien, keine Syntaxfehler |
 | `python3 scripts/wachen_vertrag.py` | ✅ 437 Skripte, 0 Funde |
@@ -298,13 +308,13 @@ benannt und gehört in deren eigenen Vorgang.
 | Datei | Art | Inhalt |
 |---|---|---|
 | `scripts/pillow_haertung.py` | **neu** | Prozess-Härtung mit Fix-Semantik, Core-Aus, `faulthandler`, API-Formprüfung, Eichprobe, 22 Selbsttestfälle |
-| `scripts/pillow_wache.py` | **neu** | Wache P0–P4 mit Kindprozess-Beweis, 21 Selbsttestfälle, Exit 0/1/2 |
-| `scripts/tests/test_pillow_sicherheit.py` | **neu** | 44 Verträge: Orakelvergleich, Eichprobe, fail-closed, vergiftete Bäume, Bestand, CI, Doku |
-| `data/pillow_schutz_vertrag.json` | **neu** | Pin, Upstream-Fix, Härtung, Besitzer, Schließpfad, Gefahrenklasse |
+| `scripts/pillow_wache.py` | **neu** | Wache P0–P6: Kindprozess-Beweis, Freigabe-Radar (`--online`), Rückbau-Polarität, 31 Selbsttestfälle, Exit 0/1/2 |
+| `scripts/tests/test_pillow_sicherheit.py` | **neu** | 61 Verträge: Orakelvergleich, Eichprobe, fail-closed, vergiftete Bäume, Lebenszyklus/Rückbau, Radar mit eingefrorenem Feed, Bestand, CI, Doku |
+| `data/pillow_schutz_vertrag.json` | **neu** | Pin, Upstream-Fix, **GHSA-Kennungen**, Härtung, Besitzer, Schließpfad, `haertung_aktiv`, `rueckbau`, Gefahrenklasse |
 | 16 Pillow-Nutzer (`scripts/**`) | gehärtet | Härtungsblock vor dem ersten `PIL`-Import |
 | `scripts/governance_contract.py` | erweitert | beide Selbsttests im vertraglichen Minimum (C6) |
-| `.github/workflows/sicherheits-wache.yml` | erweitert | Job **Pillow-Härtung** (hashgesperrte Installation, Selbsttests, Bestandsmessung, Vertragstests) + Pfadfilter |
-| `package.json` | repariert + erweitert | gültiges JSON; `pillow:wache`, `pillow:wache:json`, `test:pillow` |
+| `.github/workflows/sicherheits-wache.yml` | erweitert | Job **Pillow-Härtung** (hashgesperrte Installation, Selbsttests, Bestandsmessung, **Freigabe-Radar**, Vertragstests) + Pfadfilter |
+| `package.json` | repariert + erweitert | gültiges JSON; `pillow:wache`, `pillow:wache:json`, `pillow:freigabe`, `test:pillow` |
 | `package-lock.json` | repariert | derselbe Zusammenschnitt, gleiche Heilung (Lock als Beleg) |
 | `SECURITY.md`, `docs/ENTWICKLER-WERKZEUGE.md` | erweitert | Hausregel, Betrieb, Grenzen |
 | `CLAUDE.md`, `.claude/skills/ff-pruefen/references/selbsttest-und-wachen.md` | erweitert | D25 (Dauervorgabe: Bibliotheksfehler ohne Freigabe wird im Prozess geheilt) |
@@ -317,7 +327,8 @@ benannt und gehört in deren eigenen Vorgang.
 ```bash
 npm run pillow:wache         # Härtung, Pin, Vertrag, Eichprobe im Bestand
 npm run pillow:wache:json    # maschinenlesbarer Bericht
-npm run test:pillow          # Selbsttests beider Werkzeuge + 44 Vertragstests
+npm run pillow:freigabe      # + Freigabe-Radar gegen den Advisory-Feed (Netz)
+npm run test:pillow          # Selbsttests beider Werkzeuge + 61 Vertragstests
 python3 scripts/pillow_haertung.py --probe   # Eichprobe mit und ohne Härtung
 ```
 
@@ -328,5 +339,98 @@ Vertrag führen, solange keine Freigabe existiert – oder, sobald
 `requirements-ci.txt` nachziehen. **Wenn P4 ohne Härtung durchläuft:** nicht
 freisprechen, sondern `upstream.fix_in_freigabe` setzen und den Pin nachziehen.
 **Wenn P4 mit Härtung scheitert:** die API-Form von `PIL.ImageMath` hat sich
-geändert – Härtung anpassen, nicht abschalten. Kein Dismiss, keine Whitelist,
-kein `# noqa` als Schließpfad.
+geändert – Härtung anpassen, nicht abschalten. **Wenn P5 anschlägt:** Der
+Advisory-Feed meldet eine gepatchte Fassung – Pin mit Hashes nachziehen,
+`fix_in_freigabe` an beiden Stellen setzen. **Wenn P6 anschlägt:** Rückbau zu
+Ende führen (`haertung_aktiv: false`, `installiere()` entfernen) oder die
+Härtung wiederherstellen, wenn die Umgebung noch betroffen ist. Kein Dismiss,
+keine Whitelist, kein `# noqa` als Schließpfad.
+
+---
+
+## 12 · Der letzte Meter: warum der Alert offen bleiben muss – und was ihn schließt (26.12.2026, zweite Runde)
+
+Die erste Runde hat die Wirkung beendet. Sie hat **nicht** beantwortet, wodurch
+der Alert selbst zugeht. Diese Lücke ist jetzt gemessen und geschlossen.
+
+### 12.1 · Die Fakten des Alerts, nicht die Vermutung darüber
+
+Der Advisory-Feed führt den Fall zweimal, beide unter `pillow`:
+
+| Kennung | CVE | Betroffener Bereich | `first_patched_version` | veröffentlicht |
+|---|---|---|---|---|
+| `GHSA-rr9w-vmjp-9cg9` | `CVE-2026-137940` | `<= 13.0.0` | **`null`** | 22.12.2026 |
+| `GHSA-fmhg-jj2c-g77v` (Dublette) | – | `<= 13.0.0` | **`null`** | 27.11.2026 |
+
+PyPI kennt am 26.12.2026 als jüngste Fassung **13.0.0** (16.10.2026). Damit
+gilt: **Es gibt keine Fassung, auf die man ausweichen könnte, und der Feed
+nennt keine, die den Fehler behebt.** Dependabot schließt einen Alert, wenn
+die ausgelieferte Fassung außerhalb des betroffenen Bereichs liegt – das ist
+ohne gepatchte Freigabe unmöglich. Die einzige Alternative wäre eine
+**Dismissal**, und die ist hier ausgeschlossen: Sie würde die Messung durch
+eine Behauptung ersetzen. Der Alert bleibt also offen, bis Upstream liefert –
+**aber niemand muss mehr daran denken.**
+
+### 12.2 · Was den Schließpfad zur Maschine macht
+
+1. **Der Vertrag führt die Kennungen.** `data/pillow_schutz_vertrag.json` →
+   `advisories[]` nennt beide GHSA-IDs mit Bereich und `fix_in_freigabe`; die
+   Wache validiert das Format (sonst Befund) und verlangt, dass
+   `advisories[].fix_in_freigabe` und `upstream.fix_in_freigabe` **übereinstimmen**
+   – zwei Quellen in einer Datei dürfen sich nicht widersprechen.
+2. **Der Freigabe-Radar (P5) fragt genau diesen Feed.** `--online` holt
+   `first_patched_version` je Kennung. Ergebnis heute: `null` → Hinweis,
+   Exit 0. Ergebnis ab einer gepatchten Freigabe: **Exit 1** mit vollständiger
+   Anweisung (Pin in `.in` **und** `.txt` mit Hashes, beide
+   `fix_in_freigabe`, danach Rückbau). Der Radar läuft als eigener Schritt im
+   CI-Job `pillow` – mit `GITHUB_TOKEN`, und ein Netzfehler ist **Störung**
+   (Exit 2), kein Freibrief (C34). Für Tests und Luftnotbetrieb friert
+   `--advisory-datei` eine Antwort ein.
+3. **Der Rückbau (P6) ist Pflicht, nicht Kür.** Trägt der Pin den Fix – oder
+   läuft die Eichprobe ohne Härtung sauber durch –, ist die Härtung
+   überflüssig. Dann verlangt P6 `haertung_aktiv: false`, und P2 dreht die
+   Richtung: **kein** Modul darf `installiere()` mehr aufrufen. Eine Brücke
+   ohne Rückbau ist eine Dauerlösung, die niemand mehr prüft.
+
+Der Lebenszyklus ist damit in beide Richtungen bewacht:
+
+| `haertung_aktiv` | Messung ohne Härtung | Urteil |
+|---|---|---|
+| `true` | SIGFPE | ✅ grün – die Brücke trägt (heute) |
+| `true` | sauber | ❌ P6 – Rückbau fällig (Vertrag/Freigabe nachziehen) |
+| `false` | sauber | ✅ grün – Zielzustand erreicht |
+| `false` | SIGFPE | ❌ P6 – Vertrag behauptet Sicherheit, Umgebung ist betroffen |
+
+### 12.3 · Nachweise dieser Runde (gemessen, nicht behauptet)
+
+| Prüfung | Ergebnis |
+|---|---|
+| `pillow_wache.py --online` gegen den echten Feed | ✅ `advisories: {GHSA-rr9w…: null, GHSA-fmhg…: null}`, Hinweis „keine gepatchte Fassung“, **Exit 0** |
+| Radar mit eingefrorenem Fix (`13.1.0`) | ❌ **Exit 1**, P5-FREIGABE mit Nachzieh-Anweisung – die Gegenprobe ist scharf |
+| Vertrag temporär `haertung_aktiv: false` | ❌ **Exit 1**: 16 × P6 (Reste in den Modulen) **und** „Umgebung weiter betroffen (Signal 8)“ |
+| `npm run pillow:wache` | ✅ 815 Dateien, 0 Funde, 3 Hinweise (Pin betroffen · Radar offline) |
+| `pillow_wache.py --selftest` | ✅ **31 Fälle** (neu: Lebenszyklus, Radar ohne/mit Fix, Störung, Vertragspflichtfelder, GHSA-Format, Widerspruch) |
+| `python3 -m unittest scripts.tests.test_pillow_sicherheit` | ✅ **61 Tests** (neue Klasse `LebenszyklusTest`) |
+
+### 12.4 · Was bewusst nicht getan wurde
+
+* **Keine Dismissal, keine Whitelist, keine Advisory-Ausnahme.** Der Alert
+  bleibt sichtbar; sichtbar offen ist ehrlicher als still geschlossen.
+* **Kein eigener Pillow-Build, kein Fork, kein lokales Wheel.** Das würde
+  `--require-hashes` (A2) und die Lieferkettenprüfung aushebeln, um ein
+  Problem zu lösen, das einen Prozess-Patch nicht braucht.
+* **Kein „Härtung bleibt für immer“.** Der Vertrag nennt jetzt die Bedingung
+  und die Schritte für den Rückbau; P6 macht sie prüfbar.
+* **Keine Änderung an `requirements-ci.*`.** Solange keine gepatchte Fassung
+  existiert, wäre jede Versionsänderung eine Behauptung.
+
+### 12.5 · Der Tag, an dem der Alert zugeht
+
+Upstream veröffentlicht eine Fassung mit `f1d7ae1750`; der Feed setzt
+`first_patched_version`. Dann, in dieser Reihenfolge: Radar wird rot (P5) →
+Dependabot öffnet den Bump-PR → Pin in `.in`/`.txt` mit Hashes, beide
+`fix_in_freigabe` auf die Fassung → der Advisory-Audit bestätigt den
+Lieferkettenstand → nach dem Merge liegt die ausgelieferte Fassung außerhalb
+des betroffenen Bereichs, **Dependabot schließt den Alert selbst** → P6
+verlangt den Rückbau, P2 verbietet danach die Härtung. Kein Schritt davon
+hängt an einer Erinnerung.

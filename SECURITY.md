@@ -287,12 +287,30 @@ kann.** 13.0.0 ist die neueste Freigabe; der Upstream-Fix
 6. **Kein Speicherabbild, eine Diagnose.** `installiere()` senkt
    `RLIMIT_CORE` auf 0 und aktiviert `faulthandler`. Ein künftiger C-Fehler
    tötet den Prozess danach ohne Core-Dump und mit C-Stack auf stderr.
+7. **Der Vertrag ist an den Advisory-Feed angebunden.** Der Fall ist
+   `GHSA-rr9w-vmjp-9cg9` (`CVE-2026-137940`) mit der Dublette
+   `GHSA-fmhg-jj2c-g77v` – beide nennen `pillow <= 13.0.0` und
+   **`first_patched_version: null`**. Genau dieser Datensatz führt Dependabot
+   beim Alert Nr. 89. Regel **P5** (Freigabe-Radar) fragt ihn: `--online`
+   meldet „keine gepatchte Fassung“ (die Härtung trägt) oder – sobald eine
+   Freigabe erscheint – **rot** mit der vollständigen Nachzieh-Anweisung
+   (Pin mit Hashes, `fix_in_freigabe`, Rückbau). Der Schließpfad ist damit
+   eine Messung, keine Erinnerung; ohne Netz sagt die Regel das ausdrücklich.
+8. **Die Brücke hat ein Ende.** Regel **P6** bewacht den Rückbau: Trägt die
+   Umgebung den Fix selbst, ist `haertung_aktiv: false` zu setzen und
+   `installiere()` aus allen Modulen zu entfernen – P2 dreht dann die
+   Richtung und verlangt die Abwesenheit der Härtung. Eine betroffene
+   Umgebung bei zurückgebauter Härtung ist ein Befund, kein Zustand.
+   `data/pillow_schutz_vertrag.json` → `rueckbau` nennt die Schritte.
+   Eine **Dismissal** des Alerts ist ausgeschlossen: sie würde die Messung
+   durch eine Behauptung ersetzen.
 
 **Betrieb**
 
 ```bash
 npm run pillow:wache       # Bestand: Härtung, Pin, Vertrag, Eichprobe
 npm run pillow:wache:json  # maschinenlesbarer Bericht
+npm run pillow:freigabe    # + Freigabe-Radar gegen den Advisory-Feed (Netz)
 npm run test:pillow        # beides + Selbsttests + Vertragstests
 ```
 
@@ -301,7 +319,12 @@ vor den ersten `PIL`-Import, nicht danach. **Wenn P3 anschlägt:** Entweder den
 Pin im Vertrag führen (solange keine Freigabe existiert) oder – sobald
 `fix_in_freigabe` gesetzt ist – `requirements-ci.in` und `requirements-ci.txt`
 auf diese Fassung ziehen. **Wenn P4 ohne Härtung durchläuft:** Nicht
-freisprechen, sondern `upstream.fix_in_freigabe` setzen und den Pin nachziehen.
+freisprechen, sondern `fix_in_freigabe` setzen, den Pin nachziehen und den
+Rückbau beginnen (P6). **Wenn P5 anschlägt:** Der Advisory-Feed meldet eine
+gepatchte Fassung – Pin und Vertrag nachziehen, dann zurückbauen.
+**Wenn P6 anschlägt:** Den Rückbau zu Ende führen (`haertung_aktiv: false`,
+`installiere()` entfernen) oder – bei betroffener Umgebung – die Härtung
+wiederherstellen.
 
 Grenze, offen benannt: Die Härtung schließt die **Hardware-Ausnahme**
 (Division/Modulo). Andere undefinierte C-Klassen in `ImageMath` (`neg`/`abs`
@@ -309,10 +332,11 @@ von `INT32_MIN`, Überläufe von `add`/`sub`/`mul`, Schiebeweiten ≥ 32) lösen
 auf x86 keine Hardware-Ausnahme aus; sie kommen mit derselben
 Upstream-Härtungsserie und werden über den Pin nachgezogen.
 
-Regressionstests: `scripts/tests/test_pillow_sicherheit.py` (44 Verträge:
+Regressionstests: `scripts/tests/test_pillow_sicherheit.py` (61 Verträge:
 Orakelvergleich der Arithmetik, Eichprobe in Kindprozessen, fail-closed bei
-API-Drift, vergiftete Bäume für P0–P4, Bestandsvertrag, CI-Verdrahtung,
+API-Drift, vergiftete Bäume für P0–P6, Freigabe-Radar mit eingefrorenem
+Advisory-Feed, Lebenszyklus und Rückbau, Bestandsvertrag, CI-Verdrahtung,
 Dokumentation). CI: `.github/workflows/sicherheits-wache.yml`, Job
 **Pillow-Härtung (ImageMath-FPE, Alert Nr. 89)** – hashgesperrte Installation,
-Selbsttests, Bestandsmessung, Vertragstests. Beweisführung:
-`PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md`.
+Selbsttests, Bestandsmessung, **Freigabe-Radar (P5)**, Vertragstests.
+Beweisführung: `PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md`.

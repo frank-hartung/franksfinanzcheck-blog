@@ -4,9 +4,28 @@
   "titel": "Pillow: ImageMath integer division and modulo can trigger a hardware exception (Code-Scanning-Alert Nr. 89)",
   "paket": "pillow",
   "vertrag_von": "2026-12-26",
+  "advisories": [
+    {
+      "id": "GHSA-rr9w-vmjp-9cg9",
+      "cve": "CVE-2026-137940",
+      "titel": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+      "betroffen": "<= 13.0.0",
+      "fix_in_freigabe": null,
+      "veroeffentlicht": "2026-12-22"
+    },
+    {
+      "id": "GHSA-fmhg-jj2c-g77v",
+      "cve": null,
+      "titel": "Duplicate Advisory: SIGFPE in ImageMath division and modulo on a mode-I image",
+      "betroffen": "<= 13.0.0",
+      "fix_in_freigabe": null,
+      "veroeffentlicht": "2026-11-27"
+    }
+  ],
   "betroffene_pins": [
     "13.0.0"
   ],
+  "haertung_aktiv": true,
   "upstream": {
     "pr": 10641,
     "titel": "Avoid overflow in ImageMath I mode division and modulo by -1",
@@ -19,7 +38,7 @@
       "adca491ca5 (23.12.2026, Operationen ohne ungenutzten Typ)"
     ],
     "fix_in_freigabe": null,
-    "fix_in_freigabe_grund": "13.0.0 ist am 26.12.2026 die neueste PyPI-Freigabe; der Fix existiert nur auf `main`. Sobald eine Freigabe die Commits enthaelt, hier die Version eintragen - die Wache (P3) verlangt dann den Pin-Wechsel.",
+    "fix_in_freigabe_grund": "Am 26.12.2026 meldet der Advisory-Feed fuer beide Kennungen `first_patched_version: null`, und 13.0.0 (16.10.2026) ist die neueste PyPI-Freigabe. Solange das so ist, kann kein Pin den Alert schliessen - die Haertung traegt. Sobald eine Freigabe die Commits enthaelt, hier UND in `advisories[].fix_in_freigabe` dieselbe Version eintragen; die Wache (P3/P5) verlangt dann den Pin-Wechsel.",
     "quelle": "https://github.com/python-pillow/Pillow/pull/10641"
   },
   "haertung": "scripts/pillow_haertung.py",
@@ -31,6 +50,18 @@
     "wirkung": "Prozessabbruch ohne Python-Traceback, Core-Dump mit Speicherabbild des Laufs"
   },
   "besitzer": "frank-hartung",
-  "schliesspfad": "1. Solange keine Freigabe den Fix enthaelt: Haertung in jedem Pillow-Nutzer installieren (P2) und die Eichprobe in Kindprozessen beweisen (P4). 2. Sobald eine Freigabe erscheint: `upstream.fix_in_freigabe` setzen, `requirements-ci.in` und `requirements-ci.txt` auf diese Fassung ziehen, Wache erneut laufen lassen (P3 verlangt den Wechsel). 3. Haertung bleibt als zweite Ebene stehen; sie liefert exakt die Semantik des Upstream-Fixes.",
+  "schliesspfad": "1. Solange der Advisory-Feed `first_patched_version: null` meldet, ist der Alert durch keinen Versionswechsel schliessbar: Haertung in jedem Pillow-Nutzer installieren (P2) und die Eichprobe in Kindprozessen beweisen (P4). 2. Der Freigabe-Radar (P5, `pillow_wache.py --online`) fragt denselben Datensatz, aus dem Dependabot den Alert fuehrt: Meldet er eine gepatchte Fassung, wird die Wache rot, bis Pin, `upstream.fix_in_freigabe` und `advisories[].fix_in_freigabe` nachgezogen sind. 3. Mit dem Pin-Wechsel schliesst Dependabot den Alert selbst, weil die ausgelieferte Fassung dann ausserhalb des betroffenen Bereichs liegt. 4. Danach greift der Rueckbau (P6): `haertung_aktiv: false`, `installiere()` aus allen Modulen entfernen. Eine Dismissal des Alerts ist ausgeschlossen - sie wuerde die Messung durch eine Behauptung ersetzen.",
+  "rueckbau": {
+    "bedingung": "Die Umgebung traegt den Fix selbst (P4 ohne Haertung sauber) ODER der Advisory-Feed meldet eine gepatchte Fassung, die der Pin bereits fuehrt.",
+    "schritte": [
+      "`upstream.fix_in_freigabe` und `advisories[].fix_in_freigabe` auf die getragene Fassung setzen",
+      "`requirements-ci.in` und `requirements-ci.txt` (mit Hashes) auf diese Fassung ziehen",
+      "`haertung_aktiv` auf `false` setzen - P2 verlangt dann die Abwesenheit der Haertung statt ihrer Anwesenheit",
+      "den Haertungsblock aus allen Modulen entfernen (`pillow_haertung.py` bleibt als Messwerkzeug fuer P4)",
+      "Wache laufen lassen: P4 misst dann nur noch ohne Haertung, P6 muss still bleiben"
+    ],
+    "regel": "P6-RUECKBAU",
+    "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md"
+  },
   "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md"
 }

@@ -225,6 +225,15 @@ Fall geschlossen, und alle drei gehören zusammen:
    (muss weiterhin mit SIGFPE sterben, solange der Pin betroffen ist). Läuft
    der zweite Lauf durch, ist die Umgebung geheilt – dann ist ein Vertrag
    ohne Freigabe ein Befund, kein Beweis.
+4. **Schließpfad statt Erinnerung.** Der Vertrag führt die GHSA-Kennungen des
+   Falls; der Freigabe-Radar (`pillow_wache.py --online`) fragt denselben
+   Advisory-Feed wie Dependabot nach `first_patched_version`. Meldet er eine
+   gepatchte Fassung, wird die Wache rot, bis Pin und Vertrag nachgezogen
+   sind – der Schließpfad ist damit eine Messung.
+5. **Rückbau statt Denkmal.** Trägt der Pin den Fix, ist die Härtung
+   überflüssig: `haertung_aktiv: false` dreht P2 um, jedes verbliebene
+   `installiere()` wird zum Befund, und eine betroffene Umgebung bei
+   zurückgebauter Härtung ebenso. Eine Brücke ohne Rückbau prüft niemand mehr.
 
 Ein Befund dieser Klasse wird **nie** per Dismiss, Whitelist oder
 „bekannt, beobachten“ geschlossen. Und die Eichprobe läuft nie im Testprozess
