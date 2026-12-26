@@ -1131,6 +1131,24 @@ sys.exit(0 if is_reserve_draft(stage(2)) and is_reserve_draft(stage(3)) else 1)
 #  Fail-closed: Liegt kein Stash-Eintrag vor, ist der Rest NICHT gesichert –
 #  dann bleibt es beim harten Stopp.
 # ------------------------------------------------------------------------
+# Zählt die Stash-Einträge. Der Zähler ist der MASCHINENLESBARE Beweis, dass
+# ein Autostash NICHT wieder eingesetzt wurde – unabhängig davon, wie die
+# laufende Git-Version den Konflikt formuliert (26.12.2026: Der Läufer mit
+# Git 2.4x schreibt „Your local changes are stashed, however applying them
+# resulted in conflicts.", ältere Fassungen „Applying autostash resulted in
+# conflicts." – die Textsuche unten sah deshalb im CI nichts, der Heiler lief
+# nicht, und der Schritt färbte rot, obwohl der Stash den Rest sicher hielt).
+# Ein erfolgreich eingesetzter Autostash wird von Git VERWORFEN, die Zahl der
+# Einträge bleibt dann gleich; ein gescheiterter hinterlässt einen mehr.
+stash_anzahl() {
+  local n
+  # `grep -c` druckt die Zahl auch bei 0 und endet dann mit Exit 1 – beides
+  # wird hier zu einer reinen Zahl zusammengefasst, damit der Vergleich
+  # unten nie auf einer leeren Zeichenkette rechnet.
+  n=$(git stash list 2>/dev/null | grep -c . || true)
+  printf '%s' "${n:-0}"
+}
+
 autostash_rest_sichern() {
   local dateien
   if ! git stash list 2>/dev/null | grep -q .; then
@@ -1160,6 +1178,8 @@ rebase_gegen_origin() {
   fi
 
   # 3) Rebase mit Autostash gegen den frischen Stand.
+  local stash_vorher
+  stash_vorher=$(stash_anzahl)
   if ! out=$(git rebase --autostash "origin/$BRANCH" 2>&1); then
     printf '%s\n' "$out" | sed 's/^/  rebase: /'
     rebase_dir=$(git rev-parse --git-path rebase-merge 2>/dev/null || true)
@@ -1214,7 +1234,17 @@ rebase_gegen_origin() {
   # Exit 0 und hinterlässt Konfliktmarker im Baum. Ohne diese Zeile hielte
   # git_sync den Lauf für sauber und die nächsten Schritte arbeiteten in
   # einem Konfliktbaum (21.12.2026, WF-AFEB).
-  if printf '%s' "$out" | grep -qi 'Applying autostash resulted in conflicts'; then
+  local autostash_rest=0
+  if printf '%s' "$out" | grep -qi 'Applying autostash resulted in conflicts' \
+     || printf '%s' "$out" | grep -qi 'applying them.*resulted in conflicts'; then
+    autostash_rest=1
+  fi
+  if [ "$autostash_rest" -eq 0 ] && [ "$(stash_anzahl)" -gt "${stash_vorher:-0}" ]; then
+    # Der Stash ist gewachsen und niemand hat ihn angelegt: Das ist der
+    # zurückgelassene Autostash. Kein Textvergleich, sondern Zustand.
+    autostash_rest=1
+  fi
+  if [ "$autostash_rest" -eq 1 ]; then
     if ! autostash_rest_sichern; then
       SYNC_FAIL_URSACHE=autostash
       echo "::error::git_sync.sh: Autostash-Konflikt ohne gesicherten "\
