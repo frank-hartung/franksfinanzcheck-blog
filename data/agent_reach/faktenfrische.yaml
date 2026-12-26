@@ -45,7 +45,21 @@ budget:
   # `max_artikel_pro_lauf`-Zeile doppelt in der Datei (Rest eines
   # Heil-Laufs, #1021). PyYAML nimmt still den letzten Wert – der
   # Artefakt-Wächter hat den Doppel-Schlüssel gefunden.
-  max_artikel_pro_lauf: 22      # Sockel = Untergrenze; Automatik hebt bis zum Limit
+  max_artikel_pro_lauf: 23      # Sockel = Untergrenze; Automatik hebt bis zum Limit
+  # NACHMESSUNG 26.12.2026 (183 Artikel, Stand 25.12.2026): Der Bestand wuchs
+  # über die Kalibrierung vom 24.12. hinaus; Sockel 22 erzeugte beim
+  # 7-Tage-Ausfall ab Tag 3 drei zusätzliche Fristlücken (ohne Ausfall null,
+  # Starts 10/20 unberührt). Gemessene Untergrenzen: 20 -> 9, 21 -> 6,
+  # 22 -> 3, 23 -> 0 Lücken. Sockel 23 hält den Ausfall; das harte Limit 30
+  # lässt weiterhin zwei Plätze Reserve (C45). Fachintervalle, Takt und
+  # Nachholfrist unverändert.
+  # DAUERHAFT (26.12.2026): Der Regressionstest vergleicht ab jetzt den
+  # KONFIGURIERTEN Sockel mit dem Ausfall und misst bei einem Befund selbst
+  # den kleinsten tragenden Sockel im Korridor. Die eingefrorene Zahl im Test
+  # („Sockel 22, 180 Artikel“) war der Grund, warum `main` am 25.12. rot lief,
+  # obwohl niemand etwas falsch gemacht hatte: Sie beschrieb den Bestand vom
+  # 24.12. und nicht den Betrieb. Befund + Reparaturzahl stehen jetzt im
+  # Fehlertext; die Messung selbst: test_faktenfrische_kapazitaet.py.
   # NACHMESSUNG 24.12.2026 (180 Artikel, Freigabe-22): Die Re-Queue der
   # Endredaktion und die neuen Beiträge vom 24.12. verdichteten die Fristen
   # erneut; Sockel 21 erzeugte beim 7-Tage-Ausfall ab Tag 3 drei zusätzliche
