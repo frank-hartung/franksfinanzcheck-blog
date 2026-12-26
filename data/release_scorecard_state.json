@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T11:00:31Z",
-  "modus": "kandidaten",
-  "commit": "9393b1bce3d5646772a040a79a8231a7b0d09679",
+  "generated_at": "2026-12-26T11:39:15Z",
+  "modus": "live",
+  "commit": "a06e7929593f198aa9c4ac1c10a66893954c1bef",
   "kapazitaet": {
     "stichtag": "2026-12-26",
     "basis": "2026-12-26",
     "projiziert": false,
     "artikel": 183,
-    "faellig": 20,
-    "ueberfaellig": 14,
+    "faellig": 19,
+    "ueberfaellig": 13,
     "ueberfaellig_max_tage": 12,
     "naechste_frist": {
       "slug": "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
@@ -26,7 +26,7 @@
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 14,
+    "verletzungen_alt": 13,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -147,15 +147,6 @@
         "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
-      },
-      {
-        "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-        "titel": "Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand?",
-        "frist": "2026-12-24",
-        "tag": "2026-12-26",
-        "tage_zu_spaet": 2,
-        "vorher_faellig": true,
-        "folgeprüfung": false
       }
     ],
     "offen_im_horizont": 183,
@@ -171,13 +162,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 14
+      "rueckstand_verletzungen": 13
     },
     "sockel": 22,
     "empfohlenes_budget": 22,
     "empfehlung_erreicht": true,
     "hartes_limit": 30,
-    "spitze_geprueft": 52
+    "spitze_geprueft": 54
   },
   "ursachen": [
     {
@@ -217,7 +208,6 @@
         "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden",
         "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
         "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
-        "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
         "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
         "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
         "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
@@ -241,6 +231,7 @@
         "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee",
         "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom",
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
+        "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
         "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
       ],
       "anzahl": 55
@@ -270,23 +261,22 @@
       "artikel": [
         "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen",
         "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
-        "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung",
-        "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten"
+        "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung"
       ],
-      "anzahl": 4
+      "anzahl": 3
     }
   ],
   "befundlage": {
-    "offen": 676,
+    "offen": 663,
     "seiten": 122,
-    "live_befunde": 195,
+    "live_befunde": 189,
     "live_seiten": 55,
-    "ueberholt": 343,
+    "ueberholt": 327,
     "ohne_fassung": 13,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 57,
     "frist_tage": 14,
-    "ueber_frist": 327,
+    "ueber_frist": 317,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
@@ -317,8 +307,7 @@
       "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": 2,
       "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": 1,
       "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": 1,
-      "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 10,
-      "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": 6,
+      "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 8,
       "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": 2,
       "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": 3,
       "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": 2,
@@ -327,7 +316,7 @@
       "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt": 1,
       "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt": 1,
       "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": 2,
-      "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": 7,
+      "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": 6,
       "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick": 5,
       "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": 3,
       "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": 1,
@@ -342,6 +331,7 @@
       "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee": 4,
       "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom": 1,
       "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": 3,
+      "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": 3,
       "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": 4
     }
   },
@@ -1504,7 +1494,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "04e40219cb4ff593b415 (praezision): Die Angabe, dass Anbieter den Abschlag auf elf oder zwölf Raten verteilen, ist ohne Beleg ungenau, da die Ratenzahl vertraglich variieren kann.; 1779a7cc061ccc054a53 (praezision): Superlativ, dass Grundversorgung „fast sicher im teuersten Tarif des Marktes“ liegt, ohne Messdaten.; 1b56378df8e0324814ad (luecke): Keine Quelle belegt, dass ein Grad weniger Raumtempe"
+          "detail": "04e40219cb4ff593b415 (praezision): Die Angabe, dass Anbieter den Abschlag auf elf oder zwölf Raten verteilen, ist ohne Beleg ungenau, da die Ratenzahl vertraglich variieren kann.; 1779a7cc061ccc054a53 (praezision): Superlativ, dass Grundversorgung „fast sicher im teuersten Tarif des Marktes“ liegt, ohne Messdaten.; 2d01dc2629ad9c81f569 (luecke): Die Aussage, dass die Grundversorgung fast immer der"
         },
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -1534,12 +1524,12 @@
     },
     "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": {
       "sha256": "f1d7b63ae437e6885b424f3af05052dc101d20e417c98dfcd20575492e4f7616",
-      "urteil": "blockiert",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1548,14 +1538,7 @@
       },
       "naechste_pruefung": "2027-01-02",
       "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "0d3a66e46cf1582223b3 (luecke): Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden); 1b5e7d775f46dd8c289b (luecke): Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt; 58f03a64adaaf8125959 (praezision): Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich "
-        }
-      ]
+      "checks": []
     },
     "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest": {
       "sha256": "8f63ea12aa2fcb91e466dbd1923f30d893492bfd2ceb6c92a9df3d4aa6295b1a",
@@ -2412,7 +2395,7 @@
       ]
     },
     "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": {
-      "sha256": "bb7329fa9e257e4b66c182fc4a18a428a1b9dc7ccabb3eab51ca1370c1c2e26b",
+      "sha256": "20c139a220c59607d83bf0f8d9075e46495e018453a8166cf43a7bfb70f774b8",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2423,16 +2406,16 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-24",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-02-09",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
-          "check": "F1-faktenfrische",
+          "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "9a66d85df090c6b968c5 (luecke): Mehrwegflaschen Pfand ist gebundenes Kapital in deinem Haushalt.; b86ec2fc558b598a9108 (luecke): Die Pfandsätze ändern sich selten.; c3a3399922cefeb883e2 (luecke): Pfandsatz Kasten mit 12 Flaschen: 3,30 € (Modellrechnung) (0,15 € (Modellrechnung) pro Flasche + 1,50 € (Modellrechnung) Kasten)."
         }
       ]
     },
