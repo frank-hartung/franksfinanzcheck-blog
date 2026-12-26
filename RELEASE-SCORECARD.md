@@ -1,6 +1,6 @@
 # Release-Scorecard – die Produktionswahrheit
 
-**Stand:** 2026-12-26 · **Modus:** live · **Engine:** `scripts/release_scorecard.py` · **SSOT:** `data/release_scorecard.yaml`
+**Stand:** 2026-12-26 · **Modus:** kandidaten · **Engine:** `scripts/release_scorecard.py` · **SSOT:** `data/release_scorecard.yaml`
 
 > Eine Zeile pro Artikel, acht Dimensionen, ein Wahrheitsort. Was hier rot ist, ist rot – nichts wird weggeklammert.
 
@@ -154,11 +154,11 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 | Seiten im Bestand (Posts + Ratgeber) | 183 |
 | Fällig heute / überfällig | 19 / 13 |
 | Bedarf | 4,40 Prüfungen/Tag (30,8/Woche) |
-| Angebot | 22,00/Tag (Budget 22 × 1,00 Läufe/Tag) |
-| **Deckung** | **500 %** |
+| Angebot | 23,00/Tag (Budget 23 × 1,00 Läufe/Tag) |
+| **Deckung** | **523 %** |
 | Rückstand abgebaut | in 0 Tagen (Frist 7 Tage) |
 | Nächste Frist | `2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss` am 2026-12-27 (in 1 Tagen) |
-| Empfohlenes Budget | 22 je Lauf (Limit 30) |
+| Empfohlenes Budget | 23 je Lauf (Limit 30) |
 | Spitzentag (#1039) | ✅ mitgemessen (54 Bündeltage, kein Befund) |
 
 ✅ Deckung ausreichend: Der Takt kann den Bestand halten. Ein roter Faktenstand ist damit ein echter Inhaltsbefund (F4), kein Kadenz-Artefakt.
