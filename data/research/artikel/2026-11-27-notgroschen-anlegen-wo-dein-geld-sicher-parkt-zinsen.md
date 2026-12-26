@@ -1,11 +1,11 @@
 # Faktenfrische: Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-25 11:46 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-26 11:15 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** frisch geprüft vor 2 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** frisch geprüft vor 1 Tagen (Intervall 45 Tage) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Notgroschen anlegen, Tagesgeld Vergleich, Geld sicher parken, Zinsen notfallgeld, Notgroschen, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren, Bank, anlegen
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
@@ -62,11 +62,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
 
-- **luecke** – Keine Quelle für die genannte Faustregel von drei bis sechs Netto‑Monatsgehältern als Notgroschen‑Höhe angegeben. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710>)
-- **luecke** – Behauptung, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft attraktive Zinsen liefert, fehlt jede Datenbasis. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710>)
-- **luecke** – Angabe zu Neukunden‑Angeboten (zeitlich begrenzt, sehr hohe Zinsen) ist unbelegt. (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710>)
+_Keine Befunde gemeldet; Prüfstatus siehe oben._
 
 ## Offene GEO-Punkte
 

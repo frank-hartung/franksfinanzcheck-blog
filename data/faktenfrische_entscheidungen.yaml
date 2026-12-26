@@ -19140,3 +19140,300 @@ entscheidungen:
     wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
   vorgaenger_geprueft_fassung: 5fa277ad7f00ace406067fac8899500841086dd674061cb544c1cbf0d84f089e
   folgeentscheidung: true
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 2cc8873ba35739c67e55
+  befund_fassung: 3b7b75d9b309e2a684872270a438daca588a56d19ea2d24e2d7a3b3b00863865
+  geprueft_fassung: 3281dc143bc4ae1ad889c64e5403bbf3a5e6b180aae1da525c0c86a848e2b590
+  typ: luecke
+  beanstandung: Für die Kalkulation des Notgroschens (3-6 Gehälter) fehlt der Bezug
+    zur aktuellen Lohnentwicklung; laut EZB-Wage-Tracker steigen die Tarifverdienste
+    2027 voraussichtlich um 2,7 %.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (2.7) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b
+  folgeentscheidung: true
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 69eb6f82485cdc186d65
+  befund_fassung: 3b7b75d9b309e2a684872270a438daca588a56d19ea2d24e2d7a3b3b00863865
+  geprueft_fassung: 3281dc143bc4ae1ad889c64e5403bbf3a5e6b180aae1da525c0c86a848e2b590
+  typ: praezision
+  beanstandung: Die Bundesbank prognostiziert im Dezember 2026, dass die Inflation
+    weiterhin „erhöht“ bleibt. Das statische Beispiel von 2 % im Artikel könnte die
+    reale Kaufkraftminderung daher unterschätzen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird lediglich ein Beispielwert von 2 % Inflation
+    genannt, jedoch keine Prognose der Bundesbank für Dezember 2026 erwähnt. Da die
+    beanstandete Aussage nicht im Text vorkommt, ist keine Korrektur nötig. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 17bcdecab3df3df6d4e6
+  befund_fassung: bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b
+  geprueft_fassung: 6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146
+  typ: luecke
+  beanstandung: Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung.
+    Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz "Ein Dispokredit ist eine sehr teure
+    Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen
+    oft im zweistelligen Bereich." erscheint nicht im heutigen Artikeltext. Es gibt
+    lediglich eine allgemeinere Formulierung, dass ein Dispo teuer sein kann und die
+    Zinsen oft hoch sind, jedoch keine Angabe zu zweistelligen Zinsen. Daher liegt
+    kein Verstoß vor. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+  vorgaenger_geprueft_fassung: b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 1bf285fe86def2ae164a
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: 6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146
+  typ: veraltet
+  beanstandung: Die Bundesbank prognostiziert im Dezember 2026 einen „anhaltenden
+    Aufschwung“, was der Darstellung einer aktuell schweren wirtschaftlichen Lage
+    widerspricht.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikel wird kein Hinweis auf eine Bundesbank‑Prognose
+    oder einen Aufschwung im Dezember 2026 genannt; die Aussage fehlt vollständig.
+    [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 61c82782eb7adf6ef341
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: 6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146
+  typ: luecke
+  beanstandung: Es fehlt der Bezug zum aktuellen Marktdatum der Lohnentwicklung (2,7
+    % für 2027), das als Referenzwert für die notwendige Anpassung der Reservehöhe
+    dienen muss.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (2.7) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979
+  folgeentscheidung: true
+- slug: 2026-12-18-finanzielle-freiheit
+  befund_ursprung_slug: 2026-12-18-finanzielle-freiheit
+  befund_id: 9243b41c48d1048ff7ad
+  befund_fassung: 38e491ea83c95e3cec00581ca98e38593d365d41d75b2e641fcde9bbe57d9c8e
+  geprueft_fassung: 60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass 2026 Banken wieder attraktive Konditionen
+    für Parkgeld bieten.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Aussage, dass 2026 Banken wieder attraktive
+    Konditionen für Parkgeld anbieten könnten, ausdrücklich als Prognose und nicht
+    gesichert gekennzeichnet. Damit ist sie kein behaupteter Fakt ohne Quelle, sondern
+    ein modellhafter Hinweis, sodass kein Handlungsbedarf besteht. [KI-Autopilot (groq);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d
+  folgeentscheidung: true
+- slug: 2026-12-18-finanzielle-freiheit
+  befund_ursprung_slug: 2026-12-18-finanzielle-freiheit
+  befund_id: 5dab0adb04685e8f7322
+  befund_fassung: b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0
+  geprueft_fassung: 60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17
+  typ: luecke
+  beanstandung: Keine Angabe aktueller Tagesgeldzinsen, obwohl Basiszinssatz 2,02 %
+    bekannt ist
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel weist ausdrücklich darauf hin, dass aktuelle
+    Tagesgeldzinsen nicht angegeben werden und die Aussage über mögliche zukünftige
+    Konditionen ist als Prognose gekennzeichnet. Es wird kein falscher Fakt zu den
+    Zinssätzen präsentiert, daher liegt kein zu korrigierender Befund vor. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d
+  folgeentscheidung: true
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: 3fd64026f55df4965cc9
+  befund_fassung: 642b9c10402cf78f89248e84ec2316b63ac7518839287516788f1425cdda3ba8
+  geprueft_fassung: 85df7c7cf017a7ade37b8b20440a086813b63622c6b909117d7648b4bd4ccf33
+  typ: luecke
+  beanstandung: Die Angabe, dass ein Grad weniger Raumtemperatur rund 6 % Heizenergie
+    einspart, fehlt eine Quellenangabe.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-25 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: da0ce3f3721535ae725477c0029534767a253cce27afb0bd2a2903fe6589be68
+  folgeentscheidung: true
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: 1b56378df8e0324814ad
+  befund_fassung: 50df966048c2443d21f242878bf2dcfc3c7b3689d3ddbb8ec8eca147ce5f84cd
+  geprueft_fassung: 85df7c7cf017a7ade37b8b20440a086813b63622c6b909117d7648b4bd4ccf33
+  typ: luecke
+  beanstandung: Keine Quelle belegt, dass ein Grad weniger Raumtemperatur rund 6 %
+    Heizenergie spart.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-25 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: da0ce3f3721535ae725477c0029534767a253cce27afb0bd2a2903fe6589be68
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 58f03a64adaaf8125959
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: praezision
+  beanstandung: Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die
+    Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich
+    +0,4 % und damit deutlich unter der allgemeinen Inflation.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-25 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: a7f5f01ef15a38839a0d
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: praezision
+  beanstandung: Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt
+    nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten
+    im Vergleich zum Vorjahr massiv verteuern kann.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-25 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: bcc2bdf06220d5097133
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: luecke
+  beanstandung: Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle
+    Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate
+    im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr
+    fehlt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-25 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 0d3a66e46cf1582223b3
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: luecke
+  beanstandung: Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-25 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 1b5e7d775f46dd8c289b
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: luecke
+  beanstandung: Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere
+    hundert Euro ausgibt
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-25 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 762d9fca4959597198f7
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: praezision
+  beanstandung: Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember
+    ohne Datenbasis
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-25 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: 9699ad0b7d870208a4bb
+  befund_fassung: edf3cb703cd7753f4fc701e40ef9910a08ef63cbfb675838b0c30348ec9fc5d6
+  geprueft_fassung: fad7fef6fa108b49de522a75b314cf9cab022ca69d84bba4690fbcab7052dcf8
+  typ: luecke
+  beanstandung: Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr
+    an reinen Heizkosten
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-26'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-25 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: ab8086e7db89222e8b491a8ce286df18b1b68834812b991f81baa4709f434817
+  folgeentscheidung: true
