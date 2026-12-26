@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T11:39:15Z",
-  "modus": "live",
-  "commit": "a06e7929593f198aa9c4ac1c10a66893954c1bef",
+  "generated_at": "2026-12-26T14:18:17Z",
+  "modus": "kandidaten",
+  "commit": "4d29652d3f615d41629d8cad2b8ccdfa4086b9ac",
   "kapazitaet": {
     "stichtag": "2026-12-26",
     "basis": "2026-12-26",
@@ -16,12 +16,12 @@
       "frist": "2026-12-27",
       "restlaufzeit": 1
     },
-    "budget": 22,
+    "budget": 23,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 22.0,
+    "kapazitaet_je_tag": 23.0,
     "bedarf_je_tag": 4.4,
     "bedarf_je_woche": 30.8,
-    "deckung_prozent": 500.0,
+    "deckung_prozent": 522.7,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -164,8 +164,8 @@
       "seiten": 0,
       "rueckstand_verletzungen": 13
     },
-    "sockel": 22,
-    "empfohlenes_budget": 22,
+    "sockel": 23,
+    "empfohlenes_budget": 23,
     "empfehlung_erreicht": true,
     "hartes_limit": 30,
     "spitze_geprueft": 54
@@ -702,7 +702,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "ef43e6d6743b64626df88f6e0234689063f9954533b4040f5d3a9095eace4acb",
+      "sha256": "e895cfb5fe02f3f6a78504bb10c73cd7e576f2bf31b6c37b519fdad70f3e42c2",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -716,7 +716,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1867,7 +1867,7 @@
       ]
     },
     "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": {
-      "sha256": "530f281563eac05a4502e20d9dc8f12af2912bdfba5e525403eba4810eb4009b",
+      "sha256": "fe0cf5a5897a020859d0d7680661d37358a89534e59e5ab8fa5e272608c5c69e",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1881,7 +1881,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2395,7 +2395,7 @@
       ]
     },
     "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": {
-      "sha256": "20c139a220c59607d83bf0f8d9075e46495e018453a8166cf43a7bfb70f774b8",
+      "sha256": "53413daf40203cc8ccb1ed080ef539678c70ac29b6f379816d7181d720825021",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2499,7 +2499,7 @@
       "checks": []
     },
     "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen": {
-      "sha256": "527bc7a3d44fec6ba034dfd8a88d19be79dfca03936277bbde0537b14a9de903",
+      "sha256": "b0779f92d82ee0a15d250c5d1987227c1e607fb438d33d363494c8c2e458074d",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2513,7 +2513,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober": {
