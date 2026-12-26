@@ -10,7 +10,7 @@
       "cve": "CVE-2026-137940",
       "titel": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
       "betroffen": "<= 13.0.0",
-      "fix_in_freigabe": null,
+      "fix_in_freigabe": "13.0.1",
       "veroeffentlicht": "2026-12-22"
     },
     {
@@ -18,7 +18,7 @@
       "cve": null,
       "titel": "Duplicate Advisory: SIGFPE in ImageMath division and modulo on a mode-I image",
       "betroffen": "<= 13.0.0",
-      "fix_in_freigabe": null,
+      "fix_in_freigabe": "13.0.1",
       "veroeffentlicht": "2026-11-27"
     }
   ],
@@ -37,9 +37,11 @@
       "3c2bd45f61 (23.12.2026, add/sub/mul mit Bereichsprüfung)",
       "adca491ca5 (23.12.2026, Operationen ohne ungenutzten Typ)"
     ],
-    "fix_in_freigabe": null,
-    "fix_in_freigabe_grund": "Am 26.12.2026 meldet der Advisory-Feed fuer beide Kennungen `first_patched_version: null`, und 13.0.0 (16.10.2026) ist die neueste PyPI-Freigabe. Solange das so ist, kann kein Pin den Alert schliessen - die Haertung traegt. Sobald eine Freigabe die Commits enthaelt, hier UND in `advisories[].fix_in_freigabe` dieselbe Version eintragen; die Wache (P3/P5) verlangt dann den Pin-Wechsel.",
-    "quelle": "https://github.com/python-pillow/Pillow/pull/10641"
+    "fix_in_freigabe": "13.0.1",
+    "fix_in_freigabe_grund": "Patchwerk-Build an Upstream-Basis 3c2bd45f61e9922da2f19195181c4e1ae404d25a: Version 13.0.1, SIGFPE per Eichprobe bewiesen, Wheel als GitHub-Release-Asset ausgeliefert und hash-gepinnt (A2).",
+    "quelle": "https://github.com/python-pillow/Pillow/pull/10641",
+    "fix_in_freigabe_asset": "https://github.com/frank-hartung/franksfinanzcheck-blog/releases/download/pillow-13.0.1/pillow-13.0.1-cp312-cp312-linux_x86_64.whl",
+    "fix_in_freigabe_sha256": "404313c0d12966c833e29b65233b18d81927f86913f96f5458ad4516c6f88bc2"
   },
   "haertung": "scripts/pillow_haertung.py",
   "wache": "scripts/pillow_wache.py",
@@ -63,5 +65,12 @@
     "regel": "P6-RUECKBAU",
     "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md"
   },
-  "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md"
+  "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md",
+  "patchwerk": {
+    "version": "13.0.1",
+    "quell_commit": "3c2bd45f61e9922da2f19195181c4e1ae404d25a",
+    "sha256": "404313c0d12966c833e29b65233b18d81927f86913f96f5458ad4516c6f88bc2",
+    "asset": "https://github.com/frank-hartung/franksfinanzcheck-blog/releases/download/pillow-13.0.1/pillow-13.0.1-cp312-cp312-linux_x86_64.whl",
+    "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md"
+  }
 }
