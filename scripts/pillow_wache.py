@@ -355,7 +355,12 @@ def _version(text: str) -> tuple[int, int, int] | None:
 
 
 def pin_lesen(root: Path = ROOT) -> str | None:
-    """Der ausgelieferte Pin aus `requirements-ci.txt` (hashgesperrte Quelle)."""
+    """Der ausgelieferte Pin aus `requirements-ci.txt` (hashgesperrte Quelle).
+
+    URL-Pins (`pillow==X.Y.Z @ https://…`) tragen die Version vor dem
+    `@`; die URL ist der Herkunft, nicht der Fassung. Das Patchwerk-Wheel
+    wird so ausgeliefert (Regel A2: hash-gepinnt, aber per URL bezogen).
+    """
     pfad = root / REQUIREMENTS_REL
     try:
         text = pfad.read_text(encoding="utf-8")
@@ -363,7 +368,10 @@ def pin_lesen(root: Path = ROOT) -> str | None:
         return None
     for zeile in text.splitlines():
         if zeile.startswith("pillow=="):
-            return zeile.split("\\")[0].strip().split("==", 1)[1].strip()
+            version = zeile.split("\\")[0].strip().split("==", 1)[1].strip()
+            if " @ " in version:
+                version = version.split(" @ ", 1)[0].strip()
+            return version
     return None
 
 
@@ -1038,6 +1046,17 @@ def selbsttest() -> int:
                    " | ".join(f.kurz() for f in echt.funde)[:300])
             pruefe("G7 der Bestand hat einen Pin gelesen", echt.pin == pin_lesen(ROOT),
                    f"{echt.pin} vs {pin_lesen(ROOT)}")
+
+        # URL-Pins (Patchwerk-Wheel) tragen die Version vor dem `@` –
+        # die URL ist die Herkunft, nicht die Fassung. pin_lesen muss
+        # diese Form lesen, sonst wäre der Patchwerk-Pin ein Befund.
+        url_baum = baue(files={"scripts/bild.py": _MUSTER_HAERTUNG},
+                       vertrag=_standard_vertrag(),
+                       pin="13.0.1 @ https://x/y.whl")
+        pruefe("G8 URL-Pin liefert die Version (Patchwerk-Wheel)",
+               pin_lesen(url_baum) == "13.0.1", f"{pin_lesen(url_baum)}")
+        pruefe("G8b URL-Pin ist keine fehlende Version",
+               _version(pin_lesen(url_baum) or "") == (13, 0, 1))
     finally:
         for pfad in baeume:
             shutil.rmtree(pfad, ignore_errors=True)
