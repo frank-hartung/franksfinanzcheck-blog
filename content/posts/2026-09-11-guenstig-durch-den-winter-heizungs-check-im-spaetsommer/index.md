@@ -34,21 +34,9 @@ faktencheck: 2026-12-02
 ---
 
 
+Ein Heizkörper bleibt kalt, ein anderer gluckert. Bei einem Probelauf vor dem ersten Frost bleibt Zeit, solche Beobachtungen an den zuständigen Fachbetrieb oder die Hausverwaltung weiterzugeben.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-Heizungs-Check im Check: Ein Heizkörper bleibt kalt, ein anderer gluckert. Bei einem Probelauf vor dem ersten Frost bleibt Zeit, solche Beobachtungen an den zuständigen Fachbetrieb oder die Hausverwaltung weiterzugeben.
+Ein Heizungs-Check vor dem ersten Frost kostet einen Termin und zeigt, ob Pumpe, Druck und Entlüftung in Ordnung sind.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
@@ -67,15 +55,11 @@ Ein sauberer Check spart Zeit. Er ersetzt keine Wartung.
 
 Mieter dokumentieren Mängel und melden sie. Eigentümer sammeln Daten für den Fachbetrieb.
 
-
 ### Prüfe in drei Schritten
 
 Erstens: Beobachte die Wärme beim normalen Probelauf. Zweitens: Notiere Raum, Problem und Datum. Drittens: Ändere nur eine Einstellung und prüfe später erneut. Ein Foto von Manometer und Zähler hilft beim Vergleich. Es ersetzt aber keine Fachdiagnose.
 
 Bei 18.000 kWh im Jahr macht schon ein Cent Preisunterschied rund 180 € im Jahr aus; das ist ein Modellwert. Darum gehören Technik-Check und Tarif-Check zusammen – aber nicht in denselben Handgriff.
-
-
-
 
 ---
 

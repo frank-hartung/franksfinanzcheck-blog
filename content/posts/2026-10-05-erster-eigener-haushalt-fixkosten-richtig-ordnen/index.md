@@ -63,9 +63,7 @@ Genau daran scheitern die meisten Anfänge, nicht an großen Summen. Es fehlt ei
 
 ## Die ersten vier Wochen entscheiden über das Jahr
 
-
-Darum geht es hier konkret: erster eigener Haushalt.
-
+Beim Stichwort erster eigener Haushalt denken die meisten an Möbel, doch die Fixkosten entscheiden später über den Spielraum. Ein erster eigener Haushalt zeigt seine wahren Kosten erst nach zwei Monaten, deshalb gehört ein Puffer für Nachzahlungen dazu.
 
 In den ersten Wochen entstehen die Verträge, die dich lange begleiten: Energielieferung, [Internet](../../posts/2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed/), Konto, Müllgebühren, Mitgliedschaften. Jeder einzelne Vertrag wird später zur Gewohnheit. Gewohnheiten prüft niemand mehr.
 
@@ -197,9 +195,6 @@ Für gemeinsame Kosten ist ein separates Konto mit festen Beiträgen die klarste
 **Faustregel:** Melde Verträge für Miete, Strom und Internet in den ersten vier Wochen nach dem Einzug in deinem Namen an – was nicht auf dich läuft, kann dich später teuer zu stehen kommen.
 
 **Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Notiere bei der Wohnungsübergabe, welche Verträge du selbst abschließen musst. Was im Elternhaus in einer Rechnung steckte, kann im eigenen Haushalt getrennt fällig werden.
-
-
-Genau das ist der Hebel: erster eigener Haushalt.
 
 ## Häufige Fragen
 

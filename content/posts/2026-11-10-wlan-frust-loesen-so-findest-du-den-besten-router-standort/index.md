@@ -43,10 +43,9 @@ kurzantwort: "Stelle den Router möglichst zentral und frei auf, statt ihn im Sc
 ---
 
 
+Stell dir vor, du sitzt abends auf dem Sofa. Du möchtest deine Lieblingsserie streamen. Doch das Bild stockt plötzlich. Der Ladekreis dreht sich endlos auf dem Bildschirm.
 
-
-
-Router Standort im Check: Stell dir vor, du sitzt abends auf dem Sofa. Du möchtest deine Lieblingsserie streamen. Doch das Bild stockt plötzlich. Der Ladekreis dreht sich endlos auf dem Bildschirm.
+Der Router Standort entscheidet über die halbe Reichweite: frei stehend, mittig in der Wohnung, nicht im Schrank und nicht auf dem Boden.
 
 Das nervt gewaltig. Oft suchen wir den Fehler zuerst beim Anbieter. Wir schimpfen auf die Leitung oder das schlechte Wetter. Doch meist liegt das Problem direkt in deiner Wohnung.
 

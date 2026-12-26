@@ -42,7 +42,9 @@ quellen:
     herausgeber: "Bundesnetzagentur"
 ---
 
-Heizung Wartung im Check: Der erste kühle Abend im August oder September kommt oft überraschend. Gestern saßt du noch bei Hitze auf dem Balkon. Heute spürst du einen klammen Luftzug in der Wohnung. Du denkst über den ersten Griff zum Thermostat nach.
+Der erste kühle Abend im August oder September kommt oft überraschend. Gestern saßt du noch bei Hitze auf dem Balkon. Heute spürst du einen klammen Luftzug in der Wohnung. Du denkst über den ersten Griff zum Thermostat nach.
+
+Heizung Wartung gehört in den Spätsommer, weil dann Termine frei sind und der Fachbetrieb die Anlage in Ruhe prüfen kann.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
@@ -116,10 +118,7 @@ Es lohnt sich, Wartungsverträge zu prüfen. Manche Fachbetriebe bieten Pauschal
 
 Achte darauf, was im Vertrag enthalten ist. Eine reine Sichtprüfung reicht nicht aus. Der Fachmann sollte die Abgaswerte messen und den Brenner reinigen. Das sorgt für die nötige Effizienz, um deine **[Gaskosten senken](../../posts/2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten/)** zu können.
 
-
-
 > 💶 **Spar-Tipp zwischendurch:** faire Konditionen gibt es online in Minuten: [**Jetzt Pauschalreisen vergleichen**](/go/reisen/)
-
 
 ## Welche Fehler kosten dich im Winter richtig Geld?
 

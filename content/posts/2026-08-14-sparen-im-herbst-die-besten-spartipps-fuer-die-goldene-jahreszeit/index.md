@@ -35,7 +35,9 @@ quellen:
 faktencheck: 2026-11-29
 ---
 
-Sparen im Herbst im Check: Wenn die Heizperiode beginnt, ändern sich manche Ausgaben sofort. Andere, etwa der Versicherungsbeitrag, werden erst später im Jahr fällig. Trenne beides in deiner Planung.
+Wenn die Heizperiode beginnt, ändern sich manche Ausgaben sofort. Andere, etwa der Versicherungsbeitrag, werden erst später im Jahr fällig. Trenne beides in deiner Planung.
+
+Sparen im Herbst heißt vor allem, Zahlungsrhythmen zu prüfen, bevor die Heizperiode die Abschläge nach oben zieht.
 
 Beginne mit der Police: Welches Versicherungsjahr und welche Kündigungsfrist sind dort vereinbart?
 
