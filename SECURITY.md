@@ -233,3 +233,38 @@ u. a. der Dauervertrag „der Bestand hat keine Struktur-Fehler“). CI:
 `.github/workflows/sicherheits-wache.yml`, Job **Abhängigkeiten (Pins offline ·
 Audit online)** – offline bei jedem Push, online im Tageslauf.
 Beweisführung: `ABHAENGIGKEITS-SICHERHEIT-PREMIUM-2026-10-24.md`.
+
+## Pillow ImageMath: Hardware-Trap bei `INT32_MIN / -1` (CVE-2026-137940, 25.12.2026)
+
+Pillow ≤ 13.0.0 schützt die Ganzzahl-Makros `DIV_I`/`MOD_I` in `src/_imagingmath.c`
+nur gegen den Divisor `0`. Bei `INT32_MIN / -1` und `INT32_MIN % -1` läuft die
+Division in einen 32-Bit-Überlauf; die CPU bricht mit `#DE` ab, unter Linux/BSD als
+`SIGFPE` sichtbar – ein harter Prozessabbruch, den kein `try/except` fängt
+(CWE-190, GHSA-rr9w-vmjp-9cg9, CVSS 5.7). Ein Mode-`I`-Bild mit `INT32_MIN`-Pixel ist
+aus einer präparierten TIFF dekodierbar. Fix: Pillow ≥ 13.1.0 (PR #10641).
+
+**Stand dieses Bestands:** `pillow==13.0.0` ist gepinnt (`requirements-ci.in` /
+`requirements-ci.txt`) – die verwundbare Version ist also vorhanden, am Pin selbst
+markiert. Ausnutzbar ist das nur über `ImageMath` mit Integer-Division/-Modulo gegen
+einen `-1`-Operanden; der Eigenbau ruft `ImageMath` an keiner Stelle auf
+(AST-Scan der Wache: 0 Kandidaten; PIL-Nutzung beschränkt sich auf
+`Image`/`ImageDraw` in `scripts/bake_brand.py` und
+`scripts/ki_cover_render_audit.py`). Über die eigenen Code-Pfade ist der Blog damit
+nicht angreifbar; die Ausnahme bleibt bis zum Pin-Heben offen nachgemessen – kein
+Dismiss ohne Messung.
+
+**Zwischenschutz und Wache:** `safe_imagemath()` in
+`scripts/imagemat_int32_min_guard.py` macht Mode-`I`-Operanden vor dem C-Pfad
+trap-sicher (Strategien `float`/`clamp`). Dieselbe Wache erkennt verwundbare Builds
+über die Version **und** eine Live-SIGFPE-Probe im Kindprozess:
+`npm run pillow:audit` (Bericht), `npm run pillow:audit:json` (Maschinenform),
+`--strict` als CI-Gate. Der Guard-Selbsttest läuft in der Kette
+`npm run test:sicherheit` mit; der Regressionvertrag
+`scripts/tests/test_imagemath_int32_min_security.py` (21 Tests) ist über
+`npm run test:pillow` erreichbar. Beweisführung:
+`PILLOW-IMAGEMATH-89-SIGFPE-DAUERHEILUNG-PREMIUM-2026-12-25.md`.
+
+**Dauerheilung:** Sobald 13.1.0 auf PyPI steht (laut Advisory um den 02.01.2027;
+zum Stichtag nicht veröffentlicht), den Pin in `requirements-ci.in` **und**
+`requirements-ci.txt` gemeinsam auf `pillow==13.1.0` heben, die Hashes neu erzeugen
+und `npm run pillow:audit` auf „gepatcht“ nachmessen.

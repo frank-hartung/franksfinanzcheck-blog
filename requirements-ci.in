@@ -17,6 +17,12 @@ brotli==1.2.1
 cryptography==50.0.2
 feedparser==6.0.14
 fonttools==4.69.1
+#  WARNUNG CVE-2026-137940 (25.12.2026): Pillow <= 13.0.0 loest bei
+#  ImageMath-Integerdivision/-modulo mit INT32_MIN / -1 einen Hardware-
+#  Trap (SIGFPE) aus. Fix erst ab 13.1.0 (zum Stichtag noch nicht auf PyPI).
+#  Der Eigenbau nutzt ImageMath nicht (Wache: scripts/imagemat_int32_min_guard.py,
+#  npm run pillow:audit). Beim Upstream-Release sofort auf pillow==13.1.0
+#  heben und die Hashes in requirements-ci.txt neu erzeugen.
 pillow==13.0.0
 pillow-avif-plugin==1.6.0
 pypdf==7.3.0
