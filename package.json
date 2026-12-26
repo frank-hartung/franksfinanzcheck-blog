@@ -393,7 +393,7 @@
     "@sparticuz/chromium": "153.0.0",
     "axe-core": "4.14.1",
     "jsdom": "^31.0.1",
-    "lighthouse": "13.7.0"
+    "lighthouse": "13.8.0"
   },
   "dependencies": {
     "pagefind": "1.6.0"
