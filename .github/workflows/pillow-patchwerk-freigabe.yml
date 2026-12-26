@@ -58,6 +58,19 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Pillow-Build-Abhängigkeiten installieren (Quell-Compile)
+        # Der Patchwerk-Bau kompiliert Pillow aus dem Quellcode (die Upstream-
+        # Fixes liegen nur in src/_imagingmath.c). Die CI nutzt sonst
+        # vorgefertigte cp312-Wheels und hat daher die C-Build-Abhängigkeiten
+        # nicht installiert – ohne diese Schicht scheitert der Compile an
+        # `RequiredDependencyException: zlib` (fail-closed, wie es sein soll).
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            zlib1g-dev libjpeg-dev libpng-dev libtiff-dev \
+            libfreetype6-dev libraqm-dev libwebp-dev \
+            liblcms2-dev libopenjp2-7-dev
+
       - name: Werkzeug-Selbsttest (Logik, ohne C-Compiler)
         run: python3 scripts/pillow_patchwerk.py --selftest
 
