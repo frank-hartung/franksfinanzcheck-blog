@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet",
   "titel": "DSL wechseln ohne Ausfall: So sparst du beim Internet",
-  "erzeugt": "2026-12-18 11:08 UTC",
+  "erzeugt": "2026-12-21 10:22 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 4 Tagen (Intervall 45 Tage)",
-    "alter_tage": 4,
+    "grund": "frisch geprüft vor 3 Tagen (Intervall 45 Tage)",
+    "alter_tage": 3,
     "intervall": 45,
-    "frist": "2027-01-28",
-    "restlaufzeit": 41
+    "frist": "2027-02-01",
+    "restlaufzeit": 42
   },
   "geo": {
     "punkte": 5,
@@ -35,69 +35,36 @@
       "datum": "",
       "quelle": "bundesnetzagentur.de",
       "kanal": "web",
-      "auszug": "*   [Breitbandversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)\n        *   [Kupfer-Glas-Migration](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)\n        *   [Funk und Frequenzen](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)\n        *   [Nummerierung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/start.html)\n        *   [Unternehmenspflichten](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/start.html)\n        *   [Technik und Produktsicherheit](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/start.html)\n        *   [Öffentliche Sicherheit](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/start.html)\n        *   [Grundversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Grundversorgung/start.html)\n\n1.   [Homepage](https://www.bundesnetzagentur.de/DE/Home/home_node.html \"Zur Startseite\")\n2.   [Fachthemen](https://www.bundesnetzagentur.de/DE/Themen/start.html \"Themen\")\n3.   [UntermenuOeffnen](javascript:void(0))[Energie](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html \"Energie\")**Telekom­munikation**[Digitales](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/start.html \"Alle Fachthemen rund um Digitales\")[Post](https://www.bundesnetzagentur.de/DE/Fachthemen/Post/start.html \"Post\")[Eisenbahnen](https://www.bundesnetzagentur.de/DE/Fachthemen/Eisenbahnen/start.html \"Eisenbahnen\")[BNetzA Data Hub](https://www.bundesnetzagentur.de/DE/Fachthemen/DataHub/start.html \"BNetzA Data Hub\")[Beschlusskammern](https://www.bundesnetzagentur.de/DE/Beschlusskammer",
+      "auszug": "## Aktuelles\n[Stellungnahmen und Interessensbekundungen zur Anhörung](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Vorhaben/start.html \"Anhörung Vergleichsinstrumente\") hinsichtlich unabhängiger Vergleichsinstrumente im Telekommunikations- und Energiesektor\n[ Breitbandversorgung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)\n[ Kupfer-Glas-Migration ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)\n[ Funk und Frequenzen ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)\n[ Nummerierung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/start.html)\n[ Unternehmenspflichten ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/start.html)\n[ Technik und Produktsicherheit ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/start.html)\n[ Öffentliche Sicherheit ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/start.html)\n[ Grundversorgung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Grundversorgung/start.html)\n[ Resilienz der Netze ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Resilienz/start.html)\n[ Beschlusskammern  ](https://www.bundesnetzagentur.de/DE/Beschlusskammern/0_Main/Beschlusskammern%20Telekommunikation.html)\n[ Marktdaten ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Marktdaten/start.html)\n[ Marktregulierung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Marktregulierung/start.html)\n### Aktuelle Veröffentlichungen\n[Jahresbericht Telekommunikation 2025 (PDF / 3 MB) ](https:",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Bundesnetzagentur",
       "rang": 1,
       "zitierbar": true
-    },
-    {
-      "titel": "heise+ | E-Auto als Stromspeicher: Ein Blick auf Wallboxen für V2G und V2H",
-      "url": "https://www.heise.de/ratgeber/E-Auto-als-Stromspeicher-Ein-Blick-auf-Wallboxen-fuer-V2G-und-V2H-11488335.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "datum": "2026-12-18T10:30",
-      "quelle": "heise online",
-      "kanal": "rss",
-      "auszug": "Neue Vorgaben ab 2027, AC oder DC und erste V2G-Tarife: Wir erklären, welche Wallbox zu welchem E-Auto passt und welche Einschränkungen weiterhin bestehen.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "heise online",
-      "rang": 3,
-      "zitierbar": true
-    },
-    {
-      "titel": "Mobilfunk: Bundesnetzagentur will 5G-Auktion nicht wiederholen",
-      "url": "https://www.heise.de/news/5G-Auktion-Bundesnetzagentur-legt-Entwurf-fuer-rechtskonforme-Vergabe-vor-11565078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "datum": "2026-12-17T18:16",
-      "quelle": "heise online",
-      "kanal": "rss",
-      "auszug": "Wegen Mauscheleien waren die Vergaberegeln der 5G-Auktion von 2019 rechtswidrig. Nun legt die Bundesnetzagentur einen Entwurf vor, wie sie das heilen will.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "heise online",
-      "rang": 3,
-      "zitierbar": true
-    },
-    {
-      "titel": "Vollausbaurecht kommt: Was die TKG-Änderung für Mieter und Netzbetreiber bringt",
-      "url": "https://www.heise.de/meinung/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11565853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "datum": "2026-12-17T15:58",
-      "quelle": "heise online",
-      "kanal": "rss",
-      "auszug": "Der Bundestag hat die TKG-Novelle beschlossen, der Glasfaserausbau könnte nun schneller werden. Richtig so, meint Falk Steiner – doch die Gretchenfrage bleibt.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "heise online",
-      "rang": 3,
-      "zitierbar": false
-    },
-    {
-      "titel": "Bundestag beschließt TKG-Novelle: Vorrang für Funkmasten, Bahn und Glasfaser",
-      "url": "https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "datum": "2026-12-17T14:33",
-      "quelle": "heise online",
-      "kanal": "rss",
-      "auszug": "Das Parlament schärft den TKG-Entwurf nach: Es pocht auf die Kupfer-Glas-Migration, vorrangigen Strom für Funkmasten, Bahn-Pflichten und ein Ausbau-Dashboard.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "heise online",
-      "rang": 3,
-      "zitierbar": false
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Der Artikel nennt allgemeine gesetzliche Regelungen, lässt aber die spezifischen 'Unternehmenspflichten' unerwähnt, die laut Bundesnetzagentur den verbindlichen Rahmen für Anbieter bilden.",
+      "stelle": "Durch gesetzliche Regelungen, die von der Bundesnetzagentur überwacht werden, ist die Versorgungssicherheit beim Internet anbieterwechsel nicht immer garantiert; das ist ein Ziel.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Rufnummernmitnahme ist regulatorisch im Fachbereich 'Nummerierung' verankert, was für die Durchsetzung von Verbraucherrechten gegenüber den Anbietern relevant ist.",
+      "stelle": "Das gilt besonders bei einer Rufnummernmitnahme. Hier greifen die Prozesse noch enger ineinander.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der technologische Wechsel von DSL zu Glasfaser unterliegt dem spezifischen regulatorischen Prozess der 'Kupfer-Glas-Migration', der im Ratgeber für Wechsler nicht adressiert wird.",
+      "stelle": "Glasfaser ist die Zukunftstechnik. Du erhältst die stabilsten Leitungen und symmetrische Geschwindigkeiten. DSL ist ein bewährter Standard über die Telefonleitung; das ist ein Beispiel.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    }
+  ],
   "fehler": [],
-  "fassung_sha256": "4995be1b559fb410c56c77db5e11e68a820ee8ba8936ef3dfcdc07ee72ea3a0e",
-  "text_sha256": "527946525361c23484ec618825e434fe670b09c5865259331309e6f3342eaf6b",
-  "fachpruefung": "Fehler: gemini/gemini-3-flash-preview: HTTP 429; groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: ungültiges Antwortformat"
+  "fassung_sha256": "34733cf922683673fc87ec7a0765ac4bcb40f88a6d309dcdcd47ec028fc1f570",
+  "text_sha256": "542486853e1da96533534d91ce9293193afed03872dce7a1f636c0b971f7200f",
+  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

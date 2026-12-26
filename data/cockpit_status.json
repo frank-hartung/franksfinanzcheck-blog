@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-20T23:21:49Z",
+  "generated": "2026-12-25T23:52:00Z",
   "overall": "rot",
   "buckets": {
     "Content-Pipeline": {
       "level": "rot",
       "lines": [
         "1 Prüfpunkt(e) auffällig (lesbarkeit) · Artikel-Reserve knapp: 0/6 bereit – Nachschub nötig",
-        "lesbarkeit: 2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen/index.md – Flesch 51.5 < Floor 60; 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet/index.md – Flesc…",
+        "lesbarkeit: 2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub/index.md (Entwurf) – Flesch 49.1 < Publish-Schwelle 60; 2026-12-16-etf-sparplan-fuer-einsteiger-so…",
         "Artikel-Reserve knapp: 0/6 bereit – Nachschub nötig"
       ],
       "sources": [
@@ -55,7 +55,7 @@
       "lines": [
         "1/10 Kanäle live (Mastodon)",
         "9 im Standby ohne Zugangsdaten (Bluesky, LinkedIn, X (Twitter), Threads, Facebook (Seite), Instagram, Pinterest, Telegram (Kanal), Reddit) – docs/RUNBUCH-SOCIAL-SECRETS.md",
-        "letzter erfolgreicher Post vor 0.1 Tag(en)"
+        "letzter erfolgreicher Post vor 0.2 Tag(en)"
       ],
       "sources": [
         "data/social/state.yaml",
@@ -68,12 +68,24 @@
       "level": "rot",
       "lines": [
         "noch kein echter Listenversand protokolliert (nur Tests/Bestätigungen)",
-        "5 Artikel in der Warteschlange, ältester 49 Tag(e) alt"
+        "5 Artikel in der Warteschlange, ältester 54 Tag(e) alt"
       ],
       "sources": [
         "data/newsletter_journal.jsonl",
         "data/newsletter_state.json",
         "data/newsletter_kadenz.json"
+      ]
+    },
+    "Sitzungen & Key Results": {
+      "level": "gruen",
+      "lines": [
+        "letzte Sitzung 2026-12-21 (vor 4 Tag(e)) · 1 Sitzung(en) in 30 Tagen: 2 PRs geprüft, 4 Meldungen geschlossen, 2 Heilungen, 1 offene Restpunkt(e)",
+        "letzter Eintrag: CI-Reparatur, Ponytail-Zuordnung und Restpunkt-Schluss",
+        "Laufzeiten: #1645 (gate 14.9 min); #1660 (gate 9.4 min, regression 41.8 min)",
+        "1 offene Restpunkt(e): pull_request_target-Policy für Public-Repos erlauben (Operator, Web-UI unter Settings → Actions) – bis dahin liefert der tägliche Nachlauf (04:40 UTC)"
+      ],
+      "sources": [
+        "data/sitzungs_kennzahlen.yaml"
       ]
     }
   }

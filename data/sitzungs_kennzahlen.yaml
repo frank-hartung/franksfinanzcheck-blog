@@ -1,0 +1,47 @@
+# ============================================================
+#  SITZUNGS-KENNZAHLEN (Operator-Session-Key-Results)
+#  ------------------------------------------------------------
+#  WAS: Messbare Ergebnisse je Operator-Sitzung – geprüfte PRs,
+#        geschlossene Meldungen, Heilungen, Laufzeiten, offene
+#        Restpunkte, plus Belege (ergebnisse/quellen).
+#  WER PFLEGT: die Sitzung selbst, am Ende der Arbeit (Anhängen,
+#        nie umschreiben – die Liste ist ein Journal).
+#  WER PRÜFT (Pflege-/Prüfpfad):
+#        - Schema + Bestandsdatei: scripts/tests/test_cockpit.py
+#          (TestSitzungsKennzahlen – friert Pflichtfelder ein)
+#        - Spiegelung: scripts/cockpit.py, Bereich
+#          „Sitzungen & Key Results“ in COCKPIT.md / data/cockpit_status.json
+#        - Lesbarkeit: python3 scripts/cockpit.py --print
+#  REGELN: datum (ISO), id eindeutig, kennzahlen ganzzahlig,
+#          quellen nie leer. Ungültige Einträge fallen beim
+#          Spiegeln still auf ⚪ „keine Daten“ (Fail-safe), der
+#          Test schlägt aber Alarm.
+# ============================================================
+version: 1
+sitzungen:
+  - id: "2026-12-21-ci-und-restpunkte"
+    datum: "2026-12-21"
+    titel: "CI-Reparatur, Ponytail-Zuordnung und Restpunkt-Schluss"
+    kennzahlen:
+      gepruefte_prs: 2
+      geschlossene_meldungen: 4
+      heilungen: 2
+      checks_gruen: 24
+      laufzeiten_min:
+        - pr: 1645
+          gate: 14.9
+        - pr: 1660
+          gate: 9.4
+          regression: 41.8
+    ergebnisse:
+      - "PR #1645 (12 Checks grün, Squash bfe36c3b3): ponytail statt Ausschluss dem Kanal Werkzeuge/Website zugeordnet"
+      - "PR #1660 (12 Checks grün, Squash 1d4205a1d): github_issue modus schliessen + stiller-kanal Schritt 4 – D2-Abschluss läuft künftig durch die Wachkette"
+      - "Meldung #1554 (Kanal Mastodon still) mit Abschlussvermerk geschlossen; L9-Fehlalarm503020 seit12.10.2026 behoben, Kanal postet planmäßig"
+      - "#1641, #1642, #1648 über die Wach-Automatik geschlossen (kein Hand-Abschluss)"
+    offen:
+      - "pull_request_target-Policy für Public-Repos erlauben (Operator, Web-UI unter Settings → Actions) – bis dahin liefert der tägliche Nachlauf (04:40 UTC) die Abschlussvermerke, der Sofort-Lauf bleibt gesperrt"
+    quellen:
+      - "PR #1645"
+      - "PR #1660"
+      - "Meldung #1554"
+      - "docs/ANLEITUNG-COCKPIT.md"

@@ -40,8 +40,10 @@
 #    python3 scripts/cwv_feld_wache.py --fixture antwort.json --datum 2026-10-26
 #    python3 scripts/cwv_feld_wache.py --selftest      # ohne Netz, ohne Schreiben
 #
-#  Exit: 0 = kein Feldbefund (auch: keine Daten) · 1 = Befund (POOR)
-#        2 = Störung (Netz, API, kein Ziel messbar)
+#  Exit: 0 = Felddaten bewertet, kein POOR-Befund
+#        1 = Felddaten-Befund (POOR)
+#        2 = Messweg/API gestört oder kein Ziel abrufbar
+#        3 = Abrufe erfolgreich, CrUX-Abdeckung fehlt (UNGEPRUEFT, keine Störung)
 #
 #  DREI HÄRTUNGEN AUS DEM WOCHENLAUF 41456548199 (04.11.2026, #1026)
 #  ---------------------------------------------------------------
@@ -198,15 +200,18 @@ def bewerte_seite(antwort: dict) -> dict:
 
 
 def gesamturteil(seiten: list[dict]) -> tuple[str, int]:
-    """Gesamturteil + Anzahl geprüfter Seiten (ohne Felddaten)."""
+    """Urteil + geprüfte Seiten; unbekannte Abdeckung darf kein Grün erzeugen."""
     geprueft = [s for s in seiten if s["urteil"] != "UNGEPRUEFT"]
     if not seiten:
         return "STOERUNG", 0
     if not geprueft:
-        # Keine einzige Seite mit Felddaten: Das ist keine Gesundmeldung,
-        # die Messung selbst steht infrage (falsche Domain, API-Wechsel).
-        return "STOERUNG", 0
+        return "UNGEPRUEFT", 0
     schlechtestes = max((s["urteil"] for s in geprueft), key=lambda u: RANG.get(u, 3))
+    # Ein gemessener POOR-Befund bleibt verbindlich, auch wenn weitere Ziele
+    # unbekannt sind. Ohne POOR ist eine unvollständige Abdeckung ausdrücklich
+    # UNGEPRUEFT – kein Gesamturteil darf aus der Teilmenge Grün ableiten.
+    if schlechtestes != "SCHLECHT" and len(geprueft) != len(seiten):
+        return "UNGEPRUEFT", len(geprueft)
     return schlechtestes, len(geprueft)
 
 
@@ -282,28 +287,42 @@ def api_schluessel() -> str | None:
 
 def diagnostiziere(punkte: list[dict], stoerungen: list[str],
                    hat_schluessel: bool) -> dict | None:
-    """Exit 2 hat fünf verschiedene Ursachen – und nur eine ist ein Defekt.
+    """Trennt technische Messwegfehler von fehlender CrUX-Abdeckung.
 
-    WARUM (22.11.2026, #1152): Der Wochenlauf stand drei Mal hintereinander
-    auf Exit 2. Gemeldet wurde „Feldmessung nicht durchführbar"; gelesen
-    wurde daraus „die Seiten sind zu langsam". Beides ist nicht dasselbe.
-    Diese Funktion trennt die Fälle AM MESSWEG, ohne das Urteil zu ändern
-    (C2: ungeprüft bleibt ungeprüft):
+    Keine Antwort / API-Störung bleibt Exit 2. Vollständig erfolgreiche
+    Abrufe ohne CrUX-Nutzungsdaten sind dagegen kein Infrastrukturfehler:
+    Sie erhalten Exit 3 und ein explizites UNGEPRUEFT (niemals GUT). Auch
+    teilweise fehlende Seitenwerte verhindern ein grünes Gesamturteil.
 
-      DROSSELUNG     – HTTP 429: PSI-Kontingent/Schlüssel (Betreiber)
-      NETZ           – Zeitüberschreitung/Verbindung: Messweg (Technik)
-      API            – andere HTTP-Antwort: Messweg (Technik)
-      TEILWEISE      – einige Seiten gemessen, andere gestört
-      KEINE_FELDDATEN– alle Antworten da, aber CrUX hat keine Daten:
-                       zu wenig Traffic im 28-Tage-Fenster. Das ist KEIN
-                       Seitenbefund und KEIN Grund für Performance-Tuning.
+      DROSSELUNG          – HTTP 429: PSI-Kontingent/Schlüssel
+      NETZ                – Zeitüberschreitung/Verbindung
+      API                 – andere HTTP-Antwort
+      TEILWEISE           – einige Ziele gestört, andere gemessen
+      KEINE_FELDDATEN     – alle Ziele antworteten, aber nirgends CrUX-Daten
+      TEILWEISE_FELDDATEN – API-Erfolg, aber CrUX-Daten nur für einen Teil
 
-    Rückgabe: None (kein Exit-2-Fall) oder ein Dict mit klasse, text,
-    naechster_schritt. Der Exit-Code bleibt unangetastet.
+    Rückgabe: None (vollständig bewertete Abdeckung) oder ein Diagnose-Dict.
     """
     gemessen = [p for p in punkte if p.get("urteil") != "UNGEPRUEFT"]
-    if not stoerungen and gemessen:
-        return None
+    ungemessen = [p for p in punkte if p.get("urteil") == "UNGEPRUEFT"]
+    if not stoerungen:
+        if not ungemessen:
+            return None
+        if not gemessen:
+            klasse = "KEINE_FELDDATEN"
+            text = ("Alle Ziele antworteten, aber CrUX liefert für keines "
+                    "Felddaten (zu wenig Traffic im 28-Tage-Fenster).")
+            schritt = ("Kein Performance-Problem der Seite. Reichweite/"
+                       "Zielliste prüfen; das Feldurteil bleibt UNGEPRUEFT, "
+                       "bis echte CrUX-Daten vorliegen.")
+        else:
+            klasse = "TEILWEISE_FELDDATEN"
+            text = (f"Für {len(gemessen)} von {len(punkte)} Zielen liegen "
+                    "Felddaten vor; die übrigen bleiben UNGEPRUEFT.")
+            schritt = ("Die im Bericht markierten Ziele haben keine CrUX-"
+                       "Abdeckung. Kein Gesamturteil als GUT ausgeben; Datenlage "
+                       "offen führen, bis die Abdeckung vollständig ist.")
+        return {"klasse": klasse, "text": text, "naechster_schritt": schritt}
 
     ist_429 = any(re.search(r"\b429\b|Too Many Requests", s, re.I) for s in stoerungen)
     ist_netz = any(re.search(r"Timeout|URLError|Connection|timed out|EOF",
@@ -330,13 +349,6 @@ def diagnostiziere(punkte: list[dict], stoerungen: list[str],
         klasse = "API"
         text = "PageSpeed Insights antwortete mit einem Fehler (kein 429)."
         schritt = "Antwortcode und Zielliste prüfen; kein Seitenbefund."
-    elif punkte and not gemessen:
-        klasse = "KEINE_FELDDATEN"
-        text = ("Alle Ziele antworteten, aber CrUX liefert für keines "
-                "Felddaten (zu wenig Traffic im 28-Tage-Fenster).")
-        schritt = ("Kein Performance-Problem der Seite. Handlung: Reichweite/"
-                   "Zielliste prüfen oder die Datenlage als offen führen – "
-                   "ein grünes Urteil gibt es ohne Felddaten nicht.")
     else:
         return None
     return {"klasse": klasse, "text": text, "naechster_schritt": schritt}
@@ -347,17 +359,16 @@ def github_annotation(diagnose: dict) -> None:
 
     Befund 23.11.2026: Die Klasse muss in die Annotation, weil das Log
     flüchtig ist (Aufbewahrung, Blob-Sperre, Sandbox ohne Zugriff).
-    Befund 01.12.2026 (#1152): Der Hauptpfad (alle Antworten da, aber
-    CrUX ohne Felddaten = KEINE_FELDDATEN) annotierte bisher gar nicht –
-    nur der Leerfall (`not punkte`). Der Lauf meldete Exit 2 ohne Klasse,
-    obwohl `diagnostiziere()` sie längst bestimmt hatte. Beide Wege laufen
-    jetzt über dieselbe Meldung: „KEINE_FELDDATEN" verlangt einen anderen
-    Menschen als „DROSSELUNG", und beide verlangen ausdrücklich KEIN
-    Performance-Tuning der Seite.
+    Technische Störungen sind Fehlerannotation; fehlende CrUX-Abdeckung ist
+    eine Warnung. So bleibt die Ursache sichtbar, ohne ungemessene Seiten als
+    defekt oder gesund auszugeben.
     """
     meldung = (f"Feldmessung: {diagnose['klasse']} – {diagnose['text']} "
                f"Nächster Schritt: {diagnose['naechster_schritt']}")
-    print("::error::" + meldung.replace("%", "%25").replace("\n", "%0A"))
+    level = ("warning" if diagnose["klasse"] in
+             {"KEINE_FELDDATEN", "TEILWEISE_FELDDATEN"} else "error")
+    print(f"::{level}::" + meldung.replace("%", "%25").replace("\n", "%0A"),
+          file=sys.stderr)
 
 
 def diagnose_hinweis(stoerungen: list[str], hat_schluessel: bool) -> str | None:
@@ -506,10 +517,15 @@ def selftest() -> int:
     muss(bewerte_seite(origin)["feld_quelle"] == "originLoadingExperience",
          "Origin-Felddaten müssen erkannt werden")
 
-    # 5. Gesamturteil: keine einzige geprüfte Seite ist STOERUNG, nicht GUT
+    # 5. Gesamturteil: fehlende CrUX-Abdeckung ist UNGEPRUEFT, nie GUT.
     urteil, anzahl = gesamturteil([{"pfad": "/", "urteil": "UNGEPRUEFT"}])
-    muss(urteil == "STOERUNG" and anzahl == 0,
-         f"ohne geprüfte Seite muss STOERUNG stehen, war {urteil}/{anzahl}")
+    muss(urteil == "UNGEPRUEFT" and anzahl == 0,
+         f"ohne CrUX-Daten muss UNGEPRUEFT stehen, war {urteil}/{anzahl}")
+    d_teil_daten = diagnostiziere([
+        {"pfad": "/", "urteil": "GUT"},
+        {"pfad": "/x/", "urteil": "UNGEPRUEFT"}], [], False)
+    muss((d_teil_daten or {}).get("klasse") == "TEILWEISE_FELDDATEN",
+         f"partielle Abdeckung muss benannt sein: {d_teil_daten}")
     urteil, anzahl = gesamturteil([{"pfad": "/", "urteil": "UNGEPRUEFT"},
                                   {"pfad": "/x/", "urteil": "SCHLECHT"}])
     muss(urteil == "SCHLECHT" and anzahl == 1, f"Befund muss gewinnen, war {urteil}/{anzahl}")
@@ -521,7 +537,7 @@ def selftest() -> int:
 
     # 7. Bericht nennt UNGEPRÜFT statt „grün"
     text = bericht([{"pfad": "/", "urteil": "UNGEPRUEFT", "feld": {}, "labor_scores": {}}],
-                   "mobile", "2026-10-26", "STOERUNG")
+                   "mobile", "2026-10-26", "UNGEPRUEFT")
     muss("UNGEPRÜFT" in text, "Bericht muss UNGEPRÜFT ausweisen")
 
     # 8. Geheimnis-Schwärzung (#1026): der Schlüssel darf NIRGENDS stehen.
@@ -542,12 +558,19 @@ def selftest() -> int:
     muss(diagnose_hinweis(["/: TimeoutError – timed out"], False) is None,
          "Nicht-429 darf keinen falschen Kontingent-Hinweis ausgeben")
 
-    # 10. #1152: Exit 2 hat EINE benannte Ursache – und die richtige Handlung.
+    # 10. #1152: Coverage-Lücken bleiben UNGEPRUEFT; echte Messwegfehler
+    #     behalten Exit 2 und ihre eigene technische Diagnose.
     d_leer = diagnostiziere([{"pfad": "/", "urteil": "UNGEPRUEFT"}], [], False)
     muss(d_leer is not None and d_leer["klasse"] == "KEINE_FELDDATEN",
          f"fehlende Felddaten müssen als KEINE_FELDDATEN gelten: {d_leer}")
     muss("Kein Performance-Problem" in (d_leer or {}).get("naechster_schritt", ""),
          "KEINE_FELDDATEN muss Performance-Tuning ausdrücklich ausschließen")
+    d_teil_crux = diagnostiziere([
+        {"pfad": "/", "urteil": "GUT"},
+        {"pfad": "/x/", "urteil": "UNGEPRUEFT"},
+    ], [], True)
+    muss((d_teil_crux or {}).get("klasse") == "TEILWEISE_FELDDATEN",
+         f"teilweise CrUX-Abdeckung muss eigene Klasse erhalten: {d_teil_crux}")
     d_429 = diagnostiziere([], ["/: HTTPError – HTTP Error 429: Too Many Requests"], False)
     muss((d_429 or {}).get("klasse") == "DROSSELUNG", f"429 falsch klassifiziert: {d_429}")
     d_netz = diagnostiziere([], ["/: URLError – timed out"], False)
@@ -711,6 +734,9 @@ def main(argv: list[str] | None = None) -> int:
     # z. B. KEINE_FELDDATEN bei vollen Antworten und leerem CrUX.
     if diagnose and os.environ.get("GITHUB_ACTIONS"):
         github_annotation(diagnose)
+        if diagnose["klasse"] in {"KEINE_FELDDATEN", "TEILWEISE_FELDDATEN"}:
+            print(f"🧭 {diagnose['klasse']}: {diagnose['text']}", file=sys.stderr)
+            print(f"   Nächster Schritt: {diagnose['naechster_schritt']}", file=sys.stderr)
 
     if args.json:
         payload = {"datum": datum, "strategie": args.strategie, "urteil": urteil,
@@ -730,11 +756,15 @@ def main(argv: list[str] | None = None) -> int:
         if hinweis:
             print(f"💡 {hinweis}")
 
-    # Ein Befund ist ein Befund – auch wenn einzelne Seiten nicht messbar waren.
-    if "SCHLECHT" in [p["urteil"] for p in punkte]:
+    # Ein bestätigtes POOR bleibt verbindlich. Technische Störungen sind Exit 2.
+    # Exit 3 ist ausschließlich erfolgreich abgefragte, aber unvollständige
+    # CrUX-Abdeckung: operational kein Ausfall, fachlich weiterhin UNGEPRUEFT.
+    if urteil == "SCHLECHT":
         return 1
     if urteil == "STOERUNG" or stoerungen:
         return 2
+    if urteil == "UNGEPRUEFT":
+        return 3
     return 0
 
 

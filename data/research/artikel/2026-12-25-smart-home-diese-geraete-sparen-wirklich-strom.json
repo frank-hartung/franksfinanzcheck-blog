@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom",
+  "titel": "Smart Home: Diese Geräte sparen wirklich Strom",
+  "erzeugt": "2026-12-26 11:15 UTC",
+  "faellig": {
+    "faellig": true,
+    "prio": 0,
+    "klasse": "YMYL",
+    "grund": "Erstrecherche – noch nie faktengeprüft",
+    "alter_tage": null,
+    "intervall": 45,
+    "frist": null,
+    "restlaufzeit": null
+  },
+  "geo": {
+    "punkte": 3,
+    "maximum": 6,
+    "prozent": 50,
+    "offen": [
+      "Kurzantwort-Box (direkte Antwort für AI Overviews)",
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
+      "Sichtbares Prüfdatum (`faktencheck:`)"
+    ],
+    "treffer": {
+      "kurzantwort": false,
+      "faq": true,
+      "quellen": false,
+      "zahlen": true,
+      "tabelle": true,
+      "faktencheck": false
+    }
+  },
+  "treffer": [
+    {
+      "titel": "Referenzseite bundesnetzagentur.de",
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "datum": "",
+      "quelle": "bundesnetzagentur.de",
+      "kanal": "web",
+      "auszug": "## Aktuelles\n[2. Ausschreibung für Langzeitkapazitäten nach StromVKG - Gebotstermin 29. Dezember 2026](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Dez26/start.html \"2. Gebotstermin \\(29.12.2026\\)\") [FAQ zum Netzanschluss von Batteriegroßspeichern](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Speicher/start.html \"Stromspeicher\") [Verfahren zur Festlegung der Allgemeinen Netzentgeltsystematik Strom (AgNes)](https://www.bundesnetzagentur.de/DE/Beschlusskammern/GBK/Ebene1_Rahmen/AgNes/start.html \"Festlegungsverfahren AgNes\")\n## Statistik und Prognose\n[Statistik zur Stromerzeugungsleistung ausgewählter erneuerbarer Energieträger - November 2026 (pdf / 181 KB) ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.pdf?__blob=publicationFile&v=60 \"zum Download: Statistik zur Stromerzeugungsleistung ausgewählter erneuerbarer Energieträger - November 2026 \\(pdf\\) \\(öffnet neues Fenster\\)\")\n[ Ausschreibungen ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/start.html)\n[ E-Mobilität: Öffentliche Ladeinfrastruktur ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/start.html)\n[ Wasserstoff ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Wasserstoff/start.html)\n[ Erneuerbare Energien/ Kraft-Wärme-Kopplung ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/start.html)\n[ Handel / Vertrieb ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/HandelundVertrieb/start.html)\n[ Kapazitätsmarkt ](https://www.bundesnetzagentur.de/DE/Fachthemen/Elektrizita",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Bundesnetzagentur",
+      "rang": 1,
+      "zitierbar": true
+    },
+    {
+      "titel": "Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen",
+      "url": "https://www.vzbv.de/pressemitteilungen/energie-grundversorgung-verbraucherzentrale-fuer-mehr-schutz-vor-hohen-preisen",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 2,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen",
+      "datum": "Thu, 29 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband prüft eine Sammelklage gegen die Münch Energie GmbH &amp;amp; Co. KG, die hinter der Marke grüüün steht. Das Unternehmen hat kurzfristig angekündigt, die Belieferung von Privatkund:innen zum 31. Oktober 2026 einzustellen. Dabei hatte grüüün zuvor mit einer Preisgarantie von zehn Jahren geworben. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    }
+  ],
+  "befunde": [],
+  "fehler": [],
+  "fassung_sha256": "8f372b89164d2b9b5dcb9478fe3ebf02741ef8480ee0b332129afc4d5c3c1fe9",
+  "text_sha256": "4bbbee4223f6080a47611304a7742adc35e05db0f4207571f9d22fade0f4bbc0",
+  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+}

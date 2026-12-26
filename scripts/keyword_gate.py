@@ -32,6 +32,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 from pathlib import Path
 
 BLOG_DIR = Path(__file__).resolve().parent.parent
@@ -70,46 +71,40 @@ def _selftest() -> list[str]:
         err.append(f"DENSITY_MIN Drift: {ko.DENSITY_MIN}")
     if ko.DENSITY_MAX != 0.03:
         err.append(f"DENSITY_MAX Drift: {ko.DENSITY_MAX}")
-    # Prüfe ob healing idempotent ist (zweimal heilen = gleich)
+    # Zwei Eigenschaften der Heilung, geprüft über den echten Dateiweg:
+    #   1. Der Einstieg bleibt wörtlich stehen (24.12.2026). Bis dahin setzte
+    #      der Heiler „{Keyword} im Check: “ davor – am 07.10.2026 sogar
+    #      dreifach gestapelt (BOT-WATCHDOG #614), am 24.12.2026 vor vier frisch
+    #      redigierte Einstiege.
+    #   2. Der zweite Lauf ändert nichts mehr.
+    # Die Probe hat die Geometrie von #614: Der erste Fließabsatz liegt hinter
+    # Trennlinie, Schnell-Tipp, Überschrift und Tabelle.
     try:
-        sample_body = "Erster Absatz ohne Keyword.\n\n## Einleitung\n\nText."
-        healed1 = ko.heal_first_paragraph(sample_body, "Test-Keyword")
-        healed2 = ko.heal_first_paragraph(healed1, "Test-Keyword")
-        # Zweites Heilen sollte nicht nochmal Keyword injizieren (idempotent)
-        # Wir prüfen, dass Keyword nur 1x im ersten 350 Zeichen nach 2 Durchläufen
-        # nicht zu Duplikaten führt – toleranter Check: beide enthalten Keyword
-        if "test keyword" not in ko.norm(healed1[:400]) or "test keyword" not in ko.norm(healed2[:400]):
-            err.append("heal_first_paragraph nicht idempotent")
-        # BOT-WATCHDOG #614 (07.10.2026): Der reale Defekt lag NICHT im kurzen
-        # Beispiel, sondern in der Geometrie der Reserve-Entwürfe. Dort beginnt
-        # der Stempelabsatz hinter Zeichen 350 (Divider, Schnell-Tipp-Kasten,
-        # Tabelle und Überschrift stehen davor), der Kopf-Wächter war blind –
-        # und jeder Lauf stempelte erneut. Aus einem Stempel wurden drei
-        # („Dein Weg zu geringeren im Check: … ×3"), der Kandidat fiel aus der
-        # Zertifizierung. Diese Probe hält die Klasse, nicht den Einzelfall.
-        kopf = ("\n\n---\n\n"
-                "💡 **Schnell-Tipp:** Vergleich lohnt sich.\n"
-                "_(Werbung – Provision, keine Mehrkosten.)_\n\n"
-                "## Einleitung – worum es eigentlich geht\n\n")
-        tabelle = ("| Anbieter | Monatspreis |\n|---|---|\n"
-                   + "| Tarif mit langem Namen | 39,99 € |\n" * 6 + "\n")
-        ziel = "Du kannst jeden Monat bares Geld sparen, ohne mehr zu arbeiten.\n"
-        roh = kopf + tabelle + ziel
-        if roh.index(ziel.strip()[:20]) <= 350:
-            err.append("Probe #614 prüft die Geometrie nicht (Stempelabsatz im "
-                       "350-Zeichen-Fenster)")
-        s1 = ko.heal_first_paragraph(roh, "Dein Weg zu geringeren")
-        s2 = ko.heal_first_paragraph(s1, "Dein Weg zu geringeren")
-        s3 = ko.heal_first_paragraph(s2, "Dein Weg zu geringeren")
-        # Der erste Lauf darf die Absatz-Naht normalisieren (er schreibt den
-        # gestempelten Absatz neu zusammen); entscheidend ist, dass KEIN
-        # zweiter Stempel entsteht und der zweite Lauf ein Fixpunkt ist.
-        stempel = "Dein Weg zu geringeren im Check"
-        # Die Naht darf der erste Lauf einmal normalisieren (er setzt den
-        # Absatz neu zusammen) – verboten ist jeder ZWEITE Stempel und jede
-        # weitere Änderung im dritten Lauf.
-        if s1.count(stempel) != 1 or s2.count(stempel) != 1 or s2 != s3:
-            err.append("Stempel-Automatik nicht idempotent (Stapel-Ruine #614)")
+        einstieg = "Du kannst jeden Monat bares Geld sparen, ohne mehr zu arbeiten."
+        probe = ("---\ntitle: \"Ein Titel ohne das gesuchte Stichwort\"\n"
+                 "description: \"Eine Beschreibung ohne das gesuchte Stichwort.\"\n"
+                 "keywords: [\"Test-Keyword\"]\ndraft: false\n---\n\n---\n\n"
+                 "💡 **Schnell-Tipp:** Vergleich lohnt sich.\n\n"
+                 "## Einleitung – worum es eigentlich geht\n\n"
+                 "| Anbieter | Monatspreis |\n|---|---|\n"
+                 + "| Tarif mit langem Namen | 39,99 € |\n" * 6
+                 + f"\n{einstieg}\n\n## Fazit\n\nEnde.\n")
+        with tempfile.TemporaryDirectory() as tmp:
+            datei = Path(tmp) / "2026-01-01-probe" / "index.md"
+            datei.parent.mkdir()
+            datei.write_text(probe, encoding="utf-8")
+            geheilt, gruende = ko.heal_article_file(str(datei))
+            einmal = datei.read_text(encoding="utf-8")
+            ko.heal_article_file(str(datei))
+            zweimal = datei.read_text(encoding="utf-8")
+        # Ohne PyYAML sperrt der YMYL-Schreibvertrag jede Änderung (fail-closed).
+        # Das ist kein Defekt der Heilung – sie schreibt dann schlicht nicht.
+        if not geheilt and not any("YMYL" in g for g in gruende):
+            err.append("Probe wirkungslos: Heilung hat Titel/Description nicht ergänzt")
+        if f"\n\n{einstieg}\n\n" not in einmal:
+            err.append("Heilung hat den Einstieg umgeschrieben")
+        if zweimal != einmal:
+            err.append("Heilung nicht idempotent")
     except Exception as exc:
         err.append(f"Idempotenz-Check fehlgeschlagen: {exc}")
     return err
@@ -198,7 +193,7 @@ def write_report(results, fixed=0, errors=None):
         "## Kriterien (Google Best Practices 2026, Profi-Agentur)",
         "- Titel (50-60 Zeichen, Keyword vorn, Doppelpunkt-Konvention, nie Wortbruch)",
         "- Description (Keyword vorn, CTR-Vorliebe 120+; Snippet-Fenster 100–155 Zeichen / 985 px aus serp_limits.py)",
-        "- Erster Absatz (erste 250 Zeichen, Keyword natürlich injiziert)",
+        "- Erster Absatz (Keyword im Einstieg – nur gemeldet, nie automatisch ergänzt)",
         "- H2/H3 (mind. eine Überschrift mit Keyword)",
         "- URL-Slug (Keyword im Slug – bei Bestand nur Warnung, kein URL-Bruch)",
         "- Dichte (0,3-3,0%, natürlich verteilt, kein Stuffing)",
@@ -206,7 +201,7 @@ def write_report(results, fixed=0, errors=None):
         "## Selbstheilung (deterministisch, idempotent)",
         "- Titel-Healing: Keyword an den Anfang, Tail kürzen via safe_title_cut (Wortgrenze)",
         "- Description-Healing: Keyword vorn, Satzende garantiert, Snippet-Fenster der SSOT (100–155 Zeichen / 985 px)",
-        "- First-Para-Healing: natürliche Einleitung mit Keyword, Story erhalten",
+        "- Erster Absatz: wird nur gemeldet – der Einstieg gehört der Redaktion",
         "- H2-Healing: erste H2 mit Keyword anreichern",
         "- Dichte-Healing: 2-3 natürliche Sätze mit Keyword an strategischen Stellen",
         "",

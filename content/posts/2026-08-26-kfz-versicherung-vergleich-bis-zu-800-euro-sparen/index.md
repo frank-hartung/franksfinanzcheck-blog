@@ -92,6 +92,7 @@ redaktionelle_pruefung:
 summary: Vergleiche bei der Kfz-Police Jahresbeitrag und Leistungen. Für die Kündigung zählen das Ende deines Versicherungsjahres und die Frist in deiner Police.
 korrektur: '19.11.2026: Die Kündigungsfrist richtet sich nach dem Vertragsablauf. Die Differenz im Modell ist keine durchschnittliche Ersparnis.'
 ---
+
 Nimm die letzte Beitragsrechnung und die Police zur Hand. Für den Kfz-Versicherung Vergleich brauchst du zuerst diese beiden Unterlagen. Ein günstigeres Angebot kann denselben Schutz bieten. Oder es kostet nur deshalb weniger, weil du im Schadenfall mehr selbst trägst.
 
 Notiere zuerst, was beim Wechsel unverändert bleiben soll.
@@ -169,7 +170,7 @@ Erst wenn beide Anfragen gleich ausgefüllt sind, vergleichst du Preise und nich
 
 ## Modellrechnung: Beitrag ist nicht dasselbe wie Ersparnis
 
-Angenommene Jahresbeiträge: 1.040 € im Altvertrag und 412 € im neuen Tarif. Die Differenz beträgt 628 € für ein Versicherungsjahr.
+Angenommene Jahresbeiträge: 1.040 € im Altvertrag und 412 € im neuen Tarif. Die Differenz beträgt 628 € für ein Versicherungsjahr.
 
 Im Modell ändern sich zugleich Selbstbeteiligung, Werkstattbindung, Kilometer, Fahrerkreis und SF-Klasse. Der Unterschied lässt sich nicht allein dem Wechsel zuschreiben.
 

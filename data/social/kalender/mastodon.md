@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 20.12.2026 21:36 (Europe/Berlin)  
+> Automatisch aktualisiert: 25.12.2026 20:22 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -12,18 +12,6 @@
 
 ## Kommende Beiträge
 
-### Mo, 21. Dezember 2026
-- **11:30** ⏳ Tierkrankenversicherung hund katze kosten — _nutzen_ · Evergreen
-### Mi, 23. Dezember 2026
-- **07:30** ⏳ Finanzieller Puffer: Der Rechenweg in fünf Minuten — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/
-- **07:30** ⏳ 5 einfache Frugalismus-Tricks für den Alltag: Geld sparen — _vergleich_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/
-### Fr, 25. Dezember 2026
-- **07:30** ⏳ Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung — _zahl_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro/
-- **07:30** ⏳ Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife — _vergleich_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/
 ### Mo, 28. Dezember 2026
 - **07:30** ⏳ WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich? — _zitat_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich/
@@ -37,27 +25,43 @@
 ### Fr, 01. Januar 2027
 - **07:30** ⏳ Weihnachten Budget planen: Geschenke und Feiertage — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/
-- **07:30** ⏳ DSL-Tarif prüfen: Effektivpreis statt Lockpreis — _zahl_ · Evergreen  
+- **07:30** ⏳ Carsharing oder eigenes Auto: Welche Kosten fallen — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/
+### Mo, 04. Januar 2027
+- **07:30** ⏳ Ferienwohnungen vergleichen: Was kostet eine Nacht — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/
+- **07:30** ⏳ DSL-Tarif prüfen: Effektivpreis statt Lockpreis — _zitat_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert/
+### Mi, 06. Januar 2027
+- **07:30** ⏳ Heizperiode Beginn 2026: Warum der Gas-Check im Oktober — _frage_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/
+- **11:30** ⏳ Büroausstattung steuerlich clever absetzen: So geht's — _thread_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest/
+### Fr, 08. Januar 2027
+- **07:30** ⏳ Handy-Kosten senken: So entlarvst du teure Tarif-Fallen — _thread_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/
+- **11:30** ⏳ Sieben Gewohnheiten: Für den Umgang mit deinem Geld — _vergleich_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit/
 
 ## Zuletzt veröffentlicht
 
+- ✅ 25.12.2026 20:21 · Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife → https://mastodon.social/@FranksFinanzcheck/117848573407976919
+- ✅ 25.12.2026 13:22 · Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung → https://mastodon.social/@FranksFinanzcheck/117846924284039901
+- ✅ 23.12.2026 20:38 · 5 einfache Frugalismus-Tricks für den Alltag: Geld sparen → https://mastodon.social/@FranksFinanzcheck/117837312550475833
+- ✅ 23.12.2026 13:27 · Finanzieller Puffer: Der Rechenweg in fünf Minuten → https://mastodon.social/@FranksFinanzcheck/117835620355071926
+- ✅ 21.12.2026 14:13 · 50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum → https://mastodon.social/@FranksFinanzcheck/117824474849347306
 - ✅ 20.12.2026 20:59 · Heizkosten senken: Raumtemperatur, Lüften, Heizkörper → https://mastodon.social/@FranksFinanzcheck/117820410949295649
 - ✅ 18.12.2026 19:11 · DSL-Tarif für dein Zuhause: Das passende Angebot finden → https://mastodon.social/@FranksFinanzcheck/117808660876487411
 - ✅ 18.12.2026 12:27 · Finanzielle Freiheit: Wie du eine Sparroutine aufbaust → https://mastodon.social/@FranksFinanzcheck/117807071497329306
 - ✅ 17.12.2026 00:27 · Sparen im Herbst: Spartipps für die goldene Jahreszeit → https://mastodon.social/@FranksFinanzcheck/117798578686285797
 - ✅ 16.12.2026 17:05 · DNS-Hack testen: Antwortzeit statt gefühltem Tempo → https://mastodon.social/@FranksFinanzcheck/117796840912218405
-- ✅ 16.12.2026 02:21 · Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen → https://mastodon.social/@FranksFinanzcheck/117793364133116494
-- ✅ 14.12.2026 23:55 · Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen → https://mastodon.social/@FranksFinanzcheck/117787127193824299
-- ✅ 11.12.2026 23:06 · Grundlast messen: Wie viel Strom verbraucht dein Haushalt → https://mastodon.social/@FranksFinanzcheck/117769947616009226
-- ✅ 10.12.2026 09:21 · Standby-Kosten: Was ein Stromfresser wirklich kostet → https://mastodon.social/@FranksFinanzcheck/117761040613006525
-- ✅ 09.12.2026 20:05 · Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck → https://mastodon.social/@FranksFinanzcheck/117757912526701610
 
 ## Zurückgestellt (Autopilot hat blockiert)
 
 - 🚫 07.12. 17:30 · Handytarif vergleichen 2026 so sparst du bei allnet flats · Artikel nicht mehr im Bestand
 - 🚫 11.12. 07:30 · Finanzielles sicherheitsnetz so schuetzt du dein erspartes · Artikel nicht mehr im Bestand
 - 🚫 14.12. 07:30 · Notgroschen hoehe wie viel puffer brauchst du wirklich · Artikel nicht mehr im Bestand
+- 🚫 21.12. 11:30 · Tierkrankenversicherung hund katze kosten · Artikel nicht mehr im Bestand
 
 ---
 *Erzeugt von `scripts/social_calendar.py` aus dem versionierten Plan `data/social/schedule.yaml`. Der Plan selbst kommt vom Social-Autopilot (`scripts/social_studio.py`). Regeln: `data/social/channels.yaml`.*

@@ -64,6 +64,8 @@ dass die Regeln nicht still zurückgebaut werden:
 Ausführung wie Bestands-Tests:  python3 -m unittest discover -s scripts/tests -v
 """
 import re
+import shutil
+import subprocess
 import sys
 import unittest
 from pathlib import Path
@@ -191,36 +193,50 @@ class ProdScopingAlarm(unittest.TestCase):
         self.assertTrue((REPO / "scripts" / "selftest_runner.py").is_file(),
                         "der im Rat genannte Runner muss existieren")
 
-    def test_wf_0032_1152_web_vitals_messung_hat_eigenes_runbook(self):
-        # WF-0032 / #1152 (22.11.2026): Drei Wochen hintereinander
-        # (02./09./16.11.) riet die Meldung „API-Key abgelaufen, GitHub-
-        # Ausfall, neu starten“. Die Annotationen desselben Laufs sagten:
-        # „Feldmessung nicht durchführbar (Exit 2)“ UND „Laborlauf ohne
-        # verwertbares Ergebnis (Exit 2)“. Zwei voneinander unabhängige
-        # Messungen (Python/urllib und Chromium) fielen im selben Lauf aus –
-        # das kann keine abgelaufene Kennung erklären, und ein
-        # Qualitätsbefund ist es auch nicht: Exit 2 heißt „kein Urteil“.
-        # Der Rat muss daher (a) Exit 1 von Exit 2 unterscheiden, (b) den
-        # gleichzeitigen Laborausfall als Netz-/TLS-Hinweis lesen und
-        # (c) das Secret nur bei HTTP 429 nennen.
+    def test_wf_0032_1152_uebernimmt_die_konkrete_check_annotation(self):
+        # WF-0032 / #1152 (21.12.2026): Der Run annotierte KEINE_FELDDATEN,
+        # doch das offene Issue behauptete weiter einen generischen Messweg-
+        # Ausfall. Der Alert muss die Annotation genau des fehlgeschlagenen
+        # Job-Check-Runs lesen; bei Datenmangel weder API-Key noch Netz raten.
         self.assertIn("const istWebVitals = wfName === 'Web-Vitals-Feldmessung (wöchentlich)';",
                       self.code)
-        m = re.search(r"const runbookKlasse = (.*?);", self.code, re.S)
-        self.assertIsNotNone(m)
-        klassen = re.findall(r"'([a-z-]+)'", m.group(1))
-        self.assertIn("web-vitals-messung", klassen)
-        self.assertEqual(klassen[-1], "allgemein",
-                         "Der Rückfall „allgemein“ muss die letzte Klasse sein")
-        self.assertLess(klassen.index("web-vitals-messung"), klassen.index("allgemein"))
-        # Der Rat nennt die echte Unterscheidung und den echten Nachfahrweg.
-        self.assertIn("Exit 2 ist eine Störung des Messwegs", self.code)
-        self.assertIn("Zwei unabhängige Werkzeuge scheitern nicht gleichzeitig", self.code)
-        self.assertIn("python3 scripts/cwv_feld_wache.py --schreiben", self.code)
-        self.assertIn("keinen KI-Schlüssel", self.code)
-        self.assertIn("KEINE_FELDDATEN", self.code)
-        self.assertIn("Kein Performance-Tuning auf Verdacht", self.code)
-        # Und die im Rat genannten Werkzeuge existieren wirklich.
-        self.assertTrue((REPO / "scripts" / "cwv_feld_wache.py").is_file())
+        self.assertIn("github.rest.checks.listAnnotations", self.code)
+        self.assertIn("check_run_url", self.code)
+        self.assertIn("checks: read", self.raw)
+        self.assertIn("parseWebVitalsAnnotation", self.code)
+        self.assertIn("webVitalsDiagnose.klasse", self.code)
+        self.assertIn("web-vitals-" + "' + webVitalsDiagnose.klasse", self.code)
+        self.assertIn("Diagnose des Feldmesslaufs", self.code)
+        self.assertIn("keine Ursache wird geraten", self.code)
+        # Parser und Verhaltenssimulation sind ausführbare Tests, keine bloßen
+        # Wortlaut-Assertions. Der im Annotationstext enthaltene Klassenname
+        # wird in den Issue-Runbookmarker übernommen.
+        parser = REPO / "scripts" / "alert_web_vitals_diagnose.cjs"
+        parser_test = REPO / "scripts" / "tests" / "alert_web_vitals_diagnose.test.cjs"
+        sim = REPO / "scripts" / "tests" / "sim" / "alert_scoping_sim.mjs"
+        self.assertTrue(parser.is_file())
+        self.assertTrue(parser_test.is_file())
+        sim_text = sim.read_text(encoding="utf-8")
+        self.assertIn("web-vitals-keine-felddaten", sim_text)
+        self.assertIn("KEINE_FELDDATEN", sim_text)
+        # Exit 3 keeps technical monitoring healthy while preserving the
+        # explicit UNGEPRUEFT field state; the resolution comment must not
+        # certify performance when it closes the technical incident.
+        vitals_workflow = (REPO / ".github" / "workflows" /
+                           "web-vitals-woche.yml").read_text(encoding="utf-8")
+        self.assertIn("3)", vitals_workflow)
+        self.assertIn("KEIN grünes CWV-Urteil", vitals_workflow)
+        self.assertIn("bleibt UNGEPRUEFT", vitals_workflow)
+        self.assertIn("kein technischer Incident", vitals_workflow)
+        resolver = (REPO / ".github" / "workflows" /
+                    "alert-on-failure.yml").read_text(encoding="utf-8")
+        self.assertIn("technische Web-Vitals-Messlauf ist wieder ausführbar", resolver)
+        self.assertIn("nicht die Performancequalität", resolver)
+        self.assertIn('if [ "$WF_NAME" = "Web-Vitals-Feldmessung (wöchentlich)" ]', resolver)
+        self.assertIn("check_run_url", resolver)
+        self.assertIn("/check-runs/${CHECK_ID}/annotations", resolver)
+        self.assertIn("KEINE_FELDDATEN|TEILWEISE_FELDDATEN", resolver)
+        self.assertIn("bleibt offen: technischer Lauf erfolgreich", resolver)
 
     def test_wf_d0c9_1248_design_budget_hat_eigenes_runbook(self):
         # WF-D0C9 / #1248 (22.11.2026): Die Meldung riet zu API-Schlüsseln,
@@ -483,6 +499,109 @@ class ProdScopingAlarm(unittest.TestCase):
         self.assertIn("kein generisches auto-report-Duplikat", self.code)
         self.assertIn("fail-open", self.code)
 
+    def test_wf_7c1f_klassen_routing_und_uebergabe(self):
+        """WF-7C1F (21.12.2026): Jede Klasse der Auslieferungs-SLO hat ihren Rat.
+
+        Befund (Lauf 49705649609, 16.12.2026): Der rote Schritt hieß
+        „AUSLIEFERUNGS-DEFIZIT“ und deckte in seiner Bedingung auch
+        `unbekannt` ab. Das Alerting konnte daraus keinen Besitzer ableiten und
+        gab den allgemeinen Rat („API-Key abgelaufen?“), obwohl der Workflow
+        Deploy/CDN bzw. den Beleg selbst als Ursache benannt hatte. Dieselbe
+        Meldung stand vom 19.11. bis 21.12. offen, weil ein stummgeschalteter
+        Kanal keinen Schließpfad hatte.
+
+        Geprüft wird beides: die Klassenkette im Rat UND die Übergabe an den
+        Fachkanal (offene Meldung wird geschlossen, statt Dauerläufer zu sein).
+        """
+        for klasse in ("beleg-fehlt", "auslieferung-defizit",
+                       "kadenz-ueberschuss", "tagesdefizit"):
+            self.assertIn("'" + klasse + "'", self.code,
+                          f"Rat „{klasse}“ fehlt im Alerting")
+            self.assertIn("runbookKlasse === '" + klasse + "'", self.code,
+                          f"Rat „{klasse}“ hat keinen eigenen Ratschlag")
+        # Der Schrittname ist der Zuordnungsvertrag – alle vier werden gelesen.
+        for schritt in ("BELEG FEHLT", "AUSLIEFERUNGS-DEFIZIT",
+                        "KADENZ-ÜBERSCHUSS", "TAGESDEFIZIT"):
+            self.assertIn("'" + schritt + "'", self.code,
+                          f"Schritt „{schritt}“ wird nicht klassifiziert")
+        # Die Klasse hängt am Kanal: nur der Auslieferungs-Workflow routet.
+        self.assertIn("Publication Delivery (öffentlicher Nachweis)", self.code)
+        self.assertIn("istAuslieferungsSlo", self.code)
+        # Übergabe statt Doppelbuchführung: offen + frisch belegter Fachkanal
+        # schließt die generische Meldung mit Quittung.
+        self.assertIn("uebergabeAnFachkanal", self.code)
+        self.assertIn("publication-delivery-slo", self.code)
+        self.assertIn("An den Fachkanal übergeben", self.code)
+        self.assertIn("state: 'closed'", self.code)
+        # Die Quittung darf die Identität nicht verlieren (Dedupe/Aufräumen).
+        self.assertIn("String(ziel.body || '')", self.code)
+        # Gegenprobe: Der allgemeine Rat ist für diesen Workflow unerreichbar –
+        # die Auslieferungsklassen stehen VOR dem Fallback.
+        self.assertLess(self.code.index("belegFehltFailed ? 'beleg-fehlt'"),
+                        self.code.index(": 'allgemein';"))
+        # Und keiner der vier Ratschläge bietet einen Schlüssel an: Diese
+        # Schritte benutzen weder ein Modell noch eine Registry (C34).
+        räte = self.code[self.code.index("runbookKlasse === 'auslieferung-defizit'"):
+                         self.code.index("runbookKlasse === 'selbsttest'")]
+        self.assertTrue(räte.strip(), "Auslieferungs-Ratschläge fehlen")
+        self.assertNotIn("API-Key abgelaufen", räte)
+        self.assertNotIn("Häufigste Ursachen", räte)
+
+    def test_web_vitals_annotation_parser_unit_tests(self):
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("Node fehlt lokal; der GitHub-Runner führt die Verhaltenssimulation aus")
+        testdatei = REPO / "scripts" / "tests" / "alert_web_vitals_diagnose.test.cjs"
+        proc = subprocess.run([node, "--test", str(testdatei)], cwd=REPO,
+                              capture_output=True, text=True, timeout=30)
+        self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+
+    def test_wf_6bcb_1399_live_crawl_hat_vier_belegte_klassen(self):
+        # WF-6BCB / #1399 (21.12.2026): Fünf rote Wochenläufe (29.11.–20.12.),
+        # und jede Meldung riet „API-Key abgelaufen", „GitHub-Ausfall", „neu
+        # starten". Kein davon ist möglich: Der Live-Crawl hat keinen Schlüssel,
+        # kein Modell und ruft nur die eigene Website auf. Die Ursache stand die
+        # ganze Zeit in der Annotation des roten Jobs (404 auf Cloudfares
+        # E-Mail-Schutz-Route /cdn-cgi/l/email-protection). Seitdem gilt – wie bei
+        # WF-0032 / #1152 – die Klasse nur bei Beleg, und vier Klassen statt
+        # eines Rats für alles: Befund, Blockade, Werkzeugfehler, unbelegt.
+        code = _kommentarfrei(_text())
+        m = re.search(r"const runbookKlasse = (.*?);", code, re.S)
+        self.assertIsNotNone(m)
+        klassen = re.findall(r"'([a-z-]+)'", m.group(1))
+        for eigene in ("live-crawl-befund", "live-crawl-blockiert",
+                       "live-crawl-werkzeug", "live-crawl-unbelegt"):
+            self.assertIn(eigene, klassen, f"Klasse {eigene} fehlt in der Kette")
+            self.assertLess(klassen.index(eigene), klassen.index("allgemein"),
+                            f"{eigene} darf nicht hinter dem Rückfall stehen")
+            self.assertIn(f"runbookKlasse === '{eigene}'", code, f"Rat für {eigene} fehlt")
+        self.assertIn("const istSeoCrawl = wfName === 'Wöchentlicher Live-SEO-Crawl';", code)
+        self.assertIn("scripts/alert_seo_crawl_diagnose.cjs", code)
+        self.assertIn("### Diagnose des Live-Crawls", code)
+        self.assertIn("Live-Crawl-Annotation nicht lesbar", code)
+        self.assertIn("Diagnoseannotation nicht verfügbar", code)
+        # Parser, Selbsttest und Simulation müssen existieren und laufen.
+        parser = REPO / "scripts" / "alert_seo_crawl_diagnose.cjs"
+        parser_test = REPO / "scripts" / "tests" / "alert_seo_crawl_diagnose.test.cjs"
+        self.assertTrue(parser.is_file(), "Der Live-Crawl-Parser fehlt")
+        self.assertTrue(parser_test.is_file(), "Der Selbsttest des Live-Crawl-Parsers fehlt")
+        node = shutil.which("node")
+        if node:
+            proc = subprocess.run([node, "--test", str(parser_test)], cwd=REPO,
+                                  capture_output=True, text=True, timeout=120)
+            self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+        sim = (REPO / "scripts" / "tests" / "sim" / "alert_scoping_sim.mjs").read_text(encoding="utf-8")
+        self.assertIn("#1399", sim, "Simulation ohne Live-Crawl-Szenario")
+        # Ohne die Annotation im Wochenlauf bleibt jede Klasse unbelegt: Der Melder
+        # muss sie schreiben.
+        wochenlauf = (REPO / ".github" / "workflows" / "seo-spider-weekly.yml").read_text(encoding="utf-8")
+        spider = (REPO / "scripts" / "seo_spider.py").read_text(encoding="utf-8")
+        self.assertIn("--github-summary", wochenlauf)
+        self.assertIn("Live-Crawl ", spider)
+        self.assertIn("Bot-Prüfung erkannt", spider)
+        self.assertIn("Crawl blockiert", spider)
+        self.assertIn("Spider-Werkzeugfehler", spider)
+
     def test_timeout_ist_echter_produktionsfehler(self):
         # GitHub unterscheidet `timed_out` von `failure`. Ohne diese explizite
         # Conclusion würde ein festgefahrener Produktionslauf trotz rotem
@@ -674,6 +793,7 @@ class VerhaltensSimulation(unittest.TestCase):
             # an genau diesen zwei echten Kanälen.
             identitaeten = {name: ident_modul.identitaet(name)
                             for name in ("Layout-AI", "Content-Engine v2",
+                                         "Web-Vitals-Feldmessung (wöchentlich)",
                                          "Kadenz-Endkontrolle (Mo/Mi/Fr – 2–3 LIVE erzwingen)",
                                          "E2E-Tests (Playwright)", "Deploy auf GitHub Pages",
                                          "Blog-Gesundheits-Check (täglich)",
@@ -707,10 +827,22 @@ class VerhaltensSimulation(unittest.TestCase):
                                          # ist eine eigene Aussage – eigener Rat
                                          # `backup-restore` statt „neu starten“.
                                          "Backup-Frischwache (operative RPO-Wache)",
+                                         # WF-7C1F (21.12.2026): Die
+                                         # Auslieferungs-SLO trägt ihre Klasse im
+                                         # Schrittnamen; die Simulation prüft die
+                                         # vier Ratschläge und die Übergabe an
+                                         # die Fachkanäle am echten Kanal.
+                                         "Publication Delivery (öffentlicher Nachweis)",
+                                         # WF-6BCB / #1399 (21.12.2026): Der
+                                         # Live-SEO-Crawl bekam fünf Wochen lang
+                                         # den Schlüssel-Rat. Die Szenarien unten
+                                         # brauchen seine echte Identität.
+                                         "Wöchentlicher Live-SEO-Crawl",
                                          boeser_name)}
             json.dump(identitaeten, idf, ensure_ascii=False)
             ident_pfad = idf.name
-        umgebung = dict(os.environ, ALARM_IDENTITAET=ident_pfad)
+        umgebung = dict(os.environ, ALARM_IDENTITAET=ident_pfad,
+                        GITHUB_WORKSPACE=str(REPO))
         try:
             proc = subprocess.run([node, str(harness), tmp_path],
                                   capture_output=True, text=True, timeout=120,

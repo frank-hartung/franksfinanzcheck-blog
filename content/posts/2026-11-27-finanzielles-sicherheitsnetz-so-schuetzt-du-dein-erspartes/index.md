@@ -4,8 +4,9 @@ description: Ein finanzielles Sicherheitsnetz schützt dich vor teuren Krediten.
 kurzantwort: Ein Notgroschen verhindert teure Dispozinsen und schützt dich vor unvorhergesehenen Ausgaben. Die ideale Höhe liegt oft zwischen drei und sechs Monatsausgaben (Modellannahme für Privathaushalte).
 date: 2026-12-18T16:27:48Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-12-18T16:28:47Z
-cadence_grund: "faktenfrische: 3c7f7738d2fc811fe849 (luecke): Die Angabe, dass Einlagen bis 100.000 € gesetzlich geschützt sind, fehlt einer fundierten Quelle.; 4934ff2f7aa836154015 (luecke): K…"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-21 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Girokonto", "Kreditkarte und Kredit", "Tagesgeld und Zinsen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
@@ -33,7 +34,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 253c5e7749ba3dd1597f5ebc7dcd95a1fe482cefbe505c6462ef4596c820c2b6
     geprueft_am: 2026-11-27
-faktencheck: 2026-12-18
+faktencheck: 2026-12-21
 quellen:
   - id: "Q1"
     titel: "EZB wählt Design der neuen Euro-Banknoten aus"

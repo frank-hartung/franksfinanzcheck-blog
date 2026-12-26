@@ -935,7 +935,11 @@ def write_report(results: list, targets: list, started_iso: str,
     REPORT.write_text("\n".join(lines), encoding="utf-8")
 
 
-def finish(*, only_if_needed=False) -> int:
+def finish(*, only_if_needed=False, max_candidates=None) -> int:
+    """Veredelt alle uncertified Pool-Kandidaten (oder nur die ersten
+    `max_candidates` davon – gezielter On-demand-Finish der Endkontrolle,
+    #1279: nur so viele, wie das Tagesdefizit braucht, statt des vollen
+    Ziel-Marathons aus #258)."""
     if ops.work_seconds(1200) <= 0:
         print("::warning::Reserve-Finish: Arbeitsbudget erschöpft – keine Mutation.")
         return 124
@@ -992,6 +996,8 @@ def finish(*, only_if_needed=False) -> int:
             return 0
     pool = [p for p in rp.reserve_drafts()
             if not _is_certified(p, certified)]
+    if max_candidates is not None:
+        pool = pool[:max(0, int(max_candidates))]
     targets = []
     for index in pool:
         try:

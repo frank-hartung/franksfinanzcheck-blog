@@ -45,15 +45,32 @@ budget:
   # `max_artikel_pro_lauf`-Zeile doppelt in der Datei (Rest eines
   # Heil-Laufs, #1021). PyYAML nimmt still den letzten Wert – der
   # Artefakt-Wächter hat den Doppel-Schlüssel gefunden.
-  max_artikel_pro_lauf: 13      # Sockel = Untergrenze; Automatik hebt bis zum Limit
-  # NACHMESSUNG 20.12.2026 (176 Artikel): Sockel 12 erzeugt beim
-  # 7-Tage-Ausfall ab Tag 3 zwei zusätzliche Intervalllücken (10 statt 8
-  # ohne Ausfall). Sockel 13 hält die Ausfall-Simulation für Tag 3/10/20
-  # auf dem jeweiligen No-Ausfall-Bestand (8); keine zusätzlichen Lücken.
-  # Der Test vergleicht deshalb dieselbe Bestandslage mit und ohne Ausfall.
-  # Die vorhandenen 8 Lücken sind Bestandsrückstand, kein Ausfall-Schaden;
-  # sie bleiben Gegenstand der Faktenfrische-Wache. Fachintervalle bleiben
-  # unverändert. Messung: test_faktenfrische_kapazitaet.py.
+  max_artikel_pro_lauf: 22      # Sockel = Untergrenze; Automatik hebt bis zum Limit
+  # NACHMESSUNG 24.12.2026 (180 Artikel, Freigabe-22): Die Re-Queue der
+  # Endredaktion und die neuen Beiträge vom 24.12. verdichteten die Fristen
+  # erneut; Sockel 21 erzeugte beim 7-Tage-Ausfall ab Tag 3 drei zusätzliche
+  # Fristlücken (null ohne Ausfall, Starts 10/20 unberührt). Gemessene
+  # Untergrenzen: 21 -> 3, 22 -> 0 Lücken (Starts 3/10/20 jeweils 0/0),
+  # 23-26 ebenso null. Sockel 22 hält den Bestand; Fachintervalle und
+  # Nachholfristen unverändert. Freigabe des Betriebers im Arena-Dialog.
+  # Messung: test_faktenfrische_kapazitaet.py.
+  # NACHMESSUNG 23.12.2026 (180 Artikel, Freigabe-21): Die Reserve-Füllung
+  # (176 -> 180 seit der Kalibrierung vom 21.12.) verdichtete die Fristen,
+  # sodass Sockel 14 beim 7-Tage-Ausfall ab Tag 3 sechsundzwanzig zusätzliche
+  # Lücken erzeugte (sechs ohne Ausfall); gemessene Untergrenzen: 14 -> 26,
+  # 16 -> 18, 18 -> 10, 20 -> 2, 21 -> 0 Lücken. Sockel 21 hält die Starts
+  # 3/10/20 auf dem jeweiligen No-Ausfall-Bestand. Der Realbetrieb war
+  # zeitgleich grün (Deckung 322 %, kein Prüftermin reißt bis 2027-04-22);
+  # Fachintervalle unverändert. Messung: test_faktenfrische_kapazitaet.py.
+  # NACHMESSUNG 21.12.2026 (176 Artikel): Sockel 13 erzeugte beim
+  # 7-Tage-Ausfall ab Tag 3 eine zusätzliche YMYL-Fristlücke (1 statt 0
+  # ohne Ausfall); Sockel 14 hält die Simulation für Starttage 3/10/20
+  # auf dem jeweiligen No-Ausfall-Bestand. Der Test vergleicht dieselbe
+  # Bestandslage mit und ohne Ausfall. Frühere Messungen unten bleiben als
+  # historische Momentaufnahmen dokumentiert. Fachintervalle unverändert.
+  # In der Messung vom 20.12. waren acht Lücken Bestandsrückstand, kein
+  # Ausfall-Schaden; sie blieben Gegenstand der Faktenfrische-Wache.
+  # Messung: test_faktenfrische_kapazitaet.py.
   # NACHMESSUNG am Bestand mit letztem Faktencheck 12.12.2026 (169 Artikel):
   # 7-Tage-Ausfall ab Tag 3 erzeugt bei Sockel 11 zwei Fristverletzungen
   # um je einen Tag. Sockel 12 ergibt für die gemessenen Starttage 3, 10,
@@ -115,7 +132,7 @@ budget:
   #  Die Heilung ist nicht „weniger messen“: Die Intervalle oben
   #  bleiben unangetastet. Es wird mehr geliefert.
   auto_skalierung: true         # Budget folgt dem Bedarf (unten)
-  hartes_limit_pro_lauf: 27     # Auto-Bedarf 25 + 2 Reserve (NACHMESSUNG 18.12.2026, C45)
+  hartes_limit_pro_lauf: 30     # Auto-Bedarf 28 + 2 Reserve (NACHMESSUNG 21.12.2026, C45/#1279: Budget 28 ist pünktlich, 27 reißt eine Frist)
   #  05.12.2026: 21 → 23. Die frische Regression über den aktuellen Bestand
   #  ergab im Vollrückstand (Stichtag 11.03.2027) einen Bedarf von 21
   #  Prüfungen je Lauf. Das bisherige Limit 21 ließ keine Reserve und brach

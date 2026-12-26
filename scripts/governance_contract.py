@@ -5501,6 +5501,23 @@ def c27_ledger_isolation(script_texts, wflows, root=BLOG_DIR):
 # Bestandsdefizit ruft den Defizit-Fachkanal – mit Frischebeweis VOR dem roten
 # Exit, weil das Alerting nur einen offenen UND frisch belegten Kanal als
 # Zuständigkeit akzeptiert.
+#
+# NACHTRAG 21.12.2026 (WF-7C1F, Lauf 49705649609 vom 16.12.2026) – die zweite
+# Hälfte derselben Regel. Die Klasse stand im Beleg, aber nicht im Schritt: Der
+# Schritt „AUSLIEFERUNGS-DEFIZIT“ deckte auch `unbekannt` (kein lesbarer Beleg)
+# ab. Das Alerting liest nur den Schrittnamen, konnte also keinen Besitzer
+# ableiten und gab den allgemeinen Rat („API-Key abgelaufen?“) – obwohl der Lauf
+# Deploy/CDN bzw. den Beleg selbst benannt hatte. Und weil ein stummgeschalteter
+# Kanal nicht mehr schreibt, stand die Meldung vom 19.11. bis 21.12.2026 offen:
+# Ohne Schließpfad ist ein Melder ein Dauerläufer.
+# Seitdem gilt (und wird hier geprüft):
+#   * getrennte rote Schritte je Klasse (`auslieferung` ≠ `unbekannt`),
+#   * ein eigener Rat je Klasse im Fehler-Alerting
+#     (`auslieferung-defizit`, `beleg-fehlt`, `kadenz-ueberschuss`,
+#     `tagesdefizit`) – Wahl UND Rat, nicht nur eins von beiden,
+#   * ein Schließpfad: Gehört der Zustand nachweisbar einem Fachkanal (offen
+#     und für den Lauf frisch belegt), wird die generische Meldung übergeben
+#     und geschlossen (`uebergabeAnFachkanal`).
 def c28_klassen_routing(script_texts, wflows, root=BLOG_DIR):
     out = []
 
@@ -5629,6 +5646,76 @@ def c28_klassen_routing(script_texts, wflows, root=BLOG_DIR):
             out.append(("C28", "alert-on-failure.yml beobachtet „Publication "
                                "Delivery (öffentlicher Nachweis)“ nicht mehr – "
                                "ein roter Nachweis bliebe unbemerkt."))
+
+    # e) DER BELEG IST KEINE AUSLIEFERUNG (WF-7C1F, 21.12.2026)
+    #    Am 16.12.2026 (Lauf 49705649609) deckte der Schritt
+    #    „AUSLIEFERUNGS-DEFIZIT“ auch `unbekannt` (kein lesbarer Beleg) ab. Das
+    #    zentrale Fehler-Alerting sah einen Sammelschritt und riet zu
+    #    API-Schlüsseln, GitHub-Ausfall und Neustart – obwohl der Lauf
+    #    Deploy/CDN bzw. den Beleg selbst als Ursache benannt hatte. Dieselbe
+    #    Meldung (WF-7C1F) stand vom 19.11. bis 21.12.2026 offen, weil ein
+    #    stummgeschalteter Kanal keinen Schließpfad besaß.
+    #    Die Regel hält beide Hälften der Heilung fest: getrennte Schritte
+    #    (Zuordnung) und ein Rat je Klasse samt Übergabe an den Fachkanal
+    #    (Schließpfad).
+    beleg_schritte = [(n, b) for n, b in bloecke if "BELEG FEHLT" in n]
+    if not beleg_schritte:
+        out.append(("C28", "publication-delivery.yml hat keinen eigenen Schritt "
+                           "für den fehlenden Beleg (`unbekannt`) – der Befund "
+                           "vom 16.12.2026 kehrt zurück: ein Sammelschritt, aus "
+                           "dem das Alerting keinen Besitzer ableiten kann."))
+    else:
+        beleg_name, beleg_block = beleg_schritte[0]
+        if "unbekannt" not in beleg_block:
+            out.append(("C28", f"der Schritt „{beleg_name}“ gilt nicht der "
+                               "Klasse `unbekannt` – ein fehlender Beleg bliebe "
+                               "ohne eigenen Besitzer."))
+        if "exit 1" not in beleg_block:
+            out.append(("C28", f"der Schritt „{beleg_name}“ endet nicht rot – "
+                               "ein fehlender Beleg ginge still durch."))
+        if "TAGESDEFIZIT" in beleg_name or "engine-deficit" in beleg_name:
+            out.append(("C28", f"der Beleg-Schritt „{beleg_name}“ trägt die "
+                               "Fachkanal-Kennwörter – die Stummschaltung wäre "
+                               "nicht mehr klasse-scharf (#602)."))
+    for name, block in [(n, b) for n, b in bloecke
+                        if "AUSLIEFERUNGS-DEFIZIT" in n]:
+        if "unbekannt" in block:
+            out.append(("C28", f"der Schritt „{name}“ vermischt Auslieferung "
+                               "und fehlenden Beleg (`unbekannt`) – genau diese "
+                               "Vermischung gab dem Alerting am 16.12.2026 "
+                               "keinen Besitzer."))
+
+    # f) JEDE KLASSE HAT EINEN RAT – UND EINEN SCHLIESSWEG (WF-7C1F)
+    if af:
+        for klasse in ("auslieferung-defizit", "beleg-fehlt",
+                       "kadenz-ueberschuss", "tagesdefizit"):
+            # Beides muss stehen: die WAHL der Klasse (Schrittname → Klasse)
+            # und der RAT zu ihr. Nur einer von beiden wäre Papier – ein
+            # gewählter Name ohne Rat antwortet generisch, ein Rat ohne Wahl
+            # ist unerreichbar (Rückfall #611).
+            gewaehlt = re.search(rf"\?\s*'{re.escape(klasse)}'", af)
+            geraten = f"runbookKlasse === '{klasse}'" in af
+            if not (gewaehlt and geraten):
+                fehlt = "Wahl" if not gewaehlt else "Rat"
+                out.append(("C28", f"alert-on-failure.yml hat für die Klasse "
+                                   f"„{klasse}“ keine {fehlt} – der rote Lauf "
+                                   "nennt seine Klasse, die Meldung antwortet "
+                                   "generisch (Rückfall #611)."))
+        for marker in ("AUSLIEFERUNGS-DEFIZIT", "BELEG FEHLT",
+                       "KADENZ-ÜBERSCHUSS"):
+            if f"'{marker}'" not in af:
+                out.append(("C28", f"alert-on-failure.yml liest den Schritt "
+                                   f"„{marker}“ nicht – die Klasse bliebe "
+                                   "unroutbar."))
+        if "uebergabeAnFachkanal" not in af:
+            out.append(("C28", "alert-on-failure.yml übergibt eine stumm-"
+                               "geschaltete Meldung nicht an ihren Fachkanal – "
+                               "WF-7C1F stand deshalb vom 19.11. bis 21.12.2026 "
+                               "offen (ein Melder ohne Schließpfad)."))
+        if "publication-delivery-slo" not in af:
+            out.append(("C28", "alert-on-failure.yml kennt den P1-Kanal "
+                               "(`<!-- publication-delivery-slo -->`) nicht – das "
+                               "Auslieferungsdefizit hätte keinen Besitzer."))
     return out
 
 
@@ -7631,6 +7718,52 @@ def _selftest():
             if "unbekannten Beleg" in f[1]]:
         failures.append("C28: ein stiller unbekannter Beleg bleibt unentdeckt "
                         "(#611).")
+    # (g) WF-7C1F (21.12.2026): Der fehlende Beleg wandert wieder in den
+    #     Auslieferungs-Schritt – genau die Vermischung, die dem Alerting am
+    #     16.12.2026 keinen Besitzer ließ.
+    vermischt = (
+        "        if: ${{ !cancelled() && steps.klasse.outputs.klasse == "
+        "'auslieferung' }}",
+        "        if: ${{ !cancelled() && (steps.klasse.outputs.klasse == "
+        "'auslieferung' || steps.klasse.outputs.klasse == 'unbekannt') }}")
+    if not [f for f in c28_klassen_routing(echte_klassenakte,
+                                           _wf_variante(vermischt, ""))
+            if "vermischt" in f[1]]:
+        failures.append("C28: eine erneute Vermischung von Auslieferung und "
+                        "fehlendem Beleg bleibt unentdeckt (WF-7C1F, 16.12.2026).")
+    # (h) Der Beleg-Schritt verschwindet – der Nachweis fiele in den
+    #     Auslieferungs-Schritt zurück.
+    ohne_beleg = ("      - name: BELEG FEHLT – kein lesbarer öffentlicher "
+                  "Nachweis (fail-closed)",
+                  "      - name: Belegprüfung (entfernt)")
+    if not [f for f in c28_klassen_routing(echte_klassenakte,
+                                           _wf_variante(ohne_beleg, ""))
+            if "keinen eigenen Schritt" in f[1]]:
+        failures.append("C28: ein fehlender Beleg-Schritt bleibt unentdeckt "
+                        "(WF-7C1F).")
+    # (i) Das Alerting verliert einen Rat – der rote Lauf nennt seine Klasse,
+    #     die Meldung antwortet generisch (Rückfall #611).
+    ohne_rat = dict(wflows_echt)
+    for pfad in list(ohne_rat):
+        if os.path.basename(pfad) == "alert-on-failure.yml":
+            ohne_rat[pfad] = ohne_rat[pfad].replace(
+                ": auslieferungDefizitFailed ? 'auslieferung-defizit'",
+                ": auslieferungDefizitFailed ? 'allgemein'")
+    if not [f for f in c28_klassen_routing(echte_klassenakte, ohne_rat)
+            if "auslieferung-defizit" in f[1]]:
+        failures.append("C28: ein fehlender Klassen-Rat im Fehler-Alerting "
+                        "bleibt unentdeckt (WF-7C1F).")
+    # (j) Die Übergabe an den Fachkanal fällt weg – der stummgeschaltete Kanal
+    #     wäre wieder ein Dauerläufer (19.11.–21.12.2026).
+    ohne_uebergabe = dict(wflows_echt)
+    for pfad in list(ohne_uebergabe):
+        if os.path.basename(pfad) == "alert-on-failure.yml":
+            ohne_uebergabe[pfad] = ohne_uebergabe[pfad].replace(
+                "uebergabeAnFachkanal", "keineUebergabe")
+    if not [f for f in c28_klassen_routing(echte_klassenakte, ohne_uebergabe)
+            if "Schließpfad" in f[1] or "Fachkanal" in f[1]]:
+        failures.append("C28: ein fehlender Schließpfad (Übergabe an den "
+                        "Fachkanal) bleibt unentdeckt (WF-7C1F).")
     # --- C29: Der Schreiber prüft, was über ihn entscheidet (#612) ----------
     # Von hier an prüft der SELFTEST die neue Regel mit Kunstbefunden. Der
     # echte Baum muss still bleiben; jede Sabotage muss GENAU ihren Zweig

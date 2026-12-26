@@ -1,175 +1,164 @@
 {
-  "2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich": {
-    "datei_sha256": "2e0a22433ffe7b2156b3e65d6fe85c9a8194aaf08b8f6e01e59167c905ecd65f",
+  "2026-12-26-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus": {
+    "datei_sha256": "e95e9492af5c2c9b605db48e4078408af2dbc38fb4f0d66a570204103fdb624e",
     "fassung_gewechselt": true,
-    "first": "2026-12-19T15:02:26Z",
-    "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
+    "first": "2026-12-26T11:07:27Z",
+    "grund": "Textverständnis-Gate nicht bestanden: R17-KEYWORD-DOPPEL: Verb „vergleichen“ steht zweimal im selben Satz: „Wer jetzt seine Kosten prüfen möchte, kann hier direkt vergleichen:   Reiseangebote vergleichen.“ – Keyword in eine fertige Satzscha",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:50498975725"
+      "run:51934365013"
     ],
-    "last": "2026-12-19T15:02:26Z",
-    "lauf": "run:50498975725",
-    "signatur": "quellen-gate nicht bestanden: quellenbasis fehlt – veröffentlichte ratgeber brauchen einen nicht-leeren `quellen:`-block im frontmatter (m<n>, #<n>–#<n>)"
+    "last": "2026-12-26T11:07:27Z",
+    "lauf": "run:51934365013",
+    "signatur": "textverständnis-gate nicht bestanden: r<n>-keyword-doppel: verb „vergleichen“ steht zweimal im selben satz: „wer jetzt seine kosten prüfen möchte, kann hier direkt vergleichen: reiseangebote vergleich"
   },
-  "2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich": {
-    "datei_sha256": "9501aedd3714a1429a00ba8da1524b72171f5d7110cc61e6bc240afdd318679d",
+  "2026-12-26-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch": {
+    "datei_sha256": "ecc18ad805208a8ad2e683e94a0ad7d86a3f5806c17166e4b9e6e1e3fbaea299",
     "fassung_gewechselt": true,
-    "first": "2026-12-19T15:02:26Z",
-    "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
-    "hits": 1,
-    "klasse": "heilbar",
-    "laeufe": [
-      "run:50498975725"
-    ],
-    "last": "2026-12-19T15:02:26Z",
-    "lauf": "run:50498975725",
-    "signatur": "quellen-gate nicht bestanden: quellenbasis fehlt – veröffentlichte ratgeber brauchen einen nicht-leeren `quellen:`-block im frontmatter (m<n>, #<n>–#<n>)"
-  },
-  "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen": {
-    "datei_sha256": "71081ae2861ad650b051b5d09f35d96d9b3f16c1a3da7baa0e6d3f0ec841f6a3",
-    "fassung_gewechselt": true,
-    "first": "2026-12-19T15:02:26Z",
-    "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
-    "hits": 1,
-    "klasse": "heilbar",
-    "laeufe": [
-      "run:50498975725"
-    ],
-    "last": "2026-12-19T15:02:26Z",
-    "lauf": "run:50498975725",
-    "signatur": "quellen-gate nicht bestanden: quellenbasis fehlt – veröffentlichte ratgeber brauchen einen nicht-leeren `quellen:`-block im frontmatter (m<n>, #<n>–#<n>)"
-  },
-  "2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober": {
-    "datei_sha256": "da793b9d331038974fb04ca42b46e8f7e16e1382293eedd4b5242512a9b4e1b1",
-    "fassung_gewechselt": true,
-    "first": "2026-12-19T15:02:26Z",
-    "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
-    "hits": 1,
-    "klasse": "heilbar",
-    "laeufe": [
-      "run:50498975725"
-    ],
-    "last": "2026-12-19T15:02:26Z",
-    "lauf": "run:50498975725",
-    "signatur": "quellen-gate nicht bestanden: quellenbasis fehlt – veröffentlichte ratgeber brauchen einen nicht-leeren `quellen:`-block im frontmatter (m<n>, #<n>–#<n>)"
-  },
-  "2026-12-19-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus": {
-    "datei_sha256": "d8f8f29b06830161ce8b18013dda1f34a5c143eba7fe5bba2811879ea08cd096",
-    "fassung_gewechselt": true,
-    "first": "2026-12-19T15:02:26Z",
-    "grund": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wiederhole den Check jährlich – fünf Minuten reichen für diese Routine.",
-    "hits": 1,
-    "klasse": "heilbar",
-    "laeufe": [
-      "run:50498975725"
-    ],
-    "last": "2026-12-19T15:02:26Z",
-    "lauf": "run:50498975725",
-    "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: wiederhole den check jährlich – fünf minuten reichen für diese routine."
-  },
-  "2026-12-19-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch": {
-    "datei_sha256": "a4cab28cde7b7eb9880d29b660f9b7262f26022f85b03ff28c5b0b78a4d0f59e",
-    "fassung_gewechselt": true,
-    "first": "2026-12-19T15:02:26Z",
+    "first": "2026-12-26T11:07:27Z",
     "grund": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:50498975725"
+      "run:51934365013"
     ],
-    "last": "2026-12-19T15:02:26Z",
-    "lauf": "run:50498975725",
+    "last": "2026-12-26T11:07:27Z",
+    "lauf": "run:51934365013",
     "signatur": "faktenfrische nicht bestanden: erstrecherche – noch nie faktengeprüft – keine veröffentlichung ohne aktuellen beleg"
   },
-  "2026-12-19-kreditkarte-ohne-fremdwaehrungsgebuehr-2026": {
-    "datei_sha256": "757a5b02018392ad34fa501bc267324be82af5a57fed82f03079d620b63a3bbf",
+  "2026-12-26-kreditkarte-ohne-fremdwaehrungsgebuehr-2026": {
+    "datei_sha256": "739ed3c7661153c5b8f6a9c1da971b04da0195a95b7075e3c8fc153ae7765eff",
     "fassung_gewechselt": true,
-    "first": "2026-12-19T15:02:26Z",
-    "grund": "Reserve-Qualitäts-Gate: Umfang: 1223 Wörter / 9063 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+    "first": "2026-12-26T11:07:27Z",
+    "grund": "Reserve-Qualitäts-Gate: Umfang: 1207 Wörter / 8924 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:50498975725"
+      "run:51934365013"
     ],
-    "last": "2026-12-19T15:02:26Z",
-    "lauf": "run:50498975725",
+    "last": "2026-12-26T11:07:27Z",
+    "lauf": "run:51934365013",
     "signatur": "reserve-qualitäts-gate: umfang: <n> wörter / <n> zeichen; premium verlangt mindestens <n>.<n> wörter und <n><score> zeichen"
   },
-  "2026-12-19-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen": {
-    "datei_sha256": "e8f4fb16f4e63628c59463ab8ef9789438739bd2b8cbe488211e8a38cf9544f6",
+  "2026-12-26-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen": {
+    "datei_sha256": "682b561063c969011fad0be77903b6ccaf225361513aa265ac7f9c53de67a831",
     "fassung_gewechselt": true,
-    "first": "2026-12-19T15:02:26Z",
-    "grund": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
+    "first": "2026-12-26T11:07:27Z",
+    "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:50498975725"
+      "run:51934365013"
     ],
-    "last": "2026-12-19T15:02:26Z",
-    "lauf": "run:50498975725",
-    "signatur": "faktenfrische nicht bestanden: erstrecherche – noch nie faktengeprüft – keine veröffentlichung ohne aktuellen beleg"
+    "last": "2026-12-26T11:07:27Z",
+    "lauf": "run:51934365013",
+    "signatur": "quellen-gate nicht bestanden: quellenbasis fehlt – veröffentlichte ratgeber brauchen einen nicht-leeren `quellen:`-block im frontmatter (m<n>, #<n>–#<n>)"
   },
-  "2026-12-19-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage": {
-    "datei_sha256": "c98e645fdff5a9dab54c8be3daaeca22974e7006dfdfbc2d8f52dfc1297e93af",
+  "2026-12-26-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage": {
+    "datei_sha256": "63a82fd445a1ba68ca85e03dcd768cf9879e4f33b12f9a2e34a5d17e107f32d0",
     "fassung_gewechselt": true,
-    "first": "2026-12-19T15:02:26Z",
-    "grund": "Reserve-Qualitäts-Gate: RS5: 3 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Das reduziert den Bedarf an Klimaanlagenbetrieb um bis zu 30 %.",
+    "first": "2026-12-26T11:07:27Z",
+    "grund": "Reserve-Qualitäts-Gate: Umfang: 832 Wörter / 6010 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:50498975725"
+      "run:51934365013"
     ],
-    "last": "2026-12-19T15:02:26Z",
-    "lauf": "run:50498975725",
-    "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: das reduziert den bedarf an klimaanlagenbetrieb um bis zu <n> %."
+    "last": "2026-12-26T11:07:27Z",
+    "lauf": "run:51934365013",
+    "signatur": "reserve-qualitäts-gate: umfang: <n> wörter / <n> zeichen; premium verlangt mindestens <n>.<n> wörter und <n><score> zeichen"
   },
-  "2026-12-19-stromspar-apps-so-findest-du-stromfresser-im-haushalt": {
-    "datei_sha256": "00bd15e3fd50c676d8e00adf48cd05c43aa64f69f24cefdf19cf83956d25f5d4",
+  "2026-12-26-stromspar-apps-so-findest-du-stromfresser-im-haushalt": {
+    "datei_sha256": "621324963d9b923e5db7b4bc07ea1b13fa7b7514e3f93df5a2887def7279e171",
     "fassung_gewechselt": true,
-    "first": "2026-12-19T15:02:26Z",
-    "grund": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Wenn du diese Schritte befolgst, hast du nach vier Wochen ein klares Bild.",
+    "first": "2026-12-26T11:07:27Z",
+    "grund": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:50498975725"
+      "run:51934365013"
     ],
-    "last": "2026-12-19T15:02:26Z",
-    "lauf": "run:50498975725",
-    "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: wenn du diese schritte befolgst, hast du nach vier wochen ein klares bild."
+    "last": "2026-12-26T11:07:27Z",
+    "lauf": "run:51934365013",
+    "signatur": "quellen-gate nicht bestanden: quellenbasis fehlt – veröffentlichte ratgeber brauchen einen nicht-leeren `quellen:`-block im frontmatter (m<n>, #<n>–#<n>)"
   },
-  "2026-12-19-vorrat-planen-leicht-gemacht-so-sparst-du-beim": {
-    "datei_sha256": "ab51b44f2fc23d13952c896e320034403f37563a8f62d498e0c14c05125f064c",
+  "2026-12-26-vorrat-planen-leicht-gemacht-so-sparst-du-beim": {
+    "datei_sha256": "d3570637aff67561c03e72d67dae8c5c430c0a0316ef0b13f542cbc313bb8540",
     "fassung_gewechselt": true,
-    "first": "2026-12-16T19:39:23Z",
+    "first": "2026-12-26T11:07:27Z",
+    "grund": "Reserve-Qualitäts-Gate: Umfang: 1027 Wörter / 6955 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+    "hits": 1,
+    "klasse": "heilbar",
+    "laeufe": [
+      "run:51934365013"
+    ],
+    "last": "2026-12-26T11:07:27Z",
+    "lauf": "run:51934365013",
+    "signatur": "reserve-qualitäts-gate: umfang: <n> wörter / <n> zeichen; premium verlangt mindestens <n>.<n> wörter und <n><score> zeichen"
+  },
+  "2026-12-26-waeschetrockner-kosten-im-vergleich": {
+    "datei_sha256": "ebc66b17c6eaa7ea2e3406df09964ea68da622f3c2df3c9c197c94833e1bd637",
+    "fassung_gewechselt": true,
+    "first": "2026-12-26T11:07:27Z",
+    "grund": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
+    "hits": 1,
+    "klasse": "heilbar",
+    "laeufe": [
+      "run:51934365013"
+    ],
+    "last": "2026-12-26T11:07:27Z",
+    "lauf": "run:51934365013",
+    "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: programmlänge – ein baumwoll‑standardprogramm dauert <n> minuten."
+  },
+  "2026-12-26-wasserkosten-senken-die-groessten-lecks-im-alltag-finden": {
+    "datei_sha256": "5d13307d4b6b530ae9e7f4af686909cb18807784296bbf99e35e713122e8a7f2",
+    "fassung_gewechselt": true,
+    "first": "2026-12-25T16:32:29Z",
     "geschont": true,
-    "grund": "Reserve-Qualitäts-Gate: Umfang: 1029 Wörter / 6980 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+    "grund": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Monatlicher Vergleich – Setze den neuen Stand nach 30 Tagen wieder ein, berechne die Differenz.",
     "heiler": [
-      "check_length.py"
+      "redaktions_standard.py",
+      "check_titles.py",
+      "lesbarkeit_heiler.py",
+      "profi_polish.py"
     ],
     "hits": 2,
     "klasse": "heilbar",
     "laeufe": [
-      "run:49879930562",
-      "run:50498975725"
+      "run:51810509032",
+      "run:51934365013"
     ],
-    "last": "2026-12-19T15:02:26Z",
-    "lauf": "run:50498975725",
-    "signatur": "reserve-qualitäts-gate: umfang: <n> wörter / <n> zeichen; premium verlangt mindestens <n>.<n> wörter und <n><score> zeichen"
+    "last": "2026-12-26T11:07:27Z",
+    "lauf": "run:51934365013",
+    "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: monatlicher vergleich – setze den neuen stand nach <n> tagen wieder ein, berechne die differenz."
   },
-  "2026-12-19-wlan-verbessern-verstaerker-oder-mesh-was-passt": {
-    "datei_sha256": "e09ad76e46d41c32613c554c7b3876e116474f603c3b8f9496ffbd566f4883aa",
+  "2026-12-26-wlan-repeater-vs-powerline": {
+    "datei_sha256": "3a2497d9c93651c6dbffa04ba481b51539173c8b6a6bf62a63181d32e0b27fe8",
     "fassung_gewechselt": true,
-    "first": "2026-12-19T15:02:26Z",
-    "grund": "Reserve-Qualitäts-Gate: Umfang: 948 Wörter / 6885 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+    "first": "2026-12-26T11:07:27Z",
+    "grund": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Koppeln – Drücke den Pair‑Knopf an beiden Powerline‑Adaptern innerhalb von 2 Minuten.",
     "hits": 1,
     "klasse": "heilbar",
     "laeufe": [
-      "run:50498975725"
+      "run:51934365013"
     ],
-    "last": "2026-12-19T15:02:26Z",
-    "lauf": "run:50498975725",
+    "last": "2026-12-26T11:07:27Z",
+    "lauf": "run:51934365013",
+    "signatur": "reserve-qualitäts-gate: rs<n>: <n> zahlenbehauptung(en) ohne satzbeleg oder klare modellannahme: koppeln – drücke den pair‑knopf an beiden powerline‑adaptern innerhalb von <n> minuten."
+  },
+  "2026-12-26-wlan-verbessern-verstaerker-oder-mesh-was-passt": {
+    "datei_sha256": "55fbc4dd67ada81fbb001696085263700cd243e531dfaa26cb753da1101ff8cc",
+    "fassung_gewechselt": true,
+    "first": "2026-12-26T11:07:27Z",
+    "grund": "Reserve-Qualitäts-Gate: Umfang: 1045 Wörter / 7580 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+    "hits": 1,
+    "klasse": "heilbar",
+    "laeufe": [
+      "run:51934365013"
+    ],
+    "last": "2026-12-26T11:07:27Z",
+    "lauf": "run:51934365013",
     "signatur": "reserve-qualitäts-gate: umfang: <n> wörter / <n> zeichen; premium verlangt mindestens <n>.<n> wörter und <n><score> zeichen"
   }
 }

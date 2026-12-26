@@ -1,15 +1,15 @@
 ---
-title: "Ferienwohnungen vergleichen: Was kostet eine Nacht mit"
+title: "Ferienwohnungen vergleichen: Was kostet eine Nacht"
 description: "Vergleiche Ferienwohnungen nach dem Endpreis je Nacht. Addiere Reinigung, Wäsche und Pflichtgebühren für dieselbe Belegung und Aufenthaltsdauer."
 kurzantwort: Der Mietpreis ist oft nur die Basis, während Gebühren für Putzen oder Wäsche den Preis treiben. Wer jede Mahlzeit auswärts isst, zahlt in der Wohnung am Ende oft mehr als im Hotel mit Halbpension.
-date: 2026-12-19T14:36:47Z
-draft: true
-reserve: true
+date: 2026-12-21T16:57:54Z
+draft: false
+reserve_published: 2026-12-21
 tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
 author: "Frank Hartung"
-keywords: ["Ferienwohnung Vergleich", "Nebenkosten Ferienwohnung", "Urlaubskosten planen", "Ferienwohnung", "Vergleich"]
+keywords: ["Ferienwohnung Vergleich", "Nebenkosten Ferienwohnung", "Urlaubskosten planen", "Ferienwohnung", "Ferienwohnungen vergleichen", "Ferienwohnungen", "vergleichen"]
 pin_title: "Ferienwohnungen vergleichen: Was kostet eine Nacht mit Nebenkosten?"
 pin_description: "*Werbung | Vergleiche Ferienwohnungen nach dem Endpreis je Nacht. Addiere Reinigung, Wäsche und Pflichtgebühren für dieselbe Belegung und Aufenthaltsdauer. Verteile eine einmalige Reinigung auf die tatsächliche Zahl der Nächte. Dieselbe Pauschale fällt bei einem Wochenende viel stärker ins Gewicht als bei zwei Wochen Urlaub."
 ai_generated: true
@@ -29,8 +29,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: bc12ad5e6893f89541464587cdc8aaeb98b4bfe1b365d7e25b5f27f2c7d02d41
-    geprueft_am: 2026-12-19
+    sha256: 98d7fd28d76df18eb498b50d6192d0fd39bcdd0803124311f96053e13ae8bf25
+    geprueft_am: 2026-12-22
 faktenfrische_aliases:
   - "2026-11-18-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
   - "2026-11-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
@@ -59,8 +59,23 @@ faktenfrische_aliases:
   - "2026-12-14-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
   - "2026-12-15-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
   - "2026-12-16-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich"
-faktencheck: 2026-12-16
+quellen:
+  - id: "Q1"
+    titel: "Online-Reisebüros: So vermeiden Sie Probleme bei der Urlaubsbuchung"
+    url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen/onlinereisebueros-so-vermeiden-sie-probleme-bei-der-urlaubsbuchung-11306"
+    herausgeber: "Verbraucherzentrale"
+    datum: "2026-07-23"
+  - id: "Q2"
+    titel: "Abzocke mit falschen Tickets und Unterkünften: So erkennen Sie Fakes"
+    url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen/abzocke-mit-falschen-tickets-und-unterkuenften-so-erkennen-sie-fakes-28594"
+    herausgeber: "Verbraucherzentrale"
+    datum: "2026-11-06"
+faktencheck: 2026-12-21
 ---
+
+
+
+
 
 Du scrollst durch endlose Listen von Unterkünften für deinen Sommerurlaub.
 Links lockt ein Hotelzimmer mit Frühstücksbuffet, rechts eine geräumige Wohnung mit eigenem Balkon.
@@ -159,7 +174,7 @@ Hier vergleichen wir die konkrete Leistung.
 
 Bietet das Hotel einen Pool?
 Verfügt die Wohnung über eine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/)?  
-Eine eigene Waschmaschine spart im Urlaub bares Geld.
+Eine eigene [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) spart im Urlaub bares Geld.
 **In einer Modellrechnung (Annahme: 5 € pro Waschgang im Waschsalon) spart eine Familie über zwei Wochen (Voraussetzung) einen spürbaren Betrag.**
 
 **Faustregel:** Rechne bei einer **Ferienwohnung** immer mindestens 30 % (Annahme) auf den reinen Mietpreis für Verpflegung und Nebenkosten oben drauf.
@@ -234,7 +249,7 @@ Hier sind die häufigsten Stolperfallen:
 
 * **Die Kleinkram-Falle:** Du kaufst im Urlaub Gewürze, Öl und Waschmittel neu, weil nichts in der Wohnung ist. Das kostet in der Modellrechnung (Annahme: Basiseinkauf) schnell 30 bis 50 €.
 * **Unterschätzte Parkgebühren:** In Städten wie Amsterdam oder München kostet ein Parkplatz oft 25 € (Annahme) pro Tag. In einer Woche sind das laut Modellrechnung 175 € zusätzlich zur Miete.
-* **Energiekosten-Schock:** In manchen Ländern wird Strom extra abgerechnet. Wer die Klimaanlage den ganzen Tag laufen lässt, zahlt am Ende drauf.
+* **[Energiekosten](../../posts/2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt/)-Schock:** In manchen Ländern wird Strom extra abgerechnet. Wer die Klimaanlage den ganzen Tag laufen lässt, zahlt am Ende drauf.
 * **Zeit ist Geld:** Wenn du jeden Tag eine Stunde mit Einkaufen und Kochen verbringst, verlierst du Urlaubszeit. Überlege dir, was dir deine Freizeit wert ist.
 
 Wer diese Fehler vermeidet, rechnet ehrlicher.
