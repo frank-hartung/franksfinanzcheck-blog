@@ -184,3 +184,33 @@ Zeitpunkte je Kanal (wird vom Workflow committed).
 
 Ein Kanal – ein Besitzer – ein Runbook – eine Kadenz. Genau diese Eindeutigkeit
 hat gefehlt, als #272 entstand.
+
+---
+
+## 8. Zweiter Auslöser für denselben Schließpfad (#1503, Option B)
+
+Seit 24.12.2026 schließt nicht mehr nur der stündliche Ausfall-Takt das
+Automations-Ticket: Ein grüner Deploy (`deploy.yml`, Job
+`watchdog-auto-close` nach `release-seal`) misst dieselbe Triage-SSOT
+(`bot_watchdog.run_all(triage=True, seit_lauf_id=…)`) sofort am Ende des
+Laufs und schließt das Ticket, wenn kein `owner == "auto"`-Befund mehr
+offen ist. Damit schwindet die Latenz von bis zu einer Stunde nach einem
+geheilten Ausfall (#1503), ohne dass die Kadenz- oder Besitzregeln dieses
+Dokuments geändert würden.
+
+Drei Sicherungen gelten unverändert:
+
+1. **Fünf Siegel-Belege dieses Laufs** (Siegel, Deploy-Job, Artefakt, Pages,
+   Lauf-ID) – ein verdrängter oder roter Deploy schließt nie (fail-closed).
+2. **Historien-Korrektur in der Messung** (`seit_lauf_id`): Der noch
+   laufende Heil-Deploy lässt seinen blockierten Vorgänger nicht mehr als
+   aktuellen Befund erscheinen; ein jüngerer Fehlschlag und `live-site`
+   bleiben dagegen stehen.
+3. **Option A bleibt Sicherheitsnetz**: stündlicher Ausfall-Takt,
+   täglicher Voll-Lauf und die Notification-Kadenz aus §3 sind unberührt.
+   Ein API-Fehler im Schließer bleibt als `::error::` sichtbar, macht den
+   grünen Deploy aber nicht nachträglich rot – der Watchdog übernimmt.
+
+SSOT und Gegenproben: `scripts/watchdog_deploy_close.py`,
+`scripts/tests/test_watchdog_deploy_close.py`,
+`docs/BOT-WATCHDOG-1503-SOFORTSCHLIESSEN-2026-12-24.md`.
