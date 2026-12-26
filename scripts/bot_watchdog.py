@@ -69,6 +69,17 @@ ZWEI TAKTE – MELDETAKT AN DEN AUSFALL GEBUNDEN (#676, 10.10.2026)
   an den Kalender: akute Befunde melden nach 0/1/6/24 h und danach alle 24 h,
   chronische Befunde behalten ihre 72-h-Kadenz (scripts/alert_router.py).
 
+DRITTER AUSLÖSER FÜR DEN SCHLIESSPFAD (#1503, Option B, 24.12.2026):
+  Ein grüner Deploy (`deploy.yml`, Job `watchdog-auto-close` nach
+  `release-seal`) misst dieselbe Triage-SSOT sofort am Ende des Laufs statt
+  erst zur nächsten vollen Stunde. Damit die Run-Historie während des
+  noch laufenden Heil-Deploys nicht dessen blockierten Vorgänger meldet,
+  kennt `run_all(triage=True, seit_lauf_id=…)` die Grenze `seit_lauf_id`:
+  `deploy_blockade()` und `deploy_ausfall_spur()` werten nur abgeschlossene
+  Läufe JÜNGER als dieser Referenzlauf. Die Historien-Korrektur sitzt damit
+  in der Messung, nicht in einem nachträglichen Wegfiltern von Befunden.
+  Der stündliche Ausfall-Takt und der Voll-Lauf bleiben das Sicherheitsnetz.
+
 Exit-Codes:
   0 = Lauf ok (Befunde stehen in Env/Report; Meldung macht der Router)
   2 = Selbsttest defekt
@@ -476,7 +487,25 @@ def syntax_detektor_sichtbar() -> tuple[bool, str]:
             return False, "Detektor meldet fehlerfreien Code als Befund"
     return True, ""
 
-def deploy_ausfall_spur(workflow_file=None, limit=15):
+
+def _ist_neuer_lauf(row, seit_lauf_id):
+    """Ist der abgeschlossene Lauf jünger als der Referenzlauf (#1503)?
+
+    `seit_lauf_id` grenzt die Historie auf Läufe ein, die NACH dem
+    gerade siegelnden Heil-Deploy abgeschlossen wurden. Während dieses
+    Laufs ist er selbst noch `in_progress`; der vorherige blockierte Lauf
+    darf dann nicht als aktuelle Ursache in den Befund wandern. Ein
+    nicht lesbarer `databaseId` gilt fail-closed als „nicht jünger“.
+    """
+    if seit_lauf_id is None:
+        return True
+    try:
+        return int(row.get("databaseId")) > int(seit_lauf_id)
+    except (TypeError, ValueError):
+        return False
+
+
+def deploy_ausfall_spur(workflow_file=None, limit=15, *, seit_lauf_id=None):
     """WARUM der Deploy nicht ausliefert – Job und Schritt, nicht nur „rot".
 
     Dauerheilung Issue #676 (09.10.2026): Der neueste Artikel lieferte 404,
@@ -495,6 +524,10 @@ def deploy_ausfall_spur(workflow_file=None, limit=15):
     Offline/gh-Fehler sind KEIN Befund: Der Aufrufer fällt dann auf die
     allgemeine Formulierung zurück (C2: eine nicht ausgeführte Messung ist
     kein Grün – aber auch kein erfundener Schuldiger).
+
+    Mit ``seit_lauf_id`` (#1503) zählen nur Fehlschläge abgeschlossener
+    Läufe, die jünger sind als dieser Referenzlauf – der blockierte
+    Vorgänger eines gerade grün siegelnden Heil-Deploys bleibt draußen.
     """
     workflow_file = workflow_file or DEPLOY_WORKFLOW
     if not _valid_workflow_file(workflow_file):
@@ -520,6 +553,8 @@ def deploy_ausfall_spur(workflow_file=None, limit=15):
     for row in rows:
         row = row or {}
         if (row.get("status") or "") != "completed":
+            continue
+        if not _ist_neuer_lauf(row, seit_lauf_id):
             continue
         schluss = (row.get("conclusion") or "").lower()
         if schluss == "success":
@@ -876,12 +911,18 @@ def deploy_blockade_finding(block_schritt, blockade_beleg=""):
         akut=True)
 
 
-def deploy_blockade(hours=30):
+def deploy_blockade(hours=30, *, seit_lauf_id=None):
     """Letzter abgeschlossener deploy.yml-Lauf: ist die Auslieferung blockiert?
 
     Rückgabe ``(lage, schritt, beleg)`` wie :func:`classify_deploy_jobs`.
     Bei gh-Fehlern oder fehlenden Läufen ist die Lage „unbekannt" – Offline
     ist kein Ausfall, und daraus darf kein Befund entstehen.
+
+    Mit ``seit_lauf_id`` (#1503) werden nur abgeschlossene Läufe jünger als
+    dieser Referenzlauf gewertet. Während eines grün siegelnden Heil-Deploys
+    ist dieser noch nicht abgeschlossen; ohne die Grenze meldete die Historie
+    weiterhin dessen blockierten Vorgänger und das Sofortschließen fände
+    keinen Weg zum Grün (Historien-Korrektur in der Messung selbst).
     """
     if not _valid_workflow_file(DEPLOY_WORKFLOW):
         return "unbekannt", "", "ungültiger Workflow-Dateiname"
@@ -905,13 +946,17 @@ def deploy_blockade(hours=30):
             continue
         if (row.get("status") or "") != "completed":
             continue
+        if not _ist_neuer_lauf(row, seit_lauf_id):
+            continue
         erstellt = _parse_ts(row.get("createdAt"))
         if erstellt is None or erstellt < cutoff:
             continue
         if kandidat is None or erstellt > kandidat[0]:
             kandidat = (erstellt, row.get("databaseId"))
     if kandidat is None:
-        return "unbekannt", "", f"kein abgeschlossener Deploy-Lauf in den letzten {hours} h"
+        grenze = (f" jünger als Lauf {seit_lauf_id}" if seit_lauf_id is not None else "")
+        return "unbekannt", "", (
+            f"kein abgeschlossener Deploy-Lauf{grenze} in den letzten {hours} h")
 
     lauf_id = str(kandidat[1])
     rc2, out2, err2 = run_cmd([
@@ -1588,7 +1633,7 @@ def check_pinterest_channel():
     return findings, f"Token OK (Quelle {source})"
 
 
-def run_all(triage=False):
+def run_all(triage=False, *, seit_lauf_id=None):
     """Alle Prüfungen – oder, im Ausfall-Takt, nur die Ausfall-Klasse.
 
     ``triage=True`` ist der stündliche Meldetakt (#676 Teil 2): read-only,
@@ -1599,6 +1644,13 @@ def run_all(triage=False):
     WICHTIG (Vertrag C2): Eine übersprungene Messung ist KEIN Grün. Die
     nicht gemessenen Checks stehen deshalb als ``ÜBERSPRUNGEN`` in der Env –
     niemals als ``OK``.
+
+    ``seit_lauf_id`` (#1503, Option B) begrenzt die Run-Historie der
+    Auslieferungs-Kette auf abgeschlossene Läufe jünger als dieser
+    Referenzlauf: Beim Sofortschließen nach einem grünen Deploy ist der
+    Heil-Lauf selbst noch nicht abgeschlossen, sein blockierter Vorgänger
+    darf dann nicht mehr als aktueller Befund gelten. Ohne Grenze bleibt
+    `run_all()` verhaltenstreu.
     """
     findings = []
     env = {}
@@ -1692,7 +1744,11 @@ def run_all(triage=False):
 
     # 3b Auslieferungs-Kette VOR der Live-Messung lesen: Der HTTP-Status ist
     # die Folge, der abgebrochene Deploy-Schritt die Ursache (#676).
-    deploy_lage, block_schritt, blockade_beleg = deploy_blockade()
+    if seit_lauf_id is None:
+        deploy_lage, block_schritt, blockade_beleg = deploy_blockade()
+    else:
+        deploy_lage, block_schritt, blockade_beleg = deploy_blockade(
+            seit_lauf_id=seit_lauf_id)
     if deploy_lage == "ausgeliefert":
         env["CHECK3B"] = "OK"
     elif deploy_lage == "uebersprungen":
@@ -1728,7 +1784,8 @@ def run_all(triage=False):
             # zeigten denselben Ausfall doppelt, einmal ohne Heilungsweg.
             findings.extend(live_site_findings(
                 slug, code, deploy_lage, block_schritt, blockade_beleg,
-                spur=deploy_ausfall_spur()))
+                spur=(deploy_ausfall_spur(seit_lauf_id=seit_lauf_id)
+                      if seit_lauf_id is not None else deploy_ausfall_spur())))
     else:
         env["CHECK3"] = "FAIL"
         findings.append(_f(
