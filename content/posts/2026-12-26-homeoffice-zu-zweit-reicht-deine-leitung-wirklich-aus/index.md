@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 8ceac99570aeccd99936c1a2608755516ef1c36fb75c4fa754af1fe67740ce37
+    sha256: 7d2e36036cf27de4f2806eeb74638abad58959ac5c2865df33f41c53de354918
     geprueft_am: 2026-12-26
 faktenfrische_aliases:
   - "2026-11-26-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus"
@@ -59,14 +59,13 @@ faktenfrische_aliases:
 faktencheck: 2026-12-24
 ---
 
-Montagmorgen, der wichtigste Call startet.  
-Plötzlich friert dein Bild ein.  
+Montagmorgen, dein wichtigster Call startet.  
+Plötzlich friert das Bild ein.  
 Dein Partner startet im Nebenzimmer ein Meeting.  
 Deine Stimme klingt für die anderen wie ein Roboter.  
 
 In vielen Haushalten scheitert das **Homeoffice zu zweit** an zu geringer digitaler Kapazität.  
-Meist liegt das Problem nicht an der Technik.  
-Oft fehlt die richtige Planung.  
+Meist liegt das Problem nicht an der Technik, sondern an fehlender Planung.  
 Du musst die Leitung teilen und deinen Bedarf genau kennen – nur so kontrollierst du deine Fixkosten und arbeitest flüssig.  
 
 ## Das Wichtigste in Kürze
@@ -230,5 +229,4 @@ Das sichert die Erreichbarkeit, verursacht aber meist zusätzliche Fixkosten fü
 Ein gut geplantes **Homeoffice Internet** bildet die Basis für entspanntes Arbeiten zu zweit.
 Es geht nicht darum, immer das teuerste Paket zu buchen.
 Vielmehr musst du verstehen, wo die Daten fließen und wo sie hängen bleiben.
-Mit dem 4K‑Prüfpfad behältst du die Kosten im Blick.
-Du sorgst dafür, dass die Leistung dort ankommt, wo sie gebraucht wird. Prüfe
+Mit dem 4K‑Prüfpfad behältst du die Kosten im Blick. Du sorgst dafür, dass die Leistung dort ankommt, wo sie gebraucht wird.

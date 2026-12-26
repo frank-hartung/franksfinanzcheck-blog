@@ -130,6 +130,13 @@
     "zuletzt_reaktiviert": "2026-10-07",
     "zustand": "pool"
   },
+  "essensplan-woche-weniger-spontankaeufe-mehr-geld": {
+    "seit": "2026-12-26",
+    "slug": "2026-12-26-essensplan-woche-weniger-spontankaeufe-mehr-geld",
+    "titel": "Essensplan Woche: Weniger Spontankäufe, mehr Geld",
+    "zuletzt_im_pool": "2026-12-26",
+    "zustand": "pool"
+  },
   "etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": {
     "reaktiviert": 1,
     "reaktiviert_mit": [
