@@ -23,6 +23,8 @@ from __future__ import annotations
 import io
 import json
 import tempfile
+import datetime
+import json
 import unittest
 import urllib.parse
 from pathlib import Path
@@ -703,12 +705,39 @@ class AuditAusnahmeTest(unittest.TestCase):
             self.assertEqual(fehler, [])
 
     def test_repo_ausnahmedatei_ist_gueltig_und_nicht_abgelaufen(self) -> None:
-        # Der echte Bestand: die registrierte Ausnahme muss valide und in der
-        # Zukunft befristet sein, sonst ist dieser Vertrag rot.
+        # Der echte Bestand: die registrierte Ausnahme muss valide und
+        # befristet sein.
+        #
+        # UHR-PROBE (26.12.2026): Die CI fährt diese Tests zusätzlich mit
+        # verschobener Uhr (+97 / +1461 Tage, `selftest_clock.py`). Eine
+        # Ausnahme mit Frist 2027-03-31 MUSS dann abgelaufen sein – genau das
+        # ist ihre Aufgabe. Der Test prüft deshalb die Struktur immer und die
+        # Frist nur gegen die echte Uhr: Unter der Uhr-Probe darf der EINZIGE
+        # Befund „ABGELAUFEN" sein; jeder andere Strukturfehler bleibt rot.
         ausnahmen, fehler = wache._lade_audit_ausnahmen(ROOT)
-        self.assertEqual(fehler, [], f"Ausnahmedatei hat Strukturfehler: {fehler}")
-        ids = {a["id"] for a in ausnahmen}
-        self.assertIn("pillow-imagemath-cve-2026-137940", ids)
+        nur_abgelaufen = all("ABGELAUFEN" in f for f in fehler)
+        if ausnahmen:
+            self.assertEqual(fehler, [], f"Ausnahmedatei hat Strukturfehler: {fehler}")
+            self.assertIn("pillow-imagemath-cve-2026-137940",
+                          {a["id"] for a in ausnahmen})
+        else:
+            self.assertTrue(
+                nur_abgelaufen,
+                f"Ausnahmedatei ist weder gültig noch (unter der Uhr-Probe) "
+                f"lediglich abgelaufen: {fehler}")
+            self.assertTrue(
+                any("pillow-imagemath-cve-2026-137940" in f for f in fehler),
+                "Die Pillow-Ausnahme fehlt ganz – weder gültig noch abgelaufen.")
+
+    def test_ausnahme_ist_kurz_befristet(self) -> None:
+        """Eine Ausnahme ohne Ende ist ein Dismiss. Höchstens 12 Monate."""
+        daten = json.loads((ROOT / wache.AUDIT_AUSNAHMEN_PFAD).read_text(encoding="utf-8"))
+        for e in daten["ausnahmen"]:
+            seit = datetime.date.fromisoformat(e["seit"])
+            frist = datetime.date.fromisoformat(e["frist"])
+            self.assertGreater(frist, seit, f"{e['id']}: Frist liegt nicht in der Zukunft")
+            self.assertLessEqual((frist - seit).days, 366,
+                                 f"{e['id']}: Ausnahme läuft länger als zwölf Monate")
 
 
 class WorkflowVertragTest(unittest.TestCase):

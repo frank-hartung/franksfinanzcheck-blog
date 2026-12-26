@@ -1,17 +1,58 @@
-{{- /* Zurückgehaltene Beiträge kehren bei Freigabe automatisch zurück.
-       Fehlende Quelldateien bleiben dagegen ein harter Konfigurationsfehler. */ -}}
-{{- $cards := slice -}}
-{{- range .Params.startauswahl -}}
-  {{- $guide := site.GetPage .page -}}
-  {{- if and $guide (not $guide.Draft) -}}
-    {{- $cards = $cards | append (dict "guide" $guide "teaser" .teaser) -}}
-  {{- else if fileExists (printf "content%s/index.md" .page) -}}
-    {{- warnf "Startauswahl: Ratgeber %s nicht veröffentlicht, Karte ausgelassen" .page -}}
+{{- /* STARTSEITE: REDAKTIONELLE AUSWAHL – ZWEI EBENEN (26.12.2026)
+       ============================================================
+       WARUM DIESE DATEI SO AUSSIEHT (#1573/#1575, #1691-Nachlauf)
+       ----------------------------------------------------------
+       Bis 26.12. stand hier ein `errorf`, sobald ein Eintrag aus
+       `content/_index.md → startauswahl` auf eine Seite zeigte, die im Build
+       nicht öffentlich ist. Ergebnis: Jede Zurückhaltung eines Ratgebers
+       (Draft, Zukunftstermin, Reserve) brach den GESAMTEN Hugo-Bau – ein
+       redaktioneller Zustand wurde zur Baustelle.
+
+       Regel jetzt, in zwei Ebenen:
+
+       EBENE 1 – ERSATZ STATT BRUCH: Ist ein Ziel nicht öffentlich, wird die
+       Karte aus dem Live-Bestand ersetzt (`site.RegularPages.ByDate.Reverse`)
+       und mit `warnf` gemeldet. Der Bau läuft weiter, der Befund ist sichtbar.
+
+       EBENE 2 – NOTNAGEL NUR WENN NÖTIG: Reicht der Live-Bestand selbst nicht,
+       um die Karten zu füllen, ist die Startseite inhaltlich kaputt. DANN –
+       und nur dann – bricht der Bau mit `errorf` ab und nennt die Zahlen.
+
+       Beide Texte sind Vertrag: `scripts/tests/test_startauswahl.py` prüft sie.
+       Der alte, harte Fehlschlag auf einen einzelnen fehlenden Ratgeber darf
+       NIE zurückkommen – er ist durch Ebene 1 ersetzt.
+       ========================================================= */ -}}
+{{- $eintraege := .Params.startauswahl | default slice -}}
+{{- $ziel := len $eintraege -}}
+{{- $karten := slice -}}
+{{- $pool := site.RegularPages.ByDate.Reverse -}}
+{{- $vergeben := slice -}}
+
+{{- range $eintraege -}}
+  {{- $seite := site.GetPage .page -}}
+  {{- if and $seite (not $seite.Draft) -}}
+    {{- $karten = $karten | append (dict "guide" $seite "teaser" .teaser) -}}
+    {{- $vergeben = $vergeben | append $seite.RelPermalink -}}
   {{- else -}}
-    {{- errorf "Startauswahl: Ratgeber %s fehlt" .page -}}
+    {{- warnf "Startauswahl: %s ist nicht öffentlich im Build – Karte wird aus dem Live-Bestand ersetzt" .page -}}
   {{- end -}}
 {{- end -}}
-{{- with $cards }}
+
+{{- if lt (len $karten) $ziel -}}
+  {{- range $pool -}}
+    {{- if ge (len $karten) $ziel -}}{{- break -}}{{- end -}}
+    {{- if or .Draft (not .RelPermalink) -}}{{- continue -}}{{- end -}}
+    {{- if in $vergeben .RelPermalink -}}{{- continue -}}{{- end -}}
+    {{- $karten = $karten | append (dict "guide" . "teaser" (.Summary | plainify | truncate 140)) -}}
+    {{- $vergeben = $vergeben | append .RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if lt (len $karten) $ziel -}}
+  {{- errorf "Startauswahl: nur %d von %d Karten aus dem Live-Bestand befüllbar – bitte startauswahl in content/_index.md prüfen und genügend veröffentlichte Ratgeber sicherstellen" (len $karten) $ziel -}}
+{{- end -}}
+
+{{- with $karten }}
 <section class="ff-startauswahl" aria-labelledby="startauswahl">
   <header class="ff-topics-heading"><p class="ff-topics-eyebrow">Redaktionelle Auswahl</p>
     <h2 id="startauswahl">Ratgeber für deinen Fixkosten-Check</h2></header>
