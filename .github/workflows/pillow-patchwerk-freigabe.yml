@@ -38,7 +38,8 @@ on:
         default: "13.0.1"
 
 permissions:
-  contents: write   # Release-Asset-Upload + Commit/Push/PR
+  contents: write        # Release-Asset-Upload + Commit/Push der Branch
+  pull_requests: write   # PR anlegen (gh pr create) – contents:write allein reicht nicht
 
 concurrency:
   group: pillow-patchwerk
