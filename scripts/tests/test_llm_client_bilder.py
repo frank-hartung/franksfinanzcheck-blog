@@ -12,12 +12,16 @@ from __future__ import annotations
 
 import base64
 import importlib.util
+import os
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[2]
 SKRIPT = ROOT / "scripts" / "llm_client.py"
+ECHTES_PROTOKOLL = ROOT / "data" / "ki_angebotsprotokoll.jsonl"
 
 
 def _load():
@@ -121,13 +125,25 @@ class BildTeile(unittest.TestCase):
             return "Beschreibung"
 
         lc._call_gemini = fake_gemini
+        # `_call_gemini` ist die Attrappe, `_post_json` nicht: Für den Client
+        # sieht das wie ein echter Anbieterruf aus, er protokolliert ihn. Der
+        # Eintrag gehört in eine Wegwerfdatei, nie in den versionierten Beleg.
+        vorher = ECHTES_PROTOKOLL.read_bytes()
         try:
-            antwort = lc.chat("gemini", prompt="p",
-                              bilder=[{"mime": "image/webp", "data": b"\x00"}])
+            with tempfile.TemporaryDirectory() as tmp:
+                umgelenkt = Path(tmp) / "angebotsprotokoll.jsonl"
+                with mock.patch.dict(os.environ,
+                                     {"KI_ANGEBOTSPROTOKOLL": str(umgelenkt)}):
+                    antwort = lc.chat("gemini", prompt="p",
+                                      bilder=[{"mime": "image/webp", "data": b"\x00"}])
+                self.assertEqual(
+                    len(umgelenkt.read_text(encoding="utf-8").splitlines()), 1)
         finally:
             lc.available, lc.key_for, lc._call_gemini = urspruenge
         self.assertEqual(antwort, "Beschreibung")
         self.assertEqual(aufgefangen["bild_teile"], [("image/webp", "AA==")])
+        self.assertEqual(ECHTES_PROTOKOLL.read_bytes(), vorher,
+                         "Testlauf hat in den echten KI-Beleg geschrieben")
 
     def test_chat_ohne_key_bleibt_none_auch_mit_bildern(self):
         ursprung = lc.available

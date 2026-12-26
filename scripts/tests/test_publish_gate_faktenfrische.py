@@ -160,21 +160,33 @@ class FaktenfrischeCollectorTests(unittest.TestCase):
             self.assertFalse(tool_error)
             self.assertIn("kfz", failures)
 
+    def _hold_datei(self, tmp: str, *, mit_quellen: bool = True) -> Path:
+        path = Path(tmp) / "hold" / "index.md"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        quellen = (
+            "quellen:\n"
+            '  - id: "Q1"\n'
+            '    titel: "Testquelle"\n'
+            '    url: "https://example.org/quelle"\n'
+            if mit_quellen else ""
+        )
+        path.write_text(
+            "---\n"
+            "title: Hold\n"
+            "draft: true\n"
+            "cadence_demoted: 2026-10-05T12:00:00Z\n"
+            'cadence_grund: "faktenfrische: Erstrecherche"\n'
+            + quellen +
+            "---\nText.\n",
+            encoding="utf-8",
+        )
+        return path
+
     def test_erfolgreiche_recherche_rearmt_nur_fakten_hold(self):
         import tempfile
 
         with tempfile.TemporaryDirectory() as tmp:
-            path = Path(tmp) / "hold" / "index.md"
-            path.parent.mkdir()
-            path.write_text(
-                "---\n"
-                "title: Hold\n"
-                "draft: true\n"
-                "cadence_demoted: 2026-10-05T12:00:00Z\n"
-                'cadence_grund: "faktenfrische: Erstrecherche"\n'
-                "---\nText.\n",
-                encoding="utf-8",
-            )
+            path = self._hold_datei(tmp)
             art = {"pfad": str(path), "slug": "hold",
                    "cadence_grund": "faktenfrische: Erstrecherche"}
 
@@ -183,6 +195,39 @@ class FaktenfrischeCollectorTests(unittest.TestCase):
             text = path.read_text(encoding="utf-8")
             self.assertIn("cadence_wait: true", text)
             self.assertIn("faktenfrische aufgehoben", text)
+
+    def test_rearm_ohne_quellenbasis_bleibt_im_hold(self):
+        """#1279: Frischer Stempel ohne belegte Quellen (M4) ist kein Rearm.
+
+        Genau dieser Fall stellte am 21.12.2026 Kandidaten live, die das
+        Gate am selben Tag zurückstufte – der Tages-Slot war verbrannt.
+        """
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = self._hold_datei(tmp, mit_quellen=False)
+            before = path.read_bytes()
+            art = {"pfad": str(path), "slug": "hold",
+                   "cadence_grund": "faktenfrische: Erstrecherche"}
+            self.assertFalse(faktenfrische.rearm_faktenfrische_hold(
+                art, "faktencheck: 2026-10-05"))
+            self.assertEqual(path.read_bytes(), before)
+
+    def test_rearm_mit_offenen_befunden_bleibt_im_hold(self):
+        """#1279: Offene Fachbefunde (F4) blockieren den Rearm auch mit Quellen."""
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = self._hold_datei(tmp)
+            before = path.read_bytes()
+            art = {"pfad": str(path), "slug": "hold",
+                   "cadence_grund": "faktenfrische: Erstrecherche"}
+            with patch.object(faktenfrische.ledger, "offene_befunde",
+                              return_value=[{"slug": "hold",
+                                             "befund": "Zahl unbelegt"}]):
+                self.assertFalse(faktenfrische.rearm_faktenfrische_hold(
+                    art, "faktencheck: 2026-10-05"))
+            self.assertEqual(path.read_bytes(), before)
 
 
 if __name__ == "__main__":

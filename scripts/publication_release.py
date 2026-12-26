@@ -188,6 +188,9 @@ def finish_reserve_if_needed() -> bool:
     vorhandene Kandidaten, die die echten Publish-Gates sofort bestehen.
     Wer den alten Notfall-Finish gezielt testen will, kann ihn explizit mit
     `ENABLE_ON_DEMAND_RESERVE_FINISH=1` aktivieren. Default: aus.
+    Die Kadenz-Endkontrolle aktiviert ihn per Env (#1279) – dann gezielt
+    nur für die Defizit-Anzahl Kandidaten, danach gelten unverändert die
+    harten Gates (kein Marathon, kein Gate-Verzicht).
     """
     if os.environ.get("ENABLE_ON_DEMAND_RESERVE_FINISH") != "1":
         print("Reserve-Finish on demand: übersprungen (deterministische Endkontrolle; "
@@ -207,9 +210,14 @@ def finish_reserve_if_needed() -> bool:
         return False
     try:
         import reserve_finisher
+        # #1279: Gezielt statt Marathon – nur so viele Kandidaten veredeln,
+        # wie das Tagesdefizit braucht (die Endkontrolle bleibt zeitlich
+        # begrenzt; der volle Ziel-Finish läuft separat in content-reserve).
+        ziel_offen = max(1, minimum - live)
         print(f"Reserve-Finish on demand: LIVE {live}/{minimum}, "
-              f"Pool {len(pool)} – explizit aktiviert.")
-        rc = reserve_finisher.finish()
+              f"Pool {len(pool)} – explizit aktiviert, gezielt auf "
+              f"{ziel_offen} Kandidat(en).")
+        rc = reserve_finisher.finish(max_candidates=ziel_offen)
         if rc != 0:
             print(f"⚠ Reserve-Finish on demand unvollständig (rc={rc}) – "
                   "trotzdem weiter mit harter Reserve-Prüfung.")
@@ -316,6 +324,19 @@ def promote_requeue_to_min(posts_dir=None, validator=None) -> list[str]:
     waren. Diese Funktion ist der deterministische zweite Griff: Kandidat
     temporär freigeben, echte Gates ausführen, bei Ablehnung bytegenau
     zurückstellen und den nächsten Kandidaten versuchen.
+
+    F4-Skip (WF-3CAD, 21.12.2026 – Nachlauf zu #1279): Kandidaten mit
+    offenen Fachbefunden überspringt auch dieser zweite Griff namentlich,
+    statt jeden einzeln mit Vorheilung, Qualitätsmessung, Hugo-Build und
+    STRICT-Gate zu verbrennen. Am 21.12.2026 traf das alle 12 wartenden
+    Re-Queue-Posts (594 offene Befunde blogweit) – die blinde Kadenz-
+    Förderung (`cadence_guard.requeue_to_capacity`) übersprang sie seit
+    #1279 bereits, die Endabnahme versuchte sie trotzdem. Überspringen
+    heißt nicht freigeben: Das Publish-Gate bleibt die harte Instanz für
+    jeden Kandidaten, der hier nicht übersprungen wird; ein übersprungener
+    Post bleibt bytegenau wartend, bis Recherche UND Befundbearbeitung
+    ihn reif machen. Ledger nicht ladbar → None = kein Skip (wie in
+    `cadence_guard.offene_befund_slugs`).
     """
     import cadence_guard as cg
     import park_state
@@ -329,6 +350,8 @@ def promote_requeue_to_min(posts_dir=None, validator=None) -> list[str]:
         return []
     minimum, _ = cg.effective_limits()
     validator = validator or accept_candidate
+    # F4-SSOT einmal je Griff lesen (None = unbekannt → kein Skip, s. o.).
+    offene_befunde = cg.offene_befund_slugs()
     published: list[str] = []
 
     def _load():
@@ -345,8 +368,17 @@ def promote_requeue_to_min(posts_dir=None, validator=None) -> list[str]:
         if held:
             print("  ⛔ Re-Queue-Fallback zurückgestellt "
                   "(Reserve-Sperre): " + ", ".join(held))
+        befund_blocked = sorted(
+            {p['slug'] for p in all_waiting
+             if offene_befunde is not None and p['slug'] in offene_befunde})
+        if befund_blocked:
+            print("  ⛔ Re-Queue-Fallback zurückgestellt "
+                  "(offene Fachbefunde): " + ", ".join(befund_blocked))
         waiting = [p for p in all_waiting
-                   if p['slug'] not in redirect_sources and not p.get('reserve_hold')]
+                   if p['slug'] not in redirect_sources
+                   and not p.get('reserve_hold')
+                   and (offene_befunde is None
+                        or p['slug'] not in offene_befunde)]
         waiting.sort(key=lambda p: (p['date_raw'], p['slug']))
         if not waiting:
             break

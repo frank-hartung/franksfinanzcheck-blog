@@ -1,13 +1,13 @@
-# Faktenfrische: Standby Kosten reduzieren: So entlarvst du Stromfresser
+# Faktenfrische: Standby-Kosten: Was ein Stromfresser wirklich kostet
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-10 12:56 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-26 11:15 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** frisch geprüft vor 43 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
-- **Suchbegriffe:** Standby Kosten, Stromfresser entlarven, Geräte abschalten sparen, Dauerverbraucher, Standby Kosten reduzieren, reduzieren, Strompreis, Gaspreis, Energie, Heizkosten, Photovoltaik, Grundversorgung
+- **Suchbegriffe:** Standby Kosten, Stromfresser entlarven, Geräte abschalten sparen, Dauerverbraucher, Standby Kosten reduzieren, reduzieren, Standby-Verbrauch messen, Standby Verbrauch messen, Strompreis, Gaspreis, Energie, Heizkosten
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
 
 ## Fundstellen
@@ -17,31 +17,29 @@
 - ✅ belegfähig · Herausgeber: Bundesnetzagentur
 - Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>
 
-> Title: Bundesnetzagentur - Energie
-> 
-> *   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)
->     *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)
-> 
-> *   [Breitbandversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)
->         *   [Kupfer-Glas-Migration](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)
->         *   [Funk und Frequenzen](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)
->   
+> ## Aktuelles
+> [2. Ausschreibung für Langzeitkapazitäten nach StromVKG - Gebotstermin 29. Dezember 2026](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Dez26/start.html "2. Gebotstermin \(29.12.2026\)") [FAQ zum Netzanschluss von Batteriegroßspeichern](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Speicher/start.html "Stromspeicher") [Verfahren zur Festlegung der Allgemeinen Netzentgeltsystematik Strom (AgNes)](https://www.bundesnetzagentur.de/DE/Beschlusskammern/GBK/Ebene1_Rahmen/AgNes/start.html "Festlegungsve
+
+### Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün
+
+- · Signal · Herausgeber: Verbraucherzentrale – Energie · Thu, 29 Oct 2026
+- Quelle: <https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen>
+
+> &amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband prüft eine Sammelklage gegen die Münch Energie GmbH &amp;amp; Co. KG, die hinter der Marke grüüün steht. Das Unternehmen hat kurzfristig angekündigt, die Belieferung von Privatkund:innen zum 31. Oktober 2026 einzustellen. Dabei hatte grüüün zuvor mit einer Preisgarantie von zehn Jahren geworben. &amp;amp;lt;/p&amp;amp;gt;
+
+### Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen
+
+- · Signal · Herausgeber: Verbraucherzentrale – Energie · Tue, 20 Oct 2026
+- Quelle: <https://www.vzbv.de/pressemitteilungen/energie-grundversorgung-verbraucherzentrale-fuer-mehr-schutz-vor-hohen-preisen>
+
+> &amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b)
+Status: Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
 
-- **luecke** – Der angegebene durchschnittliche Strompreis von 37,3 Cent/kWh (BDEW‑Schnitt) wird ohne Quellenangabe genannt. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
-- **luecke** – Die konkreten Jahreskosten (z. B. 32 € für 10 W Standby) beruhen auf dem nicht belegten Strompreis und werden nicht als Modellrechnung gekennzeichnet. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
-- **praezision** – Die Aussage, dass bestimmte Gerätegruppen (TV‑Ecke, Homeoffice, alte Audio‑Technik) zuerst zu senken „lohnt“, wird ohne messbare Daten oder Vergleichskriterien gemacht. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
-- **luecke** – Die Empfehlung, dass ein günstigerer Arbeitspreis der zweite wichtigste Hebel sei, fehlt jede Quelle oder regulatorische Einordnung. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
-- **luecke** – Ein relevanter regulatorischer Rahmen (z. B. Vorgaben der Bundesnetzagentur oder BDEW) wird nicht genannt, obwohl die Fundstelle darauf hinweist, dass solche Vorgaben existieren. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+_Keine Befunde gemeldet; Prüfstatus siehe oben._
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: 404)
-- Verbraucherzentrale – Energie: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

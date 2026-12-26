@@ -601,3 +601,150 @@ drei Heiler, Strukturvertrag), `WithdrawalTests.test_missing_parser_never_withdr
 in `scripts/tests/test_reserve_artifacts.py`,
 `ReserveNachweisWahrheitTests` in `scripts/tests/test_git_sync.py` (Vollmodus,
 `--push-only`, Werkzeugausfall).
+
+## 21.12.2026 – #1279: Die Defizit-Kette (blinde Förderung, stale Build, leere Reserve)
+
+**Befund:** Jeder Publikationstag seit 27.11.2026 unter dem Minimum von 2.
+Am 21.12.2026 stellte die Kadenz drei gate-blockierte Re-Queue-Posts live –
+und stufte sie am selben Tag wieder zurück. Der Deploy starb einen Schritt
+später am KI-Transparenz-Test, bevor die Quote-Nachfüllung laufen konnte.
+
+**Drei verkettete Ursachen, drei Reparaturen:**
+
+1. **Blinde Kadenz-Förderung bis zur Tages-Max** (`cadence_guard.py`).
+   `requeue_to_capacity()` füllte den Tag ohne jede Gate-Prüfung bis MAX (3)
+   und ignorierte die Neuproduktions-Reserve, die die Engine selbst schützt.
+   Jetzt: Im Defizit (live < Minimum) fördert die blinde Re-Queue nur bis
+   `max(Minimum, MAX − MIN_NEUE_PRO_TAG)`; Kandidaten mit offenen
+   Fachbefunden (F4, Ledger-SSOT) werden übersprungen. Validierte Förderung
+   bleibt `publication_release.promote_requeue_to_min`.
+2. **Rearm auf Zuruf** (`faktenfrische.py:rearm_faktenfrische_hold`).
+   Ein frischer `faktencheck`-Stempel legte Holds wieder in die Re-Queue –
+   auch mit offenen Befunden und ohne `quellen:`-Basis. Jetzt ist der Rearm
+   an beide Bedingungen geknüpft (keine offenen Befunde, belegte
+   Quellenbasis); sonst bleibt der Hold stehen.
+3. **Stale Build im Deploy** (`deploy.yml`). Build #1 lief *vor* dem
+   Publish-Gate; demotete das Gate Kandidaten, verglich der
+   KI-Transparenz-Test den alten Build mit dem mutierten Source und meldete
+   M5-Funde für Pages, die gar nicht mehr existierten. Der Schritt steht jetzt
+   nach allen Heilungen und dem letzten Rebuild und misst exakt das
+   auszuliefernde Artefakt.
+
+**Dazu:** Faktenfrische-Limit 27 → 30 (`data/agent_reach/faktenfrische.yaml`,
+gemessener Bedarf 28 + 2 Reserve; Budget 27 riss eine Frist, C45 war rot).
+Die Kadenz-Endkontrolle aktiviert per Env den *gezielten* Reserve-Finish
+(nur Defizit-Anzahl Kandidaten, danach unverändert die harten Gates –
+kein Marathon, kein Gate-Verzicht; Default bleibt aus, #258).
+
+**Betrieb:** Ein Tagesdefizit ist jetzt ehrlich sichtbar statt durch
+Promote/Demote-Churn verdeckt: Engine erzeugt neu (Reserve-Slot bleibt frei),
+die Endkontrolle füllt validiert nach (Re-Queue → gezielter Finish → Reserve),
+und jeder Schritt misst den Stand, der am Ende ausgeliefert wird.
+
+## 21.12.2026 – #1279-Nachlauf: Sitemap-Fallback + WAF-Operator-Auftrag
+
+**Befund:** Der öffentliche Nachweis (`publication_check.py --online`) verlangte
+beide Belege: URL in `/sitemap.xml` **und** Artikel per Direktabruf. Ließ die
+Cloudflare-WAF die Sitemap mit 403 abweisen (Allow-Regel für die Watcher-
+Kennung `FFC-Publication-Watch/1.0` existierte nur als Operator-Vormerkung),
+maß die SLO „Auslieferung fehlt“ – auch bei vorbildlich live stehenden
+Artikeln. Ein Messfehler der Infrastruktur wurde so zum falschen P1-Alarm.
+
+**Reparatur (`publication_check.py`):** Die Sitemap bleibt der Primärweg und,
+wenn erreichbar, Pflicht (Entdeckbarkeit ist Teil des Beweises). Ist sie
+*nicht* erreichbar, trägt die Direktprüfung der Artikel-URLs (HTTP 200,
+echter Artikelinhalt, kein Soft-404) den Nachweis allein – fail-closed bleibt:
+Fehlt ein Artikel auch direkt, bleibt der Tag rot. Der Beleg nennt den Weg
+(`nachweis: sitemap+direkt | direkt`, plus `sitemap_fehler`), der Lauf warnt
+laut per Annotation. Gemessen wird die *Auslieferung*; die blockierte Sitemap
+ist ein Infrastruktur-Hinweis, kein Auslieferungsdefizit mehr.
+
+**Operator-Auftrag (einmalig, Cloudflare-Dashboard, Zone
+`franksfinanzcheck.de`):** Sicherheits-Wache → WAF → Custom rules → Regel
+*ganz oben* anlegen:
+
+- **Name:** `FFC Publication Watch Sitemap erlauben`
+- **Bedingung (Expression):**
+  `(http.request.uri.path eq "/sitemap.xml" and http.user_agent contains "FFC-Publication-Watch/1.0")`
+  (Builder: Feld *URI Path* = `/sitemap.xml` **und** Feld *User Agent*
+  enthält `FFC-Publication-Watch/1.0`)
+- **Aktion:** **Skip** – für diese Regel alle angebotenen Komponenten
+  überspringen (übrige Custom Rules, Managed Rules, Rate Limiting,
+  Bot-/Super-Bot-Fight-Mode-Regeln).
+- **Verifikation:** Der nächste Publication-Delivery-Lauf protokolliert im
+  Beleg `sitemap: ok` und `nachweis: sitemap+direkt` ohne Warnung. Bis dahin
+  misst der Fallback direkt und warnt – gewollt, damit der Auftrag sichtbar
+  bleibt. Die Regel ist bewusst schmal (nur Watcher-Kennung, nur Sitemap-
+  Pfad); sie lockert keinen Bot-Schutz für die übrige Fläche.
+
+**Verifikation (21.12.2026, #1653):** `publication_check.py --selftest` grün
+(inkl. Fallback-Fälle); komplette Governance-Kette lokal reproduziert
+(`selftest_runner.py`: 313 Wachen + 626 Uhr-Proben grün) – der im PR-Gate
+rot gemeldete Rollen-Katalog war Bestandsdrift des Tages (zwei neue
+Live-Seiten), kein Defekt der Änderung.
+
+## 21.12.2026 – WF-7C1F: Die Klasse bestimmt den Rat (und den Schließpfad)
+
+**Befund (Lauf 49705649609, 16.12.2026, `schedule`):** Der öffentliche
+Nachweis war ehrlich rot – im Zielband fehlte öffentlich etwas. Der rote
+Schritt hieß „AUSLIEFERUNGS-DEFIZIT – öffentlicher Nachweis fehlt“ und deckte
+in seiner Bedingung **auch** `unbekannt` (kein lesbarer Beleg) ab. Das
+zentrale Fehler-Alerting liest nur den fehlgeschlagenen Schrittnamen; aus
+einem Sammelschritt kann es keinen Besitzer ableiten. Ergebnis: Meldung
+**#1280** (WF-7C1F) mit dem allgemeinen Rat – *„API-Key abgelaufen (GROQ/
+GEMINI)“*, *„GitHub-Ausfall prüfen“*, *„Workflow neu starten“*. Keine dieser
+drei Ursachen kann diesen Schritt auslösen: Er benutzt weder ein Modell noch
+eine Registry, und der Lauf hatte seine eigene Wiederherstellung (Kadenz-
+Backstop + Deploy) bereits gefahren.
+
+**Zweiter Befund (dieselbe Meldung):** #1280 stand vom **19.11. bis
+21.12.2026** offen. Sie schwieg bei jedem roten Lauf, weil die Fachkanäle
+`engine-deficit` (Tagesdefizit) und „P1: Öffentliche Artikel-Auslieferung
+unter Mindestziel“ den Zustand führten (#602-Stummschaltung) – und ein
+Kanal, der nicht mehr schreibt, hatte keinen Schließpfad. Genau die
+Sackgasse, gegen die der Alarm-Router gebaut wurde („Ein Melder ohne
+Schließpfad ist ein Dauerläufer“).
+
+**Reparatur 1 – getrennte Schritte (`publication-delivery.yml`):**
+
+| Klasse | Schritt | Besitzer |
+|---|---|---|
+| `quelle_unter` | „TAGESDEFIZIT – Fachmeldung engine-deficit ist zuständig“ | Defizit-Wache (`engine-deficit`) |
+| `quelle_ueber` | „KADENZ-ÜBERSCHUSS – Bestand über dem Tagesmaximum“ | Kadenz-Gate (stuft im Deploy zurück) |
+| `auslieferung` | „AUSLIEFERUNGS-DEFIZIT – öffentlicher Nachweis fehlt“ | Auslieferung selbst (Deploy/CDN, P1-Kanal) |
+| `unbekannt` | „BELEG FEHLT – kein lesbarer öffentlicher Nachweis (fail-closed)“ | der Nachweis selbst (Werkzeug/Artefakt) |
+
+Beide bleiben ehrlich rot (`exit 1`). Neu ist nur, dass der fehlende Beleg
+nicht mehr als Auslieferungsdefizit ausgegeben wird – *nicht gemessen* ist
+keine Aussage über die Website.
+
+**Reparatur 2 – ein Rat je Klasse (`alert-on-failure.yml`):** Die
+Schrittnamen werden gelesen und auf vier Runbook-Klassen abgebildet:
+`auslieferung-defizit`, `beleg-fehlt`, `kadenz-ueberschuss`, `tagesdefizit`.
+Jeder Rat nennt Besitzer, Beleg (Artefakt `publication-receipt`, `--klasse`,
+`cadence_guard.py --check`, `engine_issue.py --lage`) und den nächsten
+Schritt. Der allgemeine Rat ist für diesen Workflow nicht mehr erreichbar.
+
+**Reparatur 3 – Schließpfad (`uebergabeAnFachkanal`):** Gehört der Zustand
+nachweisbar einem Fachkanal (offen **und** für diesen Lauf frisch belegt:
+`engine-deficit`-Marker bzw. `<!-- publication-delivery-slo -->`), wird eine
+offene generische Meldung **an ihn übergeben und geschlossen** – mit
+Quittung im Body (Kanal, Nummer, Lauf, Rat dieser Meldung). Der bisherige
+Body bleibt darunter erhalten, damit Marker, `alert-jobs` und Alt-Titel-
+Erkennung (Dedupe, Aufräumlauf) unverändert funktionieren. Ist der Fachkanal
+nicht beweisbar, bleibt es fail-open: Dann entsteht die Meldung mit dem Rat
+ihrer Klasse.
+
+**Eingefroren:** Governance-Regel **C28** prüft beides am echten Baum
+(getrennte Schritte, ein Rat je Klasse, Übergabe statt Dauerläufer) und
+weist die Rückkehr jeder Hälfte mit einer eigenen Sabotageprobe nach
+(`governance_contract.py --selftest`, Fälle g–j). Verhalten:
+`scripts/tests/sim/alert_scoping_sim.mjs` (Szenarien „WF-7C1F: …“), Struktur:
+`scripts/tests/test_alert_scoping.py`,
+`scripts/tests/test_publication_delivery_workflow.py`.
+
+**Was diese Heilung NICHT tut:** Sie repariert keine Quote. Der Lauf vom
+16.12. war zusätzlich ein echter Auslieferungsbefund am gemessenen Tag; die
+Tageslage gehört weiter dem P1-Kanal (Beleg, Quittung, Nachmessung). Und ein
+fehlender LIVE-Artikel ist nie durch einen Schlüssel zu beheben – genau
+deshalb ist der Rat jetzt klassen-scharf.

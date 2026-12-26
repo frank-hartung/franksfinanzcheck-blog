@@ -42,7 +42,7 @@ quellen:
     url: "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
     herausgeber: "Statistisches Bundesamt"
     datum: "2026-08-14"
-faktencheck: 2026-11-05
+faktencheck: 2026-12-21
 ---
 
 Eine Gehaltserhöhung allein schafft noch keine Rücklage. Was am Monatsende bleibt, hängt auch davon ab, welche Ausgaben zusammen mit dem Einkommen steigen.

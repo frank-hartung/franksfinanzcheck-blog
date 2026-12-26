@@ -78,9 +78,16 @@ class BewertungTests(unittest.TestCase):
 
 
 class GesamturteilTests(unittest.TestCase):
-    def test_keine_gepruefte_seite_ist_stoerung(self):
+    def test_keine_gepruefte_seite_ist_ungeprueft_nicht_stoerung(self):
         urteil, anzahl = wache.gesamturteil([{"pfad": "/", "urteil": "UNGEPRUEFT"}])
-        self.assertEqual((urteil, anzahl), ("STOERUNG", 0))
+        self.assertEqual((urteil, anzahl), ("UNGEPRUEFT", 0))
+
+    def test_unvollstaendige_abdeckung_darf_kein_gruen_erzeugen(self):
+        urteil, anzahl = wache.gesamturteil([
+            {"pfad": "/", "urteil": "GUT"},
+            {"pfad": "/x/", "urteil": "UNGEPRUEFT"},
+        ])
+        self.assertEqual((urteil, anzahl), ("UNGEPRUEFT", 1))
 
     def test_befund_gewinnt_gegen_ungerpueft(self):
         urteil, anzahl = wache.gesamturteil([
@@ -151,13 +158,26 @@ class LaufTests(unittest.TestCase):
         self.assertEqual(code, 1, out)
         self.assertIn('"urteil": "SCHLECHT"', out)
 
-    def test_ohne_felddaten_ungerpueft_ist_kein_befund_aber_stoerung(self):
+    def test_crux_ohne_daten_ist_ungeprueft_exit_3_keine_stoerung(self):
         with tempfile.TemporaryDirectory() as tmp:
             datei = Path(tmp) / "antwort.json"
             datei.write_text(json.dumps({"lighthouseResult": {"categories": {}}}), encoding="utf-8")
             code, out, _ = self._lauf("--fixture", str(datei), "--ziel", "/", "--json")
-        self.assertEqual(code, 2, out)
-        self.assertIn("UNGEPRUEFT", out)
+        self.assertEqual(code, 3, out)
+        self.assertIn('"urteil": "UNGEPRUEFT"', out)
+        self.assertIn('"klasse": "KEINE_FELDDATEN"', out)
+
+    def test_teilweise_crux_abdeckung_bleibt_ungeprueft_exit_3(self):
+        responses = [_antwort(), {"lighthouseResult": {"categories": {}}}]
+        with patch.object(wache, "hole", side_effect=responses), \
+             patch.dict("os.environ", {"GITHUB_ACTIONS": "true"}):
+            code, out, err = self._lauf("--ziel", "/", "--ziel", "/x/",
+                                        "--datum", "2026-12-01", "--json")
+        self.assertEqual(code, 3, out)
+        self.assertIn('"urteil": "UNGEPRUEFT"', out)
+        self.assertIn('"klasse": "TEILWEISE_FELDDATEN"', out)
+        self.assertIn("::warning::", err)
+        self.assertNotIn("::error::", err)
 
     def test_netzfehler_ist_stoerung_nicht_befund(self):
         with patch.object(wache, "hole", side_effect=urllib.error.URLError("kein Netz")):
@@ -178,32 +198,34 @@ class LaufTests(unittest.TestCase):
         """
         with patch.object(wache, "hole", side_effect=urllib.error.URLError("kein Netz")), \
              patch.dict("os.environ", {"GITHUB_ACTIONS": "true"}):
-            code, out, _ = self._lauf("--ziel", "/", "--datum", "2026-10-26")
+            code, out, err = self._lauf("--ziel", "/", "--datum", "2026-10-26")
+        meldung = out + err
         self.assertEqual(code, 2)
-        self.assertIn("::error::", out, "ohne ::error:: entsteht keine Annotation")
-        self.assertIn("NETZ", out, "die Klasse muss in der Meldung stehen")
-        self.assertIn("Nächster Schritt", out,
+        self.assertIn("::error::", meldung, "ohne ::error:: entsteht keine Annotation")
+        self.assertIn("NETZ", meldung, "die Klasse muss in der Meldung stehen")
+        self.assertIn("Nächster Schritt", meldung,
                       "die Klasse ohne Handlung lässt den Menschen raten")
 
-    def test_keine_felddaten_klasse_steht_in_der_annotation(self):
-        """Hauptpfad: alle Antworten da, CrUX leer (KEINE_FELDDATEN).
+    def test_keine_felddaten_klasse_ist_warning_mit_ungeprueft_status(self):
+        """Alle Antworten da, CrUX leer: Coverage-Hinweis, kein API-Ausfall.
 
-        Befund 01.12.2026 (#1152): Der Wochenlauf meldete Exit 2 ohne
-        Klasse, obwohl `diagnostiziere()` KEINE_FELDDATEN bestimmt hatte –
-        die Emission lief nur im Leerfall (`not punkte`). Der Hauptpfad
-        muss dieselbe ::error::-Meldung mit Klasse und Handlung liefern.
+        Das Feldurteil bleibt UNGEPRUEFT und liefert Exit 3; die Annotation
+        ist eine Warnung. Damit schließt ein reiner Messweg-Ausfall das
+        Ticket nicht dauerhaft offen, ohne die CWV-Prüfung grün zu behaupten.
         """
         with tempfile.TemporaryDirectory() as tmp:
             datei = Path(tmp) / "antwort.json"
             datei.write_text(json.dumps({"lighthouseResult": {"categories": {}}}),
                              encoding="utf-8")
             with patch.dict("os.environ", {"GITHUB_ACTIONS": "true"}):
-                code, out, _ = self._lauf("--fixture", str(datei), "--ziel", "/",
-                                          "--datum", "2026-12-01", "--json")
-        self.assertEqual(code, 2, out)
-        self.assertIn("::error::", out, "ohne ::error:: entsteht keine Annotation")
-        self.assertIn("KEINE_FELDDATEN", out, "die Klasse muss in der Meldung stehen")
-        self.assertIn("Nächster Schritt", out,
+                code, out, err = self._lauf("--fixture", str(datei), "--ziel", "/",
+                                            "--datum", "2026-12-01", "--json")
+        meldung = out + err
+        self.assertEqual(code, 3, out)
+        self.assertIn("::warning::", meldung, "fehlende CrUX-Abdeckung ist kein Messwegfehler")
+        self.assertNotIn("::error::", meldung)
+        self.assertIn("KEINE_FELDDATEN", meldung, "die Klasse muss in der Meldung stehen")
+        self.assertIn("Nächster Schritt", meldung,
                       "die Klasse ohne Handlung lässt den Menschen raten")
 
     def test_ohne_github_keine_annotationszeile(self):

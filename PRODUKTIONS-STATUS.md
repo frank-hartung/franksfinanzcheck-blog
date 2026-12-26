@@ -1,20 +1,18 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-20 23:19 UTC  
+**Stand:** 2026-12-25 23:50 UTC  
 **Stufe:** P1  
-**Befund:** Am letzten Publikationstag (Freitag, 2026-12-18) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 11 förderfähig in der Re-Queue, 12 von Gates gehalten (ältester 9 Tage: faktenfrische: 78969434dfaab5679386 (praezision): Pauschale 15 %‑Ersparnis‑Regel ohne Quellenangabe oder Modellkennzeichnung.; 9d58e6c24ba4e9f56d26 (praezision): Der Artikel nen…)
+**Befund:** Heute (Freitag, 2026-12-25) ist ein Publikationstag – alle Slots vorbei, **0 Artikel** erschienen (Ziel: 2). – Bestand: 12 förderfähig in der Re-Queue, 12 von Gates gehalten (ältester 14 Tage: Redaktions-Standard: RS2, RS3)
 
 | Kennzahl | Wert |
 |---|---|
-| Heute | 2026-12-20 (Sonntag) |
-| Publikationstag heute | nein |
-| Artikel letzter Publikationstag (2026-12-18) | 0 |
-| Letzter Artikel überhaupt | 2026-12-16 (4 Tage her) |
-| Live-Artikel gesamt | 92 |
-| Förderfähig in der Re-Queue | 11 |
+| Heute | 2026-12-25 (Freitag) |
+| Publikationstag heute | ja |
+| Artikel letzter Publikationstag (2026-12-25) | 0 |
+| Letzter Artikel überhaupt | 2026-12-23 (2 Tage her) |
+| Live-Artikel gesamt | 96 |
+| Förderfähig in der Re-Queue | 12 |
 | Von Gates gehalten (braucht Korrektur) | 12 |
 | Mindestziel/Tag | 2 |
 
 _Wird bei jedem Lauf aktualisiert (auch bei Leerlauf) – diese Datei kann nicht einfrieren._
-
-**Zusatzbefund:** Die Content-Engine hat heute gar keinen Lauf abgeschlossen.

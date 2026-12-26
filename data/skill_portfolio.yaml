@@ -214,6 +214,9 @@ produktion:
   - skill: emil-design-eng
     rolle: "Detailhandwerk an Interaktion und Motion: Easing, Timing, Hover-/Druck-Feedback, prefers-reduced-motion – Grundlage des Bewegungs-Audits und der Wache B1–B6"
     kanaele: [website]
+  - skill: ponytail
+    rolle: "Minimalismus-Disziplin im Code: kleinstmögliche Änderung, YAGNI – Bestands- und Werkzeugpflege ohne Überbau"
+    kanaele: [website]
   verbreitung:
   - skill: social
     rolle: "Mastodon- und Instagram-Texte, Repurposing der Artikel"
