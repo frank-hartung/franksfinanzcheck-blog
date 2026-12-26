@@ -34,9 +34,10 @@ in den Bestand. Ein Wochenlauf, der Commits erzeugt, wäre selbst eine
 Änderungsquelle am Messgegenstand.
 
 ```
-Felddaten  →  Befund  ⇒ Lauf rot (Exit 1)        – echte Besucher betroffen
-           →  Störung ⇒ Lauf rot (Exit 2)        – ungeprüft ist nicht sauber
-Labor      →  Befund  ⇒ Warnung im Lauf, Bericht – Diagnose, kein Blocker
+Felddaten  →  SCHLECHT ⇒ Lauf rot (Exit 1)           – echte Besucher betroffen
+           →  Messwegstörung ⇒ Lauf rot (Exit 2)     – Ergebnis unzuverlässig
+           →  keine CrUX-Abdeckung ⇒ Warnung (Exit 3) – Feldurteil UNGEPRÜFT
+Labor      →  Befund ⇒ Warnung im Lauf, Bericht     – Diagnose, kein Blocker
 ```
 
 Diese Trennung ist der Kern: Ein Laborlauf über CDN und Mobilfunk-Drosselung
@@ -73,16 +74,22 @@ Google liefert das Urteil gleich mit.
 
 - Das **schlechteste** Einzelurteil bestimmt das Seitenurteil. Eine Seite mit
   gutem LCP und schlechtem INP ist nicht „gut".
-- **Keine Felddaten = UNGEPRÜFT**, niemals GRÜN. Eine neue Seite mit zu wenig
-  Traffic wird nicht als gesund geführt.
-- **Keine einzige geprüfte Seite = STÖRUNG** (Exit 2). Dann stimmt etwas an der
-  Messung nicht (Domain, API, Quote) – nicht an der Seite.
+- **Keine Felddaten = UNGEPRÜFT**, niemals ein grünes CWV-Urteil. Eine neue
+  Seite mit zu wenig Traffic wird nicht als gesund geführt.
+- **API erfolgreich, aber keine/teilweise CrUX-Abdeckung = Exit 3 + Warnung.**
+  Der Messweg ist technisch gelaufen; die Seite bleibt fachlich UNGEPRÜFT.
+  Eine erfolgreiche GitHub-Action ist in diesem Fall ausdrücklich **kein**
+  Performance-Nachweis. Erwartbar geringe Reichweite löst damit keinen
+  technischen Incident aus – ohne Daten zu erfinden oder Gates zu lockern.
+- **API-/Netzfehler oder kein abrufbares Ziel = STÖRUNG (Exit 2).** Dann ist
+  tatsächlich der Messweg zu reparieren.
 - Der Schlüssel fehlt in der Ausgabe, auch im JSON.
 
-Exit: `0` kein Feldbefund · `1` Befund (mindestens eine Seite `SCHLECHT`) ·
-`2` Störung (Netz, API, kein Ziel messbar).
+Exit: `0` Felddaten bewertet, kein `SCHLECHT` · `1` CrUX-Befund `SCHLECHT` ·
+`2` Messweg-/API-Störung · `3` erfolgreiche Abrufe, aber CrUX-Abdeckung fehlt
+(`UNGEPRÜFT`).
 
-### Wenn die Feldmessung selbst rot ist
+### Wenn die Feldmessung warnt oder rot ist
 
 Ein roter Wochenlauf ist zuerst eine Frage: **Seite schlecht oder Messung
 kaputt?** Die Antwort steht im Artefakt `web-vitals-woche`
@@ -91,23 +98,25 @@ kaputt?** Die Antwort steht im Artefakt `web-vitals-woche`
 | Exit | Bedeutung | Richtiger nächster Schritt |
 |---|---|---|
 | `1` | CrUX-Urteil `SCHLECHT` | Labor derselben URL ansehen, Ursache an der Seite beheben |
-| `2` | Störung: API, Netz, kein Ziel messbar | Messweg reparieren – **nicht** die Seite |
+| `2` | Technische Störung: API, Netz, kein Ziel abrufbar | Messweg reparieren – **nicht** die Seite |
+| `3` | API antwortete, CrUX-Abdeckung fehlt | UNGEPRÜFT belassen; Bericht/Warnung lesen – kein Performance-Tuning |
 | leer | Schritt hat kein Urteil abgegeben | fail-closed: Bericht und Job-Protokoll prüfen |
 
-Seit 22.11.2026 nennt die Wache die Ursache ihres Exit 2 selbst – im
-Bericht, im JSON (`diagnose`), im Verlauf und in der Annotation des Laufs
-(`🧭 …`). Damit ist „nicht messbar“ nicht mehr gleich „Seite schlecht“:
+Die Wache nennt die Ursache im Bericht, JSON (`diagnose`), Verlauf und –
+je nach Art – als Fehler- oder Warnannotation:
 
 | Klasse | Bedeutung | Nächster Schritt |
 |---|---|---|
 | `DROSSELUNG` | HTTP 429 (PSI-Kontingent / fehlender Schlüssel) | `PSI_API_KEY` als Secret hinterlegen bzw. Kontingent prüfen |
 | `NETZ` | Timeout / Verbindungsfehler | Lauf wiederholen, Runner-/Netzlage prüfen |
 | `API` | anderer HTTP-Fehler | Antwortcode und Zielliste prüfen |
-| `KEINE_FELDDATEN` | API antwortet, CrUX hat keine Daten (zu wenig Traffic) | Reichweite/Zielliste prüfen – **kein Performance-Tuning** |
-| `TEILWEISE` | einige Ziele gestört, andere gemessen | nur die gestörten Ziele prüfen |
+| `KEINE_FELDDATEN` | API antwortet, CrUX hat nirgends Daten (zu wenig Traffic) | Exit 3 + Warnung; Reichweite/Zielliste prüfen – **kein Performance-Tuning** |
+| `TEILWEISE_FELDDATEN` | API erfolgreich, aber nur ein Teil der Ziele hat CrUX-Daten | Exit 3 + Warnung; Gesamturteil bleibt UNGEPRÜFT |
+| `TEILWEISE` | einige Ziele technisch gestört, andere gemessen | Exit 2; nur die gestörten Ziele prüfen |
 
-Der Exit-Code bleibt unverändert fail-closed: Ohne Felddaten gibt es kein
-grünes Urteil. Die Klasse sagt nur, **wen** der Befund adressiert.
+Fail-closed gilt für das **Feldurteil**: Ohne vollständige Felddaten gibt es
+kein GUT. Exit 3 bedeutet lediglich, dass der Messweg funktioniert hat und
+keine technische Störung vorliegt; der Bericht bleibt UNGEPRÜFT.
 
 Seit 04.11.2026 (#1026) gilt das auch für den Rand:
 

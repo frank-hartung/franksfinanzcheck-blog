@@ -1,10 +1,8 @@
 {
- "generated_at": "2026-12-16T18:52:28.526492+00:00",
- "exit_code": 1,
- "checked": 91,
+ "generated_at": "2026-12-23T15:52:32.533536+00:00",
+ "exit_code": 0,
+ "checked": 96,
  "healing_attempted": [],
- "still_affected": [
-  "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen"
- ],
+ "still_affected": [],
  "errors": []
 }

@@ -1007,6 +1007,7 @@ def selbsttest() -> int:
 
         for rel in ("layouts/_partials/head.html", "layouts/_partials/schema_article.html",
                     "layouts/_partials/cover.html", "layouts/_partials/ff_voice_toolbar.html",
+                    "layouts/_partials/artikel_einzeln.html", "layouts/_partials/ai-disclosure.html",
                     "layouts/_partials/ki_provenienz.html",
                     "layouts/_partials/_funcs/ki_modalitaeten.html",
                     "assets/css/extended/ff-voice.css", "static/premium/ff-voice.js",

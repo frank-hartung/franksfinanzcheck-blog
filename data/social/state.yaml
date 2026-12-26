@@ -2014,6 +2014,93 @@ history:
     und freie Heizkörper.'
   ref: '117820410949295649'
   ai: false
+- posted_at: '2026-12-21T14:13:21.492213+01:00'
+  channel: mastodon
+  slug: 2026-10-05-die-50-30-20-regel-einfach-erklaert
+  title: '50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum'
+  angle: zitat
+  url: https://mastodon.social/@FranksFinanzcheck/117824474849347306
+  ok: true
+  text: '„Nutze die 50‑30‑20‑Regel, um deine Ausgaben zu steuern.“ 📊
+
+    50 % des Nettoeinkommens für Grundbedürfnisse, 30 % für Wünsche, 20 % für Sparen
+    oder Schuldenabbau.
+
+    https://franksfinanzcheck.de/posts/2026-10-05-die-50-30-20-regel-einfach-erklaert/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+    #Frugalismus #Geldsparen #BudgetPlanen #503020Regel'
+  ref: '117824474849347306'
+  ai: true
+- posted_at: '2026-12-23T13:27:50.583019+01:00'
+  channel: mastodon
+  slug: 2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug
+  title: 'Finanzieller Puffer: Der Rechenweg in fünf Minuten'
+  angle: zahl
+  url: https://mastodon.social/@FranksFinanzcheck/117835620355071926
+  ok: true
+  text: '1.500 € – Ein Notgroschen sollte meist drei bis sechs Monate deiner festen
+    Lebenshaltungskosten abdecken.
+
+
+    Bei 1.500 € monatlichen Fixkosten sind das grob 4.500 € bis 9.000 €.
+
+
+    https://franksfinanzcheck.de/posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+
+    #Frugalismus #Geldsparen #Notgroschen #FinanziellerPuffer'
+  ref: '117835620355071926'
+  ai: false
+- posted_at: '2026-12-23T20:38:09.739857+01:00'
+  channel: mastodon
+  slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  title: '5 einfache Frugalismus-Tricks für den Alltag: Geld sparen'
+  angle: vergleich
+  url: https://mastodon.social/@FranksFinanzcheck/117837312550475833
+  ok: true
+  text: 'Mehr finanziellen Spielraum: 50 €–200 € extra im Monat mit nur wenigen Anpassungen
+    💡. Modellrechnungen zeigen, wie zwei oder drei Änderungen 50 € bis 200 € mehr
+    Spielraum schaffen können. https://franksfinanzcheck.de/posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+    #Frugalismus #Geldsparen #MinimalistischLeben'
+  ref: '117837312550475833'
+  ai: true
+- posted_at: '2026-12-25T13:22:35.372376+01:00'
+  channel: mastodon
+  slug: 2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro
+  title: 'Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung'
+  angle: zahl
+  url: https://mastodon.social/@FranksFinanzcheck/117846924284039901
+  ok: true
+  text: 'Spätsommer-Check: In 60 Minuten sparst du Zeit und senkst deine Gasrechnung
+    ⏱️
+
+    15 Minuten Rechnung & Vertrag prüfen, 10 Minuten Zähler dokumentieren, 25 Minuten
+    Heizkörper & Thermostate kontrollieren, 10 Minuten Maßnahmen sortieren.
+
+    https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+    #Gaspreis #Preisgarantie #Gasrechnung #Heizkosten'
+  ref: '117846924284039901'
+  ai: true
+- posted_at: '2026-12-25T20:21:58.789335+01:00'
+  channel: mastodon
+  slug: 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife
+  title: 'Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife'
+  angle: vergleich
+  url: https://mastodon.social/@FranksFinanzcheck/117848573407976919
+  ok: true
+  text: 'Gaspreisgarantie nutzen oder So sicherst du dir stabile Tarife?
+
+
+    Wer jetzt handelt, kann sich langfristig einen festen Gastarif sichern und macht
+    seine Ausgaben für die kommenden Winter kalkulierbar.
+
+
+    https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+
+    #Gaspreis #Preisgarantie #Gasrechnung #Heizkosten'
+  ref: '117848573407976919'
+  ai: false
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -2039,4 +2126,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-20T21:36:13.307010+01:00'
+updated_at: '2026-12-25T20:22:03.209377+01:00'

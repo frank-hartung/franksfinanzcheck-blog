@@ -1,11 +1,11 @@
 # Faktenfrische: Haushaltsbuch führen: App, Excel oder Stift im Vergleich
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-04 12:28 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-21 10:22 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** frisch geprüft vor 38 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Haushaltsbuch führen, Haushaltsbuch App, Excel Haushaltsbuch Vorlage, Ausgaben tracken, 50 30 20 Regel, Budgetplanung, Fixkosten senken, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
@@ -17,35 +17,25 @@
 - ✅ belegfähig · Herausgeber: Deutsche Bundesbank
 - Quelle: <https://www.bundesbank.de/de/presse/pressenotizen>
 
-> Title: Suche
+> 1. Pressemitteilungen
 > 
-> URL Source: https://www.bundesbank.de/de/presse/pressenotizen
+> ##  Pressemitteilungen 
+>   * Seite drucken 
 > 
-> Final URL: https://www.bundesbank.de/de/presse/pressemitteilungen
-> 
-> Markdown Content:
-> *   [Hauptnavigation](https://www.bundesbank.de/de/presse/pressemitteilungen#main-navigation " Sprung zur Hauptnavigation")
-> *   [Suche](https://www.bundesbank.de/de/presse/pressemitteilungen#header-search "Sprung zur Suche")
-> *   [Inhaltsbereich](https://www.bundesbank.de/de/presse/pressemitteilungen#main-content "Sprung zum Inhaltsbereich")
-> 
-> # Service Navigation
-> 
-> *   [Kontakt](https://www.bundesbank.de/de/startseite/kontakt "Kontakt")
+> #  Pressemitteilungen 
+> Suche nach Pressemitteilungen der Deutschen Bundesbank
+>   * Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht
+> 18.12.2026 Pressemitteilung  Deutsche Bundesbank 
+> Die Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung. "Die Konjunktur zeigte sich stärker als in der Juni-Prognose erwartet", erklärte Bundesbankpräsident Joachim Nagel. "Der Aufschwung wird in den kommenden Jahren von dr
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
+Status: geprüft (gemini:gemini-3-flash-preview); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Behauptung, dass 60 % der Haushalte in Deutschland ihr Geld nicht nachverfolgen, wird mit einer Auswertung der Stiftung Warentest angegeben, jedoch fehlt ein entsprechender Nachweis.
-- **luecke** – Angabe, dass 58 % der Nutzer ihr Haushaltsbuch digital führen, beruft sich angeblich auf Statista 2025, jedoch wird keine Quelle genannt.
-- **luecke** – Sparpotenzial‑Beispiele (z. B. DSL‑Tarifwechsel von 44 € auf 24 €) enthalten konkrete Zahlen ohne Quellenangabe.
-- **praezision** – Die Aussage, dass die 50‑30‑20‑Regel für ein Nettoeinkommen von 2.500 € realistisch sei, wird ohne Hinweis auf regionale Unterschiede oder empirische Daten präsentiert.
-- **praezision** – Versprechen, dass ein Haushaltsbuch „schnell“ zeigt, welche Posten sich lohnen, ist nicht quantifiziert und fehlt an konkreten Evidenzangaben.
+- **luecke** – Die Angabe, dass Lebenshaltungskosten oft über 50 % des Nettoeinkommens liegen, ist ein unbelegtes Marktdatum. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
+- **luecke** – Spezifische Marktdaten zu Strompreisen (42 ct/kWh) und DSL-Tarifen sowie der Referenzverbrauch (3.500 kWh) fehlen in den Quellen.
+- **luecke** – Der für App-Anbieter relevante Regulierungsrahmen (Zulassungspflicht für Kontoinformationsdienste) wird erwähnt, aber nicht durch die BaFin-Quelle belegt.
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

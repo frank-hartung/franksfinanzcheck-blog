@@ -44,6 +44,9 @@ Schablone erzeugt die Fehler reproduzierbar bei jedem neuen Artikel.
 * Es bleibt **eine** Form: `„{Keyword} im Check: {erster Absatz}"` – eine
   Apposition nach Doppelpunkt. Sie ist in jedem Kasus und mit jedem
   Keyword-Typ (Substantiv, Verbalphrase, Produktname) grammatisch korrekt.
+  **Überholt seit 24.12.2026:** `heal_first_paragraph()` ist entfernt. Ein
+  fehlendes Keyword im ersten Absatz wird nur noch gemeldet
+  (`docs/QUALITAETS-REGELWERK.md`, Journal 24.12.2026).
 * `DICHTE_SCHABLONEN` folgen derselben Regel: Doppelpunkt vor dem Keyword,
   Keyword am Satzende, keine Flexion.
 * Der `--selftest` prüft die Schreibweise jetzt **wortgleich** für drei

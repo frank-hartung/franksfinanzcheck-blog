@@ -629,6 +629,21 @@ und Test in beide Richtungen. Betriebsanleitung:
 
 ## 🧾 Änderungsjournal (nur Qualitäts-Regelwerk)
 
+- **24.12.2026 (Einstiege gehören der Redaktion):** Keine drei Stunden nach
+  dem Merge von #1679 hatte die Automatik alle sieben überarbeiteten Ratgeber
+  verändert.
+  (1) `keyword_optimizer.py` setzte „{Keyword} im Check:“ vor vier Einstiege und
+  das Keyword doppelt vor eine Description. Ursache: Der Vergleich erkannte
+  Zusammensetzungen nicht („Gaspreisgarantie“ enthält „Preisgarantie“). Neu:
+  Kernwörter ab acht Buchstaben zählen auch am Wortende, und ein fehlendes
+  Keyword im ersten Absatz wird **nur gemeldet, nie eingesetzt**. Die Bewertung
+  bleibt gleich (174 Artikel verglichen, keine Abweichung). (2) `casing_guard.py`
+  schrieb „zwölf raten“ und „zu Fragen“. Neu: `raten` steht in `C12_NOMINAL`,
+  und nach „zu“ lässt C15 Wörter stehen, die auch Verb sind (`C15_ZU_INFINITIV`).
+  Beide Fälle liegen im Selbsttest. (3) Zwei Testmodule schrieben bei jedem Lauf
+  Testzeilen in `data/ki_angebotsprotokoll.jsonl`; zwei gleiche Zeilen hielten
+  den Deploy an (#1684). Neu: `KI_ANGEBOTSPROTOKOLL` wird bei jedem Aufruf
+  gelesen, nicht nur beim Import.
 - **01.10.2026 (Einzigartigkeits-Audit, Issue #490):** Das Duplikat-Audit misst
   ab sofort **Fließtext statt Navigation** und trennt **Veröffentlichtes von
   Entwürfen**. Drei Änderungen, eine Linie — ein Befund zählt nur, wenn er

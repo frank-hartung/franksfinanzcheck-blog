@@ -1,11 +1,11 @@
 # Faktenfrische: Kreditkarte vergleichen: Kostenlos und sicher zahlen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-04 12:29 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-21 10:22 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** frisch geprüft vor 38 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Kreditkarte vergleichen, kostenlose Kreditkarte, Kreditkarte ohne Jahresgebühr, Kreditkarte Ausland gebührenfrei, Fremdwährungsgebühr vermeiden, Kreditkarte Sicherheit, beste Kreditkarte 2026, Kreditkarte mit Reiseversicherung, Girokonto, Kreditkarte, Zinsen, Tagesgeld
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
@@ -17,35 +17,26 @@
 - ✅ belegfähig · Herausgeber: Deutsche Bundesbank
 - Quelle: <https://www.bundesbank.de/de/presse/pressenotizen>
 
-> Title: Suche
+> 1. Pressemitteilungen
 > 
-> URL Source: https://www.bundesbank.de/de/presse/pressenotizen
+> ##  Pressemitteilungen 
+>   * Seite drucken 
 > 
-> Final URL: https://www.bundesbank.de/de/presse/pressemitteilungen
-> 
-> Markdown Content:
-> *   [Hauptnavigation](https://www.bundesbank.de/de/presse/pressemitteilungen#main-navigation " Sprung zur Hauptnavigation")
-> *   [Suche](https://www.bundesbank.de/de/presse/pressemitteilungen#header-search "Sprung zur Suche")
-> *   [Inhaltsbereich](https://www.bundesbank.de/de/presse/pressemitteilungen#main-content "Sprung zum Inhaltsbereich")
-> 
-> # Service Navigation
-> 
-> *   [Kontakt](https://www.bundesbank.de/de/startseite/kontakt "Kontakt")
+> #  Pressemitteilungen 
+> Suche nach Pressemitteilungen der Deutschen Bundesbank
+>   * Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht
+> 18.12.2026 Pressemitteilung  Deutsche Bundesbank 
+> Die Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung. "Die Konjunktur zeigte sich stärker als in der Juni-Prognose erwartet", erklärte Bundesbankpräsident Joachim Nagel. "Der Aufschwung wird in den kommenden Jahren von dr
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b)
+Status: geprüft (gemini:gemini-3-flash-preview); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Die Behauptung, dass eine gute Kreditkarte im Jahr nichts kostet (keine Jahres‑ und keine Fremdwährungsgebühr), wird ohne jegliche Quelle angegeben.
-- **luecke** – Angaben zum Fremdwährungsentgelt von „fast zwei Prozent“ bei Zahlungen in fremder Währung fehlen jede belegbare Referenz.
-- **luecke** – Die Angabe, dass Sollzinsen bei Teilzahlung zwischen 12 % und 20 % liegen, ist nicht mit einer Quelle belegt.
-- **luecke** – Die Aussage, dass die kostenlose Sperr‑Notrufnummer 116 für alle Karten in Deutschland gilt, wird nicht durch eine Quelle gestützt.
-- **praezision** – Formulierungen wie „einige Anbieter ohne Auslandsgebühr gehören zu den besten Karten für Reisen“ sind pauschal und ohne messbare Daten unpräzise.
+- **praezision** – Die Haftungsgrenze von 50 Euro ist kein frei gewählter Modellwert, sondern die gesetzliche Obergrenze für Verbraucher bei nicht autorisierten Zahlungen vor der Sperranzeige gemäß Zahlungsdiensterecht.
+- **praezision** – Das Versprechen, die 'besten Tarife' zu finden, ist ohne Nennung der Auswahlkriterien und der Marktabdeckung unpräzise; Portale zeigen systembedingt nur eine Auswahl des Gesamtmarktes.
+- **luecke** – Für die Angabe des üblichen Kreditrahmens (500 bis 5.000 €) fehlt ein Beleg durch Marktdaten oder eine Referenz auf Verbraucherschutz-Standards, da dies als Marktfaktum positioniert wird.
+- **luecke** – Angesichts der laut Bundesbank-Prognose vom Dezember 2026 anhaltend erhöhten Inflation ist der Hinweis auf potenziell weiter steigende Sollzinsen für die Kostenplanung des Lesers relevant. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

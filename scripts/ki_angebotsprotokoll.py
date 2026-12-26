@@ -58,10 +58,23 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-#: Standardpfad. Die Umgebungsvariable dient nur dazu, Tests und Probeläufe
-#: von der echten Belegdatei zu trennen – sie ersetzt keinen Eintrag.
-PROTOKOLL = Path(os.environ.get("KI_ANGEBOTSPROTOKOLL")
-                or ROOT / "data" / "ki_angebotsprotokoll.jsonl")
+#: Standardpfad der echten Belegdatei.
+PROTOKOLL = ROOT / "data" / "ki_angebotsprotokoll.jsonl"
+
+
+def _ziel(pfad: Path | str | None = None) -> Path:
+    """Zieldatei – die Umgebungsvariable wird bei JEDEM Aufruf gelesen.
+
+    `KI_ANGEBOTSPROTOKOLL` trennt Tests und Probeläufe von der echten
+    Belegdatei; sie ersetzt keinen Eintrag. Bis 24.12.2026 wurde sie nur beim
+    Import ausgewertet. Hatte ein anderes Testmodul dieses Modul schon geladen,
+    blieb die Umlenkung wirkungslos: Ein voller Suite-Lauf schrieb vier
+    Testzeilen in die echte Datei. Zwei davon waren einmal identisch, und das
+    Doppel-Verbot des Gates hielt damit den Deploy an (#1684).
+    """
+    if pfad:
+        return Path(pfad)
+    return Path(os.environ.get("KI_ANGEBOTSPROTOKOLL") or PROTOKOLL)
 
 #: Zwecke sind ein geschlossenes Vokabular: Ein Eintrag, dessen Zweck niemand
 #: einordnen kann, taugt als Nachweis nicht.
@@ -115,7 +128,7 @@ def protokolliere(zweck: str, provider: str, modell: str, prompt: str,
                   aufrufer: str | None = None, pfad: Path | None = None,
                   jetzt: dt.datetime | None = None) -> bool:
     """Hängt einen Eintrag an. Kein Exception bei Schreibfehlern."""
-    ziel = Path(pfad) if pfad else Path(PROTOKOLL)
+    ziel = _ziel(pfad)
     prompt_hash, prompt_laenge = _eingabe(prompt)
     if isinstance(antwort, (bytes, bytearray)):
         antwort_hash = hashlib.sha256(bytes(antwort)).hexdigest()
@@ -149,7 +162,7 @@ def protokolliere(zweck: str, provider: str, modell: str, prompt: str,
 
 
 def eintraege(pfad: Path | None = None) -> list[dict]:
-    ziel = Path(pfad) if pfad else Path(PROTOKOLL)
+    ziel = _ziel(pfad)
     if not ziel.is_file():
         return []
     out = []
@@ -251,7 +264,7 @@ def _anbieter_slug(wert) -> str:
 
 def pruefe(pfad: Path | None = None) -> tuple[list[dict], dict]:
     """(funde, kennzahlen). Strukturfehler sind Befunde, keine Ausnahme."""
-    ziel = Path(pfad) if pfad else Path(PROTOKOLL)
+    ziel = _ziel(pfad)
     eintrag_liste = eintraege(ziel)
     funde = []
     for eintrag in eintrag_liste:
@@ -341,7 +354,7 @@ def snapshot(pfad: Path | None, ziel: Path) -> int:
         print("❌ Kein Protokoll vorhanden – ein leerer Beleg belegt nichts.",
               file=sys.stderr)
         return 1
-    quelle = Path(pfad) if pfad else Path(PROTOKOLL)
+    quelle = _ziel(pfad)
     if ziel.exists():
         print(f"❌ {ziel} existiert bereits. Ein Beleg wird nicht ersetzt.",
               file=sys.stderr)

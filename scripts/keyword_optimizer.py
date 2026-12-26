@@ -23,7 +23,8 @@ Ebene 3 – PREMIUM-HEALING (neu 09/2026, Issue #303):
       100–155 Zeichen UND ≤ 985 px). Die alten Schreiber-Grenzen (160)
       sind seit WF-7B6B / #925 (29.10.2026) entfernt: Dieser Heiler hatte
       damit eine Description mit 1011 px geschrieben.
-    • Erster Absatz: Keyword in den ersten 250 Zeichen injizieren
+    • Erster Absatz: wird NUR gemeldet, nie umgeschrieben (24.12.2026) –
+      der Einstieg gehört der Redaktion, siehe `hat_keyword` / `check_article`
     • H2/H3: erste H2 mit Keyword anreichern, falls keine H2 Keyword trägt
     • Dichte: bei <0,3% natürlich 2-3 Vorkommen ergänzen
   Idempotent, self-tested, fail-closed – wie alle FrankAutoOps-Gates.
@@ -82,6 +83,39 @@ def norm(s):
     s = re.sub(r"[üùúû]", "ue", s)
     s = re.sub(r"ß", "ss", s)
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+# Ab dieser Länge zählt das Kernwort auch als ENDE eines Kompositums. Kürzere
+# Kernwörter träfen zufällig („Reise“ steckt in „Kreise“).
+KOMPOSITUM_MIN = 8
+
+
+def hat_keyword(text: str, main_kw: str) -> bool:
+    """Steht das Haupt-Keyword oder sein Kernwort im Text?
+
+    EINE Definition für Prüfung und Heilung. Sie stand vorher als Kopie in
+    `check_article`, `heal_article_file` und im Selbsttest.
+
+    Kernwort ist das erste Wort ab drei Zeichen. Im Deutschen steht es auch am
+    Ende eines Kompositums: „Gaspreisgarantie“ trägt „Preisgarantie“. Vorfall
+    24.12.2026: Diese Form galt als fehlend, der Heiler schrieb deshalb
+    „Preisgarantie Gas: Gaspreisgarantie: Prüfe …“ und kürzte das Satzende weg.
+    """
+    text = norm(text)
+    nk = norm(main_kw)
+    if not nk:
+        return False
+    if nk in text:
+        return True
+    core = next((t for t in nk.split() if len(t) >= 3), nk)
+    for w in text.split():
+        if w.startswith(core):
+            return True
+        if len(w) >= 4 and core.startswith(w):
+            return True
+        if len(core) >= KOMPOSITUM_MIN and w.endswith(core):
+            return True
+    return False
 
 
 def split_fm(content: str):
@@ -150,13 +184,6 @@ def _selftest() -> list[str]:
                     err.append(f"dichte_saetze: „{wort}“ doppelt in „{satz}“")
             if not satz.endswith("."):
                 err.append(f"dichte_saetze: kein Satzende in „{satz}“")
-    for kw_fp in ("Bankgebühren sparen", "Online-Konten", "Gasrechnung senken"):
-        geheilt = heal_first_paragraph("Ein ganz normaler Einleitungsabsatz ohne das "
-                                  "Stichwort, lang genug für die Heilung.", kw_fp)
-        if kw_fp not in geheilt:
-            err.append(f"heal_first_para: Keyword nicht wortgleich bei „{kw_fp}“")
-        if kw_fp.lower() != kw_fp and kw_fp.lower() in geheilt:
-            err.append(f"heal_first_para: Keyword kleingeschrieben bei „{kw_fp}“")
     if dichte_saetze("") or dichte_saetze(None):
         err.append("dichte_saetze: leeres Keyword liefert Sätze")
     # Idempotenz: eine zweite Heilung darf nichts mehr anfügen.
@@ -171,22 +198,14 @@ def _selftest() -> list[str]:
     if norm("Gasrechnung senken") != "gasrechnung senken":
         err.append("norm Gasrechnung")
 
-    def has_kw(text, kw):
-        nk = norm(kw)
-        core = next((t for t in nk.split() if len(t) >= 3), nk)
-        if nk in norm(text):
-            return True
-        for w in norm(text).split():
-            if w == core or w.startswith(core):
-                return True
-            if len(w) >= 4 and core.startswith(w):
-                return True
-        return False
-
-    if not has_kw("Frugalismus-Tipps: Sparen ohne Frust", "Frugalismus-Tipps"):
-        err.append("has_kw Titel")
-    if not has_kw("Gasrechnung senken im Spätsommer", "Gasrechnung senken"):
-        err.append("has_kw Gas")
+    if not hat_keyword("Frugalismus-Tipps: Sparen ohne Frust", "Frugalismus-Tipps"):
+        err.append("hat_keyword Titel")
+    if not hat_keyword("Gasrechnung senken im Spätsommer", "Gasrechnung senken"):
+        err.append("hat_keyword Gas")
+    if not hat_keyword("Gaspreisgarantie: Prüfe deinen Vertrag.", "Preisgarantie Gas"):
+        err.append("hat_keyword erkennt das Kernwort im Kompositum nicht")
+    if hat_keyword("Weite Kreise im Garten.", "Reise buchen"):
+        err.append("hat_keyword: kurzes Kernwort trifft zufällig („Reise“ in „Kreise“)")
 
     t = safe_title_cut("Frugalismus-Tipps: Sparen ohne Frust – Vier Tricks gegen teure Alltagsfehler im Haushalt", 60)
     if "frugalismus" not in norm(t):
@@ -239,11 +258,6 @@ def _selftest() -> list[str]:
     # der Schreiber erfindet keine Verletzung und keine halbe Zeile.
     if heal_description("W" * 300, "Strom") != "W" * 300:
         err.append("#925: unheilbarer Text wurde verändert")
-
-    body = "Lukas steht im Supermarkt vor dem Regal.\n\nZweiter Absatz."
-    nb = heal_first_paragraph(body, "Frugalismus-Tipps")
-    if "frugalismus" not in norm(nb[:300]):
-        err.append("heal_first_paragraph verliert Keyword")
 
     body2 = "Intro.\n\n## Warum dein Mindset wichtig ist\n\nText."
     nb2 = heal_h2(body2, "Frugalismus-Tipps")
@@ -387,15 +401,12 @@ def heal_description(old_desc: str, main_kw: str, body: str = "") -> str:
 
 
 def erster_para_index(paras: list) -> int:
-    """Index des ersten FLIESSABSATZES – eine Quelle für Prüfung und Stempel.
+    """Index des ersten FLIESSABSATZES – für die Keyword-Prüfung des Einstiegs.
 
-    BOT-WATCHDOG #614 (07.10.2026): `check_article` prüfte die ersten 350
-    ZEICHEN, `heal_first_paragraph` stempelte den ersten Fließabsatz. Bei
-    Reserve-Entwürfen liegt der aber hinter Transparenzhinweis, Kasten und
-    „Das Wichtigste in Kürze" – die beiden Fenster sahen also auseinander.
-    Folge: Jeder Lauf meldete „Keyword fehlt", stempelte erneut und der
-    Stempel blieb außerhalb des Prüffensters (aus einem wurden drei, vier,
-    fünf). Beide Seiten benutzen deshalb jetzt dieselbe Auswahl.
+    BOT-WATCHDOG #614 (07.10.2026): Bei Reserve-Entwürfen liegt der erste
+    Fließabsatz hinter Transparenzhinweis, Kasten und „Das Wichtigste in
+    Kürze", also außerhalb der ersten 350 Zeichen. Die Prüfung sieht deshalb
+    beides: das Zeichenfenster und diesen Absatz.
     """
     for i, p in enumerate(paras):
         t = p.strip()
@@ -414,46 +425,6 @@ def erster_para_index(paras: list) -> int:
             continue
         return i
     return -1
-
-
-def heal_first_paragraph(body: str, main_kw: str) -> str:
-    main_kw = (main_kw or "").strip()
-    if not main_kw:
-        return body
-    if norm(main_kw) in norm(body[:350]):
-        return body
-    # Führende Umbrüche gehören zur NAHT, nicht zum Absatz: `split("\n\n")`
-    # legt den leeren Rest vor dem ersten Absatz in paras[0] – der erste
-    # Absatz selbst beginnt dann mit "\n" und wurde früher mitgestrippt, so
-    # dass die Grenze am Text klebte (---Du willst x? …, 17.09.2026, 9 Dateien).
-    lead = body[:len(body) - len(body.lstrip("\n"))]
-    body = body.lstrip("\n")
-    paras = body.split("\n\n")
-    first_idx = erster_para_index(paras)
-    if first_idx == -1:
-        einstieg = (f"{main_kw} im Check: So erkennst du typische Fehler und "
-                    f"ordnest die nächsten Schritte anhand transparenter Kriterien ein.\n\n")
-        return lead + einstieg + body
-    first_para = paras[first_idx].strip()
-    # IDEMPOTENZ AM ZIEL (BOT-WATCHDOG #614, 07.10.2026): Der Wächter oben
-    # prüft die ersten 350 Zeichen, gestempelt wird aber der erste
-    # Fließabsatz. Liegt der weiter hinten, war der Stempel für den Wächter
-    # unsichtbar – jeder Lauf stempelte erneut und der Vorrat fiel an der
-    # R15-PHrasen-Doppel-Ruine aus der Zertifizierung. Trägt der Zielabsatz
-    # den Stempel schon, ist der Heiler fertig.
-    if re.match(r"^" + re.escape(main_kw) + r"\s+im Check\b", first_para):
-        # Fixpunkt auch mit führender Naht: `body` ist hier bereits um `lead`
-        # gekürzt – ohne Wiederanhängen frisst der Heiler die Leerzeilen vor
-        # einem oben angeklebten Schnell-Tipp-Block (Klassen-Wächter
-        # test_fm_boundaries, 07.10.2026).
-        return lead + body
-    # #585-Nachtrag: KEIN `.lower()` und keine Themen-Sonderlocken mehr. Beides
-    # hat Ruinen erzeugt („Du willst bankgebühren sparen?", „Du willst
-    # online-konten?"). Das Keyword steht wortgleich vor dem Doppelpunkt – die
-    # einzige Stellung, die für jede Wortart grammatisch trägt.
-    new_first = f"{main_kw} im Check: {first_para}"
-    paras[first_idx] = new_first
-    return lead + "\n\n".join(paras)
 
 
 def heal_h2(body: str, main_kw: str) -> str:
@@ -575,38 +546,19 @@ def heal_article_file(path: str, include_drafts: bool = False) -> tuple[bool, li
     main_kw = kws[0]
     title = get("title")
     desc = get("description")
-    slug = slug_of(path)
     nk = norm(main_kw)
-    nt = norm(title)
-    nd = norm(desc)
     nb = norm(body)
-    nslug = norm(slug)
-    first_250 = norm(body[:350])
-    # BOT-WATCHDOG #614: Das Prüffenster (350 Zeichen) und das Stempelziel
-    # (erster Fließabsatz) waren zwei verschiedene Dinge. Der Absatz zählt
-    # deshalb mit – sonst meldet die Prüfung dauerhaft „Keyword fehlt", obwohl
-    # der Stempel längst steht, und der Heiler stempelt Lauf für Lauf erneut.
-    _paras = body.lstrip("\n").split("\n\n")
-    _i_abs = erster_para_index(_paras)
-    erster_absatz = norm(_paras[_i_abs]) if _i_abs >= 0 else ""
     core = next((t for t in nk.split() if len(t) >= 3), nk)
 
-    def has_kw(text):
-        if nk in text:
-            return True
-        for w in text.split():
-            if w == core or w.startswith(core):
-                return True
-            if len(w) >= 4 and core.startswith(w):
-                return True
-        return False
-
+    # Der erste Absatz steht hier bewusst NICHT: Fehlt das Keyword dort, meldet
+    # es `check_article` im Report. Umgeschrieben wird der Einstieg nicht.
+    # Vorfall 24.12.2026: Der Heiler setzte „{Keyword} im Check: “ vor vier frisch
+    # redigierte Einstiege („Mietwagen buchen im Check: Der Flug ist gelandet …“).
     checks = {}
-    checks["Titel"] = has_kw(nt)
-    checks["Description"] = has_kw(nd)
-    checks["Erster Absatz"] = has_kw(first_250) or has_kw(erster_absatz)
-    checks["Überschrift"] = any(has_kw(norm(h)) for h in re.findall(r"^#{2,3}\s+(.+)$", body, re.M))
-    checks["Slug"] = has_kw(nslug)
+    checks["Titel"] = hat_keyword(title, main_kw)
+    checks["Description"] = hat_keyword(desc, main_kw)
+    checks["Überschrift"] = any(hat_keyword(h, main_kw)
+                                for h in re.findall(r"^#{2,3}\s+(.+)$", body, re.M))
     words = re.findall(r"\w+", body)
     total = len(words)
     count = nb.count(nk) + nb.count(core)
@@ -633,13 +585,6 @@ def heal_article_file(path: str, include_drafts: bool = False) -> tuple[bool, li
             actions.append(f"Description: Keyword '{main_kw}' ergänzt ({len(new_desc)} Z.)")
             changed = True
             desc = new_desc
-
-    if not checks["Erster Absatz"]:
-        healed_body = heal_first_paragraph(new_body, main_kw)
-        if healed_body != new_body:
-            new_body = healed_body
-            actions.append(f"Erster Absatz: Keyword '{main_kw}' injiziert")
-            changed = True
 
     if not checks["Überschrift"]:
         healed_body = heal_h2(new_body, main_kw)
@@ -690,7 +635,8 @@ def heal_article_file(path: str, include_drafts: bool = False) -> tuple[bool, li
         blocked = editorial_review_gate.automatic_change_findings(content, new_content)
         if blocked:
             return False, blocked
-        open(path, "w", encoding="utf-8").write(new_content)
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(new_content)
     return changed, actions
 
 
@@ -743,35 +689,22 @@ def check_article(a):
                 "issues": ["Kein Keyword im Frontmatter"], "density": 0, "main_kw": None}
 
     nk = norm(main_kw)
-    nt = norm(a["title"])
-    nd = norm(a["description"])
     nb = norm(a["body"])
-    nslug = norm(a["slug"])
-    first_200 = norm(a["body"][:350])
-    # BOT-WATCHDOG #614: derselbe Doppelbefund wie in `heal_article_file` –
-    # das Prüffenster (350 Zeichen) lag vor dem Stempel (erster Fließabsatz).
+    # BOT-WATCHDOG #614: Zeichenfenster UND erster Fließabsatz zählen.
     _paras = a["body"].lstrip("\n").split("\n\n")
     _i_abs = erster_para_index(_paras)
-    erster_absatz = norm(_paras[_i_abs]) if _i_abs >= 0 else ""
+    erster_absatz = _paras[_i_abs] if _i_abs >= 0 else ""
 
     core = next((t for t in nk.split() if len(t) >= 3), nk)
 
-    def has_kw(text):
-        if nk in text:
-            return True
-        for w in text.split():
-            if w == core or w.startswith(core):
-                return True
-            if len(w) >= 4 and core.startswith(w):
-                return True
-        return False
-
-    checks["Titel"] = has_kw(nt)
-    checks["Description"] = has_kw(nd)
-    checks["Erster Absatz"] = has_kw(first_200) or has_kw(erster_absatz)
+    checks["Titel"] = hat_keyword(a["title"], main_kw)
+    checks["Description"] = hat_keyword(a["description"], main_kw)
+    checks["Erster Absatz"] = (hat_keyword(a["body"][:350], main_kw)
+                               or hat_keyword(erster_absatz, main_kw))
     checks["Überschrift (H2/H3)"] = any(
-        has_kw(norm(h)) for h in re.findall(r"^#{2,3}\s+(.+)$", a["body"], re.M))
-    checks["URL-Slug"] = has_kw(nslug)
+        hat_keyword(h, main_kw)
+        for h in re.findall(r"^#{2,3}\s+(.+)$", a["body"], re.M))
+    checks["URL-Slug"] = hat_keyword(a["slug"], main_kw)
 
     count = nb.count(nk) + nb.count(core)
     density = count / total if total else 0
@@ -889,7 +822,7 @@ def write_report(results, fixed=0):
         "## Kriterien (Google Best Practices 2026)",
         "- Titel (50-60 Zeichen, Keyword vorn, Doppelpunkt-Konvention)",
         "- Description (Keyword vorn, CTR-Vorliebe 120+; Snippet-Fenster 100–155 Zeichen / 985 px aus serp_limits.py)",
-        "- Erster Absatz (erste 250 Zeichen, Keyword)",
+        "- Erster Absatz (Keyword im Einstieg – nur gemeldet, nie automatisch ergänzt)",
         "- H2/H3 (mind. eine Überschrift mit Keyword)",
         "- URL-Slug (Keyword im Slug)",
         "- Dichte (0,3-3,0%)",
@@ -930,7 +863,7 @@ def main():
             for e in errs:
                 print(f"  - {e}")
             return 2
-        print("✅ KEYWORD-SELFTEST bestanden (Norm, Stamm-Matching, Titel-Healing, Description, First-Para, H2, Dichte-Sätze).")
+        print("✅ KEYWORD-SELFTEST bestanden (Norm, Stamm-Matching, Titel-Healing, Description, H2, Dichte-Sätze).")
         return 0
 
     if do_fix:

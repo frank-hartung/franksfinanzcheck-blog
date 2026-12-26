@@ -1,15 +1,15 @@
 ---
-title: "Carsharing oder eigenes Auto: Welche Kosten fallen an?"
+title: "Carsharing oder eigenes Auto: Welche Kosten fallen"
 description: "Carsharing oder eigenes Auto: Rechne mit deinen typischen Wegen. Addiere Zeit- und Kilometerpreis und prüfe, welche Kosten auch ohne Fahrt anfallen."
 kurzantwort: Ein eigenes Auto verursacht in dieser Beispielrechnung bereits hunderte Euro Kosten pro Monat, ohne dass es einen Meter fährt. Wer den Zweitwagen vermeiden will, kombiniert meist Carsharing für Kurzstrecken mit Mietwagen für den Urlaub.
-date: 2026-12-19T14:36:47Z
-draft: true
-reserve: true
+date: 2026-12-21T11:12:22Z
+draft: false
+reserve_published: 2026-12-21
 tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
 author: "Frank Hartung"
-keywords: ["Carsharing Kosten", "Auto teilen", "Zweitwagen vermeiden", "Carsharing"]
+keywords: ["Carsharing Kosten", "Auto teilen", "Zweitwagen vermeiden", "Carsharing", "Carsharing oder eigenes Auto"]
 pin_title: "Carsharing oder eigenes Auto: Welche Kosten fallen an?"
 pin_description: "*Werbung | Carsharing oder eigenes Auto: Rechne mit deinen typischen Wegen. Addiere Zeit- und Kilometerpreis und prüfe, welche Kosten auch ohne Fahrt anfallen. Vergleiche nicht nur einen einzelnen Ausflug. Eine kurze Fahrt und ein ganzer Tag mit Standzeit werden je nach Tarif sehr unterschiedlich abgerechnet."
 ai_generated: true
@@ -29,8 +29,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 3e86c44fbe1c3adb4c3086c675b981183263fae8ce4afda15b81f94d974922bb
-    geprueft_am: 2026-12-19
+    sha256: 63f3224c0030e7126c1d39d692119813a0d6057c2db0fa4b1d996b943c471b51
+    geprueft_am: 2026-12-21
 faktenfrische_aliases:
   - "2026-11-18-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
   - "2026-11-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
@@ -59,8 +59,18 @@ faktenfrische_aliases:
   - "2026-12-14-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
   - "2026-12-15-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
   - "2026-12-16-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich"
-faktencheck: 2026-12-16
+quellen:
+  - id: "Q1"
+    titel: "Carsharing: Antworten zur gemeinsamen Nutzung von Autos"
+    url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein/carsharing-antworten-zur-gemeinsamen-nutzung-von-autos-54001"
+    herausgeber: "Verbraucherzentrale"
+    datum: "2026-10-28"
+faktencheck: 2026-12-21
 ---
+
+
+
+
 
 Beim Carsharing entstehen Kosten auf der Uhr und auf dem Kilometerzähler. Beim eigenen Auto laufen viele Kosten auch dann weiter, wenn es vor der Tür steht. Ein Vergleich braucht deshalb deinen Fahrkalender.
 
@@ -85,7 +95,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 ## Warum lohnt sich das Auto teilen für dich?
 
-Die Entscheidung gegen ein eigenes Auto ist häufig ein Gewinn für mehr Geld im Geldbeutel. Viele unterschätzen, was ein Wagen wirklich kostet. Wir sehen oft nur den Sprit.
+Die Entscheidung gegen ein eigenes Auto ist häufig ein Gewinn für mehr Geld im Geldbeutel. Viele unterschätzen, was ein Wagen [wirklich kostet](../../posts/2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser/). Wir sehen oft nur den Sprit.
 
 Aber das ist nur die Spitze des Eisbergs. Ein Auto ist ein Wertvernichter. Sobald es zugelassen ist, verliert es an Wert. Das passiert auch, wenn es nur steht.
 
@@ -123,7 +133,7 @@ Die Fixkosten ohne Sprit liegen in dieser Modellrechnung also bei 2.700 € pro
 
 In dieser Beispielrechnung kostet das Auto also schon 225 €, wenn es nur vor der Tür steht. Jetzt kommen die variablen Kosten dazu. Bei 5.000 Kilometern und einem Verbrauch von sechs Litern rechnen wir mit Spritkosten. Bei einem Preis von 1,80 € pro Liter sind das in dieser Modellrechnung 540 € pro Jahr.
 
-Die Gesamtkosten für das eigene Auto liegen in dieser Beispielrechnung bei 3.240 € pro Jahr. Das entspricht monatlichen Kosten von 270 €. Ein Kilometer kostet dich in dieser Modellrechnung somit rund 65 Cent.
+Die Gesamtkosten für das eigene Auto liegen in dieser Beispielrechnung bei 3.240 € pro Jahr. Das entspricht monatlichen Kosten von 270 €. Ein Kilometer [kostet dich](../../posts/2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn/) in dieser Modellrechnung somit rund 65 Cent.
 
 Beim Carsharing sieht die Rechnung anders aus. Es gibt oft eine Grundgebühr.
 

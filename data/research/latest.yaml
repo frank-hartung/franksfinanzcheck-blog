@@ -1,5 +1,5 @@
-generated_at: '2026-12-20T09:44:09Z'
-day: '2026-12-20'
+generated_at: '2026-12-26T10:36:22Z'
+day: '2026-12-26'
 mode: deterministic
 teams:
   trending:
@@ -225,7 +225,7 @@ teams:
     signal: viral_outlier
     source: pinterest_plan
     score: 0.82
-  - topic: 'Internet und DSL wechseln: Praxis-Tipps ohne Ausfall'
+  - topic: 'DSL-Anbieterwechsel: Ablauf, Ausfallzeiten und Effektivpreis'
     pillar: internet-dsl
     signal: viral_outlier
     source: pinterest_plan
@@ -251,52 +251,42 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: Dein Mietwagen im Ausland am besten buchen
-    pillar: mietwagen
+  - topic: 'Bargeldlos bezahlen im Ausland: Die besten Karten ohne Gebühren'
+    pillar: konto-karten
     signal: niche_hook
-    source: topics:Dein Mietwagen im Ausland am besten buchen
+    source: 'topics:Bargeldlos bezahlen im Ausland: Die besten Karten ohne Gebühren'
     score: 0.55
     keywords:
-    - Mietwagen
-    - Ausland
-    - Buchen
-  - topic: 'E-Auto laden: So senkst du deine Stromkosten'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:E-Auto laden: So senkst du deine Stromkosten'
-    score: 0.55
-    keywords:
-    - E-Auto Ladekosten
-    - Stromtarif E-Auto
-    - Wallbox sparen
-  - topic: 'Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
-    pillar: frugalismus
-    signal: niche_hook
-    source: 'topics:Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress'
-    score: 0.55
-    keywords:
-    - Fitnessstudio kündigen
-    - Mitgliedschaft beenden
-    - Vertragsstrafe vermeiden
-  - topic: 'Gastarife vergleichen: Kosten, Fristen und Verbrauch prüfen'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Gastarife vergleichen: Kosten, Fristen und Verbrauch prüfen'
-    score: 0.55
-    keywords:
-    - Gastarife vergleichen
-    - Gasvergleich
-    - Gaskosten sparen
-    - Heizkosten senken
-  - topic: Günstige Reiseversicherungen für den Winterurlaub
+    - Kreditkarte Ausland
+    - Auslandsgebühren vermeiden
+    - Reisekreditkarte
+  - topic: Checkliste für den Kauf einer Hausratversicherung
     pillar: versicherungen
     signal: niche_hook
-    source: topics:Günstige Reiseversicherungen für den Winterurlaub
+    source: topics:Checkliste für den Kauf einer Hausratversicherung
     score: 0.55
     keywords:
-    - Reiseversicherungen
-    - Winterurlaub
-    - Versicherungsvergleich
+    - Hausrat
+    - Versicherung
+    - Checkliste
+  - topic: Energieeffizienz zu Hause verbessern
+    pillar: strom-sparen
+    signal: niche_hook
+    source: topics:Energieeffizienz zu Hause verbessern
+    score: 0.55
+    keywords:
+    - Energie
+    - Effizienz
+    - Zuhause
+  - topic: 'Girokonto für Studenten: Die besten kostenlosen Angebote'
+    pillar: konto-karten
+    signal: niche_hook
+    source: 'topics:Girokonto für Studenten: Die besten kostenlosen Angebote'
+    score: 0.55
+    keywords:
+    - Girokonto Studenten
+    - Kostenloses Konto Studium
+    - Studentenkonto Vergleich
   - topic: 'Risikolebensversicherung für Familien: Die richtige Summe finden'
     pillar: versicherungen
     signal: niche_hook
@@ -306,6 +296,15 @@ teams:
     - Risikolebensversicherung
     - Versicherungssumme berechnen
     - Familie absichern
+  - topic: Versicherungen für dein Fahrzeug und dich
+    pillar: versicherungen
+    signal: niche_hook
+    source: topics:Versicherungen für dein Fahrzeug und dich
+    score: 0.55
+    keywords:
+    - Versicherungen
+    - Fahrzeug
+    - Schutz
 live_web:
   enabled: false
   findings: []

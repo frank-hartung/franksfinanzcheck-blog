@@ -80,7 +80,18 @@
 
     {{- /* KI-Cover: Original unverändert ausliefern. Neukodierte Varianten
            könnten Provenienz-Metadaten verlieren oder veralten. */}}
-    {{- $aiImage := eq .Params.cover.ai_generated true -}}
+    {{- /* Bildherkunft zählt aus ZWEI Deklarationen, nie aus dem Text-Flag:
+           klassisch `cover.ai_generated` oder autorenseitig
+           `ai_disclosure.cover_ai` (dort mit eigener Bildunterschrift mit
+           Badge über ai-disclosure.html, z. B. „Symbolbild (KI-generiert)“
+           für fotorealistische KI-Cover). Beide Wege lösen denselben
+           Schutz aus (Original ohne Varianten, data-ai-generated,
+           IPTC-Angabe) – die Wache (ki_provenienz.py,
+           ki_cover_provenienz.py) liest beide Pfade als dieselbe Deklaration. */}}
+    {{- $aiImageLegacy := eq .Params.cover.ai_generated true -}}
+    {{- $disclosureCover := false -}}
+    {{- with .Params.ai_disclosure -}}{{- $disclosureCover = eq (.cover_ai | default false) true -}}{{- end -}}
+    {{- $aiImage := or $aiImageLegacy $disclosureCover -}}
     {{- /* Maschinenlesbare Herkunftsangabe am Bild (#1028): `data-digital-source-type`
            nutzt das IPTC-Vokabular (http://cv.iptc.org/newscodes/digitalsourcetype/…),
            das C2PA in `c2pa.actions` übernimmt und das Meta, Apple, Google und
@@ -130,12 +141,16 @@
     {{- /* Die Bildherkunft ist unabhängig von ai_generated (Artikeltext).
            Nur eine ausdrücklich bestätigte Bildherkunft löst den Hinweis aus;
            weder Text-Flag noch unbekannte Herkunft beweisen KI-Bildgenerierung. */}}
-    {{- if or $aiImage (and $.IsSingle .Params.cover.caption) }}
+    {{- if $disclosureCover -}}
+        {{- /* Autorenseitige Deklaration: eigene Bildunterschrift mit Badge;
+               die Partial liefert die <figcaption> selbst. */ -}}
+        {{ partial "ai-disclosure.html" (dict "context" . "scope" "cover" "single" $.IsSingle) }}
+    {{- else if or $aiImageLegacy (and $.IsSingle .Params.cover.caption) -}}
         <figcaption>
             {{- if and $.IsSingle .Params.cover.caption }}{{ .Params.cover.caption | markdownify }}{{ end -}}
-            {{- if $aiImage }}{{ if and $.IsSingle .Params.cover.caption }} · {{ end }}<span data-ff-ki-image-label>Bild mit KI erstellt oder bearbeitet</span>{{ end -}}
+            {{- if $aiImageLegacy }}{{ if and $.IsSingle .Params.cover.caption }} · {{ end }}<span data-ff-ki-image-label>Bild mit KI erstellt oder bearbeitet</span>{{ end -}}
         </figcaption>
-    {{- end }}
+    {{- end -}}
 </figure>
 {{- end }}{{/* End image */}}
 {{- end -}}{{/* End context */ -}}

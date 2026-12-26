@@ -38,7 +38,27 @@
 #      …“: Bestand im Zielband, öffentlich fehlt etwas – der
 #      Fachkanal ist „P1: Öffentliche Artikel-Auslieferung unter
 #      Mindestziel“ (#610), die Ursache liegt bei Deploy/CDN.
-#    * unbekannt     → fail-closed laut (kein lesbarer Beleg).
+#    * unbekannt     → eigener roter Schritt „BELEG FEHLT …“:
+#      fail-closed laut (kein lesbarer Beleg).
+#
+#  WF-7C1F (21.12.2026) – DER BELEG IST KEINE AUSLIEFERUNG
+#  ------------------------------------------------------------
+#  Am 16.12.2026 wurde der Lauf rot, weil im Zielband etwas
+#  öffentlich fehlte; der Schritt hieß „AUSLIEFERUNGS-DEFIZIT“ und
+#  deckte in seiner Bedingung AUCH `unbekannt` ab. Das zentrale
+#  Fehler-Alerting sah damit nur einen Sammelschritt und gab den
+#  allgemeinen Rat („API-Key abgelaufen?“, „neu starten“) – genau
+#  die Klasse, die #611 schon einmal gekostet hat: ein Rat, der
+#  nie zutreffen kann. Seitdem gilt:
+#    * „kein Beleg“ ist eine eigene Klasse mit eigenem Schritt
+#      („BELEG FEHLT“) – der Defekt liegt im Nachweis, nicht im
+#      CDN und nicht in der Redaktion,
+#    * „AUSLIEFERUNGS-DEFIZIT“ gilt ausschließlich `auslieferung`
+#      (Bestand im Zielband, öffentlich unvollständig),
+#    * jede Klasse hat im Alerting einen eigenen Rat
+#      (`auslieferung-defizit`, `beleg-fehlt`, `kadenz-ueberschuss`,
+#      `tagesdefizit`); der allgemeine Rat ist für diesen Workflow
+#      nicht mehr erreichbar.
 #
 #  Der P1-Kanal (`publication_incident.py`) bleibt unverändert der
 #  Buchhalter des Tages; diese Klasse bestimmt nur, WER gerufen
@@ -151,8 +171,20 @@ jobs:
         run: |
           echo "::error::KADENZ-ÜBERSCHUSS (WF-7C1F) – der Bestand überfüllt den gemessenen Publikationstag (mehr LIVE als das Tagesmaximum 3). Besitzer ist das Kadenz-Gate (Mo/Mi/Fr, 2–3/Tag), das im nächsten Deploy zurückstuft; kein API-Key-Runbook, keine stille Überpublikation."
           exit 1
+      # WF-7C1F (21.12.2026): NUR die Auslieferung selbst. Ein fehlender
+      # Beleg ist ein anderer Vorgang mit einem anderen Besitzer – er wird
+      # im nächsten Schritt ehrlich benannt (vorher deckte dieser Schritt
+      # beide Klassen ab und das Alerting konnte keinen Besitzer ableiten).
       - name: AUSLIEFERUNGS-DEFIZIT – öffentlicher Nachweis fehlt
-        if: ${{ !cancelled() && (steps.klasse.outputs.klasse == 'auslieferung' || steps.klasse.outputs.klasse == 'unbekannt') }}
+        if: ${{ !cancelled() && steps.klasse.outputs.klasse == 'auslieferung' }}
         run: |
-          echo "::error::AUSLIEFERUNGS-DEFIZIT (WF-7C1F) – der Bestand liegt im Zielband, öffentlich fehlt etwas (oder es gibt keinen lesbaren Beleg). Fachkanal ist „P1: Öffentliche Artikel-Auslieferung unter Mindestziel“; Ursache liegt bei Deploy/CDN bzw. beim Beleg selbst – kein Quotendefekt."
+          echo "::error::AUSLIEFERUNGS-DEFIZIT (WF-7C1F) – der Bestand liegt im Zielband (Mindestziel erreicht), aber öffentlich fehlt mindestens ein LIVE-Artikel aus der Sitemap oder dem Artikel-HTML. Besitzer ist die Auslieferung selbst (Deploy/CDN, Fachkanal „P1: Öffentliche Artikel-Auslieferung unter Mindestziel“) – kein Quotendefekt, kein API-Key, kein Redaktionsauftrag. Die begrenzte Wiederherstellung (Kadenz-Backstop + Deploy) ist in diesem Lauf bereits gelaufen; der Beleg im Artefakt publication-receipt nennt source, delivered und errors."
+          exit 1
+      - name: BELEG FEHLT – kein lesbarer öffentlicher Nachweis (fail-closed)
+        if: ${{ !cancelled() && steps.klasse.outputs.klasse == 'unbekannt' }}
+        run: |
+          # Ein fehlender Beleg wird nie als Auslieferungsdefizit gedeutet und
+          # nie still übergangen: Ohne Beleg ist nicht gemessen worden – und
+          # ein ungemessener Tag ist keine Aussage über die Website.
+          echo "::error::BELEG FEHLT (WF-7C1F) – der Lauf hat keinen lesbaren öffentlichen Nachweis (tmp/publication-receipt.json fehlt oder ist unlesbar), die Klasse ist deshalb fail-closed „unbekannt“. Besitzer ist der NACHWEIS selbst (Werkzeug oder Artefakt), nicht der Bestand, nicht das CDN und nicht ein Schlüssel. Prüfen: Schritt „Verify sitemap AND article HTML“ (Traceback) und „Auslieferungsklasse des gültigen Belegs“ (stderr), dann python3 scripts/publication_check.py --selftest und --online."
           exit 1

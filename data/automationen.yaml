@@ -233,6 +233,25 @@ regeln:
           text: >
             Kanal {kanal_label} war {stille_stunden} h stumm – Sofortheilung
             hat wieder beliefert, keine Eskalation nötig (Ursache: {ursache}).
+      # Schritt 4 – D2-Abschluss: Ein Vorgang schließt mit Abschlussvermerk
+      # DURCH DEN WORKFLOW, nie von Hand. Heilt die Sofortheilung (schritt 1)
+      # und hängt noch eine offene Meldung mit diesem Titel von einem früheren
+      # Fenster, bekommt sie ihren Vermerk und wird geschlossen – idempotent
+      # (kein offenes Issue → uebersprungen, kein Duplikat, kein Hand-Kommentar).
+      - typ: github_issue
+        wenn:
+          - feld: schritte.1.geheilt
+            operator: ist_wahr
+        params:
+          modus: "schliessen"
+          titel: "Schaltwerk: Kanal {kanal_label} sendet seit 48 h nicht"
+          text: |
+            **Abschlussvermerk – von der Wachkette des Schaltwerks geschlossen.**
+            Die Sofortheilung hat den Kanal {kanal_label} wieder beliefert; das
+            Stille-Fenster von {stille_stunden} Stunden ist erledigt und der
+            Kanal wieder sendefähig. Bei erneuter Stille meldet die Wachkette
+            dieselbe Meldung mit neuem Datum erneut – dieser Vermerk ersetzt
+            keine Folgeprüfung.
     # Datum im Schlüssel: Ein Kanal, der im nächsten Monat erneut verstummt,
     # muss erneut gemeldet werden. Ohne {datum} galt die Marke 45 Tage
     # (STATE_KEEP_DAYS) – der Wachhund hätte in dieser Zeit geschwiegen.

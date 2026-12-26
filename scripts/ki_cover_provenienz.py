@@ -20,6 +20,26 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def disclosure_cover_ai(fm) -> bool | None:
+    """Wert von `ai_disclosure.cover_ai` oder None (Block/Feld fehlt)."""
+    if not isinstance(fm, dict):
+        return None
+    block = fm.get("ai_disclosure")
+    if not isinstance(block, dict):
+        return None
+    return block.get("cover_ai")
+
+
+def ki_cover_deklariert(fm, cover: dict) -> bool:
+    """KI-Cover aus einer der beiden Deklarationen (klassisch/autorenseitig).
+
+    `cover.ai_generated: true` ODER `ai_disclosure.cover_ai: true`. Beide
+    Pfade lösen denselben Nachweis aus (Hash, Quelle, Datum, Deepfake) –
+    sonst ließe sich die Prüfung mit dem zweiten Feld umgehen.
+    """
+    return cover.get("ai_generated") is True or disclosure_cover_ai(fm) is True
+
+
 def content_cover(p: Path):
     text = p.read_text(encoding="utf-8")
     if text.startswith(("---\n", "+++\n")):
@@ -100,11 +120,14 @@ def collect(root: Path = ROOT):
 def protected_paths(root: Path = ROOT) -> set[Path]:
     """Schützt alle deklarierten Originale, einschließlich Entwürfen und Aliases."""
     paths = set()
-    for p, _, cover in collect(root):
+    for p, fm, cover in collect(root):
         value = cover.get("ai_generated")
         if value is not None and type(value) is not bool:
             raise ValueError(f"{p}: cover.ai_generated muss true oder false sein")
-        if value is True:
+        disclosure = disclosure_cover_ai(fm)
+        if disclosure is not None and type(disclosure) is not bool:
+            raise ValueError(f"{p}: ai_disclosure.cover_ai muss true oder false sein")
+        if ki_cover_deklariert(fm, cover):
             paths.add(local_cover(root, cover.get("image")))
     return paths
 
@@ -115,8 +138,8 @@ def audit(root: Path = ROOT):
     declared = {}
     # Dieselbe Datei darf nicht auf einer anderen Seite ohne Hinweis oder
     # über responsive Varianten ausgespielt werden (auch bei Pfad-Aliases).
-    for p, _, cover in covers:
-        if cover.get("ai_generated") is True:
+    for p, fm, cover in covers:
+        if ki_cover_deklariert(fm, cover):
             try:
                 declared[local_cover(root, cover.get("image"))] = p
             except ValueError:
@@ -124,13 +147,18 @@ def audit(root: Path = ROOT):
     for p, fm, cover in covers:
         rel = p.relative_to(root).as_posix()
         ai = cover.get("ai_generated")
+        disclosure = disclosure_cover_ai(fm)
+        deklariert = ki_cover_deklariert(fm, cover)
         rec = {"content": rel, "image": cover.get("image"), "draft": fm.get("draft") is True,
-               "herkunft": "ki_deklariert" if ai is True else "nicht_belegt"}
+               "herkunft": "ki_deklariert" if deklariert else "nicht_belegt"}
         records.append(rec)
         if ai is not None and type(ai) is not bool:
             errors.append(f"{rel}: cover.ai_generated muss true oder false sein")
             continue
-        if ai is not True:
+        if disclosure is not None and type(disclosure) is not bool:
+            errors.append(f"{rel}: ai_disclosure.cover_ai muss true oder false sein")
+            continue
+        if not deklariert:
             try:
                 path = local_cover(root, cover.get("image"))
             except ValueError:

@@ -398,15 +398,21 @@ def aktion_telegram_nachricht(params: dict, daten: dict, ctx: dict) -> dict:
 
 
 def aktion_github_issue(params: dict, daten: dict, ctx: dict) -> dict:
-    """Legt ein GitHub-Issue an (Duplikate werden erkannt). Braucht `gh` + Token."""
+    """Legt ein GitHub-Issue an (Duplikate werden erkannt) – oder schließt ein
+    offenes wieder: `modus: schliessen` bringt den Abschlussvermerk DURCH DIE
+    AUTOMATIK (D2: ein Vorgang schließt mit Vermerk durch den Workflow, nie von
+    Hand nachkommentiert). Idempotent: ohne offenes Issue ist nichts zu tun.
+    Braucht `gh` + Token."""
     titel = str(params.get("titel") or "").strip()
     if not titel:
         return uebersprungen("Issue ohne Titel")
+    modus = str(params.get("modus") or "oeffnen").strip().lower()
     body = str(params.get("text") or params.get("body") or "")
     label = str(params.get("label") or "schaltwerk")
     repo = os.environ.get("GITHUB_REPOSITORY") or ""
     if ctx.get("dry_run"):
-        return uebersprungen(f"Probelauf Issue: {titel[:80]}")
+        was = "schließen" if modus == "schliessen" else "erstellen"
+        return uebersprungen(f"Probelauf Issue {was}: {titel[:80]}")
     if not (os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")):
         return standby("GH_TOKEN fehlt – Issue nicht erstellt")
 
@@ -418,6 +424,40 @@ def aktion_github_issue(params: dict, daten: dict, ctx: dict) -> dict:
             return 1, str(exc)
 
     repo_args = ["--repo", repo] if repo else []
+    if modus == "schliessen":
+        rc, out = gh("issue", "list", *repo_args, "--state", "open",
+                     "--search", f'in:title "{titel}"')
+        offen = []
+        if rc == 0:
+            for zeile in (out or "").splitlines():
+                if titel[:40] in zeile:
+                    erste = zeile.strip().split()
+                    if erste and erste[0].isdigit():
+                        offen.append(int(erste[0]))
+        if not offen:
+            return uebersprungen(f"kein offenes Issue zu {titel[:60]}")
+        vermerk = body.strip()
+        if not vermerk:
+            return fehler("Abschlussvermerk fehlt – D2 verlangt den Vermerk zum Schließen")
+        # Issue-Kommentare sind Markenfläche: der Text läuft vor dem Absenden
+        # durch die Marken-Wache; Betriebssprache wird zurückgenommen, nicht
+        # veröffentlicht (dieselbe Regel wie der Vorgangs-Abschluss).
+        try:
+            import brand_surface_guard as wache
+            funde = wache.pruefe_text(vermerk, "schaltwerk-abschluss",
+                                      "O6 Öffentliche Issue-Titel",
+                                      wache.lies_allowlist())
+        except Exception:
+            funde = [vermerk]   # Wache nicht verfügbar → nur die geprüfte Kurzform
+        if funde:
+            vermerk = ("**Abschlussvermerk – geschlossen.** Die Wachkette hat "
+                       "den Kanal wieder beliefert; die Meldung ist erledigt. "
+                       "Einzelheiten in der Meldungsgeschichte.")
+        rc, out = gh("issue", "close", str(offen[0]), *repo_args,
+                     "--comment", vermerk)
+        if rc != 0:
+            return fehler(f"Issue #{offen[0]} nicht geschlossen: {out.strip()[:200]}")
+        return ok(f"Issue #{offen[0]} mit Abschlussvermerk geschlossen")
     gh("label", "create", label, *repo_args, "--color", "1d76db",
        "--description", "Schaltwerk: automatische Meldungen", "--force")
     rc, out = gh("issue", "list", *repo_args, "--state", "open",

@@ -280,6 +280,37 @@ class DeliveryTests(unittest.TestCase):
         self.assertEqual(validated, ['b-available'])
         self.assertEqual(held.read_bytes(), before)
 
+    def test_requeue_fallback_skips_open_f4_befunde(self):
+        """WF-3CAD (21.12.2026): Ein F4-blockierter Wartender wird namentlich
+        übersprungen – ohne Validator-Aufruf (kein Hugo-Build, kein STRICT-
+        Gate) und bytegenau unverändert. Der nächste freie Kandidat füllt
+        das Minimum. Ledger mockbar über cadence_guard.offene_befund_slugs
+        (dieselbe SSOT wie die blinde Kadenz-Förderung seit #1279)."""
+        class FixedDateTime(dt.datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return cls(2026, 9, 7, 12, 0, tzinfo=dt.timezone.utc)
+
+        self.post('live', draft=False)
+        blocked = self.post('a-blocked')
+        available = self.post('b-available')
+        for post in (blocked, available):
+            post.write_text(post.read_text().replace(
+                'draft: true\n', 'draft: true\ncadence_wait: true\n'))
+        before = blocked.read_bytes()
+        validated = []
+        with patch.object(pr.dt, 'datetime', FixedDateTime), \
+             patch('cadence_guard.now_utc_iso', lambda: '2026-09-07T12:00:00Z'), \
+             patch('cadence_guard.offene_befund_slugs',
+                   lambda: {'a-blocked'}), \
+             redirect_stdout(io.StringIO()):
+            published = pr.promote_requeue_to_min(
+                posts_dir=self.posts,
+                validator=lambda post: validated.append(post.parent.name) or True)
+        self.assertEqual(published, ['b-available'])
+        self.assertEqual(validated, ['b-available'])
+        self.assertEqual(blocked.read_bytes(), before)
+
     def test_cadence_does_not_promote_a_reserve_hold(self):
         import cadence_guard as cg
         held = self.post('a-held')

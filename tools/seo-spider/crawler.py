@@ -28,6 +28,40 @@ MAX_BYTES = 2_000_000
 MAX_SITEMAPS = 12
 TRACKING_PARAMS = {"gclid", "fbclid", "msclkid", "dclid", "gbraid", "wbraid"}
 
+# ============================================================
+#  INFRASTRUKTUR-PFADE – EINTRÄGE IM HTML, DIE KEINE SEITEN SIND
+#  ------------------------------------------------------------
+#  WF-6BCB / Issue #1399 (29.11.–20.12.2026, fünf rote Wochenläufe):
+#  Cloudfares „Email Address Obfuscation“ schreibt im ausgelieferten HTML
+#  jedes `mailto:` auf `href="/cdn-cgi/l/email-protection#<hex>"` um. Der
+#  Pfad gehört zum CDN, nicht zur Website: ein direkter GET liefert 404,
+#  weil die Adresse erst im Browser durch Cloudflares eigenen Decoder
+#  aufgelöst wird. Der Spider behandelte ihn als interne Seite – Folge:
+#  ein „HTTP error“ und auf jeder Seite mit Kontaktadresse zusätzlich
+#  „Broken internal link“. Der Wochenlauf war damit rot, obwohl die Site
+#  in Ordnung war. Die Beseitigung des Zeichens (Link entfernen) wäre ein
+#  Rückschritt gewesen: Betreiberentscheidung ist, echte Kontaktadressen
+#  weiterhin zu verschleiern (README, Abschnitt #1399).
+#
+#  Der Spider trennt deshalb BEIDES sauber, statt zu raten:
+#    · dieser Endpunkt wird nicht als Seite gecrawlt,
+#    · jede Fundstelle bleibt sichtbar – Kante im Linkgraph, Zähler pro
+#      Seite, entschlüsselte Adresse im Bericht,
+#    · ein Befund ist es erst, wenn die Adresse selbst fehlerhaft ist.
+#  Cloudflare dokumentiert `/cdn-cgi/` als eigenen route-space; weitere
+#  dort verankerte Routen (Beacon, Speculation Rules, Challenge) sind
+#  ebenfalls keine Inhalte.
+# ============================================================
+INFRASTRUCTURE_PATH_PREFIXES = ("/cdn-cgi/",)
+EMAIL_PATTERN = re.compile(r"[^@\s]+@[^@\s]+\.[A-Za-z]{2,}")
+CLOUDFLARE_EMAIL_PATH = "/cdn-cgi/l/email-protection"
+
+# Ein Bot-Schutz, der statt Inhalt eine Prüfung ausliefert, ist eine
+# STÖRUNG DES MESSWEGS – kein inhaltlicher SEO-Befund. Beides zu vermengen
+# machte den Lauf unerklärbar (die Alert-Meldung riet auf API-Schlüssel).
+RETRY_STATUSES = (429, 500, 502, 503, 504)
+RETRY_BACKOFF = (1.5, 4.0)
+
 
 class PageParser(HTMLParser):
     """Extract indexable-page signals from server HTML without executing JS."""
@@ -254,6 +288,83 @@ def public_host(url):
     return bool(addresses) and all(ip.is_global for ip in addresses)
 
 
+def infrastructure_path(url):
+    """True, wenn die Adresse einem CDN-/Proxy-Endpunkt gehört statt einer Seite.
+
+    Solche Routen stehen im ausgelieferten HTML, sind aber kein Inhalt der
+    Website und werden nicht indexiert. Ein 404 darauf ist keine defekte
+    Verlinkung, sondern das erwartete Verhalten des CDN (siehe
+    INFRASTRUCTURE_PATH_PREFIXES).
+    """
+    try:
+        path = urllib.parse.urlsplit(url).path or "/"
+    except ValueError:
+        return False
+    return path.startswith(INFRASTRUCTURE_PATH_PREFIXES)
+
+
+def exclusion_match(url, patterns):
+    """Erste Ausschluss-Regel, die auf die normalisierte Adresse passt, sonst ''."""
+    for pattern in patterns or ():
+        if pattern.search(url):
+            return pattern.pattern
+    return ""
+
+
+def compile_exclusions(patterns):
+    """Regex-Liste für `--exclude`; ungültige Muster werden hier, nicht im
+    Crawl verschluckt – sonst endet ein Tippfehler in einem still grünen Lauf."""
+    compiled = []
+    for raw in patterns or ():
+        text = str(raw).strip()
+        if not text or text.startswith("#"):
+            continue
+        try:
+            compiled.append(re.compile(text))
+        except re.error as exc:
+            raise ValueError(f"Ungültiger Ausschluss-Pattern {text!r}: {exc}") from None
+    return compiled
+
+
+def cloudflare_email(fragment):
+    """Cloudfares codierte E-Mail-Fragmente zurück in die Adresse übersetzen.
+
+    Dokumentierter Algorithmus (Email Address Obfuscation): das erste Byte des
+    Hex-Payloads ist ein Schlüssel, jedes folgende Byte wird damit XOR-verknüpft.
+    Ohne plausibles Ergebnis wird '' geliefert – die Fundstelle bleibt trotzdem
+    im Bericht stehen. Weglassen wäre blind ignorieren.
+    """
+    digits = "".join(ch for ch in (fragment or "") if ch in "0123456789abcdefABCDEF")
+    if len(digits) < 8 or len(digits) % 2:
+        return ""
+    try:
+        key = int(digits[:2], 16)
+        decoded = "".join(chr(int(digits[i:i + 2], 16) ^ key) for i in range(2, len(digits), 2))
+    except ValueError:
+        return ""
+    return decoded if EMAIL_PATTERN.fullmatch(decoded.strip()) else ""
+
+
+def bot_challenge_reason(status, headers=None, body=""):
+    """Erkennt ein CDN, das statt Inhalt eine Bot-Prüfung ausliefert.
+
+    Rückgabe ist der Name der erkannten Prüfung ('' = keine). Getrennt vom
+    normalen HTTP-Fehler, weil die Antwort eine andere ist: Beim Befund
+    ändert die Website, bei der Störung der Messweg.
+    """
+    if not isinstance(status, int) or status not in (403, 429, 503):
+        return ""
+    headers = headers or {}
+    snippet = (body or "")[:4000].lower()
+    if str(headers.get("cf-mitigated", "")).lower().startswith("challenge"):
+        return "cloudflare-challenge"
+    if any(marker in snippet for marker in ("just a moment", "__cf_chl_opt", "challenges.cloudflare.com")):
+        return "cloudflare-challenge"
+    if "cloudflare" in str(headers.get("server", "")).lower() and "access denied" in snippet:
+        return "cloudflare-waf-block"
+    return ""
+
+
 class SafeRedirect(urllib.request.HTTPRedirectHandler):
     def __init__(self, allowed_host):
         super().__init__()
@@ -279,36 +390,67 @@ def build_opener(host):
     return urllib.request.build_opener(SafeRedirect(host))
 
 
-def fetch(opener, url, timeout=12):
+def fetch(opener, url, timeout=12, retries=1, sleeper=time.sleep):
+    """GET mit begrenztem Wiederholpfad für flüchtige Netzstörungen.
+
+    WARUM WIEDERHOLT WIRD (WF-6BCB / #1399, Dauerheilung 21.12.2026): Ein
+    einmaliger 5xx, Abbruch oder TIME-WAIT-Layer galt bisher als HTTP-Fehler
+    und machte den ganzen Wochenlauf rot – bis zur nächsten Woche, wenn die
+    Störung längst vorbei war. Wiederholt wird deshalb nur, was ein zweiter
+    Versuch heilen KANN (RETRY_STATUSES, Verbindungs-/Zeitfehler), mit
+    zurückhaltender Staffelung und ohne Robot-Drosselung zu verletzen.
+
+    Eine Bot-Prüfung wird ausdrücklich NICHT erneut abgeholt: Sie beantwortet
+    denselben Request mit derselben Prüfung. Stattdessen bleibt sie als eigene
+    Klasse im Bericht sichtbar (`bot_challenge_reason`).
+    """
     if not public_host(url):
         raise urllib.error.URLError("Ziel ist nicht öffentlich erreichbar oder DNS-Auflösung fehlgeschlagen")
-    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.5"})
+    attempts = max(1, min(int(retries) + 1, len(RETRY_BACKOFF) + 1))
     started = time.monotonic()
-    try:
-        response = opener.open(request, timeout=timeout)
-    except urllib.error.HTTPError as exc:
-        response = exc
-    with response:
-        body = response.read(MAX_BYTES + 1)
-        truncated = len(body) > MAX_BYTES
-        body = body[:MAX_BYTES]
-        content_type = response.headers.get_content_type()
-        charset = response.headers.get_content_charset() or "utf-8"
+    for attempt in range(attempts):
+        request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.5"})
+        failure = None
+        response = None
         try:
-            text = body.decode(charset, errors="replace")
-        except LookupError:
-            text = body.decode("utf-8", errors="replace")
-        return {
-            "status": response.status,
-            "final_url": response.geturl(),
-            "content_type": content_type,
-            "x_robots": response.headers.get("X-Robots-Tag", ""),
-            "headers": {name.lower(): value for name, value in response.headers.items()},
-            "body": text,
-            "bytes": len(body),
-            "truncated": truncated,
-            "elapsed_ms": round((time.monotonic() - started) * 1000),
-        }
+            response = opener.open(request, timeout=timeout)
+        except urllib.error.HTTPError as exc:
+            response = exc
+        except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
+            failure = exc if isinstance(exc, Exception) else urllib.error.URLError(str(exc))
+        if response is not None:
+            with response:
+                raw = response.read(MAX_BYTES + 1)
+                truncated = len(raw) > MAX_BYTES
+                raw = raw[:MAX_BYTES]
+                content_type = response.headers.get_content_type()
+                charset = response.headers.get_content_charset() or "utf-8"
+                try:
+                    text = raw.decode(charset, errors="replace")
+                except LookupError:
+                    text = raw.decode("utf-8", errors="replace")
+                result = {
+                    "status": response.status,
+                    "final_url": response.geturl(),
+                    "content_type": content_type,
+                    "x_robots": response.headers.get("X-Robots-Tag", ""),
+                    "headers": {name.lower(): value for name, value in response.headers.items()},
+                    "body": text,
+                    "bytes": len(raw),
+                    "truncated": truncated,
+                    "elapsed_ms": round((time.monotonic() - started) * 1000),
+                    "attempts": attempt + 1,
+                }
+            challenged = bool(bot_challenge_reason(result["status"], result["headers"], result["body"]))
+            if not challenged and result["status"] in RETRY_STATUSES and attempt + 1 < attempts:
+                sleeper(RETRY_BACKOFF[attempt])
+                continue
+            return result
+        if attempt + 1 < attempts:
+            sleeper(RETRY_BACKOFF[attempt])
+            continue
+        raise failure or urllib.error.URLError("Antwort ohne Status empfangen")
+    raise urllib.error.URLError("Ziel nicht beantwortet")
 
 
 def _parse_sitemap_document(text, base_host):
@@ -407,7 +549,7 @@ def _head_check(url, timeout):
 
 def crawl(start_url, max_pages=500, delay=0.5, timeout=12, stop_event=None, progress=None,
           max_seconds=900, max_depth=10, seed_urls=None, sitemap_url=None, follow_nofollow=False,
-          check_external=False, max_external_urls=100):
+          check_external=False, max_external_urls=100, exclude_patterns=None, retries=1):
     started = time.monotonic()
     start = normalize_url(start_url.strip())
     if not start:
@@ -415,6 +557,7 @@ def crawl(start_url, max_pages=500, delay=0.5, timeout=12, stop_event=None, prog
     host = urllib.parse.urlsplit(start).hostname.lower().rstrip(".")
     if not public_host(start):
         raise ValueError("Nur öffentliche Websites sind erlaubt; lokale/private Ziele werden blockiert.")
+    exclusions = compile_exclusions(exclude_patterns)
     max_pages = max(1, min(int(max_pages), 5000))
     max_depth = max(0, min(int(max_depth), 100))
     delay = max(0.2, min(float(delay), 10.0))
@@ -452,6 +595,7 @@ def crawl(start_url, max_pages=500, delay=0.5, timeout=12, stop_event=None, prog
             seed_seen.add(normalized)
     queue = deque([(start, 0, "Start-URL")])
     seen, rows, discovered_links = set(), [], {}
+    infrastructure_urls, excluded_urls = set(), set()
     depth_skipped = 0
     effective_delay = max(delay, float(robots_delay or 0))
     last_request = time.monotonic() if robots_available or sitemap_files else 0.0
@@ -486,7 +630,7 @@ def crawl(start_url, max_pages=500, delay=0.5, timeout=12, stop_event=None, prog
                     time.sleep(wait)
         last_request = time.monotonic()
         try:
-            response = fetch(opener, url, timeout)
+            response = fetch(opener, url, timeout, retries=retries)
             final_url = normalize_url(response["final_url"]) or url
             parser = PageParser()
             is_html = response["content_type"] in ("text/html", "application/xhtml+xml")
@@ -500,6 +644,8 @@ def crawl(start_url, max_pages=500, delay=0.5, timeout=12, stop_event=None, prog
                 data["robots"] = ", ".join(filter(None, (data["robots"], response["x_robots"])))
             target = final_url if urllib.parse.urlsplit(final_url).hostname == host else url
             internal, external = [], []
+            page_infrastructure = page_excluded = page_email_gaps = 0
+            page_emails = set()
             for link_data in data["links"]:
                 resolved = urllib.parse.urljoin(target, link_data["href"])
                 dest = normalize_url(resolved)
@@ -510,6 +656,26 @@ def crawl(start_url, max_pages=500, delay=0.5, timeout=12, stop_event=None, prog
                 edge = {"source": url, "target": dest, "anchor": link_data["anchor"], "rel": link_data["rel"], "fragment": fragment, "internal": target_host == host}
                 if target_host == host:
                     internal.append(edge)
+                    if infrastructure_path(dest):
+                        # CDN-Route statt Website-Seite: der GET wäre ein
+                        # fehlender Inhalt, den es nie gab. Belegt statt gecrawlt.
+                        page_infrastructure += 1
+                        edge["kind"] = "infrastructure"
+                        infrastructure_urls.add(dest)
+                        if urllib.parse.urlsplit(dest).path == CLOUDFLARE_EMAIL_PATH:
+                            mail = cloudflare_email(fragment)
+                            if mail:
+                                page_emails.add(mail)
+                            else:
+                                page_email_gaps += 1
+                        continue
+                    rule = exclusion_match(dest, exclusions)
+                    if rule:
+                        page_excluded += 1
+                        edge["kind"] = "excluded"
+                        edge["exclusion"] = rule
+                        excluded_urls.add(dest)
+                        continue
                     follows = follow_nofollow or "nofollow" not in link_data["rel"].split() and "nofollow" not in data["robots"].lower()
                     if follows and depth < max_depth and dest not in seen and len(rows) + len(queue) < max_pages * 3:
                         queue.append((dest, depth + 1, depth_origin))
@@ -517,6 +683,8 @@ def crawl(start_url, max_pages=500, delay=0.5, timeout=12, stop_event=None, prog
                     external.append(edge)
             discovered_links[url] = internal + external
             issues = _page_issues(url, data, response, is_html)
+            if page_email_gaps:
+                issues.append(f"Email obfuscated without decodable address ({page_email_gaps})")
             if final_url != url:
                 issues.append("Redirected")
             if data["refresh_redirect"]:
@@ -542,6 +710,9 @@ def crawl(start_url, max_pages=500, delay=0.5, timeout=12, stop_event=None, prog
                 "last_modified": response["headers"].get("last-modified", ""), "etag": response["headers"].get("etag", ""),
                 "content_encoding": response["headers"].get("content-encoding", ""),
                 "indexability": "error" if isinstance(response["status"], int) and response["status"] >= 400 else "noindex" if "noindex" in data["robots"].lower() else "indexable" if is_html else "non-html",
+                "bot_challenge": bot_challenge_reason(response["status"], response.get("headers"), response.get("body")),
+                "infrastructure_links": page_infrastructure, "excluded_links": page_excluded,
+                "obfuscated_emails": sorted(page_emails), "email_obfuscation_gaps": page_email_gaps,
                 "issues": "; ".join(issues), "final_url": final_url,
                 "hreflang": data["hreflang"], "images_data": [{**image, "src": urllib.parse.urljoin(target, image["src"])} for image in data["images"]], "ids": sorted(data["ids"]),
                 "internal_link_data": internal, "external_link_data": external,
@@ -569,6 +740,17 @@ def crawl(start_url, max_pages=500, delay=0.5, timeout=12, stop_event=None, prog
     rows_by_url = {row["url"]: row for row in rows}
     for edges in discovered_links.values():
         for edge in edges:
+            if edge.get("kind") == "infrastructure":
+                # Bewusst kein NOT_CHECKED und kein HTTP-Status: diese Route ist
+                # nicht Teil der Site. Der Grund steht am Rand, damit der Bericht
+                # die Auslassung erklärt, statt sie zu verschlucken.
+                edge.update(status="INFRASTRUCTURE", final_url=edge["target"], elapsed_ms=0,
+                            reason="CDN-Route (nicht indexierbar, nicht gecrawlt)")
+                continue
+            if edge.get("kind") == "excluded":
+                edge.update(status="EXCLUDED", final_url=edge["target"], elapsed_ms=0,
+                            reason=f"Ausschluss-Regel: {edge['exclusion']}")
+                continue
             if edge["internal"]:
                 # The link CSV must reflect the measured destination, not
                 # falsely label every internal edge as EXTERNAL. A target
@@ -653,8 +835,25 @@ def crawl(start_url, max_pages=500, delay=0.5, timeout=12, stop_event=None, prog
             row["sitemap"] = False
     all_edges = [edge for edges in discovered_links.values() for edge in edges]
     pages_seen = {row["url"] for row in rows}
+    # “blockiert” heißt: dieser Lauf hat NICHTS gemessen. Das ist entweder der
+    # Bot-Schutz des CDN, oder es kam gar keine zustande (robots.txt ließ keine
+    # Seite zu, die Start-URL war nicht erreichbar). Beides darf nicht grün
+    # aussehen – ein grüner Lauf ohne Messung würde die Alert-Meldung schließen,
+    # ohne dass jemand die Website gesehen hat.
+    antworten = sum(1 for row in rows if isinstance(row["status"], int) and row["status"] < 400)
+    herausforderungen = Counter(row.get("bot_challenge") for row in rows if row.get("bot_challenge"))
+    blockiert = antworten == 0
     return {
         "start_url": start, "pages": rows, "links": all_edges,
+        "infrastructure_urls": sorted(infrastructure_urls),
+        "infrastructure_links": sum(row.get("infrastructure_links", 0) for row in rows),
+        "emails_obfuscated": sorted({mail for row in rows for mail in row.get("obfuscated_emails", [])}),
+        "excluded_urls": sorted(excluded_urls),
+        "exclude_patterns": [pattern.pattern for pattern in exclusions],
+        "bot_challenges": sum(herausforderungen.values()),
+        "blocked": blockiert,
+        "block_reason": (herausforderungen.most_common(1)[0][0] if herausforderungen
+                         else "kein Messergebnis" if blockiert else ""),
         "robots_checked": robots_available, "robots_delay": robots_delay,
         "sitemap_files": sorted(sitemap_files), "sitemap_urls": sorted(sitemap_urls),
         "sitemap_errors": sitemap_errors, "sitemaps_found": len(sitemap_files),
@@ -688,7 +887,8 @@ def _blocked_row(url, depth, depth_origin="Start-URL"):
             "broken_internal_links": 0, "broken_external_links": 0, "broken_anchor_links": 0, "elapsed_ms": 0, "server": "", "cache_control": "",
             "last_modified": "", "etag": "", "content_encoding": "", "canonical_data": [],
             "indexability": "blocked", "issues": "Blocked by robots.txt", "final_url": url, "hreflang": [], "images_data": [], "ids": [],
-            "internal_link_data": [], "external_link_data": [], "orphan": False}
+            "internal_link_data": [], "external_link_data": [], "orphan": False, "bot_challenge": "",
+            "infrastructure_links": 0, "excluded_links": 0, "obfuscated_emails": [], "email_obfuscation_gaps": 0}
 
 
 def _error_row(url, depth, depth_origin, exc):
@@ -701,6 +901,13 @@ def _page_issues(url, data, response, is_html):
     issues = []
     if response["status"] >= 400:
         # An error response is not a content page to audit for SEO metadata.
+        # Der Name des Fehlers entscheidet über die Antwort: Bot-Prüfung =
+        # Messweg gestört, HTTP-Fehler = Seite defekt (WF-6BCB / #1399).
+        grund = bot_challenge_reason(response["status"], response.get("headers"), response.get("body"))
+        if grund == "cloudflare-challenge":
+            return ["Bot-Challenge (Cloudflare)"]
+        if grund == "cloudflare-waf-block":
+            return ["Blocked by WAF (Cloudflare)"]
         return ["HTTP error"]
     if not is_html:
         return issues
@@ -766,7 +973,8 @@ def csv_text(pages):
               "hreflang_count", "schema_types", "schema_count", "schema_errors", "images", "images_missing_alt", "images_empty_alt", "words",
               "sitemap", "content_type", "bytes", "truncated", "depth", "depth_origin", "inlinks", "outlinks", "external_links",
               "empty_anchor_links", "broken_internal_links", "broken_external_links", "broken_anchor_links", "elapsed_ms", "server", "cache_control",
-              "last_modified", "etag", "content_encoding", "orphan", "issues", "final_url"]
+              "last_modified", "etag", "content_encoding", "orphan", "issues", "final_url",
+              "bot_challenge", "infrastructure_links", "excluded_links", "email_obfuscation_gaps"]
     output = io.StringIO(newline="")
     writer = csv.DictWriter(output, fieldnames=fields, extrasaction="ignore")
     writer.writeheader()
@@ -782,7 +990,7 @@ def csv_text(pages):
 def links_csv_text(links):
     import io
     output = io.StringIO(newline="")
-    fields = ("source", "target", "anchor", "rel", "fragment", "internal", "status", "final_url", "elapsed_ms")
+    fields = ("source", "target", "anchor", "rel", "fragment", "internal", "status", "final_url", "elapsed_ms", "kind", "reason")
     writer = csv.DictWriter(output, fieldnames=fields, extrasaction="ignore")
     writer.writeheader()
     for edge in links:
