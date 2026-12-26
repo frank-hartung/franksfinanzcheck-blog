@@ -318,6 +318,17 @@ kleinste gemessene Untergrenze mit null Zusatzverletzungen auf allen
 Starttagen (3, 10, 20); 23–26 ebenso. Freigabe des Betriebers im
 Arena-Dialog; Fachintervalle und Nachholfristen bleiben unverändert.
 
+**Nachmessung 25.12.2026 (181 Artikel, Freigabe-26):** Der Bestand wurde
+seit der Kalibrierung vom 24.12.2026 auf 181 Artikel (175 Beiträge + 6
+Ratgeberseiten) ist der Bestand gewachsen und die Fristen haben sich wieder verdichtet. Sockel 22 erzeugt
+beim 7-Tage-Ausfall ab Tag 3 acht zusätzliche Fristlücken (null ohne
+Ausfall; Starts 10/20 unberührt). Gemessene Untergrenzen: 22 → 8, 23 → 6,
+24 → 4, 25 → 1, 26 → 0 Lücken (Starts 3/10/20 jeweils 0/0). Sockel 26 ist
+die kleinste gemessene Untergrenze mit null Zusatzverletzungen auf allen
+Starttagen (3, 10, 20); 27–30 ebenso. Freigabe des Betriebers im
+Arena-Dialog (Auftrag 25.12.2026 zur Behebung des regression-Blockfehlers);
+Fachintervalle und Nachholfristen bleiben unverändert.
+
 **Nachmessung 23.12.2026 (180 Artikel, Freigabe-21):** Die Reserve-Füllung
 (176 → 180 Artikel) verdichtete die Fristen; Sockel 14 erzeugte beim
 7-Tage-Ausfall ab Tag 3 sechsundzwanzig zusätzliche Lücken (sechs ohne

@@ -45,7 +45,17 @@ budget:
   # `max_artikel_pro_lauf`-Zeile doppelt in der Datei (Rest eines
   # Heil-Laufs, #1021). PyYAML nimmt still den letzten Wert – der
   # Artefakt-Wächter hat den Doppel-Schlüssel gefunden.
-  max_artikel_pro_lauf: 22      # Sockel = Untergrenze; Automatik hebt bis zum Limit
+  max_artikel_pro_lauf: 26      # Sockel = Untergrenze; Automatik hebt bis zum Limit
+  # NACHMESSUNG 25.12.2026 (181 Artikel, Freigabe-26): Der Bestand wuchs
+  # auf 181 Artikel (175 posts + 6 Pillars) seit der Kalibrierung vom
+  # 24.12.2026 (180 Artikel) und dichtete die Fristen erneut. Sockel 22 erzeugt
+  # beim 7-Tage-Ausfall ab Tag 3 acht zusätzliche Fristlücken (null ohne
+  # Ausfall, Starts 10/20 unberührt); gemessene Untergrenzen: 22 -> 8, 23 -> 6,
+  # 24 -> 4, 25 -> 1, 26 -> 0 Lücken (Starts 3/10/20 jeweils 0/0). Sockel 26 ist
+  # die kleinste gemessene Untergrenze mit null Zusatzverletzungen auf allen
+  # Starttagen (3, 10, 20); 27-30 ebenso. Fachintervalle und Nachholfristen
+  # unverändert. Freigabe des Betriebers im Arena-Dialog (Auftrag 25.12.2026).
+  # Messung: test_faktenfrische_kapazitaet.py.
   # NACHMESSUNG 24.12.2026 (180 Artikel, Freigabe-22): Die Re-Queue der
   # Endredaktion und die neuen Beiträge vom 24.12. verdichteten die Fristen
   # erneut; Sockel 21 erzeugte beim 7-Tage-Ausfall ab Tag 3 drei zusätzliche
