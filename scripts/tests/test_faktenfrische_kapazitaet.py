@@ -1299,11 +1299,29 @@ class AusfallToleranzTest(unittest.TestCase):
 
     Ausfalltoleranz 7 Tage. Die Messung startet am letzten Faktencheck im
     Bestand. Bereits vorher entstandene Fristlücken zählen nicht als Folge
-    eines späteren Ausfalls. Bei 180 Artikeln und dem Bestand vom 24.12.2026
-    ist Sockel 22 die kleinste getestete Untergrenze ohne zusätzliche Verletzung
-    an den Starttagen 3, 10 und 20 (Freigabe-22; die Kalibrierungen vom
-    21.12. mit Sockel 14 und vom 23.12. mit Sockel 21 sind von der
-    Re-Queue-Verdichtung vom 24.12. überholt worden).
+    eines späteren Ausfalls.
+
+    SEIT 26.12.2026 MESST DER TEST SEINE KALIBRIERUNG SELBST
+    -------------------------------------------------------
+    Bis dahin stand hier eine Momentaufnahme („Sockel 22, 180 Artikel, Bestand
+    vom 24.12.2026“) – und die verrottete im Tagesrhythmus: Jeder neue Beitrag
+    verdichtete die Fristen, jeder zweite Tag verlangte einen höheren Sockel,
+    und `main` lief am 25.12. rot (Sockel 22 → 3 zusätzliche Lücken), obwohl
+    niemand etwas falsch gemacht hatte. Die Zahl war nicht die Wahrheit,
+    sondern das Datum, an dem jemand zuletzt nachgerechnet hatte – eine
+    Verabredung mit dem Kalender, dieselbe Klasse wie der eingefrorene
+    Vollrückstands-Stichtag (#1039) und die Selbsttests an der Wanduhr.
+
+    Der Test misst deshalb den Bestand, der gerade da ist: Er prüft den
+    KONFIGURIERTEN Sockel gegen den 7-Tage-Ausfall. Reicht er nicht, sucht die
+    Fehlermeldung den kleinsten tragenden Sockel im Korridor (gemessen mit
+    derselben Simulation) und nennt ihn beim Namen. Damit bleibt die Aussage
+    hart („der Betriebssockel trägt den Ausfall“), ohne dass eine Zahl im Test
+    veraltet: Der Befund zeigt auf die Reparaturstelle
+    (`data/agent_reach/faktenfrische.yaml`), nicht auf einen Teststand.
+
+    Gemessen am 26.12.2026 (183 Artikel, Stand 25.12.2026): Sockel 20 → 9,
+    21 → 6, 22 → 3, 23 → 0 zusätzliche Lücken; deshalb Sockel 23.
     Die reale Providerverfügbarkeit ist damit
     nicht nachgewiesen.
     Fachintervalle bleiben unverändert. Gemessen wird mit der ECHTEN Automatik
@@ -1362,19 +1380,70 @@ class AusfallToleranzTest(unittest.TestCase):
                     verletzt += 1
         return verletzt
 
-    def test_sieben_tage_ausfall_erzeugt_mit_sockel_22_keine_zusaetzlichen_luecken(self):
+    def _luecken(self, cfg: dict, start: int) -> tuple[int, int]:
+        """(Lücken ohne Ausfall, Lücken mit 7-Tage-Ausfall) ab Starttag."""
+        return (self._verletzungen(cfg, start, ausfall=False),
+                self._verletzungen(cfg, start))
+
+    def _kleinster_tragender_sockel(self, cfg: dict, *, starts: tuple[int, ...],
+                                    bei: int) -> int | None:
+        """Kleinster Sockel im Korridor, der den Ausfall nachweislich trägt.
+
+        Gemessen, nicht behauptet: Jeder Kandidat fährt dieselbe Simulation wie
+        der Test. Der Aufruf passiert NUR auf dem roten Pfad (rund 20 s je
+        Kandidat) – ein grüner Lauf bezahlt die Suche nicht. So nennt der
+        Befund die Reparatur als Zahl, statt sie raten zu lassen (C33).
+        """
+        limit = int(cfg["budget"]["hartes_limit_pro_lauf"])
+        for sockel in range(max(1, bei), limit + 1):
+            probe = dict(cfg)
+            probe["budget"] = dict(cfg["budget"], max_artikel_pro_lauf=sockel)
+            if all(mit <= ohne for ohne, mit in
+                   (self._luecken(probe, s) for s in starts)):
+                return sockel
+        return None
+
+    def test_sieben_tage_ausfall_erzeugt_keine_zusaetzlichen_luecken(self):
         cfg = ff.lade_config()
-        self.assertEqual(int(cfg["budget"]["max_artikel_pro_lauf"]), 22,
-                         "Gemessene Betriebsuntergrenze: Sockel 22 (180 Artikel)")
+        sockel = int(cfg["budget"]["max_artikel_pro_lauf"])
+        limit = int(cfg["budget"]["hartes_limit_pro_lauf"])
         self.assertEqual(int(cfg["planung"]["vorlauf_tage"]), 14,
                          "Der Vorlauf trägt die 7-Tage-Toleranz")
+        # Korridor und Reserve sind Mechanik, keine Zustandszahl: Ein Sockel
+        # am harten Limit ist Dauer-Spitzenbetrieb ohne Luft für den Rückstand
+        # (C45). Diese Zusage hängt nicht am Bestand und darf bleiben.
+        self.assertLess(sockel, limit,
+                        f"Sockel {sockel} muss unter dem harten Limit {limit} "
+                        f"liegen – sonst hat die Automatik keinen Raum, einen "
+                        f"Rückstand abzubauen (C45).")
+        self.assertGreaterEqual(limit - sockel, 2,
+                                f"Reserve verbraucht: Sockel {sockel}, hartes "
+                                f"Limit {limit} – C45 verlangt zwei Plätze "
+                                f"Luft über dem Sockel.")
         for start in (3, 10, 20):
-            ohne_ausfall = self._verletzungen(cfg, start, ausfall=False)
-            mit_ausfall = self._verletzungen(cfg, start)
-            self.assertLessEqual(
-                mit_ausfall, ohne_ausfall,
-                f"7-Tage-Ausfall ab Tag {start} erzeugt zusätzliche Fristlücken "
-                f"(Bestand ohne Ausfall: {ohne_ausfall}, mit Ausfall: {mit_ausfall})")
+            ohne_ausfall, mit_ausfall = self._luecken(cfg, start)
+            if mit_ausfall <= ohne_ausfall:
+                continue
+            heilung = self._kleinster_tragender_sockel(cfg, starts=(start,),
+                                                       bei=sockel)
+            empfehlung = (
+                f"Gemessen: Sockel {heilung} trägt den Ausfall ab Tag {start}."
+                if heilung is not None else
+                f"Gemessen: KEIN Sockel im Korridor bis {limit} trägt den "
+                f"Ausfall ab Tag {start} – die Kadenz ist strukturell "
+                f"unterdeckt."
+            )
+            self.fail(
+                f"7-Tage-Ausfall ab Tag {start} erzeugt "
+                f"{mit_ausfall - ohne_ausfall} zusätzliche Fristlücken "
+                f"(Bestand ohne Ausfall: {ohne_ausfall}, mit Ausfall: "
+                f"{mit_ausfall}) bei Sockel {sockel}. {empfehlung} "
+                f"Reparatur: `budget.max_artikel_pro_lauf` in "
+                f"data/agent_reach/faktenfrische.yaml auf {heilung or limit} "
+                f"heben (Korridor bis {limit}) oder Intervall/Takt dort "
+                f"begründet ändern – und die Messung dort als NACHMESSUNG "
+                f"eintragen. Der Sockel ist eine Untergrenze: Die Automatik "
+                f"hebt das Budget weiterhin selbst.")
 
     def test_gegenprobe_mit_altem_sockel_4_reisst_die_frist(self):
         # Gegenprobe: der alte Sockel 4 reißt im selben 7-Tage-Ausfall
