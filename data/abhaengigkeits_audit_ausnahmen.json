@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "beschreibung": "Dokumentierte, befristete, MASCHINELL BEWIESENE Nicht-Erreichbarkeits-Ausnahmen für das Advisory-Audit der Abhängigkeits-Wache (scripts/abhaengigkeits_wache.py --audit).",
+  "regeln": [
+    "Eine Ausnahme gilt NUR für einen exakt benannten Eintrag (oekosystem:paket + ghsa).",
+    "Jede Ausnahme braucht eine nicht-leere begruendung UND eine frist (ISO-Datum). Eine abgelaufene oder leere Ausnahme ist SELBST ein Befund – sie verlängert sich nie still (Lektion #521, C19: eine stille Ausnahme wäre Scheingrün).",
+    "Jede Ausnahme nennt einen nachweis (Kommando). Die Wache führt ihn zur Audit-Zeit LIVE aus und ehrt die Ausnahme NUR bei Exit 0. Scheitert der Nachweis, bleibt der Advisory-Treffer blockierend (fail-closed).",
+    "Die Ausnahme wird in jedem Lauf sichtbar ausgewiesen – sie ist ein dokumentierter Zustand, kein stiller Dismiss (SECURITY.md: 'Kein Dismiss ohne Messung').",
+    "Sobald für die Schwachstelle eine first_patched_version erscheint und der Bestand darauf gepinnt ist, greift die Ausnahme ins Leere und verfallt automatisch: der Treffer verschwindet, das Audit wird grün. Der Nachweis ist die Brücke bis dahin."
+  ],
+  "ausnahmen": [
+    {
+      "id": "pillow-imagemath-cve-2026-137940",
+      "oekosystem": "pip",
+      "paket": "pillow",
+      "ghsa": [
+        "GHSA-rr9w-vmjp-9cg9",
+        "GHSA-fmhg-jj2c-g77v"
+      ],
+      "seit": "2026-12-25",
+      "frist": "2027-03-31",
+      "begruendung": "CVE-2026-137940 (Pillow ImageMath INT32_MIN/-1 → SIGFPE, CWE-190/DoS) betrifft nur Pillow <= 13.0.0 und ist an einen Modus-'I'-Bildpfad aus präpariertem TIFF gebunden. Dieses Repo ruft PIL.ImageMath NIRGENDS direkt auf (0 Treffer im Bestand, per AST gemessen) und öffnet Bilder ausschließlich aus autoren-kontrollierten Repo-Dateien (Cover-/Icon-Generierung), nie aus Netz- oder Nutzereingabe. Der SIGFPE-Pfad ist damit nicht erreichbar. Zusätzlich – Defense-in-Depth, versionsunabhängig – neutralisieren scripts/ff_imagemath_safe.py und scripts/pillow_schutz.py die Schwachstelle im Code, sodass sie auch auf verwundbarem Pillow 13.0.0 nicht auslösen kann (im Sandbox reproduziert und bewiesen). Der Upstream-Fix 13.1.0 (PR #10641, Commit f1d7ae1) war am 2026-12-25 noch NICHT auf PyPI veröffentlicht (direkte Abfrage https://pypi.org/pypi/pillow/13.1.0/json → HTTP 404; Latest = 13.0.0) – ein Pin darauf ist heute unmöglich. Diese Ausnahme überbrückt genau diese Lücke: sie verfällt, sobald 13.1.0 erscheint und der Bestand gepinnt wird (dann automatischer Wegfall), und ist hart befristet auf 2027-03-31. Siehe CODE-SCANNING-ALERT-89-PILLOW-IMAGEMATH-DAUERHEILUNG-HIGHEND-2026-12-25.md.",
+      "nachweis": "python3 scripts/pillow_image_math_wache.py",
+      "nachweis_erwartung": "Exit 0 (Nicht-Erreichbarkeit im Quelltext gemessen UND Härtung auf installiertem Pillow wirksam). Exit 1 = Schwachstelle wäre erreichbar -> Ausnahme ungültig, Advisory-Treffer bleibt blockierend."
+    }
+  ]
+}

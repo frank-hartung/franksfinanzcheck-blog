@@ -23,6 +23,10 @@ from __future__ import annotations
 
 import os
 import sys
+try:
+    import pillow_schutz  # noqa: F401  – härtet PIL.ImageMath (CVE-2026-137940 / GHSA-rr9w-vmjp-9cg9)
+except ImportError:  # auch als Paket `scripts.X` ladbar (unittest)
+    from scripts import pillow_schutz  # noqa: F401
 import time
 from pathlib import Path
 
