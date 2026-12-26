@@ -142,6 +142,26 @@ GUARDS = [# ReDoS-Rückfallsperre (26.10.2026, Code-Scanning-Alert Nr. 87):
           # Eine Wache, die niemand verlangt, führt irgendwann niemand aus –
           # deshalb steht ihr Selbsttest im vertraglichen Minimum (C6).
           "redos_guard.py",
+          # Pillow-Bildarithmetik (Dependabot-Alert #89 / GHSA-rr9w-vmjp-9cg9,
+          # 25.12.2026): `ImageMath` DIV_I/MOD_I überläuft bei INT32_MIN durch -1
+          # und wirft eine Hardwareausnahme (SIGFPE) – der Prozess stirbt, die
+          # Python-Ebene erfährt nichts. Geheilt ist 13.1.0, und die war am
+          # Messtag (25.12.2026) nicht auf PyPI: Der Bestand pinnt 13.0.0, Audit und
+          # Selbstheilung standen dauerhaft rot, ohne Schließpfad (D12).
+          # Drei Wachen schließen den Fall, und weil eine Wache, die niemand
+          # verlangt, irgendwann niemand ausführt, stehen alle drei hier (C6):
+          #   · bild_schutz.py            – Schild: sperrt div/mod VOR der
+          #     C-Instruktion; sein Selbsttest weist den echten PoC-Absturz und
+          #     die Blockade nach, sobald Pillow installiert ist.
+          #   · bildmathematik_sperre.py  – hält die Tatseite dauerhaft
+          #    unerreichbar (B1 ImageMath-Ferne, B2 kein Fremd-Bild, B3 nur
+          #     auditierte Manifeste, B4 Fassung/Heilpfad, B5 Verdrahtung).
+          #   · advisory_heilpfad.py      – Register für Treffer ohne
+          #     veröffentlichten Fix: befristet, Minderung gemessen, meldet
+          #     wieder rot, sobald heilbar oder die Frist abläuft.
+          "bild_schutz.py",
+          "bildmathematik_sperre.py",
+          "advisory_heilpfad.py",
           # GitHub-Environment-Gate (WF-E813/#815, 29.10.2026): Ein vorhandenes
           # `environment:` ist kein Schutz, wenn GitHub es ohne Reviewer und
           # Branch-Policy automatisch angelegt hat. Dieser read-only-Prüfer

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "stand": "2026-12-25",
+  "begruendung": "Ein Advisory-Treffer ohne veröffentlichten Fix lässt sich nicht pinnen, aber auch nicht vergessen. Dieses Register führt solche Fälle befristet, gemessen und mit Schließpfad. Es ist die einzige Stelle, die `abhaengigkeits_wache.py --audit` und `abhaengigkeits_selbstheilung.py` von Rot auf Amber heben darf – und nur, wenn die Minderung im selben Lauf gemessen wurde. Geprüft von `scripts/advisory_heilpfad.py` (H1–H6), verdrahtet über `GUARDS` (C6) und `npm run test:deps`.",
+  "eintraege": [
+    {
+      "id": "pillow-bildarithmetik-13-0-0",
+      "status": "offen",
+      "ghsa": "GHSA-rr9w-vmjp-9cg9",
+      "duplikate": [
+        "GHSA-fmhg-jj2c-g77v"
+      ],
+      "cve": "CVE-2026-137940",
+      "oekosystem": "pip",
+      "paket": "pillow",
+      "betroffen_bis": "13.0.0",
+      "zielversion": "13.1.0",
+      "seit": "2026-12-25",
+      "wiedervorlage": "2027-01-15",
+      "schwere": "medium",
+      "cvss": "5.7",
+      "wirkung": "availability",
+      "reichweite": "Kein Haus-Quelltext ruft PIL.ImageMath (gemessen: 0 Funde in allen Python-Dateien, Regel B1 der Bildmathematik-Sperre). Kein Image.open erhält fremde Bytes – alle 24 Bildöffnungen im Repo arbeiten auf Pfaden im Baum (Regel B2). Pillow erreicht den Prozess nur über die hashgesperrten Root-Manifeste (Regel B3). Die Tatseite des Advisories – ein Bildarithmetik-Div/Mod auf einem Modus-I-Bild aus präparierter TIFF – ist damit im Bestand nicht bildbar.",
+      "minderung": [
+        "schild",
+        "reichweite",
+        "upstream"
+      ],
+      "beleg": "ADVISORY-PILLOW-BILDARITHMETIK-89-DAUERHEILUNG-HIGHEND-2026-12-25.md",
+      "verantwortlich": "KI-Autopilot · Sicherheits-Wache",
+      "heilbefehl": [
+        "python3 scripts/abhaengigkeits_selbstheilung.py --heilen",
+        "python3 scripts/abhaengigkeits_wache.py --check",
+        "python3 scripts/abhaengigkeits_wache.py --audit",
+        "python3 scripts/advisory_heilpfad.py --archivieren pillow-bildarithmetik-13-0-0"
+      ],
+      "grund": "PyPI nannte am 2026-12-25 als neueste Veröffentlichung 13.0.0 (2026-10-16); die als geheilt geführte 13.1.0 ist nicht erschienen. Der Upstream-Fix python-pillow/Pillow#10641 liegt nur in main. Pillow 13.0.0 ist direkt gepinnt (requirements-ci.in/.txt) und wird von den Cover-, Bild- und Icon-Werkzeugen gebraucht – ein Entfernen wäre kein Heilen. Das Register wurde am 2026-12-25 (Messtag) angelegt; Wiedervorlage 2027-01-15, weil Pillow quartalsweise am 2. Januar veröffentlicht und die Frist mindestens 21 Tage betragen muss (H1). Der Alert selbst ist seit 2026-12-21 öffentlich."
+    }
+  ]
+}

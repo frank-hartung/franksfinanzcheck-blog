@@ -127,7 +127,7 @@ import urllib.parse
 import urllib.request
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Dict, Iterable, List, Optional, Sequence, Tuple
+from typing import Callable, Dict, Iterable, List, Optional, Sequence, Tuple
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -150,6 +150,12 @@ REGEL_IMAGE_PIP = "A8"    # pip-Install im Image-Build ohne Pin
 REGEL_UNTERGRENZE = "A9"  # Sicherheits-Untergrenze (Vertrag / overrides) unterschritten
 
 SCHUTZ_VERTRAG_PFAD = "data/abhaengigkeits_schutz_vertrag.json"
+
+# Vertrag zum Heilpfad-Prüfer (`advisory_heilpfad.audit_pruefer`): ein Aufruf
+# mit (Ökosystem, Paket, Version, GHSA) und zurück ein Wörterbuch mit
+# `gemildert` (bool), `hinweis` (Text) und `wiedervorlage` (Datum oder None).
+# Die Klassen-Namen des Registers bleiben dort – hier zählt nur das Urteil.
+HEILPFAD_SCHLUESSEL = "gemildert"
 
 SCHWERE_FEHLER = "fehler"
 SCHWERE_WARNUNG = "warnung"
@@ -226,6 +232,12 @@ class Treffer:
     fix: Optional[str]
     quellen: Tuple[str, ...]
     herkunft: str
+    # Ein Treffer ohne veröffentlichten Fix kann gemildert sein – nämlich nur,
+    # wenn `advisory_heilpfad.py` die Ausnahme im selben Lauf MISST (H5) und
+    # sie nicht verjährt ist (H3). `gemildert` hebt den Befund auf amber, nie
+    # auf grün; `heilpfad` nennt Frist und Grund im Bericht.
+    gemildert: bool = False
+    heilpfad: Optional[str] = None
 
     def als_dict(self) -> Dict[str, object]:
         return {
@@ -238,6 +250,8 @@ class Treffer:
             "fix": self.fix,
             "quellen": list(self.quellen),
             "herkunft": self.herkunft,
+            "gemildert": self.gemildert,
+            "heilpfad": self.heilpfad,
         }
 
 
@@ -254,6 +268,7 @@ class Bilanz:
         return {
             "geprueft": self.geprueft,
             "treffer": len(self.treffer),
+            "gemildert": sum(1 for t in self.treffer if t.gemildert),
             "schwere": nach_schwere,
             "stoerung": self.stoerung,
         }
@@ -1347,12 +1362,49 @@ def _normalisiere(
     }
 
 
+def _milderung(
+    heilpfad: Optional[Callable[..., Dict[str, object]]],
+    anforderung: "Anforderung",
+    ghsa: str,
+    fix: Optional[str],
+) -> Tuple[bool, Optional[str]]:
+    """Darf dieser Treffer als gemildert gelten? Nur mit Messung, nie mit Gefühl.
+
+    Die Gegenprobe ist eingebaut: `heilpfad` wird nur gefragt, wenn die
+    Advisory-Datenbank KEINEN Fix nennt. Nennt sie einen, ist der Treffer rot –
+    das Register ist eine Brücke über eine unveröffentliche Heilung, kein
+    Freibrief. Fehlt das Register, liefert der Aufruf `KEINE-AUSNAHME`.
+    """
+    if heilpfad is None or fix:
+        # Ein veröffentlichter Fix macht jede Ausnahme gegenstandslos: dann ist
+        # Heilen die Antwort, nicht Melden.
+        return False, None
+    try:
+        urteil = heilpfad(anforderung.oekosystem, anforderung.name,
+                          anforderung.version, ghsa)
+    except Exception as fehler:  # Register defekt => ungeprüft ist nicht sauber
+        return False, f"Heilpfad nicht fragbar ({fehler.__class__.__name__})"
+    if not isinstance(urteil, dict):
+        return False, "Heilpfad-Urteil ist kein Wörterbuch."
+    if not bool(urteil.get(HEILPFAD_SCHLUESSEL)):
+        return False, str(urteil.get("hinweis") or "keine tragfähige Ausnahme")
+    hinweis = str(urteil.get("hinweis") or "gemildert")
+    frist = urteil.get("wiedervorlage")
+    return True, f"{hinweis} (Wiedervorlage {frist})" if frist else hinweis
+
+
 def auditiere(
     abhaengigkeiten: Sequence[Anforderung],
     quelle: AdvisoryQuelle,
     max_abfragen: int = MAX_ABFRAGEN,
+    heilpfad: Optional[Callable[..., Dict[str, object]]] = None,
 ) -> Bilanz:
-    """Fragt für jede ausgelieferte Version die Advisory-Datenbank."""
+    """Fragt für jede ausgelieferte Version die Advisory-Datenbank.
+
+    `heilpfad` (optional) ist der Prüfer aus `advisory_heilpfad.py`: er gibt
+    nur dann `GEMILDERT`, wenn dieselbe Fassung betroffen ist, die Ausnahme
+    nicht verjährt ist und ihre Minderungen in diesem Lauf gemessen wurden.
+    """
     bilanz = Bilanz()
     gesehen: Dict[Tuple[str, str, str], List[str]] = {}
     reihenfolge: List[Anforderung] = []
@@ -1381,6 +1433,9 @@ def auditiere(
         bilanz.geprueft += 1
         for roh in treffer:
             normal = _normalisiere(roh, anforderung)
+            gemildert, hinweis = _milderung(
+                heilpfad, anforderung, normal["ghsa"], normal["fixed"] or None
+            )
             bilanz.treffer.append(
                 Treffer(
                     oekosystem=anforderung.oekosystem,
@@ -1392,6 +1447,8 @@ def auditiere(
                     fix=normal["fixed"] or None,
                     quellen=tuple(gesehen[anforderung.schluessel]),
                     herkunft=anforderung.herkunft,
+                    gemildert=gemildert,
+                    heilpfad=hinweis,
                 )
             )
     bilanz.treffer.sort(
@@ -1417,12 +1474,15 @@ def bericht_markdown(befunde: Sequence[Befund], bilanz: Optional[Bilanz]) -> str
         zeilen.append("")
         for treffer in bilanz.treffer:
             fix = treffer.fix or "kein Fix veröffentlicht"
+            kupfer = " · GEMILDERT" if treffer.gemildert else ""
             zeilen.append(
-                f"- **{treffer.schwere.upper()}** · `{treffer.name}@{treffer.version}` "
+                f"- **{treffer.schwere.upper()}**{kupfer} · `{treffer.name}@{treffer.version}` "
                 f"({treffer.oekosystem}) · {treffer.ghsa} · Fix: {fix}"
             )
             zeilen.append(f"  - {treffer.zusammenfassung}")
             zeilen.append(f"  - Herkunft: {', '.join(treffer.quellen)}")
+            if treffer.heilpfad:
+                zeilen.append(f"  - Heilpfad: {treffer.heilpfad}")
         if bilanz.treffer:
             zeilen.append("")
     zeilen.append("## Struktur (offline)")
@@ -1753,6 +1813,12 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         help="Eingefrorene Advisory-Antwort statt HTTP (Tests, Luftnotbetrieb)",
     )
     parser.add_argument("--max-abfragen", type=int, default=MAX_ABFRAGEN)
+    parser.add_argument(
+        "--kein-heilpfad",
+        action="store_true",
+        help="Register `data/advisory_heilpfad.json` nicht fragen – jeder "
+             "Treffer ohne Fix bleibt rot (Eichprobe, Vergleiche).",
+    )
     args = parser.parse_args(argv)
 
     if args.selftest:
@@ -1783,6 +1849,22 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 Befund(REGEL_LOCK, SCHWERE_FEHLER, rel, 0, _befundstext(fehler, rel))
             ]
 
+    heilpfad: Optional[Callable[..., Dict[str, object]]] = None
+    if args.audit and not args.kein_heilpfad:
+        try:  # direkter Aufruf: scripts/ liegt auf dem Modulpfad
+            import advisory_heilpfad as _heilpfad
+        except ImportError:  # Import als Paket (Tests: from scripts import ...)
+            from scripts import advisory_heilpfad as _heilpfad
+        except Exception as fehler:
+            _kommando_annotation(
+                "warning",
+                f"Heilpfad-Register nicht fragbar ({fehler.__class__.__name__}: {fehler}) "
+                "– jeder Treffer ohne Fix bleibt an diesem Lauf rot.",
+                titel="Abhängigkeits-Audit · Heilpfad",
+            )
+        else:
+            heilpfad = _heilpfad.audit_pruefer(root)
+
     if args.audit:
         token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
         try:
@@ -1795,7 +1877,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                         "zu klein für einen vollständigen Audit (ungeprüft ist nicht sauber)."
                     )
                 quelle = HttpAdvisoryQuelle(token)
-            bilanz = auditiere(sammle_abhaengigkeiten(root), quelle, args.max_abfragen)
+            bilanz = auditiere(sammle_abhaengigkeiten(root), quelle, args.max_abfragen,
+                               heilpfad)
         except Stoerung as fehler:
             bilanz = Bilanz(stoerung=str(fehler))
         except (json.JSONDecodeError, OSError) as fehler:
@@ -1834,19 +1917,26 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 _kommando_annotation("error", bilanz.stoerung,
                                      titel="Abhängigkeits-Audit gestört")
             else:
-                print(f"Audit: {bilanz.geprueft} Versionen geprüft, {len(bilanz.treffer)} Treffer.")
+                rote = [t for t in bilanz.treffer if not t.gemildert]
+                milde = [t for t in bilanz.treffer if t.gemildert]
+                print(f"Audit: {bilanz.geprueft} Versionen geprüft, "
+                      f"{len(rote)} Treffer, {len(milde)} gemildert.")
                 for treffer in bilanz.treffer:
                     fix = treffer.fix or "kein Fix veröffentlicht"
+                    ebene = "warning" if treffer.gemildert else "error"
+                    text = (f"{treffer.name}@{treffer.version} ({treffer.oekosystem}, "
+                            f"{treffer.schwere}) – Fix: {fix} – {treffer.zusammenfassung}")
+                    if treffer.gemildert:
+                        text += f" · {treffer.heilpfad}"
                     _kommando_annotation(
-                        "error",
-                        f"{treffer.name}@{treffer.version} ({treffer.oekosystem}, "
-                        f"{treffer.schwere}) – Fix: {fix} – {treffer.zusammenfassung}",
-                        titel=f"Schwachstelle {treffer.ghsa}",
-                    )
+                        ebene, text, titel=f"Schwachstelle {treffer.ghsa}")
 
     if bilanz is not None and bilanz.stoerung:
         return 2
-    if fehler_befunde or (bilanz is not None and bilanz.treffer):
+    # Ein gemilderter Treffer ist amber, nicht grün: er bleibt sichtbar im
+    # Bericht, färbt den Lauf aber nicht rot, solange das Register ihn misst.
+    rote_treffer = [t for t in (bilanz.treffer if bilanz else []) if not t.gemildert]
+    if fehler_befunde or rote_treffer:
         return 1
     return 0
 

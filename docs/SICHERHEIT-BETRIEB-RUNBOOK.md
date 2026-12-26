@@ -1066,6 +1066,8 @@ Rückfälle verriegelt** werden.
 ```bash
 npm run deps:check          # offline: Pins (A1–A8) + Sicherheits-Untergrenzen (A9)
 npm run deps:audit          # online: jede ausgelieferte Version gegen die Advisory-DB
+npm run deps:bildschutz     # Schildzustand + Reichweiten-Messung (Fall #89, E7)
+npm run deps:heilpfad       # Register befristeter Ausnahmen, offline (E7)
 npm run deps:heal:pruefen   # Eichprobe + Vertrag + Belegkette + Audit (lesend)
 npm run deps:heal:wache     # Verdrahtungs-Wache über Vertrag, Kette und Workflows
 npm run test:deps           # Sabotage- und Gegenproben von Wache + Selbstheilung
@@ -1108,7 +1110,9 @@ Manuelle Checkliste (falls ohne Heiler gearbeitet wird):
    geschlossen.
 4. Kein `first_patched_version` veröffentlicht? Dann bleibt der Befund ehrlich
    `OFFEN` (Exit 1, Ampel `action_required`) und wird als bewusster Eintrag
-   genannt. Er verschwindet nicht durch Dismiss.
+   genannt. Er verschwindet nicht durch Dismiss. **Ausnahme mit Verfallsdatum:**
+   Für einen solchen Fall gibt es seit 25.12.2026 das Heilpfad-Register
+   (Abschnitt **E7**) – Amber gibt es dort nur gegen Messung, Frist und Beleg.
 
 ### E3 · Störung (Exit 2) ist kein Freibrief
 
@@ -1136,6 +1140,10 @@ Reihenfolge, die eine Behauptung von einem Nachweis trennt:
   prüft den ausgelieferten Stand.
 - Sie prüft **keine** Container-Inhalte (nur bewegliche Tags).
 - Sie prüft nur, was im Repo liegt — nicht, was ein Dienst zur Laufzeit lädt.
+- Sie **erfindet keine Freigaben**: eine Ausnahme von einem Advisory-Treffer
+  kennt sie nur, wenn das Register (E7) sie trägt, die Minderung im selben Lauf
+  gemessen wurde und die Frist noch läuft. Nennt die Advisory-Datenbank einen
+  Fix, ist die Ausnahme weg, bevor sie gefragt wird.
 
 ### E6 · Der 14.12.2026-Fall: ein Merge, der JSON korrumpiert
 
@@ -1168,6 +1176,69 @@ bleibt grün, die Absicht verpufft. Gegenmaßnahme:
 Konfigurationsstellen gegen die installierte Version; verdrahtet läuft er
 nach `npm ci` im Wochenlauf „Web-Vitals-Feldmessung“. Vollständige
 Dokumentation: `docs/archiv/WARTUNG-LIGHTHOUSE-13-7-0-HIGHEND-2026-12-15.md`.
+
+### E7 · Ausnahme mit Verfallsdatum: der Advisory-Heilpfad (Pillow #89, 25.12.2026)
+
+**Fall:** Dependabot-Alert `#89` = `GHSA-rr9w-vmjp-9cg9` (Duplikat
+`GHSA-fmhg-jj2c-g77v`, CVE-2026-137940) auf `pillow==13.0.0`:
+`ImageMath` teilt in C mit `int32`, `INT32_MIN` durch `-1` ist ein Überlauf mit
+**SIGFPE** – der Prozess stirbt, ohne dass Python es abfangen kann. Der
+Upstream-Fix (`Pillow#10641`) ist gemergt, aber **nicht veröffentlicht**
+(PyPI nannte am 25.12.2026 `13.0.0` als neueste Fassung). Nichts zu pinnen,
+nichts zu dismissen, dauerhaft Rot – dieser Abschnitt ist die Antwort darauf.
+Grundlage: `ADVISORY-PILLOW-BILDARITHMETIK-89-DAUERHEILUNG-HIGHEND-2026-12-25.md`.
+
+**Drei Schichten, jede mit eigenem Selbsttest (C6-Minimum, `GUARDS`):**
+
+| Schicht | Werkzeug | Beweis |
+|---|---|---|
+| **Schild** | `scripts/bild_schutz.py` | sperrt `ImageMath.eval`/`lambda_eval` bei div/mod **vor** der C-Instruktion (AST + Bytecode), `entschaerfen()` hebt `INT32_MIN`, baut sich bei `>= 13.1.0` selbst ab |
+| **Reichweite** | `scripts/bildmathematik_sperre.py` | B1 kein `ImageMath`-Aufruf · B2 keine Fremd-Bytes in `Image.open` · B3 Pillow nur über auditierte Root-Manifeste · B4 Fassung oder gemessene Ausnahme · B5 Verdrahtung |
+| **Frist** | `scripts/advisory_heilpfad.py` + `data/advisory_heilpfad.json` | H1 Struktur · H2 Bestand · H3 Frist · H4 Heilbarkeit (online) · H5 Minderung gemessen · H6 Beleg, Verantwort, lebender Heilbefehl |
+
+```bash
+npm run deps:bildschutz       # Schildzustand + Messung am ausgelieferten Baum
+npm run deps:heilpfad         # Register offline prüfen (H1–H3, H5, H6)
+npm run deps:heilpfad:online  # + H4: existiert die Zielversion schon?
+npm run test:bildschutz       # Selbsttests, Messungen und 103 Vertragstests der Kette
+python3 scripts/advisory_heilpfad.py --archivieren <id>   # erst NACH der Heilung
+```
+
+**Die Regel dahinter (why):** ein Treffer ohne Fix ist kein Befund, den man
+„abarbeitet“, sondern ein Zustand, den man **aushält und beobachtet**. Also wird
+beobachtbar gemacht, was ihn aushaltbar macht – und mit einem Datum versehen, an
+dem die Antwort neu gegeben werden muss:
+
+1. **Amber statt Rot nur mit Messung.** Die Wache fragt das Register **nur**, wenn
+   die Advisory-Datenbank keinen Fix nennt (`_milderung(…, fix)`). Nennt sie einen,
+   ist jede Ausnahme gegenstandslos und der Lauf rot – Heilen ist dann die Antwort.
+2. **Jede Minderung wird gemessen, keine behauptet** (H5): Schildwirkung,
+   Reichweite gegen den echten Baum, Zielversion gegen `betroffen_bis`. Ein
+   unbekannter Minderungsschlüssel ist ein Fehler.
+3. **Die Frist erlischt von selbst** (H3, mindestens 21 Tage) und **H4** macht den
+   Fall rot, sobald PyPI die Zielversion listet. Einträge sterben nicht durch
+   Vergessen.
+4. **Schließen kann das Register nur, was geheilt ist:** `--archivieren` verweigert
+   unterhalb der Zielversion (Exit 1) und meldet einen `geheilt`-Eintrag mit
+   tieferer Pinning als **Rückfall**.
+5. **Die Kette ist im Tor, ohne eine geschützte Datei zu ändern:** `GUARDS` (C6),
+   `package.json` (`deps:*`, `test:bildschutz`, angehängt an `test:deps` und
+   `test:sicherheit`) und Block 7 von `npm run deps:heal:wache`
+   (`pruefe_bildschutz`), das der *Abhängigkeiten*-Job der Sicherheits-Wache schon
+   bisher ausführt. Fällt ein Beweis weg, wird der Job rot.
+
+**Messprotokoll 25.12.2026:** Pillow 13.0.0 im Probevenv → PoC **Exit −8 (SIGFPE)**;
+mit Schild **Exit 0** und `GEBLOCKT: BildSperreError`. 892 Python-Dateien, 0
+`ImageMath`-Aufrufe, 0 Fehler in B1–B5, 3 Warnungen (Testdatei mit `BytesIO`,
+vendored Range-Pin `.claude/skills/seo/requirements.txt`, der Fall selbst).
+`--audit`: 325 Versionen, 2 Treffer, 2 gemildert, Exit 0.
+
+**Nebenfunde, die bleiben:** Regel-4-Verstoß in vendored Ware
+(`pillow>=13.0.0,<14.0.0`) und `Image.open(io.BytesIO(...))` in
+`scripts/tests/test_ki_bild_markierung.py` – beides sichtbar, beides nicht
+Auslieferung. **Und: die GitHub-Alarme sind offen.** Amber heißt: ungeheilt, aber
+gemessen gemildert – nicht behoben.
+
 
 ---
 
