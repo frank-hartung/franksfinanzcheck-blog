@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "beschreibung": "Dokumentierte, befristete, MASCHINELL BEWIESENE Ausnahmen für das Advisory-Audit der Abhängigkeits-Wache (scripts/abhaengigkeits_wache.py --audit). Kein Dismiss: jede Ausnahme nennt ein Nachweis-Kommando, das die Wache zur Audit-Zeit LIVE ausführt.",
+  "regeln": [
+    "Eine Ausnahme gilt NUR für einen exakt benannten Eintrag (oekosystem:paket + GHSA).",
+    "Jede Ausnahme braucht eine nicht-leere begruendung UND eine frist (ISO-Datum). Eine abgelaufene oder leere Ausnahme ist SELBST ein Befund – sie verlängert sich nie still (Lektion #521; C19: eine stille Ausnahme wäre Scheingrün).",
+    "Jede Ausnahme nennt einen nachweis (Kommando). Die Wache führt ihn zur Audit-Zeit LIVE aus und ehrt die Ausnahme NUR bei Exit 0. Scheitert der Nachweis, bleibt der Advisory-Treffer blockierend (fail-closed).",
+    "Die Ausnahme wird in jedem Lauf sichtbar ausgewiesen – sie ist ein dokumentierter Zustand, kein stiller Dismiss (SECURITY.md: 'Kein Dismiss ohne Messung').",
+    "Sobald für die Schwachstelle eine first_patched_version erscheint und der Bestand darauf gepinnt ist, greift die Ausnahme ins Leere und verfällt automatisch: der Treffer verschwindet, das Audit wird grün."
+  ],
+  "ausnahmen": [
+    {
+      "id": "pillow-imagemath-cve-2026-137940",
+      "oekosystem": "pip",
+      "paket": "pillow",
+      "ghsa": ["GHSA-rr9w-vmjp-9cg9", "GHSA-fmhg-jj2c-g77v"],
+      "seit": "2026-12-26",
+      "frist": "2027-03-31",
+      "begruendung": "CVE-2026-137940 / Alert Nr. 89 (Pillow ImageMath: INT32_MIN / -1 bzw. % -1 → SIGFPE, CWE-190/DoS) betrifft Pillow <= 13.0.0 und braucht ein Modus-'I'-Bild aus einer präparierten Datei. Zwei unabhängige Messungen tragen die Ausnahme: (a) UNERREICHBARKEIT – der Bestand ruft PIL.ImageMath nirgends direkt auf (0 Treffer, per AST über alle Skripte gemessen), und alle Bildpfade lesen autoren-kontrollierte Repo-Dateien, nie Netz- oder Nutzereingabe. (b) HÄRTUNG – seit #1718 ersetzt scripts/pillow_haertung.py die verwundbare Operation prozessweit mit der Semantik des Upstream-Fixes (PR 10641); scripts/pillow_wache.py prüft das in einer Eichprobe in Kindprozessen (mit Härtung grün, ohne Härtung SIGFPE). Ein Pin-Wechsel ist heute unmöglich: PyPI liefert weiterhin 13.0.0, first_patched_version ist null. #1720 hat den Schließpfad zusätzlich messbar gemacht (P5-Freigabe-Radar, Rückbau P6) – der Alarm schließt, sobald eine Freigabe den Fix enthält. Diese Ausnahme ist die Brücke dorthin: hart befristet auf 2027-03-31 und in jedem Lauf sichtbar.",
+      "nachweis": "python3 scripts/pillow_wache.py",
+      "nachweis_erwartung": "Exit 0 = Härtung aktiv und Eichprobe grün (P0-P4). Exit 1 = Härtung greift nicht mehr → Ausnahme ungültig, der Advisory-Treffer bleibt blockierend."
+    }
+  ]
+}

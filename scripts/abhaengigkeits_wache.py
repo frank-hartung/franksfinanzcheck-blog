@@ -151,6 +151,10 @@ REGEL_UNTERGRENZE = "A9"  # Sicherheits-Untergrenze (Vertrag / overrides) unters
 
 SCHUTZ_VERTRAG_PFAD = "data/abhaengigkeits_schutz_vertrag.json"
 
+# SSOT für dokumentierte, befristete, maschinell bewiesene Nicht-Erreichbarkeits-
+# Ausnahmen im Advisory-Audit (SECURITY.md: „Kein Dismiss ohne Messung“).
+AUDIT_AUSNAHMEN_PFAD = "data/abhaengigkeits_audit_ausnahmen.json"
+
 SCHWERE_FEHLER = "fehler"
 SCHWERE_WARNUNG = "warnung"
 
@@ -1401,9 +1405,173 @@ def auditiere(
 
 
 # --------------------------------------------------------------------------- #
+# --------------------------------------------------------------------------- #
+#  Dokumentierte, befristete, maschinell bewiesene Nicht-Erreichbarkeits-
+#  Ausnahmen für das Advisory-Audit
+# --------------------------------------------------------------------------- #
+#
+#  WARUM ES DAS GIBT (SECURITY.md „Kein Dismiss ohne Messung“ · C34 · Lektion #521)
+#  --------------------------------------------------------------------------------
+#  Eine Schwachstelle kann echt, aber im konkreten Bestand NICHT erreichbar sein
+#  und gleichzeitig (noch) keinen veröffentlichten Fix haben. Ein stilles
+#  Wegdrücken des Alerts wäre „Scheingrün“; ein dauerhaft rotes Audit für einen
+#  nicht behebbaren, nicht erreichbaren Fund wäre ein Dauer-Alarm ohne Ausweg.
+#
+#  Diese Ausnahme ist deshalb KEIN Dismiss, sondern ein dokumentierter, zu
+#  jedem Audit-Zeitpunkt NEU BEWIESENER Zustand. Sie wird nur geehrt, wenn ALLES
+#  stimmt:
+#    1. exakte Nennung von oekosystem:paket + GHSA,
+#    2. nicht-leere Begründung UND nicht abgelaufene Frist (sonst Befund),
+#    3. ein Nachweis-Kommando, das JETZT LIVE mit Exit 0 belegt, dass die
+#       Schwachstelle im Bestand nicht erreichbar / entschärft ist.
+#  Scheitert eine Bedingung, bleibt der Treffer blockierend (fail-closed). Die
+#  Ausnahme wird in JEDEM Lauf sichtbar ausgewiesen – nie still.
+
+
+def _lade_audit_ausnahmen(root: Path) -> Tuple[List[dict], List[str]]:
+    """Liest `data/abhaengigkeits_audit_ausnahmen.json`.
+
+    Rückgabe: (gültige Ausnahme-Einträge, Strukturfehler). Strukturfehler sind
+    selbst Befunde – eine kaputte Ausnahmedatei darf nichts still durchwinken.
+    """
+    pfad = root / AUDIT_AUSNAHMEN_PFAD
+    fehler: List[str] = []
+    if not pfad.is_file():
+        return [], []  # keine Datei = keine Ausnahmen, kein Fehler
+    try:
+        daten = json_strict(pfad.read_text(encoding="utf-8"), AUDIT_AUSNAHMEN_PFAD)
+    except Stoerung as s:
+        return [], [f"Ausnahmedatei unlesbar: {s}"]
+    eintraege = daten.get("ausnahmen")
+    if eintraege is None:
+        return [], []
+    if not isinstance(eintraege, list):
+        return [], ["`ausnahmen` muss eine Liste sein."]
+    gueltig: List[dict] = []
+    heute = time.strftime("%Y-%m-%d", time.gmtime())
+    for i, e in enumerate(eintraege):
+        if not isinstance(e, dict):
+            fehler.append(f"Ausnahme #{i} ist kein Objekt.")
+            continue
+        kennung = str(e.get("id") or f"#{i}")
+        oeko = str(e.get("oekosystem") or "").strip().lower()
+        paket = str(e.get("paket") or "").strip().lower()
+        if not oeko or not paket:
+            fehler.append(f"Ausnahme `{kennung}` ohne oekosystem/paket – ignoriert.")
+            continue
+        ghsa_roh = e.get("ghsa")
+        ghsas = ghsa_roh if isinstance(ghsa_roh, list) else ([ghsa_roh] if ghsa_roh else [])
+        ghsas = [str(g).strip() for g in ghsas if str(g).strip()]
+        if not ghsas:
+            fehler.append(f"Ausnahme `{kennung}` ohne GHSA-Kennung – ignoriert.")
+            continue
+        begruendung = str(e.get("begruendung") or "").strip()
+        if len(begruendung) < 20:
+            fehler.append(
+                f"Ausnahme `{kennung}` ohne tragfähige Begründung (< 20 Zeichen) – "
+                f"eine unbegründete Ausnahme ist selbst ein Befund (Lektion #521)."
+            )
+            continue
+        frist = str(e.get("frist") or "").strip()
+        if not frist:
+            fehler.append(f"Ausnahme `{kennung}` ohne Frist – eine unbefristete Ausnahme ist ein stiller Dismiss.")
+            continue
+        if frist < heute:
+            fehler.append(
+                f"Ausnahme `{kennung}` ist am {frist} ABGELAUFEN – bitte erneuern oder "
+                f"die Schwachstelle endgültig pinnen. Eine abgelaufene Ausnahme zählt nicht."
+            )
+            continue
+        nachweis = str(e.get("nachweis") or "").strip()
+        if not nachweis:
+            fehler.append(f"Ausnahme `{kennung}` ohne Nachweis-Kommando – ohne Messung kein Verzicht.")
+            continue
+        gueltig.append(
+            {
+                "id": kennung,
+                "oekosystem": oeko,
+                "paket": normalisiere_paketname(oeko, paket),
+                "ghsa": set(ghsas),
+                "frist": frist,
+                "begruendung": begruendung,
+                "nachweis": nachweis,
+            }
+        )
+    return gueltig, fehler
+
+
+def _nachweis_erbracht(root: Path, kommando: str) -> Tuple[bool, str]:
+    """Führt das Nachweis-Kommando der Ausnahme LIVE aus. Exit 0 = erbracht."""
+    import shlex
+    import subprocess
+
+    try:
+        teile = shlex.split(kommando)
+    except ValueError as f:
+        return False, f"Nachweis-Kommando nicht parsbar: {f}"
+    try:
+        lauf = subprocess.run(
+            teile, cwd=str(root), shell=False, check=False,
+            capture_output=True, text=True, timeout=180,
+        )
+    except (OSError, subprocess.SubprocessError) as f:
+        return False, f"Nachweis nicht ausführbar: {f}"
+    if lauf.returncode == 0:
+        return True, "Nachweis erbracht (Exit 0)."
+    rest = ((lauf.stdout or "") + (lauf.stderr or "")).strip()[-300:]
+    return False, f"Nachweis NICHT erbracht (Exit {lauf.returncode}): {rest}"
+
+
+def wende_audit_ausnahmen_an(
+    root: Path, treffer: Sequence[Treffer]
+) -> Tuple[List[Treffer], List[Tuple[Treffer, dict, str]], List[str]]:
+    """Teilt Advisory-Treffer in (blockierend, dokumentiert-ausgenommen, strukurfehler).
+
+    Ein Treffer wird NUR dann als dokumentiert-ausgenommen geführt, wenn eine
+    registrierte, gültige, nicht abgelaufene Ausnahme exakt auf ihn passt UND
+    ihr Nachweis-Kommando JETZT Exit 0 liefert. Alles andere bleibt blockierend.
+    """
+    ausnahmen, strukfehler = _lade_audit_ausnahmen(root)
+    blockierend: List[Treffer] = []
+    ausgenommen: List[Tuple[Treffer, dict, str]] = []
+    # Nachweise cachen: pro Kommando nur einmal ausführen.
+    nachweis_cache: Dict[str, Tuple[bool, str]] = {}
+    for t in treffer:
+        passend: Optional[dict] = None
+        for a in ausnahmen:
+            if (
+                a["oekosystem"] == t.oekosystem.lower()
+                and a["paket"] == normalisiere_paketname(t.oekosystem, t.name)
+                and t.ghsa in a["ghsa"]
+            ):
+                passend = a
+                break
+        if passend is None:
+            blockierend.append(t)
+            continue
+        kommando = passend["nachweis"]
+        if kommando not in nachweis_cache:
+            nachweis_cache[kommando] = _nachweis_erbracht(root, kommando)
+        ok, info = nachweis_cache[kommando]
+        if ok:
+            ausgenommen.append((t, passend, info))
+        else:
+            # Nachweis gescheitert -> fail-closed: Treffer bleibt blockierend,
+            # und der Grund wird als Strukturfehler sichtbar gemacht.
+            blockierend.append(t)
+            strukfehler.append(
+                f"Ausnahme `{passend['id']}` für `{t.name}` ({t.ghsa}) greift NICHT: {info}"
+            )
+    return blockierend, ausgenommen, strukfehler
+
+
 #  Ausgabe
 # --------------------------------------------------------------------------- #
-def bericht_markdown(befunde: Sequence[Befund], bilanz: Optional[Bilanz]) -> str:
+def bericht_markdown(
+    befunde: Sequence[Befund],
+    bilanz: Optional[Bilanz],
+    ausgenommen: Optional[Sequence[Tuple[Treffer, dict, str]]] = None,
+) -> str:
     zeilen = ["# Abhängigkeits-Wache", ""]
     zeilen.append(f"Stand: {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}")
     zeilen.append("")
@@ -1425,6 +1593,21 @@ def bericht_markdown(befunde: Sequence[Befund], bilanz: Optional[Bilanz]) -> str
             zeilen.append(f"  - Herkunft: {', '.join(treffer.quellen)}")
         if bilanz.treffer:
             zeilen.append("")
+    if ausgenommen:
+        zeilen.append("## Dokumentierte Nicht-Erreichbarkeits-Ausnahmen (gemessen)")
+        zeilen.append("")
+        zeilen.append(
+            "Diese Advisory-Treffer sind **nicht erreichbar und/oder im Code entschärft** "
+            "(Nachweis live erbracht) – sie sind dokumentiert, nicht still verworfen:"
+        )
+        zeilen.append("")
+        for t, aus, info in ausgenommen:
+            zeilen.append(
+                f"- `{t.name}@{t.version}` ({t.oekosystem}) · {t.ghsa} · Ausnahme `{aus['id']}` "
+                f"· Frist bis {aus['frist']} · {info}"
+            )
+            zeilen.append(f"  - Begründung: {aus['begruendung']}")
+        zeilen.append("")
     zeilen.append("## Struktur (offline)")
     zeilen.append("")
     if not befunde:
@@ -1773,6 +1956,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     root = Path(args.root).resolve()
     befunde: List[Befund] = []
     bilanz: Optional[Bilanz] = None
+    ausgenommen: List[Tuple[Treffer, dict, str]] = []
+    blockierend_treffer: List[Treffer] = []
+    ausnahme_strukturfehler: List[str] = []
 
     if args.check:
         try:
@@ -1801,8 +1987,24 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         except (json.JSONDecodeError, OSError) as fehler:
             bilanz = Bilanz(stoerung=f"Audit nicht durchführbar: {fehler}")
 
+    # Dokumentierte Nicht-Erreichbarkeits-Ausnahmen anwenden (nur bei echtem Audit).
+    if bilanz is not None and not bilanz.stoerung and bilanz.treffer:
+        blockierend_treffer, ausgenommen, ausnahme_strukturfehler = wende_audit_ausnahmen_an(
+            root, bilanz.treffer
+        )
+        # Strukturfehler der Ausnahmedatei sind selbst Befunde (fail-closed):
+        # eine kaputte/abgelaufene/unbegründete Ausnahme darf nichts durchwinken.
+        for text in ausnahme_strukturfehler:
+            befunde.append(
+                Befund(REGEL_UNTERGRENZE, SCHWERE_FEHLER, AUDIT_AUSNAHMEN_PFAD, 0, text)
+            )
+    elif bilanz is not None and not bilanz.stoerung:
+        blockierend_treffer = list(bilanz.treffer)
+
     if args.report:
-        Path(args.report).write_text(bericht_markdown(befunde, bilanz), encoding="utf-8")
+        Path(args.report).write_text(
+            bericht_markdown(befunde, bilanz, ausgenommen), encoding="utf-8"
+        )
 
     fehler_befunde = [b for b in befunde if b.schwere == SCHWERE_FEHLER]
     warnungen = [b for b in befunde if b.schwere == SCHWERE_WARNUNG]
@@ -1819,6 +2021,16 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                     },
                     "audit": bilanz.als_dict() if bilanz else None,
                     "treffer": [t.als_dict() for t in (bilanz.treffer if bilanz else [])],
+                    "blockierend": [t.als_dict() for t in blockierend_treffer],
+                    "ausgenommen": [
+                        {
+                            "treffer": t.als_dict(),
+                            "ausnahme_id": aus["id"],
+                            "frist": aus["frist"],
+                            "nachweis": info,
+                        }
+                        for t, aus, info in ausgenommen
+                    ],
                 },
                 ensure_ascii=False,
                 indent=2,
@@ -1834,8 +2046,20 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 _kommando_annotation("error", bilanz.stoerung,
                                      titel="Abhängigkeits-Audit gestört")
             else:
-                print(f"Audit: {bilanz.geprueft} Versionen geprüft, {len(bilanz.treffer)} Treffer.")
-                for treffer in bilanz.treffer:
+                print(
+                    f"Audit: {bilanz.geprueft} Versionen geprüft, {len(bilanz.treffer)} Treffer "
+                    f"({len(blockierend_treffer)} blockierend, {len(ausgenommen)} dokumentiert ausgenommen)."
+                )
+                # Sichtbare Ausnahmen – KEIN stilles Grün.
+                for t, aus, info in ausgenommen:
+                    _kommando_annotation(
+                        "notice",
+                        f"{t.name}@{t.version} ({t.oekosystem}) – {t.ghsa} – dokumentiert "
+                        f"nicht erreichbar/entschärft (Ausnahme `{aus['id']}`, Frist "
+                        f"{aus['frist']}). {info}",
+                        titel=f"Dokumentierte Ausnahme {t.ghsa}",
+                    )
+                for treffer in blockierend_treffer:
                     fix = treffer.fix or "kein Fix veröffentlicht"
                     _kommando_annotation(
                         "error",
@@ -1846,7 +2070,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
     if bilanz is not None and bilanz.stoerung:
         return 2
-    if fehler_befunde or (bilanz is not None and bilanz.treffer):
+    if fehler_befunde or blockierend_treffer:
         return 1
     return 0
 
