@@ -159,3 +159,16 @@ Cluster A (#1713/#1709/#1704) kann nach einem grünen Re-Run geschlossen werden;
 **Neu:** #1722 („Bot-Watchdog: Automatisierung braucht Eingriff") ist seit der Erstaufnahme hinzugekommen und in diesem Bericht noch nicht bewertet.
 
 **Nicht geschlossen:** Keine Issue wurde in dieser Sitzung geschlossen. Schließungen folgen, sobald die jeweilige Bedingung nachweisbar erfüllt ist.
+
+---
+
+## 10 · Korrektur der Zahlen (Scorecard, Stand nach Remote-Lauf)
+
+Der Remote-Lauf (Commit `9a607a2df`) hat `data/release_scorecard_state.json` aktualisiert. Die Zahlen in Abschnitt 5 sind damit überholt und werden hier korrigiert:
+
+- **Blockiert, F4-fachbefund:** 55 Live-Seiten (vorher im Bericht: 47)
+- **Blockiert, F1-faktenfrische:** 3 Artikel (vorher: 4 bzw. 2)
+- **Warnung, T1 Zeichenlänge:** 6 Artikel (nicht blockierend)
+- **Befundlage:** 663 offen, 327 überholt, davon 317 über Frist, ältester Befund 57 Tage
+
+Die übrigen Aussagen zur Ursache bleiben gültig: Die F4-Blocker sind Fachbefunde mit Faktenalter, deren Heilung eine inhaltliche Prüfung braucht. Sie lassen sich nicht ohne Fachprüfung schließen.
