@@ -58,6 +58,11 @@
 #  Manuell starten: GitHub → Actions → „Faktenfrische (Bestand)"
 # ============================================================
 name: Faktenfrische (Bestand)
+# Run-Name mit Diagnose-Marker (Befund PR #1514): Ein Lauf mit diagnose=true
+# ist reine Live-Transportdiagnose und schreibt nichts – er darf einen
+# Soll-Slot NICHT decken. Der externe Taktgeber (cloudflare/automation-takt/
+# worker.mjs) erkennt das am Marker; Formatänderungen dort mitführen.
+run-name: "Faktenfrische · diagnose=${{ inputs.diagnose || 'false' }}"
 
 on:
   schedule:
