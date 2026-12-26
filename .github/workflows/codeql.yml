@@ -415,6 +415,23 @@ jobs:
         with:
           python-version: "3.12"
 
+      # MANIFEST-WACHE (26.12.2026): Dieser Job las package.json bisher nur
+      # beiläufig über den Sicherheitsvertrag (`json.loads` in `setUp`).
+      # Ein Merge-Rest – doppelte Schlüssel plus fehlendes Komma, in
+      # package.json UND package-lock.json – machte daraus vier kryptische
+      # ERRORs und maskierte die übrigen Vertragsprüfungen; ein bloßes
+      # Duplikat hätte der laxen Lesart still den älteren Wert gegeben.
+      # Dieselbe Klasse wie am 08.10. (#654) und 14.12.2026 (#1545/#1546).
+      # Die kanonische Wache läuft deshalb zuerst – Selbsttest, dann
+      # Bestand – und nennt Datei und Zeile. Der Vertragstest liest die
+      # Manifeste zusätzlich streng und prüft Lock-Sync/Pin-Treue selbst,
+      # damit auch ein Lauf nur der Unit-Tests ohne diesen Schritt nicht
+      # blind an einem kaputten Manifest vorbeigeht.
+      - name: Manifeste streng prüfen (Manifest-Wache)
+        run: |
+          python3 scripts/manifest_guard.py --selftest
+          python3 scripts/manifest_guard.py
+
       - name: Eigenprüfung der Rückfallsperre (Positiv- und Gegenproben)
         run: python3 scripts/redos_guard.py --selftest
 

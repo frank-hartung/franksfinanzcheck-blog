@@ -1192,6 +1192,27 @@ Prüfungsebene:
 - Regressionssperre: `JsonVerfassungTest` (6 Tests) plus ein Vertragstest
   über die echten Manifeste.
 
+**Nachtrag 26.12.2026 – dieselbe Klasse, dritte Wiederkehr.** Erneut standen
+`jsdom` und `lighthouse` doppelt in `package.json` und `package-lock.json`,
+eine Zeile ohne Komma – diesmal die Vereinigung zweier Folgebumps
+(`jsdom ^31.3.0`, `lighthouse 13.8.0` gegen die älteren Deklarationen).
+Heilung war nicht Komma-Einfügen an einer Seite, sondern die **Vereinigung
+beider Bumps exakt zu den bereits aufgelösten Lock-Einträgen** (`jsdom
+^31.3.0`, `lighthouse 13.8.0`); `npm install --package-lock-only
+--ignore-scripts` bestätigte den Stand als deckungsgleich, `npm ci
+--dry-run` die Synchronität. Die Lehre aus E6 war im `redos-wache`-Job
+(`codeql.yml`) nicht angekommen: Dort las `test_redos_security` das Manifest
+nur lax in `setUp`, sodass der Defekt vier ERRORs erzeugte und die übrigen
+Vertragsprüfungen maskierte – und ein reines Duplikat (gültiges JSON) wäre
+still mit dem älteren Wert durchgelaufen. Zwei Sperren schließen die Lücke
+jetzt: Die Manifest-Wache läuft im `redos-wache`-Job als erster Schritt
+(Selbsttest, dann Bestand), und der Vertragstest liest beide Manifeste
+streng über `json_strict()` – inklusive Lock-Wurzel-Sync und Pin-Treue
+(`test_manifeste_sind_streng_lesbar_und_lock_synchron`). Ein kaputtes
+Manifest ist damit ein benannter FAIL mit Datei und Zeile, kein ERROR im
+Fixture. Reparaturregel bleibt: nie eine Seite wählen und die andere
+ignorieren – aufgelöst ist, was das Lockfile bereits belegt.
+
 Dieselbe Klasse „still wirkungslos“ betrifft Lighthouse-IDs: Unbekannte
 Einträge in `skipAudits` filtert Lighthouse ohne Fehlermeldung – ein Lauf
 bleibt grün, die Absicht verpufft. Gegenmaßnahme:
