@@ -33,7 +33,9 @@ export class Probe {
             if (actual.url.endsWith('/dispatches'))
               return new Response(null, { status: mode === '/active-error' ? 503 : 204 });
             return Response.json(actual.url.includes('/runs?') ? {total_count:1,workflow_runs:[{
-              head_branch:'main',status:'completed',created_at: stale ? '2026-12-09T08:00:00Z' : '2026-12-09T11:59:59Z'
+              head_branch:'main',status:'completed',
+              name:'Bot-Watchdog · takt=voll · cron=manuell',
+              created_at: stale ? '2026-12-08T20:00:00Z' : '2026-12-09T12:00:00Z'
             }]} : {state:'active'});
           },
         });
@@ -61,7 +63,7 @@ test('workerd: echter Request im Durable Object und keine Redirects folgen', asy
   }));
   try {
     for (const [mode, success, expectedCalls] of [
-      ['/success', true, 5], ['/github-redirect', false, 2], ['/heartbeat-redirect', false, 5],
+      ['/success', true, 13], ['/github-redirect', false, 6], ['/heartbeat-redirect', false, 13],
     ]) {
       const data = await (await mf.dispatchFetch(`https://probe.test${mode}`)).json();
       assert.equal(data.success, success, mode);
@@ -91,7 +93,7 @@ test('workerd: Beobachtung, Freigabe, persistenter Cooldown und negativer Signal
     const heartbeat = result => result.calls.some(x => x.host === 'hc-ping.com');
     const observe = await run('observe');
     assert.equal(observe.success, true);
-    assert.deepEqual(states(observe), ['dispatch-kandidat', 'dispatch-kandidat']);
+    assert.deepEqual(states(observe), new Array(6).fill('dispatch-kandidat'));
     assert.equal(posts(observe).length, 0);
     assert.equal(heartbeat(observe), true);
     const failed = await run('active-error');
@@ -99,9 +101,11 @@ test('workerd: Beobachtung, Freigabe, persistenter Cooldown und negativer Signal
     assert.equal(heartbeat(failed), false);
     assert.deepEqual(posts(failed).map(x => x.body), [
       {ref: 'main', inputs: {}}, {ref: 'main', inputs: {takt: 'triage'}},
+      {ref: 'main', inputs: {takt: 'voll'}}, {ref: 'main', inputs: {}},
+      {ref: 'main', inputs: {}}, {ref: 'main', inputs: {}},
     ]);
     const retry = await run('active');
-    assert.deepEqual(states(retry), ['wartezeit', 'wartezeit']);
+    assert.deepEqual(states(retry), new Array(6).fill('wartezeit'));
     assert.equal(posts(retry).length, 0);
   } finally { await mf.dispose(); }
 });

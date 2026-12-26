@@ -78,6 +78,13 @@
 #  Manuell: Actions → Bot-Watchdog → Run workflow (Takt wählbar)
 # ============================================================
 name: Bot-Watchdog
+# Run-Name mit Takt-Marker (Befund PR #1514): Die Actions-Liste zeigt, WELCHER
+# Takt lief – unverzichtbar zur Diagnose des Cron-Verlusts. Der externe
+# Taktgeber (cloudflare/automation-takt/worker.mjs) wertet die Marker aus, um
+# zuordnen zu können, welcher Lauf welchen Soll-Termin deckt (ein stündlicher
+# triage-Lauf darf den Tages-Voll-Lauf nicht als erledigt erscheinen lassen).
+# Formatänderungen sind mit worker.mjs und seinen Tests abzustimmen.
+run-name: "Bot-Watchdog · takt=${{ inputs.takt || 'auto' }} · cron=${{ github.event.schedule || 'manuell' }}"
 
 on:
   schedule:

@@ -1,5 +1,30 @@
 # Eigenständiger, intern ausgelöster Sicherheits-Takt. Deployment und Secret
-# erfolgen nur nach dem Runbook; keine HTTP-Route, kein workers.dev-Endpunkt.
+# erfolgen nur nach dem Runbook (README.md); keine HTTP-Route, kein
+# workers.dev-Endpunkt.
+#
+# WAS DIESER WORKER TUT (Befund „Blogautomatik dauerhaft beheben", PR #1514)
+# ---------------------------------------------------------------------------
+# GitHub-Cron ist bei ~30+ Cron-Workflows im Repo unzuverlässig (Queue-Überlauf):
+# bot-watchdog verlor ~85 % der Auslösungen, blog-health-daily / faktenfrische /
+# bestand-regression-wache kamen bis +12 h verspätet oder gar nicht. Dieser
+# Worker ersetzt GitHub-Cron NICHT, sondern holt die Soll-Termine nach:
+#
+#   Alle 20 min prüft er das GitHub-Laufbuch von sechs Zielen (siehe
+#   TARGETS in worker.mjs) und löst einen `workflow_dispatch` aus, SOBALD der
+#   Soll-Termin (Cron) verstrichen ist und GitHub ihn nicht selbst belegt hat.
+#   Ein später GitHub-Lauf (ranForSlot) wird erkannt und nicht dupliziert.
+#
+#   Ziel                          Soll (UTC)      Gnadenfrist   Totalschutz
+#   slot-wache.yml                */20 * * * *    15 min        60 min
+#   bot-watchdog.yml (triage)    5 * * * *       50 min       120 min
+#   bot-watchdog.yml (voll)      30 8 * * *       3 h           30 h
+#   blog-health-daily.yml         45 5 * * *       3 h           30 h
+#   faktenfrische.yml             40 4 * * *       3 h           30 h
+#   bestand-regression-wache.yml  17 5 * * *       3 h           30 h
+#
+# Erst wenn DISPATCH_ENABLED = "true" ist, wird tatsächlich ausgelöst. Standard
+# ist der Beobachtungsmodus: er protokolliert „dispatch-kandidat", verbraucht
+# keinen Cooldown und löst keinen GitHub-Workflow aus.
 name = "blog-automation-takt"
 main = "worker.mjs"
 compatibility_date = "2026-12-01"
@@ -10,6 +35,7 @@ preview_urls = false
 DISPATCH_ENABLED = "false" # Erst nach Betriebsfreigabe auf "true" setzen.
 
 [triggers]
+# Häufige Ticks überleben Tick-Verluste der Plattform (Vorfall 25.09.).
 crons = ["*/20 * * * *"]
 
 [durable_objects]
