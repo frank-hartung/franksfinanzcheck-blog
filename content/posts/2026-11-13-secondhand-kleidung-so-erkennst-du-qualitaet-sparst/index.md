@@ -210,7 +210,7 @@ Egal wo du kaufst: Bleibe kritisch. Frage dich immer: Würde ich dieses Teil auc
 
 **Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Prüfe eine kleine Schadstelle bei gutem Licht. Eine lose Naht lässt sich anders kalkulieren als abgeriebener Stoff, bei dem auch eine Reparatur kaum Halt findet.
 
-**Weiterlesen:** [Ratgeber Frugalismus](../../pillar/frugalismus/)
+**Weiterlesen:** [Ratgeber Frugalismus](../../pillar/frugalismus/) · [50-30-20-Regel](../../posts/2026-10-05-die-50-30-20-regel-einfach-erklaert/) · [Google-Regeln für Ratgeber](../../posts/2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert/)
 **Lesetipp:** [Frugalismus Familie: Clever sparen ohne Verzicht](../../posts/2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht/)
 
 ## Häufige Fragen
@@ -228,7 +228,7 @@ Das ist schwierig. Wenn die Wollfasern einmal verfilzt sind, lassen sie sich kau
 Pilling ist eine natürliche Eigenschaft von Wollfasern. Du kannst die Knötchen vorsichtig mit einem speziellen Fusselrasierer entfernen. Danach sieht das Kleidungsstück oft wieder wie neu aus. Bei hochwertigen Stoffen kommen die Knötchen nach der ersten Entfernung oft gar nicht oder nur sehr schwach wieder.
 
 ### Lohnt sich der Gang zum Schneider für Secondhand-Funde?
-Ja, absolut. Wenn du einen Mantel aus reinem Kaschmir günstig findest, ist eine Änderung sinnvoll. 30 bis 50 € (Beispielrechnung) für das Kürzen der Ärmel sind gut investiertes Geld. Du erhältst ein maßgeschneidertes Kleidungsstück in Premium-Qualität. Das ist kluges **Kleidung sparen** mit Stil.
+Ja, absolut. Wenn du einen Mantel aus reinem Kaschmir [günstig](../../posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/) findest, ist eine Änderung sinnvoll. 30 bis 50 € (Beispielrechnung) für das Kürzen der Ärmel sind gut investiertes Geld. Du erhältst ein maßgeschneidertes Kleidungsstück in Premium-Qualität. Das ist kluges **Kleidung sparen** mit Stil.
 
 ---
 

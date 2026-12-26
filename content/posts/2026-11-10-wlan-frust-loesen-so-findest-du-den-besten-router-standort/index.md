@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 59e31cb4f282ee73c0f529574bc3f317460e89fa8bb231ec38a568247f27c57d
-    geprueft_am: 2026-12-16
+    sha256: 5ea3d075a3509dba5bb967df2409fff92b00c0c54980ee7adf118ba9e3a573b3
+    geprueft_am: 2026-12-23
 quellen:
   - id: "Q1"
     titel: "WLAN-Router und Repeater richtig platzieren"
@@ -41,6 +41,9 @@ faktenfrische_aliases:
   - "2026-11-09-wlan-frust-loesen-so-findest-du-den-besten-router-standort"
 kurzantwort: "Stelle den Router möglichst zentral und frei auf, statt ihn im Schrank zu verstecken. Wände, Metall und andere Funkquellen können das Signal schwächen oder stören. Teste mehrere Standorte: Welche Position am besten funktioniert, hängt von Wohnung und Geräten ab."
 ---
+
+
+
 
 Router Standort im Check: Stell dir vor, du sitzt abends auf dem Sofa. Du möchtest deine Lieblingsserie streamen. Doch das Bild stockt plötzlich. Der Ladekreis dreht sich endlos auf dem Bildschirm.
 
@@ -75,9 +78,9 @@ Im Rahmen meines 4K-Prüfpfads schauen wir uns zuerst die Konditionen an. Du bez
 
 Wenn diese Leistung nicht bei deinem Endgerät ankommt, zahlst du zu viel. Wir wollen, dass du die volle [Bandbreite](../../posts/2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein/) nutzt. Das Ziel ist es, den **[WLAN-Empfang](../../posts/2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke/) verbessern** zu können, ohne einen Cent extra auszugeben.
 
-Die Physik lässt sich nicht austricksen. Aber du kannst sie für dich nutzen. Der richtige Platz sorgt dafür, dass die Wellen frei schwingen können.
+Die Physik lässt sich nicht austricksen. Aber du kannst sie für dich nutzen. Ein guter Platz sorgt dafür, dass das Signal auf möglichst wenige Hindernisse trifft.
 
-Das reduziert Fehlerkorrekturen im Datenstrom. Dein [Internet](../../posts/2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed/) fühlt sich sofort schneller an. Es ist die einfachste Methode, um Fixkosten bei der Hardware zu sparen.
+Wände, Schränke und große Metallflächen dämpfen den Funk. Prüfe die Verbindung dort, wo du das WLAN nutzt, bevor du einen Repeater oder einen neuen Router kaufst.
 
 ## So findest du den perfekten Platz für dein WLAN
 
@@ -104,7 +107,7 @@ Kabel schlägt Neukauf. So einfach lässt sich WLAN-Frust lösen.
 
 Nicht alle Gegenstände sind gleich schlimm für dein WLAN. Manche Materialien wirken wie ein [Schutzschild](../../posts/2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle/). Sie lassen kaum Wellen durch.
 
-Wenn du diese Störer kennst, kannst du sie umgehen. Das hilft dir massiv dabei, den **WLAN-Empfang verbessern** zu können. Metall ist dabei der größte Feind.
+Wenn du diese Störer kennst, kannst du sie umgehen. Das hilft dir massiv dabei, den **[WLAN-Empfang](../../posts/2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke/) verbessern** zu können. Metall ist dabei der größte Feind.
 
 Es reflektiert die Wellen oder schluckt sie komplett. Ein Router hinter einem Fernseher ist eine schlechte Idee. Das Gehäuse des Fernsehers besteht oft aus Metall.
 

@@ -2,11 +2,10 @@
 title: "Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen"
 description: "Wo solltest du deinen Notgroschen anlegen? Erfahre, wie du beim Tagesgeld Vergleich die besten Zinsen findest und dein Erspartes clever vor Inflation schü."
 kurzantwort: Ein Notgroschen sollte immer getrennt vom Alltagskonto liegen, um Impulskäufe zu vermeiden. Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren, ohne unnötiges Risiko einzugehen.
-date: 2026-12-16T16:19:41Z
+date: 2026-12-21T08:21:12Z
 draft: true
-cadence_wait: true
-cadence_demoted: 2026-12-16T17:09:59Z
-cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-19 – Re-Queue für vollständigen Publish-Gate-Lauf"
+cadence_demoted: 2026-12-21T08:22:06Z
+cadence_grund: "faktenfrische: 69eb6f82485cdc186d65 (praezision): Die Bundesbank prognostiziert im Dezember 2026, dass die Inflation weiterhin „erhöht“ bleibt. Das statische Beispiel von 2 % im…"
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
@@ -34,11 +33,19 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 0171d96d8e3983692168f9a53e8604eb9f52efae4d987b3eb3543e870ed58650
     geprueft_am: 2026-11-27
-faktencheck: 2026-12-19
+faktencheck: 2026-12-25
 quellen:
   - id: "Q1"
-    titel: "EZB wählt Design der neuen Euro-Banknoten aus"
-    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122"
+    titel: "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q2"
+    titel: "Eurosystem veröffentlicht Positionspapier mit konkreten Vorschlägen zur bevorstehenden Reform des EU-Aufsichtsrahmens"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q3"
+    titel: "The Bundesbank’s Forecast for Germany: German economy in an upswing | Government spending is supporting economic activity – inflation remain"
+    url: "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410"
     herausgeber: "Deutsche Bundesbank"
 ---
 
@@ -62,7 +69,7 @@ Bevor du dich fragst, wo du deinen Notgroschen anlegen solltest, musst du die pa
 
 Ein klassischer Richtwert hilft dir bei der Orientierung. Er dient als Basis für deine individuelle Planung.
 
-**Faustregel:** Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter ein, um unvorhersehbare Krisen ohne Schulden zu überstehen.
+**Faustregel:** Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter ein, um unvorhersehbare Krisen ohne Schulden zu überstehen; das ist ein Modellwert.
 
 Wenn du Kinder hast oder eine Immobilie besitzt, sollte der Puffer eher am oberen Ende dieser Skala liegen. Als Single in einer Mietwohnung reicht oft ein kleinerer Betrag.
 

@@ -1496,8 +1496,34 @@ def rearm_faktenfrische_hold(art: dict, beleg: str,
     `today` ist der Stichtag des Laufs. Er geht an `park_state.rearm()`, damit
     auch der Re-Queue-Pfad unter einer fremden Uhr kein `date.today()` lesen
     muss. Ohne Angabe bleibt das Produktionsverhalten unverändert.
+
+    VORBEDINGUNG (#1279, 21.12.2026): Ein frischer Stempel allein macht einen
+    Hold nicht publikationsfähig. Rearm nur, wenn weder offene Fachbefunde
+    (Publish-Gate F4, Ledger-SSOT) noch eine fehlende Quellenbasis (M4) die
+    Seite weiterhin blockieren. Sonst fördert die Kadenz einen Kandidaten,
+    dessen Gate-Lauf ihn noch am selben Tag zurückstuft – Promote/Demote-
+    Schleife bei verbranntem Tages-Slot (21.12.2026: drei Notgroschen-Posts
+    live gestellt und am selben Tag wieder demotet). Der Hold bleibt dann
+    stehen, bis Recherche UND Befundbearbeitung die Seite wirklich reif machen.
     """
     if not str(art.get("cadence_grund") or "").startswith("faktenfrische:"):
+        return False
+    slug = str(art.get("slug") or "")
+    try:
+        offene_slugs = {str(b.get("slug")) for b in ledger.offene_befunde()}
+    except Exception:  # noqa: BLE001 – Ledger unbekannt: keinen Blocker erfinden
+        offene_slugs = set()
+    if slug in offene_slugs:
+        print(f"  ⏸ Rearm übersprungen ({slug}): offene Fachbefunde – "
+              "Hold bleibt stehen (kein blinder Re-Queue-Slot)")
+        return False
+    try:
+        roh = Path(art["pfad"]).read_text(encoding="utf-8")
+    except Exception:  # noqa: BLE001 – unlesbar: Park-State unten entscheidet fail-closed
+        roh = ""
+    if roh and not _quellenbasis_vorhanden(roh):
+        print(f"  ⏸ Rearm übersprungen ({slug}): keine belegte Quellenbasis "
+              "(M4) – Hold bleibt stehen")
         return False
     try:
         import park_state

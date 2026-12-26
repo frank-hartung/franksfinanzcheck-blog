@@ -1132,7 +1132,7 @@ def main():
     # R5-Hart-Fund, blockiert `textverstaendnis_failures()` wie bisher.
     r5_self_heal_candidates(candidates)
     # ============ KEYWORD-GATE ALS LETZTE LINIE (PREMIUM #303) ===========
-    # Deterministische Heilung für Keyword-Lücken (Titel/Description/First-Para/H2/Dichte)
+    # Deterministische Heilung für Keyword-Lücken (Titel/Description/H2/Dichte)
     # vor der harten Prüfung – idempotent, fail-closed, wie alle Gates.
     keyword_self_heal_candidates(candidates)
 

@@ -1,23 +1,23 @@
 {
  "https://paulgo.io": {
-  "erfolge": 49,
+  "erfolge": 53,
   "fehler": 0,
-  "letzte_antwort": "2026-12-20T13:13:25.718588+02:00",
+  "letzte_antwort": "2026-12-25T14:39:55.944316+02:00",
   "letzter_fehler": "",
-  "letzte_dauer_ms": 6470.7
+  "letzte_dauer_ms": 6256.7
  },
  "https://opnxng.com": {
-  "erfolge": 33,
+  "erfolge": 35,
   "fehler": 0,
-  "letzte_antwort": "2026-12-20T13:13:41.516690+02:00",
+  "letzte_antwort": "2026-12-24T14:49:56.138733+02:00",
   "letzter_fehler": "",
-  "letzte_dauer_ms": 11831.2
+  "letzte_dauer_ms": 11268.3
  },
  "https://priv.au": {
-  "erfolge": 12,
+  "erfolge": 13,
   "fehler": 0,
-  "letzte_antwort": "2026-12-20T13:13:29.684281+02:00",
+  "letzte_antwort": "2026-12-24T14:49:44.868719+02:00",
   "letzter_fehler": "",
-  "letzte_dauer_ms": 2911.7
+  "letzte_dauer_ms": 2897.6
  }
 }

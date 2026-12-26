@@ -4,8 +4,9 @@ description: Mit der richtigen Heizungswartung sparst du bares Geld. Erfahre, wi
 kurzantwort: Eine Wartung im Spätsommer verhindert lange Wartezeiten und sichert die volle Effizienz der Anlage vor der Heizperiode. Das Entlüften der Heizkörper und die Dämmung von Rohren senken den Verbrauch ohne teure Investitionen.
 date: 2026-12-18T11:38:04Z
 draft: true
+cadence_wait: true
 cadence_demoted: 2026-12-18T12:38:44Z
-cadence_grund: "faktenfrische: 1c3b312ea78cfd6b7026 (luecke): Für den Tarifvergleich fehlt der Hinweis auf die neue regulatorische Festlegung (HEDWIG) zur verbesserten Veröffentlichung von Ener…"
+cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-21 – Re-Queue für vollständigen Publish-Gate-Lauf"
 tags: ["Heizkosten senken", "Gastarif wechseln", "Gasrechnung prüfen", "Stromkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
@@ -33,7 +34,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 3b486afe65040bb31ccbbf7783cddf0c6f5367a0a713c0d1f581827133815e01
     geprueft_am: 2026-12-09
-faktencheck: 2026-12-17
+faktencheck: 2026-12-21
 quellen:
   - id: "Q1"
     titel: "Referenzseite bundesnetzagentur.de"

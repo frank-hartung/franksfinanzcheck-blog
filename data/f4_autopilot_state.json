@@ -28,12 +28,19 @@
    "versuche": 1,
    "zuletzt": "2026-12-11"
   },
+  "1a911dc39982341fd624": {
+   "fassung": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-12-18-finanzielle-freiheit",
+   "versuche": 1,
+   "zuletzt": "2026-12-23"
+  },
   "1f37e5677a8457a62c7e": {
-   "fassung": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
-   "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
+   "fassung": "b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
    "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
    "versuche": 1,
-   "zuletzt": "2026-12-17"
+   "zuletzt": "2026-12-23"
   },
   "25d6b9a720f981e8e9df": {
    "fassung": "e78c67b69084f33ed410690ec87cf612457af52df4e6f9436bdfeb4833117e85",
@@ -43,11 +50,11 @@
    "zuletzt": "2026-12-08"
   },
   "29f865cbb90abfb8e9a1": {
-   "fassung": "de43f689765d66fe63ea457f2a810e7a3f5463a1cb1775cb61eedb46bd75533f",
+   "fassung": "b8a6fa3e1c32fcc5b655a721fb46d294f08c7116f1fd58bdc55f11fe4645c979",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
    "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
    "versuche": 1,
-   "zuletzt": "2026-12-17"
+   "zuletzt": "2026-12-23"
   },
   "2f9e297b28e776f50b71": {
    "fassung": "f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5",
@@ -77,6 +84,20 @@
    "versuche": 1,
    "zuletzt": "2026-12-08"
   },
+  "5a122882f5ccfc4178c7": {
+   "fassung": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-12-18-finanzielle-freiheit",
+   "versuche": 1,
+   "zuletzt": "2026-12-25"
+  },
+  "5a80aa736af64379ecc4": {
+   "fassung": "2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b",
+   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
+   "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+   "versuche": 1,
+   "zuletzt": "2026-12-23"
+  },
   "5c63bac8285f4680dae4": {
    "fassung": "a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
@@ -97,6 +118,20 @@
    "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
    "versuche": 1,
    "zuletzt": "2026-12-16"
+  },
+  "6ac0d7bd2b16ea6de598": {
+   "fassung": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
+   "grund": "Korrektur verworfen: Frontmatter-Felder verändert: ['Kurzantwort', 'kurzantwort']",
+   "slug": "2026-12-18-finanzielle-freiheit",
+   "versuche": 1,
+   "zuletzt": "2026-12-23"
+  },
+  "6fdf31c3b68b6122bd0d": {
+   "fassung": "7894cb5eee25a223cf59898bb95f73b3dea992381d1baa238bbf8fcf0ee8ff10",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
+   "versuche": 1,
+   "zuletzt": "2026-12-23"
   },
   "74ebb28f8045ce060b8e": {
    "fassung": "4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7",
@@ -126,12 +161,19 @@
    "versuche": 1,
    "zuletzt": "2026-12-09"
   },
+  "8856161b7cfa1ccdc727": {
+   "fassung": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-12-18-finanzielle-freiheit",
+   "versuche": 1,
+   "zuletzt": "2026-12-25"
+  },
   "90e4f8c69808695989b8": {
    "fassung": "e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
    "slug": "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
-   "versuche": 1,
-   "zuletzt": "2026-12-09"
+   "versuche": 2,
+   "zuletzt": "2026-12-21"
   },
   "955e7ce750cd60cbfb4c": {
    "fassung": "53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81",
@@ -161,6 +203,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-17"
   },
+  "a7f176cd717ab6a050fb": {
+   "fassung": "2a18d66c7d67a581ce921b9714165735c432211027abee35761f5d098c78892b",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+   "versuche": 1,
+   "zuletzt": "2026-12-21"
+  },
   "a7f69a854430d62a4a3e": {
    "fassung": "c6e1d9fa3d2b05d1278aca6144a3badafff9669c8426d4cdad24de916804ba1f",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
@@ -174,6 +223,13 @@
    "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
    "versuche": 1,
    "zuletzt": "2026-12-11"
+  },
+  "ba39aa4b49607fc9bec3": {
+   "fassung": "3281dc143bc4ae1ad889c64e5403bbf3a5e6b180aae1da525c0c86a848e2b590",
+   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
+   "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+   "versuche": 1,
+   "zuletzt": "2026-12-25"
   },
   "bb765d45c8f48615cb96": {
    "fassung": "f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5",
@@ -196,6 +252,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-07"
   },
+  "cbd93fd6504f85007c4d": {
+   "fassung": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
+   "grund": "Korrektur verworfen: Frontmatter-Felder verändert: ['Kurzantwort', 'kurzantwort']",
+   "slug": "2026-12-18-finanzielle-freiheit",
+   "versuche": 1,
+   "zuletzt": "2026-12-23"
+  },
   "cf60024b74a5e86b50c0": {
    "fassung": "cfbf6627270f9f59b03455841b0e91992961b303854e40e276472fdf8ea5145b",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
@@ -210,12 +273,19 @@
    "versuche": 1,
    "zuletzt": "2026-12-13"
   },
-  "dd9245f7160375cc5390": {
-   "fassung": "7ed7818148ac7556aa3427fa58d479f1d654c6babb0c53c5a7881a3e7544c37f",
+  "e2803b338e7fe105f250": {
+   "fassung": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
    "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
-   "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
+   "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
    "versuche": 1,
-   "zuletzt": "2026-12-17"
+   "zuletzt": "2026-12-23"
+  },
+  "e5178dca2dfc0cc6a9ee": {
+   "fassung": "6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146",
+   "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
+   "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+   "versuche": 1,
+   "zuletzt": "2026-12-25"
   },
   "e7c56c7e5d7324a7324d": {
    "fassung": "1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829",
@@ -233,15 +303,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-19",
-  "artikel_geaendert": 1,
-  "erledigt": 20,
-  "geprueft": 575,
-  "korrigiert": 3,
-  "offen": 551,
-  "offen_nachher": 578,
-  "offen_vorher": 601,
-  "unklar": 1
+  "am": "2026-12-26",
+  "artikel_geaendert": 0,
+  "erledigt": 16,
+  "geprueft": 653,
+  "korrigiert": 0,
+  "offen": 637,
+  "offen_nachher": 663,
+  "offen_vorher": 679,
+  "unklar": 0
  },
  "schema": 1
 }

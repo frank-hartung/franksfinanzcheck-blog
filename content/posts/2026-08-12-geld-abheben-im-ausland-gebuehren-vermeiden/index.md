@@ -96,7 +96,7 @@ Wenn du dein eigenes Verzeichnis nicht zur Hand hast, genügt ein Blick in die P
 
 Viele Automaten bieten dir an, den Betrag direkt in Euro abzurechnen. Der Fachbegriff dafür lautet dynamische Währungsumrechnung. Für dich bedeutet das: Der Automat rechnet selbst um und legt seinen eigenen Kurs zugrunde. Dieses Angebot ist kein Service, sondern ein Geschäft.
 
-Nimmst du das Euro-Angebot an, kennst du den Endpreis sofort. Das ist bequem, aber selten günstig. Der Kurs liegt in der Praxis häufig über dem Referenzkurs, den deine Bank verwendet; das ist ein Hinweis, kein belegter Fakt. Lehne das Angebot ab, wird der Betrag in Landeswährung abgerechnet und deine Bank rechnet später um.
+Nimmst du das Euro-Angebot an, kennst du den Endpreis sofort. Das ist bequem, aber selten [günstig](../../posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/). Der Kurs liegt in der Praxis häufig über dem Referenzkurs, den deine Bank verwendet; das ist ein Hinweis, kein belegter Fakt. Lehne das Angebot ab, wird der Betrag in Landeswährung abgerechnet und deine Bank rechnet später um.
 
 Umgekehrt gilt: In manchen Ländern und an manchen Automaten ist das Euro-Angebot der einzige Weg. Dann bleibt nur die Entscheidung, ob dir der angezeigte Kurs für diese eine Abhebung reicht. Prüfe den angezeigten Kurs kurz gegen den Kurs, den dir deine Banking-App für heute zeigt. Diese Gegenprobe dauert zehn Sekunden.
 

@@ -106,12 +106,66 @@ class AuslieferungsKlassenWorkflowTests(unittest.TestCase):
         ausl = _step("AUSLIEFERUNGS-DEFIZIT – öffentlicher Nachweis fehlt")
         bedingung = ausl.get("if") or ""
         self.assertIn("auslieferung", bedingung)
-        self.assertIn("unbekannt", bedingung,
-                      "Kein Beleg = fail-closed laut, niemals still")
         self.assertIn("exit 1", ausl.get("run") or "")
-        for step in (ueber, ausl):
+        beleg = _step("BELEG FEHLT – kein lesbarer öffentlicher Nachweis (fail-closed)")
+        self.assertIn("unbekannt", beleg.get("if") or "",
+                      "Kein Beleg = fail-closed laut, niemals still")
+        self.assertIn("exit 1", beleg.get("run") or "")
+        for step in (ueber, ausl, beleg):
             self.assertNotIn("TAGESDEFIZIT", step["name"],
                              "Nur das Bestandsdefizit ruft den Defizit-Fachkanal")
+
+    def test_wf_7c1f_2026_12_21_beleg_ist_keine_auslieferung(self):
+        """Der 16.12.2026 (Lauf 49705649609) darf sich nicht wiederholen.
+
+        Der rote Schritt hieß „AUSLIEFERUNGS-DEFIZIT“, deckte aber auch
+        `unbekannt` ab. Das zentrale Fehler-Alerting konnte daraus keinen
+        Besitzer ableiten und riet zu API-Schlüsseln, GitHub-Ausfall und
+        Neustart – obwohl der Lauf Deploy/CDN als Ursache benannt hatte.
+
+        Deshalb gilt: Die beiden Wahrheiten haben getrennte Schritte, und der
+        Schrittname ist je Klasse eindeutig (der Zuordnungsvertrag des
+        Alertings liest genau diese Wörter).
+        """
+        ausl = _step("AUSLIEFERUNGS-DEFIZIT – öffentlicher Nachweis fehlt")
+        beleg = _step("BELEG FEHLT – kein lesbarer öffentlicher Nachweis (fail-closed)")
+        # Keine Vermischung mehr: `unbekannt` gehört ausschließlich dem Beleg.
+        self.assertNotIn("unbekannt", ausl.get("if") or "",
+                         "Ein fehlender Beleg ist keine Auslieferungsaussage")
+        self.assertNotIn("auslieferung", beleg.get("if") or "")
+        # Der Auslieferungs-Schritt nennt seinen Besitzer und den Beleg.
+        run = ausl.get("run") or ""
+        self.assertIn("publication-receipt", run)
+        self.assertIn("Deploy", run)
+        self.assertIn("P1: Öffentliche Artikel-Auslieferung", run)
+        # Der Beleg-Schritt nennt den Nachweis als Besitzer, nicht das CDN.
+        beleg_run = beleg.get("run") or ""
+        self.assertIn("publication_check.py --selftest", beleg_run)
+        self.assertIn("unbekannt", beleg_run)
+        # Beide bleiben ehrlich rot – kein stiller Ausgang.
+        self.assertIn("exit 1", run)
+        self.assertIn("exit 1", beleg_run)
+        # Reihenfolge: Erst die Klasse lesen, dann urteilen.
+        namen = [s.get("name") for s in _steps()]
+        self.assertLess(namen.index("Auslieferungsklasse des gültigen Belegs"),
+                        namen.index("BELEG FEHLT – kein lesbarer öffentlicher "
+                                    "Nachweis (fail-closed)"))
+
+    def test_alerting_kennnt_jede_klasse_dieses_workflows(self):
+        """Der Workflow nennt die Klasse, das Alerting hat den Rat dazu.
+
+        Ein Schrittname ohne Rat im Alerting ist ein Rückfall in #611: Der rote
+        Lauf benennt die Ursache, die Meldung antwortet trotzdem generisch.
+        """
+        alerting = ALERTING.read_text(encoding="utf-8")
+        for klasse in ("auslieferung-defizit", "beleg-fehlt",
+                       "kadenz-ueberschuss", "tagesdefizit"):
+            self.assertIn("runbookKlasse === '" + klasse + "'", alerting,
+                          f"Rat „{klasse}“ fehlt im Fehler-Alerting")
+        # Der P1-Kanal wird als Besitzer erkannt (Marker aus
+        # scripts/publication_incident.py) – Übergabe statt Doppelbuchführung.
+        self.assertIn("<!-- publication-delivery-slo -->", alerting)
+        self.assertIn("uebergabeAnFachkanal", alerting)
 
     def test_sammel_boolean_ist_ersetzt(self):
         text = WORKFLOW.read_text(encoding="utf-8")

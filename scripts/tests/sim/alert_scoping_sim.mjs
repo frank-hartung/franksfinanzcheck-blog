@@ -47,7 +47,7 @@ if (!scriptPath) {
 }
 const raw = fs.readFileSync(scriptPath, 'utf8');
 
-function makeCtx({ branch, event, conclusion, workflowName = 'Layout-AI', runId = 42, attempt = 1, jobs = null, jobsFail = false, updateFail = false, openIssues = [], freshRun = null, freshFail = false }) {
+function makeCtx({ branch, event, conclusion, workflowName = 'Layout-AI', runId = 42, attempt = 1, jobs = null, jobsFail = false, annotations = [], annotationsFail = false, updateFail = false, openIssues = [], freshRun = null, freshFail = false }) {
   const created = [];
   const updated = [];
   const github = {
@@ -57,9 +57,16 @@ function makeCtx({ branch, event, conclusion, workflowName = 'Layout-AI', runId 
         return jobs || [];
       }
       if (method === 'LIST_ISSUES') return openIssues;
+      if (method === 'LIST_ANNOTATIONS') {
+        if (annotationsFail) throw new Error('API down (listAnnotations)');
+        return annotations;
+      }
       throw new Error('unexpected paginate ' + method);
     },
     rest: {
+      checks: {
+        listAnnotations: 'LIST_ANNOTATIONS',
+      },
       actions: {
         listJobsForWorkflowRun: 'LIST_JOBS',
         // Das Produktionsskript lädt den Abschlusszustand LIVE nach (Phantom-
@@ -98,7 +105,7 @@ function makeCtx({ branch, event, conclusion, workflowName = 'Layout-AI', runId 
 let failed = 0;
 let count = 0;
 
-async function run(name, cfg, expectIssue, expectInBody = [], expectUpdates = null, expectNotInBody = []) {
+async function run(name, cfg, expectIssue, expectInBody = [], expectUpdates = null, expectNotInBody = [], erwarteUebergabe = null) {
   count++;
   const workflowName = cfg.workflowName || 'Layout-AI';
   const identity = IDENTITIES[workflowName];
@@ -179,6 +186,38 @@ async function run(name, cfg, expectIssue, expectInBody = [], expectUpdates = nu
       }
       ok = ok && gruende.length === 0;
     }
+  }
+  // ======================================================================
+  //  FACHKANAL-ÜBERGABE (WF-7C1F, 21.12.2026)
+  //  ----------------------------------------------------------------
+  //  Schweigt der generische Kanal, weil ein Fachkanal den Zustand führt,
+  //  muss die offene Meldung AN IHN ÜBERGEBEN und geschlossen werden – sonst
+  //  ist sie ein Dauerläufer (genau das war WF-7C1F vom 19.11.–21.12.2026).
+  //  Geprüft wird der Schreibvorgang selbst: Ziel, geschlossener Zustand,
+  //  Quittung im Body und die erhaltene Identität (Marker) für Dedupe und
+  //  Aufräumlauf.
+  if (ok && erwarteUebergabe) {
+    if (updated.length !== 1) {
+      gruende.push('Übergabe: ' + updated.length + ' Schreibvorgänge statt 1');
+    } else {
+      const u = updated[0];
+      if (u.issue_number !== erwarteUebergabe.nummer) {
+        gruende.push('Übergabe an #' + u.issue_number + ' statt #' + erwarteUebergabe.nummer);
+      }
+      if (u.state !== 'closed') gruende.push('Übergabe schließt nicht (state=' + u.state + ')');
+      const neuBody = String(u.body || '');
+      if (!neuBody.includes('An den Fachkanal übergeben')) gruende.push('Übergabe ohne Quittung');
+      if (!neuBody.includes(erwarteUebergabe.fach)) {
+        gruende.push('Übergabe nennt den Fachkanal nicht: ' + JSON.stringify(erwarteUebergabe.fach));
+      }
+      if (!neuBody.includes(identity.marker)) {
+        gruende.push('Übergabe verliert die Identität (Marker fehlt) – Dedupe/Aufräumen wären blind');
+      }
+      if (!neuBody.includes('<!-- alert-runbook: ' + erwarteUebergabe.klasse + ' -->')) {
+        gruende.push('Übergabe nennt nicht die Klasse des Rats: ' + erwarteUebergabe.klasse);
+      }
+    }
+    ok = gruende.length === 0;
   }
   console.log((ok ? '✅' : '❌') + ' ' + name + (got ? ' → Issue' : ' → kein Issue') +
     (logs[0] ? ' | ' + logs[0].slice(0, 95) : ''));
@@ -337,11 +376,16 @@ await run('Tagesdefizit mit offenem engine-deficit-Fachissue → kein auto-repor
 
 // 16. Fehlt der Fachkanal, bleibt das Alerting fail-open: Dann ist nicht das
 //     Defizit das Problem, sondern die Zustellung der Fachmeldung.
+//     WF-7C1F (21.12.2026): Der fail-open-Fall behält seine Meldung, aber
+//     nicht mehr den Rat „API-Key abgelaufen“ – der Schritt nennt seine
+//     Klasse, der Rat nennt den Besitzer (Defizit-Fachkanal) und den Beleg.
 await run('Tagesdefizit ohne engine-deficit-Fachissue → generischer Alarm fail-open',
   { workflowName: 'Bot-Watchdog', branch: 'main', event: 'schedule', conclusion: 'failure',
     jobs: [{ name: 'endkontrolle', conclusion: 'failure', html_url: 'https://x/jobs/603',
              steps: [{ name: 'TAGESDEFIZIT – Fachmeldung engine-deficit ist zuständig', conclusion: 'failure' }] }] },
-  true, ['TAGESDEFIZIT', 'engine-deficit', 'Häufigste Ursachen']);
+  true, ['TAGESDEFIZIT', 'engine-deficit', '<!-- alert-runbook: tagesdefizit -->',
+         'python3 scripts/engine_issue.py --lage'],
+  null, ['API-Key abgelaufen']);
 
 // 17. Ein altes engine-deficit-Issue darf die aktuelle Zustellstörung nicht
 //     verschlucken. Der Fachkanal zählt nur, wenn er für diesen Lauf frisch
@@ -354,7 +398,8 @@ await run('Tagesdefizit mit veraltetem engine-deficit-Issue → generischer Alar
                    body: '<!-- engine-deficit-id: tagesdefizit -->\nAlt',
                    labels: [{ name: 'engine-deficit' }],
                    updated_at: '2026-09-20T17:18:00Z' }] },
-  true, ['TAGESDEFIZIT', 'engine-deficit', 'Häufigste Ursachen']);
+  true, ['TAGESDEFIZIT', 'engine-deficit', '<!-- alert-runbook: tagesdefizit -->'],
+  null, ['API-Key abgelaufen']);
 
 // 18. #608-Konstellation: Ein verspäteter Montags-Slot der Kadenz-Endkontrolle
 //     läuft in der Nacht auf einem RUHETAG und meldet den Vortag ehrlich rot.
@@ -382,7 +427,8 @@ await run('#608-Gegenprobe: Fachkanal blieb geschlossen → generischer Alarm fa
     jobs: [{ name: 'endkontrolle', conclusion: 'failure', html_url: 'https://x/jobs/609',
              steps: [{ name: 'TAGESDEFIZIT – Fachmeldung engine-deficit ist zuständig', conclusion: 'failure' }] }],
     openIssues: [] },
-  true, ['TAGESDEFIZIT', 'engine-deficit', 'Häufigste Ursachen']);
+  true, ['TAGESDEFIZIT', 'engine-deficit', '<!-- alert-runbook: tagesdefizit -->'],
+  null, ['API-Key abgelaufen']);
 
 // #1213: Exit 3 der Kadenz-Endabnahme ist ein Classifier, dessen konkrete
 // Fehlerausgabe im (continue-on-error) Release-Schritt steht – kein API-Key-Rat.
@@ -1314,6 +1360,189 @@ await run('#1389: bestehender allgemeiner Rat wird nachgeführt',
       created_at: '2026-09-20T00:00:00Z', labels: [{ name: 'auto-report' }] }] },
   false, [], { anzahl: 1, nummer: 1389, imBody: ['<!-- alert-runbook: health-kadenz -->'],
                nichtImBody: ['API-Key abgelaufen'] });
+
+// WF-0032 / #1152: Die Issue-Meldung muss die echte Check-Annotation lesen.
+// Im Produktionslauf vom 21.12. CrUX antwortete für alle Ziele, aber hatte
+// keine Felddaten. Der alte statische Rat behauptete pauschal „Messweg kaputt“.
+const webVitalsName = 'Web-Vitals-Feldmessung (wöchentlich)';
+const webVitalsIdentity = IDENTITIES[webVitalsName];
+await run('#1152: KEINE_FELDDATEN wird belegt statt als Messweg-Ausfall fehlgedeutet',
+  { workflowName: webVitalsName, branch: 'main', event: 'workflow_dispatch', conclusion: 'failure',
+    jobs: [{ id: 1152, name: 'Felddaten (CrUX) + Labor (Lighthouse)', conclusion: 'failure',
+      check_run_url: 'https://api.github.com/repos/frank-hartung/franksfinanzcheck-blog/check-runs/9001152',
+      html_url: 'https://x/jobs/1152',
+      steps: [{ name: 'Urteil (Felddaten entscheiden, Labor warnt)', conclusion: 'failure' }] }],
+    annotations: [{ annotation_level: 'failure', message:
+      'Feldmessung: KEINE_FELDDATEN – Alle Ziele antworteten, aber CrUX liefert für keines Felddaten (zu wenig Traffic im 28-Tage-Fenster). Nächster Schritt: Kein Performance-Problem der Seite. Handlung: Reichweite/Zielliste prüfen oder die Datenlage als offen führen – ein grünes Urteil gibt es ohne Felddaten nicht.' }],
+    openIssues: [{ number: 1152, title: 'Wartung',
+      body: webVitalsIdentity.marker + '\\n<!-- alert-runbook: web-vitals-messung -->',
+      created_at: '2026-09-20T00:00:00Z', updated_at: '2026-09-21T17:17:23Z',
+      labels: [{ name: 'auto-report' }] }] },
+  false, [], { anzahl: 1, nummer: 1152,
+    imBody: ['<!-- alert-runbook: web-vitals-keine-felddaten -->',
+      '### Diagnose des Feldmesslaufs', '**Klasse:** `KEINE_FELDDATEN`',
+      'Alle Ziele antworteten', 'Kein Performance-Problem der Seite',
+      'ohne Felddaten bleibt das Urteil bewusst offen'],
+    nichtImBody: ['Feldmessung nicht durchführbar', 'Messweg ist kaputt',
+      'API-Key abgelaufen', 'DROSSELUNG'] });
+
+// ==========================================================================
+//  WF-7C1F (21.12.2026) – DIE KLASSE DER AUSLIEFERUNGS-SLO BESTIMMT DEN RAT
+//  ----------------------------------------------------------------------
+//  Der Lauf 49705649609 (16.12.2026) war rot, weil im Zielband etwas
+//  öffentlich fehlte – die Meldung riet trotzdem zu API-Schlüsseln,
+//  GitHub-Ausfall und Neustart. Drei Läufe später stand dieselbe Meldung
+//  (WF-7C1F) seit dem 19.11. offen, obwohl der P1-Kanal und `engine-deficit`
+//  die Arbeit längst führten: Der generische Kanal schwieg bei jedem roten
+//  Lauf und hatte damit keinen Schließpfad.
+//
+//  Diese Szenarien frieren beide Hälften der Heilung ein:
+//    (a) Jede Klasse hat ihren eigenen Rat – der allgemeine ist für diesen
+//        Workflow unerreichbar.
+//    (b) Gehört der Zustand nachweisbar einem Fachkanal, wird die offene
+//        generische Meldung übergeben und geschlossen (Quittung statt
+//        Dauerläufer) – Beweis: der Schreibvorgang selbst.
+// ==========================================================================
+const auslieferungName = 'Publication Delivery (öffentlicher Nachweis)';
+const auslieferungIdentity = IDENTITIES[auslieferungName];
+const sloJob = (step, url) => [{ name: 'verify', conclusion: 'failure', html_url: url, steps: [step] }];
+// Der P1-Kanal ist offen und für diesen Lauf frisch (gleicher Lauf geschrieben).
+const p1Offen = { number: 1655, title: 'P1: Öffentliche Artikel-Auslieferung unter Mindestziel',
+  body: '<!-- publication-delivery-slo -->\n## Auslieferungsziel nicht bestätigt',
+  labels: [{ name: 'auto-report' }], updated_at: '2026-09-21T17:18:00Z' };
+// Die generische Meldung dieses Workflows (der Dauerläufer aus 19.11.–21.12.).
+const generischOffen = { number: 1280, title: '🔧 Wartung · Veröffentlichung · Vorgang WF-7C1F',
+  body: auslieferungIdentity.marker + '\n<!-- alert-runbook: allgemein -->\n'
+    + '<!-- alert-jobs: ["verify"] -->\n### Was du tun solltest\n'
+    + '   - **API-Key abgelaufen** (GROQ/GEMINI) → Secrets aktualisieren',
+  labels: [{ name: 'auto-report' }], created_at: '2026-11-19T16:47:05Z' };
+
+await run('WF-7C1F: Auslieferungsdefizit mit offenem P1-Kanal → Übergabe statt Duplikat',
+  { workflowName: auslieferungName, branch: 'main', event: 'schedule', conclusion: 'failure',
+    jobs: sloJob({ name: 'AUSLIEFERUNGS-DEFIZIT – öffentlicher Nachweis fehlt', conclusion: 'failure' },
+      'https://x/jobs/1655'),
+    openIssues: [p1Offen, generischOffen] },
+  false, [], null, [],
+  { nummer: 1280, fach: 'P1: Öffentliche Artikel-Auslieferung unter Mindestziel',
+    klasse: 'auslieferung-defizit' });
+
+await run('WF-7C1F: Auslieferungsdefizit ohne P1-Kanal → eigener Rat, kein API-Key',
+  { workflowName: auslieferungName, branch: 'main', event: 'schedule', conclusion: 'failure',
+    jobs: sloJob({ name: 'AUSLIEFERUNGS-DEFIZIT – öffentlicher Nachweis fehlt', conclusion: 'failure' },
+      'https://x/jobs/1655') },
+  true, ['<!-- alert-runbook: auslieferung-defizit -->', 'AUSLIEFERUNGS-DEFIZIT',
+         'publication-receipt', 'Deploy'],
+  null, ['API-Key abgelaufen', 'Häufigste Ursachen', 'engine-deficit']);
+
+await run('WF-7C1F: fehlender Beleg ist keine Auslieferung → Rat „beleg-fehlt“',
+  { workflowName: auslieferungName, branch: 'main', event: 'schedule', conclusion: 'failure',
+    jobs: sloJob({ name: 'BELEG FEHLT – kein lesbarer öffentlicher Nachweis (fail-closed)',
+      conclusion: 'failure' }, 'https://x/jobs/1280') },
+  true, ['<!-- alert-runbook: beleg-fehlt -->', 'BELEG FEHLT', 'unbekannt',
+         'publication_check.py --selftest'],
+  null, ['API-Key abgelaufen', 'Häufigste Ursachen']);
+
+await run('WF-7C1F: Kadenz-Überschuss → Rat „kadenz-ueberschuss“, kein Defizit-Kanal',
+  { workflowName: auslieferungName, branch: 'main', event: 'schedule', conclusion: 'failure',
+    jobs: sloJob({ name: 'KADENZ-ÜBERSCHUSS – Bestand über dem Tagesmaximum',
+      conclusion: 'failure' }, 'https://x/jobs/ueber') },
+  true, ['<!-- alert-runbook: kadenz-ueberschuss -->', 'cadence_guard.py --check'],
+  null, ['API-Key abgelaufen', 'Häufigste Ursachen', 'engine-deficit']);
+
+// Der Dauerläufer selbst: Bei einem Tagesdefizit führt `engine-deficit` die
+// Arbeit – die seit dem 19.11. offene generische Meldung wird übergeben und
+// geschlossen, statt bis in alle Ewigkeit zu schweigen.
+await run('WF-7C1F: Tagesdefizit mit frischem Fachkanal → Dauerläufer wird übergeben',
+  { workflowName: auslieferungName, branch: 'main', event: 'schedule', conclusion: 'failure',
+    jobs: sloJob({ name: 'TAGESDEFIZIT – Fachmeldung engine-deficit ist zuständig (Auslieferungs-SLO)',
+      conclusion: 'failure' }, 'https://x/jobs/tagesdefizit'),
+    openIssues: [generischOffen,
+      { number: 1656, title: 'Content-Engine: Tagesdefizit 2026-12-21 (1/2 LIVE)',
+        body: '<!-- engine-deficit-id: tagesdefizit -->\n<!-- engine-deficit-tag: 2026-12-21 -->\nLage',
+        labels: [{ name: 'engine-deficit' }], updated_at: '2026-09-21T17:25:45Z' }] },
+  false, [], null, [],
+  { nummer: 1280, fach: 'engine-deficit', klasse: 'tagesdefizit' });
+
+// Gegenprobe: Ohne frischen Fachkanal bleibt die Meldung offen (fail-open) –
+// geschlossen wird nur, was belegt einem Fachkanal gehört.
+await run('WF-7C1F: Tagesdefizit ohne frischen Fachkanal → Meldung bleibt offen',
+  { workflowName: auslieferungName, branch: 'main', event: 'schedule', conclusion: 'failure',
+    jobs: sloJob({ name: 'TAGESDEFIZIT – Fachmeldung engine-deficit ist zuständig (Auslieferungs-SLO)',
+      conclusion: 'failure' }, 'https://x/jobs/tagesdefizit'),
+    openIssues: [generischOffen,
+      { number: 1656, title: 'Content-Engine: Tagesdefizit alt',
+        body: '<!-- engine-deficit-id: tagesdefizit -->\nAlt',
+        labels: [{ name: 'engine-deficit' }], updated_at: '2026-09-20T17:25:45Z' }] },
+  false, [], { anzahl: 1, nummer: 1280,
+               imBody: ['<!-- alert-runbook: tagesdefizit -->'],
+               nichtImBody: ['API-Key abgelaufen'] });
+
+// Gegenprobe zum Scoping: Ein gleichnamiger Schritt in einem FREMDEN Workflow
+// behält seinen eigenen Rat – die Klasse hängt am Kanal, nicht am Wort.
+await run('WF-7C1F: gleichnamiger Schritt in fremdem Workflow bleibt unverwechselt',
+  { workflowName: 'Blog-Gesundheits-Check (täglich)', branch: 'main', event: 'schedule',
+    conclusion: 'failure',
+    jobs: [{ name: 'health', conclusion: 'failure', html_url: 'https://x/jobs/other',
+      steps: [{ name: 'AUSLIEFERUNGS-DEFIZIT – öffentlicher Nachweis fehlt', conclusion: 'failure' }] }] },
+  true, [], null, ['alert-runbook: auslieferung-defizit']);
+// ================================================================
+//  WF-6BCB / #1399 (21.12.2026): Wöchentlicher Live-SEO-Crawl.
+//  Fünf rote Wochenläufe, und die offene Meldung riet jedes Mal „API-Key
+//  abgelaufen", „GitHub-Ausfall prüfen", „Workflow neu starten" – drei
+//  Ursachen, die dieser Workflow gar nicht haben KANN (kein Schlüssel, kein
+//  Modell, nur die eigene Website). Die Szenarien beweisen: Die Klasse kommt
+//  aus der Annotation, die Meldung nennt die URL, und eine offene
+//  „allgemein"-Meldung wird auf den belegten Rat umgeschrieben.
+// ================================================================
+const liveCrawlName = 'Wöchentlicher Live-SEO-Crawl';
+const liveCrawlIdentity = IDENTITIES[liveCrawlName];
+const liveCrawlJob = (message) => ({
+  id: 156243363891, name: 'crawl', conclusion: 'failure',
+  check_run_url: 'https://api.github.com/repos/frank-hartung/franksfinanzcheck-blog/check-runs/90061399',
+  html_url: 'https://x/jobs/156243363891',
+  steps: [{ name: 'Öffentliche Blog-Site crawlen', conclusion: 'failure' }],
+});
+
+await run('#1399: offene „allgemein"-Meldung wird auf den belegten Befund umgeschrieben',
+  { workflowName: liveCrawlName, branch: 'main', event: 'schedule', conclusion: 'failure', runId: 50635393730,
+    jobs: [liveCrawlJob()],
+    annotations: [{ annotation_level: 'failure',
+      message: 'Live-Crawl 404: https://franksfinanzcheck.de/cdn-cgi/l/email-protection (verlinkt von 108 Seiten im Crawl)' },
+      { annotation_level: 'notice',
+        message: '108 CDN-Routen-Verweise (z. B. Cloudflare /cdn-cgi/) bewusst nicht gecrawlt – kein Befund' }],
+    openIssues: [{ number: 1399, title: 'Wartung',
+      body: liveCrawlIdentity.marker + '\n<!-- alert-runbook: allgemein -->',
+      created_at: '2026-11-29T17:50:05Z', updated_at: '2026-12-13T23:35:30Z',
+      labels: [{ name: 'auto-report' }] }] },
+  false, [], { anzahl: 1, nummer: 1399,
+    imBody: ['<!-- alert-runbook: live-crawl-befund -->', '### Diagnose des Live-Crawls',
+      '**Klasse:** `BEFUND`', 'cdn-cgi/l/email-protection', '108 Fundstellen',
+      'Befund an der ausgelieferten Website', 'seo-spider-links.csv'],
+    nichtImBody: ['API-Key abgelaufen', 'githubstatus.com', 'Run workflow'] });
+
+await run('#1399: Bot-Prüfung heißt Messweg gestört, kein Urteil über die Seiten',
+  { workflowName: liveCrawlName, branch: 'main', event: 'schedule', conclusion: 'failure', runId: 50635393731,
+    jobs: [liveCrawlJob()],
+    annotations: [{ annotation_level: 'failure',
+      message: 'Bot-Prüfung erkannt (cloudflare-challenge) auf 154 Antworten – kein Inhalt gemessen; Freigabe des Spider-User-Agents im CDN prüfen' }] },
+  true, ['<!-- alert-runbook: live-crawl-blockiert -->', '### Diagnose des Live-Crawls',
+    '**Klasse:** `BLOCKIERT`', 'cf-mitigated: challenge', 'FF-SEO-Spider/2.0',
+    'GEZIELT freigeben'], null, ['API-Key abgelaufen', 'GROQ/GEMINI']);
+
+await run('#1399: Werkzeugfehler des Spiders wird nicht als Website-Befund gemeldet',
+  { workflowName: liveCrawlName, branch: 'main', event: 'workflow_dispatch', conclusion: 'failure', runId: 50635393732,
+    jobs: [liveCrawlJob()],
+    annotations: [{ annotation_level: 'failure', message: 'Spider-Werkzeugfehler (KeyError): \'issues\'' }] },
+  true, ['<!-- alert-runbook: live-crawl-werkzeug -->', '**Klasse:** `WERKZEUG`',
+    'Der Crawler ist gebrochen', '--selftest'], null, ['API-Key abgelaufen'] );
+
+await run('#1399: ohne lesbare Annotation wird keine Ursache behauptet',
+  { workflowName: liveCrawlName, branch: 'main', event: 'schedule', conclusion: 'failure', runId: 50635393733,
+    jobs: [liveCrawlJob()],
+    annotations: [{ annotation_level: 'failure', message: 'Process completed with exit code 1.' }] },
+  true, ['<!-- alert-runbook: live-crawl-unbelegt -->', '### Diagnose des Live-Crawls',
+    'nicht lesbar', 'KEINE Ursache behauptet'], null,
+    ['API-Key abgelaufen', '**Klasse:**']);
 
 console.log(failed === 0
   ? `\n✅ SIMULATION: alle ${count} Szenarien korrekt`

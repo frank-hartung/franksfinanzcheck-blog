@@ -1,6 +1,6 @@
 # 🎬 Veröffentlichungskalender – Reels · Shorts · Video
 
-> Automatisch aktualisiert: 20.12.2026 21:36 (Europe/Berlin)  
+> Automatisch aktualisiert: 25.12.2026 20:22 (Europe/Berlin)  
 > Aktive Ziel-Plattformen: YouTube Shorts, Instagram Reels  
 > Zum Abonnieren: `video.ics`
 
@@ -13,12 +13,12 @@
 
 ## Nächste Produktionstermine
 
-- 🎬 Di, 22. Dezember 2026 · 07:20 — Shorts-Produktion (bis zu 2 Videos)
 - 🎬 Sa, 26. Dezember 2026 · 07:20 — Shorts-Produktion (bis zu 2 Videos)
 - 🎬 Di, 29. Dezember 2026 · 07:20 — Shorts-Produktion (bis zu 2 Videos)
 - 🎬 Sa, 02. Januar 2027 · 07:20 — Shorts-Produktion (bis zu 2 Videos)
 - 🎬 Di, 05. Januar 2027 · 07:20 — Shorts-Produktion (bis zu 2 Videos)
 - 🎬 Sa, 09. Januar 2027 · 07:20 — Shorts-Produktion (bis zu 2 Videos)
+- 🎬 Di, 12. Januar 2027 · 07:20 — Shorts-Produktion (bis zu 2 Videos)
 
 ## Zuletzt produziert
 

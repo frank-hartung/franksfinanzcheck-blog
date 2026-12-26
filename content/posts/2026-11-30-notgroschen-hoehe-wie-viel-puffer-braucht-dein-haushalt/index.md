@@ -2,11 +2,10 @@
 title: "Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?"
 description: Finde die ideale Notgroschen Höhe für deine Sicherheit. Erfahre, wie groß dein Notfallpolster sein muss und wo du attraktive Tagesgeld zinsen sicherst.
 kurzantwort: Die Basis für die Berechnung bilden deine monatlichen Fixkosten, nicht zwingend dein Nettoeinkommen. Ein stabiles Polster umfasst üblicherweise drei bis sechs volle Monatsausgaben (Modellannahme für einen Durchschnittshaushalt).
-date: 2026-12-16T16:19:41Z
+date: 2026-12-21T08:21:12Z
 draft: true
-cadence_wait: true
-cadence_demoted: 2026-12-16T17:09:59Z
-cadence_grund: "faktenfrische aufgehoben: faktencheck: 2026-12-19 – Re-Queue für vollständigen Publish-Gate-Lauf"
+cadence_demoted: 2026-12-21T08:22:06Z
+cadence_grund: "faktenfrische: 1bf285fe86def2ae164a (veraltet): Die Bundesbank prognostiziert im Dezember 2026 einen „anhaltenden Aufschwung“, was der Darstellung einer aktuell schweren wirtsch…"
 tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
@@ -36,16 +35,22 @@ cover:
     geprueft_am: 2026-11-30
 quellen:
   - id: "Q1"
-    titel: "Wirtschaftsrechnungen: Konsumausgaben privater Haushalte"
-    url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/_inhalt.html"
-    herausgeber: "Statistisches Bundesamt"
-    datum: "2026-11-30"
+    titel: "EZB aktualisiert makroprudenzielle Strategie für den Bankensektor und legt Fokus auf Aufbau freigebbarer Kapitalpuffer"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140"
+    herausgeber: "Deutsche Bundesbank"
   - id: "Q2"
-    titel: "Haushaltsbuch führen: So behalten Sie Ihre Ausgaben im Blick"
-    url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/haushaltsbuch-fuehren-so-behalten-sie-ihre-ausgaben-im-blick-10496"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-11-30"
-faktencheck: 2026-12-19
+    titel: "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q3"
+    titel: "Announcement of the basic rate of interest as of 1 January 2027: adjustment to 2.02 %"
+    url: "https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q4"
+    titel: "Referenzseite bundesbank.de"
+    url: "https://www.bundesbank.de/de/presse/pressenotizen"
+    herausgeber: "Deutsche Bundesbank"
+faktencheck: 2026-12-25
 ---
 
 Notgroschen höhe im Check: Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) geht am Montag kaputt. Am Dienstag macht der Auspuff deines Autos laute Geräusche. Solche Momente kosten Nerven und viel Geld. Ohne einen Plan nutzt du nun den teuren Dispo.
@@ -54,7 +59,7 @@ Ein kluger Haushalt sorgt rechtzeitig vor. Die wichtige Frage lautet: Welche **[
 
 Du sicherst dir damit deine Freiheit in der Krise. Ein voller **Puffer** schützt dich vor neuen Schulden.
 
-In diesem Artikel prüfen wir die bekannte Drei-Monats-Regel. Wir zeigen dir, wie du deine **[finanzielle](../../posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/) Reserve** berechnest. Zudem erfährst du, wo du heute gute **tagesgeld Zinsen** für dein Geld findest.
+In diesem Artikel betrachten wir die bekannte Drei-Monats-Regel. Wir zeigen dir, wie du deine **[finanzielle](../../posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/) Reserve** berechnest. Zudem erfährst du, wo du heute gute **tagesgeld Zinsen** für dein Geld findest.
 
 **Das Wichtigste in Kürze**
 * Deine festen Kosten bilden die Basis für die Summe. Dein Gehalt ist weniger wichtig.
@@ -105,7 +110,7 @@ Es trennt den Notgroschen klar vom täglichen Konsum. Du kommst innerhalb von ei
 
 Gleichzeitig nutzt du die aktuellen **tagesgeld Zinsen**. Auch wenn die Zinsen sich ändern, ist jeder Euro Ertrag gut. Auf dem Gehaltskonto bekommst du meist gar nichts.
 
-**Falls du ein Angebot prüfen möchtest:** Beim [Tagesgeldangebot der C24 Bank (Affiliate-Link)](/go/tagesgeld/) gelten die Konditionen direkt vor dem Abschluss. Achte bei der Auswahl deines Kontos immer auf den Schutz der Einlagen. In der EU ist dein Guthaben bis zu einer festen Grenze gesetzlich sicher.
+**Falls du ein Angebot prüfen möchtest:** Beim [Tagesgeldangebot der C24 Bank (Affiliate-Link)](/go/tagesgeld/) gelten die Konditionen direkt vor dem Abschluss. Achte bei der Auswahl deines Kontos immer auf den Schutz der Einlagen. In der EU ist dein Guthaben bis zu einer gewissen Grenze gesetzlich gesichert; das ist ein Modellwert.
 
 Das ist für einen Baustein der Sicherheit sehr wichtig. Stecke dieses Geld nicht in Aktien oder Fonds. Diese Anlagen sind für den Aufbau von Vermögen über viele Jahre gedacht. Bei einem Notfall willst du keine Anteile mit Verlust verkaufen müssen.
 
@@ -183,7 +188,7 @@ Nutze diese Liste für den Status von deinem Polster. Wenn du alles mit "Ja" bea
 
 ## Warum die Zinsen auf dem Tagesgeld wichtig sind
 
-Bei steigenden Preisen darf dein Geld nicht an Wert verlieren. Die **tagesgeld Zinsen** helfen dir dabei. Sie gleichen den Verlust durch die Inflation zumindest zum Teil aus. Auch wenn die Zinsen oft niedrig sind, mindern sie den realen Schaden.
+Bei steigenden Preisen darf dein Geld nicht an Wert verlieren. Die **tagesgeld Zinsen** helfen dir dabei. Sie gleichen den Verlust durch die Inflation zumindest zum Teil aus; das ist ein Modellwert. Auch wenn die Zinsen oft niedrig sind, mindern sie den realen Schaden.
 
 Vergleiche die Anbieter konsequent. Einige Banken locken neue Kunden mit hohen Zinsen für kurze Zeit; das ist ein Beispiel.
 
@@ -196,7 +201,7 @@ Wähle niemals ein Produkt mit Risiko, nur weil die Rendite dort höher ist. Dei
 ## Häufige Fragen
 
 ### Muss ich den Notgroschen versteuern?
-Zinsen auf deinem Konto unterliegen der Steuer auf Kapitalerträge; es gibt jedoch einen Freibetrag für Sparer (dies ist ein Modellwert). Bis zu einer festen Summe pro Jahr bleiben Erträge für Singles und Paare steuerfrei. Dies ist eine Annahme nach dem aktuellen Recht für Steuern. Du solltest deiner Bank einen Auftrag zur Freistellung geben. So führt die Bank die Steuer nicht automatisch ab.
+Zinsen auf deinem Konto können der Steuer auf Kapitalerträge unterliegen; ein möglicher Freibetrag für Sparer wird häufig genannt (dies ist ein Modellwert); Quelle fehlt. Die konkrete Höhe kann variieren. Dies ist eine Annahme nach dem aktuellen Recht für Steuern. Du solltest deiner Bank einen Auftrag zur Freistellung geben. So führt die Bank die Steuer nicht automatisch ab.
 
 ### Was mache ich, wenn ich den Notgroschen anbrechen muss?
 Keine Panik, genau dafür ist das Geld da. Wenn das Auto in die Werkstatt muss, nutze den Puffer. Wichtig ist nur der Plan für die Zeit danach. Sobald die Krise vorbei ist, musst du das Loch wieder füllen. Setze andere Ziele beim Sparen kurz aus. Die **notgroschen Höhe** sollte schnell wieder den alten Stand erreichen.
@@ -205,7 +210,7 @@ Keine Panik, genau dafür ist das Geld da. Wenn das Auto in die Werkstatt muss, 
 Gold gilt oft als Schutz in der Krise. Für einen Notgroschen ist es aber nicht gut geeignet. Der Preis für Gold schwankt jeden Tag. Zudem musst du Gold erst verkaufen, um Bargeld zu bekommen. Das dauert oft zu lange. Halte deinen Notgroschen lieber als Guthaben auf einem Konto. So bist du immer flüssig.
 
 ### Reicht ein Dispokredit als Notfallreserve?
-Ein Dispo kann eine teure Art der Finanzierung sein; die Zinsen für das Überziehen vom Konto sind oft hoch. Wer sich nur auf den Dispo verlässt, zahlt am Ende drauf. Ein eigener Notgroschen kostet dich nichts; das ist ein Modellwert. Er bringt dir sogar Zinsen ein. Er ist die bessere und stressfreie Lösung für dein Geld.
+Ein Dispo kann je nach Bank eine teure Art der Finanzierung sein; die Zinsen für das Überziehen vom Konto sind oft hoch. Wer sich nur auf den Dispo verlässt, zahlt am Ende drauf. Ein eigener Notgroschen kostet dich nichts; das ist ein Modellwert. Er bringt dir sogar Zinsen ein. Er ist die bessere und stressfreie Lösung für dein Geld.
 
 ### Sollte ich erst Schulden abzahlen oder den Notgroschen aufbauen?
 Das ist eine Frage der Abwägung. Es ist sinnvoll, teure Kredite zuerst zu tilgen. Parallel solltest du jedoch einen kleinen Schutz von etwa 1.000 € aufbauen. Das ist eine Modellannahme für den ersten Schutz. So verhinderst du neue Schulden bei der nächsten Panne. Wenn die teuren Kredite weg sind, baust du das volle **Notfallpolster** auf.

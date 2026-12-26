@@ -28,6 +28,7 @@ cover:
     sha256: 240c3917a1d7855abfe7825577c41231a875a1e32545334a757decc1af5797ab
     geprueft_am: 2026-11-25
 faktencheck: 2026-11-25
+kurzantwort: "Ein Balkonkraftwerk besteht meist aus einer 300 W‑Photovoltaik‑Modul‑Anlage, die du ohne Genehmigung an einer normalen Haushaltssteckdose betreiben kannst. Bei optimaler Ausrichtung erzeugt es etwa 250 kWh Strom pro Jahr – das deckt rund 10 % des durchschnittlichen Jahresverbrauchs eines Einpersonenhaushalts."
 ---
 
 Du hast im Herbst wieder die Stromrechnung geöffnet. Du fragst dich sicher: Warum steigen die Kosten jedes Jahr? Die Idee ist verlockend: Du erzeugst deinen Strom einfach selbst. Das klappt auch mit einem kleinen Balkon sehr gut. Ein Balkonkraftwerk ist ein leichter Weg zur Solarenergie. Du brauchst keine großen Genehmigungen für den Start. Auch hohe Kosten für den Aufbau entfallen meistens. Dieser Ratgeber erklärt dir das Konzept ganz genau. Wir prüfen gemeinsam die Kosten für dich. So vermeidest du teure Fehler beim Kauf.

@@ -16,7 +16,11 @@
 #      Die Bewertung kommt von der API (`category`), nicht aus einer
 #      eigenen Schwelle. Ein „schlecht" ist ein Befund und macht den
 #      Lauf rot – das ist der einzige Alarm, der hier zählt.
-#      Keine Felddaten heißt UNGEPRÜFT, niemals grün.
+#      Keine Felddaten heißt UNGEPRÜFT, niemals ein grünes CWV-Urteil.
+#      Antwortet die API technisch korrekt ohne oder mit unvollständiger CrUX-Abdeckung (Exit 3), ist
+#      das kein Betriebsausfall: CI meldet eine Warnung, der Bericht bleibt
+#      UNGEPRÜFT. Ein grüner Job bedeutet dann nur „Messweg lief“, nicht
+#      „Performance ist gut“.
 #
 #   2. LABORWERTE (Diagnose) – `scripts/lighthouse_live.mjs` misst
 #      dieselben URLs mit den Schwellen aus `lighthouse/assertions.json`
@@ -150,7 +154,7 @@ jobs:
             cat feld-bericht.md 2>/dev/null || echo "_Kein Bericht erzeugt._"
             if [ -s feld-fehler.txt ]; then
               echo
-              echo "### Störungen"
+              echo "### Diagnosehinweise und Störungen"
               echo '```'
               cat feld-fehler.txt
               echo '```'
@@ -227,10 +231,12 @@ jobs:
           retention-days: 30
           if-no-files-found: ignore
 
-      # Die Bewertung steht am Ende: Ein roter Lauf heißt „echte Besucher
-      # erleben schlechte Werte" (Exit 1) oder „die Messung selbst steht
-      # infrage" (Exit 2 – ungeprüft ist nicht sauber). Laborbefunde
-      # erscheinen als Warnung, nie als Fehler.
+      # Das Urteil steht am Ende: Exit 1 = echter POOR-Feldbefund, Exit 2 =
+      # technische Messwegstörung (beides rot). Exit 3 = API-Abfragen liefen,
+      # aber CrUX-Abdeckung fehlt oder ist unvollständig: Warnung + UNGEPRUEFT,
+      # kein CWV-Grün und kein technischer Incident. Die erfolgreiche Job-
+      # Conclusion bestätigt dann ausschließlich die Funktionsfähigkeit des
+      # Messwegs; der Bericht macht die Coverage-Lücke sichtbar.
       - name: Urteil (Felddaten entscheiden, Labor warnt)
         env:
           SCHRITT_FELD_EXIT: ${{ steps.feld.outputs.exit }}
@@ -240,11 +246,10 @@ jobs:
           FELD="${SCHRITT_FELD_EXIT:-}"
           LABOR="${SCHRITT_LABOR_EXIT:-}"
 
-          # Seit 22.11.2026 klassifiziert die Feld-Wache ihr Exit 2 selbst
-          # (DROSSELUNG / NETZ / API / KEINE_FELDDATEN / TEILWEISE, #1152).
-          # Die Klasse gehört in die Annotation: „keine Felddaten" verlangt
-          # einen anderen Menschen als „API drosselt" – und beide verlangen
-          # ausdrücklich KEIN Performance-Tuning der Seite.
+          # Die Feld-Wache klassifiziert technische Störungen (Exit 2) und
+          # Coverage-Lücken (Exit 3) selbst. Die Klasse gehört in den Bericht
+          # und die Annotation: KEINE_FELDDATEN verlangt keinen Key-Wechsel,
+          # kein Performance-Tuning und keinen roten Infrastruktur-Incident.
           DIAGNOSE="$(grep -m1 '🧭' feld-fehler.txt 2>/dev/null | sed 's/^[[:space:]]*//' || true)"
 
           # Labor: Diagnose. Jede Abweichung wird als Warnung sichtbar, macht
@@ -259,20 +264,24 @@ jobs:
             echo "Laborlauf ohne Befund."
           fi
 
-          # Felddaten: verbindlich UND fail-closed. Ein leerer Exit-Code heißt
-          # nicht „alles gut", sondern „die Messung hat kein Urteil abgegeben" –
-          # genau die Scheingrün-Klasse, wegen der dieses Repo C2 hat.
+          # Performance bleibt fail-closed: Der Bericht führt fehlende
+          # Abdeckung als UNGEPRUEFT, nie als GUT. Exit 3 ist dennoch kein
+          # Infrastrukturfehler: erfolgreiche API-Antworten ohne Nutzungsdaten
+          # dürfen den technischen Lauf nicht wöchentlich als Incident melden.
           case "$FELD" in
             0)
-              echo "Felddaten ohne Befund."
+              echo "Felddaten bewertet; kein POOR-Befund."
               ;;
             1)
               echo "::error::Felddaten schlecht (CrUX) – echte Besucher erleben Werte außerhalb der Google-Schwelle."
               exit 1
               ;;
             2)
-              echo "::error::Feldmessung nicht durchführbar – ungeprüft ist nicht sauber (Exit 2). ${DIAGNOSE}"
+              echo "::error::Feldmessung technisch nicht durchführbar (Exit 2). ${DIAGNOSE}"
               exit 1
+              ;;
+            3)
+              echo "::warning::Messweg erfolgreich, aber CrUX-Abdeckung fehlt. Feldurteil bleibt UNGEPRUEFT – dies ist ausdrücklich KEIN grünes CWV-Urteil. ${DIAGNOSE}"
               ;;
             *)
               echo "::error::Feldmessung hat kein Urteil abgegeben (Exit '${FELD:-—}') – fail-closed. ${DIAGNOSE}"
