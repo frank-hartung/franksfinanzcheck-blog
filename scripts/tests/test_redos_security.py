@@ -13,7 +13,14 @@ abhängt:
    bereichsscharf und wird von `inhalts_seiten` tatsächlich benutzt.
 4. **Betriebsvertrag** – `py/redos` und `py/polynomial-redos` stehen im
    harten Security-Gate, die lokale Wache hat einen eigenen CI-Job, npm-
-   Kurzbefehle und einen Platz im vertraglichen Minimum `GUARDS`.
+   Kurzbefehle und einen Platz im vertraglichen Minimum `GUARDS`. Dazu
+   gehört seit dem 26.12.2026 auch die Lesehygiene der Manifeste selbst:
+   Beide werden **streng** gelesen (`json_strict` der Abhängigkeits-
+   Wache: kein fehlendes Komma, kein doppelter Schlüssel) und Lock gegen
+   Manifest synchron geprüft. Ein laxes `json.loads` im `setUp` hatte
+   einen Merge-Rest am 26.12.2026 in vier kryptische ERRORs verwandelt
+   und die übrigen Vertragsprüfungen dieser Klasse maskiert – plus still
+   den letzten (älteren) Wert eines Duplikats genommen.
 5. **Dokumentation** – SECURITY.md und der datierte Report sind Wahrheitsort,
    nicht nur Begleittext.
 
@@ -23,6 +30,7 @@ from __future__ import annotations
 
 import ast
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -34,6 +42,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SCRIPTS = ROOT / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 
+import abhaengigkeits_wache  # noqa: E402
 import governance_contract  # noqa: E402
 import gsc_abdeckung  # noqa: E402
 import redos_guard  # noqa: E402
@@ -42,6 +51,8 @@ WACHE = SCRIPTS / "redos_guard.py"
 GSC = SCRIPTS / "gsc_abdeckung.py"
 WORKFLOW = ROOT / ".github" / "workflows" / "codeql.yml"
 PAKET = ROOT / "package.json"
+LOCKFILE = ROOT / "package-lock.json"
+_EXAKT_GEPINNT = re.compile(r"^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?$")
 SECURITY = ROOT / "SECURITY.md"
 REPORT = ROOT / "CODE-SCANNING-ALERT-87-REDAUERHEILUNG-HIGHEND-2026-10-26.md"
 
@@ -63,6 +74,28 @@ def _funktion(quelle: str, name: str) -> ast.FunctionDef | None:
         if isinstance(knoten, ast.FunctionDef) and knoten.name == name:
             return knoten
     return None
+
+
+def _lies_streng(pfad: Path) -> dict:
+    """Manifest streng lesen: Syntaxfehler/Dubletten = benannter FAIL.
+
+    Dieselbe Merge-Klasse wie am 08.10.2026 (#654) und 14.12.2026
+    (#1545/#1546), am 26.12.2026 zum dritten Mal: doppelter Schlüssel plus
+    fehlendes Komma in `package.json` **und** `package-lock.json`. Lax
+    gelesen meldete das nur kryptische ERRORs in `setUp`; bei bloßem
+    Duplikat (mit Komma) nähme `json.loads` still den letzten, älteren
+    Wert. `json_strict` ist der eine strenge Loader der Abhängigkeits-
+    Wache – hier wird er zur Testaussage statt zum Absturz im Fixture.
+    """
+    try:
+        return abhaengigkeits_wache.json_strict(
+            pfad.read_text(encoding="utf-8"), pfad.name)
+    except abhaengigkeits_wache.Stoerung as fehler:
+        raise AssertionError(
+            f"{fehler} – Diagnose: `python3 scripts/manifest_guard.py` "
+            "(nennt Datei, Zeile und Ursache); Heilung nur als Paar: "
+            "Manifest und Lock gemeinsam führen "
+            "(`npm install --package-lock-only --ignore-scripts`).") from fehler
 
 
 class WacheIstScharf(unittest.TestCase):
@@ -188,8 +221,11 @@ class HeilungBleibtBestehen(unittest.TestCase):
 
 class BetriebsvertragCI(unittest.TestCase):
     def setUp(self) -> None:
+        # Nur der Workflow – das Manifest lesen die Tests, die es brauchen,
+        # selbst und streng (`_lies_streng`). Ein kaputtes Manifest darf
+        # weder per ERROR im Fixture alle Prüfungen dieser Klasse
+        # maskieren noch die Workflow-/Doku-Aussagen mitreißen.
         self.workflow = WORKFLOW.read_text(encoding="utf-8")
-        self.paket = json.loads(PAKET.read_text(encoding="utf-8"))
 
     def test_redos_regeln_sind_security_hart(self) -> None:
         block = self.workflow.split("DOKU_SEC='", 1)[1].split("'", 1)[0]
@@ -202,12 +238,49 @@ class BetriebsvertragCI(unittest.TestCase):
         self.assertIn("redos-wache:", self.workflow)
         for aufruf in ("python3 scripts/redos_guard.py --selftest",
                        "python3 scripts/redos_guard.py",
+                       "python3 scripts/manifest_guard.py --selftest",
+                       "python3 scripts/manifest_guard.py\n",
                        "python3 -m unittest scripts.tests.test_redos_security",
                        "python3 -m unittest scripts.tests.test_gsc_abdeckung"):
             self.assertIn(aufruf, self.workflow, f"CI ruft `{aufruf}` nicht auf")
 
+    def test_manifeste_sind_streng_lesbar_und_lock_synchron(self) -> None:
+        """Rückfallsperre 26.12.2026: kein Merge-Rest, kein Lock-Drift.
+
+        `npm ci` verlangt, dass die Lock-Wurzel die Deklarationen des
+        Manifests exakt spiegelt (L2 der Manifest-Wache) und exakt
+        gepinnte Versionen im Lock auflöst (L4). Ein Duplikat mit
+        unterschiedlichen Werten (`^31.0.1` neben `^31.3.0`, `13.8.0`
+        neben `13.7.0`) ist **gültiges** JSON für laxen Leser, aber kein
+        konsistenter Bestand – strenges Lesen plus Sync fängt beide
+        Hälften der historischen Korruption.
+        """
+        paket = _lies_streng(PAKET)
+        lock = _lies_streng(LOCKFILE)
+        pakete = lock.get("packages") or {}
+        wurzel = pakete.get("") or {}
+        for block in ("dependencies", "devDependencies"):
+            self.assertEqual(
+                wurzel.get(block, {}), paket.get(block, {}),
+                f"Lock-Wurzel `{block}` ≠ package.json – Manifest und Lock "
+                "müssen gemeinsam geführt werden, sonst bricht `npm ci` "
+                "mit 'lock file does not satisfy' ab")
+        for block in ("dependencies", "devDependencies"):
+            for name, spec in (paket.get(block) or {}).items():
+                eintrag = pakete.get(f"node_modules/{name}") or {}
+                self.assertIn(
+                    "version", eintrag,
+                    f"`{name}` ist deklariert (`{spec}`), hat aber keinen "
+                    "Eintrag `node_modules/…` im Lockfile")
+                if _EXAKT_GEPINNT.match(str(spec)):
+                    self.assertEqual(
+                        eintrag["version"], spec,
+                        f"Pin-Treue verletzt: package.json pinnt `{name}` "
+                        f"auf `{spec}`, das Lockfile löst aber "
+                        f"`{eintrag['version']}` auf")
+
     def test_npm_und_guards_kennen_die_wache(self) -> None:
-        skripte = self.paket["scripts"]
+        skripte = _lies_streng(PAKET)["scripts"]
         self.assertIn("redos:wache", skripte)
         self.assertIn("test:redos", skripte)
         self.assertIn("scripts/redos_guard.py", skripte["redos:wache"])
