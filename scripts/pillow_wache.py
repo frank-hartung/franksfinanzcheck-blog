@@ -1,0 +1,771 @@
+#!/usr/bin/env python3
+"""Pillow-Wache – der Rückfallweg zu Code-Scanning-Alert Nr. 89 ist gesperrt.
+
+WARUM DIESE WACHE EXISTIERT (26.12.2026)
+----------------------------------------
+Gemeldet wurde ein Absturz, kein Schönheitsfehler: `ImageMath` teilt und
+modulo-rechnet auf Modus-„I“-Bildern in C; für `INT32_MIN / -1` und
+`INT32_MIN % -1` löst `idiv` eine Hardware-Ausnahme aus (SIGFPE, Exit 136,
+Core-Dump). Der Fix existiert nur auf Pillows `main` (PR #10641 und die
+Härtungsserie vom 23.12.2026); **13.0.0 ist die neueste Freigabe und weiter
+betroffen**. Es gibt also keinen Pin, auf den man ausweichen könnte.
+
+`scripts/pillow_haertung.py` repariert die Semantik im laufenden Prozess.
+Eine Reparatur ohne Wächter ist ein Zustand, kein Vertrag – deshalb prüft
+diese Wache vier Dinge bei jedem Push, ohne Netz, ohne SARIF, ohne API:
+
+P0-SYNTAX       Ein Python-Modul ist nicht lesbar. Unlesbar ist fail-closed
+                ein Befund, niemals „sauber“.
+P1-C-ENGINE     Jemand importiert `PIL._imagingmath` direkt. Dieser Weg
+                umgeht jede Python-Ebene – auch die Härtung. Es gibt keinen
+                Anwendungsfall in diesem Repo.
+P2-HÄRTUNG      Jedes Modul, das Pillow importiert, installiert vorher die
+                Härtung (`pillow_haertung.installiere()`), und zwar vor dem
+                ersten `PIL`-Import auf Modulebene. Ohne diese Zeile ist der
+                Prozess ungeschützt, sobald ein Aufrufer ImageMath benutzt.
+P3-VERTRAG      `data/pillow_schutz_vertrag.json` nennt Paket, Pin, Upstream-
+                Fix, Härtung, Besitzer und Schließpfad. Solange keine
+                Freigabe den Fix enthält, muss der ausgelieferte Pin dort
+                als betroffen stehen. Sobald eine Freigabe ihn enthält, muss
+                der Pin **mindestens** diese Fassung sein – der Vertrag
+                erzwingt den Versionswechsel, statt ihn zu erinnern.
+P4-LAUFZEIT     Die Eichprobe der Meldung läuft zweimal in Kindprozessen:
+                mit Härtung (muss durchlaufen und die Fix-Werte liefern) und
+                ohne Härtung. Deren Ausgang ist die Messung des IST-Zustands:
+                · SIGFPE  → die Umgebung ist betroffen, die Härtung trägt.
+                · sauber  → die Umgebung ist bereits geheilt. Dann müssen
+                            Vertrag und Pin das belegen, sonst ist der
+                            Vertrag veraltet und die Wache rot.
+                Fehlt Pillow ganz, ist das eine STÖRUNG (Exit 2), kein
+                Freibrief: ungeprüft ist nicht sauber (Vertrag C34).
+
+BEWUSSTE GRENZEN
+----------------
+* Die Wache urteilt über **dieses** Repository. Sie ersetzt nicht CodeQLs
+  Sicht auf Pillow selbst und nicht den Upstream-Prozess.
+* P2 prüft statisch, dass die Härtung installiert wird – nicht, dass sie
+  wirkt. Das beweist P4 in einem echten Kindprozess, bei jedem Lauf.
+* Andere undefinierte C-Klassen in `ImageMath` (`neg`/`abs` von INT32_MIN,
+  Überläufe, Schiebeweiten) lösen keine Hardware-Ausnahme aus; sie gehören
+  zum selben Upstream-Strang und werden mit dem Pin nachgezogen (P3).
+
+AUFRUF
+------
+    python3 scripts/pillow_wache.py            # Bestand prüfen (Exit 0/1/2)
+    python3 scripts/pillow_wache.py --json     # maschinenlesbar
+    python3 scripts/pillow_wache.py --selftest # Schärfe- und Gegenproben
+    python3 scripts/pillow_wache.py --root DIR # anderen Baum prüfen
+
+EXIT: 0 = grün · 1 = Befund · 2 = Störung/Werkzeugfehler (fail-closed)
+"""
+from __future__ import annotations
+
+import argparse
+import ast
+import importlib
+import json
+import re
+import sys
+from dataclasses import asdict, dataclass, field
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+VERTRAG_REL = "data/pillow_schutz_vertrag.json"
+REQUIREMENTS_REL = "requirements-ci.txt"
+HAERTUNG_REL = "scripts/pillow_haertung.py"
+
+REGEL_SYNTAX = "P0-SYNTAX"
+REGEL_C_ENGINE = "P1-C-ENGINE"
+REGEL_HAERTUNG = "P2-HAERTUNG"
+REGEL_VERTRAG = "P3-VERTRAG"
+REGEL_LAUFZEIT = "P4-LAUFZEIT"
+
+# Die beiden Werkzeuge der Heilung selbst: Sie *sind* die Härtung bzw. die
+# Wache und dürfen Pillow ohne die Importzeile benutzen. Mehr Ausnahmen gibt
+# es nicht – eine Ausnahme, die man erweitern kann, ist keine Grenze.
+OHNE_HAERTUNGSPFLICHT = frozenset({HAERTUNG_REL, "scripts/pillow_wache.py"})
+
+AUSGESCHLOSSEN = frozenset({
+    ".git", "node_modules", ".venv", "venv", "__pycache__", ".mypy_cache",
+    ".cache", ".pytest_cache", ".ruff_cache", "public", "resources", "build",
+    "dist", ".claude", "themes", "static", "content", "data", "assets",
+})
+VERSION = re.compile(r"^(?P<major>\d+)\.(?P<minor>\d+)\.(?P<patch>\d+)$")
+
+
+@dataclass(frozen=True)
+class Befund:
+    regel: str
+    pfad: str
+    zeile: int
+    text: str
+
+    def kurz(self) -> str:
+        return f"{self.regel} {self.pfad}:{self.zeile} – {self.text}"
+
+
+@dataclass
+class Bericht:
+    geprueft: int = 0
+    funde: list[Befund] = field(default_factory=list)
+    hinweise: list[str] = field(default_factory=list)
+    pin: str | None = None
+    pillow: str | None = None
+    laufzeit: dict = field(default_factory=dict)
+
+    def json(self) -> dict:
+        return {
+            "geprueft": self.geprueft,
+            "pin": self.pin,
+            "pillow": self.pillow,
+            "laufzeit": self.laufzeit,
+            "hinweise": self.hinweise,
+            "funde": [asdict(f) for f in self.funde],
+            "ok": not self.funde,
+        }
+
+
+# --------------------------------------------------------------------------
+# AST-Hilfen
+# --------------------------------------------------------------------------
+def _modul_von(node: ast.ImportFrom) -> str:
+    return node.module or ""
+
+
+def _importiert_pillow(baum: ast.Module) -> list[tuple[int, bool]]:
+    """Alle `PIL`-Importe: (Zeilennummer, auf Modulebene?)."""
+    treffer: list[tuple[int, bool]] = []
+
+    class Besuch(ast.NodeVisitor):
+        def __init__(self) -> None:
+            self.tiefe = 0
+
+        def generic_visit(self, node: ast.AST) -> None:
+            ist_funktion = isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.Lambda))
+            if ist_funktion:
+                self.tiefe += 1
+            super().generic_visit(node)
+            if ist_funktion:
+                self.tiefe -= 1
+
+        def visit_Import(self, node: ast.Import) -> None:
+            for alias in node.names:
+                if alias.name == "PIL" or alias.name.startswith("PIL."):
+                    treffer.append((node.lineno, self.tiefe == 0))
+            self.generic_visit(node)
+
+        def visit_ImportFrom(self, node: ast.ImportFrom) -> None:
+            modul = _modul_von(node)
+            if modul == "PIL" or modul.startswith("PIL."):
+                treffer.append((node.lineno, self.tiefe == 0))
+            self.generic_visit(node)
+
+    Besuch().visit(baum)
+    return treffer
+
+
+def _referenziert(baum: ast.Module, name: str) -> list[int]:
+    """Zeilen, in denen `name` als Import oder Attribut/Aufruf vorkommt."""
+    zeilen: list[int] = []
+    for node in ast.walk(baum):
+        if isinstance(node, ast.Import):
+            if any(alias.name.split(".")[-1] == name for alias in node.names):
+                zeilen.append(node.lineno)
+        elif isinstance(node, ast.ImportFrom):
+            if _modul_von(node).split(".")[-1] == name:
+                zeilen.append(node.lineno)
+            if any(alias.name == name for alias in node.names):
+                zeilen.append(node.lineno)
+        elif isinstance(node, ast.Name) and node.id == name:
+            zeilen.append(node.lineno)
+        elif isinstance(node, ast.Attribute) and node.attr == name:
+            zeilen.append(node.lineno)
+    return sorted(zeilen)
+
+
+def _imagingmath_zugriffe(baum: ast.Module) -> list[int]:
+    """Direkte Importe von `PIL._imagingmath` – auch über `importlib`/`__import__`."""
+    zeilen: list[int] = []
+    for node in ast.walk(baum):
+        if isinstance(node, ast.Import):
+            for alias in node.names:
+                if "_imagingmath" in alias.name:
+                    zeilen.append(node.lineno)
+        elif isinstance(node, ast.ImportFrom):
+            if "_imagingmath" in _modul_von(node) or any(
+                    "_imagingmath" in alias.name for alias in node.names):
+                zeilen.append(node.lineno)
+        elif isinstance(node, ast.Attribute) and node.attr == "_imagingmath":
+            zeilen.append(node.lineno)
+        elif isinstance(node, ast.Name) and node.id == "_imagingmath":
+            zeilen.append(node.lineno)
+        elif isinstance(node, ast.Call) and _laedt_modul_dynamisch(node):
+            if any(isinstance(arg, ast.Constant) and isinstance(arg.value, str)
+                   and "_imagingmath" in arg.value for arg in node.args):
+                zeilen.append(node.lineno)
+    return sorted(zeilen)
+
+
+def _laedt_modul_dynamisch(node: ast.Call) -> bool:
+    """`__import__("…")` oder `importlib.import_module("…")`?"""
+    func = node.func
+    if isinstance(func, ast.Name) and func.id == "__import__":
+        return True
+    return isinstance(func, ast.Attribute) and func.attr == "import_module"
+
+
+def _installiert_haertung(baum: ast.Module) -> bool:
+    """Wird `installiere()` im Modul aufgerufen?"""
+    for node in ast.walk(baum):
+        if not isinstance(node, ast.Call):
+            continue
+        func = node.func
+        if isinstance(func, ast.Attribute) and func.attr == "installiere":
+            return True
+        if isinstance(func, ast.Name) and func.id == "installiere":
+            return True
+    return False
+
+
+def _dateien(root: Path) -> list[Path]:
+    aus: list[Path] = []
+    for pfad in sorted(root.rglob("*.py")):
+        if any(teil in AUSGESCHLOSSEN for teil in pfad.relative_to(root).parts):
+            continue
+        aus.append(pfad)
+    return aus
+
+
+# --------------------------------------------------------------------------
+# P0/P1/P2 – Quelltext
+# --------------------------------------------------------------------------
+def pruefe_quelle(root: Path) -> Bericht:
+    bericht = Bericht()
+    for pfad in _dateien(root):
+        relativ = pfad.relative_to(root).as_posix()
+        bericht.geprueft += 1
+        try:
+            quelle = pfad.read_text(encoding="utf-8")
+        except (OSError, UnicodeDecodeError) as exc:
+            bericht.funde.append(Befund(
+                REGEL_SYNTAX, relativ, 0,
+                f"nicht lesbar ({exc.__class__.__name__}) – fail-closed"))
+            continue
+        try:
+            baum = ast.parse(quelle, filename=relativ)
+        except SyntaxError as exc:
+            bericht.funde.append(Befund(
+                REGEL_SYNTAX, relativ, exc.lineno or 0,
+                f"nicht parsebar: {exc.msg} – fail-closed"))
+            continue
+
+        for zeile in _imagingmath_zugriffe(baum):
+            bericht.funde.append(Befund(
+                REGEL_C_ENGINE, relativ, zeile,
+                "direkter Zugriff auf PIL._imagingmath umgeht die Härtung – "
+                "über ImageMath bzw. pillow_haertung arbeiten"))
+
+        if relativ in OHNE_HAERTUNGSPFLICHT:
+            continue
+        pillow_importe = _importiert_pillow(baum)
+        if not pillow_importe:
+            continue
+        haertung_zeilen = _referenziert(baum, "pillow_haertung")
+        if not haertung_zeilen:
+            bericht.funde.append(Befund(
+                REGEL_HAERTUNG, relativ, pillow_importe[0][0],
+                "importiert Pillow ohne `pillow_haertung.installiere()` – "
+                "die ImageMath-Falle (Alert Nr. 89) bleibt offen"))
+            continue
+        if not _installiert_haertung(baum):
+            bericht.funde.append(Befund(
+                REGEL_HAERTUNG, relativ, haertung_zeilen[0],
+                "importiert die Härtung, ruft `installiere()` aber nie auf"))
+            continue
+        auf_modulebene = [zeile for zeile, oben in pillow_importe if oben]
+        if auf_modulebene and min(haertung_zeilen) > min(auf_modulebene):
+            bericht.funde.append(Befund(
+                REGEL_HAERTUNG, relativ, min(auf_modulebene),
+                "Pillow wird auf Modulebene importiert, bevor die Härtung "
+                "installiert ist – Reihenfolge tauschen"))
+    return bericht
+
+
+# --------------------------------------------------------------------------
+# P3 – Pin und Vertrag
+# --------------------------------------------------------------------------
+def _haertungsmodul():
+    """Das Härtungsmodul – als Skript, als Paket und aus der Repo-Wurzel."""
+    name = f"{__package__}.pillow_haertung" if __package__ else "pillow_haertung"
+    return importlib.import_module(name)
+
+
+def _version(text: str) -> tuple[int, int, int] | None:
+    treffer = VERSION.match(text.strip())
+    if not treffer:
+        return None
+    return (int(treffer.group("major")), int(treffer.group("minor")),
+            int(treffer.group("patch")))
+
+
+def pin_lesen(root: Path = ROOT) -> str | None:
+    """Der ausgelieferte Pin aus `requirements-ci.txt` (hashgesperrte Quelle)."""
+    pfad = root / REQUIREMENTS_REL
+    try:
+        text = pfad.read_text(encoding="utf-8")
+    except OSError:
+        return None
+    for zeile in text.splitlines():
+        if zeile.startswith("pillow=="):
+            return zeile.split("\\")[0].strip().split("==", 1)[1].strip()
+    return None
+
+
+def vertrag_lesen(root: Path = ROOT) -> dict:
+    """Liest und prüft den Schutzvertrag. Fehler werden als Befund gemeldet."""
+    pfad = root / VERTRAG_REL
+    if not pfad.is_file():
+        raise ValueError(f"{VERTRAG_REL} fehlt – ohne Vertrag kein Schließpfad")
+    try:
+        daten = json.loads(pfad.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise ValueError(f"{VERTRAG_REL} nicht lesbar: {exc.__class__.__name__}") from exc
+    if not isinstance(daten, dict):
+        raise ValueError(f"{VERTRAG_REL} ist kein Objekt")
+    for schluessel in ("schema", "paket", "haertung", "wache", "upstream",
+                       "betroffene_pins", "besitzer", "schliesspfad"):
+        if schluessel not in daten:
+            raise ValueError(f"{VERTRAG_REL}: Pflichtfeld `{schluessel}` fehlt")
+    if daten["schema"] != 1:
+        raise ValueError(f"{VERTRAG_REL}: unbekanntes Schema {daten['schema']}")
+    if daten["paket"] != "pillow":
+        raise ValueError(f"{VERTRAG_REL}: Paket ist {daten['paket']}, erwartet `pillow`")
+    upstream = daten["upstream"]
+    for schluessel in ("pr", "fix_in_freigabe", "quelle"):
+        if schluessel not in upstream:
+            raise ValueError(f"{VERTRAG_REL}: `upstream.{schluessel}` fehlt")
+    if daten["haertung"] != HAERTUNG_REL:
+        raise ValueError(f"{VERTRAG_REL}: `haertung` muss {HAERTUNG_REL} sein")
+    if daten["wache"] != "scripts/pillow_wache.py":
+        raise ValueError(f"{VERTRAG_REL}: `wache` muss scripts/pillow_wache.py sein")
+    if not (root / HAERTUNG_REL).is_file():
+        raise ValueError(f"{HAERTUNG_REL} fehlt – der Vertrag zeigt ins Leere")
+    if not isinstance(daten["betroffene_pins"], list) or not daten["betroffene_pins"]:
+        raise ValueError(f"{VERTRAG_REL}: `betroffene_pins` muss eine Liste sein")
+    return daten
+
+
+def pruefe_vertrag(root: Path, bericht: Bericht) -> tuple[dict | None, str | None]:
+    pin = pin_lesen(root)
+    bericht.pin = pin
+    if pin is None:
+        bericht.funde.append(Befund(
+            REGEL_VERTRAG, REQUIREMENTS_REL, 0,
+            "kein exakter `pillow==<version>`-Pin gefunden – ohne Pin keine Aussage"))
+        return None, pin
+    if _version(pin) is None:
+        bericht.funde.append(Befund(
+            REGEL_VERTRAG, REQUIREMENTS_REL, 0,
+            f"Pin `{pin}` ist keine exakte Version (x.y.z)"))
+        return None, pin
+    try:
+        vertrag = vertrag_lesen(root)
+    except ValueError as exc:
+        bericht.funde.append(Befund(REGEL_VERTRAG, VERTRAG_REL, 0, str(exc)))
+        return None, pin
+    freigabe = vertrag["upstream"]["fix_in_freigabe"]
+    if freigabe is None:
+        if pin not in vertrag["betroffene_pins"]:
+            bericht.funde.append(Befund(
+                REGEL_VERTRAG, VERTRAG_REL, 0,
+                f"Pin {pin} steht nicht in `betroffene_pins` "
+                f"{vertrag['betroffene_pins']} – unbekannte Fassung ist ein Befund"))
+        else:
+            bericht.hinweise.append(
+                f"Pin {pin} ist von Alert Nr. 89 betroffen; der Upstream-Fix "
+                f"(PR {vertrag['upstream']['pr']}) ist in keiner Freigabe. "
+                "Die Härtung trägt, bis der Pin nachgezogen werden kann.")
+        return vertrag, pin
+    freigabe_version = _version(str(freigabe))
+    if freigabe_version is None:
+        bericht.funde.append(Befund(
+            REGEL_VERTRAG, VERTRAG_REL, 0,
+            f"`upstream.fix_in_freigabe` ist keine Version: {freigabe!r}"))
+        return vertrag, pin
+    if _version(pin) < freigabe_version:
+        bericht.funde.append(Befund(
+            REGEL_VERTRAG, REQUIREMENTS_REL, 0,
+            f"Fix ist seit {freigabe} freigegeben, der Pin steht auf {pin} – "
+            "`requirements-ci.in` und `requirements-ci.txt` nachziehen"))
+    else:
+        bericht.hinweise.append(
+            f"Pin {pin} enthält den Upstream-Fix (seit {freigabe}); die Härtung "
+            "bleibt als zweite Ebene, weil sie semantisch identisch ist.")
+    return vertrag, pin
+
+
+# --------------------------------------------------------------------------
+# P4 – Laufzeitbeweis
+# --------------------------------------------------------------------------
+def pruefe_laufzeit(bericht: Bericht, vertrag: dict | None, pin: str | None,
+                    poc_lauf=None) -> None:
+    if poc_lauf is None:  # pragma: no cover – im Test injiziert
+        poc_lauf = haertung.poc_lauf
+    mit = poc_lauf(gehaertet=True)
+    ohne = poc_lauf(gehaertet=False)
+    bericht.laufzeit = {
+        "mit_haertung": {"returncode": mit["returncode"], "signal": mit["signal"]},
+        "ohne_haertung": {"returncode": ohne["returncode"], "signal": ohne["signal"]},
+    }
+    if mit["returncode"] is None:  # Werkzeugfehler (Zeitlimit)
+        bericht.funde.append(Befund(
+            REGEL_LAUFZEIT, HAERTUNG_REL, 0,
+            f"Eichprobe mit Härtung nicht ausführbar: {mit['stderr'][:200]}"))
+        return
+    if mit["returncode"] != 0 or "SICHER" not in mit["stdout"]:
+        bericht.funde.append(Befund(
+            REGEL_LAUFZEIT, HAERTUNG_REL, 0,
+            "die Härtung hält die Eichprobe nicht aus (Alert Nr. 89): "
+            f"rc={mit['returncode']} sig={mit['signal']} "
+            f"{mit['stderr'].strip().splitlines()[-1:] or ''}"))
+        return
+    ohne_signal = ohne["signal"]
+    if ohne_signal is not None:
+        if vertrag is not None and pin not in vertrag["betroffene_pins"]:
+            bericht.funde.append(Befund(
+                REGEL_VERTRAG, VERTRAG_REL, 0,
+                f"die Umgebung ist betroffen (SIG{ohne_signal}), aber Pin {pin} "
+                "steht nicht in `betroffene_pins`"))
+        return
+    # Ohne Härtung sauber: die Umgebung enthält den Upstream-Fix.
+    freigabe = (vertrag or {}).get("upstream", {}).get("fix_in_freigabe")
+    if freigabe is None:
+        bericht.funde.append(Befund(
+            REGEL_VERTRAG, VERTRAG_REL, 0,
+            "die Umgebung ist bereits geheilt (Eichprobe stürzt ohne Härtung "
+            "nicht ab), der Vertrag nennt aber keine Freigabe – "
+            "`upstream.fix_in_freigabe` setzen und den Pin nachziehen"))
+        return
+    if pin is not None and _version(pin) is not None and _version(freigabe) is not None \
+            and _version(pin) < _version(freigabe):
+        bericht.funde.append(Befund(
+            REGEL_VERTRAG, REQUIREMENTS_REL, 0,
+            f"Umgebung und Vertrag nennen den Fix ab {freigabe}, der Pin steht "
+            f"auf {pin} – nachziehen"))
+
+
+# --------------------------------------------------------------------------
+# Gesamtlauf
+# --------------------------------------------------------------------------
+def pruefe_bestand(root: Path = ROOT, poc_lauf=None) -> Bericht:
+    bericht = pruefe_quelle(root)
+    vertrag, pin = pruefe_vertrag(root, bericht)
+    if poc_lauf is None:
+        haertung = _haertungsmodul()
+        bericht.pillow = haertung.pillow_version()
+        if bericht.pillow is None:
+            bericht.funde.append(Befund(
+                REGEL_LAUFZEIT, "requirements-ci.txt", 0,
+                "Pillow ist nicht installiert – die Eichprobe ist nicht "
+                "ausführbar. Ungeprüft ist nicht sauber (Exit 2)."))
+            return bericht
+        poc_lauf = haertung.poc_lauf
+    pruefe_laufzeit(bericht, vertrag, pin, poc_lauf=poc_lauf)
+    return bericht
+
+
+# --------------------------------------------------------------------------
+# Selbsttest
+# --------------------------------------------------------------------------
+_MUSTER_HAERTUNG = (
+    "import sys\n"
+    "if __package__:\n"
+    "    from scripts.pillow_haertung import installiere\n"
+    "else:\n"
+    "    from pillow_haertung import installiere\n"
+    "installiere()\n"
+)
+
+
+def _baum(files: dict[str, str], vertrag: dict | None = None,
+          pin: str | None = "13.0.0") -> Path:
+    import tempfile  # noqa: PLC0415
+
+    verzeichnis = Path(tempfile.mkdtemp(prefix="pillow-wache-"))
+    modul = verzeichnis / "scripts"
+    modul.mkdir(parents=True, exist_ok=True)
+    (modul / "pillow_haertung.py").write_text(
+        "def installiere():\n    return True\n\n"
+        "def poc_lauf(gehaertet):\n    return {'returncode': 0, 'signal': None,"
+        " 'stdout': 'SICHER', 'stderr': '', 'gehaertet': gehaertet}\n",
+        encoding="utf-8")
+    (modul / "pillow_wache.py").write_text("# Wache\n", encoding="utf-8")
+    for name, inhalt in files.items():
+        ziel = verzeichnis / name
+        ziel.parent.mkdir(parents=True, exist_ok=True)
+        ziel.write_text(inhalt, encoding="utf-8")
+    if pin is not None:
+        (verzeichnis / REQUIREMENTS_REL).write_text(
+            f"pillow=={pin} \\\n    --hash=sha256:{'0' * 64}\n", encoding="utf-8")
+    if vertrag is not None:
+        (verzeichnis / "data").mkdir(parents=True, exist_ok=True)
+        (verzeichnis / VERTRAG_REL).write_text(
+            json.dumps(vertrag, ensure_ascii=False), encoding="utf-8")
+    return verzeichnis
+
+
+def _standard_vertrag(**aenderungen) -> dict:
+    daten = {
+        "schema": 1,
+        "paket": "pillow",
+        "haertung": HAERTUNG_REL,
+        "wache": "scripts/pillow_wache.py",
+        "upstream": {"pr": 10641, "fix_in_freigabe": None,
+                     "quelle": "https://github.com/python-pillow/Pillow/pull/10641"},
+        "betroffene_pins": ["13.0.0"],
+        "besitzer": "frank-hartung",
+        "schliesspfad": "Pin nachziehen, sobald eine Freigabe den Fix enthält.",
+    }
+    daten.update(aenderungen)
+    return daten
+
+
+def selbsttest() -> int:
+    import shutil  # noqa: PLC0415
+
+    ok = 0
+    fehler: list[str] = []
+    baeume: list[Path] = []
+
+    def pruefe(name: str, bedingung: bool, detail: str = "") -> None:
+        nonlocal ok
+        if bedingung:
+            ok += 1
+        else:
+            fehler.append(f"{name}{': ' + detail if detail else ''}")
+
+    def baue(**kwargs) -> Path:
+        pfad = _baum(**kwargs)
+        baeume.append(pfad)
+        return pfad
+
+    try:
+        sauber = baue(files={"scripts/bild.py": _MUSTER_HAERTUNG + "from PIL import Image\n"},
+                      vertrag=_standard_vertrag())
+        bericht = pruefe_quelle(sauber)
+        pruefe("G1 sauberes Modul bleibt grün", not bericht.funde, str(bericht.funde))
+
+        ohne = baue(files={"scripts/bild.py": "from PIL import Image\n"},
+                    vertrag=_standard_vertrag())
+        pruefe("P1 fehlende Härtung wird erkannt",
+               any(f.regel == REGEL_HAERTUNG for f in pruefe_quelle(ohne).funde))
+
+        reihenfolge = baue(files={"scripts/bild.py":
+                                  "from PIL import Image\n" + _MUSTER_HAERTUNG},
+                           vertrag=_standard_vertrag())
+        pruefe("P2 Reihenfolge (PIL vor Härtung) wird erkannt",
+               any("Reihenfolge" in f.text or "bevor die Härtung" in f.text
+                   for f in pruefe_quelle(reihenfolge).funde))
+
+        import_ohne_aufruf = baue(files={"scripts/bild.py":
+                                         "from pillow_haertung import installiere\n"
+                                         "from PIL import Image\n"},
+                                 vertrag=_standard_vertrag())
+        pruefe("P3 importierte, aber nie installierte Härtung wird erkannt",
+               any("ruft `installiere()`" in f.text
+                   for f in pruefe_quelle(import_ohne_aufruf).funde))
+
+        c_engine = baue(files={"scripts/bild.py":
+                               "import PIL\nfrom PIL import _imagingmath\n"},
+                        vertrag=_standard_vertrag())
+        pruefe("P4 direkter _imagingmath-Zugriff wird erkannt",
+               any(f.regel == REGEL_C_ENGINE for f in pruefe_quelle(c_engine).funde))
+
+        kaputt = baue(files={"scripts/bild.py": "def halb(:\n    pass\n"},
+                      vertrag=_standard_vertrag())
+        pruefe("P5 nicht parsebarer Quelltext ist fail-closed",
+               any(f.regel == REGEL_SYNTAX for f in pruefe_quelle(kaputt).funde))
+
+        wache_und_haertung = baue(
+            files={"scripts/pillow_wache.py": "from PIL import Image\n"},
+            vertrag=_standard_vertrag())
+        pruefe("G2 die beiden Heilungswerkzeuge sind von P2 ausgenommen",
+               not pruefe_quelle(wache_und_haertung).funde)
+
+        # --- Vertrag und Pin ---------------------------------------------
+        bericht = Bericht()
+        pruefe_vertrag(baue(files={"scripts/bild.py": _MUSTER_HAERTUNG},
+                            vertrag=_standard_vertrag()), bericht)
+        pruefe("G3 Vertrag + betroffener Pin bleibt grün", not bericht.funde,
+               str(bericht.funde))
+
+        bericht = Bericht()
+        pruefe_vertrag(baue(files={"scripts/bild.py": _MUSTER_HAERTUNG},
+                            vertrag=_standard_vertrag(betroffene_pins=["12.9.0"])), bericht)
+        pruefe("P6 unbekannter Pin ohne Freigabe ist ein Befund",
+               any("betroffene_pins" in f.text for f in bericht.funde), str(bericht.funde))
+
+        bericht = Bericht()
+        pruefe_vertrag(baue(files={"scripts/bild.py": _MUSTER_HAERTUNG},
+                            vertrag=_standard_vertrag(), pin=None), bericht)
+        pruefe("P7 fehlender Pin ist ein Befund",
+               any("kein exakter" in f.text for f in bericht.funde), str(bericht.funde))
+
+        bericht = Bericht()
+        pruefe_vertrag(baue(files={"scripts/bild.py": _MUSTER_HAERTUNG},
+                            vertrag=None), bericht)
+        pruefe("P8 fehlender Vertrag ist ein Befund",
+               any("fehlt" in f.text for f in bericht.funde), str(bericht.funde))
+
+        bericht = Bericht()
+        pruefe_vertrag(baue(files={"scripts/bild.py": _MUSTER_HAERTUNG},
+                            vertrag=_standard_vertrag(
+                                upstream={"pr": 10641, "fix_in_freigabe": "13.1.0",
+                                          "quelle": "x"})), bericht)
+        pruefe("P9 Fix freigegeben, Pin zu alt → Befund",
+               any("nachziehen" in f.text for f in bericht.funde), str(bericht.funde))
+
+        bericht = Bericht()
+        pruefe_vertrag(baue(files={"scripts/bild.py": _MUSTER_HAERTUNG},
+                            vertrag=_standard_vertrag(
+                                upstream={"pr": 10641, "fix_in_freigabe": "13.0.0",
+                                          "quelle": "x"})), bericht)
+        pruefe("G4 Pin auf/über der Fix-Freigabe bleibt grün", not bericht.funde,
+               str(bericht.funde))
+
+        # --- Laufzeit (injizierte Messungen) ------------------------------
+        def lauf(mit_signal: int | None):
+            def _lauf(gehaertet: bool) -> dict:
+                return {
+                    "gehaertet": gehaertet,
+                    "returncode": 0 if gehaertet else (
+                        None if mit_signal is None else -mit_signal),
+                    "signal": None if gehaertet else mit_signal,
+                    "stdout": "SICHER" if gehaertet else "",
+                    "stderr": "",
+                }
+            return _lauf
+
+        bericht = Bericht()
+        pruefe_laufzeit(bericht, _standard_vertrag(), "13.0.0", poc_lauf=lauf(8))
+        pruefe("G5 betroffene Umgebung + Härtung + Vertrag bleibt grün",
+               not bericht.funde, str(bericht.funde))
+
+        def haertung_kaputt(gehaertet: bool) -> dict:
+            if gehaertet:
+                return {"gehaertet": True, "returncode": 1, "signal": None,
+                        "stdout": "", "stderr": "TypeError: API-Form"}
+            return {"gehaertet": False, "returncode": -8, "signal": 8,
+                    "stdout": "", "stderr": ""}
+
+        bericht = Bericht()
+        pruefe_laufzeit(bericht, _standard_vertrag(), "13.0.0",
+                        poc_lauf=haertung_kaputt)
+        pruefe("P10 eine wirkungslose Härtung ist ein Befund",
+               any(f.regel == REGEL_LAUFZEIT for f in bericht.funde), str(bericht.funde))
+
+        bericht = Bericht()
+        pruefe_laufzeit(bericht, _standard_vertrag(betroffene_pins=["12.9.0"]),
+                        "13.0.0", poc_lauf=lauf(8))
+        pruefe("P10b betroffene Umgebung außerhalb des Vertrags ist ein Befund",
+               any("betroffene_pins" in f.text for f in bericht.funde), str(bericht.funde))
+
+        bericht = Bericht()
+        vertrag_alt = _standard_vertrag()
+        pruefe_laufzeit(bericht, vertrag_alt, "13.0.0", poc_lauf=lauf(None))
+        pruefe("P11 geheilt ohne Vertragsfreigabe ist ein Befund",
+               any("bereits geheilt" in f.text for f in bericht.funde), str(bericht.funde))
+
+        bericht = Bericht()
+        pruefe_laufzeit(bericht, _standard_vertrag(
+            upstream={"pr": 10641, "fix_in_freigabe": "13.1.0", "quelle": "x"}),
+            "13.0.0", poc_lauf=lauf(None))
+        pruefe("P12 geheilt, aber Pin unter der Fix-Freigabe ist ein Befund",
+               any("nachziehen" in f.text for f in bericht.funde), str(bericht.funde))
+
+        bericht = Bericht()
+        pruefe_laufzeit(bericht, _standard_vertrag(), "13.0.0",
+                        poc_lauf=lambda gehaertet: {
+                            "gehaertet": gehaertet, "returncode": None if gehaertet else -8,
+                            "signal": None if gehaertet else 8,
+                            "stdout": "", "stderr": "Zeitlimit"})
+        pruefe("P13 nicht ausführbare Eichprobe ist ein Befund",
+               any("nicht ausführbar" in f.text for f in bericht.funde), str(bericht.funde))
+
+        # --- Bestand ------------------------------------------------------
+        # Ist Pillow nicht installiert, kann der Bestand nicht bewertet
+        # werden – dann muss die Wache das SAGEN (Exit 2), nicht schweigen.
+        # So bleibt dieser Selbsttest auch im Qualitäts-Gate lauffähig, das
+        # die Abhängigkeiten nur nach bestem Bemühen installiert.
+        echt = pruefe_bestand(ROOT)
+        if _haertungsmodul().pillow_version() is None:
+            pruefe("G6 ohne Pillow ist die Wache fail-closed",
+                   any("nicht installiert" in f.text for f in echt.funde),
+                   " | ".join(f.kurz() for f in echt.funde)[:300])
+        else:
+            pruefe("G6 der echte Bestand ist grün", not echt.funde,
+                   " | ".join(f.kurz() for f in echt.funde)[:300])
+            pruefe("G7 der Bestand hat einen Pin gelesen", echt.pin == pin_lesen(ROOT),
+                   f"{echt.pin} vs {pin_lesen(ROOT)}")
+    finally:
+        for pfad in baeume:
+            shutil.rmtree(pfad, ignore_errors=True)
+
+    if fehler:
+        print(f"🛑 PILLOW-WACHE SELBSTTEST: {len(fehler)} von {ok + len(fehler)} Fällen rot")
+        for name in fehler:
+            print(f"   ✗ {name}")
+        return 2
+    print(f"✅ PILLOW-WACHE SELBSTTEST: {ok} Fälle grün")
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(
+        description="Wache gegen die ImageMath-Falle aus Code-Scanning-Alert Nr. 89.")
+    parser.add_argument("--selftest", action="store_true", help="Schärfe- und Gegenproben")
+    parser.add_argument("--json", action="store_true", help="Bericht als JSON")
+    parser.add_argument("--root", type=Path, default=ROOT, help="zu prüfendes Verzeichnis")
+    args = parser.parse_args(argv)
+
+    if args.selftest:
+        return selbsttest()
+
+    root = args.root.resolve()
+    if not root.is_dir():
+        print(f"🛑 Kein Verzeichnis: {root}")
+        return 2
+    try:
+        bericht = pruefe_bestand(root)
+    except Exception as exc:  # noqa: BLE001 – Werkzeugfehler ist eine Störung
+        print(f"🛑 PILLOW-WACHE: Werkzeugfehler – {exc.__class__.__name__}: {exc}")
+        return 2
+    if bericht.geprueft < 10:
+        print(f"🛑 Dateiauswahl zu klein ({bericht.geprueft}) – ein leerer Baum "
+              "ist kein grüner Baum.")
+        return 2
+    stoerung = any(f.regel == REGEL_LAUFZEIT and "nicht installiert" in f.text
+                   for f in bericht.funde)
+    if args.json:
+        print(json.dumps(bericht.json(), ensure_ascii=False, indent=2))
+    else:
+        for hinweis in bericht.hinweise:
+            print(f"   · {hinweis}")
+        if bericht.funde:
+            print(f"🛑 PILLOW-WACHE: {len(bericht.funde)} Fund(e) in "
+                  f"{bericht.geprueft} Python-Dateien (Pin {bericht.pin}, "
+                  f"Pillow {bericht.pillow})")
+            for fund in bericht.funde:
+                print(f"   ✗ {fund.kurz()}")
+                print(f"::error file={fund.pfad},line={fund.zeile},"
+                      f"title={fund.regel}::{fund.text}")
+        else:
+            print(f"✅ PILLOW-WACHE: {bericht.geprueft} Python-Dateien, 0 Funde "
+                  f"(Pin {bericht.pin}, Pillow {bericht.pillow})")
+    if stoerung:
+        return 2
+    return 1 if bericht.funde else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

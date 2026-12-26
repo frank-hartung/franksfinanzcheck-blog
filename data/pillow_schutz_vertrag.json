@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "fall": "PILLOW-IMAGEMATH-FPE",
+  "titel": "Pillow: ImageMath integer division and modulo can trigger a hardware exception (Code-Scanning-Alert Nr. 89)",
+  "paket": "pillow",
+  "vertrag_von": "2026-12-26",
+  "betroffene_pins": [
+    "13.0.0"
+  ],
+  "upstream": {
+    "pr": 10641,
+    "titel": "Avoid overflow in ImageMath I mode division and modulo by -1",
+    "fix_commits": [
+      "f1d7ae1750 (27.11.2026, PR #10641)",
+      "02b2e37ff9 (23.12.2026, neg/abs von INT32_MIN)",
+      "4cb7ea2536 (23.12.2026, Schiebeweite >= 32)",
+      "5771a9676e (23.12.2026, negative Schiebeweite)",
+      "3c2bd45f61 (23.12.2026, add/sub/mul mit Bereichsprüfung)",
+      "adca491ca5 (23.12.2026, Operationen ohne ungenutzten Typ)"
+    ],
+    "fix_in_freigabe": null,
+    "fix_in_freigabe_grund": "13.0.0 ist am 26.12.2026 die neueste PyPI-Freigabe; der Fix existiert nur auf `main`. Sobald eine Freigabe die Commits enthaelt, hier die Version eintragen - die Wache (P3) verlangt dann den Pin-Wechsel.",
+    "quelle": "https://github.com/python-pillow/Pillow/pull/10641"
+  },
+  "haertung": "scripts/pillow_haertung.py",
+  "wache": "scripts/pillow_wache.py",
+  "gefahrenklasse": {
+    "signal": "SIGFPE (Exit 136)",
+    "fundstelle": "src/_imagingmath.c:126 (mod_I) / :247 (_binop)",
+    "ausloeser": "Modus-I-Bild, z. B. aus einer TIFF-Datei: INT32_MIN als Dividend, -1 als Divisor",
+    "wirkung": "Prozessabbruch ohne Python-Traceback, Core-Dump mit Speicherabbild des Laufs"
+  },
+  "besitzer": "frank-hartung",
+  "schliesspfad": "1. Solange keine Freigabe den Fix enthaelt: Haertung in jedem Pillow-Nutzer installieren (P2) und die Eichprobe in Kindprozessen beweisen (P4). 2. Sobald eine Freigabe erscheint: `upstream.fix_in_freigabe` setzen, `requirements-ci.in` und `requirements-ci.txt` auf diese Fassung ziehen, Wache erneut laufen lassen (P3 verlangt den Wechsel). 3. Haertung bleibt als zweite Ebene stehen; sie liefert exakt die Semantik des Upstream-Fixes.",
+  "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md"
+}

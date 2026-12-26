@@ -142,6 +142,17 @@ GUARDS = [# ReDoS-Rückfallsperre (26.10.2026, Code-Scanning-Alert Nr. 87):
           # Eine Wache, die niemand verlangt, führt irgendwann niemand aus –
           # deshalb steht ihr Selbsttest im vertraglichen Minimum (C6).
           "redos_guard.py",
+          # Pillow-Härtung und ihre Wache (26.12.2026, Code-Scanning-Alert
+          # Nr. 89): `ImageMath` teilt auf Modus-I-Bildern in C; `INT32_MIN
+          # / -1` löst eine Hardware-Ausnahme aus, die den Prozess samt
+          # Core-Dump tötet. Der Upstream-Fix liegt nur auf Pillows `main`,
+          # 13.0.0 ist die neueste Freigabe – es gibt keinen Pin zum
+          # Ausweichen. Die Härtung repariert die Semantik im Prozess, die
+          # Wache prüft Härtung, Pin, Vertrag und Eichprobe. Wer sie
+          # abschaltet, nimmt dem Bildpfad seinen einzigen Schutz; deshalb
+          # gehören beide Selbsttests ins vertragliche Minimum (C6).
+          "pillow_haertung.py",
+          "pillow_wache.py",
           # GitHub-Environment-Gate (WF-E813/#815, 29.10.2026): Ein vorhandenes
           # `environment:` ist kein Schutz, wenn GitHub es ohne Reviewer und
           # Branch-Policy automatisch angelegt hat. Dieser read-only-Prüfer

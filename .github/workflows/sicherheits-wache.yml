@@ -139,6 +139,14 @@ on:
       - ".github/workflows/poppy-werkbank.yml"
       - "requirements*.txt"
       - "requirements-ci.in"
+      # Pillow-Härtung (26.12.2026, Code-Scanning-Alert Nr. 89): Ändert sich
+      # Härtung, Wache, Vertrag oder Vertragstest, muss dieser Lauf die
+      # Eichprobe und den Pin erneut messen – sonst wäre die Heilung eine
+      # Aussage ohne Wächter.
+      - "scripts/pillow_haertung.py"
+      - "scripts/pillow_wache.py"
+      - "scripts/tests/test_pillow_sicherheit.py"
+      - "data/pillow_schutz_vertrag.json"
       # WF-E813 / #972 (01.11.2026): Die zuvor AD HOC installierten Pakete
       # stehen jetzt in eigenen Manifesten. Ändert sich dort eine Version,
       # muss dieser Lauf die Pins (A1), die Quelle und den Audit prüfen –
@@ -242,6 +250,14 @@ on:
       - ".github/workflows/poppy-werkbank.yml"
       - "requirements*.txt"
       - "requirements-ci.in"
+      # Pillow-Härtung (26.12.2026, Code-Scanning-Alert Nr. 89): Ändert sich
+      # Härtung, Wache, Vertrag oder Vertragstest, muss dieser Lauf die
+      # Eichprobe und den Pin erneut messen – sonst wäre die Heilung eine
+      # Aussage ohne Wächter.
+      - "scripts/pillow_haertung.py"
+      - "scripts/pillow_wache.py"
+      - "scripts/tests/test_pillow_sicherheit.py"
+      - "data/pillow_schutz_vertrag.json"
       # WF-E813 / #972 (01.11.2026): Die zuvor AD HOC installierten Pakete
       # stehen jetzt in eigenen Manifesten. Ändert sich dort eine Version,
       # muss dieser Lauf die Pins (A1), die Quelle und den Audit prüfen –
@@ -404,6 +420,64 @@ jobs:
             sed -n '1,60p' abhaengigkeiten.md 2>/dev/null || true
           } >> "$GITHUB_STEP_SUMMARY"
           exit "$code"
+
+  pillow:
+    name: Pillow-Härtung (ImageMath-FPE, Alert Nr. 89)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      # WARUM DIESER JOB (26.12.2026): Pillow 13.0.0 – der ausgelieferte Pin –
+      # tötet den Prozess mit SIGFPE, sobald ImageMath auf einem Modus-I-Bild
+      # INT32_MIN durch -1 teilt oder modulo -1 rechnet. Der Upstream-Fix
+      # (python-pillow/Pillow#10641) liegt nur auf `main`, es gibt keine
+      # geheilte Freigabe. `scripts/pillow_haertung.py` repariert die Semantik
+      # im Prozess; dieser Job beweist bei jedem Push, dass die Härtung wirkt,
+      # dass der Pin im Vertrag steht und dass die Eichprobe ohne Härtung
+      # weiterhin abstürzt (sonst wäre der Vertrag veraltet).
+      - name: Repository auschecken
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Python bereitstellen
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten hashgesperrt installieren
+        # Kein Ad-hoc-pip (A7): derselbe Lock wie in allen anderen Läufen.
+        run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r requirements-ci.txt
+
+      - name: Eigenprüfung (Sabotage- und Gegenproben)
+        run: |
+          set -euo pipefail
+          python3 scripts/pillow_haertung.py --selftest
+          python3 scripts/pillow_wache.py --selftest
+
+      - name: Bestand – Härtung, Pin, Vertrag, Eichprobe
+        # Exit 1 = Befund · Exit 2 = Störung (Pillow fehlt, Eichprobe nicht
+        # ausführbar). Beides blockiert: ungeprüft ist nicht sauber (C34).
+        run: |
+          set -uo pipefail
+          code=0
+          python3 scripts/pillow_wache.py --json > pillow-wache.json || code=$?
+          if [ "$code" -eq 1 ]; then
+            echo "::error title=Pillow-Härtung::Fund – siehe Annotationen und pillow-wache.json."
+          elif [ "$code" -eq 2 ]; then
+            echo "::error title=Pillow-Härtung gestört::Die Eichprobe ist nicht messbar – ungeprüft gilt nicht als sauber."
+          fi
+          {
+            echo "## Pillow-Härtung (Alert Nr. 89)"
+            echo ""
+            echo '```json'
+            sed -n '1,40p' pillow-wache.json 2>/dev/null || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$code"
+
+      - name: Vertragstests der Härtung
+        run: python3 -m unittest scripts.tests.test_pillow_sicherheit -v
 
   live:
     name: Live-Messung (täglich und auf Zuruf)

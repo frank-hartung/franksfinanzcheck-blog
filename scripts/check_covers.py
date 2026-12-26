@@ -19,6 +19,16 @@ Modi:
 
 Exit: 0 = alles ok · 1 = Probleme (Workflow kann alerten)
 """
+
+# Härtung gegen die ImageMath-Falle (Code-Scanning-Alert Nr. 89): Division und
+# Modulo auf Modus-I-Bildern lösen in Pillow 13.0.0 ein SIGFPE aus. Die Härtung
+# liefert die Semantik des Upstream-Fixes – vor dem ersten Pillow-Zugriff.
+if __package__:
+    from scripts.pillow_haertung import installiere
+else:
+    from pillow_haertung import installiere
+installiere()
+
 import os
 import re
 import sys
