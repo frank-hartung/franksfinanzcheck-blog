@@ -64,6 +64,27 @@ class HeilungTest(unittest.TestCase):
         neu, _ = heiler.heilen(BEISPIEL, ERSATZ)
         self.assertEqual(neu.count("Sparen im Herbst heißt"), 1)
 
+    def test_position_davor_haelt_das_keyword_im_einstieg(self):
+        """F3 der SEO-Parität: In drei Artikeln trug der Stempel das
+        Primär-Keyword im ersten Absatz. Fällt er weg, ohne dass der Ersatz
+        davor steht, sperrt die Parität den Merge (26.12.2026 gemessen)."""
+        neu, _ = heiler.heilen(BEISPIEL, ERSATZ, position="davor")
+        absaetze = [z for z in neu.split("\n\n") if z.strip()]
+        i_satz = next(i for i, z in enumerate(absaetze)
+                      if z.startswith("Sparen im Herbst heißt"))
+        i_text = next(i for i, z in enumerate(absaetze)
+                      if z.startswith("Wenn die Heizperiode beginnt"))
+        self.assertEqual(i_text - 1, i_satz)
+
+    def test_position_danach_ist_der_standard(self):
+        neu, _ = heiler.heilen(BEISPIEL, ERSATZ)
+        absaetze = [z for z in neu.split("\n\n") if z.strip()]
+        i_satz = next(i for i, z in enumerate(absaetze)
+                      if z.startswith("Sparen im Herbst heißt"))
+        i_text = next(i for i, z in enumerate(absaetze)
+                      if z.startswith("Wenn die Heizperiode beginnt"))
+        self.assertEqual(i_text + 1, i_satz)
+
     def test_idempotent(self):
         einmal, _ = heiler.heilen(BEISPIEL, ERSATZ)
         zweimal, massnahmen = heiler.heilen(einmal, ERSATZ)

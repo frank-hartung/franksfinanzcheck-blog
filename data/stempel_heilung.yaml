@@ -34,6 +34,15 @@
 #     ≥ keyword_optimizer.DENSITY_MIN, keine zwei Leerzeilen hintereinander.
 #
 # Einträge: slug (Verzeichnisname unter content/posts) → satz
+# Artikel, deren erster Absatz das Primär-Keyword tragen MUSS (SEO-Parität
+# F3, P2-Sperre). Dort steht der Katalogsatz VOR dem geheilten Absatz: Der
+# Stempel trug das Keyword im Einstieg, nach dem Entfernen fehlte es – die
+# Parität hat genau das an drei Artikeln angemahnt (26.12.2026).
+oben:
+  - 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause
+  - 2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug
+  - 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+
 eintraege:
   2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden: >-
     Wer die Gasrechnung senken will, sollte den Abschlag mit dem tatsächlich abgelesenen Verbrauch vergleichen, statt sich auf die Prognose des Versorgers zu verlassen.

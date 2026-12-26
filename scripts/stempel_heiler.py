@@ -82,6 +82,12 @@ STEMPEL_A = re.compile(
 STEMPEL_B = ("Darum geht es hier konkret:", "Genau das ist der Hebel:")
 
 
+def katalog_oben(pfad: Path = KATALOG) -> set[str]:
+    """Slugs, deren Katalogsatz VOR den geheilten Absatz gehört (F3)."""
+    daten = yaml.safe_load(pfad.read_text(encoding="utf-8")) or {}
+    return {str(s) for s in (daten.get("oben") or [])}
+
+
 def katalog_lesen(pfad: Path = KATALOG) -> dict[str, str]:
     """slug → Ersatzsatz. Fehlt die Datei, ist das ein Werkzeugfehler."""
     if not pfad.exists():
@@ -140,7 +146,7 @@ def stempel_finden(text: str) -> list[str]:
     return funde
 
 
-def heilen(text: str, satz: str) -> tuple[str, list[str]]:
+def heilen(text: str, satz: str, position: str = "danach") -> tuple[str, list[str]]:
     """Heilt einen Artikel. Rückgabe: (neuer Text, Maßnahmen)."""
     fm, body = frontmatter(text)
     zeilen = body.split("\n")
@@ -152,13 +158,21 @@ def heilen(text: str, satz: str) -> tuple[str, list[str]]:
         treffer = STEMPEL_A.match(zeile)
         if treffer:
             rest = treffer.group("rest")
-            neu.append(rest)
             massnahmen.append(f"Stempel A entfernt ({treffer.group('kopf').strip()[:40]!r})")
             if not satz_gesetzt:
-                # Der echte Satz hält das Keyword im Text: eigener Absatz
-                # direkt hinter dem geheilten Absatz.
-                neu.extend(["", satz])
+                # Der echte Satz hält das Keyword im Text. Normalerweise als
+                # eigener Absatz HINTER dem geheilten (der Stempel stand am
+                # Absatzanfang, der Absatz bleibt der Einstieg). Steht der
+                # Stempel aber in einem Artikel, dessen erster Absatz das
+                # Primär-Keyword tragen MUSS (F3 der SEO-Parität), kommt der
+                # Satz DAVOR – sonst fällt das Keyword aus dem Einstieg.
+                if position == "davor":
+                    neu.extend([satz, "", rest])
+                else:
+                    neu.extend([rest, "", satz])
                 satz_gesetzt = True
+                continue
+            neu.append(rest)
             continue
         if any(zeile.strip().startswith(p) for p in STEMPEL_B):
             if not satz_gesetzt:
@@ -213,7 +227,8 @@ def pruefen(root: Path = ROOT, stempel_als_befund: bool = True) -> list[str]:
             if nk not in satz_norm and kern not in satz_norm:
                 befunde.append(f"{slug}: Katalogsatz trägt weder Haupt-Keyword "
                                f"{kw!r} noch dessen Kernwort {kern!r}")
-        neu, _ = heilen(text, katalog[slug])
+        neu, _ = heilen(text, katalog[slug],
+                        "davor" if slug in katalog_oben() else "danach")
         fm_neu, body_neu = frontmatter(neu)
         if stempel_finden(neu):
             befunde.append(f"{slug}: nach der Heilung steht noch ein Stempel")
@@ -238,7 +253,8 @@ def heilen_alle(root: Path = ROOT, schreiben: bool = True) -> int:
         if slug not in katalog:
             print(f"⏭  {slug}: kein Katalogsatz – übersprungen (Befund oben)")
             continue
-        neu, massnahmen = heilen(text, katalog[slug])
+        neu, massnahmen = heilen(text, katalog[slug],
+                                 "davor" if slug in katalog_oben() else "danach")
         if neu == text:
             continue
         if schreiben:
