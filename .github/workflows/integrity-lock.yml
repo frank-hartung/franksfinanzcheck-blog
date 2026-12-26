@@ -137,7 +137,34 @@ jobs:
       # Schritt bleibt die Frage „merkt der Prüfer das noch?" eine Behauptung.
       # 66 Tests, offline, ohne Netzzugriff, ohne Schreibzugriff auf den Baum.
       - name: Siegel-Verträge (Regressionstests des Prüfers selbst)
-        run: python3 -m unittest scripts.tests.test_integrity_guard scripts.tests.test_json_einfassung_wache scripts.tests.test_git_sync
+        # WARUM HIER EIN LOG-DOLMETSCHER STEHT (26.12.2026)
+        # ------------------------------------------------
+        # Der Job `Integritäts-Siegel` fiel am 26.12. auf diesem Schritt rot
+        # aus, und die drei Annotationen nannten nur „Process completed with
+        # exit code 1" plus zwei ::error-Zeilen, die json_einfassung_wache in
+        # seinen EIGENEN Negativproben absichtlich schreibt. Die eigentliche
+        # Fehlzeile war damit unsichtbar: `gh run view --log` lieferte bei
+        # diesem Lauf nur „EOF" (Blob-Endpunkt), und die Schritt-Logs sind
+        # über die API nicht abrufbar. Ein roter Check, dessen Ursache man
+        # nicht lesen kann, ist ein Betriebsrisiko – deshalb übersetzt der
+        # Schritt seine Ausgabe bei Rot in Annotationen (max. 40 Zeilen).
+        run: |
+          set +e
+          python3 -m unittest scripts.tests.test_integrity_guard \
+            scripts.tests.test_json_einfassung_wache \
+            scripts.tests.test_git_sync > /tmp/siegel.log 2>&1
+          rc=$?
+          if [ "$rc" -ne 0 ]; then
+            echo "::error title=Siegel-Verträge::Exit $rc – Auszug siehe folgende Annotationen"
+            grep -E "^(FAIL|ERROR):|^AssertionError|^Ran |^FAILED" /tmp/siegel.log \
+              | head -20 | while IFS= read -r zeile; do
+                echo "::error title=Siegel-Befund::$zeile"
+              done
+            tail -20 /tmp/siegel.log | while IFS= read -r zeile; do
+              [ -n "$zeile" ] && echo "::error title=Siegel-Log::$zeile"
+            done
+          fi
+          exit "$rc"
 
       # Dauerhafte Antwort auf #571 und #1014: Dependabot hebt Action-Pins an,
       # trifft aber nicht immer jede Fundstelle. Seit der SHA-Pflicht prüft
