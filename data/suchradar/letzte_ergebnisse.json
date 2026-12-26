@@ -1,5 +1,5 @@
 {
- "zeitstempel": "2026-12-25T14:46:52.566446+02:00",
+ "zeitstempel": "2026-12-26T14:04:19.674918+02:00",
  "eigene_domaene": "franksfinanzcheck.de",
  "anfragen_geplant": 25,
  "zaehlung": {
@@ -8,15 +8,15 @@
   "fehler": 3,
   "uebersprungen": 0
  },
- "treffer_gesamt": 175,
+ "treffer_gesamt": 182,
  "treffer_organisch": 0,
  "datenqualitaet": {
   "anfragen_erfolgreich": 22,
   "anfragen_organisch": 0,
   "anfragen_rueckfall": 22,
-  "treffer_gesamt": 175,
+  "treffer_gesamt": 182,
   "treffer_organisch": 0,
-  "treffer_rueckfall": 175,
+  "treffer_rueckfall": 182,
   "rueckfall_anteil": 1.0,
   "anbieter": {
    "wikipedia": 22
@@ -179,6 +179,16 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Festgeld",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
@@ -190,16 +200,6 @@
   },
   {
    "anfrage": "FranksFinanzcheck",
-   "eigener_rang": 0,
-   "vorher": 1,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Haushaltsbudget Rechner",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,

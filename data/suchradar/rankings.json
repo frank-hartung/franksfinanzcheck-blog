@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T14:46:52.566446+02:00",
+ "stand": "2026-12-26T14:04:19.674918+02:00",
  "rankings": [
   {
    "anfrage": "DSL Anbieter Vergleich",
@@ -142,6 +142,16 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Festgeld",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
@@ -153,16 +163,6 @@
   },
   {
    "anfrage": "FranksFinanzcheck",
-   "eigener_rang": 0,
-   "vorher": 1,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Haushaltsbudget Rechner",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
