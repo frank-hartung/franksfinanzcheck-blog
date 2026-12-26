@@ -51,6 +51,33 @@ viele Bot-Dateien (Recherche-Briefs aus RSS/Web, Social-Kommentare,
    Commit an solchen Parsern: `npm run test:redos`. Wahrheitsort:
    `CODE-SCANNING-ALERT-87-REDAUERHEILUNG-HIGHEND-2026-10-26.md`.
 
+## Verhaltensprinzipien für Agenten (immer gültig)
+
+Quer über jeden Auftrag – inspiriert von Karpathy-inspirierten Leitlinien
+(multica-ai/andrej-karpathy-skills). Sie ergänzen den `ponytail`-Skill,
+der das *Wie* des Codierens regelt: diese Punkte sichern das *Vorher*
+(Denken) und das *Danach* (Verifizieren).
+
+1. **Vor dem Coden denken.** Nicht annehmen, Unsicherheit nicht verstecken,
+   Tradeoffs zeigen.
+   - Annahmen explizit benennen. Bei Zweifel nachfragen, statt zu raten.
+   - Mehrdeutigkeit sichtbar machen: Alternativen aufzeigen, nicht still
+     eine wählen.
+   - Push back, wenn ein einfacherer Weg existiert – auch gegen den Auftrag.
+   - Bei Verwirrung stoppen und benennen, was unklar ist.
+2. **Einfachheit & chirurgische Änderungen.** Entspricht dem Skill
+   `ponytail` (immer voll aktiv): kleinste vollständige Änderung, nichts
+   Spekulatives. Zusätzlich: nur anfassen, was der Auftrag verlangt;
+   angrenzenden Code, Kommentare oder Formatierung nicht „verbessern";
+   tote Vorerbschaft nur melden, nicht löschen.
+3. **Zielführende Ausführung.** Erfolgskriterium vor der Umsetzung fassen,
+   dann Schleife bis verifiziert.
+   - Imperativ → verifizierbares Ziel: „Tests für ungültige Eingaben
+     schreiben, dann grün" statt „validieren".
+   - Abschluss erst nach dem Mindestpaket unten: `hugo`, `npm run seo:check`,
+     `skript_syntax_wache.py`, die zuständige Wache `--selftest`,
+     `skills_vertrag.py`. Ein „fertig" ohne diese Checks ist ein Befund.
+
 ## Verhalten beim UI-/Design-Arbeiten (PFLICHT)
 
 1. **Skills nutzen** – installiert in `.claude/skills/`:
