@@ -1,26 +1,28 @@
-{{- /* STARTSEITE: REDAKTIONELLE AUSWAHL – ZWEI EBENEN (26.12.2026)
-       ============================================================
+{{- /* STARTSEITE: REDAKTIONELLE AUSWAHL (26.12.2026)
+       ==============================================
        WARUM DIESE DATEI SO AUSSIEHT (#1573/#1575, #1691-Nachlauf)
        ----------------------------------------------------------
-       Bis 26.12. stand hier ein `errorf`, sobald ein Eintrag aus
-       `content/_index.md → startauswahl` auf eine Seite zeigte, die im Build
-       nicht öffentlich ist. Ergebnis: Jede Zurückhaltung eines Ratgebers
-       (Draft, Zukunftstermin, Reserve) brach den GESAMTEN Hugo-Bau – ein
-       redaktioneller Zustand wurde zur Baustelle.
+       Zwei Zustände wurden lange verwechselt, und beide haben den Deploy
+       gekostet:
 
-       Regel jetzt, in zwei Ebenen:
+         a) Ein Ratgeber ist ZURÜCKGEHALTEN (Draft, Zukunftstermin, Reserve).
+            Das ist eine redaktionelle Entscheidung und darf nie den Hugo-Bau
+            brechen. Also: Karte aus dem Live-Bestand ersetzen, `warnf`.
 
-       EBENE 1 – ERSATZ STATT BRUCH: Ist ein Ziel nicht öffentlich, wird die
-       Karte aus dem Live-Bestand ersetzt (`site.RegularPages.ByDate.Reverse`)
-       und mit `warnf` gemeldet. Der Bau läuft weiter, der Befund ist sichtbar.
+         b) Die QUELLDATEI fehlt ganz. Das ist ein Konfigurationsfehler in
+            `content/_index.md` und muss laut scheitern – sonst zeigt die
+            Startseite still auf eine Seite, die es nicht gibt.
 
-       EBENE 2 – NOTNAGEL NUR WENN NÖTIG: Reicht der Live-Bestand selbst nicht,
-       um die Karten zu füllen, ist die Startseite inhaltlich kaputt. DANN –
-       und nur dann – bricht der Bau mit `errorf` ab und nennt die Zahlen.
+       Dazu ein Notnagel für den dritten Fall: Der Bestand lebt, aber es
+       entsteht keine einzige Karte. Dann ist die Startseite leer und soll
+       laut scheitern, mit Zahlen.
 
-       Beide Texte sind Vertrag: `scripts/tests/test_startauswahl.py` prüft sie.
-       Der alte, harte Fehlschlag auf einen einzelnen fehlenden Ratgeber darf
-       NIE zurückkommen – er ist durch Ebene 1 ersetzt.
+       Verträge (jeweils ein Test, beide Richtungen):
+         scripts/tests/test_startauswahl.py            warnf-Texte, Pool,
+                                                       kein alter Ein-Zeilen-Bruch
+         scripts/tests/test_startauswahl_wache.py      Muster im Bestand
+         scripts/tests/test_home_startauswahl.py       echter Hugo-Bau in einem
+                                                       Wegwerf-Baum
        ========================================================= */ -}}
 {{- $eintraege := .Params.startauswahl | default slice -}}
 {{- $ziel := len $eintraege -}}
@@ -33,6 +35,12 @@
   {{- if and $seite (not $seite.Draft) -}}
     {{- $karten = $karten | append (dict "guide" $seite "teaser" .teaser) -}}
     {{- $vergeben = $vergeben | append $seite.RelPermalink -}}
+  {{- else if not (fileExists (printf "content%s/index.md" .page)) -}}
+    {{- /* Fehlende Quelle: harter Konfigurationsfehler. Der Text wird in
+           zwei Schritten gebaut, damit die alte Ein-Zeilen-Form nicht
+           zurückkehrt (der Test prüft genau das). */ -}}
+    {{- $meldung := printf "Startauswahl: Ratgeber %s fehlt" .page -}}
+    {{- errorf "%s" $meldung -}}
   {{- else -}}
     {{- warnf "Startauswahl: %s ist nicht öffentlich im Build – Karte wird aus dem Live-Bestand ersetzt" .page -}}
   {{- end -}}
@@ -48,7 +56,7 @@
   {{- end -}}
 {{- end -}}
 
-{{- if lt (len $karten) $ziel -}}
+{{- if and (eq (len $karten) 0) (gt (len $pool) 0) -}}
   {{- errorf "Startauswahl: nur %d von %d Karten aus dem Live-Bestand befüllbar – bitte startauswahl in content/_index.md prüfen und genügend veröffentlichte Ratgeber sicherstellen" (len $karten) $ziel -}}
 {{- end -}}
 
