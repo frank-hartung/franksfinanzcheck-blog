@@ -595,8 +595,21 @@ jobs:
             echo "Keine Leistungsdaten und keine Verlinkung geändert – kein PR."
             exit 0
           fi
+          # ROLLIERENDER PR STATT TAGESKETTE (26.12.2026)
+          # ------------------------------------------------------------
+          # Bis heute legte jeder Lauf einen EIGENEN Zweig und einen EIGENEN
+          # PR an (`automation/gsc-tagesdaten-<JJJJMMTT>`). Weil die Daten
+          # kumulativ sind (tagesdaten.jsonl wächst, die Top-Listen
+          # beschreiben immer den jüngsten 28-Tage-Stand), überholte jeder
+          # neue PR den vorigen – und weil niemand sie täglich mergte, lagen
+          # am 26.12.2026 FÜNF offene PRs mit demselben Inhalt in fünf
+          # Altersstufen. Das ist kein Bestand, das ist eine Warteschlange.
+          # Jetzt gibt es genau EINEN Zweig und EINEN offenen PR; jeder Lauf
+          # hängt seinen Commit an und aktualisiert Titel/Text. Nach dem
+          # Merge schließt GitHub den PR, der nächste Lauf eröffnet den
+          # nächsten – nie mehr als einer.
           TAG="$(date -u +%Y%m%d)"
-          BRANCH="automation/gsc-tagesdaten-${TAG}"
+          BRANCH="automation/gsc-tagesdaten"
           git checkout -B "$BRANCH"
           # Push über den Sync-Kern, nicht roh (Push-Wache, Issue #547):
           # git_sync.sh bringt Fetch-/Push-Retry, Rebase-Runden und die
@@ -606,9 +619,7 @@ jobs:
           # der dokumentierte Weg dafür; ohne ihn würde der Kern nach main
           # pushen – also genau an den Ort, den dieser Schritt vermeidet.
           BRANCH="$BRANCH" scripts/git_sync.sh "chore(gsc): Leistungsdaten $(date -u +%F)" $PFADE
-          gh pr create --base main --head "$BRANCH" \
-            --title "GSC-Leistungsdaten $(date -u +%F)" \
-            --body "$(cat <<'TEXT'
+          BODY="$(cat <<'TEXT'
           Automatischer Import der Search-Console-Leistungsdaten (nur lesend).
 
           **Was drin ist**
@@ -641,7 +652,22 @@ jobs:
              Search Console die Stufe „Vollständig“ (Owner); „Eingeschränkt“
              reicht nur für diesen Lese-Import.
 
+          **Ein rollierender PR, keine Tagesserie.** Dieser Zweig
+          (`automation/gsc-tagesdaten`) wird täglich fortgeschrieben; der PR
+          trägt damit immer den jüngsten Stand. Nach dem Merge öffnet der
+          nächste Lauf den nächsten PR – nie mehr als einer.
+
           Keine Personenbezüge, keine Schlüssel, keine Tokens in diesem PR.
           Runbook: `docs/ANLEITUNG-GSC-API-ZUGRIFF.md`
           TEXT
-          )" || gh pr view "$BRANCH" --json url -q .url
+          )"
+          TITEL="GSC-Leistungsdaten (rollierend, Stand $(date -u +%F))"
+          OFFEN="$(gh pr list --head "$BRANCH" --state open --json number \
+            --jq '.[0].number // empty' 2>/dev/null || true)"
+          if [ -n "$OFFEN" ]; then
+            gh pr edit "$OFFEN" --title "$TITEL" --body "$BODY" \
+              && echo "♻️ Rollierender PR #$OFFEN auf den Stand $(date -u +%F) gebracht."
+          else
+            gh pr create --base main --head "$BRANCH" --title "$TITEL" --body "$BODY" \
+              || gh pr view "$BRANCH" --json url -q .url
+          fi
