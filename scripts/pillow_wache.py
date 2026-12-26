@@ -82,6 +82,7 @@ from __future__ import annotations
 
 import argparse
 import ast
+import datetime
 import importlib
 import json
 import os
@@ -102,8 +103,14 @@ REGEL_VERTRAG = "P3-VERTRAG"
 REGEL_LAUFZEIT = "P4-LAUFZEIT"
 REGEL_FREIGABE = "P5-FREIGABE"
 REGEL_RUECKBAU = "P6-RUECKBAU"
+REGEL_BETRIEBSFREIGABE = "P7-BETRIEBSFREIGABE"
 ADVISORY_API = "https://api.github.com/advisories"
 GHSA_KENNUNG = re.compile(r"^GHSA(-[0-9a-z]{4}){3}$")
+ENTSCHEIDUNGEN = ("erteilt_unter_auflage", "zurueckgenommen")
+# Stichworte, die in den Auflagen vorkommen müssen: die Härtung, der Verzicht
+# auf Dismissal und der Rückbau sind der Kern der Freigabe – fehlt eines,
+# ist es eine Freigabe für etwas anderes.
+PFLICHT_AUFLAGEN = ("haertung", "dismiss", "rueckbau")
 
 # Die beiden Werkzeuge der Heilung selbst: Sie *sind* die Härtung bzw. die
 # Wache und dürfen Pillow ohne die Importzeile benutzen. Mehr Ausnahmen gibt
@@ -400,7 +407,72 @@ def vertrag_lesen(root: Path = ROOT) -> dict:
         raise ValueError(f"{VERTRAG_REL}: `betroffene_pins` muss eine Liste sein")
     _pruefe_advisories(daten)
     _pruefe_lebenszyklus(daten)
+    _pruefe_freigabe(daten)
     return daten
+
+
+def _datum(wert) -> datetime.date:
+    """ISO-Datum oder laute Ausnahme – ein Datum, das niemand lesen kann, zählt nicht."""
+    try:
+        return datetime.date.fromisoformat(str(wert))
+    except ValueError as exc:
+        raise ValueError(f"{VERTRAG_REL}: `{wert!r}` ist kein ISO-Datum (JJJJ-MM-TT)") from exc
+
+
+def _pruefe_freigabe(daten: dict) -> None:
+    """Die Betriebsfreigabe ist ein Datensatz, kein Absatz (D12)."""
+    freigabe = daten.get("freigabe")
+    if not isinstance(freigabe, dict):
+        raise ValueError(f"{VERTRAG_REL}: `freigabe` fehlt – ohne Entscheidung kein Betrieb")
+    if freigabe.get("entscheidung") not in ENTSCHEIDUNGEN:
+        raise ValueError(
+            f"{VERTRAG_REL}: `freigabe.entscheidung` muss eine von {ENTSCHEIDUNGEN} sein")
+    for feld in ("ebene", "am", "gilt_fuer_pins", "review_bis", "risiko",
+                 "auflagen", "gegenzeichnung", "beendigung"):
+        if not freigabe.get(feld):
+            raise ValueError(f"{VERTRAG_REL}: `freigabe.{feld}` fehlt")
+    _datum(freigabe["am"])
+    review = _datum(freigabe["review_bis"])
+    if review < _datum(freigabe["am"]):
+        raise ValueError(
+            f"{VERTRAG_REL}: `freigabe.review_bis` ({review}) liegt vor `freigabe.am` "
+            f"({freigabe['am']}) – eine Freigabe, die vor ihrer Erteilung abläuft, ist keine")
+    if not isinstance(freigabe["gilt_fuer_pins"], list) or not freigabe["gilt_fuer_pins"]:
+        raise ValueError(f"{VERTRAG_REL}: `freigabe.gilt_fuer_pins` muss eine Liste sein")
+    auflagen = freigabe["auflagen"]
+    if not isinstance(auflagen, list) or len(auflagen) < 3:
+        raise ValueError(
+            f"{VERTRAG_REL}: `freigabe.auflagen` muss mindestens drei Auflagen nennen")
+    text = " ".join(str(a) for a in auflagen).lower()
+    for stichwort in PFLICHT_AUFLAGEN:
+        if stichwort not in text:
+            raise ValueError(
+                f"{VERTRAG_REL}: `freigabe.auflagen` nennt `{stichwort}` nicht – ohne diese "
+                "Auflage ist es eine Freigabe für etwas anderes")
+    risiko = freigabe["risiko"]
+    if not isinstance(risiko, dict):
+        raise ValueError(f"{VERTRAG_REL}: `freigabe.risiko` muss ein Objekt sein")
+    for feld in ("klasse", "eintritt", "auswirkung", "detektion", "kompensation"):
+        if not risiko.get(feld):
+            raise ValueError(f"{VERTRAG_REL}: `freigabe.risiko.{feld}` fehlt")
+    gegen = freigabe["gegenzeichnung"]
+    if not isinstance(gegen, dict) or not gegen.get("betreiber") or not gegen.get("beleg"):
+        raise ValueError(
+            f"{VERTRAG_REL}: `freigabe.gegenzeichnung` braucht `betreiber` und `beleg`")
+    if gegen.get("am") is not None:
+        signiert = _datum(gegen["am"])
+        if signiert < _datum(freigabe["am"]):
+            raise ValueError(
+                f"{VERTRAG_REL}: `freigabe.gegenzeichnung.am` ({signiert}) liegt vor der "
+                f"Entscheidung ({freigabe['am']}) – gegenzeichnen kann nur, was entschieden ist")
+        if not str(gegen.get("kanal") or "").strip():
+            raise ValueError(
+                f"{VERTRAG_REL}: `freigabe.gegenzeichnung.kanal` fehlt – eine Unterschrift "
+                "ohne Herkunft ist keine")
+        if not str(gegen.get("beleg_zeile") or "").strip():
+            raise ValueError(
+                f"{VERTRAG_REL}: `freigabe.gegenzeichnung.beleg_zeile` fehlt – ohne die "
+                "Zeile, die im Dokument stehen muss, ist Papier nicht an den Datensatz gebunden")
 
 
 def _pruefe_advisories(daten: dict) -> None:
@@ -679,9 +751,88 @@ def freigabe_radar(bericht: Bericht, vertrag: dict | None, pin: str | None,
 
 
 # --------------------------------------------------------------------------
+# P7 – Betriebsfreigabe (Entscheidung mit Ablaufdatum, nicht mit Gedächtnis)
+# --------------------------------------------------------------------------
+def pruefe_betriebsfreigabe(bericht: Bericht, vertrag: dict | None, root: Path,
+                            pin: str | None, haertung_aktiv: bool, geheilt: bool,
+                            heute: datetime.date | None = None) -> None:
+    """Ist der Betrieb für **diesen** Zustand freigegeben – und noch gültig?"""
+    freigabe = (vertrag or {}).get("freigabe")
+    if not isinstance(freigabe, dict):
+        return  # der Befund kommt aus P3 (Vertragsprüfung)
+    heute = heute or datetime.date.today()
+    review = _datum(freigabe["review_bis"])
+    if review < heute:
+        bericht.funde.append(Befund(
+            REGEL_BETRIEBSFREIGABE, VERTRAG_REL, 0,
+            f"die Betriebsfreigabe ist am {review.isoformat()} abgelaufen – der Betrieb "
+            "läuft ohne gültige Freigabe: neu bewerten und neu entscheiden, nicht verlängern"))
+        return
+    entscheidung = freigabe["entscheidung"]
+    betroffen = haertung_aktiv and not geheilt
+    if betroffen:
+        if entscheidung != "erteilt_unter_auflage":
+            bericht.funde.append(Befund(
+                REGEL_BETRIEBSFREIGABE, VERTRAG_REL, 0,
+                "die Umgebung ist betroffen, die Betriebsfreigabe ist aber zurückgenommen – "
+                "Betrieb ohne Freigabe"))
+            return
+        if pin not in [str(p) for p in freigabe["gilt_fuer_pins"]]:
+            bericht.funde.append(Befund(
+                REGEL_BETRIEBSFREIGABE, VERTRAG_REL, 0,
+                f"die Betriebsfreigabe gilt für Pin(s) {freigabe['gilt_fuer_pins']}, "
+                f"ausgeliefert ist {pin} – für diese Fassung ist nichts entschieden"))
+            return
+        bericht.hinweise.append(
+            f"Betriebsfreigabe: {entscheidung} vom {freigabe['am']}, gültig bis "
+            f"{review.isoformat()}, {len(freigabe['auflagen'])} Auflagen, "
+            f"Risikoklasse {freigabe['risiko']['klasse']}.")
+    else:
+        if entscheidung == "erteilt_unter_auflage":
+            bericht.funde.append(Befund(
+                REGEL_BETRIEBSFREIGABE, VERTRAG_REL, 0,
+                "die Betriebsfreigabe gilt für den betroffenen Zustand, die Umgebung trägt "
+                "den Fix aber selbst (oder die Härtung ist zurückgebaut) – Freigabe "
+                "zurücknehmen (`entscheidung: \"zurueckgenommen\"`) und Rückbau abschließen"))
+            return
+        bericht.hinweise.append(
+            f"Betriebsfreigabe zurückgenommen ({freigabe['beendigung']}).")
+    gegen = freigabe["gegenzeichnung"]
+    if not (root / str(gegen["beleg"])).is_file():
+        bericht.funde.append(Befund(
+            REGEL_BETRIEBSFREIGABE, str(gegen["beleg"]), 0,
+            "die Betriebsfreigabe verweist auf ein Belegdokument, das es nicht gibt – "
+            "eine Entscheidung ohne Dokument ist eine Behauptung"))
+        return
+    if not gegen.get("am"):
+        bericht.hinweise.append(
+            f"Gegenzeichnung des Betreibers steht aus ({gegen['beleg']}).")
+        return
+    signiert = _datum(gegen["am"])
+    if signiert > heute:
+        bericht.funde.append(Befund(
+            REGEL_BETRIEBSFREIGABE, VERTRAG_REL, 0,
+            f"die Gegenzeichnung ist auf den {signiert.isoformat()} datiert – das liegt in "
+            "der Zukunft: eine Unterschrift wird nicht angekündigt, sie wird geleistet"))
+        return
+    beleg_text = (root / str(gegen["beleg"])).read_text(encoding="utf-8", errors="replace")
+    if str(gegen["beleg_zeile"]) not in beleg_text:
+        bericht.funde.append(Befund(
+            REGEL_BETRIEBSFREIGABE, str(gegen["beleg"]), 0,
+            f"der Datensatz nennt die Gegenzeichnung vom {signiert.isoformat()}, im "
+            "Belegdokument fehlt aber die Signaturzeile – Papier und Datensatz "
+            "widersprechen sich"))
+        return
+    bericht.hinweise.append(
+        f"Gegengezeichnet von {gegen['betreiber']} am {signiert.isoformat()} "
+        f"({gegen.get('kanal')}), Beleg: {gegen['beleg']}.")
+
+
+# --------------------------------------------------------------------------
 # Gesamtlauf
 # --------------------------------------------------------------------------
-def pruefe_bestand(root: Path = ROOT, poc_lauf=None, radar=None) -> Bericht:
+def pruefe_bestand(root: Path = ROOT, poc_lauf=None, radar=None,
+                   heute: datetime.date | None = None) -> Bericht:
     """Alle Regeln. `radar` ist die Advisory-Quelle (None = offline)."""
     bericht = Bericht()
     # Die Polarität von P2 hängt am Vertrag – deshalb zuerst der Vertrag,
@@ -709,6 +860,10 @@ def pruefe_bestand(root: Path = ROOT, poc_lauf=None, radar=None) -> Bericht:
         poc_lauf = haertungsmodul.poc_lauf
     pruefe_laufzeit(bericht, vertrag, pin, poc_lauf=poc_lauf,
                     haertung_aktiv=haertung_aktiv)
+    ohne = bericht.laufzeit.get("ohne_haertung") or {}
+    geheilt = ohne.get("returncode") is not None and ohne.get("signal") is None
+    pruefe_betriebsfreigabe(bericht, vertrag, root, pin, haertung_aktiv, geheilt,
+                            heute=heute)
     freigabe_radar(bericht, vertrag, pin, quelle=radar)
     return bericht
 
@@ -769,6 +924,19 @@ def _standard_vertrag(**aenderungen) -> dict:
         "haertung_aktiv": True,
         "rueckbau": {"bedingung": "Pin trägt den Fix",
                      "schritte": ["fix_in_freigabe setzen", "haertung_aktiv: false"]},
+        "freigabe": {
+            "entscheidung": "erteilt_unter_auflage",
+            "ebene": "Profi-Agentur im Auftrag des Betreibers",
+            "am": "2026-12-26", "gilt_fuer_pins": ["13.0.0"],
+            "review_bis": "2099-01-01",
+            "risiko": {"klasse": "niedrig", "eintritt": "x", "auswirkung": "x",
+                       "detektion": "x", "kompensation": "x"},
+            "auflagen": ["Haertung aktiv (P2)", "keine Dismissal",
+                         "Rueckbau binnen 14 Tagen"],
+            "gegenzeichnung": {"betreiber": "frank-hartung", "am": None,
+                               "beleg": "ENTSCHEIDUNG-TEST.md"},
+            "beendigung": "Fix-Freigabe",
+        },
         "besitzer": "frank-hartung",
         "schliesspfad": "Pin nachziehen, sobald eine Freigabe den Fix enthält.",
     }
@@ -1022,6 +1190,92 @@ def selbsttest() -> int:
                             "stdout": "", "stderr": "Zeitlimit"})
         pruefe("P13 nicht ausführbare Eichprobe ist ein Befund",
                any("nicht ausführbar" in f.text for f in bericht.funde), str(bericht.funde))
+
+        # --- Betriebsfreigabe (P7) ----------------------------------------
+        def freigabe_baum(**aenderungen) -> Path:
+            vertrag = _standard_vertrag()
+            vertrag["freigabe"].update(aenderungen)
+            baum = baue(files={"scripts/bild.py": _MUSTER_HAERTUNG}, vertrag=vertrag)
+            (baum / "ENTSCHEIDUNG-TEST.md").write_text("# Test\n", encoding="utf-8")
+            return baum
+
+        bericht = Bericht()
+        pruefe_betriebsfreigabe(bericht, _standard_vertrag(), freigabe_baum(),
+                                "13.0.0", True, False)
+        pruefe("G12 gültige Betriebsfreigabe für den betroffenen Zustand ist grün",
+               not bericht.funde and any("Betriebsfreigabe" in h for h in bericht.hinweise),
+               f"{bericht.funde} / {bericht.hinweise}")
+
+        bericht = Bericht()
+        pruefe_betriebsfreigabe(bericht, _standard_vertrag(), freigabe_baum(),
+                                "13.0.0", True, False,
+                                heute=datetime.date(2099, 6, 1))
+        pruefe("P20 abgelaufene Betriebsfreigabe ist ein Befund",
+               any("abgelaufen" in f.text for f in bericht.funde), str(bericht.funde))
+
+        bericht = Bericht()
+        pruefe_betriebsfreigabe(bericht, _standard_vertrag(), freigabe_baum(),
+                                "13.2.0", True, False)
+        pruefe("P21 Freigabe für eine andere Fassung ist ein Befund",
+               any("nichts entschieden" in f.text for f in bericht.funde),
+               str(bericht.funde))
+
+        bericht = Bericht()
+        pruefe_betriebsfreigabe(bericht, _standard_vertrag(), freigabe_baum(),
+                                "13.0.0", True, True)
+        pruefe("P22 Freigabe für den betroffenen Zustand bei geheilter Umgebung ist ein Befund",
+               any("zurücknehmen" in f.text for f in bericht.funde), str(bericht.funde))
+
+        bericht = Bericht()
+        offen = _standard_vertrag()
+        offen["freigabe"]["entscheidung"] = "zurueckgenommen"
+        pruefe_betriebsfreigabe(bericht, offen, freigabe_baum(), "13.0.0", True, False)
+        pruefe("P23 zurückgenommene Freigabe bei betroffenem Betrieb ist ein Befund",
+               any("Betrieb ohne Freigabe" in f.text for f in bericht.funde),
+               str(bericht.funde))
+
+        bericht = Bericht()
+        ohne_beleg = baue(files={"scripts/bild.py": _MUSTER_HAERTUNG},
+                          vertrag=_standard_vertrag())
+        pruefe_betriebsfreigabe(bericht, _standard_vertrag(), ohne_beleg,
+                                "13.0.0", True, False)
+        pruefe("P24 Belegdokument fehlt ist ein Befund",
+               any("Belegdokument" in f.text for f in bericht.funde), str(bericht.funde))
+
+        # --- Gegenzeichnung ------------------------------------------------
+        def signierter_vertrag(**gegen) -> dict:
+            vertrag = _standard_vertrag()
+            vertrag["freigabe"]["gegenzeichnung"] = {
+                "betreiber": "frank-hartung", "am": None, "kanal": "Arena-Session",
+                "beleg": "ENTSCHEIDUNG-TEST.md", "beleg_zeile": "GEGENGEZEICHNET-TEST",
+            } | gegen
+            return vertrag
+
+        baum_signiert = baue(files={"scripts/bild.py": _MUSTER_HAERTUNG},
+                             vertrag=signierter_vertrag())
+        (baum_signiert / "ENTSCHEIDUNG-TEST.md").write_text(
+            "# Test\n\nGEGENGEZEICHNET-TEST\n", encoding="utf-8")
+        bericht = Bericht()
+        pruefe_betriebsfreigabe(bericht, signierter_vertrag(am="2026-12-26"),
+                                baum_signiert, "13.0.0", True, False)
+        pruefe("G13 vollzogene Gegenzeichnung ist grün und wird benannt",
+               not bericht.funde and any("Gegengezeichnet" in h for h in bericht.hinweise),
+               f"{bericht.funde} / {bericht.hinweise}")
+
+        bericht = Bericht()
+        pruefe_betriebsfreigabe(bericht, signierter_vertrag(am="2027-06-01"),
+                                baum_signiert, "13.0.0", True, False)
+        pruefe("P26 Gegenzeichnung in der Zukunft ist ein Befund",
+               any("Zukunft" in f.text for f in bericht.funde), str(bericht.funde))
+
+        baum_ohne_zeile = baue(files={"scripts/bild.py": _MUSTER_HAERTUNG},
+                               vertrag=signierter_vertrag(am="2026-12-26"))
+        (baum_ohne_zeile / "ENTSCHEIDUNG-TEST.md").write_text("# Test\n", encoding="utf-8")
+        bericht = Bericht()
+        pruefe_betriebsfreigabe(bericht, signierter_vertrag(am="2026-12-26"),
+                                baum_ohne_zeile, "13.0.0", True, False)
+        pruefe("P27 Signaturzeile fehlt im Belegdokument ist ein Befund",
+               any("Signaturzeile" in f.text for f in bericht.funde), str(bericht.funde))
 
         # --- Bestand ------------------------------------------------------
         # Ist Pillow nicht installiert, kann der Bestand nicht bewertet

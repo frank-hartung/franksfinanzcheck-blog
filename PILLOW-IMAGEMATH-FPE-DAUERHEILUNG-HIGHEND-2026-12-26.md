@@ -19,7 +19,7 @@ Regeln prüft Härtung, C-Ebene, Pin, Vertrag und eine **Eichprobe in
 Kindprozessen** bei jedem Push; ein Vertrag in `data/` macht den späteren
 Pin-Wechsel zur Pflicht statt zur Erinnerung. **16 Module** sind gehärtet,
 **0** Produktivdateien benutzen `ImageMath`, **815** Python-Dateien werden
-gemessen, **61** Vertragstests und **53** Selbsttestfälle halten das fest.
+gemessen, **81** Vertragstests und **62** Selbsttestfälle halten das fest.
 
 > Dieser Bericht ist der Wahrheitsort für Alert Nr. 89. Er ergänzt
 > `CODE-SCANNING-ALERT-87-REDAUERHEILUNG-HIGHEND-2026-10-26.md` (Wachen-Klasse),
@@ -231,9 +231,9 @@ Härtung ist keine stille Voraussetzung.
 | Meldung ohne Härtung (Pillow 13.0.0) | ❌ **Exit 136 · SIGFPE** – reproduziert, nicht zitiert |
 | Meldung mit Härtung | ✅ Exit 0, `mod = 0`, `div = -2147483648` |
 | `python3 scripts/pillow_haertung.py --selftest` | ✅ **22 Fälle** (Semantik-Tabelle, Operatoren, `unsafe_eval`, L-Modus, Größenbeschnitt, Fließkomma, Idempotenz, Core-Aus, Gegenprobe mit SIGFPE) |
-| `python3 scripts/pillow_wache.py --selftest` | ✅ **31 Fälle** (P0–P6 positiv, Gegenproben, Vertrag, Radar, Rückbau, Bestand) · ohne Pillow 30 Fälle, dann fail-closed |
+| `python3 scripts/pillow_wache.py --selftest` | ✅ **40 Fälle** (P0–P7 positiv, Gegenproben, Vertrag, Radar, Rückbau, Betriebsfreigabe, Gegenzeichnung, Bestand) · ohne Pillow 39 Fälle, dann fail-closed |
 | `python3 scripts/pillow_wache.py` | ✅ **815 Python-Dateien, 0 Funde** · Pin 13.0.0 · Eichprobe: mit Härtung rc 0, ohne rc −8 |
-| `python3 -m unittest scripts.tests.test_pillow_sicherheit` | ✅ **61 Tests** |
+| `python3 -m unittest scripts.tests.test_pillow_sicherheit` | ✅ **81 Tests** |
 | `pillow_wache.py --online` (echter Advisory-Feed) | ✅ beide GHSA-Kennungen `first_patched_version: null` → „die Härtung trägt“, Exit 0 |
 | `pillow_wache.py --advisory-datei` (Fix `13.1.0` simuliert) | ❌ **Exit 1** – Fund P5-FREIGABE mit vollständiger Nachzieh-Anweisung (Gegenprobe scharf) |
 | Vertrag mit `haertung_aktiv: false` (Probe, danach zurückgesetzt) | ❌ **Exit 1** – 16× P6-RUECKBAU (Reste) **und** „Umgebung weiter betroffen“ (Polarität scharf) |
@@ -308,9 +308,10 @@ benannt und gehört in deren eigenen Vorgang.
 | Datei | Art | Inhalt |
 |---|---|---|
 | `scripts/pillow_haertung.py` | **neu** | Prozess-Härtung mit Fix-Semantik, Core-Aus, `faulthandler`, API-Formprüfung, Eichprobe, 22 Selbsttestfälle |
-| `scripts/pillow_wache.py` | **neu** | Wache P0–P6: Kindprozess-Beweis, Freigabe-Radar (`--online`), Rückbau-Polarität, 31 Selbsttestfälle, Exit 0/1/2 |
-| `scripts/tests/test_pillow_sicherheit.py` | **neu** | 61 Verträge: Orakelvergleich, Eichprobe, fail-closed, vergiftete Bäume, Lebenszyklus/Rückbau, Radar mit eingefrorenem Feed, Bestand, CI, Doku |
-| `data/pillow_schutz_vertrag.json` | **neu** | Pin, Upstream-Fix, **GHSA-Kennungen**, Härtung, Besitzer, Schließpfad, `haertung_aktiv`, `rueckbau`, Gefahrenklasse |
+| `scripts/pillow_wache.py` | **neu** | Wache P0–P7: Kindprozess-Beweis, Freigabe-Radar (`--online`), Rückbau-Polarität, Betriebsfreigabe mit Ablaufdatum und Gegenzeichnung, 40 Selbsttestfälle, Exit 0/1/2 |
+| `scripts/tests/test_pillow_sicherheit.py` | **neu** | 81 Verträge: Orakelvergleich, Eichprobe, fail-closed, vergiftete Bäume, Lebenszyklus/Rückbau, Radar mit eingefrorenem Feed, Betriebsfreigabe (Ablauf, Adresse, Beleg), Bestand, CI, Doku |
+| `data/pillow_schutz_vertrag.json` | **neu** | Pin, Upstream-Fix, **GHSA-Kennungen**, Härtung, Besitzer, Schließpfad, `haertung_aktiv`, `rueckbau`, **`freigabe`**, Gefahrenklasse |
+| `ENTSCHEIDUNG-BETREIBER-PILLOW-ALERT-89-BETRIEBSFREIGABE-2026-12-26.md` | **neu** | Betriebsfreigabe der Profi-Agentur, **gegengezeichnet vom Betreiber am 26.12.2026**: Entscheidung, Risikobewertung, sieben Auflagen, Beendigungsgründe, Signaturzeile |
 | 16 Pillow-Nutzer (`scripts/**`) | gehärtet | Härtungsblock vor dem ersten `PIL`-Import |
 | `scripts/governance_contract.py` | erweitert | beide Selbsttests im vertraglichen Minimum (C6) |
 | `.github/workflows/sicherheits-wache.yml` | erweitert | Job **Pillow-Härtung** (hashgesperrte Installation, Selbsttests, Bestandsmessung, **Freigabe-Radar**, Vertragstests) + Pfadfilter |
@@ -328,7 +329,7 @@ benannt und gehört in deren eigenen Vorgang.
 npm run pillow:wache         # Härtung, Pin, Vertrag, Eichprobe im Bestand
 npm run pillow:wache:json    # maschinenlesbarer Bericht
 npm run pillow:freigabe      # + Freigabe-Radar gegen den Advisory-Feed (Netz)
-npm run test:pillow          # Selbsttests beider Werkzeuge + 61 Vertragstests
+npm run test:pillow          # Selbsttests beider Werkzeuge + 81 Vertragstests
 python3 scripts/pillow_haertung.py --probe   # Eichprobe mit und ohne Härtung
 ```
 
@@ -434,3 +435,92 @@ Lieferkettenstand → nach dem Merge liegt die ausgelieferte Fassung außerhalb
 des betroffenen Bereichs, **Dependabot schließt den Alert selbst** → P6
 verlangt den Rückbau, P2 verbietet danach die Härtung. Kein Schritt davon
 hängt an einer Erinnerung.
+
+
+---
+
+## 13 · Die Betriebsfreigabe: die Entscheidung, die der Betreiber gegenzeichnet (26.12.2026, dritte Runde)
+
+Die zweite Runde hat den Schließpfad automatisierbar gemacht. Was offen blieb,
+war keine Technik mehr, sondern eine **Entscheidung**: Solange niemand
+ausspricht, dass der Betrieb in diesem Zustand verantwortbar ist, bleibt der
+Vorgang ein offener Befund mit guter Dokumentation. Diese Entscheidung ist
+jetzt getroffen und liegt als Datensatz **und** als unterschriftsreifes
+Dokument vor.
+
+### 13.1 · Die Entscheidung in einem Satz
+
+**Der Betrieb mit `pillow==13.0.0` und der Prozess-Härtung ist freigegeben –
+unter sieben Auflagen, befristet bis 26.03.2027 oder bis zur ersten gepatchten
+Freigabe –, und der Alert Nr. 89 bleibt bis dahin offen und sichtbar.**
+Dokument: `ENTSCHEIDUNG-BETREIBER-PILLOW-ALERT-89-BETRIEBSFREIGABE-2026-12-26.md`.
+
+### 13.2 · Warum „niedrig“ und nicht „Restrisiko offen“
+
+| Feld | Befund |
+|---|---|
+| Eintritt | `ImageMath` wird in 815 Dateien **nirgends** benutzt (AST-geprüft). Es braucht einen Aufruf, nicht nur ein Bild. |
+| Auswirkung | Prozessabbruch – Verfügbarkeit eines Laufs; keine Integritäts- oder Vertraulichkeitswirkung, Core-Dumps abgeschaltet. |
+| Detektion | Eichprobe (P4), Radar (P5), Tages-Audit auf dieselben GHSA-Kennungen, offener Alert. |
+| Kompensation | Härtung mit exakt der Fix-Semantik in jedem Pillow-Nutzer, fail-closed bei API-Drift. |
+| Grenze | Andere UB-Klassen in `ImageMath` sind nicht abgedeckt – aber ebenfalls nur über eigenen Code erreichbar, den es nicht gibt; sie kommen mit dem Pin-Wechsel. |
+
+### 13.3 · Was die Freigabe von selbst beendet
+
+| Auslöser | Folge |
+|---|---|
+| Fix-Freigabe erscheint (P5 rot) | Pin nachziehen, binnen 14 Tagen zurückbauen |
+| 26.03.2027 erreicht (P7 rot) | Neubewertung; Verlängern ohne Messung gibt es nicht |
+| Neuer `ImageMath`-Gebrauch | Sofortige Neubewertung (Auflage 5) |
+| Umgebung trägt den Fix selbst | Freigabe zurücknehmen (P7), Rückbau (P6) |
+
+### 13.4 · Maschinell, nicht nur auf Papier
+
+Regel **P7-BETRIEBSFREIGABE** prüft bei jedem Lauf: Entscheidung ist einer der
+zwei zulässigen Werte, `review_bis` liegt in der Zukunft **und** nach dem
+Entscheidungsdatum, die Freigabe gilt für **genau den ausgelieferten Pin**, es
+gibt mindestens drei Auflagen, die Härtung, Dismissal-Verzicht und Rückbau
+nennen, die Risikobewertung ist vollständig, und das Belegdokument existiert.
+Ist die Umgebung geheilt oder die Härtung zurückgebaut, muss die Freigabe
+zurückgenommen sein – sonst Befund. Die **Gegenzeichnung des Betreibers** ist
+Teil desselben Datensatzes und wird genauso geprüft (Abschnitt 13.5).
+
+| Gegenprobe | Ergebnis |
+|---|---|
+| Gültige Freigabe, betroffener Zustand | ✅ grün, Hinweis mit Laufzeit und Aulagenzahl |
+| `review_bis` überschritten | ❌ Befund „abgelaufen – neu entscheiden, nicht verlängern“ |
+| Freigabe für anderen Pin | ❌ Befund „für diese Fassung ist nichts entschieden“ |
+| Umgebung geheilt, Freigabe steht | ❌ Befund „zurücknehmen und Rückbau abschließen“ |
+| Freigabe zurückgenommen, Betrieb betroffen | ❌ Befund „Betrieb ohne Freigabe“ |
+| Belegdokument fehlt | ❌ Befund „eine Entscheidung ohne Dokument ist eine Behauptung“ |
+| Entscheidung außerhalb der zwei Werte / Auflagen ohne Kern / Ablauf vor Erteilung | ❌ `ValueError` beim Vertragslesen (fail-closed) |
+
+
+### 13.5 · Die Gegenzeichnung des Betreibers (vollzogen am 26.12.2026)
+
+Die Freigabe ist keine einseitige Erklärung der Agentur geblieben. Der Betreiber
+hat sie am **26.12.2026** über die Arena-Session gegengezeichnet — so, wie
+Freigaben in diesem Repository seit dem 23.11.2026 festgehalten werden
+(„Betreiber-Freigabe über Arena-Session“).
+
+| Rolle | Name | Datum | Kanal |
+|---|---|---|---|
+| Profi-Agentur (Entscheidung) | Arena Agent, im Auftrag des Betreibers | 26.12.2026 | Arena-Session |
+| Betreiber (Gegenzeichnung) | frank-hartung | 26.12.2026 | Arena-Session |
+
+Die Unterschrift ist nicht nur ein Satz im Dokument, sondern an vier Stellen
+verankert:
+
+1. **Im Vertrag:** `freigabe.gegenzeichnung` = `{betreiber, am, kanal, beleg,
+   beleg_zeile}`.
+2. **Im Dokument:** die Signaturzeile `**Gegengezeichnet:** frank-hartung ·
+   26.12.2026 · Arena-Session` steht wortgleich im Beleg — die Wache vergleicht
+   beide Seiten.
+3. **In der Prüfung:** eine Gegenzeichnung **in der Zukunft**, **vor dem
+   Entscheidungsdatum**, **ohne Kanal** oder **ohne Signaturzeile im Beleg**
+   ist fail-closed (Struktur-Fehler bzw. P7-Befund).
+4. **Im Lauf:** der Bestand meldet jetzt „Gegengezeichnet von frank-hartung am
+   2026-12-26 (Arena-Session)“ statt „steht aus“.
+
+Rücknehmbar bleibt sie: `gegenzeichnung.am` auf `null` setzen, und die Wache
+meldet die offene Gegenzeichnung wieder — sichtbar, nicht still.

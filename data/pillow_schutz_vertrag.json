@@ -63,5 +63,38 @@
     "regel": "P6-RUECKBAU",
     "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md"
   },
-  "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md"
+  "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md",
+  "freigabe": {
+    "entscheidung": "erteilt_unter_auflage",
+    "ebene": "Profi-Agentur (Arena Agent) im Auftrag des Betreibers",
+    "am": "2026-12-26",
+    "gilt_fuer_pins": [
+      "13.0.0"
+    ],
+    "review_bis": "2027-03-26",
+    "risiko": {
+      "klasse": "niedrig",
+      "eintritt": "ImageMath wird in diesem Repository nirgends benutzt (AST-geprueft, 0 Fundstellen); der ausloesende Pfad ist ohne eigenen Code nicht erreichbar.",
+      "auswirkung": "Prozessabbruch (Exit 136) im bildverarbeitenden Lauf - Verfuegbarkeit, keine Integritaets- oder Vertraulichkeitswirkung; Speicherabbilder sind prozessweit abgeschaltet.",
+      "detektion": "Eichprobe in Kindprozessen bei jedem Lauf (P4), Advisory-Radar gegen den Feed (P5), Tages-Audit der Abhaengigkeiten (beide GHSA-Kennungen werden dort gefuehrt).",
+      "kompensation": "Prozess-Haertung mit exakt der Semantik des Upstream-Fixes, in jedem Pillow-Nutzer installiert (P2), fail-closed bei API-Drift."
+    },
+    "auflagen": [
+      "Die Haertung bleibt in jedem Pillow-Nutzer installiert (P2) - ohne Ausnahme und ohne Abschaltpfad.",
+      "Die Eichprobe laeuft bei jedem Lauf in Kindprozessen (P4): mit Haertung gruen, ohne Haertung SIGFPE - solange der Pin betroffen ist.",
+      "Der Freigabe-Radar fragt den Advisory-Feed bei jedem Push auf Pillow-Dateien (P5); ein Netzfehler ist Stoerung, kein Freibrief.",
+      "Alert Nr. 89 bleibt offen und sichtbar - keine Dismissal, keine Whitelist, kein 'bekannt, beobachten'.",
+      "Kein neuer ImageMath-Gebrauch: jede kuenftige Nutzung verlangt eine erneute Entscheidung (P1/P2 erzwingen den Weg durch die Haertung).",
+      "Der Rueckbau beginnt binnen 14 Tagen nach einer Fix-Freigabe (P6): `haertung_aktiv: false`, `installiere()` aus allen Modulen entfernen.",
+      "Neubewertung spaetestens am 26.03.2027 - oder frueher, wenn eine der Beendigungsbedingungen eintritt."
+    ],
+    "gegenzeichnung": {
+      "betreiber": "frank-hartung",
+      "am": "2026-12-26",
+      "kanal": "Arena-Session (Anweisung des Betreibers, 26.12.2026)",
+      "beleg": "ENTSCHEIDUNG-BETREIBER-PILLOW-ALERT-89-BETRIEBSFREIGABE-2026-12-26.md",
+      "beleg_zeile": "**Gegengezeichnet:** frank-hartung · 26.12.2026 · Arena-Session"
+    },
+    "beendigung": "Fix-Freigabe (P5), Ablauf von `review_bis`, neuer ImageMath-Gebrauch oder Ruecknahme durch den Betreiber"
+  }
 }

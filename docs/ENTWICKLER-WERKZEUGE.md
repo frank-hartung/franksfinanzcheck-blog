@@ -445,7 +445,7 @@ Divisor null, nicht den Überlauf von `idiv`. Das kostet den ganzen Lauf (Exit
 npm run pillow:wache        # Härtung, Pin, Vertrag, Eichprobe im Bestand
 npm run pillow:wache:json   # maschinenlesbarer Bericht
 npm run pillow:freigabe     # + Freigabe-Radar gegen den Advisory-Feed (Netz)
-npm run test:pillow         # Selbsttests beider Werkzeuge + 61 Vertragstests
+npm run test:pillow         # Selbsttests beider Werkzeuge + 81 Vertragstests
 python3 scripts/pillow_haertung.py --probe   # Eichprobe mit und ohne Härtung
 ```
 
@@ -458,14 +458,15 @@ Zusätzlich werden `RLIMIT_CORE` auf 0 gesenkt (kein Speicherabbild) und
 Pillow-Fassung von der erwarteten API-Form ab, scheitert die Härtung **laut**
 (`ImageMathSicherheitsFehler`) – eine stumme Härtung wäre schlimmer als keine.
 
-`scripts/pillow_wache.py` prüft bei jedem Push sechs Regeln: **P0**
+`scripts/pillow_wache.py` prüft bei jedem Push sieben Regeln: **P0**
 unlesbarer Quelltext (fail-closed), **P1** direkter
 `PIL._imagingmath`-Zugriff, **P2** jeder Pillow-Nutzer installiert die Härtung
 vor dem ersten `PIL`-Import, **P3** Pin und `data/pillow_schutz_vertrag.json`
 passen zusammen (sobald eine Freigabe den Fix enthält, ist der Pin-Wechsel
 Pflicht), **P4** die Eichprobe (mit Härtung grün, ohne Härtung SIGFPE – oder,
 falls die Umgebung schon geheilt ist, ein veralteter Vertrag als Befund),
-**P5** der Freigabe-Radar und **P6** der Rückbau.
+**P5** der Freigabe-Radar, **P6** der Rückbau und **P7** die
+Betriebsfreigabe.
 
 **P5 – der Schließpfad ist eine Messung.** Der Vertrag führt die
 GHSA-Kennungen des Falls (`GHSA-rr9w-vmjp-9cg9`, `CVE-2026-137940`, Dublette
@@ -475,6 +476,19 @@ Härtung trägt“ (Hinweis), eine Fassung heißt **rot**, bis Pin,
 `fix_in_freigabe` und Rückbau nachgezogen sind. Ohne Netz sagt die Regel das
 ausdrücklich; ein Netzfehler bei `--online` ist Störung (Exit 2).
 `--advisory-datei DATEI` friert eine Antwort ein (Tests, Luftnotbetrieb).
+
+**P7 – die Freigabe hat ein Ablaufdatum.** `freigabe` im Vertrag ist die
+Betriebsentscheidung als Datensatz: Entscheidung (`erteilt_unter_auflage` /
+`zurueckgenommen`), Gültigkeit für genau den ausgelieferten Pin,
+Risikobewertung in fünf Feldern, mindestens drei Auflagen (Härtung, keine
+Dismissal, Rückbau), Belegdokument und `review_bis`. Die Wache lehnt eine
+abgelaufene Freigabe, eine Freigabe für eine andere Fassung und eine
+erteilte Freigabe bei geheilter Umgebung ab. Die Gegenzeichnung des Betreibers
+ist Teil des Datensatzes (`gegenzeichnung`): Kanal, Datum, Belegdokument und
+eine Signaturzeile, die wortgleich im Dokument stehen muss – Papier und
+Datensatz dürfen sich nicht widersprechen. Die aktuelle Entscheidung:
+`ENTSCHEIDUNG-BETREIBER-PILLOW-ALERT-89-BETRIEBSFREIGABE-2026-12-26.md`
+(gegengezeichnet am 26.12.2026).
 
 **P6 – die Brücke hat ein Ende.** `haertung_aktiv` im Vertrag entscheidet die
 Richtung von P2. `true`: jedes Pillow-Modul muss härten, und eine geheilte

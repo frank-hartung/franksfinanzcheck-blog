@@ -296,7 +296,23 @@ kann.** 13.0.0 ist die neueste Freigabe; der Upstream-Fix
    Freigabe erscheint – **rot** mit der vollständigen Nachzieh-Anweisung
    (Pin mit Hashes, `fix_in_freigabe`, Rückbau). Der Schließpfad ist damit
    eine Messung, keine Erinnerung; ohne Netz sagt die Regel das ausdrücklich.
-8. **Die Brücke hat ein Ende.** Regel **P6** bewacht den Rückbau: Trägt die
+8. **Der Betrieb ist freigegeben – mit Datum.** Regel **P7** verlangt eine
+   Betriebsfreigabe im Vertrag (`freigabe`): Entscheidung, Gültigkeit für
+   genau den ausgelieferten Pin, Risikobewertung, mindestens drei Auflagen
+   (Härtung, keine Dismissal, Rückbau), Belegdokument und ein
+   **Ablaufdatum**. Die Wache akzeptiert keine abgelaufene Freigabe und keine
+   Freigabe für eine andere Fassung; ist die Umgebung geheilt oder die
+   Härtung zurückgebaut, muss die Freigabe zurückgenommen sein. Die
+   Entscheidung selbst steht in
+   `ENTSCHEIDUNG-BETREIBER-PILLOW-ALERT-89-BETRIEBSFREIGABE-2026-12-26.md`
+   (Freigabe erteilt unter Auflage am 26.12.2026, gültig bis 26.03.2027,
+   **gegengezeichnet vom Betreiber am 26.12.2026 über die Arena-Session**).
+   Die Gegenzeichnung ist selbst geprüft: Der Datensatz muss Kanal,
+   Signaturzeile und Belegdokument nennen, die Signaturzeile muss wortgleich
+   im Dokument stehen, und weder eine Zukunftsdatur noch eine Unterschrift vor
+   der Entscheidung wird akzeptiert. Eine Dismissal ist damit nicht ersetzt,
+   sondern ausdrücklich ausgeschlossen.
+9. **Die Brücke hat ein Ende.** Regel **P6** bewacht den Rückbau: Trägt die
    Umgebung den Fix selbst, ist `haertung_aktiv: false` zu setzen und
    `installiere()` aus allen Modulen zu entfernen – P2 dreht dann die
    Richtung und verlangt die Abwesenheit der Härtung. Eine betroffene
@@ -324,7 +340,9 @@ Rückbau beginnen (P6). **Wenn P5 anschlägt:** Der Advisory-Feed meldet eine
 gepatchte Fassung – Pin und Vertrag nachziehen, dann zurückbauen.
 **Wenn P6 anschlägt:** Den Rückbau zu Ende führen (`haertung_aktiv: false`,
 `installiere()` entfernen) oder – bei betroffener Umgebung – die Härtung
-wiederherstellen.
+wiederherstellen. **Wenn P7 anschlägt:** Die Betriebsfreigabe ist abgelaufen,
+gilt für eine andere Fassung oder passt nicht mehr zum Zustand – neu
+entscheiden; verlängern ohne neue Messung ist nicht vorgesehen.
 
 Grenze, offen benannt: Die Härtung schließt die **Hardware-Ausnahme**
 (Division/Modulo). Andere undefinierte C-Klassen in `ImageMath` (`neg`/`abs`
@@ -332,11 +350,11 @@ von `INT32_MIN`, Überläufe von `add`/`sub`/`mul`, Schiebeweiten ≥ 32) lösen
 auf x86 keine Hardware-Ausnahme aus; sie kommen mit derselben
 Upstream-Härtungsserie und werden über den Pin nachgezogen.
 
-Regressionstests: `scripts/tests/test_pillow_sicherheit.py` (61 Verträge:
+Regressionstests: `scripts/tests/test_pillow_sicherheit.py` (81 Verträge:
 Orakelvergleich der Arithmetik, Eichprobe in Kindprozessen, fail-closed bei
-API-Drift, vergiftete Bäume für P0–P6, Freigabe-Radar mit eingefrorenem
-Advisory-Feed, Lebenszyklus und Rückbau, Bestandsvertrag, CI-Verdrahtung,
-Dokumentation). CI: `.github/workflows/sicherheits-wache.yml`, Job
+API-Drift, vergiftete Bäume für P0–P7, Freigabe-Radar mit eingefrorenem
+Advisory-Feed, Lebenszyklus und Rückbau, Betriebsfreigabe samt Gegenzeichnung,
+Bestandsvertrag, CI-Verdrahtung, Dokumentation). CI: `.github/workflows/sicherheits-wache.yml`, Job
 **Pillow-Härtung (ImageMath-FPE, Alert Nr. 89)** – hashgesperrte Installation,
 Selbsttests, Bestandsmessung, **Freigabe-Radar (P5)**, Vertragstests.
 Beweisführung: `PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md`.

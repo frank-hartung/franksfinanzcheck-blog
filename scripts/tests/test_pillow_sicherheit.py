@@ -42,6 +42,26 @@ PILLOW_DA = importlib.util.find_spec("PIL") is not None
 INT32_MIN, INT32_MAX = haertung.INT32_MIN, haertung.INT32_MAX
 
 
+# Eine vollständige, absichtlich bis 2099 gültige Betriebsfreigabe. Sie dient
+# nur als Vorlage für Verträge in Tests; die echte Entscheidung steht in
+# `data/pillow_schutz_vertrag.json` und im Betreiber-Dokument.
+_FREIGABE = {
+    "entscheidung": "erteilt_unter_auflage",
+    "ebene": "Test",
+    "am": "2026-12-26",
+    "gilt_fuer_pins": ["13.0.0"],
+    "review_bis": "2099-01-01",
+    "risiko": {"klasse": "niedrig", "eintritt": "x", "auswirkung": "x",
+               "detektion": "x", "kompensation": "x"},
+    "auflagen": ["Haertung aktiv (P2)", "keine Dismissal", "Rueckbau in 14 Tagen"],
+    "gegenzeichnung": {"betreiber": "frank-hartung", "am": None,
+                       "beleg": "ENTSCHEIDUNG-TEST.md"},
+    # Signaturzeile und Kanal werden erst mit einer vollzogenen
+    # Gegenzeichnung gebraucht (siehe BetriebsfreigabeTest).
+    "beendigung": "Fix-Freigabe",
+}
+
+
 def referenz_div(a: int, b: int) -> int:
     """Orakel für die C-Division: Abschneiden zur Null, Sonderfälle des Fixes."""
     if b == 0:
@@ -279,6 +299,7 @@ class WacheRegelnTest(unittest.TestCase):
             "betroffene_pins": ["13.0.0"], "haertung_aktiv": True,
             "rueckbau": {"bedingung": "Pin traegt den Fix",
                          "schritte": ["Freigabe setzen", "aktiv: false"]},
+            "freigabe": _FREIGABE,
             "besitzer": "frank-hartung",
             "schliesspfad": "Pin nachziehen"}, ensure_ascii=False), encoding="utf-8")
 
@@ -383,6 +404,7 @@ class LebenszyklusTest(unittest.TestCase):
         (self.root / "requirements-ci.txt").write_text(
             "pillow==13.0.0 \\\n    --hash=sha256:" + "0" * 64 + "\n", encoding="utf-8")
         (self.root / "data").mkdir()
+        (self.root / "ENTSCHEIDUNG-TEST.md").write_text("# Beleg\n", encoding="utf-8")
         self.schreibe_vertrag()
 
     def tearDown(self):
@@ -398,9 +420,14 @@ class LebenszyklusTest(unittest.TestCase):
             "betroffene_pins": ["13.0.0"], "haertung_aktiv": True,
             "rueckbau": {"bedingung": "Pin traegt den Fix",
                          "schritte": ["Freigabe setzen", "aktiv: false"]},
+            "freigabe": dict(_FREIGABE),
             "besitzer": "frank-hartung", "schliesspfad": "Pin nachziehen",
         }
         daten.update(aenderungen)
+        # Ein zurückgebauter Betrieb hat keine Freigabe für den betroffenen
+        # Zustand mehr – der Datensatz muss das abbilden (P7).
+        if daten.get("haertung_aktiv") is False:
+            daten["freigabe"] = dict(_FREIGABE, entscheidung="zurueckgenommen")
         (self.root / wache.VERTRAG_REL).write_text(
             json.dumps(daten, ensure_ascii=False), encoding="utf-8")
 
@@ -547,6 +574,142 @@ class LebenszyklusTest(unittest.TestCase):
                 "stdout": "", "stderr": ""}
 
 
+class BetriebsfreigabeTest(unittest.TestCase):
+    """P7: Die Freigabe ist eine Entscheidung mit Datum, Adresse und Beleg."""
+
+    def setUp(self):
+        self.temp = tempfile.mkdtemp(prefix="pillow-freigabe-")
+        self.root = Path(self.temp)
+        (self.root / "ENTSCHEIDUNG-TEST.md").write_text("# Beleg\n", encoding="utf-8")
+
+    def tearDown(self):
+        shutil.rmtree(self.temp, ignore_errors=True)
+
+    def pruefe(self, **aenderungen):
+        freigabe = dict(_FREIGABE, **aenderungen.pop("freigabe", {}))
+        vertrag = {"freigabe": freigabe, **aenderungen}
+        bericht = wache.Bericht()
+        wache.pruefe_betriebsfreigabe(
+            bericht, vertrag, self.root,
+            aenderungen.pop("_pin", "13.0.0"),
+            aenderungen.pop("_aktiv", True),
+            aenderungen.pop("_geheilt", False),
+            heute=aenderungen.pop("_heute", None))
+        return bericht
+
+    def test_gueltige_freigabe_ist_gruen_und_wird_genannt(self):
+        bericht = self.pruefe()
+        self.assertEqual(bericht.funde, [])
+        self.assertTrue(any("Betriebsfreigabe" in h for h in bericht.hinweise))
+
+    def test_abgelaufene_freigabe_ist_ein_fund(self):
+        bericht = self.pruefe(freigabe={"review_bis": "2026-12-27"},
+                              _heute=__import__("datetime").date(2027, 1, 1))
+        self.assertTrue(any("abgelaufen" in f.text for f in bericht.funde), bericht.funde)
+
+    def test_freigabe_fuer_andere_fassung_ist_ein_fund(self):
+        bericht = self.pruefe(_pin="13.2.0")
+        self.assertTrue(any("nichts entschieden" in f.text for f in bericht.funde),
+                        bericht.funde)
+
+    def test_geheilte_umgebung_macht_die_freigabe_ungueltig(self):
+        bericht = self.pruefe(_geheilt=True)
+        self.assertTrue(any("zurücknehmen" in f.text for f in bericht.funde),
+                        bericht.funde)
+
+    def test_zurueckgenommene_freigabe_bei_betroffenem_betrieb_ist_ein_fund(self):
+        bericht = self.pruefe(freigabe={"entscheidung": "zurueckgenommen"})
+        self.assertTrue(any("Betrieb ohne Freigabe" in f.text for f in bericht.funde),
+                        bericht.funde)
+
+    def test_zurueckgenommene_freigabe_bei_geheilter_umgebung_ist_gruen(self):
+        bericht = self.pruefe(freigabe={"entscheidung": "zurueckgenommen"},
+                              _geheilt=True, _aktiv=False)
+        self.assertEqual(bericht.funde, [])
+
+    def test_fehlendes_belegdokument_ist_ein_fund(self):
+        bericht = self.pruefe(freigabe={"gegenzeichnung": {
+            "betreiber": "frank-hartung", "am": None, "beleg": "GIBT-ES-NICHT.md"}})
+        self.assertTrue(any("Belegdokument" in f.text for f in bericht.funde),
+                        bericht.funde)
+
+    def test_ausstehende_gegenzeichnung_ist_nur_ein_hinweis(self):
+        bericht = self.pruefe()
+        self.assertEqual(bericht.funde, [])
+        self.assertTrue(any("Gegenzeichnung" in h and "steht aus" in h
+                            for h in bericht.hinweise), bericht.hinweise)
+
+    def test_zurueckgenommene_freigabe_bei_signal_ist_ein_fund(self):
+        """Rückbau + betroffene Umgebung: P6 schlägt zu, auch ohne Freigabe."""
+        bericht = self.pruefe(freigabe={"entscheidung": "zurueckgenommen"}, _aktiv=False)
+        self.assertEqual(bericht.funde, [], "P7 allein ist hier grün")
+        # Die Messung selbst meldet den Widerspruch – siehe Wache P6.
+
+    # --- Gegenzeichnung -------------------------------------------------
+    SIGNIERT = {"betreiber": "frank-hartung", "am": "2026-12-26",
+                "kanal": "Arena-Session", "beleg": "ENTSCHEIDUNG-TEST.md",
+                "beleg_zeile": "**Gegengezeichnet:** frank-hartung · 2026-12-26"}
+
+    def _signiere(self, **aenderungen):
+        zeile = self.SIGNIERT["beleg_zeile"]
+        (self.root / "ENTSCHEIDUNG-TEST.md").write_text(
+            f"# Beleg\n\n{zeile}\n", encoding="utf-8")
+        return self.pruefe(freigabe={"gegenzeichnung": dict(self.SIGNIERT, **aenderungen)})
+
+    def test_vollzogene_gegenzeichnung_wird_bestaetigt(self):
+        bericht = self._signiere()
+        self.assertEqual(bericht.funde, [])
+        self.assertTrue(any("Gegengezeichnet von frank-hartung" in h
+                            for h in bericht.hinweise), bericht.hinweise)
+        self.assertFalse(any("steht aus" in h for h in bericht.hinweise))
+
+    def test_gegenzeichnung_in_der_zukunft_ist_ein_fund(self):
+        bericht = self._signiere(am="2098-01-01")
+        self.assertTrue(any("Zukunft" in f.text for f in bericht.funde), bericht.funde)
+
+    def test_signaturzeile_muss_im_beleg_stehen(self):
+        (self.root / "ENTSCHEIDUNG-TEST.md").write_text("# Beleg\n", encoding="utf-8")
+        bericht = self.pruefe(freigabe={"gegenzeichnung": dict(self.SIGNIERT)})
+        self.assertTrue(any("Signaturzeile" in f.text for f in bericht.funde),
+                        bericht.funde)
+
+    def test_unterschrift_ohne_kanal_wird_abgewiesen(self):
+        with self.assertRaises(ValueError):
+            wache._pruefe_freigabe({"freigabe": dict(
+                _FREIGABE, gegenzeichnung=dict(self.SIGNIERT, kanal=""))})
+
+    def test_unterschrift_vor_der_entscheidung_wird_abgewiesen(self):
+        with self.assertRaises(ValueError):
+            wache._pruefe_freigabe({"freigabe": dict(
+                _FREIGABE, gegenzeichnung=dict(self.SIGNIERT, am="2026-01-01"))})
+
+    def test_unterschrift_ohne_signaturzeile_wird_abgewiesen(self):
+        ohne = {k: v for k, v in self.SIGNIERT.items() if k != "beleg_zeile"}
+        with self.assertRaises(ValueError):
+            wache._pruefe_freigabe({"freigabe": dict(
+                _FREIGABE, gegenzeichnung=ohne)})
+
+    # --- Struktur des Datensatzes ---------------------------------------
+    def test_unbekannte_entscheidung_wird_abgewiesen(self):
+        with self.assertRaises(ValueError):
+            wache._pruefe_freigabe({"freigabe": dict(_FREIGABE, entscheidung="egal")})
+
+    def test_auflagen_ohne_kern_sind_keine_freigabe(self):
+        with self.assertRaises(ValueError):
+            wache._pruefe_freigabe({"freigabe": dict(
+                _FREIGABE, auflagen=["Bitte aufpassen", "Sonstiges", "Diverses"])})
+
+    def test_freigabe_die_vor_ihrer_erteilung_ablaeuft_wird_abgewiesen(self):
+        with self.assertRaises(ValueError):
+            wache._pruefe_freigabe({"freigabe": dict(
+                _FREIGABE, am="2026-12-26", review_bis="2026-01-01")})
+
+    def test_risikofelder_sind_pflicht(self):
+        with self.assertRaises(ValueError):
+            wache._pruefe_freigabe({"freigabe": dict(
+                _FREIGABE, risiko={"klasse": "niedrig"})})
+
+
 class BestandTest(unittest.TestCase):
     """Der ausgelieferte Bestand selbst – der Dauervertrag."""
 
@@ -575,6 +738,20 @@ class BestandTest(unittest.TestCase):
         for eintrag in vertrag["advisories"]:
             self.assertIn("betroffen", eintrag)
             self.assertIn("fix_in_freigabe", eintrag)
+
+    def test_gegenzeichnung_des_betreibers_ist_vollzogen(self):
+        """Papier und Datensatz nennen dieselbe Unterschrift."""
+        vertrag = wache.vertrag_lesen(ROOT)
+        gegen = vertrag["freigabe"]["gegenzeichnung"]
+        self.assertEqual(gegen["betreiber"], "frank-hartung")
+        self.assertEqual(gegen["am"], "2026-12-26")
+        self.assertIn("Arena-Session", gegen["kanal"])
+        beleg = (ROOT / gegen["beleg"]).read_text(encoding="utf-8")
+        self.assertIn(gegen["beleg_zeile"], beleg)
+        # Und die Wache führt keine offene Gegenzeichnung mehr.
+        bericht = wache.pruefe_bestand(ROOT)
+        self.assertFalse(any("steht aus" in h for h in bericht.hinweise), bericht.hinweise)
+        self.assertTrue(any("Gegengezeichnet" in h for h in bericht.hinweise))
 
     def test_lebenszyklus_ist_verankert(self):
         vertrag = wache.vertrag_lesen(ROOT)
