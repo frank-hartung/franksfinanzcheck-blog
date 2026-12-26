@@ -22,4 +22,4 @@ edge-tts==7.4.2
 miniaudio==1.73
 # Piper 1.9 renamed its CLI; ff_voice_backends prefers `piper-tts`
 # and retains `piper` as a backward-compatible fallback.
-piper-tts==1.9.0
+piper-tts==1.9.1

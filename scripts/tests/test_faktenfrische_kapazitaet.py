@@ -1321,7 +1321,9 @@ class AusfallToleranzTest(unittest.TestCase):
     (`data/agent_reach/faktenfrische.yaml`), nicht auf einen Teststand.
 
     Gemessen am 26.12.2026 (183 Artikel, Stand 25.12.2026): Sockel 20 → 9,
-    21 → 6, 22 → 3, 23 → 0 zusätzliche Lücken; deshalb Sockel 23.
+    21 → 6, 22 → 3, 23 → 0 zusätzliche Lücken. Mit der arbeitsbaren Auswahl
+    des Budgets (WF-AFEB, #1704) verschieben sich die Prüfreihenfolgen:
+    Sockel 23 → 5, Sockel 25 → 0 Lücken. Deshalb Sockel 25.
     Die reale Providerverfügbarkeit ist damit
     nicht nachgewiesen.
     Fachintervalle bleiben unverändert. Gemessen wird mit der ECHTEN Automatik

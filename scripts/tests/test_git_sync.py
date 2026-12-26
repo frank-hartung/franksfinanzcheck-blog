@@ -1755,5 +1755,52 @@ class TestPushHaertung1244(GitSyncTestBase):
         self.assertIn("zuletzt: push_rennen", out)
 
 
+class AutostashRestTests(GitSyncTestBase):
+    """21.12.2026 (WF-AFEB / #1350): Ein Rest im Baum darf den Tagesertrag nicht kosten.
+
+    BEFUND: Der Faktenfrische-Lauf 50798499224 hatte Recherche, Fachprüfung und
+    F4-Autopilot vollständig erledigt und verlor am Ende alles an einem
+    Autostash-Konflikt („Kein Push"). `main` alterte weiter, die
+    Release-Scorecard maß am nächsten Tag dieselben 49 blockierten Artikel und
+    blieb rot – obwohl die Ursache an diesem Tag bereits behoben war.
+
+    Der Test hält beide Seiten des Vertrags fest: Der Commit (der Auftrag)
+    landet, der Rest (kein Auftrag) bleibt BEWEISBAR im Stash, und der Baum ist
+    danach sauber – keine Konfliktmarker, die Notbremsen oder Folgeschritte
+    blockieren. Genau dieser Fall trat auch mit Git 2.39 (CI) auf, das den
+    gescheiterten Autostash mit Exit 0 meldet.
+    """
+
+    def test_autostash_konflikt_kostet_den_push_nicht(self):
+        # Ein paralleler Bot schreibt dieselbe Zeile auf origin …
+        self._commit(self.bot_a, "README.md", "# Start\n\nparallel\n", "A: parallel")
+        subprocess.run(["git", "-C", str(self.bot_a), "push", "-q", "origin", "main"],
+                       check=True)
+        # … Klon B hat dazu einen UNCOMMITTETEN Rest (kein Auftrag dieses Commits)
+        (self.bot_b / "README.md").write_text("# Start\n\nlokal-rest\n", encoding="utf-8")
+        # … und den eigentlichen Auftrag, den git_sync committen soll.
+        (self.bot_b / "FOO-REPORT.md").write_text("# Report\n", encoding="utf-8")
+
+        res = self.run_sync(["chore: Tagesertrag", "FOO-REPORT.md"])
+        out = res.stdout + res.stderr
+        self.assertEqual(res.returncode, 0, out)
+        # Der Auftrag ist auf origin angekommen – vorher verlor genau das der Lauf.
+        self.assertIn("FOO-REPORT.md", self.origin_files())
+        self.assertIn("chore: Tagesertrag", self.origin_log())
+        # Der Rest ist NICHT verloren: er liegt im Stash und wird benannt.
+        stash = subprocess.run(["git", "-C", str(self.bot_b), "stash", "list"],
+                               capture_output=True, text=True, check=True).stdout
+        self.assertIn("stash@{0}", stash)
+        self.assertIn("Reständer", out)
+        # Der Baum ist sauber – kein Konfliktmarker, kein unmerged Pfad.
+        self.assertNotIn("<<<<<<<", (self.bot_b / "README.md").read_text(encoding="utf-8"))
+        status = subprocess.run(["git", "-C", str(self.bot_b), "status", "--porcelain"],
+                                capture_output=True, text=True, check=True).stdout
+        self.assertEqual(status.strip(), "", f"Baum nicht sauber: {status!r}")
+        # Der parallele Stand gilt (die Reständer waren kein Auftrag).
+        self.assertIn("parallel", (self.bot_b / "README.md").read_text(encoding="utf-8"))
+
+
+
 if __name__ == "__main__":
     unittest.main()
