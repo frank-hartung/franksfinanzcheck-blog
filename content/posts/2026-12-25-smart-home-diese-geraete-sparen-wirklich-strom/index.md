@@ -129,7 +129,7 @@ Ja, solange das Heizsystem kompatibel ist. Prüfe vorher die Anschlussmöglichke
 
 Der nächste Schritt ist klar: Nutze den **Franks Fixkosten‑Kompass** und gehe den 4K‑Prüfpfad durch. Erfasse zuerst deine wiederkehrenden Kosten, rechne die Konditionen jeder Smart‑Home‑Lösung nach und sichere dir die Kündigungsfristen, bevor du dich entscheidest. So behältst du die Kontrolle und vermeidest Überraschungen.
 
-[Jetzt Strom‑ & Gaspreise vergleichen](/go/allgemein/){: rel="sponsored"}
+[Jetzt Strom‑ & Gaspreise vergleichen](/go/gas/){: rel="sponsored"}
 
 
 ---

@@ -1,11 +1,13 @@
 {
- "generated_at": "2026-12-25 11:16:44 UTC",
+ "generated_at": "2026-12-26 10:46:05 UTC",
  "exit_code": 0,
  "modus": "FIX",
- "checked_articles": 182,
- "checked_links": 417,
- "healed_count": 0,
- "healed": [],
+ "checked_articles": 184,
+ "checked_links": 424,
+ "healed_count": 1,
+ "healed": [
+  "2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom: IW1 L102: /go/allgemein/ → /go/gas/ · Anker „Jetzt Strom‑ & Gaspreise vergleichen“ → „Jetzt Strom‑ & Gaspreise vergleichen“"
+ ],
  "findings": [
   {
    "code": "IW2",
@@ -32,7 +34,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 38,
+   "line": 41,
    "route": "strom",
    "slot": "top",
    "owner": "human",
@@ -43,7 +45,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 213,
+   "line": 216,
    "route": "strom",
    "slot": "end",
    "owner": "human",
@@ -383,8 +385,8 @@
   },
   {
    "code": "IW2",
-   "slug": "2026-12-24-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-   "line": 19,
+   "slug": "2026-12-25-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "line": 18,
    "route": "reisen",
    "slot": "top",
    "owner": "human",
@@ -393,8 +395,41 @@
    "problem": "top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
   },
   {
+   "code": "IW2",
+   "slug": "2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom",
+   "line": 10,
+   "route": "allgemein",
+   "slot": "top",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "top-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Stromtarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom",
+   "line": 46,
+   "route": "allgemein",
+   "slot": "mid",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "mid-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Stromtarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom",
+   "line": 107,
+   "route": "allgemein",
+   "slot": "end",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Stromtarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
    "code": "IW4",
-   "slug": "2026-12-24-waeschetrockner-kosten-im-vergleich",
+   "slug": "2026-12-25-waeschetrockner-kosten-im-vergleich",
    "line": 14,
    "route": "strom",
    "slot": "top",
@@ -405,7 +440,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-24-waeschetrockner-kosten-im-vergleich",
+   "slug": "2026-12-25-waeschetrockner-kosten-im-vergleich",
    "line": 68,
    "route": "strom",
    "slot": "mid",
@@ -416,8 +451,8 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-24-waeschetrockner-kosten-im-vergleich",
-   "line": 134,
+   "slug": "2026-12-25-waeschetrockner-kosten-im-vergleich",
+   "line": 138,
    "route": "strom",
    "slot": "end",
    "owner": "human",
@@ -427,8 +462,8 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-24-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
-   "line": 16,
+   "slug": "2026-12-25-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "line": 12,
    "route": "strom",
    "slot": "top",
    "owner": "human",
@@ -438,8 +473,8 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-24-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
-   "line": 74,
+   "slug": "2026-12-25-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "line": 69,
    "route": "strom",
    "slot": "mid",
    "owner": "human",
@@ -449,8 +484,8 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-24-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
-   "line": 156,
+   "slug": "2026-12-25-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "line": 151,
    "route": "strom",
    "slot": "end",
    "owner": "human",
