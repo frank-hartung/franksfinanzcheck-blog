@@ -59,10 +59,16 @@ jobs:
           persist-credentials: false
 
       - name: Ref-Guard (Deploys nur von main, vor jeder Freigabe)
+        # Kein `${{ }}` im Skript (Template-Injection, #1691-Nachlauf): Der Ref
+        # kommt über die Umgebung herein und wird dort nur GELESEN. Ein Ref-Name
+        # kann Anführungszeichen oder `$(…)` enthalten – im Skript wäre das
+        # ausführbarer Code.
+        env:
+          REF: ${{ github.ref }}
         run: |
           set -euo pipefail
-          if [ "${{ github.ref }}" != "refs/heads/main" ]; then
-            echo "::error::Der Automation-Takt wird nur von refs/heads/main deployt (Ref: ${{ github.ref }})."
+          if [ "$REF" != "refs/heads/main" ]; then
+            echo "::error::Der Automation-Takt wird nur von refs/heads/main deployt (Ref: $REF)."
             exit 1
           fi
 
@@ -97,10 +103,12 @@ jobs:
           persist-credentials: false
 
       - name: Ref-Guard (nach Freigabe erneut, fail-closed)
+        env:
+          REF: ${{ github.ref }}
         run: |
           set -euo pipefail
-          if [ "${{ github.ref }}" != "refs/heads/main" ]; then
-            echo "::error::Der Automation-Takt wird nur von refs/heads/main deployt (Ref: ${{ github.ref }})."
+          if [ "$REF" != "refs/heads/main" ]; then
+            echo "::error::Der Automation-Takt wird nur von refs/heads/main deployt (Ref: $REF)."
             exit 1
           fi
 
