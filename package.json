@@ -389,7 +389,7 @@
     "test:rechner": "node --test tools/ff-rechner.test.cjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@sparticuz/chromium": "153.0.0",
     "axe-core": "4.14.1",
     "jsdom": "^31.0.1",
