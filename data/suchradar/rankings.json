@@ -1,28 +1,8 @@
 {
- "stand": "2026-12-24T14:57:14.013355+02:00",
+ "stand": "2026-12-26T14:04:19.674918+02:00",
  "rankings": [
   {
-   "anfrage": "FranksFinanzcheck",
-   "eigener_rang": 1,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "https://franksfinanzcheck.de/ueber/",
-   "quelle": "searxng",
-   "sichtbar": true
-  },
-  {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Energiesparen",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -152,17 +132,37 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Ferienwohnung Vergleich",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Festgeld",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Fixkosten senken",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
    "titel": "",
    "url": "",
-   "quelle": "searxng",
+   "quelle": "wikipedia",
    "sichtbar": false
   },
   {
-   "anfrage": "Haushaltsbudget Rechner",
+   "anfrage": "FranksFinanzcheck",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,

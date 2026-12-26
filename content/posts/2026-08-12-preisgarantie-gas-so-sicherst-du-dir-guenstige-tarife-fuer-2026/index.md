@@ -17,7 +17,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: f59bcd21b6cd5cae00e9185f1e8601b9a03016c29fdf969ff22ec356ce351de8
+    sha256: 4e7c0012df13277c9c4e2b1b7ec6f19216ef1715429c5a4206fb364d8d7ef0cd
     geprueft_am: 2026-12-25
 kurzantwort: "Für einen belastbaren Gasvergleich brauchst du Postleitzahl und echten Jahresverbrauch. Blende Boni zunächst aus, sortiere nach Gesamtpreis und prüfe anschließend Arbeitspreis, Grundpreis, Vertragslaufzeit, Kündigungsfrist und Garantieumfang auf der Anbieterseite. Rechne Jahr eins und das Folgejahr getrennt; meide Vorkasse und unpassende Paketmengen."
 social_posted: true

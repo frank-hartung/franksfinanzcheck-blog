@@ -33,7 +33,24 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 44333e5db636e2ede2f1dd5eafa6de775aefa1f07df24d35464fa948d1f89b5e
     geprueft_am: 2026-12-18
-faktencheck: 2026-12-25
+faktencheck: 2026-12-26
+quellen:
+  - id: "Q1"
+    titel: "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q2"
+    titel: "Announcement of the basic rate of interest as of 1 January 2027: adjustment to 2.02 %"
+    url: "https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q3"
+    titel: "EZB aktualisiert makroprudenzielle Strategie für den Bankensektor und legt Fokus auf Aufbau freigebbarer Kapitalpuffer"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q4"
+    titel: "Referenzseite bundesbank.de"
+    url: "https://www.bundesbank.de/de/presse/pressenotizen"
+    herausgeber: "Deutsche Bundesbank"
 ---
 
 Notgroschen aufbauen schritt für schritt im Check: Stell dir vor, dein Auto gibt am Montagmorgen den Geist auf. Die Reparatur kostet hunderte Euro. Oder deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) flutet plötzlich das Badezimmer. Solche Momente lösen bei vielen Menschen Panik aus.

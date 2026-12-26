@@ -1,0 +1,24 @@
+{{- /* Zurückgehaltene Beiträge kehren bei Freigabe automatisch zurück.
+       Fehlende Quelldateien bleiben dagegen ein harter Konfigurationsfehler. */ -}}
+{{- $cards := slice -}}
+{{- range .Params.startauswahl -}}
+  {{- $guide := site.GetPage .page -}}
+  {{- if and $guide (not $guide.Draft) -}}
+    {{- $cards = $cards | append (dict "guide" $guide "teaser" .teaser) -}}
+  {{- else if fileExists (printf "content%s/index.md" .page) -}}
+    {{- warnf "Startauswahl: Ratgeber %s nicht veröffentlicht, Karte ausgelassen" .page -}}
+  {{- else -}}
+    {{- errorf "Startauswahl: Ratgeber %s fehlt" .page -}}
+  {{- end -}}
+{{- end -}}
+{{- with $cards }}
+<section class="ff-startauswahl" aria-labelledby="startauswahl">
+  <header class="ff-topics-heading"><p class="ff-topics-eyebrow">Redaktionelle Auswahl</p>
+    <h2 id="startauswahl">Ratgeber für deinen Fixkosten-Check</h2></header>
+  <ul class="ff-topics-grid" role="list">
+    {{- range . }}
+      <li><article class="ff-startkarte"><h3><a href="{{ .guide.RelPermalink }}">{{ .guide.Title }}</a></h3><p class="ff-topic-description">{{ .teaser }}</p></article></li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}

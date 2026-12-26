@@ -28,6 +28,7 @@ cover:
 pin_title: "Zweite Welle Gaspreis-Anpassung: Jetzt sichern"
 pin_description: "*Werbung | Zweite Welle Gaspreis-Anpassung: Jetzt sichern – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen, Checklisten… Mehr Spartipps auf FranksFinanzcheck! #gastarif #wechseln #heizkosten"
 faktencheck: 2026-12-09
+kurzantwort: "Du sicherst die zweite Welle, indem du bis spätestens 31. Mai 2024 bei deinem Anbieter den Wechsel‑ oder Anpassungsantrag stellst und dabei den aktuellen Grundversorgungszuschlag von 6,5 % in deine Rechnung einbeziehst. Der Antrag muss per Online‑Formular oder unterschriebenem Schreiben eingereicht werden."
 ---
 
 Im Herbst steigt der Abschlag für Gas oft plötzlich. Das passiert vielen Kunden, wenn die Versorger die Preise anpassen. Die Firmen geben höhere Kosten für den Einkauf weiter. Du fragst dich: Kann ich jetzt noch etwas tun?

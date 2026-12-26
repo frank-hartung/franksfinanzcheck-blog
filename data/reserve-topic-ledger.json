@@ -95,16 +95,16 @@
   "DSL-Anbieter wechseln: Wie du den besten Tarif findest": {
     "fehler": 2,
     "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-12-24",
-    "sperre_bis": "2026-12-25"
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-26",
+    "sperre_bis": "2026-12-27"
   },
   "DSL-Tarife im Vergleich: Die günstigsten Anbieter": {
     "fehler": 1,
     "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
-    "infra_fehler": 2,
-    "letzter_versuch": "2026-12-24",
-    "sperre_bis": "2026-12-25"
+    "infra_fehler": 3,
+    "letzter_versuch": "2026-12-26",
+    "sperre_bis": "2027-01-02"
   },
   "DSL-Tarife im Vergleich: Welcher ist der beste?": {
     "fehler": 2,
@@ -116,17 +116,17 @@
   "DSL-Tarife mit hoher Geschwindigkeit vergleichen": {
     "fehler": 2,
     "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-12-24",
-    "sperre_bis": "2026-12-25"
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-26",
+    "sperre_bis": "2026-12-27"
   },
   "Dein Online-Banking und Kontomanagement optimieren": {
     "abgleich_fehler": 2,
     "fehler": 2,
     "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-12-24",
-    "sperre_bis": "2026-12-25"
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-26",
+    "sperre_bis": "2026-12-27"
   },
   "Die Vorteile von Online-Konten und wie du sie nutzt": {
     "abgleich_fehler": 2,
@@ -168,9 +168,9 @@
   "Dispozinsen legal vermeiden: Die 3 besten Girokonten für den Kontowechsel": {
     "fehler": 1,
     "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-12-24",
-    "sperre_bis": "2026-12-25"
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-26",
+    "sperre_bis": "2026-12-27"
   },
   "E-Auto laden: So senkst du deine Stromkosten": {
     "abgleich_fehler": 2,
@@ -239,9 +239,9 @@
     "abgleich_fehler": 1,
     "fehler": 0,
     "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-12-24",
-    "sperre_bis": "2026-12-25"
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-25",
+    "sperre_bis": "2026-12-26"
   },
   "Fahrradversicherung fürs E-Bike: Lohnt sich der Schutz?": {
     "abgleich_fehler": 1,
@@ -259,10 +259,11 @@
     "sperre_bis": "2027-05-17"
   },
   "Fitnessstudio: So beendest du die Mitgliedschaft ohne Friststress": {
-    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
-    "infra_fehler": 2,
-    "letzter_versuch": "2026-12-24",
-    "sperre_bis": "2026-12-25"
+    "fehler": 1,
+    "grund": "3 Versuche ohne Erfolg [inhalt] (Profi-Gate: nur 949 Wörter / 7230 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 57.2 < 60 (hartes Publish-Kriterium R6/#585) – kürzere Sätze",
+    "infra_fehler": 0,
+    "letzter_versuch": "2026-12-26",
+    "sperre_bis": "2026-12-29"
   },
   "Flugverspätung: So bekommst du deine Entschädigung": {
     "fehler": 0,
@@ -313,17 +314,17 @@
   "Geld-Vorsätze 2027: Die 8 Neujahrsziele, die wirklich funktionieren": {
     "abgleich_fehler": 2,
     "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ); leere Antwort (GEMINI))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-11-25",
-    "sperre_bis": "2026-11-26"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-25",
+    "sperre_bis": "2026-12-26"
   },
   "Gemeinschaftskonto für Paare: So teilt ihr Kosten fair": {
     "fehler": 1,
     "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-12-24",
-    "sperre_bis": "2026-12-25"
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-26",
+    "sperre_bis": "2026-12-27"
   },
   "Geschenkkarten: Worauf du beim Aufladen achtest": {
     "fehler": 0,
@@ -359,9 +360,9 @@
   "Gäste-WLAN einrichten: So trennst du Besuch vom eigenen Netz": {
     "fehler": 1,
     "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-12-24",
-    "sperre_bis": "2026-12-25"
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-26",
+    "sperre_bis": "2026-12-27"
   },
   "Günstige Flüge für den Spätsommer finden": {
     "fehler": 1,
@@ -452,9 +453,9 @@
   "Interrail und Bahncard: Günstig mit dem Zug durch Europa": {
     "fehler": 1,
     "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-12-24",
-    "sperre_bis": "2026-12-25"
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-26",
+    "sperre_bis": "2026-12-27"
   },
   "Jahreskosten fürs Auto minimieren": {
     "abgleich_fehler": 1,
@@ -505,9 +506,9 @@
     "abgleich_fehler": 2,
     "fehler": 1,
     "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-12-24",
-    "sperre_bis": "2026-12-25"
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-26",
+    "sperre_bis": "2026-12-27"
   },
   "Kontowechselservice nutzen: So zieht dein Gehalt automatisch um": {
     "fehler": 1,
@@ -637,9 +638,9 @@
   "Seniorenkonto: Worauf es bei Kontoführung und Zugang ankommt": {
     "fehler": 1,
     "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-12-24",
-    "sperre_bis": "2026-12-25"
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-26",
+    "sperre_bis": "2026-12-27"
   },
   "Smart Home: Diese Geräte sparen wirklich Strom": {
     "abgleich_fehler": 2,
@@ -659,9 +660,9 @@
   },
   "Sparziel sichtbar machen: So bleiben deine Vorsätze im Alltag": {
     "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
-    "infra_fehler": 2,
-    "letzter_versuch": "2026-12-24",
-    "sperre_bis": "2026-12-25"
+    "infra_fehler": 3,
+    "letzter_versuch": "2026-12-25",
+    "sperre_bis": "2027-01-01"
   },
   "Spülmaschine: So wird sie wirklich voll und sparsam": {
     "fehler": 0,
@@ -710,11 +711,11 @@
     "sperre_bis": "2026-10-29"
   },
   "Strom-Nachzahlung vermeiden: So berechnest du die richtigen Abschläge": {
-    "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GEMINI); leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-11-25",
-    "sperre_bis": "2026-11-26"
+    "fehler": 2,
+    "grund": "3 Versuche ohne Erfolg [inhalt] (Profi-Gate: nur 803 Wörter / 6230 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 49.3 < 60 (hartes Publish-Kriterium R6/#585) – kürzere Sätze",
+    "infra_fehler": 0,
+    "letzter_versuch": "2026-12-25",
+    "sperre_bis": "2026-12-28"
   },
   "Stromanbieter wechseln und bis zu 300 Euro sparen": {
     "abgleich_fehler": 2,
@@ -765,17 +766,17 @@
   },
   "Stromspeicher fürs Eigenheim: Lohnt sich die Anschaffung?": {
     "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ); leere Antwort (GEMINI))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-11-25",
-    "sperre_bis": "2026-11-26"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-25",
+    "sperre_bis": "2026-12-26"
   },
   "Städtetrip im Winter: So planst du die Tageskasse": {
-    "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-12-24",
-    "sperre_bis": "2026-12-25"
+    "fehler": 2,
+    "grund": "3 Versuche ohne Erfolg [inhalt] (Profi-Gate: nur 995 Wörter / 7433 Zeichen (Premium: ≥1.400 Wörter und ≥10.000 Zeichen); Lesbarkeit: Flesch 56.6 < 60 (hartes Publish-Kriterium R6/#585) – kürzere Sätze",
+    "infra_fehler": 0,
+    "letzter_versuch": "2026-12-26",
+    "sperre_bis": "2026-12-29"
   },
   "Undichte Fenster abdichten: Was bei alten Rahmen zuerst hilft": {
     "fehler": 0,
@@ -881,10 +882,10 @@
   },
   "Weihnachtsgeld klug einsetzen: Tilgen, sparen oder genießen?": {
     "fehler": 1,
-    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ); leere Antwort (GEMINI))",
-    "infra_fehler": 1,
-    "letzter_versuch": "2026-11-25",
-    "sperre_bis": "2026-11-26"
+    "grund": "3 Versuche ohne Erfolg [infra] (leere Antwort (GROQ))",
+    "infra_fehler": 2,
+    "letzter_versuch": "2026-12-25",
+    "sperre_bis": "2026-12-26"
   },
   "Wie du deine Bankgebühren um 50 % reduzieren kannst": {
     "abgleich_fehler": 1,

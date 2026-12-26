@@ -1,10 +1,10 @@
 {
  "https://paulgo.io": {
-  "erfolge": 52,
+  "erfolge": 53,
   "fehler": 0,
-  "letzte_antwort": "2026-12-24T14:49:40.836070+02:00",
+  "letzte_antwort": "2026-12-25T14:39:55.944316+02:00",
   "letzter_fehler": "",
-  "letzte_dauer_ms": 7006.5
+  "letzte_dauer_ms": 6256.7
  },
  "https://opnxng.com": {
   "erfolge": 35,

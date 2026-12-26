@@ -1,16 +1,16 @@
 {
   "slug": "2026-12-18-finanzielle-freiheit",
   "titel": "Notgroschen aufbauen schritt für schritt: Sparplan",
-  "erzeugt": "2026-12-25 11:46 UTC",
+  "erzeugt": "2026-12-26 11:15 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 2 Tagen (Intervall 45 Tage)",
-    "alter_tage": 2,
+    "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
+    "alter_tage": 1,
     "intervall": 45,
-    "frist": "2027-02-06",
-    "restlaufzeit": 43
+    "frist": "2027-02-08",
+    "restlaufzeit": 44
   },
   "geo": {
     "punkte": 5,
@@ -108,34 +108,9 @@
       "zitierbar": false
     }
   ],
-  "befunde": [
-    {
-      "typ": "luecke",
-      "text": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben.",
-      "stelle": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
-    },
-    {
-      "typ": "luecke",
-      "text": "Achte bei der Wahl des Kontos auf die Einlagensicherung. Dein Geld muss geschützt sein. Vermeide riskante Anlagen für deinen Notgroschen.",
-      "stelle": "Achte bei der Wahl des Kontos auf die Einlagensicherung. Dein Geld muss geschützt sein. Vermeide riskante Anlagen für deinen Notgroschen.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100"
-    },
-    {
-      "typ": "luecke",
-      "text": "Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel.",
-      "stelle": "Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel.",
-      "beleg": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410"
-    },
-    {
-      "typ": "luecke",
-      "text": "Die wirtschaftliche Lage hat sich verändert. Die Preise für Dienstleistungen sind gestiegen.",
-      "stelle": "Die wirtschaftliche Lage hat sich verändert. Die Preise für Dienstleistungen sind gestiegen.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
-    }
-  ],
+  "befunde": [],
   "fehler": [],
-  "fassung_sha256": "9447b48003c32e0690defa150289ff3cec0371e610b83f28847a93d1c8b0bd91",
-  "text_sha256": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fassung_sha256": "5792b7c1f026d1d1d015b5d3ff22b6a0893b71f872d477967eec76a6bd3a1791",
+  "text_sha256": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
 }
