@@ -2,17 +2,17 @@
   "target": 6,
   "ready": 0,
   "pool_size": 11,
-  "generated_at": "2026-12-25T20:11:02Z",
+  "generated_at": "2026-12-26T11:07:27Z",
   "candidates": [
     {
-      "slug": "2026-12-25-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+      "slug": "2026-12-26-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "ready": false,
-      "sha256": "d9439b8c98bc3f72aadf2d42d669f8f2808176c7762f3a06e5e70fd6ff4c7b31",
-      "flesch": 61.0,
-      "measured_at": "2026-12-25T20:09:24Z",
+      "sha256": "8e7768fde659c9dbba51da313f0dd9b4e41067df04c681182bf74e1de5631fd8",
+      "flesch": 61.3,
+      "measured_at": "2026-12-26T11:04:36Z",
       "reason": "Textverständnis-Gate nicht bestanden: R17-KEYWORD-DOPPEL: Verb „vergleichen“ steht zweimal im selben Satz: „Wer jetzt seine Kosten prüfen möchte, kann hier direkt vergleichen:   Reiseangebote vergleichen.“ – Keyword in eine fertige Satzscha",
       "details": [
-        "🛑 2026-12-25-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
+        "🛑 2026-12-26-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
         "Textverständnis-Gate nicht bestanden: R17-KEYWORD-DOPPEL: Verb „vergleichen“ steht zweimal im selben Satz: „Wer jetzt seine Kosten prüfen möchte, kann hier direkt vergleichen:   Reiseangebote vergleichen.“ – Keyword in eine fertige Satzschablone gestanzt, bitte neu formulieren",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
@@ -29,14 +29,14 @@
       }
     },
     {
-      "slug": "2026-12-25-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "slug": "2026-12-26-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "ready": false,
-      "sha256": "a4fff85acb14fdac9638bd34824609813df36fffe451add2449fe7b881cdfd1f",
+      "sha256": "d571b31f26c923478a598a4cbfaecac10dcff014291d93abe63139fade12e18f",
       "flesch": 60.2,
-      "measured_at": "2026-12-25T20:09:55Z",
+      "measured_at": "2026-12-26T11:05:29Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
-        "🛑 2026-12-25-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
+        "🛑 2026-12-26-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
         "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
@@ -53,11 +53,11 @@
       }
     },
     {
-      "slug": "2026-12-25-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
+      "slug": "2026-12-26-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
       "ready": false,
-      "sha256": "dc34e0537ec9355cbee8a298ca4c98066c8c590389a085af5034d733c50085bc",
+      "sha256": "d818ef211cd7068512bd5ba5e95141875aaab17c338c8f48f803badd606623d6",
       "flesch": 61.1,
-      "measured_at": "2026-12-25T20:09:57Z",
+      "measured_at": "2026-12-26T11:05:32Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1207 Wörter / 8924 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1207 Wörter / 8924 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -74,14 +74,14 @@
       }
     },
     {
-      "slug": "2026-12-25-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
+      "slug": "2026-12-26-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
       "ready": false,
-      "sha256": "d1bf61cb1e5323b206c3265d0df9f9cf1cdc198ffc133d2ccf06032ab242ba5b",
+      "sha256": "8a3a664e192b85a4b8fc5f552746429ff220183784dff7398bfbc8b995c98b64",
       "flesch": 66.5,
-      "measured_at": "2026-12-25T20:10:26Z",
+      "measured_at": "2026-12-26T11:06:22Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
-        "🛑 2026-12-25-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
+        "🛑 2026-12-26-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
       ],
@@ -97,11 +97,11 @@
       }
     },
     {
-      "slug": "2026-12-25-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "slug": "2026-12-26-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "ready": false,
-      "sha256": "f186d111d38091b62b689d21565c568e54a43606a3542b618dc631a6f70acc3c",
+      "sha256": "6dec880dd9e01b0deeaacee651ed73e669b3cb987351c18933787feffa0b1862",
       "flesch": 62.1,
-      "measured_at": "2026-12-25T20:10:28Z",
+      "measured_at": "2026-12-26T11:06:26Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 832 Wörter / 6010 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 832 Wörter / 6010 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -118,14 +118,14 @@
       }
     },
     {
-      "slug": "2026-12-25-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
+      "slug": "2026-12-26-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
       "ready": false,
-      "sha256": "deb7b9e63981e9486ecc584f30838078f6e18a0dfd110472a7351ca2cb407c15",
+      "sha256": "6a2cd3ea8c92d2961aaf606297042527c2b67c4e643706496478f7c6706394b5",
       "flesch": 61.1,
-      "measured_at": "2026-12-25T20:10:56Z",
+      "measured_at": "2026-12-26T11:07:14Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
-        "🛑 2026-12-25-stromspar-apps-so-findest-du-stromfresser-im-haushalt: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
+        "🛑 2026-12-26-stromspar-apps-so-findest-du-stromfresser-im-haushalt: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
       ],
@@ -141,11 +141,11 @@
       }
     },
     {
-      "slug": "2026-12-25-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
+      "slug": "2026-12-26-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
       "ready": false,
-      "sha256": "16f047961d176dc5b2ed230ccd74bb44c6e3c1992063f5ff2d3cfb32dd43c06f",
+      "sha256": "8005d3a26479d8187db8669353303ec0224710afd071453b44eff63dc8d0915e",
       "flesch": 63.1,
-      "measured_at": "2026-12-25T20:10:57Z",
+      "measured_at": "2026-12-26T11:07:17Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1027 Wörter / 6955 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1027 Wörter / 6955 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
@@ -163,11 +163,11 @@
       }
     },
     {
-      "slug": "2026-12-25-waeschetrockner-kosten-im-vergleich",
+      "slug": "2026-12-26-waeschetrockner-kosten-im-vergleich",
       "ready": false,
-      "sha256": "12c8c437c85dfcdabc66abbafd66039d40dd946da9e10d8b1ef7095d13ac0adf",
+      "sha256": "477147907d922cf74ca82d9e567d7c91ba54a2719b7bc581dc39f3d0f469be25",
       "flesch": 60.7,
-      "measured_at": "2026-12-25T20:10:59Z",
+      "measured_at": "2026-12-26T11:07:19Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
@@ -185,11 +185,11 @@
       }
     },
     {
-      "slug": "2026-12-25-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+      "slug": "2026-12-26-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
       "ready": false,
-      "sha256": "01fdb7c2f320db191f20ce1351b1b04cd7f7154c4accd8f0ce540cfe4c5356b6",
+      "sha256": "acc5f557a81735f3ed9394f91b8416b90157462d0e7956b41043f9abe7e8518a",
       "flesch": 60.1,
-      "measured_at": "2026-12-25T16:32:24Z",
+      "measured_at": "2026-12-26T11:07:22Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Monatlicher Vergleich – Setze den neuen Stand nach 30 Tagen wieder ein, berechne die Differenz.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Monatlicher Vergleich – Setze den neuen Stand nach 30 Tagen wieder ein, berechne die Differenz.",
@@ -207,11 +207,11 @@
       }
     },
     {
-      "slug": "2026-12-25-wlan-repeater-vs-powerline",
+      "slug": "2026-12-26-wlan-repeater-vs-powerline",
       "ready": false,
-      "sha256": "30208521edf06bb5df7d377b5bfb31578947b11cc22fbd380f15fa29540f28a4",
+      "sha256": "76555bd8d10b29b47b998163175774c3e447a68d510acdd3f0ee8cb0e60b02b0",
       "flesch": 58.8,
-      "measured_at": "2026-12-25T20:11:01Z",
+      "measured_at": "2026-12-26T11:07:25Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Koppeln – Drücke den Pair‑Knopf an beiden Powerline‑Adaptern innerhalb von 2 Minuten.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Koppeln – Drücke den Pair‑Knopf an beiden Powerline‑Adaptern innerhalb von 2 Minuten.",
@@ -229,11 +229,11 @@
       }
     },
     {
-      "slug": "2026-12-25-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+      "slug": "2026-12-26-wlan-verbessern-verstaerker-oder-mesh-was-passt",
       "ready": false,
-      "sha256": "6fe4a86e128508b9e5af2af5bb85c1632d03ea02416a931eb4a8e014d2b038ba",
+      "sha256": "e40494cfd37d4cc08481867eff8062f9458eb9d4166b866fac93c670fe2ef49c",
       "flesch": 62.5,
-      "measured_at": "2026-12-25T20:11:02Z",
+      "measured_at": "2026-12-26T11:07:27Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1045 Wörter / 7580 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1045 Wörter / 7580 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -251,24 +251,22 @@
     }
   ],
   "measurement": {
-    "kind": "partial",
-    "run_id": "51838678574",
+    "kind": "full",
+    "run_id": "51934365013",
     "run_attempt": "1"
   },
-  "recert": {
-    "at": "2026-12-25T20:11:02Z",
-    "renewed": [
-      "2026-12-25-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-      "2026-12-25-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
-      "2026-12-25-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
-      "2026-12-25-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
-      "2026-12-25-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
-      "2026-12-25-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
-      "2026-12-25-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
-      "2026-12-25-waeschetrockner-kosten-im-vergleich",
-      "2026-12-25-wlan-repeater-vs-powerline",
-      "2026-12-25-wlan-verbessern-verstaerker-oder-mesh-was-passt"
-    ],
-    "tool": "scripts/reserve_recert.py"
-  }
+  "geschont": [
+    {
+      "slug": "2026-12-26-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+      "klasse": "heilbar",
+      "hits": 2,
+      "heiler": [
+        "redaktions_standard.py",
+        "check_titles.py",
+        "lesbarkeit_heiler.py",
+        "profi_polish.py"
+      ],
+      "warum": "Vorab-Befunde des Reserve-Qualitäts-Gates (RS1–RS8, Titel R1–R5, Flesch) heilen redaktions_standard.py, check_titles.py und lesbarkeit_heiler.py in der Reserve-Kette (#710)."
+    }
+  ]
 }
