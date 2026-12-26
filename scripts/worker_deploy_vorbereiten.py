@@ -64,6 +64,19 @@ WORKER: dict[str, dict] = {
         "test": ["node", "--test", "test/worker.test.mjs"],
         "nur_manuell": True,
     },
+    # Automation-Takt (Befund „Blogautomatik dauerhaft beheben", PR #1514):
+    # secret-tragend (GITHUB_TOKEN, HEALTHCHECKS_URL) und phasenweise
+    # freizugeben (Runbook cloudflare/automation-takt/README.md). Deploy
+    # ausschließlich über den eigenen Workflow „Automation-Takt deployen"
+    # (workflow_dispatch, Environment-Freigabe) – nie automatisch aus
+    # Pfadänderungen. Test ohne npm ci; die workerd-Vertragstests laufen in
+    # .github/workflows/automation-takt-tests.yml.
+    "automation-takt": {
+        "verzeichnis": "cloudflare/automation-takt",
+        "ersatz": {},
+        "test": ["node", "--test", "test/worker.test.mjs"],
+        "nur_manuell": True,
+    },
 }
 
 # Änderungen an der Deploy-Kette selbst müssen beide automatischen Worker
