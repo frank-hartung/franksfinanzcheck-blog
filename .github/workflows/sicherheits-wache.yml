@@ -476,6 +476,32 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
           exit "$code"
 
+      - name: Freigabe-Radar – gibt es eine gepatchte Pillow-Fassung?
+        # P5: Der Advisory-Feed ist derselbe Datensatz, aus dem Dependabot
+        # Alert Nr. 89 führt. Meldet er eine gepatchte Fassung, wird dieser
+        # Job rot, bis Pin, `fix_in_freigabe` und der Rückbau nachgezogen
+        # sind – der Schließpfad ist damit eine Messung, keine Erinnerung.
+        # Exit 2 (Netz/API) blockiert ebenfalls: ungeprüft ist nicht sauber.
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -uo pipefail
+          code=0
+          python3 scripts/pillow_wache.py --online --json > pillow-freigabe.json || code=$?
+          if [ "$code" -eq 1 ]; then
+            echo "::error title=Pillow-Freigabe::Eine gepatchte Pillow-Fassung ist veröffentlicht – Pin und Vertrag nachziehen (P5)."
+          elif [ "$code" -eq 2 ]; then
+            echo "::error title=Pillow-Freigabe gestört::Advisory-Feed nicht erreichbar – ungeprüft gilt nicht als sauber (C34)."
+          fi
+          {
+            echo "## Pillow-Freigabe-Radar (P5)"
+            echo ""
+            echo '```json'
+            sed -n '1,40p' pillow-freigabe.json 2>/dev/null || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$code"
+
       - name: Vertragstests der Härtung
         run: python3 -m unittest scripts.tests.test_pillow_sicherheit -v
 

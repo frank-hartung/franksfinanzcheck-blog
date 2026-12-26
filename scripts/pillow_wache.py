@@ -38,6 +38,24 @@ P4-LAUFZEIT     Die Eichprobe der Meldung läuft zweimal in Kindprozessen:
                             Vertrag veraltet und die Wache rot.
                 Fehlt Pillow ganz, ist das eine STÖRUNG (Exit 2), kein
                 Freibrief: ungeprüft ist nicht sauber (Vertrag C34).
+P5-FREIGABE     Der Freigabe-Radar (`--online`) fragt den Advisory-Feed zu
+                genau den GHSA-Kennungen aus dem Vertrag – derselbe Datensatz,
+                aus dem Dependabot den Alert führt. Meldet der Feed eine
+                gepatchte Fassung, wird die Wache rot, bis Pin und Vertrag
+                nachgezogen sind. Ohne Netz läuft die Regel nicht und sagt
+                das als Hinweis; ein Netzfehler bei `--online` ist STÖRUNG.
+P6-RUECKBAU     Die Härtung ist eine Brücke, kein Denkmal. Sobald die
+                Umgebung den Fix selbst trägt (P4 sauber) oder der Vertrag
+                `haertung_aktiv: false` setzt, verlangt diese Regel den
+                Rückbau: kein Modul darf `installiere()` noch aufrufen, und
+                eine betroffene Umgebung bei zurückgebauter Härtung ist ein
+                Befund, kein Zustand.
+
+LEBENSZYKLUS (eine Wahrheit, zwei Richtungen)
+    haertung_aktiv=true  · Messung SIGFPE  → grün (Brücke trägt)
+    haertung_aktiv=true  · Messung sauber  → P6: Rückbau fällig
+    haertung_aktiv=false · Messung sauber  → grün (Zielzustand erreicht)
+    haertung_aktiv=false · Messung SIGFPE  → P6: Vertrag behauptet Sicherheit
 
 BEWUSSTE GRENZEN
 ----------------
@@ -51,10 +69,12 @@ BEWUSSTE GRENZEN
 
 AUFRUF
 ------
-    python3 scripts/pillow_wache.py            # Bestand prüfen (Exit 0/1/2)
-    python3 scripts/pillow_wache.py --json     # maschinenlesbar
-    python3 scripts/pillow_wache.py --selftest # Schärfe- und Gegenproben
-    python3 scripts/pillow_wache.py --root DIR # anderen Baum prüfen
+    python3 scripts/pillow_wache.py                    # Bestand prüfen (Exit 0/1/2)
+    python3 scripts/pillow_wache.py --json             # maschinenlesbar
+    python3 scripts/pillow_wache.py --online           # + Freigabe-Radar (Netz)
+    python3 scripts/pillow_wache.py --advisory-datei D # Radar gegen eingefrorene Antwort
+    python3 scripts/pillow_wache.py --selftest         # Schärfe- und Gegenproben
+    python3 scripts/pillow_wache.py --root DIR         # anderen Baum prüfen
 
 EXIT: 0 = grün · 1 = Befund · 2 = Störung/Werkzeugfehler (fail-closed)
 """
@@ -64,6 +84,7 @@ import argparse
 import ast
 import importlib
 import json
+import os
 import re
 import sys
 from dataclasses import asdict, dataclass, field
@@ -79,6 +100,10 @@ REGEL_C_ENGINE = "P1-C-ENGINE"
 REGEL_HAERTUNG = "P2-HAERTUNG"
 REGEL_VERTRAG = "P3-VERTRAG"
 REGEL_LAUFZEIT = "P4-LAUFZEIT"
+REGEL_FREIGABE = "P5-FREIGABE"
+REGEL_RUECKBAU = "P6-RUECKBAU"
+ADVISORY_API = "https://api.github.com/advisories"
+GHSA_KENNUNG = re.compile(r"^GHSA(-[0-9a-z]{4}){3}$")
 
 # Die beiden Werkzeuge der Heilung selbst: Sie *sind* die Härtung bzw. die
 # Wache und dürfen Pillow ohne die Importzeile benutzen. Mehr Ausnahmen gibt
@@ -112,6 +137,8 @@ class Bericht:
     pin: str | None = None
     pillow: str | None = None
     laufzeit: dict = field(default_factory=dict)
+    freigabe: dict = field(default_factory=dict)
+    stoerung: str | None = None
 
     def json(self) -> dict:
         return {
@@ -119,9 +146,11 @@ class Bericht:
             "pin": self.pin,
             "pillow": self.pillow,
             "laufzeit": self.laufzeit,
+            "freigabe": self.freigabe,
+            "stoerung": self.stoerung,
             "hinweise": self.hinweise,
             "funde": [asdict(f) for f in self.funde],
-            "ok": not self.funde,
+            "ok": not self.funde and not self.stoerung,
         }
 
 
@@ -239,7 +268,12 @@ def _dateien(root: Path) -> list[Path]:
 # --------------------------------------------------------------------------
 # P0/P1/P2 – Quelltext
 # --------------------------------------------------------------------------
-def pruefe_quelle(root: Path) -> Bericht:
+def pruefe_quelle(root: Path, haertung_aktiv: bool = True) -> Bericht:
+    """P0–P2 über den Quelltext.
+
+    `haertung_aktiv=False` dreht P2 um: Dann ist nicht die fehlende Härtung
+    der Befund, sondern ihr Überrest (Regel P6).
+    """
     bericht = Bericht()
     for pfad in _dateien(root):
         relativ = pfad.relative_to(root).as_posix()
@@ -266,6 +300,18 @@ def pruefe_quelle(root: Path) -> Bericht:
                 "über ImageMath bzw. pillow_haertung arbeiten"))
 
         if relativ in OHNE_HAERTUNGSPFLICHT:
+            continue
+        if not haertung_aktiv:
+            # Der Vertrag sagt: die Brücke ist zurückgebaut. Dann ist jeder
+            # stehengebliebene Aufruf ein Rest, der wieder eingeschaltet
+            # werden könnte – und niemand mehr prüft ihn.
+            reste = _referenziert(baum, "pillow_haertung")
+            if reste:
+                bericht.funde.append(Befund(
+                    REGEL_RUECKBAU, relativ, reste[0],
+                    "Härtung ist laut Vertrag zurückgebaut, dieses Modul ruft "
+                    "`installiere()` noch auf – Rückbau abschließen "
+                    "(Alert Nr. 89, `rueckbau`)"))
             continue
         pillow_importe = _importiert_pillow(baum)
         if not pillow_importe:
@@ -352,7 +398,58 @@ def vertrag_lesen(root: Path = ROOT) -> dict:
         raise ValueError(f"{HAERTUNG_REL} fehlt – der Vertrag zeigt ins Leere")
     if not isinstance(daten["betroffene_pins"], list) or not daten["betroffene_pins"]:
         raise ValueError(f"{VERTRAG_REL}: `betroffene_pins` muss eine Liste sein")
+    _pruefe_advisories(daten)
+    _pruefe_lebenszyklus(daten)
     return daten
+
+
+def _pruefe_advisories(daten: dict) -> None:
+    """Die GHSA-Kennungen sind der Anker zum Advisory-Feed (Radar, Dependabot)."""
+    advisories = daten.get("advisories")
+    if not isinstance(advisories, list) or not advisories:
+        raise ValueError(
+            f"{VERTRAG_REL}: `advisories` fehlt – ohne GHSA-Kennung kein Radar")
+    for eintrag in advisories:
+        if not isinstance(eintrag, dict):
+            raise ValueError(f"{VERTRAG_REL}: `advisories`-Eintrag ist kein Objekt")
+        kennung = str(eintrag.get("id", ""))
+        if not GHSA_KENNUNG.match(kennung):
+            raise ValueError(
+                f"{VERTRAG_REL}: `advisories[].id` ist keine GHSA-Kennung: {kennung!r}")
+        for feld in ("titel", "betroffen", "fix_in_freigabe"):
+            if feld not in eintrag:
+                raise ValueError(
+                    f"{VERTRAG_REL}: `advisories[{kennung}].{feld}` fehlt")
+        if eintrag["fix_in_freigabe"] is not None and _version(
+                str(eintrag["fix_in_freigabe"])) is None:
+            raise ValueError(
+                f"{VERTRAG_REL}: `advisories[{kennung}].fix_in_freigabe` ist keine "
+                f"Version: {eintrag['fix_in_freigabe']!r}")
+
+
+def _pruefe_lebenszyklus(daten: dict) -> None:
+    """`haertung_aktiv` und `rueckbau` machen aus der Brücke einen Vorgang."""
+    if not isinstance(daten.get("haertung_aktiv"), bool):
+        raise ValueError(
+            f"{VERTRAG_REL}: `haertung_aktiv` muss true/false sein – ohne diese "
+            "Angabe ist nicht entscheidbar, ob P2 die Härtung verlangt oder verbietet")
+    rueckbau = daten.get("rueckbau")
+    if not isinstance(rueckbau, dict):
+        raise ValueError(f"{VERTRAG_REL}: `rueckbau` fehlt")
+    for feld in ("bedingung", "schritte"):
+        if not rueckbau.get(feld):
+            raise ValueError(f"{VERTRAG_REL}: `rueckbau.{feld}` fehlt")
+    if not isinstance(rueckbau["schritte"], list) or len(rueckbau["schritte"]) < 2:
+        raise ValueError(
+            f"{VERTRAG_REL}: `rueckbau.schritte` muss mindestens zwei Schritte nennen")
+    upstream = daten.get("upstream", {})
+    freigabe = upstream.get("fix_in_freigabe")
+    for eintrag in daten.get("advisories", []):
+        if eintrag.get("fix_in_freigabe") != freigabe:
+            raise ValueError(
+                f"{VERTRAG_REL}: `advisories[{eintrag.get('id')}].fix_in_freigabe` "
+                f"({eintrag.get('fix_in_freigabe')!r}) widerspricht "
+                f"`upstream.fix_in_freigabe` ({freigabe!r})")
 
 
 def pruefe_vertrag(root: Path, bericht: Bericht) -> tuple[dict | None, str | None]:
@@ -408,9 +505,35 @@ def pruefe_vertrag(root: Path, bericht: Bericht) -> tuple[dict | None, str | Non
 # P4 – Laufzeitbeweis
 # --------------------------------------------------------------------------
 def pruefe_laufzeit(bericht: Bericht, vertrag: dict | None, pin: str | None,
-                    poc_lauf=None) -> None:
-    if poc_lauf is None:  # pragma: no cover – im Test injiziert
-        poc_lauf = haertung.poc_lauf
+                    poc_lauf=None, haertung_aktiv: bool = True) -> None:
+    """P4 – Eichprobe in Kindprozessen. P6 – Lebenszyklus der Härtung."""
+    if poc_lauf is None:  # pragma: no cover – im Gesamtlauf immer gesetzt
+        poc_lauf = _haertungsmodul().poc_lauf
+
+    if not haertung_aktiv:
+        # Zielzustand: die Umgebung trägt den Fix selbst, die Härtung ist
+        # zurückgebaut. Dann gibt es nur eine Messung – und sie entscheidet.
+        ohne = poc_lauf(gehaertet=False)
+        bericht.laufzeit = {
+            "ohne_haertung": {"returncode": ohne["returncode"], "signal": ohne["signal"]},
+        }
+        if ohne.get("returncode") is None:
+            bericht.funde.append(Befund(
+                REGEL_LAUFZEIT, HAERTUNG_REL, 0,
+                f"Eichprobe nicht ausführbar: {str(ohne.get('stderr', ''))[:200]}"))
+            return
+        if ohne.get("signal") is not None:
+            bericht.funde.append(Befund(
+                REGEL_RUECKBAU, VERTRAG_REL, 0,
+                "der Vertrag setzt `haertung_aktiv: false`, aber die Eichprobe "
+                f"stirbt ohne Härtung mit Signal {ohne['signal']} – die Umgebung "
+                "ist weiter betroffen: Härtung wiederherstellen oder Pin nachziehen"))
+            return
+        bericht.hinweise.append(
+            "Lebenszyklus: die Umgebung trägt den Fix selbst, die Härtung ist "
+            "zurückgebaut (Zielzustand).")
+        return
+
     mit = poc_lauf(gehaertet=True)
     ohne = poc_lauf(gehaertet=False)
     bericht.laufzeit = {
@@ -437,14 +560,17 @@ def pruefe_laufzeit(bericht: Bericht, vertrag: dict | None, pin: str | None,
                 f"die Umgebung ist betroffen (SIG{ohne_signal}), aber Pin {pin} "
                 "steht nicht in `betroffene_pins`"))
         return
-    # Ohne Härtung sauber: die Umgebung enthält den Upstream-Fix.
+    # Ohne Härtung sauber: die Umgebung enthält den Upstream-Fix. Dann ist die
+    # Brücke überflüssig – der Rückbau ist keine Kür, sondern die nächste Pflicht.
     freigabe = (vertrag or {}).get("upstream", {}).get("fix_in_freigabe")
     if freigabe is None:
         bericht.funde.append(Befund(
-            REGEL_VERTRAG, VERTRAG_REL, 0,
-            "die Umgebung ist bereits geheilt (Eichprobe stürzt ohne Härtung "
-            "nicht ab), der Vertrag nennt aber keine Freigabe – "
-            "`upstream.fix_in_freigabe` setzen und den Pin nachziehen"))
+            REGEL_RUECKBAU, VERTRAG_REL, 0,
+            "die Umgebung ist bereits geheilt (Eichprobe stirbt ohne Härtung "
+            "nicht), der Vertrag nennt aber keine Freigabe – "
+            "`upstream.fix_in_freigabe` und `advisories[].fix_in_freigabe` auf die "
+            "getragene Fassung setzen, Pin nachziehen, dann `haertung_aktiv: false` "
+            "und die Härtung zurückbauen"))
         return
     if pin is not None and _version(pin) is not None and _version(freigabe) is not None \
             and _version(pin) < _version(freigabe):
@@ -452,25 +578,138 @@ def pruefe_laufzeit(bericht: Bericht, vertrag: dict | None, pin: str | None,
             REGEL_VERTRAG, REQUIREMENTS_REL, 0,
             f"Umgebung und Vertrag nennen den Fix ab {freigabe}, der Pin steht "
             f"auf {pin} – nachziehen"))
+        return
+    bericht.funde.append(Befund(
+        REGEL_RUECKBAU, VERTRAG_REL, 0,
+        f"Rückbau überfällig: Pin {pin} trägt den Fix ab {freigabe}, die Härtung "
+        "ist damit überflüssig – `haertung_aktiv: false` setzen und "
+        "`installiere()` aus allen Modulen entfernen"))
+
+
+# --------------------------------------------------------------------------
+# P5 – Freigabe-Radar (Advisory-Feed, derselbe Datensatz wie Dependabot)
+# --------------------------------------------------------------------------
+def gepatchte_version(advisory: dict) -> str | None:
+    """`first_patched_version` für Pillow aus einer Advisory-Antwort."""
+    for eintrag in advisory.get("vulnerabilities", []):
+        paket = (eintrag.get("package") or {}).get("name")
+        if paket == "pillow":
+            return eintrag.get("first_patched_version")
+    return None
+
+
+def _advisory_lesen(kennung: str, token: str | None = None,
+                    timeout: float = 20.0) -> dict:
+    """Eine GHSA-Kennung beim Advisory-Feed abfragen (Netz, fail-closed)."""
+    import urllib.request  # noqa: PLC0415 – nur der Radar braucht Netz
+
+    kopf = {"Accept": "application/vnd.github+json",
+            "User-Agent": "franksfinanzcheck-pillow-wache"}
+    if token:
+        kopf["Authorization"] = f"Bearer {token}"
+    anfrage = urllib.request.Request(f"{ADVISORY_API}/{kennung}", headers=kopf)
+    with urllib.request.urlopen(anfrage, timeout=timeout) as antwort:
+        return json.loads(antwort.read().decode("utf-8"))
+
+
+def _advisory_datei(pfad: Path):
+    """Eingefrorene Advisory-Antworten: Datei mit `{ghsa: {…}}`."""
+    daten = json.loads(pfad.read_text(encoding="utf-8"))
+
+    def quelle(kennung: str) -> dict:
+        if kennung not in daten:
+            raise KeyError(f"Advisory {kennung} steht nicht in {pfad.name}")
+        return daten[kennung]
+
+    return quelle
+
+
+def freigabe_radar(bericht: Bericht, vertrag: dict | None, pin: str | None,
+                   quelle=None) -> None:
+    """P5 – gibt es eine gepatchte Freigabe? Ohne `quelle` läuft nichts."""
+    if quelle is None:
+        bericht.hinweise.append(
+            "Freigabe-Radar nicht gelaufen (offline) – `--online` fragt den "
+            "Advisory-Feed nach einer gepatchten Fassung.")
+        return
+    advisories = (vertrag or {}).get("advisories") or []
+    if not advisories:
+        bericht.funde.append(Befund(
+            REGEL_FREIGABE, VERTRAG_REL, 0,
+            "kein `advisories`-Eintrag im Vertrag – der Radar hat nichts zu fragen"))
+        return
+    stand: dict[str, str | None] = {}
+    try:
+        for eintrag in advisories:
+            kennung = eintrag["id"]
+            stand[kennung] = gepatchte_version(quelle(kennung))
+    except Exception as exc:  # noqa: BLE001 – Netz/API: Störung, kein Urteil
+        bericht.stoerung = (
+            f"Freigabe-Radar gestört: {exc.__class__.__name__}: {exc} – "
+            "ungeprüft gilt nicht als sauber (Vertrag C34)")
+        return
+    gepatcht = {kennung: version for kennung, version in stand.items() if version}
+    bericht.freigabe = {"advisories": stand, "gepatcht": gepatcht,
+                        "pin": pin}
+    if not gepatcht:
+        bericht.hinweise.append(
+            "Freigabe-Radar: keine gepatchte Fassung veröffentlicht ("
+            + ", ".join(sorted(stand)) + ") – die Härtung trägt.")
+        return
+    versionen = [version for version in gepatcht.values() if _version(version)]
+    if not versionen:
+        bericht.funde.append(Befund(
+            REGEL_FREIGABE, VERTRAG_REL, 0,
+            f"der Advisory-Feed nennt eine unlesbare Fix-Fassung: {gepatcht}"))
+        return
+    neueste = max(versionen, key=_version)
+    if pin is not None and _version(pin) is not None and _version(pin) < _version(neueste):
+        bericht.funde.append(Befund(
+            REGEL_FREIGABE, REQUIREMENTS_REL, 0,
+            f"der Advisory-Feed meldet den Fix in Pillow {neueste}, der Pin steht "
+            f"auf {pin} – nachziehen: `requirements-ci.in`/`requirements-ci.txt` "
+            "(mit Hashes), `upstream.fix_in_freigabe` und "
+            f"`advisories[].fix_in_freigabe` auf {neueste}, danach `haertung_aktiv: "
+            "false` und die Härtung zurückbauen"))
+        return
+    bericht.funde.append(Befund(
+        REGEL_RUECKBAU, VERTRAG_REL, 0,
+        f"Pillow {neueste} trägt den Fix, der Pin steht auf {pin} – Vertrag "
+        f"nachziehen (`fix_in_freigabe: {neueste}`) und die Härtung zurückbauen"))
 
 
 # --------------------------------------------------------------------------
 # Gesamtlauf
 # --------------------------------------------------------------------------
-def pruefe_bestand(root: Path = ROOT, poc_lauf=None) -> Bericht:
-    bericht = pruefe_quelle(root)
+def pruefe_bestand(root: Path = ROOT, poc_lauf=None, radar=None) -> Bericht:
+    """Alle Regeln. `radar` ist die Advisory-Quelle (None = offline)."""
+    bericht = Bericht()
+    # Die Polarität von P2 hängt am Vertrag – deshalb zuerst der Vertrag,
+    # aber ohne Doppelbefund: die Meldung selbst kommt aus `pruefe_vertrag`.
+    haertung_aktiv = True
+    if pin_lesen(root) is not None:
+        try:
+            haertung_aktiv = bool(vertrag_lesen(root).get("haertung_aktiv", True))
+        except ValueError:
+            haertung_aktiv = True
+    quelle = pruefe_quelle(root, haertung_aktiv=haertung_aktiv)
+    bericht.geprueft = quelle.geprueft
+    bericht.funde.extend(quelle.funde)
+    bericht.hinweise.extend(quelle.hinweise)
     vertrag, pin = pruefe_vertrag(root, bericht)
     if poc_lauf is None:
-        haertung = _haertungsmodul()
-        bericht.pillow = haertung.pillow_version()
+        haertungsmodul = _haertungsmodul()
+        bericht.pillow = haertungsmodul.pillow_version()
         if bericht.pillow is None:
             bericht.funde.append(Befund(
                 REGEL_LAUFZEIT, "requirements-ci.txt", 0,
                 "Pillow ist nicht installiert – die Eichprobe ist nicht "
                 "ausführbar. Ungeprüft ist nicht sauber (Exit 2)."))
             return bericht
-        poc_lauf = haertung.poc_lauf
-    pruefe_laufzeit(bericht, vertrag, pin, poc_lauf=poc_lauf)
+        poc_lauf = haertungsmodul.poc_lauf
+    pruefe_laufzeit(bericht, vertrag, pin, poc_lauf=poc_lauf,
+                    haertung_aktiv=haertung_aktiv)
+    freigabe_radar(bericht, vertrag, pin, quelle=radar)
     return bericht
 
 
@@ -522,11 +761,24 @@ def _standard_vertrag(**aenderungen) -> dict:
         "wache": "scripts/pillow_wache.py",
         "upstream": {"pr": 10641, "fix_in_freigabe": None,
                      "quelle": "https://github.com/python-pillow/Pillow/pull/10641"},
+        "advisories": [
+            {"id": "GHSA-rr9w-vmjp-9cg9", "titel": "Test-Advisory",
+             "betroffen": "<= 13.0.0", "fix_in_freigabe": None},
+        ],
         "betroffene_pins": ["13.0.0"],
+        "haertung_aktiv": True,
+        "rueckbau": {"bedingung": "Pin trägt den Fix",
+                     "schritte": ["fix_in_freigabe setzen", "haertung_aktiv: false"]},
         "besitzer": "frank-hartung",
         "schliesspfad": "Pin nachziehen, sobald eine Freigabe den Fix enthält.",
     }
     daten.update(aenderungen)
+    # Die Advisories folgen der Freigabe, sofern der Test sie nicht selbst
+    # setzt – zwei Quellen im selben Vertrag dürfen sich nie widersprechen.
+    if "advisories" not in aenderungen:
+        freigabe = daten.get("upstream", {}).get("fix_in_freigabe")
+        for eintrag in daten["advisories"]:
+            eintrag["fix_in_freigabe"] = freigabe
     return daten
 
 
@@ -633,6 +885,67 @@ def selbsttest() -> int:
         pruefe("G4 Pin auf/über der Fix-Freigabe bleibt grün", not bericht.funde,
                str(bericht.funde))
 
+        # --- Lebenszyklus: Rückbau (P6) -----------------------------------
+        ohne_haertung = baue(files={"scripts/bild.py": "from PIL import Image\n"},
+                             vertrag=_standard_vertrag())
+        pruefe("G8 ohne Härtungspflicht ist ein nacktes PIL-Modul grün",
+               not pruefe_quelle(ohne_haertung, haertung_aktiv=False).funde,
+               str(pruefe_quelle(ohne_haertung, haertung_aktiv=False).funde))
+
+        reste = baue(files={"scripts/bild.py": _MUSTER_HAERTUNG + "from PIL import Image\n"},
+                     vertrag=_standard_vertrag())
+        pruefe("P14 ein Rest der Härtung bei `haertung_aktiv: false` ist ein Befund",
+               any(f.regel == REGEL_RUECKBAU
+                   for f in pruefe_quelle(reste, haertung_aktiv=False).funde),
+               str(pruefe_quelle(reste, haertung_aktiv=False).funde))
+
+        # --- Freigabe-Radar (P5) ------------------------------------------
+        bericht = Bericht()
+        freigabe_radar(bericht, _standard_vertrag(), "13.0.0", quelle=None)
+        pruefe("G10 Radar offline ist ein Hinweis, kein Befund",
+               not bericht.funde and any("offline" in h for h in bericht.hinweise),
+               f"{bericht.funde} / {bericht.hinweise}")
+
+        leise = {"GHSA-rr9w-vmjp-9cg9": {"vulnerabilities": [
+            {"package": {"name": "pillow"}, "first_patched_version": None}]}}
+        bericht = Bericht()
+        freigabe_radar(bericht, _standard_vertrag(), "13.0.0",
+                       quelle=lambda k: leise[k])
+        pruefe("G11 Radar ohne gepatchte Fassung bleibt grün",
+               not bericht.funde and any("keine gepatchte Fassung" in h
+                                         for h in bericht.hinweise),
+               f"{bericht.funde} / {bericht.hinweise}")
+
+        spaeht = {"GHSA-rr9w-vmjp-9cg9": {"vulnerabilities": [
+            {"package": {"name": "pillow"}, "first_patched_version": "13.1.0"}]}}
+        bericht = Bericht()
+        freigabe_radar(bericht, _standard_vertrag(), "13.0.0",
+                       quelle=lambda k: spaeht[k])
+        pruefe("P16 veröffentlichte Fix-Fassung bei altem Pin ist ein Befund",
+               any(f.regel == REGEL_FREIGABE and "13.1.0" in f.text
+                   for f in bericht.funde), str(bericht.funde))
+
+        bericht = Bericht()
+        freigabe_radar(bericht, _standard_vertrag(), "13.1.0",
+                       quelle=lambda k: spaeht[k])
+        pruefe("P17 Pin trägt den Fix, Vertrag hinkt → Rückbau fällig",
+               any(f.regel == REGEL_RUECKBAU and "13.1.0" in f.text
+                   for f in bericht.funde), str(bericht.funde))
+
+        def kaputter_feed(_kennung: str) -> dict:
+            raise OSError("Netz weg")
+
+        bericht = Bericht()
+        freigabe_radar(bericht, _standard_vertrag(), "13.0.0", quelle=kaputter_feed)
+        pruefe("P18 gestörter Advisory-Feed ist eine Störung, kein Urteil",
+               bericht.stoerung is not None and not bericht.funde, str(bericht.stoerung))
+
+        bericht = Bericht()
+        pruefe_vertrag(baue(files={"scripts/bild.py": _MUSTER_HAERTUNG},
+                            vertrag=_standard_vertrag(advisories=[])), bericht)
+        pruefe("P19 Vertrag ohne GHSA-Kennung ist ein Befund",
+               any("advisories" in f.text for f in bericht.funde), str(bericht.funde))
+
         # --- Laufzeit (injizierte Messungen) ------------------------------
         def lauf(mit_signal: int | None):
             def _lauf(gehaertet: bool) -> dict:
@@ -650,6 +963,24 @@ def selbsttest() -> int:
         pruefe_laufzeit(bericht, _standard_vertrag(), "13.0.0", poc_lauf=lauf(8))
         pruefe("G5 betroffene Umgebung + Härtung + Vertrag bleibt grün",
                not bericht.funde, str(bericht.funde))
+
+        def geheilt(gehaertet: bool) -> dict:
+            return {"gehaertet": gehaertet, "returncode": 0, "signal": None,
+                    "stdout": "SICHER", "stderr": ""}
+
+        bericht = Bericht()
+        pruefe_laufzeit(bericht, _standard_vertrag(), "13.0.0",
+                        poc_lauf=geheilt, haertung_aktiv=False)
+        pruefe("G9 zurückgebaut + geheilt ist der Zielzustand",
+               not bericht.funde and any("Zielzustand" in h for h in bericht.hinweise),
+               f"{bericht.funde} / {bericht.hinweise}")
+
+        bericht = Bericht()
+        pruefe_laufzeit(bericht, _standard_vertrag(), "13.0.0",
+                        poc_lauf=lauf(8), haertung_aktiv=False)
+        pruefe("P15 zurückgebaut, aber Umgebung betroffen ist ein Befund",
+               any(f.regel == REGEL_RUECKBAU and "betroffen" in f.text
+                   for f in bericht.funde), str(bericht.funde))
 
         def haertung_kaputt(gehaertet: bool) -> dict:
             if gehaertet:
@@ -726,6 +1057,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--selftest", action="store_true", help="Schärfe- und Gegenproben")
     parser.add_argument("--json", action="store_true", help="Bericht als JSON")
     parser.add_argument("--root", type=Path, default=ROOT, help="zu prüfendes Verzeichnis")
+    parser.add_argument("--online", action="store_true",
+                        help="Freigabe-Radar gegen den Advisory-Feed (Netz)")
+    parser.add_argument("--advisory-datei", type=Path,
+                        help="eingefrorene Advisory-Antworten statt Netz (Tests, Luftnotbetrieb)")
     args = parser.parse_args(argv)
 
     if args.selftest:
@@ -735,8 +1070,18 @@ def main(argv: list[str] | None = None) -> int:
     if not root.is_dir():
         print(f"🛑 Kein Verzeichnis: {root}")
         return 2
+    radar = None
+    if args.advisory_datei:
+        try:
+            radar = _advisory_datei(args.advisory_datei)
+        except (OSError, json.JSONDecodeError, ValueError) as exc:
+            print(f"🛑 Advisory-Datei nicht lesbar: {exc.__class__.__name__}: {exc}")
+            return 2
+    elif args.online:
+        token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+        radar = lambda kennung: _advisory_lesen(kennung, token=token)  # noqa: E731
     try:
-        bericht = pruefe_bestand(root)
+        bericht = pruefe_bestand(root, radar=radar)
     except Exception as exc:  # noqa: BLE001 – Werkzeugfehler ist eine Störung
         print(f"🛑 PILLOW-WACHE: Werkzeugfehler – {exc.__class__.__name__}: {exc}")
         return 2
@@ -744,13 +1089,16 @@ def main(argv: list[str] | None = None) -> int:
         print(f"🛑 Dateiauswahl zu klein ({bericht.geprueft}) – ein leerer Baum "
               "ist kein grüner Baum.")
         return 2
-    stoerung = any(f.regel == REGEL_LAUFZEIT and "nicht installiert" in f.text
-                   for f in bericht.funde)
+    stoerung = (bericht.stoerung is not None) or any(
+        f.regel == REGEL_LAUFZEIT and "nicht installiert" in f.text
+        for f in bericht.funde)
     if args.json:
         print(json.dumps(bericht.json(), ensure_ascii=False, indent=2))
     else:
         for hinweis in bericht.hinweise:
             print(f"   · {hinweis}")
+        if bericht.stoerung:
+            print(f"🛑 PILLOW-WACHE: {bericht.stoerung}")
         if bericht.funde:
             print(f"🛑 PILLOW-WACHE: {len(bericht.funde)} Fund(e) in "
                   f"{bericht.geprueft} Python-Dateien (Pin {bericht.pin}, "
