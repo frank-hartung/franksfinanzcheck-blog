@@ -21,6 +21,10 @@
 > neu; kleiner Test, wenn Logik entsteht). Die harten Regeln in §3 und
 > `CLAUDE.md` gehen immer vor – gekürzt wird nie Validierung, Sicherheit
 > oder Barrierefreiheit.
+>
+> Die übergeordneten **Verhaltensprinzipien** (Vor dem Coden denken,
+> zielführende Ausführung) stehen als eigene, immer gültige Sektion in
+> `CLAUDE.md` – ergänzend zu `ponytail`, nicht doppelt hier.
 
 ## 2. Gezielt suchen, nicht das ganze Repo laden
 

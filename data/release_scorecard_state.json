@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T14:18:17Z",
+  "generated_at": "2026-12-26T17:22:25Z",
   "modus": "kandidaten",
-  "commit": "4d29652d3f615d41629d8cad2b8ccdfa4086b9ac",
+  "commit": "58e2396100d0cccdef23f6af8f86573073eef5b6",
   "kapazitaet": {
     "stichtag": "2026-12-26",
     "basis": "2026-12-26",
     "projiziert": false,
-    "artikel": 183,
-    "faellig": 19,
+    "artikel": 184,
+    "faellig": 20,
     "ueberfaellig": 13,
     "ueberfaellig_max_tage": 12,
     "naechste_frist": {
@@ -19,9 +19,9 @@
     "budget": 23,
     "laeufe_je_tag": 1.0,
     "kapazitaet_je_tag": 23.0,
-    "bedarf_je_tag": 4.4,
-    "bedarf_je_woche": 30.8,
-    "deckung_prozent": 522.7,
+    "bedarf_je_tag": 4.422,
+    "bedarf_je_woche": 31.0,
+    "deckung_prozent": 520.1,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -149,7 +149,7 @@
         "folgeprüfung": false
       }
     ],
-    "offen_im_horizont": 183,
+    "offen_im_horizont": 184,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
@@ -716,7 +716,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1881,7 +1881,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2409,7 +2409,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-09",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2513,7 +2513,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober": {

@@ -151,11 +151,11 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 
 | Kennzahl | Wert |
 |---|---|
-| Seiten im Bestand (Posts + Ratgeber) | 183 |
-| Fällig heute / überfällig | 19 / 13 |
-| Bedarf | 4,40 Prüfungen/Tag (30,8/Woche) |
+| Seiten im Bestand (Posts + Ratgeber) | 184 |
+| Fällig heute / überfällig | 20 / 13 |
+| Bedarf | 4,42 Prüfungen/Tag (31,0/Woche) |
 | Angebot | 23,00/Tag (Budget 23 × 1,00 Läufe/Tag) |
-| **Deckung** | **523 %** |
+| **Deckung** | **520 %** |
 | Rückstand abgebaut | in 0 Tagen (Frist 7 Tage) |
 | Nächste Frist | `2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss` am 2026-12-27 (in 1 Tagen) |
 | Empfohlenes Budget | 23 je Lauf (Limit 30) |
@@ -475,6 +475,7 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 | `2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate` | standard | nicht erforderlich | frisch geprüft vor 3 Tagen (Intervall 30 Tage) | 2027-01-22 |
 | `2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
 | `2026-12-25-tagesgeld-co-clever-nutzen-wohin-mit-dem-notgroschen` | erhoeht | nicht erforderlich | frisch geprüft vor 1 Tagen (Intervall 45 Tage) | 2027-02-08 |
+| `2026-12-26-essensplan-woche-weniger-spontankaeufe-mehr-geld` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
 | `2026-12-26-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus` | standard | nicht erforderlich | frisch geprüft vor 2 Tagen (Intervall 90 Tage) | 2027-03-24 |
 | `2026-12-26-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
 | `2026-12-26-kreditkarte-ohne-fremdwaehrungsgebuehr-2026` | erhoeht | nicht erforderlich | frisch geprüft vor 2 Tagen (Intervall 45 Tage) | 2027-02-07 |
