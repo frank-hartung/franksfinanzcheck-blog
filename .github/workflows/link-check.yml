@@ -171,6 +171,20 @@ jobs:
           python3 scripts/ff_inhalts_wache.py | tee ff_inhalt.log
 
       # ------------------------------------------------------------
+      #  STEMPEL-WACHE (#1691, 26.12.2026)
+      #  Zwei Textstempel der eigenen Automatik („{Keyword} im Check: …"
+      #  und die Dichte-Schablonen „Darum geht es hier konkret: …" /
+      #  „Genau das ist der Hebel: …") standen in 36 Artikeln, obwohl ihre
+      #  Quelle längst repariert war – ein Befund ohne Wache bleibt liegen.
+      #  Der Heiler davor beweist, dass das Werkzeug noch greift; `--pruefen`
+      #  ist danach das Gate (Exit 1 bei Fund, kein `|| true`).
+      # ------------------------------------------------------------
+      - name: Stempel-Wache (Selbsttest, dann Bestand)
+        run: |
+          python3 scripts/stempel_heiler.py --selftest
+          python3 scripts/stempel_heiler.py --pruefen
+
+      # ------------------------------------------------------------
       #  HUGO-BUILD-VERTRAG (H1–H8, 03.10.2026)
       #  Prüft, dass JEDER Hugo-Bau im Repo über die gemeinsame Action
       #  läuft und seinen Fehler laut meldet. Am 02.10.2026 kostete die

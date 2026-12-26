@@ -43,7 +43,9 @@ faktenfrische_aliases:
   - "2026-11-13-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten"
 ---
 
-Mehrwegflaschen Pfand im Check: Auf dem Kassenbon stehen Getränkepreis und Pfand getrennt. Für deinen Haushalt heißt das: Geld ist bis zur Rückgabe gebunden, aber nicht endgültig ausgegeben.
+Auf dem Kassenbon stehen Getränkepreis und Pfand getrennt. Für deinen Haushalt heißt das: Geld ist bis zur Rückgabe gebunden, aber nicht endgültig ausgegeben.
+
+Mehrwegflaschen Pfand ist kein Nebenkostenposten, sondern ein zinsloser Kredit an den Handel, den du beim nächsten Einkauf zurückholst.
 
 Es ist eine Art zinsloses Darlehen an den Handel – du leihst dem Supermarkt dein Geld ohne Gegenleistung. Wer seine leeren Gefäße konsequent zurückbringt, handelt wirtschaftlich klug. In meinem Fixkosten-Cockpit bei FranksFinanzcheck betrachten wir genau solche kleinen Posten. Kleinvieh macht auch Mist.
 
@@ -56,8 +58,6 @@ Du kontrollierst so deine Geldflüsse. Das fängt beim Wocheneinkauf an. Es ende
 * Regelmäßiges Pfand zurückholen verhindert unübersichtliche Lagerbestände im Keller.
 * Durch bewusste Wahl der Gebinde kannst du effektiv Getränke sparen.
 * Das systematische Erfassen kleiner Beträge schärft den Blick für größere Fixkosten.
-
-
 
 ---
 
@@ -205,8 +205,6 @@ In einer Modellrechnung haben wir gesehen, dass schnell dreistellige Beträge zu
 Achte auch auf die Akzeptanzstellen. Nicht jeder Laden nimmt jede Flasche zurück. Discounter nehmen oft nur das an, was sie selbst verkaufen.
 
 Das führt zu unnötigen Wegen, wenn du in verschiedenen Läden einkaufst. Versuche, dein Kaufverhalten zu bündeln. Wenn du alles an einem Ort kaufst und zurückgibst, sparst du Zeit und Fahrtkosten. Das ist gelebte Effizienz im Haushalt.
-
-
 
 **Für deinen nächsten Check:** Sammle Mehrweg getrennt von Einweg, wenn du unterschiedliche Rückgabeorte nutzt. So wird der nächste Einkauf nicht durch eine unnötige zusätzliche Fahrt teurer.
 

@@ -1,0 +1,109 @@
+# Stempel-Heilung – Ersatzsätze für maschinell eingefügte Textstempel
+#
+# WARUM DIESE DATEI EXISTIERT (#1691, 26.12.2026)
+# ==============================================
+# Zwei Textstempel der eigenen Automatik stehen noch im Bestand:
+#
+#   A) „{Keyword} im Check: {Absatz}" – der Keyword-Optimizer setzte das
+#      Haupt-Keyword vor einen fertigen Absatz. Seit 24.12.2026 tut er das
+#      nicht mehr (Vorfall „Mietwagen buchen im Check: Der Flug ist
+#      gelandet …"), die Spuren aber stehen in 29 Artikeln.
+#   B) „Darum geht es hier konkret: {Keyword}." und „Genau das ist der
+#      Hebel: {Keyword}." – die beiden Dichte-Schablonen
+#      (`keyword_optimizer.DICHTE_SCHABLONEN`). Sie tragen kein Inhalt,
+#      sondern nur das Keyword; die Veröffentlichungs-Wache verbietet sie
+#      für neue Artikel.
+#
+# WARUM NICHT EINFACH LÖSCHEN
+# ---------------------------
+# Gemessen am 26.12.2026: In 9 von 11 Artikeln fällt die Keyword-Dichte
+# unter die Mindestgrenze (0,3 %), wenn der Füllsatz ersatzlos verschwindet.
+# Der Optimizer würde also sofort wieder einen Stempel setzen – Symptom
+# gegen Symptom. Deshalb bekommt jeder betroffene Artikel EINEN echten Satz,
+# der das Haupt-Keyword wortgleich trägt und inhaltlich zum Artikel gehört.
+#
+# REGELN (der Heiler prüft sie, nicht der Mensch)
+# -----------------------------------------------
+#   · Jeder Artikel mit Stempel braucht genau einen Eintrag (fehlt einer,
+#     bricht der Heiler ab – fail-closed, keine stille Lücke).
+#   · Der Satz MUSS das Haupt-Keyword aus dem Frontmatter enthalten
+#     (norm-Vergleich, also unabhängig von Groß-/Kleinschreibung).
+#   · Der Satz ist einzeilig, ohne Markup, ohne Link, ohne Doppelpunkt-
+#     Apposition (das war ja der Stempel).
+#   · Nach der Heilung gilt: kein Stempel mehr im Text, Dichte weiter
+#     ≥ keyword_optimizer.DENSITY_MIN, keine zwei Leerzeilen hintereinander.
+#
+# Einträge: slug (Verzeichnisname unter content/posts) → satz
+eintraege:
+  2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden: >-
+    Wer die Gasrechnung senken will, sollte den Abschlag mit dem tatsächlich abgelesenen Verbrauch vergleichen, statt sich auf die Prognose des Versorgers zu verlassen.
+  2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit: >-
+    Sparen im Herbst heißt vor allem, Zahlungsrhythmen zu prüfen, bevor die Heizperiode die Abschläge nach oben zieht.
+  2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause: >-
+    Einen passenden DSL Tarif finden heißt, Bandbreite, Laufzeit und Preis getrennt zu bewerten statt nur die beworbene Geschwindigkeit zu lesen.
+  2026-08-26-handytarif-vergleichen-2026-guenstige-tarife: >-
+    Wer Handytarif 2026 vergleichen will, prüft Datenvolumen, Netzbeteiligung und Vertragsbindung getrennt, denn der Listenpreis allein sagt wenig.
+  2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich: >-
+    Ein Tagesgeldkonto bleibt nur dann sinnvoll, wenn du den Zinssatz nach dem Aktionszeitraum erneut prüfst statt der Werbung zu vertrauen.
+  2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort: >-
+    Heizkosten senken gelingt selten über eine einzelne Maßnahme, sondern über die Reihenfolge: erst Vorlauftemperatur, dann Hydraulik, dann Dämmung. Wer Heizkosten senken will, sollte außerdem den Verbrauch monatlich ablesen, damit der Erfolg messbar bleibt.
+  2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer: >-
+    Ein Heizungs-Check vor dem ersten Frost kostet einen Termin und zeigt, ob Pumpe, Druck und Entlüftung in Ordnung sind.
+  2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug: >-
+    Ein finanzieller Puffer ist keine Zahl aus einem Ratgeber, sondern das Ergebnis einer Liste deiner festen monatlichen Ausgaben. Wer den finanzieller Puffer einmal berechnet hat, merkt beim nächsten Gehalt sofort, ob die Rücklage noch passt.
+  2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor: >-
+    Wer die Gasrechnung prüfen will, notiert Zählerstand, Abschlag und Vertragsbeginn; daraus ergibt sich, ob eine Nachzahlung droht. Die Gasrechnung prüfen lohnt sich vor allem im Spätsommer, weil dann noch Zeit für einen Anbieterwechsel bleibt.
+  2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet: >-
+    Die Grundversorgung Strom ist der Vertrag, der ohne dein Zutun entsteht, und im Vergleich fast immer der teuerste.
+  2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich: >-
+    Ob WLAN-Verstärker vs. Mesh-WLAN die bessere Wahl ist, hängt davon ab, wie viele Räume du abdecken musst und ob du Kabel legen kannst.
+  2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage: >-
+    Weihnachten Budget planen beginnt im November: Geschenke, Reisen und Essen getrennt eintragen und die Summe mit dem Monatspuffer vergleichen. Wer Weihnachten Budget planen will, ohne Schulden zu machen, legt den Betrag vorher zurück statt ihn im Dezember zu leihen; ein Weihnachtskonto mit festem Monatsbetrag macht das ohne Disziplin, und im Januar steht das Budget fürs nächste Weihnachten schon bereit.
+  2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen: >-
+    Beim Stichwort erster eigener Haushalt denken die meisten an Möbel, doch die Fixkosten entscheiden später über den Spielraum. Ein erster eigener Haushalt zeigt seine wahren Kosten erst nach zwei Monaten, deshalb gehört ein Puffer für Nachzahlungen dazu.
+  2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert: >-
+    Wer über Geld schreibt, muss die Google-Regeln für Finanzratgeber kennen, denn Erfahrung und Quellen zählen dabei mehr als Stichworte.
+  2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit: >-
+    Sieben Gewohnheiten für finanzielle Freiheit wirken nicht einzeln, sondern als Reihenfolge: erst Überblick, dann Automatik, dann Verzicht. Wer die sieben Gewohnheiten für finanzielle Freiheit ernst nimmt, beginnt mit einem Abend am Küchentisch und nicht mit einer App; nach drei Monaten trägt jede dieser Gewohnheiten eine Zahl, und aus sieben Vorsätzen werden sieben nachprüfbare Gewohnheiten, die du jeden Monat gegen deine Zahlen hältst. Am Ende bleiben von den sieben Gewohnheiten für finanzielle Freiheit sieben kleine Routinen, die zusammen mehr bewirken als jede einzelne.
+  2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust: >-
+    Campingurlaub planen heißt, Stellplatz, Ausrüstung und Nebenkosten getrennt zu rechnen, sonst wirkt die günstige Nacht am Ende teuer.
+  2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle: >-
+    Haushaltskosten lassen sich nur senken, wenn du weißt, welche Posten monatlich, welche jährlich und welche unregelmäßig anfallen.
+  2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken: >-
+    Kleine Energiespar-Tricks wirken nur, wenn sie zum Alltag passen; sonst kostet die Umstellung mehr Aufmerksamkeit, als sie einspart.
+  2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick: >-
+    Stromkosten sinken nicht durch ein neues Gerät allein, erst der gemessene Verbrauch zeigt, ob sich der Tausch überhaupt rechnet.
+  2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks: >-
+    Energieeffizienz im Haushalt beginnt mit einem Ausgangswert: Zählerstand ablesen, ein Messgerät leihen und einen Monat lang beobachten. Ohne diesen Wert bleibt Energieeffizienz ein Gefühl, mit ihm wird daraus eine Zahl, die du senken kannst; genau daran misst du später, ob deine Energieeffizienz wirklich gestiegen ist.
+  2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen: >-
+    Die Reisekasse füllen heißt, jeden Monat einen festen Betrag wegzulegen, statt vor der Buchung den Kontostand zu prüfen. Wer die Reisekasse füllen will, trennt sie besser vom Girokonto, damit der Alltag nicht hineingreift; ein Dauerauftrag am Monatsanfang erledigt das ohne weiteren Aufwand, sodass die Reisekasse füllen zur Gewohnheit wird statt zum Vorsatz.
+  2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht: >-
+    Frugalismus Familie bedeutet nicht Verzicht auf alles, sondern eine gemeinsame Entscheidung darüber, was bleibt und was geht.
+  2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang: >-
+    Waschmaschine beladen nach Gewicht und Wäscheart spart mehr Strom als jede zusätzliche Taste am Gerät.
+  2026-11-10-wlan-frust-loesen-so-findest-du-den-besten-router-standort: >-
+    Der Router Standort entscheidet über die halbe Reichweite: frei stehend, mittig in der Wohnung, nicht im Schrank und nicht auf dem Boden.
+  2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten: >-
+    Mehrwegflaschen Pfand ist kein Nebenkostenposten, sondern ein zinsloser Kredit an den Handel, den du beim nächsten Einkauf zurückholst.
+  2026-11-25-dsl-wechseln-ohne-ausfall-so-sparst-du-beim-internet: >-
+    DSL wechseln ohne Ausfall heißt, zuerst den neuen Vertrag schalten zu lassen und erst danach den alten zu kündigen.
+  2026-11-27-finanzielles-sicherheitsnetz-so-schuetzt-du-dein-erspartes: >-
+    Ein finanzielles sicherheitsnetz besteht aus drei Teilen: Notgroschen, passende Versicherungen und ein Plan für den Ernstfall.
+  2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen: >-
+    Notgroschen anlegen heißt verfügbar halten statt maximieren, also Tagesgeld oder Geldmarktfonds und kein Festgeld über Jahre.
+  2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt: >-
+    Die richtige Notgroschen höhe ergibt sich aus deinen monatlichen Pflichtausgaben und nicht aus einer runden Zahl.
+  2026-12-04-notgroschen-anlegen-wo-dein-geld-2026-sicher-parkt: >-
+    Notgroschen anlegen will gut gewählt sein: Ein Konto ohne Kündigungsfrist und ohne Mindestanlage passt besser als jede Renditejagd.
+  2026-12-07-notgroschen-hoehe-wie-viel-puffer-brauchst-du-wirklich: >-
+    Notgroschen höhe hängt am Beruf und an der Wohnsituation, denn wer allein wohnt und ein altes Auto fährt, braucht mehr als ein Doppelverdiener-Paar.
+  2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken: >-
+    Heizung Wartung gehört in den Spätsommer, weil dann Termine frei sind und der Fachbetrieb die Anlage in Ruhe prüfen kann.
+  2026-12-18-finanzielle-freiheit: >-
+    Einen Notgroschen aufbauen schritt für schritt heißt, mit einem festen Monatsbetrag zu beginnen und erst danach über Anlageformen zu sprechen.
+  2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen: >-
+    Handy-Kosten senken gelingt am schnellsten, wenn du den Vertrag auf den tatsächlichen Verbrauch der letzten drei Monate zuschneidest.
+  2026-12-26-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: >-
+    Lebensmittel retten beginnt beim Einkauf: Wer den Vorrat kennt, kauft seltener doppelt und wirft am Ende weniger weg.
+  2026-12-26-vorrat-planen-leicht-gemacht-so-sparst-du-beim: >-
+    Vorrat planen heißt, Mengen am tatsächlichen Verbrauch zu messen, denn die große Packung spart nur, wenn sie auch aufgebraucht wird.

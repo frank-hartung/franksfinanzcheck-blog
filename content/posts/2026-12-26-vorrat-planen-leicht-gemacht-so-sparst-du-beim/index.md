@@ -70,7 +70,9 @@ faktenfrische_aliases:
   - "2026-12-25-vorrat-planen-leicht-gemacht-so-sparst-du-beim"
 ---
 
-Vorrat planen im Check: Du stehst vor dem Regal, die XXL‑Packung Nudeln lockt mit rotem Rabatt.  
+Du stehst vor dem Regal, die XXL‑Packung Nudeln lockt mit rotem Rabatt.  
+
+Vorrat planen heißt, Mengen am tatsächlichen Verbrauch zu messen, denn die große Packung spart nur, wenn sie auch aufgebraucht wird.
 Zu Hause stapeln sich bereits angebrochene Tüten in der hintersten Ecke deines Schranks.  
 Dein tatsächlicher Verbrauch entscheidet, ob du am Ende wirklich Geld sparst.  
 Gute Planung ersetzt spontane Käufe und gibt dir die volle Kontrolle über dein Budget zurück.  

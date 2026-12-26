@@ -64,7 +64,9 @@ faktenfrische_aliases:
 faktencheck: 2026-12-22
 ---
 
-Lebensmittel retten im Check: Du öffnest den Kühlschrank.  
+Du öffnest den Kühlschrank.  
+
+Lebensmittel retten beginnt beim Einkauf: Wer den Vorrat kennt, kauft seltener doppelt und wirft am Ende weniger weg.
 Ein welker Salatkopf starrt dich an.
 Daneben steht ein abgelaufener Joghurt.  
 Mit einem schlechten Gefühl wandert beides direkt in die Tonne.

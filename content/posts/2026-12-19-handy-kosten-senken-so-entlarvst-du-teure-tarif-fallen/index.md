@@ -62,7 +62,9 @@ quellen:
 faktencheck: 2026-12-21
 ---
 
-Handy im Check: Zahlst du für dein Smartphone monatlich mehr als nötig?
+Zahlst du für dein Smartphone monatlich mehr als nötig?
+
+Handy-Kosten senken gelingt am schnellsten, wenn du den Vertrag auf den tatsächlichen Verbrauch der letzten drei Monate zuschneidest.
 Viele Nutzer überweisen Jahr für Jahr hohe Beträge an ihren Mobilfunkanbieter.
 Dabei schöpfen sie die gebuchten Leistungen oft gar nicht voll aus.
 Prüfe deshalb kritisch, ob dein aktueller Vertrag dauerhaft günstig bleibt.

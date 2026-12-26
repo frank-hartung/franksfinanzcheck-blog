@@ -69,7 +69,44 @@ retten (nicht wegwerfen), Rest mit Begründung schließen.**
 
 | PR | Warum nicht jetzt | Nächster Schritt |
 |---|---|---|
-| #1691 | Redaktionspolitur („… im Check:“-Vorspann, Schablonensätze). Der Zweig ist gegen den Bestand vom 25.12. gebaut; main hat die betroffenen Dateien seither umbenannt/neu erzeugt, und der Bestand ist **weiter gewachsen** (am 26.12. gemessen: 29 Präfixe, 11 „Darum geht es hier konkret“, 10 „Genau das ist der Hebel“). Ein Zurückspielen des alten Diffs würde nur die Hälfte treffen | Das Muster entsteht **maschinell** (`keyword_optimizer.DICHTE_SCHABLONEN`). Die dauerhafte Heilung ist deshalb zweiteilig: (a) Vorlagen aus dem Heiler durch natürliche, rotierende Sätze ersetzen, (b) eine Heiler-Regel, die Stempel/Schablonen aus dem Bestand entfernt — danach einmal über den Bestand laufen lassen, mit Keyword-Dichte-Gegenprobe. Das ist eine eigene, überprüfbare Aufgabe und kein Nachmittags-Commit |
+| #1691 | **erledigt** — siehe Abschnitt 2a | — |
+
+## 2a. #1691 — die zwei Textstempel sind weg (36 Artikel, gemessen)
+
+Der Zweig #1691 war gegen den Bestand vom 25.12. gebaut; main hatte die
+betroffenen Dateien seither verändert, und der Bestand war **weiter
+gewachsen** (gemessen am 26.12.: 29 Zeilen „… im Check: ", 25 Füllsätze
+„Darum geht es hier konkret" / „Genau das ist der Hebel"). Ein Zurückspielen
+des alten Diffs hätte die Hälfte verfehlt.
+
+Stattdessen ist die Heilung als Werkzeug gebaut — `scripts/stempel_heiler.py`
+plus `data/stempel_heilung.yaml`:
+
+- **Stempel A** („{Keyword} im Check: {Absatz}") wird entfernt, der Absatz
+  bleibt — er war immer der eigentliche Text.
+- **Stempel B** (die beiden Dichte-Schablonen) wird durch einen echten Satz
+  aus dem Katalog ersetzt, der das Haupt-Keyword wortgleich trägt.
+
+**Warum nicht einfach löschen** (die Messung, die den Ausschlag gab): In 9
+von 11 Artikeln fällt die Keyword-Dichte unter `DENSITY_MIN` (0,3 %), wenn
+der Füllsatz ersatzlos verschwindet — der Optimizer hätte sofort wieder
+einen Stempel gesetzt. Deshalb 36 handgeschriebene Sätze, je Artikel einer,
+jeweils mit dem Keyword des Artikels.
+
+Ergebnis: **36 Artikel geheilt, 0 Stempel im Bestand** (unabhängig per
+`grep` gegengeprüft), Keyword-Dichte in allen geheilten Artikeln ≥ 0,3 %,
+Hugo-Build 138 Seiten, `linktext_wache` grün, SEO-Cockpit unverändert
+(P1/P2 = 0), `keyword_gate` Ø 99/100, Inhalts-Wache 0 Befunde.
+
+Neu gegen den Rückfall: `stempel_heiler.py --pruefen` läuft als Gate in
+`link-check.yml` (Selbsttest + Bestand), und `scripts/tests/test_stempel_heiler.py`
+hält elf Verträge fest — beide Stempelformen, Idempotenz, Prosa bleibt
+wortgleich, Kataloglücke = Befund, Dichte über der Mindestgrenze.
+
+Offen gemessen und **nicht** in diesem PR: 18 Artikel tragen keine Stempel,
+liegen aber schon vorher unter der Mindestdichte (Altfälle). Sie gehören der
+Dichte-Regel des Optimizers und nicht diesem Heiler; die Liste steht im
+Bericht des Laufs.
 
 ## 4. Was jetzt mechanisch verhindert wird
 

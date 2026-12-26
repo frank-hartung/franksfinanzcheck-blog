@@ -49,7 +49,9 @@ quellen:
     herausgeber: "Deutsche Bundesbank"
 ---
 
-[Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/) anlegen im Check: Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt am Samstagabend den Geist auf. Das Wasser steht in der Küche, und der Techniker verlangt für die Reparatur sofort Geld. Oder dein Auto braucht neue Bremsen, damit du sicher zur Arbeit kommst. Solche Momente sind stressig genug.
+Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt am Samstagabend den Geist auf. Das Wasser steht in der Küche, und der Techniker verlangt für die Reparatur sofort Geld. Oder dein Auto braucht neue Bremsen, damit du sicher zur Arbeit kommst. Solche Momente sind stressig genug.
+
+Notgroschen anlegen heißt verfügbar halten statt maximieren, also Tagesgeld oder Geldmarktfonds und kein Festgeld über Jahre.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
@@ -120,10 +122,7 @@ Beim Thema **Zinsen Notfallgeld** machen viele Sparer entscheidende Fehler, die 
 * **Die Inflations-Falle:** Wer gar nicht vergleicht, lässt das Geld bei 0 % liegen. Das ist bei einer Teuerungsrate von beispielsweise 2 % ein garantierter Verlust an Kaufkraft.
 * **Komplizierte Konstrukte:** Nutze keine Versicherungsprodukte oder komplexe Banksparpläne für deinen Puffer. Du brauchst ein einfaches Produkt, das du jederzeit verstehst und kündigen kannst.
 
-
-
 > 💶 **Spar-Tipp zwischendurch:** faire Konditionen gibt es online in Minuten: [**Fixkosten auf CHECK24 prüfen**](/go/allgemein/)
-
 
 ## So gehst du vor: Dein Weg zum perfekten Notfall-Puffer
 
