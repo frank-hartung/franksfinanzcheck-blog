@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T23:56:20Z",
+  "generated_at": "2026-12-26T00:34:26Z",
   "modus": "kandidaten",
-  "commit": "9edc109b92eeb4adddb1f3c300ae35a13877f3c0",
+  "commit": "16aa968e7b7629c88090ee6026a6ff01a4ffce04",
   "kapazitaet": {
-    "stichtag": "2026-12-25",
-    "basis": "2026-12-25",
+    "stichtag": "2026-12-26",
+    "basis": "2026-12-26",
     "projiziert": false,
     "artikel": 183,
-    "faellig": 17,
-    "ueberfaellig": 10,
-    "ueberfaellig_max_tage": 11,
+    "faellig": 20,
+    "ueberfaellig": 14,
+    "ueberfaellig_max_tage": 12,
     "naechste_frist": {
-      "slug": "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen",
-      "frist": "2026-12-26",
+      "slug": "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
+      "frist": "2026-12-27",
       "restlaufzeit": 1
     },
     "budget": 22,
@@ -26,7 +26,7 @@
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 10,
+    "verletzungen_alt": 14,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -35,8 +35,8 @@
         "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
         "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
         "frist": "2026-12-14",
-        "tag": "2026-12-25",
-        "tage_zu_spaet": 11,
+        "tag": "2026-12-26",
+        "tage_zu_spaet": 12,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -44,8 +44,8 @@
         "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
         "frist": "2026-12-14",
-        "tag": "2026-12-25",
-        "tage_zu_spaet": 11,
+        "tag": "2026-12-26",
+        "tage_zu_spaet": 12,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -53,8 +53,8 @@
         "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
         "frist": "2026-12-14",
-        "tag": "2026-12-25",
-        "tage_zu_spaet": 11,
+        "tag": "2026-12-26",
+        "tage_zu_spaet": 12,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -62,8 +62,17 @@
         "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
         "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
         "frist": "2026-12-19",
-        "tag": "2026-12-25",
-        "tage_zu_spaet": 6,
+        "tag": "2026-12-26",
+        "tage_zu_spaet": 7,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
+        "titel": "Standby-Kosten: Was ein Stromfresser wirklich kostet",
+        "frist": "2026-12-25",
+        "tag": "2026-12-26",
+        "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -71,8 +80,8 @@
         "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
         "frist": "2026-12-14",
-        "tag": "2026-12-25",
-        "tage_zu_spaet": 11,
+        "tag": "2026-12-26",
+        "tage_zu_spaet": 12,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -80,8 +89,8 @@
         "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
         "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
         "frist": "2026-12-14",
-        "tag": "2026-12-25",
-        "tage_zu_spaet": 11,
+        "tag": "2026-12-26",
+        "tage_zu_spaet": 12,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -89,8 +98,8 @@
         "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
         "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-25",
-        "tage_zu_spaet": 11,
+        "tag": "2026-12-26",
+        "tage_zu_spaet": 12,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -98,8 +107,17 @@
         "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
         "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
         "frist": "2026-12-14",
-        "tag": "2026-12-25",
-        "tage_zu_spaet": 11,
+        "tag": "2026-12-26",
+        "tage_zu_spaet": 12,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert",
+        "titel": "Energiepreise 2026: Strom- und Gasvertrag prüfen",
+        "frist": "2026-12-25",
+        "tag": "2026-12-26",
+        "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -107,8 +125,26 @@
         "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
         "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
         "frist": "2026-12-18",
-        "tag": "2026-12-25",
-        "tage_zu_spaet": 7,
+        "tag": "2026-12-26",
+        "tage_zu_spaet": 8,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
+        "titel": "Handytarife vergleichen: Welche Leistungen nutzt",
+        "frist": "2026-12-25",
+        "tag": "2026-12-26",
+        "tage_zu_spaet": 1,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung",
+        "titel": "Mesh-WLAN nachrüsten: Wann lohnt sich die Investition?",
+        "frist": "2026-12-25",
+        "tag": "2026-12-26",
+        "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -116,8 +152,8 @@
         "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
         "titel": "Mehrwegflaschen Pfand: Was kostet das Getränk ohne Pfand?",
         "frist": "2026-12-24",
-        "tag": "2026-12-25",
-        "tage_zu_spaet": 1,
+        "tag": "2026-12-26",
+        "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
       }
@@ -127,7 +163,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-24",
+      "bis": "2027-04-25",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -135,13 +171,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 10
+      "rueckstand_verletzungen": 14
     },
     "sockel": 22,
     "empfohlenes_budget": 22,
     "empfehlung_erreicht": true,
     "hartes_limit": 30,
-    "spitze_geprueft": 53
+    "spitze_geprueft": 52
   },
   "ursachen": [
     {
@@ -232,11 +268,12 @@
       "entscheidung": "auto",
       "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
       "artikel": [
+        "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen",
         "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
         "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung",
         "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten"
       ],
-      "anzahl": 3
+      "anzahl": 4
     }
   ],
   "befundlage": {
@@ -247,9 +284,9 @@
     "ueberholt": 343,
     "ohne_fassung": 13,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 56,
+    "aeltester_tage": 57,
     "frist_tage": 14,
-    "ueber_frist": 315,
+    "ueber_frist": 327,
     "je_slug": {
       "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
@@ -904,12 +941,12 @@
     },
     "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen": {
       "sha256": "923229981d0b610f4893b9847180e5c1ed06466927e8222e4d5a848fea8b91f0",
-      "urteil": "freigabe-reif",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -918,7 +955,14 @@
       },
       "naechste_pruefung": "2026-12-26",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "90 Tage seit letzter Prüfung (Intervall 90 Tage, standard) – keine Veröffentlichung ohne aktuellen Beleg"
+        }
+      ]
     },
     "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": {
       "sha256": "ef90a5a63692990bd95445f6fa203835bcd136bb648e7dbb970b0b8ab03f0149",
@@ -1192,7 +1236,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-25",
       "siegel_drift": "unverändert",
@@ -1201,7 +1245,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         },
         {
           "check": "F4-fachbefund",
@@ -2311,7 +2355,7 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-25",
       "siegel_drift": "unverändert",
@@ -2320,7 +2364,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
@@ -2388,7 +2432,7 @@
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
