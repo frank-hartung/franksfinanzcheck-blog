@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FranksFinanzcheck//Social-Autopilot Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FranksFinanzcheck – LinkedIn
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:linkedin:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-sta
+ bile-tarife:nutzen:2026-12-28@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261228T064500Z
+DTEND:20261228T070000Z
+SUMMARY:LinkedIn: Gaspreisgarantie nutzen: So sicherst du dir stabile 
+ Tarife (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nutze
+ n-so-sicherst-du-dir-stabile-tarife/
+URL:https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nut
+ zen-so-sicherst-du-dir-stabile-tarife/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-f
+ uer-dich:nutzen:2026-12-29@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261229T064500Z
+DTEND:20261229T070000Z
+SUMMARY:LinkedIn: Carsharing oder eigenes Auto: Welche Kosten fallen (
+ nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lohn
+ t-sich-das-auto-teilen-fuer-dich/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lo
+ hnt-sich-das-auto-teilen-fuer-dich/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tari
+ f-fallen:nutzen:2026-12-30@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261230T064500Z
+DTEND:20261230T070000Z
+SUMMARY:LinkedIn: Handy-Kosten senken: So entlarvst du teure Tarif-Fal
+ len (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so
+ -entlarvst-du-teure-tarif-fallen/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-
+ so-entlarvst-du-teure-tarif-fallen/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-
+ ehrlich:nutzen:2026-12-31@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261231T064500Z
+DTEND:20261231T070000Z
+SUMMARY:LinkedIn: Ferienwohnungen vergleichen: Was kostet eine Nacht (
+ nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergleic
+ h-so-rechnest-du-kosten-ehrlich/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergle
+ ich-so-rechnest-du-kosten-ehrlich/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im
+ -oktober:nutzen:2027-01-01@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270101T064500Z
+DTEND:20270101T070000Z
+SUMMARY:LinkedIn: Heizperiode Beginn 2026: Warum der Gas-Check im Okto
+ ber (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-202
+ 6-warum-der-gas-check-im-oktober/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2
+ 026-warum-der-gas-check-im-oktober/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin:2026-08-10-dsl-wechselbonus-sichern:nutzen:2027-01-04@fra
+ nksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270104T064500Z
+DTEND:20270104T070000Z
+SUMMARY:LinkedIn: DSL-Wechselbonus sichern: So sparst du beim Internet
+ vertrag (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
+ hern/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
+ tie-gas:nutzen:2027-01-05@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270105T064500Z
+DTEND:20270105T070000Z
+SUMMARY:LinkedIn: Sicher heizen: Welche Kosten sind geschützt (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schue
+ tzt-dich-eine-preisgarantie-gas/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
+ uetzt-dich-eine-preisgarantie-gas/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
+ tzen:2027-01-06@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270106T064500Z
+DTEND:20270106T070000Z
+SUMMARY:LinkedIn: Geld abheben im Ausland: Wo die Gebühren wirklich en
+ tstehen (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-auslan
+ d-gebuehren-vermeiden/
+URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
+ and-gebuehren-vermeiden/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige
+ -tarife-fuer-2026:nutzen:2027-01-07@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270107T064500Z
+DTEND:20270107T070000Z
+SUMMARY:LinkedIn: Preisgarantie Gas: So sicherst du günstige Tarife (n
+ utzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so-s
+ icherst-du-dir-guenstige-tarife-fuer-2026/
+URL:https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so
+ -sicherst-du-dir-guenstige-tarife-fuer-2026/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-an
+ bieterwechsel:nutzen:2027-01-08@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270108T064500Z
+DTEND:20270108T070000Z
+SUMMARY:LinkedIn: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Effe
+ ktivpreis (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: LinkedIn\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechseln-
+ praxis-tipps-fuer-den-anbieterwechsel/
+URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
+ n-praxis-tipps-fuer-den-anbieterwechsel/
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR

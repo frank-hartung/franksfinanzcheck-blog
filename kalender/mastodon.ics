@@ -1,0 +1,552 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FranksFinanzcheck//Social-Autopilot Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FranksFinanzcheck – Mastodon
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:mastodon:2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-t
+ asse-kaffee:zahl:2026-11-27@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261127T063000Z
+DTEND:20261127T064500Z
+SUMMARY:Mastodon: Kaffeemaschine: Was kostet eine Tasse wirklich? (zahl)
+DESCRIPTION:Status: veröffentlicht\nWinkel: zahl\nKanal: Mastodon\nArt
+ ikel: https://franksfinanzcheck.de/posts/2026-11-10-kaffeemaschine-st
+ romverbrauch-was-kostet-die-tasse-kaffee/
+URL:https://franksfinanzcheck.de/posts/2026-11-10-kaffeemaschine-strom
+ verbrauch-was-kostet-die-tasse-kaffee/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern
+ -in-der-wohnung:mythos:2026-11-27@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261127T103000Z
+DTEND:20261127T104500Z
+SUMMARY:Mastodon: Mesh-WLAN nachrüsten: Wann lohnt sich die Investitio
+ n? (mythos)
+DESCRIPTION:Status: veröffentlicht\nWinkel: mythos\nKanal: Mastodon\nA
+ rtikel: https://franksfinanzcheck.de/posts/2026-11-13-mesh-wlan-nachr
+ uesten-schluss-mit-funkloechern-in-der-wohnung/
+URL:https://franksfinanzcheck.de/posts/2026-11-13-mesh-wlan-nachrueste
+ n-schluss-mit-funkloechern-in-der-wohnung/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezah
+ len:zahl:2026-11-30@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261130T040801Z
+DTEND:20261130T042301Z
+SUMMARY:Mastodon: Kreditkarte vergleichen: Kostenlos und sicher zahlen
+  (zahl)
+DESCRIPTION:Status: veröffentlicht\nWinkel: zahl\nKanal: Mastodon\nArt
+ ikel: https://franksfinanzcheck.de/posts/2026-09-03-kreditkarte-vergl
+ eichen-kostenlos-sicher-bezahlen/
+URL:https://franksfinanzcheck.de/posts/2026-09-03-kreditkarte-vergleic
+ hen-kostenlos-sicher-bezahlen/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixk
+ osten:nutzen:2026-11-30@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261130T063000Z
+DTEND:20261130T064500Z
+SUMMARY:Mastodon: Energieeffiziente Geräte: So sinken deine Fixkosten 
+ (nutzen)
+DESCRIPTION:Status: veröffentlicht\nWinkel: nutzen\nKanal: Mastodon\nA
+ rtikel: https://franksfinanzcheck.de/posts/2026-11-01-energieeffizien
+ te-geraete-so-sinken-deine-fixkosten/
+URL:https://franksfinanzcheck.de/posts/2026-11-01-energieeffiziente-ge
+ raete-so-sinken-deine-fixkosten/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewusste
+ n-konsum:zahl:2026-12-02@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261202T063000Z
+DTEND:20261202T064500Z
+SUMMARY:Mastodon: Frugalismus für Einsteiger: Mit kleinen Schritten sp
+ aren (zahl)
+DESCRIPTION:Status: veröffentlicht\nWinkel: zahl\nKanal: Mastodon\nArt
+ ikel: https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps
+ -mehr-freiheit-durch-bewussten-konsum/
+URL:https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-me
+ hr-freiheit-durch-bewussten-konsum/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-he
+ izkosten:nutzen:2026-12-02@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261202T103000Z
+DTEND:20261202T104500Z
+SUMMARY:Mastodon: Gas-Anbieter wechseln: Strategien gegen hohe Heizkos
+ ten (nutzen)
+DESCRIPTION:Status: veröffentlicht\nWinkel: nutzen\nKanal: Mastodon\nA
+ rtikel: https://franksfinanzcheck.de/posts/2026-11-18-gas-anbieter-we
+ chseln-strategien-gegen-hohe-heizkosten/
+URL:https://franksfinanzcheck.de/posts/2026-11-18-gas-anbieter-wechsel
+ n-strategien-gegen-hohe-heizkosten/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im
+ -vergleich:zahl:2026-12-04@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261204T063000Z
+DTEND:20261204T064500Z
+SUMMARY:Mastodon: Tagesgeld vergleichen: Was bleibt nach dem Aktionszi
+ ns? (zahl)
+DESCRIPTION:Status: veröffentlicht\nWinkel: zahl\nKanal: Mastodon\nArt
+ ikel: https://franksfinanzcheck.de/posts/2026-08-26-tagesgeld-zinsen-
+ 2026-die-besten-zinssaetze-im-vergleich/
+URL:https://franksfinanzcheck.de/posts/2026-08-26-tagesgeld-zinsen-202
+ 6-die-besten-zinssaetze-im-vergleich/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-allta
+ gsfehler:zahl:2026-12-04@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261204T103000Z
+DTEND:20261204T104500Z
+SUMMARY:Mastodon: Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Über
+ blick (zahl)
+DESCRIPTION:Status: veröffentlicht\nWinkel: zahl\nKanal: Mastodon\nArt
+ ikel: https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps
+ -so-vermeidest-du-teure-alltagsfehler/
+URL:https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-so
+ -vermeidest-du-teure-alltagsfehler/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-f
+ ixkosten:zahl:2026-12-07@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261206T202220Z
+DTEND:20261206T203720Z
+SUMMARY:Mastodon: Mehrwegflaschen Pfand: Was kostet das Getränk ohne P
+ fand? (zahl)
+DESCRIPTION:Status: veröffentlicht\nWinkel: zahl\nKanal: Mastodon\nArt
+ ikel: https://franksfinanzcheck.de/posts/2026-11-20-mehrwegflaschen-p
+ fand-so-optimierst-du-deine-fixkosten/
+URL:https://franksfinanzcheck.de/posts/2026-11-20-mehrwegflaschen-pfan
+ d-so-optimierst-du-deine-fixkosten/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle
+ -polster:mythos:2026-12-07@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261207T103000Z
+DTEND:20261207T104500Z
+SUMMARY:Mastodon: Notgroschen: Die Wahrheit über das finanzielle Polst
+ er (mythos)
+DESCRIPTION:Status: veröffentlicht\nWinkel: mythos\nKanal: Mastodon\nA
+ rtikel: https://franksfinanzcheck.de/posts/2026-09-09-notgroschen-die
+ -wahrheit-ueber-das-finanzielle-polster/
+URL:https://franksfinanzcheck.de/posts/2026-09-09-notgroschen-die-wahr
+ heit-ueber-das-finanzielle-polster/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-11-guenstig-durch-den-winter-heizungs-check-im-sp
+ aetsommer:zahl:2026-12-09@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261209T063000Z
+DTEND:20261209T064500Z
+SUMMARY:Mastodon: Heizungs-Check vor dem Frost: Probelauf\, Thermostat
+ e\, Druck (zahl)
+DESCRIPTION:Status: veröffentlicht\nWinkel: zahl\nKanal: Mastodon\nArt
+ ikel: https://franksfinanzcheck.de/posts/2026-09-11-guenstig-durch-de
+ n-winter-heizungs-check-im-spaetsommer/
+URL:https://franksfinanzcheck.de/posts/2026-09-11-guenstig-durch-den-w
+ inter-heizungs-check-im-spaetsommer/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stro
+ mfresser:zahl:2026-12-09@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261209T103000Z
+DTEND:20261209T104500Z
+SUMMARY:Mastodon: Standby-Kosten: Was ein Stromfresser wirklich kostet
+  (zahl)
+DESCRIPTION:Status: veröffentlicht\nWinkel: zahl\nKanal: Mastodon\nArt
+ ikel: https://franksfinanzcheck.de/posts/2026-09-11-standby-kosten-re
+ duzieren-so-entlarvst-du-stromfresser/
+URL:https://franksfinanzcheck.de/posts/2026-09-11-standby-kosten-reduz
+ ieren-so-entlarvst-du-stromfresser/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-
+ du-wo:zahl:2026-12-11@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261211T063000Z
+DTEND:20261211T064500Z
+SUMMARY:Mastodon: Grundlast messen: Wie viel Strom verbraucht dein Hau
+ shalt (zahl)
+DESCRIPTION:Status: veröffentlicht\nWinkel: zahl\nKanal: Mastodon\nArt
+ ikel: https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche
+ -grundlast-strom-so-erkennst-du-wo/
+URL:https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-gr
+ undlast-strom-so-erkennst-du-wo/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen:thr
+ ead:2026-12-14@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261214T063000Z
+DTEND:20261214T064500Z
+SUMMARY:Mastodon: Ratenkredit vergleich zinsen kosten fallen (thread)
+DESCRIPTION:Status: veröffentlicht\nWinkel: thread\nKanal: Mastodon
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spa
+ etsommer-vor:thread:2026-12-14@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261214T163000Z
+DTEND:20261214T164500Z
+SUMMARY:Mastodon: Gasrechnung lesen: Zählerstand\, kWh und Abschlag ei
+ nordnen (thread)
+DESCRIPTION:Status: veröffentlicht\nWinkel: thread\nKanal: Mastodon\nA
+ rtikel: https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-sen
+ ken-so-bereitest-du-dich-im-spaetsommer-vor/
+URL:https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senken-s
+ o-bereitest-du-dich-im-spaetsommer-vor/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-b
+ eschleunigt:zahl:2026-12-16@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261216T063000Z
+DTEND:20261216T064500Z
+SUMMARY:Mastodon: DNS-Hack testen: Antwortzeit statt gefühltem Tempo (
+ zahl)
+DESCRIPTION:Status: veröffentlicht\nWinkel: zahl\nKanal: Mastodon\nArt
+ ikel: https://franksfinanzcheck.de/posts/2026-09-04-digitaler-turbo-w
+ arum-der-dns-hack-dein-netz-beschleunigt/
+URL:https://franksfinanzcheck.de/posts/2026-09-04-digitaler-turbo-waru
+ m-der-dns-hack-dein-netz-beschleunigt/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die
+ -goldene-jahreszeit:takeaway:2026-12-16@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261216T063000Z
+DTEND:20261216T064500Z
+SUMMARY:Mastodon: Sparen im Herbst: Spartipps für die goldene Jahresze
+ it (takeaway)
+DESCRIPTION:Status: veröffentlicht\nWinkel: takeaway\nKanal: Mastodon\
+ nArtikel: https://franksfinanzcheck.de/posts/2026-08-14-sparen-im-her
+ bst-die-besten-spartipps-fuer-die-goldene-jahreszeit/
+URL:https://franksfinanzcheck.de/posts/2026-08-14-sparen-im-herbst-die
+ -besten-spartipps-fuer-die-goldene-jahreszeit/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reic
+ h:vergleich:2026-12-18@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261218T063000Z
+DTEND:20261218T064500Z
+SUMMARY:Mastodon: Finanzielle Freiheit: Wie du eine Sparroutine aufbau
+ st (vergleich)
+DESCRIPTION:Status: veröffentlicht\nWinkel: vergleich\nKanal: Mastodon
+ \nArtikel: https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-
+ freiheit-erreichen-denke-dich-reich/
+URL:https://franksfinanzcheck.de/posts/2026-09-04-finanzielle-freiheit
+ -erreichen-denke-dich-reich/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dei
+ n-zuhause:mythos:2026-12-18@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261218T063000Z
+DTEND:20261218T064500Z
+SUMMARY:Mastodon: DSL-Tarif für dein Zuhause: Das passende Angebot fin
+ den (mythos)
+DESCRIPTION:Status: veröffentlicht\nWinkel: mythos\nKanal: Mastodon\nA
+ rtikel: https://franksfinanzcheck.de/posts/2026-08-20-so-findest-du-d
+ en-richtigen-dsl-tarif-fuer-dein-zuhause/
+URL:https://franksfinanzcheck.de/posts/2026-08-20-so-findest-du-den-ri
+ chtigen-dsl-tarif-fuer-dein-zuhause/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst
+ -du-sofort:thread:2026-12-21@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261220T195943Z
+DTEND:20261220T201443Z
+SUMMARY:Mastodon: Heizkosten senken: Raumtemperatur\, Lüften\, Heizkör
+ per (thread)
+DESCRIPTION:Status: veröffentlicht\nWinkel: thread\nKanal: Mastodon\nA
+ rtikel: https://franksfinanzcheck.de/posts/2026-09-07-heizkosten-senk
+ en-mit-diesen-strategien-sparst-du-sofort/
+URL:https://franksfinanzcheck.de/posts/2026-09-07-heizkosten-senken-mi
+ t-diesen-strategien-sparst-du-sofort/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-10-05-die-50-30-20-regel-einfach-erklaert:zitat:2026
+ -12-21@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261221T103000Z
+DTEND:20261221T104500Z
+SUMMARY:Mastodon: Die 50 30 20 regel einfach erklaert (zitat)
+DESCRIPTION:Status: veröffentlicht\nWinkel: zitat\nKanal: Mastodon
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-g
+ enug:zahl:2026-12-23@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261223T063000Z
+DTEND:20261223T064500Z
+SUMMARY:Mastodon: Finanzieller Puffer: Der Rechenweg in fünf Minuten (
+ zahl)
+DESCRIPTION:Status: veröffentlicht\nWinkel: zahl\nKanal: Mastodon\nArt
+ ikel: https://franksfinanzcheck.de/posts/2026-09-20-finanzieller-puff
+ er-wie-viel-notgroschen-ist-genug/
+URL:https://franksfinanzcheck.de/posts/2026-09-20-finanzieller-puffer-
+ wie-viel-notgroschen-ist-genug/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag:
+ vergleich:2026-12-23@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261223T063000Z
+DTEND:20261223T064500Z
+SUMMARY:Mastodon: 5 einfache Frugalismus-Tricks für den Alltag: Geld s
+ paren (vergleich)
+DESCRIPTION:Status: veröffentlicht\nWinkel: vergleich\nKanal: Mastodon
+ \nArtikel: https://franksfinanzcheck.de/posts/2026-09-11-5-einfache-f
+ rugalismus-tricks-fuer-den-alltag/
+URL:https://franksfinanzcheck.de/posts/2026-09-11-5-einfache-frugalism
+ us-tricks-fuer-den-alltag/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hun
+ derte-euro:zahl:2026-12-25@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261225T063000Z
+DTEND:20261225T064500Z
+SUMMARY:Mastodon: Gasrechnung in 60 Minuten: Ablauf für Tarif und Heiz
+ ung (zahl)
+DESCRIPTION:Status: veröffentlicht\nWinkel: zahl\nKanal: Mastodon\nArt
+ ikel: https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senke
+ n-spaetsommer-check-spart-hunderte-euro/
+URL:https://franksfinanzcheck.de/posts/2026-09-20-gasrechnung-senken-s
+ paetsommer-check-spart-hunderte-euro/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-sta
+ bile-tarife:vergleich:2026-12-25@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261225T063000Z
+DTEND:20261225T064500Z
+SUMMARY:Mastodon: Gaspreisgarantie nutzen: So sicherst du dir stabile 
+ Tarife (vergleich)
+DESCRIPTION:Status: veröffentlicht\nWinkel: vergleich\nKanal: Mastodon
+ \nArtikel: https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgara
+ ntie-nutzen-so-sicherst-du-dir-stabile-tarife/
+URL:https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nut
+ zen-so-sicherst-du-dir-stabile-tarife/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-
+ wirklich:zitat:2026-12-28@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261228T063000Z
+DTEND:20261228T064500Z
+SUMMARY:Mastodon: WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirkl
+ ich? (zitat)
+DESCRIPTION:Status: geplant\nWinkel: zitat\nKanal: Mastodon\nArtikel: 
+ https://franksfinanzcheck.de/posts/2026-09-27-wlan-verstaerker-vs-mes
+ h-wlan-was-brauchst-du-wirklich/
+URL:https://franksfinanzcheck.de/posts/2026-09-27-wlan-verstaerker-vs-
+ mesh-wlan-was-brauchst-du-wirklich/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-som
+ mer-schnaepp:nutzen:2026-12-28@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261228T063000Z
+DTEND:20261228T064500Z
+SUMMARY:Mastodon: Last Minute Urlaub: So findest du echte Reiseschnäpp
+ chen (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Mastodon\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-09-30-last-minute-urlaub-so-
+ schnappst-du-dir-das-sommer-schnaepp/
+URL:https://franksfinanzcheck.de/posts/2026-09-30-last-minute-urlaub-s
+ o-schnappst-du-dir-das-sommer-schnaepp/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsai
+ son-richtig:nutzen:2026-12-30@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261230T063000Z
+DTEND:20261230T064500Z
+SUMMARY:Mastodon: Gasabschlag berechnen: So prüfst du den monatlichen 
+ Betrag (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Mastodon\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-10-02-gasabschlag-berechnen-
+ so-planst-du-die-heizsaison-richtig/
+URL:https://franksfinanzcheck.de/posts/2026-10-02-gasabschlag-berechne
+ n-so-planst-du-die-heizsaison-richtig/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-d
+ sl-anschluss:nutzen:2026-12-30@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261230T063000Z
+DTEND:20261230T064500Z
+SUMMARY:Mastodon: Preiswert surfen: DSL\, Kabel oder Glasfaser im Verg
+ leich (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Mastodon\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-10-02-preiswert-surfen-so-fi
+ ndest-du-den-optimalen-dsl-anschluss/
+URL:https://franksfinanzcheck.de/posts/2026-10-02-preiswert-surfen-so-
+ findest-du-den-optimalen-dsl-anschluss/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-
+ die-feiertage:nutzen:2027-01-01@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270101T063000Z
+DTEND:20270101T064500Z
+SUMMARY:Mastodon: Weihnachten Budget planen: Geschenke und Feiertage (
+ nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Mastodon\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-10-02-weihnachten-budget-pla
+ nen-ohne-schulden-durch-die-feiertage/
+URL:https://franksfinanzcheck.de/posts/2026-10-02-weihnachten-budget-p
+ lanen-ohne-schulden-durch-die-feiertage/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-f
+ uer-dich:nutzen:2027-01-01@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270101T063000Z
+DTEND:20270101T064500Z
+SUMMARY:Mastodon: Carsharing oder eigenes Auto: Welche Kosten fallen (
+ nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Mastodon\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lohn
+ t-sich-das-auto-teilen-fuer-dich/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lo
+ hnt-sich-das-auto-teilen-fuer-dich/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-
+ ehrlich:nutzen:2027-01-04@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270104T063000Z
+DTEND:20270104T064500Z
+SUMMARY:Mastodon: Ferienwohnungen vergleichen: Was kostet eine Nacht (
+ nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Mastodon\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergleic
+ h-so-rechnest-du-kosten-ehrlich/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergle
+ ich-so-rechnest-du-kosten-ehrlich/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-a
+ endert:zitat:2027-01-04@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270104T063000Z
+DTEND:20270104T064500Z
+SUMMARY:Mastodon: DSL-Tarif prüfen: Effektivpreis statt Lockpreis (zit
+ at)
+DESCRIPTION:Status: geplant\nWinkel: zitat\nKanal: Mastodon\nArtikel: 
+ https://franksfinanzcheck.de/posts/2026-09-24-internet-dsl-update-was
+ -sich-jetzt-fuer-dich-aendert/
+URL:https://franksfinanzcheck.de/posts/2026-09-24-internet-dsl-update-
+ was-sich-jetzt-fuer-dich-aendert/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im
+ -oktober:frage:2027-01-06@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270106T063000Z
+DTEND:20270106T064500Z
+SUMMARY:Mastodon: Heizperiode Beginn 2026: Warum der Gas-Check im Okto
+ ber (frage)
+DESCRIPTION:Status: geplant\nWinkel: frage\nKanal: Mastodon\nArtikel: 
+ https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2026
+ -warum-der-gas-check-im-oktober/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2
+ 026-warum-der-gas-check-im-oktober/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so
+ -vermeidest:thread:2027-01-06@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270106T103000Z
+DTEND:20270106T104500Z
+SUMMARY:Mastodon: Büroausstattung steuerlich clever absetzen: So geht'
+ s (thread)
+DESCRIPTION:Status: geplant\nWinkel: thread\nKanal: Mastodon\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-10-05-bueroausstattung-steue
+ rlich-clever-absetzen-so-vermeidest/
+URL:https://franksfinanzcheck.de/posts/2026-10-05-bueroausstattung-ste
+ uerlich-clever-absetzen-so-vermeidest/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tari
+ f-fallen:thread:2027-01-08@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270108T063000Z
+DTEND:20270108T064500Z
+SUMMARY:Mastodon: Handy-Kosten senken: So entlarvst du teure Tarif-Fal
+ len (thread)
+DESCRIPTION:Status: geplant\nWinkel: thread\nKanal: Mastodon\nArtikel:
+  https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so
+ -entlarvst-du-teure-tarif-fallen/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-
+ so-entlarvst-du-teure-tarif-fallen/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:mastodon:2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit:vergl
+ eich:2027-01-08@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270108T103000Z
+DTEND:20270108T104500Z
+SUMMARY:Mastodon: Sieben Gewohnheiten: Für den Umgang mit deinem Geld 
+ (vergleich)
+DESCRIPTION:Status: geplant\nWinkel: vergleich\nKanal: Mastodon\nArtik
+ el: https://franksfinanzcheck.de/posts/2026-10-07-7-gewohnheiten-fuer
+ -finanzielle-freiheit/
+URL:https://franksfinanzcheck.de/posts/2026-10-07-7-gewohnheiten-fuer-
+ finanzielle-freiheit/
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR

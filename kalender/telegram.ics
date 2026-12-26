@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FranksFinanzcheck//Social-Autopilot Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FranksFinanzcheck – Telegram (Kanal)
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-26@fra
+ nksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261226T060000Z
+DTEND:20261226T061500Z
+SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
+ Internetvertrag (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbon
+ us-sichern/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
+ hern/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-sta
+ bile-tarife:nutzen:2026-12-27@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20261227T060000Z
+DTEND:20261227T061500Z
+SUMMARY:Telegram (Kanal): Gaspreisgarantie nutzen: So sicherst du dir 
+ stabile Tarife (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarant
+ ie-nutzen-so-sicherst-du-dir-stabile-tarife/
+URL:https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nut
+ zen-so-sicherst-du-dir-stabile-tarife/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-f
+ uer-dich:nutzen:2027-01-02@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270102T060000Z
+DTEND:20270102T061500Z
+SUMMARY:Telegram (Kanal): Carsharing oder eigenes Auto: Welche Kosten 
+ fallen (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kos
+ ten-lohnt-sich-das-auto-teilen-fuer-dich/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lo
+ hnt-sich-das-auto-teilen-fuer-dich/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:telegram:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tari
+ f-fallen:nutzen:2027-01-03@franksfinanzcheck.de
+DTSTAMP:20261225T192204Z
+DTSTART:20270103T060000Z
+DTEND:20270103T061500Z
+SUMMARY:Telegram (Kanal): Handy-Kosten senken: So entlarvst du teure T
+ arif-Fallen (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
+ Artikel: https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-s
+ enken-so-entlarvst-du-teure-tarif-fallen/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-
+ so-entlarvst-du-teure-tarif-fallen/
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
