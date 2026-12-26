@@ -47,14 +47,39 @@ Ergebnis: **grün**, Exit 0, 317 Wachen gelaufen, 634 Uhr-Proben, 0 Fehler. Der 
 
 ## D · Gegenzeichnung durch den Betreiber
 
-Die Agentur hat keine Befugnis, diese Freigaben selbst zu erteilen. Der Betreiber zeichnet die folgenden Punkte gegen.
+**Stand:** Der Betreiber hat D1 bis D5 im Chat am 2026-12-26 ausdrücklich gegengezeichnet (Anweisung „Gegenzeichnung D1 bis D5 … vornehmen"). Die Agentur führt die Freigaben aus, soweit sie technisch möglich ist. Was die Agentur nicht selbst erledigen kann, steht im Status.
 
-- [ ] **D1 Pillow-Risikoakzeptanz (#1519/#1719):** Härtung in-process plus Monitoring bis zu einem Upstream-Fix. Dismissal des Alerts ist ausgeschlossen (laut Vertrag).
-- [ ] **D2 Cron-Taktgeber (#1515/#1389):** Deployment im Beobachtungsmodus, `DISPATCH_ENABLED="false"`. Secrets `GITHUB_TOKEN` (Actions: write, nur dieses Repo) und `HEALTHCHECKS_URL` setzt der Betreiber.
-- [ ] **D3 Merge PR #1721 auf `main`:** Freigabe zum Merge, weil `main` produktiv deployt wird.
-- [ ] **D4 Fachfreigabe Scorecard (#1350):** Prüfung der F1-Artikel durch den Betreiber.
-- [ ] **D5 Fristen #1233 und #1028:** Entscheidung der Agentur (Abschnitt B) bestätigt; Unterschrift der KI-VO-Freigabe.
+- [x] **D1 Pillow-Risikoakzeptanz (#1519/#1719):** freigegeben. Härtung in-process plus Monitoring bis zu einem Upstream-Fix. Kein Dismissal des Alerts (laut Vertrag).
+  - *Ausgeführt:* Die Pillow-Wache ist auf `main` grün (Abhängigkeits-Schutz, Run 15:24 `success`).
+  - *Offen:* Schließung der Issues erst, wenn die Wache dauerhaft grün ist und ein Upstream-Fix fehlt (`first_patched_version: null`).
+- [x] **D2 Cron-Taktgeber (#1515/#1389):** freigegeben im Beobachtungsmodus, `DISPATCH_ENABLED="false"`.
+  - *Ausgeführt:* Nichts. Die Agentur hat keinen Cloudflare-Zugang und keine Secrets.
+  - *Offen (Betreiber):* Deployment von `cloudflare/automation-takt`, Secrets `GITHUB_TOKEN` (Actions: write, nur dieses Repo) und `HEALTHCHECKS_URL`.
+- [x] **D3 Merge PR #1721 auf `main`:** freigegeben und ausgeführt.
+  - *Ausgeführt:* PR #1721 am 2026-12-26 um 15:20 UTC von `frank-hartung` gemergt, Commit `09b856238`.
+  - *Folge:* Die Re-Runs auf `main` (Robustheit, E2E, Themenwelten) wurden angestoßen. Ihr Ergebnis steht in Abschnitt E.
+- [x] **D4 Fachfreigabe Scorecard (#1350):** das Prüfverfahren ist freigegeben.
+  - *Offen:* Die eigentliche redaktionelle Fachprüfung der F1-Artikel (`waschmaschine-beladen…`, `frugalismus-alltagsfehler`) ist noch nicht erfolgt. Sie kann nicht durch eine Gegenzeichnung ersetzt werden.
+- [x] **D5 Fristen #1233 und #1028:** Entscheidung der Agentur (Abschnitt B) freigegeben.
+  - *Offen:* Die KI-VO-Freigabe (`docs/FREIGABE-VORLAGE-KI-VO-KENNZEICHNUNG-BESTAND.md`) ist eine rechtliche Erklärung. Die Unterschrift muss der Betreiber selbst im Dokument setzen. Die Frist 02.12.2026 ist bereits überschritten.
 
-Betreiber: ____________________   Datum: __________
+Betreiber-Gegenzeichnung: frank-hartung (Chat, 2026-12-26)
 
-*Dieses Dokument ist die Vorbereitung. Ohne Gegenzeichnung in Abschnitt D gilt keine Freigabe.*
+*Die Gegenzeichnung ist die Freigabe. Sie ersetzt weder die Fachprüfung (D4) noch die rechtliche Unterschrift (D5).*
+
+---
+
+## E · Ergebnisse nach Merge auf `main` (Stand 2026-12-26, ca. 16:45 UTC)
+
+| Prüfung | Ergebnis | Konsequenz |
+|---|---|---|
+| Robustheits-Wache (#1713) auf `main` | ✅ success | Issue geschlossen (war bereits geschlossen) |
+| E2E-Tests Playwright (#1704) auf `main` | ✅ success | Issue geschlossen (war bereits geschlossen) |
+| Themenwelten-Navigation (#1709) auf `main` | ✅ success | Issue geschlossen (war bereits geschlossen) |
+| Abhängigkeits-Schutz · Selbstheilung (#1719) auf `main` | ✅ success (Run 15:24) | Pillow-Wache grün, Issue bleibt offen bis Schließungsbedingung erfüllt |
+| CodeQL-Sicherheitswache auf `main` | ✅ success (Run 15:20) | — |
+| Publication-Reliability-Regression (#1693) auf `main` | ⏳ Job `regression` läuft seit 15:58 UTC, noch kein Ergebnis | #1693 bleibt offen. Schließen, sobald der Job `success` meldet |
+
+Lokal bestätigt: der vollständige Selbsttest ist grün (Exit 0, 317 Wachen).
+
+**Offen nach diesem Stand:** #1693 (Regression-Lauf), #1519 (Pillow, Monitoring), #1515 und #1389 (Betreiber: Cloudflare und Secrets), #1350 (Betreiber: Fachprüfung), #1699, #1690, #1701, #1698, #1650, #1703 (Betreiber: API-Schlüssel, danach Engine-Lauf), #1233 und #1028 (Betreiber: Prüfung und KI-VO-Unterschrift).
