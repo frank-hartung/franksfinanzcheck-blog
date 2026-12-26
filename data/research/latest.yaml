@@ -1,5 +1,5 @@
-generated_at: '2026-12-25T11:04:37Z'
-day: '2026-12-25'
+generated_at: '2026-12-26T10:36:22Z'
+day: '2026-12-26'
 mode: deterministic
 teams:
   trending:
@@ -251,63 +251,60 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'Ferienwohnung statt Hotel: So rechnest du die Endkosten ehrlich'
-    pillar: mietwagen
+  - topic: 'Bargeldlos bezahlen im Ausland: Die besten Karten ohne Gebühren'
+    pillar: konto-karten
     signal: niche_hook
-    source: 'topics:Ferienwohnung statt Hotel: So rechnest du die Endkosten ehrlich'
+    source: 'topics:Bargeldlos bezahlen im Ausland: Die besten Karten ohne Gebühren'
     score: 0.55
     keywords:
-    - Ferienwohnung Vergleich
-    - Nebenkosten Ferienwohnung
-    - Urlaubskosten planen
-  - topic: Haushaltskosten reduzieren mit einfachen Mitteln
-    pillar: frugalismus
+    - Kreditkarte Ausland
+    - Auslandsgebühren vermeiden
+    - Reisekreditkarte
+  - topic: Checkliste für den Kauf einer Hausratversicherung
+    pillar: versicherungen
     signal: niche_hook
-    source: topics:Haushaltskosten reduzieren mit einfachen Mitteln
+    source: topics:Checkliste für den Kauf einer Hausratversicherung
     score: 0.55
     keywords:
-    - Haushaltskosten
-    - reduzieren
-    - Mitteln
-  - topic: Heizperiode vorbereiten im Spätsommer
+    - Hausrat
+    - Versicherung
+    - Checkliste
+  - topic: Energieeffizienz zu Hause verbessern
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Heizperiode vorbereiten im Spätsommer
+    source: topics:Energieeffizienz zu Hause verbessern
     score: 0.55
     keywords:
-    - Heizperiode vorbereiten im Spätsommer
-    - Gasrechnung senken
-    - Heizkosten sparen
-    - Herbst Vorbereitung
-    - Heizung prüfen
-  - topic: 'Kreditkarten mit Bonusprogramm: Welche sind die besten?'
+    - Energie
+    - Effizienz
+    - Zuhause
+  - topic: 'Girokonto für Studenten: Die besten kostenlosen Angebote'
     pillar: konto-karten
     signal: niche_hook
-    source: 'topics:Kreditkarten mit Bonusprogramm: Welche sind die besten?'
+    source: 'topics:Girokonto für Studenten: Die besten kostenlosen Angebote'
     score: 0.55
     keywords:
-    - Kreditkarten
-    - Bonusprogramm
-    - Kreditkartenvergleich
-  - topic: 'Tagesgeld und Zinsen: So parkst du dein Geld sicher'
-    pillar: konto-karten
+    - Girokonto Studenten
+    - Kostenloses Konto Studium
+    - Studentenkonto Vergleich
+  - topic: 'Risikolebensversicherung für Familien: Die richtige Summe finden'
+    pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Tagesgeld und Zinsen: So parkst du dein Geld sicher'
+    source: 'topics:Risikolebensversicherung für Familien: Die richtige Summe finden'
     score: 0.55
     keywords:
-    - Tagesgeld
-    - Zinsen vergleichen
-    - Geld sicher anlegen
-  - topic: 'Weihnachtsbudget planen: Ohne Schulden durch die Feiertage'
-    pillar: frugalismus
+    - Risikolebensversicherung
+    - Versicherungssumme berechnen
+    - Familie absichern
+  - topic: Versicherungen für dein Fahrzeug und dich
+    pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Weihnachtsbudget planen: Ohne Schulden durch die Feiertage'
+    source: topics:Versicherungen für dein Fahrzeug und dich
     score: 0.55
     keywords:
-    - Weihnachten Budget planen
-    - Weihnachten sparen
-    - Geschenkebudget
-    - Weihnachten ohne Schulden
+    - Versicherungen
+    - Fahrzeug
+    - Schutz
 live_web:
   enabled: false
   findings: []
