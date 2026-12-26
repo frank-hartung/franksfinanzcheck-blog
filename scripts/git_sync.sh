@@ -1101,6 +1101,51 @@ sys.exit(0 if is_reserve_draft(stage(2)) and is_reserve_draft(stage(3)) else 1)
   return 0
 }
 
+# ------------------------------------------------------------------------
+#  AUTOSTASH-REST SICHERN (21.12.2026, Vorgang WF-AFEB / #1350)
+#
+#  BEFUND: Der Faktenfrische-Lauf vom 21.12.2026 (Run 50798499224) hat seine
+#  Tagesarbeit vollständig erledigt – Recherche, Fachprüfung, frischer
+#  `faktencheck`, F4-Autopilot – und am Ende NICHT gepusht:
+#      „Autostash konnte nach dem Rebase nicht wieder eingesetzt werden …
+#       Kein Push."
+#  Damit alterte `main` weiter, die Release-Scorecard maß dieselben 49
+#  blockierten Artikel erneut und blieb rot – einen Tag länger, obwohl der
+#  Lauf die Ursache an diesem Tag bereits behoben hatte.
+#
+#  URSACHE: `git rebase --autostash` stasht VOR dem Rebase JEDE ungetrackte
+#  Änderung im Baum – auch solche, die mit diesem Commit nichts zu tun haben
+#  (`faktenfrische-lauf.log`, halb geschriebene Ableitungen, Reste eines
+#  Vor-Schritts). Kollidiert das Wiedereinsetzen mit dem neuen Stand, ist der
+#  REBASE trotzdem fertig: der Auftrag (unser Commit) steht korrekt auf dem
+#  frischen Stand, nur die Reständer passen nicht mehr in den Baum.
+#  Zwei Git-Fassungen melden das unterschiedlich – 2.39 gibt Exit 0 und sagt
+#  „Applying autostash resulted in conflicts." (der Baum bleibt mit
+#  Konfliktmarkern liegen!), andere geben Exit ≠ 0. Beide Fälle endeten
+#  bisher im Stillstand.
+#
+#  HEILUNG: Der Rebase-Erfolg wird anerkannt, die Reständer bleiben
+#  BEWEISBAR im Stash (`git stash list`, nichts wird gelöscht), der Baum wird
+#  auf HEAD zurückgesetzt – damit ist er sauber und die Notbremsen
+#  (Konfliktmarker, JSON-Einfassung) prüfen den echten Stand. Der Push läuft.
+#  Fail-closed: Liegt kein Stash-Eintrag vor, ist der Rest NICHT gesichert –
+#  dann bleibt es beim harten Stopp.
+# ------------------------------------------------------------------------
+autostash_rest_sichern() {
+  local dateien
+  if ! git stash list 2>/dev/null | grep -q .; then
+    return 1
+  fi
+  dateien=$(git diff --name-only --diff-filter=U 2>/dev/null | head -n 12 | tr '\n' ' ')
+  git reset --hard -q HEAD 2>/dev/null || true
+  echo "::warning::git_sync.sh: Reständer im Baum kollidierten beim Wiedereinsetzen "\
+       "des Autostash (${dateien:-unbekannt}). Der Rebase selbst ist abgeschlossen "\
+       "und der Commit wird gepusht; die Reständer liegen unverändert im Stash "\
+       "('git stash list') – sie sind kein Auftrag dieses Commits und werden vom "\
+       "nächsten Lauf neu erzeugt. Kein Tagesertrag geht verloren."
+  return 0
+}
+
 rebase_gegen_origin() {
   local out ahead rebase_dir
 
@@ -1146,6 +1191,12 @@ rebase_gegen_origin() {
       # Extremfall: Rebase selbst ok, aber das Wiedereinsetzen des Autostash
       # stand in Konflikt. Die Änderungen liegen sicher im Stash – laut
       # melden statt halb zurücklassen.
+      # Der Rebase selbst ist durch (kein rebase-merge/-apply mehr): der
+      # Commit steht auf dem frischen Stand. Nur die Reständer passen nicht
+      # mehr – sie bleiben im Stash, der Push darf deshalb laufen (21.12.2026).
+      if autostash_rest_sichern; then
+        return 0
+      fi
       SYNC_FAIL_URSACHE=autostash
       echo "::error::git_sync.sh: Autostash konnte nach dem Rebase nicht "\
            "wieder eingesetzt werden. Die lokalen Änderungen liegen sicher "\
@@ -1159,6 +1210,18 @@ rebase_gegen_origin() {
     return 1
   fi
   printf '%s\n' "$out" | sed 's/^/  rebase: /'
+  # Git 2.39 (CI: ubuntu-24.04) meldet einen gescheiterten Autostash mit
+  # Exit 0 und hinterlässt Konfliktmarker im Baum. Ohne diese Zeile hielte
+  # git_sync den Lauf für sauber und die nächsten Schritte arbeiteten in
+  # einem Konfliktbaum (21.12.2026, WF-AFEB).
+  if printf '%s' "$out" | grep -qi 'Applying autostash resulted in conflicts'; then
+    if ! autostash_rest_sichern; then
+      SYNC_FAIL_URSACHE=autostash
+      echo "::error::git_sync.sh: Autostash-Konflikt ohne gesicherten "\
+           "Stash-Eintrag – kein Push (fail-closed)."
+      return 1
+    fi
+  fi
   return 0
 }
 
