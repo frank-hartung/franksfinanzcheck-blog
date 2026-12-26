@@ -91,6 +91,31 @@
 #  (kein Fix veröffentlicht), bleibt der Eintrag als bewusster
 #  Befund stehen – er darf nicht stillschweigend verschwinden.
 #
+#  REGEL A10 · BEWUSSTER BEFUND MIT FRIST (22.12.2026)
+#  ---------------------------------------------------
+#  „Kein Fix veröffentlicht" war bisher ein Dauerzustand ohne
+#  Entscheidung: Der Treffer blieb rot, aber niemand nannte, wie
+#  lange, warum und mit welcher Massnahme. Genau so verkommt ein
+#  Alarm zur Routine. A10 verwandelt den stillen Befund in eine
+#  bezifferte, zeitlich begrenzte Akzeptanz:
+#    · `data/abhaengigkeits_schutz_vertrag.json#akzeptierte_risiken`
+#      nennt Paket, exakte Version, GHSA, Schwere, Anlass, die
+#      dokumentierte Massnahme, Freigabeherkunft und eine Frist.
+#    · Solange die Frist läuft und die Advisory-Datenbank keinen
+#      Heiler nennt, ist der Treffer ein **bewusster Befund**:
+#      sichtbar (Warnung, Bericht, `--json`), aber nicht blockierend.
+#    · Erscheint ein Heiler (`first_patched_version` gesetzt) ODER
+#      läuft die Frist ab, wird dieselbe Stelle wieder rot –
+#      automatisch, ohne menschliches Nachdenken. Ein akzeptiertes
+#      Risiko kann also nicht still werden; es kann nur auslaufen
+#      oder überholt werden.
+#  Belegt am 22.12.2026 an `pillow@13.0.0` (GHSA-rr9w-vmjp-9cg9,
+#  GHSA-fmhg-jj2c-g77v, beide MEDIUM, `first_patched_version: null`):
+#  Upstream hat die ImageMath-Validierung bereits auf Pillow-`main`
+#  (`3656153cf7`, `ab309bc6b0`), aber kein Release erschien. Das Repo
+#  ruft `ImageMath` nirgends auf – der verwundbare Pfad ist im
+#  ausgelieferten Bestand nicht erreicht.
+#
 #  SABOTAGE-SCHUTZ
 #  ---------------
 #  `--selftest` baut Bäume im temporären Verzeichnis, vergiftet sie
@@ -116,6 +141,7 @@
 from __future__ import annotations
 
 import argparse
+import datetime
 import json
 import os
 import re
@@ -125,7 +151,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 
@@ -148,8 +174,32 @@ REGEL_MEHRFACH = "A6"     # gleiche Anforderung mit zwei Versionen
 REGEL_LAUFZEIT = "A7"     # Ad-hoc-pip-Install im Workflow ohne Pin/Hash
 REGEL_IMAGE_PIP = "A8"    # pip-Install im Image-Build ohne Pin
 REGEL_UNTERGRENZE = "A9"  # Sicherheits-Untergrenze (Vertrag / overrides) unterschritten
+REGEL_RISIKO = "A10"      # bewusster Befund: Akzeptanz mit Frist (oder deren Verfall)
 
 SCHUTZ_VERTRAG_PFAD = "data/abhaengigkeits_schutz_vertrag.json"
+
+# A10-Vertragsteil: `akzeptierte_risiken`. Fehlt der Schlüssel, gilt die
+# Liste als leer (rückwärtskompatibel zu Verträgen aus der A9-Ära).
+RISIKO_SCHLUESSEL = "akzeptierte_risiken"
+RISIKO_STATUS_AKZEPTIERT = "akzeptiert"
+RISIKO_FREIGABE_BETREIBER = "betreiber"
+RISIKO_FELDER = (
+    "id",
+    "oekosystem",
+    "paket",
+    "version",
+    "ghsa",
+    "schwere",
+    "freigabe",
+    "seit",
+    "frist",
+    "anlass",
+    "massnahme",
+)
+RISIKO_FELDER_OPTIONAL = ("status", "quelle")
+RISIKO_ID = re.compile(r"^[a-z0-9][a-z0-9._-]{1,63}$")
+RISIKO_GHSA = re.compile(r"^GHSA-[a-z0-9]{4}-[a-z0-9]{4}-[a-z0-9]{4}$", re.IGNORECASE)
+RISIKO_DATUM = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 SCHWERE_FEHLER = "fehler"
 SCHWERE_WARNUNG = "warnung"
@@ -241,10 +291,53 @@ class Treffer:
         }
 
 
+@dataclass(frozen=True)
+class Risiko:
+    """Ein bewusster Befund: ein Treffer, den die Frist noch trägt.
+
+    A10 hält die Akzeptanz als eigenständigen Datensatz fest, damit sie
+    überprüfbar bleibt: Form, Frist und Deckung sind maschinell prüfbar,
+    nicht Banner im Kopf.
+    """
+
+    id: str
+    oekosystem: str
+    paket: str
+    version: str
+    ghsa: Tuple[str, ...]
+    schwere: str
+    freigabe: str
+    seit: str
+    frist: str
+    anlass: str
+    massnahme: str
+    status: str = RISIKO_STATUS_AKZEPTIERT
+    quelle: str = ""
+    zeile: int = 0
+
+    def als_dict(self) -> Dict[str, object]:
+        return {
+            "id": self.id,
+            "oekosystem": self.oekosystem,
+            "paket": self.paket,
+            "version": self.version,
+            "ghsa": list(self.ghsa),
+            "schwere": self.schwere,
+            "freigabe": self.freigabe,
+            "seit": self.seit,
+            "frist": self.frist,
+            "anlass": self.anlass,
+            "massnahme": self.massnahme,
+            "status": self.status,
+            "quelle": self.quelle,
+        }
+
+
 @dataclass
 class Bilanz:
     geprueft: int = 0
     treffer: List[Treffer] = field(default_factory=list)
+    akzeptierte_risiken: List[Risiko] = field(default_factory=list)
     stoerung: Optional[str] = None
 
     def als_dict(self) -> Dict[str, object]:
@@ -255,12 +348,328 @@ class Bilanz:
             "geprueft": self.geprueft,
             "treffer": len(self.treffer),
             "schwere": nach_schwere,
+            "bewusste_befunde": len(self.akzeptierte_risiken),
+            "akzeptierte_risiken": [r.als_dict() for r in self.akzeptierte_risiken],
             "stoerung": self.stoerung,
         }
 
 
 class Stoerung(RuntimeError):
     """Die Prüfung konnte nicht durchgeführt werden (nicht: sie war sauber)."""
+
+
+def _json_ohne_doppelte_schluessel(text: str) -> Tuple[object, List[str]]:
+    """JSON lesen – doppelt beschriftete Schlüssel werden nicht still verworfen.
+
+    Ein Chimäre-Baum (`json_einfassung_wache`) bleibt gültiges JSON, verliert
+    aber je nach Parser eine der zwei Fassungen. Für den Schutz-Vertrag ist das
+    genau der falsche Kompromiss: Hier muss die Fassung sichtbar sein, weil
+    sonst ein Eintrag ungemerkt zum Zombi wird.
+    """
+    doppelt: List[str] = []
+
+    def _paar_hook(paare: List[Tuple[str, object]]) -> Dict[str, object]:
+        gesehen_lokal: set = set()
+        for schluessel, _ in paare:
+            if schluessel in gesehen_lokal and schluessel not in doppelt:
+                doppelt.append(schluessel)
+            gesehen_lokal.add(schluessel)
+        return dict(paare)
+
+    return json.loads(text, object_pairs_hook=_paar_hook), doppelt
+
+
+def _datum_pruefen(wert: object, feld: str) -> str:
+    """`YYYY-MM-DD` – oder ein hübscher Fehler, weil ein Tippfehler keine Frist ist."""
+    text = str(wert or "").strip()
+    if not RISIKO_DATUM.match(text):
+        return f"`{feld}` ist kein Datum der Form `YYYY-MM-DD` (bekam `{text or 'leer'}`)."
+    try:
+        datetime.date.fromisoformat(text)
+    except ValueError:
+        return f"`{feld}` ist ein ungültiges Kalenderdatum (`{text}`)."
+    return ""
+
+
+def heute_utc() -> datetime.date:
+    """Stichtag in UTC – bewusst nicht lokal, damit CI und Betreiber deckungsgleich urteilen."""
+    return datetime.datetime.now(datetime.timezone.utc).date()
+
+
+def _zeile_von(text: str, schluessel: str, wert: str) -> int:
+    """Zeilennummer einer `"id": "…"`-Zeile – für Annotationen mit wirklichem Ort."""
+    if not wert:
+        return 0
+    muster = re.compile(
+        r'"' + re.escape(schluessel) + r'"\s*:\s*"' + re.escape(wert) + r'"'
+    )
+    for nr, zeile in enumerate(text.splitlines(), start=1):
+        if muster.search(zeile):
+            return nr
+    return 0
+
+
+def lese_risiken(root: Path) -> Tuple[List[Risiko], List[Befund]]:
+    """Liest und prüft `akzeptierte_risiken` (A10) – Befund statt Absturz.
+
+    Fail-closed: Ein Eintrag mit Formfehler wird nicht in die Liste
+    übernommen. Er gewährt also keine Deckung, während er gleichzeitig
+    als Befund sichtbar ist. Ein Vertrag, der schweigt, wäre schlimmer.
+
+    Bewusst NICHT hier gemeldet: unlesbare Datei, kaputtes JSON und doppelt
+    beschriftete Schlüssel. Das ist Regelfall A9 und dort schon bestraft –
+    dieselbe Ursache zweimal zu melden, kostet nur Annotationsbudget.
+    """
+    pfad = root / SCHUTZ_VERTRAG_PFAD
+    if not pfad.is_file():
+        return [], []
+    try:
+        text = pfad.read_text(encoding="utf-8")
+        daten, _doppelt = _json_ohne_doppelte_schluessel(text)
+    except (OSError, json.JSONDecodeError):
+        return [], []
+    if not isinstance(daten, dict):
+        return [], [
+            Befund(REGEL_RISIKO, SCHWERE_FEHLER, SCHUTZ_VERTRAG_PFAD, 1,
+                   "Schutz-Vertrag muss ein Objekt sein.")
+        ]
+    if RISIKO_SCHLUESSEL not in daten:
+        return [], []
+    roh_liste = daten[RISIKO_SCHLUESSEL]
+    if not isinstance(roh_liste, list):
+        return [], [
+            Befund(REGEL_RISIKO, SCHWERE_FEHLER, SCHUTZ_VERTRAG_PFAD, 1,
+                   f"`{RISIKO_SCHLUESSEL}` muss eine Liste sein.")
+        ]
+
+    risiken: List[Risiko] = []
+    befunde: List[Befund] = []
+    ids: set = set()
+    for idx, roh in enumerate(roh_liste, start=1):
+        def befund(fehler: str) -> None:
+            befunde.append(
+                Befund(REGEL_RISIKO, SCHWERE_FEHLER, SCHUTZ_VERTRAG_PFAD,
+                       _zeile_von(text, "id", str(roh.get("id", ""))) if isinstance(roh, dict) else 0,
+                       f"{RISIKO_SCHLUESSEL}[{idx}]: {fehler}")
+            )
+
+        if not isinstance(roh, dict):
+            befund("Eintrag muss ein Objekt sein.")
+            continue
+        fehlend = [f for f in RISIKO_FELDER if f not in roh]
+        if fehlend:
+            befund(f"ohne Pflichtfeld {', '.join(fehlend)}.")
+            continue
+        fremd = sorted(set(roh) - set(RISIKO_FELDER) - set(RISIKO_FELDER_OPTIONAL))
+        if fremd:
+            befund(f"mit unbekanntem Feld {', '.join(fremd)} – Tippfehler machen eine "
+                  "Akzeptanz unprüfbar.")
+            continue
+
+        ident = str(roh["id"]).strip()
+        if not RISIKO_ID.match(ident):
+            befund(f"`id` `{ident}` entspricht nicht `[a-z0-9][a-z0-9._-]{{1,63}}`.")
+            continue
+        if ident in ids:
+            befund(f"`id` `{ident}` kommt doppelt vor – zwei Akzeptanzen für denselben "
+                  "Befund sind eine Entscheidung zu viel.")
+            continue
+
+        oekosystem = str(roh["oekosystem"]).strip().lower()
+        if oekosystem not in ("npm", "pip", "actions"):
+            befund(f"`oekosystem` `{oekosystem}` ist nicht npm|pip|actions.")
+            continue
+        paket = normalisiere_paketname(oekosystem, str(roh["paket"]))
+        if not paket:
+            befund("`paket` ist leer.")
+            continue
+        version = str(roh["version"]).strip()
+        if versions_schluessel(version) is None:
+            befund(f"`version` `{version}` ist keine gültige Versionsangabe – eine "
+                  "Akzeptanz braucht die exakte Version.")
+            continue
+        if not isinstance(roh["ghsa"], list) or not roh["ghsa"]:
+            befund("`ghsa` muss eine nicht-leere Liste sein.")
+            continue
+        ghsa: List[str] = []
+        ungueltig = False
+        for eintrag in roh["ghsa"]:
+            wert = str(eintrag).strip()
+            if not RISIKO_GHSA.match(wert):
+                befund(f"`ghsa`-Eintrag `{wert}` ist keine GHSA-Kennung.")
+                ungueltig = True
+                break
+            # Die Schreibweise bleibt die des Vertrags; der Abgleich in
+            # `_finde_risiko` vergleicht case-insensitiv.
+            ghsa.append(wert)
+        if ungueltig:
+            continue
+        schwere = str(roh["schwere"]).strip().lower()
+        if schwere not in SCHWERE_RANG:
+            befund(f"`schwere` `{schwere}` ist nicht einer der bekannten Grade "
+                  f"({', '.join(sorted(SCHWERE_RANG))}).")
+            continue
+        freigabe = str(roh["freigabe"]).strip().lower()
+        if freigabe != RISIKO_FREIGABE_BETREIBER:
+            befund(f"`freigabe` `{freigabe}` ist nicht `{RISIKO_FREIGABE_BETREIBER}` – eine "
+                  "Akzeptanz ohne benannten Freigeber ist keine Entscheidung.")
+            continue
+        status = str(roh.get("status", RISIKO_STATUS_AKZEPTIERT)).strip().lower()
+        if status != RISIKO_STATUS_AKZEPTIERT:
+            befund(f"`status` `{status}` ist nicht `{RISIKO_STATUS_AKZEPTIERT}`.")
+            continue
+        seit = str(roh["seit"]).strip()
+        fehler = _datum_pruefen(seit, "seit")
+        if fehler:
+            befund(fehler)
+            continue
+        frist = str(roh["frist"]).strip()
+        fehler = _datum_pruefen(frist, "frist")
+        if fehler:
+            befund(fehler)
+            continue
+        if frist <= seit:
+            befund(f"`frist` {frist} liegt nicht nach `seit` {seit} – eine Akzeptanz "
+                  "mit eigener Vergangenheit ist eine rückwärtsgewandte Entscheidung.")
+            continue
+        anlass = str(roh["anlass"]).strip()
+        if not anlass:
+            befund("`anlass` ist leer – ohne Begründung ist eine Akzeptanz nicht "
+                  "nachvollziehbar.")
+            continue
+        massnahme = str(roh["massnahme"]).strip()
+        if not massnahme:
+            befund("`massnahme` ist leer – ein akzeptiertes Risiko braucht die "
+                  "dokumentierte Gegenmassnahme.")
+            continue
+
+        ids.add(ident)
+        risiken.append(
+            Risiko(
+                id=ident,
+                oekosystem=oekosystem,
+                paket=paket,
+                version=version,
+                ghsa=tuple(sorted(set(ghsa))),
+                schwere=schwere,
+                freigabe=freigabe,
+                seit=seit,
+                frist=frist,
+                anlass=anlass,
+                massnahme=massnahme,
+                status=status,
+                quelle=str(roh.get("quelle", "")).strip(),
+                zeile=_zeile_von(text, "id", ident),
+            )
+        )
+    return risiken, befunde
+
+
+def _finde_risiko(risiken: Sequence[Risiko], treffer: Treffer) -> Optional[Risiko]:
+    """Der Eintrag, der genau diesen Treffer deckt – Ökosystem, Name, Version, GHSA."""
+    name = normalisiere_paketname(treffer.oekosystem, treffer.name)
+    treffer_ghsa = (treffer.ghsa or "").upper()
+    for risiko in risiken:
+        if (
+            risiko.oekosystem == treffer.oekosystem.lower()
+            and risiko.paket == name
+            and risiko.version == treffer.version
+            # GHSA-Kennungen vergleicht die Deckung case-insensitiv: Der Vertrag
+            # schreibt sie kleiner als die Advisory-Antwort – die Deckung darf
+            # nicht an der Schreibweise scheitern.
+            and treffer_ghsa in {g.upper() for g in risiko.ghsa}
+        ):
+            return risiko
+    return None
+
+
+def wende_risiken_an(
+    treffer: Sequence[Treffer],
+    risiken: Sequence[Risiko],
+    heute: Optional[datetime.date] = None,
+) -> Tuple[List[Treffer], List[Risiko], List[Befund]]:
+    """Deckt akzeptierte Risiken ab – oder eskaliert, sobald die Grundlage wegfällt.
+
+    Drei Zustände, drei Folgen:
+      · keine Deckung            -> Treffer bleibt blockierend (Status quo).
+      · Deckung, Frist läuft,
+        kein Heiler veröffentlicht -> bewusster Befund (sichtbar, nicht blockierend).
+      · Deckung, aber Heiler
+        erschienen ODER Frist
+        abgelaufen                -> A10-Fehler, der Treffer bleibt zusätzlich
+                                     blockierend. Nichts verschwindet still.
+    """
+    stichtag = (heute or heute_utc()).isoformat()
+    verbleibend: List[Treffer] = []
+    akzeptierte: List[Risiko] = []
+    befunde: List[Befund] = []
+    for fund in treffer:
+        risiko = _finde_risiko(risiken, fund)
+        if risiko is None:
+            verbleibend.append(fund)
+            continue
+        if fund.fix:
+            befunde.append(
+                Befund(
+                    REGEL_RISIKO, SCHWERE_FEHLER, SCHUTZ_VERTRAG_PFAD, risiko.zeile,
+                    f"Heiler erschienen: {fund.name}@{fund.version} ({fund.ghsa}) hat "
+                    f"`first_patched_version {fund.fix}`. Die Akzeptanz `{risiko.id}` "
+                    "ist damit hinfällig – heilen oder die Frist neu begründen.",
+                )
+            )
+            verbleibend.append(fund)
+            continue
+        if risiko.frist < stichtag:
+            befunde.append(
+                Befund(
+                    REGEL_RISIKO, SCHWERE_FEHLER, SCHUTZ_VERTRAG_PFAD, risiko.zeile,
+                    f"Akzeptanz `{risiko.id}` ist am {risiko.frist} abgelaufen – "
+                    "heilen, neu freigenen oder streichen. Ein bewusster Befund darf "
+                    "kein Dauerzustand werden.",
+                )
+            )
+            verbleibend.append(fund)
+            continue
+        if risiko not in akzeptierte:
+            akzeptierte.append(risiko)
+    return verbleibend, akzeptierte, befunde
+
+
+def pruefe_risikoliste(root: Path, heute: Optional[datetime.date] = None) -> List[Befund]:
+    """A10 offline: Vertragsform und Frist – deterministisch, ohne Netz."""
+    risiken, befunde = lese_risiken(root)
+    stichtag = heute or heute_utc()
+    for risiko in risiken:
+        if risiko.frist < stichtag.isoformat():
+            befunde.append(
+                Befund(
+                    REGEL_RISIKO, SCHWERE_FEHLER, SCHUTZ_VERTRAG_PFAD, risiko.zeile,
+                    f"Akzeptanz `{risiko.id}` ist am {risiko.frist} abgelaufen "
+                    f"(Stichtag {stichtag.isoformat()}) – heilen, neu freigeben oder "
+                    "streichen.",
+                )
+            )
+    # Zochnell-Prüfung: Ein Eintrag, der nichts mehr im Bestand deckt, ist ein
+    # Zombi. Der schadet nicht, verkommt aber zur Manier – darum Warnung, kein Fehler.
+    try:
+        bestand = {
+            (a.oekosystem.lower(), normalisiere_paketname(a.oekosystem, a.name), a.version)
+            for a in sammle_abhaengigkeiten(root)
+            if a.version
+        }
+    except Stoerung:
+        return befunde
+    for risiko in risiken:
+        if (risiko.oekosystem, risiko.paket, risiko.version) not in bestand:
+            befunde.append(
+                Befund(
+                    REGEL_RISIKO, SCHWERE_WARNUNG, SCHUTZ_VERTRAG_PFAD, risiko.zeile,
+                    f"`{risiko.id}` deckt {risiko.oekosystem}:{risiko.paket}@"
+                    f"{risiko.version} ab, das im Bestand nicht ausgeliefert wird – "
+                    "aus dem Vertrag streichen.",
+                )
+            )
+    return befunde
 
 
 def json_strict(text: str, quelle: str) -> Dict[str, object]:
@@ -986,19 +1395,9 @@ def pruefe_untergrenzen(root: Path) -> List[Befund]:
 
     if vertrag_pfad.is_file():
         doppelt: List[str] = []
-
-        def _paar_hook(paare: List[Tuple[str, object]]) -> Dict[str, object]:
-            gesehen_lokal: set[str] = set()
-            for schluessel, _ in paare:
-                if schluessel in gesehen_lokal and schluessel not in doppelt:
-                    doppelt.append(schluessel)
-                gesehen_lokal.add(schluessel)
-            return dict(paare)
-
         try:
-            vertrag = json.loads(
-                vertrag_pfad.read_text(encoding="utf-8"),
-                object_pairs_hook=_paar_hook,
+            vertrag, doppelt = _json_ohne_doppelte_schluessel(
+                vertrag_pfad.read_text(encoding="utf-8")
             )
         except json.JSONDecodeError as fehler:
             befunde.append(
@@ -1171,6 +1570,7 @@ def pruefe_struktur(root: Path) -> List[Befund]:
     befunde += pruefe_doppelte(root)
     befunde += pruefe_laufzeit_installationen(root)
     befunde += pruefe_untergrenzen(root)
+    befunde += pruefe_risikoliste(root)
     for muster in ("tools/n8n/docker-compose.yml", "tools/n8n/Dockerfile*"):
         for pfad in sorted(root.glob(muster)):
             befunde += parse_container(pfad.read_text(encoding="utf-8"), _rel(pfad, root))
@@ -1424,6 +1824,18 @@ def bericht_markdown(befunde: Sequence[Befund], bilanz: Optional[Bilanz]) -> str
             zeilen.append(f"  - {treffer.zusammenfassung}")
             zeilen.append(f"  - Herkunft: {', '.join(treffer.quellen)}")
         if bilanz.treffer:
+            zeilen.append("")
+        if bilanz.akzeptierte_risiken:
+            zeilen.append("### Bewusste Befunde (A10 – akzeptiert mit Frist)")
+            zeilen.append("")
+            for risiko in bilanz.akzeptierte_risiken:
+                zeilen.append(
+                    f"- **{risiko.schwere.upper()}** · `{risiko.paket}@{risiko.version}` "
+                    f"({risiko.oekosystem}) · {', '.join(risiko.ghsa)} · "
+                    f"bis {risiko.frist} · `{risiko.id}`"
+                )
+                zeilen.append(f"  - Anlass: {risiko.anlass}")
+                zeilen.append(f"  - Massnahme: {risiko.massnahme}")
             zeilen.append("")
     zeilen.append("## Struktur (offline)")
     zeilen.append("")
@@ -1731,6 +2143,113 @@ def run_selftest() -> List[str]:
     )
     pruefe("Normalisierung/kein Downgrade", norm_10["fixed"] == "10.2.3", f"bekam: {norm_10}")
 
+    # --- 8 · A10: bewusster Befund mit Frist -----------------------------
+    # Der Selbsttest kennt sein eigenes Testdatum – er darf die echte Wanduhr
+    # nicht lesen (Uhr-Probe aus selftest_runner). Alles Feststehende wird mit
+    # einem festen Stichtag geprüft; der Kalender entscheidet nichts.
+    a10_stichtag = datetime.date(2026, 12, 25)
+    with tempfile.TemporaryDirectory() as tmp_a10:
+        baum_a10 = Path(tmp_a10)
+        eintrag = {
+            "id": "pillow-13.0.0-imagemath",
+            "oekosystem": "pip",
+            "paket": "pillow",
+            "version": "13.0.0",
+            "ghsa": ["GHSA-rr9w-vmjp-9cg9", "GHSA-fmhg-jj2c-g77v"],
+            "schwere": "medium",
+            "freigabe": "betreiber",
+            "seit": "2026-12-22",
+            "frist": "2027-03-31",
+            "anlass": "Zwei MEDIUM-Advisories ohne veroeffentlichten Fix.",
+            "massnahme": "Repo ruft ImageMath nirgends auf; Review-Frist.",
+        }
+        # Der Bestand liefert pillow@13.0.0 tatsaechlich aus – sonst waere
+        # die Akzeptanz ein Zombi und die Deckungsprobe machtlos.
+        _schreibe(baum_a10, "requirements-ci.txt", "pillow==13.0.0\n")
+        _schreibe(
+            baum_a10,
+            SCHUTZ_VERTRAG_PFAD,
+            json.dumps({"schema": 1, "mindestversionen": {}, RISIKO_SCHLUESSEL: [eintrag]}),
+        )
+        risiken, form_fehler = lese_risiken(baum_a10)
+        pruefe("A10/Vertrag lesbar", len(risiken) == 1 and not form_fehler,
+               f"{[b.als_dict() for b in form_fehler]}")
+        pruefe("A10/Offline grün", pruefe_risikoliste(baum_a10, a10_stichtag) == [],
+               f"{[b.als_dict() for b in pruefe_risikoliste(baum_a10, a10_stichtag)]}")
+
+        treffer = [
+            Treffer("pip", "pillow", "13.0.0", "GHSA-rr9w-vmjp-9cg9", "medium", "x", None,
+                    ("requirements-ci.txt",), "pin"),
+            Treffer("pip", "pillow", "13.0.0", "GHSA-fmhg-jj2c-g77v", "medium", "x", None,
+                    ("requirements-ci.txt",), "pin"),
+        ]
+        rest, bewusst, eskalation = wende_risiken_an(treffer, risiken, a10_stichtag)
+        pruefe("A10/Deckung", not rest and len(bewusst) == 1 and not eskalation,
+               f"rest={len(rest)} bewusst={len(bewusst)} eskalation={len(eskalation)}")
+
+        # Frist abgelaufen -> rot, der Treffer bleibt zusaetzlich blockierend.
+        abgelaufen = replace(risiken[0], frist="2020-01-01")
+        rest, bewusst, eskalation = wende_risiken_an(treffer, [abgelaufen], a10_stichtag)
+        pruefe("A10/Frist eskaliert",
+               len(rest) == 2 and not bewusst
+               and len(eskalation) == 2
+               and all(b.regel == REGEL_RISIKO for b in eskalation),
+               f"rest={len(rest)} bewusst={len(bewusst)} eskalation={len(eskalation)}")
+        _schreibe(
+            baum_a10,
+            SCHUTZ_VERTRAG_PFAD,
+            json.dumps({"schema": 1, "mindestversionen": {}, RISIKO_SCHLUESSEL: [
+                dict(eintrag, frist="2020-01-01")
+            ]}),
+        )
+        pruefe("A10/Frist offline feuert",
+               [b.regel for b in pruefe_risikoliste(baum_a10, a10_stichtag)] == [REGEL_RISIKO],
+               f"{[b.als_dict() for b in pruefe_risikoliste(baum_a10, a10_stichtag)]}")
+
+        # Heiler erscheint -> Akzeptanz hinfallig, Treffer bleibt blockierend.
+        geheilt = replace(treffer[0], fix="13.1.0")
+        rest, bewusst, eskalation = wende_risiken_an([geheilt], risiken, a10_stichtag)
+        pruefe("A10/Heiler eskaliert",
+               rest == [geheilt] and not bewusst and len(eskalation) == 1,
+               f"rest={len(rest)} bewusst={len(bewusst)} eskalation={len(eskalation)}")
+
+        # Falsche Version / fremde GHSA decken nicht: kein Deckungsbetrug.
+        falsche_version = replace(risiken[0], version="12.3.0")
+        rest, bewusst, eskalation = wende_risiken_an(treffer, [falsche_version], a10_stichtag)
+        pruefe("A10/Falsche Version deckt nicht",
+               len(rest) == 2 and not bewusst and not eskalation)
+
+        # Formfehler: kein Deckungsschutz, aber sichtbarer Befund.
+        for name, defekt in (
+            ("unbekanntes Feld", dict(eintrag, bemerkung="x")),
+            ("falscher Status", dict(eintrag, status="offen")),
+            ("Frist vor Freigabe", dict(eintrag, frist="2026-12-01")),
+            ("ungueltige GHSA", dict(eintrag, ghsa=["GHSA-kurz"])),
+            ("fehlendes Feld", {k: v for k, v in eintrag.items() if k != "massnahme"}),
+        ):
+            _schreibe(
+                baum_a10,
+                SCHUTZ_VERTRAG_PFAD,
+                json.dumps({"schema": 1, "mindestversionen": {}, RISIKO_SCHLUESSEL: [defekt]}),
+            )
+            _, form_fehler = lese_risiken(baum_a10)
+            pruefe(f"A10/Form/{name}", len(form_fehler) == 1 and form_fehler[0].regel == REGEL_RISIKO,
+                   f"{[b.als_dict() for b in form_fehler]}")
+            rest, bewusst, _ = wende_risiken_an(treffer, lese_risiken(baum_a10)[0], a10_stichtag)
+            pruefe(f"A10/Form/{name} deckt nicht", len(rest) == 2 and not bewusst)
+
+        # Zombi: deckt nichts im Bestand -> Warnung, kein Fehler.
+        _schreibe(baum_a10, "requirements-ci.txt", "pillow==13.1.0\n")
+        _schreibe(
+            baum_a10,
+            SCHUTZ_VERTRAG_PFAD,
+            json.dumps({"schema": 1, "mindestversionen": {}, RISIKO_SCHLUESSEL: [eintrag]}),
+        )
+        zombi = pruefe_risikoliste(baum_a10, a10_stichtag)
+        pruefe("A10/Zombi warnt",
+               len(zombi) == 1 and zombi[0].schwere == SCHWERE_WARNUNG,
+               f"{[b.als_dict() for b in zombi]}")
+
     return fehler
 
 
@@ -1762,8 +2281,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             for eintrag in fehler:
                 print(f"   · {eintrag}", file=sys.stderr)
             return 2
-        print("✅ Selbsttest bestanden (5 Parser, 9 Strukturregeln inkl. Ad-hoc-Install & "
-              "A9-Untergrenzen, 5 Gegenproben, Mehrzweig-Fix-Schutz, Budget-Schutz).")
+        print("✅ Selbsttest bestanden (5 Parser, 10 Strukturregeln inkl. Ad-hoc-Install, "
+              "A9-Untergrenzen und A10-Risikoliste, 5 Gegenproben, Mehrzweig-Fix-Schutz, "
+              "Budget-Schutz).")
         return 0
 
     if not args.check and not args.audit:
@@ -1801,6 +2321,18 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         except (json.JSONDecodeError, OSError) as fehler:
             bilanz = Bilanz(stoerung=f"Audit nicht durchführbar: {fehler}")
 
+    # A10: Erst decken, dann urteilen. Ein Vertrag mit Formfehlern gewährt
+    # keine Deckung (fail-closed) – die Befunde melden sich von selbst.
+    if bilanz is not None and not bilanz.stoerung:
+        risiken, risiko_form = lese_risiken(root)
+        if risiko_form:
+            befunde += risiko_form
+        else:
+            bilanz.treffer, bilanz.akzeptierte_risiken, risiko_befunde = wende_risiken_an(
+                bilanz.treffer, risiken
+            )
+            befunde += risiko_befunde
+
     if args.report:
         Path(args.report).write_text(bericht_markdown(befunde, bilanz), encoding="utf-8")
 
@@ -1834,7 +2366,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 _kommando_annotation("error", bilanz.stoerung,
                                      titel="Abhängigkeits-Audit gestört")
             else:
-                print(f"Audit: {bilanz.geprueft} Versionen geprüft, {len(bilanz.treffer)} Treffer.")
+                print(f"Audit: {bilanz.geprueft} Versionen geprüft, {len(bilanz.treffer)} Treffer, "
+                      f"{len(bilanz.akzeptierte_risiken)} bewusste Befunde.")
                 for treffer in bilanz.treffer:
                     fix = treffer.fix or "kein Fix veröffentlicht"
                     _kommando_annotation(
@@ -1842,6 +2375,16 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                         f"{treffer.name}@{treffer.version} ({treffer.oekosystem}, "
                         f"{treffer.schwere}) – Fix: {fix} – {treffer.zusammenfassung}",
                         titel=f"Schwachstelle {treffer.ghsa}",
+                    )
+                # Bewusster Befund: sichtbar, aber nicht blockierend. Die Frist
+                # steht in derselben Zeile – aus einem Alarm wird keine Routine.
+                for risiko in bilanz.akzeptierte_risiken:
+                    _kommando_annotation(
+                        "warning",
+                        f"{risiko.oekosystem}:{risiko.paket}@{risiko.version} "
+                        f"({', '.join(risiko.ghsa)}, {risiko.schwere}) – bewusster Befund "
+                        f"bis {risiko.frist}: {risiko.massnahme}",
+                        titel=f"Bewusster Befund {risiko.id}",
                     )
 
     if bilanz is not None and bilanz.stoerung:
