@@ -47,7 +47,11 @@ concurrency:
 
 jobs:
   freigabe:
-    runs-on: ubuntu-latest
+    # Fest auf 24.04 (cp312-Wheel-Build) und mit Timeout: Die Premium-Audit-
+    # Wache (--strict, Regression) verlangt beides fuer jeden Job; ein
+    # `ubuntu-latest` wandert unter dem Workflow weg (vgl. cover-neu-rendern).
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
