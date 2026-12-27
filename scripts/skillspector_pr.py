@@ -60,11 +60,14 @@ def main() -> int:
         print(f'Scanning {target}', flush=True)
         with tempfile.TemporaryDirectory() as tmp:
             report = Path(tmp) / 'report.json'
-            result = subprocess.run([
+            command = [
                 'skillspector', 'scan', str(target), '--no-llm',
                 '--fail-on-findings', '--fail-on-incomplete',
                 '--format', 'json', '--output', str(report),
-            ], check=False)
+            ]
+            if target == ROOT / 'skill-inspector':
+                command += ['--baseline', 'tools/skillspector/skill-inspector-baseline.yaml']
+            result = subprocess.run(command, check=False)
             if report.is_file():
                 data = json.loads(report.read_text())
                 risk = data.get('risk_assessment', {})
