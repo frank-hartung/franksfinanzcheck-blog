@@ -1,6 +1,6 @@
 # Release-Bestand – Selbstheilung
 
-**Stand:** 2026-12-26T11:38:16Z · **Status:** nichts-zu-heilen
+**Stand:** 2026-12-27T11:44:21Z · **Status:** nichts-zu-heilen
 
 Die Scorecard misst; dieser Lauf heilt nur die sichere, deterministische Teilmenge.
 Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird vollständig zurückgerollt.
@@ -41,6 +41,8 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
+- `2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss` (F1-faktenfrische): kein sicherer deterministischer Bestandsheiler
+- `2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest` (F1-faktenfrische): kein sicherer deterministischer Bestandsheiler
 - `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
@@ -66,4 +68,5 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung` (F1-faktenfrische): kein sicherer deterministischer Bestandsheiler
 - `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
+- `2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo` (F1-faktenfrische): kein sicherer deterministischer Bestandsheiler
 - `2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
