@@ -93,7 +93,7 @@ jobs:
           python-version: "3.12"
 
       - name: Abhängigkeiten
-        run: pip install --quiet --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: pip install --quiet --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       # -------------------------------------------------------
       # Kernprüfung: Wie viele Artikel sind am jeweils letzten

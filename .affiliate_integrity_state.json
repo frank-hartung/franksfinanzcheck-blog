@@ -1,18 +1,20 @@
 {
- "generated_at": "2026-12-26 10:46:01 UTC",
+ "generated_at": "2026-12-27 19:11:54 UTC",
  "verdict_changed": false,
  "state_schema_version": 2,
- "exit_code": 0,
+ "exit_code": 2,
  "checked": 96,
  "healed": [],
  "healed_count": 0,
  "content_problems": [],
  "unresolved_problems": [],
- "errors": [],
+ "errors": [
+  "Render-Beweis nicht möglich: kein Hugo-Binary gefunden (hugo im PATH?)"
+ ],
  "build": {
   "built": false,
-  "reason": "public/ aktuell (kein Rebuild nötig)",
-  "ok": true
+  "reason": "kein Hugo-Binary gefunden (hugo im PATH?)",
+  "ok": false
  },
  "exemptions": {
   "2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt": "Reiner DNS-Messtest ohne passendes Tarifangebot – ein Tarif-CTA wäre sachfremd.",

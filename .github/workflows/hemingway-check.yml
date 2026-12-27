@@ -59,7 +59,7 @@ jobs:
           echo "✅ Hemingway-Begleiter und Offline-Engines vorhanden."
 
       - name: Python-Abhängigkeiten
-        run: python3 -m pip install --quiet --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: python3 -m pip install --quiet --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       - name: Selbsttests HART
         run: |

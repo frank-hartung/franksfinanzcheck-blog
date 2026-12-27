@@ -79,7 +79,7 @@ jobs:
       # Die Wache liest YAML – `setup-python` bringt PyYAML nicht mit
       # (Hausregel seit #661: sonst meldet ein Gate heil, ohne je gelesen zu haben).
       - name: Messwerkzeug vervollständigen (PyYAML)
-        run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: python3 -m pip install -q --disable-pip-version-check --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       - name: Nachlauf und Push-Rennen regressionstesten
         run: python3 -m unittest -v scripts.tests.test_befund_akte_nachlauf

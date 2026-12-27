@@ -121,7 +121,9 @@ Dann ist meist nichts übrig als Beispielwert. Setze einen Dauerauftrag direkt n
 
 Durch diese **Automatisierung** entfallen Fehlentscheidungen aus „Ich‑hab‑gerade‑kein‑Geld‑mehr“-Situationen. Das ist ein zentraler Baustein, um **[Finanzielle Freiheit](../../posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/)** zu erreichen.
 
-## Typische Ersparnis durch Frugalismus im Jahresvergleich
+## Was Frugalismus im Jahr bringen kann – eine Modellrechnung
+
+Die folgenden Beträge sind Rechenbeispiele für einen Haushalt mit diesen Ausgaben, keine Marktmittel und keine Zusage.
 
 | Maßnahme | Aufwand | Monatliche Ersparnis | Jährliche Ersparnis |
 |:---|:---|:---|:---|

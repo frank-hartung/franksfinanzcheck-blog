@@ -74,7 +74,7 @@ Genau diese Frage entscheidet, ob sich der Wechsel lohnt. Der Preis im ersten Ja
 ## Das Wichtigste in Kürze
 
 - Vergleiche die Gesamtkosten bis ins zweite Jahr, einmal mit und einmal ohne Bonus.
-- Der Wechsel ist für Haushalte [kostenlos](https://www.gesetze-im-internet.de/enwg_2005/__20a.html), und das Gas fließt ohne Pause weiter.
+- Der Wechsel ist für Haushalte [kostenlos](https://www.gesetze-im-internet.de/enwg_2005/__20a.html), und das Gas fließt ohne Pause weiter – das ist die gesetzliche Anforderung, nicht eine Zusage des Anbieters.
 - Im Normalfall [kündigt der neue Anbieter](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html) für dich.
 - Nach einer Preiserhöhung kündigst du besser selbst.
 - Vorkasse meidest du: Geht der Anbieter pleite, kann dein Geld weg sein.

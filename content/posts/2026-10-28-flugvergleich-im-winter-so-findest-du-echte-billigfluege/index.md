@@ -97,7 +97,7 @@ Dieser Pfad sorgt dafür, dass du am Ende nicht von deiner Kreditkartenabrechnun
 
 Um wirklich zu sparen, musst du die Mechaniken der Buchungsportale kennen. Hier sind Strategien, die oft übersehen werden:
 
-1. **Inkognito‑Modus nutzen:** Manche Portale speichern deine Suche über Cookies. Suchst du oft nach derselben Strecke, steigt manchmal der Preis. Nutze den privaten Modus deines Browsers.
+1. **Inkognito‑Modus nutzen:** Manche Portale speichern deine Suche über Cookies. Suchst du oft nach derselben Strecke, kann der Preis steigen – das ist ein Modellwert, keine gemessene Marktentwicklung. Nutze den privaten Modus deines Browsers.
 2. **Währungstricks prüfen:** Manchmal ist es günstiger, in der Währung des Abfluglandes zu bezahlen. Aber Vorsicht vor Gebühren deiner Bank für Fremdwährungen.
 3. **Gabelflüge checken:** Fliege nach A und von B zurück. Das kann günstiger sein als ein klassischer Hin‑ und Rückflug.
 4. **Newsletter‑Rabatte:** Viele Airlines geben Neukunden kleine Gutscheine für die Anmeldung zum Rundschreiben. Das spart oft die Servicegebühr.

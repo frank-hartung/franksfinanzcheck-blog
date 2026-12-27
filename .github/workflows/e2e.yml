@@ -203,7 +203,7 @@ jobs:
 
       - name: Fixkosten-Cockpit – lokaler Produktvertrag
         run: |
-          python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+          python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
           npm run test:cockpit
 
       # Rechenkern und Produktvertrag der Werkzeuge: 55 Prüfungen ohne
@@ -294,7 +294,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Python-Abhängigkeiten installieren (Pillow für generate_covers)
-        run: python3 -m pip install -q --require-hashes -r requirements-ci.txt
+        run: python3 -m pip install -q --require-hashes --break-system-packages -r requirements-ci.txt
 
       # C34-Entscheidung (06.11., bewusst NICHT im PR entschieden):
       # Die Metadaten-Wache bleibt hart. Ein Befund hier heißt nicht

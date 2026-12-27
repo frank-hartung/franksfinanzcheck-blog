@@ -163,7 +163,7 @@ jobs:
       # PyYAML ist die einzige Abhängigkeit: gepinnt UND mit Hashes, weil ein
       # manipulierter Index sonst ein stiller Mitleser wäre (CLAUDE.md, Regel 4).
       - name: Abhängigkeiten installieren (gepinnt, mit Hashes)
-        run: python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       # EIN Einstiegspunkt: Er führt zuerst die Selbsttests der fünf Werkzeuge
       # und die Unit-Tests aus, dann die Befunde, dann die Policy. Ein grüner
@@ -248,7 +248,7 @@ jobs:
           python-version: "3.12"
 
       - name: Abhängigkeiten installieren (gepinnt, mit Hashes)
-        run: python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       - name: Hugo installieren (Extended, verifiziert, mehrquellig)
         uses: ./.github/actions/install-hugo

@@ -89,7 +89,7 @@ In meinem 4K-Prüfpfad entspricht das dem Punkt "Konditionen rechnen". Du musst 
 
 ## Was kostet ein Kaffeevollautomat im Betrieb?
 
-Ein Vollautomat ist in der Anschaffung teuer. Hier fließen oft mehrere hundert Euro über den Ladentisch. Doch die laufenden Kosten pro Tasse sind deutlich geringer als beim Kapselsystem. In einer Modellrechnung gehen wir von 15 € für ein Kilogramm Kaffeebohnen aus (Annahme: Durchschnittspreis für Markenbohnen).
+Ein Vollautomat ist in der Anschaffung teuer. Hier fließen oft mehrere hundert Euro über den Ladentisch; das ist eine Orientierung, keine Marktstatistik. Doch die laufenden Kosten pro Tasse sind deutlich geringer als beim Kapselsystem. In einer Modellrechnung gehen wir von 15 € für ein Kilogramm Kaffeebohnen aus (Annahme: Durchschnittspreis für Markenbohnen).
 
 Pro Tasse rechnet man mit etwa 7 Gramm Kaffee (Annahme: Standard-Einstellung). Das ergibt rund 142 Tassen aus einem Kilogramm (Modellrechnung: 1000 g / 7 g). In dieser Modellrechnung kostet eine Tasse Kaffee aus dem Vollautomaten somit etwa 10,5 Cent für das Kaffeemehl (Annahme: 15 € / 142 Tassen).
 

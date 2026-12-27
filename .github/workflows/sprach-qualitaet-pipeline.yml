@@ -82,7 +82,7 @@ jobs:
       - name: Abhängigkeiten installieren (gepinnt, --require-hashes)
         run: |
           python3 -m pip install --upgrade pip
-          pip install --require-hashes -r requirements-ci.txt
+          pip install --require-hashes --break-system-packages -r requirements-ci.txt
 
       - name: Copy-Editing-Gate (Selbsttest + alle Engines)
         id: gate

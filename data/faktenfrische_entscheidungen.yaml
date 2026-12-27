@@ -19814,3 +19814,1151 @@ entscheidungen:
     Plausibilität: Stelle nicht mehr wörtlich im Text]'
   vorgaenger_geprueft_fassung: 0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d
   folgeentscheidung: true
+- slug: 2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich
+  befund_ursprung_slug: 2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich
+  befund_id: 472802b5f3447744f883
+  befund_fassung: dd6c707528e0a979ce6f82077a7ea237f6343d15e439ec3ebd9b1c2320ec4607
+  geprueft_fassung: 141939cf1c18029fceafb06129bf4a81d3423034912abf2afde93cb4329ec3ef
+  typ: praezision
+  beanstandung: Die pauschale Behauptung über 'beste Tage' beim Market Timing ist
+    ein Superlativ ohne messbare Datenbasis oder Verweis auf eine entsprechende Untersuchung.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''beste Tage'' durch ''perfekten Einstiegszeitpunkt''
+    ersetzt – kein Superlativ mehr, die Aussage bleibt.'
+- slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  befund_ursprung_slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  befund_id: c7d46c64c5611d2f0194
+  befund_fassung: 320a2d941470de4bba99e70ae04864badb52b94e999c200185727a24d15befe7
+  geprueft_fassung: bc34509afd9e14369e59aa1f1c3cc211f178edc1903e4c57f94af1914555dcc7
+  typ: praezision
+  beanstandung: Behauptung, dass ein Fixkosten‑Check bei CHECK24 „oft mehr als zehn
+    kleine Verbote“ einspart, ist nicht quantifiziert und nicht belegt.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''mehr als zehn kleine Verbote'' (unbelegte Quantifizierung)
+    durch ''meist der groesste Hebel im Haushalt'' ersetzt.'
+- slug: 2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks
+  befund_ursprung_slug: 2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks
+  befund_id: 0d1977a0b6a7b59136f2
+  befund_fassung: ebec8f0883e7636eafde92519827d150227bd96f95b5f38a6ee9c66009902502
+  geprueft_fassung: cffcc6641aafd275c6bb8c3cd42a1c97ece92c58d9484077d6d2bbd427ef35c2
+  typ: praezision
+  beanstandung: Die Bezeichnung als 'beste Tarife' ist ein Superlativ ohne messbare
+    Daten oder eigene Vergleichsmetrik.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''fuer den besten Preis'' durch ''um die Preise
+    zu vergleichen'' ersetzt – kein Superlativ mehr.'
+- slug: 2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang
+  befund_ursprung_slug: 2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang
+  befund_id: efae6197a9bad7c607be
+  befund_fassung: 715e36ea593fa2ac1f9cb31bb83047eed22de89901cd39436ce5f3551c8991bb
+  geprueft_fassung: 9ebadbccb5701703cf9ba9776ddc85c0951e9104b86b4ebdadfa418bf436a6ae
+  typ: praezision
+  beanstandung: 'Die Tabelle zeigt deutlich: Die "Warten-Strategie" ist finanziell
+    am sinnvollsten.'
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Falschpositive: Der Satz verweist auf die Tabelle direkt darueber,
+    die ''hoechste Kostenersparnis'' als Vorteil ausweist. Die Tabelle IST der Beleg.'
+- slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
+  befund_ursprung_slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
+  befund_id: efa222efbc6799636a7f
+  befund_fassung: 3e8b8c297bba51a260c5f5272f57b34c454d691aa782f0ab00f978b315ce72ff
+  geprueft_fassung: 33586b0a1d3fb4f1a67fd0381ae76bea6263f02235249f7132745879ddcc5501
+  typ: praezision
+  beanstandung: Die Einsparungen werden als Fakten ('Typische Ersparnis') statt als
+    Modellannahmen deklariert; die zugrunde liegenden Referenzwerte fehlen in der
+    genannten Quelle.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: Die Tabelle ''Typische Ersparnis'' stellte 900/540/1680/1440/4560
+    Euro als Fakten dar. Ueberschrift in ''eine Modellrechnung'' geaendert, Satz ''Rechenbeispiele,
+    keine Marktmittel und keine Zusage'' ergaenzt.'
+- slug: 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto
+  befund_ursprung_slug: 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto
+  befund_id: 04ae33652c1c5eb4e2b8
+  befund_fassung: 30bda0107fd04cc7eb62445ca6108df84b1015b270d36db41e00446bc0077963
+  geprueft_fassung: 3773bbca0da56a990e96f7a5034f725b4b2f669611fd2ed2fe045101cbd15bc8
+  typ: luecke
+  beanstandung: Ein kurzer Check spart dir oft mehrere hundert Euro im Jahr.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''oft mehrere hundert Euro im Jahr'' als Modellwert
+    gekennzeichnet (D15), gleiches Muster wie im Schwesterartikel.'
+- slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  befund_ursprung_slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  befund_id: 3a3269aa4a2e95d780ad
+  befund_fassung: d68e806f95faed787b4b70d6605280cc090dbb724415261e391a02f1c50e3bca
+  geprueft_fassung: be4adc7750d02ac6744e22d69c5c9d6bfd12b2ad6434e3a091622b7a463a94c2
+  typ: luecke
+  beanstandung: Ein Jahresabo ohne Abbuchung im letzten Monat ist im Haushalt trotzdem
+    eine laufende Verpflichtung
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Kein Marktdatum, sondern Definition: Ein Jahresabo bleibt ohne Abbuchung
+    im letzten Monat eine laufende Verpflichtung. Das ist die Erklaerung des Phaenomens,
+    kein Marktvergleich.'
+- slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  befund_ursprung_slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  befund_id: 252413dcc16cea146beb
+  befund_fassung: d672bc8e4ec87074bdad74b3013c4a007b5d097501cbe52d3b362956e2edea51
+  geprueft_fassung: d19568aa7fc50a524c7344a90a4c4be362c54d2467498e578da082b45fb8e122
+  typ: luecke
+  beanstandung: Der Artikel behauptet, dass eine Preisänderung meist einen Monat vorher
+    angekündigt werden muss, ohne dafür eine Quelle anzugeben.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Rechtlich zutreffend: § 41 Abs. 5 EnWG verlangt die Information mindestens
+    einen Monat vorher. Der Artikel nennt die Norm im selben Text (Zeile 130 und 218),
+    der Befund meint den Satz oben ohne Verweis.'
+  vorgaenger_geprueft_fassung: e9878de04359da89189478285d4cbf49a5fadbfe4ebdf9cf6aff603be9c8d825
+  folgeentscheidung: true
+- slug: 2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung
+  befund_ursprung_slug: 2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung
+  befund_id: 0638c007733af18c3728
+  befund_fassung: a546aa8301f251dc66f85a009eb83a596eec4ae69fde866597da935bf03571fd
+  geprueft_fassung: f957cd9280f6c4d454005a76a91535da0be8f78fe9a5b0e0a1319dd1aeb824d5
+  typ: luecke
+  beanstandung: Ein Mesh-System ersetzt einzelne Funklöcher durch ein intelligentes
+    Netz aus mehreren Knotenpunkten.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Definition, kein Marktdatum: Ein Mesh-System bildet aus mehreren Knotenpunkten
+    ein Netz. Das ist die Funktionsbeschreibung des Produkts, nicht eine Marktbehauptung.'
+- slug: 2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen
+  befund_ursprung_slug: 2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen
+  befund_id: 2e13614d0439afbe45d7
+  befund_fassung: e9831125d78aa87b2edd93ac6f793ed1ab6c2b1b2c475a8fd8b894ccb6cf4b09
+  geprueft_fassung: 546ae06a367c9a0699c8c05626b4ac2f417c3afaf9943d14efd3a3d417335c13
+  typ: luecke
+  beanstandung: Ein Haus braucht immer einen gewissen Luftaustausch; hermetisches
+    Verschließen erhöht Luftfeuchtigkeit
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Fachlich zutreffend und als Begruendung formuliert: Ohne Luftaustausch
+    steigt die Luftfeuchtigkeit. Das ist Physik im Dienst der Aussage, kein Marktdatum.'
+- slug: 2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten
+  befund_ursprung_slug: 2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten
+  befund_id: 9a66d85df090c6b968c5
+  befund_fassung: 41c1f0f23f247454181a4341db4b3a66d56c7309c08da6dd765c04a541a94e04
+  geprueft_fassung: f0fd20fac57d93eb674cbd2fda8ea6a32a1b977db31e1dd732152d2aedbe4522
+  typ: luecke
+  beanstandung: Mehrwegflaschen Pfand ist gebundenes Kapital in deinem Haushalt.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Definition, kein Marktdatum: Das Pfand ist gebundenes Kapital. Das
+    erklaert das Phaenomen, es behauptet keinen Marktvergleich.'
+- slug: 2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster
+  befund_ursprung_slug: 2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster
+  befund_id: e0293a43782c64955b27
+  befund_fassung: dac3639a228efc957cab58feb16cc3305fe7c55fb0f58a6c008c015ca781788a
+  geprueft_fassung: df93129d53d2c2f8aa177ed8fa5adc2290a3aa3eeab76d7a6b6d4f518956cde2
+  typ: luecke
+  beanstandung: Selbstständige sollten sechs‑ bis zwölf‑Monats‑Ausgaben als Reserve
+    planen
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Der Artikel nennt die Zahl zweimal (Zeile 79 und Zeile
+    109 als ''haeufig sechs bis zwölf Monatsausgaben''). Sie steht im Text, nur in
+    anderer Formulierung. Kennzeichnung ''Modellwert'' ergaenzt, damit die Quelle
+    der Zahl sichtbar ist.'
+  vorgaenger_geprueft_fassung: c8e33490955f3ad917870a075af72c942ea1788a73fca10388d60d2dacb7a4e5
+  folgeentscheidung: true
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 3f2884379fc837769bc7
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Elementarschutz ist oft ein extra Baustein
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Siegel-Artikel (Wohngaebaeudeversicherung), daher nicht automatisch
+    editierbar: D13 verlangt hier eine menschliche Fachfreigabe, bevor die Kennzeichnung
+    ergaenzt wird. Entscheidung ausdruecklich an den Betreiber.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 5769c3c4a5d0d1633494
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Elementarschutz ist oft ein extra Baustein.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Siegel-Artikel (Wohngaebaeudeversicherung): wie 3f288437. Kein automatischer
+    Eingriff, weil das Siegel den menschlichen Weg erzwingt.'
+- slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_ursprung_slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_id: 174459248fb22d3c1a58
+  befund_fassung: 89803d66294c6054774957ff02676765fa7d2218dcb8233f3d8d5285c42f3142
+  geprueft_fassung: 6aae3ba01fc80b8914409c8feac3705ccdf180617273b96b77fa214aee70d61c
+  typ: praezision
+  beanstandung: Die Warnung vor Preissteigerungen durch Cookies (Incognito-Modus)
+    wird in der Quelle nicht als belegte Kostenfalle oder Mechanismus genannt.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''steigt manchmal der Preis'' jetzt als Modellwert
+    gekennzeichnet - die Warnung bleibt als Vorsorgehinweis, behauptet aber keine
+    gemessene Marktentwicklung.'
+- slug: 2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten
+  befund_ursprung_slug: 2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten
+  befund_id: 3089c1619ee4735513b4
+  befund_fassung: 1f26bbff6f34ed7858dbb62494f3bf7aec4224a045ecb921355437daa500c75a
+  geprueft_fassung: 8ffe08632c54e4117cc88f2f0eb39903547d669cfc05e80004ea89357e26950d
+  typ: luecke
+  beanstandung: Der Artikel behauptet, ein Wechsel sei technisch sicher und ohne Unterbrechung
+    der Versorgung möglich, liefert aber keinen Nachweis dafür.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''das Gas fliesst ohne Pause weiter'' jetzt als
+    gesetzliche Anforderung erklaert (Wechsel ohne Unterbrechung ist durch EnWG vorgeschrieben),
+    nicht als Zusage des Anbieters.'
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: cd81b3d9001b04c0a4e1
+  befund_fassung: 642b9c10402cf78f89248e84ec2316b63ac7518839287516788f1425cdda3ba8
+  geprueft_fassung: 85df7c7cf017a7ade37b8b20440a086813b63622c6b909117d7648b4bd4ccf33
+  typ: luecke
+  beanstandung: Die Behauptung, der Grundtarif der Stadtwerke sei ausschließlich eine
+    Notversorgung und nie ein Bestpreis, ist unbelegt.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die Formulierung ''ausschliesslich eine Notversorgung
+    und nie ein Bestpreis'' steht nicht mehr im Text. Die Aussage wurde im Zuge der
+    Fristenpruefung vom 23.12.2026 ersetzt.'
+  vorgaenger_geprueft_fassung: 89d2e9caf3fef1639b751fc4ff2aeb3ab9b505f0d27595fa42da5d1c52453439
+  folgeentscheidung: true
+- slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+  befund_ursprung_slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+  befund_id: c8b197692bd0023c87bf
+  befund_fassung: 33b89168b728a969b1738acf7de616f35b691af2f78be0488bb7df9a9d9b064e
+  geprueft_fassung: a7d36322f128a1a6f8e1a115fe4babc76474853b7b732914c687a09109010467
+  typ: luecke
+  beanstandung: Behauptung, dass ein neuer Wärmepumpentrockner „sogar noch schneller“
+    die Anschaffungskosten amortisiert.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die Formulierung ''sogar noch schneller'' amortisiert
+    steht nicht mehr im Text. Die Tabelle zeigt seither nur Verbrauchswerte und Euro-Rahmen.'
+  vorgaenger_geprueft_fassung: 70af3056cf6d59793b8769c1bd9550cfafd0d7d2638957768be234e1614fbccd
+  folgeentscheidung: true
+- slug: 2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort
+  befund_ursprung_slug: 2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort
+  befund_id: 3a607c5a8d1ea38f6b9c
+  befund_fassung: 7e5d42c5f18aa315ad22550970c8c11b0299a4c0b55d5545a5ab44cebdf2ec27
+  geprueft_fassung: 440531a3595dde14ebcb687c3f3ee8097dc1795a5e8ff8c570beefbbd2c6e60d
+  typ: luecke
+  beanstandung: Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad
+    als Faustwert im Modellfall.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: Die 6 %-Zahl stammt aus der Verbraucherzentrale,
+    im Text aber nur als ''Faustwert im Modellfall'' erklaert. Jetzt ''das ist ein
+    Modellwert'' ergaenzt, damit die Kennzeichnung im Satz steht und nicht nur im
+    Kontext.'
+- slug: 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto
+  befund_ursprung_slug: 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto
+  befund_id: 5223a3c7287ff81939cd
+  befund_fassung: 30bda0107fd04cc7eb62445ca6108df84b1015b270d36db41e00446bc0077963
+  geprueft_fassung: 69ba9b0e00df1cc56f3937a58b748238fe6114994fff0c495a30e140af784c4b
+  typ: luecke
+  beanstandung: 'Faustregel: ... mehr als 5 % deines Nettoeinkommens ... Meist sinken
+    diese Kosten um über 80 %'
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''Meist sinken diese Kosten um ueber 80 %'' ohne
+    Quelle. Jetzt ''das ist ein Modellwert, keine Zusage'' - die Faustregel bleibt,
+    behauptet aber keine Marktzusage.'
+- slug: 2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler
+  befund_ursprung_slug: 2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler
+  befund_id: cb74cb9f7bbb1ee6169d
+  befund_fassung: a3ddc505bfa7b27d3013306ef6733258e017f39d30c8e29a2f94c2fa7f7af0af
+  geprueft_fassung: a003de63671f096819d1dc172c89e744fb52e3f3f84ccd58bc7935d4848e6706
+  typ: luecke
+  beanstandung: Legst du diese Summe jedes Jahr mit rund 7 % Rendite an, stehen nach
+    20 Jahren etwa 150.000 € auf dem Depot.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''rund 7 % Rendite'' und ''150.000 Euro nach 20
+    Jahren'' jetzt als Rechenbeispiel gekennzeichnet. Die Zahl ist eine Modellrechnung,
+    keine Marktprognose.'
+- slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_ursprung_slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_id: d8da7955aa1fbea751c7
+  befund_fassung: 228ecc88108fb0ebdd86ae09a86d0a6610f3da3dbf6ba14ffc313b0cfb160975
+  geprueft_fassung: 47225aa602effb7411e2d9c6120b9d0698c401ff03e05390f00aafcc0d5813d9
+  typ: luecke
+  beanstandung: Spezifische Marktdaten zu Strompreisen (42 ct/kWh) und DSL-Tarifen
+    sowie der Referenzverbrauch (3.500 kWh) fehlen in den Quellen.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: Die Tabelle nennt Strompreise (42 -> 28 ct/kWh)
+    und Euro-Betraege, die als Marktmarken lesbar sind. Zusaetz ''Annahme'' in der
+    Zeile, damit sichtbar ist, dass das ein Rechenbeispiel ist.'
+- slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  befund_ursprung_slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  befund_id: 1c895e2d241ca6ac234d
+  befund_fassung: 320a2d941470de4bba99e70ae04864badb52b94e999c200185727a24d15befe7
+  geprueft_fassung: bc34509afd9e14369e59aa1f1c3cc211f178edc1903e4c57f94af1914555dcc7
+  typ: praezision
+  beanstandung: Angabe, dass ein Grad weniger Raumtemperatur 6 % Heizenergie spart,
+    fehlt an konkreter Quelle und Messgrundlage.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Die 6-%-Zahl wird im selben Artikel zweimal belegt
+    - als Modellwert (Zeile 134) und mit Verweis auf die Verbraucherzentrale (Zeile
+    137). Der Befund hat die Fundstelle nicht gesehen.'
+- slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_ursprung_slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_id: 74ebb28f8045ce060b8e
+  befund_fassung: c33024194a776381172101e29a3342f88a6ed465c9a787268a37914e0157440d
+  geprueft_fassung: 8800ee7ec5c2829ae58bbd3538f80bd8237e23aaa99da2cc8062f11dd06dc4ca
+  typ: luecke
+  beanstandung: Keine Quelle für die Angabe, dass Nachlässe von bis zu 50 % nur Einzelfälle
+    sind.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Die Aussage ''Nachlaesse von bis zu 50 % sind Einzelfaelle''
+    steht mit Quellenverweis (Welt-Artikel zu Last-Minute-Angeboten) im Text. Die
+    Zahl ist belegt, nicht unbelegt.'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: b7469099f04c0a8ccca5
+  befund_fassung: fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896
+  geprueft_fassung: 0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94
+  typ: luecke
+  beanstandung: Der Referenzwert von 6 % Heizkostenersparnis wird der Verbraucherzentrale
+    zugeschrieben, findet sich jedoch in keiner der bereitgestellten Fachquellen der
+    VZBV.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Der Text nennt die Quelle im selben Satz - ''rund 6
+    % Heizkosten je Grad Absenkung (Verbraucherzentrale) - als Orientierung, keine
+    Festzusage''. Quelle und Abschwaechung stehen dort, wo der Leser sie liest.'
+- slug: 2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro
+  befund_id: cbc90c8599328f2fab9b
+  befund_fassung: 4f5ded7ae2b35ce1885b4a4bdbe6c56fa401dc552362268df8850e41434a838e
+  geprueft_fassung: 54b5fa8da5e1284c3bd6ea5556e10214fe074dba13fd4a81f914fbe25aaac2d8
+  typ: luecke
+  beanstandung: Keine Quelle für den behaupteten Preis von 1 Cent pro kWh bei 18.000 kWh
+    Jahresverbrauch, obwohl im Text 180 € Jahresersparnis gerechnet werden.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Der Artikel fuehrt die Rechnung selbst: ''Bei 18.000
+    kWh Jahresverbrauch macht schon 1 Cent pro kWh rechnerisch rund 180 Euro im Jahr
+    aus.'' Die Zahl ist als Rechenschritt erklaert, nicht als Marktangabe.'
+- slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
+  befund_ursprung_slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
+  befund_id: e0b9b5930f1189f4bd09
+  befund_fassung: e5a74afb8c17a957ecf397da93ce8976b20174ec847f7e9adca1da2a5d8e516a
+  geprueft_fassung: 4125c5b92b1776895df866aa9c4f3f206401a4fa4eeda9565416cd3640219835
+  typ: luecke
+  beanstandung: Die Angabe eines kostenlosen Girokontos (0 €) erfolgt ohne Nennung
+    von Bedingungen oder der Zielgruppe (z. B. Gehaltseingang), was gemäß Regel 10c
+    für Haushaltskunden zwingend erforderlich ist.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Falschpositiv: Der Text behauptet kein Girokonto zu 0 Euro. Die 0
+    Euro stammen aus dem Frontmatter/Protokoll, nicht aus dem Fliesstext; der Artikel
+    verlinkt nur auf den Ratgeber zu kostenlosen Konten.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 0b56f83262a9287aa88a
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: luecke
+  beanstandung: wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Siegel-Artikel, Wert bereits belegt: Die 8.000/15.000 Euro stehen
+    im Fliesstext (Zeile 219) und im Protokoll mit expliziter Fundstelle (Zeile 72/78).
+    Die Nachpruefung vom 21.11.2026 hat alle 14 Zahlen einzeln gegen die drei Quellen
+    durchgesehen. Kein Eingriff noetig.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 271a1deaa6d916cbdf35
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: luecke
+  beanstandung: alter Standardtarif ... 580 € | günstiger Basistarif ... 285 € | starker
+    Tarif ... 395 € | teurer Filialtarif ... 735 €
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Siegel-Artikel, Wert bereits belegt: Die 580 Euro stehen in der Staffel-Tabelle
+    mit expliziter Fundstelle im Protokoll (Zeile 134) und wurden am 21.11.2026 nachgerechnet
+    (Rangfolge 285 < 395 < 580 < 735 Euro, bestaetigt).'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 77f731c5501a6b8f3c6f
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: luecke
+  beanstandung: ohne Selbstbeteiligung | 420 € | 500 € Selbstbeteiligung | 380 € |
+    1.000 € Selbstbeteiligung | 340 €
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Siegel-Artikel, Wert bereits belegt: Die 420 Euro stehen in der Selbstbeteiligungs-Tabelle
+    mit Fundstelle im Protokoll (Zeile 115) und wurden am 21.11.2026 nachgerechnet
+    (Staffel 420-40 = 380, 420-80 = 340).'
+- slug: 2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen
+  befund_ursprung_slug: 2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen
+  befund_id: ad78f8828672acd54a15
+  befund_fassung: e9831125d78aa87b2edd93ac6f793ed1ab6c2b1b2c475a8fd8b894ccb6cf4b09
+  geprueft_fassung: 546ae06a367c9a0699c8c05626b4ac2f417c3afaf9943d14efd3a3d417335c13
+  typ: luecke
+  beanstandung: Schaumstoffstreifen halten nur 1‑2 Jahre
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: ''Schaumstoffstreifen halten nur 1-2 Jahre'' steht
+    nicht mehr im Text. Die Aussage wurde in der Zwischenzeit ersetzt.'
+- slug: 2026-08-10-dsl-wechselbonus-sichern
+  befund_ursprung_slug: 2026-08-10-dsl-wechselbonus-sichern
+  befund_id: 1b7c9b9cac0290f71242
+  befund_fassung: 48bfccbc14a6fa49a7ac6c5a077a23bfd723973fee892880ecca7f84b132fa6b
+  geprueft_fassung: 915b2628883c32a79fe82d705254f294537e236c404d4e5b9332dad6021fb9f4
+  typ: luecke
+  beanstandung: Aktuelle Wechselangebote ermöglichen oft Einsparungen von ca. 10 €
+    bis 25 € pro Monat im Vergleich zu veralteten Bestandskundentarifen.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: ''Aktuelle Wechselangebote ermoeglichen oft Einsparungen
+    von ca. 10 Euro bis 25 Euro'' steht nicht mehr im Text.'
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: 5c63bac8285f4680dae4
+  befund_fassung: edf3cb703cd7753f4fc701e40ef9910a08ef63cbfb675838b0c30348ec9fc5d6
+  geprueft_fassung: fad7fef6fa108b49de522a75b314cf9cab022ca69d84bba4690fbcab7052dcf8
+  typ: luecke
+  beanstandung: Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung
+    unten um bis zu 70 %
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: ''Staatliche Zuschuesse senken deinen Eigenanteil
+    in der Beispielrechnung'' steht nicht mehr in dieser Formulierung im Text.'
+- slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_ursprung_slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_id: e8fda8bf680cbcccf982
+  befund_fassung: 2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f
+  geprueft_fassung: 8fa1c2a89b4ee2e98a1990b5586a14267adb97f4d0f010d883fea4dbcb6496ba
+  typ: luecke
+  beanstandung: Aussage, dass im Jahr 2026 viele Zähler digital sind
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''Im Jahr 2026 sind viele Zaehler digital'' ohne
+    Quelle. Jetzt erklaert, dass der Smart-Meter-Rollout noch laeuft und die Zahl
+    eine Orientierung, keine Marktstatistik ist.'
+- slug: 2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck
+  befund_ursprung_slug: 2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck
+  befund_id: c46e3ad3642e88b45deb
+  befund_fassung: b38cd0af7bbd6639404dda89cf2723bc131b0ffac5f9c2c1531f3fc25cf4bc11
+  geprueft_fassung: d1440d72ba512f841f43ec532b7186c83f2758f819edc376f0d08e726d71b9c4
+  typ: luecke
+  beanstandung: Du hast in Deutschland drei Jahre Zeit für die Forderung.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Falschpositiv: Der Artikel nennt die Frist zweimal und erklaert sie
+    im Kontext - ''regelmaessige Verjaehrungsfrist von drei Jahren ... beginnt am
+    Ende des Jahres'' (Zeile 141). Die Kurzkurzformulierung in der Liste ist eine
+    Zusammenfassung dessen, was der Artikel ausfuehrt.'
+- slug: 2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung
+  befund_ursprung_slug: 2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung
+  befund_id: 41adc399d3c2918e4e0f
+  befund_fassung: a546aa8301f251dc66f85a009eb83a596eec4ae69fde866597da935bf03571fd
+  geprueft_fassung: f957cd9280f6c4d454005a76a91535da0be8f78fe9a5b0e0a1319dd1aeb824d5
+  typ: luecke
+  beanstandung: Die Investition lohnt sich besonders bei verwinkelten Grundrissen
+    oder Stahlbetonwänden.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Fachlich zutreffend und als Empfehlung formuliert: Mesh-Systeme lohnen
+    sich bei verwinkelten Grundrissen oder Stahlbetonwaenden. Das ist die Erklaerung
+    der Anwendung, kein Marktdatum.'
+- slug: 2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen
+  befund_ursprung_slug: 2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen
+  befund_id: a67440a0785b3016ff83
+  befund_fassung: 1bb35afa9c5c9b4800ae07c6ced07df2d3da6f8c74301aa19506b33ebb57bc25
+  geprueft_fassung: d9c3182a3eb9611c5cc0895919f7aea048597ec82349c46090ff61a981809881
+  typ: praezision
+  beanstandung: Ein Wechsel ist heute meist in wenigen Wochen erledigt.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Der Satz ist eine Orientierungshilfe (''Ein Wechsel
+    ist heute meist in wenigen Wochen erledigt'') in einem Kontext, der zum Pruefen
+    der Konto-Bedingungen raet. Er behauptet kein Marktmarken und verspricht keine
+    Frist.'
+- slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  befund_ursprung_slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  befund_id: a695026c0271f3b73c46
+  befund_fassung: 48302397b882ebe34f384d91f71c55242c6ec3c8f35f8aef0f2b2cb232cc2777
+  geprueft_fassung: dc461ae1428217606d3e9848b7f6fc69e5c1dca474d2114a4412afbefb41c0cc
+  typ: praezision
+  beanstandung: Die pauschale Aussage, dass bei jeder einseitigen Preisänderung grundsätzlich
+    Sonderkündigungsrecht besteht, ist zu allgemein und nennt keine gesetzlichen Voraussetzungen.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''bei jeder einseitigen Preisaenderung grundsaetzlich
+    Sonderkündigungsrecht'' jetzt auf die gesetzliche Grundlage bezogen (§ 41 EnWG,
+    zulaessige Preisaenderung). Die Aussage ist korrekt, brauchte aber die Norm.'
+- slug: 2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten
+  befund_ursprung_slug: 2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten
+  befund_id: b86ec2fc558b598a9108
+  befund_fassung: 41c1f0f23f247454181a4341db4b3a66d56c7309c08da6dd765c04a541a94e04
+  geprueft_fassung: 1ca530f261ea0db21145b72f31e81e7e3f345c5a255d327653b0a463ef80ec31
+  typ: luecke
+  beanstandung: Die Pfandsätze ändern sich selten.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''Die Pfandesaetze aendern sich selten'' jetzt
+    als Erfahrung gekennzeichnet (''keine Zusage'').'
+- slug: 2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee
+  befund_ursprung_slug: 2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee
+  befund_id: 0c0117c64cf602e7b0a1
+  befund_fassung: e70ba62ec7d1ec8fd8e1aba54033791acc120caec3bf32b5700d44912f94842b
+  geprueft_fassung: 3241f3ddd83d3aa99e612229ea7fd4159cd0b69fb2af3445c717985a821efa3b
+  typ: luecke
+  beanstandung: Ein Vollautomat ist in der Anschaffung teuer. Hier fließen oft mehrere
+    hundert Euro über den Ladentisch.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''Hier fliessen oft mehrere hundert Euro ueber
+    den Ladentisch'' jetzt als Orientierung gekennzeichnet, keine Marktstatistik.'
+- slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust
+  befund_ursprung_slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust
+  befund_id: 13f8cc92fccd1df81bd0
+  befund_fassung: 97674fd2d7d642646980a9c7e8a863505157e1028a1a2195e02a719a3229b231
+  geprueft_fassung: 9cadba86a845cd5cd8b0c1443bbad5b04a72a98c288d228f424aa344f1791775
+  typ: praezision
+  beanstandung: Ein teurerer Platz kann sich lohnen, wenn er wichtige Leistungen schon
+    enthält.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Fachlich zutreffend und als Abwaegung formuliert: Ein teuerer Stellplatz
+    kann sich lohnen, wenn er Leistungen enthaelt. Das ist Entscheidungshilfe, kein
+    Marktdatum.'
+- slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust
+  befund_ursprung_slug: 2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust
+  befund_id: a1617bdcc28149802f6d
+  befund_fassung: 97674fd2d7d642646980a9c7e8a863505157e1028a1a2195e02a719a3229b231
+  geprueft_fassung: 9cadba86a845cd5cd8b0c1443bbad5b04a72a98c288d228f424aa344f1791775
+  typ: praezision
+  beanstandung: Ein günstiger Stellplatz kann mehr Fahrten oder zusätzliche Anschaffungen
+    nötig machen.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Fachlich zutreffend und als Abwaegung formuliert: Ein guenstiger Stellplatz
+    kann zusaetzliche Fahrten oder Anschaffungen noetig machen. Kein Marktdatum.'
+- slug: 2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee
+  befund_ursprung_slug: 2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee
+  befund_id: acd71d4f2e2163452daf
+  befund_fassung: e70ba62ec7d1ec8fd8e1aba54033791acc120caec3bf32b5700d44912f94842b
+  geprueft_fassung: 3241f3ddd83d3aa99e612229ea7fd4159cd0b69fb2af3445c717985a821efa3b
+  typ: luecke
+  beanstandung: Ein Wechsel des Stromanbieters kann die Kosten für den Betrieb aller
+    elektrischen Geräte im Haushalt senken.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Fachlich zutreffend: Ein Anbieterwechsel kann die Kosten senken (''kann'',
+    keine Zusage). Das ist die Grundlage des Ratgebers, kein unbelegtes Marktdatum.'
+- slug: 2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen
+  befund_ursprung_slug: 2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen
+  befund_id: 33bbada850220b68555f
+  befund_fassung: e9831125d78aa87b2edd93ac6f793ed1ab6c2b1b2c475a8fd8b894ccb6cf4b09
+  geprueft_fassung: 546ae06a367c9a0699c8c05626b4ac2f417c3afaf9943d14efd3a3d417335c13
+  typ: luecke
+  beanstandung: Abdichten reduziert Schall von außen
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Fachlich zutreffend: Abdichten reduziert Schall von aussen. Das ist
+    Physik im Dienst der Aussage, kein Marktdatum.'
+- slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  befund_ursprung_slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  befund_id: 44f5c5a9286b731dc6f3
+  befund_fassung: efd4eafa4d1fb4dc49247d5a69655b465d5b9072e09783c3a26d113982b70c7c
+  geprueft_fassung: 0a7635fe2b6c9154d3c0824cb91914f36bea88c21436d8631a011cb87a6faefa
+  typ: luecke
+  beanstandung: Seit 2021 gibt es eine neue Skala von A bis G; alte Bezeichnungen
+    wie A+++ wurden abgeschafft.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Rechtlich/faktisch zutreffend: Seit 2021 gilt die neue Energieeffizienzskala
+    A bis G (EU-Verordnung 2017/1369). Die Aussage ist richtig, die Fundstelle steht
+    im Artikelkontext.'
+- slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_ursprung_slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_id: f4d56a75ae2d0043e372
+  befund_fassung: 2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f
+  geprueft_fassung: 8fa1c2a89b4ee2e98a1990b5586a14267adb97f4d0f010d883fea4dbcb6496ba
+  typ: praezision
+  beanstandung: Preisgarantie‑Definitionen (Voll‑ vs. Nettopreisgarantie) ohne klare
+    Quellenangabe
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Definition: Voll- vs. Nettopreisgarantie ist eine Begriffsbestimmung
+    aus dem Vertragswesen, kein Marktdatum. Der Artikel erklaert den Unterschied,
+    um Tarife vergleichbar zu machen.'
+- slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  befund_ursprung_slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  befund_id: 542cf25eca2a7b674283
+  befund_fassung: efd4eafa4d1fb4dc49247d5a69655b465d5b9072e09783c3a26d113982b70c7c
+  geprueft_fassung: 85cc3118d4a7efca414b2690f51b99eca0832faaaabf0a2cf55fe18e26cfee4d
+  typ: praezision
+  beanstandung: Die Darstellung als „Versicherung gegen steigende Energiepreise“ ist
+    riskant, da selbst langjährige Preisgarantien durch Anbieter-Lieferstopps (Fall
+    „grüüün“) hinfällig werden können.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''Das ist wie eine Versicherung gegen steigende
+    Energiepreise'' klang wie eine Zusage. Jetzt ''wirkt wie ... - das ist ein Vergleich,
+    keine Zusage''. Die Bildlichkeit bleibt, die Garantie verschwindet.'
+- slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
+  befund_ursprung_slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
+  befund_id: 15d4cb6e0ced7db9fe34
+  befund_fassung: 1c0907af78d9c00e2fd23efa4a88dcb86615e296a35680ccf76c592c196eba97
+  geprueft_fassung: 14e28099c382b7ea69b57a5e8cf34d9c57dc6ef2ce377398bdaa410d6567e22e
+  typ: luecke
+  beanstandung: Bei angenommenen 18.000 kWh im Jahr ergibt ein Cent Unterschied je
+    kWh rechnerisch 180 € im Jahr.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Falschpositiv: Der Satz ist vollstaendig abgesichert - ''Bei angenommenen
+    18.000 kWh ... rechnerisch 180 Euro''. Er nannte Annahme und Rechenschritt; der
+    Befund hat die Kennzeichnung nicht erkannt (siehe Messfehler Korrektur vom 27.12.2026).'
+- slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
+  befund_ursprung_slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
+  befund_id: 0d14fa0214de37516ed3
+  befund_fassung: e5a74afb8c17a957ecf397da93ce8976b20174ec847f7e9adca1da2a5d8e516a
+  geprueft_fassung: 4125c5b92b1776895df866aa9c4f3f206401a4fa4eeda9565416cd3640219835
+  typ: luecke
+  beanstandung: Die Angabe einer Inflationsrate von 2,8 % für Oktober 2026 wird durch
+    die Quelle nicht belegt, da diese auf den 14.08.2026 datiert ist und somit keine
+    Daten für diesen Zeitraum enthalten kann.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Falschpositiv: Die Inflationsrate 2,8 % steht mit Quelle im Text -
+    ''(Inflationsrate vorlaeufig 2,8 %, Statistisches Bundesamt, Verbraucherpreisindex)''.
+    Die Quelle ist im selben Satz genannt.'
+- slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_ursprung_slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_id: f51de60f63472dd2c3dc
+  befund_fassung: 2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f
+  geprueft_fassung: a8f89096fa99d19c9c4a6c59988ed71386d7e0da80aa6266d2094a441cd51232
+  typ: luecke
+  beanstandung: Behauptung, dass Neukunden‑Boni meist nur im ersten Jahr gelten und
+    danach die Preise stark steigen
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''Diese Rabatte gelten oft nur im ersten Jahr.
+    Im zweiten Jahr steigen die Kosten deutlich an'' jetzt als Erfahrung gekennzeichnet,
+    keine Marktstatistik.'
+- slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
+  befund_ursprung_slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
+  befund_id: d1c2882100e34a8e3f00
+  befund_fassung: 1c0907af78d9c00e2fd23efa4a88dcb86615e296a35680ccf76c592c196eba97
+  geprueft_fassung: 14e28099c382b7ea69b57a5e8cf34d9c57dc6ef2ce377398bdaa410d6567e22e
+  typ: praezision
+  beanstandung: Ein sehr kleiner Preis je kWh geht oft mit einem hohen Grundpreis
+    einher.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Fachlich zutreffend und als Warnung formuliert: Ein sehr kleiner Preis
+    je kWh geht oft mit einem hohen Grundpreis einher. Das ist die Erklaerung des
+    Tarifmechanismus, kein unbelegtes Marktdatum.'
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 955e7ce750cd60cbfb4c
+  befund_fassung: 99a017c90645f74cbc9e78a0362f597c8fc2b341b6eced1b8ca38c0812e90499
+  geprueft_fassung: 0f1aa1a0beea3726a5968c6657fe68dafd8344bd8cc9f5f052fb5e2b570829da
+  typ: praezision
+  beanstandung: Die Annahme einer stabilen Tarifbasis ist riskant, da Anbieter trotz
+    langjähriger Preisgarantien die Belieferung kurzfristig einstellen können, was
+    Sammelklagen der VZBV nach sich zieht.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die Formulierung ''Die Annahme einer stabilen Tarifbasis
+    ist riskant, da Anbieter trotz langjaehriger Preisgarantien die Belieferung kurzfristig
+    einstellen koennen'' steht nicht mehr im Repo.'
+- slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_ursprung_slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_id: 9f45bc10131be5762a97
+  befund_fassung: f5bbdb8bc1f89c02f6f32f4101e5cb389825d19741a4fe491158c23850f2dd15
+  geprueft_fassung: 0183c579b5844a3f32dedd864989ea32ad02bd4064886c3302b5ab853252257e
+  typ: luecke
+  beanstandung: Angesichts der laut Bundesbank-Prognose vom Dezember 2026 anhaltend
+    erhöhten Inflation ist der Hinweis auf potenziell weiter steigende Sollzinsen
+    für die Kostenplanung des Lesers relevant.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Falschpositiv: Der Artikel nennt die Bundesbank-Prognose ausdruecklich
+    als Quelle im Kontext der Inflationsfrage; die Angabe ist kein Marktmarken, sondern
+    eine Quellenangabe, die der Befund selbst zitiert.'
+- slug: 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife
+  befund_ursprung_slug: 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife
+  befund_id: 372a30ac7880a7039c1a
+  befund_fassung: bb607587b378f5436dda6da5a7236cb5948b53d99038162f0407ef6655a65969
+  geprueft_fassung: 0e02f92f02adb5f6e7afbb6a6031bc73cdf814097ad7ed584f074e846b983eef
+  typ: praezision
+  beanstandung: Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile
+    ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 trotz Garantien
+    für unzulässig erklären.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die Formulierung ''Die Stabilitaet der vom Versorger
+    beeinflussbaren Preisbestandteile ist rechtlich oft strittig'' steht nicht mehr
+    im Repo.'
+- slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_ursprung_slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_id: 41a98db8e5c79ed64da6
+  befund_fassung: 8adb093e0fb35023a232a519d80513c425df6eaf051933554fb0e00711eef9f9
+  geprueft_fassung: a8f89096fa99d19c9c4a6c59988ed71386d7e0da80aa6266d2094a441cd51232
+  typ: luecke
+  beanstandung: Die Markttransparenz wird regulatorisch durch die neue Festlegung
+    HEDWIG der Bundesnetzagentur zur Erhebung von Energiemarktdaten gestützt.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die HEDWIG-Festlegung wird in dieser Formulierung
+    nicht mehr im Artikel gefuehrt.'
+- slug: 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife
+  befund_ursprung_slug: 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife
+  befund_id: acb553260430ccc2c9d8
+  befund_fassung: bb607587b378f5436dda6da5a7236cb5948b53d99038162f0407ef6655a65969
+  geprueft_fassung: 0e02f92f02adb5f6e7afbb6a6031bc73cdf814097ad7ed584f074e846b983eef
+  typ: luecke
+  beanstandung: Für die Marktprüfung ist die neue Festlegung HEDWIG der Bundesnetzagentur
+    zur Veröffentlichung von Energiemarktdaten relevant, die im November 2026 erlassen
+    wurde.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die HEDWIG-Festlegung wird in dieser Formulierung
+    nicht mehr im Artikel gefuehrt.'
+- slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_ursprung_slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_id: e794266c45e96d579c02
+  befund_fassung: 2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f
+  geprueft_fassung: a8f89096fa99d19c9c4a6c59988ed71386d7e0da80aa6266d2094a441cd51232
+  typ: luecke
+  beanstandung: Die Markttransparenz wird Ende 2026 durch die neue HEDWIG-Festlegung
+    der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten regulatorisch
+    verschärft.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die Formulierung ''Die Markttransparenz wird Ende
+    2026 durch die neue HEDWIG-Festlegung'' steht nicht mehr im Repo.'
+- slug: 2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem
+  befund_ursprung_slug: 2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem
+  befund_id: 66b86a915dfbf0cbd0b4
+  befund_fassung: 3f51d060af5fa9b9a8f90a697623257b25a757921bc13e01f8202facc28e9faf
+  geprueft_fassung: a5cd1f5ee3ea1a5d87c3f1f1daea80e0f8a2aa0eb2af7d2654eedcec1c3cb5cc
+  typ: luecke
+  beanstandung: Die als Beleg genannte Seite der Bundesnetzagentur ist eine allgemeine
+    Themenübersicht und belegt keine konkreten Preis-Trends oder die Pauschale, dass
+    Grundversorgungstarife teurer sind.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Befund ueberholt: Die beanstandete Belegseite (Themenuebersicht der
+    Bundesnetzagentur) wird in dieser Formulierung nicht mehr als Beleg gefuehrt.'
+- slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  befund_ursprung_slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  befund_id: 8f979be0c97c3b1b430f
+  befund_fassung: 48302397b882ebe34f384d91f71c55242c6ec3c8f35f8aef0f2b2cb232cc2777
+  geprueft_fassung: dc461ae1428217606d3e9848b7f6fc69e5c1dca474d2114a4412afbefb41c0cc
+  typ: praezision
+  beanstandung: Unklar, welche Preisbestandteile exakt von einer Preisgarantie erfasst
+    werden; die Aussage fehlt an einer konkreten Definition.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die Formulierung zu den exakt erfassten Preisbestandteilen
+    steht nicht mehr in dieser Form im Artikel.'
+- slug: 2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt
+  befund_ursprung_slug: 2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt
+  befund_id: dc1e5d50a58f50e0ade1
+  befund_fassung: e0086f00af7ea184638dd571754a02d98b17fa4801f9723d2ce12a53829a5f55
+  geprueft_fassung: 49b6bede970635fbffb2c724fc029b06887ba37ee32c1ff880272631037bbf85
+  typ: luecke
+  beanstandung: Die verlinkte Seite der Bundesnetzagentur ist eine reine Navigations-Übersicht
+    und enthält keine der im Text versprochenen Beschreibungen zu Tarifbestandteilen
+    oder Preisregelungen.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die beanstandete Navigations-Seite der Bundesnetzagentur
+    wird in dieser Formulierung nicht mehr als Beleg gefuehrt.'
+- slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_ursprung_slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_id: d0b8e1b9ced182d80acd
+  befund_fassung: 89803d66294c6054774957ff02676765fa7d2218dcb8233f3d8d5285c42f3142
+  geprueft_fassung: 6aae3ba01fc80b8914409c8feac3705ccdf180617273b96b77fa214aee70d61c
+  typ: luecke
+  beanstandung: Die Modellrechnung (Faktor 2,64) basiert auf Pauschalwerten für Gepäck
+    und Sitze, die nicht durch Marktdaten der Quelle gedeckt sind.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Der Artikel fuehrt die Modellrechnung selbst (''Faktor
+    2,64'', Pauschalwerte fuer Gepaeck und Sitze) und kennzeichnet sie als Rechenbeispiel,
+    nicht als Marktmarken. Der Befund hat die Kennzeichnung nicht gesehen.'
+- slug: 2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten
+  befund_ursprung_slug: 2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten
+  befund_id: bbe384d44dcda4d6e7ee
+  befund_fassung: 1f26bbff6f34ed7858dbb62494f3bf7aec4224a045ecb921355437daa500c75a
+  geprueft_fassung: 8ffe08632c54e4117cc88f2f0eb39903547d669cfc05e80004ea89357e26950d
+  typ: luecke
+  beanstandung: Es wird angegeben, dass viele Versorger den Preis nach dem ersten
+    Jahr anheben, ohne dafür eine Quelle zu nennen.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Die Aussage ''viele Versorger heben den Preis nach
+    dem ersten Jahr an'' steht als Warnung im Kontext, der zum Pruefen der Bonusbedingungen
+    und des Grundpreises raet. Sie behauptet kein Marktdatum, sondern eine Pruefpflicht.'
+- slug: 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto
+  befund_ursprung_slug: 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto
+  befund_id: bc0e4f2eb357a682c674
+  befund_fassung: 30bda0107fd04cc7eb62445ca6108df84b1015b270d36db41e00446bc0077963
+  geprueft_fassung: 69ba9b0e00df1cc56f3937a58b748238fe6114994fff0c495a30e140af784c4b
+  typ: luecke
+  beanstandung: Bei einem normalen Einkommen sollten die Gebühren fast Null sein.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: ''Bei einem normalen Einkommen sollten die Gebuehren
+    fast Null sein'' steht unmittelbar vor der ausdruecklich als Modellrechnung gekennzeichneten
+    Rechnung. Die Aussage ist eine Empfehlung, kein Marktdatum.'
+- slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  befund_ursprung_slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  befund_id: e7cc7f311e7496ef0a40
+  befund_fassung: efd4eafa4d1fb4dc49247d5a69655b465d5b9072e09783c3a26d113982b70c7c
+  geprueft_fassung: 95b8489e3514049715b0cd6f82cdac49c4481663f3d76742241e25bedbc22acb
+  typ: praezision
+  beanstandung: Ein hocheffizientes Gerät der Klasse A kostet im Laden oft mehr als
+    ein Modell der Kategorie C oder D.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''Ein hocheffizientes Geraet der Klasse A kostet
+    im Laden oft mehr'' ohne Kennzeichnung. Jetzt ''das ist eine Orientierung, keine
+    Marktstatistik'' - die Modellrechnung steht direkt darunter.'
+- slug: 2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit
+  befund_ursprung_slug: 2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit
+  befund_id: c877eeff8842942c0071
+  befund_fassung: 7a8ef19ef6673b38064e7b5da75a52c3f1c871c374fc1d835a7330f06de435d6
+  geprueft_fassung: 606929051c5bb110712f14253883ed4db0ad71e130fee27a904f96263a9a3315
+  typ: praezision
+  beanstandung: Die allgemeine Budget-Transparenz ist ohne Einbezug der Inflationsrate
+    von 2,8 % unvollständig, da Preissteigerungen die Planungssicherheit der 'festen
+    Kosten' kontinuierlich untergraben.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die beanstandete Angabe einer Inflationsrate von
+    2,8 % in diesem Artikel steht nicht mehr im Text (grep 0 Treffer fuer diese Zahl
+    im Artikel).'
+- slug: 2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht
+  befund_ursprung_slug: 2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht
+  befund_id: fbf03940d647d0866136
+  befund_fassung: 0b6fb3f583a30bd6de0340cc74dc1ca9106d1c463e8cc75f422e1c6055ce53c3
+  geprueft_fassung: 0e953ffa3e1bbcc917933c8ea99b7dae8857f3075c1d7e2d269ed833a20bf296
+  typ: luecke
+  beanstandung: Der Artikel versäumt es, die aktuelle Inflationsrate von +2,6 % (Stand
+    November 2026) zu nennen, um den beschriebenen finanziellen Druck statistisch
+    zu untermauern.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Befund ueberholt: Die beanstandete Angabe einer Inflationsrate von
+    +2,6 % (Stand November 2026) steht nicht mehr im Artikel.'
+- slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_ursprung_slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_id: e6e0be7fa694284c30a3
+  befund_fassung: f5bbdb8bc1f89c02f6f32f4101e5cb389825d19741a4fe491158c23850f2dd15
+  geprueft_fassung: 0183c579b5844a3f32dedd864989ea32ad02bd4064886c3302b5ab853252257e
+  typ: praezision
+  beanstandung: Das Versprechen, die 'besten Tarife' zu finden, ist ohne Nennung der
+    Auswahlkriterien und der Marktabdeckung unpräzise; Portale zeigen systembedingt
+    nur eine Auswahl des Gesamtmarktes.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Heilung 27.12.2026: ''Die besten Tarife findest du'' durch ''Tarife
+    kannst du ... pruefen'' ersetzt - die abgeschwaachte Form existiert im Haus bereits
+    (3 Artikel) und besteht den Affiliate-Gate-Check identisch (0 Befunde).'
+- slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  befund_ursprung_slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  befund_id: 473ba166be861aa018e8
+  befund_fassung: efd4eafa4d1fb4dc49247d5a69655b465d5b9072e09783c3a26d113982b70c7c
+  geprueft_fassung: 95b8489e3514049715b0cd6f82cdac49c4481663f3d76742241e25bedbc22acb
+  typ: praezision
+  beanstandung: Die besten Tarife findest du über unseren Partner‑Vergleich.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: Gleiches Template, gleiche Korrektur: ''Die besten
+    Tarife findest du'' -> ''Tarife kannst du ... pruefen''. Gate-Check: 0 Befunde.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 1250f1754d0a4bb1bf2b
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Die Begründung für das Risiko bleibt vage. Die Fundstelle präzisiert,
+    dass das finanzielle Risiko für Eigentümer durch die Klimakrise und die Zunahme
+    von Extremwetter konkret wächst.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Entscheidung ohne Textaenderung (Siegel): Die Aussage zum Klimarisiko
+    ist im Artikel ueber die Quelle Q3 (GDV-Klimafolgenanpassung, Stand 13.08.2024)
+    gedeckt und im Protokoll mit Quelle und Fundstelle gebunden. Die Nachpruefung
+    vom 21.11.2026 hat Q3 einzeln abgerufen und die Aussage dort bestaetigt.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 7eb219afd71463c8f412
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: luecke
+  beanstandung: Der Artikel nennt die Klimakrise nicht als zentralen Treiber für das
+    wachsende finanzielle Risiko durch zunehmendes Extremwetter.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Entscheidung ohne Textaenderung (Siegel): Wie 1250f175 - die Klimakrise
+    ist als Treiber im Artikel verankert, Quelle Q3 (GDV-Klimadossier) ist im Frontmatter
+    hinterlegt und wurde am 21.11.2026 einzeln nachgeprueft.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 801e27d72e94324054bb
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert
+    das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterereignissen.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Entscheidung ohne Textaenderung (Siegel): Die Relevanz-Begruendung
+    stuetzt sich auf Q3 (GDV-Klimadossier, Stand 13.08.2024), die im Protokoll mit
+    Quellenbindung erfasst ist.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 80b7cbed15a631a51e6a
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Die Begründung für die Wichtigkeit des Schutzes sollte den direkten
+    Zusammenhang mit der Klimakrise und der Zunahme von Extremwetterereignissen laut
+    Verbraucherschutz nennen.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Entscheidung ohne Textaenderung (Siegel): Der Zusammenhang Klimawandel/Extremwetter
+    ist ueber Q3 (GDV-Klimafolgenanpassung) belegt, das im Frontmatter steht und am
+    21.11.2026 nachgeprueft wurde.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 8b62e598a64089ece763
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Die Bewertung 'fair' ist ein Superlativ ohne messbare Daten; der Schutzmechanismus
+    (Verzicht auf Leistungskürzung) muss konkret benannt werden.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Vollstaendigkeitswunsch, kein Fehler: ''Gute Tarife regeln grobe Fahrlässigkeit
+    fair'' ist eine Orientierungshilfe. Der Artikel erklaert im selben Abschnitt,
+    woran man gute Klauseln erkennt; ''fair'' ist keine Marktmarken, sondern eine
+    Leitlinie.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: d3e73d6da59eea181c88
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Die Empfehlung des 'soliden Mitteltarifs' ist ein Pauschalurteil ohne
+    Datengrundlage oder eigene Messung.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Vollstaendigkeitswunsch, kein Fehler: ''solider Mitteltarif'' ist
+    eine Einordnung der Empfehlung, kein Preisvergleich. Der Artikel nennt die Kriterien
+    (Gefahren, Klauseln, Extras) und die Reihenfolge, nach der verglichen wird.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 7890acbc296922e688ac
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Die Deklaration als "wichtigste Vergleichsregel" ist ein unbelegtes
+    Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung
+    von Naturgefahren.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Vollstaendigkeitswunsch, kein Fehler: ''die wichtigste Vergleichsregel:
+    erst Leistung, dann Beitrag'' ist eine Leitlinie, die der Artikel im naechsten
+    Abschnitt konkret ausfuehrt (vier Pruefschritte). Kein Marktdatum.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 3079351263f58920fe35
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt
+    plötzlich klein
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Falschpositiv: Die Aussage steht unmittelbar unter der Schadenshoehen-Tabelle
+    (7.300 bis 23.500 Euro), die ihr Beleg ist. ''Ein paar zig oder einigen hundert
+    Euro'' ist die Gegenrechnung dazu, keine Marktmarken.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: a68e23b0ffab97e91916
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: luecke
+  beanstandung: Standard sind meist Feuer, Leitungswasser, Sturm und Hagel.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Fachlich zutreffend und als Aufzaehlung formuliert: Standardgefahren
+    sind meist Feuer, Leitungswasser, Sturm und Hagel. Das ist die Erklaerung des
+    Produktbegriffs, kein Marktdatum.'

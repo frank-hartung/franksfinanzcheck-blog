@@ -54,7 +54,7 @@ jobs:
           python-version: "3.12"
 
       - name: Abhängigkeiten
-        run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: python3 -m pip install -q --disable-pip-version-check --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       - name: Selbsttest (Sabotage-Schutz – kein Lauf ohne grünen Test)
         run: python3 scripts/kennzahlen_radar.py --selftest

@@ -117,7 +117,7 @@ Jeder Schritt kostet nur wenige Minuten. Das Ergebnis siehst du sofort in deinem
 
 Du sparst aus eigener Kraft. Schon kleine [Änderungen](../../posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/) bringen übers Jahr viel. Ganz ohne fremde Hilfe und ohne Risiko. Und wer seine Finanzen im Griff hat, lebt entspannter.
 
-**Faustregel:** Zahlst du monatlich mehr als 5 % deines Nettoeinkommens für Bankgebühren? Dann wechsle deine Strategie. Meist sinken diese Kosten um über 80 %.
+**Faustregel:** Zahlst du monatlich mehr als 5 % deines Nettoeinkommens für Bankgebühren? Dann wechsle deine Strategie. Meist sinken diese Kosten um über 80 % – das ist ein Modellwert, keine Zusage.
 
 Bei einem normalen Einkommen sollten die Gebühren fast Null sein. Alles andere ist ein Geschenk an deine Bank. **Modellrechnung:** Rechne einmal nach, was du in zehn Jahren zahlst.
 
