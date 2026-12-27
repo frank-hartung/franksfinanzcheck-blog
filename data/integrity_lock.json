@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-27T16:01:35.541800+00:00",
-  "head": "329960692d",
+  "signed_at": "2026-12-27T16:16:30.999083+00:00",
+  "head": "fb7da56c36",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
@@ -60,33 +60,8 @@
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
   "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9",
-  "audit_start_sha256": "713da86d68f2fe1259e988f354aba24be80eb6c986d6163c12f02b7008d46bb6",
+  "audit_start_sha256": "0d5a05427c67862bab482704dda2ca442caf71d759f58f08496c1194e8a67ad9",
   "audit": [
-    {
-      "date": "2026-12-21",
-      "art": "heal",
-      "head": "90b4d37",
-      "geaendert": [
-        "data/skill_portfolio.yaml"
-      ],
-      "herkunft": [
-        {
-          "pfad": "data/skill_portfolio.yaml",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "90b4d37",
-              "datum": "2026-12-21",
-              "betreff": "fix(skills): ponytail-Skill im Portfolio ausgeschlossen (Arbeitsstil ohne Blog-Kanal)"
-            }
-          ],
-          "commits_art": "seit-signatur"
-        }
-      ],
-      "files_sha256": "ce59f83df9a7f03fe4341ca71e9e9628ce6ebcaea6dac50633c8b97fbacfd53b",
-      "prev_sha256": null
-    },
     {
       "date": "2026-12-21",
       "art": "set-current",
@@ -120,7 +95,7 @@
         }
       ],
       "files_sha256": "f12a058e9e0acdda0e2103fa3d58a5b9fa7938dcc182faefa5930df850f4dc1e",
-      "prev_sha256": "713da86d68f2fe1259e988f354aba24be80eb6c986d6163c12f02b7008d46bb6"
+      "prev_sha256": null
     },
     {
       "date": "2026-12-21",
@@ -373,7 +348,15 @@
       "art": "set-current",
       "head": "329960692d",
       "geaendert": [],
-      "prev_sha256": "6b1a263a2dcf8ff03ce382393b8d463a34a70807230abcacaa7be00822e99f8b",
+      "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9",
+      "prev_sha256": "6b1a263a2dcf8ff03ce382393b8d463a34a70807230abcacaa7be00822e99f8b"
+    },
+    {
+      "date": "2026-12-27",
+      "art": "set-current",
+      "head": "fb7da56c36",
+      "geaendert": [],
+      "prev_sha256": "00dbc3abe7eaca6f9f81ba97297808bb59c934254ccb3e5a2bdabe3fe493617a",
       "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9"
     }
   ]

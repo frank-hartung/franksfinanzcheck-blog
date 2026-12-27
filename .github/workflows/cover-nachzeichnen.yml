@@ -105,14 +105,38 @@ jobs:
           python3 scripts/cover_render_check.py --selftest
           python3 scripts/ki_cover_herkunft.py --selftest
 
-      - name: Cover neu zeichnen (alle – der Renderer ist die Bezugsgröße)
+      - name: Abweichende Cover einzeln neu zeichnen (nicht den ganzen Bestand)
         run: |
           set -euo pipefail
-          # `--force` ist hier der Kern: Ohne Schalter rendert der Generator nur
-          # NEUE und per Design-Fingerprint gedriftete Cover – ein neuer
-          # Freetype-Build ändert den Fingerprint nicht, wohl aber das Bild.
-          python3 scripts/generate_covers.py --force
-          # Varianten (WebP-Größen) und Dash-Normalisierung nachziehen.
+          # WARUM NICHT `--force` FÜR ALLE (Erkenntnis aus Lauf 52134350879):
+          # Ein Volllauf schrieb 2.961 Dateien – 2.775 Bilder, obwohl nur zehn
+          # Cover messbar abwichen. Ursache: Der System-Build kodiert JPEG/WebP
+          # mit einer anderen libjpeg-Fassung, also ändern sich die BYTES auch
+          # dort, wo die Pixel identisch sind. Das ist kein Nachweis, das ist
+          # Geschichte im Repo (rund 97 MB) ohne Erkenntnisgewinn.
+          # Deshalb: erst MESSEN, wer wirklich abweicht, dann genau die
+          # nachzeichnen. Die Messung ist dieselbe, die die Wache hart macht.
+          set +e
+          python3 scripts/ki_cover_herkunft.py --pruefen --json > /tmp/cover_befunde.json
+          echo "Messung vor der Nachzeichnung: Exit $?"
+          set -e
+          if [ ! -s /tmp/cover_befunde.json ]; then
+            echo "::error title=Cover-Nachzeichnung::Die Messung lieferte kein JSON – ohne Messung wird nichts gezeichnet."
+            exit 2
+          fi
+          SLUGS="$(python3 -c "import json;d=json.load(open('/tmp/cover_befunde.json'));print(' '.join(sorted({b.split(':',1)[0].strip() for b in d.get('befunde',[])})))")"
+          if [ -z "$SLUGS" ]; then
+            echo "Kein Cover weicht ab – es wird nichts gezeichnet."
+            exit 0
+          fi
+          echo "Zeichne nach: $SLUGS"
+          for s in $SLUGS; do
+            if ! python3 scripts/generate_covers.py --slug "$s" --force; then
+              echo "::warning title=Cover-Nachzeichnung::$s ließ sich nicht einzeln zeichnen – Ratgeber-Parität wird als Gruppe nachgezogen."
+              python3 scripts/generate_covers.py --pillars --force
+            fi
+          done
+          # Varianten (WebP-Größen) und Bindestrich-Normalisierung nachziehen.
           python3 scripts/check_covers.py --fix
 
       - name: Beleg nachziehen (nur für nachgewiesen reproduzierbare Cover)
