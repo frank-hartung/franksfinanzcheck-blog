@@ -165,6 +165,17 @@ jobs:
         uses: ./.github/actions/hugo-build
         with:
           args: --minify --destination public --cleanDestinationDir
+      # GRAFIK-LAUFZEIT FÜR PILLOW (27.12.2026)
+      # Der Patchwerk-Build des Pins linkt dynamisch gegen libraqm; ohne die
+      # Bibliothek scheitert der Import von `PIL.ImageFont`. In diesem Job wird
+      # wirklich gerendert (KI-Cover-Provenienz und die Cover-Tests der Suite),
+      # gemessen im Lauf 161128064309:
+      #   Cover-Herkunft (Werkzeug) … Render nicht möglich (libraqm.so.0)
+      - name: Grafik-Laufzeit für Pillow (libraqm)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libraqm0
+
       - name: KI-Cover – Provenienz des PR-Bestands
         if: ${{ !cancelled() }}
         run: python3 scripts/ki_cover_provenienz.py --gate

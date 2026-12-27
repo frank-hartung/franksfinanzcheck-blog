@@ -691,8 +691,10 @@ class BestandTest(unittest.TestCase):
         davor ist grün. Ein fehlendes Systempaket ist kein Nebenbefund,
         sondern eine Voraussetzung; deshalb steht sie hier als Vertrag.
         """
-        gate = (ROOT / ".github/workflows/link-check.yml").read_text(encoding="utf-8")
-        self.assertIn("libraqm0", gate)
+        for datei in (".github/workflows/link-check.yml",
+                      ".github/workflows/publication-reliability-tests.yml"):
+            text = (ROOT / datei).read_text(encoding="utf-8")
+            self.assertIn("libraqm0", text, f"{datei}: Grafik-Laufzeit fehlt")
 
     def test_dokumentation_traegt_die_hausregel(self):
         for name in ("SECURITY.md", "docs/ENTWICKLER-WERKZEUGE.md"):

@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-27T12:03:14.437973+00:00",
-  "head": "8bd1ae1962",
+  "signed_at": "2026-12-27T14:16:02.196811+00:00",
+  "head": "078ae7f0c9",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
@@ -60,33 +60,8 @@
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
   "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9",
-  "audit_start_sha256": "d09484251d0e0ee1d492fca53e12ae855500d117e4c5cb1a8c0d6b643971a990",
+  "audit_start_sha256": "cdf6718674730e3abe411d1ab471dcf3534e5cde7b319e0199fd4dbeb4abd701",
   "audit": [
-    {
-      "date": "2026-12-06",
-      "art": "set-current",
-      "head": "b65e73f8a",
-      "geaendert": [
-        "scripts/casing_guard.py"
-      ],
-      "herkunft": [
-        {
-          "pfad": "scripts/casing_guard.py",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "b65e73f8a",
-              "datum": "2026-12-06",
-              "betreff": "fix(casing): Listenpunkt nach Doppelpunkt nicht mehr großschreiben – 5 entschiedene Befunde gelten wieder"
-            }
-          ],
-          "commits_art": "seit-signatur"
-        }
-      ],
-      "files_sha256": "03e8faf9a04c79d3a8ae8c4901fd8b146c70e8759a2d593e716cf942173fb879",
-      "prev_sha256": null
-    },
     {
       "date": "2026-12-14",
       "art": "heal",
@@ -115,7 +90,7 @@
         }
       ],
       "files_sha256": "783c7cc7e7e188f166d8132ac3c845d3da411210863f2fa8dfc22ad4525deca0",
-      "prev_sha256": "d09484251d0e0ee1d492fca53e12ae855500d117e4c5cb1a8c0d6b643971a990"
+      "prev_sha256": null
     },
     {
       "date": "2026-12-15",
@@ -446,7 +421,15 @@
       "art": "set-current",
       "head": "8bd1ae1962",
       "geaendert": [],
-      "prev_sha256": "49d379eac7efce8986d7fc8061fe10c908dcf2ea1c05ba3bdeda0d9c1c2f67dd",
+      "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9",
+      "prev_sha256": "49d379eac7efce8986d7fc8061fe10c908dcf2ea1c05ba3bdeda0d9c1c2f67dd"
+    },
+    {
+      "date": "2026-12-27",
+      "art": "set-current",
+      "head": "078ae7f0c9",
+      "geaendert": [],
+      "prev_sha256": "a058fd6c35359ea785bcbac9a2ace8fa47fb0b22ecbbbd14216052e185d66e21",
       "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9"
     }
   ]
