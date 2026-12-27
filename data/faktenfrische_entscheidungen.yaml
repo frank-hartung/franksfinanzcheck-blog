@@ -20017,3 +20017,66 @@ entscheidungen:
   fassung_wechsel: false
   begruendung: 'Siegel-Artikel (Wohngaebaeudeversicherung): wie 3f288437. Kein automatischer
     Eingriff, weil das Siegel den menschlichen Weg erzwingt.'
+- slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_ursprung_slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_id: 174459248fb22d3c1a58
+  befund_fassung: 89803d66294c6054774957ff02676765fa7d2218dcb8233f3d8d5285c42f3142
+  geprueft_fassung: 6aae3ba01fc80b8914409c8feac3705ccdf180617273b96b77fa214aee70d61c
+  typ: praezision
+  beanstandung: Die Warnung vor Preissteigerungen durch Cookies (Incognito-Modus)
+    wird in der Quelle nicht als belegte Kostenfalle oder Mechanismus genannt.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''steigt manchmal der Preis'' jetzt als Modellwert
+    gekennzeichnet - die Warnung bleibt als Vorsorgehinweis, behauptet aber keine
+    gemessene Marktentwicklung.'
+- slug: 2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten
+  befund_ursprung_slug: 2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten
+  befund_id: 3089c1619ee4735513b4
+  befund_fassung: 1f26bbff6f34ed7858dbb62494f3bf7aec4224a045ecb921355437daa500c75a
+  geprueft_fassung: 8ffe08632c54e4117cc88f2f0eb39903547d669cfc05e80004ea89357e26950d
+  typ: luecke
+  beanstandung: Der Artikel behauptet, ein Wechsel sei technisch sicher und ohne Unterbrechung
+    der Versorgung möglich, liefert aber keinen Nachweis dafür.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''das Gas fliesst ohne Pause weiter'' jetzt als
+    gesetzliche Anforderung erklaert (Wechsel ohne Unterbrechung ist durch EnWG vorgeschrieben),
+    nicht als Zusage des Anbieters.'
+- slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_ursprung_slug: 2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig
+  befund_id: cd81b3d9001b04c0a4e1
+  befund_fassung: 642b9c10402cf78f89248e84ec2316b63ac7518839287516788f1425cdda3ba8
+  geprueft_fassung: 85df7c7cf017a7ade37b8b20440a086813b63622c6b909117d7648b4bd4ccf33
+  typ: luecke
+  beanstandung: Die Behauptung, der Grundtarif der Stadtwerke sei ausschließlich eine
+    Notversorgung und nie ein Bestpreis, ist unbelegt.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die Formulierung ''ausschliesslich eine Notversorgung
+    und nie ein Bestpreis'' steht nicht mehr im Text. Die Aussage wurde im Zuge der
+    Fristenpruefung vom 23.12.2026 ersetzt.'
+  vorgaenger_geprueft_fassung: 89d2e9caf3fef1639b751fc4ff2aeb3ab9b505f0d27595fa42da5d1c52453439
+  folgeentscheidung: true
+- slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+  befund_ursprung_slug: 2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick
+  befund_id: c8b197692bd0023c87bf
+  befund_fassung: 33b89168b728a969b1738acf7de616f35b691af2f78be0488bb7df9a9d9b064e
+  geprueft_fassung: a7d36322f128a1a6f8e1a115fe4babc76474853b7b732914c687a09109010467
+  typ: luecke
+  beanstandung: Behauptung, dass ein neuer Wärmepumpentrockner „sogar noch schneller“
+    die Anschaffungskosten amortisiert.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die Formulierung ''sogar noch schneller'' amortisiert
+    steht nicht mehr im Text. Die Tabelle zeigt seither nur Verbrauchswerte und Euro-Rahmen.'
+  vorgaenger_geprueft_fassung: 70af3056cf6d59793b8769c1bd9550cfafd0d7d2638957768be234e1614fbccd
+  folgeentscheidung: true
