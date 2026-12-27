@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-27 20:28 UTC",
+  "erzeugt": "2026-12-27 21:06 UTC",
   "uebersicht": {
     "gesamt": 184,
     "ratgeber": 6,
@@ -10306,7 +10306,7 @@
       "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
       "fassung_sha256": "cf30077bba0d2a164eaa01b9e0c9e30a673933372b0933cd9f35577c19697db8",
       "text_sha256": "a005a9a89a109952359e7f3dbb6f8688591832e89e1fcc3e5e46650436b65c68",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "id": "0c24d583c701498bd791",
@@ -11808,7 +11808,7 @@
       "slug": "2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert",
       "fassung_sha256": "38cfe74c48d53bd20d14f057fce4c92d6fdc4c3521df2fa73b9c23de7974cc2a",
       "text_sha256": "c2cb285ec244e8662f690f754af41c7f39461acfc729dcf6fb82d7c4b8cc51e5",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -11849,7 +11849,7 @@
       "slug": "2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert",
       "fassung_sha256": "38cfe74c48d53bd20d14f057fce4c92d6fdc4c3521df2fa73b9c23de7974cc2a",
       "text_sha256": "c2cb285ec244e8662f690f754af41c7f39461acfc729dcf6fb82d7c4b8cc51e5",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -14002,7 +14002,7 @@
       "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
       "fassung_sha256": "079b01c78ba03ba59f3c03400891b3347550cb3be03c1aaa841dd95400b01e1e",
       "text_sha256": "f92134520077892a088e909cba45b897015a676632d90a476d9d0b5e25e48c69",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "praezision",
@@ -14023,7 +14023,7 @@
       "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
       "fassung_sha256": "079b01c78ba03ba59f3c03400891b3347550cb3be03c1aaa841dd95400b01e1e",
       "text_sha256": "f92134520077892a088e909cba45b897015a676632d90a476d9d0b5e25e48c69",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -14034,7 +14034,7 @@
       "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
       "fassung_sha256": "079b01c78ba03ba59f3c03400891b3347550cb3be03c1aaa841dd95400b01e1e",
       "text_sha256": "f92134520077892a088e909cba45b897015a676632d90a476d9d0b5e25e48c69",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "praezision",
@@ -14045,7 +14045,7 @@
       "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
       "fassung_sha256": "079b01c78ba03ba59f3c03400891b3347550cb3be03c1aaa841dd95400b01e1e",
       "text_sha256": "f92134520077892a088e909cba45b897015a676632d90a476d9d0b5e25e48c69",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "praezision",
@@ -14066,7 +14066,7 @@
       "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
       "fassung_sha256": "079b01c78ba03ba59f3c03400891b3347550cb3be03c1aaa841dd95400b01e1e",
       "text_sha256": "f92134520077892a088e909cba45b897015a676632d90a476d9d0b5e25e48c69",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -14321,7 +14321,7 @@
       "slug": "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung",
       "fassung_sha256": "a546aa8301f251dc66f85a009eb83a596eec4ae69fde866597da935bf03571fd",
       "text_sha256": "f957cd9280f6c4d454005a76a91535da0be8f78fe9a5b0e0a1319dd1aeb824d5",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -14332,7 +14332,7 @@
       "slug": "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung",
       "fassung_sha256": "a546aa8301f251dc66f85a009eb83a596eec4ae69fde866597da935bf03571fd",
       "text_sha256": "f957cd9280f6c4d454005a76a91535da0be8f78fe9a5b0e0a1319dd1aeb824d5",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -15608,7 +15608,7 @@
       "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
       "fassung_sha256": "4e097ebf7ba645bd206296bd0191310c99116ff3c1349011990a89a5917b5a4e",
       "text_sha256": "3281dc143bc4ae1ad889c64e5403bbf3a5e6b180aae1da525c0c86a848e2b590",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "id": "3c35128816b9d6f7bde2",
@@ -15630,7 +15630,7 @@
       "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
       "fassung_sha256": "4e097ebf7ba645bd206296bd0191310c99116ff3c1349011990a89a5917b5a4e",
       "text_sha256": "3281dc143bc4ae1ad889c64e5403bbf3a5e6b180aae1da525c0c86a848e2b590",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -15652,7 +15652,7 @@
       "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
       "fassung_sha256": "4e097ebf7ba645bd206296bd0191310c99116ff3c1349011990a89a5917b5a4e",
       "text_sha256": "3281dc143bc4ae1ad889c64e5403bbf3a5e6b180aae1da525c0c86a848e2b590",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "id": "69eb6f82485cdc186d65",
@@ -15685,7 +15685,7 @@
       "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
       "fassung_sha256": "4e097ebf7ba645bd206296bd0191310c99116ff3c1349011990a89a5917b5a4e",
       "text_sha256": "3281dc143bc4ae1ad889c64e5403bbf3a5e6b180aae1da525c0c86a848e2b590",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -15927,7 +15927,7 @@
       "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
       "fassung_sha256": "49cac905bb412a88269c10118c0e375dfea095d8f440fc3bf2b2c91d8663887e",
       "text_sha256": "6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -15960,7 +15960,7 @@
       "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
       "fassung_sha256": "49cac905bb412a88269c10118c0e375dfea095d8f440fc3bf2b2c91d8663887e",
       "text_sha256": "6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -17533,7 +17533,7 @@
       "slug": "2026-12-18-finanzielle-freiheit",
       "fassung_sha256": "12c30cf68d594858a42fa6748408e5ae9f4a39734c15db1bdfcd04fedc0d6e41",
       "text_sha256": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "praezision",
@@ -17544,7 +17544,7 @@
       "slug": "2026-12-18-finanzielle-freiheit",
       "fassung_sha256": "12c30cf68d594858a42fa6748408e5ae9f4a39734c15db1bdfcd04fedc0d6e41",
       "text_sha256": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -17555,7 +17555,7 @@
       "slug": "2026-12-18-finanzielle-freiheit",
       "fassung_sha256": "12c30cf68d594858a42fa6748408e5ae9f4a39734c15db1bdfcd04fedc0d6e41",
       "text_sha256": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "id": "cbd93fd6504f85007c4d",
@@ -17588,7 +17588,7 @@
       "slug": "2026-12-18-finanzielle-freiheit",
       "fassung_sha256": "12c30cf68d594858a42fa6748408e5ae9f4a39734c15db1bdfcd04fedc0d6e41",
       "text_sha256": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -17665,7 +17665,7 @@
       "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
       "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
       "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "id": "3798de422cd9e22924d0",
@@ -17720,7 +17720,7 @@
       "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
       "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
       "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "id": "8037077888526a1d84dd",
@@ -17764,7 +17764,7 @@
       "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
       "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
       "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "id": "b37234f9a6fba0361e3f",
@@ -17786,7 +17786,7 @@
       "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
       "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
       "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "id": "d391d5c68adb16ca27e2",
@@ -17830,7 +17830,7 @@
       "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
       "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
       "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -17885,7 +17885,7 @@
       "slug": "2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom",
       "fassung_sha256": "8f372b89164d2b9b5dcb9478fe3ebf02741ef8480ee0b332129afc4d5c3c1fe9",
       "text_sha256": "4bbbee4223f6080a47611304a7742adc35e05db0f4207571f9d22fade0f4bbc0",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -17896,7 +17896,7 @@
       "slug": "2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom",
       "fassung_sha256": "8f372b89164d2b9b5dcb9478fe3ebf02741ef8480ee0b332129afc4d5c3c1fe9",
       "text_sha256": "4bbbee4223f6080a47611304a7742adc35e05db0f4207571f9d22fade0f4bbc0",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -17907,7 +17907,7 @@
       "slug": "2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom",
       "fassung_sha256": "8f372b89164d2b9b5dcb9478fe3ebf02741ef8480ee0b332129afc4d5c3c1fe9",
       "text_sha256": "4bbbee4223f6080a47611304a7742adc35e05db0f4207571f9d22fade0f4bbc0",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "praezision",
@@ -17918,7 +17918,7 @@
       "slug": "2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom",
       "fassung_sha256": "8f372b89164d2b9b5dcb9478fe3ebf02741ef8480ee0b332129afc4d5c3c1fe9",
       "text_sha256": "4bbbee4223f6080a47611304a7742adc35e05db0f4207571f9d22fade0f4bbc0",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -17929,7 +17929,7 @@
       "slug": "2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom",
       "fassung_sha256": "8f372b89164d2b9b5dcb9478fe3ebf02741ef8480ee0b332129afc4d5c3c1fe9",
       "text_sha256": "4bbbee4223f6080a47611304a7742adc35e05db0f4207571f9d22fade0f4bbc0",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "luecke",
@@ -17983,7 +17983,7 @@
       "slug": "frugalismus",
       "fassung_sha256": "6cf992d3482578a94a852a85dfe96f5f42485b1e624205d34e9a2cf7d69cc83d",
       "text_sha256": "1bb767d66cef9d748720a76cbf67fd3f6e1f7b3208388c15590fbe98e2e19ee7",
-      "zuletzt_gesehen": "2026-12-27 14:01 UTC"
+      "zuletzt_gesehen": "2026-12-27 20:28 UTC"
     },
     {
       "typ": "praezision",
@@ -18532,9 +18532,9 @@
       "faellig": false,
       "frist": "2026-12-29",
       "geo": 83,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
     },
     {
       "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
@@ -18653,9 +18653,9 @@
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
     },
     {
       "slug": "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren",
@@ -18719,9 +18719,9 @@
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 100,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
     },
     {
       "slug": "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick",
@@ -18851,9 +18851,9 @@
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 100,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
     },
     {
       "slug": "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden",
@@ -18884,9 +18884,9 @@
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 83,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
     },
     {
       "slug": "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt",
@@ -18961,9 +18961,9 @@
       "faellig": false,
       "frist": "2027-01-04",
       "geo": 100,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
     },
     {
       "slug": "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet",
@@ -19049,9 +19049,9 @@
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
     },
     {
       "slug": "2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte",
@@ -19104,9 +19104,9 @@
       "faellig": false,
       "frist": "2027-01-06",
       "geo": 100,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
     },
     {
       "slug": "2026-10-06-markt-update-was-sich-jetzt-fuer-dich-aendert",
@@ -19364,17 +19364,6 @@
       "status": "unvollstaendig"
     },
     {
-      "slug": "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
-      "titel": "Fenster abdichten: So stoppst du Zugluft an alten Rahmen",
-      "grund": "frisch geprüft vor 28 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2026-12-29",
-      "geo": 83,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
-    },
-    {
       "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
       "titel": "Sieben Gewohnheiten: Für den Umgang mit deinem Geld",
       "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
@@ -19430,17 +19419,6 @@
       "status": "unvollstaendig"
     },
     {
-      "slug": "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
-      "titel": "Gasrechnung senken: Welche Fehler lassen sich vor",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2027-01-01",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
-    },
-    {
       "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
       "titel": "Preisgarantie Gas: So prüfst du das Schreiben",
       "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
@@ -19465,17 +19443,6 @@
     {
       "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
       "titel": "Gasrechnung lesen: Zählerstand, kWh und Abschlag einordnen",
-      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2027-01-01",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
-    },
-    {
-      "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
-      "titel": "Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung",
       "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
       "faellig": false,
       "frist": "2027-01-01",
@@ -19573,34 +19540,12 @@
       "status": "unvollstaendig"
     },
     {
-      "slug": "2026-08-10-dsl-wechselbonus-sichern",
-      "titel": "DSL-Wechselbonus sichern: So sparst du beim Internetvertrag",
-      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2027-01-03",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
-    },
-    {
       "slug": "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden",
       "titel": "Geld abheben im Ausland: Wo die Gebühren wirklich entstehen",
       "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 100,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
-    },
-    {
-      "slug": "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
-      "titel": "Campingurlaub planen: Budget für Platz und Fahrt",
-      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2027-01-03",
-      "geo": 83,
       "befund": true,
       "unvollstaendig": true,
       "status": "unvollstaendig"
@@ -19650,17 +19595,6 @@
       "status": "unvollstaendig"
     },
     {
-      "slug": "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
-      "titel": "Abos und Verträge: Der stille Posten im Haushaltsplan",
-      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
-      "faellig": false,
-      "frist": "2027-01-04",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
-    },
-    {
       "slug": "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
       "titel": "Handytarife vergleichen: Welches Angebot passt zu dir?",
       "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
@@ -19686,17 +19620,6 @@
       "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
       "titel": "Warmwasser sparen: Was kostet dich eine Dusche?",
       "grund": "frisch geprüft vor 21 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2027-01-05",
-      "geo": 100,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
-    },
-    {
-      "slug": "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt",
-      "titel": "Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler lohnt",
-      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 100,
@@ -19733,17 +19656,6 @@
       "faellig": false,
       "frist": "2027-01-05",
       "geo": 83,
-      "befund": true,
-      "unvollstaendig": true,
-      "status": "unvollstaendig"
-    },
-    {
-      "slug": "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
-      "titel": "Last Minute Urlaub: So findest du echte Reiseschnäppchen",
-      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
-      "faellig": false,
-      "frist": "2027-01-06",
-      "geo": 100,
       "befund": true,
       "unvollstaendig": true,
       "status": "unvollstaendig"
@@ -19916,6 +19828,17 @@
       "status": "vorlauf"
     },
     {
+      "slug": "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
+      "titel": "Fenster abdichten: So stoppst du Zugluft an alten Rahmen",
+      "grund": "frisch geprüft vor 28 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2026-12-29",
+      "geo": 83,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
       "slug": "2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet",
       "titel": "Treue-Falle beim DSL-Vertrag: Wann sich der Wechsel rechnet",
       "grund": "frisch geprüft vor 42 Tagen (Intervall 45 Tage)",
@@ -19971,6 +19894,17 @@
       "status": "vorlauf"
     },
     {
+      "slug": "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
+      "titel": "Gasrechnung senken: Welche Fehler lassen sich vor",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-01",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
       "slug": "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren",
       "titel": "Kostenloses Girokonto: Ein Konto ohne Gebühren finden",
       "grund": "frisch geprüft vor 40 Tagen (Intervall 45 Tage)",
@@ -19988,6 +19922,17 @@
       "faellig": false,
       "frist": "2027-01-01",
       "geo": 83,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
+      "titel": "Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung",
+      "grund": "frisch geprüft vor 25 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-01",
+      "geo": 100,
       "befund": false,
       "unvollstaendig": false,
       "status": "vorlauf"
@@ -20026,12 +19971,34 @@
       "status": "vorlauf"
     },
     {
+      "slug": "2026-08-10-dsl-wechselbonus-sichern",
+      "titel": "DSL-Wechselbonus sichern: So sparst du beim Internetvertrag",
+      "grund": "frisch geprüft vor 38 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-03",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
       "slug": "2026-10-05-die-50-30-20-regel-einfach-erklaert",
       "titel": "50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum",
       "grund": "frisch geprüft vor 83 Tagen (Intervall 90 Tage)",
       "faellig": false,
       "frist": "2027-01-03",
       "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
+      "titel": "Campingurlaub planen: Budget für Platz und Fahrt",
+      "grund": "frisch geprüft vor 23 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-03",
+      "geo": 83,
       "befund": false,
       "unvollstaendig": false,
       "status": "vorlauf"
@@ -20050,6 +20017,17 @@
     {
       "slug": "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke",
       "titel": "WLAN verbessern: So bringst du stabilen Speed in jede Ecke",
+      "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-04",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
+      "titel": "Abos und Verträge: Der stille Posten im Haushaltsplan",
       "grund": "frisch geprüft vor 37 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-04",
@@ -20103,11 +20081,33 @@
       "status": "vorlauf"
     },
     {
+      "slug": "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt",
+      "titel": "Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler lohnt",
+      "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
+      "faellig": false,
+      "frist": "2027-01-05",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
       "slug": "2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte",
       "titel": "Störung beim Internetanbieter: So sicherst du deine Rechte",
       "grund": "frisch geprüft vor 36 Tagen (Intervall 45 Tage)",
       "faellig": false,
       "frist": "2027-01-05",
+      "geo": 100,
+      "befund": false,
+      "unvollstaendig": false,
+      "status": "vorlauf"
+    },
+    {
+      "slug": "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
+      "titel": "Last Minute Urlaub: So findest du echte Reiseschnäppchen",
+      "grund": "frisch geprüft vor 20 Tagen (Intervall 30 Tage)",
+      "faellig": false,
+      "frist": "2027-01-06",
       "geo": 100,
       "befund": false,
       "unvollstaendig": false,
