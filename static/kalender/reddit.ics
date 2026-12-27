@@ -5,19 +5,4 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Reddit
 X-WR-TIMEZONE:Europe/Berlin
-BEGIN:VEVENT
-UID:reddit:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-
- fallen:nutzen:2026-12-27@franksfinanzcheck.de
-DTSTAMP:20261227T115403Z
-DTSTART:20261227T131500Z
-DTEND:20261227T133000Z
-SUMMARY:Reddit: Handy-Kosten senken: So entlarvst du teure Tarif-Falle
- n (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Reddit\nArtikel: h
- ttps://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so-e
- ntlarvst-du-teure-tarif-fallen/
-URL:https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-
- so-entlarvst-du-teure-tarif-fallen/
-STATUS:TENTATIVE
-END:VEVENT
 END:VCALENDAR
