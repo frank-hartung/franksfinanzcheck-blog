@@ -80,8 +80,18 @@ def main() -> int:
                 score = risk.get('score')
                 if not isinstance(score, int):
                     raise ValueError('Invalid SkillSpector risk score')
+                completeness = data.get('analysis_completeness', {})
+                flags = [(key, value) for key, value in completeness.items()
+                         if isinstance(value, (bool, int))]
+                gaps = completeness.get('ledger_exceptions', [])
+                gap_codes = [str(gap.get('reason', gap.get('code', 'unknown')))
+                             for gap in gaps[:12] if isinstance(gap, dict)]
+                gap_codes = [code for code in gap_codes
+                             if re.fullmatch(r'[A-Za-z0-9_-]{1,64}', code)]
                 print(f'::notice title=SkillSpector::score {score}, '
-                      f'issues {len(issues)}, rules {",".join(ids[:12])}')
+                      f'issues {len(issues)}, rules {",".join(ids[:12])}, '
+                      f'flags {str(flags[:16])[:400]}, gaps {",".join(gap_codes)}, '
+                      f'execution {data.get("execution_successful")}')
                 for issue in issues[:20]:
                     location = issue.get('location', {})
                     detail = (f'{issue.get("id")} {issue.get("severity")} '
