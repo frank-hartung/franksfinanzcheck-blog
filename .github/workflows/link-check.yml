@@ -70,6 +70,23 @@ jobs:
       - name: Python-Abhängigkeiten (für Governance-Skripte)
         run: python3 -m pip install -q --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
 
+      - name: Pillow-Lauffähigkeit (Wache muss lauffähig sein, fail-closed)
+        # ------------------------------------------------------------
+        #  WARUM DIESER SCHRITT HIER STEHT (27.12.2026)
+        #  Das Patchwerk-Wheel 13.0.1 bindet `libraqm.so.0` dynamisch –
+        #  gebaut auf einem Rechner MIT `libraqm-dev`
+        #  (pillow-patchwerk-freigabe.yml:72). Die PyPI-Wheels bringen RaQM
+        #  gebündelt mit, dieses nicht. Ohne das Systempaket stirbt jeder
+        #  Pillow-Import, und zwar als Traceback mitten in der Kette: Der
+        #  Deploy stand zwei Tage an Schritt 36 von über 40, im Check-Run
+        #  stand „exit code 1" – die Signatur für „Inhaltsbefund", obwohl
+        #  das Werkzeug nie gelaufen war.
+        #  Hier steht der Grund in Sekunden, mit Paketnamen, als Exit 2.
+        # ------------------------------------------------------------
+        run: |
+          sudo apt-get install -y -qq libraqm0
+          python3 scripts/pillow_lauffaehigkeit.py --pruefen
+
       - name: Governance-Selbsttests (alle Wachen – entdeckt, uhrfest, schreibfrei)
         # ------------------------------------------------------------
         #  WARUM hier keine Bash-Liste mehr steht
