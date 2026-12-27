@@ -79,6 +79,15 @@ def main() -> int:
                     raise ValueError('Invalid SkillSpector risk score')
                 print(f'::notice title=SkillSpector::score {score}, '
                       f'issues {len(issues)}, rules {",".join(ids[:12])}')
+                for issue in issues[:20]:
+                    location = issue.get('location', {})
+                    detail = (f'{issue.get("id")} {issue.get("severity")} '
+                              f'{location.get("file")}:{location.get("start_line")} '
+                              f'{issue.get("finding")}')
+                    # GitHub workflow commands are a control channel: escape
+                    # untrusted scanner text before emitting an annotation.
+                    detail = detail[:300].replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
+                    print(f'::notice title=SkillSpector finding::{detail}')
             if result.returncode:
                 print(f'SkillSpector returned {result.returncode}: {target}', file=sys.stderr)
                 failed = True
