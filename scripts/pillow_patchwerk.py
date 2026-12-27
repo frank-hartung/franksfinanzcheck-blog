@@ -34,7 +34,7 @@ AUFRUF
     python3 scripts/pillow_patchwerk.py --selftest
     python3 scripts/pillow_patchwerk.py --bau --outdir dist/
     python3 scripts/pillow_patchwerk.py --version-ausgabe
-    python3 scripts/pillow_patchwerk.py --pin-version "pillow==13.0.1 @ https://…"
+    python3 scripts/pillow_patchwerk.py --pin-version "pillow @ https://…/pillow-13.0.1-….whl"
 
 EXIT: 0 = grün · 1 = Befund · 2 = Störung/Werkzeugfehler (fail-closed)
 """
@@ -49,6 +49,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -140,18 +141,36 @@ def sha256_berechnen(datei: Path) -> str:
     return h.hexdigest()
 
 
+def _version_aus_wheel_url(url: str) -> str | None:
+    """Liest `x.y.z` aus dem Dateinamen eines Pillow-Wheels."""
+    dateiname = urllib.parse.unquote(urllib.parse.urlparse(url).path).rsplit("/", 1)[-1]
+    if not dateiname.endswith(".whl"):
+        return None
+    teile = dateiname[:-4].split("-")
+    if len(teile) < 5:
+        return None
+    version = teile[1]
+    return version if _version(version) is not None else None
+
+
 def pin_version_extrahieren(pin_zeile: str) -> str | None:
     """Extrahiert die Version aus einer Requirements-Zeile.
 
-    Handled beide Formen: `pillow==13.0.0` und den direkten URL-Pin
-    `pillow==13.0.1 @ https://…` (die Version steht vor `@`).
+    Neben dem normalen `pillow==13.0.0` wird der gültige PEP-508-Direkt-URL-
+    Pin `pillow @ https://…/pillow-13.0.1-….whl` gelesen. Die Version steht
+    bei Letzterem im Wheel-Dateinamen. Die für pip ungültige Mischform
+    `pillow==13.0.1 @ …` wird nicht als Pin akzeptiert.
     """
     roher = pin_zeile.split("\\")[0].strip()
-    if not roher.startswith("pillow=="):
-        return None
-    version = roher.split("==", 1)[1].strip()
-    version = version.split(" @ ", 1)[0].strip()
-    return version
+    if roher.startswith("pillow=="):
+        version = roher.split("==", 1)[1].strip()
+        if " @ " in version:
+            return None
+        return version
+    direkt = re.match(r"^pillow\s*@\s*(\S+)", roher)
+    if direkt:
+        return _version_aus_wheel_url(direkt.group(1))
+    return None
 
 
 def manifest_schreiben(outdir: Path, *, wheel: Path, sha256: str,
@@ -203,7 +222,7 @@ def pin_txt_setzen(txt_path: Path, version: str, url: str, sha256: str) -> bool:
     zeilen = text.splitlines(keepends=True)
     start = None
     for idx, zeile in enumerate(zeilen):
-        if zeile.strip().startswith("pillow=="):
+        if re.match(r"^pillow(?:\s*==|\s*@)", zeile.strip()):
             start = idx
             break
     if start is None:
@@ -216,8 +235,10 @@ def pin_txt_setzen(txt_path: Path, version: str, url: str, sha256: str) -> bool:
             ende += 1
             continue
         break
+    # PEP 508: Bei einer Direkt-URL darf keine `==<version>`-Spezifikation
+    # davor stehen. pip akzeptiert ausschließlich `pillow @ <url>`.
     neue_pin = (
-        f"pillow=={version} @ {url} \\\n"
+        f"pillow @ {url} \\\n"
         f"    --hash=sha256:{sha256}\n"
     )
     zeilen[start:ende] = [neue_pin]
@@ -462,7 +483,12 @@ def selbsttest() -> int:
                pin_version_extrahieren("pillow==13.0.0 \\\n") == "13.0.0")
         pruefe("S5 URL-Pin extrahiert",
                pin_version_extrahieren(
-                   "pillow==13.0.1 @ https://x/y.whl \\\n") == "13.0.1")
+                   "pillow @ https://x/pillow-13.0.1-cp312-cp312-linux_x86_64.whl \\\n")
+               == "13.0.1")
+        pruefe("S5b ungültige Mischform wird nicht als Pin gelesen",
+               pin_version_extrahieren(
+                   "pillow==13.0.1 @ https://x/pillow-13.0.1-cp312-cp312-linux_x86_64.whl")
+               is None)
         pruefe("S6 fremder Pin wird nicht gelesen",
                pin_version_extrahieren("pyyaml==6.0.4 \\\n") is None)
 
@@ -548,11 +574,14 @@ def selbsttest() -> int:
                    pin_in_setzen(repo / "requirements-ci.in")
                    and "pillow==13.0.1" in
                    (repo / "requirements-ci.in").read_text(encoding="utf-8"))
-            pruefe("S23 .txt-Pin setzt Version + Hash",
-                   pin_txt_setzen(repo / "requirements-ci.txt",
-                                  "13.0.1", "https://x/y.whl", sha)
-                   and "pillow==13.0.1 @ https://x/y.whl"
+            pruefe("S23 .txt-Pin setzt gültige Direkt-URL + Hash",
+                   pin_txt_setzen(
+                       repo / "requirements-ci.txt", "13.0.1",
+                       "https://x/pillow-13.0.1-cp312-cp312-linux_x86_64.whl", sha)
+                   and "pillow @ https://x/pillow-13.0.1-cp312-cp312-linux_x86_64.whl"
                    in (repo / "requirements-ci.txt").read_text(encoding="utf-8")
+                   and "pillow==13.0.1 @" not in
+                   (repo / "requirements-ci.txt").read_text(encoding="utf-8")
                    and f"--hash=sha256:{sha}"
                    in (repo / "requirements-ci.txt").read_text(encoding="utf-8"))
             pruefe("S24 Fremd-Pin bleibt in .txt unversehrt",
@@ -562,8 +591,9 @@ def selbsttest() -> int:
                    "02464da86f561f410e13b061ec37c3068a9cb557a095494157742d07b3c24a27"
                    not in (repo / "requirements-ci.txt").read_text(encoding="utf-8"))
             pruefe("S24c Kein zweiter pillow-Block entsteht",
-                   (repo / "requirements-ci.txt").read_text(encoding="utf-8")
-                   .count("pillow==") == 1)
+                   sum(zeile.startswith(("pillow==", "pillow @ "))
+                       for zeile in (repo / "requirements-ci.txt").read_text(
+                           encoding="utf-8").splitlines()) == 1)
 
             pillow_vertrag = repo / "data" / "pillow_schutz_vertrag.json"
             pillow_vertrag_setzen(pillow_vertrag, "13.0.1",

@@ -313,6 +313,31 @@ RE_REQ_NAME = re.compile(r"^(?P<name>[A-Za-z0-9][A-Za-z0-9._-]*)")
 RE_REQ_OP = re.compile(r"^\s*(?P<op>===|==|~=|>=|<=|!=|>|<)\s*(?P<ver>[^\s;#]+)")
 RE_HASH = re.compile(r"--hash=\S+")
 RE_URL = re.compile(r"^(?:[a-z][a-z0-9+.-]*://|git\+|\.{0,2}/)")
+RE_DIRECT_URL = re.compile(r"^\s*@\s*(?P<url>\S+)")
+RE_MIXED_VERSION_URL = re.compile(
+    r"^\s*(?:===|==|~=|>=|<=|!=|>|<)\s*[^\s;#]+\s+@\s+"
+)
+RE_WHEEL_VERSION = re.compile(r"^[0-9]+(?:\.[0-9]+)+(?:[A-Za-z0-9.!+_-]*)?$")
+
+
+def _version_aus_direkt_url(url: str) -> str:
+    """Liest die Version aus einem Wheel-Dateinamen einer Direkt-URL.
+
+    PEP 508 erlaubt bei einer Direkt-URL nur ``name @ URL``; eine zusätzliche
+    Version wie ``name==1.2.3 @ URL`` ist ungültig. Wheel-Dateien tragen die
+    Version jedoch im Dateinamen (``distribution-version-...whl``). Nur wenn
+    sie eindeutig lesbar ist, gilt die Anforderung als exakter Pin. Bei einer
+    URL ohne auswertbare Version bleibt sie ein Range-Befund, statt still als
+    sicher zu gelten.
+    """
+    dateiname = urllib.parse.unquote(urllib.parse.urlparse(url).path).rsplit("/", 1)[-1]
+    if not dateiname.endswith(".whl"):
+        return ""
+    teile = dateiname[:-4].split("-")
+    if len(teile) < 5:
+        return ""
+    version = teile[1]
+    return version if RE_WHEEL_VERSION.fullmatch(version) else ""
 
 
 def _fortsetzungen(roh: str) -> Iterable[Tuple[int, str]]:
@@ -336,10 +361,11 @@ def _fortsetzungen(roh: str) -> Iterable[Tuple[int, str]]:
 def parse_requirements(text: str, quelle: str = "<memory>") -> List[Anforderung]:
     """Liest eine Requirements-Datei ohne Netz und ohne pip.
 
-    Erkennt Pins (`==`), Bereiche (`>=`, `~=`, …) und ungepinnte
-    Zeilen. Kommentare, `--hash`-Blöcke, Extras und Marker werden
-    entfernt, damit nur die Version übrig bleibt, die installiert
-    würde.
+    Erkennt Pins (`==`), Bereiche (`>=`, `~=`, …), benannte Direkt-URLs
+    (`name @ URL`) und ungepinnte Zeilen. Kommentare, `--hash`-Blöcke,
+    Extras und Marker werden entfernt, damit nur die Version übrig bleibt,
+    die installiert würde. Bei Direkt-URLs wird eine eindeutige Version aus
+    dem Wheel-Dateinamen gelesen; ohne sie bleibt die Anforderung ein Range.
     """
     ergebnis: List[Anforderung] = []
     for nummer, roh in _fortsetzungen(text):
@@ -362,6 +388,18 @@ def parse_requirements(text: str, quelle: str = "<memory>") -> List[Anforderung]
         rest = re.sub(r"^\s*\[[^\]]*\]", "", rest)
         # Umgebungsmarker abschneiden: ; python_version >= "3.10"
         rest = rest.split(";", 1)[0]
+        if RE_MIXED_VERSION_URL.match(rest):
+            # `name==1.2.3 @ URL` ist keine gültige PEP-508-Anforderung.
+            # Fail-closed als Range, damit A1 eine Wiederholung der alten
+            # Patchwerk-Syntax nicht als grünen Pin durchwinkt.
+            ergebnis.append(Anforderung("pip", name, "", quelle, nummer, "range"))
+            continue
+        direct_treffer = RE_DIRECT_URL.match(rest)
+        if direct_treffer:
+            version = _version_aus_direkt_url(direct_treffer.group("url"))
+            herkunft = "pin" if version else "range"
+            ergebnis.append(Anforderung("pip", name, version, quelle, nummer, herkunft))
+            continue
         op_treffer = RE_REQ_OP.match(rest)
         if not op_treffer:
             ergebnis.append(Anforderung("pip", name, "", quelle, nummer, "range"))
@@ -1499,6 +1537,16 @@ def run_selftest() -> List[str]:
     pruefe("Parser/requests", nach_name["requests"].version == "2.34.2" and nach_name["requests"].herkunft == "pin")
     pruefe("Parser/rye", nach_name["rye"].herkunft == "range" and nach_name["rye"].version == "")
     pruefe("Parser/URL", {a.name for a in anf} == {"Pillow", "cryptography", "requests", "rye"})
+    direkt = parse_requirements(
+        "pillow @ https://example.org/pillow-13.0.1-cp312-cp312-linux_x86_64.whl\n"
+    )
+    pruefe("Parser/Direkt-URL-Pin", len(direkt) == 1
+           and direkt[0].version == "13.0.1" and direkt[0].herkunft == "pin")
+    mischform = parse_requirements(
+        "pillow==13.0.1 @ https://example.org/pillow-13.0.1-cp312-cp312-linux_x86_64.whl\n"
+    )
+    pruefe("Parser/ungültige Mischform fail-closed", len(mischform) == 1
+           and mischform[0].version == "" and mischform[0].herkunft == "range")
 
     # --- 2 · Lockfile ------------------------------------------------
     lock = json.dumps(
