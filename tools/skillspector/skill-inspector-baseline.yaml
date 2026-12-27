@@ -1,0 +1,13 @@
+# Only applied to NVIDIA's pinned skill-inspector, never to other skills.
+# Reviewed against .claude/skills/skill-inspector/SKILL.md at commit
+# c41a67a6e4a1832d0af964e4880f3f930863f602.
+version: 2
+rules:
+  - id: AE1
+    path: SKILL.md
+    message: "SKILL.md (partial)"
+    reason: "Lines 103 and 207 list files to inspect as untrusted input; they do not grant the skill permission to access arbitrary files."
+  - id: RA1
+    path: SKILL.md
+    message: "self-update"
+    reason: "Line 42 says to identify and review code outside the installed skill path; it does not instruct self-modification."
