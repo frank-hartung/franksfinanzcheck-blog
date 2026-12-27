@@ -40,7 +40,10 @@ concurrency:
 jobs:
   rendern:
     name: Cover neu rendern (Wache entscheidet)
-    runs-on: ubuntu-latest
+    # Fest auf 24.04 wie jeder andere Job im Bestand: `ubuntu-latest` wanderte
+    # unter dem Workflow weg (Verlauf: Dispatch 27.12.2026, Lauf 52141426933,
+    # scheiterte im Install-Schritt – der cp312-Pin braucht die 24.04-Umgebung).
+    runs-on: ubuntu-24.04
     timeout-minutes: 40
 
     steps:
