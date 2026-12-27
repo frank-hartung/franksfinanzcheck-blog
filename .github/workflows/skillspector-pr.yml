@@ -1,11 +1,6 @@
 name: SkillSpector · externe Skills
 on:
   pull_request:
-    paths:
-      - '.claude/skills/**'
-      - 'scripts/skillspector_pr.py'
-      - 'tools/skillspector/**'
-      - '.github/workflows/skillspector-pr.yml'
 
 permissions:
   contents: read
