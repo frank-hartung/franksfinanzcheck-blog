@@ -20794,3 +20794,32 @@ entscheidungen:
   fassung_wechsel: false
   begruendung: 'Befund ueberholt: Die beanstandete Angabe einer Inflationsrate von
     +2,6 % (Stand November 2026) steht nicht mehr im Artikel.'
+- slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_ursprung_slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_id: e6e0be7fa694284c30a3
+  befund_fassung: f5bbdb8bc1f89c02f6f32f4101e5cb389825d19741a4fe491158c23850f2dd15
+  geprueft_fassung: 0183c579b5844a3f32dedd864989ea32ad02bd4064886c3302b5ab853252257e
+  typ: praezision
+  beanstandung: Das Versprechen, die 'besten Tarife' zu finden, ist ohne Nennung der
+    Auswahlkriterien und der Marktabdeckung unpräzise; Portale zeigen systembedingt
+    nur eine Auswahl des Gesamtmarktes.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Heilung 27.12.2026: ''Die besten Tarife findest du'' durch ''Tarife
+    kannst du ... pruefen'' ersetzt - die abgeschwaachte Form existiert im Haus bereits
+    (3 Artikel) und besteht den Affiliate-Gate-Check identisch (0 Befunde).'
+- slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  befund_ursprung_slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  befund_id: 473ba166be861aa018e8
+  befund_fassung: efd4eafa4d1fb4dc49247d5a69655b465d5b9072e09783c3a26d113982b70c7c
+  geprueft_fassung: 95b8489e3514049715b0cd6f82cdac49c4481663f3d76742241e25bedbc22acb
+  typ: praezision
+  beanstandung: Die besten Tarife findest du über unseren Partner‑Vergleich.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: Gleiches Template, gleiche Korrektur: ''Die besten
+    Tarife findest du'' -> ''Tarife kannst du ... pruefen''. Gate-Check: 0 Befunde.'
