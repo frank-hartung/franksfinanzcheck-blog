@@ -158,7 +158,7 @@ Bei 2.500 € netto heißt das: 1.250 € Fixkosten, 750 € Freizeit, 500 �
 |:---|---:|
 | Drei ungenutzte Streaming-/Abo-Dienste | 27 € |
 | Girokonto ohne [Kontoführungsgebühren](../../posts/2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren/) statt 9,90 €/Monat | 9,90 € |
-| Stromanbieter wechseln (3.500 kWh, 42 → 28 ct/kWh) | 40 € |
+| Stromanbieter wechseln (3.500 kWh, 42 → 28 ct/kWh, Annahme) | 40 € |
 | DSL-Tarif wechseln (44 € → 24 €) | 20 € |
 | Kfz-Versicherung vergleichen (Haftpflicht, jährlich) | ca. 17 € |
 | Spontane Online-Bestellungen halbieren | 80 € |

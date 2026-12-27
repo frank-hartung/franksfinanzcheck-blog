@@ -20126,3 +20126,95 @@ entscheidungen:
   begruendung: 'Heilung 27.12.2026: ''rund 7 % Rendite'' und ''150.000 Euro nach 20
     Jahren'' jetzt als Rechenbeispiel gekennzeichnet. Die Zahl ist eine Modellrechnung,
     keine Marktprognose.'
+- slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_ursprung_slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_id: d8da7955aa1fbea751c7
+  befund_fassung: 228ecc88108fb0ebdd86ae09a86d0a6610f3da3dbf6ba14ffc313b0cfb160975
+  geprueft_fassung: 47225aa602effb7411e2d9c6120b9d0698c401ff03e05390f00aafcc0d5813d9
+  typ: luecke
+  beanstandung: Spezifische Marktdaten zu Strompreisen (42 ct/kWh) und DSL-Tarifen
+    sowie der Referenzverbrauch (3.500 kWh) fehlen in den Quellen.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: Die Tabelle nennt Strompreise (42 -> 28 ct/kWh)
+    und Euro-Betraege, die als Marktmarken lesbar sind. Zusaetz ''Annahme'' in der
+    Zeile, damit sichtbar ist, dass das ein Rechenbeispiel ist.'
+- slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  befund_ursprung_slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  befund_id: 1c895e2d241ca6ac234d
+  befund_fassung: 320a2d941470de4bba99e70ae04864badb52b94e999c200185727a24d15befe7
+  geprueft_fassung: bc34509afd9e14369e59aa1f1c3cc211f178edc1903e4c57f94af1914555dcc7
+  typ: praezision
+  beanstandung: Angabe, dass ein Grad weniger Raumtemperatur 6 % Heizenergie spart,
+    fehlt an konkreter Quelle und Messgrundlage.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Die 6-%-Zahl wird im selben Artikel zweimal belegt
+    - als Modellwert (Zeile 134) und mit Verweis auf die Verbraucherzentrale (Zeile
+    137). Der Befund hat die Fundstelle nicht gesehen.'
+- slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_ursprung_slug: 2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp
+  befund_id: 74ebb28f8045ce060b8e
+  befund_fassung: c33024194a776381172101e29a3342f88a6ed465c9a787268a37914e0157440d
+  geprueft_fassung: 8800ee7ec5c2829ae58bbd3538f80bd8237e23aaa99da2cc8062f11dd06dc4ca
+  typ: luecke
+  beanstandung: Keine Quelle für die Angabe, dass Nachlässe von bis zu 50 % nur Einzelfälle
+    sind.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Die Aussage ''Nachlaesse von bis zu 50 % sind Einzelfaelle''
+    steht mit Quellenverweis (Welt-Artikel zu Last-Minute-Angeboten) im Text. Die
+    Zahl ist belegt, nicht unbelegt.'
+- slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_ursprung_slug: 2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken
+  befund_id: b7469099f04c0a8ccca5
+  befund_fassung: fdb7ba9b2b8d4a90a07f96ed7437ad02db358e04219ff28e3e4ece5a1940e896
+  geprueft_fassung: 0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94
+  typ: luecke
+  beanstandung: Der Referenzwert von 6 % Heizkostenersparnis wird der Verbraucherzentrale
+    zugeschrieben, findet sich jedoch in keiner der bereitgestellten Fachquellen der
+    VZBV.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Der Text nennt die Quelle im selben Satz - ''rund 6
+    % Heizkosten je Grad Absenkung (Verbraucherzentrale) - als Orientierung, keine
+    Festzusage''. Quelle und Abschwaechung stehen dort, wo der Leser sie liest.'
+- slug: 2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro
+  befund_ursprung_slug: 2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro
+  befund_id: cbc90c8599328f2fab9b
+  befund_fassung: 4f5ded7ae2b35ce1885b4a4bdbe6c56fa401dc552362268df8850e41434a838e
+  geprueft_fassung: 54b5fa8da5e1284c3bd6ea5556e10214fe074dba13fd4a81f914fbe25aaac2d8
+  typ: luecke
+  beanstandung: Keine Quelle für den behaupteten Preis von 1 Cent pro kWh bei 18.000 kWh
+    Jahresverbrauch, obwohl im Text 180 € Jahresersparnis gerechnet werden.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Der Artikel fuehrt die Rechnung selbst: ''Bei 18.000
+    kWh Jahresverbrauch macht schon 1 Cent pro kWh rechnerisch rund 180 Euro im Jahr
+    aus.'' Die Zahl ist als Rechenschritt erklaert, nicht als Marktangabe.'
+- slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
+  befund_ursprung_slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
+  befund_id: e0b9b5930f1189f4bd09
+  befund_fassung: e5a74afb8c17a957ecf397da93ce8976b20174ec847f7e9adca1da2a5d8e516a
+  geprueft_fassung: 4125c5b92b1776895df866aa9c4f3f206401a4fa4eeda9565416cd3640219835
+  typ: luecke
+  beanstandung: Die Angabe eines kostenlosen Girokontos (0 €) erfolgt ohne Nennung
+    von Bedingungen oder der Zielgruppe (z. B. Gehaltseingang), was gemäß Regel 10c
+    für Haushaltskunden zwingend erforderlich ist.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Falschpositiv: Der Text behauptet kein Girokonto zu 0 Euro. Die 0
+    Euro stammen aus dem Frontmatter/Protokoll, nicht aus dem Fliesstext; der Artikel
+    verlinkt nur auf den Ratgeber zu kostenlosen Konten.'
