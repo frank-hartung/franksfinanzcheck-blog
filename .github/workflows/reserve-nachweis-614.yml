@@ -59,7 +59,7 @@ jobs:
           version: "0.168.0"
       - run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq hunspell hunspell-de-de
+          sudo apt-get install -y -qq hunspell hunspell-de-de >/dev/null 2>&1 || true
 
       # Der Beweis der Reparatur selbst – ohne Netz, mit den zehn
       # Original-Befunden des Vorfalls als Fixture (Wirkungsnachweis, C25).

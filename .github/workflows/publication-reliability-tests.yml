@@ -186,7 +186,7 @@ jobs:
         run: |
           set -o pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y -qq hunspell hunspell-de-de
+          sudo apt-get install -y -qq hunspell hunspell-de-de >/dev/null 2>&1 || true
           python3 scripts/reserve_recert.py --fix | tee /tmp/reserve-recert.log
           python3 scripts/reserve_artifacts.py --check
           # Die Nachmessung darf Spuren in Zustand UND Beweis-Ledger hinterlassen

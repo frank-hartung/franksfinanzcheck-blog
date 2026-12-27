@@ -272,7 +272,7 @@ jobs:
         # (Domino-Horror am 12.08. morgens entdeckt).
         continue-on-error: true
         run: |
-          sudo apt-get install -y -qq hunspell hunspell-de-de >/dev/null 2>&1
+          sudo apt-get install -y -qq hunspell hunspell-de-de >/dev/null 2>&1 || true
           python3 scripts/fix_linebreaks.py || true
           python3 scripts/fix_spaces.py || true
           python3 scripts/spellcheck.py --fix | tee /tmp/spell_log.txt

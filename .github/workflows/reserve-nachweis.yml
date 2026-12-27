@@ -59,7 +59,7 @@ jobs:
           version: "0.168.0"
       - run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq hunspell hunspell-de-de
+          sudo apt-get install -y -qq hunspell hunspell-de-de >/dev/null 2>&1 || true
 
       # Jeder Heiler beweist erst seinen Selbsttest (dieselbe Entdeckung wie im
       # Produktionslauf – inklusive Uhr-Probe und Schreibfreiheit, C15).

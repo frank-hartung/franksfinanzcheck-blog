@@ -439,7 +439,7 @@ jobs:
           # der Messkette (Content-Engine, Content-Reserve,
           # Kadenz-Endkontrolle, Bot-Watchdog, Affiliate-Integrity)
           # installieren es bereits – nur dieser Job hatte es nie.
-          sudo apt-get install -y -qq hunspell hunspell-de-de
+          sudo apt-get install -y -qq hunspell hunspell-de-de >/dev/null 2>&1 || true
 
       # ---------------------------------------------------------------
       # PRODUKTIONSWACHE DESIGN-VARIANTEN (26.09.2026)

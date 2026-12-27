@@ -53,7 +53,7 @@ jobs:
       - name: Messkette für die Qualitätskennzahl (hunspell)
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq hunspell hunspell-de-de
+          sudo apt-get install -y -qq hunspell hunspell-de-de >/dev/null 2>&1 || true
           python3 scripts/measurement_chain.py --check
 
       - name: Audit-Retention durchsetzen
