@@ -62,7 +62,7 @@ Darum geht es hier konkret: Heizkosten senken.
 
 Darum geht es hier konkret: [Heizkosten senken](../../posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/).
 
-- Die Verbraucherzentrale nennt **rund 6 % weniger Heizenergie pro Grad** als Faustwert im Modellfall.
+- Die Verbraucherzentrale nennt **rund 6 % weniger Heizenergie pro Grad** als Faustwert im Modellfall; das ist ein Modellwert.
 - Wohnräume liegen oft bei etwa **20 °C**, Schlafzimmer bei **16 bis 18 °C** sinnvoll.
 - Lüfte kurz mit ganz geöffneten Fenstern statt stundenlang auf Kipp.
 - Stelle Heizkörper frei und entlüfte sie nur bei typischen Anzeichen.

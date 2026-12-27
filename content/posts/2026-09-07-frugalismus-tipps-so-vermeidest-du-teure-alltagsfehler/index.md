@@ -202,7 +202,7 @@ Stellen wir uns eine Person vor, die ihre Gewohnheiten leicht anpasst – ohne L
 
 **Gesamtersparnis in diesem Beispiel: ca. 3.705 € pro Jahr.**
 
-Legst du diese Summe jedes Jahr mit rund **7 % Rendite** an, stehen nach 20 Jahren etwa **150.000 €** auf dem Depot. Genau deshalb sind **Frugalismus-Tipps** so wirksam: Es geht nicht um die 5 € heute, sondern um Freiheit in der Zukunft.
+Legst du diese Summe jedes Jahr mit rund **7 % Rendite** an, stehen nach 20 Jahren etwa **150.000 €** auf dem Depot; das ist ein Rechenbeispiel, keine Zusage. Genau deshalb sind **Frugalismus-Tipps** so wirksam: Es geht nicht um die 5 € heute, sondern um Freiheit in der Zukunft.
 
 ## Wie du langfristig motiviert bleibst
 

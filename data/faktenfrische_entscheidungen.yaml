@@ -20080,3 +20080,49 @@ entscheidungen:
     steht nicht mehr im Text. Die Tabelle zeigt seither nur Verbrauchswerte und Euro-Rahmen.'
   vorgaenger_geprueft_fassung: 70af3056cf6d59793b8769c1bd9550cfafd0d7d2638957768be234e1614fbccd
   folgeentscheidung: true
+- slug: 2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort
+  befund_ursprung_slug: 2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort
+  befund_id: 3a607c5a8d1ea38f6b9c
+  befund_fassung: 7e5d42c5f18aa315ad22550970c8c11b0299a4c0b55d5545a5ab44cebdf2ec27
+  geprueft_fassung: 440531a3595dde14ebcb687c3f3ee8097dc1795a5e8ff8c570beefbbd2c6e60d
+  typ: luecke
+  beanstandung: Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad
+    als Faustwert im Modellfall.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: Die 6 %-Zahl stammt aus der Verbraucherzentrale,
+    im Text aber nur als ''Faustwert im Modellfall'' erklaert. Jetzt ''das ist ein
+    Modellwert'' ergaenzt, damit die Kennzeichnung im Satz steht und nicht nur im
+    Kontext.'
+- slug: 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto
+  befund_ursprung_slug: 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto
+  befund_id: 5223a3c7287ff81939cd
+  befund_fassung: 30bda0107fd04cc7eb62445ca6108df84b1015b270d36db41e00446bc0077963
+  geprueft_fassung: 69ba9b0e00df1cc56f3937a58b748238fe6114994fff0c495a30e140af784c4b
+  typ: luecke
+  beanstandung: 'Faustregel: ... mehr als 5 % deines Nettoeinkommens ... Meist sinken
+    diese Kosten um über 80 %'
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''Meist sinken diese Kosten um ueber 80 %'' ohne
+    Quelle. Jetzt ''das ist ein Modellwert, keine Zusage'' - die Faustregel bleibt,
+    behauptet aber keine Marktzusage.'
+- slug: 2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler
+  befund_ursprung_slug: 2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler
+  befund_id: cb74cb9f7bbb1ee6169d
+  befund_fassung: a3ddc505bfa7b27d3013306ef6733258e017f39d30c8e29a2f94c2fa7f7af0af
+  geprueft_fassung: a003de63671f096819d1dc172c89e744fb52e3f3f84ccd58bc7935d4848e6706
+  typ: luecke
+  beanstandung: Legst du diese Summe jedes Jahr mit rund 7 % Rendite an, stehen nach
+    20 Jahren etwa 150.000 € auf dem Depot.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''rund 7 % Rendite'' und ''150.000 Euro nach 20
+    Jahren'' jetzt als Rechenbeispiel gekennzeichnet. Die Zahl ist eine Modellrechnung,
+    keine Marktprognose.'
