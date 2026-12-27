@@ -20304,3 +20304,62 @@ entscheidungen:
   fassung_wechsel: true
   begruendung: 'Befund ueberholt: ''Staatliche Zuschuesse senken deinen Eigenanteil
     in der Beispielrechnung'' steht nicht mehr in dieser Formulierung im Text.'
+- slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_ursprung_slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_id: e8fda8bf680cbcccf982
+  befund_fassung: 2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f
+  geprueft_fassung: 8fa1c2a89b4ee2e98a1990b5586a14267adb97f4d0f010d883fea4dbcb6496ba
+  typ: luecke
+  beanstandung: Aussage, dass im Jahr 2026 viele Zähler digital sind
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''Im Jahr 2026 sind viele Zaehler digital'' ohne
+    Quelle. Jetzt erklaert, dass der Smart-Meter-Rollout noch laeuft und die Zahl
+    eine Orientierung, keine Marktstatistik ist.'
+- slug: 2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck
+  befund_ursprung_slug: 2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck
+  befund_id: c46e3ad3642e88b45deb
+  befund_fassung: b38cd0af7bbd6639404dda89cf2723bc131b0ffac5f9c2c1531f3fc25cf4bc11
+  geprueft_fassung: d1440d72ba512f841f43ec532b7186c83f2758f819edc376f0d08e726d71b9c4
+  typ: luecke
+  beanstandung: Du hast in Deutschland drei Jahre Zeit für die Forderung.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Falschpositiv: Der Artikel nennt die Frist zweimal und erklaert sie
+    im Kontext - ''regelmaessige Verjaehrungsfrist von drei Jahren ... beginnt am
+    Ende des Jahres'' (Zeile 141). Die Kurzkurzformulierung in der Liste ist eine
+    Zusammenfassung dessen, was der Artikel ausfuehrt.'
+- slug: 2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung
+  befund_ursprung_slug: 2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung
+  befund_id: 41adc399d3c2918e4e0f
+  befund_fassung: a546aa8301f251dc66f85a009eb83a596eec4ae69fde866597da935bf03571fd
+  geprueft_fassung: f957cd9280f6c4d454005a76a91535da0be8f78fe9a5b0e0a1319dd1aeb824d5
+  typ: luecke
+  beanstandung: Die Investition lohnt sich besonders bei verwinkelten Grundrissen
+    oder Stahlbetonwänden.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Fachlich zutreffend und als Empfehlung formuliert: Mesh-Systeme lohnen
+    sich bei verwinkelten Grundrissen oder Stahlbetonwaenden. Das ist die Erklaerung
+    der Anwendung, kein Marktdatum.'
+- slug: 2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen
+  befund_ursprung_slug: 2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen
+  befund_id: a67440a0785b3016ff83
+  befund_fassung: 1bb35afa9c5c9b4800ae07c6ced07df2d3da6f8c74301aa19506b33ebb57bc25
+  geprueft_fassung: d9c3182a3eb9611c5cc0895919f7aea048597ec82349c46090ff61a981809881
+  typ: praezision
+  beanstandung: Ein Wechsel ist heute meist in wenigen Wochen erledigt.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Der Satz ist eine Orientierungshilfe (''Ein Wechsel
+    ist heute meist in wenigen Wochen erledigt'') in einem Kontext, der zum Pruefen
+    der Konto-Bedingungen raet. Er behauptet kein Marktmarken und verspricht keine
+    Frist.'
