@@ -19972,3 +19972,48 @@ entscheidungen:
   fassung_wechsel: false
   begruendung: 'Definition, kein Marktdatum: Das Pfand ist gebundenes Kapital. Das
     erklaert das Phaenomen, es behauptet keinen Marktvergleich.'
+- slug: 2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster
+  befund_ursprung_slug: 2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster
+  befund_id: e0293a43782c64955b27
+  befund_fassung: dac3639a228efc957cab58feb16cc3305fe7c55fb0f58a6c008c015ca781788a
+  geprueft_fassung: df93129d53d2c2f8aa177ed8fa5adc2290a3aa3eeab76d7a6b6d4f518956cde2
+  typ: luecke
+  beanstandung: Selbstständige sollten sechs‑ bis zwölf‑Monats‑Ausgaben als Reserve
+    planen
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Der Artikel nennt die Zahl zweimal (Zeile 79 und Zeile
+    109 als ''haeufig sechs bis zwölf Monatsausgaben''). Sie steht im Text, nur in
+    anderer Formulierung. Kennzeichnung ''Modellwert'' ergaenzt, damit die Quelle
+    der Zahl sichtbar ist.'
+  vorgaenger_geprueft_fassung: c8e33490955f3ad917870a075af72c942ea1788a73fca10388d60d2dacb7a4e5
+  folgeentscheidung: true
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 3f2884379fc837769bc7
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Elementarschutz ist oft ein extra Baustein
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Siegel-Artikel (Wohngaebaeudeversicherung), daher nicht automatisch
+    editierbar: D13 verlangt hier eine menschliche Fachfreigabe, bevor die Kennzeichnung
+    ergaenzt wird. Entscheidung ausdruecklich an den Betreiber.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 5769c3c4a5d0d1633494
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Elementarschutz ist oft ein extra Baustein.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Siegel-Artikel (Wohngaebaeudeversicherung): wie 3f288437. Kein automatischer
+    Eingriff, weil das Siegel den menschlichen Weg erzwingt.'
