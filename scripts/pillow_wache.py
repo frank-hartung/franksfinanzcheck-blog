@@ -354,12 +354,29 @@ def _version(text: str) -> tuple[int, int, int] | None:
             int(treffer.group("patch")))
 
 
+def _version_aus_url(url: str) -> str | None:
+    """Version aus dem Artefaktnamen einer Wheel-URL (`…/pillow-13.0.1-cp312-…`)."""
+    name = url.rstrip("\\").split("/")[-1]
+    treffer = re.search(r"-(\d+(?:\.\d+)+[0-9A-Za-z.]*?)-", name)
+    return treffer.group(1) if treffer else None
+
+
 def pin_lesen(root: Path = ROOT) -> str | None:
     """Der ausgelieferte Pin aus `requirements-ci.txt` (hashgesperrte Quelle).
 
-    URL-Pins (`pillow==X.Y.Z @ https://…`) tragen die Version vor dem
-    `@`; die URL ist der Herkunft, nicht der Fassung. Das Patchwerk-Wheel
-    wird so ausgeliefert (Regel A2: hash-gepinnt, aber per URL bezogen).
+    Drei Formen, aufsteigend nach Alter:
+      `pillow==X.Y.Z`                 – PyPI-Pin (Version nach `==`).
+      `pillow @ https://…/pillow-X.Y.Z-cp312-…whl`
+                                      – gültige PEP-508-Direktreferenz; die
+                                        Version steht im Artefaktnamen.
+      `pillow==X.Y.Z @ https://…`     – ALTFORM, nur noch gelesen. Sie ist
+                                        keine gültige Anforderung und lässt
+                                        `pip install --require-hashes -r …`
+                                        mit „Invalid requirement" scheitern
+                                        (gemessen 27.12.2026: jeder Job rot).
+
+    Die URL ist Herkunft, nicht Fassung; das Patchwerk-Wheel wird so
+    ausgeliefert (Regel A2: hash-gepinnt, aber per URL bezogen).
     """
     pfad = root / REQUIREMENTS_REL
     try:
@@ -367,11 +384,16 @@ def pin_lesen(root: Path = ROOT) -> str | None:
     except OSError:
         return None
     for zeile in text.splitlines():
-        if zeile.startswith("pillow=="):
-            version = zeile.split("\\")[0].strip().split("==", 1)[1].strip()
+        roh = zeile.split("\\")[0].strip()
+        if roh.startswith("pillow=="):
+            version = roh.split("==", 1)[1].strip()
             if " @ " in version:
                 version = version.split(" @ ", 1)[0].strip()
             return version
+        if roh.startswith("pillow @"):
+            version = _version_aus_url(roh.split("@", 1)[1].strip())
+            if version:
+                return version
     return None
 
 

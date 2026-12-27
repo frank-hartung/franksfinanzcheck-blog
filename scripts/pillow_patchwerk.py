@@ -34,7 +34,7 @@ AUFRUF
     python3 scripts/pillow_patchwerk.py --selftest
     python3 scripts/pillow_patchwerk.py --bau --outdir dist/
     python3 scripts/pillow_patchwerk.py --version-ausgabe
-    python3 scripts/pillow_patchwerk.py --pin-version "pillow==13.0.1 @ https://…"
+    python3 scripts/pillow_patchwerk.py --pin-version "pillow @ https://…/pillow-13.0.1-cp312-cp312-linux_x86_64.whl"
 
 EXIT: 0 = grün · 1 = Befund · 2 = Störung/Werkzeugfehler (fail-closed)
 """
@@ -143,15 +143,31 @@ def sha256_berechnen(datei: Path) -> str:
 def pin_version_extrahieren(pin_zeile: str) -> str | None:
     """Extrahiert die Version aus einer Requirements-Zeile.
 
-    Handled beide Formen: `pillow==13.0.0` und den direkten URL-Pin
-    `pillow==13.0.1 @ https://…` (die Version steht vor `@`).
+    Handled drei Formen:
+      `pillow==13.0.0`                 – PyPI-Pin (Version nach `==`)
+      `pillow @ https://…/pillow-13.0.1-cp312-…whl`
+                                       – gültiger PEP-508-URL-Pin, Version
+                                         steht im Dateinamen
+      `pillow==13.0.1 @ https://…`     – ALTFORM, wird nur noch gelesen
+                                         (siehe `pin_txt_setzen`).
+
+    WARUM DIE ALTFORM WEG IST (27.12.2026): `name==version @ url` ist keine
+    gültige Anforderung. pip bricht die GESAMTE Installation mit
+    „Invalid requirement" ab, bevor es irgendetwas lädt – ein Befehl, ein
+    Fehler, alle Jobs rot (`pip install --require-hashes -r
+    requirements-ci.txt`). Nachgestellt in Sekunden:
+    `pip install --dry-run -r <eine Zeile>` → Invalid requirement.
     """
     roher = pin_zeile.split("\\")[0].strip()
-    if not roher.startswith("pillow=="):
-        return None
-    version = roher.split("==", 1)[1].strip()
-    version = version.split(" @ ", 1)[0].strip()
-    return version
+    if roher.startswith("pillow=="):
+        version = roher.split("==", 1)[1].strip()
+        version = version.split(" @ ", 1)[0].strip()
+        return version or None
+    if roher.startswith("pillow @"):
+        # Version aus dem Artefaktnamen: pillow-13.0.1-cp312-cp312-linux_x86_64.whl
+        treffer = re.search(r"pillow-(\d+(?:\.\d+)+)", roher)
+        return treffer.group(1) if treffer else None
+    return None
 
 
 def manifest_schreiben(outdir: Path, *, wheel: Path, sha256: str,
@@ -203,7 +219,7 @@ def pin_txt_setzen(txt_path: Path, version: str, url: str, sha256: str) -> bool:
     zeilen = text.splitlines(keepends=True)
     start = None
     for idx, zeile in enumerate(zeilen):
-        if zeile.strip().startswith("pillow=="):
+        if zeile.strip().startswith(("pillow==", "pillow @")):
             start = idx
             break
     if start is None:
@@ -216,8 +232,13 @@ def pin_txt_setzen(txt_path: Path, version: str, url: str, sha256: str) -> bool:
             ende += 1
             continue
         break
+    # GÜLTIGE PEP-508-Form: `pillow @ <url>`. Die Kurzform
+    # `pillow=={version} @ <url>` ist KEINE gültige Anforderung und lässt
+    # `pip install --require-hashes -r requirements-ci.txt` mit
+    # „Invalid requirement" scheitern (gemessen 27.12.2026, Lauf #1726-Folge:
+    # 12 Workflows rot, alle am selben Schritt). Der Hash bleibt Pflicht (A2).
     neue_pin = (
-        f"pillow=={version} @ {url} \\\n"
+        f"pillow @ {url} \\\n"
         f"    --hash=sha256:{sha256}\n"
     )
     zeilen[start:ende] = [neue_pin]
@@ -460,7 +481,11 @@ def selbsttest() -> int:
         # 3. Pin-Version-Extraktion (beides Formen).
         pruefe("S4 plain Pin extrahiert",
                pin_version_extrahieren("pillow==13.0.0 \\\n") == "13.0.0")
-        pruefe("S5 URL-Pin extrahiert",
+        pruefe("S5 URL-Pin extrahiert (PEP 508)",
+               pin_version_extrahieren(
+                   "pillow @ https://x/pillow-13.0.1-cp312-cp312-linux_x86_64.whl")
+               == "13.0.1")
+        pruefe("S5b Altform `name==version @ url` bleibt lesbar",
                pin_version_extrahieren(
                    "pillow==13.0.1 @ https://x/y.whl \\\n") == "13.0.1")
         pruefe("S6 fremder Pin wird nicht gelesen",
@@ -551,7 +576,7 @@ def selbsttest() -> int:
             pruefe("S23 .txt-Pin setzt Version + Hash",
                    pin_txt_setzen(repo / "requirements-ci.txt",
                                   "13.0.1", "https://x/y.whl", sha)
-                   and "pillow==13.0.1 @ https://x/y.whl"
+                   and "pillow @ https://x/y.whl"
                    in (repo / "requirements-ci.txt").read_text(encoding="utf-8")
                    and f"--hash=sha256:{sha}"
                    in (repo / "requirements-ci.txt").read_text(encoding="utf-8"))
@@ -562,8 +587,10 @@ def selbsttest() -> int:
                    "02464da86f561f410e13b061ec37c3068a9cb557a095494157742d07b3c24a27"
                    not in (repo / "requirements-ci.txt").read_text(encoding="utf-8"))
             pruefe("S24c Kein zweiter pillow-Block entsteht",
+                   # Nach dem Setzen steht GENAU EINE pillow-Anforderung in der
+                   # Datei – in der gültigen PEP-508-Form `pillow @ <url>`.
                    (repo / "requirements-ci.txt").read_text(encoding="utf-8")
-                   .count("pillow==") == 1)
+                   .count("pillow @ ") == 1)
 
             pillow_vertrag = repo / "data" / "pillow_schutz_vertrag.json"
             pillow_vertrag_setzen(pillow_vertrag, "13.0.1",

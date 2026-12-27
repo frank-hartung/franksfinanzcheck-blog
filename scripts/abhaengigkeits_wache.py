@@ -317,6 +317,12 @@ RE_REQ_NAME = re.compile(r"^(?P<name>[A-Za-z0-9][A-Za-z0-9._-]*)")
 RE_REQ_OP = re.compile(r"^\s*(?P<op>===|==|~=|>=|<=|!=|>|<)\s*(?P<ver>[^\s;#]+)")
 RE_HASH = re.compile(r"--hash=\S+")
 RE_URL = re.compile(r"^(?:[a-z][a-z0-9+.-]*://|git\+|\.{0,2}/)")
+# Direkte Referenz nach PEP 508: `name @ <url>`. Das ist die EINZIGE gültige
+# Form einer URL-Anforderung (`name==1.2 @ url` ist „Invalid requirement" und
+# lässt pip die ganze Datei verwerfen – gemessen 27.12.2026). Die Version steckt
+# im Artefaktnamen, nicht in einem Operator.
+RE_DIREKT = re.compile(r"^(?P<name>[A-Za-z0-9][A-Za-z0-9._-]*)\s*@\s*(?P<url>\S+)\s*$")
+RE_ARTEFAKT_VERSION = re.compile(r"-(?P<ver>\d+(?:\.\d+)+[0-9A-Za-z.]*?)-")
 
 
 def _fortsetzungen(roh: str) -> Iterable[Tuple[int, str]]:
@@ -337,6 +343,17 @@ def _fortsetzungen(roh: str) -> Iterable[Tuple[int, str]]:
         yield startzeile, puffer
 
 
+def _version_aus_artefakt(url: str) -> str:
+    """Liest die Version aus dem Dateinamen einer Wheel-/Sdist-URL.
+
+    `…/pillow-13.0.1-cp312-cp312-linux_x86_64.whl` → `13.0.1`.
+    Nichts erkennbar → leerer String (Aufrufer meldet das als Befund).
+    """
+    name = urllib.parse.urlparse(url).path.rsplit("/", 1)[-1]
+    treffer = RE_ARTEFAKT_VERSION.search(name)
+    return treffer.group("ver") if treffer else ""
+
+
 def parse_requirements(text: str, quelle: str = "<memory>") -> List[Anforderung]:
     """Liest eine Requirements-Datei ohne Netz und ohne pip.
 
@@ -354,8 +371,26 @@ def parse_requirements(text: str, quelle: str = "<memory>") -> List[Anforderung]
         if zeile.startswith("-"):
             # -r/-c/--index-url/--extra-index-url: keine Version, keine Aussage.
             continue
+        direkt = RE_DIREKT.match(zeile)
+        if direkt:
+            # Direkte URL-Abhängigkeit (PEP 508). Die Version steht im
+            # Artefaktnamen (z. B. `…/pillow-13.0.1-cp312-cp312-linux_x86_64.whl`).
+            # Ist sie dort nicht ablesbar, bleibt die Zeile eine Bereichsangabe
+            # und A1 meldet sie zu Recht – ein URL-Pin ohne Version ist keine
+            # Aussage über das, was ausgeliefert wird.
+            version = _version_aus_artefakt(direkt.group("url"))
+            if version:
+                ergebnis.append(
+                    Anforderung("pip", direkt.group("name"), version, quelle, nummer, "pin")
+                )
+            else:
+                ergebnis.append(
+                    Anforderung("pip", direkt.group("name"), "", quelle, nummer, "range")
+                )
+            continue
         if RE_URL.match(zeile):
-            # Direkte URL-Abhängigkeit (Agent Reach): Version steckt im Pfad.
+            # Nackte URL ohne Paketnamen (Agent Reach u. ä.): keine Version,
+            # keine Aussage.
             continue
         name_treffer = RE_REQ_NAME.match(zeile)
         if not name_treffer:
