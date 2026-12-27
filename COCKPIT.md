@@ -1,6 +1,6 @@
 # 🚦 COCKPIT – franksfinanzcheck.de
 
-**Stand:** 2026-12-25 23:52 UTC · generiert von `scripts/cockpit.py`
+**Stand:** 2026-12-27 23:41 UTC · generiert von `scripts/cockpit.py`
 
 > Eine Seite statt 70+ Status-Dateien. Jeder Bereich bekommt eine Ampel und einen Satz Begründung. Wer tiefer graben will, findet die Quelle unter jedem Bereich – diese Datei archiviert nichts, sie verweist nur.
 
@@ -12,9 +12,9 @@
 | SEO & Technik | 🟢 | in Ordnung |
 | Affiliate & Umsatz | 🟢 | in Ordnung (2 Kennzahl(en) noch ohne Datenlage) |
 | Secrets & Zugänge | 🔴 | 1 Zugang/Zugänge abgelehnt: PINTEREST_ACCESS_TOKEN – Re-Auth nötig |
-| Social-Automation | 🟢 | 1/10 Kanäle live (Mastodon) |
+| Social-Automation | 🟡 | 1/10 Kanäle live (Mastodon) |
 | Newsletter | 🔴 | noch kein echter Listenversand protokolliert (nur Tests/Bestätigungen) |
-| Sitzungen & Key Results | 🟢 | letzte Sitzung 2026-12-21 (vor 4 Tag(e)) · 1 Sitzung(en) in 30 Tagen: 2 PRs geprüft, 4 Meldungen geschlossen, 2 Heilungen, 1 offene Restpunkt(e) |
+| Sitzungen & Key Results | 🟢 | letzte Sitzung 2026-12-21 (vor 6 Tag(e)) · 1 Sitzung(en) in 30 Tagen: 2 PRs geprüft, 4 Meldungen geschlossen, 2 Heilungen, 1 offene Restpunkt(e) |
 
 ---
 
@@ -45,21 +45,21 @@ Quellen: `data/governance_status.json`, `AFFILIATE-INTEGRITY-REPORT.md`, `AFFILI
 
 Quellen: `data/governance_status.json`, `data/secrets_state.json`, `docs/PINTEREST-TOKEN-RUNBOOK.md`
 
-### Social-Automation — 🟢 GRÜN
+### Social-Automation — 🟡 GELB
 - 1/10 Kanäle live (Mastodon)
 - 9 im Standby ohne Zugangsdaten (Bluesky, LinkedIn, X (Twitter), Threads, Facebook (Seite), Instagram, Pinterest, Telegram (Kanal), Reddit) – docs/RUNBUCH-SOCIAL-SECRETS.md
-- letzter erfolgreicher Post vor 0.2 Tag(en)
+- letzter erfolgreicher Post vor 2.2 Tag(en)
 
 Quellen: `data/social/state.yaml`, `data/social/channels.yaml`, `SOCIAL-PERF-REPORT.md`, `docs/RUNBUCH-SOCIAL-SECRETS.md`
 
 ### Newsletter — 🔴 ROT
 - noch kein echter Listenversand protokolliert (nur Tests/Bestätigungen)
-- 5 Artikel in der Warteschlange, ältester 54 Tag(e) alt
+- 5 Artikel in der Warteschlange, ältester 56 Tag(e) alt
 
 Quellen: `data/newsletter_journal.jsonl`, `data/newsletter_state.json`, `data/newsletter_kadenz.json`
 
 ### Sitzungen & Key Results — 🟢 GRÜN
-- letzte Sitzung 2026-12-21 (vor 4 Tag(e)) · 1 Sitzung(en) in 30 Tagen: 2 PRs geprüft, 4 Meldungen geschlossen, 2 Heilungen, 1 offene Restpunkt(e)
+- letzte Sitzung 2026-12-21 (vor 6 Tag(e)) · 1 Sitzung(en) in 30 Tagen: 2 PRs geprüft, 4 Meldungen geschlossen, 2 Heilungen, 1 offene Restpunkt(e)
 - letzter Eintrag: CI-Reparatur, Ponytail-Zuordnung und Restpunkt-Schluss
 - Laufzeiten: #1645 (gate 14.9 min); #1660 (gate 9.4 min, regression 41.8 min)
 - 1 offene Restpunkt(e): pull_request_target-Policy für Public-Repos erlauben (Operator, Web-UI unter Settings → Actions) – bis dahin liefert der tägliche Nachlauf (04:40 UTC)
