@@ -39,7 +39,12 @@ on:
 
 permissions:
   contents: write        # Release-Asset-Upload + Commit/Push der Branch
-  pull_requests: write   # PR anlegen (gh pr create) – contents:write allein reicht nicht
+  # GitHub kennt nur `pull-requests` (mit Bindestrich). Mit Unterstrich ist
+  # die ganze Workflow-Datei ungültig – genau das hat diesen Workflow auf
+  # JEDEM Push scheitern lassen ("failed to parse workflow: Unexpected value
+  # 'pull_requests'") und den Bau eines selbstständigen Wheels unmöglich
+  # gemacht (#1753).
+  pull-requests: write   # PR anlegen (gh pr create) – contents:write allein reicht nicht
 
 concurrency:
   group: pillow-patchwerk
