@@ -76,10 +76,15 @@ FIX_COMMITS = (
 # die minimale, eindeutige Freigabe-Version, die den Alert schließt.
 BUILD_VERSION = "13.0.1"
 
-# Zielplattform der Bündelung (auditwheel). `manylinux_2_28_x86_64` deckt
-# ubuntu-24.04 (glibc 2.39) ab und ist genau die Klasse, in der das Repo
-# seine Läufe fährt – kein `linux_x86_64`, das jede Umgebung aussperrt.
-PLATTFORM = "manylinux_2_28_x86_64"
+# Zielplattform der Bündelung (auditwheel). NICHT geraten: `auditwheel show`
+# nennt die höchste Plattform, die die gebündelten Bibliotheken hergeben
+# („consistent with the following platform tag: manylinux_2_39_x86_64") – die
+# wird verwendet. Ein fest verdrahtetes `manylinux_2_28` würde auf
+# ubuntu-24.04 (glibc 2.39) scheitern, weil die Bibliotheken Symbole aus einer
+# neueren glibc ziehen; ein festes `manylinux_2_39` würde auf älteren Runnern
+# zu streng sein. Der Rückfall unten greift nur, wenn auditwheel keine
+# Empfehlung liefert.
+PLATTFORM_FALLBACK = "manylinux_2_39_x86_64"
 RELEASE_TAG = "pillow-13.0.1"
 MANIFEST_NAME = "pillow_patchwerk_manifest.json"
 
@@ -370,6 +375,17 @@ def poc_verifiziert(ergebnis: dict) -> bool:
 # --------------------------------------------------------------------------- #
 #  Der Bau (für die CI – benötigt C-Compiler + Grafik-Dev-Bibliotheken)
 # --------------------------------------------------------------------------- #
+def plattform_aus_ausgabe(ausgabe: str) -> str | None:
+    """Die von `auditwheel show` empfohlene Zielplattform lesen.
+
+    auditwheel schreibt: „… is consistent with the following platform tag:
+    manylinux_2_39_x86_64". Diese Zeile ist die einzige verlässliche Quelle –
+    sie berücksichtigt die tatsächlich gebündelten Symbole.
+    """
+    treffer = re.search(r"platform tag:\s*(manylinux\w+)", ausgabe or "")
+    return treffer.group(1) if treffer else None
+
+
 def hat_buendelung(wheel: Path) -> bool:
     """Liegen die Shared Libraries IM Wheel? (`<name>.libs/*.so*`)
 
@@ -416,8 +432,16 @@ def reparieren(wheel: Path, outdir: Path, *, timeout: float = 900.0) -> Path:
         [sys.executable, "-m", "pip", "install", "--quiet", "auditwheel"],
         check=True, capture_output=True, text=True, timeout=timeout,
     )
+    # 1. Welche Plattform geben die Bibliotheken her? (gemessen, nicht geraten)
+    vorab = subprocess.run(  # noqa: S603
+        [sys.executable, "-m", "auditwheel", "show", str(wheel)],
+        check=True, capture_output=True, text=True, timeout=timeout,
+    )
+    plattform = plattform_aus_ausgabe(
+        (vorab.stdout or "") + (vorab.stderr or "")) or PLATTFORM_FALLBACK
+    # 2. Bündeln.
     subprocess.run(  # noqa: S603
-        [sys.executable, "-m", "auditwheel", "repair", "--plat", PLATTFORM,
+        [sys.executable, "-m", "auditwheel", "repair", "--plat", plattform,
          str(wheel), "-w", str(ziel)],
         check=True, capture_output=True, text=True, timeout=timeout,
     )
@@ -436,10 +460,10 @@ def reparieren(wheel: Path, outdir: Path, *, timeout: float = 900.0) -> Path:
         check=True, capture_output=True, text=True, timeout=timeout,
     )
     ausgabe = (pruefung.stdout or "") + (pruefung.stderr or "")
-    if PLATTFORM not in ausgabe:
+    if plattform not in ausgabe:
         raise RuntimeError(
             "auditwheel show bestätigt die Plattform nicht: "
-            f"{PLATTFORM} fehlt in der Ausgabe – {ausgabe.strip()[-300:]}")
+            f"{plattform} fehlt in der Ausgabe – {ausgabe.strip()[-300:]}")
     return repariert
 
 
@@ -747,6 +771,14 @@ def selbsttest() -> int:
             kaputt.write_bytes(b"kein zip")
             pruefe("S34 unlesbares Wheel ist kein Nachweis",
                    hat_buendelung(kaputt) is False)
+            # S35/S36: Die Plattform wird aus auditwheel gelesen, nicht geraten.
+            probe = ("pillow-13.0.1-cp312-cp312-linux_x86_64.whl is consistent "
+                     "with the following platform tag: manylinux_2_39_x86_64.")
+            pruefe("S35 auditwheel-Empfehlung wird gelesen",
+                   plattform_aus_ausgabe(probe) == "manylinux_2_39_x86_64",
+                   str(plattform_aus_ausgabe(probe)))
+            pruefe("S36 Ausgabe ohne Empfehlung ergibt None",
+                   plattform_aus_ausgabe("irgendwas anderes") is None)
     except Exception as exc:  # noqa: BLE001
         fehler.append(f"Werkzeugfehler: {exc.__class__.__name__}: {exc}")
 
