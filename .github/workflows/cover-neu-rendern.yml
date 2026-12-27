@@ -50,9 +50,14 @@ jobs:
           fetch-depth: 0
 
       - name: Python-Abhängigkeiten (hashgesperrt)
+        # Reihenfolge wie im Deploy (dort bewährt, Lauf 52139816357 Schritt 5):
+        # erst der schlichte Aufruf, dann der PEP-668-Aufruf. Umgekehrt
+        # scheitert es – ein `--break-system-packages`, das die Umgebung nicht
+        # braucht, verdeckt den echten Lauf.
         run: |
-          python3 -m pip install -q --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null \
-            || python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+          python3 -m pip --version
+          python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null \
+            || python3 -m pip install -q --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       - name: Pillow-Lauffähigkeit (der Renderer muss laden, sonst kein Rendern)
         # Das Patchwerk-Wheel bindet `libraqm.so.0` dynamisch – die Bibliothek
