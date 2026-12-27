@@ -25,15 +25,10 @@ pin_title: "Girocard, Debitkarte oder Maestro: Welche Karte passt?"
 pin_description: "*Werbung | Girocard, Debitkarte und Kreditkarte unterscheiden sich bei Akzeptanz und Abrechnung. Prüfe die Logos deiner Karte, besonders vor einer Reise. Nimm vor einer Mietwagenbuchung nicht allein das Logo auf der Karte als Beleg. Prüfe in den Abholbedingungen, welche Kartenart die Station für die Kaution akzeptiert."
 quellen:
   - id: "Q1"
-    titel: "Referenzseite verbraucherzentrale.de"
-    url: "https://www.verbraucherzentrale.de/aktuelle-meldungen"
-    herausgeber: "Verbraucherzentrale"
-  - id: "Q2"
-    titel: "Update Wirtschaft vom 02.10.2026"
-    url: "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1659176.html"
+    titel: "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht"
+    url: "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html"
     herausgeber: "tagesschau"
-    datum: "2026-10-02"
-faktencheck: 2026-11-11
+faktencheck: 2026-12-27
 kurzantwort: "Viele Banken stellen ihre Standardkarten auf kostenlose Debit-Visas oder Mastercards um. Für die herkömmliche Girocard werden oft Gebühren von etwa 0,99 Euro monatlich erhoben. Da die Maestro-Funktion seit Juli 2023 schrittweise eingestellt wird, sollten Kunden prüfen, ob ihre Karte bereits auf den neuen Debit-Standard aktualisiert wurde."
 ---
 

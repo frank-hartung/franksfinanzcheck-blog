@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom",
   "titel": "Smart Home: Diese Geräte sparen wirklich Strom",
-  "erzeugt": "2026-12-26 11:15 UTC",
+  "erzeugt": "2026-12-27 11:25 UTC",
   "faellig": {
     "faellig": true,
     "prio": 0,
@@ -71,9 +71,40 @@
       "zitierbar": true
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "bei einem durchschnittlichen Strompreis von etwa 30 Cent pro kWh (allgemeine Faustregel für Haushaltsstrom)",
+      "stelle": "Bei einem durchschnittlichen Strompreis von etwa 30 Cent pro kWh (allgemeine Faustregel für Haushaltsstrom) spart das rund 13 € im Jahr.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Kosten für eine smarte Steckdose liegen meist im niedrigen zweistelligen Euro‑Bereich.",
+      "stelle": "Die Kosten für eine smarte Steckdose liegen meist im niedrigen zweistelligen Euro‑Bereich.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Heizung ist im Winter der größte Strom‑ und Gasverbraucher.",
+      "stelle": "Die Heizung ist im Winter der größte Strom‑ und Gasverbraucher.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Ein Energiemonitor, der zwischen Zähler und Hausanschluss geschaltet wird, liefert Echtzeit‑Daten.",
+      "stelle": "Ein Energiemonitor, der zwischen Zähler und Hausanschluss geschaltet wird, liefert Echtzeit‑Daten.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    },
+    {
+      "typ": "praezision",
+      "text": "Durch einen Bewegungsmelder reduziert sich der Verbrauch auf das notwendige Minimum.",
+      "stelle": "Durch einen Bewegungsmelder reduziert sich der Verbrauch auf das notwendige Minimum.",
+      "beleg": ""
+    }
+  ],
   "fehler": [],
   "fassung_sha256": "8f372b89164d2b9b5dcb9478fe3ebf02741ef8480ee0b332129afc4d5c3c1fe9",
   "text_sha256": "4bbbee4223f6080a47611304a7742adc35e05db0f4207571f9d22fade0f4bbc0",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
 }

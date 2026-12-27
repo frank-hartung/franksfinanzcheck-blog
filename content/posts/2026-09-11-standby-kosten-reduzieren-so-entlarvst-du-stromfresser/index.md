@@ -39,27 +39,8 @@ quellen:
     url: "https://www.umweltbundesamt.de/themen/klima-energie/energiesparen/leerlaufverluste"
     herausgeber: "Umweltbundesamt"
     datum: "2015-09-30"
-faktencheck: 2026-11-10
+faktencheck: 2026-12-27
 ---
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 [Standby Kosten](../../posts/2026-11-20-standby-kosten-senken-die-fiesesten-stromfresser-im-check/) Im Check: Ein Gerät mit zwei Watt Bereitschaftsleistung fällt auf einer einzelnen Rechnung kaum auf; das ist ein Modellwert. Laufen im Modell zehn solcher Geräte rund um die Uhr, ergeben 20 Watt × 8.760 Stunden rund 175 kWh im Jahr. Bei angenommenen 37 Cent pro kWh sind das knapp 65 €.
 

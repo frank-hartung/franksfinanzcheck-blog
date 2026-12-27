@@ -1,11 +1,11 @@
 # Faktenfrische: Standby-Kosten: Was ein Stromfresser wirklich kostet
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-26 11:15 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-27 11:25 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Standby Kosten, Stromfresser entlarven, Geräte abschalten sparen, Dauerverbraucher, Standby Kosten reduzieren, reduzieren, Standby-Verbrauch messen, Standby Verbrauch messen, Strompreis, Gaspreis, Energie, Heizkosten
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
@@ -36,9 +36,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Keine Angabe zum regulatorischen Rahmen für Stromversorgung und Grundversorgung
 
 ## Offene GEO-Punkte
 

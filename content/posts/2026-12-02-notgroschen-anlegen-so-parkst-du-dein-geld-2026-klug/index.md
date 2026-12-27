@@ -33,7 +33,24 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 03394e947c9f63c6ce0b6c1f965f41bae9a4304f05b21dda035fda7f5533eb15
     geprueft_am: 2026-12-02
-faktencheck: 2026-12-25
+faktencheck: 2026-12-27
+quellen:
+  - id: "Q1"
+    titel: "Announcement of the basic rate of interest as of 1 January 2027: adjustment to 2.02 %"
+    url: "https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q2"
+    titel: "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q3"
+    titel: "EZB aktualisiert makroprudenzielle Strategie für den Bankensektor und legt Fokus auf Aufbau freigebbarer Kapitalpuffer"
+    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140"
+    herausgeber: "Deutsche Bundesbank"
+  - id: "Q4"
+    titel: "Referenzseite bundesbank.de"
+    url: "https://www.bundesbank.de/de/presse/pressenotizen"
+    herausgeber: "Deutsche Bundesbank"
 ---
 
 Die [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt am Samstagabend ihren Geist auf. Am Montagmorgen springt das Auto nicht an. Solche Momente sind Stress pur. Noch schlimmer wird es, wenn das Konto leer ist.

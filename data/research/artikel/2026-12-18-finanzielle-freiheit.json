@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-18-finanzielle-freiheit",
   "titel": "Notgroschen aufbauen schritt für schritt: Sparplan",
-  "erzeugt": "2026-12-26 11:15 UTC",
+  "erzeugt": "2026-12-27 11:25 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -9,20 +9,18 @@
     "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
     "alter_tage": 1,
     "intervall": 45,
-    "frist": "2027-02-08",
+    "frist": "2027-02-09",
     "restlaufzeit": 44
   },
   "geo": {
-    "punkte": 5,
+    "punkte": 6,
     "maximum": 6,
-    "prozent": 83,
-    "offen": [
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)"
-    ],
+    "prozent": 100,
+    "offen": [],
     "treffer": {
       "kurzantwort": true,
       "faq": true,
-      "quellen": false,
+      "quellen": true,
       "zahlen": true,
       "tabelle": true,
       "faktencheck": true
@@ -30,12 +28,12 @@
   },
   "treffer": [
     {
-      "titel": "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %",
-      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+      "titel": "Announcement of the basic rate of interest as of 1 January 2027: adjustment to 2.02 %",
+      "url": "https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712",
       "datum": "Tue, 22 Dec 2026",
       "quelle": "Deutsche Bundesbank – Pressenotizen",
       "kanal": "rss",
-      "auszug": "Die Deutsche Bundesbank berechnet nach den gesetzlichen Vorgaben den Basiszinssatz und veröffentlicht seinen aktuellen Stand im Bundesanzeiger.",
+      "auszug": "The Deutsche Bundesbank calculates the basic rate of interest pursuant to Section 247(1) of the German Civil Code (Bürgerliches Gesetzbuch) and publishes its current level in the Federal Gazette (Bundesanzeiger) pursuant to Section 247(2) of the German Civil Code.",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Deutsche Bundesbank",
@@ -43,12 +41,12 @@
       "zitierbar": true
     },
     {
-      "titel": "Announcement of the basic rate of interest as of 1 January 2027: adjustment to 2.02 %",
-      "url": "https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712",
+      "titel": "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %",
+      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
       "datum": "Tue, 22 Dec 2026",
       "quelle": "Deutsche Bundesbank – Pressenotizen",
       "kanal": "rss",
-      "auszug": "The Deutsche Bundesbank calculates the basic rate of interest pursuant to Section 247(1) of the German Civil Code (Bürgerliches Gesetzbuch) and publishes its current level in the Federal Gazette (Bundesanzeiger) pursuant to Section 247(2) of the German Civil Code.",
+      "auszug": "Die Deutsche Bundesbank berechnet nach den gesetzlichen Vorgaben den Basiszinssatz und veröffentlicht seinen aktuellen Stand im Bundesanzeiger.",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Deutsche Bundesbank",
@@ -95,12 +93,12 @@
       "zitierbar": false
     },
     {
-      "titel": "The Bundesbank’s Forecast for Germany: German economy in an upswing | Government spending is supporting economic activity – inflation remains elevated",
-      "url": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410",
+      "titel": "Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung | Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht",
+      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
       "datum": "Fri, 18 Dec 2026",
       "quelle": "Deutsche Bundesbank – Pressenotizen",
       "kanal": "rss",
-      "auszug": "In its current Forecast for Germany, the Deutsche Bundesbank is expecting a sustained upswing. Economic activity was stronger than expected in the June forecast,” Bundesbank President Joachim Nagel explained. In the coming years, the upswing will be driven by higher government spending, rising exports and a gradual recovery in private domestic demand. Inflation remains elevated.",
+      "auszug": "Die Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung. Die Konjunktur zeigte sich stärker als in der Juni-Prognose erwartet, erklärte Bundesbankpräsident Joachim Nagel. Der Aufschwung wird in den kommenden Jahren von drei Triebkräften getragen: Höhere Staatsausgaben, steigende Exporte sowie eine sich nach und nach erholende private Binnennachfrage. E",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Deutsche Bundesbank",
@@ -108,9 +106,34 @@
       "zitierbar": false
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "praezision",
+      "text": "Behauptung, dass Automatisierung ein wichtiger Hebel für langfristigen Erfolg ist, ohne Mechanismus oder Grenzen zu nennen.",
+      "stelle": "Automatisierung ist ein wichtiger Hebel für deinen langfristigen Erfolg.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
+    },
+    {
+      "typ": "praezision",
+      "text": "Superlativ „bester Ort“ für Tagesgeldkonto ohne messbare Daten oder Vergleichsgrundlage.",
+      "stelle": "Ein Tagesgeldkonto ist der beste Ort; das ist ein Modellwert.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
+    },
+    {
+      "typ": "luecke",
+      "text": "Prozentangabe von zehn % Sparquote fehlt jede Quelle oder Modellkennzeichnung.",
+      "stelle": "Faustregel: Spare mindestens zehn Prozent deines Nettoeinkommens, bis dein Notfall-Polster die gewünschte Höhe erreicht hat.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
+    },
+    {
+      "typ": "luecke",
+      "text": "Prognose zu attraktiven Bankkonditionen 2026 ohne belegbare Daten oder Quelle.",
+      "stelle": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
+    }
+  ],
   "fehler": [],
-  "fassung_sha256": "5792b7c1f026d1d1d015b5d3ff22b6a0893b71f872d477967eec76a6bd3a1791",
+  "fassung_sha256": "12c30cf68d594858a42fa6748408e5ae9f4a39734c15db1bdfcd04fedc0d6e41",
   "text_sha256": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

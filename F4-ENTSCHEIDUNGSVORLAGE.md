@@ -4,12 +4,12 @@
 Scorecard blockiert, bis der Herausgeber die heutigen Fassungen bestätigt.
 Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
-**Bezugsstand: 2026-12-26** – der Stand der Befundakte (`erzeugt` aus `data/faktenfrische_befunde_state.json`), nicht die Wanduhr. So ist die Vorlage reproduzierbar und `--check` uhrfest.
+**Bezugsstand: 2026-12-27** – der Stand der Befundakte (`erzeugt` aus `data/faktenfrische_befunde_state.json`), nicht die Wanduhr. So ist die Vorlage reproduzierbar und `--check` uhrfest.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**189 offene Live-Befunde auf 55 Artikeln.** Für **56** gibt es frühere Entscheidungen zu diesem Befund;
-die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **133** Befunde haben keine frühere aktive Entscheidung.
+**192 offene Live-Befunde auf 56 Artikeln.** Für **56** gibt es frühere Entscheidungen zu diesem Befund;
+die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **136** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
 `data/faktenfrische_entscheidungen.yaml`, dem Scorecard-Siegel und den heutigen Artikeln.
@@ -75,6 +75,7 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `0e4522466b6a0b102d0b` · `2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag` · Preissteigerung bei Nahrungsmitteln von +0,4 % im Oktober 2026 wird angegeben, ohne Nachweis.
 - `1c895e2d241ca6ac234d` · `2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag` · Angabe, dass ein Grad weniger Raumtemperatur 6 % Heizenergie spart, fehlt an konkreter Quelle und Messgrundlage.
 - `c7d46c64c5611d2f0194` · `2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag` · Behauptung, dass ein Fixkosten‑Check bei CHECK24 „oft mehr als zehn kleine Verbote“ einspart, ist nicht quantifiziert und nicht belegt.
+- `e6e6a44d490c2049d063` · `2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser` · Keine Angabe zum regulatorischen Rahmen für Stromversorgung und Grundversorgung
 - `7da9383cbc6a45e1a3ac` · `2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug` · Der Modellwert für Lebensmittel (320 €) wird nicht mit der aktuellen Preissteigerung von +0,4 % abgeglichen, um die Validität der Kalkulationsbasis zu stützen.
 - `da7852bcca291061c39b` · `2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug` · Die Modellrechnung für Fixkosten berücksichtigt nicht die spezifische Teuerung bei Energie (+12,7 %), was bei der Kalkulation von Strom und Gas zu einer Unterdeckung führen kann.
 - `cbc90c8599328f2fab9b` · `2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro` · Keine Quelle für den behaupteten Preis von 1 Cent pro kWh bei 18.000 kWh Jahresverbrauch, obwohl im Text 180 € Jahresersparnis gerechnet werden.
@@ -140,6 +141,8 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `acd71d4f2e2163452daf` · `2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee` · Ein Wechsel des Stromanbieters kann die Kosten für den Betrieb aller elektrischen Geräte im Haushalt senken.
 - `fd3df8b187aeca1ce8fb` · `2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee` · Kalk wirkt wie eine Isolierung auf den Heizelementen; die Maschine braucht bis zu 30 % mehr Energie.
 - `b24ebdeb8258bdf8a3b1` · `2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom` · ... spart in der Beispielrechnung bis zu 50 € pro Jahr.
+- `0638c007733af18c3728` · `2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung` · Ein Mesh-System ersetzt einzelne Funklöcher durch ein intelligentes Netz aus mehreren Knotenpunkten.
+- `41adc399d3c2918e4e0f` · `2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung` · Die Investition lohnt sich besonders bei verwinkelten Grundrissen oder Stahlbetonwänden.
 - `132f115281c0b3eeec27` · `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` · Der Hinweis, man habe meist nur zwei Wochen Zeit für die Kündigung, fehlt eine Quellenangabe.
 - `3089c1619ee4735513b4` · `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` · Der Artikel behauptet, ein Wechsel sei technisch sicher und ohne Unterbrechung der Versorgung möglich, liefert aber keinen Nachweis dafür.
 - `bbe384d44dcda4d6e7ee` · `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` · Es wird angegeben, dass viele Versorger den Preis nach dem ersten Jahr anheben, ohne dafür eine Quelle zu nennen.
@@ -1136,12 +1139,13 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser`
 
-- Offene Live-Befunde: **2**
+- Offene Live-Befunde: **3**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `9d67a5e6bd11212c7c1e` | praezision | 2026-11-11 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Aussage, dass bestimmte Gerätegruppen (TV‑Ecke, Homeoffice, alte Audio‑Technik) zuerst zu senken „lohnt“, wird oh… |
 | `a7f69a854430d62a4a3e` | luecke | 2026-11-11 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Empfehlung, dass ein günstigerer Arbeitspreis der zweite wichtigste Hebel sei, fehlt jede Quelle oder regulatoris… |
+| `e6e6a44d490c2049d063` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Keine Angabe zum regulatorischen Rahmen für Stromversorgung und Grundversorgung |
 
 ### `9d67a5e6bd11212c7c1e`
 
@@ -1160,6 +1164,14 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Frühere Entscheidung (2026-11-11):** Frank Hartung (Herausgeber-Auftrag über Arena-Session, 11.11.2026)
 
 > Beanstandet war eine Empfehlung, keine Tatsachenbehauptung: „Ein günstigerer Arbeitspreis ist der zweite: [Stromanbieter vergleichen & wechseln]“. Ein Beleg ist dafür nicht zu führen; die Passage bleibt Handlungsempfehlung ohne Zahlenanspruch. Befund abgelehnt.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `e6e6a44d490c2049d063`
+
+**Befund:** Keine Angabe zum regulatorischen Rahmen für Stromversorgung und Grundversorgung
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
 
 Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
@@ -2270,6 +2282,31 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 - Heute in Zeile 13: 50 € – gekennzeichnet („beispielrechnung“)
 
+## `2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung`
+
+- Offene Live-Befunde: **2**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `0638c007733af18c3728` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Ein Mesh-System ersetzt einzelne Funklöcher durch ein intelligentes Netz aus mehreren Knotenpunkten. |
+| `41adc399d3c2918e4e0f` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Die Investition lohnt sich besonders bei verwinkelten Grundrissen oder Stahlbetonwänden. |
+
+### `0638c007733af18c3728`
+
+**Befund:** Ein Mesh-System ersetzt einzelne Funklöcher durch ein intelligentes Netz aus mehreren Knotenpunkten.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
+### `41adc399d3c2918e4e0f`
+
+**Befund:** Die Investition lohnt sich besonders bei verwinkelten Grundrissen oder Stahlbetonwänden.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
 ## `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten`
 
 - Offene Live-Befunde: **3**
@@ -2474,6 +2511,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6cb2229c5eb83b02da2
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f00055a1cb65ee22165f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9d67a5e6bd11212c7c1e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a7f69a854430d62a4a3e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e6e6a44d490c2049d063 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7da9383cbc6a45e1a3ac --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden da7852bcca291061c39b --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6fdf31c3b68b6122bd0d --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
@@ -2567,6 +2605,8 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6de961441bbd3c21198
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden acd71d4f2e2163452daf --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden fd3df8b187aeca1ce8fb --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b24ebdeb8258bdf8a3b1 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0638c007733af18c3728 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 41adc399d3c2918e4e0f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 132f115281c0b3eeec27 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3089c1619ee4735513b4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden bbe384d44dcda4d6e7ee --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"

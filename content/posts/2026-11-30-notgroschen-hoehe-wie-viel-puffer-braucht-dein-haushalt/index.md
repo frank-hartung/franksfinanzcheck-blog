@@ -50,7 +50,7 @@ quellen:
     titel: "Referenzseite bundesbank.de"
     url: "https://www.bundesbank.de/de/presse/pressenotizen"
     herausgeber: "Deutsche Bundesbank"
-faktencheck: 2026-12-25
+faktencheck: 2026-12-27
 ---
 
 Notgroschen höhe im Check: Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) geht am Montag kaputt. Am Dienstag macht der Auspuff deines Autos laute Geräusche. Solche Momente kosten Nerven und viel Geld. Ohne einen Plan nutzt du nun den teuren Dispo.
@@ -210,7 +210,7 @@ Keine Panik, genau dafür ist das Geld da. Wenn das Auto in die Werkstatt muss, 
 Gold gilt oft als Schutz in der Krise. Für einen Notgroschen ist es aber nicht gut geeignet. Der Preis für Gold schwankt jeden Tag. Zudem musst du Gold erst verkaufen, um Bargeld zu bekommen. Das dauert oft zu lange. Halte deinen Notgroschen lieber als Guthaben auf einem Konto. So bist du immer flüssig.
 
 ### Reicht ein Dispokredit als Notfallreserve?
-Ein Dispo kann je nach Bank eine teure Art der Finanzierung sein; die Zinsen für das Überziehen vom Konto sind oft hoch. Wer sich nur auf den Dispo verlässt, zahlt am Ende drauf. Ein eigener Notgroschen kostet dich nichts; das ist ein Modellwert. Er bringt dir sogar Zinsen ein. Er ist die bessere und stressfreie Lösung für dein Geld.
+Ein Dispo kann je nach Bank eine teure Art der Finanzierung sein; die Zinsen für das Überziehen vom Konto sind oft hoch; das ist ein Modellwert. Wer sich nur auf den Dispo verlässt, zahlt am Ende drauf. Ein eigener Notgroschen kostet dich nichts; das ist ein Modellwert. Er bringt dir sogar Zinsen ein. Er ist die bessere und stressfreie Lösung für dein Geld.
 
 ### Sollte ich erst Schulden abzahlen oder den Notgroschen aufbauen?
 Das ist eine Frage der Abwägung. Es ist sinnvoll, teure Kredite zuerst zu tilgen. Parallel solltest du jedoch einen kleinen Schutz von etwa 1.000 € aufbauen. Das ist eine Modellannahme für den ersten Schutz. So verhinderst du neue Schulden bei der nächsten Panne. Wenn die teuren Kredite weg sind, baust du das volle **Notfallpolster** auf.

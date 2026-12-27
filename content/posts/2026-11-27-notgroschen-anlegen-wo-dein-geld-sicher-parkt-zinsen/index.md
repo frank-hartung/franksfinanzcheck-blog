@@ -33,7 +33,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 0171d96d8e3983692168f9a53e8604eb9f52efae4d987b3eb3543e870ed58650
     geprueft_am: 2026-11-27
-faktencheck: 2026-12-25
+faktencheck: 2026-12-27
 quellen:
   - id: "Q1"
     titel: "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %"
@@ -93,7 +93,7 @@ Die sicherste Wahl in Deutschland und der EU ist das [Tagesgeldkonto](../../post
 
 Diese schützt Beträge bis zu einer bestimmten Grenze pro Bank und Kunde. Achte darauf, dass die Bank ihren Sitz in einem Land mit hoher Bonität hat. Deutschland, die Niederlande oder Luxemburg gelten hier als sehr sicher.
 
-Ein Geldmarktkonto oder ein verzinstes Verrechnungskonto bei einem Broker können ebenfalls gute Parkplätze sein. Du nutzt sie ähnlich wie ein 0: Du kommst jederzeit an dein Geld,
+Ein Geldmarktkonto oder ein verzinstes Verrechnungskonto bei einem Broker können ebenfalls gute Parkplätze sein; das ist jedoch nicht belegt. Du nutzt sie ähnlich wie ein 0: Du kommst jederzeit an dein Geld,
 
 ## Warum ist ein Tagesgeld Vergleich für dich sinnvoll?
 

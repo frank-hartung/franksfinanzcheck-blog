@@ -1,6 +1,6 @@
 # Faktenfrische: Smart Home: Diese Geräte sparen wirklich Strom
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-26 11:15 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-27 11:25 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom/index.md`
@@ -36,9 +36,13 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: geprüft (groq:openai/gpt-oss-120b)
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – bei einem durchschnittlichen Strompreis von etwa 30 Cent pro kWh (allgemeine Faustregel für Haushaltsstrom) (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **luecke** – Die Kosten für eine smarte Steckdose liegen meist im niedrigen zweistelligen Euro‑Bereich. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **luecke** – Die Heizung ist im Winter der größte Strom‑ und Gasverbraucher.
+- **luecke** – Ein Energiemonitor, der zwischen Zähler und Hausanschluss geschaltet wird, liefert Echtzeit‑Daten. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **praezision** – Durch einen Bewegungsmelder reduziert sich der Verbrauch auf das notwendige Minimum.
 
 ## Offene GEO-Punkte
 

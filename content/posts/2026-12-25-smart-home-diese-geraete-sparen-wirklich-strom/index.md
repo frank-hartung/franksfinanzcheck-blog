@@ -27,6 +27,7 @@ cover:
     geprueft_am: 2026-12-25
 pin_title: "Smart Home: Diese Geräte sparen wirklich Strom"
 pin_description: "*Werbung | Smart Home: Diese Geräte sparen wirklich Strom – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen… Mehr Spartipps auf FranksFinanzcheck! #smart #home #energie"
+faktencheck: 2026-12-27
 ---
 
 Im Herbst bekommst du plötzlich die Strom‑Nachzahlung und fragst dich, warum dein Haushalt mehr verbraucht als im Sommer. Oft liegt die Ursache nicht im Heizsystem, sondern in Geräten, die im Stand‑by weiter Strom ziehen. Mit gezielten Smart‑Home‑Lösungen kannst du diesen „unsichtbaren“ Verbrauch sichtbar machen und reduzieren – ohne teure Neuanschaffungen.
