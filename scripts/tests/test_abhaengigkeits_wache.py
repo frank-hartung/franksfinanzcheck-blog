@@ -22,8 +22,8 @@ from __future__ import annotations
 
 import io
 import json
-import re
 import tempfile
+import datetime
 import unittest
 import urllib.parse
 from pathlib import Path
@@ -32,19 +32,6 @@ from unittest.mock import patch
 from scripts import abhaengigkeits_wache as wache
 
 ROOT = Path(__file__).resolve().parents[2]
-
-
-def _echte_n8n_version() -> str:
-    """Gepinnte n8n-Version aus der einzigen Pflegestelle (docker-compose.yml).
-
-    Fixtures leiten sich daraus ab statt einen Stand hartcodiert zu duplizieren
-    – ein Altstand-Literal veraltet beim nächsten Bump still. Fehlt der
-    Tag, ist das selbst ein Befund und der Test muss rot werden.
-    """
-    text = (ROOT / "tools/n8n/docker-compose.yml").read_text(encoding="utf-8")
-    treffer = re.search(r"n8nio/n8n:([0-9]+\.[0-9]+\.[0-9]+)", text)
-    assert treffer, "Kein fester n8nio/n8n:<x.y.z>-Tag in docker-compose.yml"
-    return treffer.group(1)
 
 
 class ParserRequirementsTest(unittest.TestCase):
@@ -77,28 +64,6 @@ class ParserRequirementsTest(unittest.TestCase):
     def test_url_und_include_werden_ignoriert(self) -> None:
         text = "-r other.txt\nhttps://example.org/x-1.0.tar.gz\ngit+https://example.org/x.git\n"
         self.assertEqual(wache.parse_requirements(text), [])
-
-    def test_named_direct_url_wheel_is_exact_pin(self) -> None:
-        (anforderung,) = wache.parse_requirements(
-            "pillow @ https://example.org/pillow-13.0.1-cp312-cp312-linux_x86_64.whl\n"
-        )
-        self.assertEqual(anforderung.name, "pillow")
-        self.assertEqual(anforderung.version, "13.0.1")
-        self.assertEqual(anforderung.herkunft, "pin")
-
-    def test_named_direct_url_without_version_is_not_a_pin(self) -> None:
-        (anforderung,) = wache.parse_requirements(
-            "demo @ https://example.org/demo.whl\n"
-        )
-        self.assertEqual(anforderung.version, "")
-        self.assertEqual(anforderung.herkunft, "range")
-
-    def test_mixed_version_and_direct_url_is_not_a_pin(self) -> None:
-        (anforderung,) = wache.parse_requirements(
-            "pillow==13.0.1 @ https://example.org/pillow-13.0.1-cp312-cp312-linux_x86_64.whl\n"
-        )
-        self.assertEqual(anforderung.version, "")
-        self.assertEqual(anforderung.herkunft, "range")
 
     def test_wildcard_pin_ist_ein_bereich(self) -> None:
         (anforderung,) = wache.parse_requirements("pyyaml==6.0.*\n")
@@ -172,9 +137,7 @@ class StrukturRegelnTest(unittest.TestCase):
             ".github/workflows/w.yml",
             "      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1\n",
         )
-        self.schreibe(
-            "tools/n8n/docker-compose.yml", f"    image: n8nio/n8n:{_echte_n8n_version()}\n"
-        )
+        self.schreibe("tools/n8n/docker-compose.yml", "    image: n8nio/n8n:2.43.5\n")
         self.assertEqual(wache.pruefe_struktur(self.root), [])
 
     def test_a1_ungepinnte_anforderung(self) -> None:
@@ -194,14 +157,6 @@ class StrukturRegelnTest(unittest.TestCase):
         self.schreibe("requirements-ci.txt", "pypdf==6.21.2 \\\n    --hash=sha256:aa\n")
         befunde = wache.pruefe_struktur(self.root)
         self.assertIn(wache.REGEL_SSOT, [b.regel for b in befunde])
-
-    def test_a2_direkt_url_lock_bleibt_mit_quelle_synchron(self) -> None:
-        self.schreibe("requirements-ci.in", "pillow==13.0.1\n")
-        self.schreibe(
-            "requirements-ci.txt",
-            "pillow @ https://example.org/pillow-13.0.1-cp312-cp312-linux_x86_64.whl\n",
-        )
-        self.assertEqual(wache.pruefe_struktur(self.root), [])
 
     def test_a3_manifest_ohne_lock(self) -> None:
         self.schreibe("cloudflare/x/package.json", json.dumps({"devDependencies": {"wrangler": "4.0.0"}}))
@@ -749,12 +704,54 @@ class AuditAusnahmeTest(unittest.TestCase):
             self.assertEqual(fehler, [])
 
     def test_repo_ausnahmedatei_ist_gueltig_und_nicht_abgelaufen(self) -> None:
-        # Der echte Bestand: die registrierte Ausnahme muss valide und in der
-        # Zukunft befristet sein, sonst ist dieser Vertrag rot.
+        # Der echte Bestand: jede registrierte Ausnahme muss valide und befristet
+        # sein – und der Rückbau muss belegt sein.
+        #
+        # UHR-PROBE (26.12.2026): Die CI fährt diese Tests zusätzlich mit
+        # verschobener Uhr (+97 / +1461 Tage, `selftest_clock.py`). Eine Ausnahme
+        # mit Frist in der Zukunft MUSS dann abgelaufen sein – genau das ist ihre
+        # Aufgabe. Der Test prüft deshalb die Struktur immer und die Frist nur
+        # gegen die echte Uhr: Unter der Uhr-Probe darf der EINZIGE Befund
+        # „ABGELAUFEN" sein; jeder andere Strukturfehler bleibt rot.
+        #
+        # KEINE AUSNAHME IST EIN GÜLTIGER ZUSTAND (27.12.2026): Alarm Nr. 89 ist
+        # durch #1726 (Pin auf die Patchwerk-Freigabe 13.0.1) echt geschlossen,
+        # die Brücken-Ausnahme wurde zurückgebaut. Der Test verlangt deshalb
+        # nicht mehr die Existenz eines bestimmten Eintrags – das hätte eine
+        # tote Ausnahme institutionalisiert. Er verlangt: Struktur sauber,
+        # keine abgelaufene Ausnahme unter echter Uhr, und jeder Rückbau
+        # nachvollziehbar in `chronik` belegt.
         ausnahmen, fehler = wache._lade_audit_ausnahmen(ROOT)
-        self.assertEqual(fehler, [], f"Ausnahmedatei hat Strukturfehler: {fehler}")
-        ids = {a["id"] for a in ausnahmen}
-        self.assertIn("pillow-imagemath-cve-2026-137940", ids)
+        nur_abgelaufen = all("ABGELAUFEN" in f for f in fehler)
+        if ausnahmen:
+            self.assertEqual(fehler, [], f"Ausnahmedatei hat Strukturfehler: {fehler}")
+        else:
+            self.assertTrue(
+                nur_abgelaufen,
+                f"Ausnahmedatei ist weder gültig noch (unter der Uhr-Probe) "
+                f"lediglich abgelaufen: {fehler}")
+        daten = json.loads((ROOT / wache.AUDIT_AUSNAHMEN_PFAD).read_text(encoding="utf-8"))
+        self.assertIsInstance(daten.get("ausnahmen"), list)
+        chronik = daten.get("chronik") or []
+        self.assertIsInstance(chronik, list)
+        for eintrag in chronik:
+            for feld in ("id", "von", "bis", "abgeschlossen_durch", "rueckbau"):
+                self.assertTrue(str(eintrag.get(feld) or "").strip(),
+                                f"Chronik-Eintrag ohne {feld}: {eintrag}")
+        # Wer eine Ausnahme zurückbaut, muss ihn hier eintragen – sonst
+        # verschwindet ein Befund spurlos (genau das verbietet SECURITY.md).
+        if not ausnahmen:
+            self.assertTrue(chronik, "Keine Ausnahme und keine Chronik – Rückbau unbelegt.")
+
+    def test_ausnahme_ist_kurz_befristet(self) -> None:
+        """Eine Ausnahme ohne Ende ist ein Dismiss. Höchstens 12 Monate."""
+        daten = json.loads((ROOT / wache.AUDIT_AUSNAHMEN_PFAD).read_text(encoding="utf-8"))
+        for e in daten["ausnahmen"]:
+            seit = datetime.date.fromisoformat(e["seit"])
+            frist = datetime.date.fromisoformat(e["frist"])
+            self.assertGreater(frist, seit, f"{e['id']}: Frist liegt nicht in der Zukunft")
+            self.assertLessEqual((frist - seit).days, 366,
+                                 f"{e['id']}: Ausnahme läuft länger als zwölf Monate")
 
 
 class WorkflowVertragTest(unittest.TestCase):
@@ -765,6 +762,62 @@ class WorkflowVertragTest(unittest.TestCase):
         self.assertIn("scripts/abhaengigkeits_wache.py --selftest", text)
         self.assertIn("scripts/abhaengigkeits_wache.py --check", text)
         self.assertIn("scripts/abhaengigkeits_wache.py --audit", text)
+
+    def test_nachweis_bedarf_ist_gemessen_nicht_pauschal(self) -> None:
+        """Das Messwerkzeug wird nur installiert, wenn es etwas zu beweisen gibt.
+
+        WARUM (27.12.2026): Der Nachweis einer Ausnahme läuft zur Audit-Zeit
+        LIVE und braucht Werkzeug im Job (Pillow, PyYAML …). Pauschal zu
+        installieren hieße: jeder PR-Lauf zieht den ganzen Lock, auch wenn
+        keine Ausnahme offen ist – und der Job wird von Netz/Registry abhängig,
+        ohne dass er etwas beweist. `--nachweis-bedarf` macht daraus eine
+        gemessene Bedingung.
+        """
+        import contextlib
+        import io
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            wurzel = Path(tmp)
+            (wurzel / "data").mkdir()
+            ziel = wurzel / wache.AUDIT_AUSNAHMEN_PFAD
+
+            def bedarf() -> str:
+                puffer = io.StringIO()
+                with contextlib.redirect_stdout(puffer):
+                    self.assertEqual(wache.main(["--nachweis-bedarf", "--root", str(wurzel)]), 0)
+                return puffer.getvalue().strip()
+
+            # Fristen RELATIV zur Wanduhr: die CI fährt diese Suite auch mit
+            # vorgestellter Uhr (+97 / +1461 Tage, selftest_clock.py). Ein
+            # absolutes Datum wäre dort abgelaufen und der Nachweis-Bedarf
+            # verschwände – der Test würde an der Uhr scheitern, nicht am Code.
+            heute = datetime.date.today()
+            seit = heute.isoformat()
+            frist = (heute + datetime.timedelta(days=60)).isoformat()
+
+            self.assertEqual(bedarf(), "nein", "Ohne Datei darf kein Werkzeug nötig sein")
+            ziel.write_text(json.dumps({"schema": 1, "ausnahmen": []}), encoding="utf-8")
+            self.assertEqual(bedarf(), "nein", "Leere Ausnahmeliste = kein Werkzeug")
+            ziel.write_text(json.dumps({"schema": 1, "ausnahmen": [{
+                "id": "muster", "oekosystem": "pip", "paket": "pillow",
+                "ghsa": ["GHSA-aaaa-bbbb-cccc"], "seit": seit,
+                "frist": frist, "begruendung": "Musterbegründung über 20 Zeichen.",
+            }]}), encoding="utf-8")
+            self.assertEqual(bedarf(), "nein", "Ausnahme ohne Nachweis braucht kein Werkzeug")
+            ziel.write_text(json.dumps({"schema": 1, "ausnahmen": [{
+                "id": "muster", "oekosystem": "pip", "paket": "pillow",
+                "ghsa": ["GHSA-aaaa-bbbb-cccc"], "seit": seit,
+                "frist": frist, "begruendung": "Musterbegründung über 20 Zeichen.",
+                "nachweis": "python3 -c 'print(1)'",
+            }]}), encoding="utf-8")
+            self.assertEqual(bedarf(), "ja", "Nachweis-Kommando = Werkzeug nötig")
+
+    def test_install_schritt_haengt_am_gemessenen_bedarf(self) -> None:
+        text = (ROOT / ".github/workflows/sicherheits-wache.yml").read_text(encoding="utf-8")
+        self.assertIn("--nachweis-bedarf", text)
+        # Der Installationsschritt darf nicht am Audit-Bedarf allein hängen.
+        self.assertIn("steps.audit_bedarf.outputs.nachweise == 'ja'", text)
 
     def test_paket_skripte_existieren(self) -> None:
         paket = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))

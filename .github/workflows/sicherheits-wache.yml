@@ -395,6 +395,13 @@ jobs:
           set -euo pipefail
           bedarf="$(python3 scripts/abhaengigkeits_selbstheilung.py --audit-bedarf)"
           echo "bedarf=$bedarf" >> "$GITHUB_OUTPUT"
+          # Getrennter, GEMESSENER Bedarf: Werkzeug für Nachweis-Kommandos
+          # braucht es nur, wenn eine dokumentierte Ausnahme überhaupt ein
+          # Nachweis-Kommando mitbringt (27.12.2026: mit dem Rückbau der
+          # Pillow-Brücke ist die Antwort wieder „nein" – dann bleibt der Job
+          # offline und zieht keine 15 MB, ohne etwas zu beweisen).
+          nachweise="$(python3 scripts/abhaengigkeits_wache.py --nachweis-bedarf)"
+          echo "nachweise=$nachweise" >> "$GITHUB_OUTPUT"
 
       - name: Messwerkzeug für Nachweis-Kommandos (hashgesperrt)
         # WARUM HIER (26.12.2026)
@@ -407,7 +414,7 @@ jobs:
         # die Ausnahme blieb ungültig, und das Audit war rot, obwohl der
         # Befund längst geheilt ist (gemessen im Lauf 51965368744).
         # Derselbe Lock wie überall – kein Ad-hoc-pip (A7).
-        if: steps.audit_bedarf.outputs.bedarf == 'ja'
+        if: steps.audit_bedarf.outputs.bedarf == 'ja' && steps.audit_bedarf.outputs.nachweise == 'ja'
         run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r requirements-ci.txt
 
       - name: Advisory-Audit – ausgelieferte Versionen gegen die Datenbank
