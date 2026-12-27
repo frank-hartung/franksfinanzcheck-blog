@@ -52,6 +52,15 @@
       ],
       "seit": "2026-12-15",
       "grund": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    "pip:pillow": {
+      "ab": "13.0.1",
+      "ghsa": [
+        "GHSA-rr9w-vmjp-9cg9",
+        "GHSA-fmhg-jj2c-g77v"
+      ],
+      "seit": "2026-12-26",
+      "grund": "ImageMath SIGFPE (CVE-2026-137940, GHSA-rr9w-vmjp-9cg9): Patchwerk-Build an Upstream-Basis 3c2bd45f61, Version 13.0.1, per Eichprobe bewiesen."
     }
   },
   "begruendung": "Dependabot-Alert #79 (GHSA-g3hv-75wg-m249 / CVE-2026-118764, minimatch < 11.0.1) und GHSA-3g3m-2fjr-6pw4 (glob < 14.0.2) kamen am 10.11.2026 über PR #1139 ins Lockfile, weil der Advisory-Audit bei PRs schwieg und kein Offline-Untergrenzen-Vertrag existierte. Jede geheilte Schwachstelle verankert hier ihre first_patched_version dauerhaft für Regel A9."

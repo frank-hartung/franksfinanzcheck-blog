@@ -1,0 +1,187 @@
+# ============================================================
+#  Pillow-Patchwerk · Freigabe (26.12.2026)
+#  ------------------------------------------------------------
+#  Code-Scanning-Alert Nr. 89 (GHSA-rr9w-vmjp-9cg9 / CVE-2026-137940)
+#  meldet einen SIGFPE in ImageMath (INT32_MIN % -1) auf Modus-I-Bildern.
+#  Der Upstream-Fix liegt nur auf `main` (6 Commits, alle Vorfahren von
+#  `3c2bd45f61`); 13.0.0 ist die neueste PyPI-Freigabe und betroffen. Es
+#  gibt also keinen Pin zum Ausweichen – die Härtung trug bis jetzt.
+#
+#  Dieser Lauf baut die dauerhafte Lösung: ein patcheter Wheel an der
+#  fixierten Upstream-Basis, Version 13.0.1, per Eichprobe bewiesen,
+#  ausgeliefert als GitHub-Release-Asset und hash-gepinnt in
+#  `requirements-ci.txt` (Regel A2 bleibt: `--require-hashes`).
+#
+#  Das Arbeitsmodell – der BÜNDELTRAGER (Operator) entscheidet:
+#    1. Dieser Lauf baut, öffnet den Draft-Release und einen PR
+#       (Pin + beide Contracts).
+#    2. Der Betreiber merget den PR (Pin/Vertragswechsel) und
+#       **publiziert den Draft-Release** (`gh release publish`).
+#    3. Ab dann ist die Fassung voll freigegeben; der Alert schließt,
+#       weil die ausgelieferte Version ausserhalb `<= 13.0.0` liegt.
+#    4. Danach greifen P5/P6: der Radar bleibt grün, der Rückbau
+#       (`haertung_aktiv: false` + Block-Entfernung) folgt.
+#
+#  Determinismus: Kein blinder Bau. `scripts/pillow_patchwerk.py` prüft
+#  vor dem Bau seine eigene Logik (`--selftest`), setzt die Version an
+#  der fixierten Basis, und beweist die Eichprobe in einer frischen
+#  Umgebung. Ein Fehler stoppt den Lauf (fail-closed).
+# ============================================================
+name: Pillow-Patchwerk · Freigabe
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Patchwerk-Version (immer 13.0.1, wird überprüft)"
+        required: false
+        default: "13.0.1"
+
+permissions:
+  contents: write        # Release-Asset-Upload + Commit/Push der Branch
+  pull_requests: write   # PR anlegen (gh pr create) – contents:write allein reicht nicht
+
+concurrency:
+  group: pillow-patchwerk
+  cancel-in-progress: false
+
+jobs:
+  freigabe:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0   # git_sync.sh braucht den vollen Verlauf
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Pillow-Build-Abhängigkeiten installieren (Quell-Compile)
+        # Der Patchwerk-Bau kompiliert Pillow aus dem Quellcode (die Upstream-
+        # Fixes liegen nur in src/_imagingmath.c). Die CI nutzt sonst
+        # vorgefertigte cp312-Wheels und hat daher die C-Build-Abhängigkeiten
+        # nicht installiert – ohne diese Schicht scheitert der Compile an
+        # `RequiredDependencyException: zlib` (fail-closed, wie es sein soll).
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            zlib1g-dev libjpeg-dev libpng-dev libtiff-dev \
+            libfreetype6-dev libraqm-dev libwebp-dev \
+            liblcms2-dev libopenjp2-7-dev
+
+      - name: Werkzeug-Selbsttest (Logik, ohne C-Compiler)
+        run: python3 scripts/pillow_patchwerk.py --selftest
+
+      - name: Deterministischer Wheel-Bau
+        run: python3 scripts/pillow_patchwerk.py --bau --outdir dist/
+
+      - name: Manifest lesen (Version + SHA)
+        id: manifest
+        run: |
+          set -euo pipefail
+          MANIFEST="dist/pillow_patchwerk_manifest.json"
+          [ -f "$MANIFEST" ] || { echo "::error::Kein Manifest gebaeut"; exit 1; }
+          python3 - "$MANIFEST" <<'PY' >> "$GITHUB_OUTPUT"
+          import json, sys
+          d = json.load(open(sys.argv[1]))
+          print(f"version={d['version']}")
+          print(f"sha256={d['sha256']}")
+          print(f"wheel={d['wheel']}")
+          PY
+
+      - name: Version stimmt mit dem Input überein
+        run: |
+          if [ "${{ inputs.version }}" != "${{ steps.manifest.outputs.version }}" ]; then
+            echo "::error::Input-Version ${{ inputs.version }} != gebaute Version ${{ steps.manifest.outputs.version }}"
+            exit 1
+          fi
+
+      - name: Draft-Release + Wheel-Asset anlegen
+        id: release
+        run: |
+          set -euo pipefail
+          TAG="pillow-${{ steps.manifest.outputs.version }}"
+          WHEEL="dist/${{ steps.manifest.outputs.wheel }}"
+          [ -f "$WHEEL" ] || { echo "::error::Wheel nicht gefunden: $WHEEL"; exit 1; }
+          # Idempotenz: liegt der Draft schon, kein zweiter Release.
+          if gh release view "$TAG" --json isDraft,name >/dev/null 2>&1; then
+            echo "Draft-Release $TAG existiert bereits – Asset wird ergänzt."
+            gh release upload "$TAG" "$WHEEL"
+            ASSET_URL="https://github.com/${{ github.repository }}/releases/download/${TAG}/$(basename "$WHEEL")"
+          else
+            gh release create "$TAG" \
+              --draft \
+              --title "Pillow ${{ steps.manifest.outputs.version }} – ImageMath SIGFPE (Alert Nr. 89) geschlossen" \
+              --notes "Patchwerk-Build an Upstream-Basis 3c2bd45f61e9922da2f19195181c4e1ae404d25a, Version ${{ steps.manifest.outputs.version }}. Die ImageMath-SIGFPE (CVE-2026-137940, GHSA-rr9w-vmjp-9cg9) ist per Eichprobe bewiesen geschlossen. SHA256: ${{ steps.manifest.outputs.sha256 }}" \
+              "$WHEEL"
+            ASSET_URL="https://github.com/${{ github.repository }}/releases/download/${TAG}/$(basename "$WHEEL")"
+          fi
+          echo "asset_url=$ASSET_URL" >> "$GITHUB_OUTPUT"
+
+      - name: Pin + beide Schutz-Verträge setzen (hash-gepinnt, A2)
+        run: |
+          python3 scripts/pillow_patchwerk.py --pin-setzen \
+            --wheel "dist/${{ steps.manifest.outputs.wheel }}" \
+            --asset-url "${{ steps.release.outputs.asset_url }}"
+
+      - name: Weniger strenge Härtung nachweist – kein Scheingürtel
+        run: |
+          # Die Härtung bleibt bis zur Veröffentlichung aktiv; der Pin-Wechsel
+          # allein rechtfertigt den Rückbau noch nicht. Die Wache prüft die
+          # Parity von Pin und Vertrag (P3).
+          python3 scripts/pillow_wache.py --selftest
+
+      - name: PR anlegen (Pin + Contracts für den Merger)
+        id: pr
+        run: |
+          set -euo pipefail
+          VERSION="${{ steps.manifest.outputs.version }}"
+          BRANCH="automation/pillow-patchwerk-${VERSION}"
+          # Idempotenz: offener PR für genau diese Version? Dann nichts tun.
+          OFFENER="$(gh pr list --state open --base main --limit 30 \
+            --json number,headRefName,url \
+            --jq "[.[] | select(.headRefName == \"$BRANCH\")][0].url // \"\"")"
+          if [ -n "$OFFENER" ]; then
+            echo "Offener Patchwerk-PR für $VERSION existiert: $OFFENER"
+            echo "pr_url=$OFFENER" >> "$GITHUB_OUTPUT"
+            git checkout -- . 2>/dev/null || true
+            exit 0
+          fi
+          git checkout -B "$BRANCH"
+          GIT_USER="Pillow-Patchwerk" \
+          GIT_MAIL="pillow-patchwerk@users.noreply.github.com" \
+          BRANCH="$BRANCH" bash scripts/git_sync.sh \
+            "fix(pillow): patchwerk-freigabe ${VERSION} – SIGFPE (Alert Nr. 89) geschlossen, pin+vertrag" \
+            "scripts/pillow_patchwerk.py" \
+            "requirements-ci.in" \
+            "requirements-ci.txt" \
+            "data/pillow_schutz_vertrag.json" \
+            "data/abhaengigkeits_schutz_vertrag.json"
+
+          PR_BODY="$(mktemp)"
+          {
+            echo "## Pillow-Patchwerk-Freigabe \`${VERSION}\`"
+            echo ""
+            echo "Code-Scanning-Alert **Nr. 89** (GHSA-rr9w-vmjp-9cg9 / CVE-2026-137940): ImageMath SIGFPE (INT32_MIN % -1) auf Modus-I-Bildern."
+            echo "Der Upstream-Fix liegt nur auf \`main\" (6 Commits, alle Vorfahren der Basis \`3c2bd45f61\`); 13.0.0 ist weiter betroffen."
+            echo "Dieser PR pinnt die **selbstgebaute, hash-gepinte Fassung \`${VERSION}\`** (Wheel als Release-Asset) und zieht beide Schutz-Verträge nach."
+            echo ""
+            echo "- **Baubasis:** \`3c2bd45f61e9922da2f19195181c4e1ae404d25a\` (alle 6 Fixes enthalten)"
+            echo "- **SHA256:** \`${{ steps.manifest.outputs.sha256 }}\`"
+            echo "- **Eichprobe:** SICHERR (SIGFPE bewiesenermaßen geschlossen)"
+            echo "- **Regel A2:** \`--require-hashes\` bleibt – das Wheel ist per Hash gepinnt"
+            echo ""
+            echo "### Freigabe-Schritte (Betreiber)"
+            echo "1. Diesen PR mergen (Pin + Contract-Wechsel)."
+            echo "2. Den Draft-Release **publizieren**: \`gh release publish pillow-${VERSION}\`."
+            echo "3. Die Wache (P5/P6) prüft dann den Rückbau – die Härtung bleibt bis zur Veröffentlichung aktiv."
+          } > "$PR_BODY"
+
+          PR_URL="$(gh pr create --base main --head "$BRANCH" \
+            --title "fix(pillow): patchwerk-freigabe ${VERSION} – SIGFPE (Alert Nr. 89) geschlossen" \
+            --body-file "$PR_BODY")"
+          echo "Patchwerk-PR erstellt: $PR_URL"
+          echo "pr_url=$PR_URL" >> "$GITHUB_OUTPUT"

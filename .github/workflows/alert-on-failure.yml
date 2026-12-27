@@ -1,3 +1,27 @@
+# BEWUSST NICHT ÜBERWACHT:
+#    - "Pillow-Patchwerk · Freigabe" – manueller Build-Orchestrator
+#      (workflow_dispatch), der selten ausgelöst wird; kein Production-Lauf,
+#      produziert keine workflow_run-Zustellung und ist kein Alerting-Kanal.
+#      Er baut ein patchetes Wheel und veröffentlicht es als Draft – eine
+#      Werkzeug-Freigabe, nicht ein laufender, überwachter Workflow.
+#    - "Alerting-Herzschlag (workflow_run-Zustellung)" – der Beobachter des
+#      Alerting-Kanals selbst (schedule/workflow_dispatch); er misst die
+#      Zustellung, die der Alerting-Kanal produziert, und kann sich nicht
+#      selbst über denselben Kanal beobachten.
+#    - "Reserve-Nachweis (Probe auf einem Ref)" – manuelle Probe auf einem
+#      Ref (workflow_dispatch); kein Production-Lauf, keine workflow_run-
+#      Zustellung, kein Alerting-Kanal.
+#    - "Reserve-Nachweis #614 (Probe auf einem Ref)" – manuelle Probe auf
+#      einem Ref (workflow_dispatch); kein Production-Lauf, keine
+#      workflow_run-Zustellung, kein Alerting-Kanal.
+#    - "Fehler-Alerting" – der Alerting-Kanal selbst (workflow_run); er
+#      produziert die Meldungen und kann sich nicht über denselben Kanal
+#      selbst beobachten (Rückkopplungsschleife, kein eigenständiger
+#      Production-Lauf).
+#    - "🤖 Auto-Assign PR zu frank-hartung" – pull_request-only-Automatismus;
+#      kein Production-Lauf auf main, keine workflow_run-Zustellung.
+#    - "Lesbarkeit (Live-Änderungen)" – pull_request-only-Prüfung; kein
+#      Production-Lauf auf main, keine workflow_run-Zustellung.
 # ============================================================
 #  ZENTRALES FEHLER-ALERTING (Profi-Monitoring)
 #
