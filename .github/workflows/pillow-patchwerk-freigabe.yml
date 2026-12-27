@@ -119,8 +119,14 @@ jobs:
           [ -f "$WHEEL" ] || { echo "::error::Wheel nicht gefunden: $WHEEL"; exit 1; }
           # Idempotenz: liegt der Draft schon, kein zweiter Release.
           if gh release view "$TAG" --json isDraft,name >/dev/null 2>&1; then
-            echo "Draft-Release $TAG existiert bereits – Asset wird ergänzt."
-            gh release upload "$TAG" "$WHEEL"
+            echo "Draft-Release $TAG existiert bereits – Asset wird ersetzt."
+            # `--clobber` (27.12.2026): Der Asset-Name ist bei jedem Bau
+            # derselbe (`pillow-13.0.1-cp312-cp312-linux_x86_64.whl`) – ohne
+            # clobber bricht der Upload mit „already exists" ab (Lauf
+            # 52165767312), und genau das war der letzte Schritt vor dem Pin.
+            # Der Pin wird im selben Lauf neu gesetzt (Schritt danach), die
+            # Lücke ist also der Upload selbst.
+            gh release upload "$TAG" "$WHEEL" --clobber
             ASSET_URL="https://github.com/${{ github.repository }}/releases/download/${TAG}/$(basename "$WHEEL")"
           else
             gh release create "$TAG" \
