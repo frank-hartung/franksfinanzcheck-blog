@@ -92,6 +92,11 @@ def main() -> int:
                       f'issues {len(issues)}, rules {",".join(ids[:12])}, '
                       f'flags {str(flags[:16])[:400]}, gaps {",".join(gap_codes)}, '
                       f'execution {data.get("execution_successful")}')
+                for gap in gaps[:5]:
+                    detail = (f'{gap.get("reason_code")} {gap.get("path")}:'
+                              f'{gap.get("start_line")} {gap.get("message")}')
+                    detail = detail[:350].replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
+                    print(f'::notice title=SkillSpector coverage::{detail}')
                 for issue in issues[:20]:
                     location = issue.get('location', {})
                     detail = (f'{issue.get("id")} {issue.get("severity")} '
