@@ -226,6 +226,18 @@ verteilt auf 25 `seo-*`-Unterskills; Werkzeuge laufen über
 **Analyse**, nicht die Hausregel: was veröffentlicht wird, entscheiden weiter
 die Gates (`npm run test:*`, `.github/workflows/seo-paritaet.yml`).
 
+**`grill-me` + `grilling` (mattpocock/skills, MIT) – der Auftrag vor dem Bau:**
+Ist ein Vorhaben noch unscharf („grill mich", „stress-test", „bevor wir das
+bauen", Layout-Umbau, neuer Fremd-Skill, neue Wache, Preis- oder
+Themenentscheidung), wird **zuerst interviewt, dann gebaut**: `grill-me` ist der
+Einstieg, die Methode (Design-Baum, Runden, Frontier) steht in
+`.claude/skills/grilling/SKILL.md`. Fakten zu einer Frage sucht der Agent im
+Repo, statt sie zu stellen – **entschieden wird vom Inhaber**. D1–D25 und die
+YMYL-Freigabe (D13) sind kein Gegenstand des Interviews; gebaut wird erst nach
+seiner Zustimmung, und das Ergebnis ist eine `ENTSCHEIDUNG-…`-Akte nach dem
+Muster der Entscheidungen im Root. Ist der Auftrag entschieden, gilt der
+zuständige `ff-*`-Skill – nicht das Interview.
+
 ## Neues Wissen? Nicht hier. (Größenbudget, DAUERVORGABE)
 
 Dieser Kern kostet jeden Agenten bei jedem Start Tokens. Er war am 01.11.2026
