@@ -1666,12 +1666,77 @@ def entfernte_slugs(pfad: Path | None = None) -> set[str]:
             if isinstance(e, dict) and e.get("slug")}
 
 
+# ----------------------------------------------------------------------
+# Textanker: Kann eine Regel diesen Befund überhaupt zu Ende bringen?
+# ----------------------------------------------------------------------
+#  WARUM (Betreiber-Entscheidung 27.12.2026)
+#  Ein Befund, der die Stelle im Artikel nicht nennt, ist nicht abarbeitbar:
+#  Der Autopilot kann nichts streichen (er weiß nicht, was), und eine
+#  KI-Korrektur braucht den Wortlaut, den sie ersetzen soll – ohne Anker
+#  rät sie ihn, und die Korrektur scheitert nachweislich („alt kommt 0× vor“,
+#  12-mal im Zustand vom 26.12.2026). Solche Befunde belegten trotzdem jeden
+#  Lauf Slots im knappen Gratis-Kontingent – 121 von 663 (18 %).
+#  Sie verschwinden deshalb NICHT: `verfolgbar` ist ein Zustand, keine
+#  Entscheidung. Nichts wird als erledigt verbucht, der Ledger bleibt
+#  unangetastet, die Fachakte weist sie aus. Erst der nächste fällige
+#  Prüflauf desselben Artikels erhebt die Beobachtung neu – mit Anker.
+ANGABE_TYPEN = ("praezision", "veraltet")
+
+
+def _hat_zahl(text: object) -> bool:
+    return bool(re.search(r"\d", str(text or "")))
+
+
+def ohne_textanker(eintrag: dict) -> str:
+    """Grund, warum kein Weg diesen Befund schließen kann – sonst "".
+
+    Der Test ist bewusst eng und deterministisch (D18: eine Regel, eine Stelle):
+
+      · Ein Textanker (`stelle`) vorhanden → nichts zu beanstanden.
+      · `luecke` ohne Zahlenangabe → schließbar, weil der Autopilot eine
+        Ergänzung ohne Beleggrundlage ausdrücklich ablehnen darf (Regel 5).
+      · alles andere ohne Anker (`praezision`, `veraltet`, `luecke` MIT Zahl)
+        → kein Regelwerk kann es zu Ende bringen.
+    """
+    if str(eintrag.get("stelle") or "").strip():
+        return ""
+    if eintrag.get("typ") == "luecke" and not _hat_zahl(eintrag.get("text")):
+        return ""
+    return ("ohne Textanker – Prüfer nennt keine Stelle im Artikel; "
+            "weder streichbar noch belegbar")
+
+
+def rueckfall_register_ids(root: Path | None = None) -> set[str] | None:
+    """IDs der Rückfallschutz-Register (`data/faktenfrische_befunde_*.yaml`).
+
+    Dieselben Dateien, die `scripts/f4_autopilot.py` als Schließweg kennt –
+    hier, damit `verfolgbar` nur EINE Wahrheit hat. Rückgabe ``None``, wenn ein
+    Register nicht lesbar ist: dann gilt **jeder** ankerlose Befund als
+    verfolgbar (er blockiert weiter), statt ihn still freizugeben.
+    """
+    import yaml  # noqa: PLC0415
+
+    root = root or Path(__file__).resolve().parent.parent
+    ids: set[str] = set()
+    for reg in sorted((root / "data").glob("faktenfrische_befunde_*.yaml")):
+        try:
+            daten = yaml.safe_load(reg.read_text(encoding="utf-8")) or {}
+        except Exception:  # noqa: BLE001 – fail-closed über None
+            return None
+        if not isinstance(daten, dict):
+            return None
+        ids |= {str(e["id"]) for e in daten.get("befunde") or []
+                if isinstance(e, dict) and e.get("id")}
+    return ids
+
+
 def befunde_mit_status(queue_path: Path = QUEUE,
                        decisions_path: Path = ENTSCHEIDUNGEN,
                        fassungen: dict | None = None,
                        stichtag: dt.date | None = None,
                        aliases: dict[str, str] | None = None,
-                       entfernte_ausblenden: bool = True) -> list[dict]:
+                       entfernte_ausblenden: bool = True,
+                       register_ids: set[str] | None = None) -> list[dict]:
     """Offene Befunde, angereichert um Fassungsstand, Alter und Entscheidbarkeit.
 
     `entfernte_ausblenden` blendet Befunde bewusst entfernter Beiträge aus
@@ -1685,6 +1750,7 @@ def befunde_mit_status(queue_path: Path = QUEUE,
             aliases = geladene_aliases
     fassungen = _normalisiere_fassungen(fassungen)
     ausblenden = entfernte_slugs() if entfernte_ausblenden else set()
+    register = register_ids if register_ids is not None else rueckfall_register_ids()
     result = []
     for entry in offene_befunde(queue_path, decisions_path, fassungen, aliases):
         if entry.get("slug") in ausblenden:
@@ -1701,6 +1767,13 @@ def befunde_mit_status(queue_path: Path = QUEUE,
             # Alle offenen Befunde sind entscheidbar – der Weg ist
             # `--entscheiden`, nicht das Editieren einer YAML-Datei.
             "entscheidbar": stand["status"] != "seite-fehlt",
+            # Kein Urteil über den Inhalt: nur darüber, ob ein Weg offen ist.
+            # Register unbekannt (`None`) → verfolgbar: im Zweifel blockiert
+            # der Befund weiter, statt still freigegeben zu werden.
+            "ohne_anker_grund": ohne_textanker(entry),
+            "verfolgbar": (not ohne_textanker(entry)
+                           or register is None
+                           or str(entry.get("id")) in register),
             "nicht_entscheidbar_grund": (
                 "" if stand["status"] != "seite-fehlt" else stand["hinweis"]),
         })

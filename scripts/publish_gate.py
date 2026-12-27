@@ -259,22 +259,62 @@ def seo_audit_failures():
     return failed, ("; ".join(sitemap_issues) if sitemap_issues else None)
 
 
-def fakten_befund_failures(candidates=None, *, queue_path=None, decisions_path=None):
-    """Offene Fachbefunde blockieren unabhängig vom Faktenalter (#912)."""
+def _fachbefunde(candidates=None, queue_path=None, decisions_path=None):
+    """Rohmaterial für F4/F4b: offene Fachbefunde, Register, Verfolgbarkeit."""
+    import faktenfrische_befund_ledger as ledger
+    wanted = set(candidates) if candidates is not None else None
+    qp = Path(queue_path) if queue_path else Path(BLOG_DIR) / "data" / "faktenfrische_queue.json"
+    dp = Path(decisions_path) if decisions_path else Path(BLOG_DIR) / "data" / "faktenfrische_entscheidungen.yaml"
+    register = ledger.rueckfall_register_ids()
+    for entry in ledger.offene_befunde(qp, dp):
+        if wanted is not None and entry["slug"] not in wanted:
+            continue
+        grund = ledger.ohne_textanker(entry)
+        # Register unbekannt (None) → verfolgbar: im Zweifel blockiert der
+        # Befund weiter, statt still freigegeben zu werden (fail-closed).
+        verfolgbar = (not grund) or register is None or str(entry.get("id")) in register
+        yield entry, verfolgbar
+
+
+def fakten_befund_failures(candidates=None, *, queue_path=None, decisions_path=None,
+                           nur_verfolgbar: bool = False):
+    """Offene Fachbefunde blockieren unabhängig vom Faktenalter (#912).
+
+    ``nur_verfolgbar=True`` lässt Befunde ohne Textanker aus – sie kann kein
+    Regelwerk zu Ende bringen (Entscheidung 27.12.2026). Sie sind damit NICHT
+    erledigt: `fakten_befund_ohne_anker()` weist sie als eigene Warnung aus
+    (Check `F4b-befund-ohne-anker`), und der Deploy-Pfad benutzt weiter die
+    volle Liste (Default `False`), damit ein Kandidat mit ankerlosem Befund
+    nicht ungeprüft live geht.
+    """
     try:
-        import faktenfrische_befund_ledger as ledger
-        wanted = set(candidates) if candidates is not None else None
         failed = {}
-        qp = Path(queue_path) if queue_path else Path(BLOG_DIR) / "data" / "faktenfrische_queue.json"
-        dp = Path(decisions_path) if decisions_path else Path(BLOG_DIR) / "data" / "faktenfrische_entscheidungen.yaml"
-        for entry in ledger.offene_befunde(qp, dp):
-            slug = entry["slug"]
-            if wanted is None or slug in wanted:
-                failed.setdefault(slug, []).append(
-                    f"{entry['id']} ({entry['typ']}): {entry['text']}")
+        for entry, verfolgbar in _fachbefunde(candidates, queue_path, decisions_path):
+            if nur_verfolgbar and not verfolgbar:
+                continue
+            failed.setdefault(entry["slug"], []).append(
+                f"{entry['id']} ({entry['typ']}): {entry['text']}")
         return failed, None, False
     except Exception as exc:
         return {}, f"Fachbefund-Ledger nicht beweisbar: {exc}", True
+
+
+def fakten_befund_ohne_anker(candidates=None, *, queue_path=None, decisions_path=None):
+    """Die nicht abarbeitbaren Befunde – als Material für die Warnung F4b.
+
+    Rückgabe ``(befunde {slug: [texte]}, werkzeugfehler)``. Ein Fehler hier
+    darf nie als „keine ankerlosen Befunde“ durchgehen.
+    """
+    try:
+        ohne = {}
+        for entry, verfolgbar in _fachbefunde(candidates, queue_path, decisions_path):
+            if verfolgbar:
+                continue
+            ohne.setdefault(entry["slug"], []).append(
+                f"{entry['id']} ({entry['typ']}): {entry['text']}")
+        return ohne, None
+    except Exception as exc:
+        return {}, f"Fachbefunde ohne Textanker nicht beweisbar: {exc}"
 
 
 def _versiegelter_review_takt(art, stichtag):

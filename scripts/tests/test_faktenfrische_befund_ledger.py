@@ -402,3 +402,104 @@ class LedgerTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TextankerTests(unittest.TestCase):
+    """Entscheidung 27.12.2026: ohne Stelle im Artikel ist kein Weg offen.
+
+    Ein Befund, der die Stelle nicht nennt, ist weder streichbar (die Stelle
+    ist unbekannt) noch belegbar. Er bleibt offen und sichtbar (`F4b`), kostet
+    aber kein KI-Budget mehr und blockiert den Bestand nicht dauerhaft.
+    """
+
+    def test_mit_stelle_ist_verfolgbar(self):
+        self.assertEqual(
+            ledger.ohne_textanker({"typ": "praezision", "stelle": "Satz."}), "")
+
+    def test_praezision_ohne_stelle_ist_nicht_verfolgbar(self):
+        grund = ledger.ohne_textanker({"typ": "praezision", "stelle": ""})
+        self.assertIn("Textanker", grund)
+
+    def test_luecke_mit_zahl_ohne_stelle_ist_nicht_verfolgbar(self):
+        grund = ledger.ohne_textanker(
+            {"typ": "luecke", "text": "Die Angabe „etwa 6 % weniger“ fehlt."})
+        self.assertTrue(grund)
+
+    def test_luecke_ohne_zahl_bleibt_verfolgbar(self):
+        # Regel 5 darf eine Ergänzung ohne Beleggrundlage ablehnen – der
+        # Befund hat also einen Schließweg und darf hier nicht landen.
+        self.assertEqual(
+            ledger.ohne_textanker(
+                {"typ": "luecke", "text": "Eine Quellenangabe fehlt."}), "")
+
+    def test_status_traegt_das_merkmal(self):
+        treffer = [b for b in ledger.befunde_mit_status()
+                   if b["entscheidbar"] and not b["verfolgbar"]]
+        self.assertTrue(treffer, "im Bestand gibt es ankerlose Befunde")
+        self.assertTrue(all(b["ohne_anker_grund"] for b in treffer))
+        self.assertTrue(all(b["verfolgbar"] for b in ledger.befunde_mit_status()
+                            if str(b.get("stelle") or "").strip()))
+
+    def test_unlesbares_register_gibt_nichts_frei(self):
+        # Fail-closed: ohne Registerwissen gilt JEDER ankerlose Befund als
+        # verfolgbar – er blockiert weiter, statt still freigegeben zu werden.
+        with patch.object(ledger, "rueckfall_register_ids", return_value=None), \
+                patch.object(ledger, "entfernte_slugs", return_value=set()), \
+                patch.object(ledger, "offene_befunde", return_value=[
+                    {"id": "x1", "slug": "s", "typ": "praezision", "stelle": "",
+                     "text": "ohne Stelle", "zuletzt_gesehen": "2026-12-01"}]):
+            befunde = ledger.befunde_mit_status(
+                fassungen={"s": {"text": "a", "pruef": "b"}})
+        self.assertTrue(befunde[0]["verfolgbar"])
+
+
+class OhneAnkerGateTests(unittest.TestCase):
+    """Zwei Töpfe: `F4` blockiert, `F4b` warnt – nie stilles Grün."""
+
+    def _queue(self, tmp):
+        pfad = Path(tmp) / "queue.json"
+        basis = {"slug": "a", "typ": "praezision", "geprueft_am": "2026-12-01",
+                 "fassung_sha256": "a" * 64, "text_sha256": "b" * 64,
+                 "beleg": "https://example.org"}
+        pfad.write_text(json.dumps({"fachbefunde": [
+            {**basis, "id": "b1", "stelle": "Satz.", "text": "mit Stelle"},
+            {**basis, "id": "b2", "stelle": "", "text": "ohne Stelle"}]}),
+            encoding="utf-8")
+        return pfad, Path(tmp) / "entscheidungen.yaml"
+
+    def test_gate_trennt_die_beiden_toepfe(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            qp, dp = self._queue(tmp)
+            alle, _, tool = pg.fakten_befund_failures(["a"], queue_path=qp,
+                                                      decisions_path=dp)
+            self.assertFalse(tool)
+            self.assertEqual(len(alle["a"]), 2, "Default bleibt fail-closed")
+            verfolgbar, _, _ = pg.fakten_befund_failures(
+                ["a"], queue_path=qp, decisions_path=dp, nur_verfolgbar=True)
+            self.assertEqual(len(verfolgbar["a"]), 1)
+            self.assertIn("mit Stelle", verfolgbar["a"][0])
+            ohne, fehler = pg.fakten_befund_ohne_anker(
+                ["a"], queue_path=qp, decisions_path=dp)
+            self.assertIsNone(fehler)
+            self.assertEqual(len(ohne["a"]), 1)
+            self.assertIn("ohne Stelle", ohne["a"][0])
+
+    def test_f4b_ist_in_der_ssot_deklariert_und_warnt(self):
+        # Ein Befund-Topf ohne Deklaration wäre ein Scheingrün (C19).
+        with open(Path(__file__).resolve().parents[2] / "data/release_scorecard.yaml",
+                  encoding="utf-8") as fh:
+            ssot = yaml.safe_load(fh)
+        checks = {c["id"]: c for c in ssot["checks"]}
+        self.assertIn("F4b-befund-ohne-anker", checks)
+        self.assertEqual(checks["F4b-befund-ohne-anker"]["wirkung"], "warnung")
+        self.assertEqual(checks["F4b-befund-ohne-anker"]["dimension"], "faktenalter")
+        self.assertEqual(checks["F4-fachbefund"]["wirkung"], "blockiert")
+
+    def test_warnung_schlaegt_nicht_als_bestanden_durch(self):
+        # Die Warnung muss das Artikelurteil färben (warnung), nicht grün.
+        ssot = {"checks": [{"id": "F4b-befund-ohne-anker", "dimension": "faktenalter",
+                            "wirkung": "warnung", "geltung": "alle"}]}
+        check = rs.check_register(ssot)["F4b-befund-ohne-anker"]
+        ergebnis = rs.check_ergebnis("a", check, {"F4b-befund-ohne-anker": ["x"]},
+                                     {}, {}, "standard")
+        self.assertEqual(ergebnis["status"], "warnung")
