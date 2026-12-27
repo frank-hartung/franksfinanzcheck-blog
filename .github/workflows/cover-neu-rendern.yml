@@ -50,7 +50,10 @@ jobs:
     # Varianten (JPEG/WebP/AVIF in allen Breiten) für zehn Cover braucht
     # deutlich länger als mit dem PyPI-Wheel. Das ist Rechenzeit, kein Hänger;
     # ein zu kleines Limit macht daraus einen Abbruch.
-    timeout-minutes: 180
+    # 300 Minuten (27.12.2026, gemessen): Ein Renderwechsel betrifft den
+    # ganzen Bestand – 184 Cover werden gemessen, gerendert und erneut
+    # gemessen. Mit 180 Minuten war der Lauf am Limit, nicht am Ziel.
+    timeout-minutes: 300
 
     steps:
       - name: Repository auschecken
