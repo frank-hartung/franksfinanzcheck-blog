@@ -9,7 +9,8 @@
     "Panniantong/Agent-Reach": "https://github.com/Panniantong/Agent-Reach/blob/main/LICENSE",
     "emilkowalski/skills": "https://github.com/emilkowalski/skills/blob/main/LICENSE",
     "charlie947/social-media-skills": "https://github.com/charlie947/social-media-skills/blob/main/LICENSE",
-    "DietrichGebert/ponytail": "https://github.com/DietrichGebert/ponytail/blob/main/LICENSE"
+    "DietrichGebert/ponytail": "https://github.com/DietrichGebert/ponytail/blob/main/LICENSE",
+    "NVIDIA/SkillSpector": "https://github.com/NVIDIA/SkillSpector/tree/c41a67a6e4a1832d0af964e4880f3f930863f602"
   },
   "notiz": {
     "anthropics/skills": "Das Upstream-Repo trägt zusätzlich THIRD_PARTY_NOTICES.md in der Root; die drei hier genutzten Skills (frontend-design, skill-creator, webapp-testing) bringen je eine eigene LICENSE.txt (Apache-2.0) mit, die unverändert kopiert ist.",
@@ -353,6 +354,10 @@
     },
     "webapp-testing": {
       "quelle": "anthropics/skills",
+      "lizenz": "Apache-2.0"
+    },
+    "skill-inspector": {
+      "quelle": "NVIDIA/SkillSpector",
       "lizenz": "Apache-2.0"
     }
   },

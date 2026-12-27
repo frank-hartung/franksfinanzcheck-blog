@@ -26,6 +26,8 @@
 > zielführende Ausführung) stehen als eigene, immer gültige Sektion in
 > `CLAUDE.md` – ergänzend zu `ponytail`, nicht doppelt hier.
 
+Neue externe Agent-Skills vor Installation mit `.claude/skills/skill-inspector/SKILL.md` prüfen (SkillSpector-Scan ohne LLM plus manuelle Quellenprüfung); bei fehlender CLI den fehlenden statischen Scan ausdrücklich nennen. SkillSpector ist kein allgemeiner Code-Scanner: neue normale Codeänderungen weiter mit den bestehenden Repo-Gates prüfen.
+
 ## 2. Gezielt suchen, nicht das ganze Repo laden
 
 Beginne im Pfad oder Ordner der Aufgabe (z. B. `content/`, `layouts/`,

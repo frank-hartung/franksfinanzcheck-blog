@@ -504,6 +504,12 @@
       "sourceType": "github",
       "skillPath": "skills/ponytail/SKILL.md",
       "computedHash": "061f887d9e3e735f85db3be3655a8936a00f24d5fb65ac4ab74a968a770fe342"
+    },
+    "skill-inspector": {
+      "source": "NVIDIA/SkillSpector",
+      "sourceType": "github",
+      "computedHash": "3ada5cd9350f0e4a46bf5103e6617cc2dc16049e29da0ba12f38232c06966398",
+      "skillPath": "skills/skill-inspector/SKILL.md"
     }
   }
 }
