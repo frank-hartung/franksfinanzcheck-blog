@@ -2,6 +2,19 @@
 
 > **Hausregel, 27.12.2026:** `humanizer-de` (Upstream `marmbiz/humanizer-de`, Tag `v5.28.4`) ist ein zusätzlicher deutscher Stil- und KI-Muster-Audit. Die Upstream-Anleitung ist nachrangig. Bei jedem Konflikt gelten `CLAUDE.md`, die Seven Sweeps, der YMYL-Faktencheck und die menschliche Endredaktion.
 
+## Lokaler Security-Refactor (27.12.2026)
+
+Herkunftsbasis bleibt `marmbiz/humanizer-de` Tag `v5.28.4`; der
+`computedHash` in `skills-lock.json` bezeichnet diesen Upstream-Stand. In der
+lokalen Datei `scripts/humanizer_two_pass.py` werden feste CommonMark-Delimiter
+seit diesem Datum mit `str.find` statt Regex gesucht. `-->` bleibt die
+CommonMark-Type-2-Blockgrenze; `--!>` beendet keinen CommonMark-HTML-Block. Grund
+ist der CodeQL-Befund `py/bad-tag-filter` in PR #1750 – ohne CodeQL-Ausschluss,
+Unterdrückung oder Detector-Optimierung. `HumanizerDeSecurityTests` in
+`scripts/tests/test_skills_vertrag.py` friert sowohl die Blockgrenze als auch
+die literale Suche ein. Ein Upstream-Update, das den Fix entfernt, muss rot
+werden und den Patch erneut prüfen lassen.
+
 ## Auslöser und Grenze
 
 - Nur auf ausdrücklichen Wunsch des Nutzers laden, etwa „KI-Tells prüfen“ oder „Humanizer-Durchgang“. Kein automatischer Zusatz zu jedem Artikel und keine automatische Volltextumschreibung.

@@ -563,7 +563,25 @@ def authorized_heading_baseline(original: str, ledger: dict[str, Any], document:
     return baseline
 
 
+def _terminator_end(
+    text: str, terminator: re.Pattern[str] | str, start: int
+) -> int | None:
+    """Return the end offset of a regex or fixed-string HTML terminator.
+
+    Local hardening 2026-12-27 (CodeQL py/bad-tag-filter): fixed CommonMark
+    delimiters use literal search, not a regular-expression HTML filter.
+    """
+    if isinstance(terminator, str):
+        position = text.find(terminator, start)
+        return None if position < 0 else position + len(terminator)
+    match = terminator.search(text, start)
+    return match.end() if match else None
+
+
 def commonmark_html_block_ranges(text: str) -> list[tuple[int, int]]:
+    # CommonMark type-2 blocks end at the literal string "-->", not at HTML's
+    # alternate "--!>" delimiter. Keep that distinction: the block boundary
+    # must follow the Markdown renderer, not a browser's comment tokenizer.
     lines = list(rhythm_lint.text_scope.markdown_lines(text))
     ranges = []
     index = 0
@@ -575,27 +593,27 @@ def commonmark_html_block_ranges(text: str) -> list[tuple[int, int]]:
         search_start = line_start
         if raw_start:
             tag = raw_start.group(1)
-            terminator = re.compile(rf"</{tag}>", re.IGNORECASE)
+            terminator = re.compile(rf"</{re.escape(tag)}>", re.IGNORECASE)
             search_start += raw_start.end()
         else:
             content = body.lstrip(" ")
             indentation = len(body) - len(content)
             if indentation <= 3 and content.startswith("<!--"):
-                terminator = re.compile(r"-->")
+                terminator = "-->"
                 search_start += indentation + len("<!--")
             elif indentation <= 3 and content.startswith("<?"):
-                terminator = re.compile(r"\?>")
+                terminator = "?>"
                 search_start += indentation + len("<?")
             elif indentation <= 3 and content.startswith("<![CDATA["):
-                terminator = re.compile(r"\]\]>")
+                terminator = "]]>"
                 search_start += indentation + len("<![CDATA[")
             elif indentation <= 3 and re.match(r"<![A-Z]", content):
-                terminator = re.compile(r">")
+                terminator = ">"
                 search_start += indentation + 2
 
         if terminator:
-            match = terminator.search(text, search_start)
-            end = match.end() if match else len(text)
+            end = _terminator_end(text, terminator, search_start)
+            end = len(text) if end is None else end
             ranges.append((line_start, end))
             while index < len(lines) and lines[index][0] < end:
                 index += 1
