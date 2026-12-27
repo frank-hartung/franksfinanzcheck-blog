@@ -45,7 +45,12 @@ jobs:
     # „not a supported wheel" (gemessen, Lauf 52141809318). Das Repo pinnt
     # aus genau diesem Grund 135× auf ubuntu-24.04.
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+        # 180 statt 40 (gemessen, Lauf 52141895147): Das selbst gebaute
+    # Patchwerk-Wheel ist unbeschleunigt gebaut – Zeichnen plus responsive
+    # Varianten (JPEG/WebP/AVIF in allen Breiten) für zehn Cover braucht
+    # deutlich länger als mit dem PyPI-Wheel. Das ist kein Hänger, sondern
+    # Rechenzeit; ein zu kleines Limit macht daraus einen Abbruch.
+    timeout-minutes: 180
 
     steps:
       - name: Repository auschecken
