@@ -49,6 +49,21 @@ f4_autopilot:
   # Ein Befund, den die KI als „unklar“ einstuft, wird an derselben
   # Fassung frühestens nach so vielen Tagen erneut vorgelegt.
   wiederholung_nach_tagen: 7
+  # 27.12.2026 (Vorgang WF-AFEB-Nachlauf): Scheitert der KI-Aufruf am
+  # TRANSPORT (HTTP 429, „keine verwertbare Antwort“), ist das kein
+  # fachliches „unklar“. Bis zum 26.12. hinterließ so ein Fehlschlag
+  # keine Spur – dieselben ersten 30 Befunde belegten jeden Tag das
+  # ganze Tagesbudget, 22 von 30 ohne jeden Zustandseintrag, während
+  # 600+ Befunde dahinter nie an die Reihe kamen. Ein Transportfehler
+  # wird jetzt verbucht und bekommt eine kurze Sperre; er zählt
+  # ausdrücklich NICHT auf `versuche` (sonst würde ein Ausfall
+  # reihenweise Befunde „im Zweifel streichen“).
+  ausfall_wiederholung_nach_tagen: 2
+  # So viele Transport-Fehlschläge IN FOLGE gelten als Ausfall des Kanals
+  # (nicht des einzelnen Befunds). Danach stellt der Lauf die KI-Stufe für
+  # diesen Tag ein: 30 Aufrufe gegen eine tote Leitung sind kein Fortschritt,
+  # sondern nur eine weitere 429-Wand. Der nächste Lauf prüft neu.
+  transport_ausfall_grenze: 5
   # Höchstens so viele Ersetzungen je Befund (Minimal-Eingriff).
   max_korrekturen_je_befund: 3
   # Live-Artikel zuerst; Entwürfe erst, wenn kein Live-Befund offen ist.

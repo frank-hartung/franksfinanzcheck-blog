@@ -115,8 +115,18 @@ vorsichtigeren Modus. Den Autopiloten schaltet nie ein Fehler ein.
 
 - SSOT: `data/betriebsmodell.yaml`. Lesen nur über `scripts/betriebsmodell.py`
   (`--status`, `--modus`, `--tickets-erlaubt`).
-- F4: `scripts/f4_autopilot.py` (Regeln 0–6 im Kopf der Datei, `--selftest`).
+- F4: `scripts/f4_autopilot.py` (Regeln 0–7 im Kopf der Datei, `--selftest`).
   Der Aufruf steht in `.github/workflows/faktenfrische.yml`.
+  **Die Durchsatzgrenze ist das Modell-Kontingent, nicht der Wille:**
+  `f4_autopilot.max_befunde_pro_lauf` (30) Urteile pro Lauf, ein Lauf pro Tag –
+  und jede Schließung braucht nach Regel 5 **zwei** Urteile an derselben
+  Fassung, mindestens `wiederholung_nach_tagen` (7) auseinander. Wer den
+  Rückstand schneller abbauen will, dreht an diesen beiden Zahlen in der
+  SSOT; mehr Läufe oder ein größeres Kontingent beim Hoster.
+  **Ein 429 ist kein Fachbefund (Regel 7, 27.12.2026):** Antwortet der Kanal
+  nicht, wird das verbucht (`ki_fehler`) und kurz gesperrt – es zählt nie auf
+  `versuche`. Liefert er mehrfach in Folge nichts, stellt der Lauf die KI-Stufe
+  ein (`transport_ausfall_grenze`), statt das Budget zu verbrennen.
 - Gesperrte Live-Artikel: `scripts/hochrisiko_rueckhalt.py` (Deploy-Schritt
   „YMYL-Bestand“).
 - Tickets: `alert_router.route(..., menschen_tickets=False)`, plus die
