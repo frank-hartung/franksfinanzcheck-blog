@@ -6,7 +6,7 @@ rules:
   - id: AE1
     path: SKILL.md
     message: "SKILL.md (partial)"
-    reason: "Lines 103 and 207 list files to inspect as untrusted input; they do not grant the skill permission to access arbitrary files."
+    reason: "The source inspection and manual fallback lists mention SKILL.md as untrusted input; they do not grant permission to access arbitrary files."
   - id: RA1
     path: SKILL.md
     message: "self-update"
