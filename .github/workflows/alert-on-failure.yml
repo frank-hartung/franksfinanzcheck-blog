@@ -176,6 +176,7 @@ on:
       - "Premium-Governance"
       - "n8n-Abnahme-Wache"   # HIGHEND 28.12.2026: Die tägliche Existenz-Pflicht für die Host-Abnahme (fehlende/veraltete Evidenz zum n8n-Pin) – ohne diesen Eintrag alarmierte ein roter Tageslauf niemanden, und die Quell-CI wäre für denselben offenen Punkt dauerhaft rot (Alarmermüdung)
       - "Sicherheits-Wache"   # AUDIT 15.10.2026 (F-01..F-10): Header, Inhalts-HTML, Worker-Betrieb (Budget/Bot-Schutz/Exporte) und die n8n-Kette – ein still roter Lauf wäre der Rückfall in genau die Befunde, die das Audit belegt hat
+      - "SkillSpector · externe Skills"  # Main-Lauf des neuen Skill-Gates: ein roter Scan darf nicht still bleiben.
       - "Cloudflare-Worker deployen"   # WF-E813 (26.10.2026): Der Deploy ist der Heilungsschritt der Sicherheits-Wache (Runbook D2) und stand dennoch seit 25.10. still rot – fail-closed wegen fehlendem Produktions-Zugang, ohne eine einzige Meldung
       # Befund PR #1514 (Blogautomatik): Der Deploy-Weg des externen Taktgebers.
       # Ein still roter Lauf hieße: Der Wiederanlauf der Blog-Wachen ist nicht
