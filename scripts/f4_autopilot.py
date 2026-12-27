@@ -1018,6 +1018,14 @@ def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = 
              if b.get("entscheidbar")]
     if nur_slug:
         offen = [b for b in offen if b["slug"] == nur_slug]
+    # Befunde ohne Textanker (Entscheidung 27.12.2026): kein Regelwerk kann sie
+    # zu Ende bringen – weder streichbar (die Stelle ist unbekannt) noch
+    # belegbar. Sie kosten deshalb KEIN KI-Budget mehr; die 121 Befunde (18 %)
+    # blockierten bisher jeden Lauf, in dem die Kopfzeile der Liste ohnehin
+    # schon an der Quote hing. Sie bleiben offen und sichtbar (F4b-Warnung,
+    # Fachakte) – nichts wird entschieden, nur nicht mehr vergeblich gefragt.
+    ohne_anker = [b for b in offen if not b.get("verfolgbar")]
+    offen = [b for b in offen if b.get("verfolgbar")]
 
     def ist_live(slug: str) -> bool:
         pfad = POSTS / slug / "index.md"
@@ -1052,7 +1060,10 @@ def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = 
     historie = Historie()
     state = state_laden()
     state.setdefault("befunde", {})
-    bilanz = {"aktiv": True, "offen_vorher": len(offen), "geprueft": 0, "erledigt": 0,
+    # `offen_vorher` bleibt die volle Zahl (nichts wird weggerechnet); die
+    # ankerlosen Befunde stehen als eigener Posten daneben.
+    bilanz = {"aktiv": True, "offen_vorher": len(offen) + len(ohne_anker),
+              "ohne_anker": len(ohne_anker), "geprueft": 0, "erledigt": 0,
               "korrigiert": 0, "unklar": 0, "offen": 0, "artikel_geaendert": 0,
               "ki_aufrufe": 0, "ki_ausfall": 0, "ki_ausgesetzt": False,
               "ki_anbieter": anbieter, "fehler": []}
@@ -1183,6 +1194,14 @@ def bericht(bilanz: dict, apply: bool) -> str:
         f"· unklar (Wiedervorlage): {bilanz['unklar']} · offen: {bilanz['offen']}",
         f"- Artikel geändert: {bilanz['artikel_geaendert']}",
     ]
+    if bilanz.get("ohne_anker"):
+        # Sichtbar bleiben, aber nicht mehr vergeblich fragen: Diese Befunde
+        # nennt der Prüfer ohne Stelle im Artikel – sie sind weder streichbar
+        # noch belegbar (Entscheidung 27.12.2026).
+        zeilen.append(f"- **ohne Textanker: {bilanz['ohne_anker']}** – nicht "
+                      "abarbeitbar, kein KI-Budget, kein Freispruch; der "
+                      "nächste fällige Prüflauf erhebt sie mit Stelle neu "
+                      "(Warnung `F4b-befund-ohne-anker`)")
     if bilanz.get("ki_ausfall"):
         # Ein Ausfall darf nicht wie „nichts zu tun“ aussehen. Bis zum
         # 26.12.2026 hinterließ er keine Spur, und derselbe Befund kostete

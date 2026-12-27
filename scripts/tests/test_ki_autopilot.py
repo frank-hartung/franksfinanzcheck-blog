@@ -476,6 +476,28 @@ class Transportausfall(unittest.TestCase):
                                        "artikel": {}}, []),
                          rs.EXIT_WERKZEUGFEHLER)
 
+    def test_lauf_trennt_befunde_ohne_textanker(self):
+        """121 Befunde (18 %) belegten Slots, die kein Urteil je schließen kann."""
+        befunde = [
+            {"id": "b1", "slug": "gibts-nicht-a", "typ": "praezision",
+             "stelle": "Ein Satz.", "text": "mit Stelle", "entscheidbar": True,
+             "verfolgbar": True, "fassung_status": "aktuell", "alter_tage": 3},
+            {"id": "b2", "slug": "gibts-nicht-b", "typ": "praezision",
+             "stelle": "", "text": "ohne Stelle", "entscheidbar": True,
+             "verfolgbar": False, "fassung_status": "aktuell", "alter_tage": 3},
+        ]
+        with unittest.mock.patch(
+                "faktenfrische_befund_ledger.befunde_mit_status", return_value=befunde):
+            bilanz = ap.lauf(apply=False, nur_deterministisch=True)
+        self.assertEqual(bilanz["ohne_anker"], 1)
+        self.assertEqual(bilanz["offen_vorher"], 2,
+                         "nichts wird weggerechnet – nur getrennt ausgewiesen")
+        self.assertEqual(bilanz["geprueft"], 0,
+                         "ohne Textanker wird kein Budget verbraucht")
+        text = ap.bericht(bilanz, apply=False)
+        self.assertIn("ohne Textanker: 1", text)
+        self.assertIn("kein Freispruch", text)
+
     def test_sperre_und_grenze_stehen_in_der_ssot(self):
         """Zwei Zahlen mit Folgen gehören in die SSOT, nicht in den Code."""
         einst = bm.f4_einstellungen()

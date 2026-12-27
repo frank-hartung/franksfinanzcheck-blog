@@ -679,12 +679,27 @@ def sammle(live_slugs: list[str], heute: dt.date,
         tool_fehler["F1-faktenfrische"] = f"Faktenfrische nicht auswertbar: {exc}"
 
     try:
-        befund_fail, befund_warn, befund_tool = publish_gate.fakten_befund_failures(live_slugs)
+        # Zwei Töpfe, zwei Checks (Entscheidung 27.12.2026):
+        #   F4  – Befunde mit Schließweg → blockierend wie bisher
+        #   F4b – Befunde ohne Textanker → warnend, sichtbar, nicht abarbeitbar
+        # Vorher lag beides in einem Topf, und 16 von 55 gesperrten Artikeln
+        # hingen ausschließlich an Befunden, die kein Regelwerk je schließen
+        # kann – der Bestand war damit dauerhaft rot, ohne dass eine Handlung
+        # daraus folgte. Nichts wird dabei als erledigt verbucht.
+        befund_fail, befund_warn, befund_tool = publish_gate.fakten_befund_failures(
+            live_slugs, nur_verfolgbar=True)
         if befund_tool:
             tool_fehler["F4-fachbefund"] = befund_warn or "Fachbefunde nicht beweisbar"
         for slug, probleme in befund_fail.items():
             for problem in probleme:
                 _merke(befunde, slug, "F4-fachbefund", problem)
+        ohne_anker, ohne_fehler = publish_gate.fakten_befund_ohne_anker(live_slugs)
+        if ohne_fehler:
+            tool_fehler["F4b-befund-ohne-anker"] = ohne_fehler
+        for slug, probleme in ohne_anker.items():
+            for problem in probleme:
+                _merke(befunde, slug, "F4b-befund-ohne-anker", problem)
+        kontext["ohne_anker"] = sum(len(p) for p in ohne_anker.values())
     except Exception as exc:
         tool_fehler["F4-fachbefund"] = f"Fachbefund-Ledger nicht auswertbar: {exc}"
 
@@ -1155,6 +1170,12 @@ def report_schreiben(ergebnis: dict, ssot: dict, abgelaufene: list[dict],
               f"**{_de_zahl(befundlage.get('aeltester_tage'), 0)} Tage** · "
               f"Frist {befundlage.get('frist_tage')} Tage · "
               f"über der Frist: **{befundlage.get('ueber_frist')}**.")
+        if befundlage.get("ohne_anker"):
+            z(f"ohne Textanker: **{_de_zahl(befundlage.get('ohne_anker'), 0)}** "
+              "(nicht abarbeitbar – kein Regelwerk kann sie schließen, sie "
+              "bekommen kein KI-Budget, kein Freispruch. Warnung "
+              "`F4b-befund-ohne-anker`; der nächste fällige Prüflauf erhebt "
+              "sie mit Stelle neu.)")
             z("")
             if autopilot:
                 z("**Ein Prüfdatum schließt keinen Fachbefund.** F1 (Alter) und F4 "
@@ -1425,6 +1446,11 @@ def befundlage_ermitteln(heute: dt.date, live_slugs: list[str]) -> dict:
         "ueberholt": sum(1 for b in befunde if b["fassung_status"] == "ueberholt"),
         "ohne_fassung": sum(1 for b in befunde if b["fassung_status"] == "ohne-fassung"),
         "nicht_entscheidbar": sum(1 for b in befunde if not b.get("entscheidbar")),
+        # Entscheidung 27.12.2026: Befunde ohne Textanker sind offen, aber
+        # kein Regelwerk kann sie schließen – eigener Posten, eigene Warnung
+        # (`F4b-befund-ohne-anker`), nie als „erledigt“ verbucht.
+        "ohne_anker": sum(1 for b in befunde if not b.get("verfolgbar")),
+        "verfolgbar": sum(1 for b in befunde if b.get("verfolgbar")),
         "aeltester_tage": max((b.get("alter_tage") or 0) for b in befunde)
                           if befunde else None,
         "frist_tage": frist,

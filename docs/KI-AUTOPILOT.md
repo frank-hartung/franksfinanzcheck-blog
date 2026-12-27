@@ -55,6 +55,13 @@ Er arbeitet nach festen Regeln, nicht nach Gefühl:
   würde, wird verworfen (Lehre aus dem toten Link vom 07.12.2026).
 - **Keine falsche Unterschrift.** Seine Entscheidungen heißen immer „KI-Autopilot“,
   nie „Frank Hartung“. Deine früheren Entscheidungen bleiben unverändert stehen.
+- **Ohne Stelle wird nicht geraten.** Ein Befund, der die Stelle im Artikel nicht
+  nennt, ist weder streichbar (die Stelle ist unbekannt) noch belegbar. Er wird
+  nicht entschieden, nicht gelöscht und kostet kein KI-Budget: er steht als
+  Warnung `F4b-befund-ohne-anker` in der Scorecard und in der Befundakte, und der
+  nächste fällige Prüflauf desselben Artikels erhebt die Beobachtung mit Stelle
+  neu. **Kein Freispruch** – für alles, was einen Schließweg hat, blockiert F4
+  unverändert (Entscheidung 27.12.2026, 121 von 663 Befunden).
 - **Ehrlich zum Leser.** Jeder Artikel zeigt weiter „Mit KI erstellt oder bearbeitet“.
   Das verlangt die EU-KI-Verordnung (Art. 50), wenn kein Mensch mehr gegenliest.
 
@@ -127,6 +134,14 @@ vorsichtigeren Modus. Den Autopiloten schaltet nie ein Fehler ein.
   nicht, wird das verbucht (`ki_fehler`) und kurz gesperrt – es zählt nie auf
   `versuche`. Liefert er mehrfach in Folge nichts, stellt der Lauf die KI-Stufe
   ein (`transport_ausfall_grenze`), statt das Budget zu verbrennen.
+- **Textanker (Entscheidung 27.12.2026):** `faktenfrische_befund_ledger.ohne_textanker()`
+  ist die EINE Regel (Typ `praezision`/`veraltet` oder `luecke` **mit** Zahl und
+  ohne `stelle`). `befunde_mit_status()` liefert dazu `verfolgbar`. Der Autopilot
+  überspringt diese Befunde (eigener Posten `ohne_anker` in der Bilanz), das
+  Publish-Gate trennt sie in `fakten_befund_failures(nur_verfolgbar=True)` und
+  `fakten_befund_ohne_anker()` – der Deploy-Pfad bleibt beim strengen Default.
+  Ist ein Rückfallschutz-Register unlesbar, gilt **jeder** ankerlose Befund als
+  verfolgbar (fail-closed: er blockiert weiter, statt still freigegeben zu werden).
 - **Kanalbericht und Kanalwache (Entscheidung 27.12.2026):**
   Jeder schreibende Lauf legt `kanal` in `data/f4_autopilot_state.json` ab –
   `aufrufe`, `urteile`, `ausfaelle`, `ausgesetzt`, `ohne_urteil_tage`. Die

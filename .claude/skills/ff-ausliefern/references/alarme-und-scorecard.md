@@ -250,6 +250,11 @@ Der Herausgeber hat den Betrieb auf 100 % KI-Automatik umgestellt (D24):
   abschwächen oder als Beispiel kennzeichnen – nie neue Zahlen, Quellen oder
   Links. Versiegelte Artikel und Register-Slugs bleiben unberührt. Der
   menschliche Weg (`--entscheiden` mit Name) bleibt gültig und freiwillig.
+  **Befunde ohne Textanker (27.12.2026):** Nennt ein Befund keine Stelle im
+  Artikel, kann ihn kein Regelwerk schließen – er bekommt kein KI-Budget und
+  erscheint als Warnung `F4b-befund-ohne-anker` (F4 bleibt für alles mit
+  Schließweg blockierend). Nicht als „erledigt“ lesen: der nächste Prüflauf
+  erhebt die Beobachtung mit Stelle neu.
 - **Tickets:** Arbeits-Tickets an Menschen sperrt
   `scripts/betriebsmodell.py --tickets-erlaubt` (Exit 1 = gesperrt, jeder
   andere Ausgang = Altmodus). Technische Störmeldungen, ablaufende Zugänge und
