@@ -171,6 +171,9 @@ produktion:
   - skill: copy-editing
     rolle: "Endredaktion und KI-Tell-Entfernung – die deutsche Fassung liegt daneben"
     kanaele: [blog]
+  - skill: humanizer-de
+    rolle: "nur auf ausdrücklichen Wunsch: deutscher KI-Muster-/Naturalness-Audit als Zusatz zu ff-lektorat, ohne Fakten-, Autoren- oder Detector-Optimierung"
+    kanaele: [blog]
   - skill: marketing-psychology
     rolle: "Leserführung ohne Manipulation: Verlustaversion, Anker, Defaults"
     kanaele: [blog]
