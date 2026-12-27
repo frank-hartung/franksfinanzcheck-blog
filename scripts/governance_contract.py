@@ -537,6 +537,17 @@ GUARDS = [# ReDoS-Rückfallsperre (26.10.2026, Code-Scanning-Alert Nr. 87):
           # bleiben unangetastet. Bestätigung erst nach vollständigem Neubau
           # und Nachmessung; neuer Blocker/Werkzeugfehler ⇒ Byte-Rollback.
           "release_bestand_heiler.py",
+          # Urteil über einen roten Scorecard-Lauf (Vorgang WF-AFEB,
+          # 27.12.2026): Vom 23.11. bis 26.12.2026 meldete die tägliche
+          # Scorecard an JEDEM Tag einen Fehlalarm – mit dem Rat, den
+          # GROQ/GEMINI-Schlüssel zu prüfen, obwohl die Messung nie kaputt
+          # war (57 blockierte Artikel, `tool_fehler = {}`, Exit 1 nach
+          # Vertrag). Dieses Werkzeug trennt „Bestand blockiert“ (Zustand,
+          # Besitz KI-Autopilot, Kanal RELEASE-SCORECARD.md/BEFUND-AKTE.md)
+          # von „Werkzeug defekt“ (Alarm). Ohne Selbsttest im vertraglichen
+          # Minimum wäre die Trennschärfe selbst wieder eine unbewachte
+          # Zeile – und im Zweifel müsste sie rot bleiben (C14/C6).
+          "scorecard_lauf_urteil.py",
           # Auslieferungs-Isolation (09.10.2026, Bot-Watchdog #676): Der
           # neueste Artikel lag veröffentlichungsreif im Repo und lieferte
           # HTTP 404, weil der Deploy 13× in Folge am Scorecard-Schritt
