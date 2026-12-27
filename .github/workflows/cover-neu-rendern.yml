@@ -40,6 +40,17 @@ concurrency:
 jobs:
   rendern:
     name: Cover neu rendern (Wache entscheidet)
+    # NIE `ubuntu-latest`: Der Pillow-Pin ist ein cp312/linux_x86_64-Wheel.
+    # `ubuntu-latest` ist auf Python 3.13 gewandert – dort ist der Pin
+    # „not a supported wheel" (gemessen, Lauf 52141809318). Das Repo pinnt
+    # aus genau diesem Grund 135× auf ubuntu-24.04.
+    runs-on: ubuntu-24.04
+        # 180 statt 40 (gemessen, Lauf 52141895147): Das selbst gebaute
+    # Patchwerk-Wheel ist unbeschleunigt gebaut – Zeichnen plus responsive
+    # Varianten (JPEG/WebP/AVIF in allen Breiten) für zehn Cover braucht
+    # deutlich länger als mit dem PyPI-Wheel. Das ist kein Hänger, sondern
+    # Rechenzeit; ein zu kleines Limit macht daraus einen Abbruch.
+    timeout-minutes: 180
     runs-on: ubuntu-latest
     timeout-minutes: 40
 
@@ -50,6 +61,25 @@ jobs:
           fetch-depth: 0
 
       - name: Python-Abhängigkeiten (hashgesperrt)
+        # Reihenfolge wie im Deploy (dort bewährt, Lauf 52139816357 Schritt 5):
+        # erst der schlichte Aufruf, dann der PEP-668-Aufruf.
+        # Die Fehlermeldung wird als Annotation veröffentlicht: Ein roter
+        # Schritt ohne Text hat den Deploy zwei Tage lang blind gemacht.
+        run: |
+          set -o pipefail
+          pip_lauf() {
+            python3 -m "$@" > /tmp/pip.log 2>&1 && return 0
+            return 1
+          }
+          python3 -m pip --version
+          if python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" > /tmp/pip.log 2>&1; then
+            echo "Installation (schlicht) erfolgreich."
+          elif python3 -m pip install -q --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" > /tmp/pip.log 2>&1; then
+            echo "Installation (PEP 668) erfolgreich."
+          else
+            echo "::error title=Pip-Abhängigkeiten::$(tail -c 800 /tmp/pip.log | tr '\n' ' ')"
+            exit 1
+          fi
         run: |
           python3 -m pip install -q --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null \
             || python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
@@ -72,7 +102,10 @@ jobs:
           if [ "$TROCKEN" = "true" ]; then
             python3 scripts/cover_neu_rendern.py --trocken $ARGS
           else
-            python3 scripts/cover_neu_rendern.py --ja $ARGS
+            # `< /dev/null`: Ein Skript, das je nach Umgebung auf stdin
+            # wartet, wird hier zum Hänger ohne Meldung – das hat den ersten
+            # Lauf 40 Minuten gekostet (Lauf 52141895147).
+            python3 scripts/cover_neu_rendern.py --ja $ARGS < /dev/null
           fi
 
       - name: Änderungen prüfen und committen (nur bei grüner Wache)
