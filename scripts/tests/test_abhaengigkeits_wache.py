@@ -65,6 +65,28 @@ class ParserRequirementsTest(unittest.TestCase):
         text = "-r other.txt\nhttps://example.org/x-1.0.tar.gz\ngit+https://example.org/x.git\n"
         self.assertEqual(wache.parse_requirements(text), [])
 
+    def test_named_direct_url_wheel_is_exact_pin(self) -> None:
+        (anforderung,) = wache.parse_requirements(
+            "pillow @ https://example.org/pillow-13.0.1-cp312-cp312-linux_x86_64.whl\n"
+        )
+        self.assertEqual(anforderung.name, "pillow")
+        self.assertEqual(anforderung.version, "13.0.1")
+        self.assertEqual(anforderung.herkunft, "pin")
+
+    def test_named_direct_url_without_version_is_not_a_pin(self) -> None:
+        (anforderung,) = wache.parse_requirements(
+            "demo @ https://example.org/demo.whl\n"
+        )
+        self.assertEqual(anforderung.version, "")
+        self.assertEqual(anforderung.herkunft, "range")
+
+    def test_mixed_version_and_direct_url_is_not_a_pin(self) -> None:
+        (anforderung,) = wache.parse_requirements(
+            "pillow==13.0.1 @ https://example.org/pillow-13.0.1-cp312-cp312-linux_x86_64.whl\n"
+        )
+        self.assertEqual(anforderung.version, "")
+        self.assertEqual(anforderung.herkunft, "range")
+
     def test_wildcard_pin_ist_ein_bereich(self) -> None:
         (anforderung,) = wache.parse_requirements("pyyaml==6.0.*\n")
         self.assertEqual(anforderung.herkunft, "range")
@@ -157,6 +179,14 @@ class StrukturRegelnTest(unittest.TestCase):
         self.schreibe("requirements-ci.txt", "pypdf==6.21.2 \\\n    --hash=sha256:aa\n")
         befunde = wache.pruefe_struktur(self.root)
         self.assertIn(wache.REGEL_SSOT, [b.regel for b in befunde])
+
+    def test_a2_direkt_url_lock_bleibt_mit_quelle_synchron(self) -> None:
+        self.schreibe("requirements-ci.in", "pillow==13.0.1\n")
+        self.schreibe(
+            "requirements-ci.txt",
+            "pillow @ https://example.org/pillow-13.0.1-cp312-cp312-linux_x86_64.whl\n",
+        )
+        self.assertEqual(wache.pruefe_struktur(self.root), [])
 
     def test_a3_manifest_ohne_lock(self) -> None:
         self.schreibe("cloudflare/x/package.json", json.dumps({"devDependencies": {"wrangler": "4.0.0"}}))

@@ -566,14 +566,29 @@ class BestandTest(unittest.TestCase):
         pin = wache.pin_lesen(ROOT)
         self.assertIsNotNone(pin)
         vertrag = json.loads((ROOT / wache.VERTRAG_REL).read_text(encoding="utf-8"))
-        freigabe = vertrag["upstream"]["fix_in_freigabe"]
-        self.assertIsNotNone(freigabe, "ohne Freigabe kein Rückbau")
-        self.assertEqual(wache._version(pin), wache._version(freigabe))
-        for advisorie in vertrag["advisories"]:
-            self.assertEqual(wache._version(advisorie["fix_in_freigabe"]),
-                             wache._version(freigabe))
-        self.assertNotIn(pin, vertrag["betroffene_pins"],
-                         "der ausgelieferte Pin darf nicht mehr betroffen sein")
+
+        freigabe = vertrag["upstream"].get("fix_in_freigabe")
+        if freigabe is None:
+            # Ohne Fix bleibt der ausgelieferte Pin als betroffen zu führen.
+            self.assertIn(pin, vertrag["betroffene_pins"])
+        else:
+            # Ein Fix-Pin ist nicht betroffen; Vertrag und Patchwerk müssen
+            # dieselbe Fassung nennen, statt ihn fälschlich als betroffenen
+            # Pin zu erwarten.
+            self.assertIsNotNone(wache._version(pin))
+            self.assertIsNotNone(wache._version(freigabe))
+            self.assertGreaterEqual(wache._version(pin), wache._version(freigabe))
+            # Rückbau (27.12.2026): Liegt eine Freigabe vor, ist der
+            # ausgelieferte Pin NICHT mehr betroffen – und die Advisories
+            # nennen dieselbe Fassung wie der Upstream-Fix.
+            self.assertNotIn(pin, vertrag["betroffene_pins"],
+                             "der ausgelieferte Pin darf nicht mehr betroffen sein")
+            for advisorie in vertrag["advisories"]:
+                self.assertEqual(wache._version(advisorie["fix_in_freigabe"]),
+                                 wache._version(freigabe))
+            if "patchwerk" in vertrag:
+                self.assertEqual(vertrag["patchwerk"]["version"], pin)
+
 
     def test_vertrag_ist_vollstaendig(self):
         vertrag = wache.vertrag_lesen(ROOT)

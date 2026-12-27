@@ -87,6 +87,7 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
@@ -110,7 +111,7 @@ GHSA_KENNUNG = re.compile(r"^GHSA(-[0-9a-z]{4}){3}$")
 # es nicht – eine Ausnahme, die man erweitern kann, ist keine Grenze.
 # Module, die `pillow_haertung` NUR benutzen, um sie zu MESSEN oder zu prüfen.
 # Sie fallen nicht unter P2/P6: Die Wache selbst fährt die Eichprobe (P4), und
-# die Vertragstests der Wache prüfen das Messwerkzeug. Nach dem Rückbau (27.12.
+# die Vertragstests der Hache prüfen das Messwerkzeug. Nach dem Rückbau (27.12.
 # 2026, `haertung_aktiv: false`) ist `pillow_haertung.py` genau das geblieben:
 # ein Messwerkzeug – und ein Messwerkzeug darf seinen Messgegenstand nennen.
 OHNE_HAERTUNGSPFLICHT = frozenset({
@@ -363,29 +364,25 @@ def _version(text: str) -> tuple[int, int, int] | None:
             int(treffer.group("patch")))
 
 
-def _version_aus_url(url: str) -> str | None:
-    """Version aus dem Artefaktnamen einer Wheel-URL (`…/pillow-13.0.1-cp312-…`)."""
-    name = url.rstrip("\\").split("/")[-1]
-    treffer = re.search(r"-(\d+(?:\.\d+)+[0-9A-Za-z.]*?)-", name)
-    return treffer.group(1) if treffer else None
+def _version_aus_wheel_url(url: str) -> str | None:
+    """Liest die Version aus einem PEP-508-Wheel-Direkt-URL-Pin."""
+    dateiname = urllib.parse.unquote(urllib.parse.urlparse(url).path).rsplit("/", 1)[-1]
+    if not dateiname.endswith(".whl"):
+        return None
+    teile = dateiname[:-4].split("-")
+    if len(teile) < 5:
+        return None
+    version = teile[1]
+    return version if _version(version) is not None else None
 
 
 def pin_lesen(root: Path = ROOT) -> str | None:
     """Der ausgelieferte Pin aus `requirements-ci.txt` (hashgesperrte Quelle).
 
-    Drei Formen, aufsteigend nach Alter:
-      `pillow==X.Y.Z`                 – PyPI-Pin (Version nach `==`).
-      `pillow @ https://…/pillow-X.Y.Z-cp312-…whl`
-                                      – gültige PEP-508-Direktreferenz; die
-                                        Version steht im Artefaktnamen.
-      `pillow==X.Y.Z @ https://…`     – ALTFORM, nur noch gelesen. Sie ist
-                                        keine gültige Anforderung und lässt
-                                        `pip install --require-hashes -r …`
-                                        mit „Invalid requirement" scheitern
-                                        (gemessen 27.12.2026: jeder Job rot).
-
-    Die URL ist Herkunft, nicht Fassung; das Patchwerk-Wheel wird so
-    ausgeliefert (Regel A2: hash-gepinnt, aber per URL bezogen).
+    Normale Pins tragen die Version nach `==`. Der Patchwerk-Wheel wird als
+    gültiger PEP-508-Direkt-URL-Pin (`pillow @ https://…/pillow-X.Y.Z-….whl`)
+    ausgeliefert; seine Version steht im Wheel-Dateinamen. Die URL ist die
+    Herkunft, nicht eine zusätzliche Versionsspezifikation.
     """
     pfad = root / REQUIREMENTS_REL
     try:
@@ -393,16 +390,17 @@ def pin_lesen(root: Path = ROOT) -> str | None:
     except OSError:
         return None
     for zeile in text.splitlines():
-        roh = zeile.split("\\")[0].strip()
-        if roh.startswith("pillow=="):
-            version = roh.split("==", 1)[1].strip()
-            if " @ " in version:
-                version = version.split(" @ ", 1)[0].strip()
-            return version
-        if roh.startswith("pillow @"):
-            version = _version_aus_url(roh.split("@", 1)[1].strip())
-            if version:
+        gestutzt = zeile.strip()
+        direkt = re.match(r"^pillow\s*@\s*(\S+)", gestutzt)
+        if direkt:
+            version = _version_aus_wheel_url(direkt.group(1))
+            if version is not None:
                 return version
+        if gestutzt.startswith("pillow=="):
+            version = zeile.split("\\")[0].strip().split("==", 1)[1].strip()
+            if " @ " in version:
+                return None
+            return version
     return None
 
 
@@ -497,7 +495,7 @@ def pruefe_vertrag(root: Path, bericht: Bericht) -> tuple[dict | None, str | Non
     if pin is None:
         bericht.funde.append(Befund(
             REGEL_VERTRAG, REQUIREMENTS_REL, 0,
-            "kein exakter `pillow==<version>`-Pin gefunden – ohne Pin keine Aussage"))
+            "kein exakter Pillow-Pin (Version oder hash-gepinntes Wheel) gefunden – ohne Pin keine Aussage"))
         return None, pin
     if _version(pin) is None:
         bericht.funde.append(Befund(
@@ -1078,16 +1076,21 @@ def selbsttest() -> int:
             pruefe("G7 der Bestand hat einen Pin gelesen", echt.pin == pin_lesen(ROOT),
                    f"{echt.pin} vs {pin_lesen(ROOT)}")
 
-        # URL-Pins (Patchwerk-Wheel) tragen die Version vor dem `@` –
-        # die URL ist die Herkunft, nicht die Fassung. pin_lesen muss
-        # diese Form lesen, sonst wäre der Patchwerk-Pin ein Befund.
+        # PEP-508-Direkt-URL-Pins tragen die Version im Wheel-Dateinamen;
+        # die URL ist die Herkunft, nicht eine `==`-Spezifikation.
         url_baum = baue(files={"scripts/bild.py": _MUSTER_HAERTUNG},
-                       vertrag=_standard_vertrag(),
-                       pin="13.0.1 @ https://x/y.whl")
+                       vertrag=_standard_vertrag(), pin=None)
+        (url_baum / REQUIREMENTS_REL).write_text(
+            "pillow @ https://x/pillow-13.0.1-cp312-cp312-linux_x86_64.whl\n",
+            encoding="utf-8")
         pruefe("G8 URL-Pin liefert die Version (Patchwerk-Wheel)",
                pin_lesen(url_baum) == "13.0.1", f"{pin_lesen(url_baum)}")
         pruefe("G8b URL-Pin ist keine fehlende Version",
                _version(pin_lesen(url_baum) or "") == (13, 0, 1))
+        (url_baum / REQUIREMENTS_REL).write_text(
+            "pillow==13.0.1 @ https://x/pillow-13.0.1-cp312-cp312-linux_x86_64.whl\n",
+            encoding="utf-8")
+        pruefe("G8c ungültige Mischform ist fail-closed", pin_lesen(url_baum) is None)
     finally:
         for pfad in baeume:
             shutil.rmtree(pfad, ignore_errors=True)

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T11:38:16Z",
+  "generated_at": "2026-12-27T11:44:21Z",
   "modus": "apply",
   "status": "nichts-zu-heilen",
-  "basis_commit": "a06e7929593f198aa9c4ac1c10a66893954c1bef",
+  "basis_commit": "503ff02ec905efc845976a013dd83709b69ba650",
   "baseline_blocker": [
     [
       "2026-08-10-dsl-wechselbonus-sichern",
@@ -134,6 +134,14 @@
       "F4-fachbefund"
     ],
     [
+      "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
+      "F1-faktenfrische"
+    ],
+    [
+      "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest",
+      "F1-faktenfrische"
+    ],
+    [
       "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
       "F4-fachbefund"
     ],
@@ -234,6 +242,10 @@
       "F4-fachbefund"
     ],
     [
+      "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
+      "F1-faktenfrische"
+    ],
+    [
       "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife",
       "F4-fachbefund"
     ]
@@ -306,7 +318,7 @@
     "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten": "8e9a4a0e66debff0c2ab8ca198ae17e955e4f9a21a6ecd624aa977895926c16b",
     "2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle": "6c464c548824b5b108f42adf1cbbca85536812357c6eb8d20d1b605c4e34c152",
     "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": "e32fa0980e381bf269d9c2c494fc19f97ee2e5da2b0c4e7cf047d5c26285a4f2",
-    "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": "530f281563eac05a4502e20d9dc8f12af2912bdfba5e525403eba4810eb4009b",
+    "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": "fe0cf5a5897a020859d0d7680661d37358a89534e59e5ab8fa5e272608c5c69e",
     "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick": "a35bb02046f23da2f35e2424361371ae867b68fc4d5f5f64e46f1e72d007063e",
     "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": "2650e9fe6742cee2190119ca41dcfe48cbaaa7d853d707d4ca81f1f4b783a7a8",
     "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": "7a43b97fcd3e7e077d56364945d1fbbd27ffd795169586351bf662eb2b06077c",
@@ -328,12 +340,12 @@
     "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung": "70238944224fc812d54ed9e950ece242e0284d3958d5c549f61abbdaf102b430",
     "2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst": "85802803938c0d4257ae5b2a7b49406d14b45776faf63eb43a1014da5d4e4721",
     "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": "defcb0dde16ace5f81f3bff4a3edb82d307474debc44032482f54fc8e231f9ed",
-    "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": "20c139a220c59607d83bf0f8d9075e46495e018453a8166cf43a7bfb70f774b8",
+    "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": "53413daf40203cc8ccb1ed080ef539678c70ac29b6f379816d7181d720825021",
     "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": "799415cad6fa9722e8dbdb469a360fb4b44ca8fe254a4f223c72eee7c6c5bb52",
     "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": "e5c00e08b3a344d3975996530f07243e5c2ccb530356fa04978627ab0de1005d",
     "2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich": "e9df6ed54cfc4f11610b6e12e5b78ff5419e3a1c4e4ce99a1490dec11288b87a",
     "2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich": "510355ed055cf696720bba1449686eef96640a7d549747169e16e5ece06cd566",
-    "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen": "527bc7a3d44fec6ba034dfd8a88d19be79dfca03936277bbde0537b14a9de903",
+    "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen": "b0779f92d82ee0a15d250c5d1987227c1e607fb438d33d363494c8c2e458074d",
     "2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober": "91777eca37aa00d5e7bd191e6924690e20da4654e3fdd8f7b05ba409ec001646"
   },
   "artikel": [],
@@ -557,6 +569,20 @@
       ]
     },
     {
+      "slug": "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
+      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "checks": [
+        "F1-faktenfrische"
+      ]
+    },
+    {
+      "slug": "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest",
+      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "checks": [
+        "F1-faktenfrische"
+      ]
+    },
+    {
       "slug": "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
@@ -729,6 +755,13 @@
       "grund": "kein sicherer deterministischer Bestandsheiler",
       "checks": [
         "F4-fachbefund"
+      ]
+    },
+    {
+      "slug": "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
+      "grund": "kein sicherer deterministischer Bestandsheiler",
+      "checks": [
+        "F1-faktenfrische"
       ]
     },
     {

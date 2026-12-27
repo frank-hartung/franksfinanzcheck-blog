@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-27T11:28:01.637578+00:00",
-  "head": "67f851bf0b",
+  "signed_at": "2026-12-27T12:03:14.437973+00:00",
+  "head": "8bd1ae1962",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
@@ -60,43 +60,8 @@
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
   "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9",
-  "audit_start_sha256": "01704d265d687594425840a1c02df800ad1d59c834511286d920b3b491fdb2be",
+  "audit_start_sha256": "d09484251d0e0ee1d492fca53e12ae855500d117e4c5cb1a8c0d6b643971a990",
   "audit": [
-    {
-      "date": "2026-12-06",
-      "art": "set-current",
-      "head": "917203daf",
-      "geaendert": [
-        "scripts/redaktions_standard.py"
-      ],
-      "herkunft": [
-        {
-          "pfad": "scripts/redaktions_standard.py",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "d9b04e9f7",
-              "datum": "2026-12-05",
-              "betreff": "Draft: harden publication and findings safeguards (#1479)"
-            },
-            {
-              "sha": "7e399e83a",
-              "datum": "2026-11-23",
-              "betreff": "0-€-KI-Redundanz überall (4 Gratis-Provider), Runbook-T1 & Dauerheilung #1230 (#1346)"
-            },
-            {
-              "sha": "2e31f3cfb",
-              "datum": "2026-11-03",
-              "betreff": "fix(faktenfrische): F4 bekommt einen echten Schließweg – Dauer-Alarm #912 endet (#1038)"
-            }
-          ],
-          "commits_art": "letzte-commits"
-        }
-      ],
-      "files_sha256": "0e4403a4ae72de9ff6fd2a67e5beb9104d9ac9940532c6fb4f3ef06ec71b90c4",
-      "prev_sha256": null
-    },
     {
       "date": "2026-12-06",
       "art": "set-current",
@@ -120,7 +85,7 @@
         }
       ],
       "files_sha256": "03e8faf9a04c79d3a8ae8c4901fd8b146c70e8759a2d593e716cf942173fb879",
-      "prev_sha256": "01704d265d687594425840a1c02df800ad1d59c834511286d920b3b491fdb2be"
+      "prev_sha256": null
     },
     {
       "date": "2026-12-14",
@@ -473,7 +438,15 @@
       "art": "set-current",
       "head": "67f851bf0b",
       "geaendert": [],
-      "prev_sha256": "d01f722aa56f8b7e0af33e73b76d7cd766334f4a8253e9e3cb3df4f72618d032",
+      "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9",
+      "prev_sha256": "d01f722aa56f8b7e0af33e73b76d7cd766334f4a8253e9e3cb3df4f72618d032"
+    },
+    {
+      "date": "2026-12-27",
+      "art": "set-current",
+      "head": "8bd1ae1962",
+      "geaendert": [],
+      "prev_sha256": "49d379eac7efce8986d7fc8061fe10c908dcf2ea1c05ba3bdeda0d9c1c2f67dd",
       "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9"
     }
   ]

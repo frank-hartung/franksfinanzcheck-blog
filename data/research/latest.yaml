@@ -1,5 +1,5 @@
-generated_at: '2026-12-26T10:36:22Z'
-day: '2026-12-26'
+generated_at: '2026-12-27T10:42:41Z'
+day: '2026-12-27'
 mode: deterministic
 teams:
   trending:
@@ -251,60 +251,61 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'Bargeldlos bezahlen im Ausland: Die besten Karten ohne Gebühren'
-    pillar: konto-karten
-    signal: niche_hook
-    source: 'topics:Bargeldlos bezahlen im Ausland: Die besten Karten ohne Gebühren'
-    score: 0.55
-    keywords:
-    - Kreditkarte Ausland
-    - Auslandsgebühren vermeiden
-    - Reisekreditkarte
-  - topic: Checkliste für den Kauf einer Hausratversicherung
-    pillar: versicherungen
-    signal: niche_hook
-    source: topics:Checkliste für den Kauf einer Hausratversicherung
-    score: 0.55
-    keywords:
-    - Hausrat
-    - Versicherung
-    - Checkliste
-  - topic: Energieeffizienz zu Hause verbessern
+  - topic: 'Energieeffizienz im Haushalt: 5 einfache Maßnahmen'
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Energieeffizienz zu Hause verbessern
+    source: 'topics:Energieeffizienz im Haushalt: 5 einfache Maßnahmen'
     score: 0.55
     keywords:
-    - Energie
-    - Effizienz
-    - Zuhause
-  - topic: 'Girokonto für Studenten: Die besten kostenlosen Angebote'
+    - Energieeffizienz
+    - Haushalt
+    - Energie sparen
+  - topic: 'Kaffeemaschine: Kapseln, Pulver oder Vollautomat im Vergleich'
+    pillar: strom-sparen
+    signal: niche_hook
+    source: 'topics:Kaffeemaschine: Kapseln, Pulver oder Vollautomat im Vergleich'
+    score: 0.55
+    keywords:
+    - Kaffeemaschine Stromverbrauch
+    - Kapselmaschine Kosten
+    - Kaffee zuhause
+  - topic: 'Kreditkarte ohne Jahresgebühr: Die besten kostenlosen Karten'
     pillar: konto-karten
     signal: niche_hook
-    source: 'topics:Girokonto für Studenten: Die besten kostenlosen Angebote'
+    source: 'topics:Kreditkarte ohne Jahresgebühr: Die besten kostenlosen Karten'
     score: 0.55
     keywords:
-    - Girokonto Studenten
-    - Kostenloses Konto Studium
-    - Studentenkonto Vergleich
-  - topic: 'Risikolebensversicherung für Familien: Die richtige Summe finden'
-    pillar: versicherungen
+    - Kreditkarte ohne Gebühren
+    - Kreditkarten Vergleich
+    - Kostenlose Kreditkarte
+  - topic: Last-Minute Urlaubsangebote sichern
+    pillar: mietwagen
     signal: niche_hook
-    source: 'topics:Risikolebensversicherung für Familien: Die richtige Summe finden'
+    source: topics:Last-Minute Urlaubsangebote sichern
     score: 0.55
     keywords:
-    - Risikolebensversicherung
-    - Versicherungssumme berechnen
-    - Familie absichern
-  - topic: Versicherungen für dein Fahrzeug und dich
-    pillar: versicherungen
+    - Last Minute Urlaub
+    - Reiseangebote günstig
+    - Sommerurlaub Schnäppchen
+  - topic: 'Seniorenkonto: Worauf es bei Kontoführung und Zugang ankommt'
+    pillar: konto-karten
     signal: niche_hook
-    source: topics:Versicherungen für dein Fahrzeug und dich
+    source: 'topics:Seniorenkonto: Worauf es bei Kontoführung und Zugang ankommt'
     score: 0.55
     keywords:
-    - Versicherungen
-    - Fahrzeug
-    - Schutz
+    - Seniorenkonto
+    - Kontoführung Alter
+    - Bankzugang einfach
+  - topic: 'Weihnachtsbudget planen: Ohne Schulden durch die Feiertage'
+    pillar: frugalismus
+    signal: niche_hook
+    source: 'topics:Weihnachtsbudget planen: Ohne Schulden durch die Feiertage'
+    score: 0.55
+    keywords:
+    - Weihnachten Budget planen
+    - Weihnachten sparen
+    - Geschenkebudget
+    - Weihnachten ohne Schulden
 live_web:
   enabled: false
   findings: []

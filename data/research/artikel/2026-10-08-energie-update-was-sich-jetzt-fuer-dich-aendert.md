@@ -1,11 +1,11 @@
 # Faktenfrische: Energiepreise 2026: Strom- und Gasvertrag prüfen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-26 11:15 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-27 11:25 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Energiepreise 2026: Was du jetzt beim Strom- und Gasvertrag prüfen solltest, Energie Update, Energiepreise 2026, Energiepreise, Strom-, Gasvertrag, Gaspreisgarantie, Gastarif wechseln, Strompreis, Gaspreis, Energie, Heizkosten
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
@@ -36,9 +36,10 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Behauptung über steigende Preis‑Volatilität fehlt jede Datenbasis. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **praezision** – Allgemeine Aussage, dass Anbieter bei Festpreisen das Risiko übernehmen und einen Aufschlag kalkulieren, ist unbelegt. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
 
 ## Offene GEO-Punkte
 

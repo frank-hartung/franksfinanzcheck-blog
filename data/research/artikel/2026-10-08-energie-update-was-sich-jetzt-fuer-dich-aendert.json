@@ -1,16 +1,16 @@
 {
   "slug": "2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert",
   "titel": "Energiepreise 2026: Strom- und Gasvertrag prüfen",
-  "erzeugt": "2026-12-26 11:15 UTC",
+  "erzeugt": "2026-12-27 11:25 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 46,
+    "grund": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 47,
     "intervall": 45,
     "frist": "2026-12-25",
-    "restlaufzeit": -1
+    "restlaufzeit": -2
   },
   "geo": {
     "punkte": 6,
@@ -67,9 +67,22 @@
       "zitierbar": true
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Behauptung über steigende Preis‑Volatilität fehlt jede Datenbasis.",
+      "stelle": "Der Markt bewegt sich – Die Preise an den Märkten für Energie schwanken wieder stärker.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    },
+    {
+      "typ": "praezision",
+      "text": "Allgemeine Aussage, dass Anbieter bei Festpreisen das Risiko übernehmen und einen Aufschlag kalkulieren, ist unbelegt.",
+      "stelle": "Bei einem Festpreis ist das anders. Der Anbieter übernimmt das Risiko für die Dauer der Laufzeit. Er kalkuliert dafür einen Aufschlag in den Preis ein.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    }
+  ],
   "fehler": [],
   "fassung_sha256": "38cfe74c48d53bd20d14f057fce4c92d6fdc4c3521df2fa73b9c23de7974cc2a",
   "text_sha256": "c2cb285ec244e8662f690f754af41c7f39461acfc729dcf6fb82d7c4b8cc51e5",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
 }
