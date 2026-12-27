@@ -136,13 +136,17 @@ jobs:
         run: |
           set -euo pipefail
           PFADE="static/images/covers data content"
-          if [ -z "$(git status --porcelain -- $PFADE)" ]; then
+          # Kein `| head` in einer pipefail-Kette: head schließt die Pipe,
+          # git stirbt mit SIGPIPE (Exit 141) und der Lauf bricht ab, BEVOR
+          # committet ist. Die Liste wird deshalb in eine Variable gelesen.
+          AENDERUNGEN="$(git status --porcelain -- $PFADE)"
+          if [ -z "$AENDERUNGEN" ]; then
             echo "Kein Unterschied: die gespeicherten Cover sind mit dem Renderer reproduzierbar."
             exit 0
           fi
           echo "::warning::Cover weichen ab und wurden nachgezeichnet – die Dateiliste steht im Job-Log."
-          git status --porcelain -- $PFADE | head -50
-          ANZAHL="$(git status --porcelain -- static/images/covers | wc -l | tr -d ' ')"
+          printf '%s\n' "$AENDERUNGEN" | sed -n '1,50p'
+          ANZAHL="$(printf '%s\n' "$AENDERUNGEN" | grep -c '^.. static/images/covers/' || true)"
           if [ "$TROCKENLAUF" = "true" ]; then
             echo "Trockenlauf: $ANZAHL Cover würden ersetzt, es wird NICHT committet."
             exit 0

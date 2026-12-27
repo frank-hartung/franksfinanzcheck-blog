@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-27T15:48:35.646346+00:00",
-  "head": "5cbd51aaf2",
+  "signed_at": "2026-12-27T16:01:35.541800+00:00",
+  "head": "329960692d",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
@@ -60,33 +60,8 @@
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
   "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9",
-  "audit_start_sha256": "54c089fef510adbdf491243b567819654e42d4a60876b7d273388e4e92e50517",
+  "audit_start_sha256": "713da86d68f2fe1259e988f354aba24be80eb6c986d6163c12f02b7008d46bb6",
   "audit": [
-    {
-      "date": "2026-12-21",
-      "art": "heal",
-      "head": "e1649c6",
-      "geaendert": [
-        "data/skill_lizenzen.json"
-      ],
-      "herkunft": [
-        {
-          "pfad": "data/skill_lizenzen.json",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "e1649c6",
-              "datum": "2026-12-21",
-              "betreff": "chore(scorecard): Release-Scorecard aktualisiert + Live-Bestand versiegelt [skip ci]"
-            }
-          ],
-          "commits_art": "letzte-commits"
-        }
-      ],
-      "files_sha256": "b40063388b59010fc8751694f72d041465937b20242ddba164be261913ba4628",
-      "prev_sha256": null
-    },
     {
       "date": "2026-12-21",
       "art": "heal",
@@ -110,7 +85,7 @@
         }
       ],
       "files_sha256": "ce59f83df9a7f03fe4341ca71e9e9628ce6ebcaea6dac50633c8b97fbacfd53b",
-      "prev_sha256": "54c089fef510adbdf491243b567819654e42d4a60876b7d273388e4e92e50517"
+      "prev_sha256": null
     },
     {
       "date": "2026-12-21",
@@ -390,7 +365,15 @@
       "art": "set-current",
       "head": "5cbd51aaf2",
       "geaendert": [],
-      "prev_sha256": "085997f1e0c298baa156957018a0ac0b6f3e4bf9ef8837cfbb6e0f33a284639a",
+      "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9",
+      "prev_sha256": "085997f1e0c298baa156957018a0ac0b6f3e4bf9ef8837cfbb6e0f33a284639a"
+    },
+    {
+      "date": "2026-12-27",
+      "art": "set-current",
+      "head": "329960692d",
+      "geaendert": [],
+      "prev_sha256": "6b1a263a2dcf8ff03ce382393b8d463a34a70807230abcacaa7be00822e99f8b",
       "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9"
     }
   ]
