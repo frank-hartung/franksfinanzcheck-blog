@@ -160,7 +160,7 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `1b7c9b9cac0290f71242` | luecke | **neu** | 10 € in Zeile 56 gekennzeichnet · 25 € in Zeile 49 ohne Kennzeichnung | Aktuelle Wechselangebote ermöglichen oft Einsparungen von ca. 10 € bis 25 € pro Monat im Vergleich zu veralteten Best… |
+| `1b7c9b9cac0290f71242` | luecke | **neu** | 10 € in Zeile 13 gekennzeichnet · 25 € in Zeile 6 ohne Kennzeichnung | Aktuelle Wechselangebote ermöglichen oft Einsparungen von ca. 10 € bis 25 € pro Monat im Vergleich zu veralteten Best… |
 
 ### `1b7c9b9cac0290f71242`
 
@@ -168,8 +168,8 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 56: 10 € – gekennzeichnet („modellrechnung“)
-- Heute in Zeile 49: 25 € – **ohne** Kennzeichnung
+- Heute in Zeile 13: 10 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 6: 25 € – **ohne** Kennzeichnung
 
 ## `2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden`
 
@@ -235,7 +235,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `15d4cb6e0ced7db9fe34` | luecke | **neu** | 18.000 kWh in Zeile 42 ohne Kennzeichnung · 180 € in Zeile 42 ohne Kennzeichnung | Bei angenommenen 18.000 kWh im Jahr ergibt ein Cent Unterschied je kWh rechnerisch 180 € im Jahr. |
+| `15d4cb6e0ced7db9fe34` | luecke | **neu** | 18.000 kWh in Zeile 2 gekennzeichnet · 180 € in Zeile 42 gekennzeichnet | Bei angenommenen 18.000 kWh im Jahr ergibt ein Cent Unterschied je kWh rechnerisch 180 € im Jahr. |
 | `d1c2882100e34a8e3f00` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Ein sehr kleiner Preis je kWh geht oft mit einem hohen Grundpreis einher. |
 
 ### `15d4cb6e0ced7db9fe34`
@@ -244,8 +244,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 42: 18.000 kWh – **ohne** Kennzeichnung
-- Heute in Zeile 42: 180 € – **ohne** Kennzeichnung
+- Heute in Zeile 2: 18.000 kWh – gekennzeichnet („rechnerisch“)
+- Heute in Zeile 42: 180 € – gekennzeichnet („angenommen“)
 
 ### `d1c2882100e34a8e3f00`
 
@@ -278,16 +278,16 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `06c02adb918539c238ae` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Es fehlt der Hinweis auf den Regulierungsrahmen zur im Koalitionsvertrag angekündigten Weiterentwicklung der Elementa… |
-| `0b56f83262a9287aa88a` | luecke | **neu** | 8.000 € in Zeile 63 ohne Kennzeichnung · 15.000 € in Zeile 63 ohne Kennzeichnung | wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann |
+| `0b56f83262a9287aa88a` | luecke | **neu** | 8.000 € in Zeile 3 ohne Kennzeichnung · 15.000 € in Zeile 63 gekennzeichnet | wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann |
 | `1250f1754d0a4bb1bf2b` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Begründung für das Risiko bleibt vage. Die Fundstelle präzisiert, dass das finanzielle Risiko für Eigentümer durc… |
-| `271a1deaa6d916cbdf35` | luecke | **neu** | 580 € in Zeile 132 ohne Kennzeichnung · 285 € in Zeile 133 ohne Kennzeichnung · 395 € in Zeile 134 ohne Kennzeichnung · 735 € in Zeile 135 ohne Kennzeichnung | alter Standardtarif ... 580 € \| günstiger Basistarif ... 285 € \| starker Tarif ... 395 € \| teurer Filialtarif ...… |
+| `271a1deaa6d916cbdf35` | luecke | **neu** | 580 € in Zeile 65 ohne Kennzeichnung · 285 € in Zeile 66 ohne Kennzeichnung · 395 € in Zeile 67 ohne Kennzeichnung · 735 € in Zeile 68 ohne Kennzeichnung | alter Standardtarif ... 580 € \| günstiger Basistarif ... 285 € \| starker Tarif ... 395 € \| teurer Filialtarif ...… |
 | `3079351263f58920fe35` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt plötzlich klein |
 | `346b5e90d411e723678c` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Es fehlt die Einordnung der Marktsituation: Rund acht Millionen Wohngebäude in Deutschland sind aktuell nicht gegen H… |
 | `3c00a2866c1ae39221a6` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Es fehlt die Einordnung der Marktlage: Rund acht Millionen Wohngebäude in Deutschland verfügen aktuell über keinen Sc… |
 | `3f2884379fc837769bc7` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Elementarschutz ist oft ein extra Baustein |
 | `57081ee4e7dd07aeb8ad` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der Artikel nennt keine Marktdaten zur Verbreitung des Schutzes. Laut VZBV sind rund acht Millionen Wohngebäude in De… |
 | `5769c3c4a5d0d1633494` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Elementarschutz ist oft ein extra Baustein. |
-| `77f731c5501a6b8f3c6f` | luecke | **neu** | 420 € in Zeile 120 ohne Kennzeichnung · 500 € in Zeile 71 ohne Kennzeichnung · 380 € in Zeile 121 ohne Kennzeichnung · 1.000 € in Zeile 122 ohne Kennzeichnung · 340 € in Zeile 122 ohne Kennzeichnung | ohne Selbstbeteiligung \| 420 € \| 500 € Selbstbeteiligung \| 380 € \| 1.000 € Selbstbeteiligung \| 340 € |
+| `77f731c5501a6b8f3c6f` | luecke | **neu** | 420 € in Zeile 53 ohne Kennzeichnung · 500 € in Zeile 4 ohne Kennzeichnung · 380 € in Zeile 54 ohne Kennzeichnung · 1.000 € in Zeile 55 ohne Kennzeichnung · 340 € in Zeile 55 ohne Kennzeichnung | ohne Selbstbeteiligung \| 420 € \| 500 € Selbstbeteiligung \| 380 € \| 1.000 € Selbstbeteiligung \| 340 € |
 | `7890acbc296922e688ac` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Deklaration als "wichtigste Vergleichsregel" ist ein unbelegtes Pauschalurteil; die Fundstellen priorisieren stat… |
 | `7eb219afd71463c8f412` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der Artikel nennt die Klimakrise nicht als zentralen Treiber für das wachsende finanzielle Risiko durch zunehmendes E… |
 | `801e27d72e94324054bb` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert das finanzielle Risiko durch die Klimakrise u… |
@@ -317,8 +317,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 63: 8.000 € – **ohne** Kennzeichnung
-- Heute in Zeile 63: 15.000 € – **ohne** Kennzeichnung
+- Heute in Zeile 3: 8.000 € – **ohne** Kennzeichnung
+- Heute in Zeile 63: 15.000 € – gekennzeichnet („modellspanne“)
 
 ### `1250f1754d0a4bb1bf2b`
 
@@ -334,10 +334,10 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 132: 580 € – **ohne** Kennzeichnung
-- Heute in Zeile 133: 285 € – **ohne** Kennzeichnung
-- Heute in Zeile 134: 395 € – **ohne** Kennzeichnung
-- Heute in Zeile 135: 735 € – **ohne** Kennzeichnung
+- Heute in Zeile 65: 580 € – **ohne** Kennzeichnung
+- Heute in Zeile 66: 285 € – **ohne** Kennzeichnung
+- Heute in Zeile 67: 395 € – **ohne** Kennzeichnung
+- Heute in Zeile 68: 735 € – **ohne** Kennzeichnung
 
 ### `3079351263f58920fe35`
 
@@ -393,11 +393,11 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 120: 420 € – **ohne** Kennzeichnung
-- Heute in Zeile 71: 500 € – **ohne** Kennzeichnung
-- Heute in Zeile 121: 380 € – **ohne** Kennzeichnung
-- Heute in Zeile 122: 1.000 € – **ohne** Kennzeichnung
-- Heute in Zeile 122: 340 € – **ohne** Kennzeichnung
+- Heute in Zeile 53: 420 € – **ohne** Kennzeichnung
+- Heute in Zeile 4: 500 € – **ohne** Kennzeichnung
+- Heute in Zeile 54: 380 € – **ohne** Kennzeichnung
+- Heute in Zeile 55: 1.000 € – **ohne** Kennzeichnung
+- Heute in Zeile 55: 340 € – **ohne** Kennzeichnung
 
 ### `7890acbc296922e688ac`
 
@@ -534,8 +534,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `3fb91ad1e24531f1b5d1` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Der für App-Anbieter relevante Regulierungsrahmen (Zulassungspflicht für Kontoinformationsdienste) wird erwähnt, aber… |
-| `cd40b4a0eea8a19acc9d` | luecke | **neu** | 50 % in Zeile 9 gekennzeichnet | Die Angabe, dass Lebenshaltungskosten oft über 50 % des Nettoeinkommens liegen, ist ein unbelegtes Marktdatum. |
-| `d8da7955aa1fbea751c7` | luecke | **neu** | 42 ct in Zeile 118 ohne Kennzeichnung · 3.500 kWh in Zeile 118 ohne Kennzeichnung | Spezifische Marktdaten zu Strompreisen (42 ct/kWh) und DSL-Tarifen sowie der Referenzverbrauch (3.500 kWh) fehlen in… |
+| `cd40b4a0eea8a19acc9d` | luecke | **neu** | 50 % in Zeile 12 ohne Kennzeichnung | Die Angabe, dass Lebenshaltungskosten oft über 50 % des Nettoeinkommens liegen, ist ein unbelegtes Marktdatum. |
+| `d8da7955aa1fbea751c7` | luecke | **neu** | 42 ct in Zeile 38 gekennzeichnet · 3.500 kWh in Zeile 38 gekennzeichnet | Spezifische Marktdaten zu Strompreisen (42 ct/kWh) und DSL-Tarifen sowie der Referenzverbrauch (3.500 kWh) fehlen in… |
 
 ### `3fb91ad1e24531f1b5d1`
 
@@ -551,7 +551,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 9: 50 % – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 12: 50 % – **ohne** Kennzeichnung
 
 ### `d8da7955aa1fbea751c7`
 
@@ -559,8 +559,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 118: 42 ct – **ohne** Kennzeichnung
-- Heute in Zeile 118: 3.500 kWh – **ohne** Kennzeichnung
+- Heute in Zeile 38: 42 ct – gekennzeichnet („annahme“)
+- Heute in Zeile 38: 3.500 kWh – gekennzeichnet („annahme“)
 
 ## `2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub`
 
@@ -568,10 +568,10 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `53c3fde8e986e6560890` | luecke | 2026-12-19 · 3. Entscheidung | 15 % in Zeile 40 ohne Kennzeichnung · 25 % in Zeile 17 ohne Kennzeichnung | Die Behauptung, dass Flughafen‑Mietstationen 15 %‑25 % teurer sind, wird von der Verbraucherzentrale nicht bestätigt. |
+| `53c3fde8e986e6560890` | luecke | 2026-12-19 · 3. Entscheidung | 15 % in Zeile 4 ohne Kennzeichnung · 25 % in Zeile 5 ohne Kennzeichnung | Die Behauptung, dass Flughafen‑Mietstationen 15 %‑25 % teurer sind, wird von der Verbraucherzentrale nicht bestätigt. |
 | `86eddc83fca5e493c162` | luecke | 2026-12-19 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Aussage, dass die Kaution 3 bis 21 Werktage blockiert bleibt, ist nicht belegt. |
-| `89adecebaae75c147402` | luecke | 2026-12-19 · 3. Entscheidung | 0 € in Zeile 17 ohne Kennzeichnung · 5 € in Zeile 17 ohne Kennzeichnung · 12 € in Zeile 113 ohne Kennzeichnung | Die Aussage, dass eine „Zero‑Excess“-Option die Kaution komplett auf 0 € senkt und dafür 5 €‑12 € pro Tag kostet, wir… |
-| `a1a269b73a1b9c2dfc88` | luecke | 2026-12-19 · 3. Entscheidung | 3 € in Zeile 17 ohne Kennzeichnung · 8 € in Zeile 111 gekennzeichnet | Der Hinweis, dass eine Vollkasko ohne Selbstbeteiligung nur 3 €‑8 € pro Tag mehr kostet, fehlt in den Angaben der Ver… |
+| `89adecebaae75c147402` | luecke | 2026-12-19 · 3. Entscheidung | 0 € in Zeile 2 ohne Kennzeichnung · 5 € in Zeile 4 ohne Kennzeichnung · 12 € in Zeile 77 ohne Kennzeichnung | Die Aussage, dass eine „Zero‑Excess“-Option die Kaution komplett auf 0 € senkt und dafür 5 €‑12 € pro Tag kostet, wir… |
+| `a1a269b73a1b9c2dfc88` | luecke | 2026-12-19 · 3. Entscheidung | 3 € in Zeile 18 ohne Kennzeichnung · 8 € in Zeile 75 gekennzeichnet | Der Hinweis, dass eine Vollkasko ohne Selbstbeteiligung nur 3 €‑8 € pro Tag mehr kostet, fehlt in den Angaben der Ver… |
 
 ### `53c3fde8e986e6560890`
 
@@ -581,8 +581,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-11-23 (Frank Hartung (Betreiber-Freigabe über Arena-Session, 23.11.2026)) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
 
-- Heute in Zeile 40: 15 % – **ohne** Kennzeichnung
-- Heute in Zeile 17: 25 % – **ohne** Kennzeichnung
+- Heute in Zeile 4: 15 % – **ohne** Kennzeichnung
+- Heute in Zeile 5: 25 % – **ohne** Kennzeichnung
 
 ### `86eddc83fca5e493c162`
 
@@ -602,9 +602,9 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-11-23 (Frank Hartung (Betreiber-Freigabe über Arena-Session, 23.11.2026)) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
 
-- Heute in Zeile 17: 0 € – **ohne** Kennzeichnung
-- Heute in Zeile 17: 5 € – **ohne** Kennzeichnung
-- Heute in Zeile 113: 12 € – **ohne** Kennzeichnung
+- Heute in Zeile 2: 0 € – **ohne** Kennzeichnung
+- Heute in Zeile 4: 5 € – **ohne** Kennzeichnung
+- Heute in Zeile 77: 12 € – **ohne** Kennzeichnung
 
 ### `a1a269b73a1b9c2dfc88`
 
@@ -614,8 +614,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-11-23 (Frank Hartung (Betreiber-Freigabe über Arena-Session, 23.11.2026)) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
 
-- Heute in Zeile 17: 3 € – **ohne** Kennzeichnung
-- Heute in Zeile 111: 8 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 18: 3 € – **ohne** Kennzeichnung
+- Heute in Zeile 75: 8 € – gekennzeichnet („modellrechnung“)
 
 ## `2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps`
 
@@ -646,7 +646,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 | `98d628db587d892c4b1b` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Keine Quelle belegt, dass für die Grundversorgung strengere Regeln nach § 5 StromGVV/GasGVV gelten. |
 | `a695026c0271f3b73c46` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die pauschale Aussage, dass bei jeder einseitigen Preisänderung grundsätzlich Sonderkündigungsrecht besteht, ist zu a… |
 | `ae5c1cc959922995cf1b` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Keine Quelle belegt, dass beim Lieferantenwechsel der technische Anschluss unverändert bleibt und bei Verzögerung Gru… |
-| `d215addd22dea72c44df` | luecke | 2026-11-23 · 5. Entscheidung | 6 % in Zeile 28 ohne Kennzeichnung | Die Angabe, dass die Verbraucherzentrale etwa 6 % weniger Heizenergie pro Grad niedrigerer Raumtemperatur nennt, fehl… |
+| `d215addd22dea72c44df` | luecke | 2026-11-23 · 5. Entscheidung | 6 % in Zeile 38 ohne Kennzeichnung | Die Angabe, dass die Verbraucherzentrale etwa 6 % weniger Heizenergie pro Grad niedrigerer Raumtemperatur nennt, fehl… |
 
 ### `252413dcc16cea146beb`
 
@@ -718,7 +718,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > Volltext am 23.11.2026 geprüft (Welle 1): Die 6-%-Faustregel verlinkt im heutigen Text direkt auf den entsprechenden Ratgeber der Verbraucherzentrale.
 
-- Heute in Zeile 28: 6 % – **ohne** Kennzeichnung
+- Heute in Zeile 38: 6 % – **ohne** Kennzeichnung
 
 ## `2026-08-26-handytarif-vergleichen-2026-guenstige-tarife`
 
@@ -727,7 +727,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `0b4755213f0c38321710` | luecke | 2026-12-14 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Behauptung 'kein üblicher Wechselgewinn' ohne Daten |
-| `3e0c5fa74179e97866b8` | luecke | 2026-12-13 · 1. Entscheidung | 9,99 € in Zeile 40 gekennzeichnet | Preisangabe 9,99 € monatlich ohne Quelle |
+| `3e0c5fa74179e97866b8` | luecke | 2026-12-13 · 1. Entscheidung | 9,99 € in Zeile 2 ohne Kennzeichnung | Preisangabe 9,99 € monatlich ohne Quelle |
 | `ae90ebae2842ff9f97f1` | praezision | 2026-12-13 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Aussage über Downloadwert vs Gesprächsqualität ohne Beleg |
 | `b2611d9120121d0ad785` | praezision | 2026-12-14 · 2. Entscheidung | kein Wert genannt (Aussage/Präzision) | Empfehlung, nicht den günstigsten Tarif zu wählen, fehlt Beleg |
 | `fcb8168c18bd423c5180` | praezision | 2026-12-13 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Unterschiedliche Aufgaben von 2‑Jahres‑ vs monatlich kündbarem Vertrag ohne Beleg |
@@ -750,7 +750,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > [erledigt] Die Preisangabe von 9,99 € ist im Text explizit als Teil einer Modellrechnung ohne Bezug zu realen Marktangeboten gekennzeichnet. Gemäß Regel 1(b) ist der Befund damit erledigt. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]
 
-- Heute in Zeile 40: 9,99 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 2: 9,99 € – **ohne** Kennzeichnung
 
 ### `ae90ebae2842ff9f97f1`
 
@@ -831,8 +831,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `0443661e8d7a5606c3fb` | praezision | **neu** | 50 Euro in Zeile 60 gekennzeichnet | Die Haftungsgrenze von 50 Euro ist kein frei gewählter Modellwert, sondern die gesetzliche Obergrenze für Verbraucher… |
-| `1eb52ad82f673c85eda9` | luecke | **neu** | 5.000 € in Zeile 153 gekennzeichnet | Für die Angabe des üblichen Kreditrahmens (500 bis 5.000 €) fehlt ein Beleg durch Marktdaten oder eine Referenz auf V… |
+| `0443661e8d7a5606c3fb` | praezision | **neu** | 50 Euro in Zeile 4 ohne Kennzeichnung | Die Haftungsgrenze von 50 Euro ist kein frei gewählter Modellwert, sondern die gesetzliche Obergrenze für Verbraucher… |
+| `1eb52ad82f673c85eda9` | luecke | **neu** | 5.000 € in Zeile 66 gekennzeichnet | Für die Angabe des üblichen Kreditrahmens (500 bis 5.000 €) fehlt ein Beleg durch Marktdaten oder eine Referenz auf V… |
 | `9f45bc10131be5762a97` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Angesichts der laut Bundesbank-Prognose vom Dezember 2026 anhaltend erhöhten Inflation ist der Hinweis auf potenziell… |
 | `e6e0be7fa694284c30a3` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Das Versprechen, die 'besten Tarife' zu finden, ist ohne Nennung der Auswahlkriterien und der Marktabdeckung unpräzis… |
 
@@ -842,7 +842,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 60: 50 Euro – gekennzeichnet („modellwert“)
+- Heute in Zeile 4: 50 Euro – **ohne** Kennzeichnung
 
 ### `1eb52ad82f673c85eda9`
 
@@ -850,7 +850,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 153: 5.000 € – gekennzeichnet („beispielwert“)
+- Heute in Zeile 66: 5.000 € – gekennzeichnet („beispielwert“)
 
 ### `9f45bc10131be5762a97`
 
@@ -874,12 +874,12 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `20c08cb650ef6e24af64` | luecke | 2026-11-11 · 2. Entscheidung | 14,9 % in Zeile 116 gekennzeichnet | Der Ratgeber vernachlässigt bei der Kalkulation der Sparfähigkeit die massive Preissteigerung bei Energie (+14,9 %),… |
-| `37e0b592433e2bbbd9c7` | praezision | **neu** | 0,15 % in Zeile 267 gekennzeichnet | Die Angabe einer TER von 0,15 % für einen MSCI ACWI ist ein konkreter Marktwert, der weder durch die Fundstellen bele… |
+| `20c08cb650ef6e24af64` | luecke | 2026-11-11 · 2. Entscheidung | 14,9 % in Zeile 60 gekennzeichnet | Der Ratgeber vernachlässigt bei der Kalkulation der Sparfähigkeit die massive Preissteigerung bei Energie (+14,9 %),… |
+| `37e0b592433e2bbbd9c7` | praezision | **neu** | 0,15 % in Zeile 211 gekennzeichnet | Die Angabe einer TER von 0,15 % für einen MSCI ACWI ist ein konkreter Marktwert, der weder durch die Fundstellen bele… |
 | `472802b5f3447744f883` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die pauschale Behauptung über 'beste Tage' beim Market Timing ist ein Superlativ ohne messbare Datenbasis oder Verwei… |
-| `6aafb23c0c6dbb06ce3b` | veraltet | 2026-11-11 · 2. Entscheidung | 2 % in Zeile 5 ohne Kennzeichnung · 2,8 % in Zeile 116 gekennzeichnet | Die im Rechenbeispiel zur Realrendite genutzte Inflationsrate von 2 % ist veraltet; die vorläufige Rate für Oktober 2… |
-| `8b7142bcd60f15b3e6ce` | luecke | **neu** | 2,8 % in Zeile 116 gekennzeichnet · 14,9 % in Zeile 116 gekennzeichnet | Die genannten Inflationsdaten für Oktober 2026 (2,8 % Gesamt, 14,9 % Energie) werden durch die allgemeine Übersichtss… |
-| `a755f8339b5f0d339cba` | luecke | **neu** | 15 Jahre in Zeile 13 gekennzeichnet | Für den Referenzwert zur Risikoreduktion nach 15 Jahren fehlt die Nennung eines Absenders oder einer statistischen Ba… |
+| `6aafb23c0c6dbb06ce3b` | veraltet | 2026-11-11 · 2. Entscheidung | 2 % in Zeile 34 ohne Kennzeichnung · 2,8 % in Zeile 60 gekennzeichnet | Die im Rechenbeispiel zur Realrendite genutzte Inflationsrate von 2 % ist veraltet; die vorläufige Rate für Oktober 2… |
+| `8b7142bcd60f15b3e6ce` | luecke | **neu** | 2,8 % in Zeile 60 gekennzeichnet · 14,9 % in Zeile 60 gekennzeichnet | Die genannten Inflationsdaten für Oktober 2026 (2,8 % Gesamt, 14,9 % Energie) werden durch die allgemeine Übersichtss… |
+| `a755f8339b5f0d339cba` | luecke | **neu** | 15 Jahre in Zeile 50 ohne Kennzeichnung | Für den Referenzwert zur Risikoreduktion nach 15 Jahren fehlt die Nennung eines Absenders oder einer statistischen Ba… |
 
 ### `20c08cb650ef6e24af64`
 
@@ -889,7 +889,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > Der Befund ist am heutigen Text erledigt. Der Abschnitt „Energiepreise in der Kalkulation nicht vergessen“ nennt die Preissteigerung mit Quelle: „Energie ist dabei ein wesentlicher Posten: Energieprodukte kosteten laut Statistischem Bundesamt (Verbraucherpreisindex) im Oktober 2026 vorläufig 2,8 % mehr als ein Jahr zuvor“, ergänzt um die Quellenzeile (Destatis, Verbraucherpreisindex). Die frühere Feststellung „keine Energiepreise im Text“ ist durch diese spätere Ergänzung überholt.
 
-- Heute in Zeile 116: 14,9 % – gekennzeichnet („modellwert“)
+- Heute in Zeile 60: 14,9 % – gekennzeichnet („modellwert“)
 
 ### `37e0b592433e2bbbd9c7`
 
@@ -897,7 +897,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 267: 0,15 % – gekennzeichnet („beispielwert“)
+- Heute in Zeile 211: 0,15 % – gekennzeichnet („beispielwert“)
 
 ### `472802b5f3447744f883`
 
@@ -915,8 +915,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > Die veraltete 2-%-Rate ist ersetzt: „Bei der vorläufigen Inflationsrate für Oktober 2026 von 2,8 % (Statistisches Bundesamt, Verbraucherpreisindex) verliert das Geld jedes Jahr knapp 3 % seiner Kaufkraft; das ist ein Beispielwert.“
 
-- Heute in Zeile 5: 2 % – **ohne** Kennzeichnung
-- Heute in Zeile 116: 2,8 % – gekennzeichnet („modellwert“)
+- Heute in Zeile 34: 2 % – **ohne** Kennzeichnung
+- Heute in Zeile 60: 2,8 % – gekennzeichnet („modellwert“)
 
 ### `8b7142bcd60f15b3e6ce`
 
@@ -924,8 +924,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 116: 2,8 % – gekennzeichnet („modellwert“)
-- Heute in Zeile 116: 14,9 % – gekennzeichnet („modellwert“)
+- Heute in Zeile 60: 2,8 % – gekennzeichnet („modellwert“)
+- Heute in Zeile 60: 14,9 % – gekennzeichnet („modellwert“)
 
 ### `a755f8339b5f0d339cba`
 
@@ -933,7 +933,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 13: 15 Jahre – gekennzeichnet („modellwert“)
+- Heute in Zeile 50: 15 Jahre – **ohne** Kennzeichnung
 
 ## `2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum`
 
@@ -941,13 +941,13 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `0d14fa0214de37516ed3` | luecke | **neu** | 2,8 % in Zeile 174 ohne Kennzeichnung | Die Angabe einer Inflationsrate von 2,8 % für Oktober 2026 wird durch die Quelle nicht belegt, da diese auf den 14.08… |
-| `24f05ddc03ffdd50118f` | praezision | 2026-11-11 · 4. Entscheidung | 14,9 % in Zeile 111 gekennzeichnet | Die Kalkulation der Fixkostenersparnis bei Energie (Strom/Gas) ist unpräzise, da sie den aktuellen Preisanstieg von +… |
-| `27ba1df3c2fc5e700d86` | luecke | **neu** | 0,4 % in Zeile 151 gekennzeichnet | Die Preissteigerung bei Nahrungsmitteln (+0,4 %) für Oktober 2026 wird von der verlinkten Übersichtsseite nicht ausge… |
-| `4816322f061dfdc03bcd` | luecke | 2026-11-11 · 4. Entscheidung | 0,4 % in Zeile 151 gekennzeichnet | Bei den Einsparpotenzialen für Lebensmittel fehlt der Bezug zur aktuellen Preissteigerung von +0,4 % bei Nahrungsmitt… |
-| `7017065ee7c74c7ae452` | veraltet | 2026-11-11 · 4. Entscheidung | 2,8 % in Zeile 174 ohne Kennzeichnung | Der Artikel nutzt Kostenszenarien für 2024/2025, während aktuelle Daten für Oktober 2026 eine Inflationsrate von +2,8… |
-| `de65803a98a29f6d85bc` | luecke | **neu** | 14,9 % in Zeile 111 gekennzeichnet | Der Anstieg der Energiepreise um 14,9 % für Oktober 2026 ist in der verlinkten Übersicht nicht enthalten; zudem liegt… |
-| `e0b9b5930f1189f4bd09` | luecke | **neu** | 0 € in Zeile 7 ohne Kennzeichnung | Die Angabe eines kostenlosen Girokontos (0 €) erfolgt ohne Nennung von Bedingungen oder der Zielgruppe (z. B. Gehalts… |
+| `0d14fa0214de37516ed3` | luecke | **neu** | 2,8 % in Zeile 138 ohne Kennzeichnung | Die Angabe einer Inflationsrate von 2,8 % für Oktober 2026 wird durch die Quelle nicht belegt, da diese auf den 14.08… |
+| `24f05ddc03ffdd50118f` | praezision | 2026-11-11 · 4. Entscheidung | 14,9 % in Zeile 75 gekennzeichnet | Die Kalkulation der Fixkostenersparnis bei Energie (Strom/Gas) ist unpräzise, da sie den aktuellen Preisanstieg von +… |
+| `27ba1df3c2fc5e700d86` | luecke | **neu** | 0,4 % in Zeile 115 gekennzeichnet | Die Preissteigerung bei Nahrungsmitteln (+0,4 %) für Oktober 2026 wird von der verlinkten Übersichtsseite nicht ausge… |
+| `4816322f061dfdc03bcd` | luecke | 2026-11-11 · 4. Entscheidung | 0,4 % in Zeile 115 gekennzeichnet | Bei den Einsparpotenzialen für Lebensmittel fehlt der Bezug zur aktuellen Preissteigerung von +0,4 % bei Nahrungsmitt… |
+| `7017065ee7c74c7ae452` | veraltet | 2026-11-11 · 4. Entscheidung | 2,8 % in Zeile 138 ohne Kennzeichnung | Der Artikel nutzt Kostenszenarien für 2024/2025, während aktuelle Daten für Oktober 2026 eine Inflationsrate von +2,8… |
+| `de65803a98a29f6d85bc` | luecke | **neu** | 14,9 % in Zeile 75 gekennzeichnet | Der Anstieg der Energiepreise um 14,9 % für Oktober 2026 ist in der verlinkten Übersicht nicht enthalten; zudem liegt… |
+| `e0b9b5930f1189f4bd09` | luecke | **neu** | 0 € in Zeile 2 ohne Kennzeichnung | Die Angabe eines kostenlosen Girokontos (0 €) erfolgt ohne Nennung von Bedingungen oder der Zielgruppe (z. B. Gehalts… |
 
 ### `0d14fa0214de37516ed3`
 
@@ -955,7 +955,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 174: 2,8 % – **ohne** Kennzeichnung
+- Heute in Zeile 138: 2,8 % – **ohne** Kennzeichnung
 
 ### `24f05ddc03ffdd50118f`
 
@@ -965,7 +965,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > Der Preisanstieg steht mit Quelle im Artikel: „Laut vorläufigem Verbraucherpreisindex des Statistischen Bundesamts lagen die Energieprodukte im Oktober 2026 um +14,9 % über dem Vorjahreswert.“ Die Fixkostenrechnung ist damit auf dem aktuellen Stand.
 
-- Heute in Zeile 111: 14,9 % – gekennzeichnet („annahme“)
+- Heute in Zeile 75: 14,9 % – gekennzeichnet („annahme“)
 
 ### `27ba1df3c2fc5e700d86`
 
@@ -973,7 +973,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 151: 0,4 % – gekennzeichnet („orientierungswert“)
+- Heute in Zeile 115: 0,4 % – gekennzeichnet („orientierungswert“)
 
 ### `4816322f061dfdc03bcd`
 
@@ -983,7 +983,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > Der Bezug zu Nahrungsmitteln steht mit Quelle: „Nach dem Indexstand des Statistischen Bundesamts lagen Nahrungsmittel im Oktober 2026 um +0,4 % über dem Niveau des Vorjahresmonats.“ Die Einsparpotenziale sind damit eingeordnet.
 
-- Heute in Zeile 151: 0,4 % – gekennzeichnet („orientierungswert“)
+- Heute in Zeile 115: 0,4 % – gekennzeichnet („orientierungswert“)
 
 ### `7017065ee7c74c7ae452`
 
@@ -993,7 +993,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > Am heutigen Text geprüft (SHA-256 5bd6779ecdc7): Die Zahl steht weiterhin im Artikel, ist aber ausdrücklich als Modell-/Beispielwert gekennzeichnet: „## Ein Rechenbeispiel: Die Macht kleiner Beträge Nehmen wir ein bewusst vereinfachtes Beispielszenario zum Preisstand Oktober 2026 (Inflationsrate vorläufig 2,8 %, Statistisches Bundesamt, V“. Beanstandet war die Zahl OHNE Kennzeichnung; das trifft nicht mehr zu.
 
-- Heute in Zeile 174: 2,8 % – **ohne** Kennzeichnung
+- Heute in Zeile 138: 2,8 % – **ohne** Kennzeichnung
 
 ### `de65803a98a29f6d85bc`
 
@@ -1001,7 +1001,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 111: 14,9 % – gekennzeichnet („annahme“)
+- Heute in Zeile 75: 14,9 % – gekennzeichnet („annahme“)
 
 ### `e0b9b5930f1189f4bd09`
 
@@ -1009,7 +1009,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 7: 0 € – **ohne** Kennzeichnung
+- Heute in Zeile 2: 0 € – **ohne** Kennzeichnung
 
 ## `2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler`
 
@@ -1017,8 +1017,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `653abcc37c989926d117` | luecke | **neu** | 3.700 € in Zeile 22 gekennzeichnet | Realistisches Potenzial: Schon kleine Anpassungen sparen oft 1.200 bis 3.700 € pro Jahr als Beispielwert. |
-| `cb74cb9f7bbb1ee6169d` | luecke | **neu** | 7 % in Zeile 22 gekennzeichnet · 20 Jahre in Zeile 6 ohne Kennzeichnung · 150.000 € in Zeile 154 ohne Kennzeichnung | Legst du diese Summe jedes Jahr mit rund 7 % Rendite an, stehen nach 20 Jahren etwa 150.000 € auf dem Depot. |
+| `653abcc37c989926d117` | luecke | **neu** | 3.700 € in Zeile 116 gekennzeichnet | Realistisches Potenzial: Schon kleine Anpassungen sparen oft 1.200 bis 3.700 € pro Jahr als Beispielwert. |
+| `cb74cb9f7bbb1ee6169d` | luecke | **neu** | 7 % in Zeile 17 ohne Kennzeichnung · 20 Jahre in Zeile 17 ohne Kennzeichnung · 150.000 € in Zeile 76 ohne Kennzeichnung | Legst du diese Summe jedes Jahr mit rund 7 % Rendite an, stehen nach 20 Jahren etwa 150.000 € auf dem Depot. |
 
 ### `653abcc37c989926d117`
 
@@ -1026,7 +1026,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 22: 3.700 € – gekennzeichnet („beispielwert“)
+- Heute in Zeile 116: 3.700 € – gekennzeichnet („modellwert“)
 
 ### `cb74cb9f7bbb1ee6169d`
 
@@ -1034,9 +1034,9 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 22: 7 % – gekennzeichnet („beispielwert“)
-- Heute in Zeile 6: 20 Jahre – **ohne** Kennzeichnung
-- Heute in Zeile 154: 150.000 € – **ohne** Kennzeichnung
+- Heute in Zeile 17: 7 % – **ohne** Kennzeichnung
+- Heute in Zeile 17: 20 Jahre – **ohne** Kennzeichnung
+- Heute in Zeile 76: 150.000 € – **ohne** Kennzeichnung
 
 ## `2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort`
 
@@ -1044,7 +1044,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `3a607c5a8d1ea38f6b9c` | luecke | **neu** | 6 % in Zeile 22 ohne Kennzeichnung | Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad als Faustwert im Modellfall. |
+| `3a607c5a8d1ea38f6b9c` | luecke | **neu** | 6 % in Zeile 3 ohne Kennzeichnung | Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad als Faustwert im Modellfall. |
 
 ### `3a607c5a8d1ea38f6b9c`
 
@@ -1052,7 +1052,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 22: 6 % – **ohne** Kennzeichnung
+- Heute in Zeile 3: 6 % – **ohne** Kennzeichnung
 
 ## `2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster`
 
@@ -1078,8 +1078,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `0e4522466b6a0b102d0b` | luecke | **neu** | 0,4 % in Zeile 38 gekennzeichnet | Preissteigerung bei Nahrungsmitteln von +0,4 % im Oktober 2026 wird angegeben, ohne Nachweis. |
-| `1c895e2d241ca6ac234d` | praezision | **neu** | 6 % in Zeile 3 ohne Kennzeichnung | Angabe, dass ein Grad weniger Raumtemperatur 6 % Heizenergie spart, fehlt an konkreter Quelle und Messgrundlage. |
+| `0e4522466b6a0b102d0b` | luecke | **neu** | 0,4 % in Zeile 84 ohne Kennzeichnung | Preissteigerung bei Nahrungsmitteln von +0,4 % im Oktober 2026 wird angegeben, ohne Nachweis. |
+| `1c895e2d241ca6ac234d` | praezision | **neu** | 6 % in Zeile 22 gekennzeichnet | Angabe, dass ein Grad weniger Raumtemperatur 6 % Heizenergie spart, fehlt an konkreter Quelle und Messgrundlage. |
 | `c7d46c64c5611d2f0194` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Behauptung, dass ein Fixkosten‑Check bei CHECK24 „oft mehr als zehn kleine Verbote“ einspart, ist nicht quantifiziert… |
 
 ### `0e4522466b6a0b102d0b`
@@ -1088,7 +1088,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 38: 0,4 % – gekennzeichnet („beispielwert“)
+- Heute in Zeile 84: 0,4 % – **ohne** Kennzeichnung
 
 ### `1c895e2d241ca6ac234d`
 
@@ -1096,7 +1096,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 3: 6 % – **ohne** Kennzeichnung
+- Heute in Zeile 22: 6 % – gekennzeichnet („modellwert“)
 
 ### `c7d46c64c5611d2f0194`
 
@@ -1112,8 +1112,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `6cb2229c5eb83b02da23` | veraltet | 2026-12-10 · 6. Entscheidung | 140 € in Zeile 104 gekennzeichnet · 14,9 % in Zeile 96 gekennzeichnet | Die Kalkulation der Fixkosten (Energie 140 €) und die Empfehlung zur Senkung der Kosten ignorieren den aktuellen Mark… |
-| `f00055a1cb65ee22165f` | luecke | 2026-12-10 · 6. Entscheidung | 2,8 % in Zeile 82 ohne Kennzeichnung · 0,4 % in Zeile 98 ohne Kennzeichnung | Der Ratgeber verspricht eine 'planbare' Budgetierung, lässt aber die aktuelle Inflationsrate von 2,8 % unerwähnt, die… |
+| `6cb2229c5eb83b02da23` | veraltet | 2026-12-10 · 6. Entscheidung | 140 € in Zeile 20 gekennzeichnet · 14,9 % in Zeile 12 gekennzeichnet | Die Kalkulation der Fixkosten (Energie 140 €) und die Empfehlung zur Senkung der Kosten ignorieren den aktuellen Mark… |
+| `f00055a1cb65ee22165f` | luecke | 2026-12-10 · 6. Entscheidung | 2,8 % in Zeile 12 gekennzeichnet · 0,4 % in Zeile 14 gekennzeichnet | Der Ratgeber verspricht eine 'planbare' Budgetierung, lässt aber die aktuelle Inflationsrate von 2,8 % unerwähnt, die… |
 
 ### `6cb2229c5eb83b02da23`
 
@@ -1123,8 +1123,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > [erledigt] Die 140 € für Energie sind im Text ausdrücklich als Modellwert und Beispielannahme gekennzeichnet. Zudem wird die Preissteigerung von 14,9 % und deren Auswirkung auf die Budgetquote bereits im Text erläutert. [KI-Autopilot (gemini); Plausibilität: Stelle nicht mehr wörtlich im Text]
 
-- Heute in Zeile 104: 140 € – gekennzeichnet („modellrechnung“)
-- Heute in Zeile 96: 14,9 % – gekennzeichnet („modellwert“)
+- Heute in Zeile 20: 140 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 12: 14,9 % – gekennzeichnet („modellwert“)
 
 ### `f00055a1cb65ee22165f`
 
@@ -1134,8 +1134,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > [erledigt] Im Artikel wird lediglich ein Rechenbeispiel mit 2.800 € netto und den prozentualen Budgetblöcken dargestellt. Es gibt keinen Hinweis auf die aktuelle Inflationsrate von 2,8 % oder deren Einfluss auf notwendige Ausgaben. Da die beanstandete Aussage im Text nicht vorkommt, ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]
 
-- Heute in Zeile 82: 2,8 % – **ohne** Kennzeichnung
-- Heute in Zeile 98: 0,4 % – **ohne** Kennzeichnung
+- Heute in Zeile 12: 2,8 % – gekennzeichnet („modellwert“)
+- Heute in Zeile 14: 0,4 % – gekennzeichnet („rechenbeispiel“)
 
 ## `2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser`
 
@@ -1181,7 +1181,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `7da9383cbc6a45e1a3ac` | praezision | **neu** | nicht mehr im Text: 0,4 % · 320 € in Zeile 80 ohne Kennzeichnung | Der Modellwert für Lebensmittel (320 €) wird nicht mit der aktuellen Preissteigerung von +0,4 % abgeglichen, um die V… |
+| `7da9383cbc6a45e1a3ac` | praezision | **neu** | nicht mehr im Text: 0,4 % · 320 € in Zeile 22 ohne Kennzeichnung | Der Modellwert für Lebensmittel (320 €) wird nicht mit der aktuellen Preissteigerung von +0,4 % abgeglichen, um die V… |
 | `da7852bcca291061c39b` | praezision | **neu** | nicht mehr im Text: 12,7 % | Die Modellrechnung für Fixkosten berücksichtigt nicht die spezifische Teuerung bei Energie (+12,7 %), was bei der Kal… |
 
 ### `7da9383cbc6a45e1a3ac`
@@ -1191,7 +1191,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
 - Im heutigen Text nicht mehr vorhanden: 0,4 %
-- Heute in Zeile 80: 320 € – **ohne** Kennzeichnung
+- Heute in Zeile 22: 320 € – **ohne** Kennzeichnung
 
 ### `da7852bcca291061c39b`
 
@@ -1225,7 +1225,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `cbc90c8599328f2fab9b` | luecke | **neu** | 1 Cent in Zeile 3 ohne Kennzeichnung · 18.000 kWh in Zeile 7 ohne Kennzeichnung · 180 € in Zeile 7 ohne Kennzeichnung | Keine Quelle für den behaupteten Preis von 1 Cent pro kWh bei 18.000 kWh Jahresverbrauch, obwohl im Text 180 € Jahres… |
+| `cbc90c8599328f2fab9b` | luecke | **neu** | 1 Cent in Zeile 31 gekennzeichnet · 18.000 kWh in Zeile 7 gekennzeichnet · 180 € in Zeile 7 gekennzeichnet | Keine Quelle für den behaupteten Preis von 1 Cent pro kWh bei 18.000 kWh Jahresverbrauch, obwohl im Text 180 € Jahres… |
 
 ### `cbc90c8599328f2fab9b`
 
@@ -1233,9 +1233,9 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 3: 1 Cent – **ohne** Kennzeichnung
-- Heute in Zeile 7: 18.000 kWh – **ohne** Kennzeichnung
-- Heute in Zeile 7: 180 € – **ohne** Kennzeichnung
+- Heute in Zeile 31: 1 Cent – gekennzeichnet („beispielwert“)
+- Heute in Zeile 7: 18.000 kWh – gekennzeichnet („rechnerisch“)
+- Heute in Zeile 7: 180 € – gekennzeichnet („rechnerisch“)
 
 ## `2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet`
 
@@ -1290,7 +1290,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `74ebb28f8045ce060b8e` | luecke | **neu** | 50 % in Zeile 16 ohne Kennzeichnung | Keine Quelle für die Angabe, dass Nachlässe von bis zu 50 % nur Einzelfälle sind. |
+| `74ebb28f8045ce060b8e` | luecke | **neu** | 50 % in Zeile 85 gekennzeichnet | Keine Quelle für die Angabe, dass Nachlässe von bis zu 50 % nur Einzelfälle sind. |
 
 ### `74ebb28f8045ce060b8e`
 
@@ -1298,7 +1298,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 16: 50 % – **ohne** Kennzeichnung
+- Heute in Zeile 85: 50 % – gekennzeichnet („rechenannahme“)
 
 ## `2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig`
 
@@ -1528,7 +1528,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
-| `4d0125136c5b940946e4` | luecke | **neu** | 5 % in Zeile 12 gekennzeichnet | Lichtsteuerung: Bedarfssteuerung – 2 bis 5 % des Stromverbrauchs. |
+| `4d0125136c5b940946e4` | luecke | **neu** | 5 % in Zeile 2 ohne Kennzeichnung | Lichtsteuerung: Bedarfssteuerung – 2 bis 5 % des Stromverbrauchs. |
 
 ### `4d0125136c5b940946e4`
 
@@ -1536,7 +1536,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 12: 5 % – gekennzeichnet („beispielwert“)
+- Heute in Zeile 2: 5 % – **ohne** Kennzeichnung
 
 ## `2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt`
 
@@ -1561,7 +1561,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `160952f2b75799295e08` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt ken… |
-| `b7469099f04c0a8ccca5` | luecke | **neu** | 6 % in Zeile 5 ohne Kennzeichnung | Der Referenzwert von 6 % Heizkostenersparnis wird der Verbraucherzentrale zugeschrieben, findet sich jedoch in keiner… |
+| `b7469099f04c0a8ccca5` | luecke | **neu** | 6 % in Zeile 3 ohne Kennzeichnung | Der Referenzwert von 6 % Heizkostenersparnis wird der Verbraucherzentrale zugeschrieben, findet sich jedoch in keiner… |
 
 ### `160952f2b75799295e08`
 
@@ -1577,7 +1577,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 5: 6 % – **ohne** Kennzeichnung
+- Heute in Zeile 3: 6 % – **ohne** Kennzeichnung
 
 ## `2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig`
 
@@ -1586,11 +1586,11 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `34e4bb2acfa235699da5` | luecke | 2026-12-19 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Der Artikel erwähnt keinen regulatorischen Rahmen (z. B. Bundesnetzagentur) obwohl diese Institution für Strom‑ und G… |
-| `42b9d842341d892d42d0` | luecke | 2026-12-19 · 3. Entscheidung | 70 % in Zeile 51 ohne Kennzeichnung | Angaben zu staatlichen Zuschüssen (bis zu 70 %) und deren Auswirkung auf den Eigenanteil fehlen eine Quellenangabe. |
-| `5c63bac8285f4680dae4` | luecke | **neu** | 70 % in Zeile 51 ohne Kennzeichnung | Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 % |
+| `42b9d842341d892d42d0` | luecke | 2026-12-19 · 3. Entscheidung | 70 % in Zeile 5 ohne Kennzeichnung | Angaben zu staatlichen Zuschüssen (bis zu 70 %) und deren Auswirkung auf den Eigenanteil fehlen eine Quellenangabe. |
+| `5c63bac8285f4680dae4` | luecke | **neu** | 70 % in Zeile 5 ohne Kennzeichnung | Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 % |
 | `866d8b711dc2de369444` | luecke | 2026-12-19 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Hinweis, dass ein spezieller Stromtarif für Wärmepumpen die Kosten senkt, wird nicht durch eine Quelle belegt. |
 | `bd4c46a336f33a639f05` | luecke | 2026-12-19 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Preisannahmen für Strom (30 ¢/kWh), Gas (10 ¢/kWh) und CO₂‑Aufschlag (5 ¢/kWh) werden ohne belegbare Daten präsentiert. |
-| `e76768fdef3ef5afa026` | luecke | 2026-12-19 · 3. Entscheidung | 12 Jahre in Zeile 85 ohne Kennzeichnung | Die behauptete Amortisationsdauer von 10‑12 Jahren für eine Wärmepumpe basiert auf einer Modellrechnung ohne nachweis… |
+| `e76768fdef3ef5afa026` | luecke | 2026-12-19 · 3. Entscheidung | 12 Jahre in Zeile 39 ohne Kennzeichnung | Die behauptete Amortisationsdauer von 10‑12 Jahren für eine Wärmepumpe basiert auf einer Modellrechnung ohne nachweis… |
 
 ### `34e4bb2acfa235699da5`
 
@@ -1610,7 +1610,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
 
-- Heute in Zeile 51: 70 % – **ohne** Kennzeichnung
+- Heute in Zeile 5: 70 % – **ohne** Kennzeichnung
 
 ### `5c63bac8285f4680dae4`
 
@@ -1618,7 +1618,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 51: 70 % – **ohne** Kennzeichnung
+- Heute in Zeile 5: 70 % – **ohne** Kennzeichnung
 
 ### `866d8b711dc2de369444`
 
@@ -1648,7 +1648,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > [erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-08 (KI-Autopilot) wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung, Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch. Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.
 
-- Heute in Zeile 85: 12 Jahre – **ohne** Kennzeichnung
+- Heute in Zeile 39: 12 Jahre – **ohne** Kennzeichnung
 
 ## `2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick`
 
@@ -1657,10 +1657,10 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `1eae5c7e2bbd95a3362c` | luecke | 2026-12-12 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Tabelle mit konkreten kWh‑Werten und Euro‑Ersparnissen für neue vs. alte Geräte. |
-| `8547ce3daa75aabb30d4` | luecke | 2026-12-08 · 1. Entscheidung | 40 ct in Zeile 47 gekennzeichnet · 52 € in Zeile 74 gekennzeichnet | Annahme von 40 ct/kWh und daraus resultierende Jahres‑Ersparnis von 52 € für einen Kühlschrank‑Tausch. |
+| `8547ce3daa75aabb30d4` | luecke | 2026-12-08 · 1. Entscheidung | 40 ct in Zeile 4 ohne Kennzeichnung · 52 € in Zeile 27 gekennzeichnet | Annahme von 40 ct/kWh und daraus resultierende Jahres‑Ersparnis von 52 € für einen Kühlschrank‑Tausch. |
 | `c8b197692bd0023c87bf` | luecke | 2026-12-08 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Behauptung, dass ein neuer Wärmepumpentrockner „sogar noch schneller“ die Anschaffungskosten amortisiert. |
-| `e40a2ee5c7baa5f8567b` | luecke | 2026-12-08 · 1. Entscheidung | 40 % in Zeile 47 gekennzeichnet | Sparsame Geräte senken deinen Verbrauch in der Beispielrechnung unten um bis zu 40 %. |
-| `feb71513c6fb7064dc92` | luecke | 2026-12-08 · 1. Entscheidung | 30 % in Zeile 49 ohne Kennzeichnung | Der Stromverbrauch von Kühlschrank und Waschmaschine macht in der Modellrechnung rund 30 % der Kosten im Haushalt aus. |
+| `e40a2ee5c7baa5f8567b` | luecke | 2026-12-08 · 1. Entscheidung | 40 % in Zeile 4 ohne Kennzeichnung | Sparsame Geräte senken deinen Verbrauch in der Beispielrechnung unten um bis zu 40 %. |
+| `feb71513c6fb7064dc92` | luecke | 2026-12-08 · 1. Entscheidung | 30 % in Zeile 2 ohne Kennzeichnung | Der Stromverbrauch von Kühlschrank und Waschmaschine macht in der Modellrechnung rund 30 % der Kosten im Haushalt aus. |
 
 ### `1eae5c7e2bbd95a3362c`
 
@@ -1680,8 +1680,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > [erledigt] Der beanstandete Satz steht im Artikel im Kontext einer Beispielrechnung und ist als Modellwert gekennzeichnet („in dieser Beispielrechnung“). Er wird nicht als allgemeine Marktinformation präsentiert, sondern als Rechenbeispiel für einen angenommenen Kühlschranktausch. Damit erfüllt er die Regel 1b und muss nicht korrigiert werden. [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]
 
-- Heute in Zeile 47: 40 ct – gekennzeichnet („beispielrechnung“)
-- Heute in Zeile 74: 52 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 4: 40 ct – **ohne** Kennzeichnung
+- Heute in Zeile 27: 52 € – gekennzeichnet („modellrechnung“)
 
 ### `c8b197692bd0023c87bf`
 
@@ -1701,7 +1701,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > [erledigt] Die Aussage steht im Artikel als Teil einer Beispielrechnung und ist ausdrücklich als Beispielwert gekennzeichnet („in der Beispielrechnung“). Sie wird nicht als allgemeine Marktbehauptung präsentiert, sondern als Ergebnis einer Modellrechnung. Damit entspricht sie den Vorgaben und muss nicht korrigiert werden. [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]
 
-- Heute in Zeile 47: 40 % – gekennzeichnet („beispielrechnung“)
+- Heute in Zeile 4: 40 % – **ohne** Kennzeichnung
 
 ### `feb71513c6fb7064dc92`
 
@@ -1711,7 +1711,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > [erledigt] Im Artikel steht die Aussage als Teil einer Modellrechnung („macht in der Modellrechnung rund 30 % …“). Da die Prozentzahl ausdrücklich als Modellwert gekennzeichnet ist, gilt sie nicht als Marktfakt und muss nicht korrigiert werden. [KI-Autopilot (groq); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]
 
-- Heute in Zeile 49: 30 % – **ohne** Kennzeichnung
+- Heute in Zeile 2: 30 % – **ohne** Kennzeichnung
 
 ## `2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto`
 
@@ -1720,7 +1720,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `04ae33652c1c5eb4e2b8` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Ein kurzer Check spart dir oft mehrere hundert Euro im Jahr. |
-| `5223a3c7287ff81939cd` | luecke | **neu** | 5 % in Zeile 57 ohne Kennzeichnung · 80 % in Zeile 79 ohne Kennzeichnung | Faustregel: ... mehr als 5 % deines Nettoeinkommens ... Meist sinken diese Kosten um über 80 % |
+| `5223a3c7287ff81939cd` | luecke | **neu** | 5 % in Zeile 3 ohne Kennzeichnung · 80 % in Zeile 25 gekennzeichnet | Faustregel: ... mehr als 5 % deines Nettoeinkommens ... Meist sinken diese Kosten um über 80 % |
 | `bc0e4f2eb357a682c674` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Bei einem normalen Einkommen sollten die Gebühren fast Null sein. |
 
 ### `04ae33652c1c5eb4e2b8`
@@ -1737,8 +1737,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 57: 5 % – **ohne** Kennzeichnung
-- Heute in Zeile 79: 80 % – **ohne** Kennzeichnung
+- Heute in Zeile 3: 5 % – **ohne** Kennzeichnung
+- Heute in Zeile 25: 80 % – gekennzeichnet („faustregel“)
 
 ### `bc0e4f2eb357a682c674`
 
@@ -1771,7 +1771,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `c50fa5aac65321c98175` | luecke | **neu** | nicht mehr im Text: 12,7 % | Die massive Preissteigerung bei Energie von +12,7 % wird nicht als Ursache für die „Anspannung“ bei der Abrechnung an… |
-| `fbf03940d647d0866136` | luecke | **neu** | 2,6 % in Zeile 3 ohne Kennzeichnung | Der Artikel versäumt es, die aktuelle Inflationsrate von +2,6 % (Stand November 2026) zu nennen, um den beschriebenen… |
+| `fbf03940d647d0866136` | luecke | **neu** | 2,6 % in Zeile 45 ohne Kennzeichnung | Der Artikel versäumt es, die aktuelle Inflationsrate von +2,6 % (Stand November 2026) zu nennen, um den beschriebenen… |
 
 ### `c50fa5aac65321c98175`
 
@@ -1787,7 +1787,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 3: 2,6 % – **ohne** Kennzeichnung
+- Heute in Zeile 45: 2,6 % – **ohne** Kennzeichnung
 
 ## `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege`
 
@@ -2019,7 +2019,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 58: 0,40 € – gekennzeichnet („annahme“)
+- Heute in Zeile 58: 0,40 € – gekennzeichnet („modellrechnung“)
 
 ### `44f5c5a9286b731dc6f3`
 
@@ -2051,7 +2051,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 58: 0,40 € – gekennzeichnet („annahme“)
+- Heute in Zeile 58: 0,40 € – gekennzeichnet („modellrechnung“)
 
 ### `cf3382a7c7895a57c72f`
 
@@ -2059,8 +2059,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 56: 350 kWh – gekennzeichnet („annahme“)
-- Heute in Zeile 57: 100 kWh – gekennzeichnet („annahme“)
+- Heute in Zeile 56: 350 kWh – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 57: 100 kWh – gekennzeichnet („modellrechnung“)
 
 ### `e7cc7f311e7496ef0a40`
 
@@ -2113,8 +2113,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 | `1b476b7809e89bce644c` | luecke | **neu** | 0,57 € in Zeile 21 gekennzeichnet · 0,99 € in Zeile 21 gekennzeichnet | In der Modellrechnung kostet eine volle Ladung rund 0,57 €, zwei halbe Ladungen kosten rund 0,85 bis 0,99 €. |
 | `4284fd2d9c9005e7af8f` | praezision | 2026-11-12 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Behauptung, dass Überladung der Maschine zu schnellerem Verschleiß und teuren Reparaturen führt, wird ohne konkrete D… |
 | `84e247f17354e224c973` | praezision | 2026-11-12 · 3. Entscheidung | kein Wert genannt (Aussage/Präzision) | Aussage, dass das richtige Beladen allein die Fixkosten senkt, ohne weitere Maßnahmen, ist ein pauschales Leistungsve… |
-| `a2a7dc69f10393af6531` | luecke | 2026-11-12 · 3. Entscheidung | nicht mehr im Text: 0,40 €, 0,005 € · 0,9 kWh in Zeile 21 gekennzeichnet · 0,6 kWh in Zeile 122 ohne Kennzeichnung · 22 € in Zeile 119 ohne Kennzeichnung | Die Modellrechnung (0,9 kWh/50 L bei vollem Waschgang, 0,6 kWh/35 L bei halbem Waschgang, Strompreis 0,40 €/kWh, Wass… |
-| `cb794331f1cc0c715a55` | luecke | 2026-11-12 · 3. Entscheidung | 5 € in Zeile 21 gekennzeichnet | Die Aussage, dass bei 4 Waschgängen pro Woche ein durchschnittlicher Haushalt rund 5 € jährlich an Strom‑ und Wasserk… |
+| `a2a7dc69f10393af6531` | luecke | 2026-11-12 · 3. Entscheidung | nicht mehr im Text: 0,40 €, 0,005 € · 0,9 kWh in Zeile 21 gekennzeichnet · 0,6 kWh in Zeile 122 gekennzeichnet · 22 € in Zeile 119 gekennzeichnet | Die Modellrechnung (0,9 kWh/50 L bei vollem Waschgang, 0,6 kWh/35 L bei halbem Waschgang, Strompreis 0,40 €/kWh, Wass… |
+| `cb794331f1cc0c715a55` | luecke | 2026-11-12 · 3. Entscheidung | 5 € in Zeile 48 ohne Kennzeichnung | Die Aussage, dass bei 4 Waschgängen pro Woche ein durchschnittlicher Haushalt rund 5 € jährlich an Strom‑ und Wasserk… |
 | `e6729081522126e972c2` | luecke | 2026-11-12 · 3. Entscheidung | nicht mehr im Text: 15 % · 80 % in Zeile 132 gekennzeichnet | Angabe, dass ein optimal beladener Trommel (ca. 80 % Kapazität) bis zu 15 % weniger Wasser und Energie verbraucht, wi… |
 | `efae6197a9bad7c607be` | praezision | **neu** | kein Wert genannt (Aussage/Präzision) | Die Tabelle zeigt deutlich: Die "Warten-Strategie" ist finanziell am sinnvollsten. |
 
@@ -2157,8 +2157,8 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 - Im heutigen Text nicht mehr vorhanden: 0,40 €, 0,005 €
 - Heute in Zeile 21: 0,9 kWh – gekennzeichnet („modellrechnung“)
-- Heute in Zeile 122: 0,6 kWh – **ohne** Kennzeichnung
-- Heute in Zeile 119: 22 € – **ohne** Kennzeichnung
+- Heute in Zeile 122: 0,6 kWh – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 119: 22 € – gekennzeichnet („modellrechnung“)
 
 ### `cb794331f1cc0c715a55`
 
@@ -2168,7 +2168,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > Paket A, entschieden am 12.11.2026: Die alte „rund 5 € im Modelljahr“-Aussage existiert nicht mehr; der Artikel rechnet 100 volle gegen 200 halbe Ladungen und kommt auf 28 bis 42 € pro Jahr – ausgewiesen als Ergebnis der Modellrechnung. Beleg für den Preisanteil ist die BDEW-Strompreisanalyse (Q3 im Artikel).
 
-- Heute in Zeile 21: 5 € – gekennzeichnet („modellrechnung“)
+- Heute in Zeile 48: 5 € – **ohne** Kennzeichnung
 
 ### `e6729081522126e972c2`
 
@@ -2197,7 +2197,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 |---|---|---|---|---|
 | `2e13614d0439afbe45d7` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Ein Haus braucht immer einen gewissen Luftaustausch; hermetisches Verschließen erhöht Luftfeuchtigkeit |
 | `33bbada850220b68555f` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Abdichten reduziert Schall von außen |
-| `ad78f8828672acd54a15` | luecke | **neu** | 2 Jahre in Zeile 36 ohne Kennzeichnung | Schaumstoffstreifen halten nur 1‑2 Jahre |
+| `ad78f8828672acd54a15` | luecke | **neu** | 2 Jahre in Zeile 17 ohne Kennzeichnung | Schaumstoffstreifen halten nur 1‑2 Jahre |
 
 ### `2e13614d0439afbe45d7`
 
@@ -2221,7 +2221,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 36: 2 Jahre – **ohne** Kennzeichnung
+- Heute in Zeile 17: 2 Jahre – **ohne** Kennzeichnung
 
 ## `2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee`
 
@@ -2232,7 +2232,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 | `0c0117c64cf602e7b0a1` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Ein Vollautomat ist in der Anschaffung teuer. Hier fließen oft mehrere hundert Euro über den Ladentisch. |
 | `6de961441bbd3c211982` | luecke | **neu** | 24 Stunden in Zeile 23 gekennzeichnet | In einer Modellrechnung für ein älteres Gerät gehen wir von einer Standby‑Leistung von 5 Watt aus (Annahme: Gerät ist… |
 | `acd71d4f2e2163452daf` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Ein Wechsel des Stromanbieters kann die Kosten für den Betrieb aller elektrischen Geräte im Haushalt senken. |
-| `fd3df8b187aeca1ce8fb` | luecke | **neu** | 30 % in Zeile 53 gekennzeichnet | Kalk wirkt wie eine Isolierung auf den Heizelementen; die Maschine braucht bis zu 30 % mehr Energie. |
+| `fd3df8b187aeca1ce8fb` | luecke | **neu** | 30 % in Zeile 41 gekennzeichnet | Kalk wirkt wie eine Isolierung auf den Heizelementen; die Maschine braucht bis zu 30 % mehr Energie. |
 
 ### `0c0117c64cf602e7b0a1`
 
@@ -2264,7 +2264,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 **Frühere Entscheidung:** keine – dieser Befund ist neu.
 
-- Heute in Zeile 53: 30 % – gekennzeichnet („modellwert“)
+- Heute in Zeile 41: 30 % – gekennzeichnet („annahme“)
 
 ## `2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom`
 
