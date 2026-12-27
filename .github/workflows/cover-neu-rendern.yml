@@ -102,4 +102,4 @@ jobs:
           git commit \
             -m "chore(covers): Renderwechsel ausgeführt – Cover neu gerendert, Belege nachgezogen" \
             -m "Entscheidung der Reproduktionswache (ki_cover_herkunft.py --pruefen): 'Bild weicht vom Renderer ab – neu rendern oder Beleg zurückziehen'. Gewählt: neu rendern mit dem gepinnten Renderer – das Patchwerk-Wheel 13.0.1 bringt eine eigene FreeType mit (Vorgang DEPLOY-BLOCKADE-LIBRAQM-HIGHEND-2026-12-27.md). Die Wache war nach dem Rendern grün; sonst hätte dieser Lauf nicht committet."
-          git push
+          git push  # push-wache: ausnahme – Der Commit wird oben im selben Schritt per Reproduktionswache bewiesen; ein Rebase im Push (git_sync) wuerde genau diesen bewiesenen Baum umschreiben und den Beweis entwerten. Schlaegt der Push wegen eines parallelen Laufs fehl, ist der Lauf rot und wird neu dispatched.
