@@ -8,8 +8,8 @@
 # „Cover neu rendern, dann Beleg nachziehen".
 #
 # Nur ausführen konnte das niemand: Es gab kein Werkzeug, das die benannten
-# Cover mit dem **gepinnten** Renderer neu zeichnet – und lokal schon gar
-# nicht, weil der Pin ein linux_x86_64-Wheel ist. Damit war die Wache eine
+# Cover mit dem **gepinnten** Renderer neu zeichnet – lokal schon gar nicht,
+# weil der Pin ein linux_x86_64/cp312-Wheel ist. Damit war die Wache eine
 # Dauermeldung: Der Deploy stand am 27.12.2026 an genau dieser Stufe, nachdem
 # die Werkzeugklasse (libraqm) geschlossen war.
 #
@@ -40,11 +40,17 @@ concurrency:
 jobs:
   rendern:
     name: Cover neu rendern (Wache entscheidet)
-    # Fest auf 24.04 wie jeder andere Job im Bestand: `ubuntu-latest` wanderte
-    # unter dem Workflow weg (Verlauf: Dispatch 27.12.2026, Lauf 52141426933,
-    # scheiterte im Install-Schritt – der cp312-Pin braucht die 24.04-Umgebung).
+    # NIE `ubuntu-latest`: Der Pillow-Pin ist ein cp312/linux_x86_64-Wheel.
+    # Auf `ubuntu-latest` (Python 3.13) ist er „not a supported wheel"
+    # (gemessen, Lauf 52141809318). Das Repo pinnt aus genau diesem Grund
+    # 135× auf ubuntu-24.04.
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    # 180 statt 40 Minuten (gemessen, Lauf 52141895147): Das selbst gebaute
+    # Patchwerk-Wheel ist unbeschleunigt gebaut – Zeichnen plus responsive
+    # Varianten (JPEG/WebP/AVIF in allen Breiten) für zehn Cover braucht
+    # deutlich länger als mit dem PyPI-Wheel. Das ist Rechenzeit, kein Hänger;
+    # ein zu kleines Limit macht daraus einen Abbruch.
+    timeout-minutes: 180
 
     steps:
       - name: Repository auschecken
@@ -53,13 +59,24 @@ jobs:
           fetch-depth: 0
 
       - name: Python-Abhängigkeiten (hashgesperrt)
+        # Reihenfolge wie im Deploy (dort bewährt, Lauf 52139816357 Schritt 5).
+        # Die Fehlermeldung wird als Annotation veröffentlicht: Ein roter
+        # Schritt ohne Text hat den Deploy zwei Tage lang blind gemacht.
         run: |
-          python3 -m pip install -q --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null \
-            || python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+          set -o pipefail
+          python3 -m pip --version
+          if python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" > /tmp/pip.log 2>&1; then
+            echo "Installation (schlicht) erfolgreich."
+          elif python3 -m pip install -q --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" > /tmp/pip.log 2>&1; then
+            echo "Installation (PEP 668) erfolgreich."
+          else
+            echo "::error title=Pip-Abhängigkeiten::$(tail -c 800 /tmp/pip.log | tr '\n' ' ')"
+            exit 1
+          fi
 
       - name: Pillow-Lauffähigkeit (der Renderer muss laden, sonst kein Rendern)
         # Das Patchwerk-Wheel bindet `libraqm.so.0` dynamisch – die Bibliothek
-        # gehört deklariert (Vorgang DEPLOY-BLOCKADE-LIBRAQM 27.12.2026).
+        # gehört deklariert (Vorgang DEPLOY-BLOCKADE-LIBRAQM, 27.12.2026).
         run: |
           sudo apt-get install -y -qq libraqm0
           python3 scripts/pillow_lauffaehigkeit.py --pruefen
@@ -75,7 +92,10 @@ jobs:
           if [ "$TROCKEN" = "true" ]; then
             python3 scripts/cover_neu_rendern.py --trocken $ARGS
           else
-            python3 scripts/cover_neu_rendern.py --ja $ARGS
+            # `< /dev/null`: Ein Skript, das je nach Umgebung auf stdin wartet,
+            # wird hier zum Hänger ohne Meldung – das hat den ersten Lauf
+            # 40 Minuten gekostet (Lauf 52141895147).
+            python3 scripts/cover_neu_rendern.py --ja $ARGS < /dev/null
           fi
 
       - name: Änderungen prüfen und committen (nur bei grüner Wache)
@@ -97,8 +117,8 @@ jobs:
           # WARUM HIER COMMITTET WIRD: Die neuen Bytes sind erst dann eine
           # Herkunftserklärung wert, wenn `cover_neu_rendern.py` die Wache
           # danach grün gesehen hat (der Schritt davor bricht sonst ab).
-          # Die Bilddatei, ihr Beleg im Frontmatter und das Manifest gehen
-          # gemeinsam – getrennt wären beide wertlos.
+          # Bilddatei, Beleg im Frontmatter und Manifest gehen gemeinsam –
+          # getrennt wären beide wertlos.
           git commit \
             -m "chore(covers): Renderwechsel ausgeführt – Cover neu gerendert, Belege nachgezogen" \
             -m "Entscheidung der Reproduktionswache (ki_cover_herkunft.py --pruefen): 'Bild weicht vom Renderer ab – neu rendern oder Beleg zurückziehen'. Gewählt: neu rendern mit dem gepinnten Renderer – das Patchwerk-Wheel 13.0.1 bringt eine eigene FreeType mit (Vorgang DEPLOY-BLOCKADE-LIBRAQM-HIGHEND-2026-12-27.md). Die Wache war nach dem Rendern grün; sonst hätte dieser Lauf nicht committet."
