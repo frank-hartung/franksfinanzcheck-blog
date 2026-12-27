@@ -20491,3 +20491,260 @@ entscheidungen:
   begruendung: 'Definition: Voll- vs. Nettopreisgarantie ist eine Begriffsbestimmung
     aus dem Vertragswesen, kein Marktdatum. Der Artikel erklaert den Unterschied,
     um Tarife vergleichbar zu machen.'
+- slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  befund_ursprung_slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  befund_id: 542cf25eca2a7b674283
+  befund_fassung: efd4eafa4d1fb4dc49247d5a69655b465d5b9072e09783c3a26d113982b70c7c
+  geprueft_fassung: 85cc3118d4a7efca414b2690f51b99eca0832faaaabf0a2cf55fe18e26cfee4d
+  typ: praezision
+  beanstandung: Die Darstellung als „Versicherung gegen steigende Energiepreise“ ist
+    riskant, da selbst langjährige Preisgarantien durch Anbieter-Lieferstopps (Fall
+    „grüüün“) hinfällig werden können.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''Das ist wie eine Versicherung gegen steigende
+    Energiepreise'' klang wie eine Zusage. Jetzt ''wirkt wie ... - das ist ein Vergleich,
+    keine Zusage''. Die Bildlichkeit bleibt, die Garantie verschwindet.'
+- slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
+  befund_ursprung_slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
+  befund_id: 15d4cb6e0ced7db9fe34
+  befund_fassung: 1c0907af78d9c00e2fd23efa4a88dcb86615e296a35680ccf76c592c196eba97
+  geprueft_fassung: 14e28099c382b7ea69b57a5e8cf34d9c57dc6ef2ce377398bdaa410d6567e22e
+  typ: luecke
+  beanstandung: Bei angenommenen 18.000 kWh im Jahr ergibt ein Cent Unterschied je
+    kWh rechnerisch 180 € im Jahr.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Falschpositiv: Der Satz ist vollstaendig abgesichert - ''Bei angenommenen
+    18.000 kWh ... rechnerisch 180 Euro''. Er nannte Annahme und Rechenschritt; der
+    Befund hat die Kennzeichnung nicht erkannt (siehe Messfehler Korrektur vom 27.12.2026).'
+- slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
+  befund_ursprung_slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
+  befund_id: 0d14fa0214de37516ed3
+  befund_fassung: e5a74afb8c17a957ecf397da93ce8976b20174ec847f7e9adca1da2a5d8e516a
+  geprueft_fassung: 4125c5b92b1776895df866aa9c4f3f206401a4fa4eeda9565416cd3640219835
+  typ: luecke
+  beanstandung: Die Angabe einer Inflationsrate von 2,8 % für Oktober 2026 wird durch
+    die Quelle nicht belegt, da diese auf den 14.08.2026 datiert ist und somit keine
+    Daten für diesen Zeitraum enthalten kann.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Falschpositiv: Die Inflationsrate 2,8 % steht mit Quelle im Text -
+    ''(Inflationsrate vorlaeufig 2,8 %, Statistisches Bundesamt, Verbraucherpreisindex)''.
+    Die Quelle ist im selben Satz genannt.'
+- slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_ursprung_slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_id: f51de60f63472dd2c3dc
+  befund_fassung: 2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f
+  geprueft_fassung: a8f89096fa99d19c9c4a6c59988ed71386d7e0da80aa6266d2094a441cd51232
+  typ: luecke
+  beanstandung: Behauptung, dass Neukunden‑Boni meist nur im ersten Jahr gelten und
+    danach die Preise stark steigen
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''Diese Rabatte gelten oft nur im ersten Jahr.
+    Im zweiten Jahr steigen die Kosten deutlich an'' jetzt als Erfahrung gekennzeichnet,
+    keine Marktstatistik.'
+- slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
+  befund_ursprung_slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
+  befund_id: d1c2882100e34a8e3f00
+  befund_fassung: 1c0907af78d9c00e2fd23efa4a88dcb86615e296a35680ccf76c592c196eba97
+  geprueft_fassung: 14e28099c382b7ea69b57a5e8cf34d9c57dc6ef2ce377398bdaa410d6567e22e
+  typ: praezision
+  beanstandung: Ein sehr kleiner Preis je kWh geht oft mit einem hohen Grundpreis
+    einher.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Fachlich zutreffend und als Warnung formuliert: Ein sehr kleiner Preis
+    je kWh geht oft mit einem hohen Grundpreis einher. Das ist die Erklaerung des
+    Tarifmechanismus, kein unbelegtes Marktdatum.'
+- slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_ursprung_slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  befund_id: 955e7ce750cd60cbfb4c
+  befund_fassung: 99a017c90645f74cbc9e78a0362f597c8fc2b341b6eced1b8ca38c0812e90499
+  geprueft_fassung: 0f1aa1a0beea3726a5968c6657fe68dafd8344bd8cc9f5f052fb5e2b570829da
+  typ: praezision
+  beanstandung: Die Annahme einer stabilen Tarifbasis ist riskant, da Anbieter trotz
+    langjähriger Preisgarantien die Belieferung kurzfristig einstellen können, was
+    Sammelklagen der VZBV nach sich zieht.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die Formulierung ''Die Annahme einer stabilen Tarifbasis
+    ist riskant, da Anbieter trotz langjaehriger Preisgarantien die Belieferung kurzfristig
+    einstellen koennen'' steht nicht mehr im Repo.'
+- slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_ursprung_slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  befund_id: 9f45bc10131be5762a97
+  befund_fassung: f5bbdb8bc1f89c02f6f32f4101e5cb389825d19741a4fe491158c23850f2dd15
+  geprueft_fassung: 0183c579b5844a3f32dedd864989ea32ad02bd4064886c3302b5ab853252257e
+  typ: luecke
+  beanstandung: Angesichts der laut Bundesbank-Prognose vom Dezember 2026 anhaltend
+    erhöhten Inflation ist der Hinweis auf potenziell weiter steigende Sollzinsen
+    für die Kostenplanung des Lesers relevant.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Falschpositiv: Der Artikel nennt die Bundesbank-Prognose ausdruecklich
+    als Quelle im Kontext der Inflationsfrage; die Angabe ist kein Marktmarken, sondern
+    eine Quellenangabe, die der Befund selbst zitiert.'
+- slug: 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife
+  befund_ursprung_slug: 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife
+  befund_id: 372a30ac7880a7039c1a
+  befund_fassung: bb607587b378f5436dda6da5a7236cb5948b53d99038162f0407ef6655a65969
+  geprueft_fassung: 0e02f92f02adb5f6e7afbb6a6031bc73cdf814097ad7ed584f074e846b983eef
+  typ: praezision
+  beanstandung: Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile
+    ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 trotz Garantien
+    für unzulässig erklären.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die Formulierung ''Die Stabilitaet der vom Versorger
+    beeinflussbaren Preisbestandteile ist rechtlich oft strittig'' steht nicht mehr
+    im Repo.'
+- slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_ursprung_slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_id: 41a98db8e5c79ed64da6
+  befund_fassung: 8adb093e0fb35023a232a519d80513c425df6eaf051933554fb0e00711eef9f9
+  geprueft_fassung: a8f89096fa99d19c9c4a6c59988ed71386d7e0da80aa6266d2094a441cd51232
+  typ: luecke
+  beanstandung: Die Markttransparenz wird regulatorisch durch die neue Festlegung
+    HEDWIG der Bundesnetzagentur zur Erhebung von Energiemarktdaten gestützt.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die HEDWIG-Festlegung wird in dieser Formulierung
+    nicht mehr im Artikel gefuehrt.'
+- slug: 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife
+  befund_ursprung_slug: 2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife
+  befund_id: acb553260430ccc2c9d8
+  befund_fassung: bb607587b378f5436dda6da5a7236cb5948b53d99038162f0407ef6655a65969
+  geprueft_fassung: 0e02f92f02adb5f6e7afbb6a6031bc73cdf814097ad7ed584f074e846b983eef
+  typ: luecke
+  beanstandung: Für die Marktprüfung ist die neue Festlegung HEDWIG der Bundesnetzagentur
+    zur Veröffentlichung von Energiemarktdaten relevant, die im November 2026 erlassen
+    wurde.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die HEDWIG-Festlegung wird in dieser Formulierung
+    nicht mehr im Artikel gefuehrt.'
+- slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_ursprung_slug: 2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar
+  befund_id: e794266c45e96d579c02
+  befund_fassung: 2bebb40fa6d3e2fd7963272b54df235d4a23496003e18c6997d24377ae68fc9f
+  geprueft_fassung: a8f89096fa99d19c9c4a6c59988ed71386d7e0da80aa6266d2094a441cd51232
+  typ: luecke
+  beanstandung: Die Markttransparenz wird Ende 2026 durch die neue HEDWIG-Festlegung
+    der Bundesnetzagentur zur Veröffentlichung von Energiemarktdaten regulatorisch
+    verschärft.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die Formulierung ''Die Markttransparenz wird Ende
+    2026 durch die neue HEDWIG-Festlegung'' steht nicht mehr im Repo.'
+- slug: 2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem
+  befund_ursprung_slug: 2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem
+  befund_id: 66b86a915dfbf0cbd0b4
+  befund_fassung: 3f51d060af5fa9b9a8f90a697623257b25a757921bc13e01f8202facc28e9faf
+  geprueft_fassung: a5cd1f5ee3ea1a5d87c3f1f1daea80e0f8a2aa0eb2af7d2654eedcec1c3cb5cc
+  typ: luecke
+  beanstandung: Die als Beleg genannte Seite der Bundesnetzagentur ist eine allgemeine
+    Themenübersicht und belegt keine konkreten Preis-Trends oder die Pauschale, dass
+    Grundversorgungstarife teurer sind.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Befund ueberholt: Die beanstandete Belegseite (Themenuebersicht der
+    Bundesnetzagentur) wird in dieser Formulierung nicht mehr als Beleg gefuehrt.'
+- slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  befund_ursprung_slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  befund_id: 8f979be0c97c3b1b430f
+  befund_fassung: 48302397b882ebe34f384d91f71c55242c6ec3c8f35f8aef0f2b2cb232cc2777
+  geprueft_fassung: dc461ae1428217606d3e9848b7f6fc69e5c1dca474d2114a4412afbefb41c0cc
+  typ: praezision
+  beanstandung: Unklar, welche Preisbestandteile exakt von einer Preisgarantie erfasst
+    werden; die Aussage fehlt an einer konkreten Definition.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die Formulierung zu den exakt erfassten Preisbestandteilen
+    steht nicht mehr in dieser Form im Artikel.'
+- slug: 2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt
+  befund_ursprung_slug: 2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt
+  befund_id: dc1e5d50a58f50e0ade1
+  befund_fassung: e0086f00af7ea184638dd571754a02d98b17fa4801f9723d2ce12a53829a5f55
+  geprueft_fassung: 49b6bede970635fbffb2c724fc029b06887ba37ee32c1ff880272631037bbf85
+  typ: luecke
+  beanstandung: Die verlinkte Seite der Bundesnetzagentur ist eine reine Navigations-Übersicht
+    und enthält keine der im Text versprochenen Beschreibungen zu Tarifbestandteilen
+    oder Preisregelungen.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: Die beanstandete Navigations-Seite der Bundesnetzagentur
+    wird in dieser Formulierung nicht mehr als Beleg gefuehrt.'
+- slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_ursprung_slug: 2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege
+  befund_id: d0b8e1b9ced182d80acd
+  befund_fassung: 89803d66294c6054774957ff02676765fa7d2218dcb8233f3d8d5285c42f3142
+  geprueft_fassung: 6aae3ba01fc80b8914409c8feac3705ccdf180617273b96b77fa214aee70d61c
+  typ: luecke
+  beanstandung: Die Modellrechnung (Faktor 2,64) basiert auf Pauschalwerten für Gepäck
+    und Sitze, die nicht durch Marktdaten der Quelle gedeckt sind.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Der Artikel fuehrt die Modellrechnung selbst (''Faktor
+    2,64'', Pauschalwerte fuer Gepaeck und Sitze) und kennzeichnet sie als Rechenbeispiel,
+    nicht als Marktmarken. Der Befund hat die Kennzeichnung nicht gesehen.'
+- slug: 2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten
+  befund_ursprung_slug: 2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten
+  befund_id: bbe384d44dcda4d6e7ee
+  befund_fassung: 1f26bbff6f34ed7858dbb62494f3bf7aec4224a045ecb921355437daa500c75a
+  geprueft_fassung: 8ffe08632c54e4117cc88f2f0eb39903547d669cfc05e80004ea89357e26950d
+  typ: luecke
+  beanstandung: Es wird angegeben, dass viele Versorger den Preis nach dem ersten
+    Jahr anheben, ohne dafür eine Quelle zu nennen.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: Die Aussage ''viele Versorger heben den Preis nach
+    dem ersten Jahr an'' steht als Warnung im Kontext, der zum Pruefen der Bonusbedingungen
+    und des Grundpreises raet. Sie behauptet kein Marktdatum, sondern eine Pruefpflicht.'
+- slug: 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto
+  befund_ursprung_slug: 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto
+  befund_id: bc0e4f2eb357a682c674
+  befund_fassung: 30bda0107fd04cc7eb62445ca6108df84b1015b270d36db41e00446bc0077963
+  geprueft_fassung: 69ba9b0e00df1cc56f3937a58b748238fe6114994fff0c495a30e140af784c4b
+  typ: luecke
+  beanstandung: Bei einem normalen Einkommen sollten die Gebühren fast Null sein.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Falschpositiv: ''Bei einem normalen Einkommen sollten die Gebuehren
+    fast Null sein'' steht unmittelbar vor der ausdruecklich als Modellrechnung gekennzeichneten
+    Rechnung. Die Aussage ist eine Empfehlung, kein Marktdatum.'

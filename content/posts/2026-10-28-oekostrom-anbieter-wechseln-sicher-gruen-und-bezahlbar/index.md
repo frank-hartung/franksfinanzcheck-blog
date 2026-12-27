@@ -84,7 +84,7 @@ Ein Vergleich ist die Basis für jede Geld-Entscheidung im Haushalt. Viele bleib
 
 Das kostet unnötig Geld. Wer regelmäßig **Ökostrom Tarife vergleichen** geht, findet oft bessere Konditionen. Dabei geht es nicht nur um den Preis pro Kilowattstunde. Es geht um das Gesamtpaket.
 
-Viele Anbieter locken mit hohen Boni für Neukunden. Diese Rabatte gelten oft nur im ersten Jahr. Im zweiten Jahr steigen die Kosten dann deutlich an. Hier hilft der 4K-Prüfpfad.
+Viele Anbieter locken mit hohen Boni für Neukunden. Diese Rabatte gelten oft nur im ersten Jahr. Im zweiten Jahr steigen die Kosten dann deutlich an – das ist eine Erfahrung, keine Marktstatistik. Hier hilft der 4K-Prüfpfad.
 
 Wir schauen uns die Konditionen genau an. Wie lange läuft der Vertrag?
 

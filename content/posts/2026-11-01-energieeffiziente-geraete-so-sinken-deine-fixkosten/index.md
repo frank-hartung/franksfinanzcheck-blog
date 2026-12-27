@@ -103,7 +103,7 @@ Die Frage nach den Kosten ist zentral. **Ein hocheffizientes Gerät der Klasse�
 * **Rechenbeispiel:** Nach 8 Jahren hat sich das Gerät allein durch die Stromersparnis bezahlt gemacht (800 € / 100 € pro Jahr = 8 Jahre).
 * **Ergebnis:** Da ein Kühlschrank oft über ein Jahrzehnt hält, sparst du in der zweiten Lebenshälfte echtes Geld. Jedes Jahr nach dem achten Jahr bleiben 100 € mehr in deiner Tasche (Modellrechnung Ende).
 
-Diese Rechnung zeigt, dass der Preis im Laden nur die halbe Wahrheit ist. Du kaufst dir mit einem effizienten Gerät einen niedrigeren Strompreis für die Zukunft. Das ist wie eine Versicherung gegen steigende Energiepreise. Je teurer der Strom wird, desto schneller rechnet sich dein neues Gerät.
+Diese Rechnung zeigt, dass der Preis im Laden nur die halbe Wahrheit ist. Du kaufst dir mit einem effizienten Gerät einen niedrigeren Strompreis für die Zukunft. Das wirkt wie eine Versicherung gegen steigende Energiepreise – das ist ein Vergleich, keine Zusage. Je teurer der Strom wird, desto schneller rechnet sich dein neues Gerät.
 
 ## Checkliste für deinen Gerätekauf
 
