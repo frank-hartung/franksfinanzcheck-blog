@@ -423,6 +423,78 @@ Website – `PRODUCT.md`, `DESIGN.md`, `README.md`-Markenfläche und die
 24-Punkte-Richtlinie in `ff-oberflaeche/references/web-richtlinien.md` bleiben
 die Wahrheitsorte; der Skill liefert das Handwerk, das Urteil bleibt hausgemacht.
 
+## Aufgenommen am 27.12.2026: `grill-me` + `grilling` (mattpocock/skills, MIT)
+
+Auftrag (wörtlich): „Sorge dafür das der Grill Me - Skill von GitHub dauerhaft
+in meinen Blog auf Highend-Level einer Profi-Agentur installiert wird."
+
+**Warum zwei Skills und nicht einer.** Den Auslöser „grill me" tragen mehrere
+Anlagen; die verbreitetste Einzeldatei (`RobMitt/grill-me-skill`, ≈ 2.700
+Sterne) führt **keine** Lizenz. Dieses Haus nimmt fremden Code mit MIT,
+Apache-2.0 oder mit Ausnahme samt Frist (K6) – `web-design-guidelines` ist am
+01.11.2026 genau daran gescheitert und deshalb entfernt worden. Aufgenommen ist
+deshalb die Ursprungsanlage `mattpocock/skills` (MIT, Copyright (c) 2026 Matt
+Pocock, aktiv gepflegt): **`grill-me` ist der namenstreue Einstieg, `grilling`
+trägt die Methode.** Beide sind nötig – der Upstream-Text von `grill-me` lautet
+vollständig „Call the Skill tool with \"grilling\"". Ein einzeln vendored
+`grill-me` wäre ein Zeiger ins Leere.
+
+**Befehl, wie er lief** (Version gepinnt wie im Runbook oben, `-y` gegen die
+Ja/Nein-Frage, `--skill` je Name statt `'*'`):
+
+```bash
+npx -y skills@1.7.4 add mattpocock/skills --skill grill-me --skill grilling -a claude-code -y
+```
+
+Ergebnis: `.claude/skills/grill-me/` und `.claude/skills/grilling/` (je
+`SKILL.md`, `agents/openai.yaml` aus dem Upstream, `LICENSE.txt`) **und** zwei
+Lock-Einträge, geschrieben vom CLI. Der Lock wurde dabei neu sortiert
+(`ponytail` rückt an seinen alphabetischen Platz); die `computedHash`-Werte
+sind unverändert. Danach nach Protokoll: `LICENSE.txt` (MIT-Volltext,
+1.068 Bytes) unverändert in **beide** Ordner, Register-Einträge (`stehen`,
+`notiz`, je `lizenz: MIT`), Portfolio-Entscheidung, Router im Kern, Siegel neu
+gezeichnet.
+
+**Portfolio: `ausgeschlossen`, nicht `produktion`.** Gegrillt wird ein Plan,
+kein Artikel – das Werkzeug bedient kein Blog-Thema und keinen Kanal
+(`kanaele` führt Website, Newsletter, Pinterest, Mastodon, Instagram, Suche,
+Presse, Blog; ein Entscheidungs-Interview ist keiner davon). Es steht deshalb
+bei `agent-reach` und `skill-creator`: **installiert, geroutet, nicht Teil des
+Themen-Budgets**, mit Grund, Entscheidung und Frist (2027-06-30) statt einer
+stillen Abschaffung. Stand danach: 12 Themen, 49 Skills mit Thema, 40
+ausgeschlossen, 86 installiert, Beschreibungs-Summe 46,3 von 56 KB (K9).
+
+**Was der Skill hier tut.** Er stellt Fragen, schreibt keine Dateien und ruft
+kein Netz. Er zerlegt einen unscharfen Auftrag in entscheidbare Zweige und
+arbeitet sie in Runden ab (Frontier: nur Fragen, deren Voraussetzungen
+entschieden sind), statt einen Plan zu erfinden. Genau die Fehlerklasse, die
+dieses Repo am teuersten bezahlt hat (#521, #806: gebaut, was niemand
+beschlossen hatte). Die Grenze bleibt hausgemacht und steht im Kern-Router:
+Fakten sucht der Agent im Repo, entschieden wird vom Inhaber, D1–D25 und die
+YMYL-Freigabe (D13) sind kein Gegenstand des Interviews, gebaut wird erst nach
+Zustimmung.
+
+**Was ein `npx skills update` anrichtet – und was dagegen läuft.** Der CLI
+ersetzt den ganzen Ordner mit dem Upstream-Stand. Der Upstream führt die Lizenz
+nur in der Repo-Root, also ist danach **kein `LICENSE.txt`** mehr neben dem
+`SKILL.md` – K6 meldet zwei Befunde und das Qualitäts-Gate steht auf Rot, bis
+jemand die Texte von Hand zurückholt. Dafür gibt es den Nachlauf, derselbe
+Bauplan wie bei `claude-seo`:
+
+```bash
+python3 tools/nachlauf_grill_me.py           # Lizenztexte wiederherstellen
+python3 tools/nachlauf_grill_me.py --check   # nur melden (Exit 1)
+python3 tools/nachlauf_grill_me.py --selftest  # Logik-Beweis, offline
+```
+
+Er nimmt den Text **aus Git** (`git show HEAD:…/LICENSE.txt`) – der committete,
+geprüfte Stand ist die Wahrheit, es gibt keine zweite Kopie des Lizenztexts im
+Baum –, ist idempotent und fasst `SKILL.md` nicht an (der gehört dem Upstream).
+Wurde die Löschung samt Update committet, endet er mit Exit 2 und nennt den
+Upstream-Weg; raten tut er nicht. Repo-eigene Dateien liegen bewusst **nicht**
+in den Fremd-Ordnern (K10); die Hausregel steht im Kern, den kein Update
+anfasst. Vorgang und Messung: `GRILL-ME-AUFNAHME-HIGHEND-2026-12-27.md`.
+
 ## Siegel über dem Skill-Regelkern (K8 + `W5-MERGE-BINARY`)
 
 Alle vier regelsetzenden Dateien des Skill-Systems (`SIEGEL_PFLICHT` in

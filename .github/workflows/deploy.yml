@@ -440,6 +440,15 @@ jobs:
           # Kadenz-Endkontrolle, Bot-Watchdog, Affiliate-Integrity)
           # installieren es bereits – nur dieser Job hatte es nie.
           sudo apt-get install -y -qq hunspell hunspell-de-de >/dev/null 2>&1 || true
+          # 27.12.2026: Das Patchwerk-Wheel 13.0.1 linkt gegen libraqm.so.0
+          # (gebaut auf einem Rechner MIT libraqm-dev). Die PyPI-Wheels bringen
+          # RaQM gebündelt mit, dieses nicht – ohne das Paket stirbt jeder
+          # Pillow-Import, und zwar erst beim ersten Verbraucher (Schritt
+          # „Cover-Herkunft", nach ~20 Minuten). Deklariert statt geduldet.
+          sudo apt-get install -y -qq hunspell hunspell-de-de libraqm0
+          # Fail-fast: Ist Pillow hier nicht lauffähig, steht der Grund in
+          # Sekunden im Check-Run (Exit 2 = Werkzeug, nie 1 = Inhalt).
+          python3 scripts/pillow_lauffaehigkeit.py --pruefen
 
       # ---------------------------------------------------------------
       # PRODUKTIONSWACHE DESIGN-VARIANTEN (26.09.2026)
