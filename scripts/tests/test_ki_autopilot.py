@@ -349,5 +349,78 @@ class Verdrahtung(unittest.TestCase):
         self.assertIn("betriebsmodell.py --tickets-erlaubt", wf)
 
 
+class Transportausfall(unittest.TestCase):
+    """Ein 429 ist kein Fachbefund (27.12.2026, WF-AFEB-Nachlauf).
+
+    Bis zu diesem Tag hinterließ ein gescheiterter KI-Aufruf keine Spur im
+    Zustand. Folge: dieselben ersten 30 Befunde belegten jeden Tag das
+    gesamte Tagesbudget (22 von 30 ohne Zustandseintrag), 600+ Befunde
+    dahinter bekamen nie eine Chance, und `versuche` wuchs nie – die
+    Eskalation „im Zweifel streichen“ konnte nie feuern.
+    """
+
+    def test_ausfall_zaehlt_nicht_als_fachliches_unklar(self):
+        alt = {"fassung": "f", "versuche": 1, "zuletzt": "2026-12-20"}
+        neu = ap.zustand_ausfall(alt, slug="s", fassung="f",
+                                 heute=dt.date(2026, 12, 27), begruendung="429")
+        self.assertEqual(neu["versuche"], 1, "Ausfall darf die Streich-Eskalation nicht füttern")
+        self.assertEqual(neu["ki_fehler"], 1)
+        self.assertEqual(neu["ki_zuletzt"], "2026-12-27")
+
+    def test_ausfall_zaehlt_an_derselben_fassung_hoch(self):
+        e1 = ap.zustand_ausfall({}, slug="s", fassung="f",
+                                heute=dt.date(2026, 12, 27), begruendung="429")
+        e2 = ap.zustand_ausfall(e1, slug="s", fassung="f",
+                                heute=dt.date(2026, 12, 29), begruendung="429")
+        self.assertEqual(e2["ki_fehler"], 2)
+
+    def test_neue_fassung_beginnen_neu_ohne_altlasten(self):
+        e1 = ap.zustand_ausfall({"fassung": "f", "versuche": 2, "zuletzt": "2026-12-20"},
+                                slug="s", fassung="f", heute=dt.date(2026, 12, 27),
+                                begruendung="429")
+        e2 = ap.zustand_ausfall(e1, slug="s", fassung="g",
+                                heute=dt.date(2026, 12, 28), begruendung="429")
+        self.assertEqual(e2["ki_fehler"], 1)
+        self.assertNotIn("versuche", e2)
+
+    def test_fehlerkurz_nennt_den_http_status_ohne_antworttext(self):
+        class Gesperrt(RuntimeError):
+            code = 429
+        self.assertEqual(ap._fehler_kurz(Gesperrt("geheim: sk-123")), "Gesperrt 429")
+
+    def test_ausfallgrenze_stoppt_die_ki_stufe(self):
+        """Bei defektem Transport wird das Budget nicht verbrannt."""
+        zaehler = {"ki": 0, "ki_fehler_folge": 5}
+        befund = {"id": "b", "typ": "praezision",
+                  "stelle": "Die Ersparnis liegt bei 145 € pro Woche.", "text": "x"}
+        ergebnis, grund, _ = ap.befund_bearbeiten(
+            befund, ROH, geschuetzt=False, anbieter=["x"], state={"befunde": {}},
+            heute=dt.date(2026, 12, 27), fassung="f", einstellungen={},
+            chat=lambda p, prompt: (_ for _ in ()).throw(RuntimeError("429")),
+            zaehler=zaehler)
+        self.assertEqual(ergebnis, "offen")
+        self.assertIn("ausgesetzt", grund)
+        self.assertEqual(zaehler["ki"], 0, "kein Aufruf gegen die tote Leitung")
+
+    def test_ausfall_steht_im_bericht(self):
+        """„0 Entscheidungen“ darf nicht wie „nichts zu tun“ aussehen."""
+        bilanz = {"aktiv": True, "ki_anbieter": ["x"], "offen_vorher": 663,
+                  "geprueft": 637, "erledigt": 0, "korrigiert": 0, "unklar": 0,
+                  "offen": 632, "artikel_geaendert": 0, "ki_aufrufe": 5,
+                  "ki_ausfall": 5, "ki_ausgesetzt": True, "fehler": []}
+        text = ap.bericht(bilanz, apply=False)
+        self.assertIn("KI-Transport ohne verwertbare Antwort: 5", text)
+        self.assertIn("ausgesetzt", text)
+
+    def test_sperre_und_grenze_stehen_in_der_ssot(self):
+        """Zwei Zahlen mit Folgen gehören in die SSOT, nicht in den Code."""
+        einst = bm.f4_einstellungen()
+        self.assertIn("ausfall_wiederholung_nach_tagen", einst)
+        self.assertIn("transport_ausfall_grenze", einst)
+        yaml_text = (ROOT / "data/betriebsmodell.yaml").read_text(encoding="utf-8")
+        self.assertIn("ausfall_wiederholung_nach_tagen", yaml_text)
+        self.assertIn("transport_ausfall_grenze", yaml_text)
+
+
 if __name__ == "__main__":
     unittest.main()

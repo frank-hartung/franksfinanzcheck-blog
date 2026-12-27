@@ -31,6 +31,14 @@ Dieses Skript übernimmt die Entscheidung nach festen, prüfbaren Regeln:
   6. SCHREIBSCHUTZ: Versiegelte oder freigegebene Artikel
      (`editorial_review_gate.automatic_write_protected`) werden nie
      verändert – dort sind nur Entscheidungen ohne Textänderung erlaubt.
+  7. TRANSPORTAUSFALL IST KEIN FACHBEFUND (27.12.2026): Antwortet der
+     KI-Kanal nicht (HTTP 429, „keine verwertbare Antwort“), wird der
+     Befund mit `ki_fehler`/`ki_zuletzt` verbucht und
+     `ausfall_wiederholung_nach_tagen` gesperrt. Das zählt NIE auf
+     `versuche` – ein Ausfall darf nicht zur Streichung führen. Liefert
+     der Kanal `transport_ausfall_grenze`-mal in Folge nichts, stellt der
+     Lauf die KI-Stufe ein, statt das Tagesbudget gegen eine tote Leitung
+     zu verbrennen.
 
 Jede Entscheidung landet append-only im Ledger mit dem Namen
 „KI-Autopilot“ – nie mit einem Menschennamen. Pro Artikel werden zuerst ALLE
@@ -728,6 +736,21 @@ def ki_anbieter() -> list[str]:
         return []
 
 
+def _fehler_kurz(exc: Exception) -> str:
+    """Fehlerklasse plus HTTP-Status – und NIE Text aus der Antwort.
+
+    Bis zum 27.12.2026 landete nur der Klassenname im Zustand („RuntimeError“),
+    obwohl die Historie den eigentlichen Grund kannte (HTTP 429). Genau diese
+    Angabe entscheidet, ob ein Ausfall an der Quote oder am Modell liegt.
+    Antworttexte werden bewusst nicht zitiert – sie können Zugangsdaten
+    enthalten.
+    """
+    code = getattr(exc, "code", None)
+    if not code:
+        code = getattr(getattr(exc, "response", None), "status_code", None)
+    return f"{exc.__class__.__name__} {code}" if code else exc.__class__.__name__
+
+
 def ki_urteil(befund: dict, roh: str, anbieter: list[str], *,
               chat=None, max_versuche: int = 2) -> tuple[dict | None, str]:
     """(Urteil | None, Anbieter/Fehler). `chat` ist für Tests injizierbar."""
@@ -747,7 +770,7 @@ def ki_urteil(befund: dict, roh: str, anbieter: list[str], *,
         try:
             antwort = chat(provider, prompt)
         except Exception as exc:  # noqa: BLE001 – nächster Hoster
-            fehler.append(f"{provider}: {exc.__class__.__name__}")
+            fehler.append(f"{provider}: {_fehler_kurz(exc)}")
             continue
         daten = antwort_parsen(antwort)
         if daten is None:
@@ -814,7 +837,14 @@ def befund_bearbeiten(befund: dict, roh: str, *, geschuetzt: bool,
     gleiche_fassung = eintrag.get("fassung") == fassung
     versuche = int(eintrag.get("versuche") or 0) if gleiche_fassung else 0
     zuletzt = _datum(eintrag.get("zuletzt") or "") if gleiche_fassung else None
+    # Transportausfälle haben einen EIGENEN Zähler (27.12.2026): Ein 429 ist
+    # kein fachliches „unklar“ und darf `versuche` nicht hochzählen – sonst
+    # würde ein Ausfall reihenweise Befunde „im Zweifel streichen“.
+    ki_fehler = int(eintrag.get("ki_fehler") or 0) if gleiche_fassung else 0
+    ki_zuletzt = _datum(eintrag.get("ki_zuletzt") or "") if gleiche_fassung else None
     warte = int(einstellungen.get("wiederholung_nach_tagen") or 7)
+    ausfall_warte = int(einstellungen.get("ausfall_wiederholung_nach_tagen") or 2)
+    ausfall_grenze = int(einstellungen.get("transport_ausfall_grenze") or 5)
 
     # Regel 5: zweimal unklar an derselben Fassung → im Zweifel streichen.
     if versuche >= 2:
@@ -837,13 +867,30 @@ def befund_bearbeiten(befund: dict, roh: str, *, geschuetzt: bool,
         return "offen", grund, roh
     if zuletzt and (heute - zuletzt).days < warte and versuche > 0:
         return "offen", f"an dieser Fassung zuletzt {zuletzt} unklar – Wiedervorlage nach {warte} Tagen", roh
+    # Ein Befund, an dem der TRANSPORT erst kürzlich scheiterte, kostet heute
+    # kein Budget. Ohne diese Sperre fräße die immer gleiche Kopfzeile der
+    # Liste jeden Tag alle Slots, und die Befunde dahinter kämen nie an die
+    # Reihe (Befund 27.12.2026: 22 von 30 Aufrufen ohne jede Spur im Zustand).
+    if ki_fehler and ki_zuletzt and (heute - ki_zuletzt).days < ausfall_warte:
+        return "ki-ausfall", (
+            f"KI-Transport fiel bei diesem Befund am {ki_zuletzt} aus "
+            f"({ki_fehler}. Mal) – nächster Versuch nach {ausfall_warte} Tagen"), roh
     if ki_budget is not None and zaehler["ki"] >= ki_budget:
         return "offen", "KI-Budget dieses Laufs erschöpft – nächster Lauf", roh
+    # Serienausfall: Wenn der TRANSPORT mehrfach hintereinander nicht liefert,
+    # ist er defekt, nicht der einzelne Befund. Dann wird das Tagesbudget nicht
+    # weiter verbrannt – es hilft niemandem, 30-mal gegen eine tote Leitung zu
+    # rufen (27.12.2026: 30 Slots, 0 Urteile, 0 Spuren im Zustand).
+    if zaehler.get("ki_fehler_folge", 0) >= ausfall_grenze:
+        return "offen", (f"KI-Transport nach {zaehler['ki_fehler_folge']} Fehlschlägen "
+                         "in Folge ausgesetzt – dieser Lauf prüft ihn nicht weiter"), roh
 
     zaehler["ki"] += 1
     daten, herkunft = ki_urteil(befund, roh, anbieter, chat=chat)
     if daten is None:
-        return "offen", f"kein KI-Urteil ({herkunft})", roh
+        # Kein Urteil ist ein TRANSPORT-Befund, kein Fachbefund: eigener
+        # Ausgang, damit der Lauf ihn zählen, verbuchen und melden kann.
+        return "ki-ausfall", f"kein KI-Urteil ({herkunft})", roh
     quelle = f"KI-Autopilot ({daten.get('anbieter')})"
     if daten["urteil"] == "erledigt":
         ok, warum = erledigt_plausibel(befund, roh)
@@ -869,6 +916,28 @@ def befund_bearbeiten(befund: dict, roh: str, *, geschuetzt: bool,
     else:
         grund = daten.get("begruendung") or herkunft
     return "unklar", grund, roh
+
+
+def zustand_ausfall(alt: dict, *, slug: str, fassung: str, heute: dt.date,
+                    begruendung: str) -> dict:
+    """Zustandseintrag nach einem TRANSPORT-Ausfall (27.12.2026).
+
+    Zwei Invarianten, die dieser Helfer garantiert und die Tests einfrieren:
+
+      1. `versuche` wird NICHT angefasst. Ein 429 ist kein fachliches
+         „unklar“; würde er mitzählen, striche der Autopilot nach einem
+         Ausfallwochenende reihenweise Befunde „im Zweifel“.
+      2. `ki_fehler` zählt nur an DERSELBEN Fassung hoch. Nach einer
+         Textänderung beginnt die Sperre neu – der Befund wird also wieder
+         geprüft, statt still zu verfallen.
+    """
+    gleich = alt.get("fassung") == fassung
+    neu = dict(alt) if gleich else {}
+    neu.update({
+        "slug": slug, "fassung": fassung,
+        "ki_fehler": (int(alt.get("ki_fehler") or 0) + 1) if gleich else 1,
+        "ki_zuletzt": heute.isoformat(), "grund": begruendung[:300]})
+    return neu
 
 
 def _alte_entscheidungen(aliases: dict) -> dict:
@@ -940,8 +1009,12 @@ def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = 
     state.setdefault("befunde", {})
     bilanz = {"aktiv": True, "offen_vorher": len(offen), "geprueft": 0, "erledigt": 0,
               "korrigiert": 0, "unklar": 0, "offen": 0, "artikel_geaendert": 0,
-              "ki_aufrufe": 0, "ki_anbieter": anbieter, "fehler": []}
-    zaehler = {"ki": 0}
+              "ki_aufrufe": 0, "ki_ausfall": 0, "ki_ausgesetzt": False,
+              "ki_anbieter": anbieter, "fehler": []}
+    # `ki_fehler_folge` zählt Transport-Fehlschläge IN FOLGE. Er steuert die
+    # Ausfall-Erkennung (siehe befund_bearbeiten) und wird von jedem echten
+    # Urteil zurückgesetzt.
+    zaehler = {"ki": 0, "ki_fehler_folge": 0}
     for slug in reihenfolge:
         pfad = POSTS / slug / "index.md"
         roh_start = pfad.read_text(encoding="utf-8")
@@ -964,11 +1037,18 @@ def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = 
             except AutopilotFehler as exc:
                 bilanz["fehler"].append(f"{slug} · {b['id']}: {exc}")
                 ergebnis, begruendung = "offen", str(exc)
+            if ergebnis == "ki-ausfall":
+                zaehler["ki_fehler_folge"] += 1
+            elif ergebnis in ("erledigt", "korrigiert", "unklar"):
+                zaehler["ki_fehler_folge"] = 0
             ergebnisse.append((b, ergebnis, begruendung))
             ausgabe(f"  {ergebnis:<10} {slug} · {b['id']} – {begruendung[:160]}")
         if not apply:
             for b, ergebnis, _ in ergebnisse:
-                bilanz[ergebnis if ergebnis in bilanz else "offen"] += 1
+                # „ki-ausfall“ heißt in der Bilanz `ki_ausfall` – im Trockenlauf
+                # darf ein Ausfall nicht als „offen“ verschwinden.
+                schluessel = "ki_ausfall" if ergebnis == "ki-ausfall" else ergebnis
+                bilanz[schluessel if schluessel in bilanz else "offen"] += 1
             continue
         if roh != roh_start:
             pfad.write_text(roh, encoding="utf-8")
@@ -989,6 +1069,16 @@ def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = 
                 except ledger.LedgerFehler as exc:
                     bilanz["fehler"].append(f"{slug} · {b['id']}: {exc}")
                     bilanz["offen"] += 1
+            elif ergebnis == "ki-ausfall":
+                # Der Transport hat nicht geliefert. Das wird verbucht, damit
+                # der Befund nicht am nächsten Tag erneut das Budget belegt –
+                # aber ausdrücklich OHNE `versuche` zu berühren: Ein Ausfall
+                # ist kein fachliches „unklar“ und darf nie zur Streichung
+                # führen. Bestehende Fachzähler bleiben erhalten.
+                bilanz["ki_ausfall"] += 1
+                state["befunde"][b["id"]] = zustand_ausfall(
+                    state["befunde"].get(b["id"]) or {}, slug=slug,
+                    fassung=neue_fassung, heute=heute, begruendung=begruendung)
             else:
                 bilanz["unklar" if ergebnis == "unklar" else "offen"] += 1
                 if ergebnis == "unklar":
@@ -999,6 +1089,8 @@ def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = 
                         "slug": slug, "fassung": neue_fassung, "versuche": versuche,
                         "zuletzt": heute.isoformat(), "grund": begruendung[:300]}
     bilanz["ki_aufrufe"] = zaehler["ki"]
+    bilanz["ki_ausgesetzt"] = (zaehler["ki_fehler_folge"]
+                               >= int(einstellungen.get("transport_ausfall_grenze") or 5))
     if apply:
         noch_offen = {b["id"] for b in ledger.befunde_mit_status()}
         state["befunde"] = {k: v for k, v in state["befunde"].items() if k in noch_offen}
@@ -1006,6 +1098,7 @@ def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = 
                                  **{k: bilanz[k] for k in ("offen_vorher", "geprueft",
                                                            "erledigt", "korrigiert",
                                                            "unklar", "offen",
+                                                           "ki_ausfall", "ki_aufrufe",
                                                            "artikel_geaendert")},
                                  "offen_nachher": len(noch_offen)}
         bilanz["offen_nachher"] = len(noch_offen)
@@ -1028,12 +1121,33 @@ def bericht(bilanz: dict, apply: bool) -> str:
         f"· unklar (Wiedervorlage): {bilanz['unklar']} · offen: {bilanz['offen']}",
         f"- Artikel geändert: {bilanz['artikel_geaendert']}",
     ]
+    if bilanz.get("ki_ausfall"):
+        # Ein Ausfall darf nicht wie „nichts zu tun“ aussehen. Bis zum
+        # 26.12.2026 hinterließ er keine Spur, und derselbe Befund kostete
+        # jeden Tag erneut einen Slot.
+        zeilen.append(f"- **KI-Transport ohne verwertbare Antwort: "
+                      f"{bilanz['ki_ausfall']} Befund(e)** – verbucht, mit "
+                      "kurzer Sperre; zählt nicht als fachliches „unklar“ "
+                      "und nie als Streichgrund.")
+    if bilanz.get("ki_ausgesetzt"):
+        zeilen.append("- **KI-Stufe für diesen Lauf ausgesetzt:** Der Transport "
+                      "lieferte mehrfach in Folge nichts. Das Tagesbudget wird "
+                      "nicht weiter verbrannt; der nächste Lauf prüft ihn neu.")
     if "offen_nachher" in bilanz:
         zeilen.append(f"- offen nachher: **{bilanz['offen_nachher']}**")
     if bilanz["fehler"]:
         zeilen.append(f"- Hinweise ({len(bilanz['fehler'])}): " + " | ".join(bilanz["fehler"][:5]))
     zeilen.append("")
-    zeilen.append("_Kein menschlicher Handlungsbedarf. Entscheider im Ledger: KI-Autopilot._")
+    if bilanz.get("ki_ausgesetzt"):
+        # Ein toter Kanal ist keine redaktionelle Frage, sondern eine
+        # Zugangs-/Quotenfrage (Betreibergrenze, `docs/KI-AUTOPILOT.md`).
+        # Solange er steht, ist „kein Handlungsbedarf“ eine Unwahrheit.
+        zeilen.append("_Der KI-Kanal liefert nichts – das ist kein Inhaltsbefund, "
+                      "sondern eine Zugangs-/Quotenfrage (Schlüssel, Gratis-Kontingent). "
+                      "Bis dahin ruht der Abbau; Entscheider im Ledger bleibt der "
+                      "KI-Autopilot._")
+    else:
+        zeilen.append("_Kein menschlicher Handlungsbedarf. Entscheider im Ledger: KI-Autopilot._")
     return "\n".join(zeilen)
 
 
@@ -1128,6 +1242,67 @@ def selftest() -> int:
     e, g, neu = befund_bearbeiten(b2, roh, geschuetzt=False, anbieter=[], state=state,
                                   heute=dt.date(2026, 12, 6), fassung="f", einstellungen={})
     soll(e == "korrigiert" and "145 € pro Woche." not in neu.split("---", 2)[2], f"E4: im Zweifel gestrichen ({e})")
+    # Transportausfall (27.12.2026): HTTP 429 / „keine verwertbare Antwort“ ist
+    # kein fachliches „unklar“ – eigener Ausgang, ein Slot, kurze Sperre.
+    class Gesperrt(RuntimeError):
+        code = 429
+
+    def kaputt(provider, prompt):
+        raise Gesperrt("HTTP 429")
+    zaehler = {"ki": 0}
+    e, g, _ = befund_bearbeiten(b2, roh, geschuetzt=False, anbieter=["x"],
+                                state={"befunde": {}}, heute=dt.date(2026, 12, 27),
+                                fassung="f", einstellungen={}, chat=kaputt, zaehler=zaehler)
+    soll(e == "ki-ausfall" and "429" in g, f"E5: Transportausfall hat eigenen Ausgang ({e}: {g})")
+    soll(zaehler["ki"] == 1, f"E5b: Ausfall verbraucht genau einen Slot ({zaehler})")
+    sperre = {"befunde": {"b": {"fassung": "f", "ki_fehler": 1, "ki_zuletzt": "2026-12-26"}}}
+    zaehler2 = {"ki": 0}
+    e, g, _ = befund_bearbeiten(b2, roh, geschuetzt=False, anbieter=["x"], state=sperre,
+                                heute=dt.date(2026, 12, 27), fassung="f",
+                                einstellungen={}, chat=kaputt, zaehler=zaehler2)
+    soll(e == "ki-ausfall" and zaehler2["ki"] == 0,
+         f"E6: Ausfall-Sperre kostet kein Budget ({e}, ki={zaehler2['ki']})")
+    zaehler3 = {"ki": 0}
+    e, g, _ = befund_bearbeiten(b2, roh, geschuetzt=False, anbieter=["x"], state=sperre,
+                                heute=dt.date(2026, 12, 28), fassung="f",
+                                einstellungen={}, chat=kaputt, zaehler=zaehler3)
+    soll(e == "ki-ausfall" and zaehler3["ki"] == 1,
+         f"E7: nach der Sperre wird wieder gefragt (ki={zaehler3['ki']})")
+    # Der Ausfall darf `versuche` NIEMALS hochzählen – sonst würde ein
+    # Ausfallwochenende reihenweise Befunde „im Zweifel streichen“.
+    alt = {"fassung": "f", "versuche": 1, "zuletzt": "2026-12-20"}
+    neu_e = zustand_ausfall(alt, slug="s", fassung="f", heute=dt.date(2026, 12, 27), begruendung="429")
+    soll(neu_e.get("versuche") == 1 and neu_e["ki_fehler"] == 1,
+         f"E8: Ausfall lässt `versuche` unangetastet ({neu_e})")
+    neu_e2 = zustand_ausfall(neu_e, slug="s", fassung="f", heute=dt.date(2026, 12, 29), begruendung="429")
+    soll(neu_e2["ki_fehler"] == 2 and neu_e2.get("versuche") == 1,
+         f"E9: Ausfall zählt an derselben Fassung hoch ({neu_e2})")
+    neu_e3 = zustand_ausfall(neu_e2, slug="s", fassung="g", heute=dt.date(2026, 12, 30), begruendung="429")
+    soll(neu_e3["ki_fehler"] == 1 and "versuche" not in neu_e3,
+         f"E10: neue Fassung beginnt neu, ohne Altlasten ({neu_e3})")
+    # Serienausfall: nach `transport_ausfall_grenze` Fehlschlägen in Folge
+    # wird die KI-Stufe eingestellt – lieber nichts als 30-mal ins Leere.
+    zaehler5 = {"ki": 0, "ki_fehler_folge": 5}
+    e, g, _ = befund_bearbeiten(b2, roh, geschuetzt=False, anbieter=["x"],
+                                state={"befunde": {}}, heute=dt.date(2026, 12, 27),
+                                fassung="f", einstellungen={}, chat=kaputt,
+                                zaehler=zaehler5)
+    soll(e == "offen" and "ausgesetzt" in g, f"E12: Ausfallgrenze stoppt die KI-Stufe ({e}: {g})")
+    soll(zaehler5["ki"] == 0, f"E12b: kein Aufruf gegen die tote Leitung ({zaehler5})")
+    # ... und ein echtes Urteil setzt den Folgezähler zurück (Erholung).
+    zaehler6 = {"ki": 0, "ki_fehler_folge": 4}
+    e, g, _ = befund_bearbeiten(b2, roh, geschuetzt=False, anbieter=["attrappe"],
+                                state={"befunde": {}}, heute=dt.date(2026, 12, 27),
+                                fassung="f", einstellungen={}, chat=attrappe,
+                                zaehler=zaehler6)
+    soll(e == "korrigiert" and zaehler6["ki"] == 1, f"E13: unter der Grenze wird gefragt ({e})")
+    # Der Ausfall steht in der Bilanz – „0 Entscheidungen“ darf nicht wie
+    # „nichts zu tun“ aussehen.
+    text = bericht({"aktiv": True, "ki_anbieter": ["x"], "offen_vorher": 663, "geprueft": 637,
+                    "erledigt": 0, "korrigiert": 0, "unklar": 0, "offen": 637,
+                    "artikel_geaendert": 0, "ki_aufrufe": 30, "ki_ausfall": 30,
+                    "fehler": [], "offen_nachher": 663}, apply=False)
+    soll("KI-Transport ohne verwertbare Antwort: 30" in text, "E11: Ausfall steht im Bericht")
     try:
         lade = bm.lade()
         soll(lade.get("modus") in bm.MODI, "Betriebsmodell lesbar")
@@ -1155,7 +1330,7 @@ def selftest() -> int:
             print(f"✗ {f}")
         return 1
     print("✅ F4-Autopilot-Selbsttest grün (Regeln 1–6, Korrektur-Schranken, "
-          "Attrappen-Lauf, Fokus-Reihenfolge).")
+          "Attrappen-Lauf, Fokus-Reihenfolge, Transportausfall).")
     return 0
 
 
