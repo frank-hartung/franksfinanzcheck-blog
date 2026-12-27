@@ -558,7 +558,19 @@ class BestandTest(unittest.TestCase):
         pin = wache.pin_lesen(ROOT)
         self.assertIsNotNone(pin)
         vertrag = json.loads((ROOT / wache.VERTRAG_REL).read_text(encoding="utf-8"))
-        self.assertIn(pin, vertrag["betroffene_pins"])
+        freigabe = vertrag["upstream"].get("fix_in_freigabe")
+        if freigabe is None:
+            # Ohne Fix bleibt der ausgelieferte Pin als betroffen zu führen.
+            self.assertIn(pin, vertrag["betroffene_pins"])
+        else:
+            # Ein Fix-Pin ist nicht betroffen; Vertrag und Patchwerk müssen
+            # dieselbe Fassung nennen, statt ihn fälschlich als betroffenen
+            # Pin zu erwarten.
+            self.assertIsNotNone(wache._version(pin))
+            self.assertIsNotNone(wache._version(freigabe))
+            self.assertGreaterEqual(wache._version(pin), wache._version(freigabe))
+            if "patchwerk" in vertrag:
+                self.assertEqual(vertrag["patchwerk"]["version"], pin)
 
     def test_vertrag_ist_vollstaendig(self):
         vertrag = wache.vertrag_lesen(ROOT)

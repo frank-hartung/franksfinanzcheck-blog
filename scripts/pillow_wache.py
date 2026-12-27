@@ -87,6 +87,7 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
@@ -354,12 +355,25 @@ def _version(text: str) -> tuple[int, int, int] | None:
             int(treffer.group("patch")))
 
 
+def _version_aus_wheel_url(url: str) -> str | None:
+    """Liest die Version aus einem PEP-508-Wheel-Direkt-URL-Pin."""
+    dateiname = urllib.parse.unquote(urllib.parse.urlparse(url).path).rsplit("/", 1)[-1]
+    if not dateiname.endswith(".whl"):
+        return None
+    teile = dateiname[:-4].split("-")
+    if len(teile) < 5:
+        return None
+    version = teile[1]
+    return version if _version(version) is not None else None
+
+
 def pin_lesen(root: Path = ROOT) -> str | None:
     """Der ausgelieferte Pin aus `requirements-ci.txt` (hashgesperrte Quelle).
 
-    URL-Pins (`pillow==X.Y.Z @ https://…`) tragen die Version vor dem
-    `@`; die URL ist der Herkunft, nicht der Fassung. Das Patchwerk-Wheel
-    wird so ausgeliefert (Regel A2: hash-gepinnt, aber per URL bezogen).
+    Normale Pins tragen die Version nach `==`. Der Patchwerk-Wheel wird als
+    gültiger PEP-508-Direkt-URL-Pin (`pillow @ https://…/pillow-X.Y.Z-….whl`)
+    ausgeliefert; seine Version steht im Wheel-Dateinamen. Die URL ist die
+    Herkunft, nicht eine zusätzliche Versionsspezifikation.
     """
     pfad = root / REQUIREMENTS_REL
     try:
@@ -367,10 +381,16 @@ def pin_lesen(root: Path = ROOT) -> str | None:
     except OSError:
         return None
     for zeile in text.splitlines():
-        if zeile.startswith("pillow=="):
+        gestutzt = zeile.strip()
+        direkt = re.match(r"^pillow\s*@\s*(\S+)", gestutzt)
+        if direkt:
+            version = _version_aus_wheel_url(direkt.group(1))
+            if version is not None:
+                return version
+        if gestutzt.startswith("pillow=="):
             version = zeile.split("\\")[0].strip().split("==", 1)[1].strip()
             if " @ " in version:
-                version = version.split(" @ ", 1)[0].strip()
+                return None
             return version
     return None
 
@@ -466,7 +486,7 @@ def pruefe_vertrag(root: Path, bericht: Bericht) -> tuple[dict | None, str | Non
     if pin is None:
         bericht.funde.append(Befund(
             REGEL_VERTRAG, REQUIREMENTS_REL, 0,
-            "kein exakter `pillow==<version>`-Pin gefunden – ohne Pin keine Aussage"))
+            "kein exakter Pillow-Pin (Version oder hash-gepinntes Wheel) gefunden – ohne Pin keine Aussage"))
         return None, pin
     if _version(pin) is None:
         bericht.funde.append(Befund(
@@ -1047,16 +1067,21 @@ def selbsttest() -> int:
             pruefe("G7 der Bestand hat einen Pin gelesen", echt.pin == pin_lesen(ROOT),
                    f"{echt.pin} vs {pin_lesen(ROOT)}")
 
-        # URL-Pins (Patchwerk-Wheel) tragen die Version vor dem `@` –
-        # die URL ist die Herkunft, nicht die Fassung. pin_lesen muss
-        # diese Form lesen, sonst wäre der Patchwerk-Pin ein Befund.
+        # PEP-508-Direkt-URL-Pins tragen die Version im Wheel-Dateinamen;
+        # die URL ist die Herkunft, nicht eine `==`-Spezifikation.
         url_baum = baue(files={"scripts/bild.py": _MUSTER_HAERTUNG},
-                       vertrag=_standard_vertrag(),
-                       pin="13.0.1 @ https://x/y.whl")
+                       vertrag=_standard_vertrag(), pin=None)
+        (url_baum / REQUIREMENTS_REL).write_text(
+            "pillow @ https://x/pillow-13.0.1-cp312-cp312-linux_x86_64.whl\n",
+            encoding="utf-8")
         pruefe("G8 URL-Pin liefert die Version (Patchwerk-Wheel)",
                pin_lesen(url_baum) == "13.0.1", f"{pin_lesen(url_baum)}")
         pruefe("G8b URL-Pin ist keine fehlende Version",
                _version(pin_lesen(url_baum) or "") == (13, 0, 1))
+        (url_baum / REQUIREMENTS_REL).write_text(
+            "pillow==13.0.1 @ https://x/pillow-13.0.1-cp312-cp312-linux_x86_64.whl\n",
+            encoding="utf-8")
+        pruefe("G8c ungültige Mischform ist fail-closed", pin_lesen(url_baum) is None)
     finally:
         for pfad in baeume:
             shutil.rmtree(pfad, ignore_errors=True)
