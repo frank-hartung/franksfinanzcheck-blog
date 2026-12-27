@@ -42,6 +42,7 @@ Diese Skill ersetzt keine bestehende Engine, sondern **orchestriert** sie in ein
 | Fest-Fehler | `scripts/hardcases_guard.py` | H1–H9 (einzigste, dasselbe, darauf hin, seid/seit, Pleonasmen, ß/ss) |
 | Verlags-Lektorat | `scripts/lektor_guard.py` | L1–L12 (Wortduplikate, Füllphrasen, Personenkonsistenz „du“, Ausrufezeichen, Echo-Wörter, Stale-Jahre, Nominalstil, Weichmacher, Satzanfangs-Echo, Zahlenschreibweise, Werbe-Intensiv, Long-Satz) |
 | Lesbarkeit | `scripts/readability_check.py` / `hemingway_check.py` | Flesch-Amstad, Ø Satzlänge, lange Wörter, Schachtelsätze, Absätze, Passiv |
+| Optionaler deutscher Zusatz-Audit (`humanizer-de`) und Hausgrenzen | `references/humanizer-de.md` |
 
 > **Vertrag:** Keine dieser Engines schreibt eigenmächtig Titel, Frontmatter-Anker, Shortcodes, URLs, Code-Blöcke oder Link-Texte um. Schutzzonen sind längentreu maskiert. Jeder Schreibvorgang läuft über `sprachkern.write_verified` (Link-/Shortcode-/Überschriften-Wächter) + Selbsttest vor jedem Lauf. Abweichung = Exit 2, keine Datei wird angefasst.
 
@@ -79,6 +80,7 @@ Vor jeder Auslieferung:
 
 ## Verwandte Skills
 
+- `humanizer-de`: nur auf ausdrücklichen Wunsch als zusätzlicher deutscher Audit-/Edit-Pass; nie automatisch und nie Ersatz für Seven Sweeps, YMYL-Faktencheck oder menschliche Endredaktion. Hausgrenzen und lesender Standard: `references/humanizer-de.md`.
 - `copywriting`: Neue Texte von Grund auf schreiben (danach hier: `copy-editing` zum Polieren).
 - `cro`: Strukturseitige Optimierung jenseits des Texts.
 - `impeccable`: UI-/Design-Polish (Layout, Zeilenabstand, Abstände im CSS).
