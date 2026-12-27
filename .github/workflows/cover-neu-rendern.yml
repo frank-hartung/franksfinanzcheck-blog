@@ -160,7 +160,7 @@ jobs:
             echo "::error title=Cover-Neu-Rendern::Rebase auf main scheiterte – Portion nicht committet (kein Datenverlust in der Arbeitsdatei, aber in diesem Lauf)"
             exit 1
           fi
-          git push
+          git push  # push-wache: ausnahme – der oben bewiesene Baum wird geschoben; das Rebase direkt darüber holt main auf (Befund Lauf 52202760721), ein Konflikt bleibt harter Fehler statt stillem Überschreiben.
 
       - name: Nächste Portion anstoßen (die Warteschlange arbeitet sich ab)
         if: ${{ !inputs.pruefen && !inputs.trocken }}
