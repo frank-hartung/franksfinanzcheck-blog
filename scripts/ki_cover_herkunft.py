@@ -689,6 +689,49 @@ def selbsttest() -> int:
     return 0
 
 
+def _umgebung() -> str:
+    """Eine Zeile Umgebung für den Fehlerfall – Fassung, Interpreter, Pfad."""
+    try:
+        import pillow_haertung as ph  # noqa: PLC0415 – bewusst spät
+        fassung = ph.pillow_version() or "nicht installiert"
+    except Exception:  # pragma: no cover – Diagnose darf nie selbst scheitern
+        fassung = "unbekannt"
+    return (f"Pillow {fassung} · Python {sys.version.split()[0]} · {sys.executable}")
+
+
+def _werkzeugabbruch(exc: BaseException, art: str = "Unerwarteter Ausfall") -> int:
+    """Ein Ausfall des Werkzeugs ist Exit 2, nie Exit 1 (C33/C38).
+
+    WARUM DAS HIER STEHT (27.12.2026, nach zwei Tagen falscher Fährte)
+    ------------------------------------------------------------------
+    Vom 26.12.2026 18:09 bis über den 27.12. hinaus stand der Deploy an
+    dieser Wache. Ein **Traceback** endet aber mit Exit 1 – und 1 heißt in
+    diesem Werkzeug „Inhaltsbefund". Auf dem Schirm stand damit „Cover-
+    Herkunft – Selbsttest" wie ein inhaltlicher Befund, obwohl das Werkzeug
+    gar nicht gelaufen war. Schlimmer: eine Ausnahme erzeugt keine
+    `::error::`-Zeile, im Check-Run stand deshalb nur „Process completed
+    with exit code 1" **ohne Text** – die Ursache war im Lauf nicht lesbar,
+    und das Job-Log war der einzige Ort, an dem sie stand.
+
+    Diese Funktion macht den Ausfall selbst benennbar: Klasse, Text, eine
+    Zeile Umgebung (Pillow-Fassung, Python, Interpreter) und der Traceback
+    – plus den Exit-Code 2, den der Modulkopf ohnehin zusagt.
+    """
+    import traceback  # noqa: PLC0415 – nur im Fehlerfall
+
+    if isinstance(exc, SystemExit) and not exc.code:
+        raise exc  # sauberer Ausstieg (Code 0/None) bleibt ein sauberer Ausstieg
+
+    print(f"::error title=Cover-Herkunft (Werkzeug)::{art}: "
+          f"{exc.__class__.__name__}: {exc}")
+    print(f"FEHLER (Werkzeug, kein Inhaltsbefund): {art} – Cover-Herkunft ist "
+          f"nicht messbar – {exc.__class__.__name__}: {exc}", file=sys.stderr)
+    print(f"Umgebung: {_umgebung()}", file=sys.stderr)
+    if isinstance(exc, BaseException) and not isinstance(exc, SystemExit):
+        traceback.print_exception(type(exc), exc, exc.__traceback__)
+    return 2
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -708,7 +751,12 @@ def main(argv=None) -> int:
     args = parser.parse_args(argv)
 
     if args.selftest:
-        return selbsttest()
+        try:
+            return selbsttest()
+        except (WerkzeugFehler, SystemExit) as exc:
+            return _werkzeugabbruch(exc, "Selbsttest abgebrochen")
+        except Exception as exc:  # noqa: BLE001 – Diagnose statt Traceback-Chaos
+            return _werkzeugabbruch(exc)
     try:
         if args.heilen:
             # Heilung VOR der Wache, nie statt ihr: `--pruefen` bleibt die
@@ -772,6 +820,14 @@ def main(argv=None) -> int:
         # Messung ausgefallen ≠ Inhalt falsch (C33/C38).
         print(f"::error title=Cover-Herkunft (Werkzeug)::{exc}")
         return 2
+    except SystemExit as exc:
+        # `sys.exit("FEHLER: …")` aus einem importierten Modul (z. B.
+        # `generate_covers.py` ohne Pillow): ein Abbruch vor der Messung.
+        if not exc.code:
+            raise
+        return _werkzeugabbruch(exc, "Start abgebrochen")
+    except Exception as exc:  # noqa: BLE001 – ein Werkzeugfehler ist Exit 2
+        return _werkzeugabbruch(exc)
 
 
 if __name__ == "__main__":
