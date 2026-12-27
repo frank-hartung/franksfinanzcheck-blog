@@ -25,7 +25,7 @@
   "betroffene_pins": [
     "13.0.0"
   ],
-  "haertung_aktiv": true,
+  "haertung_aktiv": false,
   "upstream": {
     "pr": 10641,
     "titel": "Avoid overflow in ImageMath I mode division and modulo by -1",
@@ -63,7 +63,9 @@
       "Wache laufen lassen: P4 misst dann nur noch ohne Haertung, P6 muss still bleiben"
     ],
     "regel": "P6-RUECKBAU",
-    "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md"
+    "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md",
+    "vollzogen_am": "2026-12-27",
+    "vollzogen_durch": "Rückbau nach #1726: Pin 13.0.1 trägt den Fix, die Brücke ist überflüssig (P6)."
   },
   "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md",
   "patchwerk": {
@@ -72,5 +74,12 @@
     "sha256": "404313c0d12966c833e29b65233b18d81927f86913f96f5458ad4516c6f88bc2",
     "asset": "https://github.com/frank-hartung/franksfinanzcheck-blog/releases/download/pillow-13.0.1/pillow-13.0.1-cp312-cp312-linux_x86_64.whl",
     "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md"
-  }
+  },
+  "chronik": [
+    {
+      "datum": "2026-12-27",
+      "ereignis": "Rückbau der Härtung (P6)",
+      "beleg": "pin 13.0.1 (Patchwerk-Freigabe) trägt den Upstream-Fix; P2 prüft jetzt die ABWESENHEIT von installiere(); pillow_haertung.py bleibt als Messwerkzeug für P4."
+    }
+  ]
 }
