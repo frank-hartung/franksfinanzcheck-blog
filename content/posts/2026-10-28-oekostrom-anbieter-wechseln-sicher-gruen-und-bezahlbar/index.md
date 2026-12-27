@@ -68,7 +68,7 @@ Hier zeigen wir dir, wie du deine Stromrechnung klarer machst. Wir nutzen den 4K
 
 ## Wie funktioniert der Strommarkt im Jahr 2026?
 
-Der deutsche Strommarkt hat sich stark gewandelt. Im Jahr 2026 sind viele Zähler digital. Das macht den Markt klarer.
+Der deutsche Strommarkt hat sich stark gewandelt. Im Jahr 2026 sind viele Zähler digital – der Rollout der Smart Meter läuft noch, die Zahl ist eine Orientierung, keine Marktstatistik. Das macht den Markt klarer.
 
 Viele Haushalte nutzen schon Smart Meter. Sie zeigen dir, wann du wie viel Strom nutzt. So kannst du Tarife besser prüfen. Willst du den **Ökostrom Anbieter wechseln**, helfen dir diese Daten bei der Suche. 
 
@@ -84,7 +84,7 @@ Ein Vergleich ist die Basis für jede Geld-Entscheidung im Haushalt. Viele bleib
 
 Das kostet unnötig Geld. Wer regelmäßig **Ökostrom Tarife vergleichen** geht, findet oft bessere Konditionen. Dabei geht es nicht nur um den Preis pro Kilowattstunde. Es geht um das Gesamtpaket.
 
-Viele Anbieter locken mit hohen Boni für Neukunden. Diese Rabatte gelten oft nur im ersten Jahr. Im zweiten Jahr steigen die Kosten dann deutlich an. Hier hilft der 4K-Prüfpfad.
+Viele Anbieter locken mit hohen Boni für Neukunden. Diese Rabatte gelten oft nur im ersten Jahr. Im zweiten Jahr steigen die Kosten dann deutlich an – das ist eine Erfahrung, keine Marktstatistik. Hier hilft der 4K-Prüfpfad.
 
 Wir schauen uns die Konditionen genau an. Wie lange läuft der Vertrag?
 

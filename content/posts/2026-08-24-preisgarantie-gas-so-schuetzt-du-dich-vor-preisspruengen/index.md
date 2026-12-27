@@ -73,7 +73,7 @@ Ob die Erhöhung in Ordnung ist, klärst du mit zwei Unterlagen: dem Schreiben u
 - Eine Garantie schützt nur die Preisteile, die im Vertrag stehen.
 - Ein höherer **Abschlag** ist noch keine Preiserhöhung.
 - Außerhalb der Grundversorgung muss dich dein Anbieter mindestens einen Monat vorher informieren.
-- Bei einer einseitigen Preisänderung hast du grundsätzlich ein Sonderkündigungsrecht. Es gibt Ausnahmen.
+- Bei einer einseitigen Preisänderung hast du grundsätzlich ein Sonderkündigungsrecht, sofern sie nach § 41 EnWG zulässig ist. Es gibt Ausnahmen.
 - Verstößt die Erhöhung gegen deine Garantie, widersprich schriftlich.
 - Willst du wechseln, kündige selbst und mit Nachweis.
 

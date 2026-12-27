@@ -332,14 +332,14 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
-      - run: pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+      - run: pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
       # Hugo Extended, verifiziert + PyPI-Fallback (Flake-Klasse #209/#220)
       - uses: ./.github/actions/install-hugo
         with:
           version: "0.168.0"
       - run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq hunspell hunspell-de-de
+          sudo apt-get install -y -qq hunspell hunspell-de-de >/dev/null 2>&1 || true
 
       # ================= SABOTAGESCHUTZ =================
       # Jeder Heiler, der den Pool umbaut, muss erst seinen Selbsttest

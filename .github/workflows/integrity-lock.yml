@@ -118,7 +118,7 @@ jobs:
       # hinten und bleiben damit ohnehin dahinter (test_wache_laeuft_nach_
       # der_pyyaml_installation hält die Reihenfolge fest).
       - name: Messwerkzeug vervollständigen (PyYAML)
-        run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: python3 -m pip install -q --disable-pip-version-check --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       - name: Integritäts-Siegel prüfen (HARD STOP – Sabotage-Schutz)
         run: python3 scripts/integrity_guard.py --gate

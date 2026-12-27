@@ -62,7 +62,7 @@ jobs:
           echo "✅ Sprach-Engines vorhanden (offline, ohne API)."
 
       - name: Python-Abhängigkeiten
-        run: python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
+        run: python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
 
       - name: Selbsttest HART (Sabotage-Schutz, Exit 2 = rot)
         run: |

@@ -447,7 +447,7 @@ jobs:
 
       - name: Abhängigkeiten hashgesperrt installieren
         # Kein Ad-hoc-pip (A7): derselbe Lock wie in allen anderen Läufen.
-        run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r requirements-ci.txt
+        run: python3 -m pip install -q --disable-pip-version-check --require-hashes --break-system-packages -r requirements-ci.txt
 
       - name: Eigenprüfung (Sabotage- und Gegenproben)
         run: |

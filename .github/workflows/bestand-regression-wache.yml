@@ -36,7 +36,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Abhängigkeiten aus geprüftem Lock installieren
-        run: python3 -m pip install -q --require-hashes -r requirements-ci.txt
+        run: python3 -m pip install -q --require-hashes --break-system-packages -r requirements-ci.txt
       - name: Live-Links, LCP-Manifest und Gas-Rückfallschutz prüfen
         run: >-
           python3 -m unittest -v

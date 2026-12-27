@@ -182,7 +182,7 @@ Es geht nicht um Verzicht. Es geht um Effizienz. Wer clever einkauft und konsequ
 
 In der Diskussion um Getränke sparen taucht oft die Frage nach der Verpackung auf. Mehrwegflaschen können bis zu 50-mal wiederbefüllt werden (Annahme bei Glas). PET-Mehrweg schafft etwa 25 Zyklen (Annahme).
 
-Das spart Energie bei der Herstellung. Einwegflaschen werden zwar recycelt, aber der Prozess ist energieintensiver. Für deine Finanzen ist Mehrweg oft stabil. Die Pfandsätze ändern sich selten. 
+Das spart Energie bei der Herstellung. Einwegflaschen werden zwar recycelt, aber der Prozess ist energieintensiver. Für deine Finanzen ist Mehrweg oft stabil. Die Pfandsätze ändern sich selten – das ist eine Erfahrung, keine Zusage. 
 
 Einwegflaschen haben oft einen höheren Pfandsatz von 0,25 € (Modellrechnung). Das fühlt sich bei der Rückgabe nach mehr Geld an. Doch oft ist der Produktpreis bei Einweggetränken im Discounter niedriger. Hier musst du genau rechnen.
 

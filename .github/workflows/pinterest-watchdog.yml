@@ -50,7 +50,7 @@ jobs:
         # behält. Idempotent, mit Selbsttest-Schutz.
         continue-on-error: true
         run: |
-          python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
+          python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
           python3 scripts/pinterest_duplicate_guard.py --fix || true
 
       - name: Pinterest/Google-SEO-Healer (Titel, Cover, Pin-Texte)
@@ -58,7 +58,7 @@ jobs:
         # pin_description/Titel aus dem geheilten Content.
         continue-on-error: true
         run: |
-          python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
+          python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
           python3 scripts/pinterest_seo_healer.py --fix || true
           # Nach-Heilung: Duplikate erneut prüfen (Healer behält gültige Texte)
           python3 scripts/pinterest_duplicate_guard.py --fix || true
