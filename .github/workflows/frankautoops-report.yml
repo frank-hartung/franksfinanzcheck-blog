@@ -40,7 +40,7 @@ jobs:
 
       - name: Python-Abhängigkeiten installieren
         run: |
-          python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
+          python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
 
       # MESSKETTE (Vertrag C38, Dauerheilung #740, 14.10.2026)
       # `ops_report.py` berechnet die Qualitätskennzahl des GESAMTEN

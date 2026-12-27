@@ -83,7 +83,7 @@ jobs:
           python-version: "3.12"
 
       - name: PyYAML
-        run: python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       - name: Selbsttests der Werkzeuge (ein Gate, das nicht läuft, ist keins)
         run: |
@@ -185,7 +185,7 @@ jobs:
 
       - name: Abhängigkeiten + Chromium-Smoke-Test
         run: |
-          python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+          python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
           npm ci --ignore-scripts
           npm run browser:setup
 
@@ -286,7 +286,7 @@ jobs:
         run: |
           python3 -m pip install -q --disable-pip-version-check \
             -r requirements-agent-reach.txt
-          python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+          python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       - name: Kanal-Gesundheit (weich – die Kanalmatrix darf sich ändern)
         continue-on-error: true

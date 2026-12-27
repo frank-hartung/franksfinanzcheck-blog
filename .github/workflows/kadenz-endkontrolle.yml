@@ -40,7 +40,7 @@ jobs:
           version: "0.168.0"
       - name: Dependencies (fail visibly, not best effort)
         run: |
-          pip install --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+          pip install --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
           sudo apt-get update -qq
           sudo apt-get install -y -qq hunspell hunspell-de-de
       - name: Recover deterministic holds and queue

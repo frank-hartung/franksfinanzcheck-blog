@@ -106,7 +106,7 @@ jobs:
 
       - name: Python-Abhängigkeiten installieren
         run: |
-          python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+          python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
           sudo apt-get update -qq
           sudo apt-get install -y -qq hunspell hunspell-de-de
 
@@ -346,7 +346,7 @@ jobs:
           python3 scripts/keyword_gate.py --selftest
           python3 scripts/keyword_gate.py --fix --new-only || echo "⚠ Keyword-Gate (Premium) – Funde im Log (selbstgeheilt)"
           echo "== Cover generieren =="
-          pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+          pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
           python3 scripts/generate_covers.py || echo "⚠ Cover-Fehler (nicht kritisch)"
           echo "== Cover-Herkunft: Belege nachziehen (nur reproduzierbare Cover) =="
           # generate_covers.py schreibt die IPTC-Markierung in die Bilddatei,
@@ -374,7 +374,7 @@ jobs:
           echo "== Link-Integritaet (relative Ziele + /go/-Register, Selbsttest) =="
           python3 scripts/link_guard.py --fix --new-only || echo "⚠ Link-Guard geheilt/gemeldet (nicht kritisch)"
           echo "== Font-Vertrag (die Datei beweist ihr Gewicht, nicht ihr Name) =="
-          python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
+          python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
           python3 scripts/font_guard.py || echo "⚠ Font-Pakt (nicht kritisch)"
           echo "== Tabellen-Wache (Struktur + Zell-Splitter, Selbsttest) =="
           python3 scripts/table_guard.py --fix --new-only || echo "⚠ Tabellen-Funde gemeldet (nicht kritisch)"
@@ -547,7 +547,7 @@ jobs:
           # Der finale Publish-Gate-Collector ist dagegen hart: Ohne
           # `faktencheck` bleibt der Artikel als Hold erhalten und erreicht
           # weder Hugo-Auslieferung noch Release-Scorecard (WF-54C4/#583).
-          python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" >/dev/null 2>&1 || true
+          python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt" >/dev/null 2>&1 || true
           python3 scripts/faktenfrische.py --selftest
           python3 scripts/faktenfrische.py --neu --apply || echo "⚠ Faktenfrische-Recherche nicht abgeschlossen – Publish-Gate hält Kandidaten zurück"
           echo "== Lesbarkeits-Heiler (Flesch >= 60, Tor T1-T4, fail-closed, WACHE-609) =="

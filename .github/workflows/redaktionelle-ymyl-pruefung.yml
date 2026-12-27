@@ -56,7 +56,7 @@ jobs:
           python-version: "3.12"
 
       - name: Abhängigkeit installieren
-        run: python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       - name: Regelwerk selbst prüfen
         run: |
@@ -107,7 +107,7 @@ jobs:
           python-version: "3.12"
 
       - name: Abhängigkeit installieren
-        run: python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       # Die Wache beweist sich zuerst selbst – sie ist der Grund, warum
       # dieses Ticket sich schließen kann. Ein Werkzeug, das nicht läuft,
