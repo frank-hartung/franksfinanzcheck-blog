@@ -1,0 +1,26 @@
+# SkillSpector und `main`: Entscheidung zur dauerhaften Absicherung (27.12.2026)
+
+## Befund
+
+PR #1747 belegt: `scan` läuft mit Python 3.13 und hashfixiertem SkillSpector 2.14.0; der NVIDIA-Skill wird mit vollständiger Abdeckung geprüft. `Integritäts-Siegel` ist nach `integrity_guard.py --heal` ebenfalls grün. **Grüne Checks sind noch keine Merge-Sperre.** Ruleset #23710849 zielt auf `~DEFAULT_BRANCH`, ist aktiv und enthält nach dem Rückbau nur `deletion` und `non_fast_forward`; kein Ruleset verlangt `scan` oder `Integritäts-Siegel`. Der API-Versuch zur Ruleset-Änderung gab HTTP 403 zurück.
+
+Die im bisherigen Runbook vorausgesetzte Auswahl „GitHub Actions (App 15368) → Always allow“ war im Bypass-Picker nicht verfügbar. Die App-ID 15368 bezeichnet die **Quelle der Check-Runs**, nicht automatisch einen auswählbaren Schreib-Bypass. Eine Aktivierung von PR- und Check-Pflicht ohne wirksamen Bypass kann die vielen GitHub-Actions-Writer auf `main` stoppen. Eine Repository-Rolle oder ein langlebiger Benutzer-PAT als Ersatz ist keine Freigabe.
+
+## Entscheidung
+
+**Kein Pflichtcheck auf `main` ohne Nachweis, dass produktive Writer weiter sicher arbeiten.** PR #1747 nicht allein wegen grüner Teilchecks mergen. Zwei Wege sind möglich; der Zielzustand ist **PR-basierte Writer ohne Bypass**. Er erzwingt die Prüfungen für Menschen und Automationen gleichermaßen. Die bestehende Automationslandschaft enthält viele `git_sync.sh --push-only`-Aufrufe; der Umbau muss nach Inventar und mit Testläufen pro Writer erfolgen, nicht als globaler Schalter.
+
+Wenn direkte State-Pushes während der Migration betrieblich zwingend sind, ist als **befristete Übergangsarchitektur** eine separat installierte, nur für dieses Repository berechtigte GitHub App für die Writer zulässig. Der Betreiber erstellt/installiert sie selbst und hinterlegt ihre Zugangsdaten ausschließlich in GitHub Actions Secrets/Variables (nicht in Chat, Repo oder Logs). Nur diese App erhält im bestehenden Ruleset #23710849 `Always allow`; das normale `GITHUB_TOKEN` bleibt ohne Bypass. Writer müssen nachweislich mit kurzlebigen Installationstokens dieser App pushen. Das ist ein echtes Ausnahmerecht: Ein kompromittierter Writer könnte auch die Pflichtchecks umgehen. Daher App nur für die nötigen Workflows einsetzen, Zugriff und Pushes auditieren und den Bypass nach Migration entfernen. Ob die notwendige App-/Ruleset-Verwaltung verfügbar ist, muss der Betreiber in GitHub prüfen; ohne sie keine Aktivierung.
+
+## Reihenfolge und Abnahmekriterien
+
+1. **Bestand erfassen:** Jeden tatsächlichen Writer nach `main` bestimmen (nicht nur Workflow-Dateien mit `git_sync.sh`; auch API-/GitHub-CLI-Schreibwege, dynamische Ref-Namen und Schreibaktionen). Für jeden Writer Zuständigkeit, Commitart, Rückfall und Zielbranch dokumentieren. Ein Grep über Workflows liefert nur Kandidaten, keinen Freigabebeweis.
+2. **Writer einzeln auf PR umstellen (bevorzugt):** State-Commits auf einen separaten Arbeitsbranch, PR mit `Integritäts-Siegel` und `scan`, danach kontrollierter Merge. Automatische Writer benötigen Idempotenz und Konflikt-/Rerun-Schutz; keine blinden Direct-Push-Fallbacks. Regression und Produktions-Wiederanlauf jedes Writers nachweisen.
+3. **Alternativ nur für Übergang:** Spezifische GitHub App mit minimalem `Contents: write` für dieses Repository installieren; App-ID/Private-Key nur als GitHub-Konfiguration verwalten, kurzlebiges Installationstoken je Writer-Lauf minten. Vor Aktivierung einen echten, rücknehmbaren State-Commit auf `main` mit **genau diesem Token** beweisen. Ein grüner Build oder PR-Merge beweist keinen Direct-Push-Bypass.
+4. **Erst danach Ruleset ändern:** Im **bestehenden** #23710849 auf `~DEFAULT_BRANCH` `Integritäts-Siegel` und `scan` als erforderliche Checks mit Quelle GitHub Actions (App 15368), `strict_required_status_checks_policy: false` und PR-Pflicht gemäß Governance-Vertrag setzen. Für den App-Übergang ausschließlich die **separat installierte Writer-App** als Bypass; die beiden anderen Unveränderlichkeits-Rulesets unverändert lassen. `scan` startet auf jedem PR ohne Pfadfilter.
+5. **Live-Verifikation:** `GET /repos/frank-hartung/franksfinanzcheck-blog/rules/branches/main` muss beide Checks und die PR-Regel ausweisen. Einen PR mit absichtlich fehlschlagendem Check **nicht** mergen können; die Probe bleibt ohne Produktivwirkung. Anschließend einen echten Writer-Push und die nachgelagerten Zustands-/Deploy-Wachen prüfen. Bei Blockade sofort nur die neu hinzugefügte PR-/Check-Pflicht zurücknehmen, den Lösch-/Force-Push-Schutz beibehalten und den Vorfall dokumentieren.
+6. **Befristete Ausnahme beenden:** Nach vollständiger PR-Migration den Writer-App-Bypass samt Secrets entfernen. Kein stilles Verlängern der im Governance-Vertrag dokumentierten Frist (31.12.2026): Eine Friständerung ist eine gesonderte Betreiberentscheidung.
+
+## Aktueller Scope
+
+Dieser PR liefert den Scanner und dessen Main-/PR-Lauf samt Alerting-Deckung, **nicht** die Migration aller Writer oder die Admin-Konfiguration. Die bestehende Repo-Verbindung kann Rulesets lesen, aber Schreibzugriffe darauf werden mit HTTP 403 verweigert. `docs/PFLICHT-CHECK-RUNBOOK.md` enthält die bisherige, für den Bypass-Picker nicht anwendbare Klickanleitung nur noch als historischen Beleg.
