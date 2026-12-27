@@ -77,9 +77,7 @@ jobs:
       - name: Pillow-Lauffähigkeit (der Renderer muss laden, sonst kein Rendern)
         # Das Patchwerk-Wheel bindet `libraqm.so.0` dynamisch – die Bibliothek
         # gehört deklariert (Vorgang DEPLOY-BLOCKADE-LIBRAQM, 27.12.2026).
-        run: |
-          sudo apt-get install -y -qq libraqm0
-          python3 scripts/pillow_lauffaehigkeit.py --pruefen
+        run: python3 scripts/pillow_lauffaehigkeit.py --pruefen
 
       - name: Cover neu rendern und Belege nachziehen
         env:

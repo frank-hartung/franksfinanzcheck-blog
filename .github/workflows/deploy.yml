@@ -439,12 +439,13 @@ jobs:
           # der Messkette (Content-Engine, Content-Reserve,
           # Kadenz-Endkontrolle, Bot-Watchdog, Affiliate-Integrity)
           # installieren es bereits – nur dieser Job hatte es nie.
-          # 27.12.2026: Das Patchwerk-Wheel 13.0.1 linkt gegen libraqm.so.0
-          # (gebaut auf einem Rechner MIT libraqm-dev). Die PyPI-Wheels bringen
-          # RaQM gebündelt mit, dieses nicht – ohne das Paket stirbt jeder
-          # Pillow-Import, und zwar erst beim ersten Verbraucher (Schritt
-          # „Cover-Herkunft", nach ~20 Minuten). Deklariert statt geduldet.
-          sudo apt-get install -y -qq hunspell hunspell-de-de libraqm0
+          sudo apt-get install -y -qq hunspell hunspell-de-de
+          # KEIN `libraqm0` mehr (27.12.2026, Rückbau der Brücke): Das
+          # Patchwerk-Wheel wird ohne `libraqm-dev` gebaut und beweist am
+          # fertigen Artefakt, dass es die Bibliothek nicht erwartet
+          # (`pruefe_abhaengigkeiten`, #1753). Die Zeile darunter prüft es
+          # bei jedem Lauf nach – scheitert sie, ist das Artefakt kaputt und
+          # nicht diese Zeile.
           # Fail-fast: Ist Pillow hier nicht lauffähig, steht der Grund in
           # Sekunden im Check-Run (Exit 2 = Werkzeug, nie 1 = Inhalt).
           python3 scripts/pillow_lauffaehigkeit.py --pruefen
