@@ -1,0 +1,142 @@
+# ============================================================
+#  COVER NACHZEICHNEN (27.12.2026)
+#
+#  ANLASS
+#  ------
+#  Seit #1726 liefert der Blog ein selbstgebautes Pillow 13.0.1 aus, das
+#  gegen die SYSTEM-Bibliotheken linkt (libfreetype, libraqm, libjpeg). Die
+#  PyPI-Wheels brachten ihre eigenen, statisch gebundelten Bibliotheken mit.
+#  Ein anderer Freetype-Build rastert Glyphen minimal anders – und damit
+#  weichen die gespeicherten Cover von dem ab, was der ausgelieferte Renderer
+#  heute zeichnet. Der Determinismus-Vertrag
+#  (`test_cover_reproduziert_pixelgleich_ohne_ausnahme`,
+#  `test_echtes_pillar_cover_bleibt_pixelidentisch`) meldet das zu Recht:
+#  Ein Bild, das der Renderer nicht mehr reproduziert, ist kein Nachweis.
+#
+#  WARUM EIN EIGENER LAUF
+#  ----------------------
+#  Die Nachzeichnung MUSS mit derselben Umgebung laufen wie die Prüfung
+#  (Python 3.12, Pin 13.0.1, libraqm). Lokal ist genau das nicht herstellbar:
+#  Der Pin ist ein cp312-Wheel. Eine Nachzeichnung mit einer anderen
+#  Werkzeugkette würde die Abweichung nur verlagern – und ein von Hand
+#  hochgeladenes Bild wäre kein reproduzierbarer Nachweis.
+#
+#  WAS DER LAUF TUT
+#  ----------------
+#  1. `check_covers.py --fix` zeichnet jedes Cover neu, das vom Renderer
+#     abweicht (und aktualisiert die Herkunfts-Hashes).
+#  2. `ki_cover_herkunft.py --heilen` schreibt die Herkunfts-Prüfsummen.
+#  3. `ki_cover_herkunft.py --pruefen` beweist danach: 0 Abweichungen.
+#  4. Nur wenn sich Dateien geändert haben, wird committet und gepusht.
+#     Ohne Änderung bleibt der Lauf ein reiner Nachweis (kein Leer-Commit).
+#
+#  Der Lauf ist absichtlich NUR manuell startbar: Eine automatische
+#  Nachzeichnung bei jedem Push würde Renderänderungen stillschweigend
+#  akzeptieren, statt sie sichtbar zu machen. Genau diese Sichtbarkeit ist
+#  der Zweck des Determinismus-Vertrags.
+# ============================================================
+name: Cover nachzeichnen (Renderportabilität)
+
+#  AUSLÖSER
+#  --------
+#  `workflow_dispatch` (manuell, mit Branch-Eingabe) – sobald diese Datei auf
+#  `main` liegt, ist das der Regelweg.
+#  Dazu ein Push-Auslöser mit Marker im Commit-Text `[cover-nachzeichnen]`:
+#  `workflow_dispatch` ist auf Zweigen NICHT startbar, auf denen die Datei noch
+#  nicht im Default-Branch liegt (GitHub weist den Dispatch mit 404 ab). Der
+#  Marker ist gleichzeitig die Absichtserklärung – ein normaler Push zeichnet
+#  NICHTS nach, damit Renderänderungen sichtbar bleiben und nicht still
+#  akzeptiert werden.
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Branch, auf dem die Cover nachgezeichnet und committet werden"
+        required: true
+        default: "main"
+      trockenlauf:
+        description: "Nur messen, nicht committen (true/false)"
+        required: false
+        default: "false"
+  push:
+    branches: ["**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "cover-nachzeichnen-${{ inputs.ref || github.ref }}"
+  cancel-in-progress: false
+
+jobs:
+  nachzeichnen:
+    name: Cover mit dem ausgelieferten Renderer neu zeichnen
+    # Nur absichtlich: manuell ODER mit Marker im Commit-Text.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      contains(github.event.head_commit.message, '[cover-nachzeichnen]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Repository auschecken (Zielbranch)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.ref || github.ref }}
+          fetch-depth: 1
+
+      - name: Python bereitstellen
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      # GRAFIK-LAUFZEIT: Der Patchwerk-Build linkt dynamisch gegen libraqm
+      # (PyPI-Wheels bundeln Raqm statisch). Ohne diese Bibliothek scheitert
+      # schon `PIL.ImageFont` mit ImportError: libraqm.so.0.
+      - name: Grafik-Laufzeit für Pillow (libraqm)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libraqm0
+
+      - name: Abhängigkeiten aus geprüftem Lock installieren
+        run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r requirements-ci.txt
+
+      - name: Werkzeug-Selbsttest (vor dem Eingriff)
+        run: |
+          python3 scripts/cover_render_check.py --selftest
+          python3 scripts/ki_cover_herkunft.py --selftest
+
+      - name: Cover neu zeichnen (nur Abweichende)
+        run: |
+          set -euo pipefail
+          python3 scripts/check_covers.py --fix
+          python3 scripts/ki_cover_herkunft.py --heilen
+
+      - name: Nachweis – der Bestand ist jetzt reproduzierbar
+        run: |
+          set -euo pipefail
+          python3 scripts/ki_cover_herkunft.py --pruefen
+          python3 scripts/cover_render_check.py --gate
+
+      - name: Änderungen sichtbar machen und committen
+        env:
+          ZIEL: ${{ inputs.ref || github.ref_name }}
+          TROCKENLAUF: ${{ inputs.trockenlauf || 'false' }}
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain -- static/images/covers data/covers_manifest.json content)" ]; then
+            echo "Kein Unterschied: die gespeicherten Cover sind mit dem Renderer reproduzierbar."
+            exit 0
+          fi
+          echo "::warning::Cover weichen ab und wurden nachgezeichnet – die Dateiliste steht im Job-Log."
+          git status --porcelain -- static/images/covers data/covers_manifest.json content | head -50
+          ANZAHL="$(git status --porcelain -- static/images/covers | wc -l | tr -d ' ')"
+          if [ "$TROCKENLAUF" = "true" ]; then
+            echo "Trockenlauf: $ANZAHL Cover würden ersetzt, es wird NICHT committet."
+            exit 0
+          fi
+          git config user.name "Cover-Nachzeichnung"
+          git config user.email "cover-nachzeichnung@users.noreply.github.com"
+          git add -A static/images/covers data/covers_manifest.json content
+          git commit -m "chore(covers): $ANZAHL Cover mit dem ausgelieferten Renderer (Pillow-Pin) neu gezeichnet"
+          git push origin "HEAD:${ZIEL}"
+          echo "✅ $ANZAHL Cover nachgezeichnet und auf ${ZIEL} committet."
