@@ -157,6 +157,66 @@ in jedem Job überhaupt lädt.
 3. **Plattformbindung des Pins** (macOS/Windows lokal): eigener Vorgang – ein
    `linux_x86_64`-Wheel ist für lokale Entwicklung kein tragfähiger Pin.
 
+## 8. Die zweite Stufe: der Renderer hat sich bewegt
+
+Nach dem libraqm-Fix lief der Deploy bis **Schritt 38** und fiel dort an der
+Reproduktionswache – diesmal mit **echten** Befunden, zehn Stück:
+
+```
+2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden: Bild weicht vom Renderer ab –
+  die Herkunftsangabe ist damit nicht mehr belegt (Cover neu rendern, dann Beleg nachziehen)
+… vier Artikel und die sechs Ratgeber-Cover
+```
+
+Das ist kein Fehler der Wache, sondern ihre Aufgabe: Das Patchwerk-Wheel 13.0.1
+bringt eine **eigene FreeType** mit (gebaut auf dem Bau-Rechner), deshalb
+rastert der Renderer Text minimal anders. `BASIC`-Layout ist im Renderer
+erzwungen (`generate_covers.py:198`) – der Unterschied kommt aus der
+Schrift-Rasterung des Wheels, nicht aus RaQM.
+
+**Die Lücke:** Die Wache nennt die Entscheidung („neu rendern oder Beleg
+zurückziehen"), aber es gab **kein Werkzeug, das sie ausführt** – dieselbe
+Klasse wie #922 (ein Gate, das nur meldet, was niemand herstellen kann).
+Lokal ist das Rendern nicht möglich: der Pin ist ein `linux_x86_64`-Wheel.
+
+**Geschlossen mit diesem Paket:**
+
+* `scripts/cover_neu_rendern.py` – ermittelt die Abweichungen selbst
+  (`ki_cover_herkunft.messung()`, keine gepflegte Liste), rendert genau diese
+  Cover mit dem gepinnten Renderer neu, zieht die Belege nach und lässt
+  **die Wache entscheiden**: erst wenn `--pruefen` grün ist, gilt es.
+* `.github/workflows/cover-neu-rendern.yml` – der Schließpfad, `workflow_dispatch`,
+  die einzige Stelle, an der Cover-Bytes neu entstehen dürfen. Er prüft vor dem
+  Rendern die Pillow-Lauffähigkeit und committet nur nach grüner Wache
+  (Bilddatei, Beleg und Manifest gemeinsam – getrennt wären beide wertlos).
+
+Damit ist die Kette vollständig: Ursache → Werkzeug → Wache → Entscheidung →
+Schließpfad. Ein Renderwechsel ist ab jetzt ein Vorgang mit Knopf, nicht ein
+Stillstand.
+
+## 9. #1753 in Arbeit: das Artefakt repariert sich selbst
+
+`scripts/pillow_patchwerk.py` bündelt die Bibliotheken jetzt beim Bau
+(`auditwheel repair --plat manylinux_2_28_x86_64`). Zwei Beweise, kein
+Vertrauen:
+
+* `hat_buendelung()` – im Wheel liegen wirklich `.so`-Dateien (`pillow.libs/`);
+  ohne sie bricht der Bau ab („das Wheel bliebe ein Pflegefall").
+* `auditwheel show` – die Plattform-Zusage muss `manylinux_2_28_x86_64` sein;
+  das sagt auditwheel nur, wenn keine externe Bibliothek offen bleibt.
+
+Der Selbsttest prüft die Erkennung selbst (S32–S34: ungebündelt, gebündelt,
+unlesbar). Sobald der Bau über `workflow_dispatch` läuft, entsteht ein
+selbstständiges Wheel mit neuem Hash – dann fallen die `libraqm0`-Zeilen in
+`deploy.yml`/`link-check.yml` als Brücke wieder weg, und **#1749**
+(Härtungs-Rückbau) bekommt seine Voraussetzung: einen Pin, der überall lädt
+und nichts vom Verbraucher verlangt.
+
+Nebenbei geschlossen: die neue Wache importierte Pillow ohne
+`pillow_haertung.installiere()` – ein P2-Verstoß gegen den eigenen
+Schutzvertrag, den `pillow_wache.py` sofort gemeldet hat. Jetzt ruft sie
+`installiere()` vor dem Import, wie jedes andere Modul der Kette.
+
 **Abschlussvermerk:** Ursache gemessen (`libraqm.so.0`, dynamische Bindung des
 Patchwerk-Wheels, belegt über Gate- und Deploy-Annotationen), Blindstelle
 geschlossen (Exit 2 + Annotation + Umgebung, drei Läufe), Fehlerklasse mit

@@ -41,6 +41,7 @@ Ausführung:
 
 import ast
 import hashlib
+import importlib.util
 import json
 import os
 import subprocess
@@ -483,6 +484,75 @@ class VerdrahtungTests(unittest.TestCase):
                            capture_output=True, text=True, timeout=300)
         self.assertEqual(0, r.returncode, r.stdout + r.stderr)
         self.assertIn("selftest OK", r.stdout)
+
+
+class HumanizerDeSecurityTests(unittest.TestCase):
+    """Der vendorte CommonMark-Parser darf nicht still zum Regex-Filter werden."""
+
+    SKILL_SCRIPTS = os.path.join(
+        WURZEL, ".claude", "skills", "humanizer-de", "scripts"
+    )
+    ZWEI_PASS = os.path.join(SKILL_SCRIPTS, "humanizer_two_pass.py")
+
+    def _lade_modul(self):
+        """Import ohne Schreibzugriff auf den Skill oder seine Eingabedateien."""
+        sys.path.insert(0, self.SKILL_SCRIPTS)
+        try:
+            spec = importlib.util.spec_from_file_location(
+                "humanizer_de_two_pass_security_test", self.ZWEI_PASS
+            )
+            self.assertIsNotNone(spec)
+            modul = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(modul)
+            return modul
+        finally:
+            sys.path.pop(0)
+
+    def test_feste_delimiter_sind_kein_regex_html_filter(self):
+        with open(self.ZWEI_PASS, encoding="utf-8") as fh:
+            quelltext = fh.read()
+        baum = ast.parse(quelltext, filename=self.ZWEI_PASS)
+        funktion = next(
+            knoten for knoten in baum.body
+            if isinstance(knoten, ast.FunctionDef)
+            and knoten.name == "commonmark_html_block_ranges"
+        )
+        for knoten in ast.walk(funktion):
+            if not (isinstance(knoten, ast.Call)
+                    and isinstance(knoten.func, ast.Attribute)
+                    and knoten.func.attr == "compile"):
+                continue
+            for argument in knoten.args:
+                if (isinstance(argument, ast.Constant)
+                        and argument.value in {"-->", "?>", "]]>", ">"}):
+                    self.fail(
+                        "Fester CommonMark-Delimiter zurück als Regex-HTML-Filter: "
+                        f"{argument.value!r}"
+                    )
+        self.assertIn('terminator = "-->"', quelltext)
+        self.assertIn("text.find(terminator, start)", quelltext)
+
+    def test_commonmark_kommentarende_und_feste_delimiter(self):
+        modul = self._lade_modul()
+        for oeffner, schliesser in (
+            ("<!--", "-->"), ("<?xml", "?>"),
+            ("<![CDATA[", "]]>"), ("<!DOCTYPE html", ">"),
+        ):
+            with self.subTest(schliesser=schliesser):
+                text = f"{oeffner}\n# hidden\n{schliesser}\n# visible\n"
+                self.assertEqual(
+                    [(0, text.index(schliesser) + len(schliesser))],
+                    modul.commonmark_html_block_ranges(text),
+                )
+
+        # --!> beendet einen HTML5-Kommentar, aber keinen CommonMark-
+        # HTML-Block. Diese Grenze darf nicht still zu Gunsten eines
+        # generischen CodeQL-Filters geändert werden.
+        text = "<!-- hidden\n# hidden\n--!>\n# still raw\n-->\n# visible\n"
+        self.assertEqual(
+            [(0, text.index("-->") + len("-->"))],
+            modul.commonmark_html_block_ranges(text),
+        )
 
 
 class SiegelTests(unittest.TestCase):

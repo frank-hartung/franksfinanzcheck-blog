@@ -54,6 +54,15 @@ import re
 import sys
 from pathlib import Path
 
+# Die Härtung installieren, BEVOR Pillow benutzt wird (Regel P2): Solange der
+# Pin auf keiner Fassung mit Upstream-Fix steht, ist `ImageMath` in Modus I
+# eine Hardware-Ausnahme – und dieses Werkzeug importiert Pillow.
+try:  # als Paket gestartet
+    from scripts.pillow_haertung import installiere  # noqa: PLC0415
+except ImportError:  # als Skript gestartet
+    from pillow_haertung import installiere  # noqa: PLC0415
+installiere()
+
 # Debian/Ubuntu-Paket zu einer fehlenden Shared Library. Nur die Namen, die
 # im Pillow-Pfad real vorkommen – geraten wird nicht. Was hier fehlt, wird
 # als „Paket unbekannt" gemeldet und bleibt damit sichtbar statt still.

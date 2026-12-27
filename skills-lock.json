@@ -175,6 +175,13 @@
       "skillPath": "skills/productivity/grilling/SKILL.md",
       "computedHash": "b65708da8429a4861e3468eb3ac333342fc7de305e57a5525a7c459c89539036"
     },
+    "humanizer-de": {
+      "source": "marmbiz/humanizer-de",
+      "ref": "v5.28.4",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "914eac50edb98d01494991ad93431d827d2ce63452a23c8439b79ad97017b4dc"
+    },
     "image": {
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github",

@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-27T15:53:23.440098+00:00",
-  "head": "a2c228a",
+  "signed_at": "2026-12-27T16:15:03.313328+00:00",
+  "head": "14bc831",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
-    "data/skill_lizenzen.json": "f013458de5d7b31ec86721702809460358ef3a6bb5a58dd84fb1eff27c312df2",
-    "data/skill_portfolio.yaml": "b3f909b7fa4d8882b237cdddb7e22f64f09d1414d0bac2a51a89eeaaca92c673",
+    "data/skill_lizenzen.json": "9938a67e85c49d28a7fe79cede2c585e26ffc93dd29bd543affb40a52163f240",
+    "data/skill_portfolio.yaml": "8fcfc048714e60955ed79757f0451bd5b94a44979ad3309eba4c2b4a66290bf4",
     "hugo.toml": "a8070d8aefb588ed9178aa4fa3eb86751a0c9d410070bcd17960e156ee5f4733",
     "layouts/_default/_markup/render-link.html": "fed007e02c5f3a135f436e5db2253e31a79a870ad234731477092f7eb52619f7",
     "layouts/_partials/affiliate_anchor_attrs.html": "8a39d9c76656f2df3486520f774412ed8cbc5ba7e578af442ecede528ffaa1be",
@@ -59,44 +59,9 @@
     "static/images/brand/logo-light.svg": "fbcf9f4d3c82eb10a4b600ac027ee61afb7dae4a2cef04fe5a7b71fd100fadd4",
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
-  "files_sha256": "f25a237b154c6a625d2448f68578e29509eb905cd97125265eb3613d8ee88f50",
-  "audit_start_sha256": "01704d265d687594425840a1c02df800ad1d59c834511286d920b3b491fdb2be",
+  "files_sha256": "8dfccb08216691c06cec609a23d72293f7460fc008fdf3fa9c1ce6fbf8f822d9",
+  "audit_start_sha256": "d09484251d0e0ee1d492fca53e12ae855500d117e4c5cb1a8c0d6b643971a990",
   "audit": [
-    {
-      "date": "2026-12-06",
-      "art": "set-current",
-      "head": "917203daf",
-      "geaendert": [
-        "scripts/redaktions_standard.py"
-      ],
-      "herkunft": [
-        {
-          "pfad": "scripts/redaktions_standard.py",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "d9b04e9f7",
-              "datum": "2026-12-05",
-              "betreff": "Draft: harden publication and findings safeguards (#1479)"
-            },
-            {
-              "sha": "7e399e83a",
-              "datum": "2026-11-23",
-              "betreff": "0-€-KI-Redundanz überall (4 Gratis-Provider), Runbook-T1 & Dauerheilung #1230 (#1346)"
-            },
-            {
-              "sha": "2e31f3cfb",
-              "datum": "2026-11-03",
-              "betreff": "fix(faktenfrische): F4 bekommt einen echten Schließweg – Dauer-Alarm #912 endet (#1038)"
-            }
-          ],
-          "commits_art": "letzte-commits"
-        }
-      ],
-      "files_sha256": "0e4403a4ae72de9ff6fd2a67e5beb9104d9ac9940532c6fb4f3ef06ec71b90c4",
-      "prev_sha256": null
-    },
     {
       "date": "2026-12-06",
       "art": "set-current",
@@ -120,7 +85,7 @@
         }
       ],
       "files_sha256": "03e8faf9a04c79d3a8ae8c4901fd8b146c70e8759a2d593e716cf942173fb879",
-      "prev_sha256": "01704d265d687594425840a1c02df800ad1d59c834511286d920b3b491fdb2be"
+      "prev_sha256": null
     },
     {
       "date": "2026-12-14",
@@ -455,8 +420,72 @@
           "commits_art": "seit-signatur"
         }
       ],
-      "prev_sha256": "f9a55e9475cf5b430508a18e5d1759d61ba458b81b5ba7085545f50d68bc34f0",
-      "files_sha256": "f25a237b154c6a625d2448f68578e29509eb905cd97125265eb3613d8ee88f50"
+      "files_sha256": "f25a237b154c6a625d2448f68578e29509eb905cd97125265eb3613d8ee88f50",
+      "prev_sha256": "f9a55e9475cf5b430508a18e5d1759d61ba458b81b5ba7085545f50d68bc34f0"
+    },
+    {
+      "date": "2026-12-27",
+      "art": "heal",
+      "head": "14bc831",
+      "geaendert": [
+        "data/skill_lizenzen.json",
+        "data/skill_portfolio.yaml"
+      ],
+      "herkunft": [
+        {
+          "pfad": "data/skill_lizenzen.json",
+          "klasse": "fest",
+          "urteil": "VERSIEGELBAR",
+          "commits": [
+            {
+              "sha": "14bc831",
+              "datum": "2026-12-27",
+              "betreff": "merge: main in humanizer-de security branch"
+            },
+            {
+              "sha": "22e9629",
+              "datum": "2026-12-27",
+              "betreff": "fix(skills): literal CommonMark delimiters in humanizer-de"
+            },
+            {
+              "sha": "f72a6d8",
+              "datum": "2026-12-27",
+              "betreff": "feat(skills): Grill Me (grill-me + grilling, MIT) dauerhaft aufgenommen (#1751)"
+            },
+            {
+              "sha": "b29723f",
+              "datum": "2026-12-27",
+              "betreff": "feat(skills): optional humanizer-de Zusatz-Durchgang"
+            }
+          ],
+          "commits_art": "seit-signatur"
+        },
+        {
+          "pfad": "data/skill_portfolio.yaml",
+          "klasse": "fest",
+          "urteil": "VERSIEGELBAR",
+          "commits": [
+            {
+              "sha": "14bc831",
+              "datum": "2026-12-27",
+              "betreff": "merge: main in humanizer-de security branch"
+            },
+            {
+              "sha": "f72a6d8",
+              "datum": "2026-12-27",
+              "betreff": "feat(skills): Grill Me (grill-me + grilling, MIT) dauerhaft aufgenommen (#1751)"
+            },
+            {
+              "sha": "b29723f",
+              "datum": "2026-12-27",
+              "betreff": "feat(skills): optional humanizer-de Zusatz-Durchgang"
+            }
+          ],
+          "commits_art": "seit-signatur"
+        }
+      ],
+      "prev_sha256": "f0ea2efa55c1aaffda15c29b9e5f9a74d5e1da434e74c78542c673fb8c186684",
+      "files_sha256": "8dfccb08216691c06cec609a23d72293f7460fc008fdf3fa9c1ce6fbf8f822d9"
     }
   ]
 }
