@@ -1,0 +1,102 @@
+# Cover neu rendern – die Entscheidung der Reproduktionswache ausführen
+#
+# WARUM DIESER WORKFLOW EXISTIERT (27.12.2026)
+# --------------------------------------------
+# Die Reproduktionswache (`scripts/ki_cover_herkunft.py --pruefen`) verlangt
+# Pixelgleichheit zwischen Bilddatei und Renderer. Ändert sich der Renderer,
+# meldet sie einen echten Befund und nennt die Entscheidung selbst:
+# „Cover neu rendern, dann Beleg nachziehen".
+#
+# Nur ausführen konnte das niemand: Es gab kein Werkzeug, das die benannten
+# Cover mit dem **gepinnten** Renderer neu zeichnet – und lokal schon gar
+# nicht, weil der Pin ein linux_x86_64-Wheel ist. Damit war die Wache eine
+# Dauermeldung: Der Deploy stand am 27.12.2026 an genau dieser Stufe, nachdem
+# die Werkzeugklasse (libraqm) geschlossen war.
+#
+# Dieser Workflow ist der Schließpfad. Er ist die einzige Stelle, an der
+# Cover-Bytes neu entstehen dürfen, und er beweist sich selbst: erst wenn
+# `--pruefen` danach grün ist, wird committet.
+name: Cover neu rendern (Renderwechsel ausführen)
+
+on:
+  workflow_dispatch:
+    inputs:
+      nur:
+        description: "Komma-Liste von Slugs (leer = alle Abweichungen der Wache)"
+        required: false
+        default: ""
+      trocken:
+        description: "Nur zeigen, was gerendert würde (schreibt nichts)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cover-neu-rendern
+  cancel-in-progress: false
+
+jobs:
+  rendern:
+    name: Cover neu rendern (Wache entscheidet)
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Python-Abhängigkeiten (hashgesperrt)
+        run: |
+          python3 -m pip install -q --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null \
+            || python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+
+      - name: Pillow-Lauffähigkeit (der Renderer muss laden, sonst kein Rendern)
+        # Das Patchwerk-Wheel bindet `libraqm.so.0` dynamisch – die Bibliothek
+        # gehört deklariert (Vorgang DEPLOY-BLOCKADE-LIBRAQM 27.12.2026).
+        run: |
+          sudo apt-get install -y -qq libraqm0
+          python3 scripts/pillow_lauffaehigkeit.py --pruefen
+
+      - name: Cover neu rendern und Belege nachziehen
+        env:
+          NUR: ${{ inputs.nur }}
+          TROCKEN: ${{ inputs.trocken }}
+        run: |
+          set -o pipefail
+          ARGS=""
+          if [ -n "$NUR" ]; then ARGS="$ARGS --nur $NUR"; fi
+          if [ "$TROCKEN" = "true" ]; then
+            python3 scripts/cover_neu_rendern.py --trocken $ARGS
+          else
+            python3 scripts/cover_neu_rendern.py --ja $ARGS
+          fi
+
+      - name: Änderungen prüfen und committen (nur bei grüner Wache)
+        env:
+          TROCKEN: ${{ inputs.trocken }}
+        run: |
+          set -euo pipefail
+          if [ "$TROCKEN" = "true" ]; then
+            echo "Trockenlauf – es wird nichts committet."
+            exit 0
+          fi
+          git config user.name "Cover-Render-Bot"
+          git config user.email "cover-render-bot@users.noreply.github.com"
+          git add -A -- content static data
+          if git diff --cached --quiet; then
+            echo "Keine Änderung – nichts zu committen."
+            exit 0
+          fi
+          # WARUM HIER COMMITTET WIRD: Die neuen Bytes sind erst dann eine
+          # Herkunftserklärung wert, wenn `cover_neu_rendern.py` die Wache
+          # danach grün gesehen hat (der Schritt davor bricht sonst ab).
+          # Die Bilddatei, ihr Beleg im Frontmatter und das Manifest gehen
+          # gemeinsam – getrennt wären beide wertlos.
+          git commit \
+            -m "chore(covers): Renderwechsel ausgeführt – Cover neu gerendert, Belege nachgezogen" \
+            -m "Entscheidung der Reproduktionswache (ki_cover_herkunft.py --pruefen): 'Bild weicht vom Renderer ab – neu rendern oder Beleg zurückziehen'. Gewählt: neu rendern mit dem gepinnten Renderer – das Patchwerk-Wheel 13.0.1 bringt eine eigene FreeType mit (Vorgang DEPLOY-BLOCKADE-LIBRAQM-HIGHEND-2026-12-27.md). Die Wache war nach dem Rendern grün; sonst hätte dieser Lauf nicht committet."
+          git push
