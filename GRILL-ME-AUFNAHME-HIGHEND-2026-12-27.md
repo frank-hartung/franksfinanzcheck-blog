@@ -166,6 +166,8 @@ unberührt):
 | `python3 scripts/skript_syntax_wache.py` | 809 Dateien kompilieren |
 | `hugo --destination public` | 138 Seiten, 3.261 statische Dateien, Exit 0 |
 | `npm run seo:check` | Linktexte/Alt-Texte grün (433 Seiten, 15.435 Links, 970 Bilder), SEO-Cockpit P1–P3 = 0 |
+| `python3 tools/nachlauf_grill_me.py --selftest` | 4 Fälle grün (Quelle, Heilung, Drift, fehlender Ordner) |
+| `python3 tools/nachlauf_grill_me.py --check` | grün; nach simuliertem Update-Verlust Exit 1, nach Nachlauf bytegleich wiederhergestellt |
 
 Damit ist die Zusage nicht das Gefühl, dass „die Checks ja grün waren", sondern
 ein Lauf, den man wiederholen kann.
@@ -180,6 +182,13 @@ ein Lauf, den man wiederholen kann.
   `computedHash` ändern; Register und Portfolio bleiben gültig, die Router-Zeile
   im Kern auch. Zieht der Upstream den Skill um oder ein, meldet K4 den
   Unterschied, statt dass es still passiert.
+* **Der eine bekannte Bruch ist geschlossen, nicht beschrieben.** Der Upstream
+  führt die Lizenz nur in der Repo-Root; `npx skills update` legt den Ordner
+  ohne `LICENSE.txt` ab, K6 wäre rot. Dafür liegt `tools/nachlauf_grill_me.py`:
+  er nimmt den Text aus Git (kein zweiter Lizenztext im Baum), ist idempotent
+  und meldet mit `--check` (Exit 1) den Zustand nach einem Update. Belegt:
+  Löschen simuliert, `--check` meldet, Nachlauf schreibt bytegleich zurück,
+  `--check` wieder grün; `--selftest` 4 Fälle offline.
 * **`disable-model-invocation: true`** gilt für `grill-me` (der Agent greift
   nicht von selbst zu, der Inhaber ruft). Im Kern-Router ist der Auslöser
   benannt, damit die Grenze nicht zur Unauffindbarkeit wird.
@@ -189,4 +198,5 @@ ein Lauf, den man wiederholen kann.
 **Abschlussvermerk:** Aufgenommen am 27.12.2026 über den gepinnten Skills-CLI
 (`skills@1.7.4`), Lizenz MIT mit Volltext in beiden Ordnern, Register- und
 Portfolio-Eintrag gesetzt, Router im Kern, Siegel neu gezeichnet, alle Wachen
-des Skill-Systems grün.
+des Skill-Systems grün – und mit `tools/nachlauf_grill_me.py` ein belegter Weg
+zurück für den Fall, dass ein Update die Lizenztexte mitnimmt.

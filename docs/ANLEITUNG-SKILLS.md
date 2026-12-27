@@ -474,11 +474,26 @@ Fakten sucht der Agent im Repo, entschieden wird vom Inhaber, D1–D25 und die
 YMYL-Freigabe (D13) sind kein Gegenstand des Interviews, gebaut wird erst nach
 Zustimmung.
 
-**Was ein `npx skills update` anrichten kann.** Der CLI ersetzt den ganzen
-Ordner – `LICENSE.txt` und `agents/openai.yaml` kommen aus dem Upstream zurück
-(MIT bleibt MIT, es gibt keine NOTICE). Repo-eigene Dateien liegen bewusst
-**nicht** in den Fremd-Ordnern (K10); die Hausregel steht im Kern, den kein
-Update anfasst. Vorgang und Messung: `GRILL-ME-AUFNAHME-HIGHEND-2026-12-27.md`.
+**Was ein `npx skills update` anrichtet – und was dagegen läuft.** Der CLI
+ersetzt den ganzen Ordner mit dem Upstream-Stand. Der Upstream führt die Lizenz
+nur in der Repo-Root, also ist danach **kein `LICENSE.txt`** mehr neben dem
+`SKILL.md` – K6 meldet zwei Befunde und das Qualitäts-Gate steht auf Rot, bis
+jemand die Texte von Hand zurückholt. Dafür gibt es den Nachlauf, derselbe
+Bauplan wie bei `claude-seo`:
+
+```bash
+python3 tools/nachlauf_grill_me.py           # Lizenztexte wiederherstellen
+python3 tools/nachlauf_grill_me.py --check   # nur melden (Exit 1)
+python3 tools/nachlauf_grill_me.py --selftest  # Logik-Beweis, offline
+```
+
+Er nimmt den Text **aus Git** (`git show HEAD:…/LICENSE.txt`) – der committete,
+geprüfte Stand ist die Wahrheit, es gibt keine zweite Kopie des Lizenztexts im
+Baum –, ist idempotent und fasst `SKILL.md` nicht an (der gehört dem Upstream).
+Wurde die Löschung samt Update committet, endet er mit Exit 2 und nennt den
+Upstream-Weg; raten tut er nicht. Repo-eigene Dateien liegen bewusst **nicht**
+in den Fremd-Ordnern (K10); die Hausregel steht im Kern, den kein Update
+anfasst. Vorgang und Messung: `GRILL-ME-AUFNAHME-HIGHEND-2026-12-27.md`.
 
 ## Siegel über dem Skill-Regelkern (K8 + `W5-MERGE-BINARY`)
 
