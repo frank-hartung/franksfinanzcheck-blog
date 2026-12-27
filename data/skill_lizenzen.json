@@ -10,6 +10,7 @@
     "emilkowalski/skills": "https://github.com/emilkowalski/skills/blob/main/LICENSE",
     "charlie947/social-media-skills": "https://github.com/charlie947/social-media-skills/blob/main/LICENSE",
     "DietrichGebert/ponytail": "https://github.com/DietrichGebert/ponytail/blob/main/LICENSE",
+    "marmbiz/humanizer-de": "https://github.com/marmbiz/humanizer-de/tree/v5.28.4",
     "mattpocock/skills": "https://github.com/mattpocock/skills/blob/main/LICENSE"
   },
   "notiz": {
@@ -17,6 +18,7 @@
     "pbakaus/impeccable": "Apache-2.0 verlangt die Weitergabe eines vorhandenen NOTICE (§4(d)) – deshalb liegt NOTICE.md neben LICENSE.txt.",
     "charlie947/social-media-skills": "17 Skills, alle MIT (Copyright (c) 2026 Charlie Hills), Lizenztext je Ordner kopiert. Inhaltlich LinkedIn-Handwerk (Post, Hook, Score, Karussell, Profil) – die Anlage ist Text- und Ideenhandwerk: keine Apify-, Gemini- oder Notion-Aufrufe, keine neuen Secrets (D20/T1, ff-ki-automation), keine Messung (Fremdmessung-Sperre).",
     "DietrichGebert/ponytail": "Nur skills/ponytail/SKILL.md vendored (Minimalismus-Leiter: Bestand, Stdlib/nativ, installierte Abhaengigkeit, erst dann minimal neu); Plugin-Hooks/Commands des Upstreams werden nicht mituebernommen. Lizenztext liegt als LICENSE.txt neben dem SKILL.md; kein NOTICE noetig (MIT). Harte Repo-Regeln (CLAUDE.md/Gates) gehen vor.",
+    "marmbiz/humanizer-de": "Tag v5.28.4 (Skill-Version 5.28.4). LICENSE und NOTICE sind unverändert mitvendored. MIT gilt für Projektcode und eigenes Material; references/patterns.md sowie die in NOTICE bezeichneten Katalogbeschreibungen enthalten adaptiertes Wikipedia-Material unter CC BY-SA 4.0 mit Namensnennung, Änderungshinweis und Lizenz-URI. Lokaler Security-Refactor am 27.12.2026 in scripts/humanizer_two_pass.py: feste CommonMark-Delimiter werden literal statt per Regex gesucht; computedHash bleibt der Upstream-Tag-Hash, die Abweichung ist in ff-lektorat/references/humanizer-de.md und HumanizerDeSecurityTests dokumentiert. Keine Detector-Optimierung; Nutzung nur als optionaler, kontrollierter Zusatz-Durchgang über ff-lektorat.",
     "mattpocock/skills": "Zwei von rund 30 Skills vendored, weil sie zusammen ein Werkzeug sind: `grill-me` ist der namenstreue, zustandslose Einstieg (Upstream: ein Zeiger auf den Skill `grilling`), `grilling` trägt die Methode (Design-Baum, Runden, Frontier). Upstream-Root ist MIT (Copyright (c) 2026 Matt Pocock); der Lizenztext liegt unverändert als LICENSE.txt in beiden Ordnern, ein NOTICE führt der Upstream nicht. Die Ordner tragen zusätzlich je ein `agents/openai.yaml` aus dem Upstream (Anzeigename, implizite Auslösung aus). Kein ausführbarer Code, keine Secrets, kein Netzzugang: das Skill stellt Fragen. Was es nicht entscheidet, entscheiden die Hausregeln – YMYL-Fachfreigabe (D13), Dauervorgaben D1–D25 und die Gates bleiben gültig, auch wenn ein Interview sie für offen erklärt."
   },
   "skills": {
@@ -135,6 +137,15 @@
     "grilling": {
       "quelle": "mattpocock/skills",
       "lizenz": "MIT"
+    },
+    "humanizer-de": {
+      "quelle": "marmbiz/humanizer-de",
+      "lizenz": "MIT AND CC-BY-SA-4.0",
+      "ausnahme": {
+        "grund": "Das Upstream mischt MIT-Lizenz mit adaptiertem Wikipedia-Mustermaterial unter CC BY-SA 4.0; das Haus-Freigabeset kennt nur MIT und Apache-2.0.",
+        "entscheidung": "Aufnahme als optionaler, kontrollierter Zusatz-Durchgang über ff-lektorat; LICENSE und NOTICE bleiben unverändert, CC-BY-SA-Material wird nicht als MIT umgelizenziert und nicht automatisch umgeschrieben. Wiedervorlage der Lizenz- und Nutzungsentscheidung.",
+        "faellig": "2027-03-31"
+      }
     },
     "image": {
       "quelle": "coreyhaines31/marketingskills",
