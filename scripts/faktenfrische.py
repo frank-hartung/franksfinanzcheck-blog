@@ -1223,20 +1223,19 @@ def _text(wert: object) -> str:
 def _anker_form(text: str) -> str:
     """Vergleichsform für einen wörtlichen Textanker.
 
-    Entfernt nur Markdown-Schmuck und vereinheitlicht Leerraum. Inhaltliche
-    Glättung findet NICHT statt: Ein Befund, der seinen Satz nicht wiederfindet,
-    ist kein Befund über diesen Text.
+    Die Regel steht seit 27.12.2026 im Ledger (`anker_form`) – Prüfpfad,
+    Nachlese und Anker-Nachzug müssen denselben Maßstab anlegen.
     """
-    text = re.sub(r"[*_`>#\[\]()]", " ", str(text or ""))
-    return re.sub(r"\s+", " ", text).strip().lower()
+    import faktenfrische_befund_ledger as _ledger  # noqa: PLC0415
+
+    return _ledger.anker_form(text)
 
 
 def _anker_belegt(stelle: str, body: str) -> bool:
     """True, wenn `stelle` wörtlich (markdown-normalisiert) im Body steht."""
-    anker = _anker_form(stelle)
-    if len(anker) < 12:
-        return False
-    return anker in _anker_form(body)
+    import faktenfrische_befund_ledger as _ledger  # noqa: PLC0415
+
+    return _ledger.anker_belegt(stelle, body)
 
 
 def claude_antwort_pruefen(rohantwort: str, dossier: dict, cfg: dict,

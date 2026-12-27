@@ -503,3 +503,85 @@ class OhneAnkerGateTests(unittest.TestCase):
         ergebnis = rs.check_ergebnis("a", check, {"F4b-befund-ohne-anker": ["x"]},
                                      {}, {}, "standard")
         self.assertEqual(ergebnis["status"], "warnung")
+
+
+class AnkerBrueckeTests(unittest.TestCase):
+    """Der Textanker ist eine Invariante des Ledgers (Entscheidung 27.12.2026).
+
+    Der Prüfauftrag verlangt den Anker längst (wörtlich, ≥12 Zeichen, sonst
+    wird der Befund verworfen). Verloren ging er auf der BRÜCKE: Die Nachlese
+    übernahm aus dem Dossier nur Text, Typ und Beleg. 117 Befunde kamen so im
+    Dezember ohne Anker in den Ledger – und wurden dadurch „nicht abarbeitbar“.
+    """
+
+    FASSUNG = "a" * 64
+    TEXT_HASH = "b" * 64
+
+    def _dossier(self, tmp, findings):
+        d = Path(tmp) / "dossiers"
+        d.mkdir(exist_ok=True)
+        (d / "seite.json").write_text(json.dumps({
+            "slug": "seite", "erzeugt": "2026-12-01", "fassung_sha256": self.FASSUNG,
+            "text_sha256": self.TEXT_HASH, "befunde": findings}), encoding="utf-8")
+        return d
+
+    def test_nachlese_traegt_den_anker_weiter(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            d = self._dossier(tmp, [
+                {"typ": "luecke", "text": "Die Zahl ist unbelegt.",
+                 "stelle": "Die Ersparnis liegt bei 145 € pro Woche.", "beleg": ""},
+                {"typ": "luecke", "text": "Hier fehlt ein Beleg.", "beleg": ""}])
+            eintraege, _ = ledger.dossier_eintraege(d)
+            self.assertEqual(len(eintraege), 2, "nichts darf verloren gehen")
+            mit = [e for e in eintraege if e["stelle"]]
+            self.assertEqual(len(mit), 1)
+            self.assertEqual(mit[0]["stelle"], "Die Ersparnis liegt bei 145 € pro Woche.")
+            ohne = [e for e in eintraege if not e["stelle"]]
+            self.assertEqual(len(ohne), 1, "ohne Anker im Dossier bleibt importierbar")
+
+    def _queue(self, tmp, befunde):
+        qp = Path(tmp) / "queue.json"
+        qp.write_text(json.dumps({"fachbefunde": befunde}), encoding="utf-8")
+        return qp
+
+    def test_anker_nachziehen_fuellt_und_ist_idempotent(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            d = self._dossier(tmp, [
+                {"typ": "luecke", "text": "Die Zahl ist unbelegt.",
+                 "stelle": "Die Ersparnis liegt bei 145 € pro Woche.", "beleg": ""}])
+            befunde, _ = ledger.dossier_eintraege(d)
+            offen = {**befunde[0], "stelle": ""}      # Zustand von vor der Reparatur
+            qp = self._queue(tmp, [offen])
+            bericht = ledger.anker_nachziehen(d, qp, apply=True)
+            self.assertEqual(bericht["ergaenzt"], 1)
+            self.assertTrue(bericht["geschrieben"])
+            nachher = json.loads(qp.read_text(encoding="utf-8"))["fachbefunde"][0]
+            self.assertEqual(nachher["stelle"],
+                             "Die Ersparnis liegt bei 145 € pro Woche.")
+            zweite = ledger.anker_nachziehen(d, qp, apply=True)
+            self.assertEqual(zweite["ergaenzt"], 0, "idempotent")
+            self.assertFalse(zweite["geschrieben"])
+
+    def test_anker_nachziehen_ueberschreibt_nie(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            d = self._dossier(tmp, [
+                {"typ": "luecke", "text": "T", "stelle": "Satz aus dem Dossier.",
+                 "beleg": ""}])
+            befunde, _ = ledger.dossier_eintraege(d)
+            eigener = {**befunde[0], "stelle": "Ein anderer, bereits belegter Satz."}
+            qp = self._queue(tmp, [eigener])
+            bericht = ledger.anker_nachziehen(d, qp, apply=True)
+            self.assertEqual(bericht["ergaenzt"], 0)
+            nachher = json.loads(qp.read_text(encoding="utf-8"))["fachbefunde"][0]
+            self.assertEqual(nachher["stelle"], "Ein anderer, bereits belegter Satz.")
+
+    def test_ohne_anker_im_dossier_bleibt_offen(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            d = self._dossier(tmp, [
+                {"typ": "luecke", "text": "T ohne Anker", "beleg": ""}])
+            befunde, _ = ledger.dossier_eintraege(d)
+            qp = self._queue(tmp, [befunde[0]])
+            bericht = ledger.anker_nachziehen(d, qp, apply=True)
+            self.assertEqual(bericht["ergaenzt"], 0)
+            self.assertEqual(bericht["ohne_quelle"], 1)
+            self.assertFalse(bericht["geschrieben"], "nichts geschlossen, nichts gelöscht")
