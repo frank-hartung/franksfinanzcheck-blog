@@ -84,7 +84,7 @@ def main() -> int:
                 flags = [(key, value) for key, value in completeness.items()
                          if isinstance(value, (bool, int))]
                 gaps = completeness.get('ledger_exceptions', [])
-                gap_codes = [str(gap.get('reason', gap.get('code', 'unknown')))
+                gap_codes = [str(gap.get('reason_code', 'unknown'))
                              for gap in gaps[:12] if isinstance(gap, dict)]
                 gap_codes = [code for code in gap_codes
                              if re.fullmatch(r'[A-Za-z0-9_-]{1,64}', code)]
