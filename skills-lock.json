@@ -523,6 +523,12 @@
       "sourceType": "github",
       "skillPath": "skills/webapp-testing/SKILL.md",
       "computedHash": "ad5b1fc52807e9afa4635e59218a026b164dc58b6c3f41b0f7c644dcd6ccf572"
+    },
+    "skill-inspector": {
+      "source": "NVIDIA/SkillSpector",
+      "sourceType": "github",
+      "computedHash": "3ada5cd9350f0e4a46bf5103e6617cc2dc16049e29da0ba12f38232c06966398",
+      "skillPath": "skills/skill-inspector/SKILL.md"
     }
   }
 }
