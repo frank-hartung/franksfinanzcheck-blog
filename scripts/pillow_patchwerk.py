@@ -838,7 +838,23 @@ def main(argv: list[str] | None = None) -> int:
     if args.bau:
         try:
             ergebnis = baue(args.outdir)
+        except subprocess.CalledProcessError as exc:
+            # Der Grund eines gescheiterten Bauschritts steht im aufgefangenen
+            # stderr des Unterprozesses – ohne ihn ist der Lauf rot und blind.
+            # (27.12.2026: Der Deploy war zwei Tage rot, weil genau diese
+            # Ausgabe nur im Job-Log stand.)
+            rest = ((exc.stderr or exc.stdout or "")
+                    if isinstance(exc.stderr or exc.stdout, str) else "")
+            befehl = " ".join(str(t) for t in (exc.cmd or []))[:200]
+            print(f"::error title=Pillow-Patchwerk::Bauschritt fehlgeschlagen "
+                  f"(Exit {exc.returncode}): {befehl} :: {rest.strip()[-600:]}",
+                  file=sys.stderr)
+            print(f"🛑 PILLOW-PATCHWERK BAU: Bauschritt fehlgeschlagen "
+                  f"(Exit {exc.returncode}): {befehl}")
+            return 2
         except Exception as exc:  # noqa: BLE001
+            print(f"::error title=Pillow-Patchwerk::"
+                  f"{exc.__class__.__name__}: {exc}", file=sys.stderr)
             print(f"🛑 PILLOW-PATCHWERK BAU: {exc.__class__.__name__}: {exc}")
             return 2
         print(f"✅ PILLOW-PATCHWERK BAU: Wheel {ergebnis['wheel']}")
