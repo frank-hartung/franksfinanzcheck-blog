@@ -41,7 +41,7 @@
     "fix_in_freigabe_grund": "Patchwerk-Build an Upstream-Basis 3c2bd45f61e9922da2f19195181c4e1ae404d25a: Version 13.0.1, SIGFPE per Eichprobe bewiesen, Wheel als GitHub-Release-Asset ausgeliefert und hash-gepinnt (A2).",
     "quelle": "https://github.com/python-pillow/Pillow/pull/10641",
     "fix_in_freigabe_asset": "https://github.com/frank-hartung/franksfinanzcheck-blog/releases/download/pillow-13.0.1/pillow-13.0.1-cp312-cp312-linux_x86_64.whl",
-    "fix_in_freigabe_sha256": "404313c0d12966c833e29b65233b18d81927f86913f96f5458ad4516c6f88bc2"
+    "fix_in_freigabe_sha256": "1b5096c92e23ac5bb06420cdd45fdfa246181778f4e3310f84c946d580bf2dd5"
   },
   "haertung": "scripts/pillow_haertung.py",
   "wache": "scripts/pillow_wache.py",
@@ -69,7 +69,7 @@
   "patchwerk": {
     "version": "13.0.1",
     "quell_commit": "3c2bd45f61e9922da2f19195181c4e1ae404d25a",
-    "sha256": "404313c0d12966c833e29b65233b18d81927f86913f96f5458ad4516c6f88bc2",
+    "sha256": "1b5096c92e23ac5bb06420cdd45fdfa246181778f4e3310f84c946d580bf2dd5",
     "asset": "https://github.com/frank-hartung/franksfinanzcheck-blog/releases/download/pillow-13.0.1/pillow-13.0.1-cp312-cp312-linux_x86_64.whl",
     "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md"
   }
