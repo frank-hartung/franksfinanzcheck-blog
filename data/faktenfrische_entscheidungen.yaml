@@ -19870,3 +19870,32 @@ entscheidungen:
   fassung_wechsel: false
   begruendung: 'Falschpositive: Der Satz verweist auf die Tabelle direkt darueber,
     die ''hoechste Kostenersparnis'' als Vorteil ausweist. Die Tabelle IST der Beleg.'
+- slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
+  befund_ursprung_slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
+  befund_id: efa222efbc6799636a7f
+  befund_fassung: 3e8b8c297bba51a260c5f5272f57b34c454d691aa782f0ab00f978b315ce72ff
+  geprueft_fassung: 33586b0a1d3fb4f1a67fd0381ae76bea6263f02235249f7132745879ddcc5501
+  typ: praezision
+  beanstandung: Die Einsparungen werden als Fakten ('Typische Ersparnis') statt als
+    Modellannahmen deklariert; die zugrunde liegenden Referenzwerte fehlen in der
+    genannten Quelle.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: Die Tabelle ''Typische Ersparnis'' stellte 900/540/1680/1440/4560
+    Euro als Fakten dar. Ueberschrift in ''eine Modellrechnung'' geaendert, Satz ''Rechenbeispiele,
+    keine Marktmittel und keine Zusage'' ergaenzt.'
+- slug: 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto
+  befund_ursprung_slug: 2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto
+  befund_id: 04ae33652c1c5eb4e2b8
+  befund_fassung: 30bda0107fd04cc7eb62445ca6108df84b1015b270d36db41e00446bc0077963
+  geprueft_fassung: 3773bbca0da56a990e96f7a5034f725b4b2f669611fd2ed2fe045101cbd15bc8
+  typ: luecke
+  beanstandung: Ein kurzer Check spart dir oft mehrere hundert Euro im Jahr.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''oft mehrere hundert Euro im Jahr'' als Modellwert
+    gekennzeichnet (D15), gleiches Muster wie im Schwesterartikel.'
