@@ -186,7 +186,7 @@ class BestandTest(unittest.TestCase):
         Notnagel „Live-Bestand kann die Karten nicht füllen“ bleibt – er ist
         die eine echte Fehlerausgabe, die alle Workflows lesen.
         """
-        vorlage = (ROOT / "layouts" / "_partials" / "home_info.html").read_text(
+        vorlage = (ROOT / "layouts" / "_partials" / "home_startauswahl.html").read_text(
             encoding="utf-8")
         self.assertIn("warnf", vorlage)
         self.assertNotIn('errorf "Startauswahl: Ratgeber %s fehlt"', vorlage)
