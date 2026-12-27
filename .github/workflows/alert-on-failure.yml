@@ -138,6 +138,7 @@ on:
   workflow_run:
     workflows:
       - "Deploy auf GitHub Pages"
+      - "Cover neu rendern (Renderwechsel ausführen)"   # 27.12.2026: #1756 brachte den Workflow – ohne Eintrag hier bleibt ein roter Renderlauf unsichtbar (D9-Deckungslücke)
       - "Qualitäts-Gate (Build + interne Links)"   # PREM-AUDIT: war blind – rote Runs + Issues #85 nur zufällig auffällig
       - "Deploy-Catchup"                            # PREM-AUDIT: ohne ihn treibt ein Bot-Commit den Live-Stand nie nach
       - "Wöchentliche SEO-Optimierung"
