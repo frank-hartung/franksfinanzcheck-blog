@@ -1,18 +1,8 @@
 {
- "stand": "2026-12-26T14:04:19.674918+02:00",
+ "stand": "2026-12-27T14:14:45.122416+02:00",
  "rankings": [
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Entschädigung beantragen",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -143,6 +133,16 @@
   },
   {
    "anfrage": "Festgeld",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Finanzielle Unabhängigkeit",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
