@@ -678,6 +678,24 @@ class BestandTest(unittest.TestCase):
         self.assertIn("scripts/pillow_wache.py", workflow)
         self.assertIn("scripts/tests/test_pillow_sicherheit.py", workflow)
 
+    def test_gate_job_hat_die_grafik_laufzeit(self):
+        """Gate und Regression importieren `PIL.ImageFont` – beide brauchen libraqm im Job.
+
+        ANLASS (27.12.2026, Läufe 52099701159 und 161128064309): Der
+        Patchwerk-Build pinnt Pillow 13.0.1, linkt aber dynamisch gegen
+        libraqm (`libraqm-dev` beim Build), während die PyPI-Wheels Raqm
+        statisch bundeln. Ohne `libraqm0` im Job stirbt jeder Text-Renderer
+        beim Import mit `ImportError: libraqm.so.0`, und zwar erst dort –
+        der Install-Schritt davor ist grün. Ein fehlendes Systempaket ist
+        kein Nebenbefund, sondern eine Voraussetzung; deshalb steht sie
+        hier als Vertrag – für beide Jobs, die rendern bzw. Selbsttests
+        mit Text-Renderern fahren.
+        """
+        for datei in (".github/workflows/link-check.yml",
+                      ".github/workflows/publication-reliability-tests.yml"):
+            text = (ROOT / datei).read_text(encoding="utf-8")
+            self.assertIn("libraqm0", text, f"{datei}: Grafik-Laufzeit fehlt")
+
     def test_dokumentation_traegt_die_hausregel(self):
         for name in ("SECURITY.md", "docs/ENTWICKLER-WERKZEUGE.md"):
             inhalt = (ROOT / name).read_text(encoding="utf-8")
