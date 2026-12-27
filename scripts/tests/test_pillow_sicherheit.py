@@ -665,6 +665,20 @@ class BestandTest(unittest.TestCase):
         self.assertIn("scripts/pillow_wache.py", workflow)
         self.assertIn("scripts/tests/test_pillow_sicherheit.py", workflow)
 
+    def test_gate_job_hat_die_grafik_laufzeit(self):
+        """Das Gate importiert `PIL.ImageFont` – es braucht libraqm im Job.
+
+        ANLASS (27.12.2026, Lauf 52099701159): Der Patchwerk-Build pinnt
+        Pillow 13.0.1, linkt aber dynamisch gegen libraqm (`libraqm-dev` beim
+        Build), während die PyPI-Wheels Raqm statisch bundeln. Ohne
+        `libraqm0` im Job stirbt jeder Text-Renderer beim Import mit
+        `ImportError: libraqm.so.0`, und zwar erst dort – der Install-Schritt
+        davor ist grün. Ein fehlendes Systempaket ist kein Nebenbefund,
+        sondern eine Voraussetzung; deshalb steht sie hier als Vertrag.
+        """
+        gate = (ROOT / ".github/workflows/link-check.yml").read_text(encoding="utf-8")
+        self.assertIn("libraqm0", gate)
+
     def test_dokumentation_traegt_die_hausregel(self):
         for name in ("SECURITY.md", "docs/ENTWICKLER-WERKZEUGE.md"):
             inhalt = (ROOT / name).read_text(encoding="utf-8")

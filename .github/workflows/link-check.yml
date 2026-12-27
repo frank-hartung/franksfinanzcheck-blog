@@ -70,6 +70,19 @@ jobs:
       - name: Python-Abhängigkeiten (für Governance-Skripte)
         run: python3 -m pip install -q --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
 
+      # GRAFIK-LAUFZEIT FÜR PILLOW (27.12.2026)
+      # Das Patchwerk-gebaute Pillow 13.0.1 linkt dynamisch gegen libraqm
+      # (`libraqm-dev` beim Build). Die PyPI-Wheels bundeln Raqm statisch, der
+      # eigene Build nicht. Fehlt die Bibliothek im Job, scheitert JEDES Modul,
+      # das Text rendert, beim Import von `PIL.ImageFont` mit
+      #   ImportError: libraqm.so.0: cannot open shared object file
+      # Gemessen im Gate-Lauf 52099701159 (Selbsttests von
+      # `ki_cover_herkunft.py` und `cover_render_check.py`).
+      - name: Grafik-Laufzeit für Pillow (libraqm)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libraqm0
+
       - name: Governance-Selbsttests (alle Wachen – entdeckt, uhrfest, schreibfrei)
         # ------------------------------------------------------------
         #  WARUM hier keine Bash-Liste mehr steht
