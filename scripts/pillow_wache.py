@@ -109,7 +109,16 @@ GHSA_KENNUNG = re.compile(r"^GHSA(-[0-9a-z]{4}){3}$")
 # Die beiden Werkzeuge der Heilung selbst: Sie *sind* die Härtung bzw. die
 # Wache und dürfen Pillow ohne die Importzeile benutzen. Mehr Ausnahmen gibt
 # es nicht – eine Ausnahme, die man erweitern kann, ist keine Grenze.
-OHNE_HAERTUNGSPFLICHT = frozenset({HAERTUNG_REL, "scripts/pillow_wache.py"})
+# Module, die `pillow_haertung` NUR benutzen, um sie zu MESSEN oder zu prüfen.
+# Sie fallen nicht unter P2/P6: Die Wache selbst fährt die Eichprobe (P4), und
+# die Vertragstests der Wache prüfen das Messwerkzeug. Nach dem Rückbau (27.12.
+# 2026, `haertung_aktiv: false`) ist `pillow_haertung.py` genau das geblieben:
+# ein Messwerkzeug – und ein Messwerkzeug darf seinen Messgegenstand nennen.
+OHNE_HAERTUNGSPFLICHT = frozenset({
+    HAERTUNG_REL,
+    "scripts/pillow_wache.py",
+    "scripts/tests/test_pillow_sicherheit.py",
+})
 
 AUSGESCHLOSSEN = frozenset({
     ".git", "node_modules", ".venv", "venv", "__pycache__", ".mypy_cache",

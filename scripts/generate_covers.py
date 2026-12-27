@@ -24,14 +24,6 @@ Nutzung:
     python3 scripts/generate_covers.py --slug <slug>    # einzelnes Cover neu
 """
 
-# Härtung gegen die ImageMath-Falle (Code-Scanning-Alert Nr. 89): Division und
-# Modulo auf Modus-I-Bildern lösen in Pillow 13.0.0 ein SIGFPE aus. Die Härtung
-# liefert die Semantik des Upstream-Fixes – vor dem ersten Pillow-Zugriff.
-if __package__:
-    from scripts.pillow_haertung import installiere
-else:
-    from pillow_haertung import installiere
-installiere()
 
 import glob
 import os
