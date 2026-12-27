@@ -404,67 +404,64 @@ def hat_buendelung(wheel: Path) -> bool:
         return False
 
 
-def reparieren(wheel: Path, outdir: Path, *, timeout: float = 900.0) -> Path:
-    """Bibliotheken ins Wheel bündeln (auditwheel) – #1753.
+# Bibliotheken, die das Artefakt NICHT erwarten darf: Die Basisfamilie der
+# Läufer bringt fast alles mit (freetype, jpeg, webp, lcms2, tiff, openjp2) –
+# `libraqm` nicht. Genau dieses eine Paket hat den Deploy zwei Tage gekostet.
+VERBOTEN_ALS_ABHAENGIGKEIT = ("libraqm",)
 
-    WARUM (27.12.2026)
-    ------------------
-    Der Bau lief auf einem Rechner mit `libraqm-dev`; Pillow linkt dann
-    dynamisch gegen `libraqm.so.0`. Die PyPI-Wheels bringen RaQM gebündelt
-    mit, das Patchwerk-Wheel nicht – und `requirements-ci.txt` hängt in
-    siebzig Workflows. Ergebnis: zwei Tage kein Deploy, ein Fehler, der wie
-    ein Inhaltsbefund aussah (`ImportError` beim ersten Pillow-Verbraucher).
 
-    `auditwheel repair` schreibt die benötigten Bibliotheken nach
-    `<wheel>.libs/` und taggt das Wheel auf die Zielplattform – danach
-    braucht **kein** Job mehr ein Systempaket, und die `libraqm0`-Zeilen in
-    `deploy.yml`/`link-check.yml` sind eine Brücke, die zurückgebaut wird.
+def abhaengigkeiten_aus_ausgabe(ausgabe: str) -> list[str]:
+    """Die Liste der externen Bibliotheken aus `auditwheel show` lesen.
 
-    Zwei Beweise, kein Vertrauen:
-    * `hat_buendelung()` – es liegen wirklich `.so`-Dateien im Wheel.
-    * `auditwheel show` – die Plattform-Zusage lautet `PLATTFORM`; das sagt
-      auditwheel nur, wenn keine externe Bibliothek offen bleibt.
+    auditwheel zeigt sie unter „The wheel … is consistent with the following
+    platform tag” auf, wenn alles gebündelt ist, sonst unter
+    „… requires external library dependencies”. Beide Formen werden gelesen;
+    die Namen stehen als `libfoo.so.N` in der Ausgabe.
     """
-    ziel = outdir / "repariert"
-    ziel.mkdir(parents=True, exist_ok=True)
+    treffer = re.findall(r"\b(lib[\w.+-]*\.so(?:\.\d+)*)\b", ausgabe or "")
+    return list(dict.fromkeys(treffer))
 
+
+def pruefe_abhaengigkeiten(wheel: Path, *, timeout: float = 900.0) -> dict:
+    """Beweisen, dass das Wheel keine verbotene Bibliothek erwartet (#1753).
+
+    WARUM SO UND NICHT MIT `auditwheel repair`
+    ------------------------------------------
+    `auditwheel repair` ist der richtige Weg, wenn die Bibliotheken gebündelt
+    werden sollen – aber es verweigert die Arbeit an der Plattform-Zusage:
+    Auf ubuntu-24.04 (glibc 2.39) lässt sich kein älteres manylinux
+    zusichern, und die Empfehlung (`manylinux_2_39`) kennt die installierte
+    auditwheel-Fassung nicht (Lauf 52164676319, Exit 2).
+
+    Deshalb der kleinere, prüfbare Schnitt: Die Bauumgebung liefert `RaQM`
+    nicht mehr (`libraqm-dev` ist aus `pillow-patchwerk-freigabe.yml`
+    entfernt), und dieser Schritt **beweist** es am fertigen Wheel –
+    `auditwheel show` darf `libraqm` nicht als externe Abhängigkeit nennen.
+    Das Zeichnen bleibt unberührt: Der Renderer erzwingt ohnehin
+    `BASIC`-Layout (`generate_covers.py:198`), RaQM war nie im Spiel für
+    deutsche Cover-Texte.
+
+    Rückgabe: {"fremd": [...], "verboten": [...]} – leer heißt sauber.
+    """
     subprocess.run(  # noqa: S603
         [sys.executable, "-m", "pip", "install", "--quiet", "auditwheel"],
         check=True, capture_output=True, text=True, timeout=timeout,
     )
-    # 1. Welche Plattform geben die Bibliotheken her? (gemessen, nicht geraten)
-    vorab = subprocess.run(  # noqa: S603
+    show = subprocess.run(  # noqa: S603
         [sys.executable, "-m", "auditwheel", "show", str(wheel)],
         check=True, capture_output=True, text=True, timeout=timeout,
     )
-    plattform = plattform_aus_ausgabe(
-        (vorab.stdout or "") + (vorab.stderr or "")) or PLATTFORM_FALLBACK
-    # 2. Bündeln.
-    subprocess.run(  # noqa: S603
-        [sys.executable, "-m", "auditwheel", "repair", "--plat", plattform,
-         str(wheel), "-w", str(ziel)],
-        check=True, capture_output=True, text=True, timeout=timeout,
-    )
-    kandidaten = sorted(ziel.glob("pillow-*.whl"))
-    if not kandidaten:
-        raise ValueError(f"auditwheel hat kein Wheel in {ziel} erzeugt")
-    repariert = kandidaten[0]
-
-    if not hat_buendelung(repariert):
+    ausgabe = (show.stdout or "") + (show.stderr or "")
+    fremd = abhaengigkeiten_aus_ausgabe(ausgabe)
+    verboten = [lib for lib in fremd
+                if any(lib.startswith(v) for v in VERBOTEN_ALS_ABHAENGIGKEIT)]
+    if verboten:
         raise RuntimeError(
-            f"auditwheel hat keine Bibliotheken gebündelt: {repariert.name} "
-            f"– das Wheel bliebe ein Pflegefall")
-
-    pruefung = subprocess.run(  # noqa: S603
-        [sys.executable, "-m", "auditwheel", "show", str(repariert)],
-        check=True, capture_output=True, text=True, timeout=timeout,
-    )
-    ausgabe = (pruefung.stdout or "") + (pruefung.stderr or "")
-    if plattform not in ausgabe:
-        raise RuntimeError(
-            "auditwheel show bestätigt die Plattform nicht: "
-            f"{plattform} fehlt in der Ausgabe – {ausgabe.strip()[-300:]}")
-    return repariert
+            "Das Wheel erwartet eine Bibliothek, die die Laufzeitumgebung nicht "
+            f"hat: {', '.join(verboten)} – die Bauumgebung liefert sie. "
+            "Entweder sie aus dem Bau entfernen oder ins Wheel bündeln "
+            f"(siehe #1753). auditwheel: {ausgabe.strip()[-400:]}")
+    return {"fremd": fremd, "verboten": verboten}
 
 
 def baue(outdir: Path, *, timeout: float = 900.0) -> dict:
@@ -512,11 +509,10 @@ def baue(outdir: Path, *, timeout: float = 900.0) -> dict:
         if not wheel_pfade:
             raise ValueError(f"Kein Wheel in {outdir} gebaut")
         wheel = wheel_pfade[0]
-        # 4b. Bibliotheken bündeln (#1753): Ein Wheel, das eine System-
-        # bibliothek erwartet, ist kein Artefakt, sondern eine Wette auf die
-        # Umgebung des Verbrauchers. Die Eichprobe unten prüft dann das
-        # gebündelte Wheel – das ist der Stand, der ausgeliefert wird.
-        wheel = reparieren(wheel, outdir, timeout=timeout)
+        # 4b. Abhängigkeiten prüfen (#1753): Ein Wheel, das eine Bibliothek
+        # erwartet, die die Laufzeitumgebung nicht hat, ist kein Artefakt,
+        # sondern eine Wette. Beweis am fertigen Wheel (fail-closed).
+        pruefe_abhaengigkeiten(wheel, timeout=timeout)
         # 5. Eichprobe in einer frischen Umgebung.
         sha = sha256_berechnen(wheel)
         venv = arbeitsverzeichnis / "venv"
@@ -779,6 +775,21 @@ def selbsttest() -> int:
                    str(plattform_aus_ausgabe(probe)))
             pruefe("S36 Ausgabe ohne Empfehlung ergibt None",
                    plattform_aus_ausgabe("irgendwas anderes") is None)
+            # S37/S38: Der Abhängigkeits-Beweis (#1753) – die Regel, die den
+            # Deploy-Stillstand verhindert hätte.
+            mit = ("This constrains the platform tag for this wheel, e.g.: "
+                   "manylinux_2_39_x86_64\nRequires external shared "
+                   "libraries: libraqm.so.0")
+            pruefe("S37 auditwheel-Abhängigkeiten werden gelesen",
+                   abhaengigkeiten_aus_ausgabe(mit) == ["libraqm.so.0"],
+                   str(abhaengigkeiten_aus_ausgabe(mit)))
+            sauber = ("is consistent with the following platform tag: "
+                      "manylinux_2_39_x86_64.\nNo external dependencies.")
+            pruefe("S38 sauberes Wheel nennt keine Bibliothek",
+                   abhaengigkeiten_aus_ausgabe(sauber) == [],
+                   str(abhaengigkeiten_aus_ausgabe(sauber)))
+            pruefe("S39 libraqm steht auf der Verbotsliste",
+                   any("libraqm" in v for v in VERBOTEN_ALS_ABHAENGIGKEIT))
     except Exception as exc:  # noqa: BLE001
         fehler.append(f"Werkzeugfehler: {exc.__class__.__name__}: {exc}")
 

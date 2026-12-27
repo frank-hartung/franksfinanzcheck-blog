@@ -74,7 +74,13 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
             zlib1g-dev libjpeg-dev libpng-dev libtiff-dev \
-            libfreetype6-dev libraqm-dev libwebp-dev \
+            # KEIN `libraqm-dev` (27.12.2026, #1753): Damit linkte das
+            # Wheel gegen `libraqm.so.0`, die Basisfamilie der Läufer hat
+            # die Bibliothek nicht – der Deploy stand zwei Tage an einem
+            # ImportError. Ohne das Paket entsteht die Bindung nicht, und
+            # `pillow_patchwerk.py` beweist es am fertigen Wheel.
+            # Das Zeichnen bleibt gleich: der Renderer erzwingt BASIC-Layout.
+            libfreetype6-dev libwebp-dev \
             liblcms2-dev libopenjp2-7-dev
 
       - name: Werkzeug-Selbsttest (Logik, ohne C-Compiler)
