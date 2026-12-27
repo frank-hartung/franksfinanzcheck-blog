@@ -167,36 +167,15 @@ Tone and formatting:
 
 Recommended report shape:
 
-```text
-## 🛡️ Skill Inspector: `{skill-name}`
-
-**Source:** {path-or-url} · {resolved version or commit}
-**Verdict:** {APPROVE | CAUTION | REJECT} {short meaning}
-**Risk:** {score}/100 · {severity} · {SkillSpector recommendation}
-**Install posture:** {one sentence about suitable and unsuitable use}
-
-### Bottom Line
-{2-3 sentences explaining whether to install or use it, the main risk, and why the score alone is not enough.}
-
-### Signal Overview
-| Source | Result | Interpretation |
-|---|---|---|
-| SkillSpector static scan | {summary} | {meaning} |
-| Agent semantic review | {summary} | {meaning} |
-| Sensitive surface | {network/env/files/shell/MCP/git/etc.} | {meaning} |
-
-### Key Evidence
-| Rule | Severity | Location | Review judgment |
-|---|---|---|---|
-| {rule id} | {severity} | {file}:{line} | {why acceptable, suspicious, or rejecting} |
-
-### Diagnosis
-{2-4 sentences connecting static evidence with semantic review and explaining the final verdict.}
-
-### Guardrails
-1. {condition 1}
-2. {condition 2}
-```
+- Title: Skill Inspector and the skill name.
+- Source: path or URL, plus the resolved version or commit.
+- Verdict: APPROVE, CAUTION, or REJECT, with a short explanation.
+- Risk and install posture: score, severity, recommendation, and scope of safe use.
+- Bottom line: two or three sentences on the main risk and why the score alone is insufficient.
+- Signal overview: static scan, semantic review, and sensitive surfaces.
+- Key evidence: rule, severity, file and line, and review judgment for each finding.
+- Diagnosis: connect static evidence with semantic review and justify the verdict.
+- Guardrails: specific conditions for use.
 
 Translate section names naturally when the user's language is not English. Keep technical identifiers unchanged.
 
