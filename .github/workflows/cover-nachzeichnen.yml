@@ -105,17 +105,29 @@ jobs:
           python3 scripts/cover_render_check.py --selftest
           python3 scripts/ki_cover_herkunft.py --selftest
 
-      - name: Cover neu zeichnen (nur Abweichende)
+      - name: Cover neu zeichnen (alle – der Renderer ist die Bezugsgröße)
         run: |
           set -euo pipefail
+          # `--force` ist hier der Kern: Ohne Schalter rendert der Generator nur
+          # NEUE und per Design-Fingerprint gedriftete Cover – ein neuer
+          # Freetype-Build ändert den Fingerprint nicht, wohl aber das Bild.
+          python3 scripts/generate_covers.py --force
+          # Varianten (WebP-Größen) und Dash-Normalisierung nachziehen.
           python3 scripts/check_covers.py --fix
+
+      - name: Beleg nachziehen (nur für nachgewiesen reproduzierbare Cover)
+        run: |
+          set -euo pipefail
+          # `--heilen` schreibt `cover.ki_pruefung` (sha256, verfahren) genau für
+          # die Cover, die die Messung im selben Lauf BESTANDEN haben. Für
+          # abweichende Cover verweigert es den Beleg mit Absicht.
           python3 scripts/ki_cover_herkunft.py --heilen
 
       - name: Nachweis – der Bestand ist jetzt reproduzierbar
         run: |
           set -euo pipefail
           python3 scripts/ki_cover_herkunft.py --pruefen
-          python3 scripts/cover_render_check.py --gate
+          python3 scripts/cover_render_check.py
 
       - name: Änderungen sichtbar machen und committen
         env:
@@ -123,12 +135,13 @@ jobs:
           TROCKENLAUF: ${{ inputs.trockenlauf || 'false' }}
         run: |
           set -euo pipefail
-          if [ -z "$(git status --porcelain -- static/images/covers data/covers_manifest.json content)" ]; then
+          PFADE="static/images/covers data content"
+          if [ -z "$(git status --porcelain -- $PFADE)" ]; then
             echo "Kein Unterschied: die gespeicherten Cover sind mit dem Renderer reproduzierbar."
             exit 0
           fi
           echo "::warning::Cover weichen ab und wurden nachgezeichnet – die Dateiliste steht im Job-Log."
-          git status --porcelain -- static/images/covers data/covers_manifest.json content | head -50
+          git status --porcelain -- $PFADE | head -50
           ANZAHL="$(git status --porcelain -- static/images/covers | wc -l | tr -d ' ')"
           if [ "$TROCKENLAUF" = "true" ]; then
             echo "Trockenlauf: $ANZAHL Cover würden ersetzt, es wird NICHT committet."
@@ -136,7 +149,7 @@ jobs:
           fi
           git config user.name "Cover-Nachzeichnung"
           git config user.email "cover-nachzeichnung@users.noreply.github.com"
-          git add -A static/images/covers data/covers_manifest.json content
+          git add -A $PFADE
           git commit -m "chore(covers): $ANZAHL Cover mit dem ausgelieferten Renderer (Pillow-Pin) neu gezeichnet"
           git push origin "HEAD:${ZIEL}"
           echo "✅ $ANZAHL Cover nachgezeichnet und auf ${ZIEL} committet."
