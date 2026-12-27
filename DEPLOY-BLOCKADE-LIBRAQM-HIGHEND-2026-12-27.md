@@ -113,7 +113,7 @@ Artefaktbedarfs – nicht das Verstecken eines Fehlers, sondern das Aussprechen
 einer Abhängigkeit, die vorher nur der Bau-Rechner kannte. Der Deploy fällt
 jetzt in **Sekunden** und mit Namen aus, nicht nach zwanzig Minuten.
 
-**Weg B – als Auftrag angelegt (macht die Deklaration überflüssig).**
+**Weg B – als Auftrag #1753 angelegt (macht die Deklaration überflüssig).**
 `auditwheel repair` im Patchwerk-Build: Die Bibliotheken wandern ins Wheel
 (`pillow.libs/`), genau wie bei den PyPI-Wheels. Dann braucht **kein** Job
 mehr ein Systempaket – auch nicht die 68, die heute still dastehen –, und der
@@ -150,7 +150,7 @@ in jedem Job überhaupt lädt.
 
 ## 7. Was offen bleibt
 
-1. **Weg B umsetzen** (Auftrag angelegt): Wheel mit gebündelten Bibliotheken
+1. **Weg B umsetzen** (Auftrag #1753): Wheel mit gebündelten Bibliotheken
    bauen, Release, Hash, dann `libraqm0` zurückbauen.
 2. **#1749**: Härtung zurückbauen, sobald der Pin den Fix trägt
    (`haertung_aktiv: false`, `installiere()` aus den Produktivmodulen).
