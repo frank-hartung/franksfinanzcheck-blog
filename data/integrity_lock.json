@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-27T16:16:30.999083+00:00",
-  "head": "fb7da56c36",
+  "signed_at": "2026-12-27T16:38:55.924836+00:00",
+  "head": "8068ba677e",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
@@ -60,43 +60,8 @@
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
   "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9",
-  "audit_start_sha256": "0d5a05427c67862bab482704dda2ca442caf71d759f58f08496c1194e8a67ad9",
+  "audit_start_sha256": "6d37346c2d79bb0922b30d7ca6df2a174a25bdbdef048a42c76fc3a707ea92a5",
   "audit": [
-    {
-      "date": "2026-12-21",
-      "art": "set-current",
-      "head": "c9369b1",
-      "geaendert": [
-        "layouts/_partials/cover.html"
-      ],
-      "herkunft": [
-        {
-          "pfad": "layouts/_partials/cover.html",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "4bf5511",
-              "datum": "2026-12-21",
-              "betreff": "feat(ki-transparenz): ai-disclosure-Partial mit Badge (Cover + Artikel)"
-            },
-            {
-              "sha": "f6983df",
-              "datum": "2026-12-21",
-              "betreff": "feat(ki-transparenz): ai_disclosure-Frontmatter (Cover-Label, Text-Assistenz, Editorial-Nachweis)"
-            },
-            {
-              "sha": "2ec9c00",
-              "datum": "2026-12-21",
-              "betreff": "chore(reserve): ungültige READY-Nachweise zurückgezogen (keine Nachmessung) #900"
-            }
-          ],
-          "commits_art": "letzte-commits"
-        }
-      ],
-      "files_sha256": "f12a058e9e0acdda0e2103fa3d58a5b9fa7938dcc182faefa5930df850f4dc1e",
-      "prev_sha256": null
-    },
     {
       "date": "2026-12-21",
       "art": "heal",
@@ -130,7 +95,7 @@
         }
       ],
       "files_sha256": "87bf1b06ba60b462e83beb94fb1eb46323d453b696f87ae821d3dcb24d9fc72b",
-      "prev_sha256": "0d5a05427c67862bab482704dda2ca442caf71d759f58f08496c1194e8a67ad9"
+      "prev_sha256": null
     },
     {
       "date": "2026-12-24",
@@ -356,7 +321,15 @@
       "art": "set-current",
       "head": "fb7da56c36",
       "geaendert": [],
-      "prev_sha256": "00dbc3abe7eaca6f9f81ba97297808bb59c934254ccb3e5a2bdabe3fe493617a",
+      "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9",
+      "prev_sha256": "00dbc3abe7eaca6f9f81ba97297808bb59c934254ccb3e5a2bdabe3fe493617a"
+    },
+    {
+      "date": "2026-12-27",
+      "art": "set-current",
+      "head": "8068ba677e",
+      "geaendert": [],
+      "prev_sha256": "7a031e17e2f8055fad7091c1c491b6693f3cb26c653bdb3a6496b2c4138ec520",
       "files_sha256": "a0c091227056a92869a81b18c1e55969d857f88bf5df7cbfea6f255e7c1c9fb9"
     }
   ]
