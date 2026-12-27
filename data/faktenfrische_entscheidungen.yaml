@@ -19899,3 +19899,76 @@ entscheidungen:
   fassung_wechsel: true
   begruendung: 'Heilung 27.12.2026: ''oft mehrere hundert Euro im Jahr'' als Modellwert
     gekennzeichnet (D15), gleiches Muster wie im Schwesterartikel.'
+- slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  befund_ursprung_slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  befund_id: 3a3269aa4a2e95d780ad
+  befund_fassung: d68e806f95faed787b4b70d6605280cc090dbb724415261e391a02f1c50e3bca
+  geprueft_fassung: be4adc7750d02ac6744e22d69c5c9d6bfd12b2ad6434e3a091622b7a463a94c2
+  typ: luecke
+  beanstandung: Ein Jahresabo ohne Abbuchung im letzten Monat ist im Haushalt trotzdem
+    eine laufende Verpflichtung
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Kein Marktdatum, sondern Definition: Ein Jahresabo bleibt ohne Abbuchung
+    im letzten Monat eine laufende Verpflichtung. Das ist die Erklaerung des Phaenomens,
+    kein Marktvergleich.'
+- slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  befund_ursprung_slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  befund_id: 252413dcc16cea146beb
+  befund_fassung: d672bc8e4ec87074bdad74b3013c4a007b5d097501cbe52d3b362956e2edea51
+  geprueft_fassung: d19568aa7fc50a524c7344a90a4c4be362c54d2467498e578da082b45fb8e122
+  typ: luecke
+  beanstandung: Der Artikel behauptet, dass eine Preisänderung meist einen Monat vorher
+    angekündigt werden muss, ohne dafür eine Quelle anzugeben.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Rechtlich zutreffend: § 41 Abs. 5 EnWG verlangt die Information mindestens
+    einen Monat vorher. Der Artikel nennt die Norm im selben Text (Zeile 130 und 218),
+    der Befund meint den Satz oben ohne Verweis.'
+  vorgaenger_geprueft_fassung: e9878de04359da89189478285d4cbf49a5fadbfe4ebdf9cf6aff603be9c8d825
+  folgeentscheidung: true
+- slug: 2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung
+  befund_ursprung_slug: 2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung
+  befund_id: 0638c007733af18c3728
+  befund_fassung: a546aa8301f251dc66f85a009eb83a596eec4ae69fde866597da935bf03571fd
+  geprueft_fassung: f957cd9280f6c4d454005a76a91535da0be8f78fe9a5b0e0a1319dd1aeb824d5
+  typ: luecke
+  beanstandung: Ein Mesh-System ersetzt einzelne Funklöcher durch ein intelligentes
+    Netz aus mehreren Knotenpunkten.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Definition, kein Marktdatum: Ein Mesh-System bildet aus mehreren Knotenpunkten
+    ein Netz. Das ist die Funktionsbeschreibung des Produkts, nicht eine Marktbehauptung.'
+- slug: 2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen
+  befund_ursprung_slug: 2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen
+  befund_id: 2e13614d0439afbe45d7
+  befund_fassung: e9831125d78aa87b2edd93ac6f793ed1ab6c2b1b2c475a8fd8b894ccb6cf4b09
+  geprueft_fassung: 546ae06a367c9a0699c8c05626b4ac2f417c3afaf9943d14efd3a3d417335c13
+  typ: luecke
+  beanstandung: Ein Haus braucht immer einen gewissen Luftaustausch; hermetisches
+    Verschließen erhöht Luftfeuchtigkeit
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Fachlich zutreffend und als Begruendung formuliert: Ohne Luftaustausch
+    steigt die Luftfeuchtigkeit. Das ist Physik im Dienst der Aussage, kein Marktdatum.'
+- slug: 2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten
+  befund_ursprung_slug: 2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten
+  befund_id: 9a66d85df090c6b968c5
+  befund_fassung: 41c1f0f23f247454181a4341db4b3a66d56c7309c08da6dd765c04a541a94e04
+  geprueft_fassung: f0fd20fac57d93eb674cbd2fda8ea6a32a1b977db31e1dd732152d2aedbe4522
+  typ: luecke
+  beanstandung: Mehrwegflaschen Pfand ist gebundenes Kapital in deinem Haushalt.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Definition, kein Marktdatum: Das Pfand ist gebundenes Kapital. Das
+    erklaert das Phaenomen, es behauptet keinen Marktvergleich.'
