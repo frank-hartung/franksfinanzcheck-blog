@@ -70,16 +70,16 @@ jobs:
         # vorgefertigte cp312-Wheels und hat daher die C-Build-Abhängigkeiten
         # nicht installiert – ohne diese Schicht scheitert der Compile an
         # `RequiredDependencyException: zlib` (fail-closed, wie es sein soll).
+        # KEIN `libraqm-dev` (27.12.2026, #1753): Damit linkte das Wheel
+        # gegen `libraqm.so.0`; die Basisfamilie der Läufer hat die
+        # Bibliothek nicht, und der Deploy stand zwei Tage an einem
+        # ImportError. Ohne das Paket entsteht die Bindung nicht – und
+        # `pillow_patchwerk.py` beweist es am fertigen Wheel. Das Zeichnen
+        # bleibt gleich: der Renderer erzwingt BASIC-Layout.
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
             zlib1g-dev libjpeg-dev libpng-dev libtiff-dev \
-            # KEIN `libraqm-dev` (27.12.2026, #1753): Damit linkte das
-            # Wheel gegen `libraqm.so.0`, die Basisfamilie der Läufer hat
-            # die Bibliothek nicht – der Deploy stand zwei Tage an einem
-            # ImportError. Ohne das Paket entsteht die Bindung nicht, und
-            # `pillow_patchwerk.py` beweist es am fertigen Wheel.
-            # Das Zeichnen bleibt gleich: der Renderer erzwingt BASIC-Layout.
             libfreetype6-dev libwebp-dev \
             liblcms2-dev libopenjp2-7-dev
 
