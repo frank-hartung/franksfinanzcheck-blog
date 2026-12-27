@@ -40,7 +40,11 @@ concurrency:
 jobs:
   rendern:
     name: Cover neu rendern (Wache entscheidet)
-    runs-on: ubuntu-latest
+    # NIE `ubuntu-latest`: Der Pillow-Pin ist ein cp312/linux_x86_64-Wheel.
+    # `ubuntu-latest` ist auf Python 3.13 gewandert – dort ist der Pin
+    # „not a supported wheel" (gemessen, Lauf 52141809318). Das Repo pinnt
+    # aus genau diesem Grund 135× auf ubuntu-24.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 40
 
     steps:
