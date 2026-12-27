@@ -401,3 +401,4 @@
 {"date": "2026-12-26", "kritisch": 0, "fest": 3, "modus": "verify"}
 {"date": "2026-12-26", "kritisch": 0, "fest": 3, "modus": "heal", "geheilt": ["scripts/bake_brand.py", "scripts/check_covers.py", "scripts/generate_covers.py"], "head": "a67f2ef"}
 {"date": "2026-12-27", "kritisch": 0, "fest": 2, "modus": "heal", "geheilt": ["data/skill_lizenzen.json", "data/skill_portfolio.yaml"], "head": "b29723f"}
+{"date": "2026-12-27", "kritisch": 0, "fest": 1, "modus": "heal", "geheilt": ["data/skill_lizenzen.json"], "head": "22e9629"}

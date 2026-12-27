@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-27T15:45:52.595630+00:00",
-  "head": "b29723f",
+  "signed_at": "2026-12-27T16:12:53.020259+00:00",
+  "head": "22e9629",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
-    "data/skill_lizenzen.json": "10c13f5cc543140d163d32353164aea66efa03bfb38764eb2d2a88288c332599",
+    "data/skill_lizenzen.json": "89c2e6393499faf7ad77560b530a5d33d9544051161bae3082559a819a75861f",
     "data/skill_portfolio.yaml": "bec5a2ef42add90c4c96233e47168c4dd59590fcdb4dcc9aba68dd39275497e2",
     "hugo.toml": "a8070d8aefb588ed9178aa4fa3eb86751a0c9d410070bcd17960e156ee5f4733",
     "layouts/_default/_markup/render-link.html": "fed007e02c5f3a135f436e5db2253e31a79a870ad234731477092f7eb52619f7",
@@ -59,39 +59,9 @@
     "static/images/brand/logo-light.svg": "fbcf9f4d3c82eb10a4b600ac027ee61afb7dae4a2cef04fe5a7b71fd100fadd4",
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
-  "files_sha256": "b3c254518ca21d3a0c033cf8d179c36c157357ebba68dd1eb57dc97c6c4cf52b",
-  "audit_start_sha256": "6a7b63d962746de759fa2810f3b5d7ef04a84ca97ac3d6e445909b67fe55bd0f",
+  "files_sha256": "20a538801814d425b38059289911197275559026e041fb1e9b6a24a78dea8f98",
+  "audit_start_sha256": "01704d265d687594425840a1c02df800ad1d59c834511286d920b3b491fdb2be",
   "audit": [
-    {
-      "date": "2026-12-02",
-      "art": "heal",
-      "head": "49e12a7",
-      "geaendert": [
-        "data/skill_portfolio.yaml"
-      ],
-      "herkunft": [
-        {
-          "pfad": "data/skill_portfolio.yaml",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "49e12a7",
-              "datum": "2026-12-02",
-              "betreff": "fix(skills): Belegpfad des Themas „wettbewerb\" aufs Archiv ziehen"
-            },
-            {
-              "sha": "a400e74",
-              "datum": "2026-12-02",
-              "betreff": "chore(deps): bump minimatch (#1443)"
-            }
-          ],
-          "commits_art": "letzte-commits"
-        }
-      ],
-      "files_sha256": "64a329099cff915ac9b4d989ba9f0a1cb852618cf1cd7139ddc9eccd9330bc65",
-      "prev_sha256": null
-    },
     {
       "date": "2026-12-06",
       "art": "set-current",
@@ -125,7 +95,7 @@
         }
       ],
       "files_sha256": "0e4403a4ae72de9ff6fd2a67e5beb9104d9ac9940532c6fb4f3ef06ec71b90c4",
-      "prev_sha256": "6a7b63d962746de759fa2810f3b5d7ef04a84ca97ac3d6e445909b67fe55bd0f"
+      "prev_sha256": null
     },
     {
       "date": "2026-12-06",
@@ -476,8 +446,33 @@
           "commits_art": "letzte-commits"
         }
       ],
-      "prev_sha256": "c31ce1ecf40225922e77ab64ba2acbca2d36a08397143af89df615ab5629d816",
-      "files_sha256": "b3c254518ca21d3a0c033cf8d179c36c157357ebba68dd1eb57dc97c6c4cf52b"
+      "files_sha256": "b3c254518ca21d3a0c033cf8d179c36c157357ebba68dd1eb57dc97c6c4cf52b",
+      "prev_sha256": "c31ce1ecf40225922e77ab64ba2acbca2d36a08397143af89df615ab5629d816"
+    },
+    {
+      "date": "2026-12-27",
+      "art": "heal",
+      "head": "22e9629",
+      "geaendert": [
+        "data/skill_lizenzen.json"
+      ],
+      "herkunft": [
+        {
+          "pfad": "data/skill_lizenzen.json",
+          "klasse": "fest",
+          "urteil": "VERSIEGELBAR",
+          "commits": [
+            {
+              "sha": "22e9629",
+              "datum": "2026-12-27",
+              "betreff": "fix(skills): literal CommonMark delimiters in humanizer-de"
+            }
+          ],
+          "commits_art": "seit-signatur"
+        }
+      ],
+      "prev_sha256": "09d32d3dc23379b7fa070582edce29006503ebd6e1c48e8cd92b58f31a8bd25b",
+      "files_sha256": "20a538801814d425b38059289911197275559026e041fb1e9b6a24a78dea8f98"
     }
   ]
 }
