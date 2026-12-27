@@ -12,7 +12,7 @@ solche Artikel – `site.GetPage` fand die Seite nicht mehr, das alte
 Einsteiger-Einstieg war tot, obwohl seine Quellen intakt waren.
 
 DIE DAUERHEILUNG HAT ZWEI EBENEN (Muster des Draft-Link-Heilers, #129):
-  1) RENDERING (layouts/_partials/home_info.html): fehlt ein Ziel im
+  1) RENDERING (layouts/_partials/home_startauswahl.html): fehlt ein Ziel im
      Build, ersetzt die Startauswahl die Karte aus dem Live-Bestand und
      meldet per `warnf`. Der kuratierte Eintrag bleibt vorgemerkt und
      kehrt automatisch zurück, sobald der Artikel wieder öffentlich ist.
@@ -117,13 +117,13 @@ class StartauswahlQuellstandTests(unittest.TestCase):
                     f"Startauswahl verweist auf {e['page']}, das Ziel ist aber nicht "
                     f"öffentlich im Build ({grund}). Der Eintrag muss auf eine "
                     f"live Seite zeigen oder die Karte wird ersetzt "
-                    f"(Rendering-Fallback in layouts/_partials/home_info.html).")
+                    f"(Rendering-Fallback in layouts/_partials/home_startauswahl.html).")
 
 
 class StartauswahlRenderingTests(unittest.TestCase):
     """Der Bau darf an redaktionellen Verweisen nie wieder sterben."""
 
-    TEMPLATE = ROOT / "layouts" / "_partials" / "home_info.html"
+    TEMPLATE = ROOT / "layouts" / "_partials" / "home_startauswahl.html"
 
     def test_ersatz_statt_baubruch(self):
         text = self.TEMPLATE.read_text(encoding="utf-8")
