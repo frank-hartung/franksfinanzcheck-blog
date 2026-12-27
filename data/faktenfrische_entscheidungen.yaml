@@ -20218,3 +20218,89 @@ entscheidungen:
   begruendung: 'Falschpositiv: Der Text behauptet kein Girokonto zu 0 Euro. Die 0
     Euro stammen aus dem Frontmatter/Protokoll, nicht aus dem Fliesstext; der Artikel
     verlinkt nur auf den Ratgeber zu kostenlosen Konten.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 0b56f83262a9287aa88a
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: luecke
+  beanstandung: wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Siegel-Artikel, Wert bereits belegt: Die 8.000/15.000 Euro stehen
+    im Fliesstext (Zeile 219) und im Protokoll mit expliziter Fundstelle (Zeile 72/78).
+    Die Nachpruefung vom 21.11.2026 hat alle 14 Zahlen einzeln gegen die drei Quellen
+    durchgesehen. Kein Eingriff noetig.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 271a1deaa6d916cbdf35
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: luecke
+  beanstandung: alter Standardtarif ... 580 € | günstiger Basistarif ... 285 € | starker
+    Tarif ... 395 € | teurer Filialtarif ... 735 €
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Siegel-Artikel, Wert bereits belegt: Die 580 Euro stehen in der Staffel-Tabelle
+    mit expliziter Fundstelle im Protokoll (Zeile 134) und wurden am 21.11.2026 nachgerechnet
+    (Rangfolge 285 < 395 < 580 < 735 Euro, bestaetigt).'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 77f731c5501a6b8f3c6f
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: luecke
+  beanstandung: ohne Selbstbeteiligung | 420 € | 500 € Selbstbeteiligung | 380 € |
+    1.000 € Selbstbeteiligung | 340 €
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Siegel-Artikel, Wert bereits belegt: Die 420 Euro stehen in der Selbstbeteiligungs-Tabelle
+    mit Fundstelle im Protokoll (Zeile 115) und wurden am 21.11.2026 nachgerechnet
+    (Staffel 420-40 = 380, 420-80 = 340).'
+- slug: 2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen
+  befund_ursprung_slug: 2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen
+  befund_id: ad78f8828672acd54a15
+  befund_fassung: e9831125d78aa87b2edd93ac6f793ed1ab6c2b1b2c475a8fd8b894ccb6cf4b09
+  geprueft_fassung: 546ae06a367c9a0699c8c05626b4ac2f417c3afaf9943d14efd3a3d417335c13
+  typ: luecke
+  beanstandung: Schaumstoffstreifen halten nur 1‑2 Jahre
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: ''Schaumstoffstreifen halten nur 1-2 Jahre'' steht
+    nicht mehr im Text. Die Aussage wurde in der Zwischenzeit ersetzt.'
+- slug: 2026-08-10-dsl-wechselbonus-sichern
+  befund_ursprung_slug: 2026-08-10-dsl-wechselbonus-sichern
+  befund_id: 1b7c9b9cac0290f71242
+  befund_fassung: 48bfccbc14a6fa49a7ac6c5a077a23bfd723973fee892880ecca7f84b132fa6b
+  geprueft_fassung: 915b2628883c32a79fe82d705254f294537e236c404d4e5b9332dad6021fb9f4
+  typ: luecke
+  beanstandung: Aktuelle Wechselangebote ermöglichen oft Einsparungen von ca. 10 €
+    bis 25 € pro Monat im Vergleich zu veralteten Bestandskundentarifen.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: ''Aktuelle Wechselangebote ermoeglichen oft Einsparungen
+    von ca. 10 Euro bis 25 Euro'' steht nicht mehr im Text.'
+- slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_ursprung_slug: 2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig
+  befund_id: 5c63bac8285f4680dae4
+  befund_fassung: edf3cb703cd7753f4fc701e40ef9910a08ef63cbfb675838b0c30348ec9fc5d6
+  geprueft_fassung: fad7fef6fa108b49de522a75b314cf9cab022ca69d84bba4690fbcab7052dcf8
+  typ: luecke
+  beanstandung: Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung
+    unten um bis zu 70 %
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Befund ueberholt: ''Staatliche Zuschuesse senken deinen Eigenanteil
+    in der Beispielrechnung'' steht nicht mehr in dieser Formulierung im Text.'
