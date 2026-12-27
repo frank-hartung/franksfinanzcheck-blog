@@ -91,7 +91,7 @@ Damit du nicht planlos neue Technik kaufst, nutzen wir den 4K‑Prüfpfad. Er hi
 
 ## Was kosten energieeffiziente Geräte im Vergleich?
 
-Die Frage nach den Kosten ist zentral. **Ein hocheffizientes Gerät der Klasse A kostet im Laden oft mehr als ein Modell der Kategorie C oder D.** Viele Käufer greifen dann zum günstigen Preis. Das ist oft ein teurer Fehler. Lass uns das an einem Beispiel durchrechnen. Wir nutzen dafür eine Modellrechnung für einen Kühlschrank.
+Die Frage nach den Kosten ist zentral. **Ein hocheffizientes Gerät der Klasse A kostet im Laden oft mehr als ein Modell der Kategorie C oder D – das ist eine Orientierung, keine Marktstatistik.** Viele Käufer greifen dann zum günstigen Preis. Das ist oft ein teurer Fehler. Lass uns das an einem Beispiel durchrechnen. Wir nutzen dafür eine Modellrechnung für einen Kühlschrank.
 
 **Modellrechnung: Kühlschrank‑Tausch**  
 * **Annahme 1:** Ein alter Kühlschrank verbraucht 350 Kilowattstunden (kWh) pro Jahr.
