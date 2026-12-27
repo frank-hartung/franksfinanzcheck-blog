@@ -65,6 +65,19 @@ def abweichungen(nur: list[str] | None = None) -> tuple[list[str], list[str], in
 
     Rückgabe: (Artikel-Slugs, Ratgeber-Slugs, Zahl der Messfehler-Objekte).
     """
+    # SCHNELLPFAD (27.12.2026, gemessen): `messung()` rendert JEDES Cover des
+    # Bestands neu, um Abweichungen zu finden – auf dem unbeschleunigten
+    # Patchwerk-Wheel sind das zweistellige Minuten, und der erste Lauf stand
+    # damit 74 Minuten in einem Schritt (Lauf 52151063591). Wer die Liste
+    # bereits kennt (`--nur`, z. B. aus der Annotation der Wache), braucht
+    # diese Messung nicht: Er rendert genau das Genannte, und die Wache am
+    # Ende beweist trotzdem alles – sie ist der Schiedsrichter, nicht die Suche.
+    if nur:
+        roh = [s.strip() for s in nur if s and s.strip()]
+        posts = [s for s in roh if s not in PILLAR_SLUGS]
+        pillars = [s for s in roh if s in PILLAR_SLUGS]
+        return posts, pillars, len(roh)
+
     sys.path.insert(0, str(SKRIPTE))
     import ki_cover_herkunft as kh  # noqa: PLC0415 – Pfadaufbau muss davor stehen
 
