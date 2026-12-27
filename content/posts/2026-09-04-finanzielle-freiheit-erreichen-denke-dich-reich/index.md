@@ -207,7 +207,7 @@ Lies Bücher und seriöse Quellen. Wer mehr weiß, bleibt ruhig. Kontinuität sc
 
 Viele warten auf den perfekten Moment. Sie hoffen auf Crash oder tiefe Kurse.
 
-So verpassen sie die besten Tage. Zeit im Markt schlägt Timing. Starte klein und lerne dazu.
+Wer auf den perfekten Einstiegszeitpunkt wartet, wartet oft zu lange. Zeit im Markt schlägt Timing. Starte klein und lerne dazu.
 
 Ein großer Fehler: alles auf eine Karte setzen. Egal ob Aktie, Krypto oder Gold.
 

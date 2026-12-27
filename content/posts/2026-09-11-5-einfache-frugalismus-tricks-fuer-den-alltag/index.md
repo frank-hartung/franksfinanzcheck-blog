@@ -65,7 +65,7 @@ Im Kern geht es darum, Geld nicht automatisch auszugeben, nur weil es gerade beq
 
 1. Frugalismus heißt nicht Geiz, sondern **bewusste Ausgaben**.
 2. Der größte Hebel liegt fast immer bei **Fixkosten, Verträgen und Alltagsroutinen**.
-3. Ein Tarifcheck bei Strom, Internet oder Versicherungen spart oft mehr als zehn kleine Verbote.
+3. Ein Tarifcheck bei Strom, Internet oder Versicherungen ist meist der größte Hebel im Haushalt.
 4. Einkaufsliste, 30-Tage-Regel und getrennte Spartöpfe machen Sparen im Alltag viel leichter.
 5. Entscheidend ist nicht Perfektion, sondern Wiederholung.
 

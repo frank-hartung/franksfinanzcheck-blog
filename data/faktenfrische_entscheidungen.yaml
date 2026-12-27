@@ -19814,3 +19814,59 @@ entscheidungen:
     Plausibilität: Stelle nicht mehr wörtlich im Text]'
   vorgaenger_geprueft_fassung: 0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d
   folgeentscheidung: true
+- slug: 2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich
+  befund_ursprung_slug: 2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich
+  befund_id: 472802b5f3447744f883
+  befund_fassung: dd6c707528e0a979ce6f82077a7ea237f6343d15e439ec3ebd9b1c2320ec4607
+  geprueft_fassung: 141939cf1c18029fceafb06129bf4a81d3423034912abf2afde93cb4329ec3ef
+  typ: praezision
+  beanstandung: Die pauschale Behauptung über 'beste Tage' beim Market Timing ist
+    ein Superlativ ohne messbare Datenbasis oder Verweis auf eine entsprechende Untersuchung.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''beste Tage'' durch ''perfekten Einstiegszeitpunkt''
+    ersetzt – kein Superlativ mehr, die Aussage bleibt.'
+- slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  befund_ursprung_slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  befund_id: c7d46c64c5611d2f0194
+  befund_fassung: 320a2d941470de4bba99e70ae04864badb52b94e999c200185727a24d15befe7
+  geprueft_fassung: bc34509afd9e14369e59aa1f1c3cc211f178edc1903e4c57f94af1914555dcc7
+  typ: praezision
+  beanstandung: Behauptung, dass ein Fixkosten‑Check bei CHECK24 „oft mehr als zehn
+    kleine Verbote“ einspart, ist nicht quantifiziert und nicht belegt.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''mehr als zehn kleine Verbote'' (unbelegte Quantifizierung)
+    durch ''meist der groesste Hebel im Haushalt'' ersetzt.'
+- slug: 2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks
+  befund_ursprung_slug: 2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks
+  befund_id: 0d1977a0b6a7b59136f2
+  befund_fassung: ebec8f0883e7636eafde92519827d150227bd96f95b5f38a6ee9c66009902502
+  geprueft_fassung: cffcc6641aafd275c6bb8c3cd42a1c97ece92c58d9484077d6d2bbd427ef35c2
+  typ: praezision
+  beanstandung: Die Bezeichnung als 'beste Tarife' ist ein Superlativ ohne messbare
+    Daten oder eigene Vergleichsmetrik.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: true
+  begruendung: 'Heilung 27.12.2026: ''fuer den besten Preis'' durch ''um die Preise
+    zu vergleichen'' ersetzt – kein Superlativ mehr.'
+- slug: 2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang
+  befund_ursprung_slug: 2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang
+  befund_id: efae6197a9bad7c607be
+  befund_fassung: 715e36ea593fa2ac1f9cb31bb83047eed22de89901cd39436ce5f3551c8991bb
+  geprueft_fassung: 9ebadbccb5701703cf9ba9776ddc85c0951e9104b86b4ebdadfa418bf436a6ae
+  typ: praezision
+  beanstandung: 'Die Tabelle zeigt deutlich: Die "Warten-Strategie" ist finanziell
+    am sinnvollsten.'
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Falschpositive: Der Satz verweist auf die Tabelle direkt darueber,
+    die ''hoechste Kostenersparnis'' als Vorteil ausweist. Die Tabelle IST der Beleg.'

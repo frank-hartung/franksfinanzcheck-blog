@@ -208,7 +208,7 @@ Auch das Anbringen von Dämmfolie hinter Heizkörpern ist simpel. Den hydraulisc
 
 Du solltest deine Tarife mindestens einmal im Jahr überprüfen. Der Markt ändert sich ständig und neue Angebote kommen hinzu.
 
-Nutze neutrale Vergleichsportale für den besten Preis in deiner Region. Achte dabei nicht nur auf den Bonus, sondern auf den Grundpreis. Ein Wechsel ist heute sicher und unkompliziert. Der neue Anbieter übernimmt meist alle Formalitäten für dich.
+Nutze neutrale Vergleichsportale, um die Preise für deine Region zu vergleichen. Achte dabei nicht nur auf den Bonus, sondern auf den Grundpreis. Ein Wechsel ist heute sicher und unkompliziert. Der neue Anbieter übernimmt meist alle Formalitäten für dich.
 
 ### Was mache ich, wenn ich beim Jahres-Check keine Einsparungen finde?
 
