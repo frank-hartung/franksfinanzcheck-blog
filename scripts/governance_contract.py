@@ -153,6 +153,18 @@ GUARDS = [# ReDoS-Rückfallsperre (26.10.2026, Code-Scanning-Alert Nr. 87):
           # gehören beide Selbsttests ins vertragliche Minimum (C6).
           "pillow_haertung.py",
           "pillow_wache.py",
+          # Lauffähigkeit der Pillow-Fassung (27.12.2026, Deploy-Stillstand
+          # seit 26.12. 18:09): Das Patchwerk-Wheel 13.0.1 war auf einem
+          # Rechner mit `libraqm-dev` gebaut worden und band damit eine
+          # Shared Library dynamisch, die kein Laufzeit-Job hat. Der Fehler
+          # kam erst beim Import – im Deploy an Schritt 36, nach zwanzig
+          # Minuten, als Traceback ohne `::error::`-Zeile, also als
+          # „exit code 1", was hier die Signatur für „Inhaltsbefund" ist.
+          # `pillow_wache.py` fragt „ist die Fassung sicher?", diese Wache
+          # fragt „läuft die Fassung hier?" – zwei Fragen, zwei Antworten.
+          # Ihr Selbsttest gehört ins vertragliche Minimum (C6), sonst
+          # meldet sie irgendwann niemand mehr.
+          "pillow_lauffaehigkeit.py",
           # GitHub-Environment-Gate (WF-E813/#815, 29.10.2026): Ein vorhandenes
           # `environment:` ist kein Schutz, wenn GitHub es ohne Reviewer und
           # Branch-Policy automatisch angelegt hat. Dieser read-only-Prüfer
