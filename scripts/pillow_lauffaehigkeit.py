@@ -38,6 +38,16 @@ Aufruf:
 
 from __future__ import annotations
 
+# Härtung gegen die ImageMath-Falle (Code-Scanning-Alert Nr. 89) – vor dem
+# ersten Pillow-Zugriff. Diese Wache prüft zwar nur die Lauffähigkeit und nicht
+# die Sicherheit, greift aber trotzdem auf Pillow zu; ohne den Aufruf wäre sie
+# selbst der Ort, an dem die Falle zuschlägt.
+if __package__:
+    from scripts.pillow_haertung import installiere
+else:
+    from pillow_haertung import installiere
+installiere()
+
 import argparse
 import io
 import re
