@@ -45,13 +45,15 @@ budget:
   # `max_artikel_pro_lauf`-Zeile doppelt in der Datei (Rest eines
   # Heil-Laufs, #1021). PyYAML nimmt still den letzten Wert – der
   # Artefakt-Wächter hat den Doppel-Schlüssel gefunden.
-  max_artikel_pro_lauf: 25      # Sockel = Untergrenze; Automatik hebt bis zum Limit
-  # NACHMESSUNG 26.12.2026 (183 Artikel, mit `Budget nur an arbeitsbare Seiten`
-  # aus #1704/WF-AFEB): Die arbeitsbare Auswahl verschiebt die Reihenfolge der
-  # Prüfungen; im 7-Tage-Ausfall ab Tag 3 trug Sockel 23 fünf zusätzliche
-  # Fristlücken, Sockel 25 null (gemessen mit der echten Automatik, ohne
-  # Ausfall jeweils null). Limit 30 lässt drei Plätze Reserve (C45).
-  # Fachintervalle, Takt und Nachholfrist unverändert.
+  max_artikel_pro_lauf: 26      # Sockel = Untergrenze; Automatik hebt bis zum Limit
+  # NACHMESSUNG 27.12.2026 (Bestand nach dem 27.12.-Merge): Der Test
+  # `test_sieben_tage_ausfall_erzeugt_keine_zusaetzlichen_luecken` hat den
+  # Sockel 25 mit der echten Automatik gemessen: Im 7-Tage-Ausfall ab Tag 3
+  # entstanden ZWEI zusätzliche Fristlücken (ohne Ausfall: null). Der Test
+  # sucht den kleinsten tragenden Sockel selbst und nannte 26. Der Sockel ist
+  # eine Untergrenze – die Automatik hebt das Budget weiterhin bis zum Limit
+  # 30, es bleiben also drei Plätze Reserve (C45). Fachintervalle, Takt und
+  # Nachholfrist bleiben unverändert.
   # NACHMESSUNG 26.12.2026 (183 Artikel, Stand 25.12.2026): Der Bestand wuchs
   # über die Kalibrierung vom 24.12. hinaus; Sockel 22 erzeugte beim
   # 7-Tage-Ausfall ab Tag 3 drei zusätzliche Fristlücken (ohne Ausfall null,
