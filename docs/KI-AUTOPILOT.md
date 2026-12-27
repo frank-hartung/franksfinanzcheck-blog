@@ -55,6 +55,12 @@ Er arbeitet nach festen Regeln, nicht nach Gefühl:
   würde, wird verworfen (Lehre aus dem toten Link vom 07.12.2026).
 - **Keine falsche Unterschrift.** Seine Entscheidungen heißen immer „KI-Autopilot“,
   nie „Frank Hartung“. Deine früheren Entscheidungen bleiben unverändert stehen.
+- **Der Befund zitiert seinen Satz.** Jeder Befund muss die beanstandete Stelle
+  wörtlich nennen (`stelle`, mindestens 12 Zeichen, im Artikeltext nachweisbar) –
+  sonst wird er beim Prüfen verworfen und gezählt. Das gilt für **jeden** Weg in
+  den Ledger, nicht nur für den Prüfpfad: Auch die Nachlese aus den Dossiers
+  trägt den Anker weiter, und ein Befund, der seinen Satz selbst wörtlich
+  zitiert, hat damit seine Stelle (Entscheidung 27.12.2026).
 - **Ohne Stelle wird nicht geraten.** Ein Befund, der die Stelle im Artikel nicht
   nennt, ist weder streichbar (die Stelle ist unbekannt) noch belegbar. Er wird
   nicht entschieden, nicht gelöscht und kostet kein KI-Budget: er steht als
@@ -134,6 +140,25 @@ vorsichtigeren Modus. Den Autopiloten schaltet nie ein Fehler ein.
   nicht, wird das verbucht (`ki_fehler`) und kurz gesperrt – es zählt nie auf
   `versuche`. Liefert er mehrfach in Folge nichts, stellt der Lauf die KI-Stufe
   ein (`transport_ausfall_grenze`), statt das Budget zu verbrennen.
+- **Der Textanker ist eine Invariante des Ledgers (Entscheidung 27.12.2026):**
+  Die Regel steht an EINER Stelle: `faktenfrische_befund_ledger.anker_form()` /
+  `anker_belegt()`; `scripts/faktenfrische.py` delegiert nur noch. Drei Wege in
+  den Ledger, ein Maßstab:
+    1. **Prüfpfad** – `faktenfrische.claude_antwort_pruefen()` verwirft einen
+       Befund, dessen `stelle` nicht wörtlich im Artikeltext steht, und zählt
+       ihn („ohne belegbaren Textanker verworfen“).
+    2. **Nachlese** – `ledger.dossier_eintraege()` übernimmt `stelle` aus dem
+       Dossier. Bis 27.12.2026 fiel das Feld hier weg: 117 Befunde kamen allein
+       im Dezember ohne Anker in den Ledger, obwohl das Dossier ihn hatte.
+    3. **Anker-Nachzug** – `ledger.anker_nachziehen(apply=True)`
+       (`--anker-nachziehen --apply`, täglich nach der Nachlese in
+       `faktenfrische.yml`) holt fehlende Anker zurück: erst aus dem Dossier,
+       sonst aus dem wörtlichen Selbstzitat des Befunds. Nur ergänzend,
+       idempotent, ohne einen Befund zu schließen; ein vorhandener Anker wird
+       nie überschrieben. Ohne Anker in beiden Quellen bleibt der Befund offen
+       und landet als `F4b-befund-ohne-anker` in der Warnung.
+  Wirkung am 27.12.2026: **121 → 69** ankerlose Befunde (594 von 663
+  verfolgbar statt 542).
 - **Textanker (Entscheidung 27.12.2026):** `faktenfrische_befund_ledger.ohne_textanker()`
   ist die EINE Regel (Typ `praezision`/`veraltet` oder `luecke` **mit** Zahl und
   ohne `stelle`). `befunde_mit_status()` liefert dazu `verfolgbar`. Der Autopilot
