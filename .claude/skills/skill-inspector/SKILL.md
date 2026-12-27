@@ -78,7 +78,7 @@ Do not rely on the numeric score alone. A low score can miss semantic risk, and 
    code 0, since `WriteAllText` itself succeeds even when the scanner
    exits non-zero. Conversely, exit 2 if the write itself fails, so a
    failed write after a successful scan does not exit 0 either. The string written is the same one the single-line
-   form passed to `WriteAllText` (stdout lines joined with "`n"), so
+   form passed to `WriteAllText` (stdout lines joined with PowerShell's newline escape), so
    the report stays BOM-free.
 
    If the command exits non-zero, inspect any partial report and continue manually. Record that the static line was incomplete. On Windows, a non-zero exit from a command using `--output` is a platform refusal, not a scan failure: no partial report exists, so do not look for one or retry the same command.
