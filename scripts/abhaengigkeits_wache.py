@@ -1936,7 +1936,24 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         help="Eingefrorene Advisory-Antwort statt HTTP (Tests, Luftnotbetrieb)",
     )
     parser.add_argument("--max-abfragen", type=int, default=MAX_ABFRAGEN)
+    parser.add_argument(
+        "--nachweis-bedarf",
+        action="store_true",
+        help="'ja', wenn eine dokumentierte Ausnahme ein Nachweis-Kommando mitbringt "
+             "(entscheidet, ob der CI-Job das Messwerkzeug installieren muss)",
+    )
     args = parser.parse_args(argv)
+
+    if args.nachweis_bedarf:
+        # WARUM (26.12.2026): Der Nachweis einer Ausnahme läuft zur Audit-Zeit
+        # LIVE. Ein Job, der dafür Werkzeug braucht (Pillow, PyYAML …), muss es
+        # hashgesperrt nachinstallieren – aber nur dann. Pauschal zu installieren
+        # heißt: jeder PR-Lauf zieht 15 MB, auch wenn es nichts zu beweisen gibt.
+        # Diese Abfrage macht den Bedarf zu einer gemessenen Bedingung.
+        eintraege, _ = _lade_audit_ausnahmen(Path(args.root).resolve())
+        bedarf = any(str(e.get("nachweis") or "").strip() for e in eintraege)
+        print("ja" if bedarf else "nein")
+        return 0
 
     if args.selftest:
         fehler = run_selftest()

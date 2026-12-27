@@ -24,7 +24,6 @@ import io
 import json
 import tempfile
 import datetime
-import json
 import unittest
 import urllib.parse
 from pathlib import Path
@@ -705,29 +704,44 @@ class AuditAusnahmeTest(unittest.TestCase):
             self.assertEqual(fehler, [])
 
     def test_repo_ausnahmedatei_ist_gueltig_und_nicht_abgelaufen(self) -> None:
-        # Der echte Bestand: die registrierte Ausnahme muss valide und
-        # befristet sein.
+        # Der echte Bestand: jede registrierte Ausnahme muss valide und befristet
+        # sein – und der Rückbau muss belegt sein.
         #
         # UHR-PROBE (26.12.2026): Die CI fährt diese Tests zusätzlich mit
-        # verschobener Uhr (+97 / +1461 Tage, `selftest_clock.py`). Eine
-        # Ausnahme mit Frist 2027-03-31 MUSS dann abgelaufen sein – genau das
-        # ist ihre Aufgabe. Der Test prüft deshalb die Struktur immer und die
-        # Frist nur gegen die echte Uhr: Unter der Uhr-Probe darf der EINZIGE
-        # Befund „ABGELAUFEN" sein; jeder andere Strukturfehler bleibt rot.
+        # verschobener Uhr (+97 / +1461 Tage, `selftest_clock.py`). Eine Ausnahme
+        # mit Frist in der Zukunft MUSS dann abgelaufen sein – genau das ist ihre
+        # Aufgabe. Der Test prüft deshalb die Struktur immer und die Frist nur
+        # gegen die echte Uhr: Unter der Uhr-Probe darf der EINZIGE Befund
+        # „ABGELAUFEN" sein; jeder andere Strukturfehler bleibt rot.
+        #
+        # KEINE AUSNAHME IST EIN GÜLTIGER ZUSTAND (27.12.2026): Alarm Nr. 89 ist
+        # durch #1726 (Pin auf die Patchwerk-Freigabe 13.0.1) echt geschlossen,
+        # die Brücken-Ausnahme wurde zurückgebaut. Der Test verlangt deshalb
+        # nicht mehr die Existenz eines bestimmten Eintrags – das hätte eine
+        # tote Ausnahme institutionalisiert. Er verlangt: Struktur sauber,
+        # keine abgelaufene Ausnahme unter echter Uhr, und jeder Rückbau
+        # nachvollziehbar in `chronik` belegt.
         ausnahmen, fehler = wache._lade_audit_ausnahmen(ROOT)
         nur_abgelaufen = all("ABGELAUFEN" in f for f in fehler)
         if ausnahmen:
             self.assertEqual(fehler, [], f"Ausnahmedatei hat Strukturfehler: {fehler}")
-            self.assertIn("pillow-imagemath-cve-2026-137940",
-                          {a["id"] for a in ausnahmen})
         else:
             self.assertTrue(
                 nur_abgelaufen,
                 f"Ausnahmedatei ist weder gültig noch (unter der Uhr-Probe) "
                 f"lediglich abgelaufen: {fehler}")
-            self.assertTrue(
-                any("pillow-imagemath-cve-2026-137940" in f for f in fehler),
-                "Die Pillow-Ausnahme fehlt ganz – weder gültig noch abgelaufen.")
+        daten = json.loads((ROOT / wache.AUDIT_AUSNAHMEN_PFAD).read_text(encoding="utf-8"))
+        self.assertIsInstance(daten.get("ausnahmen"), list)
+        chronik = daten.get("chronik") or []
+        self.assertIsInstance(chronik, list)
+        for eintrag in chronik:
+            for feld in ("id", "von", "bis", "abgeschlossen_durch", "rueckbau"):
+                self.assertTrue(str(eintrag.get(feld) or "").strip(),
+                                f"Chronik-Eintrag ohne {feld}: {eintrag}")
+        # Wer eine Ausnahme zurückbaut, muss ihn hier eintragen – sonst
+        # verschwindet ein Befund spurlos (genau das verbietet SECURITY.md).
+        if not ausnahmen:
+            self.assertTrue(chronik, "Keine Ausnahme und keine Chronik – Rückbau unbelegt.")
 
     def test_ausnahme_ist_kurz_befristet(self) -> None:
         """Eine Ausnahme ohne Ende ist ein Dismiss. Höchstens 12 Monate."""
@@ -748,6 +762,62 @@ class WorkflowVertragTest(unittest.TestCase):
         self.assertIn("scripts/abhaengigkeits_wache.py --selftest", text)
         self.assertIn("scripts/abhaengigkeits_wache.py --check", text)
         self.assertIn("scripts/abhaengigkeits_wache.py --audit", text)
+
+    def test_nachweis_bedarf_ist_gemessen_nicht_pauschal(self) -> None:
+        """Das Messwerkzeug wird nur installiert, wenn es etwas zu beweisen gibt.
+
+        WARUM (27.12.2026): Der Nachweis einer Ausnahme läuft zur Audit-Zeit
+        LIVE und braucht Werkzeug im Job (Pillow, PyYAML …). Pauschal zu
+        installieren hieße: jeder PR-Lauf zieht den ganzen Lock, auch wenn
+        keine Ausnahme offen ist – und der Job wird von Netz/Registry abhängig,
+        ohne dass er etwas beweist. `--nachweis-bedarf` macht daraus eine
+        gemessene Bedingung.
+        """
+        import contextlib
+        import io
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            wurzel = Path(tmp)
+            (wurzel / "data").mkdir()
+            ziel = wurzel / wache.AUDIT_AUSNAHMEN_PFAD
+
+            def bedarf() -> str:
+                puffer = io.StringIO()
+                with contextlib.redirect_stdout(puffer):
+                    self.assertEqual(wache.main(["--nachweis-bedarf", "--root", str(wurzel)]), 0)
+                return puffer.getvalue().strip()
+
+            # Fristen RELATIV zur Wanduhr: die CI fährt diese Suite auch mit
+            # vorgestellter Uhr (+97 / +1461 Tage, selftest_clock.py). Ein
+            # absolutes Datum wäre dort abgelaufen und der Nachweis-Bedarf
+            # verschwände – der Test würde an der Uhr scheitern, nicht am Code.
+            heute = datetime.date.today()
+            seit = heute.isoformat()
+            frist = (heute + datetime.timedelta(days=60)).isoformat()
+
+            self.assertEqual(bedarf(), "nein", "Ohne Datei darf kein Werkzeug nötig sein")
+            ziel.write_text(json.dumps({"schema": 1, "ausnahmen": []}), encoding="utf-8")
+            self.assertEqual(bedarf(), "nein", "Leere Ausnahmeliste = kein Werkzeug")
+            ziel.write_text(json.dumps({"schema": 1, "ausnahmen": [{
+                "id": "muster", "oekosystem": "pip", "paket": "pillow",
+                "ghsa": ["GHSA-aaaa-bbbb-cccc"], "seit": seit,
+                "frist": frist, "begruendung": "Musterbegründung über 20 Zeichen.",
+            }]}), encoding="utf-8")
+            self.assertEqual(bedarf(), "nein", "Ausnahme ohne Nachweis braucht kein Werkzeug")
+            ziel.write_text(json.dumps({"schema": 1, "ausnahmen": [{
+                "id": "muster", "oekosystem": "pip", "paket": "pillow",
+                "ghsa": ["GHSA-aaaa-bbbb-cccc"], "seit": seit,
+                "frist": frist, "begruendung": "Musterbegründung über 20 Zeichen.",
+                "nachweis": "python3 -c 'print(1)'",
+            }]}), encoding="utf-8")
+            self.assertEqual(bedarf(), "ja", "Nachweis-Kommando = Werkzeug nötig")
+
+    def test_install_schritt_haengt_am_gemessenen_bedarf(self) -> None:
+        text = (ROOT / ".github/workflows/sicherheits-wache.yml").read_text(encoding="utf-8")
+        self.assertIn("--nachweis-bedarf", text)
+        # Der Installationsschritt darf nicht am Audit-Bedarf allein hängen.
+        self.assertIn("steps.audit_bedarf.outputs.nachweise == 'ja'", text)
 
     def test_paket_skripte_existieren(self) -> None:
         paket = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
