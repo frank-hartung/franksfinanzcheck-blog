@@ -20823,3 +20823,142 @@ entscheidungen:
   fassung_wechsel: true
   begruendung: 'Heilung 27.12.2026: Gleiches Template, gleiche Korrektur: ''Die besten
     Tarife findest du'' -> ''Tarife kannst du ... pruefen''. Gate-Check: 0 Befunde.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 1250f1754d0a4bb1bf2b
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Die Begründung für das Risiko bleibt vage. Die Fundstelle präzisiert,
+    dass das finanzielle Risiko für Eigentümer durch die Klimakrise und die Zunahme
+    von Extremwetter konkret wächst.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Entscheidung ohne Textaenderung (Siegel): Die Aussage zum Klimarisiko
+    ist im Artikel ueber die Quelle Q3 (GDV-Klimafolgenanpassung, Stand 13.08.2024)
+    gedeckt und im Protokoll mit Quelle und Fundstelle gebunden. Die Nachpruefung
+    vom 21.11.2026 hat Q3 einzeln abgerufen und die Aussage dort bestaetigt.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 7eb219afd71463c8f412
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: luecke
+  beanstandung: Der Artikel nennt die Klimakrise nicht als zentralen Treiber für das
+    wachsende finanzielle Risiko durch zunehmendes Extremwetter.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Entscheidung ohne Textaenderung (Siegel): Wie 1250f175 - die Klimakrise
+    ist als Treiber im Artikel verankert, Quelle Q3 (GDV-Klimadossier) ist im Frontmatter
+    hinterlegt und wurde am 21.11.2026 einzeln nachgeprueft.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 801e27d72e94324054bb
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Die Begründung für die Relevanz bleibt allgemein; die Quelle präzisiert
+    das finanzielle Risiko durch die Klimakrise und die Zunahme von Extremwetterereignissen.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Entscheidung ohne Textaenderung (Siegel): Die Relevanz-Begruendung
+    stuetzt sich auf Q3 (GDV-Klimadossier, Stand 13.08.2024), die im Protokoll mit
+    Quellenbindung erfasst ist.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 80b7cbed15a631a51e6a
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Die Begründung für die Wichtigkeit des Schutzes sollte den direkten
+    Zusammenhang mit der Klimakrise und der Zunahme von Extremwetterereignissen laut
+    Verbraucherschutz nennen.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Entscheidung ohne Textaenderung (Siegel): Der Zusammenhang Klimawandel/Extremwetter
+    ist ueber Q3 (GDV-Klimafolgenanpassung) belegt, das im Frontmatter steht und am
+    21.11.2026 nachgeprueft wurde.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 8b62e598a64089ece763
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Die Bewertung 'fair' ist ein Superlativ ohne messbare Daten; der Schutzmechanismus
+    (Verzicht auf Leistungskürzung) muss konkret benannt werden.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Vollstaendigkeitswunsch, kein Fehler: ''Gute Tarife regeln grobe Fahrlässigkeit
+    fair'' ist eine Orientierungshilfe. Der Artikel erklaert im selben Abschnitt,
+    woran man gute Klauseln erkennt; ''fair'' ist keine Marktmarken, sondern eine
+    Leitlinie.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: d3e73d6da59eea181c88
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Die Empfehlung des 'soliden Mitteltarifs' ist ein Pauschalurteil ohne
+    Datengrundlage oder eigene Messung.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Vollstaendigkeitswunsch, kein Fehler: ''solider Mitteltarif'' ist
+    eine Einordnung der Empfehlung, kein Preisvergleich. Der Artikel nennt die Kriterien
+    (Gefahren, Klauseln, Extras) und die Reihenfolge, nach der verglichen wird.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 7890acbc296922e688ac
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Die Deklaration als "wichtigste Vergleichsregel" ist ein unbelegtes
+    Pauschalurteil; die Fundstellen priorisieren stattdessen die existenzielle Risikoabdeckung
+    von Naturgefahren.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Vollstaendigkeitswunsch, kein Fehler: ''die wichtigste Vergleichsregel:
+    erst Leistung, dann Beitrag'' ist eine Leitlinie, die der Artikel im naechsten
+    Abschnitt konkret ausfuehrt (vier Pruefschritte). Kein Marktdatum.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: 3079351263f58920fe35
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: praezision
+  beanstandung: Ein Aufpreis von ein paar zig oder einigen hundert Euro pro Jahr wirkt
+    plötzlich klein
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Falschpositiv: Die Aussage steht unmittelbar unter der Schadenshoehen-Tabelle
+    (7.300 bis 23.500 Euro), die ihr Beleg ist. ''Ein paar zig oder einigen hundert
+    Euro'' ist die Gegenrechnung dazu, keine Marktmarken.'
+- slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_ursprung_slug: 2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst
+  befund_id: a68e23b0ffab97e91916
+  befund_fassung: d07376f26c65027ff480d705d2371edf7db8da7a3ffeef5144bfdac44b8c505f
+  geprueft_fassung: 2aae9ef47cd884902aeb495accf950675c26263c32d9aad7e40114112ffe8109
+  typ: luecke
+  beanstandung: Standard sind meist Feuer, Leitungswasser, Sturm und Hagel.
+  beleg: ''
+  entschieden_von: 'Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026'
+  entschieden_am: '2026-12-27'
+  fassung_wechsel: false
+  begruendung: 'Fachlich zutreffend und als Aufzaehlung formuliert: Standardgefahren
+    sind meist Feuer, Leitungswasser, Sturm und Hagel. Das ist die Erklaerung des
+    Produktbegriffs, kein Marktdatum.'
