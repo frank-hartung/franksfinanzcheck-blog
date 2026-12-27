@@ -404,6 +404,18 @@ ausgeschlossen:
     grund: "Handwerk am Regelwerk selbst – LEBT, wird aber nicht wie ein Themenskill budgetiert (kein Beschreibungs-Beitrag)"
     entscheidung: "bleibt installiert, nicht Teil des Themen-Budgets (Ausnahme von P3)"
     faellig: "2027-03-31"
+  # Interview-Werkzeug für den Auftrag VOR dem Bau (27.12.2026). Kein Kanal und
+  # kein Themen-Skill: gegrillt wird ein Plan, kein Artikel. Beide bleiben
+  # installiert und im Kern geroutet (Abschnitt „Fremd-Skills mit eigenem
+  # Router"); die Frist ist eine Lese-Prüfung, keine Entfernungsdrohung.
+  grill-me:
+    grund: "zustandsloser Einstieg in das Interview (Upstream: Zeiger auf `grilling`) – LEBT und ist im Kern geroutet, dient aber keinem Blog-Thema und keinem Kanal"
+    entscheidung: "bleibt installiert, nicht Teil des Themen-Budgets (Ausnahme von P3); Nutzen wird am Nutzungsnachweis gemessen, nicht am Gefühl"
+    faellig: "2027-06-30"
+  grilling:
+    grund: "Methode hinter `grill-me` (Design-Baum, Runden, Frontier) – LEBT, dient aber keinem Blog-Thema und keinem Kanal"
+    entscheidung: "bleibt installiert, nicht Teil des Themen-Budgets (Ausnahme von P3); geht nur zusammen mit `grill-me`"
+    faellig: "2027-06-30"
   # Social-Pack: kein Kanal oder kein Werkzeugweg (01.11.2026).
   # Alle sechs bleiben installiert (Nachweis des Einkaufs, kein ausführbarer
   # Code), zahlen aber kein Themen-Budget. Entfernung ist eine eigene
