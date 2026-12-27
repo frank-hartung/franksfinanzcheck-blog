@@ -75,6 +75,11 @@ FIX_COMMITS = (
 # betroffenen Bereich `<= 13.0.0` der beiden GHSA-Kennungen und ist damit
 # die minimale, eindeutige Freigabe-Version, die den Alert schließt.
 BUILD_VERSION = "13.0.1"
+
+# Zielplattform der Bündelung (auditwheel). `manylinux_2_28_x86_64` deckt
+# ubuntu-24.04 (glibc 2.39) ab und ist genau die Klasse, in der das Repo
+# seine Läufe fährt – kein `linux_x86_64`, das jede Umgebung aussperrt.
+PLATTFORM = "manylinux_2_28_x86_64"
 RELEASE_TAG = "pillow-13.0.1"
 MANIFEST_NAME = "pillow_patchwerk_manifest.json"
 
@@ -365,6 +370,79 @@ def poc_verifiziert(ergebnis: dict) -> bool:
 # --------------------------------------------------------------------------- #
 #  Der Bau (für die CI – benötigt C-Compiler + Grafik-Dev-Bibliotheken)
 # --------------------------------------------------------------------------- #
+def hat_buendelung(wheel: Path) -> bool:
+    """Liegen die Shared Libraries IM Wheel? (`<name>.libs/*.so*`)
+
+    Das ist der Unterschied zwischen einem Artefakt und einem Pflegefall:
+    Ein Wheel, das `libraqm.so.0` nur *erwartet*, bricht in jeder Umgebung,
+    die es nicht zufällig hat – und zwar erst beim Import, mitten in der
+    Kette. Ein gebündeltes Wheel bringt sie mit.
+    """
+    import zipfile  # noqa: PLC0415 – nur hier gebraucht
+
+    try:
+        with zipfile.ZipFile(wheel) as archiv:
+            return any(".libs/" in name and ".so" in name
+                       for name in archiv.namelist())
+    except (zipfile.BadZipFile, OSError):
+        return False
+
+
+def reparieren(wheel: Path, outdir: Path, *, timeout: float = 900.0) -> Path:
+    """Bibliotheken ins Wheel bündeln (auditwheel) – #1753.
+
+    WARUM (27.12.2026)
+    ------------------
+    Der Bau lief auf einem Rechner mit `libraqm-dev`; Pillow linkt dann
+    dynamisch gegen `libraqm.so.0`. Die PyPI-Wheels bringen RaQM gebündelt
+    mit, das Patchwerk-Wheel nicht – und `requirements-ci.txt` hängt in
+    siebzig Workflows. Ergebnis: zwei Tage kein Deploy, ein Fehler, der wie
+    ein Inhaltsbefund aussah (`ImportError` beim ersten Pillow-Verbraucher).
+
+    `auditwheel repair` schreibt die benötigten Bibliotheken nach
+    `<wheel>.libs/` und taggt das Wheel auf die Zielplattform – danach
+    braucht **kein** Job mehr ein Systempaket, und die `libraqm0`-Zeilen in
+    `deploy.yml`/`link-check.yml` sind eine Brücke, die zurückgebaut wird.
+
+    Zwei Beweise, kein Vertrauen:
+    * `hat_buendelung()` – es liegen wirklich `.so`-Dateien im Wheel.
+    * `auditwheel show` – die Plattform-Zusage lautet `PLATTFORM`; das sagt
+      auditwheel nur, wenn keine externe Bibliothek offen bleibt.
+    """
+    ziel = outdir / "repariert"
+    ziel.mkdir(parents=True, exist_ok=True)
+
+    subprocess.run(  # noqa: S603
+        [sys.executable, "-m", "pip", "install", "--quiet", "auditwheel"],
+        check=True, capture_output=True, text=True, timeout=timeout,
+    )
+    subprocess.run(  # noqa: S603
+        [sys.executable, "-m", "auditwheel", "repair", "--plat", PLATTFORM,
+         str(wheel), "-w", str(ziel)],
+        check=True, capture_output=True, text=True, timeout=timeout,
+    )
+    kandidaten = sorted(ziel.glob("pillow-*.whl"))
+    if not kandidaten:
+        raise ValueError(f"auditwheel hat kein Wheel in {ziel} erzeugt")
+    repariert = kandidaten[0]
+
+    if not hat_buendelung(repariert):
+        raise RuntimeError(
+            f"auditwheel hat keine Bibliotheken gebündelt: {repariert.name} "
+            f"– das Wheel bliebe ein Pflegefall")
+
+    pruefung = subprocess.run(  # noqa: S603
+        [sys.executable, "-m", "auditwheel", "show", str(repariert)],
+        check=True, capture_output=True, text=True, timeout=timeout,
+    )
+    ausgabe = (pruefung.stdout or "") + (pruefung.stderr or "")
+    if PLATTFORM not in ausgabe:
+        raise RuntimeError(
+            "auditwheel show bestätigt die Plattform nicht: "
+            f"{PLATTFORM} fehlt in der Ausgabe – {ausgabe.strip()[-300:]}")
+    return repariert
+
+
 def baue(outdir: Path, *, timeout: float = 900.0) -> dict:
     """Deterministischer Bau des patcheten Wheels.
 
@@ -410,6 +488,11 @@ def baue(outdir: Path, *, timeout: float = 900.0) -> dict:
         if not wheel_pfade:
             raise ValueError(f"Kein Wheel in {outdir} gebaut")
         wheel = wheel_pfade[0]
+        # 4b. Bibliotheken bündeln (#1753): Ein Wheel, das eine System-
+        # bibliothek erwartet, ist kein Artefakt, sondern eine Wette auf die
+        # Umgebung des Verbrauchers. Die Eichprobe unten prüft dann das
+        # gebündelte Wheel – das ist der Stand, der ausgeliefert wird.
+        wheel = reparieren(wheel, outdir, timeout=timeout)
         # 5. Eichprobe in einer frischen Umgebung.
         sha = sha256_berechnen(wheel)
         venv = arbeitsverzeichnis / "venv"
@@ -642,6 +725,28 @@ def selbsttest() -> int:
                    all(res["ergebnis"].values()))
             pruefe("S31 pin_setzen: Hash passt",
                    res["sha256"] == sha256_berechnen(wheel))
+
+            # S32–S34: Der Bündelungs-Nachweis (#1753). Ohne ihn würde ein
+            # ungebündeltes Wheel als „repariert" durchgehen – und genau das
+            # hat zwei Tage Deploy gekostet.
+            import zipfile  # noqa: PLC0415 – nur im Selbsttest
+            ohne = Path(tmp) / "ohne.whl"
+            with zipfile.ZipFile(ohne, "w") as archiv:
+                archiv.writestr("PIL/_imaging.cpython-312-x86_64-linux-gnu.so",
+                                b"x")
+            pruefe("S32 ungebündeltes Wheel wird abgelehnt",
+                   hat_buendelung(ohne) is False)
+            mit = Path(tmp) / "mit.whl"
+            with zipfile.ZipFile(mit, "w") as archiv:
+                archiv.writestr("PIL/_imaging.cpython-312-x86_64-linux-gnu.so",
+                                b"x")
+                archiv.writestr("pillow.libs/libraqm-8e3f2c11.so.0.10.1", b"x")
+            pruefe("S33 gebündeltes Wheel wird erkannt",
+                   hat_buendelung(mit) is True)
+            kaputt = Path(tmp) / "kaputt.whl"
+            kaputt.write_bytes(b"kein zip")
+            pruefe("S34 unlesbares Wheel ist kein Nachweis",
+                   hat_buendelung(kaputt) is False)
     except Exception as exc:  # noqa: BLE001
         fehler.append(f"Werkzeugfehler: {exc.__class__.__name__}: {exc}")
 
