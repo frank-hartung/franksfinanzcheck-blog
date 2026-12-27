@@ -261,3 +261,14 @@ Der Herausgeber hat den Betrieb auf 100 % KI-Automatik umgestellt (D24):
 - **Ehrlichkeit:** Jeder Live-Artikel trägt `ai_generated: true` und damit
   „Mit KI erstellt oder bearbeitet“; keine Seite behauptet eine menschliche
   Prüfung, die nicht stattfindet. Betreiber-Merkblatt: `docs/KI-AUTOPILOT.md`.
+- **Der Lauf-Status folgt derselben Sperre (WF-AFEB, 27.12.2026):** Die
+  Ticket-Sperre galt nur für das Ticket – der Job wurde trotzdem rot und
+  weckte über das zentrale Fehler-Alerting einen Monat lang Menschen mit dem
+  Rat „API-Key prüfen“. `scripts/scorecard_lauf_urteil.py` trennt jetzt:
+  `bestand-blockiert` (Exit 1 + Siegel nennt blockierte Artikel → `::warning::`,
+  Lauf grün) von `werkzeugfehler` (Exit 2, `tool_fehler`, unlesbares **oder
+  älteres** Siegel, roter Maschinen-Schritt → Lauf rot). Fail-closed: ohne
+  Exit-Vermerk und ohne lesbares frisches Siegel wird nie entwarnt. Wer eine
+  Ampel auf „Bestand“ baut, fragt diese Klasse ab, statt den Exit-Code zu
+  verdrehen – und der Deploy bleibt unberührt, dort gilt Exit 1 weiter.
+  Test: `python3 -m unittest scripts.tests.test_scorecard_lauf_urteil`.

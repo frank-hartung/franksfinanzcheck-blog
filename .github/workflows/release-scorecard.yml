@@ -28,6 +28,28 @@
 #      zuständigen Wachen (Eigentümer steht je Check in der SSOT),
 #      dieses Ticket ist nur der sichtbare Wahrheitsort.
 #
+#  EIN ROTER BESTAND IST KEIN ROTER LAUF (WF-AFEB, 27.12.2026)
+#  -----------------------------------------------------------
+#  Vom 23.11. bis 26.12.2026 war dieser Lauf an JEDEM Tag rot und
+#  meldete sich täglich über das zentrale Fehler-Alerting – mit dem
+#  Rat, GROQ/GEMINI-Schlüssel zu prüfen. Nichts davon war die Ursache:
+#  Die Messung war nie kaputt. Sie hat 57 blockierte Artikel gemeldet
+#  (55 × F4, 3 × F1, `tool_fehler = {}`, nichts unentscheidbar), also
+#  vertragsgemäß Exit 1 geliefert. Weil der Messschritt mit
+#  `continue-on-error` läuft, stand er auf „success“ – der letzte
+#  Schritt „Lauf-Ergebnis durchreichen“ zog das verborgene `outcome`
+#  hoch und machte den Job rot.
+#  Das widersprach dem Ticket-Schritt im SELBEN Workflow, der seit dem
+#  KI-Autopilot (06.12.2026) sagt: „Kein menschlicher Handlungsbedarf.“
+#  Zwei Meldungen für einen Sachverhalt, ein Rat, der ins Leere zeigt
+#  (doppelte Buchführung, C14) – ein Monat Alarm-Müdigkeit.
+#  Seitdem entscheidet `scripts/scorecard_lauf_urteil.py`: Ein roter
+#  BESTAND bleibt ein Messergebnis (Warnung + Zusammenfassung, Kanal
+#  ist das Scorecard-Ticket bzw. RELEASE-SCORECARD.md/BEFUND-AKTE.md),
+#  rot wird der Lauf nur bei einem WERKZEUG-/Ablauffehler (Exit 2,
+#  unlesbares/altes Siegel, `tool_fehler`, roter Maschinen-Schritt).
+#  Der Deploy bleibt unberührt – dort gilt weiter fail-closed.
+#
 #  Der DEPLOY läuft die selbe Engine hart vor jeder Auslieferung
 #  (deploy.yml, „Release-Scorecard (Produktionswahrheit
 #  versiegeln, fail-closed)“) – hier geht es um die tägliche
@@ -141,7 +163,17 @@ jobs:
       - name: Release-Scorecard über den Live-Bestand
         id: scorecard
         continue-on-error: true
-        run: python3 scripts/release_scorecard.py --live --streng --commit-sha "$(git rev-parse HEAD)"
+        run: |
+          # Der Exit-Vertrag der Engine (0/1/2) wird als Output festgehalten:
+          # `continue-on-error` verdeckt ihn im Schritt-Ergebnis, und ohne ihn
+          # könnte der Durchreicher unten „Bestand blockiert“ (1) nicht von
+          # „Werkzeug defekt“ (2) unterscheiden (WF-AFEB).
+          set +e
+          python3 scripts/release_scorecard.py --live --streng --commit-sha "$(git rev-parse HEAD)"
+          CODE=$?
+          echo "exit=$CODE" >> "$GITHUB_OUTPUT"
+          echo "Release-Scorecard Exit $CODE (0 = freigabe-reif, 1 = blockierender Bestand, 2 = Werkzeugfehler)"
+          exit "$CODE"
 
       - name: Heilung gegen die vollständige Nachmessung bestätigen
         id: bestaetigung
@@ -180,7 +212,13 @@ jobs:
         id: scorecard_rollback
         if: always() && (steps.bestaetigung.outputs.zurueckgerollt == 'true' || steps.rollback.outputs.zurueckgerollt == 'true')
         continue-on-error: true
-        run: python3 scripts/release_scorecard.py --live --streng --commit-sha "$(git rev-parse HEAD)"
+        run: |
+          set +e
+          python3 scripts/release_scorecard.py --live --streng --commit-sha "$(git rev-parse HEAD)"
+          CODE=$?
+          echo "exit=$CODE" >> "$GITHUB_OUTPUT"
+          echo "Release-Scorecard (nach Rollback) Exit $CODE"
+          exit "$CODE"
 
       # ------------------------------------------------------------ ---
       # Issue-Politik (C4): genau ein Ticket, update statt neu, Grün
@@ -326,8 +364,47 @@ jobs:
           retention-days: 30
 
       # Roter Lauf = roter Job (nachdem Report und Ticket gesichert sind).
+      # ABER: nur wenn die MASCHINE defekt ist. Ein roter Bestand ist ein
+      # Messergebnis – er steht in RELEASE-SCORECARD.md, gehört dem
+      # KI-Autopilot und ist kein Zustell-Alarm an Menschen (WF-AFEB:
+      # ein Monat Fehlalarm mit dem Rat „API-Key prüfen“). Die Klasse
+      # entscheidet `scripts/scorecard_lauf_urteil.py` aus Siegel, Exit-
+      # Vertrag und den Ergebnissen der Maschinen-Schritte; im Zweifel rot.
       - name: Lauf-Ergebnis durchreichen
         if: steps.scorecard.outcome == 'failure' || steps.scorecard_rollback.outcome == 'failure' || steps.heilung.outcome == 'failure' || steps.bestaetigung.outcome == 'failure' || steps.rollback.outcome == 'failure' || steps.ticket.outcome == 'failure' || steps.commit.outcome == 'failure'
+        env:
+          # Exit-Vermerke der Messung (0/1/2) – `continue-on-error` verdeckt sie.
+          SCORECARD_EXIT: ${{ steps.scorecard.outputs.exit }}
+          SCORECARD_ROLLBACK_EXIT: ${{ steps.scorecard_rollback.outputs.exit }}
+          # Ergebnisse der Maschinen-Schritte: ihr Rot ist nie ein Inhaltsbefund.
+          HEILUNG: ${{ steps.heilung.outcome }}
+          BESTAETIGUNG: ${{ steps.bestaetigung.outcome }}
+          ROLLBACK: ${{ steps.rollback.outcome }}
+          TICKET: ${{ steps.ticket.outcome }}
+          COMMIT: ${{ steps.commit.outcome }}
+          LAUFBEGINN: ${{ steps.laufbeginn.outputs.zeit }}
         run: |
-          echo "::error::Release-Scorecard rot – Details im Ticket, in RELEASE-SCORECARD.md und im Schritt-Log."
-          exit 1
+          set -Eeuo pipefail
+          URTEIL_ARGS=(--state "$STATE" --frisch-ab "$LAUFBEGINN"
+                       --scorecard-exit "${SCORECARD_EXIT:-}"
+                       --scorecard-rollback-exit "${SCORECARD_ROLLBACK_EXIT:-}"
+                       --heilung "${HEILUNG:-}" --bestaetigung "${BESTAETIGUNG:-}"
+                       --rollback "${ROLLBACK:-}" --ticket "${TICKET:-}"
+                       --commit "${COMMIT:-}")
+          KLASSE="$(python3 scripts/scorecard_lauf_urteil.py "${URTEIL_ARGS[@]}" --klasse)"
+          python3 scripts/scorecard_lauf_urteil.py "${URTEIL_ARGS[@]}" \
+            | tee -a "$GITHUB_STEP_SUMMARY"
+          case "$KLASSE" in
+            bestand-blockiert)
+              # Sichtbar, aber kein Alarm: Der Stand steht im Report, die
+              # Arbeitsliste in BEFUND-AKTE.md, der Besitz beim KI-Autopilot.
+              echo "::warning::Release-Scorecard: Bestand blockiert (kein Werkzeugfehler) – Stand in RELEASE-SCORECARD.md, Arbeitsliste in BEFUND-AKTE.md. Kein Handlungsbedarf für Menschen."
+              ;;
+            *)
+              # Alles andere ist rot – auch ein „gruen“ wäre hier ein
+              # Widerspruch, denn dieser Schritt läuft nur, wenn ein Schritt
+              # rot war. Im Zweifel rot (fail-closed).
+              echo "::error::Release-Scorecard: Werkzeug-/Ablauffehler (Klasse $KLASSE) – Details im Schritt-Log, in RELEASE-SCORECARD.md und im Ticket."
+              exit 1
+              ;;
+          esac
