@@ -51,13 +51,24 @@ jobs:
 
       - name: Python-Abhängigkeiten (hashgesperrt)
         # Reihenfolge wie im Deploy (dort bewährt, Lauf 52139816357 Schritt 5):
-        # erst der schlichte Aufruf, dann der PEP-668-Aufruf. Umgekehrt
-        # scheitert es – ein `--break-system-packages`, das die Umgebung nicht
-        # braucht, verdeckt den echten Lauf.
+        # erst der schlichte Aufruf, dann der PEP-668-Aufruf.
+        # Die Fehlermeldung wird als Annotation veröffentlicht: Ein roter
+        # Schritt ohne Text hat den Deploy zwei Tage lang blind gemacht.
         run: |
+          set -o pipefail
+          pip_lauf() {
+            python3 -m "$@" > /tmp/pip.log 2>&1 && return 0
+            return 1
+          }
           python3 -m pip --version
-          python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null \
-            || python3 -m pip install -q --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+          if python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" > /tmp/pip.log 2>&1; then
+            echo "Installation (schlicht) erfolgreich."
+          elif python3 -m pip install -q --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" > /tmp/pip.log 2>&1; then
+            echo "Installation (PEP 668) erfolgreich."
+          else
+            echo "::error title=Pip-Abhängigkeiten::$(tail -c 800 /tmp/pip.log | tr '\n' ' ')"
+            exit 1
+          fi
 
       - name: Pillow-Lauffähigkeit (der Renderer muss laden, sonst kein Rendern)
         # Das Patchwerk-Wheel bindet `libraqm.so.0` dynamisch – die Bibliothek
