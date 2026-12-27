@@ -2,10 +2,13 @@
 """Scan every changed external skill directory on a pull request (read-only)."""
 from __future__ import annotations
 
+import json
 import os
+import re
 from pathlib import Path
 import subprocess
 import sys
+import tempfile
 
 ROOT = Path('.claude/skills')
 
@@ -55,13 +58,30 @@ def main() -> int:
             failed = True
             continue
         print(f'Scanning {target}', flush=True)
-        result = subprocess.run([
-            'skillspector', 'scan', str(target), '--no-llm',
-            '--fail-on-findings', '--fail-on-incomplete',
-        ], check=False)
-        if result.returncode:
-            print(f'SkillSpector returned {result.returncode}: {target}', file=sys.stderr)
-            failed = True
+        with tempfile.TemporaryDirectory() as tmp:
+            report = Path(tmp) / 'report.json'
+            result = subprocess.run([
+                'skillspector', 'scan', str(target), '--no-llm',
+                '--fail-on-findings', '--fail-on-incomplete',
+                '--format', 'json', '--output', str(report),
+            ], check=False)
+            if report.is_file():
+                data = json.loads(report.read_text())
+                risk = data.get('risk_assessment', {})
+                issues = data.get('issues', [])
+                # Only bounded numeric evidence in GitHub annotations; never
+                # interpolate untrusted skill text into workflow commands.
+                ids = sorted({str(issue.get('id')) for issue in issues
+                              if isinstance(issue, dict) and
+                              re.fullmatch(r'[A-Za-z0-9_-]{1,32}', str(issue.get('id', '')))})
+                score = risk.get('score')
+                if not isinstance(score, int):
+                    raise ValueError('Invalid SkillSpector risk score')
+                print(f'::notice title=SkillSpector::score {score}, '
+                      f'issues {len(issues)}, rules {",".join(ids[:12])}')
+            if result.returncode:
+                print(f'SkillSpector returned {result.returncode}: {target}', file=sys.stderr)
+                failed = True
     return int(failed)
 
 
