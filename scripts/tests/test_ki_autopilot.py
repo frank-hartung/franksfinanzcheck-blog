@@ -412,6 +412,70 @@ class Transportausfall(unittest.TestCase):
         self.assertIn("KI-Transport ohne verwertbare Antwort: 5", text)
         self.assertIn("ausgesetzt", text)
 
+    def test_kanalbericht_zaehlt_keine_urteile_bei_ausfall(self):
+        """Ein Lauf ohne ein einziges Urteil ist als solcher erkennbar."""
+        bericht = ap.kanal_bericht({}, heute=dt.date(2026, 12, 27),
+                                   anbieter=["groq"], aufrufe=5, urteile=0,
+                                   ausfaelle=5, ausgesetzt=True)
+        self.assertEqual(bericht["urteile"], 0)
+        self.assertEqual(bericht["ohne_urteil_tage"], 1)
+        self.assertTrue(bericht["ausgesetzt"])
+        self.assertEqual(bericht["am"], "2026-12-27")
+
+    def test_kanalbericht_zaehlt_urteile(self):
+        bericht = ap.kanal_bericht({"ohne_urteil_tage": 4},
+                                   heute=dt.date(2026, 12, 27),
+                                   anbieter=["groq"], aufrufe=6, urteile=3,
+                                   ausfaelle=1, ausgesetzt=False)
+        self.assertEqual(bericht["ohne_urteil_tage"], 0,
+                         "ein Urteil beweist den Kanal und setzt den Zähler zurück")
+
+    def test_kanalbericht_streak_laeuft_ueber_laeufe(self):
+        eintrag = {}
+        for tag in (24, 25, 26, 27):
+            eintrag = ap.kanal_bericht(eintrag, heute=dt.date(2026, 12, tag),
+                                       anbieter=["groq"], aufrufe=5, urteile=0,
+                                       ausfaelle=5, ausgesetzt=False)
+        self.assertEqual(eintrag["ohne_urteil_tage"], 4)
+
+    def test_trockenlauf_sagt_nichts_ueber_den_kanal(self):
+        bericht = ap.kanal_bericht({"ohne_urteil_tage": 3},
+                                   heute=dt.date(2026, 12, 27),
+                                   anbieter=[], aufrufe=0, urteile=0,
+                                   ausfaelle=0, ausgesetzt=False,
+                                   nur_deterministisch=True)
+        self.assertEqual(bericht["ohne_urteil_tage"], 3,
+                         "ein Trockenlauf darf den Kanal nicht krank machen")
+
+    def test_bericht_nennt_das_ausbleiben_der_urteile(self):
+        """„0 Urteile bei 5 Aufrufen“ gehört in den Text, nicht nur in Zahlen."""
+        bilanz = {"aktiv": True, "ki_anbieter": ["groq"], "offen_vorher": 663,
+                  "geprueft": 30, "erledigt": 0, "korrigiert": 0, "unklar": 0,
+                  "offen": 663, "artikel_geaendert": 0, "ki_aufrufe": 5,
+                  "ki_urteile": 0, "ki_ausfall": 2, "ki_ausgesetzt": False,
+                  "fehler": []}
+        text = ap.bericht(bilanz, apply=False)
+        self.assertIn("kein verwertbares Urteil", text)
+        self.assertIn("verwertbare KI-Urteile: **0**", text)
+
+    def test_scorecard_wache_meldet_den_toten_kanal(self):
+        """Die Scorecard macht daraus einen Werkzeugfehler (Exit 2)."""
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import release_scorecard as rs  # noqa: PLC0415
+
+        with tempfile.TemporaryDirectory() as tmp:
+            pfad = Path(tmp) / "state.json"
+            pfad.write_text(json.dumps({"kanal": {
+                "am": "2026-12-27", "anbieter": ["groq", "cloudflare"],
+                "aufrufe": 5, "urteile": 0, "ausfaelle": 5,
+                "ohne_urteil_tage": 2}}), encoding="utf-8")
+            meldung = rs.kanal_befund(heute=dt.date(2026, 12, 27), pfad=pfad)
+        self.assertTrue(meldung)
+        self.assertIn("groq", meldung)
+        self.assertEqual(rs.exit_code({"tool_fehler": {"F4-fachbefund-kanal": meldung},
+                                       "artikel": {}}, []),
+                         rs.EXIT_WERKZEUGFEHLER)
+
     def test_sperre_und_grenze_stehen_in_der_ssot(self):
         """Zwei Zahlen mit Folgen gehören in die SSOT, nicht in den Code."""
         einst = bm.f4_einstellungen()

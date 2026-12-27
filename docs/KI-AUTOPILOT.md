@@ -127,6 +127,18 @@ vorsichtigeren Modus. Den Autopiloten schaltet nie ein Fehler ein.
   nicht, wird das verbucht (`ki_fehler`) und kurz gesperrt – es zählt nie auf
   `versuche`. Liefert er mehrfach in Folge nichts, stellt der Lauf die KI-Stufe
   ein (`transport_ausfall_grenze`), statt das Budget zu verbrennen.
+- **Kanalbericht und Kanalwache (Entscheidung 27.12.2026):**
+  Jeder schreibende Lauf legt `kanal` in `data/f4_autopilot_state.json` ab –
+  `aufrufe`, `urteile`, `ausfaelle`, `ausgesetzt`, `ohne_urteil_tage`. Die
+  Release-Scorecard liest ihn (`release_scorecard.kanal_befund()`) und macht
+  daraus im **Bestandsmodus** einen Werkzeugfehler (Exit 2), wenn zwei Läufe
+  in Folge **kein einziges verwertbares Urteil** zustande kam oder der
+  Kanalbericht älter als zwei Tage ist. Grund: Vom 26.11. bis 26.12.2026 lief
+  der Autopilot jeden Tag, rief bis zu 30-mal und erhielt null Urteile – im
+  Siegel sah das aus wie „Bestand offen“. Ein toter Kanal ist eine Zugangs-
+  und Quotenfrage, kein Inhaltsbefund, und muss als solche sichtbar sein.
+  Der Deploy-Modus (`--kandidaten`) prüft die Wache bewusst **nicht**: ein
+  stehender Abbau darf die Auslieferung neuer Artikel nicht anhalten.
 - Gesperrte Live-Artikel: `scripts/hochrisiko_rueckhalt.py` (Deploy-Schritt
   „YMYL-Bestand“).
 - Tickets: `alert_router.route(..., menschen_tickets=False)`, plus die

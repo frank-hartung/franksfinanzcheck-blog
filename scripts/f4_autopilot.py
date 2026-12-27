@@ -891,6 +891,10 @@ def befund_bearbeiten(befund: dict, roh: str, *, geschuetzt: bool,
         # Kein Urteil ist ein TRANSPORT-Befund, kein Fachbefund: eigener
         # Ausgang, damit der Lauf ihn zählen, verbuchen und melden kann.
         return "ki-ausfall", f"kein KI-Urteil ({herkunft})", roh
+    # Ein *verwertbares* Urteil – der einzige Beweis, dass der Kanal lebt.
+    # Ohne diesen Zähler ließe sich „der Transport antwortet“ nicht von
+    # „der Transport antwortet nicht“ unterscheiden (Kanalwache, 27.12.2026).
+    zaehler["ki_urteil"] = int(zaehler.get("ki_urteil") or 0) + 1
     quelle = f"KI-Autopilot ({daten.get('anbieter')})"
     if daten["urteil"] == "erledigt":
         ok, warum = erledigt_plausibel(befund, roh)
@@ -954,6 +958,47 @@ def _alte_entscheidungen(aliases: dict) -> dict:
         elif isinstance(wert, dict):
             out[schluessel] = wert
     return out
+
+
+def kanal_bericht(alt: dict, *, heute: dt.date, anbieter, aufrufe: int,
+                  urteile: int, ausfaelle: int, ausgesetzt: bool,
+                  nur_deterministisch: bool = False) -> dict:
+    """Kanalbericht eines Laufs – die Spur, die „läuft“ von „liefert“ trennt.
+
+    WARUM (Betreiber-Entscheidung 27.12.2026)
+    Vom 26.11. bis 26.12.2026 hat der Autopilot jeden Tag bis zu 30-mal den
+    Transportweg gerufen und **kein einziges** verwertbares Urteil erhalten.
+    Aus dem Zustand war das nicht zu lesen: kein Zähler, keine Spur, nur
+    „offen“. Ein Monat Maschinenausfall sah aus wie ein Monat ruhiger Arbeit.
+
+    Der Bericht ist die kleinste Spur, die das unmöglich macht:
+      · `urteile` – vom Transport verwertbar beantwortete Befunde (Beweis,
+        dass der Kanal lebt),
+      · `ausfaelle` / `ausgesetzt` – wie oft und ob die Stufe abgeschaltet
+        wurde,
+      · `ohne_urteil_tage` – Läufe in Folge ohne ein einziges Urteil. Der
+        Zähler steht bewusst **hier** und nicht im Ledger: er beschreibt die
+        Maschine, nicht einen Befund.
+
+    `nur_deterministisch` friert den Zähler ein: ein Trockenlauf beweist
+    nichts über den Kanal, er darf ihn weder gesunden noch krank machen.
+    """
+    vortage = int((alt or {}).get("ohne_urteil_tage") or 0)
+    if int(urteile) > 0:
+        ohne_urteil = 0
+    elif nur_deterministisch:
+        ohne_urteil = vortage
+    else:
+        ohne_urteil = vortage + 1
+    return {
+        "am": heute.isoformat(),
+        "anbieter": list(anbieter or []),
+        "aufrufe": int(aufrufe),
+        "urteile": int(urteile),
+        "ausfaelle": int(ausfaelle),
+        "ausgesetzt": bool(ausgesetzt),
+        "ohne_urteil_tage": ohne_urteil,
+    }
 
 
 def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = None,
@@ -1089,6 +1134,7 @@ def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = 
                         "slug": slug, "fassung": neue_fassung, "versuche": versuche,
                         "zuletzt": heute.isoformat(), "grund": begruendung[:300]}
     bilanz["ki_aufrufe"] = zaehler["ki"]
+    bilanz["ki_urteile"] = int(zaehler.get("ki_urteil") or 0)
     bilanz["ki_ausgesetzt"] = (zaehler["ki_fehler_folge"]
                                >= int(einstellungen.get("transport_ausfall_grenze") or 5))
     if apply:
@@ -1102,6 +1148,21 @@ def lauf(*, apply: bool, max_befunde: int | None = None, nur_slug: str | None = 
                                                            "artikel_geaendert")},
                                  "offen_nachher": len(noch_offen)}
         bilanz["offen_nachher"] = len(noch_offen)
+        # ---------------- Kanalbericht (Betreiber-Entscheidung 27.12.2026) ----
+        # Ein Transport, der läuft und trotzdem kein einziges verwertbares
+        # Urteil liefert, ist ein WERKZEUGFEHLER – kein Inhaltsbefund. Bis
+        # hierher war das aus dem Siegel nicht zu lesen: 30 Aufrufe, 0 Urteile,
+        # 0 Änderungen sahen genauso aus wie „Bestand offen“, einen Monat lang.
+        # Der Autopilot führt deshalb einen eigenen Kanalbericht; die
+        # Release-Scorecard macht daraus Exit 2 (`F4-fachbefund-kanal`).
+        # Der Zähler `ohne_urteil_tage` läuft über Läufe hinweg weiter, damit
+        # ein einzelner Ausfalltag keinen Alarm auslöst, ein Ausfall aber auch
+        # nicht stillschweigend zum Normalzustand wird.
+        state["kanal"] = kanal_bericht(
+            state.get("kanal") or {}, heute=heute, anbieter=anbieter,
+            aufrufe=bilanz["ki_aufrufe"], urteile=bilanz["ki_urteile"],
+            ausfaelle=bilanz["ki_ausfall"], ausgesetzt=bilanz["ki_ausgesetzt"],
+            nur_deterministisch=nur_deterministisch)
         state["schema"] = 1
         state_schreiben(state)
     return bilanz
@@ -1116,7 +1177,8 @@ def bericht(bilanz: dict, apply: bool) -> str:
         f"- Modus: {'schreibend' if apply else 'Trockenlauf'} · KI-Anbieter: "
         f"{', '.join(bilanz['ki_anbieter']) or 'keiner (nur deterministisch)'}",
         f"- offen vorher: **{bilanz['offen_vorher']}** · geprüft: {bilanz['geprueft']} "
-        f"· KI-Aufrufe: {bilanz.get('ki_aufrufe', 0)}",
+        f"· KI-Aufrufe: {bilanz.get('ki_aufrufe', 0)} "
+        f"· verwertbare KI-Urteile: **{bilanz.get('ki_urteile', 0)}**",
         f"- erledigt: **{bilanz['erledigt']}** · korrigiert: **{bilanz['korrigiert']}** "
         f"· unklar (Wiedervorlage): {bilanz['unklar']} · offen: {bilanz['offen']}",
         f"- Artikel geändert: {bilanz['artikel_geaendert']}",
@@ -1147,7 +1209,18 @@ def bericht(bilanz: dict, apply: bool) -> str:
                       "Bis dahin ruht der Abbau; Entscheider im Ledger bleibt der "
                       "KI-Autopilot._")
     else:
-        zeilen.append("_Kein menschlicher Handlungsbedarf. Entscheider im Ledger: KI-Autopilot._")
+        if bilanz.get("ki_aufrufe") and not bilanz.get("ki_urteile"):
+            # Noch nicht ausgesetzt, aber schon ohne jeden Beleg: der Kanal
+            # hat gerufen und nichts zurückgebracht. Das ist eine Maschinen-,
+            # keine Inhaltsaussage – und gehört deshalb in den Bericht.
+            zeilen.append(f"_Der KI-Kanal hat in diesem Lauf **kein verwertbares "
+                          f"Urteil** geliefert ({bilanz['ki_aufrufe']} Aufruf(e)) – "
+                          "der Abbau lief allein über das Regelwerk. Bleibt das "
+                          "über Tage so, meldet die Release-Scorecard einen "
+                          "Werkzeugfehler (Exit 2), keinen Inhaltsbefund._")
+        else:
+            zeilen.append("_Kein menschlicher Handlungsbedarf. Entscheider im "
+                          "Ledger: KI-Autopilot._")
     return "\n".join(zeilen)
 
 
@@ -1325,12 +1398,29 @@ def selftest() -> int:
         "2026-01-01-alter-backlogartikel",
         "2026-06-01-zweiter-backlogartikel",
     ], f"R7: Fokus-Kerne zuerst, dann älteste zuerst ({folge_r7})")
+    # Kanalbericht (27.12.2026): „läuft“ und „liefert“ sind zwei Dinge.
+    # Ein Lauf ohne ein einziges verwertbares Urteil MUSS das im Zustand
+    # zeigen – sonst ist ein Monat Ausfall von einem Monat Ruhe nicht zu
+    # unterscheiden (genau das war der Befund vom 27.12.2026).
+    k1 = kanal_bericht({}, heute=dt.date(2026, 12, 27), anbieter=["groq"],
+                       aufrufe=5, urteile=0, ausfaelle=5, ausgesetzt=True)
+    soll(k1["urteile"] == 0 and k1["ohne_urteil_tage"] == 1,
+         f"Kanalbericht: Ausfall zählt als Tag ohne Urteil ({k1})")
+    k2 = kanal_bericht(k1, heute=dt.date(2026, 12, 28), anbieter=["groq"],
+                       aufrufe=3, urteile=2, ausfaelle=1, ausgesetzt=False)
+    soll(k2["ohne_urteil_tage"] == 0,
+         "Kanalbericht: ein Urteil setzt den Ausfallzähler zurück")
+    k3 = kanal_bericht(k1, heute=dt.date(2026, 12, 28), anbieter=[],
+                       aufrufe=0, urteile=0, ausfaelle=0, ausgesetzt=False,
+                       nur_deterministisch=True)
+    soll(k3["ohne_urteil_tage"] == k1["ohne_urteil_tage"],
+         "Kanalbericht: ein Trockenlauf macht den Kanal nicht krank")
     if fehler:
         for f in fehler:
             print(f"✗ {f}")
         return 1
     print("✅ F4-Autopilot-Selbsttest grün (Regeln 1–6, Korrektur-Schranken, "
-          "Attrappen-Lauf, Fokus-Reihenfolge, Transportausfall).")
+          "Attrappen-Lauf, Fokus-Reihenfolge, Transportausfall, Kanalbericht).")
     return 0
 
 
