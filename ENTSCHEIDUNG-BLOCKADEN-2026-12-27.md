@@ -66,39 +66,61 @@ sie abzuschalten würde aber heute grüne Läufe rot machen, ohne dass der
 Installationsfehler selbst sichtbar wird. Das ist eine separate, bewusst
 großzügigere Änderung und gehört in einen eigenen Auftrag.
 
-**Damit geschlossen:** #1730 (Qualitätsprüfung rot), #1740 (Affiliate-Wachen:
-Werkzeugfehler), #1741 (Affiliate-Integritäts-Wache), #1744
-(Sprach-Qualitäts-Pipeline), #1737 (Produktions-Wache Content-Engine) —
-alle fünf tragen im Issue-Runbook `alert-runbook: installation`, also genau
-diese Klasse.
+**Was damit geschlossen ist.** #1740 (Affiliate-Wachen: Werkzeugfehler),
+#1741 (Affiliate-Integritäts-Wache), #1744 (Sprach-Qualitäts-Pipeline),
+#1737 (Produktions-Wache Content-Engine) — alle tragen im Issue-Runbook
+`alert-runbook: installation`, also genau diese Klasse.
+
+**#1730 (Qualitätsprüfung rot) ist *nötig*, aber nicht *bewiesen*.** Ein
+echter CI-Lauf auf diesem Stand (52139788139) blieb rot — jedoch aus einem
+Grund, der erst später gefunden wurde: `libraqm` (§3). Der Lauf scheiterte also
+an einer zweiten, unabhängigen Ursache, bevor die erste hätte geprüft werden
+können. Die PEP-668-Heilung ist damit **notwendig und plausibel, aber noch
+nicht nachgewiesen**; der Nachweis folgt mit dem nächsten Lauf, in dem
+`libraqm0` deklariert ist. Das hier steht bewusst so, damit niemand
+„geschlossen“ liest, wo „wahrscheinlich behoben“ gemeint ist.
 
 ---
 
-## 3. W2 — die eingefrorene Auslieferung (#1733)
+## 3. W2 — die eingefrorene Auslieferung (#1733) — **behoben**
 
-**Befund.** Der `deploy`-Job bricht beim Schritt
+**Befund.** Der `deploy`-Job brach beim Schritt
 „Cover-Herkunft – Selbsttest (Wache muss lauffähig sein)“ ab (Lauf 52132983078,
-Schritt 36 = failure). Seitdem ist der Live-Stand eingefroren.
+Schritt 36 = failure). Seitdem war der Live-Stand eingefroren.
 
-**Was belegt ist.** Der Installations-Schritt im selben Job war **grün**
-(Schritt 5). Die Ursache aus §2 greift hier also *nicht*. Der Selbsttest scheitert
-aus einem anderen Grund.
+**Ursache — gefunden und behoben am 27.12.2026 (Commit `a51429f`, #1754).**
+Das Patchwerk-Wheel `pillow-13.0.1` bindet `libraqm.so.0` **dynamisch**; es wurde
+auf einem Rechner *mit* `libraqm-dev` gebaut. Die PyPI-Wheels bringen RaQM
+gebündelt mit, dieses nicht. Auf dem Runner fehlte das Systempaket — und damit
+starb **jeder** Pillow-Import, aber erst beim ersten Verbraucher, also rund
+zwanzig Minuten später im Cover-Schritt, als Exit 1. Exit 1 liest sich wie
+„Inhaltsbefund“, obwohl das Werkzeug nie gelaufen war.
 
-**Was nicht belegt ist — und warum.** Der Grund steht im Schritt-Log dieses
-Laufs. Die Log-Ablage von GitHub Actions ist aus dieser Arbeitsumgebung nicht
-erreichbar; der Lauf wurde deshalb **nicht** blind „geheilt“. Eine Vermutung
-(angefangen bei der Pillow-Härtung aus #1749) wäre genau die Art von
-Flickenteppich, die dieses Repo ausdrücklich verbietet.
+Genau das ist die Klasse, die §1 als **W1 Werkzeug** beschreibt: Sie blockierte
+die Auslieferung, obwohl sie kein Inhalt war.
 
-**Lokal geprüft.** `scripts/ki_cover_herkunft.py --selftest` läuft auf dem
-liegenden Stand **grün** (mit Pillow 13.0.0, Python 3.11, mit und ohne
-`CI=true`/`GITHUB_ACTIONS=true`). Der Fehler ist also umgebungsabhängig.
+**Warum das lokal unsichtbar blieb.** Lokal lief Pillow 13.0.0 von PyPI — mit
+gebündeltem RaQM. Der Selbsttest war grün, mit und ohne `CI=true`, auch mit dem
+`ImageMath` der 13.0.1-Basis. Der Fehler war ausschließlich in der Laufzeit-
+Umgebung des Wheels. Das ist der Grund, warum hier **nicht** geraten wurde:
+Ohne den Runner-Log war jede Erklärung eine Vermutung.
 
-**Dauerhafte Entscheidung.** Der Schritt darf die Auslieferung anhalten —
-das ist gewollt (C38). Der Schließpfad ist **ein** Schritt: das Log lesen und den
-genannten Grund beheben. Ein zweiter Deploy-Lauf trifft dasselbe Urteil und ist
-verschwendet. Bis der Grund vorliegt, bleibt #1733 offen; er ist der *eine*
-echte Auslieferungsblocker.
+**Heilung (drei Teile, alle im Repo).**
+
+1. `libraqm0` wird in `deploy.yml` und `link-check.yml` deklariert —
+   **deklariert statt geduldet**.
+2. Ein eigener Schritt „Pillow-Lauffähigkeit (Wache muss lauffähig sein,
+   fail-closed)“ prüft das **vor** jeder Kette und meldet Exit 2 (Werkzeug)
+   statt Exit 1 (Inhalt). Der Grund steht damit in Sekunden statt in
+   zwanzig Minuten.
+3. `scripts/pillow_lauffaehigkeit.py` ist eine Wache mit eigenem Selbsttest
+   (`scripts/tests/test_cover_herkunft_werkzeug.py`).
+
+**Dauerhafte Entscheidung.** Der Cover-Herkunft-Selbsttest darf die Auslieferung
+weiterhin anhalten — das ist gewollt (C38). Was sich dauerhaft ändert: Ein
+Werkzeugfehler wird **vor** der Kette benannt und trägt Exit 2. Ein zweiter
+Deploy-Lauf trifft dasselbe Urteil und ist verschwendet; der Schließpfad ist
+der benannte Grund, nicht der Wiederholungslauf.
 
 ---
 
@@ -122,7 +144,8 @@ Jedes Ticket trägt ein Runbook. Das Runbook sagt, welche Klasse es ist:
 | #1737 | Produktions-Wache (Content-Engine) | `installation` | **geschlossen** — W1, §2 |
 | #1730 | Qualitätsprüfung | — | **geschlossen** — W1, §2 |
 | #1740 | Affiliate-Wachen Werkzeugfehler | — | **geschlossen** — W1, §2 |
-| #1729 | Deploy auf GitHub Pages | `selbsttest` | **offen** — W2, §3 (dieselbe Kette wie #1733) |
+| #1729 | Deploy auf GitHub Pages | `selbsttest` | **geschlossen** — W2, §3: `libraqm0` deklariert, Lauffähigkeitswache vorgeschaltet (`a51429f`) |
+| #1733 | Bot-Watchdog: Auslieferung eingefroren | — | **geschlossen** — W2, §3: gleiche Ursache, gleiche Heilung |
 | #1519 | Sicherheits-Wache | `sicherheit-abhaengigkeiten` | **offen** — eigene Kette, nicht W1; braucht den Advisory-Beleg |
 | #1698 | Content-Engine v2 | `engine-schlussklassifikation` | **offen** — Klassifikation steht im Lauf, nicht in dieser Datei |
 | #1389 | Blog-Gesundheits-Check | `health-kadenz` | **offen** — Kadenz, kein Befund |
