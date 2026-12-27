@@ -51,6 +51,8 @@ jobs:
     # deutlich länger als mit dem PyPI-Wheel. Das ist kein Hänger, sondern
     # Rechenzeit; ein zu kleines Limit macht daraus einen Abbruch.
     timeout-minutes: 180
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
 
     steps:
       - name: Repository auschecken
@@ -78,6 +80,9 @@ jobs:
             echo "::error title=Pip-Abhängigkeiten::$(tail -c 800 /tmp/pip.log | tr '\n' ' ')"
             exit 1
           fi
+        run: |
+          python3 -m pip install -q --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null \
+            || python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       - name: Pillow-Lauffähigkeit (der Renderer muss laden, sonst kein Rendern)
         # Das Patchwerk-Wheel bindet `libraqm.so.0` dynamisch – die Bibliothek
