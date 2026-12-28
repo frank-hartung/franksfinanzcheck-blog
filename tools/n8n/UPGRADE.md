@@ -6,11 +6,13 @@
 > Der Tag in `docker-compose.yml` ist **keine** laufende Aktualisierung.
 > Dieses Repo hat keinen Zugriff auf den Host und führt keine
 > Datenbankmigration aus. Erst der Ablauf in Abschnitt 4 macht aus dem
-> Quellstand eine laufende Installation der Version 3.7.4; der
-> Abnahme-Check dazu ist ein Befehl auf dem Host
-> (`bash tools/n8n/abschalten.sh --abnahme`, Schritt 6, Exit 0/1) und wird
-> vom Operator ausgeführt — das Repo behauptet eine nicht erfolgte
-> Abnahme nicht als erfolgt.
+> Quellstand eine laufende Installation der Version 3.7.4; die Abnahme ist
+> dabei kein Freitext: Der Befehl auf dem Host
+> (`bash tools/n8n/abschalten.sh --abnahme`, Schritt 6, Exit 0/1) schreibt
+> eine JSON-Evidenz ohne Secrets nach `data/n8n_abnahmen/`, die
+> mitcommittet wird. Die Schutz-Wache verlangt je gepinntem Stand eine
+> gültige Bestanden-Evidenz und ist ohne sie rot — ohne Evidenz gilt die
+> Abnahme als nicht erfolgt, und das Repo behauptet sie nicht als erfolgt.
 > `n8n_data` enthält Zugangsdaten: Backups nie ins Repo, nie in
 > GitHub-Artefakte laden.
 
@@ -90,14 +92,24 @@ lokale `.env` inkl. `N8N_WEBHOOK_TOKEN`).
    Stand entspricht, der Whisper-Healthcheck `healthy` meldet und keine
    öffentlichen Ports lauschen; aktive Workflows werden gemeldet und sind
    vor der Abnahme zu bestätigen. Bei Exit 1: Befunde beheben, Check
-   wiederholen. Danach manuell ergänzen, was kein Skript ohne
-   Test-Endpunkt auslösen kann: Einen Test-Webhook **mit**
-   Header-Authentifizierung auslösen (Erfolg) und denselben Aufruf **ohne**
-   Secret wiederholen (muss abgewiesen werden). Einen deaktivierten
-   Workflow sichten; keine produktiven Workflows aktivieren.
+   wiederholen. Den Webhook-Nachweis automatisiert dieselbe Ausführung,
+   wenn `ABNAHME_WEBHOOK_URL` auf einen Test-Endpunkt ohne
+   Produktivwirkung zeigt (z. B. n8n-Test-Webhook eines harmlosen
+   Test-Workflows): Ohne Secret muss die Auth mit 401/403 abweisen, mit
+   dem Secret aus der lokalen `.env` muss der Aufruf durchgelassen werden
+   — das Token landet nie in der Evidenz. Ohne gesetzte URL bleibt der
+   Nachweis manuell: Test-Webhook **mit** Header-Authentifizierung
+   auslösen (Erfolg) und denselben Aufruf **ohne** Secret wiederholen
+   (muss abgewiesen werden). Einen deaktivierten Workflow sichten; keine
+   produktiven Workflows aktivieren.
    (`--pruefen` bleibt der reine Zustandsbericht ohne Bewertung.)
-7. **Abnahme.** Abschnitt 6 ausfüllen, außerhalb des Repos ablegen.
-   Erst danach gilt die Zielversion als eingeführt.
+7. **Abnahme.** Die vom Skript geschriebene JSON-Evidenz
+   (`data/n8n_abnahmen/n8n-<version>-<zeitstempel>.json`, ohne Secrets)
+   committen — sie ist der Abnahmenachweis für die Schutz-Wache und
+   ersetzt das handschriftliche Protokoll als Nachweis (Abschnitt 6 bleibt
+   die Ablage für Host-/Backup-Details außerhalb des Repos). Erst wenn die
+   Schutz-Wache eine gültige Bestanden-Evidenz zum Ziel-Pin sieht, gilt
+   die Zielversion als eingeführt.
 
 ## 5. Rollback
 
@@ -128,6 +140,7 @@ Pfadangaben, keine Secrets):
 | Laufendes Image == `n8nio/n8n:3.7.4` (Schritt 5) | ☐ ja |
 | Ports nur auf `127.0.0.1` (Schritt 6) | ☐ ja |
 | `--abnahme`-Check mit Exit 0 bestanden (Schritt 6) | ☐ ja |
+| Evidenz-JSON nach `data/n8n_abnahmen/` geschrieben und committet | ☐ ja |
 | Test-Webhook mit Secret ausgelöst, ohne Secret abgewiesen | ☐ ja |
 | Keine produktiven Workflows blind aktiviert | ☐ ja |
 | **Ergebnis** | ☐ Abnahme &nbsp;&nbsp; ☐ Rollback (Abschnitt 5) |
@@ -152,9 +165,14 @@ falsch wurde. Vier Regeln verhindern das dauerhaft:
    aktualisieren — der rote Lauf erinnert sonst daran.
 4. **Ausführbare statt behaupteter Abnahme.** Schritt 6 ist ein
    Ein-Kommando-Check (`abschalten.sh --abnahme`, Exit 0/1), kein
-   Freitext-Versprechen. Historische Dokumente, die einen alten
-   n8n-Stand nennen, müssen ihn als abgelöst kennzeichnen und hierher
-   verweisen — auch das prüft die Schutz-Wache.
+   Freitext-Versprechen. Der Check schreibt eine JSON-Evidenz ohne
+   Secrets; die Schutz-Wache verlangt je Pin eine gültige
+   Bestanden-Evidenz in `data/n8n_abnahmen/` und meldet fehlende oder
+   veraltete Evidenz als Befund — ein Pin-Wechsel macht alte Evidenz
+   automatisch ungültig, statt sie still weiterlaufen zu lassen.
+   Historische Dokumente, die einen alten n8n-Stand nennen, müssen ihn
+   als abgelöst kennzeichnen und hierher verweisen — auch das prüft die
+   Schutz-Wache.
 
 Frühere Sprünge (2.43.5 → 2.44.3, Oktober 2026) sind in der Git-Historie
 nachvollziehbar und werden hier bewusst nicht fortgeschrieben.
