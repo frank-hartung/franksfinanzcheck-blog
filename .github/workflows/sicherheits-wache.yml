@@ -505,8 +505,13 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
           exit "$code"
 
-      - name: Vertragstests der Härtung
-        run: python3 -m unittest scripts.tests.test_pillow_sicherheit -v
+      - name: Vertragstests der Härtung und der Werkbank
+        # `test_pillow_werkbank` (#1794, 28.12.2026): Der Pin ist ein
+        # linux_x86_64-Artefakt. Diese Tests halten fest, dass genau EINE
+        # Werkbank die Referenz ist, dass Abweichungen gemessen und benannt
+        # werden und dass Belege außerhalb der Referenz verweigert werden –
+        # sonst entstehen Belege über den Rechner statt über den Bestand.
+        run: python3 -m unittest scripts.tests.test_pillow_sicherheit scripts.tests.test_pillow_werkbank -v
 
   live:
     name: Live-Messung (täglich und auf Zuruf)

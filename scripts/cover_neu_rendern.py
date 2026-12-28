@@ -284,6 +284,15 @@ def main(argv=None) -> int:
         print("Ohne --ja wird nicht geschrieben (Rendern ändert Bilddateien).")
         return 0
 
+    # WERKBANK-RIEGEL (#1794, 28.12.2026): Dieses Werkzeug schreibt
+    # Bestands-Bytes und zieht Belege nach. Auf einer anderen Werkbank wären
+    # die neuen Cover korrekt gerendert und trotzdem falsch – sie zeigten die
+    # FreeType/den Encoder des Rechners, nicht den der Referenz.
+    import pillow_werkbank as werkbank  # noqa: PLC0415 – Pfad steht oben
+    riegel = werkbank.verlangen("Cover neu rendern")
+    if riegel:
+        return riegel
+
     # Portion begrenzen (--max): lieber mehrere Läufe als ein Abbruch.
     erledigt: list[str] = []
     alle_offen = list(posts) + list(pillars)   # Stand VOR der Portionierung

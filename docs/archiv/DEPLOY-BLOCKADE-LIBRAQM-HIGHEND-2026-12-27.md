@@ -418,3 +418,55 @@ misst und nicht die Vertragsbehauptung wiederholt.
 (`pillow_haertung.py` bleibt als P4-Messwerkzeug), `pillow_wache.py
 --selftest` und der Job „Pillow-Härtung" müssen danach grün sein. Kein
 Dismissal, keine stille Hash-Änderung.
+
+## 14. Der Pin war eine Werkbank – und Werkbänke werden deklariert (#1794, 28.12.2026)
+
+**Der offene Rest aus #1749.** Der Rückbau hat `installiere()` entfernt und
+`haertung_aktiv: false` gesetzt. Damit war die ImageMath-Falle auf dem
+gepinnten Wheel geschlossen – und auf jeder anderen Maschine offen, ohne dass
+es irgendwo stand. Die Reproduktionswache wurde auf einem Entwicklerrechner
+weiterhin rot, obwohl der Bestand in Ordnung war. Der Pin ist ein
+`linux_x86_64`-Wheel: **eine Werkbank, nicht eine Version.**
+
+**Warum kein zweiter Pin.** Nachgemessen am 28.12.2026 über die PyPI-API:
+`pillow` steht bei **13.0.0**; ein `13.0.1` gibt es dort nicht, weil der Fix
+dieses Repos in einem eigenen Release-Asset steckt
+(`pillow-13.0.1-cp312-cp312-linux_x86_64.whl`, SHA-256 `1b5096c9…`). Ein
+macOS-/Windows-Bau daraus wäre eine **zweite** Werkbank: anderer FreeType,
+anderer Encoder, andere Bytes. Eine Attestierung von dort wäre eine
+Falschaussage mit gutem Gewissen – genau die Fehlspur aus §8/§11.
+
+**Die Entscheidung.** Genau eine Referenz, deklariert statt angenommen:
+
+```json
+"werkbank": {"referenz": {"sys_platform": "linux", "machine": "x86_64",
+                          "python": "3.12", "pillow": "13.0.1",
+                          "wheel_sha256": "1b5096c9…"}}
+```
+
+`scripts/pillow_werkbank.py` misst, vergleicht und **benennt jede Abweichung
+mit Ist und Soll** (`--pruefen`, `--json`, `--selftest`: 7 Fälle). Fehlt die
+Deklaration, ist kein Rechner Referenz – fail-closed, nicht fail-open.
+
+**Der Riegel steht an den Schreibstellen, nicht an der Wache.** `--heilen`,
+`--attestieren`, `--markieren` und `cover_neu_rendern.py` enden außerhalb der
+Referenz mit Exit 2; die interne Belegpflege in `generate_covers.py` wird
+übersprungen; der P6-Befund der Wache nennt die Werkbank. Ein bewusster
+Einzelfall bleibt möglich (`FF_WERKBANK_ABWEICHEND=1`) – als Warnung, nie
+still. `--trocken` ist überall erlaubt: Messen schreibt nichts.
+
+**Was nicht heilbar ist, wird benannt.** Es gibt für macOS/Windows derzeit
+keine installierbare Pillow-Fassung mit dem Fix. Deshalb gibt es **kein**
+lokales Pin-Manifest: `data/abhaengigkeits_schutz_vertrag.json` erzwingt
+`pillow >= 13.0.1` in jedem Manifest, und die Abhängigkeits-Wache (A9) hat ein
+entsprechendes Entwickler-Manifest am 28.12. sofort abgelehnt – der Riegel
+existierte also schon, bevor er gebraucht wurde. Lokale Bildarbeit bleibt
+ermöglicht (Test, Vorschau) und ist ausdrücklich **keine** Attestierung.
+
+**Beweisführung.** `scripts/tests/test_pillow_werkbank.py` (11 Fälle) fährt in
+der Wache mit: Referenz-Deklaration, gemessene Abweichung, fremde Plattform,
+fehlende Deklaration, Riegel an beiden CLI-Pfaden, Übersteuerung, Trockenlauf,
+Werkbank im Befundtext, grüner Selbsttest. Der Arbeitsplatz selbst bleibt
+ehrlich: lokal meldet `--pruefen` weiter Exit 2 („Python: hier 3.11, Referenz
+3.12; Pillow: hier 13.0.0, Referenz 13.0.1") – das ist der Beweis, dass hier
+gemessen und nicht geglaubt wird.

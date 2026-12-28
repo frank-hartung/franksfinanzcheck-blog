@@ -47,6 +47,7 @@ from __future__ import annotations
 
 import argparse
 import io
+import platform
 import re
 import sys
 from pathlib import Path
@@ -121,7 +122,12 @@ def pruefe() -> tuple[list[str], list[str], str]:
     try:
         import PIL  # noqa: PLC0415
         fassung = getattr(PIL, "__version__", "?")
-        kennung = f"Pillow {fassung}"
+        # Die Plattform gehört in die Kennung (#1794): „Pillow 13.0.0" allein
+        # klingt wie eine Fassungsfrage – erst „darwin/arm64" macht daraus die
+        # Antwort auf „ist das hier die Werkbank, die den Bestand erzeugt?".
+        kennung = (f"Pillow {fassung} · {sys.platform}/"
+                   f"{(platform.machine() or '?').lower()} · "
+                   f"Python {sys.version_info.major}.{sys.version_info.minor}")
     except Exception:  # pragma: no cover – Fassung ist Beiwerk, nicht Pflicht
         fassung = "?"
 

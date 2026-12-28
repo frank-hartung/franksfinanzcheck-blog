@@ -762,6 +762,16 @@ def main(argv=None) -> int:
         except Exception as exc:  # noqa: BLE001 – Diagnose statt Traceback-Chaos
             return _werkzeugabbruch(exc)
     try:
+        # WERKBANK-RIEGEL (#1794, 28.12.2026): Ein Beleg ist eine Aussage über
+        # den BESTAND. Auf einer anderen Plattform oder Pillow-Fassung ist er
+        # eine Aussage über den Rechner – und damit eine Falschaussage mit
+        # gutem Gewissen (genau die Fehlspur aus §8/§11 der Lieferakte).
+        # `--trocken` bleibt überall erlaubt: Es schreibt nichts.
+        if not args.trocken and (args.heilen or args.attestieren or args.markieren):
+            import pillow_werkbank as werkbank  # noqa: PLC0415 – Pfad steht oben
+            riegel = werkbank.verlangen("Cover-Belege schreiben (heilen/markieren)")
+            if riegel:
+                return riegel
         if args.heilen:
             # Heilung VOR der Wache, nie statt ihr: `--pruefen` bleibt die
             # harte Instanz und meldet jedes Cover, das die Heilung bewusst
