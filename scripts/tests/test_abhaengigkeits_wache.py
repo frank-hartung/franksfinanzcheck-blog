@@ -819,6 +819,51 @@ class WorkflowVertragTest(unittest.TestCase):
         # Der Installationsschritt darf nicht am Audit-Bedarf allein hängen.
         self.assertIn("steps.audit_bedarf.outputs.nachweise == 'ja'", text)
 
+    def test_jede_anforderung_ist_gueltig(self) -> None:
+        """`requirements-ci.txt` muss von pip ANGENOMMEN werden – Zeile für Zeile.
+
+        ANLASS (27.12.2026): #1726 schrieb den Patchwerk-Pin als
+        `pillow==13.0.1 @ https://…/pillow-13.0.1-…whl`. Das ist KEINE gültige
+        PEP-508-Anforderung: pip bricht die ganze Datei mit „Invalid
+        requirement" ab, bevor es eine einzige Datei lädt. Ergebnis: zwölf
+        Workflows rot, alle am selben Schritt, auf `main` wie in jedem PR –
+        und weil der Schritt „Abhängigkeiten installieren" heißt, sah es nach
+        Netzproblem aus. Die gültige Form ist `pillow @ https://…`.
+
+        Der Test prüft beides: die Fehlerklasse strukturell (kein
+        `name==version @ url`) und – wenn `packaging` da ist – jede Zeile
+        gegen den echten Parser. Er läuft offline und ohne pip.
+        """
+        import re as _re
+
+        text = (ROOT / "requirements-ci.txt").read_text(encoding="utf-8")
+        # Fortsetzungen zusammenführen, --hash-Blöcke und Kommentare entfernen.
+        zeilen = []
+        for roh in text.replace("\\\n", " ").splitlines():
+            zeile = _re.sub(r"--hash=\S+", " ", roh).split(" #", 1)[0].strip()
+            if zeile and not zeile.startswith("#") and not zeile.startswith("-"):
+                zeilen.append(zeile)
+        self.assertTrue(zeilen, "requirements-ci.txt ist leer")
+        for zeile in zeilen:
+            self.assertNotRegex(
+                zeile,
+                r"^[A-Za-z0-9][A-Za-z0-9._-]*\s*==\s*[^\s;]+\s*@\s*\S",
+                "Ungültige Anforderung (pip bricht die Datei ab): " + zeile)
+        try:  # echte Gegenprobe, wenn der Parser verfügbar ist
+            from packaging.requirements import Requirement
+        except Exception:  # pragma: no cover – CI hat packaging über pip
+            try:
+                from pip._vendor.packaging.requirements import Requirement
+            except Exception:
+                Requirement = None
+        if Requirement is not None:
+            for zeile in zeilen:
+                with self.subTest(zeile=zeile):
+                    try:
+                        Requirement(zeile)
+                    except Exception as fehler:  # InvalidRequirement
+                        self.fail(f"pip würde ablehnen: {zeile} ({fehler})")
+
     def test_paket_skripte_existieren(self) -> None:
         paket = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
         for name in ("deps:check", "deps:audit", "test:deps"):
