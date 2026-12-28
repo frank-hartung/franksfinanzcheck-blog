@@ -38,7 +38,7 @@ quellen:
     titel: "Referenzseite destatis.de"
     url: "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
     herausgeber: "Statistisches Bundesamt"
-faktencheck: 2026-11-12
+faktencheck: 2026-12-28
 ---
 
 Büroausstattung steuerlich clever absetzen: Das klingt nach Papierkrieg. Es sind aber nur drei Regeln. Schreibtisch, Monitor und Bürostuhl kosten im Jahr schnell ein paar hundert Euro.

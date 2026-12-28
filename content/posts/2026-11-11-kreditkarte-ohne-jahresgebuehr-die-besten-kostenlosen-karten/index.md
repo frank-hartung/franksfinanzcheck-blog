@@ -48,7 +48,7 @@ quellen:
     url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/bankgebuehren-nicht-alle-gebuehren-beim-girokonto-sind-zulaessig-5185"
     herausgeber: "Verbraucherzentrale"
     recherchiert_am: 2026-11-13
-faktencheck: 2026-11-12
+faktencheck: 2026-12-28
 lastmod: 2026-11-13
 kurzantwort: "Keine Jahresgebühr bedeutet nur, dass für die Karte unter den genannten Bedingungen kein jährliches Entgelt anfällt. Prüfe zusätzlich Kartenart, Fremdwährung, Bargeld, Zinsen und mögliche Kontokosten."
 ---

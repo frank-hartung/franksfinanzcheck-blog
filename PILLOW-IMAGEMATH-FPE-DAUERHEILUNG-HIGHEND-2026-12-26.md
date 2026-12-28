@@ -434,3 +434,92 @@ Lieferkettenstand → nach dem Merge liegt die ausgelieferte Fassung außerhalb
 des betroffenen Bereichs, **Dependabot schließt den Alert selbst** → P6
 verlangt den Rückbau, P2 verbietet danach die Härtung. Kein Schritt davon
 hängt an einer Erinnerung.
+
+## 13 · Der Rückbau ist vollzogen – belegt, nicht beschlossen (28.12.2026, #1749)
+
+### 13.1 · Woran der Rückbau hing
+
+Nicht an Mut, sondern an einer Messung. Bis zum 28.12. sagte der rote Job
+„Pillow-Härtung" nur `Process completed with exit code 2.` – welche der Regeln
+P2/P3/P4/P6 griff, stand im flüchtigen Log. Damit war „P6-RUECKBAU ist fällig"
+ein Verdacht. Seit `pillow_wache.py --selftest` jeden roten Fall als
+`::error::`-Annotation ausgibt, nennt die Wache ihn selbst:
+
+```
+Lauf 52279288529 auf 6981692 · ubuntu-24.04 · Python 3.12 · Wheel 13.0.1
+Pillow-Wache (Selbsttest)
+G6 der echte Bestand ist grün: P6-RUECKBAU data/pillow_schutz_vertrag.json:0 –
+Rückbau überfällig: Pin 13.0.1 trägt den Fix ab 13.0.1, die Härtung ist damit
+überflüssig – `haertung_aktiv: false` setzen und `installiere()` aus allen
+Modulen entfernen
+```
+
+Das ist P4 in Reinform: Die Eichprobe läuft **ohne** Härtung sauber. Die
+Gegenprobe steht im selben Werkzeug: lokal, mit Pillow 13.0.0, stirbt dieselbe
+Probe mit `signal: 8`. Die Wache misst also die Umgebung und wiederholt nicht
+den Vertrag.
+
+### 13.2 · Was geändert wurde
+
+* `data/pillow_schutz_vertrag.json`: `haertung_aktiv: false` und ein neuer
+  Block `rueckbau_durchgefuehrt` (Datum, Beleg, Umfang, Regel, Ticket). Der
+  Vertrag führt den Zustand jetzt, statt ihn zu verbieten.
+  **Keine Hash-Änderung, kein Pin-Wechsel, keine Dismissal.**
+* 16 Module des Bildpfads: `installiere()` entfernt, an jeder Stelle ein
+  Wegweiser-Kommentar – wer den Pin unter die Fix-Fassung senkt, muss die
+  Härtung wieder einschalten.
+* `scripts/ki_cover_herkunft.py`: `_umgebung()` liest die Pillow-Fassung direkt
+  (`PIL.__version__`) statt über `pillow_haertung` – ein Diagnosehelfer ist kein
+  Ort, an dem eine zurückgebaute Abhängigkeit überlebt (P6 hätte sie gemeldet).
+* `scripts/pillow_wache.py`: `OHNE_HAERTUNGSPFLICHT` enthält zusätzlich
+  `scripts/tests/test_pillow_sicherheit.py`. Der Test **der** Brücke ist kein
+  Nutzer der Brücke; ohne die Ausnahme meldet P6 ihn als Rest.
+* `scripts/tests/test_pillow_sicherheit.py`: zwei Tests waren an den alten
+  Zustand gebunden und hätten den Zielzustand dauerhaft verboten – jetzt prüfen
+  sie die **Führung** des Zustands:
+  `test_jeder_pillow_nutzer_haertet` wertet den Bestand in beiden Richtungen
+  (P2 bei `true`, P6 bei `false`), `test_lebenszyklus_ist_verankert` verlangt
+  bei `false` Datum, Beleg und einen Pin, der die Freigabe trägt.
+* `SECURITY.md`, `docs/ENTWICKLER-WERKZEUGE.md`, Modul-Docstring der Wache:
+  der Stand steht dort, wo bisher die Aufforderung stand.
+
+### 13.3 · Was der Rückbau NICHT ist
+
+* **Kein Wegfall der Messung.** `scripts/pillow_haertung.py` bleibt vollständig
+  – `--probe`, `--json`, `--selftest` sind der Prüfstand für P4 und werden im
+  Vertrag weiter als `haertung` geführt.
+* **Kein Freibrief für ältere Umgebungen.** Wer lokal mit 13.0.0 arbeitet,
+  sieht jetzt die Wahrheit: `P6-RUECKBAU … die Eichprobe stirbt ohne Härtung
+  mit Signal 8 – die Umgebung ist weiter betroffen`. Genau dafür ist
+  `pillow_lauffaehigkeit.py` da, und genau deshalb ist die Plattformbindung des
+  Pins ein eigener Vorgang (#1794).
+
+### 13.4 · Abnahme
+
+| Prüfung | Ergebnis |
+| --- | --- |
+| `pillow_wache.py --json` auf dem Zielrunner | grün (P4 sauber, P6 still) |
+| `pillow_wache.py --selftest` | grün (G6 „der echte Bestand ist grün") |
+| `pillow_haertung.py --selftest` | 22 Fälle grün (unverändert) |
+| `test_pillow_sicherheit` | 59 grün, 2 Umgebungsbefunde lokal (13.0.0) |
+| Skript-Syntax | 814 Dateien grün |
+| Workflow-Vertrag | V1–V7 grün |
+
+**Die Zielkette selbst (nach dem Merge, `main`):**
+
+* `sicherheits-wache.yml`, Pillow-Job auf `61448a0` (Lauf `52306353621`):
+  **success, null Annotationen** – P2 prüft jetzt die Abwesenheit, P4 misst
+  ohne Härtung sauber, P6 ist still.
+* `cover-neu-rendern.yml --pruefen` auf `0bf33b6` (Lauf `52311351868`):
+  **success** – der Renderer zeichnet alle 184 Cover ohne Brücke und die
+  Pixel stimmen; die Werkbank braucht die Härtung nicht.
+* `deploy.yml` auf `1968fef` (Lauf `52312928645`, enthält den Rückbau):
+  **success** – inklusive Schritt 36–38 „Cover-Herkunft", Schritt 78
+  „KI-Transparenz", `gh-pages`, Pages-Auslieferung und Auslieferungs-Siegel.
+
+Damit ist der Rückbau nicht nur beschlossen, sondern **durch die ganze Kette
+gelaufen**.
+
+**Der Rückweg bleibt bewacht:** Senkt jemand den Pin unter 13.0.1, wird P3/P4
+rot, und `haertung_aktiv: false` wird zu einem Befund statt zu einer Annahme –
+„Vertrag behauptet Sicherheit".

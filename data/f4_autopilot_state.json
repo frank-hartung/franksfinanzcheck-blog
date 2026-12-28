@@ -1,26 +1,5 @@
 {
  "befunde": {
-  "0d1977a0b6a7b59136f2": {
-   "fassung": "d208d92ea2dfcbf8b9bc8b934f9740c3a96d34ea5fbe0b9593c365484364b566",
-   "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
-   "slug": "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks",
-   "versuche": 1,
-   "zuletzt": "2026-12-12"
-  },
-  "13f8cc92fccd1df81bd0": {
-   "fassung": "9cadba86a845cd5cd8b0c1443bbad5b04a72a98c288d228f424aa344f1791775",
-   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
-   "slug": "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
-   "versuche": 1,
-   "zuletzt": "2026-12-08"
-  },
-  "15d4cb6e0ced7db9fe34": {
-   "fassung": "14e28099c382b7ea69b57a5e8cf34d9c57dc6ef2ce377398bdaa410d6567e22e",
-   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
-   "slug": "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
-   "versuche": 1,
-   "zuletzt": "2026-12-07"
-  },
   "160952f2b75799295e08": {
    "fassung": "0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
@@ -56,20 +35,6 @@
    "versuche": 1,
    "zuletzt": "2026-12-16"
   },
-  "3a3269aa4a2e95d780ad": {
-   "fassung": "be4adc7750d02ac6744e22d69c5c9d6bfd12b2ad6434e3a091622b7a463a94c2",
-   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
-   "slug": "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
-   "versuche": 1,
-   "zuletzt": "2026-12-14"
-  },
-  "3a607c5a8d1ea38f6b9c": {
-   "fassung": "a174c1b9a660d5baedcb3ada5f853d238846d9718a0fc72a7a15c186bf36b4ad",
-   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
-   "slug": "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort",
-   "versuche": 1,
-   "zuletzt": "2026-12-07"
-  },
   "3c35128816b9d6f7bde2": {
    "fassung": "61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59",
    "grund": "Korrektur verworfen: Linkziele würden verändert – Korrektur verworfen",
@@ -83,6 +48,13 @@
    "slug": "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
    "versuche": 1,
    "zuletzt": "2026-12-08"
+  },
+  "56f2dbe6ea670a69b4fa": {
+   "fassung": "83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd",
+   "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
+   "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+   "versuche": 1,
+   "zuletzt": "2026-12-28"
   },
   "5a122882f5ccfc4178c7": {
    "fassung": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
@@ -98,13 +70,6 @@
    "versuche": 1,
    "zuletzt": "2026-12-27"
   },
-  "5c63bac8285f4680dae4": {
-   "fassung": "a65a210dfbe2da417b9b2762cfc9ab72034a1dadf71ec8dfbb323fc00b70e038",
-   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
-   "slug": "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig",
-   "versuche": 1,
-   "zuletzt": "2026-12-08"
-  },
   "61356effe6ce97272cd4": {
    "fassung": "44e3a437a4df030adc72418dc69c323e8fe6f53236451877d7e3f2dd543fa806",
    "grund": "Korrektur verworfen: neu ist deutlich länger als alt",
@@ -119,26 +84,12 @@
    "versuche": 1,
    "zuletzt": "2026-12-16"
   },
-  "6ac0d7bd2b16ea6de598": {
-   "fassung": "0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d",
-   "grund": "Korrektur verworfen: Frontmatter-Felder verändert: ['Kurzantwort', 'kurzantwort']",
-   "slug": "2026-12-18-finanzielle-freiheit",
-   "versuche": 1,
-   "zuletzt": "2026-12-23"
-  },
   "6fdf31c3b68b6122bd0d": {
    "fassung": "7894cb5eee25a223cf59898bb95f73b3dea992381d1baa238bbf8fcf0ee8ff10",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
    "slug": "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
    "versuche": 1,
    "zuletzt": "2026-12-23"
-  },
-  "74ebb28f8045ce060b8e": {
-   "fassung": "4785f67f1db09caf30e0b3683f90ce8724000455c926abdccfceb1cb708edde7",
-   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
-   "slug": "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
-   "versuche": 1,
-   "zuletzt": "2026-12-09"
   },
   "78969434dfaab5679386": {
    "fassung": "542486853e1da96533534d91ce9293193afed03872dce7a1f636c0b971f7200f",
@@ -175,19 +126,19 @@
    "versuche": 1,
    "zuletzt": "2026-12-25"
   },
+  "8d9bfb51f3f1bc0420d3": {
+   "fassung": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
+   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
+   "slug": "2026-12-18-finanzielle-freiheit",
+   "versuche": 1,
+   "zuletzt": "2026-12-28"
+  },
   "90e4f8c69808695989b8": {
    "fassung": "e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757",
    "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
    "slug": "2026-10-14-heizperiode-vorbereiten-im-spaetsommer",
    "versuche": 2,
    "zuletzt": "2026-12-21"
-  },
-  "955e7ce750cd60cbfb4c": {
-   "fassung": "53c8041f8a98e37b9c8490f84162100ebabac8226f4d9af5ad5c365182548c81",
-   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
-   "slug": "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
-   "versuche": 1,
-   "zuletzt": "2026-12-09"
   },
   "9593e535bce55f4283e6": {
    "fassung": "001dd569854a2fc5a4728490b0cf8c3cf90ea596d813f9d1d5129b414094de05",
@@ -224,19 +175,12 @@
    "versuche": 1,
    "zuletzt": "2026-12-10"
   },
-  "b7469099f04c0a8ccca5": {
-   "fassung": "0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94",
-   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
-   "slug": "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken",
-   "versuche": 1,
-   "zuletzt": "2026-12-11"
-  },
   "ba39aa4b49607fc9bec3": {
-   "fassung": "3281dc143bc4ae1ad889c64e5403bbf3a5e6b180aae1da525c0c86a848e2b590",
+   "fassung": "61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59",
    "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
    "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
    "versuche": 1,
-   "zuletzt": "2026-12-25"
+   "zuletzt": "2026-12-28"
   },
   "bb765d45c8f48615cb96": {
    "fassung": "f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5",
@@ -244,20 +188,6 @@
    "slug": "2026-11-25-internet-tuning-kostenlos-dns-server-fuer-mehr-speed",
    "versuche": 1,
    "zuletzt": "2026-12-17"
-  },
-  "c877eeff8842942c0071": {
-   "fassung": "e78c67b69084f33ed410690ec87cf612457af52df4e6f9436bdfeb4833117e85",
-   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
-   "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
-   "versuche": 1,
-   "zuletzt": "2026-12-13"
-  },
-  "cbc90c8599328f2fab9b": {
-   "fassung": "54b5fa8da5e1284c3bd6ea5556e10214fe074dba13fd4a81f914fbe25aaac2d8",
-   "grund": "beanstandete Zahlenstelle steht unverändert und ungekennzeichnet im Text",
-   "slug": "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
-   "versuche": 1,
-   "zuletzt": "2026-12-07"
   },
   "cbd93fd6504f85007c4d": {
    "fassung": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
@@ -273,13 +203,6 @@
    "versuche": 1,
    "zuletzt": "2026-12-12"
   },
-  "dc1e5d50a58f50e0ade1": {
-   "fassung": "49b6bede970635fbffb2c724fc029b06887ba37ee32c1ff880272631037bbf85",
-   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
-   "slug": "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt",
-   "versuche": 1,
-   "zuletzt": "2026-12-13"
-  },
   "e2803b338e7fe105f250": {
    "fassung": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
    "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
@@ -288,11 +211,11 @@
    "zuletzt": "2026-12-23"
   },
   "e5178dca2dfc0cc6a9ee": {
-   "fassung": "6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146",
+   "fassung": "83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
    "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
    "versuche": 1,
-   "zuletzt": "2026-12-25"
+   "zuletzt": "2026-12-28"
   },
   "e7c56c7e5d7324a7324d": {
    "fassung": "1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829",
@@ -300,6 +223,13 @@
    "slug": "2026-11-16-die-50-30-20-regel-bringt-ordnung-wohin-mit-dem-gehalt",
    "versuche": 1,
    "zuletzt": "2026-12-16"
+  },
+  "ed6e28ac0a392513c654": {
+   "fassung": "83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd",
+   "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
+   "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
+   "versuche": 1,
+   "zuletzt": "2026-12-28"
   },
   "fb21e86bf29ede217351": {
    "fassung": "e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757",
@@ -310,15 +240,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-27",
-  "artikel_geaendert": 2,
-  "erledigt": 19,
-  "geprueft": 667,
-  "korrigiert": 2,
-  "offen": 638,
-  "offen_nachher": 684,
-  "offen_vorher": 694,
-  "unklar": 8
+  "am": "2026-12-28",
+  "artikel_geaendert": 1,
+  "erledigt": 24,
+  "geprueft": 661,
+  "korrigiert": 1,
+  "offen": 631,
+  "offen_nachher": 673,
+  "offen_vorher": 688,
+  "unklar": 5
  },
  "schema": 1
 }

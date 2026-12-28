@@ -25,7 +25,7 @@
   "betroffene_pins": [
     "13.0.0"
   ],
-  "haertung_aktiv": true,
+  "haertung_aktiv": false,
   "upstream": {
     "pr": 10641,
     "titel": "Avoid overflow in ImageMath I mode division and modulo by -1",
@@ -72,5 +72,12 @@
     "sha256": "1b5096c92e23ac5bb06420cdd45fdfa246181778f4e3310f84c946d580bf2dd5",
     "asset": "https://github.com/frank-hartung/franksfinanzcheck-blog/releases/download/pillow-13.0.1/pillow-13.0.1-cp312-cp312-linux_x86_64.whl",
     "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md"
+  },
+  "rueckbau_durchgefuehrt": {
+    "am": "2026-12-28",
+    "beleg": "Lauf 52279288529 auf 6981692 (ubuntu-24.04, Python 3.12, gepinntes Patchwerk-Wheel 13.0.1): P6-RUECKBAU – „Pin 13.0.1 trägt den Fix ab 13.0.1\"; die Eichprobe läuft dort OHNE Härtung sauber. Gegenprobe lokal mit Pillow 13.0.0: dieselbe Probe stirbt mit SIG8.",
+    "umfang": "`installiere()` aus allen Modulen des Bildpfads entfernt (16 Dateien); `scripts/pillow_haertung.py` bleibt als P4-Messwerkzeug erhalten und ist in `OHNE_HAERTUNGSPFLICHT` der Wache ausgenommen.",
+    "regel": "Wird der Pin unter die Fix-Fassung gesenkt, muss die Härtung wieder eingeschaltet und `haertung_aktiv` auf `true` gesetzt werden – `scripts/pillow_wache.py` meldet es sonst als Befund (P4/P6).",
+    "ticket": 1749
   }
 }

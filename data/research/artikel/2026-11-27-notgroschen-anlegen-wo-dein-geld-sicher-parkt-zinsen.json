@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
   "titel": "Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen",
-  "erzeugt": "2026-12-27 11:25 UTC",
+  "erzeugt": "2026-12-28 13:39 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 2 Tagen (Intervall 45 Tage)",
-    "alter_tage": 2,
+    "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
+    "alter_tage": 1,
     "intervall": 45,
-    "frist": "2027-02-08",
-    "restlaufzeit": 43
+    "frist": "2027-02-10",
+    "restlaufzeit": 44
   },
   "geo": {
     "punkte": 6,
@@ -93,12 +93,12 @@
       "zitierbar": false
     },
     {
-      "titel": "Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung | Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht",
-      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
+      "titel": "The Bundesbank’s Forecast for Germany: German economy in an upswing | Government spending is supporting economic activity – inflation remains elevated",
+      "url": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410",
       "datum": "Fri, 18 Dec 2026",
       "quelle": "Deutsche Bundesbank – Pressenotizen",
       "kanal": "rss",
-      "auszug": "Die Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung. Die Konjunktur zeigte sich stärker als in der Juni-Prognose erwartet, erklärte Bundesbankpräsident Joachim Nagel. Der Aufschwung wird in den kommenden Jahren von drei Triebkräften getragen: Höhere Staatsausgaben, steigende Exporte sowie eine sich nach und nach erholende private Binnennachfrage. E",
+      "auszug": "In its current Forecast for Germany, the Deutsche Bundesbank is expecting a sustained upswing. Economic activity was stronger than expected in the June forecast,” Bundesbank President Joachim Nagel explained. In the coming years, the upswing will be driven by higher government spending, rising exports and a gradual recovery in private domestic demand. Inflation remains elevated.",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Deutsche Bundesbank",
@@ -109,31 +109,13 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die empfohlene Höhe des Notgroschens von drei bis sechs Netto‑Monatsgehältern angegeben.",
-      "stelle": "Faustregel: Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter ein, um unvorhersehbare Krisen ohne Schulden zu überstehen; das ist ein Modellwert.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
-    },
-    {
-      "typ": "luecke",
-      "text": "Behauptung, dass Einlagen bis zu 100.000 € EU‑weit gesetzlich geschützt sind, fehlt jede Quellenangabe.",
-      "stelle": "Innerhalb der Europäischen Union sind Guthaben bis zu 100.000 € pro Bank und Person gesetzlich geschützt; das ist ein Rechenbeispiel.",
+      "text": "Neukunden-Angebote: Diese sind oft zeitlich begrenzt (z. B. für 3 oder 6 Monate) und bieten sehr hohe Zinsen; das ist ein Beispielwert.",
+      "stelle": "Neukunden-Angebote: Diese sind oft zeitlich begrenzt (z. B. für 3 oder 6 Monate) und bieten sehr hohe Zinsen; das ist ein Beispielwert.",
       "beleg": "https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712"
-    },
-    {
-      "typ": "praezision",
-      "text": "Behauptung, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft attraktive Zinsen liefert, ist nicht quantifiziert und unbelegt.",
-      "stelle": "Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren, ohne unnötiges Risiko einzugehen.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100"
-    },
-    {
-      "typ": "praezision",
-      "text": "Aussage, dass Geldmarkt‑ oder verzinste Verrechnungskonten ebenfalls gute Parkplätze seien, fehlt jede Evidenz.",
-      "stelle": "Ein Geldmarktkonto oder ein verzinstes Verrechnungskonto bei einem Broker können ebenfalls gute Parkplätze sein.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100"
     }
   ],
   "fehler": [],
-  "fassung_sha256": "4e097ebf7ba645bd206296bd0191310c99116ff3c1349011990a89a5917b5a4e",
-  "text_sha256": "3281dc143bc4ae1ad889c64e5403bbf3a5e6b180aae1da525c0c86a848e2b590",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fassung_sha256": "85cdef0e187dc17b7dd20b38a930dc73accbc1cd5bafa6357e2e36540b3ba8f1",
+  "text_sha256": "61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59",
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen"
 }

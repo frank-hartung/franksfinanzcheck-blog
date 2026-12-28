@@ -589,10 +589,30 @@ class BestandTest(unittest.TestCase):
             self.assertIn("fix_in_freigabe", eintrag)
 
     def test_lebenszyklus_ist_verankert(self):
+        """Die Brücke hat zwei zugelassene Zustände – und beide brauchen Belege.
+
+        Bis 28.12.2026 stand hier `assertIs(haertung_aktiv, True)`. Das war
+        keine Lebenszyklus-Prüfung, sondern ein Verbot des Rückbaus: Der
+        Vertrag hätte den Zielzustand nie erreichen können, ohne den Test zu
+        brechen (#1749). Geprüft wird jetzt, dass der Zustand GEFÜHRT ist:
+        aktiv ⇒ Schritte vorhanden; zurückgebaut ⇒ Datum, Beleg und ein Pin,
+        der die Freigabe trägt.
+        """
         vertrag = wache.vertrag_lesen(ROOT)
-        self.assertIs(vertrag["haertung_aktiv"], True)
+        self.assertIsInstance(vertrag["haertung_aktiv"], bool)
         self.assertTrue(vertrag["rueckbau"]["schritte"])
         self.assertIn("rueckbau", vertrag["schliesspfad"].lower())
+        if vertrag["haertung_aktiv"] is False:
+            beleg = vertrag.get("rueckbau_durchgefuehrt") or {}
+            self.assertRegex(str(beleg.get("am", "")), r"^\d{4}-\d{2}-\d{2}$",
+                             "Rückbau ohne Datum ist ein stiller Ausstieg")
+            self.assertGreaterEqual(len(str(beleg.get("beleg", "")).strip()), 40,
+                                    "Rückbau ohne Beleg ist eine Behauptung")
+        freigabe = vertrag["upstream"].get("fix_in_freigabe")
+        self.assertIsNotNone(freigabe, "Zielzustand braucht eine genannte Freigabe")
+        pin = wache.pin_lesen(ROOT)
+        self.assertIsNotNone(wache._version(pin))
+        self.assertGreaterEqual(wache._version(pin), wache._version(freigabe))
 
     def test_radar_ist_verdrahtet(self):
         """Freigabe-Radar muss im CI laufen – sonst bleibt der Schließpfad Handarbeit."""
@@ -627,9 +647,22 @@ class BestandTest(unittest.TestCase):
         self.assertEqual(treffer, [], "ImageMath gehört hinter die Härtung")
 
     def test_jeder_pillow_nutzer_haertet(self):
-        bericht = wache.pruefe_quelle(ROOT)
+        """Der Bestand folgt dem Vertrag – in BEIDE Richtungen (28.12.2026).
+
+        Vor dem Rückbau hieß die Regel „jeder Pillow-Nutzer härtet". Seit
+        `haertung_aktiv: false` heißt dieselbe Prüfung „kein Modul ruft die
+        zurückgebaute Brücke" (P6). Ein Test, der nur die alte Richtung kennt,
+        hält den Vertrag im alten Zustand fest, statt ihn zu tragen.
+        """
+        vertrag = wache.vertrag_lesen(ROOT)
+        aktiv = vertrag["haertung_aktiv"]
+        bericht = wache.pruefe_quelle(ROOT, haertung_aktiv=aktiv)
+        regel = wache.REGEL_HAERTUNG if aktiv else wache.REGEL_RUECKBAU
+        self.assertEqual([f.kurz() for f in bericht.funde if f.regel == regel], [],
+                         f"Bestand widerspricht `haertung_aktiv: {str(aktiv).lower()}`")
         self.assertEqual(
-            [f.kurz() for f in bericht.funde if f.regel == wache.REGEL_HAERTUNG], [])
+            [f.kurz() for f in bericht.funde if f.regel == wache.REGEL_C_ENGINE], [],
+            "ImageMath bleibt in beiden Zuständen verboten (P1)")
 
     def test_wache_steht_im_vertraglichen_minimum(self):
         from scripts import governance_contract as vertrag
