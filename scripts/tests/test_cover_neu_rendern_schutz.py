@@ -36,6 +36,7 @@ sys.path.insert(0, str(SCRIPTS))
 
 import cover_neu_rendern as cnr  # noqa: E402
 import ki_cover_herkunft as kh  # noqa: E402
+import pillow_werkbank  # noqa: E402
 
 
 class SchutzTest(unittest.TestCase):
@@ -90,7 +91,12 @@ class SchutzTest(unittest.TestCase):
                           f"Ausnahme {slug} schützt das Bild nicht vor dem Renderer")
 
     def test_explizit_angefordertes_geschuetztes_cover_wird_abgelehnt(self):
-        with mock.patch.object(cnr, "_geschuetzte_cover",
+        # WERKBANK (#1794): Der Riegel steht vor allem anderen und würde hier
+        # mit Exit 2 antworten – richtig, aber nicht der Fall, den dieser Test
+        # meint. Er prüft den Schutz geschützter Cover, also wird der Riegel
+        # erlaubt; sein eigenes Verhalten steht in test_pillow_werkbank.py.
+        with mock.patch.object(pillow_werkbank, "verlangen", return_value=0), \
+             mock.patch.object(cnr, "_geschuetzte_cover",
                                return_value={"x": "befristete Ausnahme"}), \
              mock.patch.object(cnr, "abweichungen") as messung:
             code = cnr.main(["--ja", "--nur", "x"])
@@ -103,7 +109,8 @@ class SchutzTest(unittest.TestCase):
         def merken(offen, erledigt):
             geschrieben.append(list(offen))
 
-        with mock.patch.object(cnr, "_geschuetzte_cover",
+        with mock.patch.object(pillow_werkbank, "verlangen", return_value=0), \
+             mock.patch.object(cnr, "_geschuetzte_cover",
                                return_value={"b": "befristete Ausnahme"}), \
              mock.patch.object(cnr, "queue_lesen", return_value=["a", "b"]), \
              mock.patch.object(cnr, "queue_schreiben", side_effect=merken), \
