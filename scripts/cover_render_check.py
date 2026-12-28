@@ -19,6 +19,12 @@ Reparatur eines Befunds (Pipeline, nicht von Hand):
   python3 scripts/generate_covers.py --pillars --slug pillar-<silo>
 """
 
+# ImageMath-Härtung am 28.12.2026 zurückgebaut (#1749): Der Pin trägt den
+# Upstream-Fix selbst – die Eichprobe läuft auf dem Zielrunner ohne Härtung
+# sauber (data/pillow_schutz_vertrag.json → `haertung_aktiv: false`). Der
+# Hinweis bleibt stehen, weil die Entscheidung an den Pin gebunden ist: Wer
+# unter die Fix-Fassung zurückgeht, muss die Härtung wieder einschalten –
+# `scripts/pillow_wache.py` (P2/P4) meldet es sonst als Befund.
 
 import json
 import os

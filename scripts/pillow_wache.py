@@ -51,6 +51,15 @@ P6-RUECKBAU     Die Härtung ist eine Brücke, kein Denkmal. Sobald die
                 eine betroffene Umgebung bei zurückgebauter Härtung ist ein
                 Befund, kein Zustand.
 
+STAND (28.12.2026, #1749)
+-------------------------
+Die Brücke ist zurückgebaut: `haertung_aktiv: false`, kein Modul des
+Bildpfads ruft `installiere()`. Beleg war diese Wache selbst – auf dem
+Zielrunner mit dem gepinnten Wheel 13.0.1 lautete der Befund
+„Rückbau überfällig: Pin 13.0.1 trägt den Fix ab 13.0.1". `pillow_haertung.py`
+bleibt als P4-Messwerkzeug. Wer lokal Pillow 13.0.0 benutzt, sieht die Wache
+rot („Vertrag behauptet Sicherheit") – das ist die Umgebung, nicht das Repo.
+
 LEBENSZYKLUS (eine Wahrheit, zwei Richtungen)
     haertung_aktiv=true  · Messung SIGFPE  → grün (Brücke trägt)
     haertung_aktiv=true  · Messung sauber  → P6: Rückbau fällig
@@ -106,14 +115,13 @@ REGEL_RUECKBAU = "P6-RUECKBAU"
 ADVISORY_API = "https://api.github.com/advisories"
 GHSA_KENNUNG = re.compile(r"^GHSA(-[0-9a-z]{4}){3}$")
 
-# Die beiden Werkzeuge der Heilung selbst: Sie *sind* die Härtung bzw. die
-# Wache und dürfen Pillow ohne die Importzeile benutzen. Mehr Ausnahmen gibt
-# es nicht – eine Ausnahme, die man erweitern kann, ist keine Grenze.
-# Module, die `pillow_haertung` NUR benutzen, um sie zu MESSEN oder zu prüfen.
-# Sie fallen nicht unter P2/P6: Die Wache selbst fährt die Eichprobe (P4), und
-# die Vertragstests der Wache prüfen das Messwerkzeug. Nach dem Rückbau (27.12.
-# 2026, `haertung_aktiv: false`) ist `pillow_haertung.py` genau das geblieben:
-# ein Messwerkzeug – und ein Messwerkzeug darf seinen Messgegenstand nennen.
+# Die Werkzeuge der Heilung und ihr eigener Test: Sie *sind* die Härtung bzw.
+# die Wache, prüfen sie direkt und dürfen Pillow ohne die Importzeile benutzen.
+# `test_pillow_sicherheit.py` kam am 28.12.2026 dazu, weil P6 nach dem Rückbau
+# (#1749) sonst den Test der zurückgebauten Brücke als „Rest" gemeldet hätte –
+# ein Test, der das Werkzeug prüft, ist kein Nutzer des Werkzeugs.
+# Mehr Ausnahmen gibt es nicht – eine Ausnahme, die man erweitern kann, ist
+# keine Grenze.
 OHNE_HAERTUNGSPFLICHT = frozenset({
     HAERTUNG_REL,
     "scripts/pillow_wache.py",

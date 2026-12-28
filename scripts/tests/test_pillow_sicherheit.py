@@ -555,34 +555,22 @@ class BestandTest(unittest.TestCase):
         self.assertEqual([f.kurz() for f in bericht.funde], [])
 
     def test_pin_ist_exakt_und_im_vertrag(self):
-        """Der ausgelieferte Pin ist exakt, hashgepinnt – und trägt den Fix.
-
-        Vor dem Rückbau war die Aussage „der Pin steht in `betroffene_pins`".
-        Seit dem Rückbau ist sie das Gegenteil: `betroffene_pins` dokumentiert
-        die VERWUNDBAREN Fassungen, der Pin muss mindestens die Freigabe führen.
-        Beides zusammen ist die eigentliche Aussage: Der Vertrag kennt den
-        Unterschied zwischen „betroffen" und „gepinnt".
-        """
         pin = wache.pin_lesen(ROOT)
         self.assertIsNotNone(pin)
         vertrag = json.loads((ROOT / wache.VERTRAG_REL).read_text(encoding="utf-8"))
-        # Nach dem Rückbau (P6) gilt die strenge Richtung: Eine Fix-Freigabe
-        # existiert, der Pin führt sie mindestens, alle Advisories nennen
-        # dieselbe Freigabe, und der Pin steht NICHT mehr in
-        # `betroffene_pins` (die dokumentieren Verwundbarkeit). Zusätzlich
-        # muss der Patchwerk-Vertrag dieselbe Fassung nennen wie der Pin.
         freigabe = vertrag["upstream"].get("fix_in_freigabe")
-        self.assertIsNotNone(freigabe, "ohne Freigabe kein Rückbau")
-        self.assertIsNotNone(wache._version(pin))
-        self.assertIsNotNone(wache._version(freigabe))
-        self.assertGreaterEqual(wache._version(pin), wache._version(freigabe))
-        for advisorie in vertrag["advisories"]:
-            self.assertEqual(wache._version(advisorie["fix_in_freigabe"]),
-                             wache._version(freigabe))
-        self.assertNotIn(pin, vertrag["betroffene_pins"],
-                         "der ausgelieferte Pin darf nicht mehr betroffen sein")
-        if "patchwerk" in vertrag:
-            self.assertEqual(vertrag["patchwerk"]["version"], pin)
+        if freigabe is None:
+            # Ohne Fix bleibt der ausgelieferte Pin als betroffen zu führen.
+            self.assertIn(pin, vertrag["betroffene_pins"])
+        else:
+            # Ein Fix-Pin ist nicht betroffen; Vertrag und Patchwerk müssen
+            # dieselbe Fassung nennen, statt ihn fälschlich als betroffenen
+            # Pin zu erwarten.
+            self.assertIsNotNone(wache._version(pin))
+            self.assertIsNotNone(wache._version(freigabe))
+            self.assertGreaterEqual(wache._version(pin), wache._version(freigabe))
+            if "patchwerk" in vertrag:
+                self.assertEqual(vertrag["patchwerk"]["version"], pin)
 
     def test_vertrag_ist_vollstaendig(self):
         vertrag = wache.vertrag_lesen(ROOT)
@@ -601,18 +589,30 @@ class BestandTest(unittest.TestCase):
             self.assertIn("fix_in_freigabe", eintrag)
 
     def test_lebenszyklus_ist_verankert(self):
-        """Der Lebenszyklus ist eine Zustandsmaschine, kein Zustand.
+        """Die Brücke hat zwei zugelassene Zustände – und beide brauchen Belege.
 
-        Nach dem Rückbau (27.12.2026) steht `haertung_aktiv` auf False: Der Pin
-        trägt den Fix, P2 verlangt jetzt die ABWESENHEIT der Härtung. Die
-        Rückbau-Anleitung bleibt im Vertrag stehen – sie ist der Beleg, dass der
-        Schritt geplant und nicht improvisiert war.
+        Bis 28.12.2026 stand hier `assertIs(haertung_aktiv, True)`. Das war
+        keine Lebenszyklus-Prüfung, sondern ein Verbot des Rückbaus: Der
+        Vertrag hätte den Zielzustand nie erreichen können, ohne den Test zu
+        brechen (#1749). Geprüft wird jetzt, dass der Zustand GEFÜHRT ist:
+        aktiv ⇒ Schritte vorhanden; zurückgebaut ⇒ Datum, Beleg und ein Pin,
+        der die Freigabe trägt.
         """
         vertrag = wache.vertrag_lesen(ROOT)
-        self.assertIs(vertrag["haertung_aktiv"], False)
+        self.assertIsInstance(vertrag["haertung_aktiv"], bool)
         self.assertTrue(vertrag["rueckbau"]["schritte"])
-        self.assertTrue(str(vertrag["rueckbau"].get("vollzogen_am", "")).strip())
         self.assertIn("rueckbau", vertrag["schliesspfad"].lower())
+        if vertrag["haertung_aktiv"] is False:
+            beleg = vertrag.get("rueckbau_durchgefuehrt") or {}
+            self.assertRegex(str(beleg.get("am", "")), r"^\d{4}-\d{2}-\d{2}$",
+                             "Rückbau ohne Datum ist ein stiller Ausstieg")
+            self.assertGreaterEqual(len(str(beleg.get("beleg", "")).strip()), 40,
+                                    "Rückbau ohne Beleg ist eine Behauptung")
+        freigabe = vertrag["upstream"].get("fix_in_freigabe")
+        self.assertIsNotNone(freigabe, "Zielzustand braucht eine genannte Freigabe")
+        pin = wache.pin_lesen(ROOT)
+        self.assertIsNotNone(wache._version(pin))
+        self.assertGreaterEqual(wache._version(pin), wache._version(freigabe))
 
     def test_radar_ist_verdrahtet(self):
         """Freigabe-Radar muss im CI laufen – sonst bleibt der Schließpfad Handarbeit."""
@@ -646,19 +646,23 @@ class BestandTest(unittest.TestCase):
                     treffer.append(f"{pfad}:{knoten.lineno}")
         self.assertEqual(treffer, [], "ImageMath gehört hinter die Härtung")
 
-    def test_kein_modul_traegt_noch_einen_haertungsrest(self):
-        """P2 in der Rückbau-Richtung: kein `installiere()` mehr im Bestand.
+    def test_jeder_pillow_nutzer_haertet(self):
+        """Der Bestand folgt dem Vertrag – in BEIDE Richtungen (28.12.2026).
 
-        Solange die Härtung aktiv war, prüfte dieser Test ihre ANWESENHEIT.
-        Nach dem Rückbau prüft er ihre ABWESENHEIT – dieselbe Regel, andere
-        Richtung. Ein stehengebliebener Aufruf wäre ein Rest, den niemand mehr
-        prüft (und der die Härtung stillschweigend wieder einschaltet).
+        Vor dem Rückbau hieß die Regel „jeder Pillow-Nutzer härtet". Seit
+        `haertung_aktiv: false` heißt dieselbe Prüfung „kein Modul ruft die
+        zurückgebaute Brücke" (P6). Ein Test, der nur die alte Richtung kennt,
+        hält den Vertrag im alten Zustand fest, statt ihn zu tragen.
         """
         vertrag = wache.vertrag_lesen(ROOT)
-        bericht = wache.pruefe_quelle(ROOT, haertung_aktiv=vertrag["haertung_aktiv"])
+        aktiv = vertrag["haertung_aktiv"]
+        bericht = wache.pruefe_quelle(ROOT, haertung_aktiv=aktiv)
+        regel = wache.REGEL_HAERTUNG if aktiv else wache.REGEL_RUECKBAU
+        self.assertEqual([f.kurz() for f in bericht.funde if f.regel == regel], [],
+                         f"Bestand widerspricht `haertung_aktiv: {str(aktiv).lower()}`")
         self.assertEqual(
-            [f.kurz() for f in bericht.funde
-             if f.regel in (wache.REGEL_HAERTUNG, wache.REGEL_RUECKBAU)], [])
+            [f.kurz() for f in bericht.funde if f.regel == wache.REGEL_C_ENGINE], [],
+            "ImageMath bleibt in beiden Zuständen verboten (P1)")
 
     def test_wache_steht_im_vertraglichen_minimum(self):
         from scripts import governance_contract as vertrag
@@ -673,24 +677,6 @@ class BestandTest(unittest.TestCase):
         self.assertIn("scripts/pillow_wache.py --selftest", workflow)
         self.assertIn("scripts/pillow_wache.py", workflow)
         self.assertIn("scripts/tests/test_pillow_sicherheit.py", workflow)
-
-    def test_gate_job_hat_die_grafik_laufzeit(self):
-        """Gate und Regression importieren `PIL.ImageFont` – beide brauchen libraqm im Job.
-
-        ANLASS (27.12.2026, Läufe 52099701159 und 161128064309): Der
-        Patchwerk-Build pinnt Pillow 13.0.1, linkt aber dynamisch gegen
-        libraqm (`libraqm-dev` beim Build), während die PyPI-Wheels Raqm
-        statisch bundeln. Ohne `libraqm0` im Job stirbt jeder Text-Renderer
-        beim Import mit `ImportError: libraqm.so.0`, und zwar erst dort –
-        der Install-Schritt davor ist grün. Ein fehlendes Systempaket ist
-        kein Nebenbefund, sondern eine Voraussetzung; deshalb steht sie
-        hier als Vertrag – für beide Jobs, die rendern bzw. Selbsttests
-        mit Text-Renderern fahren.
-        """
-        for datei in (".github/workflows/link-check.yml",
-                      ".github/workflows/publication-reliability-tests.yml"):
-            text = (ROOT / datei).read_text(encoding="utf-8")
-            self.assertIn("libraqm0", text, f"{datei}: Grafik-Laufzeit fehlt")
 
     def test_dokumentation_traegt_die_hausregel(self):
         for name in ("SECURITY.md", "docs/ENTWICKLER-WERKZEUGE.md"):

@@ -38,11 +38,12 @@ Aufruf:
 
 from __future__ import annotations
 
-# KEIN installiere() (P6-Rückbau, 27.12.2026): Der Pin 13.0.1 (Patchwerk)
-# trägt den Upstream-Fix gegen die ImageMath-Falle (Alert Nr. 89) selbst;
-# die Brücke `pillow_haertung.installiere()` ist überflüssig und laut Vertrag
-# zurückgebaut (`haertung_aktiv: false` – die Wache meldet jeden Rest als
-# P6-Befund). Dieses Werkzeug rechnet zudem nie in ImageMath-Modus I.
+# ImageMath-Härtung am 28.12.2026 zurückgebaut (#1749): Der Pin trägt den
+# Upstream-Fix, die Eichprobe läuft auf dem Zielrunner ohne Härtung sauber
+# (data/pillow_schutz_vertrag.json → `haertung_aktiv: false`). Diese Wache
+# importiert Pillow und ist damit selbst Zeuge: Steht der Pin wieder unter der
+# Fix-Fassung, meldet `pillow_wache.py` (P2/P4) den fehlenden Schutz – nicht
+# dieses Skript.
 
 import argparse
 import io

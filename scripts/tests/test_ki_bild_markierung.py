@@ -6,9 +6,12 @@ byteweise erhalten bleiben: Ein neu kodiertes Bild wäre ein anderes Bild –
 und ein verdeckt geänderter Hash bricht ki_cover_provenienz.py.
 """
 
-# Härtung gegen die ImageMath-Falle (Code-Scanning-Alert Nr. 89): Division und
-# Modulo auf Modus-I-Bildern lösen in Pillow 13.0.0 ein SIGFPE aus. Die Härtung
-# liefert die Semantik des Upstream-Fixes – vor dem ersten Pillow-Zugriff.
+# ImageMath-Härtung am 28.12.2026 zurückgebaut (#1749): Der Pin trägt den
+# Upstream-Fix selbst – die Eichprobe läuft auf dem Zielrunner ohne Härtung
+# sauber (data/pillow_schutz_vertrag.json → `haertung_aktiv: false`). Der
+# Hinweis bleibt stehen, weil die Entscheidung an den Pin gebunden ist: Wer
+# unter die Fix-Fassung zurückgeht, muss die Härtung wieder einschalten –
+# `scripts/pillow_wache.py` (P2/P4) meldet es sonst als Befund.
 
 import hashlib
 import io

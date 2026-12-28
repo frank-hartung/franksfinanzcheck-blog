@@ -10,6 +10,12 @@ Originale, Varianten, Manifest und Content werden niemals verändert.
 
 from __future__ import annotations
 
+# ImageMath-Härtung am 28.12.2026 zurückgebaut (#1749): Der Pin trägt den
+# Upstream-Fix selbst – die Eichprobe läuft auf dem Zielrunner ohne Härtung
+# sauber (data/pillow_schutz_vertrag.json → `haertung_aktiv: false`). Der
+# Hinweis bleibt stehen, weil die Entscheidung an den Pin gebunden ist: Wer
+# unter die Fix-Fassung zurückgeht, muss die Härtung wieder einschalten –
+# `scripts/pillow_wache.py` (P2/P4) meldet es sonst als Befund.
 
 import argparse
 from concurrent.futures import ProcessPoolExecutor

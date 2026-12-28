@@ -1,5 +1,5 @@
-generated_at: '2026-12-27T10:42:41Z'
-day: '2026-12-27'
+generated_at: '2026-12-28T12:26:11Z'
+day: '2026-12-28'
 mode: deterministic
 teams:
   trending:
@@ -251,61 +251,60 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'Energieeffizienz im Haushalt: 5 einfache Maßnahmen'
-    pillar: strom-sparen
+  - topic: 'DSL-Tarife im Vergleich: Die günstigsten Anbieter'
+    pillar: internet-dsl
     signal: niche_hook
-    source: 'topics:Energieeffizienz im Haushalt: 5 einfache Maßnahmen'
+    source: 'topics:DSL-Tarife im Vergleich: Die günstigsten Anbieter'
     score: 0.55
     keywords:
-    - Energieeffizienz
-    - Haushalt
-    - Energie sparen
-  - topic: 'Kaffeemaschine: Kapseln, Pulver oder Vollautomat im Vergleich'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Kaffeemaschine: Kapseln, Pulver oder Vollautomat im Vergleich'
-    score: 0.55
-    keywords:
-    - Kaffeemaschine Stromverbrauch
-    - Kapselmaschine Kosten
-    - Kaffee zuhause
-  - topic: 'Kreditkarte ohne Jahresgebühr: Die besten kostenlosen Karten'
+    - DSL-Tarife
+    - günstige Anbieter
+    - Internetvergleich
+  - topic: Die Vorteile von Online-Konten und wie du sie nutzt
     pillar: konto-karten
     signal: niche_hook
-    source: 'topics:Kreditkarte ohne Jahresgebühr: Die besten kostenlosen Karten'
+    source: topics:Die Vorteile von Online-Konten und wie du sie nutzt
     score: 0.55
     keywords:
-    - Kreditkarte ohne Gebühren
-    - Kreditkarten Vergleich
-    - Kostenlose Kreditkarte
-  - topic: Last-Minute Urlaubsangebote sichern
-    pillar: mietwagen
+    - Online-Konten
+    - Vorteile
+    - nutzen
+  - topic: 'Photovoltaik: Lohnt sich eine Solaranlage 2026?'
+    pillar: strom-sparen
     signal: niche_hook
-    source: topics:Last-Minute Urlaubsangebote sichern
+    source: 'topics:Photovoltaik: Lohnt sich eine Solaranlage 2026?'
     score: 0.55
     keywords:
-    - Last Minute Urlaub
-    - Reiseangebote günstig
-    - Sommerurlaub Schnäppchen
-  - topic: 'Seniorenkonto: Worauf es bei Kontoführung und Zugang ankommt'
+    - Photovoltaik
+    - Solaranlage Kosten
+    - Strom selbst erzeugen
+  - topic: 'Rechtsschutzversicherung: Diese Fälle deckt sie wirklich ab'
+    pillar: versicherungen
+    signal: niche_hook
+    source: 'topics:Rechtsschutzversicherung: Diese Fälle deckt sie wirklich ab'
+    score: 0.55
+    keywords:
+    - Rechtsschutzversicherung
+    - Rechtsschutz Leistungen
+    - Rechtsstreit versichern
+  - topic: So kannst du deine Heizkosten um 20 % senken
+    pillar: strom-sparen
+    signal: niche_hook
+    source: topics:So kannst du deine Heizkosten um 20 % senken
+    score: 0.55
+    keywords:
+    - Heizkosten sparen
+    - energiesparende Tipps
+    - Heizperiode
+  - topic: 'Sparziel sichtbar machen: So bleiben deine Vorsätze im Alltag'
     pillar: konto-karten
     signal: niche_hook
-    source: 'topics:Seniorenkonto: Worauf es bei Kontoführung und Zugang ankommt'
+    source: 'topics:Sparziel sichtbar machen: So bleiben deine Vorsätze im Alltag'
     score: 0.55
     keywords:
-    - Seniorenkonto
-    - Kontoführung Alter
-    - Bankzugang einfach
-  - topic: 'Weihnachtsbudget planen: Ohne Schulden durch die Feiertage'
-    pillar: frugalismus
-    signal: niche_hook
-    source: 'topics:Weihnachtsbudget planen: Ohne Schulden durch die Feiertage'
-    score: 0.55
-    keywords:
-    - Weihnachten Budget planen
-    - Weihnachten sparen
-    - Geschenkebudget
-    - Weihnachten ohne Schulden
+    - Sparziel
+    - Vorsätze durchhalten
+    - Motivation sparen
 live_web:
   enabled: false
   findings: []

@@ -63,9 +63,7 @@
       "Wache laufen lassen: P4 misst dann nur noch ohne Haertung, P6 muss still bleiben"
     ],
     "regel": "P6-RUECKBAU",
-    "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md",
-    "vollzogen_am": "2026-12-27",
-    "vollzogen_durch": "Rückbau nach #1726: Pin 13.0.1 trägt den Fix, die Brücke ist überflüssig (P6)."
+    "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md"
   },
   "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md",
   "patchwerk": {
@@ -75,11 +73,11 @@
     "asset": "https://github.com/frank-hartung/franksfinanzcheck-blog/releases/download/pillow-13.0.1/pillow-13.0.1-cp312-cp312-linux_x86_64.whl",
     "nachweis": "PILLOW-IMAGEMATH-FPE-DAUERHEILUNG-HIGHEND-2026-12-26.md"
   },
-  "chronik": [
-    {
-      "datum": "2026-12-27",
-      "ereignis": "Rückbau der Härtung (P6)",
-      "beleg": "pin 13.0.1 (Patchwerk-Freigabe) trägt den Upstream-Fix; P2 prüft jetzt die ABWESENHEIT von installiere(); pillow_haertung.py bleibt als Messwerkzeug für P4."
-    }
-  ]
+  "rueckbau_durchgefuehrt": {
+    "am": "2026-12-28",
+    "beleg": "Lauf 52279288529 auf 6981692 (ubuntu-24.04, Python 3.12, gepinntes Patchwerk-Wheel 13.0.1): P6-RUECKBAU – „Pin 13.0.1 trägt den Fix ab 13.0.1\"; die Eichprobe läuft dort OHNE Härtung sauber. Gegenprobe lokal mit Pillow 13.0.0: dieselbe Probe stirbt mit SIG8.",
+    "umfang": "`installiere()` aus allen Modulen des Bildpfads entfernt (16 Dateien); `scripts/pillow_haertung.py` bleibt als P4-Messwerkzeug erhalten und ist in `OHNE_HAERTUNGSPFLICHT` der Wache ausgenommen.",
+    "regel": "Wird der Pin unter die Fix-Fassung gesenkt, muss die Härtung wieder eingeschaltet und `haertung_aktiv` auf `true` gesetzt werden – `scripts/pillow_wache.py` meldet es sonst als Befund (P4/P6).",
+    "ticket": 1749
+  }
 }
