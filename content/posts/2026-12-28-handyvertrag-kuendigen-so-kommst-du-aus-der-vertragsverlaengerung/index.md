@@ -19,6 +19,8 @@ redaktionelle_pruefung:
 
 Du hast gerade deine Handyrechnung geöffnet und bemerkst, dass dein Vertrag stillschweigend um ein weiteres Jahr verlängert wurde. Das passiert häufig, weil Mobilfunkanbieter die Kündigungsfrist geschickt in den AGB verbergen. In diesem Ratgeber zeige ich dir, wie du den Vertrag rechtzeitig kündigst, unnötige Kosten vermeidest und mit einem sinnvollen Tarifwechsel Mobilfunk sparen kannst.
 
+**Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+
 ## 1. Kosten sehen – Überblick über deinen aktuellen Handyvertrag
 
 Bevor du irgendetwas kündigst, musst du genau wissen, welche wiederkehrenden Beträge auf deinem Konto landen. Schreibe alle Positionen auf, damit du später die Gesamtkosten klar vor Augen hast.
