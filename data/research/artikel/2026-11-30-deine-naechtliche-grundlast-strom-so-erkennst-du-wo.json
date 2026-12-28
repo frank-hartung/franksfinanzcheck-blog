@@ -1,0 +1,94 @@
+{
+  "slug": "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
+  "titel": "Grundlast messen: Wie viel Strom verbraucht dein Haushalt",
+  "erzeugt": "2026-12-28 13:39 UTC",
+  "faellig": {
+    "faellig": true,
+    "prio": 1,
+    "klasse": "YMYL",
+    "grund": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 46,
+    "intervall": 45,
+    "frist": "2026-12-27",
+    "restlaufzeit": -1
+  },
+  "geo": {
+    "punkte": 6,
+    "maximum": 6,
+    "prozent": 100,
+    "offen": [],
+    "treffer": {
+      "kurzantwort": true,
+      "faq": true,
+      "quellen": true,
+      "zahlen": true,
+      "tabelle": true,
+      "faktencheck": true
+    }
+  },
+  "treffer": [
+    {
+      "titel": "Referenzseite bundesnetzagentur.de",
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "datum": "",
+      "quelle": "bundesnetzagentur.de",
+      "kanal": "web",
+      "auszug": "## Aktuelles\n[2. Ausschreibung für Langzeitkapazitäten nach StromVKG - Gebotstermin 29. Dezember 2026](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Dez26/start.html \"2. Gebotstermin \\(29.12.2026\\)\") [FAQ zum Netzanschluss von Batteriegroßspeichern](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Speicher/start.html \"Stromspeicher\") [Verfahren zur Festlegung der Allgemeinen Netzentgeltsystematik Strom (AgNes)](https://www.bundesnetzagentur.de/DE/Beschlusskammern/GBK/Ebene1_Rahmen/AgNes/start.html \"Festlegungsverfahren AgNes\")\n## Statistik und Prognose\n[Statistik zur Stromerzeugungsleistung ausgewählter erneuerbarer Energieträger - November 2026 (pdf / 181 KB) ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.pdf?__blob=publicationFile&v=60 \"zum Download: Statistik zur Stromerzeugungsleistung ausgewählter erneuerbarer Energieträger - November 2026 \\(pdf\\) \\(öffnet neues Fenster\\)\")\n[ Ausschreibungen ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/start.html)\n[ E-Mobilität: Öffentliche Ladeinfrastruktur ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/start.html)\n[ Wasserstoff ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Wasserstoff/start.html)\n[ Erneuerbare Energien/ Kraft-Wärme-Kopplung ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/start.html)\n[ Handel / Vertrieb ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/HandelundVertrieb/start.html)\n[ Kapazitätsmarkt ](https://www.bundesnetzagentur.de/DE/Fachthemen/Elektrizita",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Bundesnetzagentur",
+      "rang": 1,
+      "zitierbar": true
+    },
+    {
+      "titel": "Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün",
+      "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-prueft-sammelklage-gegen-stromanbieter-grueueuen",
+      "datum": "Thu, 29 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Der Verbraucherzentrale Bundesverband prüft eine Sammelklage gegen die Münch Energie GmbH &amp;amp; Co. KG, die hinter der Marke grüüün steht. Das Unternehmen hat kurzfristig angekündigt, die Belieferung von Privatkund:innen zum 31. Oktober 2026 einzustellen. Dabei hatte grüüün zuvor mit einer Preisgarantie von zehn Jahren geworben. &amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    },
+    {
+      "titel": "Energie-Grundversorgung: Verbraucherzentrale für mehr Schutz vor hohen Preisen",
+      "url": "https://www.vzbv.de/pressemitteilungen/energie-grundversorgung-verbraucherzentrale-fuer-mehr-schutz-vor-hohen-preisen",
+      "datum": "Tue, 20 Oct 2026",
+      "quelle": "Verbraucherzentrale – Energie",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Energie",
+      "rang": 9,
+      "zitierbar": true
+    }
+  ],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die Behauptung, dass digitale Zähler nach Eingabe einer kostenlosen PIN die aktuelle Leistung in Watt anzeigen.",
+      "stelle": "Viele neue Zähler zeigen nach Eingabe einer kostenlosen PIN nicht nur den Gesamtstand, sondern direkt die aktuelle Leistung in Watt an.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die Aussage, dass Messgeräte kostenlos bei Stadtwerken, Bibliotheken oder der Verbraucherzentrale ausgeliehen werden können.",
+      "stelle": "Solche Messgeräte kannst du dir oft kostenlos bei den Stadtwerken, in der Bibliothek oder bei der Verbraucherzentrale leihen.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Die Aussage, dass ein Blick auf den Zähler am Abend und Morgen ausreicht, ist zu pauschal, weil nicht alle Zählerarten sofortige Leistungswerte liefern.",
+      "stelle": "Ein Blick auf den Zähler am Abend und am Morgen reicht für eine ehrliche Diagnose ganz ohne Werkzeug.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    }
+  ],
+  "fehler": [],
+  "fassung_sha256": "17c285ea90adfb7f20ea7adad3ca732bed92cd52a5bd6e9e3ad5ef8efd55bf45",
+  "text_sha256": "1a5bf14923149ad7bd2b0bddc343824b209fc0b930b95d569e6321f348668e82",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
+}

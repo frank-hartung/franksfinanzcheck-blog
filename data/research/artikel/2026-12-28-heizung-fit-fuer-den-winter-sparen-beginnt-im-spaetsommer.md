@@ -1,6 +1,6 @@
 # Faktenfrische: Heizung fit für den Winter: Sparen beginnt im Spätsommer
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-28 11:34 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-28 13:39 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-28-heizung-fit-fuer-den-winter-sparen-beginnt-im-spaetsommer/index.md`
@@ -17,15 +17,8 @@
 - ✅ belegfähig · Herausgeber: Bundesnetzagentur
 - Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>
 
-> Title: Bundesnetzagentur - Energie
-> 
-> *   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)
->     *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)
-> 
-> *   [Digitales und Telekommunikation](https://www.bundesnetzagentur.de/DE/Vportal/TK/start.html)
->     *   [Energie](https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html)
->     *   [Post](https://www.bundesnetzagentur.de/DE/Vportal/Post/start.html)
->     *   [Anfragen und Beschwerden](https://www.bundesnetzagentur.de/DE/Vportal/AnfragenBeschwerden/start.ht
+> ## Aktuelles
+> [2. Ausschreibung für Langzeitkapazitäten nach StromVKG - Gebotstermin 29. Dezember 2026](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Dez26/start.html "2. Gebotstermin \(29.12.2026\)") [FAQ zum Netzanschluss von Batteriegroßspeichern](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Speicher/start.html "Stromspeicher") [Verfahren zur Festlegung der Allgemeinen Netzentgeltsystematik Strom (AgNes)](https://www.bundesnetzagentur.de/DE/Beschlusskammern/GBK/Ebene1_Rahmen/AgNes/start.html "Festlegungsve
 
 ### Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün
 
@@ -43,9 +36,13 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Neukunden erhalten saubere Rabatte und Wechselboni, während Bestandskunden oft viel zu viel zahlen.
+- **luecke** – Treue zahlt sich bei Dienstleistern leider fast nie aus.
+- **luecke** – Ein jährlicher Vergleich sichert dir dauerhaft die besten Preise.
+- **luecke** – Der Artikel nennt keinen regulatorischen Rahmen (z. B. Bundesnetzagentur) für Heizung, Strom oder Gas. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+- **luecke** – Die Aussage, dass bei Affiliate‑Links für den Nutzer keine Mehrkosten entstehen, wird nicht belegt.
 
 ## Offene GEO-Punkte
 

@@ -1,12 +1,12 @@
 # Faktenfrische: Notgroschen anlegen: So parkst du dein Geld 2026 klug
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-27 11:25 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-28 13:39 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** frisch geprüft vor 2 Tagen (Intervall 45 Tage) (Klasse: YMYL)
-- **GEO-Reife:** 4/6 (67 %)
+- **Fälligkeit:** frisch geprüft vor 1 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Notgroschen anlegen, Tagesgeld Vergleich, Geld sicher parken, Zinsen notfallgeld, Notgroschen, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren, Bank, anlegen
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
 
@@ -53,20 +53,22 @@
 
 > Das Eurosystem hat heute ein Positionspapier mit operativen Vorschlägen veröffentlicht, die den EU‑Aufsichtsrahmen vereinfachen, die Festlegung der Eigenkapitalanforderungen einheitlicher und effizienter gestalten und gleichzeitig die Widerstandsfähigkeit des europäischen Bankensektors wahren sollen.
 
-### Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung | Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht
+### The Bundesbank’s Forecast for Germany: German economy in an upswing | Government spending is supporting economic activity – inflation remains elevated
 
 - ✅ belegfähig · Herausgeber: Deutsche Bundesbank · Fri, 18 Dec 2026
-- Quelle: <https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294>
+- Quelle: <https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410>
 
-> Die Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung. Die Konjunktur zeigte sich stärker als in der Juni-Prognose erwartet, erklärte Bundesbankpräsident Joachim Nagel. Der Aufschwung wird in den kommenden Jahren von drei Triebkräften getragen: Höhere Staatsausgaben, steigende Exporte sowie eine sich nach und nach erholende private Binnennachfrage. E
+> In its current Forecast for Germany, the Deutsche Bundesbank is expecting a sustained upswing. Economic activity was stronger than expected in the June forecast,” Bundesbank President Joachim Nagel explained. In the coming years, the upswing will be driven by higher government spending, rising exports and a gradual recovery in private domestic demand. Inflation remains elevated.
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Behauptung, Girokonto habe keine Verzinsung und sei deshalb ungeeignet (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710>)
+- **luecke** – Angabe eines Tagesgeldzinses von 3,5 % ohne Quelle (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140>)
+- **luecke** – Angabe der EU‑Einlagensicherung von 100.000 € ohne Quelle (Beleg: <https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100>)
+- **luecke** – Angabe des Sparer‑Pauschbetrags von 1.000 € (Stand 2024/2025/2026) ohne Quelle (Beleg: <https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712>)
 
 ## Offene GEO-Punkte
 
-- Belegkette im Frontmatter (`quellen:` → citation-Schema)
 - Mindestens eine Tabelle (extrahierbare Struktur)

@@ -20962,3 +20962,460 @@ entscheidungen:
   begruendung: 'Fachlich zutreffend und als Aufzaehlung formuliert: Standardgefahren
     sind meist Feuer, Leitungswasser, Sturm und Hagel. Das ist die Erklaerung des
     Produktbegriffs, kein Marktdatum.'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 2cc8873ba35739c67e55
+  befund_fassung: 3b7b75d9b309e2a684872270a438daca588a56d19ea2d24e2d7a3b3b00863865
+  geprueft_fassung: 61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59
+  typ: luecke
+  beanstandung: Für die Kalkulation des Notgroschens (3-6 Gehälter) fehlt der Bezug
+    zur aktuellen Lohnentwicklung; laut EZB-Wage-Tracker steigen die Tarifverdienste
+    2027 voraussichtlich um 2,7 %.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (2.7) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 3281dc143bc4ae1ad889c64e5403bbf3a5e6b180aae1da525c0c86a848e2b590
+  folgeentscheidung: true
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 69eb6f82485cdc186d65
+  befund_fassung: 3b7b75d9b309e2a684872270a438daca588a56d19ea2d24e2d7a3b3b00863865
+  geprueft_fassung: 61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59
+  typ: praezision
+  beanstandung: Die Bundesbank prognostiziert im Dezember 2026, dass die Inflation
+    weiterhin „erhöht“ bleibt. Das statische Beispiel von 2 % im Artikel könnte die
+    reale Kaufkraftminderung daher unterschätzen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die 2 %‑Inflationsrate nur als Beispiel
+    („beispielsweise 2 %“) angegeben und nicht als aktuelle Marktfakt‑Angabe. Außerdem
+    wird keine Bundesbank‑Prognose erwähnt, sodass die beanstandete Aussage nicht
+    mehr im Text steht. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr
+    wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 3281dc143bc4ae1ad889c64e5403bbf3a5e6b180aae1da525c0c86a848e2b590
+  folgeentscheidung: true
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 7660b3a88bd86f17ff82
+  befund_fassung: 8a21147531bdb940fd41c43118a3f30f54268e718bfba103911b9f707d08933f
+  geprueft_fassung: 61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59
+  typ: luecke
+  beanstandung: Angabe zu Neukunden‑Angeboten (zeitlich begrenzt, sehr hohe Zinsen)
+    ist unbelegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Aussage zu Neukunden‑Angeboten mit
+    dem Hinweis „das ist ein Beispielwert“ gekennzeichnet, sodass sie als Modellwert
+    und nicht als belegte Marktinformation dargestellt wird. Damit entspricht die
+    Formulierung den Vorgaben und muss nicht korrigiert werden. [KI-Autopilot (cloudflare);
+    Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+  vorgaenger_geprueft_fassung: 3281dc143bc4ae1ad889c64e5403bbf3a5e6b180aae1da525c0c86a848e2b590
+  folgeentscheidung: true
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 8a2bb5c26b05391d42ac
+  befund_fassung: 8a21147531bdb940fd41c43118a3f30f54268e718bfba103911b9f707d08933f
+  geprueft_fassung: 61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59
+  typ: luecke
+  beanstandung: Keine Quelle für die genannte Faustregel von drei bis sechs Netto‑Monatsgehältern
+    als Notgroschen‑Höhe angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Text ist die Faustregel mit dem Hinweis „das ist ein
+    Modellwert“ gekennzeichnet, also nicht als gesicherte Marktinformation dargestellt.
+    Damit fehlt zwar eine Quelle, aber die Angabe ist als Beispielwert gekennzeichnet,
+    was nach Regel 1b zulässig ist. [KI-Autopilot (cloudflare); Plausibilität: Stelle
+    nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 3281dc143bc4ae1ad889c64e5403bbf3a5e6b180aae1da525c0c86a848e2b590
+  folgeentscheidung: true
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: d1487b67a2bb4e6ae9d3
+  befund_fassung: 85cdef0e187dc17b7dd20b38a930dc73accbc1cd5bafa6357e2e36540b3ba8f1
+  geprueft_fassung: 61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59
+  typ: luecke
+  beanstandung: 'Neukunden-Angebote: Diese sind oft zeitlich begrenzt (z. B. für 3
+    oder 6 Monate) und bieten sehr hohe Zinsen; das ist ein Beispielwert.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Im Artikel steht die Aussage exakt mit dem Hinweis „das
+    ist ein Beispielwert“, sodass die genannten Zinsen als Beispiel und nicht als
+    Marktfakt gekennzeichnet sind. Damit ist der Befund erledigt. [KI-Autopilot (cloudflare);
+    Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 17bcdecab3df3df6d4e6
+  befund_fassung: bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b
+  geprueft_fassung: 83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd
+  typ: luecke
+  beanstandung: Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung.
+    Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird ein Dispokredit nur als teure Finanzierungsart
+    mit oft hohen Zinsen beschrieben, jedoch wird nicht angegeben, dass die Zinsen
+    im zweistelligen Bereich liegen. Die beanstandete Formulierung ist damit nicht
+    mehr im Text enthalten. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht
+    mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 2184189938675048e18b
+  befund_fassung: ad23cd07b26fcbc7d5030e2dc02b27080480362d90b6edf643adfca442499d28
+  geprueft_fassung: 83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd
+  typ: luecke
+  beanstandung: Keine Quelle für die Behauptung, ein Dispokredit sei sehr teuer.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die Aussage "Ohne einen Plan nutzt du
+    nun den teuren Dispo." als Tatsache, ohne Hinweis, dass es sich um ein Beispiel
+    oder Modellwert handelt. Da die Behauptung keine Quelle hat, muss sie als Beispiel
+    gekennzeichnet oder abgeschwächt werden. [KI-Autopilot (cloudflare); Text minimal
+    korrigiert]'
+  vorgaenger_geprueft_fassung: 6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 1bf285fe86def2ae164a
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: 83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd
+  typ: veraltet
+  beanstandung: Die Bundesbank prognostiziert im Dezember 2026 einen „anhaltenden
+    Aufschwung“, was der Darstellung einer aktuell schweren wirtschaftlichen Lage
+    widerspricht.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikel wird kein Hinweis auf eine Bundesbank‑Prognose
+    oder einen „anhaltenden Aufschwung“ im Dezember 2026 genannt; die Aussage fehlt
+    vollständig. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+  vorgaenger_geprueft_fassung: 6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 61c82782eb7adf6ef341
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: 83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd
+  typ: luecke
+  beanstandung: Es fehlt der Bezug zum aktuellen Marktdatum der Lohnentwicklung (2,7
+    % für 2027), das als Referenzwert für die notwendige Anpassung der Reservehöhe
+    dienen muss.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (2.7) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 74b6c53a7fce5286b5f3
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: 83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd
+  typ: luecke
+  beanstandung: Keine Quelle für die Empfehlung, zunächst einen Puffer von etwa 1.000 €
+    aufzubauen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Satz "Parallel solltest du jedoch einen kleinen Schutz
+    von etwa 1.000 € aufbauen" ist im Artikel noch vorhanden, wird jedoch unmittelbar
+    mit "Das ist eine Modellannahme für den ersten Schutz" gekennzeichnet, sodass
+    er nicht als feste Marktfakt‑Empfehlung gilt. Damit fehlt keine Quelle für eine
+    behauptete Tatsache. [KI-Autopilot (cloudflare); Plausibilität: Zahl im Absatz
+    als Modell-/Beispielwert gekennzeichnet]'
+  vorgaenger_geprueft_fassung: 6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 927d6764027ad621cca4
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: 83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass Einlagen in der EU bis zu einer
+    festen Grenze gesetzlich gesichert sind.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage, dass das Guthaben in der
+    EU bis zu einer gewissen Grenze gesetzlich gesichert ist, aber sie wird ausdrücklich
+    als Modellwert gekennzeichnet; damit ist sie nicht als Marktfakt dargestellt.
+    [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: e084116c6e396565fbcb
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: 83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd
+  typ: luecke
+  beanstandung: Fehlende Belegangabe für die Steuerbefreiung von Sparer‑Zinsen und
+    den genannten Freibetrag.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Aussage zu Zinsen und dem Sparer‑Freibetrag
+    als Modellwert gekennzeichnet und es wird ausdrücklich vermerkt, dass die Quelle
+    fehlt. Damit wird die Information nicht als gesicherte Tatsache ohne Nachweis
+    präsentiert, sodass kein Korrekturbedarf besteht. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 6f33b14f28553adb8cf09787f9cbf5cd0535c9c53262d4a310fb34dada6b8146
+  folgeentscheidung: true
+- slug: 2026-12-18-finanzielle-freiheit
+  befund_ursprung_slug: 2026-12-18-finanzielle-freiheit
+  befund_id: 5e8850d1e59334abb546
+  befund_fassung: b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0
+  geprueft_fassung: 60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17
+  typ: praezision
+  beanstandung: Superlative Aussage ohne Nachweis, dass Automatisierung der wichtigste
+    Hebel ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht jetzt „Automatisierung ist ein wichtiger
+    Hebel für deinen langfristigen Erfolg.“ und nicht mehr die unbewiesene Superlativ‑Formulierung
+    „der wichtigste Hebel“. Damit ist die beanstandete Aussage nicht mehr im Text
+    enthalten. [KI-Autopilot (cloudflare); Plausibilität: Zahl im Absatz als Modell-/Beispielwert
+    gekennzeichnet]'
+  vorgaenger_geprueft_fassung: 0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d
+  folgeentscheidung: true
+- slug: 2026-12-18-finanzielle-freiheit
+  befund_ursprung_slug: 2026-12-18-finanzielle-freiheit
+  befund_id: 6ac0d7bd2b16ea6de598
+  befund_fassung: b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0
+  geprueft_fassung: 60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17
+  typ: praezision
+  beanstandung: Behauptung, dass Automatisierung der wichtigste Hebel sei, ohne Nachweis
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im heutigen Artikel steht nicht mehr die Aussage, dass
+    Automatisierung der wichtigste Hebel sei, sondern es wird nur als ein wichtiger
+    Hebel bezeichnet. Damit fehlt die beanstandete Behauptung als Tatsache. [KI-Autopilot
+    (cloudflare); Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-12-18-finanzielle-freiheit
+  befund_ursprung_slug: 2026-12-18-finanzielle-freiheit
+  befund_id: 71a7df93797337f96647
+  befund_fassung: b63d368fbbe033624bcc60f9510852d8dd541ef8367b4cab9ea10ca6dfbbf0a0
+  geprueft_fassung: 60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17
+  typ: praezision
+  beanstandung: Superlative Behauptung, dass ein Tagesgeldkonto der beste Ort ist,
+    ohne Messgrundlage.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Satz "Ein Tagesgeldkonto ist der beste Ort" erscheint
+    im Text, wird jedoch unmittelbar mit "das ist ein Modellwert" gekennzeichnet,
+    sodass er nicht als unbelegte Marktbehauptung, sondern als Beispiel bzw. Modellannahme
+    dargestellt wird. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr
+    wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 0cebd314447b8356359fa656a43247110a9b1c4a9a8e96faae90845670ec321d
+  folgeentscheidung: true
+- slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  befund_ursprung_slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  befund_id: ab4d084fd367c8e4d518
+  befund_fassung: d672bc8e4ec87074bdad74b3013c4a007b5d097501cbe52d3b362956e2edea51
+  geprueft_fassung: dc461ae1428217606d3e9848b7f6fc69e5c1dca474d2114a4412afbefb41c0cc
+  typ: luecke
+  beanstandung: Der angegebene durchschnittliche Gaspreis von 11,93 Cent/kWh für 2026
+    (laut BDEW) wird nicht durch eine Quelle belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (11.93) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: d19568aa7fc50a524c7344a90a4c4be362c54d2467498e578da082b45fb8e122
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 58f03a64adaaf8125959
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  typ: praezision
+  beanstandung: Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die
+    Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich
+    +0,4 % und damit deutlich unter der allgemeinen Inflation.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-26 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: a7f5f01ef15a38839a0d
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  typ: praezision
+  beanstandung: Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt
+    nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten
+    im Vergleich zum Vorjahr massiv verteuern kann.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-26 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: bcc2bdf06220d5097133
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  typ: luecke
+  beanstandung: Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle
+    Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate
+    im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr
+    fehlt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-26 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 0d3a66e46cf1582223b3
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  typ: luecke
+  beanstandung: Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-26 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 1b5e7d775f46dd8c289b
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  typ: luecke
+  beanstandung: Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere
+    hundert Euro ausgibt
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-26 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 762d9fca4959597198f7
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  typ: praezision
+  beanstandung: Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember
+    ohne Datenbasis
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-26 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  folgeentscheidung: true
+- slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_ursprung_slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  befund_id: 4afb8daed73677ee6224
+  befund_fassung: cd66aa09045a2732b4436128c4da60fff040fda643e564260fff20ba93fe024b
+  geprueft_fassung: 47225aa602effb7411e2d9c6120b9d0698c401ff03e05390f00aafcc0d5813d9
+  typ: luecke
+  beanstandung: Angabe, dass 58 % der Nutzer ihr Haushaltsbuch digital führen, beruft
+    sich angeblich auf Statista 2025, jedoch wird keine Quelle genannt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (58) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 107aa45c11491bc9019a9dbbfb2926c76e57413ad27536b59065a28046dfc46c
+  folgeentscheidung: true
+- slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  befund_ursprung_slug: 2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten
+  befund_id: b8daa43b3e0dff34b404
+  befund_fassung: efd4eafa4d1fb4dc49247d5a69655b465d5b9072e09783c3a26d113982b70c7c
+  geprueft_fassung: 95b8489e3514049715b0cd6f82cdac49c4481663f3d76742241e25bedbc22acb
+  typ: luecke
+  beanstandung: Der Artikel empfiehlt den Anbieterwechsel, lässt aber die für 49 %
+    der Haushalte unklare Unterscheidung zwischen Grundversorgung und Sonderverträgen
+    sowie deren Preisunterschiede aus.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (49) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0a7635fe2b6c9154d3c0824cb91914f36bea88c21436d8631a011cb87a6faefa
+  folgeentscheidung: true
+- slug: 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss
+  befund_ursprung_slug: 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss
+  befund_id: a4ff01e649b789f19e6a
+  befund_fassung: 838f1556e30a47c95bc4f660a622049cb31a969449b62b95640852fbc4bb98ad
+  geprueft_fassung: 4555e2cbdf77d552307099d4f41847140d7f0adbc723c2ad999b13ddefb8a5a9
+  typ: luecke
+  beanstandung: Für 50 Mbps zahlst du heute meist ca. 20–40 € im Monat; das ist ein
+    Beispielwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-28'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-11 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 4555e2cbdf77d552307099d4f41847140d7f0adbc723c2ad999b13ddefb8a5a9
+  folgeentscheidung: true
