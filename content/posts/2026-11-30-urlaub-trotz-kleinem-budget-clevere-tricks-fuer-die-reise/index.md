@@ -32,8 +32,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: cb14da5b6580a0d0162126f42df0cd8c75b677e942140d43248966ab981e4a06
-    geprueft_am: 2026-11-30
+    sha256: 184a3271d76ee860f06f0297cce120659af5627b0deb1cfbbc0330497a77afb9
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Urlaub buchen: Hinweise zu Angeboten und Buchungsproblemen"

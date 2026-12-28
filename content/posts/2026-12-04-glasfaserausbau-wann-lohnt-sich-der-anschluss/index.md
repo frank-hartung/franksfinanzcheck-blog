@@ -23,8 +23,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 31b1951a2d7a3852990ebac80803e594fc06a453efffb8704020f41e077544d0
-    geprueft_am: 2026-12-04
+    sha256: 848fee974ee232ac090d1af2e1ff6fc6b9ac81fa56d36f5a795db3c6db5d641a
+    geprueft_am: 2026-12-28
 pin_title: "Glasfaserausbau: Wann lohnt sich der Anschluss?"
 pin_description: "*Werbung | Glasfaserausbau: Wann lohnt sich der Anschluss? – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen… Mehr Spartipps auf FranksFinanzcheck! #glasfaseranschluss #schnelles #internet"
 faktencheck: 2026-12-04

@@ -23,8 +23,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: f634d9d1b91a3aef521279092e4e0e2509b02714a4a0235d426fdc00e88aa1e4
-    geprueft_am: 2026-12-09
+    sha256: e5df2c3dde8e6b113b36050514fe87bea5ca54f0565f248fdcc3220396df9e21
+    geprueft_am: 2026-12-28
 pin_title: "Zweite Welle Gaspreis-Anpassung: Jetzt sichern"
 pin_description: "*Werbung | Zweite Welle Gaspreis-Anpassung: Jetzt sichern – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen, Checklisten… Mehr Spartipps auf FranksFinanzcheck! #gastarif #wechseln #heizkosten"
 faktencheck: 2026-12-09
