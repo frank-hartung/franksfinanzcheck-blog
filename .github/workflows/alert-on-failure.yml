@@ -279,6 +279,17 @@ on:
       - "Vorgangs-Abschluss (Abschlussvermerk an die Meldung)"   # schließt Meldungen ab – fällt er aus, bleiben Issues offen, ohne dass es jemand merkt
       - "Werkbank (Antwortwerk & Werkzeuge)"   # Antwortwerk – still rot = Auskünfte unbemerkt kaputt
       - "YMYL-Siegelwache"   # GATE DES AUFTRAGS: YMYL-Siegel auf push/main – rot ohne Meldung
+      # BLINDSTELLE GESCHLOSSEN (28.12.2026 – D9 der alerting_heartbeat):
+      #   Dieser Workflow ist der EINZIGE Schließpfad der Reproduktionswache
+      #   (`ki_cover_herkunft.py --pruefen`): Ändert sich der Renderer, nennt die
+      #   Wache die Entscheidung „Cover neu rendern, dann Beleg nachziehen" – und
+      #   ausführen konnte das vorher niemand. Er ist kein Einmal-Lauf, sondern
+      #   eine Portionenkette: Solange die Warteschlange gefüllt ist, stößt er
+      #   die nächste Portion selbst an. Fällt er still aus, bleibt die Wache
+      #   eine Dauermeldung und der Deploy steht an genau dieser Stufe – genau so,
+      #   wie er am 27.12.2026 stand. Deshalb gehört er auf die Wacht-Liste und
+      #   nicht in die begründeten Ausnahmen.
+      - "Cover neu rendern (Renderwechsel ausführen)"   # einziger Schließpfad der Reproduktionswache – Portionenkette, Stillstand = Dauermeldung ohne Signal
     types:
       - completed
 

@@ -33,5 +33,42 @@ nicht darin, 98 Texte umzuschreiben.
 
 ## Noch offen für den Betreiber
 
-- **Die Betreiber-Unterschrift** für die 94 Freigaben (D13/D24). Der einzige Akt,
-  den kein Agent ersetzen kann.
+**Korrektur 28.12.2026 – der frühere Eintrag war falsch.**
+
+Bisher stand hier: *„Die Betreiber-Unterschrift für die 94 Freigaben (D13/D24).
+Der einzige Akt, den kein Agent ersetzen kann.“* Das war eine Fehlzählung und
+ist zurückgenommen. Drei Gründe, jeder mit Beleg:
+
+1. **Die 94 sind keine ausstehenden Freigaben.** Im Register sind 94 Befunde
+   bereits als `FREIGEGEBEN` geführt (A 29, R2 27, B2 19, R1 13, C 6). Eine
+   Unterschrift für bereits Freigegebenes wäre eine Unterschrift für nichts.
+2. **Das Betriebsmodell verlangt ausdrücklich keine.** `data/betriebsmodell.yaml`
+   führt den Auftrag des Inhabers vom 06.12.2026 wörtlich: *„Da brauche ich
+   keinerlei menschliche Freigabe, Bestätigungen oder sonstige Probleme.“*
+   D24 wiederholt es: Entscheidungen tragen „KI-Autopilot“, nur **D13** braucht
+   weiter einen Menschen.
+3. **Die Freigaben, die D13 tatsächlich verlangt, sind bereits belegt.**
+   `data/betreiber_abzeichnung_ki_register.yaml` führt zwei Prüfvermerke mit
+   zusammen zehn Betreiber-Freigaben und ihrem Text-Hash. Regel Z5 der
+   `ki_abzeichnung_wache` verlangt genau diese Belege im Ledger – sie stehen
+   dort. Die Wache meldet **0 Blocker**.
+
+### Was wirklich offen ist
+
+- **Zwei YMYL-Siegel, deren Fachprüfung am 2027-01-05 fällig wird** (Stand
+  28.12.2026: in 8 Tagen). Beide Siegel sind gültig, der Termin ist die
+  nachgelagerte Prüfung, kein Ausfall:
+
+  | Slug | Prüfer | Geprüft | Nächste Prüfung |
+  |---|---|---|---|
+  | `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` | Redaktion FranksFinanzcheck | 2026-11-21 | **2027-01-05** |
+  | `2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen` | Frank Hartung | 2026-11-21 | **2027-01-05** |
+
+  Das ist der einzige Akt, den kein Agent ersetzen kann – und er ist terminiert,
+  nicht offen.
+
+### Was kein Betreiber-Akt ist
+
+- Der P6-Rückbau der Pillow-Härtung (#1749) ist am 28.12.2026 mit Beleg
+  durchgeführt (#1798), die Folge-Signatur des Integritäts-Locks nachgezogen
+  (#1800). Kein Handlauf nötig.
