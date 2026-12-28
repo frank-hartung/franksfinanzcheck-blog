@@ -2,14 +2,14 @@
   "target": 6,
   "ready": 0,
   "pool_size": 12,
-  "generated_at": "2026-12-28T11:46:56Z",
+  "generated_at": "2026-12-28T12:13:19Z",
   "candidates": [
     {
       "slug": "2026-12-26-essensplan-woche-weniger-spontankaeufe-mehr-geld",
       "ready": false,
       "sha256": "c6750f90fe8615af7895252fc2568dc9eeb81eb8b9ef05bb466c367c9a4b6ce8",
       "flesch": 61.1,
-      "measured_at": "2026-12-28T11:45:03Z",
+      "measured_at": "2026-12-28T12:10:58Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Rezeptauswahl – Wähle Gerichte für sieben Tage, die Zutaten teilen.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Rezeptauswahl – Wähle Gerichte für sieben Tage, die Zutaten teilen.",
@@ -31,7 +31,7 @@
       "ready": false,
       "sha256": "e3cf88a20fbc99e4bc9b3c03411c7003f7bac06758858331d8303a62b7c1856c",
       "flesch": 61.1,
-      "measured_at": "2026-12-28T11:45:27Z",
+      "measured_at": "2026-12-28T12:11:29Z",
       "reason": "Textverständnis-Gate nicht bestanden: R17-KEYWORD-DOPPEL: Verb „vergleichen“ steht zweimal im selben Satz: „Wer jetzt seine Kosten prüfen möchte, kann hier direkt vergleichen:   Reiseangebote vergleichen.“ – Keyword in eine fertige Satzscha",
       "details": [
         "🛑 2026-12-26-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
@@ -55,7 +55,7 @@
       "ready": false,
       "sha256": "ef44a627c1d2c0b6730ca4220294f7511681f142cf1c3ba270fdd1e45283f734",
       "flesch": 60.2,
-      "measured_at": "2026-12-28T11:45:55Z",
+      "measured_at": "2026-12-28T12:12:03Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-26-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -79,7 +79,7 @@
       "ready": false,
       "sha256": "27387ff1b837ada3ccb4e3828e7044a924b2401036c0bb20a589da8373ba4711",
       "flesch": 61.1,
-      "measured_at": "2026-12-28T11:45:57Z",
+      "measured_at": "2026-12-28T12:12:05Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1207 Wörter / 8924 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1207 Wörter / 8924 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -100,7 +100,7 @@
       "ready": false,
       "sha256": "4573f42e1d4ddad5d97e606f584f509b49b9612ee4fecbeecb73384dc28bc213",
       "flesch": 66.5,
-      "measured_at": "2026-12-28T11:46:22Z",
+      "measured_at": "2026-12-28T12:12:37Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
         "🛑 2026-12-26-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
@@ -123,7 +123,7 @@
       "ready": false,
       "sha256": "869df512c4f739b47fadcbc4a17379b9d55f553a2f206210bf83f19d504078fb",
       "flesch": 62.1,
-      "measured_at": "2026-12-28T11:46:24Z",
+      "measured_at": "2026-12-28T12:12:40Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 832 Wörter / 6010 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 832 Wörter / 6010 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -144,7 +144,7 @@
       "ready": false,
       "sha256": "d08e1e53097cbd80b9a02bb7c721489695a4396a6c580c4bc3402c17e0acf2a2",
       "flesch": 61.1,
-      "measured_at": "2026-12-28T11:46:49Z",
+      "measured_at": "2026-12-28T12:13:11Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
         "🛑 2026-12-26-stromspar-apps-so-findest-du-stromfresser-im-haushalt: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
@@ -167,7 +167,7 @@
       "ready": false,
       "sha256": "dba80961233f886f0c728b8096bcc08b5de4aa6489927001de104954e1809b9c",
       "flesch": 63.1,
-      "measured_at": "2026-12-28T11:46:50Z",
+      "measured_at": "2026-12-28T12:13:12Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1027 Wörter / 6955 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1027 Wörter / 6955 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
@@ -189,7 +189,7 @@
       "ready": false,
       "sha256": "33bf496355ed76986f8df05a7a692d878204c36130c29924ebcfa7d5406b2ffd",
       "flesch": 63.4,
-      "measured_at": "2026-12-28T11:46:51Z",
+      "measured_at": "2026-12-28T12:13:14Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
@@ -211,7 +211,7 @@
       "ready": false,
       "sha256": "7d7f80b524e1212f5af7775e2c75bc7e0292eb8d6dc63595184f0ef4d9dc5856",
       "flesch": 60.1,
-      "measured_at": "2026-12-28T11:46:53Z",
+      "measured_at": "2026-12-28T12:13:16Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Monatlicher Vergleich – Setze den neuen Stand nach 30 Tagen wieder ein, berechne die Differenz.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Monatlicher Vergleich – Setze den neuen Stand nach 30 Tagen wieder ein, berechne die Differenz.",
@@ -233,7 +233,7 @@
       "ready": false,
       "sha256": "750230c929209173478cf102e120c369fbe8fbf5303130776eb2784a48d2ba48",
       "flesch": 58.8,
-      "measured_at": "2026-12-28T11:46:55Z",
+      "measured_at": "2026-12-28T12:13:18Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Koppeln – Drücke den Pair‑Knopf an beiden Powerline‑Adaptern innerhalb von 2 Minuten.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Koppeln – Drücke den Pair‑Knopf an beiden Powerline‑Adaptern innerhalb von 2 Minuten.",
@@ -255,7 +255,7 @@
       "ready": false,
       "sha256": "6c25e9db52d1323cb7a43f06681a274e5c498daa100d1fd6622703c24eccb75f",
       "flesch": 62.5,
-      "measured_at": "2026-12-28T11:46:56Z",
+      "measured_at": "2026-12-28T12:13:19Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1045 Wörter / 7580 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1045 Wörter / 7580 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -273,26 +273,8 @@
     }
   ],
   "measurement": {
-    "kind": "partial",
-    "run_id": "52278911227",
+    "kind": "full",
+    "run_id": "52290309124",
     "run_attempt": "1"
-  },
-  "recert": {
-    "at": "2026-12-28T11:46:56Z",
-    "renewed": [
-      "2026-12-26-essensplan-woche-weniger-spontankaeufe-mehr-geld",
-      "2026-12-26-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-      "2026-12-26-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
-      "2026-12-26-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
-      "2026-12-26-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
-      "2026-12-26-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
-      "2026-12-26-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
-      "2026-12-26-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
-      "2026-12-26-waeschetrockner-kosten-im-vergleich",
-      "2026-12-26-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
-      "2026-12-26-wlan-repeater-vs-powerline",
-      "2026-12-26-wlan-verbessern-verstaerker-oder-mesh-was-passt"
-    ],
-    "tool": "scripts/reserve_recert.py"
   }
 }
