@@ -1,6 +1,6 @@
 # HIGHEND-SANIERUNG DAUERHAFT – Sanierungsplan für alle 20 offenen Issues
 
-**Stand:** 28.12.2026 · **Basis:** `main` @ `cb7874cd` (Arbeitsbranch `arena/f526d16c-franksfinanzcheck-blog`, identisch mit `origin/main`) · **Status:** Umsetzung gestartet (Phase 0 + Phase 4 konkret + Phase-1-Vorbereitung im selben Branch; Baseline: `docs/HIGHEND-SANIERUNG-BASELINE-2026-12-28.md`) · **Auftrag:** „Bitte dauerhaft vollständig auf Highend-Level einer Profi-Agentur beheben“ – keine Einzel-Patches, keine Brücken, die einen Defekt nur erklären.
+**Stand:** 28.12.2026 · **Basis:** `main` @ `cb7874cd` (Arbeitsbranch `arena/f526d16c-franksfinanzcheck-blog`, identisch mit `origin/main`) · **Status:** Umsetzung läuft (Phase 0 + Phase 4 konkret + Phase-1-Vorbereitung im selben Branch; **D1/D2 freigegeben 28.12.2026** – Phase-3-Slots im externen Takt-Worker und Phase-2-Pilot der Writer-App-Migration umgesetzt, Deploy bzw. App-Anlage bleiben dokumentierte Operator-Schritte mit fail-closed-Defaults); Baseline: `docs/HIGHEND-SANIERUNG-BASELINE-2026-12-28.md`) · **Auftrag:** „Bitte dauerhaft vollständig auf Highend-Level einer Profi-Agentur beheben“ – keine Einzel-Patches, keine Brücken, die einen Defekt nur erklären.
 
 ---
 
@@ -176,8 +176,8 @@ Ausgangslage, gemessen: Tagesziel 2, IST 0 (25.12. öffentlich 0/2, #1701; 28.12
 
 | ID | Entscheidung | Betrifft | Ohne sie gilt |
 |---|---|---|---|
-| **D1** | Externer Cron-Trigger (Cloudflare) + enges Dispatch-Token erlaubt? | #1515, Phasen 3/5 | Nur Option B (Fenster verbreitern); #1515 bleibt Restrisiko |
-| **D2** | GitHub-App „FFC Writer“ anlegen (least privilege, kurzlebige Tokens)? | #1748, Phase 2 | Writer-Migration nur über PAT – schwächer, muss als Abweichung dokumentiert werden |
+| **D1** | Externer Cron-Trigger (Cloudflare) + enges Dispatch-Token erlaubt? | #1515, Phasen 3/5 | **FREIGEGEBEN 28.12.2026** – Worker-Slots umgesetzt (fail-closed, `DISPATCH_ENABLED=false`); Deploy + 14 Tage Shadow = Operator-Schritt (Runbook `cloudflare/automation-takt/README.md`) |
+| **D2** | GitHub-App „FFC Writer“ anlegen (least privilege, kurzlebige Tokens)? | #1748, Phase 2 | **FREIGEGEBEN 28.12.2026** – Submit-Kern + Pilot umgesetzt (fail-closed); App-Anlage + Secrets = Operator-Schritt (Runbook `docs/WRITER-APP-BETRIEB.md`) |
 | **D3** | Fachprüfungs-Kapazität/Kadenz für FACHFREIGABE (8 wartend) | #1690/#1699, Phase 5 | Lane bleibt geschlossen; Tagesziel hängt an AUTO allein |
 | **D4** | Zeitpunkt der n8n-Host-Abnahme (Pin 3.7.4) | #1809 | Wache bleibt zu Recht rot (Alarm, kein Fehler) |
 | **D5** | Rechtliche Bestätigungen #1233 + §5-Abnahme #1028 | Fristen | Beide Issues bleiben offen/überfällig |
@@ -277,6 +277,8 @@ gh api repos/frank-hartung/franksfinanzcheck-blog/check-suites/<suite-id>/check-
 - [x] **Phase 4 (konkret):** Pillow-Freigabe mit Timeout + `env:` statt `${{ }}` in `run:` (Premium-Audit `--strict` wieder Exit 0), Startseiten-Fallback im realen Partial wiederhergestellt (D6-Entscheidung umgesetzt), Cover-Push über `git_sync.sh --push-only`, Cover-Schutztest uhrfest, Faktenfrische-Sockel 23 → 27 nachgemessen
 - [x] **Phase 1 (Vorbereitung):** Python-3.12-Standard in allen Workflows + Drift-Test (#1744-Ursache beseitigt), Pillow-Lauffähigkeit benennt Plattform/Python fail-closed in jeder Kennung (#1794)
 - [ ] **Phase 1 (Wheel-Neubau):** CI-Bau des reparierten Wheels + Pin mit PEP-508-Markern nach Merge der Freigabe-Härtung (lokal weder 3.12 noch Asset-Download verfügbar)
-- [ ] **Phase 2/3/5/6/7:** wie geplant; blockiert durch D1/D2/D3 (Operator) bzw. durch Phase-4-Schedule-Grün als Vorbedingung
+- [x] **Phase 3 (Code, D1 freigegeben):** Exakte Slots im bestehenden Takt-Worker (Content-Engine 06:10/14:10/17:40, Kadenz-Endkontrolle 10:35/16:35/19:35/21:35 Mo/Mi/Fr, Blog-Health 05:45, Governance Mo 05:15 UTC) mit SHA-256-Idempotenzschlüssel `slot-<…>` (vor POST im DO gespeichert), Shadow-Dedupe gegen GitHub-Cron, strikte Laufbuch-Lesung, 27 Worker-Tests grün; die vier Ziel-Workflows akzeptieren `scheduled_for`/`idempotency_key`/`dispatch_source` als Dispatch-Inputs. Offen (Operator): Deploy (Beobachtung → Aktiv), 14 Tage Shadow, dann GitHub-Crons der vier Workflows abschalten, Lag-p95-Ausweis
+- [x] **Phase 2 (Pilot, D2 freigegeben):** Submit-Kern `scripts/writer_submit.py` (Branch `automation/<workflow>-<run-id>` + PR, genau ein Rebase-Versuch, Konflikt = harter Fehler, **niemals** Force-Push, fail-closed ohne Token; hermetischer Selbsttest mit Bare-Remote + `gh`-Stub: PR-Weg/No-op/Never-Force), Inventur erkennt `writer_submit` als PR-Schreibweg (85 Schreiber), erster Pilot `kennzahlen-radar.yml` migriert (App-Token SHA-gepinnt, Checkout nur mit App-Token, `GITHUB_TOKEN` nur `read`, Submit statt Direkt-Push). Live-Befund: Die drei aktiven Rulesets auf `main` enthalten **keine** `pull_request`-Regel – PR-Pflicht wird erst nach vollständiger Migration scharf geschaltet. Offen (Operator): App „FFC Writer“ + Secrets (Runbook `docs/WRITER-APP-BETRIEB.md`), Pilot-Abnahme, Wellen-Rollout, Ruleset + `docs/WRITER-ABNAHME.md`
+- [ ] **Phase 5/6/7:** wie geplant; Phase 5 braucht D3 (Fachprüfungskapazität), Phase 6/7 Operator-Evidenz (D4/D5); Phase-4-Schedule-Grün bleibt Vorbedingung für die globale Abnahme
 
 *Planung erstellt 28.12.2026 auf Basis der Issue-/Run-/PR-Evidenz und lokaler Reproduktion. Umsetzung startet mit Phase 0 + Phase 1; Phase 2 (Writer) und Entscheidung D1 (Scheduler) sind die kritischen Pfade für „dauerhaft“.*
