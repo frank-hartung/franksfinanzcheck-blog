@@ -432,6 +432,22 @@ und `SECURITY.md`.
 
 ## Pillow-Härtung: die ImageMath-Falle im Prozess schließen (Alert Nr. 89, 26.12.2026)
 
+> **Stand 28.12.2026 (#1749): zurückgebaut und belegt.** Der Pin
+> (Patchwerk-Wheel 13.0.1) trägt den Upstream-Fix – auf dem Zielrunner läuft
+> die Eichprobe **ohne** Härtung sauber. `data/pillow_schutz_vertrag.json`
+> führt `haertung_aktiv: false` und `rueckbau_durchgefuehrt` (Datum, Beleg,
+> Regel); `installiere()` steht in keinem Modul des Bildpfads mehr.
+>
+> `scripts/pillow_haertung.py` bleibt als **Messwerkzeug**: `--probe` misst
+> mit/ohne Härtung im Kindprozess, `--selftest` beweist Semantik und Grenzen,
+> `--json` nennt den Zustand der Umgebung. Es ist in
+> `OHNE_HAERTUNGSPFLICHT` der Wache ausgenommen, weil es die Härtung *ist*.
+>
+> **Wenn du lokal mit Pillow 13.0.0 arbeitest**, ist die Wache rot – zu Recht:
+> Die Eichprobe stirbt dort mit SIG8, weil die Umgebung den Fix nicht trägt
+> („Vertrag behauptet Sicherheit"). Das ist kein Repo-Defekt, sondern die
+> Aussage „diese Werkbank ist nicht die gepinnte".
+
 Pillow 13.0.0 – der ausgelieferte Pin – beendet den Prozess mit **SIGFPE**,
 sobald `ImageMath` auf einem Modus-„I“-Bild `INT32_MIN` durch `-1` teilt oder
 modulo `-1` rechnet: In `src/_imagingmath.c` prüft `DIV_I`/`MOD_I` nur den
