@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T11:45:10Z",
-  "modus": "live",
-  "commit": "503ff02ec905efc845976a013dd83709b69ba650",
+  "generated_at": "2026-12-28T07:03:08Z",
+  "modus": "kandidaten",
+  "commit": "4b46087e993a4ca060d5f91f7283272ccd192fa0",
   "kapazitaet": {
-    "stichtag": "2026-12-27",
-    "basis": "2026-12-27",
+    "stichtag": "2026-12-28",
+    "basis": "2026-12-28",
     "projiziert": false,
     "artikel": 184,
-    "faellig": 24,
-    "ueberfaellig": 16,
-    "ueberfaellig_max_tage": 13,
+    "faellig": 20,
+    "ueberfaellig": 14,
+    "ueberfaellig_max_tage": 14,
     "naechste_frist": {
-      "slug": "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
-      "frist": "2026-12-28",
+      "slug": "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
+      "frist": "2026-12-29",
       "restlaufzeit": 1
     },
-    "budget": 24,
+    "budget": 23,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 24.0,
+    "kapazitaet_je_tag": 23.0,
     "bedarf_je_tag": 4.422,
     "bedarf_je_woche": 31.0,
-    "deckung_prozent": 542.7,
+    "deckung_prozent": 520.1,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 16,
+    "verletzungen_alt": 14,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -35,8 +35,8 @@
         "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
         "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
         "frist": "2026-12-14",
-        "tag": "2026-12-27",
-        "tage_zu_spaet": 13,
+        "tag": "2026-12-28",
+        "tage_zu_spaet": 14,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -44,8 +44,8 @@
         "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
         "frist": "2026-12-14",
-        "tag": "2026-12-27",
-        "tage_zu_spaet": 13,
+        "tag": "2026-12-28",
+        "tage_zu_spaet": 14,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -53,8 +53,8 @@
         "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
         "frist": "2026-12-14",
-        "tag": "2026-12-27",
-        "tage_zu_spaet": 13,
+        "tag": "2026-12-28",
+        "tage_zu_spaet": 14,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -62,8 +62,8 @@
         "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
         "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
         "frist": "2026-12-19",
-        "tag": "2026-12-27",
-        "tage_zu_spaet": 8,
+        "tag": "2026-12-28",
+        "tage_zu_spaet": 9,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -71,16 +71,7 @@
         "slug": "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen",
         "titel": "September-Roadtrip: Clevere Wege zum Mietwagen-Schnäppchen",
         "frist": "2026-12-26",
-        "tag": "2026-12-27",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
-        "titel": "Standby-Kosten: Was ein Stromfresser wirklich kostet",
-        "frist": "2026-12-25",
-        "tag": "2026-12-27",
+        "tag": "2026-12-28",
         "tage_zu_spaet": 2,
         "vorher_faellig": true,
         "folgeprüfung": false
@@ -89,8 +80,8 @@
         "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
         "frist": "2026-12-14",
-        "tag": "2026-12-27",
-        "tage_zu_spaet": 13,
+        "tag": "2026-12-28",
+        "tage_zu_spaet": 14,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -98,8 +89,8 @@
         "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
         "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
         "frist": "2026-12-14",
-        "tag": "2026-12-27",
-        "tage_zu_spaet": 13,
+        "tag": "2026-12-28",
+        "tage_zu_spaet": 14,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -107,8 +98,8 @@
         "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
         "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-27",
-        "tage_zu_spaet": 13,
+        "tag": "2026-12-28",
+        "tage_zu_spaet": 14,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -116,26 +107,26 @@
         "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
         "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
         "frist": "2026-12-14",
-        "tag": "2026-12-27",
-        "tage_zu_spaet": 13,
+        "tag": "2026-12-28",
+        "tage_zu_spaet": 14,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
       {
-        "slug": "2026-09-29-konto-karten-update-was-sich-jetzt-fuer-dich-aendert",
-        "titel": "Girocard, Debitkarte oder Maestro: Welche Karte passt?",
-        "frist": "2026-12-26",
-        "tag": "2026-12-27",
+        "slug": "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
+        "titel": "Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich",
+        "frist": "2026-12-27",
+        "tag": "2026-12-28",
         "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
       {
-        "slug": "2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert",
-        "titel": "Energiepreise 2026: Strom- und Gasvertrag prüfen",
-        "frist": "2026-12-25",
-        "tag": "2026-12-27",
-        "tage_zu_spaet": 2,
+        "slug": "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest",
+        "titel": "Büroausstattung steuerlich clever absetzen: So geht's",
+        "frist": "2026-12-27",
+        "tag": "2026-12-28",
+        "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -143,34 +134,25 @@
         "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
         "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
         "frist": "2026-12-18",
-        "tag": "2026-12-27",
-        "tage_zu_spaet": 9,
+        "tag": "2026-12-28",
+        "tage_zu_spaet": 10,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
       {
-        "slug": "2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif",
-        "titel": "Handytarife vergleichen: Welche Leistungen nutzt",
-        "frist": "2026-12-25",
-        "tag": "2026-12-27",
-        "tage_zu_spaet": 2,
+        "slug": "2026-11-11-kreditkarte-ohne-jahresgebuehr-die-besten-kostenlosen-karten",
+        "titel": "Kreditkarte ohne Jahresgebühr: Kosten richtig vergleichen",
+        "frist": "2026-12-27",
+        "tag": "2026-12-28",
+        "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
       {
-        "slug": "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung",
-        "titel": "Mesh-WLAN nachrüsten: Wann lohnt sich die Investition?",
-        "frist": "2026-12-25",
-        "tag": "2026-12-27",
-        "tage_zu_spaet": 2,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "frugalismus",
-        "titel": "Haushaltsbudget & Frugalismus: Ratgeber für Notgroschen",
-        "frist": "2026-12-26",
-        "tag": "2026-12-27",
+        "slug": "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
+        "titel": "Grundlast messen: Wie viel Strom verbraucht dein Haushalt",
+        "frist": "2026-12-27",
+        "tag": "2026-12-28",
         "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
@@ -181,7 +163,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-26",
+      "bis": "2027-04-27",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -189,13 +171,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 16
+      "rueckstand_verletzungen": 14
     },
     "sockel": 23,
-    "empfohlenes_budget": 24,
+    "empfohlenes_budget": 23,
     "empfehlung_erreicht": true,
     "hartes_limit": 30,
-    "spitze_geprueft": 53
+    "spitze_geprueft": 54
   },
   "ursachen": [
     {
@@ -205,11 +187,8 @@
       "entscheidung": "auto",
       "quelle": "scripts/faktenfrische_befund_ledger.py (via publish_gate.fakten_befund_failures) + scripts/f4_autopilot.py",
       "artikel": [
-        "2026-08-10-dsl-wechselbonus-sichern",
         "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden",
         "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
-        "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden",
-        "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan",
         "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden",
         "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier",
@@ -218,7 +197,6 @@
         "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
         "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
-        "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt",
         "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
         "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
         "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
@@ -230,14 +208,11 @@
         "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
         "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug",
         "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor",
-        "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro",
         "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet",
         "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden",
-        "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
         "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
         "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
         "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
-        "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust",
         "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung",
         "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen",
         "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
@@ -254,14 +229,13 @@
         "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten",
         "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck",
         "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang",
-        "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen",
         "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee",
         "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom",
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
         "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
         "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
       ],
-      "anzahl": 55
+      "anzahl": 47
     },
     {
       "check": "F1-faktenfrische",
@@ -271,13 +245,14 @@
       "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
       "artikel": [
         "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen",
-        "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser",
         "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
         "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest",
-        "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung",
+        "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
+        "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
+        "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst",
         "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo"
       ],
-      "anzahl": 6
+      "anzahl": 7
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -289,92 +264,83 @@
         "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
         "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler",
-        "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp",
         "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
         "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
       ],
-      "anzahl": 6
+      "anzahl": 5
     }
   ],
   "befundlage": {
-    "offen": 663,
-    "seiten": 122,
-    "live_befunde": 189,
-    "live_seiten": 55,
-    "ueberholt": 327,
+    "offen": 640,
+    "seiten": 115,
+    "live_befunde": 148,
+    "live_seiten": 47,
+    "ueberholt": 349,
     "ohne_fassung": 13,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 58,
+    "aeltester_tage": 59,
     "frist_tage": 14,
-    "ueber_frist": 330,
+    "ueber_frist": 329,
     "je_slug": {
-      "2026-08-10-dsl-wechselbonus-sichern": 1,
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
       "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 3,
-      "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": 2,
-      "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": 1,
-      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 25,
+      "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 11,
       "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden": 1,
-      "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": 3,
+      "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": 7,
       "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": 4,
-      "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": 1,
-      "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 8,
+      "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": 3,
+      "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 7,
       "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 5,
-      "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 2,
-      "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": 1,
-      "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": 4,
-      "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": 6,
-      "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": 7,
-      "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler": 2,
-      "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": 1,
+      "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 1,
+      "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": 2,
+      "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": 5,
+      "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": 5,
+      "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler": 4,
+      "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": 3,
       "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": 1,
-      "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag": 3,
+      "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag": 4,
       "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026": 2,
-      "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser": 2,
+      "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser": 3,
       "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug": 2,
       "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor": 1,
-      "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro": 1,
       "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": 2,
       "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": 1,
-      "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": 1,
-      "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 8,
-      "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": 2,
-      "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": 3,
-      "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": 2,
+      "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 7,
+      "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": 1,
+      "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": 2,
       "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": 1,
       "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen": 2,
       "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt": 1,
       "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt": 1,
-      "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": 2,
-      "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": 6,
-      "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick": 5,
-      "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": 3,
-      "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": 1,
-      "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": 2,
-      "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 4,
-      "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": 12,
-      "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": 5,
-      "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 7,
-      "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": 3,
-      "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 7,
-      "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": 3,
-      "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee": 4,
+      "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": 1,
+      "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": 5,
+      "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick": 4,
+      "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": 2,
+      "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": 2,
+      "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": 1,
+      "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 5,
+      "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": 9,
+      "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": 4,
+      "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 6,
+      "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": 2,
+      "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 6,
+      "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee": 2,
       "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom": 1,
-      "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": 3,
-      "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": 3,
-      "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": 4
+      "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": 1,
+      "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": 2,
+      "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": 2
     }
   },
   "tool_fehler": {},
   "artikel": {
     "2026-08-10-dsl-wechselbonus-sichern": {
-      "sha256": "cc869738ef6bef550fdf389cc875902ea68f5d2f96250b04d4e3898774144ff1",
-      "urteil": "blockiert",
+      "sha256": "9f79fdd1457782314291d9c443e17d821a76ce7be4b66562816b1dc490317a9d",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -382,18 +348,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "1b7c9b9cac0290f71242 (luecke): Aktuelle Wechselangebote ermöglichen oft Einsparungen von ca. 10 € bis 25 € pro Monat im Vergleich zu veralteten Bestandskundentarifen."
-        }
-      ]
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": []
     },
     "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas": {
-      "sha256": "86105d9584f0bda69c602327fbc5ce0dd6501c9320f91b75c90774085e499065",
+      "sha256": "5eb34aba05e9df6b36e54288287496fa92ee8f5596a9d1d43cf165f0cd87a6cc",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -407,11 +366,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": {
-      "sha256": "5d2f39f013cb07455c46b00d85d38220d01373e84d2a9066481bd91257ab2d24",
+      "sha256": "27ab49cd129cd33eab8425db68379c2d72d29f3724b1ec5b0f5aecc048ce3765",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -425,7 +384,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -436,7 +395,7 @@
       ]
     },
     "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": {
-      "sha256": "f44a4309169fa8d939a770c7761cb2361ed6621f0631ce1402a8790677d5be80",
+      "sha256": "7ba666e5586116c492f3eda613b8622eec60767012dc3c47ef9c1fc950565985",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -450,7 +409,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -461,13 +420,13 @@
       ]
     },
     "2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden": {
-      "sha256": "ee7d4c0c6f5f6c58e115ab77968bc2be4496533f857b4227a3f879590585429d",
-      "urteil": "blockiert",
+      "sha256": "ba4d4fb2a2b29b10b547f08107eba04875ef9663f33080e019224a1008541655",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -475,18 +434,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "15d4cb6e0ced7db9fe34 (luecke): Bei angenommenen 18.000 kWh im Jahr ergibt ein Cent Unterschied je kWh rechnerisch 180 € im Jahr.; d1c2882100e34a8e3f00 (praezision): Ein sehr kleiner Preis je kWh geht oft mit einem hohen Grundpreis einher."
-        }
-      ]
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": []
     },
     "2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel": {
-      "sha256": "85db4dbb2f387196c1d66f957773034f240afa003f1a5bbeca53c3213ca3547c",
+      "sha256": "611360dd49269e5dda4e6a8456112deab6f68054372f2f631ce6fcbcdcf8a05c",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -500,11 +452,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit": {
-      "sha256": "1bd7b80ea26a74e3139514a8bf1ddf2699b756fc69c644237a6025e90a7d1e1f",
+      "sha256": "a97d8308ff593464e121b7851d99a425a7ce6101959e529b40a7f4d8fbf99d57",
       "urteil": "warnung",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -518,7 +470,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-29",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -529,7 +481,7 @@
       ]
     },
     "2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke": {
-      "sha256": "3e9584498e22b88662f20838e25bc8d6599460f64ad2c0e9b153ffa859f35c3a",
+      "sha256": "2ff363ab2446feea05a358da92421728857bd0e790036535790653dbcb10614c",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -543,17 +495,17 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan": {
-      "sha256": "4f13a2210f777221fa4592df50a88f8c179ce963ef6188f8008d53599f46fec8",
-      "urteil": "blockiert",
+      "sha256": "b9f40c67c4873ea1048f46c80f3aa9a52acecb4ecffebd9b71882ad53546e7da",
+      "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -561,18 +513,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-04",
-      "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "3a3269aa4a2e95d780ad (luecke): Ein Jahresabo ohne Abbuchung im letzten Monat ist im Haushalt trotzdem eine laufende Verpflichtung"
-        }
-      ]
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": []
     },
     "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren": {
-      "sha256": "37d41d174919a778d1dbfeba8cf4444400db4f4e28f571d44491036e3b0eadc7",
+      "sha256": "774db12f101383c742ece1b364e179dd09af43f6cea19dd6583061fb4c446c2e",
       "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -586,11 +531,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": {
-      "sha256": "9078e2412b494d3fb25cc238e1f644c508156cb2674d18f798b3df516e77c6dc",
+      "sha256": "7dc2b5bbfbd14a08d399ddf0ead6920936ff43ecae940e9c9b8a5d76b1458de2",
       "urteil": "blockiert",
       "risikoklasse": "hoch",
       "dimensionen": {
@@ -604,18 +549,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "06c02adb918539c238ae (luecke): Es fehlt der Hinweis auf den Regulierungsrahmen zur im Koalitionsvertrag angekündigten Weiterentwicklung der Elementarschadenversicherung, was für die langfristige Planung relevant ist.; 0b56f83262a9287aa88a (luecke): wenn ein einzelner Schaden schnell 8.000 € oder 15.000 € kosten kann; 1250f1754d0a4bb1bf2b (praezision): Die Begründung für das Risiko bleibt vage. Die"
+          "detail": "06c02adb918539c238ae (luecke): Es fehlt der Hinweis auf den Regulierungsrahmen zur im Koalitionsvertrag angekündigten Weiterentwicklung der Elementarschadenversicherung, was für die langfristige Planung relevant ist.; 346b5e90d411e723678c (luecke): Es fehlt die Einordnung der Marktsituation: Rund acht Millionen Wohngebäude in Deutschland sind aktuell nicht gegen Hochwasser oder Starkregen versiche"
         }
       ]
     },
     "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet": {
-      "sha256": "378b05e00955c1b71ef756a0f8f61a7d449c7ef1b670e4ac5ab6244e55da8fdd",
+      "sha256": "6af127b416a0dca17e407eae869f3fd60f0579d0a59eeaf56680ab1b315e0964",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -629,11 +574,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden": {
-      "sha256": "7e67e0b44226f49bcb617794fc67129ca5d1c4bc86006b5b995c545154d9ff29",
+      "sha256": "fb08f7ff60f8ea6229eedddd0b11e363fac7687adc68ba13128f5b898f0bd486",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -647,7 +592,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-08",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -658,7 +603,7 @@
       ]
     },
     "2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause": {
-      "sha256": "c88314fe9a44ce2b5abdc912a5c8acdbc620983f369a8352f72b3167802a471b",
+      "sha256": "a632372822ffa8a3f6364d3e36570817156424e62a8b537cada241f263261ee8",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -672,67 +617,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": {
-      "sha256": "5d94b68d248459a2c809df2c74f72a51c715f3e73f2c9786c82a2bb97892b146",
-      "urteil": "blockiert",
-      "risikoklasse": "standard",
-      "dimensionen": {
-        "technik": "bestanden",
-        "quellen": "bestanden",
-        "faktenalter": "blockiert",
-        "affiliate": "bestanden",
-        "redundanz": "bestanden",
-        "ymyl": "bestanden",
-        "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
-      },
-      "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "3fb91ad1e24531f1b5d1 (luecke): Der für App-Anbieter relevante Regulierungsrahmen (Zulassungspflicht für Kontoinformationsdienste) wird erwähnt, aber nicht durch die BaFin-Quelle belegt.; cd40b4a0eea8a19acc9d (luecke): Die Angabe, dass Lebenshaltungskosten oft über 50 % des Nettoeinkommens liegen, ist ein unbelegtes Marktdatum.; d8da7955aa1fbea751c7 (luecke): Spezifische Marktdaten zu Strompreisen "
-        }
-      ]
-    },
-    "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": {
-      "sha256": "b8ad182ee86d07684899576737ce950713b268d2aaf79dfe877b8adfd8fcce16",
-      "urteil": "blockiert",
-      "risikoklasse": "standard",
-      "dimensionen": {
-        "technik": "warnung",
-        "quellen": "bestanden",
-        "faktenalter": "blockiert",
-        "affiliate": "bestanden",
-        "redundanz": "bestanden",
-        "ymyl": "bestanden",
-        "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
-      },
-      "naechste_pruefung": "2026-12-29",
-      "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "53c3fde8e986e6560890 (luecke): Die Behauptung, dass Flughafen‑Mietstationen 15 %‑25 % teurer sind, wird von der Verbraucherzentrale nicht bestätigt.; 86eddc83fca5e493c162 (luecke): Die Aussage, dass die Kaution 3 bis 21 Werktage blockiert bleibt, ist nicht belegt.; 89adecebaae75c147402 (luecke): Die Aussage, dass eine „Zero‑Excess“-Option die Kaution komplett auf 0 € senkt und dafür 5 €‑12 € pro T"
-        },
-        {
-          "check": "T1w-zeichenlaenge-optimum",
-          "dimension": "technik",
-          "wirkung": "warnung",
-          "detail": "Zeichenlänge unter-optimum (11689 Zeichen, Optimum 12.000–18.000)"
-        }
-      ]
-    },
-    "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "ef43e6d6743b64626df88f6e0234689063f9954533b4040f5d3a9095eace4acb",
+      "sha256": "d231574f309fa13b308a22ea41b5a285d22c04504afac12855b9fb8a8953d585",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -752,12 +641,68 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "efa222efbc6799636a7f (praezision): Die Einsparungen werden als Fakten ('Typische Ersparnis') statt als Modellannahmen deklariert; die zugrunde liegenden Referenzwerte fehlen in der genannten Quelle."
+          "detail": "3fb91ad1e24531f1b5d1 (luecke): Der für App-Anbieter relevante Regulierungsrahmen (Zulassungspflicht für Kontoinformationsdienste) wird erwähnt, aber nicht durch die BaFin-Quelle belegt.; 4afb8daed73677ee6224 (luecke): Angabe, dass 58 % der Nutzer ihr Haushaltsbuch digital führen, beruft sich angeblich auf Statista 2025, jedoch wird keine Quelle genannt.; 9eb9a90899cc8ca66020 (luecke): Sparpotenzia"
+        }
+      ]
+    },
+    "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": {
+      "sha256": "60819e3663822efbb42c88dc0ad88ea1254aed71b90ddfe0a32f4bf25cd529e3",
+      "urteil": "blockiert",
+      "risikoklasse": "standard",
+      "dimensionen": {
+        "technik": "warnung",
+        "quellen": "bestanden",
+        "faktenalter": "blockiert",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "nicht erforderlich",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2026-12-29",
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": [
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "53c3fde8e986e6560890 (luecke): Die Behauptung, dass Flughafen‑Mietstationen 15 %‑25 % teurer sind, wird von der Verbraucherzentrale nicht bestätigt.; 86eddc83fca5e493c162 (luecke): Die Aussage, dass die Kaution 3 bis 21 Werktage blockiert bleibt, ist nicht belegt.; 89adecebaae75c147402 (luecke): Die Aussage, dass eine „Zero‑Excess“-Option die Kaution komplett auf 0 € senkt und dafür 5 €‑12 € pro T"
+        },
+        {
+          "check": "T1w-zeichenlaenge-optimum",
+          "dimension": "technik",
+          "wirkung": "warnung",
+          "detail": "Zeichenlänge unter-optimum (11689 Zeichen, Optimum 12.000–18.000)"
+        }
+      ]
+    },
+    "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
+      "sha256": "86e8c7edf118a23bd9ae3921b081fb88e0ea4161f4366bd6ffaba6755f427342",
+      "urteil": "blockiert",
+      "risikoklasse": "standard",
+      "dimensionen": {
+        "technik": "bestanden",
+        "quellen": "bestanden",
+        "faktenalter": "blockiert",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "nicht erforderlich",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2027-02-04",
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": [
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "3fe383f6d452737f66f2 (praezision): Die im Teaser und Text genannten monatlichen Ersparnisse von 350 € bis 600 € werden als Marktfakten ohne Quellenbeleg oder methodische Herleitung (z. B. Referenzhaushalt des Statistischen Bundesamtes) angeführt.; 7bba759bbb4ca14c7f35 (luecke): Der Ratgeber empfiehlt Tarifwechsel bei Energie zur Kostensenkung, verschweigt aber den aktuellen Markttrend massiv steig"
         }
       ]
     },
     "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": {
-      "sha256": "aa144612b1d54d050dd098c069cdb37d6439ad63029068501961d1df9848caaa",
+      "sha256": "45bbd3470bf54cc4c9e1a5696b2d2f097f14b867938d57f220bd112995017ad8",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -771,18 +716,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "252413dcc16cea146beb (luecke): Der Artikel behauptet, dass eine Preisänderung meist einen Monat vorher angekündigt werden muss, ohne dafür eine Quelle anzugeben.; 48a0a962046c8315270e (praezision): Die Behauptung, dass eine Preisgarantie einen Teil des Risikos auf den Anbieter überträgt und dafür ein höherer Startpreis üblich ist, fehlt eine konkrete Quelle und bleibt vage.; 8f979be0c97c3b1b430f ("
+          "detail": "252413dcc16cea146beb (luecke): Der Artikel behauptet, dass eine Preisänderung meist einen Monat vorher angekündigt werden muss, ohne dafür eine Quelle anzugeben.; 48a0a962046c8315270e (praezision): Die Behauptung, dass eine Preisgarantie einen Teil des Risikos auf den Anbieter überträgt und dafür ein höherer Startpreis üblich ist, fehlt eine konkrete Quelle und bleibt vage.; 9326152f4d788cff56bd ("
         }
       ]
     },
     "2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet": {
-      "sha256": "fe04dbca93c151da86d92e5d0379baaa41fb512b03048a262558eef94a3be465",
+      "sha256": "18d9501bc229648b5e84be71311b58fb3165aae66c41d0b6d285fe8cae63a106",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -796,11 +741,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-12",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": {
-      "sha256": "8852d1f8e891219ef49b32421f1d675e66028c0d2d7142d62f8e5d2e78fb1436",
+      "sha256": "ad70ec4d5a0d989c9872856fc710157ccb22ba230d81fa721dd85dd7e87c7274",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -814,7 +759,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -831,7 +776,7 @@
       ]
     },
     "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen": {
-      "sha256": "81d7e485b809b456f91a31cf61bf815cc0a483db4d5255f991d37c9cca727dae",
+      "sha256": "90e046e2a93521ae9b82b1d2d707d1902610a83bf82b4a59024583aa3ad804f4",
       "urteil": "freigabe-reif",
       "risikoklasse": "hoch",
       "dimensionen": {
@@ -845,11 +790,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": {
-      "sha256": "8efb6dd455b3f21effcd3ff76aca5f6b8e088dfcc211d4455a97d82185d02db1",
+      "sha256": "5be04b129685409e11f34e50c767dd9c131b615993a853b0f2cbdfb66aaaecc1",
       "urteil": "warnung",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -863,7 +808,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -874,7 +819,7 @@
       ]
     },
     "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": {
-      "sha256": "0b6d1a826fc82bafc42ce7b6fba2683c80de006f29501424de11a879d3929ef4",
+      "sha256": "fba0ec4894d520d8b8a9f2a2d2c355c5cda7ea5dd48762d4c685631634cf7ce5",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -888,18 +833,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "7efbcd7a4275fe1577bb (luecke): Verweise auf die Verbraucherzentrale (Tipps zum Heizkosten sparen, Heizung optimieren) können nicht mit den angegebenen Fundstellen belegt werden.; 955e7ce750cd60cbfb4c (praezision): Die Annahme einer stabilen Tarifbasis ist riskant, da Anbieter trotz langjähriger Preisgarantien die Belieferung kurzfristig einstellen können, was Sammelklagen der VZBV nach sich zieht."
+          "detail": "7efbcd7a4275fe1577bb (luecke): Verweise auf die Verbraucherzentrale (Tipps zum Heizkosten sparen, Heizung optimieren) können nicht mit den angegebenen Fundstellen belegt werden."
         }
       ]
     },
     "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen": {
-      "sha256": "3a40030cafd103ad8ff0bacfd796b73381762e2f280d78e54585f10b4ef2f673",
+      "sha256": "a2ce68b22e17fdf2eace2cc62632d9226a5538e22a00375cebf35cbbd5b35df8",
       "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -913,36 +858,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": {
-      "sha256": "cd9e2b49720d62b5d3085746f8cf962d804ef670f8ddd6464dc6376c708fba9e",
-      "urteil": "blockiert",
-      "risikoklasse": "erhoeht",
-      "dimensionen": {
-        "technik": "bestanden",
-        "quellen": "bestanden",
-        "faktenalter": "blockiert",
-        "affiliate": "bestanden",
-        "redundanz": "bestanden",
-        "ymyl": "bestanden",
-        "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
-      },
-      "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "dc1e5d50a58f50e0ade1 (luecke): Die verlinkte Seite der Bundesnetzagentur ist eine reine Navigations-Übersicht und enthält keine der im Text versprochenen Beschreibungen zu Tarifbestandteilen oder Preisregelungen."
-        }
-      ]
-    },
-    "2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte": {
-      "sha256": "a27f765120694c5cf6366f68f3dc67208f39aa885c5ebd82cf75945676c300c8",
+      "sha256": "8dc6bf985d73c9916ae8ab69a47076497310dc7d756746960d517919d9c15ab2",
       "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -956,11 +876,29 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": []
+    },
+    "2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte": {
+      "sha256": "4720a243556698220e6de32749150a9e714154e962cdf2bd3d31cb1b1762a7eb",
+      "urteil": "freigabe-reif",
+      "risikoklasse": "erhoeht",
+      "dimensionen": {
+        "technik": "bestanden",
+        "quellen": "bestanden",
+        "faktenalter": "bestanden",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "nicht erforderlich",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2027-01-05",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen": {
-      "sha256": "923229981d0b610f4893b9847180e5c1ed06466927e8222e4d5a848fea8b91f0",
+      "sha256": "9c345ec57c8da70098fa122e403a9562accbc07185e146bbe424892722556c76",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -974,18 +912,18 @@
         "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-26",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "91 Tage seit letzter Prüfung (Intervall 90 Tage, standard) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "92 Tage seit letzter Prüfung (Intervall 90 Tage, standard) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
     "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": {
-      "sha256": "ef90a5a63692990bd95445f6fa203835bcd136bb648e7dbb970b0b8ab03f0149",
+      "sha256": "0beb838930b5ff0cd57683ffd3eb4dae9f84e2091e4b4f0d5195fdb2f4496544",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -999,7 +937,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1010,7 +948,7 @@
       ]
     },
     "2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt": {
-      "sha256": "c09d71aff8ed386907e4d7cc19d4c74cc1821edc526057eccfc4c371c9715148",
+      "sha256": "b9beccaa2f01179bb50e45c72b022dece2edd6fe33c9801f22cc33f27714ac0f",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1024,11 +962,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-12",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": {
-      "sha256": "65b6f77359abc0cead504d708ba73c0055f671b929bccbabfeb12c6c8400e9fc",
+      "sha256": "aeb3b729854cf4e5d43787a094a92eb99733ca6d34a5a989c279195a763ddbe2",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1042,7 +980,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1053,7 +991,7 @@
       ]
     },
     "2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen": {
-      "sha256": "f673ae7cdbca857f7cc24c6ac317fb0e2c4336d896c8c50180f9ca63df33fd42",
+      "sha256": "44807c6f9a84efe11e933ae31d4de09218519adc178e26fb2ce3885bdb54d34f",
       "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1067,11 +1005,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-11",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": {
-      "sha256": "bfde4a44786ea762085d29cb77805e7ad1e2700fcd03c8a592269667f87ebf10",
+      "sha256": "58fa7dcb06cb9cb2d8ab2622b450cf78d191523e35498e4f434be9f91f69dd1c",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1085,18 +1023,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "0d14fa0214de37516ed3 (luecke): Die Angabe einer Inflationsrate von 2,8 % für Oktober 2026 wird durch die Quelle nicht belegt, da diese auf den 14.08.2026 datiert ist und somit keine Daten für diesen Zeitraum enthalten kann.; 24f05ddc03ffdd50118f (praezision): Die Kalkulation der Fixkostenersparnis bei Energie (Strom/Gas) ist unpräzise, da sie den aktuellen Preisanstieg von +14,9 % bei Energieprodu"
+          "detail": "24f05ddc03ffdd50118f (praezision): Die Kalkulation der Fixkostenersparnis bei Energie (Strom/Gas) ist unpräzise, da sie den aktuellen Preisanstieg von +14,9 % bei Energieprodukten nicht einbezieht.; 27ba1df3c2fc5e700d86 (luecke): Die Preissteigerung bei Nahrungsmitteln (+0,4 %) für Oktober 2026 wird von der verlinkten Übersichtsseite nicht ausgewiesen; eine allgemeine Themen-Übersicht belegt keine"
         }
       ]
     },
     "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler": {
-      "sha256": "b837557a4e1391e276a93f2cdf5953689212a9244565c328be7c3e4761404273",
+      "sha256": "b6a3fe03b86c141918c7f977f6625098e192037a46193138545e51a1e02c5aeb",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1110,24 +1048,24 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-08",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "653abcc37c989926d117 (luecke): Realistisches Potenzial: Schon kleine Anpassungen sparen oft 1.200 bis 3.700 € pro Jahr als Beispielwert.; cb74cb9f7bbb1ee6169d (luecke): Legst du diese Summe jedes Jahr mit rund 7 % Rendite an, stehen nach 20 Jahren etwa 150.000 € auf dem Depot."
+          "detail": "1e06a96f6f71e104ce0b (praezision): Während Meal Prep als großer Sparhebel betont wird, zeigt die Marktlage für Nahrungsmittel eine moderate Teuerung von nur 0,4 %, was die Priorisierung der Sparbemühungen relativiert.; 653abcc37c989926d117 (luecke): Realistisches Potenzial: Schon kleine Anpassungen sparen oft 1.200 bis 3.700 € pro Jahr als Beispielwert.; 81c6a707139046b83ccd (luecke): Der Ratgeber"
         },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
           "wirkung": "warnung",
-          "detail": "Zeichenlänge ueber-optimum (20367 Zeichen, Optimum 12.000–18.000)"
+          "detail": "Zeichenlänge ueber-optimum (20433 Zeichen, Optimum 12.000–18.000)"
         }
       ]
     },
     "2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort": {
-      "sha256": "acdeee648743b49bb86ff443222a5f1ce357bc3ee1a2d57e684a10369bf355e4",
+      "sha256": "65d354a14107a904dd49bde0d9ead24b94e1996bee21a78ac8cbe05ed814d514",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1141,18 +1079,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "3a607c5a8d1ea38f6b9c (luecke): Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad als Faustwert im Modellfall."
+          "detail": "3f0a88ede9d44ee910cb (luecke): Es fehlt der Hinweis auf das offizielle Beschwerdeportal der Bundesnetzagentur, über das Verbraucher Probleme mit Anbietern direkt melden können.; 51e259fd2d8582e774f7 (luecke): Der Ratgeber versäumt es, bei der Tarifprüfung auf die behördlichen Schlichtungsverfahren hinzuweisen, die Verbrauchern bei Streitigkeiten mit Energieversorgern zur Verfügung stehen.; 55f8eee"
         }
       ]
     },
     "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": {
-      "sha256": "d3c8ef604b02223d9419d60a7c303c73d365d1d37d943c26d0db3c2ec2911c5d",
+      "sha256": "844d63d28061feba9ad66882058a728df8950095128a3a8ce8763bc8ec7083dc",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1166,18 +1104,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-05",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "e0293a43782c64955b27 (luecke): Selbstständige sollten sechs‑ bis zwölf‑Monats‑Ausgaben als Reserve planen"
+          "detail": "009906e47bcc8265b36a (luecke): Angestellte reichen oft drei bis sechs Monatsausgaben als Sicherheit"
         }
       ]
     },
     "2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag": {
-      "sha256": "c17633e3add69c1288e61cd369b390b8043b18098addc4bbb9c9fc940e16d61a",
+      "sha256": "20206b66516d8010b502d1b6e581af256bc23308fafaea822ddd353ac70c908a",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1191,18 +1129,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-08",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "0e4522466b6a0b102d0b (luecke): Preissteigerung bei Nahrungsmitteln von +0,4 % im Oktober 2026 wird angegeben, ohne Nachweis.; 1c895e2d241ca6ac234d (praezision): Angabe, dass ein Grad weniger Raumtemperatur 6 % Heizenergie spart, fehlt an konkreter Quelle und Messgrundlage.; c7d46c64c5611d2f0194 (praezision): Behauptung, dass ein Fixkosten‑Check bei CHECK24 „oft mehr als zehn kleine Verbote“ einspa"
+          "detail": "0e4522466b6a0b102d0b (luecke): Preissteigerung bei Nahrungsmitteln von +0,4 % im Oktober 2026 wird angegeben, ohne Nachweis.; 5a1bf10697f58e5fe14a (luecke): Der Ratgeber nennt Sparbeispiele für Heizkosten, lässt aber die aktuelle Preissteigerung bei Energie von +14,9 % (Stand Oktober 2026) unerwähnt, die den finanziellen Druck auf Haushalte massiv erhöht.; e48f9237cff6397c49a6 (praezision): Die in"
         }
       ]
     },
     "2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026": {
-      "sha256": "22273a95247075384834eed9693b7cadeec6ac6f4fb93a7bec4681fb384d633a",
+      "sha256": "ad57e34a45cec2e4c9f254f0e42a11021a794d38bc3b69c29eb34ca24da860e2",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1216,7 +1154,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-08",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1227,7 +1165,7 @@
       ]
     },
     "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer": {
-      "sha256": "548ab39f210e2ce2763728ebbd19d9ba6eed6beba31e669766d08e4cd1f9dccd",
+      "sha256": "d2d037e77c44b96e02e46ab2d5c783c12ab8440dca306fcd4a2c8fc0421430d8",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1241,11 +1179,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser": {
-      "sha256": "593f19c0741ef082774814c0a85e7a0eebc67a71e5aadfc21aaa5c3bd229cd76",
+      "sha256": "0ffd09294cf72694160b294d736106f171915e8af024c4bb7a672b1f15bf932b",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1256,27 +1194,21 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-25",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-02-10",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
-        {
-          "check": "F1-faktenfrische",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
-        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "9d67a5e6bd11212c7c1e (praezision): Die Aussage, dass bestimmte Gerätegruppen (TV‑Ecke, Homeoffice, alte Audio‑Technik) zuerst zu senken „lohnt“, wird ohne messbare Daten oder Vergleichskriterien gemacht.; a7f69a854430d62a4a3e (luecke): Die Empfehlung, dass ein günstigerer Arbeitspreis der zweite wichtigste Hebel sei, fehlt jede Quelle oder regulatorische Einordnung."
+          "detail": "9d67a5e6bd11212c7c1e (praezision): Die Aussage, dass bestimmte Gerätegruppen (TV‑Ecke, Homeoffice, alte Audio‑Technik) zuerst zu senken „lohnt“, wird ohne messbare Daten oder Vergleichskriterien gemacht.; a7f69a854430d62a4a3e (luecke): Die Empfehlung, dass ein günstigerer Arbeitspreis der zweite wichtigste Hebel sei, fehlt jede Quelle oder regulatorische Einordnung.; e6e6a44d490c2049d063 (luecke):"
         }
       ]
     },
     "2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug": {
-      "sha256": "b2b5776ca3e0de36e9d3b0a2505e1ab1457ad4a6f4a119c0961334242b4d34bd",
+      "sha256": "92cd8621f4615bcd4298e4657e7df299ec036b707552552cbdcbd36842d75d03",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1290,7 +1222,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1301,7 +1233,7 @@
       ]
     },
     "2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor": {
-      "sha256": "5300c82baa9dea8b4a5f843c9b44667f3c2820c01f01dd4809a78112e0c559a6",
+      "sha256": "c9eb2d3bca934b92fc4e09c53fe057e038c7d2c645ca74e115f3fd086f06d7f3",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1315,7 +1247,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1326,13 +1258,13 @@
       ]
     },
     "2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro": {
-      "sha256": "a78b7bbac3efee4241ea4c7c5fd5c58781bf1f0b510badf29344a4f492b15b32",
-      "urteil": "blockiert",
+      "sha256": "825807d276db40e133ea551bee35bb98b7779224a0a96abcf31e6bd10e119e30",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1340,18 +1272,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "cbc90c8599328f2fab9b (luecke): Keine Quelle für den behaupteten Preis von 1 Cent pro kWh bei 18.000 kWh Jahresverbrauch, obwohl im Text 180 € Jahresersparnis gerechnet werden."
-        }
-      ]
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": []
     },
     "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": {
-      "sha256": "934f8bc1f0bec1d32e01542ed2f18e17f2451dec5bb9a64dd811e930b6ca4b7e",
+      "sha256": "62e7cfa50cdc27024cd0a066c0048a8ef90670d4a71a3720cd64b8321194149e",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1365,7 +1290,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1376,7 +1301,7 @@
       ]
     },
     "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": {
-      "sha256": "327d0eb40f1cbf1a58df31846028dda3897c1199cc0f11f800f59fa26128b3f3",
+      "sha256": "df99756e6ad1924adac1d4d6276326a0cb6a9bb593fef7c36b25b5f60d8842c7",
       "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1390,11 +1315,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert": {
-      "sha256": "1a10d28b2299b364768d5e2d0517ff28b970f33fa6c2f56e75d67c4417b66ecf",
+      "sha256": "6f6fef83c8e12af2ee2e6c55dc7b38a8fc0d7ae873dd286f4774479f471e4612",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1408,11 +1333,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich": {
-      "sha256": "1dea63945c2280f9ad19e22049026c48d227999fe00a415c943313b68a708d3b",
+      "sha256": "0b9d8bbfdbe796b419eda6b25ffd8f8c909e2e280ac74924224ddaf115aa5554",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1426,11 +1351,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-11",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": {
-      "sha256": "ea9746bb424b21d56424b57e3bbae1f4b762247f573c8d37748af2d7cf34af23",
+      "sha256": "a9dd95f46804c243deb75c6c97defaa296030a622bd1ab3744fba0afa64591b3",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1444,7 +1369,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-08",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1455,7 +1380,7 @@
       ]
     },
     "2026-09-30-grosseinkauf-und-vorrat-wann-bevorraten-sich-rechnet": {
-      "sha256": "c4305dbff920b13823bcff1c5aa34ebd8f44a998842cbac1f3b08dd3181b5f95",
+      "sha256": "9738d69aa3216821ca66a05b151bded5cea36a0893f5be0b02d1a4cce868379f",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1469,17 +1394,17 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-11",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp": {
-      "sha256": "74b436c0e66849b639b51b70ff6d6f8ef686bb469a54d4fc319a215c0e18a612",
-      "urteil": "blockiert",
+      "sha256": "08dcca288585aa41856ab94a8127c6d5d1fe8e4e1f7f783cf80a689bc5693487",
+      "urteil": "warnung",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "warnung",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1487,14 +1412,8 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-06",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "74ebb28f8045ce060b8e (luecke): Keine Quelle für die Angabe, dass Nachlässe von bis zu 50 % nur Einzelfälle sind."
-        },
         {
           "check": "T1w-zeichenlaenge-optimum",
           "dimension": "technik",
@@ -1504,7 +1423,7 @@
       ]
     },
     "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": {
-      "sha256": "32a7787ea0e7fc84caab06ae61f70926ea48120e76dd2cab108185063fa1fd5b",
+      "sha256": "b2e7afdf50ff77b6dd60ff49ed0c596c08a11246de1ea1979a4a44e5bb1c2b14",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1518,7 +1437,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-02",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1535,7 +1454,7 @@
       ]
     },
     "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss": {
-      "sha256": "3fcef48b033e76a6475b4535fa0b06f31f533ebe6ebb7cfda4a295cd300b82bf",
+      "sha256": "bab485760da2c4d3ce1d6023ac8a7d878621cf2548a25946351c24254ecb8e02",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1546,21 +1465,21 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
     "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": {
-      "sha256": "f1d7b63ae437e6885b424f3af05052dc101d20e417c98dfcd20575492e4f7616",
+      "sha256": "40205498b3ea8dc74a0aa52b4c39dd0ed6a25402a70e18e82b87f1033734d7d1",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1574,11 +1493,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-02",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest": {
-      "sha256": "8f63ea12aa2fcb91e466dbd1923f30d893492bfd2ceb6c92a9df3d4aa6295b1a",
+      "sha256": "de173f37a57d1a7d116a62298c943f3cc6cd7fd4555a73714a92caadfd3198da",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1589,21 +1508,21 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
     "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": {
-      "sha256": "fe8a66792a3da3ec7fe4dbf8809ab90aa582a07f716b189e78638704ded96be1",
+      "sha256": "15a95cfb1c15b07c8b31918b7cfb94b381006ded9f69f7e103bb2bad7e1e62b8",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1617,18 +1536,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-13",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "a67440a0785b3016ff83 (praezision): Ein Wechsel ist heute meist in wenigen Wochen erledigt.; c92de62eaad3f27928c1 (luecke): Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kannst du mit einem Monat Vorlauf aussteigen."
+          "detail": "c92de62eaad3f27928c1 (luecke): Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kannst du mit einem Monat Vorlauf aussteigen."
         }
       ]
     },
     "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": {
-      "sha256": "7f518aa6d5de4320138720d17e3e04be9d89efa2ba16886419e112c89cb9d2fe",
+      "sha256": "a816ad40baf37afbfd30fd2e4f8b73c436fa7867de019feb24931a3d01743589",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1642,7 +1561,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1653,13 +1572,13 @@
       ]
     },
     "2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust": {
-      "sha256": "2609251a29db5c2aa01215765f3ccaa0bec54374b32bd8f0adcbedce35f2bc5b",
-      "urteil": "blockiert",
+      "sha256": "213844d2d3d18bb827bb14dfcc26d2a322281f4a785548f6fc616a2eb40ed0eb",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1667,18 +1586,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "13f8cc92fccd1df81bd0 (praezision): Ein teurerer Platz kann sich lohnen, wenn er wichtige Leistungen schon enthält.; a1617bdcc28149802f6d (praezision): Ein günstiger Stellplatz kann mehr Fahrten oder zusätzliche Anschaffungen nötig machen."
-        }
-      ]
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": []
     },
     "2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet": {
-      "sha256": "974ac3a226609532c865e25ab8a1a3dcf1d2b17f6045ed43d06f87bf5465fb41",
+      "sha256": "04e77d588712b09059d8e6035d002b6095e471ce299561ef48cd63f65b8e95d0",
       "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1692,11 +1604,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-30",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": {
-      "sha256": "f3aadbfbe08cf2abbee91f0cffbff97eab413777f0b9325e55b416e1fa5b289f",
+      "sha256": "fcf5dfee0d30ccef3ed1908cd1f621240bb413ba781f61fb0462297b1d783b39",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1710,7 +1622,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-31",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1721,7 +1633,7 @@
       ]
     },
     "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen": {
-      "sha256": "4cbfd7c846384144740fd855825dbb33cc0ae42e23aaae601d28c0968ef64abb",
+      "sha256": "c5fc0c75f719c1a0c2a573e74bbd9637361a9e79399e871f6705db8aeded577d",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1735,7 +1647,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-02",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1746,7 +1658,7 @@
       ]
     },
     "2026-10-07-wie-smart-home-geraete-deine-stromrechnung-wirklich-druecken": {
-      "sha256": "b76cfc38bbb54957ba0fdffd4f2e26e147b60394b53d27017040399b58041cda",
+      "sha256": "5a85fe41359406ccb038d9ef1c7718a84b2a11c9ad89f60513278f38f4817e6b",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1760,11 +1672,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-31",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck": {
-      "sha256": "0bc33100cc7684f0413d3ab319831b9ec256da1b9f9e873c7cf847eac47cd904",
+      "sha256": "c0e127a058fabb81dbe76ae5e1bb1656edab5f7061c01ed50afba27307cd8eea",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1778,11 +1690,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-02",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt": {
-      "sha256": "b04d73f056485171eb59d2710336c548d869aa898b99e3afd429fb54b536a6a6",
+      "sha256": "21d4feb8f1835b15d1180c599a1fdaeb1c9692767e39cfa5b04ce174a564174d",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1796,8 +1708,14 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-28",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
@@ -1807,7 +1725,7 @@
       ]
     },
     "2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle": {
-      "sha256": "b0a94cb52638f6efc7e46c2116a04c061d7ade40733d7b9bdce742ac25b694e9",
+      "sha256": "d1b1abf144c0730977ee05a1afe43a1aa87b37abcf2e9c5dfaf2ad70e2e1ea1c",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1821,11 +1739,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt": {
-      "sha256": "c91dca44a59f485d245aa029738cc0bfd2c3354e704f6241fd002b51c7e76cf0",
+      "sha256": "cc57e2446abe28fdf9711cd124dba366d6895302621f38b8a5e7f8cf9b5bb71a",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1839,7 +1757,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1850,7 +1768,7 @@
       ]
     },
     "2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten": {
-      "sha256": "8e9a4a0e66debff0c2ab8ca198ae17e955e4f9a21a6ecd624aa977895926c16b",
+      "sha256": "f61ff67b395059bb137b48d52728c29138bd708d7e7a292f9dbbfc6c3028bf56",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1864,11 +1782,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-09",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle": {
-      "sha256": "6c464c548824b5b108f42adf1cbbca85536812357c6eb8d20d1b605c4e34c152",
+      "sha256": "864c84f95e433471df321551c39c3a9f13a9b36179df53420311db8ff45baf6b",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1882,11 +1800,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-31",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken": {
-      "sha256": "e32fa0980e381bf269d9c2c494fc19f97ee2e5da2b0c4e7cf047d5c26285a4f2",
+      "sha256": "aee0b6d615a44bbf4b28e6012d2cb808ee5cc6f3f651dc374bd00fcb73c057b1",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1900,18 +1818,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-09",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "160952f2b75799295e08 (praezision): Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht.; b7469099f04c0a8ccca5 (luecke): Der Referenzwert von 6 % Heizkostenersparnis wird der Verbraucherzentrale zugeschrieben, findet sich jedoch in keiner der bereitgestellten Fachquellen der VZBV."
+          "detail": "160952f2b75799295e08 (praezision): Die wichtige Unterscheidung zwischen teurer Grundversorgung und Sonderverträgen fehlt; fast jeder zweite Haushalt kennt diesen preisentscheidenden Unterschied nicht."
         }
       ]
     },
     "2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig": {
-      "sha256": "fe0cf5a5897a020859d0d7680661d37358a89534e59e5ab8fa5e272608c5c69e",
+      "sha256": "7cf9d9747785da617bb5bae4021e52821d27b962242742a98bc987ca7f23b44a",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1925,18 +1843,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-03",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "34e4bb2acfa235699da5 (luecke): Der Artikel erwähnt keinen regulatorischen Rahmen (z. B. Bundesnetzagentur) obwohl diese Institution für Strom‑ und Gasmärkte zuständig ist.; 42b9d842341d892d42d0 (luecke): Angaben zu staatlichen Zuschüssen (bis zu 70 %) und deren Auswirkung auf den Eigenanteil fehlen eine Quellenangabe.; 5c63bac8285f4680dae4 (luecke): Staatliche Zuschüsse senken deinen Eigenanteil i"
+          "detail": "34e4bb2acfa235699da5 (luecke): Der Artikel erwähnt keinen regulatorischen Rahmen (z. B. Bundesnetzagentur) obwohl diese Institution für Strom‑ und Gasmärkte zuständig ist.; 42b9d842341d892d42d0 (luecke): Angaben zu staatlichen Zuschüssen (bis zu 70 %) und deren Auswirkung auf den Eigenanteil fehlen eine Quellenangabe.; 866d8b711dc2de369444 (luecke): Hinweis, dass ein spezieller Stromtarif für Wärm"
         }
       ]
     },
     "2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick": {
-      "sha256": "a35bb02046f23da2f35e2424361371ae867b68fc4d5f5f64e46f1e72d007063e",
+      "sha256": "50b62c61d252cc1bf4af7594aaae1c3951aae3fb616865ceb8a0d5da35aa297a",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1950,18 +1868,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "1eae5c7e2bbd95a3362c (luecke): Tabelle mit konkreten kWh‑Werten und Euro‑Ersparnissen für neue vs. alte Geräte.; 8547ce3daa75aabb30d4 (luecke): Annahme von 40 ct/kWh und daraus resultierende Jahres‑Ersparnis von 52 € für einen Kühlschrank‑Tausch.; c8b197692bd0023c87bf (luecke): Behauptung, dass ein neuer Wärmepumpentrockner „sogar noch schneller“ die Anschaffungskosten amortisiert.; e40a2ee5c7baa5"
+          "detail": "1eae5c7e2bbd95a3362c (luecke): Tabelle mit konkreten kWh‑Werten und Euro‑Ersparnissen für neue vs. alte Geräte.; 8547ce3daa75aabb30d4 (luecke): Annahme von 40 ct/kWh und daraus resultierende Jahres‑Ersparnis von 52 € für einen Kühlschrank‑Tausch.; e40a2ee5c7baa5f8567b (luecke): Sparsame Geräte senken deinen Verbrauch in der Beispielrechnung unten um bis zu 40 %.; feb71513c6fb7064dc92 (luecke): Der"
         }
       ]
     },
     "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto": {
-      "sha256": "2650e9fe6742cee2190119ca41dcfe48cbaaa7d853d707d4ca81f1f4b783a7a8",
+      "sha256": "c1347f86ca33de09dbacccb53dd671bcaa438c154e15c69a2bc1e8b4ca537b50",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1975,18 +1893,24 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-28",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "04ae33652c1c5eb4e2b8 (luecke): Ein kurzer Check spart dir oft mehrere hundert Euro im Jahr.; 5223a3c7287ff81939cd (luecke): Faustregel: ... mehr als 5 % deines Nettoeinkommens ... Meist sinken diese Kosten um über 80 %; bc0e4f2eb357a682c674 (luecke): Bei einem normalen Einkommen sollten die Gebühren fast Null sein."
+          "detail": "04ae33652c1c5eb4e2b8 (luecke): Ein kurzer Check spart dir oft mehrere hundert Euro im Jahr.; 9800545ae945ec280b34 (luecke): Ein Wechsel ist für dich in der Regel komplett kostenlos als Beispielwert."
         }
       ]
     },
     "2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks": {
-      "sha256": "7a43b97fcd3e7e077d56364945d1fbbd27ffd795169586351bf662eb2b06077c",
+      "sha256": "692b306026bc684bda89307501a43fb00e29c6d070d3c39d8b65127382e8e604",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2000,18 +1924,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-31",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "0d1977a0b6a7b59136f2 (praezision): Die Bezeichnung als 'beste Tarife' ist ein Superlativ ohne messbare Daten oder eigene Vergleichsmetrik."
+          "detail": "228ef205074fdc3fb4b3 (luecke): Der Heiz-Faustwert (6 % Ersparnis pro Grad) fehlt in der angegebenen Quelle und ist nicht am Satz belegt.; d7c301604b02d49e8d65 (luecke): Der behauptete Budgetanteil von 30 % für Energie ist ein spezifischer Marktwert, der in der angegebenen Quelle nicht vorkommt."
         }
       ]
     },
     "2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen": {
-      "sha256": "d07a7ae362dbd3a6a8c720c675f5fa55c1e93e7347b63bf2fbe37367009e05ae",
+      "sha256": "67f7e05cd68c356e4205e8abb81fbb7a9fc36b77464f7779071f06c8716a33c7",
       "urteil": "warnung",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -2025,7 +1949,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -2036,7 +1960,7 @@
       ]
     },
     "2026-10-25-strategisch-sparen-so-kannst-du-deine-reisekasse-fuellen": {
-      "sha256": "1b3cc5bca0062de5d9787d6842eb769170e3fd8a4777da901509db1c39321ea4",
+      "sha256": "c992fc402f6bb96a8d0c892b125a76e07a368e04ec8542d578caecdb8107aeec",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2050,11 +1974,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht": {
-      "sha256": "cfd4a4664c77661b363a9e564397ff8b10e6549b8fba6c80d364c7fcaa1b3be9",
+      "sha256": "5a89e6d07f8223c89dcf4710db5413e5c4e24ce5f43e700878d3701fa77128d4",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2068,18 +1992,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-22",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "c50fa5aac65321c98175 (luecke): Die massive Preissteigerung bei Energie von +12,7 % wird nicht als Ursache für die „Anspannung“ bei der Abrechnung angeführt, obwohl die Quelle dies explizit ausweist.; fbf03940d647d0866136 (luecke): Der Artikel versäumt es, die aktuelle Inflationsrate von +2,6 % (Stand November 2026) zu nennen, um den beschriebenen finanziellen Druck statistisch zu untermauern."
+          "detail": "c50fa5aac65321c98175 (luecke): Die massive Preissteigerung bei Energie von +12,7 % wird nicht als Ursache für die „Anspannung“ bei der Abrechnung angeführt, obwohl die Quelle dies explizit ausweist."
         }
       ]
     },
     "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": {
-      "sha256": "5aaf7a65e9f8725a1ca96be537d0e4a96f09b576b4014ab219c6aeafcf01ddfe",
+      "sha256": "99e08bc077d2ffea5d99895bc9a311a00c91be8d03a404458254e3b7db192b0d",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2093,18 +2017,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-20",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "174459248fb22d3c1a58 (praezision): Die Warnung vor Preissteigerungen durch Cookies (Incognito-Modus) wird in der Quelle nicht als belegte Kostenfalle oder Mechanismus genannt.; 8c132945f1733bd3136a (luecke): Die statistische Aussage zu günstigeren Preisen an Dienstagen und Mittwochen ist ein Marktdatum ohne Fundstelle in der Quelle.; cf60024b74a5e86b50c0 (luecke): Die statistische Aussage zur Prei"
+          "detail": "381dd90113dd1ee72f39 (praezision): Das Versprechen, 'alle Gebühren' auf Portalen zu sehen, ist ohne Messgröße unpräzise, da Portale systembedingt nur eine Marktauswahl zeigen.; 4483a81dd1c292034cd0 (praezision): Die Warnung vor einer 'sehr hohen Strafgebühr' am Gate ist ein Superlativ ohne messbare Daten oder konkrete Preisbeispiele.; 6f4b591e9cadb27adf49 (luecke): Bei der Erwähnung von Stornierun"
         }
       ]
     },
     "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": {
-      "sha256": "7110b0ee5395d815cd40df4dbee5343b9f3e56910693ccc12869a02123c44202",
+      "sha256": "35361a37ebe11672c3e32dc11f7e48f3663962101609e84b04ba075d0a6715ba",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2118,18 +2042,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-24",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "05a80f9df75d17566a35 (praezision): Preiserhöhungen können trotz vertraglicher Bindung unzulässig sein, wie ein erfolgreiches Urteil gegen ExtraEnergie wegen unberechtigter Erhöhungen zeigt.; 294a7c7c900cfc2ad45e (praezision): Eine Preisgarantie bietet keine absolute Sicherheit; Anbieter wie 'grüüün' stellten trotz 10-jähriger Garantie die Belieferung kurzfristig ein.; 41a98db8e5c79ed64da6 (luecke)"
+          "detail": "05a80f9df75d17566a35 (praezision): Preiserhöhungen können trotz vertraglicher Bindung unzulässig sein, wie ein erfolgreiches Urteil gegen ExtraEnergie wegen unberechtigter Erhöhungen zeigt.; 294a7c7c900cfc2ad45e (praezision): Eine Preisgarantie bietet keine absolute Sicherheit; Anbieter wie 'grüüün' stellten trotz 10-jähriger Garantie die Belieferung kurzfristig ein.; bd24be597976801c89c2 (luecke)"
         }
       ]
     },
     "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": {
-      "sha256": "828d5cec25f899c2bd0b6699988256a8bbbc633f57456729ac792d080e9fe92b",
+      "sha256": "6414a129c7450f209c4b469ad95e4412d710dd75b36fc2dc93042f96fb6830b3",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2143,18 +2067,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-01",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "3d7a8571394455828972 (praezision): Die Aufforderung zur Klärung der Vertragsart ist für viele Leser eine Hürde, da laut Gutachten 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht kennen.; 66b86a915dfbf0cbd0b4 (luecke): Die als Beleg genannte Seite der Bundesnetzagentur ist eine allgemeine Themenübersicht und belegt keine konkreten Preis-Trends oder die Paus"
+          "detail": "3d7a8571394455828972 (praezision): Die Aufforderung zur Klärung der Vertragsart ist für viele Leser eine Hürde, da laut Gutachten 49 Prozent der Haushalte den Unterschied zwischen Grundversorgung und Sondervertrag nicht kennen.; b1a7022065cbd04a0da2 (luecke): Die Grundversorgung ist gesetzlich geregelt. Jeder Haushalt bekommt dort Gas.; b773c4f38a8bff927592 (praezision): Eine Preisgarantie bietet "
         }
       ]
     },
     "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": {
-      "sha256": "835ef6ba0c109f1185e6b3957435187d64a0728081ecf379f960c7f9cfb522bc",
+      "sha256": "1d154a6a0e7ec736cc28baa12797b42235198a2141fc63f107a5f5afb5041cd2",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2168,18 +2092,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-02",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "1c16fbf05dbe78d0d01d (luecke): Die Modellrechnung nutzt 0,40 €/kWh als Basis; die als Beleg angeführte Seite der Bundesnetzagentur ist eine reine Themenübersicht ohne die erforderlichen Marktdaten oder Referenzpreise.; 44f5c5a9286b731dc6f3 (luecke): Seit 2021 gibt es eine neue Skala von A bis G; alte Bezeichnungen wie A+++ wurden abgeschafft.; 473ba166be861aa018e8 (praezision): Die besten Tarife f"
+          "detail": "1c16fbf05dbe78d0d01d (luecke): Die Modellrechnung nutzt 0,40 €/kWh als Basis; die als Beleg angeführte Seite der Bundesnetzagentur ist eine reine Themenübersicht ohne die erforderlichen Marktdaten oder Referenzpreise.; 44f5c5a9286b731dc6f3 (luecke): Seit 2021 gibt es eine neue Skala von A bis G; alte Bezeichnungen wie A+++ wurden abgeschafft.; 542cf25eca2a7b674283 (praezision): Die Darstellung als"
         }
       ]
     },
     "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": {
-      "sha256": "9e095264b726829138558218220e866ab98b17d7f2a46950a4065a944648c87a",
+      "sha256": "129724df7f0a67d87fe72ba313ee9b8ecdff5e08d60816c1ca573cdb0ae3a95d",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2193,13 +2117,13 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-02",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "13324b72be7ab565816f (luecke): Ab drei Stunden Verspannung am Endziel kann ein Anspruch auf Ausgleich bestehen; das ist ein Modellwert.; b447cbb719ea82e21b45 (luecke): Schlichtungsstelle Reise & Verkehr bzw. Schlichtungsstelle Luftverkehr beim Bundesamt für Justiz sind zuständig.; c46e3ad3642e88b45deb (luecke): Du hast in Deutschland drei Jahre Zeit für die Forderung."
+          "detail": "13324b72be7ab565816f (luecke): Ab drei Stunden Verspannung am Endziel kann ein Anspruch auf Ausgleich bestehen; das ist ein Modellwert.; b447cbb719ea82e21b45 (luecke): Schlichtungsstelle Reise & Verkehr bzw. Schlichtungsstelle Luftverkehr beim Bundesamt für Justiz sind zuständig."
         },
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -2210,7 +2134,7 @@
       ]
     },
     "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": {
-      "sha256": "fad79d305b74deb82bc6f4ed0ee60cb0521ee871c4e2fa9135c52288267d1f7c",
+      "sha256": "d65784f2532c96b7f17203b73611ef334ea9623f5f2c687803e679e3c3545a1c",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2224,7 +2148,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-08",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2235,13 +2159,13 @@
       ]
     },
     "2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen": {
-      "sha256": "3fa3d6df5a4f692dc4f8cf6178d66c7cbe92aa630af995dc44e172258b7c7a72",
-      "urteil": "blockiert",
+      "sha256": "38ea13292259cbbe17a1f4569d577137d0662a06e4853769937f09950f67b556",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -2249,18 +2173,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-29",
-      "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F4-fachbefund",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "2e13614d0439afbe45d7 (luecke): Ein Haus braucht immer einen gewissen Luftaustausch; hermetisches Verschließen erhöht Luftfeuchtigkeit; 33bbada850220b68555f (luecke): Abdichten reduziert Schall von außen; ad78f8828672acd54a15 (luecke): Schaumstoffstreifen halten nur 1‑2 Jahre"
-        }
-      ]
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": []
     },
     "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee": {
-      "sha256": "4dc941af3d5ba9b570ed3cdbb8ed6d3704216b08c26e60509a1019f56eec6899",
+      "sha256": "bc871b5f8c42fd47a4b3a9c3b9e44f743b9fb3c70a64ffaabf74c4973932b41b",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2274,18 +2191,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-08",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "0c0117c64cf602e7b0a1 (luecke): Ein Vollautomat ist in der Anschaffung teuer. Hier fließen oft mehrere hundert Euro über den Ladentisch.; 6de961441bbd3c211982 (luecke): In einer Modellrechnung für ein älteres Gerät gehen wir von einer Standby‑Leistung von 5 Watt aus (Annahme: Gerät ist 24 Stunden am Netz).; acd71d4f2e2163452daf (luecke): Ein Wechsel des Stromanbieters kann die Kosten für den Betrie"
+          "detail": "6de961441bbd3c211982 (luecke): In einer Modellrechnung für ein älteres Gerät gehen wir von einer Standby‑Leistung von 5 Watt aus (Annahme: Gerät ist 24 Stunden am Netz).; fd3df8b187aeca1ce8fb (luecke): Kalk wirkt wie eine Isolierung auf den Heizelementen; die Maschine braucht bis zu 30 % mehr Energie."
         }
       ]
     },
     "2026-11-10-wlan-frust-loesen-so-findest-du-den-besten-router-standort": {
-      "sha256": "d8a5a6fb7fe89e53aba5c7c9a1f7b2c1de01dbfa5296eab4e7a62448c356c009",
+      "sha256": "6e5ea60cb7ac65c3bfb09a0c64061862597779f2278f268b8d6001bb043326b5",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2299,11 +2216,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein": {
-      "sha256": "f7b628241a1616aaa48fb8f7f469ee916e65ca38b0c912dd1355d7e521ce4e6b",
+      "sha256": "1b0d30c3eb79e2fc35ae646f5a1058381e9771669e694a27a64d21836586f92d",
       "urteil": "warnung",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2317,7 +2234,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-07",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "T1w-zeichenlaenge-optimum",
@@ -2328,13 +2245,13 @@
       ]
     },
     "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst": {
-      "sha256": "9857490dda317b6186fd0ffedddf8b5277cd4d3ef87479d4dc85928b3d0e482b",
-      "urteil": "freigabe-reif",
+      "sha256": "7dae91c5ed5fa281f2573f1b422792433036a96d968291e0c03ea645ffef8890",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -2342,11 +2259,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2026-12-28",
-      "siegel_drift": "unverändert",
-      "checks": []
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        }
+      ]
     },
     "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom": {
-      "sha256": "3a27974fd418925e8c35045edd70253e5c53f0e96712d67f4c7c27d81a722ec6",
+      "sha256": "79bcf76909a089207fd368fc01d018c6893371edd46557ea8dcd85a64856a0ec",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2360,7 +2284,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-08",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2371,32 +2295,25 @@
       ]
     },
     "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung": {
-      "sha256": "70238944224fc812d54ed9e950ece242e0284d3958d5c549f61abbdaf102b430",
-      "urteil": "blockiert",
+      "sha256": "954f515616f12e02e78fbf7958e9952b352a3b822b7b4cb8ec200b2c29df5c4f",
+      "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "blockiert",
+        "faktenalter": "bestanden",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-25",
-      "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F1-faktenfrische",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "47 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
-        }
-      ]
+      "naechste_pruefung": "2027-02-10",
+      "siegel_drift": "geändert – neu geprüft",
+      "checks": []
     },
     "2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst": {
-      "sha256": "85802803938c0d4257ae5b2a7b49406d14b45776faf63eb43a1014da5d4e4721",
+      "sha256": "b96c2094c0ca6ccc0d647ca0033523e8add5202b6445a790b46a738dcc30cfb6",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2410,11 +2327,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-11",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": {
-      "sha256": "defcb0dde16ace5f81f3bff4a3edb82d307474debc44032482f54fc8e231f9ed",
+      "sha256": "e107ec16aaff869c49a14b3d7095ae2ab9a0f949be045de545e8c0bb3f4b1506",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -2428,18 +2345,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-06",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "132f115281c0b3eeec27 (luecke): Der Hinweis, man habe meist nur zwei Wochen Zeit für die Kündigung, fehlt eine Quellenangabe.; 3089c1619ee4735513b4 (luecke): Der Artikel behauptet, ein Wechsel sei technisch sicher und ohne Unterbrechung der Versorgung möglich, liefert aber keinen Nachweis dafür.; bbe384d44dcda4d6e7ee (luecke): Es wird angegeben, dass viele Versorger den Preis nach dem ersten Jahr a"
+          "detail": "132f115281c0b3eeec27 (luecke): Der Hinweis, man habe meist nur zwei Wochen Zeit für die Kündigung, fehlt eine Quellenangabe."
         }
       ]
     },
     "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": {
-      "sha256": "53413daf40203cc8ccb1ed080ef539678c70ac29b6f379816d7181d720825021",
+      "sha256": "6a034231bbf68326a1abc50bc361470d1306a4f3171f901fe1b0a696cb9f5ef9",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2453,18 +2370,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-09",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "9a66d85df090c6b968c5 (luecke): Mehrwegflaschen Pfand ist gebundenes Kapital in deinem Haushalt.; b86ec2fc558b598a9108 (luecke): Die Pfandsätze ändern sich selten.; c3a3399922cefeb883e2 (luecke): Pfandsatz Kasten mit 12 Flaschen: 3,30 € (Modellrechnung) (0,15 € (Modellrechnung) pro Flasche + 1,50 € (Modellrechnung) Kasten)."
+          "detail": "9a66d85df090c6b968c5 (luecke): Mehrwegflaschen Pfand ist gebundenes Kapital in deinem Haushalt.; c3a3399922cefeb883e2 (luecke): Pfandsatz Kasten mit 12 Flaschen: 3,30 € (Modellrechnung) (0,15 € (Modellrechnung) pro Flasche + 1,50 € (Modellrechnung) Kasten)."
         }
       ]
     },
     "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": {
-      "sha256": "799415cad6fa9722e8dbdb469a360fb4b44ca8fe254a4f223c72eee7c6c5bb52",
+      "sha256": "e6feb7102be15c37327a259cf0d09ed43cf3bd3d139c680d4cd7d656400163ce",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2475,21 +2392,21 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "bestanden"
+        "revision": "blockiert"
       },
       "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F1-faktenfrische",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
         }
       ]
     },
     "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": {
-      "sha256": "e5c00e08b3a344d3975996530f07243e5c2ccb530356fa04978627ab0de1005d",
+      "sha256": "f603c52ce2f5fb487ccad0cbdcd7b751ab24995720ed5c676311d32005512fc9",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2503,18 +2420,18 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-16",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "25d501487b22419f2535 (praezision): Eine Preisgarantie schützt nicht zwingend vor plötzlicher Einstellung der Belieferung; ein Anbieter beendete die Versorgung trotz 10-jähriger Garantieankündigung kurzfristig zum 31.10.2026.; 372a30ac7880a7039c1a (praezision): Die Stabilität der vom Versorger beeinflussbaren Preisbestandteile ist rechtlich oft strittig; Gerichte mussten Preiserhöhungen aus 2022 tr"
+          "detail": "25d501487b22419f2535 (praezision): Eine Preisgarantie schützt nicht zwingend vor plötzlicher Einstellung der Belieferung; ein Anbieter beendete die Versorgung trotz 10-jähriger Garantieankündigung kurzfristig zum 31.10.2026.; db089bda4286a65b7bb9 (luecke): Der Ratgeber setzt die Kenntnis der Tarifunterschiede voraus, obwohl 49 % der Haushalte den Unterschied zwischen Grundversorgung und Sondervert"
         }
       ]
     },
     "2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich": {
-      "sha256": "e9df6ed54cfc4f11610b6e12e5b78ff5419e3a1c4e4ce99a1490dec11288b87a",
+      "sha256": "0826c742beb5d7f4c31266f9804890672b9e70c661deb09dd0faddfe0f69bc64",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2528,11 +2445,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-03-21",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich": {
-      "sha256": "510355ed055cf696720bba1449686eef96640a7d549747169e16e5ece06cd566",
+      "sha256": "0b66af0f66b1ad7b542b5eb99eeefae2d352f4bb5fc58bc4eb6b06bdf46a0272",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2546,11 +2463,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-20",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen": {
-      "sha256": "b0779f92d82ee0a15d250c5d1987227c1e607fb438d33d363494c8c2e458074d",
+      "sha256": "03432d27db4324edea38a861fe2cf60ee21b417430dd1c3138c7d3964cea4958",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2564,11 +2481,11 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     },
     "2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober": {
-      "sha256": "91777eca37aa00d5e7bd191e6924690e20da4654e3fdd8f7b05ba409ec001646",
+      "sha256": "960fc28922bdf1573f2569d576a5ccd166ce0572cb6c0c153f9a37818ff69c3d",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2582,7 +2499,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-20",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": []
     }
   }
