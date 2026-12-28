@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: d4e7214311a21706a0612f7acb0792793fef1337987a8c44f8c75998de33bd66
-    geprueft_am: 2026-11-13
+    sha256: 311a0c014ee33024bd5de754c4d0ddf5c49f449d1ed84d2bc4e8e1eb67d0173c
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Reise & Mobilität"

@@ -25,8 +25,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 652c940d6cd99f879b5c757b0317e3ce995c1eb8bfa63d782f8f2b5320c1fc0d
-    geprueft_am: 2026-11-24
+    sha256: 99d3478cf89af69bd79b94916870b2aedbf6575ecf6fcf32f04739b309d82e09
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "§ 56 TKG – Vertragslaufzeit, Kündigung nach stillschweigender Vertragsverlängerung"

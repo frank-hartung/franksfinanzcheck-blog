@@ -27,8 +27,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 75aab5e00e7c0e7ffc92bb3fc981be11fb774a77cf45931d3789c25c68ab8d3d
-    geprueft_am: 2026-11-24
+    sha256: f4365bc59b9157da4b409b4d8139898e2b3ae2c1c6ff915278a7f7d586677bef
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Strom- und Gaspreise: Preisänderungen und Abschläge"

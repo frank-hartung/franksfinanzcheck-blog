@@ -30,8 +30,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: c12d4f556aa5e517c746219f4ab5e93bef52bc1e786d35559c6b113e4651562b
-    geprueft_am: 2026-11-13
+    sha256: 940b4753c6b91f28a0af63607b742bf058276b43a15766ab209d970049faad36
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Referenzseite bundesnetzagentur.de"

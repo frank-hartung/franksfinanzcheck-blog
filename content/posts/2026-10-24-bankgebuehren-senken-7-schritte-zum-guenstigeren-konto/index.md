@@ -31,8 +31,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 0435ff88a5b928448df0c42a7dc6a2ca7302d345ba9359d79599e1891c375d02
-    geprueft_am: 2026-11-13
+    sha256: b594806b751a2a77e75e06a722d1913bbf646c6abb3868dd2f210b91d8291556
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Referenzseite bundesbank.de"

@@ -30,8 +30,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 7675cdb9957775022233beb198a72c4dcb507152978c6850048dbc827867be55
-    geprueft_am: 2026-11-13
+    sha256: 8a5da2d062b26265dd2f5c87c587db3458ce1fc47a1f20aa0480e32c2202ee7f
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Bundesnetzagentur – Energie"
