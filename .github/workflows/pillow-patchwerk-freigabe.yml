@@ -132,10 +132,10 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          # Werte kommen aus `env` oben – kein `${{ … }}` in diesem Block
-          # (diese Datei war der letzte Rest, den test_unabhaengiger_
-          # tiefencheck gefunden hat; der Ausdruck im Shell-Block ersetzt
-          # vor der Shell und würde Quotes/$ zu Code machen).
+          # Werte kommen aus `env` oben – kein GitHub-Ausdruck in diesem
+          # Block (diese Datei war der letzte Rest, den der Tiefencheck
+          # gefunden hat; der Ausdruck im Shell-Block ersetzt vor der
+          # Shell und würde Quotes/$ zu Code machen).
           SHA8="$(printf '%s' "$SHA256" | cut -c1-8)"
           # UNVERÄNDERLICH STATT ERSETZT (28.12.2026, #1787)
           # -----------------------------------------------
