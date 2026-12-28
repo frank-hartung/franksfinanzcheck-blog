@@ -379,3 +379,42 @@ der Pin den Fix trägt), die Plattformbindung des Pins für lokale Entwicklung
 (macOS/Windows) und `auditwheel repair` als Artefakt-Verfeinerung in #1753.
 Keine davon hält die Auslieferung an – und keine wird stillschweigend
 mitgezogen.
+
+## 13. Ein roter Selbsttest, der seinen Fall nicht nennt, ist eine Meldung ohne Adresse
+
+**Der Befund (28.12.2026).** Der Job „Pillow-Härtung" in
+`sicherheits-wache.yml` war auf `main` rot – mit **Exit 2** und der einzigen
+Annotation „Process completed with exit code 2." Welcher der 34 Fälle des
+Selbsttests rot war, stand nur im flüchtigen Log. Damit war nicht
+unterscheidbar, ob der Pin den Fix trägt (Rückbau fällig, #1749), ob die
+Härtung nicht mehr hält (Alarm) oder ob die Messung selbst gestört ist. Der
+Verdacht aus #1749 („P6-RUECKBAU ist rot") war damit eine Vermutung, keine
+Messung.
+
+**Die Heilung.** `pillow_wache.py --selftest` und `pillow_haertung.py
+--selftest` geben jeden roten Fall zusätzlich als `::error::`-Annotation aus
+(Name + Detail). Dieselbe Regel wie in `ci_tests.py` („Exit 1 ohne Namen darf
+nicht mehr vorkommen"), nur für die beiden Pillow-Werkzeuge.
+
+**Was die Annotation sofort belegt.** Lauf `52279288529` auf `6981692`
+(gepinntes Wheel 13.0.1, Zielrunner `ubuntu-24.04`, Python 3.12):
+
+```
+Pillow-Wache (Selbsttest)
+G6 der echte Bestand ist grün: P6-RUECKBAU data/pillow_schutz_vertrag.json:0 –
+Rückbau überfällig: Pin 13.0.1 trägt den Fix ab 13.0.1, die Härtung ist damit
+überflüssig – `haertung_aktiv: false` setzen und `installiere()` aus allen
+Modulen entfernen
+```
+
+Damit ist die erste Vorbedingung aus #1749 **gemessen statt vermutet**: Die
+Eichprobe läuft auf dem pinnenden Runner **ohne** Härtung sauber, der Pin
+trägt den Upstream-Fix. Lokal ist das Gegenteil der Fall (Pillow 13.0.0, P4
+stirbt mit SIG8) – und genau das ist der Beleg, dass die Wache die Umgebung
+misst und nicht die Vertragsbehauptung wiederholt.
+
+**Der nächste Schritt ist damit kein Entschluss mehr, sondern eine Liste:**
+`haertung_aktiv: false` setzen, `installiere()` aus den Modulen entfernen
+(`pillow_haertung.py` bleibt als P4-Messwerkzeug), `pillow_wache.py
+--selftest` und der Job „Pillow-Härtung" müssen danach grün sein. Kein
+Dismissal, keine stille Hash-Änderung.
