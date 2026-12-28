@@ -4,7 +4,23 @@ on:
   schedule:
     # Early recovery gives deployment and retries time before the UTC deadline.
     - cron: "35 10,16,19,21 * * 1,3,5"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      scheduled_for:
+        description: 'Externer Takt: geplanter Slot (ISO-Zeit). Leer = Cron/manuell.'
+        required: false
+        type: string
+        default: ''
+      idempotency_key:
+        description: 'Externer Takt: Idempotenz-Schluessel des Slots.'
+        required: false
+        type: string
+        default: ''
+      dispatch_source:
+        description: 'Externer Takt: Quelle des Dispatches.'
+        required: false
+        type: string
+        default: ''
 
 permissions:
   contents: write

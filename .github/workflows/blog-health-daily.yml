@@ -3,7 +3,23 @@ name: Blog-Gesundheits-Check (täglich)
 on:
   schedule:
     - cron: "45 5 * * *"   # 07:45 MESZ – entzerrt (Profi-Cleanup 20.08.)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      scheduled_for:
+        description: 'Externer Takt: geplanter Slot (ISO-Zeit). Leer = Cron/manuell.'
+        required: false
+        type: string
+        default: ''
+      idempotency_key:
+        description: 'Externer Takt: Idempotenz-Schluessel des Slots.'
+        required: false
+        type: string
+        default: ''
+      dispatch_source:
+        description: 'Externer Takt: Quelle des Dispatches.'
+        required: false
+        type: string
+        default: ''
 
 permissions:
   contents: write

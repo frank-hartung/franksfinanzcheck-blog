@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { tick, monitoredTick, Takt } from '../worker.mjs';
+import { tick, monitoredTick, Takt, plannedTargetsForCron, slotKeyFor } from '../worker.mjs';
 
 const NOW = Date.parse('2026-12-09T12:00:00Z');
 const silent = { log() {} };
@@ -218,4 +218,95 @@ test('Beobachtung ist Standard: keine GitHub-POSTs, kein Cooldown-Verbrauch', as
   assert.deepEqual(results.map(x => x.state), ['dispatch-kandidat', 'dispatch-kandidat']);
   assert.ok(h.calls.every(c => !c.options.method));
   assert.equal(store.values.size, 0);
+});
+
+// --- Exakte Slots (D1): Shadow, Idempotenz, Aktivierung -----------------
+const SLOT_CRON = '10 6 * * 1,3,5';
+const SLOT_FILE = 'content-engine-v2.yml';
+const SLOT_TIME = Date.parse('2026-12-28T06:10:00Z'); // Montag
+
+async function runSlot(h, store = storage(), { enabled = true, now = SLOT_TIME + 30_000 } = {}) {
+  return tick({
+    storage: store, fetchFn: h.fetchFn, token: 'test-secret', now, log: silent,
+    dispatchEnabled: enabled, plannedCron: SLOT_CRON, slotTime: SLOT_TIME,
+  });
+}
+
+test('exakte slots: planliste deckt nur die freigegebenen workflows ab', () => {
+  const kadenz = plannedTargetsForCron('35 10,16,19,21 * * 1,3,5');
+  assert.deepEqual(kadenz.map(t => t.file), ['kadenz-endkontrolle.yml']);
+  assert.deepEqual(plannedTargetsForCron(SLOT_CRON).map(t => t.file), [SLOT_FILE]);
+  assert.deepEqual(plannedTargetsForCron('*/20 * * * *'), []);
+  assert.deepEqual(plannedTargetsForCron('0 0 * * *'), []);
+  assert.deepEqual(plannedTargetsForCron(null), []);
+});
+
+test('exakte slots: idempotenz-schluessel ist deterministisch pro slotminute', async () => {
+  const a = await slotKeyFor(SLOT_FILE, SLOT_CRON, SLOT_TIME);
+  const b = await slotKeyFor(SLOT_FILE, SLOT_CRON, SLOT_TIME + 45_000);
+  const c = await slotKeyFor(SLOT_FILE, SLOT_CRON, SLOT_TIME + 60_000);
+  assert.match(a, /^slot-[0-9a-f]{32}$/);
+  assert.equal(a, b);
+  assert.notEqual(a, c);
+});
+
+test('exakte slots: ohne aktivierung kein dispatch, aber kandidat sichtbar', async () => {
+  const h = harness({ runs: [entry(5 * 3600_000, 'completed')] });
+  const result = await runSlot(h, storage(), { enabled: false });
+  assert.equal(result[0].state, 'slot-kandidat');
+  assert.equal(h.calls.filter(c => c.options.method === 'POST').length, 0);
+});
+
+test('exakte slots: dispatch traegt slot-schluessel und wird nur einmal gesendet', async () => {
+  const h = harness({ runs: [entry(5 * 3600_000, 'completed')] });
+  const store = storage();
+  const result = await runSlot(h, store);
+  assert.equal(result[0].state, 'slot-dispatch-angenommen');
+  assert.match(result[0].idempotency_key, /^slot-[0-9a-f]{32}$/);
+  const posts = h.calls.filter(c => c.options.method === 'POST');
+  assert.equal(posts.length, 1);
+  const body = JSON.parse(posts[0].options.body);
+  assert.equal(body.ref, 'main');
+  assert.equal(body.inputs.scheduled_for, '2026-12-28T06:10:00.000Z');
+  assert.equal(body.inputs.idempotency_key, result[0].idempotency_key);
+  assert.equal(body.inputs.dispatch_source, 'cloudflare-automation-takt');
+  // Zweiter Tick desselben Slots: kein zweiter POST.
+  const again = await runSlot(h, store);
+  assert.equal(again[0].state, 'slot-bereits-dispatcht');
+  assert.equal(h.calls.filter(c => c.options.method === 'POST').length, 1);
+});
+
+test('exakte slots: laufender oder gerade erstellter lauf blockiert den dispatch', async () => {
+  const laufend = harness({ runs: [entry(60_000, 'queued')] });
+  assert.equal((await runSlot(laufend))[0].state, 'slot-laufend');
+  const frisch = harness({ runs: [{ head_branch: 'main', status: 'completed', created_at: new Date(SLOT_TIME + 10_000).toISOString() }] });
+  assert.equal((await runSlot(frisch))[0].state, 'slot-schon-vorhanden');
+});
+
+test('exakte slots: recovery-takt dispatcht nie exakte slots', async () => {
+  const h = harness({ runs: [entry(5 * 3600_000)] });
+  await run(h);
+  const bodies = h.calls.filter(c => c.options.method === 'POST').map(c => c.options.body || '');
+  assert.ok(!bodies.some(b => b.includes('idempotency_key')));
+});
+
+test('exakte slots: ohne slot-zeit wirft der tick vor jedem http-call', async () => {
+  const h = harness({});
+  await assert.rejects(tick({
+    storage: storage(), fetchFn: h.fetchFn, token: 'test-secret', now: SLOT_TIME,
+    log: silent, dispatchEnabled: true, plannedCron: SLOT_CRON, slotTime: null,
+  }), /Slot-Zeit ungültig/);
+  assert.equal(h.calls.length, 0);
+});
+
+test('exakte slots: inaktiver ziel-workflow wird nie gedispatcht', async () => {
+  const h = harness({ runs: [entry(5 * 3600_000)], meta: 'disabled_manually' });
+  await assert.rejects(runSlot(h), /mindestens ein Workflow/);
+  assert.equal(h.calls.filter(c => c.options.method === 'POST').length, 0);
+});
+
+test('exakte slots: fremder branch im laufbuch ist ein harter fehler', async () => {
+  const h = harness({ runs: [entry(5 * 3600_000, 'completed', 'feature-x')] });
+  await assert.rejects(runSlot(h), /mindestens ein Workflow/);
+  assert.equal(h.calls.filter(c => c.options.method === 'POST').length, 0);
 });
