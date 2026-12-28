@@ -19,8 +19,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 5aef955c33cc03fed647db5ce72cf9c7b727c4c0c0548c7412cff35780ca4ab5
-    geprueft_am: 2026-11-13
+    sha256: 94315040b641e5fadae46689911e21d18c2f34cbfc0c846a8aecb8b847b00d1a
+    geprueft_am: 2026-12-28
 kurzantwort: "Den passenden DSL-Tarif findest du über deinen echten Bedarf, nicht über die größte Werbezahl. Für 1 bis 2 Personen reichen oft 50 bis 100 Mbit/s. Familien und Homeoffice-Haushalte fahren meist mit 100 bis 250 Mbit/s gut. Rechne immer den Effektivpreis über 24 Monate. Sonst verstecken sich dort schnell 250 € bis 400 € Mehrkosten."
 keywords: ["DSL Tarif finden", "Internet Geschwindigkeit Bedarf", "DSL vs Kabel", "Günstiger Internetanschluss", "DSL Tarifberatung", "DSL-Tarif für dein Zuhause", "DSL Tarif für dein Zuhause", "DSL-Tarif"]
 pin_title: "Den richtigen DSL-Tarif finden: Geschwindigkeit richtig wählen"

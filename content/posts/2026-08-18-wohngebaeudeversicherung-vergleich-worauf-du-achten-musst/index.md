@@ -17,8 +17,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: b606810d3a07ca75b56ee7a5dc94d20255de97f1c004fd98cc182e1bcf99e058
-    geprueft_am: 2026-11-13
+    sha256: 84bcf76beaf48723f582305190a53ea89df2e74a2cd04d7589ae662dc51949e7
+    geprueft_am: 2026-12-28
 kurzantwort: "Eine gute Wohngebäudeversicherung schützt nicht nur gegen Feuer, Leitungswasser, Sturm und Hagel. Wirklich wichtig sind im Vergleich vor allem Elementarschutz, grobe Fahrlässigkeit, eine saubere Neuwertregelung und passende Klauseln für Rohre, Nebengebäude oder Photovoltaik. Wer nur auf den Beitrag schaut, vergleicht zu kurz."
 social_posted: true
 keywords: ["Wohngebäudeversicherung Vergleich", "Gebäudeversicherung Elementarschutz", "Haus Versicherung Vergleich", "Wohngebäude Tarifcheck", "Grobe Fahrlässigkeit Gebäude", "Wohngebäudeversicherung"]

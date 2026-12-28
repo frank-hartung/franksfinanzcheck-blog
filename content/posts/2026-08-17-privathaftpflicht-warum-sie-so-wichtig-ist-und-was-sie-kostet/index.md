@@ -21,8 +21,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 154d316349ff7366de53d450d9e1c833a018becbd97d059bd3871ab585aee395
-    geprueft_am: 2026-11-13
+    sha256: 6711feec2845aa572ed329678a1bd4ba9fb4e4198b8423eb56ffc87748d2f9e9
+    geprueft_am: 2026-12-28
 kurzantwort: "Die Privathaftpflicht schützt dich vor hohen Forderungen. Solche Summen können deine Existenz bedrohen. Ein guter Tarif kostet nur wenige Euro im Monat. Achte nicht nur auf den Preis. Wichtig sind Forderungsausfall, Schlüsselverlust und grobe Fahrlässigkeit."
 
 social_posted: true
