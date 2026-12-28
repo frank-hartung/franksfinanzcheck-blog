@@ -40,6 +40,9 @@ on:
 
 permissions:
   contents: write
+  # Die Kette stößt ihre nächste Portion selbst an, solange die
+  # Warteschlange gefüllt ist (27.12.2026, 160 Cover offen).
+  actions: write
 
 concurrency:
   group: cover-neu-rendern
@@ -158,3 +161,22 @@ jobs:
             exit 1
           fi
           git push
+
+      - name: Nächste Portion anstoßen (die Warteschlange arbeitet sich ab)
+        if: ${{ !inputs.pruefen && !inputs.trocken }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAX: ${{ inputs.max }}
+        run: |
+          set -euo pipefail
+          OFFEN=$(python3 -c "import json;print(len(json.load(open('data/cover_render_queue.json')).get('offen',[])))" 2>/dev/null || echo 0)
+          # Sicherung gegen eine Endlosschleife: Es geht nur weiter, wenn
+          # dieser Lauf wirklich Bilder geändert hat. Ein Lauf ohne Wirkung
+          # (Renderfehler, gleiche Bytes) beendet die Kette – dann ist ein
+          # Mensch gefragt, nicht eine Schleife.
+          if [ -n "$(git show --stat --oneline HEAD -- static/images)" ] && [ "$OFFEN" -gt 0 ]; then
+            echo "Offen: $OFFEN – nächste Portion wird angestoßen."
+            gh workflow run cover-neu-rendern.yml --ref main -f "max=$MAX"
+          else
+            echo "Kette beendet (offen: $OFFEN, Bilder geändert: nein)."
+          fi
