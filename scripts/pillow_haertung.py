@@ -557,9 +557,12 @@ def selbsttest() -> int:
                ohne["signal"] == 8, f"rc={ohne['returncode']} sig={ohne['signal']}")
 
     if fehler:
+        # Der rote Fall nennt sich selbst im Check-Run (28.12.2026, gleiche
+        # Blindstelle wie in `pillow_wache.py`: Exit 2 ohne Adresse).
         print(f"🛑 PILLOW-HÄRTUNG SELBSTTEST: {len(fehler)} von {ok + len(fehler)} Fällen rot")
         for name in fehler:
             print(f"   ✗ {name}")
+            print(f"::error title=Pillow-Härtung (Selbsttest)::{name}")
         for name in hinweise:
             print(f"   · {name}")
         return 2
