@@ -1578,7 +1578,18 @@ def run_selftest() -> List[str]:
     pruefe("Workflow/lokal ignoriert", all(not a.name.startswith(".") for a in aktionen))
 
     # --- 4 · Container -----------------------------------------------
-    container = parse_container("image: n8nio/n8n:2.43.5\nFROM python:3.14-slim\nimage: foo/bar:latest\n")
+    # Fixture-Version aus der einzigen Pflegestelle (docker-compose.yml)
+    # ableiten statt hartcodieren: Ein hartcodierter Altstand veraltet beim
+    # nächsten Bump still und behauptet einen Stand, den es nicht mehr gibt.
+    _compose_text = ""
+    _compose_pfad = ROOT / "tools/n8n/docker-compose.yml"
+    if _compose_pfad.exists():
+        _compose_text = _compose_pfad.read_text(encoding="utf-8")
+    _fixture_treffer = re.search(r"n8nio/n8n:([0-9]+\.[0-9]+\.[0-9]+)", _compose_text)
+    fixture_version = _fixture_treffer.group(1) if _fixture_treffer else "9.9.9"
+    container = parse_container(
+        f"image: n8nio/n8n:{fixture_version}\nFROM python:3.14-slim\nimage: foo/bar:latest\n"
+    )
     pruefe("Container/latest", any(b.regel == REGEL_DOCKER for b in container))
     pruefe("Container/fest", len([b for b in container if "n8nio" in b.text]) == 0)
 
@@ -1616,7 +1627,7 @@ def run_selftest() -> List[str]:
                 "      - run: python3 -m pip install -q --require-hashes -r requirements-ci.txt\n",
             )
             _schreibe(sauber, "tools/x/Dockerfile", "RUN pip install fastapi==0.143.1\n")
-            _schreibe(sauber, "tools/n8n/docker-compose.yml", "    image: n8nio/n8n:2.43.5\n")
+            _schreibe(sauber, "tools/n8n/docker-compose.yml", f"    image: n8nio/n8n:{fixture_version}\n")
             sauber_befunde = pruefe_struktur(sauber)
             pruefe("Gegenprobe/sauber", not sauber_befunde, f"unerwartet: {[b.als_dict() for b in sauber_befunde]}")
 

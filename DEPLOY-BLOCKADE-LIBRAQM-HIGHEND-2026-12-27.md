@@ -267,3 +267,71 @@ einer eigenen Wache belegt (`pillow_lauffaehigkeit.py`, im Vertrag verankert),
 Abhängigkeit an den zwei roten Stellen deklariert, Artefakt-Reparatur als
 Auftrag angelegt. Die Auslieferung ist damit nicht mehr blind – sie ist grün,
 sobald der Lauf mit dieser Deklaration durch ist.
+
+## 11. Eine Ausnahme, die nur die Wache abschaltet, löscht den Fall
+
+**Der Befund (28.12.2026, im Commit nachweisbar).** Am 27.12. waren vier Cover
+als befristete Ausnahme eingetragen (`data/cover_render_ausnahmen.yaml`,
+Commit `e1240aa`): Wäschetrockner, Wasserkosten, WLAN-Repeater, WLAN-Mesh. Um
+09:12 des 28.12. lief die letzte Portion der Renderkette
+(Lauf `52263669051`) — die Warteschlange nannte genau diese vier. Sie wurden
+**neu gerendert** (Commit `f98674f`, Bilddatei, `cover.ki_pruefung.sha256` und
+`data/covers_manifest.json` gemeinsam). Die Wache war danach grün, der Beleg
+passte zum Bild: alles sah nach Erfolg aus. Es war keiner — das Bild war nicht
+mehr das, das die Ausnahme beschreiben sollte.
+
+**Zwei Ursachen, beide gemessen.**
+
+1. **Die Begründung der Ausnahme war falsch gelesen.** `ai_generated: true`
+   steht in diesen vier Beiträgen auf **Seiten**-Ebene (Content-Engine), nicht
+   unter `cover:`. `ki_cover_provenienz.protected_paths()` liefert für den
+   gesamten Bestand **null** Einträge — es gab also gar kein deklariertes
+   KI-Cover, das `generate_covers` verweigert hätte. Die Bilder tragen
+   `cover.ki_pruefung.verfahren: "generate_covers.py (Pillow, deterministisch)"`,
+   sind also Renderer-Ergebnisse aus dem alten Pin 13.0.0. Ein „KI-Original"
+   war dort nie.
+2. **Der Schutz lag an der falschen Stelle.** `generate_covers.py` prüft
+   `protected_paths()` — `cover_neu_rendern.py` glaubte der Warteschlange.
+   Stand ein Slug in `data/cover_render_queue.json` (oder in `--nur`), wurde
+   er gerendert, ohne den Schutz zu fragen. Die Ausnahme stilllegte damit nur
+   die **Prüfung**, nicht die **Schreibstelle**. Dieselbe Fehlerklasse wie in
+   §10: ein Versprechen, das niemand an der Stelle durchsetzt, an der
+   geschrieben wird.
+
+**Die Entscheidung (dauerhaft).**
+
+* Die vier Cover bleiben in dem Zustand, den der Lauf erzeugt hat: neu
+  gerendert mit dem gepinnten Renderer 13.0.1, Bild/Beleg/Manifest
+  deckungsgleich, Wache grün. Das ist derselbe Vorgang wie bei den übrigen
+  180 Covern des Renderwechsels — nur eben ohne Ausnahme.
+* Die vier Ausnahmen werden **gestrichen**. `data/cover_render_ausnahmen.yaml`
+  bleibt als Mechanismus bestehen (leer), mit dem Befund im Kopf der Datei,
+  damit die falsche Lesart nicht zurückkommt.
+* Der Schutz wird dort durchgesetzt, wo geschrieben wird:
+  `cover_neu_rendern.py` bildet **vor** jeder Messung die Vereinigungsmenge
+  aus `protected_paths()` und `render_ausnahmen()`. Geschützte Cover werden
+  nicht gerendert, sondern gemeldet (`::warning`), aus der Warteschlange
+  genommen und — falls jemand sie ausdrücklich mit `--nur` anfordert —
+  **abgelehnt** (Exit 2, keine Teilerfolge). Sind die Listen nicht lesbar,
+  wird gar nicht gerendert (fail-closed).
+
+**Der Wächter, der gefehlt hat.** `scripts/tests/test_cover_render_ausnahmen.py`
+existierte, verlangte `geprueft_am` von jedem Eintrag — und lief **in keiner
+Kette**. Die vier Einträge aus `#1789` hatten kein `geprueft_am`; der Test war
+seit dem Merge rot, ohne dass es jemand sah. Ein Test ohne Aufrufer ist kein
+Gate. Er steht jetzt mit dem neuen
+`scripts/tests/test_cover_neu_rendern_schutz.py` (fünf Fälle: deklariertes
+KI-Cover, aktive Ausnahme, Kopplung Ausnahme↔Sperre, Ablehnung von `--nur`,
+Bereinigung der Warteschlange) im Deploy-Schritt „KI-Transparenz" — dort, wo
+die übrigen Herkunftsprüfungen laufen.
+
+**Belege.** `python3 -m unittest scripts.tests.test_cover_neu_rendern_schutz
+scripts.tests.test_cover_render_ausnahmen` → 9 Tests grün; Messlauf
+`52264648598` (Schritt „Bestand messen", `pruefen=true`) grün, d. h. der
+Bestand ist mit dem gepinnten Renderer reproduzierbar; Skript-Syntax 813
+Dateien grün, Workflow-Vertrag V1–V7 grün, Integritätskern unverändert.
+
+**Offen (bewusst).** Die vier Beiträge bleiben `draft: true` / `reserve: true`;
+das ist eine redaktionelle Entscheidung, keine Cover-Frage. Wird einer davon
+veröffentlicht, ist sein Cover ein normaler, belegter Render — es braucht
+keine Ausnahme mehr.

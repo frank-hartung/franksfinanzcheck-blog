@@ -109,6 +109,7 @@ on:
       - "scripts/content_html_wache.py"
       - "scripts/worker_betrieb_wache.py"
       - "scripts/n8n_schutz_wache.py"
+      - "scripts/tests/test_n8n_schutz_wache.py"
       - "scripts/n8n_bridge.py"
       - "scripts/abhaengigkeits_wache.py"
       - "scripts/tests/test_abhaengigkeits_wache.py"
@@ -223,6 +224,7 @@ on:
       - "scripts/content_html_wache.py"
       - "scripts/worker_betrieb_wache.py"
       - "scripts/n8n_schutz_wache.py"
+      - "scripts/tests/test_n8n_schutz_wache.py"
       - "scripts/n8n_bridge.py"
       - "scripts/abhaengigkeits_wache.py"
       - "scripts/tests/test_abhaengigkeits_wache.py"
@@ -328,6 +330,7 @@ jobs:
       - name: Automatik-Wache – n8n, Whisper, Bridge (F-04)
         run: |
           set -euo pipefail
+          python3 -m unittest scripts.tests.test_n8n_schutz_wache
           python3 scripts/n8n_schutz_wache.py --selftest
           python3 scripts/n8n_schutz_wache.py
 

@@ -1,5 +1,12 @@
 # Konsolidierung der vier offenen Pull Requests – 26.10.2026
 
+> **Überholt (28.12.2026):** Diese Konsolidierung dokumentiert den Stand vom
+> 26.10.2026. Die darin genannte n8n-Version ist durch den jeweils in
+> `tools/n8n/docker-compose.yml` gepinnten Stand abgelöst; maßgeblich für
+> Upgrade, Backup, Rollback und Abnahme ist `tools/n8n/UPGRADE.md`. Die
+> Tabelle unten bleibt als historischer Entscheidungsstand unverändert
+> stehen und behauptet keinen aktuellen Soll-Stand.
+
 | Ausgangs-PR | Befund und Entscheidung |
 |---|---|
 | #855 Reserve | Alter Branch gegenüber `main` überholt: aktuelle Implementierungen u. a. von `affiliate_marketer`, `r5_absatz_splitter`, `reserve_finisher` und `reserve_healer_coverage` sind bereits vorhanden. Blindes Mergen würde neuere RS5-/Zahlen-Heilungen und Datenzustände überschreiben. Fehlende Integritätssignatur/Regressionen im alten PR. Nicht übernehmen; schließen, sobald die Konsolidierung gesichert ist. |

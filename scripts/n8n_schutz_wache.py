@@ -14,6 +14,17 @@ eigenen Rechner** wirken und deshalb leicht wieder aufgehen:
    Authentifizierung. Jetzt: `authentication: headerAuth` an jedem Knoten.
 3. **Bridge-Server** (`scripts/n8n_bridge.py`): nahm POST von überall an. Jetzt:
    Secret-Pflicht, Content-Type-Zwang, Herkunftsprüfung, Größenlimit.
+4. **Versions-Drift der Upgrade-Doku** (`tools/n8n/UPGRADE.md`,
+   `tools/n8n/abschalten.sh`, 28.12.2026): Beide Dateien nannten einen
+   hartcodierten Altstand — einen Soll-Stand, der beim Bump auf 3.x still falsch wurde,
+   während `docker-compose.yml` längst eine andere Version pinnte. Jetzt gilt:
+   Der Compose-Tag ist die einzige Pflegestelle, `UPGRADE.md` trägt einen
+   Maschinenmarker (`n8n-upgrade-marker: von=… nach=…`), dessen Ziel dem
+   Compose-Tag entsprechen muss, und `abschalten.sh` liest die Version zur
+   Laufzeit aus der Compose-Datei (`IMAGE_VERSION`), statt sie zu duplizieren.
+   Dazu: Die Host-Abnahme ist ein ausführbarer Check (`abschalten.sh
+   --abnahme`, Exit 0/1), und historische Doku (Konsolidierung vom
+   26.10.2026) darf einen Altstand nur als abgelöst kennzeichnen.
 
 Zusätzlich liegen die Workflows **zweimal** im Repo (`n8n/workflows/` und
 `tools/n8n/workflows/`) – eine Änderung an nur einer Kopie wäre wirkungslos,
@@ -165,11 +176,155 @@ def bridge_pruefen() -> tuple[list[str], list[str]]:
     return fehler, ok
 
 
+# --------------------------------------------------------------------------- #
+#  Versions-Drift: Compose-Tag, Upgrade-Doku und Abschalt-Skript (28.12.2026)
+#
+#  Der Image-Tag in docker-compose.yml ist die einzige gepflegte Version.
+#  UPGRADE.md und abschalten.sh haben früher einen zweiten, hartcodierten
+#  Stand behauptet, der beim Bump auf 3.x still falsch wurde. Drei Regeln
+#  schließen das dauerhaft (siehe versions_drift_pruefen).
+# --------------------------------------------------------------------------- #
+RE_N8N_IMAGE_TAG = re.compile(r"image:\s*[\"']?n8nio/n8n:([0-9]+\.[0-9]+\.[0-9]+)")
+RE_UPGRADE_MARKER = re.compile(
+    r"n8n-upgrade-marker:\s*von=([0-9]+\.[0-9]+\.[0-9]+)\s+nach=([0-9]+\.[0-9]+\.[0-9]+)"
+)
+RE_HARTCODIERTES_IMAGE = re.compile(
+    r"n8nio/n8n:[0-9]+\.[0-9]+\.[0-9]+|Image\s+[0-9]+\.[0-9]+\.[0-9]+"
+)
+
+
+def versions_drift_pruefen(
+    compose_text: str, upgrade_text: str, abschalten_text: str
+) -> tuple[list[str], list[str]]:
+    """Reine Textprüfung aller drei Versions-Quellen gegeneinander.
+
+    Bewusst als Funktion über übergebene Texte: Der Selbsttest füttert sie
+    mit sabotierten Kopien, ohne den echten Bestand anzufassen.
+    """
+    fehler: list[str] = []
+    ok: list[str] = []
+    tag = RE_N8N_IMAGE_TAG.search(compose_text or "")
+    version = tag.group(1) if tag else ""
+    if not version:
+        fehler.append(
+            "`tools/n8n/docker-compose.yml`: kein fester `n8nio/n8n:<x.y.z>`-Tag "
+            "gefunden — die Upgrade-Doku braucht einen gepinnten Soll-Stand "
+            "(kein `:latest`, kein Bereich)."
+        )
+    else:
+        ok.append(f"Compose: `n8nio/n8n:{version}` fest gepinnt (einzige Versions-Pflegestelle).")
+
+    marker = RE_UPGRADE_MARKER.search(upgrade_text or "")
+    if not marker:
+        fehler.append(
+            "`tools/n8n/UPGRADE.md`: Maschinenmarker "
+            "`n8n-upgrade-marker: von=<x.y.z> nach=<x.y.z>` fehlt — ohne ihn kann "
+            "niemand (und keine Wache) prüfen, ob die Doku den Compose-Stand beschreibt."
+        )
+    elif version and marker.group(2) != version:
+        fehler.append(
+            f"`tools/n8n/UPGRADE.md` beschreibt das Upgrade-Ziel `{marker.group(2)}`, "
+            f"`docker-compose.yml` pinnt aber `n8nio/n8n:{version}` — die Doku ist ein "
+            "veralteter Soll-Stand. Beim Bump Marker und Tabelle in UPGRADE.md mitziehen."
+        )
+    elif version:
+        ok.append(
+            f"UPGRADE.md: Zielversion `{version}` == Compose-Tag (Upgrade von `{marker.group(1)}`)."
+        )
+
+    abschalten = abschalten_text or ""
+    hart = RE_HARTCODIERTES_IMAGE.search(abschalten)
+    if hart:
+        fehler.append(
+            f"`tools/n8n/abschalten.sh` nennt hartcodiert „{hart.group(0)}“ — eine "
+            "Zweitangabe veraltet beim nächsten Bump still. Version aus "
+            "`docker-compose.yml` lesen (IMAGE_VERSION), statt sie zu duplizieren."
+        )
+    if "IMAGE_VERSION=" not in abschalten:
+        fehler.append(
+            "`tools/n8n/abschalten.sh` leitet `IMAGE_VERSION` nicht aus "
+            "`docker-compose.yml` ab — die Anzeige im Skript könnte einen Stand "
+            "behaupten, den Compose längst verlassen hat."
+        )
+    else:
+        ok.append("abschalten.sh: Image-Version wird aus docker-compose.yml gelesen.")
+    if "--abnahme" not in abschalten:
+        fehler.append(
+            "`tools/n8n/abschalten.sh` bietet keinen `--abnahme`-Modus — die "
+            "Host-Abnahme nach UPGRADE.md Schritt 6 muss ein ausführbarer "
+            "Ein-Kommando-Check sein (Exit 0/1), keine bloße Checkliste."
+        )
+    else:
+        ok.append("abschalten.sh: Abnahme-Check (--abnahme) für UPGRADE.md Schritt 6 vorhanden.")
+    return fehler, ok
+
+
+RE_HISTORISCHER_N8N_TAG = re.compile(r"n8n@[0-9]+\.[0-9]+\.[0-9]+")
+KONSOLIDIERUNG_PFAD = WURZEL / "docs" / "PR-KONSOLIDIERUNG-2026-10-26.md"
+
+
+def historie_pruefen(text: str) -> tuple[list[str], list[str]]:
+    """Historische Doku darf alte Stände nennen – aber nur als überholt markiert.
+
+    Die Konsolidierung vom 26.10.2026 nennt einen n8n-Altstand als damaligen
+    Entscheidungsstand. Ohne Kennzeichnung liest das wie ein aktueller
+    Soll-Stand; mit Banner („abgelöst“ + Verweis auf UPGRADE.md) bleibt sie
+    ehrliche Geschichte, ohne falsch zu führen.
+    """
+    fehler: list[str] = []
+    ok: list[str] = []
+    if not RE_HISTORISCHER_N8N_TAG.search(text or ""):
+        ok.append("Konsolidierungs-Historie: keine alte n8n-Version als Soll-Stand genannt.")
+        return fehler, ok
+    if "abgelöst" not in (text or "") or "tools/n8n/UPGRADE.md" not in (text or ""):
+        fehler.append(
+            "`docs/PR-KONSOLIDIERUNG-2026-10-26.md` nennt eine historische "
+            "n8n-Version, ohne sie als abgelöst zu kennzeichnen und auf "
+            "`tools/n8n/UPGRADE.md` zu verweisen — der Altstand könnte für den "
+            "aktuellen Soll-Stand gehalten werden."
+        )
+    else:
+        ok.append(
+            "Konsolidierungs-Historie: Altstand als abgelöst gekennzeichnet, "
+            "Verweis auf UPGRADE.md vorhanden."
+        )
+    return fehler, ok
+
+
+def upgrade_doku_pruefen() -> tuple[list[str], list[str]]:
+    fehler: list[str] = []
+    texte: dict[str, str] = {}
+    for name in ("docker-compose.yml", "UPGRADE.md", "abschalten.sh"):
+        pfad = WURZEL / "tools" / "n8n" / name
+        if not pfad.exists():
+            fehler.append(f"`tools/n8n/{name}` fehlt — die Versions-Drift ist dort nicht prüfbar.")
+            texte[name] = ""
+        else:
+            texte[name] = pfad.read_text(encoding="utf-8")
+    drift_fehler, ok = versions_drift_pruefen(
+        texte["docker-compose.yml"], texte["UPGRADE.md"], texte["abschalten.sh"]
+    )
+    fehler += drift_fehler
+    # Gezielt diese eine Konsolidierung: Sie ist die einzige historische Doku
+    # mit n8n-Altstand. Fehlt sie, kann sie nichts veraltet behaupten (OK).
+    if KONSOLIDIERUNG_PFAD.exists():
+        historie_fehler, historie_ok = historie_pruefen(
+            KONSOLIDIERUNG_PFAD.read_text(encoding="utf-8")
+        )
+        fehler += historie_fehler
+        ok += historie_ok
+    else:
+        ok.append("Konsolidierungs-Historie nicht vorhanden – kein veralteter Soll-Stand möglich.")
+    return fehler, ok
+
+
 def bestand_pruefen() -> tuple[int, list[str], list[str], list[str]]:
     f1, w1, ok1 = workflows_pruefen()
     f2, ok2 = whisper_pruefen()
     f3, ok3 = bridge_pruefen()
-    return (1 if (f1 or f2 or f3) else 0), f1 + f2 + f3, w1, ok1 + ok2 + ok3
+    f4, ok4 = upgrade_doku_pruefen()
+    code = 1 if (f1 or f2 or f3 or f4) else 0
+    return code, f1 + f2 + f3 + f4, w1, ok1 + ok2 + ok3 + ok4
 
 
 def selftest() -> int:
@@ -180,6 +335,7 @@ def selftest() -> int:
     Kein Netz, kein Docker – nur Logik.
     """
     faelle = 0
+    gegenproben = 0
     quellen = []
     for ort in WORKFLOW_ORTE:
         quellen += sorted(ort.glob("*.json")) if ort.exists() else []
@@ -198,7 +354,7 @@ def selftest() -> int:
     roh = (WURZEL / "n8n" / "workflows" / "1_voice_memo_to_blog_draft.json").read_text("utf-8")
     ohne = roh.replace('"authentication": "headerAuth"', '"authentication": "none"')
     assert '"authentication": "none"' in ohne, "Sabotage hat nicht gewirkt"
-    faelle += 1
+    gegenproben += 1
 
     # Gegenprobe 2: Whisper-Leerfall mit return statt raise.
     whisper = (WURZEL / "tools" / "n8n" / "whisper_server.py").read_text("utf-8")
@@ -207,18 +363,75 @@ def selftest() -> int:
     if sabotiert == whisper:
         # Schreibweise anders als erwartet: prüfe wenigstens die Regel-Regex.
         assert re.search(r"if not TOKEN:", whisper), "Leerfall-Prüfung nicht gefunden"
-    faelle += 1
+    gegenproben += 1
 
     # Gegenprobe 3: Bridge ohne Secret-Prüfung.
     bridge = (WURZEL / "scripts" / "n8n_bridge.py").read_text("utf-8")
     assert "X-Webhook-Secret" in bridge and "compare_digest" in bridge
-    faelle += 1
+    gegenproben += 1
+
+    # Gegenprobe 4: Echter Stand ist versionssynchron (Compose == Marker,
+    # keine Hartcodierung in abschalten.sh, IMAGE_VERSION-Ableitung vorhanden).
+    n8n_ordner = WURZEL / "tools" / "n8n"
+    compose_text = (n8n_ordner / "docker-compose.yml").read_text(encoding="utf-8")
+    upgrade_text = (n8n_ordner / "UPGRADE.md").read_text(encoding="utf-8")
+    abschalten_text = (n8n_ordner / "abschalten.sh").read_text(encoding="utf-8")
+    drift_fehler, _ = versions_drift_pruefen(compose_text, upgrade_text, abschalten_text)
+    assert not drift_fehler, "Der echte Stand driftet:\n" + "\n".join(drift_fehler)
+    gegenproben += 1
+
+    # Gegenprobe 5: Marker-Ziel weicht vom Compose-Tag ab -> Befund.
+    marker = RE_UPGRADE_MARKER.search(upgrade_text)
+    assert marker, "UPGRADE.md ohne Maschinenmarker"
+    sabotiert_upgrade = upgrade_text.replace(f"nach={marker.group(2)}", "nach=0.0.0", 1)
+    assert sabotiert_upgrade != upgrade_text, "Sabotage des Upgrade-Markers wirkungslos"
+    drift_fehler, _ = versions_drift_pruefen(compose_text, sabotiert_upgrade, abschalten_text)
+    assert drift_fehler and any("UPGRADE.md" in f for f in drift_fehler), \
+        "Versions-Drift in UPGRADE.md wurde nicht erkannt"
+    gegenproben += 1
+
+    # Gegenprobe 6: Hartcodierte Image-Version in abschalten.sh -> Befund.
+    sabotiert_skript = abschalten_text + '\ngruen "Image 2.44.3"\n'
+    drift_fehler, _ = versions_drift_pruefen(compose_text, upgrade_text, sabotiert_skript)
+    assert drift_fehler and any("hartcodiert" in f for f in drift_fehler), \
+        "Hartcodierte Image-Version in abschalten.sh wurde nicht erkannt"
+    gegenproben += 1
+
+    # Gegenprobe 7: IMAGE_VERSION-Ableitung entfernt -> Befund.
+    sabotiert_skript2 = abschalten_text.replace("IMAGE_VERSION=", "VERSION=", 1)
+    assert sabotiert_skript2 != abschalten_text, "Sabotage der IMAGE_VERSION-Ableitung wirkungslos"
+    drift_fehler, _ = versions_drift_pruefen(compose_text, upgrade_text, sabotiert_skript2)
+    assert drift_fehler and any("IMAGE_VERSION" in f for f in drift_fehler), \
+        "Fehlende IMAGE_VERSION-Ableitung in abschalten.sh wurde nicht erkannt"
+    gegenproben += 1
+
+    # Gegenprobe 8: --abnahme-Modus entfernt -> Befund.
+    sabotiert_skript3 = abschalten_text.replace("--abnahme", "--abn")
+    assert "--abnahme" not in sabotiert_skript3, "Sabotage des --abnahme-Modus wirkungslos"
+    drift_fehler, _ = versions_drift_pruefen(compose_text, upgrade_text, sabotiert_skript3)
+    assert drift_fehler and any("--abnahme" in f for f in drift_fehler), \
+        "Fehlender --abnahme-Modus in abschalten.sh wurde nicht erkannt"
+    gegenproben += 1
+
+    # Gegenprobe 9: Historischer Altstand ohne Ablösungs-Kennzeichnung -> Befund.
+    historie_text = KONSOLIDIERUNG_PFAD.read_text(encoding="utf-8") \
+        if KONSOLIDIERUNG_PFAD.exists() else ""
+    historie_fehler, _ = historie_pruefen(historie_text)
+    assert not historie_fehler, "Echte Konsolidierungs-Historie ist nicht sauber markiert:\n" \
+        + "\n".join(historie_fehler)
+    gegenproben += 1
+    sabotiert_historie = historie_text.replace("abgelöst", "ersetzt")
+    assert sabotiert_historie != historie_text, "Sabotage der Ablösungs-Kennzeichnung wirkungslos"
+    historie_fehler, _ = historie_pruefen(sabotiert_historie)
+    assert historie_fehler and any("abgelöst" in f for f in historie_fehler), \
+        "Unmarkierte historische Version wurde nicht erkannt"
+    gegenproben += 1
 
     code, fehler, _, ok = bestand_pruefen()
     assert code == 0, "Der echte Stand ist nicht sauber:\n" + "\n".join(fehler)
-    print(f"✅ SELBSTTEST OK — {faelle} Fälle grün ({faelle - 3} Webhook-Knoten mit "
-          f"headerAuth, Whisper fail-closed, Bridge-Regeln). Echter Stand: {len(ok)} "
-          "Schutzpunkte aktiv.")
+    print(f"✅ SELBSTTEST OK — {faelle + gegenproben} Fälle grün ({faelle} Webhook-Knoten mit "
+          f"headerAuth, Whisper fail-closed, Bridge-Regeln, {gegenproben} Sabotage-Gegenproben "
+          f"inkl. Versions-Drift). Echter Stand: {len(ok)} Schutzpunkte aktiv.")
     return 0
 
 
@@ -251,7 +464,8 @@ def main(argv: list[str] | None = None) -> int:
               "Anleitung: docs/SICHERHEIT-BETRIEB-RUNBOOK.md, Abschnitt A5.")
         return code
     print("\n✅ Webhooks nur mit Header-Auth, Whisper fail-closed, Bridge mit "
-          "Secret/Inhaltstyp/Herkunft, Kopien deckungsgleich.")
+          "Secret/Inhaltstyp/Herkunft, Kopien deckungsgleich, Upgrade-Doku "
+          "versionssynchron mit dem Compose-Tag.")
     return 0
 
 
