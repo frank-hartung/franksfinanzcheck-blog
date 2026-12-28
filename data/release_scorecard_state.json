@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T19:35:53Z",
+  "generated_at": "2026-12-28T20:21:05Z",
   "modus": "kandidaten",
-  "commit": "fb038a09aaa626b72726148cec1d36a8216a711b",
+  "commit": "ea267baaa47acfe1bcd7afc31b7dd176dd7e19b0",
   "kapazitaet": {
     "stichtag": "2026-12-28",
     "basis": "2026-12-28",
@@ -16,12 +16,12 @@
       "frist": "2026-12-29",
       "restlaufzeit": 1
     },
-    "budget": 23,
+    "budget": 27,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 23.0,
+    "kapazitaet_je_tag": 27.0,
     "bedarf_je_tag": 4.478,
     "bedarf_je_woche": 31.3,
-    "deckung_prozent": 513.6,
+    "deckung_prozent": 603.0,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -128,8 +128,8 @@
       "seiten": 0,
       "rueckstand_verletzungen": 9
     },
-    "sockel": 23,
-    "empfohlenes_budget": 23,
+    "sockel": 27,
+    "empfohlenes_budget": 27,
     "empfehlung_erreicht": true,
     "hartes_limit": 30,
     "spitze_geprueft": 56
