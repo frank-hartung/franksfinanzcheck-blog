@@ -15,16 +15,44 @@
 # belegt (Titel, Badge, Pille stimmen), die Pixelmessung ist es nicht.
 #
 # REGELN
-#   · Jeder Eintrag braucht `grund` (≥ 20 Zeichen, was gemessen wurde) und
-#     `pruefung` (Datum, an dem der Fall neu bewertet wird).
+#   · Jeder Eintrag braucht `grund` (≥ 20 Zeichen, was gemessen wurde),
+#     `geprueft_am` (Tag der Prüfung) und `pruefung` (Datum, an dem der Fall
+#     neu bewertet wird) – `scripts/tests/test_cover_render_ausnahmen.py`
+#     hält alle drei Felder fest.
 #   · Läuft `pruefung` ab, wird der Befund wieder hart.
 #   · Ein Eintrag ohne Grund oder Datum zählt nicht (fail-closed).
+#   · Eine Ausnahme sperrt AUCH das Rendern: `scripts/cover_neu_rendern.py`
+#     nimmt geschützte Cover aus Warteschlange und `--nur` heraus. Bis zum
+#     28.12.2026 tat sie das nicht – sie stilllegte nur die Wache, und ein
+#     Lauf der Warteschlange rendierte die vier ausgenommenen Bilder neu.
 #   · Die Liste ist keine Sammelstelle für „Cover sieht anders aus als früher".
 # Hinweis zur Bereinigung: Die Ursache der früheren Abweichung bei
 # `2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich` lag nicht
 # am CI-Renderer, sondern daran, dass `keyword_optimizer.py --fix` wegen des
-# veralteten Haupt-Keywords „DSL Hacks“ den Titel nach `check_covers.py --fix`
+# veralteten Haupt-Keywords „DSL Hacks" den Titel nach `check_covers.py --fix`
 # zurücküberschrieben hatte. Nachdem Titel, Description, Keywords und Cover
 # synchronisiert sind, reproduziert das Cover pixelgenau ohne Ausnahme.
-stand: "2026-11-24"
+stand: "2026-12-28"
+
+# LEER SEIT 28.12.2026 – und zwar mit Beleg, nicht aus Vergesslichkeit
+# --------------------------------------------------------------------
+# Am 27.12. standen hier vier Cover (Wäschetrockner, Wasserkosten,
+# WLAN-Repeater, WLAN-Mesh) als „KI-Original". Diese Begründung war falsch
+# gelesen: `ai_generated: true` steht in diesen Beiträgen auf SEITEN-Ebene
+# (Content-Engine), nicht unter `cover:`. Gemessen mit
+# `ki_cover_provenienz.protected_paths()`: null geschützte Cover. Die Bilder
+# waren und sind Renderer-Ergebnisse (`cover.ki_pruefung.verfahren:
+# "generate_covers.py (Pillow, deterministisch)"`) – nur eben aus dem alten
+# Pin 13.0.0.
+#
+# Der Lauf 52263669051 (Commit f98674f) hat die vier mit dem gepinnten
+# Renderer 13.0.1 neu gerendert; Bilddatei, Beleg (`sha256`) und Manifest
+# stimmen zusammen, die Wache ist grün. Damit ist der Fall erledigt und keine
+# Ausnahme mehr nötig. Beweisbar ist das jederzeit erneut über
+# `python3 scripts/ki_cover_herkunft.py --pruefen`.
+#
+# Die Lehre aus dem Vorgang bleibt in der Datei stehen: Eine Ausnahme muss an
+# der SCHREIBSTELLE greifen, nicht nur an der Wache. Sonst heilt der nächste
+# Lauf den Befund weg, indem er das Bild ersetzt – und der Beleg, der danach
+# geschrieben wird, ist ehrlich zu einem Bild, das niemand mehr wollte.
 ausnahmen: []
