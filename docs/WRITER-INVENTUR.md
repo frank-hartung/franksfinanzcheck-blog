@@ -5,16 +5,16 @@
 ## Zusammenfassung
 
 - Workflows gesamt: **109**
-- mit Schreibrecht: **83** (davon `contents: write`: 65)
+- mit Schreibrecht: **85** (davon `contents: write`: 64)
 - davon zeitgesteuert (Cron): **78**
 - ohne Job-Timeout: **0**
 - ohne Concurrency-Vertrag: **1**
 - mit rohem `git push`: **1** (1 Workflows)
 
 Migrationsklassen (Vorschlag Phase 2):
-- lesend: 26
-- PR-fähig: 4
-- über git_sync.sh: 59
+- lesend: 24
+- PR-fähig: 5
+- über git_sync.sh: 60
 - Sonderweg (begründet): 1
 - Sonderweg prüfen: 0
 - Schreibweg unklar: 19
@@ -62,11 +62,11 @@ Migrationsklassen (Vorschlag Phase 2):
 | GSC-Abdeckung – Wochenbericht | `gsc-abdeckung-woche.yml` | `17 5 * * 1` | ja | – | – | ja | ja | lesend |
 | GSC-Tageslauf (Daten + Indexierungs-Anfragen) | `gsc-import.yml` | `17 5 * * *` | ja | contents, pull-requests | git_sync.sh, gh pr create | ja | ja | PR-fähig |
 | Hemingway-Lesbarkeitscheck (Mo/Mi/Fr) | `hemingway-check.yml` | `50 4 * * 1,3,5` | ja | contents | git_sync.sh | ja | ja | über git_sync.sh |
-| Integritäts-Lock (PR-Gate) | `integrity-lock.yml` | – | ja | – | git_sync.sh | ja | ja | lesend |
+| Integritäts-Lock (PR-Gate) | `integrity-lock.yml` | – | ja | – | git_sync.sh | ja | ja | über git_sync.sh |
 | Erledigte Fehlermeldungen archivieren | `issue-cleanup.yml` | `0 6 * * 1` | ja | issues | – | ja | ja | Schreibweg unklar |
 | Issues aufräumen (Triage) | `issue-triage.yml` | – | ja | issues | – | ja | ja | Schreibweg unklar |
 | Kadenz-Endkontrolle (Mo/Mi/Fr – 2–3 LIVE erzwingen) | `kadenz-endkontrolle.yml` | `35 10,16,19,21 * * 1,3,5` | ja | actions, contents, issues | git_sync.sh | ja | ja | über git_sync.sh |
-| Kennzahlen-Radar | `kennzahlen-radar.yml` | `24 4 * * 2` | ja | contents, issues | git_sync.sh | ja | ja | über git_sync.sh |
+| Kennzahlen-Radar | `kennzahlen-radar.yml` | `24 4 * * 2` | ja | – | gh pr create | ja | ja | PR-fähig |
 | KI-Provenienz-Wache | `ki-provenienz-wache.yml` | `22 4 * * *` | ja | contents | git_sync.sh | ja | ja | über git_sync.sh |
 | KI-Redaktion | `ki-redaktion.yml` | `53 4 * * 1,3,5`<br>`53 4 * * 2,4` | ja | contents | git_sync.sh | ja | ja | über git_sync.sh |
 | Layout-AI | `layout-ai.yml` | `0 7 * * 1` | ja | contents, issues | git_sync.sh | ja | ja | über git_sync.sh |
@@ -109,7 +109,7 @@ Migrationsklassen (Vorschlag Phase 2):
 | Wöchentlicher Live-SEO-Crawl | `seo-spider-weekly.yml` | `0 8 * * 0` | ja | – | – | ja | ja | lesend |
 | Wöchentliche SEO-Optimierung | `seo-weekly.yml` | `0 8 * * 3` | ja | contents, issues | git_sync.sh | ja | ja | über git_sync.sh |
 | Sicherheits-Wache | `sicherheits-wache.yml` | `5 6 * * *` | ja | – | – | ja | ja | lesend |
-| Skript-Syntax (liegender Stand) | `skript-syntax.yml` | `23 */4 * * *` | ja | – | git_sync.sh | ja | ja | lesend |
+| Skript-Syntax (liegender Stand) | `skript-syntax.yml` | `23 */4 * * *` | ja | – | git_sync.sh | ja | ja | über git_sync.sh |
 | Slot-Wache (Content-Slots nachziehen) | `slot-wache.yml` | `*/20 * * * *` | ja | actions, issues | – | ja | ja | Schreibweg unklar |
 | Social-Media-AI | `social-ai.yml` | – | ja | contents | git_sync.sh | ja | ja | über git_sync.sh |
 | Social-Autopilot | `social-autopilot.yml` | `20 5,7,9,11,13,15,17,19 * * *` | ja | contents | git_sync.sh | ja | ja | über git_sync.sh |

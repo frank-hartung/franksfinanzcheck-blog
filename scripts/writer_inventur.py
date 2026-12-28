@@ -16,7 +16,8 @@ JE WORKFLOW WIRD GESCHÄTZT
 * Trigger: Cron-Zeiten, `workflow_dispatch`, Push/PR
 * Schreibrechte (aus allen `permissions:`-Blöcken)
 * Push-Weg: `scripts/git_sync.sh` · roher `git push` (mit/ohne begründete
-  `push-wache: ausnahme`) · `gh pr create`
+  `push-wache: ausnahme`) · `gh pr create` · `scripts/writer_submit.py`
+  (der gemeinsame PR-Submit-Kern der Writer-Migration, Phase 2)
 * Betriebsverträge: Job-Timeout vorhanden? Concurrency vorhanden?
 * Migrationsklasse (Vorschlag): lesend / PR-fähig / über git_sync /
   Sonderweg prüfen / Schreibweg unklar
@@ -68,8 +69,13 @@ def parse_text(text: str, datei: str) -> dict:
     roher = ROHER_PUSH.findall(text)
     ausnahme = "push-wache: ausnahme" in text
     via_sync = "git_sync.sh" in text
-    via_pr = "pr create" in text or "gh pr create" in text
-    schreibt = bool(rechte) or "write-all" in text
+    via_pr = ("pr create" in text or "writer_submit" in text)
+    # Schreibt auch, wer sein Schreibrecht nicht am GITHUB_TOKEN trägt:
+    # PR-Submit (App-Token) und git_sync-Aufrufe sind Schreibwege, selbst
+    # wenn die deklarierten GITHUB_TOKEN-Rechte nur "read" sind (Pilot-
+    # Muster der Writer-Migration: Tokenminimal am Workflow, App-Token
+    # least-privilege für Branch+PR).
+    schreibt = bool(rechte) or "write-all" in text or via_pr or via_sync or bool(roher)
     if not schreibt:
         klasse = "lesend"
     elif via_pr:
@@ -240,6 +246,18 @@ def selbsttest() -> int:
     if lesend["klasse"] != "lesend" or lesend["schreibt"]:
         fehler.append(f"Lesender Workflow falsch klassiert: {lesend['klasse']}")
 
+    # Writer-Migration: PR-Submit über die gemeinsame Bibliothek zählt als
+    # Schreiben, auch wenn der GITHUB_TOKEN nur lesend deklariert ist.
+    submit = parse_text(
+        "name: Submit\\non: workflow_dispatch\\npermissions:\\n"
+        "  contents: read\\njobs:\\n  j:\\n    steps:\\n"
+        "      - run: python3 scripts/writer_submit.py --workflow x --title t\\n",
+        "submit.yml")
+    if submit["klasse"] != "PR-fähig":
+        fehler.append(f"Writer-Submit falsch klassiert: {submit['klasse']}")
+    if not submit["schreibt"]:
+        fehler.append("Writer-Submit ohne Schreibrecht erkannt")
+
     # Kommentarzeilen mit `git push` dürfen kein Roh-Push sein.
     kommentar = parse_text(
         "name: Kommentar\non: workflow_dispatch\n"
@@ -254,8 +272,9 @@ def selbsttest() -> int:
         for f in fehler:
             print(f"❌ Writer-Inventur-Selbsttest: {f}", file=sys.stderr)
         return 1
-    print("✅ Writer-Inventur-Selbsttest: 6 Sabotage-Proben grün "
-          "(Klassen in beide Richtungen, Cron, Rechte, Kommentar-Falle)")
+    print("✅ Writer-Inventur-Selbsttest: 7 Sabotage-Proben grün "
+          "(Klassen in beide Richtungen, Cron, Rechte, Kommentar-Falle, "
+          "Writer-Submit)")
     return 0
 
 
