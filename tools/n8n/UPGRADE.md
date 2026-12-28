@@ -111,11 +111,31 @@ lokale `.env` inkl. `N8N_WEBHOOK_TOKEN`).
    (`--pruefen` bleibt der reine Zustandsbericht ohne Bewertung.)
 7. **Abnahme.** Die vom Skript geschriebene JSON-Evidenz
    (`data/n8n_abnahmen/n8n-<version>-<zeitstempel>.json`, ohne Secrets)
-   committen — sie ist der Abnahmenachweis für die Schutz-Wache und
-   ersetzt das handschriftliche Protokoll als Nachweis (Abschnitt 6 bleibt
-   die Ablage für Host-/Backup-Details außerhalb des Repos). Erst wenn die
+   committen (oder vom Host-Timer erledigen lassen, nächster Absatz)
+   — sie ist der Abnahmenachweis für die Schutz-Wache und ersetzt das
+   handschriftliche Protokoll als Nachweis (Abschnitt 6 bleibt die
+   Ablage für Host-/Backup-Details außerhalb des Repos). Erst wenn die
    Schutz-Wache eine gültige Bestanden-Evidenz zum Ziel-Pin sieht, gilt
    die Zielversion als eingeführt.
+
+**Dauerbetrieb ohne Handlauf (optional, einmalig einrichten).** Wer
+nicht bei jedem Pin-Wechsel von Hand abnehmen will, installiert den
+Host-Timer aus `tools/n8n/host/` (systemd-Units + Runner-Skript): Er
+führt `--abnahme` täglich aus und schreibt die Evidenz. Mit
+`ABNAHME_PUSH=1` in `/etc/franksfinanzcheck/n8n-abnahme.env` (plus
+Deploy-Key mit Schreibrecht auf einem dafür dedizierten Clone)
+committet und pusht er *bestandene* Evidenzen automatisch;
+durchgefallene bleiben lokal im Journal
+(`journalctl -u n8n-abnahme`), statt nächtliche Fehl-Commits zu
+erzeugen — die GitHub-Tageswache alarmiert über die dann
+fehlende/veraltete Evidenz ohnehin. Einrichtung: Units nach
+`/etc/systemd/system/` kopieren, Clone-Pfad in `WorkingDirectory` und
+`ExecStart` anpassen, dann
+`systemctl daemon-reload && systemctl enable --now n8n-abnahme.timer`;
+`systemctl start n8n-abnahme.service` führt die erste Abnahme sofort
+aus. Bis der Timer eingerichtet ist (oder der Handlauf oben läuft),
+alarmiert die GitHub-Tageswache täglich — sie ist die Kontrolle, dass
+keine Abnahme vergessen wird, nicht der Ersatz für sie.
 
 ## 5. Rollback
 
@@ -181,7 +201,9 @@ falsch wurde. Vier Regeln verhindern das dauerhaft:
    (`n8n_schutz_wache.py --abnahme`, 06:17 UTC und auf Zuruf) — dessen
    Rot über alert-on-failure anspringt. So ist kein Warten auf einen
    fremden PR nötig, um den offenen Punkt zu sehen, und die Quell-CI
-   bleibt frei von Dauer-Rot für einen externen Betriebszustand.
+   bleibt frei von Dauer-Rot für einen externen Betriebszustand. Auf
+   dem Host schließt der optionale Abnahme-Timer (`tools/n8n/host/`,
+   Abschnitt 4) die Evidenz-Erzeugung dauerhaft in den Betrieb ein.
    Historische Dokumente, die einen alten n8n-Stand nennen, müssen ihn
    als abgelöst kennzeichnen und hierher verweisen — auch das prüft die
    Schutz-Wache.

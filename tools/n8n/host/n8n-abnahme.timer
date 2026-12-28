@@ -1,0 +1,15 @@
+# Tägliche n8n-Host-Abnahme – Evidenz ohne Handlauf erzeugen.
+# Persistent=true: Wurde der Lauf während eines ausgeschalteten Hosts
+# verpasst, holt systemd ihn beim nächsten Start nach – die Evidenz
+# kann durch einen Neustart nicht still veralten.
+[Unit]
+Description=Tägliche n8n-Host-Abnahme (Evidenz erzeugen)
+
+[Timer]
+OnCalendar=daily
+RandomizedDelaySec=2h
+Persistent=true
+Unit=n8n-abnahme.service
+
+[Install]
+WantedBy=timers.target

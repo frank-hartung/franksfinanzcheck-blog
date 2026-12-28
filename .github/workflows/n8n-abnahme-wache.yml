@@ -23,7 +23,10 @@
 #    Ablauf: docs: tools/n8n/UPGRADE.md Schritt 6/7
 #    Lokal:  python3 scripts/n8n_schutz_wache.py --abnahme
 #    Heilung: auf dem Host `bash tools/n8n/abschalten.sh --abnahme`
-#             ausführen und die erzeugte JSON committen.
+#             ausführen und die erzeugte JSON committen. Die
+#             Zusammenfassung dieses Laufs nennt die Befehle wörtlich;
+#             der optionale Host-Timer (tools/n8n/host/) automatisiert
+#             den Schritt für künftige Pins nach einmaliger Einrichtung.
 #    Schedule: täglich 06:17 UTC; manuell jederzeit über
 #             Actions → n8n-Abnahme-Wache → Run workflow.
 #    Trigger-Wache (W1): Codeänderungen an Prüfer, Skript, Compose oder
@@ -84,7 +87,24 @@ jobs:
           set -euo pipefail
           python3 scripts/n8n_schutz_wache.py --selftest
 
+      # Die Zusammenfassung macht den offenen Operator-Schritt auf einen
+      # Blick sichtbar (sie hängt am Lauf, den die Alert-Meldung
+      # verlinkt) – die Messung der Wache bleibt die einzige Evidenz;
+      # die Anleitung erzeugt keine.
       - name: Host-Abnahme-Evidenz prüfen
         run: |
           set -euo pipefail
+          {
+            echo "## n8n-Host-Abnahme"
+            echo ""
+            echo "Offener Operator-Schritt auf dem Host (kein CI-Fehler): Für den gepinnten Stand liegt keine gültige Bestanden-Evidenz vor. Diese Wache alarmiert täglich, bis sie vorliegt; die Quell-CI prüft die Integrität der Evidenz und bleibt bis dahin grün (Warnung)."
+            echo ""
+            echo '```bash'
+            echo "# auf dem n8n-Host, im Repo-Clone:"
+            echo "bash tools/n8n/abschalten.sh --abnahme"
+            echo "git add data/n8n_abnahmen/ && git commit -m \"n8n: Host-Abnahme\"   # danach pushen"
+            echo '```'
+            echo ""
+            echo "Ablauf: \`tools/n8n/UPGRADE.md\` Schritte 6–7 · Dauerhaft: Host-Timer in \`tools/n8n/host/\` · Lokal messen: \`python3 scripts/n8n_schutz_wache.py --abnahme\`"
+          } >> "$GITHUB_STEP_SUMMARY"
           python3 scripts/n8n_schutz_wache.py --abnahme
