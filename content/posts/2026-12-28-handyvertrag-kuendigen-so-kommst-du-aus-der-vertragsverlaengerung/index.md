@@ -6,7 +6,7 @@ draft: true
 tags: ["DSL-Vergleich", "Internet und Mobilfunk", "WLAN verbessern", "DNS und Netzsicherheit"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
-keywords: ["Handyvertrag kündigen", "Mobilfunk sparen", "Tarifwechsel"]
+keywords: ["Handyvertrag kündigen", "Mobilfunk sparen", "Tarifwechsel", "Handyvertrag"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"
@@ -25,6 +25,8 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 1ea00d1189a56ec0ec9e22a9dc2428bfd62abe8fd2d87e30a92b1ff7896e5bcb
     geprueft_am: 2026-12-28
+pin_title: "Handyvertrag kündigen"
+pin_description: "*Werbung | Handyvertrag kündigen: So kommst du aus der Vertragsverlängerung – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit… Mehr Spartipps auf FranksFinanzcheck! #handyvertrag #kuendigen #mobilfunk"
 ---
 
 Du hast gerade deine Handyrechnung geöffnet und bemerkst, dass dein Vertrag stillschweigend um ein weiteres Jahr verlängert wurde. Das passiert häufig, weil Mobilfunkanbieter die Kündigungsfrist geschickt in den AGB verbergen. In diesem Ratgeber zeige ich dir, wie du den Vertrag rechtzeitig kündigst, unnötige Kosten vermeidest und mit einem sinnvollen Tarifwechsel Mobilfunk sparen kannst.
@@ -155,3 +157,8 @@ Jetzt liegt es an dir: Öffne deinen Fixkosten‑Kompass, trage alle Handy‑Kos
 *Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.*
 
 _Wichtiger Hinweis: Dieser Artikel dient ausschließlich der allgemeinen Information und stellt keine Anlage-, Rechts- oder Steuerberatung dar. Prüfe Konditionen und Bedingungen immer beim jeweiligen Anbieter._
+
+
+**Weiterlesen:** [Ratgeber Internet Dsl](../../pillar/internet-dsl/)
+**Lesetipp:** [Handy-Kosten senken: So entlarvst du teure Tarif-Fallen](../../posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/)
+
