@@ -211,9 +211,17 @@ class ReserveLiftAliasTests(unittest.TestCase):
                 "---\ntitle: Thema\ndate: 2026-11-01T06:00:00Z\n"
                 "draft: true\nreserve: true\n---\n\nUnveränderter Text.\n",
                 encoding="utf-8")
+            # Uhr einfrieren (Testhärtung 28.12.2026): lift_to_today stempelt
+            # `date` über now_utc_iso() – lief die echte Uhr zwischen den
+            # beiden Aufrufen über eine Sekunde, unterschied sich der zweite
+            # Stand um genau diese Sekunde und der Idempotenz-Beweis fiel
+            # als Datums-Flake (CI-Lauf 52376244421). Mit gefrorener Uhr
+            # prüft der Test die Semantik, nicht den Takt der Wanduhr.
             with patch.object(reserve_finisher, "POSTS_DIR", posts), \
                  patch.object(reserve_finisher, "today_prefix",
-                              return_value="2026-11-05"):
+                              return_value="2026-11-05"), \
+                 patch.object(reserve_finisher, "now_utc_iso",
+                              return_value="2026-11-05T06:00:00Z"):
                 reserve_finisher.SNAPSHOTS.clear()
                 aktuell = reserve_finisher.lift_to_today(original)
                 erster = aktuell.read_text(encoding="utf-8")
