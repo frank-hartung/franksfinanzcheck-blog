@@ -220,6 +220,14 @@ produktion:
   - skill: ponytail
     rolle: "Minimalismus-Disziplin im Code: kleinstmögliche Änderung, YAGNI – Bestands- und Werkzeugpflege ohne Überbau"
     kanaele: [website]
+  # --- SkillSpector (28.12.2026, NVIDIA/SkillSpector, Apache-2.0) ---------
+  # Der Scan läuft als PR-Gate (.github/workflows/skillspector-pr.yml);
+  # dieses Skill ist die zugehörige Arbeitsanweisung für die Triage.
+  # Kanal `website`, weil er der Kanal der Werkzeug- und CI-Oberfläche
+  # ist (wie webapp-testing oben) – es gibt keinen eigenen CI-Kanal.
+  - skill: skill-inspector
+    rolle: "SkillSpector-Triage externer Skills: Funde des PR-Scans einordnen (Lieferkette der Skill-Bibliothek)"
+    kanaele: [website]
   verbreitung:
   - skill: social
     rolle: "Mastodon- und Instagram-Texte, Repurposing der Artikel"
