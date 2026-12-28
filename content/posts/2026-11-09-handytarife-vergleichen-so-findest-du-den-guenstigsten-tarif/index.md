@@ -25,8 +25,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 9a0404988bce341c68012dbbfa5238566f57c5fdeda2ba9a88b93bf26d957fca
-    geprueft_am: 2026-11-21
+    sha256: fc9e22d27767daf201fdb5437afa47e6c73e6f6807444e46bf2117771a322323
+    geprueft_am: 2026-12-28
 faktencheck: 2026-12-27
 kurzantwort: "Ein effektiver Vergleich von Handytarifen basiert auf dem realen Datenverbrauch der letzten drei Monate. Prüfen Sie zuerst die Netzabdeckung sowie das Datenvolumen und vergleichen Sie erst danach die monatlichen Kosten nach Ablauf der meist 24-monatigen Aktionsphase."
 ---

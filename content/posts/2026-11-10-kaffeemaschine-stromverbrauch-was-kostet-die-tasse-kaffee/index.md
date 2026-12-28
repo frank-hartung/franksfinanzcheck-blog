@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 24f7dd88836b31a52b943759ca88e62532c3dd98207ca7603eb216e21a421156
-    geprueft_am: 2026-11-21
+    sha256: b13c4fa3166b8ba7972a71d33ba7523202afd3fd445c4a94fb275dc4925265e8
+    geprueft_am: 2026-12-28
 faktencheck: 2026-12-25
 kurzantwort: "Der Stromverbrauch einer Kaffeemaschine fällt vor allem durch Aufheizphasen, Spülvorgänge und dauerhaften Standby ins Gewicht, während im Alltag die Portionskosten den größten Unterschied machen. Wer nach dem Brühen abschaltet und ab mehreren Tassen täglich Bohnen oder Pulver statt Kapseln nutzt, senkt seine laufenden Kosten deutlich."
 quellen:

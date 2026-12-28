@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 5e0da2ade9fa30201f06cde8ff0574d5794a7d9a4af9a34237063cc9fb8613ff
-    geprueft_am: 2026-11-13
+    sha256: d7905312eb2169ccc937928d22df211f294ee30e1cc52639803dc056a6330fce
+    geprueft_am: 2026-12-28
 kurzantwort: "Beim Kauf und Aufladen einer Geschenkkarte solltest du immer auf ein unbeschädigtes Sicherheitsfeld achten, den Aktivierungsbeleg aufbewahren und versteckte Inaktivitätsgebühren prüfen. Wer das Guthaben zeitnah einlöst, vermeidet schleichenden Wertverlust und Ausfallrisiken."
 quellen:
   - id: "Q1"
