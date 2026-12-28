@@ -236,6 +236,22 @@ Beweisführung: `ABHAENGIGKEITS-SICHERHEIT-PREMIUM-2026-10-24.md`.
 
 ## ImageMath-Falle: Härtung statt Warten auf eine Freigabe (Code-Scanning-Alert Nr. 89, 26.12.2026)
 
+> **Stand 28.12.2026: die Brücke ist zurückgebaut (#1749).** Der ausgelieferte
+> Pin – das Patchwerk-Wheel 13.0.1 – trägt den Upstream-Fix selbst; die
+> Eichprobe läuft auf dem Zielrunner **ohne** Härtung sauber (Beleg: Lauf
+> `52279288529` auf `6981692`, Regel P6 nannte den Rückbau selbst).
+> `data/pillow_schutz_vertrag.json` steht deshalb auf `haertung_aktiv: false`,
+> `installiere()` ist aus allen Modulen des Bildpfads entfernt.
+> `scripts/pillow_haertung.py` bleibt als **Messwerkzeug** (P4, Eichprobe,
+> Selbsttest) erhalten – es ist kein toter Code, sondern der Prüfstand.
+>
+> **Was das für die Regeln heißt:** P2 prüft jetzt die Abwesenheit der Härtung
+> (kein Modul ruft die zurückgebaute Brücke), P4 misst weiter ohne Härtung,
+> P6 bleibt still, solange die Umgebung den Fix trägt. Wer den Pin unter die
+> Fix-Fassung senkt, muss die Härtung wieder einschalten – die Wache meldet es
+> sonst als Befund („Vertrag behauptet Sicherheit“). Eine lokale Fassung ohne
+> Fix (13.0.0) ist damit kein stiller Zustand mehr, sondern ein Messergebnis.
+
 Gemeldet wurde: *„Pillow: ImageMath integer division and modulo can trigger a
 hardware exception“*. Der Auslöser ist ein Bild, kein Code:
 
@@ -296,11 +312,14 @@ kann.** 13.0.0 ist die neueste Freigabe; der Upstream-Fix
    Freigabe erscheint – **rot** mit der vollständigen Nachzieh-Anweisung
    (Pin mit Hashes, `fix_in_freigabe`, Rückbau). Der Schließpfad ist damit
    eine Messung, keine Erinnerung; ohne Netz sagt die Regel das ausdrücklich.
-8. **Die Brücke hat ein Ende.** Regel **P6** bewacht den Rückbau: Trägt die
-   Umgebung den Fix selbst, ist `haertung_aktiv: false` zu setzen und
-   `installiere()` aus allen Modulen zu entfernen – P2 dreht dann die
-   Richtung und verlangt die Abwesenheit der Härtung. Eine betroffene
-   Umgebung bei zurückgebauter Härtung ist ein Befund, kein Zustand.
+8. **Die Brücke hat ein Ende – und sie hat es genommen.** Regel **P6**
+   bewacht den Rückbau: Trägt die Umgebung den Fix selbst, ist
+   `haertung_aktiv: false` zu setzen und `installiere()` aus allen Modulen zu
+   entfernen – P2 dreht dann die Richtung und verlangt die Abwesenheit der
+   Härtung. Eine betroffene Umgebung bei zurückgebauter Härtung ist ein
+   Befund, kein Zustand. **Seit 28.12.2026 ist dieser Zustand erreicht**
+   (`rueckbau_durchgefuehrt` im Vertrag nennt Datum und Beleg); der Rückweg
+   bleibt offen und bewacht.
    `data/pillow_schutz_vertrag.json` → `rueckbau` nennt die Schritte.
    Eine **Dismissal** des Alerts ist ausgeschlossen: sie würde die Messung
    durch eine Behauptung ersetzen.

@@ -74,14 +74,12 @@ Exit-Codes: 0 sauber · 1 Inhaltsbefund · 2 Werkzeugfehler (C33/C38).
 
 from __future__ import annotations
 
-# Härtung gegen die ImageMath-Falle (Code-Scanning-Alert Nr. 89): Division und
-# Modulo auf Modus-I-Bildern lösen in Pillow 13.0.0 ein SIGFPE aus. Die Härtung
-# liefert die Semantik des Upstream-Fixes – vor dem ersten Pillow-Zugriff.
-if __package__:
-    from scripts.pillow_haertung import installiere
-else:
-    from pillow_haertung import installiere
-installiere()
+# ImageMath-Härtung am 28.12.2026 zurückgebaut (#1749): Der Pin trägt den
+# Upstream-Fix selbst – die Eichprobe läuft auf dem Zielrunner ohne Härtung
+# sauber (data/pillow_schutz_vertrag.json → `haertung_aktiv: false`). Der
+# Hinweis bleibt stehen, weil die Entscheidung an den Pin gebunden ist: Wer
+# unter die Fix-Fassung zurückgeht, muss die Härtung wieder einschalten –
+# `scripts/pillow_wache.py` (P2/P4) meldet es sonst als Befund.
 
 import argparse
 import datetime as dt
@@ -690,10 +688,16 @@ def selbsttest() -> int:
 
 
 def _umgebung() -> str:
-    """Eine Zeile Umgebung für den Fehlerfall – Fassung, Interpreter, Pfad."""
+    """Eine Zeile Umgebung für den Fehlerfall – Fassung, Interpreter, Pfad.
+
+    Liest Pillow direkt: Seit dem Rückbau der ImageMath-Härtung (28.12.2026,
+    #1749) ist `pillow_haertung` kein Bestandteil des Bildpfads mehr, und ein
+    Diagnosehelfer ist kein Ort, an dem eine zurückgebaute Abhängigkeit
+    überlebt – P6 der Wache würde sie zu Recht als Rest melden.
+    """
     try:
-        import pillow_haertung as ph  # noqa: PLC0415 – bewusst spät
-        fassung = ph.pillow_version() or "nicht installiert"
+        import PIL  # noqa: PLC0415 – bewusst spät
+        fassung = getattr(PIL, "__version__", "unbekannt")
     except Exception:  # pragma: no cover – Diagnose darf nie selbst scheitern
         fassung = "unbekannt"
     return (f"Pillow {fassung} · Python {sys.version.split()[0]} · {sys.executable}")
