@@ -1,5 +1,6 @@
 """Regression Run 45374581619: Keyword-Titeländerung vor Cover-Herkunft."""
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -59,8 +60,14 @@ class DeployCoverKeywordTest(unittest.TestCase):
             (root / "data/covers_manifest.json").write_text(json.dumps({SLUG: manifest[SLUG]}), encoding="utf-8")
 
             def run(script, arg, expected=0):
+                # WERKBANK (#1794): Der Wegwerf-Baum enthält keinen Vertrag, also
+                # ist er keine Referenz-Werkbank – der Riegel würde `--heilen`
+                # mit Exit 2 ablehnen. Dieser Test prüft aber die Reihenfolge im
+                # Deploy, nicht die Werkbank; die übersteuert er ausdrücklich.
+                umgebung = {**os.environ, "FF_WERKBANK_ABWEICHEND": "1"}
                 result = subprocess.run([sys.executable, str(root / "scripts" / script), arg],
-                                        cwd=root, text=True, capture_output=True, timeout=120)
+                                        cwd=root, text=True, capture_output=True,
+                                        timeout=120, env=umgebung)
                 self.assertEqual(result.returncode, expected, result.stdout + result.stderr)
                 return result.stdout + result.stderr
 

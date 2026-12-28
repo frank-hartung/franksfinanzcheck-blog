@@ -568,11 +568,17 @@ def pruefe_laufzeit(bericht: Bericht, vertrag: dict | None, pin: str | None,
                 f"Eichprobe nicht ausführbar: {str(ohne.get('stderr', ''))[:200]}"))
             return
         if ohne.get("signal") is not None:
+            # WORAN ES LIEGT (#1794): Seit dem Rückbau ist dieser Fall fast
+            # immer eine Aussage über den RECHNER, nicht über den Bestand –
+            # lokal mit Pillow 13.0.0 statt der Referenz (13.0.1, linux/x86_64).
+            # Deshalb nennt der Befund die Werkbank mit: „betroffen" ohne
+            # Adresse hat schon einmal zwei Tage gekostet.
             bericht.funde.append(Befund(
                 REGEL_RUECKBAU, VERTRAG_REL, 0,
                 "der Vertrag setzt `haertung_aktiv: false`, aber die Eichprobe "
                 f"stirbt ohne Härtung mit Signal {ohne['signal']} – die Umgebung "
-                "ist weiter betroffen: Härtung wiederherstellen oder Pin nachziehen"))
+                f"ist weiter betroffen ({_werkbank_kurz()}): Härtung "
+                "wiederherstellen oder Pin nachziehen"))
             return
         bericht.hinweise.append(
             "Lebenszyklus: die Umgebung trägt den Fix selbst, die Härtung ist "
@@ -629,6 +635,15 @@ def pruefe_laufzeit(bericht: Bericht, vertrag: dict | None, pin: str | None,
         f"Rückbau überfällig: Pin {pin} trägt den Fix ab {freigabe}, die Härtung "
         "ist damit überflüssig – `haertung_aktiv: false` setzen und "
         "`installiere()` aus allen Modulen entfernen"))
+
+
+def _werkbank_kurz() -> str:
+    """Eine Zeile Werkbank für Befundtexte – nie ein Grund zu scheitern."""
+    try:
+        import pillow_werkbank as werkbank  # noqa: PLC0415 – Zusatzinfo
+        return werkbank.kurz(werkbank.pruefe())
+    except Exception:  # noqa: BLE001 – Beiwerk darf die Wache nicht kippen
+        return "Werkbank unbekannt"
 
 
 # --------------------------------------------------------------------------

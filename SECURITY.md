@@ -206,6 +206,15 @@ im selben Moment nach vollständiger Prüfung gegen dieselbe Advisory-Datenbank
    Hash-Lock, Lockfiles, Action-SHAs, Image-Tags) und im Tageslauf online
    (jede ausgelieferte Version gegen die GitHub Advisory Database).
 
+**Werkbank (#1794, 28.12.2026).** Der Pin ist ein `linux_x86_64`-Artefakt.
+Genau **eine** Umgebung erzeugt den Bestand – deklariert in
+`data/pillow_schutz_vertrag.json` → `werkbank.referenz` und geprüft von
+`scripts/pillow_werkbank.py`. Belege (`--heilen`, `--attestieren`,
+`--markieren`) und Cover-Neu-Rendern verweigern auf jeder anderen Werkbank mit
+Exit 2; `FF_WERKBANK_ABWEICHEND=1` erlaubt einen bewussten Einzelfall und
+protokolliert ihn als Warnung. Grund: Pixelgleichheit entsteht durch dieselbe
+Werkbank (FreeType, Encoder, Plattform), nicht durch denselben Quelltext.
+
 **Betrieb**
 
 ```bash

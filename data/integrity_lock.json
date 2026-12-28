@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-28T14:50:34.065614+00:00",
-  "head": "b6fb9a786",
+  "signed_at": "2026-12-28T20:15:30.927174+00:00",
+  "head": "f3c5aae",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
@@ -35,7 +35,7 @@
     "scripts/check_covers.py": "755d0bbaf361194bac86e7557f09dc3ee1d251443cf252d33e77e4d7022cb78e",
     "scripts/content_audit.py": "45e07881f24005e63decd400fd2974499511fcc7d45ae21c5973e997f55695e3",
     "scripts/fazit_schmiede.py": "621b8d967aa45ee5cf521af956ce4c302c696b8bd85d221926b31483a122bd88",
-    "scripts/generate_covers.py": "101838278b14e529f0754197e806b330b9f3f389954ecc0238c4527cfd80acdd",
+    "scripts/generate_covers.py": "1d5c2a234356a460dec59ac26483ef6a9aaa5f341800d73ed089fa1b896612da",
     "scripts/hardcases_guard.py": "15ffd843f106c7e7dfc4246d8e4ab7944e2db0238bb35bdd4529414d29631996",
     "scripts/internal_linker.py": "6273ffb63c128c5ead3abb657dd61a95c317b5d98f570b673d343a1654793d54",
     "scripts/lektor_guard.py": "eb8b8e43f264c86506952785efb889925f4c5df42ddee6d7bec952330b6d3491",
@@ -59,34 +59,9 @@
     "static/images/brand/logo-light.svg": "fbcf9f4d3c82eb10a4b600ac027ee61afb7dae4a2cef04fe5a7b71fd100fadd4",
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
-  "files_sha256": "bc3d7764ce0fd9b0249264c17de32c781e1d0ac959f247d01c516c5b4f2dea78",
-  "audit_start_sha256": "4ea1a254602eb164c9aba9bb32449051d58b9add7e3b0245087b6823949c76e8",
+  "files_sha256": "37e1d58d941e34c9b98879c472d798f24994885db67dd60084c9f569ff78a8f7",
+  "audit_start_sha256": "54c089fef510adbdf491243b567819654e42d4a60876b7d273388e4e92e50517",
   "audit": [
-    {
-      "date": "2026-12-15",
-      "art": "set-current",
-      "head": "f83e02d",
-      "geaendert": [
-        "layouts/_default/_markup/render-link.html"
-      ],
-      "herkunft": [
-        {
-          "pfad": "layouts/_default/_markup/render-link.html",
-          "klasse": "kritisch",
-          "urteil": "UNERKLÄRT",
-          "commits": [
-            {
-              "sha": "f83e02d",
-              "datum": "2026-12-14",
-              "betreff": "chore(deps): bump lighthouse from 13.6.0 to 13.7.0 (#1545)"
-            }
-          ],
-          "commits_art": "letzte-commits"
-        }
-      ],
-      "files_sha256": "e57d93f840bf104adea1097cecca9b9bd685d73f097b0d09ab5c7b5ec2f612ec",
-      "prev_sha256": null
-    },
     {
       "date": "2026-12-21",
       "art": "heal",
@@ -110,7 +85,7 @@
         }
       ],
       "files_sha256": "b40063388b59010fc8751694f72d041465937b20242ddba164be261913ba4628",
-      "prev_sha256": "4ea1a254602eb164c9aba9bb32449051d58b9add7e3b0245087b6823949c76e8"
+      "prev_sha256": null
     },
     {
       "date": "2026-12-21",
@@ -505,8 +480,38 @@
       "art": "set-current",
       "head": "b6fb9a786",
       "geaendert": [],
-      "prev_sha256": "eab6b500d8fec58be5ac044189fc11bead699274a09e61832d9a270c98579ec2",
-      "files_sha256": "bc3d7764ce0fd9b0249264c17de32c781e1d0ac959f247d01c516c5b4f2dea78"
+      "files_sha256": "bc3d7764ce0fd9b0249264c17de32c781e1d0ac959f247d01c516c5b4f2dea78",
+      "prev_sha256": "eab6b500d8fec58be5ac044189fc11bead699274a09e61832d9a270c98579ec2"
+    },
+    {
+      "date": "2026-12-28",
+      "art": "set-current",
+      "head": "f3c5aae",
+      "geaendert": [
+        "scripts/generate_covers.py"
+      ],
+      "herkunft": [
+        {
+          "pfad": "scripts/generate_covers.py",
+          "klasse": "fest",
+          "urteil": "VERSIEGELBAR",
+          "commits": [
+            {
+              "sha": "f3c5aae",
+              "datum": "2026-12-28",
+              "betreff": "feat(pillow): Werkbank deklariert und an den Schreibstellen geriegelt (#1794)"
+            },
+            {
+              "sha": "cb7874c",
+              "datum": "2026-12-28",
+              "betreff": "chore(faktenfrische): Befund-Akte aus der Quelle nachgezogen"
+            }
+          ],
+          "commits_art": "letzte-commits"
+        }
+      ],
+      "prev_sha256": "d6eff6e39bc03bd029dff98f59013f907bc5bd89a9e3cda53304567dde28c027",
+      "files_sha256": "37e1d58d941e34c9b98879c472d798f24994885db67dd60084c9f569ff78a8f7"
     }
   ]
 }

@@ -845,6 +845,30 @@ def ensure_brand_cover(force=False, protected=None):
     return made, variants
 
 
+def _werkbank_ist_referenz() -> bool:
+    """Darf dieser Lauf Belege schreiben? (Referenz-Werkbank, #1794.)
+
+    Belege entstehen NUR auf der Werkbank, die den Bestand erzeugt. Lokal wird
+    gerendert, was der Rechner hergibt – aber nicht behauptet, es sei der
+    Bestand. Ein Fehler in der Abfrage gilt als „nein": Kein Beleg ist besser
+    als ein Beleg von einer Werkbank, die niemand geprüft hat.
+    """
+    try:
+        import pillow_werkbank as werkbank  # noqa: PLC0415 – Pfad steht oben
+        bericht = werkbank.pruefe()
+    except Exception as exc:  # noqa: BLE001 – Zweifel schreibt nicht
+        print(f"   ⚠️  Werkbank nicht prüfbar ({exc.__class__.__name__}) – "
+              f"keine Belege in diesem Lauf.")
+        return False
+    if bericht["ist_referenz"]:
+        return True
+    print(f"   ⚠️  Keine Belegpflege: {werkbank.kurz(bericht)} "
+          f"({'; '.join(bericht.get('gruende') or [])}). Pixelmessung und "
+          f"Belege gehören auf die Referenz-Werkbank "
+          f"(`python3 scripts/pillow_werkbank.py --pruefen`).")
+    return False
+
+
 def cli_parser():
     """Echte CLI statt `"--flag" in sys.argv` (Befund 15.11.2026).
 
@@ -1015,7 +1039,7 @@ def main(argv=None):
         # Deshalb: Der Beleg wird hier nachgezogen, nicht in einem Runbook.
         # `heilen()` fasst nur an, was die Pixelmessung dieses Laufs trägt;
         # ein echtes Bild/Beleg-Auseinanderfallen bleibt hart und meldet sich.
-        if covers:
+        if covers and _werkbank_ist_referenz():
             try:
                 import ki_cover_herkunft as _herkunft
                 lauf = _herkunft.heilen(Path(BLOG_DIR))

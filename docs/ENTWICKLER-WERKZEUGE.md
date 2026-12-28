@@ -513,6 +513,60 @@ und `SECURITY.md`.
 
 ---
 
+## Werkbank: eine Maschine erzeugt den Bestand, alle anderen entwickeln (#1794, 28.12.2026)
+
+Der Pillow-Pin ist ein **Plattform-Artefakt**:
+
+```
+requirements-ci.txt:566
+pillow @ …/pillow-13.0.1-cp312-cp312-linux_x86_64.whl   --hash=sha256:1b5096c9…
+```
+
+Auf macOS/Windows lässt er sich nicht installieren. Bis zum 28.12. hieß das nur
+„lokal geht es nicht" – und weil es nirgends stand, wurde trotzdem gerendert,
+gemessen und attestiert. Ergebnis: Die Reproduktionswache meldete „Abweichung",
+obwohl das Bild zum CI-Renderer passte (zwei Tage Fehlspur, siehe
+`docs/archiv/DEPLOY-BLOCKADE-LIBRAQM-HIGHEND-2026-12-27.md` §8/§11).
+
+**Die Entscheidung.** Pixelgleichheit entsteht nicht durch denselben Quelltext,
+sondern durch **dieselbe Werkbank**: gleiche FreeType-Fassung, gleicher
+JPEG-Encoder, gleiche Plattform. Ein macOS-/Windows-Bau wäre kein zweiter Pin,
+sondern eine zweite Werkbank mit eigenen Bytes. Deshalb gibt es genau **eine
+Referenz**, deklariert im Vertrag:
+
+```json
+"werkbank": {
+  "referenz": {"sys_platform": "linux", "machine": "x86_64", "python": "3.12",
+               "pillow": "13.0.1", "wheel_sha256": "1b5096c9…"}
+}
+```
+
+`scripts/pillow_werkbank.py` misst die Umgebung und vergleicht sie mit dieser
+Deklaration (`--pruefen`, `--json`, `--selftest`). Fehlt die Deklaration, gilt
+**kein** Rechner als Referenz – fail-closed.
+
+**Der Riegel.** Wer Bytes erzeugt oder belegt, braucht die Referenz:
+
+| Stelle | Verhalten außerhalb der Referenz |
+| --- | --- |
+| `ki_cover_herkunft.py --heilen/--attestieren/--markieren` | Exit 2 mit `::error` (Adresse der Abweichung); `--trocken` bleibt erlaubt |
+| `cover_neu_rendern.py` (Cover-Neu-Rendern) | Exit 2, bevor irgendetwas geschrieben wird |
+| `generate_covers.py` (interne Belegpflege) | Belege werden übersprungen, mit Hinweis im Log |
+| `pillow_wache.py` (P6 „Umgebung betroffen") | Befund nennt die Werkbank: `linux/x86_64 · Python 3.11 · Pillow 13.0.0 (nicht die Referenz …)` |
+
+Ein bewusster Einzelfall ist möglich: `FF_WERKBANK_ABWEICHEND=1`. Er erlaubt den
+Lauf **und protokolliert ihn als Warnung** – nie still.
+
+**Was lokal geht.** Entwickeln, Tests, Vorschau-Rendern. Was nicht geht: den
+Bestand belegen. Eine Laufzeit-Falle bleibt dabei benannt: Es gibt derzeit
+**keine** installierbare Pillow-Fassung mit dem ImageMath-Fix für macOS/Windows
+(PyPI führt 13.0.0; 13.0.1 existiert nur als Patchwerk-Build für
+`linux_x86_64`). `data/abhaengigkeits_schutz_vertrag.json` erzwingt deshalb
+`pillow >= 13.0.1` in **jedem** Manifest – wer lokal eine ältere Fassung
+einträgt, wird von der Abhängigkeits-Wache abgelehnt (Regel A9, am 28.12.
+nachgemessen). Lokale Bildarbeit braucht also einen eigenen Bau oder bleibt
+Aufgabe der CI – und ist selbst dann keine Attestierung.
+
 ## Sitecheck-Wache: vier Prüfbereiche gegen den gebauten Blog
 
 `scripts/sitecheck_wache.py` prüft, was der [Pergamon Website Check](https://www.pergamon-interactive.de/sitecheck-2016.html)

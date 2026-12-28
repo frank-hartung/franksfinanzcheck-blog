@@ -7,6 +7,7 @@ import datetime as dt
 import hashlib
 import io
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -155,12 +156,18 @@ class WlanCoverKeywordSyncTest(unittest.TestCase):
             )
 
             def run(script: str, arg: str, expected: int = 0) -> str:
+                # WERKBANK (#1794): Der Wegwerf-Baum ist keine Referenz-Werkbank
+                # (kein Vertrag) – der Riegel würde `--heilen` mit Exit 2
+                # ablehnen. Dieser Test prüft die Keyword-Synchronisation, nicht
+                # die Werkbank; er übersteuert sie darum ausdrücklich.
+                umgebung = {**os.environ, "FF_WERKBANK_ABWEICHEND": "1"}
                 res = subprocess.run(
                     [sys.executable, str(root / "scripts" / script), arg],
                     cwd=root,
                     text=True,
                     capture_output=True,
                     timeout=120,
+                    env=umgebung,
                 )
                 self.assertEqual(res.returncode, expected, res.stdout + res.stderr)
                 return res.stdout + res.stderr
