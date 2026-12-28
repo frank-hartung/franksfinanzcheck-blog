@@ -8,7 +8,7 @@ title: "FranksFinanzcheck"
 seoTitle: "FranksFinanzcheck: Geld sparen bei Fixkosten & Verträgen"
 description: "FranksFinanzcheck ist das Fixkosten-Cockpit für Haushalte: Verträge, Fristen und laufende Kosten mit klarer Rechnung statt Werbeversprechen prüfen."
 # Startauswahl (redaktionell kuratiert, Vertrag siehe layouts/_partials/
-# home_info.html): Jeder `page`-Eintrag muss auf eine ÖFFENTLICHE Seite
+# home_startauswahl.html): Jeder `page`-Eintrag muss auf eine ÖFFENTLICHE Seite
 # zeigen. Der Kadenz-Rückhalt (draft: true) hat am 15.12.2026 einmal den
 # Gesamtbau gerissen (Layout-AI #1573); seitdem ersetzt das Rendering
 # nicht öffentliche Ziele ersatzweise und meldet per warnf –

@@ -91,6 +91,19 @@ def paketname(lib: str) -> str:
     return PAKETE.get(lib, "Paket unbekannt")
 
 
+def umgebung() -> str:
+    """Eine Zeile: Plattform/Maschinenarchitektur/Python dieser Umgebung.
+
+    Gehört in JEDEN Befund – auch in den, in dem Pillow gar nicht lädt
+    (#1794, 28.12.2026): „Nicht ladbar" ohne Adresse klingt wie eine
+    Fassungsfrage; erst `darwin/arm64 · Python 3.11` macht daraus die
+    Antwort „falsche Werkbank für ein cp312-linux_x86_64-Wheel".
+    """
+    maschine = (platform.machine() or "?").lower()
+    return (f"{sys.platform}/{maschine} · "
+            f"Python {sys.version_info.major}.{sys.version_info.minor}")
+
+
 def pruefe() -> tuple[list[str], list[str], str]:
     """Läuft Pillow hier? Rückgabe: (Befunde, Hinweise, Kennung).
 
@@ -99,7 +112,7 @@ def pruefe() -> tuple[list[str], list[str], str]:
     """
     befunde: list[str] = []
     hinweise: list[str] = []
-    kennung = "Pillow nicht ladbar"
+    kennung = f"Pillow nicht ladbar · {umgebung()}"
 
     try:
         from PIL import Image, ImageDraw, ImageFont  # noqa: PLC0415
@@ -125,9 +138,7 @@ def pruefe() -> tuple[list[str], list[str], str]:
         # Die Plattform gehört in die Kennung (#1794): „Pillow 13.0.0" allein
         # klingt wie eine Fassungsfrage – erst „darwin/arm64" macht daraus die
         # Antwort auf „ist das hier die Werkbank, die den Bestand erzeugt?".
-        kennung = (f"Pillow {fassung} · {sys.platform}/"
-                   f"{(platform.machine() or '?').lower()} · "
-                   f"Python {sys.version_info.major}.{sys.version_info.minor}")
+        kennung = f"Pillow {fassung} · {umgebung()}"
     except Exception:  # pragma: no cover – Fassung ist Beiwerk, nicht Pflicht
         fassung = "?"
 
@@ -222,12 +233,20 @@ def selbsttest() -> int:
     if paketname("libvoelligunbekannt.so.9") != "Paket unbekannt":
         fehler.append("Unbekannte Library wird geraten statt benannt")
 
+    # Die Kennung muss die Adresse der Umgebung tragen (#1794) – sonst
+    # steht im Befund nur „nicht ladbar" und niemand sieht, dass Python
+    # 3.11/darwin gemeint war, nicht die Fassung.
+    adr = umgebung()
+    if sys.platform not in adr or "Python" not in adr:
+        fehler.append(f"Umgebungs-Kennung ohne Plattform/Python: {adr!r}")
+
     if fehler:
         for f in fehler:
             print(f"❌ Pillow-Lauffähigkeit: {f}", file=sys.stderr)
         return 1
-    print("✅ Pillow-Lauffähigkeit: 5 Sabotage-Proben grün "
-          "(Ladefehler, ldconfig, Doppelte, falsche Fährte, unbekannte Library)")
+    print("✅ Pillow-Lauffähigkeit: 6 Sabotage-Proben grün "
+          "(Ladefehler, ldconfig, Doppelte, falsche Fährte, unbekannte "
+          "Library, Umgebungs-Kennung)")
     return 0
 
 

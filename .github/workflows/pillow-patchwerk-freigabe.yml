@@ -56,7 +56,9 @@ jobs:
     # Wache (--strict, Regression) verlangt beides fuer jeden Job; ein
     # `ubuntu-latest` wandert unter dem Workflow weg (vgl. cover-neu-rendern).
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    # Budget: Wheel-Bau + Eichprobe in frischer Umgebung (#1693); 30 war
+    # fuer kalte Runner zu knapp bemessen.
+    timeout-minutes: 45
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -164,12 +166,14 @@ jobs:
               echo "::error title=Pillow-Patchwerk::Tag $TAG trägt andere Bytes ($VORHANDEN statt sha256:$SHA256) – ein inhaltsadressierter Tag darf nicht abweichen. Bau abbrechen statt überschreiben."
               exit 1
             fi
-            echo "Release $TAG existiert bereits mit diesem Inhalt – nichts zu ersetzen."          else
+            echo "Release $TAG existiert bereits mit diesem Inhalt – nichts zu ersetzen."
+          else
             gh release create "$TAG" \
               --draft \
               --title "Pillow ${VERSION} – ImageMath SIGFPE (Alert Nr. 89) geschlossen" \
               --notes "Patchwerk-Build an Upstream-Basis 3c2bd45f61e9922da2f19195181c4e1ae404d25a, Version ${VERSION}. Die ImageMath-SIGFPE (CVE-2026-137940, GHSA-rr9w-vmjp-9cg9) ist per Eichprobe bewiesen geschlossen. SHA256: ${SHA256}. Der Tag ist inhaltsadressiert (Version + erste acht Stellen des Hashes) und wird nie überschrieben – alte Pins bleiben installierbar." \
-              "$WHEEL"          fi
+              "$WHEEL"
+          fi
           echo "asset_url=$ASSET_URL" >> "$GITHUB_OUTPUT"
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
 
