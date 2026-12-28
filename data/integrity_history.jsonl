@@ -392,9 +392,12 @@
 {"date": "2026-12-27", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-27", "kritisch": 0, "fest": 2, "modus": "set-current", "geaendert": ["data/skill_lizenzen.json", "data/skill_portfolio.yaml"]}
 {"date": "2026-12-27", "kritisch": 0, "fest": 1, "modus": "set-current", "geaendert": ["data/skill_lizenzen.json"]}
+{"date": "2026-12-27", "kritisch": 0, "fest": 3, "modus": "heal", "geheilt": ["scripts/bake_brand.py", "scripts/check_covers.py", "scripts/generate_covers.py"], "head": "4d0e632a9"}
 {"date": "2026-12-27", "kritisch": 0, "fest": 2, "modus": "heal", "geheilt": ["data/skill_lizenzen.json", "data/skill_portfolio.yaml"], "head": "14bc831"}
+{"date": "2026-12-27", "kritisch": 0, "fest": 3, "modus": "heal", "geheilt": ["scripts/bake_brand.py", "scripts/check_covers.py", "scripts/generate_covers.py"], "head": "64d2b8c60"}
 {"date": "2026-12-28", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-28", "kritisch": 0, "fest": 3, "modus": "verify"}
 {"date": "2026-12-28", "kritisch": 0, "fest": 3, "modus": "heal", "geheilt": ["scripts/bake_brand.py", "scripts/check_covers.py", "scripts/generate_covers.py"], "head": "0bf33b6"}
 {"date": "2026-12-28", "kritisch": 0, "fest": 0, "modus": "verify"}
+{"date": "2026-12-28", "kritisch": 0, "fest": 0, "modus": "set-current", "geaendert": []}
 {"date": "2026-12-28", "kritisch": 0, "fest": 0, "modus": "verify"}

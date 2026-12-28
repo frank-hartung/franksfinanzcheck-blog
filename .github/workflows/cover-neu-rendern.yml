@@ -160,7 +160,7 @@ jobs:
             echo "::error title=Cover-Neu-Rendern::Rebase auf main scheiterte – Portion nicht committet (kein Datenverlust in der Arbeitsdatei, aber in diesem Lauf)"
             exit 1
           fi
-          git push
+          git push  # push-wache: ausnahme – Dieser Schritt holt selbst auf (fetch+rebase oben, harter Fehler bei Konflikt) und schiebt danach; git_syncs Auto-Heilungsrunden wuerden einen Konflikt an binaeren Cover-Dateien verdecken statt ihn hart zu melden.
 
       - name: Nächste Portion anstoßen (die Warteschlange arbeitet sich ab)
         if: ${{ !inputs.pruefen && !inputs.trocken }}

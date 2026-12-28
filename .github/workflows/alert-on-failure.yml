@@ -290,6 +290,11 @@ on:
       #   wie er am 27.12.2026 stand. Deshalb gehört er auf die Wacht-Liste und
       #   nicht in die begründeten Ausnahmen.
       - "Cover neu rendern (Renderwechsel ausführen)"   # einziger Schließpfad der Reproduktionswache – Portionenkette, Stillstand = Dauermeldung ohne Signal
+      # PR-Bestands-Wache (28.12.2026): Tägliche Messung des offenen PR-
+      # Bestands. Fällt sie still aus, altert der Bestand unbemerkt weiter –
+      # genau der Schaden, vor dem die Wache selbst schützen soll. Rot →
+      # Alert-Issue (WF-267B), grün → Auto-Auflösung über den Marker.
+      - "PR-Bestand-Wache (täglich)"   # Bestandswache selbst überwachen (D9) – sonst altert sie unbemerkt
     types:
       - completed
 

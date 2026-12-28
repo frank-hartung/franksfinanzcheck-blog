@@ -1,0 +1,49 @@
+# ============================================================
+#  PR-BESTAND-WACHE (täglich + auf Zuruf)
+# ------------------------------------------------------------
+#  Misst den offenen PR-Bestand und schreibt ihn nach
+#  `docs/PR-BESTAND.md` (nur bei Änderung, als Bot-Commit).
+#  Sie merged, schließt und kommentiert NIE – sie misst.
+#  Klassen und Schließpfade: docs/PR-BESTAND-RUNBOOK.md
+#  Werkzeug: scripts/pr_bestand_wache.py (Selbsttest im Gate)
+# ============================================================
+name: PR-Bestand-Wache (täglich)
+
+on:
+  schedule:
+    - cron: "10 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pr-bestand-wache
+  cancel-in-progress: false
+
+jobs:
+  messen:
+    name: PR-Bestand messen und Bericht fortschreiben
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: PR-Bestand messen (nur lesend)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/pr_bestand_wache.py
+
+      - name: Bericht committen (nur bei Änderung)
+        run: |
+          set -euo pipefail
+          git config user.name "pr-bestand-wache"
+          git config user.email "pr-bestand-wache@users.noreply.github.com"
+          git add -- docs/PR-BESTAND.md
+          if git diff --cached --quiet; then
+            echo "PR-Bestand unverändert – nichts zu committen."
+            exit 0
+          fi
+          git commit -m "chore(pr-bestand): Bericht fortgeschrieben (Messung, keine Aktion)"
+          git push  # push-wache: ausnahme – Der Berichts-Commit enthaelt exakt die Messung dieses Laufs; ein Rebase im Push wuerde sie gegen einen fremden Stand mischen. Schlaegt der Push fehl (paralleler Bot-Commit), misst der naechste Tageslauf neu.

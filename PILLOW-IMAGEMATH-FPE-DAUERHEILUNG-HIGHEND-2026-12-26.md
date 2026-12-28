@@ -303,6 +303,38 @@ benannt und gehört in deren eigenen Vorgang.
 
 ---
 
+## 11 · Rückbau am 27.12.2026 (der Schließpfad ist zu Ende gegangen)
+
+Der Vertrag nennt den Rückbau als Bedingung, nicht als Wunsch: „Die Umgebung
+trägt den Fix selbst (P4 ohne Härtung sauber) ODER der Advisory-Feed meldet
+eine gepatchte Fassung, die der Pin bereits führt." Beides ist eingetreten –
+#1726 hat die Patchwerk-Freigabe `13.0.1` gebaut, hashgepinnt und ausgeliefert.
+
+Vollzogen wurden genau die fünf Schritte aus `data/pillow_schutz_vertrag.json`:
+
+| Schritt | Stand |
+|---|---|
+| `upstream.fix_in_freigabe` + `advisories[].fix_in_freigabe` = 13.0.1 | #1726 |
+| `requirements-ci.in`/`.txt` auf 13.0.1 (hashgepinnt) | #1726, Formkorrektur 27.12. |
+| `haertung_aktiv: false` | 27.12.2026 |
+| Härtungsblock aus allen Modulen entfernt (12 Skripte, 4 Testmodule) | 27.12.2026 |
+| Wache: P4 misst nur noch ohne Härtung, P6 muss still bleiben | 27.12.2026 |
+
+`scripts/pillow_haertung.py` **bleibt** – nicht als Brücke, sondern als
+Messwerkzeug: P4 fährt die Eichprobe weiter in Kindprozessen, und ohne
+Härtung ist deren Ausgang die Messung des IST-Zustands (SIGFPE = Umgebung
+verwundbar, sauber = Umgebung trägt den Fix). `pillow_haertung.installiere()`
+existiert weiter, wird aber von keinem Modul mehr aufgerufen; P2 prüft jetzt
+die **Abwesenheit** (Regel P6), damit ein Rest nicht stillschweigend wieder
+scharf wird.
+
+Nebenbefund, der dabei auffiel: der Pin aus #1726 stand als
+`pillow==13.0.1 @ https://…` in `requirements-ci.txt` – keine gültige
+PEP-508-Anforderung. pip brach damit **jede** Installation ab („Invalid
+requirement"), zwölf Workflows gleichzeitig, auf `main` wie in jedem PR. Die
+Meldung „Abhängigkeiten installieren" sah nach Netzproblem aus. Korrigiert auf
+`pillow @ https://…`, abgesichert durch `test_jede_anforderung_ist_gueltig`.
+
 ## 10 · Geänderte und neue Dateien
 
 | Datei | Art | Inhalt |

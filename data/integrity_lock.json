@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-28T14:07:10.769555+00:00",
-  "head": "0bf33b6",
+  "signed_at": "2026-12-28T14:50:34.065614+00:00",
+  "head": "b6fb9a786",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
@@ -60,38 +60,8 @@
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
   "files_sha256": "bc3d7764ce0fd9b0249264c17de32c781e1d0ac959f247d01c516c5b4f2dea78",
-  "audit_start_sha256": "cdf6718674730e3abe411d1ab471dcf3534e5cde7b319e0199fd4dbeb4abd701",
+  "audit_start_sha256": "4ea1a254602eb164c9aba9bb32449051d58b9add7e3b0245087b6823949c76e8",
   "audit": [
-    {
-      "date": "2026-12-14",
-      "art": "heal",
-      "head": "2963e46",
-      "geaendert": [
-        "layouts/pillar/single.html"
-      ],
-      "herkunft": [
-        {
-          "pfad": "layouts/pillar/single.html",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "2963e46",
-              "datum": "2026-12-14",
-              "betreff": "Layout-Budget: Cover-Huelle der Ratgeber-Karten entfernt (1202 -> 1169)"
-            },
-            {
-              "sha": "2732a1f",
-              "datum": "2026-12-13",
-              "betreff": "Cloudflare-Taktgeber: Weiterleitungen sicher und kompatibel behandeln (#1539)"
-            }
-          ],
-          "commits_art": "letzte-commits"
-        }
-      ],
-      "files_sha256": "783c7cc7e7e188f166d8132ac3c845d3da411210863f2fa8dfc22ad4525deca0",
-      "prev_sha256": null
-    },
     {
       "date": "2026-12-15",
       "art": "set-current",
@@ -115,7 +85,7 @@
         }
       ],
       "files_sha256": "e57d93f840bf104adea1097cecca9b9bd685d73f097b0d09ab5c7b5ec2f612ec",
-      "prev_sha256": "cdf6718674730e3abe411d1ab471dcf3534e5cde7b319e0199fd4dbeb4abd701"
+      "prev_sha256": null
     },
     {
       "date": "2026-12-21",
@@ -527,7 +497,15 @@
           "commits_art": "letzte-commits"
         }
       ],
-      "prev_sha256": "09d0abe91e1182a50d73c22a2c7227a4cdb92ecdedc9615b5ea3f970cf9f7529",
+      "files_sha256": "bc3d7764ce0fd9b0249264c17de32c781e1d0ac959f247d01c516c5b4f2dea78",
+      "prev_sha256": "09d0abe91e1182a50d73c22a2c7227a4cdb92ecdedc9615b5ea3f970cf9f7529"
+    },
+    {
+      "date": "2026-12-28",
+      "art": "set-current",
+      "head": "b6fb9a786",
+      "geaendert": [],
+      "prev_sha256": "eab6b500d8fec58be5ac044189fc11bead699274a09e61832d9a270c98579ec2",
       "files_sha256": "bc3d7764ce0fd9b0249264c17de32c781e1d0ac959f247d01c516c5b4f2dea78"
     }
   ]
