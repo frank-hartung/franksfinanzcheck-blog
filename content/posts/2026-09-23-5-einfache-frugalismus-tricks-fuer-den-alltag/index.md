@@ -21,8 +21,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: d984af22387ac7b95d7b4c57707ddd8d62e37d81aba5195bfb92d05e5b7e11d1
-    geprueft_am: 2026-11-13
+    sha256: ec39df37cf9c391d9c64f29fac56b6611757ce760a09f35d0b3c397e78fc6fcb
+    geprueft_am: 2026-12-28
 pin_title: "5 einfache Frugalismus-Tricks für den Alltag"
 pin_description: "*Werbung | Teste einen Spartipp an einem konkreten Einkauf. Entscheidend ist nicht der Rabatt, sondern ob du die Ware brauchst und bis zum Ende nutzt. Vergleiche den Preis pro verbrauchter Einheit, nicht pro gekaufter Einheit. Eine Großpackung, deren Rest du wegwirfst, kann trotz Rabatt teurer sein."
 quellen:

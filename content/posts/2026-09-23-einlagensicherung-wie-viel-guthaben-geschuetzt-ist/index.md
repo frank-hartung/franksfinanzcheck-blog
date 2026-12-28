@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 23d2343d8e345d8afef69d8e59d1cffe15e0767361924374b5735666e15d5706
-    geprueft_am: 2026-11-13
+    sha256: 1b3d23a428e41a531f84acd64daf5636758648a3922164429227437c303e3f14
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "BaFin – Einlagensicherung: Schutz von Bankguthaben"

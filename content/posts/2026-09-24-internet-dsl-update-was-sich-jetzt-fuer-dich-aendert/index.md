@@ -24,8 +24,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 8a765d99e3d2764bbbe49ea5f23f3ef8f2e036c8d269ed81791cbef15d1db0b0
-    geprueft_am: 2026-11-13
+    sha256: f1c4e9de9e45b3d34ad29d8cd48f33a13246279df5ca6b80d918729e289e3dd9
+    geprueft_am: 2026-12-28
 pin_title: "DSL-Tarif prüfen: Effektivpreis statt Lockpreis"
 pin_description: "*Werbung | Was kostet DSL nach dem Aktionsjahr? Addiere Rabattmonate, reguläre Monatsentgelte und Einmalkosten und teile die Summe durch die Vergleichsdauer. Bewahre den Aktionszeitraum zusammen mit der Auftragsbestätigung auf. Prüfe auf der ersten regulären Rechnung, ob Gutschrift und Routerkosten der Bestellung entsprechen."
 quellen:

@@ -22,8 +22,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 1f3409474fe8a4fe86ecefba421a24984cdbaa7a3c9027ff32f575092ae94410
-    geprueft_am: 2026-11-13
+    sha256: 778d2e6db622e567443a017a933a4092ffe2b504d254d8b847793d0bb0b3752a
+    geprueft_am: 2026-12-28
 kurzantwort: "Prüfe vor der Heizperiode fünf Punkte: Abrechnungszeitraum, Anfangs- und Endzählerstand, Verbrauch in kWh, Arbeits- und Grundpreis sowie verbuchte Abschläge. Nur Haushalte mit eigenem Gasvertrag können den Anbieter selbst wechseln. Bei zentraler Heizung kontrollierst du Heizkostenabrechnung, Verbrauchswerte und Vorauszahlungen und meldest technische Mängel dem Vermieter."
 quellen:
   - titel: "Informationen zu Strom- und Gaspreisen für Haushaltskunden"
