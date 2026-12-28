@@ -1087,9 +1087,17 @@ def selbsttest() -> int:
             shutil.rmtree(pfad, ignore_errors=True)
 
     if fehler:
+        # WARUM ALS ANNOTATION (28.12.2026): Der Schritt „Eigenprüfung" in
+        # `sicherheits-wache.yml` endete auf `main` mit Exit 2, und im
+        # Check-Run stand nur „Process completed with exit code 2." – welcher
+        # der 34 Fälle rot war, lebte allein im flüchtigen Log. Dieselbe
+        # Blindstelle, die `ci_tests.py` für unittest geschlossen hat. Ein
+        # roter Selbsttest, der seinen Fall nicht nennt, ist eine Meldung ohne
+        # Adresse.
         print(f"🛑 PILLOW-WACHE SELBSTTEST: {len(fehler)} von {ok + len(fehler)} Fällen rot")
         for name in fehler:
             print(f"   ✗ {name}")
+            print(f"::error title=Pillow-Wache (Selbsttest)::{name}")
         return 2
     print(f"✅ PILLOW-WACHE SELBSTTEST: {ok} Fälle grün")
     return 0
