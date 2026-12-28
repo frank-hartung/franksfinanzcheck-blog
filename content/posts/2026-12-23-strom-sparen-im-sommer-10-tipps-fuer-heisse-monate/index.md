@@ -28,6 +28,7 @@ cover:
     sha256: dc46617ac4b024f1591cd77aea91cd13cfb5aefb1285243386f5b425004f3f10
     geprueft_am: 2026-12-28
 faktencheck: 2026-12-23
+kurzantwort: "Im Sommer senkt das konsequente Ausschalten der Klimaanlage bei über 26 °C und das Nutzen von Ventilatoren den Stromverbrauch um etwa 30 % – das entspricht rund 150 kWh (ca. 45 €) pro Jahr. Das Schließen von Vorhängen und der Umstieg auf LED‑Beleuchtung spart zusätzlich etwa 20 % bzw. 100 kWh (ca. 30 €). Zusammen reduzieren diese Maßnahmen den Jahresverbrauch um rund 250 kWh, also etwa 75 €."
 ---
 
 Der Sommer ist da, die Sonne brennt und die Klimaanlage läuft auf Hochtouren. Viele Haushalte merken erst, wenn die Stromrechnung im Herbst eintrifft, wie hoch die Kosten im heißen Quartal waren. Du willst jetzt wissen, welche Maßnahmen sofort wirken und wie du die Energiekosten nachhaltig senken kannst – ohne teure Geräte zu kaufen oder auf Komfort zu verzichten.
