@@ -765,6 +765,12 @@ jobs:
             // E1–E8 prüfen Konfiguration, Fristen prüfen Ablauf, Frischwache prüft Ausführung.
             const isBackupFrisch = wfName === 'Backup-Frischwache (operative RPO-Wache)';
             const backupFrisch = isBackupFrisch;
+            // HIGHEND 28.12.2026: Die n8n-Abnahme-Wache hat einen eigenen
+            // Rat – Rot heißt „Host-Abnahme fehlt/veraltet/durchgefallen“,
+            // nie API-Key oder Neustart. Eigene Klasse, damit der Rat in
+            // der offenen Meldung (WF-2A1E) durch den Klassenwechsel neu
+            // geschrieben wird (die Kette unten ist die einzige Quelle).
+            const istN8nAbnahme = wfName === 'n8n-Abnahme-Wache';
             // 01.11.2026 (WF-9E5A / #923): Die Wiederherstellbarkeit ist eine
             // eigene Aussage – im Repo-Job, aber auch in der Frischwache (dort
             // ist sie der einzige automatisierte Rückweg-Nachweis). Das Backup
@@ -1062,6 +1068,10 @@ jobs:
               : auslieferungDefizitFailed ? 'auslieferung-defizit'
               : kadenzUeberschussFailed ? 'kadenz-ueberschuss'
               : tagesdefizitStepFailed ? 'tagesdefizit'
+              // 28.12.2026: Eigener Rat für die Host-Abnahme (Operator-Lauf
+              // auf dem n8n-Host, tools/n8n/UPGRADE.md Schritte 6–7) –
+              // der allgemeine Rat („API-Key“, „neu starten“) wäre falsch.
+              : istN8nAbnahme ? 'n8n-abnahme'
               : 'allgemein';
             const runbookMarker = '<!-- alert-runbook: ' + runbookKlasse + ' -->';
             const labelsOf = issue => (issue.labels || [])
@@ -1662,6 +1672,12 @@ jobs:
                             '2. **Nachfahren:** `python3 scripts/selftest_runner.py` prüft alle Wachen wie das Qualitäts-Gate; die Zeile mit ❌ nennt Skript und gebrochenen Vertrag. Einzeln: `python3 scripts/<wache>.py --selftest`.',
                             '3. **Ursache eingrenzen:** `git log -5 --format="%h %ad %s" --date=short -- scripts/<wache>.py`. Ist zugleich die Meldung „Qualitätsprüfung rot (Selbsttests, Vertrag oder Aufbau)“ offen, kam der Fehler mit einem Merge – der Qualitäts-Gate-Lauf jenes Commits zeigt dieselbe Zeile.',
                             '4. **Heilen:** den Code reparieren und erst mit grünen Checks mergen. Diese Meldung schließt sich beim nächsten grünen Lauf auf `main` selbst.'
+                          ]
+                      : runbookKlasse === 'n8n-abnahme'
+                        ? [
+                            '1. **Einordnung: keine, veraltete oder durchgefallene Host-Abnahme.** Diese Wache misst die Evidenz zum gepinnten n8n-Stand — Rot heißt, auf dem Host wurde für den aktuellen Pin noch nicht abgenommen, oder die jüngste Evidenz ist durchgefallen. Kein API-Key, kein Neustart: Der Lauf misst nur den committeten Bestand und wird erst mit gültiger Evidenz grün.',
+                            '2. **Heilen – ein Operator-Lauf auf dem n8n-Host:** `bash tools/n8n/abschalten.sh --abnahme` ausführen und die erzeugte JSON committen (`git add data/n8n_abnahmen/ && git commit -m "n8n: Host-Abnahme" && git push`). Vollständiger Ablauf: `tools/n8n/UPGRADE.md`, Schritte 6–7. Dauerhaft automatisierbar: der Host-Abnahme-Timer in `tools/n8n/host/` (einmalig einrichten — danach erzeugt und committet der Host die Evidenz selbst).',
+                            '3. **Nachweis:** Der nächste Lauf dieser Wache (täglich 06:17 UTC, nach jedem Push auf `main` mit Evidenz-Änderung, oder auf Zuruf) misst die neue Evidenz — erst ein grüner Lauf schließt diese Meldung. Die Schutz-Wache prüft zusätzlich Inhalt, Pin und Konsistenz hart; eine handgeschriebene Datei genügt nicht.'
                           ]
                       : [
                         failedJobs.length > 0

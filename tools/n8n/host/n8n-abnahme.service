@@ -1,0 +1,15 @@
+# n8n-Host-Abnahme (Timer-Lauf) – Evidenz nach data/n8n_abnahmen/
+# Einrichtung: siehe tools/n8n/UPGRADE.md, Abschnitt 4 ("Dauerbetrieb").
+# Clone-Pfad unten an den dedizierten Automations-Clone anpassen.
+[Unit]
+Description=n8n-Host-Abnahme ausführen (Evidenz nach data/n8n_abnahmen/)
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/franksfinanzcheck-blog
+# Optionale Env-Datei (z. B. ABNAHME_PUSH=1 + ABNAHME_WEBHOOK_URL).
+# Fehlt sie, läuft alles mit den fail-safe Voreinstellungen des Skripts.
+EnvironmentFile=-/etc/franksfinanzcheck/n8n-abnahme.env
+ExecStart=/bin/bash /opt/franksfinanzcheck-blog/tools/n8n/host/host-abnahme.sh
