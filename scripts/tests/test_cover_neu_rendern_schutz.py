@@ -23,6 +23,7 @@ Diese Tests halten die drei Regeln fest, die daraus folgen:
 """
 from __future__ import annotations
 
+import datetime as dt
 import sys
 import tempfile
 import textwrap
@@ -55,17 +56,31 @@ class SchutzTest(unittest.TestCase):
                 ---
                 Text
                 '''), encoding="utf-8")
+            # RELATIVE Daten (Uhr-Probe!): Die Uhr-Probe stellt die Uhr um
+            # 97 Tage vor - feste Daten liefen damit in eine abgelaufene
+            # Ausnahme und der Test wurde selbst zum Datumsbefund (Lauf
+            # 52274989801). Heute +/- Versatz bleibt unter jeder Vorstellung
+            # gleich weit von der Grenze.
+            heute = dt.date.today()
+            aktiv_bis = (heute + dt.timedelta(days=180)).isoformat()
+            abgelaufen_am = (heute - dt.timedelta(days=1)).isoformat()
             (root / "data" / "cover_render_ausnahmen.yaml").write_text(
                 'ausnahmen:\n'
                 '  - slug: "ausnahme-post"\n'
                 '    grund: "im CI-Renderer nicht pixelgleich reproduzierbar"\n'
-                '    geprueft_am: "2026-12-28"\n'
-                '    pruefung: "2027-03-31"\n', encoding="utf-8")
+                f'    geprueft_am: "{heute.isoformat()}"\n'
+                f'    pruefung: "{aktiv_bis}"\n'
+                '  - slug: "abgelaufen-post"\n'
+                '    grund: "abgelaufene Ausnahme als Negativprobe im Test"\n'
+                f'    geprueft_am: "{heute.isoformat()}"\n'
+                f'    pruefung: "{abgelaufen_am}"\n', encoding="utf-8")
 
             schutz = cnr._geschuetzte_cover(root)
 
-            self.assertIn("ki-post", schutz, "deklariertes KI-Cover nicht geschützt")
+            self.assertIn("ki-post", schutz, "deklariertes KI-Cover nicht gesch\u00fctzt")
             self.assertIn("ausnahme-post", schutz, "aktive Ausnahme nicht geschützt")
+            self.assertNotIn("abgelaufen-post", schutz,
+                             "abgelaufene Ausnahme darf nicht schützen")
 
     def test_jede_aktive_ausnahme_ist_fuer_den_renderer_gesperrt(self):
         """Die Kopplung selbst: Ausnahme ohne Sperre wäre der alte Fehler."""
