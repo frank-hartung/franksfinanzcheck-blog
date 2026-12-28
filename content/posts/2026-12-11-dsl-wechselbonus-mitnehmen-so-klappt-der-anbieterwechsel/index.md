@@ -28,6 +28,7 @@ cover:
     sha256: 2c3222f1b88fe6043e1f1536de585c25b0ba195aebcc17591c19121e6094855d
     geprueft_am: 2026-12-28
 faktencheck: 2026-12-12
+kurzantwort: "Du beantragst den Wechselbonus schriftlich beim neuen Anbieter, bevor du den alten Vertrag kündigst, und kündigst erst, nachdem die neue Leitung aktiv ist. Der Bonus verfällt, wenn du den Wechsel nicht innerhalb von 30 Tagen nach Vertragsabschluss meldest. Achte darauf, dass der neue Anbieter die Bonusübernahme schriftlich bestätigt – das ist die gängige Bedingung in den AGBs."
 ---
 
 Du hast gerade deine neue Rechnung für das Internet erhalten. Der Preis für den Tarif ist zu hoch. Ein Wechsel zu einer günstigen Firma lockt sehr. Oft gibt es für neue Kunden einen hohen Bonus. In diesem Ratgeber lernst du den Weg zum Erfolg. Du nimmst den Bonus sicher mit. Du meidest teure Fallen beim Wechsel. So bleibt am Ende mehr Geld auf deinem Konto. Du profitierst dauerhaft von deinem neuen Vertrag.

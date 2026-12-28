@@ -31,7 +31,6 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: f885227975a2b8da3d2f0903f49669391bd1415b8b9970aebddd5103b6673d82
     geprueft_am: 2026-12-28
-
 ---
 
 Du stehst oft vor leerem Kühlschrank und greifst zu teurem Take‑Away.  
@@ -144,6 +143,11 @@ Der Vergleich zeigt sofort, wo Optimierungsbedarf besteht.
 Der eigentliche Aufwand ist Zeit – etwa eine halbe Stunde pro Woche.  
 Finanziell entstehen keine zusätzlichen Kosten, solange du bereits vorhandene Lebensmittel nutzt.  
 Der Nutzen misst sich an den vermiedenen **Spontankäufen** und Resten.  
+
+
+
+**Weiterlesen:** [Ratgeber Frugalismus](../../pillar/frugalismus/)
+**Lesetipp:** [Secondhand-Kleidung kaufen: So prüfst du Stoff, Nähte](../../posts/2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst/)
 
 ## Häufige Fragen
 

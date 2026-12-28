@@ -28,7 +28,7 @@
  },
  "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": {
   "title": "Preisgarantie Gas: So sicherst du günstige Tarife",
-  "ts": "2026-12-28T01:23:55+00:00",
+  "ts": "2026-12-28T11:32:14+00:00",
   "design": {
    "v": 3,
    "badge": "STROM & GAS SPAREN",
@@ -5621,6 +5621,15 @@
   "design": {
    "v": 3,
    "badge": "INTERNET & DSL",
+   "savings": ""
+  }
+ },
+ "2026-12-28-heizung-fit-fuer-den-winter-sparen-beginnt-im-spaetsommer": {
+  "title": "Heizung fit für den Winter: Sparen beginnt im Spätsommer",
+  "ts": "2026-12-28T11:25:47+00:00",
+  "design": {
+   "v": 3,
+   "badge": "STROM & GAS SPAREN",
    "savings": ""
   }
  }
