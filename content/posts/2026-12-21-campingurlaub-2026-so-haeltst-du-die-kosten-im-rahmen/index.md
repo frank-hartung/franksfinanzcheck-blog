@@ -25,8 +25,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: a0820faed73b07fafa5436ea1b5d3204f02a8865983f30dff18d399411095006
-    geprueft_am: 2026-12-22
+    sha256: c399da4a03232686d16126df02df4d2155e48415a324c20a6529482acf386d5c
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Referenzseite verbraucherzentrale.de"

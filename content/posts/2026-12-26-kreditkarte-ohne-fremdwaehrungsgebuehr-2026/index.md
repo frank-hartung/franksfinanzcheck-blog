@@ -29,8 +29,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 4ffc29a47589488bd261459d8403c10e121e318c91a52d1d1152488c8a9f0609
-    geprueft_am: 2026-12-26
+    sha256: 229b96768a5d231fe5ef637da82d2192175fb2c04dae19885964089a2537e00e
+    geprueft_am: 2026-12-28
 faktenfrische_aliases:
   - "2026-11-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026"
   - "2026-11-23-kreditkarte-ohne-fremdwaehrungsgebuehr-2026"

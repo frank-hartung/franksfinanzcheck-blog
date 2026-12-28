@@ -23,8 +23,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: eb80645081ecfddd79718c7aa19573629a051585d5417880aa7bb287e9365134
-    geprueft_am: 2026-12-25
+    sha256: 6c7806e8bd3c6356870a00acd9067ed74626c5caf1f17b670bf973f0c7fe6835
+    geprueft_am: 2026-12-28
 pin_title: "Smart Home: Diese Geräte sparen wirklich Strom"
 pin_description: "*Werbung | Smart Home: Diese Geräte sparen wirklich Strom – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen… Mehr Spartipps auf FranksFinanzcheck! #smart #home #energie"
 faktencheck: 2026-12-27

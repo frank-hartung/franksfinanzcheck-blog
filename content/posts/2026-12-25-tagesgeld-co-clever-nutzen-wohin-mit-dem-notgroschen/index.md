@@ -29,8 +29,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: b30af4df2571faa1c038f312c0fbb17f369c289c075ba404b9cdbc5505a564ed
-    geprueft_am: 2026-12-25
+    sha256: a8c3ee00e1bd64cd8e28448ddeb6a5598ac5ef4a28b0f306c1a3721f743865bb
+    geprueft_am: 2026-12-28
 faktencheck: 2026-12-25
 ---
 
