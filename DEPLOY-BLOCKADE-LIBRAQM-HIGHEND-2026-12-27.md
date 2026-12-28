@@ -194,28 +194,71 @@ Damit ist die Kette vollständig: Ursache → Werkzeug → Wache → Entscheidun
 Schließpfad. Ein Renderwechsel ist ab jetzt ein Vorgang mit Knopf, nicht ein
 Stillstand.
 
-## 9. #1753 in Arbeit: das Artefakt repariert sich selbst
+## 9. #1753 erledigt: das Artefakt erwartet keine Systembibliothek mehr
 
-`scripts/pillow_patchwerk.py` bündelt die Bibliotheken jetzt beim Bau
-(`auditwheel repair --plat manylinux_2_28_x86_64`). Zwei Beweise, kein
-Vertrauen:
+**Der erste Weg scheiterte.** `auditwheel repair` sollte die Bibliotheken ins
+Wheel bündeln. Aber: Auf ubuntu-24.04 (glibc 2.39) lässt sich kein älteres
+manylinux zusichern, und die von auditwheel empfohlene Plattform
+(`manylinux_2_39`) kennt die installierte auditwheel-Fassung nicht — Exit 2
+(Lauf 52164676319). Werkzeugkampf statt Lösung.
 
-* `hat_buendelung()` – im Wheel liegen wirklich `.so`-Dateien (`pillow.libs/`);
-  ohne sie bricht der Bau ab („das Wheel bliebe ein Pflegefall").
-* `auditwheel show` – die Plattform-Zusage muss `manylinux_2_28_x86_64` sein;
-  das sagt auditwheel nur, wenn keine externe Bibliothek offen bleibt.
+**Der zweite Weg, kleiner und prüfbar:** Die Bauumgebung liefert RaQM nicht
+mehr (`libraqm-dev` ist aus dem Workflow entfernt), und der Bau **beweist**
+es am fertigen Wheel: `pruefe_abhaengigkeiten()` liest die externen
+Bibliotheken aus `auditwheel show` und bricht fail-closed ab, wenn `libraqm`
+darunter ist — mit Handlungsanweisung im Text. Selbsttest S37–S39 prüfen das
+Lesen der Liste und die Verbotsliste.
 
-Der Selbsttest prüft die Erkennung selbst (S32–S34: ungebündelt, gebündelt,
-unlesbar). Sobald der Bau über `workflow_dispatch` läuft, entsteht ein
-selbstständiges Wheel mit neuem Hash – dann fallen die `libraqm0`-Zeilen in
-`deploy.yml`/`link-check.yml` als Brücke wieder weg, und **#1749**
-(Härtungs-Rückbau) bekommt seine Voraussetzung: einen Pin, der überall lädt
-und nichts vom Verbraucher verlangt.
+Das Zeichnen bleibt unberührt: Der Renderer erzwingt `BASIC`-Layout
+(`generate_covers.py:198`), RaQM war für deutsche Cover-Texte nie im Spiel.
+
+**Belegt auf dem Runner:** Der neue Pin (sha256 `1b5096c9…`, #1770) wird in
+`deploy.yml` installiert, und `pillow_lauffaehigkeit.py --pruefen` ist grün —
+**ohne** `libraqm0`. Daraufhin sind die `libraqm0`-Zeilen in `deploy.yml`,
+`link-check.yml` und dem Render-Workflow zurückgebaut; die Prüfung bleibt.
 
 Nebenbei geschlossen: die neue Wache importierte Pillow ohne
 `pillow_haertung.installiere()` – ein P2-Verstoß gegen den eigenen
 Schutzvertrag, den `pillow_wache.py` sofort gemeldet hat. Jetzt ruft sie
 `installiere()` vor dem Import, wie jedes andere Modul der Kette.
+
+## 10. Unveränderliche Assets: kein Pin wird mehr entwertet
+
+**Der Befund.** Beim Bau des selbstständigen Wheels wurde das vorhandene
+Release-Asset per `--clobber` **ersetzt** (gleicher Name, neuer Inhalt). Damit
+war der Pin älterer Commits tot: Lauf 52160266644 auf Commit `72dae33` konnte
+Pillow nicht mehr installieren, weil seine `--hash`-Zeile auf Bytes zeigte,
+die es nicht mehr gab. Ein Pin ist ein Versprechen auf **Bytes** – wer die
+Bytes austauscht, bricht jedes Versprechen, das darauf verweist.
+
+**Die Regel.** Ein Release-Asset wird nie überschrieben. Der Tag ist
+**inhaltsadressiert**:
+
+```
+pillow-<version>-<sha256[0:8]>     z. B. pillow-13.0.1-1b5096c9
+```
+
+* Gleiche Bytes → gleicher Tag. Der Bau ist idempotent: liegt der Tag schon,
+  wird der Inhalt **geprüft** (Asset-`digest` gegen den gebauten Hash) und
+  nicht neu hochgeladen.
+* Andere Bytes → anderer Tag. Ein neuer Bau kann keinen alten entwerten.
+* Weicht der vorhandene Inhalt vom Tag ab, bricht der Bau **fail-closed** ab –
+  ein inhaltsadressierter Tag, der nicht zum Inhalt passt, ist ein Alarm und
+  kein Upload-Problem.
+
+Der Automations-Branch des Pin-PR trägt denselben Tag
+(`automation/pillow-<version>-<sha8>`), damit zwei verschiedene Bauten nicht
+auf demselben Branch landen und der zweite den ersten Pin-PR überschreibt.
+
+**Wirkung sofort.** Der heute gültige Tag `pillow-13.0.1` wird von diesem
+Workflow nicht mehr angefasst; jeder weitere Bau legt einen eigenen Tag an.
+Der aktuelle Pin (sha256 `1b5096c9…`) kann damit nicht mehr durch einen
+Nachbarbau entwertet werden.
+
+**Offen (bewusst):** Die Bytes, die am 27.12. unter `pillow-13.0.1`
+überschrieben wurden, sind weg – die Pins älterer Commits bleiben ungültig.
+Das ist nicht reparierbar und wird hier festgehalten, damit es nicht als
+Rätsel zurückkommt.
 
 **Abschlussvermerk:** Ursache gemessen (`libraqm.so.0`, dynamische Bindung des
 Patchwerk-Wheels, belegt über Gate- und Deploy-Annotationen), Blindstelle

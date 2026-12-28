@@ -110,33 +110,50 @@ jobs:
             exit 1
           fi
 
-      - name: Draft-Release + Wheel-Asset anlegen
+      - name: Release mit unveränderlichem Tag + Wheel-Asset anlegen
         id: release
         run: |
           set -euo pipefail
-          TAG="pillow-${{ steps.manifest.outputs.version }}"
+          VERSION="${{ steps.manifest.outputs.version }}"
+          SHA256="${{ steps.manifest.outputs.sha256 }}"
+          SHA8="$(printf '%s' "$SHA256" | cut -c1-8)"
+          # UNVERÄNDERLICH STATT ERSETZT (28.12.2026)
+          # ---------------------------------------
+          # Vorher hieß der Tag `pillow-<version>` und ein neuer Bau hat das
+          # vorhandene Asset per `--clobber` überschrieben. Damit waren ALLE
+          # älteren Pins entwertet: Der Hash im `requirements-ci.txt` eines
+          # früheren Commits zeigte auf Bytes, die es nicht mehr gab –
+          # nachgewiesen am Lauf 52160266644 (Commit 72dae33), der Pillow
+          # danach nicht mehr installieren konnte.
+          #
+          # Jetzt ist der Tag inhaltsadressiert: `pillow-<version>-<sha8>`.
+          # Gleiche Bytes → gleicher Tag (idempotent, kein zweiter Release).
+          # Andere Bytes → anderer Tag. Ein Pin bleibt damit für immer
+          # installierbar, und ein neuer Bau kann keinen alten entwerten.
+          TAG="pillow-${VERSION}-${SHA8}"
           WHEEL="dist/${{ steps.manifest.outputs.wheel }}"
           [ -f "$WHEEL" ] || { echo "::error::Wheel nicht gefunden: $WHEEL"; exit 1; }
-          # Idempotenz: liegt der Draft schon, kein zweiter Release.
+          ASSET_URL="https://github.com/${{ github.repository }}/releases/download/${TAG}/$(basename "$WHEEL")"
+
           if gh release view "$TAG" --json isDraft,name >/dev/null 2>&1; then
-            echo "Draft-Release $TAG existiert bereits – Asset wird ersetzt."
-            # `--clobber` (27.12.2026): Der Asset-Name ist bei jedem Bau
-            # derselbe (`pillow-13.0.1-cp312-cp312-linux_x86_64.whl`) – ohne
-            # clobber bricht der Upload mit „already exists" ab (Lauf
-            # 52165767312), und genau das war der letzte Schritt vor dem Pin.
-            # Der Pin wird im selben Lauf neu gesetzt (Schritt danach), die
-            # Lücke ist also der Upload selbst.
-            gh release upload "$TAG" "$WHEEL" --clobber
-            ASSET_URL="https://github.com/${{ github.repository }}/releases/download/${TAG}/$(basename "$WHEEL")"
+            # Der Tag sagt: dieser Inhalt liegt schon. Prüfen statt glauben.
+            VORHANDEN="$(gh api \
+              "repos/${{ github.repository }}/releases/tags/$TAG" \
+              --jq '.assets[0].digest // ""' 2>/dev/null || echo "")"
+            if [ -n "$VORHANDEN" ] && [ "$VORHANDEN" != "sha256:$SHA256" ]; then
+              echo "::error title=Pillow-Patchwerk::Tag $TAG trägt andere Bytes ($VORHANDEN statt sha256:$SHA256) – ein inhaltsadressierter Tag darf nicht abweichen. Bau abbrechen statt überschreiben."
+              exit 1
+            fi
+            echo "Release $TAG existiert bereits mit diesem Inhalt – nichts zu ersetzen."
           else
             gh release create "$TAG" \
               --draft \
-              --title "Pillow ${{ steps.manifest.outputs.version }} – ImageMath SIGFPE (Alert Nr. 89) geschlossen" \
-              --notes "Patchwerk-Build an Upstream-Basis 3c2bd45f61e9922da2f19195181c4e1ae404d25a, Version ${{ steps.manifest.outputs.version }}. Die ImageMath-SIGFPE (CVE-2026-137940, GHSA-rr9w-vmjp-9cg9) ist per Eichprobe bewiesen geschlossen. SHA256: ${{ steps.manifest.outputs.sha256 }}" \
+              --title "Pillow ${VERSION} – ImageMath SIGFPE (Alert Nr. 89) geschlossen" \
+              --notes "Patchwerk-Build an Upstream-Basis 3c2bd45f61e9922da2f19195181c4e1ae404d25a, Version ${VERSION}. Die ImageMath-SIGFPE (CVE-2026-137940, GHSA-rr9w-vmjp-9cg9) ist per Eichprobe bewiesen geschlossen. SHA256: ${SHA256}. Der Tag ist inhaltsadressiert (Version + erste acht Stellen des Hashes) und wird nie überschrieben – alte Pins bleiben installierbar." \
               "$WHEEL"
-            ASSET_URL="https://github.com/${{ github.repository }}/releases/download/${TAG}/$(basename "$WHEEL")"
           fi
           echo "asset_url=$ASSET_URL" >> "$GITHUB_OUTPUT"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
 
       - name: Pin + beide Schutz-Verträge setzen (hash-gepinnt, A2)
         run: |
@@ -156,7 +173,10 @@ jobs:
         run: |
           set -euo pipefail
           VERSION="${{ steps.manifest.outputs.version }}"
-          BRANCH="automation/pillow-patchwerk-${VERSION}"
+          # Auch der Branch trägt den Inhalt: Zwei verschiedene Bauten dürfen
+          # nicht auf demselben Branch landen (sonst überschreibt der zweite
+          # Pin-PR den ersten, statt ihn zu ergänzen).
+          BRANCH="automation/${{ steps.release.outputs.tag }}"
           # Idempotenz: offener PR für genau diese Version? Dann nichts tun.
           OFFENER="$(gh pr list --state open --base main --limit 30 \
             --json number,headRefName,url \
