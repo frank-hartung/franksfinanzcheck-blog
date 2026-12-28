@@ -774,7 +774,17 @@ GUARDS = [# ReDoS-Rückfallsperre (26.10.2026, Code-Scanning-Alert Nr. 87):
             # zeitige Abzeichnung verstreicht. Ohne Eintrag hier liefe ihr
             # Selbsttest in keinem Gate (C6) – und eine Wache, die niemand
             # verlangt, führt irgendwann niemand aus.
-            "ki_abzeichnung_wache.py"]
+            "ki_abzeichnung_wache.py",
+            # PR-Bestands-Wache (28.12.2026): Am 27.12. standen neun offene
+            # PRs, zwei davon seit Wochen ohne jede Messung – der Bestand
+            # alterte unbemerkt, weil niemand ihn maß. Diese Wache misst den
+            # offenen Bestand täglich (Workflow `pr-bestand-wache.yml`),
+            # schreibt `docs/PR-BESTAND.md` fort und meldet Konflikt/Rot/
+            # Stale – sie merged, schließt und kommentiert NIE (Agentur-
+            # Entscheidung 27.12.2026: Konsolidierung bleibt Mensch-/Agenten-
+            # sache mit Freigabe). Ihr Selbsttest (gefrorene Uhr) gehört ins
+            # vertragliche Minimum (C6), sonst altert die Wache selbst.
+            "pr_bestand_wache.py"]
 
 # Skripte, die mit der Pinterest-API sprechen, müssen ihren Token vom Broker
 # holen. Ausnahmen: der Broker selbst und die Krypto-/OAuth-Schicht darunter.
