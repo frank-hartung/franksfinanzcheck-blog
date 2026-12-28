@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T13:44:25Z",
-  "modus": "kandidaten",
-  "commit": "733a4667581f25dfefcb71bd308348b32a8975cc",
+  "generated_at": "2026-12-28T14:08:52Z",
+  "modus": "live",
+  "commit": "0bf33b6f1982664330e3b49b4ecae5a4ec6153d4",
   "kapazitaet": {
     "stichtag": "2026-12-28",
     "basis": "2026-12-28",
     "projiziert": false,
-    "artikel": 185,
-    "faellig": 21,
-    "ueberfaellig": 14,
+    "artikel": 186,
+    "faellig": 16,
+    "ueberfaellig": 9,
     "ueberfaellig_max_tage": 14,
     "naechste_frist": {
       "slug": "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
@@ -19,14 +19,14 @@
     "budget": 23,
     "laeufe_je_tag": 1.0,
     "kapazitaet_je_tag": 23.0,
-    "bedarf_je_tag": 4.456,
-    "bedarf_je_woche": 31.2,
-    "deckung_prozent": 516.2,
+    "bedarf_je_tag": 4.478,
+    "bedarf_je_woche": 31.3,
+    "deckung_prozent": 513.6,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 14,
+    "verletzungen_alt": 9,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -68,15 +68,6 @@
         "folgeprüfung": false
       },
       {
-        "slug": "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen",
-        "titel": "September-Roadtrip: Clevere Wege zum Mietwagen-Schnäppchen",
-        "frist": "2026-12-26",
-        "tag": "2026-12-28",
-        "tage_zu_spaet": 2,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
         "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
         "frist": "2026-12-14",
@@ -113,24 +104,6 @@
         "folgeprüfung": false
       },
       {
-        "slug": "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
-        "titel": "Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich",
-        "frist": "2026-12-27",
-        "tag": "2026-12-28",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest",
-        "titel": "Büroausstattung steuerlich clever absetzen: So geht's",
-        "frist": "2026-12-27",
-        "tag": "2026-12-28",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
         "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
         "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
         "frist": "2026-12-18",
@@ -138,27 +111,9 @@
         "tage_zu_spaet": 10,
         "vorher_faellig": true,
         "folgeprüfung": false
-      },
-      {
-        "slug": "2026-11-11-kreditkarte-ohne-jahresgebuehr-die-besten-kostenlosen-karten",
-        "titel": "Kreditkarte ohne Jahresgebühr: Kosten richtig vergleichen",
-        "frist": "2026-12-27",
-        "tag": "2026-12-28",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": true,
-        "folgeprüfung": false
-      },
-      {
-        "slug": "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
-        "titel": "Grundlast messen: Wie viel Strom verbraucht dein Haushalt",
-        "frist": "2026-12-27",
-        "tag": "2026-12-28",
-        "tage_zu_spaet": 1,
-        "vorher_faellig": true,
-        "folgeprüfung": false
       }
     ],
-    "offen_im_horizont": 185,
+    "offen_im_horizont": 186,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
@@ -171,13 +126,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 14
+      "rueckstand_verletzungen": 9
     },
     "sockel": 23,
     "empfohlenes_budget": 23,
     "empfehlung_erreicht": true,
     "hartes_limit": 30,
-    "spitze_geprueft": 54
+    "spitze_geprueft": 56
   },
   "ursachen": [
     {
@@ -198,6 +153,7 @@
         "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife",
         "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn",
         "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen",
+        "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen",
         "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen",
         "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich",
         "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum",
@@ -212,7 +168,8 @@
         "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet",
         "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden",
         "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
-        "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+        "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
+        "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest",
         "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
         "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
         "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung",
@@ -235,26 +192,10 @@
         "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom",
         "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten",
         "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
+        "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
         "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
       ],
-      "anzahl": 49
-    },
-    {
-      "check": "F1-faktenfrische",
-      "dimension": "faktenalter",
-      "wirkung": "blockiert",
-      "entscheidung": "auto",
-      "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
-      "artikel": [
-        "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen",
-        "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
-        "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest",
-        "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
-        "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
-        "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst",
-        "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo"
-      ],
-      "anzahl": 7
+      "anzahl": 52
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -270,31 +211,45 @@
         "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
       ],
       "anzahl": 5
+    },
+    {
+      "check": "F1-faktenfrische",
+      "dimension": "faktenalter",
+      "wirkung": "blockiert",
+      "entscheidung": "auto",
+      "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
+      "artikel": [
+        "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
+        "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
+        "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst"
+      ],
+      "anzahl": 3
     }
   ],
   "befundlage": {
-    "offen": 651,
-    "seiten": 117,
-    "live_befunde": 159,
-    "live_seiten": 49,
-    "ueberholt": 360,
+    "offen": 673,
+    "seiten": 121,
+    "live_befunde": 164,
+    "live_seiten": 52,
+    "ueberholt": 350,
     "ohne_fassung": 13,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 59,
     "frist_tage": 14,
-    "ueber_frist": 340,
+    "ueber_frist": 333,
     "je_slug": {
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
       "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 3,
       "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst": 11,
       "2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden": 1,
-      "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": 7,
+      "2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier": 6,
       "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub": 4,
       "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": 3,
-      "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 7,
+      "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen": 6,
       "2026-08-26-handytarif-vergleichen-2026-guenstige-tarife": 5,
       "2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn": 1,
       "2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen": 5,
+      "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen": 2,
       "2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen": 2,
       "2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich": 5,
       "2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum": 5,
@@ -309,7 +264,8 @@
       "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": 2,
       "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": 1,
       "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 7,
-      "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": 6,
+      "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss": 4,
+      "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest": 5,
       "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": 1,
       "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": 2,
       "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": 1,
@@ -325,13 +281,14 @@
       "2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege": 5,
       "2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar": 9,
       "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": 4,
-      "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 6,
+      "2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten": 5,
       "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck": 2,
       "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": 6,
       "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee": 2,
       "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom": 1,
       "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": 1,
       "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": 2,
+      "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": 3,
       "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": 2
     }
   },
@@ -645,7 +602,7 @@
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "3fb91ad1e24531f1b5d1 (luecke): Der für App-Anbieter relevante Regulierungsrahmen (Zulassungspflicht für Kontoinformationsdienste) wird erwähnt, aber nicht durch die BaFin-Quelle belegt.; 4afb8daed73677ee6224 (luecke): Angabe, dass 58 % der Nutzer ihr Haushaltsbuch digital führen, beruft sich angeblich auf Statista 2025, jedoch wird keine Quelle genannt.; 9eb9a90899cc8ca66020 (luecke): Sparpotenzia"
+          "detail": "3fb91ad1e24531f1b5d1 (luecke): Der für App-Anbieter relevante Regulierungsrahmen (Zulassungspflicht für Kontoinformationsdienste) wird erwähnt, aber nicht durch die BaFin-Quelle belegt.; 9eb9a90899cc8ca66020 (luecke): Sparpotenzial‑Beispiele (z. B. DSL‑Tarifwechsel von 44 € auf 24 €) enthalten konkrete Zahlen ohne Quellenangabe.; b4bd085bc84a6131b644 (luecke): Behauptung, dass 60 % der Haushalte i"
         }
       ]
     },
@@ -909,7 +866,7 @@
       "checks": []
     },
     "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen": {
-      "sha256": "ef527123fec40908154d4c26bc365e3be73c3390df01e43fd1900370cbbc5e2c",
+      "sha256": "e469a262971470fe6d4b4e1cf4e162c8b6703e3a8f6a61a2d726fa84d5f54c18",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -920,16 +877,16 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-26",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-03-28",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
-          "check": "F1-faktenfrische",
+          "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "92 Tage seit letzter Prüfung (Intervall 90 Tage, standard) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "532c106715d8b48988db (luecke): Keine Quelle für die Faustregel, dass eine Buchung 3‑4 Monate im Voraus die Hälfte des Schalterpreises spart; ce6cf97fbf75b663a7b7 (luecke): Keine Quelle für die behauptete Preisreduktion von 40‑50 % im September gegenüber August"
         }
       ]
     },
@@ -1465,32 +1422,7 @@
       ]
     },
     "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss": {
-      "sha256": "25011cdefee73d5ab3747de671c021878f246e7f43cb35d75d813b69665b16a1",
-      "urteil": "blockiert",
-      "risikoklasse": "standard",
-      "dimensionen": {
-        "technik": "bestanden",
-        "quellen": "bestanden",
-        "faktenalter": "blockiert",
-        "affiliate": "bestanden",
-        "redundanz": "bestanden",
-        "ymyl": "bestanden",
-        "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
-      },
-      "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "unverändert",
-      "checks": [
-        {
-          "check": "F1-faktenfrische",
-          "dimension": "faktenalter",
-          "wirkung": "blockiert",
-          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
-        }
-      ]
-    },
-    "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": {
-      "sha256": "59669da6fe081734261e97ab9dc2d9fdd5dee5139216060dc0d7eebb5d9b1453",
+      "sha256": "ef2ab1367cf9c066325bd327538a87231fb0d6b0ec4d5f632dc699a5548da5e8",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1503,19 +1435,37 @@
         "freigabe": "nicht erforderlich",
         "revision": "bestanden"
       },
-      "naechste_pruefung": "2027-01-02",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-02-11",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "0d3a66e46cf1582223b3 (luecke): Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden); 1b5e7d775f46dd8c289b (luecke): Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt; 58f03a64adaaf8125959 (praezision): Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich "
+          "detail": "0005291b262ac8a808cf (luecke): Kabel (Koax) – Preis im Monat ca. 25–50 €.; 074a3633b3918a84b7f8 (praezision): In der Stadt ermöglicht Vectoring bis zu 250 Mbps stabil.; 36e2ad0d3e81d496c0bc (praezision): Ein Film in Full‑HD braucht rund 10 Mbps, in 4K etwa 25 Mbps.; ad8aea33e6a8366f153a (luecke): Glasfaser – Preis im Monat ca. 30–60 €."
         }
       ]
     },
+    "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": {
+      "sha256": "59669da6fe081734261e97ab9dc2d9fdd5dee5139216060dc0d7eebb5d9b1453",
+      "urteil": "freigabe-reif",
+      "risikoklasse": "standard",
+      "dimensionen": {
+        "technik": "bestanden",
+        "quellen": "bestanden",
+        "faktenalter": "bestanden",
+        "affiliate": "bestanden",
+        "redundanz": "bestanden",
+        "ymyl": "bestanden",
+        "freigabe": "nicht erforderlich",
+        "revision": "bestanden"
+      },
+      "naechste_pruefung": "2027-01-02",
+      "siegel_drift": "unverändert",
+      "checks": []
+    },
     "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest": {
-      "sha256": "de173f37a57d1a7d116a62298c943f3cc6cd7fd4555a73714a92caadfd3198da",
+      "sha256": "2fa0049ddb693f17e2b2a95867e6d7b5306bf3f1531586f1f66216394d2428eb",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1526,16 +1476,16 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-02-11",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
-          "check": "F1-faktenfrische",
+          "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "2c3e53344be00d8a4db8 (luecke): Keine Quelle für die 800 €‑Grenze (netto) als GWG‑Schwelle angegeben; 437f7d2dc3cf276d97d9 (luecke): Fehlende Quelle für die 10 %‑Grenze bei gemischter privater/beruflicher Nutzung; 5eca58740b965fa41afd (luecke): Fehlende Quelle für die Abschreibungsdauer von Büromöbeln (13 Jahre); 6724b86c440104232596 (luecke): Keine Quelle für die ein‑jährige Nutzungsdauer von Comp"
         }
       ]
     },
@@ -2399,7 +2349,7 @@
       ]
     },
     "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": {
-      "sha256": "9093e3ccebb552162d3709efb7b20f659591df750678a61d19c5b9b90f61ea38",
+      "sha256": "eac22c11d44c37d5c47a742c6e035153f29cdf11c7746cd4dbf0f945b03f961d",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2410,16 +2360,16 @@
         "redundanz": "bestanden",
         "ymyl": "bestanden",
         "freigabe": "nicht erforderlich",
-        "revision": "blockiert"
+        "revision": "bestanden"
       },
-      "naechste_pruefung": "2026-12-27",
-      "siegel_drift": "unverändert",
+      "naechste_pruefung": "2027-02-11",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
-          "check": "F1-faktenfrische",
+          "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
-          "detail": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+          "detail": "037a2c049ee9a1c4185f (luecke): Keine Quelle für die Behauptung, dass digitale Zähler nach Eingabe einer kostenlosen PIN die aktuelle Leistung in Watt anzeigen.; c56b2870cfe21d2ebf12 (luecke): Keine Quelle für die Aussage, dass Messgeräte kostenlos bei Stadtwerken, Bibliotheken oder der Verbraucherzentrale ausgeliehen werden können.; d901918bc718dc8b8400 (praezision): Die Aussage, dass ein Blick au"
         }
       ]
     },
