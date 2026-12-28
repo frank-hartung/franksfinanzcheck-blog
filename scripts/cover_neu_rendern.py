@@ -183,16 +183,21 @@ def main(argv=None) -> int:
 
     # Portion begrenzen (--max): lieber mehrere Läufe als ein Abbruch.
     erledigt: list[str] = []
-    if args.max and (len(posts) + len(pillars)) > args.max:
+    alle_offen = list(posts) + list(pillars)   # Stand VOR der Portionierung
+    if args.max and len(alle_offen) > args.max:
         # Ratgeber zählen als Block (--pillars ist alles-oder-nichts).
         rest = args.max
         if pillars:
             rest = max(0, rest - len(pillars))
         posts = posts[:rest]
-        offen = [s for s in (queue_lesen() or []) if s not in posts]
-        print(f"Portion: {len(posts) + len(pillars)} von "
-              f"{len(offen) + len(posts)} Cover in diesem Lauf, "
-              f"{len(offen)} bleiben offen.")
+        # BEFUND (28.12.2026, Lauf 52200210597): Vorher wurde der Rest aus der
+        # Warteschlange berechnet – beim ersten Lauf ist sie leer, und der
+        # Rest ging verloren. Der nächste Lauf hätte wieder den ganzen Bestand
+        # gemessen (30 Minuten) statt fortzusetzen. Jetzt zählt die Messung.
+        gerendert = list(posts) + list(pillars)
+        offen = [s for s in alle_offen if s not in gerendert]
+        print(f"Portion: {len(gerendert)} von {len(alle_offen)} Cover in "
+              f"diesem Lauf, {len(offen)} bleiben offen.")
     else:
         offen = []
 
