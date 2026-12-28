@@ -15,61 +15,44 @@
 # belegt (Titel, Badge, Pille stimmen), die Pixelmessung ist es nicht.
 #
 # REGELN
-#   · Jeder Eintrag braucht `grund` (≥ 20 Zeichen, was gemessen wurde) und
-#     `pruefung` (Datum, an dem der Fall neu bewertet wird).
+#   · Jeder Eintrag braucht `grund` (≥ 20 Zeichen, was gemessen wurde),
+#     `geprueft_am` (Tag der Prüfung) und `pruefung` (Datum, an dem der Fall
+#     neu bewertet wird) – `scripts/tests/test_cover_render_ausnahmen.py`
+#     hält alle drei Felder fest.
 #   · Läuft `pruefung` ab, wird der Befund wieder hart.
 #   · Ein Eintrag ohne Grund oder Datum zählt nicht (fail-closed).
+#   · Eine Ausnahme sperrt AUCH das Rendern: `scripts/cover_neu_rendern.py`
+#     nimmt geschützte Cover aus Warteschlange und `--nur` heraus. Bis zum
+#     28.12.2026 tat sie das nicht – sie stilllegte nur die Wache, und ein
+#     Lauf der Warteschlange rendierte die vier ausgenommenen Bilder neu.
 #   · Die Liste ist keine Sammelstelle für „Cover sieht anders aus als früher".
 # Hinweis zur Bereinigung: Die Ursache der früheren Abweichung bei
 # `2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich` lag nicht
 # am CI-Renderer, sondern daran, dass `keyword_optimizer.py --fix` wegen des
-# veralteten Haupt-Keywords „DSL Hacks“ den Titel nach `check_covers.py --fix`
+# veralteten Haupt-Keywords „DSL Hacks" den Titel nach `check_covers.py --fix`
 # zurücküberschrieben hatte. Nachdem Titel, Description, Keywords und Cover
 # synchronisiert sind, reproduziert das Cover pixelgenau ohne Ausnahme.
 stand: "2026-12-28"
-# WARUM DIESE VIER (28.12.2026, Folge des Renderwechsels)
-# ----------------------------------------
-# Beim Wechsel des Pillow-Pins (13.0.0 → Patchwerk 13.0.1) hat der Renderer
-# eine andere FreeType mitgebracht; 180 Cover wurden daraufhin neu gerendert
-# (`cover_neu_rendern.py`, Warteschlange `data/cover_render_queue.json`).
-# Diese vier blieben übrig – nicht aus Trägheit, sondern weil `generate_covers`
-# sie zu Recht **verweigert**: Es sind deklarierte KI-Originale
-# (`cover.ai_generated: true`, `protected_paths()` in `ki_cover_provenienz.py`).
-# Ein Renderer darf ein KI-Erzeugnis nicht überschreiben; damit ist die
-# Pixelmessung für sie nicht führbar, und der Fall gehört benannt statt
-# weggeheilt.
-#
-# Die Beiträge stehen auf `draft: true` / `reserve: true`. Bei der
-# Veröffentlichung wird das Cover neu bewertet – entweder neu gerendert oder
-# mit neuer Begründung verlängert. Läuft `pruefung` ab, ist der Befund wieder
-# hart (fail-closed).
-ausnahmen:
-  - slug: "2026-12-26-waeschetrockner-kosten-im-vergleich"
-    grund: >-
-      KI-Original (cover.ai_generated=true): `generate_covers` überschreibt
-      deklarierte KI-Erzeugnisse nicht, deshalb kann die Pixelmessung dieses
-      Cover nicht bestätigen. Beitrag ist Entwurf/Reserve; Neubewertung zur
-      Veröffentlichung (neu rendern oder erneut befristen).
-    pruefung: "2027-03-31"
-  - slug: "2026-12-26-wasserkosten-senken-die-groessten-lecks-im-alltag-finden"
-    grund: >-
-      KI-Original (cover.ai_generated=true): `generate_covers` überschreibt
-      deklarierte KI-Erzeugnisse nicht, deshalb kann die Pixelmessung dieses
-      Cover nicht bestätigen. Beitrag ist Entwurf/Reserve; Neubewertung zur
-      Veröffentlichung (neu rendern oder erneut befristen).
-    pruefung: "2027-03-31"
-  - slug: "2026-12-26-wlan-repeater-vs-powerline"
-    grund: >-
-      KI-Original (cover.ai_generated=true): `generate_covers` überschreibt
-      deklarierte KI-Erzeugnisse nicht, deshalb kann die Pixelmessung dieses
-      Cover nicht bestätigen. Beitrag ist Entwurf/Reserve; Neubewertung zur
-      Veröffentlichung (neu rendern oder erneut befristen).
-    pruefung: "2027-03-31"
-  - slug: "2026-12-26-wlan-verbessern-verstaerker-oder-mesh-was-passt"
-    grund: >-
-      KI-Original (cover.ai_generated=true): `generate_covers` überschreibt
-      deklarierte KI-Erzeugnisse nicht, deshalb kann die Pixelmessung dieses
-      Cover nicht bestätigen. Beitrag ist Entwurf/Reserve; Neubewertung zur
-      Veröffentlichung (neu rendern oder erneut befristen).
-    pruefung: "2027-03-31"
 
+# LEER SEIT 28.12.2026 – und zwar mit Beleg, nicht aus Vergesslichkeit
+# --------------------------------------------------------------------
+# Am 27.12. standen hier vier Cover (Wäschetrockner, Wasserkosten,
+# WLAN-Repeater, WLAN-Mesh) als „KI-Original". Diese Begründung war falsch
+# gelesen: `ai_generated: true` steht in diesen Beiträgen auf SEITEN-Ebene
+# (Content-Engine), nicht unter `cover:`. Gemessen mit
+# `ki_cover_provenienz.protected_paths()`: null geschützte Cover. Die Bilder
+# waren und sind Renderer-Ergebnisse (`cover.ki_pruefung.verfahren:
+# "generate_covers.py (Pillow, deterministisch)"`) – nur eben aus dem alten
+# Pin 13.0.0.
+#
+# Der Lauf 52263669051 (Commit f98674f) hat die vier mit dem gepinnten
+# Renderer 13.0.1 neu gerendert; Bilddatei, Beleg (`sha256`) und Manifest
+# stimmen zusammen, die Wache ist grün. Damit ist der Fall erledigt und keine
+# Ausnahme mehr nötig. Beweisbar ist das jederzeit erneut über
+# `python3 scripts/ki_cover_herkunft.py --pruefen`.
+#
+# Die Lehre aus dem Vorgang bleibt in der Datei stehen: Eine Ausnahme muss an
+# der SCHREIBSTELLE greifen, nicht nur an der Wache. Sonst heilt der nächste
+# Lauf den Befund weg, indem er das Bild ersetzt – und der Beleg, der danach
+# geschrieben wird, ist ehrlich zu einem Bild, das niemand mehr wollte.
+ausnahmen: []

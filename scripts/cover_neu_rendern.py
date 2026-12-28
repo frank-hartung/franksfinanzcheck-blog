@@ -32,6 +32,23 @@ Aufruf:
     python3 scripts/cover_neu_rendern.py --trocken
     python3 scripts/cover_neu_rendern.py --ja
     python3 scripts/cover_neu_rendern.py --ja --nur strom-sparen,versicherungen
+
+WAS DER SCHUTZ BEDEUTET (Befund 28.12.2026)
+-------------------------------------------
+Der Schutz eines Covers lag bis hierher NUR in `generate_covers.py`
+(`protected_paths()`). Dieses Werkzeug dagegen glaubte der Warteschlange:
+Stand ein Slug in `data/cover_render_queue.json` oder in `--nur`, wurde er
+gerendert – auch dann, wenn er als KI-Cover deklariert oder als befristete
+Ausnahme in `data/cover_render_ausnahmen.yaml` benannt war. Genau das ist
+passiert: die vier ausgenommenen Cover wurden von einem Lauf der
+Warteschlange neu gerendert, weil die Ausnahme nur die **Wache** stilllegte,
+nicht die **Schreibstelle**. Eine Ausnahme, die das Bild überschreibt, löscht
+den Fall, statt ihn zu tragen.
+
+Deshalb gilt hier: Der Schutz wird VOR dem Rendern geprüft und ist
+fail-closed. Ein geschützter Slug wird nie geschrieben – er wird gemeldet und
+aus der Warteschlange genommen. Wer ihn ausdrücklich mit `--nur` anfordert,
+bekommt eine Ablehnung (Exit 2), keinen stillen Teilerfolg.
 """
 
 from __future__ import annotations
@@ -58,6 +75,53 @@ PILLAR_SLUGS = ("strom-sparen", "internet-dsl", "versicherungen",
 # Cover lebt in einer Datei im Repo – der nächste Lauf setzt fort, statt neu
 # zu messen.
 QUEUE_REL = "data/cover_render_queue.json"
+
+
+def _geschuetzte_cover(root: Path = ROOT) -> dict[str, str]:
+    """Slugs, deren Cover dieses Werkzeug nicht schreiben darf – Grund je Slug.
+
+    ZWEI QUELLEN, EIN VERBOT (28.12.2026)
+    · `ki_cover_provenienz.protected_paths()` – deklarierte KI-Cover
+      (`cover.ai_generated` / `ai_disclosure.cover_ai`). `generate_covers`
+      verweigert sie ohnehin; hier steht es, damit die Warteschlange sie
+      nicht immer wieder anfordert.
+    · `ki_cover_herkunft.render_ausnahmen()` – befristete Ausnahmen der
+      Reproduktionsmessung. Eine Ausnahme sagt: „dieses Bild ist so gewollt,
+      die Messung kann es nicht bestätigen". Wer es trotzdem rendert, löscht
+      den Fall, statt ihn zu tragen.
+
+    FAIL-CLOSED: Lässt sich eine der beiden Quellen nicht lesen, wird gar
+    nicht gerendert. Wer den Schutz nicht kennt, schreibt nicht.
+    """
+    sys.path.insert(0, str(SKRIPTE))
+    gruende: dict[str, str] = {}
+    try:
+        import ki_cover_provenienz as kp  # noqa: PLC0415 – Pfadaufbau davor
+        for pfad in kp.protected_paths(root):
+            gruende.setdefault(
+                Path(pfad).stem,
+                "deklariertes KI-Cover (cover.ai_generated / ai_disclosure.cover_ai)")
+    except Exception as exc:  # noqa: BLE001 – Werkzeugdefekt, kein Inhalt
+        raise RuntimeError(
+            f"Schutzliste nicht lesbar ({exc.__class__.__name__}: {exc})") from exc
+    try:
+        import ki_cover_herkunft as kh  # noqa: PLC0415
+        for slug, eintrag in kh.render_ausnahmen(root).items():
+            grund = " ".join(str(eintrag.get("grund") or "").split())
+            gruende.setdefault(
+                slug,
+                f"befristete Ausnahme bis {eintrag.get('pruefung')}: {grund}")
+    except Exception as exc:  # noqa: BLE001
+        raise RuntimeError(
+            f"Ausnahmeliste nicht lesbar ({exc.__class__.__name__}: {exc})") from exc
+    return gruende
+
+
+def ohne_geschuetzte(slugs: list[str], schutz: dict[str, str]) -> tuple[list[str], list[str]]:
+    """Slugs in (rendern, nicht rendern) teilen – eine Stelle, keine Streuung."""
+    erlaubt = [s for s in slugs if s not in schutz]
+    gesperrt = [s for s in slugs if s in schutz]
+    return erlaubt, gesperrt
 
 
 def queue_lesen() -> list[str] | None:
@@ -147,6 +211,27 @@ def main(argv=None) -> int:
 
     nur = [s for s in (args.nur or "").split(",") if s.strip()]
 
+    # SCHUTZ VOR WARTESCHLANGE (28.12.2026): Ein Slug in `--nur` oder in der
+    # Warteschlange ist ein Wunsch, keine Erlaubnis. Geschützte Cover werden
+    # nie geschrieben – sonst löscht ein Renderlauf genau den Fall, den die
+    # Ausnahme tragen sollte (die Wache war danach grün, der Beleg auch; nur
+    # das Bild war weg).
+    try:
+        schutz = _geschuetzte_cover()
+    except Exception as exc:  # noqa: BLE001 – Werkzeugdefekt, kein Inhalt
+        print(f"::error title=Cover-Neu-Rendern::Schutz nicht prüfbar: {exc}",
+              file=sys.stderr)
+        return 2
+    _erlaubt, gesperrt_explizit = ohne_geschuetzte(nur, schutz)
+    if gesperrt_explizit:
+        for slug in gesperrt_explizit:
+            print(f"::error title=Cover-Neu-Rendern::'{slug}' ist geschützt – "
+                  f"{schutz[slug]}", file=sys.stderr)
+        print("Abgelehnt: Ein ausdrücklich angefordertes Cover ist geschützt. "
+              "Es wird nichts gerendert; ein geschütztes Bild zu überschreiben "
+              "wäre ein Belegbruch, kein Fortschritt.", file=sys.stderr)
+        return 2
+
     # Warteschlange hat Vorrang vor einer neuen Messung: Sie ist das
     # Gedächtnis eines Laufs, der ins Zeitlimit lief.
     offen_queue = None if nur else queue_lesen()
@@ -162,8 +247,26 @@ def main(argv=None) -> int:
               f"{exc.__class__.__name__}: {exc}", file=sys.stderr)
         return 2
 
+    # Warteschlange und Messung können Geschütztes nennen (die Messung nennt
+    # es nur noch, wenn der Beleg fehlt). Gesperrt bleibt gesperrt.
+    posts, gesperrt_posts = ohne_geschuetzte(posts, schutz)
+    pillars, gesperrt_pillars = ohne_geschuetzte(pillars, schutz)
+    gesperrt = gesperrt_posts + gesperrt_pillars
+    for slug in gesperrt:
+        print(f"::warning title=Cover-Neu-Rendern (geschützt)::{slug} wird nicht "
+              f"gerendert – {schutz[slug]}")
+    if gesperrt and offen_queue is not None:
+        # Aus der Warteschlange nehmen: Ein Lauf, der sie stehen lässt,
+        # fordert sie beim nächsten Mal wieder an.
+        rest = [s for s in offen_queue if s not in schutz]
+        queue_schreiben(offen=rest, erledigt=[])
+        print(f"Warteschlange bereinigt: {len(gesperrt)} geschützte Cover "
+              f"entfernt, {len(rest)} bleiben offen.")
+
     if not posts and not pillars:
-        print("✅ Cover-Neu-Rendern: keine Abweichung – nichts zu tun.")
+        print("✅ Cover-Neu-Rendern: keine Abweichung – nichts zu tun."
+              + (f" ({len(gesperrt)} geschützte Cover übersprungen.)"
+                 if gesperrt else ""))
         return 0
 
     print(f"Befund: {alle_befunde} Befund(e), davon {len(posts) + len(pillars)} "
