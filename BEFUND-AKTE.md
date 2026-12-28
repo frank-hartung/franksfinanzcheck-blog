@@ -341,7 +341,7 @@ Datei: `content/posts/2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-strom
 |---|---|---|---|---|---|
 | `9d67a5e6bd11212c7c1e` | praezision | 48 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Aussage, dass bestimmte Gerätegruppen (TV‑Ecke, Homeoffice, alte Audio‑Technik) zuerst zu senken „lohnt“, wird ohne messbare Daten oder Vergleichskriterien gemacht. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 | `a7f69a854430d62a4a3e` | luecke | 48 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Empfehlung, dass ein günstigerer Arbeitspreis der zweite wichtigste Hebel sei, fehlt jede Quelle oder regulatorische Einordnung. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `e6e6a44d490c2049d063` | luecke | 1 T | Text unverändert seit dem Befund | Keine Angabe zum regulatorischen Rahmen für Stromversorgung und Grundversorgung | – |
+| `e6e6a44d490c2049d063` | luecke | 0 T | Text unverändert seit dem Befund | Keine Angabe zum regulatorischen Rahmen für Stromversorgung und Grundversorgung | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9d67a5e6bd11212c7c1e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1032,8 +1032,8 @@ Seite: `2026-10-08-energie-update-was-sich-jetzt-fuer-dich-aendert`
 | `33917254a91a1c551389` | praezision | 48 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Aussage, dass variable Tarife mit Preisgarantie oder Deckel im Vergleich „selten ganz oben“ stehen, ist ein untermauertes Superlativ ohne Messgröße. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 | `82badcfa80493134c12a` | luecke | 48 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Aussage, dass variable Tarife das Marktpreisrisiko vollständig auf den Kunden übertragen, wird ohne Quellenangabe gemacht. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 | `b44fd9621fb708f45c90` | luecke | 48 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Behauptung, dass sich die Energiemärkte 2026 wieder stärker bewegen, wird ohne aktuelle Marktdaten belegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `0e96d6a16db7beae63d1` | luecke | 1 T | Text unverändert seit dem Befund | Behauptung über steigende Preis‑Volatilität fehlt jede Datenbasis. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `5e24f99102944695f5ca` | praezision | 1 T | Text unverändert seit dem Befund | Allgemeine Aussage, dass Anbieter bei Festpreisen das Risiko übernehmen und einen Aufschlag kalkulieren, ist unbelegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `0e96d6a16db7beae63d1` | luecke | 0 T | Text unverändert seit dem Befund | Behauptung über steigende Preis‑Volatilität fehlt jede Datenbasis. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `5e24f99102944695f5ca` | praezision | 0 T | Text unverändert seit dem Befund | Allgemeine Aussage, dass Anbieter bei Festpreisen das Risiko übernehmen und einen Aufschlag kalkulieren, ist unbelegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1d448c9cdc2618ef9bdf --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1056,11 +1056,11 @@ Seite: `2026-11-09-handytarife-vergleichen-so-findest-du-den-guenstigsten-tarif`
 | `56c5b1f92a70c6ebeb0b` | praezision | 48 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Aussage, dass CHECK24 alle aktuellen Angebote liefert, ist ein Vollständigkeitsversprechen ohne Messgröße. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 | `c6d20c93f94cee2ae5ae` | praezision | 48 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Regel „Datenvolumen halbieren, das du wirklich brauchst“ wird als allgemeine Faustregel präsentiert, ohne Messdaten oder Quelle. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 | `f6a30c4191c47f5cdf0a` | luecke | 48 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Faustregel, dass zusätzliche Gebühren mindestens 5 % der Grundgebühr betragen müssen, wird nicht belegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `5286818e4c66ad5c1c0b` | luecke | 1 T | Text unverändert seit dem Befund | Nach sechs Monaten steigt der Preis meistens stark an. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `686481055dbfc4900965` | luecke | 1 T | Text unverändert seit dem Befund | Ein Rabatt von 50 % gilt oft nur für drei Monate. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `96d2938f45dced8d97d6` | luecke | 1 T | Text unverändert seit dem Befund | Der Preis für dein Handy steigt jedes Jahr ein bisschen an. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `aee4e23061d025870fa8` | praezision | 1 T | Text unverändert seit dem Befund | In Städten ist das Netz meistens sehr gut, auf dem Land gibt es oft noch Lücken. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `d3b46a1cc266b648f9ac` | luecke | 1 T | Text unverändert seit dem Befund | Die Rufnummernportierung kostet seit einiger Zeit keine Gebühr mehr. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `5286818e4c66ad5c1c0b` | luecke | 0 T | Text unverändert seit dem Befund | Nach sechs Monaten steigt der Preis meistens stark an. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `686481055dbfc4900965` | luecke | 0 T | Text unverändert seit dem Befund | Ein Rabatt von 50 % gilt oft nur für drei Monate. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `96d2938f45dced8d97d6` | luecke | 0 T | Text unverändert seit dem Befund | Der Preis für dein Handy steigt jedes Jahr ein bisschen an. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `aee4e23061d025870fa8` | praezision | 0 T | Text unverändert seit dem Befund | In Städten ist das Netz meistens sehr gut, auf dem Land gibt es oft noch Lücken. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `d3b46a1cc266b648f9ac` | luecke | 0 T | Text unverändert seit dem Befund | Die Rufnummernportierung kostet seit einiger Zeit keine Gebühr mehr. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3efe31a371440636f465 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1104,7 +1104,7 @@ Seite: `frugalismus`
 | `760cdea8544be9d1c7c0` | luecke | 47 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die im 'Zins-Marktradar Q4 2026' genannten Benchmark-Daten für Tagesgeld (3,10–3,45 %) und Dispozinsen (11,5–13,8 %) werden der Bundesbank und BaFin zugeschrieben, sind jedoch in den Recherche-Fundstellen nicht belegt. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
 | `cacd65ac080f79a719ae` | praezision | 47 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Ratgeber thematisiert Fixkosten-Senkungen allgemein, lässt aber die laut Destatis signifikante Preissteigerung bei Energie (+12,2 %) unerwähnt, die den Spielraum für die angestrebte 50-Prozent-Quote prägt. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
 | `d2bfec8aa9b7a0807f0e` | luecke | 47 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die 50–30–20-Budgetformel wird als Destatis-Standardmodell ausgewiesen; die angegebene Quelle des Statistischen Bundesamtes enthält jedoch nur Daten zum Verbraucherpreisindex, keine Budget-Verteilungsschlüssel. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `a8a1327b746590a865ec` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die Aussage, dass ein Dispozins von 12,5 % jede Rendite vernichtet. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `a8a1327b746590a865ec` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Aussage, dass ein Dispozins von 12,5 % jede Rendite vernichtet. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 760cdea8544be9d1c7c0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1429,7 +1429,7 @@ Seite: `2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen`
 | `7660b3a88bd86f17ff82` | luecke | 3 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Angabe zu Neukunden‑Angeboten (zeitlich begrenzt, sehr hohe Zinsen) ist unbelegt. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 | `8a2bb5c26b05391d42ac` | luecke | 3 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die genannte Faustregel von drei bis sechs Netto‑Monatsgehältern als Notgroschen‑Höhe angegeben. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 | `ba39aa4b49607fc9bec3` | luecke | 3 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft attraktive Zinsen liefert, fehlt jede Datenbasis. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `87bcf99dfc90fe1278ea` | praezision | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft attraktive Zinsen liefert, ist nicht quantifiziert und unbelegt. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
+| `87bcf99dfc90fe1278ea` | praezision | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft attraktive Zinsen liefert, ist nicht quantifiziert und unbelegt. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3c35128816b9d6f7bde2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1839,10 +1839,10 @@ Seite: `2026-12-18-finanzielle-freiheit`
 | `71a7df93797337f96647` | praezision | 5 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Superlative Behauptung, dass ein Tagesgeldkonto der beste Ort ist, ohne Messgrundlage. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
 | `5a122882f5ccfc4178c7` | luecke | 3 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 | `8856161b7cfa1ccdc727` | luecke | 3 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel. | [Quelle](https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410) |
-| `93ecd0a27d7e8cadc9b5` | luecke | 1 T | Text unverändert seit dem Befund | Prognose zu attraktiven Bankkonditionen 2026 ohne belegbare Daten oder Quelle. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `ab06019ba53318f07405` | praezision | 1 T | Text unverändert seit dem Befund | Behauptung, dass Automatisierung ein wichtiger Hebel für langfristigen Erfolg ist, ohne Mechanismus oder Grenzen zu nennen. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `b0d19be31d5cc34b0dc4` | luecke | 1 T | Text unverändert seit dem Befund | Prozentangabe von zehn % Sparquote fehlt jede Quelle oder Modellkennzeichnung. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `fb097ff30d88f025804a` | praezision | 1 T | Text unverändert seit dem Befund | Superlativ „bester Ort“ für Tagesgeldkonto ohne messbare Daten oder Vergleichsgrundlage. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `93ecd0a27d7e8cadc9b5` | luecke | 0 T | Text unverändert seit dem Befund | Prognose zu attraktiven Bankkonditionen 2026 ohne belegbare Daten oder Quelle. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `ab06019ba53318f07405` | praezision | 0 T | Text unverändert seit dem Befund | Behauptung, dass Automatisierung ein wichtiger Hebel für langfristigen Erfolg ist, ohne Mechanismus oder Grenzen zu nennen. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `b0d19be31d5cc34b0dc4` | luecke | 0 T | Text unverändert seit dem Befund | Prozentangabe von zehn % Sparquote fehlt jede Quelle oder Modellkennzeichnung. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `fb097ff30d88f025804a` | praezision | 0 T | Text unverändert seit dem Befund | Superlativ „bester Ort“ für Tagesgeldkonto ohne messbare Daten oder Vergleichsgrundlage. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cbd93fd6504f85007c4d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2420,11 +2420,11 @@ Seite: `2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub`
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
 | `e2803b338e7fe105f250` | praezision | 4 T | Text unverändert seit dem Befund | Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `06d0ac273f32c241021d` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die behauptete Einsparung von 300 € jährlich durch Vertrags‑Check angegeben. | – |
-| `71339af352c2f5abbffc` | praezision | 1 T | Text unverändert seit dem Befund | Behauptung, dass ein separates Urlaubskonto das Ausgeben verhindert, ohne Evidenz angegeben. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `a9689328f32c28f29856` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die angenommene Cashback‑Ersparnis von 120 € pro Jahr angegeben. | – |
-| `c4c73dc7d243a721abe9` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die angenommene monatliche Ersparnis von 120 € durch No‑Spend‑Tage angegeben. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `f7cb9c9eeacd16696172` | praezision | 1 T | Text unverändert seit dem Befund | Leistungsversprechen ohne Mechanismus: „Ein Wechsel dauert heute oft nur wenige Minuten …“ | – |
+| `06d0ac273f32c241021d` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die behauptete Einsparung von 300 € jährlich durch Vertrags‑Check angegeben. | – |
+| `71339af352c2f5abbffc` | praezision | 0 T | Text unverändert seit dem Befund | Behauptung, dass ein separates Urlaubskonto das Ausgeben verhindert, ohne Evidenz angegeben. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `a9689328f32c28f29856` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die angenommene Cashback‑Ersparnis von 120 € pro Jahr angegeben. | – |
+| `c4c73dc7d243a721abe9` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die angenommene monatliche Ersparnis von 120 € durch No‑Spend‑Tage angegeben. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `f7cb9c9eeacd16696172` | praezision | 0 T | Text unverändert seit dem Befund | Leistungsversprechen ohne Mechanismus: „Ein Wechsel dauert heute oft nur wenige Minuten …“ | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e2803b338e7fe105f250 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2459,11 +2459,11 @@ Seite: `2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `09e59b44da8028c32eb4` | luecke | 1 T | Text unverändert seit dem Befund | Die Heizung ist im Winter der größte Strom‑ und Gasverbraucher. | – |
-| `321b656b99fcd0854f29` | luecke | 1 T | Text unverändert seit dem Befund | bei einem durchschnittlichen Strompreis von etwa 30 Cent pro kWh (allgemeine Faustregel für Haushaltsstrom) | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `867a55eb5a8b1448dd84` | luecke | 1 T | Text unverändert seit dem Befund | Die Kosten für eine smarte Steckdose liegen meist im niedrigen zweistelligen Euro‑Bereich. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `da006e50a0e52c8f7659` | praezision | 1 T | Text unverändert seit dem Befund | Durch einen Bewegungsmelder reduziert sich der Verbrauch auf das notwendige Minimum. | – |
-| `e7399e8f2ec7fe822c9e` | luecke | 1 T | Text unverändert seit dem Befund | Ein Energiemonitor, der zwischen Zähler und Hausanschluss geschaltet wird, liefert Echtzeit‑Daten. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `09e59b44da8028c32eb4` | luecke | 0 T | Text unverändert seit dem Befund | Die Heizung ist im Winter der größte Strom‑ und Gasverbraucher. | – |
+| `321b656b99fcd0854f29` | luecke | 0 T | Text unverändert seit dem Befund | bei einem durchschnittlichen Strompreis von etwa 30 Cent pro kWh (allgemeine Faustregel für Haushaltsstrom) | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `867a55eb5a8b1448dd84` | luecke | 0 T | Text unverändert seit dem Befund | Die Kosten für eine smarte Steckdose liegen meist im niedrigen zweistelligen Euro‑Bereich. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `da006e50a0e52c8f7659` | praezision | 0 T | Text unverändert seit dem Befund | Durch einen Bewegungsmelder reduziert sich der Verbrauch auf das notwendige Minimum. | – |
+| `e7399e8f2ec7fe822c9e` | luecke | 0 T | Text unverändert seit dem Befund | Ein Energiemonitor, der zwischen Zähler und Hausanschluss geschaltet wird, liefert Echtzeit‑Daten. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 09e59b44da8028c32eb4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"

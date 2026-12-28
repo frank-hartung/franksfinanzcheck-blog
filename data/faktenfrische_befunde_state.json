@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-28T01:44:07Z",
+  "erzeugt": "2026-12-28T07:01:05Z",
   "stichtag": "2026-12-28",
   "offen": 640,
   "seiten": 115,
@@ -3974,7 +3974,7 @@
       "typ": "praezision",
       "text": "Behauptung, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft attraktive Zinsen liefert, ist nicht quantifiziert und unbelegt.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6933,7 +6933,7 @@
       "typ": "luecke",
       "text": "Keine Angabe zum regulatorischen Rahmen für Stromversorgung und Grundversorgung",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6944,7 +6944,7 @@
       "typ": "luecke",
       "text": "Behauptung über steigende Preis‑Volatilität fehlt jede Datenbasis.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6955,7 +6955,7 @@
       "typ": "praezision",
       "text": "Allgemeine Aussage, dass Anbieter bei Festpreisen das Risiko übernehmen und einen Aufschlag kalkulieren, ist unbelegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6966,7 +6966,7 @@
       "typ": "luecke",
       "text": "Nach sechs Monaten steigt der Preis meistens stark an.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6977,7 +6977,7 @@
       "typ": "luecke",
       "text": "Ein Rabatt von 50 % gilt oft nur für drei Monate.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6988,7 +6988,7 @@
       "typ": "luecke",
       "text": "Der Preis für dein Handy steigt jedes Jahr ein bisschen an.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -6999,7 +6999,7 @@
       "typ": "praezision",
       "text": "In Städten ist das Netz meistens sehr gut, auf dem Land gibt es oft noch Lücken.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7010,7 +7010,7 @@
       "typ": "luecke",
       "text": "Die Rufnummernportierung kostet seit einiger Zeit keine Gebühr mehr.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7021,7 +7021,7 @@
       "typ": "luecke",
       "text": "Prognose zu attraktiven Bankkonditionen 2026 ohne belegbare Daten oder Quelle.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7032,7 +7032,7 @@
       "typ": "praezision",
       "text": "Behauptung, dass Automatisierung ein wichtiger Hebel für langfristigen Erfolg ist, ohne Mechanismus oder Grenzen zu nennen.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7043,7 +7043,7 @@
       "typ": "luecke",
       "text": "Prozentangabe von zehn % Sparquote fehlt jede Quelle oder Modellkennzeichnung.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7054,7 +7054,7 @@
       "typ": "praezision",
       "text": "Superlativ „bester Ort“ für Tagesgeldkonto ohne messbare Daten oder Vergleichsgrundlage.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7065,7 +7065,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die behauptete Einsparung von 300 € jährlich durch Vertrags‑Check angegeben.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7076,7 +7076,7 @@
       "typ": "praezision",
       "text": "Behauptung, dass ein separates Urlaubskonto das Ausgeben verhindert, ohne Evidenz angegeben.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7087,7 +7087,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die angenommene Cashback‑Ersparnis von 120 € pro Jahr angegeben.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7098,7 +7098,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die angenommene monatliche Ersparnis von 120 € durch No‑Spend‑Tage angegeben.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7109,7 +7109,7 @@
       "typ": "praezision",
       "text": "Leistungsversprechen ohne Mechanismus: „Ein Wechsel dauert heute oft nur wenige Minuten …“",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7120,7 +7120,7 @@
       "typ": "luecke",
       "text": "Die Heizung ist im Winter der größte Strom‑ und Gasverbraucher.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7131,7 +7131,7 @@
       "typ": "luecke",
       "text": "bei einem durchschnittlichen Strompreis von etwa 30 Cent pro kWh (allgemeine Faustregel für Haushaltsstrom)",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7142,7 +7142,7 @@
       "typ": "luecke",
       "text": "Die Kosten für eine smarte Steckdose liegen meist im niedrigen zweistelligen Euro‑Bereich.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7153,7 +7153,7 @@
       "typ": "praezision",
       "text": "Durch einen Bewegungsmelder reduziert sich der Verbrauch auf das notwendige Minimum.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7164,7 +7164,7 @@
       "typ": "luecke",
       "text": "Ein Energiemonitor, der zwischen Zähler und Hausanschluss geschaltet wird, liefert Echtzeit‑Daten.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7175,7 +7175,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die Aussage, dass ein Dispozins von 12,5 % jede Rendite vernichtet.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
