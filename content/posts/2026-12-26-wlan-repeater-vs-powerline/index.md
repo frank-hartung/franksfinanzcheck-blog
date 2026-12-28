@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 2f3b3b5ae513cdb17939f1b8418d68eaf1b1cbed5b440e5d79dc2b1339edf13f
+    sha256: 1d793ecee3b098bc40f60acb5af80451d8c59c04d0b6f3eb294afc29bf153927
     geprueft_am: 2026-12-28
 faktenfrische_aliases:
   - "2026-12-25-wlan-repeater-vs-powerline"
