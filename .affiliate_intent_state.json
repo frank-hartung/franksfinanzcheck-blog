@@ -1,13 +1,11 @@
 {
- "generated_at": "2026-12-26 10:46:05 UTC",
+ "generated_at": "2026-12-28 12:43:45 UTC",
  "exit_code": 0,
  "modus": "FIX",
- "checked_articles": 184,
- "checked_links": 424,
- "healed_count": 1,
- "healed": [
-  "2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom: IW1 L102: /go/allgemein/ → /go/gas/ · Anker „Jetzt Strom‑ & Gaspreise vergleichen“ → „Jetzt Strom‑ & Gaspreise vergleichen“"
- ],
+ "checked_articles": 186,
+ "checked_links": 429,
+ "healed_count": 0,
+ "healed": [],
  "findings": [
   {
    "code": "IW2",
@@ -34,7 +32,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 41,
+   "line": 21,
    "route": "strom",
    "slot": "top",
    "owner": "human",
@@ -45,7 +43,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 216,
+   "line": 196,
    "route": "strom",
    "slot": "end",
    "owner": "human",
@@ -385,17 +383,6 @@
   },
   {
    "code": "IW2",
-   "slug": "2026-12-25-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
-   "line": 18,
-   "route": "reisen",
-   "slot": "top",
-   "owner": "human",
-   "severity": "P3",
-   "blocking": false,
-   "problem": "top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
-  },
-  {
-   "code": "IW2",
    "slug": "2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom",
    "line": 10,
    "route": "allgemein",
@@ -428,41 +415,19 @@
    "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Stromtarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
   },
   {
-   "code": "IW4",
-   "slug": "2026-12-25-waeschetrockner-kosten-im-vergleich",
-   "line": 14,
-   "route": "strom",
+   "code": "IW2",
+   "slug": "2026-12-26-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "line": 17,
+   "route": "reisen",
    "slot": "top",
    "owner": "human",
    "severity": "P3",
    "blocking": false,
-   "problem": "Verbotenes Paar: Artikelthema „Gastarife“ → Route „Stromtarife“. Fund 19.09.2026: Gas-Rechnungsartikel mit Anker „Gasvergleich“ → /go/strom/ – Gas und Strom sind getrennte Rechner; der Haupt-CTA eines Gas-Artikels gehört auf Gas. – Der Anker nennt das Ziel ehrlich, deshalb kein Täuschungs-Fund, aber ein redaktioneller Prüfpunkt: Fehlt dem Artikel das Hauptangebot /go/gas/?"
+   "problem": "top-CTA führt zu „Pauschalreisen“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
   },
   {
    "code": "IW4",
-   "slug": "2026-12-25-waeschetrockner-kosten-im-vergleich",
-   "line": 68,
-   "route": "strom",
-   "slot": "mid",
-   "owner": "human",
-   "severity": "P3",
-   "blocking": false,
-   "problem": "Verbotenes Paar: Artikelthema „Gastarife“ → Route „Stromtarife“. Fund 19.09.2026: Gas-Rechnungsartikel mit Anker „Gasvergleich“ → /go/strom/ – Gas und Strom sind getrennte Rechner; der Haupt-CTA eines Gas-Artikels gehört auf Gas. – Der Anker nennt das Ziel ehrlich, deshalb kein Täuschungs-Fund, aber ein redaktioneller Prüfpunkt: Fehlt dem Artikel das Hauptangebot /go/gas/?"
-  },
-  {
-   "code": "IW4",
-   "slug": "2026-12-25-waeschetrockner-kosten-im-vergleich",
-   "line": 138,
-   "route": "strom",
-   "slot": "end",
-   "owner": "human",
-   "severity": "P3",
-   "blocking": false,
-   "problem": "Verbotenes Paar: Artikelthema „Gastarife“ → Route „Stromtarife“. Fund 19.09.2026: Gas-Rechnungsartikel mit Anker „Gasvergleich“ → /go/strom/ – Gas und Strom sind getrennte Rechner; der Haupt-CTA eines Gas-Artikels gehört auf Gas. – Der Anker nennt das Ziel ehrlich, deshalb kein Täuschungs-Fund, aber ein redaktioneller Prüfpunkt: Fehlt dem Artikel das Hauptangebot /go/gas/?"
-  },
-  {
-   "code": "IW4",
-   "slug": "2026-12-25-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "slug": "2026-12-26-waeschetrockner-kosten-im-vergleich",
    "line": 12,
    "route": "strom",
    "slot": "top",
@@ -473,7 +438,40 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-25-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "slug": "2026-12-26-waeschetrockner-kosten-im-vergleich",
+   "line": 65,
+   "route": "strom",
+   "slot": "mid",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "Verbotenes Paar: Artikelthema „Gastarife“ → Route „Stromtarife“. Fund 19.09.2026: Gas-Rechnungsartikel mit Anker „Gasvergleich“ → /go/strom/ – Gas und Strom sind getrennte Rechner; der Haupt-CTA eines Gas-Artikels gehört auf Gas. – Der Anker nennt das Ziel ehrlich, deshalb kein Täuschungs-Fund, aber ein redaktioneller Prüfpunkt: Fehlt dem Artikel das Hauptangebot /go/gas/?"
+  },
+  {
+   "code": "IW4",
+   "slug": "2026-12-26-waeschetrockner-kosten-im-vergleich",
+   "line": 137,
+   "route": "strom",
+   "slot": "end",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "Verbotenes Paar: Artikelthema „Gastarife“ → Route „Stromtarife“. Fund 19.09.2026: Gas-Rechnungsartikel mit Anker „Gasvergleich“ → /go/strom/ – Gas und Strom sind getrennte Rechner; der Haupt-CTA eines Gas-Artikels gehört auf Gas. – Der Anker nennt das Ziel ehrlich, deshalb kein Täuschungs-Fund, aber ein redaktioneller Prüfpunkt: Fehlt dem Artikel das Hauptangebot /go/gas/?"
+  },
+  {
+   "code": "IW4",
+   "slug": "2026-12-26-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "line": 12,
+   "route": "strom",
+   "slot": "top",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "Verbotenes Paar: Artikelthema „Gastarife“ → Route „Stromtarife“. Fund 19.09.2026: Gas-Rechnungsartikel mit Anker „Gasvergleich“ → /go/strom/ – Gas und Strom sind getrennte Rechner; der Haupt-CTA eines Gas-Artikels gehört auf Gas. – Der Anker nennt das Ziel ehrlich, deshalb kein Täuschungs-Fund, aber ein redaktioneller Prüfpunkt: Fehlt dem Artikel das Hauptangebot /go/gas/?"
+  },
+  {
+   "code": "IW4",
+   "slug": "2026-12-26-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
    "line": 69,
    "route": "strom",
    "slot": "mid",
@@ -484,7 +482,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-25-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "slug": "2026-12-26-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
    "line": 151,
    "route": "strom",
    "slot": "end",
@@ -492,6 +490,28 @@
    "severity": "P3",
    "blocking": false,
    "problem": "Verbotenes Paar: Artikelthema „Gastarife“ → Route „Stromtarife“. Fund 19.09.2026: Gas-Rechnungsartikel mit Anker „Gasvergleich“ → /go/strom/ – Gas und Strom sind getrennte Rechner; der Haupt-CTA eines Gas-Artikels gehört auf Gas. – Der Anker nennt das Ziel ehrlich, deshalb kein Täuschungs-Fund, aber ein redaktioneller Prüfpunkt: Fehlt dem Artikel das Hauptangebot /go/gas/?"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-28-heizung-fit-fuer-den-winter-sparen-beginnt-im-spaetsommer",
+   "line": 4,
+   "route": "allgemein",
+   "slot": "top",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "top-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Gastarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-28-heizung-fit-fuer-den-winter-sparen-beginnt-im-spaetsommer",
+   "line": 46,
+   "route": "allgemein",
+   "slot": "end",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Gastarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
   }
  ],
  "errors": []
