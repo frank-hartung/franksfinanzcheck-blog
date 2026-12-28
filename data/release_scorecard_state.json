@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T16:23:48Z",
+  "generated_at": "2026-12-28T19:35:53Z",
   "modus": "kandidaten",
-  "commit": "8983be61c09fe4e018ff4a2cdaeab58b31e651e1",
+  "commit": "fb038a09aaa626b72726148cec1d36a8216a711b",
   "kapazitaet": {
     "stichtag": "2026-12-28",
     "basis": "2026-12-28",
@@ -169,6 +169,7 @@
         "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden",
         "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig",
         "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
+        "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
         "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest",
         "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen",
         "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
@@ -195,7 +196,7 @@
         "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo",
         "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife"
       ],
-      "anzahl": 52
+      "anzahl": 53
     },
     {
       "check": "T1w-zeichenlaenge-optimum",
@@ -227,16 +228,16 @@
     }
   ],
   "befundlage": {
-    "offen": 673,
-    "seiten": 121,
-    "live_befunde": 164,
-    "live_seiten": 52,
-    "ueberholt": 350,
+    "offen": 679,
+    "seiten": 122,
+    "live_befunde": 170,
+    "live_seiten": 53,
+    "ueberholt": 356,
     "ohne_fassung": 13,
     "nicht_entscheidbar": 0,
     "aeltester_tage": 59,
     "frist_tage": 14,
-    "ueber_frist": 333,
+    "ueber_frist": 339,
     "je_slug": {
       "2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden": 1,
       "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": 3,
@@ -265,6 +266,7 @@
       "2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden": 1,
       "2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig": 7,
       "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss": 4,
+      "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": 6,
       "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest": 5,
       "2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen": 1,
       "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": 2,
@@ -356,7 +358,7 @@
       ]
     },
     "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026": {
-      "sha256": "61522c39800ba544a742922a3d48c229abdca954378e15465a1c936ef823320d",
+      "sha256": "928485983d4d15bc64daf48039e91b25d421073977498b55258eea68bd15cfc8",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -521,7 +523,7 @@
       ]
     },
     "2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet": {
-      "sha256": "2997f238a208b40b92e002f7d9d21b317edc5269b7ca89a75762e61015080716",
+      "sha256": "d9c79954ea8ad8cdcc8ac6512378b4f48d068856f781fc606734a8214a0af9f7",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -638,7 +640,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "86e8c7edf118a23bd9ae3921b081fb88e0ea4161f4366bd6ffaba6755f427342",
+      "sha256": "692e7c9554c76a9b1af23753384a20fe6d9e3e3b84f722bc25a5ecca43a58d67",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -688,7 +690,7 @@
       ]
     },
     "2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet": {
-      "sha256": "fdd1f3c473fcebf59e600d1fb93c1e12d847a61e071b266e13342aa0e7d227db",
+      "sha256": "927c53a624652c4e1d148a0867080669e3e321215dc16196f1d63682684783df",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -755,7 +757,7 @@
       "checks": []
     },
     "2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich": {
-      "sha256": "96441734f4343cf7930eb89b8602ac4253e784bb8a1dc3c965091f24aa752deb",
+      "sha256": "1780446b501aeb1936a388867f1ab1d67081099637742d4643610fc5a063ad0f",
       "urteil": "warnung",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -830,7 +832,7 @@
       ]
     },
     "2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt": {
-      "sha256": "8803e5402b5f86181132f465ff368581c9186d730dd3dcc316024d963369455b",
+      "sha256": "3bccf49349c9304e503e9512ac69c130dac23fded64c119de4b4e27db6ecbdfa",
       "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -848,7 +850,7 @@
       "checks": []
     },
     "2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte": {
-      "sha256": "ac51797d618d4a45889646baaf3eebb9ad058f865963d86010b656d610663ef0",
+      "sha256": "1f98866cbb2a0aa341eddc2ad90456ce027d1639fc609eb48a50818982d9c89d",
       "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -866,7 +868,7 @@
       "checks": []
     },
     "2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen": {
-      "sha256": "e469a262971470fe6d4b4e1cf4e162c8b6703e3a8f6a61a2d726fa84d5f54c18",
+      "sha256": "0cf4866eab451aac29a946797625c7772955fa31fdd8a7dc5e2cc132e953f67a",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -916,7 +918,7 @@
       ]
     },
     "2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt": {
-      "sha256": "b344e1102e02f6444b62f4c2959e12c6391df0341cd78f68749cd247b9520ed0",
+      "sha256": "18987fb1671ae11b23f2050fa85db72927b7ba70e4acb215c2ac0db67a2f512e",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1002,7 +1004,7 @@
       ]
     },
     "2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler": {
-      "sha256": "05726172c12c14d4adf2e568fbf995d186e4501eb7b5017c968a0b1f24b3546a",
+      "sha256": "da46133ee937cc7b04048b78785174f0b964852b2a1973f2d5818369114c24a5",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1058,7 +1060,7 @@
       ]
     },
     "2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster": {
-      "sha256": "dce0e0d3426c38ca4e0c940a7ca98632070c8d5414570e90ec0a5b7f2087e85a",
+      "sha256": "78cc5b84cbd6ff0d25391b02d65e14a9aa946425d8aabe904d85c30075c8e90f",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1133,7 +1135,7 @@
       ]
     },
     "2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer": {
-      "sha256": "f18661f427239b8a7b3868423397228688aaa5a7cc9a697eba2148b0d5521bc7",
+      "sha256": "90a772c636834a36a1a6106f2039bc8bebc9232e4acbe7f901c94b1f07d4d440",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1151,7 +1153,7 @@
       "checks": []
     },
     "2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser": {
-      "sha256": "1d662be56d8cc3922520d3e0c0bcfdf7ccf2ae02f60b4d092f0c6bd86827a965",
+      "sha256": "6fcee7b5979cf2284c565e8c72bef5ef9b591122f52d19efa752846ca0d47842",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1244,7 +1246,7 @@
       "checks": []
     },
     "2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet": {
-      "sha256": "c48a1afea9fdaf0c6274a13a91000ed866a8f19b3a147a352103690c4c71ff5b",
+      "sha256": "fb363f9bfc1bf807e3271ace5f4cab9a35f4a0b654b6ac9fbc78b301d7e4abd6",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1269,7 +1271,7 @@
       ]
     },
     "2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist": {
-      "sha256": "2dc3d81634bbb503cfd0fdf109ec5b6ced3383b6d2068ea4a640dc937bc3e9ba",
+      "sha256": "f565d3f67a204620bd71c05ba54539552008af8d060d04d6d7eedc8510d7b0cc",
       "urteil": "freigabe-reif",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -1305,7 +1307,7 @@
       "checks": []
     },
     "2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich": {
-      "sha256": "d58bf0c312817f11dd1f36c39e5bac437c8e3db62e1f21e560e5071fd6f5d714",
+      "sha256": "981765b157ab45b757ea7854e95bc890a9ccc224ef03e51f7059c63e587103f6",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1422,7 +1424,7 @@
       ]
     },
     "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss": {
-      "sha256": "ef2ab1367cf9c066325bd327538a87231fb0d6b0ec4d5f632dc699a5548da5e8",
+      "sha256": "3053ba4ca1217c5a443cadc7e3b766c6dff12d51f4921313708e7cad636a2435",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1447,13 +1449,13 @@
       ]
     },
     "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage": {
-      "sha256": "59669da6fe081734261e97ab9dc2d9fdd5dee5139216060dc0d7eebb5d9b1453",
-      "urteil": "freigabe-reif",
+      "sha256": "960fb0825aa7f1fccd9317889d53ae937e9dca0d30f66e4187ffd62f216cd4ee",
+      "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1462,7 +1464,14 @@
       },
       "naechste_pruefung": "2027-01-02",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F4-fachbefund",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "0d3a66e46cf1582223b3 (luecke): Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden); 1b5e7d775f46dd8c289b (luecke): Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt; 58f03a64adaaf8125959 (praezision): Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich "
+        }
+      ]
     },
     "2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest": {
       "sha256": "2fa0049ddb693f17e2b2a95867e6d7b5306bf3f1531586f1f66216394d2428eb",
@@ -1515,7 +1524,7 @@
       ]
     },
     "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit": {
-      "sha256": "0b924aa4ac6070a0ae5b122b92e41d43ba72d55c9962914d94c2e46e037c274d",
+      "sha256": "2abfee6cb4ce628c26c62649162515cc63c0772c86a881b799155097ea991b40",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -1576,7 +1585,7 @@
       "checks": []
     },
     "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": {
-      "sha256": "0cd186817d635650089c0ea81331b902bc75480edeb5b8acdc8e3ed1da3ebaa5",
+      "sha256": "9d8d1f0a06931e6a6c7ce67171965e74109d4369f4a46c70220cb5bc335d4fef",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -2021,7 +2030,7 @@
       ]
     },
     "2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem": {
-      "sha256": "a5f2f99dec74d2b36b2d844e4e9d791ba8ffc921196c1fd477425a39bea9dcd0",
+      "sha256": "962931c2186a92c06ff1b448d3c796f9584074d39ea4335b4a39ef6a00df9235",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2102,7 +2111,7 @@
       ]
     },
     "2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang": {
-      "sha256": "9862b0dbc99b5f4f3c6b99606f77109c067d98f22b2514bceeff5cf119178427",
+      "sha256": "cc205e0da55f79816f515907a52f857f16dbe66b5e228dafc61a9b8ca74b54d8",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2170,7 +2179,7 @@
       ]
     },
     "2026-11-10-wlan-frust-loesen-so-findest-du-den-besten-router-standort": {
-      "sha256": "2d81209a6c0549c8cd9344096ecee165927ae91f5758884281ec24dd2519d3af",
+      "sha256": "4a2990d5afb78d5eabc06aac26a0394bdabb75e9d6d48060b81fb77e883a31b2",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2238,7 +2247,7 @@
       ]
     },
     "2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom": {
-      "sha256": "2ee1b3b614ac0874c24e51b25efb26f6eca9249a1d2969ee5aecb05a4105fe82",
+      "sha256": "e313adaf3535b1ba5501f0fbb3bb192b6d37510efbd07efdb734d19efd93b620",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2263,7 +2272,7 @@
       ]
     },
     "2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung": {
-      "sha256": "33763d6467bbdd9932fac212e286a0a40d9641ce5b7c5279b45e58269bdbd329",
+      "sha256": "50760c528f1aea2449539d68c13f098973f625c86de7e2967a13282e656a1579",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2299,7 +2308,7 @@
       "checks": []
     },
     "2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten": {
-      "sha256": "a19ff7eedcc1a6385722e67524008b8b0cd8639f46f4c401fa09c00ac749147f",
+      "sha256": "7091996067ec17810ab8434d6d4689c60df70f338716521a3553e1ec413c8b54",
       "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
@@ -2324,7 +2333,7 @@
       ]
     },
     "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten": {
-      "sha256": "77aa9b5582ee8b57325c52e15c66eef22a459cb9b9364c0ea3f40a23ac0da7b1",
+      "sha256": "7bf924fc2e0747bf991039bd3f73f77b33aed33500a441f3d2e14d89a59ecb39",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2349,7 +2358,7 @@
       ]
     },
     "2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo": {
-      "sha256": "eac22c11d44c37d5c47a742c6e035153f29cdf11c7746cd4dbf0f945b03f961d",
+      "sha256": "433dcdb8c0fc7b27385e20d0cb5bd0a879e9450b2dcc5a4a70ac7240b458c53d",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2374,7 +2383,7 @@
       ]
     },
     "2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife": {
-      "sha256": "f427dfec86e9de758b246ad71af073191e7e2868afc68fa5e66f788fc2ae1527",
+      "sha256": "94d31ba6234c96be2516db65eb1ecca7b4004dd43339dd272ce575b7e85623d2",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2399,7 +2408,7 @@
       ]
     },
     "2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich": {
-      "sha256": "5b2d54eae6aa6359b308b2e09008a5c0079bd4984ad480704b95917b8d7eff28",
+      "sha256": "4d6f754b9b10be014d2074c1ac99fdda51d158dc1a1cdf8eff3be041f26ab8f4",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2417,7 +2426,7 @@
       "checks": []
     },
     "2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich": {
-      "sha256": "7ee60a22088c0b1df8af0e2830c1ef9964f231e6ed3314caa9fb25819642e627",
+      "sha256": "226e26eaabd2cca23b495ef07b5978860d0d8f02768d785239ce855a1d305ead",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -2453,7 +2462,7 @@
       "checks": []
     },
     "2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober": {
-      "sha256": "7e50ffbe394caf546944acd54eaa6828d6fb872de7b6bc9db932f8877dc06291",
+      "sha256": "4047e9c6060acc2b45c8474b3467c7911feedf06114c3262a204e69b48198a0c",
       "urteil": "freigabe-reif",
       "risikoklasse": "standard",
       "dimensionen": {

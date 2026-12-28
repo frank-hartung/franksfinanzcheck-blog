@@ -293,10 +293,54 @@ class AbnahmeTageslaufTest(unittest.TestCase):
         self.assertIn('cron: "17 6 * * *"', lauf)
         self.assertIn("python3 scripts/n8n_schutz_wache.py --abnahme", lauf)
         self.assertIn("python3 scripts/n8n_schutz_wache.py --selftest", lauf)
+        # Die Lauf-Zusammenfassung nennt dem Operator die Heilung wörtlich
+        # (sie hängt am Lauf, den die Alert-Meldung verlinkt).
+        self.assertIn('"$GITHUB_STEP_SUMMARY"', lauf)
+        self.assertIn("bash tools/n8n/abschalten.sh --abnahme", lauf)
         # Ohne Watch-Listen-Eintrag bliebe der rote Tageslauf ungemeldet.
         alert = (ROOT / ".github/workflows/alert-on-failure.yml").read_text(
             encoding="utf-8")
         self.assertIn('- "n8n-Abnahme-Wache"', alert)
+        # Eigener Rat statt des allgemeinen: Klasse und Textzweig der
+        # Alerting-Kette muessen auf die Wache zeigen, sonst raet die
+        # Meldung „API-Key abgelaufen“ an einem Operator-Schritt vorbei.
+        self.assertIn("istN8nAbnahme", alert)
+        self.assertIn("'n8n-abnahme'", alert)
+        self.assertIn("Host-Abnahme", alert)
+
+
+class HostTimerTest(unittest.TestCase):
+    """Der optionale Host-Timer: kuenftige Abnahmen ohne Handlauf.
+
+    Geprueft wird die Verdrahtung, nicht systemd selbst: Units und
+    Runner existieren, der Runner misst mit ``--abnahme`` und pusht
+    nur bestandene Evidenz und nur auf ausdrueckliche Aktivierung
+    (fail-safe ohne Env-Datei und ohne Deploy-Key).
+    """
+
+    def _host_datei(self, name: str) -> str:
+        return (ROOT / "tools" / "n8n" / "host" / name).read_text(encoding="utf-8")
+
+    def test_units_und_runner_sind_vorhanden(self) -> None:
+        host = ROOT / "tools" / "n8n" / "host"
+        for name in ("host-abnahme.sh", "n8n-abnahme.service", "n8n-abnahme.timer"):
+            self.assertTrue((host / name).is_file(), name)
+
+    def test_runner_misst_und_pusht_nur_bestanden_auf_opt_in(self) -> None:
+        text = self._host_datei("host-abnahme.sh")
+        self.assertIn("bash tools/n8n/abschalten.sh --abnahme", text)
+        self.assertIn("ABNAHME_PUSH", text)
+        # Push-Politik: nur bei bestandener Abnahme (Exit-Code 0) ...
+        self.assertIn('"$code" = "0"', text)
+        # ... und ohne Env-Datei ist der Default aus (fail-safe).
+        self.assertIn('"${ABNAHME_PUSH:-0}"', text)
+
+    def test_timer_ist_taeglich_und_persistent(self) -> None:
+        timer = self._host_datei("n8n-abnahme.timer")
+        self.assertIn("OnCalendar=daily", timer)
+        self.assertIn("Persistent=true", timer)
+        service = self._host_datei("n8n-abnahme.service")
+        self.assertIn("host-abnahme.sh", service)
 
 
 class GesamtbestandTest(unittest.TestCase):
