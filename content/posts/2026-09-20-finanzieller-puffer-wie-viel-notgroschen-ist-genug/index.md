@@ -12,7 +12,7 @@ cornerstone: true
 keywords_fokus: ["Finanzieller Puffer"]
 author: "Frank Hartung"
 
-keywords: ["Finanzieller Puffer", "Finanzieller", "Notgroschen"]
+keywords: ["Finanzieller Puffer", "Notgroschen", "Rechenweg"]
 pin_title: "Finanzieller Puffer: Der Rechenweg in fünf Minuten"
 pin_description: "*Werbung | Rechne deinen Puffer in Monaten statt in runden Zielbeträgen. Addiere unvermeidbare Ausgaben und ziehe Rücklagen für schon geplante Käufe ab. Ziehe nur Rücklagen ab, die du im Notfall tatsächlich nutzen kannst. Eine Kaution oder für die nächste Steuerzahlung reserviertes Geld gehört nicht ohne Weiteres dazu."
 ai_generated: true

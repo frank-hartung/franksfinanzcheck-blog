@@ -23,7 +23,7 @@ cover:
 kurzantwort: "Prüfe vor der Buchung drei Dinge: wie hoch die Kaution ist, welche Karte der Vermieter akzeptiert und ob dein Kartenrahmen reicht. Ein Tarif ohne Selbstbeteiligung macht die Kaution nicht automatisch überflüssig. Lies deshalb die Mietbedingungen, bevor du zahlst."
 
 social_posted: true
-keywords: ["Mietwagen buchen", "Mietwagen ohne Kaution", "Mietwagen-Kaution Kreditkarte", "Vollkasko ohne Selbstbeteiligung", "Mietwagen Fallen", "Mietwagen Versicherung", "günstige Mietwagen", "Mietwagen ohne Kautionsfallen"]
+keywords: ["Mietwagen ohne Kaution", "Mietwagen-Kaution Kreditkarte", "Vollkasko ohne Selbstbeteiligung", "Mietwagen Fallen", "Mietwagen Versicherung", "günstige Mietwagen", "Mietwagen ohne Kautionsfallen"]
 pin_title: "Mietwagen buchen: Kaution, Karte und Extrakosten prüfen"
 pin_description: "*Werbung | Am Mietwagenschalter zählt, was in den Bedingungen steht. Prüfe vor der Buchung Kaution, Kartenart, Selbstbeteiligung und Tankregel. Mit Checkliste für Abholung und Rückgabe, damit die Kaution schnell wieder frei wird."
 pinwand: "Günstig reisen | Reisebudget & Mietwagen"

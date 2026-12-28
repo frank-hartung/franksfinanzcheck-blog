@@ -11,7 +11,7 @@ tags: ["Girokonto", "Kreditkarte und Kredit", "Tagesgeld und Zinsen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
 author: "Frank Hartung"
-keywords: ["Finanzielles sicherheitsnetz", "Notgroschen Plan", "Sparrate berechnen", "Krisenvorsorge Geld", "Finanzielles", "Sicherheitsnetz"]
+keywords: ["Finanzielles sicherheitsnetz", "Notgroschen Plan", "Sparrate berechnen", "Krisenvorsorge Geld", "Sicherheitsnetz"]
 pinwand: "Budget & Haushaltskasse: clever planen"
 pin_title: "Finanzielles Sicherheitsnetz: Dein Notgroschen-Fahrplan"
 pin_description: "*Werbung | Ein Notgroschen ist kein Luxus, sondern deine Absicherung gegen Dispozinsen und Kredite: Unser Fahrplan zeigt Sparrate, Zeitraum und Kontomodell für drei Einkommensstufen. Damit die nächste Panne keine Krise wird. Jetzt planen!"

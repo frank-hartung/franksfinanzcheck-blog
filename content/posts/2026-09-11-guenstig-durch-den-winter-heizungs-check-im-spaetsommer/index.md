@@ -21,7 +21,7 @@ cover:
     geprueft_am: 2026-12-28
 kurzantwort: "Ein guter Heizungs-Check beginnt vor dem ersten Dauerbetrieb: Probelauf starten, Heizkörper und Thermostate prüfen, sichtbare Lecks ausschließen und den Anlagendruck mit dem Sollwert der Anlage vergleichen. Entlüften kannst du nach Anleitung oft selbst. Wiederkehrender Druckverlust, Störungen, Gas- oder Abgasgeruch und Arbeiten am Wärmeerzeuger gehören zum Fachbetrieb."
 social_posted: true
-keywords: ["Heizungs-Check", "Heizkosten senken", "Heizung vorbereiten", "Energie sparen Winter", "Thermostat prüfen", "Günstig durch den Winter", "Gaspreisgarantie", "Heizungs-Check vor dem Frost"]
+keywords: ["Heizungs-Check", "Heizkosten senken", "Heizung vorbereiten", "Energie sparen Winter", "Thermostat prüfen", "Günstig durch den Winter", "Heizungs-Check vor dem Frost"]
 pin_title: "Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck"
 pin_description: "*Werbung | Teste die Heizung vor der ersten kalten Woche. Prüfe, welche Räume warm werden, und halte ungewöhnliche Geräusche für Vermieter oder Fachbetrieb fest. Notiere Raum, Uhrzeit und Verhalten des Heizkörpers. Diese Angaben sind für die Fehlersuche hilfreicher als die pauschale Meldung, die Heizung funktioniere schlecht."
 pinwand: "Energie | Heizen & Sparen"

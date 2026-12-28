@@ -9,7 +9,7 @@ endredaktion_status: freigegeben
 tags: ["Geld sparen im Alltag", "Frugalismus", "Haushaltsbuch führen", "Budget planen"]
 categories: ["News"]
 pillar: "frugalismus"
-keywords: ["Google-Regeln für Finanzratgeber: Was Erfahrung und Quellen zählen", "Markt Update", "Google-Regeln für Ratgeber", "Google Regeln für Ratgeber", "Google-Regeln"]
+keywords: ["Google-Regeln für Finanzratgeber: Was Erfahrung und Quellen zählen", "Markt Update", "Google-Regeln für Ratgeber"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "chatgpt"

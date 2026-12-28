@@ -9,7 +9,7 @@ reserve_intake: "2026-10-05 – WF-B594: triage-reif, Risikoklasse standard, REL
 tags: ["DSL-Vergleich", "Internet und Mobilfunk"]
 categories: ["News"]
 pillar: "internet-dsl"
-keywords: ["DSL-Tarif prüfen: Effektivpreis statt Lockpreis, Routermiete im Blick", "Internet & DSL-Update", "Internet & DSL Update", "DSL-Update", "DSL-Vergleich", "Internetvertrag wechseln", "günstiges Internet"]
+keywords: ["DSL-Tarif prüfen: Effektivpreis statt Lockpreis", "Routermiete im Blick", "Internet & DSL-Update", "DSL-Update", "DSL-Vergleich"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "chatgpt"

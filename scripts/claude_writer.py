@@ -119,7 +119,9 @@ Verwende Formulierungen wie „Der größte Hebel ist...“, „Vorsicht vor der
 ein echter Branchenkenner bist.
 
 STRUKTUR (exakt so, mit ## -Überschriften):
-- Einstieg (1 Absatz Alltagssituation oder Leitfrage, ohne Überschrift)
+- Einstieg (1 Absatz Alltagssituation oder Leitfrage, ohne Überschrift;\
+kein „{Thema} im Check:“‑Vorspann und keine „Darum geht es hier konkret:“/\
+„Genau das ist der Hebel:“‑Schablonen im ganzen Text, #1691)
 - 4 bis 6 thematische Kapitel mit ## -Überschriften, darin mind. 1x eine \
 Markdown-Tabelle und mind. 1 hervorgehobenes Rechenbeispiel (> **Rechenbeispiel:**)
 - Kapitel „Häufige Fehler … und wie du sie vermeidest“ – die Überschrift MUSS das Thema nennen (z. B. „Häufige Fehler beim Tarifwechsel – und wie du sie vermeidest“), niemals generisch allein; auch der Tabellenkopf ist themenspezifisch zu formulieren (nicht „Fehler | Warum er teuer wird | Wie du ihn vermeidest“) – das generische Gerüst erzeugt sonst Einzigartigkeits-Befunde (#1099)

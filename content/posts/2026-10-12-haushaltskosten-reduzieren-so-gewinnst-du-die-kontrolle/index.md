@@ -11,7 +11,7 @@ tags: ["Geld sparen im Alltag", "Frugalismus", "Haushaltsbuch führen", "Budget 
 categories: ["Ratgeber"]
 pillar: "frugalismus"
 author: "Frank Hartung"
-keywords: ["Haushaltskosten", "Reduzieren", "Haushaltskosten reduzieren"]
+keywords: ["Haushaltskosten", "Haushaltskosten reduzieren", "Kontrolle"]
 pin_title: "Haushaltskosten reduzieren: So gewinnst du die Kontrolle"
 pin_description: "*Werbung | Was belastet dein Haushaltsbudget am stärksten? Trenne feste Abbuchungen von veränderlichen Ausgaben und prüfe eine Kategorie nach der anderen. Rechne mindestens eine unregelmäßige Zahlung mit ein. Die jährliche Kontogebühr oder Versicherungsprämie kann sonst zwischen zwei Monatsauswertungen verschwinden."
 ai_generated: true

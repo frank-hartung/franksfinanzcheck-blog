@@ -6,7 +6,7 @@ draft: true
 tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
-keywords: ["Urlaub sparen", "Reisebudget Tipps", "Günstig reisen", "Urlaubskasse clever aufbessern", "Urlaubskasse", "aufbessern"]
+keywords: ["Urlaub sparen", "Reisebudget Tipps", "Günstig reisen", "Urlaubskasse clever aufbessern", "Urlaubskasse"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

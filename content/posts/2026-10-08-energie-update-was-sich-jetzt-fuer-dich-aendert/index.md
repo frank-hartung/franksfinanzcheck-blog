@@ -7,7 +7,7 @@ draft: true
 tags: ["Gastarif wechseln"]
 categories: ["News"]
 pillar: "strom-sparen"
-keywords: ["Energiepreise 2026: Was du jetzt beim Strom- und Gasvertrag prüfen solltest", "Energie Update", "Energiepreise 2026", "Energiepreise", "Strom-", "Gasvertrag", "Gaspreisgarantie", "Gastarif wechseln"]
+keywords: ["Energiepreise 2026: Was du jetzt beim Strom- und Gasvertrag prüfen solltest", "Energie Update", "Energiepreise 2026", "Energiepreise", "Strom-", "Gasvertrag"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "chatgpt"

@@ -8,7 +8,7 @@ tags: ["Stromkosten senken", "Gastarif wechseln"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Grundversorgung Strom", "Grundversorgung Gas", "Ersatzversorgung Umzug", "Energievertrag ohne Tarif", "Grundversorgung Strom und Gas", "Grundversorgung", "Gaspreisgarantie", "Gastarif wechseln"]
+keywords: ["Grundversorgung Strom", "Grundversorgung Gas", "Ersatzversorgung Umzug", "Energievertrag ohne Tarif", "Grundversorgung Strom und Gas", "Grundversorgung", "Gaspreisgarantie"]
 pin_title: "Grundversorgung Strom und Gas: Was sie leistet und kostet"
 pin_description: "*Werbung | Grundversorgung oder Sondervertrag? Kläre zuerst, welcher Tarif für deinen Anschluss gilt, und vergleiche dann Grundpreis, Arbeitspreis und Fristen. Lies den Tarifnamen von der Rechnung ab. Nicht jeder Vertrag beim örtlichen Versorger ist ein Grundversorgungsvertrag; der Anbietername allein reicht zur Zuordnung nicht."
 ai_generated: true

@@ -8,7 +8,7 @@ tags: ["Gastarif wechseln"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Gaspreiserhöhung Sonderkündigungsrecht", "Grundversorgung Gas kündigen", "Gastarife vergleichen", "Gasanbieter Wechsel Prämie", "Gaspreiserhöhung", "Sonderkündigungsrecht", "Gaspreisgarantie", "Gastarif wechseln"]
+keywords: ["Gaspreiserhöhung Sonderkündigungsrecht", "Grundversorgung Gas kündigen", "Gastarife vergleichen", "Gasanbieter Wechsel Prämie", "Gaspreiserhöhung", "Sonderkündigungsrecht", "Gaspreisgarantie"]
 pin_title: "Gaspreiserhöhung in der Grundversorgung: Wann kannst du kündigen?"
 pin_description: "*Werbung | Dein Grundversorger erhöht den Gaspreis? Prüfe zuerst, ob du tatsächlich in der Grundversorgung bist, und lies das Wirksamkeitsdatum im Schreiben. Bewahre das Preisschreiben mit dem Umschlag oder der elektronischen Zustellinformation auf. So kannst du Zugang und angekündigten Änderungstermin getrennt nachvollziehen."
 ai_generated: true

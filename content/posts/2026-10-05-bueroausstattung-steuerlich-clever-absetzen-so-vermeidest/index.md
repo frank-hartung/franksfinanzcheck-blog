@@ -10,7 +10,7 @@ pillar: "frugalismus"
 cornerstone: true
 keywords_fokus: ["Büroausstattung steuerlich"]
 author: "Frank Hartung"
-keywords: ["Büroausstattung steuerlich clever absetzen", "Büroausstattung", "Steuerlich", "Vermeidest"]
+keywords: ["Büroausstattung steuerlich clever absetzen", "Büroausstattung", "Arbeitsmittel"]
 pin_title: "Büroausstattung steuerlich clever absetzen: So geht's"
 pin_description: "*Werbung | Schreibtisch, Monitor oder Bürostuhl für die Arbeit gekauft? Sammle Belege und halte fest, wie du die Anschaffung beruflich und privat nutzt. Halte den Kaufbeleg und das Datum des Nutzungsbeginns fest. Bei einem gemischt genutzten Gerät ist außerdem die nachvollziehbare Aufteilung wichtiger als eine geschätzte Erstattung."
 ai_generated: true

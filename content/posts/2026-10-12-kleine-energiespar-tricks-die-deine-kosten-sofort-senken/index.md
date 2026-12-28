@@ -11,7 +11,7 @@ tags: ["Stromkosten senken", "Geld sparen im Alltag"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Kleine Energiespar‑Tricks", "Energiespar", "Stromkosten senken", "Energie sparen", "Änderungen", "Frugalismus", "Geld sparen", "minimalistisch leben"]
+keywords: ["Kleine Energiespar‑Tricks", "Stromkosten senken", "Energie sparen", "Änderungen", "Frugalismus"]
 pin_title: "Energie sparen: Welche kleinen Änderungen sich im Alltag lohnen"
 pin_description: "*Werbung | Teste eine Änderung beim Kochen, Heizen oder Waschen. Notiere Verbrauch und Nutzung vorher und nachher, statt mit pauschalen Sparquoten zu planen. Schätze nicht gleichzeitig Nutzungsdauer und Geräteleistung. Wenn du eine der beiden Größen misst, wird die Rechnung nachvollziehbarer und die Unsicherheit kleiner."
 ai_generated: true

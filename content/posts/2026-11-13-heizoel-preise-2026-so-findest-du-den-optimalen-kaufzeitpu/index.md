@@ -22,7 +22,7 @@ tags: ["Heizkosten senken", "Gastarif wechseln", "Gasrechnung prüfen", "Stromko
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Heizölpreise", "Heizöl bestellen", "Heizkosten", "Angebote vergleichen", "Lieferkosten", "Heizölpreise vergleichen", "vergleichen", "Bestellung"]
+keywords: ["Heizölpreise", "Heizöl bestellen", "Heizkosten", "Angebote vergleichen", "Lieferkosten", "Heizölpreise vergleichen", "Bestellung"]
 pin_title: "Heizölpreise vergleichen: So planst du deine Bestellung"
 pin_description: "*Werbung | Vergleiche Heizölangebote für dieselbe Menge, Lieferadresse und Lieferfrist. Prüfe den Gesamtpreis einschließlich Zuschlägen vor der Bestellung. Frage nach dem tatsächlich zahlbaren Betrag für deine Lieferstelle. Zuschläge für Zufahrt oder Lieferzeit können den günstigeren Listenpreis aufwiegen."
 ai_generated: true

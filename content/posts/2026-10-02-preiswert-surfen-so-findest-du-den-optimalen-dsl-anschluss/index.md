@@ -9,7 +9,7 @@ tags: ["DSL-Vergleich", "Internet und Mobilfunk", "WLAN verbessern", "DNS und Ne
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
 author: "Frank Hartung"
-keywords: ["Preiswert surfen", "DSL-Vergleich", "Internetvertrag wechseln", "günstiges Internet"]
+keywords: ["Preiswert surfen", "DSL-Vergleich", "Glasfaser"]
 pin_title: "Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich"
 pin_description: "*Werbung | DSL, Kabel oder Glasfaser: Prüfe zuerst die Anschlüsse an deiner Adresse. Vergleiche danach Upload, Vertragslaufzeit und Kosten über denselben Zeitraum. Prüfe bei einem vermeintlich schnellen Tarif auch die bereitgestellte Hardware. Ein notwendiger Routerkauf oder eine Miete verändert den Preis über die Laufzeit."
 ai_generated: true

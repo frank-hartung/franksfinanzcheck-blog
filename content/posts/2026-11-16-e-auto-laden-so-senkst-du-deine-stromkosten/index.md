@@ -6,7 +6,7 @@ draft: true
 tags: ["Heizkosten senken", "Gastarif wechseln", "Gasrechnung prüfen", "Stromkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
-keywords: ["E-Auto Ladekosten", "Stromtarif E-Auto", "Wallbox sparen", "E-Auto laden", "E Auto laden", "E-Auto", "Stromkosten"]
+keywords: ["E-Auto Ladekosten", "Stromtarif E-Auto", "Wallbox sparen", "E-Auto laden", "Stromkosten"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

@@ -6,7 +6,7 @@ draft: true
 tags: ["Heizkosten senken", "Gastarif wechseln"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
-keywords: ["Wärmepumpe", "Heizung Vergleich", "Heizkosten senken", "Wärmepumpe vs. Gasheizung", "Gasheizung", "Gaspreisgarantie", "Gastarif wechseln"]
+keywords: ["Wärmepumpe", "Heizung Vergleich", "Wärmepumpe vs. Gasheizung", "Gasheizung"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

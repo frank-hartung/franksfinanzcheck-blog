@@ -9,7 +9,7 @@ tags: ["Geld sparen im Alltag", "Frugalismus", "Haushaltsbuch führen", "Budget 
 categories: ["Ratgeber"]
 pillar: "frugalismus"
 author: "Frank Hartung"
-keywords: ["Dein Weg zu geringeren", "Monatskosten", "Geringere Monatskosten", "Dein Weg zu geringeren Monatskosten", "geringeren"]
+keywords: ["Dein Weg zu geringeren", "Monatskosten", "Geringere Monatskosten", "Dein Weg zu geringeren Monatskosten"]
 pin_title: "Dein Weg zu geringeren Monatskosten: Schritt für Schritt"
 pin_description: "*Werbung | Sortiere regelmäßige Abbuchungen nach Jahresbetrag und Kündigungstermin. Beginne mit einem Vertrag, dessen Leistung du nicht mehr vollständig nutzt. Vergleiche den Jahresbetrag mit deinem tatsächlichen Bedarf. Eine Kündigung bringt nichts, wenn du unmittelbar danach dieselbe Leistung teurer neu buchen musst."
 ai_generated: true

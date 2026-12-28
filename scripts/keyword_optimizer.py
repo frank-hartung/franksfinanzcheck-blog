@@ -26,7 +26,11 @@ Ebene 3 – PREMIUM-HEALING (neu 09/2026, Issue #303):
     • Erster Absatz: wird NUR gemeldet, nie umgeschrieben (24.12.2026) –
       der Einstieg gehört der Redaktion, siehe `hat_keyword` / `check_article`
     • H2/H3: erste H2 mit Keyword anreichern, falls keine H2 Keyword trägt
-    • Dichte: bei <0,3% natürlich 2-3 Vorkommen ergänzen
+    • Dichte: nur gemeldet, nie Sätze eingesetzt (Entscheidung zu #1691,
+      28.12.2026 – die früheren Schablonen „Darum geht es hier konkret: …“ /
+      „Genau das ist der Hebel: …“ sind Redaktions-Rauschen, kein Text).
+      `heal_density` entfernt vorhandene Schablonen und plaintextige
+      „… im Check:“-Stempel, fügt aber nie einen Satz ein.
   Idempotent, self-tested, fail-closed – wie alle FrankAutoOps-Gates.
 
 Nutzung:
@@ -167,32 +171,47 @@ def fm_set_list(content: str, key: str, items: list[str]) -> str:
 
 def _selftest() -> list[str]:
     err = []
-    # --- Dichte-Sätze (Nachtrag #585, 05.10.2026) -------------------------
-    # Realfall auf main: „Mit dem richtigen Vorgehen lässt sich die
-    # gasrechnung senken um bis zu 15 % senken." Zwei Defekte in einem Satz –
-    # gebeugtes/kleingeschriebenes Keyword und doppeltes Verb.
-    for kw in ("Gasrechnung senken", "Weihnachten Budget planen",
-               "Tagesgeld Zinsen 2026", "Ökostrom Anbieter wechseln"):
-        for satz in dichte_saetze(kw):
-            if kw not in satz:
-                err.append(f"dichte_saetze: Keyword nicht wortgleich in „{satz}“")
-            if kw.lower() in satz and kw.lower() != kw:
-                err.append(f"dichte_saetze: Keyword kleingeschrieben in „{satz}“")
-            kern = satz.split(":", 1)[0]
-            for wort in kw.split():
-                if len(wort) >= 5 and wort.lower() in kern.lower():
-                    err.append(f"dichte_saetze: „{wort}“ doppelt in „{satz}“")
-            if not satz.endswith("."):
-                err.append(f"dichte_saetze: kein Satzende in „{satz}“")
-    if dichte_saetze("") or dichte_saetze(None):
-        err.append("dichte_saetze: leeres Keyword liefert Sätze")
-    # Idempotenz: eine zweite Heilung darf nichts mehr anfügen.
+    # --- Dichte & Schablonen (#585-Nachtrag, Entscheidung zu #1691) --------
+    # Realfall auf main: ein gebeugtes Keyword mit doppeltem Verb in einem
+    # Satz. Die Apposition („Darum geht es hier konkret: …“) war
+    # grammatisch sicher, aber als wiederkehrende Schablone in 11+ Beiträgen
+    # sichtbares Maschinenrauschen. Seit #1691 gilt deshalb dieselbe Regel
+    # wie für den Einstieg (#1688): Dichte wird gemeldet, nie durch
+    # eingesetzte Sätze „geheilt“.
     body_dicht = "## Überschrift\n\nEin kurzer Text ohne Keyword.\n\n## Fazit\n\nEnde.\n"
-    einmal = heal_density(body_dicht, "Gasrechnung senken")
-    if einmal == body_dicht:
-        err.append("heal_density: hat bei zu geringer Dichte nicht geheilt")
-    if heal_density(einmal, "Gasrechnung senken") != einmal:
-        err.append("heal_density: nicht idempotent – fügt denselben Satz erneut ein")
+    if heal_density(body_dicht, "Gasrechnung senken") != body_dicht:
+        err.append("heal_density: setzt bei zu geringer Dichte einen Satz ein")
+    mit_schablonen = (
+        "Einleitung mit Substanz und einem klaren ersten Satz.\n\n"
+        "## Bedarf\n\n"
+        "Darum geht es hier konkret: Handytarif 2026 vergleichen.\n\n"
+        "Öffne deine letzten Rechnungen für volle Monate.\n\n"
+        "**Faustregel:** Wer die Frist verpasst, zahlt weiter.\n\n"
+        "Genau das ist der Hebel: Handytarif 2026 vergleichen.\n\n"
+        "## Häufige Fragen\n"
+    )
+    bereinigt = heal_density(mit_schablonen, "Handytarif 2026 vergleichen")
+    if "Darum geht es hier konkret:" in bereinigt or "Genau das ist der Hebel:" in bereinigt:
+        err.append("heal_density: entfernt die Dichte-Schablonen nicht")
+    if "Öffne deine letzten Rechnungen" not in bereinigt or "**Faustregel:**" not in bereinigt:
+        err.append("heal_density: hat redaktionellen Text mit entfernt")
+    if heal_density(bereinigt, "Handytarif 2026 vergleichen") != bereinigt:
+        err.append("heal_density: nicht idempotent")
+    # „… im Check:“ – plaintextiger Stempel am Absatzanfang fällt; ein
+    # verlinkter Vorspann bleibt fail-closed stehen (Linkverlust = Eingriff).
+    gestempelt = (
+        "Sparen im Herbst im Check: Wenn die Heizperiode beginnt, ändern sich Ausgaben.\n\n"
+        "Zweiter Absatz bleibt unverändert stehen.\n"
+    )
+    entstempelt = entferne_check_praefix(gestempelt)
+    if not entstempelt.startswith("Wenn die Heizperiode beginnt") or "im Check:" in entstempelt:
+        err.append("entferne_check_praefix: plaintextiger Stempel nicht entfernt")
+    verlinkt = ("Weihnachten [Budget planen](../../posts/x/) im Check: "
+                "Jedes Jahr läuft es gleich.\n")
+    if entferne_check_praefix(verlinkt) != verlinkt:
+        err.append("entferne_check_praefix: verlinkter Vorspann wurde angefasst (fail-closed verletzt)")
+    if entferne_check_praefix(entstempelt) != entstempelt:
+        err.append("entferne_check_praefix: nicht idempotent")
     if norm("Frugalismus-Tipps") != "frugalismus tipps":
         err.append("norm Frugalismus-Tipps")
     if norm("Gasrechnung senken") != "gasrechnung senken":
@@ -468,63 +487,98 @@ def heal_h2(body: str, main_kw: str) -> str:
 # Dazu kam eine Themen-Sonderlocke („vor der Heizperiode"), die in jedem
 # Nicht-Heiz-Artikel schlicht falsch war.
 #
-# DIE REGEL, DIE DARAUS FOLGT: Ein maschinell eingefügter Satz darf NIE
-# versuchen, ein beliebiges Keyword in eine Satzgrammatik einzupassen – er
-# kennt dessen Wortart nicht. Grammatisch sicher ist nur die Apposition nach
-# Doppelpunkt: Davor steht ein vollständiger Satz, dahinter das Keyword
-# wortgleich. Das funktioniert für Nominalphrasen („Tagesgeld Zinsen 2026")
-# genauso wie für Verbalphrasen („Gasrechnung senken") und lässt die
-# Schreibweise unangetastet.
-DICHTE_SCHABLONEN = (
-    "Darum geht es hier konkret: {kw}.",
-    "Genau das ist der Hebel: {kw}.",
+# DIE REGEL, DIE DARAUS FOLGTE (#585): nur Apposition nach Doppelpunkt.
+# DIE ENTSCHEIDUNG (#1691, 28.12.2026): Auch die Apposition ist als
+# wiederkehrende Schablone Redaktions-Rauschen. Eine Maschine, die Sätze
+# in fremde Texte schreibt, kennt weder Wortart noch Ton des Artikels -
+# deshalb schreibt sie überhaupt keine Sätze mehr in den Fließtext.
+# Dichte ist ein Audit-Befund (wie der Einstieg seit #1688): gemeldet,
+# nie durch Einfügung "geheilt". `heal_density` entfernt umgekehrt die
+# Alt-Schablonen und plaintextige "im Check:"-Stempel am Absatzanfang.
+# Es fügt niemals einen Satz ein und ist idempotent.
+SCHABLONEN_PRAEFIXE = (
+    "Darum geht es hier konkret:",
+    "Genau das ist der Hebel:",
 )
 
+# "… im Check:"-Stempel am Absatzanfang: bis zu 120 Zeichen Vorspann ohne
+# Satzende und ohne Markdown-Link, dann "im Check:" und der eigentliche
+# Satz. Der Vorspann selbst darf einen Doppelpunkt enthalten
+# ("Google-Regeln ...: Was ... zählt im Check: **Stand ...**"). Enthält
+# der Vorspann einen Link, bleibt er fail-closed stehen - ein Heiler darf
+# keinen Link lautlos verlieren; den verlinkten Fall entscheidet die
+# Redaktion (fünf Fälle im Bestand, #1691-Folgelauf).
+_CHECK_PRAEFIX = re.compile(
+    r"^[^.!?\n#>*|\[\]`][^.!?\n]{0,119}?\bim Check:\s+", re.I)
+_CHECK_NUR = re.compile(r"^Im Check:\s+")
 
-def dichte_saetze(main_kw: str) -> list:
-    """Grammatisch sichere Dichte-Sätze – Keyword wortgleich, nie gebeugt."""
-    kw = " ".join((main_kw or "").split()).strip(" .:;,")
-    if not kw:
-        return []
-    return [s.format(kw=kw) for s in DICHTE_SCHABLONEN]
+
+def entferne_schablonen(body: str) -> str:
+    """Entfernt stehende Dichte-Schablonen als eigene Absätze.
+
+    Nur eine Zeile, die allein einen Absatz bildet (Vor- und Nachzeile
+    leer/Anfang/Ende) und mit einem SCHABLONEN_PRAEFIX beginnt, fällt.
+    Derselbe Satz als Teil eines redaktionellen Absatzes bleibt stehen –
+    die Nähe zum Absatzanfang ist das Maschinenmerkmal, nicht der Wortlaut.
+    """
+    lines = body.split("\n")
+    keep = []
+    entfernt = 0
+    for i, line in enumerate(lines):
+        s = line.strip()
+        if s.startswith(SCHABLONEN_PRAEFIXE) and s.endswith("."):
+            prev_blank = i == 0 or not lines[i - 1].strip()
+            next_blank = i == len(lines) - 1 or not lines[i + 1].strip()
+            if prev_blank and next_blank:
+                entfernt += 1
+                continue
+        keep.append(line)
+    if not entfernt:
+        return body
+    out = "\n".join(keep)
+    # Die eingefügten Schablonen hatten Leerzeilen um sich; was übrig
+    # bleibt, sind höchstens zwei Leerzeilen Abstand, nie drei. Ohne
+    # entfernte Schablone bleibt der Text byte-gleich (kein Flächenbrand).
+    out = re.sub(r"\n{3,}", "\n\n", out)
+    return out
 
 
-def heal_density(body: str, main_kw: str) -> str:
-    main_kw = (main_kw or "").strip()
-    if not main_kw:
-        return body
-    words = re.findall(r"\w+", body)
-    total = len(words)
-    if total == 0:
-        return body
-    nb = norm(body)
-    nk = norm(main_kw)
-    core = next((t for t in nk.split() if len(t) >= 3), nk)
-    count = nb.count(nk) + nb.count(core)
-    density = count / total if total else 0
-    if density >= DENSITY_MIN:
-        return body
-    inserts = dichte_saetze(main_kw)
-    # Idempotenz: bereits gesetzte Sätze nie ein zweites Mal einfügen.
-    inserts = [s for s in inserts if s.strip() not in body]
-    if not inserts:
-        return body
+def entferne_check_praefix(body: str) -> str:
+    """Entfernt plaintextige "... im Check:"-Vorspänne am Absatzanfang.
+
+    Fail-closed: Vorspänne mit Markdown-Link, Satzenden vor dem Stempel
+    oder Stempel mitten im Absatz-Text bleiben unverändert stehen.
+    """
     lines = body.split("\n")
     for i, line in enumerate(lines):
-        if re.match(r"^##\s+", line):
-            insert_pos = i + 2
-            if insert_pos < len(lines):
-                lines.insert(insert_pos, "\n" + inserts[0] + "\n")
-            break
-    h2_indices = [i for i, l in enumerate(lines) if re.match(r"^##\s+Fazit", l, re.I)]
-    if h2_indices and len(inserts) > 1:
-        idx = h2_indices[0]
-        lines.insert(idx, "\n" + inserts[1] + "\n")
-    elif len(inserts) > 1:
-        faq_indices = [i for i, l in enumerate(lines) if re.match(r"^##\s+Häufige Fragen", l, re.I)]
-        if faq_indices:
-            lines.insert(faq_indices[0], "\n" + inserts[1] + "\n")
+        if not line.strip() or line.lstrip().startswith(("#", "-", "*", "|", ">")):
+            continue
+        m = _CHECK_NUR.match(line) or _CHECK_PRAEFIX.match(line)
+        if not m:
+            continue
+        praefix = m.group(0)
+        if "[" in praefix or "](" in praefix:
+            continue
+        rest = line[m.end():]
+        if rest and rest[0].islower():
+            rest = rest[0].upper() + rest[1:]
+        lines[i] = rest
     return "\n".join(lines)
+
+
+def heal_density(body: str, main_kw: str = "") -> str:
+    """Reinigt den Body von Maschinen-Schablonen - fügt nie etwas ein.
+
+    Der Parameter `main_kw` bleibt für die Aufruf-Kompatibilität
+    bestehen (keyword_gate, Governance-Vertrag C21); die Reinigung hängt
+    bewusst nicht am Keyword, weil eine Schablone auch nach einem
+    Keyword-Wechsel Schablone bleibt. Dichte selbst wird in
+    `check_article` gemeldet.
+    """
+    if not body:
+        return body
+    cleaned = entferne_check_praefix(entferne_schablonen(body))
+    return cleaned
 
 
 def heal_article_file(path: str, include_drafts: bool = False) -> tuple[bool, list[str]]:
@@ -550,8 +604,10 @@ def heal_article_file(path: str, include_drafts: bool = False) -> tuple[bool, li
     nb = norm(body)
     core = next((t for t in nk.split() if len(t) >= 3), nk)
 
-    # Der erste Absatz steht hier bewusst NICHT: Fehlt das Keyword dort, meldet
-    # es `check_article` im Report. Umgeschrieben wird der Einstieg nicht.
+    # Der erste Absatz wird hier nicht umgeschrieben: Fehlt das Keyword
+    # dort, meldet es `check_article` im Report. Einzige Ausnahme unten:
+    # ein plaintextiger Maschinen-Stempel („… im Check: “) am Absatzanfang
+    # wird entfernt – das ist Stempel-Entfernung, kein Umschreiben (#1691).
     # Vorfall 24.12.2026: Der Heiler setzte „{Keyword} im Check: “ vor vier frisch
     # redigierte Einstiege („Mietwagen buchen im Check: Der Flug ist gelandet …“).
     checks = {}
@@ -593,12 +649,15 @@ def heal_article_file(path: str, include_drafts: bool = False) -> tuple[bool, li
             actions.append(f"H2/H3: Keyword '{main_kw}' in Überschrift ergänzt")
             changed = True
 
-    if not checks["Dichte"] and density < DENSITY_MIN:
-        healed_body = heal_density(new_body, main_kw)
-        if healed_body != new_body:
-            new_body = healed_body
-            actions.append(f"Dichte: von {density*100:.2f}% -> erhöht (Keyword ergänzt)")
-            changed = True
+    # Dichte-Schablonen und plaintextige „im Check:“‑Stempel werden immer
+    # entfernt – unabhängig von der Dichte, denn die Schablonen selbst
+    # treiben die Dichte künstlich. Eingesetzt wird kein Satz (#1691);
+    # eine zu niedrige Dichte bleibt ein Befund in `check_article`.
+    healed_body = heal_density(new_body, main_kw)
+    if healed_body != new_body:
+        new_body = healed_body
+        actions.append("Schablonen/Check-Präfix entfernt (keine Einfügung)")
+        changed = True
 
     if changed and new_body != body:
         fm_part, _, _ = split_fm(new_content)
@@ -825,7 +884,7 @@ def write_report(results, fixed=0):
         "- Erster Absatz (Keyword im Einstieg – nur gemeldet, nie automatisch ergänzt)",
         "- H2/H3 (mind. eine Überschrift mit Keyword)",
         "- URL-Slug (Keyword im Slug)",
-        "- Dichte (0,3-3,0%)",
+        "- Dichte (0,3-3,0% – nur gemeldet, keine Sätze einfügen)",
         "",
         "| Score | Artikel | Keyword | Issues |",
         "|---|---|---|---|",
@@ -863,7 +922,7 @@ def main():
             for e in errs:
                 print(f"  - {e}")
             return 2
-        print("✅ KEYWORD-SELFTEST bestanden (Norm, Stamm-Matching, Titel-Healing, Description, H2, Dichte-Sätze).")
+        print("✅ KEYWORD-SELFTEST bestanden (Norm, Stamm-Matching, Titel-Healing, Description, H2, Schablonen-Entfernung).")
         return 0
 
     if do_fix:

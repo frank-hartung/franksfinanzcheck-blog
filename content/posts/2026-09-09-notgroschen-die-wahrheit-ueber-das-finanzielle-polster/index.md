@@ -10,7 +10,7 @@ pillar: "frugalismus"
 cornerstone: true
 keywords_fokus: ["Notgroschen"]
 author: "Frank Hartung"
-keywords: ["Notgroschen", "Notfallreserve", "Finanzpolster", "monatsausgaben", "finanzielle"]
+keywords: ["Notgroschen", "Notfallreserve", "Finanzpolster"]
 pin_title: "Notgroschen: Die Wahrheit über das finanzielle Polster"
 pin_description: "*Werbung | Wie groß sollte dein Notgroschen sein? Ermittele deine unvermeidbaren Ausgaben und prüfe, wie lange du einen Einkommensausfall überbrücken müsstest. Lege die Rücklage nicht mit dem Urlaubsgeld zusammen. Ein bereits verplanter Betrag steht bei einer kaputten Waschmaschine nur scheinbar zur Verfügung."
 ai_generated: true

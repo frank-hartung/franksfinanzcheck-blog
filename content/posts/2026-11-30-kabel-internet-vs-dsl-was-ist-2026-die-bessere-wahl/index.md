@@ -6,7 +6,7 @@ draft: true
 tags: ["DSL-Vergleich", "Internet und Mobilfunk"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
-keywords: ["Kabel Internet", "DSL Vergleich", "Internetanbieter", "Kabel-Internet vs. DSL", "Kabel Internet vs. DSL", "Kabel-Internet", "DSL-Vergleich", "Internetvertrag wechseln"]
+keywords: ["Kabel Internet", "Internetanbieter", "Kabel-Internet vs. DSL"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

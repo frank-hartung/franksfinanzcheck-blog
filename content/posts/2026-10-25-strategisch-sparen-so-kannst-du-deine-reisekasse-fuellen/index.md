@@ -9,7 +9,7 @@ tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
 author: "Frank Hartung"
-keywords: ["Reisekasse füllen", "Urlaubsbudget", "Geld für Urlaub sparen", "Cashback Tipps", "Strategisch sparen", "Strategisch", "Reisekasse", "Frugalismus"]
+keywords: ["Reisekasse füllen", "Urlaubsbudget", "Geld für Urlaub sparen", "Cashback Tipps", "Strategisch sparen", "Reisekasse", "Frugalismus"]
 pinwand: Günstig reisen | Reisebudget & Mietwagen
 pin_title: "Mehr Geld für den Urlaub: So polsterst du deine Reisekasse auf"
 pin_description: "*Werbung | Der Traumurlaub scheitert am Budget? Mit diesen 7 Alltags-Tricks füllt sich deine Urlaubskasse fast von allein – vom Cashback-Konto über No-Spend-Tage bis zum cleveren Verkaufen. Mit offen genannten Annahmen kommen über zwölf Monate bis zu 500 € zusammen. Jetzt lesen!"
@@ -223,7 +223,7 @@ Rechne erst durch, ob du den Verlust selbst tragen kannst. **Hole die Bedingunge
 
 ### Was, wenn die Sparrate nicht reicht?
 
-Ändere Umfang, Termin oder Ziel. Plane weder mit ungewissen Boni noch mit fallenden Preisen. Kleiner zu Reisen ist planbarer, als den Alltag zu überziehen.
+Ändere Umfang, Termin oder Ziel. Plane weder mit ungewissen Boni noch mit fallenden Preisen. Kleiner reisen ist planbarer, als den Alltag zu überziehen.
 
 ## Was dieser Ratgeber nicht kann?
 

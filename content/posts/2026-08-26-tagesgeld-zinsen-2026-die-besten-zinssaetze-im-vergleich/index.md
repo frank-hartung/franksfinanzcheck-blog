@@ -23,7 +23,7 @@ cover:
 kurzantwort: "Vergleiche die Zinsen für deinen Anlagebetrag und deine Anlagedauer. Gilt ein höherer Satz nur für einige Monate, rechne den Rest mit dem Anschlusszins. Prüfe außerdem, welche Bank die Einlagen hält."
 
 social_posted: true
-keywords: ["Tagesgeldkonto", "Tagesgeldzinsen", "Zinsen vergleichen", "Geld sicher anlegen", "Notgroschen", "Einlagensicherung", "Tagesgeld-Zinsen 2026", "Tagesgeld Zinsen 2026"]
+keywords: ["Tagesgeldkonto", "Tagesgeldzinsen", "Zinsen vergleichen", "Geld sicher anlegen", "Notgroschen", "Einlagensicherung", "Tagesgeld-Zinsen 2026"]
 pin_title: "Wohin mit dem Notgroschen? Tagesgeld & Co. clever nutzen"
 pin_description: "*Werbung | Dein Notfall-Polster auf dem Girokonto verliert jeden Tag an Wert: Wir vergleichen die smarten Parkplätze – Tagesgeld, Geldmarkt, verzinste Unterkonten – und zeigen, was wirklich sicher UND schnell verfügbar ist. Jetzt Zinsen mitnehmen!"
 pinwand: "Budget & Haushaltskasse: clever planen"

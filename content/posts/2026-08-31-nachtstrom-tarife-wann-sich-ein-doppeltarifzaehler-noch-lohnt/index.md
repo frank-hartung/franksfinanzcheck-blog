@@ -9,7 +9,7 @@ tags: ["Stromkosten senken", "Heizkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Nachtstrom Tarif", "Doppeltarifzähler", "Hochtarif Niedertarif", "Stromtarif Zähler", "Nachtstrom-Tarife", "Nachtstrom Tarife"]
+keywords: ["Nachtstrom Tarif", "Doppeltarifzähler", "Hochtarif Niedertarif", "Stromtarif Zähler", "Nachtstrom-Tarife"]
 pin_title: "Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler lohnt"
 pin_description: "*Werbung | Ein Nachtstromtarif lohnt sich nicht allein wegen des niedrigen Arbeitspreises. Rechne mit deinem Tages- und Nachtverbrauch sowie den Zählerkosten. Rechne die zusätzliche Grundgebühr des günstigeren Nachttarifs auf das ganze Jahr hoch. Sie muss zuerst verdient sein, bevor eine verschobene Kilowattstunde Geld spart."
 ai_generated: true

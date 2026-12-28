@@ -11,7 +11,7 @@ tags: ["Budget planen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
 author: "Frank Hartung"
-keywords: ["Wohin mit dem gehalt", "50 30 20 Regel Budget", "Kontomodell", "Geld einteilen lernen", "Die 50-30-20-Regel bringt Ordnung", "Die 50 30 20 Regel bringt Ordnung", "50-30-20-Regel"]
+keywords: ["Wohin mit dem gehalt", "50 30 20 Regel Budget", "Kontomodell", "Geld einteilen lernen", "Die 50-30-20-Regel bringt Ordnung", "50-30-20-Regel"]
 pinwand: "Budget & Haushaltskasse: clever planen"
 pin_title: "Die 50-30-20-Regel bringt Ordnung: Wohin mit dem Gehalt?"
 pin_description: "*Werbung | Teile dein Gehalt erst nach Abzug unvermeidbarer Verpflichtungen ein. Nutze die 50-30-20-Regel, um Engpässe zu sehen, nicht als starres Monatsziel. Ordne den Betrag für eine Jahresrechnung gleich beim Gehaltseingang zu. Er sieht sonst im Monatsbudget wie frei verfügbares Geld für Wünsche aus."

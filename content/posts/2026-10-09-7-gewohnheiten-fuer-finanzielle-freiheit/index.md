@@ -7,7 +7,7 @@ draft: true
 tags: ["Geld sparen im Alltag", "Frugalismus"]
 categories: ["Ratgeber"]
 pillar: "frugalismus"
-keywords: ["7 Gewohnheiten für finanzielle Freiheit", "Gewohnheiten", "finanzielle"]
+keywords: ["7 Gewohnheiten für finanzielle Freiheit", "Gewohnheiten", "Geld sparen"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

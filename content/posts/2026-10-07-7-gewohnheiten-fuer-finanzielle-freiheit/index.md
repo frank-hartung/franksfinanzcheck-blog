@@ -9,7 +9,7 @@ reserve_intake: "2026-10-05 – WF-B594: triage-reif, Risikoklasse standard, Fak
 tags: ["Frugalismus", "Geld sparen im Alltag", "Budget planen"]
 categories: ["Ratgeber"]
 pillar: "frugalismus"
-keywords: ["7 Gewohnheiten für finanzielle Freiheit", "Finanzielle Freiheit", "Budget planen", "Rücklagen bilden", "Fixkosten prüfen", "Gewohnheiten", "finanzielle", "Sieben Gewohnheiten"]
+keywords: ["7 Gewohnheiten für finanzielle Freiheit", "Finanzielle Freiheit", "Rücklagen bilden", "Fixkosten prüfen", "Gewohnheiten", "Sieben Gewohnheiten"]
 author: "Frank Hartung"
 ai_generated: true
 ai_provider: "Editorial revision"
