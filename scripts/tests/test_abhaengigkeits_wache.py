@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import io
 import json
+import re
 import tempfile
 import unittest
 import urllib.parse
@@ -31,6 +32,19 @@ from unittest.mock import patch
 from scripts import abhaengigkeits_wache as wache
 
 ROOT = Path(__file__).resolve().parents[2]
+
+
+def _echte_n8n_version() -> str:
+    """Gepinnte n8n-Version aus der einzigen Pflegestelle (docker-compose.yml).
+
+    Fixtures leiten sich daraus ab statt einen Stand hartcodiert zu duplizieren
+    – ein Altstand-Literal veraltet beim nächsten Bump still. Fehlt der
+    Tag, ist das selbst ein Befund und der Test muss rot werden.
+    """
+    text = (ROOT / "tools/n8n/docker-compose.yml").read_text(encoding="utf-8")
+    treffer = re.search(r"n8nio/n8n:([0-9]+\.[0-9]+\.[0-9]+)", text)
+    assert treffer, "Kein fester n8nio/n8n:<x.y.z>-Tag in docker-compose.yml"
+    return treffer.group(1)
 
 
 class ParserRequirementsTest(unittest.TestCase):
@@ -158,7 +172,9 @@ class StrukturRegelnTest(unittest.TestCase):
             ".github/workflows/w.yml",
             "      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1\n",
         )
-        self.schreibe("tools/n8n/docker-compose.yml", "    image: n8nio/n8n:2.43.5\n")
+        self.schreibe(
+            "tools/n8n/docker-compose.yml", f"    image: n8nio/n8n:{_echte_n8n_version()}\n"
+        )
         self.assertEqual(wache.pruefe_struktur(self.root), [])
 
     def test_a1_ungepinnte_anforderung(self) -> None:
