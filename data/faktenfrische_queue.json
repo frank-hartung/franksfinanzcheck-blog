@@ -7496,7 +7496,8 @@
       "text": "Aktuelle Wechselangebote ermöglichen oft Einsparungen von ca. 10 € bis 25 € pro Monat im Vergleich zu veralteten Bestandskundentarifen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
       "zuletzt_gesehen": "2026-11-19 13:54 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Aktuelle Wechselangebote ermöglichen oft Einsparungen von ca. 10 € bis 25 € pro Monat im Vergleich zu veralteten Bestandskundentarifen."
     },
     {
       "id": "ee260c27a6bfdd60fa04",
@@ -7507,7 +7508,8 @@
       "text": "Ein Tarif mit ca. 200 € bis 300 € Bonus wirkt auf den ersten Blick unschlagbar; das ist ein Modellwert.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
       "zuletzt_gesehen": "2026-11-19 13:54 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein Tarif mit ca. 200 € bis 300 € Bonus wirkt auf den ersten Blick unschlagbar; das ist ein Modellwert."
     },
     {
       "typ": "praezision",
@@ -7689,7 +7691,8 @@
       "text": "Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-14 21:30 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Viele denken, Starkregen und Rückstau seien automatisch dabei. Das stimmt nicht."
     },
     {
       "typ": "luecke",
@@ -7711,7 +7714,8 @@
       "text": "Für diese konkreten Schadensummen in Marktfakten-Positur fehlt in den Fundstellen ein Beleg; sie sind weder als Modellrechnung markiert noch durch die Quellen gedeckt.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten."
     },
     {
       "typ": "luecke",
@@ -7744,7 +7748,8 @@
       "text": "Dieser spezifische Referenzwert für 2026 wird in den aktuellen Meldungen der Verbraucherzentrale nicht bestätigt und ist somit als Beleglücke einzustufen.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)"
     },
     {
       "typ": "praezision",
@@ -7766,7 +7771,8 @@
       "text": "Es fehlt der Hinweis auf den aktuellen Regulierungsrahmen; die Verbraucherzentralen fordern von der Bundesregierung die im Koalitionsvertrag versprochene Weiterentwicklung des Schutzes.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein umfassender Elementarschutz ist angesichts der klimatischen Veränderungen heute unverzichtbar."
     },
     {
       "typ": "luecke",
@@ -7799,7 +7805,8 @@
       "text": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-14 21:30 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein Schaden durch Rückstau, Wasser oder Einbruch kann heute oft 6.000 € bis 25.000 € kosten. Bei schweren Gebäudeschäden wird es sechsstellig."
     },
     {
       "id": "8cc45e22c4e7dd35daeb",
@@ -7832,7 +7839,8 @@
       "text": "Der Markt ist in Bewegung. Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-14 21:30 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Der Markt ist in Bewegung. Neue Tarife bieten oft mehr Leistung. Und sie kosten gleich viel oder sogar weniger als dein alter Vertrag."
     },
     {
       "typ": "luecke",
@@ -7909,7 +7917,8 @@
       "text": "Die Fundstelle belegt eine massive Deckungslücke im Markt: Rund acht Millionen Wohngebäude in Deutschland sind aktuell überhaupt nicht gegen Elementargefahren versichert.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Meist fehlt gar nicht die Police. Das Problem steckt im Detail."
     },
     {
       "typ": "luecke",
@@ -7931,7 +7940,8 @@
       "text": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-14 21:30 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Empfohlener Richtwert: rund 650 € pro m² (übliche Empfehlung der Verbraucherzentrale)"
     },
     {
       "typ": "luecke",
@@ -7953,7 +7963,8 @@
       "text": "Diese Pauschalaussage zu Preis-Trends vernachlässigt die in den GDV-Themen gelisteten Faktoren wie Inflation und Baukosten, die den Preisdruck erhöhen.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein zeitgemäßer Vertrag mit besseren Leistungen ist oft nicht teurer als ein veralteter Altvertrag."
     },
     {
       "typ": "luecke",
@@ -7986,7 +7997,8 @@
       "text": "Der Hinweis auf einen „Wochenend‑Effekt“ bei Devisenkursen wird ohne Quellenangabe gemacht.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-19 13:55 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Am Wochenende ruht der Handel. Manche Institute verwenden deshalb für Buchungen am Samstag und Sonntag einen Kurs, der vom Freitag stammt."
     },
     {
       "id": "77520584b5afd8ebd7f7",
@@ -7997,7 +8009,8 @@
       "text": "Es wird angegeben, dass der Kurs am Automaten häufig über dem Referenzkurs der Bank liegt, jedoch fehlt ein Beleg dafür.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-19 13:55 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Der Kurs liegt in der Praxis häufig über dem Referenzkurs, den deine Bank verwendet."
     },
     {
       "id": "a3be3d50280d4fe0a1d8",
@@ -8008,7 +8021,8 @@
       "text": "Der Artikel behauptet, dass der Betreiber des Automaten ein eigenes Entgelt verlangt, ohne dafür eine Quelle anzugeben.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-19 13:55 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Der Betreiber des Automaten verlangt sein eigenes Entgelt."
     },
     {
       "id": "d6cc7bae16dead3e610b",
@@ -8019,7 +8033,8 @@
       "text": "Die Empfehlung, nur Automaten von Banken und nicht von Aufstellern in Touristenzonen zu nutzen, ist unspezifisch und nicht durch Daten belegt.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-19 13:55 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Nutze Automaten von Banken, nicht von Aufstellern in Touristenzonen. Das ist keine Garantie, aber ein guter Anfang."
     },
     {
       "typ": "luecke",
@@ -8213,7 +8228,8 @@
       "text": "Ein Wechsel zum modernen Provider bringt oft über 350 € in 24 Monaten; das ist eine Modellannahme.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-20 13:33 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein Wechsel zum modernen Provider bringt oft über 350 € in 24 Monaten; das ist eine Modellannahme."
     },
     {
       "id": "8a0df5531569ec042ec4",
@@ -8224,7 +8240,8 @@
       "text": "Ein freier Standplatz steigert den Empfang um bis zu 40 %.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-20 13:33 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein freier Standplatz steigert den Empfang um bis zu 40 %."
     },
     {
       "id": "bda1b543db068b3e00ff",
@@ -8235,7 +8252,8 @@
       "text": "Im Check: Du zahlst jeden Monat rund 45 € für einen schnellen Anschluss; das ist ein Modellwert.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
       "zuletzt_gesehen": "2026-11-20 13:33 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Im Check: Du zahlst jeden Monat rund 45 € für einen schnellen Anschluss; das ist ein Modellwert."
     },
     {
       "id": "3a3269aa4a2e95d780ad",
@@ -8246,7 +8264,8 @@
       "text": "Ein Jahresabo ohne Abbuchung im letzten Monat ist im Haushalt trotzdem eine laufende Verpflichtung",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-20 13:35 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein Jahresabo ohne Abbuchung im letzten Monat ist im Haushalt trotzdem eine laufende Verpflichtung."
     },
     {
       "id": "c3ff13d7ca048da95112",
@@ -8257,7 +8276,8 @@
       "text": "Bei einer Lastschrift kannst du die Abbuchung über deine Bank zurückgeben lassen",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-20 13:35 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Bei einer Lastschrift kannst du die Abbuchung über deine Bank zurückgeben lassen. Kläre vorher mit deiner Bank, welchen Weg sie dafür vorsieht, und dokumentiere jeden Schritt."
     },
     {
       "id": "ec052a0155f98740a3b5",
@@ -8268,7 +8288,8 @@
       "text": "Ein Dienst, der gegen Gebühr kündigt, ändert nichts an den Fristen",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-20 13:35 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein Dienst, der gegen Gebühr kündigt, ändert nichts an den Fristen. Du zahlst dann für eine Arbeit, die aus zwei Sätzen und einem Beleg besteht."
     },
     {
       "id": "ee3a722844f4b84b84b8",
@@ -8279,7 +8300,8 @@
       "text": "Die häufigste Panne ist die Kündigung zum falschen Zeitpunkt",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-20 13:35 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die häufigste Panne ist die Kündigung zum falschen Zeitpunkt. Wer zu früh kündigt, verliert manchmal einen günstigen Altvertrag."
     },
     {
       "typ": "luecke",
@@ -8351,7 +8373,8 @@
       "text": "Die Angabe von 30 bis 50 Mio. Euro als Marktstandard für Deckungssummen ist ein Referenzwert, der in der vorliegenden GDV-Themenübersicht nicht validiert wird.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Heute gelten 30 bis 50 Millionen Euro als Standard (Stand: Oktober 2026)."
     },
     {
       "typ": "luecke",
@@ -8428,7 +8451,8 @@
       "text": "Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-14 21:30 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung."
     },
     {
       "typ": "luecke",
@@ -8516,7 +8540,8 @@
       "text": "Die Einstufung als 'wichtigste' Versicherung ist ein Superlativ ohne messbare Datenbasis; die Branchenübersicht führt den Bereich lediglich als eines von vielen Themen.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die Privathaftpflicht bleibt 2026 die wichtigste freiwillige Versicherung."
     },
     {
       "typ": "luecke",
@@ -8549,7 +8574,8 @@
       "text": "Die konkreten Kostenspannen für den Austausch von Schließanlagen (3.000 bis 15.000 Euro) werden als Marktfakten ohne Quellenbeleg angeführt.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "In einem großen Haus kann der Tausch Kosten von ca. 3.000 € bis 15.000 € verursachen."
     },
     {
       "typ": "luecke",
@@ -8571,7 +8597,8 @@
       "text": "Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-14 21:30 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Guter Schutz ist schon für 4 bis 8 € im Monat erhältlich."
     },
     {
       "id": "b6d1d3aaa8939d507c5c",
@@ -8648,7 +8675,8 @@
       "text": "Die genannten Jahresbeiträge für Single-, Paar- und Familientarife sind Marktdaten in Fakten-Positur, für die in der Branchenübersicht des GDV keine Belege vorliegen.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "| Single | ca. 45 € bis 75 € | | Paar | ca. 55 € bis 95 € | | Familie | ca. 65 € bis 125 € |"
     },
     {
       "typ": "luecke",
@@ -8769,7 +8797,8 @@
       "text": "Es fehlt die Einordnung der Marktsituation: Rund acht Millionen Wohngebäude in Deutschland sind aktuell nicht gegen Hochwasser oder Starkregen versichert.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Viele Eigentümer halten das für ein Spezialfall-Thema."
     },
     {
       "typ": "luecke",
@@ -8813,7 +8842,8 @@
       "text": "Elementarschutz ist oft ein extra Baustein.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-14 21:31 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Elementarschutz ist oft ein extra Baustein."
     },
     {
       "typ": "luecke",
@@ -8846,7 +8876,8 @@
       "text": "Der Artikel nennt die Klimakrise nicht als zentralen Treiber für das wachsende finanzielle Risiko durch zunehmendes Extremwetter.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Warum Elementarschutz heute so wichtig ist?"
     },
     {
       "typ": "praezision",
@@ -8879,7 +8910,8 @@
       "text": "Die Bewertung 'fair' ist ein Superlativ ohne messbare Daten; der Schutzmechanismus (Verzicht auf Leistungskürzung) muss konkret benannt werden.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Gute Tarife regeln grobe Fahrlässigkeit fair."
     },
     {
       "typ": "luecke",
@@ -8956,7 +8988,8 @@
       "text": "Die Empfehlung des 'soliden Mitteltarifs' ist ein Pauschalurteil ohne Datengrundlage oder eigene Messung.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Häufig ist es der solide Mitteltarif mit guten Klauseln."
     },
     {
       "id": "de2155e8bea3393a4885",
@@ -8989,7 +9022,8 @@
       "text": "Die Behauptung einer garantierten Versorgung ist rechtlich zu weitgehend; die Bundesnetzagentur führt lediglich Unternehmenspflichten und die Grundversorgung als Aufsichtsthemen auf.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
       "zuletzt_gesehen": "2026-11-20 13:37 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Dank der Regelungen im TKG ist eine unterbrechungsfreie Versorgung garantiert."
     },
     {
       "id": "ae71596724d7a243217b",
@@ -9000,7 +9034,8 @@
       "text": "Der Artikel ignoriert die regulatorisch und technisch relevante Kupfer-Glas-Migration, welche die langfristige Verfügbarkeit und den Wechselzwang von DSL-Anschlüssen maßgeblich beeinflusst.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
       "zuletzt_gesehen": "2026-11-20 13:37 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "DSL / VDSL: Die bewährte Technik über das Telefonnetz ist bundesweit meist in über 95 % der Haushalte verfügbar im Modellfall."
     },
     {
       "typ": "praezision",
@@ -9072,7 +9107,8 @@
       "text": "Der Artikel versäumt es, den gesetzlichen Regulierungsrahmen (z. B. Entschädigung bei Wechselproblemen) zu nennen, obwohl die Fachseite der Aufsichtsbehörde als Beleg angeführt wird.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
       "zuletzt_gesehen": "2026-11-20 13:37 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "In der Regel übernimmt der neue Provider die Kündigung beim alten Anbieter. Er sorgt für einen nahtlosen Übergang. Das spart Nerven und verhindert Tage ohne Internet."
     },
     {
       "id": "f7b9c93c6a9be1368b06",
@@ -9083,7 +9119,8 @@
       "text": "Die Einstufung von Glasfaser als teure 'Premium-Variante' ist überholt, da neue Schnäppchentarife den Markt preislich verändern.",
       "beleg": "https://www.heise.de/ratgeber/Router-Vertragslaufzeit-Tempo-So-finden-Sie-den-richtigen-Glasfasertarif-11526708.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
       "zuletzt_gesehen": "2026-11-20 13:37 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Glasfaser (FTTH) ist die Premium-Variante. Sie bietet nicht nur enorme Download-Raten. Vor allem bietet sie einen überlegenen Upload."
     },
     {
       "typ": "luecke",
@@ -9204,7 +9241,8 @@
       "text": "Angaben zur Selbstbeteiligung von 900 € bis 1.500 € sind nicht durch die Quelle gestützt.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
       "zuletzt_gesehen": "2026-11-29 13:51 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die vertragliche **Selbstbeteiligung** im Schadensfall (oft 900 € bis 1.500 €) (als Beispielwert)"
     },
     {
       "id": "86eddc83fca5e493c162",
@@ -9215,7 +9253,8 @@
       "text": "Die Aussage, dass die Kaution 3 bis 21 Werktage blockiert bleibt, ist nicht belegt.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
       "zuletzt_gesehen": "2026-11-29 13:51 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Das dauert 3 bis 21 Werktage. Trotzdem ist Vorsicht nötig."
     },
     {
       "id": "89adecebaae75c147402",
@@ -9244,7 +9283,8 @@
       "text": "Preisangaben für Zusatzfahrer (8 €–15 € pro Tag) fehlen einer fundierten Quelle.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
       "zuletzt_gesehen": "2026-11-29 13:51 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Für einen **Zusatzfahrer** zahlen viele 8 € bis 15 € pro Tag; das ist ein Modellwert."
     },
     {
       "id": "dc6c6317742d5982ffa4",
@@ -9255,7 +9295,8 @@
       "text": "Keine Quelle belegt die genannte Kautionshöhe von 900 € bis 2.500 € bei Mietwagen.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
       "zuletzt_gesehen": "2026-11-29 13:51 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Der Vermieter verlangt eine **Kaution zwischen 900 € und 2.500 €**; das ist ein Modellwert."
     },
     {
       "typ": "praezision",
@@ -9396,7 +9437,8 @@
       "text": "Behauptung 'kein üblicher Wechselgewinn' ohne Daten",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
       "zuletzt_gesehen": "2026-11-20 13:37 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die Differenz beträgt hier 25 € pro Monat. Sie ist kein üblicher Wechselgewinn."
     },
     {
       "id": "3e0c5fa74179e97866b8",
@@ -9407,7 +9449,8 @@
       "text": "Preisangabe 9,99 € monatlich ohne Quelle",
       "beleg": "https://www.heise.de/news/Glasfaserausbau-Kupfer-steht-halt-im-Weg-11531556.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "zuletzt_gesehen": "2026-11-20 13:37 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein neuer Tarif kostet angenommen 9,99 € monatlich für 24 Monate, ohne Anschlussgebühr."
     },
     {
       "id": "ae90ebae2842ff9f97f1",
@@ -9418,7 +9461,8 @@
       "text": "Aussage über Downloadwert vs Gesprächsqualität ohne Beleg",
       "beleg": "https://www.heise.de/ratgeber/Router-Vertragslaufzeit-Tempo-So-finden-Sie-den-richtigen-Glasfasertarif-11526708.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
       "zuletzt_gesehen": "2026-11-20 13:37 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein hoher Downloadwert auf dem Gehweg sagt wenig über die Gesprächsqualität am Schreibtisch."
     },
     {
       "id": "b2611d9120121d0ad785",
@@ -9429,7 +9473,8 @@
       "text": "Empfehlung, nicht den günstigsten Tarif zu wählen, fehlt Beleg",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
       "zuletzt_gesehen": "2026-11-20 13:37 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Du brauchst nicht den günstigsten Handytarif auf einer Liste, sondern einen, der dort funktioniert, wo du ihn nutzt."
     },
     {
       "id": "fcb8168c18bd423c5180",
@@ -9440,7 +9485,8 @@
       "text": "Unterschiedliche Aufgaben von 2‑Jahres‑ vs monatlich kündbarem Vertrag ohne Beleg",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
       "zuletzt_gesehen": "2026-11-20 13:37 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein auf zwei Jahre gebundener Vertrag und ein monatlich kündbarer Tarif erfüllen unterschiedliche Aufgaben."
     },
     {
       "id": "3ad12cdcf94bd8459bd8",
@@ -9451,7 +9497,8 @@
       "text": "Bei der Erläuterung von Vermittlungsportalen fehlt die Einordnung als 'Kreditdienstleistungsinstitute', die die Bundesbank als spezifischen Aspekt der Finanzaufsicht führt.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
       "zuletzt_gesehen": "2026-11-21 12:58 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein Portal kann die Eröffnung erleichtern, ist aber nicht zwingend die Bank, bei der dein Guthaben liegt."
     },
     {
       "typ": "praezision",
@@ -9578,7 +9625,8 @@
       "text": "Die Frist von acht Wochen gilt für autorisierte Lastschriften (ohne Angabe von Gründen). Bei unautorisierten Lastschriften (ohne Mandat) beträgt die gesetzliche Frist zur Rückgabe 13 Monate.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-21 12:59 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "unberechtigte Abbuchungen kannst du innerhalb von acht Wochen zurückgeben."
     },
     {
       "id": "32f827af8f4695488e97",
@@ -9589,7 +9637,8 @@
       "text": "Banken dürfen vom Zahler (Kontoinhaber) in der Regel kein Entgelt für eine Rücklastschrift verlangen, die mangels Deckung oder wegen eines berechtigten Widerspruchs erfolgt.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-21 12:59 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Möglich sind Entgelte, die im Preis- und Leistungsverzeichnis stehen."
     },
     {
       "id": "642d9c53e557ff642257",
@@ -9600,7 +9649,8 @@
       "text": "Es fehlt der Hinweis auf die gesetzliche 13-Monats-Frist gemäß Zahlungsdiensterecht (PSD2) für die Meldung nicht autorisierter oder fehlerhafter Kartenzahlungen.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-21 12:59 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Bewahre Kassenzettel bei größeren Beträgen auf, bis die Buchung auf dem Auszug erscheint."
     },
     {
       "id": "8230373c2c33722d66d8",
@@ -9611,7 +9661,8 @@
       "text": "Die Bezeichnung als 'wirksamste Maßnahme' ist ein Superlativ ohne messbare Datenbasis oder Vergleich mit anderen Sicherheitsmechanismen.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-21 12:59 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die wirksamste Maßnahme kostet nichts. Stelle in deiner Banking-App die Benachrichtigung für Umsätze ein."
     },
     {
       "id": "efee7b0cefffa501cc57",
@@ -9622,7 +9673,8 @@
       "text": "Stromabschläge sind untypisch für Daueraufträge, da sich die Beträge nach Jahresabrechnungen meist ändern; hier ist die Lastschrift der Standard, um Zahlungsfehler zu vermeiden.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-21 12:59 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Typische Fälle sind Miete und Stromabschlag."
     },
     {
       "id": "dc1e5d50a58f50e0ade1",
@@ -9633,7 +9685,8 @@
       "text": "Die verlinkte Seite der Bundesnetzagentur ist eine reine Navigations-Übersicht und enthält keine der im Text versprochenen Beschreibungen zu Tarifbestandteilen oder Preisregelungen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "zuletzt_gesehen": "2026-11-21 12:59 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Wie Preise und Tarifbestandteile geregelt sind, beschreibt die Bundesnetzagentur"
     },
     {
       "id": "def8ad23c34566c795fe",
@@ -9644,7 +9697,8 @@
       "text": "Die Verknüpfung der HT/NT-Definition mit der Bundesnetzagentur ist unpräzise, da die verlinkte Seite lediglich eine Themenübersicht ohne fachliche Definitionen darstellt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "zuletzt_gesehen": "2026-11-21 12:59 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein Doppeltarifzähler hat zwei Zählwerke: Hochtarif (HT) für die teuren Zeiten und Niedertarif (NT) für die günstigen."
     },
     {
       "id": "19a724ba20628f34cd01",
@@ -9655,7 +9709,8 @@
       "text": "Eine feste Frist für die Entstörung nennt das Gesetz nicht.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-21 12:59 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Eine feste Frist für die Entstörung nennt das Gesetz nicht."
     },
     {
       "id": "4126d33a9dd92716b286",
@@ -9666,7 +9721,8 @@
       "text": "Ein unentschuldigter no-show zählt nur, wenn du ihn zeitnah meldest.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
       "zuletzt_gesehen": "2026-11-21 12:59 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein unentschuldigter no-show zählt nur, wenn du ihn zeitnah meldest."
     },
     {
       "id": "67fbe0b49bb4e6bb48b7",
@@ -9677,7 +9733,8 @@
       "text": "Die Pflichten aus dem TKG gelten für alle Zugangsarten.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-21 12:59 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die Pflichten aus dem TKG gelten für alle Zugangsarten. Der Weg zur Behebung ist je nach Technik verschieden."
     },
     {
       "id": "cb5f849bfd26ad8121eb",
@@ -9688,7 +9745,8 @@
       "text": "Der Anbieter muss die Störung beheben; eine pauschale Wartezeit gibt es nicht, aber eine Pflicht zur zeitnahen Entstörung.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-21 12:59 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Der Anbieter muss die Störung beheben; eine pauschale Wartezeit gibt es nicht, aber eine Pflicht zur zeitnahen Entstörung."
     },
     {
       "id": "f108d554ff8861370b64",
@@ -9699,7 +9757,8 @@
       "text": "Bei einem längeren Ausfall hast du zwei Hebel: die Gutschrift für die ausgefallene Leistung und bei einigen Verzögerungen die Entschädigung.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-21 12:59 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Bei einem längeren Ausfall hast du zwei Hebel: die Gutschrift für die ausgefallene Leistung und bei einigen Verzögerungen die Entschädigung."
     },
     {
       "typ": "luecke",
@@ -10054,7 +10113,8 @@
       "text": "Angestellte reichen oft drei bis sechs Monatsausgaben als Sicherheit",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
       "zuletzt_gesehen": "2026-11-21 13:00 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Für Angestellte reichen oft drei bis sechs Monatsausgaben als Sicherheit."
     },
     {
       "id": "e0293a43782c64955b27",
@@ -10065,7 +10125,8 @@
       "text": "Selbstständige sollten sechs‑ bis zwölf‑Monats‑Ausgaben als Reserve planen",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
       "zuletzt_gesehen": "2026-11-21 13:00 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Selbstständige planen besser mit sechs bis zwölf Monatsausgaben."
     },
     {
       "typ": "luecke",
@@ -10247,7 +10308,8 @@
       "text": "Besonders wichtig ist der 30. November bei der Kfz-Versicherung.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
       "zuletzt_gesehen": "2026-11-29 13:52 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Besonders wichtig ist der **30. November** bei der Kfz-Versicherung."
     },
     {
       "id": "1f9b85c9394071bcfeab",
@@ -10258,7 +10320,8 @@
       "text": "Ein guter Jahresend-Check spart oft 100 € bis 500 € pro Jahr.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
       "zuletzt_gesehen": "2026-11-29 13:52 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein guter Jahresend-Check spart oft **100 € bis 500 € pro Jahr**."
     },
     {
       "id": "2df328fc6b17096cfd22",
@@ -10269,7 +10332,8 @@
       "text": "Sonderkündigungsrecht bei Beitragserhöhung ohne Mehrleistung.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
       "zuletzt_gesehen": "2026-11-29 13:52 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Eine Beitragserhöhung ohne Mehrleistung kann ein **Sonderkündigungsrecht** auslösen."
     },
     {
       "id": "f88f01e9d45f072a21cf",
@@ -10280,7 +10344,8 @@
       "text": "Viele Versicherer passen Beiträge zum Jahresende an.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
       "zuletzt_gesehen": "2026-11-29 13:52 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Viele Versicherer passen Beiträge zum Jahresende an."
     },
     {
       "typ": "luecke",
@@ -10502,7 +10567,8 @@
       "text": "Das BaFin-Portal dient dem individuellen Konditionsvergleich; die Nennung eines festen Durchschnittswerts von 11,30 % ist ohne Verweis auf eine statistische Erhebung der BaFin unpräzise.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Der Dispo verlangt dafür im Schnitt 11,30 % Zinsen im Jahr."
     },
     {
       "id": "526a87b98ac99aaf1ea0",
@@ -10513,7 +10579,8 @@
       "text": "Für die pauschale Ersparnis von einem Prozentpunkt bei zweckgebundenen Autokrediten fehlt ein Beleg in der zitierten Verbraucherzentrale-Quelle.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Autokredit (zweckgebunden): oft rund 1 Prozentpunkt günstiger als der freie Ratenkredit derselben Bank."
     },
     {
       "id": "818616e120e6e290b61a",
@@ -10524,7 +10591,8 @@
       "text": "Ein Ratenkredit kostet laut Bundesbank im Schnitt nur 7,60 % – und löst den Dispo mit einer einzigen Überweisung ab.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-18 10:45 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein Ratenkredit kostet laut Bundesbank im Schnitt nur 7,60 % – und löst den Dispo mit einer einzigen Überweisung ab."
     },
     {
       "typ": "luecke",
@@ -10557,7 +10625,8 @@
       "text": "Der spezifische Marktwert für Schaufensterzinsen (0,68 %) wird durch die MFI-Zinsstatistik nicht gedeckt, da diese lediglich gewichtete Durchschnittszinsen ausweist.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die Werbung zeigt Schaufensterzinsen ab 0,68 %."
     },
     {
       "id": "1c3aa96470048753c59a",
@@ -10722,7 +10791,8 @@
       "text": "Referenzwerte für die Grundsumme werden ohne Nennung eines Absenders (z. B. laut Verbraucherzentrale) aufgeführt, was die Nachvollziehbarkeit der Empfehlung schwächt.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Kinder: oft mindestens 100.000 €"
     },
     {
       "id": "246a9785c898ac3bbac6",
@@ -10733,7 +10803,8 @@
       "text": "Es fehlt die Erwähnung der zuständigen Aufsichtsbehörde (BaFin) als Teil des notwendigen Regulierungsrahmens für private Versicherungsunternehmen.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Was eine gute Grundsumme ausmacht"
     },
     {
       "id": "58e3ef65f211c3e8fac4",
@@ -10821,7 +10892,8 @@
       "text": "Die als GDV-Standard deklarierten Prozentsätze der Gliedertaxe werden durch die GDV-Fundstelle nicht gestützt; diese enthält lediglich eine Themenübersicht ohne konkrete Tabellenwerte.",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Hand | 55 % | 70 % (Beispiel)"
     },
     {
       "typ": "luecke",
@@ -10854,7 +10926,8 @@
       "text": "Der Ratgeber nennt keine konkreten Fristen für die Feststellung der Invalidität (üblich sind 12 oder 15 Monate), was für den Leser ein hohes Risiko für den Verlust von Leistungsansprüchen bedeutet.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "bis wann ein Dauerschaden festgestellt sein muss"
     },
     {
       "typ": "luecke",
@@ -10909,7 +10982,8 @@
       "text": "Die Einstufung als 'gute Tarife' erfolgt ohne messbare Datenbasis oder Verweis auf eine spezifische Untersuchungsmethodik.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Gute Zahnzusatz-Tarife leisten oft 80 % bis 100 % – aber nur unter passenden Bedingungen."
     },
     {
       "id": "70e057d4ede390391955",
@@ -10942,7 +11016,8 @@
       "text": "Der konkrete Festzuschuss von 230 € wird als Marktfakt ohne Nennung des zugrunde liegenden Befundes oder einer behördlichen Quelle angeführt.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Festzuschuss der Kasse | 230 €"
     },
     {
       "id": "a76760c3c79658bf7d5d",
@@ -10953,7 +11028,8 @@
       "text": "Es fehlt der Hinweis auf den relevanten Regulierungsrahmen (BaFin) für private Zusatzversicherungen, der für die Einordnung der Leistungsversprechen wesentlich ist.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Genau deshalb ist die Zahnzusatzversicherung für viele gesetzlich Versicherte kein Nischenthema, sondern ein echter Kostenpuffer."
     },
     {
       "id": "abda107da50f6ba21186",
@@ -11529,7 +11605,8 @@
       "text": "Die Nebenkostenvorauszahlung wird als feste Größe behandelt. Sie ist eine Prognose. Am Ende des Jahres wird abgerechnet, und die Abweichung kann in beide Richtungen gehen.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-29 13:45 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die Nebenkostenvorauszahlung wird als feste Größe behandelt. Sie ist eine Prognose. Am Ende des Jahres wird abgerechnet, und die Abweichung kann in beide Richtungen gehen."
     },
     {
       "id": "42ccdfc1be1b43090a40",
@@ -11540,7 +11617,8 @@
       "text": "Ein niedriger Startpreis mit teurem Gerät und hoher Folgegebühr ist über 24 Monate nicht günstiger als ein höherer Preis ohne Zusatzkosten; das ist ein Modellwert.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-29 13:45 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein niedriger Startpreis mit teurem Gerät und hoher Folgegebühr ist über 24 Monate nicht günstiger als ein höherer Preis ohne Zusatzkosten; das ist ein Modellwert."
     },
     {
       "id": "a67440a0785b3016ff83",
@@ -11551,7 +11629,8 @@
       "text": "Ein Wechsel ist heute meist in wenigen Wochen erledigt.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-29 13:45 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein Wechsel ist heute meist in wenigen Wochen erledigt."
     },
     {
       "id": "c92de62eaad3f27928c1",
@@ -11562,7 +11641,8 @@
       "text": "Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kannst du mit einem Monat Vorlauf aussteigen.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-29 13:45 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kannst du mit einem Monat Vorlauf aussteigen."
     },
     {
       "typ": "praezision",
@@ -11795,7 +11875,8 @@
       "slug": "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen",
       "fassung_sha256": "d625ec0e9d12dfeb5c2b213c7e42b52673df6033efb58187d46527995606ba06",
       "text_sha256": null,
-      "zuletzt_gesehen": "2026-11-03 12:18 UTC"
+      "zuletzt_gesehen": "2026-11-03 12:18 UTC",
+      "stelle": "Die Verbraucherzentrale beschreibt, dass sich eine Pauschalreise unter bestimmten Bedingungen auf eine andere Person übertragen lässt."
     },
     {
       "typ": "luecke",
@@ -11805,7 +11886,8 @@
       "slug": "2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen",
       "fassung_sha256": "d625ec0e9d12dfeb5c2b213c7e42b52673df6033efb58187d46527995606ba06",
       "text_sha256": null,
-      "zuletzt_gesehen": "2026-11-03 12:18 UTC"
+      "zuletzt_gesehen": "2026-11-03 12:18 UTC",
+      "stelle": "Die Verbraucherzentrale empfiehlt, größere Ausgaben vorauszuplanen und das eigene Budget im Blick zu behalten."
     },
     {
       "typ": "luecke",
@@ -11909,7 +11991,8 @@
       "text": "Die Rendite-Referenzwerte für ETFs (6-8 % p.a.) fehlen in der als Beleg angeführten Destatis-Quelle.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
       "zuletzt_gesehen": "2026-11-29 13:46 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Aktien‑ETF | 6‑8 % p.a. | < 0,2 % | 10 Jahre"
     },
     {
       "id": "c19ec1b8325fb81bbc80",
@@ -11920,7 +12003,8 @@
       "text": "Die aktuelle Inflationsrate liegt laut Statistisches Bundesamt bei 2,8 %, nicht bei 3,3 %.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
       "zuletzt_gesehen": "2026-11-29 13:46 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Bei einer jährlichen Teuerung von 3,3 % (Statistisches Bundesamt) sind die 7 200 € nach einem Jahr real nur noch rund 6 970 € wert."
     },
     {
       "id": "dfa55d97d9b577fe159f",
@@ -11931,7 +12015,8 @@
       "text": "Die Verbraucherpreise für Energie sind laut Destatis um 12,7 % gestiegen, nicht um 14,9 %.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
       "zuletzt_gesehen": "2026-11-29 13:46 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die Energiepreise sind zuletzt stark gestiegen – um 14,9 % laut Statistischem Bundesamt."
     },
     {
       "id": "e842978458239495ff7a",
@@ -11942,7 +12027,8 @@
       "text": "Der Referenzwert für den Notgroschen (3–6 Monatsgehälter) wird ohne Fundstelle in der Quelle genannt.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
       "zuletzt_gesehen": "2026-11-29 13:46 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die gängige Faustregel empfiehlt 3–6 Monatsgehälter – je nach deiner Risikolage."
     },
     {
       "typ": "luecke",
@@ -12008,7 +12094,8 @@
       "text": "Die pauschale Behauptung zu Preisunterschieden zwischen Standardtarifen und Angeboten ist ein Marktdatum ohne Beleg oder eigene Messung (Regel 9a/9e).",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
       "zuletzt_gesehen": "2026-11-19 13:50 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Meistens ist dieser Wert viel höher als das Angebot."
     },
     {
       "id": "d9d3004fbc05895c3f79",
@@ -12019,7 +12106,8 @@
       "text": "Die Aussage zum steigenden Strompreis ist unpräzise; die Quelle belegt einen konkreten Anstieg der Energiepreise um +12,7 %.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
       "zuletzt_gesehen": "2026-11-19 13:50 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Der Strompreis klettert spürbar."
     },
     {
       "typ": "luecke",
@@ -12272,7 +12360,8 @@
       "text": "Die technischen Referenzwerte für den Stand-by-Verbrauch aktueller Geräte (0,5 bis 2 Watt) sind in der angegebenen Quelle nicht enthalten.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "zuletzt_gesehen": "2026-11-29 13:47 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Unterhaltungselektronik zieht im Stand‑by meist nur zwischen 0,5 und 2 Watt, wie die Bundesnetzagentur erläutert."
     },
     {
       "id": "65cbd6b49d9411a61efa",
@@ -12283,7 +12372,8 @@
       "text": "Eine offizielle Empfehlung der Bundesnetzagentur zur Amortisationsdauer von fünf Jahren für Neukäufe ist auf der verlinkten Fachseite nicht belegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "zuletzt_gesehen": "2026-11-29 13:47 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die Bundesnetzagentur empfiehlt als Orientierung: Investitionen in energieeffiziente Geräte sollten sich innerhalb von höchstens fünf Jahren rechnen."
     },
     {
       "id": "7bd31e392d1d9688e752",
@@ -12294,7 +12384,8 @@
       "text": "Der als Marktfakt dargestellte Durchschnittspreis von 40 Cent/kWh für Haushalte wird auf der angegebenen Quellseite nicht aufgeführt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "zuletzt_gesehen": "2026-11-29 13:47 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Bei rund 40 Cent pro Kilowattstunde – dem Durchschnitt für Haushalte laut Bundesnetzagentur – kostet das 1,44 €"
     },
     {
       "typ": "luecke",
@@ -12573,7 +12664,8 @@
       "text": "Die Kautionsspanne von 500 bis 2.000 € ist ein unbelegter Marktwert; die angegebene Quelle [1] ist eine allgemeine Übersichtsseite ohne diese Daten.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Oft liegt sie zwischen 500 € und 2.000 €."
     },
     {
       "typ": "praezision",
@@ -12606,7 +12698,8 @@
       "text": "Das Vergleichsversprechen des Portals ist ohne Auswahlkriterien unpräzise; Preisgestaltungen im Reisebereich können laut vzbv intransparent sein.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Das Portal zeigt dir viele Angebote von verschiedenen Firmen. Du kannst Preise und Regeln direkt nebeneinander sehen."
     },
     {
       "typ": "praezision",
@@ -12639,7 +12732,8 @@
       "text": "Der für Tankkosten relevante Regulierungsrahmen (geplanter Spritpreisdeckel zur Entlastung) wird trotz Bezug zu hohen Spritgebühren nicht erwähnt.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die Firmen verlangen viel Geld für das Tanken vor Ort."
     },
     {
       "id": "fe79ee5a2bf2b3327258",
@@ -12650,7 +12744,8 @@
       "text": "Die 'Faustregel' zur Preisobergrenze von Zusatzoptionen (ein Drittel der Miete) ist ein unbelegter Marktwert ohne Fundstelle.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die Faustregel lautet: Jede Zusatzoption sollte höchstens ein Drittel der Miete kosten."
     },
     {
       "typ": "praezision",
@@ -12988,7 +13083,8 @@
       "text": "In der Grundversorgung gilt eine eigene Kündigungsfrist von zwei Wochen.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-29 13:47 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "In der Grundversorgung gilt eine eigene Kündigungsfrist von zwei Wochen."
     },
     {
       "id": "a9eaa90195f4fcc7040c",
@@ -12999,7 +13095,8 @@
       "text": "Beim Strom ist der technische Wechsel seit dem 6. Juni 2025 an Werktagen binnen 24 Stunden möglich (Q2). Eine solche Frist nennt diese Seite für Gas nicht.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "zuletzt_gesehen": "2026-11-29 13:47 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Beim Strom ist der technische Wechsel seit dem 6. Juni 2025 an Werktagen binnen 24 Stunden möglich (Q2). Eine solche Frist nennt diese Seite für Gas nicht."
     },
     {
       "id": "b99b6a98ae803ac9e431",
@@ -13010,7 +13107,8 @@
       "text": "Ein Portal zeigt eine Auswahl, nicht den gesamten Markt.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-29 13:47 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein Portal zeigt eine Auswahl, nicht den gesamten Markt."
     },
     {
       "typ": "luecke",
@@ -13341,7 +13439,8 @@
       "text": "Die Grundversorgung ist gesetzlich geregelt. Jeder Haushalt bekommt dort Gas.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-14 21:32 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die Grundversorgung ist gesetzlich geregelt. Jeder Haushalt bekommt dort Gas."
     },
     {
       "typ": "praezision",
@@ -13404,7 +13503,8 @@
       "text": "Die Aussage zum Bankenverdienst ignoriert die aktuelle Profitabilitätslage (Aufwand/Ertrag-Relation 52,45 %, Eigenkapitalrendite 10,64 %), die Gebührenmodelle beeinflusst.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die Banken verdienen ihr Geld eher mit Krediten oder Dispozinsen."
     },
     {
       "id": "7406eaba3aa749c46f4b",
@@ -13435,7 +13535,8 @@
       "text": "Die Empfehlung eines Portals als 'unabhängig' ohne Angabe von Auswahlkriterien oder Marktabdeckung ist unpräzise; Portale zeigen systembedingt nur eine Auswahl.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Für deinen persönlichen Vergleich empfehle ich CHECK24 als unabhängiges Vergleichsportal."
     },
     {
       "id": "1c16fbf05dbe78d0d01d",
@@ -13446,7 +13547,8 @@
       "text": "Die Modellrechnung nutzt 0,40 €/kWh als Basis; die als Beleg angeführte Seite der Bundesnetzagentur ist eine reine Themenübersicht ohne die erforderlichen Marktdaten oder Referenzpreise.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Annahme 3: Der Strompreis liegt bei 0,40 € pro kWh."
     },
     {
       "id": "44f5c5a9286b731dc6f3",
@@ -13479,7 +13581,8 @@
       "text": "Die Darstellung als „Versicherung gegen steigende Energiepreise“ ist riskant, da selbst langjährige Preisgarantien durch Anbieter-Lieferstopps (Fall „grüüün“) hinfällig werden können.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Das ist wie eine Versicherung gegen steigende Energiepreise. Je teurer der Strom wird, desto schneller rechnet sich dein neues Gerät."
     },
     {
       "id": "567db5c17f67e9e010a9",
@@ -13490,7 +13593,8 @@
       "text": "Der Strompreis liegt bei 0,40 € pro kWh.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-14 21:33 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Der Strompreis liegt bei 0,40 € pro kWh."
     },
     {
       "id": "b8daa43b3e0dff34b404",
@@ -13501,7 +13605,8 @@
       "text": "Der Artikel empfiehlt den Anbieterwechsel, lässt aber die für 49 % der Haushalte unklare Unterscheidung zwischen Grundversorgung und Sonderverträgen sowie deren Preisunterschiede aus.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Oft suchen wir die Schuld beim Stromanbieter oder bei den steigenden Preisen."
     },
     {
       "id": "cf3382a7c7895a57c72f",
@@ -13534,7 +13639,8 @@
       "text": "Ab drei Stunden Verspannung am Endziel kann ein Anspruch auf Ausgleich bestehen; das ist ein Modellwert.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ab drei Stunden Verspätung am Endziel kann ein Anspruch auf Ausgleich bestehen; Ausnahmen sind möglich; das ist ein Modellwert."
     },
     {
       "id": "b447cbb719ea82e21b45",
@@ -13545,7 +13651,8 @@
       "text": "Schlichtungsstelle Reise & Verkehr bzw. Schlichtungsstelle Luftverkehr beim Bundesamt für Justiz sind zuständig.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "In Deutschland kommen je nach Fluggesellschaft die Schlichtungsstelle Reise & Verkehr oder die Schlichtungsstelle Luftverkehr beim Bundesamt für Justiz infrage."
     },
     {
       "id": "c46e3ad3642e88b45deb",
@@ -13556,7 +13663,8 @@
       "text": "Du hast in Deutschland drei Jahre Zeit für die Forderung.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "In Deutschland gilt grundsätzlich die regelmäßige Verjährungsfrist von drei Jahren; das ist ein Beispielwert."
     },
     {
       "typ": "luecke",
@@ -14196,7 +14304,8 @@
       "text": "Ein Haus braucht immer einen gewissen Luftaustausch; hermetisches Verschließen erhöht Luftfeuchtigkeit",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "zuletzt_gesehen": "2026-11-29 13:53 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Dichte deine Wohnung niemals zu stark ab. Ein Haus braucht immer einen gewissen Luftaustausch. Wenn du jedes Fenster hermetisch verschließt, steigt die Luftfeuchtigkeit."
     },
     {
       "id": "33bbada850220b68555f",
@@ -14207,7 +14316,8 @@
       "text": "Abdichten reduziert Schall von außen",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "zuletzt_gesehen": "2026-11-29 13:53 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ja, ein dichter Rahmen hält auch Schallwellen effektiv zurück."
     },
     {
       "id": "ad78f8828672acd54a15",
@@ -14218,7 +14328,8 @@
       "text": "Schaumstoffstreifen halten nur 1‑2 Jahre",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "zuletzt_gesehen": "2026-11-29 13:53 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "In einer Beispielrechnung halten einfache Schaumstoffstreifen oft nur 1 bis 2 Jahre."
     },
     {
       "typ": "luecke",
@@ -14911,7 +15022,8 @@
       "text": "Der Artikel nutzt einen Pauschalpreis von 30 Cent/kWh als Marktfakt ohne Quellenbeleg. Referenzwerte für den Energiemarkt unterliegen der Aufsicht der Bundesnetzagentur.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "zuletzt_gesehen": "2026-11-19 13:50 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Bei einem durchschnittlichen Strompreis von 30 Cent pro kWh kostet das 60 €."
     },
     {
       "id": "517fa8859b484cd76465",
@@ -14922,7 +15034,8 @@
       "text": "Der relevante Regulierungsrahmen für den Energiemarkt und die damit verbundenen Unternehmenspflichten gegenüber Verbrauchern werden nicht erwähnt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "zuletzt_gesehen": "2026-11-19 13:50 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Tarifwechsel ohne Kündigungsfrist | Vorzeitige Vertragsstrafen | Kündigungsfenster im 4K‑Prüfpfad sichern"
     },
     {
       "id": "e11e305aefae61e25820",
@@ -14933,7 +15046,8 @@
       "text": "Die Empfehlung eines einzelnen Portals zur Prüfung von Förderungen oder Tarifen suggeriert eine Marktvollständigkeit, die ohne Nennung von Auswahlkriterien unpräzise ist.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "zuletzt_gesehen": "2026-11-19 13:50 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Informiere dich bei deiner Kommune oder über CHECK24, wo aktuelle Förderungen gelistet sind."
     },
     {
       "typ": "luecke",
@@ -15032,7 +15146,8 @@
       "text": "Es fehlt der Hinweis auf die Bundesnetzagentur als zuständige Aufsichtsbehörde für den Energiemarkt, die den regulatorischen Rahmen für Unternehmen und Technik setzt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Es gibt EU-Verordnungen für den Standby-Verbrauch neuer Geräte."
     },
     {
       "id": "de349e7f0b85fe80a85f",
@@ -15054,7 +15169,8 @@
       "text": "Die Empfehlung zum Anbieterwechsel ignoriert das Risiko kurzfristiger Lieferstopps trotz Preisgarantien, was aktuell Gegenstand von Sammelklage-Prüfungen gegen Anbieter wie grüüün ist.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Verpasse nicht den Moment, in dem du zu einem günstigeren Anbieter wechseln kannst. Das ist oft der größte Hebel bei den Fixkosten."
     },
     {
       "id": "f677f571854e9acd6889",
@@ -15065,7 +15181,8 @@
       "text": "Der Ratgeber lässt die für den Preisvergleich essenzielle Unterscheidung zwischen Grundversorgung und Sonderverträgen aus, die laut Gutachten 49 % der Haushalte nicht bekannt ist.",
       "beleg": "",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein systematischer Check der Energieverträge ergänzt die technische Ersparnis ideal."
     },
     {
       "id": "05386fbefbe0bd793d3d",
@@ -16913,7 +17030,8 @@
       "text": "Die geforderte Stabilität der Banken lässt sich für 2026 quantifizieren: Die harte Kernkapitalquote bedeutender Institute lag im dritten Quartal 2026 bei 15,74 %.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Lege dein Geld nur bei Banken an, die einer stabilen Einlagensicherung unterliegen."
     },
     {
       "id": "627d64baa421db18582a",
@@ -16924,7 +17042,8 @@
       "text": "Für die Kalkulation der Reservehöhe ist die Einkommensentwicklung relevant; der EZB-Wage-Tracker prognostiziert für 2027 ein Wachstum der Tarifverdienste von 2,7 %.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Berechne deine fixen monatlichen Ausgaben und multipliziere sie mit drei. Das ist dein minimaler Zielbetrag."
     },
     {
       "typ": "praezision",
@@ -16957,7 +17076,8 @@
       "text": "Die Inflation wird im Artikel als abstraktes Risiko beschrieben; laut Bundesbank-Prognose vom Dezember 2026 bleibt sie jedoch konkret „erhöht“, was den Handlungsdruck für die Verzinsung des Notgroschens verschärft.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
       "zuletzt_gesehen": "2026-12-19 10:16 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die Inflation knabbert den Wert langsam auf."
     },
     {
       "typ": "luecke",
@@ -17837,7 +17957,8 @@
       "text": "Der angenommene Strompreis von 0,30 €/kWh ist veraltet bzw. nicht belegt; aktuelle Preise liegen höher.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
       "zuletzt_gesehen": "2026-12-18 19:22 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Ein E‑Auto verbraucht 15 kWh/100 km bei 0,30 €/kWh → 13,50 € für Strom."
     },
     {
       "typ": "praezision",
@@ -17859,7 +17980,8 @@
       "text": "Keine Quelle, die belegt, dass Nachladen üblicherweise zum höheren Schnellladen‑Tarif abgerechnet wird.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
       "zuletzt_gesehen": "2026-12-18 19:22 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Der Anbieter berechnet das Nachladen meist zum höheren Schnellladen‑Tarif."
     },
     {
       "id": "b869a6e115f495e6d0a9",
@@ -17870,7 +17992,8 @@
       "text": "Behauptung, dass Strom an Normalladern generell günstiger als Benzin sei, fehlt jede belegbare Preisgrundlage.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
       "zuletzt_gesehen": "2026-12-18 19:22 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Strom ist in der Regel günstiger als Benzin, besonders an Normalladern."
     },
     {
       "typ": "luecke",
@@ -18318,7 +18441,8 @@
       "text": "Die Bezeichnung als 'Markt-Benchmarks' suggeriert eine Marktabdeckung ohne Nennung von Messgrößen, Datenbasis oder Auswahlkriterien.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
       "zuletzt_gesehen": "2026-11-19 13:52 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Hier sind die aktuellen Markt-Benchmarks für Festnetz- und Mobilfunkverträge in Deutschland:"
     },
     {
       "id": "b8885c27121a5cc10a85",
@@ -18329,7 +18453,8 @@
       "text": "Die BNetzA 'garantiert' die Weiterversorgung nicht selbst; sie überwacht die gesetzlichen Anbieterpflichten, die den technischen Prozess regeln.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
       "zuletzt_gesehen": "2026-11-19 13:52 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die Bundesnetzagentur garantiert die nahtlose Weiterversorgung beim Anbieterwechsel."
     },
     {
       "id": "5bf7111c673ee53be341",
@@ -18340,7 +18465,8 @@
       "text": "Superlativ „Mehrfach als Testsieger ausgezeichnet“ ohne messbare Daten oder Quelle.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-19 13:53 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "C24 Bank als Allround-Empfehlung: Mehrfach als Testsieger ausgezeichnet, mit gebührenfreier Kontoführung, Pocket-Unterkonten und automatischer Zinsgutschrift."
     },
     {
       "id": "b3c137c4bb2ebd44eb74",
@@ -18351,7 +18477,8 @@
       "text": "Keine Quelle für die Aussage, dass viele Banken Neukunden‑Zinsgarantien für drei bis sechs Monate bieten.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-19 13:53 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Zinsgarantie: Viele Banken bieten Neukunden garantierte Zinssätze für drei bis sechs Monate."
     },
     {
       "typ": "luecke",
@@ -18502,7 +18629,8 @@
       "text": "Angabe einer dreimonatigen Kündigungsfrist für die meisten Sachversicherungen (Haftpflicht, Hausrat) fehlt eine belegbare Quelle.",
       "beleg": "",
       "zuletzt_gesehen": "2026-11-29 13:48 UTC",
-      "herkunft": "dossier-nachlese"
+      "herkunft": "dossier-nachlese",
+      "stelle": "Die meisten Sachversicherungen (wie Haftpflicht oder Hausrat) haben eine Kündigungsfrist von drei Monaten zum Ablauf des Versicherungsjahres."
     },
     {
       "id": "360dbd44c71db04f43e0",
@@ -21081,5 +21209,10 @@
         "faktencheck: 2026-12-28"
       ]
     }
-  ]
+  ],
+  "anker_nachzug": {
+    "zeit": "2026-12-28 14:30 UTC",
+    "ergaenzt": 128,
+    "quelle": "data/research/artikel"
+  }
 }
