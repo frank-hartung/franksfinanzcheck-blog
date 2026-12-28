@@ -26,5 +26,50 @@
 # veralteten Haupt-Keywords „DSL Hacks“ den Titel nach `check_covers.py --fix`
 # zurücküberschrieben hatte. Nachdem Titel, Description, Keywords und Cover
 # synchronisiert sind, reproduziert das Cover pixelgenau ohne Ausnahme.
-stand: "2026-11-24"
-ausnahmen: []
+stand: "2026-12-28"
+# WARUM DIESE VIER (28.12.2026, Folge des Renderwechsels)
+# ----------------------------------------
+# Beim Wechsel des Pillow-Pins (13.0.0 → Patchwerk 13.0.1) hat der Renderer
+# eine andere FreeType mitgebracht; 180 Cover wurden daraufhin neu gerendert
+# (`cover_neu_rendern.py`, Warteschlange `data/cover_render_queue.json`).
+# Diese vier blieben übrig – nicht aus Trägheit, sondern weil `generate_covers`
+# sie zu Recht **verweigert**: Es sind deklarierte KI-Originale
+# (`cover.ai_generated: true`, `protected_paths()` in `ki_cover_provenienz.py`).
+# Ein Renderer darf ein KI-Erzeugnis nicht überschreiben; damit ist die
+# Pixelmessung für sie nicht führbar, und der Fall gehört benannt statt
+# weggeheilt.
+#
+# Die Beiträge stehen auf `draft: true` / `reserve: true`. Bei der
+# Veröffentlichung wird das Cover neu bewertet – entweder neu gerendert oder
+# mit neuer Begründung verlängert. Läuft `pruefung` ab, ist der Befund wieder
+# hart (fail-closed).
+ausnahmen:
+  - slug: "2026-12-26-waeschetrockner-kosten-im-vergleich"
+    grund: >-
+      KI-Original (cover.ai_generated=true): `generate_covers` überschreibt
+      deklarierte KI-Erzeugnisse nicht, deshalb kann die Pixelmessung dieses
+      Cover nicht bestätigen. Beitrag ist Entwurf/Reserve; Neubewertung zur
+      Veröffentlichung (neu rendern oder erneut befristen).
+    pruefung: "2027-03-31"
+  - slug: "2026-12-26-wasserkosten-senken-die-groessten-lecks-im-alltag-finden"
+    grund: >-
+      KI-Original (cover.ai_generated=true): `generate_covers` überschreibt
+      deklarierte KI-Erzeugnisse nicht, deshalb kann die Pixelmessung dieses
+      Cover nicht bestätigen. Beitrag ist Entwurf/Reserve; Neubewertung zur
+      Veröffentlichung (neu rendern oder erneut befristen).
+    pruefung: "2027-03-31"
+  - slug: "2026-12-26-wlan-repeater-vs-powerline"
+    grund: >-
+      KI-Original (cover.ai_generated=true): `generate_covers` überschreibt
+      deklarierte KI-Erzeugnisse nicht, deshalb kann die Pixelmessung dieses
+      Cover nicht bestätigen. Beitrag ist Entwurf/Reserve; Neubewertung zur
+      Veröffentlichung (neu rendern oder erneut befristen).
+    pruefung: "2027-03-31"
+  - slug: "2026-12-26-wlan-verbessern-verstaerker-oder-mesh-was-passt"
+    grund: >-
+      KI-Original (cover.ai_generated=true): `generate_covers` überschreibt
+      deklarierte KI-Erzeugnisse nicht, deshalb kann die Pixelmessung dieses
+      Cover nicht bestätigen. Beitrag ist Entwurf/Reserve; Neubewertung zur
+      Veröffentlichung (neu rendern oder erneut befristen).
+    pruefung: "2027-03-31"
+
