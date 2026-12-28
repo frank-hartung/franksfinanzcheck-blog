@@ -32,8 +32,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: ac64b594d766b3383e308f1396b88b1c80c0910f87f8018c3314778b1c23710f
-    geprueft_am: 2026-11-13
+    sha256: 50e6e2de30e6707321ca3f9371517a67228511551a710342638e927e2d0e6b0d
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Neue Heizung – welche ist die Richtige?"

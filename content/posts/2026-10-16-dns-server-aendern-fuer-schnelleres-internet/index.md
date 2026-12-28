@@ -27,8 +27,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 8ffea71d5c6787ec3a30447e185d92d22f8bb2618610a1e5b128cbe3d2a4bed7
-    geprueft_am: 2026-11-21
+    sha256: c6af5c545e1e8e8ce402ced34dd7182701a7e01a694809bdc5644caca12fd6ee
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Bundesnetzagentur – Fachthemen Telekommunikation"

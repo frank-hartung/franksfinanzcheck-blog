@@ -20,8 +20,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 1b2cf105993b19cd56f8fcc77b9a112d2597f6aae3ba2da01d939b1f8ed8ecf1
-    geprueft_am: 2026-11-13
+    sha256: 7097ea6384d71d996741cfec928aafad9adc44d99b06682c494412dcee7b3b8e
+    geprueft_am: 2026-12-28
 pin_title: "Stromfresser im Haushalt entlarven"
 pin_description: "Ein hoher Anschlusswert allein macht noch keinen Stromfresser. Miss Geräte mit langer Laufzeit und rechne ihre Kilowattstunden auf ein Jahr hoch. Notiere die Messdauer neben den Kilowattstunden. Ohne diese Angabe lässt sich das Ergebnis von einem langen Wochenende nicht mit einem einzelnen Arbeitstag vergleichen."
 kurzantwort: "Stromfresser findest du in zwei Schritten: Die Bundesnetzagentur bietet ein kostenloses Online-Tool zur Analyse deines Stromverbrauchs, ein Stecker-Messgerät (ab etwa 20 Euro) misst die einzelnen Geräte nach. Aktuelle Geräte ziehen im Stand-by meist nur 0,5 bis 2 Watt – ältere oft deutlich mehr. Bei rund 40 Cent pro Kilowattstunde lohnt sich ein Neukauf, wenn sich die Anschaffung in spätestens fünf Jahren rechnet."

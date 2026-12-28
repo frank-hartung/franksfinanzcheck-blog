@@ -23,8 +23,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 52f003a1b8975cecee98fa192b67c95650cc1b0c4aa7b9ddc5fa9b2b1959e20c
-    geprueft_am: 2026-11-24
+    sha256: 9f14ca5c21c0f89c4cf116b9e0c75e9602d583cf03303245894c6da0034f879d
+    geprueft_am: 2026-12-28
 pin_title: "Heizperiode vorbereiten im Spätsommer"
 pin_description: "*Werbung | Noch vor der Heizperiode lohnt ein Probelauf. Prüfe, ob Thermostate reagieren und welche Auffälligkeiten du an Verwaltung oder Fachbetrieb melden solltest. Prüfe nach dem ersten Probelauf auch die nächste Abrechnung. Höhere Raumtemperaturen und gestiegene Tarife beeinflussen den Betrag auf unterschiedliche Weise."
 quellen:
