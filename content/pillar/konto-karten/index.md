@@ -18,8 +18,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 0b8b9c563f798f617300e7ee32e20583045971cd6dc69abab61be87a5d542a40
-    geprueft_am: 2026-11-13
+    sha256: 7fb774e28ee1786c54e42b0c1cf5eb2fa322656d58dbe1c9ac674446051b8200
+    geprueft_am: 2026-12-28
 faktencheck: 2026-11-19
 quellen:
   - titel: "Gesetzliche Einlagensicherung in Deutschland"

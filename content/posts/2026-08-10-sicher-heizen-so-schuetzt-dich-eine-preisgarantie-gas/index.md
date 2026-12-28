@@ -17,8 +17,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: ac997fbd4895afdce43ea0b52ccf1934f7e4abea53270e6ab850103616518559
-    geprueft_am: 2026-11-21
+    sha256: e06505bae951ac9a246a8c5d6698e846d69d8d764255b602b32103558e6b4a63
+    geprueft_am: 2026-12-28
 kurzantwort: "Eine Preisgarantie gilt für die Preisbestandteile und den Zeitraum, die im Vertrag genannt sind. Die Verbraucherzentrale weist darauf hin, dass viele Garantien Netzentgelte, Steuern, Abgaben oder Umlagen ausnehmen; die Beschaffungskosten sind nach ihrer Einordnung immer erfasst. Entscheidend ist die konkrete Vertragsklausel. Vergleiche deshalb den Jahresgesamtpreis, die Laufzeit und den garantierten Umfang, statt dich allein auf den Namen des Tarifs zu verlassen."
 social_posted: true
 keywords: ["Sicher heizen", "Gaspreisgarantie", "Gastarif wechseln", "Heizkosten senken", "Gasvergleich", "Heizkosten", "Heizkosten sparen", "Brandschutz beim"]
