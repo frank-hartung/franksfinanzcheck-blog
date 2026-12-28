@@ -4,7 +4,7 @@ description: "Preiswert surfen: DSL, Kabel oder Glasfaser: Prüfe zuerst die Ans
 date: 2026-10-05T19:22:11Z
 draft: false
 reserve_published: 2026-10-02
-faktencheck: 2026-11-12
+faktencheck: 2026-12-28
 tags: ["DSL-Vergleich", "Internet und Mobilfunk", "WLAN verbessern", "DNS und Netzsicherheit"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
@@ -49,29 +49,6 @@ quellen:
     datum: "2026-10-02"
 kurzantwort: "Prüfe zuerst, welche Anschlüsse an deiner Adresse verfügbar sind. Vergleiche dann Upload, Download, Laufzeit und Gesamtpreis einschließlich Router. Ein Anbieterwechsel lohnt sich nur, wenn Preis und Leistung für deinen Haushalt besser passen."
 ---
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Du willst preiswert surfen? Dein Anschluss kostet viel, aber du nutzt das volle Tempo nie?
 

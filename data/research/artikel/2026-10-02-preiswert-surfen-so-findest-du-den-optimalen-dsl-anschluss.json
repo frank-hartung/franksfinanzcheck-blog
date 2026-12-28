@@ -1,16 +1,16 @@
 {
   "slug": "2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss",
   "titel": "Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich",
-  "erzeugt": "2026-11-12 13:11 UTC",
+  "erzeugt": "2026-12-28 13:39 UTC",
   "faellig": {
-    "faellig": false,
-    "prio": 9,
+    "faellig": true,
+    "prio": 1,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
-    "alter_tage": 39,
+    "grund": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 46,
     "intervall": 45,
-    "frist": "2026-11-18",
-    "restlaufzeit": 6
+    "frist": "2026-12-27",
+    "restlaufzeit": -1
   },
   "geo": {
     "punkte": 6,
@@ -33,21 +33,28 @@
       "datum": "",
       "quelle": "bundesnetzagentur.de",
       "kanal": "web",
-      "auszug": "*   [Breitbandversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)\n        *   [Kupfer-Glas-Migration](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)\n        *   [Funk und Frequenzen](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)\n        *   [Nummerierung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/start.html)\n        *   [Unternehmenspflichten](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/start.html)\n        *   [Technik und Produktsicherheit](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/start.html)\n        *   [Öffentliche Sicherheit](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/start.html)\n        *   [Grundversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Grundversorgung/start.html)\n\n1.   [Homepage](https://www.bundesnetzagentur.de/DE/Home/home_node.html \"Zur Startseite\")\n2.   [Fachthemen](https://www.bundesnetzagentur.de/DE/Themen/start.html \"Themen\")\n3.   [UntermenuOeffnen](javascript:void(0))[Energie](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html \"Energie\")**Telekom­munikation**[Digitales](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/start.html \"Alle Fachthemen rund um Digitales\")[Post](https://www.bundesnetzagentur.de/DE/Fachthemen/Post/start.html \"Post\")[Eisenbahnen](https://www.bundesnetzagentur.de/DE/Fachthemen/Eisenbahnen/start.html \"Eisenbahnen\")[BNetzA Data Hub](https://www.bundesnetzagentur.de/DE/Fachthemen/DataHub/start.html \"BNetzA Data Hub\")[Beschlusskammern](https://www.bundesnetzagentur.de/DE/Beschlusskammer",
+      "auszug": "## Aktuelles\n[Stellungnahmen und Interessensbekundungen zur Anhörung](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Vorhaben/start.html \"Anhörung Vergleichsinstrumente\") hinsichtlich unabhängiger Vergleichsinstrumente im Telekommunikations- und Energiesektor\n[ Breitbandversorgung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)\n[ Kupfer-Glas-Migration ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)\n[ Funk und Frequenzen ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)\n[ Nummerierung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/start.html)\n[ Unternehmenspflichten ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/start.html)\n[ Technik und Produktsicherheit ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/start.html)\n[ Öffentliche Sicherheit ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/start.html)\n[ Grundversorgung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Grundversorgung/start.html)\n[ Resilienz der Netze ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Resilienz/start.html)\n[ Beschlusskammern  ](https://www.bundesnetzagentur.de/DE/Beschlusskammern/0_Main/Beschlusskammern%20Telekommunikation.html)\n[ Marktdaten ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Marktdaten/start.html)\n[ Marktregulierung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Marktregulierung/start.html)\n### Aktuelle Veröffentlichungen\n[Jahresbericht Telekommunikation 2025 (PDF / 3 MB) ](https:",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Bundesnetzagentur",
       "rang": 1,
       "zitierbar": true
+    },
+    {
+      "titel": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
+      "url": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "datum": "2026-12-28T13:48",
+      "quelle": "heise online",
+      "kanal": "rss",
+      "auszug": "Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz.",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "heise online",
+      "rang": 3,
+      "zitierbar": true
     }
   ],
   "befunde": [
-    {
-      "typ": "luecke",
-      "text": "Seit 2026 nutzen die großen Anbieter die Technik mit dem Namen Vectoring; das ist ein Modellwert. Sie senkt das Rauschen auf der Leitung. In der Stadt sind damit bis zu 250 Mbps stabil drin.",
-      "stelle": "Seit 2026 nutzen die großen Anbieter die Technik mit dem Namen Vectoring; das ist ein Modellwert. Sie senkt das Rauschen auf der Leitung. In der Stadt sind damit bis zu 250 Mbps stabil drin.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
-    },
     {
       "typ": "luecke",
       "text": "Für 50 Mbps zahlst du heute meist ca. 20–40 € im Monat; das ist ein Beispielwert.",
@@ -55,14 +62,32 @@
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
     },
     {
+      "typ": "luecke",
+      "text": "Kabel (Koax) – Preis im Monat ca. 25–50 €.",
+      "stelle": "| Kabel (Koax) | 100–1.000 Mbps | ca. 25–50 € |",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Glasfaser – Preis im Monat ca. 30–60 €.",
+      "stelle": "| Glasfaser | 100–1.000 Mbps | ca. 30–60 € |",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
       "typ": "praezision",
-      "text": "Preisgarantie über mindestens 12 Monate; ohne Garantie darf der Anbieter bald erhöhen, oft um bis zu 10 %.",
-      "stelle": "Achte auf eine Preisgarantie über mindestens 12 Monate; das ist ein Modellwert. Ohne Garantie darf der Anbieter bald erhöhen, oft um bis zu 10 %.",
-      "beleg": ""
+      "text": "Ein Film in Full‑HD braucht rund 10 Mbps, in 4K etwa 25 Mbps.",
+      "stelle": "Ein Film in Full‑HD braucht rund 10 Mbps. In 4K sind es etwa 25 Mbps.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "praezision",
+      "text": "In der Stadt ermöglicht Vectoring bis zu 250 Mbps stabil.",
+      "stelle": "In der Stadt sind damit bis zu 250 Mbps stabil drin.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
     }
   ],
   "fehler": [],
-  "fassung_sha256": "1d006b3d3ad4bc1eff2645eea413c8fe36d36dbf45b15c09eec914c658f3b98f",
-  "text_sha256": "8a78ef0981942732fb4a2543eec92f897dbfe22a6cd939c41e13b7365b00dc83",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
+  "fassung_sha256": "74ed667ee689b2ae88777e9fa737e4ab48d1a8e125c4a2787dc3b4f2d25754e8",
+  "text_sha256": "4555e2cbdf77d552307099d4f41847140d7f0adbc723c2ad999b13ddefb8a5a9",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
 }

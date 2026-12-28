@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-28T13:51:33.994643+00:00",
-  "head": "641715967",
+  "signed_at": "2026-12-28T14:50:34.065614+00:00",
+  "head": "b6fb9a786",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
@@ -433,9 +433,9 @@
       "prev_sha256": "f0ea2efa55c1aaffda15c29b9e5f9a74d5e1da434e74c78542c673fb8c186684"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "art": "heal",
-      "head": "64d2b8c60",
+      "head": "0bf33b6",
       "geaendert": [
         "scripts/bake_brand.py",
         "scripts/check_covers.py",
@@ -448,12 +448,17 @@
           "urteil": "VERSIEGELBAR",
           "commits": [
             {
-              "sha": "a153aecd7",
-              "datum": "2026-12-27",
-              "betreff": "fix(sicherheit): Pillow-Härtung zurückgebaut (P6) – der Pin trägt den Fix"
+              "sha": "61448a0",
+              "datum": "2026-12-28",
+              "betreff": "fix(pillow): ImageMath-Härtung belegt zurückgebaut (#1749) (#1798)"
+            },
+            {
+              "sha": "733a466",
+              "datum": "2026-12-28",
+              "betreff": "chore: Pinterest-Selbstheilung + Report"
             }
           ],
-          "commits_art": "seit-signatur"
+          "commits_art": "letzte-commits"
         },
         {
           "pfad": "scripts/check_covers.py",
@@ -461,12 +466,17 @@
           "urteil": "VERSIEGELBAR",
           "commits": [
             {
-              "sha": "a153aecd7",
-              "datum": "2026-12-27",
-              "betreff": "fix(sicherheit): Pillow-Härtung zurückgebaut (P6) – der Pin trägt den Fix"
+              "sha": "61448a0",
+              "datum": "2026-12-28",
+              "betreff": "fix(pillow): ImageMath-Härtung belegt zurückgebaut (#1749) (#1798)"
+            },
+            {
+              "sha": "733a466",
+              "datum": "2026-12-28",
+              "betreff": "chore: Pinterest-Selbstheilung + Report"
             }
           ],
-          "commits_art": "seit-signatur"
+          "commits_art": "letzte-commits"
         },
         {
           "pfad": "scripts/generate_covers.py",
@@ -474,68 +484,28 @@
           "urteil": "VERSIEGELBAR",
           "commits": [
             {
-              "sha": "a153aecd7",
-              "datum": "2026-12-27",
-              "betreff": "fix(sicherheit): Pillow-Härtung zurückgebaut (P6) – der Pin trägt den Fix"
+              "sha": "61448a0",
+              "datum": "2026-12-28",
+              "betreff": "fix(pillow): ImageMath-Härtung belegt zurückgebaut (#1749) (#1798)"
+            },
+            {
+              "sha": "733a466",
+              "datum": "2026-12-28",
+              "betreff": "chore: Pinterest-Selbstheilung + Report"
             }
           ],
-          "commits_art": "seit-signatur"
+          "commits_art": "letzte-commits"
         }
       ],
-      "files_sha256": "946a35ca657e1122d1f9cff8b29ed04bb7a45582aea0d0bbaab57faea59ca934",
+      "files_sha256": "bc3d7764ce0fd9b0249264c17de32c781e1d0ac959f247d01c516c5b4f2dea78",
       "prev_sha256": "09d0abe91e1182a50d73c22a2c7227a4cdb92ecdedc9615b5ea3f970cf9f7529"
     },
     {
       "date": "2026-12-28",
       "art": "set-current",
-      "head": "641715967",
-      "geaendert": [
-        "scripts/bake_brand.py",
-        "scripts/check_covers.py",
-        "scripts/generate_covers.py"
-      ],
-      "herkunft": [
-        {
-          "pfad": "scripts/bake_brand.py",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "61448a058",
-              "datum": "2026-12-28",
-              "betreff": "fix(pillow): ImageMath-Härtung belegt zurückgebaut (#1749) (#1798)"
-            }
-          ],
-          "commits_art": "seit-signatur"
-        },
-        {
-          "pfad": "scripts/check_covers.py",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "61448a058",
-              "datum": "2026-12-28",
-              "betreff": "fix(pillow): ImageMath-Härtung belegt zurückgebaut (#1749) (#1798)"
-            }
-          ],
-          "commits_art": "seit-signatur"
-        },
-        {
-          "pfad": "scripts/generate_covers.py",
-          "klasse": "fest",
-          "urteil": "VERSIEGELBAR",
-          "commits": [
-            {
-              "sha": "61448a058",
-              "datum": "2026-12-28",
-              "betreff": "fix(pillow): ImageMath-Härtung belegt zurückgebaut (#1749) (#1798)"
-            }
-          ],
-          "commits_art": "seit-signatur"
-        }
-      ],
-      "prev_sha256": "2448111ef0b3ab15de465021079aed930f715e1aad3b7d048b04a6987b556c32",
+      "head": "b6fb9a786",
+      "geaendert": [],
+      "prev_sha256": "eab6b500d8fec58be5ac044189fc11bead699274a09e61832d9a270c98579ec2",
       "files_sha256": "bc3d7764ce0fd9b0249264c17de32c781e1d0ac959f247d01c516c5b4f2dea78"
     }
   ]

@@ -1,16 +1,16 @@
 {
   "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
   "titel": "Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub",
-  "erzeugt": "2026-12-27 11:25 UTC",
+  "erzeugt": "2026-12-28 13:39 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 2 Tagen (Intervall 30 Tage)",
-    "alter_tage": 2,
+    "grund": "frisch geprüft vor 1 Tagen (Intervall 30 Tage)",
+    "alter_tage": 1,
     "intervall": 30,
-    "frist": "2027-01-24",
-    "restlaufzeit": 28
+    "frist": "2027-01-26",
+    "restlaufzeit": 29
   },
   "geo": {
     "punkte": 5,
@@ -85,37 +85,31 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die behauptete Einsparung von 300 € jährlich durch Vertrags‑Check angegeben.",
+      "text": "Durch den Check von Strom-, Gas- und Internetverträgen lässt sich oft eine Summe von 300 € im Jahr für die Reisekasse gewinnen (Modellrechnung).",
       "stelle": "Durch den Check von Strom-, Gas- und Internetverträgen lässt sich oft eine Summe von 300 € im Jahr für die Reisekasse gewinnen (Modellrechnung).",
-      "beleg": ""
-    },
-    {
-      "typ": "praezision",
-      "text": "Leistungsversprechen ohne Mechanismus: „Ein Wechsel dauert heute oft nur wenige Minuten …“",
-      "stelle": "Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt; das ist ein Modellwert.",
-      "beleg": ""
-    },
-    {
-      "typ": "praezision",
-      "text": "Behauptung, dass ein separates Urlaubskonto das Ausgeben verhindert, ohne Evidenz angegeben.",
-      "stelle": "Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die angenommene Cashback‑Ersparnis von 120 € pro Jahr angegeben.",
-      "stelle": "Durch die Nutzung von Cashback-Apps bei deinen Wocheneinkäufen sammelst du über das Jahr 120 € ein (Modellrechnung).",
-      "beleg": ""
+      "text": "Doch auf das Jahr gerechnet ergibt das eine Summe von über 900 € bei 230 Arbeitstagen (Modellrechnung).",
+      "stelle": "Doch auf das Jahr gerechnet ergibt das eine Summe von über 900 € bei 230 Arbeitstagen (Modellrechnung).",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die angenommene monatliche Ersparnis von 120 € durch No‑Spend‑Tage angegeben.",
-      "stelle": "Wenn du konsequent drei Tage pro Woche auf kleine Spontankäufe von je 10 € verzichtest, sparst du im Monat 120 € (Modellrechnung).",
+      "text": "Bei einem Einkaufswert von 200 € und einer Rate von 5 % erhältst du 10 € zurück (Modellrechnung).",
+      "stelle": "Bei einem Einkaufswert von 200 € und einer Rate von 5 % erhältst du 10 € zurück (Modellrechnung).",
+      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+    },
+    {
+      "typ": "luecke",
+      "text": "Wenn du konsequent drei Tage pro Woche auf kleine Spontankäufe von je 10 € verzichtest, sparst du im Monat 120 € (Modellrechnung). Auf das Jahr gerechnet sind das 1.440 € (Modellrechnung).",
+      "stelle": "Wenn du konsequent drei Tage pro Woche auf kleine Spontankäufe von je 10 € verzichtest, sparst du im Monat 120 € (Modellrechnung). Auf das Jahr gerechnet sind das 1.440 € (Modellrechnung).",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     }
   ],
   "fehler": [],
   "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
   "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

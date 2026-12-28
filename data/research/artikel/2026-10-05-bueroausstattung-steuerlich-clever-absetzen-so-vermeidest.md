@@ -1,11 +1,11 @@
 # Faktenfrische: Büroausstattung steuerlich clever absetzen: So geht's
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-12 13:12 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-28 13:39 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest/index.md`
 - **Themenwelt:** frugalismus
-- **Fälligkeit:** frisch geprüft vor 38 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Büroausstattung steuerlich clever absetzen, Büroausstattung, Steuerlich, Vermeidest, Inflation, Verbraucherpreise, Sparquote, Haushaltsbudget, clever, absetzen
 - **Kanäle:** rss:Statistisches Bundesamt – Pressemitteilungen, web:destatis.de
@@ -17,28 +17,24 @@
 - ✅ belegfähig · Herausgeber: Statistisches Bundesamt
 - Quelle: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>
 
-> Title: Verbraucherpreisindex und Inflationsrate
-> 
-> 1.   [Startseite](https://www.destatis.de/DE/Home/_inhalt.html "Startseite")
-> 2.   [Themen](https://www.destatis.de/DE/Themen/_inhalt.html)
-> 3.   [Wirtschaft](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_3)
-> 4.   [Preise](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/_inhalt.html)
-> 5.   **Verbraucherpreisindex und Inflationsrate**
-> 
-> # Verbraucherpreisindex und Inflationsrate
-> 
-> [**+2,8%**Inflations­rate](https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Basisdaten/vpi001j.html "Verbraucherpreisindex für De
+> * [Themen](https://www.destatis.de/DE/Themen/_inhalt.html)
+>     * Statistik
+>     * [ Themen im Fokus](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_1)
+>       * [35 Jahre Deutsche Einheit](https://www.destatis.de/DE/Themen/Querschnitt/35-Jahre-Deutsche-Einheit/_inhalt.html)
+>       * [Der Durchschnittsmensch in Deutschland](https://www.destatis.de/DE/Im-Fokus/Durchschnittsmensch/_inhalt.html)
+>     * [ Gesellschaft und Umwelt](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_2)
+>       * [Bildung, Forschung und Kultur](https://www.destatis.de/DE/Themen/Gesellsc
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Keine Quelle für die 800 €‑Grenze (netto) als GWG‑Schwelle angegeben (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **luecke** – Fehlende Quelle für die Abschreibungsdauer von Büromöbeln (13 Jahre) (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **luecke** – Keine Quelle für die Home‑Office‑Tagespauschale von 6 € (max. 1.260 €) angegeben (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **luecke** – Fehlende Quelle für die 10 %‑Grenze bei gemischter privater/beruflicher Nutzung (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **luecke** – Keine Quelle für die ein‑jährige Nutzungsdauer von Computern und Peripherie angegeben (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- Statistisches Bundesamt – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

@@ -32,7 +32,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 33584c15fc7eca6ce9e7b4059f6f6ffda37f4cfe43be313221d8002ac9ddfb22
     geprueft_am: 2026-12-28
-faktencheck: 2026-11-12
+faktencheck: 2026-12-28
 kurzantwort: "Deine nächtliche Grundlast zeigt am Zähler genau, welche Geräte auch im Schlaf Strom ziehen. Wer den Stand abends und morgens an mehreren Tagen vergleicht, findet teure Dauerläufer und senkt seine laufenden Kosten ohne Verzicht."
 quellen:
   - id: "Q1"
@@ -56,11 +56,6 @@ faktenfrische_aliases:
   - "2026-11-28-deine-naechtliche-grundlast-strom-so-erkennst-du-wo"
   - "2026-11-29-deine-naechtliche-grundlast-strom-so-erkennst-du-wo"
 ---
-
-
-
-
-
 
 Abends gehen in deiner Wohnung alle Lichter aus. Im Keller läuft der Zähler trotzdem weiter.
 

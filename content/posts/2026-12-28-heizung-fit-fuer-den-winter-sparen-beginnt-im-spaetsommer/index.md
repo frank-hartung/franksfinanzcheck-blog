@@ -31,6 +31,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 89455b9378f69ccbea27353d3ca1d25bd6c5a5f0c02a470bef7e20c6de66351c
     geprueft_am: 2026-12-28
+faktencheck: 2026-12-28
 ---
 
 ---
