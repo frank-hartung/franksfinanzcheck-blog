@@ -8,7 +8,7 @@ tags: ["Stromkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Grundlast Strom", "Stromverbrauch nachts", "Zähler beobachten", "Standby Verbrauch", "Stromkosten senken", "Grundlast messen", "verbraucht"]
+keywords: ["Grundlast Strom", "Stromverbrauch nachts", "Zähler beobachten", "Standby Verbrauch", "Stromkosten senken", "Grundlast messen"]
 pin_title: "Grundlast messen: Wie viel Strom verbraucht dein Haushalt nachts?"
 pin_description: "*Werbung | Lies den Stromzähler vor dem Schlafengehen und am Morgen ab. Berücksichtige laufende Geräte, bevor du den Nachtverbrauch auf ein Jahr hochrechnest. Wiederhole die Messung in einer zweiten typischen Nacht. Läuft beim ersten Mal die Spülmaschine, misst du mehr als den dauerhaften Grundbedarf."
 ai_generated: true

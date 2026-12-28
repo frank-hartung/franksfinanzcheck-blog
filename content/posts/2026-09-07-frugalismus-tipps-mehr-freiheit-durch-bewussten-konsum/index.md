@@ -10,7 +10,7 @@ categories: ["Ratgeber"]
 pillar: "frugalismus"
 author: "Frank Hartung"
 
-keywords: ["Frugalismus-Tipps", "geld sparen im alltag", "sparmethoden", "haushaltsbuch führen", "Frugalismus", "Geld sparen", "Frugalismus Tipps", "Kleine Beträge"]
+keywords: ["Frugalismus-Tipps", "geld sparen im alltag", "haushaltsbuch führen", "Frugalismus", "Kleine Beträge"]
 pinwand: "Geld sparen im Alltag | Frugalismus-Tipps"
 pin_title: "Frugalismus für Einsteiger: Mit kleinen Schritten sparen"
 pin_description: "*Werbung | Fang beim Frugalismus mit einer Gewohnheit an, nicht mit einem Verbot. Prüfe nach einer Woche, ob dir die Änderung Geld oder Zeit verschafft hat. Wähle eine Ausgabe, deren Wegfall dich nicht belastet. So kannst du beobachten, ob die Änderung auch ohne ständige Willenskraft Bestand hat."

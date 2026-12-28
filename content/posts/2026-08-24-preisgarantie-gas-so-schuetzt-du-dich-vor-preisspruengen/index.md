@@ -21,7 +21,7 @@ cover:
     geprueft_am: 2026-12-28
 kurzantwort: "Eine Gaspreisgarantie schützt nur die Preisteile, die dein Vertrag nennt. Vergleiche den Grund der Erhöhung mit dieser Klausel und notiere das Datum. Widerspricht die Erhöhung deiner Garantie, widersprichst du. Ist sie zulässig, prüfst du dein Sonderkündigungsrecht."
 social_posted: true
-keywords: ["Preisgarantie Gas", "Gaspreissprünge", "Gastarif wechseln", "Heizkosten senken", "Gasvergleich", "Gaspreisgarantie", "Preiserhöhung", "Gaspreis trotz Garantie erhöht"]
+keywords: ["Preisgarantie Gas", "Gaspreissprünge", "Gasvergleich", "Gaspreisgarantie", "Preiserhöhung", "Gaspreis trotz Garantie erhöht"]
 pin_title: "Gaspreisgarantie: Preisänderung und Vertrag richtig prüfen"
 pin_description: "*Werbung | Gaspreis gestiegen, obwohl du eine Preisgarantie hast? Prüfe im Schreiben den Grund, die betroffenen Preisteile und das Datum. Danach weißt du, ob du widersprichst, bleibst oder kündigst. Ein höherer Abschlag allein ist keine Preiserhöhung."
 pin_text_sync: false

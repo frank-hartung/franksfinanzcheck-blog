@@ -6,7 +6,7 @@ draft: true
 tags: ["Stromkosten senken", "Frugalismus", "Geld sparen im Alltag"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
-keywords: ["Smart Home", "Energie sparen", "Smarte Steckdosen", "Frugalismus", "Geld sparen", "minimalistisch leben"]
+keywords: ["Smart Home", "Energie sparen", "Smarte Steckdosen"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

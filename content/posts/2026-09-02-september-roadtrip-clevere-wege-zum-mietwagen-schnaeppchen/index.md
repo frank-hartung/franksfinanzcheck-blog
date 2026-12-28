@@ -9,7 +9,7 @@ categories: ["Ratgeber"]
 pillar: "mietwagen"
 author: "Frank Hartung"
 
-keywords: ["mietwagen schnäppchen", "mietwagen tagespreis", "günstig auto mieten", "september roadtrip", "September-Roadtrip", "Mietwagen-Schnäppchen", "mietwagen buchen tipps", "Mietwagen buchen"]
+keywords: ["mietwagen schnäppchen", "mietwagen tagespreis", "günstig auto mieten", "september roadtrip", "mietwagen buchen tipps", "Mietwagen buchen"]
 pinwand: Günstig reisen | Reisebudget & Mietwagen
 pin_title: "Spätsommer-Schnäppchen: Mietwagen jetzt günstig buchen"
 pin_description: "*Werbung | Goldener September auf Reisen: Wer jetzt den Mietwagen bucht, zahlt oft deutlich weniger als in der Hochsaison – bei frei bleibender Stornierung. Vergleiche Tagespreise, filtere nach Wunschausstattung und sichere dir das Best-Price-Fenster. Jetzt vergleichen!"

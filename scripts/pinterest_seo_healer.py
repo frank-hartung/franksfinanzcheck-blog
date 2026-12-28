@@ -7,7 +7,9 @@ Cover-Bilder und Pinterest-Pin-Texte – auf dem Stand 2026.
 Was geheilt wird (deterministisch, idempotent):
   H1  Titel-Gate          Doppelpunkt-Konvention, Komposita, Ellipsis-Reste
   H2  Meta-Description    120–160 Zeichen, Keyword vorn, klickstark
-  H3  Keywords            min. 3 aus Titel/Pillar (LSI-fähig)
+  H3  Keywords            min. 3, kuratiert + Titelkopf; EINE Bereinigung
+                          (`bereinige_keywords`): keine Verbformen, Fragmente,
+                          Duplikate, Füllwörter oder unbelegte Auto-Injektionen
   H4  Cover-Alt           natürlicher Titel statt „Spar-Tipp: 2026 …"
   H5  Cover-Bilder        1000×1500 (2:3), Brand-Band, Stale-Titel → neu
   H6  Pin-SEO-Felder      pin_title (≤100, optimal 40–60), pin_description
@@ -127,6 +129,44 @@ def _selftest() -> list[str]:
     # Ellipsis-Strip
     if "…" in strip_ellipsis("Foo bar…"):
         err.append("strip_ellipsis defekt")
+    # --- Keyword-Qualität (#1691): die drei historischen Wege sind zu ----
+    # 1) Verbform aus dem Titel-Schwanz ("entscheidest" war Keyword).
+    wp = keywords_from_title(
+        "Wärmepumpe vs. Gasheizung 2026: So entscheidest du richtig", [])
+    if "entscheidest" in [_kw_norm(k) for k in wp]:
+        err.append("keywords_from_title: Verbform 'entscheidest' als Keyword erzeugt")
+    # 2) Keine themenfremde Auto-Injektion mehr (Gas-Titel -> Gaspreisgarantie).
+    for inj in ("Gaspreisgarantie", "Gastarif wechseln", "DSL-Vergleich",
+                "Internetvertrag wechseln", "minimalistisch leben"):
+        if inj in wp:
+            err.append(f"keywords_from_title: Auto-Injektion '{inj}' erzeugt")
+    # 3) Bestand wird bereinigt: Dublette (Bindestrich-Variante), Fragment,
+    #    Füllwort mit Nummer und Verbform fallen; Textbeleg hält Generika.
+    bereinigt = bereinige_keywords(
+        ["DSL-Wechselbonus sichern", "DSL Wechselbonus sichern",
+         "Gas Anbieter wechseln", "Gas-Anbieter wechseln jetzt",
+         "Gas-Anbieter", "Geld sparen 3",
+         "vergleichen", "Finanzielle Freiheit", "Finanzielle"],
+        text="DSL-Wechselbonus sichern und Geld sparen mit Vergleich.")
+    norms_b = [_kw_norm(k) for k in bereinigt]
+    if norms_b.count("dsl wechselbonus sichern") != 1:
+        err.append("bereinige_keywords: Bindestrich-Dublette nicht auf 1 gezogen")
+    for muster in ("gas anbieter", "geld sparen 3", "vergleichen", "finanzielle"):
+        if muster in norms_b:
+            err.append(f"bereinige_keywords: '{muster}' nicht entfernt")
+    waerme = bereinige_keywords(
+        ["Wärmepumpe vs. Gasheizung 2026", "Wärmepumpe", "Heizkosten senken",
+         "entscheidest", "Gaspreisgarantie"],
+        text="Wärmepumpe oder Gasheizung? Heizkosten senken im Vergleich.")
+    if "Gaspreisgarantie" in waerme or "entscheidest" in waerme:
+        err.append("bereinige_keywords: Wärmepumpen-Fälle (#1691) nicht bereinigt")
+    if "Heizkosten senken" not in waerme or "Wärmepumpe" not in waerme:
+        err.append("bereinige_keywords: belegte Keywords wurden entfernt")
+    # Erzeugung bleibt idempotent und nummernfrei.
+    if bereinige_keywords(wp) != wp:
+        err.append("keywords_from_title: Ergebnis nicht bereinigt-stabil")
+    if any(_FILLER_RE.match(_kw_norm(k)) for k in wp):
+        err.append("keywords_from_title: Füllwort mit Nummer erzeugt")
     return err
 
 
@@ -370,76 +410,228 @@ def compound_fix(title: str) -> str:
         return title
 
 
-def keywords_from_title(title: str, existing: list[str] | None = None) -> list[str]:
-    """Min. 3 Keywords: Hauptkeyword (vor :) + Inhaltswörter + bestehende."""
+def _kw_norm(s: str) -> str:
+    """Normalform für Keyword-Vergleiche: klein, Umlaute gefaltet, nur Wortzeichen."""
+    s = (s or "").lower()
+    for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")):
+        s = s.replace(a, b)
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+# Einzelwort-Keywords, die nie eine Suchanfrage sind: konjugierte Verben
+# (2. Person / Imperativ, aus Titelschwänzen extrahiert: "entscheidest",
+# "Vermeidest", "Beherrsche"), Infinitive als Einzelwort und nominalisierte
+# Infinitive. Phrasen mit Infinitiv ("Heizkosten senken") bleiben erlaubt -
+# die Regel greift nur auf Einzelwörter. Normalformen (ä->ae), daher
+# case-insensitiv gegenüber der Schreibweise im Titel.
+VERBFORM_SINGLE = frozenset({
+    "entscheidest", "vermeidest", "beherrsche", "findest", "sparst",
+    "kannst", "sicherst", "schuetzt", "bringst", "oeffnest", "zahlst",
+    "wechselst", "erfaehrst", "laeuft", "gehst", "erkennst", "startest",
+    "senken", "sparen", "wechseln", "finden", "pruefen", "vergleichen",
+    "sichern", "schuetzen", "vermeiden", "verbessern", "fuehren",
+    "stoppen", "reduzieren", "vorbereiten", "aufbessern", "wegwerfen",
+    "nachruesten", "bevorraten", "heizen", "kosten", "oeffnen",
+    "verbraucht",
+})
+
+# Adjektiv-Fragmente als Einzelwort ("Finanzielle", "Steuerlich"): gefunden,
+# weil ein Titelwort allein in die Keywordliste rutschte. Kontextregel in
+# `bereinige_keywords` (Fragment eines anderen Keywords derselben Liste).
+ADJEKTIV_SINGLE = frozenset({
+    "finanzielle", "finanzieller", "finanzielles", "steuerlich",
+    "strategisch", "energieeffiziente", "gebrauchte", "clevere",
+    "klugen", "guenstige", "guenstigen", "guenstigeren", "schnelleres",
+    "schnellere", "geringeren", "realistisch", "wichtige", "wichtig",
+    "energiespar", "funkloechern",
+    "stabilen", "kostenloses", "guenstigsten",
+})
+
+# Die früher hart injizierten LSI-Blöcke (Gas -> "Gaspreisgarantie" etc.).
+# Sie werden nicht mehr erzeugt; Bestand dahinter wird nur behalten, wenn
+# die Wendung im Artikeltext (Titel/Description/Body) tatsächlich steht.
+GENERISCHE_INJEKTION = frozenset({
+    "gaspreisgarantie", "gastarif wechseln", "heizkosten senken",
+    "dsl vergleich", "internetvertrag wechseln", "guenstiges internet",
+    "frugalismus", "geld sparen", "minimalistisch leben",
+    "girokonto vergleichen", "konto ohne gebuehren",
+    "mietwagen buchen", "mietwagen kaution", "autovermietung tipps",
+    "haushaltsbuch fuehren", "budget planen", "ausgaben tracken",
+})
+
+_FILLER_RE = re.compile(r"^geld sparen \d+$")
+
+
+def bereinige_keywords(keywords: list[str], text: str = "") -> list[str]:
+    """EINE Qualitätsregel für Keywords - Erzeugung und Heilung gleich.
+
+    Entfernt (in dieser Reihenfolge, Reihenfolge der Liste bleibt):
+    Füllwort-Artefakte ("Geld sparen 3"), normalisierte Dubletten
+    (Bindestrich-/Leerzeichen-Varianten desselben Begriffs),
+    kleingeschriebene Einzelwörter, Verbformen als Einzelwort,
+    Adjektiv-Fragmente und Bindestrich-Fragmente, die nur der Anfang
+    eines anderen Keywords derselben Liste sind, sowie frühere
+    Auto-Injektionen ohne Beleg im übergebenen Text.
+    """
+    kws = [k.strip().strip("\"'") for k in (keywords or []) if k and k.strip()]
+    norms = [_kw_norm(k) for k in kws]
+    text_norm = f" {_kw_norm(text)} " if text else ""
     out: list[str] = []
-    seen = set()
+    seen: set[str] = set()
+    for k, nk in zip(kws, norms):
+        if not nk or len(nk) < 3:
+            continue
+        if _FILLER_RE.match(nk):
+            continue
+        if nk in seen:
+            continue
+        # Einzelwort = ein Token in der Original-Schreibweise. Die
+        # Normalform macht aus "Gas-Anbieter" zwei Woerter - als
+        # Fragment-Regel darf das nicht zaehlen.
+        is_single = " " not in k.strip()
+        if is_single:
+            # Deutsches Nomen steht gross; Kleinschreibung als Einzelwort
+            # ist ein Extraktions-Artefakt (Verb/Adjektiv/Kleinnomen).
+            if k[0].islower():
+                continue
+            if nk in VERBFORM_SINGLE:
+                continue
+            if len(nk) >= 7 and nk.endswith("est"):
+                continue
+            if nk in ADJEKTIV_SINGLE:
+                continue
+            # Bindestrich-Fragment nur bei Doppel-Redundanz: Das
+            # Kopfnomen allein ("DSL-Wechselbonus" vor "DSL-Wechselbonus
+            # sichern") ist ein legitimer Suchbegriff und bleibt. Erst
+            # wenn zwei weitere Keywords mit demselben Anfang stehen,
+            # ist das Fragment reine Wiederholung ohne Mehrwert.
+            if "-" in k or "–" in k:
+                treffer = {other for other in norms
+                           if other != nk and other.startswith(nk + " ")}
+                if len(treffer) >= 2:
+                    continue
+            # Bewusst kein generischer Endungs-Filter: Nomina wie
+            # "Waermepumpe" enden ebenfalls auf -e. Adjektiv-Fragmente
+            # stehen explizit in ADJEKTIV_SINGLE oben.
+        if nk in GENERISCHE_INJEKTION and text_norm:
+            # Kompakt-Vergleich: "Gas-Preisgarantie" im Text belegt
+            # "Gaspreisgarantie" als Keyword (Bindestrich ist kein Themenwechsel).
+            if nk.replace(" ", "") not in text_norm.replace(" ", ""):
+                continue
+        seen.add(nk)
+        out.append(k)
+    return out
+
+
+def keywords_from_title(title: str, existing: list[str] | None = None) -> list[str]:
+    """Keywords: kuratierte (bereinigt) + Titelkopf als Phrase + Nomen aus dem Schwanz.
+
+    #1691: Die alte Fassung übernahm Titelwörter ungefiltert (Verbformen
+    wie "entscheidest" erreichten die Liste, weil lange Wörter ab 8
+    Zeichen auch kleingeschrieben durchkamen), erzeugte Bindestrich-
+    Varianten als Dublette und injizierte themenfremde LSI-Blöcke
+    (jeder Gas-Titel bekam "Gaspreisgarantie"). Alle drei Wege sind zu:
+    Bestand läuft durch dieselbe Bereinigung, Einzelwörter kommen nur
+    noch großgeschrieben aus dem Titel-Schwanz (nie aus dem Kopf, dessen
+    Bestandteile sonst als Fragmente enden), und erfunden wird nichts.
+    """
+    title = (title or "").strip()
+    out: list[str] = []
+    seen: set[str] = set()
 
     def add(k: str):
         k = k.strip().strip("\"'")
         if not k or len(k) < 3:
             return
-        nk = k.lower()
-        if nk in seen:
+        nk = _kw_norm(k)
+        if not nk or nk in seen:
             return
         seen.add(nk)
         out.append(k)
 
-    for k in (existing or []):
+    # Ohne Textkontext: die Generik-Regel braucht den Body (Titel allein
+    # wuerde legitime Sekundaer-Keywords verwerfen) - sie greift in
+    # `heal_article` mit Titel+Description+Body. Hier zaehlen nur die
+    # wortformbezogenen Regeln (Dublette, Verbform, Fragment, Fueller).
+    for k in bereinige_keywords(list(existing or [])):
         add(k)
 
     head = title.split(":")[0].strip() if ":" in title else title
     head = re.sub(r"[?!.…]+$", "", head).strip()
-    if head:
+    if head and _kw_norm(head) not in {_kw_norm(k) for k in out}:
+        # Der Titelkopf ist als Phrase ein legitimes Keyword - auch wenn
+        # er Verben enthält ("Gasrechnung senken"). Einzelwort-Regeln
+        # greifen hier nicht; nur die Dubletten-Regel.
         add(head)
-        # Bindestrich-Variante ohne Bindestrich als LSI
-        if "-" in head:
-            add(head.replace("-", " "))
 
-    # Inhaltswörter aus Titel: nur echte Keyword-Kandidaten (Nomen/Komposita)
+    tail = title.split(":", 1)[1] if ":" in title else ""
     VERBISH = {
         "schützt", "schuetzt", "sicherst", "findest", "sparst", "bringst",
         "kannst", "wichtig", "clevere", "klugen", "senken", "führen", "fuehren",
         "stoppen", "kostet", "vermeiden", "verbessern", "sichern", "schützen",
         "schuetzen", "günstigsten", "guenstigsten", "stabilen", "kostenloses",
-        "sicher", "heizen",
+        "sicher", "heizen", "entscheidest", "vermeidest", "beherrsche",
     }
-    plain = re.sub(r"[^\wÄÖÜäöüß\s-]", " ", title)
+    plain = re.sub(r"[^\wÄÖÜäöüß\s-]", " ", tail)
     for w in plain.split():
         wl = w.lower()
-        if wl in STOP or wl in VERBISH or len(w) < 5:
+        if wl in STOP or wl in VERBISH or _kw_norm(w) in VERBFORM_SINGLE:
             continue
-        # Einzelwörter nur wenn Kompositum-artig (≥ 8 Zeichen oder Bindestrich-Rest)
-        if " " not in w and "-" not in w and len(w) < 8:
+        # Nur echte Nomen-Kandidaten: grossgeschrieben und lang genug.
+        # Kleingeschriebene Langwörter sind im Deutschen Verben/Adjektive.
+        if not w[0].isupper() or len(w) < 8:
             continue
-        if w[0].isupper() or len(w) >= 8:
-            add(w)
+        add(w)
 
-    # Generische Finanz-LSI je nach Signal
-    low = title.lower()
-    if any(x in low for x in ("gas", "heiz", "preisgarantie")):
-        for k in ("Gaspreisgarantie", "Gastarif wechseln", "Heizkosten senken"):
-            add(k)
-    if any(x in low for x in ("dsl", "internet", "wlan")):
-        for k in ("DSL-Vergleich", "Internetvertrag wechseln", "günstiges Internet"):
-            add(k)
-    if any(x in low for x in ("frugal", "verzicht", "sparen")):
-        for k in ("Frugalismus", "Geld sparen", "minimalistisch leben"):
-            add(k)
-    if any(x in low for x in ("giro", "konto")):
-        for k in ("Girokonto vergleichen", "Konto ohne Gebühren"):
-            add(k)
-    if "mietwagen" in low or "kaution" in low:
-        for k in ("Mietwagen buchen", "Mietwagen Kaution", "Autovermietung Tipps"):
-            add(k)
-    if "haushaltsbuch" in low:
-        for k in ("Haushaltsbuch führen", "Budget planen", "Ausgaben tracken"):
-            add(k)
+    # Letzter Ausweg statt erfundener Füllwörter mit Nummer (alter Bug:
+    # "Geld sparen 3" stand eine Zeitlang als echtes Keyword im Bestand).
+    if len(out) < KEYWORDS_MIN and "Geld sparen" not in out:
+        add("Geld sparen")
+    return bereinige_keywords(out)[:8]
 
-    while len(out) < KEYWORDS_MIN:
-        add(f"Geld sparen {len(out)+1}".replace(" 1", "").strip())
-        if len(out) >= KEYWORDS_MIN:
-            break
+
+def ergaenze_keywords(keywords: list[str], title: str, text: str = "",
+                      headings: list[str] | None = None) -> list[str]:
+    """Bereinigen + auf KEYWORDS_MIN auffuellen – nur mit Textbeleg.
+
+    Reihenfolge der Kandidaten: Titel-Erzeugung (Kopf/Schwanz-Nomen),
+    dann grossgeschriebene Nomen aus den Ueber-schriften des Bodys.
+    Ein generisches Fuellwort ("Geld sparen") wird NICHT mehr erfunden,
+    wenn es im Text nicht steht – lieber bleibt die Liste unter dem
+    Minimum und der Audit meldet es, als dass ein unbelegtes Keyword
+    im Bestand steht (#1691).
+    """
+    out = bereinige_keywords(keywords, text=text)
+    text_norm_flat = _kw_norm(text).replace(" ", "") if text else ""
+
+    def vorhanden(k: str) -> bool:
+        return _kw_norm(k) in {_kw_norm(x) for x in out}
+
+    def text_ok(k: str) -> bool:
+        nk = _kw_norm(k)
+        if nk not in GENERISCHE_INJEKTION:
+            return True
+        return bool(text_norm_flat) and nk.replace(" ", "") in text_norm_flat
+
+    if len(out) < KEYWORDS_MIN:
+        for cand in keywords_from_title(title, out):
+            if len(out) >= KEYWORDS_MIN:
+                break
+            if not vorhanden(cand) and text_ok(cand):
+                out.append(cand)
+    if len(out) < KEYWORDS_MIN:
+        for h in (headings or []):
+            plain = re.sub(r"[^\wÄÖÜäöüß\s-]", " ", h)
+            for w in plain.split():
+                if len(out) >= KEYWORDS_MIN:
+                    break
+                if (w[0].isupper() and len(w) >= 8 and w.lower() not in STOP
+                        and _kw_norm(w) not in VERBFORM_SINGLE
+                        and _kw_norm(w) not in ADJEKTIV_SINGLE
+                        and not vorhanden(w)):
+                    out.append(w)
+            if len(out) >= KEYWORDS_MIN:
+                break
     return out[:8]
 
 
@@ -676,54 +868,18 @@ def heal_article(a: dict) -> tuple[bool, list[str]]:
         content = fm_set(content, "title", title)
         actions.append(f"Titel → {title}")
 
-    # H3 Keywords – fehlende ergänzen + schwache Einzelwort-Reste entfernen
-    WEAK_SINGLE = {
-        "mehr", "klugen", "sicherst", "schützt", "schuetzt", "sparst",
-        "bringst", "kannst", "findest", "wichtig", "clevere", "tipps",
-        "sicher", "heizen", "tarife", "günstige", "guenstige", "senken",
-        "führen", "fuehren", "stoppen", "kostet", "vermeiden", "verbessern",
-        "sichern", "schützen", "schuetzen", "günstigsten", "guenstigsten",
-        "stabilen", "kostenloses", "fehler", "vergleich", "freiheit",
-        "verzicht", "gebühren", "gebuehren", "girokonto", "mietwagen",
-        "kautionsfallen", "stromfresser", "energiediebe", "haushaltsbuch",
-        "internetvertrag", "internettarif", "gasrechnung", "spätsommer",
-        "spaetsommer", "preisgarantie", "preissprüngen", "preisspruengen",
-        "dsl-wechselbonus",
-    }
-
-    def _is_weak(k: str) -> bool:
-        kl = k.lower().strip()
-        # Phrasen mit Leerzeichen/Bindestrich behalten (echte Keywords)
-        if " " in k or (("-" in k or "–" in k) and len(k) >= 8):
-            # außer reine Stoppwort-Phrasen
-            return False
-        if kl in WEAK_SINGLE or len(k) < 5:
-            return True
-        # Kurze Einzelwörter ohne Keyword-Wert
-        if len(k) < 10 and kl.isalpha():
-            return True
-        return False
-
-    base_kws = [k for k in a["keywords"] if not _is_weak(k)]
-    kws = keywords_from_title(title, base_kws)
-    kws = [k for k in kws if not _is_weak(k)]
-    # Dedup case-insensitive
-    seen_k, clean = set(), []
-    for k in kws:
-        nk = k.lower()
-        if nk in seen_k:
-            continue
-        seen_k.add(nk)
-        clean.append(k)
-    kws = clean
-    while len(kws) < KEYWORDS_MIN:
-        filler = title.split(":")[0].strip() if ":" in title else "Geld sparen"
-        if filler.lower() not in seen_k:
-            kws.append(filler)
-            seen_k.add(filler.lower())
-        else:
-            kws.append("Geld sparen")
-            break
+    # H3 Keywords - EINE Regel (`bereinige_keywords`, #1691): Erzeugung und
+    # Heilung teilen sich dieselbe SSOT. Die frühere lokale WEAK_SINGLE-
+    # Liste war eine zweite Wahrheit: Sie behielt Verbformen ab 10 Zeichen
+    # ("entscheidest") und Bindestrich-Fragmente ("Gas-Anbieter"), genau
+    # die Fälle aus #1691. Auto-Injektionen fallen hier ohne Textbeleg.
+    volltext = title + " " + (a.get("description") or "") + " " + (a.get("body") or "")
+    ueberschriften = re.findall(r"^#{2,3}\s+(.+)$", a.get("body") or "", re.M)
+    # Nur bereinigen und unter KEYWORDS_MIN auffuellen - keine Expansion
+    # darueber hinaus (die fruehere _is_weak-Filterung verhinderte genau
+    # die schwachen Titel-Einzelwoerter, die eine Expansion erzeugte).
+    kws = ergaenze_keywords(a["keywords"], title, text=volltext,
+                            headings=ueberschriften)
     if kws != a["keywords"]:
         content = fm_set_list(content, "keywords", kws[:8])
         actions.append(f"Keywords → {kws[:4]}")

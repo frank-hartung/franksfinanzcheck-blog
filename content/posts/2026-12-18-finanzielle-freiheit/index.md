@@ -53,7 +53,7 @@ quellen:
     herausgeber: "Deutsche Bundesbank"
 ---
 
-Notgroschen aufbauen schritt für schritt im Check: Stell dir vor, dein Auto gibt am Montagmorgen den Geist auf. Die Reparatur kostet hunderte Euro. Oder deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) flutet plötzlich das Badezimmer. Solche Momente lösen bei vielen Menschen Panik aus.
+Stell dir vor, dein Auto gibt am Montagmorgen den Geist auf. Die Reparatur kostet hunderte Euro. Oder deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) flutet plötzlich das Badezimmer. Solche Momente lösen bei vielen Menschen Panik aus.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 

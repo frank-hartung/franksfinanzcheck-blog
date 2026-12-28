@@ -23,7 +23,7 @@ cover:
 kurzantwort: "Frugalismus bedeutet nicht knauseriger Verzicht, sondern das bewusste Eliminieren von Konsumausgaben ohne Mehrwert. Durch die 50–30–20-Budgetmethode, das Kappen unnötiger Verträge und den automatisierten Vermögensaufbau kann ein monatlicher Überschuss für Notgroschen und ETF-Sparpläne entstehen. Wie hoch er ausfällt, hängt von Einkommen, Fixkosten und Konsum ab."
 
 social_posted: true
-keywords: ["Frugalismus-Tipps", "Geld sparen im Alltag", "50 30 20 Regel", "Finanzielle Freiheit", "Notgroschen aufbauen", "Tagesgeld Zinsen", "Frugalismus Tipps"]
+keywords: ["Frugalismus-Tipps", "Geld sparen im Alltag", "50 30 20 Regel", "Finanzielle Freiheit", "Notgroschen aufbauen", "Tagesgeld Zinsen"]
 pin_title: "Frugalismus-Tipps: Mehr Freiheit durch klugen Verzicht"
 pin_description: "*Werbung | Frugalismus-Tipps: Weniger ausgeben, ohne auf alles zu verzichten: Wähle eine Ausgabe, die dir wenig bringt, und entscheide bewusst, wofür du das Geld… Mehr Spartipps auf FranksFinanzcheck! #frugalismustipps #geld #sparen"
 pinwand: "Geld sparen im Alltag | Frugalismus-Tipps"

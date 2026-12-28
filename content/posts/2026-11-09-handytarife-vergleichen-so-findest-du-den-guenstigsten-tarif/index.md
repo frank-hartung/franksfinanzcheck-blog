@@ -6,7 +6,7 @@ draft: true
 tags: ["Internet und Mobilfunk"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
-keywords: ["Handytarif vergleichen", "Handyvertrag wechseln", "Günstiger Handytarif", "Handytarife vergleichen", "Handytarife", "vergleichen", "Leistungen"]
+keywords: ["Handytarif vergleichen", "Handyvertrag wechseln", "Günstiger Handytarif", "Handytarife vergleichen", "Handytarife", "Leistungen"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

@@ -8,7 +8,7 @@ tags: ["Geld sparen im Alltag", "Haushaltsbuch führen"]
 categories: ["Ratgeber"]
 pillar: "frugalismus"
 author: "Frank Hartung"
-keywords: ["Großeinkauf planen", "Vorrat anlegen", "Grundpreis vergleichen", "Lebensmittel sparen", "Großeinkauf und Vorrat", "Großeinkauf", "Bevorraten"]
+keywords: ["Großeinkauf planen", "Vorrat anlegen", "Grundpreis vergleichen", "Lebensmittel sparen", "Großeinkauf und Vorrat", "Großeinkauf"]
 pin_title: "Großeinkauf und Vorrat: Wann Bevorraten sich rechnet"
 pin_description: "*Werbung | Beim Großeinkauf zählt der Preis je verbrauchter Portion. Rechne verdorbene Reste und Lagerplatz mit ein, bevor du zur größeren Packung greifst. Rechne die große Packung einmal mit vollständigem Verbrauch und einmal mit einem Rest im Müll. Der zweite Fall zeigt, wie viel Spielraum der Mengenrabatt tatsächlich lässt."
 ai_generated: true

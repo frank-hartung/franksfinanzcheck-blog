@@ -42,7 +42,7 @@ faktencheck: 2026-11-16
 kurzantwort: "Reduziere die Raumtemperatur um einen Grad, nutze LED‑Leuchten, stelle den Kühlschrank auf 4 °C und das Gefrierfach auf –18 °C, installiere Zeitschaltuhren für Geräte und ziehe regelmäßig die Dichtungen von Fenstern und Türen nach. Durch diese fünf Schritte lässt sich der Haushaltsstromverbrauch meist um 10 % – 15 % senken."
 ---
 
-Energieeffizienz im Check: Wer den Stromverbrauch senken möchte, braucht einen Ausgangswert. Lies den Zähler ab oder nutze ein Messgerät, bevor du eine Einstellung änderst. Erst der Vergleich zeigt den Unterschied.
+Wer den Stromverbrauch senken möchte, braucht einen Ausgangswert. Lies den Zähler ab oder nutze ein Messgerät, bevor du eine Einstellung änderst. Erst der Vergleich zeigt den Unterschied.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
@@ -56,9 +56,6 @@ Energieeffizienz im Check: Wer den Stromverbrauch senken möchte, braucht einen 
 *(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.)*  
 
 ## Warum lohnt sich Energieeffizienz im Haushalt?
-
-
-Darum geht es hier konkret: Energieeffizienz.
 
  Deutsche Haushalte geben rund 30 % ihres Budgets für Energie aus; das ist ein Modellwert.
 
@@ -178,9 +175,6 @@ Du wirst zum Experten für deinen eigenen Haushalt. Notiere alle Schritte in ein
 **Für deinen nächsten Check:** Miss beim ersten Versuch dieselbe Aufgabe vor und nach der Änderung. Ein kürzeres Waschprogramm und eine andere Wäschemenge zugleich machen das Ergebnis schwer vergleichbar.
 
 **Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/) **Lesetipp:** [Gasabschlag berechnen: So planst du die Heizsaison richtig](../../posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/)
-
-
-Genau das ist der Hebel: Energieeffizienz.
 
 **Faustregel:** Geräte, die dauerhaft Strom ziehen, gehören an eine schaltbare Leiste oder ganz aus der Wohnung.
 

@@ -23,7 +23,7 @@ cover:
 kurzantwort: "Vergleiche dieselbe Bandbreite am selben Anschluss. Addiere über die gewünschte Laufzeit alle Grundpreise, Anschluss- und Routerkosten und ziehe nur tatsächlich nutzbare Gutschriften ab. Die Differenz hängt vom alten Vertrag und dem konkreten Angebot ab."
 
 social_posted: true
-keywords: ["DSL-Vergleich", "Günstigeres Internet", "DSL-Tarife vergleichen", "Internetvertrag wechseln", "Internetanbieter wechseln", "DSL Vergleich", "günstiges Internet"]
+keywords: ["DSL-Vergleich", "Günstigeres Internet", "DSL-Tarife vergleichen", "Internetanbieter wechseln"]
 pin_title: "DSL & Internet Flat: Schnell surfen ab 9,99 €/Monat"
 pin_description: "*Werbung | Du zahlst noch über 30 € für dein Internet? DSL- und Kabeltarife gibt es schon ab 9,99 € im Monat – mit Wechselbonus und FRITZ!Box-Rabatt obendrauf. Vergleichen, wechseln, sparen: Der Wechsel-Service übernimmt sogar die Kündigung. Jetzt Speed checken!"
 pinwand: "Internet & DSL | WLAN-Tipps & Tarife"

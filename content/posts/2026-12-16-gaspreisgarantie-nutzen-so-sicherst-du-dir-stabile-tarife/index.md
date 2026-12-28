@@ -15,7 +15,7 @@ tags: ["Heizkosten senken", "Gastarif wechseln", "Gasrechnung prüfen", "Stromko
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Gas Preisgarantie", "Gaspreise 2026", "Gastarif sichern", "Gasrechnung sparen", "Gaspreisgarantie nutzen", "Gaspreisgarantie", "Gastarif wechseln", "Heizkosten senken"]
+keywords: ["Gas Preisgarantie", "Gaspreise 2026", "Gastarif sichern", "Gasrechnung sparen", "Gaspreisgarantie nutzen", "Gaspreisgarantie", "Heizkosten senken"]
 pinwand: Strom & Gas sparen | Tarife clever wechseln
 pin_title: "Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife"
 pin_description: "*Werbung | Gas preisgarantie: Gaspreise im Blick? Mit einer Gas-Preisgarantie schützt du dich vor Preissprüngen. Erfahre, wie du deine Gasrechnung planbar machst… Mehr Spartipps auf FranksFinanzcheck! #gas #preisgarantie #gaspreise"

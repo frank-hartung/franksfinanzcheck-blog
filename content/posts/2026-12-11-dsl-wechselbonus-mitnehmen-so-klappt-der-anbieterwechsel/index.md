@@ -6,7 +6,7 @@ draft: true
 tags: ["DSL-Vergleich"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
-keywords: ["DSL Wechsel", "Wechselbonus", "Internet sparen", "DSL-Wechselbonus mitnehmen", "DSL Wechselbonus mitnehmen", "DSL-Wechselbonus", "Anbieterwechsel"]
+keywords: ["DSL Wechsel", "Wechselbonus", "Internet sparen", "DSL-Wechselbonus mitnehmen", "DSL-Wechselbonus", "Anbieterwechsel"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

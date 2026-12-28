@@ -11,7 +11,7 @@ tags: ["Heizkosten senken", "Gastarif wechseln", "Gasrechnung prüfen", "Stromko
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Heizung Wartung", "Winterfest machen Wohnung", "Spätsommer Heizung", "Gaskosten senken", "Heizungswartung", "Gaspreisgarantie"]
+keywords: ["Heizung Wartung", "Winterfest machen Wohnung", "Spätsommer Heizung", "Gaskosten senken", "Heizungswartung"]
 pinwand: Strom & Gas sparen | Tarife clever wechseln
 pin_title: "Heizung fit für den Winter: Sparen beginnt im Spätsommer"
 pin_description: "*Werbung | Mit der richtigen Heizungswartung sparst du bares Geld. Erfahre, wie du deine Wohnung winterfest machen kannst und Tarife rechtzeitig prüfst. Mehr Spartipps auf FranksFinanzcheck! #heizung #wartung #winterfest"
@@ -42,7 +42,7 @@ quellen:
     herausgeber: "Bundesnetzagentur"
 ---
 
-Heizung Wartung im Check: Der erste kühle Abend im August oder September kommt oft überraschend. Gestern saßt du noch bei Hitze auf dem Balkon. Heute spürst du einen klammen Luftzug in der Wohnung. Du denkst über den ersten Griff zum Thermostat nach.
+Der erste kühle Abend im August oder September kommt oft überraschend. Gestern saßt du noch bei Hitze auf dem Balkon. Heute spürst du einen klammen Luftzug in der Wohnung. Du denkst über den ersten Griff zum Thermostat nach.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 

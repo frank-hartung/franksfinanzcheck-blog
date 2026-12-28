@@ -49,7 +49,7 @@ quellen:
     herausgeber: "Deutsche Bundesbank"
 ---
 
-[Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/) anlegen im Check: Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt am Samstagabend den Geist auf. Das Wasser steht in der Küche, und der Techniker verlangt für die Reparatur sofort Geld. Oder dein Auto braucht neue Bremsen, damit du sicher zur Arbeit kommst. Solche Momente sind stressig genug.
+Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) gibt am Samstagabend den Geist auf. Das Wasser steht in der Küche, und der Techniker verlangt für die Reparatur sofort Geld. Oder dein Auto braucht neue Bremsen, damit du sicher zur Arbeit kommst. Solche Momente sind stressig genug.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
@@ -65,7 +65,7 @@ Wie viel Geld gehört eigentlich in diesen Notfall-Puffer? Welches Konto bietet 
 
 ## Was ist ein Notgroschen und wie viel solltest du sparen?
 
-Bevor du dich fragst, wo du deinen Notgroschen anlegen solltest, musst du die passende Summe bestimmen. Hier hilft der erste Schritt aus meinem 4K-Prüfpfad: **Kosten sehen**. Schau dir deine festen Ausgaben der letzten Monate genau an. Was zahlst du für Miete, Strom, Versicherungen und Lebensmittel? 
+Bevor du dich fragst, wo du deinen [Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/) anlegen solltest, musst du die passende Summe bestimmen. Hier hilft der erste Schritt aus meinem 4K-Prüfpfad: **Kosten sehen**. Schau dir deine festen Ausgaben der letzten Monate genau an. Was zahlst du für Miete, Strom, Versicherungen und Lebensmittel? 
 
 Ein klassischer Richtwert hilft dir bei der Orientierung. Er dient als Basis für deine individuelle Planung.
 

@@ -7,7 +7,7 @@ draft: true
 tags: ["Heizkosten senken", "Gastarif wechseln"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
-keywords: ["Gastarife vergleichen", "Gasvergleich", "Gaskosten sparen", "Heizkosten senken", "Gastarif vergleichen", "Gaspreisgarantie", "Gastarif wechseln"]
+keywords: ["Gastarife vergleichen", "Gasvergleich", "Gaskosten sparen", "Gastarif vergleichen", "Gaspreisgarantie"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

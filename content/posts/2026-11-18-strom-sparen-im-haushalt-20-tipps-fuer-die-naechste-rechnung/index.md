@@ -6,7 +6,7 @@ draft: true
 tags: ["Stromkosten senken", "Frugalismus", "Geld sparen im Alltag"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
-keywords: ["Strom sparen Tipps", "Energiekosten senken", "Stromverbrauch reduzieren", "Strom sparen im Haushalt", "Frugalismus", "Geld sparen"]
+keywords: ["Strom sparen Tipps", "Energiekosten senken", "Stromverbrauch reduzieren", "Strom sparen im Haushalt"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

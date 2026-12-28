@@ -8,7 +8,7 @@ author: "Frank Hartung"
 categories: ["Ratgeber"]
 build:
   list: never
-keywords: ["DSL-Vergleich", "Internet schneller machen", "WLAN verbessern", "DSL-Wechselbonus", "Handytarife", "Kündigungsfrist", "Glasfaser"]
+keywords: ["Internet schneller machen", "WLAN verbessern", "DSL-Wechselbonus", "Handytarife", "Kündigungsfrist", "Glasfaser"]
 cover:
   image: "images/covers/pillar-internet-dsl.jpg"
   alt: "Internet, DSL & Mobilfunk: Der große Ratgeber für schnelles Netz"

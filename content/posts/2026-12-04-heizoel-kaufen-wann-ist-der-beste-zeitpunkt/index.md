@@ -6,7 +6,7 @@ draft: true
 tags: ["Heizkosten senken", "Gastarif wechseln"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
-keywords: ["Heizöl Preise", "Heizöl bestellen", "Heizkosten senken", "Heizöl kaufen", "Gaspreisgarantie", "Gastarif wechseln"]
+keywords: ["Heizöl Preise", "Heizöl bestellen", "Heizöl kaufen"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

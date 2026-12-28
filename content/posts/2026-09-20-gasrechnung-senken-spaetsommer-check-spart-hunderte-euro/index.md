@@ -9,7 +9,7 @@ tags: ["Gasrechnung prüfen", "Heizkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Gasrechnung senken", "Heizkosten sparen", "Herbstvorbereitung", "Heizung prüfen", "Spätsommer-Check", "Gaspreisgarantie", "Gastarif wechseln", "Gasrechnung in 60 Minuten"]
+keywords: ["Gasrechnung senken", "Heizkosten sparen", "Herbstvorbereitung", "Heizung prüfen", "Spätsommer-Check", "Gaspreisgarantie", "Gasrechnung in 60 Minuten"]
 pin_title: "Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung"
 pin_description: "*Werbung | Nutze eine Stunde für zwei getrennte Fragen: Passt der Gaspreis zu deinem Verbrauch, und welche Einstellungen an der Heizung kannst du selbst ändern? Teile deinen Termin in Abrechnung und Heizung auf. Wer gleichzeitig Anbieter und Einstellungen ändert, kann im nächsten Jahr die Ursachen einer niedrigeren Rechnung schwer trennen."
 ai_generated: true

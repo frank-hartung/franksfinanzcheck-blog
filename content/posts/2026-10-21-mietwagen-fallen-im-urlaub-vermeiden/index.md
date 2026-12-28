@@ -6,7 +6,7 @@ draft: true
 tags: ["Reisekosten sparen", "Mietwagen und Wohnmobil"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
-keywords: ["Mietwagen Tipps", "Urlaub Mietwagen", "Reisekosten sparen", "Mietwagen-Fallen im Urlaub vermeiden", "Mietwagen Fallen im Urlaub vermeiden", "Mietwagen-Fallen", "Mietwagen buchen", "Mietwagen Kaution"]
+keywords: ["Mietwagen Tipps", "Urlaub Mietwagen", "Reisekosten sparen", "Mietwagen-Fallen im Urlaub vermeiden", "Mietwagen-Fallen"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

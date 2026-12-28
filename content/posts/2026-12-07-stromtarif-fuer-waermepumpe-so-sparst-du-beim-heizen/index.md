@@ -6,7 +6,7 @@ draft: true
 tags: ["Heizkosten senken", "Gastarif wechseln"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
-keywords: ["Wärmepumpen-Tarif", "Stromtarif Heizen", "Heizkosten senken", "Stromtarif für Wärmepumpe", "Stromtarif", "Wärmepumpe", "Gaspreisgarantie", "Gastarif wechseln"]
+keywords: ["Wärmepumpen-Tarif", "Stromtarif Heizen", "Stromtarif für Wärmepumpe", "Stromtarif", "Wärmepumpe"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

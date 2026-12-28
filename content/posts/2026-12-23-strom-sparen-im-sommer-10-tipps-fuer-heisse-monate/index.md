@@ -6,7 +6,7 @@ draft: true
 tags: ["Heizkosten senken", "Gastarif wechseln", "Gasrechnung prüfen", "Stromkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
-keywords: ["Strom sparen Sommer", "Energiekosten", "Klimaanlage", "Strom sparen im Sommer", "Frugalismus", "Geld sparen", "minimalistisch leben"]
+keywords: ["Strom sparen Sommer", "Energiekosten", "Klimaanlage", "Strom sparen im Sommer"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

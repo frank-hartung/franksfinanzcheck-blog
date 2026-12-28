@@ -9,7 +9,7 @@ endredaktion_status: freigegeben
 tags: ["Budget planen"]
 categories: ["Ratgeber"]
 pillar: "frugalismus"
-keywords: ["Die 50-30-20-Regel einfach erklärt", "Die 50 30 20 Regel einfach erklärt", "50-30-20-Regel", "50 30 20 Regel"]
+keywords: ["Die 50-30-20-Regel einfach erklärt", "50-30-20-Regel", "Spielraum"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

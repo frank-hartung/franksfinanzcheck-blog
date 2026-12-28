@@ -11,7 +11,7 @@ tags: ["Geld sparen im Alltag", "Frugalismus", "Haushaltsbuch führen", "Budget 
 categories: ["Ratgeber"]
 pillar: "frugalismus"
 author: "Frank Hartung"
-keywords: ["ETF‑Sparplan starten", "Geld sparen", "ETF-Sparplan starten", "ETF Sparplan starten", "ETF-Sparplan", "Schritt-für-Schritt-Anleitung"]
+keywords: ["ETF‑Sparplan starten", "ETF-Sparplan", "Schritt-für-Schritt-Anleitung"]
 pin_title: "ETF-Sparplan starten: Deine Schritt-für-Schritt-Anleitung"
 pin_description: "*Werbung | Vor einem ETF-Sparplan stehen Anlagehorizont und Rücklage. Prüfe erst, welchen Betrag du auch bei fallenden Kursen langfristig entbehren kannst. Trenne Sparrate und verfügbares Guthaben. Einen langfristigen Sparplan solltest du nicht auf Geld stützen, das du bereits für die nächste Jahresrechnung brauchst."
 ai_generated: true

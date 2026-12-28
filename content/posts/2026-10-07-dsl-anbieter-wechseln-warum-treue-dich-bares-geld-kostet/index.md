@@ -8,7 +8,7 @@ tags: ["DSL-Vergleich", "Internet und Mobilfunk"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
 author: "Frank Hartung"
-keywords: ["DSL-Anbieter wechseln", "DSL wechseln", "Internetanbieter", "Vertragslaufzeit", "Anbieterwechsel", "DSL Anbieter wechseln", "DSL-Anbieter", "Treue-Falle beim DSL-Vertrag"]
+keywords: ["DSL-Anbieter wechseln", "DSL wechseln", "Internetanbieter", "Vertragslaufzeit", "Anbieterwechsel", "DSL-Anbieter", "Treue-Falle beim DSL-Vertrag"]
 pin_title: "Treue-Falle beim DSL-Vertrag: Wann sich der Wechsel rechnet"
 pin_description: "*Werbung | Lohnt die Treue zum DSL-Anbieter? Vergleiche das Rückholangebot mit dem Preis eines Wechsels einschließlich Router, Bereitstellung und Laufzeit. Bitte bei einem Rückholangebot um die Vertragszusammenfassung. Prüfe darin nicht nur den neuen Preis, sondern auch, ob eine neue Mindestlaufzeit beginnt."
 ai_generated: true

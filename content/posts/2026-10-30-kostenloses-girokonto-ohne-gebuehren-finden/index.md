@@ -6,7 +6,7 @@ draft: true
 tags: ["Girokonto"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
-keywords: ["Kostenloses Girokonto", "Girokonto Vergleich", "Kontoführungsgebühren sparen", "Kostenloses Girokonto ohne Gebühren finden", "Girokonto vergleichen", "Konto ohne Gebühren"]
+keywords: ["Kostenloses Girokonto", "Girokonto Vergleich", "Kontoführungsgebühren sparen", "Kostenloses Girokonto ohne Gebühren finden", "Konto ohne Gebühren"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

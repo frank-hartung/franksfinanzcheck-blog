@@ -9,7 +9,7 @@ tags: ["Frugalismus", "Geld sparen im Alltag"]
 categories: ["Ratgeber"]
 pillar: "frugalismus"
 author: "Frank Hartung"
-keywords: ["Frugalismus Familie", "Sparen mit Kindern", "Familienbudget", "Frugalismus", "Geld sparen", "minimalistisch leben", "Frugalismus mit Familie"]
+keywords: ["Frugalismus Familie", "Sparen mit Kindern", "Familienbudget", "Frugalismus", "Frugalismus mit Familie"]
 pin_title: "Frugalismus mit Familie: Gemeinsam über Ausgaben entscheiden"
 pin_description: "*Werbung | Beim Sparen in der Familie sind nicht alle Ausgaben gleich wichtig. Legt gemeinsam fest, was bleiben soll und bei welchem Posten ihr Neues ausprobiert. Beziehe auch unbezahlte Zeit in die Entscheidung ein. Eine günstigere Einkaufsroute lohnt nicht für jede Familie, wenn sie den ganzen Samstag in Anspruch nimmt."
 ai_generated: true
@@ -41,7 +41,7 @@ quellen:
 faktencheck: 2026-12-08
 ---
 
-[Frugalismus](../../posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/) Familie im Check: Der Briefkasten klappert.
+Der Briefkasten klappert.
 Darin liegt die neue Abrechnung für Gas oder Strom.
 Viele Eltern kennen diesen Moment der Anspannung.
 Reicht das Geld diesen Monat?
@@ -69,7 +69,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 ## Warum Frugalismus Familie mehr als nur Geiz bedeutet
 
-Viele Menschen denken bei **Frugalismus** an Entbehrung.
+Viele Menschen denken bei [Frugalismus](../../posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/) an Entbehrung.
 Du siehst leere Teller und kaputtes Spielzeug vor dir.
 Doch das Gegenteil ist der Fall.
 In einer **Frugalismus Familie** geht es um Freiheit.

@@ -6,7 +6,7 @@ draft: true
 tags: ["Geld sparen im Alltag", "Frugalismus", "Haushaltsbuch führen", "Budget planen"]
 categories: ["Ratgeber"]
 pillar: "frugalismus"
-keywords: ["ETF-Sparplan für Einsteiger: So startest du monatlich", "ETF-Sparplan für Einsteiger", "ETF Sparplan für Einsteiger", "ETF-Sparplan", "Einsteiger"]
+keywords: ["ETF-Sparplan für Einsteiger: So startest du monatlich", "ETF-Sparplan für Einsteiger", "Einsteiger"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

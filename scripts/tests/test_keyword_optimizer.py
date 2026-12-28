@@ -17,6 +17,11 @@ Einstiege. Seitdem gilt zusätzlich: Der erste Absatz wird geprüft und gemeldet
 aber nie umgeschrieben. Und das Kernwort zählt auch am Ende eines Kompositums
 („Gaspreisgarantie" trägt „Preisgarantie").
 
+28.12.2026 (#1691): Die Entscheidung aus #1691 ist umgesetzt – `heal_density`
+setzt keine Dichte-Schablonen mehr ein (nur Audit-Befund), entfernt aber
+vorhandene Schablonen und plaintextige „im Check:"-Stempel. Der Einstieg
+bleibt bis auf den entfernten Stempel wörtlich stehen.
+
 Aufruf: python3 -m unittest scripts.tests.test_keyword_optimizer
 """
 import os
@@ -157,7 +162,12 @@ class EinstiegGehoertDerRedaktion(unittest.TestCase):
         self.assertNotIn(meldung, ko.check_article(mit)["issues"])
 
     def test_bestand_behaelt_seine_einstiege(self):
-        """Klassen-Wächter: gilt für jeden Artikel, nicht nur für die Probe."""
+        """Klassen-Wächter: gilt für jeden Artikel, nicht nur für die Probe.
+
+        #1691-Ausnahme: Ein plaintextiger „… im Check:"-Maschinenstempel am
+        Absatzanfang wird entfernt – der Einstieg danach muss wörtlich
+        stehen bleiben. Alles andere am Einstieg bleibt unangetastet.
+        """
         geprueft = 0
         for artikel in ko.load_articles(include_drafts=True):
             if not artikel["keywords"]:
@@ -165,9 +175,40 @@ class EinstiegGehoertDerRedaktion(unittest.TestCase):
             geprueft += 1
             vorher = Path(artikel["path"]).read_text(encoding="utf-8")
             nachher = _heile(vorher, slug=artikel["slug"])
-            self.assertEqual(_erster_absatz(nachher), _erster_absatz(vorher),
+            erwartet = ko.entferne_check_praefix(_erster_absatz(vorher))
+            self.assertEqual(_erster_absatz(nachher), erwartet,
                              f"Einstieg umgeschrieben: {artikel['file']}")
         self.assertGreater(geprueft, 0, "kein Artikel gefunden – Test blind?")
+
+
+class SchablonenWerdenEntferntNieGesetzt(unittest.TestCase):
+    """#1691-Entscheidung: heal_density setzt nie Sätze ein, entfernt nur."""
+
+    def test_niedrige_dichte_bleibt_unberuehrt(self):
+        body = "## Überschrift\n\nEin kurzer Text ohne Keyword.\n\n## Fazit\n\nEnde.\n"
+        self.assertEqual(ko.heal_density(body, "Gasrechnung senken"), body)
+
+    def test_schablonen_und_stempel_fallen_idempotent(self):
+        inhalt = (
+            '---\ntitle: "Handytarif Vergleich"\n'
+            'description: "Handytarif 2026 vergleichen leicht gemacht."\n'
+            'keywords: ["Handytarif 2026 vergleichen"]\n'
+            'draft: false\n---\n\n'
+            "Handytarif im Check: Zahlst du für dein Smartphone zu viel?\n\n"
+            "## Bedarf\n\n"
+            "Darum geht es hier konkret: Handytarif 2026 vergleichen.\n\n"
+            "Öffne deine letzten Rechnungen für volle Monate.\n\n"
+            "Genau das ist der Hebel: Handytarif 2026 vergleichen.\n\n"
+            "## Fazit\n\nEnde.\n"
+        )
+        einmal = _heile(inhalt, laeufe=1)
+        self.assertNotIn("Darum geht es hier konkret:", einmal)
+        self.assertNotIn("Genau das ist der Hebel:", einmal)
+        self.assertNotIn("im Check:", einmal)
+        self.assertIn("Zahlst du für dein Smartphone zu viel?", einmal)
+        self.assertIn("Öffne deine letzten Rechnungen", einmal)
+        zweimal = _heile(inhalt, laeufe=3)
+        self.assertEqual(einmal.split("---", 2)[2], zweimal.split("---", 2)[2])
 
 
 class KernwortImKompositum(unittest.TestCase):

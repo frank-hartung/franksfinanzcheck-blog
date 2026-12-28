@@ -6,7 +6,7 @@ draft: true
 tags: ["Kreditkarte und Kredit"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
-keywords: ["Kreditkarte ohne Gebühren", "Kreditkarten Vergleich", "Kostenlose Kreditkarte", "Kreditkarte ohne Jahresgebühr", "Kreditkarte", "Jahresgebühr", "vergleichen"]
+keywords: ["Kreditkarte ohne Gebühren", "Kreditkarten Vergleich", "Kostenlose Kreditkarte", "Kreditkarte ohne Jahresgebühr", "Kreditkarte", "Jahresgebühr"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

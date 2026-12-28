@@ -8,7 +8,7 @@ tags: ["DNS und Netzsicherheit", "WLAN verbessern"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
 author: "Frank Hartung"
-keywords: ["DNS-Server testen", "DNS-Antwortzeit messen", "DNS-Hack", "dig DNS", "DNS over HTTPS", "DNS over TLS", "DNS-Hack testen", "DNS Hack testen"]
+keywords: ["DNS-Server testen", "DNS-Antwortzeit messen", "DNS-Hack", "dig DNS", "DNS over HTTPS", "DNS over TLS", "DNS-Hack testen"]
 pin_title: "DNS-Hack testen: Antwortzeit statt gefühltem Tempo"
 pin_description: "*Werbung | Miss die DNS-Antwortzeiten mehrfach unter gleichen Bedingungen. Schnellere Namensauflösung und höherer Datendurchsatz sind zwei verschiedene Dinge. Nutze bei beiden DNS-Diensten dieselben Domainnamen. Unterscheide die erste Abfrage von weiteren Aufrufen, bei denen die Antwort möglicherweise schon gespeichert ist."
 pinwand: "Internet & DSL | WLAN-Tipps & Tarife"

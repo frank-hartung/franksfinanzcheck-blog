@@ -9,7 +9,7 @@ tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
 author: "Frank Hartung"
-keywords: ["Ferienwohnung Vergleich", "Nebenkosten Ferienwohnung", "Urlaubskosten planen", "Ferienwohnung", "Ferienwohnungen vergleichen", "Ferienwohnungen", "vergleichen"]
+keywords: ["Ferienwohnung Vergleich", "Nebenkosten Ferienwohnung", "Urlaubskosten planen", "Ferienwohnung", "Ferienwohnungen vergleichen", "Ferienwohnungen"]
 pin_title: "Ferienwohnungen vergleichen: Was kostet eine Nacht mit Nebenkosten?"
 pin_description: "*Werbung | Vergleiche Ferienwohnungen nach dem Endpreis je Nacht. Addiere Reinigung, Wäsche und Pflichtgebühren für dieselbe Belegung und Aufenthaltsdauer. Verteile eine einmalige Reinigung auf die tatsächliche Zahl der Nächte. Dieselbe Pauschale fällt bei einem Wochenende viel stärker ins Gewicht als bei zwei Wochen Urlaub."
 ai_generated: true

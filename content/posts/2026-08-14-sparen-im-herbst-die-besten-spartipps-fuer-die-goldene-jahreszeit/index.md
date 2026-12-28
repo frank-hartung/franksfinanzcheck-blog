@@ -23,7 +23,7 @@ cover:
 kurzantwort: "Prüfe zuerst Verträge mit einem nahen Termin. Der 30. November ist bei Kfz-Policen nur dann maßgeblich, wenn das Versicherungsjahr am 31. Dezember endet und die ordentliche Kündigungsfrist einen Monat beträgt. Heizkosten und Vorräte rechnest du separat mit deinen eigenen Verbrauchsdaten."
 
 social_posted: true
-keywords: ["Sparen im Herbst", "Herbst Spartipps", "Fixkosten senken", "Kfz Stichtag 30. November", "Finanzen optimieren", "Frugalismus", "Geld sparen", "Heizkosten senken"]
+keywords: ["Sparen im Herbst", "Herbst Spartipps", "Fixkosten senken", "Kfz Stichtag 30. November", "Finanzen optimieren", "Frugalismus"]
 pin_title: "Sparen im Herbst: Spartipps für die goldene Jahreszeit"
 pin_description: "*Werbung | Mit Beginn der Heizzeit verschieben sich die Haushaltsausgaben. Prüfe, welche Beträge regelmäßig anfallen und wofür du im Herbst Geld zurücklegen willst. Wähle für diesen Herbst eine Aufgabe mit Termin und eine ohne Frist. Der Blick in die Versicherungspolice kann dringender sein als der Einkauf einer größeren Vorratspackung."
 pinwand: "Geld sparen im Alltag | Frugalismus-Tipps"
@@ -35,7 +35,7 @@ quellen:
 faktencheck: 2026-11-29
 ---
 
-Sparen im Herbst im Check: Wenn die Heizperiode beginnt, ändern sich manche Ausgaben sofort. Andere, etwa der Versicherungsbeitrag, werden erst später im Jahr fällig. Trenne beides in deiner Planung.
+Wenn die Heizperiode beginnt, ändern sich manche Ausgaben sofort. Andere, etwa der Versicherungsbeitrag, werden erst später im Jahr fällig. Trenne beides in deiner Planung.
 
 Beginne mit der Police: Welches Versicherungsjahr und welche Kündigungsfrist sind dort vereinbart?
 

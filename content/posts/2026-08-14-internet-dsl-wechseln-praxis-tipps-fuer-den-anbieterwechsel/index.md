@@ -23,7 +23,7 @@ cover:
 kurzantwort: "Ein Anbieterwechsel bei Internet und DSL ist heute meist ein Verwaltungsprozess, kein Technikdrama. Ob er sich lohnt, zeigt der Effektivpreis aus Grundgebühr, Bonus und Routerkosten über 24 Monate. Lass den Wechsel möglichst über den neuen Anbieter laufen und schau nicht nur auf die erste Rabattphase."
 
 social_posted: true
-keywords: ["DSL wechseln", "Internet Anbieterwechsel", "DSL Tarifvergleich", "Highspeed Internet", "Router mieten oder kaufen", "Internet & DSL wechseln", "DSL-Anbieterwechsel", "DSL Anbieterwechsel"]
+keywords: ["DSL wechseln", "Internet Anbieterwechsel", "DSL Tarifvergleich", "Highspeed Internet", "Router mieten oder kaufen", "Internet & DSL wechseln", "DSL-Anbieterwechsel"]
 pin_title: "DSL-Anbieterwechsel: Ablauf, Ausfallzeiten und Effektivpreis"
 pin_description: "*Werbung | DSL-Anbieterwechsel ohne Internet-Loch: Lass den neuen Anbieter kündigen, nimm deine Rufnummer mit und rechne den Effektivpreis über 24 Monate aus. Mit vier Phasen, Beispielrechnung und Checkliste vor dem Abschluss."
 pinwand: "Internet & DSL | WLAN-Tipps & Tarife"

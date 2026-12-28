@@ -6,7 +6,7 @@ draft: true
 tags: ["Girokonto", "Kreditkarte und Kredit", "Tagesgeld und Zinsen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
-keywords: ["Depot eröffnen: Worauf Anfänger 2026 achten sollten", "Depot eröffnen", "Geld sparen"]
+keywords: ["Depot eröffnen: Worauf Anfänger 2026 achten sollten", "Depot eröffnen", "Anfänger"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

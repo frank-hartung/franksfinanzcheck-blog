@@ -12,7 +12,7 @@ cornerstone: true
 keywords_fokus: ["Finanzieller Puffer"]
 author: "Frank Hartung"
 
-keywords: ["Finanzieller Puffer", "Finanzieller", "Notgroschen"]
+keywords: ["Finanzieller Puffer", "Notgroschen", "Rechenweg"]
 pin_title: "Finanzieller Puffer: Der Rechenweg in fünf Minuten"
 pin_description: "*Werbung | Rechne deinen Puffer in Monaten statt in runden Zielbeträgen. Addiere unvermeidbare Ausgaben und ziehe Rücklagen für schon geplante Käufe ab. Ziehe nur Rücklagen ab, die du im Notfall tatsächlich nutzen kannst. Eine Kaution oder für die nächste Steuerzahlung reserviertes Geld gehört nicht ohne Weiteres dazu."
 ai_generated: true
@@ -47,14 +47,7 @@ quellen:
 faktencheck: 2026-11-23
 ---
 
-
-
-
-
-
-
-
-Finanzieller Puffer im Check: Wie lange könntest du deine laufenden Kosten ohne Gehalt bezahlen? Als Rechenbeispiel betrachten wir eine Rücklage für drei bis sechs Monate. Das ist ein Vergleichsrahmen, keine Vorgabe für jeden Haushalt.
+Wie lange könntest du deine laufenden Kosten ohne Gehalt bezahlen? Als Rechenbeispiel betrachten wir eine Rücklage für drei bis sechs Monate. Das ist ein Vergleichsrahmen, keine Vorgabe für jeden Haushalt.
 
  Bei 1.500 € Fixkosten sind das 4.500 € bis 9.000 €; das ist ein Modellwert. Das ist viel Geld, aber kein Fantasiewert.
 

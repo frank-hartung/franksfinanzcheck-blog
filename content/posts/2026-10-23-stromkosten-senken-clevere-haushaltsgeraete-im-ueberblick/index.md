@@ -44,7 +44,7 @@ faktencheck: 2026-11-17
 kurzantwort: "Ein niedrigerer Geräteverbrauch kann die laufenden Stromkosten senken. Ob sich ein Austausch für dein Budget lohnt, hängt auch von Kaufpreis, tatsächlichem Verbrauch und Nutzungsdauer ab. Die Beispielrechnung zeigt, wie du die mögliche Stromkostendifferenz überschlägst."
 ---
 
-Stromkosten im Check: Ein älteres Gerät auszutauschen spart nicht automatisch Geld. Entscheidend ist, ob der niedrigere Verbrauch den Kaufpreis während der erwarteten Nutzung ausgleichen kann.
+Ein älteres Gerät auszutauschen spart nicht automatisch Geld. Entscheidend ist, ob der niedrigere Verbrauch den Kaufpreis während der erwarteten Nutzung ausgleichen kann.
 
 Mit klugen Käufen und einem klaren Plan drückst du deinen Verbrauch auf Dauer.  
 Dieser Check zeigt dir deine größten Stromfresser. Eine einfache Modellrechnung macht dein Sparpotenzial sichtbar.

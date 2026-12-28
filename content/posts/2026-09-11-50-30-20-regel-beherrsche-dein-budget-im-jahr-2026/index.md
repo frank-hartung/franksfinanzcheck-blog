@@ -9,7 +9,7 @@ tags: ["Budget planen", "Geld sparen im Alltag"]
 categories: ["Ratgeber"]
 pillar: "frugalismus"
 author: "Frank Hartung"
-keywords: ["50-30-20-Regel", "50 30 20 Regel", "Budget planen", "Fixkosten senken", "Geld sparen", "Vermögensaufbau", "Beherrsche"]
+keywords: ["50-30-20-Regel", "Fixkosten senken", "Vermögensaufbau"]
 pin_title: "50-30-20-Regel: Beherrsche dein Budget – Fixkosten senken"
 pin_description: "*Werbung | Teile dein Nettoeinkommen probeweise in Bedarf, Wünsche und Rücklagen auf. Die 50-30-20-Regel ist ein Vergleichsmaßstab, keine Pflichtquote. Ordne gemischte Ausgaben nach ihrem Zweck ein. Ein Handyvertrag kann beruflich nötig sein, das enthaltene Unterhaltungspaket aber trotzdem zu den Wünschen zählen."
 ai_generated: true

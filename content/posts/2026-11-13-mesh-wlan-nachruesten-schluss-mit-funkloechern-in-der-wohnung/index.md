@@ -8,7 +8,7 @@ tags: ["WLAN verbessern", "DSL-Vergleich", "Internet und Mobilfunk"]
 categories: ["Ratgeber"]
 pillar: "internet-dsl"
 author: "Frank Hartung"
-keywords: ["Mesh WLAN", "WLAN nachrüsten", "Abdeckung Wohnung", "Mesh WLAN nachrüsten", "Nachrüsten", "Funklöchern", "DSL-Vergleich", "Internetvertrag wechseln"]
+keywords: ["Mesh WLAN", "WLAN nachrüsten", "Abdeckung Wohnung", "Mesh WLAN nachrüsten"]
 pin_title: "Mesh-WLAN nachrüsten: Wann lohnt sich die Investition?"
 pin_description: "*Werbung | Teste bei schlechtem WLAN erst die Verbindung per Kabel und den Standort des Routers. Prüfe danach, ob ein Mesh-System die betroffenen Räume erreicht. Prüfe, ob du die Mesh-Knoten per Netzwerkkabel verbinden kannst. Die Verbindung der Knoten untereinander kann wichtiger sein als der Abstand zum Endgerät."
 ai_generated: true
