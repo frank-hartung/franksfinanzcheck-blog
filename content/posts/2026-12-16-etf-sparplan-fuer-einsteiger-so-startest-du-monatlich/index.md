@@ -28,6 +28,7 @@ cover:
     sha256: c84c6a732d5edc04aba7f666de6a224c6476eebbdd8a14ad60e1b5ac61bf713c
     geprueft_am: 2026-12-28
 faktencheck: 2026-12-16
+kurzantwort: "Du wählst einen günstigen ETF, richtest bei einem Broker einen Sparplan ein und legst 25 EUR monatlich fest (z. B. ). Aktivierst du den Dauerauftrag, kauft der Broker automatisch jeden Monat Anteile zum aktuellen Kurs. Damit nutzt du den Cost‑Averaging‑Effekt und baust langfristig ein diversifiziertes Portfolio auf."
 ---
 
 Du hast gerade deine monatlichen Fixkosten im Blick und überlegst, wie du langfristig Vermögen aufbauen kannst, ohne dein Budget zu sprengen. Ein ETF‑Sparplan passt perfekt zu einem frugalen Lebensstil: er automatisiert das Sparen, reduziert Entscheidungsaufwand und nutzt die Kraft des Zins‑ und Zinseszinseffekts. Im Folgenden zeige ich dir Schritt für Schritt, wie du einen passenden Plan einrichtest, welche Fallen du umgehst und welche Fragen dir am Anfang begegnen können.
