@@ -9,6 +9,20 @@
 # ============================================================
 version: 1
 vorschlaege:
+- titel: 'Lufthansa: Flugbegleiter lehnen vereinbartes Tarifpaket ab'
+  url: https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab-a-b9736cf9-9f94-49e7-ae00-37bc767dd573#ref=rss
+  quelle: DER SPIEGEL – Wirtschaft
+  erfasst: '2026-12-28T22:05:52'
+  brief: 2026-12-28-internet-recherche.json
+  status: offen
+  notiz: Automatisch erfasst aus 2026-12-28-internet-recherche.json – Quellenprüfung erforderlich.
+- titel: Flugbegleitende lehnen bisherigen Lufthansa-Tarifkompromiss ab
+  url: https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html
+  quelle: Tagesschau – alle Meldungen
+  erfasst: '2026-12-28T22:05:52'
+  brief: 2026-12-28-internet-recherche.json
+  status: offen
+  notiz: Automatisch erfasst aus 2026-12-28-internet-recherche.json – Quellenprüfung erforderlich.
 - titel: 'Lindt und Sprüngli: Hat sich der Schokoladenhersteller bei Preisen verzockt?'
   url: https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss
   quelle: DER SPIEGEL – Wirtschaft
@@ -597,4 +611,4 @@ vorschlaege:
   brief: 2026-09-28-internet-recherche.json
   status: offen
   notiz: Automatisch erfasst aus 2026-09-28-internet-recherche.json – Quellenprüfung erforderlich.
-zuletzt_ergaenzt: '2026-12-21T20:55:53'
+zuletzt_ergaenzt: '2026-12-28T22:05:52'
