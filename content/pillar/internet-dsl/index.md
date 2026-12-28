@@ -18,8 +18,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 5dc3b01f150a08528974710a08173d894f0411c51bb83782d1bc8153984b47f9
-    geprueft_am: 2026-11-13
+    sha256: 8f174f0e3884f38d06fb36acff8826d6400d1984dea884bcb8e9bb7400f8f388
+    geprueft_am: 2026-12-28
 quellen:
   - titel: "Breitbandmessung & Verbraucherschutz Telekommunikation"
     url: "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"

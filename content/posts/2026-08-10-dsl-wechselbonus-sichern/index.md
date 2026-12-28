@@ -18,8 +18,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: ffb84d17d61893c59fff3b439bf7a6b0620671df15fba9196082fd22992d92aa
-    geprueft_am: 2026-11-13
+    sha256: c5238928d67802e96126e46fdcdf7354d23a13d84ce474735fa07efe4b68e47f
+    geprueft_am: 2026-12-28
 kurzantwort: "Ein DSL-Wechselbonus lohnt sich nur, wenn der Gesamtpreis stimmt. Zähl Grundgebühr, Anschluss und Router über die ganze Laufzeit zusammen, zieh den Bonus ab und teile durch die Monate. Rechne auch einmal ohne Bonus, damit ein verpasster Antrag keine böse Überraschung wird."
 
 social_posted: true
