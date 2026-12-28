@@ -31,8 +31,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 0c9befa31ad7a66f31b0abff639bb79e43ed18a47fbc1bd6c06aea1edac12f4f
-    geprueft_am: 2026-11-13
+    sha256: e555dbe7bfb8a20d9ce9c407f2e662e7d6c7f17433e2080c5a55aae5ef64f94e
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Bundesnetzagentur – Solaranlagen und andere EE-Anlagen (Marktstammdatenregister, Steckersolargeräte)"

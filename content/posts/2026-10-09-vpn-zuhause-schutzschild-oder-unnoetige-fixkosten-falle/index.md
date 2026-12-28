@@ -30,8 +30,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: afc7c419f33f8207b343630757fe009aaf88c8e6e3177a6577d0e00119f73e92
-    geprueft_am: 2026-11-13
+    sha256: 55487c0a59497315acf5f82207cecefbd3954f61756194eecf15430d9dbf3b66
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "BSI – Was ist ein virtuelles privates Netzwerk (VPN)?"
