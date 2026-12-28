@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-27T12:01:52Z",
+  "stand": "2026-12-28T14:46:42Z",
   "urteil": "rot",
   "probleme": [
     "KI-Anteil live: 100.0 % (Hinweis ab 50 %; beobachten, nicht allein blockierend)",
@@ -10,7 +10,7 @@
     "ki_artikel": 96,
     "ki_anteil_prozent": 100.0,
     "tempo_max_pro_tag": 2,
-    "tempo_letzte7_tage": 4,
+    "tempo_letzte7_tage": 2,
     "auto_freigaben_letzte7_tage": 0,
     "near_dup_paare": 0,
     "near_dup_beispiele": [],
