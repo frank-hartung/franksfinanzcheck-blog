@@ -37,6 +37,7 @@ Aufruf:
 from __future__ import annotations
 
 import argparse
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -48,6 +49,43 @@ SKRIPTE = ROOT / "scripts"
 # Quelle ist der Renderer selbst – keine zweite Liste, die driften kann.
 PILLAR_SLUGS = ("strom-sparen", "internet-dsl", "versicherungen",
                 "mietwagen", "konto-karten", "frugalismus")
+
+# Warteschlange über Läufe hinweg (27.12.2026): Ein Renderwechsel betrifft den
+# GANZEN Bestand – 184 Cover. Mit dem unbeschleunigten Patchwerk-Wheel dauert
+# das Stunden; ein einzelner Lauf läuft ins Zeitlimit und verliert alles
+# Gerenderte (gemessen: Lauf 52173662910, über fünf Stunden im Schritt).
+# Deshalb: je Lauf eine gebundene Portion, und die Liste der noch offenen
+# Cover lebt in einer Datei im Repo – der nächste Lauf setzt fort, statt neu
+# zu messen.
+QUEUE_REL = "data/cover_render_queue.json"
+
+
+def queue_lesen() -> list[str] | None:
+    """Offene Cover aus der Warteschlange – `None` heißt: noch nie gemessen."""
+    pfad = ROOT / QUEUE_REL
+    if not pfad.exists():
+        return None
+    try:
+        daten = json.loads(pfad.read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        return None
+    offen = daten.get("offen")
+    return [str(s) for s in offen] if isinstance(offen, list) else None
+
+
+def queue_schreiben(offen: list[str], erledigt: list[str]) -> None:
+    """Den Fortschritt festhalten – klein, lesbar, ohne Zeitstempel-Rauschen."""
+    pfad = ROOT / QUEUE_REL
+    pfad.parent.mkdir(parents=True, exist_ok=True)
+    daten = {
+        "hinweis": ("Cover, deren Bild der gepinnte Renderer nicht mehr "
+                    "reproduziert. Wird von scripts/cover_neu_rendern.py "
+                    "gepflegt – nicht von Hand bearbeiten."),
+        "offen": list(offen),
+        "erledigt": list(erledigt),
+    }
+    pfad.write_text(json.dumps(daten, indent=2, ensure_ascii=False) + "\n",
+                    encoding="utf-8")
 
 
 def _python() -> str:
@@ -101,9 +139,21 @@ def main(argv=None) -> int:
                         help="ohne Rückfrage rendern (CI-Betrieb)")
     parser.add_argument("--nur", default="",
                         help="Komma-Liste: nur diese Slugs (Notbremse)")
+    parser.add_argument("--max", type=int, default=0,
+                        help="höchstens so viele Cover je Lauf (0 = alle)")
+    parser.add_argument("--ohne-pruefung", action="store_true",
+                        help="nicht den ganzen Bestand nachmessen (Portionen)")
     args = parser.parse_args(argv)
 
     nur = [s for s in (args.nur or "").split(",") if s.strip()]
+
+    # Warteschlange hat Vorrang vor einer neuen Messung: Sie ist das
+    # Gedächtnis eines Laufs, der ins Zeitlimit lief.
+    offen_queue = None if nur else queue_lesen()
+    if offen_queue is not None:
+        print(f"Warteschlange: {len(offen_queue)} Cover offen "
+              f"({QUEUE_REL}) – es wird nicht neu gemessen.")
+        nur = offen_queue
 
     try:
         posts, pillars, alle_befunde = abweichungen(nur or None)
@@ -131,6 +181,21 @@ def main(argv=None) -> int:
         print("Ohne --ja wird nicht geschrieben (Rendern ändert Bilddateien).")
         return 0
 
+    # Portion begrenzen (--max): lieber mehrere Läufe als ein Abbruch.
+    erledigt: list[str] = []
+    if args.max and (len(posts) + len(pillars)) > args.max:
+        # Ratgeber zählen als Block (--pillars ist alles-oder-nichts).
+        rest = args.max
+        if pillars:
+            rest = max(0, rest - len(pillars))
+        posts = posts[:rest]
+        offen = [s for s in (queue_lesen() or []) if s not in posts]
+        print(f"Portion: {len(posts) + len(pillars)} von "
+              f"{len(offen) + len(posts)} Cover in diesem Lauf, "
+              f"{len(offen)} bleiben offen.")
+    else:
+        offen = []
+
     # 1) Ratgeber-Cover: ein Lauf für alle sechs (--pillars ist alles-oder-nichts).
     if pillars:
         code = _lauf(["scripts/generate_covers.py", "--pillars", "--force"],
@@ -156,6 +221,23 @@ def main(argv=None) -> int:
               f"(Exit {code})", file=sys.stderr)
         return 2
 
+    # Fortschritt festhalten: erledigt = gerendert, offen = Rest der Portion.
+    erledigt = [s for s in (posts + pillars)]
+    if offen:
+        queue_schreiben(offen=offen, erledigt=[])
+    elif not args.ohne_pruefung:
+        # Letzter Lauf der Kette: Warteschlange leeren, wenn die Wache grün ist.
+        pass
+
+    if args.ohne_pruefung:
+        # Portionen messen nicht nach: Das kostet einen vollen Durchlauf über
+        # den Bestand und ist der Grund, warum ein Lauf ins Limit lief. Der
+        # Abschlusslauf OHNE --ohne-pruefung entscheidet.
+        print(f"✅ Cover-Neu-Rendern: {len(erledigt)} Cover in dieser Portion "
+              f"gerendert, Belege nachgezogen"
+              + (f", {len(offen)} bleiben offen." if offen else ", Kette fertig."))
+        return 0
+
     # 4) Die Wache entscheidet, nicht dieses Werkzeug.
     code = _lauf(["scripts/ki_cover_herkunft.py", "--pruefen"],
                  "Reproduktionswache erneut messen")
@@ -168,6 +250,7 @@ def main(argv=None) -> int:
               "Cover sind nach dem Rendern nicht reproduzierbar",
               file=sys.stderr)
         return 1
+    queue_schreiben(offen=[], erledigt=erledigt)
     print("✅ Cover-Neu-Rendern: neu gerendert, Belege nachgezogen, Wache grün.")
     return 0
 
