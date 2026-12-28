@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 9a43b184ed2f72abe0b4587c97d5e8948a39a10180bd127c7681176a1d205264
-    geprueft_am: 2026-11-13
+    sha256: bf4d49e84eee589637c04224c7c611c05ec3e871ad0a7c2bae9c9b4efae1c31a
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Verbraucherzentrale – Haushaltsbuch führen: So behalten Sie Ihre Ausgaben im Blick"

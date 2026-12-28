@@ -32,8 +32,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 5188cd0a085a857bf0f409d2fe277f5b50e9c179e7226381f6362475b7c801ad
-    geprueft_am: 2026-11-21
+    sha256: f5ef285c968569bad977275b578cfe23b091b9ca5bd211abaec9122c5606b7c8
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Preise und Abschläge"

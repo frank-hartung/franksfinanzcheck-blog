@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 8ad4ea9cb44affdaca126f23c8c75f777b54db19c1e8464b3e6a5dea885d23d9
-    geprueft_am: 2026-11-13
+    sha256: 5623ab176894e6be3fe797a760b433f71c54022d205fbc77e4e469536aacf178
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Verbraucherzentrale – Effektiv sparen, auch mit kleinem Budget"

@@ -26,8 +26,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: fe6e7fa6c361facbbd17c3b2e7a85593e9a3ff069731b0831db3337984089215
-    geprueft_am: 2026-11-13
+    sha256: eae86f6d04ede4d0e9a7b83a4b6cf920524deae785a157e2d0a5da964a2a4fa7
+    geprueft_am: 2026-12-28
 kurzantwort: "Last-Minute-Angebote können günstiger sein, sind aber keine Spargarantie. Wer bei Reiseziel, Abflugort und Reisezeit flexibel bleibt, kann mehr Angebote vergleichen. Entscheidend ist der Gesamtpreis inklusive Gepäck, Transfers, Unterkunft und Zusatzkosten – nicht der Rabatt-Aufdruck."
 quellen:
   - id: "Q1"
