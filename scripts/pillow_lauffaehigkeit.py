@@ -38,30 +38,17 @@ Aufruf:
 
 from __future__ import annotations
 
-# Härtung gegen die ImageMath-Falle (Code-Scanning-Alert Nr. 89) – vor dem
-# ersten Pillow-Zugriff. Diese Wache prüft zwar nur die Lauffähigkeit und nicht
-# die Sicherheit, greift aber trotzdem auf Pillow zu; ohne den Aufruf wäre sie
-# selbst der Ort, an dem die Falle zuschlägt.
-if __package__:
-    from scripts.pillow_haertung import installiere
-else:
-    from pillow_haertung import installiere
-installiere()
+# KEIN installiere() (P6-Rückbau, 27.12.2026): Der Pin 13.0.1 (Patchwerk)
+# trägt den Upstream-Fix gegen die ImageMath-Falle (Alert Nr. 89) selbst;
+# die Brücke `pillow_haertung.installiere()` ist überflüssig und laut Vertrag
+# zurückgebaut (`haertung_aktiv: false` – die Wache meldet jeden Rest als
+# P6-Befund). Dieses Werkzeug rechnet zudem nie in ImageMath-Modus I.
 
 import argparse
 import io
 import re
 import sys
 from pathlib import Path
-
-# Die Härtung installieren, BEVOR Pillow benutzt wird (Regel P2): Solange der
-# Pin auf keiner Fassung mit Upstream-Fix steht, ist `ImageMath` in Modus I
-# eine Hardware-Ausnahme – und dieses Werkzeug importiert Pillow.
-try:  # als Paket gestartet
-    from scripts.pillow_haertung import installiere  # noqa: PLC0415
-except ImportError:  # als Skript gestartet
-    from pillow_haertung import installiere  # noqa: PLC0415
-installiere()
 
 # Debian/Ubuntu-Paket zu einer fehlenden Shared Library. Nur die Namen, die
 # im Pillow-Pfad real vorkommen – geraten wird nicht. Was hier fehlt, wird
