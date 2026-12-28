@@ -147,4 +147,14 @@ jobs:
           git commit \
             -m "chore(covers): Renderwechsel ausgeführt – Portion neu gerendert, Belege nachgezogen" \
             -m "Entscheidung der Reproduktionswache (ki_cover_herkunft.py --pruefen): 'Bild weicht vom Renderer ab – neu rendern oder Beleg zurückziehen'. Gewählt: neu rendern mit dem gepinnten Renderer – das Patchwerk-Wheel 13.0.1 bringt eine eigene FreeType mit (Vorgang DEPLOY-BLOCKADE-LIBRAQM-HIGHEND-2026-12-27.md). Die Wache war nach dem Rendern grün; sonst hätte dieser Lauf nicht committet."
+          # BEFUND (28.12.2026, Lauf 52202760721): Das Rendern war fertig,
+          # der Push scheiterte, weil ein anderer Bot während der ~15 Minuten
+          # auf main committet hatte – die Arbeit war weg. Erst aufholen,
+          # dann schieben; ein Rebase-Konflikt bleibt ein harter Fehler.
+          git fetch --quiet origin main
+          if ! git rebase --quiet origin/main; then
+            git rebase --abort || true
+            echo "::error title=Cover-Neu-Rendern::Rebase auf main scheiterte – Portion nicht committet (kein Datenverlust in der Arbeitsdatei, aber in diesem Lauf)"
+            exit 1
+          fi
           git push
