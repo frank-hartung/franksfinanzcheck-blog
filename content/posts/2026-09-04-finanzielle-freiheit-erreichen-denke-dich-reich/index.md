@@ -26,8 +26,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 9a486dbe55b18d8c9688b84acdc00a4e03bf90c3a63cbef8130bac98b101f142
-    geprueft_am: 2026-11-21
+    sha256: 5d86b8829b45192653e9b9889c3e72a10ca2defe1b30ab9187367f371e7bc810
+    geprueft_am: 2026-12-28
 social_posted: false
 quellen:
   - titel: "Wirtschaftsrechnungen: Konsumausgaben privater Haushalte"

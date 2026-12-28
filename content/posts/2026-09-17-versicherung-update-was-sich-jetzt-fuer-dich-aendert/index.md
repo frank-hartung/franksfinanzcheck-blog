@@ -22,8 +22,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: cc2fcc0a13d42130ecb43b5dc80b00c4efe8b4b07d4b1a91bd3a9e672c5b0e14
-    geprueft_am: 2026-11-13
+    sha256: 15944e73784db94ad865c789a4d9eee521dbaa5d2e27aa9382a642377f3dead7
+    geprueft_am: 2026-12-28
 pin_title: "Versicherungsbeiträge steigen: Sonderkündigung prüfen"
 pin_description: "*Werbung | Der Versicherungsbeitrag steigt? Lies Anlass, Leistungsänderung und Wirksamkeitsdatum in der Mitteilung, bevor du ein Kündigungsrecht annimmst. Lege die alte und die neue Leistungsbeschreibung nebeneinander. Ein höherer Preis bei erweitertem Schutz ist nicht derselbe Fall wie eine reine Beitragserhöhung."
 quellen:

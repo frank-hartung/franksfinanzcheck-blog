@@ -27,8 +27,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: b7d858f1727fc9f01ac5c715ccfad34257be33e112711c9c1a950dd9ddfdc9e8
-    geprueft_am: 2026-11-13
+    sha256: e3c53ae43bc7d8e92462f14b7d63c7cad6fe5ba028f9e216817e84a3caacc4bc
+    geprueft_am: 2026-12-28
 kurzantwort: "Frugalismus beginnt nicht mit Verzicht, sondern mit Überblick. Wer kleine Alltagsausgaben sichtbar macht, Fixkosten regelmäßig prüft und Impulskäufe bremst, schafft oft 50 € bis 200 € mehr Spielraum im Monat. Entscheidend ist nicht Perfektion, sondern ein System, das du dauerhaft im Alltag durchhältst."
 social_posted: true
 quellen:

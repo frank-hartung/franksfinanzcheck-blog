@@ -22,8 +22,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 97137ad95e8ca40d07e621c4855aa19d51c4203c41d763656d9ad087413d1f3a
-    geprueft_am: 2026-11-23
+    sha256: c755f1d4cd7158b6af471038d428a8ba4498c70ae262499c7cf5d9077b696430
+    geprueft_am: 2026-12-28
 kurzantwort: "Heizkosten senkst du zuerst über passende Raumtemperaturen, kurzes Stoßlüften und freie Heizkörper. Ein Grad weniger spart als Faustwert etwa 6 Prozent Heizenergie, sofern du vorher tatsächlich wärmer geheizt hast. Miss monatlich den Verbrauch und prüfe zusätzlich Arbeitspreis sowie Grundpreis; ein niedrigerer Abschlag allein spart nichts."
 quellen:
   - titel: "Heizung: 10 einfache Tipps zum Heizkosten sparen"
