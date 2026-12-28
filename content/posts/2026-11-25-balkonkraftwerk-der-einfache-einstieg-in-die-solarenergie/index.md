@@ -25,8 +25,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 240c3917a1d7855abfe7825577c41231a875a1e32545334a757decc1af5797ab
-    geprueft_am: 2026-11-25
+    sha256: 6cba44472ab8cd9d3d200c7902ff42b91f03b3948e23d42fe956574ade30d2dc
+    geprueft_am: 2026-12-28
 faktencheck: 2026-11-25
 kurzantwort: "Ein Balkonkraftwerk besteht meist aus einer 300 W‑Photovoltaik‑Modul‑Anlage, die du ohne Genehmigung an einer normalen Haushaltssteckdose betreiben kannst. Bei optimaler Ausrichtung erzeugt es etwa 250 kWh Strom pro Jahr – das deckt rund 10 % des durchschnittlichen Jahresverbrauchs eines Einpersonenhaushalts."
 ---

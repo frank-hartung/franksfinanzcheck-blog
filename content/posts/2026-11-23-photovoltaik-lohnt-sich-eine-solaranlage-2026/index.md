@@ -23,8 +23,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: fda3d9b2d258568bf84faa5ceb3bec4befe19c553adcccc802b1403f79461812
-    geprueft_am: 2026-11-23
+    sha256: 3400b0c5dc0b997ffdeaf29657ceb84689f432be8ba3954f183c7ef3b1098af1
+    geprueft_am: 2026-12-28
 pin_title: "Photovoltaik: Lohnt sich eine Solaranlage 2026?"
 pin_description: "*Werbung | Photovoltaik: Lohnt sich eine Solaranlage 2026? – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen, Checklisten… Mehr Spartipps auf FranksFinanzcheck! #photovoltaik #solaranlage #kosten"
 faktencheck: 2026-11-23

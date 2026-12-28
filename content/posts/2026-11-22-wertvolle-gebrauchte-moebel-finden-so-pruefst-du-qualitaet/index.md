@@ -30,8 +30,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 4a8d4c1f35333b44076924cc64231d0ef3905ddfda2152d4903fe69df0ba1ad9
-    geprueft_am: 2026-11-22
+    sha256: 0fbb53bad9a7794f5ae152da720cdb89d9085436e7bc3b56eec2b151f40d24cc
+    geprueft_am: 2026-12-28
 faktencheck: 2026-11-17
 faktenfrische_aliases:
   - "2026-11-17-wertvolle-gebrauchte-moebel-finden-so-pruefst-du-qualitaet"
