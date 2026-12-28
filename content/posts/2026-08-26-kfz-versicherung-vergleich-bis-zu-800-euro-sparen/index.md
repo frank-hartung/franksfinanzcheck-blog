@@ -19,8 +19,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: c1e1d9583cf797059461cfe7acaf7fc3baeb555856b815e0f7f4db938e4678af
-    geprueft_am: 2026-11-22
+    sha256: 1d3a9fb48f8fde3c4dce9e4b332cbb753d0880326b1e5e7120eb63904ab96e37
+    geprueft_am: 2026-12-28
 kurzantwort: Nimm die letzte Beitragsrechnung und die Police zur Hand. Vergleiche zwei Angebote mit derselben Fahrleistung, demselben Fahrerkreis und derselben Selbstbeteiligung. Für den Kündigungstermin brauchst du Versicherungsablauf und vereinbarte Frist; ein allgemeiner November-Stichtag reicht nicht.
 social_posted: true
 keywords:

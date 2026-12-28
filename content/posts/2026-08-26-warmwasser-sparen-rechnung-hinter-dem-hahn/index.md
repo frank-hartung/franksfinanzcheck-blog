@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 30c8e9da7f93afdba75a076aa20e6c5a9d051f44f1b526b8583752946e45a21d
-    geprueft_am: 2026-11-21
+    sha256: 5703e6e07e11db7c49d32c98d297b4f837496ee8fa9cf7b630f76796021b89d2
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Verbraucherzentrale – Warmwasser im Alltag sparen: So geht's"

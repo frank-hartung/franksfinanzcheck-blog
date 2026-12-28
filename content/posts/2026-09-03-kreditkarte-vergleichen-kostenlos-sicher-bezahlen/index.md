@@ -25,8 +25,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: fc6d125faab610ad6a192ad13d26a499ce3212d1982a79d45f079007e58fc02b
-    geprueft_am: 2026-11-13
+    sha256: 6ff2931df7b2ed3aa9b3af8a02977c9bc8b213251392f475aed8d96648835182
+    geprueft_am: 2026-12-28
 quellen:
   - titel: "Gesetzliche Einlagensicherung in Deutschland"
     url: "https://www.bundesbank.de/de/aufgaben/bankenaufsicht/einlagensicherung/einlagensicherung-602936"

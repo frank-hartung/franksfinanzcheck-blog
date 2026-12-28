@@ -30,8 +30,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: e13b4dfb029bdbcf23f8765299f375171b75dd4de1b74a127c6c78005ccc9c1e
-    geprueft_am: 2026-11-13
+    sha256: ca579a2331fd973218a5403fbef47a451701d321fabc9fc29d19a65eb55e333e
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "BaFin – Girokonto: Rechte und Pflichten, Entgelte und Kontenvergleich"

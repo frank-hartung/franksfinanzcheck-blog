@@ -17,8 +17,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 5846d5b5d0f6b4a8661610002c58df4f5c95961a1db3777b050dacfab831fb4d
-    geprueft_am: 2026-11-21
+    sha256: 3fbd6fb1a0aad3b63b47033cf39842e9c843879d7441e290a872cdac89e39d4c
+    geprueft_am: 2026-12-28
 kurzantwort: "Eine Gaspreisgarantie schützt nur die Preisteile, die dein Vertrag nennt. Vergleiche den Grund der Erhöhung mit dieser Klausel und notiere das Datum. Widerspricht die Erhöhung deiner Garantie, widersprichst du. Ist sie zulässig, prüfst du dein Sonderkündigungsrecht."
 social_posted: true
 keywords: ["Preisgarantie Gas", "Gaspreissprünge", "Gastarif wechseln", "Heizkosten senken", "Gasvergleich", "Gaspreisgarantie", "Preiserhöhung", "Gaspreis trotz Garantie erhöht"]
