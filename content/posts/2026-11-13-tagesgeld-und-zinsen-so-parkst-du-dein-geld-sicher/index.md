@@ -24,8 +24,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: be67b24b71d8bdb7fb21474a2f7d8306f5021da153031094bc20e4f5b2cb0d36
-    geprueft_am: 2026-11-13
+    sha256: 6f3b8dafb8cd40b803645206df80fe6d0341d7fabacd58ad68b7d30cbc8c768f
+    geprueft_am: 2026-12-28
 pin_title: "Tagesgeld und Zinsen: So parkst du dein Geld sicher"
 pin_description: "*Werbung | Vergleiche Tagesgeld nicht allein nach dem Aktionszins. Notiere Gültigkeitsdauer, Anschlusszins und Bedingungen der Bank für deine Anlagesumme. Setze für den Zeitraum nach einem Aktionszins einen zweiten, niedrigeren Satz an. So erkennst du, ob das Angebot auch ohne eine dauerhaft hohe Verzinsung passt."
 faktencheck: 2026-11-15

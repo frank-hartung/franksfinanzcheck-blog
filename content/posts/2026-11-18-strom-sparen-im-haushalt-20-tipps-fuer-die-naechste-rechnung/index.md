@@ -25,8 +25,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: dcc6f7ca2759a6d0d86684ae4a567feb178e5c2555c180cf5c52c6eaa4f1f63e
-    geprueft_am: 2026-11-20
+    sha256: bf4b0972aa6ba5439a5754fe8af12ab34d73f18f370755ecc098ef3f21a71061
+    geprueft_am: 2026-12-28
 faktencheck: 2026-11-19
 kurzantwort: "Beginne mit dem Gerät, das du am häufigsten nutzt, etwa dem Kühlschrank. Ersetze ihn durch ein energieeffizientes Modell – das spart rund 30 % Strom (≈ 70 kWh/Jahr) – und prüfe den Unterschied am Zähler."
 ---

@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 84a92f015e1f132fdbfd4ee60717eccb4d21600fc45d0aecb456f229a4887966
-    geprueft_am: 2026-11-13
+    sha256: 72fee1af38ab927fad4e15cf134dc19a32b3c7f37308e7faff8e4551e1041159
+    geprueft_am: 2026-12-28
 faktencheck: 2026-12-25
 kurzantwort: "Starte deine Spülmaschine erst voll beladen, ordne Geschirr ohne verdeckte Sprüharme ein und verzichte auf das Vorspülen unter fließendem Wasser. Im Eco-Programm sinkt der Bedarf an Strom und Wasser deutlich gegenüber schnellen Kurzprogrammen."
 quellen:
