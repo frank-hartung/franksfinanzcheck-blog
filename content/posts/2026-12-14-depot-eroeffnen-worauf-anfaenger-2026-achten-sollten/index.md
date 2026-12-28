@@ -25,8 +25,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 4ce79d3d97573c993f1906aa0a2f813fc47944a9d9b8e1fed6dc412da17c53e7
-    geprueft_am: 2026-12-16
+    sha256: fc07b75fe30a1c438d0ea206e894e42622f0feca3a7fb7553ef746b9d5aab1f0
+    geprueft_am: 2026-12-28
 faktencheck: 2026-12-16
 kurzantwort: "Wähle einen Broker, der seit 2024 keine Ordergebühren für ETFs erhebt (0 % pro Trade) und eine Mindesteinzahlung von maximal 50 € verlangt. Achte darauf, dass das Depot von der BaFin reguliert und durch die Entschädigungseinrichtung bis 100 000 € abgesichert ist. Prüfe, ob die Plattform Echtzeit‑Kurse und eine mobile App ohne monatliche Grundgebühr bietet."
 ---

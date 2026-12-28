@@ -23,8 +23,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 82f943bbbfaad5f694b900f08fba7938bfdcd46d34721971256a34561f9da5b1
-    geprueft_am: 2026-12-18
+    sha256: 8e893513952236623ac5da0ac2d641368edc5af89abb1d31105608e33657f9d3
+    geprueft_am: 2026-12-28
 kurzantwort: "Plan deine Route nach Ladestationen, die alle 150 km liegen, weil die meisten Miet‑E‑Autos etwa 350 km Reichweite bieten. Lade das Fahrzeug zu Hause oder an einer Schnellladestation (≥ 50 kW) auf, sodass du mit einem vollen Akku von 80 % (ca. 280 km) losfahren kannst. Nutze Apps wie Chargemap, um Ladepausen von 30 Minuten exakt in deine Fahrzeit einzuplanen."
 pin_title: "Mietwagen mit Elektroauto: So klappt die Fahrt in den Urlaub"
 pin_description: "*Werbung | Mietwagen mit Elektroauto: So klappt die Fahrt in den Urlaub – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen… Mehr Spartipps auf FranksFinanzcheck! #eauto #mietwagen #elektromobilitaet"
