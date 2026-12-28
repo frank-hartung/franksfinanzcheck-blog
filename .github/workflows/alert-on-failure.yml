@@ -174,6 +174,7 @@ on:
       - "Notfall-Deploy (ohne Redaktions-Gates)"
       - "Produktions-Wache (Content-Engine)"
       - "Premium-Governance"
+      - "n8n-Abnahme-Wache"   # HIGHEND 28.12.2026: Die tägliche Existenz-Pflicht für die Host-Abnahme (fehlende/veraltete Evidenz zum n8n-Pin) – ohne diesen Eintrag alarmierte ein roter Tageslauf niemanden, und die Quell-CI wäre für denselben offenen Punkt dauerhaft rot (Alarmermüdung)
       - "Sicherheits-Wache"   # AUDIT 15.10.2026 (F-01..F-10): Header, Inhalts-HTML, Worker-Betrieb (Budget/Bot-Schutz/Exporte) und die n8n-Kette – ein still roter Lauf wäre der Rückfall in genau die Befunde, die das Audit belegt hat
       - "Cloudflare-Worker deployen"   # WF-E813 (26.10.2026): Der Deploy ist der Heilungsschritt der Sicherheits-Wache (Runbook D2) und stand dennoch seit 25.10. still rot – fail-closed wegen fehlendem Produktions-Zugang, ohne eine einzige Meldung
       # WF-829B/#922 (29.10.2026): Der Prüfknopf zum Deploy-Zugang. Er liest
@@ -279,6 +280,17 @@ on:
       - "Vorgangs-Abschluss (Abschlussvermerk an die Meldung)"   # schließt Meldungen ab – fällt er aus, bleiben Issues offen, ohne dass es jemand merkt
       - "Werkbank (Antwortwerk & Werkzeuge)"   # Antwortwerk – still rot = Auskünfte unbemerkt kaputt
       - "YMYL-Siegelwache"   # GATE DES AUFTRAGS: YMYL-Siegel auf push/main – rot ohne Meldung
+      # BLINDSTELLE GESCHLOSSEN (28.12.2026 – D9 der alerting_heartbeat):
+      #   Dieser Workflow ist der EINZIGE Schließpfad der Reproduktionswache
+      #   (`ki_cover_herkunft.py --pruefen`): Ändert sich der Renderer, nennt die
+      #   Wache die Entscheidung „Cover neu rendern, dann Beleg nachziehen" – und
+      #   ausführen konnte das vorher niemand. Er ist kein Einmal-Lauf, sondern
+      #   eine Portionenkette: Solange die Warteschlange gefüllt ist, stößt er
+      #   die nächste Portion selbst an. Fällt er still aus, bleibt die Wache
+      #   eine Dauermeldung und der Deploy steht an genau dieser Stufe – genau so,
+      #   wie er am 27.12.2026 stand. Deshalb gehört er auf die Wacht-Liste und
+      #   nicht in die begründeten Ausnahmen.
+      - "Cover neu rendern (Renderwechsel ausführen)"   # einziger Schließpfad der Reproduktionswache – Portionenkette, Stillstand = Dauermeldung ohne Signal
     types:
       - completed
 

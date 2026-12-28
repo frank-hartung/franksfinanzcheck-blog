@@ -537,6 +537,21 @@ den Vertrag.
 | Skript-Syntax | 814 Dateien grün |
 | Workflow-Vertrag | V1–V7 grün |
 
+**Die Zielkette selbst (nach dem Merge, `main`):**
+
+* `sicherheits-wache.yml`, Pillow-Job auf `61448a0` (Lauf `52306353621`):
+  **success, null Annotationen** – P2 prüft jetzt die Abwesenheit, P4 misst
+  ohne Härtung sauber, P6 ist still.
+* `cover-neu-rendern.yml --pruefen` auf `0bf33b6` (Lauf `52311351868`):
+  **success** – der Renderer zeichnet alle 184 Cover ohne Brücke und die
+  Pixel stimmen; die Werkbank braucht die Härtung nicht.
+* `deploy.yml` auf `1968fef` (Lauf `52312928645`, enthält den Rückbau):
+  **success** – inklusive Schritt 36–38 „Cover-Herkunft", Schritt 78
+  „KI-Transparenz", `gh-pages`, Pages-Auslieferung und Auslieferungs-Siegel.
+
+Damit ist der Rückbau nicht nur beschlossen, sondern **durch die ganze Kette
+gelaufen**.
+
 **Der Rückweg bleibt bewacht:** Senkt jemand den Pin unter 13.0.1, wird P3/P4
 rot, und `haertung_aktiv: false` wird zu einem Befund statt zu einer Annahme –
 „Vertrag behauptet Sicherheit".
