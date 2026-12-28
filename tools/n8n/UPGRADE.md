@@ -10,9 +10,15 @@
 > dabei kein Freitext: Der Befehl auf dem Host
 > (`bash tools/n8n/abschalten.sh --abnahme`, Schritt 6, Exit 0/1) schreibt
 > eine JSON-Evidenz ohne Secrets nach `data/n8n_abnahmen/`, die
-> mitcommittet wird. Die Schutz-Wache verlangt je gepinntem Stand eine
-> gültige Bestanden-Evidenz und ist ohne sie rot — ohne Evidenz gilt die
-> Abnahme als nicht erfolgt, und das Repo behauptet sie nicht als erfolgt.
+> mitcommittet wird. Zwei Wachen teilen sich die Pflicht: Die
+> Schutz-Wache (Quell-CI) prüft die **Integrität** der Evidenz hart —
+> ungültige, unvollständige oder durchgefallene Evidenz ist ein Befund;
+> bloß fehlende oder veraltete Evidenz ist dort eine Warnung und harter
+> Alarm im eigenen Tageslauf der n8n-Abnahme-Wache
+> (`python3 scripts/n8n_schutz_wache.py --abnahme`), dessen Rot über
+> alert-on-failure als Issue ankommt. Ohne Evidenz gilt die Abnahme als
+> nicht erfolgt, und das Repo behauptet sie nicht als erfolgt — der
+> Tageslauf meldet sich täglich, bis sie vorliegt.
 > `n8n_data` enthält Zugangsdaten: Backups nie ins Repo, nie in
 > GitHub-Artefakte laden.
 
@@ -166,10 +172,16 @@ falsch wurde. Vier Regeln verhindern das dauerhaft:
 4. **Ausführbare statt behaupteter Abnahme.** Schritt 6 ist ein
    Ein-Kommando-Check (`abschalten.sh --abnahme`, Exit 0/1), kein
    Freitext-Versprechen. Der Check schreibt eine JSON-Evidenz ohne
-   Secrets; die Schutz-Wache verlangt je Pin eine gültige
-   Bestanden-Evidenz in `data/n8n_abnahmen/` und meldet fehlende oder
-   veraltete Evidenz als Befund — ein Pin-Wechsel macht alte Evidenz
-   automatisch ungültig, statt sie still weiterlaufen zu lassen.
+   Secrets. Die Pflicht ist zweigeteilt: Die Schutz-Wache (Quell-CI)
+   prüft die Integrität hart — ungültige, unvollständige, inkonsistente
+   oder durchgefallene Evidenz ist ein Befund; ein Pin-Wechsel macht
+   alte Evidenz inhaltlich veraltet. Die Existenz einer gültigen
+   Bestanden-Evidenz zum aktuellen Pin (oder ihr Veralten) alarmiert
+   dagegen der eigene Tageslauf der n8n-Abnahme-Wache
+   (`n8n_schutz_wache.py --abnahme`, 06:17 UTC und auf Zuruf) — dessen
+   Rot über alert-on-failure anspringt. So ist kein Warten auf einen
+   fremden PR nötig, um den offenen Punkt zu sehen, und die Quell-CI
+   bleibt frei von Dauer-Rot für einen externen Betriebszustand.
    Historische Dokumente, die einen alten n8n-Stand nennen, müssen ihn
    als abgelöst kennzeichnen und hierher verweisen — auch das prüft die
    Schutz-Wache.
