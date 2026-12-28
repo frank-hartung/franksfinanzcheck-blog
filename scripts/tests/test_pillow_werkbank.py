@@ -66,11 +66,23 @@ class ReferenzTest(unittest.TestCase):
         self.assertRegex(soll["wheel_sha256"], r"^[0-9a-f]{64}$")
 
     def test_referenz_wird_gemessen_nicht_angenommen(self):
+        """Das Urteil folgt der Messung – auf JEDER Maschine.
+
+        Der erste CI-Lauf dieses Tests (Run 52351503010, 28.12.2026) hat den
+        TEST überführt, nicht den Riegel: Er behauptete „hier ist keine
+        Referenz" – wahr in der Sandbox (3.11/13.0.0), falsch auf dem
+        Zielrunner (3.12/13.0.1). Ein Test, der den Arbeitsplatz festschreibt,
+        ist kein Vertrag, sondern ein Foto.
+        """
         bericht = werkbank.pruefe()
-        # Auf dieser Maschine (Sandbox, Pillow 13.0.0/3.11) ist sie NICHT die
-        # Referenz – das ist der Beweis, dass gemessen und nicht geglaubt wird.
-        self.assertFalse(bericht["ist_referenz"])
-        self.assertTrue(bericht["gruende"])
+        self.assertEqual(bericht["ist_referenz"], not bericht["gruende"],
+                         "Urteil und Begründung müssen zusammenpassen")
+        # Gemessen wird wirklich: die Ist-Werte kommen von dieser Maschine.
+        self.assertEqual(bericht["umgebung"]["sys_platform"], sys.platform)
+        self.assertEqual(bericht["umgebung"]["python"],
+                         f"{sys.version_info.major}.{sys.version_info.minor}")
+        if not bericht["ist_referenz"]:
+            self.assertTrue(bericht["gruende"])
 
     def test_fremde_plattform_ist_keine_referenz(self):
         bericht = werkbank.pruefe(ist=dict(SOLL, sys_platform="darwin", machine="arm64"))
@@ -90,13 +102,24 @@ class ReferenzTest(unittest.TestCase):
 
 class RiegelTest(unittest.TestCase):
     def test_fremde_werkbank_wird_abgelehnt(self):
-        code, aus, err = _still(werkbank.verlangen, "Cover-Belege schreiben")
+        fremd = {"ist_referenz": False, "deklariert": True,
+                 "umgebung": dict(SOLL, sys_platform="darwin", machine="arm64"),
+                 "gruende": ["Plattform: hier darwin/arm64, Referenz linux/x86_64"],
+                 "hinweise": []}
+        with mock.patch.object(werkbank, "pruefe", return_value=fremd):
+            code, aus, err = _still(werkbank.verlangen, "Cover-Belege schreiben")
         self.assertEqual(code, 2)
         self.assertIn("::error", err)
         self.assertIn("Referenz-Werkbank", err)
+        self.assertIn("darwin/arm64", err)
 
     def test_uebersteuerung_erlaubt_und_warnt(self):
-        with mock.patch.dict(os.environ, {werkbank.UEBERSTEUERUNG: "1"}):
+        fremd = {"ist_referenz": False, "deklariert": True,
+                 "umgebung": dict(SOLL, pillow="13.0.0"),
+                 "gruende": ["Pillow: hier 13.0.0, Referenz 13.0.1"],
+                 "hinweise": []}
+        with mock.patch.dict(os.environ, {werkbank.UEBERSTEUERUNG: "1"}), \
+             mock.patch.object(werkbank, "pruefe", return_value=fremd):
             code, aus, _ = _still(werkbank.verlangen, "Selbsttest")
         self.assertEqual(code, 0)
         self.assertIn("::warning", aus)
