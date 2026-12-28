@@ -151,11 +151,11 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 
 | Kennzahl | Wert |
 |---|---|
-| Seiten im Bestand (Posts + Ratgeber) | 184 |
-| Fällig heute / überfällig | 20 / 14 |
-| Bedarf | 4,42 Prüfungen/Tag (31,0/Woche) |
+| Seiten im Bestand (Posts + Ratgeber) | 185 |
+| Fällig heute / überfällig | 21 / 14 |
+| Bedarf | 4,46 Prüfungen/Tag (31,2/Woche) |
 | Angebot | 23,00/Tag (Budget 23 × 1,00 Läufe/Tag) |
-| **Deckung** | **520 %** |
+| **Deckung** | **516 %** |
 | Rückstand abgebaut | in 0 Tagen (Frist 7 Tage) |
 | Nächste Frist | `2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit` am 2026-12-29 (in 1 Tagen) |
 | Empfohlenes Budget | 23 je Lauf (Limit 30) |
@@ -469,6 +469,7 @@ _Ein Faktenalter wird nicht „plötzlich“ rot: Es wird überfällig, weil der
 | `2026-12-26-wasserkosten-senken-die-groessten-lecks-im-alltag-finden` | standard | nicht erforderlich | frisch geprüft vor 4 Tagen (Intervall 45 Tage) | 2027-02-07 |
 | `2026-12-26-wlan-repeater-vs-powerline` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
 | `2026-12-26-wlan-verbessern-verstaerker-oder-mesh-was-passt` | standard | nicht erforderlich | frisch geprüft vor 4 Tagen (Intervall 90 Tage) | 2027-03-24 |
+| `2026-12-28-heizung-fit-fuer-den-winter-sparen-beginnt-im-spaetsommer` | standard | nicht erforderlich | Erstrecherche – noch nie faktengeprüft | unbekannt (Erstrecherche ausstehend) ⚠️ überfällig |
 
 ## Ausnahmen (Falsch-Alarm-Protokoll)
 

@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T10:11:10Z",
+  "generated_at": "2026-12-28T10:59:05Z",
   "modus": "kandidaten",
-  "commit": "f7307b7fcc84a8556558fba5a7856abfbe83712c",
+  "commit": "73ab11eb47f31c08c6b1de2a3b9fb2c73c8db9c5",
   "kapazitaet": {
     "stichtag": "2026-12-28",
     "basis": "2026-12-28",
     "projiziert": false,
-    "artikel": 184,
-    "faellig": 20,
+    "artikel": 185,
+    "faellig": 21,
     "ueberfaellig": 14,
     "ueberfaellig_max_tage": 14,
     "naechste_frist": {
@@ -19,9 +19,9 @@
     "budget": 23,
     "laeufe_je_tag": 1.0,
     "kapazitaet_je_tag": 23.0,
-    "bedarf_je_tag": 4.422,
-    "bedarf_je_woche": 31.0,
-    "deckung_prozent": 520.1,
+    "bedarf_je_tag": 4.456,
+    "bedarf_je_woche": 31.2,
+    "deckung_prozent": 516.2,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -158,7 +158,7 @@
         "folgeprüfung": false
       }
     ],
-    "offen_im_horizont": 184,
+    "offen_im_horizont": 185,
     "puenktlich": true,
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
