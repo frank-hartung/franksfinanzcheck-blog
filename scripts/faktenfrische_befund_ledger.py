@@ -1666,12 +1666,115 @@ def entfernte_slugs(pfad: Path | None = None) -> set[str]:
             if isinstance(e, dict) and e.get("slug")}
 
 
+# ----------------------------------------------------------------------
+# Textanker: Kann eine Regel diesen Befund überhaupt zu Ende bringen?
+# ----------------------------------------------------------------------
+#  WARUM (Betreiber-Entscheidung 27.12.2026)
+#  Ein Befund, der die Stelle im Artikel nicht nennt, ist nicht abarbeitbar:
+#  Der Autopilot kann nichts streichen (er weiß nicht, was), und eine
+#  KI-Korrektur braucht den Wortlaut, den sie ersetzen soll – ohne Anker
+#  rät sie ihn, und die Korrektur scheitert nachweislich („alt kommt 0× vor“,
+#  12-mal im Zustand vom 26.12.2026). Solche Befunde belegten trotzdem jeden
+#  Lauf Slots im knappen Gratis-Kontingent – 121 von 663 (18 %).
+#  Sie verschwinden deshalb NICHT: `verfolgbar` ist ein Zustand, keine
+#  Entscheidung. Nichts wird als erledigt verbucht, der Ledger bleibt
+#  unangetastet, die Fachakte weist sie aus. Erst der nächste fällige
+#  Prüflauf desselben Artikels erhebt die Beobachtung neu – mit Anker.
+ANGABE_TYPEN = ("praezision", "veraltet")
+POSTS = ROOT / "content" / "posts"
+
+
+def anker_form(text: str) -> str:
+    """Vergleichsform für einen wörtlichen Textanker.
+
+    Entfernt nur Markdown-Schmuck und vereinheitlicht Leerraum. Inhaltliche
+    Glättung findet NICHT statt: Ein Befund, der seinen Satz nicht wiederfindet,
+    ist kein Befund über diesen Text.
+
+    Seit 27.12.2026 steht die Regel HIER statt in `faktenfrische.py`: Auch die
+    Nachlese und der Anker-Nachzug müssen denselben Maßstab anlegen, sonst
+    entstehen Befunde, deren Anker die Prüfung nie bestanden hätte.
+    """
+    text = re.sub(r"[*_`>#\[\]()]", " ", str(text or ""))
+    return re.sub(r"\s+", " ", text).strip().lower()
+
+
+def anker_belegt(stelle: str, body: str) -> bool:
+    """True, wenn `stelle` wörtlich (markdown-normalisiert) im Body steht.
+
+    Unter 12 Zeichen gilt ein Anker nicht: „der Satz“ steht in jedem Text.
+    """
+    anker = anker_form(stelle)
+    if len(anker) < 12:
+        return False
+    return anker in anker_form(body)
+
+
+def artikel_body(slug: str, posts: Path | None = None) -> str:
+    """Textkörper eines Artikels ohne Frontmatter – sonst "" (nie raten)."""
+    pfad = (posts or POSTS) / str(slug) / "index.md"
+    try:
+        roh = pfad.read_text(encoding="utf-8")
+    except OSError:
+        return ""
+    teile = roh.split("---", 2)
+    return teile[2] if len(teile) >= 3 else roh
+
+
+def _hat_zahl(text: object) -> bool:
+    return bool(re.search(r"\d", str(text or "")))
+
+
+def ohne_textanker(eintrag: dict) -> str:
+    """Grund, warum kein Weg diesen Befund schließen kann – sonst "".
+
+    Der Test ist bewusst eng und deterministisch (D18: eine Regel, eine Stelle):
+
+      · Ein Textanker (`stelle`) vorhanden → nichts zu beanstanden.
+      · `luecke` ohne Zahlenangabe → schließbar, weil der Autopilot eine
+        Ergänzung ohne Beleggrundlage ausdrücklich ablehnen darf (Regel 5).
+      · alles andere ohne Anker (`praezision`, `veraltet`, `luecke` MIT Zahl)
+        → kein Regelwerk kann es zu Ende bringen.
+    """
+    if str(eintrag.get("stelle") or "").strip():
+        return ""
+    if eintrag.get("typ") == "luecke" and not _hat_zahl(eintrag.get("text")):
+        return ""
+    return ("ohne Textanker – Prüfer nennt keine Stelle im Artikel; "
+            "weder streichbar noch belegbar")
+
+
+def rueckfall_register_ids(root: Path | None = None) -> set[str] | None:
+    """IDs der Rückfallschutz-Register (`data/faktenfrische_befunde_*.yaml`).
+
+    Dieselben Dateien, die `scripts/f4_autopilot.py` als Schließweg kennt –
+    hier, damit `verfolgbar` nur EINE Wahrheit hat. Rückgabe ``None``, wenn ein
+    Register nicht lesbar ist: dann gilt **jeder** ankerlose Befund als
+    verfolgbar (er blockiert weiter), statt ihn still freizugeben.
+    """
+    import yaml  # noqa: PLC0415
+
+    root = root or Path(__file__).resolve().parent.parent
+    ids: set[str] = set()
+    for reg in sorted((root / "data").glob("faktenfrische_befunde_*.yaml")):
+        try:
+            daten = yaml.safe_load(reg.read_text(encoding="utf-8")) or {}
+        except Exception:  # noqa: BLE001 – fail-closed über None
+            return None
+        if not isinstance(daten, dict):
+            return None
+        ids |= {str(e["id"]) for e in daten.get("befunde") or []
+                if isinstance(e, dict) and e.get("id")}
+    return ids
+
+
 def befunde_mit_status(queue_path: Path = QUEUE,
                        decisions_path: Path = ENTSCHEIDUNGEN,
                        fassungen: dict | None = None,
                        stichtag: dt.date | None = None,
                        aliases: dict[str, str] | None = None,
-                       entfernte_ausblenden: bool = True) -> list[dict]:
+                       entfernte_ausblenden: bool = True,
+                       register_ids: set[str] | None = None) -> list[dict]:
     """Offene Befunde, angereichert um Fassungsstand, Alter und Entscheidbarkeit.
 
     `entfernte_ausblenden` blendet Befunde bewusst entfernter Beiträge aus
@@ -1685,6 +1788,7 @@ def befunde_mit_status(queue_path: Path = QUEUE,
             aliases = geladene_aliases
     fassungen = _normalisiere_fassungen(fassungen)
     ausblenden = entfernte_slugs() if entfernte_ausblenden else set()
+    register = register_ids if register_ids is not None else rueckfall_register_ids()
     result = []
     for entry in offene_befunde(queue_path, decisions_path, fassungen, aliases):
         if entry.get("slug") in ausblenden:
@@ -1701,6 +1805,13 @@ def befunde_mit_status(queue_path: Path = QUEUE,
             # Alle offenen Befunde sind entscheidbar – der Weg ist
             # `--entscheiden`, nicht das Editieren einer YAML-Datei.
             "entscheidbar": stand["status"] != "seite-fehlt",
+            # Kein Urteil über den Inhalt: nur darüber, ob ein Weg offen ist.
+            # Register unbekannt (`None`) → verfolgbar: im Zweifel blockiert
+            # der Befund weiter, statt still freigegeben zu werden.
+            "ohne_anker_grund": ohne_textanker(entry),
+            "verfolgbar": (not ohne_textanker(entry)
+                           or register is None
+                           or str(entry.get("id")) in register),
             "nicht_entscheidbar_grund": (
                 "" if stand["status"] != "seite-fehlt" else stand["hinweis"]),
         })
@@ -1769,6 +1880,16 @@ def dossier_eintraege(dossier_dir: Path = DOSSIERS) -> tuple[list[dict], list[st
                                 and HASH_RE.fullmatch(data["text_sha256"]) else ""),
                 "typ": str(finding.get("typ") or "befund")[:20],
                 "text": finding["text"].strip()[:400],
+                # Der Textanker ist die halbe Prüfung: Er sagt, WELCHE Stelle
+                # beanstandet wird. Bis zum 27.12.2026 ließ diese Brücke ihn
+                # fallen – 117 Befunde kamen im Dezember ohne Anker in den
+                # Ledger, obwohl 408 von 442 Dossier-Befunden ihn trugen. Ohne
+                # ihn ist weder streichbar noch belegbar: eine ganze Klasse
+                # „nicht abarbeitbarer" Befunde entstand hier, nicht beim
+                # Prüfer. Fehlt er im Dossier, wird der Befund trotzdem
+                # übernommen (nichts darf verloren gehen) – dann steht er als
+                # `ohne-anker` und wird beim nächsten Prüflauf neu erhoben.
+                "stelle": str(finding.get("stelle") or "").strip()[:200],
                 "beleg": str(finding.get("beleg") or ""),
                 "zuletzt_gesehen": str(data.get("erzeugt") or ""),
                 "herkunft": "dossier-nachlese",
@@ -1809,6 +1930,82 @@ def nachlese_anwenden(dossier_dir: Path = DOSSIERS,
         raise LedgerFehler(f"{Path(queue_path).name} nicht schreibbar: {exc}") from exc
     ergebnis["ergaenzt"] = len(ergebnis["fehlend"])
     return ergebnis
+
+
+def anker_nachziehen(dossier_dir: Path = DOSSIERS,
+                     queue_path: Path = QUEUE, *, apply: bool = False,
+                     posts: Path | None = None) -> dict:
+    """Fehlende Textanker aus den Dossiers nachziehen – nur ergänzend.
+
+    WARUM (Betreiber-Entscheidung 27.12.2026)
+    Der Anker war die halbe Prüfung, und die Nachlese warf ihn weg. Für alles,
+    was VOR dieser Reparatur importiert wurde, liegt der Anker aber noch im
+    Dossier (`data/research/artikel/<slug>.json`): 408 von 442 Dossier-Befunden
+    tragen ihn. Diese Funktion holt ihn zurück, statt den Befund als „nicht
+    abarbeitbar" liegen zu lassen.
+
+    Invarianten (das ist der Vertrag, nicht die Bequemlichkeit):
+      · nur ergänzen – ein vorhandener Anker wird NIE überschrieben,
+      · nichts schließen, nichts löschen, keinen Fassungs-Hash anfassen,
+      · ohne Anker im Dossier bleibt der Befund offen und unverändert,
+      · idempotent: ein zweiter Lauf ändert nichts.
+
+    Rückgabe: ``{geprueft, ohne_anker, ergaenzt, ohne_quelle, geschrieben}``.
+    """
+    vorhanden: dict[tuple[str, str], str] = {}
+    eintraege, _hinweise = dossier_eintraege(dossier_dir)
+    for e in eintraege:
+        stelle = str(e.get("stelle") or "").strip()
+        if stelle:
+            vorhanden[(str(e["slug"]), str(e["id"]))] = stelle
+    queue = _json_object(queue_path)
+    befunde = queue.get("fachbefunde")
+    if not isinstance(befunde, list):
+        raise LedgerFehler("fachbefunde ist keine Liste")
+    ohne_anker = ergaenzt = ohne_quelle = 0
+    aus_dossier = aus_zitat = 0
+    for eintrag in befunde:
+        if not isinstance(eintrag, dict):
+            continue
+        if str(eintrag.get("stelle") or "").strip():
+            continue
+        ohne_anker += 1
+        # 1) Das Dossier hat den Anker noch (die Quelle der Nachlese).
+        stelle = vorhanden.get((str(eintrag.get("slug")), str(eintrag.get("id"))))
+        if not stelle:
+            # 2) Der Befund ZITIERT seinen Satz wörtlich. Dann ist sein Text
+            #    seine Stelle – nachweisbar (`anker_belegt`), nicht geraten.
+            #    Eine Umschreibung („die pauschale Formulierung …“) besteht
+            #    diesen Test nicht und bleibt ohne Anker.
+            text = str(eintrag.get("text") or "")
+            body = artikel_body(str(eintrag.get("slug")),
+                                posts if posts is not None else None)
+            if body and anker_belegt(text, body):
+                stelle = text.strip()[:200]
+                aus_zitat += 1
+        if not stelle:
+            ohne_quelle += 1
+            continue
+        if (str(eintrag.get("slug")), str(eintrag.get("id"))) in vorhanden:
+            aus_dossier += 1
+        eintrag["stelle"] = stelle
+        ergaenzt += 1
+    geschrieben = False
+    if apply and ergaenzt:
+        queue["anker_nachzug"] = {"zeit": _jetzt(), "ergaenzt": ergaenzt,
+                                  "quelle": "data/research/artikel"}
+        tmp = Path(str(queue_path) + ".tmp")
+        try:
+            tmp.write_text(json.dumps(queue, ensure_ascii=False, indent=2),
+                           encoding="utf-8")
+            tmp.replace(queue_path)
+        except OSError as exc:
+            raise LedgerFehler(f"{Path(queue_path).name} nicht schreibbar: {exc}") from exc
+        geschrieben = True
+    return {"geprueft": len(befunde), "ohne_anker": ohne_anker,
+            "ergaenzt": ergaenzt, "aus_dossier": aus_dossier,
+            "aus_zitat": aus_zitat, "ohne_quelle": ohne_quelle,
+            "geschrieben": geschrieben}
 
 
 def _jemals_live_slugs(root: Path = ROOT) -> set[str]:
@@ -2850,6 +3047,9 @@ if __name__ == "__main__":
     parser.add_argument("--beleg", default="", help="fakultativer Beleg (URL)")
     parser.add_argument("--nachlese", action="store_true",
                         help="Dossier-Befunde finden, die im Ledger fehlen")
+    parser.add_argument("--anker-nachziehen", action="store_true",
+                        help="fehlende Textanker aus den Dossiers nachziehen "
+                             "(nur ergänzend, idempotent; mit --apply schreiben)")
     parser.add_argument("--bereinige-geloeschte", action="store_true",
                         help="verwaiste Fachbefunde gelöschter Entwürfe auditiert "
                              "ausmustern (#1191; mit --apply schreiben)")
@@ -2882,6 +3082,18 @@ if __name__ == "__main__":
                       f"(geschont: {len(bericht['geschont'])}).")
                 for e in bericht["ausgemustert"]:
                     print(f"   - {e.get('slug')} · {e.get('id')}: {str(e.get('text', ''))[:90]}")
+            raise SystemExit(0)
+        if args.anker_nachziehen:
+            bericht = anker_nachziehen(apply=args.apply)
+            if args.json:
+                print(json.dumps(bericht, ensure_ascii=False, indent=2))
+            else:
+                modus = "" if args.apply else "Trockenlauf: "
+                print(f"{modus}{bericht['ergaenzt']} von {bericht['ohne_anker']} "
+                      f"Befund(en) ohne Textanker nachgezogen "
+                      f"({bericht['aus_dossier']} aus dem Dossier, "
+                      f"{bericht['aus_zitat']} aus dem wörtlichen Selbstzitat); "
+                      f"{bericht['ohne_quelle']} bleiben offen und unverändert.")
             raise SystemExit(0)
         if args.nachlese:
             if args.apply:

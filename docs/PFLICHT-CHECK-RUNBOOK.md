@@ -1,5 +1,16 @@
 # Runbook: Pflicht-Check `Integritäts-Siegel` (PR-Schutz für `main`)
 
+> **Korrektur 27.12.2026 – Aktivierung ausgesetzt:** Der unten historisch beschriebene
+> Bypass „GitHub Actions (App 15368) → Always allow“ wird im Ruleset-Dialog
+> dieses Repositories **nicht angeboten**. App 15368 ist als *Quelle eines
+> Statuschecks* auswählbar, aber damit nicht als *Bypass-Akteur* installiert.
+> Die damalige Klickanleitung ist deshalb für die Aktivierung **nicht
+> ausführbar**. Ruleset #23710849 bleibt vorerst bei Lösch-/Force-Push-Schutz;
+> `required_status_checks` und `pull_request` dort **nicht** ohne einen
+> nachgewiesen schreibfähigen, separat installierten App-Bypass einschalten.
+> Das wurde am 27.12. im Browser versucht und per Live-API nach Rücknahme
+> bestätigt. Details und Freigabekriterien: `docs/SKILLSPECTOR-BRANCHSCHUTZ-2026-12-27.md`.
+
 **Stand:** 20.11.2026 (Nachprüfung – Befund weiterhin offen, Belege aktualisiert, Frist-Wache
 ergänzt; Aktivierung bleibt separater Admin-Schritt) · vorherige Nachprüfung 20.09.2026
 (Befund unverändert offen, als Dauerzustand abgelegt – siehe Abschnitt „Dauerzustand –

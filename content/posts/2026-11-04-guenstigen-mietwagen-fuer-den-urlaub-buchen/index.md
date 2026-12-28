@@ -6,7 +6,7 @@ draft: true
 tags: ["Mietwagen und Wohnmobil"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
-keywords: ["Mietwagen buchen", "Günstige Mietwagen", "Mietwagen Vergleich", "Günstigen Mietwagen für den Urlaub buchen", "Mietwagen Kaution", "Autovermietung Tipps"]
+keywords: ["Mietwagen buchen", "Günstige Mietwagen", "Mietwagen Vergleich", "Günstigen Mietwagen für den Urlaub buchen"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

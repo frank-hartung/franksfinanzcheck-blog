@@ -196,6 +196,19 @@ checks:
     entscheidung: auto
     quelle: scripts/faktenfrische_befund_ledger.py (via publish_gate.fakten_befund_failures) + scripts/f4_autopilot.py
     pruefung: "kein offener Fachbefund ohne fassungsgebundene Entscheidung (KI-Autopilot oder Redaktion)"
+  # F4b seit 27.12.2026 (Betreiber-Entscheidung „Textanker“): Ein Befund, der
+  # die Stelle im Artikel nicht nennt, ist nicht abarbeitbar – weder streichbar
+  # (die Stelle ist unbekannt) noch belegbar (die Quelle fehlt). Er verschwindet
+  # NICHT: er wird als eigene, sichtbare Warnung geführt, verbraucht kein
+  # KI-Budget, und der nächste fällige Prüflauf desselben Artikels erhebt die
+  # Beobachtung mit Anker neu. Kein Freispruch: F4 bleibt für alles blockierend,
+  # was ein Schließweg erreichen kann.
+  - id: F4b-befund-ohne-anker
+    dimension: faktenalter
+    wirkung: warnung
+    entscheidung: auto
+    quelle: scripts/faktenfrische_befund_ledger.py (verfolgbar=False) + scripts/f4_autopilot.py
+    pruefung: "offener Fachbefund ohne Textanker – nicht abarbeitbar, wird neu erhoben; kein Freispruch"
   - id: F2-stand-kennzeichnung
     dimension: faktenalter
     wirkung: blockiert

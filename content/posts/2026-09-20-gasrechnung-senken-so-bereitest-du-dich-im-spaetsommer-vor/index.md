@@ -53,8 +53,7 @@ _(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen 
 
 ## Dein Check in zehn Minuten
 
-
-Darum geht es hier konkret: Gasrechnung prüfen.
+Wer die Gasrechnung prüfen will, notiert Zählerstand, Abschlag und Vertragsbeginn; daraus ergibt sich, ob eine Nachzahlung droht. Die Gasrechnung prüfen lohnt sich vor allem im Spätsommer, weil dann noch Zeit für einen Anbieterwechsel bleibt.
 
 Leg Rechnung, Vertrag und dein Handy für ein Foto bereit. Schau zuerst auf den Zeitraum und auf beide Zählerstände. Notiere dann Verbrauch, Preis je kWh und den festen Preis im Jahr. Diese fünf Werte zeigen dir meist schon, warum die Summe höher oder niedriger ist als im Vorjahr.
 
@@ -257,9 +256,6 @@ Zahle einen unstrittigen Betrag nicht einfach gar nicht. Bei einer strittigen Fo
 Auch ein ungewohnt hoher Verbrauch kann korrekt abgelesen sein. Kontrolliere dann Zeitraum, Bewohnerzahl, Wetter, [Warmwasser](../../posts/2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn/) und technische Auffälligkeiten. Der Zähler läuft weiter, obwohl nachweislich kein Gasgerät aktiv sein sollte. Greif nicht selbst in die Anlage ein. Dokumentiere die Beobachtung und verständige Vermieter, Versorger oder Fachbetrieb.
 
 Hefte die Antwort zur Abrechnung. So bleibt der Vorgang auch beim nächsten Jahreswechsel nachvollziehbar.
-
-
-Genau das ist der Hebel: Gasrechnung prüfen.
 
 ## Fazit: Die Rechnung erzählt dir, welcher Hebel wirkt
 

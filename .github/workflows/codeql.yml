@@ -96,7 +96,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: CodeQL initialisieren
-        uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         with:
           languages: ${{ matrix.language }}
           config-file: .github/codeql/codeql-config.yml
@@ -108,7 +108,7 @@ jobs:
           # stillschweigend wegfallen (0 Funde trotz 14 realer Funde).
 
       - name: CodeQL analysieren
-        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         with:
           category: /language:${{ matrix.language }}
           output: sarif-results
@@ -188,7 +188,7 @@ jobs:
         id: upload
         if: github.ref == 'refs/heads/main'
         continue-on-error: true
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         with:
           sarif_file: sarif-results/${{ matrix.language }}.sarif
           category: /language:${{ matrix.language }}
@@ -414,6 +414,23 @@ jobs:
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
+
+      # MANIFEST-WACHE (26.12.2026): Dieser Job las package.json bisher nur
+      # beiläufig über den Sicherheitsvertrag (`json.loads` in `setUp`).
+      # Ein Merge-Rest – doppelte Schlüssel plus fehlendes Komma, in
+      # package.json UND package-lock.json – machte daraus vier kryptische
+      # ERRORs und maskierte die übrigen Vertragsprüfungen; ein bloßes
+      # Duplikat hätte der laxen Lesart still den älteren Wert gegeben.
+      # Dieselbe Klasse wie am 08.10. (#654) und 14.12.2026 (#1545/#1546).
+      # Die kanonische Wache läuft deshalb zuerst – Selbsttest, dann
+      # Bestand – und nennt Datei und Zeile. Der Vertragstest liest die
+      # Manifeste zusätzlich streng und prüft Lock-Sync/Pin-Treue selbst,
+      # damit auch ein Lauf nur der Unit-Tests ohne diesen Schritt nicht
+      # blind an einem kaputten Manifest vorbeigeht.
+      - name: Manifeste streng prüfen (Manifest-Wache)
+        run: |
+          python3 scripts/manifest_guard.py --selftest
+          python3 scripts/manifest_guard.py
 
       - name: Eigenprüfung der Rückfallsperre (Positiv- und Gegenproben)
         run: python3 scripts/redos_guard.py --selftest

@@ -1064,7 +1064,7 @@ Rückfälle verriegelt** werden.
 ### E1 · Messen, nicht glauben
 
 ```bash
-npm run deps:check          # offline: Pins (A1–A8) + Sicherheits-Untergrenzen (A9)
+npm run deps:check          # offline: Pins (A1–A8) + Sicherheits-Untergrenzen (A9) + akzeptierte Risiken (A10)
 npm run deps:audit          # online: jede ausgelieferte Version gegen die Advisory-DB
 npm run deps:heal:pruefen   # Eichprobe + Vertrag + Belegkette + Audit (lesend)
 npm run deps:heal:wache     # Verdrahtungs-Wache über Vertrag, Kette und Workflows
@@ -1107,8 +1107,39 @@ Manuelle Checkliste (falls ohne Heiler gearbeitet wird):
 3. `npm run deps:check && npm run deps:audit` — erst danach ist der Befund
    geschlossen.
 4. Kein `first_patched_version` veröffentlicht? Dann bleibt der Befund ehrlich
-   `OFFEN` (Exit 1, Ampel `action_required`) und wird als bewusster Eintrag
-   genannt. Er verschwindet nicht durch Dismiss.
+   sichtbar — seit 2026-12-25 als akzeptierter Befund mit Frist und Formregel
+   in Regel `A10` (s. **E2a**). Er verschwindet nicht durch Dismiss.
+
+### E2a · Bewusste Befunde: Frist, Form und Eskalation (Regel `A10`)
+
+Ein Befund ohne veröffentlichten Fix bleibt nicht nur sichtbar — er wird
+**führtbar**. Jeder anerkannte Befund steht in
+`data/abhaengigkeits_schutz_vertrag.json` (Taste `akzeptierte_risiken`) mit
+Pflichtfeldern `id`, `oekosystem`, `paket`, `version`, `ghsa` (Liste),
+`schwere`, `freigabe` (nur `betreiber`), `seit`, `frist`, `anlass`,
+`massnahme` — optional `status` (`akzeptiert`) und `quelle`:
+
+- **Form ist bindend.** Ein Eintrag mit Formdefekt (Frist ohne Datum, Frist
+  vor `seit`, unbekanntes `status`, `freigabe` ≠ `betreiber`) gewährt **keine**
+  Deckung — der Befund wird als A10-Fehler gemeldet, der Treffer bleibt
+  blockierend. Ein defekter Vertrag ist kein Freibrief.
+- **Frist ist hart.** Läuft `frist` ab (Offline-Check `--check` oder Stichtag
+  des Audits), meldet die Wache A10 „abgelaufen" — heilen, neu freigeben oder
+  streichen, sonst bleibt der Befund rot.
+- **Heiler-Auslöser.** Sobald die Advisory-DB einen
+  `first_patched_version` liefert, meldet die Wache A10 „Heiler erschienen" —
+  die Akzeptanz ist hinfällig, der Heiler wird wieder die Aufgabe.
+- **Zombi-Warnung.** Ein Eintrag, der nichts mehr im Bestand deckt, wird
+  offline als A10-Warnung gemeldet — aus dem Vertrag streichen, statt
+  ihn mitzuführen.
+- **Frist statt Dauerzustand.** Die `massnahme` nennt die Überprüfung
+  (Frist, Review) — der Eintrag ist eine zeitlich gebundene Entscheidung des
+  Betreibers, kein dauerhafter Riss.
+
+Im Audit wird der bewusste Befund als `::warning`-Annotation gemeldet (nicht
+blockierend), im Report und in `--json` als `akzeptierte_risiken` und
+`bewusste_befunde` ausgewiesen. Ein Befund, der durch keinen Eintrag gedeckt
+ist, bleibt unverändert blockierend (Exit 1).
 
 ### E3 · Störung (Exit 2) ist kein Freibrief
 
@@ -1160,6 +1191,27 @@ Prüfungsebene:
   Absturz; der Lauf bleibt für die übrigen Regeln prüfbar.
 - Regressionssperre: `JsonVerfassungTest` (6 Tests) plus ein Vertragstest
   über die echten Manifeste.
+
+**Nachtrag 26.12.2026 – dieselbe Klasse, dritte Wiederkehr.** Erneut standen
+`jsdom` und `lighthouse` doppelt in `package.json` und `package-lock.json`,
+eine Zeile ohne Komma – diesmal die Vereinigung zweier Folgebumps
+(`jsdom ^31.3.0`, `lighthouse 13.8.0` gegen die älteren Deklarationen).
+Heilung war nicht Komma-Einfügen an einer Seite, sondern die **Vereinigung
+beider Bumps exakt zu den bereits aufgelösten Lock-Einträgen** (`jsdom
+^31.3.0`, `lighthouse 13.8.0`); `npm install --package-lock-only
+--ignore-scripts` bestätigte den Stand als deckungsgleich, `npm ci
+--dry-run` die Synchronität. Die Lehre aus E6 war im `redos-wache`-Job
+(`codeql.yml`) nicht angekommen: Dort las `test_redos_security` das Manifest
+nur lax in `setUp`, sodass der Defekt vier ERRORs erzeugte und die übrigen
+Vertragsprüfungen maskierte – und ein reines Duplikat (gültiges JSON) wäre
+still mit dem älteren Wert durchgelaufen. Zwei Sperren schließen die Lücke
+jetzt: Die Manifest-Wache läuft im `redos-wache`-Job als erster Schritt
+(Selbsttest, dann Bestand), und der Vertragstest liest beide Manifeste
+streng über `json_strict()` – inklusive Lock-Wurzel-Sync und Pin-Treue
+(`test_manifeste_sind_streng_lesbar_und_lock_synchron`). Ein kaputtes
+Manifest ist damit ein benannter FAIL mit Datei und Zeile, kein ERROR im
+Fixture. Reparaturregel bleibt: nie eine Seite wählen und die andere
+ignorieren – aufgelöst ist, was das Lockfile bereits belegt.
 
 Dieselbe Klasse „still wirkungslos“ betrifft Lighthouse-IDs: Unbekannte
 Einträge in `skipAudits` filtert Lighthouse ohne Fehlermeldung – ein Lauf

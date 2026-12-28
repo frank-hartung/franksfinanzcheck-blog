@@ -1223,20 +1223,19 @@ def _text(wert: object) -> str:
 def _anker_form(text: str) -> str:
     """Vergleichsform für einen wörtlichen Textanker.
 
-    Entfernt nur Markdown-Schmuck und vereinheitlicht Leerraum. Inhaltliche
-    Glättung findet NICHT statt: Ein Befund, der seinen Satz nicht wiederfindet,
-    ist kein Befund über diesen Text.
+    Die Regel steht seit 27.12.2026 im Ledger (`anker_form`) – Prüfpfad,
+    Nachlese und Anker-Nachzug müssen denselben Maßstab anlegen.
     """
-    text = re.sub(r"[*_`>#\[\]()]", " ", str(text or ""))
-    return re.sub(r"\s+", " ", text).strip().lower()
+    import faktenfrische_befund_ledger as _ledger  # noqa: PLC0415
+
+    return _ledger.anker_form(text)
 
 
 def _anker_belegt(stelle: str, body: str) -> bool:
     """True, wenn `stelle` wörtlich (markdown-normalisiert) im Body steht."""
-    anker = _anker_form(stelle)
-    if len(anker) < 12:
-        return False
-    return anker in _anker_form(body)
+    import faktenfrische_befund_ledger as _ledger  # noqa: PLC0415
+
+    return _ledger.anker_belegt(stelle, body)
 
 
 def claude_antwort_pruefen(rohantwort: str, dossier: dict, cfg: dict,
@@ -1634,6 +1633,68 @@ def halt_alter(art: dict) -> str:
     blockiert – nicht den alphabetisch ersten (`#1536`).
     """
     return fm_wert(art.get("fm") or "", "cadence_demoted") or "9999"
+
+
+def nicht_arbeitsbar(art: dict, *, erlaube_reserve: bool = False,
+                      stichtag: dt.date | None = None) -> str | None:
+    """Grund, warum dieser Lauf die Seite NICHT schreiben kann – oder ``None``.
+
+    Zwei Seitenklassen stehen jeden Tag ganz vorn in der Fristenordnung
+    (Erstrecherche ohne Frist bzw. die älteste gerissene Frist) und werden in
+    ``verarbeite_seite`` anschließend übersprungen:
+
+      * **bytegebundene Reserve-Entwürfe** (#900/#1230) im Korpus-Lauf,
+        weil ihre Bytes erst die Reserve-Kette neu zertifiziert;
+      * **versiegelte YMYL-Freigaben** (#826), deren Takt die Wiedervorlage
+        des Freigabeblocks vorgibt – derselbe Takt, den
+        ``publish_gate._versiegelter_review_takt`` für F1 anwendet.
+
+    Beide belegen trotzdem Budget. Am 21.12.2026 war das messbar: von 22
+    Plätzen gingen 7 an Reserve-Entwürfe und 8 an versiegelte Freigaben,
+    übrig blieben 7 echte Prüfungen – und die vier Seiten, die die
+    Release-Scorecard als ``F1-faktenfrische`` blockierten (Frist 20./21.12.),
+    standen am Ende der Fristenordnung und kamen nie dran. Ein Bestand, der
+    nach Frist sortiert arbeitet, verhungert am Ende, wenn der Kopf der
+    Schlange aus Seiten besteht, die niemand arbeiten darf.
+
+    Fail-closed: Ohne positiven Beweis (lesbare Datei, echtes Siegel,
+    laufende Wiedervorlage) wird NICHTS übersprungen – im Zweifel arbeitet
+    der Lauf die Seite, und ``artikel_anwenden`` entscheidet danach.
+    """
+    roh = art.get("roh")
+    if roh is None:
+        try:
+            roh = Path(art["pfad"]).read_text(encoding="utf-8")
+        except (KeyError, OSError):
+            roh = ""
+    if not erlaube_reserve and roh and schutz.ist_bytegebunden(roh):
+        return "bytegebundener Reserve-Entwurf (#900)"
+    if _versiegeltes_ymyl(art):
+        # Ein Siegel bricht jeder Schreibpfad (#826) – ob die Wiedervorlage
+        # läuft oder überfällig ist, ändert nur, WER den Termin schuldet
+        # (Redaktion bzw. F1), nicht ob dieser Lauf hier Bytes schreiben darf.
+        takt = _versiegelter_takt(art, stichtag)
+        if takt == "faellig":
+            return ("versiegelte YMYL-Freigabe (#826) – Wiedervorlage "
+                    "überfällig: redaktioneller Termin, kein Recherche-Auftrag")
+        return "versiegelte YMYL-Freigabe (#826) – Wiedervorlage läuft"
+    return None
+
+
+def _versiegelter_takt(art: dict, stichtag: dt.date | None = None) -> str | None:
+    """F1-Takt einer versiegelten Freigabe – EINE Regel (publish_gate, C19).
+
+    Bewusst nur lesend geliehen: die Ableitung des Takts aus
+    ``redaktionelle_pruefung.naechste_pruefung`` steht seit #826 in
+    ``publish_gate`` und wird hier nicht ein zweites Mal gebaut. Nicht
+    ladbar → ``None`` (rohe Intervall-Regel, fail-closed).
+    """
+    try:
+        import publish_gate  # noqa: PLC0415 – Zyklus vermeiden
+        return publish_gate._versiegelter_review_takt(
+            art, stichtag or heute())
+    except Exception:  # noqa: BLE001 – im Zweifel rohe Intervall-Regel
+        return None
 
 
 def arbeitsvorrat(bestand: list[dict], cfg: dict,
@@ -2853,7 +2914,25 @@ def main() -> int:
     # obwohl sie längst überfällig waren – die Klasse war stärker als die
     # Frist. Earliest-Deadline-First ist die Reihenfolge, die nachweislich
     # die wenigsten Fristen reißt, und sie macht Verhungern unmöglich.
-    reihenfolge = sorted(kandidaten + vorlauf_kandidaten,
+    # ARBEITBARE SEITEN ZUERST (21.12.2026, WF-AFEB): Seiten, die dieser Lauf
+    # beweisbar nicht schreiben wird (versiegelte Freigabe #826,
+    # bytegebundener Reserve-Entwurf #900), bleiben in `kandidaten` – sie
+    # gehören in Report und Deckungsrechnung –, belegen aber KEIN Budget
+    # mehr. Vorher entschieden sie mit, welche Seiten arbeiten: die
+    # Fristenordnung beginnt mit der ältesten Frist, und genau dort standen
+    # die gesperrten Seiten. Die vier F1-Blocker der Release-Scorecard
+    # (Frist 20./21.12.) fielen dadurch jeden Tag aus dem Budget.
+    arbeitsbar: list[dict] = []
+    gesperrt: list[tuple[str, str]] = []
+    for art in kandidaten + vorlauf_kandidaten:
+        grund = nicht_arbeitsbar(art, erlaube_reserve=bool(args.erlaube_reserve),
+                                 stichtag=stichtag)
+        if grund is None:
+            arbeitsbar.append(art)
+        else:
+            gesperrt.append((art.get("slug") or "?", grund))
+
+    reihenfolge = sorted(arbeitsbar,
                            key=lambda a: edf_schluessel(a, a["_faellig"]))
 
     # HOLD-QUOTE (Reparatur 14.12.2026, Arena #1536): Ein Hold blockiert die
@@ -2872,8 +2951,11 @@ def main() -> int:
     print(f"Faktenfrische: {len(bestand)} Artikel im Blick · {len(kandidaten)} fällig · "
           f"{len(vorlauf_kandidaten)} im Vorlauf ({vorlauf} Tage) · "
           f"{len(halt_auswahl)} Hold-Rettung · "
+          f"{len(gesperrt)} nicht arbeitsbar (Siegel/Reserve, kein Budget) · "
           f"{len(auswahl)} in diesem Lauf (Budget {budget}, {budget_info['quelle']})"
           + (" · OFFLINE" if args.offline else ""))
+    for slug, grund in gesperrt:
+        print(f"  ⏸ kein Budget: {slug} – {grund}")
 
     laeufe, befunde_gesamt, unvollstaendig, abbrueche = [], 0, [], []
     for art in auswahl:

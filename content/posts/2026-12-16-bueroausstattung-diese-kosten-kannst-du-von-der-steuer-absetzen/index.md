@@ -6,7 +6,7 @@ draft: true
 tags: ["Geld sparen im Alltag", "Frugalismus", "Haushaltsbuch führen", "Budget planen"]
 categories: ["Ratgeber"]
 pillar: "frugalismus"
-keywords: ["Büroausstattung: Diese Kosten kannst du von der Steuer absetzen", "Büroausstattung", "Geld sparen 3"]
+keywords: ["Büroausstattung: Diese Kosten kannst du von der Steuer absetzen", "Büroausstattung", "Grundprinzipien"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

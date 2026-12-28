@@ -8,7 +8,7 @@ tags: ["Heizkosten senken", "Gastarif wechseln", "Gasrechnung prüfen", "Stromko
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Heizung Wartung", "Winterfest machen Wohnung", "Spätsommer Heizung", "Gaskosten senken", "Heizung fit für den Winter", "Gaspreisgarantie", "Gastarif wechseln"]
+keywords: ["Heizung Wartung", "Winterfest machen Wohnung", "Spätsommer Heizung", "Gaskosten senken", "Heizung fit für den Winter"]
 pinwand: Strom & Gas sparen | Tarife clever wechseln
 pin_title: "Heizung fit für den Winter: Sparen beginnt im Spätsommer – So sparst du"
 pin_description: "*Werbung | Heizungswartung: Praxis-Tipps zum Sparen – klar erklärt und sofort umsetzbar. So sparst du jeden Monat bares Geld. Mit praktischen Tipps für den Alltag. Mehr Spartipps auf FranksFinanzcheck! #heizung #wartung #winterfest"

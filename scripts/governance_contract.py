@@ -537,6 +537,17 @@ GUARDS = [# ReDoS-Rückfallsperre (26.10.2026, Code-Scanning-Alert Nr. 87):
           # bleiben unangetastet. Bestätigung erst nach vollständigem Neubau
           # und Nachmessung; neuer Blocker/Werkzeugfehler ⇒ Byte-Rollback.
           "release_bestand_heiler.py",
+          # Urteil über einen roten Scorecard-Lauf (Vorgang WF-AFEB,
+          # 27.12.2026): Vom 23.11. bis 26.12.2026 meldete die tägliche
+          # Scorecard an JEDEM Tag einen Fehlalarm – mit dem Rat, den
+          # GROQ/GEMINI-Schlüssel zu prüfen, obwohl die Messung nie kaputt
+          # war (57 blockierte Artikel, `tool_fehler = {}`, Exit 1 nach
+          # Vertrag). Dieses Werkzeug trennt „Bestand blockiert“ (Zustand,
+          # Besitz KI-Autopilot, Kanal RELEASE-SCORECARD.md/BEFUND-AKTE.md)
+          # von „Werkzeug defekt“ (Alarm). Ohne Selbsttest im vertraglichen
+          # Minimum wäre die Trennschärfe selbst wieder eine unbewachte
+          # Zeile – und im Zweifel müsste sie rot bleiben (C14/C6).
+          "scorecard_lauf_urteil.py",
           # Auslieferungs-Isolation (09.10.2026, Bot-Watchdog #676): Der
           # neueste Artikel lag veröffentlichungsreif im Repo und lieferte
           # HTTP 404, weil der Deploy 13× in Folge am Scorecard-Schritt
@@ -1716,8 +1727,15 @@ def c20_lesbarkeit_und_hysterese(script_texts, gate_text):
 # und der Artikel stand mit Flesch 79 glänzend da. Eine Maschine, die Sätze in
 # fremde Texte schreibt, kennt die Wortart des eingesetzten Keywords nicht –
 # deshalb darf sie es NIE in eine Satzgrammatik einpassen (`.lower()`,
-# Deklination, feste Schablonen mit Verb). Erlaubt ist nur die Apposition nach
-# Doppelpunkt, und was trotzdem durchrutscht, fängt R17 im Verständnis-Guard.
+# Deklination, feste Schablonen mit Verb). Die Apposition nach Doppelpunkt
+# (#585) war grammatisch sicher, erwies sich in elf und mehr Beiträgen aber
+# als sichtbares Maschinenrauschen. Entscheidung zu #1691 (28.12.2026):
+# Die Keyword-Heilung schreibt überhaupt keine Sätze mehr in den Fließtext.
+# Sie entfernt nur noch Alt-Schablonen und plaintextige „im Check:"-Stempel
+# (`entferne_schablonen` / `entferne_check_praefix`, idempotent), Dichte ist
+# ein Audit-Befund wie der Einstieg seit #1688. Was trotzdem an Ruinen
+# entsteht (etwa durch freie KI-Generierung), fängt R17 im Verständnis-Guard
+# und im Publish-Gate ab.
 def c21_maschinensaetze(script_texts):
     out = []
     ko = script_texts.get("keyword_optimizer.py", "")
@@ -1733,26 +1751,22 @@ def c21_maschinensaetze(script_texts):
     if not block:
         out.append(("C21", "scripts/keyword_optimizer.py: `heal_density` fehlt."))
     else:
-        if re.search(r"main_kw\.lower\(\)", block):
-            out.append(("C21", "scripts/keyword_optimizer.py: `heal_density` beugt das "
-                               "Keyword mit `.lower()` – deutsche Substantive werden "
-                               "kleingeschrieben eingesetzt (#585-Nachtrag)."))
-        if "dichte_saetze" not in block:
-            out.append(("C21", "scripts/keyword_optimizer.py: `heal_density` benutzt die "
-                               "geprüfte Satz-SSOT `dichte_saetze` nicht – freie "
-                               "Schablonen im Heiler sind grammatisch ungedeckt."))
-        if "in body" not in block:
-            out.append(("C21", "scripts/keyword_optimizer.py: `heal_density` prüft nicht "
-                               "auf bereits vorhandene Sätze – die Heilung wäre nicht "
-                               "idempotent."))
+        if "entferne_schablonen" not in block and "SCHABLONEN_PRAEFIXE" not in ko:
+            out.append(("C21", "scripts/keyword_optimizer.py: `heal_density` entfernt "
+                               "keine Alt-Schablonen – die Reinigungs-SSOT "
+                               "`entferne_schablonen` fehlt (#1691)."))
+        if "insert" in block or "dichte_saetze" in block:
+            out.append(("C21", "scripts/keyword_optimizer.py: `heal_density` setzt "
+                               "wieder Sätze ein – seit #1691 gilt: nie einen Satz "
+                               "in fremden Text schreiben, Dichte nur melden."))
+    if "def entferne_check_praefix(" not in ko or "entferne_schablonen" not in ko:
+        out.append(("C21", "scripts/keyword_optimizer.py: Die Stempel-Entfernung "
+                           "(`entferne_check_praefix`/`entferne_schablonen`) fehlt – "
+                           "„… im Check:“‑Vorspanne könnten erneut stehen bleiben."))
     for schablone in re.findall(r'"([^"]*\{kw\}[^"]*)"', ko):
-        # Erlaubt ist genau eine Form: vollständiger Satz, Doppelpunkt,
-        # Keyword, Punkt. Alles andere stellt Wörter NACH das Keyword – und
-        # genau dort entstand die Ruine („… {kw} um bis zu 15 % senken.").
-        if ":" not in schablone.split("{kw}")[0] or not schablone.rstrip().endswith("{kw}."):
-            out.append(("C21", f"scripts/keyword_optimizer.py: Schablone „{schablone}“ "
-                               "setzt das Keyword mitten in die Satzgrammatik – erlaubt "
-                               "ist nur die Apposition nach Doppelpunkt am Satzende."))
+        out.append(("C21", f"scripts/keyword_optimizer.py: Satzschablone „{schablone}“ "
+                           "im Heiler – seit #1691 ist jede ({kw}-)Schablone "
+                           "verboten, auch die Apposition."))
     if "R17-KEYWORD-KASUS" not in tg or "R17-KEYWORD-DOPPEL" not in tg:
         out.append(("C21", "scripts/textverstaendnis_guard.py: R17 (Keyword-Ruinen) "
                            "fehlt – kleingeschriebene Keyword-Substantive und doppelte "
@@ -6542,13 +6556,19 @@ RULE_TEXT = {
            "(`deploy_hysterese`, INFO, nie ein Issue) von echter Drift (ROT) – sonst "
            "meldet eine Wache hinterher, was ein offenes Tor durchgelassen hat, und "
            "eine andere meldet wöchentlich die Physik (#585).",
-    "C21": "Eine Maschine, die Sätze in fremde Texte schreibt, kennt die Wortart des "
-           "eingesetzten Keywords nicht: Die Keyword-Heilung beugt das Keyword nie "
-           "(`.lower()`/Deklination verboten), benutzt ausschließlich die geprüfte "
-           "Satz-SSOT `dichte_saetze` mit Apposition nach Doppelpunkt, ist idempotent – "
-           "und was trotzdem entsteht, fangen R17-KEYWORD-KASUS/-DOPPEL im "
-           "Verständnis-Guard und im Publish-Gate ab. Die Lesbarkeitsnote sieht solche "
-           "Ruinen nicht, sie misst Satzlängen, keine Grammatik (Nachtrag #585).",
+    "C21": "Eine Maschine, die Sätze in fremde Texte schreibt, kennt weder "
+           "Wortart noch Ton des Artikels: Die Keyword-Heilung schreibt deshalb "
+           "seit #1691 überhaupt keine Sätze mehr in den Fließtext – auch die "
+           "früher erlaubte Apposition nach Doppelpunkt ("
+           "`Darum geht es hier konkret: …`) ist als wiederkehrende Schablone "
+           "verboten. `heal_density` entfernt nur Alt-Schablonen und "
+           "plaintextige „… im Check:“‑Stempel (`entferne_schablonen`/"
+           "`entferne_check_praefix`, idempotent, fail-closed bei Links) und "
+           "meldet die Dichte wie den Einstieg nur im Audit. Was an Ruinen "
+           "trotzdem entsteht (freie Generierung), fangen R17-KEYWORD-KASUS/"
+           "-DOPPEL im Verständnis-Guard und im Publish-Gate ab. Die "
+           "Lesbarkeitsnote sieht solche Ruinen nicht, sie misst Satzlängen, "
+           "keine Grammatik (Nachtrag #585).",
     "C22": "Ein Schreiber ohne Tor ist ein Blocker-Produzent: Bevor die KI-Heilung "
            "einen Artikel ändert, prüft der Publikations-Vertrag die GEPLANTE Fassung "
            "gegen die Regeln, die über die Veröffentlichung entscheiden – V1 Flesch "

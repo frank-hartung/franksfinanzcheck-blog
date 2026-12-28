@@ -168,6 +168,34 @@ npm run release:heilung:plan     # read-only: was darf die Maschine heilen?
 **Exit-Code-Vertrag:** `0` = freigabe-reif · `1` = blockierende Funde im
 Scope · `2` = Werkzeugfehler (fail-closed).
 
+**Ein roter Bestand ist kein roter Lauf (Vorgang WF-AFEB, 27.12.2026).**
+Der tägliche Lauf misst den *Bestand*, nicht die Maschine. Damit ein
+blockierter Bestand nicht jeden Tag als Betriebsstörung gemeldet wird
+(23.11.–26.12.2026: täglich rot, jeden Tag mit dem Rat „API-Key prüfen“,
+obwohl `tool_fehler = {}` war), entscheidet
+`scripts/scorecard_lauf_urteil.py` am Ende des Laufs:
+
+| Klasse | Was heißt das? | Lauf |
+|---|---|---|
+| `bestand-blockiert` | Exit 1 und das Siegel nennt blockierte Artikel. Zustand, Besitz KI-Autopilot. Kanal: `RELEASE-SCORECARD.md` + `BEFUND-AKTE.md` bzw. das Scorecard-Ticket. | grün + `::warning::` |
+| `werkzeugfehler` | Exit 2, `tool_fehler` gefüllt, Siegel unlesbar **oder älter als der Lauf**, oder ein Maschinen-Schritt (Heilung, Bestätigung, Rollback, Ticket, Commit) rot. | **rot** |
+| `gruen` | Exit 0. | grün |
+
+**Kanalwache (27.12.2026):** Der Werkzeugfehler bekommt eine eigene Quelle –
+`release_scorecard.kanal_befund()` liest den Kanalbericht des
+Fachbefund-Autopiloten (`data/f4_autopilot_state.json` → `kanal`). Meldet der
+Kanal **zwei Läufe in Folge kein einziges verwertbares Urteil** (oder ist der
+Bericht älter als zwei Tage), steht der Grund in `tool_fehler` und der Lauf
+wird rot. Vorher war das nicht unterscheidbar: Ein Monat ohne ein einziges
+KI-Urteil sah im Siegel aus wie „Bestand offen“. Der Schließweg für diese
+Klasse ist der Kanal selbst (Schlüssel, Kontingent) – deshalb der Alarm, und
+deshalb nur im Bestandsmodus, nie im Deploy-Modus.
+
+Im Zweifel rot (fail-closed). Unberührt bleibt der **Deploy**: `deploy.yml`
+fährt die Scorecard weiterhin hart über die Live-Kandidaten, Exit 1 stoppt
+dort die Auslieferung. Der Unterschied ist der Scope – dort ein einzelner
+Kandidat vor der Veröffentlichung, hier der ganze Bestand als Tagesbild.
+
 ### Automatische Bestands-Selbstheilung (#1098, 07.11.2026)
 
 Die Scorecard heilt sich weiterhin **nie selbst** (C15). Der tägliche Workflow

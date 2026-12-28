@@ -812,6 +812,10 @@ Ab Zeile 3: Der Artikel in Markdown:
 - VERBOTEN: die Schablone „In diesem Ratgeber zeige/erfährst/erkläre ich dir …“ am
   Einleitungsende. Entwickle stattdessen einen frischen Einstieg aus dem konkreten
   Gegenstand. Kein Rotationsschema, keine vorgegebene Liste von Öffnungsformeln.
+- VERBOTEN (#1691): Keyword-Stempel als Einstieg („{Thema} im Check: …“) und die
+  Dichte-Schablonen „Darum geht es hier konkret: …“ / „Genau das ist der Hebel: …“
+  an irgendeiner Stelle. Das Keyword gehört in den ersten Satz, wenn es sachlich
+  passt – nie als angehängte Etikett-Zeile mit Doppelpunkt.
 - 5 bis 8 Abschnitte mit H2-Überschriften (##) – strukturiere sie ANDERS als die Pin-Vorlage
 - Pflicht-Module (kein Fülltext): eine Tabelle ODER Checkliste und ein Abschnitt „Typische Fehler“. Eine Modellrechnung nur, wenn sie fachlich hilft; dann mit offen gelegten Annahmen, Formel, Rechenschritten und Rechenprobe – nie mit einem künstlichen Jahreslabel.
 - REDAKTIONS-STANDARD (Capital/WirtschaftsWoche/ZEIT, Pflicht für alle Module):

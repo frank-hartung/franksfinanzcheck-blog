@@ -22,7 +22,7 @@ im Repo, die das noch konnte.
 ZWEI EBENEN (dieselbe Arbeitsteilung wie `draft_link_healer.py`)
 -----------------------------------------------------------------
 1) RENDERING (verlustfrei, immer aktuell):
-   `layouts/_partials/home_info.html` überspringt eine nicht auflösbare
+   `layouts/_partials/home_startauswahl.html` überspringt eine nicht auflösbare
    Startauswahl-Karte und schreibt eine WARNUNG in das Build-Protokoll.
    Der Build läuft damit nie wieder wegen einer redaktionellen Sperre aus.
 

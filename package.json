@@ -393,11 +393,11 @@
     "test:rechner": "node --test tools/ff-rechner.test.cjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.66.0",
-    "@sparticuz/chromium": "153.0.0",
+    "@playwright/test": "1.66.1",
+    "@sparticuz/chromium": "158.0.0",
     "axe-core": "4.14.1",
     "jsdom": "^31.3.0",
-    "lighthouse": "13.8.0"
+    "lighthouse": "13.9.1"
   },
   "dependencies": {
     "pagefind": "1.6.0"

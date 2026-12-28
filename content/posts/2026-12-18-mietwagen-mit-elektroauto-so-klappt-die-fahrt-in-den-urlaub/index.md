@@ -6,7 +6,7 @@ draft: true
 tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
-keywords: ["Mietwagen mit Elektroauto", "Elektromobilität", "Elektroauto", "Mietwagen buchen", "Mietwagen Kaution", "Autovermietung Tipps"]
+keywords: ["Mietwagen mit Elektroauto", "Elektromobilität", "Elektroauto"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

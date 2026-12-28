@@ -7,7 +7,7 @@ draft: true
 tags: ["Frugalismus", "Geld sparen im Alltag"]
 categories: ["Ratgeber"]
 pillar: "frugalismus"
-keywords: ["5 einfache Frugalismus-Tricks für den Alltag", "Frugalismus-Tricks", "Frugalismus", "Geld sparen", "minimalistisch leben", "5 einfache Frugalismus Tricks für den Alltag"]
+keywords: ["5 einfache Frugalismus-Tricks für den Alltag", "Frugalismus-Tricks", "Frugalismus"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

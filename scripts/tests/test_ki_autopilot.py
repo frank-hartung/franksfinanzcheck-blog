@@ -349,5 +349,164 @@ class Verdrahtung(unittest.TestCase):
         self.assertIn("betriebsmodell.py --tickets-erlaubt", wf)
 
 
+class Transportausfall(unittest.TestCase):
+    """Ein 429 ist kein Fachbefund (27.12.2026, WF-AFEB-Nachlauf).
+
+    Bis zu diesem Tag hinterließ ein gescheiterter KI-Aufruf keine Spur im
+    Zustand. Folge: dieselben ersten 30 Befunde belegten jeden Tag das
+    gesamte Tagesbudget (22 von 30 ohne Zustandseintrag), 600+ Befunde
+    dahinter bekamen nie eine Chance, und `versuche` wuchs nie – die
+    Eskalation „im Zweifel streichen“ konnte nie feuern.
+    """
+
+    def test_ausfall_zaehlt_nicht_als_fachliches_unklar(self):
+        alt = {"fassung": "f", "versuche": 1, "zuletzt": "2026-12-20"}
+        neu = ap.zustand_ausfall(alt, slug="s", fassung="f",
+                                 heute=dt.date(2026, 12, 27), begruendung="429")
+        self.assertEqual(neu["versuche"], 1, "Ausfall darf die Streich-Eskalation nicht füttern")
+        self.assertEqual(neu["ki_fehler"], 1)
+        self.assertEqual(neu["ki_zuletzt"], "2026-12-27")
+
+    def test_ausfall_zaehlt_an_derselben_fassung_hoch(self):
+        e1 = ap.zustand_ausfall({}, slug="s", fassung="f",
+                                heute=dt.date(2026, 12, 27), begruendung="429")
+        e2 = ap.zustand_ausfall(e1, slug="s", fassung="f",
+                                heute=dt.date(2026, 12, 29), begruendung="429")
+        self.assertEqual(e2["ki_fehler"], 2)
+
+    def test_neue_fassung_beginnen_neu_ohne_altlasten(self):
+        e1 = ap.zustand_ausfall({"fassung": "f", "versuche": 2, "zuletzt": "2026-12-20"},
+                                slug="s", fassung="f", heute=dt.date(2026, 12, 27),
+                                begruendung="429")
+        e2 = ap.zustand_ausfall(e1, slug="s", fassung="g",
+                                heute=dt.date(2026, 12, 28), begruendung="429")
+        self.assertEqual(e2["ki_fehler"], 1)
+        self.assertNotIn("versuche", e2)
+
+    def test_fehlerkurz_nennt_den_http_status_ohne_antworttext(self):
+        class Gesperrt(RuntimeError):
+            code = 429
+        self.assertEqual(ap._fehler_kurz(Gesperrt("geheim: sk-123")), "Gesperrt 429")
+
+    def test_ausfallgrenze_stoppt_die_ki_stufe(self):
+        """Bei defektem Transport wird das Budget nicht verbrannt."""
+        zaehler = {"ki": 0, "ki_fehler_folge": 5}
+        befund = {"id": "b", "typ": "praezision",
+                  "stelle": "Die Ersparnis liegt bei 145 € pro Woche.", "text": "x"}
+        ergebnis, grund, _ = ap.befund_bearbeiten(
+            befund, ROH, geschuetzt=False, anbieter=["x"], state={"befunde": {}},
+            heute=dt.date(2026, 12, 27), fassung="f", einstellungen={},
+            chat=lambda p, prompt: (_ for _ in ()).throw(RuntimeError("429")),
+            zaehler=zaehler)
+        self.assertEqual(ergebnis, "offen")
+        self.assertIn("ausgesetzt", grund)
+        self.assertEqual(zaehler["ki"], 0, "kein Aufruf gegen die tote Leitung")
+
+    def test_ausfall_steht_im_bericht(self):
+        """„0 Entscheidungen“ darf nicht wie „nichts zu tun“ aussehen."""
+        bilanz = {"aktiv": True, "ki_anbieter": ["x"], "offen_vorher": 663,
+                  "geprueft": 637, "erledigt": 0, "korrigiert": 0, "unklar": 0,
+                  "offen": 632, "artikel_geaendert": 0, "ki_aufrufe": 5,
+                  "ki_ausfall": 5, "ki_ausgesetzt": True, "fehler": []}
+        text = ap.bericht(bilanz, apply=False)
+        self.assertIn("KI-Transport ohne verwertbare Antwort: 5", text)
+        self.assertIn("ausgesetzt", text)
+
+    def test_kanalbericht_zaehlt_keine_urteile_bei_ausfall(self):
+        """Ein Lauf ohne ein einziges Urteil ist als solcher erkennbar."""
+        bericht = ap.kanal_bericht({}, heute=dt.date(2026, 12, 27),
+                                   anbieter=["groq"], aufrufe=5, urteile=0,
+                                   ausfaelle=5, ausgesetzt=True)
+        self.assertEqual(bericht["urteile"], 0)
+        self.assertEqual(bericht["ohne_urteil_tage"], 1)
+        self.assertTrue(bericht["ausgesetzt"])
+        self.assertEqual(bericht["am"], "2026-12-27")
+
+    def test_kanalbericht_zaehlt_urteile(self):
+        bericht = ap.kanal_bericht({"ohne_urteil_tage": 4},
+                                   heute=dt.date(2026, 12, 27),
+                                   anbieter=["groq"], aufrufe=6, urteile=3,
+                                   ausfaelle=1, ausgesetzt=False)
+        self.assertEqual(bericht["ohne_urteil_tage"], 0,
+                         "ein Urteil beweist den Kanal und setzt den Zähler zurück")
+
+    def test_kanalbericht_streak_laeuft_ueber_laeufe(self):
+        eintrag = {}
+        for tag in (24, 25, 26, 27):
+            eintrag = ap.kanal_bericht(eintrag, heute=dt.date(2026, 12, tag),
+                                       anbieter=["groq"], aufrufe=5, urteile=0,
+                                       ausfaelle=5, ausgesetzt=False)
+        self.assertEqual(eintrag["ohne_urteil_tage"], 4)
+
+    def test_trockenlauf_sagt_nichts_ueber_den_kanal(self):
+        bericht = ap.kanal_bericht({"ohne_urteil_tage": 3},
+                                   heute=dt.date(2026, 12, 27),
+                                   anbieter=[], aufrufe=0, urteile=0,
+                                   ausfaelle=0, ausgesetzt=False,
+                                   nur_deterministisch=True)
+        self.assertEqual(bericht["ohne_urteil_tage"], 3,
+                         "ein Trockenlauf darf den Kanal nicht krank machen")
+
+    def test_bericht_nennt_das_ausbleiben_der_urteile(self):
+        """„0 Urteile bei 5 Aufrufen“ gehört in den Text, nicht nur in Zahlen."""
+        bilanz = {"aktiv": True, "ki_anbieter": ["groq"], "offen_vorher": 663,
+                  "geprueft": 30, "erledigt": 0, "korrigiert": 0, "unklar": 0,
+                  "offen": 663, "artikel_geaendert": 0, "ki_aufrufe": 5,
+                  "ki_urteile": 0, "ki_ausfall": 2, "ki_ausgesetzt": False,
+                  "fehler": []}
+        text = ap.bericht(bilanz, apply=False)
+        self.assertIn("kein verwertbares Urteil", text)
+        self.assertIn("verwertbare KI-Urteile: **0**", text)
+
+    def test_scorecard_wache_meldet_den_toten_kanal(self):
+        """Die Scorecard macht daraus einen Werkzeugfehler (Exit 2)."""
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import release_scorecard as rs  # noqa: PLC0415
+
+        with tempfile.TemporaryDirectory() as tmp:
+            pfad = Path(tmp) / "state.json"
+            pfad.write_text(json.dumps({"kanal": {
+                "am": "2026-12-27", "anbieter": ["groq", "cloudflare"],
+                "aufrufe": 5, "urteile": 0, "ausfaelle": 5,
+                "ohne_urteil_tage": 2}}), encoding="utf-8")
+            meldung = rs.kanal_befund(heute=dt.date(2026, 12, 27), pfad=pfad)
+        self.assertTrue(meldung)
+        self.assertIn("groq", meldung)
+        self.assertEqual(rs.exit_code({"tool_fehler": {"F4-fachbefund-kanal": meldung},
+                                       "artikel": {}}, []),
+                         rs.EXIT_WERKZEUGFEHLER)
+
+    def test_lauf_trennt_befunde_ohne_textanker(self):
+        """121 Befunde (18 %) belegten Slots, die kein Urteil je schließen kann."""
+        befunde = [
+            {"id": "b1", "slug": "gibts-nicht-a", "typ": "praezision",
+             "stelle": "Ein Satz.", "text": "mit Stelle", "entscheidbar": True,
+             "verfolgbar": True, "fassung_status": "aktuell", "alter_tage": 3},
+            {"id": "b2", "slug": "gibts-nicht-b", "typ": "praezision",
+             "stelle": "", "text": "ohne Stelle", "entscheidbar": True,
+             "verfolgbar": False, "fassung_status": "aktuell", "alter_tage": 3},
+        ]
+        with unittest.mock.patch(
+                "faktenfrische_befund_ledger.befunde_mit_status", return_value=befunde):
+            bilanz = ap.lauf(apply=False, nur_deterministisch=True)
+        self.assertEqual(bilanz["ohne_anker"], 1)
+        self.assertEqual(bilanz["offen_vorher"], 2,
+                         "nichts wird weggerechnet – nur getrennt ausgewiesen")
+        self.assertEqual(bilanz["geprueft"], 0,
+                         "ohne Textanker wird kein Budget verbraucht")
+        text = ap.bericht(bilanz, apply=False)
+        self.assertIn("ohne Textanker: 1", text)
+        self.assertIn("kein Freispruch", text)
+
+    def test_sperre_und_grenze_stehen_in_der_ssot(self):
+        """Zwei Zahlen mit Folgen gehören in die SSOT, nicht in den Code."""
+        einst = bm.f4_einstellungen()
+        self.assertIn("ausfall_wiederholung_nach_tagen", einst)
+        self.assertIn("transport_ausfall_grenze", einst)
+        yaml_text = (ROOT / "data/betriebsmodell.yaml").read_text(encoding="utf-8")
+        self.assertIn("ausfall_wiederholung_nach_tagen", yaml_text)
+        self.assertIn("transport_ausfall_grenze", yaml_text)
+
+
 if __name__ == "__main__":
     unittest.main()

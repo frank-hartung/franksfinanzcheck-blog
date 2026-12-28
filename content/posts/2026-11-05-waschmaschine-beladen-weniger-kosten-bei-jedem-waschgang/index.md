@@ -78,9 +78,6 @@ affiliate_exempt_reason: "Die passende Waschmaschinenbeladung hängt vom Program
 ---
 
 
-
-
-
 Zwei halbvolle Waschgänge lassen sich manchmal zusammenlegen. Ob das sinnvoll ist, hängt vom Programm, der Textilart und der dafür zulässigen Beladung ab.
 
 Viele Haushalte verschenken hier bares Geld durch falsches Befüllen.
@@ -104,8 +101,7 @@ Dabei nutzen wir den 4K-Prüfpfad von FranksFinanzcheck für deine Kostenkontrol
 
 ## Die Mechanik des Sparens: Warum die Beladung zählt
 
-
-Darum geht es hier konkret: Waschmaschine beladen.
+Waschmaschine beladen nach Gewicht und Wäscheart spart mehr Strom als jede zusätzliche Taste am Gerät.
 
 Beim Waschen geht es um Reibung.
 Die Wäschestücke müssen sich aneinander reiben, um Schmutz effektiv zu lösen.
@@ -275,9 +271,6 @@ Wenn die Maschine muffig riecht, neigen viele dazu, mehr Waschmittel oder höher
 Beides kostet Geld.
 Einmal im Monat ein Waschgang bei 60 Grad mit Vollwaschmittel reinigt die Maschine von Bakterien.
 Das ist eine Investition in die Langlebigkeit deines Geräts.
-
-
-Genau das ist der Hebel: Waschmaschine beladen.
 
 ## Fazit: Kleinvieh macht auch Mist
 

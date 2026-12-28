@@ -55,6 +55,19 @@ Er arbeitet nach festen Regeln, nicht nach Gefühl:
   würde, wird verworfen (Lehre aus dem toten Link vom 07.12.2026).
 - **Keine falsche Unterschrift.** Seine Entscheidungen heißen immer „KI-Autopilot“,
   nie „Frank Hartung“. Deine früheren Entscheidungen bleiben unverändert stehen.
+- **Der Befund zitiert seinen Satz.** Jeder Befund muss die beanstandete Stelle
+  wörtlich nennen (`stelle`, mindestens 12 Zeichen, im Artikeltext nachweisbar) –
+  sonst wird er beim Prüfen verworfen und gezählt. Das gilt für **jeden** Weg in
+  den Ledger, nicht nur für den Prüfpfad: Auch die Nachlese aus den Dossiers
+  trägt den Anker weiter, und ein Befund, der seinen Satz selbst wörtlich
+  zitiert, hat damit seine Stelle (Entscheidung 27.12.2026).
+- **Ohne Stelle wird nicht geraten.** Ein Befund, der die Stelle im Artikel nicht
+  nennt, ist weder streichbar (die Stelle ist unbekannt) noch belegbar. Er wird
+  nicht entschieden, nicht gelöscht und kostet kein KI-Budget: er steht als
+  Warnung `F4b-befund-ohne-anker` in der Scorecard und in der Befundakte, und der
+  nächste fällige Prüflauf desselben Artikels erhebt die Beobachtung mit Stelle
+  neu. **Kein Freispruch** – für alles, was einen Schließweg hat, blockiert F4
+  unverändert (Entscheidung 27.12.2026, 121 von 663 Befunden).
 - **Ehrlich zum Leser.** Jeder Artikel zeigt weiter „Mit KI erstellt oder bearbeitet“.
   Das verlangt die EU-KI-Verordnung (Art. 50), wenn kein Mensch mehr gegenliest.
 
@@ -115,8 +128,57 @@ vorsichtigeren Modus. Den Autopiloten schaltet nie ein Fehler ein.
 
 - SSOT: `data/betriebsmodell.yaml`. Lesen nur über `scripts/betriebsmodell.py`
   (`--status`, `--modus`, `--tickets-erlaubt`).
-- F4: `scripts/f4_autopilot.py` (Regeln 0–6 im Kopf der Datei, `--selftest`).
+- F4: `scripts/f4_autopilot.py` (Regeln 0–7 im Kopf der Datei, `--selftest`).
   Der Aufruf steht in `.github/workflows/faktenfrische.yml`.
+  **Die Durchsatzgrenze ist das Modell-Kontingent, nicht der Wille:**
+  `f4_autopilot.max_befunde_pro_lauf` (30) Urteile pro Lauf, ein Lauf pro Tag –
+  und jede Schließung braucht nach Regel 5 **zwei** Urteile an derselben
+  Fassung, mindestens `wiederholung_nach_tagen` (7) auseinander. Wer den
+  Rückstand schneller abbauen will, dreht an diesen beiden Zahlen in der
+  SSOT; mehr Läufe oder ein größeres Kontingent beim Hoster.
+  **Ein 429 ist kein Fachbefund (Regel 7, 27.12.2026):** Antwortet der Kanal
+  nicht, wird das verbucht (`ki_fehler`) und kurz gesperrt – es zählt nie auf
+  `versuche`. Liefert er mehrfach in Folge nichts, stellt der Lauf die KI-Stufe
+  ein (`transport_ausfall_grenze`), statt das Budget zu verbrennen.
+- **Der Textanker ist eine Invariante des Ledgers (Entscheidung 27.12.2026):**
+  Die Regel steht an EINER Stelle: `faktenfrische_befund_ledger.anker_form()` /
+  `anker_belegt()`; `scripts/faktenfrische.py` delegiert nur noch. Drei Wege in
+  den Ledger, ein Maßstab:
+    1. **Prüfpfad** – `faktenfrische.claude_antwort_pruefen()` verwirft einen
+       Befund, dessen `stelle` nicht wörtlich im Artikeltext steht, und zählt
+       ihn („ohne belegbaren Textanker verworfen“).
+    2. **Nachlese** – `ledger.dossier_eintraege()` übernimmt `stelle` aus dem
+       Dossier. Bis 27.12.2026 fiel das Feld hier weg: 117 Befunde kamen allein
+       im Dezember ohne Anker in den Ledger, obwohl das Dossier ihn hatte.
+    3. **Anker-Nachzug** – `ledger.anker_nachziehen(apply=True)`
+       (`--anker-nachziehen --apply`, täglich nach der Nachlese in
+       `faktenfrische.yml`) holt fehlende Anker zurück: erst aus dem Dossier,
+       sonst aus dem wörtlichen Selbstzitat des Befunds. Nur ergänzend,
+       idempotent, ohne einen Befund zu schließen; ein vorhandener Anker wird
+       nie überschrieben. Ohne Anker in beiden Quellen bleibt der Befund offen
+       und landet als `F4b-befund-ohne-anker` in der Warnung.
+  Wirkung am 27.12.2026: **121 → 69** ankerlose Befunde (594 von 663
+  verfolgbar statt 542).
+- **Textanker (Entscheidung 27.12.2026):** `faktenfrische_befund_ledger.ohne_textanker()`
+  ist die EINE Regel (Typ `praezision`/`veraltet` oder `luecke` **mit** Zahl und
+  ohne `stelle`). `befunde_mit_status()` liefert dazu `verfolgbar`. Der Autopilot
+  überspringt diese Befunde (eigener Posten `ohne_anker` in der Bilanz), das
+  Publish-Gate trennt sie in `fakten_befund_failures(nur_verfolgbar=True)` und
+  `fakten_befund_ohne_anker()` – der Deploy-Pfad bleibt beim strengen Default.
+  Ist ein Rückfallschutz-Register unlesbar, gilt **jeder** ankerlose Befund als
+  verfolgbar (fail-closed: er blockiert weiter, statt still freigegeben zu werden).
+- **Kanalbericht und Kanalwache (Entscheidung 27.12.2026):**
+  Jeder schreibende Lauf legt `kanal` in `data/f4_autopilot_state.json` ab –
+  `aufrufe`, `urteile`, `ausfaelle`, `ausgesetzt`, `ohne_urteil_tage`. Die
+  Release-Scorecard liest ihn (`release_scorecard.kanal_befund()`) und macht
+  daraus im **Bestandsmodus** einen Werkzeugfehler (Exit 2), wenn zwei Läufe
+  in Folge **kein einziges verwertbares Urteil** zustande kam oder der
+  Kanalbericht älter als zwei Tage ist. Grund: Vom 26.11. bis 26.12.2026 lief
+  der Autopilot jeden Tag, rief bis zu 30-mal und erhielt null Urteile – im
+  Siegel sah das aus wie „Bestand offen“. Ein toter Kanal ist eine Zugangs-
+  und Quotenfrage, kein Inhaltsbefund, und muss als solche sichtbar sein.
+  Der Deploy-Modus (`--kandidaten`) prüft die Wache bewusst **nicht**: ein
+  stehender Abbau darf die Auslieferung neuer Artikel nicht anhalten.
 - Gesperrte Live-Artikel: `scripts/hochrisiko_rueckhalt.py` (Deploy-Schritt
   „YMYL-Bestand“).
 - Tickets: `alert_router.route(..., menschen_tickets=False)`, plus die

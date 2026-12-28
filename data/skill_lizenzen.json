@@ -375,6 +375,10 @@
     "webapp-testing": {
       "quelle": "anthropics/skills",
       "lizenz": "Apache-2.0"
+    },
+    "skill-inspector": {
+      "quelle": "NVIDIA/SkillSpector",
+      "lizenz": "Apache-2.0"
     }
   },
   "eigene": {

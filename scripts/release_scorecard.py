@@ -409,7 +409,75 @@ def _merke(befunde: dict, slug: str, check_id: str, detail: str) -> None:
     befunde.setdefault(slug, {}).setdefault(check_id, []).append(detail)
 
 
-def sammle(live_slugs: list[str], heute: dt.date) -> tuple[dict, dict, dict]:
+# ---------------------------------------------------------------------------
+# Kanalwache des Fachbefund-Autopiloten (Betreiber-Entscheidung 27.12.2026)
+# ---------------------------------------------------------------------------
+F4_AUTOPILOT_STATE = ROOT / "data" / "f4_autopilot_state.json"
+
+# Ein einzelner Fehltag ist Wetter, zwei Tage ohne ein einziges verwertbares
+# Urteil sind ein Ausfall (C4: kein Dauer-Alarm ohne Schließweg – der
+# Schließweg hier ist „der Kanal liefert wieder“).
+KANAL_OHNE_URTEIL_GRENZE = 2
+KANAL_BERICHT_ALTER_GRENZE = 2
+
+
+def kanal_befund(*, heute: dt.date | None = None, pfad=None,
+                 ohne_urteil_grenze: int | None = None) -> str | None:
+    """Lebt der KI-Kanal des Fachbefund-Autopiloten nachweisbar?
+
+    WARUM DIESE WACHE EXISTIERT
+    Zwischen dem 26.11. und 26.12.2026 lief der Autopilot jeden Tag, rief bis
+    zu 30-mal den Transportweg und bekam **kein einziges** verwertbares
+    Urteil. Im Siegel sah das aus wie „Bestand offen“: 663 Befunde, wenige
+    regelhafte Schließungen, kein Werkzeugfehler, kein Signal. Ein Monat
+    Maschinenausfall war damit von einem Monat ruhiger Arbeit nicht zu
+    unterscheiden – genau die Verwechslung, die diese Scorecard verhindern
+    soll.
+
+    Deshalb führt `scripts/f4_autopilot.py` einen Kanalbericht
+    (`kanal` in `data/f4_autopilot_state.json`) und diese Wache übersetzt ihn
+    in einen **Werkzeugfehler** (Exit 2, fail-closed, Report-Zeile
+    `werkzeugfehler`). Ein toter Kanal ist keine redaktionelle Frage und darf
+    nicht als Inhaltsbefund dastehen.
+
+    Grenzen: Der Bericht fehlt ganz (Altdaten) → keine Aussage, damit ein
+    Repo ohne Autopilotenlauf nicht dauerrot wird. Er ist älter als zwei Tage
+    → die Maschine meldet sich nicht mehr, ebenfalls Werkzeugfehler.
+    """
+    heute = heute or dt.date.today()
+    pfad = Path(pfad) if pfad else F4_AUTOPILOT_STATE
+    try:
+        daten = json.loads(pfad.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return (f"Fachbefund-Autopilot: kein Zustand unter "
+                f"{pfad.name} – Kanal nicht beweisbar")
+    except Exception as exc:  # noqa: BLE001
+        return f"Fachbefund-Autopilot: Zustand unlesbar ({exc})"
+    kanal = daten.get("kanal")
+    if not isinstance(kanal, dict):
+        return None  # vor dem ersten Kanalbericht gibt es nichts zu beweisen
+    am = str(kanal.get("am") or "")
+    try:
+        alter = (heute - dt.date.fromisoformat(am)).days
+    except ValueError:
+        return f"Fachbefund-Autopilot: Kanalbericht ohne gültiges Datum ({am or 'leer'})"
+    if alter > KANAL_BERICHT_ALTER_GRENZE:
+        return (f"Fachbefund-Autopilot meldet sich seit {alter} Tagen nicht "
+                f"(letzter Kanalbericht: {am})")
+    tage = int(kanal.get("ohne_urteil_tage") or 0)
+    grenze = (KANAL_OHNE_URTEIL_GRENZE if ohne_urteil_grenze is None
+              else int(ohne_urteil_grenze))
+    if tage >= grenze:
+        anbieter = ", ".join(kanal.get("anbieter") or []) or "keiner"
+        return (f"KI-Kanal liefert seit {tage} Tag(en) kein verwertbares Urteil "
+                f"({kanal.get('aufrufe', 0)} Aufruf(e), "
+                f"{kanal.get('ausfaelle', 0)} Ausfall/Ausfälle, Anbieter: {anbieter}) "
+                "– Zugang/Kontingent prüfen; der Abbau steht")
+    return None
+
+
+def sammle(live_slugs: list[str], heute: dt.date,
+           modus: str = "live") -> tuple[dict, dict, dict]:
     """Läuft alle Check-Familien über den Live-Bestand.
 
     Rückgabe: (befunde {slug: {check_id: [details]}},
@@ -611,12 +679,27 @@ def sammle(live_slugs: list[str], heute: dt.date) -> tuple[dict, dict, dict]:
         tool_fehler["F1-faktenfrische"] = f"Faktenfrische nicht auswertbar: {exc}"
 
     try:
-        befund_fail, befund_warn, befund_tool = publish_gate.fakten_befund_failures(live_slugs)
+        # Zwei Töpfe, zwei Checks (Entscheidung 27.12.2026):
+        #   F4  – Befunde mit Schließweg → blockierend wie bisher
+        #   F4b – Befunde ohne Textanker → warnend, sichtbar, nicht abarbeitbar
+        # Vorher lag beides in einem Topf, und 16 von 55 gesperrten Artikeln
+        # hingen ausschließlich an Befunden, die kein Regelwerk je schließen
+        # kann – der Bestand war damit dauerhaft rot, ohne dass eine Handlung
+        # daraus folgte. Nichts wird dabei als erledigt verbucht.
+        befund_fail, befund_warn, befund_tool = publish_gate.fakten_befund_failures(
+            live_slugs, nur_verfolgbar=True)
         if befund_tool:
             tool_fehler["F4-fachbefund"] = befund_warn or "Fachbefunde nicht beweisbar"
         for slug, probleme in befund_fail.items():
             for problem in probleme:
                 _merke(befunde, slug, "F4-fachbefund", problem)
+        ohne_anker, ohne_fehler = publish_gate.fakten_befund_ohne_anker(live_slugs)
+        if ohne_fehler:
+            tool_fehler["F4b-befund-ohne-anker"] = ohne_fehler
+        for slug, probleme in ohne_anker.items():
+            for problem in probleme:
+                _merke(befunde, slug, "F4b-befund-ohne-anker", problem)
+        kontext["ohne_anker"] = sum(len(p) for p in ohne_anker.values())
     except Exception as exc:
         tool_fehler["F4-fachbefund"] = f"Fachbefund-Ledger nicht auswertbar: {exc}"
 
@@ -639,6 +722,19 @@ def sammle(live_slugs: list[str], heute: dt.date) -> tuple[dict, dict, dict]:
                            "nachpflegen (faktenfrische)")
     except Exception as exc:  # noqa: BLE001
         tool_fehler["F1-faktenfrische"] = f"Faktenfrische nicht auswertbar: {exc}"
+
+    # ---------- Kanalwache des Fachbefund-Autopiloten (27.12.2026) ----------
+    # Nur im Bestandsmodus: ein toter Prüfkanal ist ein Werkzeugfehler des
+    # ABBAUS, er darf nicht die Auslieferung neuer Artikel als Geisel nehmen
+    # (Deploy-Modus = `--kandidaten`). Siehe `kanal_befund()`.
+    if modus == "live":
+        try:
+            kanal = kanal_befund(heute=heute)
+            if kanal:
+                tool_fehler["F4-fachbefund-kanal"] = kanal
+        except Exception as exc:  # noqa: BLE001 – nie still grün
+            tool_fehler["F4-fachbefund-kanal"] = (
+                f"Kanalbericht nicht auswertbar: {exc}")
 
     # ---------- Heutige Live-Kandidaten (Deploy-Scope) ----------
     try:
@@ -1074,6 +1170,12 @@ def report_schreiben(ergebnis: dict, ssot: dict, abgelaufene: list[dict],
               f"**{_de_zahl(befundlage.get('aeltester_tage'), 0)} Tage** · "
               f"Frist {befundlage.get('frist_tage')} Tage · "
               f"über der Frist: **{befundlage.get('ueber_frist')}**.")
+        if befundlage.get("ohne_anker"):
+            z(f"ohne Textanker: **{_de_zahl(befundlage.get('ohne_anker'), 0)}** "
+              "(nicht abarbeitbar – kein Regelwerk kann sie schließen, sie "
+              "bekommen kein KI-Budget, kein Freispruch. Warnung "
+              "`F4b-befund-ohne-anker`; der nächste fällige Prüflauf erhebt "
+              "sie mit Stelle neu.)")
             z("")
             if autopilot:
                 z("**Ein Prüfdatum schließt keinen Fachbefund.** F1 (Alter) und F4 "
@@ -1344,6 +1446,11 @@ def befundlage_ermitteln(heute: dt.date, live_slugs: list[str]) -> dict:
         "ueberholt": sum(1 for b in befunde if b["fassung_status"] == "ueberholt"),
         "ohne_fassung": sum(1 for b in befunde if b["fassung_status"] == "ohne-fassung"),
         "nicht_entscheidbar": sum(1 for b in befunde if not b.get("entscheidbar")),
+        # Entscheidung 27.12.2026: Befunde ohne Textanker sind offen, aber
+        # kein Regelwerk kann sie schließen – eigener Posten, eigene Warnung
+        # (`F4b-befund-ohne-anker`), nie als „erledigt“ verbucht.
+        "ohne_anker": sum(1 for b in befunde if not b.get("verfolgbar")),
+        "verfolgbar": sum(1 for b in befunde if b.get("verfolgbar")),
         "aeltester_tage": max((b.get("alter_tage") or 0) for b in befunde)
                           if befunde else None,
         "frist_tage": frist,
@@ -1418,7 +1525,7 @@ def durchfuehren(modus: str, heute: dt.date, slugs_live: list[str],
     register = check_register(ssot)
     aktive_ausnahmen, abgelaufene = ausnahmen_aufbereiten(ssot, heute)
 
-    befunde, tool_fehler, kontext = sammle(slugs_live, heute)
+    befunde, tool_fehler, kontext = sammle(slugs_live, heute, modus=modus)
 
     artikel = {}
     for slug in slugs_live:
@@ -1700,6 +1807,36 @@ def selftest() -> list[str]:
            termin3 == "2026-11-01" and not ueber3)
     pruefe("ST8 fehlender Review-Termin ist überfällig",
            naechste_pruefung("x", {"risk": "hoch", "_review": {}}, None, heute)[1])
+
+    # ST9 – Kanalwache (27.12.2026): Ein Transport, der läuft und nichts
+    # liefert, MUSS als Werkzeugfehler sichtbar werden – ein Tag Ruhe nicht.
+    stichtag = dt.date(2026, 12, 27)
+
+    def _kanal(daten: dict) -> str | None:
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "state.json"
+            p.write_text(json.dumps(daten), encoding="utf-8")
+            return kanal_befund(heute=stichtag, pfad=p)
+
+    pruefe("ST9 Kanal ohne Bericht → keine Aussage",
+           _kanal({"letzter_lauf": {"am": "2026-12-27"}}) is None)
+    pruefe("ST9 gesunder Kanal → kein Werkzeugfehler",
+           _kanal({"kanal": {"am": "2026-12-27", "ohne_urteil_tage": 0,
+                             "urteile": 4, "aufrufe": 6}}) is None)
+    probe = _kanal({"kanal": {"am": "2026-12-27", "ohne_urteil_tage": 2,
+                              "urteile": 0, "aufrufe": 5, "ausfaelle": 5,
+                              "anbieter": ["groq", "cloudflare"]}})
+    pruefe("ST9 toter Kanal → Werkzeugfehler", bool(probe))
+    pruefe("ST9 Werkzeugfehler nennt Anbieter und Zahl",
+           bool(probe) and "groq" in probe and "5 Aufruf" in probe)
+    pruefe("ST9 ein Fehltag ist noch kein Ausfall",
+           _kanal({"kanal": {"am": "2026-12-27", "ohne_urteil_tage": 1,
+                             "urteile": 0, "aufrufe": 3}}) is None)
+    pruefe("ST9 stummer Autopilot → Werkzeugfehler",
+           bool(_kanal({"kanal": {"am": "2026-12-20", "ohne_urteil_tage": 0}})))
+    pruefe("ST9 Kanalbericht wird zum Exit 2",
+           exit_code({"tool_fehler": {"F4-fachbefund-kanal": "x"}, "artikel": {}}, [])
+           == EXIT_WERKZEUGFEHLER)
 
     return fehler
 

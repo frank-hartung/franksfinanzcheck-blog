@@ -696,8 +696,12 @@ def _umgebung() -> str:
     überlebt – P6 der Wache würde sie zu Recht als Rest melden.
     """
     try:
+        # Bewusst NICHT über `pillow_haertung` (Messwerkzeug seit dem
+        # P6-Rückbau, 27.12.2026): Die Wache verlangt die Abwesenheit jeder
+        # Referenz außerhalb ihrer Ausnahmen – und für eine Versionszeile
+        # genügt PIL selbst.
         import PIL  # noqa: PLC0415 – bewusst spät
-        fassung = getattr(PIL, "__version__", "unbekannt")
+        fassung = PIL.__version__ or "nicht installiert"
     except Exception:  # pragma: no cover – Diagnose darf nie selbst scheitern
         fassung = "unbekannt"
     return (f"Pillow {fassung} · Python {sys.version.split()[0]} · {sys.executable}")

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "beschreibung": "Dokumentierte, befristete, MASCHINELL BEWIESENE Ausnahmen für das Advisory-Audit der Abhängigkeits-Wache (scripts/abhaengigkeits_wache.py --audit). Kein Dismiss: jede Ausnahme nennt ein Nachweis-Kommando, das die Wache zur Audit-Zeit LIVE ausführt.",
+  "regeln": [
+    "Eine Ausnahme gilt NUR für einen exakt benannten Eintrag (oekosystem:paket + GHSA).",
+    "Jede Ausnahme braucht eine nicht-leere begruendung UND eine frist (ISO-Datum). Eine abgelaufene oder leere Ausnahme ist SELBST ein Befund – sie verlängert sich nie still (Lektion #521; C19: eine stille Ausnahme wäre Scheingrün).",
+    "Jede Ausnahme nennt einen nachweis (Kommando). Die Wache führt ihn zur Audit-Zeit LIVE aus und ehrt die Ausnahme NUR bei Exit 0. Scheitert der Nachweis, bleibt der Advisory-Treffer blockierend (fail-closed).",
+    "Die Ausnahme wird in jedem Lauf sichtbar ausgewiesen – sie ist ein dokumentierter Zustand, kein stiller Dismiss (SECURITY.md: 'Kein Dismiss ohne Messung').",
+    "Sobald für die Schwachstelle eine first_patched_version erscheint und der Bestand darauf gepinnt ist, greift die Ausnahme ins Leere und verfällt automatisch: der Treffer verschwindet, das Audit wird grün.",
+    "Der Rückbau ist selbst ein Schritt: Eine Ausnahme, deren Ursache nachweislich geschlossen ist, wird ENTFERNT (nicht bloß ignoriert) und mit Datum + PR im Feld `chronik` belegt. Eine Liste ohne offene Ausnahme ist der erwünschte Zustand, kein Defekt."
+  ],
+  "ausnahmen": [],
+  "chronik": [
+    {
+      "id": "pillow-imagemath-cve-2026-137940",
+      "von": "2026-12-26",
+      "bis": "2026-12-27",
+      "abgeschlossen_durch": "#1726 (Pin auf die Patchwerk-Freigabe pillow 13.0.1, SIGFPE geheilt)",
+      "befund": "CVE-2026-137940 / Alert Nr. 89 – Pillow ImageMath: INT32_MIN / -1 bzw. % -1 löst SIGFPE aus (CWE-190/DoS), betroffen <= 13.0.0.",
+      "bruecke": "Die Ausnahme war die messbare Brücke: begründet mit Unerreichbarkeit (kein direkter PIL.ImageMath-Aufruf im Bestand, per AST gemessen) und Härtung (scripts/pillow_haertung.py ersetzt die Operation prozessweit, Eichprobe in Kindprozessen), bewiesen durch `python3 scripts/pillow_wache.py` zur Audit-Zeit und hart befristet auf 2027-03-31.",
+      "rueckbau": "Mit #1726 erschien first_patched_version (13.0.1) und der Bestand ist darauf gepinnt – der Treffer verschwindet, die Ausnahme greift ins Leere. Sie wird deshalb ENTFERNT statt bis zur Frist mitgeschleppt; die Mechanik (Nachweis, Frist, Sichtbarkeit, Fail-closed) bleibt bestehen und ist durch scripts/tests/test_abhaengigkeits_wache.py abgedeckt."
+    }
+  ]
+}

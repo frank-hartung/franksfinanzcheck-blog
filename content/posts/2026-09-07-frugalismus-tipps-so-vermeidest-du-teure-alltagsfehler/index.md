@@ -10,7 +10,7 @@ categories: ["Ratgeber"]
 pillar: "frugalismus"
 author: "Frank Hartung"
 
-keywords: ["Frugalismus-Tipps", "geld sparen im alltag", "sparmethoden", "haushaltsbuch führen", "Frugalismus", "vermeidest", "Alltagsfehler", "Geld sparen"]
+keywords: ["Frugalismus-Tipps", "geld sparen im alltag", "haushaltsbuch führen", "Frugalismus", "Alltagsfehler", "Geld sparen"]
 pinwand: Geld sparen im Alltag | Frugalismus-Tipps
 pin_title: "Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick"
 pin_description: "*Werbung | Rabatte, Vorräte und kleine Abos: Prüfe fünf typische Ausgabenfallen daran, was du tatsächlich nutzt, statt allein auf den Stückpreis zu schauen. Notiere vor dem Bezahlen, wann du das Produkt zum ersten Mal benutzen wirst. Fällt dir kein konkreter Anlass ein, verschiebe die Entscheidung statt nur den Rabatt zu bewerten."

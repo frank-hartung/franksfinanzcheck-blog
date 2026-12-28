@@ -10,7 +10,7 @@ tags: ["Girokonto", "Kreditkarte und Kredit", "Tagesgeld und Zinsen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
 author: "Frank Hartung"
-keywords: ["Bankgebühren", "Reduzieren", "Bankgebühren senken", "günstigeren", "Girokonto vergleichen", "Konto ohne Gebühren"]
+keywords: ["Bankgebühren", "Bankgebühren senken", "Schritte"]
 kurzantwort: "Bankgebühren senkst du in sieben Schritten: Entgelte aus vier Quartalen sammeln, nach Grund-, Karten- und Transaktionskosten sortieren, die Jahressumme bilden und die Freigrenze für kostenlose Kontoführung prüfen. Danach Angebote vergleichen und Kündigungsfristen teurer Karten notieren."
 pin_title: "Bankgebühren senken: 7 Schritte zum günstigeren Konto"
 pin_description: "*Werbung | Gehe die Kontogebühren anhand echter Buchungen durch. Prüfe, welche Entgelte für Karte, Geldautomat und Überweisung bei deiner Nutzung anfallen. Suche im Preisverzeichnis nach den Leistungen, die du selbst nutzt. Freie Bargeldabhebungen helfen wenig, wenn der passende Automat nicht an deinen üblichen Wegen liegt."

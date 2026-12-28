@@ -8,7 +8,7 @@ tags: ["Geld sparen im Alltag"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Energieeffiziente", "Energieeffiziente Geräte", "Geld sparen"]
+keywords: ["Energieeffiziente Geräte", "Fixkosten", "Prüfpfad"]
 pin_title: "Energieeffiziente Geräte: So sinken deine Fixkosten"
 pin_description: "*Werbung | Vergleiche bei Geräten nicht nur das Energielabel. Rechne den Strombedarf für deine Nutzung in Euro um und stelle ihn dem Kaufpreis gegenüber. Achte auf die Bezugsgröße des Labels: Kilowattstunden pro Jahr und pro Programmdurchlauf sind nicht dasselbe. Vergleiche erst nach der Umrechnung auf deine Nutzung."
 ai_generated: true

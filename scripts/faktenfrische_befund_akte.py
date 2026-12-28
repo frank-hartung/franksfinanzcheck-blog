@@ -173,6 +173,10 @@ def zustand_bauen(befunde: list[dict], live: dict[str, dict], *,
         "seite_fehlt": sum(1 for b in befunde if b["fassung_status"] == "seite-fehlt"),
         "entfallen": entfallen,
         "nicht_entscheidbar": sum(1 for b in befunde if not b.get("entscheidbar")),
+        # Entscheidung 27.12.2026: kein Schließweg ohne Textanker. Eigener
+        # Posten, damit die Akte sie zeigt, statt sie in „offen“ zu verstecken –
+        # und damit niemand sie für abarbeitbar hält.
+        "ohne_anker": sum(1 for b in befunde if not b.get("verfolgbar")),
         "aeltester_tage": aeltester,
         "frist_tage": frist_tage,
         "eskalation_tage": eskalation_tage,
@@ -183,7 +187,7 @@ def zustand_bauen(befunde: list[dict], live: dict[str, dict], *,
         "befunde": [{k: b.get(k) for k in
                      ("slug", "ursprungs_slug", "id", "typ", "text", "beleg",
                       "alter_tage", "fassung_status", "entscheidbar",
-                      "nicht_entscheidbar_grund")
+                      "nicht_entscheidbar_grund", "verfolgbar")
                      if k != "ursprungs_slug" or b.get(k)}
                     for b in befunde],
     }
@@ -320,9 +324,12 @@ def akte_bauen(befunde: list[dict], live: dict[str, dict], zustand: dict) -> str
             beleg = b.get("beleg") or "–"
             if beleg != "–":
                 beleg = f"[Quelle]({beleg})"
+            fassung = STATUS_TEXT.get(b["fassung_status"], b["fassung_status"])
+            if b.get("verfolgbar") is False:
+                fassung += " · **ohne Textanker**"
             add(f"| `{b['id']}` | {b.get('typ') or '–'} | "
                 f"{_de_zahl(b.get('alter_tage'))} T | "
-                f"{STATUS_TEXT.get(b['fassung_status'], b['fassung_status'])} | "
+                f"{fassung} | "
                 f"{text} | {beleg} |")
         add("")
         add("```bash")

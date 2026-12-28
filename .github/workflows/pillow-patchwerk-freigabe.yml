@@ -52,7 +52,11 @@ concurrency:
 
 jobs:
   freigabe:
-    runs-on: ubuntu-latest
+    # Fest auf 24.04 (cp312-Wheel-Build) und mit Timeout: Die Premium-Audit-
+    # Wache (--strict, Regression) verlangt beides fuer jeden Job; ein
+    # `ubuntu-latest` wandert unter dem Workflow weg (vgl. cover-neu-rendern).
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -104,18 +108,30 @@ jobs:
           PY
 
       - name: Version stimmt mit dem Input überein
+        # AUSDRÜCKE GEHÖREN IN `env`, NICHT IN `run` (27.12.2026)
+        # Ein GitHub-Ausdruck im Shell-Block wird VOR der Shell ersetzt: Ein Wert mit
+        # Anführungszeichen, Backtick oder `$` wird zu Code. Diese Datei war
+        # der letzte Rest im Bestand (`test_unabhaengiger_tiefencheck` hat sie
+        # gefunden, Lauf 161128064309). Hier stehen die Werte deshalb als
+        # Umgebungsvariablen – die Shell sieht nur noch "$VAR".
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+          GEBAUTE_VERSION: ${{ steps.manifest.outputs.version }}
         run: |
-          if [ "${{ inputs.version }}" != "${{ steps.manifest.outputs.version }}" ]; then
-            echo "::error::Input-Version ${{ inputs.version }} != gebaute Version ${{ steps.manifest.outputs.version }}"
+          if [ "$INPUT_VERSION" != "$GEBAUTE_VERSION" ]; then
+            echo "::error::Input-Version $INPUT_VERSION != gebaute Version $GEBAUTE_VERSION"
             exit 1
           fi
 
       - name: Release mit unveränderlichem Tag + Wheel-Asset anlegen
         id: release
+        env:
+          VERSION: ${{ steps.manifest.outputs.version }}
+          WHEEL_NAME: ${{ steps.manifest.outputs.wheel }}
+          SHA256: ${{ steps.manifest.outputs.sha256 }}
+          REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          VERSION="${{ steps.manifest.outputs.version }}"
-          SHA256="${{ steps.manifest.outputs.sha256 }}"
           SHA8="$(printf '%s' "$SHA256" | cut -c1-8)"
           # UNVERÄNDERLICH STATT ERSETZT (28.12.2026)
           # ---------------------------------------
@@ -131,14 +147,14 @@ jobs:
           # Andere Bytes → anderer Tag. Ein Pin bleibt damit für immer
           # installierbar, und ein neuer Bau kann keinen alten entwerten.
           TAG="pillow-${VERSION}-${SHA8}"
-          WHEEL="dist/${{ steps.manifest.outputs.wheel }}"
+          WHEEL="dist/${WHEEL_NAME}"
           [ -f "$WHEEL" ] || { echo "::error::Wheel nicht gefunden: $WHEEL"; exit 1; }
-          ASSET_URL="https://github.com/${{ github.repository }}/releases/download/${TAG}/$(basename "$WHEEL")"
+          ASSET_URL="https://github.com/${REPO}/releases/download/${TAG}/$(basename "$WHEEL")"
 
           if gh release view "$TAG" --json isDraft,name >/dev/null 2>&1; then
             # Der Tag sagt: dieser Inhalt liegt schon. Prüfen statt glauben.
             VORHANDEN="$(gh api \
-              "repos/${{ github.repository }}/releases/tags/$TAG" \
+              "repos/${REPO}/releases/tags/$TAG" \
               --jq '.assets[0].digest // ""' 2>/dev/null || echo "")"
             if [ -n "$VORHANDEN" ] && [ "$VORHANDEN" != "sha256:$SHA256" ]; then
               echo "::error title=Pillow-Patchwerk::Tag $TAG trägt andere Bytes ($VORHANDEN statt sha256:$SHA256) – ein inhaltsadressierter Tag darf nicht abweichen. Bau abbrechen statt überschreiben."
@@ -156,10 +172,13 @@ jobs:
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
 
       - name: Pin + beide Schutz-Verträge setzen (hash-gepinnt, A2)
+        env:
+          WHEEL_NAME: ${{ steps.manifest.outputs.wheel }}
+          ASSET_URL: ${{ steps.release.outputs.asset_url }}
         run: |
           python3 scripts/pillow_patchwerk.py --pin-setzen \
-            --wheel "dist/${{ steps.manifest.outputs.wheel }}" \
-            --asset-url "${{ steps.release.outputs.asset_url }}"
+            --wheel "dist/${WHEEL_NAME}" \
+            --asset-url "$ASSET_URL"
 
       - name: Weniger strenge Härtung nachweist – kein Scheingürtel
         run: |
@@ -170,13 +189,16 @@ jobs:
 
       - name: PR anlegen (Pin + Contracts für den Merger)
         id: pr
+        env:
+          VERSION: ${{ steps.manifest.outputs.version }}
+          SHA256: ${{ steps.manifest.outputs.sha256 }}
+          RELEASE_TAG: ${{ steps.release.outputs.tag }}
         run: |
           set -euo pipefail
-          VERSION="${{ steps.manifest.outputs.version }}"
           # Auch der Branch trägt den Inhalt: Zwei verschiedene Bauten dürfen
           # nicht auf demselben Branch landen (sonst überschreibt der zweite
           # Pin-PR den ersten, statt ihn zu ergänzen).
-          BRANCH="automation/${{ steps.release.outputs.tag }}"
+          BRANCH="automation/${RELEASE_TAG}"
           # Idempotenz: offener PR für genau diese Version? Dann nichts tun.
           OFFENER="$(gh pr list --state open --base main --limit 30 \
             --json number,headRefName,url \
@@ -207,7 +229,7 @@ jobs:
             echo "Dieser PR pinnt die **selbstgebaute, hash-gepinte Fassung \`${VERSION}\`** (Wheel als Release-Asset) und zieht beide Schutz-Verträge nach."
             echo ""
             echo "- **Baubasis:** \`3c2bd45f61e9922da2f19195181c4e1ae404d25a\` (alle 6 Fixes enthalten)"
-            echo "- **SHA256:** \`${{ steps.manifest.outputs.sha256 }}\`"
+            echo "- **SHA256:** \`${SHA256}\`"
             echo "- **Eichprobe:** SICHERR (SIGFPE bewiesenermaßen geschlossen)"
             echo "- **Regel A2:** \`--require-hashes\` bleibt – das Wheel ist per Hash gepinnt"
             echo ""

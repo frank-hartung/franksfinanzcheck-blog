@@ -9,7 +9,7 @@ tags: ["Gastarif wechseln"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"
 author: "Frank Hartung"
-keywords: ["Heizperiode Beginn", "Gastarife vergleichen Oktober", "Neukundenbonus Gas", "Heizkosten senken Winter", "Heizperiode Beginn 2026", "Heizperiode", "Gas-Check", "Gaspreisgarantie"]
+keywords: ["Heizperiode Beginn", "Gastarife vergleichen Oktober", "Neukundenbonus Gas", "Heizkosten senken Winter", "Heizperiode Beginn 2026", "Heizperiode", "Gas-Check"]
 pin_title: "Heizperiode Beginn 2026: Warum der Gas-Check im Oktober"
 pin_description: "*Werbung | Pünktlich zum Heizperiode Beginn im Oktober steigen die Kosten. Erfahre, wie du durch Gastarife vergleichen Oktober effektiv Heizkosten senken kannst. Mehr Spartipps auf FranksFinanzcheck! #heizperiode #beginn #gastarife"
 ai_generated: true

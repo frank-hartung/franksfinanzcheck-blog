@@ -7,7 +7,7 @@ draft: true
 tags: ["Mietwagen und Wohnmobil", "Reisekosten sparen"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
-keywords: ["Last Minute Urlaub", "Reiseangebote günstig", "Sommerurlaub Schnäppchen", "Last-Minute Urlaubsangebote sichern", "Last Minute Urlaubsangebote sichern", "Last-Minute", "Urlaubsangebote"]
+keywords: ["Last Minute Urlaub", "Reiseangebote günstig", "Sommerurlaub Schnäppchen", "Last-Minute Urlaubsangebote sichern", "Urlaubsangebote"]
 author: "Frank Hartung"
 ai_generated: true
 ki_redaktion: "claude"

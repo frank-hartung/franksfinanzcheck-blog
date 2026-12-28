@@ -22,7 +22,7 @@ cover:
     sha256: 94315040b641e5fadae46689911e21d18c2f34cbfc0c846a8aecb8b847b00d1a
     geprueft_am: 2026-12-28
 kurzantwort: "Den passenden DSL-Tarif findest du über deinen echten Bedarf, nicht über die größte Werbezahl. Für 1 bis 2 Personen reichen oft 50 bis 100 Mbit/s. Familien und Homeoffice-Haushalte fahren meist mit 100 bis 250 Mbit/s gut. Rechne immer den Effektivpreis über 24 Monate. Sonst verstecken sich dort schnell 250 € bis 400 € Mehrkosten."
-keywords: ["DSL Tarif finden", "Internet Geschwindigkeit Bedarf", "DSL vs Kabel", "Günstiger Internetanschluss", "DSL Tarifberatung", "DSL-Tarif für dein Zuhause", "DSL Tarif für dein Zuhause", "DSL-Tarif"]
+keywords: ["DSL Tarif finden", "Internet Geschwindigkeit Bedarf", "DSL vs Kabel", "Günstiger Internetanschluss", "DSL Tarifberatung", "DSL-Tarif für dein Zuhause"]
 pin_title: "Den richtigen DSL-Tarif finden: Geschwindigkeit richtig wählen"
 pin_description: "*Werbung | DSL, Kabel oder Glasfaser? Der richtige Tarif hängt von deinem Bedarf ab, nicht vom Marketing. Diese Anleitung hilft dir, Bandbreite, Preis und Laufzeit richtig zu kombinieren und nicht mehr zu zahlen als nötig. Jetzt lesen."
 pinwand: "Internet & DSL | WLAN-Tipps & Tarife"
@@ -42,7 +42,9 @@ quellen:
 faktencheck: 2026-11-20
 ---
 
-DSL-Tarif finden im Check: Eine schnelle Leitung ist nützlich, wenn mehrere Menschen gleichzeitig streamen oder Dateien übertragen. Wer überwiegend E-Mails liest, sollte einen Aufpreis für mehr Bandbreite anders bewerten.
+Einen passenden DSL Tarif finden heißt, Bandbreite, Laufzeit und Preis getrennt zu bewerten statt nur die beworbene Geschwindigkeit zu lesen.
+
+Eine schnelle Leitung ist nützlich, wenn mehrere Menschen gleichzeitig streamen oder Dateien übertragen. Wer überwiegend E-Mails liest, sollte einen Aufpreis für mehr Bandbreite anders bewerten.
 
 Dieser Ratgeber hilft dir, im Tarif-Dschungel den Durchblick zu behalten. Kein technisches Kauderwelsch. Nur das Wesentliche: Wie viel Geschwindigkeit brauchst du wirklich? Wann lohnt sich Glasfaser? Wie verhinderst du, dass versteckte Kosten deine Ersparnis auffressen?
 

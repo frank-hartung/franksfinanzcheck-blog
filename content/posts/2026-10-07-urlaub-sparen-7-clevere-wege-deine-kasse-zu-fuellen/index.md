@@ -10,7 +10,7 @@ tags: ["Frugalismus", "Geld sparen im Alltag"]
 categories: ["Ratgeber"]
 pillar: "mietwagen"
 author: "Frank Hartung"
-keywords: ["Urlaub sparen", "Reisebudget", "Urlaub planen", "Reisekosten", "Reisekasse", "Frugalismus", "Geld sparen", "minimalistisch leben"]
+keywords: ["Urlaub sparen", "Reisebudget", "Urlaub planen", "Reisekosten", "Reisekasse", "Frugalismus", "Geld sparen"]
 pin_title: "Urlaub sparen: Budget, Buchung und Kosten im Blick"
 pin_description: "*Werbung | Setze vor der Urlaubsbuchung ein Gesamtbudget. Ziehe Anreise und Unterkunft ab, damit du weißt, was für Verpflegung und Ausflüge pro Tag bleibt. Lege einen kleinen Teil des Reisebudgets für noch nicht gebuchte Kosten zurück. So wird ein günstiger Flug nicht erst nach der Landung durch den Transfer teuer."
 ai_generated: true

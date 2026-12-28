@@ -93,6 +93,16 @@ def menschliche_tickets(pfad: Path | str = SSOT) -> bool:
 
 def f4_einstellungen(pfad: Path | str = SSOT) -> dict:
     standard = {"max_befunde_pro_lauf": 30, "wiederholung_nach_tagen": 7,
+                # 27.12.2026 (Vorgang WF-AFEB-Nachlauf): Ein Befund, dessen
+                # KI-Aufruf am TRANSPORT scheiterte (HTTP 429, „keine
+                # verwertbare Antwort“), wird so viele Tage nicht erneut
+                # angerufen. Ohne diese Sperre belegte die immer gleiche
+                # Kopfzeile der Liste jeden Tag das gesamte Tagesbudget.
+                "ausfall_wiederholung_nach_tagen": 2,
+                # So viele Transport-Fehlschläge IN FOLGE gelten als Ausfall:
+                # Danach stellt der Lauf die KI-Stufe ein, statt das Budget
+                # gegen eine tote Leitung zu verbrennen.
+                "transport_ausfall_grenze": 5,
                 "max_korrekturen_je_befund": 3, "live_zuerst": True,
                 # 14.12.2026 (#1536): Holds blockieren die Publikation; ein
                 # offener Befund auf einem Cadence-Hold ist dringlicher als

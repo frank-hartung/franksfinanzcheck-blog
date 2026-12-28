@@ -39,6 +39,8 @@
 #      erreichen das Ledger auch dann, wenn der Lauf danach abbricht.
 #    · dieser Workflow – Protokoll sichern, Nachlese fahren (auch nach
 #      einem Abbruch), Ursache in Klartext melden.
+#    · `--anker-nachziehen` (27.12.2026): Die Nachlese hatte den Textanker
+#      fallen gelassen; der Nachzug holt ihn aus den Dossiers zurück.
 #
 #  WARUM DER SPITZENTAG MITGEMESSEN WIRD (#1039, 04.11.2026)
 #  ---------------------------------------------------------
@@ -58,6 +60,11 @@
 #  Manuell starten: GitHub → Actions → „Faktenfrische (Bestand)"
 # ============================================================
 name: Faktenfrische (Bestand)
+# Run-Name mit Diagnose-Marker (Befund PR #1514): Ein Lauf mit diagnose=true
+# ist reine Live-Transportdiagnose und schreibt nichts – er darf einen
+# Soll-Slot NICHT decken. Der externe Taktgeber (cloudflare/automation-takt/
+# worker.mjs) erkennt das am Marker; Formatänderungen dort mitführen.
+run-name: "Faktenfrische · diagnose=${{ inputs.diagnose || 'false' }}"
 
 on:
   schedule:
@@ -222,6 +229,13 @@ jobs:
           python3 scripts/faktenfrische_befund_ledger.py --struktur-pruefen \
             | tee -a "$GITHUB_STEP_SUMMARY"
           python3 scripts/faktenfrische_befund_ledger.py --nachlese --apply \
+            | tee -a "$GITHUB_STEP_SUMMARY"
+          # Der Textanker ist die halbe Prüfung (Entscheidung 27.12.2026):
+          # Die Nachlese trägt ihn jetzt weiter. Für alles, was VOR der
+          # Reparatur importiert wurde, holt dieser Schritt ihn aus dem
+          # Dossier zurück – nur ergänzend, idempotent, ohne einen Befund zu
+          # schließen. Was auch im Dossier keinen Anker hat, bleibt offen.
+          python3 scripts/faktenfrische_befund_ledger.py --anker-nachziehen --apply \
             | tee -a "$GITHUB_STEP_SUMMARY"
 
       # ------------------------------------------------------------
