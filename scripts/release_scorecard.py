@@ -1170,12 +1170,12 @@ def report_schreiben(ergebnis: dict, ssot: dict, abgelaufene: list[dict],
               f"**{_de_zahl(befundlage.get('aeltester_tage'), 0)} Tage** · "
               f"Frist {befundlage.get('frist_tage')} Tage · "
               f"über der Frist: **{befundlage.get('ueber_frist')}**.")
-        if befundlage.get("ohne_anker"):
-            z(f"ohne Textanker: **{_de_zahl(befundlage.get('ohne_anker'), 0)}** "
-              "(nicht abarbeitbar – kein Regelwerk kann sie schließen, sie "
-              "bekommen kein KI-Budget, kein Freispruch. Warnung "
-              "`F4b-befund-ohne-anker`; der nächste fällige Prüflauf erhebt "
-              "sie mit Stelle neu.)")
+            if befundlage.get("ohne_anker"):
+                z(f"ohne Textanker: **{_de_zahl(befundlage.get('ohne_anker'), 0)}** "
+                  "(nicht abarbeitbar – kein Regelwerk kann sie schließen, sie "
+                  "bekommen kein KI-Budget, kein Freispruch. Warnung "
+                  "`F4b-befund-ohne-anker`; der nächste fällige Prüflauf erhebt "
+                  "sie mit Stelle neu.)")
             z("")
             if autopilot:
                 z("**Ein Prüfdatum schließt keinen Fachbefund.** F1 (Alter) und F4 "
