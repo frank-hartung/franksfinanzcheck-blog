@@ -1,0 +1,90 @@
+# ============================================================
+#  N8N-ABNAHME-WACHE – täglicher Alarm für die Host-Abnahme
+#  ------------------------------------------------------------
+#  WARUM DIESER LAUF EXISTIERT (28.12.2026)
+#  Die Host-Abnahme eines n8n-Pins ist ein externer Betriebszustand: Sie
+#  wird auf dem n8n-Rechner ausgeführt (`tools/n8n/abschalten.sh
+#  --abnahme`) und als JSON-Evidenz ohne Secrets nach
+#  `data/n8n_abnahmen/` committet. Die Schutz-Wache (Sicherheits-Wache)
+#  prüft die Integrität dieser Evidenz hart (gültig, vollständig,
+#  konsistent, bestanden) – ihr bloßes Fehlen oder Veralten ist dort nur
+#  eine Warnung. Wäre es dort ein harter Befund, wäre die Quell-CI
+#  dauerhaft rot, bis ein Operator auf dem Host war: Dauer-Rot lehrt
+#  Rot zu übergehen (Alarmermüdung) und entwertet die übrigen Checks.
+#
+#  Dieser Lauf ist der eigene Kanal für die Existenz-Pflicht: täglich
+#  und auf Zuruf prüft er die Evidenz zum aktuell gepinnten Stand.
+#  Rot heißt: keine, veraltete oder durchgefallene Abnahme – und geht
+#  über alert-on-failure (Wacht-Liste) als Issue an den Operator.
+#  Grün gibt es nur mit gültiger Bestanden-Evidenz zum Pin: Die
+#  Existenz der Datei genügt nicht, ihr Inhalt wird gemessen.
+#
+#  BETRIEB:
+#    Ablauf: docs: tools/n8n/UPGRADE.md Schritt 6/7
+#    Lokal:  python3 scripts/n8n_schutz_wache.py --abnahme
+#    Heilung: auf dem Host `bash tools/n8n/abschalten.sh --abnahme`
+#             ausführen und die erzeugte JSON committen.
+#    Schedule: täglich 06:17 UTC; manuell jederzeit über
+#             Actions → n8n-Abnahme-Wache → Run workflow.
+#    Trigger-Wache (W1): Codeänderungen an Prüfer, Skript, Compose oder
+#    Evidenz lösen einen Push-Lauf auf main aus – sonst urteilte die
+#    Wache über Code, der nie lief.
+# ============================================================
+name: n8n-Abnahme-Wache
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: ["main"]
+    paths:
+      - "scripts/n8n_schutz_wache.py"
+      - "scripts/tests/test_n8n_schutz_wache.py"
+      - "tools/n8n/docker-compose.yml"
+      - "tools/n8n/abschalten.sh"
+      - "tools/n8n/UPGRADE.md"
+      - "data/n8n_abnahmen/*.json"
+      - ".github/workflows/n8n-abnahme-wache.yml"
+
+permissions:
+  contents: read
+
+# Wie bei der Backup-Frischwache: Der planmäßige Tageslauf und ein
+# manueller Lauf sind Entscheidungen und werden nie abgebrochen; nur
+# der Push-Probelauf darf von einem neueren verdrängt werden.
+concurrency:
+  group: n8n-abnahme-wache-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'push' }}
+
+jobs:
+  abnahme:
+    name: Abnahme-Evidenz prüfen
+    # Nur main ist Produktionsbeweis (wie bei den übrigen Tageswachen).
+    if: ${{ github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Python bereitstellen
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      # Selbsttest zuerst: Eine defekte Wache darf kein Urteil fällen
+      # (fail-closed, wie bei allen Wachen dieses Repos).
+      - name: Eigenprüfung (Sabotage- und Gegenproben)
+        run: |
+          set -euo pipefail
+          python3 scripts/n8n_schutz_wache.py --selftest
+
+      - name: Host-Abnahme-Evidenz prüfen
+        run: |
+          set -euo pipefail
+          python3 scripts/n8n_schutz_wache.py --abnahme
