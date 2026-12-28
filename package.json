@@ -205,7 +205,7 @@
     "blogautomatik:audit": "python3 scripts/blogautomatik_orchestrator.py --audit",
     "blogautomatik:pipeline": "python3 scripts/blogautomatik_orchestrator.py --pipeline voice-to-publish",
     "blogautomatik:selftest": "python3 scripts/blogautomatik_orchestrator.py --selftest",
-    "test:blogautomatik": "python3 -m unittest scripts.tests.test_whisper_engine scripts.tests.test_n8n_bridge scripts.tests.test_blogautomatik_orchestrator",
+    "test:blogautomatik": "python3 -m unittest scripts.tests.test_whisper_engine scripts.tests.test_n8n_bridge scripts.tests.test_blogautomatik_orchestrator scripts.tests.test_n8n_schutz_wache",
     "werkbank": "python3 scripts/werkbank_gate.py",
     "werkbank:status": "python3 scripts/antwortwerk.py --status",
     "werkbank:json": "python3 scripts/werkbank_gate.py --json --no-cockpit",

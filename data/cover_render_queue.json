@@ -1,10 +1,7 @@
 {
-  "hinweis": "Cover, deren Bild der gepinnte Renderer nicht mehr reproduziert. Wird von scripts/cover_neu_rendern.py gepflegt – nicht von Hand bearbeiten.",
-  "offen": [
-    "2026-12-26-waeschetrockner-kosten-im-vergleich",
-    "2026-12-26-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
-    "2026-12-26-wlan-repeater-vs-powerline",
-    "2026-12-26-wlan-verbessern-verstaerker-oder-mesh-was-passt"
-  ],
-  "erledigt": []
+  "hinweis": "Cover, deren Bild der gepinnte Renderer nicht mehr reproduziert. Wird von scripts/cover_neu_rendern.py gepflegt – nicht von Hand bearbeiten. Am 28.12.2026 geleert: Der Renderwechsel ist abgearbeitet, die vier verbliebenen Fälle stehen als befristete Ausnahmen in data/cover_render_ausnahmen.yaml.",
+  "offen": [],
+  "erledigt": [
+    "Renderwechsel 13.0.0 -> Patchwerk 13.0.1: 180 Cover in Portionen neu gerendert (27.-28.12.2026)"
+  ]
 }

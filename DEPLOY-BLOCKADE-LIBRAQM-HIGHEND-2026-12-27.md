@@ -150,8 +150,14 @@ in jedem Job überhaupt lädt.
 
 ## 7. Was offen bleibt
 
+> **Stand 28.12.2026:** Punkt 1 ist erledigt (Weg B ist gebaut, `libraqm0` aus
+> allen Workflows entfernt, §9) – der Deploy ist grün (§12). Offen sind 2 und
+> 3; beide sind Härtung bzw. Entwicklerkomfort, keine Blockade der
+> Auslieferung.
+
 1. **Weg B umsetzen** (Auftrag #1753): Wheel mit gebündelten Bibliotheken
-   bauen, Release, Hash, dann `libraqm0` zurückbauen.
+   bauen, Release, Hash, dann `libraqm0` zurückbauen. ✅ erledigt (§9), offen
+   bleibt nur `auditwheel repair` als Artefakt-Verfeinerung.
 2. **#1749**: Härtung zurückbauen, sobald der Pin den Fix trägt
    (`haertung_aktiv: false`, `installiere()` aus den Produktivmodulen).
 3. **Plattformbindung des Pins** (macOS/Windows lokal): eigener Vorgang – ein
@@ -267,3 +273,148 @@ einer eigenen Wache belegt (`pillow_lauffaehigkeit.py`, im Vertrag verankert),
 Abhängigkeit an den zwei roten Stellen deklariert, Artefakt-Reparatur als
 Auftrag angelegt. Die Auslieferung ist damit nicht mehr blind – sie ist grün,
 sobald der Lauf mit dieser Deklaration durch ist.
+
+## 11. Eine Ausnahme, die nur die Wache abschaltet, löscht den Fall
+
+**Der Befund (28.12.2026, im Commit nachweisbar).** Am 27.12. waren vier Cover
+als befristete Ausnahme eingetragen (`data/cover_render_ausnahmen.yaml`,
+Commit `e1240aa`): Wäschetrockner, Wasserkosten, WLAN-Repeater, WLAN-Mesh. Um
+09:12 des 28.12. lief die letzte Portion der Renderkette
+(Lauf `52263669051`) — die Warteschlange nannte genau diese vier. Sie wurden
+**neu gerendert** (Commit `f98674f`, Bilddatei, `cover.ki_pruefung.sha256` und
+`data/covers_manifest.json` gemeinsam). Die Wache war danach grün, der Beleg
+passte zum Bild: alles sah nach Erfolg aus. Es war keiner — das Bild war nicht
+mehr das, das die Ausnahme beschreiben sollte.
+
+**Zwei Ursachen, beide gemessen.**
+
+1. **Die Begründung der Ausnahme war falsch gelesen.** `ai_generated: true`
+   steht in diesen vier Beiträgen auf **Seiten**-Ebene (Content-Engine), nicht
+   unter `cover:`. `ki_cover_provenienz.protected_paths()` liefert für den
+   gesamten Bestand **null** Einträge — es gab also gar kein deklariertes
+   KI-Cover, das `generate_covers` verweigert hätte. Die Bilder tragen
+   `cover.ki_pruefung.verfahren: "generate_covers.py (Pillow, deterministisch)"`,
+   sind also Renderer-Ergebnisse aus dem alten Pin 13.0.0. Ein „KI-Original"
+   war dort nie.
+2. **Der Schutz lag an der falschen Stelle.** `generate_covers.py` prüft
+   `protected_paths()` — `cover_neu_rendern.py` glaubte der Warteschlange.
+   Stand ein Slug in `data/cover_render_queue.json` (oder in `--nur`), wurde
+   er gerendert, ohne den Schutz zu fragen. Die Ausnahme stilllegte damit nur
+   die **Prüfung**, nicht die **Schreibstelle**. Dieselbe Fehlerklasse wie in
+   §10: ein Versprechen, das niemand an der Stelle durchsetzt, an der
+   geschrieben wird.
+
+**Die Entscheidung (dauerhaft).**
+
+* Die vier Cover bleiben in dem Zustand, den der Lauf erzeugt hat: neu
+  gerendert mit dem gepinnten Renderer 13.0.1, Bild/Beleg/Manifest
+  deckungsgleich, Wache grün. Das ist derselbe Vorgang wie bei den übrigen
+  180 Covern des Renderwechsels — nur eben ohne Ausnahme.
+* Die vier Ausnahmen werden **gestrichen**. `data/cover_render_ausnahmen.yaml`
+  bleibt als Mechanismus bestehen (leer), mit dem Befund im Kopf der Datei,
+  damit die falsche Lesart nicht zurückkommt.
+* Der Schutz wird dort durchgesetzt, wo geschrieben wird:
+  `cover_neu_rendern.py` bildet **vor** jeder Messung die Vereinigungsmenge
+  aus `protected_paths()` und `render_ausnahmen()`. Geschützte Cover werden
+  nicht gerendert, sondern gemeldet (`::warning`), aus der Warteschlange
+  genommen und — falls jemand sie ausdrücklich mit `--nur` anfordert —
+  **abgelehnt** (Exit 2, keine Teilerfolge). Sind die Listen nicht lesbar,
+  wird gar nicht gerendert (fail-closed).
+
+**Der Wächter, der gefehlt hat.** `scripts/tests/test_cover_render_ausnahmen.py`
+existierte, verlangte `geprueft_am` von jedem Eintrag — und lief **in keiner
+Kette**. Die vier Einträge aus `#1789` hatten kein `geprueft_am`; der Test war
+seit dem Merge rot, ohne dass es jemand sah. Ein Test ohne Aufrufer ist kein
+Gate. Er steht jetzt mit dem neuen
+`scripts/tests/test_cover_neu_rendern_schutz.py` (fünf Fälle: deklariertes
+KI-Cover, aktive Ausnahme, Kopplung Ausnahme↔Sperre, Ablehnung von `--nur`,
+Bereinigung der Warteschlange) im Deploy-Schritt „KI-Transparenz" — dort, wo
+die übrigen Herkunftsprüfungen laufen.
+
+**Belege.** `python3 -m unittest scripts.tests.test_cover_neu_rendern_schutz
+scripts.tests.test_cover_render_ausnahmen` → 9 Tests grün; Messlauf
+`52264648598` (Schritt „Bestand messen", `pruefen=true`) grün, d. h. der
+Bestand ist mit dem gepinnten Renderer reproduzierbar; Skript-Syntax 813
+Dateien grün, Workflow-Vertrag V1–V7 grün, Integritätskern unverändert.
+
+**Offen (bewusst).** Die vier Beiträge bleiben `draft: true` / `reserve: true`;
+das ist eine redaktionelle Entscheidung, keine Cover-Frage. Wird einer davon
+veröffentlicht, ist sein Cover ein normaler, belegter Render — es braucht
+keine Ausnahme mehr.
+
+## 12. Abnahme: der Deploy ist grün (28.12.2026, 10:45 UTC)
+
+**Der Lauf.** `52265970203` auf `f7307b7` („fix(covers): Ausnahme sperrt auch
+den Renderer"), gestartet 09:26, fertig 10:45 – **success**. Alle vier Jobs
+grün: `deploy`, `An GitHub Pages ausliefern (Environment github-pages)`,
+`Auslieferungs-Siegel (Beweis nach der Veröffentlichung)`,
+`Bot-Watchdog nach grünem Deploy sofort schließen`.
+
+**Die Stufen, an denen es vorher stand** – jeweils mit Konklusion aus dem
+Lauf, nicht aus der Erinnerung:
+
+| Schritt | Name | Konklusion |
+| --- | --- | --- |
+| 36 | Cover-Herkunft – Selbsttest (Wache muss lauffähig sein) | success |
+| 37 | Cover-Herkunft – Belege nachziehen (selbstheilend) | success |
+| 38 | Cover-Herkunft – Reproduktionswache (fail-closed) | **success** (seit 26.12. der Haltepunkt) |
+| 78 | KI-Transparenz – Text, Bild und Provenienz testen | success (mit den zwei neuen Cover-Testmodulen) |
+| 98 | Deploy auf gh-pages | success |
+| 99–101 | Pages konfigurieren / Artefakt hochladen / Ausliefern | success |
+
+Dazu der Messlauf `52265978013` (`cover-neu-rendern.yml` mit `pruefen=true`)
+auf demselben Commit: **success** – der Bestand ist mit dem gepinnten Renderer
+reproduzierbar, ohne Ausnahme.
+
+**Was damit geschlossen ist.** Die Kette ist nicht mehr blind: Werkzeugklasse
+benannt und behoben (§5, §9), Pin nicht mehr entwertbar (§10), Belegkette
+Bild↔Frontmatter↔Manifest durchgesetzt und die Ausnahme an der Schreibstelle
+verankert (§11). Die Live-Site wurde erstmals seit dem 26.12. wieder
+aktualisiert – nicht als mutiger Upload, sondern als Ergebnis eines Laufs, der
+alle Gates selbst bestanden hat.
+
+**Was damit nicht gesagt ist.** Grün heißt „diese Kette ist geschlossen", nicht
+„alles ist gut". Offen und benannt: die Härtung aus #1749 (Rückbau erst, wenn
+der Pin den Fix trägt), die Plattformbindung des Pins für lokale Entwicklung
+(macOS/Windows) und `auditwheel repair` als Artefakt-Verfeinerung in #1753.
+Keine davon hält die Auslieferung an – und keine wird stillschweigend
+mitgezogen.
+
+## 13. Ein roter Selbsttest, der seinen Fall nicht nennt, ist eine Meldung ohne Adresse
+
+**Der Befund (28.12.2026).** Der Job „Pillow-Härtung" in
+`sicherheits-wache.yml` war auf `main` rot – mit **Exit 2** und der einzigen
+Annotation „Process completed with exit code 2." Welcher der 34 Fälle des
+Selbsttests rot war, stand nur im flüchtigen Log. Damit war nicht
+unterscheidbar, ob der Pin den Fix trägt (Rückbau fällig, #1749), ob die
+Härtung nicht mehr hält (Alarm) oder ob die Messung selbst gestört ist. Der
+Verdacht aus #1749 („P6-RUECKBAU ist rot") war damit eine Vermutung, keine
+Messung.
+
+**Die Heilung.** `pillow_wache.py --selftest` und `pillow_haertung.py
+--selftest` geben jeden roten Fall zusätzlich als `::error::`-Annotation aus
+(Name + Detail). Dieselbe Regel wie in `ci_tests.py` („Exit 1 ohne Namen darf
+nicht mehr vorkommen"), nur für die beiden Pillow-Werkzeuge.
+
+**Was die Annotation sofort belegt.** Lauf `52279288529` auf `6981692`
+(gepinntes Wheel 13.0.1, Zielrunner `ubuntu-24.04`, Python 3.12):
+
+```
+Pillow-Wache (Selbsttest)
+G6 der echte Bestand ist grün: P6-RUECKBAU data/pillow_schutz_vertrag.json:0 –
+Rückbau überfällig: Pin 13.0.1 trägt den Fix ab 13.0.1, die Härtung ist damit
+überflüssig – `haertung_aktiv: false` setzen und `installiere()` aus allen
+Modulen entfernen
+```
+
+Damit ist die erste Vorbedingung aus #1749 **gemessen statt vermutet**: Die
+Eichprobe läuft auf dem pinnenden Runner **ohne** Härtung sauber, der Pin
+trägt den Upstream-Fix. Lokal ist das Gegenteil der Fall (Pillow 13.0.0, P4
+stirbt mit SIG8) – und genau das ist der Beleg, dass die Wache die Umgebung
+misst und nicht die Vertragsbehauptung wiederholt.
+
+**Der nächste Schritt ist damit kein Entschluss mehr, sondern eine Liste:**
+`haertung_aktiv: false` setzen, `installiere()` aus den Modulen entfernen
+(`pillow_haertung.py` bleibt als P4-Messwerkzeug), `pillow_wache.py
+--selftest` und der Job „Pillow-Härtung" müssen danach grün sein. Kein
+Dismissal, keine stille Hash-Änderung.

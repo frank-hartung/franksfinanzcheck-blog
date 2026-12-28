@@ -1413,8 +1413,13 @@ jobs:
           # ffmpeg fehlt), und ein Vertragsbruch im Tonkanal ist ein
           # Inhaltsbefund am Kennzeichnungsvertrag – nicht ein Werkzeug,
           # das gerade nicht messen kann.
+          # `test_cover_render_ausnahmen` und `test_cover_neu_rendern_schutz`
+          # (28.12.2026): Die Ausnahmenliste war zwei Tage unbewacht – der
+          # Test existierte, lief aber in keiner Kette, und der Fehler, den er
+          # meldet (`geprueft_am` fehlt), stand deshalb unbemerkt im Repo.
+          # Ein Test ohne Aufrufer ist kein Gate; er gehört hierher.
           python3 scripts/ci_tests.py --titel "KI-Transparenz" -- \
-            python3 -m unittest scripts.tests.test_ki_transparenz_render scripts.tests.test_ki_disclosure scripts.tests.test_ki_cover_provenienz scripts.tests.test_ki_cover_generator_schutz scripts.tests.test_ki_cover_render_audit scripts.tests.test_ki_provenienz_render scripts.tests.test_ki_bild_markierung scripts.tests.test_ki_audio_markierung scripts.tests.test_ki_provenienz_gate scripts.tests.test_ki_provenienz_auslieferung scripts.tests.test_pinterest_ki_provenienz scripts.tests.test_ki_frist_freigabe -v
+            python3 -m unittest scripts.tests.test_ki_transparenz_render scripts.tests.test_ki_disclosure scripts.tests.test_ki_cover_provenienz scripts.tests.test_ki_cover_generator_schutz scripts.tests.test_ki_cover_render_audit scripts.tests.test_ki_provenienz_render scripts.tests.test_ki_bild_markierung scripts.tests.test_ki_audio_markierung scripts.tests.test_ki_provenienz_gate scripts.tests.test_ki_provenienz_auslieferung scripts.tests.test_pinterest_ki_provenienz scripts.tests.test_ki_frist_freigabe scripts.tests.test_cover_render_ausnahmen scripts.tests.test_cover_neu_rendern_schutz -v
 
       # NACH ALLEN Content-Heilungen und dem letzten Rebuild: prüft genau
       # das auszuliefernde HTML, auch /posts/page/2/, Links und Live-Zähler.
