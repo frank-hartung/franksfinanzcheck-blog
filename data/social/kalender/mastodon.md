@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 27.12.2026 23:57 (Europe/Berlin)  
+> Automatisch aktualisiert: 28.12.2026 15:32 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -12,11 +12,6 @@
 
 ## Kommende Beiträge
 
-### Mo, 28. Dezember 2026
-- **07:30** ⏳ WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich? — _zitat_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich/
-- **07:30** ⏳ Last Minute Urlaub: So findest du echte Reiseschnäppchen — _nutzen_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp/
 ### Mi, 30. Dezember 2026
 - **07:30** ⏳ Gasabschlag berechnen: So prüfst du den monatlichen Betrag — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/
@@ -42,9 +37,16 @@
   https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/
 - **11:30** ⏳ Sieben Gewohnheiten: Für den Umgang mit deinem Geld — _vergleich_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit/
+### Mo, 11. Januar 2027
+- **07:30** ⏳ Campingurlaub planen: Budget für Platz und Fahrt — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust/
+- **11:30** ⏳ Treue-Falle beim DSL-Vertrag: Wann sich der Wechsel rechnet — _nutzen_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/
 
 ## Zuletzt veröffentlicht
 
+- ✅ 28.12.2026 15:32 · Last Minute Urlaub: So findest du echte Reiseschnäppchen → https://mastodon.social/@FranksFinanzcheck/117864421589083848
+- ✅ 28.12.2026 11:18 · WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich? → https://mastodon.social/@FranksFinanzcheck/117863424000071674
 - ✅ 25.12.2026 20:21 · Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife → https://mastodon.social/@FranksFinanzcheck/117848573407976919
 - ✅ 25.12.2026 13:22 · Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung → https://mastodon.social/@FranksFinanzcheck/117846924284039901
 - ✅ 23.12.2026 20:38 · 5 einfache Frugalismus-Tricks für den Alltag: Geld sparen → https://mastodon.social/@FranksFinanzcheck/117837312550475833
@@ -53,8 +55,6 @@
 - ✅ 20.12.2026 20:59 · Heizkosten senken: Raumtemperatur, Lüften, Heizkörper → https://mastodon.social/@FranksFinanzcheck/117820410949295649
 - ✅ 18.12.2026 19:11 · DSL-Tarif für dein Zuhause: Das passende Angebot finden → https://mastodon.social/@FranksFinanzcheck/117808660876487411
 - ✅ 18.12.2026 12:27 · Finanzielle Freiheit: Wie du eine Sparroutine aufbaust → https://mastodon.social/@FranksFinanzcheck/117807071497329306
-- ✅ 17.12.2026 00:27 · Sparen im Herbst: Spartipps für die goldene Jahreszeit → https://mastodon.social/@FranksFinanzcheck/117798578686285797
-- ✅ 16.12.2026 17:05 · DNS-Hack testen: Antwortzeit statt gefühltem Tempo → https://mastodon.social/@FranksFinanzcheck/117796840912218405
 
 ## Zurückgestellt (Autopilot hat blockiert)
 
