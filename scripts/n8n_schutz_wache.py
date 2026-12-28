@@ -23,8 +23,12 @@ eigenen Rechner** wirken und deshalb leicht wieder aufgehen:
    Compose-Tag entsprechen muss, und `abschalten.sh` liest die Version zur
    Laufzeit aus der Compose-Datei (`IMAGE_VERSION`), statt sie zu duplizieren.
    Dazu: Die Host-Abnahme ist ein ausführbarer Check (`abschalten.sh
-   --abnahme`, Exit 0/1), und historische Doku (Konsolidierung vom
-   26.10.2026) darf einen Altstand nur als abgelöst kennzeichnen.
+   --abnahme`, Exit 0/1), der eine JSON-Evidenz ohne Secrets nach
+   `data/n8n_abnahmen/` schreibt – die Wache verlangt je gepinntem Stand
+   eine gültige Bestanden-Evidenz und meldet fehlende/veraltete als Befund,
+   statt sich mit einer Behauptung im Runbook zu begnügen. Historische Doku
+   (Konsolidierung vom 26.10.2026) darf einen Altstand nur als abgelöst
+   kennzeichnen.
 
 Zusätzlich liegen die Workflows **zweimal** im Repo (`n8n/workflows/` und
 `tools/n8n/workflows/`) – eine Änderung an nur einer Kopie wäre wirkungslos,
@@ -291,6 +295,119 @@ def historie_pruefen(text: str) -> tuple[list[str], list[str]]:
     return fehler, ok
 
 
+# --------------------------------------------------------------------------- #
+#  Host-Abnahme-Evidenz (28.12.2026): Ohne Evidenz keine Abnahme
+#
+#  `abschalten.sh --abnahme` läuft auf dem Host und schreibt eine JSON-Datei
+#  ohne Secrets nach data/n8n_abnahmen/. Diese Wache verlangt je gepinntem
+#  Stand die neueste Evidenz mit ergebnis="bestanden". Fehlt sie, gilt sie
+#  einem alten Pin oder widerspricht sich selbst (bestanden trotz
+#  Fehler-Check), ist das ein Befund – eine Aussage im Runbook ersetzt
+#  keine Messung. Warnwerte (aktive Workflows, unbekannter
+#  Whisper-Status, nicht konfigurierte Webhook-Probe) stehen in der Evidenz
+#  und machen sie nicht ungültig; sie bleiben für den Leser sichtbar.
+# --------------------------------------------------------------------------- #
+ABNAHME_ORDNER = WURZEL / "data" / "n8n_abnahmen"
+ABNAHME_DATEI_NAME = "ABNAHME-VORLAGE.json"
+ABNAHME_CHECKS_PFLICHT = (
+    "image_entspricht_pin",
+    "keine_workflows_aktiv",
+    "whisper_health",
+    "ports_nicht_oeffentlich",
+    "webhook_probe_ohne_secret",
+    "webhook_probe_mit_secret",
+)
+ABNAHME_CHECKS_HART = ("image_entspricht_pin", "ports_nicht_oeffentlich")
+
+
+def abnahme_werte_pruefen(
+    evidenzen: list[dict], pin: str
+) -> tuple[list[str], list[str]]:
+    """Reine Wertprüfung der Evidenzen gegen den Pin (ohne Dateizugriff)."""
+    fehler: list[str] = []
+    ok: list[str] = []
+    if not evidenzen:
+        fehler.append(
+            f"Keine Host-Abnahme-Evidenz für Pin `{pin}` in `data/n8n_abnahmen/` – "
+            "auf dem Host ausführen: `bash tools/n8n/abschalten.sh --abnahme` "
+            "(schreibt die JSON-Evidenz ohne Secrets), Datei committen. "
+            "Ohne Evidenz gilt die Abnahme als nicht erfolgt."
+        )
+        return fehler, ok
+    aktuell = sorted(evidenzen, key=lambda e: str(e.get("erstellt_am", "")))[-1]
+    datei = str(aktuell.get("_datei", "data/n8n_abnahmen/"))
+    if aktuell.get("typ") != "n8n-host-abnahme" or aktuell.get("schema") != 1:
+        fehler.append(
+            f"`{datei}` ist keine gültige Abnahme-Evidenz (typ/schema) – "
+            "mit `bash tools/n8n/abschalten.sh --abnahme` neu erzeugen."
+        )
+        return fehler, ok
+    if not aktuell.get("erstellt_am"):
+        fehler.append(f"`{datei}` fehlt `erstellt_am` – Evidenz ist nicht zuordenbar.")
+        return fehler, ok
+    if aktuell.get("image_gepinnt") != f"n8nio/n8n:{pin}":
+        fehler.append(
+            f"Abnahme-Evidenz `{datei}` gilt für `{aktuell.get('image_gepinnt')}`, "
+            f"`docker-compose.yml` pinnt aber `n8nio/n8n:{pin}` – Evidenz veraltet, "
+            "neue Abnahme auf dem Host nötig."
+        )
+        return fehler, ok
+    checks = aktuell.get("checks")
+    if not isinstance(checks, dict):
+        fehler.append(f"`{datei}` enthält keine `checks` – Evidenz unvollständig.")
+        return fehler, ok
+    fehlend = [k for k in ABNAHME_CHECKS_PFLICHT if k not in checks]
+    if fehlend:
+        fehler.append(
+            f"`{datei}` ist unvollständig: Checks fehlen ({', '.join(fehlend)})."
+        )
+        return fehler, ok
+    fehlerchecks = [k for k, v in checks.items() if str(v).startswith("fehler")]
+    harte = [k for k in ABNAHME_CHECKS_HART if checks.get(k) != "bestanden"]
+    if aktuell.get("ergebnis") != "bestanden" or fehlerchecks or harte:
+        fehler.append(
+            f"Neueste Abnahme-Evidenz `{datei}` (erstellt_am={aktuell.get('erstellt_am')}) "
+            f"ist nicht bestanden (ergebnis={aktuell.get('ergebnis')!r}"
+            + (f", Fehler-Checks: {', '.join(fehlerchecks)}" if fehlerchecks else "")
+            + (f", harte Checks nicht bestanden: {', '.join(harte)}" if harte else "")
+            + ") – Befunde beheben und `bash tools/n8n/abschalten.sh --abnahme` erneut ausführen."
+        )
+        return fehler, ok
+    ok.append(
+        f"Host-Abnahme: Evidenz `{datei}` vom {aktuell.get('erstellt_am')} "
+        f"für Pin `{pin}` bestanden."
+    )
+    return fehler, ok
+
+
+def abnahme_pruefen(pin: str) -> tuple[list[str], list[str]]:
+    """Dateischicht: Evidenz-JSONs laden (Vorlage ausgenommen) und werten."""
+    fehler: list[str] = []
+    evidenzen: list[dict] = []
+    if ABNAHME_ORDNER.is_dir():
+        for pfad in sorted(ABNAHME_ORDNER.glob("*.json")):
+            if pfad.name == ABNAHME_DATEI_NAME:
+                continue
+            rel = pfad.relative_to(WURZEL).as_posix()
+            try:
+                daten = json.loads(pfad.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError) as exc:
+                fehler.append(
+                    f"`{rel}` ist keine lesbare JSON-Evidenz ({exc.__class__.__name__}) – "
+                    "neu erzeugen: `bash tools/n8n/abschalten.sh --abnahme`."
+                )
+                continue
+            if not isinstance(daten, dict):
+                fehler.append(f"`{rel}` ist kein JSON-Objekt – keine Abnahme-Evidenz.")
+                continue
+            if daten.get("vorlage") is True:
+                continue
+            daten["_datei"] = rel
+            evidenzen.append(daten)
+    drift_fehler, ok = abnahme_werte_pruefen(evidenzen, pin)
+    return fehler + drift_fehler, ok
+
+
 def upgrade_doku_pruefen() -> tuple[list[str], list[str]]:
     fehler: list[str] = []
     texte: dict[str, str] = {}
@@ -323,8 +440,17 @@ def bestand_pruefen() -> tuple[int, list[str], list[str], list[str]]:
     f2, ok2 = whisper_pruefen()
     f3, ok3 = bridge_pruefen()
     f4, ok4 = upgrade_doku_pruefen()
-    code = 1 if (f1 or f2 or f3 or f4) else 0
-    return code, f1 + f2 + f3 + f4, w1, ok1 + ok2 + ok3 + ok4
+    # Abnahme-Gate gegen den Pin aus der Compose-Datei. Fehlt der Pin ganz,
+    # meldet versions_drift_pruefen das bereits – hier kein Doppelbefund.
+    f5: list[str] = []
+    ok5: list[str] = []
+    compose_pfad = WURZEL / "tools" / "n8n" / "docker-compose.yml"
+    if compose_pfad.exists():
+        pin_treffer = RE_N8N_IMAGE_TAG.search(compose_pfad.read_text(encoding="utf-8"))
+        if pin_treffer:
+            f5, ok5 = abnahme_pruefen(pin_treffer.group(1))
+    code = 1 if (f1 or f2 or f3 or f4 or f5) else 0
+    return code, f1 + f2 + f3 + f4 + f5, w1, ok1 + ok2 + ok3 + ok4 + ok5
 
 
 def selftest() -> int:
@@ -427,8 +553,66 @@ def selftest() -> int:
         "Unmarkierte historische Version wurde nicht erkannt"
     gegenproben += 1
 
+    # Gegenprobe 10: Abnahme-Gate – fehlend, gültig, veraltet, durchgefallen,
+    # inkonsistent (bestanden trotz Fehler-Check) und unvollständig.
+    pin_real = marker.group(2)
+    basis_evidenz = {
+        "typ": "n8n-host-abnahme", "schema": 1,
+        "erstellt_am": "2026-12-28T10:00:00Z",
+        "image_gepinnt": f"n8nio/n8n:{pin_real}",
+        "checks": {
+            "image_entspricht_pin": "bestanden",
+            "keine_workflows_aktiv": "bestanden",
+            "whisper_health": "bestanden",
+            "ports_nicht_oeffentlich": "bestanden",
+            "webhook_probe_ohne_secret": "nicht_konfiguriert",
+            "webhook_probe_mit_secret": "nicht_konfiguriert",
+        },
+        "ergebnis": "bestanden",
+    }
+    gate_fehler, _ = abnahme_werte_pruefen([], pin_real)
+    assert gate_fehler and any("Keine Host-Abnahme-Evidenz" in f for f in gate_fehler), \
+        "Fehlende Abnahme-Evidenz wurde nicht erkannt"
+    gegenproben += 1
+    gate_fehler, _ = abnahme_werte_pruefen([basis_evidenz], pin_real)
+    assert not gate_fehler, f"Gültige Abnahme-Evidenz wurde beanstandet: {gate_fehler}"
+    gegenproben += 1
+    gate_fehler, _ = abnahme_werte_pruefen(
+        [{**basis_evidenz, "image_gepinnt": "n8nio/n8n:0.0.0"}], pin_real)
+    assert gate_fehler and any("veraltet" in f for f in gate_fehler), \
+        "Veraltete Abnahme-Evidenz (falscher Pin) wurde nicht erkannt"
+    gegenproben += 1
+    gate_fehler, _ = abnahme_werte_pruefen(
+        [{**basis_evidenz, "ergebnis": "nicht_bestanden",
+          "checks": {**basis_evidenz["checks"],
+                     "image_entspricht_pin": "fehler:bild_abweichung"}}], pin_real)
+    assert gate_fehler and any("nicht bestanden" in f for f in gate_fehler), \
+        "Durchgefallene Abnahme-Evidenz wurde nicht erkannt"
+    gegenproben += 1
+    gate_fehler, _ = abnahme_werte_pruefen(
+        [{**basis_evidenz,
+          "checks": {**basis_evidenz["checks"], "whisper_health": "fehler:unhealthy"}}],
+        pin_real)
+    assert gate_fehler and any("nicht bestanden" in f for f in gate_fehler), \
+        "Inkonsistente Abnahme-Evidenz (bestanden trotz Fehler-Check) wurde nicht erkannt"
+    gegenproben += 1
+    unvollstaendig = {**basis_evidenz,
+                      "checks": {k: v for k, v in basis_evidenz["checks"].items()
+                                 if k != "whisper_health"}}
+    gate_fehler, _ = abnahme_werte_pruefen([unvollstaendig], pin_real)
+    assert gate_fehler and any("unvollständig" in f for f in gate_fehler), \
+        "Unvollständige Abnahme-Evidenz wurde nicht erkannt"
+    gegenproben += 1
+
     code, fehler, _, ok = bestand_pruefen()
-    assert code == 0, "Der echte Stand ist nicht sauber:\n" + "\n".join(fehler)
+    # Der Selbsttest darf am echten Stand genau einen offenen Punkt kennen:
+    # die noch ausstehende Host-Abnahme-Evidenz (Operator-Lauf auf dem Host).
+    # Alles andere muss sauber sein – sonst ist die Wache selbst defekt.
+    rest = [f for f in fehler if "Keine Host-Abnahme-Evidenz" not in f]
+    assert not rest, "Der echte Stand ist nicht sauber:\n" + "\n".join(rest)
+    if len(rest) != len(fehler):
+        print("Hinweis: Echter Stand ist bis auf die ausstehende Host-Abnahme-Evidenz "
+              "sauber (Host: bash tools/n8n/abschalten.sh --abnahme, Evidenz committen).")
     print(f"✅ SELBSTTEST OK — {faelle + gegenproben} Fälle grün ({faelle} Webhook-Knoten mit "
           f"headerAuth, Whisper fail-closed, Bridge-Regeln, {gegenproben} Sabotage-Gegenproben "
           f"inkl. Versions-Drift). Echter Stand: {len(ok)} Schutzpunkte aktiv.")
@@ -465,7 +649,7 @@ def main(argv: list[str] | None = None) -> int:
         return code
     print("\n✅ Webhooks nur mit Header-Auth, Whisper fail-closed, Bridge mit "
           "Secret/Inhaltstyp/Herkunft, Kopien deckungsgleich, Upgrade-Doku "
-          "versionssynchron mit dem Compose-Tag.")
+          "versionssynchron mit dem Compose-Tag, Host-Abnahme durch Evidenz belegt.")
     return 0
 
 

@@ -19,6 +19,8 @@ Doku still veralten. Die Wache prüft jetzt:
    eine Checkliste im Runbook.
 5. Historische Doku (Konsolidierung 26.10.2026) kennzeichnet ihren
    n8n-Altstand als abgelöst und verweist auf `UPGRADE.md`.
+6. Ohne gültige Host-Abnahme-Evidenz (`data/n8n_abnahmen/`) zum
+   gepinnten Stand gilt die Abnahme als nicht erfolgt (Befund).
 
 Diese Tests halten fest: Der echte Bestand ist synchron, jede Sabotage
 feuert genau die zuständige Regel, und die Wache läuft in der
@@ -27,6 +29,7 @@ Sicherheits-Wache (CI), sonst wäre sie eine Aussage ohne Wächter.
 
 from __future__ import annotations
 
+import json
 import unittest
 from pathlib import Path
 
@@ -156,10 +159,101 @@ class HistorieTest(unittest.TestCase):
         self.assertEqual(fehler, [])
 
 
+def _gueltige_evidenz(pin: str) -> dict:
+    return {
+        "schema": 1,
+        "typ": "n8n-host-abnahme",
+        "erstellt_am": "2026-12-28T10:00:00Z",
+        "image_gepinnt": f"n8nio/n8n:{pin}",
+        "checks": {
+            "image_entspricht_pin": "bestanden",
+            "keine_workflows_aktiv": "bestanden",
+            "whisper_health": "bestanden",
+            "ports_nicht_oeffentlich": "bestanden",
+            "webhook_probe_ohne_secret": "nicht_konfiguriert",
+            "webhook_probe_mit_secret": "nicht_konfiguriert",
+        },
+        "ergebnis": "bestanden",
+    }
+
+
+class AbnahmeGateTest(unittest.TestCase):
+    def setUp(self) -> None:
+        tag = wache.RE_N8N_IMAGE_TAG.search(lies("docker-compose.yml"))
+        assert tag is not None
+        self.pin = tag.group(1)
+
+    def test_fehlende_evidenz_feuert(self) -> None:
+        fehler, _ = wache.abnahme_werte_pruefen([], self.pin)
+        self.assertTrue(any("Keine Host-Abnahme-Evidenz" in f for f in fehler), fehler)
+
+    def test_gueltige_evidenz_ist_gruen(self) -> None:
+        fehler, ok = wache.abnahme_werte_pruefen([_gueltige_evidenz(self.pin)], self.pin)
+        self.assertEqual(fehler, [])
+        self.assertTrue(any("Host-Abnahme" in zeile for zeile in ok))
+
+    def test_warnwerte_machen_evidenz_nicht_ungueltig(self) -> None:
+        evidenz = _gueltige_evidenz(self.pin)
+        evidenz["checks"]["keine_workflows_aktiv"] = "warnung:aktiv"
+        evidenz["checks"]["whisper_health"] = "warnung:unbekannt"
+        fehler, _ = wache.abnahme_werte_pruefen([evidenz], self.pin)
+        self.assertEqual(fehler, [])
+
+    def test_veraltete_evidenz_feuert(self) -> None:
+        evidenz = _gueltige_evidenz(self.pin)
+        evidenz["image_gepinnt"] = "n8nio/n8n:0.0.0"
+        fehler, _ = wache.abnahme_werte_pruefen([evidenz], self.pin)
+        self.assertTrue(any("veraltet" in f for f in fehler), fehler)
+
+    def test_durchgefallene_evidenz_feuert(self) -> None:
+        evidenz = _gueltige_evidenz(self.pin)
+        evidenz["ergebnis"] = "nicht_bestanden"
+        evidenz["checks"]["image_entspricht_pin"] = "fehler:bild_abweichung"
+        fehler, _ = wache.abnahme_werte_pruefen([evidenz], self.pin)
+        self.assertTrue(any("nicht bestanden" in f for f in fehler), fehler)
+
+    def test_inkonsistente_evidenz_feuert(self) -> None:
+        evidenz = _gueltige_evidenz(self.pin)
+        evidenz["checks"]["ports_nicht_oeffentlich"] = "fehler:oeffentlich"
+        fehler, _ = wache.abnahme_werte_pruefen([evidenz], self.pin)
+        self.assertTrue(any("nicht bestanden" in f for f in fehler), fehler)
+
+    def test_unvollstaendige_evidenz_feuert(self) -> None:
+        evidenz = _gueltige_evidenz(self.pin)
+        del evidenz["checks"]["whisper_health"]
+        fehler, _ = wache.abnahme_werte_pruefen([evidenz], self.pin)
+        self.assertTrue(any("unvollständig" in f for f in fehler), fehler)
+
+    def test_vorlage_ist_keine_evidenz(self) -> None:
+        vorlage = json.loads(lies("../../data/n8n_abnahmen/ABNAHME-VORLAGE.json"))
+        self.assertTrue(vorlage["vorlage"])
+        fehler, ok = wache.abnahme_pruefen(self.pin)
+        if ok and not fehler:
+            # Echte Evidenz liegt vor (Operator hat abgenommen) – dann ist
+            # das Gate zu Recht grün; die Vorlage zählt trotzdem nicht mit.
+            self.assertTrue(any("Host-Abnahme" in zeile for zeile in ok))
+        else:
+            self.assertTrue(
+                any("Keine Host-Abnahme-Evidenz" in f for f in fehler), fehler
+            )
+
+    def test_neueste_evidenz_zaehlt(self) -> None:
+        alt = _gueltige_evidenz(self.pin)
+        alt["erstellt_am"] = "2026-12-28T09:00:00Z"
+        alt["ergebnis"] = "nicht_bestanden"
+        neu = _gueltige_evidenz(self.pin)
+        fehler, _ = wache.abnahme_werte_pruefen([neu, alt], self.pin)
+        self.assertEqual(fehler, [])
+
+
 class GesamtbestandTest(unittest.TestCase):
     def test_bestand_pruefen_ist_gruen(self) -> None:
-        code, fehler, _warnungen, _ok = wache.bestand_pruefen()
-        self.assertEqual(code, 0, "\n".join(fehler))
+        _code, fehler, _warnungen, _ok = wache.bestand_pruefen()
+        # Einziger erlaubter offener Punkt: die noch fehlende
+        # Host-Abnahme-Evidenz (Operator-Lauf auf dem Host). Alles andere
+        # muss sauber sein – sonst ist die Wache oder der Bestand defekt.
+        rest = [f for f in fehler if "Keine Host-Abnahme-Evidenz" not in f]
+        self.assertEqual(rest, [], "\n".join(rest))
 
     def test_upgrade_doku_pruefen_ist_gruen(self) -> None:
         fehler, _ok = wache.upgrade_doku_pruefen()
