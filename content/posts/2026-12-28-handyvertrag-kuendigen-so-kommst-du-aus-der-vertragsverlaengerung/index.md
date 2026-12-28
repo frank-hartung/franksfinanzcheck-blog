@@ -15,11 +15,28 @@ redaktionelle_pruefung:
   risikoklasse: "erhoeht"
   status: "ausstehend"
   aenderungsgrund: "Erstentwurf – Risikoklasse bei der Redaktion vorgemerkt"
+cover:
+  image: "images/covers/2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaengerung.jpg"
+  alt: "Handyvertrag kündigen"
+  caption: "Tipp von FranksFinanzcheck"
+  ki_pruefung:
+    digital_source_type: algorithmicMedia
+    variante: renderer-v3
+    verfahren: "generate_covers.py (Pillow, deterministisch)"
+    sha256: 1ea00d1189a56ec0ec9e22a9dc2428bfd62abe8fd2d87e30a92b1ff7896e5bcb
+    geprueft_am: 2026-12-28
 ---
 
 Du hast gerade deine Handyrechnung geöffnet und bemerkst, dass dein Vertrag stillschweigend um ein weiteres Jahr verlängert wurde. Das passiert häufig, weil Mobilfunkanbieter die Kündigungsfrist geschickt in den AGB verbergen. In diesem Ratgeber zeige ich dir, wie du den Vertrag rechtzeitig kündigst, unnötige Kosten vermeidest und mit einem sinnvollen Tarifwechsel Mobilfunk sparen kannst.
 
 **Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+
+
+
+---
+
+💡 **Schnell-Tipp von FranksFinanzcheck:** Die besten Tarife findest du über unseren Partner-Vergleich: [**CHECK24-Vergleichsportal öffnen**](/go/allgemein/)
+_(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.)_
 
 ## 1. Kosten sehen – Überblick über deinen aktuellen Handyvertrag
 
@@ -32,7 +49,7 @@ Bevor du irgendetwas kündigst, musst du genau wissen, welche wiederkehrenden Be
 | Zusatzoption (Streaming)  | 5 €             | Optional, kann gekündigt werden |
 | Mehrwertsteuer            | 2,28 €          | 19 % auf Grundgebühr + Optionen |
 
-> **Rechenbeispiel:**  
+> **Rechenbeispiel:**
 > Grundgebühr 12 € + Zusatzoption 5 € + Mehrwertsteuer 2,28 € = 19,28 € pro Monat. Jahreskosten: 19,28 € × 12 = 231,36 €.
 
 Mit dieser einfachen Aufstellung erkennst du sofort, welche Posten du eventuell streichen kannst. Der größte Hebel ist meist die Grundgebühr, weil sie unabhängig vom Datenverbrauch anfällt.
@@ -48,7 +65,7 @@ Jetzt vergleichst du, ob das gebuchte Datenvolumen und die Zusatzleistungen dein
 | Roaming‑Option           | EU‑weit ohne Zusatzkosten    | 0,00 € / GB              |
 | Vertragsbindung          | 24 Monate                     | –                        |
 
-> **Rechenbeispiel:**  
+> **Rechenbeispiel:**
 > Du nutzt im Schnitt 2,5 GB pro Monat. Effektiver Preis: 2,5 GB × 2,40 € = 6,00 € monatlich. Im Vergleich zur Grundgebühr von 12 € sparst du 6 € pro Monat, wenn du zu einem reinen Daten‑Tarif wechselst.
 
 Durch die Gegenüberstellung erkennst du, ob du für ungenutzte Daten zahlst. Ein Tarifwechsel kann dir helfen, Mobilfunk sparen zu realisieren, wenn du das passende Datenvolumen wählst.
@@ -63,10 +80,15 @@ Die meisten Mobilfunkverträge verlängern sich automatisch um 12 Monate, wenn
 | Kündigung per E‑Mail         | 2 Wochen               | Lesebestätigung anfordern            |
 | Online‑Kündigung im Kundenportal | 1 Woche                | Screenshot der Bestätigung sichern   |
 
-> **Rechenbeispiel:**  
+> **Rechenbeispiel:**
 > Dein Vertrag endet am 31. Juli 2025. Letzte Möglichkeit per Post: 3 Wochen vorher → 10. Juli 2025. Wenn du erst am 15. Juli kündigst, bleibt der Vertrag bis 31. Juli 2026 aktiv und kostet dich ein weiteres Jahr.
 
 Markiere das Datum in deinem Kalender und setze dir eine Erinnerung eine Woche vorher. So vermeidest du die unbeabsichtigte Vertragsverlängerung.
+
+
+
+> 💶 **Spar-Tipp zwischendurch:** faire Konditionen gibt es online in Minuten: [**Fixkosten auf CHECK24 prüfen**](/go/allgemein/)
+
 
 ## 4. Kurs halten – Tarifwechsel und Mobilfunk sparen
 
@@ -78,12 +100,12 @@ Nachdem du deine aktuelle Kostenstruktur kennst und die Kündigungsfrist gesiche
 | CHECK24‑Vergleich    | Unlimited‑Flat       | 19,99 €         | Unlimited    |
 | CHECK24‑Vergleich    | Flex‑Mini‑2GB        | 6,99 €          | 2 GB         |
 
-> **Rechenbeispiel:**  
+> **Rechenbeispiel:**
 > Dein aktueller Vertrag kostet 19,28 € pro Monat. Der Basis‑Smart‑5GB kostet 9,99 € pro Monat. Monatliche Ersparnis: 19,28 € − 9,99 € = 9,29 €. Jahresersparnis: 9,29 € × 12 = 111,48 €.
 
 Achte darauf, dass der neue Tarif mindestens die gleiche Netzabdeckung bietet. Der größte Hebel beim Sparen ist die Reduzierung der Grundgebühr, nicht das Hinzufügen von teuren Zusatzoptionen.
 
-## 5. Häufige Fehler beim Handyvertrag kündigen – und wie du sie vermeidest
+## 5. Häufige Fehler beim Handyvertrag kündigen, und wie du sie vermeidest
 
 Viele Menschen stolpern über die gleichen Fallen, wenn sie ihren Vertrag beenden wollen. Die nachfolgende Tabelle zeigt die typischen Stolpersteine und die Gegenmaßnahmen.
 
@@ -95,10 +117,14 @@ Viele Menschen stolpern über die gleichen Fallen, wenn sie ihren Vertrag beende
 | Nicht prüfen, ob Sonderkündigungsrecht besteht | Unnötige Kosten bei Anbieterwechsel       | Sonderkündigungsrecht bei Preiserhöhung prüfen |
 | Ignorieren von Rückläufen des Anbieters | Vertrag bleibt aktiv, weil Bestätigung fehlt | Eingangsbestätigung dokumentieren und bei Bedarf nachfassen |
 
-> **Rechenbeispiel:**  
+> **Rechenbeispiel:**
 > Du hast eine Zusatzoption für 5 € pro Monat, die du nicht kündigst. Jahreskosten: 5 € × 12 = 60 €. Durch rechtzeitiges Kündigen sparst du diesen Betrag komplett.
 
 Wenn du diese Fehler vermeidest, bleibt dein Geldbeutel geschont und du hast die Kontrolle über deine Mobilfunkkosten.
+
+## Fazit: Handyvertrag kündigen
+
+Der Hebel bei **Handyvertrag kündigen** sitzt nicht im Verzicht, sondern im Nachrechnen. Mit dem passenden SIM-Only-Tarif und einem separat gekauften Smartphone senkst du deine laufenden Mobilfunkkosten spürbar. Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – ein kurzer Abgleich reicht.
 
 ## 6. FAQ – die wichtigsten Fragen kurz beantwortet
 
