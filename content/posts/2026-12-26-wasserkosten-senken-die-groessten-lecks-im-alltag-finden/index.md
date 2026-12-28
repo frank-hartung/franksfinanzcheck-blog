@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: d8a93a06de734839028d63261f60435b691320f6587a6ca957237db8585960f5
+    sha256: 7d34375fad3348aaa1186d3e97042751516c85d65281f5ceeaa7507b643b182d
     geprueft_am: 2026-12-28
 faktenfrische_aliases:
   - "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden"
