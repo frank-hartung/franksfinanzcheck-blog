@@ -1,16 +1,16 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-28 17:06 UTC",
+  "erzeugt": "2026-12-28 21:51 UTC",
   "uebersicht": {
     "gesamt": 186,
     "ratgeber": 6,
     "faellig": 4,
     "vorlauf": 0,
     "bearbeitet": 4,
-    "budget": 23,
+    "budget": 27,
     "budget_quelle": "Sockel (Erstellungstakt (--neu))",
     "geo_schnitt": 91,
-    "befunde": 682,
+    "befunde": 676,
     "befunde_im_lauf": 0,
     "fachbefunde": [
       {
@@ -2456,66 +2456,6 @@
         "fassung_sha256": "838f1556e30a47c95bc4f660a622049cb31a969449b62b95640852fbc4bb98ad",
         "text_sha256": "4555e2cbdf77d552307099d4f41847140d7f0adbc723c2ad999b13ddefb8a5a9",
         "zuletzt_gesehen": "2026-12-28 13:39 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)",
-        "stelle": "Ein Drittel geht in das Fest, ein Drittel auf das Tagesgeld, ein Drittel tilgt teure Schulden.",
-        "beleg": "",
-        "id": "0d3a66e46cf1582223b3",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
-        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
-        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt",
-        "stelle": "Eine Familie mit vier Köpfen zahlt für Geschenke, Essen, Baum und Fahrt schnell mehrere hundert Euro.",
-        "beleg": "",
-        "id": "1b5e7d775f46dd8c289b",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
-        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
-        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich +0,4 % und damit deutlich unter der allgemeinen Inflation.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "58f03a64adaaf8125959",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
-        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis",
-        "stelle": "Wer im November kauft, zahlt den normalen Preis. Wer am 22. Dezember durch die Läden hetzt, zahlt den Preis der Eile.",
-        "beleg": "",
-        "id": "762d9fca4959597198f7",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
-        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
-        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten im Vergleich zum Vorjahr massiv verteuern kann.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "a7f5f01ef15a38839a0d",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
-        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr fehlt.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "bcc2bdf06220d5097133",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
-        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
       },
       {
         "typ": "luecke",
@@ -7380,11 +7320,11 @@
       "Konkrete Zahlen/Euro-Beträge im Text (Zitierbarkeit)": 16,
       "Mindestens eine Tabelle (extrahierbare Struktur)": 24,
       "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 44,
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 10,
+      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 9,
       "Sichtbares Prüfdatum (`faktencheck:`)": 4,
       "FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)": 4
     },
-    "deckung_prozent": 513.6,
+    "deckung_prozent": 603.0,
     "bedarf_je_woche": 31.3,
     "abbau_tage": 0,
     "nachhol_frist_tage": 7,
@@ -18467,12 +18407,12 @@
       "frist": "2026-12-29",
       "restlaufzeit": 1
     },
-    "budget": 23,
+    "budget": 27,
     "laeufe_je_tag": 1.0,
-    "kapazitaet_je_tag": 23.0,
+    "kapazitaet_je_tag": 27.0,
     "bedarf_je_tag": 4.478,
     "bedarf_je_woche": 31.3,
-    "deckung_prozent": 513.6,
+    "deckung_prozent": 603.0,
     "horizont_tage": 120,
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
@@ -18610,44 +18550,10 @@
   "vorlauf": [],
   "laeufe": [
     {
-      "slug": "2026-12-26-essensplan-woche-weniger-spontankaeufe-mehr-geld",
+      "slug": "2026-12-28-essensplan-woche-weniger-spontankaeufe-mehr-geld",
       "titel": "Essensplan Woche: Weniger Spontankäufe, mehr Geld",
-      "fassung_sha256": "cb8d74b15c34ae585f29ce04dd2dc52b641da8391aeb16692b4e21be18662ce2",
-      "text_sha256": "80b8f4ce357c67b8db1697d6423bac1a2a3247ba9569ade086c4befb463e7a3e",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 0,
-      "quellen": 0,
-      "befunde": [],
-      "geo": 67,
-      "fehler": [],
-      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
-      "aenderungen": [
-        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
-      ]
-    },
-    {
-      "slug": "2026-12-26-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
-      "titel": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
-      "fassung_sha256": "686801342aa68924408d4c28d7a4bbc625641d03bd69a897b996e99a914f5120",
-      "text_sha256": "0b669f40c77ba0dafb5f607a6112da6c1af178a7d1289fec4650b53d08c40408",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 0,
-      "quellen": 0,
-      "befunde": [],
-      "geo": 67,
-      "fehler": [],
-      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
-      "aenderungen": [
-        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
-      ]
-    },
-    {
-      "slug": "2026-12-26-wlan-repeater-vs-powerline",
-      "titel": "WLAN Repeater: Vs. Powerline",
-      "fassung_sha256": "4366fa780484cb56ac4dc23de27ffcda57cb658f125811b93eaa708dd081a040",
-      "text_sha256": "80b664eb8bdcd97bacac0b0ad3ae5f458eafd6a398254defe0ebf85844904c9d",
+      "fassung_sha256": "f3bc6ac88ffd313499e3ca5aaf32f6cc776c7e2cac2c2eaa4b83fb92b08f2574",
+      "text_sha256": "72fea5d222288300b0c0604bc04df9789a3bcb36384a2ba0efc5f661939b68b0",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "treffer": 0,
@@ -18672,8 +18578,42 @@
       "befunde": [],
       "geo": 33,
       "fehler": [],
-      "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
+      "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
       "aenderungen": []
+    },
+    {
+      "slug": "2026-12-28-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "titel": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
+      "fassung_sha256": "686801342aa68924408d4c28d7a4bbc625641d03bd69a897b996e99a914f5120",
+      "text_sha256": "0b669f40c77ba0dafb5f607a6112da6c1af178a7d1289fec4650b53d08c40408",
+      "bereich": "artikel",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 67,
+      "fehler": [],
+      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
+      "aenderungen": [
+        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
+      ]
+    },
+    {
+      "slug": "2026-12-28-wlan-repeater-vs-powerline",
+      "titel": "WLAN Repeater: Vs. Powerline",
+      "fassung_sha256": "4366fa780484cb56ac4dc23de27ffcda57cb658f125811b93eaa708dd081a040",
+      "text_sha256": "80b664eb8bdcd97bacac0b0ad3ae5f458eafd6a398254defe0ebf85844904c9d",
+      "bereich": "artikel",
+      "grund": "Erstrecherche – noch nie faktengeprüft",
+      "treffer": 0,
+      "quellen": 0,
+      "befunde": [],
+      "geo": 67,
+      "fehler": [],
+      "fachpruefung": "übersprungen (bytegebundener Reserve-Entwurf)",
+      "aenderungen": [
+        "unangetastet: bytegebundener Reserve-Entwurf (#900) – Nachmessung gehört zur Reserve-Kette, nicht in diesen Lauf"
+      ]
     }
   ]
 }

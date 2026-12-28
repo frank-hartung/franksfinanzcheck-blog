@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaengerung",
   "titel": "Handyvertrag kündigen",
-  "erzeugt": "2026-12-28 17:06 UTC",
+  "erzeugt": "2026-12-28 21:51 UTC",
   "faellig": {
     "faellig": true,
     "prio": 0,
@@ -63,5 +63,5 @@
   "fehler": [],
   "fassung_sha256": "30dfa652c672b3ff766e8ab6b65181fcae1655ec18c81e0cd8e11d0bcd9cbab9",
   "text_sha256": "17648987cb6212753edcfdeead5140006e56bb13265d9e71ebc3adc185d0e6b2",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
 }

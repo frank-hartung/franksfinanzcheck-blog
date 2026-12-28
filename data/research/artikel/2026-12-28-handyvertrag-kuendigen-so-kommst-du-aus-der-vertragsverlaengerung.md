@@ -1,6 +1,6 @@
 # Faktenfrische: Handyvertrag kündigen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-28 17:06 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-28 21:51 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaengerung/index.md`
@@ -32,7 +32,7 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
 
 _Keine Befunde gemeldet; Prüfstatus siehe oben._
 
