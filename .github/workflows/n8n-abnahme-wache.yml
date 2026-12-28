@@ -102,7 +102,7 @@ jobs:
             echo '```bash'
             echo "# auf dem n8n-Host, im Repo-Clone:"
             echo "bash tools/n8n/abschalten.sh --abnahme"
-            echo "git add data/n8n_abnahmen/ && git commit -m \"n8n: Host-Abnahme\" && git push"
+            echo "git add data/n8n_abnahmen/ && git commit -m \"n8n: Host-Abnahme\"   # danach pushen"
             echo '```'
             echo ""
             echo "Ablauf: \`tools/n8n/UPGRADE.md\` Schritte 6–7 · Dauerhaft: Host-Timer in \`tools/n8n/host/\` · Lokal messen: \`python3 scripts/n8n_schutz_wache.py --abnahme\`"
