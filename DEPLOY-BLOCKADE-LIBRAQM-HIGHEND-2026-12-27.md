@@ -150,8 +150,14 @@ in jedem Job überhaupt lädt.
 
 ## 7. Was offen bleibt
 
+> **Stand 28.12.2026:** Punkt 1 ist erledigt (Weg B ist gebaut, `libraqm0` aus
+> allen Workflows entfernt, §9) – der Deploy ist grün (§12). Offen sind 2 und
+> 3; beide sind Härtung bzw. Entwicklerkomfort, keine Blockade der
+> Auslieferung.
+
 1. **Weg B umsetzen** (Auftrag #1753): Wheel mit gebündelten Bibliotheken
-   bauen, Release, Hash, dann `libraqm0` zurückbauen.
+   bauen, Release, Hash, dann `libraqm0` zurückbauen. ✅ erledigt (§9), offen
+   bleibt nur `auditwheel repair` als Artefakt-Verfeinerung.
 2. **#1749**: Härtung zurückbauen, sobald der Pin den Fix trägt
    (`haertung_aktiv: false`, `installiere()` aus den Produktivmodulen).
 3. **Plattformbindung des Pins** (macOS/Windows lokal): eigener Vorgang – ein
@@ -335,3 +341,41 @@ Dateien grün, Workflow-Vertrag V1–V7 grün, Integritätskern unverändert.
 das ist eine redaktionelle Entscheidung, keine Cover-Frage. Wird einer davon
 veröffentlicht, ist sein Cover ein normaler, belegter Render — es braucht
 keine Ausnahme mehr.
+
+## 12. Abnahme: der Deploy ist grün (28.12.2026, 10:45 UTC)
+
+**Der Lauf.** `52265970203` auf `f7307b7` („fix(covers): Ausnahme sperrt auch
+den Renderer"), gestartet 09:26, fertig 10:45 – **success**. Alle vier Jobs
+grün: `deploy`, `An GitHub Pages ausliefern (Environment github-pages)`,
+`Auslieferungs-Siegel (Beweis nach der Veröffentlichung)`,
+`Bot-Watchdog nach grünem Deploy sofort schließen`.
+
+**Die Stufen, an denen es vorher stand** – jeweils mit Konklusion aus dem
+Lauf, nicht aus der Erinnerung:
+
+| Schritt | Name | Konklusion |
+| --- | --- | --- |
+| 36 | Cover-Herkunft – Selbsttest (Wache muss lauffähig sein) | success |
+| 37 | Cover-Herkunft – Belege nachziehen (selbstheilend) | success |
+| 38 | Cover-Herkunft – Reproduktionswache (fail-closed) | **success** (seit 26.12. der Haltepunkt) |
+| 78 | KI-Transparenz – Text, Bild und Provenienz testen | success (mit den zwei neuen Cover-Testmodulen) |
+| 98 | Deploy auf gh-pages | success |
+| 99–101 | Pages konfigurieren / Artefakt hochladen / Ausliefern | success |
+
+Dazu der Messlauf `52265978013` (`cover-neu-rendern.yml` mit `pruefen=true`)
+auf demselben Commit: **success** – der Bestand ist mit dem gepinnten Renderer
+reproduzierbar, ohne Ausnahme.
+
+**Was damit geschlossen ist.** Die Kette ist nicht mehr blind: Werkzeugklasse
+benannt und behoben (§5, §9), Pin nicht mehr entwertbar (§10), Belegkette
+Bild↔Frontmatter↔Manifest durchgesetzt und die Ausnahme an der Schreibstelle
+verankert (§11). Die Live-Site wurde erstmals seit dem 26.12. wieder
+aktualisiert – nicht als mutiger Upload, sondern als Ergebnis eines Laufs, der
+alle Gates selbst bestanden hat.
+
+**Was damit nicht gesagt ist.** Grün heißt „diese Kette ist geschlossen", nicht
+„alles ist gut". Offen und benannt: die Härtung aus #1749 (Rückbau erst, wenn
+der Pin den Fix trägt), die Plattformbindung des Pins für lokale Entwicklung
+(macOS/Windows) und `auditwheel repair` als Artefakt-Verfeinerung in #1753.
+Keine davon hält die Auslieferung an – und keine wird stillschweigend
+mitgezogen.
