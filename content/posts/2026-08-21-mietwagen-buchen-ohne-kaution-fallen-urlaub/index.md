@@ -18,8 +18,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 160f69057c8130a9df759cd26e4139d0e8ebaf36ff52ee719ac19cedeced2015
-    geprueft_am: 2026-11-13
+    sha256: 1a32f1bc679fd909439a8010f128fcab828f2702477c51adcce9bb71b462b701
+    geprueft_am: 2026-12-28
 kurzantwort: "Prüfe vor der Buchung drei Dinge: wie hoch die Kaution ist, welche Karte der Vermieter akzeptiert und ob dein Kartenrahmen reicht. Ein Tarif ohne Selbstbeteiligung macht die Kaution nicht automatisch überflüssig. Lies deshalb die Mietbedingungen, bevor du zahlst."
 
 social_posted: true

@@ -129,8 +129,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: c7fc7e3d5d05908c4c4aebb2edef196d1702278a6ba8a6ce584b2e0faf53ddf9
-    geprueft_am: 2026-11-13
+    sha256: 03c21493c1684c6f8597660f5777c9b4241ed8ef003182c1daaf3554c12c5021
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Verbraucherpreisindex und Inflationsrate (abgerufen am 18.11.2026)"

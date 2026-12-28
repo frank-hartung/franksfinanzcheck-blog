@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: ee7741997607322838a5ff54a64e1b8981e7fb937786ba20b34e7769f9645f3a
-    geprueft_am: 2026-11-21
+    sha256: ce581263266cbde0040a3b8c6720411eccbabff8db2714cc307f0f9004b7f57e
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Mein Flug war verspätet: Bekomme ich eine Entschädigung?"

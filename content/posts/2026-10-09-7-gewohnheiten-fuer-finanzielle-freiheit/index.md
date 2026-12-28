@@ -23,8 +23,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: eb87d5563c1d625edee5e3b7db2cc59bb3e5486652432b91d3aac84c64bab9ef
-    geprueft_am: 2026-11-13
+    sha256: 833eb23be9ace7ad54c6fd36a66e8873246119d095914315d92499628d31f0f4
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Referenzseite destatis.de"

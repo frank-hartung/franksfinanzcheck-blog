@@ -49,7 +49,7 @@ jobs:
 
       - name: Python-Abhängigkeiten (SEO, PyYAML, Crypto, Pillow)
         # BUGFIX 13.08. / 26.08.: pyyaml, cryptography, pillow, fonttools, brotli
-        run: python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
+        run: python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt" 2>/dev/null || true
 
       # KI-Autopilot (data/betriebsmodell.yaml): keine Aufgaben-Tickets an
       # Menschen. Die sechs Ticket-Schritte unten fragen
@@ -272,7 +272,7 @@ jobs:
         # (Domino-Horror am 12.08. morgens entdeckt).
         continue-on-error: true
         run: |
-          sudo apt-get install -y -qq hunspell hunspell-de-de >/dev/null 2>&1
+          sudo apt-get install -y -qq hunspell hunspell-de-de >/dev/null 2>&1 || true
           python3 scripts/fix_linebreaks.py || true
           python3 scripts/fix_spaces.py || true
           python3 scripts/spellcheck.py --fix | tee /tmp/spell_log.txt

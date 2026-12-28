@@ -25,8 +25,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 69dd574811be2a3d443193eb09c0cdc88bba0c808b0aef67ef5fe10d846748ea
-    geprueft_am: 2026-11-27
+    sha256: 73a8c6c5c75c12e1e50ca53eb74a04977a3b4f55fbe058a89a1d5263d3ea9720
+    geprueft_am: 2026-12-28
 faktencheck: 2026-11-27
 kurzantwort: "Derzeit erreichen Festgeld‑Zinsen bei führenden Direktbanken bis zu 4,2 % p.a. – Quelle: Verivox‑Festgeld‑Übersicht. Tagesgeld bietet maximal 3,0 % p.a., laut Verivox‑Tagesgeld‑Übersicht."
 ---

@@ -29,8 +29,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: bc9d06acf32c912141fd7d88be64c70e71346736c9ef841ab633083d388623e8
-    geprueft_am: 2026-11-13
+    sha256: 7712008ddbf06554465ca4e7d149d186219df1de1d7d37d3de64ccbf7e573e37
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Bundesnetzagentur – Preise und Abschläge"

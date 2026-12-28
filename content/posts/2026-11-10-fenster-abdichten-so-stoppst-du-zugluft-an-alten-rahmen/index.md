@@ -29,8 +29,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 78cb072b8898e0f8ffa080e37dd245a4a055838266fa118ed80013be47e36400
-    geprueft_am: 2026-11-13
+    sha256: 9d2ccea076ff03b5fcf4dc5f9b3a02a7dc537e35c67dda03532b03318e22a1b7
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Fenster modernisieren: Wann ist eine Sanierung sinnvoll?"

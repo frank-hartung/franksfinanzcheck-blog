@@ -18,8 +18,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 32feb876450b02c7d699c378b39833e41b81bd9e1ff51edcbaa465ede98bac64
-    geprueft_am: 2026-11-13
+    sha256: c503db637065a07e6f02e9dde23248fe9607d04d61775952b850ad9d9d0fc487
+    geprueft_am: 2026-12-28
 kurzantwort: "Ein echtes kostenloses Girokonto kostet dich keine Gebühr im Monat. Auch Karte und Bargeld sollten nichts kosten; für eine Echtzeit-Überweisung darf deine Bank seit dem 9. Januar 2025 nicht mehr verlangen als für eine normale Überweisung. Wer von einer teuren Filiale zu einer Online-Bank wechselt, kann die früheren Kontogebühren einsparen – der Betrag steht in deinem alten Preisverzeichnis. Wichtig ist nicht nur der Preis von 0 €, sondern auch das Kleingedruckte."
 
 social_posted: true

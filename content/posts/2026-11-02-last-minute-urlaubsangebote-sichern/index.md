@@ -27,8 +27,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: b7316d59ceb0f7a7d62bea0f5c0abf6dc2c37687a612fe91609c2816823c44e2
-    geprueft_am: 2026-11-13
+    sha256: 3c47a54756a83cf1c45171d27069364ee52659f3ba0549c5dd509f761a60553f
+    geprueft_am: 2026-12-28
 kurzantwort: "Buche flexible Reisen innerhalb von 48 Stunden, nutze Preis‑Alert‑Tools und vergleiche Direktanbieter mit Last‑Minute‑Portalen. Ob du damit wirklich günstiger fährst, zeigt erst der Vergleich der Endsummen – eine garantierte Ersparnis gibt es nicht. Halte deinen Reisepass und Zahlungsdaten bereit, damit du sofort bestätigen kannst."
 quellen:
   - id: "Q1"

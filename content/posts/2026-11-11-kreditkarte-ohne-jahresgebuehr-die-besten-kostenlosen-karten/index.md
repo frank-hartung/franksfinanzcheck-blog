@@ -25,8 +25,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 0d09969416c7561591b93717607efc84f9ecab05e58b28a39b627bcb6912b855
-    geprueft_am: 2026-11-14
+    sha256: ede8246631f1f9b14bf924c3b9aaa2439dd1d87043f3fee9fdef5734ac33a2c4
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Bargeld, Karten, Reiseschecks: Das richtige Zahlungsmittel im Ausland"

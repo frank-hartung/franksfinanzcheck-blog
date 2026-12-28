@@ -18,8 +18,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 94d30e41f264a4a65095a2b9cbbf3971b282540058d44fe542c58bf69719c15d
-    geprueft_am: 2026-11-13
+    sha256: 6e8f2a189ad19798a8dbb413e93e77ed7361cd16bbb251e2ec07ef264206d8b7
+    geprueft_am: 2026-12-28
 kurzantwort: "Ein Haushaltsbuch funktioniert nur dann dauerhaft, wenn die Methode zu deinem Alltag passt: Für die meisten Menschen ist eine kostenlose Banking-App mit automatischer Kategorisierung am bequemsten, Zahlen-Fans fahren mit einer Excel-Tabelle flexibler, und für wenige Konten ist Stift und Papier nach wie vor schnell. Wer alle Ausgaben für einige Wochen erfasst, sieht, welche Posten sich lohnen; das ist ein Modellwert."
 
 social_posted: true
@@ -158,7 +158,7 @@ Bei 2.500 € netto heißt das: 1.250 € Fixkosten, 750 € Freizeit, 500 �
 |:---|---:|
 | Drei ungenutzte Streaming-/Abo-Dienste | 27 € |
 | Girokonto ohne [Kontoführungsgebühren](../../posts/2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren/) statt 9,90 €/Monat | 9,90 € |
-| Stromanbieter wechseln (3.500 kWh, 42 → 28 ct/kWh) | 40 € |
+| Stromanbieter wechseln (3.500 kWh, 42 → 28 ct/kWh, Annahme) | 40 € |
 | DSL-Tarif wechseln (44 € → 24 €) | 20 € |
 | Kfz-Versicherung vergleichen (Haftpflicht, jährlich) | ca. 17 € |
 | Spontane Online-Bestellungen halbieren | 80 € |

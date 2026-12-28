@@ -31,8 +31,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 0435ff88a5b928448df0c42a7dc6a2ca7302d345ba9359d79599e1891c375d02
-    geprueft_am: 2026-11-13
+    sha256: b594806b751a2a77e75e06a722d1913bbf646c6abb3868dd2f210b91d8291556
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Referenzseite bundesbank.de"
@@ -117,7 +117,7 @@ Jeder Schritt kostet nur wenige Minuten. Das Ergebnis siehst du sofort in deinem
 
 Du sparst aus eigener Kraft. Schon kleine [Änderungen](../../posts/2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken/) bringen übers Jahr viel. Ganz ohne fremde Hilfe und ohne Risiko. Und wer seine Finanzen im Griff hat, lebt entspannter.
 
-**Faustregel:** Zahlst du monatlich mehr als 5 % deines Nettoeinkommens für Bankgebühren? Dann wechsle deine Strategie. Meist sinken diese Kosten um über 80 %.
+**Faustregel:** Zahlst du monatlich mehr als 5 % deines Nettoeinkommens für Bankgebühren? Dann wechsle deine Strategie. Meist sinken diese Kosten um über 80 % – das ist ein Modellwert, keine Zusage.
 
 Bei einem normalen Einkommen sollten die Gebühren fast Null sein. Alles andere ist ein Geschenk an deine Bank. **Modellrechnung:** Rechne einmal nach, was du in zehn Jahren zahlst.
 

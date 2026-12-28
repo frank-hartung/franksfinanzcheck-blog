@@ -27,8 +27,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: cc52ce4d47cc6f1718b538cb24a9f427e41870b6c849c3e54fb5ca2f771bcebf
-    geprueft_am: 2026-11-13
+    sha256: 4e13cdedf0983f29b9f1db7586b698ce324af2d699fe6261d2dc39faf91a1f0e
+    geprueft_am: 2026-12-28
 kurzantwort: "Setze automatische Überweisungen ein, um monatlich mindestens 20 % deines Nettoeinkommens zu sparen, und nutze die 30‑Tage‑Regel, bevor du größere Anschaffungen tätigst. Vergleiche Preise online und kaufe nur, wenn du den Bedarf nach 24 Stunden immer noch hast. So vermeidest du Impulskäufe, senkst laufende Kosten und baust nachhaltig Vermögen auf."
 social_posted: true
 quellen:
@@ -120,7 +120,7 @@ Impulskäufe sind der größte Feind deines Kontostands als Modellannahme. Wenn 
 
 Beim Online-Shopping funktioniert das besonders gut: Artikel in den Warenkorb legen, Tab schließen. Erinnerst du dich am nächsten Tag noch aktiv daran und brauchst es wirklich, kannst du kaufen. Überraschend viele Dinge willst du dann gar nicht mehr.
 
-In der Praxis spart dieser Trick oft mehrere hundert Euro im Jahr. Du lernst dabei wieder, zwischen kurzfristigem Wunsch und echtem Bedarf zu unterscheiden – ein Grundbaustein für **[Geld sparen im Alltag](../../posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/)**.
+In der Praxis spart dieser Trick oft mehrere hundert Euro im Jahr; das ist ein Modellwert. Du lernst dabei wieder, zwischen kurzfristigem Wunsch und echtem Bedarf zu unterscheiden – ein Grundbaustein für **[Geld sparen im Alltag](../../posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/)**.
 
 ## Trick 2: Das Prinzip der No-Spend-Weekends
 
@@ -202,7 +202,7 @@ Stellen wir uns eine Person vor, die ihre Gewohnheiten leicht anpasst – ohne L
 
 **Gesamtersparnis in diesem Beispiel: ca. 3.705 € pro Jahr.**
 
-Legst du diese Summe jedes Jahr mit rund **7 % Rendite** an, stehen nach 20 Jahren etwa **150.000 €** auf dem Depot. Genau deshalb sind **Frugalismus-Tipps** so wirksam: Es geht nicht um die 5 € heute, sondern um Freiheit in der Zukunft.
+Legst du diese Summe jedes Jahr mit rund **7 % Rendite** an, stehen nach 20 Jahren etwa **150.000 €** auf dem Depot; das ist ein Rechenbeispiel, keine Zusage. Genau deshalb sind **Frugalismus-Tipps** so wirksam: Es geht nicht um die 5 € heute, sondern um Freiheit in der Zukunft.
 
 ## Wie du langfristig motiviert bleibst
 

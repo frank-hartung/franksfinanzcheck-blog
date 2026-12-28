@@ -19,8 +19,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 732eac56e0fa8a0334d87d5178b3e2fa8610b24c80acd154b2f9c2e7c4ae3423
-    geprueft_am: 2026-11-13
+    sha256: 5c238f19d3a3cbeb4843896de5f214ff9e4ebc28841d1b5c1753590e17485f6b
+    geprueft_am: 2026-12-28
 pin_title: "Girocard, Debitkarte oder Maestro: Welche Karte passt?"
 pin_description: "*Werbung | Girocard, Debitkarte und Kreditkarte unterscheiden sich bei Akzeptanz und Abrechnung. Prüfe die Logos deiner Karte, besonders vor einer Reise. Nimm vor einer Mietwagenbuchung nicht allein das Logo auf der Karte als Beleg. Prüfe in den Abholbedingungen, welche Kartenart die Station für die Kaution akzeptiert."
 quellen:

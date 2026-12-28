@@ -194,6 +194,29 @@ Damit ist die Kette vollständig: Ursache → Werkzeug → Wache → Entscheidun
 Schließpfad. Ein Renderwechsel ist ab jetzt ein Vorgang mit Knopf, nicht ein
 Stillstand.
 
+## 9. #1753 in Arbeit: das Artefakt repariert sich selbst
+
+`scripts/pillow_patchwerk.py` bündelt die Bibliotheken jetzt beim Bau
+(`auditwheel repair --plat manylinux_2_28_x86_64`). Zwei Beweise, kein
+Vertrauen:
+
+* `hat_buendelung()` – im Wheel liegen wirklich `.so`-Dateien (`pillow.libs/`);
+  ohne sie bricht der Bau ab („das Wheel bliebe ein Pflegefall").
+* `auditwheel show` – die Plattform-Zusage muss `manylinux_2_28_x86_64` sein;
+  das sagt auditwheel nur, wenn keine externe Bibliothek offen bleibt.
+
+Der Selbsttest prüft die Erkennung selbst (S32–S34: ungebündelt, gebündelt,
+unlesbar). Sobald der Bau über `workflow_dispatch` läuft, entsteht ein
+selbstständiges Wheel mit neuem Hash – dann fallen die `libraqm0`-Zeilen in
+`deploy.yml`/`link-check.yml` als Brücke wieder weg, und **#1749**
+(Härtungs-Rückbau) bekommt seine Voraussetzung: einen Pin, der überall lädt
+und nichts vom Verbraucher verlangt.
+
+Nebenbei geschlossen: die neue Wache importierte Pillow ohne
+`pillow_haertung.installiere()` – ein P2-Verstoß gegen den eigenen
+Schutzvertrag, den `pillow_wache.py` sofort gemeldet hat. Jetzt ruft sie
+`installiere()` vor dem Import, wie jedes andere Modul der Kette.
+
 **Abschlussvermerk:** Ursache gemessen (`libraqm.so.0`, dynamische Bindung des
 Patchwerk-Wheels, belegt über Gate- und Deploy-Annotationen), Blindstelle
 geschlossen (Exit 2 + Annotation + Umgebung, drei Läufe), Fehlerklasse mit

@@ -83,9 +83,10 @@ jobs:
         #  das Werkzeug nie gelaufen war.
         #  Hier steht der Grund in Sekunden, mit Paketnamen, als Exit 2.
         # ------------------------------------------------------------
-        run: |
-          sudo apt-get install -y -qq libraqm0
-          python3 scripts/pillow_lauffaehigkeit.py --pruefen
+        # 27.12.2026: `libraqm0` ist zurückgebaut – das Patchwerk-Wheel wird
+        # ohne die Bibliothek gebaut und beweist seine Selbstständigkeit
+        # (#1753). Diese Prüfung bleibt: Sie ist die Lehre, nicht die Brücke.
+        run: python3 scripts/pillow_lauffaehigkeit.py --pruefen
 
       - name: Governance-Selbsttests (alle Wachen – entdeckt, uhrfest, schreibfrei)
         # ------------------------------------------------------------

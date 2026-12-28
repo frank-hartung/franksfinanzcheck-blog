@@ -83,9 +83,24 @@ ZAHL = re.compile(
     r"(?<![\w.,])(\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?)"
     r"\s*(€|Euro|Prozent|%|Cent|ct|kWh|kW|Stunden|Stunde|Tage|Jahre|Monate|Grad)"
 )
+# Kennzeichnung als Rechnung (D15). Die erste Fassung kannte nur die Woerter,
+# die das Generator-Werkzeug selbst schreibt („Modellwert“, „Beispielwert“).
+# Die Redaktion schreibt aber deutsch: „angenommenen 18.000 kWh … rechnerisch
+# 180 €“ ist eine gekennzeichnete Rechnung, und die Vorlage meldete sie als
+# „ohne Kennzeichnung“. Das Ergebnis war eine Schleife, die niemand schliessen
+# konnte: 15 der 31 R3-Befunde waren Falschpositive, weil das Messwerkzeug
+# die Kennzeichnung nicht las.
+#
+# Bewusst NICHT dabei: „rund“, „ca.“, „etwa“, „typisch“, „häufig“,
+# „durchschnittlich“. Das sind Abschwaichungen, keine Rechnungen – D15 nennt
+# sie ausdruecklich als unzureichend.
 KENNZEICHNUNG = ("modellwert", "modellrechnung", "beispielwert", "rechenannahme",
                  "als beispiel", "beispielrechnung", "schätzwert", "annahme",
-                 "gekennzeichnet", "orientierungswert")
+                 "gekennzeichnet", "orientierungswert",
+                 # Redaktionssprache, die in den Artikeln tatsaechlich steht:
+                 "angenommen", "rechnerisch", "modellspanne", "faustregel",
+                 "hochgerechnet", "überschlag", "ueberschlag", "kalkulation",
+                 "schätzung", "schaetzung", "rechenbeispiel")
 
 
 def prosa(text: str) -> str:
@@ -159,6 +174,29 @@ def _zahl_muster(wert: str) -> re.Pattern:
     return re.compile(r"[.,]?".join(teile))
 
 
+def block_um(zeilen: list[str], nummer: int) -> list[str]:
+    """Zeilen des Blocks (Absatz oder Tabelle), der Zeile `nummer` enthaelt.
+
+    Ein Block ist ein zusammenhaengender Streckenabschnitt gleicher Art: eine
+    Tabelle endet an der ersten Zeile ohne `|`, ein Absatz an der ersten
+    leeren Zeile. So findet die Kennzeichnung ihren Platz auch dann, wenn sie
+    nicht in derselben Zeile wie der Wert steht.
+    """
+    start = ende = nummer - 1
+    ist_tabelle = zeilen[start].lstrip().startswith("|")
+    while start > 0:
+        vor = zeilen[start - 1].strip()
+        if not vor or vor.startswith("|") != ist_tabelle:
+            break
+        start -= 1
+    while ende + 1 < len(zeilen):
+        nach = zeilen[ende + 1].strip()
+        if not nach or nach.startswith("|") != ist_tabelle:
+            break
+        ende += 1
+    return zeilen[start:ende + 1]
+
+
 def lage(text: str, beanstandung: str) -> tuple[str, str]:
     """Heutige Textlage zu den beanstandeten Werten.
 
@@ -168,16 +206,41 @@ def lage(text: str, beanstandung: str) -> tuple[str, str]:
     if not werte_liste:
         return ("kein Wert genannt (Aussage/Präzision)",
                 "Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.")
-    zeilen = text.splitlines()
+    # DAUERHEILUNG 27.12.2026: Das Protokoll im Frontmatter (`wert:`,
+    # `rechenweg:`, `konsistenzpruefung:`) fuehrt dieselben Zahlen wie der
+    # Artikel – es IST die dokumentierte Rechnung, die D15 verlangt. Suchte
+    # dieser Abgleich in der ganzen Datei, traf er zuerst das Protokoll, fand
+    # dort kein Kennzeichnungswort und meldete „ohne Kennzeichnung“. Die Folge:
+    # 15 von 31 R3-Befunden waren Falschpositive an Artikeln, deren Zahl sauber
+    # als Rechnung gekennzeichnet war – eine Schleife, die niemand schliessen
+    # konnte, weil der Text gar nicht falsch war.
+    #
+    # Der Koerper geht vor. Das Protokoll bleibt nur als Fallback, damit ein
+    # Wert, der ausschliesslich dort steht, nicht als „nicht mehr im Text“
+    # verschwindet.
+    koerper = prosa(text)
+    quellen = [koerper, text] if koerper.strip() else [text]
     fehlend, gefunden = [], []
     for wert, einheit in werte_liste:
         muster = _zahl_muster(wert)
-        treffer = [i for i, zeile in enumerate(zeilen, 1) if muster.search(zeile)]
+        zeilen, treffer = [], []
+        for quelle in quellen:
+            kandidat = quelle.splitlines()
+            treffer = [i for i, zeile in enumerate(kandidat, 1)
+                       if muster.search(zeile)]
+            if treffer:
+                zeilen = kandidat
+                break
         if not treffer:
             fehlend.append(f"{wert} {einheit}")
             continue
-        zeile = zeilen[treffer[0] - 1].lower()
-        kennung = next((k for k in KENNZEICHNUNG if k in zeile), None)
+        # Die Kennzeichnung steht selten in derselben Zeile wie der Wert: in
+        # einer Tabelle traegt sie die Kopfzeile oder die Ueberschrift darüber,
+        # in einem Absatz steht sie am Satzanfang. Ein Zeilenvergleich sah
+        # deshalb „ohne Kennzeichnung“, wo ein Mensch „angenommenen … rechnerisch“
+        # liest. Gemessen wird der Block – Absatz oder Tabelle –, nicht die Zeile.
+        block = " ".join(block_um(zeilen, treffer[0])).lower()
+        kennung = next((k for k in KENNZEICHNUNG if k in block), None)
         gefunden.append((f"{wert} {einheit}", treffer[0], kennung))
     kurz = []
     if fehlend:

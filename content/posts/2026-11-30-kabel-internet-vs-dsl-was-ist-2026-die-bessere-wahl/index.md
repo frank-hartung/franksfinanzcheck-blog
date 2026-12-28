@@ -23,8 +23,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 76818516d9f4447fae4b896312aa95712617d8982e22983b6098c42e84efcf36
-    geprueft_am: 2026-11-30
+    sha256: 5b9f7348b75ed19cd813ed00fef16d4112c73d7cd344d34c4de556b88f583103
+    geprueft_am: 2026-12-28
 pin_title: "Kabel-Internet vs. DSL: Was ist 2026 die bessere Wahl?"
 pin_description: "*Werbung | Kabel-Internet vs. DSL: Was ist 2026 die bessere Wahl? – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen… Mehr Spartipps auf FranksFinanzcheck! #kabel #internet #dsl"
 faktencheck: 2026-11-30

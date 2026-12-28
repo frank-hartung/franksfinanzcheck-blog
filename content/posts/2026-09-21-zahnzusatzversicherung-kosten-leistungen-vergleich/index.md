@@ -22,8 +22,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: ac4a52fc20b40a32cc2cc2dc0ddbaf5bfc72f0f69a3ee7c16389cd59ec59a8b6
-    geprueft_am: 2026-11-13
+    sha256: 77c6c77766fdb3f2ab3fa203de5848fdd5729aa55058d612bd206a4b40831e44
+    geprueft_am: 2026-12-28
 savings: "oft 80 bis 100 % Erstattung"
 pin_title: "Zahnzusatzversicherung 2026: Tarife & Erstattung"
 pin_description: "*Werbung | Ein hoher Erstattungssatz sagt wenig über deinen Eigenanteil aus. Prüfe Bezugsbetrag, Leistungsstaffel und bereits angeratene Behandlungen. Lass dir zeigen, worauf sich der beworbene Prozentsatz bezieht. Ob der Zuschuss der Krankenkasse bereits enthalten ist, macht für den eigenen Rechnungsanteil einen Unterschied."

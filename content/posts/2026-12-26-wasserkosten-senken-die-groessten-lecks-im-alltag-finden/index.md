@@ -22,15 +22,15 @@ redaktionelle_pruefung:
 
 inspiration: "Wasserkosten senken: Wo im Haushalt das meiste verloren geht"
 cover:
-  image: "images/covers/2026-12-25-wasserkosten-senken-die-groessten-lecks-im-alltag-finden.jpg"
+  image: "images/covers/2026-12-26-wasserkosten-senken-die-groessten-lecks-im-alltag-finden.jpg"
   alt: "Wasserkosten senken: Die größten Lecks im Alltag finden"
   caption: "Tipp von FranksFinanzcheck"
   ki_pruefung:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 7a2e40dd09ffe4526419ac7a7e18ebf2a46d4230595c0acd5d1be18f3663b69c
-    geprueft_am: 2026-12-25
+    sha256: 5b0efc797a1d3fc30ee3c20f1f947b501894348d376a6be776148fe027d6fb45
+    geprueft_am: 2026-12-28
 faktenfrische_aliases:
   - "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden"
   - "2026-12-24-wasserkosten-senken-die-groessten-lecks-im-alltag-finden"

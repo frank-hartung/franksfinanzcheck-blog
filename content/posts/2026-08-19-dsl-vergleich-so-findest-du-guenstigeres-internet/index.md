@@ -18,8 +18,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 54decf91efa55659a56743587ba5beac186f408f3f5d3b7304d2d48b41248a6e
-    geprueft_am: 2026-11-21
+    sha256: 3c5e39311bd0d8ba57f2d247187d5be761c7a8ab3bea4d1bdcac9aedd64449b5
+    geprueft_am: 2026-12-28
 kurzantwort: "Vergleiche dieselbe Bandbreite am selben Anschluss. Addiere über die gewünschte Laufzeit alle Grundpreise, Anschluss- und Routerkosten und ziehe nur tatsächlich nutzbare Gutschriften ab. Die Differenz hängt vom alten Vertrag und dem konkreten Angebot ab."
 
 social_posted: true

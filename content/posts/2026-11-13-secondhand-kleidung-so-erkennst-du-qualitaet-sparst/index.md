@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: ea8fd1e88eaaca01e0bfcc6169f68111aa517667d6aba775f00d1170f4c5a697
-    geprueft_am: 2026-11-21
+    sha256: c5e50283eb5689ee181c80932ab2d737f6c4bf30358ac48fdc319bd890d4c99c
+    geprueft_am: 2026-12-28
 kurzantwort: "Hochwertige Secondhand-Kleidung erkennst du an dichten Naturfasern wie Wolle, Baumwolle oder Leinen sowie an festen Nähten und leichtgängigen Reißverschlüssen. Wer beim Gebrauchtkauf gezielt auf Material, Passform und Geruchsfreiheit achtet, ersetzt kurzlebige Billigware und senkt seine Ausgaben dauerhaft."
 quellen:
   - id: "Q1"

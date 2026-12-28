@@ -24,8 +24,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 9f3bf1dd5c72e95b1fbf0d5ff8a110feb9554ee183e33030c668441ac774f515
-    geprueft_am: 2026-11-13
+    sha256: a9824071f04d079812295f173e04d2b4f9f893b3ddf02232de4029a20f910031
+    geprueft_am: 2026-12-28
 savings: "über 2.000 € Zinsdifferenz"
 pin_title: "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen"
 pin_description: "*Werbung | Vergleiche Ratenkredite mit demselben Betrag und derselben Laufzeit. Lege effektiven Jahreszins, Gesamtbetrag und mögliche Zusatzkosten nebeneinander. Achte auf die letzte Rate und optionale Zusatzprodukte. Eine kleinere Monatsrate kann allein durch eine längere Laufzeit entstehen und sagt nichts über den Gesamtpreis aus."

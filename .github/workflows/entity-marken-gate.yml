@@ -108,7 +108,7 @@ jobs:
           python-version: "3.12"
 
       - name: Abhängigkeiten installieren
-        run: pip install --quiet --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: pip install --quiet --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       - name: Hugo (Extended, verifiziert) installieren
         uses: ./.github/actions/install-hugo

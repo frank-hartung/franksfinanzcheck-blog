@@ -113,7 +113,7 @@ jobs:
 
       - name: Abhängigkeiten
         run: |
-          pip install --quiet --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+          pip install --quiet --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
           # AI3 (Text-Plausibilität) ist optional – ein apt-Flake darf die Wache nicht töten.
           sudo apt-get install -y -qq hunspell hunspell-de-de >/dev/null 2>&1 || true
 

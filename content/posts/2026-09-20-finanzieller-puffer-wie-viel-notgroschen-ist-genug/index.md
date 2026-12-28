@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: b533bc60c52779657cca44a76ce244036f8292620d9013e79009a3a1af438b25
-    geprueft_am: 2026-11-13
+    sha256: c681e1903dcc543c8242bd793d2a6a63f000479b0860cdc2322d13132a1223a0
+    geprueft_am: 2026-12-28
 kurzantwort: "Ein Notgroschen sollte meist drei bis sechs Monate deiner festen Lebenshaltungskosten abdecken. Bei 1.500 € monatlichen Fixkosten sind das grob 4.500 € bis 9.000 €. So fängst du Reparaturen, kaputte Geräte oder kurze Einkommenslücken ab, ohne sofort den Dispo zu nutzen."
 quellen:
   - titel: "Wirtschaftsrechnungen: Konsumausgaben privater Haushalte"

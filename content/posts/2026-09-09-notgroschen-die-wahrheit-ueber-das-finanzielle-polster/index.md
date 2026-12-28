@@ -26,8 +26,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 2991072d6db20302cc3ebbd60b96caae4f5baf7ce9f56c2285fc3ea897f4c96c
-    geprueft_am: 2026-11-13
+    sha256: 76ffbdbed9ebc04e5ddf50f8e8d03d27b8edd8d9474e68727b5a44b89f0f2ea3
+    geprueft_am: 2026-12-28
 kurzantwort: "Ein Notgroschen sollte mindestens drei‑ bis sechs‑mal deine monatlichen Fixkosten betragen – bei 1 000 € Fixausgaben also etwa 3 000 € bis 6 000 €. Wenn du ein geringes Einkommen hast, reicht ein Startpolster von rund 1 000 €. Passe die Summe an deine persönliche Ausgaben‑ und Risikosituation an."
 social_posted: true
 quellen:
@@ -76,7 +76,7 @@ Die bekannte Regel „drei Monatsgehälter" klingt einfach, trifft aber oft dane
 **Das Wichtigste in Kürze**
 * Ein [Notgroschen](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/) orientiert sich an deinen monatlichen Ausgaben, nicht am Einkommen allein.
 * Für Angestellte reichen oft drei bis sechs Monatsausgaben als Sicherheit; das ist ein Modellwert.
-* Selbstständige planen besser mit sechs bis zwölf Monatsausgaben.
+* Selbstständige planen besser mit sechs bis zwölf Monatsausgaben; das ist ein Modellwert.
 * Ein separates [Tagesgeldkonto](../../posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/) ist meist der beste Parkplatz für die Reserve.
 
 ---

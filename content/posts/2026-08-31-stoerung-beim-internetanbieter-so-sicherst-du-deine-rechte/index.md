@@ -29,8 +29,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 549285c9daa23be591ded8a766eb388a863b4861aea899a57c97bb313ab20c9f
-    geprueft_am: 2026-11-13
+    sha256: a0aa83df6308cfe07ff4330f282cfbe999b80b13063db27c2bd0d6482c7377a9
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Bundesnetzagentur – Verbraucherportal Telekommunikation: Vertrag und Laufzeit"

@@ -137,7 +137,7 @@ jobs:
       # haben). Fehlt es trotzdem, ist der Exit 2 und der Befund läuft über
       # scripts/werkzeugbefund.py – nicht als Traceback.
       - name: Messwerkzeug vervollständigen (PyYAML)
-        run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: python3 -m pip install -q --disable-pip-version-check --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       # M1/M4/M5 prüfen die AUSGELIEFERTE Wahrheit in public/, nicht die
       # Absicht einer Vorlage. Ohne Build wäre die Hälfte der Regeln blind.

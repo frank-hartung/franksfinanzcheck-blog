@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 61ac52a9a8ad7e3c12794c9d15d6b62f01807292b8293a37755b7d85eba4e3c1
-    geprueft_am: 2026-11-22
+    sha256: 06f65111dc97997e1949a370f3d808a8b7dea5807d823f1deda2a9aae95586c5
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Netflix-Stream hängt – was tun?"

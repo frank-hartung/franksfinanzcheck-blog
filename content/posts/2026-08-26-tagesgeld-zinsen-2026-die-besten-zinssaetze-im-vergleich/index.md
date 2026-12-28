@@ -18,8 +18,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: e8bd7380d01a4985cf6d751d098efd19604849f35d40178572607321a7fff911
-    geprueft_am: 2026-11-21
+    sha256: a1167f1bf3539eec695acaa577f283bb124afaee73ba08d5d6b8b8b1c7442239
+    geprueft_am: 2026-12-28
 kurzantwort: "Vergleiche die Zinsen für deinen Anlagebetrag und deine Anlagedauer. Gilt ein höherer Satz nur für einige Monate, rechne den Rest mit dem Anschlusszins. Prüfe außerdem, welche Bank die Einlagen hält."
 
 social_posted: true

@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Abhängigkeiten
-        run: python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
       - name: Vertrag und Selbsttest
         run: |
           python3 scripts/authority_engine.py --selftest

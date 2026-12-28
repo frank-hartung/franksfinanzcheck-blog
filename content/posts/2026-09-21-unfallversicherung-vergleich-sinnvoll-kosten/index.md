@@ -19,8 +19,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 75b193959123dd3eb7ff2b3de9681c4795d2bd56b8562941152f0484807c5c2d
-    geprueft_am: 2026-11-13
+    sha256: 27eacf5204a65ce5268e1d920e406561d0346ffd0547e2927968137d9a6f0c3c
+    geprueft_am: 2026-12-28
 pin_title: "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten"
 pin_description: "*Werbung | Eine Unfallversicherung ersetzt nicht jedes entfallene Einkommen. Prüfe, wann der Vertrag bei bleibender Beeinträchtigung leistet und wie viel. Trenne die einmalige Leistung nach einem Unfall von laufenden Ausgaben. Prüfe, welchen finanziellen Bedarf du mit dem Vertrag überhaupt abdecken willst."
 quellen:

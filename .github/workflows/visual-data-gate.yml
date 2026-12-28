@@ -32,7 +32,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: YAML-Abhängigkeit installieren
-        run: pip install --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: pip install --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
       - name: Datensätze und Einbindungen prüfen
         run: python3 scripts/visual_data_gate.py
       - name: Gate-Tests ausführen

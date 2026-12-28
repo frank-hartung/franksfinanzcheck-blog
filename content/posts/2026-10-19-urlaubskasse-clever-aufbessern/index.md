@@ -23,8 +23,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 5c9f108e1ff78b2a3a3ac7d166d2a15e3ac0fbb3caeb239af0668776cab2c651
-    geprueft_am: 2026-11-13
+    sha256: f768d31400a23712123e68966b75ee6f9eec37446e5b3ca9e8a9e449c510fb47
+    geprueft_am: 2026-12-28
 pin_title: "Urlaubskasse clever aufbessern"
 pin_description: "Wie viel fehlt bis zum Reisebudget? Ziehe die vorhandene Rücklage vom Zielbetrag ab und verteile die Differenz auf die Monate bis zur Buchung. Plane nicht erst bis zum Abflug, sondern bis zur ersten Anzahlung. Ein ausreichender Endbetrag hilft nicht, wenn die Unterkunft schon vorher bezahlt werden muss."
 quellen:

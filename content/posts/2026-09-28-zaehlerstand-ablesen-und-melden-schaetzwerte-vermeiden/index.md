@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 06da67eb7b386ee26d9b8beea361bb2b4a41c8bbe43e8714868faa2b228d2d94
-    geprueft_am: 2026-11-13
+    sha256: c52882a1d06280ddcfe0d2c51598e04cf1b9578716e353536d62891470c49e7b
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Bundesnetzagentur – Verbraucherportal: Preise, Abschläge und Abrechnung"

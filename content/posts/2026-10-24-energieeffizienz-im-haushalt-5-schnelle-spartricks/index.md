@@ -30,8 +30,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 7675cdb9957775022233beb198a72c4dcb507152978c6850048dbc827867be55
-    geprueft_am: 2026-11-13
+    sha256: 8a5da2d062b26265dd2f5c87c587db3458ce1fc47a1f20aa0480e32c2202ee7f
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Bundesnetzagentur – Energie"
@@ -208,7 +208,7 @@ Auch das Anbringen von Dämmfolie hinter Heizkörpern ist simpel. Den hydraulisc
 
 Du solltest deine Tarife mindestens einmal im Jahr überprüfen. Der Markt ändert sich ständig und neue Angebote kommen hinzu.
 
-Nutze neutrale Vergleichsportale für den besten Preis in deiner Region. Achte dabei nicht nur auf den Bonus, sondern auf den Grundpreis. Ein Wechsel ist heute sicher und unkompliziert. Der neue Anbieter übernimmt meist alle Formalitäten für dich.
+Nutze neutrale Vergleichsportale, um die Preise für deine Region zu vergleichen. Achte dabei nicht nur auf den Bonus, sondern auf den Grundpreis. Ein Wechsel ist heute sicher und unkompliziert. Der neue Anbieter übernimmt meist alle Formalitäten für dich.
 
 ### Was mache ich, wenn ich beim Jahres-Check keine Einsparungen finde?
 

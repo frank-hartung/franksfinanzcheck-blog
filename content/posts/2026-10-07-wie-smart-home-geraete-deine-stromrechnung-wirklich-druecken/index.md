@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 49cd95640b118366ecdee5a39e92ba0f3baff0c195558eb55e2a0a3e1883d516
-    geprueft_am: 2026-11-23
+    sha256: f240328067d228851611fba0839a18509bb943c17d7fe5cbe6a3642d2ecabe6d
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Energiesparen im Haushalt"

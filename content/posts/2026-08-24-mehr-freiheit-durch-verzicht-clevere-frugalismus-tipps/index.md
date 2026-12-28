@@ -18,8 +18,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 4f41cc46c6f975cad16bebd7d685a8037d332620e9246c6961745384a82dc0da
-    geprueft_am: 2026-11-13
+    sha256: 091834896669b43a48e796feb6df104e6461c3cc30f6d08d58614c67252eda3e
+    geprueft_am: 2026-12-28
 kurzantwort: "Frugalismus bedeutet nicht knauseriger Verzicht, sondern das bewusste Eliminieren von Konsumausgaben ohne Mehrwert. Durch die 50–30–20-Budgetmethode, das Kappen unnötiger Verträge und den automatisierten Vermögensaufbau kann ein monatlicher Überschuss für Notgroschen und ETF-Sparpläne entstehen. Wie hoch er ausfällt, hängt von Einkommen, Fixkosten und Konsum ab."
 
 social_posted: true
@@ -121,7 +121,9 @@ Dann ist meist nichts übrig als Beispielwert. Setze einen Dauerauftrag direkt n
 
 Durch diese **Automatisierung** entfallen Fehlentscheidungen aus „Ich‑hab‑gerade‑kein‑Geld‑mehr“-Situationen. Das ist ein zentraler Baustein, um **[Finanzielle Freiheit](../../posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/)** zu erreichen.
 
-## Typische Ersparnis durch Frugalismus im Jahresvergleich
+## Was Frugalismus im Jahr bringen kann – eine Modellrechnung
+
+Die folgenden Beträge sind Rechenbeispiele für einen Haushalt mit diesen Ausgaben, keine Marktmittel und keine Zusage.
 
 | Maßnahme | Aufwand | Monatliche Ersparnis | Jährliche Ersparnis |
 |:---|:---|:---|:---|

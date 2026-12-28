@@ -22,8 +22,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 91d1c3b08fffa5855688932bdef57986f31ad862c0a03ac58e75e48e7da73e07
-    geprueft_am: 2026-11-13
+    sha256: de1b0fe596d5da9a222dabf03465dd62fcfe5d3dbac94ac0326cf25edb221608
+    geprueft_am: 2026-12-28
 pin_title: "Frugalismus für Einsteiger: 5 Tricks, die sofort funktionieren"
 pin_description: "*Werbung | Frugalismus klingt nach Verzicht – ist aber cleveres Priorisieren: Diese 5 Einsteiger-Tricks zeigen, wie du ohne Verzichtsgefühl 100 € und mehr im Monat freischaufelst. Inklusive der beliebten 30-Tage-Wunschliste. Jetzt starten!"
 pinwand: "Geld sparen im Alltag | Frugalismus-Tipps"
@@ -65,7 +65,7 @@ Im Kern geht es darum, Geld nicht automatisch auszugeben, nur weil es gerade beq
 
 1. Frugalismus heißt nicht Geiz, sondern **bewusste Ausgaben**.
 2. Der größte Hebel liegt fast immer bei **Fixkosten, Verträgen und Alltagsroutinen**.
-3. Ein Tarifcheck bei Strom, Internet oder Versicherungen spart oft mehr als zehn kleine Verbote.
+3. Ein Tarifcheck bei Strom, Internet oder Versicherungen ist meist der größte Hebel im Haushalt.
 4. Einkaufsliste, 30-Tage-Regel und getrennte Spartöpfe machen Sparen im Alltag viel leichter.
 5. Entscheidend ist nicht Perfektion, sondern Wiederholung.
 

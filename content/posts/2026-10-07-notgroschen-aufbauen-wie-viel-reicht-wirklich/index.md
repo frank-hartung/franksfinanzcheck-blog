@@ -19,8 +19,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: fe7946df28f4905e8dcc24e69ff0480598b7e04c851afa46d34292d126928159
-    geprueft_am: 2026-11-13
+    sha256: fc1a60453510eaad1398b7f720ce3415d1bd57cc4a6e345195c33205b3638bb9
+    geprueft_am: 2026-12-28
 pin_title: "Notgroschen aufbauen: Wie viel reicht wirklich?"
 pin_description: "*Werbung | Wie viel Rücklage brauchst du kurzfristig? Trenne unerwartete Ausgaben von geplanten Jahresrechnungen und berechne die Lücke für deinen Haushalt. Rechne einen Einkommensausfall und eine einzelne Reparatur getrennt. Sie belasten das Budget unterschiedlich und müssen nicht dieselbe Zielsumme ergeben."
 quellen:

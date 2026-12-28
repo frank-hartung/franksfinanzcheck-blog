@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: df7d48011a181c9eb5bf197caf67ff84fc7ab668257b5c564c1025f5269f02a8
-    geprueft_am: 2026-11-13
+    sha256: 4a773a12865261ec3590bcca85b7d7b06af19545de1c72296dafd36ef4fd5e12
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Telekommunikationsgesetz § 56 – Vertragslaufzeit, Kündigung"

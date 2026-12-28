@@ -30,8 +30,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: ea1697e01387daf32c3c4a4bb48ffe3070afb55a88fdb7a9ffb267671fd03842
-    geprueft_am: 2026-11-21
+    sha256: e7261a83df94c9e134987cf59c60d361e340f3c791f96e07f73d8000bc39cfaf
+    geprueft_am: 2026-12-28
 faktencheck: 2026-12-07
 kurzantwort: "Vergleiche die Gaskosten über zwei Jahre mit deinem echten Verbrauch, einmal mit und einmal ohne Bonus. Im Normalfall kündigt der neue Anbieter für dich. Nach einer Preiserhöhung kündigst du besser selbst. Der Wechsel ist kostenlos, und die Versorgung läuft weiter."
 quellen:
@@ -74,7 +74,7 @@ Genau diese Frage entscheidet, ob sich der Wechsel lohnt. Der Preis im ersten Ja
 ## Das Wichtigste in Kürze
 
 - Vergleiche die Gesamtkosten bis ins zweite Jahr, einmal mit und einmal ohne Bonus.
-- Der Wechsel ist für Haushalte [kostenlos](https://www.gesetze-im-internet.de/enwg_2005/__20a.html), und das Gas fließt ohne Pause weiter.
+- Der Wechsel ist für Haushalte [kostenlos](https://www.gesetze-im-internet.de/enwg_2005/__20a.html), und das Gas fließt ohne Pause weiter – das ist die gesetzliche Anforderung, nicht eine Zusage des Anbieters.
 - Im Normalfall [kündigt der neue Anbieter](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html) für dich.
 - Nach einer Preiserhöhung kündigst du besser selbst.
 - Vorkasse meidest du: Geht der Anbieter pleite, kann dein Geld weg sein.

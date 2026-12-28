@@ -71,7 +71,7 @@ jobs:
           python-version: "3.12"
 
       - name: Abhängigkeiten installieren
-        run: pip install --quiet --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: pip install --quiet --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       - name: Selbsttest der Wache (Sabotage-Proben)
         run: python3 scripts/beweis_gate.py --selftest

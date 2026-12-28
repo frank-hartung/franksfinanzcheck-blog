@@ -102,7 +102,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
-      - run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r requirements-ci.txt
+      - run: python3 -m pip install -q --disable-pip-version-check --require-hashes --break-system-packages -r requirements-ci.txt
       - name: Crawl4AI-Leseweg optional installieren (Vertrag B2)
         run: |
           # Damit die Diagnose denselben Leseweg sieht wie der Recherche-Job:
@@ -152,7 +152,7 @@ jobs:
         run: |
           # Kein Node/npm: Die Fachprüfung läuft über scripts/llm_client.py
           # (reine Standardbibliothek) mit den Schlüsseln der KI-Redaktion.
-          python3 -m pip install -q --disable-pip-version-check --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+          python3 -m pip install -q --disable-pip-version-check --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
           # Crawl4AI ist optional (Vertrag B2): Scheitert die Installation,
           # läuft der Leseweg über Jina Reader weiter. Kein Abbruch.
           python3 -m pip install -q --disable-pip-version-check \

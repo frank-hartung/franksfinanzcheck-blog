@@ -141,7 +141,7 @@ jobs:
       # Warnung, damit ein kurzer Netzfehler nicht als „erledigt" zählt.
       # ------------------------------------------------------------
       - name: PyYAML aus dem geprüften CI-Lock installieren
-        run: python3 -m pip install -q --disable-pip-version-check --require-hashes -r requirements-ci.txt
+        run: python3 -m pip install -q --disable-pip-version-check --require-hashes --break-system-packages -r requirements-ci.txt
 
       - name: Kanalmatrix der Faktenfrische auf Lebendigkeit prüfen
         run: python3 scripts/kanalmatrix_wache.py

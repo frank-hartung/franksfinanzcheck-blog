@@ -90,7 +90,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
-      - run: pip install --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+      - run: pip install --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
       - name: Verify sitemap AND article HTML; retry CDN propagation
         id: receipt
         continue-on-error: true

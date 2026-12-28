@@ -18,8 +18,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: d19933f723c037941d47eee9056e63d7a0874af0e1687ead9227def392943557
-    geprueft_am: 2026-11-13
+    sha256: 8e46926f498c0e0790bee69e2c44987ad6896a1862238edf28cca00f57eea10b
+    geprueft_am: 2026-12-28
 kurzantwort: "Ein Anbieterwechsel bei Internet und DSL ist heute meist ein Verwaltungsprozess, kein Technikdrama. Ob er sich lohnt, zeigt der Effektivpreis aus Grundgebühr, Bonus und Routerkosten über 24 Monate. Lass den Wechsel möglichst über den neuen Anbieter laufen und schau nicht nur auf die erste Rabattphase."
 
 social_posted: true

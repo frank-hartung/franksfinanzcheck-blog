@@ -17,8 +17,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 5846d5b5d0f6b4a8661610002c58df4f5c95961a1db3777b050dacfab831fb4d
-    geprueft_am: 2026-11-21
+    sha256: 3fbd6fb1a0aad3b63b47033cf39842e9c843879d7441e290a872cdac89e39d4c
+    geprueft_am: 2026-12-28
 kurzantwort: "Eine Gaspreisgarantie schützt nur die Preisteile, die dein Vertrag nennt. Vergleiche den Grund der Erhöhung mit dieser Klausel und notiere das Datum. Widerspricht die Erhöhung deiner Garantie, widersprichst du. Ist sie zulässig, prüfst du dein Sonderkündigungsrecht."
 social_posted: true
 keywords: ["Preisgarantie Gas", "Gaspreissprünge", "Gastarif wechseln", "Heizkosten senken", "Gasvergleich", "Gaspreisgarantie", "Preiserhöhung", "Gaspreis trotz Garantie erhöht"]
@@ -73,7 +73,7 @@ Ob die Erhöhung in Ordnung ist, klärst du mit zwei Unterlagen: dem Schreiben u
 - Eine Garantie schützt nur die Preisteile, die im Vertrag stehen.
 - Ein höherer **Abschlag** ist noch keine Preiserhöhung.
 - Außerhalb der Grundversorgung muss dich dein Anbieter mindestens einen Monat vorher informieren.
-- Bei einer einseitigen Preisänderung hast du grundsätzlich ein Sonderkündigungsrecht. Es gibt Ausnahmen.
+- Bei einer einseitigen Preisänderung hast du grundsätzlich ein Sonderkündigungsrecht, sofern sie nach § 41 EnWG zulässig ist. Es gibt Ausnahmen.
 - Verstößt die Erhöhung gegen deine Garantie, widersprich schriftlich.
 - Willst du wechseln, kündige selbst und mit Nachweis.
 

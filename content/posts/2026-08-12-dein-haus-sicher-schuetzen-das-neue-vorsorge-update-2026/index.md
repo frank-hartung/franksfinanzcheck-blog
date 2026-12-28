@@ -20,8 +20,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 78b5bee5a32147a1399ef1e4f0633f43ce7d59f7edb9aa5be0a6bc097e36aeb3
-    geprueft_am: 2026-11-13
+    sha256: 9a2afb4d892d6c6fed3b6facfb854b1165d3e1f10f362e579bfc234a2508d6a5
+    geprueft_am: 2026-12-28
 kurzantwort: "Guter Schutz für dein Zuhause hat drei Teile: die passende Police für Gebäude oder Hausrat, einen Schutz gegen Naturgefahren und eine Summe, die zum heutigen Wert passt. Alte Verträge lassen gerade bei Starkregen und Rückstau Lücken. Wer seine Klauseln kennt, steht besser da und zahlt oft nicht mehr."
 social_posted: true
 keywords: ["Dein Haus sicher schützen", "Hausversicherung", "Hausratversicherung", "Elementarschadenversicherung", "Wohngebäudeversicherung", "Unterversicherung vermeiden", "Vorsorge-Update", "Haus Schutz Kosten"]

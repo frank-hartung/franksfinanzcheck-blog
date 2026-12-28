@@ -39,7 +39,12 @@ on:
 
 permissions:
   contents: write        # Release-Asset-Upload + Commit/Push der Branch
-  pull_requests: write   # PR anlegen (gh pr create) – contents:write allein reicht nicht
+  # GitHub kennt nur `pull-requests` (mit Bindestrich). Mit Unterstrich ist
+  # die ganze Workflow-Datei ungültig – genau das hat diesen Workflow auf
+  # JEDEM Push scheitern lassen ("failed to parse workflow: Unexpected value
+  # 'pull_requests'") und den Bau eines selbstständigen Wheels unmöglich
+  # gemacht (#1753).
+  pull-requests: write   # PR anlegen (gh pr create) – contents:write allein reicht nicht
 
 concurrency:
   group: pillow-patchwerk
@@ -69,11 +74,17 @@ jobs:
         # vorgefertigte cp312-Wheels und hat daher die C-Build-Abhängigkeiten
         # nicht installiert – ohne diese Schicht scheitert der Compile an
         # `RequiredDependencyException: zlib` (fail-closed, wie es sein soll).
+        # KEIN `libraqm-dev` (27.12.2026, #1753): Damit linkte das Wheel
+        # gegen `libraqm.so.0`; die Basisfamilie der Läufer hat die
+        # Bibliothek nicht, und der Deploy stand zwei Tage an einem
+        # ImportError. Ohne das Paket entsteht die Bindung nicht – und
+        # `pillow_patchwerk.py` beweist es am fertigen Wheel. Das Zeichnen
+        # bleibt gleich: der Renderer erzwingt BASIC-Layout.
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
             zlib1g-dev libjpeg-dev libpng-dev libtiff-dev \
-            libfreetype6-dev libraqm-dev libwebp-dev \
+            libfreetype6-dev libwebp-dev \
             liblcms2-dev libopenjp2-7-dev
 
       - name: Werkzeug-Selbsttest (Logik, ohne C-Compiler)
@@ -126,8 +137,14 @@ jobs:
           [ -f "$WHEEL" ] || { echo "::error::Wheel nicht gefunden: $WHEEL"; exit 1; }
           # Idempotenz: liegt der Draft schon, kein zweiter Release.
           if gh release view "$TAG" --json isDraft,name >/dev/null 2>&1; then
-            echo "Draft-Release $TAG existiert bereits – Asset wird ergänzt."
-            gh release upload "$TAG" "$WHEEL"
+            echo "Draft-Release $TAG existiert bereits – Asset wird ersetzt."
+            # `--clobber` (27.12.2026): Der Asset-Name ist bei jedem Bau
+            # derselbe (`pillow-13.0.1-cp312-cp312-linux_x86_64.whl`) – ohne
+            # clobber bricht der Upload mit „already exists" ab (Lauf
+            # 52165767312), und genau das war der letzte Schritt vor dem Pin.
+            # Der Pin wird im selben Lauf neu gesetzt (Schritt danach), die
+            # Lücke ist also der Upload selbst.
+            gh release upload "$TAG" "$WHEEL" --clobber
             ASSET_URL="https://github.com/${REPO}/releases/download/${TAG}/$(basename "$WHEEL")"
           else
             gh release create "$TAG" \

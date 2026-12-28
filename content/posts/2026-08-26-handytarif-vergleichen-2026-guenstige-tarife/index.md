@@ -18,8 +18,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 23f7d492dde61f259fca6412fc543b2a60f622cb24f3faa6a2ba035d2fe324ab
-    geprueft_am: 2026-11-21
+    sha256: ca00ac5c972800961f500012d5790133acb8b444980c2de2d788142ed73e6c21
+    geprueft_am: 2026-12-28
 kurzantwort: "Prüfe den Datenverbrauch auf deinen letzten Rechnungen und die Netzabdeckung an deinen üblichen Aufenthaltsorten. Vergleiche passende Angebote über dieselbe Laufzeit, einschließlich Anschlussgebühr und Preis nach Ablauf eines Rabatts."
 
 social_posted: true

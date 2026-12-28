@@ -564,7 +564,7 @@ idna==3.20 \
     --hash=sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c
     # via requests
 pillow @ https://github.com/frank-hartung/franksfinanzcheck-blog/releases/download/pillow-13.0.1/pillow-13.0.1-cp312-cp312-linux_x86_64.whl \
-    --hash=sha256:404313c0d12966c833e29b65233b18d81927f86913f96f5458ad4516c6f88bc2
+    --hash=sha256:1b5096c92e23ac5bb06420cdd45fdfa246181778f4e3310f84c946d580bf2dd5
     # via -r requirements-ci.in
 pillow-avif-plugin==1.6.0 \
     --hash=sha256:04f7efc2bd261331fbf946b8481b48d06e82bf69b14d32e5ee13d1fda6bca5e5 \

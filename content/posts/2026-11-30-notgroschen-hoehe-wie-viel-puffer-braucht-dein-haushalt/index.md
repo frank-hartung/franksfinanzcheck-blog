@@ -31,8 +31,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 4ad48ff9c7f47e03f3fb2ab08568c6834c0d5a58bf3ba59e1aa8a7d44a247ffc
-    geprueft_am: 2026-11-30
+    sha256: d7a15da65e21c74c054f3cbe3fcc56ecc26671d21a00958b5b65f1bf691a4d7f
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "EZB aktualisiert makroprudenzielle Strategie für den Bankensektor und legt Fokus auf Aufbau freigebbarer Kapitalpuffer"

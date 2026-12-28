@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 77e177bbe6e12d1becc5439d066a84f57f1767245e34db8dfa648d34261ef7f1
-    geprueft_am: 2026-11-13
+    sha256: b578b987edfcaa7a51127eb6dc411ee4a5d8564bfc04c0181ac4368859ed2520
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Bundesnetzagentur – Arten der Energiebelieferung"

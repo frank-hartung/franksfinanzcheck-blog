@@ -18,8 +18,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 6977b6bf039c58ab815a18dda3b085b2db1e77f6741710dd3aee268c17e6476f
-    geprueft_am: 2026-11-13
+    sha256: 949860505cfe223afd0f61cdcc0d8a6b876a7a5c0bffe8d3975031ab84b0e909
+    geprueft_am: 2026-12-28
 kurzantwort: "Um dein WLAN spürbar zu verbessern, platziere den Router zentral und frei auf mindestens 1 Meter Höhe, trenne 2,4-GHz- und 5-GHz-Frequenzbänder und nutze bei größeren Wohnungen ein modernes Mesh-System. Dadurch steigt die nutzbare Datenrate in abgelegenen Räumen oft von unter 20 Mbit/s auf über 180 Mbit/s."
 
 social_posted: true

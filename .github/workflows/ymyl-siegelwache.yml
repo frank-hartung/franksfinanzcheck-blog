@@ -31,7 +31,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Abhängigkeiten installieren
-        run: python3 -m pip install -q --require-hashes -r requirements-ci.txt
+        run: python3 -m pip install -q --require-hashes --break-system-packages -r requirements-ci.txt
       - name: Siegel- und Schreibschutz testen
         run: |
           python3 -m unittest scripts.tests.test_ymyl_siegel_wache scripts.tests.test_ymyl_write_contract scripts.tests.test_metadaten_wache scripts.tests.test_editorial_review_gate

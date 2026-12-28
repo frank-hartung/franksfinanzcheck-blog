@@ -18,8 +18,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 59ccb59226887bb6574f7e23fcddf9cfe70f33117cf49c5640b5aba582327555
-    geprueft_am: 2026-11-13
+    sha256: 9ff84f95b0eee6b2c498cf192402856a8a9dbf04d85bb3fbe4cfd4231749f5ee
+    geprueft_am: 2026-12-28
 quellen:
   - titel: "BDEW-Strompreisanalyse: Haushaltsstrompreis 2026 bei 37,3 ct/kWh"
     url: "https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/"

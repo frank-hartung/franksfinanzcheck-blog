@@ -22,8 +22,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 2204bbc60d8991fe442eeb86d241bb0372fa6903b56b477024466747377ee0a6
-    geprueft_am: 2026-11-13
+    sha256: 02c2e308ba3c96ca0318acad0720cb2d0355812b5cfd01305456a4e305ededc3
+    geprueft_am: 2026-12-28
 kurzantwort: "Für den Spätsommer-Check reichen 60 Minuten: 15 Minuten Rechnung und Vertrag prüfen, 10 Minuten Zähler dokumentieren, 25 Minuten Heizkörper und Thermostate kontrollieren und 10 Minuten Maßnahmen sortieren. Ob du hunderte Euro sparst, hängt vom Ausgangstarif und Zustand der Heizung ab; ein fester Betrag lässt sich seriös nicht versprechen."
 quellen:
   - titel: "BDEW-Gaspreisanalyse August 2026"

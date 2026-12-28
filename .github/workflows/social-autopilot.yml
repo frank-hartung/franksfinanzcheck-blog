@@ -83,7 +83,7 @@ jobs:
 
       - name: Abhängigkeiten installieren
         run: |
-          python3 -m pip install -q --disable-pip-version-check --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" \
+          python3 -m pip install -q --disable-pip-version-check --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt" \
             || python3 -m pip install -q --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       # Fail-closed: Eine blinde Wache postet nichts. Der Selbsttest

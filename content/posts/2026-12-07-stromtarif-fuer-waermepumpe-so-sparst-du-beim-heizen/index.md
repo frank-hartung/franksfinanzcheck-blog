@@ -26,8 +26,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 4e854a610955bb4a594f0226b9ee5aef75744bd0bc632f8ff640f0d643f89134
-    geprueft_am: 2026-12-08
+    sha256: af781dbad95fcc5b14755db2626695f54fc7a4cbd8f0739c463fa99e54fc398d
+    geprueft_am: 2026-12-28
 kurzantwort: "Wähle einen Wärmepumpentarif mit Niedertarif‑Stunden; dort kostet 1 kWh etwa 28 ct / kWh, der Grundtarif liegt bei 38 ct / kWh. Damit senkst du deine Heizkosten um rund 30 % im Jahresvergleich. Achte auf einen hohen Anteil erneuerbarer Energie, um die Preise langfristig stabil zu halten."
 ---
 

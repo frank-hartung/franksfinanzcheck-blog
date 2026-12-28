@@ -29,9 +29,20 @@ on:
         description: "Nur zeigen, was gerendert würde (schreibt nichts)"
         type: boolean
         default: false
+      max:
+        description: "Höchstens so viele Cover je Lauf (0 = alle). Portionen statt Abbruch."
+        required: false
+        default: "12"
+      pruefen:
+        description: "Nur messen: ist der Bestand reproduzierbar? (rendert nichts)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+  # Die Kette stößt ihre nächste Portion selbst an, solange die
+  # Warteschlange gefüllt ist (27.12.2026, 160 Cover offen).
+  actions: write
 
 concurrency:
   group: cover-neu-rendern
@@ -50,7 +61,10 @@ jobs:
     # Varianten (JPEG/WebP/AVIF in allen Breiten) für zehn Cover braucht
     # deutlich länger als mit dem PyPI-Wheel. Das ist Rechenzeit, kein Hänger;
     # ein zu kleines Limit macht daraus einen Abbruch.
-    timeout-minutes: 180
+    # 300 Minuten (27.12.2026, gemessen): Ein Renderwechsel betrifft den
+    # ganzen Bestand – 184 Cover werden gemessen, gerendert und erneut
+    # gemessen. Mit 180 Minuten war der Lauf am Limit, nicht am Ziel.
+    timeout-minutes: 300
 
     steps:
       - name: Repository auschecken
@@ -77,14 +91,18 @@ jobs:
       - name: Pillow-Lauffähigkeit (der Renderer muss laden, sonst kein Rendern)
         # Das Patchwerk-Wheel bindet `libraqm.so.0` dynamisch – die Bibliothek
         # gehört deklariert (Vorgang DEPLOY-BLOCKADE-LIBRAQM, 27.12.2026).
-        run: |
-          sudo apt-get install -y -qq libraqm0
-          python3 scripts/pillow_lauffaehigkeit.py --pruefen
+        run: python3 scripts/pillow_lauffaehigkeit.py --pruefen
+
+      - name: Bestand messen (nur mit `pruefen`)
+        if: ${{ inputs.pruefen }}
+        run: python3 scripts/ki_cover_herkunft.py --pruefen
 
       - name: Cover neu rendern und Belege nachziehen
+        if: ${{ !inputs.pruefen }}
         env:
           NUR: ${{ inputs.nur }}
           TROCKEN: ${{ inputs.trocken }}
+          MAX: ${{ inputs.max }}
         run: |
           set -o pipefail
           ARGS=""
@@ -92,6 +110,14 @@ jobs:
           if [ "$TROCKEN" = "true" ]; then
             python3 scripts/cover_neu_rendern.py --trocken $ARGS
           else
+            # Portion statt Abbruch (27.12.2026): Ein Renderwechsel betrifft
+            # 184 Cover; der unbeschleunigte Renderer braucht dafür Stunden.
+            # Je Lauf eine gebundene Portion, die Warteschlange
+            # (`data/cover_render_queue.json`) trägt den Rest in den nächsten
+            # Lauf. Die Abschlussmessung läuft als eigener Lauf (`pruefen`).
+            if [ -n "$MAX" ] && [ "$MAX" != "0" ]; then
+              ARGS="$ARGS --max $MAX --ohne-pruefung"
+            fi
             # `< /dev/null`: Ein Skript, das je nach Umgebung auf stdin wartet,
             # wird hier zum Hänger ohne Meldung – das hat den ersten Lauf
             # 40 Minuten gekostet (Lauf 52141895147).
@@ -99,6 +125,7 @@ jobs:
           fi
 
       - name: Änderungen prüfen und committen (nur bei grüner Wache)
+        if: ${{ !inputs.pruefen }}
         env:
           TROCKEN: ${{ inputs.trocken }}
         run: |
@@ -119,7 +146,37 @@ jobs:
           # danach grün gesehen hat (der Schritt davor bricht sonst ab).
           # Bilddatei, Beleg im Frontmatter und Manifest gehen gemeinsam –
           # getrennt wären beide wertlos.
+          git add -A -- data/cover_render_queue.json 2>/dev/null || true
           git commit \
-            -m "chore(covers): Renderwechsel ausgeführt – Cover neu gerendert, Belege nachgezogen" \
+            -m "chore(covers): Renderwechsel ausgeführt – Portion neu gerendert, Belege nachgezogen" \
             -m "Entscheidung der Reproduktionswache (ki_cover_herkunft.py --pruefen): 'Bild weicht vom Renderer ab – neu rendern oder Beleg zurückziehen'. Gewählt: neu rendern mit dem gepinnten Renderer – das Patchwerk-Wheel 13.0.1 bringt eine eigene FreeType mit (Vorgang DEPLOY-BLOCKADE-LIBRAQM-HIGHEND-2026-12-27.md). Die Wache war nach dem Rendern grün; sonst hätte dieser Lauf nicht committet."
-          git push  # push-wache: ausnahme – Der Commit wird oben im selben Schritt per Reproduktionswache bewiesen; ein Rebase im Push (git_sync) wuerde genau diesen bewiesenen Baum umschreiben und den Beweis entwerten. Schlaegt der Push wegen eines parallelen Laufs fehl, ist der Lauf rot und wird neu dispatched.
+          # BEFUND (28.12.2026, Lauf 52202760721): Das Rendern war fertig,
+          # der Push scheiterte, weil ein anderer Bot während der ~15 Minuten
+          # auf main committet hatte – die Arbeit war weg. Erst aufholen,
+          # dann schieben; ein Rebase-Konflikt bleibt ein harter Fehler.
+          git fetch --quiet origin main
+          if ! git rebase --quiet origin/main; then
+            git rebase --abort || true
+            echo "::error title=Cover-Neu-Rendern::Rebase auf main scheiterte – Portion nicht committet (kein Datenverlust in der Arbeitsdatei, aber in diesem Lauf)"
+            exit 1
+          fi
+          git push  # push-wache: ausnahme – Dieser Schritt holt selbst auf (fetch+rebase oben, harter Fehler bei Konflikt) und schiebt danach; git_syncs Auto-Heilungsrunden wuerden einen Konflikt an binaeren Cover-Dateien verdecken statt ihn hart zu melden.
+
+      - name: Nächste Portion anstoßen (die Warteschlange arbeitet sich ab)
+        if: ${{ !inputs.pruefen && !inputs.trocken }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAX: ${{ inputs.max }}
+        run: |
+          set -euo pipefail
+          OFFEN=$(python3 -c "import json;print(len(json.load(open('data/cover_render_queue.json')).get('offen',[])))" 2>/dev/null || echo 0)
+          # Sicherung gegen eine Endlosschleife: Es geht nur weiter, wenn
+          # dieser Lauf wirklich Bilder geändert hat. Ein Lauf ohne Wirkung
+          # (Renderfehler, gleiche Bytes) beendet die Kette – dann ist ein
+          # Mensch gefragt, nicht eine Schleife.
+          if [ -n "$(git show --stat --oneline HEAD -- static/images)" ] && [ "$OFFEN" -gt 0 ]; then
+            echo "Offen: $OFFEN – nächste Portion wird angestoßen."
+            gh workflow run cover-neu-rendern.yml --ref main -f "max=$MAX"
+          else
+            echo "Kette beendet (offen: $OFFEN, Bilder geändert: nein)."
+          fi

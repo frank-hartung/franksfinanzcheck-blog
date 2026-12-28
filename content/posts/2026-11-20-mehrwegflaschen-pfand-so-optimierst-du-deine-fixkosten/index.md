@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: dfda5ef1332cd8d0921700de6b3e2b26a563d52a32d344abf7ee34fdb92bf99d
-    geprueft_am: 2026-11-21
+    sha256: e8f271d6471134257b98387aa4dc630ff25b3559024f9b9a547852bf1d1a5bc0
+    geprueft_am: 2026-12-28
 kurzantwort: "Mehrwegflaschen-Pfand bindet im Haushalt laufend bares Geld, das erst bei der Rückgabe wieder frei wird. Wer leere Gebinde mit festem Sammelplatz bei jedem Einkauf zurückbringt und Pfandbons sofort an der Kasse einlöst, vermeidet unnötige Verluste im Haushaltsbudget."
 quellen:
   - id: "Q1"
@@ -182,7 +182,7 @@ Es geht nicht um Verzicht. Es geht um Effizienz. Wer clever einkauft und konsequ
 
 In der Diskussion um Getränke sparen taucht oft die Frage nach der Verpackung auf. Mehrwegflaschen können bis zu 50-mal wiederbefüllt werden (Annahme bei Glas). PET-Mehrweg schafft etwa 25 Zyklen (Annahme).
 
-Das spart Energie bei der Herstellung. Einwegflaschen werden zwar recycelt, aber der Prozess ist energieintensiver. Für deine Finanzen ist Mehrweg oft stabil. Die Pfandsätze ändern sich selten. 
+Das spart Energie bei der Herstellung. Einwegflaschen werden zwar recycelt, aber der Prozess ist energieintensiver. Für deine Finanzen ist Mehrweg oft stabil. Die Pfandsätze ändern sich selten – das ist eine Erfahrung, keine Zusage. 
 
 Einwegflaschen haben oft einen höheren Pfandsatz von 0,25 € (Modellrechnung). Das fühlt sich bei der Rückgabe nach mehr Geld an. Doch oft ist der Produktpreis bei Einweggetränken im Discounter niedriger. Hier musst du genau rechnen.
 

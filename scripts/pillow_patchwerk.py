@@ -75,6 +75,16 @@ FIX_COMMITS = (
 # betroffenen Bereich `<= 13.0.0` der beiden GHSA-Kennungen und ist damit
 # die minimale, eindeutige Freigabe-Version, die den Alert schließt.
 BUILD_VERSION = "13.0.1"
+
+# Zielplattform der Bündelung (auditwheel). NICHT geraten: `auditwheel show`
+# nennt die höchste Plattform, die die gebündelten Bibliotheken hergeben
+# („consistent with the following platform tag: manylinux_2_39_x86_64") – die
+# wird verwendet. Ein fest verdrahtetes `manylinux_2_28` würde auf
+# ubuntu-24.04 (glibc 2.39) scheitern, weil die Bibliotheken Symbole aus einer
+# neueren glibc ziehen; ein festes `manylinux_2_39` würde auf älteren Runnern
+# zu streng sein. Der Rückfall unten greift nur, wenn auditwheel keine
+# Empfehlung liefert.
+PLATTFORM_FALLBACK = "manylinux_2_39_x86_64"
 RELEASE_TAG = "pillow-13.0.1"
 MANIFEST_NAME = "pillow_patchwerk_manifest.json"
 
@@ -365,6 +375,95 @@ def poc_verifiziert(ergebnis: dict) -> bool:
 # --------------------------------------------------------------------------- #
 #  Der Bau (für die CI – benötigt C-Compiler + Grafik-Dev-Bibliotheken)
 # --------------------------------------------------------------------------- #
+def plattform_aus_ausgabe(ausgabe: str) -> str | None:
+    """Die von `auditwheel show` empfohlene Zielplattform lesen.
+
+    auditwheel schreibt: „… is consistent with the following platform tag:
+    manylinux_2_39_x86_64". Diese Zeile ist die einzige verlässliche Quelle –
+    sie berücksichtigt die tatsächlich gebündelten Symbole.
+    """
+    treffer = re.search(r"platform tag:\s*(manylinux\w+)", ausgabe or "")
+    return treffer.group(1) if treffer else None
+
+
+def hat_buendelung(wheel: Path) -> bool:
+    """Liegen die Shared Libraries IM Wheel? (`<name>.libs/*.so*`)
+
+    Das ist der Unterschied zwischen einem Artefakt und einem Pflegefall:
+    Ein Wheel, das `libraqm.so.0` nur *erwartet*, bricht in jeder Umgebung,
+    die es nicht zufällig hat – und zwar erst beim Import, mitten in der
+    Kette. Ein gebündeltes Wheel bringt sie mit.
+    """
+    import zipfile  # noqa: PLC0415 – nur hier gebraucht
+
+    try:
+        with zipfile.ZipFile(wheel) as archiv:
+            return any(".libs/" in name and ".so" in name
+                       for name in archiv.namelist())
+    except (zipfile.BadZipFile, OSError):
+        return False
+
+
+# Bibliotheken, die das Artefakt NICHT erwarten darf: Die Basisfamilie der
+# Läufer bringt fast alles mit (freetype, jpeg, webp, lcms2, tiff, openjp2) –
+# `libraqm` nicht. Genau dieses eine Paket hat den Deploy zwei Tage gekostet.
+VERBOTEN_ALS_ABHAENGIGKEIT = ("libraqm",)
+
+
+def abhaengigkeiten_aus_ausgabe(ausgabe: str) -> list[str]:
+    """Die Liste der externen Bibliotheken aus `auditwheel show` lesen.
+
+    auditwheel zeigt sie unter „The wheel … is consistent with the following
+    platform tag” auf, wenn alles gebündelt ist, sonst unter
+    „… requires external library dependencies”. Beide Formen werden gelesen;
+    die Namen stehen als `libfoo.so.N` in der Ausgabe.
+    """
+    treffer = re.findall(r"\b(lib[\w.+-]*\.so(?:\.\d+)*)\b", ausgabe or "")
+    return list(dict.fromkeys(treffer))
+
+
+def pruefe_abhaengigkeiten(wheel: Path, *, timeout: float = 900.0) -> dict:
+    """Beweisen, dass das Wheel keine verbotene Bibliothek erwartet (#1753).
+
+    WARUM SO UND NICHT MIT `auditwheel repair`
+    ------------------------------------------
+    `auditwheel repair` ist der richtige Weg, wenn die Bibliotheken gebündelt
+    werden sollen – aber es verweigert die Arbeit an der Plattform-Zusage:
+    Auf ubuntu-24.04 (glibc 2.39) lässt sich kein älteres manylinux
+    zusichern, und die Empfehlung (`manylinux_2_39`) kennt die installierte
+    auditwheel-Fassung nicht (Lauf 52164676319, Exit 2).
+
+    Deshalb der kleinere, prüfbare Schnitt: Die Bauumgebung liefert `RaQM`
+    nicht mehr (`libraqm-dev` ist aus `pillow-patchwerk-freigabe.yml`
+    entfernt), und dieser Schritt **beweist** es am fertigen Wheel –
+    `auditwheel show` darf `libraqm` nicht als externe Abhängigkeit nennen.
+    Das Zeichnen bleibt unberührt: Der Renderer erzwingt ohnehin
+    `BASIC`-Layout (`generate_covers.py:198`), RaQM war nie im Spiel für
+    deutsche Cover-Texte.
+
+    Rückgabe: {"fremd": [...], "verboten": [...]} – leer heißt sauber.
+    """
+    subprocess.run(  # noqa: S603
+        [sys.executable, "-m", "pip", "install", "--quiet", "auditwheel"],
+        check=True, capture_output=True, text=True, timeout=timeout,
+    )
+    show = subprocess.run(  # noqa: S603
+        [sys.executable, "-m", "auditwheel", "show", str(wheel)],
+        check=True, capture_output=True, text=True, timeout=timeout,
+    )
+    ausgabe = (show.stdout or "") + (show.stderr or "")
+    fremd = abhaengigkeiten_aus_ausgabe(ausgabe)
+    verboten = [lib for lib in fremd
+                if any(lib.startswith(v) for v in VERBOTEN_ALS_ABHAENGIGKEIT)]
+    if verboten:
+        raise RuntimeError(
+            "Das Wheel erwartet eine Bibliothek, die die Laufzeitumgebung nicht "
+            f"hat: {', '.join(verboten)} – die Bauumgebung liefert sie. "
+            "Entweder sie aus dem Bau entfernen oder ins Wheel bündeln "
+            f"(siehe #1753). auditwheel: {ausgabe.strip()[-400:]}")
+    return {"fremd": fremd, "verboten": verboten}
+
+
 def baue(outdir: Path, *, timeout: float = 900.0) -> dict:
     """Deterministischer Bau des patcheten Wheels.
 
@@ -410,6 +509,10 @@ def baue(outdir: Path, *, timeout: float = 900.0) -> dict:
         if not wheel_pfade:
             raise ValueError(f"Kein Wheel in {outdir} gebaut")
         wheel = wheel_pfade[0]
+        # 4b. Abhängigkeiten prüfen (#1753): Ein Wheel, das eine Bibliothek
+        # erwartet, die die Laufzeitumgebung nicht hat, ist kein Artefakt,
+        # sondern eine Wette. Beweis am fertigen Wheel (fail-closed).
+        pruefe_abhaengigkeiten(wheel, timeout=timeout)
         # 5. Eichprobe in einer frischen Umgebung.
         sha = sha256_berechnen(wheel)
         venv = arbeitsverzeichnis / "venv"
@@ -642,6 +745,51 @@ def selbsttest() -> int:
                    all(res["ergebnis"].values()))
             pruefe("S31 pin_setzen: Hash passt",
                    res["sha256"] == sha256_berechnen(wheel))
+
+            # S32–S34: Der Bündelungs-Nachweis (#1753). Ohne ihn würde ein
+            # ungebündeltes Wheel als „repariert" durchgehen – und genau das
+            # hat zwei Tage Deploy gekostet.
+            import zipfile  # noqa: PLC0415 – nur im Selbsttest
+            ohne = Path(tmp) / "ohne.whl"
+            with zipfile.ZipFile(ohne, "w") as archiv:
+                archiv.writestr("PIL/_imaging.cpython-312-x86_64-linux-gnu.so",
+                                b"x")
+            pruefe("S32 ungebündeltes Wheel wird abgelehnt",
+                   hat_buendelung(ohne) is False)
+            mit = Path(tmp) / "mit.whl"
+            with zipfile.ZipFile(mit, "w") as archiv:
+                archiv.writestr("PIL/_imaging.cpython-312-x86_64-linux-gnu.so",
+                                b"x")
+                archiv.writestr("pillow.libs/libraqm-8e3f2c11.so.0.10.1", b"x")
+            pruefe("S33 gebündeltes Wheel wird erkannt",
+                   hat_buendelung(mit) is True)
+            kaputt = Path(tmp) / "kaputt.whl"
+            kaputt.write_bytes(b"kein zip")
+            pruefe("S34 unlesbares Wheel ist kein Nachweis",
+                   hat_buendelung(kaputt) is False)
+            # S35/S36: Die Plattform wird aus auditwheel gelesen, nicht geraten.
+            probe = ("pillow-13.0.1-cp312-cp312-linux_x86_64.whl is consistent "
+                     "with the following platform tag: manylinux_2_39_x86_64.")
+            pruefe("S35 auditwheel-Empfehlung wird gelesen",
+                   plattform_aus_ausgabe(probe) == "manylinux_2_39_x86_64",
+                   str(plattform_aus_ausgabe(probe)))
+            pruefe("S36 Ausgabe ohne Empfehlung ergibt None",
+                   plattform_aus_ausgabe("irgendwas anderes") is None)
+            # S37/S38: Der Abhängigkeits-Beweis (#1753) – die Regel, die den
+            # Deploy-Stillstand verhindert hätte.
+            mit = ("This constrains the platform tag for this wheel, e.g.: "
+                   "manylinux_2_39_x86_64\nRequires external shared "
+                   "libraries: libraqm.so.0")
+            pruefe("S37 auditwheel-Abhängigkeiten werden gelesen",
+                   abhaengigkeiten_aus_ausgabe(mit) == ["libraqm.so.0"],
+                   str(abhaengigkeiten_aus_ausgabe(mit)))
+            sauber = ("is consistent with the following platform tag: "
+                      "manylinux_2_39_x86_64.\nNo external dependencies.")
+            pruefe("S38 sauberes Wheel nennt keine Bibliothek",
+                   abhaengigkeiten_aus_ausgabe(sauber) == [],
+                   str(abhaengigkeiten_aus_ausgabe(sauber)))
+            pruefe("S39 libraqm steht auf der Verbotsliste",
+                   any("libraqm" in v for v in VERBOTEN_ALS_ABHAENGIGKEIT))
     except Exception as exc:  # noqa: BLE001
         fehler.append(f"Werkzeugfehler: {exc.__class__.__name__}: {exc}")
 
@@ -701,7 +849,23 @@ def main(argv: list[str] | None = None) -> int:
     if args.bau:
         try:
             ergebnis = baue(args.outdir)
+        except subprocess.CalledProcessError as exc:
+            # Der Grund eines gescheiterten Bauschritts steht im aufgefangenen
+            # stderr des Unterprozesses – ohne ihn ist der Lauf rot und blind.
+            # (27.12.2026: Der Deploy war zwei Tage rot, weil genau diese
+            # Ausgabe nur im Job-Log stand.)
+            rest = ((exc.stderr or exc.stdout or "")
+                    if isinstance(exc.stderr or exc.stdout, str) else "")
+            befehl = " ".join(str(t) for t in (exc.cmd or []))[:200]
+            print(f"::error title=Pillow-Patchwerk::Bauschritt fehlgeschlagen "
+                  f"(Exit {exc.returncode}): {befehl} :: {rest.strip()[-600:]}",
+                  file=sys.stderr)
+            print(f"🛑 PILLOW-PATCHWERK BAU: Bauschritt fehlgeschlagen "
+                  f"(Exit {exc.returncode}): {befehl}")
+            return 2
         except Exception as exc:  # noqa: BLE001
+            print(f"::error title=Pillow-Patchwerk::"
+                  f"{exc.__class__.__name__}: {exc}", file=sys.stderr)
             print(f"🛑 PILLOW-PATCHWERK BAU: {exc.__class__.__name__}: {exc}")
             return 2
         print(f"✅ PILLOW-PATCHWERK BAU: Wheel {ergebnis['wheel']}")

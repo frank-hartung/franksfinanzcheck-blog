@@ -18,8 +18,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 43779efcbcb3340cfc0136c73ce9565be18fb1707c003159c184c58627d6c815
-    geprueft_am: 2026-11-13
+    sha256: e0a95888349795299f554408d821ccdcb21be7d7cec1d8662aa0bc4f144ce0f8
+    geprueft_am: 2026-12-28
 kurzantwort: "Prüfe zuerst Verträge mit einem nahen Termin. Der 30. November ist bei Kfz-Policen nur dann maßgeblich, wenn das Versicherungsjahr am 31. Dezember endet und die ordentliche Kündigungsfrist einen Monat beträgt. Heizkosten und Vorräte rechnest du separat mit deinen eigenen Verbrauchsdaten."
 
 social_posted: true

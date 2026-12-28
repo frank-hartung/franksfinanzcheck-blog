@@ -27,8 +27,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 5f109cd223b5f1e02b47a59339309a6fbddeb71095fb52a9e87b87fa0bf5bbf7
-    geprueft_am: 2026-11-13
+    sha256: 2d6d58605d31ebdb9e4d395f3b8e9a7501fb5942143159a288000d009cedb131
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Lieferantenwechsel – Informationen für Verbraucherinnen und Verbraucher"

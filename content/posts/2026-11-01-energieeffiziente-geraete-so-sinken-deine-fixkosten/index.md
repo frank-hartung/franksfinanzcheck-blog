@@ -30,8 +30,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: c12d4f556aa5e517c746219f4ab5e93bef52bc1e786d35559c6b113e4651562b
-    geprueft_am: 2026-11-13
+    sha256: 940b4753c6b91f28a0af63607b742bf058276b43a15766ab209d970049faad36
+    geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
     titel: "Referenzseite bundesnetzagentur.de"
@@ -61,7 +61,7 @@ Lohnt sich der Austausch eines funktionierenden Geräts wirklich? Wie erkennst d
 
 ---
 
-💡 **Schnell‑Tipp von FranksFinanzcheck:** Die besten Tarife findest du über unseren Partner‑Vergleich: [**Stromanbieter vergleichen & wechseln**](/go/strom/)
+💡 **Schnell‑Tipp von FranksFinanzcheck:** Tarife kannst du über unseren Partner‑Vergleich prüfen: [**Stromanbieter vergleichen & wechseln**](/go/strom/)
 _(Dieser Artikel enthält Affiliate‑Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.)_
 
 ## Warum lohnen sich energieeffiziente Geräte für dich?
@@ -91,7 +91,7 @@ Damit du nicht planlos neue Technik kaufst, nutzen wir den 4K‑Prüfpfad. Er hi
 
 ## Was kosten energieeffiziente Geräte im Vergleich?
 
-Die Frage nach den Kosten ist zentral. **Ein hocheffizientes Gerät der Klasse A kostet im Laden oft mehr als ein Modell der Kategorie C oder D.** Viele Käufer greifen dann zum günstigen Preis. Das ist oft ein teurer Fehler. Lass uns das an einem Beispiel durchrechnen. Wir nutzen dafür eine Modellrechnung für einen Kühlschrank.
+Die Frage nach den Kosten ist zentral. **Ein hocheffizientes Gerät der Klasse A kostet im Laden oft mehr als ein Modell der Kategorie C oder D – das ist eine Orientierung, keine Marktstatistik.** Viele Käufer greifen dann zum günstigen Preis. Das ist oft ein teurer Fehler. Lass uns das an einem Beispiel durchrechnen. Wir nutzen dafür eine Modellrechnung für einen Kühlschrank.
 
 **Modellrechnung: Kühlschrank‑Tausch**  
 * **Annahme 1:** Ein alter Kühlschrank verbraucht 350 Kilowattstunden (kWh) pro Jahr.
@@ -103,7 +103,7 @@ Die Frage nach den Kosten ist zentral. **Ein hocheffizientes Gerät der Klasse�
 * **Rechenbeispiel:** Nach 8 Jahren hat sich das Gerät allein durch die Stromersparnis bezahlt gemacht (800 € / 100 € pro Jahr = 8 Jahre).
 * **Ergebnis:** Da ein Kühlschrank oft über ein Jahrzehnt hält, sparst du in der zweiten Lebenshälfte echtes Geld. Jedes Jahr nach dem achten Jahr bleiben 100 € mehr in deiner Tasche (Modellrechnung Ende).
 
-Diese Rechnung zeigt, dass der Preis im Laden nur die halbe Wahrheit ist. Du kaufst dir mit einem effizienten Gerät einen niedrigeren Strompreis für die Zukunft. Das ist wie eine Versicherung gegen steigende Energiepreise. Je teurer der Strom wird, desto schneller rechnet sich dein neues Gerät.
+Diese Rechnung zeigt, dass der Preis im Laden nur die halbe Wahrheit ist. Du kaufst dir mit einem effizienten Gerät einen niedrigeren Strompreis für die Zukunft. Das wirkt wie eine Versicherung gegen steigende Energiepreise – das ist ein Vergleich, keine Zusage. Je teurer der Strom wird, desto schneller rechnet sich dein neues Gerät.
 
 ## Checkliste für deinen Gerätekauf
 

@@ -23,8 +23,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 658a367f80f46ee903beda056320c918d05ba459bca515465ca34f3ce2bde308
-    geprueft_am: 2026-12-04
+    sha256: f6eb83593f13122f5e5fd70839cc293093c949c5d8ccfffb2b913d7f37084365
+    geprueft_am: 2026-12-28
 pin_title: "Heizöl kaufen: Wann ist der beste Zeitpunkt?"
 pin_description: "*Werbung | Heizöl kaufen: Wann ist der beste Zeitpunkt? – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit Rechenbeispielen, Checklisten… Mehr Spartipps auf FranksFinanzcheck! #heizoel #preise #bestellen"
 faktencheck: 2026-12-04

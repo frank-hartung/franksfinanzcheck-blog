@@ -76,7 +76,7 @@ jobs:
       - name: Repository auschecken
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Python-Abhängigkeiten installieren
-        run: python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
       - name: KI-Abschlusswege isoliert testen
         run: python3 -m unittest scripts.tests.test_ki_frist_freigabe -v
 
@@ -91,7 +91,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Python-Abhängigkeiten installieren
-        run: python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
 
       - name: Fristen prüfen + Issues eskalieren
         id: check
@@ -157,7 +157,7 @@ jobs:
         with:
           ref: main
       - name: Python-Abhängigkeiten installieren
-        run: python3 -m pip install -q --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+        run: python3 -m pip install -q --require-hashes --break-system-packages -r "$GITHUB_WORKSPACE/requirements-ci.txt"
       - name: KI-Freigabe nach Tests vorbereiten
         env:
           GH_TOKEN: ${{ github.token }}

@@ -23,8 +23,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 3dc216344a15d7577fe226c9078493f329e7c7c1e7cf745910010692189cf57a
-    geprueft_am: 2026-11-17
+    sha256: 9523bb443388554b8a91928e1a0f076dce273dac82082b6afc02e83c28323a10
+    geprueft_am: 2026-12-28
 pin_title: "E-Auto laden: So senkst du deine Stromkosten"
 pin_description: "Was kostet das Laden deines E-Autos? Vergleiche Preis je Kilowattstunde, Grundgebühr und Ladeverluste für deine übliche Strecke und Ladehäufigkeit. Rechne eine Ladesäule mit Grundgebühr einmal für wenig und einmal für viel Nutzung durch. Der günstigere Arbeitspreis lohnt erst oberhalb deiner persönlichen Schwelle."
 quellen:
