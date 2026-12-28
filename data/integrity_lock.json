@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "signed_at": "2026-12-28T14:32:44.183723+00:00",
-  "head": "4d4ccfebf",
+  "signed_at": "2026-12-28T15:09:50.348537+00:00",
+  "head": "0460fbd3d",
   "files": {
     "assets/css/extended/custom.css": "7ceb7276b610a11e90b0c7a5b9697d05eb29e67340a383d69c9d8f8a075a3df9",
     "data/brand_lock.yaml": "a7637d0b74b6e84424a6e9b7488ad1813f94ef8c9c0b7656cf7ab4e94b83b3a4",
     "data/skill_lizenzen.json": "9c466832e9140e9c68f83715e8d80aba9e706d90e317f259659220a84772e8e2",
-    "data/skill_portfolio.yaml": "8fcfc048714e60955ed79757f0451bd5b94a44979ad3309eba4c2b4a66290bf4",
+    "data/skill_portfolio.yaml": "934c3b1075c02096508789102f25de29aa907b1f4d016e5c4399310f2fd58277",
     "hugo.toml": "a8070d8aefb588ed9178aa4fa3eb86751a0c9d410070bcd17960e156ee5f4733",
     "layouts/_default/_markup/render-link.html": "fed007e02c5f3a135f436e5db2253e31a79a870ad234731477092f7eb52619f7",
     "layouts/_partials/affiliate_anchor_attrs.html": "8a39d9c76656f2df3486520f774412ed8cbc5ba7e578af442ecede528ffaa1be",
@@ -59,34 +59,9 @@
     "static/images/brand/logo-light.svg": "fbcf9f4d3c82eb10a4b600ac027ee61afb7dae4a2cef04fe5a7b71fd100fadd4",
     "static/images/brand/logo.svg": "0c5dfc6dbb853a6c37a978f6fc70faa0af64a752be9715a30b2b12c9bf68bcf5"
   },
-  "files_sha256": "8985f8a7acb9fb8d83d595617382c8ac1d4023809b8e4abca6aad852bc27e1c9",
-  "audit_start_sha256": "4ea1a254602eb164c9aba9bb32449051d58b9add7e3b0245087b6823949c76e8",
+  "files_sha256": "21501ad1c1c696d82abd9bc6c7c69fde557fc7c05ee0d72e218a4bc4618cd4ac",
+  "audit_start_sha256": "54c089fef510adbdf491243b567819654e42d4a60876b7d273388e4e92e50517",
   "audit": [
-    {
-      "date": "2026-12-15",
-      "art": "set-current",
-      "head": "f83e02d",
-      "geaendert": [
-        "layouts/_default/_markup/render-link.html"
-      ],
-      "herkunft": [
-        {
-          "pfad": "layouts/_default/_markup/render-link.html",
-          "klasse": "kritisch",
-          "urteil": "UNERKLÄRT",
-          "commits": [
-            {
-              "sha": "f83e02d",
-              "datum": "2026-12-14",
-              "betreff": "chore(deps): bump lighthouse from 13.6.0 to 13.7.0 (#1545)"
-            }
-          ],
-          "commits_art": "letzte-commits"
-        }
-      ],
-      "files_sha256": "e57d93f840bf104adea1097cecca9b9bd685d73f097b0d09ab5c7b5ec2f612ec",
-      "prev_sha256": null
-    },
     {
       "date": "2026-12-21",
       "art": "heal",
@@ -110,7 +85,7 @@
         }
       ],
       "files_sha256": "b40063388b59010fc8751694f72d041465937b20242ddba164be261913ba4628",
-      "prev_sha256": "4ea1a254602eb164c9aba9bb32449051d58b9add7e3b0245087b6823949c76e8"
+      "prev_sha256": null
     },
     {
       "date": "2026-12-21",
@@ -527,8 +502,33 @@
           "commits_art": "seit-signatur"
         }
       ],
-      "prev_sha256": "eab6b500d8fec58be5ac044189fc11bead699274a09e61832d9a270c98579ec2",
-      "files_sha256": "8985f8a7acb9fb8d83d595617382c8ac1d4023809b8e4abca6aad852bc27e1c9"
+      "files_sha256": "8985f8a7acb9fb8d83d595617382c8ac1d4023809b8e4abca6aad852bc27e1c9",
+      "prev_sha256": "eab6b500d8fec58be5ac044189fc11bead699274a09e61832d9a270c98579ec2"
+    },
+    {
+      "date": "2026-12-28",
+      "art": "heal",
+      "head": "0460fbd3d",
+      "geaendert": [
+        "data/skill_portfolio.yaml"
+      ],
+      "herkunft": [
+        {
+          "pfad": "data/skill_portfolio.yaml",
+          "klasse": "fest",
+          "urteil": "VERSIEGELBAR",
+          "commits": [
+            {
+              "sha": "0460fbd3d",
+              "datum": "2026-12-28",
+              "betreff": "fix(skills): skill-inspector dem Werkzeug-Kanal zuordnen (Portfolio P1)"
+            }
+          ],
+          "commits_art": "seit-signatur"
+        }
+      ],
+      "prev_sha256": "bc303a10f0cb8636f92374e42bf3c4baddd0a56a43e6782d041f22af672b13cf",
+      "files_sha256": "21501ad1c1c696d82abd9bc6c7c69fde557fc7c05ee0d72e218a4bc4618cd4ac"
     }
   ]
 }
