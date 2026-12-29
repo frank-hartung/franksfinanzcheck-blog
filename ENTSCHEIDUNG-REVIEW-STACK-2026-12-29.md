@@ -104,9 +104,8 @@ Dokument steht, ist eine Meinung.
 - **Kein Ersatz für menschliche Fachfreigabe.** D13 (YMYL) bleibt unberührt:
   Versicherung, Rente, Kredit und Steuer gehen nie ohne Fachfreigabe live.
 - **Keine Coverage-Messung.** Der Free-Plan enthält eine Coverage-Bedingung
-  ohne Datenbasis. Zwei saubere Wege stehen als Kommentar in
-  `sonar-project.properties`; der zweite ist „ignorieren, die übrigen
-  Bedingungen greifen trotzdem".
+  ohne Datenbasis. Das ist entschieden, nicht übersehen: siehe §10 — mit dem
+  Auslöser, der die Entscheidung kippt.
 - **Keine automatische Heilung.** Kein Werkzeug schreibt selbstständig in
   `main`. Der Bot kommentiert, der Mensch entscheidet.
 
@@ -150,14 +149,23 @@ Nichts davon berührt `main`, die Gates oder die Live-Site. Ein Prüfer, den man
 nicht in zehn Minuten loswird, ist eine Abhängigkeit — und Abhängigkeiten
 brauchen diesen Blog nicht.
 
-## 10. Offene Punkte (bewusst offen gelassen)
+## 10. Entschiedene Randfragen — mit Auslöser, nicht offen gelassen
 
-| Punkt | Warum offen | Wann es zählt |
+Eine dauerhafte Entscheidung, die vier Punkte offenlässt, ist keine. Jede Zeile
+hier ist entschieden; die Spalte *Auslöser* sagt, wann die Entscheidung von
+selbst kippt — damit sie nicht aus Vergesslichkeit kippt.
+
+| Frage | Entscheidung | Auslöser, der sie neu aufwirft |
 |---|---|---|
-| Coverage-Berichte (`pytest --cov`) | Erst sinnvoll, wenn die Suite schnell genug ist; sonst misst man die Testdauer, nicht die Qualität | beim nächsten Sonar-Lauf mit rotem Coverage-Gate |
-| OSS-Plan bei Sonar beantragen | Der Free-Plan genügt (alle PRs zielen auf `main`); der OSS-Plan erlaubt eigene Gates | wenn ein eigenes Gate nötig wird |
-| Manuelles Auslösen unter 10 Stars | Plattformbedingung, nicht beeinflussbar | entfällt mit Community-Wachstum |
-| Visuelle Regression (Argos) | Erst bei Cover-Umbauten relevant | bei der nächsten Design-Variante |
+| **Coverage-Berichte** (`pytest --cov`) | **Jetzt nicht.** Gemessen wird Qualität, nicht Abdeckung. Das Free-Gate läuft ohne Datenbasis; die übrigen Bedingungen greifen trotzdem. | Ein Live-Fehler geht durch eine ungetestete Zeile — oder Sonar meldet das Gate **allein** wegen Coverage rot. Dann: `--cov` einführen, Bericht nach `coverage.xml`, Pfad in `sonar-project.properties` setzen (R10 erzwingt dann einen existierenden Erzeuger). |
+| **OSS-Plan bei Sonar beantragen** | **Nein.** Der Free-Plan genügt, weil ausnahmslos alle PRs gegen `main` zielen — genau das ist seine Bedingung. | Ein PR soll gegen einen anderen Zielbranch geprüft werden, oder ein eigenes Quality Gate wird gebraucht. Beides ist heute nicht der Fall. |
+| **Manuelles Auslösen unter 10 Stars** | **Hinnehmen.** Keine Maßnahme zur Star-Beschaffung: Das Repo ist Markenfläche (D1), keine Werbefläche für Werkzeuge. | entfällt mit dem Wachstum der Community; keine Aktion nötig. |
+| **Visuelle Regression (Argos/Percy)** | **Nein, heute nicht.** Playwright prüft Verhalten, nicht Pixel; für ein Blog ohne tägliche Layout-Änderungen genügt das. | Die erste Layout- oder Cover-Variante nach D22 geht in Messung — dann über Argos auf der bestehenden Playwright-Suite, nicht über einen neuen Anbieter. |
+
+Nicht entscheidbar und deshalb nicht entschieden: ob die Plattformen ihre
+OSS-Angebote ändern. Dagegen steht R12 — die Kostenprobe prüft bei jedem Lauf
+die Sichtbarkeit des Repositories, nicht die Preisliste. Ändert CodeRabbit
+seine Bedingungen, fällt es beim Prüftermin auf, nicht erst auf der Rechnung.
 
 ---
 
