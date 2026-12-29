@@ -1,6 +1,6 @@
 # Release-Bestand – Selbstheilung
 
-**Stand:** 2026-12-28T14:07:51Z · **Status:** nichts-zu-heilen
+**Stand:** 2026-12-29T13:28:35Z · **Status:** nichts-zu-heilen
 
 Die Scorecard misst; dieser Lauf heilt nur die sichere, deterministische Teilmenge.
 Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird vollständig zurückgerollt.
@@ -12,6 +12,7 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 
 - `2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
+- `2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
@@ -42,12 +43,12 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
-- `2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt` (F1-faktenfrische, F4-fachbefund): kein sicherer deterministischer Bestandsheiler
+- `2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-12-kleine-energiespar-tricks-die-deine-kosten-sofort-senken` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-ueberblick` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
-- `2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto` (F1-faktenfrische, F4-fachbefund): kein sicherer deterministischer Bestandsheiler
+- `2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-24-energieeffizienz-im-haushalt-5-schnelle-spartricks` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-27-frugalismus-familie-clever-sparen-ohne-verzicht` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-10-28-flugvergleich-im-winter-so-findest-du-echte-billigfluege` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
@@ -57,7 +58,7 @@ Fachbefunde und Freigaben bleiben menschlich. Ein verworfener Versuch wird volls
 - `2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
-- `2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst` (F1-faktenfrische): kein sicherer deterministischer Bestandsheiler
+- `2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
 - `2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten` (F4-fachbefund): kein sicherer deterministischer Bestandsheiler
