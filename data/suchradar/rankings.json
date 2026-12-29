@@ -1,18 +1,8 @@
 {
- "stand": "2026-12-28T16:58:39.747838+02:00",
+ "stand": "2026-12-29T16:05:52.253318+02:00",
  "rankings": [
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Essensplan Woche",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -133,6 +123,16 @@
   },
   {
    "anfrage": "Finanzielle Unabhängigkeit",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Finanzierung",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,

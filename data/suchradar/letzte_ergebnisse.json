@@ -1,5 +1,5 @@
 {
- "zeitstempel": "2026-12-28T16:58:39.747838+02:00",
+ "zeitstempel": "2026-12-29T16:05:52.253318+02:00",
  "eigene_domaene": "franksfinanzcheck.de",
  "anfragen_geplant": 25,
  "zaehlung": {
@@ -8,15 +8,15 @@
   "fehler": 3,
   "uebersprungen": 0
  },
- "treffer_gesamt": 175,
+ "treffer_gesamt": 182,
  "treffer_organisch": 0,
  "datenqualitaet": {
   "anfragen_erfolgreich": 22,
   "anfragen_organisch": 0,
   "anfragen_rueckfall": 22,
-  "treffer_gesamt": 175,
+  "treffer_gesamt": 182,
   "treffer_organisch": 0,
-  "treffer_rueckfall": 175,
+  "treffer_rueckfall": 182,
   "rueckfall_anteil": 1.0,
   "anbieter": {
    "wikipedia": 22
@@ -40,16 +40,6 @@
  "rang": [
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Essensplan Woche",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -170,6 +160,16 @@
   },
   {
    "anfrage": "Finanzielle Unabhängigkeit",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Finanzierung",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
