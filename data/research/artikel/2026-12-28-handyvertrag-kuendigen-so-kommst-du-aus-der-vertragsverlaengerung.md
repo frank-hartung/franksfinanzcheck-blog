@@ -1,27 +1,16 @@
 # Faktenfrische: Handyvertrag kündigen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-28 21:51 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-29 00:15 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaengerung/index.md`
 - **Themenwelt:** internet-dsl
 - **Fälligkeit:** Erstrecherche – noch nie faktengeprüft (Klasse: YMYL)
-- **GEO-Reife:** 2/6 (33 %)
+- **GEO-Reife:** 3/6 (50 %)
 - **Suchbegriffe:** Handyvertrag kündigen, Mobilfunk sparen, Tarifwechsel, Handyvertrag, DSL, Glasfaser, Router, Mobilfunk, Breitband, Tarif, kündigen
 - **Kanäle:** rss:heise online, web:bundesnetzagentur.de
 
 ## Fundstellen
-
-### Referenzseite bundesnetzagentur.de
-
-- ✅ belegfähig · Herausgeber: Bundesnetzagentur
-- Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>
-
-> *   [Breitbandversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)
->         *   [Kupfer-Glas-Migration](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)
->         *   [Funk und Frequenzen](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)
->         *   [Nummerierung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/start.html)
->         *   [Unternehmenspflichten](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/
 
 ### 40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung
 
@@ -38,7 +27,10 @@ _Keine Befunde gemeldet; Prüfstatus siehe oben._
 
 ## Offene GEO-Punkte
 
-- Kurzantwort-Box (direkte Antwort für AI Overviews)
 - FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)
 - Belegkette im Frontmatter (`quellen:` → citation-Schema)
 - Sichtbares Prüfdatum (`faktencheck:`)
+
+## Kanal-Störungen
+
+- bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)

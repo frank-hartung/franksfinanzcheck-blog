@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-28 21:51 UTC",
+  "erzeugt": "2026-12-29 00:15 UTC",
   "uebersicht": {
     "gesamt": 186,
     "ratgeber": 6,
@@ -10,7 +10,7 @@
     "budget": 27,
     "budget_quelle": "Sockel (Erstellungstakt (--neu))",
     "geo_schnitt": 91,
-    "befunde": 676,
+    "befunde": 682,
     "befunde_im_lauf": 0,
     "fachbefunde": [
       {
@@ -2456,6 +2456,66 @@
         "fassung_sha256": "838f1556e30a47c95bc4f660a622049cb31a969449b62b95640852fbc4bb98ad",
         "text_sha256": "4555e2cbdf77d552307099d4f41847140d7f0adbc723c2ad999b13ddefb8a5a9",
         "zuletzt_gesehen": "2026-12-28 13:39 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)",
+        "stelle": "Ein Drittel geht in das Fest, ein Drittel auf das Tagesgeld, ein Drittel tilgt teure Schulden.",
+        "beleg": "",
+        "id": "0d3a66e46cf1582223b3",
+        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
+        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
+        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt",
+        "stelle": "Eine Familie mit vier Köpfen zahlt für Geschenke, Essen, Baum und Fahrt schnell mehrere hundert Euro.",
+        "beleg": "",
+        "id": "1b5e7d775f46dd8c289b",
+        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
+        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
+        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich +0,4 % und damit deutlich unter der allgemeinen Inflation.",
+        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
+        "id": "58f03a64adaaf8125959",
+        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
+        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis",
+        "stelle": "Wer im November kauft, zahlt den normalen Preis. Wer am 22. Dezember durch die Läden hetzt, zahlt den Preis der Eile.",
+        "beleg": "",
+        "id": "762d9fca4959597198f7",
+        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
+        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
+        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten im Vergleich zum Vorjahr massiv verteuern kann.",
+        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
+        "id": "a7f5f01ef15a38839a0d",
+        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
+        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr fehlt.",
+        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
+        "id": "bcc2bdf06220d5097133",
+        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
+        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
       },
       {
         "typ": "luecke",
@@ -7320,7 +7380,7 @@
       "Konkrete Zahlen/Euro-Beträge im Text (Zitierbarkeit)": 16,
       "Mindestens eine Tabelle (extrahierbare Struktur)": 24,
       "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 44,
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 9,
+      "Kurzantwort-Box (direkte Antwort für AI Overviews)": 8,
       "Sichtbares Prüfdatum (`faktencheck:`)": 4,
       "FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)": 4
     },
@@ -18395,16 +18455,16 @@
     }
   ],
   "kapazitaet": {
-    "stichtag": "2026-12-28",
-    "basis": "2026-12-28",
+    "stichtag": "2026-12-29",
+    "basis": "2026-12-29",
     "projiziert": false,
     "artikel": 186,
-    "faellig": 16,
-    "ueberfaellig": 9,
-    "ueberfaellig_max_tage": 14,
+    "faellig": 22,
+    "ueberfaellig": 12,
+    "ueberfaellig_max_tage": 15,
     "naechste_frist": {
-      "slug": "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
-      "frist": "2026-12-29",
+      "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
+      "frist": "2026-12-30",
       "restlaufzeit": 1
     },
     "budget": 27,
@@ -18417,7 +18477,7 @@
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 9,
+    "verletzungen_alt": 12,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -18426,8 +18486,8 @@
         "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
         "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
         "frist": "2026-12-14",
-        "tag": "2026-12-28",
-        "tage_zu_spaet": 14,
+        "tag": "2026-12-29",
+        "tage_zu_spaet": 15,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -18435,8 +18495,8 @@
         "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
         "frist": "2026-12-14",
-        "tag": "2026-12-28",
-        "tage_zu_spaet": 14,
+        "tag": "2026-12-29",
+        "tage_zu_spaet": 15,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -18444,8 +18504,8 @@
         "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
         "frist": "2026-12-14",
-        "tag": "2026-12-28",
-        "tage_zu_spaet": 14,
+        "tag": "2026-12-29",
+        "tage_zu_spaet": 15,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -18453,8 +18513,8 @@
         "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
         "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
         "frist": "2026-12-19",
-        "tag": "2026-12-28",
-        "tage_zu_spaet": 9,
+        "tag": "2026-12-29",
+        "tage_zu_spaet": 10,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -18462,8 +18522,8 @@
         "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
         "frist": "2026-12-14",
-        "tag": "2026-12-28",
-        "tage_zu_spaet": 14,
+        "tag": "2026-12-29",
+        "tage_zu_spaet": 15,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -18471,8 +18531,8 @@
         "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
         "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
         "frist": "2026-12-14",
-        "tag": "2026-12-28",
-        "tage_zu_spaet": 14,
+        "tag": "2026-12-29",
+        "tage_zu_spaet": 15,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -18480,8 +18540,8 @@
         "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
         "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-28",
-        "tage_zu_spaet": 14,
+        "tag": "2026-12-29",
+        "tage_zu_spaet": 15,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -18489,8 +18549,17 @@
         "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
         "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
         "frist": "2026-12-14",
-        "tag": "2026-12-28",
-        "tage_zu_spaet": 14,
+        "tag": "2026-12-29",
+        "tage_zu_spaet": 15,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
+        "titel": "Energiekosten senken: Smarte Helfer für den Haushalt",
+        "frist": "2026-12-28",
+        "tag": "2026-12-29",
+        "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -18498,8 +18567,26 @@
         "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
         "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
         "frist": "2026-12-18",
-        "tag": "2026-12-28",
-        "tage_zu_spaet": 10,
+        "tag": "2026-12-29",
+        "tage_zu_spaet": 11,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
+        "titel": "Bankgebühren senken: 7 Schritte zum günstigeren Konto",
+        "frist": "2026-12-28",
+        "tag": "2026-12-29",
+        "tage_zu_spaet": 1,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst",
+        "titel": "Geschenkkarte: Was du beim Kauf und Aufladen wissen musst",
+        "frist": "2026-12-28",
+        "tag": "2026-12-29",
+        "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       }
@@ -18509,7 +18596,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-27",
+      "bis": "2027-04-28",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -18517,7 +18604,7 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 9
+      "rueckstand_verletzungen": 12
     }
   },
   "abbrueche": [],
@@ -18528,7 +18615,7 @@
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "faellig": true,
       "frist": null,
-      "geo": 33,
+      "geo": 50,
       "befund": false,
       "unvollstaendig": true,
       "status": "unvollstaendig"
@@ -18541,7 +18628,7 @@
       "grund": "Erstrecherche – noch nie faktengeprüft",
       "faellig": true,
       "frist": null,
-      "geo": 33,
+      "geo": 50,
       "befund": false,
       "unvollstaendig": true,
       "status": "unvollstaendig"
@@ -18569,15 +18656,17 @@
     {
       "slug": "2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaengerung",
       "titel": "Handyvertrag kündigen",
-      "fassung_sha256": "30dfa652c672b3ff766e8ab6b65181fcae1655ec18c81e0cd8e11d0bcd9cbab9",
-      "text_sha256": "17648987cb6212753edcfdeead5140006e56bb13265d9e71ebc3adc185d0e6b2",
+      "fassung_sha256": "e135a3f5a6ae5502f46dc366d935146176e97595a77fb21156e3a48c13ad34e0",
+      "text_sha256": "a038e16c1c1eee03319a0e30ad627419fe45dc92bf8062c2836b902b9c78c3c0",
       "bereich": "artikel",
       "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 2,
-      "quellen": 2,
+      "treffer": 1,
+      "quellen": 1,
       "befunde": [],
-      "geo": 33,
-      "fehler": [],
+      "geo": 50,
+      "fehler": [
+        "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+      ],
       "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429",
       "aenderungen": []
     },
