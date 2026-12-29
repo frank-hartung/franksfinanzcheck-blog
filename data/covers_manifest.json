@@ -5821,5 +5821,41 @@
    "badge": "GELD SPAREN & FRUGALISMUS",
    "savings": ""
   }
+ },
+ "2026-12-29-waeschetrockner-kosten-im-vergleich": {
+  "title": "Wäschetrockner Kosten: Im Vergleich",
+  "ts": "2026-12-29T12:54:31+00:00",
+  "design": {
+   "v": 3,
+   "badge": "STROM & GAS SPAREN",
+   "savings": ""
+  }
+ },
+ "2026-12-29-wasserkosten-senken-die-groessten-lecks-im-alltag-finden": {
+  "title": "Wasserkosten senken: Die größten Lecks im Alltag finden",
+  "ts": "2026-12-29T12:54:33+00:00",
+  "design": {
+   "v": 3,
+   "badge": "STROM & GAS SPAREN",
+   "savings": ""
+  }
+ },
+ "2026-12-29-wlan-repeater-vs-powerline": {
+  "title": "WLAN Repeater: Vs. Powerline",
+  "ts": "2026-12-29T12:54:34+00:00",
+  "design": {
+   "v": 3,
+   "badge": "INTERNET & DSL",
+   "savings": ""
+  }
+ },
+ "2026-12-29-wlan-verbessern-verstaerker-oder-mesh-was-passt": {
+  "title": "WLAN verbessern: Verstärker oder Mesh – was passt?",
+  "ts": "2026-12-29T12:54:36+00:00",
+  "design": {
+   "v": 3,
+   "badge": "INTERNET & DSL",
+   "savings": ""
+  }
  }
 }

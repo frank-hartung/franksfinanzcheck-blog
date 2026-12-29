@@ -22,15 +22,15 @@ redaktionelle_pruefung:
 
 inspiration: "WLAN-Repeater oder Powerline: Was durch Wände wirklich kommt"
 cover:
-  image: "images/covers/2026-12-28-wlan-repeater-vs-powerline.jpg"
+  image: "images/covers/2026-12-29-wlan-repeater-vs-powerline.jpg"
   alt: "WLAN Repeater: Vs. Powerline"
   caption: "Tipp von FranksFinanzcheck"
   ki_pruefung:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 193f46d4692fba6707d34bf198c99fa728433c4aabad9df8c9bf7a97a4b00d12
-    geprueft_am: 2026-12-28
+    sha256: f5ff47deffd10b921f8bf2c7c4f9f0d2f8a641dc0304e63f73400104c2ec5c6b
+    geprueft_am: 2026-12-29
 faktenfrische_aliases:
   - "2026-12-25-wlan-repeater-vs-powerline"
   - "2026-12-26-wlan-repeater-vs-powerline"

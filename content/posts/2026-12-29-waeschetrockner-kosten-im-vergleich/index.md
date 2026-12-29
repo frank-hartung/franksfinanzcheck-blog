@@ -22,15 +22,15 @@ redaktionelle_pruefung:
 
 inspiration: "Wäschetrockner: Wann die Wäscheleine wirklich günstiger ist"
 cover:
-  image: "images/covers/2026-12-28-waeschetrockner-kosten-im-vergleich.jpg"
+  image: "images/covers/2026-12-29-waeschetrockner-kosten-im-vergleich.jpg"
   alt: "Wäschetrockner Kosten: Im Vergleich"
   caption: "Tipp von FranksFinanzcheck"
   ki_pruefung:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 6e5ecf6c5d11c397cf147814ffa1e074e135a847ed987d725a64926d56a173b9
-    geprueft_am: 2026-12-28
+    sha256: 6a4991c148aec2e45ea19ce4a0658894bf35e4cab9716694674021d30779d55d
+    geprueft_am: 2026-12-29
 faktenfrische_aliases:
   - "2026-12-22-waeschetrockner-kosten-im-vergleich"
   - "2026-12-24-waeschetrockner-kosten-im-vergleich"
