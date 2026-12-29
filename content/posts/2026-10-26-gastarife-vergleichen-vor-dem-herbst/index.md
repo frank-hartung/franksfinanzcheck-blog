@@ -1,7 +1,7 @@
 ---
 title: "Gastarife vergleichen: Kosten, Fristen und Verbrauch prüfen"
 description: "Zwei Gastarife lassen sich mit demselben Jahresverbrauch vergleichen. Achte neben dem Arbeitspreis auf Grundpreis, Laufzeit und Ende der Garantie."
-lastmod: 2026-11-04
+lastmod: 2026-12-29
 date: 2026-10-26T10:36:12Z
 draft: true
 tags: ["Heizkosten senken", "Gastarif wechseln"]
@@ -42,6 +42,10 @@ quellen:
     titel: "Heizung: 10 einfache Tipps zum Heizkosten sparen"
     url: "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"
     herausgeber: "Verbraucherzentrale"
+  - id: "Q4"
+    titel: "Lieferantenwechsel in 24 Stunden"
+    url: "https://www.bundesnetzagentur.de/DE/Beschlusskammern/BK06/BK6_83_Zug_Mess/8353_Lieferantenwechsel/BK6_Lieferantenwechsel24h_node.html"
+    herausgeber: "Bundesnetzagentur"
 faktencheck: 2026-12-29
 ---
 
@@ -96,7 +100,7 @@ Vier Punkte solltest du deshalb kennen:
 - Für Haushaltskunden sind Kündigung und Wechsel kostenfrei ([Informationen zum Wechsel, Q2](https://www.bundesnetzagentur.de/DE/Vportal/Energie/KuendigungLieferantenwechsel/Lieferantenwechsel/start.html)).
 - In der Grundversorgung gilt eine eigene Kündigungsfrist von zwei Wochen.
 
-Beim Strom ist der technische Wechsel seit dem 6. Juni 2025 an Werktagen binnen 24 Stunden möglich (Q2). Eine solche Frist nennt diese Seite für Gas nicht. Für Gas gelten die regulären Fristen des Wechselprozesses. In beiden Fällen betrifft die Technik nicht deine Vertragsfrist.
+Beim Strom ist der technische Wechsel seit dem 6. Juni 2025 an Werktagen binnen 24 Stunden möglich (Q2). Für Gas sieht das Gesetz diese Frist ebenfalls vor (Q4); die Abläufe sind noch nicht so weit. Für Gas gelten die regulären Fristen des Wechselprozesses. In beiden Fällen betrifft die Technik nicht deine Vertragsfrist.
 
 ## Preisgarantie: Dauer und Umfang stehen im Vertrag
 
