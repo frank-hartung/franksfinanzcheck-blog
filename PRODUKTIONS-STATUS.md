@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2026-12-29 01:17 UTC  
+**Stand:** 2026-12-29 02:52 UTC  
 **Stufe:** P1  
-**Befund:** Am letzten Publikationstag (Montag, 2026-12-28) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 12 förderfähig in der Re-Queue, 12 von Gates gehalten (ältester 18 Tage: Redaktions-Standard: RS1)
+**Befund:** Am letzten Publikationstag (Montag, 2026-12-28) sind **0 Artikel** erschienen (Ziel: 2). – Bestand: 12 förderfähig in der Re-Queue, 12 von Gates gehalten (ältester 18 Tage: Redaktions-Standard: RS3)
 
 | Kennzahl | Wert |
 |---|---|
