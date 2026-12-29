@@ -21785,3 +21785,37 @@ entscheidungen:
     geprüft vom KI-Autopiloten.'
   vorgaenger_geprueft_fassung: a66ce54ee1f440d9f44b603eb4a74c6c52353a8ad27165139657b4748c1278f0
   folgeentscheidung: true
+- slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_ursprung_slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_id: 9722352fd50346b6dcef
+  befund_fassung: f124eae527bb1c95aa80cab02b6300abb222d1b2213ebb1687b0c5dbd49e04ae
+  geprueft_fassung: a66ce54ee1f440d9f44b603eb4a74c6c52353a8ad27165139657b4748c1278f0
+  typ: luecke
+  beanstandung: Beim Strom ist der technische Wechsel seit dem 6. Juni 2025 an Werktagen
+    binnen 24 Stunden möglich (Q2).
+  beleg: https://www.bundesnetzagentur.de/DE/Beschlusskammern/BK06/BK6_83_Zug_Mess/8353_Lieferantenwechsel/BK6_Lieferantenwechsel24h_node.html
+  entschieden_von: Frank Hartung
+  entschieden_am: '2026-12-29'
+  fassung_wechsel: false
+  begruendung: Technischer Stromlieferantenwechsel werktags binnen 24 h ab 06.06.2025
+    (BNetzA-Festlegung BK6-22-024, Mitteilung Nr. 4 vom 06.12.2024); gesetzlich seit
+    01.01.2026 in § 20a Abs. 2 Satz 4 EnWG. Die Aussage betrifft ausdruecklich nur
+    den technischen Vorgang, nicht Vertrags- oder Kuendigungsfristen - so steht es
+    im Text.
+- slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_ursprung_slug: 2026-10-26-gastarife-vergleichen-vor-dem-herbst
+  befund_id: ebe0d7200afe364045c1
+  befund_fassung: f124eae527bb1c95aa80cab02b6300abb222d1b2213ebb1687b0c5dbd49e04ae
+  geprueft_fassung: a66ce54ee1f440d9f44b603eb4a74c6c52353a8ad27165139657b4748c1278f0
+  typ: luecke
+  beanstandung: Die Behörde beaufsichtigt den Gasmarkt und legt die Regeln für den
+    Wechsel fest. Die Preise für Haushalte genehmigt sie nicht.
+  beleg: https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/artikel.html
+  entschieden_von: Frank Hartung
+  entschieden_am: '2026-12-29'
+  fassung_wechsel: false
+  begruendung: 'Keine Genehmigung von Haushaltsenergiepreisen: Bundesnetzagentur ''Jeder
+    Lieferant kalkuliert seine Tarife selbst''; Bundeskartellamt fuehrt keine allgemeine
+    Preisaufsicht und keine generellen Preisgenehmigungen im Strom-, Gas- und Fernwaermebereich
+    durch; Endkundenpreise unterliegen kartellrechtlicher Missbrauchsaufsicht, nicht
+    einer Genehmigung.'
