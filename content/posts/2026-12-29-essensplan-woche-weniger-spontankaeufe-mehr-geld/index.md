@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: a75ffb236dd94ff408da7a6662323ce554ae705c57d7cab52150c1e7de97f972
+    sha256: b916d0993ef0fa1a6786dc4161eead0fec79263e616b9bdb9189ad960e9cf8e7
     geprueft_am: 2026-12-29
 faktenfrische_aliases:
   - "2026-12-26-essensplan-woche-weniger-spontankaeufe-mehr-geld"

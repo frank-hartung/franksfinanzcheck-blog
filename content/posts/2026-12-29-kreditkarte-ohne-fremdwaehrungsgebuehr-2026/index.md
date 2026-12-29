@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: e1d51090fd3f72ee12d44e6745fc1d2d0ed04e5353f5d0cd76a50604b797c132
+    sha256: 8e736a4c9d08178684aaed6a3029496e11c069f160f6b6e7243ac3bf3791ff93
     geprueft_am: 2026-12-29
 faktenfrische_aliases:
   - "2026-11-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026"
@@ -70,8 +70,8 @@ Nach der Rückkehr trübt die Kreditkartenabrechnung oft deine Stimmung.
 Gebühren für Zahlungen in Dollar oder Baht schmälern deine Reisekasse.  
 Eine **Kreditkarte ohne Fremdwährungsgebühr** lässt mehr Geld für Erlebnisse übrig.  
 
-Der Check schützt dich vor teuren Kostenfallen im Ausland.  
-Er zeigt dir, wie du eine Karte für wirklich kostenloses Geldabheben findest.  
+Der Check warnt dich vor teuren Kostenfallen im Ausland.  
+Er zeigt, wie du eine Karte für wirklich kostenloses Geldabheben findest.  
 Außerdem lernst du, welche Fehler dein Budget am meisten belasten.  
 
 ## Das Wichtigste in Kürze

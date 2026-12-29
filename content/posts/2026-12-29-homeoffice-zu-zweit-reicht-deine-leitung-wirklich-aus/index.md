@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: abf5581599960ad13f8acd68246d14d693f9696a0252d6c57264b5ed065e2456
+    sha256: 344d554a2442a05e27a6b5207dcb84bef93f9fc143891ae25813e7e9f61f85c9
     geprueft_am: 2026-12-29
 faktenfrische_aliases:
   - "2026-11-26-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus"
@@ -66,7 +66,7 @@ Plötzlich friert das Bild ein.
 Dein Partner startet im Nebenzimmer ein Meeting.  
 Deine Stimme klingt für die anderen wie ein Roboter.  
 
-In vielen Haushalten scheitert das **Homeoffice zu zweit** an zu geringer digitaler Kapazität.  
+In vielen Haushalten scheitert **Homeoffice zu zweit** an zu geringer digitaler Kapazität.  
 Meist liegt das Problem nicht an der Technik, sondern an fehlender Planung.  
 Du musst die Leitung teilen und deinen Bedarf genau kennen – nur so kontrollierst du deine Fixkosten und arbeitest flüssig.  
 
@@ -147,7 +147,7 @@ Kleine technische Anpassungen stabilisieren dein **Homeoffice Internet** sofort.
 **So gehst du vor:**
 1. **Router zentral platzieren:** Stelle das Gerät nicht in den Keller oder hinter den Schrank. Es sollte frei stehen und mittig zwischen beiden Arbeitsplätzen positioniert sein.
 2. **LAN statt WLAN:** Verbinde beide Rechner per Kabel. Das eliminiert Funkstörungen und sorgt für konstante **Bandbreite Arbeitsplatz**. In unserer **Modellrechnung** reduziert ein LAN‑Kabel die Latenz erheblich im Vergleich zu instabilem WLAN (Annahme: Standard‑Wohnumgebung mit vielen Nachbar‑Netzen).
-3. **Frequenzen trennen:** Moderne Router nutzen 2,4 GHz und 5 GHz. Weise einem Arbeitsplatz das 5 GHz‑Band zu, wenn die Entfernung gering ist. Das bietet meist mehr Tempo.
+3. **Frequenzen trennen:** Moderne Router nutzen 2,4 GHz und 5 GHz. Weise einem Arbeitsplatz das 5 GHz‑Band zu, wenn die Entfernung gering ist. Das bietet meist mehr Tempo.
 4. **Hintergrunddienste begrenzen:** Synchronisiere Cloud‑Backups nicht während der Kernarbeitszeit. So sparst du wertvollen Upload für eure Gespräche.
 5. **Hardware‑Check:** Prüfe, ob dein Router die gebuchte Geschwindigkeit verarbeiten kann. Ein altes Modell überhitzt bei vielen gleichzeitigen Verbindungen oft.
 
@@ -230,5 +230,4 @@ Das sichert die Erreichbarkeit, verursacht aber meist zusätzliche Fixkosten fü
 
 Ein gut geplantes **Homeoffice Internet** bildet die Basis für entspanntes Arbeiten zu zweit.
 Es geht nicht darum, immer das teuerste Paket zu buchen.
-Vielmehr musst du verstehen, wo die Daten fließen und wo sie hängen bleiben.
-Mit dem 4K‑Prüfpfad behältst du die Kosten im Blick. Du sorgst dafür, dass die Leistung dort ankommt, wo sie gebraucht wird.
+Vielmehr musst du verstehen, wo die Daten fließen und wo sie hängen bleiben. Mit dem 4K‑Prüfpfad behältst du die Kosten im Blick. Du sorgst dafür, dass die Leistung dort ankommt, wo sie gebraucht wird.
