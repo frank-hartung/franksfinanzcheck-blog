@@ -656,3 +656,63 @@ Qualitäts-Gate – ohne Workflow-Änderung. Ablageentscheidung, Skill-Gründung
 der Weg für neue Fremd-Skills:
 [`ANLEITUNG-SKILLS.md`](ANLEITUNG-SKILLS.md) · Vorgang und Zahlen:
 [`SKILLS-UMBAU-UND-LIZENZ-NACHWEIS-HIGHEND-2026-11-01.md`](archiv/SKILLS-UMBAU-UND-LIZENZ-NACHWEIS-HIGHEND-2026-11-01.md).
+
+## Review-Stack: zwei Prüfer, eine Entscheidung (29.12.2026)
+
+Der Blog hat kein Werkzeug-Loch, sondern ein Kontext-Loch: Die Hausregeln
+(D1–D25, N-17) stehen in `CLAUDE.md`, aber kein Prüfer liest sie. Zwei Werkzeuge
+schließen das – mit getrennten Zuständigkeiten, nicht als Doppelung.
+
+| Werkzeug | Rolle | Zuständig für | Config |
+|---|---|---|---|
+| CodeRabbit | PR-Review | Verstöße gegen *Hausregeln* im Diff (D4/D6, D10, N-17.5, N-17.6, D9), neun Pfad-Instruktionen | `.coderabbit.yaml` |
+| SonarQube Cloud | Qualitäts-Gate | mechanisch reproduzierbar: Bug, Vulnerabilität, toter Code, Duplikat auf neuem Code | `sonar-project.properties` |
+
+**Beide sind 0 €, weil das Repository öffentlich ist** – CodeRabbit über das
+OSS-Angebot, Sonar über den Free-Plan (PR-Analyse nur gegen `main`, was hier
+immer zutrifft). Wird das Repo privat, greifen die Bezahltarife.
+
+Die drei Grenzen, ohne die der Stack nur Rauschen wäre: kein Merge-Recht für
+den Bot (`request_changes_workflow: false`), höchstens zwei geprüfte Pushes je
+PR, und `content/`, `data/`, `.claude/` sind ausgeschlossen – dort stehen
+eigene Instanzen (D13–D19, K1–K10).
+
+### Die Wache
+
+Die Entscheidung selbst steht in `data/review_stack.yaml`, nicht im Code. Die
+Wache vergleicht SSOT und beide Konfigurationsdateien und meldet jede stille
+Abweichung:
+
+| Regel | Prüft |
+|---|---|
+| R1 | SSOT vollständig, Akte existiert |
+| R2 | jedes beschlossene Werkzeug hat seine Konfigurationsdatei |
+| R3 | beide Dateien sind gültig (YAML fällt sonst still auf Standardwerte zurück) |
+| R4 | Reviewersprache Deutsch |
+| R5 | Bot hat keine Merge-Autorität |
+| R6 | Profil `quiet` oder `chill`, nie `assertive` |
+| R7 | höchstens 2 geprüfte Pushes je PR |
+| R8/R9 | Pflichtfilter `content/`, `data/`, `.claude/` in beiden Werkzeugen |
+| R10 | kein Coverage-Verweis ohne Erzeuger (D9 im Kleinen) |
+| R11 | Prüffrist 2027-06-30 (30 Tage vorher gelb) |
+| R12 | Kostenannahme: privates Repo = Free-Tier gebrochen |
+
+```bash
+npm run review:check                               # prüfen (Exit 0/1/2)
+npm run test:review                                # Selbsttest + 23 Unit-Tests
+npm run review:json                                # Maschinenausgabe
+python3 scripts/review_stack_wache.py --heute 2027-07-01   # Fristprobe
+```
+
+Exit 0 = grün oder gelb · 1 = roter Befund · 2 = Werkzeugfehler (blockiert nach
+D10 nie die Live-Site). In CI läuft die Wache über
+`.github/workflows/review-stack-wache.yml` – pfad-gefiltert, nächtlich, und mit
+einer Kostenprobe gegen die Plattform (`gh api`), damit die Sichtbarkeit des
+Repos nicht geglaubt, sondern gemessen wird.
+
+**Wenn R11 rot wird, ist das kein Defekt, sondern der Zweck:** Die Entscheidung
+wird am 2027-06-30 neu getroffen – Prüffragen und Rückabwicklung in zehn
+Minuten stehen in der Akte.
+
+Entscheidung und Begründung, verworfene Alternativen mit Preisen, Rückfallweg:
+[`ENTSCHEIDUNG-REVIEW-STACK-2026-12-29.md`](../ENTSCHEIDUNG-REVIEW-STACK-2026-12-29.md).

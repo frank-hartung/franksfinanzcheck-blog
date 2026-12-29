@@ -1,0 +1,103 @@
+# ============================================================
+#  REVIEW-STACK-WACHE – Vollzug der Entscheidung vom 29.12.2026
+#  ------------------------------------------------------------
+#  Akte:     ENTSCHEIDUNG-REVIEW-STACK-2026-12-29.md
+#  SSOT:     data/review_stack.yaml
+#  Wache:    scripts/review_stack_wache.py (R1–R12, --selftest)
+#  Anleitung: docs/ENTWICKLER-WERKZEUGE.md → „Review-Stack"
+#
+#  WARUM ES DIESEN WORKFLOW GIBT: Die Prüf-Schicht besteht aus zwei
+#  Textdateien, die niemand liest (.coderabbit.yaml,
+#  sonar-project.properties). Ohne diesen Lauf wäre `profile: assertive`
+#  oder ein entfernter `data/**`-Filter eine stille Entscheidung über
+#  Aufmerksamkeit und Kosten. Hier wird sie laut.
+#
+#  KEIN ELFTER PRÜFER: Der Workflow prüft nur die Übereinstimmung von
+#  Entscheidung und Konfiguration. Er prüft weder Code noch Beiträge –
+#  das tun die Gates. Deshalb Pfad-Filter: Er läuft nur an, wenn sich
+#  eine der drei Dateien (oder ihr Prüfwerkzeug) bewegt.
+#
+#  KOSTENPROBE: Die einzige Zeile, die nicht aus dem Repo lesbar ist,
+#  ist die Sichtbarkeit. Beide Werkzeuge sind nur kostenlos, WEIL das
+#  Repository öffentlich ist. Deshalb fragt der Lauf die Plattform
+#  (`gh api`) und nicht die eigene SSOT – eine Kostenannahme, die nur
+#  in einem Dokument steht, ist eine Meinung (R12).
+# ============================================================
+name: Review-Stack-Wache
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - ".coderabbit.yaml"
+      - "sonar-project.properties"
+      - "data/review_stack.yaml"
+      - "scripts/review_stack_wache.py"
+      - "scripts/tests/test_review_stack_wache.py"
+      - "ENTSCHEIDUNG-REVIEW-STACK-*.md"
+      - ".github/workflows/review-stack-wache.yml"
+  push:
+    branches: [main]
+    paths:
+      - ".coderabbit.yaml"
+      - "sonar-project.properties"
+      - "data/review_stack.yaml"
+      - "scripts/review_stack_wache.py"
+      - "scripts/tests/test_review_stack_wache.py"
+      - "ENTSCHEIDUNG-REVIEW-STACK-*.md"
+      - ".github/workflows/review-stack-wache.yml"
+  schedule:
+    # Nächtlich: Die Prüffrist (2027-06-30) und die Kostenannahme sollen
+    # auch dann auffallen, wenn niemand die drei Dateien anfasst.
+    - cron: "50 4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: review-stack-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  wache:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Python bereitstellen
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      # PyYAML steht in requirements-ci.in (pyyaml==6.0.4) – dieselbe
+      # Installationszeile wie in robustheit.yml, damit die Hash-Pflicht
+      # aus CLAUDE.md §4 gewahrt bleibt und der Bestand einheitlich ist.
+      - name: Abhängigkeiten installieren
+        run: |
+          python3 -m pip install --quiet --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt" || python3 -m pip install --quiet --break-system-packages --require-hashes -r "$GITHUB_WORKSPACE/requirements-ci.txt"
+
+      # Eine Wache, die sich nicht selbst beweist, ist ein grüner Haken
+      # ohne Aussage (D4, D6).
+      - name: Selbsttest der Wache (6 Sabotage-Proben, 1 Gegenprobe)
+        run: python3 scripts/review_stack_wache.py --selftest
+
+      - name: Einheitstests der Wache
+        run: python3 -m unittest scripts.tests.test_review_stack_wache
+
+      # R12: Die Sichtbarkeit beschließt über 0 € oder 34 USD/Monat.
+      # Geprüft wird gegen die Plattform, nicht gegen die eigene Behauptung.
+      - name: Kostenannahme prüfen (Sichtbarkeit gegen die Plattform)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          sichtbarkeit_privat="$(gh api "repos/$REPO" --jq .private)"
+          if [ "$sichtbarkeit_privat" = "true" ]; then
+            echo "::error::Repository ist privat – der Free-Tier ist gebrochen (R12)."
+            python3 scripts/review_stack_wache.py --repo-privat
+          else
+            python3 scripts/review_stack_wache.py --repo-oeffentlich
+          fi
