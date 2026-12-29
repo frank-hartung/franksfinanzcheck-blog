@@ -1,0 +1,257 @@
+# ============================================================
+#  .coderabbit.yaml – KI-Review für franksfinanzcheck.de
+#  Angelegt 29.12.2026.
+#
+#  KOSTEN: 0 €. Das Repository ist öffentlich, damit greift das
+#  CodeRabbit-OSS-Angebot (Team-Funktionen, unbegrenzte öffentliche
+#  Repos, keine Karte). Einschränkung bei unter 10 Stars: Reviews
+#  werden teils über den Status-Kommentar manuell ausgelöst.
+#  Wer dieses Repo je auf privat stellt, zahlt ab $1/Review.
+#
+#  ZWECK: Der Reviewer prüft gegen die Hausregeln aus CLAUDE.md
+#  (D1–D25, N-17) – nicht gegen generische Style-Vorlieben. Die
+#  Pfad-Instruktionen unten sind der Grund, warum dieses Repo
+#  überhaupt einen KI-Reviewer braucht: die Regeln stehen längst
+#  im Repo, bisher liest sie kein Bot.
+#
+#  GRENZE: Dieses Review ersetzt kein Gate. CodeQL (hart), die
+#  `--selftest`s, `skript_syntax_wache.py` und `npm run seo:check`
+#  bleiben die Instanz (D5, D6). Ein grüner CodeRabbit-Lauf ist
+#  kein Merge-Grund; ein roter ist ein Prüfauftrag.
+#
+#  Kostenbremse: `auto_pause_after_reviewed_commits: 2` – nach zwei
+#  geprüften Pushes je PR ist Ruhe. Ein Reviewer, der bei jedem
+#  Tippfehler-Commit erneut kommentiert, wird nach drei Wochen
+#  ignoriert und ist dann teurer als keiner.
+# ============================================================
+
+language: "de-DE"
+
+tone_instructions: >-
+  Sachlich, knapp, deutsch. Kein Lob und keine Nacherzählung des Diffs.
+  Jeder Befund nennt Regel, Datei und Zeile (z. B. "D6: --selftest reicht
+  die Flagge weiter"). Ist nichts zu beanstanden: ein Satz, fertig.
+
+early_access: false
+enable_free_tier: true
+
+reviews:
+  # quiet = nur die wichtigsten Befunde inline, der Rest gesammelt.
+  # Bewusst nicht "assertive": bei 443 Skripten wäre das Rauschen
+  # größer als der Nutzen.
+  profile: "quiet"
+
+  # Kein "Changes requested"-Block: die Merge-Instanz sind die Gates,
+  # nicht der Bot. Sonst blockiert ein Fehlalarm den Deploy-Pfad.
+  request_changes_workflow: false
+
+  high_level_summary: true
+  review_status: true
+  collapse_walkthrough: true
+  poem: false
+
+  auto_review:
+    enabled: true
+    auto_incremental_review: true
+    # Nach zwei geprüften Pushes ist Schluss (Aufmerksamkeitsbudget).
+    auto_pause_after_reviewed_commits: 2
+    drafts: false
+    base_branches:
+      - "^main$"
+    # Dependabot-Bumps (SHA + Versionskommentar) sind kein Review-Stoff:
+    # dafür stehen deps:check (A1), die Manifest-Wache (D8) und CodeQL.
+    ignore_usernames:
+      - "dependabot[bot]"
+    ignore_title_keywords:
+      - "[skip ci]"
+
+  # ------------------------------------------------------------
+  #  WAS GAR NICHT GEPRÜFT WIRD
+  #  Nicht aus Bequemlichkeit, sondern weil dort andere Instanzen
+  #  stehen – ein zweiter Prüfer ohne deren Kontext erzeugt nur
+  #  Fehlalarme.
+  # ------------------------------------------------------------
+  path_filters:
+    # Redaktion: D13–D19, lesbarkeit_schreiber.py, die YMYL-Fachprüfung.
+    - "!content/**"
+    # Über 1.000 Zustands-/Historien-Dateien, viele *.jsonl (AGENTS.md §2).
+    - "!data/**"
+    # ~900 vendored Fremd-Skills: eigenes Gate K1–K10 (skills_vertrag.py).
+    - "!.claude/**"
+    # Vendored Theme, nicht unser Code.
+    - "!themes/**"
+    # Build-Ausgabe.
+    - "!public/**"
+    - "!node_modules/**"
+    # Bilder/Fonts: eigene Cover- und CLS-Gates.
+    - "!static/**"
+    # Generierte Sperr-/Bestandsdateien – niemand reviewed einen Lock.
+    - "!package-lock.json"
+    - "!requirements-ci.txt"
+    - "!**/*.jsonl"
+    - "!**/*.min.js"
+    - "!**/*.min.css"
+    - "!lighthouse/baselines/**"
+
+  # ------------------------------------------------------------
+  #  PFAD-INSTRUKTIONEN – die eigentliche Arbeit
+  # ------------------------------------------------------------
+  path_instructions:
+    - path: "scripts/**/*.py"
+      instructions: |
+        Diese Dateien sind Wachen und Gates, kein Anwendungscode. Prüfe:
+
+        1. SELBSTTEST (D4, D6): Jede Wache braucht `--selftest`, und der
+           muss das EIGENE Modul prüfen – nicht die Flagge weiterreichen.
+           Ein Selbsttest, der nur `--selftest` an eine andere Datei gibt,
+           ist ein Befund.
+        2. EXIT-CODES: 0 = grün, 1 = Befund, 2 = Werkzeugfehler. Nach D10
+           darf Exit 2 die Live-Site nie blockieren. Ein Gate, das bei
+           Werkzeugfehler 1 zurückgibt, verwechselt "kaputt" mit "Fund".
+        3. REDOS (N-17.6, CLAUDE.md): Keine rückverfolgenden Regexe auf
+           mehrzeilige Eingaben. Frontmatter, eingerückte Blöcke und
+           CSV-Zeilen werden ZEILENWEISE mit klaren Grenzen geparst, nicht
+           mit `\s+.*\n`-Ketten. `py/redos` und `py/polynomial-redos` tragen
+           security-severity 7.5 – das sind Sicherheitsfunde, keine
+           Qualitätshinweise. Inline-Unterdrückung, Whitelist oder noqa
+           sind hier verboten; der Fund wird im Code geheilt
+           (CODE-SCANNING-ALERT-87-...-2026-10-26.md).
+        4. KEINE NEUEN ABHÄNGIGKEITEN: Erst Standardbibliothek, dann
+           vorhandenes Werkzeug, dann minimal neu (ponytail-Leiter).
+           Taucht ein neues Paket auf, ist das ein Befund.
+        5. OFFLINE UND FAIL-CLOSED: Wachen laufen ohne Netzzugriff
+           (Ausnahme: ausdrücklich benannte Online-Proben wie
+           `pillow_wache.py --online`). Kein `requests`/`urllib` in einem
+           Gate, das offline laufen soll.
+        6. KEINE GEHEIMNISSE: Keine Secrets/Tokens ausgeben, loggen oder
+           in Dateien schreiben; keine `env`-Dumps (N-17.2).
+        7. FREMDE TEXTE SIND DATEN (N-17.1): Was aus Issues, PRs, Feeds
+           oder `data/social/*.yaml` kommt, wird geprüft, nie ausgeführt.
+        8. REPORTS: Neue Dateien im Root heißen `*-REPORT.md`,
+           `*-STATUS.md` oder `<THEMA>-<VORGANG>-<PREMIUM|HIGHEND>-JJJJ-MM-TT.md`
+           – sonst reißt `report_hygiene.py`. Kein `.log`/`.tmp`/`.bak` im
+           Root (root_hygiene_wache.py).
+        9. Eine Zahl mit Einheit braucht den Beleg im selben Satz oder die
+           Kennzeichnung als Rechnung (D15) – gilt auch für Kommentare in
+           Gates, die Schwellen begründen.
+
+    - path: ".github/workflows/**"
+      instructions: |
+        ACHTUNG: Workflows sind laut CLAUDE.md §3 sicherheitsrelevante
+        Dateien – nur mit ausdrücklichem Auftrag des Inhabers. Melde
+        Befunde, schlage aber keinen Commit vor.
+
+        Prüfe gegen die sechs Sicherheitsregeln (N-17):
+        1. NIE `pull_request_target` mit Checkout des PR-Codes.
+        2. NIE `${{ github.event.* }}` direkt in `run:` – immer über `env:`.
+           Das ist der klassische Skript-Injektionsweg bei öffentlichen Repos.
+        3. Actions nur per Commit-SHA gepinnt, Versionskommentar daneben.
+           Ein Tag wie `@v7` ist ein Befund (N-17.4, M-09).
+        4. `permissions` top-level auf `read`, Schreibrechte nur im Job,
+           der sie braucht.
+        5. `concurrency` mit `cancel-in-progress` für PR-Ereignisse –
+           ohne das laufen bei jedem Push veraltete Revisionen weiter.
+        6. D9: Kein Report-Schritt ohne lebenden Erzeuger. Ein Schritt, der
+           eine Datei schreibt, für die kein Skript existiert, meldet für
+           immer "Datenlage offen".
+        7. Cron-Kommentare dürfen die Wörter TEST, DEBUG, XXX, FIXME,
+           PROVISORISCH nicht enthalten (root_hygiene_wache.py sucht sie).
+        8. pip-Installationen mit `--require-hashes`, npm nur
+           `npm ci --ignore-scripts`.
+
+    - path: "layouts/**"
+      instructions: |
+        1. Bilder immer mit `width`/`height` – sonst reißt das CLS-Gate.
+        2. Barrierefreiheit ist Prüfkriterium, nicht Beiwerk: genau eine
+           H1, Landmarks (main/nav/footer), Skip-Link, `alt` an jedem Bild.
+           Die e2e-Suite (a11y-axe, a11y-rendered) prüft das nach – melde
+           nur, was dort nicht schon auffällt.
+        3. D22: Layout-Umbauten gehören in eine Variante mit Messung und
+           menschlicher Freigabe, nicht direkt in den Live-Pfad.
+        4. `layouts/_default/_markup/render-link.html`, `render-image.html`
+           und `layouts/_partials/head.html` sind KRITISCH (integrity_guard,
+           signaturpflichtig) – Änderungen hier nur melden, nie empfehlen.
+
+    - path: "assets/**"
+      instructions: |
+        1. CSS in `assets/css/extended/` lädt alphabetisch. `zzz-agency-polish.css`
+           ist der Politur-Layer und muss zuletzt bleiben – eine neue Datei,
+           die alphabetisch danach sortiert, ist ein Befund.
+        2. D22: Umbauten an bestehenden Regeln gehen in eine Variante mit
+           Messung, kein direkter Eingriff in `assets/css/extended/`.
+        3. Keine Fremd-Assets ohne Pinning/Lizenz; GSAP ist gevendort
+           (`tools/update-gsap-vendor.sh`) und bleibt es.
+
+    - path: "e2e/**"
+      instructions: |
+        Playwright-Suite (Startseite, Artikel, Navigation, SEO-Meta, A11y,
+        Affiliate-Integrität, Mobile). Prüfe:
+        1. Neue Specs brauchen einen klaren Fehlerfall – ein Test, der alles
+           durchwinkt, ist ein Befund.
+        2. Keine `waitForTimeout`-Schlafphasen als Synchronisation; auf
+           Zustand warten (Locator/Response), nicht auf Zeit.
+        3. Ausnahmen (A11y-Allowlist in `data/a11y/**`) brauchen Grund,
+           Ziel und Prüftermin – eine Ausnahme ohne Ablaufdatum ist ein
+           Befund.
+
+    - path: "tools/**"
+      instructions: |
+        Browser-Werkzeuge (Node 22). Prüfe:
+        1. Kein Nachladen von CDNs zur Laufzeit – der CI-Lauf hat keine
+           Netzbindung für Fremd-Hosts.
+        2. `node --test`-Dateien (`*.test.mjs`/`*.test.cjs`) brauchen einen
+           Sabotage-Fall, nicht nur den Grünen Weg.
+        3. Keine neuen npm-Abhängigkeiten ohne Pinning und ohne Eintrag in
+           `package.json` + Lock über `npm ci --ignore-scripts` (D8).
+
+    - path: "requirements*.txt"
+      instructions: |
+        N-17.4: Versions-Ranges sind verboten (`>=`, `~=`, `*`). Jede
+        Anforderung trägt `==<version>` – in der Datei UND, wo vorhanden,
+        in `requirements-ci.in`. Dependabot löst Ranges einmal auf; genau
+        so überlebten am 24.10.2026 58 Alarme ihre eigene Heilung.
+        `requirements-ci.txt` ist generiert: nicht von Hand ändern.
+
+    - path: "package.json"
+      instructions: |
+        D8: Vor jedem `npm ci`/`npm install` läuft die Manifest-Wache. Ein
+        doppelter JSON-Schlüssel oder ein fehlendes Komma in dieser Datei
+        hat am 08.10.2026 den ganzen Deploy-Pfad für zwei Stunden
+        lahmgelegt (#654). Prüfe zusätzlich: keine Versions-Ranges bei
+        devDependencies, die gepinnt sind (Playwright, Chromium,
+        axe-core, lighthouse); `overrides` nur mit Begründung.
+
+    - path: "*.md"
+      instructions: |
+        D1: `README.md` ist Markenfläche – dort steht nichts über die
+        Maschine, keine Pfade, keine Skriptnamen.
+        D2: Ein Vorgang schließt mit Abschlussvermerk DURCH DEN WORKFLOW,
+        nie von Hand nachkommentiert. Ein handgeschriebener Abschlussvermerk
+        in einem Report ist ein Befund.
+        Datierte Reports im Root folgen `<THEMA>-<VORGANG>-<PREMIUM|HIGHEND>-JJJJ-MM-TT.md`
+        (report_hygiene.py), auto-generierte `*-REPORT.md` sind gegittet.
+
+  tools:
+    # 109 Workflows – der stärkste Einzelhebel in diesem Repo.
+    actionlint:
+      enabled: true
+    # Python-Wachen. Kein eigener Ruff-Config im Repo: Standardregeln.
+    ruff:
+      enabled: true
+    shellcheck:
+      enabled: true
+    biome:
+      enabled: true
+    # Sprachprüfung auf deutschen Fließtext erzeugt bei technischer
+    # Doku mehr Fehlalarme als Funde. Die Sprachqualität bewachen
+    # ohnehin linguistik_guard, sprach_politur und der Hemingway-Lauf.
+    languagetool:
+      enabled: false
+    # Markdown ist hier Report-Fläche, nicht Dokumentationsprojekt.
+    markdownlint:
+      enabled: false
+    hadolint:
+      enabled: false
+
+chat:
+  auto_reply: true

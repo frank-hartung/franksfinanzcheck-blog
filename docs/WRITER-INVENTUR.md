@@ -4,15 +4,15 @@
 
 ## Zusammenfassung
 
-- Workflows gesamt: **109**
+- Workflows gesamt: **110**
 - mit Schreibrecht: **85** (davon `contents: write`: 64)
-- davon zeitgesteuert (Cron): **78**
+- davon zeitgesteuert (Cron): **79**
 - ohne Job-Timeout: **0**
 - ohne Concurrency-Vertrag: **1**
 - mit rohem `git push`: **1** (1 Workflows)
 
 Migrationsklassen (Vorschlag Phase 2):
-- lesend: 24
+- lesend: 25
 - PR-fähig: 5
 - über git_sync.sh: 60
 - Sonderweg (begründet): 1
@@ -102,6 +102,7 @@ Migrationsklassen (Vorschlag Phase 2):
 | Reserve-Nachweis #614 (Probe auf einem Ref) | `reserve-nachweis-614.yml` | – | ja | contents | git_sync.sh | ja | ja | über git_sync.sh |
 | Reserve-Nachweis (Probe auf einem Ref) | `reserve-nachweis.yml` | – | ja | contents | git_sync.sh | ja | ja | über git_sync.sh |
 | Revenue-Import | `revenue-import.yml` | `10 4,16 * * *` | ja | contents | git_sync.sh | ja | ja | über git_sync.sh |
+| Review-Stack-Wache | `review-stack-wache.yml` | `50 4 * * *` | ja | – | – | ja | ja | lesend |
 | Robustheits-Wache (Laufzeit-Fangnetze) | `robustheit.yml` | `35 4 * * *` | ja | – | – | ja | ja | lesend |
 | Saisonaler Hero-Refresh (Agent Reach + KI-Feinschliff) | `saisonaler-hero-refresh.yml` | `27 5 * * *` | ja | contents, issues | git_sync.sh | ja | ja | über git_sync.sh |
 | Schaltwerk (Automationen) | `schaltwerk.yml` | `5,35 * * * *` | ja | contents, issues | git_sync.sh | ja | ja | über git_sync.sh |

@@ -1,0 +1,96 @@
+# ============================================================
+#  REVIEW-STACK – die eine Wahrheit über die Prüf-Schicht
+#  ------------------------------------------------------------
+#  Entschieden am 29.12.2026. Akte: ENTSCHEIDUNG-REVIEW-STACK-2026-12-29.md
+#  Anleitung: docs/ENTWICKLER-WERKZEUGE.md → „Review-Stack"
+#
+#  Diese Datei ist KEINE Dokumentation, sondern die Eingabe der Wache
+#  `scripts/review_stack_wache.py`. Wer hier eine Zeile ändert, ändert
+#  die Entscheidung – und der nächste Lauf sagt, ob die beiden
+#  Konfigurationsdateien noch dazu passen.
+#
+#  WARUM ES DIESE DATEI GIBT: Zwei Konfigurationsdateien (`.coderabbit.yaml`,
+#  `sonar-project.properties`) tragen den Betrieb, aber niemand liest sie.
+#  Ein `profile: assertive` oder ein entfernter `data/**`-Filter ist eine
+#  stille Entscheidung über Aufmerksamkeit und Kosten – genau die Sorte
+#  Änderung, die dieses Repo sonst überall bewacht. Also auch hier.
+# ============================================================
+
+# --- Frist (macht die Entscheidung überprüfbar statt dauerhaft) -------------
+# Nach diesem Datum wird der Lauf ROT. Das ist Absicht: Eine Entscheidung
+# ohne Prüftermin ist keine Entscheidung, sondern ein Zustand (Lehre aus
+# den F4-Fristen, docs/BLOCKADEN-REGISTER-2026-12-27.md). Wer verlängert,
+# verlängert bewusst in dieser Datei.
+entschieden_am: 2026-12-29
+pruefung_faellig: 2027-06-30
+akte: ENTSCHEIDUNG-REVIEW-STACK-2026-12-29.md
+betreiber: frank-hartung
+
+# --- Kostenannahme (die Bruchstelle der ganzen Entscheidung) ---------------
+# BEIDE Werkzeuge sind nur kostenlos, WEIL das Repository öffentlich ist.
+# Wird es privat, greifen die Bezahltarife (CodeRabbit ab $1/Review,
+# SonarQube Cloud ab $34/Monat) – ohne Reißverschluss, ohne Warnung.
+# Diese Annahme wird deshalb nicht geglaubt, sondern in CI gegen die
+# Plattform geprüft (`gh api repos/:owner/:repo --jq .private`).
+kosten_modell: oss-gratis
+repo_oeffentlich: true
+kosten_bei_privat:
+  coderabbit: "ab 1 USD je Review (Essentials, 25 Dateien)"
+  sonarqube: "ab 34 USD je Monat (Team, 100k LOC)"
+
+# --- Werkzeuge: Rolle, Tarif, Konfigurationsdatei -------------------------
+# `config` wird von der Wache auf Existenz geprüft – ein Werkzeug, das
+# beschlossen ist und keine Datei hat, ist ein Beschluss ohne Wirkung.
+werkzeuge:
+  - name: CodeRabbit
+    rolle: pr-review
+    aufgabe: >-
+      Semantisches Review gegen die Hausregeln (CLAUDE.md D1–D25, N-17)
+      statt gegen generische Style-Vorlieben.
+    config: .coderabbit.yaml
+    tarif: oss-kostenlos
+    grenze: "unter 10 Stars teils manuell auszulösen"
+  - name: SonarQube Cloud
+    rolle: qualitaets-gate
+    aufgabe: >-
+      Mechanische, reproduzierbare Befunde (Bugs, Vulnerabilities,
+      Code Smells, Security Hotspots) auf neuem Code.
+    config: sonar-project.properties
+    tarif: free-oeffentliches-projekt
+    grenze: "Free-Plan prüft PRs nur gegen main – hier ausnahmslos der Fall"
+
+# --- Grenzen: was die Werkzeuge NIE dürfen -------------------------------
+# Diese drei Zeilen sind der Grund, warum die Entscheidung überhaupt
+# vertretbar ist. Fällt eine davon, ist der Stack ein Rauschen-Verstärker.
+grenzen:
+  # Die Merge-Instanz sind die Gates (CodeQL hart, --selftest, Deploy-Kette),
+  # nicht ein LLM. Ein Fehlalarm darf den Deploy-Pfad nicht blockieren.
+  bot_hat_merge_autoritaet: false
+  # Nach zwei geprüften Pushes je PR ist Ruhe (Aufmerksamkeitsbudget).
+  max_push_reviews: 2
+  # Ein Reviewer, der Redaktion, Zustand oder Fremdcode mitbeurteilt,
+  # erzeugt Fehlalarme ohne Kontext (D13–D19 haben eigene Instanzen).
+  # Die Pfade selbst stehen top-level unter `filter_pflicht` – die Wache
+  # liest sie von dort (R8/R9).
+
+# --- Pflichtfilter: was der zweite Prüfer NICHT beurteilen darf ----------
+# Diese drei Pfade tragen eigene Instanzen. Fehlt ein Filter, urteilt ein
+# Reviewer ohne Kontext über 1.000 Zustandsdateien oder 900 Fremd-Skills.
+# Geprüft in beiden Werkzeugen (R8 CodeRabbit, R9 Sonar).
+filter_pflicht:
+  - content/
+  - data/
+  - .claude/
+
+# --- Nicht übernommen (damit die Frage nicht jedes Quartal neu kommt) ----
+nicht_uebernommen:
+  - name: Greptile
+    grund: "~30 USD/Dev; Stärke ist der Codebase-Graph großer Anwendungen – 443 isolierte Guards sind kein Framework."
+  - name: Qodo Merge (PR-Agent)
+    grund: "Betriebsaufwand für Self-Hosting, kein Mehrwert gegenüber CodeRabbit bei einem Betreiber."
+  - name: Snyk / Socket.dev
+    grund: "Doppelung: Dependabot (7-Tage-Cooldown, SHA-Pinning) und CodeQL decken Supply-Chain bereits."
+  - name: Chromatic / Percy
+    grund: "Visuelle Regression ist erst bei Cover-Umbauten relevant; Argos über die bestehende Playwright-Suite wäre dann der günstigere Weg."
+  - name: GitHub Copilot Code Review
+    grund: "Native und billig, aber liest die Repo-Regeln nur über eine eigene Instruktionsdatei – die Hausregeln stehen bereits in CLAUDE.md und den ff-*-Skills. Bleibt Rückfallweg, nicht Erstwahl."
