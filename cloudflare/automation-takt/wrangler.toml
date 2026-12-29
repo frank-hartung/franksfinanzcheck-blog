@@ -10,7 +10,18 @@ preview_urls = false
 DISPATCH_ENABLED = "false" # Erst nach Betriebsfreigabe auf "true" setzen.
 
 [triggers]
-crons = ["*/20 * * * *"]
+# */20: Recovery-Takt (Slot-Wache/Bot-Wache). Die übrigen Crons sind die
+# exakten Plan-Slots (D1-Freigabe 28.12.2026). In der Shadow-Phase laufen
+# GitHub-Cron und Worker parallel; der Idempotenz-Schlüssel entscheidet.
+crons = [
+  "*/20 * * * *",
+  "10 6 * * 1,3,5",
+  "10 14 * * 1,3,5",
+  "40 17 * * 1,3,5",
+  "35 10,16,19,21 * * 1,3,5",
+  "45 5 * * *",
+  "15 5 * * 1",
+]
 
 [durable_objects]
 bindings = [{ name = "TAKT", class_name = "Takt" }]

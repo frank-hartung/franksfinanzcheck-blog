@@ -22,8 +22,9 @@ im Repo, die das noch konnte.
 ZWEI EBENEN (dieselbe Arbeitsteilung wie `draft_link_healer.py`)
 -----------------------------------------------------------------
 1) RENDERING (verlustfrei, immer aktuell):
-   `layouts/_partials/home_startauswahl.html` überspringt eine nicht auflösbare
-   Startauswahl-Karte und schreibt eine WARNUNG in das Build-Protokoll.
+   `layouts/_partials/home_startauswahl.html` ersetzt eine nicht
+   öffentliche Startauswahl-Karte aus dem Live-Bestand und schreibt eine
+   WARNUNG in das Build-Protokoll (fehlende Quelldatei bleibt harter Fehler).
    Der Build läuft damit nie wieder wegen einer redaktionellen Sperre aus.
 
 2) DIESER HEILER (Inhalts-Ebene, kuriert):

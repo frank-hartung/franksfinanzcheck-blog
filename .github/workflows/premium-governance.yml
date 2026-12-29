@@ -38,7 +38,23 @@ name: Premium-Governance
 on:
   schedule:
     - cron: "15 5 * * 1"    # Montag 07:15 MESZ – Redaktions-Checkpoint
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      scheduled_for:
+        description: 'Externer Takt: geplanter Slot (ISO-Zeit). Leer = Cron/manuell.'
+        required: false
+        type: string
+        default: ''
+      idempotency_key:
+        description: 'Externer Takt: Idempotenz-Schluessel des Slots.'
+        required: false
+        type: string
+        default: ''
+      dispatch_source:
+        description: 'Externer Takt: Quelle des Dispatches.'
+        required: false
+        type: string
+        default: ''
 
 permissions:
   contents: write
